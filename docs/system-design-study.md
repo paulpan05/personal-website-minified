@@ -61,10 +61,18 @@ local D1 binding the API answers 503 and the UI reports unavailability —
 it never fabricates progress. For full local sync testing use
 `npm run preview` (Worker + local D1) after applying migrations locally.
 
-## Pre-deploy flag: Next.js version
+## Setup status (2026-12-20)
 
-This port was built on the repo's current Next.js 15.5.27. A Next.js
-upgrade (recommendation on record: straight to 16.4.2) was already
-pending the owner's decision before this change and is **not** included
-here. Decide/apply it before deploying an interactive, authenticated
-route; do not treat this PR as approval of either version.
+Cloudflare side is done: Zero Trust Free active (team domain
+`paulpan.cloudflareaccess.com`), one Access application covering the
+`system-design` and `api/system-design` paths on both `paulpan.net` and
+`panpaul.com` (Allow: owner email only), `CF_ACCESS_TEAM_DOMAIN` /
+`CF_ACCESS_AUD` set as Worker variables and pinned in `wrangler.jsonc`
+`vars`, and the `sd_*` D1 tables created and verified (migration `0005`
+applied via the D1 console, so `d1_migrations` has no `0005` row yet —
+`wrangler d1 migrations apply DB --remote` is a safe no-op that records
+it). Next.js was upgraded 15.5.27 → 16.4.2 in this PR because the
+OpenNext build refuses unsupported Next versions. Preview deployments
+share the production D1 via the `previews` block in `wrangler.jsonc`;
+split that if preview isolation is ever wanted. Remaining: merge,
+deploy, verify signed-out/signed-in.
