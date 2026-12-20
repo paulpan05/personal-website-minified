@@ -17,8 +17,10 @@ export default async function SystemDesignPage() {
   if (!access.ok) {
     return (
       <main className="sd-page">
-        <h1>System Design Study</h1>
-        <p>
+        <header className="sd-header">
+          <h1>System Design Study</h1>
+        </header>
+        <p className="sd-notice">
           This is a private study tab. {access.error}. If you are the site
           owner, finish the Cloudflare Access setup in
           docs/system-design-study.md, then reload.
@@ -28,11 +30,13 @@ export default async function SystemDesignPage() {
   }
   return (
     <main className="sd-page">
-      <h1>System Design Study</h1>
-      <p>
-        Vetted-source curriculum with Normal and Accelerated plans. The
-        System Design Primer is kept as a coverage checklist only.
-      </p>
+      <header className="sd-header">
+        <h1>System Design Study</h1>
+        <p>
+          Vetted-source curriculum with Normal and Accelerated plans. The
+          System Design Primer is kept as a coverage checklist only.
+        </p>
+      </header>
       <SystemDesignStudy />
     </main>
   )

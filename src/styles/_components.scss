@@ -1,48 +1,13 @@
 @use 'tokens' as *;
 
-// Page Content
+// Homepage content column: centered, 24px section rhythm.
 .content {
-  background-image: url('/image/endless-constellation.svg');
-  color: white;
-
-  > * {
-    display: flex;
-    flex-direction: column;
-    padding: 1em;
-  }
-
-  > *:nth-child(n + 2) {
-    padding-top: 2em;
-  }
-
-  > * > * {
-    align-self: center;
-  }
-}
-
-// Header Component
-.header {
+  max-width: $column;
+  margin-inline: auto;
+  padding: $section-gap $gutter 3rem;
   display: flex;
   flex-direction: column;
-  padding: 1em;
-  background-image: linear-gradient($header-gradient-start, $header-gradient-end);
-  text-align: center;
-
-  > * {
-    align-self: center;
-  }
-
-  > *:nth-child(2) {
-    padding-top: 0.5em;
-  }
-}
-
-.profile-image {
-  vertical-align: middle;
-  border-radius: 50%;
-  border: 3px solid $ink;
-  max-width: min(250px, 60vw);
-  height: auto;
+  gap: $section-gap;
 }
 
 // Anchor targets sit below the sticky nav when jumped to.
@@ -50,66 +15,109 @@
   scroll-margin-top: 4.5rem;
 }
 
-// Terminal prompt prefixing section headings (decorative; the span is
-// aria-hidden so screen readers hear the heading text unchanged).
+// Section headings: mono eyebrow treatment — the decorative $ prompt
+// stays (aria-hidden in markup) as the meta-voice marker, heading text
+// in Sora extrabold.
+.content section > h2,
+.footer-contact > h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
 .prompt {
-  color: $link-on-light;
+  font-family: $font-meta;
+  font-size: 0.55em;
+  font-weight: 600;
+  color: $amber;
 }
 
-.profile .prompt {
-  color: $link-on-dark;
+// Header hero: blueprint graph-paper grid, closed by a hairline.
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  padding: 3rem $gutter 2.5rem;
+  @include blueprint;
+  border-bottom: 1px solid $border;
 }
 
-// Sticky terminal chrome: the nav bar. Dark treatment so the frame reads
-// the same over the light homepage and the dark blog.
+.profile-image {
+  vertical-align: middle;
+  border-radius: 50%;
+  border: 3px solid $surface;
+  outline: 1px solid $border;
+  max-width: min(180px, 50vw);
+  height: auto;
+}
+
+// Sticky nav: token surface + hairline, pill links, solid accent pill
+// for the active entry.
 .site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5em 1.5em;
+  gap: 0.5rem 1.5rem;
   flex-wrap: wrap;
-  padding: 0.75em 1.25em;
-  background-color: $blog-bg;
-  color: $blog-ink;
-  font-family: $font-display;
+  padding: 0.625rem 1.25rem;
+  background-color: $surface;
+  color: $text;
+  border-bottom: 1px solid $border;
+  font-family: $font-ui;
+  font-size: 0.9375rem;
+  font-weight: 600;
 
   a {
-    color: $blog-ink;
+    color: $text;
     text-decoration: none;
+    border-radius: $pill;
+    transition: background-color 0.15s ease, color 0.15s ease;
   }
 
   a:visited {
-    color: $blog-ink;
+    color: $text;
+  }
+
+  a:hover {
+    background-color: $surface2;
   }
 
   a.active {
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
+    background-color: $accent;
+    color: $on-accent;
+  }
+
+  a.active:visited {
+    color: $on-accent;
   }
 
   .site-wordmark {
-    font-weight: bold;
+    font-family: $font-meta;
+    font-weight: 600;
+    padding: 0.375rem 0.75rem;
+    margin-left: -0.75rem;
   }
 
   .site-links {
     display: flex;
     align-items: center;
-    gap: 1.25em;
+    gap: 0.25rem;
     flex-wrap: wrap;
   }
 }
 
-.site-nav {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  border-bottom: 2px solid $blog-hr;
-}
-
 .site-nav .site-links a {
-  // Comfortable pointer targets on desktop without growing the bar.
-  padding: 0.375em 0.25em;
+  // Comfortable pointer targets without growing the bar.
+  padding: 0.4375rem 0.875rem;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
 }
 
 // Hamburger toggle: nav-only. The footer never collapses. Hidden on
@@ -119,12 +127,17 @@
   font: inherit;
   color: inherit;
   background: none;
-  border: 2px solid currentColor;
-  border-radius: 0.375em;
+  border: 1px solid $border;
+  border-radius: $pill;
   // Minimum 44px touch target.
-  padding: 0.5em 0.75em;
+  padding: 0.5rem 1rem;
   min-height: 44px;
   cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.site-nav .nav-toggle:hover {
+  background-color: $surface2;
 }
 
 @media (max-width: 640px) {
@@ -144,14 +157,14 @@
     order: 3;
   }
 
-  // Combo nav: pinned goal links (Writing, More About Me) stay exposed;
+  // Combo nav: pinned goal links (Writing, Contact) stay exposed;
   // the rest collapse under Menu until opened.
   .site-nav .site-links:not(.open) a.collapsible {
     display: none;
   }
 
   .site-nav .site-links {
-    gap: 1em;
+    gap: 0.25rem;
   }
 
   .site-nav .site-links.open {
@@ -159,74 +172,82 @@
     flex-basis: 100%;
     flex-direction: column;
     align-items: stretch;
-    gap: 0;
+    gap: 0.25rem;
+    padding-top: 0.5rem;
   }
 
   .site-nav .site-links.open a {
     // Full-width 44px+ rows while the menu is open.
-    display: block;
-    padding: 0.75em 0.25em;
-    border-top: 1px solid $blog-hr;
+    display: flex;
+    padding: 0.625rem 0.875rem;
+    min-height: 44px;
   }
 }
 
-// Site footer: visually distinct from the nav bar — smaller, quieter,
-// stacked like a standard footer index rather than a second control bar.
+// Site footer: token surface + hairline, quieter than the nav, stacked
+// like a standard footer index. Footer .site-links rules stay out of
+// nav-only selectors (shared class contract).
 .site-footer {
   display: flex;
   flex-direction: column;
-  gap: 1em;
-  padding: 2em 1.25em 2.5em;
-  background-color: $blog-bg;
-  color: $blog-muted;
-  border-top: 1px solid $blog-hr;
-  font-family: $font-display;
+  gap: 1rem;
+  max-width: $column;
+  margin-inline: auto;
+  padding: 2rem $gutter 2.5rem;
+  color: $dim;
+  border-top: 1px solid $border;
   font-size: 0.875rem;
 
   a {
-    color: $blog-ink;
+    color: $text;
+    text-decoration: none;
   }
 
   a:visited {
-    color: $blog-ink;
+    color: $text;
+  }
+
+  a:hover {
+    color: $accent;
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 
   .site-wordmark {
-    font-weight: bold;
+    font-family: $font-meta;
+    font-weight: 600;
     font-size: 1rem;
-    color: $blog-ink;
-    text-decoration: none;
+    color: $text;
   }
 
   .site-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5em 1.25em;
+    gap: 0.5rem 1.25rem;
     margin: 0;
+    font-weight: 600;
   }
 
-  // Contact block: full details (social icons, emails, phone) on every
-  // page. Anchor target sits below the sticky nav when jumped to.
+  // Contact block: full details (social icons, email) on every page.
+  // Anchor target sits below the sticky nav when jumped to.
   .footer-contact {
     scroll-margin-top: 4.5rem;
     display: flex;
     flex-direction: column;
-    gap: 1em;
-    border-top: 1px solid $blog-hr;
-    padding-top: 1.5em;
+    gap: 1rem;
+    border-top: 1px solid $border;
+    padding-top: 1.5rem;
 
     h2 {
       font-size: 1.25rem;
       margin: 0;
-    }
-
-    .prompt {
-      color: $link-on-dark;
+      color: $text;
     }
 
     p {
       margin: 0;
-      padding-top: 0;
+      font-family: $font-meta;
+      font-size: 0.875rem;
     }
 
     .profile-links {
@@ -235,92 +256,142 @@
 
     .profile-links > * {
       margin-left: 0;
-      margin-right: 1em;
+      margin-right: 0.75rem;
     }
   }
 }
 
-// Back-to-top control for long pages (homepage, essays).
+// Back-to-top control for long pages (homepage, essays): solid accent
+// pill.
 .back-to-top {
   position: fixed;
-  right: 1.25em;
-  bottom: 1.25em;
+  right: 1.25rem;
+  bottom: 1.25rem;
   z-index: 50;
-  font-family: $font-display;
-  color: $blog-ink;
-  background-color: $blog-bg;
-  border: 2px solid $blog-hr;
-  border-radius: 0.375em;
-  padding: 0.5em 0.75em;
+  font-family: $font-ui;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: $on-accent;
+  background-color: $accent;
+  border: 1px solid $accent;
+  border-radius: $pill;
+  padding: 0.5rem 1rem;
   min-height: 44px;
   min-width: 44px;
   cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-// About Component
-.about > h3 {
-  padding-top: 0.5em;
-}
+// About: prose on a flat bordered card.
+.about {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
 
-// Experience Component
-.experience {
-  background-image: linear-gradient($experience-gradient-start, $experience-gradient-end);
-  color: black;
+  > h3 {
+    margin-top: 1.25rem;
+  }
 
-  > *:nth-child(n + 3) {
-    margin-top: 2em;
+  > h3:first-of-type {
+    margin-top: 0;
+  }
+
+  p {
+    margin-top: 0.5rem;
+    color: $text;
   }
 }
 
-// Shared Card Styles: terminal panels — paper surface, ink border. Text and
-// links are pinned to ink/crimson so cards read the same on every section
-// background (sections default to white body text).
+// Experience + Projects: card grids, two columns on desktop.
+.experience,
+.highlighted-projects {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+
+  > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 820px) {
+  .experience,
+  .highlighted-projects {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+// Shared card: flat surface, 1px border, 14px radius, no shadow.
 .card {
   display: flex;
   flex-direction: column;
-  border: 2px solid $ink;
-  background-color: $paper;
-  color: $ink;
-  padding: 1.25em;
-  width: min(100%, 640px);
+  align-items: flex-start;
+  gap: 0.5rem;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background-color: $surface;
+  color: $text;
+  padding: $card-pad;
   box-sizing: border-box;
 
-  a,
-  a:visited {
-    color: $link-on-light;
-  }
-
-  > * {
-    align-self: center;
-  }
-
   > h3 {
-    padding-top: 0.5em;
+    margin-top: 0.25rem;
+  }
+
+  > h4 {
+    font-family: $font-meta;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: $dim;
+  }
+
+  p {
+    color: $text;
   }
 
   img {
     height: auto;
+    max-width: 96px;
+    border-radius: $radius-sm;
+    // Company logos carry dark wordmarks; in dark scheme they sit on a
+    // light backdrop token so they stay legible.
+    background-color: $logo-bg;
+    padding: 0.375rem;
   }
 }
 
-// Trailing meta paragraph in a section or card (repo links, skill lists).
-// Replaces presentational <br /> spacing. Set in the display voice.
+// Trailing meta paragraph in a section or card (repo links, skill
+// lists). Meta voice; links render as bordered pills.
 .meta-block {
-  margin-top: 1.5em;
-  font-family: $font-display;
-}
+  margin-top: auto;
+  padding-top: 0.75rem;
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
 
-// Highlighted Projects Component
-.highlighted-projects > *:nth-child(n + 3) {
-  margin-top: 2em;
-}
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0.3125rem 0.875rem;
+    margin: 0.25rem 0.25rem 0 0;
+    border: 1px solid $border;
+    border-radius: $pill;
+    background-color: $surface;
+    color: $accent;
+    text-decoration: none;
+    font-weight: 600;
+  }
 
-// More About Me Component
-.profile {
-  background-color: $profile-bg;
+  a:visited {
+    color: $accent;
+  }
 
-  > *:nth-child(n + 2) {
-    margin-top: 1em;
+  a:hover {
+    background-color: $surface2;
   }
 }
 
@@ -332,6 +403,27 @@
 }
 
 .profile-links > * {
-  margin-left: 1em;
-  margin-right: 1em;
+  margin-left: 0.75rem;
+  margin-right: 0.75rem;
+  display: inline-flex;
+  padding: 0.5rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  transition: background-color 0.15s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .profile-links > * {
+    background-color: $logo-bg;
+  }
+}
+
+.profile-links > *:hover {
+  background-color: $surface2;
+}
+
+.profile-links img {
+  width: 28px;
+  height: 28px;
 }

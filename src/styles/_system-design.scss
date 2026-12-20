@@ -1,20 +1,18 @@
 @use 'tokens' as *;
 
-// Private /system-design study tab. Dark reading surface like the blog,
-// palette and typefaces only via tokens.
+// Private /system-design study tab, styled to the study app's design
+// system: flat bordered cards, pill controls, semantic color only
+// (teal = done/trusted, amber = attention/deferred, red = error,
+// navy accent = primary). Palette/type only via tokens.
 .sd-page {
-  background: $blog-bg;
-  color: $blog-ink;
-  font-family: $font-body;
-  padding: 2rem 1rem 4rem;
+  padding: $section-gap $gutter 3rem;
 
   > * {
-    max-width: 900px;
+    max-width: $column;
     margin-inline: auto;
   }
 
   a {
-    color: $link-on-dark;
     overflow-wrap: anywhere;
   }
 
@@ -26,47 +24,684 @@
     max-width: 100%;
   }
 
+  // Secondary control: bordered pill.
   button {
     cursor: pointer;
-    background: $paper;
-    color: $ink;
-    border: 1px solid $ink;
-    padding: 0.35rem 0.6rem;
-    text-align: left;
+    background-color: $surface;
+    color: $text;
+    border: 1px solid $border;
+    border-radius: $pill;
+    padding: 0.4375rem 1rem;
+    min-height: 36px;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    transition: background-color 0.15s ease, color 0.15s ease,
+      border-color 0.15s ease;
+  }
+
+  button:hover:not(:disabled) {
+    background-color: $surface2;
+  }
+
+  button:disabled {
+    cursor: default;
+    opacity: 0.75;
+  }
+
+  // Primary control: solid accent pill.
+  button.sd-primary {
+    background-color: $accent;
+    border-color: $accent;
+    color: $on-accent;
+  }
+
+  button.sd-primary:hover:not(:disabled) {
+    background-color: $accent;
+    color: $on-accent;
+  }
+
+  select,
+  input[type='number'],
+  input[type='date'],
+  input:not([type]) {
+    background-color: $surface;
+    color: $text;
+    border: 1px solid $border;
+    border-radius: $pill;
+    padding: 0.375rem 0.875rem;
+    min-height: 36px;
+  }
+
+  input[type='checkbox'] {
+    accent-color: $accent;
+    width: 1.125em;
+    height: 1.125em;
+    vertical-align: middle;
   }
 
   textarea {
     display: block;
     width: 100%;
+    background-color: $surface;
+    color: $text;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: 0.75rem 1rem;
+    margin-top: 0.5rem;
   }
 }
 
-.sd-study {
-  .sd-plan,
-  .sd-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    align-items: center;
-    margin-block: 1rem;
+// Page header: blueprint graph-paper panel, hairline border.
+.sd-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 1.75rem $card-pad;
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
   }
 
-  .sd-tabs button {
-    font-family: $font-display;
-    padding: 0.5rem 0.75rem;
+  p {
+    margin-top: 0.625rem;
+    color: $dim;
+  }
+}
 
-    &.active {
-      outline: 2px solid $link-on-dark;
+// Sign-in-required / setup notice: tinted amber panel, borderless.
+.sd-notice {
+  margin-top: $section-gap;
+  background-color: $amber-bg;
+  color: $amber;
+  border-radius: $radius;
+  padding: 1rem $card-pad;
+  font-weight: 600;
+  max-width: $column;
+}
+
+.sd-study {
+  margin-top: $section-gap;
+
+  .sd-alert {
+    background-color: $red-bg;
+    color: $red;
+    border-radius: $radius;
+    padding: 1rem $card-pad;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    max-width: none;
+  }
+
+  .sd-loading {
+    font-family: $font-meta;
+    font-size: 0.875rem;
+    color: $dim;
+  }
+
+  // Plan bar: flat card; selected plan reads from the accent select.
+  .sd-plan {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    align-items: center;
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: 1rem $card-pad;
+    margin-bottom: 1rem;
+
+    label {
+      font-family: $font-meta;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: $dim;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    select,
+    input {
+      font-family: $font-ui;
+      font-size: 0.9375rem;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+
+    input[type='number'] {
+      width: 5.5rem;
     }
   }
 
+  .sd-plan-stats {
+    font-family: $font-meta;
+    font-size: 0.8125rem;
+    color: $dim;
+    flex-basis: 100%;
+  }
+
+  .sd-progress {
+    display: block;
+    flex-basis: 100%;
+    height: 8px;
+    border-radius: $pill;
+    background-color: $surface2;
+    overflow: hidden;
+  }
+
+  .sd-progress-fill {
+    display: block;
+    height: 100%;
+    border-radius: $pill;
+    background-color: $teal;
+    transition: width 0.3s ease;
+  }
+
+  // Section tabs: pills, solid accent when active.
+  .sd-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: $section-gap;
+
+    button {
+      padding: 0.5rem 1.125rem;
+      min-height: 40px;
+    }
+
+    button.active {
+      background-color: $accent;
+      border-color: $accent;
+      color: $on-accent;
+    }
+  }
+
+  .sd-section {
+    > h2 {
+      font-size: 1.625rem;
+      margin-bottom: 0.75rem;
+    }
+
+    > p {
+      margin-top: 0.5rem;
+      color: $dim;
+    }
+
+    > h3 {
+      margin-top: 1.5rem;
+    }
+  }
+
+  .sd-callout {
+    background-color: $teal-bg;
+    color: $teal;
+    border-radius: $radius;
+    padding: 0.875rem $card-pad;
+    font-weight: 600;
+    margin-top: 1rem;
+    max-width: none;
+  }
+
+  // Text-button unit links (queue, learn, checklist, practice).
+  button.sd-unit-link {
+    background: none;
+    border: none;
+    border-radius: $radius-sm;
+    padding: 0.25rem 0.375rem;
+    margin-left: -0.375rem;
+    min-height: 36px;
+    color: $text;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  button.sd-unit-link:hover {
+    background-color: $surface2;
+    color: $accent;
+  }
+
+  .sd-unit-meta {
+    font-family: $font-meta;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: $dim;
+  }
+
+  // Today queue: divide-y card.
+  .sd-queue {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+
+    .sd-queue-item {
+      padding: 0.875rem $card-pad;
+    }
+
+    .sd-queue-item + .sd-queue-item {
+      border-top: 1px solid $border;
+    }
+  }
+
+  // Deferred units: dashed secondary panel, amber badge voice.
+  .sd-deferred {
+    list-style: none;
+    padding: 0.5rem $card-pad;
+    margin-top: 0.75rem;
+    border: 1px dashed $border;
+    border-radius: $radius;
+    color: $dim;
+
+    li {
+      padding-block: 0.375rem;
+    }
+
+    li + li {
+      border-top: 1px dashed $border;
+    }
+  }
+
+  .sd-search {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    font-family: $font-meta;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $dim;
+
+    input,
+    select {
+      font-family: $font-ui;
+      font-size: 0.9375rem;
+      letter-spacing: normal;
+      text-transform: none;
+      flex: 1 1 16rem;
+      max-width: 28rem;
+    }
+  }
+
+  // Learn units: flat cards with status glyph + semantic color.
   .sd-unit {
-    border-top: 1px solid $blog-table-border;
-    padding-block: 0.75rem;
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: 0.875rem $card-pad;
+    margin-top: 0.75rem;
+
+    > h3 {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.25rem 0.5rem;
+      font-size: 1.0625rem;
+    }
+  }
+
+  .sd-status-glyph {
+    font-family: $font-meta;
+    color: $dim;
+  }
+
+  .sd-unit-done .sd-status-glyph {
+    color: $teal;
+  }
+
+  .sd-unit-progress .sd-status-glyph {
+    color: $amber;
+  }
+
+  .sd-unit-deferred {
+    border-style: dashed;
+  }
+
+  .sd-unit-detail {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid $border;
+
+    h4 {
+      margin-top: 1.25rem;
+      font-size: 0.9375rem;
+    }
+
+    ul {
+      margin-top: 0.5rem;
+      padding-left: 1.375rem;
+      line-height: 1.7;
+      max-width: 70ch;
+    }
+
+    li {
+      margin-top: 0.25rem;
+    }
+
+    li a {
+      font-weight: 600;
+    }
+  }
+
+  .sd-reading {
+    background-color: $surface2;
+    border-radius: $radius;
+    padding: 0.875rem $card-pad;
+    max-width: none;
+  }
+
+  .sd-unit-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    align-items: center;
+    margin-top: 1.25rem;
+
+    label {
+      font-family: $font-meta;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: $dim;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    select,
+    input[type='number'] {
+      font-family: $font-ui;
+      font-size: 0.9375rem;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+
+    input[type='number'] {
+      width: 5rem;
+    }
+  }
+
+  .sd-notes {
+    display: block;
+    margin-top: 1rem;
+    font-family: $font-meta;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $dim;
+
+    textarea {
+      font-family: $font-ui;
+      font-size: 0.9375rem;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+  }
+
+  .sd-notes + button,
+  .sd-unit-detail .sd-primary {
+    margin-top: 0.75rem;
+  }
+
+  // Flashcards: large flat surface, grade pills with semantic ends.
+  .sd-flashcard {
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: 1.75rem $card-pad;
+    margin-top: 1rem;
+
+    .sd-card-front {
+      font-size: 1.25rem;
+      line-height: 1.5;
+      max-width: 60ch;
+    }
+
+    .sd-card-back {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid $border;
+      line-height: 1.7;
+      max-width: 65ch;
+    }
+
+    .sd-primary {
+      margin-top: 1.25rem;
+    }
+  }
+
+  .sd-grade-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+
+  button.sd-grade-again {
+    background-color: $red-bg;
+    border-color: transparent;
+    color: $red;
+  }
+
+  button.sd-grade-easy {
+    background-color: $teal-bg;
+    border-color: transparent;
+    color: $teal;
+  }
+
+  // Quiz: option rows with correct/wrong semantic states.
+  .sd-quiz {
+    margin-top: 1rem;
+  }
+
+  .sd-quiz-question {
+    font-size: 1.125rem;
+    max-width: 65ch;
+  }
+
+  .sd-quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    max-width: 40rem;
+
+    button.sd-quiz-option {
+      width: 100%;
+      text-align: left;
+      border-radius: $radius;
+      padding: 0.75rem 1.125rem;
+      min-height: 44px;
+      font-weight: 600;
+    }
+
+    button.sd-option-correct {
+      background-color: $teal-bg;
+      border-color: $teal;
+      color: $teal;
+      opacity: 1;
+    }
+
+    button.sd-option-wrong {
+      background-color: $red-bg;
+      border-color: $red;
+      color: $red;
+      opacity: 1;
+    }
+  }
+
+  .sd-feedback {
+    border-radius: $radius;
+    padding: 0.875rem $card-pad;
+    margin-top: 1rem;
+    max-width: 65ch;
+    line-height: 1.7;
+  }
+
+  .sd-feedback-correct {
+    background-color: $teal-bg;
+    color: $teal;
+  }
+
+  .sd-feedback-wrong {
+    background-color: $amber-bg;
+    color: $amber;
+  }
+
+  .sd-quiz .sd-primary {
+    margin-top: 1rem;
+  }
+
+  // Practice: grouped divide-y lists + detail card.
+  .sd-practice-group {
+    margin-top: 1.5rem;
+
+    > h3 {
+      font-family: $font-meta;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: $dim;
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  .sd-practice-list,
+  .sd-checklist {
+    list-style: none;
+    padding: 0;
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+
+    li {
+      padding: 0.625rem $card-pad;
+      color: $dim;
+    }
+
+    li + li {
+      border-top: 1px solid $border;
+    }
+  }
+
+  .sd-practice-detail {
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: $card-pad;
+    margin-top: 1.5rem;
+
+    h3 {
+      font-size: 1.375rem;
+    }
+
+    h4 {
+      margin-top: 1.25rem;
+    }
+
+    p {
+      margin-top: 0.75rem;
+      line-height: 1.7;
+    }
+
+    ul {
+      margin-top: 0.5rem;
+      padding-left: 1.375rem;
+      line-height: 1.7;
+      max-width: 70ch;
+    }
+
+    .sd-primary {
+      margin-top: 1rem;
+    }
+  }
+
+  .sd-timer {
+    font-family: $font-meta;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  // Reference: estimator card + mono result rows.
+  .sd-reference {
+    h3 {
+      margin-top: 1.75rem;
+    }
+
+    ul {
+      margin-top: 0.5rem;
+      padding-left: 1.375rem;
+      line-height: 1.7;
+      max-width: 70ch;
+    }
+  }
+
+  .sd-estimator {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: 1rem $card-pad;
+    margin-top: 1rem;
+
+    label {
+      font-family: $font-meta;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: $dim;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    input {
+      font-family: $font-meta;
+      font-size: 0.9375rem;
+      width: 8rem;
+    }
+  }
+
+  .sd-estimator-results {
+    font-family: $font-meta;
+    font-size: 0.9375rem;
+    background-color: $surface2;
+    border-radius: $radius;
+    padding: 0.875rem $card-pad 0.875rem 2.5rem;
+    margin-top: 1rem;
+    max-width: none;
+  }
+
+  .sd-reset {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed $border;
+  }
+
+  button.sd-danger {
+    background-color: $red-bg;
+    border-color: transparent;
+    color: $red;
   }
 
   .sd-footer {
-    margin-top: 3rem;
-    color: $blog-muted;
+    margin-top: 2rem;
+    color: $dim;
+    font-size: 0.875rem;
+    line-height: 1.7;
+    max-width: 70ch;
   }
 }
