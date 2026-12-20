@@ -17,9 +17,9 @@
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
-    "@next/mdx": "^16.4.2",
-    "@opennextjs/cloudflare": "^1.17.1",
-    "next": "^16.4.2",
+    "@next/mdx": "^16.5.3",
+    "@opennextjs/cloudflare": "1.21.2",
+    "next": "16.5.3",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "rehype-highlight": "^7.0.2",
@@ -31,10 +31,10 @@
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "eslint": "^9",
-    "eslint-config-next": "^16.4.2",
+    "eslint-config-next": "^16.5.3",
     "sass": "^1.89.0",
     "typescript": "^5.8.3",
-    "wrangler": "^4.68.1"
+    "wrangler": "^4.176.0"
   },
   "overrides": {
     "next": {
