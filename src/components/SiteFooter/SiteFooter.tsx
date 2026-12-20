@@ -8,6 +8,7 @@ const SECTION_LINKS = [
   { label: 'Experience', href: '/#experience' },
   { label: 'Projects', href: '/#projects' },
   { label: 'Writing', href: '/blog' },
+  { label: 'System Design', href: '/system-design' },
   { label: 'Contact', href: '/#contact' },
 ]
 

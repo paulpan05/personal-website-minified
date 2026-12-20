@@ -51,7 +51,7 @@ test("APIs answer the shape contract with or without a database", async ({
 
 test("no horizontal overflow at mobile width", async ({ page }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
-	for (const route of ["/", "/blog", ...POST_ROUTES]) {
+	for (const route of ["/", "/blog", "/system-design", ...POST_ROUTES]) {
 		await page.goto(route);
 		const overflow = await page.evaluate(
 			() => document.documentElement.scrollWidth - window.innerWidth,
@@ -76,4 +76,29 @@ test("sitemap lastmod is the newest essay date, not the request time", async ({
 		expect(new Date(lastmod).getTime()).toBe(newest);
 	}
 	expect(Date.now() - newest).toBeGreaterThan(60_000);
+});
+
+// The private study tab must fail closed without Cloudflare Access
+// configured: page renders the setup notice (200, no study data), and the
+// API refuses unauthenticated reads/writes (401/503, never data).
+test("system design tab is private without Access", async ({ request, baseURL, page }) => {
+	const res = await request.get(`${baseURL}/system-design`);
+	expect(res.status()).toBe(200);
+	const html = await res.text();
+	expect(html).toContain("System Design Study");
+	expect(html).not.toContain("Today's queue");
+
+	const api = await request.get(`${baseURL}/api/system-design/state`);
+	expect([401, 503]).toContain(api.status());
+	const body = await api.json();
+	expect(body.error).toBeTruthy();
+	expect(body.topics).toBeUndefined();
+
+	const post = await request.post(`${baseURL}/api/system-design/state`, {
+		data: { type: "setSetting", key: "plan", value: "normal" },
+	});
+	expect([401, 503]).toContain(post.status());
+
+	await page.goto("/system-design");
+	await expect(page.getByRole("link", { name: "System Design" }).first()).toBeVisible();
 });
