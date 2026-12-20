@@ -32,6 +32,12 @@
 	"observability": {
 		"enabled": true
 	},
+	// Workers Builds must run the OpenNext build (produces .open-next/worker.js);
+	// plain `next build` does not. Pinned here because the dashboard
+	// Previews build command was not taking effect for preview builds.
+	"build": {
+		"command": "npx @opennextjs/cloudflare build"
+	},
 	// Cloudflare Access identifiers for the private /system-design tab
 	// (not secrets; kept in config so deploys don't overwrite dashboard vars).
 	"vars": {
