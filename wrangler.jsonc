@@ -31,5 +31,11 @@
 	],
 	"observability": {
 		"enabled": true
+	},
+	// Cloudflare Access identifiers for the private /system-design tab
+	// (not secrets; kept in config so deploys don't overwrite dashboard vars).
+	"vars": {
+		"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
+		"CF_ACCESS_AUD": "f259a2f9e19c59ea2f0d1de371e156b0543d6e66f21abd0a4aa92a9edb139568"
 	}
 }
