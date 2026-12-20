@@ -64,6 +64,15 @@
 		],
 		"images": {
 			"binding": "IMAGES"
-		}
+		},
+		// OpenNext requires the self-reference service binding at runtime;
+		// previews do not inherit it. A preview service binding calls the
+		// bound Worker's production deployment (platform limitation).
+		"services": [
+			{
+				"binding": "WORKER_SELF_REFERENCE",
+				"service": "personal-website"
+			}
+		]
 	}
 }
