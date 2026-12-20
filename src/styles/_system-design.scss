@@ -1,0 +1,72 @@
+@use 'tokens' as *;
+
+// Private /system-design study tab. Dark reading surface like the blog,
+// palette and typefaces only via tokens.
+.sd-page {
+  background: $blog-bg;
+  color: $blog-ink;
+  font-family: $font-body;
+  padding: 2rem 1rem 4rem;
+
+  > * {
+    max-width: 900px;
+    margin-inline: auto;
+  }
+
+  a {
+    color: $link-on-dark;
+    overflow-wrap: anywhere;
+  }
+
+  button,
+  select,
+  input,
+  textarea {
+    font: inherit;
+    max-width: 100%;
+  }
+
+  button {
+    cursor: pointer;
+    background: $paper;
+    color: $ink;
+    border: 1px solid $ink;
+    padding: 0.35rem 0.6rem;
+    text-align: left;
+  }
+
+  textarea {
+    display: block;
+    width: 100%;
+  }
+}
+
+.sd-study {
+  .sd-plan,
+  .sd-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    margin-block: 1rem;
+  }
+
+  .sd-tabs button {
+    font-family: $font-display;
+    padding: 0.5rem 0.75rem;
+
+    &.active {
+      outline: 2px solid $link-on-dark;
+    }
+  }
+
+  .sd-unit {
+    border-top: 1px solid $blog-table-border;
+    padding-block: 0.75rem;
+  }
+
+  .sd-footer {
+    margin-top: 3rem;
+    color: $blog-muted;
+  }
+}

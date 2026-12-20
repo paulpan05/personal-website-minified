@@ -8,6 +8,7 @@ const SECTION_LINKS = [
   { label: 'Experience', href: '/#experience' },
   { label: 'Projects', href: '/#projects' },
   { label: 'Writing', href: '/blog' },
+  { label: 'System Design', href: '/system-design' },
   { label: 'Contact', href: '/#contact' },
 ]
 
@@ -19,9 +20,9 @@ export default function SiteFooter() {
       </Link>
       <nav className="site-links" aria-label="Footer">
         {SECTION_LINKS.map((link) => (
-          <a key={link.href} href={link.href}>
+          <Link key={link.href} href={link.href}>
             {link.label}
-          </a>
+          </Link>
         ))}
       </nav>
       <section

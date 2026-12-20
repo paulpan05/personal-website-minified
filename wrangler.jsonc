@@ -31,5 +31,48 @@
 	],
 	"observability": {
 		"enabled": true
+	},
+	// Workers Builds must run the OpenNext build (produces .open-next/worker.js);
+	// plain `next build` does not. Pinned here because the dashboard
+	// Previews build command was not taking effect for preview builds.
+	"build": {
+		"command": "npx @opennextjs/cloudflare build"
+	},
+	// Cloudflare Access identifiers for the private /system-design tab
+	// (not secrets; kept in config so deploys don't overwrite dashboard vars).
+	"vars": {
+		"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
+		"CF_ACCESS_AUD": "f259a2f9e19c59ea2f0d1de371e156b0543d6e66f21abd0a4aa92a9edb139568"
+	},
+	// Workers Builds preview deployments (`wrangler preview`) require an
+	// explicit previews block mirroring the bindings the Worker uses.
+	// NOTE: preview intentionally shares the production D1 database
+	// (single-user site; the study API stays JWT-gated server-side).
+	// Split into a separate preview database if that ever changes.
+	"previews": {
+		"vars": {
+			"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
+			"CF_ACCESS_AUD": "f259a2f9e19c59ea2f0d1de371e156b0543d6e66f21abd0a4aa92a9edb139568"
+		},
+		"d1_databases": [
+			{
+				"binding": "DB",
+				"database_name": "personal-website-search",
+				"database_id": "5c4ceb28-03a9-4796-8099-a0904b58918c",
+				"migrations_dir": "migrations"
+			}
+		],
+		"images": {
+			"binding": "IMAGES"
+		},
+		// OpenNext requires the self-reference service binding at runtime;
+		// previews do not inherit it. A preview service binding calls the
+		// bound Worker's production deployment (platform limitation).
+		"services": [
+			{
+				"binding": "WORKER_SELF_REFERENCE",
+				"service": "personal-website"
+			}
+		]
 	}
 }

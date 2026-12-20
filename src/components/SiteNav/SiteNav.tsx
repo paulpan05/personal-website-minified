@@ -22,6 +22,7 @@ const NAV_LINKS: NavEntry[] = [
   { label: 'Experience', href: '/#experience', hash: '#experience' },
   { label: 'Projects', href: '/#projects', hash: '#projects' },
   { label: 'Writing', href: '/blog', pinned: true, isPage: true },
+  { label: 'System Design', href: '/system-design', isPage: true },
   { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
 ]
 
@@ -96,28 +97,36 @@ export default function SiteNav() {
     if (pathname !== '/') {
       return
     }
-    recomputeActive()
+    const frame = requestAnimationFrame(recomputeActive)
     window.addEventListener('scroll', recomputeActive, { passive: true })
     window.addEventListener('resize', recomputeActive)
     return () => {
+      cancelAnimationFrame(frame)
       window.removeEventListener('scroll', recomputeActive)
       window.removeEventListener('resize', recomputeActive)
     }
   }, [pathname, recomputeActive])
 
-  // Close the mobile menu on page navigation.
-  useEffect(() => {
+  // Close the mobile menu on page navigation (adjust state during render
+  // when the pathname changes, rather than in an effect).
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
     setMenuOpen(false)
-  }, [pathname])
+  }
 
   const onHome = pathname === '/'
   const writingActive =
     pathname === '/blog' || pathname.startsWith('/blog/')
+  const systemDesignActive =
+    pathname === '/system-design' || pathname.startsWith('/system-design/')
   const homeActive = onHome && activeHash === ''
 
   const renderLink = (link: NavEntry) => {
     const active = link.isPage
-      ? writingActive
+      ? link.href === '/system-design'
+        ? systemDesignActive
+        : writingActive
       : onHome && activeHash === link.hash
     return (
       <Link
