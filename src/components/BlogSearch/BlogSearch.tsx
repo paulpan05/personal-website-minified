@@ -143,6 +143,17 @@ export default function BlogSearch({
 
   const trimmed = query.trim()
   const filtering = trimmed !== '' || activeTags.length > 0
+  // Clearing the filter restores the server-rendered baseline: reset the
+  // fetched results during render (React's adjust-state-on-prop-change
+  // pattern) instead of synchronously inside the fetch effect below.
+  const [wasFiltering, setWasFiltering] = useState(filtering)
+  if (filtering !== wasFiltering) {
+    setWasFiltering(filtering)
+    if (!filtering) {
+      setResults(null)
+      setUnavailable(false)
+    }
+  }
   const initialPage = Math.max(
     1,
     Math.floor(Number(searchParams.get('page') ?? '1')) || 1,
@@ -158,8 +169,6 @@ export default function BlogSearch({
   // Debounced search/listing fetch; filter state mirrors into the URL.
   useEffect(() => {
     if (!filtering) {
-      setResults(null)
-      setUnavailable(false)
       return
     }
     // Read once per effect run (see isFirstRun comment), not inside the

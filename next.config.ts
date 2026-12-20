@@ -1,7 +1,5 @@
 import type { NextConfig } from "next";
 import createMDX from "@next/mdx";
-import remarkGfm from "remark-gfm";
-import rehypeHighlight from "rehype-highlight";
 
 const nextConfig: NextConfig = {
 	reactStrictMode: true,
@@ -31,8 +29,11 @@ const nextConfig: NextConfig = {
 
 const withMDX = createMDX({
 	options: {
-		remarkPlugins: [remarkGfm],
-		rehypePlugins: [rehypeHighlight],
+		// Plugin names as strings: Next 16 builds with Turbopack by
+		// default, and loader options must be serializable — imported
+		// plugin functions are not.
+		remarkPlugins: ["remark-gfm"],
+		rehypePlugins: ["rehype-highlight"],
 	},
 });
 

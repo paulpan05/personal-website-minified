@@ -1,7 +1,8 @@
-import { FlatCompat } from "@eslint/eslintrc";
+import nextCoreWebVitals from "eslint-config-next/core-web-vitals";
+import nextTypescript from "eslint-config-next/typescript";
 
-const compat = new FlatCompat({ baseDirectory: import.meta.dirname });
-
+// eslint-config-next 16 ships native flat configs; the old FlatCompat
+// extends ("next/core-web-vitals") breaks on its circular plugin graph.
 const config = [
 	{
 		ignores: [
@@ -13,7 +14,8 @@ const config = [
 			"cloudflare-env.d.ts",
 		],
 	},
-	...compat.extends("next/core-web-vitals", "next/typescript"),
+	...nextCoreWebVitals,
+	...nextTypescript,
 ];
 
 export default config;

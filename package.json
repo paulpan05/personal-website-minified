@@ -17,9 +17,9 @@
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
-    "@next/mdx": "^15.5.26",
+    "@next/mdx": "^16.4.2",
     "@opennextjs/cloudflare": "^1.17.1",
-    "next": "^15.3.5",
+    "next": "^16.4.2",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "rehype-highlight": "^7.0.2",
@@ -31,7 +31,7 @@
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "eslint": "^9",
-    "eslint-config-next": "^15.3.5",
+    "eslint-config-next": "^16.4.2",
     "sass": "^1.89.0",
     "typescript": "^5.8.3",
     "wrangler": "^4.68.1"

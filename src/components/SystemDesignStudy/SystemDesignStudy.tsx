@@ -51,6 +51,9 @@ export default function SystemDesignStudy() {
   const [error, setError] = useState('')
   const [search, setSearch] = useState('')
   const [openUnit, setOpenUnit] = useState<string | null>(null)
+  // Render-time "now" snapshot (finish projection, due cards); refreshed
+  // on every successful load so it never goes stale within a session.
+  const [now, setNow] = useState(() => Date.now())
 
   const load = useCallback(async () => {
     try {
@@ -58,6 +61,7 @@ export default function SystemDesignStudy() {
       const body = (await res.json()) as State & { error?: string }
       if (!res.ok) throw new Error(body.error ?? `request failed: ${res.status}`)
       setState(body as State)
+      setNow(Date.now())
       setError('')
     } catch (e) {
       setError(e instanceof Error ? e.message : 'progress unavailable')
@@ -65,7 +69,10 @@ export default function SystemDesignStudy() {
   }, [])
 
   useEffect(() => {
-    void load()
+    // Initial fetch on mount; load() only sets state after the request
+    // resolves, so deferring it out of the effect body is behavior-neutral.
+    const frame = requestAnimationFrame(() => void load())
+    return () => cancelAnimationFrame(frame)
   }, [load])
 
   const post = useCallback(
@@ -106,10 +113,10 @@ export default function SystemDesignStudy() {
     .filter((u) => !done(u.id))
     .reduce((sum, u) => sum + u.hours, 0)
   const finishWeeks = weeklyHours > 0 ? remainingHours / weeklyHours : 0
-  const finishDate = new Date(Date.now() + finishWeeks * 7 * 86400000)
+  const finishDate = new Date(now + finishWeeks * 7 * 86400000)
   const dueCards = CARDS.filter((c) => {
     const row = cardById.get(c.id)
-    return !row || new Date(row.due_at).getTime() <= Date.now()
+    return !row || new Date(row.due_at).getTime() <= now
   })
   const streak = useMemo(() => {
     const days = new Set((state?.activity ?? []).map((a) => a.day))
