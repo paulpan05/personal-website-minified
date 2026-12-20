@@ -45,8 +45,12 @@ OpenNext. Canonical origin: `https://paulpan.net`
 
 - Design tokens live in `src/styles/_tokens.scss` — reference them, never
   hardcode palette/typeface values.
-- Type voices: `$font-display` (monospace) for headings/nav/meta/code,
-  `$font-body` (system sans) for prose.
+- Type voices: `$font-ui` (Sora, via next/font in `layout.tsx`) for
+  headings/nav/controls/prose, `$font-meta` (IBM Plex Mono) for all
+  metadata — eyebrows, dates, tags, counts, badges — and code. Palette
+  tokens swap light/dark via `prefers-color-scheme` custom properties
+  in `_tokens.scss`; flat bordered cards and pill controls, no shadows
+  or decorative gradients (blueprint grid in page headers only).
 - Site chrome (`SiteNav`, `SiteFooter`, `BackToTop`) renders once in
   `src/app/layout.tsx`, not per page. `SiteNav` is a client component:
   active state is recomputed from every section's overlap with the viewport

@@ -133,8 +133,8 @@ export default function SystemDesignStudy() {
   if (error && !state) {
     return (
       <div className="sd-study">
-        <p role="alert">Progress unavailable: {error}</p>
-        <p>
+        <p role="alert" className="sd-alert">Progress unavailable: {error}</p>
+        <p className="sd-notice">
           This private tab needs Cloudflare Access configured and D1
           migration 0005 applied. See docs/system-design-study.md in the
           repo. No progress is shown rather than fabricated.
@@ -142,13 +142,13 @@ export default function SystemDesignStudy() {
       </div>
     )
   }
-  if (!state) return <div className="sd-study"><p>Loading your study progress…</p></div>
+  if (!state) return <div className="sd-study"><p className="sd-loading">Loading your study progress…</p></div>
 
   const nextUnits = planUnits.filter((u) => !done(u.id)).slice(0, 3)
 
   return (
     <div className="sd-study">
-      {error ? <p role="alert">{error}</p> : null}
+      {error ? <p role="alert" className="sd-alert">{error}</p> : null}
       <div className="sd-plan" aria-label="Study plan">
         <label>
           Plan{' '}
@@ -182,11 +182,26 @@ export default function SystemDesignStudy() {
             }
           />
         </label>
-        <span>
+        <span className="sd-plan-stats">
           {planDone}/{planUnits.length} plan units · {fullDone}/{UNITS.length} full
           curriculum · ~{remainingHours.toFixed(0)}h left · projected finish{' '}
           {finishDate.toISOString().slice(0, 10)}
           {targetDate ? ` · target ${targetDate}` : ''} · streak {streak}d
+        </span>
+        <span
+          className="sd-progress"
+          role="progressbar"
+          aria-label="Plan progress"
+          aria-valuemin={0}
+          aria-valuemax={planUnits.length}
+          aria-valuenow={planDone}
+        >
+          <span
+            className="sd-progress-fill"
+            style={{
+              width: `${planUnits.length ? (planDone / planUnits.length) * 100 : 0}%`,
+            }}
+          />
         </span>
       </div>
 
@@ -206,38 +221,40 @@ export default function SystemDesignStudy() {
       </nav>
 
       {tab === 'today' && (
-        <section>
+        <section className="sd-section">
           <h2>Today&apos;s queue</h2>
           {nextUnits.length === 0 ? <p>Plan complete. Deferred units remain below.</p> : null}
-          <ol>
+          <ol className="sd-queue">
             {nextUnits.map((u) => (
-              <li key={u.id}>
-                <button type="button" onClick={() => { setOpenUnit(u.id); setTab('learn') }}>
+              <li key={u.id} className="sd-queue-item">
+                <button type="button" className="sd-unit-link" onClick={() => { setOpenUnit(u.id); setTab('learn') }}>
                   {u.title}
                 </button>{' '}
-                — week {u.normalWeek}, ~{u.hours}h. {u.reading}
+                <span className="sd-unit-meta">
+                  — week {u.normalWeek}, ~{u.hours}h. {u.reading}
+                </span>
               </li>
             ))}
           </ol>
-          <p>{dueCards.length} flashcards due. One timed practice prompt per week on Normal; most days on Accelerated.</p>
+          <p className="sd-callout">{dueCards.length} flashcards due. One timed practice prompt per week on Normal; most days on Accelerated.</p>
           {plan === 'accelerated' && (
             <>
               <h3>Deferred on Accelerated ({deferred.length})</h3>
-              <ul>{deferred.map((u) => <li key={u.id}>{u.title}</li>)}</ul>
+              <ul className="sd-deferred">{deferred.map((u) => <li key={u.id}>{u.title}</li>)}</ul>
             </>
           )}
         </section>
       )}
 
       {tab === 'learn' && (
-        <section>
+        <section className="sd-section">
           <h2>Learn — vetted spine</h2>
           <p>
             Assigned reading from vetted materials only: peer-reviewed papers,
             canonical textbooks, university materials, RFCs, official docs.
             DDIA text is assigned, not reproduced.
           </p>
-          <label>
+          <label className="sd-search">
             Search units{' '}
             <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="load balancer" />
           </label>
@@ -249,12 +266,18 @@ export default function SystemDesignStudy() {
             const row = topicById.get(u.id)
             const open = openUnit === u.id
             return (
-              <article key={u.id} className="sd-unit">
+              <article
+                key={u.id}
+                className={`sd-unit${row?.status === 'done' ? ' sd-unit-done' : row?.status === 'in-progress' ? ' sd-unit-progress' : ''}${u.accelerated ? '' : ' sd-unit-deferred'}`}
+              >
                 <h3>
-                  <button type="button" onClick={() => setOpenUnit(open ? null : u.id)}>
+                  <span aria-hidden="true" className="sd-status-glyph">
+                    {row?.status === 'done' ? '✓' : row?.status === 'in-progress' ? '◐' : '○'}
+                  </span>{' '}
+                  <button type="button" className="sd-unit-link" onClick={() => setOpenUnit(open ? null : u.id)}>
                     {u.title}
                   </button>{' '}
-                  <small>
+                  <small className="sd-unit-meta">
                     {u.module} · week {u.normalWeek} · ~{u.hours}h
                     {u.accelerated ? ' · in Accelerated' : ' · deferred on Accelerated'}
                     {row?.status === 'done' ? ' · done' : ''}
@@ -289,21 +312,21 @@ export default function SystemDesignStudy() {
       {tab === 'reference' && <Reference />}
 
       {tab === 'checklist' && (
-        <section>
+        <section className="sd-section">
           <h2>Primer checklist</h2>
           <p>
             Coverage checklist only — not a source of truth. Checklist and
             practice prompts from The System Design Primer by Donne Martin,
             licensed CC BY 4.0.
           </p>
-          <ul>
+          <ul className="sd-checklist">
             {CHECKLIST.map((item) => {
               const unit = UNITS.find((u) => u.id === item.unitId)
               return (
                 <li key={item.topic}>
                   {item.topic} —{' '}
                   {unit ? (
-                    <button type="button" onClick={() => { setOpenUnit(unit.id); setTab('learn') }}>
+                    <button type="button" className="sd-unit-link" onClick={() => { setOpenUnit(unit.id); setTab('learn') }}>
                       covered by {unit.title}
                     </button>
                   ) : (
@@ -317,9 +340,10 @@ export default function SystemDesignStudy() {
         </section>
       )}
 
-      <div>
+      <div className="sd-reset">
         <button
           type="button"
+          className="sd-danger"
           onClick={() => {
             if (window.confirm('Delete all progress, notes, and history?')) {
               void post({ type: 'resetProgress' })
@@ -350,8 +374,8 @@ function UnitDetail({
   const unit = UNITS.find((u) => u.id === unitId)!
   const [note, setNote] = useState(row?.note ?? '')
   return (
-    <div>
-      <p><strong>Assigned reading:</strong> {unit.reading}</p>
+    <div className="sd-unit-detail">
+      <p className="sd-reading"><strong>Assigned reading:</strong> {unit.reading}</p>
       <h4>Key points</h4>
       <ul>{unit.notes.map((n) => <li key={n}>{n}</li>)}</ul>
       <h4>Trade-offs</h4>
@@ -366,6 +390,7 @@ function UnitDetail({
           </li>
         ))}
       </ul>
+      <div className="sd-unit-controls">
       <label>
         Status{' '}
         <select
@@ -391,12 +416,13 @@ function UnitDetail({
         />{' '}
         Bookmark
       </label>
-      <div>
+      </div>
+      <div className="sd-notes">
         <label>
           Notes{' '}
           <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={4} />
         </label>
-        <button type="button" onClick={() => void onSave({ note })}>Save note</button>
+        <button type="button" className="sd-primary" onClick={() => void onSave({ note })}>Save note</button>
       </div>
     </div>
   )
@@ -414,7 +440,7 @@ function Cards({
   const [index, setIndex] = useState(0)
   const [revealed, setRevealed] = useState(false)
   const card = due[index]
-  if (!card) return <section><h2>Cards</h2><p>Nothing due. {CARDS.length} cards in deck.</p></section>
+  if (!card) return <section className="sd-section"><h2>Cards</h2><p>Nothing due. {CARDS.length} cards in deck.</p></section>
   const grade = async (quality: number) => {
     const row = cardById.get(card.id)
     let ease = row?.ease ?? 2.5
@@ -441,18 +467,20 @@ function Cards({
     setIndex(0)
   }
   return (
-    <section>
+    <section className="sd-section">
       <h2>Cards — {due.length} due of {CARDS.length}</h2>
-      <p><strong>{card.front}</strong></p>
-      {revealed ? <p>{card.back}</p> : (
-        <button type="button" onClick={() => setRevealed(true)}>Reveal answer</button>
-      )}
+      <div className="sd-flashcard">
+        <p className="sd-card-front"><strong>{card.front}</strong></p>
+        {revealed ? <p className="sd-card-back">{card.back}</p> : (
+          <button type="button" className="sd-primary" onClick={() => setRevealed(true)}>Reveal answer</button>
+        )}
+      </div>
       {revealed && (
-        <div>
-          <button type="button" onClick={() => void grade(0)}>Again</button>{' '}
-          <button type="button" onClick={() => void grade(3)}>Hard</button>{' '}
-          <button type="button" onClick={() => void grade(4)}>Good</button>{' '}
-          <button type="button" onClick={() => void grade(5)}>Easy</button>
+        <div className="sd-grade-row">
+          <button type="button" className="sd-grade sd-grade-again" onClick={() => void grade(0)}>Again</button>{' '}
+          <button type="button" className="sd-grade" onClick={() => void grade(3)}>Hard</button>{' '}
+          <button type="button" className="sd-grade" onClick={() => void grade(4)}>Good</button>{' '}
+          <button type="button" className="sd-grade sd-grade-easy" onClick={() => void grade(5)}>Easy</button>
         </div>
       )}
     </section>
@@ -477,9 +505,9 @@ function Quiz({
     setScope(nextScope); setIndex(0); setPicked(null); setScore(0); setFinished(false)
   }
   return (
-    <section>
+    <section className="sd-section">
       <h2>Quiz — {QUIZ.length} questions</h2>
-      <label>
+      <label className="sd-search">
         Scope{' '}
         <select value={scope} onChange={(e) => reset(e.target.value)}>
           <option value="all">All units</option>
@@ -487,22 +515,29 @@ function Quiz({
         </select>
       </label>
       {finished || !q ? (
-        <p>Score {score}/{questions.length}. {attempts[0] ? `Last recorded: ${attempts[0].score}/${attempts[0].total}.` : ''}</p>
+        <p className="sd-callout">Score {score}/{questions.length}. {attempts[0] ? `Last recorded: ${attempts[0].score}/${attempts[0].total}.` : ''}</p>
       ) : (
-        <div>
-          <p>Question {index + 1}/{questions.length}: <strong>{q.question}</strong></p>
+        <div className="sd-quiz">
+          <p className="sd-quiz-question">Question {index + 1}/{questions.length}: <strong>{q.question}</strong></p>
+          <div className="sd-quiz-options">
           {q.options.map((option, i) => (
             <div key={option}>
-              <button type="button" disabled={picked !== null} onClick={() => {
-                setPicked(i)
-                if (i === q.correct) setScore((s) => s + 1)
-              }}>{option}</button>
+              <button
+                type="button"
+                className={`sd-quiz-option${picked !== null && i === q.correct ? ' sd-option-correct' : picked === i ? ' sd-option-wrong' : ''}`}
+                disabled={picked !== null}
+                onClick={() => {
+                  setPicked(i)
+                  if (i === q.correct) setScore((s) => s + 1)
+                }}
+              >{option}</button>
             </div>
           ))}
+          </div>
           {picked !== null && (
             <>
-              <p>{picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}</p>
-              <button type="button" onClick={async () => {
+              <p className={picked === q.correct ? 'sd-feedback sd-feedback-correct' : 'sd-feedback sd-feedback-wrong'}>{picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}</p>
+              <button type="button" className="sd-primary" onClick={async () => {
                 if (index + 1 >= questions.length) {
                   await post({ type: 'recordQuiz', scope, score, total: questions.length })
                   setFinished(true)
@@ -538,16 +573,16 @@ function Practice({
   }, [running])
   const prompt = PRACTICE.find((p) => p.id === openId)
   return (
-    <section>
+    <section className="sd-section">
       <h2>Practice — {PRACTICE.length} prompts</h2>
       <p>Outlines are design judgment assembled from cited building blocks, not reference answers. Scale figures are hypothetical assumptions.</p>
       {(['system', 'modern', 'oo'] as const).map((kind) => (
-        <div key={kind}>
+        <div key={kind} className="sd-practice-group">
           <h3>{kind === 'system' ? 'Primer system design' : kind === 'modern' ? 'Modern prompts' : 'Object-oriented'}</h3>
-          <ul>
+          <ul className="sd-practice-list">
             {PRACTICE.filter((p) => p.kind === kind).map((p) => (
-              <li key={p.id}>
-                <button type="button" onClick={() => {
+              <li key={p.id} className="sd-practice-item">
+                <button type="button" className="sd-unit-link" onClick={() => {
                   setOpenId(p.id); setNotes(''); setRevealed(false); setSeconds(0); setRunning(false)
                 }}>{p.title}</button> ({p.difficulty})
                 {sessions.some((s) => s.question_id === p.id) ? ' · attempted' : ''}
@@ -557,15 +592,15 @@ function Practice({
         </div>
       ))}
       {prompt && (
-        <article>
+        <article className="sd-practice-detail">
           <h3>{prompt.title}</h3>
           <p>Framework: 1) use cases, constraints, assumptions; 2) high-level design; 3) core components; 4) scale the design. Back-of-the-envelope first.</p>
           <h4>Clarifying questions</h4>
           <ul>{prompt.clarifying.map((c) => <li key={c}>{c}</li>)}</ul>
-          <p>Timer: {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}{' '}
+          <p className="sd-timer">Timer: {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}{' '}
             <button type="button" onClick={() => setRunning(!running)}>{running ? 'Pause' : 'Start'}</button>
           </p>
-          <label>Scratch notes <textarea value={notes} onChange={(e) => setNotes(e.target.value)} rows={8} /></label>
+          <label className="sd-notes">Scratch notes <textarea value={notes} onChange={(e) => setNotes(e.target.value)} rows={8} /></label>
           {revealed ? (
             <>
               <h4>Design-judgment outline</h4>
@@ -576,11 +611,11 @@ function Practice({
               ))}</ul>
             </>
           ) : (
-            <button type="button" onClick={() => setRevealed(true)}>Reveal outline</button>
+            <button type="button" className="sd-primary" onClick={() => setRevealed(true)}>Reveal outline</button>
           )}
-          <div>
+          <div className="sd-unit-controls">
             <label>Self-rating (1–5) <input type="number" min={1} max={5} value={rating} onChange={(e) => setRating(Number(e.target.value))} /></label>{' '}
-            <button type="button" onClick={() => void post({
+            <button type="button" className="sd-primary" onClick={() => void post({
               type: 'savePractice', questionId: prompt.id, notes, rating, durationSec: seconds,
             })}>Save session</button>
           </div>
@@ -598,15 +633,17 @@ function Reference() {
   const reqDay = dau * perUser
   const avgQps = reqDay / 86400
   return (
-    <section>
+    <section className="sd-section sd-reference">
       <h2>Reference</h2>
       <h3>Back-of-the-envelope estimator</h3>
       <p>Inputs are your hypothetical assumptions, not measured company figures.</p>
+      <div className="sd-estimator">
       <label>DAU <input type="number" value={dau} onChange={(e) => setDau(Number(e.target.value))} /></label>{' '}
       <label>Requests/user/day <input type="number" value={perUser} onChange={(e) => setPerUser(Number(e.target.value))} /></label>{' '}
       <label>Peak factor <input type="number" value={peak} onChange={(e) => setPeak(Number(e.target.value))} /></label>{' '}
       <label>Bytes/request <input type="number" value={bytes} onChange={(e) => setBytes(Number(e.target.value))} /></label>
-      <ul>
+      </div>
+      <ul className="sd-estimator-results">
         <li>{reqDay.toLocaleString()} requests/day</li>
         <li>{avgQps.toFixed(1)} average QPS · {(avgQps * peak).toFixed(1)} peak QPS</li>
         <li>{((reqDay * bytes) / 1e9).toFixed(2)} GB/day ingress at that size</li>
