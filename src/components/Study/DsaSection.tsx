@@ -1,9 +1,12 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import Link from 'next/link'
 import StudySection, {
+  useSectionState,
   type SectionContext,
 } from '@/components/Study/StudySection'
+import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import {
   DSA_EXERCISES,
   DSA_FLASHCARDS,
@@ -11,6 +14,7 @@ import {
   DSA_UNITS,
 } from '@/lib/dsa/content'
 import {
+  isJudgeLanguage,
   JUDGE_LANGUAGES,
   type DsaExercisePublic,
   type JudgeLanguage,
@@ -73,14 +77,12 @@ interface JudgeResult {
 }
 
 function Exercises({ ctx }: { ctx: SectionContext }) {
-  const [openId, setOpenId] = useState<string | null>(null)
   const solved = new Set(
     ctx.state.submissions
       .filter((s) => s.verdict === 'accepted')
       .map((s) => s.exercise_id),
   )
   const attempted = new Set(ctx.state.submissions.map((s) => s.exercise_id))
-  const exercise = DSA_EXERCISES.find((e) => e.id === openId)
   return (
     <section className="sd-section">
       <h2>
@@ -103,13 +105,12 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
                   <span aria-hidden="true" className="sd-status-glyph">
                     {solved.has(e.id) ? '✓' : attempted.has(e.id) ? '◐' : '○'}
                   </span>{' '}
-                  <button
-                    type="button"
+                  <Link
                     className="sd-unit-link"
-                    onClick={() => setOpenId(openId === e.id ? null : e.id)}
+                    href={`/study/dsa/practice/${e.id}`}
                   >
                     {e.title}
-                  </button>{' '}
+                  </Link>{' '}
                   ({e.difficulty})
                   {solved.has(e.id) ? ' · accepted' : attempted.has(e.id) ? ' · attempted' : ''}
                 </li>
@@ -118,8 +119,39 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
           </div>
         )
       })}
-      {exercise && <ExerciseDetail key={exercise.id} exercise={exercise} ctx={ctx} />}
     </section>
+  )
+}
+
+/** Standalone per-problem page body (/study/dsa/practice/[exerciseId]). */
+export function DsaProblem({ exerciseId }: { exerciseId: string }) {
+  const { ctx, error } = useSectionState('dsa')
+  const exercise = DSA_EXERCISES.find((e) => e.id === exerciseId)
+  if (!exercise) return null
+  const at = DSA_EXERCISES.indexOf(exercise)
+  const prev = DSA_EXERCISES[at - 1]
+  const next = DSA_EXERCISES[at + 1]
+  return (
+    <div className="sd-study">
+      <nav className="sd-problem-nav" aria-label="Problem navigation">
+        <Link href="/study/dsa?tab=practice">← All exercises</Link>
+        <span>
+          {prev && (
+            <Link href={`/study/dsa/practice/${prev.id}`}>← {prev.title}</Link>
+          )}{' '}
+          {next && (
+            <Link href={`/study/dsa/practice/${next.id}`}>{next.title} →</Link>
+          )}
+        </span>
+      </nav>
+      {error && !ctx ? (
+        <p role="alert" className="sd-alert">Progress unavailable: {error}</p>
+      ) : !ctx ? (
+        <p className="sd-loading">Loading your study progress…</p>
+      ) : (
+        <ExerciseDetail key={exercise.id} exercise={exercise} ctx={ctx} />
+      )}
+    </div>
   )
 }
 
@@ -130,8 +162,27 @@ function ExerciseDetail({
   exercise: DsaExercisePublic
   ctx: SectionContext
 }) {
-  const [language, setLanguage] = useState<JudgeLanguage>('cpp')
-  const [source, setSource] = useState(STARTERS.cpp)
+  const savedLanguage = ctx.state.settings['dsa.language']
+  const [language, setLanguage] = useState<JudgeLanguage>(() => {
+    const local =
+      typeof window === 'undefined'
+        ? null
+        : window.localStorage.getItem('study:dsa-language')
+    if (isJudgeLanguage(local)) return local
+    return isJudgeLanguage(savedLanguage) ? savedLanguage : 'cpp'
+  })
+  const draft = useDraft<{ source: string }>({
+    kind: 'dsa-code',
+    itemId: exercise.id,
+    language,
+    initial: { source: STARTERS[language] },
+  })
+  const source = draft.value.source
+  const setSource = (next: string) => draft.setValue({ source: next })
+  const headingRef = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    headingRef.current?.focus()
+  }, [])
   const [busy, setBusy] = useState(false)
   const [result, setResult] = useState<JudgeResult | null>(null)
   const [reference, setReference] = useState('')
@@ -196,7 +247,11 @@ function ExerciseDetail({
 
   return (
     <article className="sd-practice-detail">
-      <h3>{exercise.title}</h3>
+      <h2 ref={headingRef} tabIndex={-1}>{exercise.title}</h2>
+      <p className="sd-unit-meta">
+        {exercise.difficulty} ·{' '}
+        <span role="status">{draftStatusLabel(draft.status)}</span>
+      </p>
       <p>{exercise.statement}</p>
       <p><strong>Input:</strong> {exercise.inputFormat}</p>
       <p><strong>Output:</strong> {exercise.outputFormat}</p>
@@ -231,10 +286,15 @@ function ExerciseDetail({
             value={language}
             onChange={(e) => {
               const next = e.target.value as JudgeLanguage
+              // Drafts are per language: switching loads that
+              // language's draft (or its starter), never carries code.
               setLanguage(next)
-              if (Object.values(STARTERS).includes(source)) {
-                setSource(STARTERS[next])
-              }
+              window.localStorage.setItem('study:dsa-language', next)
+              void ctx.post({
+                type: 'setSetting',
+                key: 'dsa.language',
+                value: next,
+              })
             }}
           >
             {JUDGE_LANGUAGES.map((l) => (

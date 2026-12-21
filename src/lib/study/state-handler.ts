@@ -48,7 +48,7 @@ function dbError(): Response {
   return Response.json(
     {
       error:
-        'study unavailable: database error (migrations 0005-0007 applied?)',
+        'study unavailable: database error (migrations 0005-0008 applied?)',
     },
     { status: 503 },
   )
@@ -392,6 +392,26 @@ export async function handleStatePost(
           )
         }
         await db.batch(statements)
+        // Drafts for this section go too; fail-soft pre-0008.
+        try {
+          if (section === 'dsa') {
+            await db
+              .prepare(
+                "DELETE FROM study_drafts WHERE user_id = ?1 AND (kind = 'dsa-code' OR (kind = 'unit-note' AND item_id LIKE 'dsa:%'))",
+              )
+              .bind(uid)
+              .run()
+          } else {
+            await db
+              .prepare(
+                "DELETE FROM study_drafts WHERE user_id = ?1 AND (kind = 'sd-rubric' OR (kind = 'unit-note' AND item_id LIKE 'system-design:%'))",
+              )
+              .bind(uid)
+              .run()
+          }
+        } catch {
+          // study_drafts may not exist yet (migration 0008 pending).
+        }
         break
       }
       default:

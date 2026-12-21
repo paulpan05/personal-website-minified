@@ -1,9 +1,12 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import Link from 'next/link'
 import StudySection, {
+  useSectionState,
   type SectionContext,
 } from '@/components/Study/StudySection'
+import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '@/lib/system-design/content'
 import { SD_RUBRICS } from '@/lib/system-design/rubrics'
 import {
@@ -84,8 +87,6 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
 }
 
 function Practice({ ctx }: { ctx: SectionContext }) {
-  const [openId, setOpenId] = useState<string | null>(null)
-  const prompt = PRACTICE.find((p) => p.id === openId)
   const bestByPrompt = new Map<string, number>()
   for (const a of ctx.state.rubricAttempts) {
     const pct = a.total_points ? a.score / a.total_points : 0
@@ -115,13 +116,12 @@ function Practice({ ctx }: { ctx: SectionContext }) {
           <ul className="sd-practice-list">
             {PRACTICE.filter((p) => p.kind === kind).map((p) => (
               <li key={p.id} className="sd-practice-item">
-                <button
-                  type="button"
+                <Link
                   className="sd-unit-link"
-                  onClick={() => setOpenId(openId === p.id ? null : p.id)}
+                  href={`/study/system-design/practice/${p.id}`}
                 >
                   {p.title}
-                </button>{' '}
+                </Link>{' '}
                 ({p.difficulty})
                 {bestByPrompt.has(p.id)
                   ? ` · best rubric ${Math.round((bestByPrompt.get(p.id) ?? 0) * 100)}%`
@@ -133,8 +133,43 @@ function Practice({ ctx }: { ctx: SectionContext }) {
           </ul>
         </div>
       ))}
-      {prompt && <RubricAttempt key={prompt.id} promptId={prompt.id} ctx={ctx} />}
     </section>
+  )
+}
+
+/** Standalone per-problem page body (/study/system-design/practice/[promptId]). */
+export function SdProblem({ promptId }: { promptId: string }) {
+  const { ctx, error } = useSectionState('system-design')
+  const prompt = PRACTICE.find((p) => p.id === promptId)
+  if (!prompt) return null
+  const at = PRACTICE.indexOf(prompt)
+  const prev = PRACTICE[at - 1]
+  const next = PRACTICE[at + 1]
+  return (
+    <div className="sd-study">
+      <nav className="sd-problem-nav" aria-label="Problem navigation">
+        <Link href="/study/system-design?tab=practice">← All prompts</Link>
+        <span>
+          {prev && (
+            <Link href={`/study/system-design/practice/${prev.id}`}>
+              ← {prev.title}
+            </Link>
+          )}{' '}
+          {next && (
+            <Link href={`/study/system-design/practice/${next.id}`}>
+              {next.title} →
+            </Link>
+          )}
+        </span>
+      </nav>
+      {error && !ctx ? (
+        <p role="alert" className="sd-alert">Progress unavailable: {error}</p>
+      ) : !ctx ? (
+        <p className="sd-loading">Loading your study progress…</p>
+      ) : (
+        <RubricAttempt key={prompt.id} promptId={prompt.id} ctx={ctx} />
+      )}
+    </div>
   )
 }
 
@@ -147,9 +182,37 @@ function RubricAttempt({
 }) {
   const prompt = PRACTICE.find((p) => p.id === promptId)!
   const rubric = SD_RUBRICS.find((r) => r.promptId === promptId)
-  const [answers, setAnswers] = useState<Partial<Record<RubricSection, string>>>({})
-  const [checked, setChecked] = useState<Set<string>>(new Set())
-  const [revealed, setRevealed] = useState(false)
+  const draft = useDraft<{
+    answers: Partial<Record<RubricSection, string>>
+    checked: string[]
+    revealed: boolean
+  }>({
+    kind: 'sd-rubric',
+    itemId: promptId,
+    initial: { answers: {}, checked: [], revealed: false },
+  })
+  const answers = draft.value.answers
+  const checked = new Set(draft.value.checked)
+  const revealed = draft.value.revealed
+  const setAnswers = (
+    next:
+      | Partial<Record<RubricSection, string>>
+      | ((
+          prev: Partial<Record<RubricSection, string>>,
+        ) => Partial<Record<RubricSection, string>>),
+  ) =>
+    draft.setValue((prev) => ({
+      ...prev,
+      answers: typeof next === 'function' ? next(prev.answers) : next,
+    }))
+  const setChecked = (next: Set<string>) =>
+    draft.setValue((prev) => ({ ...prev, checked: [...next] }))
+  const setRevealed = (next: boolean) =>
+    draft.setValue((prev) => ({ ...prev, revealed: next }))
+  const headingRef = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    headingRef.current?.focus()
+  }, [])
   const [saved, setSaved] = useState(false)
   const [seconds, setSeconds] = useState(0)
   const [running, setRunning] = useState(false)
@@ -169,7 +232,11 @@ function RubricAttempt({
 
   return (
     <article className="sd-practice-detail">
-      <h3>{prompt.title}</h3>
+      <h2 ref={headingRef} tabIndex={-1}>{prompt.title}</h2>
+      <p className="sd-unit-meta">
+        {prompt.difficulty} ·{' '}
+        <span role="status">{draftStatusLabel(draft.status)}</span>
+      </p>
       <h4>Clarifying questions</h4>
       <ul>{prompt.clarifying.map((c) => <li key={c}>{c}</li>)}</ul>
       <p className="sd-timer">
@@ -219,14 +286,12 @@ function RubricAttempt({
                     <input
                       type="checkbox"
                       checked={checked.has(c.id)}
-                      onChange={(e) =>
-                        setChecked((prev) => {
-                          const next = new Set(prev)
-                          if (e.target.checked) next.add(c.id)
-                          else next.delete(c.id)
-                          return next
-                        })
-                      }
+                      onChange={(e) => {
+                        const next = new Set(checked)
+                        if (e.target.checked) next.add(c.id)
+                        else next.delete(c.id)
+                        setChecked(next)
+                      }}
                     />{' '}
                     <span>
                       <strong>{c.criterion}</strong> ({c.points} pts)

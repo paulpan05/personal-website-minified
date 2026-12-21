@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
 import SystemDesignSection from '@/components/Study/SystemDesignSection'
 import { SITE_NAME } from '@/lib/site'
@@ -22,7 +23,7 @@ export default function SystemDesignStudyPage() {
         </p>
       }
     >
-      <SystemDesignSection />
+      <Suspense fallback={<p>Loading…</p>}><SystemDesignSection /></Suspense>
     </StudyGate>
   )
 }
