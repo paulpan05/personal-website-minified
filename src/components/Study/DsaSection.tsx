@@ -54,7 +54,10 @@ export default function DsaSection() {
         <p>
           Assigned reading from vetted materials only: CLRS and Sedgewick
           &amp; Wayne by chapter/section, MIT 6.006/6.046 course materials,
-          and canonical papers. Textbook text is assigned, not reproduced.
+          and canonical papers. Textbook text is assigned, not reproduced.{' '}
+          Standard-library depth lives in the{' '}
+          <Link href="/study/library">Language Library</Link> (per-language
+          videos + reference tables).
         </p>
       }
       todayPracticeNote="Solve judged exercises from the current unit; hidden tests run server-side in the judge container."

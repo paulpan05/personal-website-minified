@@ -16,6 +16,7 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/study",
 		"/study/system-design",
 		"/study/dsa",
+		"/study/library",
 		"/study/dsa/practice/dsa-ex-doubling-ledger",
 		"/study/system-design/practice/pastebin",
 	]) {
@@ -35,6 +36,7 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		["/study", "Study"],
 		["/study/system-design", "System Design Study"],
 		["/study/dsa", "Data Structures"],
+		["/study/library", "Language Library"],
 		["/study/dsa/practice/dsa-ex-doubling-ledger", "Data Structures"],
 		["/study/system-design/practice/pastebin", "System Design Study"],
 	] as const) {
@@ -74,6 +76,8 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		"/api/study/history?type=rubric&id=1",
 		"/api/study/lecture/system-design/ddia-tradeoffs/short.mp4",
 		"/api/study/lecture/dsa/complexity-amortized/deep.vtt",
+		"/api/study/library/heaps-priority-queues/cpp/short.mp4",
+		"/api/study/library/heaps-priority-queues/rust/short.mp4",
 	]) {
 		const api = await request.get(`${baseURL}${apiRoute}`);
 		expect([401, 503], apiRoute).toContain(api.status());
