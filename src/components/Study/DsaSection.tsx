@@ -9,6 +9,7 @@ import StudySection, {
 } from '@/components/Study/StudySection'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { diffTokens, sourceHash } from '@/lib/study/judge-diff'
+import { draftStorageKey } from '@/lib/study/draft-logic'
 import {
   DSA_EXERCISES,
   DSA_FLASHCARDS,
@@ -263,6 +264,24 @@ interface CodeDraft {
   hintAttempts?: number
 }
 
+interface SubmissionDetailView {
+  id: number
+  exercise_id: string
+  language: string
+  source: string
+  sourceTruncated?: boolean
+  verdict: string
+  tests_passed: number
+  tests_total: number
+  runtime_ms: number
+  created_at: string
+  detail: {
+    results: Array<Record<string, unknown>>
+    firstFailure: Record<string, unknown> | null
+    compileOutput: string
+  }
+}
+
 function ExerciseDetail({
   exercise,
   ctx,
@@ -323,6 +342,11 @@ function ExerciseDetail({
   const [referenceError, setReferenceError] = useState('')
   const [confirmReference, setConfirmReference] = useState(false)
   const [copied, setCopied] = useState(false)
+  const [submissionDetail, setSubmissionDetail] = useState<SubmissionDetailView | null>(null)
+  const [detailError, setDetailError] = useState('')
+  const [detailLoadingId, setDetailLoadingId] = useState<number | null>(null)
+  const [confirmRestore, setConfirmRestore] = useState(false)
+  const [copiedDetail, setCopiedDetail] = useState(false)
   const [fontSize, setFontSize] = useState(() => {
     if (typeof window === 'undefined') return 15
     const saved = Number(window.localStorage.getItem('study:editor-font'))
@@ -447,6 +471,82 @@ function ExerciseDetail({
       setTimeout(() => setCopied(false), 2000)
     } catch {
       setCopied(false)
+    }
+  }
+
+  const openSubmission = async (id: number) => {
+    if (submissionDetail?.id === id) {
+      setSubmissionDetail(null)
+      return
+    }
+    setDetailLoadingId(id)
+    setDetailError('')
+    setConfirmRestore(false)
+    try {
+      const res = await fetch(`/api/study/history?type=submission&id=${id}`)
+      const body = (await res.json().catch(() => ({}))) as {
+        submission?: SubmissionDetailView
+        error?: string
+      }
+      if (!res.ok || !body.submission) {
+        setDetailError(body.error ?? `request failed: ${res.status}`)
+        return
+      }
+      setSubmissionDetail(body.submission)
+    } catch {
+      setDetailError('Could not load that submission. Retry.')
+    } finally {
+      setDetailLoadingId(null)
+    }
+  }
+
+  const restoreSubmission = () => {
+    if (!submissionDetail) return
+    const detailLanguage = isJudgeLanguage(submissionDetail.language)
+      ? submissionDetail.language
+      : language
+    setConfirmRestore(false)
+    if (detailLanguage === language) {
+      draft.setValue((prev) => ({ ...prev, source: submissionDetail.source }))
+      return
+    }
+    // Cross-language: write that language's draft record first so the
+    // draft hook hydrates it on switch, and sync it to D1.
+    const record = {
+      payload: { source: submissionDetail.source, hintsRevealed: hintsRevealed },
+      updatedAt: new Date().toISOString(),
+    }
+    try {
+      window.localStorage.setItem(
+        draftStorageKey('dsa-code', exercise.id, detailLanguage),
+        JSON.stringify(record),
+      )
+    } catch {
+      // D1 sync below still runs.
+    }
+    void fetch('/api/study/drafts', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        kind: 'dsa-code',
+        itemId: exercise.id,
+        language: detailLanguage,
+        payload: record.payload,
+        updatedAt: record.updatedAt,
+      }),
+    }).catch(() => undefined)
+    setLanguage(detailLanguage)
+    window.localStorage.setItem('study:dsa-language', detailLanguage)
+  }
+
+  const copyDetail = async () => {
+    if (!submissionDetail) return
+    try {
+      await navigator.clipboard.writeText(submissionDetail.source)
+      setCopiedDetail(true)
+      setTimeout(() => setCopiedDetail(false), 2000)
+    } catch {
+      setCopiedDetail(false)
     }
   }
 
@@ -664,17 +764,100 @@ function ExerciseDetail({
         </div>
       )}
       {history.length > 0 && (
-        <>
+        <div className="sd-history">
           <h4>Your submissions</h4>
-          <ul className="sd-verdict-tests">
-            {history.slice(0, 10).map((s) => (
+          <ul className="sd-history-list">
+            {history.slice(0, 20).map((s) => (
               <li key={s.id}>
-                {s.created_at.slice(0, 16).replace('T', ' ')} · {s.language} ·{' '}
-                {s.verdict} · {s.tests_passed}/{s.tests_total} · {s.runtime_ms} ms
+                <button
+                  type="button"
+                  className="sd-history-item"
+                  aria-expanded={submissionDetail?.id === s.id}
+                  onClick={() => void openSubmission(s.id)}
+                >
+                  <span aria-hidden="true">{s.verdict === 'accepted' ? '✓' : '✗'}</span>{' '}
+                  {s.created_at.slice(0, 16).replace('T', ' ')} · {s.language} ·{' '}
+                  {s.verdict} · {s.tests_passed}/{s.tests_total} · {s.runtime_ms} ms
+                  {detailLoadingId === s.id ? ' · loading…' : ''}
+                </button>
               </li>
             ))}
           </ul>
-        </>
+          {detailError && <p role="alert" className="sd-alert">{detailError}</p>}
+          {submissionDetail && (
+            <div className="sd-history-detail">
+              <h5>
+                Submission {submissionDetail.created_at.slice(0, 16).replace('T', ' ')}{' '}
+                · {submissionDetail.language} · {submissionDetail.verdict} ·{' '}
+                {submissionDetail.tests_passed}/{submissionDetail.tests_total} ·{' '}
+                {submissionDetail.runtime_ms} ms
+              </h5>
+              <div className="sd-unit-controls">
+                <button type="button" onClick={() => void copyDetail()}>
+                  {copiedDetail ? 'Copied ✓' : 'Copy source'}
+                </button>{' '}
+                {!confirmRestore ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const differs =
+                        submissionDetail.source !== source &&
+                        source.trim() !== STARTERS[language].trim()
+                      if (differs || submissionDetail.language !== language) {
+                        setConfirmRestore(true)
+                      } else {
+                        restoreSubmission()
+                      }
+                    }}
+                  >
+                    Restore to editor
+                  </button>
+                ) : (
+                  <span role="alertdialog" aria-label="Confirm restore">
+                    Replace the current {language} draft
+                    {submissionDetail.language !== language
+                      ? ` and switch to ${submissionDetail.language}`
+                      : ''}
+                    ?{' '}
+                    <button type="button" className="sd-primary" onClick={restoreSubmission}>
+                      Yes, restore
+                    </button>{' '}
+                    <button type="button" onClick={() => setConfirmRestore(false)}>
+                      Keep current draft
+                    </button>
+                  </span>
+                )}
+              </div>
+              {submissionDetail.sourceTruncated && (
+                <p className="sd-notice">Source truncated for display.</p>
+              )}
+              <ReferenceCode
+                language={
+                  isJudgeLanguage(submissionDetail.language)
+                    ? submissionDetail.language
+                    : 'cpp'
+                }
+                code={submissionDetail.source}
+              />
+              <JudgeResultView
+                result={{
+                  mode: 'submit',
+                  verdict: submissionDetail.verdict,
+                  testsPassed: submissionDetail.tests_passed,
+                  testsTotal: submissionDetail.tests_total,
+                  runtimeMs: submissionDetail.runtime_ms,
+                  compileOutput: submissionDetail.detail.compileOutput || undefined,
+                  results: submissionDetail.detail.results as JudgeResult['results'],
+                  firstFailure: submissionDetail.detail.firstFailure as FirstFailure | null,
+                  snapshotHash: sourceHash(submissionDetail.source),
+                  snapshotLanguage: isJudgeLanguage(submissionDetail.language)
+                    ? submissionDetail.language
+                    : language,
+                }}
+              />
+            </div>
+          )}
+        </div>
       )}
       <h4>Sources</h4>
       <ul>

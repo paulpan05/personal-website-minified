@@ -1088,3 +1088,126 @@
 .sd-verdict h5 {
   margin: 0.875rem 0 0.375rem;
 }
+
+// ---- History detail + rubric stages (fix PR 3) ----
+.sd-history {
+  margin-top: 1.5rem;
+  border-top: 1px solid $border;
+  padding-top: 0.75rem;
+}
+
+.sd-history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0;
+
+  li {
+    margin: 0.25rem 0;
+  }
+}
+
+.sd-history-item {
+  font-family: $font-meta;
+  font-size: 0.875rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.sd-history-detail {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background-color: $surface;
+  padding: 0.875rem $card-pad;
+  margin-top: 0.75rem;
+}
+
+.sd-history-answer {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.sd-history-criteria {
+  font-size: 0.9375rem;
+  color: $dim;
+}
+
+.sd-rubric-stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.sd-stage {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border: 1px dashed $border;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  color: $dim;
+}
+
+.sd-stage-current {
+  border-style: solid;
+  border-color: $accent;
+  background-color: $accent;
+  color: $on-accent;
+}
+
+.sd-completeness,
+.sd-section-count {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+  font-weight: 400;
+}
+
+.sd-section-filled {
+  color: $teal;
+}
+
+.sd-timer-over {
+  color: $red;
+  font-weight: 700;
+}
+
+.sd-timer-note {
+  color: $dim;
+  font-size: 0.9375rem;
+}
+
+.sd-your-answer {
+  background-color: $surface2;
+  border-radius: $radius-sm;
+  padding: 0.625rem 1rem;
+  margin: 0.5rem 0;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+.sd-score-bar {
+  position: sticky;
+  bottom: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  align-items: center;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background-color: $surface;
+  padding: 0.75rem $card-pad;
+  margin-top: 1rem;
+}
+
+.sd-save-note {
+  color: $teal;
+}
