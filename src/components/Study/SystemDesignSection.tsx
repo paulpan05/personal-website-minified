@@ -10,10 +10,22 @@ import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '@/lib/system-design/content'
 import { SD_RUBRICS } from '@/lib/system-design/rubrics'
 import {
+  ANSWER_SECTIONS,
+  ANSWER_SECTION_LABELS,
   RUBRIC_SECTIONS,
   RUBRIC_SECTION_LABELS,
-  type RubricSection,
+  type AnswerSection,
 } from '@/lib/study/types'
+import {
+  attemptTrend,
+  defaultTargetMinutes,
+  nextRubricStage,
+  normalizeRubricStage,
+  rubricSignature,
+  trendLabel,
+  wordCount,
+  type RubricStage,
+} from '@/lib/study/history-logic'
 
 export default function SystemDesignSection() {
   return (
@@ -87,22 +99,15 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
 }
 
 function Practice({ ctx }: { ctx: SectionContext }) {
-  const bestByPrompt = new Map<string, number>()
-  for (const a of ctx.state.rubricAttempts) {
-    const pct = a.total_points ? a.score / a.total_points : 0
-    if (pct > (bestByPrompt.get(a.prompt_id) ?? -1)) {
-      bestByPrompt.set(a.prompt_id, pct)
-    }
-  }
   return (
     <section className="sd-section">
       <h2>Practice — {PRACTICE.length} prompts, rubric-judged</h2>
       <p>
-        Write a structured answer, then judge it against the rubric:
-        check each criterion your answer genuinely satisfies, compare with
-        the model answer, and save the attempt. Rubrics and model answers
-        are original synthesis from the cited vetted sources. AI grading
-        is not configured; self-scoring is the judge.
+        Write a structured answer, reveal the rubric and self-judge,
+        then compare with the model answer and save the attempt. Every
+        save is a new versioned attempt; history stays reviewable on
+        each prompt page. Rubrics and model answers are original
+        synthesis from the cited vetted sources.
       </p>
       {(['system', 'modern', 'oo'] as const).map((kind) => (
         <div key={kind} className="sd-practice-group">
@@ -114,22 +119,29 @@ function Practice({ ctx }: { ctx: SectionContext }) {
                 : 'Object-oriented'}
           </h3>
           <ul className="sd-practice-list">
-            {PRACTICE.filter((p) => p.kind === kind).map((p) => (
-              <li key={p.id} className="sd-practice-item">
-                <Link
-                  className="sd-unit-link"
-                  href={`/study/system-design/practice/${p.id}`}
-                >
-                  {p.title}
-                </Link>{' '}
-                ({p.difficulty})
-                {bestByPrompt.has(p.id)
-                  ? ` · best rubric ${Math.round((bestByPrompt.get(p.id) ?? 0) * 100)}%`
-                  : ctx.state.practiceSessions.some((s) => s.question_id === p.id)
-                    ? ' · attempted'
-                    : ''}
-              </li>
-            ))}
+            {PRACTICE.filter((p) => p.kind === kind).map((p) => {
+              const trend = trendLabel(
+                attemptTrend(
+                  ctx.state.rubricAttempts.filter((a) => a.prompt_id === p.id),
+                ),
+              )
+              return (
+                <li key={p.id} className="sd-practice-item">
+                  <Link
+                    className="sd-unit-link"
+                    href={`/study/system-design/practice/${p.id}`}
+                  >
+                    {p.title}
+                  </Link>{' '}
+                  ({p.difficulty})
+                  {trend
+                    ? ` · ${trend}`
+                    : ctx.state.practiceSessions.some((s) => s.question_id === p.id)
+                      ? ' · attempted'
+                      : ''}
+                </li>
+              )
+            })}
           </ul>
         </div>
       ))}
@@ -173,6 +185,36 @@ export function SdProblem({ promptId }: { promptId: string }) {
   )
 }
 
+interface RubricDraft {
+  answers: Partial<Record<AnswerSection, string>>
+  checked: string[]
+  stage?: RubricStage
+  /** Legacy pre-PR3 field; normalizeRubricStage migrates it. */
+  revealed?: boolean
+  elapsedSec?: number
+  runningSince?: number | null
+  started?: boolean
+  targetMin?: number
+  lastSavedSignature?: string
+}
+
+interface AttemptDetailView {
+  id: number
+  prompt_id: string
+  answers: Record<string, string>
+  checkedCriteria: string[]
+  score: number
+  total_points: number
+  duration_sec: number
+  created_at: string
+}
+
+const STAGE_LABELS: Record<RubricStage, string> = {
+  write: '1 · Write',
+  rubric: '2 · Self-judge',
+  model: '3 · Compare',
+}
+
 function RubricAttempt({
   promptId,
   ctx,
@@ -182,53 +224,177 @@ function RubricAttempt({
 }) {
   const prompt = PRACTICE.find((p) => p.id === promptId)!
   const rubric = SD_RUBRICS.find((r) => r.promptId === promptId)
-  const draft = useDraft<{
-    answers: Partial<Record<RubricSection, string>>
-    checked: string[]
-    revealed: boolean
-  }>({
+  const draft = useDraft<RubricDraft>({
     kind: 'sd-rubric',
     itemId: promptId,
-    initial: { answers: {}, checked: [], revealed: false },
+    initial: {
+      answers: {},
+      checked: [],
+      stage: 'write',
+      elapsedSec: 0,
+      runningSince: null,
+      started: false,
+      targetMin: defaultTargetMinutes(prompt.kind),
+    },
   })
-  const answers = draft.value.answers
-  const checked = new Set(draft.value.checked)
-  const revealed = draft.value.revealed
-  const setAnswers = (
-    next:
-      | Partial<Record<RubricSection, string>>
-      | ((
-          prev: Partial<Record<RubricSection, string>>,
-        ) => Partial<Record<RubricSection, string>>),
-  ) =>
-    draft.setValue((prev) => ({
-      ...prev,
-      answers: typeof next === 'function' ? next(prev.answers) : next,
-    }))
-  const setChecked = (next: Set<string>) =>
-    draft.setValue((prev) => ({ ...prev, checked: [...next] }))
-  const setRevealed = (next: boolean) =>
-    draft.setValue((prev) => ({ ...prev, revealed: next }))
+  const value = draft.value
+  const answers = value.answers ?? {}
+  const checked = new Set(value.checked ?? [])
+  const stage = normalizeRubricStage(value)
+  const targetMin = value.targetMin ?? defaultTargetMinutes(prompt.kind)
+  const patch = (next: Partial<RubricDraft>) =>
+    draft.setValue((prev) => ({ ...prev, ...next }))
+
   const headingRef = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
     headingRef.current?.focus()
   }, [])
-  const [saved, setSaved] = useState(false)
-  const [seconds, setSeconds] = useState(0)
-  const [running, setRunning] = useState(false)
-  const timer = useRef<ReturnType<typeof setInterval> | null>(null)
+
+  // Timer lives in the draft: elapsedSec + runningSince survive
+  // navigation/reload. Auto-starts on first edit.
+  const [nowMs, setNowMs] = useState(() => Date.now())
+  const running = value.runningSince != null
   useEffect(() => {
-    if (running) timer.current = setInterval(() => setSeconds((s) => s + 1), 1000)
-    return () => {
-      if (timer.current) clearInterval(timer.current)
-    }
+    if (!running) return
+    const timer = setInterval(() => setNowMs(Date.now()), 1000)
+    return () => clearInterval(timer)
   }, [running])
+  const seconds =
+    (value.elapsedSec ?? 0) +
+    (value.runningSince
+      ? Math.max(0, Math.floor((nowMs - value.runningSince) / 1000))
+      : 0)
+  const overTarget = seconds > targetMin * 60
+
+  const setAnswer = (section: AnswerSection, text: string) => {
+    draft.setValue((prev) => ({
+      ...prev,
+      answers: { ...prev.answers, [section]: text },
+      ...(prev.started
+        ? {}
+        : { started: true, runningSince: prev.runningSince ?? Date.now() }),
+    }))
+  }
+  const toggleTimer = () => {
+    if (running) {
+      patch({
+        elapsedSec: seconds,
+        runningSince: null,
+        started: true,
+      })
+    } else {
+      patch({ runningSince: Date.now(), started: true })
+    }
+  }
 
   const score = rubric
     ? rubric.criteria
         .filter((c) => checked.has(c.id))
         .reduce((sum, c) => sum + c.points, 0)
     : 0
+  const signature = rubricSignature(answers, [...checked])
+  const dirty = signature !== (value.lastSavedSignature ?? '')
+  const [saving, setSaving] = useState(false)
+  const [saveNote, setSaveNote] = useState('')
+  const [confirmReset, setConfirmReset] = useState(false)
+
+  const save = async () => {
+    if (!rubric || saving) return
+    setSaving(true)
+    setSaveNote('')
+    const okSave = await ctx.post({
+      type: 'saveRubricAttempt',
+      promptId,
+      answers,
+      checkedCriteria: [...checked],
+      durationSec: seconds,
+    })
+    setSaving(false)
+    if (okSave) {
+      // Saving again after edits creates a new attempt version; the
+      // button re-enables as soon as the signature changes.
+      patch({ lastSavedSignature: signature })
+      setSaveNote('Attempt saved ✓ — edit anything and save again for a new version.')
+    } else {
+      setSaveNote('Save failed; your draft is intact. Retry.')
+    }
+  }
+
+  const startNewAttempt = () => {
+    setConfirmReset(false)
+    setSaveNote('')
+    draft.setValue({
+      answers: {},
+      checked: [],
+      stage: 'write',
+      elapsedSec: 0,
+      runningSince: null,
+      started: false,
+      targetMin,
+      lastSavedSignature: '',
+    })
+  }
+
+  // Attempt history detail.
+  const attempts = ctx.state.rubricAttempts.filter((a) => a.prompt_id === promptId)
+  const [attemptDetail, setAttemptDetail] = useState<AttemptDetailView | null>(null)
+  const [attemptError, setAttemptError] = useState('')
+  const [attemptLoadingId, setAttemptLoadingId] = useState<number | null>(null)
+  const [confirmRestoreAttempt, setConfirmRestoreAttempt] = useState(false)
+  const openAttempt = async (id: number) => {
+    if (attemptDetail?.id === id) {
+      setAttemptDetail(null)
+      return
+    }
+    setAttemptLoadingId(id)
+    setAttemptError('')
+    setConfirmRestoreAttempt(false)
+    try {
+      const res = await fetch(`/api/study/history?type=rubric&id=${id}`)
+      const body = (await res.json().catch(() => ({}))) as {
+        attempt?: AttemptDetailView
+        error?: string
+      }
+      if (!res.ok || !body.attempt) {
+        setAttemptError(body.error ?? `request failed: ${res.status}`)
+        return
+      }
+      setAttemptDetail(body.attempt)
+    } catch {
+      setAttemptError('Could not load that attempt. Retry.')
+    } finally {
+      setAttemptLoadingId(null)
+    }
+  }
+  const restoreAttempt = () => {
+    if (!attemptDetail) return
+    setConfirmRestoreAttempt(false)
+    const restoredAnswers = attemptDetail.answers as Partial<
+      Record<AnswerSection, string>
+    >
+    draft.setValue({
+      answers: restoredAnswers,
+      checked: attemptDetail.checkedCriteria,
+      stage: 'rubric',
+      elapsedSec: attemptDetail.duration_sec,
+      runningSince: null,
+      started: true,
+      targetMin,
+      // Restored state equals a saved attempt: Save stays disabled
+      // until something actually changes.
+      lastSavedSignature: rubricSignature(
+        restoredAnswers,
+        attemptDetail.checkedCriteria,
+      ),
+    })
+    setSaveNote('Restored saved attempt into the draft.')
+  }
+
+  const completeness = ANSWER_SECTIONS.map((section) => ({
+    section,
+    words: wordCount(answers[section] ?? ''),
+  }))
+  const filledSections = completeness.filter((c) => c.words > 0).length
 
   return (
     <article className="sd-practice-detail">
@@ -236,51 +402,117 @@ function RubricAttempt({
       <p className="sd-unit-meta">
         {prompt.difficulty} ·{' '}
         <span role="status">{draftStatusLabel(draft.status)}</span>
+        {attempts.length > 0 && ` · ${trendLabel(attemptTrend(attempts))}`}
       </p>
       <h4>Clarifying questions</h4>
       <ul>{prompt.clarifying.map((c) => <li key={c}>{c}</li>)}</ul>
+
+      <div className="sd-rubric-stages" aria-label="Attempt stages">
+        {(['write', 'rubric', 'model'] as RubricStage[]).map((s) => (
+          <span
+            key={s}
+            className={s === stage ? 'sd-stage sd-stage-current' : 'sd-stage'}
+            aria-current={s === stage ? 'step' : undefined}
+          >
+            {STAGE_LABELS[s]}
+          </span>
+        ))}
+      </div>
+
       <p className="sd-timer">
-        Timer: {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}{' '}
-        <button type="button" onClick={() => setRunning(!running)}>
-          {running ? 'Pause' : 'Start'}
-        </button>
+        Timer:{' '}
+        <span className={overTarget ? 'sd-timer-over' : undefined}>
+          {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}
+        </span>{' '}
+        / target{' '}
+        <label>
+          <select
+            value={targetMin}
+            onChange={(e) => patch({ targetMin: Number(e.target.value) })}
+            aria-label="Target minutes"
+          >
+            {[30, 45, 60, 90].map((m) => (
+              <option key={m} value={m}>{m} min</option>
+            ))}
+          </select>
+        </label>{' '}
+        <button type="button" onClick={toggleTimer}>
+          {running ? 'Pause' : value.started ? 'Resume' : 'Start'}
+        </button>{' '}
+        <span className="sd-timer-note">
+          {value.started
+            ? overTarget
+              ? 'over target — wrap up the trade-offs'
+              : 'auto-started on first edit; persists in the draft'
+            : 'starts automatically when you begin writing'}
+        </span>
       </p>
 
-      <h4>Your structured answer</h4>
-      {RUBRIC_SECTIONS.map((section) => (
-        <label key={section} className="sd-notes sd-rubric-answer">
-          {RUBRIC_SECTION_LABELS[section]}{' '}
-          <textarea
-            value={answers[section] ?? ''}
-            onChange={(e) =>
-              setAnswers((a) => ({ ...a, [section]: e.target.value }))
-            }
-            rows={4}
-          />
-        </label>
-      ))}
+      <h4>
+        Your structured answer{' '}
+        <span className="sd-completeness">
+          {filledSections}/{ANSWER_SECTIONS.length} sections started
+        </span>
+      </h4>
+      {ANSWER_SECTIONS.map((section) => {
+        const words = wordCount(answers[section] ?? '')
+        return (
+          <label key={section} className="sd-notes sd-rubric-answer">
+            {ANSWER_SECTION_LABELS[section]}{' '}
+            <span className={words > 0 ? 'sd-section-count sd-section-filled' : 'sd-section-count'}>
+              {words > 0 ? `✓ ${words} words` : '○ empty'}
+            </span>
+            <textarea
+              value={answers[section] ?? ''}
+              onChange={(e) => setAnswer(section, e.target.value)}
+              rows={section === 'assumptions' ? 3 : 4}
+              placeholder={
+                section === 'assumptions'
+                  ? 'State what you are assuming from the clarifying questions (scale, scope, consistency needs…)'
+                  : undefined
+              }
+            />
+          </label>
+        )
+      })}
 
       {!rubric ? (
         <p className="sd-notice">No rubric authored for this prompt yet.</p>
-      ) : !revealed ? (
-        <button type="button" className="sd-primary" onClick={() => setRevealed(true)}>
-          Reveal rubric + model answer to judge
-        </button>
+      ) : stage === 'write' ? (
+        <div className="sd-unit-controls">
+          <button
+            type="button"
+            className="sd-primary"
+            onClick={() => patch({ stage: nextRubricStage(stage) })}
+          >
+            Reveal rubric to self-judge
+          </button>{' '}
+          <span className="sd-timer-note">
+            Criteria only — the model answer stays hidden until you have
+            scored yourself.
+          </span>
+        </div>
       ) : (
         <>
-          <h4>
-            Rubric — self-judge ({score}/{rubric.totalPoints})
-          </h4>
+          <h4>Rubric — self-judge</h4>
           <p>
             Check only criteria your written answer actually satisfies.
-            Guidance states what a strong answer contains.
+            {stage === 'rubric' &&
+              ' The model answer is still hidden; reveal it after scoring to compare.'}
           </p>
           {RUBRIC_SECTIONS.map((section) => {
             const criteria = rubric.criteria.filter((c) => c.section === section)
             if (criteria.length === 0) return null
+            const answerText = (answers[section] ?? '').trim()
             return (
               <div key={section} className="sd-rubric-group">
                 <h5>{RUBRIC_SECTION_LABELS[section]}</h5>
+                <details className="sd-your-answer">
+                  <summary>
+                    Your answer — {wordCount(answerText)} words
+                  </summary>
+                  <p>{answerText || '(empty)'}</p>
+                </details>
                 {criteria.map((c) => (
                   <label key={c.id} className="sd-rubric-criterion">
                     <input
@@ -290,7 +522,7 @@ function RubricAttempt({
                         const next = new Set(checked)
                         if (e.target.checked) next.add(c.id)
                         else next.delete(c.id)
-                        setChecked(next)
+                        patch({ checked: [...next] })
                       }}
                     />{' '}
                     <span>
@@ -299,48 +531,162 @@ function RubricAttempt({
                     </span>
                   </label>
                 ))}
-                <details className="sd-model-answer">
-                  <summary>Model answer — {RUBRIC_SECTION_LABELS[section]}</summary>
-                  <p>{rubric.modelAnswer[section]}</p>
-                </details>
+                {stage === 'model' && (
+                  <details className="sd-model-answer" open>
+                    <summary>Model answer — {RUBRIC_SECTION_LABELS[section]}</summary>
+                    <p>{rubric.modelAnswer[section]}</p>
+                  </details>
+                )}
               </div>
             )
           })}
-          <h4>Rubric sources</h4>
-          <ul>
-            {rubric.sources.map((s) => (
-              <li key={`${s.url}-${s.title}`}>
-                <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> ({s.kind})
-              </li>
-            ))}
-          </ul>
-          <div className="sd-unit-controls">
+          {stage === 'model' && (
+            <>
+              <h4>Rubric sources</h4>
+              <ul>
+                {rubric.sources.map((s) => (
+                  <li key={`${s.url}-${s.title}`}>
+                    <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> ({s.kind})
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          <div className="sd-score-bar" role="status">
             <span className="sd-plan-stats">
               Score {score}/{rubric.totalPoints} (
               {rubric.totalPoints ? Math.round((score / rubric.totalPoints) * 100) : 0}%)
-            </span>{' '}
+              {dirty ? ' · unsaved changes' : ' · saved'}
+            </span>
+            {stage === 'rubric' && (
+              <button
+                type="button"
+                onClick={() => patch({ stage: nextRubricStage(stage) })}
+              >
+                Reveal model answers to compare
+              </button>
+            )}
+            <button type="button" onClick={() => patch({ stage: 'write' })}>
+              Back to writing
+            </button>
             <button
               type="button"
               className="sd-primary"
-              disabled={saved}
-              onClick={async () => {
-                const okSave = await ctx.post({
-                  type: 'saveRubricAttempt',
-                  promptId,
-                  answers,
-                  checkedCriteria: [...checked],
-                  durationSec: seconds,
-                })
-                if (okSave) setSaved(true)
-              }}
+              disabled={saving || !dirty}
+              onClick={() => void save()}
             >
-              {saved ? 'Attempt saved ✓' : 'Save judged attempt'}
-            </button>{' '}
-            <button type="button" disabled title="AI grading provider not configured">
-              AI grade (not configured)
+              {saving
+                ? 'Saving…'
+                : dirty
+                  ? attempts.length > 0
+                    ? 'Save as new attempt'
+                    : 'Save judged attempt'
+                  : 'Attempt saved ✓'}
             </button>
+            {!confirmReset ? (
+              <button type="button" onClick={() => setConfirmReset(true)}>
+                Start new attempt
+              </button>
+            ) : (
+              <span role="alertdialog" aria-label="Confirm new attempt">
+                Clear this draft and start over? Saved attempts stay in
+                history.{' '}
+                <button type="button" className="sd-primary" onClick={startNewAttempt}>
+                  Yes, start new
+                </button>{' '}
+                <button type="button" onClick={() => setConfirmReset(false)}>
+                  Keep draft
+                </button>
+              </span>
+            )}
           </div>
+          {saveNote && <p role="status" className="sd-save-note">{saveNote}</p>}
         </>
+      )}
+
+      {attempts.length > 0 && (
+        <div className="sd-history">
+          <h4>Attempt history — {trendLabel(attemptTrend(attempts))}</h4>
+          <ul className="sd-history-list">
+            {attempts.slice(0, 20).map((a) => (
+              <li key={a.id}>
+                <button
+                  type="button"
+                  className="sd-history-item"
+                  aria-expanded={attemptDetail?.id === a.id}
+                  onClick={() => void openAttempt(a.id)}
+                >
+                  {a.created_at.slice(0, 16).replace('T', ' ')} · {a.score}/
+                  {a.total_points} (
+                  {a.total_points ? Math.round((a.score / a.total_points) * 100) : 0}%)
+                  {' · '}{Math.floor(a.duration_sec / 60)}m {a.duration_sec % 60}s
+                  {attemptLoadingId === a.id ? ' · loading…' : ''}
+                </button>
+              </li>
+            ))}
+          </ul>
+          {attemptError && <p role="alert" className="sd-alert">{attemptError}</p>}
+          {attemptDetail && rubric && (
+            <div className="sd-history-detail">
+              <h5>
+                Attempt {attemptDetail.created_at.slice(0, 16).replace('T', ' ')}{' '}
+                · {attemptDetail.score}/{attemptDetail.total_points}
+              </h5>
+              <div className="sd-unit-controls">
+                {!confirmRestoreAttempt ? (
+                  <button type="button" onClick={() => setConfirmRestoreAttempt(true)}>
+                    Restore answers into draft
+                  </button>
+                ) : (
+                  <span role="alertdialog" aria-label="Confirm restore attempt">
+                    Replace the current draft with this attempt?{' '}
+                    <button type="button" className="sd-primary" onClick={restoreAttempt}>
+                      Yes, restore
+                    </button>{' '}
+                    <button
+                      type="button"
+                      onClick={() => setConfirmRestoreAttempt(false)}
+                    >
+                      Keep current draft
+                    </button>
+                  </span>
+                )}
+              </div>
+              {ANSWER_SECTIONS.map((section) => {
+                const text = (attemptDetail.answers[section] ?? '').trim()
+                const criteria =
+                  section === 'assumptions'
+                    ? []
+                    : rubric.criteria.filter((c) => c.section === section)
+                if (!text && criteria.length === 0) return null
+                return (
+                  <div key={section} className="sd-rubric-group">
+                    <h5>{ANSWER_SECTION_LABELS[section]}</h5>
+                    <p className="sd-history-answer">{text || '(empty)'}</p>
+                    {criteria.length > 0 && (
+                      <ul className="sd-history-criteria">
+                        {criteria.map((c) => (
+                          <li key={c.id}>
+                            {attemptDetail.checkedCriteria.includes(c.id) ? '✓' : '○'}{' '}
+                            {c.criterion} ({c.points} pts)
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    {section !== 'assumptions' && (
+                      <details className="sd-model-answer">
+                        <summary>
+                          Model answer — {RUBRIC_SECTION_LABELS[section]}
+                        </summary>
+                        <p>{rubric.modelAnswer[section]}</p>
+                      </details>
+                    )}
+                  </div>
+                )
+              })}
+            </div>
+          )}
+        </div>
       )}
     </article>
   )

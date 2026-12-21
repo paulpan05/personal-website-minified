@@ -279,7 +279,14 @@ export async function POST(request: Request): Promise<Response> {
         testsPassed,
         exercise.tests.length,
         runtimeMs,
-        JSON.stringify(results).slice(0, 20000),
+        // Detail object (legacy rows stored the results array alone;
+        // parseSubmissionDetail reads both). First-failure disclosure
+        // is stored so history detail can re-show the diff.
+        JSON.stringify({
+          results,
+          firstFailure: result.firstFailure ?? null,
+          compileOutput: result.compileOutput ?? '',
+        }).slice(0, 40000),
         now,
       )
       .run()

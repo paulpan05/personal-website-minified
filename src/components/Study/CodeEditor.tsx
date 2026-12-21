@@ -328,7 +328,7 @@ export function ReferenceCode({
   language,
   code,
 }: {
-  language: 'python' | 'cpp'
+  language: JudgeLanguage
   code: string
 }) {
   const hostRef = useRef<HTMLDivElement>(null)

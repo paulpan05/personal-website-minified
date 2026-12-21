@@ -91,6 +91,16 @@ export const RUBRIC_SECTIONS = [
 
 export type RubricSection = (typeof RUBRIC_SECTIONS)[number]
 
+/**
+ * Answer sections in writing order: assumptions first (recorded from
+ * the clarifying questions), then the rubric sections. Criteria and
+ * model answers key on RubricSection only — assumptions are judged
+ * implicitly through the requirements criteria.
+ */
+export const ANSWER_SECTIONS = ['assumptions', ...RUBRIC_SECTIONS] as const
+
+export type AnswerSection = (typeof ANSWER_SECTIONS)[number]
+
 export const RUBRIC_SECTION_LABELS: Record<RubricSection, string> = {
   requirements: 'Requirements & scope',
   estimates: 'Estimates',
@@ -99,6 +109,11 @@ export const RUBRIC_SECTION_LABELS: Record<RubricSection, string> = {
   components: 'Components & data flow',
   bottlenecks: 'Bottlenecks & failure modes',
   tradeoffs: 'Trade-offs',
+}
+
+export const ANSWER_SECTION_LABELS: Record<AnswerSection, string> = {
+  assumptions: 'Assumptions (from clarifying questions)',
+  ...RUBRIC_SECTION_LABELS,
 }
 
 export interface RubricCriterion {
