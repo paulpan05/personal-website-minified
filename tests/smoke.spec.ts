@@ -72,6 +72,8 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		"/api/study/drafts?kind=dsa-code&itemId=x&language=cpp",
 		"/api/study/history?type=submission&id=1",
 		"/api/study/history?type=rubric&id=1",
+		"/api/study/lecture/system-design/ddia-tradeoffs/short.mp4",
+		"/api/study/lecture/dsa/complexity-amortized/deep.vtt",
 	]) {
 		const api = await request.get(`${baseURL}${apiRoute}`);
 		expect([401, 503], apiRoute).toContain(api.status());

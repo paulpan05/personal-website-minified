@@ -6,12 +6,22 @@
  * updated_at) is ignored so stale drafts never resurrect old text.
  */
 
-export type DraftKind = 'dsa-code' | 'sd-rubric' | 'unit-note'
+export type DraftKind = 'dsa-code' | 'sd-rubric' | 'unit-note' | 'lecture-progress'
 
-export const DRAFT_KINDS: DraftKind[] = ['dsa-code', 'sd-rubric', 'unit-note']
+export const DRAFT_KINDS: DraftKind[] = [
+  'dsa-code',
+  'sd-rubric',
+  'unit-note',
+  'lecture-progress',
+]
 
 export function isDraftKind(value: unknown): value is DraftKind {
-  return value === 'dsa-code' || value === 'sd-rubric' || value === 'unit-note'
+  return (
+    value === 'dsa-code' ||
+    value === 'sd-rubric' ||
+    value === 'unit-note' ||
+    value === 'lecture-progress'
+  )
 }
 
 export interface DraftRecord<T = unknown> {

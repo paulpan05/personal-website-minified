@@ -13,6 +13,8 @@ import {
   validateWeeklyHours,
 } from '@/lib/study/polish-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
+import { lecturesFor } from '@/lib/study/lectures'
+import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import type {
   Flashcard,
   QuizQuestion,
@@ -722,37 +724,19 @@ function UnitDetail({
   const note = draft.value.note
   const setNote = (next: string) => draft.setValue({ note: next })
   const save = (patch: Record<string, unknown>) => onSave({ note, ...patch })
-  const videos = unit.videos
+  const lectures = lecturesFor(section, unit.id)
   return (
     <div className="sd-unit-detail" id={`sd-unit-detail-${unit.id}`}>
       <p className="sd-reading"><strong>Assigned reading:</strong> {unit.reading}</p>
       <div className="sd-video-slot">
         <h4>Lecture videos</h4>
-        {videos?.short || videos?.deep ? (
-          <ul>
-            {videos.short && (
-              <li>
-                <a href={videos.short.url}>Short lecture</a> (
-                {Math.round(videos.short.durationSec / 60)} min)
-                {videos.short.transcriptUrl && (
-                  <> · <a href={videos.short.transcriptUrl}>transcript</a></>
-                )}
-              </li>
-            )}
-            {videos.deep && (
-              <li>
-                <a href={videos.deep.url}>Deep-dive lecture</a> (
-                {Math.round(videos.deep.durationSec / 60)} min)
-                {videos.deep.transcriptUrl && (
-                  <> · <a href={videos.deep.transcriptUrl}>transcript</a></>
-                )}
-              </li>
-            )}
-          </ul>
+        {lectures ? (
+          <LecturePlayer section={section} unitId={unit.id} lectures={lectures} />
         ) : (
           <p className="sd-video-empty">
-            ◐ Generated narrated lectures (short + deep-dive) arrive in a
-            later phase. The assigned reading below is the spine until then.
+            ◐ Generated narrated lectures (short + deep-dive) for this unit
+            are not uploaded yet. The assigned reading below is the spine
+            until then.
           </p>
         )}
       </div>
