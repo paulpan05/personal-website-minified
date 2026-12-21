@@ -83,6 +83,8 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		["/api/study/state", { section: "dsa", type: "setSetting", key: "dsa.plan", value: "normal" }],
 		["/api/system-design/state", { type: "setSetting", key: "plan", value: "normal" }],
 		["/api/study/judge", { exerciseId: "whatever", language: "cpp", source: "int main(){}" }],
+		["/api/study/judge", { mode: "run", exerciseId: "whatever", language: "cpp", source: "int main(){}", stdin: "1" }],
+		["/api/study/judge", { mode: "check", exerciseId: "whatever", language: "cpp", source: "int main(){}" }],
 		["/api/study/drafts", { kind: "dsa-code", itemId: "x", language: "cpp", payload: { source: "x" }, updatedAt: "2026-12-20T00:00:00Z" }],
 	] as const) {
 		const post = await request.post(`${baseURL}${apiRoute}`, { data });

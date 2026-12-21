@@ -1,6 +1,9 @@
 // Code judge HTTP service. Node.js stdlib only, no dependencies.
-// POST /judge  {language, source, tests:[{stdin, expectedStdout}], timeLimitMs, memoryLimitMb}
-// GET  /health -> {ok:true, languages:[...]}
+// POST /judge  {mode?: "submit"|"run"|"check", language, source,
+//               tests:[{stdin, expectedStdout}] (submit),
+//               stdin (run), timeLimitMs, memoryLimitMb}
+//               No mode = submit (contract v1, backward compatible).
+// GET  /health -> {ok:true, languages:[...], modes:[...], contractVersion}
 // See README.md for the full contract. The container is the sandbox boundary;
 // this process only adds timeouts, output caps and rlimits on top.
 "use strict";
@@ -19,6 +22,7 @@ const MAX_IO_BYTES = 256 * 1024; // per-test stdin / expectedStdout
 const OUTPUT_CAP_BYTES = 256 * 1024; // stdout/stderr collected per run
 const PREVIEW_CHARS = 2000;
 const COMPILE_OUTPUT_CHARS = 8000;
+const DETAIL_CHARS = 4000; // first-failure / run output disclosure cap
 const COMPILE_TIMEOUT_MS = 20000;
 const MAX_CONCURRENT = Math.max(1, Number(process.env.JUDGE_MAX_CONCURRENT || 2));
 const MAX_QUEUE = 8;
@@ -168,80 +172,174 @@ function outputsMatch(actual, expected) {
 const preview = (s) => (s.length > PREVIEW_CHARS ? s.slice(0, PREVIEW_CHARS) + "\n[truncated]" : s);
 
 // ---- judging ----------------------------------------------------------------
-async function judge(input) {
-  const { language, source, tests, timeLimitMs, memoryLimitMb } = input;
+const capDetail = (s) => ({
+  text: s.length > DETAIL_CHARS ? s.slice(0, DETAIL_CHARS) : s,
+  truncated: s.length > DETAIL_CHARS,
+});
+
+// Compile once in a fresh temp dir; caller runs tests / single run inside
+// it via the callback, then the dir is removed.
+async function withCompiled(input, fn) {
+  const { language, source, memoryLimitMb } = input;
   const spec = languageSpec(language, memoryLimitMb);
   const dir = await fsp.mkdtemp(path.join(os.tmpdir(), "judge-"));
   const totalStart = Date.now();
   try {
     await fsp.writeFile(path.join(dir, spec.file), source, "utf8");
     const env = { ...childEnv(dir), ...(spec.runEnv || {}) };
-
     const comp = await runProcess(spec.compile, {
       cwd: dir, timeoutMs: COMPILE_TIMEOUT_MS, env, rlimits: null,
     });
+    const compileOutput = preview(
+      (comp.stderr || comp.stdout || comp.spawnError || "").slice(0, COMPILE_OUTPUT_CHARS),
+    );
     if (comp.spawnError || comp.timedOut || comp.exitCode !== 0) {
       return {
-        verdict: "compile-error",
-        compileOutput: preview((comp.stderr || comp.stdout || comp.spawnError || "").slice(0, COMPILE_OUTPUT_CHARS)),
-        results: [], totalRuntimeMs: Date.now() - totalStart,
+        compileError: true,
+        compileOutput: comp.timedOut
+          ? preview(compileOutput + "\n[judge: compilation timed out]")
+          : compileOutput,
+        totalRuntimeMs: Date.now() - totalStart,
       };
     }
+    const out = await fn({ spec, dir, env });
+    return { ...out, totalRuntimeMs: Date.now() - totalStart };
+  } finally {
+    await fsp.rm(dir, { recursive: true, force: true }).catch(() => {});
+  }
+}
 
+function runOnce(input, ctx, stdin) {
+  return runProcess(ctx.spec.run, {
+    cwd: ctx.dir, stdin, timeoutMs: input.timeLimitMs, env: ctx.env,
+    rlimits: runRlimits(input.language, input.timeLimitMs, input.memoryLimitMb),
+  });
+}
+
+function annotateStderr(r) {
+  let stderrPreview = preview(r.stderr);
+  if (r.outputLimit) stderrPreview = preview(stderrPreview + "\n[judge: output limit exceeded]");
+  if (r.signal && !r.timedOut) stderrPreview = preview(stderrPreview + `\n[judge: killed by signal ${r.signal}]`);
+  if (r.spawnError) stderrPreview = preview(`[judge: ${r.spawnError}]`);
+  return stderrPreview;
+}
+
+async function judgeSubmit(input) {
+  const { tests } = input;
+  const out = await withCompiled(input, async (ctx) => {
     const results = [];
+    let firstFailure = null;
     for (let i = 0; i < tests.length; i++) {
-      const r = await runProcess(spec.run, {
-        cwd: dir, stdin: tests[i].stdin, timeoutMs: timeLimitMs, env,
-        rlimits: runRlimits(language, timeLimitMs, memoryLimitMb),
-      });
+      const r = await runOnce(input, ctx, tests[i].stdin);
       let verdict;
       if (r.timedOut) verdict = "time-limit";
       else if (r.spawnError) verdict = "judge-error";
       else if (r.outputLimit) verdict = "runtime-error";
       else if (r.exitCode !== 0 || r.signal) verdict = "runtime-error";
       else verdict = outputsMatch(r.stdout, tests[i].expectedStdout) ? "accepted" : "wrong-answer";
-      let stderrPreview = preview(r.stderr);
-      if (r.outputLimit) stderrPreview = preview(stderrPreview + "\n[judge: output limit exceeded]");
-      if (r.signal && !r.timedOut) stderrPreview = preview(stderrPreview + `\n[judge: killed by signal ${r.signal}]`);
-      if (r.spawnError) stderrPreview = preview(`[judge: ${r.spawnError}]`);
       results.push({
         index: i, verdict, runtimeMs: r.runtimeMs,
-        stdoutPreview: preview(r.stdout), stderrPreview,
-        exitCode: r.exitCode,
+        stdoutPreview: preview(r.stdout), stderrPreview: annotateStderr(r),
+        exitCode: r.exitCode, signal: r.signal,
       });
+      // Disclose exactly one failing test (the first wrong answer) so
+      // the verdict is debuggable; later tests stay hidden.
+      if (!firstFailure && verdict === "wrong-answer") {
+        const stdin = capDetail(tests[i].stdin);
+        const expected = capDetail(tests[i].expectedStdout);
+        const actual = capDetail(r.stdout);
+        firstFailure = {
+          index: i, verdict,
+          stdin: stdin.text, stdinTruncated: stdin.truncated,
+          expectedStdout: expected.text, expectedTruncated: expected.truncated,
+          actualStdout: actual.text, actualTruncated: actual.truncated,
+        };
+      }
     }
     const firstFail = results.find((r) => r.verdict !== "accepted");
     return {
+      mode: "submit",
       verdict: firstFail ? firstFail.verdict : "accepted",
-      results, totalRuntimeMs: Date.now() - totalStart,
+      results, firstFailure,
     };
-  } finally {
-    await fsp.rm(dir, { recursive: true, force: true }).catch(() => {});
+  });
+  if (out.compileError) {
+    return { mode: "submit", verdict: "compile-error",
+      compileOutput: out.compileOutput, results: [], firstFailure: null,
+      totalRuntimeMs: out.totalRuntimeMs };
   }
+  return out;
 }
+
+async function judgeRun(input) {
+  const out = await withCompiled(input, async (ctx) => {
+    const r = await runOnce(input, ctx, input.stdin);
+    const status = r.timedOut ? "time-limit"
+      : r.spawnError ? "judge-error"
+      : (r.outputLimit || r.exitCode !== 0 || r.signal) ? "runtime-error"
+      : "ok";
+    const stdout = capDetail(r.stdout);
+    const stderr = capDetail(annotateStderr(r));
+    return {
+      mode: "run", status, runtimeMs: r.runtimeMs,
+      stdout: stdout.text, stdoutTruncated: stdout.truncated,
+      stderr: stderr.text, stderrTruncated: stderr.truncated,
+      exitCode: r.exitCode, signal: r.signal,
+    };
+  });
+  if (out.compileError) {
+    return { mode: "run", status: "compile-error",
+      compileOutput: out.compileOutput, stdout: "", stderr: "",
+      exitCode: null, signal: null, runtimeMs: out.totalRuntimeMs,
+      totalRuntimeMs: out.totalRuntimeMs };
+  }
+  return out;
+}
+
+async function judgeCheck(input) {
+  const out = await withCompiled(input, async () => ({ mode: "check", ok: true }));
+  if (out.compileError) {
+    return { mode: "check", ok: false, compileOutput: out.compileOutput,
+      totalRuntimeMs: out.totalRuntimeMs };
+  }
+  return out;
+}
+
+const JUDGE_MODES = { submit: judgeSubmit, run: judgeRun, check: judgeCheck };
 
 // ---- HTTP layer -------------------------------------------------------------
 function validate(body) {
   const bad = (msg) => { const e = new Error(msg); e.status = 400; throw e; };
   if (!body || typeof body !== "object") bad("body must be a JSON object");
+  const mode = body.mode ?? "submit"; // v1 clients send no mode
+  if (!Object.hasOwn(JUDGE_MODES, mode)) bad("mode must be one of submit|run|check");
   if (!LANGUAGES.includes(body.language)) bad(`language must be one of ${LANGUAGES.join("|")}`);
   if (typeof body.source !== "string" || body.source.length === 0) bad("source must be a non-empty string");
   if (Buffer.byteLength(body.source) > MAX_SOURCE_BYTES) bad("source too large");
-  if (!Array.isArray(body.tests) || body.tests.length < 1 || body.tests.length > MAX_TESTS)
-    bad(`tests must be an array of 1..${MAX_TESTS}`);
-  const tests = body.tests.map((t, i) => {
-    if (!t || typeof t !== "object") bad(`tests[${i}] must be an object`);
-    const stdin = t.stdin ?? "", expectedStdout = t.expectedStdout ?? "";
-    if (typeof stdin !== "string" || typeof expectedStdout !== "string")
-      bad(`tests[${i}].stdin/expectedStdout must be strings`);
-    if (Buffer.byteLength(stdin) > MAX_IO_BYTES || Buffer.byteLength(expectedStdout) > MAX_IO_BYTES)
-      bad(`tests[${i}] stdin/expectedStdout too large`);
-    return { stdin, expectedStdout };
-  });
+  let tests = [];
+  if (mode === "submit") {
+    if (!Array.isArray(body.tests) || body.tests.length < 1 || body.tests.length > MAX_TESTS)
+      bad(`tests must be an array of 1..${MAX_TESTS}`);
+    tests = body.tests.map((t, i) => {
+      if (!t || typeof t !== "object") bad(`tests[${i}] must be an object`);
+      const stdin = t.stdin ?? "", expectedStdout = t.expectedStdout ?? "";
+      if (typeof stdin !== "string" || typeof expectedStdout !== "string")
+        bad(`tests[${i}].stdin/expectedStdout must be strings`);
+      if (Buffer.byteLength(stdin) > MAX_IO_BYTES || Buffer.byteLength(expectedStdout) > MAX_IO_BYTES)
+        bad(`tests[${i}] stdin/expectedStdout too large`);
+      return { stdin, expectedStdout };
+    });
+  }
+  let stdin = "";
+  if (mode === "run") {
+    stdin = body.stdin ?? "";
+    if (typeof stdin !== "string") bad("stdin must be a string");
+    if (Buffer.byteLength(stdin) > MAX_IO_BYTES) bad("stdin too large");
+  }
   const clamp = (v, dflt, lo, hi) =>
     Number.isFinite(v) ? Math.min(hi, Math.max(lo, Math.round(v))) : dflt;
   return {
-    language: body.language, source: body.source, tests,
+    mode, language: body.language, source: body.source, tests, stdin,
     timeLimitMs: clamp(body.timeLimitMs, 2000, 100, 10000),
     memoryLimitMb: clamp(body.memoryLimitMb, 256, 16, 1024),
   };
@@ -256,7 +354,7 @@ function sendJson(res, status, obj) {
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost");
   if (req.method === "GET" && url.pathname === "/health") {
-    return sendJson(res, 200, { ok: true, languages: LANGUAGES });
+    return sendJson(res, 200, { ok: true, languages: LANGUAGES, modes: Object.keys(JUDGE_MODES), contractVersion: 2 });
   }
   if (req.method !== "POST" || url.pathname !== "/judge") {
     return sendJson(res, 404, { verdict: "judge-error", error: "not found" });
@@ -277,7 +375,7 @@ const server = http.createServer(async (req, res) => {
     return sendJson(res, 429, { verdict: "judge-error", error: "judge busy, retry" });
   }
   try {
-    sendJson(res, 200, await judge(input));
+    sendJson(res, 200, await JUDGE_MODES[input.mode](input));
   } catch (err) {
     console.error("judge failure:", err);
     sendJson(res, 500, { verdict: "judge-error", error: "internal judge error" });
