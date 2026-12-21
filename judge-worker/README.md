@@ -14,21 +14,28 @@ docker build -t judge .   # image used by Cloudflare Containers
 
 ## Contract
 
-`GET /health` → `200 {"ok":true,"languages":["cpp","java","python","go","javascript"]}`
+`GET /health` → `200 {"ok":true,"languages":[...],"modes":["submit","run","check"],"contractVersion":2}`
 
 `POST /judge`:
 
 ```json
 {
+  "mode": "submit | run | check (optional, default submit = v1)",
   "language": "cpp | java | python | go | javascript",
   "source": "string (<= 256 KiB)",
   "tests": [{ "stdin": "string", "expectedStdout": "string" }],
+  "stdin": "string (run mode only)",
   "timeLimitMs": 2000,
   "memoryLimitMb": 256
 }
 ```
 
-- `tests`: 1–50; `stdin`/`expectedStdout` ≤ 256 KiB each; body ≤ 1 MiB.
+- `submit`: `tests` 1–50, each `stdin`/`expectedStdout` ≤ 256 KiB; body ≤ 1 MiB.
+- `run`: single execution against `stdin`, returns stdout/stderr/exit/
+  signal/runtime (each capped at 4000 chars + truncation flags), or
+  compile diagnostics. Nothing is stored by the site.
+- `check`: compile only; returns `{ok, compileOutput}`.
+- Old (v1) site clients send no `mode` and keep working unchanged.
 - `timeLimitMs` clamped to 100–10000 (default 2000), `memoryLimitMb` to
   16–1024 (default 256). Limits are per test; compilation has its own 20 s cap.
 - Java source must define class `Main`. Go is single-file, stdlib only.
@@ -43,14 +50,24 @@ Response `200`:
   "compileOutput": "only on compile-error, <= ~8 KB",
   "results": [{
     "index": 0, "verdict": "...", "runtimeMs": 12,
-    "stdoutPreview": "<= ~2 KB", "stderrPreview": "<= ~2 KB", "exitCode": 0
+    "stdoutPreview": "<= ~2 KB", "stderrPreview": "<= ~2 KB",
+    "exitCode": 0, "signal": null
   }],
+  "firstFailure": {
+    "index": 0, "stdin": "...", "expectedStdout": "...",
+    "actualStdout": "...", "stdinTruncated": false, "...": "..."
+  },
   "totalRuntimeMs": 345
 }
 ```
 
 Overall `verdict` is the first failing test's verdict, else `accepted`.
-All tests always run (no early exit). Errors: `400/413/429/500` with
+All tests always run (no early exit). On a wrong answer, exactly one
+failing test (the first) is disclosed in `firstFailure` — input,
+expected, and actual output, each capped at 4000 chars with truncation
+flags — so the verdict is debuggable; every other test stays hidden.
+This is an accepted tradeoff for a private single-user study tool:
+repeated submissions can enumerate tests one failure at a time. Errors: `400/413/429/500` with
 `{"verdict":"judge-error","error":"..."}`; `429` means retry (queue full).
 
 ## How it runs code

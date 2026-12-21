@@ -41,7 +41,8 @@ const sumTests = [
 
 try {
   const health = await waitHealth();
-  check("health", health.ok === true, health);
+  check("health", health.ok === true && health.contractVersion === 2 &&
+    health.modes.includes("run") && health.modes.includes("check"), health);
 
   const py = "import sys\na,b=map(int,sys.stdin.read().split())\nprint(a+b)\n";
   let r = await judge({ language: "python", source: py, tests: sumTests, timeLimitMs: 2000, memoryLimitMb: 256 });
@@ -91,6 +92,51 @@ try {
 
   r = await judge({ language: "rust", source: "fn main(){}", tests: [sumTests[0]] });
   check("invalid language -> 400 judge-error", r.status === 400 && r.json.verdict === "judge-error", r);
+
+  // ---- contract v2: run / check / first-failure disclosure ----
+  r = await judge({ mode: "run", language: "python", source: py, stdin: "40 2\n" });
+  check("run ok with stdout", r.json.mode === "run" && r.json.status === "ok" &&
+    r.json.stdout.trim() === "42" && r.json.exitCode === 0, r.json);
+
+  r = await judge({ mode: "run", language: "python", source: "import sys; print(sys.stdin.read().upper())", stdin: "abc" });
+  check("run custom stdin", r.json.status === "ok" && r.json.stdout.includes("ABC"), r.json);
+
+  r = await judge({ mode: "run", language: "cpp", source: "int main( { return 0; }\n", stdin: "" });
+  check("run compile-error diagnostics", r.json.status === "compile-error" && !!r.json.compileOutput, r.json);
+
+  r = await judge({ mode: "run", language: "python", source: "raise ValueError('boom')\n", stdin: "" });
+  check("run runtime-error stderr+exit", r.json.status === "runtime-error" &&
+    r.json.stderr.includes("boom") && r.json.exitCode !== 0, r.json);
+
+  r = await judge({ mode: "run", language: "python", source: "while True: pass\n", stdin: "", timeLimitMs: 500 });
+  check("run time-limit", r.json.status === "time-limit", r.json);
+
+  r = await judge({ mode: "check", language: "cpp", source: cpp });
+  check("check ok", r.json.mode === "check" && r.json.ok === true, r.json);
+
+  r = await judge({ mode: "check", language: "python", source: "def broken(:\n" });
+  check("check compile-error", r.json.ok === false && !!r.json.compileOutput, r.json);
+
+  r = await judge({ mode: "bogus", language: "python", source: py });
+  check("invalid mode -> 400", r.status === 400, r);
+
+  // first failing wrong-answer test disclosed exactly once, capped
+  r = await judge({ language: "python", source: "print(42)\n", tests: sumTests });
+  check("submit firstFailure disclosed", r.json.firstFailure?.index === 0 &&
+    r.json.firstFailure.stdin === sumTests[0].stdin &&
+    r.json.firstFailure.expectedStdout === sumTests[0].expectedStdout &&
+    r.json.firstFailure.actualStdout.trim() === "42", r.json);
+
+  r = await judge({ mode: "submit", language: "python", source: py, tests: sumTests });
+  check("accepted has no firstFailure", r.json.verdict === "accepted" && r.json.firstFailure === null, r.json);
+
+  const bigExpected = "x ".repeat(5000);
+  r = await judge({ language: "python", source: "print('y')\n",
+    tests: [{ stdin: "z".repeat(6000), expectedStdout: bigExpected }] });
+  check("firstFailure caps + truncation flags",
+    r.json.firstFailure.stdin.length === 4000 && r.json.firstFailure.stdinTruncated === true &&
+    r.json.firstFailure.expectedStdout.length === 4000 && r.json.firstFailure.expectedTruncated === true,
+    { len: r.json.firstFailure?.stdin.length });
 } finally {
   server.kill("SIGTERM");
 }

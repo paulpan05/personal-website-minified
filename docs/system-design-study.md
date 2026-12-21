@@ -81,11 +81,26 @@ command `npx wrangler deploy` (non-production `versions upload` does not
 roll out containers). First provisioning can error for several minutes;
 cold starts are typically 1–3 s, the API route allows 60 s.
 
-Judge contract: `POST /judge {language, source, tests, timeLimitMs,
-memoryLimitMb}` → verdict (`accepted` / `wrong-answer` / `time-limit` /
-`compile-error` / `runtime-error` / `judge-error`), per-test results,
-runtime. Comparison is whitespace-insensitive token equality. Java
-solutions must define `public class Main`; Go is single-file stdlib.
+Judge contract v2: `POST /judge {mode, language, source, tests|stdin,
+timeLimitMs, memoryLimitMb}` with modes `submit` (hidden tests,
+stored), `run` (sample/custom stdin, stdout/stderr returned, not
+stored), and `check` (compile-only diagnostics). No `mode` = submit,
+so v1 clients keep working. Submit returns verdict (`accepted` /
+`wrong-answer` / `time-limit` / `compile-error` / `runtime-error` /
+`judge-error`), per-test results, runtime, and — on a wrong answer —
+`firstFailure`: the first failing test's input/expected/actual
+(each capped at 4000 chars) for a token-diff view. Disclosing one
+hidden test per failed submission is an accepted tradeoff for this
+private tool; remaining tests stay hidden. Comparison is
+whitespace-insensitive token equality. Java solutions must define
+`public class Main`; Go is single-file stdlib.
+
+Rollout compatibility: deploy judge-worker before/with the site for
+Run/Check. If the site ships first, Submit still works against the
+old judge (verdict detail just lacks the diff) and Run/Check answer
+503 `judge-outdated` with an explicit message — never a silent
+failure. The editor is CodeMirror 6, dynamically imported on the
+problem page only.
 The container is the sandbox boundary: submissions run untrusted code
 with no network and no secrets; per-test timeouts, output caps, and
 rlimits bound abuse. See `judge-worker/README.md`.

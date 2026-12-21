@@ -1,12 +1,14 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
+import dynamic from 'next/dynamic'
 import StudySection, {
   useSectionState,
   type SectionContext,
 } from '@/components/Study/StudySection'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
+import { diffTokens, sourceHash } from '@/lib/study/judge-diff'
 import {
   DSA_EXERCISES,
   DSA_FLASHCARDS,
@@ -19,6 +21,23 @@ import {
   type DsaExercisePublic,
   type JudgeLanguage,
 } from '@/lib/study/types'
+
+// CodeMirror is heavy; load it only on the problem page, never on
+// hub/list/other tabs.
+const CodeEditor = dynamic(() => import('@/components/Study/CodeEditor'), {
+  ssr: false,
+  loading: () => <p className="sd-loading">Loading editor…</p>,
+})
+const ReferenceCode = dynamic(
+  () =>
+    import('@/components/Study/CodeEditor').then((m) => ({
+      default: m.ReferenceCode,
+    })),
+  { ssr: false },
+)
+
+export const JUDGE_TIME_LIMIT_MS = 2000
+export const JUDGE_MEMORY_LIMIT_MB = 256
 
 export default function DsaSection() {
   return (
@@ -60,29 +79,78 @@ const STARTERS: Record<JudgeLanguage, string> = {
     "const data = require('fs').readFileSync(0, 'utf8').trim().split(/\\s+/);\n// parse data, console.log(answer)\n",
 }
 
-interface JudgeResult {
+type JudgeMode = 'submit' | 'run' | 'check'
+
+interface FirstFailure {
+  index: number
   verdict: string
-  testsPassed: number
-  testsTotal: number
-  runtimeMs: number
-  compileOutput?: string
+  stdin: string
+  stdinTruncated?: boolean
+  expectedStdout: string
+  expectedTruncated?: boolean
+  actualStdout: string
+  actualTruncated?: boolean
+}
+
+interface JudgeResult {
+  mode: JudgeMode
+  // submit
+  verdict?: string
+  testsPassed?: number
+  testsTotal?: number
   results?: Array<{
     index: number
     verdict: string
     runtimeMs: number
     stdoutPreview?: string
     stderrPreview?: string
+    exitCode?: number | null
+    signal?: string | null
   }>
+  firstFailure?: FirstFailure | null
+  // run
+  status?: string
+  stdout?: string
+  stderr?: string
+  stdoutTruncated?: boolean
+  stderrTruncated?: boolean
+  exitCode?: number | null
+  signal?: string | null
+  // check
+  ok?: boolean
+  compileOutput?: string
+  runtimeMs: number
   error?: string
+  code?: string
+  /** Hash + language of the exact snapshot judged. */
+  snapshotHash: string
+  snapshotLanguage: JudgeLanguage
 }
 
 function Exercises({ ctx }: { ctx: SectionContext }) {
+  const [query, setQuery] = useState('')
+  const [difficulty, setDifficulty] = useState('all')
+  const [status, setStatus] = useState('all')
   const solved = new Set(
     ctx.state.submissions
       .filter((s) => s.verdict === 'accepted')
       .map((s) => s.exercise_id),
   )
   const attempted = new Set(ctx.state.submissions.map((s) => s.exercise_id))
+  const matches = (e: DsaExercisePublic) => {
+    if (difficulty !== 'all' && e.difficulty !== difficulty) return false
+    if (status === 'accepted' && !solved.has(e.id)) return false
+    if (status === 'attempted' && (!attempted.has(e.id) || solved.has(e.id)))
+      return false
+    if (status === 'todo' && attempted.has(e.id)) return false
+    if (query) {
+      const unit = DSA_UNITS.find((u) => u.id === e.unitId)
+      const haystack = `${e.title} ${unit?.title ?? ''}`.toLowerCase()
+      if (!haystack.includes(query.toLowerCase())) return false
+    }
+    return true
+  }
+  const visible = DSA_EXERCISES.filter(matches)
   return (
     <section className="sd-section">
       <h2>
@@ -90,11 +158,44 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
       </h2>
       <p>
         Original stdin/stdout problems. Submit a whole program; hidden
-        tests run in an isolated judge container (no network, time/memory
-        limits). Verdicts and submissions are stored per user.
+        tests run in an isolated judge container (no network,{' '}
+        {JUDGE_TIME_LIMIT_MS / 1000}s / {JUDGE_MEMORY_LIMIT_MB} MB per test).
+        Verdicts and submissions are stored per user. Run and Check do not
+        store anything.
       </p>
+      <div className="sd-practice-filters">
+        <label>
+          Search{' '}
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="title or unit"
+          />
+        </label>
+        <label>
+          Difficulty{' '}
+          <select value={difficulty} onChange={(e) => setDifficulty(e.target.value)}>
+            <option value="all">All</option>
+            <option value="Warm-up">Warm-up</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+        </label>
+        <label>
+          Status{' '}
+          <select value={status} onChange={(e) => setStatus(e.target.value)}>
+            <option value="all">All</option>
+            <option value="todo">Not attempted</option>
+            <option value="attempted">Attempted</option>
+            <option value="accepted">Accepted</option>
+          </select>
+        </label>
+        <span role="status">{visible.length} shown</span>
+      </div>
+      {visible.length === 0 && <p>No exercises match those filters.</p>}
       {DSA_UNITS.map((unit) => {
-        const list = DSA_EXERCISES.filter((e) => e.unitId === unit.id)
+        const list = visible.filter((e) => e.unitId === unit.id)
         if (list.length === 0) return null
         return (
           <div key={unit.id} className="sd-practice-group">
@@ -155,6 +256,13 @@ export function DsaProblem({ exerciseId }: { exerciseId: string }) {
   )
 }
 
+interface CodeDraft {
+  source: string
+  hintsRevealed?: number
+  /** Submissions on record when the first hint was revealed. */
+  hintAttempts?: number
+}
+
 function ExerciseDetail({
   exercise,
   ctx,
@@ -171,62 +279,146 @@ function ExerciseDetail({
     if (isJudgeLanguage(local)) return local
     return isJudgeLanguage(savedLanguage) ? savedLanguage : 'cpp'
   })
-  const draft = useDraft<{ source: string }>({
+  const draft = useDraft<CodeDraft>({
     kind: 'dsa-code',
     itemId: exercise.id,
     language,
-    initial: { source: STARTERS[language] },
+    initial: { source: STARTERS[language], hintsRevealed: 0 },
   })
-  const source = draft.value.source
-  const setSource = (next: string) => draft.setValue({ source: next })
+  const source = draft.value.source ?? STARTERS[language]
+  const hintsRevealed = Math.min(
+    draft.value.hintsRevealed ?? 0,
+    exercise.hints.length,
+  )
+  const setSource = useCallback(
+    (next: string) =>
+      draft.setValue((prev) => ({ ...prev, source: next })),
+    // draft.setValue is stable per key; draft object identity is not.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [draft.setValue],
+  )
   const headingRef = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
     headingRef.current?.focus()
   }, [])
-  const [busy, setBusy] = useState(false)
-  const [result, setResult] = useState<JudgeResult | null>(null)
-  const [reference, setReference] = useState('')
-  const [showHints, setShowHints] = useState(0)
   const history = ctx.state.submissions.filter(
     (s) => s.exercise_id === exercise.id,
   )
 
-  const submit = async () => {
-    setBusy(true)
-    setResult(null)
-    try {
-      const res = await fetch('/api/study/judge', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ exerciseId: exercise.id, language, source }),
-      })
-      const body = (await res.json().catch(() => ({}))) as JudgeResult
-      if (!res.ok) {
-        setResult({
-          verdict: 'judge-error',
-          testsPassed: 0,
-          testsTotal: 0,
-          runtimeMs: 0,
-          error: body.error ?? `judge request failed: ${res.status}`,
-        })
-      } else {
-        setResult(body)
-        await ctx.reload()
-      }
-    } catch {
-      setResult({
-        verdict: 'judge-error',
-        testsPassed: 0,
-        testsTotal: 0,
-        runtimeMs: 0,
-        error: 'judge unreachable',
-      })
-    } finally {
-      setBusy(false)
+  const [busyMode, setBusyMode] = useState<JudgeMode | null>(null)
+  const [busyStartedAt, setBusyStartedAt] = useState(0)
+  const [tick, setTick] = useState(0)
+  const elapsedSec = busyStartedAt ? Math.max(0, Math.floor((tick - busyStartedAt) / 1000)) : 0
+  const [result, setResult] = useState<JudgeResult | null>(null)
+  const [lastAction, setLastAction] = useState<JudgeMode | null>(null)
+  const abortRef = useRef<AbortController | null>(null)
+  const [customStdin, setCustomStdin] = useState<string | null>(null)
+  const stdin = customStdin ?? exercise.sampleInput
+  const [reference, setReference] = useState<{
+    python: string
+    cpp: string
+    note: string
+  } | null>(null)
+  const [referenceTab, setReferenceTab] = useState<'python' | 'cpp'>('python')
+  const [referenceError, setReferenceError] = useState('')
+  const [confirmReference, setConfirmReference] = useState(false)
+  const [copied, setCopied] = useState(false)
+  const [fontSize, setFontSize] = useState(() => {
+    if (typeof window === 'undefined') return 15
+    const saved = Number(window.localStorage.getItem('study:editor-font'))
+    return saved >= 12 && saved <= 22 ? saved : 15
+  })
+  const [fullscreen, setFullscreen] = useState(false)
+  const busy = busyMode !== null
+
+  useEffect(() => {
+    if (!busy) return
+    const timer = setInterval(() => setTick(Date.now()), 250)
+    return () => clearInterval(timer)
+  }, [busy])
+
+  useEffect(() => {
+    if (!fullscreen) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setFullscreen(false)
     }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [fullscreen])
+
+  const runJudge = useCallback(
+    async (mode: JudgeMode) => {
+      if (abortRef.current) return
+      const snapshot = source
+      const snapshotLanguage = language
+      const controller = new AbortController()
+      abortRef.current = controller
+      setBusyMode(mode)
+      setBusyStartedAt(Date.now())
+      setTick(Date.now())
+      setLastAction(mode)
+      setResult(null)
+      try {
+        const res = await fetch('/api/study/judge', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            mode,
+            exerciseId: exercise.id,
+            language: snapshotLanguage,
+            source: snapshot,
+            ...(mode === 'run' ? { stdin } : {}),
+          }),
+          signal: controller.signal,
+        })
+        const body = (await res.json().catch(() => ({}))) as Partial<JudgeResult>
+        setResult({
+          ...body,
+          mode,
+          runtimeMs: body.runtimeMs ?? 0,
+          snapshotHash: sourceHash(snapshot),
+          snapshotLanguage,
+          error: res.ok
+            ? body.error
+            : (body.error ?? `judge request failed: ${res.status}`),
+        })
+        if (res.ok && mode === 'submit') await ctx.reload()
+      } catch (err) {
+        const cancelled =
+          err instanceof Error && err.name === 'AbortError'
+        setResult({
+          mode,
+          verdict: 'judge-error',
+          status: 'judge-error',
+          ok: false,
+          runtimeMs: 0,
+          snapshotHash: sourceHash(snapshot),
+          snapshotLanguage,
+          code: cancelled ? 'cancelled' : 'judge-unreachable',
+          error: cancelled
+            ? 'Cancelled. Nothing was stored.'
+            : 'Judge unreachable (network error). Retry.',
+        })
+      } finally {
+        abortRef.current = null
+        setBusyMode(null)
+      }
+    },
+    // ctx.reload identity changes per render; exercise/stdin/source are inputs.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [exercise.id, language, source, stdin],
+  )
+
+  const revealHint = () => {
+    draft.setValue((prev) => ({
+      ...prev,
+      hintsRevealed: Math.min((prev.hintsRevealed ?? 0) + 1, exercise.hints.length),
+      hintAttempts: prev.hintAttempts ?? history.length,
+    }))
   }
 
   const revealReference = async () => {
+    setConfirmReference(false)
     const res = await fetch(
       `/api/study/judge?exerciseId=${encodeURIComponent(exercise.id)}`,
     )
@@ -237,20 +429,47 @@ function ExerciseDetail({
       error?: string
     }
     if (!res.ok) {
-      setReference(body.error ?? `request failed: ${res.status}`)
+      setReferenceError(body.error ?? `request failed: ${res.status}`)
       return
     }
-    setReference(
-      `${body.complexityNote ?? ''}\n\n// Reference (Python)\n${body.referencePython ?? ''}\n\n// Reference (C++)\n${body.referenceCpp ?? ''}`,
-    )
+    setReference({
+      python: body.referencePython ?? '',
+      cpp: body.referenceCpp ?? '',
+      note: body.complexityNote ?? '',
+    })
+  }
+
+  const copyReference = async () => {
+    if (!reference) return
+    try {
+      await navigator.clipboard.writeText(reference[referenceTab])
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      setCopied(false)
+    }
+  }
+
+  const changeFont = (delta: number) => {
+    setFontSize((prev) => {
+      const next = Math.min(22, Math.max(12, prev + delta))
+      window.localStorage.setItem('study:editor-font', String(next))
+      return next
+    })
   }
 
   return (
     <article className="sd-practice-detail">
       <h2 ref={headingRef} tabIndex={-1}>{exercise.title}</h2>
       <p className="sd-unit-meta">
-        {exercise.difficulty} ·{' '}
+        {exercise.difficulty} · limits {JUDGE_TIME_LIMIT_MS / 1000}s /{' '}
+        {JUDGE_MEMORY_LIMIT_MB} MB per test ·{' '}
         <span role="status">{draftStatusLabel(draft.status)}</span>
+        {hintsRevealed > 0 &&
+          ` · ${hintsRevealed} hint${hintsRevealed > 1 ? 's' : ''} revealed` +
+            (draft.value.hintAttempts !== undefined
+              ? ` (after ${draft.value.hintAttempts} submission${draft.value.hintAttempts === 1 ? '' : 's'})`
+              : '')}
       </p>
       <p>{exercise.statement}</p>
       <p><strong>Input:</strong> {exercise.inputFormat}</p>
@@ -269,107 +488,181 @@ function ExerciseDetail({
       </div>
       {exercise.hints.length > 0 && (
         <div className="sd-hints">
-          {exercise.hints.slice(0, showHints).map((h, i) => (
+          {exercise.hints.slice(0, hintsRevealed).map((h, i) => (
             <p key={h} className="sd-callout">Hint {i + 1}: {h}</p>
           ))}
-          {showHints < exercise.hints.length && (
-            <button type="button" onClick={() => setShowHints(showHints + 1)}>
-              Reveal hint {showHints + 1}/{exercise.hints.length}
+          {hintsRevealed < exercise.hints.length && (
+            <button type="button" onClick={revealHint}>
+              Reveal hint {hintsRevealed + 1}/{exercise.hints.length}
             </button>
           )}
         </div>
       )}
-      <div className="sd-unit-controls">
-        <label>
-          Language{' '}
-          <select
-            value={language}
-            onChange={(e) => {
-              const next = e.target.value as JudgeLanguage
-              // Drafts are per language: switching loads that
-              // language's draft (or its starter), never carries code.
-              setLanguage(next)
-              window.localStorage.setItem('study:dsa-language', next)
-              void ctx.post({
-                type: 'setSetting',
-                key: 'dsa.language',
-                value: next,
-              })
-            }}
-          >
-            {JUDGE_LANGUAGES.map((l) => (
-              <option key={l.id} value={l.id}>{l.label}</option>
-            ))}
-          </select>
-        </label>
-      </div>
-      <label className="sd-notes">
-        Solution (whole program, stdin → stdout){' '}
-        <textarea
-          className="sd-code-editor"
-          value={source}
-          spellCheck={false}
-          rows={16}
-          onChange={(e) => setSource(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Tab') {
-              e.preventDefault()
-              const el = e.currentTarget
-              const { selectionStart, selectionEnd } = el
-              const next =
-                source.slice(0, selectionStart) + '    ' + source.slice(selectionEnd)
-              setSource(next)
-              requestAnimationFrame(() => {
-                el.selectionStart = el.selectionEnd = selectionStart + 4
-              })
-            }
-          }}
-        />
-      </label>
-      <div className="sd-unit-controls">
-        <button
-          type="button"
-          className="sd-primary"
-          disabled={busy}
-          onClick={() => void submit()}
-        >
-          {busy ? 'Judging…' : 'Submit to judge'}
-        </button>{' '}
-        <button type="button" onClick={() => void revealReference()}>
-          Reveal reference solution
-        </button>
-      </div>
-      {result && (
-        <div
-          role="status"
-          className={`sd-verdict sd-verdict-${result.verdict === 'accepted' ? 'accepted' : 'failed'}`}
-        >
-          <p>
-            <strong>
-              {result.verdict === 'accepted' ? '✓ Accepted' : `✗ ${result.verdict}`}
-            </strong>{' '}
-            — {result.testsPassed}/{result.testsTotal} tests · {result.runtimeMs} ms
-          </p>
-          {result.error && <p>{result.error}</p>}
-          {result.compileOutput && (
-            <pre className="sd-code-block">{result.compileOutput}</pre>
-          )}
-          {result.results && result.results.length > 0 && (
-            <ul className="sd-verdict-tests">
-              {result.results.map((r) => (
-                <li key={r.index}>
-                  Test {r.index + 1}: {r.verdict} · {r.runtimeMs} ms
-                  {r.verdict !== 'accepted' && r.stdoutPreview
-                    ? ` · stdout: ${r.stdoutPreview}`
-                    : ''}
-                  {r.stderrPreview ? ` · stderr: ${r.stderrPreview}` : ''}
-                </li>
+      <div className={fullscreen ? 'sd-editor-shell sd-editor-fullscreen' : 'sd-editor-shell'}>
+        <div className="sd-editor-toolbar">
+          <label>
+            Language{' '}
+            <select
+              value={language}
+              disabled={busy}
+              onChange={(e) => {
+                const next = e.target.value as JudgeLanguage
+                // Drafts are per language: switching loads that
+                // language's draft (or its starter), never carries code.
+                setLanguage(next)
+                window.localStorage.setItem('study:dsa-language', next)
+                void ctx.post({
+                  type: 'setSetting',
+                  key: 'dsa.language',
+                  value: next,
+                })
+              }}
+            >
+              {JUDGE_LANGUAGES.map((l) => (
+                <option key={l.id} value={l.id}>{l.label}</option>
               ))}
-            </ul>
+            </select>
+          </label>
+          <span className="sd-editor-tools">
+            <button type="button" onClick={() => changeFont(-1)} aria-label="Decrease editor font size">A−</button>
+            <span aria-label={`Editor font size ${fontSize} pixels`}>{fontSize}px</span>
+            <button type="button" onClick={() => changeFont(1)} aria-label="Increase editor font size">A+</button>
+            <button
+              type="button"
+              onClick={() => setFullscreen((f) => !f)}
+              aria-pressed={fullscreen}
+            >
+              {fullscreen ? 'Exit fullscreen' : 'Fullscreen'}
+            </button>
+          </span>
+        </div>
+        <p className="sd-editor-label" id={`editor-label-${exercise.id}`}>
+          Solution (whole program, stdin → stdout) · Ctrl/⌘+Enter submit ·
+          Ctrl/⌘+&apos; run · Esc leaves editor
+        </p>
+        <div className="sd-editor-resize">
+          <CodeEditor
+            language={language}
+            value={source}
+            onChange={setSource}
+            readOnly={busy}
+            fontSize={fontSize}
+            onSubmit={() => void runJudge('submit')}
+            onRun={() => void runJudge('run')}
+            ariaLabel={`Solution editor, ${language}`}
+          />
+        </div>
+        <label className="sd-run-stdin">
+          Run stdin (defaults to sample input){' '}
+          <textarea
+            value={stdin}
+            rows={3}
+            spellCheck={false}
+            disabled={busy}
+            onChange={(e) => setCustomStdin(e.target.value)}
+          />
+        </label>
+        <div className="sd-unit-controls sd-judge-actions">
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => void runJudge('run')}
+          >
+            Run
+          </button>{' '}
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => void runJudge('check')}
+          >
+            Check compile
+          </button>{' '}
+          <button
+            type="button"
+            className="sd-primary"
+            disabled={busy}
+            onClick={() => void runJudge('submit')}
+          >
+            Submit to judge
+          </button>
+          {!reference && !confirmReference && (
+            <>
+              {' '}
+              <button type="button" onClick={() => setConfirmReference(true)}>
+                Reveal reference solution
+              </button>
+            </>
           )}
         </div>
+        {confirmReference && (
+          <p className="sd-callout" role="alertdialog" aria-label="Confirm reference reveal">
+            Reveal the reference solution? Try hints and another attempt
+            first if you want the practice value.{' '}
+            <button type="button" onClick={() => void revealReference()}>
+              Yes, reveal
+            </button>{' '}
+            <button type="button" onClick={() => setConfirmReference(false)}>
+              Keep trying
+            </button>
+          </p>
+        )}
+        {busy && (
+          <div className="sd-judge-wait" role="status">
+            <p>
+              {busyMode === 'submit'
+                ? 'Judging against hidden tests'
+                : busyMode === 'run'
+                  ? 'Running your program'
+                  : 'Compiling'}
+              … {elapsedSec}s elapsed. Editor locked so the verdict
+              matches the submitted snapshot ({sourceHash(source)}).
+              {elapsedSec >= 3 &&
+                ' First request after idle cold-starts the judge container; this can take up to a minute.'}
+            </p>
+            <button
+              type="button"
+              onClick={() => abortRef.current?.abort()}
+            >
+              Cancel
+            </button>
+          </div>
+        )}
+        {result && !busy && (
+          <JudgeResultView
+            result={result}
+            onRetry={
+              result.error && lastAction
+                ? () => void runJudge(lastAction)
+                : undefined
+            }
+          />
+        )}
+      </div>
+      {referenceError && <p role="alert" className="sd-alert">{referenceError}</p>}
+      {reference && (
+        <div className="sd-reference-solution">
+          <h4>Reference solution</h4>
+          {reference.note && <p>{reference.note}</p>}
+          <div className="sd-unit-controls" role="tablist" aria-label="Reference language">
+            {(['python', 'cpp'] as const).map((tab) => (
+              <button
+                key={tab}
+                type="button"
+                role="tab"
+                aria-selected={referenceTab === tab}
+                className={referenceTab === tab ? 'sd-primary' : undefined}
+                onClick={() => setReferenceTab(tab)}
+              >
+                {tab === 'python' ? 'Python' : 'C++'}
+              </button>
+            ))}{' '}
+            <button type="button" onClick={() => void copyReference()}>
+              {copied ? 'Copied ✓' : 'Copy'}
+            </button>
+          </div>
+          <ReferenceCode language={referenceTab} code={reference[referenceTab]} />
+        </div>
       )}
-      {reference && <pre className="sd-code-block">{reference}</pre>}
       {history.length > 0 && (
         <>
           <h4>Your submissions</h4>
@@ -395,6 +688,152 @@ function ExerciseDetail({
   )
 }
 
+function DiffTokens({ text, changed }: { text: string; changed: boolean }) {
+  return (
+    <span className={changed ? 'sd-diff-changed' : undefined}>{text} </span>
+  )
+}
+
+function JudgeResultView({
+  result,
+  onRetry,
+}: {
+  result: JudgeResult
+  onRetry?: () => void
+}) {
+  const snapshot = `snapshot ${result.snapshotHash} · ${result.snapshotLanguage}`
+  if (result.error) {
+    return (
+      <div role="status" className="sd-verdict sd-verdict-failed">
+        <p><strong>✗ {result.code ?? 'judge-error'}</strong> — {snapshot}</p>
+        <p>{result.error}</p>
+        {onRetry && result.code !== 'cancelled' && (
+          <button type="button" onClick={onRetry}>Retry</button>
+        )}
+      </div>
+    )
+  }
+  if (result.mode === 'check') {
+    return (
+      <div
+        role="status"
+        className={`sd-verdict ${result.ok ? 'sd-verdict-accepted' : 'sd-verdict-failed'}`}
+      >
+        <p>
+          <strong>{result.ok ? '✓ Compiles' : '✗ Compile error'}</strong> —{' '}
+          {result.runtimeMs} ms · {snapshot}
+        </p>
+        {result.compileOutput && (
+          <pre className="sd-code-block">{result.compileOutput}</pre>
+        )}
+      </div>
+    )
+  }
+  if (result.mode === 'run') {
+    const ok = result.status === 'ok'
+    return (
+      <div
+        role="status"
+        className={`sd-verdict ${ok ? 'sd-verdict-accepted' : 'sd-verdict-failed'}`}
+      >
+        <p>
+          <strong>{ok ? '✓ Ran' : `✗ ${result.status}`}</strong> —{' '}
+          {result.runtimeMs} ms · exit {result.exitCode ?? '—'}
+          {result.signal ? ` · signal ${result.signal}` : ''} · {snapshot}
+        </p>
+        {result.compileOutput && (
+          <>
+            <h5>Compiler diagnostics</h5>
+            <pre className="sd-code-block">{result.compileOutput}</pre>
+          </>
+        )}
+        <h5>stdout{result.stdoutTruncated ? ' (truncated)' : ''}</h5>
+        <pre className="sd-code-block">{result.stdout || '(empty)'}</pre>
+        {result.stderr && (
+          <>
+            <h5>stderr{result.stderrTruncated ? ' (truncated)' : ''}</h5>
+            <pre className="sd-code-block">{result.stderr}</pre>
+          </>
+        )}
+      </div>
+    )
+  }
+  const accepted = result.verdict === 'accepted'
+  const failure = result.firstFailure
+  const diff = failure
+    ? diffTokens(failure.expectedStdout, failure.actualStdout)
+    : null
+  return (
+    <div
+      role="status"
+      className={`sd-verdict ${accepted ? 'sd-verdict-accepted' : 'sd-verdict-failed'}`}
+    >
+      <p>
+        <strong>{accepted ? '✓ Accepted' : `✗ ${result.verdict}`}</strong> —{' '}
+        {result.testsPassed}/{result.testsTotal} tests · {result.runtimeMs} ms
+        {' · '}{snapshot}
+      </p>
+      {result.compileOutput && (
+        <>
+          <h5>Compiler diagnostics</h5>
+          <pre className="sd-code-block">{result.compileOutput}</pre>
+        </>
+      )}
+      {failure && diff && (
+        <div className="sd-first-failure">
+          <h5>
+            First failing test (#{failure.index + 1}) — disclosed for
+            debugging; remaining tests stay hidden
+          </h5>
+          <p>Input{failure.stdinTruncated ? ' (truncated)' : ''}</p>
+          <pre className="sd-code-block">{failure.stdin || '(empty)'}</pre>
+          <div className="sd-sample-grid">
+            <div>
+              <p>Expected{failure.expectedTruncated ? ' (truncated)' : ''}</p>
+              <pre className="sd-code-block sd-diff-block">
+                {diff.expected.map((t, i) => (
+                  <DiffTokens key={i} text={t.text} changed={t.changed} />
+                ))}
+                {diff.expected.length === 0 && '(empty)'}
+              </pre>
+            </div>
+            <div>
+              <p>Your output{failure.actualTruncated ? ' (truncated)' : ''}</p>
+              <pre className="sd-code-block sd-diff-block">
+                {diff.actual.map((t, i) => (
+                  <DiffTokens key={i} text={t.text} changed={t.changed} />
+                ))}
+                {diff.actual.length === 0 && '(empty)'}
+              </pre>
+            </div>
+          </div>
+          <p className="sd-diff-note">
+            Highlighted tokens differ (comparison is whitespace-insensitive).
+            {diff.capped && ' Diff capped for large output.'}
+          </p>
+        </div>
+      )}
+      {result.results && result.results.length > 0 && (
+        <ul className="sd-verdict-tests">
+          {result.results.map((r) => (
+            <li key={r.index}>
+              Test {r.index + 1}: {r.verdict} · {r.runtimeMs} ms
+              {r.exitCode !== undefined && r.exitCode !== null && r.verdict !== 'accepted'
+                ? ` · exit ${r.exitCode}`
+                : ''}
+              {r.signal ? ` · signal ${r.signal}` : ''}
+              {r.verdict !== 'accepted' && r.stdoutPreview
+                ? ` · stdout: ${r.stdoutPreview}`
+                : ''}
+              {r.stderrPreview ? ` · stderr: ${r.stderrPreview}` : ''}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )
+}
+
 function Reference() {
   return (
     <section className="sd-section sd-reference">
@@ -410,7 +849,10 @@ function Reference() {
       <h3>Judge contract</h3>
       <ul>
         <li>Whole program: read all stdin, write stdout, exit 0.</li>
+        <li>Run uses sample/custom stdin and stores nothing; Check compile-checks only; Submit runs hidden tests and stores the submission.</li>
+        <li>Limits: {JUDGE_TIME_LIMIT_MS / 1000}s and {JUDGE_MEMORY_LIMIT_MB} MB per test.</li>
         <li>Comparison is token-based (whitespace-insensitive); print exact values, no prompts or debug output.</li>
+        <li>On a wrong answer, the first failing test is disclosed with a token diff; the rest stay hidden.</li>
         <li>Hidden tests include edge cases from the constraints; solutions must meet the stated bounds in the worst case, not just on samples.</li>
         <li>Java: public class must be <code>Main</code>. C++17, Python 3, Go, Node JavaScript.</li>
       </ul>
