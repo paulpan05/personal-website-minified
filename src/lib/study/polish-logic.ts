@@ -1,0 +1,281 @@
+/**
+ * Pure logic for the study polish PR: quiz shuffling, flashcard daily
+ * caps, pace math, streaks, export shape, and input validation.
+ * Kept dependency-free so tests can exercise it directly.
+ */
+
+import type { Flashcard, QuizQuestion } from '@/lib/study/types'
+
+/* ---- seeded shuffle (deterministic per attempt seed) ---- */
+
+export function hashSeed(text: string): number {
+  let h = 2166136261
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i)
+    h = Math.imul(h, 16777619)
+  }
+  return h >>> 0
+}
+
+export function mulberry32(seed: number): () => number {
+  let a = seed >>> 0
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0
+    let t = a
+    t = Math.imul(t ^ (t >>> 15), t | 1)
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+}
+
+export function shuffled<T>(items: readonly T[], seedText: string): T[] {
+  const rand = mulberry32(hashSeed(seedText))
+  const out = [...items]
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1))
+    ;[out[i], out[j]] = [out[j], out[i]]
+  }
+  return out
+}
+
+export interface ShuffledQuestion extends QuizQuestion {
+  /** Original option index for each displayed option. */
+  optionOrder: number[]
+}
+
+/** Shuffle question order and each question's options for one attempt. */
+export function shuffleQuiz(
+  questions: readonly QuizQuestion[],
+  seedText: string,
+): ShuffledQuestion[] {
+  return shuffled(questions, `${seedText}:questions`).map((q) => {
+    const optionOrder = shuffled(
+      q.options.map((_, i) => i),
+      `${seedText}:options:${q.id}`,
+    )
+    return {
+      ...q,
+      options: optionOrder.map((i) => q.options[i]),
+      correct: optionOrder.indexOf(q.correct),
+      optionOrder,
+    }
+  })
+}
+
+/* ---- flashcard daily cap ---- */
+
+export interface CardRowLike {
+  card_id: string
+  due_at: string
+}
+
+export interface CardQueue {
+  /** Cards to study this session: due reviews first, then capped new. */
+  queue: Flashcard[]
+  dueReviews: number
+  newAvailable: number
+  newIncluded: number
+  /** New cards held back by the daily cap. */
+  newHeldBack: number
+}
+
+export const DEFAULT_NEW_CARDS_PER_DAY = 20
+
+/**
+ * Due reviews are never capped (forgetting curve wins); brand-new
+ * cards are capped per session/day so day one is not the whole deck.
+ * newCardsPerDay <= 0 means no cap.
+ */
+export function buildCardQueue(
+  cards: readonly Flashcard[],
+  rows: ReadonlyMap<string, CardRowLike>,
+  nowMs: number,
+  newCardsPerDay: number,
+  introducedToday = 0,
+): CardQueue {
+  const reviews: Flashcard[] = []
+  const fresh: Flashcard[] = []
+  for (const card of cards) {
+    const row = rows.get(card.id)
+    if (!row) fresh.push(card)
+    else if (new Date(row.due_at).getTime() <= nowMs) reviews.push(card)
+  }
+  reviews.sort(
+    (a, b) =>
+      new Date(rows.get(a.id)!.due_at).getTime() -
+      new Date(rows.get(b.id)!.due_at).getTime(),
+  )
+  const allowance =
+    newCardsPerDay <= 0
+      ? fresh.length
+      : Math.max(0, newCardsPerDay - introducedToday)
+  const included = fresh.slice(0, allowance)
+  return {
+    queue: [...reviews, ...included],
+    dueReviews: reviews.length,
+    newAvailable: fresh.length,
+    newIncluded: included.length,
+    newHeldBack: fresh.length - included.length,
+  }
+}
+
+/** Due counts for hub/Today without building a session queue. */
+export function dueCardCounts(
+  totalCards: number,
+  rows: readonly CardRowLike[],
+  nowMs: number,
+): { dueReviews: number; newCards: number; dueTotal: number } {
+  const dueReviews = rows.filter(
+    (r) => new Date(r.due_at).getTime() <= nowMs,
+  ).length
+  const newCards = Math.max(0, totalCards - rows.length)
+  return { dueReviews, newCards, dueTotal: dueReviews + newCards }
+}
+
+/* ---- streak + pace ---- */
+
+export function computeStreak(
+  activityDays: readonly string[],
+  todayIso: string,
+): number {
+  const days = new Set(activityDays)
+  const cursor = new Date(`${todayIso}T00:00:00Z`)
+  if (!days.has(todayIso)) cursor.setUTCDate(cursor.getUTCDate() - 1)
+  let count = 0
+  while (days.has(cursor.toISOString().slice(0, 10))) {
+    count += 1
+    cursor.setUTCDate(cursor.getUTCDate() - 1)
+  }
+  return count
+}
+
+export interface Pace {
+  /** 1-based week since plan start; null without a start date. */
+  weekNumber: number | null
+  /** Hours that should be done by now at the weekly rate. */
+  expectedHours: number | null
+  doneHours: number
+  remainingHours: number
+  /** Projected finish date ISO (yyyy-mm-dd). */
+  projectedFinish: string
+  status: 'no-start' | 'on-track' | 'behind' | 'complete'
+  /** Hours behind/ahead of pace (positive = ahead); null w/o start. */
+  deltaHours: number | null
+  /** Whether projection meets the target date; null w/o target. */
+  meetsTarget: boolean | null
+}
+
+export function computePace(args: {
+  nowMs: number
+  planStart: string // yyyy-mm-dd or ''
+  targetDate: string
+  weeklyHours: number
+  doneHours: number
+  totalHours: number
+}): Pace {
+  const remainingHours = Math.max(0, args.totalHours - args.doneHours)
+  const weeksLeft =
+    args.weeklyHours > 0 ? remainingHours / args.weeklyHours : 0
+  const projectedFinish = new Date(
+    args.nowMs + weeksLeft * 7 * 86400000,
+  )
+    .toISOString()
+    .slice(0, 10)
+  const meetsTarget = args.targetDate
+    ? projectedFinish <= args.targetDate
+    : null
+  if (remainingHours <= 0) {
+    return {
+      weekNumber: null,
+      expectedHours: null,
+      doneHours: args.doneHours,
+      remainingHours: 0,
+      projectedFinish,
+      status: 'complete',
+      deltaHours: null,
+      meetsTarget,
+    }
+  }
+  const startMs = args.planStart
+    ? new Date(`${args.planStart}T00:00:00Z`).getTime()
+    : NaN
+  if (!Number.isFinite(startMs)) {
+    return {
+      weekNumber: null,
+      expectedHours: null,
+      doneHours: args.doneHours,
+      remainingHours,
+      projectedFinish,
+      status: 'no-start',
+      deltaHours: null,
+      meetsTarget,
+    }
+  }
+  const elapsedWeeks = Math.max(0, (args.nowMs - startMs) / (7 * 86400000))
+  const expectedHours = Math.min(
+    args.totalHours,
+    elapsedWeeks * args.weeklyHours,
+  )
+  const deltaHours = args.doneHours - expectedHours
+  return {
+    weekNumber: Math.floor(elapsedWeeks) + 1,
+    expectedHours,
+    doneHours: args.doneHours,
+    remainingHours,
+    projectedFinish,
+    // Half a week of slack counts as on-track; estimates are rough.
+    status: deltaHours >= -args.weeklyHours / 2 ? 'on-track' : 'behind',
+    deltaHours,
+    meetsTarget,
+  }
+}
+
+/* ---- validation ---- */
+
+export function validateWeeklyHours(
+  raw: string,
+): { ok: true; value: number } | { ok: false; error: string } {
+  if (raw.trim() === '') return { ok: false, error: 'Enter hours per week.' }
+  const value = Number(raw)
+  if (!Number.isFinite(value))
+    return { ok: false, error: 'Hours must be a number.' }
+  if (value < 1 || value > 40)
+    return { ok: false, error: 'Hours must be between 1 and 40.' }
+  return { ok: true, value }
+}
+
+export function validateEstimatorInput(
+  raw: string,
+  label: string,
+): { ok: true; value: number } | { ok: false; error: string } {
+  if (raw.trim() === '') return { ok: false, error: `${label} is required.` }
+  const value = Number(raw)
+  if (!Number.isFinite(value))
+    return { ok: false, error: `${label} must be a number.` }
+  if (value < 0) return { ok: false, error: `${label} cannot be negative.` }
+  return { ok: true, value }
+}
+
+/* ---- export ---- */
+
+export interface ProgressExport {
+  format: 'study-progress-export'
+  version: 1
+  exportedAt: string
+  section: string
+  state: unknown
+}
+
+export function buildProgressExport(
+  section: string,
+  state: unknown,
+  exportedAt: string,
+): ProgressExport {
+  return {
+    format: 'study-progress-export',
+    version: 1,
+    exportedAt,
+    section,
+    state,
+  }
+}

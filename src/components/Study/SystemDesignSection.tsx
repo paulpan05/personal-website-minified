@@ -7,6 +7,7 @@ import StudySection, {
   type SectionContext,
 } from '@/components/Study/StudySection'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
+import { validateEstimatorInput } from '@/lib/study/polish-logic'
 import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '@/lib/system-design/content'
 import { SD_RUBRICS } from '@/lib/system-design/rubrics'
 import {
@@ -45,6 +46,16 @@ export default function SystemDesignSection() {
         </p>
       }
       todayPracticeNote="One timed, rubric-judged practice prompt per week on Normal; most days on Accelerated."
+      nextPractice={(state) => {
+        const attempted = new Set(state.rubricAttempts.map((a) => a.prompt_id))
+        const next = PRACTICE.find((prompt) => !attempted.has(prompt.id)) ?? PRACTICE[0]
+        return next
+          ? {
+              label: `${attempted.has(next.id) ? 'Revisit prompt' : 'Next prompt'}: ${next.title}`,
+              href: `/study/system-design/practice/${next.id}`,
+            }
+          : null
+      }}
       practiceTab={{
         id: 'practice',
         label: 'Practice',
@@ -64,6 +75,28 @@ export default function SystemDesignSection() {
 }
 
 function Checklist({ ctx }: { ctx: SectionContext }) {
+  // Optimistic overrides keyed by topic; persisted value lives in
+  // settings under `checklist.<topic>` ('1' = checked).
+  const [overrides, setOverrides] = useState<Record<string, boolean>>({})
+  const isChecked = (topic: string) =>
+    overrides[topic] ?? ctx.state.settings[`checklist.${topic}`] === '1'
+  const checkedCount = CHECKLIST.filter((item) => isChecked(item.topic)).length
+
+  const toggle = (topic: string, next: boolean) => {
+    setOverrides((prev) => ({ ...prev, [topic]: next }))
+    void ctx
+      .post({
+        type: 'setSetting',
+        key: `checklist.${topic}`,
+        value: next ? '1' : '0',
+      })
+      .then((ok) => {
+        if (!ok) {
+          setOverrides((prev) => ({ ...prev, [topic]: !next }))
+        }
+      })
+  }
+
   return (
     <section className="sd-section">
       <h2>Primer checklist</h2>
@@ -72,12 +105,24 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
         practice prompts from The System Design Primer by Donne Martin,
         licensed CC BY 4.0.
       </p>
+      <p className="sd-unit-meta" role="status">
+        {checkedCount}/{CHECKLIST.length} checked
+      </p>
       <ul className="sd-checklist">
         {CHECKLIST.map((item) => {
           const unit = UNITS.find((u) => u.id === item.unitId)
+          const checked = isChecked(item.topic)
           return (
             <li key={item.topic}>
-              {item.topic} —{' '}
+              <label>
+                <input
+                  type="checkbox"
+                  checked={checked}
+                  onChange={(e) => toggle(item.topic, e.target.checked)}
+                />{' '}
+                <span>{item.topic}</span>
+              </label>{' '}
+              —{' '}
               {unit ? (
                 <button
                   type="button"
@@ -89,7 +134,10 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
               ) : (
                 'checklist-only'
               )}{' '}
-              {item.note}
+              {item.note}{' '}
+              <Link href="/study/system-design?tab=practice">
+                Practice prompts
+              </Link>
             </li>
           )
         })}
@@ -604,7 +652,12 @@ function RubricAttempt({
         </>
       )}
 
-      {attempts.length > 0 && (
+      {attempts.length === 0 ? (
+        <div className="sd-history">
+          <h4>Attempt history</h4>
+          <p>No attempts yet — your saved attempts will appear here.</p>
+        </div>
+      ) : (
         <div className="sd-history">
           <h4>Attempt history — {trendLabel(attemptTrend(attempts))}</h4>
           <ul className="sd-history-list">
@@ -693,11 +746,20 @@ function RubricAttempt({
 }
 
 function Reference() {
-  const [dau, setDau] = useState(1000000)
-  const [perUser, setPerUser] = useState(20)
-  const [peak, setPeak] = useState(3)
-  const [bytes, setBytes] = useState(1000)
-  const reqDay = dau * perUser
+  const [dau, setDau] = useState('1000000')
+  const [perUser, setPerUser] = useState('20')
+  const [peak, setPeak] = useState('3')
+  const [bytes, setBytes] = useState('1000')
+  const fields = [
+    { label: 'DAU', value: dau, set: setDau },
+    { label: 'Requests/user/day', value: perUser, set: setPerUser },
+    { label: 'Peak factor', value: peak, set: setPeak },
+    { label: 'Bytes/request', value: bytes, set: setBytes },
+  ]
+  const validated = fields.map((f) => validateEstimatorInput(f.value, f.label))
+  const errors = validated.flatMap((v) => (v.ok ? [] : [v.error]))
+  const values = validated.map((v) => (v.ok ? v.value : 0))
+  const reqDay = values[0] * values[1]
   const avgQps = reqDay / 86400
   return (
     <section className="sd-section sd-reference">
@@ -705,16 +767,31 @@ function Reference() {
       <h3>Back-of-the-envelope estimator</h3>
       <p>Inputs are your hypothetical assumptions, not measured company figures.</p>
       <div className="sd-estimator">
-        <label>DAU <input type="number" value={dau} onChange={(e) => setDau(Number(e.target.value))} /></label>{' '}
-        <label>Requests/user/day <input type="number" value={perUser} onChange={(e) => setPerUser(Number(e.target.value))} /></label>{' '}
-        <label>Peak factor <input type="number" value={peak} onChange={(e) => setPeak(Number(e.target.value))} /></label>{' '}
-        <label>Bytes/request <input type="number" value={bytes} onChange={(e) => setBytes(Number(e.target.value))} /></label>
+        {fields.map((f, i) => (
+          <label key={f.label}>
+            {f.label}{' '}
+            <input
+              inputMode="decimal"
+              value={f.value}
+              aria-invalid={!validated[i].ok}
+              onChange={(e) => f.set(e.target.value)}
+            />
+          </label>
+        ))}
       </div>
-      <ul className="sd-estimator-results">
-        <li>{reqDay.toLocaleString()} requests/day</li>
-        <li>{avgQps.toFixed(1)} average QPS · {(avgQps * peak).toFixed(1)} peak QPS</li>
-        <li>{((reqDay * bytes) / 1e9).toFixed(2)} GB/day ingress at that size</li>
-      </ul>
+      {errors.length > 0 ? (
+        <ul className="sd-inline-error" role="alert">
+          {errors.map((error) => (
+            <li key={error}>{error}</li>
+          ))}
+        </ul>
+      ) : (
+        <ul className="sd-estimator-results">
+          <li>{reqDay.toLocaleString()} requests/day</li>
+          <li>{avgQps.toFixed(1)} average QPS · {(avgQps * values[2]).toFixed(1)} peak QPS</li>
+          <li>{((reqDay * values[3]) / 1e9).toFixed(2)} GB/day ingress at that size</li>
+        </ul>
+      )}
       <h3>Availability nines (arithmetic)</h3>
       <ul>
         <li>99.9% ≈ 8.77 hours downtime/year</li>
