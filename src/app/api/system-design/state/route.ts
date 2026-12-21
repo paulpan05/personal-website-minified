@@ -1,12 +1,13 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
-import { requireAccess } from '@/lib/system-design/access'
+import { resolveStudyUser } from '@/lib/system-design/identity'
 
 export const dynamic = 'force-dynamic'
 
 /**
  * Synced study progress for the private /system-design tab.
- * GET returns all progress tables; POST applies one action.
- * Auth: Cloudflare Access JWT (see src/lib/system-design/access.ts).
+ * GET returns the signed-in user's progress; POST applies one action.
+ * Auth/identity: resolveStudyUser (src/lib/system-design/identity.ts) —
+ * every query is scoped to that user_id; the client never sends one.
  * Without a database binding: 503 + explicit error (repo convention).
  */
 
@@ -26,42 +27,70 @@ function unavailable(): Response {
   )
 }
 
-async function touchActivity(db: D1Database): Promise<void> {
+async function touchActivity(db: D1Database, userId: string): Promise<void> {
   const day = new Date().toISOString().slice(0, 10)
   await db
     .prepare(
-      `INSERT INTO sd_activity (day, count) VALUES (?1, 1)
-       ON CONFLICT(day) DO UPDATE SET count = count + 1`,
+      `INSERT INTO sd_activity (user_id, day, count) VALUES (?1, ?2, 1)
+       ON CONFLICT(user_id, day) DO UPDATE SET count = count + 1`,
     )
-    .bind(day)
+    .bind(userId, day)
     .run()
 }
 
 export async function GET(request: Request): Promise<Response> {
-  const access = await requireAccess(request.headers)
-  if (!access.ok) {
-    return Response.json({ error: access.error }, { status: access.status })
-  }
   const db = getDb()
-  if (!db) return unavailable()
   try {
+    const user = await resolveStudyUser(db, request.headers)
+    if (!user.ok) {
+      return Response.json({ error: user.error }, { status: user.status })
+    }
+    if (!db) return unavailable()
+    const uid = user.userId
+    // Explicit column lists (no user_id) keep the response shape identical
+    // to the single-user era.
     const [topics, cards, quiz, practice, settings, activity] =
       await Promise.all([
-        db.prepare('SELECT * FROM sd_topic_progress').all(),
-        db.prepare('SELECT * FROM sd_card_state').all(),
         db
           .prepare(
-            'SELECT * FROM sd_quiz_attempts ORDER BY id DESC LIMIT 100',
+            `SELECT topic_id, status, confidence, bookmark, note, updated_at
+             FROM sd_topic_progress WHERE user_id = ?1`,
           )
+          .bind(uid)
           .all(),
         db
           .prepare(
-            'SELECT * FROM sd_practice_sessions ORDER BY id DESC LIMIT 100',
+            `SELECT card_id, ease, interval_days, repetitions, due_at, updated_at
+             FROM sd_card_state WHERE user_id = ?1`,
           )
+          .bind(uid)
           .all(),
-        db.prepare('SELECT key, value FROM sd_settings').all(),
         db
-          .prepare('SELECT * FROM sd_activity ORDER BY day DESC LIMIT 60')
+          .prepare(
+            `SELECT id, scope, score, total, created_at
+             FROM sd_quiz_attempts WHERE user_id = ?1
+             ORDER BY id DESC LIMIT 100`,
+          )
+          .bind(uid)
+          .all(),
+        db
+          .prepare(
+            `SELECT id, question_id, notes, rating, duration_sec, created_at
+             FROM sd_practice_sessions WHERE user_id = ?1
+             ORDER BY id DESC LIMIT 100`,
+          )
+          .bind(uid)
+          .all(),
+        db
+          .prepare('SELECT key, value FROM sd_settings WHERE user_id = ?1')
+          .bind(uid)
+          .all(),
+        db
+          .prepare(
+            `SELECT day, count FROM sd_activity WHERE user_id = ?1
+             ORDER BY day DESC LIMIT 60`,
+          )
+          .bind(uid)
           .all(),
       ])
     return Response.json({
@@ -81,7 +110,7 @@ export async function GET(request: Request): Promise<Response> {
     return Response.json(
       {
         error:
-          'system design study unavailable: database error (migration 0005 applied?)',
+          'system design study unavailable: database error (migrations 0005/0006 applied?)',
       },
       { status: 503 },
     )
@@ -103,20 +132,21 @@ function num(value: unknown, fallback = 0): number {
 }
 
 export async function POST(request: Request): Promise<Response> {
-  const access = await requireAccess(request.headers)
-  if (!access.ok) {
-    return Response.json({ error: access.error }, { status: access.status })
-  }
   const db = getDb()
-  if (!db) return unavailable()
-  let body: ActionBody
-  try {
-    body = (await request.json()) as ActionBody
-  } catch {
-    return Response.json({ error: 'invalid JSON body' }, { status: 400 })
-  }
   const now = new Date().toISOString()
   try {
+    const user = await resolveStudyUser(db, request.headers)
+    if (!user.ok) {
+      return Response.json({ error: user.error }, { status: user.status })
+    }
+    if (!db) return unavailable()
+    const uid = user.userId
+    let body: ActionBody
+    try {
+      body = (await request.json()) as ActionBody
+    } catch {
+      return Response.json({ error: 'invalid JSON body' }, { status: 400 })
+    }
     switch (body.type) {
       case 'setTopic': {
         const topicId = str(body.topicId, 200)
@@ -124,9 +154,9 @@ export async function POST(request: Request): Promise<Response> {
         await db
           .prepare(
             `INSERT INTO sd_topic_progress
-               (topic_id, status, confidence, bookmark, note, updated_at)
-             VALUES (?1, ?2, ?3, ?4, ?5, ?6)
-             ON CONFLICT(topic_id) DO UPDATE SET
+               (user_id, topic_id, status, confidence, bookmark, note, updated_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
+             ON CONFLICT(user_id, topic_id) DO UPDATE SET
                status = excluded.status,
                confidence = excluded.confidence,
                bookmark = excluded.bookmark,
@@ -134,6 +164,7 @@ export async function POST(request: Request): Promise<Response> {
                updated_at = excluded.updated_at`,
           )
           .bind(
+            uid,
             topicId,
             str(body.status, 50) || 'not-started',
             Math.max(0, Math.min(5, Math.round(num(body.confidence)))),
@@ -150,9 +181,9 @@ export async function POST(request: Request): Promise<Response> {
         await db
           .prepare(
             `INSERT INTO sd_card_state
-               (card_id, ease, interval_days, repetitions, due_at, updated_at)
-             VALUES (?1, ?2, ?3, ?4, ?5, ?6)
-             ON CONFLICT(card_id) DO UPDATE SET
+               (user_id, card_id, ease, interval_days, repetitions, due_at, updated_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
+             ON CONFLICT(user_id, card_id) DO UPDATE SET
                ease = excluded.ease,
                interval_days = excluded.interval_days,
                repetitions = excluded.repetitions,
@@ -160,6 +191,7 @@ export async function POST(request: Request): Promise<Response> {
                updated_at = excluded.updated_at`,
           )
           .bind(
+            uid,
             cardId,
             Math.max(1.3, Math.min(3.5, num(body.ease, 2.5))),
             Math.max(0, num(body.intervalDays)),
@@ -173,10 +205,12 @@ export async function POST(request: Request): Promise<Response> {
       case 'recordQuiz': {
         await db
           .prepare(
-            `INSERT INTO sd_quiz_attempts (scope, score, total, created_at)
-             VALUES (?1, ?2, ?3, ?4)`,
+            `INSERT INTO sd_quiz_attempts
+               (user_id, scope, score, total, created_at)
+             VALUES (?1, ?2, ?3, ?4, ?5)`,
           )
           .bind(
+            uid,
             str(body.scope, 200) || 'all',
             Math.max(0, Math.round(num(body.score))),
             Math.max(0, Math.round(num(body.total))),
@@ -191,10 +225,11 @@ export async function POST(request: Request): Promise<Response> {
         await db
           .prepare(
             `INSERT INTO sd_practice_sessions
-               (question_id, notes, rating, duration_sec, created_at)
-             VALUES (?1, ?2, ?3, ?4, ?5)`,
+               (user_id, question_id, notes, rating, duration_sec, created_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6)`,
           )
           .bind(
+            uid,
             questionId,
             str(body.notes),
             Math.max(0, Math.min(5, Math.round(num(body.rating)))),
@@ -209,33 +244,39 @@ export async function POST(request: Request): Promise<Response> {
         if (!key) break
         await db
           .prepare(
-            `INSERT INTO sd_settings (key, value) VALUES (?1, ?2)
-             ON CONFLICT(key) DO UPDATE SET value = excluded.value`,
+            `INSERT INTO sd_settings (user_id, key, value) VALUES (?1, ?2, ?3)
+             ON CONFLICT(user_id, key) DO UPDATE SET value = excluded.value`,
           )
-          .bind(key, str(body.value, 1000))
+          .bind(uid, key, str(body.value, 1000))
           .run()
         break
       }
       case 'resetProgress': {
         await db.batch([
-          db.prepare('DELETE FROM sd_topic_progress'),
-          db.prepare('DELETE FROM sd_card_state'),
-          db.prepare('DELETE FROM sd_quiz_attempts'),
-          db.prepare('DELETE FROM sd_practice_sessions'),
-          db.prepare('DELETE FROM sd_activity'),
+          db
+            .prepare('DELETE FROM sd_topic_progress WHERE user_id = ?1')
+            .bind(uid),
+          db.prepare('DELETE FROM sd_card_state WHERE user_id = ?1').bind(uid),
+          db
+            .prepare('DELETE FROM sd_quiz_attempts WHERE user_id = ?1')
+            .bind(uid),
+          db
+            .prepare('DELETE FROM sd_practice_sessions WHERE user_id = ?1')
+            .bind(uid),
+          db.prepare('DELETE FROM sd_activity WHERE user_id = ?1').bind(uid),
         ])
         break
       }
       default:
         return Response.json({ error: 'unknown action type' }, { status: 400 })
     }
-    await touchActivity(db)
+    await touchActivity(db, uid)
     return Response.json({ ok: true, source: 'd1' })
   } catch {
     return Response.json(
       {
         error:
-          'system design study unavailable: database error (migration 0005 applied?)',
+          'system design study unavailable: database error (migrations 0005/0006 applied?)',
       },
       { status: 503 },
     )

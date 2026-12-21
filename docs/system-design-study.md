@@ -10,7 +10,8 @@ and prompts attributed to Donne Martin, CC BY 4.0).
 
 Curriculum content lives in `src/lib/system-design/content.ts`. Only study
 progress is stored, in D1 tables created by
-`migrations/0005_system_design_study.sql`, via
+`migrations/0005_system_design_study.sql` and partitioned per user by
+`migrations/0006_system_design_multi_user.sql`, via
 `/api/system-design/state`.
 
 ## Privacy model (read before deploying)
@@ -48,10 +49,92 @@ data is served. The route is `noindex`.
 ### D1 migration
 
 ```sh
-npx wrangler d1 migrations apply DB --remote   # applies 0005
+npx wrangler d1 migrations apply DB --remote   # applies 0005, 0006
 ```
 
-Local: `npx wrangler d1 execute DB --local --file=migrations/0005_system_design_study.sql`
+Local: apply `migrations/0005_system_design_study.sql` then
+`migrations/0006_system_design_multi_user.sql` with
+`npx wrangler d1 execute DB --local --file=...`, then run the owner
+backfill below with your dev email if you want pre-existing local rows.
+
+## Multi-user model
+
+Progress is partitioned by `user_id` in every `sd_*` table (composite
+keys like `(user_id, topic_id)`; append tables carry a `user_id` index).
+`sd_users(id, email, created_at)` holds one row per person: `id` is a
+stable opaque UUID, never the email, so email changes and future OAuth
+subjects cannot orphan data.
+
+The single seam between authentication and data is
+`resolveStudyUser()` in `src/lib/system-design/identity.ts`: today it
+takes the verified Cloudflare Access JWT email (normalized
+trim/lowercase; a token with no email claim fails closed), provisions
+the `sd_users` row on first sight, and returns the `userId` every query
+is scoped to. The client never sends a user id. The local-dev bypass
+resolves to a fixed `dev@localhost` user. The API response shape is
+unchanged from the single-user era.
+
+### Adding an invite-only user (today)
+
+1. Zero Trust dashboard → Access controls → the "System Design Study"
+   application → policy → add the person's email to the Allow include.
+2. That's all. On their first sign-in the resolver provisions their
+   `sd_users` row and they start with an empty dataset; they cannot
+   read, write, or reset anyone else's progress (reset is scoped to the
+   caller's `user_id`).
+
+Note Zero Trust Free covers up to 50 users; invite-only beyond that is
+per-seat pricing, one of the triggers for the public-signup swap below.
+
+### Migration 0006 rollout order (production)
+
+Run these back to back; the owner's email is not in this public repo,
+so step 2 is a manual statement with the real address substituted:
+
+1. Apply the migration (D1 console paste, or
+   `npx wrangler d1 migrations apply DB --remote`). Existing rows land
+   under the placeholder user `legacy-owner`; old code still serves
+   reads and append-only inserts (via the `user_id` DEFAULT) during the
+   window. Old upserts answer 503 in the window — their
+   `ON CONFLICT(topic_id)` target no longer exists once keys are
+   composite, and no schema keeps both that target and per-user rows.
+   Nothing is lost; keep the window to minutes.
+2. Owner backfill, immediately, before deploying:
+
+   ```sql
+   UPDATE sd_users SET email = '<owner-email>'
+   WHERE id = 'legacy-owner';
+   ```
+
+   (Use the exact email on the Access policy, lowercased.) This is
+   deliberately a manual statement rather than first-login auto-claim:
+   if a second allowlisted user signed in before the owner, auto-claim
+   would hand them the owner's progress. If this step is missed and the
+   owner signs in first, they get a fresh empty dataset and the old rows
+   stay under `legacy-owner` — recoverable by deleting the auto-created
+   `sd_users` row for the owner email (only if they have written no new
+   progress yet) and then running the backfill.
+3. Deploy the new code (merge to `main`). The resolver now finds the
+   `legacy-owner` row by the owner's email, so existing progress is
+   unchanged.
+
+### Future public-signup swap (not built)
+
+If the tab ever opens to public registration, Access stops being the
+auth layer (no signup flow, hand-administered allowlist, 50-user free
+ceiling). The swap is contained by design:
+
+1. Add an identities table, e.g.
+   `sd_identities(provider, subject, user_id, PRIMARY KEY (provider, subject))`,
+   mapping OAuth/passkey credentials onto existing `sd_users` rows.
+2. Replace the inside of `resolveStudyUser()` with session validation
+   against that table; keep its return shape. No data code changes.
+3. Add what public signup additionally needs and Access currently
+   provides or makes moot: registration/email verification, abuse and
+   rate limiting on writes, account deletion/export, a privacy policy.
+4. Retire the Access application (or keep it only for an admin path)
+   once sessions are proven; existing users keep their `user_id` and
+   progress throughout.
 
 ### Local development
 
@@ -71,8 +154,13 @@ Cloudflare side is done: Zero Trust Free active (team domain
 `vars`, and the `sd_*` D1 tables created and verified (migration `0005`
 applied via the D1 console, so `d1_migrations` has no `0005` row yet —
 `wrangler d1 migrations apply DB --remote` is a safe no-op that records
-it). Next.js was upgraded 15.5.27 → 16.4.2 in this PR because the
-OpenNext build refuses unsupported Next versions. Preview deployments
-share the production D1 via the `previews` block in `wrangler.jsonc`;
-split that if preview isolation is ever wanted. Remaining: merge,
-deploy, verify signed-out/signed-in.
+it). PR #1 (study tab) and PR #2 (site redesign) merged and deployed
+2026-12-20; signed-out behavior verified on both domains, owner's first
+signed-in check pending. Preview deployments share the production D1
+via the `previews` block in `wrangler.jsonc`; split that if preview
+isolation is ever wanted — note previews run new code against prod
+data, so a preview of multi-user code before migration 0006 is applied
+to prod would 503 on the study API (missing `sd_users`), by design.
+Expansion to more users is undecided (invite-only vs public); migration
+`0006` + the identity resolver future-proof both, per the multi-user
+model above.
