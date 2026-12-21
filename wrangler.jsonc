@@ -14,9 +14,9 @@
 	"d1_databases": [
 		{
 			"binding": "DB",
-			"database_name": "personal-website-search",
+			"database_name": "personal-website",
 			// Local development (`--local`) resolves by database_name.
-			"database_id": "5c4ceb28-03a9-4796-8099-a0904b58918c",
+			"database_id": "6dc6b465-24d0-49b5-94cd-bf9cf697f0ab",
 			"migrations_dir": "migrations"
 		}
 	],
@@ -57,8 +57,8 @@
 		"d1_databases": [
 			{
 				"binding": "DB",
-				"database_name": "personal-website-search",
-				"database_id": "5c4ceb28-03a9-4796-8099-a0904b58918c",
+				"database_name": "personal-website",
+				"database_id": "6dc6b465-24d0-49b5-94cd-bf9cf697f0ab",
 				"migrations_dir": "migrations"
 			}
 		],
