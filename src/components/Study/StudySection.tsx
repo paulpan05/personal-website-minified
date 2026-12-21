@@ -1,6 +1,8 @@
 'use client'
 
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { usePathname, useRouter, useSearchParams } from 'next/navigation'
+import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import type {
   Flashcard,
   QuizQuestion,
@@ -16,6 +18,7 @@ export interface TopicRow {
   confidence: number
   bookmark: number
   note: string
+  updated_at?: string
 }
 export interface CardRow {
   card_id: string
@@ -92,12 +95,47 @@ export default function StudySection(props: StudySectionProps) {
     props.practiceTab,
     ...(props.extraTabs ?? []),
   ]
-  const [tab, setTab] = useState('today')
+  const router = useRouter()
+  const pathname = usePathname()
+  const searchParams = useSearchParams()
+  const tabParam = searchParams.get('tab')
+  const tab = tabs.some((t) => t.id === tabParam) ? (tabParam as string) : 'today'
+  const unitParam = searchParams.get('unit')
+  const openUnitId =
+    tab === 'learn' && units.some((u) => u.id === unitParam) ? unitParam : null
+  const quizScopeParam = searchParams.get('scope') ?? 'all'
+  const setParams = useCallback(
+    (patch: Record<string, string | null>) => {
+      const next = new URLSearchParams(searchParams.toString())
+      for (const [k, v] of Object.entries(patch)) {
+        if (v === null || v === '') next.delete(k)
+        else next.set(k, v)
+      }
+      const qs = next.toString()
+      router.push(qs ? `${pathname}?${qs}` : pathname, { scroll: false })
+    },
+    [pathname, router, searchParams],
+  )
+  const setTab = useCallback(
+    (next: string) => {
+      window.localStorage.setItem(`study:last-tab:${section}`, next)
+      setParams({ tab: next === 'today' ? null : next, unit: null })
+    },
+    [section, setParams],
+  )
+  const setOpenUnitId = useCallback(
+    (unitId: string | null) => setParams({ tab: 'learn', unit: unitId }),
+    [setParams],
+  )
   const [state, setState] = useState<SectionState | null>(null)
   const [error, setError] = useState('')
   const [search, setSearch] = useState('')
-  const [openUnitId, setOpenUnitId] = useState<string | null>(null)
   const [now, setNow] = useState(() => Date.now())
+
+  // Remember the tab for hub "continue" links.
+  useEffect(() => {
+    window.localStorage.setItem(`study:last-tab:${section}`, tab)
+  }, [section, tab])
 
   const load = useCallback(async () => {
     try {
@@ -191,10 +229,7 @@ export default function StudySection(props: StudySectionProps) {
     state,
     post,
     reload: load,
-    openUnit: (unitId) => {
-      setOpenUnitId(unitId)
-      setTab('learn')
-    },
+    openUnit: (unitId) => setOpenUnitId(unitId),
   }
   const nextUnits = planUnits.filter((u) => !done(u.id)).slice(0, 3)
   const activeExtra = tabs.find((t) => t.id === tab)
@@ -260,12 +295,15 @@ export default function StudySection(props: StudySectionProps) {
         </span>
       </div>
 
-      <nav className="sd-tabs" aria-label="Study sections">
+      <div className="sd-tabs" role="tablist" aria-label="Study sections">
         {tabs.map((t) => (
           <button
             key={t.id}
             type="button"
-            aria-pressed={tab === t.id}
+            role="tab"
+            id={`sd-tab-${t.id}`}
+            aria-selected={tab === t.id}
+            aria-controls={`sd-panel-${t.id}`}
             className={tab === t.id ? 'active' : undefined}
             onClick={() => setTab(t.id)}
           >
@@ -273,10 +311,10 @@ export default function StudySection(props: StudySectionProps) {
             {t.id === 'cards' ? ` (${dueCards.length} due)` : ''}
           </button>
         ))}
-      </nav>
+      </div>
 
       {tab === 'today' && (
-        <section className="sd-section">
+        <section className="sd-section" role="tabpanel" id="sd-panel-today" aria-labelledby="sd-tab-today">
           <h2>Today&apos;s queue</h2>
           {nextUnits.length === 0 ? <p>Plan complete. Deferred units remain below.</p> : null}
           <ol className="sd-queue">
@@ -302,7 +340,7 @@ export default function StudySection(props: StudySectionProps) {
       )}
 
       {tab === 'learn' && (
-        <section className="sd-section">
+        <section className="sd-section" role="tabpanel" id="sd-panel-learn" aria-labelledby="sd-tab-learn">
           <h2>Learn — vetted spine</h2>
           {props.learnIntro}
           <label className="sd-search">
@@ -330,6 +368,8 @@ export default function StudySection(props: StudySectionProps) {
                     <button
                       type="button"
                       className="sd-unit-link"
+                      aria-expanded={open}
+                      aria-controls={`sd-unit-detail-${u.id}`}
                       onClick={() => setOpenUnitId(open ? null : u.id)}
                     >
                       {u.title}
@@ -342,6 +382,7 @@ export default function StudySection(props: StudySectionProps) {
                   </h3>
                   {open && (
                     <UnitDetail
+                      section={section}
                       unit={u}
                       row={row}
                       onSave={(patch) =>
@@ -363,13 +404,31 @@ export default function StudySection(props: StudySectionProps) {
         </section>
       )}
 
-      {tab === 'cards' && <Cards cards={cards} due={dueCards} cardById={cardById} post={post} />}
-      {tab === 'quiz' && (
-        <Quiz units={units} quiz={quiz} post={post} attempts={state.quizAttempts} />
+      {tab === 'cards' && (
+        <div role="tabpanel" id="sd-panel-cards" aria-labelledby="sd-tab-cards">
+          <Cards section={section} cards={cards} due={dueCards} cardById={cardById} post={post} />
+        </div>
       )}
-      {activeExtra && !['today', 'learn', 'cards', 'quiz'].includes(tab)
-        ? activeExtra.render(ctx)
-        : null}
+      {tab === 'quiz' && (
+        <div role="tabpanel" id="sd-panel-quiz" aria-labelledby="sd-tab-quiz">
+          <Quiz
+            section={section}
+            units={units}
+            quiz={quiz}
+            post={post}
+            attempts={state.quizAttempts}
+            scope={quizScopeParam}
+            onScopeChange={(scope) =>
+              setParams({ tab: 'quiz', scope: scope === 'all' ? null : scope })
+            }
+          />
+        </div>
+      )}
+      {activeExtra && !['today', 'learn', 'cards', 'quiz'].includes(tab) ? (
+        <div role="tabpanel" id={`sd-panel-${tab}`} aria-labelledby={`sd-tab-${tab}`}>
+          {activeExtra.render(ctx)}
+        </div>
+      ) : null}
 
       <div className="sd-reset">
         <button
@@ -390,18 +449,28 @@ export default function StudySection(props: StudySectionProps) {
 }
 
 function UnitDetail({
+  section,
   unit,
   row,
   onSave,
 }: {
+  section: SectionId
   unit: StudyUnit
   row?: TopicRow
   onSave: (patch: Record<string, unknown>) => Promise<boolean>
 }) {
-  const [note, setNote] = useState(row?.note ?? '')
+  const draft = useDraft<{ note: string }>({
+    kind: 'unit-note',
+    itemId: `${section}:${unit.id}`,
+    initial: { note: row?.note ?? '' },
+    baselineUpdatedAt: row?.updated_at,
+  })
+  const note = draft.value.note
+  const setNote = (next: string) => draft.setValue({ note: next })
+  const save = (patch: Record<string, unknown>) => onSave({ note, ...patch })
   const videos = unit.videos
   return (
-    <div className="sd-unit-detail">
+    <div className="sd-unit-detail" id={`sd-unit-detail-${unit.id}`}>
       <p className="sd-reading"><strong>Assigned reading:</strong> {unit.reading}</p>
       <div className="sd-video-slot">
         <h4>Lecture videos</h4>
@@ -452,7 +521,7 @@ function UnitDetail({
           Status{' '}
           <select
             value={row?.status ?? 'not-started'}
-            onChange={(e) => void onSave({ status: e.target.value })}
+            onChange={(e) => void save({ status: e.target.value })}
           >
             <option value="not-started">Not started</option>
             <option value="in-progress">In progress</option>
@@ -463,13 +532,13 @@ function UnitDetail({
           Confidence (0–5){' '}
           <input
             type="number" min={0} max={5} value={row?.confidence ?? 0}
-            onChange={(e) => void onSave({ confidence: Number(e.target.value) })}
+            onChange={(e) => void save({ confidence: Number(e.target.value) })}
           />
         </label>{' '}
         <label>
           <input
             type="checkbox" checked={Boolean(row?.bookmark)}
-            onChange={(e) => void onSave({ bookmark: e.target.checked })}
+            onChange={(e) => void save({ bookmark: e.target.checked })}
           />{' '}
           Bookmark
         </label>
@@ -479,26 +548,59 @@ function UnitDetail({
           Notes{' '}
           <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={4} />
         </label>
-        <button type="button" className="sd-primary" onClick={() => void onSave({ note })}>Save note</button>
+        <button type="button" className="sd-primary" onClick={() => void save({ note })}>Save note</button>{' '}
+        <span className="sd-draft-status" role="status">{draftStatusLabel(draft.status)}</span>
       </div>
     </div>
   )
 }
 
 function Cards({
+  section,
   cards,
   due,
   cardById,
   post,
 }: {
+  section: SectionId
   cards: Flashcard[]
   due: Flashcard[]
   cardById: Map<string, CardRow>
   post: (p: Record<string, unknown>) => Promise<boolean>
 }) {
+  const sessionKey = `study-session:${section}:cards`
   const [index, setIndex] = useState(0)
   const [revealed, setRevealed] = useState(false)
+  const [grading, setGrading] = useState(false)
+  const restoredRef = useRef(false)
+  // Resume where the session left off (refresh / tab switch).
+  useEffect(() => {
+    if (restoredRef.current || due.length === 0) return
+    restoredRef.current = true
+    const frame = requestAnimationFrame(() => {
+    try {
+      const raw = window.localStorage.getItem(sessionKey)
+      if (!raw) return
+      const saved = JSON.parse(raw) as { cardId?: string; revealed?: boolean }
+      const at = due.findIndex((c) => c.id === saved.cardId)
+      if (at >= 0) {
+        setIndex(at)
+        setRevealed(Boolean(saved.revealed))
+      }
+    } catch {
+      // Corrupt session: start fresh.
+    }
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [due, sessionKey])
   const card = due[index]
+  useEffect(() => {
+    if (!card) return
+    window.localStorage.setItem(
+      sessionKey,
+      JSON.stringify({ cardId: card.id, revealed }),
+    )
+  }, [card, revealed, sessionKey])
   if (!card)
     return (
       <section className="sd-section">
@@ -507,6 +609,8 @@ function Cards({
       </section>
     )
   const grade = async (quality: number) => {
+    if (grading) return // never double-record a grade
+    setGrading(true)
     const row = cardById.get(card.id)
     let ease = row?.ease ?? 2.5
     let repetitions = row?.repetitions ?? 0
@@ -530,6 +634,7 @@ function Cards({
     })
     setRevealed(false)
     setIndex(0)
+    setGrading(false)
   }
   return (
     <section className="sd-section">
@@ -546,36 +651,85 @@ function Cards({
       </div>
       {revealed && (
         <div className="sd-grade-row">
-          <button type="button" className="sd-grade sd-grade-again" onClick={() => void grade(0)}>Again</button>{' '}
-          <button type="button" className="sd-grade" onClick={() => void grade(3)}>Hard</button>{' '}
-          <button type="button" className="sd-grade" onClick={() => void grade(4)}>Good</button>{' '}
-          <button type="button" className="sd-grade sd-grade-easy" onClick={() => void grade(5)}>Easy</button>
+          <button type="button" className="sd-grade sd-grade-again" disabled={grading} onClick={() => void grade(0)}>Again</button>{' '}
+          <button type="button" className="sd-grade" disabled={grading} onClick={() => void grade(3)}>Hard</button>{' '}
+          <button type="button" className="sd-grade" disabled={grading} onClick={() => void grade(4)}>Good</button>{' '}
+          <button type="button" className="sd-grade sd-grade-easy" disabled={grading} onClick={() => void grade(5)}>Easy</button>
         </div>
       )}
     </section>
   )
 }
 
+interface QuizSession {
+  scope: string
+  index: number
+  picked: number | null
+  score: number
+  finished: boolean
+  recorded: boolean
+}
+
 function Quiz({
+  section,
   units,
   quiz,
   post,
   attempts,
+  scope,
+  onScopeChange,
 }: {
+  section: SectionId
   units: StudyUnit[]
   quiz: QuizQuestion[]
   post: (p: Record<string, unknown>) => Promise<boolean>
   attempts: SectionState['quizAttempts']
+  scope: string
+  onScopeChange: (scope: string) => void
 }) {
-  const [scope, setScope] = useState('all')
+  const sessionKey = `study-session:${section}:quiz`
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<number | null>(null)
   const [score, setScore] = useState(0)
   const [finished, setFinished] = useState(false)
+  const [recorded, setRecorded] = useState(false)
+  const [recording, setRecording] = useState(false)
+  const restoredScopeRef = useRef<string | null>(null)
   const questions = scope === 'all' ? quiz : quiz.filter((q) => q.unitId === scope)
   const q = questions[index]
+  // Resume an in-progress session for this scope (refresh / tab switch).
+  useEffect(() => {
+    if (restoredScopeRef.current === scope) return
+    restoredScopeRef.current = scope
+    const frame = requestAnimationFrame(() => {
+    setIndex(0); setPicked(null); setScore(0); setFinished(false); setRecorded(false)
+    try {
+      const raw = window.localStorage.getItem(sessionKey)
+      if (!raw) return
+      const saved = JSON.parse(raw) as QuizSession
+      if (saved.scope !== scope) return
+      setIndex(Math.min(saved.index, Math.max(0, questions.length - 1)))
+      setPicked(saved.picked)
+      setScore(saved.score)
+      setFinished(saved.finished)
+      setRecorded(saved.recorded)
+    } catch {
+      // Corrupt session: start fresh.
+    }
+    })
+    return () => cancelAnimationFrame(frame)
+    // questions identity changes per render; scope is the restore key.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [scope, sessionKey])
+  useEffect(() => {
+    if (restoredScopeRef.current !== scope) return
+    const session: QuizSession = { scope, index, picked, score, finished, recorded }
+    window.localStorage.setItem(sessionKey, JSON.stringify(session))
+  }, [scope, index, picked, score, finished, recorded, sessionKey])
   const reset = (nextScope: string) => {
-    setScope(nextScope); setIndex(0); setPicked(null); setScore(0); setFinished(false)
+    window.localStorage.removeItem(sessionKey)
+    restoredScopeRef.current = null
+    onScopeChange(nextScope)
   }
   return (
     <section className="sd-section">
@@ -622,9 +776,17 @@ function Quiz({
               <button
                 type="button"
                 className="sd-primary"
+                disabled={recording}
                 onClick={async () => {
                   if (index + 1 >= questions.length) {
-                    await post({ type: 'recordQuiz', scope, score, total: questions.length })
+                    if (!recorded && !recording) {
+                      setRecording(true)
+                      const okRecord = await post({
+                        type: 'recordQuiz', scope, score, total: questions.length,
+                      })
+                      setRecording(false)
+                      if (okRecord) setRecorded(true)
+                    }
                     setFinished(true)
                   } else {
                     setIndex(index + 1); setPicked(null)
@@ -639,4 +801,53 @@ function Quiz({
       )}
     </section>
   )
+}
+
+/**
+ * State loader for standalone problem pages: same fetch/post contract
+ * as the section view, without plan/tab chrome.
+ */
+export function useSectionState(section: SectionId): {
+  ctx: SectionContext | null
+  error: string
+} {
+  const [state, setState] = useState<SectionState | null>(null)
+  const [error, setError] = useState('')
+  const load = useCallback(async () => {
+    try {
+      const res = await fetch(`/api/study/state?section=${section}`)
+      const body = (await res.json()) as SectionState & { error?: string }
+      if (!res.ok) throw new Error(body.error ?? `request failed: ${res.status}`)
+      setState(body as SectionState)
+      setError('')
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'progress unavailable')
+    }
+  }, [section])
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => void load())
+    return () => cancelAnimationFrame(frame)
+  }, [load])
+  const post = useCallback(
+    async (payload: Record<string, unknown>) => {
+      const res = await fetch('/api/study/state', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ section, ...payload }),
+      })
+      const body = (await res.json().catch(() => ({}))) as { error?: string }
+      if (!res.ok) {
+        setError(body.error ?? `save failed: ${res.status}`)
+        return false
+      }
+      await load()
+      return true
+    },
+    [load, section],
+  )
+  if (!state) return { ctx: null, error }
+  return {
+    ctx: { state, post, reload: load, openUnit: () => {} },
+    error,
+  }
 }

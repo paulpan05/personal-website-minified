@@ -36,6 +36,22 @@ export default function StudyHub() {
   const [sd, setSd] = useState<Summary | null>(null)
   const [dsa, setDsa] = useState<Summary | null>(null)
   const [loaded, setLoaded] = useState(false)
+  const [lastTab, setLastTab] = useState<Record<string, string>>({})
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const read = (section: string) =>
+        window.localStorage.getItem(`study:last-tab:${section}`) ?? ''
+      setLastTab({
+        'system-design': read('system-design'),
+        dsa: read('dsa'),
+      })
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [])
+  const sectionHref = (section: string) => {
+    const tab = lastTab[section]
+    return `/study/${section}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`
+  }
 
   useEffect(() => {
     let cancelled = false
@@ -96,13 +112,13 @@ export default function StudyHub() {
     <div className="sd-study">
       <div className="sd-hub-grid">
         {card(
-          '/study/system-design',
+          sectionHref('system-design'),
           'System Design',
           'Vetted-source curriculum (DDIA, papers, RFCs, official docs) with Normal and Accelerated plans, flashcards, quiz, and rubric-judged practice. The Primer stays a checklist only.',
           sd,
         )}
         {card(
-          '/study/dsa',
+          sectionHref('dsa'),
           'Data Structures & Algorithms',
           'Vetted-source curriculum (CLRS, Sedgewick & Wayne, MIT OCW) with Normal and Accelerated plans, flashcards, quiz, and original coding exercises judged in C++, Java, Python, Go, and JavaScript.',
           dsa,

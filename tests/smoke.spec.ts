@@ -11,7 +11,14 @@ test("routes return 200", async ({ request, baseURL }) => {
 
 test("no horizontal overflow at mobile width", async ({ page }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
-	for (const route of ["/", "/study", "/study/system-design", "/study/dsa"]) {
+	for (const route of [
+		"/",
+		"/study",
+		"/study/system-design",
+		"/study/dsa",
+		"/study/dsa/practice/dsa-ex-doubling-ledger",
+		"/study/system-design/practice/pastebin",
+	]) {
 		await page.goto(route);
 		const overflow = await page.evaluate(
 			() => document.documentElement.scrollWidth - window.innerWidth,
@@ -28,6 +35,8 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		["/study", "Study"],
 		["/study/system-design", "System Design Study"],
 		["/study/dsa", "Data Structures"],
+		["/study/dsa/practice/dsa-ex-doubling-ledger", "Data Structures"],
+		["/study/system-design/practice/pastebin", "System Design Study"],
 	] as const) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(200);
@@ -35,6 +44,17 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		expect(html, route).toContain(heading);
 		expect(html, route).not.toContain("Today's queue");
 		expect(html, route).not.toContain("judged exercises");
+		expect(html, route).not.toContain("Submit to judge");
+		expect(html, route).not.toContain("Reveal rubric");
+	}
+
+	// Unknown problem ids 404 even signed out.
+	for (const route of [
+		"/study/dsa/practice/no-such-exercise",
+		"/study/system-design/practice/no-such-prompt",
+	]) {
+		const res = await request.get(`${baseURL}${route}`);
+		expect(res.status(), route).toBe(404);
 	}
 
 	// Legacy URL redirects into the hub.
@@ -49,6 +69,7 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		"/api/study/state?section=dsa",
 		"/api/system-design/state",
 		"/api/study/judge?exerciseId=whatever",
+		"/api/study/drafts?kind=dsa-code&itemId=x&language=cpp",
 	]) {
 		const api = await request.get(`${baseURL}${apiRoute}`);
 		expect([401, 503], apiRoute).toContain(api.status());
@@ -62,6 +83,7 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		["/api/study/state", { section: "dsa", type: "setSetting", key: "dsa.plan", value: "normal" }],
 		["/api/system-design/state", { type: "setSetting", key: "plan", value: "normal" }],
 		["/api/study/judge", { exerciseId: "whatever", language: "cpp", source: "int main(){}" }],
+		["/api/study/drafts", { kind: "dsa-code", itemId: "x", language: "cpp", payload: { source: "x" }, updatedAt: "2026-12-20T00:00:00Z" }],
 	] as const) {
 		const post = await request.post(`${baseURL}${apiRoute}`, { data });
 		expect([401, 503], apiRoute).toContain(post.status());

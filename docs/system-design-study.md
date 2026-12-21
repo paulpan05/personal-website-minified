@@ -132,6 +132,18 @@ applied to prod will 503 on study APIs (missing `section` column /
 judging tables), by design — apply 0007 before relying on preview
 sign-in, or accept the signed-out preview checks only.
 
+### 0008 (study drafts) — forgiving order
+
+Additive `study_drafts` table for autosaved in-progress work (DSA code
+per exercise+language, SD rubric answers, unit notes; localStorage
+mirror, newest wins). Apply before or after deploying the routes +
+drafts code: until the table exists `/api/study/drafts` answers 503
+and the client keeps localStorage-only drafts with a visible
+"saved on this device only" indicator. No other API depends on it.
+Per-problem routes (`/study/dsa/practice/[exerciseId]`,
+`/study/system-design/practice/[promptId]`) sit under the existing
+`study` Access path — no Access change needed.
+
 ### Earlier migrations
 
 `0005` created the SD tables; `0006` partitioned by user with a manual
