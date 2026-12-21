@@ -23,6 +23,14 @@
 	"images": {
 		"binding": "IMAGES"
 	},
+	// Generated lecture media (private bucket, no public access).
+	// Served only via /api/study/lecture/* after Access + JWT checks.
+	"r2_buckets": [
+		{
+			"binding": "LECTURES",
+			"bucket_name": "study-lectures"
+		}
+	],
 	"services": [
 		{
 			"binding": "WORKER_SELF_REFERENCE",
@@ -72,6 +80,14 @@
 		"images": {
 			"binding": "IMAGES"
 		},
+		// Preview shares the production lectures bucket: serving is
+		// read-only and still Access/JWT-gated, so no data risk.
+		"r2_buckets": [
+			{
+				"binding": "LECTURES",
+				"bucket_name": "study-lectures"
+			}
+		],
 		// OpenNext requires the self-reference service binding at runtime;
 		// previews do not inherit it. A preview service binding calls the
 		// bound Worker's production deployment (platform limitation).

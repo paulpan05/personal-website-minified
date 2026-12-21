@@ -1,0 +1,114 @@
+import { getCloudflareContext } from '@opennextjs/cloudflare'
+import { resolveStudyUser } from '@/lib/study/identity'
+import { getDb } from '@/lib/study/state-handler'
+import {
+  etagMatches,
+  parseLectureKey,
+  parseRangeHeader,
+} from '@/lib/study/lecture-logic'
+
+/**
+ * Lecture file serving: GET|HEAD
+ * /api/study/lecture/[section]/[unit]/[file]
+ *
+ * The R2 bucket `study-lectures` is private (no public access, no
+ * custom domain); this route is its only ingress. It sits under
+ * /api/study, so Cloudflare Access gates it at the edge on both
+ * domains, and identity is re-validated server-side first
+ * (resolveStudyUser, fail-closed) before any bucket access — same as
+ * every other study API. Path params are whitelist-validated
+ * (lecture-logic); there is no way to address an object outside
+ * `<section>/<unit-id>/<one of six files>`.
+ *
+ * Video seeking uses HTTP Range (206 + Content-Range, suffix ranges,
+ * 416 for unsatisfiable). ETag/If-None-Match gives 304s. Responses
+ * are `Cache-Control: private` — a shared cache must never store
+ * Access-gated media.
+ */
+
+function getLecturesBucket(): R2Bucket | null {
+  try {
+    const { env } = getCloudflareContext()
+    return env.LECTURES ?? null
+  } catch {
+    return null
+  }
+}
+
+export async function handleLectureGet(
+  request: Request,
+  params: { section: string; unit: string; file: string },
+): Promise<Response> {
+  const user = await resolveStudyUser(getDb(), request.headers)
+  if (!user.ok) {
+    return Response.json({ error: user.error }, { status: user.status })
+  }
+  const parsed = parseLectureKey(params.section, params.unit, params.file)
+  if (!parsed) {
+    return Response.json({ error: 'unknown lecture file' }, { status: 404 })
+  }
+  const bucket = getLecturesBucket()
+  if (!bucket) {
+    return Response.json(
+      { error: 'lectures unavailable: no R2 binding' },
+      { status: 503 },
+    )
+  }
+
+  let head: R2Object | null
+  try {
+    head = await bucket.head(parsed.key)
+  } catch {
+    return Response.json(
+      { error: 'lectures unavailable: storage error' },
+      { status: 503 },
+    )
+  }
+  if (!head) {
+    return Response.json({ error: 'lecture not found' }, { status: 404 })
+  }
+
+  const headers = new Headers({
+    'content-type': parsed.contentType,
+    'cache-control': 'private, max-age=3600',
+    etag: head.httpEtag,
+    'accept-ranges': 'bytes',
+  })
+
+  if (etagMatches(request.headers.get('if-none-match'), head.httpEtag)) {
+    return new Response(null, { status: 304, headers })
+  }
+
+  const range = parseRangeHeader(request.headers.get('range'), head.size)
+  if (range.kind === 'unsatisfiable') {
+    headers.set('content-range', `bytes */${head.size}`)
+    return new Response(null, { status: 416, headers })
+  }
+
+  const isHead = request.method === 'HEAD'
+  if (range.kind === 'range') {
+    headers.set(
+      'content-range',
+      `bytes ${range.start}-${range.end}/${head.size}`,
+    )
+    headers.set('content-length', String(range.end - range.start + 1))
+    if (isHead) return new Response(null, { status: 206, headers })
+    const object = await bucket
+      .get(parsed.key, {
+        range: { offset: range.start, length: range.end - range.start + 1 },
+      })
+      .catch(() => null)
+    if (!object) {
+      return Response.json({ error: 'lecture not found' }, { status: 404 })
+    }
+    return new Response(object.body, { status: 206, headers })
+  }
+
+  headers.set('content-length', String(head.size))
+  if (isHead) return new Response(null, { status: 200, headers })
+  const object = await bucket.get(parsed.key).catch(() => null)
+  if (!object) {
+    return Response.json({ error: 'lecture not found' }, { status: 404 })
+  }
+  return new Response(object.body, { status: 200, headers })
+}

@@ -22,8 +22,9 @@ Two vetted-source sections behind one Access gate:
 `/api/study/state?section=system-design`.
 
 Lecture videos (generated narrated slides, short + deep-dive per unit)
-are a later phase; every unit carries a `videos` slot in the content
-model and the UI renders an explicit empty state until filled.
+are hosted privately in R2 and played in the unit Learn view; units
+without an uploaded lecture render an explicit empty state. See
+"Lecture hosting" below.
 
 ## Content and data layout
 
@@ -165,6 +166,45 @@ Per-problem routes (`/study/dsa/practice/[exerciseId]`,
 owner-email backfill on the `legacy-owner` placeholder row (done
 2026-12-20; the owner's email is not in this public repo). Details in
 the migration file headers.
+
+## Lecture hosting
+
+Generated lectures live in the **private** R2 bucket `study-lectures`
+(no public access, no custom domain), bound as `LECTURES` in
+`wrangler.jsonc` (mirrored in `previews`; serving is read-only). The
+only ingress is `GET|HEAD /api/study/lecture/[section]/[unit]/[file]`
+(`src/lib/study/lecture-handler.ts`): it sits under the existing
+`api/study` Access path on both domains (no dashboard change needed),
+re-validates identity server-side first (fail-closed), whitelist-
+validates the path, and streams from R2 with HTTP Range support
+(206/Content-Range for seeking, 416 unsatisfiable), ETag/304, and
+`Cache-Control: private`.
+
+Object key layout (six files per unit):
+
+```
+<system-design|dsa>/<unit-id>/short.mp4
+<system-design|dsa>/<unit-id>/deep.mp4
+<system-design|dsa>/<unit-id>/short.vtt          (captions)
+<system-design|dsa>/<unit-id>/deep.vtt
+<system-design|dsa>/<unit-id>/short-transcript.md
+<system-design|dsa>/<unit-id>/deep-transcript.md
+```
+
+Which units have lectures is declared in `src/lib/study/lectures.ts`
+(durations + optional chapters per tier). Adding a unit = upload its
+six files, then add one manifest entry there. Player: tier toggle,
+native `<video>` + captions track, chapter seek list, transcript
+link; position/completed/speed persist per unit+tier via the drafts
+mechanism (`lecture-progress` kind, localStorage + D1).
+
+Upload procedure (placeholder — exact commands set at first batch):
+create the bucket once (`wrangler r2 bucket create study-lectures`,
+keep public access disabled), upload each generated unit's files to
+the keys above (e.g. `wrangler r2 object put study-lectures/<key>
+--file <path>` or the S3 API for bulk), verify a signed-in Range
+request returns 206, then add the `lectures.ts` entries and deploy.
+Deploy order: bucket must exist before the Worker binding deploys.
 
 ## Local development
 
