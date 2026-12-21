@@ -13,7 +13,7 @@ import type { UnitLectures } from '@/lib/study/lectures'
  * scripts/generate-library-manifest.mjs — run it after uploading a
  * batch. A family×language with no entry renders the explicit
  * "generating" state, never a placeholder player.
- * See docs/system-design-study.md (Language library).
+ * See docs/study.md (Language library).
  */
 
 export const LIBRARY_LANGUAGES = [

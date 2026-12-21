@@ -12,8 +12,8 @@ test("draft keys are per kind/item/language", () => {
 	expect(draftStorageKey("dsa-code", "ex-1", "cpp")).not.toBe(
 		draftStorageKey("dsa-code", "ex-1", "python"),
 	);
-	expect(draftStorageKey("sd-rubric", "pastebin")).toBe(
-		"study-draft:sd-rubric:pastebin:",
+	expect(draftStorageKey("system-design-rubric", "pastebin")).toBe(
+		"study-draft:system-design-rubric:pastebin:",
 	);
 	expect(isDraftKind("dsa-code")).toBe(true);
 	expect(isDraftKind("bogus")).toBe(false);

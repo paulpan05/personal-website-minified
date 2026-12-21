@@ -19,7 +19,7 @@ import {
  * (resolveStudyUser, fail-closed) before any bucket access — same as
  * every other study API. Path params are whitelist-validated
  * (lecture-logic); there is no way to address an object outside
- * `<section>/<unit-id>/<one of six files>`.
+ * `lectures/<section>/<unit-id>/<one of six files>`.
  *
  * Video seeking uses HTTP Range (206 + Content-Range, suffix ranges,
  * 416 for unsatisfiable). ETag/If-None-Match gives 304s. Responses

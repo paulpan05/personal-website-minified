@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import { CARDS, PRACTICE, UNITS as SD_UNITS } from '@/lib/system-design/content'
+import { CARDS, PRACTICE, UNITS as SYSTEM_DESIGN_UNITS } from '@/lib/study/system-design/content'
 import { DSA_EXERCISES, DSA_FLASHCARDS, DSA_UNITS } from '@/lib/dsa/content'
 import {
   computeStreak,
@@ -101,7 +101,7 @@ function mostRecentDraft(): ContinueTarget | null {
       title: (id: string) => DSA_EXERCISES.find((e) => e.id === id)?.title,
     },
     {
-      prefix: 'study-draft:sd-rubric:',
+      prefix: 'study-draft:system-design-rubric:',
       section: 'system-design' as SectionId,
       title: (id: string) => PRACTICE.find((p) => p.id === id)?.title,
     },
@@ -140,7 +140,7 @@ function mostRecentDraft(): ContinueTarget | null {
 }
 
 export default function StudyHub() {
-  const [sd, setSd] = useState<SectionResult>({ summary: null, error: null })
+  const [systemDesign, setSystemDesign] = useState<SectionResult>({ summary: null, error: null })
   const [dsa, setDsa] = useState<SectionResult>({ summary: null, error: null })
   const [loaded, setLoaded] = useState(false)
   const [lastTab, setLastTab] = useState<Record<string, string>>({})
@@ -195,8 +195,8 @@ export default function StudyHub() {
   useEffect(() => {
     let cancelled = false
     void (async () => {
-      const [sdResult, dsaResult] = await Promise.all([
-        fetchSummary('system-design', SD_UNITS.length, CARDS.length, '', (body) => {
+      const [systemDesignResult, dsaResult] = await Promise.all([
+        fetchSummary('system-design', SYSTEM_DESIGN_UNITS.length, CARDS.length, 'system-design.', (body) => {
           const attempts = (body.rubricAttempts as unknown[]) ?? []
           return attempts.length
             ? `${attempts.length} rubric-judged attempt${attempts.length === 1 ? '' : 's'}`
@@ -217,7 +217,7 @@ export default function StudyHub() {
         }),
       ])
       if (!cancelled) {
-        setSd(sdResult)
+        setSystemDesign(systemDesignResult)
         setDsa(dsaResult)
         setLoaded(true)
       }
@@ -230,11 +230,11 @@ export default function StudyHub() {
   // Activity is shared across sections; union both responses in case
   // one section failed to load.
   const activityDays = [
-    ...(sd.summary?.activityDays ?? []),
+    ...(systemDesign.summary?.activityDays ?? []),
     ...(dsa.summary?.activityDays ?? []),
   ]
   const streak =
-    loaded && (sd.summary || dsa.summary)
+    loaded && (systemDesign.summary || dsa.summary)
       ? computeStreak(activityDays, new Date().toISOString().slice(0, 10))
       : null
 
@@ -247,7 +247,7 @@ export default function StudyHub() {
     const { summary, error } = result
     const heldBack = summary ? summary.newCards - summary.newIncluded : 0
     return (
-      <article className="sd-hub-card">
+      <article className="study-hub-card">
         <h2>
           <Link href={href}>{title}</Link>
         </h2>
@@ -257,14 +257,14 @@ export default function StudyHub() {
             <span className="sr-only" role="status">
               Loading progress…
             </span>
-            <div className="sd-skeleton" aria-hidden="true">
+            <div className="study-skeleton" aria-hidden="true">
               <span />
               <span />
             </div>
           </>
         ) : summary ? (
           <>
-            <p className="sd-unit-meta">
+            <p className="study-unit-meta">
               {summary.done}/{summary.total} units done ·{' '}
               {summary.dueReviews} due review
               {summary.dueReviews === 1 ? '' : 's'} · {summary.newIncluded}{' '}
@@ -274,17 +274,17 @@ export default function StudyHub() {
                   heldBack > 0 ? `; ${heldBack} more held back` : ''
                 })`}
             </p>
-            <p className="sd-unit-meta">{summary.detail}</p>
+            <p className="study-unit-meta">{summary.detail}</p>
           </>
         ) : (
-          <p className="sd-unit-meta" role="alert">
+          <p className="study-unit-meta" role="alert">
             {error === 'auth'
               ? 'Sign-in required — reload after signing in via Cloudflare Access.'
               : 'Progress unavailable (server error) — your saved progress is unaffected.'}
           </p>
         )}
         <p>
-          <Link href={href} className="sd-hub-open">
+          <Link href={href} className="study-hub-open">
             Open {title} →
           </Link>
         </p>
@@ -293,29 +293,29 @@ export default function StudyHub() {
   }
 
   return (
-    <div className="sd-study">
+    <div className="study-study">
       {continueTarget && (
-        <article className="sd-continue">
-          <p className="sd-unit-meta">Continue where you left off</p>
+        <article className="study-continue">
+          <p className="study-unit-meta">Continue where you left off</p>
           <h2>
             <Link href={continueTarget.href}>{continueTarget.label} →</Link>
           </h2>
-          <p className="sd-unit-meta">{continueTarget.detail}</p>
+          <p className="study-unit-meta">{continueTarget.detail}</p>
         </article>
       )}
       {streak !== null && (
-        <p className="sd-streak" role="status">
+        <p className="study-streak" role="status">
           {streak > 0
             ? `${streak}-day study streak`
             : 'No active streak — study today to start one.'}
         </p>
       )}
-      <div className="sd-hub-grid">
+      <div className="study-hub-grid">
         {card(
           sectionHref('system-design'),
           'System Design',
           'Vetted-source curriculum (DDIA, papers, RFCs, official docs) with Normal and Accelerated plans, flashcards, quiz, and rubric-judged practice. The Primer stays a checklist only.',
-          sd,
+          systemDesign,
         )}
         {card(
           sectionHref('dsa'),
@@ -324,8 +324,8 @@ export default function StudyHub() {
           dsa,
         )}
       </div>
-      <div className="sd-hub-grid">
-        <article className="sd-hub-card">
+      <div className="study-hub-grid">
+        <article className="study-hub-card">
           <h2>
             <Link href="/study/library">Language Library</Link>
           </h2>
@@ -336,13 +336,13 @@ export default function StudyHub() {
             tables. Pick your languages; only those surface.
           </p>
           <p>
-            <Link href="/study/library" className="sd-hub-open">
+            <Link href="/study/library" className="study-hub-open">
               Open Language Library →
             </Link>
           </p>
         </article>
       </div>
-      <p className="sd-callout">
+      <p className="study-callout">
         ◐ Every unit carries short + deep-dive lecture videos; library
         families arrive batch by batch. Progress, streak, and settings sync
         per user in D1.

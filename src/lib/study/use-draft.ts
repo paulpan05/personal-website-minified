@@ -78,6 +78,16 @@ export function useDraft<T>(options: {
   useEffect(() => {
     let cancelled = false
     hydratedKeyRef.current = null
+    // One-time rename migration: rubric drafts used kind 'sd-rubric'
+    // before migration 0009; move the local copy to the current key.
+    if (kind === 'system-design-rubric' && !window.localStorage.getItem(key)) {
+      const oldKey = `study-draft:sd-rubric:${itemId}:${language}`
+      const old = window.localStorage.getItem(oldKey)
+      if (old) {
+        window.localStorage.setItem(key, old)
+        window.localStorage.removeItem(oldKey)
+      }
+    }
     const local = parseDraft<T>(window.localStorage.getItem(key))
     const localPick = pickNewestDraft(local, null, baselineUpdatedAt)
     const frame = requestAnimationFrame(() => {

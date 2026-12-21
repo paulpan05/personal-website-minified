@@ -59,17 +59,15 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 		expect(res.status(), route).toBe(404);
 	}
 
-	// Legacy URL redirects into the hub.
-	const legacy = await request.get(`${baseURL}/system-design`, {
+	// No legacy top-level route: /system-design is gone.
+	const gone = await request.get(`${baseURL}/system-design`, {
 		maxRedirects: 0,
 	});
-	expect([307, 308]).toContain(legacy.status());
-	expect(legacy.headers()["location"]).toContain("/study/system-design");
+	expect(gone.status()).toBe(404);
 
 	for (const apiRoute of [
 		"/api/study/state?section=system-design",
 		"/api/study/state?section=dsa",
-		"/api/system-design/state",
 		"/api/study/judge?exerciseId=whatever",
 		"/api/study/drafts?kind=dsa-code&itemId=x&language=cpp",
 		"/api/study/history?type=submission&id=1",
@@ -89,7 +87,7 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 
 	for (const [apiRoute, data] of [
 		["/api/study/state", { section: "dsa", type: "setSetting", key: "dsa.plan", value: "normal" }],
-		["/api/system-design/state", { type: "setSetting", key: "plan", value: "normal" }],
+		["/api/study/state", { section: "system-design", type: "setSetting", key: "plan", value: "normal" }],
 		["/api/study/judge", { exerciseId: "whatever", language: "cpp", source: "int main(){}" }],
 		["/api/study/judge", { mode: "run", exerciseId: "whatever", language: "cpp", source: "int main(){}", stdin: "1" }],
 		["/api/study/judge", { mode: "check", exerciseId: "whatever", language: "cpp", source: "int main(){}" }],

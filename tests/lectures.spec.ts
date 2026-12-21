@@ -24,7 +24,7 @@ test("lecture key whitelist accepts only the six files", () => {
 		"deep-transcript.md",
 	]) {
 		const parsed = parseLectureKey("dsa", "complexity-amortized", file);
-		expect(parsed?.key).toBe(`dsa/complexity-amortized/${file}`);
+		expect(parsed?.key).toBe(`lectures/dsa/complexity-amortized/${file}`);
 	}
 	expect(parseLectureKey("system-design", "ddia-tradeoffs", "short.mp4")?.contentType).toBe("video/mp4");
 	expect(parseLectureKey("dsa", "x", "short.vtt")?.contentType).toContain("text/vtt");

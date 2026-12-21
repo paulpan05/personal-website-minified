@@ -68,7 +68,7 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
       .prepare(
         `SELECT id, prompt_id, answers, checked_criteria, score,
                 total_points, duration_sec, created_at
-         FROM sd_rubric_attempts WHERE id = ?1 AND user_id = ?2`,
+         FROM study_rubric_attempts WHERE id = ?1 AND user_id = ?2`,
       )
       .bind(id, user.userId)
       .first<Record<string, unknown>>()

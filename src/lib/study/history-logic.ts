@@ -1,5 +1,5 @@
 /**
- * Pure logic for study history detail + SD rubric staging (fix PR 3).
+ * Pure logic for study history detail + System Design rubric staging (fix PR 3).
  * Kept framework-free so tests/history.spec.ts can cover it directly.
  */
 
@@ -127,7 +127,7 @@ export function parseSubmissionDetail(raw: string): SubmissionDetail {
   return empty
 }
 
-/** sd_rubric_attempts.answers / checked_criteria JSON columns. */
+/** study_rubric_attempts.answers / checked_criteria JSON columns. */
 export function parseRubricAnswers(raw: string): Record<string, string> {
   try {
     const parsed: unknown = JSON.parse(raw.slice(0, 100000))

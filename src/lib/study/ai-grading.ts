@@ -10,7 +10,7 @@ import type { PromptRubric, RubricSection } from '@/lib/study/types'
  * guidance + model answer) and the user's structured answers, and must
  * return per-criterion verdicts with citations to rubric guidance —
  * the rubric stays the source of truth, the model only applies it.
- * Persist results into sd_rubric_attempts.ai_feedback.
+ * Persist results into study_rubric_attempts.ai_feedback.
  */
 
 export interface AiGradeRequest {

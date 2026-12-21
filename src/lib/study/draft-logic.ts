@@ -8,14 +8,14 @@
 
 export type DraftKind =
   | 'dsa-code'
-  | 'sd-rubric'
+  | 'system-design-rubric'
   | 'unit-note'
   | 'lecture-progress'
   | 'library-prefs'
 
 export const DRAFT_KINDS: DraftKind[] = [
   'dsa-code',
-  'sd-rubric',
+  'system-design-rubric',
   'unit-note',
   'lecture-progress',
   'library-prefs',
@@ -24,7 +24,7 @@ export const DRAFT_KINDS: DraftKind[] = [
 export function isDraftKind(value: unknown): value is DraftKind {
   return (
     value === 'dsa-code' ||
-    value === 'sd-rubric' ||
+    value === 'system-design-rubric' ||
     value === 'unit-note' ||
     value === 'lecture-progress' ||
     value === 'library-prefs'

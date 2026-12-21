@@ -19,11 +19,11 @@ export default async function StudyGate({
   const access = await requireAccess(await headers())
   if (!access.ok) {
     return (
-      <main className="sd-page">
-        <header className="sd-header">
+      <main className="study-page">
+        <header className="study-header">
           <h1>{title}</h1>
         </header>
-        <p className="sd-notice">
+        <p className="study-notice">
           This is a private study tab. {access.error}. If you are the site
           owner, sign in through Cloudflare Access with the owner account,
           then reload this page. If you are already signed in, check that
@@ -33,8 +33,8 @@ export default async function StudyGate({
     )
   }
   return (
-    <main className="sd-page">
-      <header className="sd-header">
+    <main className="study-page">
+      <header className="study-header">
         <h1>{title}</h1>
         {intro}
       </header>

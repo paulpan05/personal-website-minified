@@ -8,8 +8,8 @@ import StudySection, {
 } from '@/components/Study/StudySection'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { validateEstimatorInput } from '@/lib/study/polish-logic'
-import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '@/lib/system-design/content'
-import { SD_RUBRICS } from '@/lib/system-design/rubrics'
+import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '@/lib/study/system-design/content'
+import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
 import {
   ANSWER_SECTIONS,
   ANSWER_SECTION_LABELS,
@@ -35,7 +35,7 @@ export default function SystemDesignSection() {
       units={UNITS}
       cards={CARDS}
       quiz={QUIZ}
-      settingsPrefix=""
+      settingsPrefix="system-design."
       normalPlanLabel="Normal (~14 weeks)"
       acceleratedPlanLabel="Accelerated (4 weeks)"
       learnIntro={
@@ -98,17 +98,17 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
   }
 
   return (
-    <section className="sd-section">
+    <section className="study-section">
       <h2>Primer checklist</h2>
       <p>
         Coverage checklist only — not a source of truth. Checklist and
         practice prompts from The System Design Primer by Donne Martin,
         licensed CC BY 4.0.
       </p>
-      <p className="sd-unit-meta" role="status">
+      <p className="study-unit-meta" role="status">
         {checkedCount}/{CHECKLIST.length} checked
       </p>
-      <ul className="sd-checklist">
+      <ul className="study-checklist">
         {CHECKLIST.map((item) => {
           const unit = UNITS.find((u) => u.id === item.unitId)
           const checked = isChecked(item.topic)
@@ -126,7 +126,7 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
               {unit ? (
                 <button
                   type="button"
-                  className="sd-unit-link"
+                  className="study-unit-link"
                   onClick={() => ctx.openUnit(unit.id)}
                 >
                   covered by {unit.title}
@@ -148,7 +148,7 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
 
 function Practice({ ctx }: { ctx: SectionContext }) {
   return (
-    <section className="sd-section">
+    <section className="study-section">
       <h2>Practice — {PRACTICE.length} prompts, rubric-judged</h2>
       <p>
         Write a structured answer, reveal the rubric and self-judge,
@@ -158,7 +158,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
         synthesis from the cited vetted sources.
       </p>
       {(['system', 'modern', 'oo'] as const).map((kind) => (
-        <div key={kind} className="sd-practice-group">
+        <div key={kind} className="study-practice-group">
           <h3>
             {kind === 'system'
               ? 'Primer system design'
@@ -166,7 +166,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
                 ? 'Modern prompts'
                 : 'Object-oriented'}
           </h3>
-          <ul className="sd-practice-list">
+          <ul className="study-practice-list">
             {PRACTICE.filter((p) => p.kind === kind).map((p) => {
               const trend = trendLabel(
                 attemptTrend(
@@ -174,9 +174,9 @@ function Practice({ ctx }: { ctx: SectionContext }) {
                 ),
               )
               return (
-                <li key={p.id} className="sd-practice-item">
+                <li key={p.id} className="study-practice-item">
                   <Link
-                    className="sd-unit-link"
+                    className="study-unit-link"
                     href={`/study/system-design/practice/${p.id}`}
                   >
                     {p.title}
@@ -198,7 +198,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 }
 
 /** Standalone per-problem page body (/study/system-design/practice/[promptId]). */
-export function SdProblem({ promptId }: { promptId: string }) {
+export function SystemDesignProblem({ promptId }: { promptId: string }) {
   const { ctx, error } = useSectionState('system-design')
   const prompt = PRACTICE.find((p) => p.id === promptId)
   if (!prompt) return null
@@ -206,8 +206,8 @@ export function SdProblem({ promptId }: { promptId: string }) {
   const prev = PRACTICE[at - 1]
   const next = PRACTICE[at + 1]
   return (
-    <div className="sd-study">
-      <nav className="sd-problem-nav" aria-label="Problem navigation">
+    <div className="study-study">
+      <nav className="study-problem-nav" aria-label="Problem navigation">
         <Link href="/study/system-design?tab=practice">← All prompts</Link>
         <span>
           {prev && (
@@ -223,9 +223,9 @@ export function SdProblem({ promptId }: { promptId: string }) {
         </span>
       </nav>
       {error && !ctx ? (
-        <p role="alert" className="sd-alert">Progress unavailable: {error}</p>
+        <p role="alert" className="study-alert">Progress unavailable: {error}</p>
       ) : !ctx ? (
-        <p className="sd-loading">Loading your study progress…</p>
+        <p className="study-loading">Loading your study progress…</p>
       ) : (
         <RubricAttempt key={prompt.id} promptId={prompt.id} ctx={ctx} />
       )}
@@ -271,9 +271,9 @@ function RubricAttempt({
   ctx: SectionContext
 }) {
   const prompt = PRACTICE.find((p) => p.id === promptId)!
-  const rubric = SD_RUBRICS.find((r) => r.promptId === promptId)
+  const rubric = SYSTEM_DESIGN_RUBRICS.find((r) => r.promptId === promptId)
   const draft = useDraft<RubricDraft>({
-    kind: 'sd-rubric',
+    kind: 'system-design-rubric',
     itemId: promptId,
     initial: {
       answers: {},
@@ -445,9 +445,9 @@ function RubricAttempt({
   const filledSections = completeness.filter((c) => c.words > 0).length
 
   return (
-    <article className="sd-practice-detail">
+    <article className="study-practice-detail">
       <h2 ref={headingRef} tabIndex={-1}>{prompt.title}</h2>
-      <p className="sd-unit-meta">
+      <p className="study-unit-meta">
         {prompt.difficulty} ·{' '}
         <span role="status">{draftStatusLabel(draft.status)}</span>
         {attempts.length > 0 && ` · ${trendLabel(attemptTrend(attempts))}`}
@@ -455,11 +455,11 @@ function RubricAttempt({
       <h4>Clarifying questions</h4>
       <ul>{prompt.clarifying.map((c) => <li key={c}>{c}</li>)}</ul>
 
-      <div className="sd-rubric-stages" aria-label="Attempt stages">
+      <div className="study-rubric-stages" aria-label="Attempt stages">
         {(['write', 'rubric', 'model'] as RubricStage[]).map((s) => (
           <span
             key={s}
-            className={s === stage ? 'sd-stage sd-stage-current' : 'sd-stage'}
+            className={s === stage ? 'study-stage study-stage-current' : 'study-stage'}
             aria-current={s === stage ? 'step' : undefined}
           >
             {STAGE_LABELS[s]}
@@ -467,9 +467,9 @@ function RubricAttempt({
         ))}
       </div>
 
-      <p className="sd-timer">
+      <p className="study-timer">
         Timer:{' '}
-        <span className={overTarget ? 'sd-timer-over' : undefined}>
+        <span className={overTarget ? 'study-timer-over' : undefined}>
           {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}
         </span>{' '}
         / target{' '}
@@ -487,7 +487,7 @@ function RubricAttempt({
         <button type="button" onClick={toggleTimer}>
           {running ? 'Pause' : value.started ? 'Resume' : 'Start'}
         </button>{' '}
-        <span className="sd-timer-note">
+        <span className="study-timer-note">
           {value.started
             ? overTarget
               ? 'over target — wrap up the trade-offs'
@@ -498,16 +498,16 @@ function RubricAttempt({
 
       <h4>
         Your structured answer{' '}
-        <span className="sd-completeness">
+        <span className="study-completeness">
           {filledSections}/{ANSWER_SECTIONS.length} sections started
         </span>
       </h4>
       {ANSWER_SECTIONS.map((section) => {
         const words = wordCount(answers[section] ?? '')
         return (
-          <label key={section} className="sd-notes sd-rubric-answer">
+          <label key={section} className="study-notes study-rubric-answer">
             {ANSWER_SECTION_LABELS[section]}{' '}
-            <span className={words > 0 ? 'sd-section-count sd-section-filled' : 'sd-section-count'}>
+            <span className={words > 0 ? 'study-section-count study-section-filled' : 'study-section-count'}>
               {words > 0 ? `✓ ${words} words` : '○ empty'}
             </span>
             <textarea
@@ -525,17 +525,17 @@ function RubricAttempt({
       })}
 
       {!rubric ? (
-        <p className="sd-notice">No rubric authored for this prompt yet.</p>
+        <p className="study-notice">No rubric authored for this prompt yet.</p>
       ) : stage === 'write' ? (
-        <div className="sd-unit-controls">
+        <div className="study-unit-controls">
           <button
             type="button"
-            className="sd-primary"
+            className="study-primary"
             onClick={() => patch({ stage: nextRubricStage(stage) })}
           >
             Reveal rubric to self-judge
           </button>{' '}
-          <span className="sd-timer-note">
+          <span className="study-timer-note">
             Criteria only — the model answer stays hidden until you have
             scored yourself.
           </span>
@@ -553,16 +553,16 @@ function RubricAttempt({
             if (criteria.length === 0) return null
             const answerText = (answers[section] ?? '').trim()
             return (
-              <div key={section} className="sd-rubric-group">
+              <div key={section} className="study-rubric-group">
                 <h5>{RUBRIC_SECTION_LABELS[section]}</h5>
-                <details className="sd-your-answer">
+                <details className="study-your-answer">
                   <summary>
                     Your answer — {wordCount(answerText)} words
                   </summary>
                   <p>{answerText || '(empty)'}</p>
                 </details>
                 {criteria.map((c) => (
-                  <label key={c.id} className="sd-rubric-criterion">
+                  <label key={c.id} className="study-rubric-criterion">
                     <input
                       type="checkbox"
                       checked={checked.has(c.id)}
@@ -575,12 +575,12 @@ function RubricAttempt({
                     />{' '}
                     <span>
                       <strong>{c.criterion}</strong> ({c.points} pts)
-                      <span className="sd-rubric-guidance">{c.guidance}</span>
+                      <span className="study-rubric-guidance">{c.guidance}</span>
                     </span>
                   </label>
                 ))}
                 {stage === 'model' && (
-                  <details className="sd-model-answer" open>
+                  <details className="study-model-answer" open>
                     <summary>Model answer — {RUBRIC_SECTION_LABELS[section]}</summary>
                     <p>{rubric.modelAnswer[section]}</p>
                   </details>
@@ -600,8 +600,8 @@ function RubricAttempt({
               </ul>
             </>
           )}
-          <div className="sd-score-bar" role="status">
-            <span className="sd-plan-stats">
+          <div className="study-score-bar" role="status">
+            <span className="study-plan-stats">
               Score {score}/{rubric.totalPoints} (
               {rubric.totalPoints ? Math.round((score / rubric.totalPoints) * 100) : 0}%)
               {dirty ? ' · unsaved changes' : ' · saved'}
@@ -619,7 +619,7 @@ function RubricAttempt({
             </button>
             <button
               type="button"
-              className="sd-primary"
+              className="study-primary"
               disabled={saving || !dirty}
               onClick={() => void save()}
             >
@@ -639,7 +639,7 @@ function RubricAttempt({
               <span role="alertdialog" aria-label="Confirm new attempt">
                 Clear this draft and start over? Saved attempts stay in
                 history.{' '}
-                <button type="button" className="sd-primary" onClick={startNewAttempt}>
+                <button type="button" className="study-primary" onClick={startNewAttempt}>
                   Yes, start new
                 </button>{' '}
                 <button type="button" onClick={() => setConfirmReset(false)}>
@@ -648,24 +648,24 @@ function RubricAttempt({
               </span>
             )}
           </div>
-          {saveNote && <p role="status" className="sd-save-note">{saveNote}</p>}
+          {saveNote && <p role="status" className="study-save-note">{saveNote}</p>}
         </>
       )}
 
       {attempts.length === 0 ? (
-        <div className="sd-history">
+        <div className="study-history">
           <h4>Attempt history</h4>
           <p>No attempts yet — your saved attempts will appear here.</p>
         </div>
       ) : (
-        <div className="sd-history">
+        <div className="study-history">
           <h4>Attempt history — {trendLabel(attemptTrend(attempts))}</h4>
-          <ul className="sd-history-list">
+          <ul className="study-history-list">
             {attempts.slice(0, 20).map((a) => (
               <li key={a.id}>
                 <button
                   type="button"
-                  className="sd-history-item"
+                  className="study-history-item"
                   aria-expanded={attemptDetail?.id === a.id}
                   onClick={() => void openAttempt(a.id)}
                 >
@@ -678,14 +678,14 @@ function RubricAttempt({
               </li>
             ))}
           </ul>
-          {attemptError && <p role="alert" className="sd-alert">{attemptError}</p>}
+          {attemptError && <p role="alert" className="study-alert">{attemptError}</p>}
           {attemptDetail && rubric && (
-            <div className="sd-history-detail">
+            <div className="study-history-detail">
               <h5>
                 Attempt {attemptDetail.created_at.slice(0, 16).replace('T', ' ')}{' '}
                 · {attemptDetail.score}/{attemptDetail.total_points}
               </h5>
-              <div className="sd-unit-controls">
+              <div className="study-unit-controls">
                 {!confirmRestoreAttempt ? (
                   <button type="button" onClick={() => setConfirmRestoreAttempt(true)}>
                     Restore answers into draft
@@ -693,7 +693,7 @@ function RubricAttempt({
                 ) : (
                   <span role="alertdialog" aria-label="Confirm restore attempt">
                     Replace the current draft with this attempt?{' '}
-                    <button type="button" className="sd-primary" onClick={restoreAttempt}>
+                    <button type="button" className="study-primary" onClick={restoreAttempt}>
                       Yes, restore
                     </button>{' '}
                     <button
@@ -713,11 +713,11 @@ function RubricAttempt({
                     : rubric.criteria.filter((c) => c.section === section)
                 if (!text && criteria.length === 0) return null
                 return (
-                  <div key={section} className="sd-rubric-group">
+                  <div key={section} className="study-rubric-group">
                     <h5>{ANSWER_SECTION_LABELS[section]}</h5>
-                    <p className="sd-history-answer">{text || '(empty)'}</p>
+                    <p className="study-history-answer">{text || '(empty)'}</p>
                     {criteria.length > 0 && (
-                      <ul className="sd-history-criteria">
+                      <ul className="study-history-criteria">
                         {criteria.map((c) => (
                           <li key={c.id}>
                             {attemptDetail.checkedCriteria.includes(c.id) ? '✓' : '○'}{' '}
@@ -727,7 +727,7 @@ function RubricAttempt({
                       </ul>
                     )}
                     {section !== 'assumptions' && (
-                      <details className="sd-model-answer">
+                      <details className="study-model-answer">
                         <summary>
                           Model answer — {RUBRIC_SECTION_LABELS[section]}
                         </summary>
@@ -762,11 +762,11 @@ function Reference() {
   const reqDay = values[0] * values[1]
   const avgQps = reqDay / 86400
   return (
-    <section className="sd-section sd-reference">
+    <section className="study-section study-reference">
       <h2>Reference</h2>
       <h3>Back-of-the-envelope estimator</h3>
       <p>Inputs are your hypothetical assumptions, not measured company figures.</p>
-      <div className="sd-estimator">
+      <div className="study-estimator">
         {fields.map((f, i) => (
           <label key={f.label}>
             {f.label}{' '}
@@ -780,13 +780,13 @@ function Reference() {
         ))}
       </div>
       {errors.length > 0 ? (
-        <ul className="sd-inline-error" role="alert">
+        <ul className="study-inline-error" role="alert">
           {errors.map((error) => (
             <li key={error}>{error}</li>
           ))}
         </ul>
       ) : (
-        <ul className="sd-estimator-results">
+        <ul className="study-estimator-results">
           <li>{reqDay.toLocaleString()} requests/day</li>
           <li>{avgQps.toFixed(1)} average QPS · {(avgQps * values[2]).toFixed(1)} peak QPS</li>
           <li>{((reqDay * values[3]) / 1e9).toFixed(2)} GB/day ingress at that size</li>

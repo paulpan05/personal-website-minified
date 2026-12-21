@@ -9,17 +9,13 @@ import { requireAccess } from '@/lib/study/access'
  * policy allowlist decides who may sign in at all (invite-only). A future
  * public-signup auth system (OAuth/passkeys) replaces only this module:
  * it must return the same { userId, email } shape, mapping its external
- * identities onto sd_users rows (see docs/system-design-study.md). No
+ * identities onto study_users rows (see docs/study.md). No
  * data code reads headers, tokens, or client-supplied user ids.
  *
- * Users are provisioned on first sight: sd_users.id is a stable opaque
- * UUID, email is the unique lookup key. The pre-multi-user owner's rows
- * sit under the 'legacy-owner' placeholder row from migration 0006 until
- * the documented backfill sets the real email on it; after that this
- * resolver finds that row by email and the owner keeps id + progress.
- * There is deliberately no auto-claim of placeholder rows: if a second
- * allowlisted user signed in before the owner, claiming would hand them
- * the owner's progress.
+ * Users are provisioned on first sight: study_users.id is a stable opaque
+ * UUID (the original owner's row uses id 'owner'), email is the unique
+ * lookup key. There is deliberately no auto-claim of existing rows by
+ * email mismatch: a new allowlisted user always gets a fresh dataset.
  */
 
 export type StudyUserResult =
@@ -63,13 +59,13 @@ export async function resolveStudyUser(
   const now = new Date().toISOString()
   await db
     .prepare(
-      `INSERT INTO sd_users (id, email, created_at) VALUES (?1, ?2, ?3)
+      `INSERT INTO study_users (id, email, created_at) VALUES (?1, ?2, ?3)
        ON CONFLICT(email) DO NOTHING`,
     )
     .bind(crypto.randomUUID(), email, now)
     .run()
   const row = await db
-    .prepare('SELECT id FROM sd_users WHERE email = ?1')
+    .prepare('SELECT id FROM study_users WHERE email = ?1')
     .bind(email)
     .first<{ id: string }>()
   if (!row) {
