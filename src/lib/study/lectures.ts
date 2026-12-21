@@ -2011,3 +2011,30 @@ export const LECTURES: Record<StudySection, Record<string, UnitLectures>> = {
     },
   },
 }
+
+export function lecturesFor(
+  section: StudySection,
+  unitId: string,
+): UnitLectures | null {
+  const unit = LECTURES[section]?.[unitId]
+  return unit && (unit.short || unit.deep) ? unit : null
+}
+
+/** Same-origin API URL for a lecture file (Access + JWT gated). */
+export function lectureFileUrl(
+  section: StudySection,
+  unitId: string,
+  file: string,
+): string {
+  return `/api/study/lecture/${section}/${unitId}/${file}`
+}
+
+/** 538 -> "8:58"; 3725 -> "1:02:05". */
+export function formatLectureTime(totalSec: number): string {
+  const sec = Math.max(0, Math.floor(totalSec))
+  const h = Math.floor(sec / 3600)
+  const m = Math.floor((sec % 3600) / 60)
+  const s = sec % 60
+  const mm = h > 0 ? String(m).padStart(2, '0') : String(m)
+  return `${h > 0 ? `${h}:` : ''}${mm}:${String(s).padStart(2, '0')}`
+}
