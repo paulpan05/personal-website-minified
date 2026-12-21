@@ -4,6 +4,7 @@ import { getDb } from '@/lib/study/state-handler'
 import {
   etagMatches,
   parseLectureKey,
+  parseLibraryKey,
   parseRangeHeader,
 } from '@/lib/study/lecture-logic'
 
@@ -24,6 +25,11 @@ import {
  * 416 for unsatisfiable). ETag/If-None-Match gives 304s. Responses
  * are `Cache-Control: private` — a shared cache must never store
  * Access-gated media.
+ *
+ * Language-library files share this handler: GET|HEAD
+ * /api/study/library/[family]/[language]/[file] serves
+ * `library/<family>/<language>/<file>` keys with identical auth,
+ * whitelist, Range, and cache semantics.
  */
 
 function getLecturesBucket(): R2Bucket | null {
@@ -47,6 +53,29 @@ export async function handleLectureGet(
   if (!parsed) {
     return Response.json({ error: 'unknown lecture file' }, { status: 404 })
   }
+  return serveLectureObject(request, parsed)
+}
+
+export async function handleLibraryGet(
+  request: Request,
+  params: { family: string; language: string; file: string },
+): Promise<Response> {
+  const user = await resolveStudyUser(getDb(), request.headers)
+  if (!user.ok) {
+    return Response.json({ error: user.error }, { status: user.status })
+  }
+  const parsed = parseLibraryKey(params.family, params.language, params.file)
+  if (!parsed) {
+    return Response.json({ error: 'unknown library file' }, { status: 404 })
+  }
+  return serveLectureObject(request, parsed)
+}
+
+/** Shared R2 serving: Range/ETag/cache semantics for both routes. */
+async function serveLectureObject(
+  request: Request,
+  parsed: { key: string; contentType: string },
+): Promise<Response> {
   const bucket = getLecturesBucket()
   if (!bucket) {
     return Response.json(

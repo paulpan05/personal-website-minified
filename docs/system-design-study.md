@@ -206,6 +206,51 @@ the keys above (e.g. `wrangler r2 object put study-lectures/<key>
 request returns 206, then add the `lectures.ts` entries and deploy.
 Deploy order: bucket must exist before the Worker binding deploys.
 
+## Language library
+
+Standard-library families × the five judge languages, generated
+separately per language (imports, constructions, calls, internal
+implementation; official documentation only, guarantee labels per
+claim). UI: `/study/library` (linked from the hub and the DSA
+section; DSA unit Learn views link to related families). The
+language picker is multi-select and persists via the drafts
+mechanism (`library-prefs` kind); only chosen languages surface.
+Family detail reuses `LecturePlayer` with progress keyed
+`library/<family>/<language>` (`lecture-progress` drafts).
+
+Videos live in the same private R2 bucket under:
+
+```
+library/<family-id>/<cpp|java|python|go|javascript>/short.mp4
+library/<family-id>/<language>/deep.mp4
+library/<family-id>/<language>/short.vtt          (captions)
+library/<family-id>/<language>/deep.vtt
+library/<family-id>/<language>/short-transcript.md
+library/<family-id>/<language>/deep-transcript.md
+```
+
+Only ingress: `GET|HEAD /api/study/library/[family]/[language]/[file]`
+(shared handler with the lecture route — identity-first fail-closed,
+whitelist-validated, Range/ETag/`Cache-Control: private`; sits under
+the existing `api/study` Access path, no dashboard change).
+
+Manifest: `src/lib/study/library.ts` holds hand-maintained family
+metadata (title/blurb/related DSA units for all 15 families) plus a
+generated block of per-language durations/chapters; reference tables
+are bundled in `src/lib/study/library-tables.ts`. Both are generated
+from the content tree (`~/workspace/lectures/library/<family>/
+<language>/{meta.json,*-transcript.md,reference-table.json}`) by:
+
+```
+node scripts/generate-library-manifest.mjs [contentRoot]
+```
+
+Wiring a batch = upload its six files per family×language to the
+keys above, run the generator, commit, deploy. A family×language
+with no generated entry renders the explicit "generating" state —
+never a placeholder player. A generated family missing metadata in
+`library.ts` fails the generator loudly.
+
 ## Local development
 
 `next dev` with `CF_ACCESS_DEV_BYPASS=1` skips the Access check (ignored

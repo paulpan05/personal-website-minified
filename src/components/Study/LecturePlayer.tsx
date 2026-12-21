@@ -42,11 +42,19 @@ export function LecturePlayer({
   section,
   unitId,
   lectures,
+  fileUrl,
+  progressItemId,
 }: {
   section: StudySection
   unitId: string
   lectures: UnitLectures
+  /** Override file URL builder (language library); defaults to lecture API. */
+  fileUrl?: (file: string) => string
+  /** Override drafts item id; defaults to `<section>:<unitId>`. */
+  progressItemId?: string
 }) {
+  const urlFor =
+    fileUrl ?? ((file: string) => lectureFileUrl(section, unitId, file))
   const tiers = (['short', 'deep'] as LectureTier[]).filter(
     (tier) => lectures[tier],
   )
@@ -58,7 +66,7 @@ export function LecturePlayer({
 
   const draft = useDraft<LectureProgress>({
     kind: 'lecture-progress',
-    itemId: `${section}:${unitId}`,
+    itemId: progressItemId ?? `${section}:${unitId}`,
     initial: EMPTY_PROGRESS,
   })
   const progress = draft.value?.[tier] ?? EMPTY_PROGRESS[tier]
@@ -163,12 +171,12 @@ export function LecturePlayer({
       )}
 
       <video
-        key={`${section}:${unitId}:${tier}`}
+        key={`${progressItemId ?? `${section}:${unitId}`}:${tier}`}
         ref={videoRef}
         className="sd-lecture-video"
         controls
         preload="metadata"
-        src={lectureFileUrl(section, unitId, `${tier}.mp4`)}
+        src={urlFor(`${tier}.mp4`)}
         onLoadedMetadata={(e) => {
           e.currentTarget.playbackRate = speed
         }}
@@ -181,7 +189,7 @@ export function LecturePlayer({
       >
         <track
           kind="captions"
-          src={lectureFileUrl(section, unitId, `${tier}.vtt`)}
+          src={urlFor(`${tier}.vtt`)}
           srcLang="en"
           label="English"
           default
@@ -195,7 +203,7 @@ export function LecturePlayer({
             ? `Progress ${formatLectureTime(progress.positionSec)} / ${formatLectureTime(info.durationSec)} · `
             : ''}
         <a
-          href={lectureFileUrl(section, unitId, `${tier}-transcript.md`)}
+          href={urlFor(`${tier}-transcript.md`)}
           target="_blank"
           rel="noreferrer"
         >

@@ -324,10 +324,28 @@ export default function StudyHub() {
           dsa,
         )}
       </div>
+      <div className="sd-hub-grid">
+        <article className="sd-hub-card">
+          <h2>
+            <Link href="/study/library">Language Library</Link>
+          </h2>
+          <p>
+            Standard-library families (heaps, hash maps, sorting, …)
+            generated separately per judge language — imports, constructions,
+            calls, and internals from official documentation, with reference
+            tables. Pick your languages; only those surface.
+          </p>
+          <p>
+            <Link href="/study/library" className="sd-hub-open">
+              Open Language Library →
+            </Link>
+          </p>
+        </article>
+      </div>
       <p className="sd-callout">
-        ◐ Lecture videos (generated narrated slides, short + deep-dive per
-        unit) arrive in a later phase; each unit already carries its video
-        slot. Progress, streak, and settings sync per user in D1.
+        ◐ Every unit carries short + deep-dive lecture videos; library
+        families arrive batch by batch. Progress, streak, and settings sync
+        per user in D1.
       </p>
     </div>
   )

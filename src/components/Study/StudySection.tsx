@@ -14,6 +14,13 @@ import {
 } from '@/lib/study/polish-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { lecturesFor } from '@/lib/study/lectures'
+import {
+  LIBRARY_LANGUAGE_LABELS,
+  isLibraryLanguage,
+  libraryFamiliesForUnit,
+  libraryLecturesFor,
+  type LibraryLanguage,
+} from '@/lib/study/library'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import type {
   Flashcard,
@@ -691,6 +698,7 @@ function UnitDetail({
   onSave: (patch: Record<string, unknown>) => Promise<boolean>
 }) {
   const [visited, setVisited] = useState<string[]>([])
+  const [libraryLanguages, setLibraryLanguages] = useState<LibraryLanguage[]>([])
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       try {
@@ -701,6 +709,22 @@ function UnitDetail({
         )
       } catch {
         setVisited([])
+      }
+      // Language-library picker choice (drafts localStorage mirror);
+      // absent/invalid = show no per-language links, family link only.
+      try {
+        const raw = window.localStorage.getItem(
+          'study-draft:library-prefs:languages:',
+        )
+        const payload = raw
+          ? (JSON.parse(raw) as { payload?: { languages?: unknown[] } })
+              .payload
+          : null
+        setLibraryLanguages(
+          (payload?.languages ?? []).filter(isLibraryLanguage),
+        )
+      } catch {
+        setLibraryLanguages([])
       }
     })
     return () => cancelAnimationFrame(frame)
@@ -740,6 +764,38 @@ function UnitDetail({
           </p>
         )}
       </div>
+      {section === 'dsa' && libraryFamiliesForUnit(unit.id).length > 0 && (
+        <div className="sd-video-slot">
+          <h4>Language library</h4>
+          <ul>
+            {libraryFamiliesForUnit(unit.id).map((family) => (
+              <li key={family.id}>
+                <Link href={`/study/library?family=${family.id}`}>
+                  {family.title}
+                </Link>
+                {libraryLanguages.length > 0 && (
+                  <>
+                    {' — '}
+                    {libraryLanguages.map((language, i) => (
+                      <span key={language}>
+                        {i > 0 ? ' · ' : ''}
+                        <Link
+                          href={`/study/library?family=${family.id}&language=${language}`}
+                        >
+                          {LIBRARY_LANGUAGE_LABELS[language]}
+                        </Link>
+                        {libraryLecturesFor(family.id, language)
+                          ? ''
+                          : ' (generating)'}
+                      </span>
+                    ))}
+                  </>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       <h4>Key points</h4>
       <ul>{unit.notes.map((n) => <li key={n}>{n}</li>)}</ul>
       <h4>Trade-offs</h4>

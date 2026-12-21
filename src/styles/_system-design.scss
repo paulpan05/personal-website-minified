@@ -885,6 +885,116 @@
     color: $dim;
   }
 
+  // ---- Language library ----
+  .sd-lib-picker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+  }
+
+  .sd-lib-availability {
+    list-style: none;
+    margin: 0.75rem 0;
+    padding: 0;
+    display: grid;
+    gap: 0.375rem;
+  }
+
+  .sd-lib-detail {
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: $card-pad;
+    margin-top: 1rem;
+    min-width: 0;
+  }
+
+  .sd-lib-reference {
+    margin-top: 1.5rem;
+    min-width: 0;
+
+    code {
+      font-family: $font-meta;
+      font-size: 0.875em;
+      overflow-wrap: anywhere;
+    }
+  }
+
+  .sd-lib-code {
+    font-family: $font-meta;
+    font-size: 0.85rem;
+    background-color: $surface2;
+    border: 1px solid $border;
+    border-radius: $radius-sm;
+    padding: 0.875rem $card-pad;
+    overflow-x: auto;
+    white-space: pre;
+  }
+
+  .sd-lib-table-wrap {
+    overflow-x: auto;
+    border: 1px solid $border;
+    border-radius: $radius-sm;
+    margin: 0.5rem 0 1rem;
+  }
+
+  .sd-lib-table {
+    border-collapse: collapse;
+    width: 100%;
+    // Keep columns readable on mobile; the wrap scrolls horizontally.
+    min-width: 640px;
+    font-size: 0.9rem;
+
+    th,
+    td {
+      text-align: left;
+      vertical-align: top;
+      padding: 0.5rem 0.75rem;
+      border-bottom: 1px solid $border;
+      overflow-wrap: anywhere;
+    }
+
+    th {
+      font-family: $font-meta;
+      font-size: 0.8rem;
+      color: $dim;
+      background-color: $surface2;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+  }
+
+  .sd-lib-guarantee {
+    display: inline-block;
+    font-family: $font-meta;
+    font-size: 0.75rem;
+    padding: 0.125rem 0.5rem;
+    border: 1px solid $border;
+    border-radius: $pill;
+    white-space: nowrap;
+
+    &.is-documented {
+      border-color: $teal;
+      background-color: $teal-bg;
+    }
+
+    &.is-theory,
+    &.is-implementation-note {
+      border-color: $amber;
+      background-color: $amber-bg;
+    }
+
+    &.is-implementation-specific,
+    &.is-not-guaranteed {
+      border-color: $red;
+      background-color: $red-bg;
+    }
+  }
+
   // ---- Rubric judging ----
   .sd-rubric-answer {
     display: block;

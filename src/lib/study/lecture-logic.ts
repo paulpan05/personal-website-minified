@@ -22,6 +22,14 @@ export type LectureTier = 'short' | 'deep'
 
 const UNIT_ID_RE = /^[a-z0-9][a-z0-9-]{0,63}$/
 
+function lectureContentType(file: LectureFile): string {
+  return file.endsWith('.mp4')
+    ? 'video/mp4'
+    : file.endsWith('.vtt')
+      ? 'text/vtt; charset=utf-8'
+      : 'text/markdown; charset=utf-8'
+}
+
 export interface LectureKey {
   section: 'system-design' | 'dsa'
   unitId: string
@@ -51,11 +59,50 @@ export function parseLectureKey(
     unitId,
     file: f,
     key: `${section}/${unitId}/${f}`,
-    contentType: f.endsWith('.mp4')
-      ? 'video/mp4'
-      : f.endsWith('.vtt')
-        ? 'text/vtt; charset=utf-8'
-        : 'text/markdown; charset=utf-8',
+    contentType: lectureContentType(f),
+  }
+}
+
+export const LIBRARY_LANGUAGE_IDS = [
+  'cpp',
+  'java',
+  'python',
+  'go',
+  'javascript',
+] as const
+
+export interface LibraryKey {
+  familyId: string
+  language: (typeof LIBRARY_LANGUAGE_IDS)[number]
+  file: LectureFile
+  /** R2 object key: library/<family>/<language>/<file>. */
+  key: string
+  contentType: string
+}
+
+/**
+ * Validate library route params against the whitelist: family id
+ * shape, one of the five judge languages, one of the six lecture
+ * files. Anything else (including traversal attempts) returns null.
+ */
+export function parseLibraryKey(
+  familyId: string,
+  language: string,
+  file: string,
+): LibraryKey | null {
+  if (!UNIT_ID_RE.test(familyId)) return null
+  if (!(LIBRARY_LANGUAGE_IDS as readonly string[]).includes(language)) {
+    return null
+  }
+  if (!(LECTURE_FILES as readonly string[]).includes(file)) return null
+  const f = file as LectureFile
+  const lang = language as LibraryKey['language']
+  return {
+    familyId,
+    language: lang,
+    file: f,
+    key: `library/${familyId}/${lang}/${f}`,
+    contentType: lectureContentType(f),
   }
 }
 
