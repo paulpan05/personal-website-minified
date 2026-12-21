@@ -91,7 +91,7 @@ export async function handleStateGet(
           .prepare(
             `SELECT id, scope, score, total, created_at
              FROM sd_quiz_attempts WHERE user_id = ?1 AND section = ?2
-             ORDER BY id DESC LIMIT 100`,
+             ORDER BY id DESC LIMIT 50`,
           )
           .bind(uid, section)
           .all(),
@@ -99,7 +99,7 @@ export async function handleStateGet(
           .prepare(
             `SELECT id, question_id, notes, rating, duration_sec, created_at
              FROM sd_practice_sessions WHERE user_id = ?1 AND section = ?2
-             ORDER BY id DESC LIMIT 100`,
+             ORDER BY id DESC LIMIT 50`,
           )
           .bind(uid, section)
           .all(),
@@ -120,7 +120,7 @@ export async function handleStateGet(
                 `SELECT id, exercise_id, language, verdict, tests_passed,
                         tests_total, runtime_ms, created_at
                  FROM judge_submissions WHERE user_id = ?1
-                 ORDER BY id DESC LIMIT 200`,
+                 ORDER BY id DESC LIMIT 50`,
               )
               .bind(uid)
               .all()
@@ -130,7 +130,7 @@ export async function handleStateGet(
               .prepare(
                 `SELECT id, prompt_id, score, total_points, duration_sec, created_at
                  FROM sd_rubric_attempts WHERE user_id = ?1
-                 ORDER BY id DESC LIMIT 100`,
+                 ORDER BY id DESC LIMIT 50`,
               )
               .bind(uid)
               .all()
@@ -250,6 +250,18 @@ export async function handleStatePost(
             str(body.dueAt, 50) || now,
             now,
           )
+          .run()
+        break
+      }
+      case 'deleteCardState': {
+        // Undo of a first-ever grade: remove the row entirely.
+        const cardId = str(body.cardId, 200)
+        if (!cardId) break
+        await db
+          .prepare(
+            'DELETE FROM sd_card_state WHERE user_id = ?1 AND section = ?2 AND card_id = ?3',
+          )
+          .bind(uid, section, cardId)
           .run()
         break
       }
@@ -417,7 +429,18 @@ export async function handleStatePost(
       default:
         return Response.json({ error: 'unknown action type' }, { status: 400 })
     }
-    await touchActivity(db, uid)
+    // Streak/activity counts genuine study actions only — changing a
+    // setting or resetting progress is not studying.
+    const STUDY_ACTIONS = new Set([
+      'setTopic',
+      'gradeCard',
+      'recordQuiz',
+      'savePractice',
+      'saveRubricAttempt',
+    ])
+    if (body.type && STUDY_ACTIONS.has(body.type)) {
+      await touchActivity(db, uid)
+    }
     return Response.json({ ok: true, source: 'd1' })
   } catch {
     return dbError()

@@ -25,8 +25,9 @@ export default async function StudyGate({
         </header>
         <p className="sd-notice">
           This is a private study tab. {access.error}. If you are the site
-          owner, finish the Cloudflare Access setup in
-          docs/system-design-study.md, then reload.
+          owner, sign in through Cloudflare Access with the owner account,
+          then reload this page. If you are already signed in, check that
+          the Access policy for this site includes your email.
         </p>
       </main>
     )

@@ -58,6 +58,15 @@ export default function DsaSection() {
         </p>
       }
       todayPracticeNote="Solve judged exercises from the current unit; hidden tests run server-side in the judge container."
+      nextPractice={(state) => {
+        const accepted = new Set(
+          state.submissions.filter((x) => x.verdict === 'accepted').map((x) => x.exercise_id),
+        )
+        const next = DSA_EXERCISES.find((e) => !accepted.has(e.id))
+        return next
+          ? { label: `Next exercise: ${next.title}`, href: `/study/dsa/practice/${next.id}` }
+          : null
+      }}
       practiceTab={{
         id: 'practice',
         label: 'Practice',
@@ -729,6 +738,7 @@ function ExerciseDetail({
         )}
         {result && !busy && (
           <JudgeResultView
+            autoFocus
             result={result}
             onRetry={
               result.error && lastAction
@@ -763,7 +773,12 @@ function ExerciseDetail({
           <ReferenceCode language={referenceTab} code={reference[referenceTab]} />
         </div>
       )}
-      {history.length > 0 && (
+      {history.length === 0 ? (
+        <div className="sd-history">
+          <h4>Your submissions</h4>
+          <p>No submissions yet for this exercise.</p>
+        </div>
+      ) : (
         <div className="sd-history">
           <h4>Your submissions</h4>
           <ul className="sd-history-list">
@@ -880,10 +895,16 @@ function DiffTokens({ text, changed }: { text: string; changed: boolean }) {
 function JudgeResultView({
   result,
   onRetry,
+  autoFocus = false,
 }: {
   result: JudgeResult
   onRetry?: () => void
+  autoFocus?: boolean
 }) {
+  const verdictRef = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (autoFocus) verdictRef.current?.focus()
+  }, [autoFocus, result])
   const snapshot = `snapshot ${result.snapshotHash} · ${result.snapshotLanguage}`
   if (result.error) {
     return (
@@ -948,6 +969,8 @@ function JudgeResultView({
     : null
   return (
     <div
+      ref={verdictRef}
+      tabIndex={-1}
       role="status"
       className={`sd-verdict ${accepted ? 'sd-verdict-accepted' : 'sd-verdict-failed'}`}
     >

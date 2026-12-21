@@ -2,6 +2,16 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { usePathname, useRouter, useSearchParams } from 'next/navigation'
+import Link from 'next/link'
+import {
+  buildCardQueue,
+  buildProgressExport,
+  computePace,
+  computeStreak,
+  DEFAULT_NEW_CARDS_PER_DAY,
+  shuffleQuiz,
+  validateWeeklyHours,
+} from '@/lib/study/polish-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import type {
   Flashcard,
@@ -58,7 +68,10 @@ export interface SectionState {
 
 export interface SectionContext {
   state: SectionState
-  post: (payload: Record<string, unknown>) => Promise<boolean>
+  post: (
+    payload: Record<string, unknown>,
+    opts?: { reload?: boolean },
+  ) => Promise<boolean>
   reload: () => Promise<void>
   openUnit: (unitId: string) => void
 }
@@ -82,6 +95,8 @@ export interface StudySectionProps {
   todayPracticeNote: string
   practiceTab: ExtraTab
   extraTabs?: ExtraTab[]
+  /** Next unaccepted/unattempted practice item for the Today queue. */
+  nextPractice?: (state: SectionState) => { label: string; href: string } | null
   footerNote: string
 }
 
@@ -130,11 +145,15 @@ export default function StudySection(props: StudySectionProps) {
   const [state, setState] = useState<SectionState | null>(null)
   const [error, setError] = useState('')
   const [search, setSearch] = useState('')
+  const [statusFilter, setStatusFilter] = useState('all')
+  const [moduleFilter, setModuleFilter] = useState('all')
+  const [bookmarkOnly, setBookmarkOnly] = useState(false)
   const [now, setNow] = useState(() => Date.now())
 
-  // Remember the tab for hub "continue" links.
+  // Remember section/tab for hub "continue" links.
   useEffect(() => {
     window.localStorage.setItem(`study:last-tab:${section}`, tab)
+    window.localStorage.setItem('study:last-section', section)
   }, [section, tab])
 
   const load = useCallback(async () => {
@@ -156,18 +175,26 @@ export default function StudySection(props: StudySectionProps) {
   }, [load])
 
   const post = useCallback(
-    async (payload: Record<string, unknown>) => {
-      const res = await fetch('/api/study/state', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ section, ...payload }),
-      })
-      const body = (await res.json().catch(() => ({}))) as { error?: string }
-      if (!res.ok) {
-        setError(body.error ?? `save failed: ${res.status}`)
+    async (
+      payload: Record<string, unknown>,
+      opts?: { reload?: boolean },
+    ) => {
+      try {
+        const res = await fetch('/api/study/state', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ section, ...payload }),
+        })
+        const body = (await res.json().catch(() => ({}))) as { error?: string }
+        if (!res.ok) {
+          setError(body.error ?? `save failed: ${res.status}`)
+          return false
+        }
+      } catch {
+        setError('save failed: network error — change not saved')
         return false
       }
-      await load()
+      if (opts?.reload !== false) await load()
       return true
     },
     [load, section],
@@ -193,37 +220,50 @@ export default function StudySection(props: StudySectionProps) {
   const remainingHours = planUnits
     .filter((u) => !done(u.id))
     .reduce((sum, u) => sum + u.hours, 0)
-  const finishWeeks = weeklyHours > 0 ? remainingHours / weeklyHours : 0
-  const finishDate = new Date(now + finishWeeks * 7 * 86400000)
-  const dueCards = cards.filter((c) => {
-    const row = cardById.get(c.id)
-    return !row || new Date(row.due_at).getTime() <= now
+  const streak = useMemo(
+    () =>
+      computeStreak(
+        (state?.activity ?? []).map((a) => a.day),
+        new Date(now).toISOString().slice(0, 10),
+      ),
+    [state, now],
+  )
+  const planStart = setting('planStart') ?? ''
+  const pace = computePace({
+    nowMs: now,
+    planStart,
+    targetDate,
+    weeklyHours,
+    doneHours: planUnits.filter((u) => done(u.id)).reduce((sum, u) => sum + u.hours, 0),
+    totalHours: planUnits.reduce((sum, u) => sum + u.hours, 0),
   })
-  const streak = useMemo(() => {
-    const days = new Set((state?.activity ?? []).map((a) => a.day))
-    let count = 0
-    const cursor = new Date()
-    if (!days.has(cursor.toISOString().slice(0, 10))) cursor.setDate(cursor.getDate() - 1)
-    while (days.has(cursor.toISOString().slice(0, 10))) {
-      count += 1
-      cursor.setDate(cursor.getDate() - 1)
-    }
-    return count
-  }, [state])
+  const newCardsPerDayRaw = setting('newCardsPerDay')
+  const newCardsPerDay =
+    newCardsPerDayRaw === undefined || Number.isNaN(Number(newCardsPerDayRaw))
+      ? DEFAULT_NEW_CARDS_PER_DAY
+      : Number(newCardsPerDayRaw) // 0 = no cap
 
   if (error && !state) {
     return (
       <div className="sd-study">
         <p role="alert" className="sd-alert">Progress unavailable: {error}</p>
         <p className="sd-notice">
-          This private tab needs Cloudflare Access configured and D1
-          migrations 0005–0007 applied. See docs/system-design-study.md in
-          the repo. No progress is shown rather than fabricated.
+          No progress is shown rather than fabricated. If you are signed
+          in and this persists, the study database may be unavailable —
+          your saved progress is unaffected.
         </p>
       </div>
     )
   }
-  if (!state) return <div className="sd-study"><p className="sd-loading">Loading your study progress…</p></div>
+  if (!state)
+    return (
+      <div className="sd-study" aria-busy="true">
+        <p className="sd-loading">Loading your study progress…</p>
+        <div className="sd-skeleton" aria-hidden="true">
+          <span /><span /><span />
+        </div>
+      </div>
+    )
 
   const ctx: SectionContext = {
     state,
@@ -232,68 +272,28 @@ export default function StudySection(props: StudySectionProps) {
     openUnit: (unitId) => setOpenUnitId(unitId),
   }
   const nextUnits = planUnits.filter((u) => !done(u.id)).slice(0, 3)
+  const cardQueue = buildCardQueue(cards, cardById, now, newCardsPerDay)
+  const nextPracticeItem = props.nextPractice?.(state) ?? null
   const activeExtra = tabs.find((t) => t.id === tab)
 
   return (
     <div className="sd-study">
       {error ? <p role="alert" className="sd-alert">{error}</p> : null}
-      <div className="sd-plan" aria-label="Study plan">
-        <label>
-          Plan{' '}
-          <select
-            value={plan}
-            onChange={(e) =>
-              void post({ type: 'setSetting', key: `${settingsPrefix}plan`, value: e.target.value })
-            }
-          >
-            <option value="normal">{props.normalPlanLabel}</option>
-            <option value="accelerated">{props.acceleratedPlanLabel}</option>
-          </select>
-        </label>
-        <label>
-          Hours/week{' '}
-          <input
-            type="number"
-            min={1}
-            max={40}
-            value={weeklyHours}
-            onChange={(e) =>
-              void post({ type: 'setSetting', key: `${settingsPrefix}weeklyHours`, value: e.target.value })
-            }
-          />
-        </label>
-        <label>
-          Target date{' '}
-          <input
-            type="date"
-            value={targetDate}
-            onChange={(e) =>
-              void post({ type: 'setSetting', key: `${settingsPrefix}targetDate`, value: e.target.value })
-            }
-          />
-        </label>
-        <span className="sd-plan-stats">
-          {planDone}/{planUnits.length} plan units · {fullDone}/{units.length} full
-          curriculum · ~{remainingHours.toFixed(0)}h left · projected finish{' '}
-          {finishDate.toISOString().slice(0, 10)}
-          {targetDate ? ` · target ${targetDate}` : ''} · streak {streak}d
-        </span>
-        <span
-          className="sd-progress"
-          role="progressbar"
-          aria-label="Plan progress"
-          aria-valuemin={0}
-          aria-valuemax={planUnits.length}
-          aria-valuenow={planDone}
-        >
-          <span
-            className="sd-progress-fill"
-            style={{
-              width: `${planUnits.length ? (planDone / planUnits.length) * 100 : 0}%`,
-            }}
-          />
-        </span>
-      </div>
+      <PlanBar
+        plan={plan}
+        normalPlanLabel={props.normalPlanLabel}
+        acceleratedPlanLabel={props.acceleratedPlanLabel}
+        weeklyHours={weeklyHours}
+        targetDate={targetDate}
+        planStart={planStart}
+        deferredTitles={deferred.map((u) => u.title)}
+        stats={`${planDone}/${planUnits.length} plan units · ${fullDone}/${units.length} full curriculum · ~${remainingHours.toFixed(0)}h left · projected finish ${pace.projectedFinish}${targetDate ? ` · target ${targetDate}` : ''} · streak ${streak}d`}
+        progressNow={planDone}
+        progressMax={planUnits.length}
+        onSetting={(key, value) =>
+          post({ type: 'setSetting', key: `${settingsPrefix}${key}`, value })
+        }
+      />
 
       <div className="sd-tabs" role="tablist" aria-label="Study sections">
         {tabs.map((t) => (
@@ -308,7 +308,7 @@ export default function StudySection(props: StudySectionProps) {
             onClick={() => setTab(t.id)}
           >
             {t.label}
-            {t.id === 'cards' ? ` (${dueCards.length} due)` : ''}
+            {t.id === 'cards' ? ` (${cardQueue.queue.length} due)` : ''}
           </button>
         ))}
       </div>
@@ -316,8 +316,33 @@ export default function StudySection(props: StudySectionProps) {
       {tab === 'today' && (
         <section className="sd-section" role="tabpanel" id="sd-panel-today" aria-labelledby="sd-tab-today">
           <h2>Today&apos;s queue</h2>
-          {nextUnits.length === 0 ? <p>Plan complete. Deferred units remain below.</p> : null}
+          <p className="sd-callout" role="status">
+            {pace.status === 'complete'
+              ? 'Plan complete — deferred units and reviews remain available.'
+              : pace.status === 'no-start'
+                ? `Projected finish ${pace.projectedFinish} at ${weeklyHours}h/week. Set a plan start date above to get a pace signal.`
+                : `Week ${pace.weekNumber} · ${pace.status === 'behind' ? 'behind pace' : 'on track'} (${Math.abs(pace.deltaHours ?? 0).toFixed(1)}h ${pace.status === 'behind' ? 'behind' : 'ahead'}; ~${(pace.expectedHours ?? 0).toFixed(1)}h expected by now) · projected finish ${pace.projectedFinish}${targetDate ? pace.meetsTarget ? `, meets target ${targetDate}` : `, misses target ${targetDate}` : ''}.`}
+          </p>
           <ol className="sd-queue">
+            <li className="sd-queue-item">
+              <strong>Flashcards:</strong>{' '}
+              {cardQueue.queue.length > 0 ? (
+                <>
+                  {cardQueue.dueReviews} reviews due
+                  {cardQueue.newIncluded > 0
+                    ? ` + ${cardQueue.newIncluded} new`
+                    : ''}
+                  {cardQueue.newHeldBack > 0
+                    ? ` (${cardQueue.newHeldBack} new held by daily cap)`
+                    : ''}{' '}
+                  <button type="button" className="sd-primary" onClick={() => setTab('cards')}>
+                    Start cards
+                  </button>
+                </>
+              ) : (
+                'nothing due today.'
+              )}
+            </li>
             {nextUnits.map((u) => (
               <li key={u.id} className="sd-queue-item">
                 <button type="button" className="sd-unit-link" onClick={() => ctx.openUnit(u.id)}>
@@ -328,8 +353,16 @@ export default function StudySection(props: StudySectionProps) {
                 </span>
               </li>
             ))}
+            {nextPracticeItem && (
+              <li className="sd-queue-item">
+                <strong>Practice:</strong>{' '}
+                <Link className="sd-unit-link" href={nextPracticeItem.href}>
+                  {nextPracticeItem.label}
+                </Link>
+              </li>
+            )}
           </ol>
-          <p className="sd-callout">{dueCards.length} flashcards due. {props.todayPracticeNote}</p>
+          <p>{props.todayPracticeNote}</p>
           {plan === 'accelerated' && (
             <>
               <h3>Deferred on Accelerated ({deferred.length})</h3>
@@ -343,19 +376,50 @@ export default function StudySection(props: StudySectionProps) {
         <section className="sd-section" role="tabpanel" id="sd-panel-learn" aria-labelledby="sd-tab-learn">
           <h2>Learn — vetted spine</h2>
           {props.learnIntro}
-          <label className="sd-search">
-            Search units{' '}
-            <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="search" />
-          </label>
+          <div className="sd-filters">
+            <label className="sd-search">
+              Search units{' '}
+              <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="title, key point, pitfall…" />
+            </label>
+            <label>
+              Status{' '}
+              <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)}>
+                <option value="all">All</option>
+                <option value="not-started">Not started</option>
+                <option value="in-progress">In progress</option>
+                <option value="done">Done</option>
+              </select>
+            </label>
+            <label>
+              Module{' '}
+              <select value={moduleFilter} onChange={(e) => setModuleFilter(e.target.value)}>
+                <option value="all">All modules</option>
+                {[...new Set(units.map((u) => u.module))].map((m) => (
+                  <option key={m} value={m}>{m}</option>
+                ))}
+              </select>
+            </label>
+            <label>
+              <input type="checkbox" checked={bookmarkOnly} onChange={(e) => setBookmarkOnly(e.target.checked)} />{' '}
+              Bookmarked only
+            </label>
+          </div>
           {units
-            .filter(
-              (u) =>
-                !search ||
-                `${u.title} ${u.module} ${u.reading}`.toLowerCase().includes(search.toLowerCase()),
-            )
+            .filter((u) => {
+              const row = topicById.get(u.id)
+              if (statusFilter !== 'all' && (row?.status ?? 'not-started') !== statusFilter) return false
+              if (moduleFilter !== 'all' && u.module !== moduleFilter) return false
+              if (bookmarkOnly && !row?.bookmark) return false
+              if (!search) return true
+              const haystack = [u.title, u.module, u.reading, ...u.notes, ...u.tradeoffs, ...u.pitfalls]
+                .join(' ')
+                .toLowerCase()
+              return haystack.includes(search.toLowerCase())
+            })
             .map((u) => {
               const row = topicById.get(u.id)
               const open = openUnitId === u.id
+              const at = units.indexOf(u)
               return (
                 <article
                   key={u.id}
@@ -364,6 +428,9 @@ export default function StudySection(props: StudySectionProps) {
                   <h3>
                     <span aria-hidden="true" className="sd-status-glyph">
                       {row?.status === 'done' ? '✓' : row?.status === 'in-progress' ? '◐' : '○'}
+                    </span>
+                    <span className="sr-only">
+                      {row?.status === 'done' ? 'Done: ' : row?.status === 'in-progress' ? 'In progress: ' : 'Not started: '}
                     </span>{' '}
                     <button
                       type="button"
@@ -378,6 +445,7 @@ export default function StudySection(props: StudySectionProps) {
                       {u.module} · week {u.normalWeek} · ~{u.hours}h
                       {u.accelerated ? ' · in Accelerated' : ' · deferred on Accelerated'}
                       {row?.status === 'done' ? ' · done' : ''}
+                      {row?.bookmark ? ' · ★ bookmarked' : ''}
                     </small>
                   </h3>
                   {open && (
@@ -385,6 +453,9 @@ export default function StudySection(props: StudySectionProps) {
                       section={section}
                       unit={u}
                       row={row}
+                      prevUnit={units[at - 1] ?? null}
+                      nextUnit={units[at + 1] ?? null}
+                      onOpenUnit={(id) => setOpenUnitId(id)}
                       onSave={(patch) =>
                         post({
                           type: 'setTopic',
@@ -406,7 +477,22 @@ export default function StudySection(props: StudySectionProps) {
 
       {tab === 'cards' && (
         <div role="tabpanel" id="sd-panel-cards" aria-labelledby="sd-tab-cards">
-          <Cards section={section} cards={cards} due={dueCards} cardById={cardById} post={post} />
+          <Cards
+            section={section}
+            cards={cards}
+            queue={cardQueue}
+            cardById={cardById}
+            post={post}
+            reload={load}
+            newCardsPerDay={newCardsPerDay}
+            onNewCardsPerDay={(value) =>
+              post({
+                type: 'setSetting',
+                key: `${settingsPrefix}newCardsPerDay`,
+                value: String(value),
+              })
+            }
+          />
         </div>
       )}
       {tab === 'quiz' && (
@@ -433,9 +519,24 @@ export default function StudySection(props: StudySectionProps) {
       <div className="sd-reset">
         <button
           type="button"
+          onClick={() => {
+            const payload = buildProgressExport(section, state, new Date().toISOString())
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' })
+            const url = URL.createObjectURL(blob)
+            const a = document.createElement('a')
+            a.href = url
+            a.download = `study-progress-${section}-${payload.exportedAt.slice(0, 10)}.json`
+            a.click()
+            URL.revokeObjectURL(url)
+          }}
+        >
+          Export progress (JSON)
+        </button>{' '}
+        <button
+          type="button"
           className="sd-danger"
           onClick={() => {
-            if (window.confirm('Delete this section\u2019s progress, notes, and history?')) {
+            if (window.confirm('Delete this section progress, notes, card state, quiz attempts, practice history, and drafts? Settings, streak/activity, and the other section survive. Export first if you want a backup.')) {
               void post({ type: 'resetProgress' })
             }
           }}
@@ -448,17 +549,170 @@ export default function StudySection(props: StudySectionProps) {
   )
 }
 
+
+function PlanBar({
+  plan,
+  normalPlanLabel,
+  acceleratedPlanLabel,
+  weeklyHours,
+  targetDate,
+  planStart,
+  deferredTitles,
+  stats,
+  progressNow,
+  progressMax,
+  onSetting,
+}: {
+  plan: Plan
+  normalPlanLabel: string
+  acceleratedPlanLabel: string
+  weeklyHours: number
+  targetDate: string
+  planStart: string
+  deferredTitles: string[]
+  stats: string
+  progressNow: number
+  progressMax: number
+  onSetting: (key: string, value: string) => Promise<boolean>
+}) {
+  const [hoursDraft, setHoursDraft] = useState(String(weeklyHours))
+  const [hoursError, setHoursError] = useState('')
+  const [savedNote, setSavedNote] = useState('')
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => setHoursDraft(String(weeklyHours)))
+    return () => cancelAnimationFrame(frame)
+  }, [weeklyHours])
+  const save = async (key: string, value: string) => {
+    const ok = await onSetting(key, value)
+    setSavedNote(ok ? 'Saved ✓' : 'Save failed — see error above.')
+    if (ok) setTimeout(() => setSavedNote(''), 2500)
+    return ok
+  }
+  const onHours = (raw: string) => {
+    setHoursDraft(raw)
+    if (timer.current) clearTimeout(timer.current)
+    timer.current = setTimeout(() => {
+      const checked = validateWeeklyHours(raw)
+      if (!checked.ok) {
+        setHoursError(checked.error)
+        return
+      }
+      setHoursError('')
+      void save('weeklyHours', String(checked.value))
+    }, 800)
+  }
+  const onPlan = (next: string) => {
+    if (next === 'accelerated' && plan !== 'accelerated') {
+      const preview = deferredTitles.length
+        ? `Accelerated defers ${deferredTitles.length} units (still visible, progress kept):\n${deferredTitles.join('\n')}\n\nSwitch?`
+        : 'Switch to Accelerated?'
+      if (!window.confirm(preview)) return
+    }
+    void save('plan', next)
+  }
+  return (
+    <div className="sd-plan" aria-label="Study plan">
+      <label>
+        Plan{' '}
+        <select value={plan} onChange={(e) => onPlan(e.target.value)}>
+          <option value="normal">{normalPlanLabel}</option>
+          <option value="accelerated">{acceleratedPlanLabel}</option>
+        </select>
+      </label>
+      <label>
+        Hours/week{' '}
+        <input
+          type="number"
+          min={1}
+          max={40}
+          value={hoursDraft}
+          aria-invalid={Boolean(hoursError)}
+          onChange={(e) => onHours(e.target.value)}
+        />
+      </label>
+      <label>
+        Plan start{' '}
+        <input
+          type="date"
+          value={planStart}
+          onChange={(e) => void save('planStart', e.target.value)}
+        />
+      </label>
+      <label>
+        Target date{' '}
+        <input
+          type="date"
+          value={targetDate}
+          onChange={(e) => void save('targetDate', e.target.value)}
+        />
+      </label>
+      {hoursError && (
+        <span className="sd-inline-error" role="alert">{hoursError}</span>
+      )}
+      {savedNote && (
+        <span className="sd-saved-note" role="status">{savedNote}</span>
+      )}
+      <span className="sd-plan-stats">{stats}</span>
+      <span
+        className="sd-progress"
+        role="progressbar"
+        aria-label="Plan progress"
+        aria-valuemin={0}
+        aria-valuemax={progressMax}
+        aria-valuenow={progressNow}
+      >
+        <span
+          className="sd-progress-fill"
+          style={{ width: `${progressMax ? (progressNow / progressMax) * 100 : 0}%` }}
+        />
+      </span>
+    </div>
+  )
+}
+
 function UnitDetail({
   section,
   unit,
   row,
+  prevUnit,
+  nextUnit,
+  onOpenUnit,
   onSave,
 }: {
   section: SectionId
   unit: StudyUnit
   row?: TopicRow
+  prevUnit: StudyUnit | null
+  nextUnit: StudyUnit | null
+  onOpenUnit: (id: string) => void
   onSave: (patch: Record<string, unknown>) => Promise<boolean>
 }) {
+  const [visited, setVisited] = useState<string[]>([])
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      try {
+        setVisited(
+          JSON.parse(
+            window.localStorage.getItem(`study:visited:${section}:${unit.id}`) ?? '[]',
+          ) as string[],
+        )
+      } catch {
+        setVisited([])
+      }
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [section, unit.id])
+  const markVisited = (url: string) => {
+    setVisited((prev) => {
+      const next = [...new Set([...prev, url])]
+      window.localStorage.setItem(
+        `study:visited:${section}:${unit.id}`,
+        JSON.stringify(next),
+      )
+      return next
+    })
+  }
   const draft = useDraft<{ note: string }>({
     kind: 'unit-note',
     itemId: `${section}:${unit.id}`,
@@ -512,7 +766,8 @@ function UnitDetail({
       <ul>
         {unit.sources.map((s) => (
           <li key={`${s.url}-${s.title}`}>
-            <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> ({s.kind})
+            <a href={s.url} target="_blank" rel="noreferrer" onClick={() => markVisited(s.url)}>{s.title}</a> ({s.kind})
+            {visited.includes(s.url) ? ' · visited' : ''}
           </li>
         ))}
       </ul>
@@ -551,6 +806,34 @@ function UnitDetail({
         <button type="button" className="sd-primary" onClick={() => void save({ note })}>Save note</button>{' '}
         <span className="sd-draft-status" role="status">{draftStatusLabel(draft.status)}</span>
       </div>
+      <nav className="sd-problem-nav" aria-label="Unit navigation">
+        <span>
+          {prevUnit && (
+            <button type="button" className="sd-unit-link" onClick={() => onOpenUnit(prevUnit.id)}>
+              ← {prevUnit.title}
+            </button>
+          )}
+        </span>
+        <span>
+          {nextUnit && (
+            <>
+              <button
+                type="button"
+                className="sd-primary"
+                onClick={async () => {
+                  await save({ status: 'done' })
+                  onOpenUnit(nextUnit.id)
+                }}
+              >
+                Mark done &amp; next
+              </button>{' '}
+              <button type="button" className="sd-unit-link" onClick={() => onOpenUnit(nextUnit.id)}>
+                {nextUnit.title} →
+              </button>
+            </>
+          )}
+        </span>
+      </nav>
     </div>
   )
 }
@@ -558,114 +841,257 @@ function UnitDetail({
 function Cards({
   section,
   cards,
-  due,
+  queue,
   cardById,
   post,
+  reload,
+  newCardsPerDay,
+  onNewCardsPerDay,
 }: {
   section: SectionId
   cards: Flashcard[]
-  due: Flashcard[]
+  queue: ReturnType<typeof buildCardQueue>
   cardById: Map<string, CardRow>
-  post: (p: Record<string, unknown>) => Promise<boolean>
+  post: (
+    p: Record<string, unknown>,
+    opts?: { reload?: boolean },
+  ) => Promise<boolean>
+  reload: () => Promise<void>
+  newCardsPerDay: number
+  onNewCardsPerDay: (value: number) => Promise<boolean>
 }) {
-  const sessionKey = `study-session:${section}:cards`
-  const [index, setIndex] = useState(0)
+  // Session queue is snapshotted on mount so optimistic grading does
+  // not reshuffle under the user; parent state reloads at session end.
+  const [session, setSession] = useState<Flashcard[]>(() => queue.queue)
+  const [total, setTotal] = useState(() => queue.queue.length)
+  const [doneCount, setDoneCount] = useState(0)
   const [revealed, setRevealed] = useState(false)
-  const [grading, setGrading] = useState(false)
-  const restoredRef = useRef(false)
-  // Resume where the session left off (refresh / tab switch).
-  useEffect(() => {
-    if (restoredRef.current || due.length === 0) return
-    restoredRef.current = true
-    const frame = requestAnimationFrame(() => {
-    try {
-      const raw = window.localStorage.getItem(sessionKey)
-      if (!raw) return
-      const saved = JSON.parse(raw) as { cardId?: string; revealed?: boolean }
-      const at = due.findIndex((c) => c.id === saved.cardId)
-      if (at >= 0) {
-        setIndex(at)
-        setRevealed(Boolean(saved.revealed))
+  const [lastGrade, setLastGrade] = useState<{
+    card: Flashcard
+    prev: CardRow | null
+    wasNew: boolean
+  } | null>(null)
+  const [syncError, setSyncError] = useState('')
+  const card = session[0]
+  const introducedKey = `study:new-cards:${section}:${new Date().toISOString().slice(0, 10)}`
+
+  const grade = useCallback(
+    (quality: number) => {
+      if (!card) return
+      const row = cardById.get(card.id) ?? null
+      const wasNew = !row
+      let ease = row?.ease ?? 2.5
+      let repetitions = row?.repetitions ?? 0
+      let interval = row?.interval_days ?? 0
+      if (quality < 3) {
+        repetitions = 0
+        interval = quality === 0 ? 0.01 : 1
+      } else {
+        repetitions += 1
+        interval =
+          repetitions === 1 ? 1 : repetitions === 2 ? 6 : Math.max(1, interval * ease)
+        if (quality === 5) interval *= 1.3
       }
-    } catch {
-      // Corrupt session: start fresh.
+      ease = Math.max(
+        1.3,
+        ease + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)),
+      )
+      // Optimistic: advance immediately, sync in background.
+      setLastGrade({ card, prev: row, wasNew })
+      setRevealed(false)
+      setSession((prev) => {
+        const rest = prev.slice(1)
+        // Again cards requeue at the end of this session.
+        return quality === 0 ? [...rest, card] : rest
+      })
+      if (quality !== 0) setDoneCount((n) => n + 1)
+      else setTotal((n) => n + 1)
+      if (wasNew) {
+        const introduced =
+          Number(window.localStorage.getItem(introducedKey) ?? 0) || 0
+        window.localStorage.setItem(introducedKey, String(introduced + 1))
+      }
+      void post(
+        {
+          type: 'gradeCard',
+          cardId: card.id,
+          ease,
+          intervalDays: interval,
+          repetitions,
+          dueAt: new Date(Date.now() + interval * 86400000).toISOString(),
+        },
+        { reload: false },
+      ).then((ok) => {
+        if (!ok)
+          setSyncError(
+            'A grade failed to sync — it is kept in this session; reload to check saved state.',
+          )
+      })
+    },
+    [card, cardById, introducedKey, post],
+  )
+
+  const undo = useCallback(() => {
+    if (!lastGrade) return
+    const { card: graded, prev, wasNew } = lastGrade
+    setLastGrade(null)
+    setSession((prevSession) => [
+      graded,
+      ...prevSession.filter((c) => c.id !== graded.id),
+    ])
+    setDoneCount((n) => Math.max(0, n - 1))
+    setRevealed(true)
+    if (wasNew) {
+      const introduced =
+        Number(window.localStorage.getItem(introducedKey) ?? 0) || 0
+      window.localStorage.setItem(
+        introducedKey,
+        String(Math.max(0, introduced - 1)),
+      )
+      void post(
+        { type: 'deleteCardState', cardId: graded.id },
+        { reload: false },
+      )
+    } else if (prev) {
+      void post(
+        {
+          type: 'gradeCard',
+          cardId: graded.id,
+          ease: prev.ease,
+          intervalDays: prev.interval_days,
+          repetitions: prev.repetitions,
+          dueAt: prev.due_at,
+        },
+        { reload: false },
+      )
     }
-    })
-    return () => cancelAnimationFrame(frame)
-  }, [due, sessionKey])
-  const card = due[index]
+  }, [introducedKey, lastGrade, post])
+
+  // Keyboard flow: Space reveal, 1-4 grade, u undo.
   useEffect(() => {
-    if (!card) return
-    window.localStorage.setItem(
-      sessionKey,
-      JSON.stringify({ cardId: card.id, revealed }),
-    )
-  }, [card, revealed, sessionKey])
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      )
+        return
+      if (e.code === 'Space' && card && !revealed) {
+        e.preventDefault()
+        setRevealed(true)
+      } else if (revealed && ['1', '2', '3', '4'].includes(e.key)) {
+        grade([0, 3, 4, 5][Number(e.key) - 1])
+      } else if (e.key.toLowerCase() === 'u') {
+        undo()
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [card, grade, revealed, undo])
+
+  const capControl = (
+    <label>
+      New cards/day{' '}
+      <select
+        value={newCardsPerDay}
+        onChange={(e) => void onNewCardsPerDay(Number(e.target.value))}
+      >
+        {[5, 10, 20, 40].map((n) => (
+          <option key={n} value={n}>{n}</option>
+        ))}
+        <option value={0}>No cap</option>
+      </select>{' '}
+      <span className="sd-unit-meta">
+        (due reviews are never capped; cap applies next session)
+      </span>
+    </label>
+  )
+
   if (!card)
     return (
       <section className="sd-section">
         <h2>Cards</h2>
-        <p>Nothing due. {cards.length} cards in deck.</p>
+        <p role="status">
+          {doneCount > 0
+            ? `Session complete — ${doneCount} graded. `
+            : 'Nothing due. '}
+          {cards.length} cards in deck
+          {queue.newHeldBack > 0
+            ? `; ${queue.newHeldBack} new cards held by the daily cap.`
+            : '.'}
+        </p>
+        {syncError && <p role="alert" className="sd-alert">{syncError}</p>}
+        {lastGrade && (
+          <button type="button" onClick={undo}>Undo last grade (u)</button>
+        )}{' '}
+        <button type="button" onClick={() => void reload()}>
+          Refresh queue
+        </button>
+        <p>{capControl}</p>
       </section>
     )
-  const grade = async (quality: number) => {
-    if (grading) return // never double-record a grade
-    setGrading(true)
-    const row = cardById.get(card.id)
-    let ease = row?.ease ?? 2.5
-    let repetitions = row?.repetitions ?? 0
-    let interval = row?.interval_days ?? 0
-    if (quality < 3) {
-      repetitions = 0
-      interval = quality === 0 ? 0.01 : 1
-    } else {
-      repetitions += 1
-      interval = repetitions === 1 ? 1 : repetitions === 2 ? 6 : Math.max(1, interval * ease)
-      if (quality === 5) interval *= 1.3
-    }
-    ease = Math.max(1.3, ease + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)))
-    await post({
-      type: 'gradeCard',
-      cardId: card.id,
-      ease,
-      intervalDays: interval,
-      repetitions,
-      dueAt: new Date(Date.now() + interval * 86400000).toISOString(),
-    })
-    setRevealed(false)
-    setIndex(0)
-    setGrading(false)
-  }
   return (
     <section className="sd-section">
-      <h2>Cards — {due.length} due of {cards.length}</h2>
+      <h2>
+        Cards — {session.length} left this session ({queue.dueReviews}{' '}
+        reviews, {queue.newIncluded} new
+        {queue.newHeldBack > 0 ? `, ${queue.newHeldBack} new held by cap` : ''})
+      </h2>
+      <p className="sd-card-session-meta" role="status">
+        {doneCount}/{total} done · Space reveals, 1–4 grades, u undoes.
+      </p>
+      <span
+        className="sd-progress"
+        role="progressbar"
+        aria-label="Card session progress"
+        aria-valuemin={0}
+        aria-valuemax={total}
+        aria-valuenow={doneCount}
+      >
+        <span
+          className="sd-progress-fill"
+          style={{ width: `${total ? (doneCount / total) * 100 : 0}%` }}
+        />
+      </span>
+      {syncError && <p role="alert" className="sd-alert">{syncError}</p>}
       <div className="sd-flashcard">
         <p className="sd-card-front"><strong>{card.front}</strong></p>
         {revealed ? (
           <p className="sd-card-back">{card.back}</p>
         ) : (
           <button type="button" className="sd-primary" onClick={() => setRevealed(true)}>
-            Reveal answer
+            Reveal answer (Space)
           </button>
         )}
       </div>
       {revealed && (
         <div className="sd-grade-row">
-          <button type="button" className="sd-grade sd-grade-again" disabled={grading} onClick={() => void grade(0)}>Again</button>{' '}
-          <button type="button" className="sd-grade" disabled={grading} onClick={() => void grade(3)}>Hard</button>{' '}
-          <button type="button" className="sd-grade" disabled={grading} onClick={() => void grade(4)}>Good</button>{' '}
-          <button type="button" className="sd-grade sd-grade-easy" disabled={grading} onClick={() => void grade(5)}>Easy</button>
+          <button type="button" className="sd-grade sd-grade-again" onClick={() => grade(0)}>1 Again</button>{' '}
+          <button type="button" className="sd-grade" onClick={() => grade(3)}>2 Hard</button>{' '}
+          <button type="button" className="sd-grade" onClick={() => grade(4)}>3 Good</button>{' '}
+          <button type="button" className="sd-grade sd-grade-easy" onClick={() => grade(5)}>4 Easy</button>
         </div>
       )}
+      {lastGrade && (
+        <p>
+          <button type="button" onClick={undo}>Undo last grade (u)</button>
+        </p>
+      )}
+      <p>{capControl}</p>
     </section>
   )
 }
 
 interface QuizSession {
   scope: string
+  seed: string
   index: number
   picked: number | null
   score: number
+  answers: Array<{ questionId: string; picked: number; correct: boolean }>
   finished: boolean
   recorded: boolean
 }
@@ -682,70 +1108,129 @@ function Quiz({
   section: SectionId
   units: StudyUnit[]
   quiz: QuizQuestion[]
-  post: (p: Record<string, unknown>) => Promise<boolean>
+  post: (
+    p: Record<string, unknown>,
+    opts?: { reload?: boolean },
+  ) => Promise<boolean>
   attempts: SectionState['quizAttempts']
   scope: string
   onScopeChange: (scope: string) => void
 }) {
   const sessionKey = `study-session:${section}:quiz`
+  const [seed, setSeed] = useState(() => `${Date.now()}-${Math.random()}`)
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<number | null>(null)
   const [score, setScore] = useState(0)
+  const [answers, setAnswers] = useState<QuizSession['answers']>([])
   const [finished, setFinished] = useState(false)
   const [recorded, setRecorded] = useState(false)
   const [recording, setRecording] = useState(false)
   const restoredScopeRef = useRef<string | null>(null)
-  const questions = scope === 'all' ? quiz : quiz.filter((q) => q.unitId === scope)
+  const baseQuestions = scope === 'all' ? quiz : quiz.filter((q) => q.unitId === scope)
+  const questions = useMemo(
+    () => shuffleQuiz(baseQuestions, `${section}:${scope}:${seed}`),
+    // baseQuestions identity changes per render; seed+scope define order.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [section, scope, seed, quiz],
+  )
   const q = questions[index]
-  // Resume an in-progress session for this scope (refresh / tab switch).
+  // Resume an in-progress session for this scope (refresh / tab switch /
+  // abandoning mid-quiz saves partial progress locally).
   useEffect(() => {
     if (restoredScopeRef.current === scope) return
     restoredScopeRef.current = scope
     const frame = requestAnimationFrame(() => {
-    setIndex(0); setPicked(null); setScore(0); setFinished(false); setRecorded(false)
-    try {
-      const raw = window.localStorage.getItem(sessionKey)
-      if (!raw) return
-      const saved = JSON.parse(raw) as QuizSession
-      if (saved.scope !== scope) return
-      setIndex(Math.min(saved.index, Math.max(0, questions.length - 1)))
-      setPicked(saved.picked)
-      setScore(saved.score)
-      setFinished(saved.finished)
-      setRecorded(saved.recorded)
-    } catch {
-      // Corrupt session: start fresh.
-    }
+      setIndex(0); setPicked(null); setScore(0); setAnswers([])
+      setFinished(false); setRecorded(false)
+      setSeed(`${Date.now()}-${Math.random()}`)
+      try {
+        const raw = window.localStorage.getItem(sessionKey)
+        if (!raw) return
+        const saved = JSON.parse(raw) as QuizSession
+        if (saved.scope !== scope) return
+        if (saved.seed) setSeed(saved.seed)
+        setIndex(Math.min(saved.index, Math.max(0, baseQuestions.length - 1)))
+        setPicked(saved.picked)
+        setScore(saved.score)
+        setAnswers(saved.answers ?? [])
+        setFinished(saved.finished)
+        setRecorded(saved.recorded)
+      } catch {
+        // Corrupt session: start fresh.
+      }
     })
     return () => cancelAnimationFrame(frame)
-    // questions identity changes per render; scope is the restore key.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [scope, sessionKey])
   useEffect(() => {
     if (restoredScopeRef.current !== scope) return
-    const session: QuizSession = { scope, index, picked, score, finished, recorded }
+    const session: QuizSession = {
+      scope, seed, index, picked, score, answers, finished, recorded,
+    }
     window.localStorage.setItem(sessionKey, JSON.stringify(session))
-  }, [scope, index, picked, score, finished, recorded, sessionKey])
-  const reset = (nextScope: string) => {
+  }, [scope, seed, index, picked, score, answers, finished, recorded, sessionKey])
+  const restart = (nextScope: string) => {
     window.localStorage.removeItem(sessionKey)
     restoredScopeRef.current = null
-    onScopeChange(nextScope)
+    if (nextScope === scope) {
+      // Same scope retake: fresh shuffle seed, reset in place.
+      restoredScopeRef.current = scope
+      setSeed(`${Date.now()}-${Math.random()}`)
+      setIndex(0); setPicked(null); setScore(0); setAnswers([])
+      setFinished(false); setRecorded(false)
+    } else {
+      onScopeChange(nextScope)
+    }
   }
+  const lastForScope = attempts.find((a) => a.scope === scope)
+  const scopeLabel =
+    scope === 'all'
+      ? 'All units'
+      : (units.find((u) => u.id === scope)?.title ?? scope)
+  const missed = answers
+    .filter((a) => !a.correct)
+    .map((a) => questions.find((item) => item.id === a.questionId))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item))
   return (
     <section className="sd-section">
       <h2>Quiz — {quiz.length} questions</h2>
       <label className="sd-search">
         Scope{' '}
-        <select value={scope} onChange={(e) => reset(e.target.value)}>
+        <select value={scope} onChange={(e) => restart(e.target.value)}>
           <option value="all">All units</option>
           {units.map((u) => <option key={u.id} value={u.id}>{u.title}</option>)}
         </select>
       </label>
       {finished || !q ? (
-        <p className="sd-callout">
-          Score {score}/{questions.length}.{' '}
-          {attempts[0] ? `Last recorded: ${attempts[0].score}/${attempts[0].total}.` : ''}
-        </p>
+        <>
+          <p className="sd-callout" role="status">
+            Score {score}/{questions.length} ({scopeLabel}).{' '}
+            {lastForScope
+              ? `Last recorded for this scope: ${lastForScope.score}/${lastForScope.total}.`
+              : attempts[0]
+                ? `No recorded attempt for this scope yet (latest overall: ${attempts[0].score}/${attempts[0].total}, scope ${attempts[0].scope}).`
+                : 'No recorded attempts yet.'}
+          </p>
+          {missed.length > 0 ? (
+            <>
+              <h3>Review missed questions ({missed.length})</h3>
+              <ol className="sd-queue">
+                {missed.map((item) => (
+                  <li key={item.id} className="sd-queue-item">
+                    <strong>{item.question}</strong>
+                    <br />
+                    Correct: {item.options[item.correct]}. {item.explanation}
+                  </li>
+                ))}
+              </ol>
+            </>
+          ) : (
+            answers.length > 0 && <p>Nothing missed. ✓</p>
+          )}
+          <button type="button" className="sd-primary" onClick={() => restart(scope)}>
+            Retake (reshuffled)
+          </button>
+        </>
       ) : (
         <div className="sd-quiz">
           <p className="sd-quiz-question">
@@ -753,14 +1238,19 @@ function Quiz({
           </p>
           <div className="sd-quiz-options">
             {q.options.map((option, i) => (
-              <div key={option}>
+              <div key={`${option}-${i}`}>
                 <button
                   type="button"
                   className={`sd-quiz-option${picked !== null && i === q.correct ? ' sd-option-correct' : picked === i ? ' sd-option-wrong' : ''}`}
                   disabled={picked !== null}
                   onClick={() => {
                     setPicked(i)
-                    if (i === q.correct) setScore((s) => s + 1)
+                    const correct = i === q.correct
+                    if (correct) setScore((s) => s + 1)
+                    setAnswers((prev) => [
+                      ...prev.filter((a) => a.questionId !== q.id),
+                      { questionId: q.id, picked: i, correct },
+                    ])
                   }}
                 >
                   {option}
@@ -770,7 +1260,7 @@ function Quiz({
           </div>
           {picked !== null && (
             <>
-              <p className={picked === q.correct ? 'sd-feedback sd-feedback-correct' : 'sd-feedback sd-feedback-wrong'}>
+              <p className={picked === q.correct ? 'sd-feedback sd-feedback-correct' : 'sd-feedback sd-feedback-wrong'} role="status">
                 {picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}
               </p>
               <button
@@ -793,10 +1283,13 @@ function Quiz({
                   }
                 }}
               >
-                Next
+                {index + 1 >= questions.length ? 'Finish' : 'Next'}
               </button>
             </>
           )}
+          <p className="sd-unit-meta">
+            Progress auto-saves locally — leaving mid-quiz resumes here.
+          </p>
         </div>
       )}
     </section>
@@ -829,18 +1322,26 @@ export function useSectionState(section: SectionId): {
     return () => cancelAnimationFrame(frame)
   }, [load])
   const post = useCallback(
-    async (payload: Record<string, unknown>) => {
-      const res = await fetch('/api/study/state', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ section, ...payload }),
-      })
-      const body = (await res.json().catch(() => ({}))) as { error?: string }
-      if (!res.ok) {
-        setError(body.error ?? `save failed: ${res.status}`)
+    async (
+      payload: Record<string, unknown>,
+      opts?: { reload?: boolean },
+    ) => {
+      try {
+        const res = await fetch('/api/study/state', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ section, ...payload }),
+        })
+        const body = (await res.json().catch(() => ({}))) as { error?: string }
+        if (!res.ok) {
+          setError(body.error ?? `save failed: ${res.status}`)
+          return false
+        }
+      } catch {
+        setError('save failed: network error — change not saved')
         return false
       }
-      await load()
+      if (opts?.reload !== false) await load()
       return true
     },
     [load, section],
