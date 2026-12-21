@@ -20,7 +20,7 @@ const NAV_LINKS: NavEntry[] = [
   { label: 'About', href: '/#about', hash: '#about' },
   { label: 'Experience', href: '/#experience', hash: '#experience' },
   { label: 'Projects', href: '/#projects', hash: '#projects' },
-  { label: 'System Design', href: '/system-design', isPage: true },
+  { label: 'Study', href: '/study', isPage: true },
   { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
 ]
 
@@ -114,13 +114,13 @@ export default function SiteNav() {
   }
 
   const onHome = pathname === '/'
-  const systemDesignActive =
-    pathname === '/system-design' || pathname.startsWith('/system-design/')
+  const studyActive =
+    pathname === '/study' || pathname.startsWith('/study/')
   const homeActive = onHome && activeHash === ''
 
   const renderLink = (link: NavEntry) => {
     const active = link.isPage
-      ? systemDesignActive
+      ? studyActive
       : onHome && activeHash === link.hash
     return (
       <Link

@@ -1,6 +1,7 @@
 # AGENTS.md — personal-website-minified
 
-Next.js (App Router) personal site + private System Design study tab,
+Next.js (App Router) personal site + private Study hub
+(System Design + DSA sections),
 deployed to Cloudflare Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
 `NEXT_PUBLIC_SITE_URL`). Also served on `panpaul.com`.
@@ -66,14 +67,27 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
   full-page (`fullPage: true`) screenshots, scroll through step by step.
 - Keep `/test-results` and `/playwright-report` out of git (ignored).
 
-## Study tab + D1
+## Study hub + D1 + judge
 
-- `/system-design` + `/api/system-design/*` are gated by Cloudflare
-  Access (both domains, owner email only) and re-validated server-side
-  (`src/lib/system-design/access.ts`, fail-closed). Progress syncs in D1
-  (`sd_*` tables, migrations `0005`/`0006`), partitioned per user
-  (`src/lib/system-design/identity.ts` is the auth-to-data seam). Full
-  setup/rollout notes: `docs/system-design-study.md`.
+- `/study` (hub), `/study/system-design`, `/study/dsa`, and
+  `/api/study/*` are gated by Cloudflare Access (both domains, owner
+  email only) and re-validated server-side (`src/lib/study/access.ts`,
+  fail-closed). `/system-design` redirects to `/study/system-design`;
+  `/api/system-design/state` is a legacy alias. Progress syncs in D1
+  (`sd_*` tables partitioned by user + section, migrations
+  `0005`/`0006`/`0007`; `src/lib/study/identity.ts` is the auth-to-data
+  seam). Full setup/rollout notes: `docs/system-design-study.md`.
+- DSA judging runs in a separate Worker (`judge-worker/`, name
+  `study-judge`, Cloudflare Container, no public route) reached via the
+  `JUDGE` service binding — deliberately NOT a Durable Object in this
+  Worker (DO-managed Containers break Worker Previews). Deploy
+  judge-worker before the site. Hidden tests/reference solutions live
+  in `src/lib/dsa/exercises-server.ts`, imported only by the judge API
+  route; never import it from client components.
+- All study content is vetted-source-only (papers/textbooks/university
+  materials/RFCs/official docs, cited per unit); exercises are original
+  problems. Lecture videos are a later phase — units carry an empty
+  `videos` slot.
 - Study data lives in the `personal-website` D1 database (binding
   `DB`). The retired blog-search feature, its tables, and migrations
   `0001`–`0004` were removed in Dec 2026, and the old search-named

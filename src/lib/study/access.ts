@@ -1,7 +1,7 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
 
 /**
- * Cloudflare Access gate for /system-design and /api/system-design/*.
+ * Cloudflare Access gate for /study/* and /api/study/* (legacy /system-design aliases included).
  *
  * Production: fail closed. Both CF_ACCESS_TEAM_DOMAIN
  * (e.g. https://<team>.cloudflareaccess.com) and CF_ACCESS_AUD (the Access
@@ -146,7 +146,7 @@ export async function requireAccess(
       ok: false,
       status: 503,
       error:
-        'system design study unavailable: Cloudflare Access is not configured (CF_ACCESS_TEAM_DOMAIN / CF_ACCESS_AUD)',
+        'study unavailable: Cloudflare Access is not configured (CF_ACCESS_TEAM_DOMAIN / CF_ACCESS_AUD)',
     }
   }
   const token = requestHeaders.get('cf-access-jwt-assertion')

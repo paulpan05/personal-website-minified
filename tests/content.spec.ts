@@ -1,0 +1,102 @@
+import { expect, test } from "@playwright/test";
+import { CARDS, PRACTICE, QUIZ, UNITS } from "../src/lib/system-design/content";
+import { SD_RUBRICS } from "../src/lib/system-design/rubrics";
+import {
+	DSA_EXERCISES,
+	DSA_FLASHCARDS,
+	DSA_QUIZ,
+	DSA_UNITS,
+} from "../src/lib/dsa/content";
+import { DSA_EXERCISES_SERVER } from "../src/lib/dsa/exercises-server";
+import { RUBRIC_SECTIONS } from "../src/lib/study/types";
+
+// Content integrity: vetted-source rule + judging completeness.
+// These run in Node (no browser) as part of `npm test`.
+
+function unique(ids: string[], label: string) {
+	expect(new Set(ids).size, `${label} ids unique`).toBe(ids.length);
+}
+
+test("system design content integrity", () => {
+	unique(UNITS.map((u) => u.id), "sd units");
+	unique(CARDS.map((c) => c.id), "sd cards");
+	unique(QUIZ.map((q) => q.id), "sd quiz");
+	for (const unit of UNITS) {
+		expect(unit.sources.length, `${unit.id} sources`).toBeGreaterThan(0);
+		for (const s of unit.sources) expect(s.url).toMatch(/^https?:\/\//);
+	}
+	const unitIds = new Set(UNITS.map((u) => u.id));
+	for (const card of CARDS) expect(unitIds.has(card.unitId), card.id).toBe(true);
+	for (const q of QUIZ) {
+		expect(unitIds.has(q.unitId), q.id).toBe(true);
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+		expect(q.explanation.length).toBeGreaterThan(0);
+	}
+});
+
+test("every practice prompt has a complete rubric", () => {
+	expect(SD_RUBRICS.length).toBe(PRACTICE.length);
+	for (const prompt of PRACTICE) {
+		const rubric = SD_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeTruthy();
+		if (!rubric) continue;
+		const sum = rubric.criteria.reduce((acc, c) => acc + c.points, 0);
+		expect(sum, `${prompt.id} points`).toBe(rubric.totalPoints);
+		unique(rubric.criteria.map((c) => c.id), `${prompt.id} criteria`);
+		for (const section of RUBRIC_SECTIONS) {
+			expect(
+				rubric.criteria.some((c) => c.section === section),
+				`${prompt.id} criterion in ${section}`,
+			).toBe(true);
+			expect(
+				(rubric.modelAnswer[section] ?? "").length,
+				`${prompt.id} model answer ${section}`,
+			).toBeGreaterThan(0);
+		}
+		expect(rubric.sources.length, `${prompt.id} sources`).toBeGreaterThan(0);
+	}
+});
+
+test("dsa content integrity", () => {
+	expect(DSA_UNITS.length).toBeGreaterThanOrEqual(18);
+	unique(DSA_UNITS.map((u) => u.id), "dsa units");
+	unique(DSA_FLASHCARDS.map((c) => c.id), "dsa cards");
+	unique(DSA_QUIZ.map((q) => q.id), "dsa quiz");
+	unique(DSA_EXERCISES.map((e) => e.id), "dsa exercises");
+	const unitIds = new Set(DSA_UNITS.map((u) => u.id));
+	for (const unit of DSA_UNITS) {
+		expect(unit.sources.length, `${unit.id} sources`).toBeGreaterThan(0);
+		for (const s of unit.sources) expect(s.url).toMatch(/^https?:\/\//);
+		expect(unit.reading.length, `${unit.id} reading`).toBeGreaterThan(0);
+	}
+	for (const card of DSA_FLASHCARDS) expect(unitIds.has(card.unitId), card.id).toBe(true);
+	for (const q of DSA_QUIZ) {
+		expect(unitIds.has(q.unitId), q.id).toBe(true);
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+	}
+	// Plans: accelerated is a proper subset; normal weeks cover the span.
+	const accelerated = DSA_UNITS.filter((u) => u.accelerated);
+	expect(accelerated.length).toBeGreaterThan(0);
+	expect(accelerated.length).toBeLessThan(DSA_UNITS.length);
+});
+
+test("every dsa exercise has hidden tests and reference solutions", () => {
+	expect(DSA_EXERCISES_SERVER.length).toBe(DSA_EXERCISES.length);
+	for (const exercise of DSA_EXERCISES) {
+		const server = DSA_EXERCISES_SERVER.find((e) => e.id === exercise.id);
+		expect(server, exercise.id).toBeTruthy();
+		if (!server) continue;
+		expect(server.tests.length, `${exercise.id} tests`).toBeGreaterThanOrEqual(5);
+		for (const t of server.tests) {
+			expect(typeof t.stdin).toBe("string");
+			expect(typeof t.expectedStdout).toBe("string"); // may legitimately be empty
+		}
+		expect(server.referencePython.length, `${exercise.id} py ref`).toBeGreaterThan(0);
+		expect(server.referenceCpp.length, `${exercise.id} cpp ref`).toBeGreaterThan(0);
+		expect(exercise.sources.length, `${exercise.id} sources`).toBeGreaterThan(0);
+		expect(exercise.sampleInput.length).toBeGreaterThan(0);
+		expect(exercise.sampleOutput.length).toBeGreaterThan(0);
+	}
+});

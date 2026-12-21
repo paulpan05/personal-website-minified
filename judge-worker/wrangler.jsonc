@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/wrangler/config-schema.json",
+	// Separate judge Worker: keeps the Durable Object / Container out of
+	// the OpenNext site Worker (DO-managed Containers are unsupported in
+	// Worker Previews, and a DO in the main Worker disables Version
+	// URLs). No public route: reachable only via the site's JUDGE
+	// service binding, after the site's Access/JWT check.
+	"name": "study-judge",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-03-03",
+	"compatibility_flags": ["nodejs_compat"],
+	"workers_dev": false,
+	"containers": [
+		{
+			"class_name": "JudgeContainer",
+			"scheduling_policy": "durable_object",
+			"images": { "base": { "dockerfile": "./Dockerfile" } }
+		}
+	],
+	"durable_objects": {
+		"bindings": [{ "name": "JUDGE", "class_name": "JudgeContainer" }]
+	},
+	"exports": {
+		"JudgeContainer": { "type": "durable-object", "storage": "sqlite" }
+	},
+	"observability": { "enabled": true }
+}

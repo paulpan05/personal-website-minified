@@ -12,6 +12,8 @@ const config = [
 			"node_modules/**",
 			"next-env.d.ts",
 			"cloudflare-env.d.ts",
+			// Separate judge Worker (own tsconfig/runtime; plain CJS service).
+			"judge-worker/**",
 		],
 	},
 	...nextCoreWebVitals,

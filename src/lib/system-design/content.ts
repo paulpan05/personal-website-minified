@@ -5,7 +5,7 @@ import type {
   QuizQuestion,
   SourceLink,
   StudyUnit,
-} from './types'
+} from '@/lib/study/types'
 
 /**
  * Curriculum ported from the Muse System Design Study App.

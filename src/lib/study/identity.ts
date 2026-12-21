@@ -1,11 +1,11 @@
-import { requireAccess } from '@/lib/system-design/access'
+import { requireAccess } from '@/lib/study/access'
 
 /**
- * Identity resolver for the /system-design study tab — the single seam
+ * Identity resolver for the /study hub (System Design + DSA sections) — the single seam
  * between authentication and the data layer.
  *
  * Today the auth layer is Cloudflare Access: the verified JWT email
- * (src/lib/system-design/access.ts) identifies the user, and the Access
+ * (src/lib/study/access.ts) identifies the user, and the Access
  * policy allowlist decides who may sign in at all (invite-only). A future
  * public-signup auth system (OAuth/passkeys) replaces only this module:
  * it must return the same { userId, email } shape, mapping its external
@@ -43,7 +43,7 @@ export async function resolveStudyUser(
     return {
       ok: false,
       status: 503,
-      error: 'system design study unavailable: no database binding',
+      error: 'study unavailable: no database binding',
     }
   }
   const email = access.devBypass
@@ -76,7 +76,7 @@ export async function resolveStudyUser(
     return {
       ok: false,
       status: 503,
-      error: 'system design study unavailable: user provisioning failed',
+      error: 'study unavailable: user provisioning failed',
     }
   }
   return { ok: true, userId: row.id, email }
