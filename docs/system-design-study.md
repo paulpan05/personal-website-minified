@@ -1,167 +1,161 @@
-# System Design study tab (`/system-design`) — private, synced
+# Study hub (`/study`) — private, synced, judged
 
-Port of the Muse "System Design Study App" into this site: a vetted-source
-curriculum spine (DDIA assigned reading, Kleppmann's Cambridge lectures,
-peer-reviewed papers, Google SRE, RFCs and official docs), Normal and
-Accelerated plans sharing one curriculum, flashcards with spaced
-repetition, quiz, timed practice prompts, a reference estimator, and the
-System Design Primer kept as a coverage checklist only (Primer checklist
-and prompts attributed to Donne Martin, CC BY 4.0).
+Two vetted-source sections behind one Access gate:
 
-Curriculum content lives in `src/lib/system-design/content.ts`. Only study
-progress is stored, in D1 tables created by
-`migrations/0005_system_design_study.sql` and partitioned per user by
-`migrations/0006_system_design_multi_user.sql`, via
-`/api/system-design/state`.
+- **System Design** (`/study/system-design`): DDIA assigned reading,
+  Kleppmann's Cambridge lectures, peer-reviewed papers, Google SRE,
+  RFCs and official docs. Normal/Accelerated plans, flashcards (SM-2),
+  quiz, structured practice answers **judged against per-prompt rubrics**
+  (original synthesis traceable to cited vetted sources; model-answer
+  comparison; AI grading is a designed-but-unwired seam in
+  `src/lib/study/ai-grading.ts` — self-scoring works fully without it).
+  The System Design Primer is a coverage checklist only (checklist and
+  prompts attributed to Donne Martin, CC BY 4.0).
+- **Data Structures & Algorithms** (`/study/dsa`): CLRS and Sedgewick &
+  Wayne assigned by chapter/section, MIT 6.006/6.046 materials,
+  canonical papers. Same plans/cards/quiz machinery, plus **original
+  stdin/stdout coding exercises judged server-side** (C++, Java, Python,
+  Go, JavaScript; hidden tests never reach the client).
+
+`/system-design` redirects to `/study/system-design`;
+`/api/system-design/state` remains as a legacy alias of
+`/api/study/state?section=system-design`.
+
+Lecture videos (generated narrated slides, short + deep-dive per unit)
+are a later phase; every unit carries a `videos` slot in the content
+model and the UI renders an explicit empty state until filled.
+
+## Content and data layout
+
+- SD content: `src/lib/system-design/content.ts`, rubrics:
+  `src/lib/system-design/rubrics.ts`.
+- DSA content (public): `src/lib/dsa/content.ts`. Hidden tests +
+  reference solutions (server-only): `src/lib/dsa/exercises-server.ts`,
+  imported exclusively by the judge API route.
+- Shared types/identity/access: `src/lib/study/`.
+- Progress in D1 (`personal-website`, binding `DB`): `sd_*` tables
+  partitioned by `(user_id, section)` since migration `0007`;
+  `judge_submissions` and `sd_rubric_attempts` hold judged attempts.
+  Settings keys: legacy unprefixed = System Design, `dsa.*` = DSA.
+  Activity/streak is shared across sections. Reset is section-scoped.
 
 ## Privacy model (read before deploying)
 
-The route and its API are gated server-side on a valid Cloudflare Access
-JWT (`Cf-Access-Jwt-Assertion`), verified against the team domain's
+Pages and APIs are gated server-side on a valid Cloudflare Access JWT
+(`Cf-Access-Jwt-Assertion`), verified against the team domain's
 published signing keys, issuer, audience, and expiry
-(`src/lib/system-design/access.ts`). Production fails closed: if the
-configuration below is missing, the page and API answer 503 and no study
-data is served. The route is `noindex`.
+(`src/lib/study/access.ts`). Production fails closed: missing config or
+an invalid token means 401/503 and no study data. Routes are `noindex`
+and absent from the sitemap.
 
-### One-time Cloudflare dashboard setup (owner)
+### Access application paths (dashboard, owner)
 
-1. Zero Trust dashboard → Access controls → Applications → Add an
-   application → Self-hosted.
-2. Application domain: `paulpan.net`, path `system-design` (covers
-   `/system-design*`). Add a second application (or additional domain
-   entry, depending on dashboard version) for path
-   `api/system-design` so the API is also behind Access.
-3. Policy: Allow, include only your own email / identity provider account.
-4. After creating each application, open Configure → Additional settings
-   and copy its **Application Audience (AUD) Tag**.
-5. Worker variables (Workers & Pages → personal-website → Settings →
-   Variables, or `wrangler.jsonc` `vars` — these are identifiers, not
-   secrets, but keep them out of git if you prefer):
-   - `CF_ACCESS_TEAM_DOMAIN` = `https://<your-team>.cloudflareaccess.com`
-   - `CF_ACCESS_AUD` = the AUD tag. If the page and API applications have
-     different AUD tags, prefer a single Access application covering both
-     paths so one AUD validates both; otherwise the API will reject
-     page-issued tokens.
-6. Verify signed-out in a private window: `/system-design` must redirect
-   to the Access login, and `/api/system-design/state` must not return
-   data. Then sign in and confirm progress saves and survives reload.
+One Access application (Allow: owner email) must cover, on **both**
+`paulpan.net` and `panpaul.com`:
 
-### D1 migration
+- `study` (covers `/study`, `/study/system-design`, `/study/dsa`)
+- `api/study` (covers `/api/study/state`, `/api/study/judge`)
+- keep `system-design` + `api/system-design` for the legacy redirect/API
 
-```sh
-npx wrangler d1 migrations apply DB --remote   # applies 0005, 0006
-```
+All paths must share one AUD tag matching `CF_ACCESS_AUD` in
+`wrangler.jsonc` vars, or tokens issued for one path will be rejected by
+the API. Verify signed-out: `/study` redirects to Access login;
+`/api/study/state` returns no data.
 
-Local: apply `migrations/0005_system_design_study.sql` then
-`migrations/0006_system_design_multi_user.sql` with
-`npx wrangler d1 execute DB --local --file=...`, then run the owner
-backfill below with your dev email if you want pre-existing local rows.
+## Code judge (Cloudflare Containers, separate Worker)
+
+The judge is its own Worker (`judge-worker/`, name `study-judge`) with a
+Container (Durable Object Container API, `standard-1`, internet
+disabled, 10-minute inactivity sleep). It has **no public route**
+(`workers_dev: false`, no routes): the only ingress is the site's
+`JUDGE` service binding, called from `/api/study/judge` after the
+Access/JWT identity check. Keeping the Durable Object out of the
+OpenNext site Worker preserves Worker Previews (DO-managed Containers
+are unsupported there) and Version URLs.
+
+Deploy order: judge Worker first, then the site (the binding target must
+exist). `wrangler deploy` in `judge-worker/` builds the Dockerfile
+(requires Docker locally) and pushes to Cloudflare's registry; or
+connect `judge-worker/` to Workers Builds as its own Worker with deploy
+command `npx wrangler deploy` (non-production `versions upload` does not
+roll out containers). First provisioning can error for several minutes;
+cold starts are typically 1–3 s, the API route allows 60 s.
+
+Judge contract: `POST /judge {language, source, tests, timeLimitMs,
+memoryLimitMb}` → verdict (`accepted` / `wrong-answer` / `time-limit` /
+`compile-error` / `runtime-error` / `judge-error`), per-test results,
+runtime. Comparison is whitespace-insensitive token equality. Java
+solutions must define `public class Main`; Go is single-file stdlib.
+The container is the sandbox boundary: submissions run untrusted code
+with no network and no secrets; per-test timeouts, output caps, and
+rlimits bound abuse. See `judge-worker/README.md`.
+
+Local dev: without the `JUDGE` binding the judge API answers 503
+explicitly. `node judge-worker/test-judge.mjs` exercises the judge
+service directly (needs g++/python3/node; Java/Go paths need those
+toolchains or the built container).
 
 ## Multi-user model
 
-Progress is partitioned by `user_id` in every `sd_*` table (composite
-keys like `(user_id, topic_id)`; append tables carry a `user_id` index).
-`sd_users(id, email, created_at)` holds one row per person: `id` is a
-stable opaque UUID, never the email, so email changes and future OAuth
-subjects cannot orphan data.
+Progress is partitioned by `user_id` (migration `0006`) and `section`
+(migration `0007`). `sd_users(id, email, created_at)`: `id` is a stable
+opaque UUID, never the email. The single auth-to-data seam is
+`resolveStudyUser()` in `src/lib/study/identity.ts`: verified Access JWT
+email (normalized; no email claim fails closed) → provisioned `sd_users`
+row → `userId` every query is scoped to. The client never sends a user
+id. Dev bypass resolves to `dev@localhost`.
 
-The single seam between authentication and data is
-`resolveStudyUser()` in `src/lib/system-design/identity.ts`: today it
-takes the verified Cloudflare Access JWT email (normalized
-trim/lowercase; a token with no email claim fails closed), provisions
-the `sd_users` row on first sight, and returns the `userId` every query
-is scoped to. The client never sends a user id. The local-dev bypass
-resolves to a fixed `dev@localhost` user. The API response shape is
-unchanged from the single-user era.
+Adding an invite-only user: add their email to the Access policy.
+That's all — first sign-in provisions an isolated dataset. (Zero Trust
+Free: up to 50 users.) Future public signup would replace only the
+inside of `resolveStudyUser()` plus an identities table; see git
+history of this doc for the detailed swap plan.
 
-### Adding an invite-only user (today)
+## Migration rollout
 
-1. Zero Trust dashboard → Access controls → the "System Design Study"
-   application → policy → add the person's email to the Allow include.
-2. That's all. On their first sign-in the resolver provisions their
-   `sd_users` row and they start with an empty dataset; they cannot
-   read, write, or reset anyone else's progress (reset is scoped to the
-   caller's `user_id`).
+### 0007 (study hub) — run back to back
 
-Note Zero Trust Free covers up to 50 users; invite-only beyond that is
-per-seat pricing, one of the triggers for the public-signup swap below.
+1. Deploy `judge-worker/` (above) so the `JUDGE` binding target exists.
+2. Update the Access application paths (above).
+3. Apply migration `0007` to production D1 (console paste or
+   `npx wrangler d1 migrations apply DB --remote`). Existing rows keep
+   their data with `section='system-design'`; old code still serves
+   reads and append-only inserts during the window, old upserts answer
+   503 (conflict target changed), nothing is lost.
+4. Merge/deploy the site immediately after. Verify signed-in on both
+   domains: SD progress intact, DSA starts empty, one judged submission
+   round-trips, one rubric attempt saves.
 
-### Migration 0006 rollout order (production)
+Preview note: previews share the production D1 and call the production
+judge Worker. A preview of this code **before** migration 0007 is
+applied to prod will 503 on study APIs (missing `section` column /
+judging tables), by design — apply 0007 before relying on preview
+sign-in, or accept the signed-out preview checks only.
 
-Run these back to back; the owner's email is not in this public repo,
-so step 2 is a manual statement with the real address substituted:
+### Earlier migrations
 
-1. Apply the migration (D1 console paste, or
-   `npx wrangler d1 migrations apply DB --remote`). Existing rows land
-   under the placeholder user `legacy-owner`; old code still serves
-   reads and append-only inserts (via the `user_id` DEFAULT) during the
-   window. Old upserts answer 503 in the window — their
-   `ON CONFLICT(topic_id)` target no longer exists once keys are
-   composite, and no schema keeps both that target and per-user rows.
-   Nothing is lost; keep the window to minutes.
-2. Owner backfill, immediately, before deploying:
+`0005` created the SD tables; `0006` partitioned by user with a manual
+owner-email backfill on the `legacy-owner` placeholder row (done
+2026-12-20; the owner's email is not in this public repo). Details in
+the migration file headers.
 
-   ```sql
-   UPDATE sd_users SET email = '<owner-email>'
-   WHERE id = 'legacy-owner';
-   ```
+## Local development
 
-   (Use the exact email on the Access policy, lowercased.) This is
-   deliberately a manual statement rather than first-login auto-claim:
-   if a second allowlisted user signed in before the owner, auto-claim
-   would hand them the owner's progress. If this step is missed and the
-   owner signs in first, they get a fresh empty dataset and the old rows
-   stay under `legacy-owner` — recoverable by deleting the auto-created
-   `sd_users` row for the owner email (only if they have written no new
-   progress yet) and then running the backfill.
-3. Deploy the new code (merge to `main`). The resolver now finds the
-   `legacy-owner` row by the owner's email, so existing progress is
-   unchanged.
+`next dev` with `CF_ACCESS_DEV_BYPASS=1` skips the Access check (ignored
+in production builds). Without a local D1 binding the APIs answer 503
+and the UI reports unavailability — never fabricated progress. For full
+local sync use `npm run preview` (Worker + local D1) after applying
+migrations locally; the judge additionally needs Docker for
+`wrangler dev` in `judge-worker/`, or run `judge-worker/server.js`
+directly and point a local binding at it.
 
-### Future public-signup swap (not built)
+## Setup status
 
-If the tab ever opens to public registration, Access stops being the
-auth layer (no signup flow, hand-administered allowlist, 50-user free
-ceiling). The swap is contained by design:
-
-1. Add an identities table, e.g.
-   `sd_identities(provider, subject, user_id, PRIMARY KEY (provider, subject))`,
-   mapping OAuth/passkey credentials onto existing `sd_users` rows.
-2. Replace the inside of `resolveStudyUser()` with session validation
-   against that table; keep its return shape. No data code changes.
-3. Add what public signup additionally needs and Access currently
-   provides or makes moot: registration/email verification, abuse and
-   rate limiting on writes, account deletion/export, a privacy policy.
-4. Retire the Access application (or keep it only for an admin path)
-   once sessions are proven; existing users keep their `user_id` and
-   progress throughout.
-
-### Local development
-
-`next dev` with `CF_ACCESS_DEV_BYPASS=1` in the shell environment skips
-the Access check. The bypass is ignored in production builds. Without a
-local D1 binding the API answers 503 and the UI reports unavailability —
-it never fabricates progress. For full local sync testing use
-`npm run preview` (Worker + local D1) after applying migrations locally.
-
-## Setup status (2026-12-20)
-
-Cloudflare side is done: Zero Trust Free active (team domain
-`paulpan.cloudflareaccess.com`), one Access application covering the
-`system-design` and `api/system-design` paths on both `paulpan.net` and
-`panpaul.com` (Allow: owner email only), `CF_ACCESS_TEAM_DOMAIN` /
-`CF_ACCESS_AUD` set as Worker variables and pinned in `wrangler.jsonc`
-`vars`, and the `sd_*` tables in the `personal-website` D1 database
-(binding `DB`; `d1_migrations` records `0005`/`0006` — the retired
-blog-search schema, its tables, and migrations `0001`–`0004` were
-removed in Dec 2026 and the old search-named database replaced).
-PR #1 (study tab) and PR #2 (site redesign) merged and deployed
-2026-12-20; signed-out behavior verified on both domains, owner's first
-signed-in check pending. Preview deployments share the production D1
-via the `previews` block in `wrangler.jsonc`; split that if preview
-isolation is ever wanted — note previews run new code against prod
-data, so a preview of multi-user code before migration 0006 is applied
-to prod would 503 on the study API (missing `sd_users`), by design.
-Expansion to more users is undecided (invite-only vs public); migration
-`0006` + the identity resolver future-proof both, per the multi-user
-model above.
+- 2026-12-20: Zero Trust Free active (team `paulpan`), Access app
+  covering `system-design` + `api/system-design` on both domains
+  (owner email only), vars pinned in `wrangler.jsonc`, `sd_*` tables in
+  `personal-website` D1 (`d1_migrations` records `0005`/`0006`), PRs
+  #1–#5 merged/deployed, signed-out verified on both domains.
+- Study hub + DSA + judge: code on `feat/study-hub-dsa`; dashboard steps
+  above (Access paths, judge-worker deploy, migration 0007) pending
+  owner/parent execution at rollout.

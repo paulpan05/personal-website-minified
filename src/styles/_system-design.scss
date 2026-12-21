@@ -1,6 +1,6 @@
 @use 'tokens' as *;
 
-// Private /system-design study tab, styled to the study app's design
+// Private /study hub (System Design + DSA sections), styled to the study app's design
 // system: flat bordered cards, pill controls, semantic color only
 // (teal = done/trusted, amber = attention/deferred, red = error,
 // navy accent = primary). Palette/type only via tokens.
@@ -703,5 +703,166 @@
     font-size: 0.875rem;
     line-height: 1.7;
     max-width: 70ch;
+  }
+
+  // ---- Study hub ----
+  .sd-hub-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  @media (max-width: 720px) {
+    .sd-hub-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .sd-hub-card {
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: $card-pad;
+
+    h2 {
+      margin-top: 0;
+    }
+  }
+
+  .sd-hub-open {
+    font-weight: 700;
+  }
+
+  // ---- Lecture video slot (later phase) ----
+  .sd-video-slot {
+    border: 1px dashed $border;
+    border-radius: $radius-sm;
+    padding: 0.875rem $card-pad;
+    margin: 1rem 0;
+    background-color: $surface2;
+
+    h4 {
+      margin-top: 0;
+    }
+  }
+
+  .sd-video-empty {
+    color: $dim;
+    margin-bottom: 0;
+  }
+
+  // ---- Rubric judging ----
+  .sd-rubric-answer {
+    display: block;
+    margin-bottom: 0.75rem;
+
+    textarea {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      margin-top: 0.375rem;
+    }
+  }
+
+  .sd-rubric-group {
+    border-top: 1px solid $border;
+    padding: 0.75rem 0;
+  }
+
+  .sd-rubric-criterion {
+    display: flex;
+    gap: 0.625rem;
+    align-items: flex-start;
+    padding: 0.5rem 0;
+    cursor: pointer;
+
+    input {
+      margin-top: 0.25rem;
+      flex: none;
+    }
+  }
+
+  .sd-rubric-guidance {
+    display: block;
+    color: $dim;
+    font-size: 0.9375rem;
+    margin-top: 0.125rem;
+  }
+
+  .sd-model-answer {
+    background-color: $teal-bg;
+    border-radius: $radius-sm;
+    padding: 0.625rem 1rem;
+    margin: 0.5rem 0;
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+  }
+
+  // ---- Code judge ----
+  .sd-sample-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  @media (max-width: 640px) {
+    .sd-sample-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .sd-code-block {
+    font-family: $font-meta;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    background-color: $surface2;
+    border: 1px solid $border;
+    border-radius: $radius-sm;
+    padding: 0.875rem 1rem;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  textarea.sd-code-editor {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 0.375rem;
+    font-family: $font-meta;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    background-color: $surface;
+    color: $text;
+    border: 1px solid $border;
+    border-radius: $radius-sm;
+    padding: 0.875rem 1rem;
+    tab-size: 4;
+  }
+
+  .sd-verdict {
+    border-radius: $radius-sm;
+    padding: 0.875rem $card-pad;
+    margin-top: 1rem;
+  }
+
+  .sd-verdict-accepted {
+    background-color: $teal-bg;
+    color: $teal;
+  }
+
+  .sd-verdict-failed {
+    background-color: $red-bg;
+    color: $red;
+  }
+
+  .sd-verdict-tests {
+    font-family: $font-meta;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
   }
 }

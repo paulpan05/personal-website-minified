@@ -27,6 +27,13 @@
 		{
 			"binding": "WORKER_SELF_REFERENCE",
 			"service": "personal-website"
+		},
+		{
+			// DSA code judge (separate Worker + Container, judge-worker/).
+			// No public route on study-judge; this binding is its only
+			// ingress and is called only after Access/JWT identity checks.
+			"binding": "JUDGE",
+			"service": "study-judge"
 		}
 	],
 	"observability": {
@@ -38,7 +45,7 @@
 	"build": {
 		"command": "npx @opennextjs/cloudflare build"
 	},
-	// Cloudflare Access identifiers for the private /system-design tab
+	// Cloudflare Access identifiers for the private /study hub
 	// (not secrets; kept in config so deploys don't overwrite dashboard vars).
 	"vars": {
 		"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
@@ -72,6 +79,12 @@
 			{
 				"binding": "WORKER_SELF_REFERENCE",
 				"service": "personal-website"
+			},
+			{
+				// Preview service bindings call the production judge
+				// Worker; judging is stateless, so that is fine.
+				"binding": "JUDGE",
+				"service": "study-judge"
 			}
 		]
 	}
