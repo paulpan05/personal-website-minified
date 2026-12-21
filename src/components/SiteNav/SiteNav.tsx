@@ -14,14 +14,12 @@ interface NavEntry {
   isPage?: boolean
 }
 
-// Display order mirrors the homepage top-to-bottom, with Writing slotted
-// where a reader would look for it. Contact targets the footer contact
-// block, which lives on every page.
+// Display order mirrors the homepage top-to-bottom. Contact targets the
+// footer contact block, which lives on every page.
 const NAV_LINKS: NavEntry[] = [
   { label: 'About', href: '/#about', hash: '#about' },
   { label: 'Experience', href: '/#experience', hash: '#experience' },
   { label: 'Projects', href: '/#projects', hash: '#projects' },
-  { label: 'Writing', href: '/blog', pinned: true, isPage: true },
   { label: 'System Design', href: '/system-design', isPage: true },
   { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
 ]
@@ -116,17 +114,13 @@ export default function SiteNav() {
   }
 
   const onHome = pathname === '/'
-  const writingActive =
-    pathname === '/blog' || pathname.startsWith('/blog/')
   const systemDesignActive =
     pathname === '/system-design' || pathname.startsWith('/system-design/')
   const homeActive = onHome && activeHash === ''
 
   const renderLink = (link: NavEntry) => {
     const active = link.isPage
-      ? link.href === '/system-design'
-        ? systemDesignActive
-        : writingActive
+      ? systemDesignActive
       : onHome && activeHash === link.hash
     return (
       <Link

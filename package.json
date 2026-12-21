@@ -12,18 +12,13 @@
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "setup:d1": "bash scripts/setup-d1-remote.sh",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts"
   },
   "dependencies": {
-    "@mdx-js/loader": "^3.1.1",
-    "@next/mdx": "^16.5.3",
     "@opennextjs/cloudflare": "1.21.2",
     "next": "16.5.3",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "rehype-highlight": "^7.0.2",
-    "remark-gfm": "^4.0.1"
+    "react-dom": "^19.1.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",

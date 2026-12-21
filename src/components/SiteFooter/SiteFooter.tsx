@@ -7,7 +7,6 @@ const SECTION_LINKS = [
   { label: 'About', href: '/#about' },
   { label: 'Experience', href: '/#experience' },
   { label: 'Projects', href: '/#projects' },
-  { label: 'Writing', href: '/blog' },
   { label: 'System Design', href: '/system-design' },
   { label: 'Contact', href: '/#contact' },
 ]
@@ -61,7 +60,6 @@ export default function SiteFooter() {
         </p>
       </section>
       <span className="site-links">
-        <a href="/blog/rss.xml">RSS</a>
         <a href={repoLink} target="_blank" rel="noopener noreferrer">
           Source
         </a>
