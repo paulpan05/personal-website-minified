@@ -157,7 +157,7 @@
     order: 3;
   }
 
-  // Combo nav: pinned goal links (Writing, Contact) stay exposed;
+  // Combo nav: pinned goal link (Contact) stays exposed;
   // the rest collapse under Menu until opened.
   .site-nav .site-links:not(.open) a.collapsible {
     display: none;

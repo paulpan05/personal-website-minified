@@ -40,9 +40,6 @@ export const metadata: Metadata = {
   alternates: {
     // Relative to each route, so every page names itself as canonical on SITE_URL.
     canonical: './',
-    types: {
-      'application/rss+xml': [{ url: '/blog/rss.xml', title: "Writing" }],
-    },
   },
 }
 
