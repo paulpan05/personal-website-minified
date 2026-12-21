@@ -74,11 +74,10 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
   (`sd_*` tables, migrations `0005`/`0006`), partitioned per user
   (`src/lib/system-design/identity.ts` is the auth-to-data seam). Full
   setup/rollout notes: `docs/system-design-study.md`.
-- The D1 database is still named `personal-website-search` (binding
-  `DB`); it now serves only the study tab. Migrations `0001`–`0004` are
-  the retired blog-search schema — keep the files (d1_migrations history
-  must stay consistent); their tables (`posts`, `posts_fts`, `post_tags`)
-  are orphans pending a manual drop in prod.
+- Study data lives in the `personal-website` D1 database (binding
+  `DB`). The retired blog-search feature, its tables, and migrations
+  `0001`–`0004` were removed in Dec 2026, and the old search-named
+  database was replaced with this one (D1 databases cannot be renamed).
 - `cloudflare-env.d.ts` is force-tracked (generated, but fresh clones
   need it for `D1Database` types) — regenerate with `npm run cf-typegen`
   whenever bindings change and commit the result.

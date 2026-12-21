@@ -151,10 +151,11 @@ Cloudflare side is done: Zero Trust Free active (team domain
 `system-design` and `api/system-design` paths on both `paulpan.net` and
 `panpaul.com` (Allow: owner email only), `CF_ACCESS_TEAM_DOMAIN` /
 `CF_ACCESS_AUD` set as Worker variables and pinned in `wrangler.jsonc`
-`vars`, and the `sd_*` D1 tables created and verified (migration `0005`
-applied via the D1 console, so `d1_migrations` has no `0005` row yet —
-`wrangler d1 migrations apply DB --remote` is a safe no-op that records
-it). PR #1 (study tab) and PR #2 (site redesign) merged and deployed
+`vars`, and the `sd_*` tables in the `personal-website` D1 database
+(binding `DB`; `d1_migrations` records `0005`/`0006` — the retired
+blog-search schema, its tables, and migrations `0001`–`0004` were
+removed in Dec 2026 and the old search-named database replaced).
+PR #1 (study tab) and PR #2 (site redesign) merged and deployed
 2026-12-20; signed-out behavior verified on both domains, owner's first
 signed-in check pending. Preview deployments share the production D1
 via the `previews` block in `wrangler.jsonc`; split that if preview
