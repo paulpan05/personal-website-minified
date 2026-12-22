@@ -10,7 +10,7 @@ import {
 import { IBM_Plex_Mono, Sora } from 'next/font/google'
 import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
-import { isStudyHost } from '@/lib/study/hosts'
+import { isStudyHost, parentSiteForStudyHost } from '@/lib/study/hosts'
 import BackToTop from '@/components/BackToTop/BackToTop'
 
 const PERSONAL_METADATA: Metadata = {
@@ -49,6 +49,8 @@ export async function generateMetadata(): Promise<Metadata> {
   if (isStudyHost(host.split(':')[0])) {
     return {
       ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${host.split(':')[0]}`),
+      alternates: { canonical: `https://${host.split(':')[0]}/` },
       title: 'Study Hub',
       description:
         'Private study hub: system design, data structures & algorithms, and language library.',
@@ -90,7 +92,10 @@ export default async function RootLayout({
   return (
     <html lang="en" className={`${sora.variable} ${plexMono.variable}`}>
       <body>
-        <SiteChrome studyHost={isStudyHost(host.split(':')[0])}>
+        <SiteChrome
+          studyHost={isStudyHost(host.split(':')[0])}
+          parentSite={parentSiteForStudyHost(host)}
+        >
           {children}
         </SiteChrome>
         <BackToTop />

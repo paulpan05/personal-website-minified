@@ -19,6 +19,22 @@ export function isStudyHost(host: string): boolean {
 	return (STUDY_HOSTS as readonly string[]).includes(host);
 }
 
+export interface ParentSite {
+	label: string;
+	href: string;
+}
+
+/**
+ * Main site a study host belongs to, for the chrome's external link:
+ * study.panpaul.com links back to panpaul.com, study.paulpan.net to
+ * paulpan.net. Localhost/Workers previews default to paulpan.net.
+ */
+export function parentSiteForStudyHost(host: string): ParentSite {
+	const h = host.toLowerCase().split(":")[0];
+	const label = h === "study.panpaul.com" ? "panpaul.com" : "paulpan.net";
+	return { label, href: `https://${label}` };
+}
+
 /**
  * Hosts allowed to serve study pages/APIs: the study subdomains, plus
  * local dev and Workers preview aliases (still Access/JWT fail-closed
