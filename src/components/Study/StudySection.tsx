@@ -97,8 +97,6 @@ export interface StudySectionProps {
   quiz: QuizQuestion[]
   /** Settings key prefix: 'system-design.' or 'dsa.'. */
   settingsPrefix: string
-  normalPlanLabel: string
-  acceleratedPlanLabel: string
   learnIntro: ReactNode
   todayPracticeNote: string
   practiceTab: ExtraTab
@@ -289,8 +287,8 @@ export default function StudySection(props: StudySectionProps) {
       {error ? <p role="alert" className="study-alert">{error}</p> : null}
       <PlanBar
         plan={plan}
-        normalPlanLabel={props.normalPlanLabel}
-        acceleratedPlanLabel={props.acceleratedPlanLabel}
+        normalPlanLabel={`Normal (~${Math.max(...units.map((u) => u.normalWeek))} weeks)`}
+        acceleratedPlanLabel={`Accelerated (~${Math.ceil(units.filter((u) => u.accelerated).reduce((s, u) => s + u.hours, 0) / 11)} weeks)`}
         weeklyHours={weeklyHours}
         targetDate={targetDate}
         planStart={planStart}
@@ -544,7 +542,7 @@ export default function StudySection(props: StudySectionProps) {
           type="button"
           className="study-danger"
           onClick={() => {
-            if (window.confirm('Delete this section progress, notes, card state, quiz attempts, practice history, and drafts? Settings, streak/activity, and the other section survive. Export first if you want a backup.')) {
+            if (window.confirm('Delete this section progress, notes, card state, quiz attempts, practice history, and drafts? Settings, streak/activity, and other sections survive. Export first if you want a backup.')) {
               void post({ type: 'resetProgress' })
             }
           }}

@@ -16,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
     return {
       title: 'Study Hub',
       description:
-        'Private study hub: system design and data structures & algorithms.',
+        'Private study hub: system design, data structures & algorithms, and language library.',
       robots: { index: false, follow: false },
     }
   }
@@ -35,8 +35,9 @@ export default async function Home() {
         title="Study"
         intro={
           <p>
-            Two vetted-source sections with synced progress and judged
-            practice. Pick a section to continue.
+            Vetted-source study sections with synced progress: judged
+            coding practice, self-judged design practice, and per-language
+            library reference. Pick a section to continue.
           </p>
         }
       >

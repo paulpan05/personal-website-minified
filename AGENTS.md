@@ -1,7 +1,7 @@
 # AGENTS.md — personal-website-minified
 
 Next.js (App Router) personal site + private Study hub
-(System Design + DSA sections),
+(System Design, DSA, and Language Library sections),
 deployed to Cloudflare Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
 `NEXT_PUBLIC_SITE_URL`). Also served on `panpaul.com`.
@@ -86,8 +86,11 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
   route; never import it from client components.
 - All study content is vetted-source-only (papers/textbooks/university
   materials/RFCs/official docs, cited per unit); exercises are original
-  problems. Lecture videos are a later phase — units carry an empty
-  `videos` slot.
+  problems. Lecture + library videos (short + deep-dive) live in private
+  R2 (`study-lectures`), manifested in `src/lib/study/lectures.ts` /
+  `library.ts`; SD practice is self-judged against rubrics (no AI
+  grading), DSA exercises are server-judged, library has no judged
+  practice.
 - Study data lives in the `personal-website` D1 database (binding
   `DB`). The retired blog-search feature, its tables, and migrations
   `0001`–`0004` were removed in Dec 2026, and the old search-named

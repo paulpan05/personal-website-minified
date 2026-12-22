@@ -199,7 +199,7 @@ export default function StudyHub() {
         fetchSummary('system-design', SYSTEM_DESIGN_UNITS.length, CARDS.length, 'system-design.', (body) => {
           const attempts = (body.rubricAttempts as unknown[]) ?? []
           return attempts.length
-            ? `${attempts.length} rubric-judged attempt${attempts.length === 1 ? '' : 's'}`
+            ? `${attempts.length} self-judged rubric attempt${attempts.length === 1 ? '' : 's'}`
             : 'No rubric attempts yet'
         }),
         fetchSummary('dsa', DSA_UNITS.length, DSA_FLASHCARDS.length, 'dsa.', (body) => {
@@ -314,7 +314,7 @@ export default function StudyHub() {
         {card(
           sectionHref('system-design'),
           'System Design',
-          'Vetted-source curriculum (DDIA, papers, RFCs, official docs) with Normal and Accelerated plans, flashcards, quiz, and rubric-judged practice. The Primer stays a checklist only.',
+          'Vetted-source curriculum (DDIA, papers, RFCs, official docs) with Normal and Accelerated plans, flashcards, quiz, and practice self-judged against rubrics. The Primer stays a checklist only.',
           systemDesign,
         )}
         {card(
@@ -343,9 +343,8 @@ export default function StudyHub() {
         </article>
       </div>
       <p className="study-callout">
-        ◐ Every unit carries short + deep-dive lecture videos; library
-        families arrive batch by batch. Progress, streak, and settings sync
-        per user in D1.
+        ◐ Units and library families carry short + deep-dive lecture
+        videos. Progress, streak, and settings sync per user in D1.
       </p>
     </div>
   )

@@ -114,6 +114,11 @@ test("study hosts get Study Hub chrome, main hosts personal chrome", async ({
 		expect(hub, host).toContain(`rel="canonical" href="https://${host}"`);
 		expect(hub, host).toContain("<title>Study Hub</title>");
 		expect(hub, host).not.toContain("Experience");
+		// Claim audit: no stale section counts or batch language; SD is
+		// self-judged, library included in hub metadata description.
+		expect(hub, host).not.toContain("Two vetted-source sections");
+		expect(hub, host).not.toContain("batch by batch");
+		expect(hub, host).toContain("language library");
 		expect(hub, host).not.toContain("More About Me");
 		const lib = await (
 			await request.get(`${ORIGIN}/library`, { headers: { host } })
