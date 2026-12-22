@@ -9,7 +9,7 @@ import {
 
 /**
  * Single-item history detail (fix PR 3): GET
- * /api/study/history?type=submission|rubric&id=N returns that row's
+ * /api/history?type=submission|rubric&id=N returns that row's
  * stored source/answers. Identity-scoped in the WHERE clause — a row
  * belonging to another user is indistinguishable from a missing row
  * (404 either way). The section state payload stays metadata-only;

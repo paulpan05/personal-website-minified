@@ -21,7 +21,7 @@ const SYNC_DEBOUNCE_MS = 800
 /**
  * Draft persistence for one piece of in-progress work.
  * Edits save to localStorage immediately and sync to D1 debounced
- * (POST /api/study/drafts). On mount/key change the newest of
+ * (POST /api/drafts). On mount/key change the newest of
  * localStorage vs D1 is restored. If the drafts API is unavailable
  * (503, e.g. migration 0008 pending) drafts stay local-only and the
  * status says so — work is never silently dropped. A beforeunload
@@ -48,7 +48,7 @@ export function useDraft<T>(options: {
   const sync = useCallback(
     async (record: DraftRecord<T>, keepalive = false) => {
       try {
-        const res = await fetch('/api/study/drafts', {
+        const res = await fetch('/api/drafts', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({
@@ -107,7 +107,7 @@ export function useDraft<T>(options: {
       let remoteOk = false
       try {
         const params = new URLSearchParams({ kind, itemId, language })
-        const res = await fetch(`/api/study/drafts?${params}`)
+        const res = await fetch(`/api/drafts?${params}`)
         if (res.ok) {
           remoteOk = true
           const body = (await res.json()) as {

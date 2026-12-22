@@ -1,0 +1,73 @@
+import { expect, test } from "@playwright/test";
+import {
+	isStudyHost,
+	isStudyServingHost,
+	studyHostForMainHost,
+} from "../src/lib/study/hosts";
+
+const ORIGIN = "http://127.0.0.1:3100";
+
+test("host mapping", () => {
+	expect(studyHostForMainHost("paulpan.net")).toBe("study.paulpan.net");
+	expect(studyHostForMainHost("panpaul.com")).toBe("study.panpaul.com");
+	expect(studyHostForMainHost("example.com")).toBeNull();
+	expect(isStudyHost("study.paulpan.net")).toBe(true);
+	expect(isStudyHost("study.panpaul.com")).toBe(true);
+	expect(isStudyHost("paulpan.net")).toBe(false);
+	expect(isStudyServingHost("paulpan.net")).toBe(false);
+	expect(isStudyServingHost("panpaul.com")).toBe(false);
+	expect(isStudyServingHost("localhost:3100")).toBe(true);
+});
+
+test("study subdomains serve the hub natively at the root", async ({
+	request,
+}) => {
+	for (const host of ["study.paulpan.net", "study.panpaul.com"]) {
+		for (const [route, heading] of [
+			["/", "Study"],
+			["/system-design", "System Design Study"],
+			["/dsa", "Data Structures"],
+			["/library", "Language Library"],
+		] as const) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+			});
+			expect(res.status(), `${host}${route}`).toBe(200);
+			expect(await res.text(), `${host}${route}`).toContain(heading);
+		}
+		// No legacy path segment anywhere.
+		const legacy = await request.get(`${ORIGIN}/study`, {
+			headers: { host },
+			maxRedirects: 0,
+		});
+		expect(legacy.status(), host).toBe(404);
+		// API at /api/* (fail-closed signed out).
+		const api = await request.get(`${ORIGIN}/api/state?section=dsa`, {
+			headers: { host },
+		});
+		expect([401, 503], host).toContain(api.status());
+	}
+});
+
+test("main hosts 404 study paths, homepage unaffected", async ({
+	request,
+}) => {
+	for (const host of ["paulpan.net", "panpaul.com"]) {
+		const home = await request.get(`${ORIGIN}/`, { headers: { host } });
+		expect(home.status(), host).toBe(200);
+		expect(await home.text(), host).not.toContain("Today's queue");
+		for (const route of [
+			"/system-design",
+			"/dsa",
+			"/library",
+			"/api/state?section=dsa",
+			"/api/lecture/dsa/complexity-amortized/deep.vtt",
+		]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+	}
+});

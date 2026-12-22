@@ -1,8 +1,8 @@
-# Study hub (`/study`) — private, synced, judged
+# Study hub (study.paulpan.net / study.panpaul.com) — private, synced, judged
 
 Two vetted-source sections behind one Access gate:
 
-- **System Design** (`/study/system-design`): DDIA assigned reading,
+- **System Design** (`/system-design`): DDIA assigned reading,
   Kleppmann's Cambridge lectures, peer-reviewed papers, Google SRE,
   RFCs and official docs. Normal/Accelerated plans, flashcards (SM-2),
   quiz, structured practice answers **judged against per-prompt rubrics**
@@ -11,7 +11,7 @@ Two vetted-source sections behind one Access gate:
   `src/lib/study/ai-grading.ts` — self-scoring works fully without it).
   The System Design Primer is a coverage checklist only (checklist and
   prompts attributed to Donne Martin, CC BY 4.0).
-- **Data Structures & Algorithms** (`/study/dsa`): CLRS and Sedgewick &
+- **Data Structures & Algorithms** (`/dsa`): CLRS and Sedgewick &
   Wayne assigned by chapter/section, MIT 6.006/6.046 materials,
   canonical papers. Same plans/cards/quiz machinery, plus **original
   stdin/stdout coding exercises judged server-side** (C++, Java, Python,
@@ -47,16 +47,14 @@ and absent from the sitemap.
 
 ### Access application paths (dashboard, owner)
 
-One Access application (Allow: owner email) must cover, on **both**
-`paulpan.net` and `panpaul.com`:
+One Access application ("Study Hub", one Include rule) must cover:
 
-- `study` (covers `/study`, `/study/system-design`, `/study/dsa`)
-- `api/study` (covers `/api/study/state`, `/api/study/judge`)
+- `study.paulpan.net` and `study.panpaul.com` (whole-host destinations)
 
 All paths must share one AUD tag matching `CF_ACCESS_AUD` in
 `wrangler.jsonc` vars, or tokens issued for one path will be rejected by
-the API. Verify signed-out: `/study` redirects to Access login;
-`/api/study/state` returns no data.
+the API. Verify signed-out: study subdomains redirect to Access login;
+`/api/state` returns no data.
 
 ## Code judge (Cloudflare Containers, separate Worker)
 
@@ -64,7 +62,7 @@ The judge is its own Worker (`judge-worker/`, name `study-judge`) with a
 Container (Durable Object Container API, `standard-1`, internet
 disabled, 10-minute inactivity sleep). It has **no public route**
 (`workers_dev: false`, no routes): the only ingress is the site's
-`JUDGE` service binding, called from `/api/study/judge` after the
+`JUDGE` service binding, called from `/api/judge` after the
 Access/JWT identity check. Keeping the Durable Object out of the
 OpenNext site Worker preserves Worker Previews (DO-managed Containers
 are unsupported there) and Version URLs.
@@ -148,11 +146,11 @@ sign-in, or accept the signed-out preview checks only.
 Additive `study_drafts` table for autosaved in-progress work (DSA code
 per exercise+language, System Design rubric answers, unit notes; localStorage
 mirror, newest wins). Apply before or after deploying the routes +
-drafts code: until the table exists `/api/study/drafts` answers 503
+drafts code: until the table exists `/api/drafts` answers 503
 and the client keeps localStorage-only drafts with a visible
 "saved on this device only" indicator. No other API depends on it.
-Per-problem routes (`/study/dsa/practice/[exerciseId]`,
-`/study/system-design/practice/[promptId]`) sit under the existing
+Per-problem routes (`/dsa/practice/[exerciseId]`,
+`/system-design/practice/[promptId]`) sit under the existing
 `study` Access path — no Access change needed.
 
 ### 0009 (legacy naming removal) — run back to back
@@ -179,9 +177,9 @@ names because D1 records applied migrations by filename.
 Generated lectures live in the **private** R2 bucket `study-lectures`
 (no public access, no custom domain), bound as `LECTURES` in
 `wrangler.jsonc` (mirrored in `previews`; serving is read-only). The
-only ingress is `GET|HEAD /api/study/lecture/[section]/[unit]/[file]`
+only ingress is `GET|HEAD /api/lecture/[section]/[unit]/[file]`
 (`src/lib/study/lecture-handler.ts`): it sits under the existing
-`api/study` Access path on both domains (no dashboard change needed),
+whole-host Access destination on both study subdomains,
 re-validates identity server-side first (fail-closed), whitelist-
 validates the path, and streams from R2 with HTTP Range support
 (206/Content-Range for seeking, 416 unsatisfiable), ETag/304, and
@@ -218,7 +216,7 @@ Deploy order: bucket must exist before the Worker binding deploys.
 Standard-library families × the five judge languages, generated
 separately per language (imports, constructions, calls, internal
 implementation; official documentation only, guarantee labels per
-claim). UI: `/study/library` (linked from the hub and the DSA
+claim). UI: `/library` (linked from the hub and the DSA
 section; DSA unit Learn views link to related families). The
 language picker is multi-select and persists via the drafts
 mechanism (`library-prefs` kind); only chosen languages surface.
@@ -236,10 +234,10 @@ library/<family-id>/<language>/short-transcript.md
 library/<family-id>/<language>/deep-transcript.md
 ```
 
-Only ingress: `GET|HEAD /api/study/library/[family]/[language]/[file]`
+Only ingress: `GET|HEAD /api/library/[family]/[language]/[file]`
 (shared handler with the lecture route — identity-first fail-closed,
 whitelist-validated, Range/ETag/`Cache-Control: private`; sits under
-the existing `api/study` Access path, no dashboard change).
+the whole-host Access destination, no dashboard change).
 
 Manifest: `src/lib/study/library.ts` holds hand-maintained family
 metadata (title/blurb/related DSA units for all 15 families) plus a
@@ -271,7 +269,7 @@ directly and point a local binding at it.
 ## Setup status
 
 - 2026-12-20: Zero Trust Free active (team `paulpan`), Access app
-  covering `study` + `api/study` on both domains
+  covering both study subdomains (whole host)
   (owner email only), vars pinned in `wrangler.jsonc`, `study_*` tables in
   `personal-website` D1 (`d1_migrations` records `0005`/`0006`), PRs
   #1–#5 merged/deployed, signed-out verified on both domains.

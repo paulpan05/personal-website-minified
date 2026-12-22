@@ -2026,7 +2026,7 @@ export function lectureFileUrl(
   unitId: string,
   file: string,
 ): string {
-  return `/api/study/lecture/${section}/${unitId}/${file}`
+  return `/api/lecture/${section}/${unitId}/${file}`
 }
 
 /** 538 -> "8:58"; 3725 -> "1:02:05". */

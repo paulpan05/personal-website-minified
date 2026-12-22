@@ -166,7 +166,7 @@ export default function StudySection(props: StudySectionProps) {
 
   const load = useCallback(async () => {
     try {
-      const res = await fetch(`/api/study/state?section=${section}`)
+      const res = await fetch(`/api/state?section=${section}`)
       const body = (await res.json()) as SectionState & { error?: string }
       if (!res.ok) throw new Error(body.error ?? `request failed: ${res.status}`)
       setState(body as SectionState)
@@ -188,7 +188,7 @@ export default function StudySection(props: StudySectionProps) {
       opts?: { reload?: boolean },
     ) => {
       try {
-        const res = await fetch('/api/study/state', {
+        const res = await fetch('/api/state', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ section, ...payload }),
@@ -752,7 +752,7 @@ function UnitDetail({
           <ul>
             {libraryFamiliesForUnit(unit.id).map((family) => (
               <li key={family.id}>
-                <Link href={`/study/library?family=${family.id}`}>
+                <Link href={`/library?family=${family.id}`}>
                   {family.title}
                 </Link>
                 {LIBRARY_LANGUAGES.length > 0 && (
@@ -762,7 +762,7 @@ function UnitDetail({
                       <span key={language}>
                         {i > 0 ? ' · ' : ''}
                         <Link
-                          href={`/study/library?family=${family.id}&language=${language}`}
+                          href={`/library?family=${family.id}&language=${language}`}
                         >
                           {LIBRARY_LANGUAGE_LABELS[language]}
                         </Link>
@@ -1330,7 +1330,7 @@ export function useSectionState(section: SectionId): {
   const [error, setError] = useState('')
   const load = useCallback(async () => {
     try {
-      const res = await fetch(`/api/study/state?section=${section}`)
+      const res = await fetch(`/api/state?section=${section}`)
       const body = (await res.json()) as SectionState & { error?: string }
       if (!res.ok) throw new Error(body.error ?? `request failed: ${res.status}`)
       setState(body as SectionState)
@@ -1349,7 +1349,7 @@ export function useSectionState(section: SectionId): {
       opts?: { reload?: boolean },
     ) => {
       try {
-        const res = await fetch('/api/study/state', {
+        const res = await fetch('/api/state', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ section, ...payload }),

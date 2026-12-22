@@ -141,7 +141,7 @@ test("reference tables pair 1:1 with manifest entries", () => {
 
 test("library urls and draft kinds", () => {
 	expect(libraryFileUrl("heaps-priority-queues", "python", "short.mp4")).toBe(
-		"/api/study/library/heaps-priority-queues/python/short.mp4",
+		"/api/library/heaps-priority-queues/python/short.mp4",
 	);
 	expect(isDraftKind("library-prefs")).toBe(false);
 	expect(isLibraryLanguage("javascript")).toBe(true);

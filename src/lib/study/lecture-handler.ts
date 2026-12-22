@@ -10,7 +10,7 @@ import {
 
 /**
  * Lecture file serving: GET|HEAD
- * /api/study/lecture/[section]/[unit]/[file]
+ * /api/lecture/[section]/[unit]/[file]
  *
  * The R2 bucket `study-lectures` is private (no public access, no
  * custom domain); this route is its only ingress. It sits under
@@ -27,7 +27,7 @@ import {
  * Access-gated media.
  *
  * Language-library files share this handler: GET|HEAD
- * /api/study/library/[family]/[language]/[file] serves
+ * /api/library/[family]/[language]/[file] serves
  * `library/<family>/<language>/<file>` keys with identical auth,
  * whitelist, Range, and cache semantics.
  */
