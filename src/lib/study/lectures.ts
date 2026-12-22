@@ -3,7 +3,7 @@ import type { LectureTier } from '@/lib/study/lecture-logic'
 
 /**
  * Lecture manifest: which units have generated lectures in the private
- * R2 bucket `study-lectures` (keys `<section>/<unit-id>/<tier>.mp4`
+ * R2 bucket `study-lectures` (keys `lectures/<section>/<unit-id>/<tier>.mp4`
  * plus `.vtt` captions and `-transcript.md`).
  *
  * Adding a unit after generation+upload = one entry here (durations in
@@ -11,7 +11,7 @@ import type { LectureTier } from '@/lib/study/lecture-logic'
  * explicit empty state in the Learn view — never a placeholder player.
  * The generation pipeline's manifest.json is the source for durations
  * and chapters; keep this map in sync when uploading a batch.
- * See docs/system-design-study.md (Lecture hosting).
+ * See docs/study.md (Lecture hosting).
  */
 
 export interface LectureChapter {

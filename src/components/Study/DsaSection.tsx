@@ -27,7 +27,7 @@ import {
 // hub/list/other tabs.
 const CodeEditor = dynamic(() => import('@/components/Study/CodeEditor'), {
   ssr: false,
-  loading: () => <p className="sd-loading">Loading editor…</p>,
+  loading: () => <p className="study-loading">Loading editor…</p>,
 })
 const ReferenceCode = dynamic(
   () =>
@@ -165,7 +165,7 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
   }
   const visible = DSA_EXERCISES.filter(matches)
   return (
-    <section className="sd-section">
+    <section className="study-section">
       <h2>
         Practice — {DSA_EXERCISES.length} judged exercises ({solved.size} accepted)
       </h2>
@@ -176,7 +176,7 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
         Verdicts and submissions are stored per user. Run and Check do not
         store anything.
       </p>
-      <div className="sd-practice-filters">
+      <div className="study-practice-filters">
         <label>
           Search{' '}
           <input
@@ -211,16 +211,16 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
         const list = visible.filter((e) => e.unitId === unit.id)
         if (list.length === 0) return null
         return (
-          <div key={unit.id} className="sd-practice-group">
+          <div key={unit.id} className="study-practice-group">
             <h3>{unit.title}</h3>
-            <ul className="sd-practice-list">
+            <ul className="study-practice-list">
               {list.map((e) => (
-                <li key={e.id} className="sd-practice-item">
-                  <span aria-hidden="true" className="sd-status-glyph">
+                <li key={e.id} className="study-practice-item">
+                  <span aria-hidden="true" className="study-status-glyph">
                     {solved.has(e.id) ? '✓' : attempted.has(e.id) ? '◐' : '○'}
                   </span>{' '}
                   <Link
-                    className="sd-unit-link"
+                    className="study-unit-link"
                     href={`/study/dsa/practice/${e.id}`}
                   >
                     {e.title}
@@ -246,8 +246,8 @@ export function DsaProblem({ exerciseId }: { exerciseId: string }) {
   const prev = DSA_EXERCISES[at - 1]
   const next = DSA_EXERCISES[at + 1]
   return (
-    <div className="sd-study">
-      <nav className="sd-problem-nav" aria-label="Problem navigation">
+    <div className="study-study">
+      <nav className="study-problem-nav" aria-label="Problem navigation">
         <Link href="/study/dsa?tab=practice">← All exercises</Link>
         <span>
           {prev && (
@@ -259,9 +259,9 @@ export function DsaProblem({ exerciseId }: { exerciseId: string }) {
         </span>
       </nav>
       {error && !ctx ? (
-        <p role="alert" className="sd-alert">Progress unavailable: {error}</p>
+        <p role="alert" className="study-alert">Progress unavailable: {error}</p>
       ) : !ctx ? (
-        <p className="sd-loading">Loading your study progress…</p>
+        <p className="study-loading">Loading your study progress…</p>
       ) : (
         <ExerciseDetail key={exercise.id} exercise={exercise} ctx={ctx} />
       )}
@@ -571,9 +571,9 @@ function ExerciseDetail({
   }
 
   return (
-    <article className="sd-practice-detail">
+    <article className="study-practice-detail">
       <h2 ref={headingRef} tabIndex={-1}>{exercise.title}</h2>
-      <p className="sd-unit-meta">
+      <p className="study-unit-meta">
         {exercise.difficulty} · limits {JUDGE_TIME_LIMIT_MS / 1000}s /{' '}
         {JUDGE_MEMORY_LIMIT_MB} MB per test ·{' '}
         <span role="status">{draftStatusLabel(draft.status)}</span>
@@ -588,20 +588,20 @@ function ExerciseDetail({
       <p><strong>Output:</strong> {exercise.outputFormat}</p>
       <h4>Constraints</h4>
       <ul>{exercise.constraints.map((c) => <li key={c}>{c}</li>)}</ul>
-      <div className="sd-sample-grid">
+      <div className="study-sample-grid">
         <div>
           <h4>Sample input</h4>
-          <pre className="sd-code-block">{exercise.sampleInput}</pre>
+          <pre className="study-code-block">{exercise.sampleInput}</pre>
         </div>
         <div>
           <h4>Sample output</h4>
-          <pre className="sd-code-block">{exercise.sampleOutput}</pre>
+          <pre className="study-code-block">{exercise.sampleOutput}</pre>
         </div>
       </div>
       {exercise.hints.length > 0 && (
-        <div className="sd-hints">
+        <div className="study-hints">
           {exercise.hints.slice(0, hintsRevealed).map((h, i) => (
-            <p key={h} className="sd-callout">Hint {i + 1}: {h}</p>
+            <p key={h} className="study-callout">Hint {i + 1}: {h}</p>
           ))}
           {hintsRevealed < exercise.hints.length && (
             <button type="button" onClick={revealHint}>
@@ -610,8 +610,8 @@ function ExerciseDetail({
           )}
         </div>
       )}
-      <div className={fullscreen ? 'sd-editor-shell sd-editor-fullscreen' : 'sd-editor-shell'}>
-        <div className="sd-editor-toolbar">
+      <div className={fullscreen ? 'study-editor-shell study-editor-fullscreen' : 'study-editor-shell'}>
+        <div className="study-editor-toolbar">
           <label>
             Language{' '}
             <select
@@ -635,7 +635,7 @@ function ExerciseDetail({
               ))}
             </select>
           </label>
-          <span className="sd-editor-tools">
+          <span className="study-editor-tools">
             <button type="button" onClick={() => changeFont(-1)} aria-label="Decrease editor font size">A−</button>
             <span aria-label={`Editor font size ${fontSize} pixels`}>{fontSize}px</span>
             <button type="button" onClick={() => changeFont(1)} aria-label="Increase editor font size">A+</button>
@@ -648,11 +648,11 @@ function ExerciseDetail({
             </button>
           </span>
         </div>
-        <p className="sd-editor-label" id={`editor-label-${exercise.id}`}>
+        <p className="study-editor-label" id={`editor-label-${exercise.id}`}>
           Solution (whole program, stdin → stdout) · Ctrl/⌘+Enter submit ·
           Ctrl/⌘+&apos; run · Esc leaves editor
         </p>
-        <div className="sd-editor-resize">
+        <div className="study-editor-resize">
           <CodeEditor
             language={language}
             value={source}
@@ -664,7 +664,7 @@ function ExerciseDetail({
             ariaLabel={`Solution editor, ${language}`}
           />
         </div>
-        <label className="sd-run-stdin">
+        <label className="study-run-stdin">
           Run stdin (defaults to sample input){' '}
           <textarea
             value={stdin}
@@ -674,7 +674,7 @@ function ExerciseDetail({
             onChange={(e) => setCustomStdin(e.target.value)}
           />
         </label>
-        <div className="sd-unit-controls sd-judge-actions">
+        <div className="study-unit-controls study-judge-actions">
           <button
             type="button"
             disabled={busy}
@@ -691,7 +691,7 @@ function ExerciseDetail({
           </button>{' '}
           <button
             type="button"
-            className="sd-primary"
+            className="study-primary"
             disabled={busy}
             onClick={() => void runJudge('submit')}
           >
@@ -707,7 +707,7 @@ function ExerciseDetail({
           )}
         </div>
         {confirmReference && (
-          <p className="sd-callout" role="alertdialog" aria-label="Confirm reference reveal">
+          <p className="study-callout" role="alertdialog" aria-label="Confirm reference reveal">
             Reveal the reference solution? Try hints and another attempt
             first if you want the practice value.{' '}
             <button type="button" onClick={() => void revealReference()}>
@@ -719,7 +719,7 @@ function ExerciseDetail({
           </p>
         )}
         {busy && (
-          <div className="sd-judge-wait" role="status">
+          <div className="study-judge-wait" role="status">
             <p>
               {busyMode === 'submit'
                 ? 'Judging against hidden tests'
@@ -751,19 +751,19 @@ function ExerciseDetail({
           />
         )}
       </div>
-      {referenceError && <p role="alert" className="sd-alert">{referenceError}</p>}
+      {referenceError && <p role="alert" className="study-alert">{referenceError}</p>}
       {reference && (
-        <div className="sd-reference-solution">
+        <div className="study-reference-solution">
           <h4>Reference solution</h4>
           {reference.note && <p>{reference.note}</p>}
-          <div className="sd-unit-controls" role="tablist" aria-label="Reference language">
+          <div className="study-unit-controls" role="tablist" aria-label="Reference language">
             {(['python', 'cpp'] as const).map((tab) => (
               <button
                 key={tab}
                 type="button"
                 role="tab"
                 aria-selected={referenceTab === tab}
-                className={referenceTab === tab ? 'sd-primary' : undefined}
+                className={referenceTab === tab ? 'study-primary' : undefined}
                 onClick={() => setReferenceTab(tab)}
               >
                 {tab === 'python' ? 'Python' : 'C++'}
@@ -777,19 +777,19 @@ function ExerciseDetail({
         </div>
       )}
       {history.length === 0 ? (
-        <div className="sd-history">
+        <div className="study-history">
           <h4>Your submissions</h4>
           <p>No submissions yet for this exercise.</p>
         </div>
       ) : (
-        <div className="sd-history">
+        <div className="study-history">
           <h4>Your submissions</h4>
-          <ul className="sd-history-list">
+          <ul className="study-history-list">
             {history.slice(0, 20).map((s) => (
               <li key={s.id}>
                 <button
                   type="button"
-                  className="sd-history-item"
+                  className="study-history-item"
                   aria-expanded={submissionDetail?.id === s.id}
                   onClick={() => void openSubmission(s.id)}
                 >
@@ -801,16 +801,16 @@ function ExerciseDetail({
               </li>
             ))}
           </ul>
-          {detailError && <p role="alert" className="sd-alert">{detailError}</p>}
+          {detailError && <p role="alert" className="study-alert">{detailError}</p>}
           {submissionDetail && (
-            <div className="sd-history-detail">
+            <div className="study-history-detail">
               <h5>
                 Submission {submissionDetail.created_at.slice(0, 16).replace('T', ' ')}{' '}
                 · {submissionDetail.language} · {submissionDetail.verdict} ·{' '}
                 {submissionDetail.tests_passed}/{submissionDetail.tests_total} ·{' '}
                 {submissionDetail.runtime_ms} ms
               </h5>
-              <div className="sd-unit-controls">
+              <div className="study-unit-controls">
                 <button type="button" onClick={() => void copyDetail()}>
                   {copiedDetail ? 'Copied ✓' : 'Copy source'}
                 </button>{' '}
@@ -837,7 +837,7 @@ function ExerciseDetail({
                       ? ` and switch to ${submissionDetail.language}`
                       : ''}
                     ?{' '}
-                    <button type="button" className="sd-primary" onClick={restoreSubmission}>
+                    <button type="button" className="study-primary" onClick={restoreSubmission}>
                       Yes, restore
                     </button>{' '}
                     <button type="button" onClick={() => setConfirmRestore(false)}>
@@ -847,7 +847,7 @@ function ExerciseDetail({
                 )}
               </div>
               {submissionDetail.sourceTruncated && (
-                <p className="sd-notice">Source truncated for display.</p>
+                <p className="study-notice">Source truncated for display.</p>
               )}
               <ReferenceCode
                 language={
@@ -891,7 +891,7 @@ function ExerciseDetail({
 
 function DiffTokens({ text, changed }: { text: string; changed: boolean }) {
   return (
-    <span className={changed ? 'sd-diff-changed' : undefined}>{text} </span>
+    <span className={changed ? 'study-diff-changed' : undefined}>{text} </span>
   )
 }
 
@@ -911,7 +911,7 @@ function JudgeResultView({
   const snapshot = `snapshot ${result.snapshotHash} · ${result.snapshotLanguage}`
   if (result.error) {
     return (
-      <div role="status" className="sd-verdict sd-verdict-failed">
+      <div role="status" className="study-verdict study-verdict-failed">
         <p><strong>✗ {result.code ?? 'judge-error'}</strong> — {snapshot}</p>
         <p>{result.error}</p>
         {onRetry && result.code !== 'cancelled' && (
@@ -924,14 +924,14 @@ function JudgeResultView({
     return (
       <div
         role="status"
-        className={`sd-verdict ${result.ok ? 'sd-verdict-accepted' : 'sd-verdict-failed'}`}
+        className={`study-verdict ${result.ok ? 'study-verdict-accepted' : 'study-verdict-failed'}`}
       >
         <p>
           <strong>{result.ok ? '✓ Compiles' : '✗ Compile error'}</strong> —{' '}
           {result.runtimeMs} ms · {snapshot}
         </p>
         {result.compileOutput && (
-          <pre className="sd-code-block">{result.compileOutput}</pre>
+          <pre className="study-code-block">{result.compileOutput}</pre>
         )}
       </div>
     )
@@ -941,7 +941,7 @@ function JudgeResultView({
     return (
       <div
         role="status"
-        className={`sd-verdict ${ok ? 'sd-verdict-accepted' : 'sd-verdict-failed'}`}
+        className={`study-verdict ${ok ? 'study-verdict-accepted' : 'study-verdict-failed'}`}
       >
         <p>
           <strong>{ok ? '✓ Ran' : `✗ ${result.status}`}</strong> —{' '}
@@ -951,15 +951,15 @@ function JudgeResultView({
         {result.compileOutput && (
           <>
             <h5>Compiler diagnostics</h5>
-            <pre className="sd-code-block">{result.compileOutput}</pre>
+            <pre className="study-code-block">{result.compileOutput}</pre>
           </>
         )}
         <h5>stdout{result.stdoutTruncated ? ' (truncated)' : ''}</h5>
-        <pre className="sd-code-block">{result.stdout || '(empty)'}</pre>
+        <pre className="study-code-block">{result.stdout || '(empty)'}</pre>
         {result.stderr && (
           <>
             <h5>stderr{result.stderrTruncated ? ' (truncated)' : ''}</h5>
-            <pre className="sd-code-block">{result.stderr}</pre>
+            <pre className="study-code-block">{result.stderr}</pre>
           </>
         )}
       </div>
@@ -975,7 +975,7 @@ function JudgeResultView({
       ref={verdictRef}
       tabIndex={-1}
       role="status"
-      className={`sd-verdict ${accepted ? 'sd-verdict-accepted' : 'sd-verdict-failed'}`}
+      className={`study-verdict ${accepted ? 'study-verdict-accepted' : 'study-verdict-failed'}`}
     >
       <p>
         <strong>{accepted ? '✓ Accepted' : `✗ ${result.verdict}`}</strong> —{' '}
@@ -985,21 +985,21 @@ function JudgeResultView({
       {result.compileOutput && (
         <>
           <h5>Compiler diagnostics</h5>
-          <pre className="sd-code-block">{result.compileOutput}</pre>
+          <pre className="study-code-block">{result.compileOutput}</pre>
         </>
       )}
       {failure && diff && (
-        <div className="sd-first-failure">
+        <div className="study-first-failure">
           <h5>
             First failing test (#{failure.index + 1}) — disclosed for
             debugging; remaining tests stay hidden
           </h5>
           <p>Input{failure.stdinTruncated ? ' (truncated)' : ''}</p>
-          <pre className="sd-code-block">{failure.stdin || '(empty)'}</pre>
-          <div className="sd-sample-grid">
+          <pre className="study-code-block">{failure.stdin || '(empty)'}</pre>
+          <div className="study-sample-grid">
             <div>
               <p>Expected{failure.expectedTruncated ? ' (truncated)' : ''}</p>
-              <pre className="sd-code-block sd-diff-block">
+              <pre className="study-code-block study-diff-block">
                 {diff.expected.map((t, i) => (
                   <DiffTokens key={i} text={t.text} changed={t.changed} />
                 ))}
@@ -1008,7 +1008,7 @@ function JudgeResultView({
             </div>
             <div>
               <p>Your output{failure.actualTruncated ? ' (truncated)' : ''}</p>
-              <pre className="sd-code-block sd-diff-block">
+              <pre className="study-code-block study-diff-block">
                 {diff.actual.map((t, i) => (
                   <DiffTokens key={i} text={t.text} changed={t.changed} />
                 ))}
@@ -1016,14 +1016,14 @@ function JudgeResultView({
               </pre>
             </div>
           </div>
-          <p className="sd-diff-note">
+          <p className="study-diff-note">
             Highlighted tokens differ (comparison is whitespace-insensitive).
             {diff.capped && ' Diff capped for large output.'}
           </p>
         </div>
       )}
       {result.results && result.results.length > 0 && (
-        <ul className="sd-verdict-tests">
+        <ul className="study-verdict-tests">
           {result.results.map((r) => (
             <li key={r.index}>
               Test {r.index + 1}: {r.verdict} · {r.runtimeMs} ms
@@ -1045,10 +1045,10 @@ function JudgeResultView({
 
 function Reference() {
   return (
-    <section className="sd-section sd-reference">
+    <section className="study-section study-reference">
       <h2>Reference</h2>
       <h3>Growth-rate order (asymptotic)</h3>
-      <p className="sd-code-block">
+      <p className="study-code-block">
         1 &lt; log n &lt; √n &lt; n &lt; n log n &lt; n² &lt; n³ &lt; 2ⁿ &lt; n!
       </p>
       <p>

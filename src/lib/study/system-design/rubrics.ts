@@ -36,7 +36,7 @@ const RFC8446 = s('RFC 8446: The Transport Layer Security (TLS) Protocol Version
 const OWASP_PW = s('Password Storage Cheat Sheet (OWASP)', 'https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html', 'official guidance')
 const GOF = s('Design Patterns: Elements of Reusable Object-Oriented Software (Gamma et al., Addison-Wesley)', 'https://www.pearson.com/en-us/subject-catalog/p/design-patterns-elements-of-reusable-object-oriented-software/P200000009480/9780201633610', 'canonical textbook')
 
-export const SD_RUBRICS: PromptRubric[] = [
+export const SYSTEM_DESIGN_RUBRICS: PromptRubric[] = [
   {
     promptId: 'pastebin', totalPoints: 100,
     criteria: [
@@ -117,7 +117,7 @@ export const SD_RUBRICS: PromptRubric[] = [
     ],
   },
 ]
-SD_RUBRICS.push(
+SYSTEM_DESIGN_RUBRICS.push(
   {
     promptId: 'mint', totalPoints: 100,
     criteria: [
@@ -222,7 +222,7 @@ SD_RUBRICS.push(
     sources: [DATAFLOW, KAFKA, ddia('Ch. 11–12')],
   },
 )
-SD_RUBRICS.push(
+SYSTEM_DESIGN_RUBRICS.push(
   {
     promptId: 'scaling-aws', totalPoints: 100,
     criteria: [
@@ -334,7 +334,7 @@ SD_RUBRICS.push(
     sources: [GOF],
   },
 )
-SD_RUBRICS.push(
+SYSTEM_DESIGN_RUBRICS.push(
   {
     promptId: 'oo-chat', totalPoints: 100,
     criteria: [
@@ -448,7 +448,7 @@ SD_RUBRICS.push(
     ],
   },
 )
-SD_RUBRICS.push(
+SYSTEM_DESIGN_RUBRICS.push(
   {
     promptId: 'beyond-video', totalPoints: 100,
     criteria: [

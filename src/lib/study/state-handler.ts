@@ -1,7 +1,7 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
 import { resolveStudyUser } from '@/lib/study/identity'
 import { isStudySection, type StudySection } from '@/lib/study/types'
-import { SD_RUBRICS } from '@/lib/system-design/rubrics'
+import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
 
 /**
  * Section-scoped study state for the /study hub.
@@ -9,7 +9,7 @@ import { SD_RUBRICS } from '@/lib/system-design/rubrics'
  * shared settings/activity; POST applies one action for a section.
  * Auth/identity: resolveStudyUser — every query is scoped to that
  * user_id and a validated section; the client never sends a user id.
- * Settings keys: legacy unprefixed keys belong to System Design,
+ * Settings keys are section-prefixed ('system-design.*', 'dsa.*');
  * 'dsa.*' keys to DSA (migration 0007 notes). Activity/streak shared.
  * Without a database binding: 503 + explicit error (repo convention).
  */
@@ -37,7 +37,7 @@ export async function touchActivity(
   const day = new Date().toISOString().slice(0, 10)
   await db
     .prepare(
-      `INSERT INTO sd_activity (user_id, day, count) VALUES (?1, ?2, 1)
+      `INSERT INTO study_activity (user_id, day, count) VALUES (?1, ?2, 1)
        ON CONFLICT(user_id, day) DO UPDATE SET count = count + 1`,
     )
     .bind(userId, day)
@@ -76,21 +76,21 @@ export async function handleStateGet(
         db
           .prepare(
             `SELECT topic_id, status, confidence, bookmark, note, updated_at
-             FROM sd_topic_progress WHERE user_id = ?1 AND section = ?2`,
+             FROM study_topic_progress WHERE user_id = ?1 AND section = ?2`,
           )
           .bind(uid, section)
           .all(),
         db
           .prepare(
             `SELECT card_id, ease, interval_days, repetitions, due_at, updated_at
-             FROM sd_card_state WHERE user_id = ?1 AND section = ?2`,
+             FROM study_card_state WHERE user_id = ?1 AND section = ?2`,
           )
           .bind(uid, section)
           .all(),
         db
           .prepare(
             `SELECT id, scope, score, total, created_at
-             FROM sd_quiz_attempts WHERE user_id = ?1 AND section = ?2
+             FROM study_quiz_attempts WHERE user_id = ?1 AND section = ?2
              ORDER BY id DESC LIMIT 50`,
           )
           .bind(uid, section)
@@ -98,18 +98,18 @@ export async function handleStateGet(
         db
           .prepare(
             `SELECT id, question_id, notes, rating, duration_sec, created_at
-             FROM sd_practice_sessions WHERE user_id = ?1 AND section = ?2
+             FROM study_practice_sessions WHERE user_id = ?1 AND section = ?2
              ORDER BY id DESC LIMIT 50`,
           )
           .bind(uid, section)
           .all(),
         db
-          .prepare('SELECT key, value FROM sd_settings WHERE user_id = ?1')
+          .prepare('SELECT key, value FROM study_settings WHERE user_id = ?1')
           .bind(uid)
           .all(),
         db
           .prepare(
-            `SELECT day, count FROM sd_activity WHERE user_id = ?1
+            `SELECT day, count FROM study_activity WHERE user_id = ?1
              ORDER BY day DESC LIMIT 60`,
           )
           .bind(uid)
@@ -129,7 +129,7 @@ export async function handleStateGet(
           ? db
               .prepare(
                 `SELECT id, prompt_id, score, total_points, duration_sec, created_at
-                 FROM sd_rubric_attempts WHERE user_id = ?1
+                 FROM study_rubric_attempts WHERE user_id = ?1
                  ORDER BY id DESC LIMIT 50`,
               )
               .bind(uid)
@@ -202,7 +202,7 @@ export async function handleStatePost(
         if (!topicId) break
         await db
           .prepare(
-            `INSERT INTO sd_topic_progress
+            `INSERT INTO study_topic_progress
                (user_id, section, topic_id, status, confidence, bookmark, note, updated_at)
              VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)
              ON CONFLICT(user_id, section, topic_id) DO UPDATE SET
@@ -230,7 +230,7 @@ export async function handleStatePost(
         if (!cardId) break
         await db
           .prepare(
-            `INSERT INTO sd_card_state
+            `INSERT INTO study_card_state
                (user_id, section, card_id, ease, interval_days, repetitions, due_at, updated_at)
              VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)
              ON CONFLICT(user_id, section, card_id) DO UPDATE SET
@@ -259,7 +259,7 @@ export async function handleStatePost(
         if (!cardId) break
         await db
           .prepare(
-            'DELETE FROM sd_card_state WHERE user_id = ?1 AND section = ?2 AND card_id = ?3',
+            'DELETE FROM study_card_state WHERE user_id = ?1 AND section = ?2 AND card_id = ?3',
           )
           .bind(uid, section, cardId)
           .run()
@@ -268,7 +268,7 @@ export async function handleStatePost(
       case 'recordQuiz': {
         await db
           .prepare(
-            `INSERT INTO sd_quiz_attempts
+            `INSERT INTO study_quiz_attempts
                (user_id, section, scope, score, total, created_at)
              VALUES (?1, ?2, ?3, ?4, ?5, ?6)`,
           )
@@ -288,7 +288,7 @@ export async function handleStatePost(
         if (!questionId) break
         await db
           .prepare(
-            `INSERT INTO sd_practice_sessions
+            `INSERT INTO study_practice_sessions
                (user_id, section, question_id, notes, rating, duration_sec, created_at)
              VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)`,
           )
@@ -312,7 +312,7 @@ export async function handleStatePost(
           )
         }
         const promptId = str(body.promptId, 200)
-        const rubric = SD_RUBRICS.find((r) => r.promptId === promptId)
+        const rubric = SYSTEM_DESIGN_RUBRICS.find((r) => r.promptId === promptId)
         if (!rubric) {
           return Response.json({ error: 'unknown prompt' }, { status: 400 })
         }
@@ -336,7 +336,7 @@ export async function handleStatePost(
             : '{}'
         await db
           .prepare(
-            `INSERT INTO sd_rubric_attempts
+            `INSERT INTO study_rubric_attempts
                (user_id, prompt_id, answers, checked_criteria, score,
                 total_points, duration_sec, created_at)
              VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)`,
@@ -359,7 +359,7 @@ export async function handleStatePost(
         if (!key) break
         await db
           .prepare(
-            `INSERT INTO sd_settings (user_id, key, value) VALUES (?1, ?2, ?3)
+            `INSERT INTO study_settings (user_id, key, value) VALUES (?1, ?2, ?3)
              ON CONFLICT(user_id, key) DO UPDATE SET value = excluded.value`,
           )
           .bind(uid, key, str(body.value, 1000))
@@ -371,22 +371,22 @@ export async function handleStatePost(
         const statements = [
           db
             .prepare(
-              'DELETE FROM sd_topic_progress WHERE user_id = ?1 AND section = ?2',
+              'DELETE FROM study_topic_progress WHERE user_id = ?1 AND section = ?2',
             )
             .bind(uid, section),
           db
             .prepare(
-              'DELETE FROM sd_card_state WHERE user_id = ?1 AND section = ?2',
+              'DELETE FROM study_card_state WHERE user_id = ?1 AND section = ?2',
             )
             .bind(uid, section),
           db
             .prepare(
-              'DELETE FROM sd_quiz_attempts WHERE user_id = ?1 AND section = ?2',
+              'DELETE FROM study_quiz_attempts WHERE user_id = ?1 AND section = ?2',
             )
             .bind(uid, section),
           db
             .prepare(
-              'DELETE FROM sd_practice_sessions WHERE user_id = ?1 AND section = ?2',
+              'DELETE FROM study_practice_sessions WHERE user_id = ?1 AND section = ?2',
             )
             .bind(uid, section),
         ]
@@ -399,7 +399,7 @@ export async function handleStatePost(
         } else {
           statements.push(
             db
-              .prepare('DELETE FROM sd_rubric_attempts WHERE user_id = ?1')
+              .prepare('DELETE FROM study_rubric_attempts WHERE user_id = ?1')
               .bind(uid),
           )
         }
@@ -416,7 +416,7 @@ export async function handleStatePost(
           } else {
             await db
               .prepare(
-                "DELETE FROM study_drafts WHERE user_id = ?1 AND (kind = 'sd-rubric' OR (kind = 'unit-note' AND item_id LIKE 'system-design:%'))",
+                "DELETE FROM study_drafts WHERE user_id = ?1 AND (kind = 'system-design-rubric' OR (kind = 'unit-note' AND item_id LIKE 'system-design:%'))",
               )
               .bind(uid)
               .run()

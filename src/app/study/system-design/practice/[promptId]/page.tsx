@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
-import { SdProblem } from '@/components/Study/SystemDesignSection'
-import { PRACTICE } from '@/lib/system-design/content'
+import { SystemDesignProblem } from '@/components/Study/SystemDesignSection'
+import { PRACTICE } from '@/lib/study/system-design/content'
 import { SITE_NAME } from '@/lib/site'
 
 export const dynamic = 'force-dynamic'
@@ -23,7 +23,7 @@ export async function generateMetadata({
   }
 }
 
-export default async function SdProblemPage({
+export default async function SystemDesignProblemPage({
   params,
 }: {
   params: Promise<{ promptId: string }>
@@ -41,7 +41,7 @@ export default async function SdProblemPage({
         </p>
       }
     >
-      <SdProblem promptId={promptId} />
+      <SystemDesignProblem promptId={promptId} />
     </StudyGate>
   )
 }

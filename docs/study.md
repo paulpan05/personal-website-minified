@@ -17,10 +17,6 @@ Two vetted-source sections behind one Access gate:
   stdin/stdout coding exercises judged server-side** (C++, Java, Python,
   Go, JavaScript; hidden tests never reach the client).
 
-`/system-design` redirects to `/study/system-design`;
-`/api/system-design/state` remains as a legacy alias of
-`/api/study/state?section=system-design`.
-
 Lecture videos (generated narrated slides, short + deep-dive per unit)
 are hosted privately in R2 and played in the unit Learn view; units
 without an uploaded lecture render an explicit empty state. See
@@ -28,16 +24,16 @@ without an uploaded lecture render an explicit empty state. See
 
 ## Content and data layout
 
-- SD content: `src/lib/system-design/content.ts`, rubrics:
-  `src/lib/system-design/rubrics.ts`.
+- System Design content: `src/lib/study/system-design/content.ts`, rubrics:
+  `src/lib/study/system-design/rubrics.ts`.
 - DSA content (public): `src/lib/dsa/content.ts`. Hidden tests +
   reference solutions (server-only): `src/lib/dsa/exercises-server.ts`,
   imported exclusively by the judge API route.
 - Shared types/identity/access: `src/lib/study/`.
-- Progress in D1 (`personal-website`, binding `DB`): `sd_*` tables
+- Progress in D1 (`personal-website`, binding `DB`): `study_*` tables
   partitioned by `(user_id, section)` since migration `0007`;
-  `judge_submissions` and `sd_rubric_attempts` hold judged attempts.
-  Settings keys: legacy unprefixed = System Design, `dsa.*` = DSA.
+  `judge_submissions` and `study_rubric_attempts` hold judged attempts.
+  Settings keys: `system-design.*` = System Design, `dsa.*` = DSA.
   Activity/streak is shared across sections. Reset is section-scoped.
 
 ## Privacy model (read before deploying)
@@ -56,7 +52,6 @@ One Access application (Allow: owner email) must cover, on **both**
 
 - `study` (covers `/study`, `/study/system-design`, `/study/dsa`)
 - `api/study` (covers `/api/study/state`, `/api/study/judge`)
-- keep `system-design` + `api/system-design` for the legacy redirect/API
 
 All paths must share one AUD tag matching `CF_ACCESS_AUD` in
 `wrangler.jsonc` vars, or tokens issued for one path will be rejected by
@@ -114,10 +109,10 @@ toolchains or the built container).
 ## Multi-user model
 
 Progress is partitioned by `user_id` (migration `0006`) and `section`
-(migration `0007`). `sd_users(id, email, created_at)`: `id` is a stable
+(migration `0007`). `study_users(id, email, created_at)`: `id` is a stable
 opaque UUID, never the email. The single auth-to-data seam is
 `resolveStudyUser()` in `src/lib/study/identity.ts`: verified Access JWT
-email (normalized; no email claim fails closed) → provisioned `sd_users`
+email (normalized; no email claim fails closed) → provisioned `study_users`
 row → `userId` every query is scoped to. The client never sends a user
 id. Dev bypass resolves to `dev@localhost`.
 
@@ -139,7 +134,7 @@ history of this doc for the detailed swap plan.
    reads and append-only inserts during the window, old upserts answer
    503 (conflict target changed), nothing is lost.
 4. Merge/deploy the site immediately after. Verify signed-in on both
-   domains: SD progress intact, DSA starts empty, one judged submission
+   domains: System Design progress intact, DSA starts empty, one judged submission
    round-trips, one rubric attempt saves.
 
 Preview note: previews share the production D1 and call the production
@@ -151,7 +146,7 @@ sign-in, or accept the signed-out preview checks only.
 ### 0008 (study drafts) — forgiving order
 
 Additive `study_drafts` table for autosaved in-progress work (DSA code
-per exercise+language, SD rubric answers, unit notes; localStorage
+per exercise+language, System Design rubric answers, unit notes; localStorage
 mirror, newest wins). Apply before or after deploying the routes +
 drafts code: until the table exists `/api/study/drafts` answers 503
 and the client keeps localStorage-only drafts with a visible
@@ -160,12 +155,24 @@ Per-problem routes (`/study/dsa/practice/[exerciseId]`,
 `/study/system-design/practice/[promptId]`) sit under the existing
 `study` Access path — no Access change needed.
 
+### 0009 (legacy naming removal) — run back to back
+
+Renames `sd_*` tables to `study_*`, owner id to `owner`, unprefixed
+settings keys to `system-design.*`, draft kind to
+`system-design-rubric`. Apply migration and deploy matching code back
+to back (study APIs 503 in between, no data loss). Lecture R2 keys
+move to `lectures/<section>/<unit>/...` via
+`scripts/move-lecture-r2-keys.py`: copy first, deploy, verify, then
+delete-old. Rollback: D1 Time Travel + previous code; R2 old keys
+remain until delete-old runs.
+
 ### Earlier migrations
 
-`0005` created the SD tables; `0006` partitioned by user with a manual
-owner-email backfill on the `legacy-owner` placeholder row (done
-2026-12-20; the owner's email is not in this public repo). Details in
-the migration file headers.
+`0005` created the original tables; `0006` partitioned by user;
+`0009` renamed all legacy schema naming (`sd_*` tables, unprefixed
+settings keys, placeholder owner id) to current names. Details in the
+migration file headers. Migration filenames keep their historical
+names because D1 records applied migrations by filename.
 
 ## Lecture hosting
 
@@ -183,12 +190,12 @@ validates the path, and streams from R2 with HTTP Range support
 Object key layout (six files per unit):
 
 ```
-<system-design|dsa>/<unit-id>/short.mp4
-<system-design|dsa>/<unit-id>/deep.mp4
-<system-design|dsa>/<unit-id>/short.vtt          (captions)
-<system-design|dsa>/<unit-id>/deep.vtt
-<system-design|dsa>/<unit-id>/short-transcript.md
-<system-design|dsa>/<unit-id>/deep-transcript.md
+lectures/<system-design|dsa>/<unit-id>/short.mp4
+lectures/<system-design|dsa>/<unit-id>/deep.mp4
+lectures/<system-design|dsa>/<unit-id>/short.vtt          (captions)
+lectures/<system-design|dsa>/<unit-id>/deep.vtt
+lectures/<system-design|dsa>/<unit-id>/short-transcript.md
+lectures/<system-design|dsa>/<unit-id>/deep-transcript.md
 ```
 
 Which units have lectures is declared in `src/lib/study/lectures.ts`
@@ -264,8 +271,8 @@ directly and point a local binding at it.
 ## Setup status
 
 - 2026-12-20: Zero Trust Free active (team `paulpan`), Access app
-  covering `system-design` + `api/system-design` on both domains
-  (owner email only), vars pinned in `wrangler.jsonc`, `sd_*` tables in
+  covering `study` + `api/study` on both domains
+  (owner email only), vars pinned in `wrangler.jsonc`, `study_*` tables in
   `personal-website` D1 (`d1_migrations` records `0005`/`0006`), PRs
   #1–#5 merged/deployed, signed-out verified on both domains.
 - Study hub + DSA + judge: code on `feat/study-hub-dsa`; dashboard steps

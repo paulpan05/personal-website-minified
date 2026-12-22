@@ -96,7 +96,7 @@ export interface StudySectionProps {
   units: StudyUnit[]
   cards: Flashcard[]
   quiz: QuizQuestion[]
-  /** Settings key prefix: '' for System Design (legacy keys), 'dsa.' for DSA. */
+  /** Settings key prefix: 'system-design.' or 'dsa.'. */
   settingsPrefix: string
   normalPlanLabel: string
   acceleratedPlanLabel: string
@@ -254,9 +254,9 @@ export default function StudySection(props: StudySectionProps) {
 
   if (error && !state) {
     return (
-      <div className="sd-study">
-        <p role="alert" className="sd-alert">Progress unavailable: {error}</p>
-        <p className="sd-notice">
+      <div className="study-study">
+        <p role="alert" className="study-alert">Progress unavailable: {error}</p>
+        <p className="study-notice">
           No progress is shown rather than fabricated. If you are signed
           in and this persists, the study database may be unavailable —
           your saved progress is unaffected.
@@ -266,9 +266,9 @@ export default function StudySection(props: StudySectionProps) {
   }
   if (!state)
     return (
-      <div className="sd-study" aria-busy="true">
-        <p className="sd-loading">Loading your study progress…</p>
-        <div className="sd-skeleton" aria-hidden="true">
+      <div className="study-study" aria-busy="true">
+        <p className="study-loading">Loading your study progress…</p>
+        <div className="study-skeleton" aria-hidden="true">
           <span /><span /><span />
         </div>
       </div>
@@ -286,8 +286,8 @@ export default function StudySection(props: StudySectionProps) {
   const activeExtra = tabs.find((t) => t.id === tab)
 
   return (
-    <div className="sd-study">
-      {error ? <p role="alert" className="sd-alert">{error}</p> : null}
+    <div className="study-study">
+      {error ? <p role="alert" className="study-alert">{error}</p> : null}
       <PlanBar
         plan={plan}
         normalPlanLabel={props.normalPlanLabel}
@@ -304,15 +304,15 @@ export default function StudySection(props: StudySectionProps) {
         }
       />
 
-      <div className="sd-tabs" role="tablist" aria-label="Study sections">
+      <div className="study-tabs" role="tablist" aria-label="Study sections">
         {tabs.map((t) => (
           <button
             key={t.id}
             type="button"
             role="tab"
-            id={`sd-tab-${t.id}`}
+            id={`study-tab-${t.id}`}
             aria-selected={tab === t.id}
-            aria-controls={`sd-panel-${t.id}`}
+            aria-controls={`study-panel-${t.id}`}
             className={tab === t.id ? 'active' : undefined}
             onClick={() => setTab(t.id)}
           >
@@ -323,17 +323,17 @@ export default function StudySection(props: StudySectionProps) {
       </div>
 
       {tab === 'today' && (
-        <section className="sd-section" role="tabpanel" id="sd-panel-today" aria-labelledby="sd-tab-today">
+        <section className="study-section" role="tabpanel" id="study-panel-today" aria-labelledby="study-tab-today">
           <h2>Today&apos;s queue</h2>
-          <p className="sd-callout" role="status">
+          <p className="study-callout" role="status">
             {pace.status === 'complete'
               ? 'Plan complete — deferred units and reviews remain available.'
               : pace.status === 'no-start'
                 ? `Projected finish ${pace.projectedFinish} at ${weeklyHours}h/week. Set a plan start date above to get a pace signal.`
                 : `Week ${pace.weekNumber} · ${pace.status === 'behind' ? 'behind pace' : 'on track'} (${Math.abs(pace.deltaHours ?? 0).toFixed(1)}h ${pace.status === 'behind' ? 'behind' : 'ahead'}; ~${(pace.expectedHours ?? 0).toFixed(1)}h expected by now) · projected finish ${pace.projectedFinish}${targetDate ? pace.meetsTarget ? `, meets target ${targetDate}` : `, misses target ${targetDate}` : ''}.`}
           </p>
-          <ol className="sd-queue">
-            <li className="sd-queue-item">
+          <ol className="study-queue">
+            <li className="study-queue-item">
               <strong>Flashcards:</strong>{' '}
               {cardQueue.queue.length > 0 ? (
                 <>
@@ -344,7 +344,7 @@ export default function StudySection(props: StudySectionProps) {
                   {cardQueue.newHeldBack > 0
                     ? ` (${cardQueue.newHeldBack} new held by daily cap)`
                     : ''}{' '}
-                  <button type="button" className="sd-primary" onClick={() => setTab('cards')}>
+                  <button type="button" className="study-primary" onClick={() => setTab('cards')}>
                     Start cards
                   </button>
                 </>
@@ -353,19 +353,19 @@ export default function StudySection(props: StudySectionProps) {
               )}
             </li>
             {nextUnits.map((u) => (
-              <li key={u.id} className="sd-queue-item">
-                <button type="button" className="sd-unit-link" onClick={() => ctx.openUnit(u.id)}>
+              <li key={u.id} className="study-queue-item">
+                <button type="button" className="study-unit-link" onClick={() => ctx.openUnit(u.id)}>
                   {u.title}
                 </button>{' '}
-                <span className="sd-unit-meta">
+                <span className="study-unit-meta">
                   — week {u.normalWeek}, ~{u.hours}h. {u.reading}
                 </span>
               </li>
             ))}
             {nextPracticeItem && (
-              <li className="sd-queue-item">
+              <li className="study-queue-item">
                 <strong>Practice:</strong>{' '}
-                <Link className="sd-unit-link" href={nextPracticeItem.href}>
+                <Link className="study-unit-link" href={nextPracticeItem.href}>
                   {nextPracticeItem.label}
                 </Link>
               </li>
@@ -375,18 +375,18 @@ export default function StudySection(props: StudySectionProps) {
           {plan === 'accelerated' && (
             <>
               <h3>Deferred on Accelerated ({deferred.length})</h3>
-              <ul className="sd-deferred">{deferred.map((u) => <li key={u.id}>{u.title}</li>)}</ul>
+              <ul className="study-deferred">{deferred.map((u) => <li key={u.id}>{u.title}</li>)}</ul>
             </>
           )}
         </section>
       )}
 
       {tab === 'learn' && (
-        <section className="sd-section" role="tabpanel" id="sd-panel-learn" aria-labelledby="sd-tab-learn">
+        <section className="study-section" role="tabpanel" id="study-panel-learn" aria-labelledby="study-tab-learn">
           <h2>Learn — vetted spine</h2>
           {props.learnIntro}
-          <div className="sd-filters">
-            <label className="sd-search">
+          <div className="study-filters">
+            <label className="study-search">
               Search units{' '}
               <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="title, key point, pitfall…" />
             </label>
@@ -432,10 +432,10 @@ export default function StudySection(props: StudySectionProps) {
               return (
                 <article
                   key={u.id}
-                  className={`sd-unit${row?.status === 'done' ? ' sd-unit-done' : row?.status === 'in-progress' ? ' sd-unit-progress' : ''}${u.accelerated ? '' : ' sd-unit-deferred'}`}
+                  className={`study-unit${row?.status === 'done' ? ' study-unit-done' : row?.status === 'in-progress' ? ' study-unit-progress' : ''}${u.accelerated ? '' : ' study-unit-deferred'}`}
                 >
                   <h3>
-                    <span aria-hidden="true" className="sd-status-glyph">
+                    <span aria-hidden="true" className="study-status-glyph">
                       {row?.status === 'done' ? '✓' : row?.status === 'in-progress' ? '◐' : '○'}
                     </span>
                     <span className="sr-only">
@@ -443,14 +443,14 @@ export default function StudySection(props: StudySectionProps) {
                     </span>{' '}
                     <button
                       type="button"
-                      className="sd-unit-link"
+                      className="study-unit-link"
                       aria-expanded={open}
-                      aria-controls={`sd-unit-detail-${u.id}`}
+                      aria-controls={`study-unit-detail-${u.id}`}
                       onClick={() => setOpenUnitId(open ? null : u.id)}
                     >
                       {u.title}
                     </button>{' '}
-                    <small className="sd-unit-meta">
+                    <small className="study-unit-meta">
                       {u.module} · week {u.normalWeek} · ~{u.hours}h
                       {u.accelerated ? ' · in Accelerated' : ' · deferred on Accelerated'}
                       {row?.status === 'done' ? ' · done' : ''}
@@ -485,7 +485,7 @@ export default function StudySection(props: StudySectionProps) {
       )}
 
       {tab === 'cards' && (
-        <div role="tabpanel" id="sd-panel-cards" aria-labelledby="sd-tab-cards">
+        <div role="tabpanel" id="study-panel-cards" aria-labelledby="study-tab-cards">
           <Cards
             section={section}
             cards={cards}
@@ -505,7 +505,7 @@ export default function StudySection(props: StudySectionProps) {
         </div>
       )}
       {tab === 'quiz' && (
-        <div role="tabpanel" id="sd-panel-quiz" aria-labelledby="sd-tab-quiz">
+        <div role="tabpanel" id="study-panel-quiz" aria-labelledby="study-tab-quiz">
           <Quiz
             section={section}
             units={units}
@@ -520,12 +520,12 @@ export default function StudySection(props: StudySectionProps) {
         </div>
       )}
       {activeExtra && !['today', 'learn', 'cards', 'quiz'].includes(tab) ? (
-        <div role="tabpanel" id={`sd-panel-${tab}`} aria-labelledby={`sd-tab-${tab}`}>
+        <div role="tabpanel" id={`study-panel-${tab}`} aria-labelledby={`study-tab-${tab}`}>
           {activeExtra.render(ctx)}
         </div>
       ) : null}
 
-      <div className="sd-reset">
+      <div className="study-reset">
         <button
           type="button"
           onClick={() => {
@@ -543,7 +543,7 @@ export default function StudySection(props: StudySectionProps) {
         </button>{' '}
         <button
           type="button"
-          className="sd-danger"
+          className="study-danger"
           onClick={() => {
             if (window.confirm('Delete this section progress, notes, card state, quiz attempts, practice history, and drafts? Settings, streak/activity, and the other section survive. Export first if you want a backup.')) {
               void post({ type: 'resetProgress' })
@@ -553,7 +553,7 @@ export default function StudySection(props: StudySectionProps) {
           Reset this section&apos;s progress
         </button>
       </div>
-      <footer className="sd-footer">{props.footerNote}</footer>
+      <footer className="study-footer">{props.footerNote}</footer>
     </div>
   )
 }
@@ -621,7 +621,7 @@ function PlanBar({
     void save('plan', next)
   }
   return (
-    <div className="sd-plan" aria-label="Study plan">
+    <div className="study-plan" aria-label="Study plan">
       <label>
         Plan{' '}
         <select value={plan} onChange={(e) => onPlan(e.target.value)}>
@@ -657,14 +657,14 @@ function PlanBar({
         />
       </label>
       {hoursError && (
-        <span className="sd-inline-error" role="alert">{hoursError}</span>
+        <span className="study-inline-error" role="alert">{hoursError}</span>
       )}
       {savedNote && (
-        <span className="sd-saved-note" role="status">{savedNote}</span>
+        <span className="study-saved-note" role="status">{savedNote}</span>
       )}
-      <span className="sd-plan-stats">{stats}</span>
+      <span className="study-plan-stats">{stats}</span>
       <span
-        className="sd-progress"
+        className="study-progress"
         role="progressbar"
         aria-label="Plan progress"
         aria-valuemin={0}
@@ -672,7 +672,7 @@ function PlanBar({
         aria-valuenow={progressNow}
       >
         <span
-          className="sd-progress-fill"
+          className="study-progress-fill"
           style={{ width: `${progressMax ? (progressNow / progressMax) * 100 : 0}%` }}
         />
       </span>
@@ -750,14 +750,14 @@ function UnitDetail({
   const save = (patch: Record<string, unknown>) => onSave({ note, ...patch })
   const lectures = lecturesFor(section, unit.id)
   return (
-    <div className="sd-unit-detail" id={`sd-unit-detail-${unit.id}`}>
-      <p className="sd-reading"><strong>Assigned reading:</strong> {unit.reading}</p>
-      <div className="sd-video-slot">
+    <div className="study-unit-detail" id={`study-unit-detail-${unit.id}`}>
+      <p className="study-reading"><strong>Assigned reading:</strong> {unit.reading}</p>
+      <div className="study-video-slot">
         <h4>Lecture videos</h4>
         {lectures ? (
           <LecturePlayer section={section} unitId={unit.id} lectures={lectures} />
         ) : (
-          <p className="sd-video-empty">
+          <p className="study-video-empty">
             ◐ Generated narrated lectures (short + deep-dive) for this unit
             are not uploaded yet. The assigned reading below is the spine
             until then.
@@ -765,7 +765,7 @@ function UnitDetail({
         )}
       </div>
       {section === 'dsa' && libraryFamiliesForUnit(unit.id).length > 0 && (
-        <div className="sd-video-slot">
+        <div className="study-video-slot">
           <h4>Language library</h4>
           <ul>
             {libraryFamiliesForUnit(unit.id).map((family) => (
@@ -811,7 +811,7 @@ function UnitDetail({
           </li>
         ))}
       </ul>
-      <div className="sd-unit-controls">
+      <div className="study-unit-controls">
         <label>
           Status{' '}
           <select
@@ -838,18 +838,18 @@ function UnitDetail({
           Bookmark
         </label>
       </div>
-      <div className="sd-notes">
+      <div className="study-notes">
         <label>
           Notes{' '}
           <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={4} />
         </label>
-        <button type="button" className="sd-primary" onClick={() => void save({ note })}>Save note</button>{' '}
-        <span className="sd-draft-status" role="status">{draftStatusLabel(draft.status)}</span>
+        <button type="button" className="study-primary" onClick={() => void save({ note })}>Save note</button>{' '}
+        <span className="study-draft-status" role="status">{draftStatusLabel(draft.status)}</span>
       </div>
-      <nav className="sd-problem-nav" aria-label="Unit navigation">
+      <nav className="study-problem-nav" aria-label="Unit navigation">
         <span>
           {prevUnit && (
-            <button type="button" className="sd-unit-link" onClick={() => onOpenUnit(prevUnit.id)}>
+            <button type="button" className="study-unit-link" onClick={() => onOpenUnit(prevUnit.id)}>
               ← {prevUnit.title}
             </button>
           )}
@@ -859,7 +859,7 @@ function UnitDetail({
             <>
               <button
                 type="button"
-                className="sd-primary"
+                className="study-primary"
                 onClick={async () => {
                   await save({ status: 'done' })
                   onOpenUnit(nextUnit.id)
@@ -867,7 +867,7 @@ function UnitDetail({
               >
                 Mark done &amp; next
               </button>{' '}
-              <button type="button" className="sd-unit-link" onClick={() => onOpenUnit(nextUnit.id)}>
+              <button type="button" className="study-unit-link" onClick={() => onOpenUnit(nextUnit.id)}>
                 {nextUnit.title} →
               </button>
             </>
@@ -1044,7 +1044,7 @@ function Cards({
         ))}
         <option value={0}>No cap</option>
       </select>{' '}
-      <span className="sd-unit-meta">
+      <span className="study-unit-meta">
         (due reviews are never capped; cap applies next session)
       </span>
     </label>
@@ -1052,7 +1052,7 @@ function Cards({
 
   if (!card)
     return (
-      <section className="sd-section">
+      <section className="study-section">
         <h2>Cards</h2>
         <p role="status">
           {doneCount > 0
@@ -1063,7 +1063,7 @@ function Cards({
             ? `; ${queue.newHeldBack} new cards held by the daily cap.`
             : '.'}
         </p>
-        {syncError && <p role="alert" className="sd-alert">{syncError}</p>}
+        {syncError && <p role="alert" className="study-alert">{syncError}</p>}
         {lastGrade && (
           <button type="button" onClick={undo}>Undo last grade (u)</button>
         )}{' '}
@@ -1074,17 +1074,17 @@ function Cards({
       </section>
     )
   return (
-    <section className="sd-section">
+    <section className="study-section">
       <h2>
         Cards — {session.length} left this session ({queue.dueReviews}{' '}
         reviews, {queue.newIncluded} new
         {queue.newHeldBack > 0 ? `, ${queue.newHeldBack} new held by cap` : ''})
       </h2>
-      <p className="sd-card-session-meta" role="status">
+      <p className="study-card-session-meta" role="status">
         {doneCount}/{total} done · Space reveals, 1–4 grades, u undoes.
       </p>
       <span
-        className="sd-progress"
+        className="study-progress"
         role="progressbar"
         aria-label="Card session progress"
         aria-valuemin={0}
@@ -1092,27 +1092,27 @@ function Cards({
         aria-valuenow={doneCount}
       >
         <span
-          className="sd-progress-fill"
+          className="study-progress-fill"
           style={{ width: `${total ? (doneCount / total) * 100 : 0}%` }}
         />
       </span>
-      {syncError && <p role="alert" className="sd-alert">{syncError}</p>}
-      <div className="sd-flashcard">
-        <p className="sd-card-front"><strong>{card.front}</strong></p>
+      {syncError && <p role="alert" className="study-alert">{syncError}</p>}
+      <div className="study-flashcard">
+        <p className="study-card-front"><strong>{card.front}</strong></p>
         {revealed ? (
-          <p className="sd-card-back">{card.back}</p>
+          <p className="study-card-back">{card.back}</p>
         ) : (
-          <button type="button" className="sd-primary" onClick={() => setRevealed(true)}>
+          <button type="button" className="study-primary" onClick={() => setRevealed(true)}>
             Reveal answer (Space)
           </button>
         )}
       </div>
       {revealed && (
-        <div className="sd-grade-row">
-          <button type="button" className="sd-grade sd-grade-again" onClick={() => grade(0)}>1 Again</button>{' '}
-          <button type="button" className="sd-grade" onClick={() => grade(3)}>2 Hard</button>{' '}
-          <button type="button" className="sd-grade" onClick={() => grade(4)}>3 Good</button>{' '}
-          <button type="button" className="sd-grade sd-grade-easy" onClick={() => grade(5)}>4 Easy</button>
+        <div className="study-grade-row">
+          <button type="button" className="study-grade study-grade-again" onClick={() => grade(0)}>1 Again</button>{' '}
+          <button type="button" className="study-grade" onClick={() => grade(3)}>2 Hard</button>{' '}
+          <button type="button" className="study-grade" onClick={() => grade(4)}>3 Good</button>{' '}
+          <button type="button" className="study-grade study-grade-easy" onClick={() => grade(5)}>4 Easy</button>
         </div>
       )}
       {lastGrade && (
@@ -1232,9 +1232,9 @@ function Quiz({
     .map((a) => questions.find((item) => item.id === a.questionId))
     .filter((item): item is NonNullable<typeof item> => Boolean(item))
   return (
-    <section className="sd-section">
+    <section className="study-section">
       <h2>Quiz — {quiz.length} questions</h2>
-      <label className="sd-search">
+      <label className="study-search">
         Scope{' '}
         <select value={scope} onChange={(e) => restart(e.target.value)}>
           <option value="all">All units</option>
@@ -1243,7 +1243,7 @@ function Quiz({
       </label>
       {finished || !q ? (
         <>
-          <p className="sd-callout" role="status">
+          <p className="study-callout" role="status">
             Score {score}/{questions.length} ({scopeLabel}).{' '}
             {lastForScope
               ? `Last recorded for this scope: ${lastForScope.score}/${lastForScope.total}.`
@@ -1254,9 +1254,9 @@ function Quiz({
           {missed.length > 0 ? (
             <>
               <h3>Review missed questions ({missed.length})</h3>
-              <ol className="sd-queue">
+              <ol className="study-queue">
                 {missed.map((item) => (
-                  <li key={item.id} className="sd-queue-item">
+                  <li key={item.id} className="study-queue-item">
                     <strong>{item.question}</strong>
                     <br />
                     Correct: {item.options[item.correct]}. {item.explanation}
@@ -1267,21 +1267,21 @@ function Quiz({
           ) : (
             answers.length > 0 && <p>Nothing missed. ✓</p>
           )}
-          <button type="button" className="sd-primary" onClick={() => restart(scope)}>
+          <button type="button" className="study-primary" onClick={() => restart(scope)}>
             Retake (reshuffled)
           </button>
         </>
       ) : (
-        <div className="sd-quiz">
-          <p className="sd-quiz-question">
+        <div className="study-quiz">
+          <p className="study-quiz-question">
             Question {index + 1}/{questions.length}: <strong>{q.question}</strong>
           </p>
-          <div className="sd-quiz-options">
+          <div className="study-quiz-options">
             {q.options.map((option, i) => (
               <div key={`${option}-${i}`}>
                 <button
                   type="button"
-                  className={`sd-quiz-option${picked !== null && i === q.correct ? ' sd-option-correct' : picked === i ? ' sd-option-wrong' : ''}`}
+                  className={`study-quiz-option${picked !== null && i === q.correct ? ' study-option-correct' : picked === i ? ' study-option-wrong' : ''}`}
                   disabled={picked !== null}
                   onClick={() => {
                     setPicked(i)
@@ -1300,12 +1300,12 @@ function Quiz({
           </div>
           {picked !== null && (
             <>
-              <p className={picked === q.correct ? 'sd-feedback sd-feedback-correct' : 'sd-feedback sd-feedback-wrong'} role="status">
+              <p className={picked === q.correct ? 'study-feedback study-feedback-correct' : 'study-feedback study-feedback-wrong'} role="status">
                 {picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}
               </p>
               <button
                 type="button"
-                className="sd-primary"
+                className="study-primary"
                 disabled={recording}
                 onClick={async () => {
                   if (index + 1 >= questions.length) {
@@ -1327,7 +1327,7 @@ function Quiz({
               </button>
             </>
           )}
-          <p className="sd-unit-meta">
+          <p className="study-unit-meta">
             Progress auto-saves locally — leaving mid-quiz resumes here.
           </p>
         </div>

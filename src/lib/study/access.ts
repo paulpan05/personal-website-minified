@@ -1,13 +1,13 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
 
 /**
- * Cloudflare Access gate for /study/* and /api/study/* (legacy /system-design aliases included).
+ * Cloudflare Access gate for /study/* and /api/study/*.
  *
  * Production: fail closed. Both CF_ACCESS_TEAM_DOMAIN
  * (e.g. https://<team>.cloudflareaccess.com) and CF_ACCESS_AUD (the Access
  * application's Audience tag) must be configured as Worker variables, and
  * the request must carry a valid Cf-Access-Jwt-Assertion signed by that
- * team domain for that audience. See docs/system-design-study.md.
+ * team domain for that audience. See docs/study.md.
  *
  * Local development: set CF_ACCESS_DEV_BYPASS=1 in .dev.vars / shell env
  * AND run a non-production build (`next dev`). The bypass is ignored when

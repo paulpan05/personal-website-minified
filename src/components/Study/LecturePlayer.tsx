@@ -119,15 +119,15 @@ export function LecturePlayer({
     progress.positionSec < info.durationSec - RESUME_MIN_SEC
 
   return (
-    <div className="sd-lecture-player">
-      <div className="sd-lecture-controls">
-        <div className="sd-lecture-tiers" role="group" aria-label="Lecture tier">
+    <div className="study-lecture-player">
+      <div className="study-lecture-controls">
+        <div className="study-lecture-tiers" role="group" aria-label="Lecture tier">
           {tiers.map((t) => (
             <button
               key={t}
               type="button"
               aria-pressed={t === tier}
-              className={t === tier ? 'sd-lecture-tier is-active' : 'sd-lecture-tier'}
+              className={t === tier ? 'study-lecture-tier is-active' : 'study-lecture-tier'}
               onClick={() => {
                 recordPosition(true)
                 setResumeDismissed(false)
@@ -140,7 +140,7 @@ export function LecturePlayer({
             </button>
           ))}
         </div>
-        <label className="sd-lecture-speed">
+        <label className="study-lecture-speed">
           Speed{' '}
           <select
             value={speed}
@@ -160,7 +160,7 @@ export function LecturePlayer({
       </div>
 
       {showResume && (
-        <p className="sd-lecture-resume">
+        <p className="study-lecture-resume">
           <button type="button" onClick={() => seekTo(progress.positionSec)}>
             Resume at {formatLectureTime(progress.positionSec)}
           </button>{' '}
@@ -173,7 +173,7 @@ export function LecturePlayer({
       <video
         key={`${progressItemId ?? `${section}:${unitId}`}:${tier}`}
         ref={videoRef}
-        className="sd-lecture-video"
+        className="study-lecture-video"
         controls
         preload="metadata"
         src={urlFor(`${tier}.mp4`)}
@@ -196,7 +196,7 @@ export function LecturePlayer({
         />
       </video>
 
-      <p className="sd-lecture-meta">
+      <p className="study-lecture-meta">
         {progress.completed
           ? 'Watched ✓ · '
           : progress.positionSec >= RESUME_MIN_SEC
@@ -212,11 +212,11 @@ export function LecturePlayer({
       </p>
 
       {info.chapters && info.chapters.length > 0 && (
-        <ol className="sd-lecture-chapters">
+        <ol className="study-lecture-chapters">
           {info.chapters.map((chapter) => (
             <li key={`${chapter.atSec}-${chapter.title}`}>
               <button type="button" onClick={() => seekTo(chapter.atSec)}>
-                <span className="sd-lecture-chapter-time">
+                <span className="study-lecture-chapter-time">
                   {formatLectureTime(chapter.atSec)}
                 </span>{' '}
                 {chapter.title}

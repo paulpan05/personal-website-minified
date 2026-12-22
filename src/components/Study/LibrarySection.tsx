@@ -37,7 +37,7 @@ function unitTitle(unitId: string): string {
 
 function GuaranteeBadge({ guarantee }: { guarantee: string }) {
   return (
-    <span className={`sd-lib-guarantee is-${guarantee}`}>{guarantee}</span>
+    <span className={`study-lib-guarantee is-${guarantee}`}>{guarantee}</span>
   )
 }
 
@@ -46,8 +46,8 @@ function TableRows({ title, rows }: { title: string; rows: LibraryTableRow[] }) 
   return (
     <>
       <h5>{title}</h5>
-      <div className="sd-lib-table-wrap">
-        <table className="sd-lib-table">
+      <div className="study-lib-table-wrap">
+        <table className="study-lib-table">
           <thead>
             <tr>
               <th scope="col">Operation</th>
@@ -79,7 +79,7 @@ function TableRows({ title, rows }: { title: string; rows: LibraryTableRow[] }) 
 function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
   const { entry } = table
   return (
-    <div className="sd-lib-reference">
+    <div className="study-lib-reference">
       <h4>Reference — {entry.language}</h4>
       <p>
         <strong>Facility:</strong> <code>{entry.facility}</code>
@@ -91,8 +91,8 @@ function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
         ) : null}
       </p>
       <h5>Imports</h5>
-      <pre className="sd-lib-code">{entry.imports.join('\n')}</pre>
-      <p className="sd-unit-meta">{entry.versions}</p>
+      <pre className="study-lib-code">{entry.imports.join('\n')}</pre>
+      <p className="study-unit-meta">{entry.versions}</p>
       <TableRows title="Constructions" rows={entry.constructions} />
       <TableRows title="Calls" rows={entry.operations} />
       <TableRows title="Internals" rows={entry.internals} />
@@ -112,7 +112,7 @@ function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
           <li key={s}>{s}</li>
         ))}
       </ul>
-      <p className="sd-unit-meta">
+      <p className="study-unit-meta">
         Guarantee labels:{' '}
         {Object.entries(table.guaranteeLegend)
           .map(([k, v]) => `${k} = ${v}`)
@@ -120,7 +120,7 @@ function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
         .
       </p>
       {table.snippetVerification && (
-        <p className="sd-unit-meta">
+        <p className="study-unit-meta">
           Snippet verification: {table.snippetVerification}
         </p>
       )}
@@ -167,8 +167,8 @@ export default function LibrarySection() {
         : null
 
   const picker = (
-    <div className="sd-lib-picker" role="group" aria-label="Languages to show">
-      <span className="sd-unit-meta">Languages:</span>
+    <div className="study-lib-picker" role="group" aria-label="Languages to show">
+      <span className="study-unit-meta">Languages:</span>
       {LIBRARY_LANGUAGES.map((language) => (
         <button
           key={language}
@@ -176,8 +176,8 @@ export default function LibrarySection() {
           aria-pressed={languages.includes(language)}
           className={
             languages.includes(language)
-              ? 'sd-lecture-tier is-active'
-              : 'sd-lecture-tier'
+              ? 'study-lecture-tier is-active'
+              : 'study-lecture-tier'
           }
           onClick={() => toggleLanguage(language)}
         >
@@ -191,16 +191,16 @@ export default function LibrarySection() {
     const lectures = libraryLecturesFor(family.id, detailLanguage)
     const table = LIBRARY_TABLES[family.id]?.[detailLanguage]
     return (
-      <div className="sd-study">
+      <div className="study-study">
         {picker}
         <p>
           <Link href="/study/library">← All library families</Link>
         </p>
-        <article className="sd-lib-detail">
+        <article className="study-lib-detail">
           <h2>{family.title}</h2>
           <p>{family.blurb}</p>
           <div
-            className="sd-lib-picker"
+            className="study-lib-picker"
             role="group"
             aria-label="Language for this family"
           >
@@ -213,8 +213,8 @@ export default function LibrarySection() {
                   aria-pressed={language === detailLanguage}
                   className={
                     language === detailLanguage
-                      ? 'sd-lecture-tier is-active'
-                      : 'sd-lecture-tier'
+                      ? 'study-lecture-tier is-active'
+                      : 'study-lecture-tier'
                   }
                   onClick={() =>
                     router.push(
@@ -228,7 +228,7 @@ export default function LibrarySection() {
               )
             })}
           </div>
-          <div className="sd-video-slot">
+          <div className="study-video-slot">
             <h4>
               {LIBRARY_LANGUAGE_LABELS[detailLanguage]} lectures
             </h4>
@@ -243,7 +243,7 @@ export default function LibrarySection() {
                 progressItemId={`library:${family.id}:${detailLanguage}`}
               />
             ) : (
-              <p className="sd-video-empty">
+              <p className="study-video-empty">
                 ◐ {LIBRARY_LANGUAGE_LABELS[detailLanguage]} videos for this
                 family are still generating. No placeholder player — check
                 back after the next batch uploads.
@@ -253,7 +253,7 @@ export default function LibrarySection() {
           {table ? (
             <ReferenceTable table={table} />
           ) : (
-            <p className="sd-video-empty">
+            <p className="study-video-empty">
               ◐ Reference table for{' '}
               {LIBRARY_LANGUAGE_LABELS[detailLanguage]} arrives with its
               videos.
@@ -275,16 +275,16 @@ export default function LibrarySection() {
   }
 
   return (
-    <div className="sd-study">
+    <div className="study-study">
       {picker}
-      <div className="sd-hub-grid">
+      <div className="study-hub-grid">
         {LIBRARY_FAMILIES.map((fam) => (
-          <article className="sd-hub-card" key={fam.id}>
+          <article className="study-hub-card" key={fam.id}>
             <h2>
               <Link href={`/study/library?family=${fam.id}`}>{fam.title}</Link>
             </h2>
             <p>{fam.blurb}</p>
-            <ul className="sd-lib-availability">
+            <ul className="study-lib-availability">
               {languages.map((language) => {
                 const lectures = libraryLecturesFor(fam.id, language)
                 return (
@@ -295,19 +295,19 @@ export default function LibrarySection() {
                       {LIBRARY_LANGUAGE_LABELS[language]}
                     </Link>{' '}
                     {lectures ? (
-                      <span className="sd-unit-meta">
+                      <span className="study-unit-meta">
                         short {formatLectureTime(lectures.short?.durationSec ?? 0)}
                         {' · '}deep{' '}
                         {formatLectureTime(lectures.deep?.durationSec ?? 0)}
                       </span>
                     ) : (
-                      <span className="sd-unit-meta">generating</span>
+                      <span className="study-unit-meta">generating</span>
                     )}
                   </li>
                 )
               })}
             </ul>
-            <p className="sd-unit-meta">
+            <p className="study-unit-meta">
               Related:{' '}
               {fam.relatedUnits.map((unitId, i) => (
                 <span key={unitId}>

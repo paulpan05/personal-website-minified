@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
-import { CARDS, PRACTICE, QUIZ, UNITS } from "../src/lib/system-design/content";
-import { SD_RUBRICS } from "../src/lib/system-design/rubrics";
+import { CARDS, PRACTICE, QUIZ, UNITS } from "../src/lib/study/system-design/content";
+import { SYSTEM_DESIGN_RUBRICS } from "../src/lib/study/system-design/rubrics";
 import {
 	DSA_EXERCISES,
 	DSA_FLASHCARDS,
@@ -36,9 +36,9 @@ test("system design content integrity", () => {
 });
 
 test("every practice prompt has a complete rubric", () => {
-	expect(SD_RUBRICS.length).toBe(PRACTICE.length);
+	expect(SYSTEM_DESIGN_RUBRICS.length).toBe(PRACTICE.length);
 	for (const prompt of PRACTICE) {
-		const rubric = SD_RUBRICS.find((r) => r.promptId === prompt.id);
+		const rubric = SYSTEM_DESIGN_RUBRICS.find((r) => r.promptId === prompt.id);
 		expect(rubric, prompt.id).toBeTruthy();
 		if (!rubric) continue;
 		const sum = rubric.criteria.reduce((acc, c) => acc + c.points, 0);

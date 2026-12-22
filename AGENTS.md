@@ -72,11 +72,10 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
 - `/study` (hub), `/study/system-design`, `/study/dsa`, and
   `/api/study/*` are gated by Cloudflare Access (both domains, owner
   email only) and re-validated server-side (`src/lib/study/access.ts`,
-  fail-closed). `/system-design` redirects to `/study/system-design`;
-  `/api/system-design/state` is a legacy alias. Progress syncs in D1
-  (`sd_*` tables partitioned by user + section, migrations
-  `0005`/`0006`/`0007`; `src/lib/study/identity.ts` is the auth-to-data
-  seam). Full setup/rollout notes: `docs/system-design-study.md`.
+  fail-closed). Progress syncs in D1
+  (`study_*` tables partitioned by user + section, migrations
+  `0005`–`0009`; `src/lib/study/identity.ts` is the auth-to-data
+  seam). Full setup/rollout notes: `docs/study.md`.
 - DSA judging runs in a separate Worker (`judge-worker/`, name
   `study-judge`, Cloudflare Container, no public route) reached via the
   `JUDGE` service binding — deliberately NOT a Durable Object in this

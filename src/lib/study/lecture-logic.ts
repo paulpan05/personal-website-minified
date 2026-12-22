@@ -58,7 +58,7 @@ export function parseLectureKey(
     section,
     unitId,
     file: f,
-    key: `${section}/${unitId}/${f}`,
+    key: `lectures/${section}/${unitId}/${f}`,
     contentType: lectureContentType(f),
   }
 }

@@ -78,7 +78,7 @@ export interface ChecklistItem {
   note: string
 }
 
-/** Structured-answer sections for SD rubric judging, in interview order. */
+/** Structured-answer sections for System Design rubric judging, in interview order. */
 export const RUBRIC_SECTIONS = [
   'requirements',
   'estimates',

@@ -4,7 +4,7 @@
 // system: flat bordered cards, pill controls, semantic color only
 // (teal = done/trusted, amber = attention/deferred, red = error,
 // navy accent = primary). Palette/type only via tokens.
-.sd-page {
+.study-page {
   padding: $section-gap $gutter 3rem;
 
   > * {
@@ -49,13 +49,13 @@
   }
 
   // Primary control: solid accent pill.
-  button.sd-primary {
+  button.study-primary {
     background-color: $accent;
     border-color: $accent;
     color: $on-accent;
   }
 
-  button.sd-primary:hover:not(:disabled) {
+  button.study-primary:hover:not(:disabled) {
     background-color: $accent;
     color: $on-accent;
   }
@@ -92,7 +92,7 @@
 }
 
 // Page header: blueprint graph-paper panel, hairline border.
-.sd-header {
+.study-header {
   @include blueprint;
   border: 1px solid $border;
   border-radius: $radius;
@@ -109,7 +109,7 @@
 }
 
 // Sign-in-required / setup notice: tinted amber panel, borderless.
-.sd-notice {
+.study-notice {
   margin-top: $section-gap;
   background-color: $amber-bg;
   color: $amber;
@@ -119,10 +119,10 @@
   max-width: $column;
 }
 
-.sd-study {
+.study-study {
   margin-top: $section-gap;
 
-  .sd-alert {
+  .study-alert {
     background-color: $red-bg;
     color: $red;
     border-radius: $radius;
@@ -132,14 +132,14 @@
     max-width: none;
   }
 
-  .sd-loading {
+  .study-loading {
     font-family: $font-meta;
     font-size: 0.875rem;
     color: $dim;
   }
 
   // Plan bar: flat card; selected plan reads from the accent select.
-  .sd-plan {
+  .study-plan {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 1.25rem;
@@ -175,14 +175,14 @@
     }
   }
 
-  .sd-plan-stats {
+  .study-plan-stats {
     font-family: $font-meta;
     font-size: 0.8125rem;
     color: $dim;
     flex-basis: 100%;
   }
 
-  .sd-progress {
+  .study-progress {
     display: block;
     flex-basis: 100%;
     height: 8px;
@@ -191,7 +191,7 @@
     overflow: hidden;
   }
 
-  .sd-progress-fill {
+  .study-progress-fill {
     display: block;
     height: 100%;
     border-radius: $pill;
@@ -200,7 +200,7 @@
   }
 
   // Section tabs: pills, solid accent when active.
-  .sd-tabs {
+  .study-tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
@@ -219,7 +219,7 @@
     }
   }
 
-  .sd-section {
+  .study-section {
     > h2 {
       font-size: 1.625rem;
       margin-bottom: 0.75rem;
@@ -235,7 +235,7 @@
     }
   }
 
-  .sd-callout {
+  .study-callout {
     background-color: $teal-bg;
     color: $teal;
     border-radius: $radius;
@@ -247,7 +247,7 @@
 
   // Text-button unit links (queue, learn, checklist, practice).
   // Practice entries are real links to per-problem routes.
-  a.sd-unit-link {
+  a.study-unit-link {
     display: inline-block;
     border-radius: $radius-sm;
     padding: 0.25rem 0.375rem;
@@ -258,12 +258,12 @@
     text-decoration: none;
   }
 
-  a.sd-unit-link:hover {
+  a.study-unit-link:hover {
     background-color: $surface2;
     color: $accent;
   }
 
-  button.sd-unit-link {
+  button.study-unit-link {
     background: none;
     border: none;
     border-radius: $radius-sm;
@@ -275,12 +275,12 @@
     text-align: left;
   }
 
-  button.sd-unit-link:hover {
+  button.study-unit-link:hover {
     background-color: $surface2;
     color: $accent;
   }
 
-  .sd-unit-meta {
+  .study-unit-meta {
     font-family: $font-meta;
     font-size: 0.8125rem;
     font-weight: 400;
@@ -288,7 +288,7 @@
   }
 
   // Today queue: divide-y card.
-  .sd-queue {
+  .study-queue {
     list-style: none;
     padding: 0;
     margin-top: 1rem;
@@ -296,17 +296,17 @@
     border: 1px solid $border;
     border-radius: $radius;
 
-    .sd-queue-item {
+    .study-queue-item {
       padding: 0.875rem $card-pad;
     }
 
-    .sd-queue-item + .sd-queue-item {
+    .study-queue-item + .study-queue-item {
       border-top: 1px solid $border;
     }
   }
 
   // Deferred units: dashed secondary panel, amber badge voice.
-  .sd-deferred {
+  .study-deferred {
     list-style: none;
     padding: 0.5rem $card-pad;
     margin-top: 0.75rem;
@@ -323,7 +323,7 @@
     }
   }
 
-  .sd-search {
+  .study-search {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -348,7 +348,7 @@
   }
 
   // Learn units: flat cards with status glyph + semantic color.
-  .sd-unit {
+  .study-unit {
     background-color: $surface;
     border: 1px solid $border;
     border-radius: $radius;
@@ -364,24 +364,24 @@
     }
   }
 
-  .sd-status-glyph {
+  .study-status-glyph {
     font-family: $font-meta;
     color: $dim;
   }
 
-  .sd-unit-done .sd-status-glyph {
+  .study-unit-done .study-status-glyph {
     color: $teal;
   }
 
-  .sd-unit-progress .sd-status-glyph {
+  .study-unit-progress .study-status-glyph {
     color: $amber;
   }
 
-  .sd-unit-deferred {
+  .study-unit-deferred {
     border-style: dashed;
   }
 
-  .sd-unit-detail {
+  .study-unit-detail {
     margin-top: 1rem;
     padding-top: 1rem;
     border-top: 1px solid $border;
@@ -407,14 +407,14 @@
     }
   }
 
-  .sd-reading {
+  .study-reading {
     background-color: $surface2;
     border-radius: $radius;
     padding: 0.875rem $card-pad;
     max-width: none;
   }
 
-  .sd-unit-controls {
+  .study-unit-controls {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 1.25rem;
@@ -446,7 +446,7 @@
     }
   }
 
-  .sd-notes {
+  .study-notes {
     display: block;
     margin-top: 1rem;
     font-family: $font-meta;
@@ -464,26 +464,26 @@
     }
   }
 
-  .sd-notes + button,
-  .sd-unit-detail .sd-primary {
+  .study-notes + button,
+  .study-unit-detail .study-primary {
     margin-top: 0.75rem;
   }
 
   // Flashcards: large flat surface, grade pills with semantic ends.
-  .sd-flashcard {
+  .study-flashcard {
     background-color: $surface;
     border: 1px solid $border;
     border-radius: $radius;
     padding: 1.75rem $card-pad;
     margin-top: 1rem;
 
-    .sd-card-front {
+    .study-card-front {
       font-size: 1.25rem;
       line-height: 1.5;
       max-width: 60ch;
     }
 
-    .sd-card-back {
+    .study-card-back {
       margin-top: 1rem;
       padding-top: 1rem;
       border-top: 1px solid $border;
@@ -491,48 +491,48 @@
       max-width: 65ch;
     }
 
-    .sd-primary {
+    .study-primary {
       margin-top: 1.25rem;
     }
   }
 
-  .sd-grade-row {
+  .study-grade-row {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
     margin-top: 1rem;
   }
 
-  button.sd-grade-again {
+  button.study-grade-again {
     background-color: $red-bg;
     border-color: transparent;
     color: $red;
   }
 
-  button.sd-grade-easy {
+  button.study-grade-easy {
     background-color: $teal-bg;
     border-color: transparent;
     color: $teal;
   }
 
   // Quiz: option rows with correct/wrong semantic states.
-  .sd-quiz {
+  .study-quiz {
     margin-top: 1rem;
   }
 
-  .sd-quiz-question {
+  .study-quiz-question {
     font-size: 1.125rem;
     max-width: 65ch;
   }
 
-  .sd-quiz-options {
+  .study-quiz-options {
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
     margin-top: 1rem;
     max-width: 40rem;
 
-    button.sd-quiz-option {
+    button.study-quiz-option {
       width: 100%;
       text-align: left;
       border-radius: $radius;
@@ -541,14 +541,14 @@
       font-weight: 600;
     }
 
-    button.sd-option-correct {
+    button.study-option-correct {
       background-color: $teal-bg;
       border-color: $teal;
       color: $teal;
       opacity: 1;
     }
 
-    button.sd-option-wrong {
+    button.study-option-wrong {
       background-color: $red-bg;
       border-color: $red;
       color: $red;
@@ -556,7 +556,7 @@
     }
   }
 
-  .sd-feedback {
+  .study-feedback {
     border-radius: $radius;
     padding: 0.875rem $card-pad;
     margin-top: 1rem;
@@ -564,22 +564,22 @@
     line-height: 1.7;
   }
 
-  .sd-feedback-correct {
+  .study-feedback-correct {
     background-color: $teal-bg;
     color: $teal;
   }
 
-  .sd-feedback-wrong {
+  .study-feedback-wrong {
     background-color: $amber-bg;
     color: $amber;
   }
 
-  .sd-quiz .sd-primary {
+  .study-quiz .study-primary {
     margin-top: 1rem;
   }
 
   // Practice: grouped divide-y lists + detail card.
-  .sd-practice-group {
+  .study-practice-group {
     margin-top: 1.5rem;
 
     > h3 {
@@ -593,8 +593,8 @@
     }
   }
 
-  .sd-practice-list,
-  .sd-checklist {
+  .study-practice-list,
+  .study-checklist {
     list-style: none;
     padding: 0;
     background-color: $surface;
@@ -611,7 +611,7 @@
     }
   }
 
-  .sd-practice-detail {
+  .study-practice-detail {
     background-color: $surface;
     border: 1px solid $border;
     border-radius: $radius;
@@ -643,19 +643,19 @@
       max-width: 70ch;
     }
 
-    .sd-primary {
+    .study-primary {
       margin-top: 1rem;
     }
   }
 
-  .sd-timer {
+  .study-timer {
     font-family: $font-meta;
     font-size: 0.9375rem;
     font-weight: 600;
   }
 
   // Reference: estimator card + mono result rows.
-  .sd-reference {
+  .study-reference {
     h3 {
       margin-top: 1.75rem;
     }
@@ -668,7 +668,7 @@
     }
   }
 
-  .sd-estimator {
+  .study-estimator {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 1.25rem;
@@ -697,7 +697,7 @@
     }
   }
 
-  .sd-estimator-results {
+  .study-estimator-results {
     font-family: $font-meta;
     font-size: 0.9375rem;
     background-color: $surface2;
@@ -707,19 +707,19 @@
     max-width: none;
   }
 
-  .sd-reset {
+  .study-reset {
     margin-top: 2.5rem;
     padding-top: 1.5rem;
     border-top: 1px dashed $border;
   }
 
-  button.sd-danger {
+  button.study-danger {
     background-color: $red-bg;
     border-color: transparent;
     color: $red;
   }
 
-  .sd-footer {
+  .study-footer {
     margin-top: 2rem;
     color: $dim;
     font-size: 0.875rem;
@@ -728,7 +728,7 @@
   }
 
   // ---- Study hub ----
-  .sd-hub-grid {
+  .study-hub-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
@@ -736,12 +736,12 @@
   }
 
   @media (max-width: 720px) {
-    .sd-hub-grid {
+    .study-hub-grid {
       grid-template-columns: 1fr;
     }
   }
 
-  .sd-hub-card {
+  .study-hub-card {
     background-color: $surface;
     border: 1px solid $border;
     border-radius: $radius;
@@ -752,12 +752,12 @@
     }
   }
 
-  .sd-hub-open {
+  .study-hub-open {
     font-weight: 700;
   }
 
   // ---- Lecture video slot (later phase) ----
-  .sd-video-slot {
+  .study-video-slot {
     border: 1px dashed $border;
     border-radius: $radius-sm;
     padding: 0.875rem $card-pad;
@@ -769,13 +769,13 @@
     }
   }
 
-  .sd-video-empty {
+  .study-video-empty {
     color: $dim;
     margin-bottom: 0;
   }
 
   // ---- Lecture player ----
-  .sd-lecture-controls {
+  .study-lecture-controls {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -784,13 +784,13 @@
     margin-bottom: 0.75rem;
   }
 
-  .sd-lecture-tiers {
+  .study-lecture-tiers {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
   }
 
-  .sd-lecture-tier {
+  .study-lecture-tier {
     font-family: $font-meta;
     font-size: 0.85rem;
     min-height: 44px;
@@ -808,7 +808,7 @@
     }
   }
 
-  .sd-lecture-speed {
+  .study-lecture-speed {
     font-family: $font-meta;
     font-size: 0.85rem;
     color: $dim;
@@ -819,7 +819,7 @@
     }
   }
 
-  .sd-lecture-resume {
+  .study-lecture-resume {
     margin: 0 0 0.75rem;
 
     button {
@@ -835,7 +835,7 @@
     }
   }
 
-  .sd-lecture-video {
+  .study-lecture-video {
     display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -844,14 +844,14 @@
     background-color: $surface2;
   }
 
-  .sd-lecture-meta {
+  .study-lecture-meta {
     font-family: $font-meta;
     font-size: 0.85rem;
     color: $dim;
     margin: 0.5rem 0 0;
   }
 
-  .sd-lecture-chapters {
+  .study-lecture-chapters {
     list-style: none;
     margin: 0.75rem 0 0;
     padding: 0;
@@ -879,14 +879,14 @@
     }
   }
 
-  .sd-lecture-chapter-time {
+  .study-lecture-chapter-time {
     font-family: $font-meta;
     font-size: 0.8rem;
     color: $dim;
   }
 
   // ---- Language library ----
-  .sd-lib-picker {
+  .study-lib-picker {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -894,7 +894,7 @@
     margin: 1rem 0;
   }
 
-  .sd-lib-availability {
+  .study-lib-availability {
     list-style: none;
     margin: 0.75rem 0;
     padding: 0;
@@ -902,7 +902,7 @@
     gap: 0.375rem;
   }
 
-  .sd-lib-detail {
+  .study-lib-detail {
     background-color: $surface;
     border: 1px solid $border;
     border-radius: $radius;
@@ -911,7 +911,7 @@
     min-width: 0;
   }
 
-  .sd-lib-reference {
+  .study-lib-reference {
     margin-top: 1.5rem;
     min-width: 0;
 
@@ -922,7 +922,7 @@
     }
   }
 
-  .sd-lib-code {
+  .study-lib-code {
     font-family: $font-meta;
     font-size: 0.85rem;
     background-color: $surface2;
@@ -933,14 +933,14 @@
     white-space: pre;
   }
 
-  .sd-lib-table-wrap {
+  .study-lib-table-wrap {
     overflow-x: auto;
     border: 1px solid $border;
     border-radius: $radius-sm;
     margin: 0.5rem 0 1rem;
   }
 
-  .sd-lib-table {
+  .study-lib-table {
     border-collapse: collapse;
     width: 100%;
     // Keep columns readable on mobile; the wrap scrolls horizontally.
@@ -968,7 +968,7 @@
     }
   }
 
-  .sd-lib-guarantee {
+  .study-lib-guarantee {
     display: inline-block;
     font-family: $font-meta;
     font-size: 0.75rem;
@@ -996,7 +996,7 @@
   }
 
   // ---- Rubric judging ----
-  .sd-rubric-answer {
+  .study-rubric-answer {
     display: block;
     margin-bottom: 0.75rem;
 
@@ -1008,12 +1008,12 @@
     }
   }
 
-  .sd-rubric-group {
+  .study-rubric-group {
     border-top: 1px solid $border;
     padding: 0.75rem 0;
   }
 
-  .sd-rubric-criterion {
+  .study-rubric-criterion {
     display: flex;
     gap: 0.625rem;
     align-items: flex-start;
@@ -1026,14 +1026,14 @@
     }
   }
 
-  .sd-rubric-guidance {
+  .study-rubric-guidance {
     display: block;
     color: $dim;
     font-size: 0.9375rem;
     margin-top: 0.125rem;
   }
 
-  .sd-model-answer {
+  .study-model-answer {
     background-color: $teal-bg;
     border-radius: $radius-sm;
     padding: 0.625rem 1rem;
@@ -1046,19 +1046,19 @@
   }
 
   // ---- Code judge ----
-  .sd-sample-grid {
+  .study-sample-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
   }
 
   @media (max-width: 640px) {
-    .sd-sample-grid {
+    .study-sample-grid {
       grid-template-columns: 1fr;
     }
   }
 
-  .sd-code-block {
+  .study-code-block {
     font-family: $font-meta;
     font-size: 0.875rem;
     line-height: 1.6;
@@ -1071,7 +1071,7 @@
     overflow-wrap: anywhere;
   }
 
-  textarea.sd-code-editor {
+  textarea.study-code-editor {
     display: block;
     width: 100%;
     box-sizing: border-box;
@@ -1087,23 +1087,23 @@
     tab-size: 4;
   }
 
-  .sd-verdict {
+  .study-verdict {
     border-radius: $radius-sm;
     padding: 0.875rem $card-pad;
     margin-top: 1rem;
   }
 
-  .sd-verdict-accepted {
+  .study-verdict-accepted {
     background-color: $teal-bg;
     color: $teal;
   }
 
-  .sd-verdict-failed {
+  .study-verdict-failed {
     background-color: $red-bg;
     color: $red;
   }
 
-  .sd-verdict-tests {
+  .study-verdict-tests {
     font-family: $font-meta;
     font-size: 0.875rem;
     overflow-wrap: anywhere;
@@ -1112,7 +1112,7 @@
 
 
   // Per-problem page chrome + draft autosave status.
-  .sd-problem-nav {
+  .study-problem-nav {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 1.5rem;
@@ -1137,14 +1137,14 @@
     }
   }
 
-  .sd-draft-status {
+  .study-draft-status {
     font-family: $font-meta;
     font-size: 0.8125rem;
     color: $dim;
   }
 
 // ---- Editor + Run/Check + verdict detail (fix PR 2) ----
-.sd-practice-filters {
+.study-practice-filters {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 1.25rem;
@@ -1170,11 +1170,11 @@
   }
 }
 
-.sd-editor-shell {
+.study-editor-shell {
   margin-top: 1.25rem;
 }
 
-.sd-editor-fullscreen {
+.study-editor-fullscreen {
   position: fixed;
   inset: 0;
   z-index: 60;
@@ -1183,14 +1183,14 @@
   overflow-y: auto;
   margin-top: 0;
 
-  .sd-editor-resize {
+  .study-editor-resize {
     height: calc(100dvh - 22rem);
     min-height: 16rem;
     resize: none;
   }
 }
 
-.sd-editor-toolbar {
+.study-editor-toolbar {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 1.25rem;
@@ -1198,7 +1198,7 @@
   align-items: center;
 }
 
-.sd-editor-tools {
+.study-editor-tools {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -1207,14 +1207,14 @@
   color: $dim;
 }
 
-.sd-editor-label {
+.study-editor-label {
   font-family: $font-meta;
   font-size: 0.8125rem;
   color: $dim;
   margin: 0.75rem 0 0.375rem;
 }
 
-.sd-editor-resize {
+.study-editor-resize {
   height: 26rem;
   min-height: 12rem;
   max-height: 80dvh;
@@ -1225,7 +1225,7 @@
   background-color: $surface;
 }
 
-.sd-code-editor-host {
+.study-code-editor-host {
   height: 100%;
 
   .cm-editor {
@@ -1237,7 +1237,7 @@
   }
 }
 
-.sd-run-stdin {
+.study-run-stdin {
   display: block;
   margin-top: 0.75rem;
   font-family: $font-meta;
@@ -1259,7 +1259,7 @@
   }
 }
 
-.sd-judge-wait {
+.study-judge-wait {
   border: 1px dashed $border;
   border-radius: $radius-sm;
   background-color: $surface2;
@@ -1267,7 +1267,7 @@
   margin-top: 1rem;
 }
 
-.sd-first-failure {
+.study-first-failure {
   margin-top: 1rem;
 
   h5 {
@@ -1275,11 +1275,11 @@
   }
 }
 
-.sd-diff-block {
+.study-diff-block {
   white-space: pre-wrap;
 }
 
-.sd-diff-changed {
+.study-diff-changed {
   background-color: $amber-bg;
   color: $amber;
   border-radius: 3px;
@@ -1287,11 +1287,11 @@
   font-weight: 600;
 }
 
-.sd-diff-note {
+.study-diff-note {
   font-size: 0.875rem;
 }
 
-.sd-reference-code {
+.study-reference-code {
   border: 1px solid $border;
   border-radius: $radius-sm;
   overflow: hidden;
@@ -1306,18 +1306,18 @@
   }
 }
 
-.sd-verdict h5 {
+.study-verdict h5 {
   margin: 0.875rem 0 0.375rem;
 }
 
 // ---- History detail + rubric stages (fix PR 3) ----
-.sd-history {
+.study-history {
   margin-top: 1.5rem;
   border-top: 1px solid $border;
   padding-top: 0.75rem;
 }
 
-.sd-history-list {
+.study-history-list {
   list-style: none;
   padding: 0;
   margin: 0.5rem 0;
@@ -1327,14 +1327,14 @@
   }
 }
 
-.sd-history-item {
+.study-history-item {
   font-family: $font-meta;
   font-size: 0.875rem;
   text-align: left;
   overflow-wrap: anywhere;
 }
 
-.sd-history-detail {
+.study-history-detail {
   border: 1px solid $border;
   border-radius: $radius-sm;
   background-color: $surface;
@@ -1342,24 +1342,24 @@
   margin-top: 0.75rem;
 }
 
-.sd-history-answer {
+.study-history-answer {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
 
-.sd-history-criteria {
+.study-history-criteria {
   font-size: 0.9375rem;
   color: $dim;
 }
 
-.sd-rubric-stages {
+.study-rubric-stages {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
   margin: 1rem 0 0.5rem;
 }
 
-.sd-stage {
+.study-stage {
   font-family: $font-meta;
   font-size: 0.8125rem;
   font-weight: 600;
@@ -1369,36 +1369,36 @@
   color: $dim;
 }
 
-.sd-stage-current {
+.study-stage-current {
   border-style: solid;
   border-color: $accent;
   background-color: $accent;
   color: $on-accent;
 }
 
-.sd-completeness,
-.sd-section-count {
+.study-completeness,
+.study-section-count {
   font-family: $font-meta;
   font-size: 0.8125rem;
   color: $dim;
   font-weight: 400;
 }
 
-.sd-section-filled {
+.study-section-filled {
   color: $teal;
 }
 
-.sd-timer-over {
+.study-timer-over {
   color: $red;
   font-weight: 700;
 }
 
-.sd-timer-note {
+.study-timer-note {
   color: $dim;
   font-size: 0.9375rem;
 }
 
-.sd-your-answer {
+.study-your-answer {
   background-color: $surface2;
   border-radius: $radius-sm;
   padding: 0.625rem 1rem;
@@ -1415,7 +1415,7 @@
   }
 }
 
-.sd-score-bar {
+.study-score-bar {
   position: sticky;
   bottom: 0.75rem;
   display: flex;
@@ -1429,7 +1429,7 @@
   margin-top: 1rem;
 }
 
-.sd-save-note {
+.study-save-note {
   color: $teal;
 }
 
@@ -1446,10 +1446,10 @@
   border: 0;
 }
 
-.sd-study {
+.study-study {
   // Loading placeholder: calm pulsing blocks, no motion for users
   // who prefer reduced motion.
-  .sd-skeleton {
+  .study-skeleton {
     display: grid;
     gap: 0.625rem;
     margin-top: 1rem;
@@ -1459,7 +1459,7 @@
       height: 1rem;
       border-radius: $radius-sm;
       background-color: $surface2;
-      animation: sd-skeleton-pulse 1.6s ease-in-out infinite;
+      animation: study-skeleton-pulse 1.6s ease-in-out infinite;
     }
 
     span:nth-child(2) {
@@ -1473,7 +1473,7 @@
     }
   }
 
-  @keyframes sd-skeleton-pulse {
+  @keyframes study-skeleton-pulse {
     0%,
     100% {
       opacity: 0.55;
@@ -1485,14 +1485,14 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .sd-skeleton span {
+    .study-skeleton span {
       animation: none;
       opacity: 0.75;
     }
   }
 
   // Hub: continue-where-you-left-off card + shared streak line.
-  .sd-continue {
+  .study-continue {
     background-color: $surface;
     border: 1px solid $border;
     border-radius: $radius;
@@ -1514,7 +1514,7 @@
     }
   }
 
-  .sd-streak {
+  .study-streak {
     font-family: $font-meta;
     font-size: 0.875rem;
     font-weight: 600;
@@ -1523,7 +1523,7 @@
   }
 
   // Filter row (practice lists): meta-voice labels, pill controls.
-  .sd-filters {
+  .study-filters {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 1.25rem;
@@ -1556,7 +1556,7 @@
   }
 
   // Inline validation errors (e.g. estimator inputs).
-  .sd-inline-error {
+  .study-inline-error {
     background-color: $red-bg;
     color: $red;
     border-radius: $radius;
@@ -1570,7 +1570,7 @@
     }
   }
 
-  .sd-saved-note {
+  .study-saved-note {
     font-family: $font-meta;
     font-size: 0.8125rem;
     color: $teal;
@@ -1578,7 +1578,7 @@
   }
 
   // Flashcard session actions + meta line.
-  .sd-queue-actions {
+  .study-queue-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem 0.75rem;
@@ -1590,7 +1590,7 @@
     }
   }
 
-  .sd-card-session-meta {
+  .study-card-session-meta {
     display: flex;
     flex-wrap: wrap;
     gap: 0.375rem 1rem;
@@ -1602,14 +1602,14 @@
   }
 
   // 44px minimum tap targets for study links and checklist rows.
-  .sd-unit-link,
-  .sd-practice-item a {
+  .study-unit-link,
+  .study-practice-item a {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
   }
 
-  .sd-checklist label {
+  .study-checklist label {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;

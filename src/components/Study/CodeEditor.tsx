@@ -121,7 +121,7 @@ const editorTheme = EditorView.theme({
   '&': {
     color: 'var(--text)',
     backgroundColor: 'var(--surface)',
-    fontSize: 'var(--sd-editor-font-size, 15px)',
+    fontSize: 'var(--study-editor-font-size, 15px)',
     height: '100%',
   },
   '.cm-content': {
@@ -315,9 +315,9 @@ export default function CodeEditor({
   return (
     <div
       ref={hostRef}
-      className="sd-code-editor-host"
+      className="study-code-editor-host"
       style={
-        { '--sd-editor-font-size': `${fontSize}px` } as React.CSSProperties
+        { '--study-editor-font-size': `${fontSize}px` } as React.CSSProperties
       }
     />
   )
@@ -361,5 +361,5 @@ export function ReferenceCode({
       view.destroy()
     }
   }, [code, language])
-  return <div ref={hostRef} className="sd-reference-code" />
+  return <div ref={hostRef} className="study-reference-code" />
 }
