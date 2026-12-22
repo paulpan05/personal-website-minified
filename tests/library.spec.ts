@@ -83,13 +83,13 @@ test("families: unique ids, related units exist in DSA curriculum", () => {
 	).toContain("heaps-priority-queues");
 });
 
-test("manifest: pilot wired, generating families null, shape sane", () => {
+test("manifest: wired families present, unknown null, shape sane", () => {
 	for (const language of LIBRARY_LANGUAGES) {
 		const lectures = libraryLecturesFor("heaps-priority-queues", language);
 		expect(lectures?.short?.durationSec, language).toBeGreaterThan(0);
 		expect(lectures?.deep?.durationSec, language).toBeGreaterThan(0);
 	}
-	expect(libraryLecturesFor("hash-maps-sets", "cpp")).toBeNull();
+	expect(libraryLecturesFor("hash-maps-sets", "cpp")?.short?.durationSec).toBeGreaterThan(0);
 	expect(libraryLecturesFor("no-such-family", "cpp")).toBeNull();
 	for (const [familyId, byLanguage] of Object.entries(LIBRARY_ENTRIES)) {
 		expect(libraryFamily(familyId), familyId).not.toBeNull();
@@ -139,11 +139,11 @@ test("reference tables pair 1:1 with manifest entries", () => {
 	}
 });
 
-test("library urls and prefs draft kind", () => {
+test("library urls and draft kinds", () => {
 	expect(libraryFileUrl("heaps-priority-queues", "python", "short.mp4")).toBe(
 		"/api/study/library/heaps-priority-queues/python/short.mp4",
 	);
-	expect(isDraftKind("library-prefs")).toBe(true);
+	expect(isDraftKind("library-prefs")).toBe(false);
 	expect(isLibraryLanguage("javascript")).toBe(true);
 	expect(isLibraryLanguage("rust")).toBe(false);
 });

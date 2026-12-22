@@ -333,7 +333,7 @@ export default function StudyHub() {
             Standard-library families (heaps, hash maps, sorting, …)
             generated separately per judge language — imports, constructions,
             calls, and internals from official documentation, with reference
-            tables. Pick your languages; only those surface.
+            tables. Each language has its own videos and reference table.
           </p>
           <p>
             <Link href="/study/library" className="study-hub-open">
