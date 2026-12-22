@@ -5482,6 +5482,786 @@ export const LIBRARY_TABLES: Record<
       "snippetVerification": "run Node v24.22.1 snippets/linked.js: [1,2,3,4]->[4,3,2,1] / merge [1..6] / delete [1,3] + tail Error / Map LRU [3,1,4] / sentinel-node LRU [4,1,3] (snippets/run-output.txt)"
     }
   },
+  "numeric-math": {
+    "cpp": {
+      "family": "numeric-math",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/bit-manipulation",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "fixed-width integers + <numeric> gcd/lcm + <cmath> floating functions; no standard bignum/modpow",
+        "imports": [
+          "#include <numeric>  // std::gcd, std::lcm (C++17)",
+          "#include <cmath>    // std::pow/sqrt/floor/ceil/fabs",
+          "#include <cstdlib>  // std::abs (integer)",
+          "#include <limits>   // std::numeric_limits",
+          "#include <cstdint>  // int64_t etc."
+        ],
+        "versions": "gcd/lcm C++17; two's complement mandated C++20; midpoint C++20; abs constexpr C++23",
+        "constructions": [
+          {
+            "op": "int/long long/unsigned literals with U/LL suffixes",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "suffix before shift/multiply"
+          },
+          {
+            "op": "int64_t / uint64_t (cstdint)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "exact width contract"
+          },
+          {
+            "op": "double literal / conversion",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "truncates to int; UB if unfit"
+          },
+          {
+            "op": "braced init {x}",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "rejects narrowing"
+          },
+          {
+            "op": "arbitrary precision integer",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT in standard library"
+          }
+        ],
+        "operations": [
+          {
+            "op": "std::gcd(a,b)",
+            "complexity": "Euclid; no documented bound",
+            "guarantee": "documented",
+            "note": "non-negative; gcd(0,0)=0; UB if |a| unrepresentable"
+          },
+          {
+            "op": "std::lcm(a,b)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "0 if either 0; UB if result unrepresentable"
+          },
+          {
+            "op": "a/b, a%b",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "truncate to zero; remainder dividend sign; /0 UB"
+          },
+          {
+            "op": "std::pow(x,y)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "double; rounds; no int/mod pow"
+          },
+          {
+            "op": "std::sqrt/floor/ceil/trunc",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "double returns; NaN domain"
+          },
+          {
+            "op": "std::abs(int)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "UB at INT_MIN"
+          },
+          {
+            "op": "unsigned overflow",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "wraps mod 2^n"
+          },
+          {
+            "op": "signed overflow",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "undefined behavior"
+          },
+          {
+            "op": "modpow / modular inverse",
+            "complexity": "O(log e) hand-rolled",
+            "guarantee": "theory",
+            "note": "not provided; widen products"
+          }
+        ],
+        "orderSemantics": "Truncating division; remainder follows dividend. No bignum; widen/check manually.",
+        "internals": [
+          {
+            "op": "signed integers two's complement",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "mandated since C++20"
+          },
+          {
+            "op": "double format via numeric_limits::is_iec559",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "query, do not assume"
+          },
+          {
+            "op": "int 32 / long 64 on this machine",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "g++ 13.3 x86-64; Windows long is 32"
+          },
+          {
+            "op": "unsigned __int128 widening",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "GCC/Clang extension"
+          }
+        ],
+        "pitfalls": [
+          "signed overflow UB",
+          "abs(INT_MIN) UB",
+          "lcm overflow precondition",
+          "pow returns double",
+          "epsilon is gap at 1.0",
+          "1<<31 needs suffix/widening"
+        ],
+        "idiom": "Widen before multiply; divide by gcd before lcm; hand-roll modpow with widened residues; binary-search isqrt comparing mid<=n/mid.",
+        "sources": [
+          "cppreference: arithmetic operators (truncation, unsigned wrap, signed overflow UB), <numeric> gcd/lcm (C++17, preconditions), <cmath> pow/abs/floor/ceil, <limits> numeric_limits epsilon/is_iec559, integer types and C++20 two's complement.",
+          "Implementation-specific: local g++ 13.3 sizes (int 32, long/long long 64) and unsigned __int128 extension, labeled as such.",
+          "Snippet: snippets/numeric.cpp compiled and run g++ 13.3 -std=c++17; output recorded in meta."
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++17 -Wall -Wextra snippets/numeric.cpp: output 6 36 / 24 / 4 / 10 / -3 -1 / 12034 (snippets/run-output.txt)"
+    },
+    "java": {
+      "family": "numeric-math",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/bit-manipulation",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "int/long two's-complement wrapping + Math + BigInteger arbitrary precision",
+        "imports": [
+          "import java.math.BigInteger;  // gcd/modPow/sqrt",
+          "// java.lang.Math, Integer, Long: auto-imported"
+        ],
+        "versions": "floorDiv/floorMod/exact methods Java 8; BigInteger.sqrt Java 9; absExact Java 15; ceilDiv/ceilMod Java 18",
+        "constructions": [
+          {
+            "op": "int/long literals, L suffix, underscores",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "widths fixed by JLS"
+          },
+          {
+            "op": "BigInteger.valueOf(long)",
+            "complexity": "O(1)-ish",
+            "guarantee": "documented",
+            "note": "small-value path"
+          },
+          {
+            "op": "new BigInteger(String[, radix])",
+            "complexity": "O(n) parse",
+            "guarantee": "documented",
+            "note": "arbitrary length"
+          },
+          {
+            "op": "BigInteger(byte[]) / (signum, magnitude)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "two's complement / sign-magnitude"
+          },
+          {
+            "op": "(int) longValue narrowing",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "truncates bits; toIntExact throws"
+          }
+        ],
+        "operations": [
+          {
+            "op": "Math.abs(int/long)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "MIN_VALUE returns MIN_VALUE"
+          },
+          {
+            "op": "Math.addExact/multiplyExact/...",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "throw ArithmeticException on overflow"
+          },
+          {
+            "op": "Math.floorDiv/floorMod",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "floor semantics; throws on /0"
+          },
+          {
+            "op": "Math.ceilDiv/ceilMod",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "since Java 18"
+          },
+          {
+            "op": "Math.pow/sqrt/log",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "double; ulp accuracy"
+          },
+          {
+            "op": "BigInteger.gcd",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "non-negative; gcd(0,0)=0; no primitive gcd"
+          },
+          {
+            "op": "lcm",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided at any size; (a/g)*b"
+          },
+          {
+            "op": "BigInteger.pow(int)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "exact; negative exponent throws"
+          },
+          {
+            "op": "BigInteger.modPow/modInverse",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "result in [0,m); inverse throws if none"
+          },
+          {
+            "op": "BigInteger.sqrt",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "floor root, since Java 9"
+          },
+          {
+            "op": "a/b, a%b primitives",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "truncate; wrap on overflow; /0 throws"
+          }
+        ],
+        "orderSemantics": "Truncating / and %; floorDiv/floorMod floored; BigInteger.mod non-negative, remainder truncating.",
+        "internals": [
+          {
+            "op": "int/long two's complement, wrapping",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "JLS-specified, portable"
+          },
+          {
+            "op": "double IEEE 754 binary64",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "guaranteed; StrictMath bit-reproducible"
+          },
+          {
+            "op": "BigInteger sign + int[] limbs",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK; thresholds not guaranteed"
+          }
+        ],
+        "pitfalls": [
+          "silent wraparound",
+          "abs(MIN_VALUE) negative",
+          "no primitive gcd, no lcm",
+          "Math.pow double + saturating cast",
+          "BigInteger immutable: use return value",
+          "% negative for cyclic index"
+        ],
+        "idiom": "floorMod for cyclic indices; exact methods or BigInteger when overflow matters; modPow/modInverse for modular work; divide-first lcm.",
+        "sources": [
+          "Oracle Java SE documentation: java.lang.Math (floorDiv/floorMod, ceilDiv since 18, exact methods, abs MIN_VALUE, ulp, StrictMath), java.math.BigInteger (gcd, pow, modPow, modInverse, sqrt since 9, supported range), Integer/Long bounds and unsigned helpers.",
+          "Implementation-specific: OpenJDK BigInteger.java sign + int[] magnitude limbs and multiplication algorithm thresholds, labeled as such.",
+          "Snippet: snippets/Numeric.java follows documented APIs; NOT executed — no JDK on build machine."
+        ]
+      },
+      "snippetVerification": "not executed — no JDK locally; snippets/Numeric.java follows Oracle documented API; stated in narration, sources slide, and reference table"
+    },
+    "python": {
+      "family": "numeric-math",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/bit-manipulation",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "unlimited-precision int + math module + three-argument pow; float usually C double",
+        "imports": [
+          "import math  # gcd/lcm/isqrt/floor/ceil/isclose",
+          "# builtins: abs, pow, divmod, round — no import"
+        ],
+        "versions": "gcd 3.5, multi-arg 3.9; lcm 3.9; isqrt 3.8; pow inverse 3.8; int str digit limit 3.11",
+        "constructions": [
+          {
+            "op": "int literals, underscores, 0x/0o/0b",
+            "complexity": "O(n) digits",
+            "guarantee": "documented",
+            "note": "arbitrary length"
+          },
+          {
+            "op": "int(s[, base]) / int(float)",
+            "complexity": "parse / O(1)",
+            "guarantee": "documented",
+            "note": "float truncates toward zero"
+          },
+          {
+            "op": "float(int)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "rounds past 2^53; OverflowError past range"
+          },
+          {
+            "op": "Fraction / Decimal",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "exact rational/decimal alternatives"
+          },
+          {
+            "op": "bool",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "int subtype; True==1"
+          }
+        ],
+        "operations": [
+          {
+            "op": "math.gcd(*ints)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "non-negative; gcd()=0; float arg TypeError"
+          },
+          {
+            "op": "math.lcm(*ints)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "since 3.9; any zero -> 0; lcm()=1"
+          },
+          {
+            "op": "pow(a,e,m)",
+            "complexity": "O(log e) mults",
+            "guarantee": "documented",
+            "note": "modular; negative e = inverse since 3.8"
+          },
+          {
+            "op": "a//b, a%b, divmod",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "floor; remainder divisor sign; /0 raises"
+          },
+          {
+            "op": "a/b",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "true division, float, rounds huge ints"
+          },
+          {
+            "op": "math.isqrt(n)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "exact floor root; negative ValueError"
+          },
+          {
+            "op": "abs(int) / round(x)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "abs exact; round ties-to-even"
+          },
+          {
+            "op": "math.floor/ceil/trunc",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "return int"
+          },
+          {
+            "op": "math.isclose/ulp",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "scaled float comparison"
+          }
+        ],
+        "orderSemantics": "Floor division; remainder follows divisor. True division always float.",
+        "internals": [
+          {
+            "op": "int unlimited precision",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "contract"
+          },
+          {
+            "op": "float usually C double; sys.float_info",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "platform facts exposed"
+          },
+          {
+            "op": "CPython 30-bit digits, Karatsuba, small-int cache",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython 3.12; may change"
+          }
+        ],
+        "pitfalls": [
+          "/ float creep on huge ints",
+          "// floors vs truncating ports",
+          "round ties-to-even",
+          "int->float rounds/raises",
+          "math.sqrt(big) float path vs isqrt",
+          "4300-digit str limit"
+        ],
+        "idiom": "pow(a,e,m) and pow(a,-1,m); math.gcd/lcm/isqrt; -(-a//b) ceil division; % for cyclic indices; isclose for floats.",
+        "sources": [
+          "docs.python.org: math module (gcd/lcm/isqrt/isclose/ulp), built-in functions (three-argument pow, modular inverse since 3.8, round ties-to-even), built-in types (unlimited int precision, floor division), sys.float_info and int string digit limit.",
+          "Implementation-specific: CPython 3.12 30-bit digit representation, Karatsuba threshold, small-int cache, labeled as such.",
+          "Snippet: snippets/numeric.py run with Python 3.12.3; output recorded in meta."
+        ]
+      },
+      "snippetVerification": "run Python 3.12.3 snippets/numeric.py: output 6 36 / 24 / 4 / -4 1 / 5 / ValueError / 10 / 12000000000 (snippets/run-output.txt)"
+    },
+    "go": {
+      "family": "numeric-math",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/bit-manipulation",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "fixed-width wrapping integers + math (float64) + math/bits + math/big Int",
+        "imports": [
+          "import \"math\"       // float64 funcs, MaxInt consts",
+          "import \"math/big\"   // Int arbitrary precision",
+          "import \"math/bits\"  // Add64/Mul64 carry arithmetic"
+        ],
+        "versions": "limit constants Go 1.17; min/max/clear builtins Go 1.21; big.Int.Sqrt long-standing",
+        "constructions": [
+          {
+            "op": "int64/uint64 literals, underscores, 0x/0b",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "int is platform-sized"
+          },
+          {
+            "op": "big.NewInt(int64)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "small values"
+          },
+          {
+            "op": "new(big.Int).SetString(s, base)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "returns ok bool"
+          },
+          {
+            "op": "var z big.Int (zero value)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "zero value is 0, usable receiver"
+          },
+          {
+            "op": "strconv.ParseInt(s, base, bits)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "range errors, no wrap"
+          }
+        ],
+        "operations": [
+          {
+            "op": "a/b, a%b primitives",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "truncate; wrap overflow; /0 panic"
+          },
+          {
+            "op": "math.Abs/Sqrt/Pow/Floor",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "float64 only; no integer Abs"
+          },
+          {
+            "op": "bits.Add64/Mul64",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "carry / full 128-bit product"
+          },
+          {
+            "op": "big.Int.GCD(x,y,a,b)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "receiver style; Bezout coefficients optional"
+          },
+          {
+            "op": "lcm / primitive gcd",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; hand-roll divide-first"
+          },
+          {
+            "op": "big.Int.Exp(x,y,m)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "modpow if m given; not constant-time; nil on no inverse"
+          },
+          {
+            "op": "big.Int.ModInverse",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "nil return if not coprime"
+          },
+          {
+            "op": "big.Int.Div/Mod vs Quo/Rem",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Euclidean vs truncating"
+          },
+          {
+            "op": "big.Int.Sqrt",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "floor root; panics negative"
+          },
+          {
+            "op": "min/max builtin",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "since Go 1.21"
+          }
+        ],
+        "orderSemantics": "Primitive truncating; big.Int Div/Mod Euclidean, Quo/Rem truncating.",
+        "internals": [
+          {
+            "op": "two's complement wrapping, truncating division",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "language specification"
+          },
+          {
+            "op": "float64 IEEE 754 binary64",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "specification"
+          },
+          {
+            "op": "big.Int sign + nat Word slice",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "Go source; unexported"
+          }
+        ],
+        "pitfalls": [
+          "silent signed wrap",
+          "int platform width",
+          "no integer Abs/gcd/lcm/pow",
+          "Div Euclidean vs Quo truncating",
+          "receiver aliasing / shallow copy",
+          "float->int out-of-range impl-defined"
+        ],
+        "idiom": "uint64 magnitude for abs/gcd/digits; bits.Mul64 overflow checks; big.Int Exp/GCD/Sqrt receiver style; floor-mod adjustment for cyclic indices.",
+        "sources": [
+          "Go language specification: integer wraparound, truncating division, MIN/-1, float formats, platform-sized int. pkg.go.dev math (float64 functions, limit constants), math/big (Int GCD/Exp/Sqrt/Div vs Quo/ModInverse, not-constant-time Exp), math/bits (Add64/Mul64/Div64).",
+          "Implementation-specific: math/big nat Word-limb representation and algorithm thresholds from Go source, labeled as such.",
+          "Snippet: snippets/numeric.go follows documented APIs; NOT executed — no Go toolchain on build machine."
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain locally; snippets/numeric.go follows pkg.go.dev documented API; stated in narration, sources slide, and reference table"
+    },
+    "javascript": {
+      "family": "numeric-math",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/bit-manipulation",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "Number (IEEE 754 double, safe integers to 2^53-1) + BigInt arbitrary precision; Math is Number-only",
+        "imports": [
+          "// no imports: Math, Number, BigInt are globals"
+        ],
+        "versions": "BigInt ES2020; Number.isSafeInteger/EPSILON ES2015; ** ES2016; numeric separators ES2021",
+        "constructions": [
+          {
+            "op": "number literals, underscores, 0x/0b, exponents",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "double; integers merge past 2^53"
+          },
+          {
+            "op": "BigInt literals 123n",
+            "complexity": "O(n) digits",
+            "guarantee": "documented",
+            "note": "no decimal point/exponent"
+          },
+          {
+            "op": "BigInt(string)",
+            "complexity": "O(n) parse",
+            "guarantee": "documented",
+            "note": "exact arbitrary length"
+          },
+          {
+            "op": "BigInt(number)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "throws non-integer; converts rounded double"
+          },
+          {
+            "op": "parseInt(s, radix)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "partial parse; loses precision past safe range"
+          },
+          {
+            "op": "Int32Array/BigInt64Array store",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "wraps at 32/64 bits"
+          }
+        ],
+        "operations": [
+          {
+            "op": "Math.floor/ceil/trunc/round",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "number only; BigInt TypeError; round ties +Infinity"
+          },
+          {
+            "op": "a/b, a%b number",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "real division; remainder dividend sign; /0 Infinity/NaN"
+          },
+          {
+            "op": "a/b, a%b BigInt",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "truncates; /0 RangeError"
+          },
+          {
+            "op": "** / Math.pow",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "number rounds; BigInt exact, negative exp RangeError"
+          },
+          {
+            "op": "gcd/lcm/modpow/inverse/isqrt",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; hand-roll on BigInt"
+          },
+          {
+            "op": "Math.abs/sign/min/max",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "NaN propagates; -0 exists"
+          },
+          {
+            "op": "bitwise ops",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "ToInt32 conversion; shift count mod 32"
+          },
+          {
+            "op": "BigInt.asIntN/asUintN",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "deliberate width wrap"
+          },
+          {
+            "op": "Number.isSafeInteger",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "±(2^53-1) check"
+          }
+        ],
+        "orderSemantics": "Real division; trunc/floor spelled out; remainder dividend sign; BigInt truncates.",
+        "internals": [
+          {
+            "op": "Number IEEE 754 binary64, 53-bit significand",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "ECMAScript specification"
+          },
+          {
+            "op": "BigInt arbitrary precision, conceptual two's complement",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "specification"
+          },
+          {
+            "op": "V8 Smi/heap double, BigInt word digits",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8 only; other engines differ"
+          }
+        ],
+        "pitfalls": [
+          "integers merge past 2^53",
+          "BigInt/number mixing TypeError",
+          "bitwise 32-bit truncation",
+          "% remainder not modulo",
+          "Math refuses BigInt",
+          "JSON.stringify throws on BigInt"
+        ],
+        "idiom": "BigInt for exact integer work (gcd/lcm/modpow/isqrt hand-rolled); floor-mod adjustment for cyclic indices; isSafeInteger at boundaries; scaled epsilon.",
+        "sources": [
+          "MDN Web Docs: Number.MAX_SAFE_INTEGER, Number.EPSILON (tolerance warning), Math.trunc/floor/round, BigInt and BigInt.asIntN, bitwise ToInt32 conversion, parseInt precision. ECMAScript specification: Number IEEE 754 binary64, BigInt arbitrary precision.",
+          "Implementation-specific: V8 Smi/heap-double and BigInt digit representation, labeled as such.",
+          "Snippet: snippets/numeric.js run with Node v24.22.1; output recorded in meta."
+        ]
+      },
+      "snippetVerification": "run Node v24.22.1 snippets/numeric.js: output 9007199254740991 / false / 6 36 / 24 / 4 / -3 -1 / 10 (snippets/run-output.txt)"
+    }
+  },
   "ordered-maps-sets": {
     "cpp": {
       "family": "ordered-maps-sets",
