@@ -15,6 +15,29 @@ export function studyHostForMainHost(host: string): string | null {
 	return null;
 }
 
+export interface MainSite {
+	/** Bare main domain for this host, e.g. "panpaul.com". */
+	domain: string;
+	/** Study hub origin paired with that domain. */
+	studyHref: string;
+}
+
+/**
+ * Main-site identity for a request host, so chrome links stay on the
+ * domain being served: panpaul.com pairs with study.panpaul.com,
+ * paulpan.net with study.paulpan.net. Localhost/Workers previews
+ * default to paulpan.net. Section anchors are relative (/#about)
+ * and need no domain at all.
+ */
+export function mainSiteForHost(host: string): MainSite {
+	const h = host.toLowerCase().split(":")[0];
+	const domain =
+		h === "panpaul.com" || h === "www.panpaul.com" || h === "study.panpaul.com"
+			? "panpaul.com"
+			: "paulpan.net";
+	return { domain, studyHref: `https://study.${domain}` };
+}
+
 export function isStudyHost(host: string): boolean {
 	return (STUDY_HOSTS as readonly string[]).includes(host);
 }

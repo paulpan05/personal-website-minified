@@ -10,7 +10,11 @@ import {
 import { IBM_Plex_Mono, Sora } from 'next/font/google'
 import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
-import { isStudyHost, parentSiteForStudyHost } from '@/lib/study/hosts'
+import {
+  isStudyHost,
+  mainSiteForHost,
+  parentSiteForStudyHost,
+} from '@/lib/study/hosts'
 import BackToTop from '@/components/BackToTop/BackToTop'
 
 const PERSONAL_METADATA: Metadata = {
@@ -39,7 +43,9 @@ const PERSONAL_METADATA: Metadata = {
   },
   manifest: '/manifest.json',
   alternates: {
-    // Relative to each route, so every page names itself as canonical on SITE_URL.
+    // Single canonical domain (SITE_URL = paulpan.net) on both main hosts:
+    // identical content, so panpaul.com consolidates SEO signals there
+    // instead of splitting them with a per-host canonical. Sitemap agrees.
     canonical: './',
   },
 }
@@ -95,6 +101,7 @@ export default async function RootLayout({
         <SiteChrome
           studyHost={isStudyHost(host.split(':')[0])}
           parentSite={parentSiteForStudyHost(host)}
+          mainSite={mainSiteForHost(host)}
         >
           {children}
         </SiteChrome>

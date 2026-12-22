@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 
 interface NavEntry {
   label: string
@@ -15,21 +15,26 @@ interface NavEntry {
 }
 
 // Display order mirrors the homepage top-to-bottom. Contact targets the
-// footer contact block, which lives on every page.
-const NAV_LINKS: NavEntry[] = [
-  { label: 'About', href: 'https://paulpan.net/#about', hash: '#about' },
-  { label: 'Experience', href: 'https://paulpan.net/#experience', hash: '#experience' },
-  { label: 'Projects', href: 'https://paulpan.net/#projects', hash: '#projects' },
-  { label: 'Study', href: 'https://study.paulpan.net', isPage: true },
-  { label: 'Contact', href: 'https://paulpan.net/#contact', hash: '#contact', pinned: true },
-]
+// footer contact block, which lives on every page. Anchors are relative
+// so they stay on whichever main domain served the page; the Study link
+// is host-derived (study.panpaul.com on panpaul.com, etc.).
+function navLinks(studyHref: string): NavEntry[] {
+  return [
+    { label: 'About', href: '/#about', hash: '#about' },
+    { label: 'Experience', href: '/#experience', hash: '#experience' },
+    { label: 'Projects', href: '/#projects', hash: '#projects' },
+    { label: 'Study', href: studyHref, isPage: true },
+    { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
+  ]
+}
 
 // Active-section band, as fractions of viewport height (below the sticky
 // bar, above the fold). The section covering most of this band wins.
 const BAND_TOP_FRACTION = 0.2
 const BAND_BOTTOM_FRACTION = 0.45
 
-export default function SiteNav() {
+export default function SiteNav({ studyHref }: { studyHref: string }) {
+  const NAV_LINKS = useMemo(() => navLinks(studyHref), [studyHref])
   const pathname = usePathname()
   const [activeHash, setActiveHash] = useState('')
   const [menuOpen, setMenuOpen] = useState(false)
@@ -89,7 +94,7 @@ export default function SiteNav() {
       // Hero: no section in the band and no hash — underline the wordmark.
       setActiveHash('')
     }
-  }, [])
+  }, [NAV_LINKS])
 
   useEffect(() => {
     if (pathname !== '/') {
