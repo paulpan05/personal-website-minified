@@ -145,7 +145,7 @@ export default function LibrarySection() {
     return (
       <div className="study-study">
         <p>
-          <Link href="/study/library">← All library families</Link>
+          <Link href="/library">← All library families</Link>
         </p>
         <article className="study-lib-detail">
           <h2>{family.title}</h2>
@@ -169,7 +169,7 @@ export default function LibrarySection() {
                   }
                   onClick={() =>
                     router.push(
-                      `/study/library?family=${family.id}&language=${language}`,
+                      `/library?family=${family.id}&language=${language}`,
                     )
                   }
                 >
@@ -214,7 +214,7 @@ export default function LibrarySection() {
           <ul>
             {family.relatedUnits.map((unitId) => (
               <li key={unitId}>
-                <Link href={`/study/dsa?tab=learn&unit=${unitId}`}>
+                <Link href={`/dsa?tab=learn&unit=${unitId}`}>
                   {unitTitle(unitId)}
                 </Link>
               </li>
@@ -231,7 +231,7 @@ export default function LibrarySection() {
         {LIBRARY_FAMILIES.map((fam) => (
           <article className="study-hub-card" key={fam.id}>
             <h2>
-              <Link href={`/study/library?family=${fam.id}`}>{fam.title}</Link>
+              <Link href={`/library?family=${fam.id}`}>{fam.title}</Link>
             </h2>
             <p>{fam.blurb}</p>
             <ul className="study-lib-availability">
@@ -240,7 +240,7 @@ export default function LibrarySection() {
                 return (
                   <li key={language}>
                     <Link
-                      href={`/study/library?family=${fam.id}&language=${language}`}
+                      href={`/library?family=${fam.id}&language=${language}`}
                     >
                       {LIBRARY_LANGUAGE_LABELS[language]}
                     </Link>{' '}
@@ -262,7 +262,7 @@ export default function LibrarySection() {
               {fam.relatedUnits.map((unitId, i) => (
                 <span key={unitId}>
                   {i > 0 ? ' · ' : ''}
-                  <Link href={`/study/dsa?tab=learn&unit=${unitId}`}>
+                  <Link href={`/dsa?tab=learn&unit=${unitId}`}>
                     {unitTitle(unitId)}
                   </Link>
                 </span>

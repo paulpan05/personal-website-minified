@@ -13,12 +13,11 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
 	for (const route of [
 		"/",
-		"/study",
-		"/study/system-design",
-		"/study/dsa",
-		"/study/library",
-		"/study/dsa/practice/dsa-ex-doubling-ledger",
-		"/study/system-design/practice/pastebin",
+		"/system-design",
+		"/dsa",
+		"/library",
+		"/dsa/practice/dsa-ex-doubling-ledger",
+		"/system-design/practice/pastebin",
 	]) {
 		await page.goto(route);
 		const overflow = await page.evaluate(
@@ -33,12 +32,11 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 // the APIs refuse unauthenticated reads/writes (401/503, never data).
 test("study hub is private without Access", async ({ request, baseURL, page }) => {
 	for (const [route, heading] of [
-		["/study", "Study"],
-		["/study/system-design", "System Design Study"],
-		["/study/dsa", "Data Structures"],
-		["/study/library", "Language Library"],
-		["/study/dsa/practice/dsa-ex-doubling-ledger", "Data Structures"],
-		["/study/system-design/practice/pastebin", "System Design Study"],
+		["/system-design", "System Design Study"],
+		["/dsa", "Data Structures"],
+		["/library", "Language Library"],
+		["/dsa/practice/dsa-ex-doubling-ledger", "Data Structures"],
+		["/system-design/practice/pastebin", "System Design Study"],
 	] as const) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(200);
@@ -52,30 +50,35 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 
 	// Unknown problem ids 404 even signed out.
 	for (const route of [
-		"/study/dsa/practice/no-such-exercise",
-		"/study/system-design/practice/no-such-prompt",
+		"/dsa/practice/no-such-exercise",
+		"/system-design/practice/no-such-prompt",
 	]) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(404);
 	}
 
-	// No legacy top-level route: /system-design is gone.
-	const gone = await request.get(`${baseURL}/system-design`, {
-		maxRedirects: 0,
-	});
+	// No legacy path segment, and main hosts 404 study paths.
+	const gone = await request.get(`${baseURL}/study`, { maxRedirects: 0 });
 	expect(gone.status()).toBe(404);
+	for (const route of ["/system-design", "/dsa", "/library", "/api/state?section=dsa"]) {
+		const main = await request.get(`http://127.0.0.1:3100${route}`, {
+			headers: { host: "paulpan.net" },
+			maxRedirects: 0,
+		});
+		expect(main.status(), `main host ${route}`).toBe(404);
+	}
 
 	for (const apiRoute of [
-		"/api/study/state?section=system-design",
-		"/api/study/state?section=dsa",
-		"/api/study/judge?exerciseId=whatever",
-		"/api/study/drafts?kind=dsa-code&itemId=x&language=cpp",
-		"/api/study/history?type=submission&id=1",
-		"/api/study/history?type=rubric&id=1",
-		"/api/study/lecture/system-design/ddia-tradeoffs/short.mp4",
-		"/api/study/lecture/dsa/complexity-amortized/deep.vtt",
-		"/api/study/library/heaps-priority-queues/cpp/short.mp4",
-		"/api/study/library/heaps-priority-queues/rust/short.mp4",
+		"/api/state?section=system-design",
+		"/api/state?section=dsa",
+		"/api/judge?exerciseId=whatever",
+		"/api/drafts?kind=dsa-code&itemId=x&language=cpp",
+		"/api/history?type=submission&id=1",
+		"/api/history?type=rubric&id=1",
+		"/api/lecture/system-design/ddia-tradeoffs/short.mp4",
+		"/api/lecture/dsa/complexity-amortized/deep.vtt",
+		"/api/library/heaps-priority-queues/cpp/short.mp4",
+		"/api/library/heaps-priority-queues/rust/short.mp4",
 	]) {
 		const api = await request.get(`${baseURL}${apiRoute}`);
 		expect([401, 503], apiRoute).toContain(api.status());
@@ -86,33 +89,33 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 	}
 
 	for (const [apiRoute, data] of [
-		["/api/study/state", { section: "dsa", type: "setSetting", key: "dsa.plan", value: "normal" }],
-		["/api/study/state", { section: "system-design", type: "setSetting", key: "plan", value: "normal" }],
-		["/api/study/judge", { exerciseId: "whatever", language: "cpp", source: "int main(){}" }],
-		["/api/study/judge", { mode: "run", exerciseId: "whatever", language: "cpp", source: "int main(){}", stdin: "1" }],
-		["/api/study/judge", { mode: "check", exerciseId: "whatever", language: "cpp", source: "int main(){}" }],
-		["/api/study/drafts", { kind: "dsa-code", itemId: "x", language: "cpp", payload: { source: "x" }, updatedAt: "2026-12-20T00:00:00Z" }],
+		["/api/state", { section: "dsa", type: "setSetting", key: "dsa.plan", value: "normal" }],
+		["/api/state", { section: "system-design", type: "setSetting", key: "plan", value: "normal" }],
+		["/api/judge", { exerciseId: "whatever", language: "cpp", source: "int main(){}" }],
+		["/api/judge", { mode: "run", exerciseId: "whatever", language: "cpp", source: "int main(){}", stdin: "1" }],
+		["/api/judge", { mode: "check", exerciseId: "whatever", language: "cpp", source: "int main(){}" }],
+		["/api/drafts", { kind: "dsa-code", itemId: "x", language: "cpp", payload: { source: "x" }, updatedAt: "2026-12-20T00:00:00Z" }],
 	] as const) {
 		const post = await request.post(`${baseURL}${apiRoute}`, { data });
 		expect([401, 503], apiRoute).toContain(post.status());
 	}
 
-	await page.goto("/study");
+	await page.goto("/dsa");
 	await expect(page.getByRole("link", { name: "Study" }).first()).toBeVisible();
 });
 
 test("section pages link back to the study hub", async ({ request, baseURL }) => {
 	for (const route of [
-		"/study/system-design",
-		"/study/dsa",
-		"/study/library",
-		"/study/dsa/practice/dsa-ex-doubling-ledger",
-		"/study/system-design/practice/pastebin",
+		"/system-design",
+		"/dsa",
+		"/library",
+		"/dsa/practice/dsa-ex-doubling-ledger",
+		"/system-design/practice/pastebin",
 	]) {
 		const html = await (await request.get(`${baseURL}${route}`)).text();
-		expect(html, route).toContain('class="study-back" href="/study"');
+		expect(html, route).toContain('class="study-back" href="/"');
 		expect(html, route).toContain("←");
 	}
-	const hub = await (await request.get(`${baseURL}/study`)).text();
+	const hub = await (await request.get("http://127.0.0.1:3100/", { headers: { host: "study.paulpan.net" } })).text();
 	expect(hub).not.toContain('class="study-back"');
 });

@@ -56,7 +56,7 @@ export default function DsaSection() {
           &amp; Wayne by chapter/section, MIT 6.006/6.046 course materials,
           and canonical papers. Textbook text is assigned, not reproduced.{' '}
           Standard-library depth lives in the{' '}
-          <Link href="/study/library">Language Library</Link> (per-language
+          <Link href="/library">Language Library</Link> (per-language
           videos + reference tables).
         </p>
       }
@@ -67,7 +67,7 @@ export default function DsaSection() {
         )
         const next = DSA_EXERCISES.find((e) => !accepted.has(e.id))
         return next
-          ? { label: `Next exercise: ${next.title}`, href: `/study/dsa/practice/${next.id}` }
+          ? { label: `Next exercise: ${next.title}`, href: `/dsa/practice/${next.id}` }
           : null
       }}
       practiceTab={{
@@ -221,7 +221,7 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
                   </span>{' '}
                   <Link
                     className="study-unit-link"
-                    href={`/study/dsa/practice/${e.id}`}
+                    href={`/dsa/practice/${e.id}`}
                   >
                     {e.title}
                   </Link>{' '}
@@ -248,13 +248,13 @@ export function DsaProblem({ exerciseId }: { exerciseId: string }) {
   return (
     <div className="study-study">
       <nav className="study-problem-nav" aria-label="Problem navigation">
-        <Link href="/study/dsa?tab=practice">← All exercises</Link>
+        <Link href="/dsa?tab=practice">← All exercises</Link>
         <span>
           {prev && (
-            <Link href={`/study/dsa/practice/${prev.id}`}>← {prev.title}</Link>
+            <Link href={`/dsa/practice/${prev.id}`}>← {prev.title}</Link>
           )}{' '}
           {next && (
-            <Link href={`/study/dsa/practice/${next.id}`}>{next.title} →</Link>
+            <Link href={`/dsa/practice/${next.id}`}>{next.title} →</Link>
           )}
         </span>
       </nav>
@@ -395,7 +395,7 @@ function ExerciseDetail({
       setLastAction(mode)
       setResult(null)
       try {
-        const res = await fetch('/api/study/judge', {
+        const res = await fetch('/api/judge', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({
@@ -456,7 +456,7 @@ function ExerciseDetail({
   const revealReference = async () => {
     setConfirmReference(false)
     const res = await fetch(
-      `/api/study/judge?exerciseId=${encodeURIComponent(exercise.id)}`,
+      `/api/judge?exerciseId=${encodeURIComponent(exercise.id)}`,
     )
     const body = (await res.json().catch(() => ({}))) as {
       referencePython?: string
@@ -495,7 +495,7 @@ function ExerciseDetail({
     setDetailError('')
     setConfirmRestore(false)
     try {
-      const res = await fetch(`/api/study/history?type=submission&id=${id}`)
+      const res = await fetch(`/api/history?type=submission&id=${id}`)
       const body = (await res.json().catch(() => ({}))) as {
         submission?: SubmissionDetailView
         error?: string
@@ -536,7 +536,7 @@ function ExerciseDetail({
     } catch {
       // D1 sync below still runs.
     }
-    void fetch('/api/study/drafts', {
+    void fetch('/api/drafts', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({

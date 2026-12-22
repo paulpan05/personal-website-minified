@@ -5,7 +5,7 @@ import type { UnitLectures } from '@/lib/study/lectures'
  * languages. Videos live in the private R2 bucket `study-lectures`
  * under `library/<family>/<language>/<file>` (same six files as unit
  * lectures); the only ingress is
- * GET|HEAD /api/study/library/[family]/[language]/[file].
+ * GET|HEAD /api/library/[family]/[language]/[file].
  *
  * Family metadata below is hand-maintained. Per-language entries
  * (durations + chapters) and the bundled reference tables
@@ -11408,7 +11408,7 @@ export function libraryFileUrl(
   language: LibraryLanguage,
   file: string,
 ): string {
-  return `/api/study/library/${familyId}/${language}/${file}`
+  return `/api/library/${familyId}/${language}/${file}`
 }
 
 /** Reference-table row: one operation/construction/internal fact. */

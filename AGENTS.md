@@ -69,9 +69,10 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
 
 ## Study hub + D1 + judge
 
-- `/study` (hub), `/study/system-design`, `/study/dsa`, and
-  `/api/study/*` are gated by Cloudflare Access (both domains, owner
-  email only) and re-validated server-side (`src/lib/study/access.ts`,
+- Study hub at study.paulpan.net + study.panpaul.com root (`/`,
+  `/system-design`, `/dsa`, `/library`, `/api/*`), gated by Cloudflare
+  Access on both subdomains; main hosts 404 those paths (host guard
+  `src/lib/study/host-guard.ts`) and re-validated server-side (`src/lib/study/access.ts`,
   fail-closed). Progress syncs in D1
   (`study_*` tables partitioned by user + section, migrations
   `0005`–`0009`; `src/lib/study/identity.ts` is the auth-to-data

@@ -10,7 +10,7 @@
 
 import type { DsaExerciseServer } from '@/lib/study/types'
 
-// Imported exclusively by src/app/api/study/judge/route.ts.
+// Imported exclusively by src/app/api/judge/route.ts.
 export const DSA_EXERCISES_SERVER: DsaExerciseServer[] = [
   {
     "id": "dsa-ex-doubling-ledger",

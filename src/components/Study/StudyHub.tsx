@@ -48,7 +48,7 @@ async function fetchSummary(
   detail: (body: Record<string, unknown>) => string,
 ): Promise<SectionResult> {
   try {
-    const res = await fetch(`/api/study/state?section=${section}`)
+    const res = await fetch(`/api/state?section=${section}`)
     if (res.status === 401 || res.status === 403) {
       return { summary: null, error: 'auth' }
     }
@@ -126,7 +126,7 @@ function mostRecentDraft(): ContinueTarget | null {
         best = {
           updatedMs,
           target: {
-            href: `/study/${kind.section}/practice/${id}`,
+            href: `/${kind.section}/practice/${id}`,
             label: title,
             detail: `${SECTION_LABELS[kind.section]} draft · last edited ${new Date(updatedMs).toLocaleString()}`,
           },
@@ -176,7 +176,7 @@ export default function StudyHub() {
       if (lastSection) {
         const tab = tabs[lastSection]
         setContinueTarget({
-          href: `/study/${lastSection}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`,
+          href: `/${lastSection}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`,
           label: SECTION_LABELS[lastSection],
           detail: tab
             ? `Last visited · ${tab} tab`
@@ -189,7 +189,7 @@ export default function StudyHub() {
 
   const sectionHref = (section: SectionId) => {
     const tab = lastTab[section]
-    return `/study/${section}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`
+    return `/${section}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`
   }
 
   useEffect(() => {
@@ -327,7 +327,7 @@ export default function StudyHub() {
       <div className="study-hub-grid">
         <article className="study-hub-card">
           <h2>
-            <Link href="/study/library">Language Library</Link>
+            <Link href="/library">Language Library</Link>
           </h2>
           <p>
             Standard-library families (heaps, hash maps, sorting, …)
@@ -336,7 +336,7 @@ export default function StudyHub() {
             tables. Each language has its own videos and reference table.
           </p>
           <p>
-            <Link href="/study/library" className="study-hub-open">
+            <Link href="/library" className="study-hub-open">
               Open Language Library →
             </Link>
           </p>

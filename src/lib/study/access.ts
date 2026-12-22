@@ -1,7 +1,7 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
 
 /**
- * Cloudflare Access gate for /study/* and /api/study/*.
+ * Cloudflare Access gate for /study/* and /api/*.
  *
  * Production: fail closed. Both CF_ACCESS_TEAM_DOMAIN
  * (e.g. https://<team>.cloudflareaccess.com) and CF_ACCESS_AUD (the Access

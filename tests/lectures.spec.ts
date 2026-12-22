@@ -95,7 +95,7 @@ test("manifest: pilots present, shape sane, unknown unit null", () => {
 
 test("lecture urls and time formatting", () => {
 	expect(lectureFileUrl("dsa", "complexity-amortized", "short.mp4")).toBe(
-		"/api/study/lecture/dsa/complexity-amortized/short.mp4",
+		"/api/lecture/dsa/complexity-amortized/short.mp4",
 	);
 	expect(formatLectureTime(538)).toBe("8:58");
 	expect(formatLectureTime(65)).toBe("1:05");

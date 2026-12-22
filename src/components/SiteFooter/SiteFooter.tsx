@@ -4,11 +4,11 @@ import { repoLink } from '@/data/paragraphs'
 import { ProfileIconLinks, NewEmail } from '@/data/infos'
 
 const SECTION_LINKS = [
-  { label: 'About', href: '/#about' },
-  { label: 'Experience', href: '/#experience' },
-  { label: 'Projects', href: '/#projects' },
-  { label: 'Study', href: '/study' },
-  { label: 'Contact', href: '/#contact' },
+  { label: 'About', href: 'https://paulpan.net/#about' },
+  { label: 'Experience', href: 'https://paulpan.net/#experience' },
+  { label: 'Projects', href: 'https://paulpan.net/#projects' },
+  { label: 'Study', href: 'https://study.paulpan.net' },
+  { label: 'Contact', href: 'https://paulpan.net/#contact' },
 ]
 
 export default function SiteFooter() {

@@ -17,11 +17,11 @@ interface NavEntry {
 // Display order mirrors the homepage top-to-bottom. Contact targets the
 // footer contact block, which lives on every page.
 const NAV_LINKS: NavEntry[] = [
-  { label: 'About', href: '/#about', hash: '#about' },
-  { label: 'Experience', href: '/#experience', hash: '#experience' },
-  { label: 'Projects', href: '/#projects', hash: '#projects' },
-  { label: 'Study', href: '/study', isPage: true },
-  { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
+  { label: 'About', href: 'https://paulpan.net/#about', hash: '#about' },
+  { label: 'Experience', href: 'https://paulpan.net/#experience', hash: '#experience' },
+  { label: 'Projects', href: 'https://paulpan.net/#projects', hash: '#projects' },
+  { label: 'Study', href: 'https://study.paulpan.net', isPage: true },
+  { label: 'Contact', href: 'https://paulpan.net/#contact', hash: '#contact', pinned: true },
 ]
 
 // Active-section band, as fractions of viewport height (below the sticky
@@ -115,7 +115,11 @@ export default function SiteNav() {
 
   const onHome = pathname === '/'
   const studyActive =
-    pathname === '/study' || pathname.startsWith('/study/')
+    pathname.startsWith('/system-design') ||
+    pathname.startsWith('/dsa') ||
+    pathname.startsWith('/library') ||
+    (typeof window !== 'undefined' &&
+      window.location.hostname.startsWith('study.'))
   const homeActive = onHome && activeHash === ''
 
   const renderLink = (link: NavEntry) => {

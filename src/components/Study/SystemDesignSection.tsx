@@ -52,7 +52,7 @@ export default function SystemDesignSection() {
         return next
           ? {
               label: `${attempted.has(next.id) ? 'Revisit prompt' : 'Next prompt'}: ${next.title}`,
-              href: `/study/system-design/practice/${next.id}`,
+              href: `/system-design/practice/${next.id}`,
             }
           : null
       }}
@@ -135,7 +135,7 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
                 'checklist-only'
               )}{' '}
               {item.note}{' '}
-              <Link href="/study/system-design?tab=practice">
+              <Link href="/system-design?tab=practice">
                 Practice prompts
               </Link>
             </li>
@@ -177,7 +177,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
                 <li key={p.id} className="study-practice-item">
                   <Link
                     className="study-unit-link"
-                    href={`/study/system-design/practice/${p.id}`}
+                    href={`/system-design/practice/${p.id}`}
                   >
                     {p.title}
                   </Link>{' '}
@@ -208,15 +208,15 @@ export function SystemDesignProblem({ promptId }: { promptId: string }) {
   return (
     <div className="study-study">
       <nav className="study-problem-nav" aria-label="Problem navigation">
-        <Link href="/study/system-design?tab=practice">← All prompts</Link>
+        <Link href="/system-design?tab=practice">← All prompts</Link>
         <span>
           {prev && (
-            <Link href={`/study/system-design/practice/${prev.id}`}>
+            <Link href={`/system-design/practice/${prev.id}`}>
               ← {prev.title}
             </Link>
           )}{' '}
           {next && (
-            <Link href={`/study/system-design/practice/${next.id}`}>
+            <Link href={`/system-design/practice/${next.id}`}>
               {next.title} →
             </Link>
           )}
@@ -398,7 +398,7 @@ function RubricAttempt({
     setAttemptError('')
     setConfirmRestoreAttempt(false)
     try {
-      const res = await fetch(`/api/study/history?type=rubric&id=${id}`)
+      const res = await fetch(`/api/history?type=rubric&id=${id}`)
       const body = (await res.json().catch(() => ({}))) as {
         attempt?: AttemptDetailView
         error?: string

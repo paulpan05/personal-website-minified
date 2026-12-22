@@ -1,0 +1,35 @@
+// Study hub host routing. The hub is served natively at the root of
+// its subdomains (hub /, /system-design, /dsa, /library, /api/*);
+// main hosts 404 those paths via the host guard. Both subdomains
+// serve it identically; study.paulpan.net is canonical.
+export const STUDY_HOSTS = ["study.paulpan.net", "study.panpaul.com"] as const;
+export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
+export const CANONICAL_STUDY_ORIGIN = "https://study.paulpan.net";
+
+/** Subdomain that mirrors a main host's /study paths. */
+export function studyHostForMainHost(host: string): string | null {
+	if (host === "paulpan.net" || host === "www.paulpan.net")
+		return "study.paulpan.net";
+	if (host === "panpaul.com" || host === "www.panpaul.com")
+		return "study.panpaul.com";
+	return null;
+}
+
+export function isStudyHost(host: string): boolean {
+	return (STUDY_HOSTS as readonly string[]).includes(host);
+}
+
+/**
+ * Hosts allowed to serve study pages/APIs: the study subdomains, plus
+ * local dev and Workers preview aliases (still Access/JWT fail-closed
+ * server-side). Main hosts and anything else get 404.
+ */
+export function isStudyServingHost(host: string): boolean {
+	const h = host.toLowerCase().split(":")[0];
+	return (
+		isStudyHost(h) ||
+		h === "localhost" ||
+		h === "127.0.0.1" ||
+		h.endsWith(".workers.dev")
+	);
+}
