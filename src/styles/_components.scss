@@ -427,3 +427,25 @@
   width: 28px;
   height: 28px;
 }
+
+// Study chrome: same nav/footer system, slimmer footer, mono external
+// link back to the main site. No personal anchors or contact block.
+.site-nav .study-external {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: $dim;
+}
+
+.site-nav .study-external:visited {
+  color: $dim;
+}
+
+.site-footer.study-footer {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding: 1.25rem $gutter 1.5rem;
+}

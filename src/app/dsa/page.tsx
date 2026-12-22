@@ -2,13 +2,12 @@ import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
 import DsaSection from '@/components/Study/DsaSection'
-import { SITE_NAME } from '@/lib/site'
 import { assertStudyHost } from '@/lib/study/host-guard'
 
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: `Data Structures & Algorithms Study — ${SITE_NAME}`,
+  title: `Data Structures & Algorithms Study — Study Hub`,
   description: 'Private DSA study plan with judged coding practice.',
   robots: { index: false, follow: false },
 }
