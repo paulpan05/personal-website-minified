@@ -69,7 +69,7 @@ export default function SiteNav() {
       if (!link.hash) {
         continue
       }
-      const el = document.querySelector(link.href.slice(1))
+      const el = document.querySelector(link.hash)
       if (!el) {
         continue
       }

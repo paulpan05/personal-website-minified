@@ -71,3 +71,32 @@ test("main hosts 404 study paths, homepage unaffected", async ({
 		}
 	}
 });
+
+test("study hosts get Study Hub chrome, main hosts personal chrome", async ({
+	request,
+}) => {
+	for (const host of ["study.paulpan.net", "study.panpaul.com"]) {
+		const hub = await (await request.get(`${ORIGIN}/`, { headers: { host } })).text();
+		expect(hub, host).toContain('aria-label="Study"');
+		expect(hub, host).toContain("Study Hub");
+		expect(hub, host).toContain("paulpan.net");
+		expect(hub, host).toContain("<title>Study Hub</title>");
+		expect(hub, host).not.toContain("Experience");
+		expect(hub, host).not.toContain("More About Me");
+		const lib = await (
+			await request.get(`${ORIGIN}/library`, { headers: { host } })
+		).text();
+		expect(lib, host).toContain('aria-label="Study"');
+		expect(lib, host).toContain("Language Library — Study Hub");
+		expect(lib, host).not.toContain("More About Me");
+	}
+	for (const host of ["paulpan.net", "panpaul.com"]) {
+		const home = await (await request.get(`${ORIGIN}/`, { headers: { host } })).text();
+		expect(home, host).toContain('aria-label="Site"');
+		expect(home, host).toContain("Experience");
+		expect(home, host).not.toContain('aria-label="Study"');
+	}
+	// Localhost/preview: study routes still get study chrome.
+	const local = await (await request.get(`${ORIGIN}/dsa`)).text();
+	expect(local).toContain('aria-label="Study"');
+});

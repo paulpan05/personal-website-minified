@@ -3,7 +3,6 @@ import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { SystemDesignProblem } from '@/components/Study/SystemDesignSection'
 import { PRACTICE } from '@/lib/study/system-design/content'
-import { SITE_NAME } from '@/lib/site'
 import { assertStudyHost } from '@/lib/study/host-guard'
 
 export const dynamic = 'force-dynamic'
@@ -17,8 +16,8 @@ export async function generateMetadata({
   const prompt = PRACTICE.find((p) => p.id === promptId)
   return {
     title: prompt
-      ? `${prompt.title} — System Design Practice — ${SITE_NAME}`
-      : `System Design Practice — ${SITE_NAME}`,
+      ? `${prompt.title} — System Design Practice — Study Hub`
+      : `System Design Practice — Study Hub`,
     description: 'Private rubric-judged system design prompt.',
     robots: { index: false, follow: false },
   }

@@ -7,7 +7,6 @@ import HighlightedProjects from '@/components/HighlightedProjects/HighlightedPro
 import StudyGate from '@/components/Study/StudyGate'
 import StudyHub from '@/components/Study/StudyHub'
 import { isStudyHost } from '@/lib/study/hosts'
-import { SITE_NAME } from '@/lib/site'
 
 export const dynamic = 'force-dynamic'
 
@@ -15,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const host = (await headers()).get('host') ?? ''
   if (isStudyHost(host.split(':')[0])) {
     return {
-      title: `Study — ${SITE_NAME}`,
+      title: 'Study Hub',
       description:
         'Private study hub: system design and data structures & algorithms.',
       robots: { index: false, follow: false },

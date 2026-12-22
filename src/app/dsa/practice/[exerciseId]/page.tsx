@@ -3,7 +3,6 @@ import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { DsaProblem } from '@/components/Study/DsaSection'
 import { DSA_EXERCISES, DSA_UNITS } from '@/lib/dsa/content'
-import { SITE_NAME } from '@/lib/site'
 import { assertStudyHost } from '@/lib/study/host-guard'
 
 export const dynamic = 'force-dynamic'
@@ -17,8 +16,8 @@ export async function generateMetadata({
   const exercise = DSA_EXERCISES.find((e) => e.id === exerciseId)
   return {
     title: exercise
-      ? `${exercise.title} — DSA Practice — ${SITE_NAME}`
-      : `DSA Practice — ${SITE_NAME}`,
+      ? `${exercise.title} — DSA Practice — Study Hub`
+      : `DSA Practice — Study Hub`,
     description: 'Private judged coding exercise.',
     robots: { index: false, follow: false },
   }

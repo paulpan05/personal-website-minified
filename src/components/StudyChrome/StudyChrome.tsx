@@ -1,0 +1,130 @@
+'use client'
+
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import { useState } from 'react'
+import SiteNav from '@/components/SiteNav/SiteNav'
+import SiteFooter from '@/components/SiteFooter/SiteFooter'
+
+const STUDY_LINKS = [
+  { label: 'System Design', href: '/system-design' },
+  { label: 'DSA', href: '/dsa' },
+  { label: 'Library', href: '/library' },
+]
+
+/** Routes that only exist on study-serving hosts. */
+function isStudyRoute(pathname: string): boolean {
+  return STUDY_LINKS.some(
+    (link) => pathname === link.href || pathname.startsWith(`${link.href}/`),
+  )
+}
+
+function StudyNav() {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const hubActive = pathname === '/'
+  return (
+    <nav
+      className="site-nav study-nav"
+      aria-label="Study"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <Link
+        href="/"
+        className={`site-wordmark${hubActive ? ' active' : ''}`}
+        aria-current={hubActive ? 'page' : undefined}
+      >
+        Study Hub
+      </Link>
+      <span
+        id="study-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        {STUDY_LINKS.map((link) => {
+          const active =
+            pathname === link.href || pathname.startsWith(`${link.href}/`)
+          return (
+            <Link
+              key={link.href}
+              href={link.href}
+              aria-current={active ? 'page' : undefined}
+              className={
+                [active ? 'active' : '', 'collapsible'].join(' ').trim() ||
+                undefined
+              }
+            >
+              {link.label}
+            </Link>
+          )
+        })}
+        <a className="study-external" href="https://paulpan.net">
+          paulpan.net <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="study-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function StudyFooter() {
+  return (
+    <footer className="site-footer study-footer">
+      <Link href="/" className="site-wordmark" aria-label="Study Hub home">
+        Study Hub
+      </Link>
+      <nav className="site-links" aria-label="Study footer">
+        {STUDY_LINKS.map((link) => (
+          <Link key={link.href} href={link.href}>
+            {link.label}
+          </Link>
+        ))}
+        <a href="https://paulpan.net">
+          paulpan.net <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
+/**
+ * Host-conditional chrome. Study subdomains get the Study Hub
+ * header/footer; main hosts keep the personal chrome. On localhost
+ * and Workers previews (which serve both), study routes get study
+ * chrome and everything else personal chrome — study routes 404 on
+ * main hosts, so route alone is a safe signal there.
+ */
+export default function SiteChrome({
+  studyHost,
+  children,
+}: {
+  studyHost: boolean
+  children: React.ReactNode
+}) {
+  const pathname = usePathname()
+  const study = studyHost || isStudyRoute(pathname)
+  return (
+    <>
+      {study ? <StudyNav /> : <SiteNav />}
+      {children}
+      {study ? <StudyFooter /> : <SiteFooter />}
+    </>
+  )
+}

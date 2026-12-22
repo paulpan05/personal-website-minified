@@ -8,11 +8,12 @@ import {
   SITE_URL,
 } from '@/lib/site'
 import { IBM_Plex_Mono, Sora } from 'next/font/google'
-import SiteNav from '@/components/SiteNav/SiteNav'
-import SiteFooter from '@/components/SiteFooter/SiteFooter'
+import { headers } from 'next/headers'
+import SiteChrome from '@/components/StudyChrome/StudyChrome'
+import { isStudyHost } from '@/lib/study/hosts'
 import BackToTop from '@/components/BackToTop/BackToTop'
 
-export const metadata: Metadata = {
+const PERSONAL_METADATA: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
   description: SITE_DESCRIPTION,
@@ -43,6 +44,26 @@ export const metadata: Metadata = {
   },
 }
 
+export async function generateMetadata(): Promise<Metadata> {
+  const host = (await headers()).get('host') ?? ''
+  if (isStudyHost(host.split(':')[0])) {
+    return {
+      ...PERSONAL_METADATA,
+      title: 'Study Hub',
+      description:
+        'Private study hub: system design, data structures & algorithms, and language library.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Study Hub',
+        description: 'Private study hub.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Study Hub' },
+    }
+  }
+  return PERSONAL_METADATA
+}
+
 // Design-system type voices, self-hosted at build time by next/font
 // (no runtime Google request). Consumed as CSS variables in
 // src/styles/_tokens.scss.
@@ -60,17 +81,18 @@ const plexMono = IBM_Plex_Mono({
   display: 'swap',
 })
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode
 }) {
+  const host = (await headers()).get('host') ?? ''
   return (
     <html lang="en" className={`${sora.variable} ${plexMono.variable}`}>
       <body>
-        <SiteNav />
-        {children}
-        <SiteFooter />
+        <SiteChrome studyHost={isStudyHost(host.split(':')[0])}>
+          {children}
+        </SiteChrome>
         <BackToTop />
       </body>
     </html>

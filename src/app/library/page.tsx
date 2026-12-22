@@ -2,13 +2,12 @@ import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
 import LibrarySection from '@/components/Study/LibrarySection'
-import { SITE_NAME } from '@/lib/site'
 import { assertStudyHost } from '@/lib/study/host-guard'
 
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: `Language Library — ${SITE_NAME}`,
+  title: `Language Library — Study Hub`,
   description:
     'Private standard-library study: imports, constructions, calls, and internals per judge language.',
   robots: { index: false, follow: false },
