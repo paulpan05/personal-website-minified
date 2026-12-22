@@ -5353,6 +5353,748 @@ export const LIBRARY_ENTRIES: Record<
       }
     }
   },
+  "numeric-math": {
+    "cpp": {
+      "short": {
+        "durationSec": 569,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "C++ numeric math"
+          },
+          {
+            "atSec": 35,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 72,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 113,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 157,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 197,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 241,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 286,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 329,
+            "title": "Internals"
+          },
+          {
+            "atSec": 372,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 418,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 461,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 504,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 890,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "C++ numeric math"
+          },
+          {
+            "atSec": 35,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 73,
+            "title": "Ranges table"
+          },
+          {
+            "atSec": 112,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 152,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 193,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 235,
+            "title": "Overflow-safe lcm"
+          },
+          {
+            "atSec": 275,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 314,
+            "title": "Modular inverse"
+          },
+          {
+            "atSec": 351,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 396,
+            "title": "Ceil and floor formulas"
+          },
+          {
+            "atSec": 441,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 485,
+            "title": "Math functions"
+          },
+          {
+            "atSec": 529,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 572,
+            "title": "Internals"
+          },
+          {
+            "atSec": 611,
+            "title": "Implementation internals"
+          },
+          {
+            "atSec": 655,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 702,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 744,
+            "title": "Digit extraction"
+          },
+          {
+            "atSec": 788,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 829,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "java": {
+      "short": {
+        "durationSec": 608,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Java numeric math"
+          },
+          {
+            "atSec": 42,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 81,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 125,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 170,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 215,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 263,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 310,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 357,
+            "title": "Internals"
+          },
+          {
+            "atSec": 400,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 443,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 489,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 548,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 950,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Java numeric math"
+          },
+          {
+            "atSec": 42,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 83,
+            "title": "Ranges table"
+          },
+          {
+            "atSec": 130,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 173,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 217,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 261,
+            "title": "Overflow-safe lcm"
+          },
+          {
+            "atSec": 303,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 345,
+            "title": "Modular inverse"
+          },
+          {
+            "atSec": 391,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 438,
+            "title": "Ceil and floor formulas"
+          },
+          {
+            "atSec": 482,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 530,
+            "title": "Math functions"
+          },
+          {
+            "atSec": 578,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 623,
+            "title": "Internals"
+          },
+          {
+            "atSec": 666,
+            "title": "Implementation internals"
+          },
+          {
+            "atSec": 706,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 750,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 795,
+            "title": "Digit extraction"
+          },
+          {
+            "atSec": 836,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 892,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "python": {
+      "short": {
+        "durationSec": 584,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Python numeric math"
+          },
+          {
+            "atSec": 40,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 87,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 130,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 179,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 228,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 277,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 321,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 365,
+            "title": "Internals"
+          },
+          {
+            "atSec": 407,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 450,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 492,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 537,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 926,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Python numeric math"
+          },
+          {
+            "atSec": 39,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 85,
+            "title": "Ranges table"
+          },
+          {
+            "atSec": 127,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 170,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 213,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 263,
+            "title": "Overflow-safe lcm"
+          },
+          {
+            "atSec": 308,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 356,
+            "title": "Modular inverse"
+          },
+          {
+            "atSec": 398,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 447,
+            "title": "Ceil and floor formulas"
+          },
+          {
+            "atSec": 490,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 532,
+            "title": "Math functions"
+          },
+          {
+            "atSec": 580,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 623,
+            "title": "Internals"
+          },
+          {
+            "atSec": 665,
+            "title": "Implementation internals"
+          },
+          {
+            "atSec": 709,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 753,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 795,
+            "title": "Digit extraction"
+          },
+          {
+            "atSec": 839,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 884,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "go": {
+      "short": {
+        "durationSec": 605,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Go numeric math"
+          },
+          {
+            "atSec": 42,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 77,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 123,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 174,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 225,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 272,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 324,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 367,
+            "title": "Internals"
+          },
+          {
+            "atSec": 410,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 457,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 503,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 548,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 961,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Go numeric math"
+          },
+          {
+            "atSec": 41,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 78,
+            "title": "Ranges table"
+          },
+          {
+            "atSec": 125,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 172,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 217,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 267,
+            "title": "Overflow-safe lcm"
+          },
+          {
+            "atSec": 314,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 362,
+            "title": "Modular inverse"
+          },
+          {
+            "atSec": 405,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 451,
+            "title": "Ceil and floor formulas"
+          },
+          {
+            "atSec": 498,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 547,
+            "title": "Math functions"
+          },
+          {
+            "atSec": 594,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 636,
+            "title": "Internals"
+          },
+          {
+            "atSec": 680,
+            "title": "Implementation internals"
+          },
+          {
+            "atSec": 723,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 770,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 814,
+            "title": "Digit extraction"
+          },
+          {
+            "atSec": 857,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 905,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "javascript": {
+      "short": {
+        "durationSec": 591,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "JavaScript numeric math"
+          },
+          {
+            "atSec": 43,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 88,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 134,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 177,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 224,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 271,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 314,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 364,
+            "title": "Internals"
+          },
+          {
+            "atSec": 413,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 454,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 498,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 543,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 940,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "JavaScript numeric math"
+          },
+          {
+            "atSec": 41,
+            "title": "Imports and ranges"
+          },
+          {
+            "atSec": 83,
+            "title": "Ranges table"
+          },
+          {
+            "atSec": 131,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 175,
+            "title": "Overflow semantics"
+          },
+          {
+            "atSec": 222,
+            "title": "gcd and lcm"
+          },
+          {
+            "atSec": 268,
+            "title": "Overflow-safe lcm"
+          },
+          {
+            "atSec": 311,
+            "title": "pow and modpow"
+          },
+          {
+            "atSec": 359,
+            "title": "Modular inverse"
+          },
+          {
+            "atSec": 403,
+            "title": "Division rounding"
+          },
+          {
+            "atSec": 451,
+            "title": "Ceil and floor formulas"
+          },
+          {
+            "atSec": 495,
+            "title": "Float precision"
+          },
+          {
+            "atSec": 541,
+            "title": "Math functions"
+          },
+          {
+            "atSec": 585,
+            "title": "abs pitfalls"
+          },
+          {
+            "atSec": 634,
+            "title": "Internals"
+          },
+          {
+            "atSec": 680,
+            "title": "Implementation internals"
+          },
+          {
+            "atSec": 723,
+            "title": "Worked: modpow"
+          },
+          {
+            "atSec": 764,
+            "title": "Worked: isqrt and digits"
+          },
+          {
+            "atSec": 808,
+            "title": "Digit extraction"
+          },
+          {
+            "atSec": 849,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 894,
+            "title": "Sources"
+          }
+        ]
+      }
+    }
+  },
   "ordered-maps-sets": {
     "cpp": {
       "short": {
