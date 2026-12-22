@@ -108,6 +108,25 @@
   }
 }
 
+// Back-to-hub link above section titles: mono pill, matches controls.
+.study-back {
+  display: inline-block;
+  margin-bottom: 0.875rem;
+  padding: 0.3125rem 0.875rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  color: $text;
+  font-family: $font-meta;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.study-back:hover {
+  background-color: $surface2;
+}
+
 // Sign-in-required / setup notice: tinted amber panel, borderless.
 .study-notice {
   margin-top: $section-gap;
