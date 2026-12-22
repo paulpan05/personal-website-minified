@@ -9,6 +9,3196 @@ export const LIBRARY_TABLES: Record<
   string,
   Partial<Record<LibraryLanguage, LibraryReferenceTable>>
 > = {
+  "binary-search-bounds": {
+    "cpp": {
+      "family": "binary-search-bounds",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/sorting"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::lower_bound / upper_bound / equal_range / binary_search in <algorithm>, plus std::ranges versions (C++20) with comparator + projection",
+        "topByDefault": "lower_bound = first not-less; upper_bound = first greater",
+        "imports": [
+          "#include <algorithm>  // bounds + sort",
+          "#include <vector>     // typical range",
+          "#include <functional> // std::less/greater"
+        ],
+        "versions": "classic forms since C++98; constexpr since C++20; std::ranges forms with projections since C++20",
+        "constructions": [
+          {
+            "op": "vector<T> a{...}; // already sorted literal",
+            "complexity": "O(n) copy",
+            "guarantee": "documented",
+            "note": "search does not sort or check"
+          },
+          {
+            "op": "std::sort(first,last[,comp]) then search",
+            "complexity": "O(n log n) comparisons",
+            "guarantee": "documented",
+            "note": "same comp for sort and search"
+          },
+          {
+            "op": "subrange [first,last) of a sorted range",
+            "complexity": "O(1) to form",
+            "guarantee": "documented",
+            "note": "bounds relative to subrange iterators"
+          },
+          {
+            "op": "std::ranges::sort(r) / ranges bounds on whole range",
+            "complexity": "O(n log n) / O(log n) comparisons",
+            "guarantee": "documented",
+            "note": "C++20; projection must match ordering"
+          },
+          {
+            "op": "copy of sorted range",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "iterators into the copy, not original"
+          },
+          {
+            "op": "associative container member lower_bound (set/map)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "prefer member over free algorithm on trees"
+          }
+        ],
+        "operations": [
+          {
+            "op": "std::lower_bound(first,last,value[,comp]) -> ForwardIt",
+            "complexity": "at most log2(N)+O(1) comparisons",
+            "guarantee": "documented",
+            "note": "first not-less; last if none; empty -> last"
+          },
+          {
+            "op": "std::upper_bound(first,last,value[,comp]) -> ForwardIt",
+            "complexity": "at most log2(N)+O(1) comparisons",
+            "guarantee": "documented",
+            "note": "first greater; last if none"
+          },
+          {
+            "op": "std::equal_range(first,last,value[,comp]) -> pair<It,It>",
+            "complexity": "at most 2*log2(N)+O(1) comparisons",
+            "guarantee": "documented",
+            "note": "{lower,upper}; equal iterators if absent"
+          },
+          {
+            "op": "std::binary_search(first,last,value[,comp]) -> bool",
+            "complexity": "at most log2(N)+O(1) comparisons",
+            "guarantee": "documented",
+            "note": "equivalence via comp both ways; no position"
+          },
+          {
+            "op": "std::ranges::lower_bound(r,value[,comp,proj])",
+            "complexity": "at most log2(N)+O(1) comp+proj",
+            "guarantee": "documented",
+            "note": "C++20; also iterator-sentinel form"
+          },
+          {
+            "op": "std::ranges::upper_bound / equal_range / binary_search",
+            "complexity": "log / 2log / log comparisons",
+            "guarantee": "documented",
+            "note": "equal_range returns subrange in ranges form"
+          },
+          {
+            "op": "insert at bound: v.insert(pos,x)",
+            "complexity": "O(n) shift for vector",
+            "guarantee": "documented",
+            "note": "search is log; insertion is not"
+          }
+        ],
+        "internals": [
+          {
+            "op": "precondition: range partitioned w.r.t. comp(element,value); sorted suffices",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "violation is undefined behavior"
+          },
+          {
+            "op": "comparisons logarithmic for all iterator categories; increments linear if not random-access",
+            "complexity": "log comparisons",
+            "guarantee": "documented",
+            "note": "forward iterators: distance+advance steps"
+          },
+          {
+            "op": "libstdc++: len=distance; half=len>>1; advance(mid,half); comp(mid,value)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "bits/stl_algobase.h __lower_bound"
+          },
+          {
+            "op": "libstdc++ equal_range: split at middle, recurse lower left / upper right",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "bits/stl_algo.h __equal_range"
+          },
+          {
+            "op": "midpoint via iterator advance, not (lo+hi)/2 index arithmetic",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "overflow avoided by difference types"
+          }
+        ],
+        "orderSemantics": "Equivalence is !comp(a,b) && !comp(b,a), not operator==. Descending data needs greater<> for both sort and search. Result may be end(); dereferencing it is UB.",
+        "pitfalls": [
+          "searching unsorted / wrong-comparator range = UB",
+          "dereferencing end() when target exceeds all",
+          "binary_search gives no position; use lower_bound",
+          "free algorithm on set/map: linear increments; use members",
+          "vector insert at bound is O(n) despite O(log n) search",
+          "projection in ranges form must match sort order"
+        ],
+        "idiom": "auto [lo,hi]=equal_range(...); count=hi-lo. Count in [x,y): lower_bound(y)-lower_bound(x). Answer search: hand-rolled half-open loop or ranges::partition_point on a predicate range.",
+        "sources": [
+          "cppreference: std::lower_bound / upper_bound / equal_range / binary_search (partitioned precondition, at most log2(N)+O(1) comparisons, linear increments for non-random-access iterators)",
+          "cppreference: std::ranges::lower_bound et al. (C++20, comparator + projection, borrowed range)",
+          "libstdc++ 13 bits/stl_algobase.h + bits/stl_algo.h (implementation-specific: distance, half = len>>1, advance) verified against local headers"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++20 -Wall -Wextra snippets/bounds.cpp: output '1 4 3 0 3' / '4 1' / '8'"
+    },
+    "java": {
+      "family": "binary-search-bounds",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/sorting"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.Arrays.binarySearch + Collections.binarySearch (insertion-point encoding -(ip)-1); NavigableSet floor/ceiling/lower/higher; hand-rolled lower/upper bound",
+        "topByDefault": "found: index >= 0; absent: -(insertion point) - 1",
+        "imports": [
+          "import java.util.Arrays;",
+          "import java.util.Collections;",
+          "import java.util.Comparator;",
+          "import java.util.NavigableSet; // TreeSet"
+        ],
+        "versions": "Arrays/Collections binarySearch since Java 1.2; range forms since 1.6; NavigableSet since 1.6; List.of since 9",
+        "constructions": [
+          {
+            "op": "int[] a = {...}; // sorted literal (any primitive/Object[])",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "overloads per primitive type + Object + comparator"
+          },
+          {
+            "op": "Arrays.sort(a[,from,to][,comparator]) then search",
+            "complexity": "O(n log n) typical; dual-pivot/object sort",
+            "guarantee": "implementation-note",
+            "note": "same ordering for sort and search"
+          },
+          {
+            "op": "List<T> sorted; Collections.binarySearch(list,key[,cmp])",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "ArrayList for log time; see RandomAccess note"
+          },
+          {
+            "op": "range form Arrays.binarySearch(a,from,to,key)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "since 1.6; from inclusive, to exclusive; bad range throws"
+          },
+          {
+            "op": "new TreeSet<>(collection) / TreeMap for floor/ceiling",
+            "complexity": "O(n log n) build",
+            "guarantee": "documented",
+            "note": "duplicates collapsed; returns elements, not indices"
+          },
+          {
+            "op": "copy: Arrays.copyOf / new ArrayList<>(list)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "search the copy if original must stay unsorted"
+          }
+        ],
+        "operations": [
+          {
+            "op": "Arrays.binarySearch(a,key) -> int",
+            "complexity": "O(log n) comparisons",
+            "guarantee": "documented",
+            "note": "index if found (any duplicate); else -(ip)-1"
+          },
+          {
+            "op": "Arrays.binarySearch(a,from,to,key[,cmp])",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "insertion point still absolute index"
+          },
+          {
+            "op": "Arrays.binarySearch(T[],key,Comparator)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "null comparator = natural ordering (Object form)"
+          },
+          {
+            "op": "Collections.binarySearch(list,key[,cmp])",
+            "complexity": "log(n) RandomAccess; O(n) traversals otherwise",
+            "guarantee": "implementation-note",
+            "note": "same -(ip)-1 encoding; undefined if unsorted"
+          },
+          {
+            "op": "decode: ip = r >= 0 ? r : -r - 1",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "ip = first element greater than key, or length"
+          },
+          {
+            "op": "NavigableSet.floor/ceiling/lower/higher(e) -> E or null",
+            "complexity": "O(log n) TreeSet",
+            "guarantee": "documented",
+            "note": "<=, >=, <, > respectively; null if none"
+          },
+          {
+            "op": "hand-rolled lowerBound/upperBound",
+            "complexity": "O(log n) by construction",
+            "guarantee": "not-guaranteed",
+            "note": "your code; needed for first/last/count"
+          }
+        ],
+        "internals": [
+          {
+            "op": "insertion point defined as first element greater than key, or length",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "encoding guarantees >=0 iff found"
+          },
+          {
+            "op": "no guarantee which duplicate is returned",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "binarySearch is not a bound"
+          },
+          {
+            "op": "Collections: iterator-based search for non-RandomAccess large lists",
+            "complexity": "O(n) traversals, O(log n) comparisons",
+            "guarantee": "implementation-note",
+            "note": "docs label algorithm descriptions implementation notes"
+          },
+          {
+            "op": "OpenJDK midpoint: (low + high) >>> 1 unsigned shift",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "avoids signed overflow; Arrays/Collections source"
+          },
+          {
+            "op": "TreeSet backed by TreeMap (red-black tree)",
+            "complexity": "O(log n) navigation",
+            "guarantee": "documented",
+            "note": "based on TreeMap per docs; no index access"
+          }
+        ],
+        "orderSemantics": "Ascending natural ordering or the supplied Comparator; results undefined if not sorted accordingly. Duplicates: any index may be returned. NavigableSet collapses duplicates and returns null past the ends.",
+        "pitfalls": [
+          "treating negative result as -1 / not-found only; decode -(ip)-1",
+          "assuming binarySearch finds first duplicate",
+          "Collections.binarySearch on LinkedList: O(n) traversals",
+          "range form: toIndex exclusive; invalid range throws",
+          "floor/ceiling return elements or null, not indices; duplicates collapsed",
+          "midpoint (lo+hi)/2 overflow in hand-rolled code; use lo+(hi-lo)/2"
+        ],
+        "idiom": "Decode ip=-r-1 to insert-if-absent. First/last/count: hand-rolled lower/upper bound. Nearest value in a set: TreeSet floor/ceiling.",
+        "sources": [
+          "Oracle Java SE API: java.util.Arrays.binarySearch (all primitive/Object/comparator/range overloads, -(insertion point)-1 encoding, undefined if unsorted)",
+          "Oracle Java SE API: java.util.Collections.binarySearch (log(n) RandomAccess; O(n) traversals + O(log n) comparisons otherwise; implementation-note status)",
+          "Oracle Java SE API: java.util.NavigableSet / TreeSet floor, ceiling, lower, higher (null if none)",
+          "OpenJDK source Arrays.binarySearch0 / Collections binary search (implementation-specific: unsigned-shift midpoint)"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK locally; snippets/Bounds.java follows Oracle documented API; stated in narration, sources slide, and reference table"
+    },
+    "python": {
+      "family": "binary-search-bounds",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/sorting"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "bisect module: bisect_left/bisect_right (alias bisect), insort_left/insort_right (alias insort), lo/hi window, key= since 3.10",
+        "topByDefault": "bisect_left = before equals; bisect_right = after equals",
+        "imports": [
+          "from bisect import bisect_left, bisect_right",
+          "from bisect import insort, insort_left",
+          "import bisect  # module form"
+        ],
+        "versions": "bisect long-standing stdlib; key= parameter added Python 3.10 (all six functions)",
+        "constructions": [
+          {
+            "op": "a = [1,3,3,3,7,9]  # sorted list literal",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "module maintains sorted lists; does not check"
+          },
+          {
+            "op": "a.sort() in place / sorted(a) copy",
+            "complexity": "O(n log n) comparisons",
+            "guarantee": "documented",
+            "note": "Timsort; key= must match bisect key="
+          },
+          {
+            "op": "window lo/hi arguments on every function",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "search restricted to a[lo:hi]; lo<0 raises ValueError"
+          },
+          {
+            "op": "records sorted by field + key= (3.10+)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "search value is a key, not a record"
+          },
+          {
+            "op": "build by repeated insort",
+            "complexity": "O(n^2) total",
+            "guarantee": "documented",
+            "note": "each insert shifts O(n); sort once instead"
+          },
+          {
+            "op": "tuple/list of keys extracted once",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "docs recipe to avoid repeated key calls"
+          }
+        ],
+        "operations": [
+          {
+            "op": "bisect_left(a,x,lo=0,hi=len(a),*,key=None) -> int",
+            "complexity": "O(log n) comparisons",
+            "guarantee": "documented",
+            "note": "all a[lo:i] < x <= a[i:hi]; before equals"
+          },
+          {
+            "op": "bisect_right(a,x,...) / bisect alias -> int",
+            "complexity": "O(log n) comparisons",
+            "guarantee": "documented",
+            "note": "all a[lo:i] <= x < a[i:hi]; after equals"
+          },
+          {
+            "op": "insort_left(a,x,...) -> None",
+            "complexity": "O(n): log search + linear insert",
+            "guarantee": "documented",
+            "note": "inserts before equals; mutates a"
+          },
+          {
+            "op": "insort_right(a,x,...) / insort alias -> None",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "inserts after equals; key applied to x too"
+          },
+          {
+            "op": "membership: i=bisect_left(a,x); i<len(a) and a[i]==x",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "bisect alone never confirms presence"
+          },
+          {
+            "op": "count: bisect_right(a,x)-bisect_left(a,x)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "two searches"
+          },
+          {
+            "op": "empty list: bisect_* -> lo (0); insort inserts",
+            "complexity": "O(1) search",
+            "guarantee": "documented",
+            "note": "no exception for empty"
+          }
+        ],
+        "internals": [
+          {
+            "op": "partition postconditions stated with all(...) over slices",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "the contract is the partition, not the loop"
+          },
+          {
+            "op": "CPython loop: while lo<hi: mid=(lo+hi)//2; compare a[mid] < x",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "Lib/bisect.py, read locally 3.12.3"
+          },
+          {
+            "op": "C accelerator _bisect overwrites Python definitions when available",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "from _bisect import * at module end"
+          },
+          {
+            "op": "key results discarded; key called per probe, not cached",
+            "complexity": "O(log n) key calls",
+            "guarantee": "documented",
+            "note": "docs: stateless, discard key results"
+          },
+          {
+            "op": "arbitrary-precision ints: midpoint cannot overflow",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "language semantics; (lo+hi)//2 is safe"
+          }
+        ],
+        "orderSemantics": "Ascending order by element comparison or key=. Descending data needs negated keys or reversed logic — no reverse parameter. NaN breaks ordering assumptions silently.",
+        "pitfalls": [
+          "bisect returns a position, not presence; check a[i]==x",
+          "insort is O(n) despite O(log n) search; building by insort is O(n^2)",
+          "key= asymmetry: bisect takes a key value, insort takes a full record",
+          "key= needs Python 3.10+; pre-3.10 use extracted key list",
+          "unsorted list: wrong index, no error",
+          "hi is exclusive and defaults to len(a); lo<0 raises ValueError"
+        ],
+        "idiom": "first=bisect_left, past-last=bisect_right, count=difference. Grade/range lookup: bisect_right on breakpoints. Records: key=itemgetter(field) with key value searched.",
+        "sources": [
+          "Python documentation: bisect — Array bisection algorithm (partition definitions, insort O(n), key= since 3.10, key asymmetry, discarded key results)",
+          "CPython Lib/bisect.py (read locally, Python 3.12.3) for the half-open loop and _bisect C accelerator overwrite — implementation-specific"
+        ]
+      },
+      "snippetVerification": "run locally Python 3.12.3 snippets/bounds.py: output '1 4 3 4' / '1 3' / '[1, 3, 3, 3, 3, 5, 7, 9]' / '8'"
+    },
+    "go": {
+      "family": "binary-search-bounds",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/sorting"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "sort.Search (predicate form) + sort.SearchInts/SearchFloat64s/SearchStrings; slices.BinarySearch/BinarySearchFunc (Go 1.21+, index + found bool)",
+        "topByDefault": "Search/SearchInts = lower bound; BinarySearch = earliest index + found",
+        "imports": [
+          "import \"sort\"   // Search, SearchInts",
+          "import \"slices\" // BinarySearch (1.21+)",
+          "import \"cmp\"    // cmp.Compare for Func"
+        ],
+        "versions": "sort.Search/SearchInts long-standing; slices.BinarySearch/BinarySearchFunc since Go 1.21; cmp package also 1.21",
+        "constructions": [
+          {
+            "op": "a := []int{1,3,3,3,7,9}  // sorted slice literal",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "nil/empty slice searches return 0"
+          },
+          {
+            "op": "sort.Ints/Strings/Float64s or slices.Sort(a)",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "slices.Sort needs cmp.Ordered elements"
+          },
+          {
+            "op": "sort.Slice / slices.SortFunc with less/cmp",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "search predicate/cmp must match sort order"
+          },
+          {
+            "op": "subslice a[lo:hi] of sorted slice",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "indices relative to subslice"
+          },
+          {
+            "op": "copy: slices.Clone(a) then sort the copy",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "original order preserved"
+          },
+          {
+            "op": "predicate domain [0,n) with no slice at all",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "sort.Search is binary search on the answer"
+          }
+        ],
+        "operations": [
+          {
+            "op": "sort.Search(n, f func(int) bool) -> int",
+            "complexity": "O(log n) calls to f",
+            "guarantee": "documented",
+            "note": "smallest i in [0,n) with f(i); n if none; f only called in range"
+          },
+          {
+            "op": "sort.SearchInts(a,x) / SearchStrings / SearchFloat64s",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "lower bound; insertion index, may be len(a)"
+          },
+          {
+            "op": "IntSlice/StringSlice/Float64Slice .Search(x) methods",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "receiver forms of the above"
+          },
+          {
+            "op": "slices.BinarySearch(x,target) -> (int,bool)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "earliest position where found or would appear; Go 1.21+"
+          },
+          {
+            "op": "slices.BinarySearchFunc(x,target,cmp func(E,T) int)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "target type may differ from element type"
+          },
+          {
+            "op": "upper bound: sort.Search with a[i] > x predicate",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "no dedicated upper-bound function"
+          },
+          {
+            "op": "insert: slices.Insert(a,i,x) at bound",
+            "complexity": "O(n) shift",
+            "guarantee": "documented",
+            "note": "search log, insert linear"
+          }
+        ],
+        "internals": [
+          {
+            "op": "Search assumes f monotone: f(i) true implies f(i+1) true",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "non-monotone predicate: unspecified result"
+          },
+          {
+            "op": "Search calls f only for i in [0,n)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "safe to index a[i] inside f"
+          },
+          {
+            "op": "source invariant: f(i-1)=false, f(j)=true; mid via unsigned shift",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "src/sort/search.go comment + code"
+          },
+          {
+            "op": "BinarySearch documented as earliest position (unlike Java)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "duplicates: first index guaranteed"
+          },
+          {
+            "op": "no error returns anywhere; unsorted input gives wrong index silently",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "precondition is caller's"
+          }
+        ],
+        "orderSemantics": "Ascending order; descending search flips the predicate (a[i] <= x). BinarySearchFunc cmp must implement the slice's ordering: negative/zero/positive. Float NaN ordering breaks SearchFloat64s assumptions.",
+        "pitfalls": [
+          "SearchInts is a lower bound, not presence; check i<len(a) && a[i]==x",
+          "no upper-bound function; write the > predicate",
+          "slices.BinarySearch needs Go 1.21+",
+          "non-monotone predicate to sort.Search: meaningless result",
+          "BinarySearchFunc cmp sign convention: element vs target",
+          "insert via slices.Insert is O(n)"
+        ],
+        "idiom": "lo=SearchInts(a,x); hi=Search(len, a[i]>x); count=hi-lo. Presence+position: slices.BinarySearch. Answer search: sort.Search directly on the predicate.",
+        "sources": [
+          "pkg.go.dev/sort: Search, SearchInts, SearchFloat64s, SearchStrings (smallest true index, insertion point, may be len(a))",
+          "pkg.go.dev/slices: BinarySearch / BinarySearchFunc (earliest position, found bool, cmp contract; Go 1.21+)",
+          "Go source src/sort/search.go (implementation-specific: invariant f(i-1)=false, f(j)=true; midpoint as unsigned shift)"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain locally; snippets/bounds.go follows pkg.go.dev sort/slices documented API; stated in narration, sources slide, and reference table"
+    },
+    "javascript": {
+      "family": "binary-search-bounds",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/binary-search",
+        "dsa/sorting"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "No builtin binary search in ECMAScript/Node stdlib; hand-rolled lower/upper bound on Array/TypedArray; sort numeric comparator required",
+        "topByDefault": "your lowerBound = first >= x; upperBound = first > x",
+        "imports": [
+          "// none — no binary-search builtin",
+          "// Array.prototype.sort((a,b)=>a-b)",
+          "// TypedArray sort: numeric default"
+        ],
+        "versions": "TypedArray.prototype.sort ES2015; stable Array sort ES2019; no binary-search API in any edition",
+        "constructions": [
+          {
+            "op": "const a = [1,3,3,3,7,9]  // sorted array literal",
+            "complexity": "O(n)",
+            "guarantee": "not-guaranteed",
+            "note": "your data; nothing checks sortedness"
+          },
+          {
+            "op": "a.sort((x,y)=>x-y)  // numeric ascending",
+            "complexity": "complexity not spec-guaranteed",
+            "guarantee": "not-guaranteed",
+            "note": "default sort is string order: [10,9,1]->[1,10,9]"
+          },
+          {
+            "op": "a.toSorted((x,y)=>x-y)  // copy, ES2023",
+            "complexity": "not spec-guaranteed",
+            "guarantee": "documented",
+            "note": "original untouched"
+          },
+          {
+            "op": "new Int32Array([...]).sort()  // TypedArray",
+            "complexity": "not spec-guaranteed",
+            "guarantee": "documented",
+            "note": "numeric default; fixed length; in place"
+          },
+          {
+            "op": "records: sort by key field, search by key",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "comparator must be consistent/transitive (MDN)"
+          },
+          {
+            "op": "subarray / slice window",
+            "complexity": "O(1) view / O(n) copy",
+            "guarantee": "documented",
+            "note": "TypedArray subarray shares memory"
+          }
+        ],
+        "operations": [
+          {
+            "op": "lowerBound(a,x) hand-rolled -> first index a[i]>=x",
+            "complexity": "O(log n) by construction",
+            "guarantee": "not-guaranteed",
+            "note": "returns a.length if none; empty -> 0"
+          },
+          {
+            "op": "upperBound(a,x) hand-rolled -> first index a[i]>x",
+            "complexity": "O(log n) by construction",
+            "guarantee": "not-guaranteed",
+            "note": "count = upper - lower"
+          },
+          {
+            "op": "presence: i=lowerBound(a,x); i<a.length && a[i]===x",
+            "complexity": "O(log n)",
+            "guarantee": "not-guaranteed",
+            "note": "strict equality; NaN never found"
+          },
+          {
+            "op": "Array.prototype.includes/indexOf",
+            "complexity": "O(n) linear",
+            "guarantee": "documented",
+            "note": "not a binary search; unsorted-safe"
+          },
+          {
+            "op": "Array.prototype.sort(compareFn)",
+            "complexity": "not spec-guaranteed",
+            "guarantee": "not-guaranteed",
+            "note": "stable ES2019+; inconsistent cmp undefined-ish"
+          },
+          {
+            "op": "TypedArray.prototype.sort([compareFn])",
+            "complexity": "not spec-guaranteed",
+            "guarantee": "not-guaranteed",
+            "note": "numeric default; NaN last, -0 before 0"
+          },
+          {
+            "op": "insert: a.splice(i,0,x)",
+            "complexity": "O(n) shift",
+            "guarantee": "documented",
+            "note": "search log, insert linear"
+          }
+        ],
+        "internals": [
+          {
+            "op": "half-open [lo,hi) invariant is yours to maintain",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "one comparison per iteration in bound form"
+          },
+          {
+            "op": "numbers are IEEE-754 doubles; indices exact to 2^53-1",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "midpoint overflow not practical; >> truncates to int32"
+          },
+          {
+            "op": "V8 elements kinds: packed/holey, SMI/double/elements",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "holes from delete/length tricks downgrade kind"
+          },
+          {
+            "op": "sort algorithm + complexity engine-chosen",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "spec requires stability, not a bound"
+          },
+          {
+            "op": "comparator returning NaN treated as 0 (equal)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "MDN sort contract"
+          }
+        ],
+        "orderSemantics": "Ascending numeric only if you sorted that way; default Array sort is lexicographic UTF-16. NaN in data or comparator breaks ordering; TypedArray sort places NaN last.",
+        "pitfalls": [
+          "default sort() orders numbers as strings",
+          "(lo+hi)>>1 truncates to 32-bit; use Math.floor((hi-lo)/2)+lo",
+          "assuming a builtin exists in Node/browsers — it does not",
+          "NaN target/elements: comparisons false, bounds meaningless",
+          "splice insertion O(n); repeated sorted insert is quadratic",
+          "holes in array: undefined reads break comparisons"
+        ],
+        "idiom": "Write lowerBound/upperBound once (~10 lines each), reuse for first/last/count/range/answer. Sort with (a,b)=>a-b, or TypedArray for pure numbers.",
+        "sources": [
+          "MDN: Array.prototype.sort() (default string/UTF-16 order, comparator contract, stability since ES2019, inconsistent comparator not well-defined)",
+          "MDN: TypedArray.prototype.sort() (numeric default, in place, not generic)",
+          "ECMAScript spec (ECMA-262): no Array/TypedArray binary-search method; sort complexity not guaranteed",
+          "V8 docs/blog: elements kinds (implementation-specific backing-store behavior)"
+        ]
+      },
+      "snippetVerification": "run Node v24.22.1 snippets/bounds.js: output '1 4 3 4' / '[ 1, 9, 10 ] [ 1, 10, 9 ] [ 1, 9, 10 ]' / '8'"
+    }
+  },
+  "bitsets-bit-operations": {
+    "cpp": {
+      "family": "bitsets-bit-operations",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/bit-manipulation",
+        "dsa/dynamic-programming",
+        "dsa/backtracking"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::bitset<N> (compile-time width) + <bit> unsigned functions (C++20); no std dynamic bitset",
+        "topByDefault": "n/a (bit 0 is least significant; string/print MSB first)",
+        "imports": [
+          "#include <bitset>  // std::bitset<N>",
+          "#include <bit>  // popcount/countr_zero/rotl (C++20)",
+          "#include <cstdint>  // uint32_t/uint64_t",
+          "#include <string>  // string ctor"
+        ],
+        "versions": "bitset since C++98; <bit> counting/rotation since C++20; two's complement signed since C++20",
+        "constructions": [
+          {
+            "op": "bitset<N> b;",
+            "complexity": "O(N/word)",
+            "guarantee": "documented",
+            "note": "all zero; N compile-time"
+          },
+          {
+            "op": "bitset<N> b(unsigned long long);",
+            "complexity": "O(N/word)",
+            "guarantee": "documented",
+            "note": "low bits from value"
+          },
+          {
+            "op": "bitset<N> b(string[, pos[, n[, zero[, one]]]]);",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "rightmost char = bit 0"
+          },
+          {
+            "op": "copy / move",
+            "complexity": "O(N/word)",
+            "guarantee": "documented",
+            "note": "value semantics"
+          },
+          {
+            "op": "runtime-width / dynamic bitset",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT in std; use vector<uint64_t> + tail mask, or vector<bool> (packed, proxy refs)"
+          }
+        ],
+        "operations": [
+          {
+            "op": "test(pos) -> bool",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "throws std::out_of_range"
+          },
+          {
+            "op": "operator[](pos) -> proxy",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "unchecked; UB out of range"
+          },
+          {
+            "op": "set/reset/flip([pos]) -> bitset&",
+            "complexity": "O(1) / O(N/word)",
+            "guarantee": "documented",
+            "note": "pos form throws out_of_range"
+          },
+          {
+            "op": "count() / size() / any/all/none",
+            "complexity": "O(N/word) / O(1)",
+            "guarantee": "documented",
+            "note": "count = set bits"
+          },
+          {
+            "op": "& | ^ ~ << >> and assign forms",
+            "complexity": "O(N/word)",
+            "guarantee": "documented",
+            "note": "same N throughout"
+          },
+          {
+            "op": "to_string() / operator<<",
+            "complexity": "O(N)",
+            "guarantee": "documented",
+            "note": "MSB first"
+          },
+          {
+            "op": "to_ulong() / to_ullong()",
+            "complexity": "O(N/word)",
+            "guarantee": "documented",
+            "note": "throws overflow_error if bits do not fit"
+          },
+          {
+            "op": "std::popcount(x) -> int",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "C++20, unsigned types only"
+          },
+          {
+            "op": "countl_zero/countr_zero(x) -> int",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "width of type; countr_zero(0)=width"
+          },
+          {
+            "op": "rotl/rotr(x, s)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "any s incl. negative; wraps in width"
+          },
+          {
+            "op": "bit_width / has_single_bit / bit_ceil/floor",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "C++20 <bit>"
+          }
+        ],
+        "internals": [
+          {
+            "op": "array of unsigned long words (_WordT), bit i in word i/wordsize",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bitset header"
+          },
+          {
+            "op": "count via __builtin_popcount over words",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bit header"
+          },
+          {
+            "op": "_Find_first()/_Find_next(pos)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ extension, returns N if none; NOT std"
+          },
+          {
+            "op": "tail bits of top word masked",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "keeps count/equality exact"
+          },
+          {
+            "op": "unsigned overflow wraps; signed overflow/shift>=width UB",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "language rules"
+          }
+        ],
+        "orderSemantics": "Bit 0 is least significant; printing/string MSB first. No std set-bit iteration; portable loop is countr_zero + x&(x-1) on integers.",
+        "pitfalls": [
+          "signed overflow / oversized shift = UB",
+          "1<<31 signed; write 1u/1ull",
+          "popcount rejects signed types",
+          "bitset width compile-time only",
+          "to_ullong throws overflow_error",
+          "_Find_first is libstdc++-only"
+        ],
+        "idiom": "Masks in uint32_t/uint64_t + <bit>; bitset<N> for named compile-time flags; vector<uint64_t>+tail mask for runtime width.",
+        "sources": [
+          "cppreference: std::bitset (constructors, test/set/flip, count, to_ulong/to_ullong exceptions)",
+          "cppreference: <bit> header (C++20 popcount/countl_zero/countr_zero/rotl/rotr/bit_width/has_single_bit)",
+          "libstdc++ 13 headers bitset and bit (implementation-specific: _WordT storage, _Find_first/_Find_next, __builtin_popcount)"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++20 -Wall -Wextra snippets/bits.cpp: 0000101110 4 1 46 / 3 3 25 3 7 / 0 2147483648 / 8 4 3 6"
+    },
+    "java": {
+      "family": "bitsets-bit-operations",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/bit-manipulation",
+        "dsa/dynamic-programming",
+        "dsa/backtracking"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.BitSet (growable) + Integer/Long bit helpers; signed int/long only",
+        "topByDefault": "n/a (bit 0 least significant; length = highest set bit + 1)",
+        "imports": [
+          "import java.util.BitSet;",
+          "// Integer/Long helpers are java.lang, no import"
+        ],
+        "versions": "BitSet since Java 1.0; stream() and unsigned helpers since Java 8",
+        "constructions": [
+          {
+            "op": "new BitSet()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty, grows on set"
+          },
+          {
+            "op": "new BitSet(nbits)",
+            "complexity": "O(nbits/64)",
+            "guarantee": "documented",
+            "note": "capacity hint; negative -> NegativeArraySizeException"
+          },
+          {
+            "op": "BitSet.valueOf(long[]/byte[]/LongBuffer)",
+            "complexity": "O(words)",
+            "guarantee": "documented",
+            "note": "word 0 = bits 0..63"
+          },
+          {
+            "op": "clone()",
+            "complexity": "O(words)",
+            "guarantee": "documented",
+            "note": "independent copy"
+          }
+        ],
+        "operations": [
+          {
+            "op": "set/clear/flip(i) and (from,to)",
+            "complexity": "amortized O(1) set",
+            "guarantee": "documented",
+            "note": "negative index -> IndexOutOfBoundsException"
+          },
+          {
+            "op": "get(i) -> boolean",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "false beyond length"
+          },
+          {
+            "op": "cardinality() / isEmpty() / length() / size()",
+            "complexity": "O(words)",
+            "guarantee": "documented",
+            "note": "length logical; size impl-related capacity"
+          },
+          {
+            "op": "nextSetBit/nextClearBit/previousSetBit -> int",
+            "complexity": "O(words) worst",
+            "guarantee": "documented",
+            "note": "-1 if none; sparse iteration idiom"
+          },
+          {
+            "op": "and/or/xor/andNot(other) -> void",
+            "complexity": "O(words)",
+            "guarantee": "documented",
+            "note": "mutate receiver"
+          },
+          {
+            "op": "intersects(other) / toLongArray() / stream()",
+            "complexity": "O(words)",
+            "guarantee": "documented",
+            "note": "stream since Java 8"
+          },
+          {
+            "op": "Integer.bitCount / Long.bitCount",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "one bits in two's complement"
+          },
+          {
+            "op": "numberOfLeadingZeros/TrailingZeros",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "width (32/64) for zero"
+          },
+          {
+            "op": "rotateLeft/rotateRight, highest/lowestOneBit, reverse",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "distance mod width"
+          },
+          {
+            "op": ">> arithmetic, >>> logical, << ",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "shift distance masked mod width (JLS)"
+          }
+        ],
+        "internals": [
+          {
+            "op": "long[] words, bit i in words[i/64] at i%64, wordsInUse",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK BitSet.java"
+          },
+          {
+            "op": "cardinality sums Long.bitCount over words in use",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK source"
+          },
+          {
+            "op": "growth doubles backing array; size() impl-related",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "API explicitly allows size to change"
+          },
+          {
+            "op": "overflow wraps two's complement, never throws",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "JLS"
+          }
+        ],
+        "orderSemantics": "Indexed by nonnegative int; get beyond length is false. Not synchronized. Equals/hashCode by set bits.",
+        "pitfalls": [
+          "1<<40 is int math; write 1L<<40",
+          "shift distance masked mod width",
+          ">> copies sign; >>> fills zeros",
+          "numberOfTrailingZeros(0)=width",
+          "BitSet ops mutate receiver",
+          "length() != size()"
+        ],
+        "idiom": "BitSet for runtime flag sets + nextSetBit iteration; int/long masks for subset/DP state; >>> and unsigned helpers for unsigned view.",
+        "sources": [
+          "Oracle Java SE API: java.util.BitSet (constructors, set/get/flip, cardinality, nextSetBit, and/or/xor/andNot)",
+          "Oracle Java SE API: java.lang.Integer / Long (bitCount, numberOfLeadingZeros/TrailingZeros, rotateLeft/Right, highest/lowestOneBit)",
+          "OpenJDK BitSet.java source (implementation-specific: long[] words, 64 bits per word, wordsInUse)"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK locally; snippets/Bits.java follows Oracle documented API (BitSet, Integer helpers, >>>)"
+    },
+    "python": {
+      "family": "bitsets-bit-operations",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/bit-manipulation",
+        "dsa/dynamic-programming",
+        "dsa/backtracking"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "int itself: arbitrary precision, infinite sign-bit model; no separate bitset type needed",
+        "topByDefault": "n/a (bit 0 least significant; negatives have infinite ones)",
+        "imports": [
+          "# none — int and operators are built in"
+        ],
+        "versions": "bit_length since 3.1; to_bytes/from_bytes since 3.2; bit_count since 3.10; int str digit limit since 3.11",
+        "constructions": [
+          {
+            "op": "0b1011 / 0o / 0x literals, underscores",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "any width"
+          },
+          {
+            "op": "int(s, base) / int.from_bytes(b, order)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "parse text / bytes"
+          },
+          {
+            "op": "(1 << n) - 1 all-ones mask; 1 << i single bit",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "width is a formula you maintain"
+          }
+        ],
+        "operations": [
+          {
+            "op": "& | ^ ~ << >> and augmented forms",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "infinite two's complement model; ~x=-x-1"
+          },
+          {
+            "op": "x << n / x >> n",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "times/floor-div 2**n; n<0 -> ValueError"
+          },
+          {
+            "op": "int.bit_length() -> int",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "abs value, excl. sign; 0 -> 0"
+          },
+          {
+            "op": "int.bit_count() -> int",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "one bits of abs value; 3.10+"
+          },
+          {
+            "op": "trailing zeros",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "no call; (x & -x).bit_length()-1 for x!=0"
+          },
+          {
+            "op": "to_bytes(length, order, signed=) / from_bytes",
+            "complexity": "O(length)",
+            "guarantee": "documented",
+            "note": "OverflowError if value does not fit"
+          },
+          {
+            "op": "bin/hex/format(x, '010b')",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "zero-padded fields via format"
+          }
+        ],
+        "internals": [
+          {
+            "op": "sign + array of 30-bit digits (this build)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython 3.12.3, sys.int_info verified"
+          },
+          {
+            "op": "big-int ops linear in digit count, in C",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "whole-int algebra beats per-bit loops"
+          },
+          {
+            "op": "small-int caching",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "never rely on identity"
+          }
+        ],
+        "orderSemantics": "No truncation or unsigned shift; fixed-width semantics require explicit masking x & ((1<<w)-1) after ops.",
+        "pitfalls": [
+          "no wraparound: mask to width yourself",
+          "~x and negatives have infinite ones",
+          ">> floors toward -inf",
+          "negative shift count ValueError",
+          "bit_count needs 3.10+",
+          "huge decimal str digit limit"
+        ],
+        "idiom": "int mask as bitset/DP state; bit_count/bit_length to measure; clear-lowest loop for sparse iteration; mask after ~,-,+,<< for fixed width.",
+        "sources": [
+          "Python docs: Numeric Types (int arbitrary precision; bitwise ops as infinite two's complement; shift rules)",
+          "Python docs: int.bit_length (3.1+) and int.bit_count (3.10+); int.to_bytes/from_bytes",
+          "CPython implementation (implementation-specific: 30-bit digits via sys.int_info, verified locally Python 3.12.3)"
+        ]
+      },
+      "snippetVerification": "run python3 (3.12.3) snippets/bits.py: 3 7 101 / -6 -1 4294967295 4294967295 / 8 4 3 6 0000101111 / 002f 47 / ValueError: negative shift count"
+    },
+    "go": {
+      "family": "bitsets-bit-operations",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/bit-manipulation",
+        "dsa/dynamic-programming",
+        "dsa/backtracking"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "fixed-width uint32/uint64 masks + math/bits; []uint64 for wide sets; no std dynamic bitset",
+        "topByDefault": "n/a (bit 0 least significant; unsignedness lives in the type)",
+        "imports": [
+          "import \"math/bits\"  // OnesCount/TrailingZeros/RotateLeft"
+        ],
+        "versions": "math/bits since Go 1.9; binary literals/underscores since Go 1.13",
+        "constructions": [
+          {
+            "op": "var x uint64 = 0b1011_0100",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "name the width; uint is platform-sized"
+          },
+          {
+            "op": "conversions uint32(x)/int64(x)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "truncate/reinterpret; no implicit conversion"
+          },
+          {
+            "op": "make([]uint64, (n+63)/64) wide set",
+            "complexity": "O(words)",
+            "guarantee": "documented",
+            "note": "hand-rolled; tail mask required"
+          },
+          {
+            "op": "math/big.Int",
+            "complexity": "allocates",
+            "guarantee": "documented",
+            "note": "arbitrary precision numbers, not DP state"
+          }
+        ],
+        "operations": [
+          {
+            "op": "& | ^ &^ (and-not) ^x complement",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "&^ clears bits of right operand"
+          },
+          {
+            "op": "<< >> shifts",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "overshift defined; signed >> arithmetic"
+          },
+          {
+            "op": "bits.OnesCount64(x) (8/16/32/uint forms)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "population count"
+          },
+          {
+            "op": "bits.TrailingZeros64/LeadingZeros64",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "width (64) for zero"
+          },
+          {
+            "op": "bits.Len64(x)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "bits needed; 0 for zero"
+          },
+          {
+            "op": "bits.RotateLeft64(x, k)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "k mod width; negative rotates right"
+          },
+          {
+            "op": "bits.Reverse64/ReverseBytes64; Add/Sub/Mul/Div carry forms",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "multiword arithmetic support"
+          }
+        ],
+        "internals": [
+          {
+            "op": "math/bits may be implemented directly by compiler",
+            "complexity": "—",
+            "guarantee": "implementation-note",
+            "note": "stated in package docs; arch/release dependent"
+          },
+          {
+            "op": "wide set: slice header + []uint64 words, tail masked",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "your structure; append growth is runtime policy"
+          },
+          {
+            "op": "runtime overflow wraps; constant overflow is compile error",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "language spec"
+          }
+        ],
+        "orderSemantics": "Type fixes width and shift flavor; no >>> operator. Conversions explicit and truncating.",
+        "pitfalls": [
+          "uint/int width platform-dependent",
+          "constant overflow compile error vs runtime wrap",
+          "TrailingZeros(0)=width",
+          "narrowing discards high bits",
+          "1<<63 needs typed operand",
+          "tail mask after complement"
+        ],
+        "idiom": "uint64 mask + math/bits for state; &^ to clear flags; []uint64+tail mask beyond 64 bits; atomic.Uint64 for shared flag words.",
+        "sources": [
+          "pkg.go.dev: math/bits (OnesCount, LeadingZeros, TrailingZeros, Len, RotateLeft, Reverse; UintSize)",
+          "Go language spec: integer types, overflow wraps for unsigned and signed runtime values, shift rules, &^ operator",
+          "Go source math/bits (implementation-note: functions may be implemented directly by the compiler)"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain locally; snippets/bits.go follows pkg.go.dev/math/bits documented API (OnesCount64, TrailingZeros64, RotateLeft64)"
+    },
+    "javascript": {
+      "family": "bitsets-bit-operations",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/bit-manipulation",
+        "dsa/dynamic-programming",
+        "dsa/backtracking"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "Number bitwise ops coerce to 32-bit; BigInt arbitrary width; Math.clz32; no std BitSet",
+        "topByDefault": "n/a (bit 0 least significant; >>>0 unsigned view)",
+        "imports": [
+          "// none — operators, Math.clz32, BigInt are built in"
+        ],
+        "versions": "Math.clz32 ES2015; BigInt + asIntN/asUintN ES2020; typed arrays ES2015",
+        "constructions": [
+          {
+            "op": "0b1011 / 0x literals (Number)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "exact integers only to 2^53-1"
+          },
+          {
+            "op": "0b1011n / BigInt(x)",
+            "complexity": "allocates",
+            "guarantee": "documented",
+            "note": "arbitrary width; BigInt(1.5) throws"
+          },
+          {
+            "op": "(1n << n) - 1n mask; Number mask formula breaks at 32",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "shift count wraps mod 32"
+          },
+          {
+            "op": "new Uint32Array(words) / BigUint64Array",
+            "complexity": "O(words)",
+            "guarantee": "documented",
+            "note": "packed storage, documented width"
+          }
+        ],
+        "operations": [
+          {
+            "op": "& | ^ ~ << >> (Number)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "ToInt32 coercion; signed 32-bit result"
+          },
+          {
+            "op": ">>> unsigned right shift; x>>>0 reinterpret",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "ToUint32 result; count mod 32"
+          },
+          {
+            "op": "Math.clz32(x) -> int",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "leading zeros in 32 bits; 32 for 0"
+          },
+          {
+            "op": "popcount / trailing zeros",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "no helper; hand-roll loop, 31-clz32(x&-x)"
+          },
+          {
+            "op": "BigInt & | ^ ~ << >>",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "no >>> (TypeError); no Number mixing (TypeError)"
+          },
+          {
+            "op": "BigInt.asUintN(w,x) / asIntN(w,x)",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "wrap to chosen width (uint64 simulation)"
+          }
+        ],
+        "internals": [
+          {
+            "op": "Number bitwise semantics via ToInt32/ToUint32 modulo 2^32",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "ECMAScript spec, storage-independent"
+          },
+          {
+            "op": "engine small-int/BigInt digit storage",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "unobservable except timing"
+          },
+          {
+            "op": "typed array element width + truncation on store",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "layout guarantee for wide sets"
+          }
+        ],
+        "orderSemantics": "Choose band by width: Number ops <=31 bits, BigInt beyond, typed arrays for packed storage. Shift counts mod 32.",
+        "pitfalls": [
+          "1<<31 negative; >>>0 for unsigned view",
+          "shift by 32 is shift by 0",
+          "high bits discarded silently",
+          "BigInt/Number mixing TypeError",
+          "no popcount helper",
+          "Number exactness ends at 2^53"
+        ],
+        "idiom": "Number mask for subset/DP state; >>>0 unsigned view; clz32-derived indices; BigInt+asUintN for exact 64-bit; Uint32Array wide sets.",
+        "sources": [
+          "MDN: bitwise operators (32-bit ToInt32/ToUint32 coercion, shift count modulo 32, >>> unsigned)",
+          "MDN: BigInt (arbitrary precision, no >>>, BigInt.asIntN/asUintN), Math.clz32",
+          "ECMAScript specification: Number/BigInt bitwise semantics (two's complement model)"
+        ]
+      },
+      "snippetVerification": "run node v24.22.1 snippets/bits.js: -2147483648 2147483648 1 4294967295 31 32 / 3 -1 5 / 18446744073709551616 18446744073709551615 101111 / 8 4 3 6 / TypeError"
+    }
+  },
+  "dynamic-arrays": {
+    "cpp": {
+      "family": "dynamic-arrays",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::vector<T, Allocator=std::allocator<T>> contiguous dynamic array; std::vector<bool> bit-packed specialization",
+        "topByDefault": "index 0 first; append at back; size vs capacity",
+        "imports": [
+          "#include <vector>  // std::vector",
+          "#include <algorithm>  // sort/find/remove",
+          "#include <stdexcept>  // std::out_of_range"
+        ],
+        "versions": "vector since C++98; emplace_back/shrink_to_fit/init-list since C++11; contiguous + data() firmed C++17; std::erase/erase_if since C++20",
+        "constructions": [
+          {
+            "op": "vector<T> a;",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty; no allocation required"
+          },
+          {
+            "op": "vector<T> a(n); / a(n, val);",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "value-initialized / copies of val"
+          },
+          {
+            "op": "vector<T> a{...};",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "initializer-list; {3} is one element vs (3) three zeros"
+          },
+          {
+            "op": "vector<T> a(first, last);",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "range copy"
+          },
+          {
+            "op": "copy / move construct + assign",
+            "complexity": "O(n) / O(1)",
+            "guarantee": "documented",
+            "note": "move steals buffer; source valid but unspecified"
+          },
+          {
+            "op": "a.reserve(n)",
+            "complexity": "O(n) if realloc",
+            "guarantee": "documented",
+            "note": "capacity >= n; size unchanged; invalidates all if capacity changes"
+          },
+          {
+            "op": "a.resize(n[, val])",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "size changes; grow value-inits/copies, shrink destroys tail; capacity kept"
+          }
+        ],
+        "operations": [
+          {
+            "op": "a[i] -> T&",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "unchecked; out-of-bounds is UB"
+          },
+          {
+            "op": "a.at(i) -> T&",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "throws std::out_of_range"
+          },
+          {
+            "op": "front() / back() / data()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "front/back UB if empty; data points to element 0"
+          },
+          {
+            "op": "push_back(x) / emplace_back(args...) -> T&",
+            "complexity": "amortized O(1)",
+            "guarantee": "documented",
+            "note": "return since C++17; may reallocate, invalidating all handles"
+          },
+          {
+            "op": "pop_back() -> void",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "UB if empty; read back() first"
+          },
+          {
+            "op": "insert(pos,...) / erase(pos[,last]) -> iterator",
+            "complexity": "O(n) shift tail",
+            "guarantee": "documented",
+            "note": "insert returns inserted; erase returns following"
+          },
+          {
+            "op": "clear() / shrink_to_fit()",
+            "complexity": "O(n) / O(n)",
+            "guarantee": "documented",
+            "note": "clear keeps capacity; shrink is non-binding request"
+          },
+          {
+            "op": "size()/capacity()/empty()/max_size()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "size = live elements; capacity = allocation"
+          },
+          {
+            "op": "swap(other) / assign(...)",
+            "complexity": "O(1) / O(n)",
+            "guarantee": "documented",
+            "note": "swap exchanges buffers"
+          }
+        ],
+        "internals": [
+          {
+            "op": "one contiguous allocation; capacity >= size",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "contiguous container since C++17"
+          },
+          {
+            "op": "append amortized O(1); middle insert/erase O(n)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "growth factor not specified"
+          },
+          {
+            "op": "libstdc++ _M_check_len requests size+max(size,n): doubling on push",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "bits/stl_vector.h; observed caps 1 2 4 4 8 8 8 8 16"
+          },
+          {
+            "op": "object is 3 pointers (start/finish/end-of-storage)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++; size/capacity are pointer differences"
+          },
+          {
+            "op": "reallocation invalidates all iterators/pointers/references",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "insert/erase invalidate from point onward without realloc"
+          },
+          {
+            "op": "geometric growth => total copying O(n)",
+            "complexity": "—",
+            "guarantee": "theory",
+            "note": "any factor >1; fixed increments are quadratic"
+          }
+        ],
+        "orderSemantics": "Index order is insertion order; iterators random-access/reversible; == elementwise, ordering lexicographical; std::sort O(n log n) unstable, stable_sort stable.",
+        "pitfalls": [
+          "vector<bool> is bit-packed with proxy references, not bool&; prefer vector<char>/bitset",
+          "holding references/iterators across push_back reallocation",
+          "reserve != resize: indexing spare capacity is UB",
+          "front/back/pop_back/[] on empty or out of range is UB (at() throws)",
+          "size()-1 underflows (unsigned) on empty; erase-in-loop is quadratic"
+        ],
+        "idiom": "Prefix sums: pre[i+1]=pre[i]+xs[i], range = pre[r]-pre[l]. Compaction: write/read indices + resize(w), or erase-remove / std::erase_if (C++20). Reserve when final size known.",
+        "sources": [
+          "cppreference: std::vector (constructors, complexity, invalidation, vector<bool>)",
+          "libstdc++ 13 bits/stl_vector.h (implementation-specific growth/layout), local header verified"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++17 -Wall -Wextra snippets/constructions.cpp: 0 4 / 7 7 7 0 0 / 4 3 1 / at throws / caps 1 2 4 4 8 8 8 8 16 / 9 2 / 2 -1 3 5 / 111"
+    },
+    "java": {
+      "family": "dynamic-arrays",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.ArrayList<E> resizable-array List; Arrays.asList fixed-size backed list (trap)",
+        "topByDefault": "index 0 first; add appends; capacity not observable",
+        "imports": [
+          "import java.util.ArrayList;",
+          "import java.util.Arrays;  // asList trap",
+          "import java.util.List;  // interface + List.of"
+        ],
+        "versions": "ArrayList since Java 1.2; generics Java 5; diamond Java 7; removeIf Java 8; List.of Java 9; stream.toList Java 16",
+        "constructions": [
+          {
+            "op": "new ArrayList<>()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty; OpenJDK lazily allocates 10 on first add (impl-specific)"
+          },
+          {
+            "op": "new ArrayList<>(int capacity)",
+            "complexity": "O(capacity)",
+            "guarantee": "documented",
+            "note": "negative throws IllegalArgumentException"
+          },
+          {
+            "op": "new ArrayList<>(Collection c)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "copies in iteration order; null throws NullPointerException"
+          },
+          {
+            "op": "Arrays.asList(a, b, c)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "FIXED-SIZE, backed by array; add/remove throw UnsupportedOperationException"
+          },
+          {
+            "op": "List.of(...)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "immutable (Java 9+)"
+          },
+          {
+            "op": "new ArrayList<>(Arrays.asList(...))",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "the resizable copy idiom"
+          }
+        ],
+        "operations": [
+          {
+            "op": "get(i) / set(i,x) -> E / old E",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "IndexOutOfBoundsException if bad"
+          },
+          {
+            "op": "add(x) -> boolean true",
+            "complexity": "amortized O(1)",
+            "guarantee": "documented",
+            "note": "adding n elements is O(n) total"
+          },
+          {
+            "op": "add(i,x) / remove(i) -> void / E",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shifts tail; remove(int) is by INDEX"
+          },
+          {
+            "op": "remove(Object) -> boolean",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "first equal element; use Integer.valueOf for values"
+          },
+          {
+            "op": "contains/indexOf/lastIndexOf",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "equals-based; indexOf -1 if absent"
+          },
+          {
+            "op": "ensureCapacity(n) / trimToSize()",
+            "complexity": "O(n) if grows",
+            "guarantee": "documented",
+            "note": "reserve verb; size unchanged / capacity := size"
+          },
+          {
+            "op": "size()/isEmpty()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "no capacity getter"
+          },
+          {
+            "op": "subList(a,b) / toArray()",
+            "complexity": "O(1) view / O(n)",
+            "guarantee": "documented",
+            "note": "subList is live view; toArray copies"
+          },
+          {
+            "op": "sort(cmp) / removeIf(pred)",
+            "complexity": "O(n log n) / O(n)",
+            "guarantee": "documented",
+            "note": "sort stable; removeIf since Java 8"
+          }
+        ],
+        "internals": [
+          {
+            "op": "resizable array backing; capacity >= size",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "growth policy explicitly not specified beyond amortized add"
+          },
+          {
+            "op": "Object[] elementData; default capacity 10 on first add",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK ArrayList.java"
+          },
+          {
+            "op": "growth ~1.5x old capacity",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK ArraysSupport.newLength"
+          },
+          {
+            "op": "vacated slots nulled on remove/clear",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK hygiene; do not rely across implementations"
+          },
+          {
+            "op": "not synchronized; iterators fail-fast best-effort",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "ConcurrentModificationException is bug detection, not correctness"
+          },
+          {
+            "op": "geometric growth => total copying O(n)",
+            "complexity": "—",
+            "guarantee": "theory",
+            "note": "1.5x copies <3n references"
+          }
+        ],
+        "orderSemantics": "Index order; equals/hashCode per List contract (pairwise, cross-implementation); sort stable O(n log n); null elements permitted.",
+        "pitfalls": [
+          "Arrays.asList is fixed-size and backed by the array; on int[] it wraps the array as one element",
+          "remove(1) removes index 1, not value 1 (Integer lists)",
+          "modifying during iteration: ConcurrentModificationException (best-effort)",
+          "boxing: ArrayList<Integer> stores heap objects; int[] for numeric work",
+          "subList view retains parent and breaks on outside structural edits"
+        ],
+        "idiom": "Prefix sums in int[]/long[] (no boxing): pre[r]-pre[l]. Compaction: set(w,...) + subList(w,size).clear(), or removeIf. ensureCapacity when final size known.",
+        "sources": [
+          "Oracle Java SE API: java.util.ArrayList / Arrays.asList / List",
+          "OpenJDK ArrayList.java (implementation-specific storage/growth)"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK on build machine; snippets/Constructions.java follows documented API"
+    },
+    "python": {
+      "family": "dynamic-arrays",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "built-in list: mutable sequence, dynamic array of references (CPython)",
+        "topByDefault": "index 0 first; append at end; negative indices from end",
+        "imports": [
+          "# no import: list is built in",
+          "import bisect  # binary search in sorted list",
+          "import array  # compact numeric storage"
+        ],
+        "versions": "list built-in; comprehensions Python 2; list.copy() 3.3; bisect key= 3.10; zip(strict=) 3.10",
+        "constructions": [
+          {
+            "op": "[3, 1, 4]",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "literal, dense"
+          },
+          {
+            "op": "list(iterable) / xs[:] / xs.copy()",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shallow copy: new list, shared elements"
+          },
+          {
+            "op": "[f(x) for x in it if p(x)]",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "comprehension filter+transform"
+          },
+          {
+            "op": "[0] * n",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "repeats references; [[]]*n aliases one inner list"
+          },
+          {
+            "op": "xs[a:b:c] slice",
+            "complexity": "O(slice len)",
+            "guarantee": "implementation-specific",
+            "note": "always a NEW shallow list; bounds clamp, never raise (semantics documented)"
+          },
+          {
+            "op": "list(range(n))",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "materialize only when needed"
+          }
+        ],
+        "operations": [
+          {
+            "op": "xs[i] / xs[i]=v / len(xs)",
+            "complexity": "O(1)",
+            "guarantee": "implementation-specific",
+            "note": "IndexError out of range (documented); negative wraps"
+          },
+          {
+            "op": "append(x) / extend(it) -> None",
+            "complexity": "amortized O(1) / O(k)",
+            "guarantee": "implementation-specific",
+            "note": "mutators return None (documented)"
+          },
+          {
+            "op": "insert(i,x) -> None",
+            "complexity": "O(n) shift",
+            "guarantee": "implementation-specific",
+            "note": "i clamps to ends (documented)"
+          },
+          {
+            "op": "pop() / pop(i) -> item",
+            "complexity": "O(1) / O(n)",
+            "guarantee": "implementation-specific",
+            "note": "IndexError on empty/bad (documented)"
+          },
+          {
+            "op": "remove(x) -> None; index/count/contains",
+            "complexity": "O(n)",
+            "guarantee": "implementation-specific",
+            "note": "ValueError if absent for remove/index (documented)"
+          },
+          {
+            "op": "sort(key=None, reverse=False) -> None",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "stable, in place; sorted() copies"
+          },
+          {
+            "op": "xs[a:b] = it / del xs[a:b]",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "slice assign/delete resize in place"
+          },
+          {
+            "op": "clear() / reverse() / copy()",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "copy is shallow"
+          }
+        ],
+        "internals": [
+          {
+            "op": "mutable sequence; almost no storage/cost promises",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "language docs state few complexity bounds"
+          },
+          {
+            "op": "contiguous array of object references + spare capacity",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython listobject"
+          },
+          {
+            "op": "over-allocation ~1/8 + small constant on growth",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "measured caps 4 8 16 24 over 17 appends (getsizeof)"
+          },
+          {
+            "op": "append amortized O(1); insert/pop(0) O(n)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython behavior, not a language guarantee"
+          },
+          {
+            "op": "Timsort detects runs; near-sorted ~O(n)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "stability itself is documented"
+          },
+          {
+            "op": "geometric growth => total copying O(n)",
+            "complexity": "—",
+            "guarantee": "theory",
+            "note": "smaller factor: more copies, less waste"
+          }
+        ],
+        "orderSemantics": "Index order; == elementwise, ordering lexicographic (TypeError on incomparable); sort stable; empty list is falsy.",
+        "pitfalls": [
+          "b = a aliases; copies are shallow (nested mutation shows through)",
+          "mutable default argument shared across calls",
+          "[[]]*3 aliases one inner list; use comprehension",
+          "mutating during iteration skips elements",
+          "pop(0)/insert(0,x) O(n) in CPython; use collections.deque for queues",
+          "slicing in a loop is accidental quadratic; pass indices"
+        ],
+        "idiom": "Prefix sums: pre=[0], append totals, range = pre[r]-pre[l] (exact big ints). Compaction: write index + del xs[w:], or xs[:] = [x for x in xs if p(x)].",
+        "sources": [
+          "docs.python.org: list methods, sequence operations, sorting (stability/key)",
+          "CPython 3.12 Objects/listobject.c behavior (implementation-specific costs/growth)"
+        ]
+      },
+      "snippetVerification": "executed python3 3.12.3 snippets/constructions.py: [9, 1] 4 3 / slice-copy + shallow alias / [0,2,1,4,4,9] 2 / [2,-1,3,5] / stable sort / pop empty IndexError / caps [4, 8, 16, 24]"
+    },
+    "go": {
+      "family": "dynamic-arrays",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "slice []T: header (pointer, len, cap) over backing array; slices package helpers (Go 1.21+)",
+        "topByDefault": "index 0 first; append at end; nil slice is usable empty",
+        "imports": [
+          "// built-in: append/len/cap/make/copy/clear",
+          "import \"slices\"  // Clone/Insert/Delete/Sort (1.21+)"
+        ],
+        "versions": "slices package + clear builtin Go 1.21; Delete/Compact tail-zeroing Go 1.22; range-over-int Go 1.22",
+        "constructions": [
+          {
+            "op": "var s []T",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "nil slice: len=cap=0, no backing array; append/range/len work"
+          },
+          {
+            "op": "s := []T{}",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty non-nil; JSON [] vs nil null"
+          },
+          {
+            "op": "s := []T{3,1,4}",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "literal, exact backing array"
+          },
+          {
+            "op": "make([]T, n)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "len=cap>=n, zero-valued elements exist"
+          },
+          {
+            "op": "make([]T, 0, n)",
+            "complexity": "O(n) alloc",
+            "guarantee": "documented",
+            "note": "reserve idiom: len 0, cap n for appends"
+          },
+          {
+            "op": "s[low:high] / s[low:high:max]",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "view sharing backing array; 3-index caps capacity"
+          },
+          {
+            "op": "slices.Clone(s)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "fresh backing array, shallow; nil stays nil"
+          }
+        ],
+        "operations": [
+          {
+            "op": "len(s) / cap(s)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "header reads; nil gives 0"
+          },
+          {
+            "op": "s[i]",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "bounds-checked; panics out of range"
+          },
+          {
+            "op": "append(s, x...) -> []T",
+            "complexity": "amortized*",
+            "guarantee": "documented",
+            "note": "ALWAYS keep return; may share or reallocate (*factor unspecified)"
+          },
+          {
+            "op": "copy(dst, src) -> int",
+            "complexity": "O(min len)",
+            "guarantee": "documented",
+            "note": "overlap-safe; dst needs length, not just capacity"
+          },
+          {
+            "op": "clear(s)",
+            "complexity": "O(len)",
+            "guarantee": "documented",
+            "note": "zeroes elements; len/cap unchanged (1.21+)"
+          },
+          {
+            "op": "slices.Insert/Delete(s,...) -> []T",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "new header; old invalid; Delete zeroes tail (1.22+)"
+          },
+          {
+            "op": "slices.Sort(s) / SortFunc",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "in place, unstable; SortStableFunc stable"
+          },
+          {
+            "op": "slices.BinarySearch/Contains/Index",
+            "complexity": "O(log n)/O(n)",
+            "guarantee": "documented",
+            "note": "search needs sorted; returns index+found"
+          },
+          {
+            "op": "slices.Grow(s,n) / Clip(s) / Equal",
+            "complexity": "O(n)/O(1)/O(n)",
+            "guarantee": "documented",
+            "note": "reserve more / drop spare cap / nil==empty"
+          }
+        ],
+        "internals": [
+          {
+            "op": "descriptor: pointer + len + cap; slicing shares array",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "spec semantics; append to subslice may overwrite parent"
+          },
+          {
+            "op": "growth ~2x below 256 elems, tapering ~1.25x, size-class rounded",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "runtime growslice; changed across releases, never depend on exact cap"
+          },
+          {
+            "op": "no growth factor/amortized bound in spec",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "correctness of returned header is the promise"
+          },
+          {
+            "op": "subslice retains whole backing array for GC",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Clone the kept part to release"
+          },
+          {
+            "op": "passing slice copies header only",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "callee shares elements, cannot change caller len"
+          },
+          {
+            "op": "geometric growth => total copying O(n)",
+            "complexity": "—",
+            "guarantee": "theory",
+            "note": "taper trades copies for memory"
+          }
+        ],
+        "orderSemantics": "Index order; slices not comparable with == except nil (use slices.Equal, nil==empty); Sort unstable; range copies header once, element var is a copy.",
+        "pitfalls": [
+          "discarding append result loses reallocation",
+          "appending to subslice with spare cap overwrites parent elements",
+          "tiny subslice retains huge backing array",
+          "nil vs empty: JSON null vs [], DeepEqual distinguishes",
+          "make([]T,n) then append puts elements after n zeros",
+          "range variable is a copy; index to mutate"
+        ],
+        "idiom": "Prefix sums: make([]int,1,n+1) + append totals, range = pre[r]-pre[l]. Compaction: write index + xs[:w], or slices.DeleteFunc. Preallocate make([]T,0,n) when size known.",
+        "sources": [
+          "Go language specification: slices, append/make/copy, slice expressions",
+          "pkg.go.dev/slices (Clone/Insert/Delete/Grow/Clip/Sort/BinarySearch)",
+          "Go runtime growslice (implementation-specific growth)"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain on build machine; snippets/constructions.go follows documented API"
+    },
+    "javascript": {
+      "family": "dynamic-arrays",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "Array exotic object (indexed properties + length); TypedArrays fixed-length numeric views",
+        "topByDefault": "index 0 first; push at end; length = highest index + 1",
+        "imports": [
+          "// no imports: Array is a global"
+        ],
+        "versions": "Array.of/from + TypedArrays ES2015; includes ES2016; stable sort ES2019; at/findLast ES2022; toSorted/toSpliced/with ES2023",
+        "constructions": [
+          {
+            "op": "[3, 1, 4]",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "literal, dense"
+          },
+          {
+            "op": "Array.of(3) -> [3]",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "arguments become elements"
+          },
+          {
+            "op": "Array.from(it[, mapFn])",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "iterable/array-like to dense array; densifies holes"
+          },
+          {
+            "op": "new Array(3)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "length 3, ALL HOLES, no elements; map/forEach skip"
+          },
+          {
+            "op": "[...xs] / xs.slice()",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shallow copy, dense"
+          },
+          {
+            "op": "new Int32Array([3,1,4])",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "TypedArray: fixed length, numeric coercion, not an Array"
+          }
+        ],
+        "operations": [
+          {
+            "op": "xs[i] / xs.length",
+            "complexity": "O(1)*",
+            "guarantee": "documented",
+            "note": "length writable: smaller truncates, larger extends with holes (*cost engine)"
+          },
+          {
+            "op": "push(x...) -> new length",
+            "complexity": "amortized O(1)*",
+            "guarantee": "implementation-specific",
+            "note": "returns length, not array (documented)"
+          },
+          {
+            "op": "pop() / shift() -> item",
+            "complexity": "O(1)* / O(n)*",
+            "guarantee": "implementation-specific",
+            "note": "undefined on empty (documented); shift reindexes"
+          },
+          {
+            "op": "unshift(x...) -> new length",
+            "complexity": "O(n)*",
+            "guarantee": "implementation-specific",
+            "note": "front insert shifts"
+          },
+          {
+            "op": "splice(i,n,...) -> removed[]",
+            "complexity": "O(n)*",
+            "guarantee": "documented",
+            "note": "general middle edit, mutates"
+          },
+          {
+            "op": "slice(a,b) -> new array",
+            "complexity": "O(k)",
+            "guarantee": "documented",
+            "note": "shallow copy; preserves holes"
+          },
+          {
+            "op": "sort([cmp]) / toSorted([cmp])",
+            "complexity": "O(n log n)*",
+            "guarantee": "documented",
+            "note": "default STRING order; stable since ES2019; toSorted copies"
+          },
+          {
+            "op": "includes/indexOf/find/at(-1)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "includes finds NaN + holes-as-undefined; indexOf neither"
+          },
+          {
+            "op": "map/filter/forEach/reduce",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "skip holes; map preserves holes; reduce empty w/o init throws"
+          }
+        ],
+        "internals": [
+          {
+            "op": "exotic object: indices are property keys, length special",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "ECMA-262; no storage/complexity promises"
+          },
+          {
+            "op": "packed element kinds (SMI/double/object), contiguous store",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8; holes flip to holey kind, transitions only widen"
+          },
+          {
+            "op": "geometric backing growth; push effectively amortized O(1)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8/other engines; guaranteed by no spec"
+          },
+          {
+            "op": "dictionary mode for sparse/named properties",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8 slow path"
+          },
+          {
+            "op": "hole = missing property, distinct from stored undefined",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "'0 in holes' false; reading hole gives undefined"
+          },
+          {
+            "op": "geometric growth => total copying O(n)",
+            "complexity": "—",
+            "guarantee": "theory",
+            "note": "engine practice, not spec"
+          }
+        ],
+        "orderSemantics": "Index order; equality is identity (no elementwise ==); default sort lexicographic UTF-16, stable; undefined/holes sort to tail; TypedArray sort numeric by default.",
+        "pitfalls": [
+          "[10,9,100].sort() is [10,100,9]: default sort is lexicographic",
+          "new Array(n) makes holes that map/forEach skip",
+          "delete xs[i] leaves hole, length unchanged; splice shifts",
+          "shift/unshift linear in engines; head index for queues",
+          "assigning past end creates holes + huge length",
+          "typeof [] is 'object'; Array.isArray is the test"
+        ],
+        "idiom": "Prefix sums: pre=[0], push totals, range = pre[r]-pre[l] (exact ints to 2^53). Compaction: write index + xs.length=w. Copying defaults: toSorted/slice/spread; mutate only when measured.",
+        "sources": [
+          "MDN: Array, length, sort, sparse arrays, TypedArray",
+          "ECMA-262: Array exotic object, ES2023 copying methods",
+          "V8 blog 'Elements kinds in V8' (implementation-specific storage)"
+        ]
+      },
+      "snippetVerification": "executed node v24.22.1 snippets/constructions.js: 4 1 3 [1,4] / holes len 3, 0 in holes false / sort [10,100,9] vs [9,10,100] / [0,2,1,4,4,9] 2 / [2,-1,3,5] / Int32Array [1,3,4] len 3 not Array"
+    }
+  },
+  "hash-maps-sets": {
+    "cpp": {
+      "family": "hash-maps-sets",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::unordered_map<Key,T,Hash=std::hash<Key>,KeyEqual=std::equal_to<Key>> and std::unordered_set<Key,...> (hash table, unique keys)",
+        "imports": [
+          "#include <unordered_map>",
+          "#include <unordered_set>",
+          "#include <functional>  // std::hash / std::equal_to"
+        ],
+        "versions": "containers since C++11; try_emplace/insert_or_assign/extract/merge since C++17; contains/erase_if since C++20",
+        "constructions": [
+          {
+            "op": "unordered_map<K,T> m;",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty; initial bucket_count unspecified"
+          },
+          {
+            "op": "unordered_map<K,T> m(bucketCount[, hash[, eq[, alloc]]]);",
+            "complexity": "O(bucketCount)",
+            "guarantee": "documented",
+            "note": "argument counts buckets, not elements"
+          },
+          {
+            "op": "unordered_map<K,T> m(first,last) / m{{k,v},...}",
+            "complexity": "average O(n), worst O(n^2)",
+            "guarantee": "documented",
+            "note": "duplicates dropped, first wins"
+          },
+          {
+            "op": "copy / move construct + assign",
+            "complexity": "O(n) copy",
+            "guarantee": "documented",
+            "note": "moved-from valid but unspecified"
+          },
+          {
+            "op": "allocator-extended forms of all ctors",
+            "complexity": "as above",
+            "guarantee": "documented",
+            "note": "exist; rarely needed"
+          },
+          {
+            "op": "m.reserve(n)",
+            "complexity": "average O(n), worst O(n^2)",
+            "guarantee": "documented",
+            "note": "= rehash(ceil(n/max_load_factor())); no rehash up to n elements"
+          }
+        ],
+        "operations": [
+          {
+            "op": "m[k] -> T&",
+            "complexity": "average O(1), worst O(n)",
+            "guarantee": "documented",
+            "note": "inserts value-initialized T if absent; non-const only"
+          },
+          {
+            "op": "m.at(k) -> T&",
+            "complexity": "average O(1), worst O(n)",
+            "guarantee": "documented",
+            "note": "throws std::out_of_range if absent"
+          },
+          {
+            "op": "find(k) / contains(k) / count(k) / equal_range(k)",
+            "complexity": "average O(1), worst O(n)",
+            "guarantee": "documented",
+            "note": "contains since C++20; count is 0 or 1"
+          },
+          {
+            "op": "insert/emplace -> pair<iterator,bool>",
+            "complexity": "average O(1), worst O(n)",
+            "guarantee": "documented",
+            "note": "no overwrite; bool = inserted"
+          },
+          {
+            "op": "insert_or_assign(k,v) / try_emplace(k,args...)",
+            "complexity": "average O(1), worst O(n)",
+            "guarantee": "documented",
+            "note": "since C++17; try_emplace constructs only if inserting"
+          },
+          {
+            "op": "erase(k) -> size_type; erase(it) -> iterator",
+            "complexity": "average O(1), worst O(n)",
+            "guarantee": "documented",
+            "note": "count removed / iterator following erased"
+          },
+          {
+            "op": "extract(k|it) -> node_type; merge(other)",
+            "complexity": "average O(1) extract",
+            "guarantee": "documented",
+            "note": "since C++17; merge leaves duplicates in source"
+          },
+          {
+            "op": "clear() / size() / empty() / swap(other)",
+            "complexity": "O(n) clear; O(1) rest",
+            "guarantee": "documented",
+            "note": "clear keeps bucket array"
+          },
+          {
+            "op": "bucket_count/max_bucket_count/bucket_size(n)/bucket(k)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "bucket interface; begin(n)/end(n) local iterators"
+          },
+          {
+            "op": "load_factor() / max_load_factor([z])",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "load = size/bucket_count; default max 1.0"
+          },
+          {
+            "op": "rehash(n)",
+            "complexity": "average O(n), worst O(n^2)",
+            "guarantee": "documented",
+            "note": "at least n buckets and at least size/max_load_factor"
+          },
+          {
+            "op": "set: insert/find/contains/erase/extract",
+            "complexity": "average O(1), worst O(n)",
+            "guarantee": "documented",
+            "note": "elements const; no operator[]/at"
+          }
+        ],
+        "orderSemantics": "Iteration order unspecified, changes on rehash; same-hash keys share a bucket. Rehash invalidates iterators, not references/pointers.",
+        "internals": [
+          {
+            "op": "elements organized into buckets; same hash code -> same bucket",
+            "complexity": "avg O(1), worst O(n) ops",
+            "guarantee": "documented",
+            "note": "cppreference/standard model"
+          },
+          {
+            "op": "rehash when load would exceed max_load_factor (default 1.0)",
+            "complexity": "average O(n)",
+            "guarantee": "documented",
+            "note": "iterators invalidated; references stable"
+          },
+          {
+            "op": "single global singly-linked node list; bucket array of predecessor pointers",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/hashtable.h"
+          },
+          {
+            "op": "prime bucket counts, growth factor 2 (_Prime_rehash_policy)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/hashtable_policy.h"
+          },
+          {
+            "op": "one allocation per element (node-based)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "consequence of reference stability"
+          },
+          {
+            "op": "std::hash<int> essentially identity; string hash fixed-seed; no randomization",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "hash quality not guaranteed by standard; flooding possible"
+          }
+        ],
+        "pitfalls": [
+          "m[k] inserts on read and fails on const map",
+          "reserve counts elements, rehash counts buckets",
+          "iterators invalidated by rehash (references are not)",
+          "mutating key state strands element in wrong bucket",
+          "hash inconsistent with equality loses elements",
+          "no iteration order; clear/erase never shrink buckets"
+        ],
+        "idiom": "Count: ++freq[x]. Two-sum: find(target-x) before emplace(x,i). Dedup: if (seen.insert(x).second) emit. reserve(n) before bulk insert; seeded custom hash for untrusted keys.",
+        "sources": [
+          "cppreference: std::unordered_map / unordered_set / std::hash",
+          "libstdc++ 13: bits/hashtable.h, bits/hashtable_policy.h (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "snippets/examples.cpp compiled and run: g++ -std=c++20 -Wall -Wextra (g++ 13.3.0); output: 3 2 0 / 3 1 2 4 / 0 1 / 3 2 / 1 1 1 0 / ann 3 0 (snippets/run-output.txt)"
+    },
+    "java": {
+      "family": "hash-maps-sets",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.HashMap<K,V> / HashSet<E>; LinkedHashMap for predictable (insertion/access) order",
+        "imports": [
+          "import java.util.HashMap;",
+          "import java.util.HashSet;",
+          "import java.util.LinkedHashMap;",
+          "import java.util.Map;  // declare interface type"
+        ],
+        "versions": "HashMap/HashSet since 1.2; generics 1.5; compute/merge/getOrDefault 8; Map.of 9 (immutable, not HashMap); HashMap.newHashMap 19; sequenced LinkedHashMap 21",
+        "constructions": [
+          {
+            "op": "new HashMap<>()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "default initial capacity 16, load factor 0.75"
+          },
+          {
+            "op": "new HashMap<>(initialCapacity[, loadFactor])",
+            "complexity": "O(capacity) table (lazy in OpenJDK)",
+            "guarantee": "documented",
+            "note": "capacity counts buckets; bad args -> IllegalArgumentException"
+          },
+          {
+            "op": "new HashMap<>(map)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "sized to hold mappings at default load factor"
+          },
+          {
+            "op": "HashMap.newHashMap(numMappings)",
+            "complexity": "O(capacity)",
+            "guarantee": "documented",
+            "note": "Java 19+; argument counts mappings, computes capacity"
+          },
+          {
+            "op": "new HashSet<>() / (capacity[,load]) / (collection)",
+            "complexity": "as HashMap",
+            "guarantee": "documented",
+            "note": "backed by HashMap (implementation note)"
+          },
+          {
+            "op": "new LinkedHashMap<>() / (cap,load,accessOrder)",
+            "complexity": "as HashMap",
+            "guarantee": "documented",
+            "note": "insertion order default; access-order for LRU"
+          }
+        ],
+        "operations": [
+          {
+            "op": "put(k,v) -> previous V or null",
+            "complexity": "constant-time*",
+            "guarantee": "documented",
+            "note": "*assuming hashes disperse properly (docs' wording)"
+          },
+          {
+            "op": "get(k) -> V or null; containsKey(k) -> boolean",
+            "complexity": "constant-time*",
+            "guarantee": "documented",
+            "note": "null key + null values permitted; get ambiguous"
+          },
+          {
+            "op": "getOrDefault / putIfAbsent / replace / remove(k[,v])",
+            "complexity": "constant-time*",
+            "guarantee": "documented",
+            "note": "Java 8 family; remove(k) returns removed value"
+          },
+          {
+            "op": "computeIfAbsent/computeIfPresent/compute/merge",
+            "complexity": "constant-time* + function",
+            "guarantee": "documented",
+            "note": "null function result removes entry; function must not modify map"
+          },
+          {
+            "op": "containsValue(v)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "linear scan of values"
+          },
+          {
+            "op": "keySet()/values()/entrySet() views; forEach",
+            "complexity": "iteration O(capacity+size)",
+            "guarantee": "documented",
+            "note": "views backed by map; fail-fast best-effort"
+          },
+          {
+            "op": "size()/isEmpty()/clear()",
+            "complexity": "O(1); clear O(capacity)",
+            "guarantee": "implementation-note",
+            "note": "clear retains table capacity (OpenJDK)"
+          },
+          {
+            "op": "HashSet add/remove/contains -> boolean",
+            "complexity": "constant-time*",
+            "guarantee": "documented",
+            "note": "add true iff newly added"
+          },
+          {
+            "op": "addAll/retainAll/removeAll (set algebra in place)",
+            "complexity": "O(n)ish",
+            "guarantee": "documented",
+            "note": "union/intersection/difference"
+          }
+        ],
+        "orderSemantics": "HashMap/HashSet: no order guarantee, may change on resize. LinkedHashMap/LinkedHashSet: insertion order (re-put does not move), or access order with accessOrder=true.",
+        "internals": [
+          {
+            "op": "constant-time get/put assuming proper dispersion; iteration O(capacity+size)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Oracle API performance contract"
+          },
+          {
+            "op": "resize (rehash ~2x buckets) when size > capacity*loadFactor",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "default threshold 12 at capacity 16"
+          },
+          {
+            "op": "Node<K,V>[] table, power-of-two length, lazy allocation; index (n-1)&spread",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK HashMap.java; spread h^(h>>>16)"
+          },
+          {
+            "op": "chaining; treeify chain>=8 when capacity>=64, untreeify at 6",
+            "complexity": "bucket O(log n) treeified",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK TREEIFY_THRESHOLD/MIN_TREEIFY_CAPACITY"
+          },
+          {
+            "op": "HashSet backed by HashMap with dummy PRESENT value",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK HashSet.java"
+          },
+          {
+            "op": "deterministic hashCodes (String formula specified); no hash seed",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "flooding craftable; tree bins are OpenJDK mitigation"
+          }
+        ],
+        "pitfalls": [
+          "equals/hashCode inconsistent -> lost keys",
+          "mutating key's hashed fields strands entry",
+          "get()==null ambiguous with stored null values",
+          "iteration order assumed",
+          "not synchronized; concurrent modification",
+          "initialCapacity counts buckets (~0.75n entries before resize)"
+        ],
+        "idiom": "Count: freq.merge(w,1,Integer::sum). Group: computeIfAbsent(k, x->new ArrayList<>()).add(v). Two-sum: get complement, null-check, putIfAbsent. Ordered dedup: new LinkedHashSet<>(xs).",
+        "sources": [
+          "Oracle Java SE API: java.util.HashMap / HashSet / LinkedHashMap / Map",
+          "OpenJDK source: java.util.HashMap (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK on build machine; snippets/Examples.java follows Oracle documented API; stated in narration, sources slide, and reference table"
+    },
+    "python": {
+      "family": "hash-maps-sets",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "dict (insertion-ordered mapping), set / frozenset (unique hashables); collections.Counter/defaultdict relatives",
+        "imports": [
+          "# no import: dict, set, frozenset are builtins",
+          "from collections import Counter, defaultdict  # optional relatives"
+        ],
+        "versions": "dict order CPython detail 3.6, language guarantee 3.7; reversed 3.8; | merge 3.9; view.mapping 3.10; hash randomization default 3.3",
+        "constructions": [
+          {
+            "op": "{} / dict() / dict(k=v) / dict(pairs) / dict(mapping)",
+            "complexity": "O(n) build",
+            "guarantee": "documented",
+            "note": "duplicates: last value, first position"
+          },
+          {
+            "op": "{k: v for ...} comprehension",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": ""
+          },
+          {
+            "op": "dict.fromkeys(iterable[, value])",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "value shared across keys (mutable-default trap)"
+          },
+          {
+            "op": "d.copy() / dict(d)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shallow copy"
+          },
+          {
+            "op": "set() / {1,2} / set(iterable) / {x for ...}",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "{} is an empty dict, not a set"
+          },
+          {
+            "op": "frozenset(iterable)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "immutable and hashable; usable as key"
+          }
+        ],
+        "operations": [
+          {
+            "op": "d[k] / d[k]=v / del d[k]",
+            "complexity": "average O(1) expected",
+            "guarantee": "theory",
+            "note": "KeyError if absent on read/delete; docs state no big-O"
+          },
+          {
+            "op": "d.get(k[,default]) / k in d / len(d)",
+            "complexity": "average O(1) expected",
+            "guarantee": "theory",
+            "note": "get default None; conflates absent with stored None"
+          },
+          {
+            "op": "d.setdefault(k[,v])",
+            "complexity": "average O(1) expected",
+            "guarantee": "theory",
+            "note": "default argument evaluated eagerly"
+          },
+          {
+            "op": "d.pop(k[,default]) / d.popitem()",
+            "complexity": "average O(1) expected",
+            "guarantee": "theory",
+            "note": "popitem LIFO (documented order semantics)"
+          },
+          {
+            "op": "d.update(...) / d | other / d |= other",
+            "complexity": "O(len(other)) expected",
+            "guarantee": "theory",
+            "note": "merge operators since 3.9; update returns None"
+          },
+          {
+            "op": "d.keys()/values()/items() views",
+            "complexity": "O(1) to create",
+            "guarantee": "documented",
+            "note": "live views; keys/items set-like; reversed since 3.8"
+          },
+          {
+            "op": "set add/discard/remove/pop/clear",
+            "complexity": "average O(1) expected",
+            "guarantee": "theory",
+            "note": "remove raises KeyError, discard silent, pop arbitrary"
+          },
+          {
+            "op": "set | & - ^, issubset/issuperset/isdisjoint",
+            "complexity": "~O(n) expected",
+            "guarantee": "theory",
+            "note": "methods accept any iterable; operators need sets"
+          }
+        ],
+        "orderSemantics": "dict: insertion order guaranteed (3.7+); update keeps position, delete+reinsert appends, popitem LIFO. set/frozenset: order not guaranteed.",
+        "internals": [
+          {
+            "op": "insertion-order preservation; live views; hash randomization for str/bytes",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "docs.python.org data model + cmdline docs"
+          },
+          {
+            "op": "compact dict: sparse dk_indices hash table + dense dk_entries (hash,key,value) in insertion order",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython Objects/dictobject.c"
+          },
+          {
+            "op": "open addressing, perturb probing i=i*5+1+perturb, perturb>>=5; dummy deletion markers",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython dictobject.c/setobject.c"
+          },
+          {
+            "op": "resize before full (~2/3 usable), rehash + compact entries",
+            "complexity": "amortized O(1) insert expected",
+            "guarantee": "implementation-specific",
+            "note": "no reserve/capacity API"
+          },
+          {
+            "op": "str/bytes hash salted per process (SipHash); int hash = value mod 2^61-1",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "PYTHONHASHSEED fixes/disables salt (documented)"
+          },
+          {
+            "op": "average O(1) operations",
+            "complexity": "—",
+            "guarantee": "theory",
+            "note": "not stated in Python docs; hash-table theory + CPython design"
+          }
+        ],
+        "pitfalls": [
+          "unhashable keys (list/dict/set) raise TypeError",
+          "1 == True == 1.0 are the same key",
+          "defining __eq__ without __hash__ makes instances unhashable",
+          "modifying dict during iteration may raise RuntimeError",
+          "dict.fromkeys with mutable default shares one object",
+          "set order / string hash values vary per run (salted)"
+        ],
+        "idiom": "Count: freq[w]=freq.get(w,0)+1 or Counter(words). Two-sum: at.get(target-x) check before at.setdefault(x,i). Ordered dedup: list(dict.fromkeys(xs)). Group: defaultdict(list) / setdefault.",
+        "sources": [
+          "docs.python.org: Built-in Types (dict/set/frozenset/views), Data model, hash randomization",
+          "CPython source: Objects/dictobject.c, setobject.c (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "snippets/examples.py executed: python3 snippets/examples.py (Python 3.12.3); output in snippets/run-output.txt (order, Counter, dedup, two-sum, live view, 1/True/1.0)"
+    },
+    "go": {
+      "family": "hash-maps-sets",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "builtin map[K]V (K comparable); no set type — map[K]struct{} idiom; maps package helpers",
+        "imports": [
+          "// no import: map is a builtin type",
+          "import \"maps\"    // Clone/Copy/Equal/Keys (Go 1.21+/1.23+)",
+          "import \"slices\"  // slices.Sorted(maps.Keys(m))"
+        ],
+        "versions": "map/delete/len original; comparable constraint 1.18; clear + maps/slices packages 1.21; maps.Keys iterator 1.23; Swiss-table runtime 1.24",
+        "constructions": [
+          {
+            "op": "make(map[K]V) / make(map[K]V, hint)",
+            "complexity": "O(hint) allocation",
+            "guarantee": "documented",
+            "note": "hint approximates entry count; not a limit; no cap(m)"
+          },
+          {
+            "op": "map[K]V{k: v, ...} / map[K]V{}",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "initialized and writable; duplicate const keys compile error"
+          },
+          {
+            "op": "var m map[K]V  // nil map",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "reads/len/range/delete/clear ok; write panics"
+          },
+          {
+            "op": "make(map[K]struct{})  // set idiom",
+            "complexity": "O(hint)",
+            "guarantee": "documented",
+            "note": "membership via comma-ok; zero-size values"
+          },
+          {
+            "op": "maps.Clone(m)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shallow copy; Clone(nil) is nil; assignment shares table"
+          }
+        ],
+        "operations": [
+          {
+            "op": "m[k] -> V",
+            "complexity": "expected O(1)",
+            "guarantee": "theory",
+            "note": "zero value if absent (documented); spec states no bound"
+          },
+          {
+            "op": "v, ok := m[k]",
+            "complexity": "expected O(1)",
+            "guarantee": "theory",
+            "note": "comma-ok distinguishes absent from stored zero"
+          },
+          {
+            "op": "m[k] = v; m[k]++",
+            "complexity": "expected O(1)",
+            "guarantee": "theory",
+            "note": "insert or overwrite; panic on nil map"
+          },
+          {
+            "op": "delete(m, k)",
+            "complexity": "expected O(1)",
+            "guarantee": "theory",
+            "note": "no-op if absent or nil; returns nothing"
+          },
+          {
+            "op": "len(m); clear(m)",
+            "complexity": "O(1); O(n) clear",
+            "guarantee": "documented",
+            "note": "clear since Go 1.21; map remains usable"
+          },
+          {
+            "op": "for k, v := range m",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "order unspecified/randomized; mutation rules defined by spec"
+          },
+          {
+            "op": "maps.Copy/Equal/DeleteFunc/Keys/Values",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "package helpers; Keys/Values iterators since 1.23"
+          },
+          {
+            "op": "&m[k]",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "compile error: map elements not addressable"
+          }
+        ],
+        "orderSemantics": "No iteration order: spec unspecified, runtime randomizes start. Sort keys (slices.Sorted(maps.Keys(m))) for deterministic output. Entries created during range may/may not appear; deleted-unreached not produced.",
+        "internals": [
+          {
+            "op": "semantics only: comparable keys, zero-value reads, nil behavior, range mutation rules",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Go language specification; no complexity/layout promise"
+          },
+          {
+            "op": "Swiss tables: groups of 8 slots, control word with 7-bit h2 per slot, open addressing",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "Go 1.24 runtime; go.dev/blog/swisstable"
+          },
+          {
+            "op": "pre-1.24: 8-slot buckets + overflow chains, incremental evacuation",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "replaced in Go 1.24; semantics unchanged"
+          },
+          {
+            "op": "per-map random hash seed; incremental growth",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "hash-flooding precomputation defeated; bounded insert pauses"
+          },
+          {
+            "op": "expected O(1) operations",
+            "complexity": "—",
+            "guarantee": "theory",
+            "note": "not stated in spec"
+          }
+        ],
+        "pitfalls": [
+          "writing nil map panics (struct fields start nil)",
+          "range order random — sort keys for output",
+          "struct values: copy out, modify, write back",
+          "NaN keys insertable but unfindable",
+          "interface keys with uncomparable dynamic value panic",
+          "concurrent write = fatal runtime error (use mutex/sync.Map)"
+        ],
+        "idiom": "Count: freq[w]++. Group: groups[k]=append(groups[k],w). Two-sum: comma-ok complement lookup before recording. Dedup: map[K]struct{} seen set. Ordered output: slices.Sorted(maps.Keys(m)).",
+        "sources": [
+          "Go language specification: Map types, index expressions, range statements",
+          "pkg.go.dev/maps, pkg.go.dev/slices",
+          "go.dev/blog/swisstable + Go runtime source (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain on build machine; snippets/examples.go follows Go spec; stated in narration, sources slide, and reference table"
+    },
+    "javascript": {
+      "family": "hash-maps-sets",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "Map (any-value keys, insertion order) and Set (unique values); WeakMap/WeakSet weak siblings; Object pitfalls noted",
+        "imports": [
+          "// no import: Map, Set, WeakMap, WeakSet are globals (ES2015)"
+        ],
+        "versions": "Map/Set ES2015; Object.entries ES2017, fromEntries ES2019; Map.groupBy ES2024; Set union/intersection/difference etc. ES2025",
+        "constructions": [
+          {
+            "op": "new Map() / new Map(iterableOfPairs)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "duplicates: first position, last value"
+          },
+          {
+            "op": "new Map(otherMap) / new Map(Object.entries(obj))",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shallow copy"
+          },
+          {
+            "op": "new Set() / new Set(iterable)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "duplicates dropped, first position kept"
+          },
+          {
+            "op": "[...map] / [...set] / Array.from(...)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "pairs / values in insertion order"
+          },
+          {
+            "op": "capacity / reserve argument",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; engine grows table"
+          }
+        ],
+        "operations": [
+          {
+            "op": "map.set(k,v) -> Map; map.get(k); map.has(k)",
+            "complexity": "sublinear average (spec requirement)",
+            "guarantee": "documented",
+            "note": "get returns undefined if absent or stored undefined"
+          },
+          {
+            "op": "map.delete(k) -> boolean; map.clear(); map.size",
+            "complexity": "sublinear average",
+            "guarantee": "documented",
+            "note": "size is a read-only property, not a method"
+          },
+          {
+            "op": "map.keys()/values()/entries(); for...of; forEach(v,k)",
+            "complexity": "O(n) iteration",
+            "guarantee": "documented",
+            "note": "insertion order; live iterators under mutation"
+          },
+          {
+            "op": "set.add(v) -> Set; set.has/delete/clear/size",
+            "complexity": "sublinear average",
+            "guarantee": "documented",
+            "note": "entries() yields [v,v] pairs"
+          },
+          {
+            "op": "set.union/intersection/difference/symmetricDifference/isSubsetOf/...",
+            "complexity": "~O(n)",
+            "guarantee": "documented",
+            "note": "ES2025; accepts set-like {size,has,keys}"
+          },
+          {
+            "op": "WeakMap/WeakSet get/set/has/delete",
+            "complexity": "sublinear average",
+            "guarantee": "documented",
+            "note": "object/symbol keys only; no size/iteration/clear"
+          }
+        ],
+        "orderSemantics": "Map/Set iterate in insertion order (re-set keeps position; delete+re-set appends). Plain Object: integer-like keys first ascending, then string keys insertion order, then symbols.",
+        "internals": [
+          {
+            "op": "SameValueZero equality (NaN=NaN, +0=-0); insertion order; live iterator rules",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "ECMAScript spec + MDN"
+          },
+          {
+            "op": "implementations must provide sublinear average access (hash table or equivalent)",
+            "complexity": "sublinear average",
+            "guarantee": "documented",
+            "note": "ECMAScript spec requirement"
+          },
+          {
+            "op": "OrderedHashMap/Set: header + bucket heads + entries in insertion order with chain offsets",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8 ordered-hash-table.h"
+          },
+          {
+            "op": "load factor 2 entries/bucket, min capacity 4, doubling growth, hole compaction",
+            "complexity": "amortized O(1) insert",
+            "guarantee": "implementation-specific",
+            "note": "V8; other engines analogous"
+          },
+          {
+            "op": "seeded string hashing; lazy identity hashes; no custom hash/equality hook",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "flooding resistance is engine's; keys unobservable"
+          }
+        ],
+        "pitfalls": [
+          "m[k]=v sets a property, not an entry",
+          "m.size() throws — size is a property",
+          "get() undefined conflates absent with stored undefined",
+          "object keys by identity; fresh equal object misses",
+          "JSON.stringify(Map/Set) gives {}",
+          "Object-as-dict: key coercion, prototype keys/pollution, integer-key reorder"
+        ],
+        "idiom": "Count: freq.set(w,(freq.get(w)??0)+1). Two-sum: get complement (undefined sentinel) before set. Dedup: [...new Set(xs)]. Group: Map.groupBy (ES2024) or has-check creation.",
+        "sources": [
+          "MDN: Map, Set, Keyed collections",
+          "ECMAScript specification: Map/Set semantics",
+          "V8 source: src/objects/ordered-hash-table.h (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "snippets/examples.js executed: node snippets/examples.js (node v24.22.1); output in snippets/run-output.txt (freq, dedup, two-sum, NaN/-0 keys, Set.union present, JSON {})"
+    }
+  },
   "heaps-priority-queues": {
     "cpp": {
       "family": "heaps-priority-queues",
@@ -784,6 +3974,4165 @@ export const LIBRARY_TABLES: Record<
         ]
       },
       "snippetVerification": "JavaScript: run Node v24.22.1 snippets/heap.js: 1 5 1 1 / 0 undefined undefined / 4 / [ 1, 10, 9 ] [ 1, 9, 10 ]"
+    }
+  },
+  "linked-lists": {
+    "cpp": {
+      "family": "linked-lists",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/linked-lists",
+        "dsa/stacks-queues",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::list<T> (doubly linked) and std::forward_list<T> (singly linked, C++11)",
+        "imports": [
+          "#include <list>  // std::list",
+          "#include <forward_list>  // std::forward_list",
+          "#include <iterator>  // std::next/advance/distance",
+          "#include <unordered_map>  // LRU key->iterator map"
+        ],
+        "versions": "list since C++98; forward_list/emplace/erase-returns-iterator since C++11; emplace_front/back return T& since C++17; remove/remove_if return count since C++20",
+        "constructions": [
+          {
+            "op": "list<T> a; / forward_list<T> f;",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty"
+          },
+          {
+            "op": "list<T>(count[, value])",
+            "complexity": "O(count), 1 alloc each",
+            "guarantee": "documented",
+            "note": ""
+          },
+          {
+            "op": "list<T>(first, last) / list<T>{...}",
+            "complexity": "O(n), 1 alloc each",
+            "guarantee": "documented",
+            "note": "range / initializer-list"
+          },
+          {
+            "op": "copy construct/assign",
+            "complexity": "O(n) new nodes",
+            "guarantee": "documented",
+            "note": ""
+          },
+          {
+            "op": "move construct/assign",
+            "complexity": "O(1) (equal allocator)",
+            "guarantee": "documented",
+            "note": "ring/head transfer"
+          },
+          {
+            "op": "allocator-extended forms; assign(...); clear()",
+            "complexity": "assign/clear O(n)",
+            "guarantee": "documented",
+            "note": "no reserve() exists"
+          }
+        ],
+        "operations": [
+          {
+            "op": "front()/back() -> T&",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "back list-only; UB if empty"
+          },
+          {
+            "op": "push_front/push_back(x); emplace_front/back -> T&",
+            "complexity": "O(1) + 1 allocation",
+            "guarantee": "documented",
+            "note": "push_back/emplace_back list-only; T& return C++17"
+          },
+          {
+            "op": "pop_front() / pop_back() -> void",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "pop_back list-only; UB if empty"
+          },
+          {
+            "op": "insert(pos,x) / emplace(pos,...) -> iterator",
+            "complexity": "O(1) given pos",
+            "guarantee": "documented",
+            "note": "finding pos is O(n) walk"
+          },
+          {
+            "op": "erase(pos) -> iterator to next",
+            "complexity": "O(1) given pos",
+            "guarantee": "documented",
+            "note": "range erase O(range)"
+          },
+          {
+            "op": "forward_list insert_after/emplace_after/erase_after(prev)",
+            "complexity": "O(1) given predecessor",
+            "guarantee": "documented",
+            "note": "before_begin() = predecessor of first"
+          },
+          {
+            "op": "splice(pos, other) / splice(pos, other, it)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "relink; unequal allocators UB"
+          },
+          {
+            "op": "splice(pos, other, first, last)",
+            "complexity": "O(1) same list; O(range) other list",
+            "guarantee": "documented",
+            "note": "counting to keep size() exact"
+          },
+          {
+            "op": "merge(other[, comp])",
+            "complexity": "O(n+m), stable",
+            "guarantee": "documented",
+            "note": "both sorted; other emptied; unsorted = UB"
+          },
+          {
+            "op": "sort([comp]) member",
+            "complexity": "O(n log n) comparisons, stable",
+            "guarantee": "documented",
+            "note": "std::sort needs random access, won't compile"
+          },
+          {
+            "op": "reverse() / remove(v) / remove_if(p) / unique()",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "unique: consecutive dups only"
+          },
+          {
+            "op": "size()/empty()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "size list-only (C++11); forward_list has no size()"
+          }
+        ],
+        "orderSemantics": "Iteration order is list order; bidirectional (list) / forward (forward_list). Adding/removing/moving does not invalidate iterators/references except erased elements. No random access or operator[].",
+        "internals": [
+          {
+            "op": "iterator/reference stability across insert/erase-other/splice/merge/sort/reverse",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "only erased elements invalidate"
+          },
+          {
+            "op": "one node allocation per element; splice/merge/sort/reverse allocate nothing",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "allocator model"
+          },
+          {
+            "op": "node = next ptr + prev ptr + value; ring around header node storing size",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/stl_list.h"
+          },
+          {
+            "op": "forward_list: head node + one next ptr per node, no size field",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/forward_list.h"
+          },
+          {
+            "op": "traversal = pointer chasing; scattered nodes miss cache vs contiguous vector",
+            "complexity": "O(n) scan, large constant",
+            "guarantee": "theory",
+            "note": "no documented speed ratio"
+          }
+        ],
+        "pitfalls": [
+          "front/back/pop on empty = UB",
+          "range splice across lists is O(range), not O(1)",
+          "std::sort won't compile; use member sort()",
+          "forward_list: no size/back/push_back; erase needs predecessor",
+          "index-style access loops are quadratic",
+          "splice with unequal allocators = UB"
+        ],
+        "idiom": "LRU: unordered_map<key, list::iterator> + splice(begin,list,it) on hit, push_front on miss, pop_back evict. Sorted merge/reverse/sort are member calls.",
+        "sources": [
+          "cppreference: std::list / std::forward_list",
+          "libstdc++ 13: bits/stl_list.h, bits/forward_list.h [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++17 -Wall -Wextra snippets/linked.cpp: merge 1..6 b size 0 / reverse 6..1 / sort 1..6 / splice 3 1 2 4 5 6 (ptr+it stable) / erase -> 1 2 4 5 6 next 1 / forward 1 2 3 4 then 1 2 4 / LRU 4 1 3 (snippets/run-output.txt)"
+    },
+    "java": {
+      "family": "linked-lists",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/linked-lists",
+        "dsa/stacks-queues",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.LinkedList<E> implements List<E>, Deque<E> (doubly linked; permits null)",
+        "imports": [
+          "import java.util.LinkedList;",
+          "import java.util.List;  // or Deque<E> as declared type",
+          "import java.util.ListIterator;",
+          "import java.util.LinkedHashMap;  // LRU idiom"
+        ],
+        "versions": "LinkedList since Java 1.2; Deque interface since 1.6; SequencedCollection since 21",
+        "constructions": [
+          {
+            "op": "new LinkedList<>()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty"
+          },
+          {
+            "op": "new LinkedList<>(collection)",
+            "complexity": "O(n), 1 node each",
+            "guarantee": "documented",
+            "note": "iteration order"
+          },
+          {
+            "op": "capacity / varargs / array constructor",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; List.of(...) feeds collection ctor"
+          },
+          {
+            "op": "clone()",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shallow: new nodes, same elements"
+          }
+        ],
+        "operations": [
+          {
+            "op": "addFirst/addLast(e); offerFirst/Last(e) -> boolean",
+            "complexity": "O(1) + 1 node alloc",
+            "guarantee": "documented",
+            "note": "offer always true (unbounded)"
+          },
+          {
+            "op": "removeFirst/Last() / getFirst/getLast() -> E",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "throw NoSuchElementException if empty"
+          },
+          {
+            "op": "pollFirst/Last() / peekFirst/Last() -> E",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "null if empty (also if stored null)"
+          },
+          {
+            "op": "push(e)/pop()/peek(); add/offer/poll/element/remove",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "stack / queue spellings"
+          },
+          {
+            "op": "get(i)/set(i,e)/add(i,e)/remove(i)",
+            "complexity": "O(min(i,n-i)) walk + O(1) relink",
+            "guarantee": "documented",
+            "note": "traverses from nearer end; get(i) loop is quadratic"
+          },
+          {
+            "op": "contains(o)/indexOf(o)/remove(o) -> boolean",
+            "complexity": "O(n) equals scan",
+            "guarantee": "documented",
+            "note": "remove(1) on Integer list = index overload"
+          },
+          {
+            "op": "listIterator([i]): next/previous/add/remove/set",
+            "complexity": "O(1) at cursor; O(i) to create at i",
+            "guarantee": "documented",
+            "note": "only cheap middle; state rules for remove/set"
+          },
+          {
+            "op": "descendingIterator()",
+            "complexity": "O(1) steps tail->head",
+            "guarantee": "documented",
+            "note": "reverse read without mutation"
+          },
+          {
+            "op": "size()/isEmpty(); clear(); addAll(coll)",
+            "complexity": "O(1); O(n); O(m)",
+            "guarantee": "documented",
+            "note": ""
+          },
+          {
+            "op": "splice / move-to-front / node handle",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; Node type is private"
+          }
+        ],
+        "orderSemantics": "List order = head-to-tail; descendingIterator tail-to-head. Iterators fail-fast (best-effort ConcurrentModificationException). Not synchronized. Null elements permitted.",
+        "internals": [
+          {
+            "op": "doubly linked; indexed ops traverse from nearer end; not synchronized",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Oracle class docs"
+          },
+          {
+            "op": "ArrayDeque likely faster than LinkedList as queue",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Oracle ArrayDeque docs guidance"
+          },
+          {
+            "op": "fields first/last/size/modCount; private static Node{item,next,prev}; no sentinel",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK LinkedList.java"
+          },
+          {
+            "op": "unlink nulls item/next/prev for GC; clear walks nulling nodes",
+            "complexity": "O(n) clear",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK source"
+          },
+          {
+            "op": "per-element node object + pointer chasing vs array storage",
+            "complexity": "O(n) scan, large constant",
+            "guarantee": "theory",
+            "note": "exact bytes implementation-specific"
+          }
+        ],
+        "pitfalls": [
+          "get(i) in a loop is quadratic",
+          "poll/peek null = empty or stored null",
+          "remove(1) is index, not value, for Integer lists",
+          "fail-fast is best-effort bug detection, not logic",
+          "not synchronized",
+          "queue/stack use: ArrayDeque instead"
+        ],
+        "idiom": "Default ArrayDeque (queue/stack/deque) or ArrayList (indexed). LinkedList only for held-ListIterator middle edits / nulls / List+Deque. LRU: LinkedHashMap access-order + removeEldestEntry.",
+        "sources": [
+          "Oracle Java SE docs: LinkedList, Deque, ListIterator",
+          "Oracle Java SE docs: ArrayDeque, LinkedHashMap",
+          "OpenJDK: java.util.LinkedList source [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK on build machine; snippets/Linked.java follows Oracle documented API (constructions, ListIterator edit, sorted merge, descending reverse, LinkedHashMap LRU); stated in narration, sources slide, and reference table"
+    },
+    "python": {
+      "family": "linked-lists",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/linked-lists",
+        "dsa/stacks-queues",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "No builtin linked list; collections.deque (both-ends), collections.OrderedDict (ordered map/LRU), hand-rolled Node class with __slots__",
+        "imports": [
+          "from collections import deque",
+          "from collections import OrderedDict",
+          "from functools import lru_cache  # function LRU"
+        ],
+        "versions": "deque since 2.4 (maxlen 2.6, insert 3.5); OrderedDict since 3.1 (move_to_end 3.2); dict order guaranteed 3.7+; lru_cache since 3.2",
+        "constructions": [
+          {
+            "op": "deque() / deque(iterable)",
+            "complexity": "O(n) fill",
+            "guarantee": "documented",
+            "note": "left-to-right"
+          },
+          {
+            "op": "deque(iterable, maxlen=k)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "bounded: evicts opposite end when full"
+          },
+          {
+            "op": "OrderedDict() / OrderedDict(pairs)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "insertion-ordered mapping"
+          },
+          {
+            "op": "class Node: __slots__=('val','next')",
+            "complexity": "O(1) per node",
+            "guarantee": "documented",
+            "note": "no per-instance __dict__ (verified)"
+          },
+          {
+            "op": "build by folding Node(x, head) over reversed(xs)",
+            "complexity": "O(n) objects",
+            "guarantee": "not-guaranteed",
+            "note": "your code; no library list type"
+          }
+        ],
+        "operations": [
+          {
+            "op": "deque.append/appendleft -> None",
+            "complexity": "approximately O(1)",
+            "guarantee": "documented",
+            "note": "docs' wording: approximately same O(1) either direction"
+          },
+          {
+            "op": "deque.pop()/popleft() -> item",
+            "complexity": "approximately O(1)",
+            "guarantee": "documented",
+            "note": "IndexError if empty (verified)"
+          },
+          {
+            "op": "deque.extend(it) / extendleft(it)",
+            "complexity": "O(len(it))",
+            "guarantee": "documented",
+            "note": "extendleft reverses input order"
+          },
+          {
+            "op": "deque.rotate(n) / clear() / copy()",
+            "complexity": "rotate O(n) worst",
+            "guarantee": "documented",
+            "note": ""
+          },
+          {
+            "op": "deque.remove(v)/count(v)/index(v); v in d",
+            "complexity": "O(n) scan",
+            "guarantee": "documented",
+            "note": "remove raises ValueError if absent"
+          },
+          {
+            "op": "d[i] / d[i]=x",
+            "complexity": "O(1) ends, O(n) middle",
+            "guarantee": "documented",
+            "note": "no slicing (TypeError)"
+          },
+          {
+            "op": "OrderedDict.move_to_end(k, last=True)",
+            "complexity": "formal bound not stated in docs",
+            "guarantee": "not-guaranteed",
+            "note": "designed for frequent reordering; label honestly"
+          },
+          {
+            "op": "OrderedDict.popitem(last=False) -> (k,v)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "oldest pair; LRU eviction"
+          },
+          {
+            "op": "hand-rolled reverse/merge/delete-given-node",
+            "complexity": "O(n)/O(n+m)/O(1) copy-successor",
+            "guarantee": "not-guaranteed",
+            "note": "your code; tail delete impossible (verified)"
+          }
+        ],
+        "orderSemantics": "deque order left-to-right; OrderedDict/dict insertion order (dict guaranteed 3.7+), OrderedDict equality order-sensitive. No node handles from library types.",
+        "internals": [
+          {
+            "op": "deque ends ~O(1); list pop(0)/insert(0) O(n) memory movement",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "docs contrast, reason deque exists"
+          },
+          {
+            "op": "deque = doubly linked blocks of object pointers; index walks blocks",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython Modules/_collectionsmodule.c"
+          },
+          {
+            "op": "__slots__ suppresses per-instance __dict__",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "data model; verified hasattr __dict__ False"
+          },
+          {
+            "op": "hand-rolled node = full Python object; traversal = attribute lookups + pointer chasing",
+            "complexity": "O(n) scan, large constant",
+            "guarantee": "theory",
+            "note": "no documented ratio vs list/deque"
+          }
+        ],
+        "pitfalls": [
+          "extendleft reverses input",
+          "deque: no slicing, O(n) middle index",
+          "empty pop/popleft raises IndexError",
+          "node class without __slots__ pays dict per node",
+          "recursive list algorithms hit recursion limit",
+          "copy-successor delete fails at tail, breaks identity"
+        ],
+        "idiom": "Queue/window: deque(maxlen). LRU object: OrderedDict move_to_end + popitem(last=False). Function cache: @lru_cache. Nodes only for node-shaped algorithms, with __slots__ and dummy head.",
+        "sources": [
+          "Python docs: collections.deque / OrderedDict",
+          "Python docs: data model __slots__, functools.lru_cache",
+          "CPython: Modules/_collectionsmodule.c [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "run Python 3.12.3 snippets/linked.py: [1,2,3,4]->[4,3,2,1] / merge [1..6] / delete [1,3] + tail ValueError / slots no __dict__ / deque maxlen [0,2,3] pop 3 popleft 0 / empty IndexError / LRU [3,1,4] (snippets/run-output.txt)"
+    },
+    "go": {
+      "family": "linked-lists",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/linked-lists",
+        "dsa/stacks-queues",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "container/list: doubly linked list, Element handles, Value any",
+        "imports": [
+          "import \"container/list\""
+        ],
+        "versions": "container/list since Go 1; Value any (interface{} pre-1.18 spelling); not generics-retrofitted",
+        "constructions": [
+          {
+            "op": "list.New() -> *List",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "initialized empty list"
+          },
+          {
+            "op": "var l list.List (zero value)",
+            "complexity": "O(1), lazy init",
+            "guarantee": "documented",
+            "note": "empty list ready to use; use &l"
+          },
+          {
+            "op": "build via PushBack loop",
+            "complexity": "O(n), 1 alloc each",
+            "guarantee": "documented",
+            "note": "no from-slice constructor"
+          },
+          {
+            "op": "l.Init()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "clear/reuse; old handles stale by convention"
+          },
+          {
+            "op": "copying a used List value",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "corrupts ring; always hold *List"
+          }
+        ],
+        "operations": [
+          {
+            "op": "PushFront/Back(v) -> *Element",
+            "complexity": "O(1) by construction + alloc",
+            "guarantee": "documented",
+            "note": "Value stored as any"
+          },
+          {
+            "op": "Front()/Back() -> *Element",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "nil if empty"
+          },
+          {
+            "op": "Len() -> int",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "explicitly documented bound"
+          },
+          {
+            "op": "InsertBefore(v,mark)/InsertAfter(v,mark) -> *Element",
+            "complexity": "O(1) given mark",
+            "guarantee": "documented",
+            "note": "nil, no change, if mark foreign"
+          },
+          {
+            "op": "MoveToFront(e)/MoveToBack(e)/MoveBefore(e,mark)/MoveAfter(e,mark)",
+            "complexity": "O(1) given handle",
+            "guarantee": "documented",
+            "note": "no-op if e foreign; e/mark must not be nil"
+          },
+          {
+            "op": "Remove(e) -> any",
+            "complexity": "O(1) given handle",
+            "guarantee": "documented",
+            "note": "returns e.Value; foreign = no-op; nil panics"
+          },
+          {
+            "op": "e.Next()/e.Prev() -> *Element",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "nil past ends / after removal"
+          },
+          {
+            "op": "PushBackList(other)/PushFrontList(other)",
+            "complexity": "O(m), copies",
+            "guarantee": "documented",
+            "note": "new Elements; NOT splice; source untouched"
+          },
+          {
+            "op": "splice / merge / sort / index access",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided"
+          }
+        ],
+        "orderSemantics": "Front-to-Back order; iterate Front/Next or Back/Prev until nil. Element handles survive moves and other removals. Not safe for concurrent use.",
+        "internals": [
+          {
+            "op": "doubly linked; zero value ready; Len O(1); nil-on-empty",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "pkg.go.dev contracts"
+          },
+          {
+            "op": "O(1) insert/move/remove given Element (fixed pointer writes)",
+            "complexity": "O(1)",
+            "guarantee": "theory",
+            "note": "by construction; docs state bound only for Len"
+          },
+          {
+            "op": "List{root Element sentinel, len int}; ring through root",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "src/container/list/list.go"
+          },
+          {
+            "op": "Element{next, prev, list *List, Value any}; lazyInit wires root",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "back-pointer = membership check"
+          },
+          {
+            "op": "per-element allocation + any boxing + pointer chasing vs slice",
+            "complexity": "O(n) scan, large constant",
+            "guarantee": "theory",
+            "note": "no documented ratio"
+          }
+        ],
+        "pitfalls": [
+          "copying a used List value corrupts the ring",
+          "nil Element to Remove/Move panics",
+          "type assertion panics on heterogeneous Values",
+          "remove during iteration without saving Next",
+          "not goroutine-safe; mutex required",
+          "no splice/sort/index; LRU entry must carry key"
+        ],
+        "idiom": "LRU: map[K]*list.Element + MoveToFront on hit, PushFront entry on miss, Remove(Back()) evict; generic wrapper to confine assertions. Default sequence type is slice.",
+        "sources": [
+          "pkg.go.dev/container/list",
+          "Go source: src/container/list/list.go [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain on build machine; snippets/linked.go follows pkg.go.dev/container/list documented API (merge, reverse, Remove, LRU, nil Front); stated in narration, sources slide, and reference table"
+    },
+    "javascript": {
+      "family": "linked-lists",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/linked-lists",
+        "dsa/stacks-queues",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "No builtin linked list; hand-rolled node objects/classes, Map (insertion-ordered) for LRU, Array as default sequence",
+        "imports": [
+          "// none: no list type in ECMAScript or Node stdlib",
+          "// Map and Array are globals"
+        ],
+        "versions": "Map/classes ES2015; Array sort stability ES2019; private fields ES2022; Node snippet run v24.22.1",
+        "constructions": [
+          {
+            "op": "class Node { constructor(val,next=null){...} }",
+            "complexity": "O(1) per node",
+            "guarantee": "not-guaranteed",
+            "note": "your code; fixed property order for shape"
+          },
+          {
+            "op": "build via reduceRight fold / prepend / tail append",
+            "complexity": "O(n) objects",
+            "guarantee": "not-guaranteed",
+            "note": "verified in snippet"
+          },
+          {
+            "op": "doubly linked DNode + sentinel head/tail + Map key->node",
+            "complexity": "O(n)",
+            "guarantee": "not-guaranteed",
+            "note": "LRU structure; verified"
+          },
+          {
+            "op": "new Map() / new Map(pairs)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "insertion-ordered entries"
+          },
+          {
+            "op": "array literal / Array.from(iterable)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "default sequence type"
+          }
+        ],
+        "operations": [
+          {
+            "op": "node pushFront/popFront (your code)",
+            "complexity": "O(1)",
+            "guarantee": "not-guaranteed",
+            "note": "empty behavior your choice"
+          },
+          {
+            "op": "node find/at(i)/length walk",
+            "complexity": "O(n)",
+            "guarantee": "not-guaranteed",
+            "note": "maintain size field if needed"
+          },
+          {
+            "op": "Map.set(k,v) -> Map; get(k); has(k); delete(k) -> bool",
+            "complexity": "not spec-guaranteed",
+            "guarantee": "documented",
+            "note": "update keeps position; delete+set refreshes"
+          },
+          {
+            "op": "Map.size; keys()/values()/entries() iterators",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "insertion order specified"
+          },
+          {
+            "op": "Array.push/pop (end)",
+            "complexity": "no shifting",
+            "guarantee": "documented",
+            "note": "complexity not spec-guaranteed"
+          },
+          {
+            "op": "Array.shift/unshift/splice (front/middle)",
+            "complexity": "O(n) shifting behavior",
+            "guarantee": "documented",
+            "note": "shift-queue is quadratic over time"
+          },
+          {
+            "op": "hand-rolled reverse/merge/delete-given-node",
+            "complexity": "O(n)/O(n+m)/O(1) copy-successor",
+            "guarantee": "not-guaranteed",
+            "note": "verified; tail delete throws"
+          }
+        ],
+        "orderSemantics": "Map iterates in insertion order (spec); delete+set moves key to newest end; first keys() entry is eldest. Node order is link order. Array index order.",
+        "internals": [
+          {
+            "op": "Map insertion order; SameValueZero keys; sort stability ES2019",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "MDN + ECMA-262"
+          },
+          {
+            "op": "Map/Array operation complexity bounds",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "spec defines semantics, not complexity"
+          },
+          {
+            "op": "V8 hidden classes/shapes: same property order shares shape",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "guidance only; engines differ"
+          },
+          {
+            "op": "node = heap object per element; GC tracing; pointer chasing",
+            "complexity": "O(n) scan, large constant",
+            "guarantee": "theory",
+            "note": "vs dense array / engine Map table"
+          }
+        ],
+        "pitfalls": [
+          "shift/unshift queue is quadratic",
+          "Map update without delete does not refresh LRU order",
+          "default Array.sort stringifies numbers",
+          "node shape divergence from inconsistent props/delete",
+          "cycles loop traversal forever",
+          "copy-successor delete fails at tail, breaks identity"
+        ],
+        "idiom": "Sequence: Array. LRU: Map delete+set refresh, evict keys().next().value. Nodes with sentinels only for identity/relinking; fixed constructor property order.",
+        "sources": [
+          "MDN: Map",
+          "MDN: Array shift/unshift/splice/sort",
+          "ECMA-262: Map order, private fields",
+          "V8 shapes [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "run Node v24.22.1 snippets/linked.js: [1,2,3,4]->[4,3,2,1] / merge [1..6] / delete [1,3] + tail Error / Map LRU [3,1,4] / sentinel-node LRU [4,1,3] (snippets/run-output.txt)"
+    }
+  },
+  "ordered-maps-sets": {
+    "cpp": {
+      "family": "ordered-maps-sets",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/trees-bst",
+        "dsa/balanced-trees",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::map/set (unique keys), std::multimap/multiset (equivalent keys repeat)",
+        "topByDefault": "ascending key order under Compare (std::less<Key>)",
+        "imports": [
+          "#include <map>  // std::map, std::multimap",
+          "#include <set>  // std::set, std::multiset",
+          "#include <functional>  // std::greater / std::less<>"
+        ],
+        "versions": "containers since C++98; emplace/emplace_hint C++11; transparent comparators C++14; insert_or_assign/try_emplace/extract/merge/node handles C++17; contains/erase_if C++20",
+        "constructions": [
+          {
+            "op": "map<K,V> m; / set<K> s;",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty; comparator default less<K>"
+          },
+          {
+            "op": "map<K,V> m{{k,v},...};",
+            "complexity": "O(n log n) general",
+            "guarantee": "documented",
+            "note": "initializer list; duplicates dropped (unique)"
+          },
+          {
+            "op": "map<K,V> m(first,last);",
+            "complexity": "O(n log n); O(n) if range sorted (per overload)",
+            "guarantee": "documented",
+            "note": "check exact overload for linear case"
+          },
+          {
+            "op": "copy / move construct + assign",
+            "complexity": "O(n) copy; move container",
+            "guarantee": "documented",
+            "note": "comparator copied/moved too"
+          },
+          {
+            "op": "map<K,V,greater<K>> rev;",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "descending iteration; different type"
+          }
+        ],
+        "operations": [
+          {
+            "op": "insert/emplace -> pair<iter,bool>",
+            "complexity": "O(log n); hint amortized O(1) if correct",
+            "guarantee": "documented",
+            "note": "unique: no overwrite; multi: returns iterator"
+          },
+          {
+            "op": "insert_or_assign / try_emplace (C++17)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "overwrite vs no-construct-if-present"
+          },
+          {
+            "op": "find / contains (C++20) / count",
+            "complexity": "O(log n); count multi O(log n+matches)",
+            "guarantee": "documented",
+            "note": "find absent -> end()"
+          },
+          {
+            "op": "at(k) / m[k] (map only)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "at throws out_of_range; [] default-inserts"
+          },
+          {
+            "op": "lower_bound / upper_bound / equal_range",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "first >=k / first >k / both; end() if none"
+          },
+          {
+            "op": "erase(key)/erase(iter)/clear",
+            "complexity": "O(log n)/amortized O(1)/O(n)",
+            "guarantee": "documented",
+            "note": "key form returns count; multi removes all equivalents"
+          },
+          {
+            "op": "extract(key|iter) / insert(node) (C++17)",
+            "complexity": "O(log n) key form; O(1) iter form avg",
+            "guarantee": "documented",
+            "note": "node handle; rename key; empty if absent"
+          },
+          {
+            "op": "merge(other) (C++17)",
+            "complexity": "O(n log(n+size)) worst",
+            "guarantee": "documented",
+            "note": "splices nodes; duplicates stay in source (unique)"
+          },
+          {
+            "op": "begin/rbegin/size/empty",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "iteration ascending under comparator"
+          }
+        ],
+        "internals": [
+          {
+            "op": "sorted iteration + O(log n) search/insert/erase",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "standard names no tree"
+          },
+          {
+            "op": "usually implemented as red-black trees",
+            "complexity": "—",
+            "guarantee": "implementation-note",
+            "note": "cppreference wording"
+          },
+          {
+            "op": "libstdc++ _Rb_tree: node=color+parent+left+right, header node",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "bits/stl_tree.h (local v13)"
+          },
+          {
+            "op": "one allocation per element; pointer-chasing iteration",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "follows node layout"
+          },
+          {
+            "op": "insert invalidates nothing; erase only erased",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "extract/merge keep references valid"
+          },
+          {
+            "op": "rank / order-statistics (k-th)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; distance() walks O(k)"
+          }
+        ],
+        "orderSemantics": "Ascending under Compare; equivalence = !comp(a,b)&&!comp(b,a), not operator==. Multi equivalents keep insertion order (C++11).",
+        "pitfalls": [
+          "m[k] read inserts default value",
+          "multiset erase(key) removes all duplicates",
+          "comparator not strict weak ordering = UB",
+          "mutating key/comparator breaks invariant",
+          "range count via distance is O(k); no rank op"
+        ],
+        "idiom": "Bounds: lower_bound=ceiling, prev(lower_bound)=floor. Sliding window: multiset + erase(find(leaving)). Rename key: extract/edit/insert.",
+        "sources": [
+          "cppreference: std::map/set/multimap/multiset",
+          "libstdc++ 13 bits/stl_tree.h (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3 -std=c++17 snippets/ordered.cpp: 20 30 2 / 10 30 / 10a 25b 30c / 1 5 1 / 2 1 1 (snippets/ordered.out.txt)"
+    },
+    "java": {
+      "family": "ordered-maps-sets",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/trees-bst",
+        "dsa/balanced-trees",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.TreeMap/TreeSet implementing NavigableMap/NavigableSet",
+        "topByDefault": "ascending key order (natural or Comparator)",
+        "imports": [
+          "import java.util.TreeMap;",
+          "import java.util.TreeSet;",
+          "import java.util.NavigableMap;",
+          "import java.util.Comparator;"
+        ],
+        "versions": "TreeMap/TreeSet since Java 1.2; NavigableMap/NavigableSet (floor/ceiling/descending) since Java 6",
+        "constructions": [
+          {
+            "op": "new TreeMap<>()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "natural ordering; keys must be Comparable"
+          },
+          {
+            "op": "new TreeMap<>(comparator)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "ordering fixed for life of map"
+          },
+          {
+            "op": "new TreeMap<>(map) / new TreeSet<>(collection)",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "inserts each; no linear bulk promise"
+          },
+          {
+            "op": "new TreeMap<>(sortedMap)",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "adopts source comparator"
+          }
+        ],
+        "operations": [
+          {
+            "op": "put/get/remove/containsKey",
+            "complexity": "guaranteed log(n)",
+            "guarantee": "documented",
+            "note": "put/remove return previous/removed or null"
+          },
+          {
+            "op": "floor/ceiling/lower/higher (Key|Entry)",
+            "complexity": "log(n) by structure",
+            "guarantee": "documented",
+            "note": "null if none; inclusive vs strict"
+          },
+          {
+            "op": "firstKey/lastKey",
+            "complexity": "log(n)",
+            "guarantee": "documented",
+            "note": "NoSuchElementException if empty"
+          },
+          {
+            "op": "firstEntry/lastEntry/pollFirstEntry/pollLastEntry",
+            "complexity": "log(n)",
+            "guarantee": "documented",
+            "note": "null if empty; poll removes"
+          },
+          {
+            "op": "subMap/headMap/tailMap (+inclusive flags)",
+            "complexity": "view creation log(n)-ish; size/range ops O(range)",
+            "guarantee": "documented",
+            "note": "live backed views; out-of-range put throws"
+          },
+          {
+            "op": "descendingMap/descendingKeySet/navigableKeySet",
+            "complexity": "view",
+            "guarantee": "documented",
+            "note": "live reverse views"
+          },
+          {
+            "op": "TreeSet add/pollFirst/subSet",
+            "complexity": "log(n)",
+            "guarantee": "documented",
+            "note": "backed by TreeMap; add false if present"
+          }
+        ],
+        "internals": [
+          {
+            "op": "Red-Black tree based NavigableMap",
+            "complexity": "guaranteed log(n) core ops",
+            "guarantee": "documented",
+            "note": "stated in Oracle class docs"
+          },
+          {
+            "op": "not synchronized; fail-fast iterators best-effort",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "CME detection not correctness"
+          },
+          {
+            "op": "returned Entry objects are snapshots, no setValue",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": ""
+          },
+          {
+            "op": "OpenJDK Entry: key/value/left/right/parent/color; submap bound objects",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "TreeMap.java"
+          },
+          {
+            "op": "rank / k-th element",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; range count walks view"
+          }
+        ],
+        "orderSemantics": "Ascending under natural ordering or Comparator; compare==0 means same key — ordering must be consistent with equals to obey Map contract.",
+        "pitfalls": [
+          "comparator inconsistent with equals silently replaces keys (BigDecimal 1.0 vs 1.00)",
+          "null key NPE under natural ordering",
+          "subMap views are live; out-of-range put throws",
+          "firstKey throws on empty, firstEntry returns null",
+          "not synchronized; fail-fast is best-effort"
+        ],
+        "idiom": "Neighbors: floor/ceiling/lower/higher. Range: subMap view. Sliding window multiset: TreeMap<value,count> + merge/computeIfPresent.",
+        "sources": [
+          "Oracle Java SE docs: TreeMap/TreeSet/NavigableMap",
+          "OpenJDK TreeMap.java (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK locally; snippets/Ordered.java follows Oracle documented API; stated in narration and sources slide"
+    },
+    "python": {
+      "family": "ordered-maps-sets",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/trees-bst",
+        "dsa/balanced-trees",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "NO builtin sorted container; bisect on a sorted list (+ dict insertion order, heapq extremes)",
+        "topByDefault": "list order you maintain; dict = insertion order (not sorted)",
+        "imports": [
+          "import bisect",
+          "import heapq  # minimum only",
+          "# sortedcontainers is third-party, NOT stdlib"
+        ],
+        "versions": "dict insertion order guaranteed since 3.7; bisect key= parameter since 3.10",
+        "constructions": [
+          {
+            "op": "a = sorted(xs)",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "sorted list snapshot"
+          },
+          {
+            "op": "a.sort()",
+            "complexity": "O(n log n), stable",
+            "guarantee": "documented",
+            "note": "in place"
+          },
+          {
+            "op": "d = dict(pairs)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "insertion order, not sorted"
+          },
+          {
+            "op": "sorted container constructor",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT in stdlib; sortedcontainers is third-party"
+          }
+        ],
+        "operations": [
+          {
+            "op": "bisect_left(a,x[,lo,hi,key])",
+            "complexity": "O(log n) comparisons",
+            "guarantee": "documented",
+            "note": "insertion point before equals"
+          },
+          {
+            "op": "bisect_right / bisect",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "after equals"
+          },
+          {
+            "op": "insort_left / insort_right / insort",
+            "complexity": "O(log n) search + O(n) insert",
+            "guarantee": "documented",
+            "note": "docs: insertion dominates"
+          },
+          {
+            "op": "range count = bisect_right(hi)-bisect_left(lo)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "index arithmetic; rank = index"
+          },
+          {
+            "op": "a.pop(bisect_left(a,x))",
+            "complexity": "O(n) shift",
+            "guarantee": "documented",
+            "note": "remove one copy"
+          },
+          {
+            "op": "sorted(d) / list(d)",
+            "complexity": "O(n log n) / O(n)",
+            "guarantee": "documented",
+            "note": "sorted snapshot vs insertion order"
+          },
+          {
+            "op": "heapq heappush/heappop/heapify",
+            "complexity": "O(log n)/O(log n)/O(n)",
+            "guarantee": "theory",
+            "note": "minimum only; no neighbors/range"
+          }
+        ],
+        "internals": [
+          {
+            "op": "sorted list = contiguous array; insert shifts tail",
+            "complexity": "O(n) insert",
+            "guarantee": "documented",
+            "note": "bisect docs state insertion cost"
+          },
+          {
+            "op": "CPython _bisect C accelerator; list of references, over-allocated",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "constant factor, not a bound"
+          },
+          {
+            "op": "bisect never verifies sortedness",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "unsorted input -> meaningless index, no error"
+          },
+          {
+            "op": "dict size change during iteration",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "RuntimeError"
+          }
+        ],
+        "orderSemantics": "List order is whatever you maintain (sorted if you insort); dict iterates insertion order, reinsertion moves key to end.",
+        "pitfalls": [
+          "insort is O(n), not O(log n)",
+          "bisect on unsorted list silently wrong",
+          "dict order != sorted order",
+          "heapq has no predecessor/range",
+          "sortedcontainers is not stdlib"
+        ],
+        "idiom": "Range count/neighbors/rank via bisect indices. Sliding window: insort enter + pop(bisect_left(leave)); median = middle index.",
+        "sources": [
+          "docs.python.org: bisect, dict, heapq",
+          "CPython _bisect/list (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "executed python3 (3.12.3) snippets/ordered.py: 1 2 / 2 / 10 30 / [1,5] 1 5 / [30,10] [10,30] / 1 (snippets/ordered.out.txt)"
+    },
+    "go": {
+      "family": "ordered-maps-sets",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/trees-bst",
+        "dsa/balanced-trees",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "NO builtin ordered map; sort-keys idiom + sorted slice with binary search",
+        "topByDefault": "map iteration order not specified (spec); sorted slice = ascending",
+        "imports": [
+          "import \"sort\"   // Search, SearchInts",
+          "import \"slices\" // Sort, BinarySearch (1.21), Sorted (1.23)",
+          "import \"maps\"   // Keys iterator (1.23)",
+          "import \"cmp\"    // Compare, Or (1.21)"
+        ],
+        "versions": "slices/maps/cmp since Go 1.21; maps.Keys iterator + slices.Sorted since Go 1.23; fmt map-key sorting since 1.12",
+        "constructions": [
+          {
+            "op": "m := map[K]V{...} / make(map[K]V)",
+            "complexity": "O(n) literal",
+            "guarantee": "documented",
+            "note": "hash map; iteration order unspecified"
+          },
+          {
+            "op": "a := []T{...}; slices.Sort(a)",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "sorted slice snapshot"
+          },
+          {
+            "op": "keys := slices.Sorted(maps.Keys(m))",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "Go 1.23+; older: manual loop + sort"
+          },
+          {
+            "op": "ordered map / tree constructor",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT in standard library"
+          }
+        ],
+        "operations": [
+          {
+            "op": "sort.Search(n, f) / sort.SearchInts(a,x)",
+            "complexity": "O(log n) calls",
+            "guarantee": "documented",
+            "note": "first true / insertion point; predicate must be monotonic"
+          },
+          {
+            "op": "slices.BinarySearch(a,x)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "returns index, found"
+          },
+          {
+            "op": "slices.Sort / SortFunc / SortStableFunc",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "in place; comparator three-way"
+          },
+          {
+            "op": "slices.Insert / slices.Delete",
+            "complexity": "O(n) shift",
+            "guarantee": "documented",
+            "note": "returns new header; may share backing array"
+          },
+          {
+            "op": "range count = SearchInts(hiExcl)-SearchInts(lo)",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "rank = index"
+          },
+          {
+            "op": "for k := range m",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "order not specified; varies per iteration"
+          },
+          {
+            "op": "container/heap Push/Pop/Fix",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "priority queue; no neighbors/range"
+          },
+          {
+            "op": "container/list",
+            "complexity": "O(n) search",
+            "guarantee": "documented",
+            "note": "linked list; not ordered container"
+          }
+        ],
+        "internals": [
+          {
+            "op": "map iteration order not specified, may differ per iteration",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Go spec"
+          },
+          {
+            "op": "runtime randomizes iteration start; hash-table layout",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "may change across releases"
+          },
+          {
+            "op": "slice = contiguous array; insert/delete shift",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "append may reallocate"
+          },
+          {
+            "op": "fmt/json sort map keys at output boundary",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "range loop does not"
+          }
+        ],
+        "orderSemantics": "Map: no order (unspecified, randomized in practice). Sorted slice/keys: ascending under cmp/<; duplicates kept in slice.",
+        "pitfalls": [
+          "building output from map range order (flaky)",
+          "dropping returned slice header after Insert/Delete/append",
+          "BinarySearch on unsorted slice silently wrong",
+          "comparator must be consistent three-way",
+          "maps.Keys/slices.Sorted need Go 1.23"
+        ],
+        "idiom": "Deterministic iterate: slices.Sorted(maps.Keys(m)). Maintained order: sorted keys slice beside map. Window: BinarySearch+Insert/Delete.",
+        "sources": [
+          "Go spec: map iteration order",
+          "pkg.go.dev: sort/slices/maps/cmp/container"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain locally; snippets/ordered.go follows pkg.go.dev documented APIs; stated in narration and sources slide"
+    },
+    "javascript": {
+      "family": "ordered-maps-sets",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/trees-bst",
+        "dsa/balanced-trees",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "Map/Set (insertion order, NOT sorted); sorted order via Array sort + hand binary search",
+        "topByDefault": "insertion order (first-insert position; update keeps place)",
+        "imports": [
+          "// no import: Map, Set, Array are built-ins (ES2015)"
+        ],
+        "versions": "Map/Set ES2015; Array sort stability guaranteed ES2019; toSorted later (check runtime floor)",
+        "constructions": [
+          {
+            "op": "new Map() / new Map(pairs)",
+            "complexity": "O(n) from pairs",
+            "guarantee": "documented",
+            "note": "duplicate key: first position, last value"
+          },
+          {
+            "op": "new Set() / new Set(values)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "duplicates collapsed, insertion order"
+          },
+          {
+            "op": "[...m.keys()].sort(cmp)",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "sorted snapshot, detached"
+          },
+          {
+            "op": "sorted map/set constructor",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT in language/Node stdlib"
+          }
+        ],
+        "operations": [
+          {
+            "op": "m.set(k,v) -> map; m.get(k); m.has(k)",
+            "complexity": "sublinear average (spec req.)",
+            "guarantee": "documented",
+            "note": "get absent -> undefined; has disambiguates"
+          },
+          {
+            "op": "m.delete(k) -> bool; m.clear(); m.size",
+            "complexity": "sublinear average",
+            "guarantee": "documented",
+            "note": "size is a property"
+          },
+          {
+            "op": "m.keys()/values()/entries()/forEach",
+            "complexity": "O(n) iterate",
+            "guarantee": "documented",
+            "note": "insertion order; forEach (value,key)"
+          },
+          {
+            "op": "arr.sort(cmp) / arr.toSorted(cmp)",
+            "complexity": "O(n log n), stable",
+            "guarantee": "documented",
+            "note": "default sort = string conversion; sort mutates"
+          },
+          {
+            "op": "lowerBound(arr,x) (hand-written)",
+            "complexity": "O(log n)",
+            "guarantee": "theory",
+            "note": "no builtin binary search"
+          },
+          {
+            "op": "arr.splice(i,0,x) / splice(i,1)",
+            "complexity": "O(n) shift",
+            "guarantee": "documented",
+            "note": "sorted-array insert/delete one"
+          },
+          {
+            "op": "range count = upper-lower index",
+            "complexity": "O(log n)",
+            "guarantee": "theory",
+            "note": "rank = index"
+          }
+        ],
+        "internals": [
+          {
+            "op": "spec model: ordered entry list; SameValueZero keys",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NaN key equals itself; +0/-0 same"
+          },
+          {
+            "op": "sublinear average access required; no per-op bound",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "MDN/spec note"
+          },
+          {
+            "op": "V8 ordered hash table (hash index + dense entries)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "deletes leave holes; compaction"
+          },
+          {
+            "op": "update keeps position; delete+set moves to end",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "iteration order rules"
+          }
+        ],
+        "orderSemantics": "Insertion order only. Sorted order requires explicit sort of a snapshot or maintained sorted array.",
+        "pitfalls": [
+          "default sort is string order ([10,100,9])",
+          "insertion order mistaken for sorted order",
+          "object keys by identity",
+          "sort mutates in place",
+          "m.size is a property, not method"
+        ],
+        "idiom": "Sorted output: [...m.keys()].sort((a,b)=>a-b). Window: sorted array + splice at lowerBound. LRU: delete+set, evict first key.",
+        "sources": [
+          "MDN: Map/Set/Array.prototype.sort",
+          "ECMAScript spec: Map/Set objects",
+          "V8 ordered hash table (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "executed node v24.22.1 snippets/ordered.js: 30,10,20 / 10,20,30 / 30,10,20 z / 1 2 10 30 / 1,5 1 5 / 10,100,9 9,10,100 (snippets/ordered.out.txt)"
+    }
+  },
+  "sorting": {
+    "cpp": {
+      "family": "sorting",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/heaps-priority-queues",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::sort / stable_sort / partial_sort / nth_element / is_sorted (+ is_sorted_until, ranges forms) on random-access ranges",
+        "topByDefault": "ascending; equivalent-element order preserved only by stable_sort",
+        "imports": [
+          "#include <algorithm>  // sort/stable_sort/partial_sort/nth_element/is_sorted",
+          "#include <functional>  // std::greater / std::less",
+          "#include <utility>  // std::pair (lexicographic)",
+          "#include <vector>  // usual container"
+        ],
+        "versions": "classic algorithms original STL; is_sorted/is_sorted_until C++11; execution policies C++17; ranges forms + projections C++20",
+        "constructions": [
+          {
+            "op": "sort(first,last[,comp])",
+            "complexity": "O(n log n) comparisons, worst case",
+            "guarantee": "documented",
+            "note": "unstable; void return; in place"
+          },
+          {
+            "op": "stable_sort(first,last[,comp])",
+            "complexity": "O(n log^2 n), or O(n log n) with enough memory",
+            "guarantee": "documented",
+            "note": "ties keep input order; attempts temp buffer"
+          },
+          {
+            "op": "partial_sort(first,middle,last[,comp])",
+            "complexity": "approx (last-first)*log(middle-first)",
+            "guarantee": "documented",
+            "note": "first k smallest, sorted; rest unspecified"
+          },
+          {
+            "op": "nth_element(first,nth,last[,comp])",
+            "complexity": "O(n) comparisons average (serial)",
+            "guarantee": "documented",
+            "note": "nth in sorted place; sides partitioned, unsorted"
+          },
+          {
+            "op": "is_sorted / is_sorted_until(first,last[,comp])",
+            "complexity": "O(n) comparisons",
+            "guarantee": "documented",
+            "note": "bool / first-violation iterator; since C++11"
+          },
+          {
+            "op": "ranges::sort(r[,comp,proj]) etc.",
+            "complexity": "as classic forms",
+            "guarantee": "documented",
+            "note": "C++20; projection = key extraction; returns end iterator"
+          }
+        ],
+        "operations": [
+          {
+            "op": "comparator comp(a,b) -> bool",
+            "complexity": "called O(n log n) times (sort)",
+            "guarantee": "documented",
+            "note": "must induce strict weak ordering; violation = UB"
+          },
+          {
+            "op": "descending: greater<T>{} or [](a,b){return a>b;}",
+            "complexity": "as above",
+            "guarantee": "documented",
+            "note": "keeps stable ties; sort+reverse flips them"
+          },
+          {
+            "op": "empty / single-element range",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "no-op; is_sorted true"
+          },
+          {
+            "op": "nth == last",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "tolerated boundary; no element to read"
+          },
+          {
+            "op": "invalid range / bad comparator",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "undefined behavior, no diagnostic"
+          },
+          {
+            "op": "throwing comparator/move",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "propagates; range valid, order unspecified"
+          }
+        ],
+        "internals": [
+          {
+            "op": "algorithm identity (introsort/introselect usually used)",
+            "complexity": "—",
+            "guarantee": "implementation-note",
+            "note": "cppreference notes; not mandated"
+          },
+          {
+            "op": "stable_sort temporary-buffer attempt, slower fallback",
+            "complexity": "O(n log n) vs O(n log^2 n)",
+            "guarantee": "documented",
+            "note": "cppreference note"
+          },
+          {
+            "op": "introsort: depth limit 2*floor(log2 n), heap fallback, threshold 16 + final insertion sort",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/stl_algo.h"
+          },
+          {
+            "op": "introselect for nth_element; heap-select + sort-heap for partial_sort",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/stl_algo.h"
+          },
+          {
+            "op": "stable_sort merge with half-range buffer; in-place merge fallback",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/stl_algo.h"
+          }
+        ],
+        "orderSemantics": "In place on [first,last); ascending under comp (default operator< / std::less). Only stable_sort preserves equivalent-element order. partial_sort/nth_element leave the remainder unspecified/partitioned.",
+        "pitfalls": [
+          "<= comparator or epsilon equivalence = UB",
+          "assuming sort is stable",
+          "std::list needs member sort (no random access)",
+          "sort+reverse flips ties",
+          "NaN breaks equivalence under <",
+          "stateful/mutating comparator"
+        ],
+        "idiom": "Tie-break in comparator (or pair/tuple lexicographic). Top-k: partial_sort for tiny k, nth_element+sort(k) for large k, nth_element alone for median/threshold. Intervals as pair<start,end>.",
+        "sources": [
+          "cppreference: sort/stable_sort/partial_sort/nth_element/is_sorted + Compare requirement",
+          "libstdc++ 13 bits/stl_algo.h (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++17 -Wall -Wextra snippets/sorting.cpp: 1z 2a 2b / 9 8 7 / 1 2 3 / 1-3 1-8 5-9 / 1 / 1x 2a 2b (snippets/run-output.txt)"
+    },
+    "java": {
+      "family": "sorting",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/heaps-priority-queues",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "Arrays.sort (primitive + object arrays), Collections.sort, List.sort, Comparator factories; Arrays.parallelSort",
+        "topByDefault": "ascending; stable for object arrays and lists, not promised for primitives",
+        "imports": [
+          "import java.util.Arrays;",
+          "import java.util.Collections;",
+          "import java.util.Comparator;",
+          "import java.util.List;  // + ArrayList"
+        ],
+        "versions": "Arrays/Collections sort since 1.2; dual-pivot quicksort + TimSort since Java 7; List.sort, Comparator factories, parallelSort since Java 8",
+        "constructions": [
+          {
+            "op": "Arrays.sort(primitive[])",
+            "complexity": "n log n on many data sets [note]",
+            "guarantee": "implementation-note",
+            "note": "dual-pivot quicksort; no comparator overload; ascending only"
+          },
+          {
+            "op": "Arrays.sort(primitive[],from,to)",
+            "complexity": "as above",
+            "guarantee": "implementation-note",
+            "note": "half-open range; IAE/AIOOBE on bad indices"
+          },
+          {
+            "op": "Arrays.sort(T[][,Comparator])",
+            "complexity": "~n comp nearly sorted [note]",
+            "guarantee": "documented",
+            "note": "STABLE guaranteed; TimSort is implementation note"
+          },
+          {
+            "op": "Collections.sort(list[,Comparator])",
+            "complexity": "guaranteed n log n",
+            "guarantee": "documented",
+            "note": "stable; delegates to list.sort in modern JDKs"
+          },
+          {
+            "op": "list.sort(comparatorOrNull)",
+            "complexity": "adaptive [note]",
+            "guarantee": "documented",
+            "note": "stable; null = natural; since Java 8; list modifiable"
+          },
+          {
+            "op": "Arrays.parallelSort(...)",
+            "complexity": "parallel sort-merge [note]",
+            "guarantee": "implementation-note",
+            "note": "since Java 8; objects stable; measure first"
+          }
+        ],
+        "operations": [
+          {
+            "op": "Comparator.compare(a,b) -> int sign",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "antisymmetry/transitivity/equality consistency; violation may throw IAE"
+          },
+          {
+            "op": "Comparator.comparingInt/thenComparing/reversed/nullsFirst",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "since Java 8; reversed binds to receiver"
+          },
+          {
+            "op": "float/double arrays",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "total order: -0 < 0 < ... < NaN"
+          },
+          {
+            "op": "null array/list",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NullPointerException"
+          },
+          {
+            "op": "null comparator (object/list sort)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "natural ordering, not an error"
+          },
+          {
+            "op": "incomparable elements / unmodifiable list",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "ClassCastException / UnsupportedOperationException"
+          },
+          {
+            "op": "partial sort / nth element / top-k",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; bounded heap or full sort"
+          }
+        ],
+        "internals": [
+          {
+            "op": "dual-pivot quicksort (primitives): two pivots, three regions",
+            "complexity": "n log n on many data sets",
+            "guarantee": "implementation-note",
+            "note": "Oracle Arrays docs; not a worst-case bound"
+          },
+          {
+            "op": "TimSort (objects/lists): natural runs, adaptive merge",
+            "complexity": "~n comp nearly sorted; storage to n/2 refs",
+            "guarantee": "implementation-note",
+            "note": "adapted from Tim Peters' Python list sort"
+          },
+          {
+            "op": "stability of object/list sort",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "specification, algorithm substitutable"
+          },
+          {
+            "op": "List.sort default: copy to array, sort, write back",
+            "complexity": "n log n comparisons",
+            "guarantee": "documented",
+            "note": "implementation requirement in List docs"
+          },
+          {
+            "op": "ArrayList.sort on backing array directly",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK behavior, not API contract"
+          }
+        ],
+        "orderSemantics": "In place, void return. Ascending natural/comparator order; equal elements keep input order for object arrays and lists (guaranteed). Primitives: ascending numerical/total order, ties unobservable.",
+        "pitfalls": [
+          "(a,b)->a-b overflow",
+          "reversed() binds to receiver only",
+          "sort+reverse flips ties",
+          "no comparator for primitive arrays",
+          "mutating sort keys mid-sort",
+          "parallelSort on small arrays"
+        ],
+        "idiom": "comparingInt(key).thenComparing(tie) for records; intervals int[][] with comparingInt(a->a[0]).thenComparingInt(a->a[1]); top-k via bounded PriorityQueue or full sort (no selection API).",
+        "sources": [
+          "Oracle Java SE docs: Arrays / Collections / List / Comparator (spec vs implementation notes)"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK on build machine; snippets/Sorting.java follows Oracle documented API; stated in narration, sources slide, and reference table"
+    },
+    "python": {
+      "family": "sorting",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/heaps-priority-queues",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "list.sort(key=None, reverse=False) in place; sorted(iterable, key=None, reverse=False) new list; heapq.nlargest/nsmallest for top-k",
+        "topByDefault": "ascending by key; stable always, including reverse=True",
+        "imports": [
+          "# no import needed for list.sort / sorted",
+          "from operator import itemgetter, attrgetter",
+          "import heapq  # nlargest / nsmallest",
+          "from functools import cmp_to_key  # legacy comparators"
+        ],
+        "versions": "stability guaranteed since Python 2.2; key parameter since 2.4; cmp parameter removed in Python 3",
+        "constructions": [
+          {
+            "op": "xs.sort(key=None, reverse=False)",
+            "complexity": "not stated in docs (Timsort theory: O(n log n) worst, O(n) best)",
+            "guarantee": "theory",
+            "note": "in place, returns None, lists only, stable"
+          },
+          {
+            "op": "sorted(iterable, key=None, reverse=False)",
+            "complexity": "as above",
+            "guarantee": "theory",
+            "note": "new list, any iterable, stable"
+          },
+          {
+            "op": "key=f",
+            "complexity": "f called once per element",
+            "guarantee": "documented",
+            "note": "tuple keys = lexicographic multi-field"
+          },
+          {
+            "op": "reverse=True",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "comparison sense flipped; ties keep input order"
+          },
+          {
+            "op": "heapq.nlargest(k,it,key=None) / nsmallest",
+            "complexity": "not stated; best for small k",
+            "guarantee": "documented",
+            "note": "equivalent to sorted(...)[:k] per docs"
+          },
+          {
+            "op": "key=cmp_to_key(cmp)",
+            "complexity": "cmp called per comparison",
+            "guarantee": "documented",
+            "note": "legacy/relational orders; slower"
+          }
+        ],
+        "operations": [
+          {
+            "op": "stability (equal keys keep input order)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "guaranteed since 2.2, both doors, reverse too"
+          },
+          {
+            "op": "incomparable keys (int vs str)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "TypeError, possibly after partial reorder"
+          },
+          {
+            "op": "empty / single element",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "trivial no-op"
+          },
+          {
+            "op": "sorted(dict)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "sorts keys only"
+          },
+          {
+            "op": "partial sort / nth element / cmp=",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided (cmp removed in Python 3)"
+          }
+        ],
+        "internals": [
+          {
+            "op": "Timsort named; adaptivity to existing order",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Sorting HOW TO, qualitative"
+          },
+          {
+            "op": "formal complexity bound",
+            "complexity": "O(n log n) worst / O(n) best",
+            "guarantee": "theory",
+            "note": "algorithm property, not stated as API bound"
+          },
+          {
+            "op": "natural runs, strict-descending reversal, minrun + binary insertion",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython Timsort"
+          },
+          {
+            "op": "merge-stack invariants, galloping, smaller-run buffer, keys array",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython Timsort"
+          },
+          {
+            "op": "mutating list during sort raises ValueError",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython detection"
+          }
+        ],
+        "orderSemantics": "Ascending by key (default: elements themselves, compared with <). Always stable, including under reverse=True. list.sort mutates and returns None; sorted returns a new list.",
+        "pitfalls": [
+          "xs = xs.sort() gives None",
+          "incomparable types TypeError mid-sort",
+          "NaN keys land input-dependently",
+          "sorted(dict) sorts keys",
+          "reverse=True flips all tuple fields",
+          "boolean/difference keys instead of values"
+        ],
+        "idiom": "Tuple key (primary, tie-break); itemgetter/attrgetter; multi-pass stable sort secondary-first for mixed directions; heapq.nlargest/nsmallest for small-k top-k.",
+        "sources": [
+          "docs.python.org: Sorting HOW TO; builtins sorted/list.sort; heapq; functools.cmp_to_key",
+          "CPython Timsort mechanics (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "run locally Python 3.12.3 snippets/sorting.py: [(1,'z'),(2,'a'),(2,'b')] / [9,8,7] [1,2,3] / [(1,3),(1,8),(5,9)] / stability b-before-c both directions / None return / key-once 3 calls / TypeError (snippets/run-output.txt)"
+    },
+    "go": {
+      "family": "sorting",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/heaps-priority-queues",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "slices.Sort / SortFunc / SortStableFunc / IsSorted(Func); legacy sort.Sort/Stable/Slice/SliceStable/Ints/Strings/Float64s; cmp.Compare/Less/Or",
+        "topByDefault": "ascending; stable only for SortStableFunc / sort.Stable / SliceStable",
+        "imports": [
+          "import \"slices\"  // Sort/SortFunc/SortStableFunc (Go 1.21+)",
+          "import \"cmp\"  // Compare/Less/Or (Or: Go 1.22+)",
+          "import \"sort\"  // legacy Interface/Slice/typed helpers"
+        ],
+        "versions": "sort package original Go; pdqsort implementation since Go 1.19; slices+cmp Go 1.21; cmp.Or Go 1.22",
+        "constructions": [
+          {
+            "op": "slices.Sort(x)",
+            "complexity": "not documented (pdqsort impl)",
+            "guarantee": "documented",
+            "note": "ordered types, ascending, NaN first, NOT stable"
+          },
+          {
+            "op": "slices.SortFunc(x, cmp)",
+            "complexity": "not documented",
+            "guarantee": "documented",
+            "note": "cmp func(a,b) int; strict weak ordering required; not stable"
+          },
+          {
+            "op": "slices.SortStableFunc(x, cmp)",
+            "complexity": "not documented",
+            "guarantee": "documented",
+            "note": "equal elements keep original order"
+          },
+          {
+            "op": "slices.IsSorted(x) / IsSortedFunc(x,cmp)",
+            "complexity": "O(n) scan",
+            "guarantee": "documented",
+            "note": "bool; empty/single sorted"
+          },
+          {
+            "op": "sort.Sort/Stable(Interface), sort.Slice/SliceStable",
+            "complexity": "not documented",
+            "guarantee": "documented",
+            "note": "legacy; Slice uses reflection + less(i,j)"
+          },
+          {
+            "op": "sort.Ints/Strings/Float64s",
+            "complexity": "not documented",
+            "guarantee": "documented",
+            "note": "typed helpers; Float64s NaN order not guaranteed"
+          }
+        ],
+        "operations": [
+          {
+            "op": "cmp.Compare(a,b) / cmp.Or(c1,c2,...)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "safe field compare incl. NaN total order; Or = first non-zero"
+          },
+          {
+            "op": "descending: cmp.Compare(b,a)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "stable ties need SortStableFunc + reversed cmp"
+          },
+          {
+            "op": "nil / empty slice",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "no-op; IsSorted true; no error returns"
+          },
+          {
+            "op": "invalid comparison (not strict weak ordering)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "may fail to sort correctly; no panic promised"
+          },
+          {
+            "op": "partial sort / nth element / top-k",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; bounded heap or sort+slice"
+          }
+        ],
+        "internals": [
+          {
+            "op": "algorithm identity / complexity bound",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "not named or bounded in API docs"
+          },
+          {
+            "op": "pdqsort: insertion sort <=12, bad-pivot limit from bit length of n, heapsort fallback",
+            "complexity": "worst O(n log n) via fallback",
+            "guarantee": "implementation-specific",
+            "note": "Go source zsort*.go, generated variants"
+          },
+          {
+            "op": "stable sort: insertion blocks + symmetric in-place merge",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "Go source stable variant; no full aux array"
+          },
+          {
+            "op": "NaNs ordered before other values in slices.Sort",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "via cmp.Less total order"
+          }
+        ],
+        "orderSemantics": "In place on the backing array, no return value; aliases observe the reorder. Ascending under cmp; stability only where the name says Stable.",
+        "pitfalls": [
+          "assuming SortFunc is stable",
+          "a-b subtraction overflow",
+          "stale slice in sort.Slice less closure",
+          "shared backing array surprises (clone first)",
+          "NaN contract differs slices vs sort.Float64s",
+          "concurrent sort = data race"
+        ],
+        "idiom": "cmp.Or(cmp.Compare(a.key,b.key), cmp.Compare(a.name,b.name)) tie-breaks; intervals [2]int via SortFunc; top-k bounded heap or sort+slice; IsSorted guard before re-sort/binary search.",
+        "sources": [
+          "pkg.go.dev: slices / sort / cmp",
+          "Go source: slices/sort.go + generated zsort variants (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain on build machine; snippets/sorting.go follows pkg.go.dev documented API; stated in narration, sources slide, and reference table"
+    },
+    "javascript": {
+      "family": "sorting",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/heaps-priority-queues",
+        "dsa/binary-search"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "Array.prototype.sort([compareFn]) in place; Array.prototype.toSorted([compareFn]) copy (ES2023); %TypedArray%.prototype.sort/toSorted numeric default",
+        "topByDefault": "ascending under comparator; default = ToString + UTF-16 code-unit order; stable since ES2019",
+        "imports": [
+          "// no imports: built into Array/TypedArray prototypes",
+          "// Intl.Collator for locale order (built-in)"
+        ],
+        "versions": "sort original JS; stability required ES2019 (V8 7/Chrome 70/Node 12 TimSort); toSorted ES2023",
+        "constructions": [
+          {
+            "op": "arr.sort()",
+            "complexity": "not specified",
+            "guarantee": "documented",
+            "note": "ToString + UTF-16 code-unit order; in place; same reference returned"
+          },
+          {
+            "op": "arr.sort(compareFn)",
+            "complexity": "not specified",
+            "guarantee": "documented",
+            "note": "negative/zero/positive; NaN return = equal; stable"
+          },
+          {
+            "op": "arr.toSorted([compareFn])",
+            "complexity": "not specified",
+            "guarantee": "documented",
+            "note": "ES2023; new array; holes read as undefined"
+          },
+          {
+            "op": "typedArray.sort([compareFn])",
+            "complexity": "not specified",
+            "guarantee": "documented",
+            "note": "numeric default; NaN last, -0 before 0; stable; not generic"
+          },
+          {
+            "op": "typedArray.toSorted([compareFn])",
+            "complexity": "not specified",
+            "guarantee": "documented",
+            "note": "ES2023; new typed array same type"
+          }
+        ],
+        "operations": [
+          {
+            "op": "stability (equal elements keep order)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "spec requirement since ES2019, Array + TypedArray"
+          },
+          {
+            "op": "undefined elements",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "never passed to comparator; sort after defined values"
+          },
+          {
+            "op": "holes (sparse arrays)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "skipped, recreated after undefined; toSorted densifies"
+          },
+          {
+            "op": "non-function comparator / null receiver",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "TypeError"
+          },
+          {
+            "op": "inconsistent comparator",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "order implementation-defined; no throw"
+          },
+          {
+            "op": "partial sort / nth element / key / heap",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided"
+          }
+        ],
+        "internals": [
+          {
+            "op": "algorithm identity / complexity bound",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "spec fixes result only"
+          },
+          {
+            "op": "V8 TimSort: natural runs, insertion-extended minrun, merge stack, galloping",
+            "complexity": "near-linear on sorted input",
+            "guarantee": "implementation-specific",
+            "note": "v8.dev sorting write-up; V8 7+/Node 12+"
+          },
+          {
+            "op": "V8 work-array compaction (holes skipped, undefined counted, write-back)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "v8.dev"
+          }
+        ],
+        "orderSemantics": "sort mutates and returns same reference; toSorted returns new array. Default order is string conversion + UTF-16 code units (TypedArray: numeric). Stable; undefined after defined values, holes last.",
+        "pitfalls": [
+          "no comparator on numbers (string order)",
+          "boolean comparator never negative",
+          "sort returns alias, not copy",
+          "Infinity/NaN via subtraction comparator",
+          "mutating array inside comparator",
+          "locale-blind code-unit string order"
+        ],
+        "idiom": "(a,b)=>a-b numbers; or-chained field comparators for tie-breaks; toSorted+slice top-k; localeCompare/Intl.Collator for human string order; TypedArray for bulk numeric.",
+        "sources": [
+          "MDN: Array.prototype.sort/toSorted, TypedArray sort, localeCompare/Intl.Collator",
+          "ECMA-262: stability, CompareArrayElements, SortIndexedProperties",
+          "v8.dev sorting articles (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "run locally Node v24.22.1 snippets/sorting.js: [[1,\"z\"],[2,\"a\"],[2,\"b\"]] / 9 8 7 / [[1,3],[1,8],[5,9]] / 1 10 100 9 default vs 1 9 10 100 comparator and Int32Array / stability abc / holes 1 2 3 undefined absent / toSorted 1 2 3 (snippets/run-output.txt)"
+    }
+  },
+  "stacks-queues-deques": {
+    "cpp": {
+      "family": "stacks-queues-deques",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/stacks-queues",
+        "dsa/graphs-traversal",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::stack<T,Container=std::deque<T>> and std::queue<T,Container=std::deque<T>> adaptors; std::deque<T> container (std::priority_queue noted, own family)",
+        "imports": [
+          "#include <stack>  // std::stack",
+          "#include <queue>  // std::queue (+ priority_queue)",
+          "#include <deque>  // std::deque, default container",
+          "#include <vector> // optional stack container",
+          "#include <list>   // optional stack/queue container"
+        ],
+        "versions": "stack/queue/deque since C++98; emplace/move-push/swap since C++11; deduction guides + emplace returns reference since C++17; deque append_range/prepend_range since C++23",
+        "constructions": [
+          {
+            "op": "stack<T> st; queue<T> q;",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty; underlying deque<T>"
+          },
+          {
+            "op": "stack<T,C> st(container); // copy or move",
+            "complexity": "O(n) copy / O(1) move (deque)",
+            "guarantee": "documented",
+            "note": "only bulk entry; no range/init-list ctor on adaptors"
+          },
+          {
+            "op": "allocator-extended adaptor ctors",
+            "complexity": "as above",
+            "guarantee": "documented",
+            "note": "exist; rarely needed"
+          },
+          {
+            "op": "deque<T> d; d(n); d(n,v); d(first,last); d{...}",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "full sequence-container set + allocator forms"
+          },
+          {
+            "op": "copy / move construct + assign (all three)",
+            "complexity": "O(n) copy; O(1) move",
+            "guarantee": "documented",
+            "note": "adaptors copy/move protected c"
+          }
+        ],
+        "operations": [
+          {
+            "op": "st.push(const T&/T&&) / st.emplace(args...)",
+            "complexity": "O(1) on deque",
+            "guarantee": "documented",
+            "note": "emplace returns T& since C++17"
+          },
+          {
+            "op": "st.top() -> T& / const T&",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "UB if empty; mutable top"
+          },
+          {
+            "op": "st.pop() -> void",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "UB if empty; read top first"
+          },
+          {
+            "op": "q.push/emplace; q.front()/back(); q.pop()",
+            "complexity": "O(1) on deque",
+            "guarantee": "documented",
+            "note": "pop from front, void, UB if empty"
+          },
+          {
+            "op": "size() / empty() / swap(other)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "all three types"
+          },
+          {
+            "op": "d.push_front/back, emplace_front/back",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "invalidates iterators, not references"
+          },
+          {
+            "op": "d.pop_front/back() -> void",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "UB if empty"
+          },
+          {
+            "op": "d.front()/back()/d[i] -> T&; d.at(i)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "at throws std::out_of_range; [] unchecked"
+          },
+          {
+            "op": "d.insert/erase (middle); d.clear/resize",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "middle insert/erase linear"
+          },
+          {
+            "op": "iteration / clear / search on adaptors",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT provided; assign fresh adaptor to clear"
+          }
+        ],
+        "orderSemantics": "Stack LIFO (top = container back); queue FIFO (front oldest, back newest); deque index 0 = front. Adaptors not iterable; deque iterable front-to-back, not contiguous.",
+        "internals": [
+          {
+            "op": "protected member: Container c (adaptors)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "derived class can access; forwarding only"
+          },
+          {
+            "op": "deque storage: fixed-size chunks + map of chunk pointers",
+            "complexity": "O(1) ends + random access",
+            "guarantee": "documented",
+            "note": "growth adds chunk, moves no elements"
+          },
+          {
+            "op": "end insert/remove never invalidates references/pointers to other elements",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "key deque guarantee vs vector"
+          },
+          {
+            "op": "push_front/back, insert, clear, shrink_to_fit invalidate ALL iterators",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "even though references survive end ops"
+          },
+          {
+            "op": "chunk size = 512/sizeof(T) elements (min 1)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/stl_deque.h, tunable macro"
+          },
+          {
+            "op": "queue container must support front/back/push_back/pop_front",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "deque/list qualify; vector does not"
+          }
+        ],
+        "pitfalls": [
+          "top/front/pop on empty = UB, no exception",
+          "pop() returns void; read top/front first",
+          "deque iterators die on end pushes though references live",
+          "queue<T, vector<T>> does not compile (no pop_front)",
+          "deque not contiguous: no data()",
+          "stack on vector reintroduces reallocation invalidation"
+        ],
+        "idiom": "Monotonic stack of indices (next greater); queue frontier marked on push (BFS); monotonic deque of indices (sliding-window max, 0-1 BFS).",
+        "sources": [
+          "cppreference: std::stack / std::queue",
+          "cppreference: std::deque (complexity, invalidation)",
+          "libstdc++ 13: bits/stl_deque.h (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++17 -Wall -Wextra snippets/constructions.cpp: 2 1 1 / 1 2 2 / 1 4 3 2 / 4 4 -1 -1 / 0 1 2 3 / 3 3 5 5 6 7 (snippets/run-output.txt)"
+    },
+    "java": {
+      "family": "stacks-queues-deques",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/stacks-queues",
+        "dsa/graphs-traversal",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.ArrayDeque<E> implementing Deque<E>/Queue<E> (preferred); LinkedList<E> alternative; legacy Stack<E> warning",
+        "imports": [
+          "import java.util.ArrayDeque;",
+          "import java.util.Deque;  // stack/deque discipline",
+          "import java.util.Queue;  // FIFO discipline",
+          "import java.util.LinkedList;  // alternative only"
+        ],
+        "versions": "Queue since 1.5; Deque + ArrayDeque since 1.6; Stack since 1.0 (legacy); SequencedCollection methods since 21",
+        "constructions": [
+          {
+            "op": "new ArrayDeque<>()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "initial capacity sufficient for 16 elements"
+          },
+          {
+            "op": "new ArrayDeque<>(initialCapacity)",
+            "complexity": "O(capacity) alloc",
+            "guarantee": "documented",
+            "note": "hint, rounded up internally; negative -> IllegalArgumentException"
+          },
+          {
+            "op": "new ArrayDeque<>(collection)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "iteration order; null element -> NullPointerException"
+          },
+          {
+            "op": "new LinkedList<>() / (collection)",
+            "complexity": "O(1) / O(n)",
+            "guarantee": "documented",
+            "note": "permits nulls; node per element"
+          },
+          {
+            "op": "new Stack<>()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "legacy, synchronized Vector; docs prefer Deque"
+          }
+        ],
+        "operations": [
+          {
+            "op": "offer(e)/add(e) -> boolean true",
+            "complexity": "amortized O(1)",
+            "guarantee": "documented",
+            "note": "unbounded; null -> NullPointerException"
+          },
+          {
+            "op": "poll() -> E or null; remove() -> E",
+            "complexity": "amortized O(1)",
+            "guarantee": "documented",
+            "note": "remove throws NoSuchElementException if empty"
+          },
+          {
+            "op": "peek() -> E or null; element() -> E",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "element throws if empty"
+          },
+          {
+            "op": "push(e)/pop()/peek() (stack, at head)",
+            "complexity": "amortized O(1)",
+            "guarantee": "documented",
+            "note": "push=addFirst, pop=removeFirst (throws), peek=peekFirst"
+          },
+          {
+            "op": "addFirst/addLast, offerFirst/offerLast",
+            "complexity": "amortized O(1)",
+            "guarantee": "documented",
+            "note": "offer forms return boolean"
+          },
+          {
+            "op": "pollFirst/pollLast, removeFirst/removeLast",
+            "complexity": "amortized O(1)",
+            "guarantee": "documented",
+            "note": "poll null if empty; remove throws"
+          },
+          {
+            "op": "getFirst/getLast, peekFirst/peekLast",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "get throws if empty; peek null"
+          },
+          {
+            "op": "contains(o)/remove(o)/removeFirstOccurrence(o)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "linear scan, equals-based"
+          },
+          {
+            "op": "size()/isEmpty()/clear()",
+            "complexity": "O(1)/O(1)/O(n)",
+            "guarantee": "documented",
+            "note": "clear nulls slots; capacity retained [impl]"
+          },
+          {
+            "op": "iterator()/descendingIterator()",
+            "complexity": "O(n) traversal",
+            "guarantee": "documented",
+            "note": "head-to-tail; fail-fast best-effort"
+          }
+        ],
+        "orderSemantics": "Queue FIFO (offer tail, poll head); stack LIFO at head (push/pop/peek = addFirst/removeFirst/peekFirst), iteration top-to-bottom; deque iteration head-to-tail.",
+        "internals": [
+          {
+            "op": "resizable-array Deque, no capacity restrictions, not thread-safe",
+            "complexity": "amortized O(1) ends",
+            "guarantee": "documented",
+            "note": "nulls prohibited so poll/peek null = empty"
+          },
+          {
+            "op": "likely faster than Stack (stack) and LinkedList (queue)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "documented expectation, not a benchmark bound"
+          },
+          {
+            "op": "circular array, capacity always power of two, head/tail mask wrap",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK ArrayDeque.java"
+          },
+          {
+            "op": "growth: double capacity, copy in logical order, head reset",
+            "complexity": "amortized O(1)",
+            "guarantee": "implementation-specific",
+            "note": "never shrinks on removal (OpenJDK)"
+          },
+          {
+            "op": "fail-fast iterators via modCount",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "ConcurrentModificationException best-effort, not guaranteed"
+          }
+        ],
+        "pitfalls": [
+          "null element throws NullPointerException",
+          "pop/remove/getFirst throw on empty; poll/peek return null — choose deliberately",
+          "stack aliases act at head; iteration top-to-bottom",
+          "legacy Stack: synchronized Vector, list surface leaks",
+          "contains/remove(o) are O(n) scans",
+          "not thread-safe; fail-fast is not synchronization"
+        ],
+        "idiom": "Declare Queue/Deque, construct ArrayDeque. Monotonic stack of indices; BFS offerLast/pollFirst marked on enqueue; monotonic deque sliding-window max; 0-1 BFS offerFirst/offerLast.",
+        "sources": [
+          "Oracle Java SE API: java.util.ArrayDeque / Deque / Queue",
+          "Oracle Java SE API: java.util.Stack / LinkedList",
+          "OpenJDK: ArrayDeque.java (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK locally; snippets/constructions.java follows Oracle documented API; stated in narration, sources slide, and reference table"
+    },
+    "python": {
+      "family": "stacks-queues-deques",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/stacks-queues",
+        "dsa/graphs-traversal",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "list as stack; collections.deque as queue/deque (maxlen, rotate); queue module for threaded producer-consumer only",
+        "imports": [
+          "from collections import deque  # queue/deque",
+          "# list stack: no import",
+          "import queue  # threaded only, not algorithmic"
+        ],
+        "versions": "deque since 2.4; maxlen since 2.6; all methods used present in Python 3; verified on 3.12.3",
+        "constructions": [
+          {
+            "op": "st = []  /  list(iterable)",
+            "complexity": "O(1) / O(n)",
+            "guarantee": "documented",
+            "note": "stack"
+          },
+          {
+            "op": "deque()  /  deque(iterable)",
+            "complexity": "O(1) / O(n)",
+            "guarantee": "documented",
+            "note": "iterable consumed left-to-right"
+          },
+          {
+            "op": "deque(iterable, maxlen=k)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "keeps last k; full deque evicts opposite end silently"
+          },
+          {
+            "op": "deque(maxlen=0)",
+            "complexity": "O(n) consume",
+            "guarantee": "documented",
+            "note": "discards everything; iterator-consume trick"
+          },
+          {
+            "op": "d.copy()",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shallow; preserves maxlen (read-only attr)"
+          }
+        ],
+        "operations": [
+          {
+            "op": "st.append(x) -> None; st.pop() -> item",
+            "complexity": "amortized O(1) / O(1)",
+            "guarantee": "documented",
+            "note": "pop IndexError if empty; st[-1] peeks"
+          },
+          {
+            "op": "st.pop(0) / st.insert(0,x)",
+            "complexity": "O(n) memory movement",
+            "guarantee": "documented",
+            "note": "avoid as queue; reason deque exists"
+          },
+          {
+            "op": "d.append(x)/d.appendleft(x) -> None",
+            "complexity": "~O(1) either direction",
+            "guarantee": "documented",
+            "note": "maxlen full: evicts opposite end"
+          },
+          {
+            "op": "d.pop()/d.popleft() -> item",
+            "complexity": "~O(1)",
+            "guarantee": "documented",
+            "note": "IndexError if empty"
+          },
+          {
+            "op": "d.extend(it)/d.extendleft(it) -> None",
+            "complexity": "O(k)",
+            "guarantee": "documented",
+            "note": "extendleft reverses input order"
+          },
+          {
+            "op": "d.rotate(n) -> None; d.reverse() -> None",
+            "complexity": "O(min(n mod len, ...)) / O(n)",
+            "guarantee": "documented",
+            "note": "+n right (last to front); rotate cost not formally bounded in docs"
+          },
+          {
+            "op": "d[0]/d[-1]/d[i]; len(d); d.maxlen",
+            "complexity": "O(1) ends, O(n) middle; O(1)",
+            "guarantee": "documented",
+            "note": "no slicing (TypeError); IndexError OOB"
+          },
+          {
+            "op": "d.insert(i,x)/d.remove(x)/d.count(x)/d.index(x)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "insert into full bounded deque raises IndexError"
+          },
+          {
+            "op": "queue.Queue put/get",
+            "complexity": "blocking, locked",
+            "guarantee": "documented",
+            "note": "threaded producer-consumer; not a frontier"
+          }
+        ],
+        "orderSemantics": "List stack LIFO at back; deque left=front, right=back, iteration left-to-right; queue FIFO append+popleft; rotate(+n) moves right end to left.",
+        "internals": [
+          {
+            "op": "appends/pops either side ~same O(1); thread-safe single ops",
+            "complexity": "~O(1)",
+            "guarantee": "documented",
+            "note": "docs wording is 'approximately'"
+          },
+          {
+            "op": "indexed access O(1) at ends, slows to O(n) in middle",
+            "complexity": "O(n) middle",
+            "guarantee": "documented",
+            "note": "no slicing"
+          },
+          {
+            "op": "doubly linked chain of fixed-size blocks of pointers",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython _collectionsmodule.c; block size not promised"
+          },
+          {
+            "op": "list: contiguous pointer array, over-allocated growth",
+            "complexity": "amortized O(1) append",
+            "guarantee": "implementation-specific",
+            "note": "CPython; reallocation copies"
+          },
+          {
+            "op": "mutation during iteration raises RuntimeError",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "state-counter detection in CPython"
+          }
+        ],
+        "pitfalls": [
+          "list pop(0)/insert(0) queue is O(n) per op",
+          "extendleft reverses input",
+          "maxlen evicts silently, no backpressure",
+          "deque slicing TypeError; middle indexing O(n)",
+          "empty pop/popleft raise IndexError, not None",
+          "queue.Queue blocks — category error for frontiers"
+        ],
+        "idiom": "List append/pop monotonic stack; deque append/popleft BFS marked on entry; monotonic deque of indices sliding-window max; deque(maxlen=k) recent-history/tail buffer.",
+        "sources": [
+          "docs.python.org: collections.deque",
+          "docs.python.org: queue module; tutorial list-as-stack",
+          "CPython: Modules/_collectionsmodule.c (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "run locally Python 3.12.3: python3 snippets/constructions.py -> 2 2 [1] / 1 2 1 [2] / [2, 3, 4] 3 / [4, 2, 3] / IndexError / [4, 4, -1, -1] / [0, 1, 2, 3] / [3, 3, 5, 5, 6, 7] (snippets/run-output.txt)"
+    },
+    "go": {
+      "family": "stacks-queues-deques",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/stacks-queues",
+        "dsa/graphs-traversal",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "slice idioms (stack; head-index queue/deque) + container/list doubly linked list; no std stack/queue/deque type",
+        "imports": [
+          "// slice stack/queue: no import (builtins append/make/len/cap)",
+          "import \"container/list\"  // doubly linked list",
+          "import \"slices\"  // helpers since Go 1.21 (Clone etc.)"
+        ],
+        "versions": "slices/append since Go 1; container/list since Go 1 (any-typed, pre-generics); generics 1.18; slices package 1.21",
+        "constructions": [
+          {
+            "op": "var st []int  // nil slice",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "ready empty stack; append allocates"
+          },
+          {
+            "op": "make([]int, 0, capHint)",
+            "complexity": "O(capHint) alloc",
+            "guarantee": "documented",
+            "note": "pre-size backing array"
+          },
+          {
+            "op": "[]int{1,2,3} literal",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "seeded contents"
+          },
+          {
+            "op": "list.New() -> *list.List",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "initialized empty list"
+          },
+          {
+            "op": "var l list.List  // zero value",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty list ready to use; do not copy after use"
+          }
+        ],
+        "operations": [
+          {
+            "op": "st = append(st, x)  // push",
+            "complexity": "amortized O(1)",
+            "guarantee": "documented",
+            "note": "must reassign; may reallocate"
+          },
+          {
+            "op": "st[len(st)-1]  // peek",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "panics if empty; guard len"
+          },
+          {
+            "op": "st = st[:len(st)-1]  // pop",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "zero slot first for pointer elements"
+          },
+          {
+            "op": "q = append(q,x); x := q[head]; head++",
+            "complexity": "amortized O(1) / O(1)",
+            "guarantee": "documented",
+            "note": "head-index queue; never reslice front"
+          },
+          {
+            "op": "len(s) / cap(s)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "capacity observable"
+          },
+          {
+            "op": "l.PushFront(v)/l.PushBack(v) -> *Element",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "one allocation per element; v is any"
+          },
+          {
+            "op": "l.Front()/l.Back() -> *Element or nil",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "nil if empty; e.Value needs assertion"
+          },
+          {
+            "op": "l.Remove(e) -> any; l.MoveToFront(e)",
+            "complexity": "O(1) with handle",
+            "guarantee": "documented",
+            "note": "e must be non-nil element of l"
+          },
+          {
+            "op": "l.Len() -> int",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "stated in package docs"
+          },
+          {
+            "op": "e.Next()/e.Prev() -> *Element or nil",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "nil at boundaries"
+          }
+        ],
+        "orderSemantics": "Slice stack LIFO at back; head-index queue FIFO; slice deque head=front; list Front oldest/leftmost, iteration Front->Next; channels are goroutine sync, not a frontier.",
+        "internals": [
+          {
+            "op": "slice header: pointer + len + cap over backing array; slicing shares",
+            "complexity": "O(1) slice/append-in-cap",
+            "guarantee": "documented",
+            "note": "append past cap allocates + copies; reassign result"
+          },
+          {
+            "op": "full slice expression s[low:high:max] caps capacity",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "forces append to allocate"
+          },
+          {
+            "op": "container/list: doubly linked list, stable *Element handles",
+            "complexity": "O(1) handle ops",
+            "guarantee": "documented",
+            "note": "values any; sentinel root in source"
+          },
+          {
+            "op": "backing-array growth factor (~double small, taper large)",
+            "complexity": "amortized O(1) append",
+            "guarantee": "implementation-specific",
+            "note": "runtime policy, changed across releases; measure cap()"
+          },
+          {
+            "op": "hand-rolled generic ring buffer (mask wrap, doubling)",
+            "complexity": "O(1) both ends amortized",
+            "guarantee": "theory",
+            "note": "idiom built from documented slice mechanics; not stdlib"
+          }
+        ],
+        "pitfalls": [
+          "forgetting to reassign append result",
+          "reslicing queue front strands capacity + retains array",
+          "popped pointer slots retain objects unless zeroed",
+          "sibling slices share backing array; appends visible/diverge",
+          "empty peek/pop panics; guard len",
+          "list values any: assertion panics; do not copy List after use"
+        ],
+        "idiom": "Slice monotonic stack; BFS frontier slice with loop-index head; slice+head monotonic deque sliding-window max; container/list + map for LRU stable handles.",
+        "sources": [
+          "Go spec: slices, append, make, full slice expressions",
+          "go.dev blog: Arrays, slices (and strings): mechanics of append",
+          "pkg.go.dev: container/list"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain locally; snippets/constructions.go follows pkg.go.dev/container/list + documented slice semantics; stated in narration, sources slide, and reference table"
+    },
+    "javascript": {
+      "family": "stacks-queues-deques",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/stacks-queues",
+        "dsa/graphs-traversal",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "Array as stack; head-index array queue; hand-rolled ring-buffer Deque class (no std deque)",
+        "imports": [
+          "// no import: Array built in",
+          "// ring Deque: own class, #private fields (ES2022)"
+        ],
+        "versions": "Array end ops ancient; at() + private fields ES2022; verified Node v24.22.1",
+        "constructions": [
+          {
+            "op": "const st = []  /  [1,2,3]",
+            "complexity": "O(1) / O(n)",
+            "guarantee": "documented",
+            "note": "literal; stack/queue raw material"
+          },
+          {
+            "op": "Array.of(1,2,3) / Array.from(iterable)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "elements / iterable conversion"
+          },
+          {
+            "op": "new Array(n)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "length n of HOLES, not elements — avoid"
+          },
+          {
+            "op": "[...a] / a.slice() copy",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "shallow"
+          },
+          {
+            "op": "new Deque()  // own ring class",
+            "complexity": "O(capacity) alloc",
+            "guarantee": "theory",
+            "note": "backing array 8, head+size; costs by construction"
+          }
+        ],
+        "operations": [
+          {
+            "op": "a.push(x...) -> new length",
+            "complexity": "amortized O(1) in practice",
+            "guarantee": "not-guaranteed",
+            "note": "return/length documented; complexity not spec-guaranteed"
+          },
+          {
+            "op": "a.pop() -> element | undefined",
+            "complexity": "O(1) in practice",
+            "guarantee": "not-guaranteed",
+            "note": "undefined if empty, never throws"
+          },
+          {
+            "op": "a.at(-1) -> element | undefined",
+            "complexity": "O(1) in practice",
+            "guarantee": "not-guaranteed",
+            "note": "peek back, ES2022"
+          },
+          {
+            "op": "a.shift() -> element | undefined",
+            "complexity": "O(n) index shifting",
+            "guarantee": "theory",
+            "note": "specified index movement; no complexity bound promised"
+          },
+          {
+            "op": "a.unshift(x...) -> new length",
+            "complexity": "O(n) index shifting",
+            "guarantee": "theory",
+            "note": "args land as block in order; loop unshift reverses"
+          },
+          {
+            "op": "a[head++] dequeue (head-index idiom)",
+            "complexity": "O(1)",
+            "guarantee": "theory",
+            "note": "no shifting; compact occasionally"
+          },
+          {
+            "op": "dq.pushBack/pushFront/popFront/popBack",
+            "complexity": "O(1) amortized (growth)",
+            "guarantee": "theory",
+            "note": "own ring class, by construction, executed"
+          },
+          {
+            "op": "dq.front()/back()/size",
+            "complexity": "O(1)",
+            "guarantee": "theory",
+            "note": "undefined if empty; size is authority"
+          },
+          {
+            "op": "a.length; a.length = 0",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "size/empty authority; truncates in place"
+          }
+        ],
+        "orderSemantics": "Array stack LIFO at back; queue FIFO via head index or ring popFront; deque front=head, back=head+size-1 (wrapped); iteration index order.",
+        "internals": [
+          {
+            "op": "shift/unshift move every index (specified semantics)",
+            "complexity": "O(n) movement",
+            "guarantee": "documented",
+            "note": "MDN/spec describe index shifting; bound not promised"
+          },
+          {
+            "op": "ring buffer: power-of-two buf, head+size, mask wrap, doubling copy",
+            "complexity": "O(1) ends amortized",
+            "guarantee": "theory",
+            "note": "own class by construction; slots cleared on pop"
+          },
+          {
+            "op": "V8 elements kinds (packed SMI/double/object, holey), transitions generalize",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8 only; capacity unobservable"
+          },
+          {
+            "op": "backing-store geometric growth",
+            "complexity": "amortized push in practice",
+            "guarantee": "implementation-specific",
+            "note": "engine detail, not spec guarantee"
+          },
+          {
+            "op": "holes read undefined; map skips, for-of yields undefined",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "keep arrays packed; avoid delete a[i]"
+          }
+        ],
+        "pitfalls": [
+          "shift/splice-front queue is quadratic on drain",
+          "push/unshift return length, not element",
+          "stored undefined indistinguishable from empty pop",
+          "new Array(n) holes; delete creates holes",
+          "unshift in loop reverses order",
+          "ring slots not cleared retain popped objects"
+        ],
+        "idiom": "Array monotonic stack; BFS head-index or ring frontier marked on entry; ring monotonic deque sliding-window max; 0-1 BFS pushFront/pushBack on ring.",
+        "sources": [
+          "MDN: Array.prototype.push/pop/shift/unshift/at",
+          "ECMAScript spec: array length/index semantics",
+          "V8 docs: elements kinds (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "run Node v24.22.1 snippets/deque.js -> 2 2 1 / undefined undefined / 3 4 1 [ 2, 3, 4 ] / -1 9 11 -1 9 9 / [ 4, 4, -1, -1 ] / [ 0, 1, 2, 3 ] / [ 3, 3, 5, 5, 6, 7 ] (snippets/run-output.txt)"
+    }
+  },
+  "strings": {
+    "cpp": {
+      "family": "strings",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/string-algorithms",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::string = std::basic_string<char> (owning, mutable, contiguous); std::string_view (non-owning read-only view, C++17)",
+        "imports": [
+          "#include <string>  // std::string",
+          "#include <string_view>  // std::string_view (C++17)",
+          "#include <algorithm>  // sort/search algorithms",
+          "#include <cctype>  // classification (cast to unsigned char)"
+        ],
+        "versions": "string since C++98; move + guaranteed null terminator C++11; string literals \"\"s C++14; string_view, writable data() C++17; starts_with/ends_with C++20; contains C++23; u8string C++20",
+        "constructions": [
+          {
+            "op": "string s;",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "empty"
+          },
+          {
+            "op": "string s = \"hello\"; / string s(ptr, count);",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "ptr+count keeps embedded nulls; C-string form scans for null"
+          },
+          {
+            "op": "string s(count, ch); string s(first, last); string s{...};",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "fill / range / initializer-list"
+          },
+          {
+            "op": "string s(other, pos, count);",
+            "complexity": "O(count)",
+            "guarantee": "documented",
+            "note": "substring copy; throws out_of_range if pos>size, count clamped"
+          },
+          {
+            "op": "string s = other; (copy)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "copies characters"
+          },
+          {
+            "op": "string s = std::move(other);",
+            "complexity": "O(1) heap steal; O(n) local copy",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ SSO strings copy <=15 bytes on move; moved-from valid unspecified (documented)"
+          },
+          {
+            "op": "string_view v = s / \"literal\" / (ptr,count);",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "borrows; owner must outlive view"
+          },
+          {
+            "op": "string s(view);",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "copies viewed range"
+          }
+        ],
+        "operations": [
+          {
+            "op": "size()/length()/empty() -> size_type/bool",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "count of char elements (bytes for UTF-8)"
+          },
+          {
+            "op": "s[i] -> char& ; s.at(i) -> char&",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "[] unchecked (UB past end; s[size()] is null); at throws out_of_range"
+          },
+          {
+            "op": "front()/back() -> char&",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "UB if empty"
+          },
+          {
+            "op": "push_back(ch) / pop_back()",
+            "complexity": "amortized O(1) / O(1)",
+            "guarantee": "documented",
+            "note": "push_back bound documented"
+          },
+          {
+            "op": "append(t) / s += t -> string&",
+            "complexity": "no standard bound; vector-like in practice",
+            "guarantee": "not-guaranteed",
+            "note": "cppreference: no standard complexity guarantee for append"
+          },
+          {
+            "op": "insert(pos,t) / erase(pos,n) / replace(...)",
+            "complexity": "O(size) tail shift argued",
+            "guarantee": "theory",
+            "note": "returns string&/iterator; invalidates refs on realloc"
+          },
+          {
+            "op": "substr(pos,n) -> string",
+            "complexity": "O(n) copy",
+            "guarantee": "documented",
+            "note": "throws out_of_range if pos>size"
+          },
+          {
+            "op": "string_view::substr(pos,n) -> string_view",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "no copy; throws if pos>size"
+          },
+          {
+            "op": "find(t,pos) / rfind / find_first_of(set)",
+            "complexity": "no standard bound",
+            "guarantee": "not-guaranteed",
+            "note": "returns size_type index or string::npos; empty needle found at pos"
+          },
+          {
+            "op": "starts_with/ends_with (C++20); contains (C++23)",
+            "complexity": "O(prefix/needle) argued",
+            "guarantee": "theory",
+            "note": "bool"
+          },
+          {
+            "op": "compare(t) / == < <= > >= <=> (C++20)",
+            "complexity": "O(min size) argued",
+            "guarantee": "theory",
+            "note": "lexicographic over char_traits (unsigned char order)"
+          },
+          {
+            "op": "c_str()/data() -> const char* (char* non-const C++17)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "null-terminated since C++11; invalidated by mutation/realloc; embedded null ends C APIs"
+          },
+          {
+            "op": "reserve(n)/capacity()/shrink_to_fit()/clear()",
+            "complexity": "reserve may realloc O(n)",
+            "guarantee": "documented",
+            "note": "capacity>=size; shrink_to_fit non-binding; clear keeps capacity"
+          },
+          {
+            "op": "to_string/stoi family; from_chars/to_chars (C++17)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "sto* throw invalid_argument/out_of_range; charconv no alloc/locale"
+          }
+        ],
+        "orderSemantics": "Lexicographic over char_traits<char> values (unsigned char order); indexes/offsets are char (byte) offsets; encoding unfixed by standard (UTF-8 by convention, u8string for intent).",
+        "internals": [
+          {
+            "op": "contiguous storage + null terminator",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "data()[size()]=='\\0' since C++11"
+          },
+          {
+            "op": "SSO local buffer 15 chars + terminator; sizeof(string)=32",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/basic_string.h _S_local_capacity=15"
+          },
+          {
+            "op": "growth doubling 15,30,60,120,... on push_back",
+            "complexity": "amortized O(1) documented",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ _M_create; verified in snippet"
+          },
+          {
+            "op": "no rope, no interning",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "concatenation copies into one buffer; equal strings may have distinct storage"
+          },
+          {
+            "op": "char signedness",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "implementation-defined; signed on this platform (snippet: (int)'\\xff'==-1); cast to unsigned char for cctype/indexing"
+          }
+        ],
+        "pitfalls": [
+          "size() counts bytes, not Unicode characters; indexing splits UTF-8",
+          "signed char: cast to unsigned char before cctype/array indexing",
+          "dangling string_view / c_str() after mutation or owner destruction",
+          "substr copies where string_view::substr does not",
+          "compare find() result to string::npos, never -1",
+          "s = s + piece in loop copies accumulator; use += with reserve"
+        ],
+        "idiom": "Anagram: int[26] over bytes (unsigned char for general bytes). Palindrome: two pointers over string_view. Build: reserve(total) then += pieces. Search: find()!=npos / starts_with; slice via string_view.",
+        "sources": [
+          "cppreference: std::basic_string (constructors/complexity/npos/data)",
+          "cppreference: std::basic_string_view",
+          "libstdc++ 13: bits/basic_string.h/.tcc [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++20 -Wall -Wextra snippets/strings.cpp: 11 6 1 world world / 1 1 / 0 hello xxxxx ell / 1 0 1 1 0 / abc 15 / 1:15 16:30 31:60 61:120 / 32 15 -1 255 / 3 a"
+    },
+    "java": {
+      "family": "strings",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/string-algorithms",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.lang.String (immutable UTF-16 code-unit sequence) + java.lang.StringBuilder (mutable builder)",
+        "imports": [
+          "// no import: java.lang is implicit",
+          "import java.nio.charset.StandardCharsets;  // explicit charset",
+          "import java.util.StringJoiner;  // delimiter/prefix/suffix",
+          "import java.text.Normalizer;  // normalization"
+        ],
+        "versions": "String since JDK 1.0; StringBuilder since Java 5; String.join Java 8; invokedynamic concat + compact strings (internal) Java 9; repeat/strip/isBlank Java 11; text blocks Java 15; formatted() Java 15",
+        "constructions": [
+          {
+            "op": "String s = \"hello\"; (literal / constant expr)",
+            "complexity": "O(1) reference",
+            "guarantee": "documented",
+            "note": "interned: equal literals are same instance (JLS 3.10.5)"
+          },
+          {
+            "op": "new String(other)",
+            "complexity": "O(n) copy argued",
+            "guarantee": "theory",
+            "note": "rarely wanted"
+          },
+          {
+            "op": "new String(char[] / int[] codePoints, off, count)",
+            "complexity": "O(n) copy argued",
+            "guarantee": "theory",
+            "note": "copies array contents"
+          },
+          {
+            "op": "new String(byte[], charset)",
+            "complexity": "O(n) decode argued",
+            "guarantee": "theory",
+            "note": "no-charset form uses platform default: portability trap"
+          },
+          {
+            "op": "String.valueOf(x)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "valueOf(null Object)='null'; valueOf((char[])null) throws NPE"
+          },
+          {
+            "op": "new StringBuilder() / (capacity) / (String)",
+            "complexity": "capacity 16 / given / len+16",
+            "guarantee": "documented",
+            "note": "documented initial capacities; negative capacity throws"
+          },
+          {
+            "op": "String.join(delim, parts) / StringJoiner",
+            "complexity": "O(total) argued",
+            "guarantee": "theory",
+            "note": "join throws NPE on null elements/delimiter"
+          },
+          {
+            "op": "s.repeat(n) (Java 11)",
+            "complexity": "O(n*len) argued",
+            "guarantee": "theory",
+            "note": "throws IllegalArgumentException if n<0"
+          }
+        ],
+        "operations": [
+          {
+            "op": "length() -> int",
+            "complexity": "O(1) argued",
+            "guarantee": "theory",
+            "note": "UTF-16 code units, not characters"
+          },
+          {
+            "op": "charAt(i) -> char",
+            "complexity": "O(1) argued",
+            "guarantee": "theory",
+            "note": "one code unit; throws IndexOutOfBoundsException"
+          },
+          {
+            "op": "codePointAt(i)/codePointCount/offsetByCodePoints/codePoints()",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "whole code points; index still in units"
+          },
+          {
+            "op": "indexOf(t,from)/lastIndexOf -> int",
+            "complexity": "scan, no doc bound",
+            "guarantee": "not-guaranteed",
+            "note": "-1 if absent; empty needle returns fromIndex clamped"
+          },
+          {
+            "op": "contains/startsWith(t,off)/endsWith -> boolean",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "contains takes CharSequence"
+          },
+          {
+            "op": "substring(begin,end) -> String",
+            "complexity": "O(len) copy in OpenJDK",
+            "guarantee": "implementation-specific",
+            "note": "end exclusive; throws IndexOutOfBoundsException; copying is implementation behavior"
+          },
+          {
+            "op": "equals/equalsIgnoreCase/compareTo/compareToIgnoreCase",
+            "complexity": "O(n) argued",
+            "guarantee": "theory",
+            "note": "compareTo lexicographic over code units; sign is contract"
+          },
+          {
+            "op": "split(regex[,limit]) -> String[]",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "REGEX delimiter; limit 0 drops trailing empties, negative keeps; split(\".\") -> empty array"
+          },
+          {
+            "op": "replace(literal) vs replaceAll/replaceFirst(regex)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "replace is literal; replaceAll is regex with $ group refs"
+          },
+          {
+            "op": "strip/stripLeading/stripTrailing (J11) vs trim",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "strip: Unicode whitespace; trim: chars <= U+0020"
+          },
+          {
+            "op": "getBytes(charset) / toCharArray()",
+            "complexity": "O(n) argued",
+            "guarantee": "theory",
+            "note": "encode/copy; name the charset"
+          },
+          {
+            "op": "intern() -> String",
+            "complexity": "hash lookup",
+            "guarantee": "documented",
+            "note": "canonical instance; equal interned strings are =="
+          },
+          {
+            "op": "StringBuilder.append/insert/delete/reverse/toString",
+            "complexity": "amortized argued",
+            "guarantee": "theory",
+            "note": "mutable, not thread-safe (StringBuffer is); ensureCapacity/trimToSize"
+          }
+        ],
+        "orderSemantics": "compareTo lexicographic over UTF-16 code units; indexes/length in code units; supplementary characters are surrogate pairs (2 units). Case conversion locale-sensitive (pass Locale).",
+        "internals": [
+          {
+            "op": "immutable; methods return new String",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "safe to share/hash/use as map key; hashCode formula specified"
+          },
+          {
+            "op": "compact strings: byte[] + coder LATIN1 (1B/char) or UTF16 (2B/unit)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK JEP 254 since JDK 9; no API change"
+          },
+          {
+            "op": "literal/constant interning; intern() canonicalization",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "documented; runtime interning retains memory"
+          },
+          {
+            "op": "backing-array deduplication (GC option)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "invisible, not guaranteed"
+          },
+          {
+            "op": "no rope; concat allocates; invokedynamic concat Java 9+",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "single + expression efficient; + in loop quadratic argued"
+          },
+          {
+            "op": "StringBuilder growth ~double+2; Latin1->UTF16 inflation",
+            "complexity": "capacity>=length documented",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK AbstractStringBuilder"
+          }
+        ],
+        "pitfalls": [
+          "== compares identity; use equals (literals make == appear to work)",
+          "split/replaceAll/matches take regexes: split(\".\") splits everywhere",
+          "length()/charAt count UTF-16 units; surrogate pairs count 2",
+          "byte conversion without charset uses platform default",
+          "s += piece in loop quadratic; use StringBuilder/String.join",
+          "substring throws rather than clamping"
+        ],
+        "idiom": "Anagram: int[26] (ASCII) or count codePoints(); normalize first if needed. Palindrome: two pointers over charAt (BMP) or code points. Build: StringBuilder in loop, String.join for lists. Search: indexOf()!=-1.",
+        "sources": [
+          "Oracle Java SE docs: java.lang.String / StringBuilder",
+          "JLS 3.10.5 string literal interning",
+          "OpenJDK JEP 254 Compact Strings [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "NOT EXECUTED (no Java toolchain): snippets/Strings.java follows Oracle documented signatures only"
+    },
+    "python": {
+      "family": "strings",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/string-algorithms",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "str (immutable sequence of Unicode code points) + bytes (immutable bytes); io.StringIO mutable text buffer",
+        "imports": [
+          "# str is builtin: no import",
+          "from collections import Counter  # frequency",
+          "import unicodedata  # normalize",
+          "import sys  # sys.intern",
+          "import io  # io.StringIO"
+        ],
+        "versions": "str=Unicode code points since Python 3; f-strings 3.6 (grammar formalized 3.12); removeprefix/removesuffix 3.9; PEP 393 storage since 3.3 [impl]",
+        "constructions": [
+          {
+            "op": "'...' / \"...\" / '''...''' / r'...' / f'...'",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "raw keeps backslashes; f-string interpolates {expr:spec}"
+          },
+          {
+            "op": "str(obj) / str(bytes, encoding)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "str(b'hi')=\"b'hi'\" trap; with encoding decodes"
+          },
+          {
+            "op": "bytes.decode(enc='utf-8', errors='strict')",
+            "complexity": "O(n) argued",
+            "guarantee": "theory",
+            "note": "raises UnicodeDecodeError on invalid input (strict)"
+          },
+          {
+            "op": "str.encode(enc='utf-8', errors='strict') -> bytes",
+            "complexity": "O(n) argued",
+            "guarantee": "theory",
+            "note": "error handlers: strict/replace/ignore/surrogateescape"
+          },
+          {
+            "op": "sep.join(iterable_of_str)",
+            "complexity": "linear, documented assurance",
+            "guarantee": "documented",
+            "note": "TypeError on non-str items"
+          },
+          {
+            "op": "s * n / s + t",
+            "complexity": "O(result) argued",
+            "guarantee": "theory",
+            "note": "new string; repeated + in loop quadratic (documented)"
+          },
+          {
+            "op": "chr(cp) / ord(ch)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "ValueError/TypeError out of range"
+          }
+        ],
+        "operations": [
+          {
+            "op": "len(s) -> int",
+            "complexity": "O(1) argued",
+            "guarantee": "theory",
+            "note": "code points (astral emoji = 1), not graphemes/bytes"
+          },
+          {
+            "op": "s[i] -> str (1 char)",
+            "complexity": "O(1) argued",
+            "guarantee": "theory",
+            "note": "negative from end; IndexError out of range; s[i]=x TypeError"
+          },
+          {
+            "op": "s[a:b:step] -> str",
+            "complexity": "O(slice) copy argued",
+            "guarantee": "theory",
+            "note": "stop exclusive, bounds clamp, negative step reverses"
+          },
+          {
+            "op": "find(sub,start,end) / rfind -> int",
+            "complexity": "no doc bound",
+            "guarantee": "not-guaranteed",
+            "note": "-1 if absent; start/end as slice bounds"
+          },
+          {
+            "op": "index(sub) -> int",
+            "complexity": "no doc bound",
+            "guarantee": "not-guaranteed",
+            "note": "like find but raises ValueError"
+          },
+          {
+            "op": "sub in s / count(sub)",
+            "complexity": "count non-overlapping",
+            "guarantee": "documented",
+            "note": "count('aa') in 'aaaa' == 2"
+          },
+          {
+            "op": "startswith/endswith(str|tuple[,start,end])",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "tuple of candidates allowed"
+          },
+          {
+            "op": "split() vs split(sep[,maxsplit]) / rsplit / splitlines",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "no-arg: whitespace runs, drops empties; sep literal, keeps empties"
+          },
+          {
+            "op": "partition(sep)/rpartition -> (head,sep,tail)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "always 3 parts; sep='' raises ValueError"
+          },
+          {
+            "op": "replace(old,new[,count])",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "all occurrences unless count given"
+          },
+          {
+            "op": "strip([chars])/lstrip/rstrip; removeprefix/removesuffix (3.9)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "strip chars is a set; remove* exact affix or original"
+          },
+          {
+            "op": "upper/lower/casefold/title/capitalize",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "new strings; casefold aggressive (may change length), not locale-aware"
+          },
+          {
+            "op": "translate(table)/str.maketrans",
+            "complexity": "one pass argued",
+            "guarantee": "theory",
+            "note": "substitute/delete characters"
+          },
+          {
+            "op": "isalpha/isdigit/isdecimal/isalnum/isspace",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Unicode properties; isdigit includes superscripts, isdecimal strict"
+          }
+        ],
+        "orderSemantics": "Lexicographic over code points; indexes/length in code points; iteration yields 1-char strings. Normalization via unicodedata.normalize, not a str method.",
+        "internals": [
+          {
+            "op": "immutable code-point sequence",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "methods return new strings; hashable, dict-key safe"
+          },
+          {
+            "op": "PEP 393 storage 1/2/4 bytes per code point + UTF-8 cache",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython since 3.3; width by max code point"
+          },
+          {
+            "op": "sys.intern(s) canonical instance",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "documented; automatic interning of literals/identifiers is impl-specific, never rely on is"
+          },
+          {
+            "op": "no rope; += may optimize in place in CPython",
+            "complexity": "join linear documented",
+            "guarantee": "implementation-specific",
+            "note": "docs warn: optimization version/impl dependent; use join"
+          },
+          {
+            "op": "slice copies; full slice may alias",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython detail; identity never contract"
+          },
+          {
+            "op": "hash cached; hash randomization on by default",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "randomization documented; caching CPython impl; never persist hash()"
+          }
+        ],
+        "pitfalls": [
+          "bytes vs str never mix: decode in, encode out, name encoding",
+          "is compares identity; interning makes it appear to work",
+          "find() -1 is a valid negative index if used unchecked in a slice",
+          "split() vs split(sep) differ on empty fields",
+          "s += piece in loop quadratic (documented model); join a list",
+          "len counts code points, not grapheme clusters"
+        ],
+        "idiom": "Anagram: Counter(a)==Counter(b) (normalize/casefold first if needed). Palindrome: two pointers or s==s[::-1]. Build: ''.join(parts) / StringIO. Search: sub in s; find()!=-1 for position.",
+        "sources": [
+          "docs.python.org: Built-in Types (str methods, concatenation cost note)",
+          "docs.python.org: sys.intern",
+          "docs.python.org C-API Unicode / PEP 393 [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "executed python3 3.12.3 snippets/strings.py: 11 6 -1 world dlrow / True 3 True / True False / True True False / abc a, b / ['a','b',''] ['a','b','c'] ('a',',','b') / b'caf\\xc3\\xa9' 5 café 4 1 / False True / 3.14 00042 ababab b'hi' / True / TypeError item assignment"
+    },
+    "go": {
+      "family": "strings",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/string-algorithms",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "string (immutable byte sequence, conventionally UTF-8) + []byte/[]rune conversions, strings.Builder, bytes.Buffer",
+        "imports": [
+          "import \"strings\"  // functions + Builder",
+          "import \"bytes\"  // []byte mirrors + Buffer",
+          "import \"unicode/utf8\"  // rune decode/count",
+          "import \"strconv\"  // Itoa/Quote"
+        ],
+        "versions": "string/[]byte/[]rune/range-rune decoding: language fundamentals; strings.Builder Go 1.10; strings.Clone/Cut Go 1.18; CutPrefix/CutSuffix Go 1.20",
+        "constructions": [
+          {
+            "op": "s := \"hello\" / raw `...` literal",
+            "complexity": "O(1) reference argued",
+            "guarantee": "theory",
+            "note": "raw keeps newlines, cannot contain backtick; source literals valid UTF-8"
+          },
+          {
+            "op": "[]byte(s) / string(b)",
+            "complexity": "O(n) copy",
+            "guarantee": "documented",
+            "note": "conversions copy (compiler may avoid in specific patterns [impl])"
+          },
+          {
+            "op": "[]rune(s) / string(runes)",
+            "complexity": "O(n) decode/encode argued",
+            "guarantee": "theory",
+            "note": "invalid UTF-8 decodes to U+FFFD"
+          },
+          {
+            "op": "string(rune) / string(int)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "code point conversion: string(65)='A', not '65' (vet warns)"
+          },
+          {
+            "op": "var sb strings.Builder; var buf bytes.Buffer",
+            "complexity": "zero value ready",
+            "guarantee": "documented",
+            "note": "do not copy after first use"
+          },
+          {
+            "op": "strings.Join(parts, sep)",
+            "complexity": "one allocation argued",
+            "guarantee": "theory",
+            "note": "slice of pieces + separator"
+          },
+          {
+            "op": "strings.Repeat(s, n)",
+            "complexity": "O(n*len) argued",
+            "guarantee": "theory",
+            "note": "panics if n<0 or result overflows"
+          },
+          {
+            "op": "strconv.Itoa/FormatInt/Quote; fmt.Sprintf",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "number/quoted formatting"
+          }
+        ],
+        "operations": [
+          {
+            "op": "len(s) -> int; s[i] -> byte",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "bytes, not runes; s[i]=x does not compile"
+          },
+          {
+            "op": "s[i:j] -> string",
+            "complexity": "O(1) share",
+            "guarantee": "documented",
+            "note": "byte slice sharing backing; may split UTF-8"
+          },
+          {
+            "op": "for i, r := range s",
+            "complexity": "O(n) decode argued",
+            "guarantee": "theory",
+            "note": "i=byte offset, r=rune; invalid byte -> U+FFFD width 1"
+          },
+          {
+            "op": "utf8.RuneCountInString/DecodeRuneInString/ValidString",
+            "complexity": "O(n) scan argued",
+            "guarantee": "theory",
+            "note": "code point count/decode/validity"
+          },
+          {
+            "op": "strings.Index(s,t)/LastIndex/IndexByte/IndexRune -> int",
+            "complexity": "no doc bound",
+            "guarantee": "not-guaranteed",
+            "note": "byte offset or -1; Index(s,'')==0"
+          },
+          {
+            "op": "strings.Contains/HasPrefix/HasSuffix -> bool",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "literal substring/affix"
+          },
+          {
+            "op": "strings.Split/SplitN/Fields/FieldsFunc -> []string",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Split literal separator; Fields whitespace runs, drops empties"
+          },
+          {
+            "op": "strings.Replace/ReplaceAll(s,old,new[,n])",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "literal substitution"
+          },
+          {
+            "op": "strings.Trim(s,cutset)/TrimSpace/TrimPrefix/TrimSuffix",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Trim cutset is a set of runes, not a prefix"
+          },
+          {
+            "op": "strings.Cut(s,sep) -> before,after,found (1.18)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "split once"
+          },
+          {
+            "op": "strings.ToUpper/ToLower/EqualFold/Map",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Unicode case; Map drops runes mapped to -1"
+          },
+          {
+            "op": "strings.Clone(s) (1.18)",
+            "complexity": "O(n) copy",
+            "guarantee": "documented",
+            "note": "own allocation; Clone('')=''"
+          },
+          {
+            "op": "Builder.WriteString/WriteByte/WriteRune/Grow/Len/Cap/String",
+            "complexity": "amortized argued",
+            "guarantee": "theory",
+            "note": "String() no copy (documented); copy-after-use panics on write"
+          },
+          {
+            "op": "bytes.Buffer Write/Read/Bytes/String",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "io.Reader+Writer; Bytes() aliases storage"
+          }
+        ],
+        "orderSemantics": "Equality/ordering bytewise lexicographic (valid UTF-8: matches code point order); indexes/len/Index results are byte offsets. Normalization/graphemes not in stdlib (golang.org/x/text).",
+        "internals": [
+          {
+            "op": "immutable bytes; string header pointer+length",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "arbitrary bytes allowed, UTF-8 by convention"
+          },
+          {
+            "op": "substring shares backing bytes",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "short slice can retain huge parent; strings.Clone releases"
+          },
+          {
+            "op": "no interning guarantee, no rope",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "concat allocates contiguous array"
+          },
+          {
+            "op": "Builder byte-slice growth; Buffer growth",
+            "complexity": "amortized argued",
+            "guarantee": "implementation-specific",
+            "note": "growth factor implementation-specific; Grow to preallocate"
+          },
+          {
+            "op": "conversion/concat copy avoidance (map key, compare, few-operand +)",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "compiler optimizations, change between releases"
+          }
+        ],
+        "pitfalls": [
+          "len/index/slice/Index are bytes; slicing can split UTF-8",
+          "substring retains parent allocation; Clone long-lived slices",
+          "string/[]byte/[]rune conversions copy",
+          "copying Builder/Buffer after use panics/aliases",
+          "string(65) is 'A' (code point), use strconv.Itoa",
+          "range index is byte offset, not rune counter",
+          "s += piece in loop quadratic; Builder/Join"
+        ],
+        "idiom": "Anagram: map[rune]int via range (array[26] for ASCII bytes). Palindrome: []rune two pointers (bytes for ASCII). Build: strings.Builder (Grow if known) or strings.Join. Search: strings.Index()!=-1.",
+        "sources": [
+          "pkg.go.dev: strings / bytes / unicode/utf8 / strconv",
+          "Go language specification: string types, conversions, slice expressions, range"
+        ]
+      },
+      "snippetVerification": "NOT EXECUTED (no Go toolchain): snippets/strings.go follows pkg.go.dev documented signatures only"
+    },
+    "javascript": {
+      "family": "strings",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/string-algorithms",
+        "dsa/hash-tables"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "string primitive (immutable UTF-16 code-unit sequence) + String.prototype methods; Intl.Segmenter/Collator for graphemes/locale",
+        "imports": [
+          "// no imports: strings are built in",
+          "// Intl.Segmenter / Intl.Collator: built-in objects",
+          "// TextEncoder / TextDecoder: built-in (UTF-8 bytes)"
+        ],
+        "versions": "template literals/codePointAt/fromCodePoint/normalize/includes/startsWith/endsWith/repeat ES2015; padStart/padEnd ES2017; trimStart/trimEnd ES2019; replaceAll ES2021; at ES2022; isWellFormed/toWellFormed ES2024",
+        "constructions": [
+          {
+            "op": "'...' / \"...\" literal",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "identical; primitive"
+          },
+          {
+            "op": "`tpl ${expr}` template literal",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "interpolation, multiline; tagged templates receive parts+values; String.raw keeps escapes"
+          },
+          {
+            "op": "String(x)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "primitive conversion; String(null)='null', String(Symbol()) ok"
+          },
+          {
+            "op": "new String(x)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "wrapper object: truthy even when empty, !== primitive; avoid"
+          },
+          {
+            "op": "String.fromCharCode(...units) / fromCodePoint(...cps)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "fromCodePoint throws RangeError outside 0..0x10FFFF"
+          },
+          {
+            "op": "parts.join(sep) / s.repeat(n) / s + t",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "repeat throws RangeError on negative/huge; join portable linear build argued"
+          },
+          {
+            "op": "JSON.stringify(s)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "quoted/escaped; undefined for undefined/function/Symbol values"
+          }
+        ],
+        "operations": [
+          {
+            "op": "s.length -> number",
+            "complexity": "O(1) argued",
+            "guarantee": "theory",
+            "note": "UTF-16 code units; emoji length 2"
+          },
+          {
+            "op": "s[i] / charAt(i) -> string; at(i) (ES2022)",
+            "complexity": "O(1) argued",
+            "guarantee": "theory",
+            "note": "one code unit; at supports negatives, undefined OOB; charAt '' OOB"
+          },
+          {
+            "op": "charCodeAt(i) -> number; codePointAt(i) -> number|undefined",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "unit value (NaN OOB) vs whole code point (undefined OOB)"
+          },
+          {
+            "op": "indexOf(t,from)/lastIndexOf -> int",
+            "complexity": "no spec bound",
+            "guarantee": "not-guaranteed",
+            "note": "unit index or -1; indexOf('') returns clamped from"
+          },
+          {
+            "op": "includes/startsWith/endsWith(t[,pos]) -> bool",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "throw TypeError on regex argument"
+          },
+          {
+            "op": "slice(a,b) -> string",
+            "complexity": "copy argued",
+            "guarantee": "theory",
+            "note": "negatives count back; empty if end<=start after normalize"
+          },
+          {
+            "op": "substring(a,b) -> string",
+            "complexity": "copy argued",
+            "guarantee": "theory",
+            "note": "clamps to [0,length], swaps args if a>b; substr legacy avoid"
+          },
+          {
+            "op": "split(sep[,limit]) -> string[]",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "string or regex; regex captures kept; split('') splits units, breaks pairs"
+          },
+          {
+            "op": "replace(pat,repl) / replaceAll (ES2021)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "string pat: first only for replace; $ patterns special in repl; replaceAll regex needs /g"
+          },
+          {
+            "op": "trim/trimStart/trimEnd; padStart/padEnd(n,pad)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Unicode whitespace; pad length in units, pad truncated"
+          },
+          {
+            "op": "toUpperCase/toLowerCase/toLocaleUpperCase(locale)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Unicode default vs locale mapping"
+          },
+          {
+            "op": "normalize('NFC'|'NFD'|'NFKC'|'NFKD')",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "default NFC; invalid form throws RangeError"
+          },
+          {
+            "op": "localeCompare(other[,locales,options]) -> number",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "locale collation sign; default sort is code-unit order"
+          },
+          {
+            "op": "match/search/matchAll(regex)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "matchAll requires global flag; global regex lastIndex is stateful"
+          },
+          {
+            "op": "[...s] / for (const ch of s)",
+            "complexity": "O(n) argued",
+            "guarantee": "theory",
+            "note": "iterate code points, surrogate pairs together"
+          }
+        ],
+        "orderSemantics": "Relational operators order by UTF-16 code units; === compares value. Indexes/length in code units; iteration in code points; graphemes via Intl.Segmenter. Normalize before comparing user text.",
+        "internals": [
+          {
+            "op": "immutable UTF-16 code-unit sequence; lone surrogates legal",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "spec model; isWellFormed/toWellFormed ES2024"
+          },
+          {
+            "op": "cons-string rope concat, flatten on random access",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8 representation; thresholds/triggers change per version"
+          },
+          {
+            "op": "sliced strings share parent above threshold",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8; small slice may retain large parent"
+          },
+          {
+            "op": "one-byte (Latin-1) vs two-byte storage",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8 sequential strings"
+          },
+          {
+            "op": "internalized identifiers/literals deduplicated",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "engine-internal, not observable API; no interning guarantee for values"
+          }
+        ],
+        "pitfalls": [
+          "length/index count UTF-16 units; emoji length 2, split('') breaks pairs (spread instead)",
+          "new String() truthy wrapper, !== primitive",
+          "replace string pattern replaces first only; $ in replacement is a pattern",
+          "substring swaps/clamps unlike slice; substr legacy",
+          "composed vs decomposed text unequal until normalize()",
+          "s += piece loop performance is engine/rope-dependent; array join is portable"
+        ],
+        "idiom": "Anagram: normalize, count code points in Map via for-of. Palindrome: [...s] two pointers (Intl.Segmenter for graphemes). Build: parts.join(sep); templates for fixed shapes. Search: indexOf()!=-1 / includes.",
+        "sources": [
+          "MDN: String reference (UTF-16 semantics, methods, editions)",
+          "ECMAScript specification: String type",
+          "V8 documentation: string representations [implementation-specific]"
+        ]
+      },
+      "snippetVerification": "executed node v24.22.1 snippets/strings.mjs: 11 6 -1 world / true true [hello,world] / true false / true true false / abc a, b / 2 1 128512 / false true 2 1 / hello world! ababab 42 object true / [a,b,c] [''] '' c baa bbb"
     }
   }
 }
