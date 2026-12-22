@@ -2378,6 +2378,655 @@ export const LIBRARY_TABLES: Record<
       "snippetVerification": "executed node v24.22.1 snippets/constructions.js: 4 1 3 [1,4] / holes len 3, 0 in holes false / sort [10,100,9] vs [9,10,100] / [0,2,1,4,4,9] 2 / [2,-1,3,5] / Int32Array [1,3,4] len 3 not Array"
     }
   },
+  "fast-io-parsing": {
+    "cpp": {
+      "family": "fast-io-parsing",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::cin/std::cout with ios::sync_with_stdio(false)+cin.tie(nullptr); std::scanf/printf; hand-rolled fread scanner",
+        "imports": [
+          "#include <iostream>  // cin/cout, ios setup",
+          "#include <cstdio>    // scanf/printf/fread",
+          "#include <string>    // row + output accumulation",
+          "#include <vector>    // storage"
+        ],
+        "versions": "Streams/scanf/fread since C++98 (C heritage); nullptr spelling C++11; failed arithmetic extraction writes 0 since C++11",
+        "constructions": [
+          {
+            "op": "ios::sync_with_stdio(false);",
+            "complexity": "O(1) setup",
+            "guarantee": "documented",
+            "note": "before any I/O; late call implementation-defined"
+          },
+          {
+            "op": "cin.tie(nullptr);",
+            "complexity": "O(1) setup",
+            "guarantee": "documented",
+            "note": "removes flush of cout before cin ops; returns previous tie"
+          },
+          {
+            "op": "FastScanner (fread 64 KiB buffer)",
+            "complexity": "O(bytes) total",
+            "guarantee": "theory",
+            "note": "lecture code on documented fread; assumes well-formed ints"
+          },
+          {
+            "op": "string out; out.reserve(n*8);",
+            "complexity": "O(output)",
+            "guarantee": "documented",
+            "note": "batch output accumulator"
+          }
+        ],
+        "operations": [
+          {
+            "op": "cin >> x -> stream",
+            "complexity": "per token",
+            "guarantee": "documented",
+            "note": "bool-testable; failbit/eofbit; failed arith extract writes 0 (C++11)"
+          },
+          {
+            "op": "cin >> s / getline(cin,s)",
+            "complexity": "per token/line",
+            "guarantee": "documented",
+            "note": "token skips ws; getline keeps spaces, drops delimiter"
+          },
+          {
+            "op": "scanf(fmt,...) -> int",
+            "complexity": "per token",
+            "guarantee": "documented",
+            "note": "items assigned or EOF; format mismatch is UB"
+          },
+          {
+            "op": "fread(buf,1,SZ,stdin) -> size_t",
+            "complexity": "per chunk",
+            "guarantee": "documented",
+            "note": "short count at EOF/error"
+          },
+          {
+            "op": "cout << x << '\\n'",
+            "complexity": "buffer append",
+            "guarantee": "documented",
+            "note": "no flush"
+          },
+          {
+            "op": "cout << endl",
+            "complexity": "newline + flush",
+            "guarantee": "documented",
+            "note": "forces OS write; avoid in loops"
+          },
+          {
+            "op": "speed: cin vs scanf vs scanner",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "no standard ranking; no timings claimed"
+          }
+        ],
+        "internals": [
+          {
+            "op": "synchronized streams effectively unbuffered, applied to C buffer",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "cppreference sync_with_stdio"
+          },
+          {
+            "op": "tied stream flushed before I/O operation",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "cin/cerr tied to cout by default"
+          },
+          {
+            "op": "conversion via num_get/num_put + locale + sentry",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "mechanism documented; cost not"
+          },
+          {
+            "op": "streambuf/filebuf buffer sizes and refill",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13; not a promise"
+          }
+        ],
+        "orderSemantics": "After sync_with_stdio(false), C and C++ streams buffer independently; interleaving scanf/cin or printf/cout on same stream has no reliable ordering. Judge model: format known, whole input available, output compared after exit.",
+        "pitfalls": [
+          "mixing C/C++ I/O after unsync",
+          "sync_with_stdio after first I/O (implementation-defined)",
+          "endl/unitbuf flush per line",
+          "cin.tie() getter mistaken for untying",
+          "scanf %s without width; format mismatch UB",
+          "fast scanner assumptions (sign/overflow/format) silent"
+        ],
+        "idiom": "ios::sync_with_stdio(false); cin.tie(nullptr); read with cin>>; accumulate output in string with '\\n'; hand-roll fread scanner only for huge numeric known-format input.",
+        "sources": [
+          "cppreference: ios_base::sync_with_stdio, basic_ios::tie, endl",
+          "cppreference: scanf/printf/fread, operator>> state",
+          "libstdc++ 13 headers (implementation-specific buffering)"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++17 -Wall -Wextra -O2 snippets/fast_io.cpp: array '5/3 1 4 1 5' -> 9 1 16 1 25; eof '1 2 3 -4' -> 2; scan -> 2; grid 3x3 -> 3"
+    },
+    "java": {
+      "family": "fast-io-parsing",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "BufferedReader+StringTokenizer FastReader; Scanner; PrintWriter/BufferedWriter + StringBuilder output",
+        "imports": [
+          "import java.io.BufferedReader;",
+          "import java.io.InputStreamReader;",
+          "import java.io.PrintWriter; // + BufferedWriter/OutputStreamWriter",
+          "import java.util.StringTokenizer;",
+          "import java.util.Scanner; // convenient alternative"
+        ],
+        "versions": "BufferedReader since JDK 1.1; Scanner since Java 5; StringTokenizer legacy/retained for compatibility",
+        "constructions": [
+          {
+            "op": "new BufferedReader(new InputStreamReader(System.in))",
+            "complexity": "O(1) setup",
+            "guarantee": "documented",
+            "note": "default-sized char buffer; (Reader,int) sets size"
+          },
+          {
+            "op": "new StringTokenizer(line)",
+            "complexity": "O(line) scan",
+            "guarantee": "documented",
+            "note": "whitespace delims default; legacy class"
+          },
+          {
+            "op": "new Scanner(System.in)",
+            "complexity": "O(1) setup",
+            "guarantee": "documented",
+            "note": "regex delimiter + locale machinery"
+          },
+          {
+            "op": "new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)))",
+            "complexity": "O(1) setup",
+            "guarantee": "documented",
+            "note": "must flush/close"
+          }
+        ],
+        "operations": [
+          {
+            "op": "br.readLine() -> String",
+            "complexity": "O(line)",
+            "guarantee": "documented",
+            "note": "null at EOF; terminators stripped; throws IOException"
+          },
+          {
+            "op": "st.nextToken() / hasMoreTokens()",
+            "complexity": "O(token)",
+            "guarantee": "documented",
+            "note": "NoSuchElementException if none"
+          },
+          {
+            "op": "Integer.parseInt(s) / Long.parseLong(s)",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "NumberFormatException; no spaces"
+          },
+          {
+            "op": "sc.nextInt()/nextLong()/next()/nextLine()",
+            "complexity": "per token",
+            "guarantee": "documented",
+            "note": "InputMismatchException; nextLine returns remainder after nextInt"
+          },
+          {
+            "op": "out.println/print; out.flush()",
+            "complexity": "buffered",
+            "guarantee": "documented",
+            "note": "PrintWriter never throws IOException; checkError flag"
+          },
+          {
+            "op": "speed: Scanner vs buffered path",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "mechanism documented; ratio not"
+          }
+        ],
+        "internals": [
+          {
+            "op": "bytes -> InputStreamReader decode (charset) -> BufferedReader char buffer",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "specify charset for determinism"
+          },
+          {
+            "op": "default buffer sizes",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "docs say default-sized only"
+          },
+          {
+            "op": "StringTokenizer index scan, no regex",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "delimiter set of chars"
+          },
+          {
+            "op": "Scanner pattern matching + locale per token",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "mismatch does not consume token"
+          }
+        ],
+        "orderSemantics": "Token reading ignores line boundaries (FastReader); line reading tracks them. Mixing nextInt-style token reads with nextLine/readLine leaves a pending line remainder. Judge model: format known, output compared after exit, flush once.",
+        "pitfalls": [
+          "nextInt then nextLine remainder",
+          "unflushed buffered output",
+          "parseInt on spaced token",
+          "closing Scanner/reader closes System.in",
+          "default charset on non-ASCII",
+          "Scanner mismatch retry without consuming"
+        ],
+        "idiom": "FastReader (BufferedReader+StringTokenizer, next() null at EOF) + StringBuilder/PrintWriter buffered output, single flush.",
+        "sources": [
+          "Oracle Java SE: BufferedReader/StringTokenizer/Scanner",
+          "Oracle Java SE: PrintWriter/BufferedWriter/System",
+          "Snippet not executed (no JDK)"
+        ]
+      },
+      "snippetVerification": "not executed — no JDK on build machine; snippets/FastIO.java follows Oracle documented APIs; expected: array 9 1 16 1 25, eof 2, grid 3 (hand-verified)"
+    },
+    "python": {
+      "family": "fast-io-parsing",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "sys.stdin.buffer.read().split() tokens + map(int); sys.stdout.write join; readline fallback",
+        "imports": [
+          "import sys  # stdin.buffer / stdout; only import needed"
+        ],
+        "versions": "Stable across Python 3; buffer attribute caveat for replaced streams (e.g. StringIO)",
+        "constructions": [
+          {
+            "op": "data = sys.stdin.buffer.read().split()",
+            "complexity": "O(input)",
+            "guarantee": "documented",
+            "note": "list[bytes] tokens; [] on empty input"
+          },
+          {
+            "op": "input = sys.stdin.readline",
+            "complexity": "O(line) per call",
+            "guarantee": "documented",
+            "note": "line mode; keeps '\\n'; '' at EOF"
+          },
+          {
+            "op": "out = []  # accumulate strings",
+            "complexity": "O(output)",
+            "guarantee": "documented",
+            "note": "join once at end"
+          }
+        ],
+        "operations": [
+          {
+            "op": "sys.stdin.buffer.read() -> bytes",
+            "complexity": "O(input)",
+            "guarantee": "documented",
+            "note": "b'' at EOF; bypasses text decoding"
+          },
+          {
+            "op": "bytes.split() -> list[bytes]",
+            "complexity": "O(input)",
+            "guarantee": "documented",
+            "note": "ASCII whitespace runs; empties discarded"
+          },
+          {
+            "op": "int(token) / map(int, toks)",
+            "complexity": "O(digits) each",
+            "guarantee": "documented",
+            "note": "bytes accepted; ValueError; map lazy"
+          },
+          {
+            "op": "sys.stdout.write(s) -> int",
+            "complexity": "O(len)",
+            "guarantee": "documented",
+            "note": "chars written; no newline added"
+          },
+          {
+            "op": "'\\n'.join(parts) -> str",
+            "complexity": "O(output)",
+            "guarantee": "documented",
+            "note": "TypeError on non-str"
+          },
+          {
+            "op": "speed vs input()/print loops",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "mechanism only; no timings"
+          }
+        ],
+        "internals": [
+          {
+            "op": "TextIOWrapper over BufferedReader over FileIO; .buffer reaches BufferedReader",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "io hierarchy"
+          },
+          {
+            "op": "stdout line-buffered interactive, block-buffered otherwise",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "sys docs"
+          },
+          {
+            "op": "split/int/join C loops",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython 3.12"
+          },
+          {
+            "op": "DEFAULT_BUFFER_SIZE value",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "documented constant, platform value"
+          }
+        ],
+        "orderSemantics": "Whole-input token mode discards line boundaries and empty fields; line mode preserves them. Stream consumed once: second read returns empty. Judge model: format known, output compared after exit.",
+        "pitfalls": [
+          "data[0] on empty input",
+          "bytes token compared to str",
+          "reading stdin twice / mixing buffer+input",
+          "join of non-strings",
+          "split discarding meaningful empties",
+          "lazy map deferring ValueError"
+        ],
+        "idiom": "data=sys.stdin.buffer.read().split(); map(int, slice); '\\n'.join + sys.stdout.write once; readline rebind when lines matter.",
+        "sources": [
+          "docs.python.org: sys/io/builtins/bytes",
+          "CPython 3.12 implementation notes (labeled)",
+          "Snippet executed python3 3.12.3"
+        ]
+      },
+      "snippetVerification": "executed python3 3.12.3 snippets/fast_io.py: array '5/3 1 4 1 5' -> 9 1 16 1 25; eof '1 2 3 -4' -> 2; grid -> 3; empty -> no output, exit 0"
+    },
+    "go": {
+      "family": "fast-io-parsing",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "bufio.Scanner/Reader/Writer; io.ReadAll+strings.Fields whole-input; strconv parsing; fmt.Scan convenience",
+        "imports": [
+          "import \"bufio\"",
+          "import \"os\"",
+          "import \"strconv\"",
+          "import \"strings\" // Fields/Builder",
+          "import \"io\" // ReadAll",
+          "import \"fmt\" // Fprint; Scan family"
+        ],
+        "versions": "Scanner since Go 1.1; strings.Builder Go 1.10; io.ReadAll Go 1.16",
+        "constructions": [
+          {
+            "op": "bufio.NewScanner(os.Stdin); sc.Buffer(buf, max)",
+            "complexity": "O(1) setup",
+            "guarantee": "documented",
+            "note": "Buffer before first Scan or panic; default cap MaxScanTokenSize=64*1024"
+          },
+          {
+            "op": "bufio.NewReaderSize(os.Stdin, size)",
+            "complexity": "O(1) setup",
+            "guarantee": "documented",
+            "note": "buffer at least size"
+          },
+          {
+            "op": "data, _ := io.ReadAll(os.Stdin); tok := strings.Fields(string(data))",
+            "complexity": "O(input)",
+            "guarantee": "documented",
+            "note": "whole-input tokens"
+          },
+          {
+            "op": "out := bufio.NewWriter(os.Stdout); defer out.Flush()",
+            "complexity": "O(1) setup",
+            "guarantee": "documented",
+            "note": "os.Exit skips deferred Flush"
+          }
+        ],
+        "operations": [
+          {
+            "op": "sc.Scan() -> bool; sc.Text()/Bytes(); sc.Err()",
+            "complexity": "O(token)",
+            "guarantee": "documented",
+            "note": "Err nil at clean EOF; ErrTooLong oversized; Bytes aliases buffer"
+          },
+          {
+            "op": "sc.Split(bufio.ScanWords/ScanLines)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "default ScanLines strips CRLF"
+          },
+          {
+            "op": "in.ReadString('\\n') -> (string,error)",
+            "complexity": "O(line)",
+            "guarantee": "documented",
+            "note": "final partial line arrives with io.EOF"
+          },
+          {
+            "op": "strconv.Atoi/ParseInt/ParseFloat",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "ErrSyntax/ErrRange; range returns clamped value"
+          },
+          {
+            "op": "fmt.Scan(&x) -> (int,error)",
+            "complexity": "per value",
+            "guarantee": "documented",
+            "note": "newlines as spaces; Scanln requires newline"
+          },
+          {
+            "op": "speed: fmt.Scan vs bufio+strconv",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "mechanism only; no ratio quoted"
+          }
+        ],
+        "internals": [
+          {
+            "op": "Reader/Writer byte buffer over io.Reader/Writer; flush when full/on Flush",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Size constructors choose buffer"
+          },
+          {
+            "op": "Scanner buffer growth toward Buffer max",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "cap contract documented; growth not"
+          },
+          {
+            "op": "Scanner Bytes aliases internal buffer until next Scan",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Text copies"
+          }
+        ],
+        "orderSemantics": "One buffered reader owns stdin: mixing fmt.Scan(os.Stdin) with bufio reader loses buffered data. Token mode ignores lines; ScanLines preserves them. Judge model: format known, flush once at end.",
+        "pitfalls": [
+          "Scanner 64KiB token cap without Err check",
+          "Buffer() after Scan panics",
+          "mixing fmt.Scan with bufio reader",
+          "forgotten Flush / os.Exit skips defer",
+          "holding Scanner Bytes across Scan",
+          "ignored strconv errors / ErrRange clamped values"
+        ],
+        "idiom": "ReadAll+Fields+strconv for whole input, or Scanner ScanWords with raised Buffer; bufio.Writer output with deferred Flush.",
+        "sources": [
+          "pkg.go.dev/bufio",
+          "pkg.go.dev/fmt, strconv, io, strings",
+          "Snippet not executed (no Go toolchain)"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain on build machine; snippets/fast_io.go follows pkg.go.dev documented APIs; expected: array 9 1 16 1 25, eof 2, grid 3 (hand-verified)"
+    },
+    "javascript": {
+      "family": "fast-io-parsing",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript (Node.js)",
+        "facility": "fs.readFileSync(0,'utf8') whole-input + split(/\\s+/)+Number; readline streaming; join+process.stdout.write",
+        "imports": [
+          "const fs = require('node:fs'); // CommonJS",
+          "// ESM: import { readFileSync } from 'node:fs';",
+          "const readline = require('node:readline'); // streaming"
+        ],
+        "versions": "node: prefix in require Node 14.18/16+; BigInt Node 10.4+; match judge module system (CJS vs ESM)",
+        "constructions": [
+          {
+            "op": "const text = fs.readFileSync(0, 'utf8');",
+            "complexity": "O(input)",
+            "guarantee": "documented",
+            "note": "fd 0 = stdin; no encoding -> Buffer; throws on I/O error"
+          },
+          {
+            "op": "const tok = text.trim() === '' ? [] : text.trim().split(/\\s+/);",
+            "complexity": "O(input)",
+            "guarantee": "documented",
+            "note": "''.split gives [''] without guard"
+          },
+          {
+            "op": "readline.createInterface({input: process.stdin})",
+            "complexity": "streaming",
+            "guarantee": "documented",
+            "note": "line/close events; solve in close"
+          },
+          {
+            "op": "const out = []; // accumulate strings",
+            "complexity": "O(output)",
+            "guarantee": "documented",
+            "note": "join once"
+          }
+        ],
+        "operations": [
+          {
+            "op": "Number(tok) -> number",
+            "complexity": "O(len)",
+            "guarantee": "documented",
+            "note": "whole-string grammar; NaN malformed; safe ints to 2^53-1"
+          },
+          {
+            "op": "parseInt(tok, 10) -> number",
+            "complexity": "O(prefix)",
+            "guarantee": "documented",
+            "note": "prefix parse; masks trailing garbage"
+          },
+          {
+            "op": "BigInt(tok) -> bigint",
+            "complexity": "O(digits)",
+            "guarantee": "documented",
+            "note": "exact; SyntaxError malformed; no Number mixing"
+          },
+          {
+            "op": "process.stdout.write(s) -> boolean",
+            "complexity": "O(len)",
+            "guarantee": "documented",
+            "note": "exact string, no newline; false = backpressure"
+          },
+          {
+            "op": "console.log(x) -> undefined",
+            "complexity": "per call",
+            "guarantee": "documented",
+            "note": "util.format + inspection + newline"
+          },
+          {
+            "op": "speed: console.log vs join+write",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "mechanism only; no ratio quoted"
+          }
+        ],
+        "internals": [
+          {
+            "op": "stdout sync/async depends on destination (file/TTY vs pipe)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Node process docs; process.exit can truncate pipe writes"
+          },
+          {
+            "op": "V8 one/two-byte strings, sliced token strings retaining parent",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8 only"
+          },
+          {
+            "op": "Number conversion per ECMAScript string-to-number grammar",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "MDN/spec"
+          }
+        ],
+        "orderSemantics": "Synchronous whole-input read blocks to EOF (correct for judges, wrong for servers). readline is async: code after createInterface runs before lines arrive. Token split immune to CRLF; line split is not.",
+        "pitfalls": [
+          "''.split(/\\s+/) -> [''] inventing token",
+          "parseInt prefix masking malformed tokens",
+          "precision loss beyond 2^53",
+          "readline solve outside close handler",
+          "console.log inspection format for objects/arrays",
+          "process.exit truncating piped stdout; CJS/ESM mismatch"
+        ],
+        "idiom": "readFileSync(0,'utf8'), trim-guard, split(/\\s+/), Number/BigInt, join('\\n') + process.stdout.write once.",
+        "sources": [
+          "Node.js docs: fs/readline/process/console",
+          "MDN: split/Number/parseInt/BigInt",
+          "Snippet executed node v24.22.1"
+        ]
+      },
+      "snippetVerification": "executed node v24.22.1 snippets/fast_io.js: array '5/3 1 4 1 5' -> 9 1 16 1 25; eof '1 2 3 -4' -> 2; grid -> 3; empty -> no output, exit 0"
+    }
+  },
   "graph-helpers": {
     "cpp": {
       "family": "graph-helpers",
@@ -4670,6 +5319,728 @@ export const LIBRARY_TABLES: Record<
         ]
       },
       "snippetVerification": "JavaScript: run Node v24.22.1 snippets/heap.js: 1 5 1 1 / 0 undefined undefined / 4 / [ 1, 10, 9 ] [ 1, 9, 10 ]"
+    }
+  },
+  "iteration-combinators": {
+    "cpp": {
+      "family": "iteration-combinators",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/backtracking",
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::ranges views (iota/filter/transform/take), next_permutation, accumulate/reduce/partial_sum",
+        "imports": [
+          "#include <ranges>  // views::iota/filter/transform (C++20)",
+          "#include <algorithm>  // next_permutation",
+          "#include <numeric>  // accumulate/reduce/partial_sum",
+          "#include <vector>  // materialization"
+        ],
+        "versions": "views C++20; cartesian_product/zip/enumerate/chunk/slide views C++23; reduce C++17; next_permutation/accumulate older",
+        "constructions": [
+          {
+            "op": "views::iota(a,b)",
+            "complexity": "[a,b)",
+            "guarantee": "documented",
+            "note": "generated on demand"
+          },
+          {
+            "op": "views::iota(a)",
+            "complexity": "unbounded",
+            "guarantee": "documented",
+            "note": "bound with take/break"
+          },
+          {
+            "op": "range | views::filter(p) | views::transform(f)",
+            "complexity": "O(1) construct",
+            "guarantee": "documented",
+            "note": "borrows source; lazy"
+          },
+          {
+            "op": "views::take(n)/drop(n)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "lazy slicing"
+          },
+          {
+            "op": "views::single(x)/empty<T>",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "one/zero elements"
+          },
+          {
+            "op": "views::cartesian_product(rs...)",
+            "complexity": "O(1) construct",
+            "guarantee": "documented",
+            "note": "C++23; lazy tuples"
+          }
+        ],
+        "operations": [
+          {
+            "op": "view.begin()/end()",
+            "complexity": "O(1) amortized step",
+            "guarantee": "documented",
+            "note": "filter step may scan"
+          },
+          {
+            "op": "next_permutation(first,last) -> bool",
+            "complexity": "O(n) worst/step",
+            "guarantee": "documented",
+            "note": "lexicographic; wraps to sorted, returns false"
+          },
+          {
+            "op": "accumulate(first,last,init[,op])",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "strict left fold; init type = result"
+          },
+          {
+            "op": "reduce(first,last,init[,op])",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "C++17; order unspecified"
+          },
+          {
+            "op": "partial_sum(first,last,out)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "prefix sums for O(1) windows"
+          },
+          {
+            "op": "filter view size()",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "no O(1) size in general"
+          }
+        ],
+        "orderSemantics": "iota ascending; filter/transform preserve source order; next_permutation lexicographic; cartesian_product rightmost fastest (C++23).",
+        "internals": [
+          {
+            "op": "view storage: base range + predicate/function",
+            "complexity": "O(1) copy/move",
+            "guarantee": "documented",
+            "note": "view concept; no element buffer"
+          },
+          {
+            "op": "filter_view data members (2-3 typical)",
+            "complexity": "—",
+            "guarantee": "implementation-note",
+            "note": "cppreference typical implementations"
+          },
+          {
+            "op": "libstdc++ filter_view caches begin",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "do not rely elsewhere"
+          },
+          {
+            "op": "transform computed per dereference",
+            "complexity": "per access",
+            "guarantee": "documented",
+            "note": "side effects repeat"
+          }
+        ],
+        "pitfalls": [
+          "dangling view over temporary/reallocated vector (UB)",
+          "unbounded iota without take",
+          "accumulate int overflow (widen init)",
+          "reduce float reassociation",
+          "next_permutation from unsorted start skips arrangements",
+          "side effects in transform run per dereference"
+        ],
+        "idiom": "Sort + do-while next_permutation; prefix partial_sum for windows; nested iota or cartesian_product (C++23); unordered_map counting for groups.",
+        "sources": [
+          "cppreference: Ranges library, iota/filter/transform views",
+          "cppreference: next_permutation, accumulate, reduce, partial_sum",
+          "libstdc++ 13 headers (implementation-specific)"
+        ]
+      },
+      "snippetVerification": "g++ 13.3.0 -std=c++20 -Wall -Wextra snippets/iteration.cpp compiled and run: 0 4 16 36 64 / 6 abc / 4 10 10 / 00 01 02 10 11 12 / 311"
+    },
+    "java": {
+      "family": "iteration-combinators",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/backtracking",
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.stream.Stream/IntStream + Collectors; Iterator/Iterable",
+        "imports": [
+          "import java.util.*;  // Collection, Iterator, Iterable",
+          "import java.util.stream.*;  // Stream, IntStream, Collectors"
+        ],
+        "versions": "streams Java 8; takeWhile/dropWhile Java 9; Stream.toList Java 16; gatherers recent Java (check floor)",
+        "constructions": [
+          {
+            "op": "collection.stream()/parallelStream()",
+            "complexity": "O(1) assembly",
+            "guarantee": "documented",
+            "note": "lazy pipeline"
+          },
+          {
+            "op": "Arrays.stream(array)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "primitive overloads exist"
+          },
+          {
+            "op": "Stream.of(...)/empty()/builder()",
+            "complexity": "O(n) elements",
+            "guarantee": "documented",
+            "note": "literal sources"
+          },
+          {
+            "op": "Stream.iterate(seed,f)/generate(s)",
+            "complexity": "unbounded",
+            "guarantee": "documented",
+            "note": "demand limit/short-circuit"
+          },
+          {
+            "op": "IntStream.range(a,b)/rangeClosed(a,b)",
+            "complexity": "O(1) assembly",
+            "guarantee": "documented",
+            "note": "end exclusive / inclusive"
+          }
+        ],
+        "operations": [
+          {
+            "op": "filter/map/flatMap/distinct/sorted/limit/skip",
+            "complexity": "intermediate, lazy",
+            "guarantee": "documented",
+            "note": "sorted/distinct stateful"
+          },
+          {
+            "op": "collect(collector)/toList()",
+            "complexity": "terminal O(n)",
+            "guarantee": "documented",
+            "note": "materializes"
+          },
+          {
+            "op": "reduce(identity,op)",
+            "complexity": "terminal O(n)",
+            "guarantee": "documented",
+            "note": "identity on empty; op associative"
+          },
+          {
+            "op": "findFirst()/findAny()",
+            "complexity": "terminal, short-circuit",
+            "guarantee": "documented",
+            "note": "Optional; empty if none"
+          },
+          {
+            "op": "Collectors.groupingBy(k[,downstream])",
+            "complexity": "O(n) avg",
+            "guarantee": "documented",
+            "note": "null classifier key throws NPE"
+          },
+          {
+            "op": "Collectors.toMap(k,v[,merge])",
+            "complexity": "O(n) avg",
+            "guarantee": "documented",
+            "note": "duplicate keys throw without merge"
+          },
+          {
+            "op": "Iterator.hasNext()/next()",
+            "complexity": "per element",
+            "guarantee": "documented",
+            "note": "next past end throws NoSuchElementException"
+          }
+        ],
+        "orderSemantics": "Encounter order for ordered sources (List/array); unordered for hash-based; parallel forEach may reorder, forEachOrdered preserves.",
+        "internals": [
+          {
+            "op": "pipeline: source spliterator + stages",
+            "complexity": "no element storage",
+            "guarantee": "documented",
+            "note": "one-shot, lazy"
+          },
+          {
+            "op": "stateless stage fusion",
+            "complexity": "—",
+            "guarantee": "implementation-note",
+            "note": "reference implementation"
+          },
+          {
+            "op": "sorted/distinct buffer elements",
+            "complexity": "O(n) state",
+            "guarantee": "documented",
+            "note": "stateful operations"
+          },
+          {
+            "op": "parallel splitting via Spliterator",
+            "complexity": "source-dependent",
+            "guarantee": "documented",
+            "note": "arrays split well; linked/iterate poorly"
+          }
+        ],
+        "pitfalls": [
+          "stream reuse (IllegalStateException may throw)",
+          "modifying source during pipeline (interference)",
+          "parallel on small/poorly-splitting data",
+          "boxing: use IntStream for numbers",
+          "sorted on infinite stream never emits",
+          "peek side effects may be elided"
+        ],
+        "idiom": "flatMap for cartesian product; groupingBy+counting for groups; prefix array + IntStream indices for windows; hand-written next-permutation.",
+        "sources": [
+          "Oracle Java SE API: Stream, IntStream, Collectors",
+          "Oracle Java SE API: Iterator, Iterable, Spliterator"
+        ]
+      },
+      "snippetVerification": "NOT EXECUTED: no Java toolchain in environment; snippets/Iteration.java follows documented APIs only"
+    },
+    "python": {
+      "family": "iteration-combinators",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/backtracking",
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "itertools combinators + enumerate/zip + generators",
+        "imports": [
+          "from itertools import accumulate, combinations, groupby, permutations, product",
+          "from collections import Counter  # group counting"
+        ],
+        "versions": "accumulate 3.2; zip(strict=)/pairwise 3.10; batched 3.12; enumerate/zip/range builtins",
+        "constructions": [
+          {
+            "op": "product(*pools,repeat=1)",
+            "complexity": "lazy iterator",
+            "guarantee": "documented",
+            "note": "cartesian; rightmost fastest; empty pool yields nothing"
+          },
+          {
+            "op": "permutations(p[,r])",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "r-length orderings; positions distinct"
+          },
+          {
+            "op": "combinations(p,r)",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "subsequences in input order"
+          },
+          {
+            "op": "combinations_with_replacement(p,r)",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "repeats allowed"
+          },
+          {
+            "op": "count/cycle/repeat",
+            "complexity": "infinite",
+            "guarantee": "documented",
+            "note": "bound with islice"
+          },
+          {
+            "op": "generator expression",
+            "complexity": "O(1) extra memory",
+            "guarantee": "documented",
+            "note": "one-shot; vs list comprehension O(n)"
+          }
+        ],
+        "operations": [
+          {
+            "op": "accumulate(p[,func],initial=None)",
+            "complexity": "O(n) pulls",
+            "guarantee": "documented",
+            "note": "running fold; initial yielded first"
+          },
+          {
+            "op": "groupby(p[,key])",
+            "complexity": "O(n) pulls",
+            "guarantee": "documented",
+            "note": "consecutive groups only; sort first for global"
+          },
+          {
+            "op": "enumerate(p,start=0)",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "(index,value) pairs"
+          },
+          {
+            "op": "zip(*ps,strict=False)",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "stops at shortest; strict raises ValueError"
+          },
+          {
+            "op": "islice(it,start,stop[,step])",
+            "complexity": "consumes skipped",
+            "guarantee": "documented",
+            "note": "no negative indices"
+          },
+          {
+            "op": "next(it[,default])",
+            "complexity": "O(1) amortized",
+            "guarantee": "documented",
+            "note": "StopIteration when spent"
+          }
+        ],
+        "orderSemantics": "product rightmost fastest; permutations/combinations lexicographic by input position; groupby consecutive-run order.",
+        "internals": [
+          {
+            "op": "combinator pools converted to tuple (CPython)",
+            "complexity": "O(pool) memory",
+            "guarantee": "implementation-specific",
+            "note": "output still streams tuple by tuple"
+          },
+          {
+            "op": "fresh tuple per yield",
+            "complexity": "per output",
+            "guarantee": "implementation-specific",
+            "note": "retain nothing unless collected"
+          },
+          {
+            "op": "generator frame holds locals",
+            "complexity": "O(frame)",
+            "guarantee": "documented",
+            "note": "suspended state; keeps references alive"
+          },
+          {
+            "op": "tee buffers branch lag",
+            "complexity": "O(lag)",
+            "guarantee": "documented",
+            "note": "can grow to O(n)"
+          }
+        ],
+        "pitfalls": [
+          "exhausted iterator silently empty on second pass",
+          "groupby without sorting (consecutive only)",
+          "group sub-iterator invalid after advancing outer",
+          "materializing factorial/product outputs",
+          "zip truncation without strict",
+          "tee/cycle buffering memory"
+        ],
+        "idiom": "permutations/combinations/product directly; [0,*accumulate(a)] prefix windows; sorted+groupby or Counter counting.",
+        "sources": [
+          "docs.python.org: itertools",
+          "docs.python.org: enumerate/zip, generator expressions"
+        ]
+      },
+      "snippetVerification": "python3 3.12.3 snippets/iteration.py run: squares, 6 perm pairs, 6 comb pairs, prefix [0,2,3,6,10] windows [3,4,7], product, groups a3/b1/c1, enumerate/zip, generator 0 1"
+    },
+    "go": {
+      "family": "iteration-combinators",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/backtracking",
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "iter.Seq/Seq2 range-over-func (1.23), slices/maps iterator helpers",
+        "imports": [
+          "import \"iter\"  // Seq, Seq2, Pull (Go 1.23)",
+          "import \"slices\"  // All/Values/Collect/Sorted",
+          "import \"maps\"  // All/Keys/Values/Collect"
+        ],
+        "versions": "range-over-func + iter/slices/maps iterator helpers Go 1.23; slices/maps packages 1.21; strings/bytes seq helpers 1.24",
+        "constructions": [
+          {
+            "op": "slices.Values(s) iter.Seq[V]",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "elements"
+          },
+          {
+            "op": "slices.All(s) iter.Seq2[int,V]",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "index+value"
+          },
+          {
+            "op": "slices.Backward(s)",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "reverse"
+          },
+          {
+            "op": "slices.Chunk(s,n)",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "shared backing array; panics n<1"
+          },
+          {
+            "op": "maps.All/Keys/Values(m)",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "order unspecified"
+          },
+          {
+            "op": "custom func(yield func(V) bool) iter.Seq[V]",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "yield false = stop"
+          }
+        ],
+        "operations": [
+          {
+            "op": "for v := range seq",
+            "complexity": "per element",
+            "guarantee": "documented",
+            "note": "break makes yield return false"
+          },
+          {
+            "op": "slices.Collect(seq) []V",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "drains; unbounded never returns"
+          },
+          {
+            "op": "slices.AppendSeq(s,seq)",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "pre-size s"
+          },
+          {
+            "op": "slices.Sorted(seq) []V",
+            "complexity": "O(n log n)",
+            "guarantee": "documented",
+            "note": "sorted map keys idiom"
+          },
+          {
+            "op": "maps.Collect(seq2)/maps.Insert(m,seq2)",
+            "complexity": "O(n) avg",
+            "guarantee": "documented",
+            "note": "later pairs overwrite"
+          },
+          {
+            "op": "iter.Pull(seq) (next,stop)",
+            "complexity": "per pull",
+            "guarantee": "documented",
+            "note": "stop must be called (defer)"
+          },
+          {
+            "op": "map/filter/reduce/take/zip helpers",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "NOT in stdlib; hand-write adapters"
+          }
+        ],
+        "orderSemantics": "slices in index order (Backward reverse); maps order unspecified and varies; custom Seq defines its own.",
+        "internals": [
+          {
+            "op": "Seq is a function value; range calls it once",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "push iterator"
+          },
+          {
+            "op": "simple iterators may inline",
+            "complexity": "near loop cost",
+            "guarantee": "implementation-note",
+            "note": "compiler dependent"
+          },
+          {
+            "op": "Pull via runtime coroutines",
+            "complexity": "suspended stack",
+            "guarantee": "implementation-specific",
+            "note": "why stop matters"
+          },
+          {
+            "op": "closure escape to heap",
+            "complexity": "varies",
+            "guarantee": "not-guaranteed",
+            "note": "escape analysis decides"
+          }
+        ],
+        "pitfalls": [
+          "yield after false / concurrent yield panics",
+          "forgetting Pull stop",
+          "collecting unbounded sequence",
+          "assuming maps.Keys returns slice (it returns Seq)",
+          "map mutation during iteration rules",
+          "chunk aliasing shared backing array"
+        ],
+        "idiom": "Nested range for product; map loop + slices.Sorted(maps.Keys) counting; prefix slice windows; hand-written next-permutation; Pull for zip.",
+        "sources": [
+          "pkg.go.dev: iter, slices, maps",
+          "Go language specification: range-over-func, map iteration"
+        ]
+      },
+      "snippetVerification": "NOT EXECUTED: no Go toolchain in environment; snippets/iteration.go follows documented Go 1.23+ APIs only"
+    },
+    "javascript": {
+      "family": "iteration-combinators",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/backtracking",
+        "dsa/arrays-strings",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "iteration protocols, generators (function*), Array map/filter/reduce, ES2025 iterator helpers",
+        "imports": [
+          "// no imports: language builtins",
+          "// ES2015 protocols/generators; ES2024 groupBy; ES2025 iterator helpers"
+        ],
+        "versions": "iterators/generators/Symbol.iterator ES2015; Array map/filter/reduce ES5; Object/Map.groupBy ES2024; iterator helpers ES2025 (Node 22+)",
+        "constructions": [
+          {
+            "op": "arr.values()/keys()/entries()",
+            "complexity": "lazy iterator",
+            "guarantee": "documented",
+            "note": "fresh iterator per call"
+          },
+          {
+            "op": "map/set entries, keys, values",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "insertion order"
+          },
+          {
+            "op": "string iteration",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "by code point"
+          },
+          {
+            "op": "*[Symbol.iterator]() custom iterable",
+            "complexity": "lazy",
+            "guarantee": "documented",
+            "note": "re-iterable if fresh generator each call"
+          },
+          {
+            "op": "function* gen(){}; gen()",
+            "complexity": "body not run",
+            "guarantee": "documented",
+            "note": "generator object is one-shot iterator"
+          },
+          {
+            "op": "Array.from(it[,mapFn]) / [...it]",
+            "complexity": "O(n)",
+            "guarantee": "documented",
+            "note": "materializes"
+          }
+        ],
+        "operations": [
+          {
+            "op": "it.next() -> {value,done}",
+            "complexity": "per step",
+            "guarantee": "documented",
+            "note": "done:true when spent"
+          },
+          {
+            "op": "arr.map/filter(fn) -> Array",
+            "complexity": "O(n) eager",
+            "guarantee": "documented",
+            "note": "allocates per stage; skips holes"
+          },
+          {
+            "op": "arr.reduce(fn[,init])",
+            "complexity": "O(n) eager",
+            "guarantee": "documented",
+            "note": "empty+no init throws TypeError"
+          },
+          {
+            "op": "it.map/filter/take/drop/flatMap",
+            "complexity": "lazy iterator",
+            "guarantee": "documented",
+            "note": "ES2025 helpers"
+          },
+          {
+            "op": "it.toArray()/reduce/find/some/every",
+            "complexity": "consuming",
+            "guarantee": "documented",
+            "note": "ES2025 helpers"
+          },
+          {
+            "op": "Iterator.from(x)",
+            "complexity": "wrapped iterator",
+            "guarantee": "documented",
+            "note": "gains helpers"
+          }
+        ],
+        "orderSemantics": "arrays index order; Map/Set insertion order; strings code-point order; helpers preserve source order.",
+        "internals": [
+          {
+            "op": "generator suspended frame state",
+            "complexity": "O(frame)",
+            "guarantee": "documented",
+            "note": "locals preserved across yield"
+          },
+          {
+            "op": "fresh {value,done} result per next",
+            "complexity": "per step",
+            "guarantee": "documented",
+            "note": "engines may optimize in loops (impl-specific)"
+          },
+          {
+            "op": "helpers on Iterator.prototype",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "built-in iterators inherit"
+          },
+          {
+            "op": "engine frame/array representation",
+            "complexity": "varies",
+            "guarantee": "implementation-specific",
+            "note": "V8 etc. differ"
+          }
+        ],
+        "pitfalls": [
+          "spent generator spreads to [] silently",
+          "spreading infinite generator",
+          "helpers on iterators not arrays; ES2025 availability",
+          "reduce empty without init TypeError",
+          "plain objects not iterable",
+          "mutating during iteration (per-method rules)"
+        ],
+        "idiom": "Recursive generator permutations (yield copies); nested generator product; prefix array windows; Map loop counting or Map.groupBy (ES2024).",
+        "sources": [
+          "MDN: Iteration protocols, Symbol.iterator, function*",
+          "MDN: Iterator helpers (ES2025), Array.prototype.map/filter/reduce, Map.groupBy"
+        ]
+      },
+      "snippetVerification": "node v24.22.1 snippets/iteration.js run: eager [0,4,16,36,64], helpers [0,4,16], perms 12 13 21 23 31 32, prefix windows [3,4,7], product, a3 b1 c1, TypeError"
     }
   },
   "linked-lists": {
