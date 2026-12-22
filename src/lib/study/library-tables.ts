@@ -2378,6 +2378,702 @@ export const LIBRARY_TABLES: Record<
       "snippetVerification": "executed node v24.22.1 snippets/constructions.js: 4 1 3 [1,4] / holes len 3, 0 in holes false / sort [10,100,9] vs [9,10,100] / [0,2,1,4,4,9] 2 / [2,-1,3,5] / Int32Array [1,3,4] len 3 not Array"
     }
   },
+  "graph-helpers": {
+    "cpp": {
+      "family": "graph-helpers",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/graphs-traversal",
+        "dsa/shortest-paths",
+        "dsa/union-find",
+        "dsa/heaps-priority-queues",
+        "dsa/minimum-spanning-trees"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "No std graph type: vector<vector<Edge>> adjacency; queue/stack/priority_queue adaptors; unordered_set/map for sparse ids",
+        "imports": [
+          "#include <vector>  // adjacency, dist, parent",
+          "#include <queue>  // queue + priority_queue",
+          "#include <stack>  // explicit DFS stack",
+          "#include <unordered_set>  // visited, sparse ids",
+          "#include <unordered_map>  // id -> index",
+          "#include <utility>  // pair edge (to,w)"
+        ],
+        "versions": "vector/queue/stack/pair since C++98; unordered_* + structured bindings C++11/17; no graph/union-find type in std",
+        "constructions": [
+          {
+            "op": "vector<vector<int>> adj(n);",
+            "complexity": "O(n) outer; inner empty",
+            "guarantee": "documented",
+            "note": "dense ids 0..n-1; isolated vertices kept"
+          },
+          {
+            "op": "adj[u].push_back(v); (x2 undirected)",
+            "complexity": "amortized O(1) each",
+            "guarantee": "documented",
+            "note": "may reallocate inner vector"
+          },
+          {
+            "op": "vector<vector<Edge>> g(n); struct Edge{to,w}",
+            "complexity": "O(n + E) total storage",
+            "guarantee": "theory",
+            "note": "weighted adjacency"
+          },
+          {
+            "op": "unordered_map<Id, vector<Id>> adj;",
+            "complexity": "avg O(1) lookup, worst O(n)",
+            "guarantee": "documented",
+            "note": "sparse/named ids; order unspecified"
+          },
+          {
+            "op": "vector<vector<char>> matrix(n, vector<char>(n));",
+            "complexity": "O(n^2) storage",
+            "guarantee": "theory",
+            "note": "dense graphs / O(1) edge test only"
+          },
+          {
+            "op": "CSR: offsets[V+1] + flat edges[E]",
+            "complexity": "O(V+E), one allocation each",
+            "guarantee": "theory",
+            "note": "hand-rolled; cache-friendly, static graph"
+          }
+        ],
+        "operations": [
+          {
+            "op": "queue<int>: push/front/pop",
+            "complexity": "O(1) each; pop void; UB if empty",
+            "guarantee": "documented",
+            "note": "BFS frontier"
+          },
+          {
+            "op": "stack<int>: push/top/pop",
+            "complexity": "O(1) each; pop void; UB if empty",
+            "guarantee": "documented",
+            "note": "iterative DFS"
+          },
+          {
+            "op": "priority_queue<P,vector<P>,greater<P>>",
+            "complexity": "push/pop O(log n), top O(1)",
+            "guarantee": "documented",
+            "note": "Dijkstra; lazy deletion, no decrease-key"
+          },
+          {
+            "op": "vector<char> seen(n) / dist[n]==-1",
+            "complexity": "O(1) check/mark",
+            "guarantee": "documented",
+            "note": "preferred visited for dense ids"
+          },
+          {
+            "op": "unordered_set::insert/find",
+            "complexity": "avg O(1), worst O(n)",
+            "guarantee": "documented",
+            "note": "sparse ids only"
+          },
+          {
+            "op": "indegree vector<int> + queue (Kahn)",
+            "complexity": "O(V+E) total",
+            "guarantee": "theory",
+            "note": "topological sort; leftover = cycle"
+          }
+        ],
+        "orderSemantics": "Neighbor order = insertion order per inner vector (documented sequence). unordered_map/set iteration unspecified. PQ ties: pair second element breaks ties; equal pairs unspecified.",
+        "internals": [
+          {
+            "op": "outer vector contiguous; each inner vector separate allocation",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ vector object ~3 pointers"
+          },
+          {
+            "op": "unordered_map node per entry + inner allocation",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "hash + pointer chase per lookup"
+          },
+          {
+            "op": "queue/stack adaptors over deque by default",
+            "complexity": "O(1) ends",
+            "guarantee": "documented",
+            "note": "no iteration on adaptors"
+          },
+          {
+            "op": "call-stack depth",
+            "complexity": "no standard bound",
+            "guarantee": "not-guaranteed",
+            "note": "overflow is UB in practice, often segfault"
+          }
+        ],
+        "pitfalls": [
+          "pop() returns void; front/top on empty is UB",
+          "priority_queue is max-heap without greater<>",
+          "pair order: (dist,node), not (node,dist)",
+          "vector<bool> proxy references; prefer vector<char>",
+          "recursive DFS on a path graph: stack overflow, UB",
+          "unordered_map iteration order unspecified"
+        ],
+        "idiom": "Dense ids: vector<vector<Edge>> + dist vector + queue/priority_queue(greater) with lazy deletion; DSU hand-rolled with path compression + union by rank; iterative DFS for deep graphs.",
+        "sources": [
+          "cppreference: std::vector / queue / stack / priority_queue (complexity, empty behavior)",
+          "cppreference: std::unordered_set / unordered_map (average/worst complexity, unspecified order)",
+          "libstdc++ 13 headers (implementation-specific: vector object layout, node-based unordered containers)"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++17 -Wall -Wextra snippets/graph_helpers.cpp: bfs 0 1 1 2 3 -1 / components 2 / dijkstra 0 2 3 4 / topo 0 1 2 3 4 / uf same(0,3)=1 same(0,5)=0"
+    },
+    "java": {
+      "family": "graph-helpers",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/graphs-traversal",
+        "dsa/shortest-paths",
+        "dsa/union-find",
+        "dsa/heaps-priority-queues",
+        "dsa/minimum-spanning-trees"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "No java.util graph type: List<List<Edge>> / ArrayList<ArrayList<>> adjacency; ArrayDeque queue/stack; PriorityQueue; HashSet/HashMap sparse ids",
+        "imports": [
+          "import java.util.ArrayList;",
+          "import java.util.ArrayDeque;  // queue + stack",
+          "import java.util.PriorityQueue;  // Dijkstra",
+          "import java.util.HashSet;  // visited, sparse",
+          "import java.util.HashMap;  // id -> index",
+          "import java.util.List;  import java.util.Arrays;"
+        ],
+        "versions": "Collections since 1.2; ArrayDeque/PriorityQueue 1.5/1.6 era; record Edge since Java 16; var since 10; no graph/union-find class",
+        "constructions": [
+          {
+            "op": "List<List<Integer>> adj; fill n ArrayLists",
+            "complexity": "O(n) lists; add amortized O(1)",
+            "guarantee": "documented",
+            "note": "dense ids; pre-fill or NPE"
+          },
+          {
+            "op": "List<List<Edge>> g; record Edge(int to,int w)",
+            "complexity": "O(V+E) references",
+            "guarantee": "theory",
+            "note": "record needs Java 16+"
+          },
+          {
+            "op": "int[][] adj = new int[n][] (jagged)",
+            "complexity": "O(V+E) primitives",
+            "guarantee": "theory",
+            "note": "no boxing; fixed degrees"
+          },
+          {
+            "op": "Map<Id,List<Id>> adj = new HashMap<>()",
+            "complexity": "constant-time assuming good hash",
+            "guarantee": "implementation-note",
+            "note": "sparse ids; order unspecified"
+          },
+          {
+            "op": "boolean[][] / int[][] matrix",
+            "complexity": "O(n^2)",
+            "guarantee": "theory",
+            "note": "dense graphs only"
+          },
+          {
+            "op": "CSR: int[] offsets, int[] edges",
+            "complexity": "O(V+E) primitives",
+            "guarantee": "theory",
+            "note": "hand-rolled static layout"
+          }
+        ],
+        "operations": [
+          {
+            "op": "ArrayDeque offer/poll/peek (queue)",
+            "complexity": "amortized O(1); poll/peek null if empty",
+            "guarantee": "documented",
+            "note": "BFS frontier; no null elements"
+          },
+          {
+            "op": "ArrayDeque push/pop/peek (stack)",
+            "complexity": "amortized O(1); pop throws if empty",
+            "guarantee": "documented",
+            "note": "iterative DFS; avoid legacy Stack"
+          },
+          {
+            "op": "PriorityQueue offer/poll/peek",
+            "complexity": "O(log n)/O(log n)/O(1)",
+            "guarantee": "documented",
+            "note": "Dijkstra lazy deletion"
+          },
+          {
+            "op": "boolean[] seen / int[] dist==-1",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "dense visited, no boxing"
+          },
+          {
+            "op": "HashSet add/contains",
+            "complexity": "constant assuming dispersion",
+            "guarantee": "implementation-note",
+            "note": "sparse ids; boxes Integer"
+          },
+          {
+            "op": "int[] indegree + ArrayDeque (Kahn)",
+            "complexity": "O(V+E)",
+            "guarantee": "theory",
+            "note": "leftover vertices = cycle"
+          }
+        ],
+        "orderSemantics": "Neighbor order = insertion order. HashMap/HashSet iteration unspecified. PriorityQueue ties unspecified unless comparator breaks them.",
+        "internals": [
+          {
+            "op": "outer list of references; inner backing arrays; boxed Integers",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "OpenJDK ArrayList elementData"
+          },
+          {
+            "op": "HashMap node per entry + inner list",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "hash + chase per lookup"
+          },
+          {
+            "op": "thread stack; StackOverflowError on exhaustion",
+            "complexity": "-Xss sets size",
+            "guarantee": "documented",
+            "note": "default size platform-specific"
+          }
+        ],
+        "pitfalls": [
+          "forgetting to pre-fill n inner ArrayLists (NPE)",
+          "Integer boxing in List<List<Integer>> / HashSet",
+          "ArrayDeque: poll null vs pop throws on empty",
+          "PriorityQueue contains/remove(Object) are O(n)",
+          "comparator subtraction overflow; use comparingInt",
+          "recursive DFS: StackOverflowError, -Xss varies"
+        ],
+        "idiom": "Pre-filled List<List<Edge>> + int[] dist + ArrayDeque BFS + PriorityQueue<int[]> Dijkstra with lazy deletion; hand-rolled DSU on int[] parent/rank; explicit stack for deep DFS.",
+        "sources": [
+          "Oracle Java SE API: ArrayList / ArrayDeque / PriorityQueue / HashMap / HashSet (documented complexity + empty behavior)",
+          "Oracle Java SE: record classes (Java 16); StackOverflowError; -Xss thread stack option",
+          "OpenJDK source (implementation-specific: ArrayList backing array, HashMap nodes)"
+        ]
+      },
+      "snippetVerification": "not executed (no JDK locally); documented Oracle API only; expected bfs [0,1,1,2,3,-1] components 2 dijkstra [0,2,3,4] topo [0,1,2,3,4] uf true false"
+    },
+    "python": {
+      "family": "graph-helpers",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/graphs-traversal",
+        "dsa/shortest-paths",
+        "dsa/union-find",
+        "dsa/heaps-priority-queues",
+        "dsa/minimum-spanning-trees"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "No graph type: list-of-lists or defaultdict(list); deque queue, list stack, heapq Dijkstra; set/dict visited",
+        "imports": [
+          "from collections import deque, defaultdict",
+          "import heapq  # Dijkstra priority queue",
+          "import sys  # recursion limit",
+          "# set / dict / list are builtins"
+        ],
+        "versions": "deque/defaultdict/heapq long-standing; dict insertion order 3.7+; dataclasses 3.7+; no graph/union-find in stdlib",
+        "constructions": [
+          {
+            "op": "adj=[[] for _ in range(n)]",
+            "complexity": "O(n) lists; append amortized O(1)*",
+            "guarantee": "implementation-specific",
+            "note": "dense ids; never [[]]*n"
+          },
+          {
+            "op": "defaultdict(list) adjacency",
+            "complexity": "avg O(1)* access; creates on miss",
+            "guarantee": "documented",
+            "note": "sparse/named; insertion-ordered"
+          },
+          {
+            "op": "g[u].append((v,w)) tuple edges",
+            "complexity": "O(V+E) tuples",
+            "guarantee": "theory",
+            "note": "weighted; unpack in loop"
+          },
+          {
+            "op": "dict-of-dict g[u][v]=w",
+            "complexity": "avg O(1)* edge test/update",
+            "guarantee": "implementation-specific",
+            "note": "parallel-edge / dynamic weights"
+          },
+          {
+            "op": "matrix [[0]*n for _ in range(n)]",
+            "complexity": "O(n^2)",
+            "guarantee": "theory",
+            "note": "dense only"
+          },
+          {
+            "op": "CSR offsets + flat edge lists",
+            "complexity": "O(V+E)",
+            "guarantee": "theory",
+            "note": "hand-rolled; static graph"
+          }
+        ],
+        "operations": [
+          {
+            "op": "deque append/popleft",
+            "complexity": "approximately O(1) (docs' words)",
+            "guarantee": "documented",
+            "note": "BFS; IndexError if empty"
+          },
+          {
+            "op": "list append/pop (stack)",
+            "complexity": "amortized O(1)*",
+            "guarantee": "implementation-specific",
+            "note": "iterative DFS"
+          },
+          {
+            "op": "heapq heappush/heappop",
+            "complexity": "O(log n)*; IndexError if empty",
+            "guarantee": "implementation-specific",
+            "note": "Dijkstra lazy deletion"
+          },
+          {
+            "op": "set add / in ; dist list check",
+            "complexity": "avg O(1)* / O(1)",
+            "guarantee": "implementation-specific",
+            "note": "visited; mark on enqueue"
+          },
+          {
+            "op": "indegree list + deque (Kahn)",
+            "complexity": "O(V+E)",
+            "guarantee": "theory",
+            "note": "leftover = cycle"
+          }
+        ],
+        "orderSemantics": "Neighbor order = append order. Dict/defaultdict iteration = insertion order (documented 3.7+). Set iteration unspecified. Heap ties compare next tuple field.",
+        "internals": [
+          {
+            "op": "list = pointer array; inner lists separate, over-allocated",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "CPython listobject"
+          },
+          {
+            "op": "dict insertion-ordered since 3.7",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "deterministic first-seen order"
+          },
+          {
+            "op": "recursion limit default 1000; RecursionError",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "raising it risks C-stack crash"
+          }
+        ],
+        "pitfalls": [
+          "[[]]*n aliases one inner list n times",
+          "list.pop(0) queue is O(n) per pop in CPython",
+          "defaultdict lookup inserts missing vertices",
+          "mark visited on enqueue, not dequeue",
+          "recursion limit 1000; setrecursionlimit can crash",
+          "heap tuple ties compare node ids next"
+        ],
+        "idiom": "[[] for _ in range(n)] or defaultdict(list); deque BFS marking on enqueue; heapq (dist,node) Dijkstra with stale skip; iterative DFS; DSU lists with path halving + rank.",
+        "sources": [
+          "docs.python.org: collections.deque / defaultdict (approximately O(1) ends; missing-key creation)",
+          "docs.python.org: heapq (min-heap, IndexError on empty heappop); sys.setrecursionlimit (default 1000, crash warning)",
+          "CPython source (implementation-specific: list pointer arrays, set/dict probing)"
+        ]
+      },
+      "snippetVerification": "run python3 3.12.3 snippets/graph_helpers.py: bfs 0 1 1 2 3 -1 / components 2 / dijkstra 0 2 3 4 / topo 0 1 2 3 4 / uf True False / sparse {'a': ['b']}"
+    },
+    "go": {
+      "family": "graph-helpers",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/graphs-traversal",
+        "dsa/shortest-paths",
+        "dsa/union-find",
+        "dsa/heaps-priority-queues",
+        "dsa/minimum-spanning-trees"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "No graph type: [][]Edge / [][]int adjacency, map slices for sparse ids; slice queue/stack; container/heap Dijkstra",
+        "imports": [
+          "import \"container/heap\"  // Dijkstra",
+          "// slices, maps, append, make are builtin",
+          "// no graph / set / union-find package"
+        ],
+        "versions": "slices/maps packages Go 1.21+; any alias 1.18+; container/heap long-standing; no builtin set or graph",
+        "constructions": [
+          {
+            "op": "adj := make([][]int, n)",
+            "complexity": "O(n) headers; inner nil",
+            "guarantee": "documented",
+            "note": "append to nil slice works"
+          },
+          {
+            "op": "adj[u]=append(adj[u],v) x2",
+            "complexity": "amortized O(1)*",
+            "guarantee": "implementation-specific",
+            "note": "growth factor runtime-specific"
+          },
+          {
+            "op": "g := make([][]Edge, n)",
+            "complexity": "O(V+E) values",
+            "guarantee": "theory",
+            "note": "weighted, unboxed"
+          },
+          {
+            "op": "g := map[int][]int{}; g[u]=append(g[u],v)",
+            "complexity": "expected O(1)*",
+            "guarantee": "theory",
+            "note": "sparse; assign-back required"
+          },
+          {
+            "op": "matrix [][]bool / flat []bool n*n",
+            "complexity": "O(n^2)",
+            "guarantee": "theory",
+            "note": "dense only; flat preferred"
+          },
+          {
+            "op": "CSR offsets []int + edges []Edge",
+            "complexity": "O(V+E), 2 allocs",
+            "guarantee": "theory",
+            "note": "hand-rolled static layout"
+          }
+        ],
+        "operations": [
+          {
+            "op": "slice queue: head index / q=q[1:]",
+            "complexity": "O(1) amortized*",
+            "guarantee": "implementation-specific",
+            "note": "reslice retains backing array"
+          },
+          {
+            "op": "slice stack: append / truncate",
+            "complexity": "O(1) amortized*",
+            "guarantee": "implementation-specific",
+            "note": "panic if empty pop"
+          },
+          {
+            "op": "heap.Push/heap.Pop",
+            "complexity": "O(log n)",
+            "guarantee": "documented",
+            "note": "Dijkstra lazy deletion; any assertion"
+          },
+          {
+            "op": "[]bool seen / dist==-1; map[T]struct{}",
+            "complexity": "O(1) / expected O(1)*",
+            "guarantee": "theory",
+            "note": "no set type"
+          },
+          {
+            "op": "indegree []int + slice queue (Kahn)",
+            "complexity": "O(V+E)",
+            "guarantee": "theory",
+            "note": "leftover = cycle"
+          }
+        ],
+        "orderSemantics": "Neighbor order = append order. Map iteration unspecified/randomized (documented). Heap ties by Less only; equal items unspecified.",
+        "internals": [
+          {
+            "op": "outer array of slice headers; inner backing arrays of values",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "spec slice model; growth impl-specific"
+          },
+          {
+            "op": "goroutine stack grows by copying; max 1GB initial (64-bit)",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "runtime/debug SetMaxStack"
+          },
+          {
+            "op": "map iteration order unspecified/randomized",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "sort keys for determinism"
+          }
+        ],
+        "pitfalls": [
+          "map adjacency: append then assign back, or edge lost",
+          "resliced queue retains backing array",
+          "heap Push/Pop go through any: assertion can panic",
+          "map iteration order randomized; sort keys",
+          "no set type: map[T]struct{} idiom",
+          "empty slice pop panics; check len"
+        ],
+        "idiom": "make([][]Edge,n) + append; []int dist with -1; head-index slice queue; container/heap Dijkstra with stale skip; DSU struct on []int; recursion usually safe, iterative when unsure.",
+        "sources": [
+          "Go specification: slices, append, make, map types, range (iteration order unspecified)",
+          "pkg.go.dev: container/heap (Interface, Init/Push/Pop O(log n)); runtime/debug SetMaxStack (1GB initial, 64-bit)",
+          "Go runtime (implementation-specific: slice growth factors, stack copying)"
+        ]
+      },
+      "snippetVerification": "not executed (no Go toolchain locally); spec/pkg.go.dev semantics only; expected bfs [0 1 1 2 3 -1] components 2 dijkstra [0 2 3 4] topo [0 1 2 3 4] uf true false"
+    },
+    "javascript": {
+      "family": "graph-helpers",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/graphs-traversal",
+        "dsa/shortest-paths",
+        "dsa/union-find",
+        "dsa/heaps-priority-queues",
+        "dsa/minimum-spanning-trees"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "No graph/heap type: Array-of-Arrays or Map of Arrays; Set visited; array stack, head-index queue; hand-rolled binary heap",
+        "imports": [
+          "// nothing to import: Array, Map, Set are globals",
+          "// Map/Set since ES2015; no graph or heap in ECMAScript or Node stdlib"
+        ],
+        "versions": "Map/Set ES2015; Array.from ES2015; private fields ES2022; no graph/heap/union-find builtin in ECMAScript or Node",
+        "constructions": [
+          {
+            "op": "Array.from({length:n},()=>[])",
+            "complexity": "O(n) arrays",
+            "guarantee": "documented",
+            "note": "distinct inner arrays; not fill([])"
+          },
+          {
+            "op": "adj[u].push(v) x2 undirected",
+            "complexity": "amortized O(1)*",
+            "guarantee": "implementation-specific",
+            "note": "engine growth, spec silent"
+          },
+          {
+            "op": "g[u].push([v,w]) / {to,w}",
+            "complexity": "O(V+E)",
+            "guarantee": "theory",
+            "note": "weighted edge forms"
+          },
+          {
+            "op": "new Map(); g.set(u,[]) on first touch",
+            "complexity": "avg sublinear access required",
+            "guarantee": "documented",
+            "note": "sparse/object ids; insertion order"
+          },
+          {
+            "op": "matrix Array.from rows of fill(0)",
+            "complexity": "O(n^2)",
+            "guarantee": "theory",
+            "note": "dense only"
+          },
+          {
+            "op": "CSR offsets + flat arrays / Int32Array",
+            "complexity": "O(V+E)",
+            "guarantee": "theory",
+            "note": "hand-rolled; typed arrays compact"
+          }
+        ],
+        "operations": [
+          {
+            "op": "head-index queue q[head++]",
+            "complexity": "O(1) by construction",
+            "guarantee": "theory",
+            "note": "never shift() in BFS loop"
+          },
+          {
+            "op": "array push/pop stack",
+            "complexity": "amortized O(1)*; pop undefined if empty",
+            "guarantee": "implementation-specific",
+            "note": "iterative DFS"
+          },
+          {
+            "op": "hand-rolled binary heap push/pop",
+            "complexity": "O(log n) by construction",
+            "guarantee": "theory",
+            "note": "Dijkstra lazy deletion; no builtin"
+          },
+          {
+            "op": "Set has/add; dist array check",
+            "complexity": "avg sublinear (spec) / O(1)*",
+            "guarantee": "documented",
+            "note": "visited; mark on enqueue"
+          },
+          {
+            "op": "indegree array + head queue (Kahn)",
+            "complexity": "O(V+E)",
+            "guarantee": "theory",
+            "note": "leftover = cycle"
+          }
+        ],
+        "orderSemantics": "Neighbor order = push order. Map/Set iteration = insertion order (documented). Heap ties by comparator only.",
+        "internals": [
+          {
+            "op": "V8 packed/holey elements kinds, contiguous backing",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "keep inner arrays homogeneous"
+          },
+          {
+            "op": "Map/Set hash table, insertion-ordered iteration",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "layout engine-specific"
+          },
+          {
+            "op": "call stack limit; RangeError on overflow",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "limit value not specified"
+          }
+        ],
+        "pitfalls": [
+          "Array(n).fill([]) aliases one inner array",
+          "shift() queue is quadratic; use head index",
+          "pop() on empty returns undefined, no throw",
+          "plain-object maps coerce keys, inherit proto keys",
+          "recursive DFS: RangeError, limit unspecified",
+          "no builtin heap: sorting frontier is not Dijkstra"
+        ],
+        "idiom": "Array.from adjacency or Map-of-arrays; head-index queue; Set/dist visited marked on enqueue; hand-rolled [dist,node] heap Dijkstra; iterative DFS; DSU on plain arrays.",
+        "sources": [
+          "MDN: Map / Set (insertion order, SameValueZero, sublinear-access requirement); Array push/pop/shift",
+          "MDN: RangeError maximum call stack / too much recursion; ECMAScript spec (no graph/heap type)",
+          "V8 docs/source (implementation-specific: elements kinds, backing stores)"
+        ]
+      },
+      "snippetVerification": "run node v24.22.1 snippets/graph_helpers.js: bfs 0 1 1 2 3 -1 / components 2 / dijkstra 0 2 3 4 / topo 0 1 2 3 4 / uf true false / sparse [['a',['b']]]"
+    }
+  },
   "hash-maps-sets": {
     "cpp": {
       "family": "hash-maps-sets",
@@ -5514,6 +6210,664 @@ export const LIBRARY_TABLES: Record<
         ]
       },
       "snippetVerification": "executed node v24.22.1 snippets/ordered.js: 30,10,20 / 10,20,30 / 30,10,20 z / 1 2 10 30 / 1,5 1 5 / 10,100,9 9,10,100 (snippets/ordered.out.txt)"
+    }
+  },
+  "random-shuffle": {
+    "cpp": {
+      "family": "random-shuffle",
+      "language": "cpp",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/divide-and-conquer",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "C++",
+        "facility": "std::mt19937 / std::random_device / std::seed_seq + std::uniform_int_distribution; std::shuffle / std::sample",
+        "topByDefault": "closed interval [a,b] for uniform_int_distribution",
+        "imports": [
+          "#include <random>  // engines, distributions, seed_seq, random_device",
+          "#include <algorithm>  // std::shuffle, std::sample",
+          "#include <vector>  // typical range"
+        ],
+        "versions": "<random> + std::shuffle since C++11; std::sample since C++17 (random_shuffle removed C++17); std::ranges::shuffle since C++20",
+        "constructions": [
+          {
+            "op": "std::mt19937 rng(42);",
+            "complexity": "O(state) seeding",
+            "guarantee": "documented",
+            "note": "reproducible; specified engine algorithm"
+          },
+          {
+            "op": "std::mt19937 rng;",
+            "complexity": "O(state)",
+            "guarantee": "documented",
+            "note": "default seed: replays every run"
+          },
+          {
+            "op": "std::random_device rd; rng(rd())",
+            "complexity": "platform",
+            "guarantee": "documented",
+            "note": "entropy source for seeding; entropy() may be 0"
+          },
+          {
+            "op": "std::seed_seq seq{...}; mt19937 rng(seq);",
+            "complexity": "O(state)",
+            "guarantee": "documented",
+            "note": "expands seed words across state; adds no entropy"
+          },
+          {
+            "op": "copy engine",
+            "complexity": "O(state) 624 words",
+            "guarantee": "documented",
+            "note": "copies stream position"
+          }
+        ],
+        "operations": [
+          {
+            "op": "uniform_int_distribution<int>(a,b)(rng)",
+            "complexity": "[a,b] closed, uniform",
+            "guarantee": "documented",
+            "note": "both ends inclusive; index: (0,n-1)"
+          },
+          {
+            "op": "uniform_real_distribution<double>(a,b)(rng)",
+            "complexity": "[a,b) half-open",
+            "guarantee": "documented",
+            "note": "opposite convention to int"
+          },
+          {
+            "op": "std::shuffle(first,last,rng) -> void",
+            "complexity": "exactly n-1 swaps",
+            "guarantee": "documented",
+            "note": "equal permutations; random-access range"
+          },
+          {
+            "op": "std::sample(first,last,out,k,rng)",
+            "complexity": "O(n) or O(k) impl-dep.",
+            "guarantee": "documented",
+            "note": "without replacement; since C++17"
+          },
+          {
+            "op": "engine() raw output",
+            "complexity": "O(1) amortized",
+            "guarantee": "documented",
+            "note": "mt19937 stream specified per seed"
+          },
+          {
+            "op": "dist.reset() / dist.param()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "clear cached state / change params"
+          }
+        ],
+        "orderSemantics": "Shuffle: every permutation equally likely (documented); exact permutation per seed is library-specific. Sample: without replacement.",
+        "internals": [
+          {
+            "op": "mt19937: 624x32-bit state, period 2^19937-1",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "Mersenne Twister; linear, not crypto-secure"
+          },
+          {
+            "op": "distribution bit consumption / mapping",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "differs across standard libraries"
+          },
+          {
+            "op": "shuffle swap sequence (libstdc++ downward FY)",
+            "complexity": "n-1 swaps",
+            "guarantee": "implementation-specific",
+            "note": "libstdc++ 13 bits/stl_algo.h; order not dictated"
+          },
+          {
+            "op": "random_device quality",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "platform entropy; check entropy()"
+          }
+        ],
+        "pitfalls": [
+          "uniform_int_distribution(0,n) includes n (bad index)",
+          "fixed/default seed in production replays",
+          "reseeding per draw",
+          "sharing engine across threads (data race)",
+          "cross-library golden shuffle output",
+          "mt19937 for secrets (state recoverable)"
+        ],
+        "idiom": "Seed once (random_device or seed_seq), pass engine by reference, one per thread; distributions for bounded ints; std::shuffle for permutations.",
+        "sources": [
+          "cppreference: std::shuffle / std::sample (complexity, equal probability, implementation not dictated)",
+          "cppreference: std::uniform_int_distribution (closed interval [a,b]), std::mt19937 / mersenne_twister_engine, std::seed_seq, std::random_device (entropy)",
+          "libstdc++ 13 bits/stl_algo.h + bits/random.h [implementation-specific: shuffle wiring, random_device entropy()]"
+        ]
+      },
+      "snippetVerification": "compiled+run g++ 13.3.0 -std=c++17 -Wall -Wextra snippets/random.cpp: 3 5 6 2 5 / 8 7 5 4 2 6 3 1 / 48"
+    },
+    "java": {
+      "family": "random-shuffle",
+      "language": "java",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/divide-and-conquer",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Java",
+        "facility": "java.util.Random / ThreadLocalRandom / SplittableRandom; Collections.shuffle",
+        "topByDefault": "half-open [origin, bound) for all bounded calls",
+        "imports": [
+          "import java.util.*;  // Random, SplittableRandom, Collections, List",
+          "import java.util.concurrent.ThreadLocalRandom;"
+        ],
+        "versions": "Random since 1.0; Collections.shuffle since 1.2; ThreadLocalRandom since 1.7; SplittableRandom since 1.8; origin/bound forms + RandomGenerator since Java 17",
+        "constructions": [
+          {
+            "op": "new Random(42L)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "reproducible; specified 48-bit LCG"
+          },
+          {
+            "op": "new Random()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "seed very likely distinct per invocation"
+          },
+          {
+            "op": "ThreadLocalRandom.current()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "per-thread; cannot be seeded"
+          },
+          {
+            "op": "new SplittableRandom(42L) / .split()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "split for subtasks; not thread-safe"
+          }
+        ],
+        "operations": [
+          {
+            "op": "rng.nextInt(bound)",
+            "complexity": "[0,bound)",
+            "guarantee": "documented",
+            "note": "IllegalArgumentException if bound<=0; rejection sampling"
+          },
+          {
+            "op": "rng.nextInt(origin,bound)",
+            "complexity": "[origin,bound) Java 17",
+            "guarantee": "documented",
+            "note": "IAE if bound<=origin"
+          },
+          {
+            "op": "rng.nextDouble()",
+            "complexity": "[0.0,1.0)",
+            "guarantee": "documented",
+            "note": ""
+          },
+          {
+            "op": "Collections.shuffle(list[, rng]) -> void",
+            "complexity": "O(n), n-1 swaps",
+            "guarantee": "documented",
+            "note": "backwards traversal; UOE if set unsupported"
+          },
+          {
+            "op": "rng.ints(size,origin,bound)",
+            "complexity": "stream [origin,bound)",
+            "guarantee": "documented",
+            "note": "half-open"
+          },
+          {
+            "op": "rng.setSeed(seed)",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "reset to fresh state; 48 bits used"
+          }
+        ],
+        "orderSemantics": "Shuffle: equal likelihood assuming fair source (seeded form); approximately equal for default source. Same seed+calls => identical Random stream on all implementations.",
+        "internals": [
+          {
+            "op": "Random: 48-bit LCG seed*0x5DEECE66D+0xB, period 2^48",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "algorithm specified for portability"
+          },
+          {
+            "op": "nextInt(bound) rejection loop",
+            "complexity": "expected <=2 draws",
+            "guarantee": "documented",
+            "note": "implementation requirements in API docs"
+          },
+          {
+            "op": "SplittableRandom: gamma add + bit-mix, period >=2^64",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "split shares no mutable state"
+          },
+          {
+            "op": "ThreadLocalRandom algorithm",
+            "complexity": "—",
+            "guarantee": "implementation-note",
+            "note": "same family as SplittableRandom; unseedable"
+          }
+        ],
+        "pitfalls": [
+          "nextInt(6) is [0,6): +1 for die",
+          "shared Random contention",
+          "shared SplittableRandom unsafe (split instead)",
+          "ThreadLocalRandom unseedable",
+          "shuffle unmodifiable list throws UOE",
+          "Random for secrets (48-bit state)"
+        ],
+        "idiom": "Inject seeded Random for tests, ThreadLocalRandom for concurrent hot paths, split SplittableRandom for parallel subtasks, SecureRandom for secrets.",
+        "sources": [
+          "Oracle Java SE 17 API: java.util.Random (48-bit LCG specified, nextInt(bound) rejection algorithm, thread-safe with contention)",
+          "Oracle Java SE 17 API: java.util.Collections.shuffle (linear, backwards traversal), ThreadLocalRandom (since 1.7, unseedable), SplittableRandom (since 1.8, split, not thread-safe)"
+        ]
+      },
+      "snippetVerification": "not executed — no Java toolchain on build machine; snippets/RandomDemo.java follows Oracle Java SE 17 documented API"
+    },
+    "python": {
+      "family": "random-shuffle",
+      "language": "python",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/divide-and-conquer",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Python",
+        "facility": "random module: Random instance / module functions, shuffle/sample/choices",
+        "topByDefault": "randint inclusive [a,b]; randrange half-open like range",
+        "imports": [
+          "import random  # module functions = hidden Random instance",
+          "rng = random.Random(42)  # isolated, replayable instance"
+        ],
+        "versions": "choices since 3.6; sample counts since 3.9; shuffle random param removed 3.11; sample population must be sequence since 3.11; seed types restricted 3.11",
+        "constructions": [
+          {
+            "op": "random.Random(42)",
+            "complexity": "O(state)",
+            "guarantee": "documented",
+            "note": "isolated replayable instance"
+          },
+          {
+            "op": "random.Random() / random.seed(None)",
+            "complexity": "OS entropy",
+            "guarantee": "documented",
+            "note": "seeded from OS randomness where available"
+          },
+          {
+            "op": "random.seed(a) module-level",
+            "complexity": "O(state)",
+            "guarantee": "documented",
+            "note": "perturbs global stream; prefer instance"
+          },
+          {
+            "op": "random.SystemRandom()",
+            "complexity": "OS",
+            "guarantee": "documented",
+            "note": "seed() ignored; getstate raises NotImplementedError"
+          },
+          {
+            "op": "rng.getstate()/setstate(state)",
+            "complexity": "O(state)",
+            "guarantee": "documented",
+            "note": "exact snapshot/resume"
+          }
+        ],
+        "operations": [
+          {
+            "op": "rng.randint(a,b)",
+            "complexity": "[a,b] inclusive",
+            "guarantee": "documented",
+            "note": "alias randrange(a,b+1); ValueError if a>b"
+          },
+          {
+            "op": "rng.randrange(stop) / (start,stop,step)",
+            "complexity": "[start,stop) step",
+            "guarantee": "documented",
+            "note": "mirrors range; ValueError if empty"
+          },
+          {
+            "op": "rng.random()",
+            "complexity": "[0.0,1.0) float",
+            "guarantee": "documented",
+            "note": "53-bit precision; stream guaranteed stable"
+          },
+          {
+            "op": "rng.shuffle(x) -> None",
+            "complexity": "O(n) in place",
+            "guarantee": "documented",
+            "note": "mutable sequence; result assignment loses list"
+          },
+          {
+            "op": "rng.sample(pop,k) -> list",
+            "complexity": "without replacement",
+            "guarantee": "documented",
+            "note": "selection order; ValueError k>len; sequence only (3.11+)"
+          },
+          {
+            "op": "rng.choices(pop,weights,k=1) -> list",
+            "complexity": "with replacement",
+            "guarantee": "documented",
+            "note": "IndexError empty; ValueError all-zero weights"
+          },
+          {
+            "op": "rng.choice(seq)",
+            "complexity": "one element",
+            "guarantee": "documented",
+            "note": "IndexError if empty"
+          }
+        ],
+        "orderSemantics": "Shuffle/sample uniform (documented intent); seeded permutation is within-version snapshot. Sample result in selection order, sub-slices valid.",
+        "internals": [
+          {
+            "op": "Mersenne Twister core, period 2^19937-1, 53-bit floats",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "not crypto-suitable; use secrets"
+          },
+          {
+            "op": "shuffle Fisher-Yates loop via _randbelow(i+1)",
+            "complexity": "O(n)",
+            "guarantee": "implementation-specific",
+            "note": "CPython 3.12 Lib/random.py"
+          },
+          {
+            "op": "_randbelow rejection via getrandbits",
+            "complexity": "expected <2 draws",
+            "guarantee": "implementation-specific",
+            "note": "no modulo bias"
+          },
+          {
+            "op": "seeded shuffle/sample stream across versions",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "only random() sequence guaranteed"
+          }
+        ],
+        "pitfalls": [
+          "x = shuffle(x) assigns None",
+          "randint(0,n) includes n",
+          "seeding global generator in library code",
+          "seeded output across Python upgrades",
+          "sample k>n / set population",
+          "random for tokens (use secrets)"
+        ],
+        "idiom": "Own Random instance seeded for tests; randint for dice, randrange for indices; shuffle in place, sample for copy; secrets for tokens.",
+        "sources": [
+          "docs.python.org Python 3.12: random module (Mersenne Twister, randint inclusive, randrange, shuffle/sample/choices, reproducibility notes)",
+          "CPython 3.12 Lib/random.py [implementation-specific: shuffle Fisher-Yates loop, _randbelow rejection via getrandbits]"
+        ]
+      },
+      "snippetVerification": "run python3 3.12.3 snippets/random_demo.py: [6, 1, 1, 6, 3] / [1, 1, 1, 5, 0] / [8, 3, 6, 7, 1, 4, 5, 2] / [29, 64, 77, 3] / ['a', 'a', 'a', 'a', 'a', 'a']"
+    },
+    "go": {
+      "family": "random-shuffle",
+      "language": "go",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/divide-and-conquer",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "Go",
+        "facility": "math/rand/v2: PCG / ChaCha8 sources, Rand, Shuffle/Perm, auto-seeded global",
+        "topByDefault": "half-open [0,n) for IntN family; panics if n<=0",
+        "imports": [
+          "import \"math/rand/v2\"  // Go 1.22+; package name rand"
+        ],
+        "versions": "math/rand v1 global auto-seeding + Seed deprecated in Go 1.20; math/rand/v2 since Go 1.22",
+        "constructions": [
+          {
+            "op": "rand.New(rand.NewPCG(1,2))",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "reproducible; 128-bit state"
+          },
+          {
+            "op": "rand.New(rand.NewChaCha8([32]byte{...}))",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "cryptographically strong source"
+          },
+          {
+            "op": "top-level rand.IntN etc.",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "auto-seeded global; concurrent-safe"
+          },
+          {
+            "op": "zero PCG value",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "equals NewPCG(0,0): deterministic"
+          }
+        ],
+        "operations": [
+          {
+            "op": "r.IntN(n)",
+            "complexity": "[0,n)",
+            "guarantee": "documented",
+            "note": "panics if n<=0"
+          },
+          {
+            "op": "r.Int64N/UintN/N[T](n)",
+            "complexity": "[0,n)",
+            "guarantee": "documented",
+            "note": "panics if n<=0; N generic incl. Duration"
+          },
+          {
+            "op": "r.Float64()",
+            "complexity": "[0.0,1.0)",
+            "guarantee": "documented",
+            "note": ""
+          },
+          {
+            "op": "r.Shuffle(n, swap) / rand.Shuffle",
+            "complexity": "O(n) swaps via callback",
+            "guarantee": "documented",
+            "note": "panics if n<0; parallel slices in unison"
+          },
+          {
+            "op": "r.Perm(n) -> []int",
+            "complexity": "O(n) alloc",
+            "guarantee": "documented",
+            "note": "permutation of [0,n)"
+          },
+          {
+            "op": "src.Seed(...) / MarshalBinary",
+            "complexity": "O(1)/O(state)",
+            "guarantee": "documented",
+            "note": "reset / snapshot source state"
+          }
+        ],
+        "orderSemantics": "Shuffle/Perm pseudo-random permutation; seeded Rand replays. Global differs per run. Own Rand single-goroutine; top-level concurrent-safe.",
+        "internals": [
+          {
+            "op": "PCG: 128 bits internal state, two uint64 seeds",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "fast; not for security"
+          },
+          {
+            "op": "ChaCha8: ChaCha8-based, 32-byte seed, backs global",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "cryptographically strong; package still warns vs security use"
+          },
+          {
+            "op": "IntN bounded mapping",
+            "complexity": "—",
+            "guarantee": "implementation-note",
+            "note": "docs: more careful than Int()%n"
+          },
+          {
+            "op": "Shuffle swap sequence",
+            "complexity": "—",
+            "guarantee": "not-guaranteed",
+            "note": "replay tied to seeded source + Go version"
+          }
+        ],
+        "pitfalls": [
+          "IntN(0) panics (guard empty slices)",
+          "sharing Rand across goroutines (data race)",
+          "zero PCG deterministic",
+          "global generator in tests never replays",
+          "v1 import in new code",
+          "rand/v2 for tokens (crypto/rand)"
+        ],
+        "idiom": "Seeded Rand (PCG) for tests/simulations, global for ordinary unpredictability, Shuffle callback for parallel slices, crypto/rand for secrets.",
+        "sources": [
+          "pkg.go.dev math/rand/v2 (Go 1.22+: IntN half-open/panics, Shuffle/Perm, PCG 128-bit state, ChaCha8, top-level concurrent-safe)",
+          "go.dev Go 1.20 release notes (math/rand v1 global auto-seeding, Seed deprecated); pkg.go.dev math/rand/v2 package docs (not for security, crypto/rand)"
+        ]
+      },
+      "snippetVerification": "not executed — no Go toolchain on build machine; snippets/main.go follows pkg.go.dev/math/rand/v2 documented API"
+    },
+    "javascript": {
+      "family": "random-shuffle",
+      "language": "javascript",
+      "relatedUnits": [
+        "dsa/sorting",
+        "dsa/divide-and-conquer",
+        "dsa/complexity-amortized"
+      ],
+      "guaranteeLegend": {
+        "documented": "Stated in official documentation/spec",
+        "implementation-note": "Vendor implementation note, not interface guarantee",
+        "implementation-specific": "True of the named implementation's source today; not a language guarantee",
+        "theory": "Argued in official docs' theory section, not stated as API bound",
+        "not-guaranteed": "Not guaranteed by docs/spec"
+      },
+      "entry": {
+        "language": "JavaScript",
+        "facility": "Math.random (unseedable) + hand-rolled Fisher-Yates; crypto.getRandomValues",
+        "topByDefault": "Math.random [0,1); bounded ints via floor(random()*n) = [0,n)",
+        "imports": [
+          "// no import: Math.random and crypto are globals",
+          "// seeded streams require your own PRNG / library"
+        ],
+        "versions": "Math.random in ECMAScript spec (implementation-defined algorithm); crypto.getRandomValues Web Crypto API (browsers + Node global)",
+        "constructions": [
+          {
+            "op": "Math.random()",
+            "complexity": "O(1)",
+            "guarantee": "documented",
+            "note": "no seed: cannot choose/reset"
+          },
+          {
+            "op": "crypto.getRandomValues(typedArray)",
+            "complexity": "O(bytes)",
+            "guarantee": "documented",
+            "note": "fills+returns integer TypedArray; <=65536 bytes/call"
+          },
+          {
+            "op": "seeded PRNG closure (hand-rolled)",
+            "complexity": "O(1)",
+            "guarantee": "theory",
+            "note": "inject as rand param; seed = whole stream"
+          }
+        ],
+        "operations": [
+          {
+            "op": "Math.random()",
+            "complexity": "[0.0,1.0)",
+            "guarantee": "documented",
+            "note": "approx. uniform; not crypto-secure"
+          },
+          {
+            "op": "Math.floor(Math.random()*n)",
+            "complexity": "[0,n)",
+            "guarantee": "theory",
+            "note": "uniform given ideal source; round() is biased"
+          },
+          {
+            "op": "shuffle(a, rand=Math.random) hand-rolled",
+            "complexity": "O(n), n-1 swaps",
+            "guarantee": "theory",
+            "note": "Fisher-Yates; j=floor(rand()*(i+1)) in [0,i]"
+          },
+          {
+            "op": "cryptoInt(n) rejection + % n",
+            "complexity": "[0,n) strong",
+            "guarantee": "theory",
+            "note": "reject tail >= floor(2^32/n)*n"
+          },
+          {
+            "op": "arr.sort(() => Math.random()-0.5)",
+            "complexity": "O(n log n)",
+            "guarantee": "not-guaranteed",
+            "note": "biased, engine-dependent: do not use"
+          }
+        ],
+        "orderSemantics": "Hand-rolled Fisher-Yates uniform given uniform rand; sort-by-random biased. No seeded replay without injected PRNG.",
+        "internals": [
+          {
+            "op": "spec: approx. uniform, impl-defined algorithm, distinct per realm",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "no period/unpredictability promised"
+          },
+          {
+            "op": "V8 xorshift128+, 128-bit state, period 2^128-1",
+            "complexity": "—",
+            "guarantee": "implementation-specific",
+            "note": "V8 docs; not crypto-secure"
+          },
+          {
+            "op": "getRandomValues strong values, 65536-byte quota",
+            "complexity": "—",
+            "guarantee": "documented",
+            "note": "integer TypedArrays only"
+          }
+        ],
+        "pitfalls": [
+          "sort-by-random comparator biased",
+          "floor(rand()*i) excludes i in shuffle",
+          "round() endpoints half-weight",
+          "Math.random for tokens/prizes",
+          "expecting a seed (inject rand)",
+          "% mapping crypto values without rejection"
+        ],
+        "idiom": "Write Fisher-Yates once with injectable rand; floor for bounds; getRandomValues+rejection when prediction has payoff.",
+        "sources": [
+          "MDN: Math.random (range [0,1), seed cannot be chosen/reset, not cryptographically secure), Crypto.getRandomValues (fills integer TypedArray, 65536-byte quota)",
+          "ECMAScript spec: Math.random (approximately uniform, implementation-defined algorithm, distinct sequence per realm); V8 docs [implementation-specific: xorshift128+]"
+        ]
+      },
+      "snippetVerification": "run node v24.22.1 snippets/shuffle.js: 3 2 1 4 / 1 2 3 4 5 6 7 8 / in-range"
     }
   },
   "sorting": {

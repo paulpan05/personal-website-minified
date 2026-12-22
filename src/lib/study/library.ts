@@ -2345,6 +2345,748 @@ export const LIBRARY_ENTRIES: Record<
       }
     }
   },
+  "graph-helpers": {
+    "cpp": {
+      "short": {
+        "durationSec": 596,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 36,
+            "title": "Imports"
+          },
+          {
+            "atSec": 71,
+            "title": "Adjacency construction"
+          },
+          {
+            "atSec": 110,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 143,
+            "title": "Visited, queue, stack"
+          },
+          {
+            "atSec": 211,
+            "title": "Worked: BFS"
+          },
+          {
+            "atSec": 248,
+            "title": "DFS components + recursion"
+          },
+          {
+            "atSec": 317,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 391,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 427,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 462,
+            "title": "Internals"
+          },
+          {
+            "atSec": 533,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 566,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 982,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 42,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 90,
+            "title": "Adjacency: dense"
+          },
+          {
+            "atSec": 139,
+            "title": "Adjacency: sparse, matrix, CSR"
+          },
+          {
+            "atSec": 217,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 261,
+            "title": "Visited sets"
+          },
+          {
+            "atSec": 304,
+            "title": "Queue and stack calls"
+          },
+          {
+            "atSec": 345,
+            "title": "Worked: BFS shortest path"
+          },
+          {
+            "atSec": 392,
+            "title": "BFS trace"
+          },
+          {
+            "atSec": 437,
+            "title": "Worked: DFS components"
+          },
+          {
+            "atSec": 481,
+            "title": "Recursion limits"
+          },
+          {
+            "atSec": 524,
+            "title": "Priority queue for Dijkstra"
+          },
+          {
+            "atSec": 569,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 615,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 660,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 707,
+            "title": "Internals: memory layout"
+          },
+          {
+            "atSec": 755,
+            "title": "Internals: hash-map-of-vectors"
+          },
+          {
+            "atSec": 799,
+            "title": "Guarantees audit"
+          },
+          {
+            "atSec": 848,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 903,
+            "title": "Recap checklist"
+          },
+          {
+            "atSec": 944,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "java": {
+      "short": {
+        "durationSec": 579,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 34,
+            "title": "Imports"
+          },
+          {
+            "atSec": 72,
+            "title": "Adjacency construction"
+          },
+          {
+            "atSec": 107,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 143,
+            "title": "Visited, queue, stack"
+          },
+          {
+            "atSec": 208,
+            "title": "Worked: BFS"
+          },
+          {
+            "atSec": 244,
+            "title": "DFS components + recursion"
+          },
+          {
+            "atSec": 313,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 381,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 415,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 452,
+            "title": "Internals"
+          },
+          {
+            "atSec": 519,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 549,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 952,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 40,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 88,
+            "title": "Adjacency: dense"
+          },
+          {
+            "atSec": 134,
+            "title": "Adjacency: sparse, matrix, CSR"
+          },
+          {
+            "atSec": 208,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 254,
+            "title": "Visited sets"
+          },
+          {
+            "atSec": 296,
+            "title": "Queue and stack calls"
+          },
+          {
+            "atSec": 339,
+            "title": "Worked: BFS shortest path"
+          },
+          {
+            "atSec": 383,
+            "title": "BFS trace"
+          },
+          {
+            "atSec": 430,
+            "title": "Worked: DFS components"
+          },
+          {
+            "atSec": 474,
+            "title": "Recursion limits"
+          },
+          {
+            "atSec": 515,
+            "title": "Priority queue for Dijkstra"
+          },
+          {
+            "atSec": 558,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 602,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 645,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 694,
+            "title": "Internals: memory layout"
+          },
+          {
+            "atSec": 739,
+            "title": "Internals: hash-map-of-vectors"
+          },
+          {
+            "atSec": 777,
+            "title": "Guarantees audit"
+          },
+          {
+            "atSec": 824,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 875,
+            "title": "Recap checklist"
+          },
+          {
+            "atSec": 915,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "python": {
+      "short": {
+        "durationSec": 566,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 34,
+            "title": "Imports"
+          },
+          {
+            "atSec": 68,
+            "title": "Adjacency construction"
+          },
+          {
+            "atSec": 103,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 141,
+            "title": "Visited, queue, stack"
+          },
+          {
+            "atSec": 205,
+            "title": "Worked: BFS"
+          },
+          {
+            "atSec": 241,
+            "title": "DFS components + recursion"
+          },
+          {
+            "atSec": 306,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 374,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 410,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 446,
+            "title": "Internals"
+          },
+          {
+            "atSec": 508,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 535,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 945,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 41,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 84,
+            "title": "Adjacency: dense"
+          },
+          {
+            "atSec": 127,
+            "title": "Adjacency: sparse, matrix, CSR"
+          },
+          {
+            "atSec": 202,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 250,
+            "title": "Visited sets"
+          },
+          {
+            "atSec": 292,
+            "title": "Queue and stack calls"
+          },
+          {
+            "atSec": 330,
+            "title": "Worked: BFS shortest path"
+          },
+          {
+            "atSec": 377,
+            "title": "BFS trace"
+          },
+          {
+            "atSec": 420,
+            "title": "Worked: DFS components"
+          },
+          {
+            "atSec": 465,
+            "title": "Recursion limits"
+          },
+          {
+            "atSec": 510,
+            "title": "Priority queue for Dijkstra"
+          },
+          {
+            "atSec": 551,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 596,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 639,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 689,
+            "title": "Internals: memory layout"
+          },
+          {
+            "atSec": 732,
+            "title": "Internals: hash-map-of-vectors"
+          },
+          {
+            "atSec": 771,
+            "title": "Guarantees audit"
+          },
+          {
+            "atSec": 821,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 870,
+            "title": "Recap checklist"
+          },
+          {
+            "atSec": 909,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "go": {
+      "short": {
+        "durationSec": 565,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 35,
+            "title": "Imports"
+          },
+          {
+            "atSec": 68,
+            "title": "Adjacency construction"
+          },
+          {
+            "atSec": 102,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 133,
+            "title": "Visited, queue, stack"
+          },
+          {
+            "atSec": 195,
+            "title": "Worked: BFS"
+          },
+          {
+            "atSec": 231,
+            "title": "DFS components + recursion"
+          },
+          {
+            "atSec": 301,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 369,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 404,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 441,
+            "title": "Internals"
+          },
+          {
+            "atSec": 505,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 536,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 954,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 42,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 85,
+            "title": "Adjacency: dense"
+          },
+          {
+            "atSec": 129,
+            "title": "Adjacency: sparse, matrix, CSR"
+          },
+          {
+            "atSec": 207,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 247,
+            "title": "Visited sets"
+          },
+          {
+            "atSec": 288,
+            "title": "Queue and stack calls"
+          },
+          {
+            "atSec": 329,
+            "title": "Worked: BFS shortest path"
+          },
+          {
+            "atSec": 373,
+            "title": "BFS trace"
+          },
+          {
+            "atSec": 419,
+            "title": "Worked: DFS components"
+          },
+          {
+            "atSec": 464,
+            "title": "Recursion limits"
+          },
+          {
+            "atSec": 508,
+            "title": "Priority queue for Dijkstra"
+          },
+          {
+            "atSec": 549,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 594,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 639,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 688,
+            "title": "Internals: memory layout"
+          },
+          {
+            "atSec": 732,
+            "title": "Internals: hash-map-of-vectors"
+          },
+          {
+            "atSec": 776,
+            "title": "Guarantees audit"
+          },
+          {
+            "atSec": 824,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 875,
+            "title": "Recap checklist"
+          },
+          {
+            "atSec": 917,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "javascript": {
+      "short": {
+        "durationSec": 564,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 33,
+            "title": "Imports"
+          },
+          {
+            "atSec": 69,
+            "title": "Adjacency construction"
+          },
+          {
+            "atSec": 105,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 138,
+            "title": "Visited, queue, stack"
+          },
+          {
+            "atSec": 200,
+            "title": "Worked: BFS"
+          },
+          {
+            "atSec": 236,
+            "title": "DFS components + recursion"
+          },
+          {
+            "atSec": 303,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 373,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 407,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 444,
+            "title": "Internals"
+          },
+          {
+            "atSec": 506,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 535,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 954,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Graph helpers"
+          },
+          {
+            "atSec": 40,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 87,
+            "title": "Adjacency: dense"
+          },
+          {
+            "atSec": 135,
+            "title": "Adjacency: sparse, matrix, CSR"
+          },
+          {
+            "atSec": 209,
+            "title": "Edge forms"
+          },
+          {
+            "atSec": 249,
+            "title": "Visited sets"
+          },
+          {
+            "atSec": 294,
+            "title": "Queue and stack calls"
+          },
+          {
+            "atSec": 333,
+            "title": "Worked: BFS shortest path"
+          },
+          {
+            "atSec": 378,
+            "title": "BFS trace"
+          },
+          {
+            "atSec": 426,
+            "title": "Worked: DFS components"
+          },
+          {
+            "atSec": 470,
+            "title": "Recursion limits"
+          },
+          {
+            "atSec": 512,
+            "title": "Priority queue for Dijkstra"
+          },
+          {
+            "atSec": 554,
+            "title": "Worked: Dijkstra"
+          },
+          {
+            "atSec": 598,
+            "title": "Worked: Kahn topological"
+          },
+          {
+            "atSec": 643,
+            "title": "Union-find hand-rolled"
+          },
+          {
+            "atSec": 692,
+            "title": "Internals: memory layout"
+          },
+          {
+            "atSec": 734,
+            "title": "Internals: hash-map-of-vectors"
+          },
+          {
+            "atSec": 777,
+            "title": "Guarantees audit"
+          },
+          {
+            "atSec": 825,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 878,
+            "title": "Recap checklist"
+          },
+          {
+            "atSec": 917,
+            "title": "Sources"
+          }
+        ]
+      }
+    }
+  },
   "hash-maps-sets": {
     "cpp": {
       "short": {
@@ -5347,6 +6089,760 @@ export const LIBRARY_ENTRIES: Record<
           },
           {
             "atSec": 828,
+            "title": "Sources"
+          }
+        ]
+      }
+    }
+  },
+  "random-shuffle": {
+    "cpp": {
+      "short": {
+        "durationSec": 585,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "C++ random & shuffle"
+          },
+          {
+            "atSec": 36,
+            "title": "Imports and constructions"
+          },
+          {
+            "atSec": 76,
+            "title": "Seeding and reproducibility"
+          },
+          {
+            "atSec": 114,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 153,
+            "title": "Shuffle and sample"
+          },
+          {
+            "atSec": 197,
+            "title": "Internals: Mersenne Twister"
+          },
+          {
+            "atSec": 233,
+            "title": "Internals: libstdc++"
+          },
+          {
+            "atSec": 269,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 324,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 373,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 421,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 475,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 509,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 546,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 885,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "C++ random & shuffle"
+          },
+          {
+            "atSec": 38,
+            "title": "Imports and constructions"
+          },
+          {
+            "atSec": 75,
+            "title": "Engines"
+          },
+          {
+            "atSec": 120,
+            "title": "Seeding and reproducibility"
+          },
+          {
+            "atSec": 157,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 198,
+            "title": "Shuffle and sample"
+          },
+          {
+            "atSec": 239,
+            "title": "Distributions"
+          },
+          {
+            "atSec": 282,
+            "title": "Internals: Mersenne Twister"
+          },
+          {
+            "atSec": 326,
+            "title": "Internals: libstdc++"
+          },
+          {
+            "atSec": 367,
+            "title": "Modulo bias"
+          },
+          {
+            "atSec": 415,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 468,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 516,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 564,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 618,
+            "title": "Security and threading"
+          },
+          {
+            "atSec": 658,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 701,
+            "title": "Worked: sample k"
+          },
+          {
+            "atSec": 740,
+            "title": "Decision guide"
+          },
+          {
+            "atSec": 784,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 845,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "java": {
+      "short": {
+        "durationSec": 582,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Java random & shuffle"
+          },
+          {
+            "atSec": 42,
+            "title": "Imports and constructions"
+          },
+          {
+            "atSec": 82,
+            "title": "Seeding and reproducibility"
+          },
+          {
+            "atSec": 122,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 163,
+            "title": "Collections.shuffle"
+          },
+          {
+            "atSec": 206,
+            "title": "Internals: 48-bit LCG"
+          },
+          {
+            "atSec": 240,
+            "title": "Internals: rejection in nextInt"
+          },
+          {
+            "atSec": 273,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 324,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 371,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 416,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 471,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 504,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 542,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 885,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Java random & shuffle"
+          },
+          {
+            "atSec": 51,
+            "title": "Imports and constructions"
+          },
+          {
+            "atSec": 89,
+            "title": "Choosing a generator"
+          },
+          {
+            "atSec": 129,
+            "title": "Seeding and reproducibility"
+          },
+          {
+            "atSec": 170,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 212,
+            "title": "Collections.shuffle"
+          },
+          {
+            "atSec": 256,
+            "title": "Streams and other calls"
+          },
+          {
+            "atSec": 296,
+            "title": "Internals: 48-bit LCG"
+          },
+          {
+            "atSec": 334,
+            "title": "Internals: rejection in nextInt"
+          },
+          {
+            "atSec": 376,
+            "title": "Modulo bias"
+          },
+          {
+            "atSec": 429,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 482,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 529,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 575,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 632,
+            "title": "Security and threading"
+          },
+          {
+            "atSec": 671,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 713,
+            "title": "Worked: sample k"
+          },
+          {
+            "atSec": 750,
+            "title": "Decision guide"
+          },
+          {
+            "atSec": 786,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 847,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "python": {
+      "short": {
+        "durationSec": 582,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Python random & shuffle"
+          },
+          {
+            "atSec": 39,
+            "title": "Imports and constructions"
+          },
+          {
+            "atSec": 77,
+            "title": "Seeding and reproducibility"
+          },
+          {
+            "atSec": 120,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 162,
+            "title": "Shuffle, sample, choices"
+          },
+          {
+            "atSec": 207,
+            "title": "Internals: Mersenne Twister"
+          },
+          {
+            "atSec": 238,
+            "title": "Internals: CPython loop"
+          },
+          {
+            "atSec": 272,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 322,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 371,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 418,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 471,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 502,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 543,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 888,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Python random & shuffle"
+          },
+          {
+            "atSec": 37,
+            "title": "Imports and constructions"
+          },
+          {
+            "atSec": 77,
+            "title": "Seeding and reproducibility"
+          },
+          {
+            "atSec": 118,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 161,
+            "title": "Shuffle, sample, choices"
+          },
+          {
+            "atSec": 203,
+            "title": "Choices and weights"
+          },
+          {
+            "atSec": 241,
+            "title": "Sample in detail"
+          },
+          {
+            "atSec": 282,
+            "title": "Real-valued distributions"
+          },
+          {
+            "atSec": 324,
+            "title": "Internals: Mersenne Twister"
+          },
+          {
+            "atSec": 366,
+            "title": "Internals: CPython loop"
+          },
+          {
+            "atSec": 406,
+            "title": "Modulo bias"
+          },
+          {
+            "atSec": 457,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 509,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 555,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 601,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 656,
+            "title": "Security and state"
+          },
+          {
+            "atSec": 692,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 732,
+            "title": "Worked: raffle draw"
+          },
+          {
+            "atSec": 768,
+            "title": "Decision guide"
+          },
+          {
+            "atSec": 808,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 850,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "go": {
+      "short": {
+        "durationSec": 562,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Go random & shuffle"
+          },
+          {
+            "atSec": 40,
+            "title": "Imports and constructions"
+          },
+          {
+            "atSec": 80,
+            "title": "Seeding history"
+          },
+          {
+            "atSec": 120,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 161,
+            "title": "Shuffle and Perm"
+          },
+          {
+            "atSec": 198,
+            "title": "Internals: PCG and ChaCha8"
+          },
+          {
+            "atSec": 229,
+            "title": "Internals: bounded mapping"
+          },
+          {
+            "atSec": 254,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 304,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 357,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 403,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 453,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 488,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 525,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 888,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Go random & shuffle"
+          },
+          {
+            "atSec": 40,
+            "title": "Imports and constructions"
+          },
+          {
+            "atSec": 80,
+            "title": "Seeding history"
+          },
+          {
+            "atSec": 121,
+            "title": "v1 versus v2"
+          },
+          {
+            "atSec": 163,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 204,
+            "title": "Shuffle and Perm"
+          },
+          {
+            "atSec": 241,
+            "title": "Perm in detail"
+          },
+          {
+            "atSec": 280,
+            "title": "Other calls"
+          },
+          {
+            "atSec": 322,
+            "title": "Internals: PCG and ChaCha8"
+          },
+          {
+            "atSec": 363,
+            "title": "Internals: bounded mapping"
+          },
+          {
+            "atSec": 401,
+            "title": "Modulo bias"
+          },
+          {
+            "atSec": 450,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 500,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 552,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 599,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 648,
+            "title": "Security and concurrency"
+          },
+          {
+            "atSec": 691,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 732,
+            "title": "Worked: sample k"
+          },
+          {
+            "atSec": 769,
+            "title": "Decision guide"
+          },
+          {
+            "atSec": 807,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 849,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "javascript": {
+      "short": {
+        "durationSec": 597,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "JavaScript random & shuffle"
+          },
+          {
+            "atSec": 42,
+            "title": "Surface and constructions"
+          },
+          {
+            "atSec": 83,
+            "title": "Seeding: there is none"
+          },
+          {
+            "atSec": 125,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 165,
+            "title": "Hand-rolled shuffle"
+          },
+          {
+            "atSec": 204,
+            "title": "Internals: spec versus engine"
+          },
+          {
+            "atSec": 248,
+            "title": "crypto.getRandomValues"
+          },
+          {
+            "atSec": 279,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 332,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 382,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 429,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 487,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 521,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 559,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 911,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "JavaScript random & shuffle"
+          },
+          {
+            "atSec": 42,
+            "title": "Surface and constructions"
+          },
+          {
+            "atSec": 81,
+            "title": "Seeding: there is none"
+          },
+          {
+            "atSec": 123,
+            "title": "Seeded PRNGs by hand"
+          },
+          {
+            "atSec": 161,
+            "title": "Bounded integers"
+          },
+          {
+            "atSec": 202,
+            "title": "Float granularity"
+          },
+          {
+            "atSec": 243,
+            "title": "Hand-rolled shuffle"
+          },
+          {
+            "atSec": 282,
+            "title": "Sampling without a library"
+          },
+          {
+            "atSec": 319,
+            "title": "Internals: spec versus engine"
+          },
+          {
+            "atSec": 366,
+            "title": "crypto.getRandomValues"
+          },
+          {
+            "atSec": 407,
+            "title": "Security boundary"
+          },
+          {
+            "atSec": 449,
+            "title": "Modulo bias"
+          },
+          {
+            "atSec": 504,
+            "title": "Worked: Fisher-Yates"
+          },
+          {
+            "atSec": 558,
+            "title": "Worked: reservoir sampling"
+          },
+          {
+            "atSec": 607,
+            "title": "Worked: random pivot"
+          },
+          {
+            "atSec": 653,
+            "title": "Pitfall: sort-by-random"
+          },
+          {
+            "atSec": 710,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 750,
+            "title": "Worked: sample k"
+          },
+          {
+            "atSec": 790,
+            "title": "Decision guide"
+          },
+          {
+            "atSec": 830,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 873,
             "title": "Sources"
           }
         ]
