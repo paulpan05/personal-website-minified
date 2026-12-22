@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation'
 import { useState } from 'react'
 import SiteNav from '@/components/SiteNav/SiteNav'
 import SiteFooter from '@/components/SiteFooter/SiteFooter'
-import type { ParentSite } from '@/lib/study/hosts'
+import type { MainSite, ParentSite } from '@/lib/study/hosts'
 
 const STUDY_LINKS = [
   { label: 'System Design', href: '/system-design' },
@@ -115,19 +115,29 @@ function StudyFooter({ parentSite }: { parentSite: ParentSite }) {
 export default function SiteChrome({
   studyHost,
   parentSite,
+  mainSite,
   children,
 }: {
   studyHost: boolean
   parentSite: ParentSite
+  mainSite: MainSite
   children: React.ReactNode
 }) {
   const pathname = usePathname()
   const study = studyHost || isStudyRoute(pathname)
   return (
     <>
-      {study ? <StudyNav parentSite={parentSite} /> : <SiteNav />}
+      {study ? (
+        <StudyNav parentSite={parentSite} />
+      ) : (
+        <SiteNav studyHref={mainSite.studyHref} />
+      )}
       {children}
-      {study ? <StudyFooter parentSite={parentSite} /> : <SiteFooter />}
+      {study ? (
+        <StudyFooter parentSite={parentSite} />
+      ) : (
+        <SiteFooter studyHref={mainSite.studyHref} />
+      )}
     </>
   )
 }

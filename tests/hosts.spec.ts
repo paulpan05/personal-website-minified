@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 import {
 	isStudyHost,
+	mainSiteForHost,
 	isStudyServingHost,
 	parentSiteForStudyHost,
 	studyHostForMainHost,
@@ -28,6 +29,17 @@ test("host mapping", () => {
 	});
 	expect(parentSiteForStudyHost("localhost:3100").label).toBe("paulpan.net");
 	expect(parentSiteForStudyHost("feat-x.workers.dev").label).toBe("paulpan.net");
+	expect(mainSiteForHost("paulpan.net")).toEqual({
+		domain: "paulpan.net",
+		studyHref: "https://study.paulpan.net",
+	});
+	expect(mainSiteForHost("panpaul.com")).toEqual({
+		domain: "panpaul.com",
+		studyHref: "https://study.panpaul.com",
+	});
+	expect(mainSiteForHost("www.panpaul.com").domain).toBe("panpaul.com");
+	expect(mainSiteForHost("localhost:3100").domain).toBe("paulpan.net");
+	expect(mainSiteForHost("feat-x.workers.dev").domain).toBe("paulpan.net");
 });
 
 test("study subdomains serve the hub natively at the root", async ({
@@ -115,6 +127,18 @@ test("study hosts get Study Hub chrome, main hosts personal chrome", async ({
 		expect(home, host).toContain('aria-label="Site"');
 		expect(home, host).toContain("Experience");
 		expect(home, host).not.toContain('aria-label="Study"');
+		// Section anchors relative (stay on served domain), Study link
+		// host-derived, header + footer.
+		for (const hash of ["about", "experience", "projects", "contact"]) {
+			expect(home.split(`href="/#${hash}"`).length - 1, host).toBeGreaterThanOrEqual(2);
+		}
+		expect(home.split(`href="https://study.${host}"`).length - 1, host).toBeGreaterThanOrEqual(2);
+		const otherStudy =
+			host === "paulpan.net" ? "study.panpaul.com" : "study.paulpan.net";
+		expect(home, host).not.toContain(otherStudy);
+		expect(home, host).not.toContain(`href="https://${host}/#`);
+		// Single canonical domain on both hosts (SEO consolidation).
+		expect(home, host).toContain('rel="canonical" href="https://paulpan.net"');
 	}
 	// Localhost/preview: study routes still get study chrome.
 	const local = await (await request.get(`${ORIGIN}/dsa`)).text();

@@ -3,22 +3,25 @@ import Link from 'next/link'
 import { repoLink } from '@/data/paragraphs'
 import { ProfileIconLinks, NewEmail } from '@/data/infos'
 
-const SECTION_LINKS = [
-  { label: 'About', href: 'https://paulpan.net/#about' },
-  { label: 'Experience', href: 'https://paulpan.net/#experience' },
-  { label: 'Projects', href: 'https://paulpan.net/#projects' },
-  { label: 'Study', href: 'https://study.paulpan.net' },
-  { label: 'Contact', href: 'https://paulpan.net/#contact' },
-]
+// Relative anchors stay on the served main domain; Study is host-derived.
+function sectionLinks(studyHref: string) {
+  return [
+    { label: 'About', href: '/#about' },
+    { label: 'Experience', href: '/#experience' },
+    { label: 'Projects', href: '/#projects' },
+    { label: 'Study', href: studyHref },
+    { label: 'Contact', href: '/#contact' },
+  ]
+}
 
-export default function SiteFooter() {
+export default function SiteFooter({ studyHref }: { studyHref: string }) {
   return (
     <footer className="site-footer">
       <Link href="/" className="site-wordmark" aria-label="Home">
         ~/paulpan
       </Link>
       <nav className="site-links" aria-label="Footer">
-        {SECTION_LINKS.map((link) => (
+        {sectionLinks(studyHref).map((link) => (
           <Link key={link.href} href={link.href}>
             {link.label}
           </Link>
