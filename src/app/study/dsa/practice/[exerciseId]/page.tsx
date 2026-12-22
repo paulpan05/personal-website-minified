@@ -34,6 +34,7 @@ export default async function DsaProblemPage({
   const unit = DSA_UNITS.find((u) => u.id === exercise.unitId)
   return (
     <StudyGate
+      backHref="/study"
       title="Data Structures & Algorithms"
       intro={
         <p>

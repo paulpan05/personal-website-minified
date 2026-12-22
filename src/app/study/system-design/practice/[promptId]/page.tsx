@@ -33,6 +33,7 @@ export default async function SystemDesignProblemPage({
   if (!prompt) notFound()
   return (
     <StudyGate
+      backHref="/study"
       title="System Design Study"
       intro={
         <p>

@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 export default function LibraryStudyPage() {
   return (
     <StudyGate
+      backHref="/study"
       title="Language Library"
       intro={
         <p>

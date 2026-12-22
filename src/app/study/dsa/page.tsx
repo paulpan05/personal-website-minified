@@ -15,6 +15,7 @@ export const metadata: Metadata = {
 export default function DsaStudyPage() {
   return (
     <StudyGate
+      backHref="/study"
       title="Data Structures & Algorithms"
       intro={
         <p>

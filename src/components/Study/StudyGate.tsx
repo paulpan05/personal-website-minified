@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import Link from 'next/link'
 import { headers } from 'next/headers'
 import { requireAccess } from '@/lib/study/access'
 
@@ -10,17 +11,28 @@ import { requireAccess } from '@/lib/study/access'
 export default async function StudyGate({
   title,
   intro,
+  backHref,
+  backLabel = 'Study',
   children,
 }: {
   title: string
   intro: ReactNode
+  /** Back link shown above the title (section pages -> /study hub). */
+  backHref?: string
+  backLabel?: string
   children: ReactNode
 }) {
+  const back = backHref ? (
+    <Link className="study-back" href={backHref}>
+      ← {backLabel}
+    </Link>
+  ) : null
   const access = await requireAccess(await headers())
   if (!access.ok) {
     return (
       <main className="study-page">
         <header className="study-header">
+          {back}
           <h1>{title}</h1>
         </header>
         <p className="study-notice">
@@ -35,6 +47,7 @@ export default async function StudyGate({
   return (
     <main className="study-page">
       <header className="study-header">
+        {back}
         <h1>{title}</h1>
         {intro}
       </header>

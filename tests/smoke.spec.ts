@@ -100,3 +100,19 @@ test("study hub is private without Access", async ({ request, baseURL, page }) =
 	await page.goto("/study");
 	await expect(page.getByRole("link", { name: "Study" }).first()).toBeVisible();
 });
+
+test("section pages link back to the study hub", async ({ request, baseURL }) => {
+	for (const route of [
+		"/study/system-design",
+		"/study/dsa",
+		"/study/library",
+		"/study/dsa/practice/dsa-ex-doubling-ledger",
+		"/study/system-design/practice/pastebin",
+	]) {
+		const html = await (await request.get(`${baseURL}${route}`)).text();
+		expect(html, route).toContain('class="study-back" href="/study"');
+		expect(html, route).toContain("←");
+	}
+	const hub = await (await request.get(`${baseURL}/study`)).text();
+	expect(hub).not.toContain('class="study-back"');
+});
