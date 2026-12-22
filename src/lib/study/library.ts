@@ -2345,6 +2345,808 @@ export const LIBRARY_ENTRIES: Record<
       }
     }
   },
+  "fast-io-parsing": {
+    "cpp": {
+      "short": {
+        "durationSec": 558,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "C++ fast I/O"
+          },
+          {
+            "atSec": 34,
+            "title": "Imports and setup"
+          },
+          {
+            "atSec": 73,
+            "title": "sync_with_stdio"
+          },
+          {
+            "atSec": 112,
+            "title": "cin.tie"
+          },
+          {
+            "atSec": 147,
+            "title": "scanf / printf"
+          },
+          {
+            "atSec": 192,
+            "title": "Hand-rolled scanner"
+          },
+          {
+            "atSec": 231,
+            "title": "Calls"
+          },
+          {
+            "atSec": 269,
+            "title": "Output"
+          },
+          {
+            "atSec": 307,
+            "title": "Internals: buffering layers"
+          },
+          {
+            "atSec": 351,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 386,
+            "title": "Worked: EOF and grid"
+          },
+          {
+            "atSec": 427,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 479,
+            "title": "Guarantees and pitfalls"
+          },
+          {
+            "atSec": 518,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 949,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "C++ fast I/O"
+          },
+          {
+            "atSec": 43,
+            "title": "Imports"
+          },
+          {
+            "atSec": 85,
+            "title": "Judge model"
+          },
+          {
+            "atSec": 123,
+            "title": "sync_with_stdio"
+          },
+          {
+            "atSec": 169,
+            "title": "cin.tie"
+          },
+          {
+            "atSec": 208,
+            "title": "cin calls and state"
+          },
+          {
+            "atSec": 249,
+            "title": "scanf / printf"
+          },
+          {
+            "atSec": 291,
+            "title": "Hand-rolled scanner"
+          },
+          {
+            "atSec": 336,
+            "title": "Parsing conversions"
+          },
+          {
+            "atSec": 377,
+            "title": "Buffering layers"
+          },
+          {
+            "atSec": 416,
+            "title": "Output and flush"
+          },
+          {
+            "atSec": 452,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 491,
+            "title": "Worked: until EOF"
+          },
+          {
+            "atSec": 529,
+            "title": "Worked: grid"
+          },
+          {
+            "atSec": 570,
+            "title": "Many lines out"
+          },
+          {
+            "atSec": 607,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 648,
+            "title": "When not to do this"
+          },
+          {
+            "atSec": 686,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 723,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 775,
+            "title": "Testing the template"
+          },
+          {
+            "atSec": 822,
+            "title": "Cost accounting"
+          },
+          {
+            "atSec": 873,
+            "title": "Decision"
+          },
+          {
+            "atSec": 908,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "java": {
+      "short": {
+        "durationSec": 567,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Java fast I/O"
+          },
+          {
+            "atSec": 33,
+            "title": "Imports"
+          },
+          {
+            "atSec": 72,
+            "title": "Scanner"
+          },
+          {
+            "atSec": 114,
+            "title": "BufferedReader + StringTokenizer"
+          },
+          {
+            "atSec": 157,
+            "title": "FastReader"
+          },
+          {
+            "atSec": 197,
+            "title": "Calls"
+          },
+          {
+            "atSec": 237,
+            "title": "Output"
+          },
+          {
+            "atSec": 279,
+            "title": "Internals: layers"
+          },
+          {
+            "atSec": 320,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 360,
+            "title": "Worked: EOF and grid"
+          },
+          {
+            "atSec": 397,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 442,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 491,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 530,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 972,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Java fast I/O"
+          },
+          {
+            "atSec": 38,
+            "title": "Imports"
+          },
+          {
+            "atSec": 81,
+            "title": "Judge model"
+          },
+          {
+            "atSec": 118,
+            "title": "Scanner"
+          },
+          {
+            "atSec": 159,
+            "title": "BufferedReader"
+          },
+          {
+            "atSec": 203,
+            "title": "StringTokenizer and parsing"
+          },
+          {
+            "atSec": 251,
+            "title": "FastReader"
+          },
+          {
+            "atSec": 293,
+            "title": "Calls"
+          },
+          {
+            "atSec": 334,
+            "title": "Output"
+          },
+          {
+            "atSec": 376,
+            "title": "Internals: layers"
+          },
+          {
+            "atSec": 420,
+            "title": "Conversion costs"
+          },
+          {
+            "atSec": 461,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 499,
+            "title": "Worked: until EOF"
+          },
+          {
+            "atSec": 538,
+            "title": "Worked: grid"
+          },
+          {
+            "atSec": 577,
+            "title": "Many lines out"
+          },
+          {
+            "atSec": 617,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 660,
+            "title": "Decision"
+          },
+          {
+            "atSec": 694,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 735,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 782,
+            "title": "Testing the template"
+          },
+          {
+            "atSec": 826,
+            "title": "Cost accounting"
+          },
+          {
+            "atSec": 872,
+            "title": "Versions and legacy"
+          },
+          {
+            "atSec": 911,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "python": {
+      "short": {
+        "durationSec": 552,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Python fast I/O"
+          },
+          {
+            "atSec": 36,
+            "title": "Imports"
+          },
+          {
+            "atSec": 76,
+            "title": "Whole-input read"
+          },
+          {
+            "atSec": 114,
+            "title": "Parsing with map"
+          },
+          {
+            "atSec": 155,
+            "title": "Line-based alternative"
+          },
+          {
+            "atSec": 194,
+            "title": "Calls"
+          },
+          {
+            "atSec": 232,
+            "title": "Output"
+          },
+          {
+            "atSec": 272,
+            "title": "Internals: layers"
+          },
+          {
+            "atSec": 312,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 348,
+            "title": "Worked: EOF and grid"
+          },
+          {
+            "atSec": 387,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 429,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 480,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 516,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 931,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Python fast I/O"
+          },
+          {
+            "atSec": 34,
+            "title": "Imports"
+          },
+          {
+            "atSec": 74,
+            "title": "Judge model"
+          },
+          {
+            "atSec": 114,
+            "title": "Whole-input read"
+          },
+          {
+            "atSec": 157,
+            "title": "Parsing conversions"
+          },
+          {
+            "atSec": 200,
+            "title": "Line-based reading"
+          },
+          {
+            "atSec": 244,
+            "title": "Calls"
+          },
+          {
+            "atSec": 287,
+            "title": "Output"
+          },
+          {
+            "atSec": 325,
+            "title": "Internals: stream layers"
+          },
+          {
+            "atSec": 370,
+            "title": "Conversion internals"
+          },
+          {
+            "atSec": 414,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 452,
+            "title": "Worked: until EOF"
+          },
+          {
+            "atSec": 492,
+            "title": "Worked: grid"
+          },
+          {
+            "atSec": 533,
+            "title": "Many lines out"
+          },
+          {
+            "atSec": 569,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 607,
+            "title": "Decision"
+          },
+          {
+            "atSec": 640,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 676,
+            "title": "Versions"
+          },
+          {
+            "atSec": 718,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 769,
+            "title": "Testing the template"
+          },
+          {
+            "atSec": 812,
+            "title": "Cost accounting"
+          },
+          {
+            "atSec": 856,
+            "title": "Memory trade"
+          },
+          {
+            "atSec": 894,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "go": {
+      "short": {
+        "durationSec": 557,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Go fast I/O"
+          },
+          {
+            "atSec": 35,
+            "title": "Imports"
+          },
+          {
+            "atSec": 70,
+            "title": "bufio.Scanner"
+          },
+          {
+            "atSec": 113,
+            "title": "Reader and whole input"
+          },
+          {
+            "atSec": 152,
+            "title": "fmt.Scan"
+          },
+          {
+            "atSec": 193,
+            "title": "Calls"
+          },
+          {
+            "atSec": 239,
+            "title": "Output"
+          },
+          {
+            "atSec": 275,
+            "title": "Internals: buffering"
+          },
+          {
+            "atSec": 316,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 358,
+            "title": "Worked: EOF and grid"
+          },
+          {
+            "atSec": 397,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 438,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 484,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 523,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 955,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Go fast I/O"
+          },
+          {
+            "atSec": 36,
+            "title": "Imports"
+          },
+          {
+            "atSec": 76,
+            "title": "Judge model"
+          },
+          {
+            "atSec": 113,
+            "title": "bufio.Scanner"
+          },
+          {
+            "atSec": 159,
+            "title": "bufio.Reader"
+          },
+          {
+            "atSec": 203,
+            "title": "Whole input + Fields"
+          },
+          {
+            "atSec": 244,
+            "title": "fmt.Scan family"
+          },
+          {
+            "atSec": 290,
+            "title": "strconv conversion"
+          },
+          {
+            "atSec": 334,
+            "title": "Output"
+          },
+          {
+            "atSec": 375,
+            "title": "Internals: buffers"
+          },
+          {
+            "atSec": 417,
+            "title": "Conversion costs"
+          },
+          {
+            "atSec": 458,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 496,
+            "title": "Worked: until EOF"
+          },
+          {
+            "atSec": 536,
+            "title": "Worked: grid"
+          },
+          {
+            "atSec": 573,
+            "title": "Many lines out"
+          },
+          {
+            "atSec": 609,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 647,
+            "title": "Decision"
+          },
+          {
+            "atSec": 681,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 720,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 768,
+            "title": "Testing the template"
+          },
+          {
+            "atSec": 811,
+            "title": "Cost accounting"
+          },
+          {
+            "atSec": 854,
+            "title": "Versions"
+          },
+          {
+            "atSec": 888,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "javascript": {
+      "short": {
+        "durationSec": 554,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "JavaScript fast I/O"
+          },
+          {
+            "atSec": 35,
+            "title": "Imports"
+          },
+          {
+            "atSec": 76,
+            "title": "Whole-input read"
+          },
+          {
+            "atSec": 113,
+            "title": "Parsing conversions"
+          },
+          {
+            "atSec": 157,
+            "title": "readline streaming"
+          },
+          {
+            "atSec": 194,
+            "title": "Calls"
+          },
+          {
+            "atSec": 231,
+            "title": "Output"
+          },
+          {
+            "atSec": 266,
+            "title": "Internals: layers"
+          },
+          {
+            "atSec": 314,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 353,
+            "title": "Worked: EOF and grid"
+          },
+          {
+            "atSec": 393,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 431,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 480,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 517,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 970,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "JavaScript fast I/O"
+          },
+          {
+            "atSec": 36,
+            "title": "Imports"
+          },
+          {
+            "atSec": 78,
+            "title": "Judge model"
+          },
+          {
+            "atSec": 117,
+            "title": "Whole-input read"
+          },
+          {
+            "atSec": 162,
+            "title": "Parsing conversions"
+          },
+          {
+            "atSec": 210,
+            "title": "readline and stdin streams"
+          },
+          {
+            "atSec": 250,
+            "title": "Calls"
+          },
+          {
+            "atSec": 293,
+            "title": "Output"
+          },
+          {
+            "atSec": 336,
+            "title": "Internals: strings and streams"
+          },
+          {
+            "atSec": 380,
+            "title": "Byte-level parsing"
+          },
+          {
+            "atSec": 420,
+            "title": "Worked: n + array"
+          },
+          {
+            "atSec": 460,
+            "title": "Worked: until EOF"
+          },
+          {
+            "atSec": 497,
+            "title": "Worked: grid"
+          },
+          {
+            "atSec": 538,
+            "title": "Many lines out"
+          },
+          {
+            "atSec": 575,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 617,
+            "title": "Decision"
+          },
+          {
+            "atSec": 651,
+            "title": "Guarantees"
+          },
+          {
+            "atSec": 690,
+            "title": "Versions"
+          },
+          {
+            "atSec": 730,
+            "title": "Error handling"
+          },
+          {
+            "atSec": 779,
+            "title": "Testing the template"
+          },
+          {
+            "atSec": 824,
+            "title": "Cost accounting"
+          },
+          {
+            "atSec": 873,
+            "title": "Memory trade"
+          },
+          {
+            "atSec": 909,
+            "title": "Sources"
+          }
+        ]
+      }
+    }
+  },
   "graph-helpers": {
     "cpp": {
       "short": {
@@ -4605,6 +5407,788 @@ export const LIBRARY_ENTRIES: Record<
           },
           {
             "atSec": 800,
+            "title": "Sources"
+          }
+        ]
+      }
+    }
+  },
+  "iteration-combinators": {
+    "cpp": {
+      "short": {
+        "durationSec": 514,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "C++ ranges"
+          },
+          {
+            "atSec": 39,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 80,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 122,
+            "title": "Laziness"
+          },
+          {
+            "atSec": 162,
+            "title": "Calls"
+          },
+          {
+            "atSec": 199,
+            "title": "Worked example: permutations"
+          },
+          {
+            "atSec": 238,
+            "title": "Worked example: sliding window"
+          },
+          {
+            "atSec": 279,
+            "title": "Worked examples: product, group"
+          },
+          {
+            "atSec": 321,
+            "title": "Internals"
+          },
+          {
+            "atSec": 367,
+            "title": "Iterator invalidation"
+          },
+          {
+            "atSec": 409,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 449,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 477,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 893,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "C++ ranges"
+          },
+          {
+            "atSec": 37,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 76,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 116,
+            "title": "Laziness"
+          },
+          {
+            "atSec": 154,
+            "title": "Calls"
+          },
+          {
+            "atSec": 190,
+            "title": "Worked example: permutations"
+          },
+          {
+            "atSec": 228,
+            "title": "Worked example: sliding window"
+          },
+          {
+            "atSec": 268,
+            "title": "Worked examples: product, group"
+          },
+          {
+            "atSec": 311,
+            "title": "Internals"
+          },
+          {
+            "atSec": 355,
+            "title": "Iterator invalidation"
+          },
+          {
+            "atSec": 397,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 438,
+            "title": "Deep: filter cost"
+          },
+          {
+            "atSec": 478,
+            "title": "Deep: ref vs owning"
+          },
+          {
+            "atSec": 513,
+            "title": "Deep: reduce vs accumulate"
+          },
+          {
+            "atSec": 554,
+            "title": "Deep: cartesian view"
+          },
+          {
+            "atSec": 591,
+            "title": "Deep: zip and enumerate"
+          },
+          {
+            "atSec": 626,
+            "title": "Deep: allocation costs"
+          },
+          {
+            "atSec": 670,
+            "title": "Deep: permutation cost"
+          },
+          {
+            "atSec": 706,
+            "title": "Deep: group-by strategies"
+          },
+          {
+            "atSec": 749,
+            "title": "Deep: chunk and slide views"
+          },
+          {
+            "atSec": 788,
+            "title": "Deep: decision guide"
+          },
+          {
+            "atSec": 828,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 856,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "java": {
+      "short": {
+        "durationSec": 517,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Java streams"
+          },
+          {
+            "atSec": 44,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 84,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 125,
+            "title": "Laziness and one-shot"
+          },
+          {
+            "atSec": 165,
+            "title": "Calls"
+          },
+          {
+            "atSec": 205,
+            "title": "Collectors"
+          },
+          {
+            "atSec": 245,
+            "title": "Worked examples"
+          },
+          {
+            "atSec": 282,
+            "title": "Iterator and Iterable"
+          },
+          {
+            "atSec": 325,
+            "title": "Internals"
+          },
+          {
+            "atSec": 370,
+            "title": "Parallel caution"
+          },
+          {
+            "atSec": 412,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 454,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 479,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 926,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Java streams"
+          },
+          {
+            "atSec": 44,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 82,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 121,
+            "title": "Laziness and one-shot"
+          },
+          {
+            "atSec": 160,
+            "title": "Calls"
+          },
+          {
+            "atSec": 200,
+            "title": "Collectors"
+          },
+          {
+            "atSec": 241,
+            "title": "Worked examples"
+          },
+          {
+            "atSec": 284,
+            "title": "Iterator and Iterable"
+          },
+          {
+            "atSec": 330,
+            "title": "Internals"
+          },
+          {
+            "atSec": 374,
+            "title": "Parallel caution"
+          },
+          {
+            "atSec": 416,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 456,
+            "title": "Deep: spliterators"
+          },
+          {
+            "atSec": 498,
+            "title": "Deep: reduce algebra"
+          },
+          {
+            "atSec": 537,
+            "title": "Deep: sliding window"
+          },
+          {
+            "atSec": 570,
+            "title": "Deep: permutations by hand"
+          },
+          {
+            "atSec": 614,
+            "title": "Deep: encounter order"
+          },
+          {
+            "atSec": 653,
+            "title": "Deep: allocation costs"
+          },
+          {
+            "atSec": 696,
+            "title": "Deep: closing streams"
+          },
+          {
+            "atSec": 735,
+            "title": "Deep: custom Iterable"
+          },
+          {
+            "atSec": 778,
+            "title": "Deep: gatherers note"
+          },
+          {
+            "atSec": 820,
+            "title": "Deep: decision guide"
+          },
+          {
+            "atSec": 860,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 887,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "python": {
+      "short": {
+        "durationSec": 529,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Python itertools"
+          },
+          {
+            "atSec": 40,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 79,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 123,
+            "title": "Laziness and memory"
+          },
+          {
+            "atSec": 166,
+            "title": "Calls"
+          },
+          {
+            "atSec": 208,
+            "title": "Worked examples"
+          },
+          {
+            "atSec": 247,
+            "title": "Groupby discipline"
+          },
+          {
+            "atSec": 290,
+            "title": "Generators"
+          },
+          {
+            "atSec": 331,
+            "title": "Internals"
+          },
+          {
+            "atSec": 378,
+            "title": "Enumerate and zip"
+          },
+          {
+            "atSec": 417,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 462,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 490,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 928,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Python itertools"
+          },
+          {
+            "atSec": 40,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 80,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 124,
+            "title": "Laziness and memory"
+          },
+          {
+            "atSec": 169,
+            "title": "Calls"
+          },
+          {
+            "atSec": 212,
+            "title": "Worked examples"
+          },
+          {
+            "atSec": 251,
+            "title": "Groupby discipline"
+          },
+          {
+            "atSec": 295,
+            "title": "Generators"
+          },
+          {
+            "atSec": 336,
+            "title": "Internals"
+          },
+          {
+            "atSec": 382,
+            "title": "Enumerate and zip"
+          },
+          {
+            "atSec": 421,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 468,
+            "title": "Deep: counting outputs"
+          },
+          {
+            "atSec": 507,
+            "title": "Deep: accumulate functions"
+          },
+          {
+            "atSec": 544,
+            "title": "Deep: islice and infinite"
+          },
+          {
+            "atSec": 581,
+            "title": "Deep: tee buffering"
+          },
+          {
+            "atSec": 617,
+            "title": "Deep: custom combinator"
+          },
+          {
+            "atSec": 656,
+            "title": "Deep: allocation costs"
+          },
+          {
+            "atSec": 700,
+            "title": "Deep: zip strict timing"
+          },
+          {
+            "atSec": 740,
+            "title": "Deep: Counter vs groupby"
+          },
+          {
+            "atSec": 778,
+            "title": "Deep: batched and pairwise"
+          },
+          {
+            "atSec": 819,
+            "title": "Deep: decision guide"
+          },
+          {
+            "atSec": 861,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 889,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "go": {
+      "short": {
+        "durationSec": 496,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Go iterators"
+          },
+          {
+            "atSec": 36,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 74,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 115,
+            "title": "The yield contract"
+          },
+          {
+            "atSec": 156,
+            "title": "Calls"
+          },
+          {
+            "atSec": 197,
+            "title": "Worked examples"
+          },
+          {
+            "atSec": 238,
+            "title": "Pull conversion"
+          },
+          {
+            "atSec": 275,
+            "title": "Writing adapters"
+          },
+          {
+            "atSec": 312,
+            "title": "Internals"
+          },
+          {
+            "atSec": 354,
+            "title": "Mutation and order"
+          },
+          {
+            "atSec": 393,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 432,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 459,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 884,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "Go iterators"
+          },
+          {
+            "atSec": 37,
+            "title": "Imports and versions"
+          },
+          {
+            "atSec": 76,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 116,
+            "title": "The yield contract"
+          },
+          {
+            "atSec": 157,
+            "title": "Calls"
+          },
+          {
+            "atSec": 198,
+            "title": "Worked examples"
+          },
+          {
+            "atSec": 238,
+            "title": "Pull conversion"
+          },
+          {
+            "atSec": 276,
+            "title": "Writing adapters"
+          },
+          {
+            "atSec": 313,
+            "title": "Internals"
+          },
+          {
+            "atSec": 355,
+            "title": "Mutation and order"
+          },
+          {
+            "atSec": 398,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 440,
+            "title": "Deep: zip via Pull"
+          },
+          {
+            "atSec": 474,
+            "title": "Deep: sliding window"
+          },
+          {
+            "atSec": 509,
+            "title": "Deep: permutations by hand"
+          },
+          {
+            "atSec": 549,
+            "title": "Deep: cartesian product"
+          },
+          {
+            "atSec": 583,
+            "title": "Deep: error handling"
+          },
+          {
+            "atSec": 624,
+            "title": "Deep: allocation costs"
+          },
+          {
+            "atSec": 663,
+            "title": "Deep: naming conventions"
+          },
+          {
+            "atSec": 702,
+            "title": "Deep: sequence or loop"
+          },
+          {
+            "atSec": 736,
+            "title": "Deep: chunk and windows"
+          },
+          {
+            "atSec": 774,
+            "title": "Deep: decision guide"
+          },
+          {
+            "atSec": 817,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 846,
+            "title": "Sources"
+          }
+        ]
+      }
+    },
+    "javascript": {
+      "short": {
+        "durationSec": 508,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "JavaScript iterators"
+          },
+          {
+            "atSec": 37,
+            "title": "No imports; version floors"
+          },
+          {
+            "atSec": 75,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 114,
+            "title": "Eager arrays vs lazy helpers"
+          },
+          {
+            "atSec": 151,
+            "title": "Calls"
+          },
+          {
+            "atSec": 195,
+            "title": "Worked examples"
+          },
+          {
+            "atSec": 239,
+            "title": "Generators in depth"
+          },
+          {
+            "atSec": 280,
+            "title": "Grouping options"
+          },
+          {
+            "atSec": 317,
+            "title": "Internals"
+          },
+          {
+            "atSec": 361,
+            "title": "Mutation during iteration"
+          },
+          {
+            "atSec": 400,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 440,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 471,
+            "title": "Sources"
+          }
+        ]
+      },
+      "deep": {
+        "durationSec": 897,
+        "chapters": [
+          {
+            "atSec": 0,
+            "title": "JavaScript iterators"
+          },
+          {
+            "atSec": 38,
+            "title": "No imports; version floors"
+          },
+          {
+            "atSec": 77,
+            "title": "Constructions"
+          },
+          {
+            "atSec": 117,
+            "title": "Eager arrays vs lazy helpers"
+          },
+          {
+            "atSec": 154,
+            "title": "Calls"
+          },
+          {
+            "atSec": 196,
+            "title": "Worked examples"
+          },
+          {
+            "atSec": 243,
+            "title": "Generators in depth"
+          },
+          {
+            "atSec": 284,
+            "title": "Grouping options"
+          },
+          {
+            "atSec": 320,
+            "title": "Internals"
+          },
+          {
+            "atSec": 364,
+            "title": "Mutation during iteration"
+          },
+          {
+            "atSec": 404,
+            "title": "Pitfalls"
+          },
+          {
+            "atSec": 444,
+            "title": "Deep: helper inventory"
+          },
+          {
+            "atSec": 487,
+            "title": "Deep: sliding window"
+          },
+          {
+            "atSec": 520,
+            "title": "Deep: permutation generator"
+          },
+          {
+            "atSec": 561,
+            "title": "Deep: cartesian product"
+          },
+          {
+            "atSec": 596,
+            "title": "Deep: iterator closing"
+          },
+          {
+            "atSec": 633,
+            "title": "Deep: allocation costs"
+          },
+          {
+            "atSec": 676,
+            "title": "Deep: async iteration boundary"
+          },
+          {
+            "atSec": 714,
+            "title": "Deep: custom iterable class"
+          },
+          {
+            "atSec": 750,
+            "title": "Deep: Array.from with mapFn"
+          },
+          {
+            "atSec": 788,
+            "title": "Deep: decision guide"
+          },
+          {
+            "atSec": 829,
+            "title": "Checklist"
+          },
+          {
+            "atSec": 859,
             "title": "Sources"
           }
         ]
