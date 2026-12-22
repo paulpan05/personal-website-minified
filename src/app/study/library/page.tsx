@@ -22,7 +22,7 @@ export default function LibraryStudyPage() {
           Standard-library families for the five judge languages, generated
           separately per language from official documentation only: imports,
           constructions, calls, and internal implementation, with guarantee
-          labels on every claim. Pick your languages; only those surface.
+          labels on every claim. Each language has its own videos and reference table.
         </p>
       }
     >

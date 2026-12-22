@@ -3,7 +3,6 @@
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
-import { useDraft } from '@/lib/study/use-draft'
 import { formatLectureTime } from '@/lib/study/lectures'
 import {
   LIBRARY_FAMILIES,
@@ -19,17 +18,6 @@ import {
 } from '@/lib/study/library'
 import { LIBRARY_TABLES } from '@/lib/study/library-tables'
 import { DSA_UNITS } from '@/lib/dsa/content'
-
-interface LibraryPrefs {
-  languages: LibraryLanguage[]
-}
-
-const DEFAULT_PREFS: LibraryPrefs = { languages: [...LIBRARY_LANGUAGES] }
-
-function chosenLanguages(prefs: LibraryPrefs | null | undefined): LibraryLanguage[] {
-  const picked = (prefs?.languages ?? []).filter(isLibraryLanguage)
-  return picked.length > 0 ? picked : [...LIBRARY_LANGUAGES]
-}
 
 function unitTitle(unitId: string): string {
   return DSA_UNITS.find((u) => u.id === unitId)?.title ?? unitId
@@ -130,69 +118,32 @@ function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
 
 /**
  * Language library: standard-library families × judge languages.
- * Language picker (multi-select, persisted via drafts) filters every
- * list/detail so only chosen languages surface. Family detail reuses
+ * All five languages always surface (separate videos per language,
+ * no filter). Family detail reuses
  * LecturePlayer (progress keyed library/<family>/<language>) and
  * renders the bundled reference table.
  */
 export default function LibrarySection() {
   const router = useRouter()
   const searchParams = useSearchParams()
-  const prefs = useDraft<LibraryPrefs>({
-    kind: 'library-prefs',
-    itemId: 'languages',
-    initial: DEFAULT_PREFS,
-  })
-  const languages = chosenLanguages(prefs.value)
-
-  const toggleLanguage = (language: LibraryLanguage) => {
-    const next = languages.includes(language)
-      ? languages.filter((l) => l !== language)
-      : LIBRARY_LANGUAGES.filter(
-          (l) => l === language || languages.includes(l),
-        )
-    if (next.length === 0) return // keep at least one language visible
-    prefs.setValue({ languages: next })
-  }
+  const languages = LIBRARY_LANGUAGES
 
   const familyId = searchParams.get('family') ?? ''
   const family = libraryFamily(familyId)
   const languageParam = searchParams.get('language') ?? ''
   const detailLanguage: LibraryLanguage | null =
-    family && isLibraryLanguage(languageParam) && languages.includes(languageParam)
+    family && isLibraryLanguage(languageParam)
       ? languageParam
       : family
         ? (languages.find((l) => libraryLecturesFor(family.id, l)) ??
           languages[0])
         : null
 
-  const picker = (
-    <div className="study-lib-picker" role="group" aria-label="Languages to show">
-      <span className="study-unit-meta">Languages:</span>
-      {LIBRARY_LANGUAGES.map((language) => (
-        <button
-          key={language}
-          type="button"
-          aria-pressed={languages.includes(language)}
-          className={
-            languages.includes(language)
-              ? 'study-lecture-tier is-active'
-              : 'study-lecture-tier'
-          }
-          onClick={() => toggleLanguage(language)}
-        >
-          {LIBRARY_LANGUAGE_LABELS[language]}
-        </button>
-      ))}
-    </div>
-  )
-
   if (family && detailLanguage) {
     const lectures = libraryLecturesFor(family.id, detailLanguage)
     const table = LIBRARY_TABLES[family.id]?.[detailLanguage]
     return (
       <div className="study-study">
-        {picker}
         <p>
           <Link href="/study/library">← All library families</Link>
         </p>
@@ -276,7 +227,6 @@ export default function LibrarySection() {
 
   return (
     <div className="study-study">
-      {picker}
       <div className="study-hub-grid">
         {LIBRARY_FAMILIES.map((fam) => (
           <article className="study-hub-card" key={fam.id}>

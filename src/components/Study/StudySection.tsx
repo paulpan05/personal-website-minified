@@ -16,10 +16,9 @@ import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { lecturesFor } from '@/lib/study/lectures'
 import {
   LIBRARY_LANGUAGE_LABELS,
-  isLibraryLanguage,
+  LIBRARY_LANGUAGES,
   libraryFamiliesForUnit,
   libraryLecturesFor,
-  type LibraryLanguage,
 } from '@/lib/study/library'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import type {
@@ -698,7 +697,6 @@ function UnitDetail({
   onSave: (patch: Record<string, unknown>) => Promise<boolean>
 }) {
   const [visited, setVisited] = useState<string[]>([])
-  const [libraryLanguages, setLibraryLanguages] = useState<LibraryLanguage[]>([])
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       try {
@@ -709,22 +707,6 @@ function UnitDetail({
         )
       } catch {
         setVisited([])
-      }
-      // Language-library picker choice (drafts localStorage mirror);
-      // absent/invalid = show no per-language links, family link only.
-      try {
-        const raw = window.localStorage.getItem(
-          'study-draft:library-prefs:languages:',
-        )
-        const payload = raw
-          ? (JSON.parse(raw) as { payload?: { languages?: unknown[] } })
-              .payload
-          : null
-        setLibraryLanguages(
-          (payload?.languages ?? []).filter(isLibraryLanguage),
-        )
-      } catch {
-        setLibraryLanguages([])
       }
     })
     return () => cancelAnimationFrame(frame)
@@ -773,10 +755,10 @@ function UnitDetail({
                 <Link href={`/study/library?family=${family.id}`}>
                   {family.title}
                 </Link>
-                {libraryLanguages.length > 0 && (
+                {LIBRARY_LANGUAGES.length > 0 && (
                   <>
                     {' — '}
-                    {libraryLanguages.map((language, i) => (
+                    {LIBRARY_LANGUAGES.map((language, i) => (
                       <span key={language}>
                         {i > 0 ? ' · ' : ''}
                         <Link

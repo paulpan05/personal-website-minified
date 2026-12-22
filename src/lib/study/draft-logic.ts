@@ -11,14 +11,12 @@ export type DraftKind =
   | 'system-design-rubric'
   | 'unit-note'
   | 'lecture-progress'
-  | 'library-prefs'
 
 export const DRAFT_KINDS: DraftKind[] = [
   'dsa-code',
   'system-design-rubric',
   'unit-note',
   'lecture-progress',
-  'library-prefs',
 ]
 
 export function isDraftKind(value: unknown): value is DraftKind {
@@ -26,8 +24,7 @@ export function isDraftKind(value: unknown): value is DraftKind {
     value === 'dsa-code' ||
     value === 'system-design-rubric' ||
     value === 'unit-note' ||
-    value === 'lecture-progress' ||
-    value === 'library-prefs'
+    value === 'lecture-progress'
   )
 }
 
