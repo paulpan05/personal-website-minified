@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation'
 import { useState } from 'react'
 import SiteNav from '@/components/SiteNav/SiteNav'
 import SiteFooter from '@/components/SiteFooter/SiteFooter'
+import type { ParentSite } from '@/lib/study/hosts'
 
 const STUDY_LINKS = [
   { label: 'System Design', href: '/system-design' },
@@ -19,7 +20,7 @@ function isStudyRoute(pathname: string): boolean {
   )
 }
 
-function StudyNav() {
+function StudyNav({ parentSite }: { parentSite: ParentSite }) {
   const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
   const [menuPathname, setMenuPathname] = useState(pathname)
@@ -67,8 +68,8 @@ function StudyNav() {
             </Link>
           )
         })}
-        <a className="study-external" href="https://paulpan.net">
-          paulpan.net <span aria-hidden="true">↗</span>
+        <a className="study-external" href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
         </a>
       </span>
       <button
@@ -84,7 +85,7 @@ function StudyNav() {
   )
 }
 
-function StudyFooter() {
+function StudyFooter({ parentSite }: { parentSite: ParentSite }) {
   return (
     <footer className="site-footer study-footer">
       <Link href="/" className="site-wordmark" aria-label="Study Hub home">
@@ -96,8 +97,8 @@ function StudyFooter() {
             {link.label}
           </Link>
         ))}
-        <a href="https://paulpan.net">
-          paulpan.net <span aria-hidden="true">↗</span>
+        <a href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
         </a>
       </nav>
     </footer>
@@ -113,18 +114,20 @@ function StudyFooter() {
  */
 export default function SiteChrome({
   studyHost,
+  parentSite,
   children,
 }: {
   studyHost: boolean
+  parentSite: ParentSite
   children: React.ReactNode
 }) {
   const pathname = usePathname()
   const study = studyHost || isStudyRoute(pathname)
   return (
     <>
-      {study ? <StudyNav /> : <SiteNav />}
+      {study ? <StudyNav parentSite={parentSite} /> : <SiteNav />}
       {children}
-      {study ? <StudyFooter /> : <SiteFooter />}
+      {study ? <StudyFooter parentSite={parentSite} /> : <SiteFooter />}
     </>
   )
 }

@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 import {
 	isStudyHost,
 	isStudyServingHost,
+	parentSiteForStudyHost,
 	studyHostForMainHost,
 } from "../src/lib/study/hosts";
 
@@ -17,6 +18,16 @@ test("host mapping", () => {
 	expect(isStudyServingHost("paulpan.net")).toBe(false);
 	expect(isStudyServingHost("panpaul.com")).toBe(false);
 	expect(isStudyServingHost("localhost:3100")).toBe(true);
+	expect(parentSiteForStudyHost("study.paulpan.net")).toEqual({
+		label: "paulpan.net",
+		href: "https://paulpan.net",
+	});
+	expect(parentSiteForStudyHost("study.panpaul.com")).toEqual({
+		label: "panpaul.com",
+		href: "https://panpaul.com",
+	});
+	expect(parentSiteForStudyHost("localhost:3100").label).toBe("paulpan.net");
+	expect(parentSiteForStudyHost("feat-x.workers.dev").label).toBe("paulpan.net");
 });
 
 test("study subdomains serve the hub natively at the root", async ({
@@ -75,11 +86,20 @@ test("main hosts 404 study paths, homepage unaffected", async ({
 test("study hosts get Study Hub chrome, main hosts personal chrome", async ({
 	request,
 }) => {
-	for (const host of ["study.paulpan.net", "study.panpaul.com"]) {
+	for (const [host, parent] of [
+		["study.paulpan.net", "paulpan.net"],
+		["study.panpaul.com", "panpaul.com"],
+	] as const) {
+		const other = parent === "paulpan.net" ? "panpaul.com" : "paulpan.net";
 		const hub = await (await request.get(`${ORIGIN}/`, { headers: { host } })).text();
 		expect(hub, host).toContain('aria-label="Study"');
 		expect(hub, host).toContain("Study Hub");
-		expect(hub, host).toContain("paulpan.net");
+		// External link matches the host's own parent domain, header + footer.
+		expect(hub.split(`href="https://${parent}"`).length - 1, host).toBeGreaterThanOrEqual(2);
+		expect(hub, host).toContain(`>${parent}<!-- -->`);
+		expect(hub, host).not.toContain(`href="https://${other}"`);
+		// Canonical/metadata base is the study host itself.
+		expect(hub, host).toContain(`rel="canonical" href="https://${host}"`);
 		expect(hub, host).toContain("<title>Study Hub</title>");
 		expect(hub, host).not.toContain("Experience");
 		expect(hub, host).not.toContain("More About Me");
