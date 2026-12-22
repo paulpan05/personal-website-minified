@@ -1,11 +1,12 @@
-# Study hub (study.paulpan.net / study.panpaul.com) — private, synced, judged
+# Study hub (study.paulpan.net / study.panpaul.com) — private, synced
 
-Two vetted-source sections behind one Access gate:
+Vetted-source sections behind one Access gate:
 
 - **System Design** (`/system-design`): DDIA assigned reading,
   Kleppmann's Cambridge lectures, peer-reviewed papers, Google SRE,
   RFCs and official docs. Normal/Accelerated plans, flashcards (SM-2),
-  quiz, structured practice answers **judged against per-prompt rubrics**
+  quiz, structured practice answers **self-judged against per-prompt
+  rubrics** (no AI grading)
   (original synthesis traceable to cited vetted sources; model-answer
   comparison; AI grading is a designed-but-unwired seam in
   `src/lib/study/ai-grading.ts` — self-scoring works fully without it).
@@ -16,6 +17,11 @@ Two vetted-source sections behind one Access gate:
   canonical papers. Same plans/cards/quiz machinery, plus **original
   stdin/stdout coding exercises judged server-side** (C++, Java, Python,
   Go, JavaScript; hidden tests never reach the client).
+- **Language Library** (`/library`): standard-library families generated
+  separately per judge language from official documentation only —
+  imports, constructions, calls, internal implementation, guarantee
+  labels, reference tables, short + deep-dive videos. No judged
+  practice; progress is lecture watched state.
 
 Lecture videos (generated narrated slides, short + deep-dive per unit)
 are hosted privately in R2 and played in the unit Learn view; units
@@ -150,8 +156,8 @@ drafts code: until the table exists `/api/drafts` answers 503
 and the client keeps localStorage-only drafts with a visible
 "saved on this device only" indicator. No other API depends on it.
 Per-problem routes (`/dsa/practice/[exerciseId]`,
-`/system-design/practice/[promptId]`) sit under the existing
-`study` Access path — no Access change needed.
+`/system-design/practice/[promptId]`) sit under the whole-host
+Access destinations — no Access change needed.
 
 ### 0009 (legacy naming removal) — run back to back
 
@@ -203,24 +209,20 @@ native `<video>` + captions track, chapter seek list, transcript
 link; position/completed/speed persist per unit+tier via the drafts
 mechanism (`lecture-progress` kind, localStorage + D1).
 
-Upload procedure (placeholder — exact commands set at first batch):
-create the bucket once (`wrangler r2 bucket create study-lectures`,
-keep public access disabled), upload each generated unit's files to
-the keys above (e.g. `wrangler r2 object put study-lectures/<key>
---file <path>` or the S3 API for bulk), verify a signed-in Range
-request returns 206, then add the `lectures.ts` entries and deploy.
-Deploy order: bucket must exist before the Worker binding deploys.
+Upload procedure: bucket `study-lectures` exists (public access
+disabled). Upload each generated unit's files to the keys above via
+the scoped R2 token helper, verify a signed-in Range request returns
+206, then add the `lectures.ts` entries and deploy.
 
 ## Language library
 
-Standard-library families × the five judge languages, generated
+Standard-library families × the judge languages, generated
 separately per language (imports, constructions, calls, internal
 implementation; official documentation only, guarantee labels per
 claim). UI: `/library` (linked from the hub and the DSA
 section; DSA unit Learn views link to related families). The
-language picker is multi-select and persists via the drafts
-mechanism (`library-prefs` kind); only chosen languages surface.
-Family detail reuses `LecturePlayer` with progress keyed
+All languages always surface (no picker/filter; separate videos per
+language). Family detail reuses `LecturePlayer` with progress keyed
 `library/<family>/<language>` (`lecture-progress` drafts).
 
 Videos live in the same private R2 bucket under:
@@ -240,7 +242,7 @@ whitelist-validated, Range/ETag/`Cache-Control: private`; sits under
 the whole-host Access destination, no dashboard change).
 
 Manifest: `src/lib/study/library.ts` holds hand-maintained family
-metadata (title/blurb/related DSA units for all 15 families) plus a
+metadata (title/blurb/related DSA units for every family) plus a
 generated block of per-language durations/chapters; reference tables
 are bundled in `src/lib/study/library-tables.ts`. Both are generated
 from the content tree (`~/workspace/lectures/library/<family>/
@@ -268,11 +270,10 @@ directly and point a local binding at it.
 
 ## Setup status
 
-- 2026-12-20: Zero Trust Free active (team `paulpan`), Access app
-  covering both study subdomains (whole host)
-  (owner email only), vars pinned in `wrangler.jsonc`, `study_*` tables in
-  `personal-website` D1 (`d1_migrations` records `0005`/`0006`), PRs
-  #1–#5 merged/deployed, signed-out verified on both domains.
-- Study hub + DSA + judge: code on `feat/study-hub-dsa`; dashboard steps
-  above (Access paths, judge-worker deploy, migration 0007) pending
-  owner/parent execution at rollout.
+- Live since 2026-12-20/21: Zero Trust Free (team `paulpan`), Access
+  app "Study Hub" covering both study subdomains (whole host), vars
+  pinned in `wrangler.jsonc`, `study_*` tables in `personal-website`
+  D1 (migrations `0005`–`0009` applied), judge Worker deployed,
+  lectures + language library uploaded to R2 and wired, signed-out
+  verified (subdomains redirect to Access; main hosts 404 study
+  paths). Invite-only: owner plus invited emails in one Include rule.

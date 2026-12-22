@@ -48,8 +48,6 @@ export default function DsaSection() {
       cards={DSA_FLASHCARDS}
       quiz={DSA_QUIZ}
       settingsPrefix="dsa."
-      normalPlanLabel="Normal (~12 weeks)"
-      acceleratedPlanLabel="Accelerated (4 weeks)"
       learnIntro={
         <p>
           Assigned reading from vetted materials only: CLRS and Sedgewick

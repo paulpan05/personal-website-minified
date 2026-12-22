@@ -20,8 +20,8 @@ export interface SourceLink {
 }
 
 /**
- * Lecture-video slot, filled in a later phase (generated narrated slide
- * lectures, two tiers). Absent/empty renders an explicit empty state —
+ * Lecture-video slot (generated narrated slide lectures, two tiers;
+ * manifests in lectures.ts/library.ts). Absent/empty renders an explicit empty state —
  * never a placeholder player.
  */
 export interface UnitVideos {

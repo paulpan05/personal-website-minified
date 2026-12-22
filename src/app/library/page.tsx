@@ -21,7 +21,7 @@ export default async function LibraryStudyPage() {
       title="Language Library"
       intro={
         <p>
-          Standard-library families for the five judge languages, generated
+          Standard-library families for the judge languages, generated
           separately per language from official documentation only: imports,
           constructions, calls, and internal implementation, with guarantee
           labels on every claim. Each language has its own videos and reference table.

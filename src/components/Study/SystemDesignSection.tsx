@@ -36,8 +36,6 @@ export default function SystemDesignSection() {
       cards={CARDS}
       quiz={QUIZ}
       settingsPrefix="system-design."
-      normalPlanLabel="Normal (~14 weeks)"
-      acceleratedPlanLabel="Accelerated (4 weeks)"
       learnIntro={
         <p>
           Assigned reading from vetted materials only: peer-reviewed papers,
@@ -45,7 +43,7 @@ export default function SystemDesignSection() {
           DDIA text is assigned, not reproduced.
         </p>
       }
-      todayPracticeNote="One timed, rubric-judged practice prompt per week on Normal; most days on Accelerated."
+      todayPracticeNote="One timed practice prompt per week, self-judged against its rubric, on Normal; most days on Accelerated."
       nextPractice={(state) => {
         const attempted = new Set(state.rubricAttempts.map((a) => a.prompt_id))
         const next = PRACTICE.find((prompt) => !attempted.has(prompt.id)) ?? PRACTICE[0]
@@ -149,7 +147,7 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
 function Practice({ ctx }: { ctx: SectionContext }) {
   return (
     <section className="study-section">
-      <h2>Practice — {PRACTICE.length} prompts, rubric-judged</h2>
+      <h2>Practice — {PRACTICE.length} prompts, self-judged against rubrics</h2>
       <p>
         Write a structured answer, reveal the rubric and self-judge,
         then compare with the model answer and save the attempt. Every
