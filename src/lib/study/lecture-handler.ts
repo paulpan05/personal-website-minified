@@ -5,6 +5,7 @@ import {
   parseLibraryKey,
   parseRangeHeader,
 } from '@/lib/study/lecture-logic'
+import { verifyMediaToken } from '@/lib/study/media-token'
 
 /**
  * Lecture file serving: GET|HEAD
@@ -64,6 +65,21 @@ async function serveLectureObject(
   request: Request,
   parsed: { key: string; contentType: string },
 ): Promise<Response> {
+  // Signed expiring URL required (see media-token.ts): direct media
+  // links are not permanent hotlinks. Token scope is the unit dir.
+  const url = new URL(request.url)
+  const scope = parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+  const ok = await verifyMediaToken(
+    scope,
+    url.searchParams.get('exp'),
+    url.searchParams.get('sig'),
+  )
+  if (!ok) {
+    return Response.json(
+      { error: 'media link expired or invalid' },
+      { status: 403 },
+    )
+  }
   const bucket = getLecturesBucket()
   if (!bucket) {
     return Response.json(
