@@ -234,7 +234,7 @@ export function SignInForm({
       </p>
       <p className="study-unit-meta">
         No account needed to study — signing in only saves and syncs
-        your progress.
+        your progress. <Link href="/privacy">Privacy Policy</Link>
       </p>
     </form>
   )
@@ -325,7 +325,8 @@ export function SignUpForm({
         {busy ? 'Creating account…' : 'Create account'}
       </button>
       <p className="study-unit-meta">
-        Already have an account? <Link href="/sign-in">Sign in</Link>
+        Already have an account? <Link href="/sign-in">Sign in</Link> ·{' '}
+        <Link href="/privacy">Privacy Policy</Link>
       </p>
     </form>
   )

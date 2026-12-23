@@ -1,0 +1,177 @@
+import type { Metadata } from 'next'
+import StudyGate from '@/components/Study/StudyGate'
+import { assertStudyHost } from '@/lib/study/host-guard'
+
+export const dynamic = 'force-dynamic'
+export const metadata: Metadata = {
+  title: 'Privacy Policy · Study Hub',
+  description:
+    'How Study Hub handles account, progress, and browser-local data.',
+  alternates: { canonical: '/privacy' },
+  robots: { index: true, follow: true },
+}
+
+export default async function Page() {
+  await assertStudyHost()
+  return (
+    <StudyGate
+      title="Privacy Policy"
+      intro={<p>Effective December 23, 2026.</p>}
+      backHref="/"
+    >
+      <div className="study-privacy">
+        <section>
+          <h2>Overview</h2>
+          <p>
+            Study Hub is a study site for system design, data structures
+            and algorithms, and programming-language libraries. You can
+            browse and study without an account. An account is only needed
+            to save and sync progress across devices.
+          </p>
+          <p>
+            Study Hub does not run advertising or third-party analytics,
+            and does not sell personal data.
+          </p>
+        </section>
+
+        <section>
+          <h2>Data stored for an account</h2>
+          <p>If you create an account, Study Hub stores:</p>
+          <ul>
+            <li>
+              Your name and email address, whether the email is verified,
+              and account creation and update times.
+            </li>
+            <li>
+              For email-and-password accounts, a password hash created by
+              Better Auth. Study Hub does not store your plain-text
+              password.
+            </li>
+            <li>
+              Session records needed to keep you signed in, which can
+              include the session expiry, IP address, and browser user
+              agent reported when the session was created.
+            </li>
+            <li>
+              Verification and password-reset records while those flows
+              are active, and rate-limit counters used to limit abuse of
+              sign-in, sign-up, email, and code-judging endpoints.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Google sign-in</h2>
+          <p>
+            If you choose “Continue with Google,” Google authenticates you
+            and provides Study Hub with basic profile information under
+            the OpenID Connect <code>openid</code>, <code>email</code>, and{' '}
+            <code>profile</code> scopes: typically your name, email
+            address, email-verification status, and profile image. Study
+            Hub uses this only to create or sign in to your Study Hub
+            account and to link it to an existing account with the same
+            verified email address. Study Hub does not request access to
+            your Gmail, Drive, Calendar, or other Google data.
+          </p>
+          <p>
+            Google’s handling of data during sign-in is governed by
+            Google’s own privacy policy.
+          </p>
+        </section>
+
+        <section>
+          <h2>Study data</h2>
+          <p>
+            When signed in, Study Hub stores the study data needed to sync
+            your progress in a Cloudflare D1 database. This can include
+            unit progress, notes, bookmarks, confidence ratings, flashcard
+            state, quiz attempts, practice sessions, settings, activity
+            dates, saved drafts, design-practice answers and rubric
+            attempts, code submissions and judging results, and lecture or
+            library viewing progress.
+          </p>
+          <p>
+            Code you submit for judging is sent to Study Hub’s judging
+            service to compile and run it against exercise tests. Signed-in
+            submissions can be stored in your history. Signed-out code can
+            be run or checked subject to rate limits, but submission
+            history is only saved for signed-in users.
+          </p>
+        </section>
+
+        <section>
+          <h2>Signed-out and browser-local data</h2>
+          <p>
+            Signed-out progress, drafts, viewing position, and preferences
+            such as editor settings are stored in your browser’s local
+            storage. This data stays on your device unless you sign in and
+            merge it into your account. Clearing your browser’s site data
+            deletes the browser-local copy.
+          </p>
+          <p>
+            Study Hub uses cookies needed for sign-in sessions and the
+            Google sign-in flow. It does not use advertising or analytics
+            cookies.
+          </p>
+        </section>
+
+        <section>
+          <h2>Email and service providers</h2>
+          <p>
+            Study Hub is hosted on Cloudflare. Account and study data are
+            stored in Cloudflare D1, lecture and library media in
+            Cloudflare R2, and verification and password-reset emails are
+            sent through Cloudflare Email Service from an{' '}
+            <code>auth.</code> subdomain. If bot protection is enabled,
+            Cloudflare Turnstile may process browser and network signals
+            to distinguish people from automated abuse.
+          </p>
+          <p>
+            These providers process data only as needed to host, secure,
+            and operate Study Hub. Study Hub does not sell personal data
+            or share it for advertising.
+          </p>
+        </section>
+
+        <section>
+          <h2>Retention and deletion</h2>
+          <p>
+            Account and synced study data are retained while your account
+            exists, so your progress remains available when you return.
+            Session, verification, reset, and rate-limit records are kept
+            only as needed for sign-in, account recovery, and abuse
+            prevention.
+          </p>
+          <p>
+            To request deletion of your account and synced study data, or
+            to ask a privacy question, email{' '}
+            <a href="mailto:personal@panpaul.com">
+              personal@panpaul.com
+            </a>{' '}
+            from the email address on the account. Browser-local data can
+            be deleted at any time by clearing site data for the Study Hub
+            domain in your browser.
+          </p>
+        </section>
+
+        <section>
+          <h2>Security</h2>
+          <p>
+            Study Hub is served over HTTPS. Passwords are hashed, account
+            sessions use cookies, media links are signed and expire, and
+            persistence APIs require a signed-in account. No online service
+            can guarantee absolute security.
+          </p>
+        </section>
+
+        <section>
+          <h2>Changes</h2>
+          <p>
+            If this policy changes, the updated version will be posted on
+            this page with a new effective date.
+          </p>
+        </section>
+      </div>
+    </StudyGate>
+  )
+}

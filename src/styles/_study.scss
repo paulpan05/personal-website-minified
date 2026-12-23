@@ -1712,3 +1712,34 @@
   font-weight: 600;
   cursor: pointer;
 }
+
+.study-privacy {
+  margin-top: $section-gap;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  line-height: 1.65;
+
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p + p,
+  p + ul {
+    margin-top: 0.75rem;
+  }
+
+  ul {
+    padding-left: 1.25rem;
+  }
+
+  li + li {
+    margin-top: 0.375rem;
+  }
+
+  code {
+    font-family: $font-meta;
+    font-size: 0.92em;
+  }
+}
