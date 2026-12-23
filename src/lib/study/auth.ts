@@ -64,12 +64,16 @@ export function googleSsoEnabled(env: AuthEnv = getAuthEnv()): boolean {
 }
 
 export function getAuthEnv(): AuthEnv {
+  // Trim credential values: a secret pasted into the dashboard with a
+  // trailing newline/space would otherwise fail Google's token
+  // exchange as invalid_client, surfaced only as ?error=invalid_code.
+  const clean = (v: string | undefined) => v?.trim() || undefined
   const fromProcess: AuthEnv = {
     BETTER_AUTH_SECRET: process.env.BETTER_AUTH_SECRET,
     TURNSTILE_SECRET_KEY: process.env.TURNSTILE_SECRET_KEY,
     TURNSTILE_SITE_KEY: process.env.TURNSTILE_SITE_KEY,
-    GOOGLE_CLIENT_ID: process.env.GOOGLE_CLIENT_ID,
-    GOOGLE_CLIENT_SECRET: process.env.GOOGLE_CLIENT_SECRET,
+    GOOGLE_CLIENT_ID: clean(process.env.GOOGLE_CLIENT_ID),
+    GOOGLE_CLIENT_SECRET: clean(process.env.GOOGLE_CLIENT_SECRET),
   }
   try {
     const { env } = getCloudflareContext()
@@ -81,9 +85,9 @@ export function getAuthEnv(): AuthEnv {
       TURNSTILE_SECRET_KEY:
         cf.TURNSTILE_SECRET_KEY ?? fromProcess.TURNSTILE_SECRET_KEY,
       TURNSTILE_SITE_KEY: cf.TURNSTILE_SITE_KEY ?? fromProcess.TURNSTILE_SITE_KEY,
-      GOOGLE_CLIENT_ID: cf.GOOGLE_CLIENT_ID ?? fromProcess.GOOGLE_CLIENT_ID,
+      GOOGLE_CLIENT_ID: clean(cf.GOOGLE_CLIENT_ID) ?? fromProcess.GOOGLE_CLIENT_ID,
       GOOGLE_CLIENT_SECRET:
-        cf.GOOGLE_CLIENT_SECRET ?? fromProcess.GOOGLE_CLIENT_SECRET,
+        clean(cf.GOOGLE_CLIENT_SECRET) ?? fromProcess.GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -163,6 +167,15 @@ export function createAuth(requestHeaders: Headers) {
   })
   return betterAuth({
     appName: 'Study Hub',
+    // Surface provider errors (e.g. Google invalid_client vs
+    // invalid_grant) in Workers logs; the callback redirect only
+    // carries ?error=invalid_code, which is undiagnosable alone.
+    logger: {
+      level: 'error',
+      log: (level, message, ...args) => {
+        console.error(`[better-auth:${level}]`, message, ...args)
+      },
+    },
     baseURL: originForHost(host),
     basePath: '/api/auth',
     secret,
