@@ -426,6 +426,184 @@ export async function handleStatePost(
         }
         break
       }
+
+      case 'mergeLocal': {
+        // Merge signed-out localStorage progress into the account.
+        // Topics: keep the newer updated_at. Cards: keep the row
+        // with more repetitions (further along SM-2). Attempts:
+        // insert unless an identical created_at row already exists,
+        // so re-merging is idempotent. Settings: local fills gaps
+        // only, never overwrites account settings.
+        const sections =
+          body.sections && typeof body.sections === 'object'
+            ? (body.sections as Record<string, unknown>)
+            : {}
+        let merged = 0
+        for (const sec of ['system-design', 'dsa'] as const) {
+          const local = sections[sec] as
+            | {
+                topics?: Array<Record<string, unknown>>
+                cards?: Array<Record<string, unknown>>
+                quizAttempts?: Array<Record<string, unknown>>
+                practiceSessions?: Array<Record<string, unknown>>
+                rubricAttempts?: Array<Record<string, unknown>>
+                settings?: Record<string, string>
+              }
+            | undefined
+          if (!local) continue
+          for (const t of local.topics ?? []) {
+            const topicId = str(t.topic_id, 200)
+            if (!topicId) continue
+            const existing = await db
+              .prepare(
+                'SELECT updated_at FROM study_topic_progress WHERE user_id = ?1 AND section = ?2 AND topic_id = ?3',
+              )
+              .bind(uid, sec, topicId)
+              .first<{ updated_at: string }>()
+            const localAt = str(t.updated_at, 50) || now
+            if (existing && existing.updated_at >= localAt) continue
+            await db
+              .prepare(
+                `INSERT INTO study_topic_progress
+                   (user_id, section, topic_id, status, confidence, bookmark, note, updated_at)
+                 VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)
+                 ON CONFLICT(user_id, section, topic_id) DO UPDATE SET
+                   status = excluded.status, confidence = excluded.confidence,
+                   bookmark = excluded.bookmark, note = excluded.note,
+                   updated_at = excluded.updated_at`,
+              )
+              .bind(uid, sec, topicId, str(t.status, 50) || 'not-started',
+                Math.max(0, Math.min(5, Math.round(num(t.confidence)))),
+                t.bookmark ? 1 : 0, str(t.note), localAt)
+              .run()
+            merged += 1
+          }
+          for (const c of local.cards ?? []) {
+            const cardId = str(c.card_id, 200)
+            if (!cardId) continue
+            const existing = await db
+              .prepare(
+                'SELECT repetitions FROM study_card_state WHERE user_id = ?1 AND section = ?2 AND card_id = ?3',
+              )
+              .bind(uid, sec, cardId)
+              .first<{ repetitions: number }>()
+            if (existing && existing.repetitions >= num(c.repetitions)) continue
+            await db
+              .prepare(
+                `INSERT INTO study_card_state
+                   (user_id, section, card_id, ease, interval_days, repetitions, due_at, updated_at)
+                 VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)
+                 ON CONFLICT(user_id, section, card_id) DO UPDATE SET
+                   ease = excluded.ease, interval_days = excluded.interval_days,
+                   repetitions = excluded.repetitions, due_at = excluded.due_at,
+                   updated_at = excluded.updated_at`,
+              )
+              .bind(uid, sec, cardId,
+                Math.max(1.3, Math.min(3.5, num(c.ease, 2.5))),
+                Math.max(0, num(c.interval_days)),
+                Math.max(0, Math.round(num(c.repetitions))),
+                str(c.due_at, 50) || now, now)
+              .run()
+            merged += 1
+          }
+          for (const q of local.quizAttempts ?? []) {
+            const createdAt = str(q.created_at, 50) || now
+            const dup = await db
+              .prepare(
+                'SELECT id FROM study_quiz_attempts WHERE user_id = ?1 AND section = ?2 AND created_at = ?3',
+              )
+              .bind(uid, sec, createdAt)
+              .first()
+            if (dup) continue
+            await db
+              .prepare(
+                `INSERT INTO study_quiz_attempts
+                   (user_id, section, scope, score, total, created_at)
+                 VALUES (?1, ?2, ?3, ?4, ?5, ?6)`,
+              )
+              .bind(uid, sec, str(q.scope, 200) || 'all',
+                Math.max(0, Math.round(num(q.score))),
+                Math.max(0, Math.round(num(q.total))), createdAt)
+              .run()
+            merged += 1
+          }
+          for (const pr of local.practiceSessions ?? []) {
+            const createdAt = str(pr.created_at, 50) || now
+            const dup = await db
+              .prepare(
+                'SELECT id FROM study_practice_sessions WHERE user_id = ?1 AND section = ?2 AND created_at = ?3',
+              )
+              .bind(uid, sec, createdAt)
+              .first()
+            if (dup) continue
+            await db
+              .prepare(
+                `INSERT INTO study_practice_sessions
+                   (user_id, section, question_id, notes, rating, duration_sec, created_at)
+                 VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)`,
+              )
+              .bind(uid, sec, str(pr.question_id, 200), '',
+                Math.max(0, Math.min(5, Math.round(num(pr.rating)))),
+                Math.max(0, Math.round(num(pr.duration_sec))), createdAt)
+              .run()
+            merged += 1
+          }
+          if (sec === 'system-design') {
+            for (const r of local.rubricAttempts ?? []) {
+              const promptId = str(r.prompt_id, 200)
+              const rubric = SYSTEM_DESIGN_RUBRICS.find(
+                (x) => x.promptId === promptId,
+              )
+              if (!rubric) continue
+              const createdAt = str(r.created_at, 50) || now
+              const dup = await db
+                .prepare(
+                  'SELECT id FROM study_rubric_attempts WHERE user_id = ?1 AND prompt_id = ?2 AND created_at = ?3',
+                )
+                .bind(uid, promptId, createdAt)
+                .first()
+              if (dup) continue
+              const checkedRaw = Array.isArray(r.checkedCriteria)
+                ? r.checkedCriteria
+                : []
+              const checked = new Set(
+                checkedRaw.filter((v): v is string => typeof v === 'string'),
+              )
+              const validChecked = rubric.criteria
+                .filter((c) => checked.has(c.id))
+                .map((c) => c.id)
+              const score = rubric.criteria
+                .filter((c) => checked.has(c.id))
+                .reduce((sum, c) => sum + c.points, 0)
+              await db
+                .prepare(
+                  `INSERT INTO study_rubric_attempts
+                     (user_id, prompt_id, answers, checked_criteria, score,
+                      total_points, duration_sec, created_at)
+                   VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)`,
+                )
+                .bind(uid, promptId,
+                  r.answers && typeof r.answers === 'object'
+                    ? JSON.stringify(r.answers).slice(0, 60000)
+                    : '{}',
+                  JSON.stringify(validChecked), score, rubric.totalPoints,
+                  Math.max(0, Math.round(num(r.duration_sec))), createdAt)
+                .run()
+              merged += 1
+            }
+          }
+          for (const [key, value] of Object.entries(local.settings ?? {})) {
+            await db
+              .prepare(
+                `INSERT INTO study_settings (user_id, key, value)
+                 VALUES (?1, ?2, ?3) ON CONFLICT(user_id, key) DO NOTHING`,
+              )
+              .bind(uid, str(key, 100), str(value, 1000))
+              .run()
+          }
+        }
+        return Response.json({ ok: true, source: 'd1', merged })
+      }
       default:
         return Response.json({ error: 'unknown action type' }, { status: 400 })
     }

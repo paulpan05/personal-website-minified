@@ -44,6 +44,19 @@
 			"service": "study-judge"
 		}
 	],
+	// Cloudflare Email Service: auth verification/reset mail.
+	// Sending domains paulpan.net + panpaul.com must be onboarded in
+	// the dashboard (Compute > Email Service > Email Sending) or sends
+	// fail with E_SENDER_DOMAIN_NOT_AVAILABLE. See docs/study.md.
+	"send_email": [
+		{
+			"name": "EMAIL",
+			"allowed_sender_addresses": [
+				"no-reply@paulpan.net",
+				"no-reply@panpaul.com"
+			]
+		}
+	],
 	"observability": {
 		"enabled": true
 	},
@@ -80,6 +93,15 @@
 		"images": {
 			"binding": "IMAGES"
 		},
+		"send_email": [
+			{
+				"name": "EMAIL",
+				"allowed_sender_addresses": [
+					"no-reply@paulpan.net",
+					"no-reply@panpaul.com"
+				]
+			}
+		],
 		// Preview shares the production lectures bucket: serving is
 		// read-only and still Access/JWT-gated, so no data risk.
 		"r2_buckets": [

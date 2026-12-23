@@ -1,6 +1,6 @@
 # AGENTS.md — personal-website-minified
 
-Next.js (App Router) personal site + private Study hub
+Next.js (App Router) personal site + Study hub
 (System Design, DSA, and Language Library sections),
 deployed to Cloudflare Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
@@ -70,13 +70,16 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
 ## Study hub + D1 + judge
 
 - Study hub at study.paulpan.net + study.panpaul.com root (`/`,
-  `/system-design`, `/dsa`, `/library`, `/api/*`), gated by Cloudflare
-  Access on both subdomains; main hosts 404 those paths (host guard
-  `src/lib/study/host-guard.ts`) and re-validated server-side (`src/lib/study/access.ts`,
-  fail-closed). Progress syncs in D1
+  `/system-design`, `/dsa`, `/library`, `/api/*`); main hosts 404
+  those paths (host guard `src/lib/study/host-guard.ts`). Content
+  and media are public signed-out; only persistence needs an
+  account (Better Auth self-hosted on D1, `src/lib/study/auth.ts`,
+  migration `0010`; signed-out progress in localStorage, merged at
+  sign-in). Cloudflare Access remains as a transition fallback in
+  `src/lib/study/identity.ts` until public auth is verified, then
+  it is removed (see `docs/study.md`). Progress syncs in D1
   (`study_*` tables partitioned by user + section, migrations
-  `0005`–`0009`; `src/lib/study/identity.ts` is the auth-to-data
-  seam). Full setup/rollout notes: `docs/study.md`.
+  `0005`–`0010`).
 - DSA judging runs in a separate Worker (`judge-worker/`, name
   `study-judge`, Cloudflare Container, no public route) reached via the
   `JUDGE` service binding — deliberately NOT a Durable Object in this

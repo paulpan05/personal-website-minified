@@ -1638,3 +1638,77 @@
     font-weight: 600;
   }
 }
+
+// Auth forms (sign-in/up, reset, account): flat card, pill submit.
+.study-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 26rem;
+  margin-top: $section-gap;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+    font-family: $font-meta;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $dim;
+  }
+
+  input {
+    font-family: $font-ui;
+    font-size: 1rem;
+    letter-spacing: normal;
+    text-transform: none;
+    padding: 0.625rem 0.875rem;
+    border: 1px solid $border;
+    border-radius: $radius;
+    background-color: $surface;
+    color: $text;
+  }
+
+  .study-alert {
+    background-color: $red-bg;
+    color: $red;
+    border-radius: $radius;
+    padding: 1rem $card-pad;
+    font-weight: 600;
+  }
+}
+
+.study-auth-submit {
+  align-self: flex-start;
+  padding: 0.625rem 1.5rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  color: $text;
+  font-family: $font-ui;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.study-auth-submit:hover:not(:disabled) {
+  background-color: $surface2;
+}
+
+.study-auth-submit:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.study-auth-inline {
+  padding: 0.125rem 0.75rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  color: $text;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}

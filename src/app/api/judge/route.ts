@@ -1,6 +1,6 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
-import { resolveStudyUser } from '@/lib/study/identity'
-import { getDb, str, touchActivity, unavailable } from '@/lib/study/state-handler'
+import { resolveOptionalStudyUser } from '@/lib/study/identity'
+import { getDb, str, touchActivity } from '@/lib/study/state-handler'
 import { isJudgeLanguage, type JudgeVerdict } from '@/lib/study/types'
 import { DSA_EXERCISES_SERVER } from '@/lib/dsa/exercises-server'
 import { studyApiHostBlock } from '@/lib/study/host-guard'
@@ -8,7 +8,9 @@ import { studyApiHostBlock } from '@/lib/study/host-guard'
 export const dynamic = 'force-dynamic'
 
 /**
- * DSA code judge API. Auth/identity first (fail closed); hidden tests
+ * DSA code judge API. Practice is public: run/check/submit work
+ * signed-out under a stricter per-IP quota; submissions are stored
+ * only for signed-in users. Hidden tests
  * live server-side (src/lib/dsa/exercises-server.ts) and are sent only
  * to the judge container via the JUDGE service binding — never to the
  * client, except the single first-failing wrong-answer test the judge
@@ -18,7 +20,7 @@ export const dynamic = 'force-dynamic'
  *   mode "submit" (default): hidden tests, submission stored per user.
  *   mode "run": sample/custom stdin, stdout/stderr returned, NOT stored.
  *   mode "check": compile-only diagnostics, NOT stored.
- * GET ?exerciseId= -> reference solutions (authenticated reveal).
+ * GET ?exerciseId= -> reference solutions (public reveal).
  * Without the JUDGE binding (local next dev/start): 503, explicit.
  *
  * Rollout compatibility: an old (contract v1) judge rejects run/check
@@ -71,32 +73,53 @@ function getJudge(): Fetcher | null {
   }
 }
 
-async function requireUser(request: Request) {
-  const db = getDb()
-  let user
+/**
+ * Judge quota: signed-out use is allowed (practice is public) with a
+ * stricter per-IP hourly cap; signed-in gets a higher per-user cap.
+ * Counters live in the Better Auth rateLimit table (migration 0010);
+ * if it is unavailable, signed-out judging fails closed and
+ * signed-in judging proceeds (container limits still bound abuse).
+ */
+async function judgeQuotaExceeded(
+  db: D1Database | null,
+  key: string,
+  maxPerHour: number,
+): Promise<boolean> {
+  if (!db) return true
+  const now = Date.now()
+  const windowStart = now - 60 * 60 * 1000
   try {
-    user = await resolveStudyUser(db, request.headers)
-  } catch {
-    return {
-      db,
-      error: Response.json(
-        { error: 'study unavailable: database error (migrations 0005-0007 applied?)' },
-        { status: 503 },
-      ),
+    const row = await db
+      .prepare('SELECT count, lastRequest FROM rateLimit WHERE key = ?1')
+      .bind(key)
+      .first<{ count: number; lastRequest: number }>()
+    if (!row || row.lastRequest < windowStart) {
+      await db
+        .prepare(
+          `INSERT INTO rateLimit (id, key, count, lastRequest)
+           VALUES (?1, ?2, 1, ?3)
+           ON CONFLICT(key) DO UPDATE SET count = 1, lastRequest = ?3`,
+        )
+        .bind(crypto.randomUUID(), key, now)
+        .run()
+      return false
     }
+    if (row.count >= maxPerHour) return true
+    await db
+      .prepare(
+        'UPDATE rateLimit SET count = count + 1, lastRequest = ?2 WHERE key = ?1',
+      )
+      .bind(key, now)
+      .run()
+    return false
+  } catch {
+    return true
   }
-  if (!user.ok) {
-    return { db, error: Response.json({ error: user.error }, { status: user.status }) }
-  }
-  if (!db) return { db, error: unavailable() }
-  return { db, user }
 }
 
 export async function GET(request: Request): Promise<Response> {
   const block = studyApiHostBlock(request)
   if (block) return block
-  const { error } = await requireUser(request)
-  if (error) return error
   const exerciseId = new URL(request.url).searchParams.get('exerciseId') ?? ''
   const exercise = DSA_EXERCISES_SERVER.find((e) => e.id === exerciseId)
   if (!exercise) {
@@ -116,8 +139,8 @@ export async function GET(request: Request): Promise<Response> {
 export async function POST(request: Request): Promise<Response> {
   const block = studyApiHostBlock(request)
   if (block) return block
-  const { db, user, error } = await requireUser(request)
-  if (error || !db || !user) return error ?? unavailable()
+  const db = getDb()
+  const user = await resolveOptionalStudyUser(db, request.headers)
   let body: {
     mode?: unknown
     exerciseId?: unknown
@@ -164,6 +187,22 @@ export async function POST(request: Request): Promise<Response> {
         code: 'judge-unavailable',
       },
       { status: 503 },
+    )
+  }
+
+  const quotaKey = user
+    ? `judge:user:${user.userId}`
+    : `judge:ip:${request.headers.get('cf-connecting-ip') ?? 'unknown'}`
+  if (await judgeQuotaExceeded(db, quotaKey, user ? 300 : 30)) {
+    return Response.json(
+      {
+        error: user
+          ? 'judge quota reached for this hour; retry later'
+          : 'signed-out judge quota reached for this hour; sign in for a higher limit or retry later',
+        code: 'judge-quota',
+        verdict: 'judge-error',
+      },
+      { status: 429 },
     )
   }
 
@@ -267,6 +306,20 @@ export async function POST(request: Request): Promise<Response> {
   const testsPassed = results.filter((r) => r.verdict === 'accepted').length
   const runtimeMs = Math.max(0, Math.round(result.totalRuntimeMs ?? 0))
   const now = new Date().toISOString()
+  if (!user || !db) {
+    // Signed-out submit: judged, but no history is saved.
+    return Response.json({
+      mode,
+      verdict: result.verdict,
+      testsPassed,
+      testsTotal: exercise.tests.length,
+      runtimeMs,
+      compileOutput: result.compileOutput,
+      results,
+      firstFailure: result.firstFailure ?? null,
+      saved: false,
+    })
+  }
   try {
     await db
       .prepare(

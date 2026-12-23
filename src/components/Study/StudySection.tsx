@@ -21,6 +21,10 @@ import {
   libraryLecturesFor,
 } from '@/lib/study/library'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
+import {
+  applyLocalAction,
+  loadLocalState,
+} from '@/lib/study/local-state'
 import type {
   Flashcard,
   QuizQuestion,
@@ -62,6 +66,8 @@ export interface RubricAttemptRow {
   total_points: number
   duration_sec: number
   created_at: string
+  answers?: unknown
+  checkedCriteria?: string[]
 }
 export interface SectionState {
   topics: TopicRow[]
@@ -149,6 +155,7 @@ export default function StudySection(props: StudySectionProps) {
     [setParams],
   )
   const [state, setState] = useState<SectionState | null>(null)
+  const [signedOut, setSignedOut] = useState(false)
   const [error, setError] = useState('')
   const [search, setSearch] = useState('')
   const [statusFilter, setStatusFilter] = useState('all')
@@ -165,8 +172,17 @@ export default function StudySection(props: StudySectionProps) {
   const load = useCallback(async () => {
     try {
       const res = await fetch(`/api/state?section=${section}`)
+      if (res.status === 401) {
+        // Signed out: content is public, progress stays local.
+        setSignedOut(true)
+        setState(loadLocalState(section))
+        setNow(Date.now())
+        setError('')
+        return
+      }
       const body = (await res.json()) as SectionState & { error?: string }
       if (!res.ok) throw new Error(body.error ?? `request failed: ${res.status}`)
+      setSignedOut(false)
       setState(body as SectionState)
       setNow(Date.now())
       setError('')
@@ -185,6 +201,10 @@ export default function StudySection(props: StudySectionProps) {
       payload: Record<string, unknown>,
       opts?: { reload?: boolean },
     ) => {
+      if (signedOut) {
+        setState(applyLocalAction(section, payload))
+        return true
+      }
       try {
         const res = await fetch('/api/state', {
           method: 'POST',
@@ -203,7 +223,7 @@ export default function StudySection(props: StudySectionProps) {
       if (opts?.reload !== false) await load()
       return true
     },
-    [load, section],
+    [load, section, signedOut],
   )
 
   const setting = (key: string) => state?.settings[`${settingsPrefix}${key}`]
@@ -285,6 +305,14 @@ export default function StudySection(props: StudySectionProps) {
   return (
     <div className="study-study">
       {error ? <p role="alert" className="study-alert">{error}</p> : null}
+      {signedOut ? (
+        <p className="study-callout">
+          You are browsing signed out — everything works, and progress is
+          kept in this browser only. <Link href="/sign-in">Sign in</Link>{' '}
+          or <Link href="/sign-up">create an account</Link> to save and
+          sync it; local progress merges into your account.
+        </p>
+      ) : null}
       <PlanBar
         plan={plan}
         normalPlanLabel={`Normal (~${Math.max(...units.map((u) => u.normalWeek))} weeks)`}
@@ -1325,12 +1353,20 @@ export function useSectionState(section: SectionId): {
   error: string
 } {
   const [state, setState] = useState<SectionState | null>(null)
+  const [signedOut, setSignedOut] = useState(false)
   const [error, setError] = useState('')
   const load = useCallback(async () => {
     try {
       const res = await fetch(`/api/state?section=${section}`)
+      if (res.status === 401) {
+        setSignedOut(true)
+        setState(loadLocalState(section))
+        setError('')
+        return
+      }
       const body = (await res.json()) as SectionState & { error?: string }
       if (!res.ok) throw new Error(body.error ?? `request failed: ${res.status}`)
+      setSignedOut(false)
       setState(body as SectionState)
       setError('')
     } catch (e) {
@@ -1346,6 +1382,10 @@ export function useSectionState(section: SectionId): {
       payload: Record<string, unknown>,
       opts?: { reload?: boolean },
     ) => {
+      if (signedOut) {
+        setState(applyLocalAction(section, payload))
+        return true
+      }
       try {
         const res = await fetch('/api/state', {
           method: 'POST',
@@ -1364,7 +1404,7 @@ export function useSectionState(section: SectionId): {
       if (opts?.reload !== false) await load()
       return true
     },
-    [load, section],
+    [load, section, signedOut],
   )
   if (!state) return { ctx: null, error }
   return {

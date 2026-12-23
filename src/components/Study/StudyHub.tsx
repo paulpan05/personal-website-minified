@@ -9,6 +9,7 @@ import {
   DEFAULT_NEW_CARDS_PER_DAY,
   dueCardCounts,
 } from '@/lib/study/polish-logic'
+import { loadLocalState } from '@/lib/study/local-state'
 
 type SectionId = 'system-design' | 'dsa'
 type ErrorKind = 'auth' | 'server'
@@ -49,11 +50,13 @@ async function fetchSummary(
 ): Promise<SectionResult> {
   try {
     const res = await fetch(`/api/state?section=${section}`)
-    if (res.status === 401 || res.status === 403) {
-      return { summary: null, error: 'auth' }
+    if (!res.ok && res.status !== 401 && res.status !== 403) {
+      return { summary: null, error: 'server' }
     }
-    if (!res.ok) return { summary: null, error: 'server' }
-    const body = (await res.json()) as Record<string, unknown> & {
+    // Signed out: summarize local progress; content is public.
+    const body = (res.ok
+      ? await res.json()
+      : loadLocalState(section)) as Record<string, unknown> & {
       topics?: Array<{ status: string }>
       cards?: Array<{ card_id: string; due_at: string }>
       activity?: Array<{ day: string }>
@@ -279,7 +282,7 @@ export default function StudyHub() {
         ) : (
           <p className="study-unit-meta" role="alert">
             {error === 'auth'
-              ? 'Sign-in required — reload after signing in via Cloudflare Access.'
+              ? 'Progress unavailable.'
               : 'Progress unavailable (server error) — your saved progress is unaffected.'}
           </p>
         )}
@@ -344,7 +347,7 @@ export default function StudyHub() {
       </div>
       <p className="study-callout">
         ◐ Units and library families carry short + deep-dive lecture
-        videos. Progress, streak, and settings sync per user in D1.
+        videos. Signed out, progress stays in this browser; sign in to sync it to your account.
       </p>
     </div>
   )
