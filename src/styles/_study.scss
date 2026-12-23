@@ -1702,6 +1702,63 @@
   cursor: default;
 }
 
+// Google Sign-In branding guidelines: official multicolor "G",
+// Roboto, light button (#fff / #1f1f1f / #747775 border) with a
+// dark variant (#131314 / #e3e3e3 / #8e918f) under
+// prefers-color-scheme. Brand colors are intentionally not design
+// tokens — Google requires these exact values.
+button.study-google-button {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.5rem;
+  padding: 0.5625rem 1rem;
+  border: 1px solid #747775;
+  border-radius: 0.25rem;
+  background-color: #ffffff;
+  color: #1f1f1f;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.015625rem;
+  cursor: pointer;
+}
+
+button.study-google-button:hover:not(:disabled) {
+  background-color: #f8f9fa;
+  box-shadow: 0 1px 2px rgb(60 64 67 / 30%), 0 1px 3px 1px rgb(60 64 67 / 15%);
+}
+
+button.study-google-button:focus-visible {
+  outline: 2px solid #1a73e8;
+  outline-offset: 2px;
+}
+
+button.study-google-button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.study-google-button-logo {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  button.study-google-button {
+    border-color: #8e918f;
+    background-color: #131314;
+    color: #e3e3e3;
+  }
+
+  button.study-google-button:hover:not(:disabled) {
+    background-color: #1f1f20;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 50%), 0 1px 3px 1px rgb(0 0 0 / 30%);
+  }
+}
+
 .study-auth-inline {
   padding: 0.125rem 0.75rem;
   border: 1px solid $border;
