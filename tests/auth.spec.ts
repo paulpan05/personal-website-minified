@@ -112,11 +112,11 @@ test("google button hidden until OAuth credentials configured", async ({
 	// must keep the button (and provider) off entirely.
 	await page.goto("/sign-in");
 	await expect(
-		page.getByRole("button", { name: "Continue with Google" }),
+		page.getByRole("button", { name: "Sign in with Google" }),
 	).toHaveCount(0);
 	await page.goto("/sign-up");
 	await expect(
-		page.getByRole("button", { name: "Continue with Google" }),
+		page.getByRole("button", { name: "Sign in with Google" }),
 	).toHaveCount(0);
 });
 
