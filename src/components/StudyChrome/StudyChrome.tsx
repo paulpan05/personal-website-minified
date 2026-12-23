@@ -21,6 +21,7 @@ const AUTH_ROUTES = [
   '/reset-password',
   '/verify-email',
   '/account',
+  '/privacy',
 ]
 
 function isStudyRoute(pathname: string): boolean {
@@ -137,6 +138,7 @@ function StudyFooter({ parentSite }: { parentSite: ParentSite }) {
             {link.label}
           </Link>
         ))}
+        <Link href="/privacy">Privacy</Link>
         <a href={parentSite.href}>
           {parentSite.label} <span aria-hidden="true">↗</span>
         </a>

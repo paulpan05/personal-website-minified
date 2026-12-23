@@ -119,3 +119,29 @@ test("google button hidden until OAuth credentials configured", async ({
 		page.getByRole("button", { name: "Continue with Google" }),
 	).toHaveCount(0);
 });
+
+test("privacy policy is reachable and linked from auth and footer", async ({
+	page,
+}) => {
+	await page.goto("/privacy");
+	await expect(
+		page.getByRole("heading", { name: "Privacy Policy", level: 1 }),
+	).toBeVisible();
+	await expect(
+		page.getByText(/does not sell personal data/).first(),
+	).toBeVisible();
+	await expect(
+		page.getByRole("link", { name: "personal@panpaul.com" }),
+	).toBeVisible();
+	await page.goto("/sign-in");
+	await expect(
+		page.getByRole("main").getByRole("link", { name: "Privacy Policy" }),
+	).toBeVisible();
+	await page.goto("/sign-up");
+	await expect(
+		page.getByRole("main").getByRole("link", { name: "Privacy Policy" }),
+	).toBeVisible();
+	await expect(
+		page.locator("footer").getByRole("link", { name: "Privacy" }),
+	).toBeVisible();
+});
