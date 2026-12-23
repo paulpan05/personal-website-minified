@@ -18,6 +18,7 @@ import {
 } from '@/lib/study/library'
 import { LIBRARY_TABLES } from '@/lib/study/library-tables'
 import { DSA_UNITS } from '@/lib/dsa/content'
+import LibraryAssessment from '@/components/Study/LibraryAssessment'
 
 function unitTitle(unitId: string): string {
   return DSA_UNITS.find((u) => u.id === unitId)?.title ?? unitId
@@ -211,6 +212,7 @@ export default function LibrarySection() {
               videos.
             </p>
           )}
+          <LibraryAssessment familyId={family.id} />
           <h4>Related DSA units</h4>
           <ul>
             {family.relatedUnits.map((unitId) => (

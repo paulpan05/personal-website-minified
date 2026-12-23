@@ -13,6 +13,15 @@ export function isStudySection(value: unknown): value is StudySection {
   return value === 'system-design' || value === 'dsa'
 }
 
+/** Sections with card/quiz progress in /api/state (library has no units/plans). */
+export type AssessmentSection = StudySection | 'library'
+
+export function isAssessmentSection(
+  value: unknown,
+): value is AssessmentSection {
+  return isStudySection(value) || value === 'library'
+}
+
 export interface SourceLink {
   title: string
   url: string

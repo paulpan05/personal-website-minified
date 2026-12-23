@@ -9,6 +9,8 @@ import {
 } from "../src/lib/dsa/content";
 import { DSA_EXERCISES_SERVER } from "../src/lib/dsa/exercises-server";
 import { RUBRIC_SECTIONS } from "../src/lib/study/types";
+import { LIBRARY_CARDS, LIBRARY_QUIZ } from "../src/lib/study/library-assessment";
+import { LIBRARY_FAMILIES } from "../src/lib/study/library";
 
 // Content integrity: vetted-source rule + judging completeness.
 // These run in Node (no browser) as part of `npm test`.
@@ -98,5 +100,22 @@ test("every dsa exercise has hidden tests and reference solutions", () => {
 		expect(exercise.sources.length, `${exercise.id} sources`).toBeGreaterThan(0);
 		expect(exercise.sampleInput.length).toBeGreaterThan(0);
 		expect(exercise.sampleOutput.length).toBeGreaterThan(0);
+	}
+});
+
+test("library assessment integrity", () => {
+	unique(LIBRARY_CARDS.map((c) => c.id), "library cards");
+	unique(LIBRARY_QUIZ.map((q) => q.id), "library quiz");
+	const familyIds = new Set(LIBRARY_FAMILIES.map((f) => f.id));
+	for (const card of LIBRARY_CARDS) expect(familyIds.has(card.unitId), card.id).toBe(true);
+	for (const q of LIBRARY_QUIZ) {
+		expect(familyIds.has(q.unitId), q.id).toBe(true);
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+		expect(q.explanation.length).toBeGreaterThan(0);
+	}
+	for (const fam of LIBRARY_FAMILIES) {
+		expect(LIBRARY_CARDS.some((c) => c.unitId === fam.id), fam.id).toBe(true);
+		expect(LIBRARY_QUIZ.some((q) => q.unitId === fam.id), fam.id).toBe(true);
 	}
 });

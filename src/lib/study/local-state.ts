@@ -45,7 +45,7 @@ export function saveLocalState(section: string, state: SectionState): void {
 }
 
 export function hasLocalProgress(): boolean {
-  for (const section of ['system-design', 'dsa']) {
+  for (const section of ['system-design', 'dsa', 'library']) {
     const s = loadLocalState(section)
     if (
       s.topics.length ||
@@ -61,7 +61,7 @@ export function hasLocalProgress(): boolean {
 }
 
 export function clearLocalProgress(): void {
-  for (const section of ['system-design', 'dsa']) {
+  for (const section of ['system-design', 'dsa', 'library']) {
     window.localStorage.removeItem(KEY_PREFIX + section)
   }
 }
@@ -190,7 +190,7 @@ export function applyLocalAction(
  */
 export async function mergeLocalProgress(): Promise<string> {
   const sections: Record<string, SectionState> = {}
-  for (const section of ['system-design', 'dsa']) {
+  for (const section of ['system-design', 'dsa', 'library']) {
     sections[section] = loadLocalState(section)
   }
   const res = await fetch('/api/state', {
