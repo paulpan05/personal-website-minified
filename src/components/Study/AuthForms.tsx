@@ -240,12 +240,12 @@ export function SignUpForm({ turnstileSiteKey }: { turnstileSiteKey: string | nu
         />
       </label>
       <label>
-        Password (at least 10 characters)
+        Password (at least 8 characters)
         <input
           type="password"
           autoComplete="new-password"
           required
-          minLength={10}
+          minLength={8}
           value={password}
           onChange={(e) => setPassword(e.target.value)}
         />
@@ -351,12 +351,12 @@ export function ResetPasswordForm() {
     <form className="study-auth-form" onSubmit={onSubmit}>
       {error ? <p className="study-alert" role="alert">{error}</p> : null}
       <label>
-        New password (at least 10 characters)
+        New password (at least 8 characters)
         <input
           type="password"
           autoComplete="new-password"
           required
-          minLength={10}
+          minLength={8}
           value={password}
           onChange={(e) => setPassword(e.target.value)}
         />
@@ -526,12 +526,12 @@ export function AccountPanel() {
           />
         </label>
         <label>
-          New password (at least 10 characters)
+          New password (at least 8 characters)
           <input
             type="password"
             autoComplete="new-password"
             required
-            minLength={10}
+            minLength={8}
             value={newPassword}
             onChange={(e) => setNewPassword(e.target.value)}
           />

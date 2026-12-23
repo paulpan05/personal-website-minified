@@ -150,7 +150,7 @@ export function createAuth(requestHeaders: Headers) {
     emailAndPassword: {
       enabled: true,
       requireEmailVerification: true,
-      minPasswordLength: 10,
+      minPasswordLength: 8,
       sendResetPassword: async ({ user, url }) => {
         await sendAuthEmail(
           env,
