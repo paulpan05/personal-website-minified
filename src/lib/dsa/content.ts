@@ -961,8 +961,14 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   {
     "id": "dsa-card-arrays-strings-2",
     "unitId": "arrays-strings",
-    "front": "Prefix sums: query cost after preprocessing?",
-    "back": "O(1) per range-sum query: prefix[r] - prefix[l] with half-open intervals, after O(n) preprocessing."
+    "front": "Prefix sums: range-sum query cost and formula?",
+    "back": "O(1) per query: prefix[r] - prefix[l] for the half-open range [l, r)."
+  },
+  {
+    "id": "dsa-card-arrays-strings-2-b",
+    "unitId": "arrays-strings",
+    "front": "Prefix sums: preprocessing cost?",
+    "back": "O(n) time to build the prefix array before queries are answered."
   },
   {
     "id": "dsa-card-arrays-strings-3",
@@ -986,7 +992,13 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "id": "dsa-card-linked-lists-3",
     "unitId": "linked-lists",
     "front": "Cost of deleting a known node in a singly linked list?",
-    "back": "O(1) only with a predecessor reference (or by copying the successor's value, which fails for the tail); otherwise O(n) to find the predecessor."
+    "back": "O(1) only with a predecessor reference; without one, finding the predecessor costs O(n)."
+  },
+  {
+    "id": "dsa-card-linked-lists-3-b",
+    "unitId": "linked-lists",
+    "front": "Copy-successor deletion trick in a singly linked list: limit?",
+    "back": "Copying the successor's value over the node and unlinking the successor deletes in O(1), but it fails for the tail, which has no successor."
   },
   {
     "id": "dsa-card-stacks-queues-1",
@@ -1021,8 +1033,14 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   {
     "id": "dsa-card-hash-tables-3",
     "unitId": "hash-tables",
-    "front": "When choose a balanced BST over a hash table?",
-    "back": "When ordered operations are needed: predecessor/successor, range queries, sorted iteration, or worst-case guarantees."
+    "front": "When choose a balanced BST over a hash table for order?",
+    "back": "When ordered operations are needed: predecessor/successor, range queries, or sorted iteration."
+  },
+  {
+    "id": "dsa-card-hash-tables-3-b",
+    "unitId": "hash-tables",
+    "front": "When choose a balanced BST over a hash table for guarantees?",
+    "back": "When worst-case guarantees are needed rather than expected-time hashing bounds."
   },
   {
     "id": "dsa-card-trees-bst-1",
@@ -1045,8 +1063,14 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   {
     "id": "dsa-card-balanced-trees-1",
     "unitId": "balanced-trees",
-    "front": "Red-black height guarantee mechanism?",
-    "back": "Color invariants (no red-red edges, equal black-height) force height O(log n); rotations/recoloring restore them after updates."
+    "front": "Red-black invariants that force O(log n) height?",
+    "back": "No red-red edges and equal black-height on every root-to-leaf path force height O(log n)."
+  },
+  {
+    "id": "dsa-card-balanced-trees-1-b",
+    "unitId": "balanced-trees",
+    "front": "How are red-black invariants restored after updates?",
+    "back": "Rotations and recoloring restore the color invariants after insertion/deletion."
   },
   {
     "id": "dsa-card-balanced-trees-2",
@@ -1069,8 +1093,14 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   {
     "id": "dsa-card-heaps-priority-queues-2",
     "unitId": "heaps-priority-queues",
-    "front": "Selecting k largest of n: structure and cost?",
-    "back": "A min-heap of size k: O(n log k) time, O(k) space."
+    "front": "Selecting k largest of n: structure and time?",
+    "back": "A min-heap of size k scanned over all n items: O(n log k) time."
+  },
+  {
+    "id": "dsa-card-heaps-priority-queues-2-b",
+    "unitId": "heaps-priority-queues",
+    "front": "Selecting k largest of n with a size-k heap: space?",
+    "back": "O(k) auxiliary space for the heap."
   },
   {
     "id": "dsa-card-heaps-priority-queues-3",
@@ -1093,8 +1123,14 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   {
     "id": "dsa-card-tries-3",
     "unitId": "tries",
-    "front": "What extra field enables prefix counting?",
-    "back": "A subtree word count at each node, incremented on insert along the path."
+    "front": "What extra field enables trie prefix counting?",
+    "back": "A subtree word count stored at each node."
+  },
+  {
+    "id": "dsa-card-tries-3-b",
+    "unitId": "tries",
+    "front": "How is a trie's subtree word count maintained?",
+    "back": "Increment it at every node along the inserted word's path."
   },
   {
     "id": "dsa-card-sorting-1",
@@ -1112,7 +1148,13 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "id": "dsa-card-sorting-3",
     "unitId": "sorting",
     "front": "What is sort stability?",
-    "back": "Equal keys retain their original relative order; required by radix sort's per-digit passes and multi-key sorting."
+    "back": "Equal keys retain their original relative order after sorting."
+  },
+  {
+    "id": "dsa-card-sorting-3-b",
+    "unitId": "sorting",
+    "front": "Where is sort stability required?",
+    "back": "Radix sort's per-digit passes and multi-key sorting (least- to most-significant key) rely on stable passes."
   },
   {
     "id": "dsa-card-binary-search-1",
@@ -1142,19 +1184,37 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "id": "dsa-card-graphs-traversal-2",
     "unitId": "graphs-traversal",
     "front": "Topological order exists iff?",
-    "back": "The directed graph is acyclic; Kahn's algorithm or DFS finish times produce one, and detect cycles when they cannot."
+    "back": "The directed graph is acyclic."
+  },
+  {
+    "id": "dsa-card-graphs-traversal-2-b",
+    "unitId": "graphs-traversal",
+    "front": "Which algorithms produce a topological order, and detect its absence?",
+    "back": "Kahn's algorithm (zero-indegree removal) or DFS finish times; each detects a cycle when it cannot emit all vertices."
   },
   {
     "id": "dsa-card-graphs-traversal-3",
     "unitId": "graphs-traversal",
     "front": "Adjacency list vs matrix space?",
-    "back": "Θ(V + E) vs Θ(V^2); matrix gives O(1) edge-existence checks."
+    "back": "Θ(V + E) for adjacency lists vs Θ(V^2) for an adjacency matrix."
+  },
+  {
+    "id": "dsa-card-graphs-traversal-3-b",
+    "unitId": "graphs-traversal",
+    "front": "Adjacency matrix advantage for edge existence?",
+    "back": "O(1) edge-existence checks by direct indexing."
   },
   {
     "id": "dsa-card-shortest-paths-1",
     "unitId": "shortest-paths",
-    "front": "Dijkstra's precondition and heap complexity?",
-    "back": "Nonnegative weights; O((V + E) log V) with a binary heap."
+    "front": "Dijkstra's precondition?",
+    "back": "All edge weights must be nonnegative."
+  },
+  {
+    "id": "dsa-card-shortest-paths-1-b",
+    "unitId": "shortest-paths",
+    "front": "Dijkstra's complexity with a binary heap?",
+    "back": "O((V + E) log V)."
   },
   {
     "id": "dsa-card-shortest-paths-2",
@@ -1165,14 +1225,26 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   {
     "id": "dsa-card-shortest-paths-3",
     "unitId": "shortest-paths",
-    "front": "Shortest paths in a DAG with negative edges?",
-    "back": "Relax in topological order: Θ(V + E), negative edges allowed, no cycles possible."
+    "front": "Shortest paths in a DAG with negative edges: method?",
+    "back": "Relax edges in topological order; negative edges are allowed because no cycles exist."
+  },
+  {
+    "id": "dsa-card-shortest-paths-3-b",
+    "unitId": "shortest-paths",
+    "front": "Shortest paths in a DAG: complexity?",
+    "back": "Θ(V + E)."
   },
   {
     "id": "dsa-card-minimum-spanning-trees-1",
     "unitId": "minimum-spanning-trees",
     "front": "Cut property?",
-    "back": "The lightest edge crossing any cut belongs to some minimum spanning tree; Kruskal and Prim both exploit it."
+    "back": "The lightest edge crossing any cut belongs to some minimum spanning tree."
+  },
+  {
+    "id": "dsa-card-minimum-spanning-trees-1-b",
+    "unitId": "minimum-spanning-trees",
+    "front": "Which MST algorithms exploit the cut property?",
+    "back": "Both Kruskal's and Prim's algorithms."
   },
   {
     "id": "dsa-card-minimum-spanning-trees-2",
@@ -1184,7 +1256,13 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "id": "dsa-card-minimum-spanning-trees-3",
     "unitId": "minimum-spanning-trees",
     "front": "Is the MST path the shortest path between two vertices?",
-    "back": "No: it minimizes total tree weight (and the maximum edge on tree paths), not pairwise path sums."
+    "back": "No: an MST minimizes total tree weight, not pairwise path sums."
+  },
+  {
+    "id": "dsa-card-minimum-spanning-trees-3-b",
+    "unitId": "minimum-spanning-trees",
+    "front": "Minimax property of MST paths?",
+    "back": "The MST path between two vertices minimizes the maximum edge weight along the path, even though it need not minimize total path weight."
   },
   {
     "id": "dsa-card-union-find-1",
@@ -1225,8 +1303,14 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   {
     "id": "dsa-card-dynamic-programming-1",
     "unitId": "dynamic-programming",
-    "front": "Two conditions for DP?",
-    "back": "Optimal substructure and overlapping subproblems; then define state, recurrence, base cases, evaluation order."
+    "front": "DP precondition: optimal substructure?",
+    "back": "An optimal solution is composed of optimal solutions to its subproblems."
+  },
+  {
+    "id": "dsa-card-dynamic-programming-1-b",
+    "unitId": "dynamic-programming",
+    "front": "DP precondition: overlapping subproblems?",
+    "back": "The same subproblems recur across branches, so storing their answers avoids recomputation."
   },
   {
     "id": "dsa-card-dynamic-programming-2",
@@ -1244,13 +1328,25 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "id": "dsa-card-greedy-1",
     "unitId": "greedy",
     "front": "Interval scheduling greedy rule?",
-    "back": "Repeatedly take the compatible interval with earliest finish time; correctness by exchange argument."
+    "back": "Repeatedly take the compatible interval with the earliest finish time."
+  },
+  {
+    "id": "dsa-card-greedy-1-b",
+    "unitId": "greedy",
+    "front": "How is earliest-finish interval scheduling proved correct?",
+    "back": "By an exchange argument: swapping in the earliest-finishing interval never harms an optimal solution."
   },
   {
     "id": "dsa-card-greedy-2",
     "unitId": "greedy",
     "front": "How is a greedy rule proved?",
-    "back": "Exchange argument / greedy-choice property plus optimal substructure — examples can only refute, never prove."
+    "back": "By an exchange argument, or by establishing the greedy-choice property plus optimal substructure."
+  },
+  {
+    "id": "dsa-card-greedy-2-b",
+    "unitId": "greedy",
+    "front": "Can examples prove a greedy rule?",
+    "back": "No: examples can only refute a rule via counterexample, never prove it."
   },
   {
     "id": "dsa-card-greedy-3",
@@ -1280,7 +1376,13 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "id": "dsa-card-bit-manipulation-1",
     "unitId": "bit-manipulation",
     "front": "x & (x - 1) does what?",
-    "back": "Clears the lowest set bit of x; iterating counts set bits in time proportional to their number."
+    "back": "Clears the lowest set bit of x."
+  },
+  {
+    "id": "dsa-card-bit-manipulation-1-b",
+    "unitId": "bit-manipulation",
+    "front": "Counting set bits by repeated x & (x - 1): cost?",
+    "back": "One iteration per set bit, so time proportional to the number of set bits."
   },
   {
     "id": "dsa-card-bit-manipulation-2",
@@ -1298,7 +1400,13 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "id": "dsa-card-string-algorithms-1",
     "unitId": "string-algorithms",
     "front": "KMP prefix function definition?",
-    "back": "π[i] = length of the longest proper prefix of pattern[..i] that is also a suffix; it tells how far to fall back on mismatch."
+    "back": "π[i] = length of the longest proper prefix of pattern[..i] that is also a suffix of it."
+  },
+  {
+    "id": "dsa-card-string-algorithms-1-b",
+    "unitId": "string-algorithms",
+    "front": "What does the KMP prefix function tell you on a mismatch?",
+    "back": "How far the pattern can fall back (to π of the matched length) without rechecking text characters."
   },
   {
     "id": "dsa-card-string-algorithms-2",
@@ -1312,108 +1420,222 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "front": "Rabin-Karp hash match handling?",
     "back": "Verify character-by-character on a fingerprint match, unless collision probability is explicitly bounded and accepted."
   },
-{
-  "id": "dsa-card-complexity-amortized-cov1",
-  "unitId": "complexity-amortized",
-  "front": "What do O, Ω, and Θ each claim?",
-  "back": "O(f) is an asymptotic upper bound, Ω(f) an asymptotic lower bound, Θ(f) both (tight up to constant factors). None is an exact runtime, and each must be attached to a case: worst, average, or expected (CLRS Ch. 3)."
-},
-{
-  "id": "dsa-card-complexity-amortized-cov2",
-  "unitId": "complexity-amortized",
-  "front": "Aggregate vs accounting vs potential method?",
-  "back": "Aggregate: bound total cost of n operations, divide by n. Accounting: charge each operation an amortized cost and bank surplus as credit on objects. Potential: credit is a function Φ(state); amortized cost = actual cost + ΔΦ. All three prove the same bound (CLRS Ch. 16)."
-},
-{
-  "id": "dsa-card-complexity-amortized-cov3",
-  "unitId": "complexity-amortized",
-  "front": "Why can an O bound mislead when choosing algorithms?",
-  "back": "It hides constant factors and lower-order terms, and may not be tight: an O(n^2) algorithm can be Θ(n) in fact, or faster than an O(n log n) one at the input sizes that matter. A Θ bound costs more proof effort but says more."
-},
+  {
+    "id": "dsa-card-complexity-amortized-cov1",
+    "unitId": "complexity-amortized",
+    "front": "What does O(f(n)) claim?",
+    "back": "An asymptotic upper bound: growth at most f(n) up to constant factors, not an exact runtime."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov1-b",
+    "unitId": "complexity-amortized",
+    "front": "What does Ω(f(n)) claim?",
+    "back": "An asymptotic lower bound: growth at least f(n) up to constant factors, not an exact runtime."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov1-c",
+    "unitId": "complexity-amortized",
+    "front": "What does Θ(f(n)) claim?",
+    "back": "Both bounds: growth equal to f(n) up to constant factors (tight), not an exact runtime."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov1-d",
+    "unitId": "complexity-amortized",
+    "front": "Asymptotic notation vs case: what must be stated separately?",
+    "back": "Which case the bound refers to — worst, average, or expected; notation alone does not say (CLRS Ch. 3)."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov2",
+    "unitId": "complexity-amortized",
+    "front": "Aggregate method of amortized analysis?",
+    "back": "Bound the total cost of n operations, then divide by n (CLRS Ch. 16)."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov2-b",
+    "unitId": "complexity-amortized",
+    "front": "Accounting method of amortized analysis?",
+    "back": "Charge each operation an amortized cost and bank any surplus as credit on objects to pay for later expensive operations (CLRS Ch. 16)."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov2-c",
+    "unitId": "complexity-amortized",
+    "front": "Potential method of amortized analysis?",
+    "back": "Credit is a function Φ(state); amortized cost = actual cost + ΔΦ. All three methods prove the same bound (CLRS Ch. 16)."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov3",
+    "unitId": "complexity-amortized",
+    "front": "How can a non-tight O bound mislead algorithm choice?",
+    "back": "An O(n^2) bound may not be tight: the algorithm could be Θ(n) in fact."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov3-b",
+    "unitId": "complexity-amortized",
+    "front": "How can hidden constants in an O bound mislead algorithm choice?",
+    "back": "O hides constant factors and lower-order terms, so an asymptotically worse algorithm can be faster at the input sizes that matter."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov3-c",
+    "unitId": "complexity-amortized",
+    "front": "What does a Θ bound buy over an O bound, at what price?",
+    "back": "It says more (tight up to constants) but costs more proof effort."
+  },
 {
   "id": "dsa-card-complexity-amortized-cov4",
   "unitId": "complexity-amortized",
   "front": "What does amortized O(1) append not guarantee?",
   "back": "Per-operation latency: the append that triggers a resize costs Θ(n). Amortized O(1) bounds the average over a sequence, so it is the wrong guarantee when worst-case latency matters."
 },
-{
-  "id": "dsa-card-complexity-amortized-cov5",
-  "unitId": "complexity-amortized",
-  "front": "What must accompany any asymptotic bound?",
-  "back": "What n measures (elements, bits, vertices+edges, key length) and which case is bounded. A bound without its input-size variable is ambiguous — e.g. knapsack DP is polynomial in capacity but exponential in capacity's bit length."
-},
-{
-  "id": "dsa-card-arrays-strings-cov1",
-  "unitId": "arrays-strings",
-  "front": "Array indexed access vs middle insertion cost, and why?",
-  "back": "Contiguous storage makes a[i] an address computation: O(1). Inserting/deleting in the middle shifts every later element: Θ(n) moves. The same contiguity gives cache locality."
-},
+  {
+    "id": "dsa-card-complexity-amortized-cov5",
+    "unitId": "complexity-amortized",
+    "front": "What must an asymptotic bound say about n?",
+    "back": "What n measures — elements, bits, vertices+edges, key length. E.g. knapsack DP is polynomial in capacity but exponential in capacity's bit length."
+  },
+  {
+    "id": "dsa-card-complexity-amortized-cov5-b",
+    "unitId": "complexity-amortized",
+    "front": "What must an asymptotic bound say about case?",
+    "back": "Which case is bounded: worst, average, or expected."
+  },
+  {
+    "id": "dsa-card-arrays-strings-cov1",
+    "unitId": "arrays-strings",
+    "front": "Array indexed access vs middle insertion cost, and why?",
+    "back": "Contiguous storage makes a[i] an address computation: O(1). Inserting/deleting in the middle shifts every later element: Θ(n) moves."
+  },
+  {
+    "id": "dsa-card-arrays-strings-cov1-b",
+    "unitId": "arrays-strings",
+    "front": "Why do arrays have good cache locality?",
+    "back": "Contiguous storage means neighboring elements share cache lines and prefetch well."
+  },
 {
   "id": "dsa-card-arrays-strings-cov2",
   "unitId": "arrays-strings",
   "front": "Array vs linked list: the deciding factors?",
   "back": "Array: O(1) indexed access and cache locality, Θ(n) middle splice, bulk copy on growth. Linked list: O(1) splice after a known node and no bulk copying, but O(k) to reach element k, per-node allocation, poor locality."
 },
-{
-  "id": "dsa-card-arrays-strings-cov3",
-  "unitId": "arrays-strings",
-  "front": "When is preprocessing (prefix sums, sorting) worth it?",
-  "back": "When query count amortizes setup: O(n) prefix sums make each range query O(1); O(n log n) sorting makes scans/searches cheap. For a single query, preprocessing usually costs more than answering directly. Extra space is the other price."
-},
+  {
+    "id": "dsa-card-arrays-strings-cov3",
+    "unitId": "arrays-strings",
+    "front": "When is preprocessing (prefix sums, sorting) worth it?",
+    "back": "When query count amortizes setup: O(n) prefix sums make each range query O(1); O(n log n) sorting makes scans/searches cheap. For a single query, preprocessing usually costs more than answering directly."
+  },
+  {
+    "id": "dsa-card-arrays-strings-cov3-b",
+    "unitId": "arrays-strings",
+    "front": "What is the other price of preprocessing besides setup time?",
+    "back": "Extra space for the preprocessed structure."
+  },
 {
   "id": "dsa-card-arrays-strings-cov4",
   "unitId": "arrays-strings",
   "front": "Why half-open intervals [l, r) for windows and ranges?",
   "back": "Length is r-l, empty is l==r, and adjacent ranges [l,m),[m,r) compose without overlap or gap — which removes most off-by-one errors at boundaries."
 },
-{
-  "id": "dsa-card-arrays-strings-cov5",
-  "unitId": "arrays-strings",
-  "front": "Two silent array hazards: aliasing and overflow?",
-  "back": "Mutating an array another reference (or a sortedness assumption) depends on corrupts that view; summing many fixed-width integers can overflow — accumulate in a wider type and state the bound."
-},
-{
-  "id": "dsa-card-linked-lists-cov1",
-  "unitId": "linked-lists",
-  "front": "Linked-list operation costs by position?",
-  "back": "Head insert/delete O(1); splice after a known node O(1); reaching the k-th element O(k) — there is no indexed access. Tail append is O(1) only with a tail pointer."
-},
-{
-  "id": "dsa-card-linked-lists-cov2",
-  "unitId": "linked-lists",
-  "front": "How is a singly linked list reversed in place?",
-  "back": "Walk with three references (prev, curr, next): save next, point curr.next at prev, advance both. O(n) time, O(1) extra space, no values move."
-},
+  {
+    "id": "dsa-card-arrays-strings-cov5",
+    "unitId": "arrays-strings",
+    "front": "Array aliasing hazard?",
+    "back": "Mutating an array that another reference (or a sortedness assumption) depends on corrupts that view."
+  },
+  {
+    "id": "dsa-card-arrays-strings-cov5-b",
+    "unitId": "arrays-strings",
+    "front": "Integer overflow hazard when summing array values?",
+    "back": "Summing many fixed-width integers can overflow; accumulate in a wider type and state the bound."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov1",
+    "unitId": "linked-lists",
+    "front": "Linked-list head insert/delete cost?",
+    "back": "O(1)."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov1-b",
+    "unitId": "linked-lists",
+    "front": "Linked-list splice after a known node cost?",
+    "back": "O(1) pointer rewiring."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov1-c",
+    "unitId": "linked-lists",
+    "front": "Cost of reaching the k-th element of a linked list?",
+    "back": "O(k) — there is no indexed access."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov1-d",
+    "unitId": "linked-lists",
+    "front": "Linked-list tail append cost?",
+    "back": "O(1) only with a tail pointer; otherwise it requires a scan to the end."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov2",
+    "unitId": "linked-lists",
+    "front": "How is a singly linked list reversed in place?",
+    "back": "Walk with three references (prev, curr, next): save next, point curr.next at prev, advance both. No values move."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov2-b",
+    "unitId": "linked-lists",
+    "front": "In-place linked-list reversal complexity?",
+    "back": "O(n) time, O(1) extra space."
+  },
 {
   "id": "dsa-card-linked-lists-cov3",
   "unitId": "linked-lists",
   "front": "Singly vs doubly linked: what does the extra pointer buy?",
   "back": "Backward traversal and O(1) deletion of a known node (its predecessor is reachable). Cost: one more pointer per node and more pointer updates per splice."
 },
-{
-  "id": "dsa-card-linked-lists-cov4",
-  "unitId": "linked-lists",
-  "front": "Why do linked structures lose to arrays in practice despite O(1) splice?",
-  "back": "Per-node allocation overhead and poor cache locality: following pointers jumps around memory, while array scans prefetch. They win by avoiding bulk copying on growth and by splicing at known nodes."
-},
-{
-  "id": "dsa-card-linked-lists-cov5",
-  "unitId": "linked-lists",
-  "front": "What must be saved before overwriting a next pointer?",
-  "back": "The rest of the list: once curr.next is overwritten without saving it, every later node is unreachable. Symmetrically, terminate the new tail with null after a splice or partition."
-},
-{
-  "id": "dsa-card-stacks-queues-cov1",
-  "unitId": "stacks-queues",
-  "front": "Stack vs queue as interface disciplines?",
-  "back": "Stack is LIFO (push/pop at one end), queue is FIFO (enqueue at back, dequeue at front). Both admit O(1) amortized operations via dynamic arrays or linked lists (CLRS Ch. 10; Sedgewick & Wayne §1.3)."
-},
-{
-  "id": "dsa-card-stacks-queues-cov2",
-  "unitId": "stacks-queues",
-  "front": "How does a circular buffer implement a bounded queue?",
-  "back": "Fixed array with head/tail indices taken modulo capacity; enqueue writes at tail, dequeue reads at head. Full vs empty is disambiguated by a size count or by wasting one slot."
-},
+  {
+    "id": "dsa-card-linked-lists-cov4",
+    "unitId": "linked-lists",
+    "front": "Why do linked structures lose to arrays in practice despite O(1) splice?",
+    "back": "Per-node allocation overhead and poor cache locality: following pointers jumps around memory, while array scans prefetch."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov4-b",
+    "unitId": "linked-lists",
+    "front": "When do linked structures win over arrays?",
+    "back": "By avoiding bulk copying on growth and by splicing at known nodes."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov5",
+    "unitId": "linked-lists",
+    "front": "What must be saved before overwriting a next pointer?",
+    "back": "The rest of the list: once curr.next is overwritten without saving it, every later node is unreachable."
+  },
+  {
+    "id": "dsa-card-linked-lists-cov5-b",
+    "unitId": "linked-lists",
+    "front": "After a splice or partition, what must happen to the new tail?",
+    "back": "Terminate it with null, or it still points into the rest of the old list."
+  },
+  {
+    "id": "dsa-card-stacks-queues-cov1",
+    "unitId": "stacks-queues",
+    "front": "Stack vs queue as interface disciplines?",
+    "back": "Stack is LIFO (push/pop at one end); queue is FIFO (enqueue at back, dequeue at front) (CLRS Ch. 10; Sedgewick & Wayne §1.3)."
+  },
+  {
+    "id": "dsa-card-stacks-queues-cov1-b",
+    "unitId": "stacks-queues",
+    "front": "Cost of stack/queue operations, and via what implementations?",
+    "back": "O(1) amortized per operation, via dynamic arrays or linked lists."
+  },
+  {
+    "id": "dsa-card-stacks-queues-cov2",
+    "unitId": "stacks-queues",
+    "front": "How does a circular buffer implement a bounded queue?",
+    "back": "Fixed array with head/tail indices taken modulo capacity; enqueue writes at tail, dequeue reads at head."
+  },
+  {
+    "id": "dsa-card-stacks-queues-cov2-b",
+    "unitId": "stacks-queues",
+    "front": "Circular buffer full vs empty: how distinguished?",
+    "back": "Head == tail in both cases, so track a size count or waste one slot."
+  },
 {
   "id": "dsa-card-stacks-queues-cov3",
   "unitId": "stacks-queues",
@@ -1432,12 +1654,18 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "Chaining vs open addressing?",
   "back": "Chaining stores colliding keys in per-bucket lists: pointer overhead, tolerates load factor above 1. Open addressing probes a sequence of array slots: cache-local, but deletion needs tombstones and performance degrades sharply as the table fills (CLRS Ch. 11)."
 },
-{
-  "id": "dsa-card-hash-tables-cov2",
-  "unitId": "hash-tables",
-  "front": "Why resize/rehash a hash table, and what does it cost?",
-  "back": "To keep load factor α=n/m bounded so expected search stays O(1+α)=O(1). Rehashing is Θ(n) when it happens; with geometric growth the amortized cost per insertion is O(1)."
-},
+  {
+    "id": "dsa-card-hash-tables-cov2",
+    "unitId": "hash-tables",
+    "front": "Why resize/rehash a hash table?",
+    "back": "To keep load factor α = n/m bounded so expected search stays O(1 + α) = O(1)."
+  },
+  {
+    "id": "dsa-card-hash-tables-cov2-b",
+    "unitId": "hash-tables",
+    "front": "What does hash-table rehashing cost?",
+    "back": "Θ(n) when it happens; with geometric growth the amortized cost per insertion is O(1)."
+  },
 {
   "id": "dsa-card-hash-tables-cov3",
   "unitId": "hash-tables",
@@ -1450,18 +1678,48 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "What questions can a hash set/map not answer?",
   "back": "Order questions: predecessor/successor, range scans, k-th smallest, sorted iteration. It answers membership and frequency only; iteration order is implementation-defined, not sorted."
 },
-{
-  "id": "dsa-card-trees-bst-cov1",
-  "unitId": "trees-bst",
-  "front": "The four traversals and their canonical uses?",
-  "back": "Preorder: copy/serialize (parent before children). Inorder: sorted order for a BST. Postorder: delete or aggregate children before parent. Level-order: BFS with a queue, level by level."
-},
-{
-  "id": "dsa-card-trees-bst-cov2",
-  "unitId": "trees-bst",
-  "front": "How do subtree-size augmentations give order statistics?",
-  "back": "Store each node's subtree size; to find k-th smallest compare k with left subtree size and descend one side: O(h). Rank is the symmetric walk. Sizes must be maintained on every update (CLRS Ch. 17 on augmentation)."
-},
+  {
+    "id": "dsa-card-trees-bst-cov1",
+    "unitId": "trees-bst",
+    "front": "Preorder traversal: canonical use?",
+    "back": "Copy/serialize a tree: parent before children."
+  },
+  {
+    "id": "dsa-card-trees-bst-cov1-b",
+    "unitId": "trees-bst",
+    "front": "Inorder traversal of a BST: canonical use?",
+    "back": "Yields keys in sorted order."
+  },
+  {
+    "id": "dsa-card-trees-bst-cov1-c",
+    "unitId": "trees-bst",
+    "front": "Postorder traversal: canonical use?",
+    "back": "Delete or aggregate children before their parent."
+  },
+  {
+    "id": "dsa-card-trees-bst-cov1-d",
+    "unitId": "trees-bst",
+    "front": "Level-order traversal: canonical use?",
+    "back": "Breadth-first, level by level, using a queue."
+  },
+  {
+    "id": "dsa-card-trees-bst-cov2",
+    "unitId": "trees-bst",
+    "front": "How do subtree sizes give k-th smallest in O(h)?",
+    "back": "Compare k with the left subtree's size and descend one side only (CLRS Ch. 17 on augmentation)."
+  },
+  {
+    "id": "dsa-card-trees-bst-cov2-b",
+    "unitId": "trees-bst",
+    "front": "How do subtree sizes give rank?",
+    "back": "The symmetric walk: accumulate left-subtree sizes (+1 per node passed) while descending toward the key."
+  },
+  {
+    "id": "dsa-card-trees-bst-cov2-c",
+    "unitId": "trees-bst",
+    "front": "What must happen to subtree sizes on every update?",
+    "back": "They must be maintained (recomputed) along the update path, or order statistics silently go wrong."
+  },
 {
   "id": "dsa-card-trees-bst-cov3",
   "unitId": "trees-bst",
@@ -1474,18 +1732,30 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "BST vs hash table: when does the tree win?",
   "back": "When order matters: range queries, predecessor/successor, sorted iteration, order statistics — all O(h) or O(log n) balanced. Hash table wins on expected O(1) point lookup when order is irrelevant."
 },
-{
-  "id": "dsa-card-trees-bst-cov5",
-  "unitId": "trees-bst",
-  "front": "Why state your height convention?",
-  "back": "Height in edges (leaf=0) vs nodes (leaf=1) differ by one everywhere; mixing conventions between problem and solution is a classic off-by-one. Search/insert/delete are O(h) either way, and h=O(log n) only if balanced."
-},
-{
-  "id": "dsa-card-balanced-trees-cov1",
-  "unitId": "balanced-trees",
-  "front": "What does a left-leaning red-black tree encode?",
-  "back": "A 2-3 tree inside a BST (Sedgewick & Wayne §3.3): red links glue nodes into 3-nodes, left-leaning fixes their orientation, and rotations/recoloring correspond to splitting 4-nodes — making the balance mechanism explicit."
-},
+  {
+    "id": "dsa-card-trees-bst-cov5",
+    "unitId": "trees-bst",
+    "front": "Why state your tree-height convention?",
+    "back": "Height in edges (leaf = 0) vs nodes (leaf = 1) differ by one everywhere; mixing conventions is a classic off-by-one."
+  },
+  {
+    "id": "dsa-card-trees-bst-cov5-b",
+    "unitId": "trees-bst",
+    "front": "BST search/insert/delete cost in terms of height?",
+    "back": "O(h) either way; h = O(log n) only if the tree is balanced."
+  },
+  {
+    "id": "dsa-card-balanced-trees-cov1",
+    "unitId": "balanced-trees",
+    "front": "What does a left-leaning red-black tree encode?",
+    "back": "A 2-3 tree inside a BST (Sedgewick & Wayne §3.3): red links glue nodes into 3-nodes, and left-leaning fixes their orientation."
+  },
+  {
+    "id": "dsa-card-balanced-trees-cov1-b",
+    "unitId": "balanced-trees",
+    "front": "In a left-leaning red-black tree, rotations/recoloring correspond to what?",
+    "back": "Splitting 4-nodes in the encoded 2-3 tree — making the balance mechanism explicit."
+  },
 {
   "id": "dsa-card-balanced-trees-cov2",
   "unitId": "balanced-trees",
@@ -1498,24 +1768,42 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "What must a rotation update besides child pointers?",
   "back": "Parent pointers and any augmented metadata (subtree sizes, heights) on the rotated nodes, recomputed bottom-up. Forgetting either silently corrupts later operations."
 },
-{
-  "id": "dsa-card-balanced-trees-cov4",
-  "unitId": "balanced-trees",
-  "front": "Minimum degree vs maximum keys: B-tree conventions?",
-  "back": "CLRS parameterizes by minimum degree t: non-root nodes hold t-1..2t-1 keys, height O(log_t n). Other texts parameterize by max keys/order. The conventions are not interchangeable — convert before comparing numbers."
-},
-{
-  "id": "dsa-card-balanced-trees-cov5",
-  "unitId": "balanced-trees",
-  "front": "AVL vs red-black by read/write mix?",
-  "back": "AVL's stricter balance (subtree heights differ by ≤1) gives shorter search paths; red-black allows more imbalance and typically rebalances with fewer rotations per update. Read-heavy favors AVL, write-heavy red-black — a qualitative tradeoff to measure, not a universal constant."
-},
-{
-  "id": "dsa-card-heaps-priority-queues-cov1",
-  "unitId": "heaps-priority-queues",
-  "front": "How is a binary heap laid out in an array?",
-  "back": "As a complete binary tree in level order: for 0-based index i, children are 2i+1 and 2i+2, parent is (i-1)//2. No pointers needed; completeness keeps height Θ(log n) (CLRS Ch. 6)."
-},
+  {
+    "id": "dsa-card-balanced-trees-cov4",
+    "unitId": "balanced-trees",
+    "front": "What must a rotation update besides child pointers: parents?",
+    "back": "Parent pointers of the rotated nodes and their children."
+  },
+  {
+    "id": "dsa-card-balanced-trees-cov4-b",
+    "unitId": "balanced-trees",
+    "front": "What must a rotation update besides child pointers: metadata?",
+    "back": "Augmented metadata (subtree sizes, heights) on the rotated nodes, recomputed bottom-up."
+  },
+  {
+    "id": "dsa-card-balanced-trees-cov5",
+    "unitId": "balanced-trees",
+    "front": "CLRS B-tree minimum degree t: key range per non-root node?",
+    "back": "t-1 to 2t-1 keys. Other texts parameterize by max keys/order; the conventions are not interchangeable — convert before comparing numbers."
+  },
+  {
+    "id": "dsa-card-balanced-trees-cov5-b",
+    "unitId": "balanced-trees",
+    "front": "B-tree height in terms of minimum degree t?",
+    "back": "O(log_t n)."
+  },
+  {
+    "id": "dsa-card-heaps-priority-queues-cov1",
+    "unitId": "heaps-priority-queues",
+    "front": "How is a binary heap laid out in an array?",
+    "back": "As a complete binary tree in level order: for 0-based index i, children are 2i+1 and 2i+2, parent is (i-1)//2. No pointers needed (CLRS Ch. 6)."
+  },
+  {
+    "id": "dsa-card-heaps-priority-queues-cov1-b",
+    "unitId": "heaps-priority-queues",
+    "front": "Why is a binary heap's height Θ(log n)?",
+    "back": "Completeness: every level except possibly the last is full, so n nodes fill Θ(log n) levels."
+  },
 {
   "id": "dsa-card-heaps-priority-queues-cov2",
   "unitId": "heaps-priority-queues",
@@ -1528,36 +1816,72 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "Lazy deletion vs indexed heap with decrease-key?",
   "back": "Lazy: push updated entries, skip stale ones when popped — simple, no index map, but memory grows with updates. Indexed: maintain position handles for true decrease-key/delete — bounded memory, more bookkeeping and bug surface."
 },
-{
-  "id": "dsa-card-heaps-priority-queues-cov4",
-  "unitId": "heaps-priority-queues",
-  "front": "What operations does a heap not support efficiently?",
-  "back": "Search for an arbitrary key and arbitrary deletion are Θ(n) without an index map; decrease-key needs handles or lazy deletion. Only the extreme element is accessible in O(1)."
-},
-{
-  "id": "dsa-card-heaps-priority-queues-cov5",
-  "unitId": "heaps-priority-queues",
-  "front": "Are priority queues stable for equal keys?",
-  "back": "Generally no: most language priority queues do not preserve insertion order among equal keys. If stability matters, add a monotonically increasing sequence number as tie-breaker — and keep min/max comparator direction consistent."
-},
-{
-  "id": "dsa-card-tries-cov1",
-  "unitId": "tries",
-  "front": "What walks does a trie make natural?",
-  "back": "Prefix queries: count words with a given prefix (with subtree counts), longest stored prefix of a query, all words under a prefix — each is a walk down the trie following the prefix characters (Sedgewick & Wayne §5.2)."
-},
+  {
+    "id": "dsa-card-heaps-priority-queues-cov4",
+    "unitId": "heaps-priority-queues",
+    "front": "Heap search / arbitrary deletion cost without an index map?",
+    "back": "Θ(n): heap order gives no guidance to an arbitrary key. Only the extreme element is O(1)."
+  },
+  {
+    "id": "dsa-card-heaps-priority-queues-cov4-b",
+    "unitId": "heaps-priority-queues",
+    "front": "Heap decrease-key without handles?",
+    "back": "Not supported efficiently; it needs position handles (index map) or lazy deletion with stale-entry skipping."
+  },
+  {
+    "id": "dsa-card-heaps-priority-queues-cov5",
+    "unitId": "heaps-priority-queues",
+    "front": "Are priority queues stable for equal keys?",
+    "back": "Generally no. If stability matters, add a monotonically increasing sequence number as tie-breaker."
+  },
+  {
+    "id": "dsa-card-heaps-priority-queues-cov5-b",
+    "unitId": "heaps-priority-queues",
+    "front": "Priority-queue comparator pitfall separate from stability?",
+    "back": "Keep min/max comparator direction consistent, or the wrong extreme is served first."
+  },
+  {
+    "id": "dsa-card-tries-cov1",
+    "unitId": "tries",
+    "front": "Trie walk: count words with a given prefix?",
+    "back": "Follow the prefix characters to its node and read the subtree word count stored there (Sedgewick & Wayne §5.2)."
+  },
+  {
+    "id": "dsa-card-tries-cov1-b",
+    "unitId": "tries",
+    "front": "Trie walk: longest stored prefix of a query?",
+    "back": "Walk down following query characters, remembering the last end-of-word node passed."
+  },
+  {
+    "id": "dsa-card-tries-cov1-c",
+    "unitId": "tries",
+    "front": "Trie walk: all words under a prefix?",
+    "back": "Walk to the prefix node, then enumerate its subtree."
+  },
 {
   "id": "dsa-card-tries-cov2",
   "unitId": "tries",
   "front": "Trie vs hash set: what does the trie buy, at what cost?",
   "back": "Prefix questions a hash set cannot answer at all, with lookup cost proportional to key length independent of number of keys. Cost: per-node overhead, often large for sparse alphabets."
 },
-{
-  "id": "dsa-card-tries-cov3",
-  "unitId": "tries",
-  "front": "Node representation: R-way vs ternary vs map-of-children?",
-  "back": "R-way: R child links per node, fastest, most memory. Ternary search trie: one character per node, three links, less memory, more steps. Hash-map children: memory proportional to actual branching, higher constant factors. Alphabet size decides."
-},
+  {
+    "id": "dsa-card-tries-cov3",
+    "unitId": "tries",
+    "front": "Trie node representation: R-way?",
+    "back": "R child links per node: fastest, most memory. Alphabet size decides."
+  },
+  {
+    "id": "dsa-card-tries-cov3-b",
+    "unitId": "tries",
+    "front": "Trie node representation: ternary search trie?",
+    "back": "One character per node, three links: less memory, more steps."
+  },
+  {
+    "id": "dsa-card-tries-cov3-c",
+    "unitId": "tries",
+    "front": "Trie node representation: map-of-children?",
+    "back": "Hash-map children: memory proportional to actual branching, higher constant factors."
+  },
 {
   "id": "dsa-card-tries-cov4",
   "unitId": "tries",
@@ -1570,12 +1894,24 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "Why is an end-of-word marker essential?",
   "back": "Without it, a stored word that is a prefix of another ('car' in 'cart') is indistinguishable from a mere path: membership queries would report prefixes as stored words."
 },
-{
-  "id": "dsa-card-sorting-cov1",
-  "unitId": "sorting",
-  "front": "What does sorting first buy, at what price?",
-  "back": "It converts many problems into a linear scan — dedupe, interval merging, two-pointer pair search — at O(n log n) preprocessing cost and loss of original order (unless indices are carried along)."
-},
+  {
+    "id": "dsa-card-sorting-cov1",
+    "unitId": "sorting",
+    "front": "What does sorting first buy?",
+    "back": "It converts many problems into a linear scan: dedupe, interval merging, two-pointer pair search."
+  },
+  {
+    "id": "dsa-card-sorting-cov1-b",
+    "unitId": "sorting",
+    "front": "What does sorting first cost in time?",
+    "back": "O(n log n) preprocessing."
+  },
+  {
+    "id": "dsa-card-sorting-cov1-c",
+    "unitId": "sorting",
+    "front": "What does sorting first cost in information?",
+    "back": "Loss of original order, unless original indices are carried along."
+  },
 {
   "id": "dsa-card-sorting-cov2",
   "unitId": "sorting",
@@ -1594,18 +1930,30 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "Why must radix sort's digit sort be stable?",
   "back": "Radix sort processes digits least-significant first; each pass must preserve the order established by lower digits among equal current digits, or earlier passes' work is destroyed. Counting sort per pass is stable (CLRS Ch. 8)."
 },
-{
-  "id": "dsa-card-sorting-cov5",
-  "unitId": "sorting",
-  "front": "What makes a comparator valid?",
-  "back": "It must define a strict weak ordering: irreflexive, transitive, with consistent equivalence. Returning ≤ instead of <, or subtracting integers that can overflow, breaks it and yields undefined/wrong order."
-},
-{
-  "id": "dsa-card-binary-search-cov1",
-  "unitId": "binary-search",
-  "front": "Lower-bound vs upper-bound primitives?",
-  "back": "lower_bound: first index with a[i] ≥ x. upper_bound: first index with a[i] > x. First/last occurrence and insertion point all follow: first=lower_bound, last=upper_bound-1, count=upper-lower, insert at lower_bound."
-},
+  {
+    "id": "dsa-card-sorting-cov5",
+    "unitId": "sorting",
+    "front": "What makes a comparator valid?",
+    "back": "It must define a strict weak ordering: irreflexive, transitive, with consistent equivalence. Returning ≤ instead of < breaks it and yields undefined/wrong order."
+  },
+  {
+    "id": "dsa-card-sorting-cov5-b",
+    "unitId": "sorting",
+    "front": "Why is a subtraction comparator (a - b) dangerous?",
+    "back": "Integer subtraction can overflow for extreme values, flipping the sign; compare directly instead."
+  },
+  {
+    "id": "dsa-card-binary-search-cov1",
+    "unitId": "binary-search",
+    "front": "Lower-bound vs upper-bound primitives?",
+    "back": "lower_bound: first index with a[i] ≥ x. upper_bound: first index with a[i] > x."
+  },
+  {
+    "id": "dsa-card-binary-search-cov1-b",
+    "unitId": "binary-search",
+    "front": "First/last/count/insertion point from lower/upper bounds?",
+    "back": "first = lower_bound, last = upper_bound - 1, count = upper_bound - lower_bound, insert at lower_bound."
+  },
 {
   "id": "dsa-card-binary-search-cov2",
   "unitId": "binary-search",
@@ -1630,12 +1978,30 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "How do binary searches loop forever?",
   "back": "An update that fails to shrink the interval — e.g. lo=mid instead of lo=mid+1 when mid is ruled out. Every branch must strictly reduce hi-lo; check the two-element case."
 },
-{
-  "id": "dsa-card-graphs-traversal-cov1",
-  "unitId": "graphs-traversal",
-  "front": "What structure does DFS produce that BFS does not?",
-  "back": "Discovery and finish times: intervals nest by ancestry, edges classify as tree/back/forward/cross, a back edge certifies a directed cycle, and reverse finish order is a topological order of a DAG (CLRS Ch. 20)."
-},
+  {
+    "id": "dsa-card-graphs-traversal-cov1",
+    "unitId": "graphs-traversal",
+    "front": "DFS discovery/finish times: what structure?",
+    "back": "Intervals nest by ancestry: a vertex's interval contains exactly its descendants' intervals (CLRS Ch. 20)."
+  },
+  {
+    "id": "dsa-card-graphs-traversal-cov1-b",
+    "unitId": "graphs-traversal",
+    "front": "DFS edge classification?",
+    "back": "Edges classify as tree, back, forward, or cross edges by discovery/finish times."
+  },
+  {
+    "id": "dsa-card-graphs-traversal-cov1-c",
+    "unitId": "graphs-traversal",
+    "front": "What does a DFS back edge certify?",
+    "back": "A directed cycle."
+  },
+  {
+    "id": "dsa-card-graphs-traversal-cov1-d",
+    "unitId": "graphs-traversal",
+    "front": "Reverse DFS finish order gives what, when?",
+    "back": "A topological order, for a DAG."
+  },
 {
   "id": "dsa-card-graphs-traversal-cov2",
   "unitId": "graphs-traversal",
@@ -1678,24 +2044,36 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "Single-source vs all-pairs: repeated Dijkstra vs Floyd-Warshall?",
   "back": "On sparse nonnegative graphs, Dijkstra from each source is O(V(V+E) log V), beating Θ(V^3). Floyd-Warshall wins on simplicity and dense small graphs, and handles negative edges (no negative cycles)."
 },
-{
-  "id": "dsa-card-shortest-paths-cov4",
-  "unitId": "shortest-paths",
-  "front": "How are stale priority-queue entries handled in Dijkstra?",
-  "back": "Lazy deletion: when popping (d,v), skip if d exceeds the recorded best distance for v. Each edge relaxation pushes at most one entry, so total pops stay O(E)."
-},
+  {
+    "id": "dsa-card-shortest-paths-cov4",
+    "unitId": "shortest-paths",
+    "front": "How are stale priority-queue entries handled in Dijkstra?",
+    "back": "Lazy deletion: when popping (d, v), skip if d exceeds the recorded best distance for v."
+  },
+  {
+    "id": "dsa-card-shortest-paths-cov4-b",
+    "unitId": "shortest-paths",
+    "front": "Dijkstra with lazy deletion: total heap pops?",
+    "back": "O(E): each edge relaxation pushes at most one entry."
+  },
 {
   "id": "dsa-card-shortest-paths-cov5",
   "unitId": "shortest-paths",
   "front": "The infinity-sentinel overflow hazard?",
   "back": "Relaxing from an unreachable vertex computes INF + w, which can overflow or wrap into a small 'distance'. Guard: skip relaxation when dist[u] is INF, and use a wide enough integer type."
 },
-{
-  "id": "dsa-card-minimum-spanning-trees-cov1",
-  "unitId": "minimum-spanning-trees",
-  "front": "MST of a disconnected graph?",
-  "back": "Undefined as a tree — the result is a minimum spanning forest, one MST per connected component. Kruskal/Prim naturally produce it; report component count rather than forcing one tree (CLRS Ch. 21)."
-},
+  {
+    "id": "dsa-card-minimum-spanning-trees-cov1",
+    "unitId": "minimum-spanning-trees",
+    "front": "MST of a disconnected graph?",
+    "back": "Undefined as a tree — the result is a minimum spanning forest, one MST per connected component (CLRS Ch. 21)."
+  },
+  {
+    "id": "dsa-card-minimum-spanning-trees-cov1-b",
+    "unitId": "minimum-spanning-trees",
+    "front": "Kruskal/Prim on a disconnected graph: output and reporting?",
+    "back": "They naturally produce the minimum spanning forest; report the component count rather than forcing one tree."
+  },
 {
   "id": "dsa-card-minimum-spanning-trees-cov2",
   "unitId": "minimum-spanning-trees",
@@ -1744,24 +2122,48 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "Why compare roots, not nodes, for connectivity?",
   "back": "Two elements are connected iff find(a)==find(b) after compressing both. Comparing a node with the other's root, or compressing only one side, gives false negatives."
 },
-{
-  "id": "dsa-card-union-find-cov5",
-  "unitId": "union-find",
-  "front": "Where does union-find sit inside Kruskal?",
-  "back": "As the component oracle: edges in increasing weight order are added iff find(u)≠find(v), then unioned. It answers connectivity under insertions only — deletions need rebuilding or another structure."
-},
-{
-  "id": "dsa-card-divide-and-conquer-cov1",
-  "unitId": "divide-and-conquer",
-  "front": "Three ways to solve T(n)=aT(n/b)+f(n)?",
-  "back": "Substitution (guess and prove by induction), recursion tree (sum work per level), master method (compare f(n) with n^{log_b a}). The combine step f(n) often dominates (CLRS Ch. 4)."
-},
-{
-  "id": "dsa-card-divide-and-conquer-cov2",
-  "unitId": "divide-and-conquer",
-  "front": "What Karatsuba and Strassen teach?",
-  "back": "Reducing the number of subproblems a can beat optimizing the combine step: Karatsuba multiplies with 3 subproducts instead of 4, Strassen with 7 instead of 8 — lowering the exponent, at larger constants (CLRS Ch. 4)."
-},
+  {
+    "id": "dsa-card-union-find-cov5",
+    "unitId": "union-find",
+    "front": "Where does union-find sit inside Kruskal?",
+    "back": "As the component oracle: edges in increasing weight order are added iff find(u) ≠ find(v), then unioned."
+  },
+  {
+    "id": "dsa-card-union-find-cov5-b",
+    "unitId": "union-find",
+    "front": "Union-find limitation relevant to Kruskal-like problems?",
+    "back": "It answers connectivity under insertions only; deletions need rebuilding or another structure."
+  },
+  {
+    "id": "dsa-card-divide-and-conquer-cov1",
+    "unitId": "divide-and-conquer",
+    "front": "Solving T(n) = aT(n/b) + f(n) by substitution?",
+    "back": "Guess the bound and prove it by induction (CLRS Ch. 4)."
+  },
+  {
+    "id": "dsa-card-divide-and-conquer-cov1-b",
+    "unitId": "divide-and-conquer",
+    "front": "Solving T(n) = aT(n/b) + f(n) by recursion tree?",
+    "back": "Sum the work level by level; the combine step f(n) often dominates."
+  },
+  {
+    "id": "dsa-card-divide-and-conquer-cov1-c",
+    "unitId": "divide-and-conquer",
+    "front": "Solving T(n) = aT(n/b) + f(n) by master method?",
+    "back": "Compare f(n) against n^(log_b a) to find which level dominates."
+  },
+  {
+    "id": "dsa-card-divide-and-conquer-cov2",
+    "unitId": "divide-and-conquer",
+    "front": "What does Karatsuba teach about divide & conquer?",
+    "back": "Reducing the number of subproblems a can beat optimizing the combine step: 3 subproducts instead of 4 lowers the exponent, at larger constants (CLRS Ch. 4)."
+  },
+  {
+    "id": "dsa-card-divide-and-conquer-cov2-b",
+    "unitId": "divide-and-conquer",
+    "front": "What does Strassen teach about divide & conquer?",
+    "back": "Reducing the number of subproblems a can beat optimizing the combine step: 7 subproducts instead of 8 lowers the exponent, at larger constants (CLRS Ch. 4)."
+  },
 {
   "id": "dsa-card-divide-and-conquer-cov3",
   "unitId": "divide-and-conquer",
@@ -1780,12 +2182,36 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "The hidden cost of copying in divide & conquer?",
   "back": "Copying subarrays at every level adds Θ(n log n) total copied elements (and allocation) if unaccounted — often the difference between the analyzed bound and observed performance. Pass index ranges instead."
 },
-{
-  "id": "dsa-card-dynamic-programming-cov1",
-  "unitId": "dynamic-programming",
-  "front": "The four things to define for any DP?",
-  "back": "State (what a subproblem is), recurrence over smaller states, base cases, and evaluation order ensuring dependencies are computed first. Plus the two preconditions: optimal substructure and overlapping subproblems (CLRS Ch. 14)."
-},
+  {
+    "id": "dsa-card-dynamic-programming-cov1",
+    "unitId": "dynamic-programming",
+    "front": "DP definition 1: state?",
+    "back": "What a subproblem is — the parameters that identify it (CLRS Ch. 14)."
+  },
+  {
+    "id": "dsa-card-dynamic-programming-cov1-b",
+    "unitId": "dynamic-programming",
+    "front": "DP definition 2: recurrence?",
+    "back": "How a state's answer is built from smaller states."
+  },
+  {
+    "id": "dsa-card-dynamic-programming-cov1-c",
+    "unitId": "dynamic-programming",
+    "front": "DP definition 3: base cases?",
+    "back": "The smallest states answered directly, without recursion."
+  },
+  {
+    "id": "dsa-card-dynamic-programming-cov1-d",
+    "unitId": "dynamic-programming",
+    "front": "DP definition 4: evaluation order?",
+    "back": "An order ensuring every dependency is computed before the states that read it."
+  },
+  {
+    "id": "dsa-card-dynamic-programming-cov1-e",
+    "unitId": "dynamic-programming",
+    "front": "DP preconditions, separate from the four definitions?",
+    "back": "Optimal substructure and overlapping subproblems."
+  },
 {
   "id": "dsa-card-dynamic-programming-cov2",
   "unitId": "dynamic-programming",
@@ -1810,18 +2236,36 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "What makes a DP state insufficient?",
   "back": "Omitting information the recurrence needs: if two histories reaching the same state differ in future options/costs, the state is not a sufficient statistic and the recurrence is wrong, however plausible it looks."
 },
-{
-  "id": "dsa-card-greedy-cov1",
-  "unitId": "greedy",
-  "front": "Canonical greedy successes in CLRS?",
-  "back": "Interval scheduling by earliest finish, Huffman coding (merge two least frequent), and MST algorithms (Kruskal/Prim via cut property) — each with an exchange/cut argument, not just intuition (CLRS Ch. 15)."
-},
-{
-  "id": "dsa-card-greedy-cov2",
-  "unitId": "greedy",
-  "front": "Where does greedy provably fail?",
-  "back": "Coin systems where largest-first is suboptimal (e.g. denominations 1,3,4 for amount 6: 4+1+1 vs 3+3) and weighted interval scheduling. Both need DP; the exchange property does not hold."
-},
+  {
+    "id": "dsa-card-greedy-cov1",
+    "unitId": "greedy",
+    "front": "Canonical greedy success: interval scheduling?",
+    "back": "Earliest-finish selection, proved by exchange argument (CLRS Ch. 15)."
+  },
+  {
+    "id": "dsa-card-greedy-cov1-b",
+    "unitId": "greedy",
+    "front": "Canonical greedy success: Huffman coding?",
+    "back": "Repeatedly merge the two least frequent symbols, proved by exchange argument."
+  },
+  {
+    "id": "dsa-card-greedy-cov1-c",
+    "unitId": "greedy",
+    "front": "Canonical greedy success: MST algorithms?",
+    "back": "Kruskal/Prim, proved via the cut property — not just intuition."
+  },
+  {
+    "id": "dsa-card-greedy-cov2",
+    "unitId": "greedy",
+    "front": "Where does greedy fail: coin systems?",
+    "back": "Largest-first can be suboptimal, e.g. denominations 1, 3, 4 for amount 6: 4+1+1 vs optimal 3+3. Needs DP."
+  },
+  {
+    "id": "dsa-card-greedy-cov2-b",
+    "unitId": "greedy",
+    "front": "Where does greedy fail: weighted interval scheduling?",
+    "back": "Earliest-finish greedy ignores weights and can be arbitrarily suboptimal. Needs DP; the exchange property does not hold."
+  },
 {
   "id": "dsa-card-greedy-cov3",
   "unitId": "greedy",
@@ -1840,54 +2284,96 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "Can examples establish a greedy rule?",
   "back": "No: examples can refute a rule with one counterexample but never prove it. Proof is by exchange argument or greedy-choice + optimal-substructure properties."
 },
-{
-  "id": "dsa-card-backtracking-cov1",
-  "unitId": "backtracking",
-  "front": "What determines backtracking cost?",
-  "back": "The size of the pruned decision tree — problem-dependent, worst case exponential. Pruning by constraint violation, choice ordering, and forward checking shrink the tree in practice without changing the worst-case class (Knuth §7.2.2)."
-},
+  {
+    "id": "dsa-card-backtracking-cov1",
+    "unitId": "backtracking",
+    "front": "What determines backtracking cost?",
+    "back": "The size of the pruned decision tree — problem-dependent, worst case exponential (Knuth §7.2.2)."
+  },
+  {
+    "id": "dsa-card-backtracking-cov1-b",
+    "unitId": "backtracking",
+    "front": "What shrinks a backtracking search tree in practice?",
+    "back": "Pruning by constraint violation, choice ordering, and forward checking — without changing the worst-case class."
+  },
 {
   "id": "dsa-card-backtracking-cov2",
   "unitId": "backtracking",
   "front": "How do incremental constraint checks help?",
   "back": "Maintaining occupied columns/diagonals (N-queens) as sets/bitmasks turns each feasibility check from O(n) rescan into O(1) lookup/update, with exact undo on backtrack."
 },
-{
-  "id": "dsa-card-backtracking-cov3",
-  "unitId": "backtracking",
-  "front": "Forward checking and most-constrained-first?",
-  "back": "Ordering choices so failures surface early, and checking that unassigned variables still have options, prunes branches sooner. These change constants/exponents in practice, not the worst-case class."
-},
-{
-  "id": "dsa-card-backtracking-cov4",
-  "unitId": "backtracking",
-  "front": "DFS backtracking vs BFS/iterative deepening memory?",
-  "back": "DFS memory is proportional to depth (the current path). BFS memory is proportional to frontier size, which can be exponential. Iterative deepening trades repeated work for DFS-like memory with BFS-like completeness by depth."
-},
+  {
+    "id": "dsa-card-backtracking-cov3",
+    "unitId": "backtracking",
+    "front": "Forward checking in backtracking?",
+    "back": "Check that unassigned variables still have options, so dead ends surface before deeper recursion. Changes practical search size, not the worst-case class."
+  },
+  {
+    "id": "dsa-card-backtracking-cov3-b",
+    "unitId": "backtracking",
+    "front": "Most-constrained-first ordering in backtracking?",
+    "back": "Order choices so failures surface early, pruning branches sooner. Changes practical search size, not the worst-case class."
+  },
+  {
+    "id": "dsa-card-backtracking-cov4",
+    "unitId": "backtracking",
+    "front": "DFS backtracking vs BFS memory?",
+    "back": "DFS memory is proportional to depth (the current path); BFS memory is proportional to frontier size, which can be exponential."
+  },
+  {
+    "id": "dsa-card-backtracking-cov4-b",
+    "unitId": "backtracking",
+    "front": "Iterative deepening: memory/completeness tradeoff?",
+    "back": "It trades repeated work for DFS-like memory with BFS-like completeness by depth."
+  },
 {
   "id": "dsa-card-backtracking-cov5",
   "unitId": "backtracking",
   "front": "Pruning strength vs per-node overhead?",
   "back": "An expensive bound check pays only if it cuts large subtrees. Weak-but-cheap pruning often beats strong-but-costly pruning; measure nodes visited and time per node together."
 },
-{
-  "id": "dsa-card-bit-manipulation-cov1",
-  "unitId": "bit-manipulation",
-  "front": "x & (x-1) and x & -x?",
-  "back": "x&(x-1) clears the lowest set bit — repeating it counts set bits in time proportional to their number. x&-x isolates the lowest set bit (two's complement) (Warren Ch. 2, Ch. 5)."
-},
-{
-  "id": "dsa-card-bit-manipulation-cov2",
-  "unitId": "bit-manipulation",
-  "front": "Bitmask subset encoding and its size limit?",
-  "back": "A mask over a universe of n elements encodes a subset as an integer; submask=(submask-1)&mask enumerates all submasks. Feasible only for small n (say ≤20, an estimate) since state spaces are 2^n or 3^n."
-},
-{
-  "id": "dsa-card-bit-manipulation-cov3",
-  "unitId": "bit-manipulation",
-  "front": "Field extraction/insertion with shifts and masks?",
-  "back": "Extract: (x>>shift)&mask. Insert: clear the field with x&~(mask<<shift), then OR in (value&mask)<<shift. Signed right shift is arithmetic in most languages — mask after shifting when a logical shift is intended."
-},
+  {
+    "id": "dsa-card-bit-manipulation-cov1",
+    "unitId": "bit-manipulation",
+    "front": "x & (x - 1) does what?",
+    "back": "Clears the lowest set bit of x; repeating it counts set bits in time proportional to their number (Warren Ch. 2, Ch. 5)."
+  },
+  {
+    "id": "dsa-card-bit-manipulation-cov1-b",
+    "unitId": "bit-manipulation",
+    "front": "x & -x does what?",
+    "back": "Isolates the lowest set bit of x (two's complement)."
+  },
+  {
+    "id": "dsa-card-bit-manipulation-cov2",
+    "unitId": "bit-manipulation",
+    "front": "Bitmask subset encoding and its size limit?",
+    "back": "A mask over a universe of n elements encodes a subset as an integer. Feasible only for small n (say ≤ 20, an estimate) since state spaces are 2^n or 3^n."
+  },
+  {
+    "id": "dsa-card-bit-manipulation-cov2-b",
+    "unitId": "bit-manipulation",
+    "front": "Enumerating submasks of a mask?",
+    "back": "sub = mask; repeat sub = (sub - 1) & mask until 0 — visits exactly the subsets of mask."
+  },
+  {
+    "id": "dsa-card-bit-manipulation-cov3",
+    "unitId": "bit-manipulation",
+    "front": "Field extraction with shifts and masks?",
+    "back": "Extract: (x >> shift) & mask."
+  },
+  {
+    "id": "dsa-card-bit-manipulation-cov3-b",
+    "unitId": "bit-manipulation",
+    "front": "Field insertion with shifts and masks?",
+    "back": "Clear the field with x & ~(mask << shift), then OR in (value & mask) << shift."
+  },
+  {
+    "id": "dsa-card-bit-manipulation-cov3-c",
+    "unitId": "bit-manipulation",
+    "front": "Signed right-shift caveat for field extraction?",
+    "back": "Signed right shift is arithmetic in most languages — mask after shifting when a logical shift is intended."
+  },
 {
   "id": "dsa-card-bit-manipulation-cov4",
   "unitId": "bit-manipulation",
@@ -1900,30 +2386,48 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "front": "Subset DP over masks vs meet-in-the-middle?",
   "back": "Mask DP enumerates 2^n states (3^n for submask-of-mask) — fine for n≈20. Meet-in-the-middle splits into two halves of 2^{n/2} and combines, extending reach at more complex combination logic."
 },
-{
-  "id": "dsa-card-string-algorithms-cov1",
-  "unitId": "string-algorithms",
-  "front": "Boyer-Moore: how does it skip, and its caveat?",
-  "back": "It compares pattern right-to-left and uses mismatched-character information to skip ahead, sublinear on typical inputs (Sedgewick & Wayne §5.3). Worst case depends on the variant; KMP's Θ(n+m) is the guaranteed bound."
-},
-{
-  "id": "dsa-card-string-algorithms-cov2",
-  "unitId": "string-algorithms",
-  "front": "What else does the prefix function answer?",
-  "back": "Border/period questions about one string: π[n-1] is the longest proper border; n-π[n-1] is the smallest period candidate (exact period when it divides n). Same preprocessing, no text scan (CLRS Ch. 32)."
-},
+  {
+    "id": "dsa-card-string-algorithms-cov1",
+    "unitId": "string-algorithms",
+    "front": "Boyer-Moore: how does it skip?",
+    "back": "It compares the pattern right-to-left and uses mismatched-character information to skip ahead, sublinear on typical inputs (Sedgewick & Wayne §5.3)."
+  },
+  {
+    "id": "dsa-card-string-algorithms-cov1-b",
+    "unitId": "string-algorithms",
+    "front": "Boyer-Moore worst-case caveat?",
+    "back": "Worst case depends on the variant; KMP's Θ(n + m) is the guaranteed bound."
+  },
+  {
+    "id": "dsa-card-string-algorithms-cov2",
+    "unitId": "string-algorithms",
+    "front": "Prefix function: longest proper border of a string?",
+    "back": "π[n-1] is the length of the longest proper border (prefix that is also a suffix) (CLRS Ch. 32)."
+  },
+  {
+    "id": "dsa-card-string-algorithms-cov2-b",
+    "unitId": "string-algorithms",
+    "front": "Prefix function: smallest period candidate?",
+    "back": "n - π[n-1]; it is an exact period when it divides n. Same preprocessing, no text scan."
+  },
 {
   "id": "dsa-card-string-algorithms-cov3",
   "unitId": "string-algorithms",
   "front": "KMP vs Rabin-Karp tradeoff?",
   "back": "KMP: guaranteed Θ(n+m), single pattern, more intricate preprocessing. Rabin-Karp: expected linear via rolling hash, simpler, extends to multiple patterns and 2D matching, but hash matches need verification or bounded collision risk."
 },
-{
-  "id": "dsa-card-string-algorithms-cov4",
-  "unitId": "string-algorithms",
-  "front": "Single vs double modulus rolling hash?",
-  "back": "One modulus: faster, collision probability set by modulus/base choice. Two independent moduli: collision requires both to collide — much lower risk at roughly double constant factor. Verification by direct comparison removes the risk entirely at match time."
-},
+  {
+    "id": "dsa-card-string-algorithms-cov4",
+    "unitId": "string-algorithms",
+    "front": "Single vs double modulus rolling hash?",
+    "back": "One modulus: faster, collision probability set by modulus/base choice. Two independent moduli: collision requires both to collide — much lower risk at roughly double constant factor."
+  },
+  {
+    "id": "dsa-card-string-algorithms-cov4-b",
+    "unitId": "string-algorithms",
+    "front": "How is rolling-hash collision risk removed entirely?",
+    "back": "Verify fingerprint matches by direct character comparison at match time."
+  },
 {
   "id": "dsa-card-string-algorithms-cov5",
   "unitId": "string-algorithms",
@@ -1950,15 +2454,54 @@ export const DSA_QUIZ: QuizQuestion[] = [
   {
     "id": "dsa-quiz-complexity-amortized-2",
     "unitId": "complexity-amortized",
-    "question": "Which statement is correct?",
+    "question": "Amortized O(1) per operation means every individual operation is O(1). True or false?",
     "options": [
-      "Amortized O(1) means every operation is O(1)",
-      "Expected O(1) and amortized O(1) are synonyms",
-      "Amortized bounds hold for any sequence of operations, with no randomness assumed",
-      "Θ notation describes average case"
+      "True",
+      "False: individual operations may be expensive; the bound is on the average over a sequence",
+      "True only for dynamic arrays",
+      "True only in expectation"
+    ],
+    "correct": 1,
+    "explanation": "Amortized analysis bounds total cost over a sequence; a single operation (e.g. a resize) can cost Θ(n)."
+  },
+  {
+    "id": "dsa-quiz-complexity-amortized-2-b",
+    "unitId": "complexity-amortized",
+    "question": "Expected O(1) and amortized O(1) are synonyms. True or false?",
+    "options": [
+      "True",
+      "False: expected averages over randomness; amortized bounds any sequence with no randomness assumed",
+      "True when inputs are random",
+      "True for hash tables only"
+    ],
+    "correct": 1,
+    "explanation": "Expected cost averages over random choices/inputs; amortized cost is a worst-case-over-sequences guarantee."
+  },
+  {
+    "id": "dsa-quiz-complexity-amortized-2-c",
+    "unitId": "complexity-amortized",
+    "question": "Amortized bounds hold for any sequence of operations, with no randomness assumed. True or false?",
+    "options": [
+      "False: they need random inputs",
+      "False: they hold only in expectation",
+      "True",
+      "True only for sequences of equal operations"
     ],
     "correct": 2,
-    "explanation": "Amortized analysis is a worst-case-over-sequences guarantee; individual operations may be expensive."
+    "explanation": "Amortized analysis is a worst-case-over-sequences guarantee; no input distribution is assumed."
+  },
+  {
+    "id": "dsa-quiz-complexity-amortized-2-d",
+    "unitId": "complexity-amortized",
+    "question": "Θ notation describes the average case. True or false?",
+    "options": [
+      "True",
+      "False: Θ is a tight asymptotic bound; notation and case (worst/average/expected) are separate choices",
+      "True for Θ(n log n) sorts",
+      "False: Θ describes the worst case"
+    ],
+    "correct": 1,
+    "explanation": "Θ says growth is tight up to constants; which case it bounds must be stated separately."
   },
   {
     "id": "dsa-quiz-arrays-strings-1",
@@ -2714,19 +3257,32 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "correct": 1,
   "explanation": "Compare k with left subtree size and descend one side; without augmentation, finding k-th is a traversal."
 },
-{
-  "id": "dsa-quiz-balanced-trees-cov1",
-  "unitId": "balanced-trees",
-  "question": "A rotation that updates child pointers but not parent pointers/metadata:",
-  "options": [
-    "Is fine, parents are recomputed",
-    "Corrupts later rebalancing and augmented queries",
-    "Only affects deletion",
-    "Makes the tree a B-tree"
-  ],
-  "correct": 1,
-  "explanation": "Rotations must maintain every invariant the structure relies on, bottom-up."
-},
+  {
+    "id": "dsa-quiz-balanced-trees-cov1",
+    "unitId": "balanced-trees",
+    "question": "A rotation that updates child pointers but not parent pointers:",
+    "options": [
+      "Is fine, parents are recomputed",
+      "Corrupts later rebalancing that walks up via parents",
+      "Only affects deletion",
+      "Makes the tree a B-tree"
+    ],
+    "correct": 1,
+    "explanation": "Rotations must maintain every invariant the structure relies on, including parent links."
+  },
+  {
+    "id": "dsa-quiz-balanced-trees-cov1-b",
+    "unitId": "balanced-trees",
+    "question": "A rotation that updates child pointers but not augmented metadata (subtree sizes/heights):",
+    "options": [
+      "Is fine, metadata is recomputed on read",
+      "Corrupts augmented queries such as order statistics",
+      "Only affects insertion",
+      "Makes the tree a B-tree"
+    ],
+    "correct": 1,
+    "explanation": "Augmented metadata on rotated nodes must be recomputed bottom-up, or queries using it go wrong."
+  },
 {
   "id": "dsa-quiz-balanced-trees-cov2",
   "unitId": "balanced-trees",
@@ -3143,19 +3699,32 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "correct": 1,
   "explanation": "The optimum value does not encode which choices achieved it."
 },
-{
-  "id": "dsa-quiz-greedy-cov1",
-  "unitId": "greedy",
-  "question": "Earliest-start or shortest-interval greedy for interval scheduling:",
-  "options": [
-    "Also optimal",
-    "Not optimal in general; earliest finish is the provable rule",
-    "Optimal for weighted case",
-    "Optimal if intervals are sorted"
-  ],
-  "correct": 1,
-  "explanation": "Intuitively local optima differ from the exchange-provable one."
-},
+  {
+    "id": "dsa-quiz-greedy-cov1",
+    "unitId": "greedy",
+    "question": "Earliest-start greedy for interval scheduling (maximum non-overlapping intervals) is:",
+    "options": [
+      "Optimal",
+      "Not optimal in general; earliest finish is the provable rule",
+      "Optimal for the weighted case",
+      "Optimal if intervals are sorted"
+    ],
+    "correct": 1,
+    "explanation": "An early-starting long interval can block many short ones; earliest finish has the exchange proof."
+  },
+  {
+    "id": "dsa-quiz-greedy-cov1-b",
+    "unitId": "greedy",
+    "question": "Shortest-interval greedy for interval scheduling (maximum non-overlapping intervals) is:",
+    "options": [
+      "Optimal",
+      "Not optimal in general; earliest finish is the provable rule",
+      "Optimal for the weighted case",
+      "Optimal if intervals are sorted"
+    ],
+    "correct": 1,
+    "explanation": "A short interval in the middle can block two compatible ones; earliest finish has the exchange proof."
+  },
 {
   "id": "dsa-quiz-greedy-cov2",
   "unitId": "greedy",
@@ -3169,19 +3738,32 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "correct": 1,
   "explanation": "Greedy fails without the exchange property; coin change in general needs DP."
 },
-{
-  "id": "dsa-quiz-greedy-cov3",
-  "unitId": "greedy",
-  "question": "Zero-length intervals and equal finish times mainly threaten greedy via:",
-  "options": [
-    "Sorting cost",
-    "Tie-breaking that breaks feasibility/compatibility at endpoints",
-    "Overflow",
-    "Recursion depth"
-  ],
-  "correct": 1,
-  "explanation": "Define compatibility ([start,end) touching allowed?) and tie-break consistently."
-},
+  {
+    "id": "dsa-quiz-greedy-cov3",
+    "unitId": "greedy",
+    "question": "Zero-length intervals mainly threaten interval-scheduling greedy via:",
+    "options": [
+      "Sorting cost",
+      "Endpoint compatibility: whether [start, end) touching counts as compatible must be defined consistently",
+      "Overflow",
+      "Recursion depth"
+    ],
+    "correct": 1,
+    "explanation": "Define compatibility at endpoints (touching allowed?) and apply it consistently."
+  },
+  {
+    "id": "dsa-quiz-greedy-cov3-b",
+    "unitId": "greedy",
+    "question": "Equal finish times mainly threaten interval-scheduling greedy via:",
+    "options": [
+      "Sorting cost",
+      "Tie-breaking that breaks feasibility/compatibility at endpoints",
+      "Overflow",
+      "Recursion depth"
+    ],
+    "correct": 1,
+    "explanation": "Tie-break equal finish times consistently with the compatibility definition."
+  },
 {
   "id": "dsa-quiz-backtracking-cov1",
   "unitId": "backtracking",
@@ -3234,19 +3816,32 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "correct": 1,
   "explanation": "Shift width must be less than the type width; mask counts explicitly."
 },
-{
-  "id": "dsa-quiz-bit-manipulation-cov2",
-  "unitId": "bit-manipulation",
-  "question": "In Python, ~x and negative shifts in bit tricks need care because:",
-  "options": [
-    "Python ints are 32-bit",
-    "Python integers are unbounded; mask explicitly to the intended width",
-    "Python has no XOR",
-    "Shifts are arithmetic only"
-  ],
-  "correct": 1,
-  "explanation": "Width assumptions from fixed-width languages do not transfer; mask to width."
-},
+  {
+    "id": "dsa-quiz-bit-manipulation-cov2",
+    "unitId": "bit-manipulation",
+    "question": "In Python, ~x in a fixed-width bit trick needs care because:",
+    "options": [
+      "Python ints are 32-bit",
+      "Python integers are unbounded, so ~x flips infinitely many high bits (~0 = -1); mask explicitly to the intended width",
+      "Python has no XOR",
+      "Shifts are arithmetic only"
+    ],
+    "correct": 1,
+    "explanation": "Width assumptions from fixed-width languages do not transfer; mask to the intended width."
+  },
+  {
+    "id": "dsa-quiz-bit-manipulation-cov2-b",
+    "unitId": "bit-manipulation",
+    "question": "In Python, shifting by a negative count:",
+    "options": [
+      "Shifts the other way",
+      "Is treated as shift by 0",
+      "Raises ValueError",
+      "Saturates at the type width"
+    ],
+    "correct": 2,
+    "explanation": "Python requires a non-negative shift count; a negative count raises ValueError, independent of integer width."
+  },
 {
   "id": "dsa-quiz-bit-manipulation-cov3",
   "unitId": "bit-manipulation",
@@ -3286,19 +3881,32 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "correct": 1,
   "explanation": "Modular subtraction must be normalized; negative residues break fingerprint equality."
 },
-{
-  "id": "dsa-quiz-string-algorithms-cov3",
-  "unitId": "string-algorithms",
-  "question": "Double-modulus rolling hash vs single:",
-  "options": [
-    "Double is always required",
-    "Double lowers collision risk at ~2x constant; direct verification at matches removes risk entirely",
-    "Single has no collisions",
-    "Double makes it deterministic"
-  ],
-  "correct": 1,
-  "explanation": "Trade collision risk against constant factor, or verify matches character-by-character."
-}
+  {
+    "id": "dsa-quiz-string-algorithms-cov3",
+    "unitId": "string-algorithms",
+    "question": "Double-modulus rolling hash vs single:",
+    "options": [
+      "Double is always required",
+      "Double lowers collision risk at ~2x constant factor",
+      "Single has no collisions",
+      "Double makes it deterministic"
+    ],
+    "correct": 1,
+    "explanation": "Trade collision risk against constant factor when choosing the number of moduli."
+  },
+  {
+    "id": "dsa-quiz-string-algorithms-cov3-b",
+    "unitId": "string-algorithms",
+    "question": "Direct verification of rolling-hash fingerprint matches:",
+    "options": [
+      "Is never needed with two moduli",
+      "Removes collision risk entirely at match time, at comparison cost on matches",
+      "Makes the hash deterministic for all inputs",
+      "Only helps for single-modulus hashing"
+    ],
+    "correct": 1,
+    "explanation": "Character-by-character verification of matches eliminates false positives regardless of modulus choice."
+  }
 
 ]
 
