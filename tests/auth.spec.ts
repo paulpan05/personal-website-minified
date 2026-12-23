@@ -104,3 +104,18 @@ test("account page signed-out offers sign-in", async ({ page }) => {
 		timeout: 15_000,
 	});
 });
+
+test("google button hidden until OAuth credentials configured", async ({
+	page,
+}) => {
+	// Test server runs without GOOGLE_CLIENT_ID/SECRET: the seam
+	// must keep the button (and provider) off entirely.
+	await page.goto("/sign-in");
+	await expect(
+		page.getByRole("button", { name: "Continue with Google" }),
+	).toHaveCount(0);
+	await page.goto("/sign-up");
+	await expect(
+		page.getByRole("button", { name: "Continue with Google" }),
+	).toHaveCount(0);
+});
