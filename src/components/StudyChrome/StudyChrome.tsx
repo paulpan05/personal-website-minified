@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import SiteNav from '@/components/SiteNav/SiteNav'
 import SiteFooter from '@/components/SiteFooter/SiteFooter'
 import type { MainSite, ParentSite } from '@/lib/study/hosts'
@@ -14,9 +14,48 @@ const STUDY_LINKS = [
 ]
 
 /** Routes that only exist on study-serving hosts. */
+const AUTH_ROUTES = [
+  '/sign-in',
+  '/sign-up',
+  '/forgot-password',
+  '/reset-password',
+  '/verify-email',
+  '/account',
+]
+
 function isStudyRoute(pathname: string): boolean {
-  return STUDY_LINKS.some(
-    (link) => pathname === link.href || pathname.startsWith(`${link.href}/`),
+  return (
+    AUTH_ROUTES.includes(pathname) ||
+    STUDY_LINKS.some(
+      (link) => pathname === link.href || pathname.startsWith(`${link.href}/`),
+    )
+  )
+}
+
+function AccountLink() {
+  const [signedIn, setSignedIn] = useState<boolean | null>(null)
+  useEffect(() => {
+    void (async () => {
+      try {
+        const res = await fetch('/api/auth/get-session')
+        const body = (await res.json().catch(() => null)) as {
+          user?: unknown
+        } | null
+        setSignedIn(Boolean(res.ok && body?.user))
+      } catch {
+        setSignedIn(false)
+      }
+    })()
+  }, [])
+  if (signedIn === null) return null
+  return signedIn ? (
+    <Link href="/account" className="collapsible">
+      Account
+    </Link>
+  ) : (
+    <Link href="/sign-in" className="collapsible">
+      Sign in
+    </Link>
   )
 }
 
@@ -68,6 +107,7 @@ function StudyNav({ parentSite }: { parentSite: ParentSite }) {
             </Link>
           )
         })}
+        <AccountLink />
         <a className="study-external" href={parentSite.href}>
           {parentSite.label} <span aria-hidden="true">↗</span>
         </a>

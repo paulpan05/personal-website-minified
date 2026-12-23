@@ -59,11 +59,11 @@ export async function generateMetadata(): Promise<Metadata> {
       alternates: { canonical: `https://${host.split(':')[0]}/` },
       title: 'Study Hub',
       description:
-        'Private study hub: system design, data structures & algorithms, and language library.',
+        'Study hub: system design, data structures & algorithms, and language library.',
       robots: { index: false, follow: false },
       openGraph: {
         title: 'Study Hub',
-        description: 'Private study hub.',
+        description: 'Study hub.',
         type: 'website',
       },
       twitter: { card: 'summary', title: 'Study Hub' },

@@ -1,0 +1,210 @@
+import { getCloudflareContext } from '@opennextjs/cloudflare'
+import { betterAuth } from 'better-auth'
+import { captcha } from 'better-auth/plugins'
+import { Kysely } from 'kysely'
+import { D1Dialect } from 'kysely-d1'
+import { parentSiteForStudyHost } from './hosts'
+
+/**
+ * Better Auth, self-hosted on the same D1 database as study progress
+ * (migration 0010). Email/password only at launch; email verification
+ * required; verification/reset mail via the Cloudflare Email Service
+ * `send_email` binding (EMAIL). No direct D1 adapter exists in Better
+ * Auth — Kysely with the D1 dialect is the documented SQLite path.
+ *
+ * Auth gates only persistence (progress sync, drafts, history).
+ * Content, lectures, and library media are public on study hosts.
+ *
+ * Required production config (dashboard, see docs/study.md):
+ * - BETTER_AUTH_SECRET Worker secret (long random string).
+ * - Email Sending domains onboarded for auth.paulpan.net and
+ *   auth.panpaul.com (from address is
+ *   no-reply@auth.<parent domain of the study host>; auth subdomain
+ *   keeps apex DMARC p=none monitoring untouched).
+ * - Optional TURNSTILE_SECRET_KEY + TURNSTILE_SITE_KEY enable the
+ *   captcha plugin on sign-up/sign-in/password-reset.
+ */
+
+export interface SendEmailBinding {
+  send(message: {
+    to: string
+    from: string
+    subject: string
+    text: string
+    html?: string
+  }): Promise<{ messageId?: string }>
+}
+
+export interface AuthEnv {
+  DB?: D1Database
+  EMAIL?: SendEmailBinding
+  BETTER_AUTH_SECRET?: string
+  TURNSTILE_SECRET_KEY?: string
+  TURNSTILE_SITE_KEY?: string
+}
+
+export function getAuthEnv(): AuthEnv {
+  const fromProcess: AuthEnv = {
+    BETTER_AUTH_SECRET: process.env.BETTER_AUTH_SECRET,
+    TURNSTILE_SECRET_KEY: process.env.TURNSTILE_SECRET_KEY,
+    TURNSTILE_SITE_KEY: process.env.TURNSTILE_SITE_KEY,
+  }
+  try {
+    const { env } = getCloudflareContext()
+    const cf = env as unknown as AuthEnv
+    return {
+      DB: cf.DB,
+      EMAIL: cf.EMAIL,
+      BETTER_AUTH_SECRET: cf.BETTER_AUTH_SECRET ?? fromProcess.BETTER_AUTH_SECRET,
+      TURNSTILE_SECRET_KEY:
+        cf.TURNSTILE_SECRET_KEY ?? fromProcess.TURNSTILE_SECRET_KEY,
+      TURNSTILE_SITE_KEY: cf.TURNSTILE_SITE_KEY ?? fromProcess.TURNSTILE_SITE_KEY,
+    }
+  } catch {
+    return fromProcess
+  }
+}
+
+function originForHost(host: string): string {
+  const h = host.toLowerCase()
+  if (h === 'study.paulpan.net' || h === 'study.panpaul.com') {
+    return `https://${h}`
+  }
+  if (h.startsWith('localhost') || h.startsWith('127.0.0.1')) {
+    return `http://${h}`
+  }
+  // Workers previews and anything else: canonical study origin for
+  // links in email; trustedOrigins below still covers both domains.
+  return 'https://study.paulpan.net'
+}
+
+async function sendAuthEmail(
+  env: AuthEnv,
+  host: string,
+  to: string,
+  subject: string,
+  actionLabel: string,
+  url: string,
+): Promise<void> {
+  const from = `no-reply@auth.${parentSiteForStudyHost(host).label}`
+  if (!env.EMAIL) {
+    if (process.env.NODE_ENV !== 'production') {
+      // Local dev has no send_email binding; surface the link in the
+      // server log so flows are testable. Never logged in production.
+      console.info(`[auth email dev] ${subject} to ${to}: ${url}`)
+      return
+    }
+    console.error('[auth email] EMAIL binding missing; cannot send', subject)
+    throw new Error('email sending is not configured')
+  }
+  try {
+    await env.EMAIL.send({
+      to,
+      from,
+      subject,
+      text: `${actionLabel}:\n\n${url}\n\nIf you did not request this, ignore this email.`,
+      html: `<p><a href="${url}">${actionLabel}</a></p><p>If you did not request this, ignore this email.</p>`,
+    })
+  } catch (error) {
+    // Log the provider error code (e.g. E_SENDER_DOMAIN_NOT_AVAILABLE
+    // when the sending domain is not onboarded yet), never the link.
+    const code =
+      error && typeof error === 'object' && 'code' in error
+        ? String((error as { code: unknown }).code)
+        : 'unknown'
+    console.error(`[auth email] send failed (${code})`, subject)
+    throw new Error('email could not be sent; try again later')
+  }
+}
+
+/**
+ * Build a Better Auth instance for one request. Bindings only exist
+ * inside the request context on Workers, so this is a factory, not a
+ * module singleton. Returns null when auth cannot run (no DB, or no
+ * secret in production) so callers fail closed with 503.
+ */
+export function createAuth(requestHeaders: Headers) {
+  const env = getAuthEnv()
+  if (!env.DB) return null
+  const secret =
+    env.BETTER_AUTH_SECRET ??
+    (process.env.NODE_ENV !== 'production'
+      ? 'dev-only-insecure-secret-change-me'
+      : undefined)
+  if (!secret) return null
+  const host = requestHeaders.get('host') ?? 'study.paulpan.net'
+  const db = new Kysely<Record<string, never>>({
+    dialect: new D1Dialect({ database: env.DB }),
+  })
+  return betterAuth({
+    appName: 'Study Hub',
+    baseURL: originForHost(host),
+    basePath: '/api/auth',
+    secret,
+    trustedOrigins: [
+      'https://study.paulpan.net',
+      'https://study.panpaul.com',
+      originForHost(host),
+    ],
+    database: { db, type: 'sqlite' },
+    emailAndPassword: {
+      enabled: true,
+      requireEmailVerification: true,
+      minPasswordLength: 10,
+      sendResetPassword: async ({ user, url }) => {
+        await sendAuthEmail(
+          env,
+          host,
+          user.email,
+          'Reset your Study Hub password',
+          'Reset your password',
+          url,
+        )
+      },
+    },
+    emailVerification: {
+      sendOnSignUp: true,
+      autoSignInAfterVerification: true,
+      sendVerificationEmail: async ({ user, url }) => {
+        await sendAuthEmail(
+          env,
+          host,
+          user.email,
+          'Verify your Study Hub email',
+          'Verify your email',
+          url,
+        )
+      },
+    },
+    session: {
+      expiresIn: 60 * 60 * 24 * 30,
+      updateAge: 60 * 60 * 24,
+    },
+    rateLimit: {
+      enabled: true,
+      storage: 'database',
+      window: 60,
+      max: 100,
+      customRules: {
+        '/sign-in/email': { window: 60, max: 10 },
+        '/sign-up/email': { window: 3600, max: 10 },
+        '/request-password-reset': { window: 3600, max: 5 },
+        '/send-verification-email': { window: 3600, max: 5 },
+      },
+    },
+    advanced: {
+      cookiePrefix: 'study',
+      useSecureCookies: originForHost(host).startsWith('https://'),
+    },
+    plugins: env.TURNSTILE_SECRET_KEY
+      ? [
+          captcha({
+            provider: 'cloudflare-turnstile',
+            secretKey: env.TURNSTILE_SECRET_KEY,
+          }),
+        ]
+      : [],
+  })
+}
+
+export type StudyAuth = NonNullable<ReturnType<typeof createAuth>>

@@ -1,6 +1,4 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
-import { resolveStudyUser } from '@/lib/study/identity'
-import { getDb } from '@/lib/study/state-handler'
 import {
   etagMatches,
   parseLectureKey,
@@ -13,22 +11,20 @@ import {
  * /api/lecture/[section]/[unit]/[file]
  *
  * The R2 bucket `study-lectures` is private (no public access, no
- * custom domain); this route is its only ingress. It sits under
- * /api/study, so Cloudflare Access gates it at the edge on both
- * domains, and identity is re-validated server-side first
- * (resolveStudyUser, fail-closed) before any bucket access — same as
- * every other study API. Path params are whitelist-validated
+ * custom domain); this route is its only ingress. Media is public
+ * on study hosts (auth gates only progress persistence); the host
+ * guard still 404s main hosts. Path params are whitelist-validated
  * (lecture-logic); there is no way to address an object outside
  * `lectures/<section>/<unit-id>/<one of six files>`.
  *
  * Video seeking uses HTTP Range (206 + Content-Range, suffix ranges,
  * 416 for unsatisfiable). ETag/If-None-Match gives 304s. Responses
- * are `Cache-Control: private` — a shared cache must never store
- * Access-gated media.
+ * are `Cache-Control: public` so shared caches can absorb
+ * repeat views of this public media.
  *
  * Language-library files share this handler: GET|HEAD
  * /api/library/[family]/[language]/[file] serves
- * `library/<family>/<language>/<file>` keys with identical auth,
+ * `library/<family>/<language>/<file>` keys with identical
  * whitelist, Range, and cache semantics.
  */
 
@@ -45,10 +41,6 @@ export async function handleLectureGet(
   request: Request,
   params: { section: string; unit: string; file: string },
 ): Promise<Response> {
-  const user = await resolveStudyUser(getDb(), request.headers)
-  if (!user.ok) {
-    return Response.json({ error: user.error }, { status: user.status })
-  }
   const parsed = parseLectureKey(params.section, params.unit, params.file)
   if (!parsed) {
     return Response.json({ error: 'unknown lecture file' }, { status: 404 })
@@ -60,10 +52,6 @@ export async function handleLibraryGet(
   request: Request,
   params: { family: string; language: string; file: string },
 ): Promise<Response> {
-  const user = await resolveStudyUser(getDb(), request.headers)
-  if (!user.ok) {
-    return Response.json({ error: user.error }, { status: user.status })
-  }
   const parsed = parseLibraryKey(params.family, params.language, params.file)
   if (!parsed) {
     return Response.json({ error: 'unknown library file' }, { status: 404 })
@@ -99,7 +87,7 @@ async function serveLectureObject(
 
   const headers = new Headers({
     'content-type': parsed.contentType,
-    'cache-control': 'private, max-age=3600',
+    'cache-control': 'public, max-age=3600',
     etag: head.httpEtag,
     'accept-ranges': 'bytes',
   })

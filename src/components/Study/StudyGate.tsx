@@ -1,14 +1,15 @@
 import type { ReactNode } from 'react'
 import Link from 'next/link'
-import { headers } from 'next/headers'
-import { requireAccess } from '@/lib/study/access'
+import { LocalMergePrompt } from '@/components/Study/AuthForms'
 
 /**
- * Server-side Access gate shared by /study pages. Without a valid
- * Access identity the page renders only a setup notice — no study
- * content or data (fail closed, same as the original study tab).
+ * Study page shell. Content is public on study hosts — no auth wall.
+ * An account is only needed to save/sync progress (state, drafts,
+ * history APIs fail closed signed-out; the UI falls back to
+ * localStorage). The merge prompt appears when a signed-in browser
+ * still holds signed-out progress.
  */
-export default async function StudyGate({
+export default function StudyGate({
   title,
   intro,
   backHref,
@@ -17,7 +18,6 @@ export default async function StudyGate({
 }: {
   title: string
   intro: ReactNode
-  /** Back link shown above the title (section pages -> /study hub). */
   backHref?: string
   backLabel?: string
   children: ReactNode
@@ -27,23 +27,6 @@ export default async function StudyGate({
       ← {backLabel}
     </Link>
   ) : null
-  const access = await requireAccess(await headers())
-  if (!access.ok) {
-    return (
-      <main className="study-page">
-        <header className="study-header">
-          {back}
-          <h1>{title}</h1>
-        </header>
-        <p className="study-notice">
-          This is a private study tab. {access.error}. If you are the site
-          owner, sign in through Cloudflare Access with the owner account,
-          then reload this page. If you are already signed in, check that
-          the Access policy for this site includes your email.
-        </p>
-      </main>
-    )
-  }
   return (
     <main className="study-page">
       <header className="study-header">
@@ -51,6 +34,7 @@ export default async function StudyGate({
         <h1>{title}</h1>
         {intro}
       </header>
+      <LocalMergePrompt />
       {children}
     </main>
   )

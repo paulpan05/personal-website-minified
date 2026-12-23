@@ -1,5 +1,5 @@
 /**
- * DSA curriculum for the private study site.
+ * DSA curriculum for the study site.
  *
  * Sources are vetted only: canonical textbooks (CLRS Introduction to
  * Algorithms 4th ed.; Sedgewick & Wayne Algorithms 4th ed.; Warren,

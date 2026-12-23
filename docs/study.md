@@ -1,6 +1,7 @@
-# Study hub (study.paulpan.net / study.panpaul.com) — private, synced
+# Study hub (study.paulpan.net / study.panpaul.com) — public content, synced progress
 
-Vetted-source sections behind one Access gate:
+Vetted-source sections, open to browse signed-out; an account is
+only needed to save/sync progress:
 
 - **System Design** (`/system-design`): DDIA assigned reading,
   Kleppmann's Cambridge lectures, peer-reviewed papers, Google SRE,
@@ -44,23 +45,13 @@ without an uploaded lecture render an explicit empty state. See
 
 ## Privacy model (read before deploying)
 
-Pages and APIs are gated server-side on a valid Cloudflare Access JWT
-(`Cf-Access-Jwt-Assertion`), verified against the team domain's
-published signing keys, issuer, audience, and expiry
-(`src/lib/study/access.ts`). Production fails closed: missing config or
-an invalid token means 401/503 and no study data. Routes are `noindex`
-and absent from the sitemap.
-
-### Access application paths (dashboard, owner)
-
-One Access application ("Study Hub", one Include rule) must cover:
-
-- `study.paulpan.net` and `study.panpaul.com` (whole-host destinations)
-
-All paths must share one AUD tag matching `CF_ACCESS_AUD` in
-`wrangler.jsonc` vars, or tokens issued for one path will be rejected by
-the API. Verify signed-out: study subdomains redirect to Access login;
-`/api/state` returns no data.
+Content and media are public on the study hosts; only persistence
+(state/drafts/history APIs, judge submission storage) requires an
+account and fails closed signed-out (401, no data). Routes are
+`noindex` and absent from the sitemap. Cloudflare Access currently
+still gates both study hosts at the edge as a transition measure —
+see "Public auth" below for the removal sequence. Do not remove
+Access until auth + email are verified in production.
 
 ## Code judge (Cloudflare Containers, separate Worker)
 
@@ -115,16 +106,12 @@ toolchains or the built container).
 Progress is partitioned by `user_id` (migration `0006`) and `section`
 (migration `0007`). `study_users(id, email, created_at)`: `id` is a stable
 opaque UUID, never the email. The single auth-to-data seam is
-`resolveStudyUser()` in `src/lib/study/identity.ts`: verified Access JWT
-email (normalized; no email claim fails closed) → provisioned `study_users`
-row → `userId` every query is scoped to. The client never sends a user
-id. Dev bypass resolves to `dev@localhost`.
-
-Adding an invite-only user: add their email to the Access policy.
-That's all — first sign-in provisions an isolated dataset. (Zero Trust
-Free: up to 50 users.) Future public signup would replace only the
-inside of `resolveStudyUser()` plus an identities table; see git
-history of this doc for the detailed swap plan.
+`resolveStudyUser()` in `src/lib/study/identity.ts`: Better Auth
+session (verified email) first, Cloudflare Access JWT as transition
+fallback → provisioned `study_users` row by normalized email →
+`userId` every query is scoped to. The client never sends a user
+id. Dev bypass resolves to `dev@localhost`. See "Public auth"
+below for rollout and Access removal.
 
 ## Migration rollout
 
@@ -277,3 +264,65 @@ directly and point a local binding at it.
   lectures + language library uploaded to R2 and wired, signed-out
   verified (subdomains redirect to Access; main hosts 404 study
   paths). Invite-only: owner plus invited emails in one Include rule.
+
+## Public auth (Better Auth) + signed-out mode
+
+Content, lecture/library media, reference tables, cards/quiz, and
+judge practice are **public** on the study hosts. An account is only
+needed to persist: D1-synced progress, drafts, submission/rubric
+history, streak. Signed-out progress lives in localStorage
+(`src/lib/study/local-state.ts`, same action shapes as `/api/state`)
+and merges into the account at sign-in (`mergeLocal` action:
+newer topic wins, further-along card wins, attempts deduped by
+`created_at`, settings fill gaps only; local copy cleared only after
+a successful merge). Drafts were already local-first.
+
+Auth is **Better Auth self-hosted on D1** (`src/lib/study/auth.ts`,
+migration `0010`: `user`/`session`/`account`/`verification` +
+`rateLimit`), email/password only, verification required,
+verification/reset mail via the Cloudflare Email Service
+`send_email` binding (`EMAIL`, from `no-reply@auth.paulpan.net` or
+`no-reply@auth.panpaul.com` by host; auth subdomain so apex DMARC
+`p=none` monitoring stays untouched). Identity seam
+(`src/lib/study/identity.ts`): Better Auth session first, Cloudflare
+Access JWT as transition fallback, else fail closed. Signing up
+with the same verified email claims the existing `study_users` row
+(owner id `owner`), preserving progress.
+
+Abuse controls: Better Auth database rate limits (sign-in, sign-up,
+reset, resend), optional Turnstile captcha plugin (set
+`TURNSTILE_SECRET_KEY` + `TURNSTILE_SITE_KEY` Worker vars/secrets),
+judge quotas (signed-out per-IP hourly cap, higher per-user cap;
+signed-out submissions are judged but not stored). Public media
+means anyone can stream lectures/library: R2 egress is free, the
+cost is Worker requests; responses are `Cache-Control: public` so
+shared caches absorb repeats.
+
+### Dashboard prerequisites (in order, before merging/deploying)
+
+1. **D1 migration 0010**: paste `migrations/0010_better_auth.sql`
+   into the D1 console for `personal-website` (or
+   `npx wrangler d1 migrations apply DB --remote` with auth).
+   Record it in `d1_migrations` if pasting manually.
+2. **Email Sending onboarding** for BOTH auth subdomains:
+   Cloudflare dashboard → Compute → Email Service → Email Sending →
+   Onboard Domain → `auth.paulpan.net`, then repeat for
+   `auth.panpaul.com`. This adds `cf-bounce` MX/SPF/DKIM records
+   under the auth subdomain. Onboarding's DMARC record
+   (`v=DMARC1; p=reject;`) lands on `_dmarc.auth.…`, where no DMARC
+   exists yet — accept it there; apex `_dmarc` `p=none` with
+   aggregate reporting stays untouched (do not onboard the apexes,
+   which would replace apex DMARC).
+3. **Worker secret** `BETTER_AUTH_SECRET` (long random string) on
+   the `personal-website` Worker (Settings → Variables and Secrets).
+   Optional: `TURNSTILE_SECRET_KEY` (secret) + `TURNSTILE_SITE_KEY`
+   (var) from a Turnstile widget for the study hostnames.
+4. Merge/deploy, then verify: sign up with a test email, receive
+   verification mail, sign in, confirm progress sync; owner signs
+   up with the owner email and confirms existing progress appears.
+5. **Only after that**: remove the Cloudflare Access application
+   destinations for the study hosts (content must become reachable
+   signed-out), then in a follow-up PR delete the Access fallback
+   in `identity.ts`, `src/lib/study/access.ts`, and `CF_ACCESS_*`
+   vars. Until step 5, Access still gates the hosts at the edge, so
+   public sign-up is not actually public yet — that is deliberate.
