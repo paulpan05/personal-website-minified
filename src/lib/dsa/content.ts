@@ -32,16 +32,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "O/Ω/Θ describe asymptotic growth classes, not exact runtimes: state which case (worst/average/expected) a bound refers to, separately from the notation.",
       "Amortized analysis bounds the average cost per operation over a worst-case sequence of operations; it is not average-case analysis over random inputs (CLRS Ch. 16).",
       "Aggregate, accounting, and potential methods are three views of the same amortized bound; the potential method makes stored credit explicit as a function of state.",
-      "Doubling a dynamic array gives O(1) amortized append: total copying over n appends is O(n) because copy sizes form a geometric series."
+      "Doubling a dynamic array gives O(1) amortized append: total copying over n appends is O(n) because copy sizes form a geometric series.",
+      "Binary counter: incrementing flips trailing 1s plus one 0, so n increments flip Θ(n) bits total — amortized O(1) per increment, the canonical accounting/potential example (CLRS Ch. 16).",
+      "Expected cost (randomness in the algorithm, e.g. randomized pivots/hashing) is distinct from average-case cost (distribution over inputs); state which randomness a bound averages over."
     ],
     "tradeoffs": [
       "A tighter bound (Θ) costs proof effort; an O bound is often enough to choose between algorithms but can hide a large constant.",
-      "Amortized O(1) append trades occasional O(n) resize latency for low average cost — relevant when worst-case latency matters."
+      "Amortized O(1) append trades occasional O(n) resize latency for low average cost — relevant when worst-case latency matters.",
+      "Deamortization (incremental resizing) can convert amortized bounds to worst-case per-operation bounds at extra complexity and constant-factor cost."
     ],
     "pitfalls": [
       "Saying “average O(1)” when you mean amortized O(1), or the reverse.",
       "Dropping the input-size variable: bounds must say what n measures (elements, bits, vertices+edges).",
-      "Assuming a hash table or dynamic array operation is worst-case O(1) without qualification."
+      "Assuming a hash table or dynamic array operation is worst-case O(1) without qualification.",
+      "Quoting an amortized bound for a single operation in isolation, where no sequence exists to average over."
     ],
     "sources": [
       {
@@ -73,16 +77,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Contiguous storage gives O(1) indexed access; insertion/deletion in the middle costs O(n) shifting.",
       "Two-pointer and sliding-window scans are applications of maintaining an invariant over a contiguous range while each index moves monotonically, giving O(n) total movement.",
       "Prefix sums turn range-sum queries into O(1) subtraction after O(n) preprocessing; the same idea extends to prefix counts.",
-      "Strings are arrays of characters with language-specific immutability; repeated concatenation of immutable strings can be quadratic, so accumulate in a builder/list (Sedgewick & Wayne Ch. 5 booksite warns of the quadratic concatenation trap in Java)."
+      "Strings are arrays of characters with language-specific immutability; repeated concatenation of immutable strings can be quadratic, so accumulate in a builder/list (Sedgewick & Wayne Ch. 5 booksite warns of the quadratic concatenation trap in Java).",
+      "Difference arrays invert prefix sums: range-add in O(1) per update, one final prefix pass materializes values — the dual preprocessing tradeoff.",
+      "Two-pointer correctness needs monotonicity: the predicate defining window validity must be monotone in each endpoint for O(n) total movement."
     ],
     "tradeoffs": [
       "Array vs linked list: cache locality and indexed access vs O(1) splice at a known node.",
-      "Preprocessing (prefix sums, sorting) trades O(n) or O(n log n) setup and extra space for faster queries."
+      "Preprocessing (prefix sums, sorting) trades O(n) or O(n log n) setup and extra space for faster queries.",
+      "In-place algorithms save space but destroy input order/original values; copy when later stages need them."
     ],
     "pitfalls": [
       "Off-by-one errors at window boundaries; define half-open intervals [l, r) and stick to them.",
       "Mutating an array while another reference (or a sortedness assumption) depends on it.",
-      "Overflow when summing many values into a fixed-width integer."
+      "Overflow when summing many values into a fixed-width integer.",
+      "Sliding-window shrink condition applied with the wrong strictness (≤ vs <) on duplicates/zeros."
     ],
     "sources": [
       {
@@ -119,16 +127,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "A singly linked list supports O(1) insertion/deletion at the head and O(1) splice after a known node; reaching the k-th element costs O(k).",
       "A dummy (sentinel) head node removes special-casing when the head itself may change.",
       "Slow/fast pointers find a midpoint or detect a cycle in O(n) time and O(1) extra space: if a cycle exists the fast pointer laps the slow one.",
-      "Reversal is pointer rewiring with three references (prev, curr, next); no values move."
+      "Reversal is pointer rewiring with three references (prev, curr, next); no values move.",
+      "Fast/slow pointers also locate the node before the midpoint (for splitting) and, after cycle detection, the cycle entry by restarting one pointer at the head (Floyd).",
+      "XOR linked lists store prev⊕next in one pointer — a space trick that sacrifices debuggability and garbage-collection friendliness; know it exists, rarely use it."
     ],
     "tradeoffs": [
       "Singly vs doubly linked: backward traversal and O(1) deletion of a known node vs extra pointer per node.",
-      "Linked structures avoid bulk copying on growth but pay per-node allocation and poor cache locality."
+      "Linked structures avoid bulk copying on growth but pay per-node allocation and poor cache locality.",
+      "Sentinel/dummy nodes trade one extra node for uniform edge-case handling at head and tail."
     ],
     "pitfalls": [
       "Losing the rest of the list by overwriting next before saving it.",
       "Forgetting to terminate the tail with null after a splice or partition.",
-      "Assuming O(1) deletion without a predecessor reference in a singly linked list."
+      "Assuming O(1) deletion without a predecessor reference in a singly linked list.",
+      "Advancing fast pointer two steps without null checks on even/odd length lists."
     ],
     "sources": [
       {
@@ -155,16 +167,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Stack (LIFO) and queue (FIFO) are interface disciplines; both admit O(1) amortized operations via dynamic arrays or linked lists.",
       "A monotonic stack maintains candidates in sorted order; each element is pushed and popped at most once, so scans for next-greater/smaller elements are O(n) total.",
       "A circular buffer implements a bounded queue in a fixed array with head/tail indices taken modulo capacity.",
-      "Two stacks can implement a queue with O(1) amortized dequeue: transfer only when the out-stack is empty."
+      "Two stacks can implement a queue with O(1) amortized dequeue: transfer only when the out-stack is empty.",
+      "A deque generalizes both ends; monotonic deques maintain sliding-window maximum/minimum in O(n) total.",
+      "Expression evaluation (postfix), delimiter matching, and iterative DFS are the same LIFO discipline applied to different state."
     ],
     "tradeoffs": [
       "Array-backed vs linked backing: amortized resize pauses vs per-node overhead.",
-      "Monotonic stack/deque scans trade O(n) auxiliary space for O(n) time instead of O(n^2) pairwise checks."
+      "Monotonic stack/deque scans trade O(n) auxiliary space for O(n) time instead of O(n^2) pairwise checks.",
+      "Bounded circular buffer (fixed memory, overwrite/reject when full) vs unbounded queue (growth pauses) for producer-consumer settings."
     ],
     "pitfalls": [
       "Using a stack where order of processing must be FIFO (or vice versa) in graph search.",
       "Popping from an empty structure on malformed input instead of validating.",
-      "Re-transferring between two stacks on every operation, destroying the amortized bound."
+      "Re-transferring between two stacks on every operation, destroying the amortized bound.",
+      "Using recursion as an implicit stack without bounding depth on adversarial input."
     ],
     "sources": [
       {
@@ -191,16 +207,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Under simple uniform hashing, chaining gives expected O(1 + α) search where α = n/m is the load factor (CLRS Ch. 11).",
       "Collision resolution: chaining stores colliding keys in lists; open addressing probes a sequence of slots and needs tombstones or rehashing on deletion.",
       "Resizing/rehashing when the load factor crosses a threshold keeps expected operation cost O(1) amortized.",
-      "A hash set/map answers membership and frequency questions; it does not maintain order — use a balanced BST when order statistics or range queries are needed."
+      "A hash set/map answers membership and frequency questions; it does not maintain order — use a balanced BST when order statistics or range queries are needed.",
+      "Universal hashing (random choice from a hash family) makes expected bounds hold for any fixed key set, defeating adversarial precomputation (CLRS Ch. 11).",
+      "Bloom filters trade exact membership for space: false positives possible, false negatives not — a different contract from a hash set."
     ],
     "tradeoffs": [
       "Chaining vs open addressing: pointer overhead and tolerance of high load vs cache locality and deletion complexity.",
-      "Expected O(1) hashing vs guaranteed O(log n) balanced-tree operations under adversarial keys."
+      "Expected O(1) hashing vs guaranteed O(log n) balanced-tree operations under adversarial keys.",
+      "Open-addressing probe sequences (linear vs quadratic vs double hashing) trade cache locality against clustering."
     ],
     "pitfalls": [
       "Using a mutable object as a key so its hash changes after insertion.",
       "Assuming iteration order is sorted or stable across implementations.",
-      "Forgetting that worst-case hashing degrades to O(n) per operation when many keys collide."
+      "Forgetting that worst-case hashing degrades to O(n) per operation when many keys collide.",
+      "Hashing only part of a composite key, creating systematic collisions among keys sharing that part."
     ],
     "sources": [
       {
@@ -232,16 +252,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "BST invariant: every key in the left subtree is smaller, every key in the right subtree is larger (with a stated convention for duplicates); inorder traversal yields sorted order.",
       "Search/insert/delete cost O(h) where h is height; h is O(log n) only if the tree stays balanced — sorted insertion into a plain BST gives h = n.",
       "Traversals: preorder (copy/serialize), inorder (sorted), postorder (delete/aggregate children before parent), level-order (BFS with a queue).",
-      "Augmenting nodes with subtree sizes supports order statistics (k-th smallest, rank) in O(h); CLRS Ch. 17 treats augmentation generally."
+      "Augmenting nodes with subtree sizes supports order statistics (k-th smallest, rank) in O(h); CLRS Ch. 17 treats augmentation generally.",
+      "Successor/predecessor queries walk down then up via parent pointers or tracked ancestors in O(h) (CLRS Ch. 12).",
+      "A treap/randomized BST keeps expected O(log n) height by heap-ordered random priorities, simpler than deterministic balancing."
     ],
     "tradeoffs": [
       "Recursive vs iterative traversal: clarity vs explicit stack control and avoiding call-stack depth limits.",
-      "BST vs hash table: ordered operations and range queries vs expected O(1) point lookup."
+      "BST vs hash table: ordered operations and range queries vs expected O(1) point lookup.",
+      "Storing parent pointers eases successor/deletion but adds update bookkeeping on every structural change."
     ],
     "pitfalls": [
       "Validating a BST by comparing only parent-child pairs instead of propagating an allowed (low, high) range.",
       "Recursion depth on a degenerate tree overflowing the call stack.",
-      "Confusing height (edges vs nodes) conventions between problems; state yours."
+      "Confusing height (edges vs nodes) conventions between problems; state yours.",
+      "Inserting duplicates with an unstated convention (left/right/reject/count) that search then disagrees with."
     ],
     "sources": [
       {
@@ -273,16 +297,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Red-black trees keep height O(log n) by color invariants (root black, no red node with a red child, equal black-height on every root-to-leaf path), restored by rotations and recoloring after updates (CLRS Ch. 13).",
       "AVL trees enforce a stricter height-balance condition (subtree heights differ by at most 1); red-black trees allow more imbalance and typically rebalance with fewer rotations — a qualitative trade-off, not a universal constant-factor claim.",
       "B-trees generalize search trees to high fan-out nodes so one node fits a disk page/block; height is O(log_t n) for minimum degree t (CLRS Ch. 18).",
-      "Left-leaning red-black trees (Sedgewick & Wayne §3.3) encode a 2-3 tree in a BST, making the correspondence between multiway nodes and rotations explicit."
+      "Left-leaning red-black trees (Sedgewick & Wayne §3.3) encode a 2-3 tree in a BST, making the correspondence between multiway nodes and rotations explicit.",
+      "Augmented balanced trees (order-statistics, interval trees) keep subtree metadata through rotations — balance plus augmentation is the general pattern (CLRS Ch. 17).",
+      "B+ trees keep all records in leaves with linked leaf level for range scans — the database-index variant of the B-tree idea."
     ],
     "tradeoffs": [
       "Stricter balance (AVL) vs cheaper updates (red-black): choose by read/write mix, and measure rather than assume.",
-      "B-tree node size trades fan-out (fewer levels, fewer I/Os) against wasted space and update cost within a node."
+      "B-tree node size trades fan-out (fewer levels, fewer I/Os) against wasted space and update cost within a node.",
+      "Deterministic balancing (red-black/AVL) vs randomized (treap/skip list): worst-case guarantee vs implementation simplicity."
     ],
     "pitfalls": [
       "Implementing rotations without updating parent pointers / subtree metadata.",
       "Claiming a specific library map is red-black without checking its documentation.",
-      "Treating B-tree order conventions (minimum degree vs max keys) as interchangeable."
+      "Treating B-tree order conventions (minimum degree vs max keys) as interchangeable.",
+      "Rebalancing only on insertion and forgetting deletion fix-up cases."
     ],
     "sources": [
       {
@@ -314,16 +342,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "A binary heap is a complete binary tree stored in an array; parent/child indices are arithmetic (for 0-based arrays, children of i are 2i+1 and 2i+2).",
       "Insert and extract-extreme cost O(log n) via swim/sink; building a heap bottom-up from an array costs O(n), not O(n log n) (CLRS Ch. 6).",
       "A size-k heap selects the k largest/smallest of n items in O(n log k) time and O(k) space.",
-      "Heaps do not support efficient search or arbitrary deletion without an index map; decrease-key needs handles or lazy deletion."
+      "Heaps do not support efficient search or arbitrary deletion without an index map; decrease-key needs handles or lazy deletion.",
+      "Heapify (bottom-up build) is O(n) because most nodes are near the leaves with small sink distance — sum over heights converges (CLRS Ch. 6).",
+      "A d-ary heap trades shallower height (faster decrease-key) against more comparisons per sink step."
     ],
     "tradeoffs": [
       "Heap vs sorted array: O(log n) update and O(1) peek vs O(n) insertion into sorted order.",
-      "Lazy deletion (push updated entries, skip stale ones) vs indexed heap with decrease-key: simplicity vs memory growth."
+      "Lazy deletion (push updated entries, skip stale ones) vs indexed heap with decrease-key: simplicity vs memory growth.",
+      "Binary heap vs Fibonacci heap: theoretical amortized bounds vs practical constants and complexity — binary usually wins in practice."
     ],
     "pitfalls": [
       "Assuming heap array order is sorted order beyond the root.",
       "Mixing min-heap and max-heap comparators, especially with tie-breaking fields.",
-      "Forgetting that most language priority queues are not stable for equal keys."
+      "Forgetting that most language priority queues are not stable for equal keys.",
+      "Comparator inconsistent with equality (a<b and b<a both false for distinct items treated as equal) corrupting heap order."
     ],
     "sources": [
       {
@@ -355,16 +387,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "A trie stores strings by shared prefixes: lookup/insert cost is proportional to key length, independent of the number of stored keys (Sedgewick & Wayne §5.2).",
       "R-way tries give each node R child links (R = alphabet size); ternary search tries store one character per node with three links, trading speed for space.",
       "Prefix queries (count words with a prefix, longest stored prefix of a query) are natural walks down the trie; augment nodes with subtree counts for prefix counting.",
-      "A trie answers prefix questions a hash set cannot, at the cost of per-node overhead."
+      "A trie answers prefix questions a hash set cannot, at the cost of per-node overhead.",
+      "Compressed tries (radix/Patricia) collapse single-child chains into edge labels, cutting node count for sparse key sets.",
+      "Aho-Corasick extends tries with failure links for multi-pattern matching in one text pass — KMP's prefix idea generalized."
     ],
     "tradeoffs": [
       "R-way vs ternary vs hash-map-of-children nodes: alphabet size and memory vs constant factors.",
-      "Trie vs sorted array + binary search for prefix ranges: update cost vs memory and cache behavior."
+      "Trie vs sorted array + binary search for prefix ranges: update cost vs memory and cache behavior.",
+      "Storing values at terminal nodes vs separate end markers when words can be prefixes of words."
     ],
     "pitfalls": [
       "Forgetting an end-of-word marker, so a stored prefix is reported as a stored word.",
       "Assuming lowercase-ASCII alphabet when input may contain other characters.",
-      "Recursion depth equal to key length on very long keys."
+      "Recursion depth equal to key length on very long keys.",
+      "Recursing per character on very long keys; iterate the walk instead."
     ],
     "sources": [
       {
@@ -391,16 +427,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Comparison sorting has an Ω(n log n) worst-case lower bound; mergesort and heapsort achieve Θ(n log n) worst case, quicksort achieves Θ(n log n) expected with randomized pivots but Θ(n^2) worst case (CLRS Ch. 7–8).",
       "Stability (equal keys keep input order) is a property of the algorithm/implementation: mergesort is naturally stable, heapsort and typical quicksort are not.",
       "Counting/radix sort run in linear time in n only under bounded key-range assumptions; radix sort needs a stable digit sort per pass (CLRS Ch. 8).",
-      "Sorting first often converts a problem into a linear scan (dedupe, intervals, two-pointer pair search) at O(n log n) preprocessing cost."
+      "Sorting first often converts a problem into a linear scan (dedupe, intervals, two-pointer pair search) at O(n log n) preprocessing cost.",
+      "Introsort (quicksort with heapsort fallback at recursion-depth limit) bounds worst case while keeping quicksort's constants — the pattern behind many library sorts.",
+      "External sorting merges sorted runs from disk; merge-based methods dominate when data exceeds memory (Sedgewick & Wayne §2.5 context)."
     ],
     "tradeoffs": [
       "Mergesort O(n) extra space and stability vs quicksort in-place partitioning and cache behavior.",
-      "Full sort O(n log n) vs selection/heap O(n log k) when only k extremes are needed."
+      "Full sort O(n log n) vs selection/heap O(n log k) when only k extremes are needed.",
+      "Carrying original indices to recover order/stability vs relying on a stable algorithm."
     ],
     "pitfalls": [
       "Sorting with a comparator that is not a strict weak ordering (e.g. returning ≤ instead of <).",
       "Assuming the library sort is stable, or that it is not — check the language documentation.",
-      "Integer subtraction comparators overflowing for extreme values."
+      "Integer subtraction comparators overflowing for extreme values.",
+      "Sorting strings/keys by an expensive key function recomputed per comparison instead of decorating once."
     ],
     "sources": [
       {
@@ -432,16 +472,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Binary search maintains an invariant over a half-open interval [lo, hi): everything left of lo is ruled out, everything from hi on is ruled in (or the dual), halving the interval each step for O(log n) probes.",
       "Lower-bound/upper-bound variants differ only in which side equal elements are assigned to; first/last occurrence and insertion point follow from those two primitives.",
       "Searching on the answer applies the same invariant to a monotone predicate P(x) over an integer range: if P(x) holds for all x ≥ some threshold (or ≤), binary search finds the threshold with O(log(range)) predicate evaluations. This is a direct application of the invariant above, not a separate cited result.",
-      "Rotated or otherwise structured arrays still admit binary search when one half can be certified sorted/ordered at each step."
+      "Rotated or otherwise structured arrays still admit binary search when one half can be certified sorted/ordered at each step.",
+      "Exponential/galloping search finds a bound in an unbounded sorted sequence, then binary-searches inside it.",
+      "Binary search on a monotone predicate needs a feasible/infeasible bracket; expanding the bracket is part of the algorithm, not a guess."
     ],
     "tradeoffs": [
       "Iterative vs recursive formulation: identical complexity, iterative avoids call overhead and depth concerns.",
-      "Binary search on data O(log n) probes vs hash lookup expected O(1): order information is the difference."
+      "Binary search on data O(log n) probes vs hash lookup expected O(1): order information is the difference.",
+      "Branchless/prefetching variants trade code complexity for constant-factor gains on large arrays."
     ],
     "pitfalls": [
       "Midpoint overflow in fixed-width arithmetic: use lo + (hi - lo) / 2.",
       "Infinite loops from interval updates that fail to shrink (lo = mid instead of mid + 1 where required).",
-      "Applying answer-search when the predicate is not actually monotone."
+      "Applying answer-search when the predicate is not actually monotone.",
+      "Using floating-point binary search without a termination criterion (iterations or interval width)."
     ],
     "sources": [
       {
@@ -468,16 +512,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Adjacency lists use Θ(V + E) space and suit sparse graphs; adjacency matrices use Θ(V^2) and give O(1) edge-existence checks (CLRS §20.1).",
       "BFS explores in layers and yields shortest paths (in edges) in unweighted graphs; DFS yields discovery/finish times that classify edges and detect cycles in directed graphs (CLRS Ch. 20).",
       "A topological order exists iff a directed graph is acyclic; it can be produced by DFS finish times (reverse order) or by Kahn's algorithm repeatedly removing zero-indegree vertices.",
-      "Grids are implicit graphs: cells are vertices, moves are edges; visited marking at enqueue time prevents duplicate queue entries."
+      "Grids are implicit graphs: cells are vertices, moves are edges; visited marking at enqueue time prevents duplicate queue entries.",
+      "Strongly connected components (Kosaraju/Tarjan) build on DFS finish times — the same structure as topological order, applied to cyclic digraphs.",
+      "0-1 BFS and Dijkstra generalize BFS layering to weighted edges; plain BFS is the unit-weight special case."
     ],
     "tradeoffs": [
       "BFS vs DFS: shortest unweighted paths and layer structure vs lower frontier memory and finish-time structure.",
-      "Iterative DFS with an explicit stack vs recursion: control over state vs simplicity, and stack-depth limits."
+      "Iterative DFS with an explicit stack vs recursion: control over state vs simplicity, and stack-depth limits.",
+      "Adjacency as list of edges + offsets (CSR) trades build time for cache-friendly traversal in static graphs."
     ],
     "pitfalls": [
       "Marking visited at dequeue instead of enqueue, causing exponential duplicate work in BFS on dense frontiers.",
       "Forgetting disconnected components: restart traversal from every unvisited vertex.",
-      "Using DFS finish order as a topological order on a graph with a cycle without checking."
+      "Using DFS finish order as a topological order on a graph with a cycle without checking.",
+      "Treating an undirected edge as one directed arc, or adding both arcs for a directed edge."
     ],
     "sources": [
       {
@@ -509,17 +557,21 @@ export const DSA_UNITS: StudyUnit[] = [
       "Dijkstra's algorithm requires nonnegative edge weights; with a binary heap it runs in O((V + E) log V) (CLRS §22.3).",
       "Bellman-Ford handles negative edges in O(VE) and detects negative cycles reachable from the source by one extra relaxation pass (CLRS §22.1).",
       "On a DAG, relaxing vertices in topological order gives shortest paths in Θ(V + E), even with negative edges (CLRS §22.2).",
-      "Floyd-Warshall computes all-pairs shortest paths in Θ(V^3) via DP over intermediate-vertex sets (CLRS Ch. 23); Johnson's algorithm reweights to run Dijkstra from each vertex on sparse graphs."
+      "Floyd-Warshall computes all-pairs shortest paths in Θ(V^3) via DP over intermediate-vertex sets (CLRS Ch. 23); Johnson's algorithm reweights to run Dijkstra from each vertex on sparse graphs.",
+      "A* search adds an admissible heuristic to Dijkstra's frontier order, preserving optimality while exploring fewer vertices when the heuristic is informative.",
+      "Potentials/reweighting (Johnson) preserve shortest-path order while making weights nonnegative — reduced costs are the general tool."
     ],
     "tradeoffs": [
       "Dijkstra vs Bellman-Ford: speed under nonnegative weights vs generality with negative edges.",
       "0-1 BFS with a deque (weights only 0/1) vs a general priority queue: same idea, cheaper frontier structure.",
-      "Single-source vs all-pairs: repeated Dijkstra on sparse graphs vs Floyd-Warshall's simplicity on dense small graphs."
+      "Single-source vs all-pairs: repeated Dijkstra on sparse graphs vs Floyd-Warshall's simplicity on dense small graphs.",
+      "Bidirectional Dijkstra trades implementation complexity (meeting condition) for a smaller explored region."
     ],
     "pitfalls": [
       "Running Dijkstra with negative edges because “it usually works” — the greedy extraction invariant breaks.",
       "Overflow when adding a weight to an infinity sentinel for unreachable vertices.",
-      "Stale priority-queue entries: skip popped entries whose distance exceeds the recorded best."
+      "Stale priority-queue entries: skip popped entries whose distance exceeds the recorded best.",
+      "Reporting distances for vertices reachable from a negative cycle as finite numbers instead of ill-defined/-infinity."
     ],
     "sources": [
       {
@@ -551,16 +603,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "The cut property: the lightest edge crossing any cut belongs to some MST; both Kruskal and Prim are greedy instantiations of it (CLRS Ch. 21).",
       "Kruskal sorts edges and adds each that joins two components (union-find); Prim grows one tree by repeatedly adding the lightest edge leaving it (priority queue).",
       "MSTs are defined for connected undirected weighted graphs; a disconnected graph has a minimum spanning forest.",
-      "The MST minimizes total weight and also minimizes the maximum edge weight along tree paths between any pair (minimax path property) — a consequence of the cut property."
+      "The MST minimizes total weight and also minimizes the maximum edge weight along tree paths between any pair (minimax path property) — a consequence of the cut property.",
+      "Borůvka's algorithm grows components in parallel phases — the MST method that parallelizes naturally (CLRS Ch. 21 exercises/context).",
+      "Maximum spanning tree and minimum bottleneck spanning tree are the same cut-property machinery with comparisons flipped."
     ],
     "tradeoffs": [
       "Kruskal vs Prim: edge-sorted, component-based growth suits sparse graphs; Prim with a heap suits dense graphs without sorting all edges.",
-      "Lazy vs eager Prim: stale heap entries vs indexed decrease-key."
+      "Lazy vs eager Prim: stale heap entries vs indexed decrease-key.",
+      "Edge-weight scaling/quantization (bucket Prim/Kruskal) trades exactness of representation for speed on bounded integer weights."
     ],
     "pitfalls": [
       "Applying MST algorithms to directed graphs (that is a different problem, arborescences).",
       "Assuming the MST is unique when equal-weight edges exist.",
-      "Confusing MST path weight with shortest-path weight between two vertices."
+      "Confusing MST path weight with shortest-path weight between two vertices.",
+      "Self-loops and parallel edges: self-loops never join an MST; parallel edges keep only the lightest candidate effectively."
     ],
     "sources": [
       {
@@ -592,16 +648,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Union by rank/size plus path compression gives near-constant amortized cost per operation: O(α(n)) with α the inverse Ackermann function (CLRS Ch. 19).",
       "Path compression flattens the tree during find; union by rank keeps trees shallow before compression.",
       "Union-find answers connectivity under edge insertions only; deletions generally require rebuilding or a different structure.",
-      "It is the component oracle inside Kruskal's algorithm and in incremental-connectivity problems."
+      "It is the component oracle inside Kruskal's algorithm and in incremental-connectivity problems.",
+      "Weighted union-find stores parity/offset to the root, answering same/different or difference constraints and detecting contradictions.",
+      "Offline dynamic connectivity processes deletions by divide-and-conquer over time intervals with rollback union-find — insertions-only structure, time-reversed."
     ],
     "tradeoffs": [
       "Union by rank vs by size: equivalent asymptotic guarantees; size also tracks component cardinality for free.",
-      "Iterative path halving vs recursive full compression: constant factors and stack depth."
+      "Iterative path halving vs recursive full compression: constant factors and stack depth.",
+      "Rollback (undo stack, no path compression) vs compression: undoability trades against find speed."
     ],
     "pitfalls": [
       "Forgetting path compression and then claiming near-constant finds.",
       "Using union-find where connectivity must support edge removal.",
-      "Comparing roots after path compression in only one of the two finds."
+      "Comparing roots after path compression in only one of the two finds.",
+      "Union by rank without updating rank when equal-rank trees merge."
     ],
     "sources": [
       {
@@ -628,16 +688,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Recurrences T(n) = aT(n/b) + f(n) are solved by substitution, recursion trees, or the master method; the combine step f(n) often dominates (CLRS Ch. 4).",
       "Mergesort-style splitting enables O(n log n) counting of cross pairs (inversions) during the merge, because both halves are sorted when combined.",
       "Quickselect finds the k-th smallest in expected Θ(n) by recursing into one partition side only; median-of-medians gives worst-case linear selection (CLRS Ch. 9, medians and order statistics).",
-      "Karatsuba/Strassen show that reducing the number of subproblems can beat optimizing the combine step (CLRS Ch. 4)."
+      "Karatsuba/Strassen show that reducing the number of subproblems can beat optimizing the combine step (CLRS Ch. 4).",
+      "Closest pair of points is the geometric D&C template: split by x, merge step scans a strip in y order (CLRS Ch. 33 context).",
+      "Master-method gaps (f(n) not polynomially separated from n^{log_b a}) need recursion-tree or Akra-Bazzi analysis instead of forcing a case."
     ],
     "tradeoffs": [
       "Divide & conquer vs DP: independent subproblems vs overlapping subproblems needing memoization.",
-      "Randomized pivot (expected bound, simple) vs deterministic median-of-medians (worst-case bound, larger constants)."
+      "Randomized pivot (expected bound, simple) vs deterministic median-of-medians (worst-case bound, larger constants).",
+      "Threshold to a simpler base algorithm (insertion sort under mergesort/quicksort) trades code paths for constant-factor gains."
     ],
     "pitfalls": [
       "Recursing into both halves when the answer lies in one (selection), losing the linear bound.",
       "Copying arrays at every level without accounting for the extra Θ(n log n) space/time.",
-      "Base cases that fail on empty or single-element ranges."
+      "Base cases that fail on empty or single-element ranges.",
+      "Recursion depth Θ(n) from unbalanced splits (sorted input, first-element pivot) causing stack overflow."
     ],
     "sources": [
       {
@@ -664,16 +728,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "DP applies when a problem has optimal substructure and overlapping subproblems; define the state, the recurrence over smaller states, base cases, and evaluation order (CLRS Ch. 14).",
       "Memoized recursion (top-down) and tabulated iteration (bottom-up) compute the same states; bottom-up makes space optimization (rolling arrays) straightforward when transitions reach back a bounded distance.",
       "Knapsack-style DP over capacity is pseudo-polynomial: polynomial in the numeric capacity, exponential in its bit length (MIT 6.006 Lecture 18 treats pseudopolynomial time).",
-      "Reconstructing an optimal solution needs parent/choice pointers or a second pass comparing DP values; the optimum value alone does not encode the choices."
+      "Reconstructing an optimal solution needs parent/choice pointers or a second pass comparing DP values; the optimum value alone does not encode the choices.",
+      "Bitmask DP over subsets (TSP Held-Karp O(n^2 2^n)) is DP state design where the state itself is a set (CLRS Ch. 14 context).",
+      "DP with monotone queue / divide-and-conquer optimization applies when argmin is monotone — an optimization to verify, not assume."
     ],
     "tradeoffs": [
       "State size vs transition cost: total work is (number of states) × (work per state); shrinking either is the main optimization.",
-      "Top-down computes only reachable states; bottom-up avoids recursion overhead and enables rolling-array space savings."
+      "Top-down computes only reachable states; bottom-up avoids recursion overhead and enables rolling-array space savings.",
+      "Checkpointing/recomputation trades time to reconstruct solutions when storing full parent tables is too much memory."
     ],
     "pitfalls": [
       "Defining a state that omits information the recurrence needs (not a sufficient statistic of the past).",
       "Iterating in an order that reads states not yet computed (especially in-place 0/1 knapsack direction).",
-      "Claiming polynomial time for capacity-indexed DP without the pseudo-polynomial caveat."
+      "Claiming polynomial time for capacity-indexed DP without the pseudo-polynomial caveat.",
+      "Integer overflow in DP counts (number of ways) — use 64-bit or modular arithmetic as specified."
     ],
     "sources": [
       {
@@ -705,16 +773,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "A greedy algorithm makes the locally optimal choice and never revisits it; correctness needs a proof, typically an exchange argument or the greedy-choice + optimal-substructure properties (CLRS Ch. 15).",
       "Interval scheduling (max number of non-overlapping intervals) is solved by earliest-finish-time greedy; Huffman coding and MST algorithms are the other canonical CLRS examples.",
       "Greedy fails without the exchange property: coin systems where largest-first is suboptimal, and weighted interval scheduling, both need DP instead.",
-      "Sorting by the right key is usually the whole algorithm; identifying that key is the design step."
+      "Sorting by the right key is usually the whole algorithm; identifying that key is the design step.",
+      "Huffman coding is greedy with a matroid-like exchange proof; its optimality is for prefix codes with given frequencies (CLRS Ch. 15).",
+      "Fractional knapsack is greedy by value density; 0/1 knapsack is not — divisibility is exactly what makes the exchange work."
     ],
     "tradeoffs": [
       "Greedy vs DP: O(n log n) sort-and-scan when an exchange argument holds vs O(n^2)-style state DP when it does not.",
-      "Proving greedily vs testing on examples: examples can refute a greedy rule but never prove it."
+      "Proving greedily vs testing on examples: examples can refute a greedy rule but never prove it.",
+      "Greedy with a priority queue (scheduling to maximize jobs/profit) trades a log factor for feasibility repair."
     ],
     "pitfalls": [
       "Choosing the intuitively local optimum (earliest start, shortest interval) instead of the provable one (earliest finish).",
       "Applying greedy to weighted variants of unweighted problems.",
-      "Tie-breaking that breaks feasibility (equal finish times, zero-length intervals)."
+      "Tie-breaking that breaks feasibility (equal finish times, zero-length intervals).",
+      "Sorting by ratio with floating-point division instead of cross-multiplication, inviting precision ties."
     ],
     "sources": [
       {
@@ -741,16 +813,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Backtracking enumerates a decision tree depth-first, pruning branches that violate constraints; worst-case cost is the size of the pruned tree, which is problem-dependent (Knuth §7.2.2).",
       "State must be restored exactly on backtrack (undo each choice); incremental constraint checks (e.g. occupied columns/diagonals) turn O(n) checks into O(1).",
       "Ordering choices (most-constrained first) and forward checking prune earlier; these change constants/exponents in practice, not the worst-case class.",
-      "When subproblems repeat across branches, memoization converts backtracking into DP; when they do not, exhaustive search may be inherent (NP-complete problems, CLRS Ch. 34)."
+      "When subproblems repeat across branches, memoization converts backtracking into DP; when they do not, exhaustive search may be inherent (NP-complete problems, CLRS Ch. 34).",
+      "Constraint propagation (arc consistency) plus backtracking is the CSP solver pattern; ordering and propagation strength decide feasibility (Knuth §7.2.2 context).",
+      "Meet-in-the-middle and branch-and-bound are search-space reductions when pure pruning is insufficient."
     ],
     "tradeoffs": [
       "DFS backtracking vs BFS/iterative deepening: memory proportional to depth vs frontier size.",
-      "Pruning strength vs per-node overhead: expensive bounds only pay if they cut large subtrees."
+      "Pruning strength vs per-node overhead: expensive bounds only pay if they cut large subtrees.",
+      "Iterative deepening A* trades re-expansion for memory bounds in heuristic search."
     ],
     "pitfalls": [
       "Forgetting to undo a choice, corrupting sibling branches.",
       "Generating permutations where combinations were intended (duplicate solutions).",
-      "Recursion depth and repeated copying of the partial solution at every node."
+      "Recursion depth and repeated copying of the partial solution at every node.",
+      "Pruning with a bound that is not admissible, cutting off optimal solutions."
     ],
     "sources": [
       {
@@ -782,16 +858,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "x & (x - 1) clears the lowest set bit; x & -x isolates it (two's complement). Repeating the first counts set bits in time proportional to their number (Warren Ch. 2, Ch. 5).",
       "XOR is its own inverse: a ^ a = 0 and a ^ 0 = a, so XOR-folding cancels paired values.",
       "A bitmask over a small universe (say ≤ 20 elements, an estimate for feasible 2^n state spaces) encodes subsets as integers; iterating submask = (submask - 1) & mask enumerates subsets of a set.",
-      "Shifts and masks implement field extraction/insertion; signed right shift is arithmetic in most languages, so mask after shifting when a logical shift is intended."
+      "Shifts and masks implement field extraction/insertion; signed right shift is arithmetic in most languages, so mask after shifting when a logical shift is intended.",
+      "Parallel bit DP / SWAR processes multiple fields in one word — Hacker's Delight's central technique family (Warren).",
+      "Gray code ordering changes one bit per step, useful when subset enumeration cost is per-change."
     ],
     "tradeoffs": [
       "Bit tricks vs arithmetic/lookup: branchless speed and compactness vs readability and width assumptions.",
-      "Subset DP over masks O(3^n)-style enumeration vs meet-in-the-middle for larger universes."
+      "Subset DP over masks O(3^n)-style enumeration vs meet-in-the-middle for larger universes.",
+      "Precomputed tables (popcount per byte) vs builtin instructions: portability vs speed."
     ],
     "pitfalls": [
       "Assuming a fixed integer width (32 vs 64 bits) across languages; Python integers are unbounded, so mask explicitly.",
       "Shifting by the full width or more, which is undefined behavior in C/C++.",
-      "Sign-extension surprises when testing the top bit of a signed value."
+      "Sign-extension surprises when testing the top bit of a signed value.",
+      "Mixing signed and unsigned comparisons after masking, flipping order for high-bit values."
     ],
     "sources": [
       {
@@ -818,16 +898,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Knuth-Morris-Pratt preprocessing computes the prefix function (longest proper prefix that is also a suffix) so the text pointer never moves backward: Θ(n + m) worst case (CLRS Ch. 32; Sedgewick & Wayne §5.3).",
       "Rabin-Karp compares rolling-hash fingerprints of each window in O(1) amortized update per slide; hash matches must be verified character-by-character unless collision probability is accepted and bounded by design (modulus/base choice).",
       "Boyer-Moore skips ahead using mismatched-character information and is sublinear on typical inputs per Sedgewick & Wayne §5.3; its worst case depends on the variant.",
-      "The prefix function also answers period/border questions about a single string (smallest period, longest border)."
+      "The prefix function also answers period/border questions about a single string (smallest period, longest border).",
+      "Z-algorithm computes longest prefix matches at every position in Θ(n), answering the same border/period questions as the prefix function.",
+      "Suffix arrays + LCP answer substring queries (longest repeated substring, pattern count) after O(n log n) construction — preprocessing tradeoff again."
     ],
     "tradeoffs": [
       "KMP guaranteed linear vs Rabin-Karp expected linear with simpler extension to multiple patterns / 2D matching.",
-      "Single-modulus vs double-modulus rolling hash: collision risk vs constant factor."
+      "Single-modulus vs double-modulus rolling hash: collision risk vs constant factor.",
+      "Alphabet-size dependence: KMP is alphabet-independent; Boyer-Moore skip tables grow with alphabet."
     ],
     "pitfalls": [
       "Off-by-one in the prefix function (proper prefix, not the whole string).",
       "Reporting overlapping occurrences incorrectly by resetting the match length to 0 instead of following the prefix link.",
-      "Negative values after modular subtraction in rolling hash updates."
+      "Negative values after modular subtraction in rolling hash updates.",
+      "Confusing 0-based occurrence positions with 1-based in output specs."
     ],
     "sources": [
       {
@@ -1227,7 +1311,626 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "unitId": "string-algorithms",
     "front": "Rabin-Karp hash match handling?",
     "back": "Verify character-by-character on a fingerprint match, unless collision probability is explicitly bounded and accepted."
-  }
+  },
+{
+  "id": "dsa-card-complexity-amortized-cov1",
+  "unitId": "complexity-amortized",
+  "front": "What do O, Ω, and Θ each claim?",
+  "back": "O(f) is an asymptotic upper bound, Ω(f) an asymptotic lower bound, Θ(f) both (tight up to constant factors). None is an exact runtime, and each must be attached to a case: worst, average, or expected (CLRS Ch. 3)."
+},
+{
+  "id": "dsa-card-complexity-amortized-cov2",
+  "unitId": "complexity-amortized",
+  "front": "Aggregate vs accounting vs potential method?",
+  "back": "Aggregate: bound total cost of n operations, divide by n. Accounting: charge each operation an amortized cost and bank surplus as credit on objects. Potential: credit is a function Φ(state); amortized cost = actual cost + ΔΦ. All three prove the same bound (CLRS Ch. 16)."
+},
+{
+  "id": "dsa-card-complexity-amortized-cov3",
+  "unitId": "complexity-amortized",
+  "front": "Why can an O bound mislead when choosing algorithms?",
+  "back": "It hides constant factors and lower-order terms, and may not be tight: an O(n^2) algorithm can be Θ(n) in fact, or faster than an O(n log n) one at the input sizes that matter. A Θ bound costs more proof effort but says more."
+},
+{
+  "id": "dsa-card-complexity-amortized-cov4",
+  "unitId": "complexity-amortized",
+  "front": "What does amortized O(1) append not guarantee?",
+  "back": "Per-operation latency: the append that triggers a resize costs Θ(n). Amortized O(1) bounds the average over a sequence, so it is the wrong guarantee when worst-case latency matters."
+},
+{
+  "id": "dsa-card-complexity-amortized-cov5",
+  "unitId": "complexity-amortized",
+  "front": "What must accompany any asymptotic bound?",
+  "back": "What n measures (elements, bits, vertices+edges, key length) and which case is bounded. A bound without its input-size variable is ambiguous — e.g. knapsack DP is polynomial in capacity but exponential in capacity's bit length."
+},
+{
+  "id": "dsa-card-arrays-strings-cov1",
+  "unitId": "arrays-strings",
+  "front": "Array indexed access vs middle insertion cost, and why?",
+  "back": "Contiguous storage makes a[i] an address computation: O(1). Inserting/deleting in the middle shifts every later element: Θ(n) moves. The same contiguity gives cache locality."
+},
+{
+  "id": "dsa-card-arrays-strings-cov2",
+  "unitId": "arrays-strings",
+  "front": "Array vs linked list: the deciding factors?",
+  "back": "Array: O(1) indexed access and cache locality, Θ(n) middle splice, bulk copy on growth. Linked list: O(1) splice after a known node and no bulk copying, but O(k) to reach element k, per-node allocation, poor locality."
+},
+{
+  "id": "dsa-card-arrays-strings-cov3",
+  "unitId": "arrays-strings",
+  "front": "When is preprocessing (prefix sums, sorting) worth it?",
+  "back": "When query count amortizes setup: O(n) prefix sums make each range query O(1); O(n log n) sorting makes scans/searches cheap. For a single query, preprocessing usually costs more than answering directly. Extra space is the other price."
+},
+{
+  "id": "dsa-card-arrays-strings-cov4",
+  "unitId": "arrays-strings",
+  "front": "Why half-open intervals [l, r) for windows and ranges?",
+  "back": "Length is r-l, empty is l==r, and adjacent ranges [l,m),[m,r) compose without overlap or gap — which removes most off-by-one errors at boundaries."
+},
+{
+  "id": "dsa-card-arrays-strings-cov5",
+  "unitId": "arrays-strings",
+  "front": "Two silent array hazards: aliasing and overflow?",
+  "back": "Mutating an array another reference (or a sortedness assumption) depends on corrupts that view; summing many fixed-width integers can overflow — accumulate in a wider type and state the bound."
+},
+{
+  "id": "dsa-card-linked-lists-cov1",
+  "unitId": "linked-lists",
+  "front": "Linked-list operation costs by position?",
+  "back": "Head insert/delete O(1); splice after a known node O(1); reaching the k-th element O(k) — there is no indexed access. Tail append is O(1) only with a tail pointer."
+},
+{
+  "id": "dsa-card-linked-lists-cov2",
+  "unitId": "linked-lists",
+  "front": "How is a singly linked list reversed in place?",
+  "back": "Walk with three references (prev, curr, next): save next, point curr.next at prev, advance both. O(n) time, O(1) extra space, no values move."
+},
+{
+  "id": "dsa-card-linked-lists-cov3",
+  "unitId": "linked-lists",
+  "front": "Singly vs doubly linked: what does the extra pointer buy?",
+  "back": "Backward traversal and O(1) deletion of a known node (its predecessor is reachable). Cost: one more pointer per node and more pointer updates per splice."
+},
+{
+  "id": "dsa-card-linked-lists-cov4",
+  "unitId": "linked-lists",
+  "front": "Why do linked structures lose to arrays in practice despite O(1) splice?",
+  "back": "Per-node allocation overhead and poor cache locality: following pointers jumps around memory, while array scans prefetch. They win by avoiding bulk copying on growth and by splicing at known nodes."
+},
+{
+  "id": "dsa-card-linked-lists-cov5",
+  "unitId": "linked-lists",
+  "front": "What must be saved before overwriting a next pointer?",
+  "back": "The rest of the list: once curr.next is overwritten without saving it, every later node is unreachable. Symmetrically, terminate the new tail with null after a splice or partition."
+},
+{
+  "id": "dsa-card-stacks-queues-cov1",
+  "unitId": "stacks-queues",
+  "front": "Stack vs queue as interface disciplines?",
+  "back": "Stack is LIFO (push/pop at one end), queue is FIFO (enqueue at back, dequeue at front). Both admit O(1) amortized operations via dynamic arrays or linked lists (CLRS Ch. 10; Sedgewick & Wayne §1.3)."
+},
+{
+  "id": "dsa-card-stacks-queues-cov2",
+  "unitId": "stacks-queues",
+  "front": "How does a circular buffer implement a bounded queue?",
+  "back": "Fixed array with head/tail indices taken modulo capacity; enqueue writes at tail, dequeue reads at head. Full vs empty is disambiguated by a size count or by wasting one slot."
+},
+{
+  "id": "dsa-card-stacks-queues-cov3",
+  "unitId": "stacks-queues",
+  "front": "Array-backed vs linked-backed stack/queue?",
+  "back": "Array: cache-friendly, but amortized resize pauses and (for queues) wraparound bookkeeping. Linked: no resize, steady per-operation cost, but per-node allocation and pointer chasing."
+},
+{
+  "id": "dsa-card-stacks-queues-cov4",
+  "unitId": "stacks-queues",
+  "front": "What does a monotonic stack/deque scan trade?",
+  "back": "O(n) auxiliary space for O(n) time instead of O(n^2) pairwise checks: each element is pushed and popped at most once, so total work is linear even though individual steps vary."
+},
+{
+  "id": "dsa-card-hash-tables-cov1",
+  "unitId": "hash-tables",
+  "front": "Chaining vs open addressing?",
+  "back": "Chaining stores colliding keys in per-bucket lists: pointer overhead, tolerates load factor above 1. Open addressing probes a sequence of array slots: cache-local, but deletion needs tombstones and performance degrades sharply as the table fills (CLRS Ch. 11)."
+},
+{
+  "id": "dsa-card-hash-tables-cov2",
+  "unitId": "hash-tables",
+  "front": "Why resize/rehash a hash table, and what does it cost?",
+  "back": "To keep load factor α=n/m bounded so expected search stays O(1+α)=O(1). Rehashing is Θ(n) when it happens; with geometric growth the amortized cost per insertion is O(1)."
+},
+{
+  "id": "dsa-card-hash-tables-cov3",
+  "unitId": "hash-tables",
+  "front": "Hash table vs balanced BST under adversarial keys?",
+  "back": "Hashing gives expected O(1) but worst-case Θ(n) if many keys collide (adversarial or unlucky). A balanced BST guarantees O(log n) regardless of keys, and maintains order. Choose by whether worst-case guarantees or order are needed."
+},
+{
+  "id": "dsa-card-hash-tables-cov4",
+  "unitId": "hash-tables",
+  "front": "What questions can a hash set/map not answer?",
+  "back": "Order questions: predecessor/successor, range scans, k-th smallest, sorted iteration. It answers membership and frequency only; iteration order is implementation-defined, not sorted."
+},
+{
+  "id": "dsa-card-trees-bst-cov1",
+  "unitId": "trees-bst",
+  "front": "The four traversals and their canonical uses?",
+  "back": "Preorder: copy/serialize (parent before children). Inorder: sorted order for a BST. Postorder: delete or aggregate children before parent. Level-order: BFS with a queue, level by level."
+},
+{
+  "id": "dsa-card-trees-bst-cov2",
+  "unitId": "trees-bst",
+  "front": "How do subtree-size augmentations give order statistics?",
+  "back": "Store each node's subtree size; to find k-th smallest compare k with left subtree size and descend one side: O(h). Rank is the symmetric walk. Sizes must be maintained on every update (CLRS Ch. 17 on augmentation)."
+},
+{
+  "id": "dsa-card-trees-bst-cov3",
+  "unitId": "trees-bst",
+  "front": "Recursive vs iterative tree traversal?",
+  "back": "Same asymptotic cost. Recursion is clearer but depth equals tree height — a degenerate tree overflows the call stack. An explicit stack gives control over state and avoids call-depth limits, at the cost of bookkeeping."
+},
+{
+  "id": "dsa-card-trees-bst-cov4",
+  "unitId": "trees-bst",
+  "front": "BST vs hash table: when does the tree win?",
+  "back": "When order matters: range queries, predecessor/successor, sorted iteration, order statistics — all O(h) or O(log n) balanced. Hash table wins on expected O(1) point lookup when order is irrelevant."
+},
+{
+  "id": "dsa-card-trees-bst-cov5",
+  "unitId": "trees-bst",
+  "front": "Why state your height convention?",
+  "back": "Height in edges (leaf=0) vs nodes (leaf=1) differ by one everywhere; mixing conventions between problem and solution is a classic off-by-one. Search/insert/delete are O(h) either way, and h=O(log n) only if balanced."
+},
+{
+  "id": "dsa-card-balanced-trees-cov1",
+  "unitId": "balanced-trees",
+  "front": "What does a left-leaning red-black tree encode?",
+  "back": "A 2-3 tree inside a BST (Sedgewick & Wayne §3.3): red links glue nodes into 3-nodes, left-leaning fixes their orientation, and rotations/recoloring correspond to splitting 4-nodes — making the balance mechanism explicit."
+},
+{
+  "id": "dsa-card-balanced-trees-cov2",
+  "unitId": "balanced-trees",
+  "front": "B-tree node size: the tradeoff?",
+  "back": "Larger nodes raise fan-out, so fewer levels and fewer disk I/Os per search; but more wasted space in partially filled nodes and more work shifting keys within a node on update. Node size is typically matched to a disk page/block (CLRS Ch. 18)."
+},
+{
+  "id": "dsa-card-balanced-trees-cov3",
+  "unitId": "balanced-trees",
+  "front": "What must a rotation update besides child pointers?",
+  "back": "Parent pointers and any augmented metadata (subtree sizes, heights) on the rotated nodes, recomputed bottom-up. Forgetting either silently corrupts later operations."
+},
+{
+  "id": "dsa-card-balanced-trees-cov4",
+  "unitId": "balanced-trees",
+  "front": "Minimum degree vs maximum keys: B-tree conventions?",
+  "back": "CLRS parameterizes by minimum degree t: non-root nodes hold t-1..2t-1 keys, height O(log_t n). Other texts parameterize by max keys/order. The conventions are not interchangeable — convert before comparing numbers."
+},
+{
+  "id": "dsa-card-balanced-trees-cov5",
+  "unitId": "balanced-trees",
+  "front": "AVL vs red-black by read/write mix?",
+  "back": "AVL's stricter balance (subtree heights differ by ≤1) gives shorter search paths; red-black allows more imbalance and typically rebalances with fewer rotations per update. Read-heavy favors AVL, write-heavy red-black — a qualitative tradeoff to measure, not a universal constant."
+},
+{
+  "id": "dsa-card-heaps-priority-queues-cov1",
+  "unitId": "heaps-priority-queues",
+  "front": "How is a binary heap laid out in an array?",
+  "back": "As a complete binary tree in level order: for 0-based index i, children are 2i+1 and 2i+2, parent is (i-1)//2. No pointers needed; completeness keeps height Θ(log n) (CLRS Ch. 6)."
+},
+{
+  "id": "dsa-card-heaps-priority-queues-cov2",
+  "unitId": "heaps-priority-queues",
+  "front": "Heap vs sorted array as a priority queue?",
+  "back": "Heap: O(1) peek, O(log n) insert/extract. Sorted array: O(1) peek/extract from the end but Θ(n) insertion shifting. Heap wins when inserts and extracts interleave."
+},
+{
+  "id": "dsa-card-heaps-priority-queues-cov3",
+  "unitId": "heaps-priority-queues",
+  "front": "Lazy deletion vs indexed heap with decrease-key?",
+  "back": "Lazy: push updated entries, skip stale ones when popped — simple, no index map, but memory grows with updates. Indexed: maintain position handles for true decrease-key/delete — bounded memory, more bookkeeping and bug surface."
+},
+{
+  "id": "dsa-card-heaps-priority-queues-cov4",
+  "unitId": "heaps-priority-queues",
+  "front": "What operations does a heap not support efficiently?",
+  "back": "Search for an arbitrary key and arbitrary deletion are Θ(n) without an index map; decrease-key needs handles or lazy deletion. Only the extreme element is accessible in O(1)."
+},
+{
+  "id": "dsa-card-heaps-priority-queues-cov5",
+  "unitId": "heaps-priority-queues",
+  "front": "Are priority queues stable for equal keys?",
+  "back": "Generally no: most language priority queues do not preserve insertion order among equal keys. If stability matters, add a monotonically increasing sequence number as tie-breaker — and keep min/max comparator direction consistent."
+},
+{
+  "id": "dsa-card-tries-cov1",
+  "unitId": "tries",
+  "front": "What walks does a trie make natural?",
+  "back": "Prefix queries: count words with a given prefix (with subtree counts), longest stored prefix of a query, all words under a prefix — each is a walk down the trie following the prefix characters (Sedgewick & Wayne §5.2)."
+},
+{
+  "id": "dsa-card-tries-cov2",
+  "unitId": "tries",
+  "front": "Trie vs hash set: what does the trie buy, at what cost?",
+  "back": "Prefix questions a hash set cannot answer at all, with lookup cost proportional to key length independent of number of keys. Cost: per-node overhead, often large for sparse alphabets."
+},
+{
+  "id": "dsa-card-tries-cov3",
+  "unitId": "tries",
+  "front": "Node representation: R-way vs ternary vs map-of-children?",
+  "back": "R-way: R child links per node, fastest, most memory. Ternary search trie: one character per node, three links, less memory, more steps. Hash-map children: memory proportional to actual branching, higher constant factors. Alphabet size decides."
+},
+{
+  "id": "dsa-card-tries-cov4",
+  "unitId": "tries",
+  "front": "Trie vs sorted array + binary search for prefix ranges?",
+  "back": "Sorted array: compact, cache-friendly, prefix range found by two binary searches, but updates cost Θ(n) shifting. Trie: O(key length) updates and queries, at per-node memory cost."
+},
+{
+  "id": "dsa-card-tries-cov5",
+  "unitId": "tries",
+  "front": "Why is an end-of-word marker essential?",
+  "back": "Without it, a stored word that is a prefix of another ('car' in 'cart') is indistinguishable from a mere path: membership queries would report prefixes as stored words."
+},
+{
+  "id": "dsa-card-sorting-cov1",
+  "unitId": "sorting",
+  "front": "What does sorting first buy, at what price?",
+  "back": "It converts many problems into a linear scan — dedupe, interval merging, two-pointer pair search — at O(n log n) preprocessing cost and loss of original order (unless indices are carried along)."
+},
+{
+  "id": "dsa-card-sorting-cov2",
+  "unitId": "sorting",
+  "front": "Mergesort vs quicksort: the core tradeoff?",
+  "back": "Mergesort: Θ(n log n) worst case, stable, but Θ(n) extra space. Quicksort: in-place partitioning and good cache behavior, expected Θ(n log n) with randomized pivots, but Θ(n^2) worst case and typically unstable (CLRS Ch. 7)."
+},
+{
+  "id": "dsa-card-sorting-cov3",
+  "unitId": "sorting",
+  "front": "Full sort vs heap/selection for k extremes?",
+  "back": "Sorting costs O(n log n); a size-k heap finds k extremes in O(n log k) time and O(k) space. When k is close to n, sorting is comparable and simpler; when k≪n, the heap wins."
+},
+{
+  "id": "dsa-card-sorting-cov4",
+  "unitId": "sorting",
+  "front": "Why must radix sort's digit sort be stable?",
+  "back": "Radix sort processes digits least-significant first; each pass must preserve the order established by lower digits among equal current digits, or earlier passes' work is destroyed. Counting sort per pass is stable (CLRS Ch. 8)."
+},
+{
+  "id": "dsa-card-sorting-cov5",
+  "unitId": "sorting",
+  "front": "What makes a comparator valid?",
+  "back": "It must define a strict weak ordering: irreflexive, transitive, with consistent equivalence. Returning ≤ instead of <, or subtracting integers that can overflow, breaks it and yields undefined/wrong order."
+},
+{
+  "id": "dsa-card-binary-search-cov1",
+  "unitId": "binary-search",
+  "front": "Lower-bound vs upper-bound primitives?",
+  "back": "lower_bound: first index with a[i] ≥ x. upper_bound: first index with a[i] > x. First/last occurrence and insertion point all follow: first=lower_bound, last=upper_bound-1, count=upper-lower, insert at lower_bound."
+},
+{
+  "id": "dsa-card-binary-search-cov2",
+  "unitId": "binary-search",
+  "front": "When does binary search work on a rotated array?",
+  "back": "When at each step one half can be certified sorted: compare a[lo], a[mid], a[hi-1] to identify the sorted half, check whether the target lies in its range, and discard the other half. Still O(log n) probes (distinct elements assumed)."
+},
+{
+  "id": "dsa-card-binary-search-cov3",
+  "unitId": "binary-search",
+  "front": "Iterative vs recursive binary search?",
+  "back": "Identical O(log n) probes and invariant. Iterative avoids call overhead and any depth concern; recursive mirrors the interval-shrinking argument. The invariant, not the form, is what must be correct."
+},
+{
+  "id": "dsa-card-binary-search-cov4",
+  "unitId": "binary-search",
+  "front": "Binary search vs hash lookup?",
+  "back": "Hash lookup is expected O(1) for exact membership but discards order. Binary search costs O(log n) probes and additionally answers predecessor, range-count, and insertion-point questions — order information is the difference."
+},
+{
+  "id": "dsa-card-binary-search-cov5",
+  "unitId": "binary-search",
+  "front": "How do binary searches loop forever?",
+  "back": "An update that fails to shrink the interval — e.g. lo=mid instead of lo=mid+1 when mid is ruled out. Every branch must strictly reduce hi-lo; check the two-element case."
+},
+{
+  "id": "dsa-card-graphs-traversal-cov1",
+  "unitId": "graphs-traversal",
+  "front": "What structure does DFS produce that BFS does not?",
+  "back": "Discovery and finish times: intervals nest by ancestry, edges classify as tree/back/forward/cross, a back edge certifies a directed cycle, and reverse finish order is a topological order of a DAG (CLRS Ch. 20)."
+},
+{
+  "id": "dsa-card-graphs-traversal-cov2",
+  "unitId": "graphs-traversal",
+  "front": "Why mark visited at enqueue time in BFS?",
+  "back": "Marking at dequeue lets the same vertex be enqueued by many neighbors before it is processed — duplicate work that can blow up on dense frontiers. Enqueue-time marking bounds queue entries by V."
+},
+{
+  "id": "dsa-card-graphs-traversal-cov3",
+  "unitId": "graphs-traversal",
+  "front": "BFS vs DFS: choosing between them?",
+  "back": "BFS: shortest paths in edges on unweighted graphs and layer structure, at frontier memory cost. DFS: lower frontier memory, finish-time structure for cycle detection and topological order, but no shortest-path guarantee."
+},
+{
+  "id": "dsa-card-graphs-traversal-cov4",
+  "unitId": "graphs-traversal",
+  "front": "Grids as implicit graphs?",
+  "back": "Cells are vertices, moves are edges; adjacency is generated from coordinates rather than stored. BFS/DFS apply unchanged — visited marking and boundary checks replace adjacency lists."
+},
+{
+  "id": "dsa-card-graphs-traversal-cov5",
+  "unitId": "graphs-traversal",
+  "front": "Iterative DFS vs recursion?",
+  "back": "An explicit stack gives control over entry/exit state (needed to simulate finish times) and avoids call-stack depth limits on deep graphs; recursion is simpler when only discovery order matters."
+},
+{
+  "id": "dsa-card-shortest-paths-cov1",
+  "unitId": "shortest-paths",
+  "front": "Floyd-Warshall and Johnson: all-pairs options?",
+  "back": "Floyd-Warshall: Θ(V^3) DP over intermediate-vertex sets, simple, suits small dense graphs. Johnson: reweight with Bellman-Ford potentials so Dijkstra can run from each vertex — better on sparse graphs, handles negative edges without negative cycles (CLRS Ch. 23)."
+},
+{
+  "id": "dsa-card-shortest-paths-cov2",
+  "unitId": "shortest-paths",
+  "front": "When does 0-1 BFS replace Dijkstra?",
+  "back": "When edge weights are only 0 or 1: a deque (push-front for 0-edges, push-back for 1-edges) maintains the frontier in distance order, giving O(V+E) instead of O((V+E) log V). Same relaxation idea, cheaper structure."
+},
+{
+  "id": "dsa-card-shortest-paths-cov3",
+  "unitId": "shortest-paths",
+  "front": "Single-source vs all-pairs: repeated Dijkstra vs Floyd-Warshall?",
+  "back": "On sparse nonnegative graphs, Dijkstra from each source is O(V(V+E) log V), beating Θ(V^3). Floyd-Warshall wins on simplicity and dense small graphs, and handles negative edges (no negative cycles)."
+},
+{
+  "id": "dsa-card-shortest-paths-cov4",
+  "unitId": "shortest-paths",
+  "front": "How are stale priority-queue entries handled in Dijkstra?",
+  "back": "Lazy deletion: when popping (d,v), skip if d exceeds the recorded best distance for v. Each edge relaxation pushes at most one entry, so total pops stay O(E)."
+},
+{
+  "id": "dsa-card-shortest-paths-cov5",
+  "unitId": "shortest-paths",
+  "front": "The infinity-sentinel overflow hazard?",
+  "back": "Relaxing from an unreachable vertex computes INF + w, which can overflow or wrap into a small 'distance'. Guard: skip relaxation when dist[u] is INF, and use a wide enough integer type."
+},
+{
+  "id": "dsa-card-minimum-spanning-trees-cov1",
+  "unitId": "minimum-spanning-trees",
+  "front": "MST of a disconnected graph?",
+  "back": "Undefined as a tree — the result is a minimum spanning forest, one MST per connected component. Kruskal/Prim naturally produce it; report component count rather than forcing one tree (CLRS Ch. 21)."
+},
+{
+  "id": "dsa-card-minimum-spanning-trees-cov2",
+  "unitId": "minimum-spanning-trees",
+  "front": "Minimax path property of the MST?",
+  "back": "For any two vertices, the MST path between them minimizes the maximum edge weight over all paths between them — a consequence of the cut property. It does not minimize total path weight; that is shortest paths, a different problem."
+},
+{
+  "id": "dsa-card-minimum-spanning-trees-cov3",
+  "unitId": "minimum-spanning-trees",
+  "front": "Kruskal vs Prim: sparse vs dense?",
+  "back": "Kruskal sorts all edges and grows components via union-find: suits sparse graphs. Prim grows one tree with a priority queue and need not sort all edges: suits dense graphs, especially with adjacency-matrix O(V^2) Prim."
+},
+{
+  "id": "dsa-card-minimum-spanning-trees-cov4",
+  "unitId": "minimum-spanning-trees",
+  "front": "Lazy vs eager Prim?",
+  "back": "Lazy: push every crossing edge, skip stale entries whose endpoint is already in the tree — simple, heap can hold O(E) entries. Eager: indexed heap with decrease-key keeps one entry per vertex — bounded memory, more bookkeeping."
+},
+{
+  "id": "dsa-card-minimum-spanning-trees-cov5",
+  "unitId": "minimum-spanning-trees",
+  "front": "Is the MST unique?",
+  "back": "Only if all edge weights are distinct. Equal-weight edges allow multiple MSTs with the same total weight; algorithms may return any of them, so tests must check weight, not edge set."
+},
+{
+  "id": "dsa-card-union-find-cov1",
+  "unitId": "union-find",
+  "front": "Roles of path compression vs union by rank?",
+  "back": "Union by rank/size keeps trees shallow at merge time (smaller under larger). Path compression flattens trees during find, pointing visited nodes toward the root. Together: O(α(n)) amortized per operation, α inverse Ackermann (CLRS Ch. 19)."
+},
+{
+  "id": "dsa-card-union-find-cov2",
+  "unitId": "union-find",
+  "front": "Union by rank vs by size?",
+  "back": "Equivalent asymptotic guarantees. Size additionally tracks component cardinality for free (useful for queries and Kruskal variants); rank is an upper bound on height and needs no exact counts."
+},
+{
+  "id": "dsa-card-union-find-cov3",
+  "unitId": "union-find",
+  "front": "Path halving vs full compression?",
+  "back": "Halving (iterative): point each node at its grandparent during find — nearly as effective, no recursion. Full compression (often recursive): point every node on the path directly at the root. Difference is constant factors and stack depth."
+},
+{
+  "id": "dsa-card-union-find-cov4",
+  "unitId": "union-find",
+  "front": "Why compare roots, not nodes, for connectivity?",
+  "back": "Two elements are connected iff find(a)==find(b) after compressing both. Comparing a node with the other's root, or compressing only one side, gives false negatives."
+},
+{
+  "id": "dsa-card-union-find-cov5",
+  "unitId": "union-find",
+  "front": "Where does union-find sit inside Kruskal?",
+  "back": "As the component oracle: edges in increasing weight order are added iff find(u)≠find(v), then unioned. It answers connectivity under insertions only — deletions need rebuilding or another structure."
+},
+{
+  "id": "dsa-card-divide-and-conquer-cov1",
+  "unitId": "divide-and-conquer",
+  "front": "Three ways to solve T(n)=aT(n/b)+f(n)?",
+  "back": "Substitution (guess and prove by induction), recursion tree (sum work per level), master method (compare f(n) with n^{log_b a}). The combine step f(n) often dominates (CLRS Ch. 4)."
+},
+{
+  "id": "dsa-card-divide-and-conquer-cov2",
+  "unitId": "divide-and-conquer",
+  "front": "What Karatsuba and Strassen teach?",
+  "back": "Reducing the number of subproblems a can beat optimizing the combine step: Karatsuba multiplies with 3 subproducts instead of 4, Strassen with 7 instead of 8 — lowering the exponent, at larger constants (CLRS Ch. 4)."
+},
+{
+  "id": "dsa-card-divide-and-conquer-cov3",
+  "unitId": "divide-and-conquer",
+  "front": "Divide & conquer vs DP: the dividing line?",
+  "back": "Independent subproblems: divide & conquer, no reuse needed. Overlapping subproblems recomputed across branches: memoize/tabulate — that is DP. Applying D&C to overlapping subproblems repeats exponential work."
+},
+{
+  "id": "dsa-card-divide-and-conquer-cov4",
+  "unitId": "divide-and-conquer",
+  "front": "Randomized pivot vs median-of-medians selection?",
+  "back": "Randomized quickselect: expected Θ(n), simple, small constants, Θ(n^2) worst case. Median-of-medians: worst-case Θ(n) guaranteed, larger constants and complexity (CLRS Ch. 9). Choose by whether worst case must be bounded."
+},
+{
+  "id": "dsa-card-divide-and-conquer-cov5",
+  "unitId": "divide-and-conquer",
+  "front": "The hidden cost of copying in divide & conquer?",
+  "back": "Copying subarrays at every level adds Θ(n log n) total copied elements (and allocation) if unaccounted — often the difference between the analyzed bound and observed performance. Pass index ranges instead."
+},
+{
+  "id": "dsa-card-dynamic-programming-cov1",
+  "unitId": "dynamic-programming",
+  "front": "The four things to define for any DP?",
+  "back": "State (what a subproblem is), recurrence over smaller states, base cases, and evaluation order ensuring dependencies are computed first. Plus the two preconditions: optimal substructure and overlapping subproblems (CLRS Ch. 14)."
+},
+{
+  "id": "dsa-card-dynamic-programming-cov2",
+  "unitId": "dynamic-programming",
+  "front": "Top-down vs bottom-up DP?",
+  "back": "Memoized recursion computes only reachable states and follows the recurrence directly, but risks recursion depth. Tabulation avoids recursion overhead, makes order explicit, and enables rolling-array space savings when transitions reach back a bounded distance."
+},
+{
+  "id": "dsa-card-dynamic-programming-cov3",
+  "unitId": "dynamic-programming",
+  "front": "How is an optimal solution reconstructed, not just its value?",
+  "back": "Store parent/choice pointers per state, or do a second pass comparing DP values to see which choice achieved the optimum. The optimum value alone does not encode the choices."
+},
+{
+  "id": "dsa-card-dynamic-programming-cov4",
+  "unitId": "dynamic-programming",
+  "front": "Total DP work formula?",
+  "back": "(Number of states) × (work per state). Shrinking either factor — smaller state, cheaper transition (prefix sums, monotone queue, bounded reach-back) — is the main optimization lever."
+},
+{
+  "id": "dsa-card-dynamic-programming-cov5",
+  "unitId": "dynamic-programming",
+  "front": "What makes a DP state insufficient?",
+  "back": "Omitting information the recurrence needs: if two histories reaching the same state differ in future options/costs, the state is not a sufficient statistic and the recurrence is wrong, however plausible it looks."
+},
+{
+  "id": "dsa-card-greedy-cov1",
+  "unitId": "greedy",
+  "front": "Canonical greedy successes in CLRS?",
+  "back": "Interval scheduling by earliest finish, Huffman coding (merge two least frequent), and MST algorithms (Kruskal/Prim via cut property) — each with an exchange/cut argument, not just intuition (CLRS Ch. 15)."
+},
+{
+  "id": "dsa-card-greedy-cov2",
+  "unitId": "greedy",
+  "front": "Where does greedy provably fail?",
+  "back": "Coin systems where largest-first is suboptimal (e.g. denominations 1,3,4 for amount 6: 4+1+1 vs 3+3) and weighted interval scheduling. Both need DP; the exchange property does not hold."
+},
+{
+  "id": "dsa-card-greedy-cov3",
+  "unitId": "greedy",
+  "front": "Why is 'sorting by the right key' the design step?",
+  "back": "Most greedy algorithms are sort-and-scan; the algorithm is trivial once the key (earliest finish, not earliest start or shortest interval) is identified. Identifying and proving the key is the work."
+},
+{
+  "id": "dsa-card-greedy-cov4",
+  "unitId": "greedy",
+  "front": "Greedy vs DP cost when both apply?",
+  "back": "When an exchange argument holds, greedy is typically O(n log n) sort-and-scan; DP over states is often O(n^2) or pseudo-polynomial. Pay DP's cost only when greedy's proof fails."
+},
+{
+  "id": "dsa-card-greedy-cov5",
+  "unitId": "greedy",
+  "front": "Can examples establish a greedy rule?",
+  "back": "No: examples can refute a rule with one counterexample but never prove it. Proof is by exchange argument or greedy-choice + optimal-substructure properties."
+},
+{
+  "id": "dsa-card-backtracking-cov1",
+  "unitId": "backtracking",
+  "front": "What determines backtracking cost?",
+  "back": "The size of the pruned decision tree — problem-dependent, worst case exponential. Pruning by constraint violation, choice ordering, and forward checking shrink the tree in practice without changing the worst-case class (Knuth §7.2.2)."
+},
+{
+  "id": "dsa-card-backtracking-cov2",
+  "unitId": "backtracking",
+  "front": "How do incremental constraint checks help?",
+  "back": "Maintaining occupied columns/diagonals (N-queens) as sets/bitmasks turns each feasibility check from O(n) rescan into O(1) lookup/update, with exact undo on backtrack."
+},
+{
+  "id": "dsa-card-backtracking-cov3",
+  "unitId": "backtracking",
+  "front": "Forward checking and most-constrained-first?",
+  "back": "Ordering choices so failures surface early, and checking that unassigned variables still have options, prunes branches sooner. These change constants/exponents in practice, not the worst-case class."
+},
+{
+  "id": "dsa-card-backtracking-cov4",
+  "unitId": "backtracking",
+  "front": "DFS backtracking vs BFS/iterative deepening memory?",
+  "back": "DFS memory is proportional to depth (the current path). BFS memory is proportional to frontier size, which can be exponential. Iterative deepening trades repeated work for DFS-like memory with BFS-like completeness by depth."
+},
+{
+  "id": "dsa-card-backtracking-cov5",
+  "unitId": "backtracking",
+  "front": "Pruning strength vs per-node overhead?",
+  "back": "An expensive bound check pays only if it cuts large subtrees. Weak-but-cheap pruning often beats strong-but-costly pruning; measure nodes visited and time per node together."
+},
+{
+  "id": "dsa-card-bit-manipulation-cov1",
+  "unitId": "bit-manipulation",
+  "front": "x & (x-1) and x & -x?",
+  "back": "x&(x-1) clears the lowest set bit — repeating it counts set bits in time proportional to their number. x&-x isolates the lowest set bit (two's complement) (Warren Ch. 2, Ch. 5)."
+},
+{
+  "id": "dsa-card-bit-manipulation-cov2",
+  "unitId": "bit-manipulation",
+  "front": "Bitmask subset encoding and its size limit?",
+  "back": "A mask over a universe of n elements encodes a subset as an integer; submask=(submask-1)&mask enumerates all submasks. Feasible only for small n (say ≤20, an estimate) since state spaces are 2^n or 3^n."
+},
+{
+  "id": "dsa-card-bit-manipulation-cov3",
+  "unitId": "bit-manipulation",
+  "front": "Field extraction/insertion with shifts and masks?",
+  "back": "Extract: (x>>shift)&mask. Insert: clear the field with x&~(mask<<shift), then OR in (value&mask)<<shift. Signed right shift is arithmetic in most languages — mask after shifting when a logical shift is intended."
+},
+{
+  "id": "dsa-card-bit-manipulation-cov4",
+  "unitId": "bit-manipulation",
+  "front": "Bit tricks vs arithmetic/lookup?",
+  "back": "Tricks are branchless and compact but assume a fixed width and hurt readability. Lookup tables and plain arithmetic are clearer and width-safe; use tricks where the width is stated and the gain is real."
+},
+{
+  "id": "dsa-card-bit-manipulation-cov5",
+  "unitId": "bit-manipulation",
+  "front": "Subset DP over masks vs meet-in-the-middle?",
+  "back": "Mask DP enumerates 2^n states (3^n for submask-of-mask) — fine for n≈20. Meet-in-the-middle splits into two halves of 2^{n/2} and combines, extending reach at more complex combination logic."
+},
+{
+  "id": "dsa-card-string-algorithms-cov1",
+  "unitId": "string-algorithms",
+  "front": "Boyer-Moore: how does it skip, and its caveat?",
+  "back": "It compares pattern right-to-left and uses mismatched-character information to skip ahead, sublinear on typical inputs (Sedgewick & Wayne §5.3). Worst case depends on the variant; KMP's Θ(n+m) is the guaranteed bound."
+},
+{
+  "id": "dsa-card-string-algorithms-cov2",
+  "unitId": "string-algorithms",
+  "front": "What else does the prefix function answer?",
+  "back": "Border/period questions about one string: π[n-1] is the longest proper border; n-π[n-1] is the smallest period candidate (exact period when it divides n). Same preprocessing, no text scan (CLRS Ch. 32)."
+},
+{
+  "id": "dsa-card-string-algorithms-cov3",
+  "unitId": "string-algorithms",
+  "front": "KMP vs Rabin-Karp tradeoff?",
+  "back": "KMP: guaranteed Θ(n+m), single pattern, more intricate preprocessing. Rabin-Karp: expected linear via rolling hash, simpler, extends to multiple patterns and 2D matching, but hash matches need verification or bounded collision risk."
+},
+{
+  "id": "dsa-card-string-algorithms-cov4",
+  "unitId": "string-algorithms",
+  "front": "Single vs double modulus rolling hash?",
+  "back": "One modulus: faster, collision probability set by modulus/base choice. Two independent moduli: collision requires both to collide — much lower risk at roughly double constant factor. Verification by direct comparison removes the risk entirely at match time."
+},
+{
+  "id": "dsa-card-string-algorithms-cov5",
+  "unitId": "string-algorithms",
+  "front": "Overlapping occurrences in KMP: the reset rule?",
+  "back": "After a full match, do not reset match length to 0: fall back via the prefix link, j=π[j-1], so overlapping occurrences (pattern 'aaa' in 'aaaa') are all reported."
+}
+
 ]
 
 export const DSA_QUIZ: QuizQuestion[] = [
@@ -1776,7 +2479,827 @@ export const DSA_QUIZ: QuizQuestion[] = [
     ],
     "correct": 1,
     "explanation": "Hash collisions are possible; verification or bounded-risk design is required."
-  }
+  },
+{
+  "id": "dsa-quiz-complexity-amortized-cov1",
+  "unitId": "complexity-amortized",
+  "question": "A dynamic array append is amortized O(1). Its worst-case single append is:",
+  "options": [
+    "O(1)",
+    "Θ(n), when a resize copies all elements",
+    "Θ(log n)",
+    "Undefined"
+  ],
+  "correct": 1,
+  "explanation": "Amortized bounds the average over a sequence; the resizing append itself copies Θ(n) elements. Claiming worst-case O(1) is the pitfall."
+},
+{
+  "id": "dsa-quiz-complexity-amortized-cov2",
+  "unitId": "complexity-amortized",
+  "question": "f(n)=Ω(g(n)) means:",
+  "options": [
+    "f grows no faster than g",
+    "f grows at least as fast as g, up to constants",
+    "f and g are equal",
+    "f is the average case"
+  ],
+  "correct": 1,
+  "explanation": "Ω is an asymptotic lower bound; O is upper, Θ is both. Notation and case (worst/average) are separate choices."
+},
+{
+  "id": "dsa-quiz-complexity-amortized-cov3",
+  "unitId": "complexity-amortized",
+  "question": "In the potential method, amortized cost of an operation is:",
+  "options": [
+    "Actual cost minus potential",
+    "Actual cost + (Φ after − Φ before)",
+    "Φ after alone",
+    "Total cost divided by n"
+  ],
+  "correct": 1,
+  "explanation": "Amortized cost = actual cost + ΔΦ; stored potential pays for expensive operations later (CLRS Ch. 16)."
+},
+{
+  "id": "dsa-quiz-arrays-strings-cov1",
+  "unitId": "arrays-strings",
+  "question": "Inserting into the middle of an array of n elements costs:",
+  "options": [
+    "O(1)",
+    "Θ(n) shifting of later elements",
+    "Θ(log n)",
+    "O(1) amortized always"
+  ],
+  "correct": 1,
+  "explanation": "Contiguity gives O(1) indexing but middle insertion shifts Θ(n) elements."
+},
+{
+  "id": "dsa-quiz-arrays-strings-cov2",
+  "unitId": "arrays-strings",
+  "question": "Many range-sum queries, one static array, occasional updates: prefix sums are:",
+  "options": [
+    "Ideal, updates are O(1)",
+    "Poor: each update invalidates Θ(n) prefix entries",
+    "Impossible with negatives",
+    "Only valid sorted"
+  ],
+  "correct": 1,
+  "explanation": "Prefix sums assume a static array; a point update changes all later prefix entries. Dynamic queries need another structure."
+},
+{
+  "id": "dsa-quiz-arrays-strings-cov3",
+  "unitId": "arrays-strings",
+  "question": "Summing 10^9 values each up to 10^9 into a 32-bit signed int:",
+  "options": [
+    "Safe, ints wrap to correct value",
+    "Overflows: total up to 10^18 needs 64-bit",
+    "Safe if values are positive",
+    "Only overflows in C++"
+  ],
+  "correct": 1,
+  "explanation": "Fixed-width overflow is silent in many languages; size the accumulator to the stated bounds."
+},
+{
+  "id": "dsa-quiz-linked-lists-cov1",
+  "unitId": "linked-lists",
+  "question": "Deleting a known node (only a pointer to it) in a singly linked list:",
+  "options": [
+    "O(1), just relink",
+    "Not O(1) in general: the predecessor must be found, Θ(n) worst case",
+    "O(log n)",
+    "Impossible"
+  ],
+  "correct": 1,
+  "explanation": "Splice is O(1) after a known predecessor; without it, finding the predecessor is a scan. Doubly linked lists fix this."
+},
+{
+  "id": "dsa-quiz-linked-lists-cov2",
+  "unitId": "linked-lists",
+  "question": "After partitioning a list into two lists, forgetting to null-terminate a tail causes:",
+  "options": [
+    "Nothing, lengths are stored",
+    "The tail still points into the other list: cycles/shared nodes",
+    "Only slower traversal",
+    "Compile error"
+  ],
+  "correct": 1,
+  "explanation": "Stale next pointers merge the lists back together or create cycles."
+},
+{
+  "id": "dsa-quiz-linked-lists-cov3",
+  "unitId": "linked-lists",
+  "question": "In reversal, the correct order inside the loop is:",
+  "options": [
+    "curr.next=prev; next=curr.next; advance",
+    "next=curr.next; curr.next=prev; prev=curr; curr=next",
+    "prev=curr; curr=curr.next; curr.next=prev",
+    "next=prev; prev=curr; curr=next"
+  ],
+  "correct": 1,
+  "explanation": "Save next before overwriting curr.next, or the rest of the list is lost."
+},
+{
+  "id": "dsa-quiz-stacks-queues-cov1",
+  "unitId": "stacks-queues",
+  "question": "BFS layer order requires which frontier discipline?",
+  "options": [
+    "Stack (LIFO)",
+    "Queue (FIFO)",
+    "Priority queue by value",
+    "Any, order does not matter"
+  ],
+  "correct": 1,
+  "explanation": "FIFO gives layer-by-layer exploration and shortest paths in edges; a stack gives DFS order instead."
+},
+{
+  "id": "dsa-quiz-stacks-queues-cov2",
+  "unitId": "stacks-queues",
+  "question": "Popping from an empty stack on malformed input should be:",
+  "options": [
+    "Ignored, return 0",
+    "Validated and reported as an error",
+    "Retried",
+    "Treated as end of input silently"
+  ],
+  "correct": 1,
+  "explanation": "Empty-pop is how malformed input (e.g. unbalanced delimiters) manifests; validate rather than crash or fabricate a value."
+},
+{
+  "id": "dsa-quiz-stacks-queues-cov3",
+  "unitId": "stacks-queues",
+  "question": "A bounded circular buffer distinguishes full from empty by:",
+  "options": [
+    "Head equals tail means full",
+    "A size count, or wasting one slot",
+    "Checking the last element",
+    "It cannot; capacity must be a power of two"
+  ],
+  "correct": 1,
+  "explanation": "head==tail is ambiguous; track size or leave one slot unused."
+},
+{
+  "id": "dsa-quiz-hash-tables-cov1",
+  "unitId": "hash-tables",
+  "question": "Using a mutable object as a hash key, then mutating it, causes:",
+  "options": [
+    "Automatic rehashing",
+    "The entry becomes unfindable: it sits in the bucket of its old hash",
+    "Only slower lookups",
+    "A compile-time error in all languages"
+  ],
+  "correct": 1,
+  "explanation": "Hash must be stable while the key is in the table; mutation strands the entry."
+},
+{
+  "id": "dsa-quiz-hash-tables-cov2",
+  "unitId": "hash-tables",
+  "question": "Iteration order of a hash map is:",
+  "options": [
+    "Sorted by key",
+    "Insertion order in every implementation",
+    "Implementation-defined; assume neither sorted nor stable",
+    "Reverse sorted"
+  ],
+  "correct": 2,
+  "explanation": "Order is not part of the hash-table contract; use a balanced BST or sort explicitly if order matters."
+},
+{
+  "id": "dsa-quiz-hash-tables-cov3",
+  "unitId": "hash-tables",
+  "question": "Under adversarial keys crafted to collide, hash lookup degrades to:",
+  "options": [
+    "O(log n)",
+    "Θ(n) per operation in the worst case",
+    "Still expected O(1) guaranteed",
+    "O(1) amortized"
+  ],
+  "correct": 1,
+  "explanation": "Expected O(1) rests on hashing assumptions; worst case is linear, unlike a balanced BST's guaranteed O(log n)."
+},
+{
+  "id": "dsa-quiz-trees-bst-cov1",
+  "unitId": "trees-bst",
+  "question": "Validating a BST by checking each node against its parent only is:",
+  "options": [
+    "Sufficient",
+    "Insufficient: bounds from all ancestors must be propagated as an allowed (low, high) range",
+    "Sufficient if tree is balanced",
+    "Sufficient for distinct keys"
+  ],
+  "correct": 1,
+  "explanation": "A node can satisfy its parent yet violate a grandparent's bound."
+},
+{
+  "id": "dsa-quiz-trees-bst-cov2",
+  "unitId": "trees-bst",
+  "question": "To delete/aggregate a tree children-before-parent, use:",
+  "options": [
+    "Preorder",
+    "Inorder",
+    "Postorder",
+    "Level-order"
+  ],
+  "correct": 2,
+  "explanation": "Postorder processes children before the parent — right for deletion and bottom-up aggregation."
+},
+{
+  "id": "dsa-quiz-trees-bst-cov3",
+  "unitId": "trees-bst",
+  "question": "k-th smallest in O(h) requires:",
+  "options": [
+    "A hash set of keys",
+    "Subtree sizes augmented at each node",
+    "Balancing only",
+    "Inorder traversal, which is O(n)"
+  ],
+  "correct": 1,
+  "explanation": "Compare k with left subtree size and descend one side; without augmentation, finding k-th is a traversal."
+},
+{
+  "id": "dsa-quiz-balanced-trees-cov1",
+  "unitId": "balanced-trees",
+  "question": "A rotation that updates child pointers but not parent pointers/metadata:",
+  "options": [
+    "Is fine, parents are recomputed",
+    "Corrupts later rebalancing and augmented queries",
+    "Only affects deletion",
+    "Makes the tree a B-tree"
+  ],
+  "correct": 1,
+  "explanation": "Rotations must maintain every invariant the structure relies on, bottom-up."
+},
+{
+  "id": "dsa-quiz-balanced-trees-cov2",
+  "unitId": "balanced-trees",
+  "question": "Claiming a library's ordered map is a red-black tree without checking docs is:",
+  "options": [
+    "Safe, all are",
+    "Unsafe: implementations vary (red-black, AVL, B-tree, skip list); check documentation",
+    "Safe if keys are integers",
+    "Required for complexity claims"
+  ],
+  "correct": 1,
+  "explanation": "Guarantees come from the documented contract, not assumed internals."
+},
+{
+  "id": "dsa-quiz-balanced-trees-cov3",
+  "unitId": "balanced-trees",
+  "question": "CLRS minimum degree t=2 means non-root B-tree nodes hold:",
+  "options": [
+    "Exactly 2 keys",
+    "1 to 3 keys (t-1 to 2t-1)",
+    "2 to 4 keys",
+    "At most t keys"
+  ],
+  "correct": 1,
+  "explanation": "Minimum-degree and max-keys/order conventions differ; convert before comparing."
+},
+{
+  "id": "dsa-quiz-heaps-priority-queues-cov1",
+  "unitId": "heaps-priority-queues",
+  "question": "In a min-heap array, the elements after the root are:",
+  "options": [
+    "In sorted order",
+    "Not sorted; only parent ≤ children is guaranteed",
+    "In reverse sorted order",
+    "All larger than their siblings"
+  ],
+  "correct": 1,
+  "explanation": "Heap order is a partial order; assuming sortedness beyond the root is the classic pitfall."
+},
+{
+  "id": "dsa-quiz-heaps-priority-queues-cov2",
+  "unitId": "heaps-priority-queues",
+  "question": "Equal-priority items in most language priority queues come out:",
+  "options": [
+    "In insertion order (stable)",
+    "In unspecified order unless a sequence tie-breaker is added",
+    "In reverse insertion order",
+    "Alphabetically"
+  ],
+  "correct": 1,
+  "explanation": "Priority queues are generally not stable; add a monotonic counter as tie-breaker if stability matters."
+},
+{
+  "id": "dsa-quiz-heaps-priority-queues-cov3",
+  "unitId": "heaps-priority-queues",
+  "question": "Decrease-key on a plain binary heap without handles is:",
+  "options": [
+    "O(log n) directly",
+    "Not supported efficiently; use an index map or lazy deletion with stale-entry skipping",
+    "O(1)",
+    "Done by re-heapifying in O(n) each time as best practice"
+  ],
+  "correct": 1,
+  "explanation": "Finding the element is Θ(n) without handles; lazy deletion trades memory for simplicity."
+},
+{
+  "id": "dsa-quiz-tries-cov1",
+  "unitId": "tries",
+  "question": "A trie without end-of-word markers reports 'car' as stored when only 'cart' was inserted because:",
+  "options": [
+    "Hash collision",
+    "The path exists; nothing distinguishes a stored word from a prefix of one",
+    "Alphabet is too small",
+    "Subtree counts are missing"
+  ],
+  "correct": 1,
+  "explanation": "End-of-word markers (or value presence) separate membership from prefix existence."
+},
+{
+  "id": "dsa-quiz-tries-cov2",
+  "unitId": "tries",
+  "question": "Assuming lowercase-ASCII children arrays when input may contain other characters:",
+  "options": [
+    "Is fine, other characters are ignored",
+    "Breaks indexing/correctness; size the alphabet to the actual input or use map children",
+    "Only wastes memory",
+    "Makes lookup O(n)"
+  ],
+  "correct": 1,
+  "explanation": "Alphabet assumption must match input spec; otherwise use ternary or map-of-children nodes."
+},
+{
+  "id": "dsa-quiz-tries-cov3",
+  "unitId": "tries",
+  "question": "Longest stored prefix of a query string in a trie is found by:",
+  "options": [
+    "Hashing all prefixes",
+    "Walking down following query characters, remembering the last end-of-word node passed",
+    "Binary search over words only",
+    "Scanning all stored words"
+  ],
+  "correct": 1,
+  "explanation": "The walk is O(query length); each end-of-word node on the path is a stored prefix."
+},
+{
+  "id": "dsa-quiz-sorting-cov1",
+  "unitId": "sorting",
+  "question": "A comparator returning a<=b instead of a<b:",
+  "options": [
+    "Is equivalent",
+    "Violates strict weak ordering; sort behavior is undefined/wrong",
+    "Only affects stability",
+    "Makes sort descending"
+  ],
+  "correct": 1,
+  "explanation": "Comparators must be irreflexive and transitive; ≤ claims a precedes itself."
+},
+{
+  "id": "dsa-quiz-sorting-cov2",
+  "unitId": "sorting",
+  "question": "Comparator (a,b)->a-b for 32-bit ints fails when:",
+  "options": [
+    "Values are equal",
+    "a-b overflows for extreme values, flipping the sign",
+    "Array is sorted",
+    "Values are negative"
+  ],
+  "correct": 1,
+  "explanation": "Subtraction comparators overflow; compare directly instead."
+},
+{
+  "id": "dsa-quiz-sorting-cov3",
+  "unitId": "sorting",
+  "question": "Only the 10 largest of 10^7 items are needed. Best choice:",
+  "options": [
+    "Full sort O(n log n)",
+    "Size-10 heap scan O(n log 10), O(10) space",
+    "Counting sort always",
+    "Quicksort with early exit"
+  ],
+  "correct": 1,
+  "explanation": "Selection/heap beats full sort when k≪n; sort when most of the order is needed."
+},
+{
+  "id": "dsa-quiz-binary-search-cov1",
+  "unitId": "binary-search",
+  "question": "upper_bound(x) - lower_bound(x) in a sorted array equals:",
+  "options": [
+    "Index of first x",
+    "Count of occurrences of x",
+    "Insertion point",
+    "0 if x present"
+  ],
+  "correct": 1,
+  "explanation": "lower_bound is first ≥x, upper_bound first >x; their difference counts equals."
+},
+{
+  "id": "dsa-quiz-binary-search-cov2",
+  "unitId": "binary-search",
+  "question": "Binary search on a rotated sorted array works because:",
+  "options": [
+    "Rotation preserves full sortedness",
+    "At each step one half can be certified sorted and the target range-checked against it",
+    "Duplicates help",
+    "It is really linear search"
+  ],
+  "correct": 1,
+  "explanation": "Certify the sorted half via endpoint comparisons, discard the other half."
+},
+{
+  "id": "dsa-quiz-binary-search-cov3",
+  "unitId": "binary-search",
+  "question": "lo=mid (instead of mid+1) when mid is ruled out causes:",
+  "options": [
+    "Faster convergence",
+    "Possible infinite loop: interval may not shrink",
+    "Overflow",
+    "Skipping the answer"
+  ],
+  "correct": 1,
+  "explanation": "Every update must strictly shrink [lo,hi); check the two-element case."
+},
+{
+  "id": "dsa-quiz-graphs-traversal-cov1",
+  "unitId": "graphs-traversal",
+  "question": "Marking BFS visited at dequeue instead of enqueue causes:",
+  "options": [
+    "Wrong distances",
+    "Duplicate queue entries and repeated work on dense frontiers",
+    "Missed vertices",
+    "DFS order"
+  ],
+  "correct": 1,
+  "explanation": "Many neighbors can enqueue the same vertex before it is processed."
+},
+{
+  "id": "dsa-quiz-graphs-traversal-cov2",
+  "unitId": "graphs-traversal",
+  "question": "A traversal that starts only from vertex 0 on a disconnected graph:",
+  "options": [
+    "Visits all vertices anyway",
+    "Misses other components; restart from every unvisited vertex",
+    "Detects cycles instead",
+    "Is correct for DAGs"
+  ],
+  "correct": 1,
+  "explanation": "Restart traversal from each unvisited vertex to cover all components."
+},
+{
+  "id": "dsa-quiz-graphs-traversal-cov3",
+  "unitId": "graphs-traversal",
+  "question": "Reverse DFS finish order is a topological order only if:",
+  "options": [
+    "Graph is undirected",
+    "Graph is acyclic; a back edge (cycle) must be checked for",
+    "Graph is a tree",
+    "BFS was used"
+  ],
+  "correct": 1,
+  "explanation": "On a cyclic digraph no topological order exists; finish order alone does not certify acyclicity."
+},
+{
+  "id": "dsa-quiz-shortest-paths-cov1",
+  "unitId": "shortest-paths",
+  "question": "Popping (d,v) from Dijkstra's heap with d greater than recorded dist[v] means:",
+  "options": [
+    "dist[v] must increase",
+    "Stale entry from lazy deletion; skip it",
+    "Negative edge present",
+    "Heap is corrupted"
+  ],
+  "correct": 1,
+  "explanation": "Skip stale entries; the smaller entry already finalized v."
+},
+{
+  "id": "dsa-quiz-shortest-paths-cov2",
+  "unitId": "shortest-paths",
+  "question": "Relaxing edge (u,v) when dist[u]=INF risks:",
+  "options": [
+    "Nothing",
+    "INF+w overflow/wrap creating a fake short distance; guard unreachable u",
+    "Slower heap",
+    "Negative cycle"
+  ],
+  "correct": 1,
+  "explanation": "Skip relaxation from unreachable vertices and size integers to bounds."
+},
+{
+  "id": "dsa-quiz-shortest-paths-cov3",
+  "unitId": "shortest-paths",
+  "question": "Edge weights are only 0 or 1. The right frontier is:",
+  "options": [
+    "Binary heap, as always",
+    "Deque: push-front on 0-edges, push-back on 1-edges, O(V+E) total",
+    "Stack",
+    "Sorted array"
+  ],
+  "correct": 1,
+  "explanation": "0-1 BFS keeps the frontier distance-ordered without heap log factor."
+},
+{
+  "id": "dsa-quiz-minimum-spanning-trees-cov1",
+  "unitId": "minimum-spanning-trees",
+  "question": "Applying Kruskal/Prim to a directed graph gives:",
+  "options": [
+    "Minimum arborescence",
+    "Not a defined MST; directed spanning tree is a different problem (arborescences)",
+    "Shortest paths",
+    "A topological order"
+  ],
+  "correct": 1,
+  "explanation": "MST is for undirected graphs; directed version needs different algorithms."
+},
+{
+  "id": "dsa-quiz-minimum-spanning-trees-cov2",
+  "unitId": "minimum-spanning-trees",
+  "question": "Two MSTs of the same graph can differ when:",
+  "options": [
+    "Graph is disconnected only",
+    "Equal-weight edges exist; total weight is still minimal and equal",
+    "Weights are distinct",
+    "Prim is used"
+  ],
+  "correct": 1,
+  "explanation": "Uniqueness requires distinct weights; check total weight, not edge set."
+},
+{
+  "id": "dsa-quiz-minimum-spanning-trees-cov3",
+  "unitId": "minimum-spanning-trees",
+  "question": "For a dense graph (E≈V^2), Prim with adjacency matrix is attractive because:",
+  "options": [
+    "It sorts edges faster",
+    "O(V^2) with no heap and no edge sort suits dense graphs",
+    "Union-find is faster dense",
+    "It handles directed graphs"
+  ],
+  "correct": 1,
+  "explanation": "Kruskal's edge sort dominates dense cases; matrix Prim avoids it."
+},
+{
+  "id": "dsa-quiz-union-find-cov1",
+  "unitId": "union-find",
+  "question": "Union by size vs by rank:",
+  "options": [
+    "Size gives better asymptotic bound",
+    "Equivalent guarantees; size also yields component cardinality",
+    "Rank yields cardinality",
+    "Neither needs path compression"
+  ],
+  "correct": 1,
+  "explanation": "Both keep trees shallow; size doubles as a component-size query."
+},
+{
+  "id": "dsa-quiz-union-find-cov2",
+  "unitId": "union-find",
+  "question": "Path halving differs from full compression in that it:",
+  "options": [
+    "Does not flatten at all",
+    "Points each node at its grandparent iteratively — similar effect, no recursion",
+    "Requires union by rank",
+    "Changes connectivity"
+  ],
+  "correct": 1,
+  "explanation": "Halving is the iterative, constant-factor variant of compression."
+},
+{
+  "id": "dsa-quiz-union-find-cov3",
+  "unitId": "union-find",
+  "question": "a and b are connected iff:",
+  "options": [
+    "parent[a]==parent[b]",
+    "find(a)==find(b), both fully resolved to roots",
+    "a is in b's subtree",
+    "rank[a]==rank[b]"
+  ],
+  "correct": 1,
+  "explanation": "Compare roots after resolving both finds; partial resolution gives false negatives."
+},
+{
+  "id": "dsa-quiz-divide-and-conquer-cov1",
+  "unitId": "divide-and-conquer",
+  "question": "Quickselect recursing into both partition sides:",
+  "options": [
+    "Still expected Θ(n)",
+    "Loses the linear bound; recurse only into the side containing k",
+    "Gives worst-case Θ(n)",
+    "Is mergesort"
+  ],
+  "correct": 1,
+  "explanation": "Selection needs one side only; both sides is sorting-like work."
+},
+{
+  "id": "dsa-quiz-divide-and-conquer-cov2",
+  "unitId": "divide-and-conquer",
+  "question": "Copying subarrays at every recursion level adds:",
+  "options": [
+    "O(n) total",
+    "Θ(n log n) total copying if unaccounted",
+    "O(1)",
+    "Nothing, copies are free"
+  ],
+  "correct": 1,
+  "explanation": "Pass index ranges; account for allocation/copying in the analysis."
+},
+{
+  "id": "dsa-quiz-divide-and-conquer-cov3",
+  "unitId": "divide-and-conquer",
+  "question": "Subproblems overlap heavily across branches. The right move is:",
+  "options": [
+    "Deeper recursion",
+    "Memoization/tabulation — it has become DP",
+    "Randomized pivots",
+    "Larger base cases"
+  ],
+  "correct": 1,
+  "explanation": "Overlapping subproblems are DP's defining condition; plain D&C recomputes them."
+},
+{
+  "id": "dsa-quiz-dynamic-programming-cov1",
+  "unitId": "dynamic-programming",
+  "question": "A DP state that omits information affecting future costs:",
+  "options": [
+    "Is an optimization",
+    "Is incorrect: histories reaching it are not interchangeable",
+    "Only affects space",
+    "Is fixed by memoization"
+  ],
+  "correct": 1,
+  "explanation": "State must be a sufficient statistic of the past for the recurrence to be valid."
+},
+{
+  "id": "dsa-quiz-dynamic-programming-cov2",
+  "unitId": "dynamic-programming",
+  "question": "Iterating DP in an order that reads uncomputed states:",
+  "options": [
+    "Works with memoization only",
+    "Produces wrong values; order must respect dependencies (e.g. 0/1 knapsack capacity descending in-place)",
+    "Is faster",
+    "Only matters for reconstruction"
+  ],
+  "correct": 1,
+  "explanation": "Evaluation order is part of the DP definition."
+},
+{
+  "id": "dsa-quiz-dynamic-programming-cov3",
+  "unitId": "dynamic-programming",
+  "question": "Recovering the optimal choices (not just value) requires:",
+  "options": [
+    "The final DP value alone",
+    "Parent/choice pointers or a second pass comparing DP values",
+    "Re-running with larger table",
+    "Greedy reconstruction always"
+  ],
+  "correct": 1,
+  "explanation": "The optimum value does not encode which choices achieved it."
+},
+{
+  "id": "dsa-quiz-greedy-cov1",
+  "unitId": "greedy",
+  "question": "Earliest-start or shortest-interval greedy for interval scheduling:",
+  "options": [
+    "Also optimal",
+    "Not optimal in general; earliest finish is the provable rule",
+    "Optimal for weighted case",
+    "Optimal if intervals are sorted"
+  ],
+  "correct": 1,
+  "explanation": "Intuitively local optima differ from the exchange-provable one."
+},
+{
+  "id": "dsa-quiz-greedy-cov2",
+  "unitId": "greedy",
+  "question": "Denominations 1,3,4, amount 6: largest-first greedy gives:",
+  "options": [
+    "3+3, optimal",
+    "4+1+1 (3 coins) vs optimal 3+3 (2 coins)",
+    "Impossible",
+    "6 coins"
+  ],
+  "correct": 1,
+  "explanation": "Greedy fails without the exchange property; coin change in general needs DP."
+},
+{
+  "id": "dsa-quiz-greedy-cov3",
+  "unitId": "greedy",
+  "question": "Zero-length intervals and equal finish times mainly threaten greedy via:",
+  "options": [
+    "Sorting cost",
+    "Tie-breaking that breaks feasibility/compatibility at endpoints",
+    "Overflow",
+    "Recursion depth"
+  ],
+  "correct": 1,
+  "explanation": "Define compatibility ([start,end) touching allowed?) and tie-break consistently."
+},
+{
+  "id": "dsa-quiz-backtracking-cov1",
+  "unitId": "backtracking",
+  "question": "Generating permutations when combinations were intended causes:",
+  "options": [
+    "Missing solutions",
+    "Duplicate solutions: same set in many orders",
+    "Stack overflow",
+    "No pruning"
+  ],
+  "correct": 1,
+  "explanation": "Enforce an ordering (e.g. next index > previous) to generate each combination once."
+},
+{
+  "id": "dsa-quiz-backtracking-cov2",
+  "unitId": "backtracking",
+  "question": "Copying the partial solution at every node costs:",
+  "options": [
+    "O(1)",
+    "Time/space proportional to depth per node; mutate-and-undo instead",
+    "Nothing if small",
+    "Only memory"
+  ],
+  "correct": 1,
+  "explanation": "In-place choice + exact undo avoids per-node copying."
+},
+{
+  "id": "dsa-quiz-backtracking-cov3",
+  "unitId": "backtracking",
+  "question": "Forward checking in backtracking:",
+  "options": [
+    "Changes worst-case class to polynomial",
+    "Prunes earlier by detecting dead ends for unassigned variables; worst-case class unchanged",
+    "Replaces undo",
+    "Is memoization"
+  ],
+  "correct": 1,
+  "explanation": "Ordering/forward checking shrink the explored tree in practice, not the worst-case class."
+},
+{
+  "id": "dsa-quiz-bit-manipulation-cov1",
+  "unitId": "bit-manipulation",
+  "question": "Shifting a 32-bit value by 32 or more in C/C++ is:",
+  "options": [
+    "Defined as 0",
+    "Undefined behavior",
+    "Defined as shift by 0",
+    "Saturating"
+  ],
+  "correct": 1,
+  "explanation": "Shift width must be less than the type width; mask counts explicitly."
+},
+{
+  "id": "dsa-quiz-bit-manipulation-cov2",
+  "unitId": "bit-manipulation",
+  "question": "In Python, ~x and negative shifts in bit tricks need care because:",
+  "options": [
+    "Python ints are 32-bit",
+    "Python integers are unbounded; mask explicitly to the intended width",
+    "Python has no XOR",
+    "Shifts are arithmetic only"
+  ],
+  "correct": 1,
+  "explanation": "Width assumptions from fixed-width languages do not transfer; mask to width."
+},
+{
+  "id": "dsa-quiz-bit-manipulation-cov3",
+  "unitId": "bit-manipulation",
+  "question": "Arithmetic right shift of a negative signed value:",
+  "options": [
+    "Fills with zeros",
+    "Fills with sign bits; mask after shifting for a logical shift",
+    "Is undefined everywhere",
+    "Equals division rounding toward zero always"
+  ],
+  "correct": 1,
+  "explanation": "Sign extension surprises when testing high bits; mask to extract fields."
+},
+{
+  "id": "dsa-quiz-string-algorithms-cov1",
+  "unitId": "string-algorithms",
+  "question": "After a full KMP match, resetting match length to 0:",
+  "options": [
+    "Is correct",
+    "Misses overlapping occurrences; fall back via prefix link j=π[j-1]",
+    "Speeds up search",
+    "Only affects period finding"
+  ],
+  "correct": 1,
+  "explanation": "Overlaps like 'aaa' in 'aaaa' require the prefix-link fallback."
+},
+{
+  "id": "dsa-quiz-string-algorithms-cov2",
+  "unitId": "string-algorithms",
+  "question": "Rolling-hash update producing negative intermediate values is fixed by:",
+  "options": [
+    "Ignoring sign",
+    "Adding the modulus before taking % (language-dependent % semantics)",
+    "Using a smaller base",
+    "Verifying matches only"
+  ],
+  "correct": 1,
+  "explanation": "Modular subtraction must be normalized; negative residues break fingerprint equality."
+},
+{
+  "id": "dsa-quiz-string-algorithms-cov3",
+  "unitId": "string-algorithms",
+  "question": "Double-modulus rolling hash vs single:",
+  "options": [
+    "Double is always required",
+    "Double lowers collision risk at ~2x constant; direct verification at matches removes risk entirely",
+    "Single has no collisions",
+    "Double makes it deterministic"
+  ],
+  "correct": 1,
+  "explanation": "Trade collision risk against constant factor, or verify matches character-by-character."
+}
+
 ]
 
 export const DSA_EXERCISES: DsaExercisePublic[] = [
@@ -3230,5 +4753,730 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "kind": "university course material (booksite)"
       }
     ]
-  }
+  },
+{
+  "id": "dsa-ex-cov-binary-counter",
+  "unitId": "complexity-amortized",
+  "title": "The Binary Counter",
+  "difficulty": "Warm-up",
+  "statement": "A binary counter starts at 0. You increment it n times. Each increment flips the trailing 1-bits to 0 and the next 0-bit to 1; count flipped bits. Report the total number of bit flips over all n increments and the maximum flips in any single increment. Do not simulate increment by increment for large n.",
+  "inputFormat": "First line: integer n.",
+  "outputFormat": "One line: total flips and maximum single-increment flips, separated by a space.",
+  "constraints": [
+    "0 <= n <= 10^18",
+    "Use 64-bit integers."
+  ],
+  "sampleInput": "0\n",
+  "sampleOutput": "0 0\n",
+  "hints": [
+    "Increment k flips (trailing ones of k-1)+1 bits.",
+    "Total telescopes to 2n - popcount(n); the costliest increment is at the largest power of two not exceeding n."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 3, Ch. 16",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §1.4",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lecture 5",
+      "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-range-sum-ledger",
+  "unitId": "arrays-strings",
+  "title": "Range Sum Ledger",
+  "difficulty": "Warm-up",
+  "statement": "Given a static array of n integers and q queries, each query gives l and r (0-based, inclusive) and asks for the sum of a[l..r]. Answer each query on its own line. Preprocess so each query is O(1).",
+  "inputFormat": "First line: n q. Second line: n integers. Next q lines: l r with 0 <= l <= r < n.",
+  "outputFormat": "q lines, each the range sum.",
+  "constraints": [
+    "0 <= n,q <= 200000",
+    "Values fit in 32-bit signed; sums need 64-bit."
+  ],
+  "sampleInput": "5 3\n1 2 3 4 5\n0 4\n1 3\n2 2\n",
+  "sampleOutput": "15\n9\n3\n",
+  "hints": [
+    "Build prefix sums P where P[i+1]=P[i]+a[i].",
+    "Range sum is P[r+1]-P[l]; half-open intervals avoid off-by-one."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — §10.1, §16.4",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §1.1",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 2",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    },
+    {
+      "title": "Algorithms, 4th edition booksite (Princeton) — Ch. 5 “Strings” overview (concatenation warning)",
+      "url": "https://algs4.cs.princeton.edu/50strings/",
+      "kind": "university course material (booksite)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-cycle-entry",
+  "unitId": "linked-lists",
+  "title": "Cycle Entry",
+  "difficulty": "Medium",
+  "statement": "A singly linked list is given by next pointers: node i points to nxt[i], or -1 for null. Starting from node s, follow pointers. If a cycle is reached, report the index of the first node of the cycle (the entry) and the cycle length. Otherwise report -1 0.",
+  "inputFormat": "First line: n s. Second line: n integers nxt[i], each -1 or in [0,n).",
+  "outputFormat": "One line: entry index and cycle length, or -1 0.",
+  "constraints": [
+    "1 <= n <= 200000",
+    "0 <= s < n"
+  ],
+  "sampleInput": "5 0\n1 2 3 4 -1\n",
+  "sampleOutput": "-1 0\n",
+  "hints": [
+    "Slow/fast pointers detect a cycle in O(1) extra space.",
+    "After they meet, restart one pointer at s and advance both one step at a time; they meet at the entry."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 10",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §1.3",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-next-greater-distance",
+  "unitId": "stacks-queues",
+  "title": "Next Greater Distance",
+  "difficulty": "Medium",
+  "statement": "Given an array of n integers, for each position i report the distance to the next index j>i with a[j] > a[i] (strictly greater), or 0 if there is none. Output the n distances separated by spaces.",
+  "inputFormat": "First line: n. Second line: n integers.",
+  "outputFormat": "One line: n distances separated by spaces (empty line if n=0).",
+  "constraints": [
+    "0 <= n <= 200000",
+    "Values fit in 32-bit signed."
+  ],
+  "sampleInput": "5\n2 1 2 4 3\n",
+  "sampleOutput": "3 1 1 0 0\n",
+  "hints": [
+    "Scan right to left with a monotonic decreasing stack of candidate indices.",
+    "Pop while the stacked value is <= current; the remaining top, if any, is the next greater element."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 10",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §1.3",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-probing-table",
+  "unitId": "hash-tables",
+  "title": "The Probing Table",
+  "difficulty": "Medium",
+  "statement": "Simulate an open-addressing hash table of capacity m with linear probing. The hash of key x is x mod m. Operations: I x inserts x if absent (reusing the first tombstone passed, after confirming absence) and reports its slot, or -1 if no usable slot exists; D x deletes x leaving a tombstone and reports its slot, or -1 if absent; S x reports the slot of x, or -1 if absent. Probing stops at a truly empty slot. Print each operation's reported slot on its own line.",
+  "inputFormat": "First line: m q. Next q lines: operation letter (I, D, or S) and nonnegative integer x.",
+  "outputFormat": "q lines, each a slot index or -1.",
+  "constraints": [
+    "1 <= m <= 100000",
+    "0 <= q <= 200000",
+    "0 <= x <= 10^9"
+  ],
+  "sampleInput": "5 6\nI 7\nI 12\nS 7\nD 7\nS 12\nI 17\n",
+  "sampleOutput": "2\n3\n2\n2\n3\n2\n",
+  "hints": [
+    "Probe (h, h+1, ...) mod m; tombstones are skipped on search but reusable on insert.",
+    "Insert must continue past a tombstone to confirm the key is not already present later in the chain."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 11",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §3.4",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 4",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-bst-audit-kth",
+  "unitId": "trees-bst",
+  "title": "BST Audit and K-th",
+  "difficulty": "Medium",
+  "statement": "A binary tree is given in level order as space-separated tokens; each token is an integer or N for a missing node. Children of position i (0-based) are at 2i+1 and 2i+2; descendants of a missing node are absent. Determine whether the tree is a strict binary search tree (every left-subtree key < node key < every right-subtree key). If it is, also report the k-th smallest key (1-based), or -1 if k exceeds the number of nodes. If it is not a BST, report NOTBST and -1.",
+  "inputFormat": "First line: k. Second line: level-order tokens (may be a single N for the empty tree).",
+  "outputFormat": "One line: BST or NOTBST, then the k-th smallest key or -1.",
+  "constraints": [
+    "1 <= k <= 200000",
+    "At most 200000 tokens; keys fit in 32-bit signed."
+  ],
+  "sampleInput": "2\n2 1 3\n",
+  "sampleOutput": "BST 2\n",
+  "hints": [
+    "Propagate an allowed (low, high) range down the tree; parent-only comparison is insufficient.",
+    "Inorder traversal of a BST is sorted, so the k-th visited node is the answer."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 12",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §3.2",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 6",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-btree-bounds",
+  "unitId": "balanced-trees",
+  "title": "B-Tree Bounds",
+  "difficulty": "Warm-up",
+  "statement": "A B-tree has minimum degree t (CLRS convention: every non-root node holds between t-1 and 2t-1 keys) and height h measured in edges from root to leaves (a single node has h=0). Report the minimum and maximum possible number of keys in such a tree.",
+  "inputFormat": "First line: t h.",
+  "outputFormat": "One line: minimum keys and maximum keys, separated by a space.",
+  "constraints": [
+    "2 <= t <= 10",
+    "0 <= h <= 12"
+  ],
+  "sampleInput": "2 0\n",
+  "sampleOutput": "1 3\n",
+  "hints": [
+    "Maximum: every node full (2t-1 keys, 2t children) — a geometric series.",
+    "Minimum: root holds 1 key (unless h=0), other nodes t-1 keys with t children (CLRS Ch. 18)."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 13, Ch. 18",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §3.3",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 7",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-k-largest-ledger",
+  "unitId": "heaps-priority-queues",
+  "title": "K Largest Ledger",
+  "difficulty": "Medium",
+  "statement": "Given n integers and k, report the k-th largest value and the sum of the k largest values (counting duplicates with multiplicity). Use a size-k heap rather than sorting everything.",
+  "inputFormat": "First line: n k with 1 <= k <= n. Second line: n integers.",
+  "outputFormat": "One line: k-th largest value and sum of k largest, separated by a space.",
+  "constraints": [
+    "1 <= k <= n <= 200000",
+    "Values fit in 32-bit signed; the sum needs 64-bit."
+  ],
+  "sampleInput": "6 3\n5 1 9 3 9 2\n",
+  "sampleOutput": "5 23\n",
+  "hints": [
+    "Keep a min-heap of the k largest seen so far; its root is the k-th largest.",
+    "Replace the root only when a larger value arrives: O(n log k)."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 6",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §2.4",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 8",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-longest-prefix-match",
+  "unitId": "tries",
+  "title": "Longest Prefix Match",
+  "difficulty": "Medium",
+  "statement": "A dictionary contains n distinct words. For each of q query strings, report the longest dictionary word that is a prefix of the query, or NONE if no dictionary word is a prefix. A dictionary word equal to the query counts. Note this differs from prefix counting: here dictionary words are prefixes of the query.",
+  "inputFormat": "First line: n q. Next n lines: dictionary words. Next q lines: query strings. All strings are nonempty lowercase letters.",
+  "outputFormat": "q lines, each the longest matching dictionary word or NONE.",
+  "constraints": [
+    "0 <= n,q <= 200000",
+    "Total length of all strings <= 2000000."
+  ],
+  "sampleInput": "3 3\ncar\ncart\ncat\ncartoon\ncar\ndog\n",
+  "sampleOutput": "cart\ncar\nNONE\n",
+  "hints": [
+    "Insert dictionary words into a trie, marking end-of-word nodes.",
+    "Walk each query down the trie, remembering the last end-of-word node passed."
+  ],
+  "sources": [
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §5.2",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition booksite (Princeton) — Ch. 5 “Strings” overview (§5.2 Tries)",
+      "url": "https://algs4.cs.princeton.edu/50strings/",
+      "kind": "university course material (booksite)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-stable-roster",
+  "unitId": "sorting",
+  "title": "The Stable Roster",
+  "difficulty": "Warm-up",
+  "statement": "n records each have a name and an integer score. Sort records by score descending; records with equal scores must keep their original input order (stability). Print the names in sorted order, one per line.",
+  "inputFormat": "First line: n. Next n lines: name score. Names contain no spaces.",
+  "outputFormat": "n lines: names in stable score-descending order.",
+  "constraints": [
+    "0 <= n <= 200000",
+    "Scores fit in 32-bit signed."
+  ],
+  "sampleInput": "5\nalice 90\nbob 75\ncarol 90\ndave 75\nerin 100\n",
+  "sampleOutput": "erin\nalice\ncarol\nbob\ndave\n",
+  "hints": [
+    "Use a stable sort, or decorate each record with its input index as tie-breaker.",
+    "Sorting by score alone with an unstable sort scrambles equal-score order."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 2, Ch. 7, Ch. 8",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §2.1–§2.3, §2.5",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lectures 3 and 5",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-rotated-search",
+  "unitId": "binary-search",
+  "title": "Rotated Search",
+  "difficulty": "Medium",
+  "statement": "An array of n distinct integers was sorted ascending and then rotated at some pivot (possibly zero). Given a target value, report its 0-based index, or -1 if absent. Aim for O(log n) probes.",
+  "inputFormat": "First line: n target. Second line: n distinct integers.",
+  "outputFormat": "One line: index of target or -1.",
+  "constraints": [
+    "0 <= n <= 200000",
+    "Values fit in 32-bit signed."
+  ],
+  "sampleInput": "7 0\n4 5 6 7 0 1 2\n",
+  "sampleOutput": "4\n",
+  "hints": [
+    "At each step one half of [lo,hi) is sorted; certify which by comparing endpoints.",
+    "Check whether the target lies in the sorted half's value range to decide which half to keep."
+  ],
+  "sources": [
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §1.1, §3.1",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 2",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-components-and-cycle",
+  "unitId": "graphs-traversal",
+  "title": "Components and Cycle",
+  "difficulty": "Medium",
+  "statement": "An undirected graph has n vertices (1..n) and m edges. Report the number of connected components and whether the graph contains any cycle (1 for yes, 0 for no). A self-loop is a cycle; parallel edges between the same pair also form a cycle. Isolated vertices are their own components.",
+  "inputFormat": "First line: n m. Next m lines: u v (1-based).",
+  "outputFormat": "One line: component count and cycle flag (0/1), separated by a space.",
+  "constraints": [
+    "1 <= n <= 200000",
+    "0 <= m <= 200000"
+  ],
+  "sampleInput": "4 3\n1 2\n2 3\n3 4\n",
+  "sampleOutput": "1 0\n",
+  "hints": [
+    "DFS/BFS from every unvisited vertex counts components; restart is essential.",
+    "An edge to an already-visited vertex that is not the DFS parent certifies a cycle (union-find gives the same test)."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 20",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §4.1, §4.2",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lectures 9 and 10",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-zero-one-roads",
+  "unitId": "shortest-paths",
+  "title": "Zero-One Roads",
+  "difficulty": "Medium",
+  "statement": "A directed graph has n nodes (1..n) and m edges, each with weight 0 or 1. Given source s and target t, report the shortest distance from s to t, or -1 if t is unreachable. Use a deque (0-1 BFS) rather than a general priority queue.",
+  "inputFormat": "First line: n m s t. Next m lines: u v w with w in {0,1}.",
+  "outputFormat": "One line: shortest distance or -1.",
+  "constraints": [
+    "1 <= n <= 200000",
+    "0 <= m <= 400000"
+  ],
+  "sampleInput": "4 4 1 4\n1 2 1\n2 4 1\n1 3 0\n3 4 0\n",
+  "sampleOutput": "0\n",
+  "hints": [
+    "Relax 0-edges to the front of the deque and 1-edges to the back; the deque stays in distance order.",
+    "Skip stale relaxations: only push when a distance strictly improves."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 22, Ch. 23",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §4.4",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lectures 11–14",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-prim-forest",
+  "unitId": "minimum-spanning-trees",
+  "title": "Prim Forest",
+  "difficulty": "Medium",
+  "statement": "An undirected weighted graph is given as an adjacency matrix: entry (i,j) is the weight of edge i-j, or 0 if there is no edge (diagonal entries are 0). Report the total weight of a minimum spanning forest and the number of connected components. Use Prim's algorithm growing one tree at a time.",
+  "inputFormat": "First line: n. Next n lines: n integers each (symmetric matrix).",
+  "outputFormat": "One line: forest total weight and component count, separated by a space.",
+  "constraints": [
+    "1 <= n <= 2000",
+    "Weights are positive and fit in 32-bit signed; total needs 64-bit."
+  ],
+  "sampleInput": "4\n0 1 4 0\n1 0 2 5\n4 2 0 3\n0 5 3 0\n",
+  "sampleOutput": "6 1\n",
+  "hints": [
+    "Matrix Prim is O(V^2) with no heap: repeatedly add the cheapest edge leaving the current tree.",
+    "When no edge leaves the tree, start a new component at an unvisited vertex."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 21",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §4.3",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lecture 12",
+      "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-parity-ledger",
+  "unitId": "union-find",
+  "title": "The Parity Ledger",
+  "difficulty": "Hard",
+  "statement": "n elements each hold an unknown bit. Process q statements: SAME a b asserts a and b hold equal bits; DIFF a b asserts they hold different bits; ASK a b asks what is currently known. For each SAME/DIFF that contradicts earlier assertions, print CONTRADICTION and ignore that statement; consistent assertions print nothing. For each ASK print SAME, DIFF, or UNKNOWN. Elements are numbered 1..n.",
+  "inputFormat": "First line: n q. Next q lines: SAME a b, DIFF a b, or ASK a b.",
+  "outputFormat": "One line per CONTRADICTION and per ASK, in order.",
+  "constraints": [
+    "1 <= n,q <= 200000"
+  ],
+  "sampleInput": "3 5\nSAME 1 2\nDIFF 2 3\nASK 1 3\nASK 1 2\nSAME 1 3\n",
+  "sampleOutput": "DIFF\nSAME\nCONTRADICTION\n",
+  "hints": [
+    "Weighted union-find: store parity (xor) from each node to its root.",
+    "Assertion a xor b = w either merges components with a chosen root parity or is checked against existing parities."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 19",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §1.5",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-kth-smallest",
+  "unitId": "divide-and-conquer",
+  "title": "K-th Smallest",
+  "difficulty": "Medium",
+  "statement": "Given n integers (duplicates allowed) and k (1-based), report the k-th smallest value, counting duplicates with multiplicity. Aim for expected linear time by partitioning and recursing into only one side (quickselect) rather than fully sorting.",
+  "inputFormat": "First line: n k with 1 <= k <= n. Second line: n integers.",
+  "outputFormat": "One line: the k-th smallest value.",
+  "constraints": [
+    "1 <= k <= n <= 200000",
+    "Values fit in 32-bit signed."
+  ],
+  "sampleInput": "7 4\n7 2 1 6 8 5 3\n",
+  "sampleOutput": "5\n",
+  "hints": [
+    "Partition around a pivot; its final rank tells which side contains the k-th element.",
+    "Recurse into one side only — recursing into both is sorting. Handle duplicates with a three-way partition."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 4, Ch. 9",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lecture 2",
+      "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-knapsack-ledger",
+  "unitId": "dynamic-programming",
+  "title": "Knapsack Ledger",
+  "difficulty": "Medium",
+  "statement": "There are n items, each with weight w_i >= 1 and value v_i >= 0, and a knapsack of capacity C. Each item may be taken at most once. Report the maximum total value of items whose total weight does not exceed C.",
+  "inputFormat": "First line: n C. Next n lines: w v.",
+  "outputFormat": "One line: maximum total value.",
+  "constraints": [
+    "0 <= n <= 1000",
+    "0 <= C <= 100000",
+    "1 <= w_i <= 100000, 0 <= v_i <= 10^9; answer needs 64-bit."
+  ],
+  "sampleInput": "4 5\n2 3\n3 4\n4 5\n5 6\n",
+  "sampleOutput": "7\n",
+  "hints": [
+    "State: best value using capacity c. Transition: skip item, or take it from state c-w.",
+    "In-place 1D table must iterate capacity descending so each item is used once; ascending would allow reuse (unbounded knapsack)."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 14",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lectures 15–18",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    },
+    {
+      "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lecture 10",
+      "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-huffman-cost",
+  "unitId": "greedy",
+  "title": "Huffman Cost",
+  "difficulty": "Medium",
+  "statement": "Given frequencies of n symbols, build an optimal prefix code (Huffman coding). Report the total cost: sum over symbols of frequency times code length. Equivalently, repeatedly merge the two smallest frequencies, adding each merged sum to the total. For n=1, the single symbol gets a 1-bit code, so the cost is its frequency. For n=0, cost is 0.",
+  "inputFormat": "First line: n. Second line: n positive integers (frequencies).",
+  "outputFormat": "One line: total Huffman cost.",
+  "constraints": [
+    "0 <= n <= 200000",
+    "Frequencies up to 10^9; total needs 64-bit."
+  ],
+  "sampleInput": "6\n5 9 12 13 16 45\n",
+  "sampleOutput": "224\n",
+  "hints": [
+    "Always merge the two least frequent nodes; a min-heap gives each merge in O(log n).",
+    "Each merge adds its combined frequency once to the total cost (CLRS Ch. 15)."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 15",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lectures 1 and 12",
+      "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
+      "kind": "university course material (MIT OCW)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-combination-census",
+  "unitId": "backtracking",
+  "title": "Combination Census",
+  "difficulty": "Medium",
+  "statement": "List all k-element subsets of {1, 2, ..., n} in lexicographic order. First print the count, then each subset on its own line with elements separated by spaces in increasing order. If k=0 there is one empty subset: print 1 followed by an empty line. If k>n print only 0.",
+  "inputFormat": "First line: n k.",
+  "outputFormat": "First line: count. Then one line per subset.",
+  "constraints": [
+    "0 <= n <= 20",
+    "0 <= k <= 20",
+    "Output size is bounded by the number of combinations."
+  ],
+  "sampleInput": "4 2\n",
+  "sampleOutput": "6\n1 2\n1 3\n1 4\n2 3\n2 4\n3 4\n",
+  "hints": [
+    "Choose elements in increasing index order; enforcing next > previous generates each combination once, not permutations.",
+    "Prune when fewer elements remain than still needed."
+  ],
+  "sources": [
+    {
+      "title": "The Art of Computer Programming, Vol. 4B (Knuth) — §7.2.2 “Backtrack Programming”",
+      "url": "https://www.informit.com/articles/article.aspx?p=3150366",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §5.4",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 34 “NP-Completeness”",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-submask-census",
+  "unitId": "bit-manipulation",
+  "title": "Submask Census",
+  "difficulty": "Medium",
+  "statement": "Given a nonnegative integer mask and k, consider all submasks of mask (including mask itself and 0) whose population count equals k. Report how many such submasks there are and the sum of their numeric values. Enumerate submasks with sub = (sub - 1) & mask.",
+  "inputFormat": "First line: mask k.",
+  "outputFormat": "One line: count and sum, separated by a space.",
+  "constraints": [
+    "0 <= mask < 2^20",
+    "0 <= k <= 20",
+    "Sum needs 64-bit."
+  ],
+  "sampleInput": "7 2\n",
+  "sampleOutput": "3 14\n",
+  "hints": [
+    "Iterate sub=mask; repeatedly sub=(sub-1)&mask until reaching 0 — this visits exactly the submasks.",
+    "Check popcount(sub)==k for each; total iterations are 2^{popcount(mask)}."
+  ],
+  "sources": [
+    {
+      "title": "Hacker's Delight, 2nd edition (Warren) — Ch. 2, Ch. 5",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/hacker-s-delight/P200000000672/9780133085013",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "The Art of Computer Programming, Vol. 4A (Knuth) — §7.1 “Zeros and Ones”",
+      "url": "https://www.informit.com/articles/article.aspx?p=3150366",
+      "kind": "canonical textbook (assigned)"
+    }
+  ]
+},
+{
+  "id": "dsa-ex-cov-prefix-function",
+  "unitId": "string-algorithms",
+  "title": "Prefix Function",
+  "difficulty": "Medium",
+  "statement": "Given a nonempty lowercase string s, compute its prefix function: for each position i, pi[i] is the length of the longest proper prefix of s[0..i] that is also a suffix of s[0..i]. Print the pi values separated by spaces, then on a second line print the length of the longest border of the whole string (proper prefix that is also a suffix).",
+  "inputFormat": "First line: string s.",
+  "outputFormat": "First line: pi values separated by spaces. Second line: longest border length.",
+  "constraints": [
+    "1 <= |s| <= 200000",
+    "s consists of lowercase letters."
+  ],
+  "sampleInput": "ababaca\n",
+  "sampleOutput": "0 0 1 2 3 0 1\n1\n",
+  "hints": [
+    "Maintain current match length j; on mismatch fall back via j=pi[j-1] instead of restarting.",
+    "Longest border of s is pi[|s|-1]; proper means shorter than the whole string."
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 32",
+      "url": "https://mitpress.mit.edu/algorithms/",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §5.3",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+      "kind": "canonical textbook (assigned)"
+    },
+    {
+      "title": "Algorithms, 4th edition booksite (Princeton) — Ch. 5 “Strings” overview (§5.3 Substring Search)",
+      "url": "https://algs4.cs.princeton.edu/50strings/",
+      "kind": "university course material (booksite)"
+    }
+  ]
+}
+
 ]
