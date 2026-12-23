@@ -1,5 +1,5 @@
 /**
- * System-design rubric judging content for the 18 PRACTICE prompts in
+ * System-design rubric judging content for the PRACTICE prompts in
  * content.ts. Model answers are original synthesis traceable to the cited
  * vetted sources (canonical textbooks, peer-reviewed papers, RFCs, official
  * docs); Primer solution text is not reproduced and Primer links are not
@@ -537,5 +537,55 @@ SYSTEM_DESIGN_RUBRICS.push(
       s('A comprehensive study of Convergent and Commutative Replicated Data Types (INRIA RR-7506, 2011)', 'https://hal.inria.fr/inria-00555588', 'technical report'),
       RFC6455, ddia('Ch. 9–10'),
     ],
+  },
+)
+SYSTEM_DESIGN_RUBRICS.push(
+  {
+    promptId: "beyond-nearby", totalPoints: 100,
+    criteria: [
+      c("nearby-req", "requirements", 12, "Scopes static vs live entities, radius, ranking, freshness", "Strong: separates static POI search from live-entity proximity (different write profiles), states radius range, ranking inputs beyond distance, and acceptable staleness for each."),
+      c("nearby-est", "estimates", 10, "Estimates places, QPS, update rate, candidate-set size", "Strong: labeled assumptions; queries/sec and (if live) location updates/sec computed separately; candidate filtering cost estimated from cell size vs density."),
+      c("nearby-api", "api", 10, "Defines proximity query API with radius/cursor semantics", "Strong: lat/lng + radius + filters in, ranked results with distance out; pagination that stays stable as locations move; explicit staleness contract."),
+      c("nearby-data-index", "data-model", 14, "Cell index (geohash/H3/S2) with neighbor scan + exact filter", "Strong: containing cell plus all neighbors scanned, candidates filtered by exact distance; resolution chosen per radius; the containing-cell-only bug explicitly avoided."),
+      c("nearby-data-live", "data-model", 8, "Live locations in a TTL geo store, not the primary SQL DB", "Strong: heartbeat updates with expiry so stale entities disappear; static POI data modeled separately as read-heavy."),
+      c("nearby-comp", "components", 14, "Read path cached/replicated; ranking as scoring pass", "Strong: hot cells/regions cached, index replicas for read scale, distance+rating+open-now scoring over candidates, precomputed static attributes."),
+      c("nearby-bottle", "bottlenecks", 12, "Hot cells and boundary fan-out handled", "Strong: dense downtown cells split/replicated; queries near shard boundaries fan out to neighbor shards; location-update storms bounded by heartbeat rate/TTL."),
+      c("nearby-trade-cell", "tradeoffs", 10, "Cell size vs candidate-filtering cost", "Strong: cells much smaller than radius scan many cells; much larger filter many far candidates; hierarchical resolution per query is the answer, with the trade named."),
+      c("nearby-trade-privacy", "tradeoffs", 10, "Location precision vs privacy/scraping", "Strong: coarse location for discovery, exact only where required; rate limits and result caps against location scraping."),
+    ],
+    modelAnswer: {
+      requirements: "Find places/entities within a radius of a point, ranked by distance and product signals. Static POIs and live entities (drivers) are separate subsystems: read-heavy vs write-heavy. Freshness target stated per subsystem as an assumption.",
+      estimates: "Estimate (assumptions stated): 100M places, 50,000 proximity queries/sec at peak; each query scans 9 cells and filters an assumed ~200 candidates by exact distance = 10M distance computations/sec, trivially parallel. Estimate: 1M live entities updating every 5s = 200,000 location writes/sec into the geo store — the write path, not reads, sizes that subsystem.",
+      api: "GET /nearby?lat=&lng=&radius_m=&category=&cursor= → ranked [{id, distance_m, attributes}] with a stated staleness bound; live-entity variant returns coarse positions only.",
+      "data-model": "Places indexed by hierarchical cell (H3/S2) or geohash at multiple resolutions; query picks resolution ≈ radius, scans containing + neighbor cells, filters by exact haversine distance. Live locations in a geo-indexed store keyed by entity with TTL heartbeats; static attributes in the primary store, joined at ranking time or denormalized into the index.",
+      components: "Stateless query tier over sharded/replicated cell index; hot-cell results cached with short TTL; ranking service scores candidates (distance, rating, open-now); location ingestion path writes only to the geo store, never the OLTP database.",
+      bottlenecks: "Hot cells (dense downtown, events) concentrate queries — split cells finer and replicate. Boundary queries fan out across shards. Live-update storms during peak hours; heartbeat coalescing (send only on movement) bounds them.",
+      tradeoffs: "Cell size vs filtering cost; index freshness vs write-path simplicity (async indexing lags); exact location utility vs privacy/scraping risk. Purpose-built geo store vs primary DB: churn belongs in the geo store.",
+    },
+    sources: [s("H3: hexagonal hierarchical geospatial indexing system", "https://github.com/uber/h3", "official project"), s("S2 Geometry library documentation", "https://s2geometry.io/", "official documentation"), s("Geospatial indexing (Redis GEO commands)", "https://redis.io/glossary/geospatial-indexing/", "official documentation")],
+  },
+  {
+    promptId: "beyond-booking", totalPoints: 100,
+    criteria: [
+      c("booking-req", "requirements", 12, "Scopes inventory model, holds, oversell rule, peak shape", "Strong: assigned seats vs GA counts, hold window, explicit never-oversell requirement, on-sale spike named as the sizing event."),
+      c("booking-est", "estimates", 10, "Estimates on-sale spike vs steady state, contention per event", "Strong: labeled assumptions; peak attempts/sec for one hot event vs catalog-wide average; hold-expiry rate estimated."),
+      c("booking-api", "api", 10, "Hold/purchase APIs with idempotency keys and status codes", "Strong: POST hold (idempotency key) → hold token + expiry; POST purchase confirms; 409 for seat taken; safe retry semantics stated."),
+      c("booking-data-state", "data-model", 14, "Seat state machine with atomic transitions", "Strong: available→held→sold/released via conditional update/compare-and-set; check-then-act explicitly rejected; hold expiry races payment through the same transition."),
+      c("booking-data-ledger", "data-model", 8, "Append-only order/payment ledger", "Strong: orders, payments, refunds as immutable records; balances/state derived; reconciliation against PSP settlement."),
+      c("booking-comp", "components", 14, "Saga hold→pay→confirm with idempotent compensations", "Strong: PSP tokenizes cards (minimal PCI scope); webhook dedup; compensations (release/refund) idempotent; held state visible by design."),
+      c("booking-bottle", "bottlenecks", 12, "Hot-event contention shaped, read path scaled separately", "Strong: per-event single-writer/partitioning, virtual waiting room or queue for on-sale spike, seat-map reads cached with stated staleness."),
+      c("booking-trade-consistency", "tradeoffs", 10, "Strong consistency for inventory, eventual for browsing", "Strong: names where CP is mandatory (inventory) vs where AP/staleness is fine (search, seat-map display), and the cost of each."),
+      c("booking-trade-holds", "tradeoffs", 10, "Hold duration vs inventory lockup/fairness", "Strong: long holds let buyers finish payment but lock inventory and invite hoarding; expiry + per-user hold caps balance it."),
+    ],
+    modelAnswer: {
+      requirements: "Sell assigned seats (and/or GA inventory) for events with a payment hold window; overselling is never acceptable; traffic is dominated by on-sale spikes for a few hot events. Browsing/search may be stale; inventory may not.",
+      estimates: "Estimate (assumptions stated): a hot on-sale draws 500,000 purchase attempts in the first minute ≈ 8,300 attempts/sec against one event’s inventory, while catalog-wide steady state is two orders of magnitude lower — design contention handling for the spike, capacity for the average. Estimate: at an assumed 10-minute hold and 20% payment completion, most holds expire unpurchased, so expiry processing is a first-class load.",
+      api: "POST /events/{id}/holds {seatIds} + Idempotency-Key → 201 {holdToken, expiresAt} or 409 seat unavailable; POST /holds/{token}/purchase {paymentToken} + Idempotency-Key → order; GET seat map with an explicit staleness note.",
+      "data-model": "Seat rows with state (available/held/sold), hold owner, and expiry; every transition is a conditional update (UPDATE … WHERE state=available) so exactly one buyer wins. Orders/payments/refunds in an append-only ledger; event inventory partitioned by event so one hot event serializes only against itself.",
+      components: "Booking service owns inventory transitions; payment via PSP (tokenized cards, minimal PCI scope) with idempotency keys and deduped webhooks; saga: hold → pay → confirm, compensations release-hold/refund, all idempotent. Seat-map/search read path from cache/replicas fed by CDC/outbox.",
+      bottlenecks: "One hot event’s row-level contention and the on-sale thundering herd — shaped by a virtual waiting room/queue and per-event partitioning. Hold-expiry sweeps must not lock inventory; expiry is a state transition competing atomically with payment confirmation.",
+      tradeoffs: "Strong consistency (CP) for inventory vs availability during partitions — refuse sales rather than oversell; eventual consistency for browsing. Hold length trades payment completion against inventory lockup and hoarding. Serializable transactions simplify correctness at contention cost; conditional updates scale better per seat.",
+    },
+    sources: [s("Designing Data-Intensive Applications, 2nd edition — Ch. 8", "https://www.oreilly.com/library/view/designing-data-intensive/9781098119058/", "canonical textbook (assigned)"), s("Error handling / idempotent requests (Stripe docs)", "https://docs.stripe.com/api/errors/handling", "official documentation"), s("Sagas (SIGMOD 1987)", "https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf", "peer-reviewed paper")],
   },
 )
