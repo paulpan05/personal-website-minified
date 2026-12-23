@@ -200,7 +200,7 @@ export function LecturePlayer({
         disablePictureInPicture
         onContextMenu={(e) => e.preventDefault()}
         preload="metadata"
-        src={mediaToken ? urlFor(`${tier}.mp4`) : undefined}
+        src={mediaToken ? urlFor(info.video ?? `${tier}.mp4`) : undefined}
         onLoadedMetadata={(e) => {
           e.currentTarget.playbackRate = speed
         }}
@@ -214,7 +214,7 @@ export function LecturePlayer({
         {mediaToken && (
           <track
             kind="captions"
-            src={urlFor(`${tier}.vtt`)}
+            src={urlFor(info.captions ?? `${tier}.vtt`)}
             srcLang="en"
             label="English"
             default
@@ -229,7 +229,7 @@ export function LecturePlayer({
             ? `Progress ${formatLectureTime(progress.positionSec)} / ${formatLectureTime(info.durationSec)} · `
             : ''}
         <a
-          href={urlFor(`${tier}-transcript.md`)}
+          href={urlFor(info.transcript ?? `${tier}-transcript.md`)}
           target="_blank"
           rel="noreferrer"
         >

@@ -89,8 +89,11 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
 - All study content is vetted-source-only (papers/textbooks/university
   materials/RFCs/official docs, cited per unit); exercises are original
   problems. Lecture + library videos (short + deep-dive) live in private
-  R2 (`study-lectures`), manifested in `src/lib/study/lectures.ts` /
-  `library.ts`; SD practice is self-judged against rubrics (no AI
+  R2 (`study-lectures`); video metadata is server-side only — each
+  unit registers a `metadata.json` sidecar in R2 next to its media,
+  aggregated by `GET /api/video-metadata` (`src/lib/study/lectures.ts`
+  holds types/fetch only, `library.ts` family structure only; never
+  commit durations/chapters). SD practice is self-judged against rubrics (no AI
   grading), DSA exercises are server-judged, library has no judged
   practice.
 - Study data lives in the `personal-website` D1 database (binding

@@ -54,7 +54,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 
 	const gone = await request.get(`${baseURL}/study`, { maxRedirects: 0 });
 	expect(gone.status()).toBe(404);
-	for (const route of ["/system-design", "/dsa", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session"]) {
+	for (const route of ["/system-design", "/dsa", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
 		const main = await request.get(`http://127.0.0.1:3100${route}`, {
 			headers: { host: "paulpan.net" },
 			maxRedirects: 0,
@@ -89,6 +89,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 	for (const apiRoute of [
 		"/api/lecture/system-design/ddia-tradeoffs/short.mp4",
 		"/api/library/heaps-priority-queues/cpp/short.mp4",
+		"/api/video-metadata",
 		"/api/judge?exerciseId=whatever",
 	]) {
 		const api = await request.get(`${baseURL}${apiRoute}`);

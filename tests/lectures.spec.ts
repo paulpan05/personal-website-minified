@@ -5,14 +5,14 @@ import {
 	parseRangeHeader,
 } from "../src/lib/study/lecture-logic";
 import {
-	LECTURES,
 	formatLectureTime,
 	lectureFileUrl,
-	lecturesFor,
 } from "../src/lib/study/lectures";
 import { isDraftKind } from "../src/lib/study/draft-logic";
 
-// Lecture hosting: whitelist, Range parsing, manifest shape. Node-only.
+// Lecture hosting: whitelist, Range parsing. Node-only. Video
+// metadata shape/selectors live in video-metadata.spec.ts (metadata
+// is server-side R2 sidecars now, not a repo manifest).
 
 test("lecture key whitelist accepts only the six files", () => {
 	for (const file of [
@@ -71,26 +71,6 @@ test("etag weak comparison", () => {
 	expect(etagMatches("*", '"abc"')).toBe(true);
 	expect(etagMatches('"nope"', '"abc"')).toBe(false);
 	expect(etagMatches(null, '"abc"')).toBe(false);
-});
-
-test("manifest: pilots present, shape sane, unknown unit null", () => {
-	expect(lecturesFor("system-design", "ddia-tradeoffs")?.short?.durationSec).toBe(538);
-	expect(lecturesFor("system-design", "ddia-tradeoffs")?.deep?.durationSec).toBe(948);
-	expect(lecturesFor("dsa", "complexity-amortized")?.short?.durationSec).toBe(535);
-	expect(lecturesFor("dsa", "complexity-amortized")?.deep?.durationSec).toBe(890);
-	expect(lecturesFor("dsa", "no-such-unit")).toBeNull();
-	expect(lecturesFor("system-design", "complexity-amortized")).toBeNull();
-	for (const section of Object.values(LECTURES)) {
-		for (const [unitId, unit] of Object.entries(section)) {
-			expect(unitId).toMatch(/^[a-z0-9][a-z0-9-]*$/);
-			for (const tier of Object.values(unit)) {
-				expect(tier.durationSec).toBeGreaterThan(0);
-				const ats = (tier.chapters ?? []).map((c) => c.atSec);
-				expect(ats).toEqual([...ats].sort((a, b) => a - b));
-				for (const at of ats) expect(at).toBeLessThan(tier.durationSec);
-			}
-		}
-	}
 });
 
 test("lecture urls and time formatting", () => {

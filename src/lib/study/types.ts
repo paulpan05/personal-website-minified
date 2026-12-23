@@ -30,7 +30,8 @@ export interface SourceLink {
 
 /**
  * Lecture-video slot (generated narrated slide lectures, two tiers;
- * manifests in lectures.ts/library.ts). Absent/empty renders an explicit empty state —
+ * metadata is server-side R2 sidecars via /api/video-metadata, see
+ * lectures.ts). Absent/empty renders an explicit empty state —
  * never a placeholder player.
  */
 export interface UnitVideos {
