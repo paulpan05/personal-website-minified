@@ -173,7 +173,7 @@ the path, and streams from R2 with HTTP Range support
 (206/Content-Range for seeking, 416 unsatisfiable), ETag/304, and
 `Cache-Control: public`.
 
-Object key layout (six files per unit):
+Object key layout (six media files + one metadata sidecar per unit):
 
 ```
 lectures/<system-design|dsa>/<unit-id>/short.mp4
@@ -182,19 +182,47 @@ lectures/<system-design|dsa>/<unit-id>/short.vtt          (captions)
 lectures/<system-design|dsa>/<unit-id>/deep.vtt
 lectures/<system-design|dsa>/<unit-id>/short-transcript.md
 lectures/<system-design|dsa>/<unit-id>/deep-transcript.md
+lectures/<system-design|dsa>/<unit-id>/metadata.json      (sidecar)
 ```
 
-Which units have lectures is declared in `src/lib/study/lectures.ts`
-(durations + optional chapters per tier). Adding a unit = upload its
-six files, then add one manifest entry there. Player: tier toggle,
-native `<video>` + captions track, chapter seek list, transcript
-link; position/completed/speed persist per unit+tier via the drafts
-mechanism (`lecture-progress` kind, localStorage + D1).
+Video metadata is **server-side driven, never a committed repo
+artifact**: durations/chapters/sizes live only in each unit's
+`metadata.json` sidecar in R2
+(`{version, kind, section, unitId, title, updatedAt, tiers: {short|deep:
+{durationSec, sizeBytes, chapters, video, captions, transcript,
+updatedAt}}}`; library sidecars carry `kind: "library"` +
+`family`/`language`). `GET|HEAD /api/video-metadata` (public
+signed-out, study-host-guarded, `Cache-Control: public` + weak ETag)
+lists the `lectures/` + `library/` prefixes through the `LECTURES`
+binding, validates every sidecar (identity comes from the R2 key,
+not the body), and serves one aggregate; the player/hub/library
+components fetch it (`src/lib/study/lectures.ts` is types +
+normalization + fetch only, `library.ts` is family structure only).
+A unit with no sidecar is absent from the aggregate and renders the
+explicit empty state — never a placeholder player. Player: tier
+toggle, native `<video>` + captions track, chapter seek list,
+transcript link; position/completed/speed persist per unit+tier via
+the drafts mechanism (`lecture-progress` kind, localStorage + D1).
 
-Upload procedure: bucket `study-lectures` exists (public access
-disabled). Upload each generated unit's files to the keys above via
-the scoped R2 token helper, verify a token-signed Range request returns
-206, then add the `lectures.ts` entries and deploy.
+**Registration step (every generation/regen upload):** after
+uploading a unit's six media files to the keys above via the scoped
+R2 token helper and verifying a token-signed Range request returns
+206, register/refresh its metadata sidecar — no repo commit or
+deploy:
+
+```
+node scripts/backfill-video-metadata.mjs --upload --only <section>/<unit-id>
+node scripts/backfill-video-metadata.mjs --upload --only library/<family>/<language>
+node scripts/backfill-video-metadata.mjs --upload   # full backfill, all units
+```
+
+The script derives the sidecar from the local content tree
+(`~/workspace/lectures/.../meta.json` durations, transcript chapter
+lists, mp4 sizes) and uploads it with the R2 helper; it fails loudly
+if any media file is missing. A refreshed sidecar is visible through
+`/api/video-metadata` within its cache window (about two minutes).
+Skipping registration leaves the previous sidecar (stale durations/
+chapters) or, for a new unit, the empty state.
 
 ## Language library
 
@@ -216,28 +244,35 @@ library/<family-id>/<language>/short.vtt          (captions)
 library/<family-id>/<language>/deep.vtt
 library/<family-id>/<language>/short-transcript.md
 library/<family-id>/<language>/deep-transcript.md
+library/<family-id>/<language>/metadata.json          (sidecar)
 ```
 
 Only ingress: `GET|HEAD /api/library/[family]/[language]/[file]`
 (shared handler with the lecture route — signed-token gated,
 whitelist-validated, Range/ETag/`Cache-Control: public`).
 
-Manifest: `src/lib/study/library.ts` holds hand-maintained family
-metadata (title/blurb/related DSA units for every family) plus a
-generated block of per-language durations/chapters; reference tables
-are bundled in `src/lib/study/library-tables.ts`. Both are generated
-from the content tree (`~/workspace/lectures/library/<family>/
-<language>/{meta.json,*-transcript.md,reference-table.json}`) by:
+Structure vs metadata: `src/lib/study/library.ts` holds only
+hand-maintained family structure (title/blurb/related DSA units);
+per-language video metadata registers server-side via the
+`metadata.json` sidecars above (aggregated by
+`GET /api/video-metadata`, see "Lecture hosting"). Reference tables
+are study content and stay bundled in
+`src/lib/study/library-tables.ts`, generated from the content tree
+(`~/workspace/lectures/library/<family>/<language>/reference-table.json`)
+by:
 
 ```
-node scripts/generate-library-manifest.mjs [contentRoot]
+node scripts/generate-library-tables.mjs [contentRoot]
 ```
 
-Wiring a batch = upload its six files per family×language to the
-keys above, run the generator, commit, deploy. A family×language
-with no generated entry renders the explicit "generating" state —
-never a placeholder player. A generated family missing metadata in
-`library.ts` fails the generator loudly.
+Wiring a batch = upload its six media files per family×language to
+the keys above, register each sidecar
+(`node scripts/backfill-video-metadata.mjs --upload --only
+library/<family>/<language>`), and — only if reference tables
+changed — run the tables generator, commit, deploy. A
+family×language with no sidecar renders the explicit "generating"
+state — never a placeholder player. A generated family missing
+structure in `library.ts` fails the tables generator loudly.
 
 ## Local development
 

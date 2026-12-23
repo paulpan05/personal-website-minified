@@ -13,12 +13,12 @@ import {
   validateWeeklyHours,
 } from '@/lib/study/polish-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
-import { lecturesFor } from '@/lib/study/lectures'
+import { lecturesFor, libraryLecturesFor } from '@/lib/study/lectures'
+import { useVideoMetadata } from '@/lib/study/use-video-metadata'
 import {
   LIBRARY_LANGUAGE_LABELS,
   LIBRARY_LANGUAGES,
   libraryFamiliesForUnit,
-  libraryLecturesFor,
 } from '@/lib/study/library'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import {
@@ -756,7 +756,8 @@ function UnitDetail({
   const note = draft.value.note
   const setNote = (next: string) => draft.setValue({ note: next })
   const save = (patch: Record<string, unknown>) => onSave({ note, ...patch })
-  const lectures = lecturesFor(section, unit.id)
+  const videoMetadata = useVideoMetadata()
+  const lectures = lecturesFor(videoMetadata, section, unit.id)
   return (
     <div className="study-unit-detail" id={`study-unit-detail-${unit.id}`}>
       <p className="study-reading"><strong>Assigned reading:</strong> {unit.reading}</p>
@@ -764,6 +765,8 @@ function UnitDetail({
         <h4>Lecture videos</h4>
         {lectures ? (
           <LecturePlayer section={section} unitId={unit.id} lectures={lectures} />
+        ) : videoMetadata === null ? (
+          <p className="study-video-empty">◐ Loading lecture videos…</p>
         ) : (
           <p className="study-video-empty">
             ◐ Generated narrated lectures (short + deep-dive) for this unit
@@ -792,7 +795,8 @@ function UnitDetail({
                         >
                           {LIBRARY_LANGUAGE_LABELS[language]}
                         </Link>
-                        {libraryLecturesFor(family.id, language)
+                        {videoMetadata === null ||
+                        libraryLecturesFor(videoMetadata, family.id, language)
                           ? ''
                           : ' (generating)'}
                       </span>

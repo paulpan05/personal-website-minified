@@ -1,22 +1,22 @@
 import { expect, test } from "@playwright/test";
 import { parseLibraryKey } from "../src/lib/study/lecture-logic";
 import {
-	LIBRARY_ENTRIES,
 	LIBRARY_FAMILIES,
 	LIBRARY_LANGUAGES,
 	isLibraryLanguage,
 	libraryFamiliesForUnit,
 	libraryFamily,
 	libraryFileUrl,
-	libraryLecturesFor,
 } from "../src/lib/study/library";
 import { LIBRARY_TABLES } from "../src/lib/study/library-tables";
 import { isDraftKind } from "../src/lib/study/draft-logic";
 import { DSA_UNITS } from "../src/lib/dsa/content";
 
-// Language library: API whitelist, manifest integrity, table pairing.
-// Node-only (handler auth/Range shared with lecture route; see
-// lectures.spec.ts for Range/ETag coverage).
+// Language library: API whitelist, family structure, reference
+// tables. Node-only (handler auth/Range shared with lecture route;
+// see lectures.spec.ts). Per-language video metadata is server-side
+// (R2 sidecars via /api/video-metadata; video-metadata.spec.ts) —
+// no repo manifest to assert here.
 
 test("library key whitelist accepts family/language/six files", () => {
 	for (const language of LIBRARY_LANGUAGES) {
@@ -83,35 +83,11 @@ test("families: unique ids, related units exist in DSA curriculum", () => {
 	).toContain("heaps-priority-queues");
 });
 
-test("manifest: wired families present, unknown null, shape sane", () => {
-	for (const language of LIBRARY_LANGUAGES) {
-		const lectures = libraryLecturesFor("heaps-priority-queues", language);
-		expect(lectures?.short?.durationSec, language).toBeGreaterThan(0);
-		expect(lectures?.deep?.durationSec, language).toBeGreaterThan(0);
-	}
-	expect(libraryLecturesFor("hash-maps-sets", "cpp")?.short?.durationSec).toBeGreaterThan(0);
-	expect(libraryLecturesFor("no-such-family", "cpp")).toBeNull();
-	for (const [familyId, byLanguage] of Object.entries(LIBRARY_ENTRIES)) {
+test("reference tables: known families/languages, shape sane", () => {
+	for (const [familyId, byLanguage] of Object.entries(LIBRARY_TABLES)) {
 		expect(libraryFamily(familyId), familyId).not.toBeNull();
-		for (const [language, unit] of Object.entries(byLanguage)) {
-			expect(isLibraryLanguage(language)).toBe(true);
-			for (const tier of Object.values(unit)) {
-				expect(tier.durationSec).toBeGreaterThan(0);
-				const ats = (tier.chapters ?? []).map((c) => c.atSec);
-				expect(ats).toEqual([...ats].sort((a, b) => a - b));
-				for (const at of ats) expect(at).toBeLessThan(tier.durationSec);
-			}
-		}
-	}
-});
-
-test("reference tables pair 1:1 with manifest entries", () => {
-	for (const [familyId, byLanguage] of Object.entries(LIBRARY_ENTRIES)) {
-		for (const language of Object.keys(byLanguage)) {
-			const table =
-				LIBRARY_TABLES[familyId]?.[
-					language as (typeof LIBRARY_LANGUAGES)[number]
-				];
+		for (const [language, table] of Object.entries(byLanguage)) {
+			expect(isLibraryLanguage(language), `${familyId}/${language}`).toBe(true);
 			expect(table, `${familyId}/${language}`).toBeTruthy();
 			expect(table?.entry.imports.length).toBeGreaterThan(0);
 			expect(table?.entry.constructions.length).toBeGreaterThan(0);
@@ -125,16 +101,6 @@ test("reference tables pair 1:1 with manifest entries", () => {
 				expect(row.op.length).toBeGreaterThan(0);
 				expect(row.guarantee.length).toBeGreaterThan(0);
 			}
-		}
-	}
-	for (const [familyId, byLanguage] of Object.entries(LIBRARY_TABLES)) {
-		for (const language of Object.keys(byLanguage)) {
-			expect(
-				LIBRARY_ENTRIES[familyId]?.[
-					language as (typeof LIBRARY_LANGUAGES)[number]
-				],
-				`${familyId}/${language} table without entry`,
-			).toBeTruthy();
 		}
 	}
 });

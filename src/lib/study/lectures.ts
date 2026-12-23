@@ -2,16 +2,34 @@ import type { StudySection } from '@/lib/study/types'
 import type { LectureTier } from '@/lib/study/lecture-logic'
 
 /**
- * Lecture manifest: which units have generated lectures in the private
- * R2 bucket `study-lectures` (keys `lectures/<section>/<unit-id>/<tier>.mp4`
- * plus `.vtt` captions and `-transcript.md`).
+ * Server-side video metadata: types, normalization, selectors, and
+ * the client fetch for GET /api/video-metadata.
  *
- * Adding a unit after generation+upload = one entry here (durations in
- * seconds; chapters optional). Units without an entry render the
- * explicit empty state in the Learn view — never a placeholder player.
- * The generation pipeline's manifest.json is the source for durations
- * and chapters; keep this map in sync when uploading a batch.
- * See docs/study.md (Lecture hosting).
+ * Durations/chapters/sizes are NOT committed to this repo. Each
+ * generated unit registers itself with a sidecar JSON object in the
+ * private R2 bucket `study-lectures`, next to its media:
+ *
+ *   lectures/<section>/<unit-id>/metadata.json
+ *   library/<family>/<language>/metadata.json
+ *
+ *   { "version": 1, "kind": "lecture", "section": "dsa",
+ *     "unitId": "hash-tables", "title": "…", "updatedAt": "…Z",
+ *     "tiers": { "short": { "durationSec": 527, "sizeBytes": …,
+ *       "chapters": [{ "atSec": 0, "title": "…" }],
+ *       "video": "short.mp4", "captions": "short.vtt",
+ *       "transcript": "short-transcript.md", "updatedAt": "…Z" },
+ *                "deep": { … } } }
+ *
+ * Library sidecars use "kind": "library" with "family"/"language"
+ * instead of "section"/"unitId". The API route aggregates every
+ * sidecar server-side (see video-metadata-handler.ts); components
+ * fetch that aggregate via useVideoMetadata(). A unit with no
+ * sidecar (or a tier with no positive duration) is simply absent
+ * from the aggregate and renders the explicit empty state — never
+ * a placeholder player. Registering/refreshing a unit after
+ * generation+upload = upload its metadata.json (see
+ * scripts/backfill-video-metadata.mjs and docs/study.md); no repo
+ * commit or deploy is involved.
  */
 
 export interface LectureChapter {
@@ -21,2006 +39,249 @@ export interface LectureChapter {
 
 export interface LectureTierInfo {
   durationSec: number
+  sizeBytes?: number
   chapters?: LectureChapter[]
+  /** Media file names inside the unit's R2 prefix. */
+  video?: string
+  captions?: string
+  transcript?: string
+  updatedAt?: string
 }
 
 export type UnitLectures = Partial<Record<LectureTier, LectureTierInfo>>
 
-export const LECTURES: Record<StudySection, Record<string, UnitLectures>> = {
-  'system-design': {
-    'ddia-tradeoffs': {
-      short: {
-        durationSec: 538,
-        chapters: [
-          { atSec: 0, title: "Why requirements come first" },
-          { atSec: 47, title: "The order of design" },
-          { atSec: 89, title: "Load parameters" },
-          { atSec: 134, title: "Nonfunctional requirements" },
-          { atSec: 178, title: "Performance vs scalability" },
-          { atSec: 223, title: "Latency vs throughput" },
-          { atSec: 266, title: "Latency percentiles" },
-          { atSec: 309, title: "Fan-out makes the tail common" },
-          { atSec: 353, title: "One budget, three claims" },
-          { atSec: 399, title: "Throughput vs latency: batching" },
-          { atSec: 445, title: "Pitfalls" },
-          { atSec: 485, title: "Recap and next steps" },
-          { atSec: 525, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 948,
-        chapters: [
-          { atSec: 0, title: "Why requirements come first" },
-          { atSec: 56, title: "The order of design" },
-          { atSec: 97, title: "Load parameters" },
-          { atSec: 149, title: "Designing for growth, honestly" },
-          { atSec: 196, title: "Measurable requirements and SLOs" },
-          { atSec: 248, title: "Faults vs failures" },
-          { atSec: 298, title: "Where faults come from" },
-          { atSec: 351, title: "Performance vs scalability" },
-          { atSec: 399, title: "Latency, throughput, and queueing" },
-          { atSec: 446, title: "Latency percentiles" },
-          { atSec: 494, title: "Fan-out arithmetic, worked" },
-          { atSec: 549, title: "Why latency varies" },
-          { atSec: 600, title: "Taming the tail: hedged, tied, canary" },
-          { atSec: 649, title: "Maintainability in three parts" },
-          { atSec: 702, title: "One budget, three claims" },
-          { atSec: 748, title: "Batching mechanics" },
-          { atSec: 796, title: "Decision checklist" },
-          { atSec: 844, title: "Pitfalls" },
-          { atSec: 888, title: "Recap and next steps" },
-          { atSec: 936, title: "Sources" },
-        ],
-      },
-    },
-    'ddia-replication': {
-      short: {
-        durationSec: 556,
-        chapters: [
-          { atSec: 0, title: "Why copy data" },
-          { atSec: 44, title: "Why replicate" },
-          { atSec: 90, title: "Leader-based replication" },
-          { atSec: 132, title: "Replication lag" },
-          { atSec: 181, title: "Synchronous versus asynchronous" },
-          { atSec: 227, title: "Read scaling and its limit" },
-          { atSec: 275, title: "Consistency spectrum" },
-          { atSec: 325, title: "Read-your-writes" },
-          { atSec: 371, title: "Failover" },
-          { atSec: 416, title: "Multi-leader and leaderless" },
-          { atSec: 463, title: "Recap" },
-          { atSec: 516, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 932,
-        chapters: [
-          { atSec: 0, title: "Why copy data" },
-          { atSec: 43, title: "Why replicate" },
-          { atSec: 89, title: "Leader-based replication" },
-          { atSec: 134, title: "Replication lag" },
-          { atSec: 182, title: "Synchronous versus asynchronous" },
-          { atSec: 227, title: "Read scaling and its limit" },
-          { atSec: 275, title: "Consistency spectrum" },
-          { atSec: 326, title: "Read-your-writes" },
-          { atSec: 371, title: "Failover" },
-          { atSec: 419, title: "Multi-leader and leaderless" },
-          { atSec: 468, title: "Monotonic reads" },
-          { atSec: 516, title: "Quorums" },
-          { atSec: 566, title: "Replication log formats" },
-          { atSec: 615, title: "Why lag spikes" },
-          { atSec: 660, title: "Split brain in depth" },
-          { atSec: 704, title: "Replication across regions" },
-          { atSec: 749, title: "Conflict resolution" },
-          { atSec: 799, title: "Choosing a replication design" },
-          { atSec: 843, title: "Recap" },
-          { atSec: 890, title: "Sources" },
-        ],
-      },
-    },
-    'consistent-hashing-depth': {
-      short: {
-        durationSec: 549,
-        chapters: [
-          { atSec: 0, title: "Why split data" },
-          { atSec: 41, title: "Why shard" },
-          { atSec: 88, title: "Hash mod N fails" },
-          { atSec: 133, title: "The hash ring" },
-          { atSec: 177, title: "How much moves" },
-          { atSec: 218, title: "Virtual nodes" },
-          { atSec: 263, title: "Choosing a shard key" },
-          { atSec: 312, title: "Hot partitions" },
-          { atSec: 359, title: "Cross-shard queries" },
-          { atSec: 408, title: "Rebalancing" },
-          { atSec: 458, title: "Recap" },
-          { atSec: 507, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 921,
-        chapters: [
-          { atSec: 0, title: "Why split data" },
-          { atSec: 41, title: "Why shard" },
-          { atSec: 88, title: "Hash mod N fails" },
-          { atSec: 133, title: "The hash ring" },
-          { atSec: 178, title: "How much moves" },
-          { atSec: 220, title: "Virtual nodes" },
-          { atSec: 264, title: "Choosing a shard key" },
-          { atSec: 312, title: "Hot partitions" },
-          { atSec: 356, title: "Cross-shard queries" },
-          { atSec: 403, title: "Rebalancing" },
-          { atSec: 452, title: "Dynamo's design" },
-          { atSec: 500, title: "Bounded loads" },
-          { atSec: 543, title: "Other minimal-movement maps" },
-          { atSec: 588, title: "Range partitioning in depth" },
-          { atSec: 640, title: "Secondary indexes" },
-          { atSec: 688, title: "Skew beyond celebrities" },
-          { atSec: 737, title: "Request routing" },
-          { atSec: 784, title: "Choosing a sharding design" },
-          { atSec: 833, title: "Recap" },
-          { atSec: 881, title: "Sources" },
-        ],
-      },
-    },
-    'ddia-transactions': {
-      short: {
-        durationSec: 592,
-        chapters: [
-          { atSec: 0, title: "Anomalies define levels" },
-          { atSec: 44, title: "ACID unpacked" },
-          { atSec: 91, title: "Why races happen" },
-          { atSec: 135, title: "Read committed" },
-          { atSec: 178, title: "Snapshot isolation" },
-          { atSec: 227, title: "Lost update" },
-          { atSec: 274, title: "Write skew" },
-          { atSec: 320, title: "Phantoms" },
-          { atSec: 365, title: "Anomaly table" },
-          { atSec: 408, title: "Serializable" },
-          { atSec: 454, title: "Distributed transactions" },
-          { atSec: 502, title: "Checklist" },
-          { atSec: 547, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 958,
-        chapters: [
-          { atSec: 0, title: "Anomalies define levels" },
-          { atSec: 44, title: "ACID unpacked" },
-          { atSec: 93, title: "Invariants and races" },
-          { atSec: 142, title: "Dirty reads and writes" },
-          { atSec: 185, title: "Read committed trace" },
-          { atSec: 230, title: "Snapshot isolation and MVCC" },
-          { atSec: 278, title: "Lost update" },
-          { atSec: 327, title: "Write skew" },
-          { atSec: 376, title: "Phantoms" },
-          { atSec: 426, title: "Anomaly table" },
-          { atSec: 474, title: "Serial execution" },
-          { atSec: 523, title: "Two-phase locking" },
-          { atSec: 568, title: "Serializable snapshot isolation" },
-          { atSec: 619, title: "Choosing serializable" },
-          { atSec: 665, title: "Two-phase commit" },
-          { atSec: 709, title: "2PC blocking" },
-          { atSec: 761, title: "Single-node vs cross-shard" },
-          { atSec: 805, title: "Decision procedure" },
-          { atSec: 852, title: "Checklist" },
-          { atSec: 911, title: "Sources" },
-        ],
-      },
-    },
-    'consensus-leader-election': {
-      short: {
-        durationSec: 605,
-        chapters: [
-          { atSec: 0, title: "Agreeing despite failures" },
-          { atSec: 41, title: "The problem" },
-          { atSec: 86, title: "Majority quorum" },
-          { atSec: 134, title: "Raft roles and terms" },
-          { atSec: 181, title: "Log replication" },
-          { atSec: 225, title: "Replication trace" },
-          { atSec: 271, title: "Safety rules" },
-          { atSec: 320, title: "Fencing tokens" },
-          { atSec: 370, title: "Chubby" },
-          { atSec: 421, title: "Spanner" },
-          { atSec: 472, title: "The price" },
-          { atSec: 522, title: "Recap" },
-          { atSec: 572, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 1012,
-        chapters: [
-          { atSec: 0, title: "Roadmap" },
-          { atSec: 43, title: "Problem framing" },
-          { atSec: 97, title: "Quorum intersection" },
-          { atSec: 151, title: "Elections" },
-          { atSec: 199, title: "Terms diagram" },
-          { atSec: 249, title: "Log replication" },
-          { atSec: 303, title: "Commit trace" },
-          { atSec: 354, title: "Leader completeness proof" },
-          { atSec: 405, title: "Commit rule subtlety" },
-          { atSec: 459, title: "Liveness" },
-          { atSec: 511, title: "Reads" },
-          { atSec: 561, title: "Fencing" },
-          { atSec: 613, title: "Chubby design" },
-          { atSec: 667, title: "Spanner design" },
-          { atSec: 721, title: "Membership and snapshots" },
-          { atSec: 775, title: "System comparison" },
-          { atSec: 826, title: "Pitfalls" },
-          { atSec: 869, title: "Decision checklist" },
-          { atSec: 918, title: "Recap" },
-          { atSec: 966, title: "Sources" },
-        ],
-      },
-    },
-    'idempotency': {
-      short: {
-        durationSec: 558,
-        chapters: [
-          { atSec: 0, title: "Why retries duplicate" },
-          { atSec: 48, title: "The timeout ambiguity" },
-          { atSec: 91, title: "What idempotent means" },
-          { atSec: 130, title: "The idempotency key" },
-          { atSec: 172, title: "Retry sequence" },
-          { atSec: 213, title: "Atomic commit" },
-          { atSec: 256, title: "Key reuse rules" },
-          { atSec: 297, title: "The exactly-once illusion" },
-          { atSec: 345, title: "Idempotent consumers" },
-          { atSec: 390, title: "Retention trade-off" },
-          { atSec: 434, title: "Kafka semantics" },
-          { atSec: 481, title: "Recap" },
-          { atSec: 523, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 903,
-        chapters: [
-          { atSec: 0, title: "Why retries duplicate" },
-          { atSec: 47, title: "The timeout ambiguity" },
-          { atSec: 88, title: "What idempotent means" },
-          { atSec: 134, title: "The idempotency key" },
-          { atSec: 178, title: "Retry sequence" },
-          { atSec: 218, title: "Atomic commit" },
-          { atSec: 269, title: "Crash-point trace" },
-          { atSec: 314, title: "Concurrent duplicates" },
-          { atSec: 359, title: "In-progress records" },
-          { atSec: 405, title: "Key reuse rules" },
-          { atSec: 452, title: "Choosing keys" },
-          { atSec: 501, title: "The exactly-once illusion" },
-          { atSec: 549, title: "Idempotent consumers" },
-          { atSec: 595, title: "Consumer pseudocode" },
-          { atSec: 639, title: "Retention trade-off" },
-          { atSec: 683, title: "Kafka semantics" },
-          { atSec: 733, title: "Failure catalogue" },
-          { atSec: 778, title: "Decision checklist" },
-          { atSec: 818, title: "Recap" },
-          { atSec: 863, title: "Sources" },
-        ],
-      },
-    },
-    'stream-processing': {
-      short: {
-        durationSec: 586,
-        chapters: [
-          { atSec: 0, title: "Why streams differ" },
-          { atSec: 47, title: "Unbounded data" },
-          { atSec: 92, title: "Two clocks" },
-          { atSec: 134, title: "Windows" },
-          { atSec: 179, title: "Watermarks" },
-          { atSec: 224, title: "Worked trace" },
-          { atSec: 266, title: "Late data policy" },
-          { atSec: 315, title: "Queues vs logs" },
-          { atSec: 360, title: "Back pressure" },
-          { atSec: 411, title: "Stateful processing" },
-          { atSec: 458, title: "Exactly-once boundary" },
-          { atSec: 505, title: "Recap" },
-          { atSec: 550, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 925,
-        chapters: [
-          { atSec: 0, title: "Why streams differ" },
-          { atSec: 47, title: "Unbounded data" },
-          { atSec: 95, title: "Two clocks" },
-          { atSec: 144, title: "Windows" },
-          { atSec: 187, title: "Window arithmetic" },
-          { atSec: 230, title: "Watermarks" },
-          { atSec: 277, title: "Worked trace" },
-          { atSec: 318, title: "Late data policy" },
-          { atSec: 367, title: "Queues vs logs" },
-          { atSec: 413, title: "Back pressure" },
-          { atSec: 463, title: "Stream joins and changelogs" },
-          { atSec: 508, title: "Ordering and keys" },
-          { atSec: 557, title: "Stateful processing" },
-          { atSec: 602, title: "Watermark pseudocode" },
-          { atSec: 644, title: "Exactly-once boundary" },
-          { atSec: 693, title: "Failure catalogue" },
-          { atSec: 744, title: "Batch and stream unified" },
-          { atSec: 793, title: "Decision checklist" },
-          { atSec: 838, title: "Recap" },
-          { atSec: 882, title: "Sources" },
-        ],
-      },
-    },
-    'caching': {
-      short: {
-        durationSec: 544,
-        chapters: [
-          { atSec: 0, title: "Caching" },
-          { atSec: 42, title: "Cache as derived data" },
-          { atSec: 79, title: "Cache-aside" },
-          { atSec: 126, title: "Write patterns" },
-          { atSec: 168, title: "Freshness model" },
-          { atSec: 210, title: "Hit rate arithmetic" },
-          { atSec: 250, title: "Freshness versus hits" },
-          { atSec: 295, title: "Stampede" },
-          { atSec: 341, title: "Stampede defenses" },
-          { atSec: 391, title: "Invalidation" },
-          { atSec: 440, title: "Pitfalls" },
-          { atSec: 481, title: "Recap" },
-          { atSec: 517, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 874,
-        chapters: [
-          { atSec: 0, title: "Caching" },
-          { atSec: 53, title: "Derived data, deeper" },
-          { atSec: 103, title: "Cache-aside" },
-          { atSec: 146, title: "Write patterns" },
-          { atSec: 186, title: "Delete-on-write race" },
-          { atSec: 240, title: "Freshness model" },
-          { atSec: 285, title: "Hit rate arithmetic" },
-          { atSec: 330, title: "Eviction" },
-          { atSec: 385, title: "Stampede" },
-          { atSec: 429, title: "Defenses compared" },
-          { atSec: 476, title: "Negative caching" },
-          { atSec: 523, title: "Multi-layer caches" },
-          { atSec: 568, title: "Cold start and warming" },
-          { atSec: 613, title: "Hot keys" },
-          { atSec: 664, title: "Trade-off summary" },
-          { atSec: 709, title: "Pitfalls" },
-          { atSec: 748, title: "Decision flow" },
-          { atSec: 790, title: "Decision checklist" },
-          { atSec: 836, title: "Sources" },
-        ],
-      },
-    },
-    'edge-delivery': {
-      short: {
-        durationSec: 540,
-        chapters: [
-          { atSec: 0, title: "Edge and traffic" },
-          { atSec: 47, title: "The request path" },
-          { atSec: 88, title: "DNS records" },
-          { atSec: 127, title: "DNS TTL" },
-          { atSec: 168, title: "CDN request path" },
-          { atSec: 209, title: "Push versus pull" },
-          { atSec: 249, title: "Layer 4 versus 7" },
-          { atSec: 291, title: "Balancing algorithms" },
-          { atSec: 337, title: "Sticky sessions" },
-          { atSec: 379, title: "Reverse proxy" },
-          { atSec: 423, title: "Balancer availability" },
-          { atSec: 466, title: "Recap" },
-          { atSec: 508, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 898,
-        chapters: [
-          { atSec: 0, title: "Edge and traffic" },
-          { atSec: 52, title: "DNS as a system" },
-          { atSec: 108, title: "Records in practice" },
-          { atSec: 150, title: "TTL strategy" },
-          { atSec: 197, title: "CDN request path" },
-          { atSec: 238, title: "Freshness and revalidation" },
-          { atSec: 284, title: "Push versus pull" },
-          { atSec: 324, title: "Layer 4 versus 7" },
-          { atSec: 368, title: "Maglev" },
-          { atSec: 420, title: "Algorithms and health" },
-          { atSec: 470, title: "Sticky sessions" },
-          { atSec: 515, title: "Reverse proxy" },
-          { atSec: 560, title: "Balancer availability" },
-          { atSec: 602, title: "DNS versus anycast" },
-          { atSec: 644, title: "Cold edge failure" },
-          { atSec: 688, title: "Seeing the path" },
-          { atSec: 739, title: "Trade-off summary" },
-          { atSec: 777, title: "Pitfalls" },
-          { atSec: 816, title: "Decision checklist" },
-          { atSec: 860, title: "Sources" },
-        ],
-      },
-    },
-    'rate-limiting': {
-      short: {
-        durationSec: 510,
-        chapters: [
-          { atSec: 0, title: "Rate limiting" },
-          { atSec: 43, title: "Why limit" },
-          { atSec: 88, title: "Token bucket" },
-          { atSec: 131, title: "Token bucket trace" },
-          { atSec: 174, title: "Leaky bucket" },
-          { atSec: 216, title: "Fixed window flaw" },
-          { atSec: 256, title: "Sliding window" },
-          { atSec: 301, title: "The 429 response" },
-          { atSec: 349, title: "Where counting happens" },
-          { atSec: 392, title: "Fail open or closed" },
-          { atSec: 439, title: "Recap" },
-          { atSec: 482, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 904,
-        chapters: [
-          { atSec: 0, title: "Rate limiting" },
-          { atSec: 35, title: "Why limit" },
-          { atSec: 81, title: "Token bucket parameters" },
-          { atSec: 127, title: "Token bucket trace" },
-          { atSec: 169, title: "Bucket implementation" },
-          { atSec: 213, title: "Leaky versus token" },
-          { atSec: 262, title: "Windows compared" },
-          { atSec: 308, title: "Sliding counter arithmetic" },
-          { atSec: 353, title: "Refusal contract" },
-          { atSec: 404, title: "Retry-After arithmetic" },
-          { atSec: 446, title: "Hierarchical limits" },
-          { atSec: 493, title: "Counting placement" },
-          { atSec: 541, title: "Atomicity" },
-          { atSec: 588, title: "Failure mode" },
-          { atSec: 638, title: "Quotas versus limits" },
-          { atSec: 689, title: "Client behavior" },
-          { atSec: 736, title: "Limiting and shedding" },
-          { atSec: 784, title: "Pitfalls" },
-          { atSec: 827, title: "Decision checklist" },
-          { atSec: 877, title: "Sources" },
-        ],
-      },
-    },
-    'search-indexing': {
-      short: {
-        durationSec: 522,
-        chapters: [
-          { atSec: 0, title: "Search indexing" },
-          { atSec: 42, title: "Why an index" },
-          { atSec: 83, title: "Analysis" },
-          { atSec: 131, title: "Inverted index" },
-          { atSec: 176, title: "Query trace" },
-          { atSec: 222, title: "BM25" },
-          { atSec: 267, title: "Derived and rebuildable" },
-          { atSec: 313, title: "Freshness trade" },
-          { atSec: 362, title: "Shards" },
-          { atSec: 408, title: "Pitfalls" },
-          { atSec: 454, title: "Recap" },
-          { atSec: 498, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 935,
-        chapters: [
-          { atSec: 0, title: "Search indexing" },
-          { atSec: 39, title: "Analysis deeper" },
-          { atSec: 91, title: "Inverted index" },
-          { atSec: 145, title: "Query execution trace" },
-          { atSec: 195, title: "Term frequency saturation" },
-          { atSec: 246, title: "Inverse document frequency" },
-          { atSec: 293, title: "Length normalization" },
-          { atSec: 340, title: "Derived index architecture" },
-          { atSec: 386, title: "Freshness edges" },
-          { atSec: 432, title: "Sharding mechanics" },
-          { atSec: 475, title: "Shard statistics and relevance" },
-          { atSec: 523, title: "Choosing shard count" },
-          { atSec: 573, title: "Relevance debugging" },
-          { atSec: 619, title: "Evaluating relevance" },
-          { atSec: 667, title: "Trade-off summary" },
-          { atSec: 716, title: "Pitfalls" },
-          { atSec: 765, title: "Phrase and proximity" },
-          { atSec: 813, title: "Filters versus queries" },
-          { atSec: 858, title: "Decision checklist" },
-          { atSec: 906, title: "Sources" },
-        ],
-      },
-    },
-    'observability-slos': {
-      short: {
-        durationSec: 558,
-        chapters: [
-          { atSec: 0, title: "Observability and SLOs" },
-          { atSec: 40, title: "Three signals" },
-          { atSec: 85, title: "SLI, SLO, budget" },
-          { atSec: 129, title: "Choosing an SLI" },
-          { atSec: 172, title: "The arithmetic of nines" },
-          { atSec: 219, title: "Error budget as policy" },
-          { atSec: 266, title: "Burn rate alerting" },
-          { atSec: 311, title: "Symptoms, not causes" },
-          { atSec: 354, title: "Cardinality" },
-          { atSec: 400, title: "Composing availability" },
-          { atSec: 448, title: "Failover shapes" },
-          { atSec: 491, title: "Recap" },
-          { atSec: 532, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 872,
-        chapters: [
-          { atSec: 0, title: "Observability and SLOs" },
-          { atSec: 39, title: "Three signals" },
-          { atSec: 84, title: "SLI, SLO, budget" },
-          { atSec: 129, title: "Choosing an SLI" },
-          { atSec: 173, title: "The arithmetic of nines" },
-          { atSec: 220, title: "Error budget as policy" },
-          { atSec: 267, title: "Burn rate alerting" },
-          { atSec: 312, title: "Symptoms, not causes" },
-          { atSec: 357, title: "Golden signals" },
-          { atSec: 402, title: "Multi-window alerts" },
-          { atSec: 447, title: "SLI as code" },
-          { atSec: 492, title: "Budget policy" },
-          { atSec: 536, title: "Choosing the target" },
-          { atSec: 578, title: "Trace anatomy" },
-          { atSec: 622, title: "Pitfalls" },
-          { atSec: 668, title: "Cardinality" },
-          { atSec: 713, title: "Composing availability" },
-          { atSec: 763, title: "Failover shapes" },
-          { atSec: 806, title: "Recap" },
-          { atSec: 848, title: "Sources" },
-        ],
-      },
-    },
-    'capacity-estimation': {
-      short: {
-        durationSec: 560,
-        chapters: [
-          { atSec: 0, title: "Capacity estimation" },
-          { atSec: 38, title: "Why estimate" },
-          { atSec: 81, title: "Powers of two" },
-          { atSec: 121, title: "Seconds conversions" },
-          { atSec: 164, title: "Daily totals to QPS" },
-          { atSec: 211, title: "Peak vs average" },
-          { atSec: 257, title: "Storage sizing" },
-          { atSec: 307, title: "Bandwidth" },
-          { atSec: 355, title: "Read/write mix" },
-          { atSec: 399, title: "Concurrency from latency" },
-          { atSec: 444, title: "Tail latency and fan-out" },
-          { atSec: 489, title: "Recap" },
-          { atSec: 533, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 860,
-        chapters: [
-          { atSec: 0, title: "Capacity estimation" },
-          { atSec: 38, title: "Why estimate" },
-          { atSec: 79, title: "Powers of two" },
-          { atSec: 121, title: "Seconds conversions" },
-          { atSec: 163, title: "Daily totals to QPS" },
-          { atSec: 211, title: "Peak vs average" },
-          { atSec: 255, title: "Storage sizing" },
-          { atSec: 304, title: "Bandwidth" },
-          { atSec: 351, title: "Estimator as code" },
-          { atSec: 390, title: "Sensitivity" },
-          { atSec: 430, title: "Queueing near saturation" },
-          { atSec: 476, title: "Growth and headroom" },
-          { atSec: 516, title: "Pitfalls" },
-          { atSec: 557, title: "End to end" },
-          { atSec: 603, title: "What the estimate decides" },
-          { atSec: 649, title: "Read/write mix" },
-          { atSec: 693, title: "Concurrency from latency" },
-          { atSec: 740, title: "Tail latency and fan-out" },
-          { atSec: 785, title: "Recap" },
-          { atSec: 830, title: "Sources" },
-        ],
-      },
-    },
-    'ddia-data-models': {
-      short: {
-        durationSec: 570,
-        chapters: [
-          { atSec: 0, title: "Data models" },
-          { atSec: 37, title: "Access patterns first" },
-          { atSec: 84, title: "Relational model" },
-          { atSec: 130, title: "Document model" },
-          { atSec: 176, title: "One-to-many, many-to-many" },
-          { atSec: 226, title: "Graph model" },
-          { atSec: 274, title: "Normalization vs denormalization" },
-          { atSec: 321, title: "Schema-on-read vs write" },
-          { atSec: 370, title: "NoSQL families" },
-          { atSec: 416, title: "Query languages" },
-          { atSec: 462, title: "Decision rule" },
-          { atSec: 505, title: "Recap" },
-          { atSec: 547, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 896,
-        chapters: [
-          { atSec: 0, title: "Data models" },
-          { atSec: 38, title: "Access patterns first" },
-          { atSec: 85, title: "Relational model" },
-          { atSec: 130, title: "Document model" },
-          { atSec: 175, title: "One-to-many, many-to-many" },
-          { atSec: 225, title: "Graph model" },
-          { atSec: 273, title: "Normalization vs denormalization" },
-          { atSec: 320, title: "Schema-on-read vs write" },
-          { atSec: 370, title: "Impedance mismatch" },
-          { atSec: 417, title: "IDs vs human values" },
-          { atSec: 467, title: "MapReduce querying" },
-          { atSec: 511, title: "Graph query languages" },
-          { atSec: 558, title: "Schema evolution" },
-          { atSec: 605, title: "Query-shape trace" },
-          { atSec: 648, title: "Pitfalls" },
-          { atSec: 692, title: "NoSQL families" },
-          { atSec: 741, title: "Query languages" },
-          { atSec: 786, title: "Decision rule" },
-          { atSec: 830, title: "Recap" },
-          { atSec: 872, title: "Sources" },
-        ],
-      },
-    },
-    'ddia-storage': {
-      short: {
-        durationSec: 565,
-        chapters: [
-          { atSec: 0, title: "Storage engines" },
-          { atSec: 39, title: "Hash indexes" },
-          { atSec: 84, title: "SSTables and memtables" },
-          { atSec: 129, title: "LSM put and get" },
-          { atSec: 173, title: "B-trees" },
-          { atSec: 217, title: "Two write paths" },
-          { atSec: 260, title: "Three amplifications" },
-          { atSec: 310, title: "Bloom filters and compaction debt" },
-          { atSec: 354, title: "Bigtable" },
-          { atSec: 403, title: "Google File System" },
-          { atSec: 450, title: "Choosing an engine" },
-          { atSec: 494, title: "Recap" },
-          { atSec: 537, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 893,
-        chapters: [
-          { atSec: 0, title: "Storage engines" },
-          { atSec: 38, title: "Hash indexes" },
-          { atSec: 82, title: "SSTables and memtables" },
-          { atSec: 127, title: "LSM put and get" },
-          { atSec: 173, title: "B-trees" },
-          { atSec: 217, title: "Two write paths" },
-          { atSec: 261, title: "Three amplifications" },
-          { atSec: 313, title: "Bloom filters and compaction debt" },
-          { atSec: 358, title: "B-tree fanout arithmetic" },
-          { atSec: 401, title: "Compaction strategies" },
-          { atSec: 452, title: "Secondary indexes" },
-          { atSec: 498, title: "Column-oriented storage" },
-          { atSec: 544, title: "Write-ahead logs" },
-          { atSec: 589, title: "Amplification arithmetic" },
-          { atSec: 638, title: "Pitfalls" },
-          { atSec: 684, title: "Bigtable" },
-          { atSec: 730, title: "Google File System" },
-          { atSec: 778, title: "Choosing an engine" },
-          { atSec: 823, title: "Recap" },
-          { atSec: 865, title: "Sources" },
-        ],
-      },
-    },
-    'ddia-encoding-apis': {
-      short: {
-        durationSec: 552,
-        chapters: [
-          { atSec: 0, title: "Why encoding is a contract" },
-          { atSec: 50, title: "Two directions of compatibility" },
-          { atSec: 88, title: "Choosing an encoding" },
-          { atSec: 134, title: "Safe schema changes" },
-          { atSec: 175, title: "How compatibility breaks" },
-          { atSec: 217, title: "Where encodings flow" },
-          { atSec: 258, title: "REST and HTTP semantics" },
-          { atSec: 302, title: "RPC and its illusion" },
-          { atSec: 347, title: "REST versus RPC" },
-          { atSec: 388, title: "Service discovery" },
-          { atSec: 427, title: "Microservice boundaries" },
-          { atSec: 468, title: "Recap" },
-          { atSec: 514, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 908,
-        chapters: [
-          { atSec: 0, title: "Why encoding is a contract" },
-          { atSec: 41, title: "Two directions of compatibility" },
-          { atSec: 79, title: "Anatomy of a rolling upgrade" },
-          { atSec: 121, title: "Choosing an encoding" },
-          { atSec: 168, title: "Adding a field, carefully" },
-          { atSec: 210, title: "Removing and renaming" },
-          { atSec: 251, title: "Enums and unknown values" },
-          { atSec: 292, title: "Semantic compatibility" },
-          { atSec: 336, title: "Where encodings flow" },
-          { atSec: 379, title: "HTTP semantics in depth" },
-          { atSec: 430, title: "Where REST strains" },
-          { atSec: 476, title: "RPC and its illusion" },
-          { atSec: 522, title: "REST versus RPC" },
-          { atSec: 568, title: "Service discovery in depth" },
-          { atSec: 611, title: "Microservice boundaries" },
-          { atSec: 655, title: "Versioning strategies" },
-          { atSec: 694, title: "Testing compatibility" },
-          { atSec: 734, title: "Defaults, null, and absence" },
-          { atSec: 776, title: "Pitfalls" },
-          { atSec: 816, title: "Decision checklist" },
-          { atSec: 860, title: "Sources" },
-        ],
-      },
-    },
-    'ddia-distributed-faults': {
-      short: {
-        durationSec: 543,
-        chapters: [
-          { atSec: 0, title: "Partial failure changes everything" },
-          { atSec: 44, title: "Partial failure" },
-          { atSec: 85, title: "Unreliable networks" },
-          { atSec: 129, title: "Timeouts" },
-          { atSec: 169, title: "Clocks lie" },
-          { atSec: 209, title: "Monotonic versus wall clocks" },
-          { atSec: 250, title: "Logical clocks and ordering" },
-          { atSec: 292, title: "CAP, stated precisely" },
-          { atSec: 333, title: "Why CA is not an option" },
-          { atSec: 383, title: "CP or AP by workload" },
-          { atSec: 424, title: "Process pauses" },
-          { atSec: 464, title: "Recap" },
-          { atSec: 510, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 908,
-        chapters: [
-          { atSec: 0, title: "Partial failure changes everything" },
-          { atSec: 54, title: "System models" },
-          { atSec: 100, title: "Partial failure" },
-          { atSec: 140, title: "Failure detectors" },
-          { atSec: 185, title: "Timeouts as policy" },
-          { atSec: 226, title: "Network realities" },
-          { atSec: 271, title: "Wall clocks and synchronization" },
-          { atSec: 317, title: "Monotonic versus wall clocks" },
-          { atSec: 360, title: "Logical and vector clocks" },
-          { atSec: 401, title: "Total order and its price" },
-          { atSec: 443, title: "CAP, precisely" },
-          { atSec: 492, title: "CAP misreadings" },
-          { atSec: 538, title: "The knowledge problem" },
-          { atSec: 579, title: "Pauses, leases, and fencing" },
-          { atSec: 622, title: "Byzantine faults: scope check" },
-          { atSec: 664, title: "Designing under ambiguity" },
-          { atSec: 709, title: "Retries and duplicate delivery" },
-          { atSec: 758, title: "Pitfalls" },
-          { atSec: 796, title: "Decision checklist" },
-          { atSec: 864, title: "Sources" },
-        ],
-      },
-    },
-    'distributed-transactions': {
-      short: {
-        durationSec: 553,
-        chapters: [
-          { atSec: 0, title: "The problem" },
-          { atSec: 51, title: "The problem" },
-          { atSec: 91, title: "Two-phase commit" },
-          { atSec: 134, title: "Sagas" },
-          { atSec: 175, title: "Choosing" },
-          { atSec: 219, title: "Dual write" },
-          { atSec: 260, title: "Outbox" },
-          { atSec: 304, title: "CDC" },
-          { atSec: 345, title: "Choosing" },
-          { atSec: 388, title: "Compensations" },
-          { atSec: 430, title: "Pitfalls" },
-          { atSec: 472, title: "Recap" },
-          { atSec: 516, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 1004,
-        chapters: [
-          { atSec: 0, title: "The problem" },
-          { atSec: 42, title: "The problem" },
-          { atSec: 93, title: "Two-phase commit" },
-          { atSec: 144, title: "Two-phase commit" },
-          { atSec: 198, title: "Sagas" },
-          { atSec: 248, title: "Sagas" },
-          { atSec: 299, title: "Compensations" },
-          { atSec: 350, title: "Sagas" },
-          { atSec: 400, title: "Dual write" },
-          { atSec: 445, title: "Outbox" },
-          { atSec: 497, title: "Outbox" },
-          { atSec: 547, title: "CDC" },
-          { atSec: 600, title: "Choosing" },
-          { atSec: 647, title: "Delivery semantics" },
-          { atSec: 697, title: "Choosing" },
-          { atSec: 750, title: "Pitfalls" },
-          { atSec: 800, title: "Saga step design" },
-          { atSec: 841, title: "Outbox operations" },
-          { atSec: 883, title: "CDC bootstrap" },
-          { atSec: 925, title: "Recap" },
-          { atSec: 967, title: "Sources" },
-        ],
-      },
-    },
-    'ddia-batch': {
-      short: {
-        durationSec: 527,
-        chapters: [
-          { atSec: 0, title: "Derived data" },
-          { atSec: 47, title: "Derived data" },
-          { atSec: 88, title: "Batch vs online" },
-          { atSec: 129, title: "Immutable inputs" },
-          { atSec: 170, title: "MapReduce" },
-          { atSec: 210, title: "MapReduce" },
-          { atSec: 252, title: "Joins" },
-          { atSec: 292, title: "Skew and stragglers" },
-          { atSec: 334, title: "Storage substrate" },
-          { atSec: 376, title: "Recompute vs incremental" },
-          { atSec: 419, title: "Pitfalls" },
-          { atSec: 457, title: "Recap" },
-          { atSec: 492, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 1010,
-        chapters: [
-          { atSec: 0, title: "Derived data" },
-          { atSec: 43, title: "Derived data" },
-          { atSec: 98, title: "Design philosophy" },
-          { atSec: 151, title: "Immutable inputs" },
-          { atSec: 200, title: "MapReduce" },
-          { atSec: 251, title: "MapReduce" },
-          { atSec: 299, title: "Sorting" },
-          { atSec: 348, title: "Failure and retries" },
-          { atSec: 400, title: "Skew and stragglers" },
-          { atSec: 450, title: "Joins" },
-          { atSec: 499, title: "Skew and stragglers" },
-          { atSec: 544, title: "Storage substrate" },
-          { atSec: 600, title: "Materialized views" },
-          { atSec: 648, title: "Recompute vs incremental" },
-          { atSec: 698, title: "Freshness" },
-          { atSec: 750, title: "Pitfalls" },
-          { atSec: 799, title: "Workflows" },
-          { atSec: 844, title: "Dataflow engines" },
-          { atSec: 887, title: "Backfills" },
-          { atSec: 928, title: "Recap" },
-          { atSec: 971, title: "Sources" },
-        ],
-      },
-    },
-    'geospatial': {
-      short: {
-        durationSec: 520,
-        chapters: [
-          { atSec: 0, title: "Proximity is an indexing problem" },
-          { atSec: 48, title: "The query shape" },
-          { atSec: 93, title: "The border bug" },
-          { atSec: 139, title: "Cell size" },
-          { atSec: 185, title: "H3 and S2" },
-          { atSec: 231, title: "Static versus live" },
-          { atSec: 277, title: "Aggregation" },
-          { atSec: 323, title: "Nearest neighbors" },
-          { atSec: 363, title: "Where the index lives" },
-          { atSec: 408, title: "Pitfalls" },
-          { atSec: 453, title: "Recap" },
-          { atSec: 496, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 865,
-        chapters: [
-          { atSec: 0, title: "Proximity is an indexing problem" },
-          { atSec: 48, title: "The query shape" },
-          { atSec: 95, title: "The border bug" },
-          { atSec: 139, title: "Beyond 3×3" },
-          { atSec: 188, title: "Cell size" },
-          { atSec: 235, title: "Candidate estimate" },
-          { atSec: 282, title: "H3 and S2" },
-          { atSec: 330, title: "Why hexagons" },
-          { atSec: 385, title: "Region covering" },
-          { atSec: 432, title: "Static versus live" },
-          { atSec: 478, title: "Live location design" },
-          { atSec: 524, title: "Aggregation" },
-          { atSec: 572, title: "Nearest neighbors" },
-          { atSec: 613, title: "Partitioning by cell" },
-          { atSec: 661, title: "Pitfalls" },
-          { atSec: 706, title: "Edge geography" },
-          { atSec: 752, title: "Decision checklist" },
-          { atSec: 799, title: "Recap" },
-          { atSec: 839, title: "Sources" },
-        ],
-      },
-    },
-    'cost-migration': {
-      short: {
-        durationSec: 516,
-        chapters: [
-          { atSec: 0, title: "Cost and migration" },
-          { atSec: 37, title: "Cost drivers" },
-          { atSec: 79, title: "Bytes crossing boundaries" },
-          { atSec: 122, title: "Cache absorption arithmetic" },
-          { atSec: 164, title: "Strangler fig" },
-          { atSec: 204, title: "Migration phases" },
-          { atSec: 247, title: "Big-bang vs incremental" },
-          { atSec: 292, title: "Expand-contract" },
-          { atSec: 332, title: "Capacity and cost" },
-          { atSec: 376, title: "Pitfalls" },
-          { atSec: 420, title: "When incremental wins" },
-          { atSec: 463, title: "Recap" },
-          { atSec: 503, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 854,
-        chapters: [
-          { atSec: 0, title: "Cost and migration" },
-          { atSec: 37, title: "Cost drivers" },
-          { atSec: 80, title: "Unit economics" },
-          { atSec: 124, title: "Bytes crossing boundaries" },
-          { atSec: 169, title: "Replication storage" },
-          { atSec: 214, title: "Cache absorption arithmetic" },
-          { atSec: 254, title: "Hit-rate sensitivity" },
-          { atSec: 295, title: "Strangler fig" },
-          { atSec: 334, title: "Facade responsibilities" },
-          { atSec: 374, title: "Migration phases" },
-          { atSec: 418, title: "Backfill and reconciliation" },
-          { atSec: 462, title: "Dual-write discipline" },
-          { atSec: 504, title: "Expand-contract" },
-          { atSec: 546, title: "Provisioning gap" },
-          { atSec: 588, title: "Capacity and cost" },
-          { atSec: 630, title: "Big-bang vs incremental" },
-          { atSec: 675, title: "Pitfalls" },
-          { atSec: 720, title: "Slice lifecycle" },
-          { atSec: 758, title: "Exit criteria" },
-          { atSec: 797, title: "Recap" },
-          { atSec: 841, title: "Sources" },
-        ],
-      },
-    },
-    'multi-region-failover': {
-      short: {
-        durationSec: 537,
-        chapters: [
-          { atSec: 0, title: "Two numbers dictate the architecture" },
-          { atSec: 42, title: "RPO and RTO" },
-          { atSec: 77, title: "Async implies lag RPO" },
-          { atSec: 126, title: "Sync pays distance" },
-          { atSec: 174, title: "Active-passive vs active-active" },
-          { atSec: 223, title: "Write conflicts" },
-          { atSec: 270, title: "The failover event" },
-          { atSec: 319, title: "DR strategies" },
-          { atSec: 371, title: "Pitfalls" },
-          { atSec: 419, title: "The Spanner answer" },
-          { atSec: 468, title: "Recap" },
-          { atSec: 512, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 926,
-        chapters: [
-          { atSec: 0, title: "Two numbers dictate the architecture" },
-          { atSec: 42, title: "RPO and RTO" },
-          { atSec: 77, title: "Setting budgets" },
-          { atSec: 125, title: "Async implies lag RPO" },
-          { atSec: 174, title: "Lag is a distribution" },
-          { atSec: 221, title: "Sync pays distance" },
-          { atSec: 270, title: "The partition choice" },
-          { atSec: 316, title: "Active-passive vs active-active" },
-          { atSec: 362, title: "Write conflicts" },
-          { atSec: 410, title: "CRDTs in depth" },
-          { atSec: 463, title: "Home regions" },
-          { atSec: 511, title: "The failover event" },
-          { atSec: 561, title: "RTO decomposition" },
-          { atSec: 611, title: "DR strategies" },
-          { atSec: 661, title: "Rehearsal" },
-          { atSec: 710, title: "The Spanner answer" },
-          { atSec: 757, title: "Pitfalls" },
-          { atSec: 804, title: "Decision checklist" },
-          { atSec: 855, title: "Recap" },
-          { atSec: 902, title: "Sources" },
-        ],
-      },
-    },
-    'security-basics': {
-      short: {
-        durationSec: 529,
-        chapters: [
-          { atSec: 0, title: "Security essentials" },
-          { atSec: 41, title: "Threat model" },
-          { atSec: 83, title: "AuthN and AuthZ" },
-          { atSec: 126, title: "Two questions" },
-          { atSec: 168, title: "What TLS gives" },
-          { atSec: 215, title: "Password storage" },
-          { atSec: 263, title: "Injection" },
-          { atSec: 309, title: "Browser attacks" },
-          { atSec: 354, title: "Defense layers" },
-          { atSec: 394, title: "Build vs buy" },
-          { atSec: 438, title: "Pitfalls" },
-          { atSec: 477, title: "Recap" },
-          { atSec: 516, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 903,
-        chapters: [
-          { atSec: 0, title: "Security essentials" },
-          { atSec: 40, title: "Threat model" },
-          { atSec: 83, title: "Threat table" },
-          { atSec: 127, title: "AuthN and AuthZ" },
-          { atSec: 169, title: "Two questions" },
-          { atSec: 211, title: "What TLS gives" },
-          { atSec: 257, title: "TLS handshake" },
-          { atSec: 304, title: "Password storage" },
-          { atSec: 352, title: "Why salt and slowness" },
-          { atSec: 399, title: "Object-level authorization" },
-          { atSec: 447, title: "Injection" },
-          { atSec: 493, title: "Browser attacks" },
-          { atSec: 540, title: "CSRF traced" },
-          { atSec: 585, title: "Defense in depth" },
-          { atSec: 628, title: "Least privilege and audit" },
-          { atSec: 673, title: "Controls vs friction" },
-          { atSec: 722, title: "Build vs buy" },
-          { atSec: 766, title: "Pitfalls" },
-          { atSec: 806, title: "When it leaks anyway" },
-          { atSec: 847, title: "Recap" },
-          { atSec: 891, title: "Sources" },
-        ],
-      },
-    },
-  },
-  'dsa': {
-    'complexity-amortized': {
-      short: {
-        durationSec: 535,
-        chapters: [
-          { atSec: 0, title: "Why bounds come first" },
-          { atSec: 47, title: "Why we bound growth" },
-          { atSec: 86, title: "Growth shapes" },
-          { atSec: 126, title: "O, Ω, Θ" },
-          { atSec: 169, title: "Notation is not the case" },
-          { atSec: 211, title: "What n measures" },
-          { atSec: 250, title: "Amortized is not average-case" },
-          { atSec: 289, title: "The doubling array" },
-          { atSec: 330, title: "The geometric series" },
-          { atSec: 380, title: "Pitfalls" },
-          { atSec: 420, title: "When amortized misleads" },
-          { atSec: 463, title: "Recap and next steps" },
-          { atSec: 502, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 890,
-        chapters: [
-          { atSec: 0, title: "Why bounds come first" },
-          { atSec: 45, title: "Why we bound growth" },
-          { atSec: 85, title: "Growth shapes" },
-          { atSec: 129, title: "The formal definitions" },
-          { atSec: 182, title: "O, Ω, Θ in practice" },
-          { atSec: 221, title: "Notation is not the case" },
-          { atSec: 261, title: "What n measures" },
-          { atSec: 301, title: "Constants and lower-order terms" },
-          { atSec: 358, title: "Amortized is not average-case" },
-          { atSec: 403, title: "The doubling array" },
-          { atSec: 438, title: "Method 1: aggregate" },
-          { atSec: 480, title: "Method 2: accounting" },
-          { atSec: 525, title: "Method 3: potential" },
-          { atSec: 593, title: "Three methods, one bound" },
-          { atSec: 633, title: "Contraction and thrashing" },
-          { atSec: 698, title: "When amortized misleads" },
-          { atSec: 742, title: "Pitfalls" },
-          { atSec: 784, title: "Decision checklist" },
-          { atSec: 819, title: "Recap and next steps" },
-          { atSec: 861, title: "Sources" },
-        ],
-      },
-    },
-    'arrays-strings': {
-      short: {
-        durationSec: 544,
-        chapters: [
-          { atSec: 0, title: "Why contiguity matters" },
-          { atSec: 46, title: "Contiguous storage" },
-          { atSec: 87, title: "The cost table" },
-          { atSec: 124, title: "Half-open intervals" },
-          { atSec: 166, title: "Two pointers, traced" },
-          { atSec: 209, title: "Sliding window, traced" },
-          { atSec: 250, title: "Prefix sums" },
-          { atSec: 295, title: "Preprocessing trade-off" },
-          { atSec: 335, title: "Dynamic arrays" },
-          { atSec: 373, title: "Strings and concatenation" },
-          { atSec: 416, title: "Pitfalls" },
-          { atSec: 460, title: "Recap" },
-          { atSec: 508, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 913,
-        chapters: [
-          { atSec: 0, title: "Why contiguity matters" },
-          { atSec: 52, title: "Contiguous storage" },
-          { atSec: 95, title: "Address arithmetic" },
-          { atSec: 139, title: "The cost table" },
-          { atSec: 177, title: "Insertion shifts the tail" },
-          { atSec: 218, title: "Half-open intervals" },
-          { atSec: 262, title: "The two-pointer invariant" },
-          { atSec: 306, title: "Two pointers, traced" },
-          { atSec: 350, title: "Why the scans are linear" },
-          { atSec: 396, title: "Sliding window, traced" },
-          { atSec: 439, title: "Variable windows" },
-          { atSec: 485, title: "Prefix sums" },
-          { atSec: 529, title: "Prefix counts" },
-          { atSec: 575, title: "Sorting as preprocessing" },
-          { atSec: 623, title: "Dynamic arrays" },
-          { atSec: 661, title: "Strings and concatenation" },
-          { atSec: 702, title: "The quadratic sum" },
-          { atSec: 750, title: "Pitfalls" },
-          { atSec: 795, title: "Decision checklist" },
-          { atSec: 833, title: "Recap" },
-          { atSec: 879, title: "Sources" },
-        ],
-      },
-    },
-    'linked-lists': {
-      short: {
-        durationSec: 526,
-        chapters: [
-          { atSec: 0, title: "Pointers instead of positions" },
-          { atSec: 42, title: "Anatomy of a node" },
-          { atSec: 80, title: "Head operations" },
-          { atSec: 119, title: "Splice after a known node" },
-          { atSec: 155, title: "Dummy head" },
-          { atSec: 202, title: "Reversal, traced" },
-          { atSec: 247, title: "Slow and fast pointers" },
-          { atSec: 288, title: "Singly vs doubly" },
-          { atSec: 332, title: "Linked list vs array" },
-          { atSec: 373, title: "Keeping a tail reference" },
-          { atSec: 408, title: "Pitfalls" },
-          { atSec: 454, title: "Recap" },
-          { atSec: 495, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 908,
-        chapters: [
-          { atSec: 0, title: "Pointers instead of positions" },
-          { atSec: 48, title: "Anatomy of a node" },
-          { atSec: 86, title: "Head operations" },
-          { atSec: 125, title: "Splice after a known node" },
-          { atSec: 162, title: "Charging for the search" },
-          { atSec: 210, title: "Dummy head" },
-          { atSec: 253, title: "Deletion needs a predecessor" },
-          { atSec: 297, title: "Sentinel pattern in code" },
-          { atSec: 339, title: "Reversal, traced" },
-          { atSec: 386, title: "Reversal in code" },
-          { atSec: 432, title: "Slow and fast pointers" },
-          { atSec: 474, title: "Midpoint, traced" },
-          { atSec: 517, title: "Cycle detection" },
-          { atSec: 564, title: "Singly vs doubly" },
-          { atSec: 607, title: "Allocation and locality" },
-          { atSec: 656, title: "Partitioning safely" },
-          { atSec: 702, title: "Linked list vs array" },
-          { atSec: 742, title: "Decision checklist" },
-          { atSec: 787, title: "Pitfalls" },
-          { atSec: 833, title: "Recap" },
-          { atSec: 876, title: "Sources" },
-        ],
-      },
-    },
-    'hash-tables': {
-      short: {
-        durationSec: 528,
-        chapters: [
-          { atSec: 0, title: "Expected constant time, honestly" },
-          { atSec: 43, title: "Key to bucket" },
-          { atSec: 76, title: "Chaining" },
-          { atSec: 116, title: "Load factor" },
-          { atSec: 158, title: "Open addressing" },
-          { atSec: 199, title: "Deletion and tombstones" },
-          { atSec: 244, title: "Resizing and rehashing" },
-          { atSec: 292, title: "Hash function quality" },
-          { atSec: 335, title: "No order maintained" },
-          { atSec: 367, title: "Worst case" },
-          { atSec: 408, title: "Pitfalls" },
-          { atSec: 449, title: "Recap" },
-          { atSec: 495, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 956,
-        chapters: [
-          { atSec: 0, title: "Expected constant time, honestly" },
-          { atSec: 50, title: "Direct addressing" },
-          { atSec: 101, title: "Key to bucket" },
-          { atSec: 134, title: "Hash function constructions" },
-          { atSec: 187, title: "Chaining" },
-          { atSec: 227, title: "Expected search, derived" },
-          { atSec: 278, title: "Alpha in numbers" },
-          { atSec: 323, title: "Open addressing" },
-          { atSec: 364, title: "Probe sequences" },
-          { atSec: 414, title: "Clustering and fullness" },
-          { atSec: 469, title: "Deletion and tombstones" },
-          { atSec: 517, title: "Deletion compared" },
-          { atSec: 566, title: "Resizing and rehashing" },
-          { atSec: 615, title: "Resize accounting" },
-          { atSec: 665, title: "Universal hashing" },
-          { atSec: 712, title: "Frequency counting, traced" },
-          { atSec: 761, title: "No order maintained" },
-          { atSec: 792, title: "Decision checklist" },
-          { atSec: 837, title: "Pitfalls" },
-          { atSec: 878, title: "Recap" },
-          { atSec: 924, title: "Sources" },
-        ],
-      },
-    },
-    'stacks-queues': {
-      short: {
-        durationSec: 532,
-        chapters: [
-          { atSec: 0, title: "Discipline before implementation" },
-          { atSec: 39, title: "Two disciplines" },
-          { atSec: 79, title: "Stack operations, traced" },
-          { atSec: 120, title: "Queue operations, traced" },
-          { atSec: 161, title: "Choosing a backing" },
-          { atSec: 203, title: "Circular buffer" },
-          { atSec: 245, title: "Monotonic stack idea" },
-          { atSec: 285, title: "Next-greater, traced" },
-          { atSec: 330, title: "Why monotonic scans are linear" },
-          { atSec: 369, title: "Queue from two stacks" },
-          { atSec: 412, title: "Pitfalls" },
-          { atSec: 458, title: "Recap" },
-          { atSec: 502, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 936,
-        chapters: [
-          { atSec: 0, title: "Discipline before implementation" },
-          { atSec: 54, title: "Two disciplines" },
-          { atSec: 90, title: "Stack operations, traced" },
-          { atSec: 134, title: "Queue operations, traced" },
-          { atSec: 174, title: "Array stack in code" },
-          { atSec: 224, title: "Linked backing, both ends" },
-          { atSec: 268, title: "Choosing a backing" },
-          { atSec: 313, title: "Circular buffer" },
-          { atSec: 356, title: "Full versus empty" },
-          { atSec: 408, title: "Monotonic stack idea" },
-          { atSec: 446, title: "Next-greater, traced" },
-          { atSec: 492, title: "Why monotonic scans are linear" },
-          { atSec: 531, title: "Monotonic deque window" },
-          { atSec: 582, title: "Queue from two stacks" },
-          { atSec: 626, title: "Two-stack amortized proof" },
-          { atSec: 676, title: "Order shapes the algorithm" },
-          { atSec: 724, title: "Empty-structure contract" },
-          { atSec: 771, title: "Decision checklist" },
-          { atSec: 810, title: "Pitfalls" },
-          { atSec: 856, title: "Recap" },
-          { atSec: 902, title: "Sources" },
-        ],
-      },
-    },
-    'trees-bst': {
-      short: {
-        durationSec: 544,
-        chapters: [
-          { atSec: 0, title: "Why order matters" },
-          { atSec: 45, title: "The invariant" },
-          { atSec: 85, title: "Cost is height" },
-          { atSec: 129, title: "The degenerate case" },
-          { atSec: 175, title: "Insert" },
-          { atSec: 223, title: "Traversals" },
-          { atSec: 267, title: "Traversal trace" },
-          { atSec: 311, title: "Delete" },
-          { atSec: 357, title: "Validation pitfall" },
-          { atSec: 402, title: "BST versus hash table" },
-          { atSec: 449, title: "Recap" },
-          { atSec: 500, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 854,
-        chapters: [
-          { atSec: 0, title: "Why order matters" },
-          { atSec: 43, title: "The invariant" },
-          { atSec: 86, title: "Cost is height" },
-          { atSec: 131, title: "The degenerate case" },
-          { atSec: 174, title: "Insert" },
-          { atSec: 217, title: "Traversals" },
-          { atSec: 262, title: "Traversal trace" },
-          { atSec: 307, title: "Delete" },
-          { atSec: 353, title: "Validation pitfall" },
-          { atSec: 398, title: "BST versus hash table" },
-          { atSec: 445, title: "Range queries" },
-          { atSec: 489, title: "Augmentation" },
-          { atSec: 536, title: "Recursion versus iteration" },
-          { atSec: 580, title: "Height conventions" },
-          { atSec: 628, title: "Randomized insertion" },
-          { atSec: 677, title: "Building by insertion" },
-          { atSec: 722, title: "When a plain BST is enough" },
-          { atSec: 761, title: "Recap" },
-          { atSec: 811, title: "Sources" },
-        ],
-      },
-    },
-    'heaps-priority-queues': {
-      short: {
-        durationSec: 516,
-        chapters: [
-          { atSec: 0, title: "Why partial order wins" },
-          { atSec: 46, title: "The invariant" },
-          { atSec: 88, title: "Array embedding" },
-          { atSec: 130, title: "Insert and swim" },
-          { atSec: 173, title: "Extract and sink" },
-          { atSec: 216, title: "Swim and sink in code" },
-          { atSec: 262, title: "Building a heap" },
-          { atSec: 305, title: "Top-k selection" },
-          { atSec: 344, title: "Heap versus sorted array" },
-          { atSec: 385, title: "Pitfalls" },
-          { atSec: 428, title: "Recap" },
-          { atSec: 474, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 877,
-        chapters: [
-          { atSec: 0, title: "Why partial order wins" },
-          { atSec: 45, title: "The invariant" },
-          { atSec: 86, title: "Array embedding" },
-          { atSec: 133, title: "Insert and swim" },
-          { atSec: 176, title: "Extract and sink" },
-          { atSec: 219, title: "Swim and sink in code" },
-          { atSec: 265, title: "Building a heap" },
-          { atSec: 306, title: "Top-k selection" },
-          { atSec: 346, title: "Heap versus sorted array" },
-          { atSec: 386, title: "Pitfalls" },
-          { atSec: 429, title: "Decrease-key and handles" },
-          { atSec: 479, title: "Lazy deletion" },
-          { atSec: 523, title: "Heapsort" },
-          { atSec: 567, title: "Merging and meldable heaps" },
-          { atSec: 613, title: "d-ary heaps" },
-          { atSec: 656, title: "Heaps on streams" },
-          { atSec: 701, title: "Why sink and swim are correct" },
-          { atSec: 747, title: "Choosing a priority queue" },
-          { atSec: 790, title: "Recap" },
-          { atSec: 835, title: "Sources" },
-        ],
-      },
-    },
-    'binary-search': {
-      short: {
-        durationSec: 540,
-        chapters: [
-          { atSec: 0, title: "Invariant first" },
-          { atSec: 38, title: "The invariant" },
-          { atSec: 79, title: "Interval trace" },
-          { atSec: 122, title: "Code" },
-          { atSec: 164, title: "Lower and upper" },
-          { atSec: 206, title: "Searching on the answer" },
-          { atSec: 247, title: "Answer trace" },
-          { atSec: 294, title: "Structured arrays" },
-          { atSec: 335, title: "Order vs hashing" },
-          { atSec: 372, title: "Pitfalls" },
-          { atSec: 413, title: "Complexity" },
-          { atSec: 456, title: "Checklist" },
-          { atSec: 499, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 902,
-        chapters: [
-          { atSec: 0, title: "Invariant first" },
-          { atSec: 45, title: "The invariant" },
-          { atSec: 92, title: "Termination" },
-          { atSec: 136, title: "Interval trace" },
-          { atSec: 178, title: "Code" },
-          { atSec: 223, title: "Variants table" },
-          { atSec: 266, title: "Boundary cases" },
-          { atSec: 313, title: "Searching on the answer" },
-          { atSec: 356, title: "Answer trace" },
-          { atSec: 400, title: "Pricing the checker" },
-          { atSec: 449, title: "Non-monotone traps" },
-          { atSec: 496, title: "Rotated arrays" },
-          { atSec: 540, title: "Rank and order" },
-          { atSec: 584, title: "Hash vs order" },
-          { atSec: 631, title: "Iterative vs recursive" },
-          { atSec: 676, title: "Overflow" },
-          { atSec: 721, title: "Testing the invariant" },
-          { atSec: 769, title: "Complexity recap" },
-          { atSec: 816, title: "Checklist" },
-          { atSec: 862, title: "Sources" },
-        ],
-      },
-    },
-    'sorting': {
-      short: {
-        durationSec: 536,
-        chapters: [
-          { atSec: 0, title: "Why sort" },
-          { atSec: 42, title: "Why sort first" },
-          { atSec: 83, title: "Lower bound" },
-          { atSec: 125, title: "Mergesort" },
-          { atSec: 164, title: "Quicksort" },
-          { atSec: 203, title: "Merge vs quick" },
-          { atSec: 244, title: "Heapsort and k" },
-          { atSec: 285, title: "Stability" },
-          { atSec: 326, title: "Counting and radix" },
-          { atSec: 371, title: "Sort then scan" },
-          { atSec: 415, title: "Pitfalls" },
-          { atSec: 457, title: "Checklist" },
-          { atSec: 497, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 888,
-        chapters: [
-          { atSec: 0, title: "Why sort" },
-          { atSec: 41, title: "Elementary sorts" },
-          { atSec: 85, title: "Lower bound" },
-          { atSec: 129, title: "Mergesort recurrence" },
-          { atSec: 173, title: "Merge trace" },
-          { atSec: 219, title: "Partition trace" },
-          { atSec: 263, title: "Quicksort worst case" },
-          { atSec: 307, title: "Randomized analysis" },
-          { atSec: 354, title: "Duplicates" },
-          { atSec: 401, title: "Merge vs quick" },
-          { atSec: 450, title: "Stability composed" },
-          { atSec: 500, title: "Counting sort" },
-          { atSec: 540, title: "Radix sort" },
-          { atSec: 583, title: "Full sort vs k" },
-          { atSec: 625, title: "Sort then scan" },
-          { atSec: 670, title: "Comparator contract" },
-          { atSec: 718, title: "Memory and locality" },
-          { atSec: 765, title: "Decision table" },
-          { atSec: 807, title: "Checklist" },
-          { atSec: 847, title: "Sources" },
-        ],
-      },
-    },
-    'graphs-traversal': {
-      short: {
-        durationSec: 570,
-        chapters: [
-          { atSec: 0, title: "Frontiers" },
-          { atSec: 44, title: "Representations" },
-          { atSec: 87, title: "BFS layers" },
-          { atSec: 132, title: "BFS frontier trace" },
-          { atSec: 176, title: "BFS code" },
-          { atSec: 219, title: "DFS and finish times" },
-          { atSec: 260, title: "DFS trace" },
-          { atSec: 304, title: "Topological order" },
-          { atSec: 348, title: "Kahn trace" },
-          { atSec: 396, title: "Grids as graphs" },
-          { atSec: 439, title: "Pitfalls" },
-          { atSec: 486, title: "Checklist" },
-          { atSec: 528, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 897,
-        chapters: [
-          { atSec: 0, title: "Frontiers" },
-          { atSec: 44, title: "Representations" },
-          { atSec: 92, title: "BFS layers" },
-          { atSec: 133, title: "BFS frontier trace" },
-          { atSec: 177, title: "BFS correctness" },
-          { atSec: 221, title: "Components and bipartite" },
-          { atSec: 270, title: "DFS intervals" },
-          { atSec: 312, title: "DFS trace" },
-          { atSec: 358, title: "Edge classification" },
-          { atSec: 403, title: "Topological sort by DFS" },
-          { atSec: 447, title: "Kahn trace" },
-          { atSec: 493, title: "Two topo sorts" },
-          { atSec: 539, title: "Iterative DFS" },
-          { atSec: 587, title: "Implicit graphs" },
-          { atSec: 631, title: "BFS vs DFS" },
-          { atSec: 676, title: "Frontier memory" },
-          { atSec: 720, title: "Pitfalls" },
-          { atSec: 766, title: "Complexity recap" },
-          { atSec: 810, title: "Checklist" },
-          { atSec: 852, title: "Sources" },
-        ],
-      },
-    },
-    'shortest-paths': {
-      short: {
-        durationSec: 561,
-        chapters: [
-          { atSec: 0, title: "The relaxation idea" },
-          { atSec: 34, title: "The problem" },
-          { atSec: 78, title: "Relaxation" },
-          { atSec: 122, title: "Dijkstra" },
-          { atSec: 164, title: "Dijkstra trace" },
-          { atSec: 207, title: "Negative edges" },
-          { atSec: 249, title: "Bellman-Ford" },
-          { atSec: 296, title: "DAG shortest paths" },
-          { atSec: 341, title: "All pairs" },
-          { atSec: 386, title: "Choosing" },
-          { atSec: 428, title: "Pitfalls" },
-          { atSec: 476, title: "Recap" },
-          { atSec: 519, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 968,
-        chapters: [
-          { atSec: 0, title: "Roadmap" },
-          { atSec: 39, title: "Optimal substructure" },
-          { atSec: 93, title: "Relaxation properties" },
-          { atSec: 142, title: "Running example" },
-          { atSec: 191, title: "Dijkstra invariant" },
-          { atSec: 245, title: "Dijkstra trace" },
-          { atSec: 289, title: "Heap mechanics" },
-          { atSec: 339, title: "Negative counterexample" },
-          { atSec: 388, title: "Bellman-Ford derivation" },
-          { atSec: 437, title: "Negative cycles" },
-          { atSec: 487, title: "DAG derivation" },
-          { atSec: 537, title: "0-1 BFS" },
-          { atSec: 583, title: "Floyd-Warshall" },
-          { atSec: 630, title: "Johnson reweighting" },
-          { atSec: 680, title: "Complexity comparison" },
-          { atSec: 726, title: "Pitfalls" },
-          { atSec: 781, title: "Reconstruction" },
-          { atSec: 830, title: "Decision checklist" },
-          { atSec: 876, title: "Recap" },
-          { atSec: 924, title: "Sources" },
-        ],
-      },
-    },
-    'minimum-spanning-trees': {
-      short: {
-        durationSec: 552,
-        chapters: [
-          { atSec: 0, title: "The cut property" },
-          { atSec: 34, title: "The problem" },
-          { atSec: 80, title: "Cut property" },
-          { atSec: 118, title: "Kruskal" },
-          { atSec: 154, title: "Kruskal trace" },
-          { atSec: 203, title: "Prim" },
-          { atSec: 249, title: "Prim trace" },
-          { atSec: 277, title: "Kruskal vs Prim" },
-          { atSec: 321, title: "Not shortest paths" },
-          { atSec: 370, title: "Properties" },
-          { atSec: 422, title: "Pitfalls" },
-          { atSec: 470, title: "Recap" },
-          { atSec: 511, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 984,
-        chapters: [
-          { atSec: 0, title: "Roadmap" },
-          { atSec: 39, title: "Generic MST" },
-          { atSec: 86, title: "Cut property proof" },
-          { atSec: 131, title: "Cycle property" },
-          { atSec: 181, title: "Running example" },
-          { atSec: 233, title: "Kruskal analysis" },
-          { atSec: 286, title: "Kruskal trace" },
-          { atSec: 339, title: "Prim analysis" },
-          { atSec: 390, title: "Lazy vs eager" },
-          { atSec: 439, title: "Dense Prim" },
-          { atSec: 488, title: "Minimax property" },
-          { atSec: 538, title: "Ties and uniqueness" },
-          { atSec: 595, title: "Disconnected input" },
-          { atSec: 641, title: "Not shortest paths" },
-          { atSec: 690, title: "Directed trap" },
-          { atSec: 744, title: "Comparison table" },
-          { atSec: 793, title: "Verification" },
-          { atSec: 845, title: "Decision checklist" },
-          { atSec: 891, title: "Recap" },
-          { atSec: 937, title: "Sources" },
-        ],
-      },
-    },
-    'union-find': {
-      short: {
-        durationSec: 579,
-        chapters: [
-          { atSec: 0, title: "Dynamic connectivity" },
-          { atSec: 37, title: "The problem" },
-          { atSec: 90, title: "Forest representation" },
-          { atSec: 131, title: "Union by rank" },
-          { atSec: 178, title: "Path compression" },
-          { atSec: 224, title: "Worked trace" },
-          { atSec: 270, title: "Implementation" },
-          { atSec: 317, title: "The alpha bound" },
-          { atSec: 367, title: "Kruskal connection" },
-          { atSec: 416, title: "Limits" },
-          { atSec: 456, title: "Pitfalls" },
-          { atSec: 499, title: "Recap" },
-          { atSec: 543, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 914,
-        chapters: [
-          { atSec: 0, title: "Roadmap" },
-          { atSec: 40, title: "Quick-find fails" },
-          { atSec: 86, title: "Quick-union fails" },
-          { atSec: 133, title: "Weighted union proof" },
-          { atSec: 183, title: "Compression variants" },
-          { atSec: 231, title: "Worked trace" },
-          { atSec: 279, title: "Alpha bound" },
-          { atSec: 329, title: "Implementation" },
-          { atSec: 379, title: "Kruskal in detail" },
-          { atSec: 430, title: "Percolation" },
-          { atSec: 478, title: "Deletions boundary" },
-          { atSec: 535, title: "Extensions" },
-          { atSec: 586, title: "Pitfalls" },
-          { atSec: 632, title: "Variant comparison" },
-          { atSec: 681, title: "Persistence note" },
-          { atSec: 730, title: "Testing" },
-          { atSec: 783, title: "Decision checklist" },
-          { atSec: 826, title: "Recap" },
-          { atSec: 871, title: "Sources" },
-        ],
-      },
-    },
-    'dynamic-programming': {
-      short: {
-        durationSec: 566,
-        chapters: [
-          { atSec: 0, title: "Why DP exists" },
-          { atSec: 51, title: "Two properties" },
-          { atSec: 95, title: "Overlap made visible" },
-          { atSec: 138, title: "The DP recipe" },
-          { atSec: 184, title: "Knapsack state" },
-          { atSec: 231, title: "Filling the table" },
-          { atSec: 273, title: "Bottom-up code" },
-          { atSec: 315, title: "Top-down vs bottom-up" },
-          { atSec: 359, title: "Rolling arrays" },
-          { atSec: 402, title: "Reconstructing the solution" },
-          { atSec: 445, title: "Pseudo-polynomial" },
-          { atSec: 490, title: "Recap" },
-          { atSec: 532, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 901,
-        chapters: [
-          { atSec: 0, title: "Why DP exists" },
-          { atSec: 53, title: "Two properties" },
-          { atSec: 97, title: "Overlap made visible" },
-          { atSec: 143, title: "The DP recipe" },
-          { atSec: 192, title: "State as sufficient statistic" },
-          { atSec: 235, title: "Knapsack state" },
-          { atSec: 280, title: "Filling the table" },
-          { atSec: 324, title: "Bottom-up code" },
-          { atSec: 367, title: "Top-down vs bottom-up" },
-          { atSec: 412, title: "Rolling arrays" },
-          { atSec: 454, title: "Reconstructing the solution" },
-          { atSec: 498, title: "Two-sequence DP" },
-          { atSec: 547, title: "Interval DP" },
-          { atSec: 593, title: "Pseudo-polynomial" },
-          { atSec: 640, title: "Rod cutting" },
-          { atSec: 687, title: "Failure catalogue" },
-          { atSec: 733, title: "DP vs greedy" },
-          { atSec: 778, title: "Decision checklist" },
-          { atSec: 824, title: "Recap" },
-          { atSec: 869, title: "Sources" },
-        ],
-      },
-    },
-    'greedy': {
-      short: {
-        durationSec: 563,
-        chapters: [
-          { atSec: 0, title: "Why greedy needs proof" },
-          { atSec: 44, title: "What greedy means" },
-          { atSec: 88, title: "Interval scheduling" },
-          { atSec: 130, title: "Earliest-finish trace" },
-          { atSec: 177, title: "Intervals drawn" },
-          { atSec: 222, title: "Exchange argument" },
-          { atSec: 271, title: "Wrong keys fail" },
-          { atSec: 310, title: "The algorithm" },
-          { atSec: 353, title: "Weights break greedy" },
-          { atSec: 397, title: "Huffman coding" },
-          { atSec: 447, title: "Spanning trees" },
-          { atSec: 491, title: "Recap" },
-          { atSec: 535, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 921,
-        chapters: [
-          { atSec: 0, title: "Why greedy needs proof" },
-          { atSec: 51, title: "What greedy means" },
-          { atSec: 98, title: "Interval scheduling" },
-          { atSec: 143, title: "Earliest-finish trace" },
-          { atSec: 186, title: "Intervals drawn" },
-          { atSec: 234, title: "Exchange argument" },
-          { atSec: 279, title: "Staying-ahead proof" },
-          { atSec: 327, title: "Wrong keys fail" },
-          { atSec: 375, title: "The algorithm" },
-          { atSec: 421, title: "Weights break greedy" },
-          { atSec: 468, title: "Coin systems" },
-          { atSec: 513, title: "Fractional vs 0/1 knapsack" },
-          { atSec: 561, title: "Huffman coding" },
-          { atSec: 610, title: "Spanning trees" },
-          { atSec: 654, title: "Matroids" },
-          { atSec: 705, title: "Failure catalogue" },
-          { atSec: 752, title: "Greedy vs DP" },
-          { atSec: 800, title: "Decision checklist" },
-          { atSec: 845, title: "Recap" },
-          { atSec: 887, title: "Sources" },
-        ],
-      },
-    },
-    'balanced-trees': {
-      short: {
-        durationSec: 506,
-        chapters: [
-          { atSec: 0, title: "Why balance is a guarantee" },
-          { atSec: 41, title: "The problem: degenerate trees" },
-          { atSec: 81, title: "Red-black invariants" },
-          { atSec: 118, title: "Why height is logarithmic" },
-          { atSec: 157, title: "Rotations" },
-          { atSec: 197, title: "Rotation trace" },
-          { atSec: 235, title: "Insertion fix-up cases" },
-          { atSec: 274, title: "AVL versus red-black" },
-          { atSec: 313, title: "Left-leaning red-black" },
-          { atSec: 350, title: "B-trees" },
-          { atSec: 388, title: "B-tree splits" },
-          { atSec: 423, title: "Recap" },
-          { atSec: 469, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 863,
-        chapters: [
-          { atSec: 0, title: "Why balance is a guarantee" },
-          { atSec: 41, title: "The problem: degenerate trees" },
-          { atSec: 83, title: "Red-black invariants" },
-          { atSec: 122, title: "Deriving the height bound" },
-          { atSec: 170, title: "Rotations" },
-          { atSec: 213, title: "Rotation in code" },
-          { atSec: 251, title: "Insertion trace" },
-          { atSec: 294, title: "The zigzag case" },
-          { atSec: 335, title: "The red-uncle cascade" },
-          { atSec: 377, title: "Deletion, at invariant level" },
-          { atSec: 420, title: "AVL versus red-black" },
-          { atSec: 459, title: "Left-leaning red-black and 2-3 trees" },
-          { atSec: 504, title: "B-tree occupancy rules" },
-          { atSec: 547, title: "Fan-out arithmetic" },
-          { atSec: 589, title: "Splits, merges, and growth" },
-          { atSec: 627, title: "Choosing among balanced trees" },
-          { atSec: 668, title: "Augmenting balanced trees" },
-          { atSec: 711, title: "Pitfalls" },
-          { atSec: 754, title: "Decision checklist" },
-          { atSec: 814, title: "Sources" },
-        ],
-      },
-    },
-    'tries': {
-      short: {
-        durationSec: 523,
-        chapters: [
-          { atSec: 0, title: "Walking the key" },
-          { atSec: 40, title: "Trie structure" },
-          { atSec: 79, title: "Insert and search" },
-          { atSec: 116, title: "Cost model" },
-          { atSec: 156, title: "R-way tries" },
-          { atSec: 197, title: "Ternary search tries" },
-          { atSec: 238, title: "Prefix operations" },
-          { atSec: 279, title: "Wildcard and pattern search" },
-          { atSec: 321, title: "Trie versus alternatives" },
-          { atSec: 364, title: "Memory arithmetic" },
-          { atSec: 408, title: "Pitfalls" },
-          { atSec: 449, title: "Recap" },
-          { atSec: 496, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 872,
-        chapters: [
-          { atSec: 0, title: "Walking the key" },
-          { atSec: 47, title: "Trie structure" },
-          { atSec: 86, title: "Insert and search" },
-          { atSec: 124, title: "Cost model in depth" },
-          { atSec: 170, title: "R-way tries in depth" },
-          { atSec: 211, title: "Ternary search tries in depth" },
-          { atSec: 250, title: "Hash-map and sorted children" },
-          { atSec: 294, title: "Prefix operations in depth" },
-          { atSec: 339, title: "Augmentation: counts and ranking" },
-          { atSec: 383, title: "Wildcard and approximate matching" },
-          { atSec: 424, title: "Deletion with pruning" },
-          { atSec: 465, title: "Memory engineering" },
-          { atSec: 513, title: "Ordered operations" },
-          { atSec: 553, title: "Trie versus alternatives" },
-          { atSec: 595, title: "Alphabets and normalization" },
-          { atSec: 641, title: "Pitfalls" },
-          { atSec: 682, title: "Worked trace" },
-          { atSec: 722, title: "Autocomplete as a design" },
-          { atSec: 764, title: "Decision checklist" },
-          { atSec: 826, title: "Sources" },
-        ],
-      },
-    },
-    'divide-and-conquer': {
-      short: {
-        durationSec: 530,
-        chapters: [
-          { atSec: 0, title: "The pattern" },
-          { atSec: 44, title: "The pattern" },
-          { atSec: 84, title: "Recurrences" },
-          { atSec: 126, title: "Recursion tree" },
-          { atSec: 168, title: "Master method" },
-          { atSec: 208, title: "Master method" },
-          { atSec: 249, title: "Counting inversions" },
-          { atSec: 291, title: "Selection" },
-          { atSec: 328, title: "Fewer subproblems" },
-          { atSec: 372, title: "Choosing the pattern" },
-          { atSec: 415, title: "Pitfalls" },
-          { atSec: 452, title: "Recap" },
-          { atSec: 489, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 1019,
-        chapters: [
-          { atSec: 0, title: "The pattern" },
-          { atSec: 45, title: "The pattern" },
-          { atSec: 90, title: "Recursion tree" },
-          { atSec: 141, title: "Recursion tree" },
-          { atSec: 191, title: "Master method" },
-          { atSec: 242, title: "Master method" },
-          { atSec: 290, title: "Proof methods" },
-          { atSec: 335, title: "Counting inversions" },
-          { atSec: 382, title: "Selection" },
-          { atSec: 431, title: "Selection" },
-          { atSec: 480, title: "Selection" },
-          { atSec: 530, title: "Fewer subproblems" },
-          { atSec: 582, title: "Fewer subproblems" },
-          { atSec: 637, title: "Space and copying" },
-          { atSec: 690, title: "Unbalanced splits" },
-          { atSec: 739, title: "Parallelism" },
-          { atSec: 790, title: "Choosing the pattern" },
-          { atSec: 842, title: "Pitfalls" },
-          { atSec: 892, title: "Base cases" },
-          { atSec: 937, title: "Recap" },
-          { atSec: 977, title: "Sources" },
-        ],
-      },
-    },
-    'backtracking': {
-      short: {
-        durationSec: 539,
-        chapters: [
-          { atSec: 0, title: "Search trees" },
-          { atSec: 43, title: "Search trees" },
-          { atSec: 88, title: "The skeleton" },
-          { atSec: 129, title: "Worked trace" },
-          { atSec: 171, title: "Constraint checks" },
-          { atSec: 214, title: "Pruning and ordering" },
-          { atSec: 254, title: "Duplicates" },
-          { atSec: 294, title: "DFS vs BFS" },
-          { atSec: 334, title: "Implicit search" },
-          { atSec: 374, title: "Memoization boundary" },
-          { atSec: 418, title: "Pitfalls" },
-          { atSec: 463, title: "Recap" },
-          { atSec: 502, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 1006,
-        chapters: [
-          { atSec: 0, title: "Search trees" },
-          { atSec: 44, title: "Search trees" },
-          { atSec: 95, title: "Cost model" },
-          { atSec: 142, title: "The skeleton" },
-          { atSec: 194, title: "Worked trace" },
-          { atSec: 239, title: "Constraint checks" },
-          { atSec: 287, title: "Ordering" },
-          { atSec: 340, title: "Propagation" },
-          { atSec: 391, title: "Branch and bound" },
-          { atSec: 441, title: "Duplicates" },
-          { atSec: 492, title: "DFS vs BFS" },
-          { atSec: 545, title: "Implicit search" },
-          { atSec: 590, title: "Memoization boundary" },
-          { atSec: 639, title: "Meet in the middle" },
-          { atSec: 687, title: "Limits" },
-          { atSec: 741, title: "Parallel search" },
-          { atSec: 791, title: "Pitfalls" },
-          { atSec: 839, title: "Exact cover" },
-          { atSec: 881, title: "Symmetry breaking" },
-          { atSec: 924, title: "Recap" },
-          { atSec: 966, title: "Sources" },
-        ],
-      },
-    },
-    'bit-manipulation': {
-      short: {
-        durationSec: 512,
-        chapters: [
-          { atSec: 0, title: "Why bits" },
-          { atSec: 37, title: "One word, many answers" },
-          { atSec: 80, title: "Clearing the lowest set bit" },
-          { atSec: 124, title: "Isolating the lowest set bit" },
-          { atSec: 170, title: "Counting set bits" },
-          { atSec: 206, title: "XOR cancels pairs" },
-          { atSec: 245, title: "Subsets as integers" },
-          { atSec: 291, title: "Enumerating submasks" },
-          { atSec: 335, title: "Fields, shifts, masks" },
-          { atSec: 366, title: "Where tricks break" },
-          { atSec: 411, title: "Tricks versus clarity" },
-          { atSec: 444, title: "Recap" },
-          { atSec: 485, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 846,
-        chapters: [
-          { atSec: 0, title: "Why bits" },
-          { atSec: 37, title: "One word, many answers" },
-          { atSec: 88, title: "The word model" },
-          { atSec: 133, title: "Clearing the lowest set bit" },
-          { atSec: 179, title: "Isolating the lowest set bit" },
-          { atSec: 225, title: "Counting set bits" },
-          { atSec: 269, title: "Parallel counting" },
-          { atSec: 310, title: "Power of two test" },
-          { atSec: 354, title: "XOR cancels pairs" },
-          { atSec: 394, title: "XOR limits" },
-          { atSec: 442, title: "Subsets as integers" },
-          { atSec: 489, title: "Enumerating submasks" },
-          { atSec: 532, title: "Subset DP cost" },
-          { atSec: 581, title: "Fields, shifts, masks" },
-          { atSec: 612, title: "Shift semantics" },
-          { atSec: 657, title: "Where tricks break" },
-          { atSec: 704, title: "Tricks versus clarity" },
-          { atSec: 736, title: "Decision checklist" },
-          { atSec: 780, title: "Recap" },
-          { atSec: 820, title: "Sources" },
-        ],
-      },
-    },
-    'string-algorithms': {
-      short: {
-        durationSec: 499,
-        chapters: [
-          { atSec: 0, title: "Never re-read the text" },
-          { atSec: 44, title: "The naive cost" },
-          { atSec: 73, title: "The prefix function" },
-          { atSec: 115, title: "Mismatch fallback" },
-          { atSec: 157, title: "KMP in code" },
-          { atSec: 197, title: "Rolling hash" },
-          { atSec: 236, title: "Collisions" },
-          { atSec: 277, title: "Boyer-Moore" },
-          { atSec: 311, title: "Choosing" },
-          { atSec: 351, title: "Pitfalls" },
-          { atSec: 392, title: "Borders and periods" },
-          { atSec: 429, title: "Recap" },
-          { atSec: 473, title: "Sources" },
-        ],
-      },
-      deep: {
-        durationSec: 844,
-        chapters: [
-          { atSec: 0, title: "Never re-read the text" },
-          { atSec: 45, title: "The naive cost" },
-          { atSec: 77, title: "The key idea" },
-          { atSec: 122, title: "The prefix function" },
-          { atSec: 162, title: "Building π" },
-          { atSec: 212, title: "Mismatch fallback" },
-          { atSec: 252, title: "KMP in code" },
-          { atSec: 292, title: "Why KMP is linear" },
-          { atSec: 339, title: "Rolling hash" },
-          { atSec: 377, title: "Rolling algebra" },
-          { atSec: 429, title: "Collisions" },
-          { atSec: 467, title: "Rabin-Karp worst case" },
-          { atSec: 518, title: "Boyer-Moore" },
-          { atSec: 551, title: "Choosing" },
-          { atSec: 593, title: "Many patterns" },
-          { atSec: 639, title: "Pitfalls" },
-          { atSec: 679, title: "Borders and periods" },
-          { atSec: 726, title: "Decision checklist" },
-          { atSec: 772, title: "Recap" },
-          { atSec: 817, title: "Sources" },
-        ],
-      },
-    },
-  },
+/** Aggregated metadata served by GET /api/video-metadata. */
+export interface VideoMetadata {
+  version: 1
+  /** ISO time the aggregate was built server-side; null when empty/unavailable. */
+  generatedAt: string | null
+  lectures: Record<StudySection, Record<string, UnitLectures>>
+  library: Record<string, Partial<Record<string, UnitLectures>>>
 }
 
+export const EMPTY_VIDEO_METADATA: VideoMetadata = {
+  version: 1,
+  generatedAt: null,
+  lectures: { 'system-design': {}, dsa: {} },
+  library: {},
+}
+
+const ID_RE = /^[a-z0-9][a-z0-9-]{0,63}$/
+const LIBRARY_LANGUAGES = ['cpp', 'java', 'python', 'go', 'javascript']
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value)
+}
+
+function sanitizeChapters(
+  value: unknown,
+  durationSec: number,
+): LectureChapter[] | undefined {
+  if (!Array.isArray(value)) return undefined
+  const chapters: LectureChapter[] = []
+  for (const entry of value) {
+    if (!isRecord(entry)) continue
+    const atSec = entry.atSec
+    const title = entry.title
+    if (
+      typeof atSec !== 'number' ||
+      !Number.isFinite(atSec) ||
+      atSec < 0 ||
+      atSec >= durationSec ||
+      typeof title !== 'string' ||
+      title.trim() === ''
+    ) {
+      continue
+    }
+    chapters.push({ atSec: Math.floor(atSec), title: title.trim() })
+  }
+  chapters.sort((a, b) => a.atSec - b.atSec)
+  return chapters.length > 0 ? chapters : undefined
+}
+
+function sanitizeFileName(value: unknown, fallback: string): string {
+  return typeof value === 'string' && /^[a-z0-9][a-z0-9.-]{0,63}$/.test(value)
+    ? value
+    : fallback
+}
+
+/**
+ * Validate one tier object from a sidecar / API payload. Returns
+ * null when the tier has no usable (positive, finite) duration —
+ * such a tier counts as not uploaded.
+ */
+export function sanitizeTierInfo(
+  value: unknown,
+  tier: LectureTier,
+): LectureTierInfo | null {
+  if (!isRecord(value)) return null
+  const duration = value.durationSec
+  if (
+    typeof duration !== 'number' ||
+    !Number.isFinite(duration) ||
+    duration <= 0
+  ) {
+    return null
+  }
+  const durationSec = Math.round(duration)
+  const info: LectureTierInfo = { durationSec }
+  if (
+    typeof value.sizeBytes === 'number' &&
+    Number.isFinite(value.sizeBytes) &&
+    value.sizeBytes >= 0
+  ) {
+    info.sizeBytes = Math.round(value.sizeBytes)
+  }
+  const chapters = sanitizeChapters(value.chapters, durationSec)
+  if (chapters) info.chapters = chapters
+  info.video = sanitizeFileName(value.video, `${tier}.mp4`)
+  info.captions = sanitizeFileName(value.captions, `${tier}.vtt`)
+  info.transcript = sanitizeFileName(
+    value.transcript,
+    `${tier}-transcript.md`,
+  )
+  if (typeof value.updatedAt === 'string' && value.updatedAt !== '') {
+    info.updatedAt = value.updatedAt
+  }
+  return info
+}
+
+/** Validate a tiers map; null when neither tier is usable. */
+export function sanitizeUnitLectures(value: unknown): UnitLectures | null {
+  if (!isRecord(value)) return null
+  const unit: UnitLectures = {}
+  for (const tier of ['short', 'deep'] as LectureTier[]) {
+    const info = sanitizeTierInfo(value[tier], tier)
+    if (info) unit[tier] = info
+  }
+  return unit.short || unit.deep ? unit : null
+}
+
+export type MetadataSidecarKey =
+  | { kind: 'lecture'; section: StudySection; unitId: string; key: string }
+  | { kind: 'library'; family: string; language: string; key: string }
+
+/**
+ * Parse an R2 key as a metadata sidecar location. Identity comes
+ * from the key, never from the sidecar body, so a misplaced or
+ * spoofed sidecar cannot register metadata for another unit.
+ */
+export function parseMetadataKey(key: string): MetadataSidecarKey | null {
+  const parts = key.split('/')
+  if (parts.length !== 4 || parts[3] !== 'metadata.json') return null
+  const [root, a, b] = parts
+  if (root === 'lectures' && (a === 'system-design' || a === 'dsa')) {
+    if (!ID_RE.test(b)) return null
+    return { kind: 'lecture', section: a, unitId: b, key }
+  }
+  if (root === 'library' && ID_RE.test(a) && LIBRARY_LANGUAGES.includes(b)) {
+    return { kind: 'library', family: a, language: b, key }
+  }
+  return null
+}
+
+/**
+ * Fold one parsed sidecar body into an aggregate under the identity
+ * from its key. Invalid bodies/tiers are dropped, not fatal.
+ */
+export function addSidecarToMetadata(
+  metadata: VideoMetadata,
+  location: MetadataSidecarKey,
+  body: unknown,
+): boolean {
+  if (!isRecord(body)) return false
+  const unit = sanitizeUnitLectures(body.tiers)
+  if (!unit) return false
+  if (location.kind === 'lecture') {
+    metadata.lectures[location.section][location.unitId] = unit
+  } else {
+    metadata.library[location.family] ??= {}
+    metadata.library[location.family][location.language] = unit
+  }
+  return true
+}
+
+/**
+ * Normalize an untrusted aggregate payload (API response) into a
+ * VideoMetadata, dropping anything malformed. Always succeeds:
+ * garbage in, empty metadata out (graceful empty state).
+ */
+export function normalizeVideoMetadata(value: unknown): VideoMetadata {
+  const metadata: VideoMetadata = {
+    version: 1,
+    generatedAt:
+      isRecord(value) && typeof value.generatedAt === 'string'
+        ? value.generatedAt
+        : null,
+    lectures: { 'system-design': {}, dsa: {} },
+    library: {},
+  }
+  if (!isRecord(value)) return metadata
+  if (isRecord(value.lectures)) {
+    for (const section of ['system-design', 'dsa'] as StudySection[]) {
+      const byUnit = value.lectures[section]
+      if (!isRecord(byUnit)) continue
+      for (const [unitId, tiers] of Object.entries(byUnit)) {
+        if (!ID_RE.test(unitId)) continue
+        const unit = sanitizeUnitLectures(tiers)
+        if (unit) metadata.lectures[section][unitId] = unit
+      }
+    }
+  }
+  if (isRecord(value.library)) {
+    for (const [family, byLanguage] of Object.entries(value.library)) {
+      if (!ID_RE.test(family) || !isRecord(byLanguage)) continue
+      for (const [language, tiers] of Object.entries(byLanguage)) {
+        if (!LIBRARY_LANGUAGES.includes(language)) continue
+        const unit = sanitizeUnitLectures(tiers)
+        if (!unit) continue
+        metadata.library[family] ??= {}
+        metadata.library[family][language] = unit
+      }
+    }
+  }
+  return metadata
+}
+
+/** Lectures for one unit from fetched metadata, or null if absent. */
 export function lecturesFor(
+  metadata: VideoMetadata | null | undefined,
   section: StudySection,
   unitId: string,
 ): UnitLectures | null {
-  const unit = LECTURES[section]?.[unitId]
+  const unit = metadata?.lectures[section]?.[unitId]
   return unit && (unit.short || unit.deep) ? unit : null
 }
 
-/** Same-origin API URL for a lecture file (Access + JWT gated). */
+/** Lectures for one library family×language, or null if absent. */
+export function libraryLecturesFor(
+  metadata: VideoMetadata | null | undefined,
+  familyId: string,
+  language: string,
+): UnitLectures | null {
+  const unit = metadata?.library[familyId]?.[language]
+  return unit && (unit.short || unit.deep) ? unit : null
+}
+
+let cachedMetadata: Promise<VideoMetadata> | null = null
+
+/**
+ * Fetch the aggregated metadata once per page load (module-level
+ * cache shared by every component). Failures resolve to empty
+ * metadata so callers render the empty state, never an error page.
+ */
+export function fetchVideoMetadata(): Promise<VideoMetadata> {
+  cachedMetadata ??= fetch('/api/video-metadata', {
+    headers: { accept: 'application/json' },
+  })
+    .then(async (response) =>
+      normalizeVideoMetadata(await response.json().catch(() => null)),
+    )
+    .catch(() => EMPTY_VIDEO_METADATA)
+  return cachedMetadata
+}
+
+/** Same-origin API URL for a lecture file (signed-token gated). */
 export function lectureFileUrl(
   section: StudySection,
   unitId: string,

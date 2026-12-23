@@ -3,7 +3,8 @@
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
-import { formatLectureTime } from '@/lib/study/lectures'
+import { formatLectureTime, libraryLecturesFor } from '@/lib/study/lectures'
+import { useVideoMetadata } from '@/lib/study/use-video-metadata'
 import {
   LIBRARY_FAMILIES,
   LIBRARY_LANGUAGES,
@@ -11,7 +12,6 @@ import {
   isLibraryLanguage,
   libraryFamily,
   libraryFileUrl,
-  libraryLecturesFor,
   type LibraryLanguage,
   type LibraryReferenceTable,
   type LibraryTableRow,
@@ -128,6 +128,7 @@ export default function LibrarySection() {
   const router = useRouter()
   const searchParams = useSearchParams()
   const languages = LIBRARY_LANGUAGES
+  const videoMetadata = useVideoMetadata()
 
   const familyId = searchParams.get('family') ?? ''
   const family = libraryFamily(familyId)
@@ -136,12 +137,12 @@ export default function LibrarySection() {
     family && isLibraryLanguage(languageParam)
       ? languageParam
       : family
-        ? (languages.find((l) => libraryLecturesFor(family.id, l)) ??
+        ? (languages.find((l) => libraryLecturesFor(videoMetadata, family.id, l)) ??
           languages[0])
         : null
 
   if (family && detailLanguage) {
-    const lectures = libraryLecturesFor(family.id, detailLanguage)
+    const lectures = libraryLecturesFor(videoMetadata, family.id, detailLanguage)
     const table = LIBRARY_TABLES[family.id]?.[detailLanguage]
     return (
       <div className="study-study">
@@ -157,7 +158,7 @@ export default function LibrarySection() {
             aria-label="Language for this family"
           >
             {languages.map((language) => {
-              const available = libraryLecturesFor(family.id, language)
+              const available = libraryLecturesFor(videoMetadata, family.id, language)
               return (
                 <button
                   key={language}
@@ -175,7 +176,7 @@ export default function LibrarySection() {
                   }
                 >
                   {LIBRARY_LANGUAGE_LABELS[language]}
-                  {available ? '' : ' · generating'}
+                  {available || videoMetadata === null ? '' : ' · generating'}
                 </button>
               )
             })}
@@ -195,6 +196,8 @@ export default function LibrarySection() {
                 progressItemId={`library:${family.id}:${detailLanguage}`}
                 mediaScope={`library:${family.id}:${detailLanguage}`}
               />
+            ) : videoMetadata === null ? (
+              <p className="study-video-empty">◐ Loading lecture videos…</p>
             ) : (
               <p className="study-video-empty">
                 ◐ {LIBRARY_LANGUAGE_LABELS[detailLanguage]} videos for this
@@ -239,7 +242,7 @@ export default function LibrarySection() {
             <p>{fam.blurb}</p>
             <ul className="study-lib-availability">
               {languages.map((language) => {
-                const lectures = libraryLecturesFor(fam.id, language)
+                const lectures = libraryLecturesFor(videoMetadata, fam.id, language)
                 return (
                   <li key={language}>
                     <Link
@@ -254,7 +257,9 @@ export default function LibrarySection() {
                         {formatLectureTime(lectures.deep?.durationSec ?? 0)}
                       </span>
                     ) : (
-                      <span className="study-unit-meta">generating</span>
+                      <span className="study-unit-meta">
+                        {videoMetadata === null ? '…' : 'generating'}
+                      </span>
                     )}
                   </li>
                 )
