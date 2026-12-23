@@ -3,10 +3,15 @@
  *
  * Sources are vetted only: canonical textbooks (CLRS Introduction to
  * Algorithms 4th ed.; Sedgewick & Wayne Algorithms 4th ed.; Warren,
- * Hacker's Delight 2nd ed.; Knuth, TAOCP Vol. 4A/4B) and MIT OCW
- * 6.006 (Spring 2020) / 6.046J (Spring 2015) course materials, plus the
- * Sedgewick & Wayne Princeton booksite. Assigned reading is cited, never
- * reproduced. Exercises are original to this curriculum.
+ * Hacker's Delight 2nd ed.; Knuth, TAOCP Vol. 2/3/4A/4B; Kleinberg &
+ * Tardos, Algorithm Design; Gusfield, Algorithms on Strings, Trees, and
+ * Sequences), MIT OCW 6.006 (Spring 2020) / 6.046J (Spring 2015) course
+ * materials, the Sedgewick & Wayne Princeton booksite, and original
+ * papers cited per unit (e.g. Bloom 1970, Aho & Corasick 1975, Hart,
+ * Nilsson & Raphael 1968, Held & Karp 1962). Bullets labeled "derived"
+ * are consequences of a cited concept, not separate cited results.
+ * Assigned reading is cited, never reproduced. Exercises are original
+ * to this curriculum.
  *
  * Plans: Normal = all units in normalWeek order (weeks 1-12, roughly
  * 5 h/week by the hours field; hour figures are estimates). Accelerated = units with
@@ -24,7 +29,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "complexity-amortized",
     "title": "Complexity & amortized analysis",
     "module": "Foundations",
-    "reading": "CLRS 4e Ch. 3 “Characterizing Running Times” and Ch. 16 “Amortized Analysis”; Sedgewick & Wayne §1.4 “Analysis of Algorithms”; MIT 6.046J Lecture 5 “Amortization: Amortized Analysis”.",
+    "reading": "CLRS 4e Ch. 3 “Characterizing Running Times” and Ch. 16 “Amortized Analysis”; Sedgewick & Wayne §1.4 “Analysis of Algorithms”; MIT 6.046J Lecture 5 “Amortization: Amortized Analysis”; CLRS Ch. 5 “Probabilistic Analysis and Randomized Algorithms”; Overmars (1983) on incremental rebuilding/deamortization.",
     "hours": 4,
     "normalWeek": 1,
     "accelerated": true,
@@ -34,22 +39,22 @@ export const DSA_UNITS: StudyUnit[] = [
       "Aggregate, accounting, and potential methods are three views of the same amortized bound; the potential method makes stored credit explicit as a function of state.",
       "Doubling a dynamic array gives O(1) amortized append: total copying over n appends is O(n) because copy sizes form a geometric series.",
       "Binary counter: incrementing flips trailing 1s plus one 0, so n increments flip Θ(n) bits total — amortized O(1) per increment, the canonical accounting/potential example (CLRS Ch. 16).",
-      "Expected cost (randomness in the algorithm, e.g. randomized pivots/hashing) is distinct from average-case cost (distribution over inputs); state which randomness a bound averages over."
+      "Expected cost (randomness in the algorithm, e.g. randomized pivots/hashing) is distinct from average-case cost (distribution over inputs); state which randomness a bound averages over (CLRS Ch. 5, “Probabilistic Analysis and Randomized Algorithms”)."
     ],
     "tradeoffs": [
       "A tighter bound (Θ) costs proof effort; an O bound is often enough to choose between algorithms but can hide a large constant.",
       "Amortized O(1) append trades occasional O(n) resize latency for low average cost — relevant when worst-case latency matters.",
-      "Deamortization (incremental resizing) can convert amortized bounds to worst-case per-operation bounds at extra complexity and constant-factor cost."
+      "Deamortization: some amortized structures can be rebuilt incrementally so work is spread across operations, converting an amortized bound toward a worst-case per-operation bound at extra complexity and constant-factor cost (Overmars, The Design of Dynamic Data Structures, 1983)."
     ],
     "pitfalls": [
       "Saying “average O(1)” when you mean amortized O(1), or the reverse.",
       "Dropping the input-size variable: bounds must say what n measures (elements, bits, vertices+edges).",
       "Assuming a hash table or dynamic array operation is worst-case O(1) without qualification.",
-      "Quoting an amortized bound for a single operation in isolation, where no sequence exists to average over."
+      "Derived pitfall (from the CLRS Ch. 16 definition): quoting an amortized bound for a single operation in isolation, where no sequence exists to average over."
     ],
     "sources": [
       {
-        "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 3, Ch. 16",
+        "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 3, Ch. 5, Ch. 16",
         "url": "https://mitpress.mit.edu/algorithms/",
         "kind": "canonical textbook (assigned)"
       },
@@ -62,6 +67,11 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lecture 5",
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Mark H. Overmars, The Design of Dynamic Data Structures, Lecture Notes in Computer Science 156, Springer, 1983",
+        "url": "https://doi.org/10.1007/BFB0014927",
+        "kind": "canonical monograph"
       }
     ]
   },
@@ -78,19 +88,18 @@ export const DSA_UNITS: StudyUnit[] = [
       "Two-pointer and sliding-window scans are applications of maintaining an invariant over a contiguous range while each index moves monotonically, giving O(n) total movement.",
       "Prefix sums turn range-sum queries into O(1) subtraction after O(n) preprocessing; the same idea extends to prefix counts.",
       "Strings are arrays of characters with language-specific immutability; repeated concatenation of immutable strings can be quadratic, so accumulate in a builder/list (Sedgewick & Wayne Ch. 5 booksite warns of the quadratic concatenation trap in Java).",
-      "Difference arrays invert prefix sums: range-add in O(1) per update, one final prefix pass materializes values — the dual preprocessing tradeoff.",
-      "Two-pointer correctness needs monotonicity: the predicate defining window validity must be monotone in each endpoint for O(n) total movement."
+      "Derived invariant (not a cited result): two-pointer correctness needs monotonicity — the predicate defining window validity must be monotone in each endpoint, so a discarded endpoint can never become valid again; that is what bounds total pointer movement by O(n)."
     ],
     "tradeoffs": [
       "Array vs linked list: cache locality and indexed access vs O(1) splice at a known node.",
       "Preprocessing (prefix sums, sorting) trades O(n) or O(n log n) setup and extra space for faster queries.",
-      "In-place algorithms save space but destroy input order/original values; copy when later stages need them."
+      "Derived tradeoff: in-place algorithms save space but destroy input order/original values; copy when later stages need them."
     ],
     "pitfalls": [
       "Off-by-one errors at window boundaries; define half-open intervals [l, r) and stick to them.",
       "Mutating an array while another reference (or a sortedness assumption) depends on it.",
       "Overflow when summing many values into a fixed-width integer.",
-      "Sliding-window shrink condition applied with the wrong strictness (≤ vs <) on duplicates/zeros."
+      "Derived pitfall (from the monotone-window invariant above): sliding-window shrink condition applied with the wrong strictness (≤ vs <) on duplicates/zeros, so the maintained window no longer matches the stated predicate."
     ],
     "sources": [
       {
@@ -119,7 +128,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "linked-lists",
     "title": "Linked lists",
     "module": "Data structures",
-    "reading": "CLRS 4e Ch. 10 “Elementary Data Structures”; Sedgewick & Wayne §1.3 “Bags, Queues, and Stacks” (linked-list implementations).",
+    "reading": "CLRS 4e Ch. 10 “Elementary Data Structures”; Sedgewick & Wayne §1.3 “Bags, Queues, and Stacks” (linked-list implementations); Knuth, TAOCP Vol. 2, §3.1 exercise 6 (Floyd cycle detection).",
     "hours": 2.5,
     "normalWeek": 2,
     "accelerated": true,
@@ -128,7 +137,7 @@ export const DSA_UNITS: StudyUnit[] = [
       "A dummy (sentinel) head node removes special-casing when the head itself may change.",
       "Slow/fast pointers find a midpoint or detect a cycle in O(n) time and O(1) extra space: if a cycle exists the fast pointer laps the slow one.",
       "Reversal is pointer rewiring with three references (prev, curr, next); no values move.",
-      "Fast/slow pointers also locate the node before the midpoint (for splitting) and, after cycle detection, the cycle entry by restarting one pointer at the head (Floyd).",
+      "Fast/slow pointers also locate the node before the midpoint (for splitting; derived application), and after cycle detection the cycle entry is found by restarting one pointer at the head and advancing both one step at a time — the tortoise-and-hare method Knuth attributes to Floyd (TAOCP Vol. 2, §3.1, exercise 6; no Floyd paper is cited).",
       "XOR linked lists store prev⊕next in one pointer — a space trick that sacrifices debuggability and garbage-collection friendliness; know it exists, rarely use it."
     ],
     "tradeoffs": [
@@ -140,7 +149,7 @@ export const DSA_UNITS: StudyUnit[] = [
       "Losing the rest of the list by overwriting next before saving it.",
       "Forgetting to terminate the tail with null after a splice or partition.",
       "Assuming O(1) deletion without a predecessor reference in a singly linked list.",
-      "Advancing fast pointer two steps without null checks on even/odd length lists."
+      "Derived pitfall (from the fast/slow method above): advancing the fast pointer two steps without null checks on even/odd-length lists."
     ],
     "sources": [
       {
@@ -151,6 +160,11 @@ export const DSA_UNITS: StudyUnit[] = [
       {
         "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §1.3",
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+        "kind": "canonical textbook (assigned)"
+      },
+      {
+        "title": "The Art of Computer Programming, Vol. 2: Seminumerical Algorithms, 3rd edition (Knuth) — §3.1, exercise 6 (cycle detection attributed to Floyd)",
+        "url": "https://www.informit.com/store/art-of-computer-programming-volume-2-seminumerical-9780201896848",
         "kind": "canonical textbook (assigned)"
       }
     ]
@@ -159,7 +173,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "stacks-queues",
     "title": "Stacks & queues",
     "module": "Data structures",
-    "reading": "CLRS 4e Ch. 10 “Elementary Data Structures”; Sedgewick & Wayne §1.3 “Bags, Queues, and Stacks”.",
+    "reading": "CLRS 4e Ch. 10 “Elementary Data Structures”; Sedgewick & Wayne §1.3 “Bags, Queues, and Stacks”; CLRS §20.3 (DFS); Lemire (2006) for sliding-window extrema.",
     "hours": 2.5,
     "normalWeek": 3,
     "accelerated": true,
@@ -168,19 +182,19 @@ export const DSA_UNITS: StudyUnit[] = [
       "A monotonic stack maintains candidates in sorted order; each element is pushed and popped at most once, so scans for next-greater/smaller elements are O(n) total.",
       "A circular buffer implements a bounded queue in a fixed array with head/tail indices taken modulo capacity.",
       "Two stacks can implement a queue with O(1) amortized dequeue: transfer only when the out-stack is empty.",
-      "A deque generalizes both ends; monotonic deques maintain sliding-window maximum/minimum in O(n) total.",
-      "Expression evaluation (postfix), delimiter matching, and iterative DFS are the same LIFO discipline applied to different state."
+      "A deque generalizes both ends (CLRS Ch. 10); monotonic deques maintain sliding-window maximum/minimum in O(n) total — each element enters and leaves the candidate deque once (Lemire 2006, running maximum-minimum filter).",
+      "Postfix expression evaluation is the LIFO discipline applied to operands (Sedgewick & Wayne §1.3); iterative DFS is the same discipline applied to frontier state (explicit-stack form of CLRS §20.3 DFS). Delimiter matching is a direct derived application of the same LIFO rule, not a separate cited result."
     ],
     "tradeoffs": [
       "Array-backed vs linked backing: amortized resize pauses vs per-node overhead.",
       "Monotonic stack/deque scans trade O(n) auxiliary space for O(n) time instead of O(n^2) pairwise checks.",
-      "Bounded circular buffer (fixed memory, overwrite/reject when full) vs unbounded queue (growth pauses) for producer-consumer settings."
+      "Bounded circular buffer (fixed memory; the full condition must be handled explicitly — CLRS Ch. 10 circular-array queue) vs unbounded queue (growth pauses)."
     ],
     "pitfalls": [
       "Using a stack where order of processing must be FIFO (or vice versa) in graph search.",
       "Popping from an empty structure on malformed input instead of validating.",
       "Re-transferring between two stacks on every operation, destroying the amortized bound.",
-      "Using recursion as an implicit stack without bounding depth on adversarial input."
+      "Derived pitfall (from the explicit-stack view above): using recursion as an implicit stack without bounding depth on adversarial input."
     ],
     "sources": [
       {
@@ -192,6 +206,16 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §1.3",
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
         "kind": "canonical textbook (assigned)"
+      },
+      {
+        "title": "Daniel Lemire, “Streaming Maximum-Minimum Filter Using No More than Three Comparisons per Element,” Nordic Journal of Computing 13(4), 2006, pp. 328–339",
+        "url": "https://lemire.me/en/publication/arxiv0610046/",
+        "kind": "original paper"
+      },
+      {
+        "title": "Introduction to Algorithms, 4th edition (CLRS) — §20.3 “Depth-first search” (iterative form)",
+        "url": "https://mitpress.mit.edu/algorithms/",
+        "kind": "canonical textbook (assigned)"
       }
     ]
   },
@@ -199,7 +223,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "hash-tables",
     "title": "Hash tables",
     "module": "Data structures",
-    "reading": "CLRS 4e Ch. 11 “Hash Tables” (§11.2 hash tables, §11.3 hash functions, §11.4 open addressing); Sedgewick & Wayne §3.4 “Hash Tables”; MIT 6.006 Lecture 4 “Hashing”.",
+    "reading": "CLRS 4e Ch. 11 “Hash Tables” (§11.2 hash tables, §11.3 hash functions, §11.4 open addressing); Sedgewick & Wayne §3.4 “Hash Tables”; MIT 6.006 Lecture 4 “Hashing”; Bloom (1970) for Bloom filters.",
     "hours": 3,
     "normalWeek": 3,
     "accelerated": true,
@@ -209,7 +233,7 @@ export const DSA_UNITS: StudyUnit[] = [
       "Resizing/rehashing when the load factor crosses a threshold keeps expected operation cost O(1) amortized.",
       "A hash set/map answers membership and frequency questions; it does not maintain order — use a balanced BST when order statistics or range queries are needed.",
       "Universal hashing (random choice from a hash family) makes expected bounds hold for any fixed key set, defeating adversarial precomputation (CLRS Ch. 11).",
-      "Bloom filters trade exact membership for space: false positives possible, false negatives not — a different contract from a hash set."
+      "Bloom filters trade exact membership for space: false positives possible, false negatives not (for inserted elements, absent deletions) — a different contract from a hash set (Bloom 1970)."
     ],
     "tradeoffs": [
       "Chaining vs open addressing: pointer overhead and tolerance of high load vs cache locality and deletion complexity.",
@@ -220,7 +244,7 @@ export const DSA_UNITS: StudyUnit[] = [
       "Using a mutable object as a key so its hash changes after insertion.",
       "Assuming iteration order is sorted or stable across implementations.",
       "Forgetting that worst-case hashing degrades to O(n) per operation when many keys collide.",
-      "Hashing only part of a composite key, creating systematic collisions among keys sharing that part."
+      "Derived pitfall (from the CLRS §11.3 hash-function quality discussion): hashing only part of a composite key, creating systematic collisions among keys sharing that part."
     ],
     "sources": [
       {
@@ -237,6 +261,11 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 4",
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Burton H. Bloom, “Space/Time Trade-offs in Hash Coding with Allowable Errors,” Communications of the ACM 13(7), 1970, pp. 422–426",
+        "url": "https://doi.org/10.1145/362686.362692",
+        "kind": "original paper"
       }
     ]
   },
@@ -244,7 +273,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "trees-bst",
     "title": "Trees & binary search trees",
     "module": "Data structures",
-    "reading": "CLRS 4e Ch. 12 “Binary Search Trees”; Sedgewick & Wayne §3.2 “Binary Search Trees”; MIT 6.006 Lecture 6 “Binary Trees, Part 1”.",
+    "reading": "CLRS 4e Ch. 12 “Binary Search Trees”; Sedgewick & Wayne §3.2 “Binary Search Trees”; MIT 6.006 Lecture 6 “Binary Trees, Part 1”; Seidel & Aragon (1996) for treaps.",
     "hours": 2.5,
     "normalWeek": 4,
     "accelerated": true,
@@ -254,18 +283,18 @@ export const DSA_UNITS: StudyUnit[] = [
       "Traversals: preorder (copy/serialize), inorder (sorted), postorder (delete/aggregate children before parent), level-order (BFS with a queue).",
       "Augmenting nodes with subtree sizes supports order statistics (k-th smallest, rank) in O(h); CLRS Ch. 17 treats augmentation generally.",
       "Successor/predecessor queries walk down then up via parent pointers or tracked ancestors in O(h) (CLRS Ch. 12).",
-      "A treap/randomized BST keeps expected O(log n) height by heap-ordered random priorities, simpler than deterministic balancing."
+      "A treap (randomized search tree) keeps expected O(log n) height by heap-ordering nodes on independent random priorities — an expected bound, not a worst-case guarantee (Seidel & Aragon 1996)."
     ],
     "tradeoffs": [
       "Recursive vs iterative traversal: clarity vs explicit stack control and avoiding call-stack depth limits.",
       "BST vs hash table: ordered operations and range queries vs expected O(1) point lookup.",
-      "Storing parent pointers eases successor/deletion but adds update bookkeeping on every structural change."
+      "Derived tradeoff: storing parent pointers eases successor/deletion but adds update bookkeeping on every structural change."
     ],
     "pitfalls": [
       "Validating a BST by comparing only parent-child pairs instead of propagating an allowed (low, high) range.",
       "Recursion depth on a degenerate tree overflowing the call stack.",
       "Confusing height (edges vs nodes) conventions between problems; state yours.",
-      "Inserting duplicates with an unstated convention (left/right/reject/count) that search then disagrees with."
+      "Derived pitfall (from the BST invariant's duplicate convention): inserting duplicates with an unstated convention (left/right/reject/count) that search then disagrees with."
     ],
     "sources": [
       {
@@ -282,6 +311,11 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 6",
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Raimund Seidel and Cecilia R. Aragon, “Randomized Search Trees,” Algorithmica 16(4/5), 1996, pp. 464–497",
+        "url": "https://doi.org/10.1007/BF01940876",
+        "kind": "original paper"
       }
     ]
   },
@@ -289,7 +323,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "balanced-trees",
     "title": "Balanced trees: red-black & B-trees",
     "module": "Data structures",
-    "reading": "CLRS 4e Ch. 13 “Red-Black Trees” and Ch. 18 “B-Trees”; Sedgewick & Wayne §3.3 “Balanced Search Trees”; MIT 6.006 Lecture 7 “Binary Trees, Part 2: AVL”.",
+    "reading": "CLRS 4e Ch. 13 “Red-Black Trees” and Ch. 18 “B-Trees”; Sedgewick & Wayne §3.3 “Balanced Search Trees”; MIT 6.006 Lecture 7 “Binary Trees, Part 2: AVL”; CLRS Ch. 17 “Augmenting Data Structures”; Comer (1979) for B+ trees; Seidel & Aragon (1996) and Pugh (1990) for randomized alternatives.",
     "hours": 3,
     "normalWeek": 4,
     "accelerated": false,
@@ -299,12 +333,12 @@ export const DSA_UNITS: StudyUnit[] = [
       "B-trees generalize search trees to high fan-out nodes so one node fits a disk page/block; height is O(log_t n) for minimum degree t (CLRS Ch. 18).",
       "Left-leaning red-black trees (Sedgewick & Wayne §3.3) encode a 2-3 tree in a BST, making the correspondence between multiway nodes and rotations explicit.",
       "Augmented balanced trees (order-statistics, interval trees) keep subtree metadata through rotations — balance plus augmentation is the general pattern (CLRS Ch. 17).",
-      "B+ trees keep all records in leaves with linked leaf level for range scans — the database-index variant of the B-tree idea."
+      "B+ trees keep keys/records in leaves with the leaf level linked for sequential/range scans — the database-index variant of the B-tree idea (Comer 1979 survey)."
     ],
     "tradeoffs": [
       "Stricter balance (AVL) vs cheaper updates (red-black): choose by read/write mix, and measure rather than assume.",
       "B-tree node size trades fan-out (fewer levels, fewer I/Os) against wasted space and update cost within a node.",
-      "Deterministic balancing (red-black/AVL) vs randomized (treap/skip list): worst-case guarantee vs implementation simplicity."
+      "Deterministic balancing (red-black/AVL: worst-case height guarantee) vs randomized structures (treap, Seidel & Aragon 1996; skip list, Pugh 1990: expected bounds, simpler invariants)."
     ],
     "pitfalls": [
       "Implementing rotations without updating parent pointers / subtree metadata.",
@@ -314,7 +348,7 @@ export const DSA_UNITS: StudyUnit[] = [
     ],
     "sources": [
       {
-        "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 13, Ch. 18",
+        "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 13, Ch. 17, Ch. 18",
         "url": "https://mitpress.mit.edu/algorithms/",
         "kind": "canonical textbook (assigned)"
       },
@@ -327,6 +361,21 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 7",
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Douglas Comer, “The Ubiquitous B-Tree,” ACM Computing Surveys 11(2), 1979",
+        "url": "https://doi.org/10.1145/356770.356776",
+        "kind": "survey paper"
+      },
+      {
+        "title": "Raimund Seidel and Cecilia R. Aragon, “Randomized Search Trees,” Algorithmica 16(4/5), 1996, pp. 464–497",
+        "url": "https://doi.org/10.1007/BF01940876",
+        "kind": "original paper"
+      },
+      {
+        "title": "William Pugh, “Skip Lists: A Probabilistic Alternative to Balanced Trees,” Communications of the ACM 33(6), 1990, pp. 668–676",
+        "url": "https://doi.org/10.1145/78973.78977",
+        "kind": "original paper"
       }
     ]
   },
@@ -334,7 +383,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "heaps-priority-queues",
     "title": "Heaps & priority queues",
     "module": "Data structures",
-    "reading": "CLRS 4e Ch. 6 “Heapsort” (§6.5 “Priority queues”); Sedgewick & Wayne §2.4 “Priority Queues”; MIT 6.006 Lecture 8 “Binary Heaps”.",
+    "reading": "CLRS 4e Ch. 6 “Heapsort” (§6.5 “Priority queues”); Sedgewick & Wayne §2.4 “Priority Queues”; MIT 6.006 Lecture 8 “Binary Heaps”; CLRS Problem 6-2 (d-ary heaps); Fredman & Tarjan (1987) for Fibonacci heaps.",
     "hours": 2.5,
     "normalWeek": 5,
     "accelerated": true,
@@ -344,22 +393,22 @@ export const DSA_UNITS: StudyUnit[] = [
       "A size-k heap selects the k largest/smallest of n items in O(n log k) time and O(k) space.",
       "Heaps do not support efficient search or arbitrary deletion without an index map; decrease-key needs handles or lazy deletion.",
       "Heapify (bottom-up build) is O(n) because most nodes are near the leaves with small sink distance — sum over heights converges (CLRS Ch. 6).",
-      "A d-ary heap trades shallower height (faster decrease-key) against more comparisons per sink step."
+      "A d-ary heap has height Θ(log_d n): bubble-up operations (insert, decrease-key) take O(log_d n) steps, while sink/extract-max compares up to d children per level, O(d log_d n) — shallower tree, wider fan-out (CLRS Problem 6-2, “Analysis of d-ary heaps”)."
     ],
     "tradeoffs": [
       "Heap vs sorted array: O(log n) update and O(1) peek vs O(n) insertion into sorted order.",
       "Lazy deletion (push updated entries, skip stale ones) vs indexed heap with decrease-key: simplicity vs memory growth.",
-      "Binary heap vs Fibonacci heap: theoretical amortized bounds vs practical constants and complexity — binary usually wins in practice."
+      "Binary heap vs Fibonacci heap: Fibonacci heaps give stronger amortized bounds (notably O(1) amortized decrease-key and meld; Fredman & Tarjan 1987) at the cost of a more complex pointer structure; which wins in practice depends on operation mix and measured constants, so measure rather than assume."
     ],
     "pitfalls": [
       "Assuming heap array order is sorted order beyond the root.",
       "Mixing min-heap and max-heap comparators, especially with tie-breaking fields.",
       "Forgetting that most language priority queues are not stable for equal keys.",
-      "Comparator inconsistent with equality (a<b and b<a both false for distinct items treated as equal) corrupting heap order."
+      "Derived pitfall (from the comparator contract in Sedgewick & Wayne §2.4): a comparator inconsistent with equality (a<b and b<a both false for distinct items treated as equal) corrupting heap order."
     ],
     "sources": [
       {
-        "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 6",
+        "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 6 (incl. Problem 6-2, d-ary heaps)",
         "url": "https://mitpress.mit.edu/algorithms/",
         "kind": "canonical textbook (assigned)"
       },
@@ -372,6 +421,11 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lecture 8",
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Michael L. Fredman and Robert Endre Tarjan, “Fibonacci Heaps and Their Uses in Improved Network Optimization Algorithms,” Journal of the ACM 34(3), 1987, pp. 596–615",
+        "url": "https://doi.org/10.1145/28869.28874",
+        "kind": "original paper"
       }
     ]
   },
@@ -379,7 +433,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "tries",
     "title": "Tries",
     "module": "Data structures",
-    "reading": "Sedgewick & Wayne §5.2 “Tries” (R-way and ternary search tries); booksite Ch. 5 “Strings” overview.",
+    "reading": "Sedgewick & Wayne §5.2 “Tries” (R-way and ternary search tries); booksite Ch. 5 “Strings” overview; Morrison (1968) for PATRICIA; Aho & Corasick (1975) for multi-pattern matching.",
     "hours": 2.5,
     "normalWeek": 5,
     "accelerated": false,
@@ -388,8 +442,8 @@ export const DSA_UNITS: StudyUnit[] = [
       "R-way tries give each node R child links (R = alphabet size); ternary search tries store one character per node with three links, trading speed for space.",
       "Prefix queries (count words with a prefix, longest stored prefix of a query) are natural walks down the trie; augment nodes with subtree counts for prefix counting.",
       "A trie answers prefix questions a hash set cannot, at the cost of per-node overhead.",
-      "Compressed tries (radix/Patricia) collapse single-child chains into edge labels, cutting node count for sparse key sets.",
-      "Aho-Corasick extends tries with failure links for multi-pattern matching in one text pass — KMP's prefix idea generalized."
+      "Compressed tries collapse single-child chains into edge labels, cutting node count for sparse key sets; PATRICIA is the original binary (bit-level) form of this idea (Morrison 1968) — general radix tries apply the same compression over larger alphabets.",
+      "Aho-Corasick extends a trie of patterns with failure links for multi-pattern matching in one text pass (Aho & Corasick 1975)."
     ],
     "tradeoffs": [
       "R-way vs ternary vs hash-map-of-children nodes: alphabet size and memory vs constant factors.",
@@ -400,7 +454,7 @@ export const DSA_UNITS: StudyUnit[] = [
       "Forgetting an end-of-word marker, so a stored prefix is reported as a stored word.",
       "Assuming lowercase-ASCII alphabet when input may contain other characters.",
       "Recursion depth equal to key length on very long keys.",
-      "Recursing per character on very long keys; iterate the walk instead."
+      "Derived pitfall (from key-length-proportional walks, Sedgewick & Wayne §5.2): recursing per character on very long keys; iterate the walk instead."
     ],
     "sources": [
       {
@@ -412,6 +466,16 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "Algorithms, 4th edition booksite (Princeton) — Ch. 5 “Strings” overview (§5.2 Tries)",
         "url": "https://algs4.cs.princeton.edu/50strings/",
         "kind": "university course material (booksite)"
+      },
+      {
+        "title": "Donald R. Morrison, “PATRICIA—Practical Algorithm To Retrieve Information Coded in Alphanumeric,” Journal of the ACM 15(4), 1968, pp. 514–534",
+        "url": "https://doi.org/10.1145/321479.321481",
+        "kind": "original paper"
+      },
+      {
+        "title": "Alfred V. Aho and Margaret J. Corasick, “Efficient String Matching: An Aid to Bibliographic Search,” Communications of the ACM 18(6), 1975, pp. 333–340",
+        "url": "https://doi.org/10.1145/360825.360855",
+        "kind": "original paper"
       }
     ]
   },
@@ -419,7 +483,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "sorting",
     "title": "Sorting",
     "module": "Algorithms",
-    "reading": "CLRS 4e Ch. 2 “Getting Started”, Ch. 7 “Quicksort”, Ch. 8 “Sorting in Linear Time”; Sedgewick & Wayne §2.1–§2.3 and §2.5 “Applications”; MIT 6.006 Lecture 3 “Sets and Sorting” and Lecture 5 “Linear Sorting”.",
+    "reading": "CLRS 4e Ch. 2 “Getting Started”, Ch. 7 “Quicksort”, Ch. 8 “Sorting in Linear Time”; Sedgewick & Wayne §2.1–§2.3 and §2.5 “Applications”; MIT 6.006 Lecture 3 “Sets and Sorting” and Lecture 5 “Linear Sorting”; Musser (1997) for introsort; Knuth, TAOCP Vol. 3, §5.4 for external sorting.",
     "hours": 3,
     "normalWeek": 6,
     "accelerated": true,
@@ -428,19 +492,19 @@ export const DSA_UNITS: StudyUnit[] = [
       "Stability (equal keys keep input order) is a property of the algorithm/implementation: mergesort is naturally stable, heapsort and typical quicksort are not.",
       "Counting/radix sort run in linear time in n only under bounded key-range assumptions; radix sort needs a stable digit sort per pass (CLRS Ch. 8).",
       "Sorting first often converts a problem into a linear scan (dedupe, intervals, two-pointer pair search) at O(n log n) preprocessing cost.",
-      "Introsort (quicksort with heapsort fallback at recursion-depth limit) bounds worst case while keeping quicksort's constants — the pattern behind many library sorts.",
-      "External sorting merges sorted runs from disk; merge-based methods dominate when data exceeds memory (Sedgewick & Wayne §2.5 context)."
+      "Introsort limits quicksort's partitioning depth and switches subproblems that exceed the limit to heapsort, bounding the worst case while keeping quicksort's behavior on typical inputs (Musser 1997, designed for generic library sorting).",
+      "External sorting merges sorted runs from secondary storage when data exceeds memory: multiway merging and replacement selection are the classical treatment (Knuth, TAOCP Vol. 3, §5.4 “External Sorting”)."
     ],
     "tradeoffs": [
       "Mergesort O(n) extra space and stability vs quicksort in-place partitioning and cache behavior.",
       "Full sort O(n log n) vs selection/heap O(n log k) when only k extremes are needed.",
-      "Carrying original indices to recover order/stability vs relying on a stable algorithm."
+      "Derived tradeoff (from the stability definition above): carrying original indices to recover order/stability vs relying on a stable algorithm — indices cost O(n) extra space and wider comparisons."
     ],
     "pitfalls": [
       "Sorting with a comparator that is not a strict weak ordering (e.g. returning ≤ instead of <).",
       "Assuming the library sort is stable, or that it is not — check the language documentation.",
       "Integer subtraction comparators overflowing for extreme values.",
-      "Sorting strings/keys by an expensive key function recomputed per comparison instead of decorating once."
+      "Derived pitfall (from comparator-cost considerations): sorting by an expensive key function recomputed per comparison instead of decorating each element with its key once."
     ],
     "sources": [
       {
@@ -457,6 +521,16 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lectures 3 and 5",
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "David R. Musser, “Introspective Sorting and Selection Algorithms,” Software: Practice and Experience 27(8), 1997, pp. 983–993",
+        "url": "https://doi.org/10.1002/(SICI)1097-024X(199708)27:8%3C983::AID-SPE117%3E3.0.CO;2-%23",
+        "kind": "original paper"
+      },
+      {
+        "title": "The Art of Computer Programming, Vol. 3: Sorting and Searching, 2nd edition (Knuth) — §5.4 “External Sorting”",
+        "url": "https://www.informit.com/store/art-of-computer-programming-volume-3-sorting-and-searching-9780201896855",
+        "kind": "canonical textbook (assigned)"
       }
     ]
   },
@@ -473,19 +547,17 @@ export const DSA_UNITS: StudyUnit[] = [
       "Lower-bound/upper-bound variants differ only in which side equal elements are assigned to; first/last occurrence and insertion point follow from those two primitives.",
       "Searching on the answer applies the same invariant to a monotone predicate P(x) over an integer range: if P(x) holds for all x ≥ some threshold (or ≤), binary search finds the threshold with O(log(range)) predicate evaluations. This is a direct application of the invariant above, not a separate cited result.",
       "Rotated or otherwise structured arrays still admit binary search when one half can be certified sorted/ordered at each step.",
-      "Exponential/galloping search finds a bound in an unbounded sorted sequence, then binary-searches inside it.",
-      "Binary search on a monotone predicate needs a feasible/infeasible bracket; expanding the bracket is part of the algorithm, not a guess."
+      "Derived application of the interval invariant: binary search on a monotone predicate needs a known feasible/infeasible bracket to start; without one there is no interval to halve."
     ],
     "tradeoffs": [
       "Iterative vs recursive formulation: identical complexity, iterative avoids call overhead and depth concerns.",
-      "Binary search on data O(log n) probes vs hash lookup expected O(1): order information is the difference.",
-      "Branchless/prefetching variants trade code complexity for constant-factor gains on large arrays."
+      "Binary search on data O(log n) probes vs hash lookup expected O(1): order information is the difference."
     ],
     "pitfalls": [
       "Midpoint overflow in fixed-width arithmetic: use lo + (hi - lo) / 2.",
       "Infinite loops from interval updates that fail to shrink (lo = mid instead of mid + 1 where required).",
       "Applying answer-search when the predicate is not actually monotone.",
-      "Using floating-point binary search without a termination criterion (iterations or interval width)."
+      "Derived pitfall (the cited binary search is discrete): floating-point binary search without a termination criterion (iteration count or interval width) may not terminate at the intended precision."
     ],
     "sources": [
       {
@@ -504,7 +576,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "graphs-traversal",
     "title": "Graphs: BFS, DFS & topological order",
     "module": "Graphs",
-    "reading": "CLRS 4e Ch. 20 “Elementary Graph Algorithms” (§20.2 BFS, §20.3 DFS, §20.4 topological sort); Sedgewick & Wayne §4.1 “Undirected Graphs” and §4.2 “Directed Graphs”; MIT 6.006 Lecture 9 “Breadth-First Search” and Lecture 10 “Depth-First Search”.",
+    "reading": "CLRS 4e Ch. 20 “Elementary Graph Algorithms” (§20.2 BFS, §20.3 DFS, §20.4 topological sort, §20.5 strongly connected components); Sedgewick & Wayne §4.1 “Undirected Graphs” and §4.2 “Directed Graphs”; MIT 6.006 Lecture 9 “Breadth-First Search” and Lecture 10 “Depth-First Search”; Tarjan (1972) for single-pass SCC.",
     "hours": 3,
     "normalWeek": 7,
     "accelerated": true,
@@ -513,13 +585,12 @@ export const DSA_UNITS: StudyUnit[] = [
       "BFS explores in layers and yields shortest paths (in edges) in unweighted graphs; DFS yields discovery/finish times that classify edges and detect cycles in directed graphs (CLRS Ch. 20).",
       "A topological order exists iff a directed graph is acyclic; it can be produced by DFS finish times (reverse order) or by Kahn's algorithm repeatedly removing zero-indegree vertices.",
       "Grids are implicit graphs: cells are vertices, moves are edges; visited marking at enqueue time prevents duplicate queue entries.",
-      "Strongly connected components (Kosaraju/Tarjan) build on DFS finish times — the same structure as topological order, applied to cyclic digraphs.",
-      "0-1 BFS and Dijkstra generalize BFS layering to weighted edges; plain BFS is the unit-weight special case."
+      "Strongly connected components: Kosaraju's algorithm runs DFS on the graph, then on its transpose in decreasing finish-time order (CLRS §20.5); Tarjan's algorithm finds them in one DFS using discovery indices, lowlink values, and a stack (Tarjan 1972).",
+      "Dijkstra's algorithm generalizes BFS layering to nonnegative weighted edges, replacing the FIFO queue with a priority queue keyed by distance; plain BFS is the unit-weight special case (CLRS Ch. 22, next unit)."
     ],
     "tradeoffs": [
       "BFS vs DFS: shortest unweighted paths and layer structure vs lower frontier memory and finish-time structure.",
-      "Iterative DFS with an explicit stack vs recursion: control over state vs simplicity, and stack-depth limits.",
-      "Adjacency as list of edges + offsets (CSR) trades build time for cache-friendly traversal in static graphs."
+      "Iterative DFS with an explicit stack vs recursion: control over state vs simplicity, and stack-depth limits."
     ],
     "pitfalls": [
       "Marking visited at dequeue instead of enqueue, causing exponential duplicate work in BFS on dense frontiers.",
@@ -542,6 +613,16 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lectures 9 and 10",
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Robert Tarjan, “Depth-First Search and Linear Graph Algorithms,” SIAM Journal on Computing 1(2), 1972, pp. 146–160",
+        "url": "https://doi.org/10.1137/0201010",
+        "kind": "original paper"
+      },
+      {
+        "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 22 “Single-Source Shortest Paths” (Dijkstra, cross-reference)",
+        "url": "https://mitpress.mit.edu/algorithms/",
+        "kind": "canonical textbook (assigned)"
       }
     ]
   },
@@ -549,7 +630,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "shortest-paths",
     "title": "Shortest paths",
     "module": "Graphs",
-    "reading": "CLRS 4e Ch. 22 “Single-Source Shortest Paths” (§22.1 Bellman-Ford, §22.3 Dijkstra) and Ch. 23 “All-Pairs Shortest Paths”; Sedgewick & Wayne §4.4 “Shortest Paths”; MIT 6.006 Lectures 11–14 (weighted shortest paths, Bellman-Ford, Dijkstra, Johnson).",
+    "reading": "CLRS 4e Ch. 22 “Single-Source Shortest Paths” (§22.1 Bellman-Ford, §22.3 Dijkstra) and Ch. 23 “All-Pairs Shortest Paths”; Sedgewick & Wayne §4.4 “Shortest Paths”; MIT 6.006 Lectures 11–14 (weighted shortest paths, Bellman-Ford, Dijkstra, Johnson); Hart, Nilsson & Raphael (1968) for A*; Nicholson (1966) for bidirectional search; Dial (1969) for bucket queues.",
     "hours": 3,
     "normalWeek": 7,
     "accelerated": true,
@@ -558,20 +639,20 @@ export const DSA_UNITS: StudyUnit[] = [
       "Bellman-Ford handles negative edges in O(VE) and detects negative cycles reachable from the source by one extra relaxation pass (CLRS §22.1).",
       "On a DAG, relaxing vertices in topological order gives shortest paths in Θ(V + E), even with negative edges (CLRS §22.2).",
       "Floyd-Warshall computes all-pairs shortest paths in Θ(V^3) via DP over intermediate-vertex sets (CLRS Ch. 23); Johnson's algorithm reweights to run Dijkstra from each vertex on sparse graphs.",
-      "A* search adds an admissible heuristic to Dijkstra's frontier order, preserving optimality while exploring fewer vertices when the heuristic is informative.",
+      "A* orders Dijkstra's frontier by g + h, where h estimates remaining cost: with an admissible heuristic (never overestimating) the first goal extraction is optimal in Hart, Nilsson & Raphael's (1968) formulation, reopening closed nodes if a better path appears; a consistent heuristic avoids reopening.",
       "Potentials/reweighting (Johnson) preserve shortest-path order while making weights nonnegative — reduced costs are the general tool."
     ],
     "tradeoffs": [
       "Dijkstra vs Bellman-Ford: speed under nonnegative weights vs generality with negative edges.",
-      "0-1 BFS with a deque (weights only 0/1) vs a general priority queue: same idea, cheaper frontier structure.",
+      "Bucket priority queues for bounded nonnegative integer weights (Dial 1969) vs a general priority queue: exact either way — the bucket range, not exactness, is what is traded. (The 0/1-weight deque method is the smallest such special case.)",
       "Single-source vs all-pairs: repeated Dijkstra on sparse graphs vs Floyd-Warshall's simplicity on dense small graphs.",
-      "Bidirectional Dijkstra trades implementation complexity (meeting condition) for a smaller explored region."
+      "Bidirectional Dijkstra (Nicholson 1966) trades implementation complexity for a smaller explored region; stopping when the frontiers first touch is not sufficient — track the best complete path found and stop only when the two frontier minima prove it cannot improve."
     ],
     "pitfalls": [
       "Running Dijkstra with negative edges because “it usually works” — the greedy extraction invariant breaks.",
       "Overflow when adding a weight to an infinity sentinel for unreachable vertices.",
       "Stale priority-queue entries: skip popped entries whose distance exceeds the recorded best.",
-      "Reporting distances for vertices reachable from a negative cycle as finite numbers instead of ill-defined/-infinity."
+      "Derived pitfall/convention (from CLRS Ch. 22 negative-cycle detection): vertices reachable from a negative cycle have no finite shortest path; reporting a finite number instead of ill-defined/-infinity is wrong."
     ],
     "sources": [
       {
@@ -588,6 +669,21 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.006 Introduction to Algorithms (Spring 2020) — Lectures 11–14",
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Peter E. Hart, Nils J. Nilsson, and Bertram Raphael, “A Formal Basis for the Heuristic Determination of Minimum Cost Paths,” IEEE Transactions on Systems Science and Cybernetics SSC-4(2), 1968, pp. 100–107",
+        "url": "https://doi.org/10.1109/TSSC.1968.300136",
+        "kind": "original paper"
+      },
+      {
+        "title": "T. A. J. Nicholson, “Finding the Shortest Route Between Two Points in a Network,” The Computer Journal 9(3), 1966, pp. 275–280",
+        "url": "https://doi.org/10.1093/comjnl/9.3.275",
+        "kind": "original paper"
+      },
+      {
+        "title": "Robert B. Dial, “Algorithm 360: Shortest-Path Forest with Topological Ordering,” Communications of the ACM 12(11), 1969, pp. 632–633",
+        "url": "https://doi.org/10.1145/363269.363610",
+        "kind": "original paper"
       }
     ]
   },
@@ -595,7 +691,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "minimum-spanning-trees",
     "title": "Minimum spanning trees",
     "module": "Graphs",
-    "reading": "CLRS 4e Ch. 21 “Minimum Spanning Trees” (§21.2 Kruskal and Prim); Sedgewick & Wayne §4.3 “Minimum Spanning Trees”; MIT 6.046J Lecture 12 “Greedy Algorithms: Minimum Spanning Tree”.",
+    "reading": "CLRS 4e Ch. 21 “Minimum Spanning Trees” (§21.2 Kruskal and Prim); Sedgewick & Wayne §4.3 “Minimum Spanning Trees”; MIT 6.046J Lecture 12 “Greedy Algorithms: Minimum Spanning Tree”; Borůvka (1926), translated in Nešetřil et al. (2001); Dial (1969) for bucket queues.",
     "hours": 2.5,
     "normalWeek": 8,
     "accelerated": true,
@@ -604,19 +700,19 @@ export const DSA_UNITS: StudyUnit[] = [
       "Kruskal sorts edges and adds each that joins two components (union-find); Prim grows one tree by repeatedly adding the lightest edge leaving it (priority queue).",
       "MSTs are defined for connected undirected weighted graphs; a disconnected graph has a minimum spanning forest.",
       "The MST minimizes total weight and also minimizes the maximum edge weight along tree paths between any pair (minimax path property) — a consequence of the cut property.",
-      "Borůvka's algorithm grows components in parallel phases — the MST method that parallelizes naturally (CLRS Ch. 21 exercises/context).",
-      "Maximum spanning tree and minimum bottleneck spanning tree are the same cut-property machinery with comparisons flipped."
+      "Borůvka's algorithm (1926) grows components in phases: each component selects its lightest outgoing edge and components merge along the selected edges, so selections within a phase are simultaneous (with tie-breaking needed under equal weights); English translation in Nešetřil, Milková & Nešetřilová (2001).",
+      "Derived consequences of the cut property: a maximum spanning tree follows by reversing comparisons; a minimum-bottleneck spanning tree is not obtained by flipping — an MST itself minimizes the largest edge weight over spanning trees."
     ],
     "tradeoffs": [
       "Kruskal vs Prim: edge-sorted, component-based growth suits sparse graphs; Prim with a heap suits dense graphs without sorting all edges.",
       "Lazy vs eager Prim: stale heap entries vs indexed decrease-key.",
-      "Edge-weight scaling/quantization (bucket Prim/Kruskal) trades exactness of representation for speed on bounded integer weights."
+      "Bucket priority queues in Prim's algorithm on bounded integer weights (bucket queues: Dial 1969) are exact — what is traded is bucket range/memory and scanning cost against heap log factors, not exactness of the result."
     ],
     "pitfalls": [
       "Applying MST algorithms to directed graphs (that is a different problem, arborescences).",
       "Assuming the MST is unique when equal-weight edges exist.",
       "Confusing MST path weight with shortest-path weight between two vertices.",
-      "Self-loops and parallel edges: self-loops never join an MST; parallel edges keep only the lightest candidate effectively."
+      "Derived pitfall (from the cut property / spanning-tree definition): self-loops never join an MST (they cross no cut); among parallel edges only a lightest one can be in an MST."
     ],
     "sources": [
       {
@@ -633,6 +729,16 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lecture 12",
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Jaroslav Nešetřil, Eva Milková, and Helena Nešetřilová, “Otakar Borůvka on Minimum Spanning Tree Problem: Translation of Both the 1926 Papers, Comments, History,” Discrete Mathematics 233(1–3), 2001, pp. 3–36",
+        "url": "https://doi.org/10.1016/S0012-365X(00)00224-7",
+        "kind": "original papers in translation"
+      },
+      {
+        "title": "Robert B. Dial, “Algorithm 360: Shortest-Path Forest with Topological Ordering,” Communications of the ACM 12(11), 1969, pp. 632–633",
+        "url": "https://doi.org/10.1145/363269.363610",
+        "kind": "original paper"
       }
     ]
   },
@@ -648,14 +754,11 @@ export const DSA_UNITS: StudyUnit[] = [
       "Union by rank/size plus path compression gives near-constant amortized cost per operation: O(α(n)) with α the inverse Ackermann function (CLRS Ch. 19).",
       "Path compression flattens the tree during find; union by rank keeps trees shallow before compression.",
       "Union-find answers connectivity under edge insertions only; deletions generally require rebuilding or a different structure.",
-      "It is the component oracle inside Kruskal's algorithm and in incremental-connectivity problems.",
-      "Weighted union-find stores parity/offset to the root, answering same/different or difference constraints and detecting contradictions.",
-      "Offline dynamic connectivity processes deletions by divide-and-conquer over time intervals with rollback union-find — insertions-only structure, time-reversed."
+      "It is the component oracle inside Kruskal's algorithm and in incremental-connectivity problems."
     ],
     "tradeoffs": [
       "Union by rank vs by size: equivalent asymptotic guarantees; size also tracks component cardinality for free.",
-      "Iterative path halving vs recursive full compression: constant factors and stack depth.",
-      "Rollback (undo stack, no path compression) vs compression: undoability trades against find speed."
+      "Iterative path halving vs recursive full compression: constant factors and stack depth."
     ],
     "pitfalls": [
       "Forgetting path compression and then claiming near-constant finds.",
@@ -680,7 +783,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "divide-and-conquer",
     "title": "Divide & conquer",
     "module": "Algorithms",
-    "reading": "CLRS 4e Ch. 4 “Divide-and-Conquer” (recurrence methods including the master method); MIT 6.046J Lecture 2 “Divide & Conquer: Convex Hull, Median Finding”.",
+    "reading": "CLRS 4e Ch. 4 “Divide-and-Conquer” (recurrence methods including the master method); MIT 6.046J Lecture 2 “Divide & Conquer: Convex Hull, Median Finding”; Kleinberg & Tardos §5.4 (closest pair); Akra & Bazzi (1998); Sedgewick & Wayne §2.2–§2.3 (cutoffs).",
     "hours": 3,
     "normalWeek": 9,
     "accelerated": false,
@@ -689,19 +792,19 @@ export const DSA_UNITS: StudyUnit[] = [
       "Mergesort-style splitting enables O(n log n) counting of cross pairs (inversions) during the merge, because both halves are sorted when combined.",
       "Quickselect finds the k-th smallest in expected Θ(n) by recursing into one partition side only; median-of-medians gives worst-case linear selection (CLRS Ch. 9, medians and order statistics).",
       "Karatsuba/Strassen show that reducing the number of subproblems can beat optimizing the combine step (CLRS Ch. 4).",
-      "Closest pair of points is the geometric D&C template: split by x, merge step scans a strip in y order (CLRS Ch. 33 context).",
-      "Master-method gaps (f(n) not polynomially separated from n^{log_b a}) need recursion-tree or Akra-Bazzi analysis instead of forcing a case."
+      "Closest pair of points is the geometric divide-and-conquer template: split by x, recurse on each half, then scan the vertical strip around the dividing line in y order, comparing each point with only constantly many successors (Kleinberg & Tardos, Algorithm Design, §5.4 “Finding the Closest Pair of Points”).",
+      "Master-method gaps (f(n) not polynomially separated from n^{log_b a}, or unequal subproblem sizes) need recursion-tree analysis (CLRS Ch. 4) or the Akra–Bazzi method for generalized recurrences (Akra & Bazzi 1998) instead of forcing a case."
     ],
     "tradeoffs": [
       "Divide & conquer vs DP: independent subproblems vs overlapping subproblems needing memoization.",
       "Randomized pivot (expected bound, simple) vs deterministic median-of-medians (worst-case bound, larger constants).",
-      "Threshold to a simpler base algorithm (insertion sort under mergesort/quicksort) trades code paths for constant-factor gains."
+      "Threshold to a simpler base algorithm: mergesort/quicksort switch to insertion sort on small subarrays, trading extra code paths for constant-factor gains (Sedgewick & Wayne §2.2–§2.3; cutoff sizes there are implementation choices, not universal constants)."
     ],
     "pitfalls": [
       "Recursing into both halves when the answer lies in one (selection), losing the linear bound.",
       "Copying arrays at every level without accounting for the extra Θ(n log n) space/time.",
       "Base cases that fail on empty or single-element ranges.",
-      "Recursion depth Θ(n) from unbalanced splits (sorted input, first-element pivot) causing stack overflow."
+      "Derived pitfall (from unbalanced splits, CLRS Ch. 4/Ch. 7): recursion depth Θ(n) from degenerate splits (sorted input, first-element pivot) causing stack overflow."
     ],
     "sources": [
       {
@@ -713,6 +816,21 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lecture 2",
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Algorithm Design (Kleinberg & Tardos) — §5.4 “Finding the Closest Pair of Points”",
+        "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithm-design/P200000003259",
+        "kind": "canonical textbook (assigned)"
+      },
+      {
+        "title": "Mohamad Akra and Louay Bazzi, “On the Solution of Linear Recurrence Equations,” Computational Optimization and Applications 10(2), 1998, pp. 195–210",
+        "url": "https://doi.org/10.1023/A:1018373005182",
+        "kind": "original paper"
+      },
+      {
+        "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §2.2–§2.3 (insertion-sort cutoffs)",
+        "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+        "kind": "canonical textbook (assigned)"
       }
     ]
   },
@@ -720,7 +838,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "dynamic-programming",
     "title": "Dynamic programming",
     "module": "Algorithms",
-    "reading": "CLRS 4e Ch. 14 “Dynamic Programming”; MIT 6.006 Lectures 15–18 (DP parts 1–4); MIT 6.046J Lecture 10 “Dynamic Programming: Advanced DP”.",
+    "reading": "CLRS 4e Ch. 14 “Dynamic Programming”; MIT 6.006 Lectures 15–18 (DP parts 1–4); MIT 6.046J Lecture 10 “Dynamic Programming: Advanced DP”; Held & Karp (1962) for subset DP; Hirschberg (1975) for recomputation-based reconstruction.",
     "hours": 5,
     "normalWeek": 10,
     "accelerated": true,
@@ -729,19 +847,18 @@ export const DSA_UNITS: StudyUnit[] = [
       "Memoized recursion (top-down) and tabulated iteration (bottom-up) compute the same states; bottom-up makes space optimization (rolling arrays) straightforward when transitions reach back a bounded distance.",
       "Knapsack-style DP over capacity is pseudo-polynomial: polynomial in the numeric capacity, exponential in its bit length (MIT 6.006 Lecture 18 treats pseudopolynomial time).",
       "Reconstructing an optimal solution needs parent/choice pointers or a second pass comparing DP values; the optimum value alone does not encode the choices.",
-      "Bitmask DP over subsets (TSP Held-Karp O(n^2 2^n)) is DP state design where the state itself is a set (CLRS Ch. 14 context).",
-      "DP with monotone queue / divide-and-conquer optimization applies when argmin is monotone — an optimization to verify, not assume."
+      "Subset DP: Held–Karp solves TSP exactly in O(n^2 2^n) with states (subset visited, last city) — the state itself is a set, represented in modern implementations as a bitmask (Held & Karp 1962)."
     ],
     "tradeoffs": [
       "State size vs transition cost: total work is (number of states) × (work per state); shrinking either is the main optimization.",
       "Top-down computes only reachable states; bottom-up avoids recursion overhead and enables rolling-array space savings.",
-      "Checkpointing/recomputation trades time to reconstruct solutions when storing full parent tables is too much memory."
+      "Recomputation vs stored choices: Hirschberg's linear-space LCS algorithm reconstructs an optimal solution by recomputing DP rows in a divide-and-conquer pass instead of storing a full parent table — time traded for space (Hirschberg 1975)."
     ],
     "pitfalls": [
       "Defining a state that omits information the recurrence needs (not a sufficient statistic of the past).",
       "Iterating in an order that reads states not yet computed (especially in-place 0/1 knapsack direction).",
       "Claiming polynomial time for capacity-indexed DP without the pseudo-polynomial caveat.",
-      "Integer overflow in DP counts (number of ways) — use 64-bit or modular arithmetic as specified."
+      "Derived pitfall (fixed-width arithmetic): integer overflow in DP counts (number of ways) — use 64-bit or modular arithmetic as specified."
     ],
     "sources": [
       {
@@ -758,6 +875,16 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lecture 10",
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "Michael Held and Richard M. Karp, “A Dynamic Programming Approach to Sequencing Problems,” Journal of the Society for Industrial and Applied Mathematics 10(1), 1962, pp. 196–210",
+        "url": "https://doi.org/10.1137/0110015",
+        "kind": "original paper"
+      },
+      {
+        "title": "D. S. Hirschberg, “A Linear Space Algorithm for Computing Maximal Common Subsequences,” Communications of the ACM 18(6), 1975, pp. 341–343",
+        "url": "https://doi.org/10.1145/360825.360861",
+        "kind": "original paper"
       }
     ]
   },
@@ -765,7 +892,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "greedy",
     "title": "Greedy algorithms",
     "module": "Algorithms",
-    "reading": "CLRS 4e Ch. 15 “Greedy Algorithms”; MIT 6.046J Lecture 1 “Overview, Interval Scheduling” and Lecture 12 “Greedy Algorithms: Minimum Spanning Tree”.",
+    "reading": "CLRS 4e Ch. 15 “Greedy Algorithms”; MIT 6.046J Lecture 1 “Overview, Interval Scheduling” and Lecture 12 “Greedy Algorithms: Minimum Spanning Tree”; Moore (1968) for priority-queue scheduling with feasibility repair.",
     "hours": 3.5,
     "normalWeek": 11,
     "accelerated": true,
@@ -774,19 +901,19 @@ export const DSA_UNITS: StudyUnit[] = [
       "Interval scheduling (max number of non-overlapping intervals) is solved by earliest-finish-time greedy; Huffman coding and MST algorithms are the other canonical CLRS examples.",
       "Greedy fails without the exchange property: coin systems where largest-first is suboptimal, and weighted interval scheduling, both need DP instead.",
       "Sorting by the right key is usually the whole algorithm; identifying that key is the design step.",
-      "Huffman coding is greedy with a matroid-like exchange proof; its optimality is for prefix codes with given frequencies (CLRS Ch. 15).",
+      "Huffman coding is greedy with an exchange/greedy-choice proof (the two least-frequent symbols can be deepest siblings in some optimal prefix code); its optimality is for prefix codes with given frequencies. It is not a matroid algorithm (CLRS Ch. 15).",
       "Fractional knapsack is greedy by value density; 0/1 knapsack is not — divisibility is exactly what makes the exchange work."
     ],
     "tradeoffs": [
       "Greedy vs DP: O(n log n) sort-and-scan when an exchange argument holds vs O(n^2)-style state DP when it does not.",
       "Proving greedily vs testing on examples: examples can refute a greedy rule but never prove it.",
-      "Greedy with a priority queue (scheduling to maximize jobs/profit) trades a log factor for feasibility repair."
+      "Greedy with a priority queue, feasibility repair form: to maximize the number of on-time jobs on one machine, scan by due date keeping accepted jobs in a max-heap by processing time, dropping the longest accepted job whenever the schedule becomes infeasible (Moore 1968) — a log factor buys the repair step. This is specific to that problem, not a general profit-scheduling rule."
     ],
     "pitfalls": [
       "Choosing the intuitively local optimum (earliest start, shortest interval) instead of the provable one (earliest finish).",
       "Applying greedy to weighted variants of unweighted problems.",
       "Tie-breaking that breaks feasibility (equal finish times, zero-length intervals).",
-      "Sorting by ratio with floating-point division instead of cross-multiplication, inviting precision ties."
+      "Derived pitfall (numerical): sorting by ratio with floating-point division instead of cross-multiplication invites precision ties; cross-multiplication in fixed-width arithmetic needs its own overflow care."
     ],
     "sources": [
       {
@@ -798,6 +925,11 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "MIT 6.046J Design and Analysis of Algorithms (Spring 2015) — Lectures 1 and 12",
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
+      },
+      {
+        "title": "J. Michael Moore, “An n Job, One Machine Sequencing Algorithm for Minimizing the Number of Late Jobs,” Management Science 15(1), 1968, pp. 102–109",
+        "url": "https://doi.org/10.1287/mnsc.15.1.102",
+        "kind": "original paper"
       }
     ]
   },
@@ -805,7 +937,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "backtracking",
     "title": "Backtracking & search",
     "module": "Algorithms",
-    "reading": "Knuth, TAOCP Vol. 4B, §7.2.2 “Backtrack Programming”; Sedgewick & Wayne §5.4 “Regular Expressions” (DFS over an NFA as implicit search).",
+    "reading": "Knuth, TAOCP Vol. 4B, §7.2.2 “Backtrack Programming”; Sedgewick & Wayne §5.4 “Regular Expressions” (DFS over an NFA as implicit search); Horowitz & Sahni (1974) for meet-in-the-middle; Land & Doig (1960) for branch-and-bound.",
     "hours": 3,
     "normalWeek": 11,
     "accelerated": false,
@@ -814,19 +946,17 @@ export const DSA_UNITS: StudyUnit[] = [
       "State must be restored exactly on backtrack (undo each choice); incremental constraint checks (e.g. occupied columns/diagonals) turn O(n) checks into O(1).",
       "Ordering choices (most-constrained first) and forward checking prune earlier; these change constants/exponents in practice, not the worst-case class.",
       "When subproblems repeat across branches, memoization converts backtracking into DP; when they do not, exhaustive search may be inherent (NP-complete problems, CLRS Ch. 34).",
-      "Constraint propagation (arc consistency) plus backtracking is the CSP solver pattern; ordering and propagation strength decide feasibility (Knuth §7.2.2 context).",
-      "Meet-in-the-middle and branch-and-bound are search-space reductions when pure pruning is insufficient."
+      "Two distinct search-space reductions when pure pruning is insufficient: meet-in-the-middle splits the choices, enumerates each half, and joins the halves (Horowitz & Sahni 1974, knapsack); branch-and-bound prunes subtrees whose bound cannot beat the incumbent (Land & Doig 1960)."
     ],
     "tradeoffs": [
       "DFS backtracking vs BFS/iterative deepening: memory proportional to depth vs frontier size.",
-      "Pruning strength vs per-node overhead: expensive bounds only pay if they cut large subtrees.",
-      "Iterative deepening A* trades re-expansion for memory bounds in heuristic search."
+      "Pruning strength vs per-node overhead: expensive bounds only pay if they cut large subtrees."
     ],
     "pitfalls": [
       "Forgetting to undo a choice, corrupting sibling branches.",
       "Generating permutations where combinations were intended (duplicate solutions).",
       "Recursion depth and repeated copying of the partial solution at every node.",
-      "Pruning with a bound that is not admissible, cutting off optimal solutions."
+      "Pruning with an invalid bound cuts off optimal solutions: for minimization, a subtree lower bound must never overestimate the subtree's true optimum (bound validity in Land & Doig 1960; cf. Knuth §7.2.2 cutoff soundness)."
     ],
     "sources": [
       {
@@ -843,6 +973,16 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "Introduction to Algorithms, 4th edition (CLRS) — Ch. 34 “NP-Completeness”",
         "url": "https://mitpress.mit.edu/algorithms/",
         "kind": "canonical textbook (assigned)"
+      },
+      {
+        "title": "Ellis Horowitz and Sartaj Sahni, “Computing Partitions with Applications to the Knapsack Problem,” Journal of the ACM 21(2), 1974, pp. 277–292",
+        "url": "https://doi.org/10.1145/321812.321823",
+        "kind": "original paper"
+      },
+      {
+        "title": "Ailsa H. Land and Alison G. Doig, “An Automatic Method of Solving Discrete Programming Problems,” Econometrica 28(3), 1960, pp. 497–520",
+        "url": "https://doi.org/10.2307/1910129",
+        "kind": "original paper"
       }
     ]
   },
@@ -850,7 +990,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "bit-manipulation",
     "title": "Bit manipulation",
     "module": "Foundations",
-    "reading": "Warren, Hacker's Delight 2e, Ch. 2 “Basics” (manipulating rightmost bits) and Ch. 5 “Counting Bits”; Knuth, TAOCP Vol. 4A, §7.1 “Zeros and Ones” (bitwise tricks).",
+    "reading": "Warren, Hacker's Delight 2e, Ch. 2 “Basics” (manipulating rightmost bits) and Ch. 5 “Counting Bits”; Knuth, TAOCP Vol. 4A, §7.1 “Zeros and Ones” (bitwise tricks); Warren Ch. 13 “Gray Code”.",
     "hours": 2.5,
     "normalWeek": 12,
     "accelerated": false,
@@ -860,22 +1000,22 @@ export const DSA_UNITS: StudyUnit[] = [
       "A bitmask over a small universe (say ≤ 20 elements, an estimate for feasible 2^n state spaces) encodes subsets as integers; iterating submask = (submask - 1) & mask enumerates subsets of a set.",
       "Shifts and masks implement field extraction/insertion; signed right shift is arithmetic in most languages, so mask after shifting when a logical shift is intended.",
       "Parallel bit DP / SWAR processes multiple fields in one word — Hacker's Delight's central technique family (Warren).",
-      "Gray code ordering changes one bit per step, useful when subset enumeration cost is per-change."
+      "Gray code ordering changes one bit per step (Warren, Hacker's Delight 2e, Ch. 13 “Gray Code”); derived application: subset enumeration where successive subsets differ by one element, so per-change update cost stays small."
     ],
     "tradeoffs": [
       "Bit tricks vs arithmetic/lookup: branchless speed and compactness vs readability and width assumptions.",
       "Subset DP over masks O(3^n)-style enumeration vs meet-in-the-middle for larger universes.",
-      "Precomputed tables (popcount per byte) vs builtin instructions: portability vs speed."
+      "Precomputed tables (popcount per byte; Warren Ch. 5) trade memory for fewer arithmetic steps; builtin popcount instructions, where a language/platform exposes them, trade portability for platform dependence — measure on the target rather than assuming."
     ],
     "pitfalls": [
       "Assuming a fixed integer width (32 vs 64 bits) across languages; Python integers are unbounded, so mask explicitly.",
       "Shifting by the full width or more, which is undefined behavior in C/C++.",
       "Sign-extension surprises when testing the top bit of a signed value.",
-      "Mixing signed and unsigned comparisons after masking, flipping order for high-bit values."
+      "Derived pitfall (from Warren Ch. 2 comparison/sign material): mixing signed and unsigned comparisons after masking, flipping order for high-bit values."
     ],
     "sources": [
       {
-        "title": "Hacker's Delight, 2nd edition (Warren) — Ch. 2, Ch. 5",
+        "title": "Hacker's Delight, 2nd edition (Warren) — Ch. 2, Ch. 5, Ch. 13",
         "url": "https://www.pearson.com/en-us/subject-catalog/p/hacker-s-delight/P200000000672/9780133085013",
         "kind": "canonical textbook (assigned)"
       },
@@ -890,7 +1030,7 @@ export const DSA_UNITS: StudyUnit[] = [
     "id": "string-algorithms",
     "title": "String algorithms: KMP & rolling hash",
     "module": "Algorithms",
-    "reading": "CLRS 4e Ch. 32 “String Matching”; Sedgewick & Wayne §5.3 “Substring Search” (KMP, Boyer-Moore, Rabin-Karp); booksite Ch. 5 overview.",
+    "reading": "CLRS 4e Ch. 32 “String Matching”; Sedgewick & Wayne §5.3 “Substring Search” (KMP, Boyer-Moore, Rabin-Karp); booksite Ch. 5 overview; Sedgewick & Wayne §6.3 “Suffix Arrays”; Gusfield (1997) Ch. 1 for the Z-algorithm.",
     "hours": 3.5,
     "normalWeek": 12,
     "accelerated": false,
@@ -899,8 +1039,8 @@ export const DSA_UNITS: StudyUnit[] = [
       "Rabin-Karp compares rolling-hash fingerprints of each window in O(1) amortized update per slide; hash matches must be verified character-by-character unless collision probability is accepted and bounded by design (modulus/base choice).",
       "Boyer-Moore skips ahead using mismatched-character information and is sublinear on typical inputs per Sedgewick & Wayne §5.3; its worst case depends on the variant.",
       "The prefix function also answers period/border questions about a single string (smallest period, longest border).",
-      "Z-algorithm computes longest prefix matches at every position in Θ(n), answering the same border/period questions as the prefix function.",
-      "Suffix arrays + LCP answer substring queries (longest repeated substring, pattern count) after O(n log n) construction — preprocessing tradeoff again."
+      "The Z-algorithm computes, at every position, the longest prefix match starting there, in Θ(n) total (Gusfield, Algorithms on Strings, Trees, and Sequences, Ch. 1, §§1.4–1.5); Z-values support border/period-style questions about a string, though they are not identical information to the prefix function in every use.",
+      "Suffix arrays + LCP array answer substring queries (longest repeated substring, pattern occurrence count) after preprocessing — the preprocessing tradeoff again (Sedgewick & Wayne §6.3 “Suffix Arrays”; construction cost depends on the construction method, so no single bound is claimed here)."
     ],
     "tradeoffs": [
       "KMP guaranteed linear vs Rabin-Karp expected linear with simpler extension to multiple patterns / 2D matching.",
@@ -911,7 +1051,7 @@ export const DSA_UNITS: StudyUnit[] = [
       "Off-by-one in the prefix function (proper prefix, not the whole string).",
       "Reporting overlapping occurrences incorrectly by resetting the match length to 0 instead of following the prefix link.",
       "Negative values after modular subtraction in rolling hash updates.",
-      "Confusing 0-based occurrence positions with 1-based in output specs."
+      "Derived pitfall (output specification): confusing 0-based occurrence positions with 1-based in output specs."
     ],
     "sources": [
       {
@@ -920,7 +1060,7 @@ export const DSA_UNITS: StudyUnit[] = [
         "kind": "canonical textbook (assigned)"
       },
       {
-        "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §5.3",
+        "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §5.3, §6.3",
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
         "kind": "canonical textbook (assigned)"
       },
@@ -928,6 +1068,16 @@ export const DSA_UNITS: StudyUnit[] = [
         "title": "Algorithms, 4th edition booksite (Princeton) — Ch. 5 “Strings” overview (§5.3 Substring Search)",
         "url": "https://algs4.cs.princeton.edu/50strings/",
         "kind": "university course material (booksite)"
+      },
+      {
+        "title": "Algorithms on Strings, Trees, and Sequences (Gusfield, Cambridge University Press, 1997) — Ch. 1, §§1.4–1.5 (Z-algorithm)",
+        "url": "https://doi.org/10.1017/CBO9780511574931",
+        "kind": "canonical textbook (assigned)"
+      },
+      {
+        "title": "Algorithms, 4th edition (Sedgewick & Wayne) — §6.3 “Suffix Arrays”",
+        "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
+        "kind": "canonical textbook (assigned)"
       }
     ]
   }
@@ -2228,7 +2378,7 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   "id": "dsa-card-dynamic-programming-cov4",
   "unitId": "dynamic-programming",
   "front": "Total DP work formula?",
-  "back": "(Number of states) × (work per state). Shrinking either factor — smaller state, cheaper transition (prefix sums, monotone queue, bounded reach-back) — is the main optimization lever."
+  "back": "(Number of states) × (work per state). Shrinking either factor — smaller state, cheaper transition (prefix sums, bounded reach-back) — is the main optimization lever."
 },
 {
   "id": "dsa-card-dynamic-programming-cov5",
@@ -5866,7 +6016,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
   "sampleInput": "3 5\nSAME 1 2\nDIFF 2 3\nASK 1 3\nASK 1 2\nSAME 1 3\n",
   "sampleOutput": "DIFF\nSAME\nCONTRADICTION\n",
   "hints": [
-    "Weighted union-find: store parity (xor) from each node to its root.",
+    "Extension beyond the assigned reading (weighted union-find is not covered in CLRS Ch. 19 or Sedgewick & Wayne §1.5): store parity (xor) from each node to its root.",
     "Assertion a xor b = w either merges components with a chosen root parity or is checked against existing parities."
   ],
   "sources": [
