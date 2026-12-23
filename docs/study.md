@@ -36,7 +36,7 @@ without an uploaded lecture render an explicit empty state. See
 - DSA content (public): `src/lib/dsa/content.ts`. Hidden tests +
   reference solutions (server-only): `src/lib/dsa/exercises-server.ts`,
   imported exclusively by the judge API route.
-- Shared types/identity/access: `src/lib/study/`.
+- Shared types/identity: `src/lib/study/`.
 - Progress in D1 (`personal-website`, binding `DB`): `study_*` tables
   partitioned by `(user_id, section)` since migration `0007`;
   `judge_submissions` and `study_rubric_attempts` hold judged attempts.
@@ -48,10 +48,8 @@ without an uploaded lecture render an explicit empty state. See
 Content and media are public on the study hosts; only persistence
 (state/drafts/history APIs, judge submission storage) requires an
 account and fails closed signed-out (401, no data). Routes are
-`noindex` and absent from the sitemap. Cloudflare Access currently
-still gates both study hosts at the edge as a transition measure —
-see "Public auth" below for the removal sequence. Do not remove
-Access until auth + email are verified in production.
+`noindex` and absent from the sitemap. No edge gate: study hosts
+are public; Better Auth session is the only identity.
 
 ## Code judge (Cloudflare Containers, separate Worker)
 
@@ -59,8 +57,8 @@ The judge is its own Worker (`judge-worker/`, name `study-judge`) with a
 Container (Durable Object Container API, `standard-1`, internet
 disabled, 10-minute inactivity sleep). It has **no public route**
 (`workers_dev: false`, no routes): the only ingress is the site's
-`JUDGE` service binding, called from `/api/judge` after the
-Access/JWT identity check. Keeping the Durable Object out of the
+`JUDGE` service binding, called from `/api/judge` (quota-checked;
+submissions stored only for signed-in users). Keeping the Durable Object out of the
 OpenNext site Worker preserves Worker Previews (DO-managed Containers
 are unsupported there) and Version URLs.
 
@@ -82,7 +80,7 @@ so v1 clients keep working. Submit returns verdict (`accepted` /
 `firstFailure`: the first failing test's input/expected/actual
 (each capped at 4000 chars) for a token-diff view. Disclosing one
 hidden test per failed submission is an accepted tradeoff for this
-private tool; remaining tests stay hidden. Comparison is
+study tool; remaining tests stay hidden. Comparison is
 whitespace-insensitive token equality. Java solutions must define
 `public class Main`; Go is single-file stdlib.
 
@@ -107,18 +105,16 @@ Progress is partitioned by `user_id` (migration `0006`) and `section`
 (migration `0007`). `study_users(id, email, created_at)`: `id` is a stable
 opaque UUID, never the email. The single auth-to-data seam is
 `resolveStudyUser()` in `src/lib/study/identity.ts`: Better Auth
-session (verified email) first, Cloudflare Access JWT as transition
-fallback → provisioned `study_users` row by normalized email →
-`userId` every query is scoped to. The client never sends a user
-id. Dev bypass resolves to `dev@localhost`. See "Public auth"
-below for rollout and Access removal.
+session (verified email) only, else fail closed → provisioned
+`study_users` row by normalized email → `userId` every query is
+scoped to. The client never sends a user id. See "Public auth"
+below.
 
 ## Migration rollout
 
 ### 0007 (study hub) — run back to back
 
 1. Deploy `judge-worker/` (above) so the `JUDGE` binding target exists.
-2. Update the Access application paths (above).
 3. Apply migration `0007` to production D1 (console paste or
    `npx wrangler d1 migrations apply DB --remote`). Existing rows keep
    their data with `section='system-design'`; old code still serves
@@ -143,8 +139,8 @@ drafts code: until the table exists `/api/drafts` answers 503
 and the client keeps localStorage-only drafts with a visible
 "saved on this device only" indicator. No other API depends on it.
 Per-problem routes (`/dsa/practice/[exerciseId]`,
-`/system-design/practice/[promptId]`) sit under the whole-host
-Access destinations — no Access change needed.
+`/system-design/practice/[promptId]`) are host-guarded study
+routes.
 
 ### 0009 (legacy naming removal) — run back to back
 
@@ -171,12 +167,11 @@ Generated lectures live in the **private** R2 bucket `study-lectures`
 (no public access, no custom domain), bound as `LECTURES` in
 `wrangler.jsonc` (mirrored in `previews`; serving is read-only). The
 only ingress is `GET|HEAD /api/lecture/[section]/[unit]/[file]`
-(`src/lib/study/lecture-handler.ts`): it sits under the existing
-whole-host Access destination on both study subdomains,
-re-validates identity server-side first (fail-closed), whitelist-
-validates the path, and streams from R2 with HTTP Range support
+(`src/lib/study/lecture-handler.ts`): it requires a signed
+expiring media token (see "Public auth"), whitelist-validates
+the path, and streams from R2 with HTTP Range support
 (206/Content-Range for seeking, 416 unsatisfiable), ETag/304, and
-`Cache-Control: private`.
+`Cache-Control: public`.
 
 Object key layout (six files per unit):
 
@@ -198,7 +193,7 @@ mechanism (`lecture-progress` kind, localStorage + D1).
 
 Upload procedure: bucket `study-lectures` exists (public access
 disabled). Upload each generated unit's files to the keys above via
-the scoped R2 token helper, verify a signed-in Range request returns
+the scoped R2 token helper, verify a token-signed Range request returns
 206, then add the `lectures.ts` entries and deploy.
 
 ## Language library
@@ -224,9 +219,8 @@ library/<family-id>/<language>/deep-transcript.md
 ```
 
 Only ingress: `GET|HEAD /api/library/[family]/[language]/[file]`
-(shared handler with the lecture route — identity-first fail-closed,
-whitelist-validated, Range/ETag/`Cache-Control: private`; sits under
-the whole-host Access destination, no dashboard change).
+(shared handler with the lecture route — signed-token gated,
+whitelist-validated, Range/ETag/`Cache-Control: public`).
 
 Manifest: `src/lib/study/library.ts` holds hand-maintained family
 metadata (title/blurb/related DSA units for every family) plus a
@@ -247,8 +241,7 @@ never a placeholder player. A generated family missing metadata in
 
 ## Local development
 
-`next dev` with `CF_ACCESS_DEV_BYPASS=1` skips the Access check (ignored
-in production builds). Without a local D1 binding the APIs answer 503
+Without a local D1 binding the APIs answer 503
 and the UI reports unavailability — never fabricated progress. For full
 local sync use `npm run preview` (Worker + local D1) after applying
 migrations locally; the judge additionally needs Docker for
@@ -257,13 +250,11 @@ directly and point a local binding at it.
 
 ## Setup status
 
-- Live since 2026-12-20/21: Zero Trust Free (team `paulpan`), Access
-  app "Study Hub" covering both study subdomains (whole host), vars
-  pinned in `wrangler.jsonc`, `study_*` tables in `personal-website`
-  D1 (migrations `0005`–`0009` applied), judge Worker deployed,
-  lectures + language library uploaded to R2 and wired, signed-out
-  verified (subdomains redirect to Access; main hosts 404 study
-  paths). Invite-only: owner plus invited emails in one Include rule.
+- Live: public study hosts (no edge gate), Better Auth + Google
+  SSO, `study_*` tables in `personal-website` D1 (migrations
+  `0005`–`0010` applied), judge Worker deployed, lectures +
+  language library in R2 and wired, signed-out consumption with
+  local progress, signed-in sync. Main hosts 404 study paths.
 
 ## Public auth (Better Auth) + signed-out mode
 
@@ -285,8 +276,8 @@ verification/reset mail via the Cloudflare Email Service
 `send_email` binding (`EMAIL`, from `no-reply@auth.paulpan.net` or
 `no-reply@auth.panpaul.com` by host; auth subdomain so apex DMARC
 `p=none` monitoring stays untouched). Identity seam
-(`src/lib/study/identity.ts`): Better Auth session first, Cloudflare
-Access JWT as transition fallback, else fail closed. Signing up
+(`src/lib/study/identity.ts`): Better Auth session only, else
+fail closed. Signing up
 with the same verified email claims the existing `study_users` row
 (owner id `owner`), preserving progress.
 
@@ -317,7 +308,7 @@ expiring token (`/api/media-token`, HMAC key derived from
 hotlinks; token issuance is not auth-gated. The player also removes
 the native download/PiP affordances.
 
-### Dashboard prerequisites (in order, before merging/deploying)
+### Dashboard prerequisites (done Dec 2026; kept for rebuilds)
 
 1. **D1 migration 0010**: paste `migrations/0010_better_auth.sql`
    into the D1 console for `personal-website` (or
@@ -339,9 +330,6 @@ the native download/PiP affordances.
 4. Merge/deploy, then verify: sign up with a test email, receive
    verification mail, sign in, confirm progress sync; owner signs
    up with the owner email and confirms existing progress appears.
-5. **Only after that**: remove the Cloudflare Access application
-   destinations for the study hosts (content must become reachable
-   signed-out), then in a follow-up PR delete the Access fallback
-   in `identity.ts`, `src/lib/study/access.ts`, and `CF_ACCESS_*`
-   vars. Until step 5, Access still gates the hosts at the edge, so
-   public sign-up is not actually public yet — that is deliberate.
+5. Verify signed-out consumption and signed-in sync on both study
+   hosts. (Cloudflare Access was removed Dec 23, 2026 after auth
+   verification; no edge gate remains.)

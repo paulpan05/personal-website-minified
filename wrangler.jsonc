@@ -24,7 +24,7 @@
 		"binding": "IMAGES"
 	},
 	// Generated lecture media (private bucket, no public access).
-	// Served only via /api/lecture/* after Access + JWT checks.
+	// Served only via /api/lecture/* with a signed expiring token.
 	"r2_buckets": [
 		{
 			"binding": "LECTURES",
@@ -39,7 +39,7 @@
 		{
 			// DSA code judge (separate Worker + Container, judge-worker/).
 			// No public route on study-judge; this binding is its only
-			// ingress and is called only after Access/JWT identity checks.
+			// ingress; /api/judge enforces quotas and stores only signed-in.
 			"binding": "JUDGE",
 			"service": "study-judge"
 		}
@@ -67,22 +67,12 @@
 	"build": {
 		"command": "npx @opennextjs/cloudflare build"
 	},
-	// Cloudflare Access identifiers for the private study hub
-	// (not secrets; kept in config so deploys don't overwrite dashboard vars).
-	"vars": {
-		"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
-		"CF_ACCESS_AUD": "f259a2f9e19c59ea2f0d1de371e156b0543d6e66f21abd0a4aa92a9edb139568"
-	},
 	// Workers Builds preview deployments (`wrangler preview`) require an
 	// explicit previews block mirroring the bindings the Worker uses.
-	// NOTE: preview intentionally shares the production D1 database
-	// (single-user site; the study API stays JWT-gated server-side).
+	// NOTE: preview intentionally shares the production D1 database;
+	// persistence APIs require a Better Auth session server-side.
 	// Split into a separate preview database if that ever changes.
 	"previews": {
-		"vars": {
-			"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
-			"CF_ACCESS_AUD": "f259a2f9e19c59ea2f0d1de371e156b0543d6e66f21abd0a4aa92a9edb139568"
-		},
 		"d1_databases": [
 			{
 				"binding": "DB",
@@ -104,7 +94,7 @@
 			}
 		],
 		// Preview shares the production lectures bucket: serving is
-		// read-only and still Access/JWT-gated, so no data risk.
+		// read-only and token-gated, so no data risk.
 		"r2_buckets": [
 			{
 				"binding": "LECTURES",

@@ -18,7 +18,7 @@ export async function generateMetadata({
     title: exercise
       ? `${exercise.title} — DSA Practice — Study Hub`
       : `DSA Practice — Study Hub`,
-    description: 'Private judged coding exercise.',
+    description: 'Judged coding exercise.',
     robots: { index: false, follow: false },
   }
 }

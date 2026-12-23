@@ -32,8 +32,8 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
    Next 16.4 + adapter 1.20.10 pair 500'd every route
    (`loadManifest(preview-props.json)`); don't bump one without the other.
 3. Workers Builds previews share the production D1 database (see the
-   `previews` block in `wrangler.jsonc`). The study API stays JWT-gated
-   server-side, but a preview deploy's signed-in writes hit prod data.
+   `previews` block in `wrangler.jsonc`). Persistence APIs require a Better Auth
+   session server-side, but a preview deploy's signed-in writes hit prod data.
 
 ## Conventions
 
@@ -75,9 +75,8 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
   and media are public signed-out; only persistence needs an
   account (Better Auth self-hosted on D1, `src/lib/study/auth.ts`,
   migration `0010`; signed-out progress in localStorage, merged at
-  sign-in). Cloudflare Access remains as a transition fallback in
-  `src/lib/study/identity.ts` until public auth is verified, then
-  it is removed (see `docs/study.md`). Progress syncs in D1
+  sign-in). Identity is Better Auth session only, fail-closed
+  (`src/lib/study/identity.ts`). Progress syncs in D1
   (`study_*` tables partitioned by user + section, migrations
   `0005`–`0010`).
 - DSA judging runs in a separate Worker (`judge-worker/`, name

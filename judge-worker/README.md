@@ -66,7 +66,7 @@ All tests always run (no early exit). On a wrong answer, exactly one
 failing test (the first) is disclosed in `firstFailure` — input,
 expected, and actual output, each capped at 4000 chars with truncation
 flags — so the verdict is debuggable; every other test stays hidden.
-This is an accepted tradeoff for a private single-user study tool:
+This is an accepted tradeoff for this study tool:
 repeated submissions can enumerate tests one failure at a time. Errors: `400/413/429/500` with
 `{"verdict":"judge-error","error":"..."}`; `429` means retry (queue full).
 

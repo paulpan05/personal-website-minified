@@ -9,7 +9,7 @@ export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
   title: `Language Library — Study Hub`,
   description:
-    'Private standard-library study: imports, constructions, calls, and internals per judge language.',
+    'Standard-library study: imports, constructions, calls, and internals per judge language.',
   robots: { index: false, follow: false },
 }
 

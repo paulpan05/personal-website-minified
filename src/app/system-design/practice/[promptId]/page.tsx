@@ -18,7 +18,7 @@ export async function generateMetadata({
     title: prompt
       ? `${prompt.title} — System Design Practice — Study Hub`
       : `System Design Practice — Study Hub`,
-    description: 'Private system design prompt, self-judged against a rubric.',
+    description: 'System design prompt, self-judged against a rubric.',
     robots: { index: false, follow: false },
   }
 }
