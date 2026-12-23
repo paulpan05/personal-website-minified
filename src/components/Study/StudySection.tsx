@@ -21,6 +21,7 @@ import {
   libraryFamiliesForUnit,
 } from '@/lib/study/library'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
+import { CitationLine } from '@/components/Study/CitationLine'
 import {
   applyLocalAction,
   loadLocalState,
@@ -445,7 +446,7 @@ export default function StudySection(props: StudySectionProps) {
               if (moduleFilter !== 'all' && u.module !== moduleFilter) return false
               if (bookmarkOnly && !row?.bookmark) return false
               if (!search) return true
-              const haystack = [u.title, u.module, u.reading, ...u.notes, ...u.tradeoffs, ...u.pitfalls]
+              const haystack = [u.title, u.module, u.reading, ...u.notes.map((b) => b.text), ...u.tradeoffs.map((b) => b.text), ...u.pitfalls.map((b) => b.text)]
                 .join(' ')
                 .toLowerCase()
               return haystack.includes(search.toLowerCase())
@@ -809,11 +810,11 @@ function UnitDetail({
         </div>
       )}
       <h4>Key points</h4>
-      <ul>{unit.notes.map((n) => <li key={n}>{n}</li>)}</ul>
+      <ul>{unit.notes.map((n) => <li key={n.text}>{n.text}<CitationLine item={n} /></li>)}</ul>
       <h4>Trade-offs</h4>
-      <ul>{unit.tradeoffs.map((n) => <li key={n}>{n}</li>)}</ul>
+      <ul>{unit.tradeoffs.map((n) => <li key={n.text}>{n.text}<CitationLine item={n} /></li>)}</ul>
       <h4>Pitfalls</h4>
-      <ul>{unit.pitfalls.map((n) => <li key={n}>{n}</li>)}</ul>
+      <ul>{unit.pitfalls.map((n) => <li key={n.text}>{n.text}<CitationLine item={n} /></li>)}</ul>
       <h4>Sources / further reading</h4>
       <ul>
         {unit.sources.map((s) => (
@@ -1112,7 +1113,7 @@ function Cards({
       <div className="study-flashcard">
         <p className="study-card-front"><strong>{card.front}</strong></p>
         {revealed ? (
-          <p className="study-card-back">{card.back}</p>
+          <p className="study-card-back">{card.back}<CitationLine item={card} /></p>
         ) : (
           <button type="button" className="study-primary" onClick={() => setRevealed(true)}>
             Reveal answer (Space)
@@ -1271,7 +1272,7 @@ function Quiz({
                   <li key={item.id} className="study-queue-item">
                     <strong>{item.question}</strong>
                     <br />
-                    Correct: {item.options[item.correct]}. {item.explanation}
+                    Correct: {item.options[item.correct]}. {item.explanation}<CitationLine item={item} />
                   </li>
                 ))}
               </ol>
@@ -1313,7 +1314,7 @@ function Quiz({
           {picked !== null && (
             <>
               <p className={picked === q.correct ? 'study-feedback study-feedback-correct' : 'study-feedback study-feedback-wrong'} role="status">
-                {picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}
+                {picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}<CitationLine item={q} />
               </p>
               <button
                 type="button"

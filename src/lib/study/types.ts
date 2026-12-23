@@ -29,6 +29,49 @@ export interface SourceLink {
 }
 
 /**
+ * Executable citation check (Dec 23, 2026): every study bullet, card,
+ * quiz question, exercise, and practice prompt carries either
+ * `sourceRefs` into the source registry (`src/lib/study/sources.ts`,
+ * stable ids, allowed kinds only) with a chapter/section/page locator,
+ * or an explicit `synthesis` label with a justification for original
+ * derived/design-judgment/arithmetic content. Exactly one of the two;
+ * enforced at runtime by `src/lib/study/citations.ts` in
+ * `tests/content.spec.ts` (fields are optional in the types so the
+ * content test, not just the compiler, is the gate for data edits).
+ */
+export const SOURCE_KINDS = [
+  'paper',
+  'preprint',
+  'textbook',
+  'RFC',
+  'official-doc',
+  'university',
+  'practitioner-book',
+] as const
+
+export type SourceKind = (typeof SOURCE_KINDS)[number]
+
+export interface SourceRef {
+  sourceId: string
+  /** Chapter/section/page within the source; whole-work locators are explicit (e.g. "whole paper"). */
+  locator: string
+}
+
+export interface SynthesisMark {
+  justification: string
+}
+
+export interface CitationFields {
+  sourceRefs?: SourceRef[]
+  synthesis?: SynthesisMark
+}
+
+/** One unit bullet (key point / trade-off / pitfall) with its citation. */
+export interface CitedBullet extends CitationFields {
+  text: string
+}
+
+/**
  * Lecture-video slot (generated narrated slide lectures, two tiers;
  * metadata is server-side R2 sidecars via /api/video-metadata, see
  * lectures.ts). Absent/empty renders an explicit empty state —
@@ -47,21 +90,21 @@ export interface StudyUnit {
   hours: number
   normalWeek: number
   accelerated: boolean
-  notes: string[]
-  tradeoffs: string[]
-  pitfalls: string[]
+  notes: CitedBullet[]
+  tradeoffs: CitedBullet[]
+  pitfalls: CitedBullet[]
   sources: SourceLink[]
   videos?: UnitVideos
 }
 
-export interface Flashcard {
+export interface Flashcard extends CitationFields {
   id: string
   unitId: string
   front: string
   back: string
 }
 
-export interface QuizQuestion {
+export interface QuizQuestion extends CitationFields {
   id: string
   unitId: string
   question: string
@@ -72,7 +115,7 @@ export interface QuizQuestion {
 
 /* ---- System Design practice ---- */
 
-export interface PracticePrompt {
+export interface PracticePrompt extends CitationFields {
   id: string
   title: string
   kind: 'system' | 'oo' | 'modern'
@@ -167,7 +210,7 @@ export type JudgeVerdict =
   | 'judge-error'
 
 /** Public exercise metadata — safe to ship to the client. */
-export interface DsaExercisePublic {
+export interface DsaExercisePublic extends CitationFields {
   id: string
   unitId: string
   title: string

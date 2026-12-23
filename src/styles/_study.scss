@@ -306,6 +306,12 @@
     color: $dim;
   }
 
+  .study-citation {
+    font-family: $font-meta;
+    font-size: 0.75rem;
+    color: $dim;
+  }
+
   // Today queue: divide-y card.
   .study-queue {
     list-style: none;

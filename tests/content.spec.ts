@@ -11,6 +11,13 @@ import { DSA_EXERCISES_SERVER } from "../src/lib/dsa/exercises-server";
 import { RUBRIC_SECTIONS } from "../src/lib/study/types";
 import { LIBRARY_CARDS, LIBRARY_QUIZ } from "../src/lib/study/library-assessment";
 import { LIBRARY_FAMILIES } from "../src/lib/study/library";
+import {
+	citationReport,
+	formatCitationReport,
+	validateCitationItem,
+	validateRegistry,
+} from "../src/lib/study/citations";
+import { citationGroups } from "../src/lib/study/citation-groups";
 
 // Content integrity: vetted-source rule + judging completeness.
 // These run in Node (no browser) as part of `npm test`.
@@ -118,4 +125,57 @@ test("library assessment integrity", () => {
 		expect(LIBRARY_CARDS.some((c) => c.unitId === fam.id), fam.id).toBe(true);
 		expect(LIBRARY_QUIZ.some((q) => q.unitId === fam.id), fam.id).toBe(true);
 	}
+});
+
+test("citation check: every bullet/card/quiz/exercise/prompt is cited or labeled synthesis", () => {
+	const report = citationReport(citationGroups());
+	// Coverage report in test output: cited vs synthesis per group.
+	console.log(formatCitationReport(report));
+	expect(report.errors, report.errors.join("\n")).toEqual([]);
+	expect(report.cited + report.synthesis).toBe(report.total);
+	expect(report.total).toBeGreaterThan(0);
+});
+
+test("citation validator rejects missing/unresolved/locator-less/disallowed citations", () => {
+	expect(validateCitationItem({ label: "x" }).join(" ")).toMatch(/missing citation/);
+	expect(
+		validateCitationItem({
+			label: "x",
+			sourceRefs: [{ sourceId: "no-such-source", locator: "Ch. 1" }],
+		}).join(" "),
+	).toMatch(/unresolved sourceId/);
+	expect(
+		validateCitationItem({
+			label: "x",
+			sourceRefs: [{ sourceId: "ddia-2e", locator: "" }],
+		}).join(" "),
+	).toMatch(/missing a chapter\/section locator/);
+	expect(
+		validateCitationItem({
+			label: "x",
+			sourceRefs: [{ sourceId: "ddia-2e", locator: "Ch. 1" }],
+			synthesis: { justification: "both at once is not allowed here" },
+		}).join(" "),
+	).toMatch(/exactly one/);
+	expect(
+		validateCitationItem({ label: "x", synthesis: { justification: "short" } }).join(" "),
+	).toMatch(/needs a justification/);
+	expect(
+		validateRegistry([
+			{
+				id: "some-blog",
+				title: "A blog post",
+				shortLabel: "Blog",
+				url: "https://example.com/post",
+				// @ts-expect-error disallowed kind must fail at runtime too
+				kind: "blog",
+			},
+		]).join(" "),
+	).toMatch(/disallowed kind "blog"/);
+	expect(
+		validateCitationItem({
+			label: "x",
+			sourceRefs: [{ sourceId: "ddia-2e", locator: "Ch. 1" }],
+		}),
+	).toEqual([]);
 });
