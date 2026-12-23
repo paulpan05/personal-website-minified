@@ -7,8 +7,6 @@ interface __BaseEnv_CloudflareEnv {
 	EMAIL: SendEmail;
 	IMAGES: ImagesBinding;
 	ASSETS: Fetcher;
-	CF_ACCESS_TEAM_DOMAIN: "https://paulpan.cloudflareaccess.com";
-	CF_ACCESS_AUD: "f259a2f9e19c59ea2f0d1de371e156b0543d6e66f21abd0a4aa92a9edb139568";
 	WORKER_SELF_REFERENCE: Service<typeof import("./.open-next/worker").default>;
 	JUDGE: Fetcher /* study-judge */;
 }
@@ -23,7 +21,7 @@ type StringifyValues<EnvType extends Record<string, unknown>> = {
 	[Binding in keyof EnvType]: EnvType[Binding] extends string ? EnvType[Binding] : string;
 };
 declare namespace NodeJS {
-	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, "CF_ACCESS_TEAM_DOMAIN" | "CF_ACCESS_AUD">> {}
+	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, never>> {}
 }
 declare module "*.txt" {
 	const value: string;

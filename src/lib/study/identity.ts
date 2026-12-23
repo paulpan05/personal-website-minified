@@ -1,4 +1,3 @@
-import { requireAccess } from '@/lib/study/access'
 import { createAuth } from '@/lib/study/auth'
 
 /**
@@ -6,14 +5,9 @@ import { createAuth } from '@/lib/study/auth'
  * data layer. Auth gates only persistence: content/media routes do
  * not call this; state/drafts/history/judge-storage do.
  *
- * Order: Better Auth session first (verified email required), then
- * Cloudflare Access JWT as a transition fallback while Access is
- * still enabled on the study hosts, else fail closed. Removal path
- * once public auth is verified in production: delete the Access
- * fallback branch here, remove the Access application destinations
- * in the dashboard, then delete src/lib/study/access.ts and the
- * CF_ACCESS_* vars. Dev bypass (next dev + CF_ACCESS_DEV_BYPASS=1)
- * rides the Access path and is never reachable in production.
+ * Better Auth session only (verified email required), else fail
+ * closed. Signed-out users consume content; only persistence
+ * requires a session.
  *
  * Users are provisioned on first sight by normalized email:
  * study_users.id is a stable opaque UUID (the original owner's row
@@ -25,8 +19,6 @@ import { createAuth } from '@/lib/study/auth'
 export type StudyUserResult =
   | { ok: true; userId: string; email: string }
   | { ok: false; status: 401 | 503; error: string }
-
-const DEV_USER_EMAIL = 'dev@localhost'
 
 export function normalizeEmail(email: string): string {
   return email.trim().toLowerCase()
@@ -69,7 +61,6 @@ export async function resolveStudyUser(
       error: 'study unavailable: no database binding',
     }
   }
-  // 1. Better Auth session.
   try {
     const auth = createAuth(requestHeaders)
     if (auth) {
@@ -86,32 +77,13 @@ export async function resolveStudyUser(
       }
     }
   } catch {
-    // Auth tables may not be migrated yet during rollout; fall
-    // through to the Access fallback rather than hard-failing
-    // existing signed-in users.
+    // Fail closed: an auth error never grants persistence.
   }
-  // 2. Cloudflare Access transition fallback.
-  const access = await requireAccess(requestHeaders)
-  if (!access.ok) {
-    return {
-      ok: false,
-      status: 401,
-      error: 'unauthorized: sign in to save progress',
-    }
+  return {
+    ok: false,
+    status: 401,
+    error: 'unauthorized: sign in to save progress',
   }
-  const email = access.devBypass
-    ? DEV_USER_EMAIL
-    : access.email
-      ? normalizeEmail(access.email)
-      : ''
-  if (!email) {
-    return {
-      ok: false,
-      status: 401,
-      error: 'unauthorized: sign-in carries no email identity',
-    }
-  }
-  return provision(db, email)
 }
 
 /** Optional identity for public routes that save only when signed in. */

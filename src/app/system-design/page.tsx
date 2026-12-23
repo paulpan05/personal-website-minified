@@ -8,7 +8,7 @@ export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
   title: `System Design Study — Study Hub`,
-  description: 'Private system design study plan.',
+  description: 'System design study plan from vetted sources.',
   robots: { index: false, follow: false },
 }
 

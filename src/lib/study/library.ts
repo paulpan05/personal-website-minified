@@ -11402,7 +11402,7 @@ export function libraryFamiliesForUnit(unitId: string): LibraryFamily[] {
   return LIBRARY_FAMILIES.filter((f) => f.relatedUnits.includes(unitId))
 }
 
-/** Same-origin API URL for a library file (Access + JWT gated). */
+/** Same-origin API URL for a library file (signed-token gated). */
 export function libraryFileUrl(
   familyId: string,
   language: LibraryLanguage,
