@@ -192,6 +192,7 @@ export default function LibrarySection() {
                   libraryFileUrl(family.id, detailLanguage, file)
                 }
                 progressItemId={`library:${family.id}:${detailLanguage}`}
+                mediaScope={`library:${family.id}:${detailLanguage}`}
               />
             ) : (
               <p className="study-video-empty">

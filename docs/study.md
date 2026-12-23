@@ -296,7 +296,11 @@ judge quotas (signed-out per-IP hourly cap, higher per-user cap;
 signed-out submissions are judged but not stored). Public media
 means anyone can stream lectures/library: R2 egress is free, the
 cost is Worker requests; responses are `Cache-Control: public` so
-shared caches absorb repeats.
+shared caches absorb repeats. Direct media URLs require a signed
+expiring token (`/api/media-token`, HMAC key derived from
+`BETTER_AUTH_SECRET`, unit-scoped, 6h) so links are not permanent
+hotlinks; token issuance is not auth-gated. The player also removes
+the native download/PiP affordances.
 
 ### Dashboard prerequisites (in order, before merging/deploying)
 

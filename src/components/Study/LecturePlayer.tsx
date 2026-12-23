@@ -44,6 +44,7 @@ export function LecturePlayer({
   lectures,
   fileUrl,
   progressItemId,
+  mediaScope,
 }: {
   section: StudySection
   unitId: string
@@ -52,9 +53,29 @@ export function LecturePlayer({
   fileUrl?: (file: string) => string
   /** Override drafts item id; defaults to `<section>:<unitId>`. */
   progressItemId?: string
+  /** Media-token scope; defaults to `lecture:<section>:<unitId>`. */
+  mediaScope?: string
 }) {
-  const urlFor =
+  const baseUrlFor =
     fileUrl ?? ((file: string) => lectureFileUrl(section, unitId, file))
+  const scope = mediaScope ?? `lecture:${section}:${unitId}`
+  const [mediaToken, setMediaToken] = useState<string | null>(null)
+  useEffect(() => {
+    let cancelled = false
+    fetch(`/api/media-token?scope=${encodeURIComponent(scope)}`)
+      .then((r) =>
+        r.ok ? (r.json() as Promise<{ exp: number; sig: string }>) : null,
+      )
+      .then((t) => {
+        if (!cancelled && t) setMediaToken(`exp=${t.exp}&sig=${t.sig}`)
+      })
+      .catch(() => {})
+    return () => {
+      cancelled = true
+    }
+  }, [scope])
+  const urlFor = (file: string) =>
+    mediaToken ? `${baseUrlFor(file)}?${mediaToken}` : baseUrlFor(file)
   const tiers = (['short', 'deep'] as LectureTier[]).filter(
     (tier) => lectures[tier],
   )
@@ -175,8 +196,11 @@ export function LecturePlayer({
         ref={videoRef}
         className="study-lecture-video"
         controls
+        controlsList="nodownload"
+        disablePictureInPicture
+        onContextMenu={(e) => e.preventDefault()}
         preload="metadata"
-        src={urlFor(`${tier}.mp4`)}
+        src={mediaToken ? urlFor(`${tier}.mp4`) : undefined}
         onLoadedMetadata={(e) => {
           e.currentTarget.playbackRate = speed
         }}
@@ -187,13 +211,15 @@ export function LecturePlayer({
           saveProgress({ positionSec: info.durationSec, completed: true })
         }
       >
-        <track
-          kind="captions"
-          src={urlFor(`${tier}.vtt`)}
-          srcLang="en"
-          label="English"
-          default
-        />
+        {mediaToken && (
+          <track
+            kind="captions"
+            src={urlFor(`${tier}.vtt`)}
+            srcLang="en"
+            label="English"
+            default
+          />
+        )}
       </video>
 
       <p className="study-lecture-meta">

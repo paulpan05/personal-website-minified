@@ -1,0 +1,71 @@
+import { studyApiHostBlock } from '@/lib/study/host-guard'
+import {
+  parseLectureKey,
+  parseLibraryKey,
+} from '@/lib/study/lecture-logic'
+import { issueMediaToken } from '@/lib/study/media-token'
+
+export const dynamic = 'force-dynamic'
+
+/**
+ * Issue a signed expiring media token for one unit scope.
+ * GET /api/media-token?scope=lecture:<section>:<unit>
+ * GET /api/media-token?scope=library:<family>:<language>
+ *
+ * Not auth-gated: signed-out users consume content; the token only
+ * stops permanent hotlinking of direct media URLs. Cheap per-IP
+ * in-isolate rate limit (best effort; isolates are ephemeral).
+ */
+
+const WINDOW_MS = 60 * 60 * 1000
+const MAX_PER_WINDOW = 240
+const hits = new Map<string, { count: number; resetAt: number }>()
+
+function rateLimited(request: Request): boolean {
+  const ip =
+    request.headers.get('cf-connecting-ip') ??
+    request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ??
+    'unknown'
+  const now = Date.now()
+  const entry = hits.get(ip)
+  if (!entry || entry.resetAt <= now) {
+    hits.set(ip, { count: 1, resetAt: now + WINDOW_MS })
+    return false
+  }
+  entry.count += 1
+  return entry.count > MAX_PER_WINDOW
+}
+
+function scopeDir(scope: string): string | null {
+  const parts = scope.split(':')
+  if (parts.length !== 3) return null
+  const [kind, a, b] = parts
+  const parsed =
+    kind === 'lecture'
+      ? parseLectureKey(a, b, 'short.mp4')
+      : kind === 'library'
+        ? parseLibraryKey(a, b, 'short.mp4')
+        : null
+  if (!parsed) return null
+  return parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+}
+
+export async function GET(request: Request): Promise<Response> {
+  const block = studyApiHostBlock(request)
+  if (block) return block
+  if (rateLimited(request)) {
+    return Response.json({ error: 'rate limited' }, { status: 429 })
+  }
+  const scope = new URL(request.url).searchParams.get('scope') ?? ''
+  const dir = scopeDir(scope)
+  if (!dir) {
+    return Response.json({ error: 'unknown media scope' }, { status: 404 })
+  }
+  const token = await issueMediaToken(dir)
+  if (!token) {
+    return Response.json({ error: 'media signing unavailable' }, { status: 503 })
+  }
+  return Response.json(token, {
+    headers: { 'cache-control': 'private, no-store' },
+  })
+}
