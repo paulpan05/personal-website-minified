@@ -1,6 +1,9 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
 import { resolveStudyUser } from '@/lib/study/identity'
-import { isStudySection, type StudySection } from '@/lib/study/types'
+import {
+  isAssessmentSection,
+  type AssessmentSection,
+} from '@/lib/study/types'
 import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
 
 /**
@@ -56,7 +59,7 @@ function dbError(): Response {
 
 export async function handleStateGet(
   request: Request,
-  defaultSection: StudySection = 'system-design',
+  defaultSection: AssessmentSection = 'system-design',
 ): Promise<Response> {
   const db = getDb()
   try {
@@ -67,7 +70,7 @@ export async function handleStateGet(
     if (!db) return unavailable()
     const param = new URL(request.url).searchParams.get('section')
     const section = param === null ? defaultSection : param
-    if (!isStudySection(section)) {
+    if (!isAssessmentSection(section)) {
       return Response.json({ error: 'unknown section' }, { status: 400 })
     }
     const uid = user.userId
@@ -174,7 +177,7 @@ export function num(value: unknown, fallback = 0): number {
 
 export async function handleStatePost(
   request: Request,
-  defaultSection: StudySection = 'system-design',
+  defaultSection: AssessmentSection = 'system-design',
 ): Promise<Response> {
   const db = getDb()
   const now = new Date().toISOString()
@@ -193,7 +196,7 @@ export async function handleStatePost(
     }
     const section =
       body.section === undefined ? defaultSection : body.section
-    if (!isStudySection(section)) {
+    if (!isAssessmentSection(section)) {
       return Response.json({ error: 'unknown section' }, { status: 400 })
     }
     switch (body.type) {
@@ -396,7 +399,7 @@ export async function handleStatePost(
               .prepare('DELETE FROM judge_submissions WHERE user_id = ?1')
               .bind(uid),
           )
-        } else {
+        } else if (section === 'system-design') {
           statements.push(
             db
               .prepare('DELETE FROM study_rubric_attempts WHERE user_id = ?1')
@@ -413,7 +416,7 @@ export async function handleStatePost(
               )
               .bind(uid)
               .run()
-          } else {
+          } else if (section === 'system-design') {
             await db
               .prepare(
                 "DELETE FROM study_drafts WHERE user_id = ?1 AND (kind = 'system-design-rubric' OR (kind = 'unit-note' AND item_id LIKE 'system-design:%'))",
@@ -439,7 +442,7 @@ export async function handleStatePost(
             ? (body.sections as Record<string, unknown>)
             : {}
         let merged = 0
-        for (const sec of ['system-design', 'dsa'] as const) {
+        for (const sec of ['system-design', 'dsa', 'library'] as const) {
           const local = sections[sec] as
             | {
                 topics?: Array<Record<string, unknown>>
