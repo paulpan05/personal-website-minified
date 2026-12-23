@@ -37,6 +37,27 @@ without an uploaded lecture render an explicit empty state. See
   reference solutions (server-only): `src/lib/dsa/exercises-server.ts`,
   imported exclusively by the judge API route.
 - Shared types/identity: `src/lib/study/`.
+- Citation check: every bullet (unit key point/trade-off/pitfall),
+  card, quiz question, DSA exercise, and practice prompt in System
+  Design, DSA, and the Language Library carries either `sourceRefs`
+  (`{sourceId, locator}` into the registry in
+  `src/lib/study/sources.ts` — stable ids, kinds limited to paper /
+  preprint / textbook / RFC / official-doc / university /
+  practitioner-book, locator at chapter/section/page level) or a
+  `synthesis` label with a justification for original derived,
+  design-judgment, worked-arithmetic, or cross-language content.
+  `tests/content.spec.ts` fails on a missing citation, an unresolved
+  `sourceId`, a missing locator, a disallowed kind, or a synthesis
+  label without justification, and prints the coverage report
+  (cited vs synthesis per group); `npm run citations` prints the same
+  report without a build. `scripts/backfill-citations.mjs` regenerates
+  the registry from the sources units/prompts/rubrics/exercises
+  already carry and fills citations for new items by unit/topic
+  (existing citations are left untouched). The System Design Primer
+  is CC BY attribution for checklist/prompts, not a registry source;
+  rubric criteria/model answers, the Primer checklist, and generated
+  library reference tables are covered at prompt/family level, not
+  per row.
 - Progress in D1 (`personal-website`, binding `DB`): `study_*` tables
   partitioned by `(user_id, section)` since migration `0007`;
   `judge_submissions` and `study_rubric_attempts` hold judged attempts.

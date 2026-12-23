@@ -1,0 +1,57 @@
+import { CARDS, PRACTICE, QUIZ, UNITS } from '@/lib/study/system-design/content'
+import {
+  DSA_EXERCISES,
+  DSA_FLASHCARDS,
+  DSA_QUIZ,
+  DSA_UNITS,
+} from '@/lib/dsa/content'
+import { LIBRARY_CARDS, LIBRARY_QUIZ } from '@/lib/study/library-assessment'
+import type { CitationGroup, CitationItem } from '@/lib/study/citations'
+import type { CitationFields, StudyUnit } from '@/lib/study/types'
+
+/**
+ * Every item the citation check covers, grouped for the coverage
+ * report: bullets (unit key points/trade-offs/pitfalls), cards, and
+ * quiz across System Design, DSA, and the Language Library, plus DSA
+ * exercises and System Design practice prompts. Imported only by the
+ * content test and scripts/citation-coverage.mjs, never by components.
+ */
+
+function bullets(prefix: string, units: StudyUnit[]): CitationItem[] {
+  return units.flatMap((unit) =>
+    (['notes', 'tradeoffs', 'pitfalls'] as const).flatMap((field) =>
+      unit[field].map((bullet, i) => ({
+        label: `${prefix} bullet ${unit.id}.${field}[${i}]`,
+        sourceRefs: bullet.sourceRefs,
+        synthesis: bullet.synthesis,
+      })),
+    ),
+  )
+}
+
+function items(
+  prefix: string,
+  kind: string,
+  list: Array<{ id: string } & CitationFields>,
+): CitationItem[] {
+  return list.map((item) => ({
+    label: `${prefix} ${kind} ${item.id}`,
+    sourceRefs: item.sourceRefs,
+    synthesis: item.synthesis,
+  }))
+}
+
+export function citationGroups(): CitationGroup[] {
+  return [
+    { name: 'system-design bullets', items: bullets('sd', UNITS) },
+    { name: 'system-design cards', items: items('sd', 'card', CARDS) },
+    { name: 'system-design quiz', items: items('sd', 'quiz', QUIZ) },
+    { name: 'system-design prompts', items: items('sd', 'prompt', PRACTICE) },
+    { name: 'dsa bullets', items: bullets('dsa', DSA_UNITS) },
+    { name: 'dsa cards', items: items('dsa', 'card', DSA_FLASHCARDS) },
+    { name: 'dsa quiz', items: items('dsa', 'quiz', DSA_QUIZ) },
+    { name: 'dsa exercises', items: items('dsa', 'exercise', DSA_EXERCISES) },
+    { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },
+    { name: 'library quiz', items: items('library', 'quiz', LIBRARY_QUIZ) },
+  ]
+}

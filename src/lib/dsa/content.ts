@@ -34,23 +34,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 1,
     "accelerated": true,
     "notes": [
-      "O/Ω/Θ describe asymptotic growth classes, not exact runtimes: state which case (worst/average/expected) a bound refers to, separately from the notation.",
-      "Amortized analysis bounds the average cost per operation over a worst-case sequence of operations; it is not average-case analysis over random inputs (CLRS Ch. 16).",
-      "Aggregate, accounting, and potential methods are three views of the same amortized bound; the potential method makes stored credit explicit as a function of state.",
-      "Doubling a dynamic array gives O(1) amortized append: total copying over n appends is O(n) because copy sizes form a geometric series.",
-      "Binary counter: incrementing flips trailing 1s plus one 0, so n increments flip Θ(n) bits total — amortized O(1) per increment, the canonical accounting/potential example (CLRS Ch. 16).",
-      "Expected cost (randomness in the algorithm, e.g. randomized pivots/hashing) is distinct from average-case cost (distribution over inputs); state which randomness a bound averages over (CLRS Ch. 5, “Probabilistic Analysis and Randomized Algorithms”)."
+      { "text": "O/Ω/Θ describe asymptotic growth classes, not exact runtimes: state which case (worst/average/expected) a bound refers to, separately from the notation.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] },
+      { "text": "Amortized analysis bounds the average cost per operation over a worst-case sequence of operations; it is not average-case analysis over random inputs (CLRS Ch. 16).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 16" }] },
+      { "text": "Aggregate, accounting, and potential methods are three views of the same amortized bound; the potential method makes stored credit explicit as a function of state.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] },
+      { "text": "Doubling a dynamic array gives O(1) amortized append: total copying over n appends is O(n) because copy sizes form a geometric series.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] },
+      { "text": "Binary counter: incrementing flips trailing 1s plus one 0, so n increments flip Θ(n) bits total — amortized O(1) per increment, the canonical accounting/potential example (CLRS Ch. 16).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 16" }] },
+      { "text": "Expected cost (randomness in the algorithm, e.g. randomized pivots/hashing) is distinct from average-case cost (distribution over inputs); state which randomness a bound averages over (CLRS Ch. 5, “Probabilistic Analysis and Randomized Algorithms”).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 5" }] }
     ],
     "tradeoffs": [
-      "A tighter bound (Θ) costs proof effort; an O bound is often enough to choose between algorithms but can hide a large constant.",
-      "Amortized O(1) append trades occasional O(n) resize latency for low average cost — relevant when worst-case latency matters.",
-      "Deamortization: some amortized structures can be rebuilt incrementally so work is spread across operations, converting an amortized bound toward a worst-case per-operation bound at extra complexity and constant-factor cost (Overmars, The Design of Dynamic Data Structures, 1983)."
+      { "text": "A tighter bound (Θ) costs proof effort; an O bound is often enough to choose between algorithms but can hide a large constant.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] },
+      { "text": "Amortized O(1) append trades occasional O(n) resize latency for low average cost — relevant when worst-case latency matters.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] },
+      { "text": "Deamortization: some amortized structures can be rebuilt incrementally so work is spread across operations, converting an amortized bound toward a worst-case per-operation bound at extra complexity and constant-factor cost (Overmars, The Design of Dynamic Data Structures, 1983).", "sourceRefs": [{ "sourceId": "overmars-dynamic-data-structures", "locator": "whole book" }, { "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] }
     ],
     "pitfalls": [
-      "Saying “average O(1)” when you mean amortized O(1), or the reverse.",
-      "Dropping the input-size variable: bounds must say what n measures (elements, bits, vertices+edges).",
-      "Assuming a hash table or dynamic array operation is worst-case O(1) without qualification.",
-      "Derived pitfall (from the CLRS Ch. 16 definition): quoting an amortized bound for a single operation in isolation, where no sequence exists to average over."
+      { "text": "Saying “average O(1)” when you mean amortized O(1), or the reverse.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] },
+      { "text": "Dropping the input-size variable: bounds must say what n measures (elements, bits, vertices+edges).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] },
+      { "text": "Assuming a hash table or dynamic array operation is worst-case O(1) without qualification.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }] },
+      { "text": "Derived pitfall (from the CLRS Ch. 16 definition): quoting an amortized bound for a single operation in isolation, where no sequence exists to average over.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -84,22 +84,22 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 2,
     "accelerated": true,
     "notes": [
-      "Contiguous storage gives O(1) indexed access; insertion/deletion in the middle costs O(n) shifting.",
-      "Two-pointer and sliding-window scans are applications of maintaining an invariant over a contiguous range while each index moves monotonically, giving O(n) total movement.",
-      "Prefix sums turn range-sum queries into O(1) subtraction after O(n) preprocessing; the same idea extends to prefix counts.",
-      "Strings are arrays of characters with language-specific immutability; repeated concatenation of immutable strings can be quadratic, so accumulate in a builder/list (Sedgewick & Wayne Ch. 5 booksite warns of the quadratic concatenation trap in Java).",
-      "Derived invariant (not a cited result): two-pointer correctness needs monotonicity — the predicate defining window validity must be monotone in each endpoint, so a discarded endpoint can never become valid again; that is what bounds total pointer movement by O(n)."
+      { "text": "Contiguous storage gives O(1) indexed access; insertion/deletion in the middle costs O(n) shifting.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Two-pointer and sliding-window scans are applications of maintaining an invariant over a contiguous range while each index moves monotonically, giving O(n) total movement.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Prefix sums turn range-sum queries into O(1) subtraction after O(n) preprocessing; the same idea extends to prefix counts.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Strings are arrays of characters with language-specific immutability; repeated concatenation of immutable strings can be quadratic, so accumulate in a builder/list (Sedgewick & Wayne Ch. 5 booksite warns of the quadratic concatenation trap in Java).", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "Ch. 5" }, { "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Derived invariant (not a cited result): two-pointer correctness needs monotonicity — the predicate defining window validity must be monotone in each endpoint, so a discarded endpoint can never become valid again; that is what bounds total pointer movement by O(n).", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "tradeoffs": [
-      "Array vs linked list: cache locality and indexed access vs O(1) splice at a known node.",
-      "Preprocessing (prefix sums, sorting) trades O(n) or O(n log n) setup and extra space for faster queries.",
-      "Derived tradeoff: in-place algorithms save space but destroy input order/original values; copy when later stages need them."
+      { "text": "Array vs linked list: cache locality and indexed access vs O(1) splice at a known node.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Preprocessing (prefix sums, sorting) trades O(n) or O(n log n) setup and extra space for faster queries.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Derived tradeoff: in-place algorithms save space but destroy input order/original values; copy when later stages need them.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "pitfalls": [
-      "Off-by-one errors at window boundaries; define half-open intervals [l, r) and stick to them.",
-      "Mutating an array while another reference (or a sortedness assumption) depends on it.",
-      "Overflow when summing many values into a fixed-width integer.",
-      "Derived pitfall (from the monotone-window invariant above): sliding-window shrink condition applied with the wrong strictness (≤ vs <) on duplicates/zeros, so the maintained window no longer matches the stated predicate."
+      { "text": "Off-by-one errors at window boundaries; define half-open intervals [l, r) and stick to them.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Mutating an array while another reference (or a sortedness assumption) depends on it.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Overflow when summing many values into a fixed-width integer.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }] },
+      { "text": "Derived pitfall (from the monotone-window invariant above): sliding-window shrink condition applied with the wrong strictness (≤ vs <) on duplicates/zeros, so the maintained window no longer matches the stated predicate.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -133,23 +133,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 2,
     "accelerated": true,
     "notes": [
-      "A singly linked list supports O(1) insertion/deletion at the head and O(1) splice after a known node; reaching the k-th element costs O(k).",
-      "A dummy (sentinel) head node removes special-casing when the head itself may change.",
-      "Slow/fast pointers find a midpoint or detect a cycle in O(n) time and O(1) extra space: if a cycle exists the fast pointer laps the slow one.",
-      "Reversal is pointer rewiring with three references (prev, curr, next); no values move.",
-      "Fast/slow pointers also locate the node before the midpoint (for splitting; derived application), and after cycle detection the cycle entry is found by restarting one pointer at the head and advancing both one step at a time — the tortoise-and-hare method Knuth attributes to Floyd (TAOCP Vol. 2, §3.1, exercise 6; no Floyd paper is cited).",
-      "XOR linked lists store prev⊕next in one pointer — a space trick that sacrifices debuggability and garbage-collection friendliness; know it exists, rarely use it."
+      { "text": "A singly linked list supports O(1) insertion/deletion at the head and O(1) splice after a known node; reaching the k-th element costs O(k).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "A dummy (sentinel) head node removes special-casing when the head itself may change.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Slow/fast pointers find a midpoint or detect a cycle in O(n) time and O(1) extra space: if a cycle exists the fast pointer laps the slow one.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Reversal is pointer rewiring with three references (prev, curr, next); no values move.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Fast/slow pointers also locate the node before the midpoint (for splitting; derived application), and after cycle detection the cycle entry is found by restarting one pointer at the head and advancing both one step at a time — the tortoise-and-hare method Knuth attributes to Floyd (TAOCP Vol. 2, §3.1, exercise 6; no Floyd paper is cited).", "sourceRefs": [{ "sourceId": "knuth-taocp-vol2", "locator": "§3.1, exercise 6 (cycle detection attributed to Floyd)" }, { "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "XOR linked lists store prev⊕next in one pointer — a space trick that sacrifices debuggability and garbage-collection friendliness; know it exists, rarely use it.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] }
     ],
     "tradeoffs": [
-      "Singly vs doubly linked: backward traversal and O(1) deletion of a known node vs extra pointer per node.",
-      "Linked structures avoid bulk copying on growth but pay per-node allocation and poor cache locality.",
-      "Sentinel/dummy nodes trade one extra node for uniform edge-case handling at head and tail."
+      { "text": "Singly vs doubly linked: backward traversal and O(1) deletion of a known node vs extra pointer per node.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Linked structures avoid bulk copying on growth but pay per-node allocation and poor cache locality.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Sentinel/dummy nodes trade one extra node for uniform edge-case handling at head and tail.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] }
     ],
     "pitfalls": [
-      "Losing the rest of the list by overwriting next before saving it.",
-      "Forgetting to terminate the tail with null after a splice or partition.",
-      "Assuming O(1) deletion without a predecessor reference in a singly linked list.",
-      "Derived pitfall (from the fast/slow method above): advancing the fast pointer two steps without null checks on even/odd-length lists."
+      { "text": "Losing the rest of the list by overwriting next before saving it.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Forgetting to terminate the tail with null after a splice or partition.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Assuming O(1) deletion without a predecessor reference in a singly linked list.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Derived pitfall (from the fast/slow method above): advancing the fast pointer two steps without null checks on even/odd-length lists.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -178,23 +178,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 3,
     "accelerated": true,
     "notes": [
-      "Stack (LIFO) and queue (FIFO) are interface disciplines; both admit O(1) amortized operations via dynamic arrays or linked lists.",
-      "A monotonic stack maintains candidates in sorted order; each element is pushed and popped at most once, so scans for next-greater/smaller elements are O(n) total.",
-      "A circular buffer implements a bounded queue in a fixed array with head/tail indices taken modulo capacity.",
-      "Two stacks can implement a queue with O(1) amortized dequeue: transfer only when the out-stack is empty.",
-      "A deque generalizes both ends (CLRS Ch. 10); monotonic deques maintain sliding-window maximum/minimum in O(n) total — each element enters and leaves the candidate deque once (Lemire 2006, running maximum-minimum filter).",
-      "Postfix expression evaluation is the LIFO discipline applied to operands (Sedgewick & Wayne §1.3); iterative DFS is the same discipline applied to frontier state (explicit-stack form of CLRS §20.3 DFS). Delimiter matching is a direct derived application of the same LIFO rule, not a separate cited result."
+      { "text": "Stack (LIFO) and queue (FIFO) are interface disciplines; both admit O(1) amortized operations via dynamic arrays or linked lists.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "A monotonic stack maintains candidates in sorted order; each element is pushed and popped at most once, so scans for next-greater/smaller elements are O(n) total.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "A circular buffer implements a bounded queue in a fixed array with head/tail indices taken modulo capacity.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Two stacks can implement a queue with O(1) amortized dequeue: transfer only when the out-stack is empty.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "A deque generalizes both ends (CLRS Ch. 10); monotonic deques maintain sliding-window maximum/minimum in O(n) total — each element enters and leaves the candidate deque once (Lemire 2006, running maximum-minimum filter).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "streaming-maximum-minimum-filter-using-no", "locator": "whole paper" }] },
+      { "text": "Postfix expression evaluation is the LIFO discipline applied to operands (Sedgewick & Wayne §1.3); iterative DFS is the same discipline applied to frontier state (explicit-stack form of CLRS §20.3 DFS). Delimiter matching is a direct derived application of the same LIFO rule, not a separate cited result.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§20.3" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }] }
     ],
     "tradeoffs": [
-      "Array-backed vs linked backing: amortized resize pauses vs per-node overhead.",
-      "Monotonic stack/deque scans trade O(n) auxiliary space for O(n) time instead of O(n^2) pairwise checks.",
-      "Bounded circular buffer (fixed memory; the full condition must be handled explicitly — CLRS Ch. 10 circular-array queue) vs unbounded queue (growth pauses)."
+      { "text": "Array-backed vs linked backing: amortized resize pauses vs per-node overhead.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Monotonic stack/deque scans trade O(n) auxiliary space for O(n) time instead of O(n^2) pairwise checks.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Bounded circular buffer (fixed memory; the full condition must be handled explicitly — CLRS Ch. 10 circular-array queue) vs unbounded queue (growth pauses).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] }
     ],
     "pitfalls": [
-      "Using a stack where order of processing must be FIFO (or vice versa) in graph search.",
-      "Popping from an empty structure on malformed input instead of validating.",
-      "Re-transferring between two stacks on every operation, destroying the amortized bound.",
-      "Derived pitfall (from the explicit-stack view above): using recursion as an implicit stack without bounding depth on adversarial input."
+      { "text": "Using a stack where order of processing must be FIFO (or vice versa) in graph search.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Popping from an empty structure on malformed input instead of validating.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Re-transferring between two stacks on every operation, destroying the amortized bound.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }] },
+      { "text": "Derived pitfall (from the explicit-stack view above): using recursion as an implicit stack without bounding depth on adversarial input.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -228,23 +228,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 3,
     "accelerated": true,
     "notes": [
-      "Under simple uniform hashing, chaining gives expected O(1 + α) search where α = n/m is the load factor (CLRS Ch. 11).",
-      "Collision resolution: chaining stores colliding keys in lists; open addressing probes a sequence of slots and needs tombstones or rehashing on deletion.",
-      "Resizing/rehashing when the load factor crosses a threshold keeps expected operation cost O(1) amortized.",
-      "A hash set/map answers membership and frequency questions; it does not maintain order — use a balanced BST when order statistics or range queries are needed.",
-      "Universal hashing (random choice from a hash family) makes expected bounds hold for any fixed key set, defeating adversarial precomputation (CLRS Ch. 11).",
-      "Bloom filters trade exact membership for space: false positives possible, false negatives not (for inserted elements, absent deletions) — a different contract from a hash set (Bloom 1970)."
+      { "text": "Under simple uniform hashing, chaining gives expected O(1 + α) search where α = n/m is the load factor (CLRS Ch. 11).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Collision resolution: chaining stores colliding keys in lists; open addressing probes a sequence of slots and needs tombstones or rehashing on deletion.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Resizing/rehashing when the load factor crosses a threshold keeps expected operation cost O(1) amortized.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "A hash set/map answers membership and frequency questions; it does not maintain order — use a balanced BST when order statistics or range queries are needed.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Universal hashing (random choice from a hash family) makes expected bounds hold for any fixed key set, defeating adversarial precomputation (CLRS Ch. 11).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Bloom filters trade exact membership for space: false positives possible, false negatives not (for inserted elements, absent deletions) — a different contract from a hash set (Bloom 1970).", "sourceRefs": [{ "sourceId": "bloom-1970", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 11" }] }
     ],
     "tradeoffs": [
-      "Chaining vs open addressing: pointer overhead and tolerance of high load vs cache locality and deletion complexity.",
-      "Expected O(1) hashing vs guaranteed O(log n) balanced-tree operations under adversarial keys.",
-      "Open-addressing probe sequences (linear vs quadratic vs double hashing) trade cache locality against clustering."
+      { "text": "Chaining vs open addressing: pointer overhead and tolerance of high load vs cache locality and deletion complexity.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Expected O(1) hashing vs guaranteed O(log n) balanced-tree operations under adversarial keys.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Open-addressing probe sequences (linear vs quadratic vs double hashing) trade cache locality against clustering.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] }
     ],
     "pitfalls": [
-      "Using a mutable object as a key so its hash changes after insertion.",
-      "Assuming iteration order is sorted or stable across implementations.",
-      "Forgetting that worst-case hashing degrades to O(n) per operation when many keys collide.",
-      "Derived pitfall (from the CLRS §11.3 hash-function quality discussion): hashing only part of a composite key, creating systematic collisions among keys sharing that part."
+      { "text": "Using a mutable object as a key so its hash changes after insertion.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Assuming iteration order is sorted or stable across implementations.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Forgetting that worst-case hashing degrades to O(n) per operation when many keys collide.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }] },
+      { "text": "Derived pitfall (from the CLRS §11.3 hash-function quality discussion): hashing only part of a composite key, creating systematic collisions among keys sharing that part.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -278,23 +278,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 4,
     "accelerated": true,
     "notes": [
-      "BST invariant: every key in the left subtree is smaller, every key in the right subtree is larger (with a stated convention for duplicates); inorder traversal yields sorted order.",
-      "Search/insert/delete cost O(h) where h is height; h is O(log n) only if the tree stays balanced — sorted insertion into a plain BST gives h = n.",
-      "Traversals: preorder (copy/serialize), inorder (sorted), postorder (delete/aggregate children before parent), level-order (BFS with a queue).",
-      "Augmenting nodes with subtree sizes supports order statistics (k-th smallest, rank) in O(h); CLRS Ch. 17 treats augmentation generally.",
-      "Successor/predecessor queries walk down then up via parent pointers or tracked ancestors in O(h) (CLRS Ch. 12).",
-      "A treap (randomized search tree) keeps expected O(log n) height by heap-ordering nodes on independent random priorities — an expected bound, not a worst-case guarantee (Seidel & Aragon 1996)."
+      { "text": "BST invariant: every key in the left subtree is smaller, every key in the right subtree is larger (with a stated convention for duplicates); inorder traversal yields sorted order.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "Search/insert/delete cost O(h) where h is height; h is O(log n) only if the tree stays balanced — sorted insertion into a plain BST gives h = n.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "Traversals: preorder (copy/serialize), inorder (sorted), postorder (delete/aggregate children before parent), level-order (BFS with a queue).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "Augmenting nodes with subtree sizes supports order statistics (k-th smallest, rank) in O(h); CLRS Ch. 17 treats augmentation generally.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 17" }] },
+      { "text": "Successor/predecessor queries walk down then up via parent pointers or tracked ancestors in O(h) (CLRS Ch. 12).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "A treap (randomized search tree) keeps expected O(log n) height by heap-ordering nodes on independent random priorities — an expected bound, not a worst-case guarantee (Seidel & Aragon 1996).", "sourceRefs": [{ "sourceId": "randomized-search-trees", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 12" }] }
     ],
     "tradeoffs": [
-      "Recursive vs iterative traversal: clarity vs explicit stack control and avoiding call-stack depth limits.",
-      "BST vs hash table: ordered operations and range queries vs expected O(1) point lookup.",
-      "Derived tradeoff: storing parent pointers eases successor/deletion but adds update bookkeeping on every structural change."
+      { "text": "Recursive vs iterative traversal: clarity vs explicit stack control and avoiding call-stack depth limits.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "BST vs hash table: ordered operations and range queries vs expected O(1) point lookup.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "Derived tradeoff: storing parent pointers eases successor/deletion but adds update bookkeeping on every structural change.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "pitfalls": [
-      "Validating a BST by comparing only parent-child pairs instead of propagating an allowed (low, high) range.",
-      "Recursion depth on a degenerate tree overflowing the call stack.",
-      "Confusing height (edges vs nodes) conventions between problems; state yours.",
-      "Derived pitfall (from the BST invariant's duplicate convention): inserting duplicates with an unstated convention (left/right/reject/count) that search then disagrees with."
+      { "text": "Validating a BST by comparing only parent-child pairs instead of propagating an allowed (low, high) range.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "Recursion depth on a degenerate tree overflowing the call stack.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "Confusing height (edges vs nodes) conventions between problems; state yours.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }] },
+      { "text": "Derived pitfall (from the BST invariant's duplicate convention): inserting duplicates with an unstated convention (left/right/reject/count) that search then disagrees with.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -328,23 +328,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 4,
     "accelerated": false,
     "notes": [
-      "Red-black trees keep height O(log n) by color invariants (root black, no red node with a red child, equal black-height on every root-to-leaf path), restored by rotations and recoloring after updates (CLRS Ch. 13).",
-      "AVL trees enforce a stricter height-balance condition (subtree heights differ by at most 1); red-black trees allow more imbalance and typically rebalance with fewer rotations — a qualitative trade-off, not a universal constant-factor claim.",
-      "B-trees generalize search trees to high fan-out nodes so one node fits a disk page/block; height is O(log_t n) for minimum degree t (CLRS Ch. 18).",
-      "Left-leaning red-black trees (Sedgewick & Wayne §3.3) encode a 2-3 tree in a BST, making the correspondence between multiway nodes and rotations explicit.",
-      "Augmented balanced trees (order-statistics, interval trees) keep subtree metadata through rotations — balance plus augmentation is the general pattern (CLRS Ch. 17).",
-      "B+ trees keep keys/records in leaves with the leaf level linked for sequential/range scans — the database-index variant of the B-tree idea (Comer 1979 survey)."
+      { "text": "Red-black trees keep height O(log n) by color invariants (root black, no red node with a red child, equal black-height on every root-to-leaf path), restored by rotations and recoloring after updates (CLRS Ch. 13).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13" }] },
+      { "text": "AVL trees enforce a stricter height-balance condition (subtree heights differ by at most 1); red-black trees allow more imbalance and typically rebalance with fewer rotations — a qualitative trade-off, not a universal constant-factor claim.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] },
+      { "text": "B-trees generalize search trees to high fan-out nodes so one node fits a disk page/block; height is O(log_t n) for minimum degree t (CLRS Ch. 18).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 18" }] },
+      { "text": "Left-leaning red-black trees (Sedgewick & Wayne §3.3) encode a 2-3 tree in a BST, making the correspondence between multiway nodes and rotations explicit.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§3.3" }, { "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] },
+      { "text": "Augmented balanced trees (order-statistics, interval trees) keep subtree metadata through rotations — balance plus augmentation is the general pattern (CLRS Ch. 17).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 17" }] },
+      { "text": "B+ trees keep keys/records in leaves with the leaf level linked for sequential/range scans — the database-index variant of the B-tree idea (Comer 1979 survey).", "sourceRefs": [{ "sourceId": "ubiquitous-b-tree", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] }
     ],
     "tradeoffs": [
-      "Stricter balance (AVL) vs cheaper updates (red-black): choose by read/write mix, and measure rather than assume.",
-      "B-tree node size trades fan-out (fewer levels, fewer I/Os) against wasted space and update cost within a node.",
-      "Deterministic balancing (red-black/AVL: worst-case height guarantee) vs randomized structures (treap, Seidel & Aragon 1996; skip list, Pugh 1990: expected bounds, simpler invariants)."
+      { "text": "Stricter balance (AVL) vs cheaper updates (red-black): choose by read/write mix, and measure rather than assume.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] },
+      { "text": "B-tree node size trades fan-out (fewer levels, fewer I/Os) against wasted space and update cost within a node.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] },
+      { "text": "Deterministic balancing (red-black/AVL: worst-case height guarantee) vs randomized structures (treap, Seidel & Aragon 1996; skip list, Pugh 1990: expected bounds, simpler invariants).", "sourceRefs": [{ "sourceId": "randomized-search-trees", "locator": "whole paper" }, { "sourceId": "skip-lists-probabilistic-alternative-to-balanced", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] }
     ],
     "pitfalls": [
-      "Implementing rotations without updating parent pointers / subtree metadata.",
-      "Claiming a specific library map is red-black without checking its documentation.",
-      "Treating B-tree order conventions (minimum degree vs max keys) as interchangeable.",
-      "Rebalancing only on insertion and forgetting deletion fix-up cases."
+      { "text": "Implementing rotations without updating parent pointers / subtree metadata.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] },
+      { "text": "Claiming a specific library map is red-black without checking its documentation.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] },
+      { "text": "Treating B-tree order conventions (minimum degree vs max keys) as interchangeable.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] },
+      { "text": "Rebalancing only on insertion and forgetting deletion fix-up cases.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }] }
     ],
     "sources": [
       {
@@ -388,23 +388,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 5,
     "accelerated": true,
     "notes": [
-      "A binary heap is a complete binary tree stored in an array; parent/child indices are arithmetic (for 0-based arrays, children of i are 2i+1 and 2i+2).",
-      "Insert and extract-extreme cost O(log n) via swim/sink; building a heap bottom-up from an array costs O(n), not O(n log n) (CLRS Ch. 6).",
-      "A size-k heap selects the k largest/smallest of n items in O(n log k) time and O(k) space.",
-      "Heaps do not support efficient search or arbitrary deletion without an index map; decrease-key needs handles or lazy deletion.",
-      "Heapify (bottom-up build) is O(n) because most nodes are near the leaves with small sink distance — sum over heights converges (CLRS Ch. 6).",
-      "A d-ary heap has height Θ(log_d n): bubble-up operations (insert, decrease-key) take O(log_d n) steps, while sink/extract-max compares up to d children per level, O(d log_d n) — shallower tree, wider fan-out (CLRS Problem 6-2, “Analysis of d-ary heaps”)."
+      { "text": "A binary heap is a complete binary tree stored in an array; parent/child indices are arithmetic (for 0-based arrays, children of i are 2i+1 and 2i+2).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] },
+      { "text": "Insert and extract-extreme cost O(log n) via swim/sink; building a heap bottom-up from an array costs O(n), not O(n log n) (CLRS Ch. 6).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6" }] },
+      { "text": "A size-k heap selects the k largest/smallest of n items in O(n log k) time and O(k) space.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] },
+      { "text": "Heaps do not support efficient search or arbitrary deletion without an index map; decrease-key needs handles or lazy deletion.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] },
+      { "text": "Heapify (bottom-up build) is O(n) because most nodes are near the leaves with small sink distance — sum over heights converges (CLRS Ch. 6).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6" }] },
+      { "text": "A d-ary heap has height Θ(log_d n): bubble-up operations (insert, decrease-key) take O(log_d n) steps, while sink/extract-max compares up to d children per level, O(d log_d n) — shallower tree, wider fan-out (CLRS Problem 6-2, “Analysis of d-ary heaps”).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] }
     ],
     "tradeoffs": [
-      "Heap vs sorted array: O(log n) update and O(1) peek vs O(n) insertion into sorted order.",
-      "Lazy deletion (push updated entries, skip stale ones) vs indexed heap with decrease-key: simplicity vs memory growth.",
-      "Binary heap vs Fibonacci heap: Fibonacci heaps give stronger amortized bounds (notably O(1) amortized decrease-key and meld; Fredman & Tarjan 1987) at the cost of a more complex pointer structure; which wins in practice depends on operation mix and measured constants, so measure rather than assume."
+      { "text": "Heap vs sorted array: O(log n) update and O(1) peek vs O(n) insertion into sorted order.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] },
+      { "text": "Lazy deletion (push updated entries, skip stale ones) vs indexed heap with decrease-key: simplicity vs memory growth.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] },
+      { "text": "Binary heap vs Fibonacci heap: Fibonacci heaps give stronger amortized bounds (notably O(1) amortized decrease-key and meld; Fredman & Tarjan 1987) at the cost of a more complex pointer structure; which wins in practice depends on operation mix and measured constants, so measure rather than assume.", "sourceRefs": [{ "sourceId": "fibonacci-heaps-their-uses-improved-network", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] }
     ],
     "pitfalls": [
-      "Assuming heap array order is sorted order beyond the root.",
-      "Mixing min-heap and max-heap comparators, especially with tie-breaking fields.",
-      "Forgetting that most language priority queues are not stable for equal keys.",
-      "Derived pitfall (from the comparator contract in Sedgewick & Wayne §2.4): a comparator inconsistent with equality (a<b and b<a both false for distinct items treated as equal) corrupting heap order."
+      { "text": "Assuming heap array order is sorted order beyond the root.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] },
+      { "text": "Mixing min-heap and max-heap comparators, especially with tie-breaking fields.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] },
+      { "text": "Forgetting that most language priority queues are not stable for equal keys.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }] },
+      { "text": "Derived pitfall (from the comparator contract in Sedgewick & Wayne §2.4): a comparator inconsistent with equality (a<b and b<a both false for distinct items treated as equal) corrupting heap order.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -438,23 +438,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 5,
     "accelerated": false,
     "notes": [
-      "A trie stores strings by shared prefixes: lookup/insert cost is proportional to key length, independent of the number of stored keys (Sedgewick & Wayne §5.2).",
-      "R-way tries give each node R child links (R = alphabet size); ternary search tries store one character per node with three links, trading speed for space.",
-      "Prefix queries (count words with a prefix, longest stored prefix of a query) are natural walks down the trie; augment nodes with subtree counts for prefix counting.",
-      "A trie answers prefix questions a hash set cannot, at the cost of per-node overhead.",
-      "Compressed tries collapse single-child chains into edge labels, cutting node count for sparse key sets; PATRICIA is the original binary (bit-level) form of this idea (Morrison 1968) — general radix tries apply the same compression over larger alphabets.",
-      "Aho-Corasick extends a trie of patterns with failure links for multi-pattern matching in one text pass (Aho & Corasick 1975)."
+      { "text": "A trie stores strings by shared prefixes: lookup/insert cost is proportional to key length, independent of the number of stored keys (Sedgewick & Wayne §5.2).", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "R-way tries give each node R child links (R = alphabet size); ternary search tries store one character per node with three links, trading speed for space.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "Prefix queries (count words with a prefix, longest stored prefix of a query) are natural walks down the trie; augment nodes with subtree counts for prefix counting.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "A trie answers prefix questions a hash set cannot, at the cost of per-node overhead.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "Compressed tries collapse single-child chains into edge labels, cutting node count for sparse key sets; PATRICIA is the original binary (bit-level) form of this idea (Morrison 1968) — general radix tries apply the same compression over larger alphabets.", "sourceRefs": [{ "sourceId": "patricia-practical-algorithm-to-retrieve-information", "locator": "whole paper" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "Aho-Corasick extends a trie of patterns with failure links for multi-pattern matching in one text pass (Aho & Corasick 1975).", "sourceRefs": [{ "sourceId": "efficient-string-matching-aid-to-bibliographic", "locator": "whole paper" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] }
     ],
     "tradeoffs": [
-      "R-way vs ternary vs hash-map-of-children nodes: alphabet size and memory vs constant factors.",
-      "Trie vs sorted array + binary search for prefix ranges: update cost vs memory and cache behavior.",
-      "Storing values at terminal nodes vs separate end markers when words can be prefixes of words."
+      { "text": "R-way vs ternary vs hash-map-of-children nodes: alphabet size and memory vs constant factors.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "Trie vs sorted array + binary search for prefix ranges: update cost vs memory and cache behavior.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "Storing values at terminal nodes vs separate end markers when words can be prefixes of words.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] }
     ],
     "pitfalls": [
-      "Forgetting an end-of-word marker, so a stored prefix is reported as a stored word.",
-      "Assuming lowercase-ASCII alphabet when input may contain other characters.",
-      "Recursion depth equal to key length on very long keys.",
-      "Derived pitfall (from key-length-proportional walks, Sedgewick & Wayne §5.2): recursing per character on very long keys; iterate the walk instead."
+      { "text": "Forgetting an end-of-word marker, so a stored prefix is reported as a stored word.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "Assuming lowercase-ASCII alphabet when input may contain other characters.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "Recursion depth equal to key length on very long keys.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }] },
+      { "text": "Derived pitfall (from key-length-proportional walks, Sedgewick & Wayne §5.2): recursing per character on very long keys; iterate the walk instead.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -488,23 +488,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 6,
     "accelerated": true,
     "notes": [
-      "Comparison sorting has an Ω(n log n) worst-case lower bound; mergesort and heapsort achieve Θ(n log n) worst case, quicksort achieves Θ(n log n) expected with randomized pivots but Θ(n^2) worst case (CLRS Ch. 7–8).",
-      "Stability (equal keys keep input order) is a property of the algorithm/implementation: mergesort is naturally stable, heapsort and typical quicksort are not.",
-      "Counting/radix sort run in linear time in n only under bounded key-range assumptions; radix sort needs a stable digit sort per pass (CLRS Ch. 8).",
-      "Sorting first often converts a problem into a linear scan (dedupe, intervals, two-pointer pair search) at O(n log n) preprocessing cost.",
-      "Introsort limits quicksort's partitioning depth and switches subproblems that exceed the limit to heapsort, bounding the worst case while keeping quicksort's behavior on typical inputs (Musser 1997, designed for generic library sorting).",
-      "External sorting merges sorted runs from secondary storage when data exceeds memory: multiway merging and replacement selection are the classical treatment (Knuth, TAOCP Vol. 3, §5.4 “External Sorting”)."
+      { "text": "Comparison sorting has an Ω(n log n) worst-case lower bound; mergesort and heapsort achieve Θ(n log n) worst case, quicksort achieves Θ(n log n) expected with randomized pivots but Θ(n^2) worst case (CLRS Ch. 7–8).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 7" }] },
+      { "text": "Stability (equal keys keep input order) is a property of the algorithm/implementation: mergesort is naturally stable, heapsort and typical quicksort are not.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] },
+      { "text": "Counting/radix sort run in linear time in n only under bounded key-range assumptions; radix sort needs a stable digit sort per pass (CLRS Ch. 8).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 8" }] },
+      { "text": "Sorting first often converts a problem into a linear scan (dedupe, intervals, two-pointer pair search) at O(n log n) preprocessing cost.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] },
+      { "text": "Introsort limits quicksort's partitioning depth and switches subproblems that exceed the limit to heapsort, bounding the worst case while keeping quicksort's behavior on typical inputs (Musser 1997, designed for generic library sorting).", "sourceRefs": [{ "sourceId": "introspective-sorting-selection-algorithms", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] },
+      { "text": "External sorting merges sorted runs from secondary storage when data exceeds memory: multiway merging and replacement selection are the classical treatment (Knuth, TAOCP Vol. 3, §5.4 “External Sorting”).", "sourceRefs": [{ "sourceId": "knuth-taocp-vol3", "locator": "§5.4 “External Sorting”" }, { "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] }
     ],
     "tradeoffs": [
-      "Mergesort O(n) extra space and stability vs quicksort in-place partitioning and cache behavior.",
-      "Full sort O(n log n) vs selection/heap O(n log k) when only k extremes are needed.",
-      "Derived tradeoff (from the stability definition above): carrying original indices to recover order/stability vs relying on a stable algorithm — indices cost O(n) extra space and wider comparisons."
+      { "text": "Mergesort O(n) extra space and stability vs quicksort in-place partitioning and cache behavior.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] },
+      { "text": "Full sort O(n log n) vs selection/heap O(n log k) when only k extremes are needed.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] },
+      { "text": "Derived tradeoff (from the stability definition above): carrying original indices to recover order/stability vs relying on a stable algorithm — indices cost O(n) extra space and wider comparisons.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "pitfalls": [
-      "Sorting with a comparator that is not a strict weak ordering (e.g. returning ≤ instead of <).",
-      "Assuming the library sort is stable, or that it is not — check the language documentation.",
-      "Integer subtraction comparators overflowing for extreme values.",
-      "Derived pitfall (from comparator-cost considerations): sorting by an expensive key function recomputed per comparison instead of decorating each element with its key once."
+      { "text": "Sorting with a comparator that is not a strict weak ordering (e.g. returning ≤ instead of <).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] },
+      { "text": "Assuming the library sort is stable, or that it is not — check the language documentation.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] },
+      { "text": "Integer subtraction comparators overflowing for extreme values.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }] },
+      { "text": "Derived pitfall (from comparator-cost considerations): sorting by an expensive key function recomputed per comparison instead of decorating each element with its key once.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -543,21 +543,21 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 6,
     "accelerated": true,
     "notes": [
-      "Binary search maintains an invariant over a half-open interval [lo, hi): everything left of lo is ruled out, everything from hi on is ruled in (or the dual), halving the interval each step for O(log n) probes.",
-      "Lower-bound/upper-bound variants differ only in which side equal elements are assigned to; first/last occurrence and insertion point follow from those two primitives.",
-      "Searching on the answer applies the same invariant to a monotone predicate P(x) over an integer range: if P(x) holds for all x ≥ some threshold (or ≤), binary search finds the threshold with O(log(range)) predicate evaluations. This is a direct application of the invariant above, not a separate cited result.",
-      "Rotated or otherwise structured arrays still admit binary search when one half can be certified sorted/ordered at each step.",
-      "Derived application of the interval invariant: binary search on a monotone predicate needs a known feasible/infeasible bracket to start; without one there is no interval to halve."
+      { "text": "Binary search maintains an invariant over a half-open interval [lo, hi): everything left of lo is ruled out, everything from hi on is ruled in (or the dual), halving the interval each step for O(log n) probes.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] },
+      { "text": "Lower-bound/upper-bound variants differ only in which side equal elements are assigned to; first/last occurrence and insertion point follow from those two primitives.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] },
+      { "text": "Searching on the answer applies the same invariant to a monotone predicate P(x) over an integer range: if P(x) holds for all x ≥ some threshold (or ≤), binary search finds the threshold with O(log(range)) predicate evaluations. This is a direct application of the invariant above, not a separate cited result.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] },
+      { "text": "Rotated or otherwise structured arrays still admit binary search when one half can be certified sorted/ordered at each step.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] },
+      { "text": "Derived application of the interval invariant: binary search on a monotone predicate needs a known feasible/infeasible bracket to start; without one there is no interval to halve.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "tradeoffs": [
-      "Iterative vs recursive formulation: identical complexity, iterative avoids call overhead and depth concerns.",
-      "Binary search on data O(log n) probes vs hash lookup expected O(1): order information is the difference."
+      { "text": "Iterative vs recursive formulation: identical complexity, iterative avoids call overhead and depth concerns.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] },
+      { "text": "Binary search on data O(log n) probes vs hash lookup expected O(1): order information is the difference.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] }
     ],
     "pitfalls": [
-      "Midpoint overflow in fixed-width arithmetic: use lo + (hi - lo) / 2.",
-      "Infinite loops from interval updates that fail to shrink (lo = mid instead of mid + 1 where required).",
-      "Applying answer-search when the predicate is not actually monotone.",
-      "Derived pitfall (the cited binary search is discrete): floating-point binary search without a termination criterion (iteration count or interval width) may not terminate at the intended precision."
+      { "text": "Midpoint overflow in fixed-width arithmetic: use lo + (hi - lo) / 2.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] },
+      { "text": "Infinite loops from interval updates that fail to shrink (lo = mid instead of mid + 1 where required).", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] },
+      { "text": "Applying answer-search when the predicate is not actually monotone.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }] },
+      { "text": "Derived pitfall (the cited binary search is discrete): floating-point binary search without a termination criterion (iteration count or interval width) may not terminate at the intended precision.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -581,22 +581,22 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 7,
     "accelerated": true,
     "notes": [
-      "Adjacency lists use Θ(V + E) space and suit sparse graphs; adjacency matrices use Θ(V^2) and give O(1) edge-existence checks (CLRS §20.1).",
-      "BFS explores in layers and yields shortest paths (in edges) in unweighted graphs; DFS yields discovery/finish times that classify edges and detect cycles in directed graphs (CLRS Ch. 20).",
-      "A topological order exists iff a directed graph is acyclic; it can be produced by DFS finish times (reverse order) or by Kahn's algorithm repeatedly removing zero-indegree vertices.",
-      "Grids are implicit graphs: cells are vertices, moves are edges; visited marking at enqueue time prevents duplicate queue entries.",
-      "Strongly connected components: Kosaraju's algorithm runs DFS on the graph, then on its transpose in decreasing finish-time order (CLRS §20.5); Tarjan's algorithm finds them in one DFS using discovery indices, lowlink values, and a stack (Tarjan 1972).",
-      "Dijkstra's algorithm generalizes BFS layering to nonnegative weighted edges, replacing the FIFO queue with a priority queue keyed by distance; plain BFS is the unit-weight special case (CLRS Ch. 22, next unit)."
+      { "text": "Adjacency lists use Θ(V + E) space and suit sparse graphs; adjacency matrices use Θ(V^2) and give O(1) edge-existence checks (CLRS §20.1).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§20.1" }] },
+      { "text": "BFS explores in layers and yields shortest paths (in edges) in unweighted graphs; DFS yields discovery/finish times that classify edges and detect cycles in directed graphs (CLRS Ch. 20).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] },
+      { "text": "A topological order exists iff a directed graph is acyclic; it can be produced by DFS finish times (reverse order) or by Kahn's algorithm repeatedly removing zero-indegree vertices.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] },
+      { "text": "Grids are implicit graphs: cells are vertices, moves are edges; visited marking at enqueue time prevents duplicate queue entries.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] },
+      { "text": "Strongly connected components: Kosaraju's algorithm runs DFS on the graph, then on its transpose in decreasing finish-time order (CLRS §20.5); Tarjan's algorithm finds them in one DFS using discovery indices, lowlink values, and a stack (Tarjan 1972).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§20.5" }, { "sourceId": "depth-first-search-linear-graph-algorithms", "locator": "whole paper" }] },
+      { "text": "Dijkstra's algorithm generalizes BFS layering to nonnegative weighted edges, replacing the FIFO queue with a priority queue keyed by distance; plain BFS is the unit-weight special case (CLRS Ch. 22, next unit).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22" }] }
     ],
     "tradeoffs": [
-      "BFS vs DFS: shortest unweighted paths and layer structure vs lower frontier memory and finish-time structure.",
-      "Iterative DFS with an explicit stack vs recursion: control over state vs simplicity, and stack-depth limits."
+      { "text": "BFS vs DFS: shortest unweighted paths and layer structure vs lower frontier memory and finish-time structure.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] },
+      { "text": "Iterative DFS with an explicit stack vs recursion: control over state vs simplicity, and stack-depth limits.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] }
     ],
     "pitfalls": [
-      "Marking visited at dequeue instead of enqueue, causing exponential duplicate work in BFS on dense frontiers.",
-      "Forgetting disconnected components: restart traversal from every unvisited vertex.",
-      "Using DFS finish order as a topological order on a graph with a cycle without checking.",
-      "Treating an undirected edge as one directed arc, or adding both arcs for a directed edge."
+      { "text": "Marking visited at dequeue instead of enqueue, causing exponential duplicate work in BFS on dense frontiers.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] },
+      { "text": "Forgetting disconnected components: restart traversal from every unvisited vertex.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] },
+      { "text": "Using DFS finish order as a topological order on a graph with a cycle without checking.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] },
+      { "text": "Treating an undirected edge as one directed arc, or adding both arcs for a directed edge.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }] }
     ],
     "sources": [
       {
@@ -635,24 +635,24 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 7,
     "accelerated": true,
     "notes": [
-      "Dijkstra's algorithm requires nonnegative edge weights; with a binary heap it runs in O((V + E) log V) (CLRS §22.3).",
-      "Bellman-Ford handles negative edges in O(VE) and detects negative cycles reachable from the source by one extra relaxation pass (CLRS §22.1).",
-      "On a DAG, relaxing vertices in topological order gives shortest paths in Θ(V + E), even with negative edges (CLRS §22.2).",
-      "Floyd-Warshall computes all-pairs shortest paths in Θ(V^3) via DP over intermediate-vertex sets (CLRS Ch. 23); Johnson's algorithm reweights to run Dijkstra from each vertex on sparse graphs.",
-      "A* orders Dijkstra's frontier by g + h, where h estimates remaining cost: with an admissible heuristic (never overestimating) the first goal extraction is optimal in Hart, Nilsson & Raphael's (1968) formulation, reopening closed nodes if a better path appears; a consistent heuristic avoids reopening.",
-      "Potentials/reweighting (Johnson) preserve shortest-path order while making weights nonnegative — reduced costs are the general tool."
+      { "text": "Dijkstra's algorithm requires nonnegative edge weights; with a binary heap it runs in O((V + E) log V) (CLRS §22.3).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§22.3" }] },
+      { "text": "Bellman-Ford handles negative edges in O(VE) and detects negative cycles reachable from the source by one extra relaxation pass (CLRS §22.1).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§22.1" }] },
+      { "text": "On a DAG, relaxing vertices in topological order gives shortest paths in Θ(V + E), even with negative edges (CLRS §22.2).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§22.2" }] },
+      { "text": "Floyd-Warshall computes all-pairs shortest paths in Θ(V^3) via DP over intermediate-vertex sets (CLRS Ch. 23); Johnson's algorithm reweights to run Dijkstra from each vertex on sparse graphs.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 23" }] },
+      { "text": "A* orders Dijkstra's frontier by g + h, where h estimates remaining cost: with an admissible heuristic (never overestimating) the first goal extraction is optimal in Hart, Nilsson & Raphael's (1968) formulation, reopening closed nodes if a better path appears; a consistent heuristic avoids reopening.", "sourceRefs": [{ "sourceId": "formal-basis-heuristic-determination-minimum-cost", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] },
+      { "text": "Potentials/reweighting (Johnson) preserve shortest-path order while making weights nonnegative — reduced costs are the general tool.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] }
     ],
     "tradeoffs": [
-      "Dijkstra vs Bellman-Ford: speed under nonnegative weights vs generality with negative edges.",
-      "Bucket priority queues for bounded nonnegative integer weights (Dial 1969) vs a general priority queue: exact either way — the bucket range, not exactness, is what is traded. (The 0/1-weight deque method is the smallest such special case.)",
-      "Single-source vs all-pairs: repeated Dijkstra on sparse graphs vs Floyd-Warshall's simplicity on dense small graphs.",
-      "Bidirectional Dijkstra (Nicholson 1966) trades implementation complexity for a smaller explored region; stopping when the frontiers first touch is not sufficient — track the best complete path found and stop only when the two frontier minima prove it cannot improve."
+      { "text": "Dijkstra vs Bellman-Ford: speed under nonnegative weights vs generality with negative edges.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] },
+      { "text": "Bucket priority queues for bounded nonnegative integer weights (Dial 1969) vs a general priority queue: exact either way — the bucket range, not exactness, is what is traded. (The 0/1-weight deque method is the smallest such special case.)", "sourceRefs": [{ "sourceId": "algorithm-360-shortest-path-forest-topological", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] },
+      { "text": "Single-source vs all-pairs: repeated Dijkstra on sparse graphs vs Floyd-Warshall's simplicity on dense small graphs.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] },
+      { "text": "Bidirectional Dijkstra (Nicholson 1966) trades implementation complexity for a smaller explored region; stopping when the frontiers first touch is not sufficient — track the best complete path found and stop only when the two frontier minima prove it cannot improve.", "sourceRefs": [{ "sourceId": "finding-shortest-route-between-two-points", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] }
     ],
     "pitfalls": [
-      "Running Dijkstra with negative edges because “it usually works” — the greedy extraction invariant breaks.",
-      "Overflow when adding a weight to an infinity sentinel for unreachable vertices.",
-      "Stale priority-queue entries: skip popped entries whose distance exceeds the recorded best.",
-      "Derived pitfall/convention (from CLRS Ch. 22 negative-cycle detection): vertices reachable from a negative cycle have no finite shortest path; reporting a finite number instead of ill-defined/-infinity is wrong."
+      { "text": "Running Dijkstra with negative edges because “it usually works” — the greedy extraction invariant breaks.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] },
+      { "text": "Overflow when adding a weight to an infinity sentinel for unreachable vertices.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] },
+      { "text": "Stale priority-queue entries: skip popped entries whose distance exceeds the recorded best.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }] },
+      { "text": "Derived pitfall/convention (from CLRS Ch. 22 negative-cycle detection): vertices reachable from a negative cycle have no finite shortest path; reporting a finite number instead of ill-defined/-infinity is wrong.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -696,23 +696,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 8,
     "accelerated": true,
     "notes": [
-      "The cut property: the lightest edge crossing any cut belongs to some MST; both Kruskal and Prim are greedy instantiations of it (CLRS Ch. 21).",
-      "Kruskal sorts edges and adds each that joins two components (union-find); Prim grows one tree by repeatedly adding the lightest edge leaving it (priority queue).",
-      "MSTs are defined for connected undirected weighted graphs; a disconnected graph has a minimum spanning forest.",
-      "The MST minimizes total weight and also minimizes the maximum edge weight along tree paths between any pair (minimax path property) — a consequence of the cut property.",
-      "Borůvka's algorithm (1926) grows components in phases: each component selects its lightest outgoing edge and components merge along the selected edges, so selections within a phase are simultaneous (with tie-breaking needed under equal weights); English translation in Nešetřil, Milková & Nešetřilová (2001).",
-      "Derived consequences of the cut property: a maximum spanning tree follows by reversing comparisons; a minimum-bottleneck spanning tree is not obtained by flipping — an MST itself minimizes the largest edge weight over spanning trees."
+      { "text": "The cut property: the lightest edge crossing any cut belongs to some MST; both Kruskal and Prim are greedy instantiations of it (CLRS Ch. 21).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "Kruskal sorts edges and adds each that joins two components (union-find); Prim grows one tree by repeatedly adding the lightest edge leaving it (priority queue).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "MSTs are defined for connected undirected weighted graphs; a disconnected graph has a minimum spanning forest.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "The MST minimizes total weight and also minimizes the maximum edge weight along tree paths between any pair (minimax path property) — a consequence of the cut property.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "Borůvka's algorithm (1926) grows components in phases: each component selects its lightest outgoing edge and components merge along the selected edges, so selections within a phase are simultaneous (with tie-breaking needed under equal weights); English translation in Nešetřil, Milková & Nešetřilová (2001).", "sourceRefs": [{ "sourceId": "otakar-boruvka-minimum-spanning-tree-problem", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "Derived consequences of the cut property: a maximum spanning tree follows by reversing comparisons; a minimum-bottleneck spanning tree is not obtained by flipping — an MST itself minimizes the largest edge weight over spanning trees.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "tradeoffs": [
-      "Kruskal vs Prim: edge-sorted, component-based growth suits sparse graphs; Prim with a heap suits dense graphs without sorting all edges.",
-      "Lazy vs eager Prim: stale heap entries vs indexed decrease-key.",
-      "Bucket priority queues in Prim's algorithm on bounded integer weights (bucket queues: Dial 1969) are exact — what is traded is bucket range/memory and scanning cost against heap log factors, not exactness of the result."
+      { "text": "Kruskal vs Prim: edge-sorted, component-based growth suits sparse graphs; Prim with a heap suits dense graphs without sorting all edges.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "Lazy vs eager Prim: stale heap entries vs indexed decrease-key.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "Bucket priority queues in Prim's algorithm on bounded integer weights (bucket queues: Dial 1969) are exact — what is traded is bucket range/memory and scanning cost against heap log factors, not exactness of the result.", "sourceRefs": [{ "sourceId": "algorithm-360-shortest-path-forest-topological", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 21" }] }
     ],
     "pitfalls": [
-      "Applying MST algorithms to directed graphs (that is a different problem, arborescences).",
-      "Assuming the MST is unique when equal-weight edges exist.",
-      "Confusing MST path weight with shortest-path weight between two vertices.",
-      "Derived pitfall (from the cut property / spanning-tree definition): self-loops never join an MST (they cross no cut); among parallel edges only a lightest one can be in an MST."
+      { "text": "Applying MST algorithms to directed graphs (that is a different problem, arborescences).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "Assuming the MST is unique when equal-weight edges exist.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "Confusing MST path weight with shortest-path weight between two vertices.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }] },
+      { "text": "Derived pitfall (from the cut property / spanning-tree definition): self-loops never join an MST (they cross no cut); among parallel edges only a lightest one can be in an MST.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -751,20 +751,20 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 8,
     "accelerated": true,
     "notes": [
-      "Union by rank/size plus path compression gives near-constant amortized cost per operation: O(α(n)) with α the inverse Ackermann function (CLRS Ch. 19).",
-      "Path compression flattens the tree during find; union by rank keeps trees shallow before compression.",
-      "Union-find answers connectivity under edge insertions only; deletions generally require rebuilding or a different structure.",
-      "It is the component oracle inside Kruskal's algorithm and in incremental-connectivity problems."
+      { "text": "Union by rank/size plus path compression gives near-constant amortized cost per operation: O(α(n)) with α the inverse Ackermann function (CLRS Ch. 19).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] },
+      { "text": "Path compression flattens the tree during find; union by rank keeps trees shallow before compression.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] },
+      { "text": "Union-find answers connectivity under edge insertions only; deletions generally require rebuilding or a different structure.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] },
+      { "text": "It is the component oracle inside Kruskal's algorithm and in incremental-connectivity problems.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] }
     ],
     "tradeoffs": [
-      "Union by rank vs by size: equivalent asymptotic guarantees; size also tracks component cardinality for free.",
-      "Iterative path halving vs recursive full compression: constant factors and stack depth."
+      { "text": "Union by rank vs by size: equivalent asymptotic guarantees; size also tracks component cardinality for free.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] },
+      { "text": "Iterative path halving vs recursive full compression: constant factors and stack depth.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] }
     ],
     "pitfalls": [
-      "Forgetting path compression and then claiming near-constant finds.",
-      "Using union-find where connectivity must support edge removal.",
-      "Comparing roots after path compression in only one of the two finds.",
-      "Union by rank without updating rank when equal-rank trees merge."
+      { "text": "Forgetting path compression and then claiming near-constant finds.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] },
+      { "text": "Using union-find where connectivity must support edge removal.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] },
+      { "text": "Comparing roots after path compression in only one of the two finds.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] },
+      { "text": "Union by rank without updating rank when equal-rank trees merge.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }] }
     ],
     "sources": [
       {
@@ -788,23 +788,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 9,
     "accelerated": false,
     "notes": [
-      "Recurrences T(n) = aT(n/b) + f(n) are solved by substitution, recursion trees, or the master method; the combine step f(n) often dominates (CLRS Ch. 4).",
-      "Mergesort-style splitting enables O(n log n) counting of cross pairs (inversions) during the merge, because both halves are sorted when combined.",
-      "Quickselect finds the k-th smallest in expected Θ(n) by recursing into one partition side only; median-of-medians gives worst-case linear selection (CLRS Ch. 9, medians and order statistics).",
-      "Karatsuba/Strassen show that reducing the number of subproblems can beat optimizing the combine step (CLRS Ch. 4).",
-      "Closest pair of points is the geometric divide-and-conquer template: split by x, recurse on each half, then scan the vertical strip around the dividing line in y order, comparing each point with only constantly many successors (Kleinberg & Tardos, Algorithm Design, §5.4 “Finding the Closest Pair of Points”).",
-      "Master-method gaps (f(n) not polynomially separated from n^{log_b a}, or unequal subproblem sizes) need recursion-tree analysis (CLRS Ch. 4) or the Akra–Bazzi method for generalized recurrences (Akra & Bazzi 1998) instead of forcing a case."
+      { "text": "Recurrences T(n) = aT(n/b) + f(n) are solved by substitution, recursion trees, or the master method; the combine step f(n) often dominates (CLRS Ch. 4).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4" }] },
+      { "text": "Mergesort-style splitting enables O(n log n) counting of cross pairs (inversions) during the merge, because both halves are sorted when combined.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }] },
+      { "text": "Quickselect finds the k-th smallest in expected Θ(n) by recursing into one partition side only; median-of-medians gives worst-case linear selection (CLRS Ch. 9, medians and order statistics).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 9" }] },
+      { "text": "Karatsuba/Strassen show that reducing the number of subproblems can beat optimizing the combine step (CLRS Ch. 4).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4" }] },
+      { "text": "Closest pair of points is the geometric divide-and-conquer template: split by x, recurse on each half, then scan the vertical strip around the dividing line in y order, comparing each point with only constantly many successors (Kleinberg & Tardos, Algorithm Design, §5.4 “Finding the Closest Pair of Points”).", "sourceRefs": [{ "sourceId": "algorithm-design-kleinberg-tardos", "locator": "§5.4 “Finding the Closest Pair of Points”" }, { "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }] },
+      { "text": "Master-method gaps (f(n) not polynomially separated from n^{log_b a}, or unequal subproblem sizes) need recursion-tree analysis (CLRS Ch. 4) or the Akra–Bazzi method for generalized recurrences (Akra & Bazzi 1998) instead of forcing a case.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4" }, { "sourceId": "solution-linear-recurrence-equations", "locator": "whole paper" }] }
     ],
     "tradeoffs": [
-      "Divide & conquer vs DP: independent subproblems vs overlapping subproblems needing memoization.",
-      "Randomized pivot (expected bound, simple) vs deterministic median-of-medians (worst-case bound, larger constants).",
-      "Threshold to a simpler base algorithm: mergesort/quicksort switch to insertion sort on small subarrays, trading extra code paths for constant-factor gains (Sedgewick & Wayne §2.2–§2.3; cutoff sizes there are implementation choices, not universal constants)."
+      { "text": "Divide & conquer vs DP: independent subproblems vs overlapping subproblems needing memoization.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }] },
+      { "text": "Randomized pivot (expected bound, simple) vs deterministic median-of-medians (worst-case bound, larger constants).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }] },
+      { "text": "Threshold to a simpler base algorithm: mergesort/quicksort switch to insertion sort on small subarrays, trading extra code paths for constant-factor gains (Sedgewick & Wayne §2.2–§2.3; cutoff sizes there are implementation choices, not universal constants).", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§2.2–" }, { "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }] }
     ],
     "pitfalls": [
-      "Recursing into both halves when the answer lies in one (selection), losing the linear bound.",
-      "Copying arrays at every level without accounting for the extra Θ(n log n) space/time.",
-      "Base cases that fail on empty or single-element ranges.",
-      "Derived pitfall (from unbalanced splits, CLRS Ch. 4/Ch. 7): recursion depth Θ(n) from degenerate splits (sorted input, first-element pivot) causing stack overflow."
+      { "text": "Recursing into both halves when the answer lies in one (selection), losing the linear bound.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }] },
+      { "text": "Copying arrays at every level without accounting for the extra Θ(n log n) space/time.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }] },
+      { "text": "Base cases that fail on empty or single-element ranges.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }] },
+      { "text": "Derived pitfall (from unbalanced splits, CLRS Ch. 4/Ch. 7): recursion depth Θ(n) from degenerate splits (sorted input, first-element pivot) causing stack overflow.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -843,22 +843,22 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 10,
     "accelerated": true,
     "notes": [
-      "DP applies when a problem has optimal substructure and overlapping subproblems; define the state, the recurrence over smaller states, base cases, and evaluation order (CLRS Ch. 14).",
-      "Memoized recursion (top-down) and tabulated iteration (bottom-up) compute the same states; bottom-up makes space optimization (rolling arrays) straightforward when transitions reach back a bounded distance.",
-      "Knapsack-style DP over capacity is pseudo-polynomial: polynomial in the numeric capacity, exponential in its bit length (MIT 6.006 Lecture 18 treats pseudopolynomial time).",
-      "Reconstructing an optimal solution needs parent/choice pointers or a second pass comparing DP values; the optimum value alone does not encode the choices.",
-      "Subset DP: Held–Karp solves TSP exactly in O(n^2 2^n) with states (subset visited, last city) — the state itself is a set, represented in modern implementations as a bitmask (Held & Karp 1962)."
+      { "text": "DP applies when a problem has optimal substructure and overlapping subproblems; define the state, the recurrence over smaller states, base cases, and evaluation order (CLRS Ch. 14).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Memoized recursion (top-down) and tabulated iteration (bottom-up) compute the same states; bottom-up makes space optimization (rolling arrays) straightforward when transitions reach back a bounded distance.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Knapsack-style DP over capacity is pseudo-polynomial: polynomial in the numeric capacity, exponential in its bit length (MIT 6.006 Lecture 18 treats pseudopolynomial time).", "sourceRefs": [{ "sourceId": "mit-6006-2020", "locator": "Lecture 18" }, { "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Reconstructing an optimal solution needs parent/choice pointers or a second pass comparing DP values; the optimum value alone does not encode the choices.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Subset DP: Held–Karp solves TSP exactly in O(n^2 2^n) with states (subset visited, last city) — the state itself is a set, represented in modern implementations as a bitmask (Held & Karp 1962).", "sourceRefs": [{ "sourceId": "dynamic-programming-approach-to-sequencing-problems", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 14" }] }
     ],
     "tradeoffs": [
-      "State size vs transition cost: total work is (number of states) × (work per state); shrinking either is the main optimization.",
-      "Top-down computes only reachable states; bottom-up avoids recursion overhead and enables rolling-array space savings.",
-      "Recomputation vs stored choices: Hirschberg's linear-space LCS algorithm reconstructs an optimal solution by recomputing DP rows in a divide-and-conquer pass instead of storing a full parent table — time traded for space (Hirschberg 1975)."
+      { "text": "State size vs transition cost: total work is (number of states) × (work per state); shrinking either is the main optimization.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Top-down computes only reachable states; bottom-up avoids recursion overhead and enables rolling-array space savings.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Recomputation vs stored choices: Hirschberg's linear-space LCS algorithm reconstructs an optimal solution by recomputing DP rows in a divide-and-conquer pass instead of storing a full parent table — time traded for space (Hirschberg 1975).", "sourceRefs": [{ "sourceId": "linear-space-algorithm-computing-maximal-common", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 14" }] }
     ],
     "pitfalls": [
-      "Defining a state that omits information the recurrence needs (not a sufficient statistic of the past).",
-      "Iterating in an order that reads states not yet computed (especially in-place 0/1 knapsack direction).",
-      "Claiming polynomial time for capacity-indexed DP without the pseudo-polynomial caveat.",
-      "Derived pitfall (fixed-width arithmetic): integer overflow in DP counts (number of ways) — use 64-bit or modular arithmetic as specified."
+      { "text": "Defining a state that omits information the recurrence needs (not a sufficient statistic of the past).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Iterating in an order that reads states not yet computed (especially in-place 0/1 knapsack direction).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Claiming polynomial time for capacity-indexed DP without the pseudo-polynomial caveat.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }] },
+      { "text": "Derived pitfall (fixed-width arithmetic): integer overflow in DP counts (number of ways) — use 64-bit or modular arithmetic as specified.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -897,23 +897,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 11,
     "accelerated": true,
     "notes": [
-      "A greedy algorithm makes the locally optimal choice and never revisits it; correctness needs a proof, typically an exchange argument or the greedy-choice + optimal-substructure properties (CLRS Ch. 15).",
-      "Interval scheduling (max number of non-overlapping intervals) is solved by earliest-finish-time greedy; Huffman coding and MST algorithms are the other canonical CLRS examples.",
-      "Greedy fails without the exchange property: coin systems where largest-first is suboptimal, and weighted interval scheduling, both need DP instead.",
-      "Sorting by the right key is usually the whole algorithm; identifying that key is the design step.",
-      "Huffman coding is greedy with an exchange/greedy-choice proof (the two least-frequent symbols can be deepest siblings in some optimal prefix code); its optimality is for prefix codes with given frequencies. It is not a matroid algorithm (CLRS Ch. 15).",
-      "Fractional knapsack is greedy by value density; 0/1 knapsack is not — divisibility is exactly what makes the exchange work."
+      { "text": "A greedy algorithm makes the locally optimal choice and never revisits it; correctness needs a proof, typically an exchange argument or the greedy-choice + optimal-substructure properties (CLRS Ch. 15).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Interval scheduling (max number of non-overlapping intervals) is solved by earliest-finish-time greedy; Huffman coding and MST algorithms are the other canonical CLRS examples.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Greedy fails without the exchange property: coin systems where largest-first is suboptimal, and weighted interval scheduling, both need DP instead.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Sorting by the right key is usually the whole algorithm; identifying that key is the design step.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Huffman coding is greedy with an exchange/greedy-choice proof (the two least-frequent symbols can be deepest siblings in some optimal prefix code); its optimality is for prefix codes with given frequencies. It is not a matroid algorithm (CLRS Ch. 15).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Fractional knapsack is greedy by value density; 0/1 knapsack is not — divisibility is exactly what makes the exchange work.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] }
     ],
     "tradeoffs": [
-      "Greedy vs DP: O(n log n) sort-and-scan when an exchange argument holds vs O(n^2)-style state DP when it does not.",
-      "Proving greedily vs testing on examples: examples can refute a greedy rule but never prove it.",
-      "Greedy with a priority queue, feasibility repair form: to maximize the number of on-time jobs on one machine, scan by due date keeping accepted jobs in a max-heap by processing time, dropping the longest accepted job whenever the schedule becomes infeasible (Moore 1968) — a log factor buys the repair step. This is specific to that problem, not a general profit-scheduling rule."
+      { "text": "Greedy vs DP: O(n log n) sort-and-scan when an exchange argument holds vs O(n^2)-style state DP when it does not.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Proving greedily vs testing on examples: examples can refute a greedy rule but never prove it.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Greedy with a priority queue, feasibility repair form: to maximize the number of on-time jobs on one machine, scan by due date keeping accepted jobs in a max-heap by processing time, dropping the longest accepted job whenever the schedule becomes infeasible (Moore 1968) — a log factor buys the repair step. This is specific to that problem, not a general profit-scheduling rule.", "sourceRefs": [{ "sourceId": "n-job-one-machine-sequencing-algorithm", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 15" }] }
     ],
     "pitfalls": [
-      "Choosing the intuitively local optimum (earliest start, shortest interval) instead of the provable one (earliest finish).",
-      "Applying greedy to weighted variants of unweighted problems.",
-      "Tie-breaking that breaks feasibility (equal finish times, zero-length intervals).",
-      "Derived pitfall (numerical): sorting by ratio with floating-point division instead of cross-multiplication invites precision ties; cross-multiplication in fixed-width arithmetic needs its own overflow care."
+      { "text": "Choosing the intuitively local optimum (earliest start, shortest interval) instead of the provable one (earliest finish).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Applying greedy to weighted variants of unweighted problems.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Tie-breaking that breaks feasibility (equal finish times, zero-length intervals).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }] },
+      { "text": "Derived pitfall (numerical): sorting by ratio with floating-point division instead of cross-multiplication invites precision ties; cross-multiplication in fixed-width arithmetic needs its own overflow care.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -942,21 +942,21 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 11,
     "accelerated": false,
     "notes": [
-      "Backtracking enumerates a decision tree depth-first, pruning branches that violate constraints; worst-case cost is the size of the pruned tree, which is problem-dependent (Knuth §7.2.2).",
-      "State must be restored exactly on backtrack (undo each choice); incremental constraint checks (e.g. occupied columns/diagonals) turn O(n) checks into O(1).",
-      "Ordering choices (most-constrained first) and forward checking prune earlier; these change constants/exponents in practice, not the worst-case class.",
-      "When subproblems repeat across branches, memoization converts backtracking into DP; when they do not, exhaustive search may be inherent (NP-complete problems, CLRS Ch. 34).",
-      "Two distinct search-space reductions when pure pruning is insufficient: meet-in-the-middle splits the choices, enumerates each half, and joins the halves (Horowitz & Sahni 1974, knapsack); branch-and-bound prunes subtrees whose bound cannot beat the incumbent (Land & Doig 1960)."
+      { "text": "Backtracking enumerates a decision tree depth-first, pruning branches that violate constraints; worst-case cost is the size of the pruned tree, which is problem-dependent (Knuth §7.2.2).", "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] },
+      { "text": "State must be restored exactly on backtrack (undo each choice); incremental constraint checks (e.g. occupied columns/diagonals) turn O(n) checks into O(1).", "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] },
+      { "text": "Ordering choices (most-constrained first) and forward checking prune earlier; these change constants/exponents in practice, not the worst-case class.", "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] },
+      { "text": "When subproblems repeat across branches, memoization converts backtracking into DP; when they do not, exhaustive search may be inherent (NP-complete problems, CLRS Ch. 34).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 34" }, { "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] },
+      { "text": "Two distinct search-space reductions when pure pruning is insufficient: meet-in-the-middle splits the choices, enumerates each half, and joins the halves (Horowitz & Sahni 1974, knapsack); branch-and-bound prunes subtrees whose bound cannot beat the incumbent (Land & Doig 1960).", "sourceRefs": [{ "sourceId": "computing-partitions-applications-to-knapsack-problem", "locator": "whole paper" }, { "sourceId": "automatic-method-solving-discrete-programming-problems", "locator": "whole paper" }, { "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] }
     ],
     "tradeoffs": [
-      "DFS backtracking vs BFS/iterative deepening: memory proportional to depth vs frontier size.",
-      "Pruning strength vs per-node overhead: expensive bounds only pay if they cut large subtrees."
+      { "text": "DFS backtracking vs BFS/iterative deepening: memory proportional to depth vs frontier size.", "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] },
+      { "text": "Pruning strength vs per-node overhead: expensive bounds only pay if they cut large subtrees.", "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] }
     ],
     "pitfalls": [
-      "Forgetting to undo a choice, corrupting sibling branches.",
-      "Generating permutations where combinations were intended (duplicate solutions).",
-      "Recursion depth and repeated copying of the partial solution at every node.",
-      "Pruning with an invalid bound cuts off optimal solutions: for minimization, a subtree lower bound must never overestimate the subtree's true optimum (bound validity in Land & Doig 1960; cf. Knuth §7.2.2 cutoff soundness)."
+      { "text": "Forgetting to undo a choice, corrupting sibling branches.", "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] },
+      { "text": "Generating permutations where combinations were intended (duplicate solutions).", "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] },
+      { "text": "Recursion depth and repeated copying of the partial solution at every node.", "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] },
+      { "text": "Pruning with an invalid bound cuts off optimal solutions: for minimization, a subtree lower bound must never overestimate the subtree's true optimum (bound validity in Land & Doig 1960; cf. Knuth §7.2.2 cutoff soundness).", "sourceRefs": [{ "sourceId": "automatic-method-solving-discrete-programming-problems", "locator": "whole paper" }, { "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }] }
     ],
     "sources": [
       {
@@ -995,23 +995,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 12,
     "accelerated": false,
     "notes": [
-      "x & (x - 1) clears the lowest set bit; x & -x isolates it (two's complement). Repeating the first counts set bits in time proportional to their number (Warren Ch. 2, Ch. 5).",
-      "XOR is its own inverse: a ^ a = 0 and a ^ 0 = a, so XOR-folding cancels paired values.",
-      "A bitmask over a small universe (say ≤ 20 elements, an estimate for feasible 2^n state spaces) encodes subsets as integers; iterating submask = (submask - 1) & mask enumerates subsets of a set.",
-      "Shifts and masks implement field extraction/insertion; signed right shift is arithmetic in most languages, so mask after shifting when a logical shift is intended.",
-      "Parallel bit DP / SWAR processes multiple fields in one word — Hacker's Delight's central technique family (Warren).",
-      "Gray code ordering changes one bit per step (Warren, Hacker's Delight 2e, Ch. 13 “Gray Code”); derived application: subset enumeration where successive subsets differ by one element, so per-change update cost stays small."
+      { "text": "x & (x - 1) clears the lowest set bit; x & -x isolates it (two's complement). Repeating the first counts set bits in time proportional to their number (Warren Ch. 2, Ch. 5).", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "XOR is its own inverse: a ^ a = 0 and a ^ 0 = a, so XOR-folding cancels paired values.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "A bitmask over a small universe (say ≤ 20 elements, an estimate for feasible 2^n state spaces) encodes subsets as integers; iterating submask = (submask - 1) & mask enumerates subsets of a set.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "Shifts and masks implement field extraction/insertion; signed right shift is arithmetic in most languages, so mask after shifting when a logical shift is intended.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "Parallel bit DP / SWAR processes multiple fields in one word — Hacker's Delight's central technique family (Warren).", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "Gray code ordering changes one bit per step (Warren, Hacker's Delight 2e, Ch. 13 “Gray Code”); derived application: subset enumeration where successive subsets differ by one element, so per-change update cost stays small.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 13" }] }
     ],
     "tradeoffs": [
-      "Bit tricks vs arithmetic/lookup: branchless speed and compactness vs readability and width assumptions.",
-      "Subset DP over masks O(3^n)-style enumeration vs meet-in-the-middle for larger universes.",
-      "Precomputed tables (popcount per byte; Warren Ch. 5) trade memory for fewer arithmetic steps; builtin popcount instructions, where a language/platform exposes them, trade portability for platform dependence — measure on the target rather than assuming."
+      { "text": "Bit tricks vs arithmetic/lookup: branchless speed and compactness vs readability and width assumptions.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "Subset DP over masks O(3^n)-style enumeration vs meet-in-the-middle for larger universes.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "Precomputed tables (popcount per byte; Warren Ch. 5) trade memory for fewer arithmetic steps; builtin popcount instructions, where a language/platform exposes them, trade portability for platform dependence — measure on the target rather than assuming.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] }
     ],
     "pitfalls": [
-      "Assuming a fixed integer width (32 vs 64 bits) across languages; Python integers are unbounded, so mask explicitly.",
-      "Shifting by the full width or more, which is undefined behavior in C/C++.",
-      "Sign-extension surprises when testing the top bit of a signed value.",
-      "Derived pitfall (from Warren Ch. 2 comparison/sign material): mixing signed and unsigned comparisons after masking, flipping order for high-bit values."
+      { "text": "Assuming a fixed integer width (32 vs 64 bits) across languages; Python integers are unbounded, so mask explicitly.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "Shifting by the full width or more, which is undefined behavior in C/C++.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "Sign-extension surprises when testing the top bit of a signed value.", "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }] },
+      { "text": "Derived pitfall (from Warren Ch. 2 comparison/sign material): mixing signed and unsigned comparisons after masking, flipping order for high-bit values.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -1035,23 +1035,23 @@ export const DSA_UNITS: StudyUnit[] = [
     "normalWeek": 12,
     "accelerated": false,
     "notes": [
-      "Knuth-Morris-Pratt preprocessing computes the prefix function (longest proper prefix that is also a suffix) so the text pointer never moves backward: Θ(n + m) worst case (CLRS Ch. 32; Sedgewick & Wayne §5.3).",
-      "Rabin-Karp compares rolling-hash fingerprints of each window in O(1) amortized update per slide; hash matches must be verified character-by-character unless collision probability is accepted and bounded by design (modulus/base choice).",
-      "Boyer-Moore skips ahead using mismatched-character information and is sublinear on typical inputs per Sedgewick & Wayne §5.3; its worst case depends on the variant.",
-      "The prefix function also answers period/border questions about a single string (smallest period, longest border).",
-      "The Z-algorithm computes, at every position, the longest prefix match starting there, in Θ(n) total (Gusfield, Algorithms on Strings, Trees, and Sequences, Ch. 1, §§1.4–1.5); Z-values support border/period-style questions about a string, though they are not identical information to the prefix function in every use.",
-      "Suffix arrays + LCP array answer substring queries (longest repeated substring, pattern occurrence count) after preprocessing — the preprocessing tradeoff again (Sedgewick & Wayne §6.3 “Suffix Arrays”; construction cost depends on the construction method, so no single bound is claimed here)."
+      { "text": "Knuth-Morris-Pratt preprocessing computes the prefix function (longest proper prefix that is also a suffix) so the text pointer never moves backward: Θ(n + m) worst case (CLRS Ch. 32; Sedgewick & Wayne §5.3).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.3" }] },
+      { "text": "Rabin-Karp compares rolling-hash fingerprints of each window in O(1) amortized update per slide; hash matches must be verified character-by-character unless collision probability is accepted and bounded by design (modulus/base choice).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "Boyer-Moore skips ahead using mismatched-character information and is sublinear on typical inputs per Sedgewick & Wayne §5.3; its worst case depends on the variant.", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.3" }, { "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "The prefix function also answers period/border questions about a single string (smallest period, longest border).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "The Z-algorithm computes, at every position, the longest prefix match starting there, in Θ(n) total (Gusfield, Algorithms on Strings, Trees, and Sequences, Ch. 1, §§1.4–1.5); Z-values support border/period-style questions about a string, though they are not identical information to the prefix function in every use.", "sourceRefs": [{ "sourceId": "gusfield-strings-trees-sequences", "locator": "Ch. 1, §§1.4–1.5 (Z-algorithm)" }, { "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "Suffix arrays + LCP array answer substring queries (longest repeated substring, pattern occurrence count) after preprocessing — the preprocessing tradeoff again (Sedgewick & Wayne §6.3 “Suffix Arrays”; construction cost depends on the construction method, so no single bound is claimed here).", "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§6.3" }, { "sourceId": "clrs-4e", "locator": "Ch. 32" }] }
     ],
     "tradeoffs": [
-      "KMP guaranteed linear vs Rabin-Karp expected linear with simpler extension to multiple patterns / 2D matching.",
-      "Single-modulus vs double-modulus rolling hash: collision risk vs constant factor.",
-      "Alphabet-size dependence: KMP is alphabet-independent; Boyer-Moore skip tables grow with alphabet."
+      { "text": "KMP guaranteed linear vs Rabin-Karp expected linear with simpler extension to multiple patterns / 2D matching.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "Single-modulus vs double-modulus rolling hash: collision risk vs constant factor.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "Alphabet-size dependence: KMP is alphabet-independent; Boyer-Moore skip tables grow with alphabet.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }] }
     ],
     "pitfalls": [
-      "Off-by-one in the prefix function (proper prefix, not the whole string).",
-      "Reporting overlapping occurrences incorrectly by resetting the match length to 0 instead of following the prefix link.",
-      "Negative values after modular subtraction in rolling hash updates.",
-      "Derived pitfall (output specification): confusing 0-based occurrence positions with 1-based in output specs."
+      { "text": "Off-by-one in the prefix function (proper prefix, not the whole string).", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "Reporting overlapping occurrences incorrectly by resetting the match length to 0 instead of following the prefix link.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "Negative values after modular subtraction in rolling hash updates.", "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }] },
+      { "text": "Derived pitfall (output specification): confusing 0-based occurrence positions with 1-based in output specs.", "synthesis": { "justification": "Derived consequence/application of the unit's cited concept, labeled as derived; not a result stated directly in the source." } }
     ],
     "sources": [
       {
@@ -1088,1501 +1088,1751 @@ export const DSA_FLASHCARDS: Flashcard[] = [
     "id": "dsa-card-complexity-amortized-1",
     "unitId": "complexity-amortized",
     "front": "Amortized vs average-case analysis?",
-    "back": "Amortized: average cost per operation over a worst-case sequence of operations. Average-case: expected cost over a distribution of inputs. Different guarantees."
+    "back": "Amortized: average cost per operation over a worst-case sequence of operations. Average-case: expected cost over a distribution of inputs. Different guarantees.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-2",
     "unitId": "complexity-amortized",
     "front": "Why is dynamic-array append amortized O(1)?",
-    "back": "Doubling makes total copying over n appends a geometric series summing to O(n), so average cost per append is O(1) despite occasional O(n) resizes."
+    "back": "Doubling makes total copying over n appends a geometric series summing to O(n), so average cost per append is O(1) despite occasional O(n) resizes.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-3",
     "unitId": "complexity-amortized",
     "front": "What does Θ(f(n)) claim that O(f(n)) does not?",
-    "back": "A matching lower bound: the function grows as f(n) up to constant factors, not merely at most f(n)."
+    "back": "A matching lower bound: the function grows as f(n) up to constant factors, not merely at most f(n).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-arrays-strings-1",
     "unitId": "arrays-strings",
     "front": "Sliding-window total complexity and why?",
-    "back": "O(n): each index enters and leaves the window at most once, so total pointer movement is linear."
+    "back": "O(n): each index enters and leaves the window at most once, so total pointer movement is linear.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-card-arrays-strings-2",
     "unitId": "arrays-strings",
     "front": "Prefix sums: range-sum query cost and formula?",
-    "back": "O(1) per query: prefix[r] - prefix[l] for the half-open range [l, r)."
+    "back": "O(1) per query: prefix[r] - prefix[l] for the half-open range [l, r).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-card-arrays-strings-2-b",
     "unitId": "arrays-strings",
     "front": "Prefix sums: preprocessing cost?",
-    "back": "O(n) time to build the prefix array before queries are answered."
+    "back": "O(n) time to build the prefix array before queries are answered.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-card-arrays-strings-3",
     "unitId": "arrays-strings",
     "front": "Why can repeated immutable-string concatenation be quadratic?",
-    "back": "Each concatenation copies the accumulated string, so building length n one character at a time copies O(n^2) characters total."
+    "back": "Each concatenation copies the accumulated string, so building length n one character at a time copies O(n^2) characters total.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-card-linked-lists-1",
     "unitId": "linked-lists",
     "front": "Cycle detection in O(1) extra space?",
-    "back": "Slow/fast pointers: advance one by 1 and one by 2; on a cycle the fast pointer laps the slow one, otherwise it reaches null."
+    "back": "Slow/fast pointers: advance one by 1 and one by 2; on a cycle the fast pointer laps the slow one, otherwise it reaches null.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-2",
     "unitId": "linked-lists",
     "front": "Why use a dummy head node?",
-    "back": "It makes head insertion/deletion the same code path as interior operations, removing special cases."
+    "back": "It makes head insertion/deletion the same code path as interior operations, removing special cases.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-3",
     "unitId": "linked-lists",
     "front": "Cost of deleting a known node in a singly linked list?",
-    "back": "O(1) only with a predecessor reference; without one, finding the predecessor costs O(n)."
+    "back": "O(1) only with a predecessor reference; without one, finding the predecessor costs O(n).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-3-b",
     "unitId": "linked-lists",
     "front": "Copy-successor deletion trick in a singly linked list: limit?",
-    "back": "Copying the successor's value over the node and unlinking the successor deletes in O(1), but it fails for the tail, which has no successor."
+    "back": "Copying the successor's value over the node and unlinking the successor deletes in O(1), but it fails for the tail, which has no successor.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-stacks-queues-1",
     "unitId": "stacks-queues",
     "front": "Why is a monotonic-stack scan O(n)?",
-    "back": "Each element is pushed once and popped at most once, so total stack operations are O(n)."
+    "back": "Each element is pushed once and popped at most once, so total stack operations are O(n).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-stacks-queues-2",
     "unitId": "stacks-queues",
     "front": "Queue from two stacks: amortized dequeue?",
-    "back": "O(1) amortized: transfer in-stack to out-stack only when out-stack is empty, so each element moves O(1) times."
+    "back": "O(1) amortized: transfer in-stack to out-stack only when out-stack is empty, so each element moves O(1) times.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-stacks-queues-3",
     "unitId": "stacks-queues",
     "front": "Circular buffer full vs empty ambiguity?",
-    "back": "Head == tail in both cases; track a size counter or waste one slot to distinguish."
+    "back": "Head == tail in both cases; track a size counter or waste one slot to distinguish.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-hash-tables-1",
     "unitId": "hash-tables",
     "front": "Expected search cost with chaining under simple uniform hashing?",
-    "back": "O(1 + α) where α = n/m is the load factor."
+    "back": "O(1 + α) where α = n/m is the load factor.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
   {
     "id": "dsa-card-hash-tables-2",
     "unitId": "hash-tables",
     "front": "Why do open-addressing deletions need tombstones?",
-    "back": "Clearing a slot would break probe chains for keys that probed past it; a tombstone keeps searches going while allowing reuse."
+    "back": "Clearing a slot would break probe chains for keys that probed past it; a tombstone keeps searches going while allowing reuse.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
   {
     "id": "dsa-card-hash-tables-3",
     "unitId": "hash-tables",
     "front": "When choose a balanced BST over a hash table for order?",
-    "back": "When ordered operations are needed: predecessor/successor, range queries, or sorted iteration."
+    "back": "When ordered operations are needed: predecessor/successor, range queries, or sorted iteration.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
   {
     "id": "dsa-card-hash-tables-3-b",
     "unitId": "hash-tables",
     "front": "When choose a balanced BST over a hash table for guarantees?",
-    "back": "When worst-case guarantees are needed rather than expected-time hashing bounds."
+    "back": "When worst-case guarantees are needed rather than expected-time hashing bounds.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
   {
     "id": "dsa-card-trees-bst-1",
     "unitId": "trees-bst",
     "front": "Inorder traversal of a BST yields?",
-    "back": "Keys in sorted order, by the BST invariant applied recursively."
+    "back": "Keys in sorted order, by the BST invariant applied recursively.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-trees-bst-2",
     "unitId": "trees-bst",
     "front": "Height of a plain BST built from sorted insertions?",
-    "back": "n (degenerate chain), so operations degrade to O(n) without balancing."
+    "back": "n (degenerate chain), so operations degrade to O(n) without balancing.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-trees-bst-3",
     "unitId": "trees-bst",
     "front": "How to validate a BST correctly?",
-    "back": "Propagate an allowed (low, high) range down the recursion; parent-child comparisons alone are insufficient."
+    "back": "Propagate an allowed (low, high) range down the recursion; parent-child comparisons alone are insufficient.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-balanced-trees-1",
     "unitId": "balanced-trees",
     "front": "Red-black invariants that force O(log n) height?",
-    "back": "No red-red edges and equal black-height on every root-to-leaf path force height O(log n)."
+    "back": "No red-red edges and equal black-height on every root-to-leaf path force height O(log n).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-balanced-trees-1-b",
     "unitId": "balanced-trees",
     "front": "How are red-black invariants restored after updates?",
-    "back": "Rotations and recoloring restore the color invariants after insertion/deletion."
+    "back": "Rotations and recoloring restore the color invariants after insertion/deletion.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-balanced-trees-2",
     "unitId": "balanced-trees",
     "front": "Why do B-trees use high fan-out?",
-    "back": "One node fits a disk page/block, so height O(log_t n) minimizes the number of block reads per search."
+    "back": "One node fits a disk page/block, so height O(log_t n) minimizes the number of block reads per search.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-balanced-trees-3",
     "unitId": "balanced-trees",
     "front": "AVL vs red-black trade-off?",
-    "back": "AVL enforces stricter balance (shorter search paths); red-black typically rebalances less on updates. Measure for a given workload."
+    "back": "AVL enforces stricter balance (shorter search paths); red-black typically rebalances less on updates. Measure for a given workload.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-1",
     "unitId": "heaps-priority-queues",
     "front": "Cost of building a heap from an array?",
-    "back": "O(n) bottom-up (Floyd's method), not O(n log n): most nodes are near the leaves with small sink distance."
+    "back": "O(n) bottom-up (Floyd's method), not O(n log n): most nodes are near the leaves with small sink distance.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-2",
     "unitId": "heaps-priority-queues",
     "front": "Selecting k largest of n: structure and time?",
-    "back": "A min-heap of size k scanned over all n items: O(n log k) time."
+    "back": "A min-heap of size k scanned over all n items: O(n log k) time.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-2-b",
     "unitId": "heaps-priority-queues",
     "front": "Selecting k largest of n with a size-k heap: space?",
-    "back": "O(k) auxiliary space for the heap."
+    "back": "O(k) auxiliary space for the heap.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-3",
     "unitId": "heaps-priority-queues",
     "front": "Why is heap search O(n)?",
-    "back": "The heap invariant orders only parent vs children, giving no guidance to locate an arbitrary key."
+    "back": "The heap invariant orders only parent vs children, giving no guidance to locate an arbitrary key.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-card-tries-1",
     "unitId": "tries",
     "front": "Trie lookup cost depends on what?",
-    "back": "Key length, not the number of stored keys (plus alphabet/node representation constants)."
+    "back": "Key length, not the number of stored keys (plus alphabet/node representation constants).",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-card-tries-2",
     "unitId": "tries",
     "front": "R-way vs ternary search trie?",
-    "back": "R-way: R child links per node, fast but space-heavy. Ternary: one character per node, three links, less space."
+    "back": "R-way: R child links per node, fast but space-heavy. Ternary: one character per node, three links, less space.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-card-tries-3",
     "unitId": "tries",
     "front": "What extra field enables trie prefix counting?",
-    "back": "A subtree word count stored at each node."
+    "back": "A subtree word count stored at each node.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-card-tries-3-b",
     "unitId": "tries",
     "front": "How is a trie's subtree word count maintained?",
-    "back": "Increment it at every node along the inserted word's path."
+    "back": "Increment it at every node along the inserted word's path.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-card-sorting-1",
     "unitId": "sorting",
     "front": "Comparison-sort lower bound?",
-    "back": "Ω(n log n) comparisons in the worst case; linear sorts escape it only with key-range assumptions."
+    "back": "Ω(n log n) comparisons in the worst case; linear sorts escape it only with key-range assumptions.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-card-sorting-2",
     "unitId": "sorting",
     "front": "Quicksort worst vs expected time?",
-    "back": "Θ(n^2) worst case (bad pivots), Θ(n log n) expected with randomized pivot choice."
+    "back": "Θ(n^2) worst case (bad pivots), Θ(n log n) expected with randomized pivot choice.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-card-sorting-3",
     "unitId": "sorting",
     "front": "What is sort stability?",
-    "back": "Equal keys retain their original relative order after sorting."
+    "back": "Equal keys retain their original relative order after sorting.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-card-sorting-3-b",
     "unitId": "sorting",
     "front": "Where is sort stability required?",
-    "back": "Radix sort's per-digit passes and multi-key sorting (least- to most-significant key) rely on stable passes."
+    "back": "Radix sort's per-digit passes and multi-key sorting (least- to most-significant key) rely on stable passes.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-card-binary-search-1",
     "unitId": "binary-search",
     "front": "Half-open interval invariant for lower_bound?",
-    "back": "[lo, hi): all elements before lo are < target, all from hi on are ≥ target; answer is lo when lo == hi."
+    "back": "[lo, hi): all elements before lo are < target, all from hi on are ≥ target; answer is lo when lo == hi.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
   },
   {
     "id": "dsa-card-binary-search-2",
     "unitId": "binary-search",
     "front": "Midpoint formula avoiding overflow?",
-    "back": "lo + (hi - lo) / 2 instead of (lo + hi) / 2 in fixed-width arithmetic."
+    "back": "lo + (hi - lo) / 2 instead of (lo + hi) / 2 in fixed-width arithmetic.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
   },
   {
     "id": "dsa-card-binary-search-3",
     "unitId": "binary-search",
     "front": "Requirement for searching on the answer?",
-    "back": "A monotone predicate over the search range, so the feasible set is a suffix (or prefix) and halving is valid."
+    "back": "A monotone predicate over the search range, so the feasible set is a suffix (or prefix) and halving is valid.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
   },
   {
     "id": "dsa-card-graphs-traversal-1",
     "unitId": "graphs-traversal",
     "front": "BFS shortest-path guarantee?",
-    "back": "In unweighted graphs, BFS layer order gives shortest paths measured in edges."
+    "back": "In unweighted graphs, BFS layer order gives shortest paths measured in edges.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-card-graphs-traversal-2",
     "unitId": "graphs-traversal",
     "front": "Topological order exists iff?",
-    "back": "The directed graph is acyclic."
+    "back": "The directed graph is acyclic.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-card-graphs-traversal-2-b",
     "unitId": "graphs-traversal",
     "front": "Which algorithms produce a topological order, and detect its absence?",
-    "back": "Kahn's algorithm (zero-indegree removal) or DFS finish times; each detects a cycle when it cannot emit all vertices."
+    "back": "Kahn's algorithm (zero-indegree removal) or DFS finish times; each detects a cycle when it cannot emit all vertices.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-card-graphs-traversal-3",
     "unitId": "graphs-traversal",
     "front": "Adjacency list vs matrix space?",
-    "back": "Θ(V + E) for adjacency lists vs Θ(V^2) for an adjacency matrix."
+    "back": "Θ(V + E) for adjacency lists vs Θ(V^2) for an adjacency matrix.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-card-graphs-traversal-3-b",
     "unitId": "graphs-traversal",
     "front": "Adjacency matrix advantage for edge existence?",
-    "back": "O(1) edge-existence checks by direct indexing."
+    "back": "O(1) edge-existence checks by direct indexing.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-card-shortest-paths-1",
     "unitId": "shortest-paths",
     "front": "Dijkstra's precondition?",
-    "back": "All edge weights must be nonnegative."
+    "back": "All edge weights must be nonnegative.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
   {
     "id": "dsa-card-shortest-paths-1-b",
     "unitId": "shortest-paths",
     "front": "Dijkstra's complexity with a binary heap?",
-    "back": "O((V + E) log V)."
+    "back": "O((V + E) log V).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
   {
     "id": "dsa-card-shortest-paths-2",
     "unitId": "shortest-paths",
     "front": "Bellman-Ford negative-cycle detection?",
-    "back": "After V-1 relaxation rounds, any further successful relaxation indicates a reachable negative cycle."
+    "back": "After V-1 relaxation rounds, any further successful relaxation indicates a reachable negative cycle.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
   {
     "id": "dsa-card-shortest-paths-3",
     "unitId": "shortest-paths",
     "front": "Shortest paths in a DAG with negative edges: method?",
-    "back": "Relax edges in topological order; negative edges are allowed because no cycles exist."
+    "back": "Relax edges in topological order; negative edges are allowed because no cycles exist.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
   {
     "id": "dsa-card-shortest-paths-3-b",
     "unitId": "shortest-paths",
     "front": "Shortest paths in a DAG: complexity?",
-    "back": "Θ(V + E)."
+    "back": "Θ(V + E).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
   {
     "id": "dsa-card-minimum-spanning-trees-1",
     "unitId": "minimum-spanning-trees",
     "front": "Cut property?",
-    "back": "The lightest edge crossing any cut belongs to some minimum spanning tree."
+    "back": "The lightest edge crossing any cut belongs to some minimum spanning tree.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
   {
     "id": "dsa-card-minimum-spanning-trees-1-b",
     "unitId": "minimum-spanning-trees",
     "front": "Which MST algorithms exploit the cut property?",
-    "back": "Both Kruskal's and Prim's algorithms."
+    "back": "Both Kruskal's and Prim's algorithms.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
   {
     "id": "dsa-card-minimum-spanning-trees-2",
     "unitId": "minimum-spanning-trees",
     "front": "Kruskal vs Prim mechanics?",
-    "back": "Kruskal: sort edges, add those joining different components (union-find). Prim: grow one tree via a priority queue of crossing edges."
+    "back": "Kruskal: sort edges, add those joining different components (union-find). Prim: grow one tree via a priority queue of crossing edges.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
   {
     "id": "dsa-card-minimum-spanning-trees-3",
     "unitId": "minimum-spanning-trees",
     "front": "Is the MST path the shortest path between two vertices?",
-    "back": "No: an MST minimizes total tree weight, not pairwise path sums."
+    "back": "No: an MST minimizes total tree weight, not pairwise path sums.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
   {
     "id": "dsa-card-minimum-spanning-trees-3-b",
     "unitId": "minimum-spanning-trees",
     "front": "Minimax property of MST paths?",
-    "back": "The MST path between two vertices minimizes the maximum edge weight along the path, even though it need not minimize total path weight."
+    "back": "The MST path between two vertices minimizes the maximum edge weight along the path, even though it need not minimize total path weight.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
   {
     "id": "dsa-card-union-find-1",
     "unitId": "union-find",
     "front": "Amortized cost with union by rank + path compression?",
-    "back": "O(α(n)) per operation, α the inverse Ackermann function — effectively constant."
+    "back": "O(α(n)) per operation, α the inverse Ackermann function — effectively constant.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
   },
   {
     "id": "dsa-card-union-find-2",
     "unitId": "union-find",
     "front": "What operation can union-find not support efficiently?",
-    "back": "Edge deletion / split of a component; it handles insertions and connectivity queries only."
+    "back": "Edge deletion / split of a component; it handles insertions and connectivity queries only.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
   },
   {
     "id": "dsa-card-union-find-3",
     "unitId": "union-find",
     "front": "Role in Kruskal's algorithm?",
-    "back": "It tests in near-constant time whether an edge's endpoints are already in the same component (would form a cycle)."
+    "back": "It tests in near-constant time whether an edge's endpoints are already in the same component (would form a cycle).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
   },
   {
     "id": "dsa-card-divide-and-conquer-1",
     "unitId": "divide-and-conquer",
     "front": "Master method setup?",
-    "back": "T(n) = aT(n/b) + f(n): compare f(n) against n^(log_b a) to find which level dominates."
+    "back": "T(n) = aT(n/b) + f(n): compare f(n) against n^(log_b a) to find which level dominates.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
   },
   {
     "id": "dsa-card-divide-and-conquer-2",
     "unitId": "divide-and-conquer",
     "front": "Quickselect expected cost and why?",
-    "back": "Expected Θ(n): it recurses into only one partition side, giving a geometric series of subproblem sizes."
+    "back": "Expected Θ(n): it recurses into only one partition side, giving a geometric series of subproblem sizes.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
   },
   {
     "id": "dsa-card-divide-and-conquer-3",
     "unitId": "divide-and-conquer",
     "front": "Counting inversions during mergesort?",
-    "back": "When merging, taking an element from the right half before remaining left elements adds the count of those left elements as inversions."
+    "back": "When merging, taking an element from the right half before remaining left elements adds the count of those left elements as inversions.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
   },
   {
     "id": "dsa-card-dynamic-programming-1",
     "unitId": "dynamic-programming",
     "front": "DP precondition: optimal substructure?",
-    "back": "An optimal solution is composed of optimal solutions to its subproblems."
+    "back": "An optimal solution is composed of optimal solutions to its subproblems.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-card-dynamic-programming-1-b",
     "unitId": "dynamic-programming",
     "front": "DP precondition: overlapping subproblems?",
-    "back": "The same subproblems recur across branches, so storing their answers avoids recomputation."
+    "back": "The same subproblems recur across branches, so storing their answers avoids recomputation.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-card-dynamic-programming-2",
     "unitId": "dynamic-programming",
     "front": "Why is knapsack DP pseudo-polynomial?",
-    "back": "It is polynomial in the numeric capacity but exponential in the capacity's bit length."
+    "back": "It is polynomial in the numeric capacity but exponential in the capacity's bit length.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-card-dynamic-programming-3",
     "unitId": "dynamic-programming",
     "front": "In-place 0/1 knapsack iteration direction?",
-    "back": "Capacity descending, so each item is used at most once; ascending would allow reuse (unbounded knapsack)."
+    "back": "Capacity descending, so each item is used at most once; ascending would allow reuse (unbounded knapsack).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-card-greedy-1",
     "unitId": "greedy",
     "front": "Interval scheduling greedy rule?",
-    "back": "Repeatedly take the compatible interval with the earliest finish time."
+    "back": "Repeatedly take the compatible interval with the earliest finish time.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-greedy-1-b",
     "unitId": "greedy",
     "front": "How is earliest-finish interval scheduling proved correct?",
-    "back": "By an exchange argument: swapping in the earliest-finishing interval never harms an optimal solution."
+    "back": "By an exchange argument: swapping in the earliest-finishing interval never harms an optimal solution.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-greedy-2",
     "unitId": "greedy",
     "front": "How is a greedy rule proved?",
-    "back": "By an exchange argument, or by establishing the greedy-choice property plus optimal substructure."
+    "back": "By an exchange argument, or by establishing the greedy-choice property plus optimal substructure.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-greedy-2-b",
     "unitId": "greedy",
     "front": "Can examples prove a greedy rule?",
-    "back": "No: examples can only refute a rule via counterexample, never prove it."
+    "back": "No: examples can only refute a rule via counterexample, never prove it.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-greedy-3",
     "unitId": "greedy",
     "front": "Weighted interval scheduling: greedy or DP?",
-    "back": "DP: earliest-finish greedy ignores weights and can be arbitrarily suboptimal."
+    "back": "DP: earliest-finish greedy ignores weights and can be arbitrarily suboptimal.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-backtracking-1",
     "unitId": "backtracking",
     "front": "What must happen after exploring a choice?",
-    "back": "Undo it exactly, restoring shared state before trying the next sibling branch."
+    "back": "Undo it exactly, restoring shared state before trying the next sibling branch.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-card-backtracking-2",
     "unitId": "backtracking",
     "front": "When does backtracking become DP?",
-    "back": "When branches revisit identical subproblems, memoization collapses the search tree into a state graph."
+    "back": "When branches revisit identical subproblems, memoization collapses the search tree into a state graph.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-card-backtracking-3",
     "unitId": "backtracking",
     "front": "Effect of most-constrained-first ordering?",
-    "back": "Prunes failing branches earlier; improves practical search size, not the worst-case class."
+    "back": "Prunes failing branches earlier; improves practical search size, not the worst-case class.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-card-bit-manipulation-1",
     "unitId": "bit-manipulation",
     "front": "x & (x - 1) does what?",
-    "back": "Clears the lowest set bit of x."
+    "back": "Clears the lowest set bit of x.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-1-b",
     "unitId": "bit-manipulation",
     "front": "Counting set bits by repeated x & (x - 1): cost?",
-    "back": "One iteration per set bit, so time proportional to the number of set bits."
+    "back": "One iteration per set bit, so time proportional to the number of set bits.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-2",
     "unitId": "bit-manipulation",
     "front": "Why does XOR-fold cancel pairs?",
-    "back": "a ^ a = 0 and XOR is associative/commutative, so paired values cancel regardless of order."
+    "back": "a ^ a = 0 and XOR is associative/commutative, so paired values cancel regardless of order.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-3",
     "unitId": "bit-manipulation",
     "front": "Enumerating submasks of mask?",
-    "back": "sub = mask; repeat sub = (sub - 1) & mask until 0 — visits exactly the subsets of mask."
+    "back": "sub = mask; repeat sub = (sub - 1) & mask until 0 — visits exactly the subsets of mask.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-string-algorithms-1",
     "unitId": "string-algorithms",
     "front": "KMP prefix function definition?",
-    "back": "π[i] = length of the longest proper prefix of pattern[..i] that is also a suffix of it."
+    "back": "π[i] = length of the longest proper prefix of pattern[..i] that is also a suffix of it.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-card-string-algorithms-1-b",
     "unitId": "string-algorithms",
     "front": "What does the KMP prefix function tell you on a mismatch?",
-    "back": "How far the pattern can fall back (to π of the matched length) without rechecking text characters."
+    "back": "How far the pattern can fall back (to π of the matched length) without rechecking text characters.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-card-string-algorithms-2",
     "unitId": "string-algorithms",
     "front": "KMP worst-case time?",
-    "back": "Θ(n + m): the text pointer never moves backward and fallbacks are amortized."
+    "back": "Θ(n + m): the text pointer never moves backward and fallbacks are amortized.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-card-string-algorithms-3",
     "unitId": "string-algorithms",
     "front": "Rabin-Karp hash match handling?",
-    "back": "Verify character-by-character on a fingerprint match, unless collision probability is explicitly bounded and accepted."
+    "back": "Verify character-by-character on a fingerprint match, unless collision probability is explicitly bounded and accepted.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov1",
     "unitId": "complexity-amortized",
     "front": "What does O(f(n)) claim?",
-    "back": "An asymptotic upper bound: growth at most f(n) up to constant factors, not an exact runtime."
+    "back": "An asymptotic upper bound: growth at most f(n) up to constant factors, not an exact runtime.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov1-b",
     "unitId": "complexity-amortized",
     "front": "What does Ω(f(n)) claim?",
-    "back": "An asymptotic lower bound: growth at least f(n) up to constant factors, not an exact runtime."
+    "back": "An asymptotic lower bound: growth at least f(n) up to constant factors, not an exact runtime.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov1-c",
     "unitId": "complexity-amortized",
     "front": "What does Θ(f(n)) claim?",
-    "back": "Both bounds: growth equal to f(n) up to constant factors (tight), not an exact runtime."
+    "back": "Both bounds: growth equal to f(n) up to constant factors (tight), not an exact runtime.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov1-d",
     "unitId": "complexity-amortized",
     "front": "Asymptotic notation vs case: what must be stated separately?",
-    "back": "Which case the bound refers to — worst, average, or expected; notation alone does not say (CLRS Ch. 3)."
+    "back": "Which case the bound refers to — worst, average, or expected; notation alone does not say (CLRS Ch. 3).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov2",
     "unitId": "complexity-amortized",
     "front": "Aggregate method of amortized analysis?",
-    "back": "Bound the total cost of n operations, then divide by n (CLRS Ch. 16)."
+    "back": "Bound the total cost of n operations, then divide by n (CLRS Ch. 16).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov2-b",
     "unitId": "complexity-amortized",
     "front": "Accounting method of amortized analysis?",
-    "back": "Charge each operation an amortized cost and bank any surplus as credit on objects to pay for later expensive operations (CLRS Ch. 16)."
+    "back": "Charge each operation an amortized cost and bank any surplus as credit on objects to pay for later expensive operations (CLRS Ch. 16).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov2-c",
     "unitId": "complexity-amortized",
     "front": "Potential method of amortized analysis?",
-    "back": "Credit is a function Φ(state); amortized cost = actual cost + ΔΦ. All three methods prove the same bound (CLRS Ch. 16)."
+    "back": "Credit is a function Φ(state); amortized cost = actual cost + ΔΦ. All three methods prove the same bound (CLRS Ch. 16).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov3",
     "unitId": "complexity-amortized",
     "front": "How can a non-tight O bound mislead algorithm choice?",
-    "back": "An O(n^2) bound may not be tight: the algorithm could be Θ(n) in fact."
+    "back": "An O(n^2) bound may not be tight: the algorithm could be Θ(n) in fact.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov3-b",
     "unitId": "complexity-amortized",
     "front": "How can hidden constants in an O bound mislead algorithm choice?",
-    "back": "O hides constant factors and lower-order terms, so an asymptotically worse algorithm can be faster at the input sizes that matter."
+    "back": "O hides constant factors and lower-order terms, so an asymptotically worse algorithm can be faster at the input sizes that matter.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov3-c",
     "unitId": "complexity-amortized",
     "front": "What does a Θ bound buy over an O bound, at what price?",
-    "back": "It says more (tight up to constants) but costs more proof effort."
+    "back": "It says more (tight up to constants) but costs more proof effort.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
 {
   "id": "dsa-card-complexity-amortized-cov4",
   "unitId": "complexity-amortized",
   "front": "What does amortized O(1) append not guarantee?",
-  "back": "Per-operation latency: the append that triggers a resize costs Θ(n). Amortized O(1) bounds the average over a sequence, so it is the wrong guarantee when worst-case latency matters."
+  "back": "Per-operation latency: the append that triggers a resize costs Θ(n). Amortized O(1) bounds the average over a sequence, so it is the wrong guarantee when worst-case latency matters.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
 },
   {
     "id": "dsa-card-complexity-amortized-cov5",
     "unitId": "complexity-amortized",
     "front": "What must an asymptotic bound say about n?",
-    "back": "What n measures — elements, bits, vertices+edges, key length. E.g. knapsack DP is polynomial in capacity but exponential in capacity's bit length."
+    "back": "What n measures — elements, bits, vertices+edges, key length. E.g. knapsack DP is polynomial in capacity but exponential in capacity's bit length.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-complexity-amortized-cov5-b",
     "unitId": "complexity-amortized",
     "front": "What must an asymptotic bound say about case?",
-    "back": "Which case is bounded: worst, average, or expected."
+    "back": "Which case is bounded: worst, average, or expected.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-card-arrays-strings-cov1",
     "unitId": "arrays-strings",
     "front": "Array indexed access vs middle insertion cost, and why?",
-    "back": "Contiguous storage makes a[i] an address computation: O(1). Inserting/deleting in the middle shifts every later element: Θ(n) moves."
+    "back": "Contiguous storage makes a[i] an address computation: O(1). Inserting/deleting in the middle shifts every later element: Θ(n) moves.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-card-arrays-strings-cov1-b",
     "unitId": "arrays-strings",
     "front": "Why do arrays have good cache locality?",
-    "back": "Contiguous storage means neighboring elements share cache lines and prefetch well."
+    "back": "Contiguous storage means neighboring elements share cache lines and prefetch well.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
 {
   "id": "dsa-card-arrays-strings-cov2",
   "unitId": "arrays-strings",
   "front": "Array vs linked list: the deciding factors?",
-  "back": "Array: O(1) indexed access and cache locality, Θ(n) middle splice, bulk copy on growth. Linked list: O(1) splice after a known node and no bulk copying, but O(k) to reach element k, per-node allocation, poor locality."
+  "back": "Array: O(1) indexed access and cache locality, Θ(n) middle splice, bulk copy on growth. Linked list: O(1) splice after a known node and no bulk copying, but O(k) to reach element k, per-node allocation, poor locality.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
 },
   {
     "id": "dsa-card-arrays-strings-cov3",
     "unitId": "arrays-strings",
     "front": "When is preprocessing (prefix sums, sorting) worth it?",
-    "back": "When query count amortizes setup: O(n) prefix sums make each range query O(1); O(n log n) sorting makes scans/searches cheap. For a single query, preprocessing usually costs more than answering directly."
+    "back": "When query count amortizes setup: O(n) prefix sums make each range query O(1); O(n log n) sorting makes scans/searches cheap. For a single query, preprocessing usually costs more than answering directly.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-card-arrays-strings-cov3-b",
     "unitId": "arrays-strings",
     "front": "What is the other price of preprocessing besides setup time?",
-    "back": "Extra space for the preprocessed structure."
+    "back": "Extra space for the preprocessed structure.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
 {
   "id": "dsa-card-arrays-strings-cov4",
   "unitId": "arrays-strings",
   "front": "Why half-open intervals [l, r) for windows and ranges?",
-  "back": "Length is r-l, empty is l==r, and adjacent ranges [l,m),[m,r) compose without overlap or gap — which removes most off-by-one errors at boundaries."
+  "back": "Length is r-l, empty is l==r, and adjacent ranges [l,m),[m,r) compose without overlap or gap — which removes most off-by-one errors at boundaries.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
 },
   {
     "id": "dsa-card-arrays-strings-cov5",
     "unitId": "arrays-strings",
     "front": "Array aliasing hazard?",
-    "back": "Mutating an array that another reference (or a sortedness assumption) depends on corrupts that view."
+    "back": "Mutating an array that another reference (or a sortedness assumption) depends on corrupts that view.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-card-arrays-strings-cov5-b",
     "unitId": "arrays-strings",
     "front": "Integer overflow hazard when summing array values?",
-    "back": "Summing many fixed-width integers can overflow; accumulate in a wider type and state the bound."
+    "back": "Summing many fixed-width integers can overflow; accumulate in a wider type and state the bound.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-card-linked-lists-cov1",
     "unitId": "linked-lists",
     "front": "Linked-list head insert/delete cost?",
-    "back": "O(1)."
+    "back": "O(1).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-cov1-b",
     "unitId": "linked-lists",
     "front": "Linked-list splice after a known node cost?",
-    "back": "O(1) pointer rewiring."
+    "back": "O(1) pointer rewiring.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-cov1-c",
     "unitId": "linked-lists",
     "front": "Cost of reaching the k-th element of a linked list?",
-    "back": "O(k) — there is no indexed access."
+    "back": "O(k) — there is no indexed access.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-cov1-d",
     "unitId": "linked-lists",
     "front": "Linked-list tail append cost?",
-    "back": "O(1) only with a tail pointer; otherwise it requires a scan to the end."
+    "back": "O(1) only with a tail pointer; otherwise it requires a scan to the end.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-cov2",
     "unitId": "linked-lists",
     "front": "How is a singly linked list reversed in place?",
-    "back": "Walk with three references (prev, curr, next): save next, point curr.next at prev, advance both. No values move."
+    "back": "Walk with three references (prev, curr, next): save next, point curr.next at prev, advance both. No values move.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-cov2-b",
     "unitId": "linked-lists",
     "front": "In-place linked-list reversal complexity?",
-    "back": "O(n) time, O(1) extra space."
+    "back": "O(n) time, O(1) extra space.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
 {
   "id": "dsa-card-linked-lists-cov3",
   "unitId": "linked-lists",
   "front": "Singly vs doubly linked: what does the extra pointer buy?",
-  "back": "Backward traversal and O(1) deletion of a known node (its predecessor is reachable). Cost: one more pointer per node and more pointer updates per splice."
+  "back": "Backward traversal and O(1) deletion of a known node (its predecessor is reachable). Cost: one more pointer per node and more pointer updates per splice.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
   {
     "id": "dsa-card-linked-lists-cov4",
     "unitId": "linked-lists",
     "front": "Why do linked structures lose to arrays in practice despite O(1) splice?",
-    "back": "Per-node allocation overhead and poor cache locality: following pointers jumps around memory, while array scans prefetch."
+    "back": "Per-node allocation overhead and poor cache locality: following pointers jumps around memory, while array scans prefetch.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-cov4-b",
     "unitId": "linked-lists",
     "front": "When do linked structures win over arrays?",
-    "back": "By avoiding bulk copying on growth and by splicing at known nodes."
+    "back": "By avoiding bulk copying on growth and by splicing at known nodes.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-cov5",
     "unitId": "linked-lists",
     "front": "What must be saved before overwriting a next pointer?",
-    "back": "The rest of the list: once curr.next is overwritten without saving it, every later node is unreachable."
+    "back": "The rest of the list: once curr.next is overwritten without saving it, every later node is unreachable.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-linked-lists-cov5-b",
     "unitId": "linked-lists",
     "front": "After a splice or partition, what must happen to the new tail?",
-    "back": "Terminate it with null, or it still points into the rest of the old list."
+    "back": "Terminate it with null, or it still points into the rest of the old list.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-stacks-queues-cov1",
     "unitId": "stacks-queues",
     "front": "Stack vs queue as interface disciplines?",
-    "back": "Stack is LIFO (push/pop at one end); queue is FIFO (enqueue at back, dequeue at front) (CLRS Ch. 10; Sedgewick & Wayne §1.3)."
+    "back": "Stack is LIFO (push/pop at one end); queue is FIFO (enqueue at back, dequeue at front) (CLRS Ch. 10; Sedgewick & Wayne §1.3).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
   },
   {
     "id": "dsa-card-stacks-queues-cov1-b",
     "unitId": "stacks-queues",
     "front": "Cost of stack/queue operations, and via what implementations?",
-    "back": "O(1) amortized per operation, via dynamic arrays or linked lists."
+    "back": "O(1) amortized per operation, via dynamic arrays or linked lists.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-stacks-queues-cov2",
     "unitId": "stacks-queues",
     "front": "How does a circular buffer implement a bounded queue?",
-    "back": "Fixed array with head/tail indices taken modulo capacity; enqueue writes at tail, dequeue reads at head."
+    "back": "Fixed array with head/tail indices taken modulo capacity; enqueue writes at tail, dequeue reads at head.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-card-stacks-queues-cov2-b",
     "unitId": "stacks-queues",
     "front": "Circular buffer full vs empty: how distinguished?",
-    "back": "Head == tail in both cases, so track a size count or waste one slot."
+    "back": "Head == tail in both cases, so track a size count or waste one slot.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
 {
   "id": "dsa-card-stacks-queues-cov3",
   "unitId": "stacks-queues",
   "front": "Array-backed vs linked-backed stack/queue?",
-  "back": "Array: cache-friendly, but amortized resize pauses and (for queues) wraparound bookkeeping. Linked: no resize, steady per-operation cost, but per-node allocation and pointer chasing."
+  "back": "Array: cache-friendly, but amortized resize pauses and (for queues) wraparound bookkeeping. Linked: no resize, steady per-operation cost, but per-node allocation and pointer chasing.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
   "id": "dsa-card-stacks-queues-cov4",
   "unitId": "stacks-queues",
   "front": "What does a monotonic stack/deque scan trade?",
-  "back": "O(n) auxiliary space for O(n) time instead of O(n^2) pairwise checks: each element is pushed and popped at most once, so total work is linear even though individual steps vary."
+  "back": "O(n) auxiliary space for O(n) time instead of O(n^2) pairwise checks: each element is pushed and popped at most once, so total work is linear even though individual steps vary.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
   "id": "dsa-card-hash-tables-cov1",
   "unitId": "hash-tables",
   "front": "Chaining vs open addressing?",
-  "back": "Chaining stores colliding keys in per-bucket lists: pointer overhead, tolerates load factor above 1. Open addressing probes a sequence of array slots: cache-local, but deletion needs tombstones and performance degrades sharply as the table fills (CLRS Ch. 11)."
+  "back": "Chaining stores colliding keys in per-bucket lists: pointer overhead, tolerates load factor above 1. Open addressing probes a sequence of array slots: cache-local, but deletion needs tombstones and performance degrades sharply as the table fills (CLRS Ch. 11).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
 },
   {
     "id": "dsa-card-hash-tables-cov2",
     "unitId": "hash-tables",
     "front": "Why resize/rehash a hash table?",
-    "back": "To keep load factor α = n/m bounded so expected search stays O(1 + α) = O(1)."
+    "back": "To keep load factor α = n/m bounded so expected search stays O(1 + α) = O(1).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
   {
     "id": "dsa-card-hash-tables-cov2-b",
     "unitId": "hash-tables",
     "front": "What does hash-table rehashing cost?",
-    "back": "Θ(n) when it happens; with geometric growth the amortized cost per insertion is O(1)."
+    "back": "Θ(n) when it happens; with geometric growth the amortized cost per insertion is O(1).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
 {
   "id": "dsa-card-hash-tables-cov3",
   "unitId": "hash-tables",
   "front": "Hash table vs balanced BST under adversarial keys?",
-  "back": "Hashing gives expected O(1) but worst-case Θ(n) if many keys collide (adversarial or unlucky). A balanced BST guarantees O(log n) regardless of keys, and maintains order. Choose by whether worst-case guarantees or order are needed."
+  "back": "Hashing gives expected O(1) but worst-case Θ(n) if many keys collide (adversarial or unlucky). A balanced BST guarantees O(log n) regardless of keys, and maintains order. Choose by whether worst-case guarantees or order are needed.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
 },
 {
   "id": "dsa-card-hash-tables-cov4",
   "unitId": "hash-tables",
   "front": "What questions can a hash set/map not answer?",
-  "back": "Order questions: predecessor/successor, range scans, k-th smallest, sorted iteration. It answers membership and frequency only; iteration order is implementation-defined, not sorted."
+  "back": "Order questions: predecessor/successor, range scans, k-th smallest, sorted iteration. It answers membership and frequency only; iteration order is implementation-defined, not sorted.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
 },
   {
     "id": "dsa-card-trees-bst-cov1",
     "unitId": "trees-bst",
     "front": "Preorder traversal: canonical use?",
-    "back": "Copy/serialize a tree: parent before children."
+    "back": "Copy/serialize a tree: parent before children.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-trees-bst-cov1-b",
     "unitId": "trees-bst",
     "front": "Inorder traversal of a BST: canonical use?",
-    "back": "Yields keys in sorted order."
+    "back": "Yields keys in sorted order.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-trees-bst-cov1-c",
     "unitId": "trees-bst",
     "front": "Postorder traversal: canonical use?",
-    "back": "Delete or aggregate children before their parent."
+    "back": "Delete or aggregate children before their parent.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-trees-bst-cov1-d",
     "unitId": "trees-bst",
     "front": "Level-order traversal: canonical use?",
-    "back": "Breadth-first, level by level, using a queue."
+    "back": "Breadth-first, level by level, using a queue.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-trees-bst-cov2",
     "unitId": "trees-bst",
     "front": "How do subtree sizes give k-th smallest in O(h)?",
-    "back": "Compare k with the left subtree's size and descend one side only (CLRS Ch. 17 on augmentation)."
+    "back": "Compare k with the left subtree's size and descend one side only (CLRS Ch. 17 on augmentation).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 17" }]
   },
   {
     "id": "dsa-card-trees-bst-cov2-b",
     "unitId": "trees-bst",
     "front": "How do subtree sizes give rank?",
-    "back": "The symmetric walk: accumulate left-subtree sizes (+1 per node passed) while descending toward the key."
+    "back": "The symmetric walk: accumulate left-subtree sizes (+1 per node passed) while descending toward the key.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-trees-bst-cov2-c",
     "unitId": "trees-bst",
     "front": "What must happen to subtree sizes on every update?",
-    "back": "They must be maintained (recomputed) along the update path, or order statistics silently go wrong."
+    "back": "They must be maintained (recomputed) along the update path, or order statistics silently go wrong.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
 {
   "id": "dsa-card-trees-bst-cov3",
   "unitId": "trees-bst",
   "front": "Recursive vs iterative tree traversal?",
-  "back": "Same asymptotic cost. Recursion is clearer but depth equals tree height — a degenerate tree overflows the call stack. An explicit stack gives control over state and avoids call-depth limits, at the cost of bookkeeping."
+  "back": "Same asymptotic cost. Recursion is clearer but depth equals tree height — a degenerate tree overflows the call stack. An explicit stack gives control over state and avoids call-depth limits, at the cost of bookkeeping.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
 },
 {
   "id": "dsa-card-trees-bst-cov4",
   "unitId": "trees-bst",
   "front": "BST vs hash table: when does the tree win?",
-  "back": "When order matters: range queries, predecessor/successor, sorted iteration, order statistics — all O(h) or O(log n) balanced. Hash table wins on expected O(1) point lookup when order is irrelevant."
+  "back": "When order matters: range queries, predecessor/successor, sorted iteration, order statistics — all O(h) or O(log n) balanced. Hash table wins on expected O(1) point lookup when order is irrelevant.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
 },
   {
     "id": "dsa-card-trees-bst-cov5",
     "unitId": "trees-bst",
     "front": "Why state your tree-height convention?",
-    "back": "Height in edges (leaf = 0) vs nodes (leaf = 1) differ by one everywhere; mixing conventions is a classic off-by-one."
+    "back": "Height in edges (leaf = 0) vs nodes (leaf = 1) differ by one everywhere; mixing conventions is a classic off-by-one.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-trees-bst-cov5-b",
     "unitId": "trees-bst",
     "front": "BST search/insert/delete cost in terms of height?",
-    "back": "O(h) either way; h = O(log n) only if the tree is balanced."
+    "back": "O(h) either way; h = O(log n) only if the tree is balanced.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-card-balanced-trees-cov1",
     "unitId": "balanced-trees",
     "front": "What does a left-leaning red-black tree encode?",
-    "back": "A 2-3 tree inside a BST (Sedgewick & Wayne §3.3): red links glue nodes into 3-nodes, and left-leaning fixes their orientation."
+    "back": "A 2-3 tree inside a BST (Sedgewick & Wayne §3.3): red links glue nodes into 3-nodes, and left-leaning fixes their orientation.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§3.3" }, { "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-balanced-trees-cov1-b",
     "unitId": "balanced-trees",
     "front": "In a left-leaning red-black tree, rotations/recoloring correspond to what?",
-    "back": "Splitting 4-nodes in the encoded 2-3 tree — making the balance mechanism explicit."
+    "back": "Splitting 4-nodes in the encoded 2-3 tree — making the balance mechanism explicit.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
 {
   "id": "dsa-card-balanced-trees-cov2",
   "unitId": "balanced-trees",
   "front": "B-tree node size: the tradeoff?",
-  "back": "Larger nodes raise fan-out, so fewer levels and fewer disk I/Os per search; but more wasted space in partially filled nodes and more work shifting keys within a node on update. Node size is typically matched to a disk page/block (CLRS Ch. 18)."
+  "back": "Larger nodes raise fan-out, so fewer levels and fewer disk I/Os per search; but more wasted space in partially filled nodes and more work shifting keys within a node on update. Node size is typically matched to a disk page/block (CLRS Ch. 18).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 18" }]
 },
 {
   "id": "dsa-card-balanced-trees-cov3",
   "unitId": "balanced-trees",
   "front": "What must a rotation update besides child pointers?",
-  "back": "Parent pointers and any augmented metadata (subtree sizes, heights) on the rotated nodes, recomputed bottom-up. Forgetting either silently corrupts later operations."
+  "back": "Parent pointers and any augmented metadata (subtree sizes, heights) on the rotated nodes, recomputed bottom-up. Forgetting either silently corrupts later operations.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
 },
   {
     "id": "dsa-card-balanced-trees-cov4",
     "unitId": "balanced-trees",
     "front": "What must a rotation update besides child pointers: parents?",
-    "back": "Parent pointers of the rotated nodes and their children."
+    "back": "Parent pointers of the rotated nodes and their children.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-balanced-trees-cov4-b",
     "unitId": "balanced-trees",
     "front": "What must a rotation update besides child pointers: metadata?",
-    "back": "Augmented metadata (subtree sizes, heights) on the rotated nodes, recomputed bottom-up."
+    "back": "Augmented metadata (subtree sizes, heights) on the rotated nodes, recomputed bottom-up.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-balanced-trees-cov5",
     "unitId": "balanced-trees",
     "front": "CLRS B-tree minimum degree t: key range per non-root node?",
-    "back": "t-1 to 2t-1 keys. Other texts parameterize by max keys/order; the conventions are not interchangeable — convert before comparing numbers."
+    "back": "t-1 to 2t-1 keys. Other texts parameterize by max keys/order; the conventions are not interchangeable — convert before comparing numbers.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-balanced-trees-cov5-b",
     "unitId": "balanced-trees",
     "front": "B-tree height in terms of minimum degree t?",
-    "back": "O(log_t n)."
+    "back": "O(log_t n).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-cov1",
     "unitId": "heaps-priority-queues",
     "front": "How is a binary heap laid out in an array?",
-    "back": "As a complete binary tree in level order: for 0-based index i, children are 2i+1 and 2i+2, parent is (i-1)//2. No pointers needed (CLRS Ch. 6)."
+    "back": "As a complete binary tree in level order: for 0-based index i, children are 2i+1 and 2i+2, parent is (i-1)//2. No pointers needed (CLRS Ch. 6).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-cov1-b",
     "unitId": "heaps-priority-queues",
     "front": "Why is a binary heap's height Θ(log n)?",
-    "back": "Completeness: every level except possibly the last is full, so n nodes fill Θ(log n) levels."
+    "back": "Completeness: every level except possibly the last is full, so n nodes fill Θ(log n) levels.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
 {
   "id": "dsa-card-heaps-priority-queues-cov2",
   "unitId": "heaps-priority-queues",
   "front": "Heap vs sorted array as a priority queue?",
-  "back": "Heap: O(1) peek, O(log n) insert/extract. Sorted array: O(1) peek/extract from the end but Θ(n) insertion shifting. Heap wins when inserts and extracts interleave."
+  "back": "Heap: O(1) peek, O(log n) insert/extract. Sorted array: O(1) peek/extract from the end but Θ(n) insertion shifting. Heap wins when inserts and extracts interleave.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
 },
 {
   "id": "dsa-card-heaps-priority-queues-cov3",
   "unitId": "heaps-priority-queues",
   "front": "Lazy deletion vs indexed heap with decrease-key?",
-  "back": "Lazy: push updated entries, skip stale ones when popped — simple, no index map, but memory grows with updates. Indexed: maintain position handles for true decrease-key/delete — bounded memory, more bookkeeping and bug surface."
+  "back": "Lazy: push updated entries, skip stale ones when popped — simple, no index map, but memory grows with updates. Indexed: maintain position handles for true decrease-key/delete — bounded memory, more bookkeeping and bug surface.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
 },
   {
     "id": "dsa-card-heaps-priority-queues-cov4",
     "unitId": "heaps-priority-queues",
     "front": "Heap search / arbitrary deletion cost without an index map?",
-    "back": "Θ(n): heap order gives no guidance to an arbitrary key. Only the extreme element is O(1)."
+    "back": "Θ(n): heap order gives no guidance to an arbitrary key. Only the extreme element is O(1).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-cov4-b",
     "unitId": "heaps-priority-queues",
     "front": "Heap decrease-key without handles?",
-    "back": "Not supported efficiently; it needs position handles (index map) or lazy deletion with stale-entry skipping."
+    "back": "Not supported efficiently; it needs position handles (index map) or lazy deletion with stale-entry skipping.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-cov5",
     "unitId": "heaps-priority-queues",
     "front": "Are priority queues stable for equal keys?",
-    "back": "Generally no. If stability matters, add a monotonically increasing sequence number as tie-breaker."
+    "back": "Generally no. If stability matters, add a monotonically increasing sequence number as tie-breaker.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-card-heaps-priority-queues-cov5-b",
     "unitId": "heaps-priority-queues",
     "front": "Priority-queue comparator pitfall separate from stability?",
-    "back": "Keep min/max comparator direction consistent, or the wrong extreme is served first."
+    "back": "Keep min/max comparator direction consistent, or the wrong extreme is served first.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-card-tries-cov1",
     "unitId": "tries",
     "front": "Trie walk: count words with a given prefix?",
-    "back": "Follow the prefix characters to its node and read the subtree word count stored there (Sedgewick & Wayne §5.2)."
+    "back": "Follow the prefix characters to its node and read the subtree word count stored there (Sedgewick & Wayne §5.2).",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-card-tries-cov1-b",
     "unitId": "tries",
     "front": "Trie walk: longest stored prefix of a query?",
-    "back": "Walk down following query characters, remembering the last end-of-word node passed."
+    "back": "Walk down following query characters, remembering the last end-of-word node passed.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-card-tries-cov1-c",
     "unitId": "tries",
     "front": "Trie walk: all words under a prefix?",
-    "back": "Walk to the prefix node, then enumerate its subtree."
+    "back": "Walk to the prefix node, then enumerate its subtree.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
 {
   "id": "dsa-card-tries-cov2",
   "unitId": "tries",
   "front": "Trie vs hash set: what does the trie buy, at what cost?",
-  "back": "Prefix questions a hash set cannot answer at all, with lookup cost proportional to key length independent of number of keys. Cost: per-node overhead, often large for sparse alphabets."
+  "back": "Prefix questions a hash set cannot answer at all, with lookup cost proportional to key length independent of number of keys. Cost: per-node overhead, often large for sparse alphabets.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
 },
   {
     "id": "dsa-card-tries-cov3",
     "unitId": "tries",
     "front": "Trie node representation: R-way?",
-    "back": "R child links per node: fastest, most memory. Alphabet size decides."
+    "back": "R child links per node: fastest, most memory. Alphabet size decides.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-card-tries-cov3-b",
     "unitId": "tries",
     "front": "Trie node representation: ternary search trie?",
-    "back": "One character per node, three links: less memory, more steps."
+    "back": "One character per node, three links: less memory, more steps.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-card-tries-cov3-c",
     "unitId": "tries",
     "front": "Trie node representation: map-of-children?",
-    "back": "Hash-map children: memory proportional to actual branching, higher constant factors."
+    "back": "Hash-map children: memory proportional to actual branching, higher constant factors.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
 {
   "id": "dsa-card-tries-cov4",
   "unitId": "tries",
   "front": "Trie vs sorted array + binary search for prefix ranges?",
-  "back": "Sorted array: compact, cache-friendly, prefix range found by two binary searches, but updates cost Θ(n) shifting. Trie: O(key length) updates and queries, at per-node memory cost."
+  "back": "Sorted array: compact, cache-friendly, prefix range found by two binary searches, but updates cost Θ(n) shifting. Trie: O(key length) updates and queries, at per-node memory cost.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
 },
 {
   "id": "dsa-card-tries-cov5",
   "unitId": "tries",
   "front": "Why is an end-of-word marker essential?",
-  "back": "Without it, a stored word that is a prefix of another ('car' in 'cart') is indistinguishable from a mere path: membership queries would report prefixes as stored words."
+  "back": "Without it, a stored word that is a prefix of another ('car' in 'cart') is indistinguishable from a mere path: membership queries would report prefixes as stored words.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
 },
   {
     "id": "dsa-card-sorting-cov1",
     "unitId": "sorting",
     "front": "What does sorting first buy?",
-    "back": "It converts many problems into a linear scan: dedupe, interval merging, two-pointer pair search."
+    "back": "It converts many problems into a linear scan: dedupe, interval merging, two-pointer pair search.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-card-sorting-cov1-b",
     "unitId": "sorting",
     "front": "What does sorting first cost in time?",
-    "back": "O(n log n) preprocessing."
+    "back": "O(n log n) preprocessing.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-card-sorting-cov1-c",
     "unitId": "sorting",
     "front": "What does sorting first cost in information?",
-    "back": "Loss of original order, unless original indices are carried along."
+    "back": "Loss of original order, unless original indices are carried along.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
 {
   "id": "dsa-card-sorting-cov2",
   "unitId": "sorting",
   "front": "Mergesort vs quicksort: the core tradeoff?",
-  "back": "Mergesort: Θ(n log n) worst case, stable, but Θ(n) extra space. Quicksort: in-place partitioning and good cache behavior, expected Θ(n log n) with randomized pivots, but Θ(n^2) worst case and typically unstable (CLRS Ch. 7)."
+  "back": "Mergesort: Θ(n log n) worst case, stable, but Θ(n) extra space. Quicksort: in-place partitioning and good cache behavior, expected Θ(n log n) with randomized pivots, but Θ(n^2) worst case and typically unstable (CLRS Ch. 7).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 7" }]
 },
 {
   "id": "dsa-card-sorting-cov3",
   "unitId": "sorting",
   "front": "Full sort vs heap/selection for k extremes?",
-  "back": "Sorting costs O(n log n); a size-k heap finds k extremes in O(n log k) time and O(k) space. When k is close to n, sorting is comparable and simpler; when k≪n, the heap wins."
+  "back": "Sorting costs O(n log n); a size-k heap finds k extremes in O(n log k) time and O(k) space. When k is close to n, sorting is comparable and simpler; when k≪n, the heap wins.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
 },
 {
   "id": "dsa-card-sorting-cov4",
   "unitId": "sorting",
   "front": "Why must radix sort's digit sort be stable?",
-  "back": "Radix sort processes digits least-significant first; each pass must preserve the order established by lower digits among equal current digits, or earlier passes' work is destroyed. Counting sort per pass is stable (CLRS Ch. 8)."
+  "back": "Radix sort processes digits least-significant first; each pass must preserve the order established by lower digits among equal current digits, or earlier passes' work is destroyed. Counting sort per pass is stable (CLRS Ch. 8).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 8" }]
 },
   {
     "id": "dsa-card-sorting-cov5",
     "unitId": "sorting",
     "front": "What makes a comparator valid?",
-    "back": "It must define a strict weak ordering: irreflexive, transitive, with consistent equivalence. Returning ≤ instead of < breaks it and yields undefined/wrong order."
+    "back": "It must define a strict weak ordering: irreflexive, transitive, with consistent equivalence. Returning ≤ instead of < breaks it and yields undefined/wrong order.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-card-sorting-cov5-b",
     "unitId": "sorting",
     "front": "Why is a subtraction comparator (a - b) dangerous?",
-    "back": "Integer subtraction can overflow for extreme values, flipping the sign; compare directly instead."
+    "back": "Integer subtraction can overflow for extreme values, flipping the sign; compare directly instead.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-card-binary-search-cov1",
     "unitId": "binary-search",
     "front": "Lower-bound vs upper-bound primitives?",
-    "back": "lower_bound: first index with a[i] ≥ x. upper_bound: first index with a[i] > x."
+    "back": "lower_bound: first index with a[i] ≥ x. upper_bound: first index with a[i] > x.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
   },
   {
     "id": "dsa-card-binary-search-cov1-b",
     "unitId": "binary-search",
     "front": "First/last/count/insertion point from lower/upper bounds?",
-    "back": "first = lower_bound, last = upper_bound - 1, count = upper_bound - lower_bound, insert at lower_bound."
+    "back": "first = lower_bound, last = upper_bound - 1, count = upper_bound - lower_bound, insert at lower_bound.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
   },
 {
   "id": "dsa-card-binary-search-cov2",
   "unitId": "binary-search",
   "front": "When does binary search work on a rotated array?",
-  "back": "When at each step one half can be certified sorted: compare a[lo], a[mid], a[hi-1] to identify the sorted half, check whether the target lies in its range, and discard the other half. Still O(log n) probes (distinct elements assumed)."
+  "back": "When at each step one half can be certified sorted: compare a[lo], a[mid], a[hi-1] to identify the sorted half, check whether the target lies in its range, and discard the other half. Still O(log n) probes (distinct elements assumed).",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
 {
   "id": "dsa-card-binary-search-cov3",
   "unitId": "binary-search",
   "front": "Iterative vs recursive binary search?",
-  "back": "Identical O(log n) probes and invariant. Iterative avoids call overhead and any depth concern; recursive mirrors the interval-shrinking argument. The invariant, not the form, is what must be correct."
+  "back": "Identical O(log n) probes and invariant. Iterative avoids call overhead and any depth concern; recursive mirrors the interval-shrinking argument. The invariant, not the form, is what must be correct.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
 {
   "id": "dsa-card-binary-search-cov4",
   "unitId": "binary-search",
   "front": "Binary search vs hash lookup?",
-  "back": "Hash lookup is expected O(1) for exact membership but discards order. Binary search costs O(log n) probes and additionally answers predecessor, range-count, and insertion-point questions — order information is the difference."
+  "back": "Hash lookup is expected O(1) for exact membership but discards order. Binary search costs O(log n) probes and additionally answers predecessor, range-count, and insertion-point questions — order information is the difference.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
 {
   "id": "dsa-card-binary-search-cov5",
   "unitId": "binary-search",
   "front": "How do binary searches loop forever?",
-  "back": "An update that fails to shrink the interval — e.g. lo=mid instead of lo=mid+1 when mid is ruled out. Every branch must strictly reduce hi-lo; check the two-element case."
+  "back": "An update that fails to shrink the interval — e.g. lo=mid instead of lo=mid+1 when mid is ruled out. Every branch must strictly reduce hi-lo; check the two-element case.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
   {
     "id": "dsa-card-graphs-traversal-cov1",
     "unitId": "graphs-traversal",
     "front": "DFS discovery/finish times: what structure?",
-    "back": "Intervals nest by ancestry: a vertex's interval contains exactly its descendants' intervals (CLRS Ch. 20)."
+    "back": "Intervals nest by ancestry: a vertex's interval contains exactly its descendants' intervals (CLRS Ch. 20).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-card-graphs-traversal-cov1-b",
     "unitId": "graphs-traversal",
     "front": "DFS edge classification?",
-    "back": "Edges classify as tree, back, forward, or cross edges by discovery/finish times."
+    "back": "Edges classify as tree, back, forward, or cross edges by discovery/finish times.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-card-graphs-traversal-cov1-c",
     "unitId": "graphs-traversal",
     "front": "What does a DFS back edge certify?",
-    "back": "A directed cycle."
+    "back": "A directed cycle.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-card-graphs-traversal-cov1-d",
     "unitId": "graphs-traversal",
     "front": "Reverse DFS finish order gives what, when?",
-    "back": "A topological order, for a DAG."
+    "back": "A topological order, for a DAG.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
 {
   "id": "dsa-card-graphs-traversal-cov2",
   "unitId": "graphs-traversal",
   "front": "Why mark visited at enqueue time in BFS?",
-  "back": "Marking at dequeue lets the same vertex be enqueued by many neighbors before it is processed — duplicate work that can blow up on dense frontiers. Enqueue-time marking bounds queue entries by V."
+  "back": "Marking at dequeue lets the same vertex be enqueued by many neighbors before it is processed — duplicate work that can blow up on dense frontiers. Enqueue-time marking bounds queue entries by V.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
 },
 {
   "id": "dsa-card-graphs-traversal-cov3",
   "unitId": "graphs-traversal",
   "front": "BFS vs DFS: choosing between them?",
-  "back": "BFS: shortest paths in edges on unweighted graphs and layer structure, at frontier memory cost. DFS: lower frontier memory, finish-time structure for cycle detection and topological order, but no shortest-path guarantee."
+  "back": "BFS: shortest paths in edges on unweighted graphs and layer structure, at frontier memory cost. DFS: lower frontier memory, finish-time structure for cycle detection and topological order, but no shortest-path guarantee.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
 },
 {
   "id": "dsa-card-graphs-traversal-cov4",
   "unitId": "graphs-traversal",
   "front": "Grids as implicit graphs?",
-  "back": "Cells are vertices, moves are edges; adjacency is generated from coordinates rather than stored. BFS/DFS apply unchanged — visited marking and boundary checks replace adjacency lists."
+  "back": "Cells are vertices, moves are edges; adjacency is generated from coordinates rather than stored. BFS/DFS apply unchanged — visited marking and boundary checks replace adjacency lists.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
 },
 {
   "id": "dsa-card-graphs-traversal-cov5",
   "unitId": "graphs-traversal",
   "front": "Iterative DFS vs recursion?",
-  "back": "An explicit stack gives control over entry/exit state (needed to simulate finish times) and avoids call-stack depth limits on deep graphs; recursion is simpler when only discovery order matters."
+  "back": "An explicit stack gives control over entry/exit state (needed to simulate finish times) and avoids call-stack depth limits on deep graphs; recursion is simpler when only discovery order matters.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
 },
 {
   "id": "dsa-card-shortest-paths-cov1",
   "unitId": "shortest-paths",
   "front": "Floyd-Warshall and Johnson: all-pairs options?",
-  "back": "Floyd-Warshall: Θ(V^3) DP over intermediate-vertex sets, simple, suits small dense graphs. Johnson: reweight with Bellman-Ford potentials so Dijkstra can run from each vertex — better on sparse graphs, handles negative edges without negative cycles (CLRS Ch. 23)."
+  "back": "Floyd-Warshall: Θ(V^3) DP over intermediate-vertex sets, simple, suits small dense graphs. Johnson: reweight with Bellman-Ford potentials so Dijkstra can run from each vertex — better on sparse graphs, handles negative edges without negative cycles (CLRS Ch. 23).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 23" }]
 },
 {
   "id": "dsa-card-shortest-paths-cov2",
   "unitId": "shortest-paths",
   "front": "When does 0-1 BFS replace Dijkstra?",
-  "back": "When edge weights are only 0 or 1: a deque (push-front for 0-edges, push-back for 1-edges) maintains the frontier in distance order, giving O(V+E) instead of O((V+E) log V). Same relaxation idea, cheaper structure."
+  "back": "When edge weights are only 0 or 1: a deque (push-front for 0-edges, push-back for 1-edges) maintains the frontier in distance order, giving O(V+E) instead of O((V+E) log V). Same relaxation idea, cheaper structure.",
+  "sourceRefs": [{ "sourceId": "algorithm-360-shortest-path-forest-topological", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
 {
   "id": "dsa-card-shortest-paths-cov3",
   "unitId": "shortest-paths",
   "front": "Single-source vs all-pairs: repeated Dijkstra vs Floyd-Warshall?",
-  "back": "On sparse nonnegative graphs, Dijkstra from each source is O(V(V+E) log V), beating Θ(V^3). Floyd-Warshall wins on simplicity and dense small graphs, and handles negative edges (no negative cycles)."
+  "back": "On sparse nonnegative graphs, Dijkstra from each source is O(V(V+E) log V), beating Θ(V^3). Floyd-Warshall wins on simplicity and dense small graphs, and handles negative edges (no negative cycles).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
   {
     "id": "dsa-card-shortest-paths-cov4",
     "unitId": "shortest-paths",
     "front": "How are stale priority-queue entries handled in Dijkstra?",
-    "back": "Lazy deletion: when popping (d, v), skip if d exceeds the recorded best distance for v."
+    "back": "Lazy deletion: when popping (d, v), skip if d exceeds the recorded best distance for v.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
   {
     "id": "dsa-card-shortest-paths-cov4-b",
     "unitId": "shortest-paths",
     "front": "Dijkstra with lazy deletion: total heap pops?",
-    "back": "O(E): each edge relaxation pushes at most one entry."
+    "back": "O(E): each edge relaxation pushes at most one entry.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
 {
   "id": "dsa-card-shortest-paths-cov5",
   "unitId": "shortest-paths",
   "front": "The infinity-sentinel overflow hazard?",
-  "back": "Relaxing from an unreachable vertex computes INF + w, which can overflow or wrap into a small 'distance'. Guard: skip relaxation when dist[u] is INF, and use a wide enough integer type."
+  "back": "Relaxing from an unreachable vertex computes INF + w, which can overflow or wrap into a small 'distance'. Guard: skip relaxation when dist[u] is INF, and use a wide enough integer type.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
   {
     "id": "dsa-card-minimum-spanning-trees-cov1",
     "unitId": "minimum-spanning-trees",
     "front": "MST of a disconnected graph?",
-    "back": "Undefined as a tree — the result is a minimum spanning forest, one MST per connected component (CLRS Ch. 21)."
+    "back": "Undefined as a tree — the result is a minimum spanning forest, one MST per connected component (CLRS Ch. 21).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
   {
     "id": "dsa-card-minimum-spanning-trees-cov1-b",
     "unitId": "minimum-spanning-trees",
     "front": "Kruskal/Prim on a disconnected graph: output and reporting?",
-    "back": "They naturally produce the minimum spanning forest; report the component count rather than forcing one tree."
+    "back": "They naturally produce the minimum spanning forest; report the component count rather than forcing one tree.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
 {
   "id": "dsa-card-minimum-spanning-trees-cov2",
   "unitId": "minimum-spanning-trees",
   "front": "Minimax path property of the MST?",
-  "back": "For any two vertices, the MST path between them minimizes the maximum edge weight over all paths between them — a consequence of the cut property. It does not minimize total path weight; that is shortest paths, a different problem."
+  "back": "For any two vertices, the MST path between them minimizes the maximum edge weight over all paths between them — a consequence of the cut property. It does not minimize total path weight; that is shortest paths, a different problem.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
   "id": "dsa-card-minimum-spanning-trees-cov3",
   "unitId": "minimum-spanning-trees",
   "front": "Kruskal vs Prim: sparse vs dense?",
-  "back": "Kruskal sorts all edges and grows components via union-find: suits sparse graphs. Prim grows one tree with a priority queue and need not sort all edges: suits dense graphs, especially with adjacency-matrix O(V^2) Prim."
+  "back": "Kruskal sorts all edges and grows components via union-find: suits sparse graphs. Prim grows one tree with a priority queue and need not sort all edges: suits dense graphs, especially with adjacency-matrix O(V^2) Prim.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
   "id": "dsa-card-minimum-spanning-trees-cov4",
   "unitId": "minimum-spanning-trees",
   "front": "Lazy vs eager Prim?",
-  "back": "Lazy: push every crossing edge, skip stale entries whose endpoint is already in the tree — simple, heap can hold O(E) entries. Eager: indexed heap with decrease-key keeps one entry per vertex — bounded memory, more bookkeeping."
+  "back": "Lazy: push every crossing edge, skip stale entries whose endpoint is already in the tree — simple, heap can hold O(E) entries. Eager: indexed heap with decrease-key keeps one entry per vertex — bounded memory, more bookkeeping.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
   "id": "dsa-card-minimum-spanning-trees-cov5",
   "unitId": "minimum-spanning-trees",
   "front": "Is the MST unique?",
-  "back": "Only if all edge weights are distinct. Equal-weight edges allow multiple MSTs with the same total weight; algorithms may return any of them, so tests must check weight, not edge set."
+  "back": "Only if all edge weights are distinct. Equal-weight edges allow multiple MSTs with the same total weight; algorithms may return any of them, so tests must check weight, not edge set.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
   "id": "dsa-card-union-find-cov1",
   "unitId": "union-find",
   "front": "Roles of path compression vs union by rank?",
-  "back": "Union by rank/size keeps trees shallow at merge time (smaller under larger). Path compression flattens trees during find, pointing visited nodes toward the root. Together: O(α(n)) amortized per operation, α inverse Ackermann (CLRS Ch. 19)."
+  "back": "Union by rank/size keeps trees shallow at merge time (smaller under larger). Path compression flattens trees during find, pointing visited nodes toward the root. Together: O(α(n)) amortized per operation, α inverse Ackermann (CLRS Ch. 19).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
   "id": "dsa-card-union-find-cov2",
   "unitId": "union-find",
   "front": "Union by rank vs by size?",
-  "back": "Equivalent asymptotic guarantees. Size additionally tracks component cardinality for free (useful for queries and Kruskal variants); rank is an upper bound on height and needs no exact counts."
+  "back": "Equivalent asymptotic guarantees. Size additionally tracks component cardinality for free (useful for queries and Kruskal variants); rank is an upper bound on height and needs no exact counts.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
   "id": "dsa-card-union-find-cov3",
   "unitId": "union-find",
   "front": "Path halving vs full compression?",
-  "back": "Halving (iterative): point each node at its grandparent during find — nearly as effective, no recursion. Full compression (often recursive): point every node on the path directly at the root. Difference is constant factors and stack depth."
+  "back": "Halving (iterative): point each node at its grandparent during find — nearly as effective, no recursion. Full compression (often recursive): point every node on the path directly at the root. Difference is constant factors and stack depth.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
   "id": "dsa-card-union-find-cov4",
   "unitId": "union-find",
   "front": "Why compare roots, not nodes, for connectivity?",
-  "back": "Two elements are connected iff find(a)==find(b) after compressing both. Comparing a node with the other's root, or compressing only one side, gives false negatives."
+  "back": "Two elements are connected iff find(a)==find(b) after compressing both. Comparing a node with the other's root, or compressing only one side, gives false negatives.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
   {
     "id": "dsa-card-union-find-cov5",
     "unitId": "union-find",
     "front": "Where does union-find sit inside Kruskal?",
-    "back": "As the component oracle: edges in increasing weight order are added iff find(u) ≠ find(v), then unioned."
+    "back": "As the component oracle: edges in increasing weight order are added iff find(u) ≠ find(v), then unioned.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
   },
   {
     "id": "dsa-card-union-find-cov5-b",
     "unitId": "union-find",
     "front": "Union-find limitation relevant to Kruskal-like problems?",
-    "back": "It answers connectivity under insertions only; deletions need rebuilding or another structure."
+    "back": "It answers connectivity under insertions only; deletions need rebuilding or another structure.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
   },
   {
     "id": "dsa-card-divide-and-conquer-cov1",
     "unitId": "divide-and-conquer",
     "front": "Solving T(n) = aT(n/b) + f(n) by substitution?",
-    "back": "Guess the bound and prove it by induction (CLRS Ch. 4)."
+    "back": "Guess the bound and prove it by induction (CLRS Ch. 4).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4" }]
   },
   {
     "id": "dsa-card-divide-and-conquer-cov1-b",
     "unitId": "divide-and-conquer",
     "front": "Solving T(n) = aT(n/b) + f(n) by recursion tree?",
-    "back": "Sum the work level by level; the combine step f(n) often dominates."
+    "back": "Sum the work level by level; the combine step f(n) often dominates.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
   },
   {
     "id": "dsa-card-divide-and-conquer-cov1-c",
     "unitId": "divide-and-conquer",
     "front": "Solving T(n) = aT(n/b) + f(n) by master method?",
-    "back": "Compare f(n) against n^(log_b a) to find which level dominates."
+    "back": "Compare f(n) against n^(log_b a) to find which level dominates.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
   },
   {
     "id": "dsa-card-divide-and-conquer-cov2",
     "unitId": "divide-and-conquer",
     "front": "What does Karatsuba teach about divide & conquer?",
-    "back": "Reducing the number of subproblems a can beat optimizing the combine step: 3 subproducts instead of 4 lowers the exponent, at larger constants (CLRS Ch. 4)."
+    "back": "Reducing the number of subproblems a can beat optimizing the combine step: 3 subproducts instead of 4 lowers the exponent, at larger constants (CLRS Ch. 4).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4" }]
   },
   {
     "id": "dsa-card-divide-and-conquer-cov2-b",
     "unitId": "divide-and-conquer",
     "front": "What does Strassen teach about divide & conquer?",
-    "back": "Reducing the number of subproblems a can beat optimizing the combine step: 7 subproducts instead of 8 lowers the exponent, at larger constants (CLRS Ch. 4)."
+    "back": "Reducing the number of subproblems a can beat optimizing the combine step: 7 subproducts instead of 8 lowers the exponent, at larger constants (CLRS Ch. 4).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4" }]
   },
 {
   "id": "dsa-card-divide-and-conquer-cov3",
   "unitId": "divide-and-conquer",
   "front": "Divide & conquer vs DP: the dividing line?",
-  "back": "Independent subproblems: divide & conquer, no reuse needed. Overlapping subproblems recomputed across branches: memoize/tabulate — that is DP. Applying D&C to overlapping subproblems repeats exponential work."
+  "back": "Independent subproblems: divide & conquer, no reuse needed. Overlapping subproblems recomputed across branches: memoize/tabulate — that is DP. Applying D&C to overlapping subproblems repeats exponential work.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
 },
 {
   "id": "dsa-card-divide-and-conquer-cov4",
   "unitId": "divide-and-conquer",
   "front": "Randomized pivot vs median-of-medians selection?",
-  "back": "Randomized quickselect: expected Θ(n), simple, small constants, Θ(n^2) worst case. Median-of-medians: worst-case Θ(n) guaranteed, larger constants and complexity (CLRS Ch. 9). Choose by whether worst case must be bounded."
+  "back": "Randomized quickselect: expected Θ(n), simple, small constants, Θ(n^2) worst case. Median-of-medians: worst-case Θ(n) guaranteed, larger constants and complexity (CLRS Ch. 9). Choose by whether worst case must be bounded.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 9" }]
 },
 {
   "id": "dsa-card-divide-and-conquer-cov5",
   "unitId": "divide-and-conquer",
   "front": "The hidden cost of copying in divide & conquer?",
-  "back": "Copying subarrays at every level adds Θ(n log n) total copied elements (and allocation) if unaccounted — often the difference between the analyzed bound and observed performance. Pass index ranges instead."
+  "back": "Copying subarrays at every level adds Θ(n log n) total copied elements (and allocation) if unaccounted — often the difference between the analyzed bound and observed performance. Pass index ranges instead.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
 },
   {
     "id": "dsa-card-dynamic-programming-cov1",
     "unitId": "dynamic-programming",
     "front": "DP definition 1: state?",
-    "back": "What a subproblem is — the parameters that identify it (CLRS Ch. 14)."
+    "back": "What a subproblem is — the parameters that identify it (CLRS Ch. 14).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-card-dynamic-programming-cov1-b",
     "unitId": "dynamic-programming",
     "front": "DP definition 2: recurrence?",
-    "back": "How a state's answer is built from smaller states."
+    "back": "How a state's answer is built from smaller states.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-card-dynamic-programming-cov1-c",
     "unitId": "dynamic-programming",
     "front": "DP definition 3: base cases?",
-    "back": "The smallest states answered directly, without recursion."
+    "back": "The smallest states answered directly, without recursion.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-card-dynamic-programming-cov1-d",
     "unitId": "dynamic-programming",
     "front": "DP definition 4: evaluation order?",
-    "back": "An order ensuring every dependency is computed before the states that read it."
+    "back": "An order ensuring every dependency is computed before the states that read it.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-card-dynamic-programming-cov1-e",
     "unitId": "dynamic-programming",
     "front": "DP preconditions, separate from the four definitions?",
-    "back": "Optimal substructure and overlapping subproblems."
+    "back": "Optimal substructure and overlapping subproblems.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
 {
   "id": "dsa-card-dynamic-programming-cov2",
   "unitId": "dynamic-programming",
   "front": "Top-down vs bottom-up DP?",
-  "back": "Memoized recursion computes only reachable states and follows the recurrence directly, but risks recursion depth. Tabulation avoids recursion overhead, makes order explicit, and enables rolling-array space savings when transitions reach back a bounded distance."
+  "back": "Memoized recursion computes only reachable states and follows the recurrence directly, but risks recursion depth. Tabulation avoids recursion overhead, makes order explicit, and enables rolling-array space savings when transitions reach back a bounded distance.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
 {
   "id": "dsa-card-dynamic-programming-cov3",
   "unitId": "dynamic-programming",
   "front": "How is an optimal solution reconstructed, not just its value?",
-  "back": "Store parent/choice pointers per state, or do a second pass comparing DP values to see which choice achieved the optimum. The optimum value alone does not encode the choices."
+  "back": "Store parent/choice pointers per state, or do a second pass comparing DP values to see which choice achieved the optimum. The optimum value alone does not encode the choices.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
 {
   "id": "dsa-card-dynamic-programming-cov4",
   "unitId": "dynamic-programming",
   "front": "Total DP work formula?",
-  "back": "(Number of states) × (work per state). Shrinking either factor — smaller state, cheaper transition (prefix sums, bounded reach-back) — is the main optimization lever."
+  "back": "(Number of states) × (work per state). Shrinking either factor — smaller state, cheaper transition (prefix sums, bounded reach-back) — is the main optimization lever.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
 {
   "id": "dsa-card-dynamic-programming-cov5",
   "unitId": "dynamic-programming",
   "front": "What makes a DP state insufficient?",
-  "back": "Omitting information the recurrence needs: if two histories reaching the same state differ in future options/costs, the state is not a sufficient statistic and the recurrence is wrong, however plausible it looks."
+  "back": "Omitting information the recurrence needs: if two histories reaching the same state differ in future options/costs, the state is not a sufficient statistic and the recurrence is wrong, however plausible it looks.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
   {
     "id": "dsa-card-greedy-cov1",
     "unitId": "greedy",
     "front": "Canonical greedy success: interval scheduling?",
-    "back": "Earliest-finish selection, proved by exchange argument (CLRS Ch. 15)."
+    "back": "Earliest-finish selection, proved by exchange argument (CLRS Ch. 15).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-greedy-cov1-b",
     "unitId": "greedy",
     "front": "Canonical greedy success: Huffman coding?",
-    "back": "Repeatedly merge the two least frequent symbols, proved by exchange argument."
+    "back": "Repeatedly merge the two least frequent symbols, proved by exchange argument.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-greedy-cov1-c",
     "unitId": "greedy",
     "front": "Canonical greedy success: MST algorithms?",
-    "back": "Kruskal/Prim, proved via the cut property — not just intuition."
+    "back": "Kruskal/Prim, proved via the cut property — not just intuition.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-greedy-cov2",
     "unitId": "greedy",
     "front": "Where does greedy fail: coin systems?",
-    "back": "Largest-first can be suboptimal, e.g. denominations 1, 3, 4 for amount 6: 4+1+1 vs optimal 3+3. Needs DP."
+    "back": "Largest-first can be suboptimal, e.g. denominations 1, 3, 4 for amount 6: 4+1+1 vs optimal 3+3. Needs DP.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-card-greedy-cov2-b",
     "unitId": "greedy",
     "front": "Where does greedy fail: weighted interval scheduling?",
-    "back": "Earliest-finish greedy ignores weights and can be arbitrarily suboptimal. Needs DP; the exchange property does not hold."
+    "back": "Earliest-finish greedy ignores weights and can be arbitrarily suboptimal. Needs DP; the exchange property does not hold.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
 {
   "id": "dsa-card-greedy-cov3",
   "unitId": "greedy",
   "front": "Why is 'sorting by the right key' the design step?",
-  "back": "Most greedy algorithms are sort-and-scan; the algorithm is trivial once the key (earliest finish, not earliest start or shortest interval) is identified. Identifying and proving the key is the work."
+  "back": "Most greedy algorithms are sort-and-scan; the algorithm is trivial once the key (earliest finish, not earliest start or shortest interval) is identified. Identifying and proving the key is the work.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
 },
 {
   "id": "dsa-card-greedy-cov4",
   "unitId": "greedy",
   "front": "Greedy vs DP cost when both apply?",
-  "back": "When an exchange argument holds, greedy is typically O(n log n) sort-and-scan; DP over states is often O(n^2) or pseudo-polynomial. Pay DP's cost only when greedy's proof fails."
+  "back": "When an exchange argument holds, greedy is typically O(n log n) sort-and-scan; DP over states is often O(n^2) or pseudo-polynomial. Pay DP's cost only when greedy's proof fails.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
 },
 {
   "id": "dsa-card-greedy-cov5",
   "unitId": "greedy",
   "front": "Can examples establish a greedy rule?",
-  "back": "No: examples can refute a rule with one counterexample but never prove it. Proof is by exchange argument or greedy-choice + optimal-substructure properties."
+  "back": "No: examples can refute a rule with one counterexample but never prove it. Proof is by exchange argument or greedy-choice + optimal-substructure properties.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
 },
   {
     "id": "dsa-card-backtracking-cov1",
     "unitId": "backtracking",
     "front": "What determines backtracking cost?",
-    "back": "The size of the pruned decision tree — problem-dependent, worst case exponential (Knuth §7.2.2)."
+    "back": "The size of the pruned decision tree — problem-dependent, worst case exponential (Knuth §7.2.2).",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-card-backtracking-cov1-b",
     "unitId": "backtracking",
     "front": "What shrinks a backtracking search tree in practice?",
-    "back": "Pruning by constraint violation, choice ordering, and forward checking — without changing the worst-case class."
+    "back": "Pruning by constraint violation, choice ordering, and forward checking — without changing the worst-case class.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
 {
   "id": "dsa-card-backtracking-cov2",
   "unitId": "backtracking",
   "front": "How do incremental constraint checks help?",
-  "back": "Maintaining occupied columns/diagonals (N-queens) as sets/bitmasks turns each feasibility check from O(n) rescan into O(1) lookup/update, with exact undo on backtrack."
+  "back": "Maintaining occupied columns/diagonals (N-queens) as sets/bitmasks turns each feasibility check from O(n) rescan into O(1) lookup/update, with exact undo on backtrack.",
+  "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
 },
   {
     "id": "dsa-card-backtracking-cov3",
     "unitId": "backtracking",
     "front": "Forward checking in backtracking?",
-    "back": "Check that unassigned variables still have options, so dead ends surface before deeper recursion. Changes practical search size, not the worst-case class."
+    "back": "Check that unassigned variables still have options, so dead ends surface before deeper recursion. Changes practical search size, not the worst-case class.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-card-backtracking-cov3-b",
     "unitId": "backtracking",
     "front": "Most-constrained-first ordering in backtracking?",
-    "back": "Order choices so failures surface early, pruning branches sooner. Changes practical search size, not the worst-case class."
+    "back": "Order choices so failures surface early, pruning branches sooner. Changes practical search size, not the worst-case class.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-card-backtracking-cov4",
     "unitId": "backtracking",
     "front": "DFS backtracking vs BFS memory?",
-    "back": "DFS memory is proportional to depth (the current path); BFS memory is proportional to frontier size, which can be exponential."
+    "back": "DFS memory is proportional to depth (the current path); BFS memory is proportional to frontier size, which can be exponential.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-card-backtracking-cov4-b",
     "unitId": "backtracking",
     "front": "Iterative deepening: memory/completeness tradeoff?",
-    "back": "It trades repeated work for DFS-like memory with BFS-like completeness by depth."
+    "back": "It trades repeated work for DFS-like memory with BFS-like completeness by depth.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
 {
   "id": "dsa-card-backtracking-cov5",
   "unitId": "backtracking",
   "front": "Pruning strength vs per-node overhead?",
-  "back": "An expensive bound check pays only if it cuts large subtrees. Weak-but-cheap pruning often beats strong-but-costly pruning; measure nodes visited and time per node together."
+  "back": "An expensive bound check pays only if it cuts large subtrees. Weak-but-cheap pruning often beats strong-but-costly pruning; measure nodes visited and time per node together.",
+  "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
 },
   {
     "id": "dsa-card-bit-manipulation-cov1",
     "unitId": "bit-manipulation",
     "front": "x & (x - 1) does what?",
-    "back": "Clears the lowest set bit of x; repeating it counts set bits in time proportional to their number (Warren Ch. 2, Ch. 5)."
+    "back": "Clears the lowest set bit of x; repeating it counts set bits in time proportional to their number (Warren Ch. 2, Ch. 5).",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-cov1-b",
     "unitId": "bit-manipulation",
     "front": "x & -x does what?",
-    "back": "Isolates the lowest set bit of x (two's complement)."
+    "back": "Isolates the lowest set bit of x (two's complement).",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-cov2",
     "unitId": "bit-manipulation",
     "front": "Bitmask subset encoding and its size limit?",
-    "back": "A mask over a universe of n elements encodes a subset as an integer. Feasible only for small n (say ≤ 20, an estimate) since state spaces are 2^n or 3^n."
+    "back": "A mask over a universe of n elements encodes a subset as an integer. Feasible only for small n (say ≤ 20, an estimate) since state spaces are 2^n or 3^n.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-cov2-b",
     "unitId": "bit-manipulation",
     "front": "Enumerating submasks of a mask?",
-    "back": "sub = mask; repeat sub = (sub - 1) & mask until 0 — visits exactly the subsets of mask."
+    "back": "sub = mask; repeat sub = (sub - 1) & mask until 0 — visits exactly the subsets of mask.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-cov3",
     "unitId": "bit-manipulation",
     "front": "Field extraction with shifts and masks?",
-    "back": "Extract: (x >> shift) & mask."
+    "back": "Extract: (x >> shift) & mask.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-cov3-b",
     "unitId": "bit-manipulation",
     "front": "Field insertion with shifts and masks?",
-    "back": "Clear the field with x & ~(mask << shift), then OR in (value & mask) << shift."
+    "back": "Clear the field with x & ~(mask << shift), then OR in (value & mask) << shift.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-card-bit-manipulation-cov3-c",
     "unitId": "bit-manipulation",
     "front": "Signed right-shift caveat for field extraction?",
-    "back": "Signed right shift is arithmetic in most languages — mask after shifting when a logical shift is intended."
+    "back": "Signed right shift is arithmetic in most languages — mask after shifting when a logical shift is intended.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
 {
   "id": "dsa-card-bit-manipulation-cov4",
   "unitId": "bit-manipulation",
   "front": "Bit tricks vs arithmetic/lookup?",
-  "back": "Tricks are branchless and compact but assume a fixed width and hurt readability. Lookup tables and plain arithmetic are clearer and width-safe; use tricks where the width is stated and the gain is real."
+  "back": "Tricks are branchless and compact but assume a fixed width and hurt readability. Lookup tables and plain arithmetic are clearer and width-safe; use tricks where the width is stated and the gain is real.",
+  "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
 },
 {
   "id": "dsa-card-bit-manipulation-cov5",
   "unitId": "bit-manipulation",
   "front": "Subset DP over masks vs meet-in-the-middle?",
-  "back": "Mask DP enumerates 2^n states (3^n for submask-of-mask) — fine for n≈20. Meet-in-the-middle splits into two halves of 2^{n/2} and combines, extending reach at more complex combination logic."
+  "back": "Mask DP enumerates 2^n states (3^n for submask-of-mask) — fine for n≈20. Meet-in-the-middle splits into two halves of 2^{n/2} and combines, extending reach at more complex combination logic.",
+  "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
 },
   {
     "id": "dsa-card-string-algorithms-cov1",
     "unitId": "string-algorithms",
     "front": "Boyer-Moore: how does it skip?",
-    "back": "It compares the pattern right-to-left and uses mismatched-character information to skip ahead, sublinear on typical inputs (Sedgewick & Wayne §5.3)."
+    "back": "It compares the pattern right-to-left and uses mismatched-character information to skip ahead, sublinear on typical inputs (Sedgewick & Wayne §5.3).",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.3" }, { "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-card-string-algorithms-cov1-b",
     "unitId": "string-algorithms",
     "front": "Boyer-Moore worst-case caveat?",
-    "back": "Worst case depends on the variant; KMP's Θ(n + m) is the guaranteed bound."
+    "back": "Worst case depends on the variant; KMP's Θ(n + m) is the guaranteed bound.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-card-string-algorithms-cov2",
     "unitId": "string-algorithms",
     "front": "Prefix function: longest proper border of a string?",
-    "back": "π[n-1] is the length of the longest proper border (prefix that is also a suffix) (CLRS Ch. 32)."
+    "back": "π[n-1] is the length of the longest proper border (prefix that is also a suffix) (CLRS Ch. 32).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-card-string-algorithms-cov2-b",
     "unitId": "string-algorithms",
     "front": "Prefix function: smallest period candidate?",
-    "back": "n - π[n-1]; it is an exact period when it divides n. Same preprocessing, no text scan."
+    "back": "n - π[n-1]; it is an exact period when it divides n. Same preprocessing, no text scan.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
 {
   "id": "dsa-card-string-algorithms-cov3",
   "unitId": "string-algorithms",
   "front": "KMP vs Rabin-Karp tradeoff?",
-  "back": "KMP: guaranteed Θ(n+m), single pattern, more intricate preprocessing. Rabin-Karp: expected linear via rolling hash, simpler, extends to multiple patterns and 2D matching, but hash matches need verification or bounded collision risk."
+  "back": "KMP: guaranteed Θ(n+m), single pattern, more intricate preprocessing. Rabin-Karp: expected linear via rolling hash, simpler, extends to multiple patterns and 2D matching, but hash matches need verification or bounded collision risk.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
 },
   {
     "id": "dsa-card-string-algorithms-cov4",
     "unitId": "string-algorithms",
     "front": "Single vs double modulus rolling hash?",
-    "back": "One modulus: faster, collision probability set by modulus/base choice. Two independent moduli: collision requires both to collide — much lower risk at roughly double constant factor."
+    "back": "One modulus: faster, collision probability set by modulus/base choice. Two independent moduli: collision requires both to collide — much lower risk at roughly double constant factor.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-card-string-algorithms-cov4-b",
     "unitId": "string-algorithms",
     "front": "How is rolling-hash collision risk removed entirely?",
-    "back": "Verify fingerprint matches by direct character comparison at match time."
+    "back": "Verify fingerprint matches by direct character comparison at match time.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
 {
   "id": "dsa-card-string-algorithms-cov5",
   "unitId": "string-algorithms",
   "front": "Overlapping occurrences in KMP: the reset rule?",
-  "back": "After a full match, do not reset match length to 0: fall back via the prefix link, j=π[j-1], so overlapping occurrences (pattern 'aaa' in 'aaaa') are all reported."
+  "back": "After a full match, do not reset match length to 0: fall back via the prefix link, j=π[j-1], so overlapping occurrences (pattern 'aaa' in 'aaaa') are all reported.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
 }
 
 ]
@@ -2599,7 +2849,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Undefined without input distribution"
     ],
     "correct": 1,
-    "explanation": "Amortized cost is total worst-case cost divided by n: O(n^2)/n = O(n) per operation."
+    "explanation": "Amortized cost is total worst-case cost divided by n: O(n^2)/n = O(n) per operation.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-quiz-complexity-amortized-2",
@@ -2612,7 +2863,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "True only in expectation"
     ],
     "correct": 1,
-    "explanation": "Amortized analysis bounds total cost over a sequence; a single operation (e.g. a resize) can cost Θ(n)."
+    "explanation": "Amortized analysis bounds total cost over a sequence; a single operation (e.g. a resize) can cost Θ(n).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-quiz-complexity-amortized-2-b",
@@ -2625,7 +2877,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "True for hash tables only"
     ],
     "correct": 1,
-    "explanation": "Expected cost averages over random choices/inputs; amortized cost is a worst-case-over-sequences guarantee."
+    "explanation": "Expected cost averages over random choices/inputs; amortized cost is a worst-case-over-sequences guarantee.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-quiz-complexity-amortized-2-c",
@@ -2638,7 +2891,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "True only for sequences of equal operations"
     ],
     "correct": 2,
-    "explanation": "Amortized analysis is a worst-case-over-sequences guarantee; no input distribution is assumed."
+    "explanation": "Amortized analysis is a worst-case-over-sequences guarantee; no input distribution is assumed.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-quiz-complexity-amortized-2-d",
@@ -2651,7 +2905,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "False: Θ describes the worst case"
     ],
     "correct": 1,
-    "explanation": "Θ says growth is tight up to constants; which case it bounds must be stated separately."
+    "explanation": "Θ says growth is tight up to constants; which case it bounds must be stated separately.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
     "id": "dsa-quiz-arrays-strings-1",
@@ -2664,7 +2919,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Binary search tree"
     ],
     "correct": 1,
-    "explanation": "Prefix sums answer any range sum by one subtraction."
+    "explanation": "Prefix sums answer any range sum by one subtraction.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-quiz-arrays-strings-2",
@@ -2677,7 +2933,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "O(1)"
     ],
     "correct": 2,
-    "explanation": "Each pointer advances at most n steps."
+    "explanation": "Each pointer advances at most n steps.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
     "id": "dsa-quiz-linked-lists-1",
@@ -2690,7 +2947,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "O(n log n)"
     ],
     "correct": 0,
-    "explanation": "Head insertion is constant-time pointer rewiring."
+    "explanation": "Head insertion is constant-time pointer rewiring.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-quiz-linked-lists-2",
@@ -2703,7 +2961,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "The list is sorted"
     ],
     "correct": 1,
-    "explanation": "Relative motion closes the gap by one each step on a cycle."
+    "explanation": "Relative motion closes the gap by one each step on a cycle.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-quiz-stacks-queues-1",
@@ -2716,7 +2975,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Union-find"
     ],
     "correct": 1,
-    "explanation": "A decreasing monotonic stack resolves each element when a larger one arrives; each element pops once."
+    "explanation": "A decreasing monotonic stack resolves each element when a larger one arrives; each element pops once.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-quiz-stacks-queues-2",
@@ -2729,7 +2989,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Sort the stacks"
     ],
     "correct": 1,
-    "explanation": "Each element transfers at most once."
+    "explanation": "Each element transfers at most once.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
     "id": "dsa-quiz-hash-tables-1",
@@ -2742,7 +3003,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "O(log n) search"
     ],
     "correct": 0,
-    "explanation": "Longer chains/probe sequences raise expected cost; resizing restores it."
+    "explanation": "Longer chains/probe sequences raise expected cost; resizing restores it.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
   {
     "id": "dsa-quiz-hash-tables-2",
@@ -2755,7 +3017,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Load factor rises"
     ],
     "correct": 1,
-    "explanation": "Keys that probed past the slot become unreachable; use tombstones or rehashing."
+    "explanation": "Keys that probed past the slot become unreachable; use tombstones or rehashing.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
   {
     "id": "dsa-quiz-trees-bst-1",
@@ -2768,7 +3031,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "O(sqrt n)"
     ],
     "correct": 2,
-    "explanation": "Each insertion extends a single chain."
+    "explanation": "Each insertion extends a single chain.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-quiz-trees-bst-2",
@@ -2781,7 +3045,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Level-order"
     ],
     "correct": 1,
-    "explanation": "Left subtree, node, right subtree respects the BST invariant."
+    "explanation": "Left subtree, node, right subtree respects the BST invariant.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
   },
   {
     "id": "dsa-quiz-balanced-trees-1",
@@ -2794,7 +3059,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Keys are hashed"
     ],
     "correct": 1,
-    "explanation": "Node size matched to block size minimizes I/O levels."
+    "explanation": "Node size matched to block size minimizes I/O levels.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-quiz-balanced-trees-2",
@@ -2807,7 +3073,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Sorted array layout"
     ],
     "correct": 1,
-    "explanation": "Black-height equality plus no red-red edges bounds height logarithmically."
+    "explanation": "Black-height equality plus no red-red edges bounds height logarithmically.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-quiz-heaps-priority-queues-1",
@@ -2820,7 +3087,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "O(n^2)"
     ],
     "correct": 1,
-    "explanation": "Sum of sink distances over all nodes is O(n)."
+    "explanation": "Sum of sink distances over all nodes is O(n).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-quiz-heaps-priority-queues-2",
@@ -2833,7 +3101,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "The median only"
     ],
     "correct": 1,
-    "explanation": "Evicting the minimum whenever size exceeds k keeps the k largest seen."
+    "explanation": "Evicting the minimum whenever size exceeds k keeps the k largest seen.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
   },
   {
     "id": "dsa-quiz-tries-1",
@@ -2846,7 +3115,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Alphabet is binary"
     ],
     "correct": 1,
-    "explanation": "Shared prefixes are stored once; subtree counts give the answer at the prefix node."
+    "explanation": "Shared prefixes are stored once; subtree counts give the answer at the prefix node.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-quiz-tries-2",
@@ -2859,7 +3129,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Number of words"
     ],
     "correct": 2,
-    "explanation": "One link per possible next character."
+    "explanation": "One link per possible next character.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
   },
   {
     "id": "dsa-quiz-sorting-1",
@@ -2872,7 +3143,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Keys are distinct"
     ],
     "correct": 1,
-    "explanation": "Its cost is O(n + range); a huge range destroys linearity."
+    "explanation": "Its cost is O(n + range); a huge range destroys linearity.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-quiz-sorting-2",
@@ -2885,7 +3157,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Selection sort"
     ],
     "correct": 2,
-    "explanation": "Merging takes from the left half on ties, preserving input order."
+    "explanation": "Merging takes from the left half on ties, preserving input order.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
   },
   {
     "id": "dsa-quiz-binary-search-1",
@@ -2898,7 +3171,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Evaluated in O(1)"
     ],
     "correct": 1,
-    "explanation": "Monotonicity makes the feasible set a suffix/prefix that halving can locate."
+    "explanation": "Monotonicity makes the feasible set a suffix/prefix that halving can locate.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
   },
   {
     "id": "dsa-quiz-binary-search-2",
@@ -2911,7 +3185,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "It works on unsorted data"
     ],
     "correct": 1,
-    "explanation": "lo + hi can overflow; the difference form cannot when lo ≤ hi."
+    "explanation": "lo + hi can overflow; the difference form cannot when lo ≤ hi.",
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
   },
   {
     "id": "dsa-quiz-graphs-traversal-1",
@@ -2924,7 +3199,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Weights are distinct"
     ],
     "correct": 1,
-    "explanation": "Layer-by-layer expansion orders vertices by edge count."
+    "explanation": "Layer-by-layer expansion orders vertices by edge count.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-quiz-graphs-traversal-2",
@@ -2937,7 +3213,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Random vertices"
     ],
     "correct": 1,
-    "explanation": "Zero indegree means all predecessors are already emitted; leftover vertices imply a cycle."
+    "explanation": "Zero indegree means all predecessors are already emitted; leftover vertices imply a cycle.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
     "id": "dsa-quiz-shortest-paths-1",
@@ -2950,7 +3227,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Weights are integers"
     ],
     "correct": 1,
-    "explanation": "A settled vertex could later be improved via a negative edge, breaking the greedy invariant."
+    "explanation": "A settled vertex could later be improved via a negative edge, breaking the greedy invariant.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
   {
     "id": "dsa-quiz-shortest-paths-2",
@@ -2963,7 +3241,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Bellman-Ford once"
     ],
     "correct": 1,
-    "explanation": "Floyd-Warshall is DP over intermediate vertices in Θ(V^3)."
+    "explanation": "Floyd-Warshall is DP over intermediate vertices in Θ(V^3).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
   },
   {
     "id": "dsa-quiz-minimum-spanning-trees-1",
@@ -2976,7 +3255,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Already connected"
     ],
     "correct": 1,
-    "explanation": "Different components means no cycle is formed."
+    "explanation": "Different components means no cycle is formed.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
   {
     "id": "dsa-quiz-minimum-spanning-trees-2",
@@ -2989,7 +3269,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "MST paths are shortest paths"
     ],
     "correct": 1,
-    "explanation": "Lightest crossing edge is safe to include."
+    "explanation": "Lightest crossing edge is safe to include.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
   },
   {
     "id": "dsa-quiz-union-find-1",
@@ -3002,7 +3283,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "O(n) amortized"
     ],
     "correct": 1,
-    "explanation": "Inverse-Ackermann amortized bound (CLRS Ch. 19)."
+    "explanation": "Inverse-Ackermann amortized bound (CLRS Ch. 19).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
   },
   {
     "id": "dsa-quiz-union-find-2",
@@ -3015,7 +3297,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Component counting under insertions"
     ],
     "correct": 1,
-    "explanation": "It supports insertions only; deletions need another approach."
+    "explanation": "It supports insertions only; deletions need another approach.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
   },
   {
     "id": "dsa-quiz-divide-and-conquer-1",
@@ -3028,7 +3311,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Θ(log n)"
     ],
     "correct": 1,
-    "explanation": "Each of Θ(log n) levels costs Θ(n) total (mergesort recurrence)."
+    "explanation": "Each of Θ(log n) levels costs Θ(n) total (mergesort recurrence).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
   },
   {
     "id": "dsa-quiz-divide-and-conquer-2",
@@ -3041,7 +3325,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "The smaller partition always"
     ],
     "correct": 1,
-    "explanation": "The pivot rank tells which side contains the k-th element."
+    "explanation": "The pivot rank tells which side contains the k-th element.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
   },
   {
     "id": "dsa-quiz-dynamic-programming-1",
@@ -3054,7 +3339,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Greedy"
     ],
     "correct": 1,
-    "explanation": "Polynomial in numeric capacity, exponential in its bit length."
+    "explanation": "Polynomial in numeric capacity, exponential in its bit length.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-quiz-dynamic-programming-2",
@@ -3067,7 +3353,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Recursion is used"
     ],
     "correct": 0,
-    "explanation": "Only the rows transitions read need to be kept."
+    "explanation": "Only the rows transitions read need to be kept.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
   },
   {
     "id": "dsa-quiz-greedy-1",
@@ -3080,7 +3367,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Shortest paths with negative edges"
     ],
     "correct": 1,
-    "explanation": "Exchange argument: earliest finish leaves maximal room."
+    "explanation": "Exchange argument: earliest finish leaves maximal room.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-quiz-greedy-2",
@@ -3093,7 +3381,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Sorting first"
     ],
     "correct": 1,
-    "explanation": "Examples refute; only proof establishes."
+    "explanation": "Examples refute; only proof establishes.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-quiz-backtracking-1",
@@ -3106,7 +3395,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Memoization"
     ],
     "correct": 1,
-    "explanation": "Shared state must be restored exactly on backtrack."
+    "explanation": "Shared state must be restored exactly on backtrack.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-quiz-backtracking-2",
@@ -3119,7 +3409,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Union-find"
     ],
     "correct": 1,
-    "explanation": "Collapsing repeated states is exactly top-down DP."
+    "explanation": "Collapsing repeated states is exactly top-down DP.",
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
   },
   {
     "id": "dsa-quiz-bit-manipulation-1",
@@ -3132,7 +3423,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "x doubled"
     ],
     "correct": 1,
-    "explanation": "Negation flips bits above the lowest set bit, so AND isolates it."
+    "explanation": "Negation flips bits above the lowest set bit, so AND isolates it.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-quiz-bit-manipulation-2",
@@ -3145,7 +3437,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Subsets in sorted order"
     ],
     "correct": 1,
-    "explanation": "It decrements within the bits of mask, enumerating its subsets."
+    "explanation": "It decrements within the bits of mask, enumerating its subsets.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-quiz-string-algorithms-1",
@@ -3158,7 +3451,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Needs hashing"
     ],
     "correct": 1,
-    "explanation": "Prefix-function fallback replaces backtracking, giving Θ(n + m)."
+    "explanation": "Prefix-function fallback replaces backtracking, giving Θ(n + m).",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-quiz-string-algorithms-2",
@@ -3171,7 +3465,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Pattern is periodic"
     ],
     "correct": 1,
-    "explanation": "Hash collisions are possible; verification or bounded-risk design is required."
+    "explanation": "Hash collisions are possible; verification or bounded-risk design is required.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
 {
   "id": "dsa-quiz-complexity-amortized-cov1",
@@ -3184,7 +3479,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Undefined"
   ],
   "correct": 1,
-  "explanation": "Amortized bounds the average over a sequence; the resizing append itself copies Θ(n) elements. Claiming worst-case O(1) is the pitfall."
+  "explanation": "Amortized bounds the average over a sequence; the resizing append itself copies Θ(n) elements. Claiming worst-case O(1) is the pitfall.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
 },
 {
   "id": "dsa-quiz-complexity-amortized-cov2",
@@ -3197,7 +3493,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "f is the average case"
   ],
   "correct": 1,
-  "explanation": "Ω is an asymptotic lower bound; O is upper, Θ is both. Notation and case (worst/average) are separate choices."
+  "explanation": "Ω is an asymptotic lower bound; O is upper, Θ is both. Notation and case (worst/average) are separate choices.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
 },
 {
   "id": "dsa-quiz-complexity-amortized-cov3",
@@ -3210,7 +3507,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Total cost divided by n"
   ],
   "correct": 1,
-  "explanation": "Amortized cost = actual cost + ΔΦ; stored potential pays for expensive operations later (CLRS Ch. 16)."
+  "explanation": "Amortized cost = actual cost + ΔΦ; stored potential pays for expensive operations later (CLRS Ch. 16).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 16" }]
 },
 {
   "id": "dsa-quiz-arrays-strings-cov1",
@@ -3223,7 +3521,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "O(1) amortized always"
   ],
   "correct": 1,
-  "explanation": "Contiguity gives O(1) indexing but middle insertion shifts Θ(n) elements."
+  "explanation": "Contiguity gives O(1) indexing but middle insertion shifts Θ(n) elements.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
 },
 {
   "id": "dsa-quiz-arrays-strings-cov2",
@@ -3236,7 +3535,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Only valid sorted"
   ],
   "correct": 1,
-  "explanation": "Prefix sums assume a static array; a point update changes all later prefix entries. Dynamic queries need another structure."
+  "explanation": "Prefix sums assume a static array; a point update changes all later prefix entries. Dynamic queries need another structure.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
 },
 {
   "id": "dsa-quiz-arrays-strings-cov3",
@@ -3249,7 +3549,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Only overflows in C++"
   ],
   "correct": 1,
-  "explanation": "Fixed-width overflow is silent in many languages; size the accumulator to the stated bounds."
+  "explanation": "Fixed-width overflow is silent in many languages; size the accumulator to the stated bounds.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
 },
 {
   "id": "dsa-quiz-linked-lists-cov1",
@@ -3262,7 +3563,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Impossible"
   ],
   "correct": 1,
-  "explanation": "Splice is O(1) after a known predecessor; without it, finding the predecessor is a scan. Doubly linked lists fix this."
+  "explanation": "Splice is O(1) after a known predecessor; without it, finding the predecessor is a scan. Doubly linked lists fix this.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
   "id": "dsa-quiz-linked-lists-cov2",
@@ -3275,7 +3577,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Compile error"
   ],
   "correct": 1,
-  "explanation": "Stale next pointers merge the lists back together or create cycles."
+  "explanation": "Stale next pointers merge the lists back together or create cycles.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
   "id": "dsa-quiz-linked-lists-cov3",
@@ -3288,7 +3591,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "next=prev; prev=curr; curr=next"
   ],
   "correct": 1,
-  "explanation": "Save next before overwriting curr.next, or the rest of the list is lost."
+  "explanation": "Save next before overwriting curr.next, or the rest of the list is lost.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
   "id": "dsa-quiz-stacks-queues-cov1",
@@ -3301,7 +3605,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Any, order does not matter"
   ],
   "correct": 1,
-  "explanation": "FIFO gives layer-by-layer exploration and shortest paths in edges; a stack gives DFS order instead."
+  "explanation": "FIFO gives layer-by-layer exploration and shortest paths in edges; a stack gives DFS order instead.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
   "id": "dsa-quiz-stacks-queues-cov2",
@@ -3314,7 +3619,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Treated as end of input silently"
   ],
   "correct": 1,
-  "explanation": "Empty-pop is how malformed input (e.g. unbalanced delimiters) manifests; validate rather than crash or fabricate a value."
+  "explanation": "Empty-pop is how malformed input (e.g. unbalanced delimiters) manifests; validate rather than crash or fabricate a value.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
   "id": "dsa-quiz-stacks-queues-cov3",
@@ -3327,7 +3633,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "It cannot; capacity must be a power of two"
   ],
   "correct": 1,
-  "explanation": "head==tail is ambiguous; track size or leave one slot unused."
+  "explanation": "head==tail is ambiguous; track size or leave one slot unused.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
   "id": "dsa-quiz-hash-tables-cov1",
@@ -3340,7 +3647,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "A compile-time error in all languages"
   ],
   "correct": 1,
-  "explanation": "Hash must be stable while the key is in the table; mutation strands the entry."
+  "explanation": "Hash must be stable while the key is in the table; mutation strands the entry.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
 },
 {
   "id": "dsa-quiz-hash-tables-cov2",
@@ -3353,7 +3661,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Reverse sorted"
   ],
   "correct": 2,
-  "explanation": "Order is not part of the hash-table contract; use a balanced BST or sort explicitly if order matters."
+  "explanation": "Order is not part of the hash-table contract; use a balanced BST or sort explicitly if order matters.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
 },
 {
   "id": "dsa-quiz-hash-tables-cov3",
@@ -3366,7 +3675,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "O(1) amortized"
   ],
   "correct": 1,
-  "explanation": "Expected O(1) rests on hashing assumptions; worst case is linear, unlike a balanced BST's guaranteed O(log n)."
+  "explanation": "Expected O(1) rests on hashing assumptions; worst case is linear, unlike a balanced BST's guaranteed O(log n).",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
 },
 {
   "id": "dsa-quiz-trees-bst-cov1",
@@ -3379,7 +3689,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Sufficient for distinct keys"
   ],
   "correct": 1,
-  "explanation": "A node can satisfy its parent yet violate a grandparent's bound."
+  "explanation": "A node can satisfy its parent yet violate a grandparent's bound.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
 },
 {
   "id": "dsa-quiz-trees-bst-cov2",
@@ -3392,7 +3703,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Level-order"
   ],
   "correct": 2,
-  "explanation": "Postorder processes children before the parent — right for deletion and bottom-up aggregation."
+  "explanation": "Postorder processes children before the parent — right for deletion and bottom-up aggregation.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
 },
 {
   "id": "dsa-quiz-trees-bst-cov3",
@@ -3405,7 +3717,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Inorder traversal, which is O(n)"
   ],
   "correct": 1,
-  "explanation": "Compare k with left subtree size and descend one side; without augmentation, finding k-th is a traversal."
+  "explanation": "Compare k with left subtree size and descend one side; without augmentation, finding k-th is a traversal.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
 },
   {
     "id": "dsa-quiz-balanced-trees-cov1",
@@ -3418,7 +3731,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Makes the tree a B-tree"
     ],
     "correct": 1,
-    "explanation": "Rotations must maintain every invariant the structure relies on, including parent links."
+    "explanation": "Rotations must maintain every invariant the structure relies on, including parent links.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
   {
     "id": "dsa-quiz-balanced-trees-cov1-b",
@@ -3431,7 +3745,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Makes the tree a B-tree"
     ],
     "correct": 1,
-    "explanation": "Augmented metadata on rotated nodes must be recomputed bottom-up, or queries using it go wrong."
+    "explanation": "Augmented metadata on rotated nodes must be recomputed bottom-up, or queries using it go wrong.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
 {
   "id": "dsa-quiz-balanced-trees-cov2",
@@ -3444,7 +3759,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Required for complexity claims"
   ],
   "correct": 1,
-  "explanation": "Guarantees come from the documented contract, not assumed internals."
+  "explanation": "Guarantees come from the documented contract, not assumed internals.",
+  "sourceRefs": [{ "sourceId": "skip-lists-probabilistic-alternative-to-balanced", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
 },
 {
   "id": "dsa-quiz-balanced-trees-cov3",
@@ -3457,7 +3773,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "At most t keys"
   ],
   "correct": 1,
-  "explanation": "Minimum-degree and max-keys/order conventions differ; convert before comparing."
+  "explanation": "Minimum-degree and max-keys/order conventions differ; convert before comparing.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
 },
 {
   "id": "dsa-quiz-heaps-priority-queues-cov1",
@@ -3470,7 +3787,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "All larger than their siblings"
   ],
   "correct": 1,
-  "explanation": "Heap order is a partial order; assuming sortedness beyond the root is the classic pitfall."
+  "explanation": "Heap order is a partial order; assuming sortedness beyond the root is the classic pitfall.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
 },
 {
   "id": "dsa-quiz-heaps-priority-queues-cov2",
@@ -3483,7 +3801,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Alphabetically"
   ],
   "correct": 1,
-  "explanation": "Priority queues are generally not stable; add a monotonic counter as tie-breaker if stability matters."
+  "explanation": "Priority queues are generally not stable; add a monotonic counter as tie-breaker if stability matters.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
 },
 {
   "id": "dsa-quiz-heaps-priority-queues-cov3",
@@ -3496,7 +3815,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Done by re-heapifying in O(n) each time as best practice"
   ],
   "correct": 1,
-  "explanation": "Finding the element is Θ(n) without handles; lazy deletion trades memory for simplicity."
+  "explanation": "Finding the element is Θ(n) without handles; lazy deletion trades memory for simplicity.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
 },
 {
   "id": "dsa-quiz-tries-cov1",
@@ -3509,7 +3829,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Subtree counts are missing"
   ],
   "correct": 1,
-  "explanation": "End-of-word markers (or value presence) separate membership from prefix existence."
+  "explanation": "End-of-word markers (or value presence) separate membership from prefix existence.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
 },
 {
   "id": "dsa-quiz-tries-cov2",
@@ -3522,7 +3843,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Makes lookup O(n)"
   ],
   "correct": 1,
-  "explanation": "Alphabet assumption must match input spec; otherwise use ternary or map-of-children nodes."
+  "explanation": "Alphabet assumption must match input spec; otherwise use ternary or map-of-children nodes.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
 },
 {
   "id": "dsa-quiz-tries-cov3",
@@ -3535,7 +3857,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Scanning all stored words"
   ],
   "correct": 1,
-  "explanation": "The walk is O(query length); each end-of-word node on the path is a stored prefix."
+  "explanation": "The walk is O(query length); each end-of-word node on the path is a stored prefix.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
 },
 {
   "id": "dsa-quiz-sorting-cov1",
@@ -3548,7 +3871,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Makes sort descending"
   ],
   "correct": 1,
-  "explanation": "Comparators must be irreflexive and transitive; ≤ claims a precedes itself."
+  "explanation": "Comparators must be irreflexive and transitive; ≤ claims a precedes itself.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
 },
 {
   "id": "dsa-quiz-sorting-cov2",
@@ -3561,7 +3885,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Values are negative"
   ],
   "correct": 1,
-  "explanation": "Subtraction comparators overflow; compare directly instead."
+  "explanation": "Subtraction comparators overflow; compare directly instead.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
 },
 {
   "id": "dsa-quiz-sorting-cov3",
@@ -3574,7 +3899,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Quicksort with early exit"
   ],
   "correct": 1,
-  "explanation": "Selection/heap beats full sort when k≪n; sort when most of the order is needed."
+  "explanation": "Selection/heap beats full sort when k≪n; sort when most of the order is needed.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
 },
 {
   "id": "dsa-quiz-binary-search-cov1",
@@ -3587,7 +3913,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "0 if x present"
   ],
   "correct": 1,
-  "explanation": "lower_bound is first ≥x, upper_bound first >x; their difference counts equals."
+  "explanation": "lower_bound is first ≥x, upper_bound first >x; their difference counts equals.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
 {
   "id": "dsa-quiz-binary-search-cov2",
@@ -3600,7 +3927,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "It is really linear search"
   ],
   "correct": 1,
-  "explanation": "Certify the sorted half via endpoint comparisons, discard the other half."
+  "explanation": "Certify the sorted half via endpoint comparisons, discard the other half.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
 {
   "id": "dsa-quiz-binary-search-cov3",
@@ -3613,7 +3941,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Skipping the answer"
   ],
   "correct": 1,
-  "explanation": "Every update must strictly shrink [lo,hi); check the two-element case."
+  "explanation": "Every update must strictly shrink [lo,hi); check the two-element case.",
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
 {
   "id": "dsa-quiz-graphs-traversal-cov1",
@@ -3626,7 +3955,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "DFS order"
   ],
   "correct": 1,
-  "explanation": "Many neighbors can enqueue the same vertex before it is processed."
+  "explanation": "Many neighbors can enqueue the same vertex before it is processed.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
 },
 {
   "id": "dsa-quiz-graphs-traversal-cov2",
@@ -3639,7 +3969,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Is correct for DAGs"
   ],
   "correct": 1,
-  "explanation": "Restart traversal from each unvisited vertex to cover all components."
+  "explanation": "Restart traversal from each unvisited vertex to cover all components.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
 },
 {
   "id": "dsa-quiz-graphs-traversal-cov3",
@@ -3652,7 +3983,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "BFS was used"
   ],
   "correct": 1,
-  "explanation": "On a cyclic digraph no topological order exists; finish order alone does not certify acyclicity."
+  "explanation": "On a cyclic digraph no topological order exists; finish order alone does not certify acyclicity.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
 },
 {
   "id": "dsa-quiz-shortest-paths-cov1",
@@ -3665,7 +3997,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Heap is corrupted"
   ],
   "correct": 1,
-  "explanation": "Skip stale entries; the smaller entry already finalized v."
+  "explanation": "Skip stale entries; the smaller entry already finalized v.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
 {
   "id": "dsa-quiz-shortest-paths-cov2",
@@ -3678,7 +4011,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Negative cycle"
   ],
   "correct": 1,
-  "explanation": "Skip relaxation from unreachable vertices and size integers to bounds."
+  "explanation": "Skip relaxation from unreachable vertices and size integers to bounds.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
 {
   "id": "dsa-quiz-shortest-paths-cov3",
@@ -3691,7 +4025,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Sorted array"
   ],
   "correct": 1,
-  "explanation": "0-1 BFS keeps the frontier distance-ordered without heap log factor."
+  "explanation": "0-1 BFS keeps the frontier distance-ordered without heap log factor.",
+  "sourceRefs": [{ "sourceId": "algorithm-360-shortest-path-forest-topological", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
 {
   "id": "dsa-quiz-minimum-spanning-trees-cov1",
@@ -3704,7 +4039,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "A topological order"
   ],
   "correct": 1,
-  "explanation": "MST is for undirected graphs; directed version needs different algorithms."
+  "explanation": "MST is for undirected graphs; directed version needs different algorithms.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
   "id": "dsa-quiz-minimum-spanning-trees-cov2",
@@ -3717,7 +4053,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Prim is used"
   ],
   "correct": 1,
-  "explanation": "Uniqueness requires distinct weights; check total weight, not edge set."
+  "explanation": "Uniqueness requires distinct weights; check total weight, not edge set.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
   "id": "dsa-quiz-minimum-spanning-trees-cov3",
@@ -3730,7 +4067,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "It handles directed graphs"
   ],
   "correct": 1,
-  "explanation": "Kruskal's edge sort dominates dense cases; matrix Prim avoids it."
+  "explanation": "Kruskal's edge sort dominates dense cases; matrix Prim avoids it.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
   "id": "dsa-quiz-union-find-cov1",
@@ -3743,7 +4081,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Neither needs path compression"
   ],
   "correct": 1,
-  "explanation": "Both keep trees shallow; size doubles as a component-size query."
+  "explanation": "Both keep trees shallow; size doubles as a component-size query.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
   "id": "dsa-quiz-union-find-cov2",
@@ -3756,7 +4095,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Changes connectivity"
   ],
   "correct": 1,
-  "explanation": "Halving is the iterative, constant-factor variant of compression."
+  "explanation": "Halving is the iterative, constant-factor variant of compression.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
   "id": "dsa-quiz-union-find-cov3",
@@ -3769,7 +4109,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "rank[a]==rank[b]"
   ],
   "correct": 1,
-  "explanation": "Compare roots after resolving both finds; partial resolution gives false negatives."
+  "explanation": "Compare roots after resolving both finds; partial resolution gives false negatives.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
   "id": "dsa-quiz-divide-and-conquer-cov1",
@@ -3782,7 +4123,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Is mergesort"
   ],
   "correct": 1,
-  "explanation": "Selection needs one side only; both sides is sorting-like work."
+  "explanation": "Selection needs one side only; both sides is sorting-like work.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
 },
 {
   "id": "dsa-quiz-divide-and-conquer-cov2",
@@ -3795,7 +4137,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Nothing, copies are free"
   ],
   "correct": 1,
-  "explanation": "Pass index ranges; account for allocation/copying in the analysis."
+  "explanation": "Pass index ranges; account for allocation/copying in the analysis.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
 },
 {
   "id": "dsa-quiz-divide-and-conquer-cov3",
@@ -3808,7 +4151,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Larger base cases"
   ],
   "correct": 1,
-  "explanation": "Overlapping subproblems are DP's defining condition; plain D&C recomputes them."
+  "explanation": "Overlapping subproblems are DP's defining condition; plain D&C recomputes them.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
 },
 {
   "id": "dsa-quiz-dynamic-programming-cov1",
@@ -3821,7 +4165,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Is fixed by memoization"
   ],
   "correct": 1,
-  "explanation": "State must be a sufficient statistic of the past for the recurrence to be valid."
+  "explanation": "State must be a sufficient statistic of the past for the recurrence to be valid.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
 {
   "id": "dsa-quiz-dynamic-programming-cov2",
@@ -3834,7 +4179,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Only matters for reconstruction"
   ],
   "correct": 1,
-  "explanation": "Evaluation order is part of the DP definition."
+  "explanation": "Evaluation order is part of the DP definition.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
 {
   "id": "dsa-quiz-dynamic-programming-cov3",
@@ -3847,7 +4193,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Greedy reconstruction always"
   ],
   "correct": 1,
-  "explanation": "The optimum value does not encode which choices achieved it."
+  "explanation": "The optimum value does not encode which choices achieved it.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
   {
     "id": "dsa-quiz-greedy-cov1",
@@ -3860,7 +4207,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Optimal if intervals are sorted"
     ],
     "correct": 1,
-    "explanation": "An early-starting long interval can block many short ones; earliest finish has the exchange proof."
+    "explanation": "An early-starting long interval can block many short ones; earliest finish has the exchange proof.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-quiz-greedy-cov1-b",
@@ -3873,7 +4221,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Optimal if intervals are sorted"
     ],
     "correct": 1,
-    "explanation": "A short interval in the middle can block two compatible ones; earliest finish has the exchange proof."
+    "explanation": "A short interval in the middle can block two compatible ones; earliest finish has the exchange proof.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
 {
   "id": "dsa-quiz-greedy-cov2",
@@ -3886,7 +4235,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "6 coins"
   ],
   "correct": 1,
-  "explanation": "Greedy fails without the exchange property; coin change in general needs DP."
+  "explanation": "Greedy fails without the exchange property; coin change in general needs DP.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
 },
   {
     "id": "dsa-quiz-greedy-cov3",
@@ -3899,7 +4249,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Recursion depth"
     ],
     "correct": 1,
-    "explanation": "Define compatibility at endpoints (touching allowed?) and apply it consistently."
+    "explanation": "Define compatibility at endpoints (touching allowed?) and apply it consistently.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
     "id": "dsa-quiz-greedy-cov3-b",
@@ -3912,7 +4263,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Recursion depth"
     ],
     "correct": 1,
-    "explanation": "Tie-break equal finish times consistently with the compatibility definition."
+    "explanation": "Tie-break equal finish times consistently with the compatibility definition.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
 {
   "id": "dsa-quiz-backtracking-cov1",
@@ -3925,7 +4277,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "No pruning"
   ],
   "correct": 1,
-  "explanation": "Enforce an ordering (e.g. next index > previous) to generate each combination once."
+  "explanation": "Enforce an ordering (e.g. next index > previous) to generate each combination once.",
+  "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
 },
 {
   "id": "dsa-quiz-backtracking-cov2",
@@ -3938,7 +4291,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Only memory"
   ],
   "correct": 1,
-  "explanation": "In-place choice + exact undo avoids per-node copying."
+  "explanation": "In-place choice + exact undo avoids per-node copying.",
+  "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
 },
 {
   "id": "dsa-quiz-backtracking-cov3",
@@ -3951,7 +4305,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Is memoization"
   ],
   "correct": 1,
-  "explanation": "Ordering/forward checking shrink the explored tree in practice, not the worst-case class."
+  "explanation": "Ordering/forward checking shrink the explored tree in practice, not the worst-case class.",
+  "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
 },
 {
   "id": "dsa-quiz-bit-manipulation-cov1",
@@ -3964,7 +4319,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Saturating"
   ],
   "correct": 1,
-  "explanation": "Shift width must be less than the type width; mask counts explicitly."
+  "explanation": "Shift width must be less than the type width; mask counts explicitly.",
+  "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
 },
   {
     "id": "dsa-quiz-bit-manipulation-cov2",
@@ -3977,7 +4333,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Shifts are arithmetic only"
     ],
     "correct": 1,
-    "explanation": "Width assumptions from fixed-width languages do not transfer; mask to the intended width."
+    "explanation": "Width assumptions from fixed-width languages do not transfer; mask to the intended width.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
     "id": "dsa-quiz-bit-manipulation-cov2-b",
@@ -3990,7 +4347,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Saturates at the type width"
     ],
     "correct": 2,
-    "explanation": "Python requires a non-negative shift count; a negative count raises ValueError, independent of integer width."
+    "explanation": "Python requires a non-negative shift count; a negative count raises ValueError, independent of integer width.",
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
 {
   "id": "dsa-quiz-bit-manipulation-cov3",
@@ -4003,7 +4361,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Equals division rounding toward zero always"
   ],
   "correct": 1,
-  "explanation": "Sign extension surprises when testing high bits; mask to extract fields."
+  "explanation": "Sign extension surprises when testing high bits; mask to extract fields.",
+  "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
 },
 {
   "id": "dsa-quiz-string-algorithms-cov1",
@@ -4016,7 +4375,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Only affects period finding"
   ],
   "correct": 1,
-  "explanation": "Overlaps like 'aaa' in 'aaaa' require the prefix-link fallback."
+  "explanation": "Overlaps like 'aaa' in 'aaaa' require the prefix-link fallback.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
 },
 {
   "id": "dsa-quiz-string-algorithms-cov2",
@@ -4029,7 +4389,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "Verifying matches only"
   ],
   "correct": 1,
-  "explanation": "Modular subtraction must be normalized; negative residues break fingerprint equality."
+  "explanation": "Modular subtraction must be normalized; negative residues break fingerprint equality.",
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
 },
   {
     "id": "dsa-quiz-string-algorithms-cov3",
@@ -4042,7 +4403,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Double makes it deterministic"
     ],
     "correct": 1,
-    "explanation": "Trade collision risk against constant factor when choosing the number of moduli."
+    "explanation": "Trade collision risk against constant factor when choosing the number of moduli.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
     "id": "dsa-quiz-string-algorithms-cov3-b",
@@ -4055,7 +4417,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
       "Only helps for single-modulus hashing"
     ],
     "correct": 1,
-    "explanation": "Character-by-character verification of matches eliminates false positives regardless of modulus choice."
+    "explanation": "Character-by-character verification of matches eliminates false positives regardless of modulus choice.",
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   }
 
 ]
@@ -4095,7 +4458,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.4" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 5" }]
   },
   {
     "id": "dsa-ex-loop-census",
@@ -4131,7 +4495,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.4" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 5" }]
   },
   {
     "id": "dsa-ex-shift-register",
@@ -4173,7 +4538,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://algs4.cs.princeton.edu/50strings/",
         "kind": "university course material (booksite)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.1" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 2" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (concatenation warning)" }]
   },
   {
     "id": "dsa-ex-run-length-ledger",
@@ -4214,7 +4580,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://algs4.cs.princeton.edu/50strings/",
         "kind": "university course material (booksite)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.1" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 2" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (concatenation warning)" }]
   },
   {
     "id": "dsa-ex-list-workbench",
@@ -4245,7 +4612,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
   },
   {
     "id": "dsa-ex-merge-two-chains",
@@ -4277,7 +4645,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
   },
   {
     "id": "dsa-ex-postfix-ledger",
@@ -4308,7 +4677,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
   },
   {
     "id": "dsa-ex-single-window-queue",
@@ -4339,7 +4709,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
   },
   {
     "id": "dsa-ex-word-census",
@@ -4375,7 +4746,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.4" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 4" }]
   },
   {
     "id": "dsa-ex-pair-sum-count",
@@ -4411,7 +4783,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.4" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 4" }]
   },
   {
     "id": "dsa-ex-bst-report",
@@ -4447,7 +4820,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.2" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 6" }]
   },
   {
     "id": "dsa-ex-range-census",
@@ -4483,7 +4857,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.2" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 6" }]
   },
   {
     "id": "dsa-ex-balanced-build",
@@ -4518,7 +4893,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 18" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.3" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 7" }]
   },
   {
     "id": "dsa-ex-tree-audit",
@@ -4554,7 +4930,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 18" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.3" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 7" }]
   },
   {
     "id": "dsa-ex-merge-k-chains",
@@ -4591,7 +4968,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§2.4" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 8" }]
   },
   {
     "id": "dsa-ex-deadline-profits",
@@ -4628,7 +5006,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§2.4" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 8" }]
   },
   {
     "id": "dsa-ex-prefix-census",
@@ -4659,7 +5038,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://algs4.cs.princeton.edu/50strings/",
         "kind": "university course material (booksite)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (§5.2 Tries)" }]
   },
   {
     "id": "dsa-ex-autocomplete-first",
@@ -4690,7 +5070,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://algs4.cs.princeton.edu/50strings/",
         "kind": "university course material (booksite)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (§5.2 Tries)" }]
   },
   {
     "id": "dsa-ex-sort-by-magnitude",
@@ -4726,7 +5107,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§2.1–§2.3, §2.5" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 3 and 5" }]
   },
   {
     "id": "dsa-ex-inversion-count",
@@ -4762,7 +5144,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§2.1–§2.3, §2.5" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 3 and 5" }]
   },
   {
     "id": "dsa-ex-first-and-last",
@@ -4792,7 +5175,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://mitpress.mit.edu/algorithms/",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }, { "sourceId": "clrs-4e", "locator": "Ch. 2" }]
   },
   {
     "id": "dsa-ex-crate-capacity",
@@ -4824,7 +5208,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://mitpress.mit.edu/algorithms/",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }, { "sourceId": "clrs-4e", "locator": "Ch. 2" }]
   },
   {
     "id": "dsa-ex-grid-escape",
@@ -4860,7 +5245,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.1, §4.2" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 9 and 10" }]
   },
   {
     "id": "dsa-ex-course-order",
@@ -4896,7 +5282,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.1, §4.2" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 9 and 10" }]
   },
   {
     "id": "dsa-ex-road-distances",
@@ -4933,7 +5320,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.4" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 11–14" }]
   },
   {
     "id": "dsa-ex-negative-roads",
@@ -4970,7 +5358,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.4" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 11–14" }]
   },
   {
     "id": "dsa-ex-connect-the-villages",
@@ -5007,7 +5396,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.3" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 12" }]
   },
   {
     "id": "dsa-ex-bottleneck-route",
@@ -5044,7 +5434,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.3" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 12" }]
   },
   {
     "id": "dsa-ex-component-queries",
@@ -5075,7 +5466,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.5" }]
   },
   {
     "id": "dsa-ex-first-connection",
@@ -5107,7 +5499,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.5" }]
   },
   {
     "id": "dsa-ex-best-stretch",
@@ -5138,7 +5531,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 2" }]
   },
   {
     "id": "dsa-ex-dominating-pairs",
@@ -5169,7 +5563,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 2" }]
   },
   {
     "id": "dsa-ex-weighted-bookings",
@@ -5206,7 +5601,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 15–18" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 10" }]
   },
   {
     "id": "dsa-ex-edit-ledger",
@@ -5242,7 +5638,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 15–18" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 10" }]
   },
   {
     "id": "dsa-ex-hall-schedule",
@@ -5273,7 +5670,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }, { "sourceId": "mit-6046j-2015", "locator": "Lectures 1 and 12" }]
   },
   {
     "id": "dsa-ex-room-count",
@@ -5304,7 +5702,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
         "kind": "university course material (MIT OCW)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }, { "sourceId": "mit-6046j-2015", "locator": "Lectures 1 and 12" }]
   },
   {
     "id": "dsa-ex-queens-census",
@@ -5340,7 +5739,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://mitpress.mit.edu/algorithms/",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.4" }, { "sourceId": "clrs-4e", "locator": "Ch. 34 “NP-Completeness”" }]
   },
   {
     "id": "dsa-ex-subset-census",
@@ -5376,7 +5776,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://mitpress.mit.edu/algorithms/",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.4" }, { "sourceId": "clrs-4e", "locator": "Ch. 34 “NP-Completeness”" }]
   },
   {
     "id": "dsa-ex-bit-report",
@@ -5407,7 +5808,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://www.informit.com/articles/article.aspx?p=3150366",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5" }, { "sourceId": "knuth-taocp-vol4a", "locator": "§7.1 “Zeros and Ones”" }]
   },
   {
     "id": "dsa-ex-xor-range",
@@ -5438,7 +5840,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://www.informit.com/articles/article.aspx?p=3150366",
         "kind": "canonical textbook (assigned)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5" }, { "sourceId": "knuth-taocp-vol4a", "locator": "§7.1 “Zeros and Ones”" }]
   },
   {
     "id": "dsa-ex-pattern-occurrences",
@@ -5474,7 +5877,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://algs4.cs.princeton.edu/50strings/",
         "kind": "university course material (booksite)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.3" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (§5.3 Substring Search)" }]
   },
   {
     "id": "dsa-ex-distinct-windows",
@@ -5510,7 +5914,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "url": "https://algs4.cs.princeton.edu/50strings/",
         "kind": "university course material (booksite)"
       }
-    ]
+    ],
+    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.3" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (§5.3 Substring Search)" }]
   },
 {
   "id": "dsa-ex-cov-binary-counter",
@@ -5546,7 +5951,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.4" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 5" }]
 },
 {
   "id": "dsa-ex-cov-range-sum-ledger",
@@ -5587,7 +5993,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://algs4.cs.princeton.edu/50strings/",
       "kind": "university course material (booksite)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.1" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 2" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (concatenation warning)" }]
 },
 {
   "id": "dsa-ex-cov-cycle-entry",
@@ -5618,7 +6025,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
       "kind": "canonical textbook (assigned)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
 },
 {
   "id": "dsa-ex-cov-next-greater-distance",
@@ -5649,7 +6057,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
       "kind": "canonical textbook (assigned)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
 },
 {
   "id": "dsa-ex-cov-probing-table",
@@ -5686,7 +6095,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.4" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 4" }]
 },
 {
   "id": "dsa-ex-cov-bst-audit-kth",
@@ -5722,7 +6132,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.2" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 6" }]
 },
 {
   "id": "dsa-ex-cov-btree-bounds",
@@ -5758,7 +6169,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 18" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.3" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 7" }]
 },
 {
   "id": "dsa-ex-cov-k-largest-ledger",
@@ -5794,7 +6206,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§2.4" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 8" }]
 },
 {
   "id": "dsa-ex-cov-longest-prefix-match",
@@ -5825,7 +6238,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://algs4.cs.princeton.edu/50strings/",
       "kind": "university course material (booksite)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (§5.2 Tries)" }]
 },
 {
   "id": "dsa-ex-cov-stable-roster",
@@ -5861,7 +6275,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§2.1–§2.3, §2.5" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 3 and 5" }]
 },
 {
   "id": "dsa-ex-cov-rotated-search",
@@ -5892,7 +6307,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://mitpress.mit.edu/algorithms/",
       "kind": "canonical textbook (assigned)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }, { "sourceId": "clrs-4e", "locator": "Ch. 2" }]
 },
 {
   "id": "dsa-ex-cov-components-and-cycle",
@@ -5928,7 +6344,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.1, §4.2" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 9 and 10" }]
 },
 {
   "id": "dsa-ex-cov-zero-one-roads",
@@ -5964,7 +6381,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.4" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 11–14" }]
 },
 {
   "id": "dsa-ex-cov-prim-forest",
@@ -6000,7 +6418,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.3" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 12" }]
 },
 {
   "id": "dsa-ex-cov-parity-ledger",
@@ -6030,7 +6449,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://www.pearson.com/en-us/subject-catalog/p/algorithms/P200000000597/9780132762564",
       "kind": "canonical textbook (assigned)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.5" }]
 },
 {
   "id": "dsa-ex-cov-kth-smallest",
@@ -6061,7 +6481,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 2" }]
 },
 {
   "id": "dsa-ex-cov-knapsack-ledger",
@@ -6098,7 +6519,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 15–18" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 10" }]
 },
 {
   "id": "dsa-ex-cov-huffman-cost",
@@ -6129,7 +6551,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/lecture-notes/",
       "kind": "university course material (MIT OCW)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }, { "sourceId": "mit-6046j-2015", "locator": "Lectures 1 and 12" }]
 },
 {
   "id": "dsa-ex-cov-combination-census",
@@ -6166,7 +6589,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://mitpress.mit.edu/algorithms/",
       "kind": "canonical textbook (assigned)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.4" }, { "sourceId": "clrs-4e", "locator": "Ch. 34 “NP-Completeness”" }]
 },
 {
   "id": "dsa-ex-cov-submask-census",
@@ -6198,7 +6622,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://www.informit.com/articles/article.aspx?p=3150366",
       "kind": "canonical textbook (assigned)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5" }, { "sourceId": "knuth-taocp-vol4a", "locator": "§7.1 “Zeros and Ones”" }]
 },
 {
   "id": "dsa-ex-cov-prefix-function",
@@ -6234,7 +6659,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "url": "https://algs4.cs.princeton.edu/50strings/",
       "kind": "university course material (booksite)"
     }
-  ]
+  ],
+  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.3" }, { "sourceId": "sedgewick-wayne-booksite", "locator": "Ch. 5 “Strings” overview (§5.3 Substring Search)" }]
 }
 
 ]

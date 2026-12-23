@@ -87,8 +87,13 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
   in `src/lib/dsa/exercises-server.ts`, imported only by the judge API
   route; never import it from client components.
 - All study content is vetted-source-only (papers/textbooks/university
-  materials/RFCs/official docs, cited per unit); exercises are original
-  problems. Lecture + library videos (short + deep-dive) live in private
+  materials/RFCs/official docs); every bullet/card/quiz/exercise/prompt
+  carries `sourceRefs` into `src/lib/study/sources.ts` (stable ids,
+  allowed kinds only, chapter/section locator) or a labeled
+  `synthesis` justification — enforced by `tests/content.spec.ts`,
+  reported by `npm run citations`, backfilled for new items by
+  `scripts/backfill-citations.mjs`. Exercises are original problems.
+  Lecture + library videos (short + deep-dive) live in private
   R2 (`study-lectures`); video metadata is server-side only — each
   unit registers a `metadata.json` sidecar in R2 next to its media,
   aggregated by `GET /api/video-metadata` (`src/lib/study/lectures.ts`

@@ -7,6 +7,7 @@ import {
   loadLocalState,
 } from '@/lib/study/local-state'
 import type { SectionState } from '@/components/Study/StudySection'
+import { CitationLine } from '@/components/Study/CitationLine'
 
 /**
  * Per-family flashcards + quiz for the Language Library. Progress
@@ -112,7 +113,7 @@ export default function LibraryAssessment({ familyId }: { familyId: string }) {
           </p>
           {revealed ? (
             <>
-              <p>{card.back}</p>
+              <p>{card.back}<CitationLine item={card} /></p>
               <div className="study-lib-picker" role="group" aria-label="Grade">
                 <button type="button" className="study-lecture-tier" onClick={() => grade(0)}>
                   Again
@@ -158,7 +159,7 @@ export default function LibraryAssessment({ familyId }: { familyId: string }) {
           {quizDone && (
             <p className="study-unit-meta">
               {answers[q.id] === q.correct ? 'Correct. ' : 'Not quite. '}
-              {q.explanation}
+              {q.explanation}<CitationLine item={q} />
             </p>
           )}
         </fieldset>
