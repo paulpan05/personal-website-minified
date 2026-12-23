@@ -17,8 +17,10 @@ import { parentSiteForStudyHost } from './hosts'
  *
  * Required production config (dashboard, see docs/study.md):
  * - BETTER_AUTH_SECRET Worker secret (long random string).
- * - Email Sending domain onboarded for paulpan.net and panpaul.com
- *   (from address is no-reply@<parent domain of the study host>).
+ * - Email Sending domains onboarded for auth.paulpan.net and
+ *   auth.panpaul.com (from address is
+ *   no-reply@auth.<parent domain of the study host>; auth subdomain
+ *   keeps apex DMARC p=none monitoring untouched).
  * - Optional TURNSTILE_SECRET_KEY + TURNSTILE_SITE_KEY enable the
  *   captcha plugin on sign-up/sign-in/password-reset.
  */
@@ -84,7 +86,7 @@ async function sendAuthEmail(
   actionLabel: string,
   url: string,
 ): Promise<void> {
-  const from = `no-reply@${parentSiteForStudyHost(host).label}`
+  const from = `no-reply@auth.${parentSiteForStudyHost(host).label}`
   if (!env.EMAIL) {
     if (process.env.NODE_ENV !== 'production') {
       // Local dev has no send_email binding; surface the link in the

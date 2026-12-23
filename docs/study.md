@@ -281,8 +281,9 @@ Auth is **Better Auth self-hosted on D1** (`src/lib/study/auth.ts`,
 migration `0010`: `user`/`session`/`account`/`verification` +
 `rateLimit`), email/password only, verification required,
 verification/reset mail via the Cloudflare Email Service
-`send_email` binding (`EMAIL`, from `no-reply@paulpan.net` or
-`no-reply@panpaul.com` by host). Identity seam
+`send_email` binding (`EMAIL`, from `no-reply@auth.paulpan.net` or
+`no-reply@auth.panpaul.com` by host; auth subdomain so apex DMARC
+`p=none` monitoring stays untouched). Identity seam
 (`src/lib/study/identity.ts`): Better Auth session first, Cloudflare
 Access JWT as transition fallback, else fail closed. Signing up
 with the same verified email claims the existing `study_users` row
@@ -303,13 +304,15 @@ shared caches absorb repeats.
    into the D1 console for `personal-website` (or
    `npx wrangler d1 migrations apply DB --remote` with auth).
    Record it in `d1_migrations` if pasting manually.
-2. **Email Sending onboarding** for BOTH domains: Cloudflare
-   dashboard → Compute → Email Service → Email Sending → Onboard
-   Domain → `paulpan.net`, then repeat for `panpaul.com`. This adds
-   `cf-bounce` MX/SPF/DKIM records. **Caution:** onboarding may offer
-   a DMARC record (`v=DMARC1; p=reject;`) — the zones already have
-   `_dmarc` `p=none` with aggregate reporting; keep the existing
-   DMARC, do not let onboarding replace it without review.
+2. **Email Sending onboarding** for BOTH auth subdomains:
+   Cloudflare dashboard → Compute → Email Service → Email Sending →
+   Onboard Domain → `auth.paulpan.net`, then repeat for
+   `auth.panpaul.com`. This adds `cf-bounce` MX/SPF/DKIM records
+   under the auth subdomain. Onboarding's DMARC record
+   (`v=DMARC1; p=reject;`) lands on `_dmarc.auth.…`, where no DMARC
+   exists yet — accept it there; apex `_dmarc` `p=none` with
+   aggregate reporting stays untouched (do not onboard the apexes,
+   which would replace apex DMARC).
 3. **Worker secret** `BETTER_AUTH_SECRET` (long random string) on
    the `personal-website` Worker (Settings → Variables and Secrets).
    Optional: `TURNSTILE_SECRET_KEY` (secret) + `TURNSTILE_SITE_KEY`
