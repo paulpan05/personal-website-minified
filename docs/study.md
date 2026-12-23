@@ -279,7 +279,8 @@ a successful merge). Drafts were already local-first.
 
 Auth is **Better Auth self-hosted on D1** (`src/lib/study/auth.ts`,
 migration `0010`: `user`/`session`/`account`/`verification` +
-`rateLimit`), email/password only, verification required,
+`rateLimit`), email/password (verification required) plus optional
+Google SSO (below),
 verification/reset mail via the Cloudflare Email Service
 `send_email` binding (`EMAIL`, from `no-reply@auth.paulpan.net` or
 `no-reply@auth.panpaul.com` by host; auth subdomain so apex DMARC
@@ -288,6 +289,20 @@ verification/reset mail via the Cloudflare Email Service
 Access JWT as transition fallback, else fail closed. Signing up
 with the same verified email claims the existing `study_users` row
 (owner id `owner`), preserving progress.
+
+Google SSO is a seam: the provider and the "Continue with Google"
+button (sign-in/sign-up pages) activate only when BOTH
+`GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` Worker secrets are
+set, so deploys are safe before the OAuth client exists. The
+Google OAuth client (Google Cloud Console, Web application) must
+allow exactly these authorized redirect URIs:
+`https://study.paulpan.net/api/auth/callback/google` and
+`https://study.panpaul.com/api/auth/callback/google`
+(host-derived baseURL + `/api/auth` basePath). A Google sign-in
+whose email Google reports verified links to the existing account
+with that email and claims the same `study_users` row; Google is
+deliberately not in Better Auth `trustedProviders`, so linking
+requires the verified-email signal, never email match alone.
 
 Abuse controls: Better Auth database rate limits (sign-in, sign-up,
 reset, resend), optional Turnstile captcha plugin (set

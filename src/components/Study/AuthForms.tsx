@@ -6,7 +6,8 @@ import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { hasLocalProgress, mergeLocalProgress } from '@/lib/study/local-state'
 
 /**
- * Email/password auth forms talking to Better Auth endpoints under
+ * Email/password + optional Google SSO forms talking to Better
+ * Auth endpoints under
  * /api/auth. Content never requires an account; signing in only
  * saves/syncs progress. After sign-in, local progress is merged
  * into the account (kept locally if the merge fails).
@@ -93,7 +94,68 @@ async function authPost(
   }
 }
 
-export function SignInForm({ turnstileSiteKey }: { turnstileSiteKey: string | null }) {
+/**
+ * Google SSO button. Rendered only when the server reports both
+ * GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET set (googleEnabled
+ * prop), so it never appears before the OAuth client exists.
+ * Better Auth answers POST /sign-in/social with the Google
+ * authorize URL; callback lands on the hub, where LocalMergePrompt
+ * offers merging signed-out progress.
+ */
+function GoogleButton() {
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+  async function onClick() {
+    setBusy(true)
+    setError('')
+    try {
+      const res = await fetch('/api/auth/sign-in/social', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ provider: 'google', callbackURL: '/' }),
+      })
+      const data = (await res.json().catch(() => ({}))) as {
+        url?: string
+        message?: string
+      }
+      if (!res.ok || !data.url) {
+        setBusy(false)
+        setError(data.message ?? 'Google sign-in is unavailable right now.')
+        return
+      }
+      window.location.href = data.url
+    } catch {
+      setBusy(false)
+      setError('Network error — try again.')
+    }
+  }
+  return (
+    <>
+      {error ? (
+        <p className="study-alert" role="alert">
+          {error}
+        </p>
+      ) : null}
+      <button
+        type="button"
+        className="study-auth-submit"
+        disabled={busy}
+        onClick={() => void onClick()}
+      >
+        {busy ? 'Redirecting to Google…' : 'Continue with Google'}
+      </button>
+      <p className="study-unit-meta">or with email</p>
+    </>
+  )
+}
+
+export function SignInForm({
+  turnstileSiteKey,
+  googleEnabled = false,
+}: {
+  turnstileSiteKey: string | null
+  googleEnabled?: boolean
+}) {
   const router = useRouter()
   const searchParams = useSearchParams()
   const [email, setEmail] = useState('')
@@ -140,6 +202,7 @@ export function SignInForm({ turnstileSiteKey }: { turnstileSiteKey: string | nu
     <form className="study-auth-form" onSubmit={onSubmit}>
       {notice ? <p className="study-callout" role="status">{notice}</p> : null}
       {error ? <p className="study-alert" role="alert">{error}</p> : null}
+      {googleEnabled ? <GoogleButton /> : null}
       <label>
         Email
         <input
@@ -177,7 +240,13 @@ export function SignInForm({ turnstileSiteKey }: { turnstileSiteKey: string | nu
   )
 }
 
-export function SignUpForm({ turnstileSiteKey }: { turnstileSiteKey: string | null }) {
+export function SignUpForm({
+  turnstileSiteKey,
+  googleEnabled = false,
+}: {
+  turnstileSiteKey: string | null
+  googleEnabled?: boolean
+}) {
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -220,6 +289,7 @@ export function SignUpForm({ turnstileSiteKey }: { turnstileSiteKey: string | nu
   return (
     <form className="study-auth-form" onSubmit={onSubmit}>
       {error ? <p className="study-alert" role="alert">{error}</p> : null}
+      {googleEnabled ? <GoogleButton /> : null}
       <label>
         Name
         <input

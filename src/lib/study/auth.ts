@@ -7,8 +7,9 @@ import { parentSiteForStudyHost } from './hosts'
 
 /**
  * Better Auth, self-hosted on the same D1 database as study progress
- * (migration 0010). Email/password only at launch; email verification
- * required; verification/reset mail via the Cloudflare Email Service
+ * (migration 0010). Email/password (verification required) plus
+ * optional Google SSO; verification/reset mail via the Cloudflare
+ * Email Service
  * `send_email` binding (EMAIL). No direct D1 adapter exists in Better
  * Auth — Kysely with the D1 dialect is the documented SQLite path.
  *
@@ -23,6 +24,18 @@ import { parentSiteForStudyHost } from './hosts'
  *   keeps apex DMARC p=none monitoring untouched).
  * - Optional TURNSTILE_SECRET_KEY + TURNSTILE_SITE_KEY enable the
  *   captcha plugin on sign-up/sign-in/password-reset.
+ * - Optional GOOGLE_CLIENT_ID + GOOGLE_CLIENT_SECRET (both) enable
+ *   Google SSO; until both are set the provider and its button stay
+ *   off, so deploys are safe before secrets exist. The Google OAuth
+ *   client must allow exactly these redirect URIs (baseURL is
+ *   host-derived, basePath /api/auth):
+ *     https://study.paulpan.net/api/auth/callback/google
+ *     https://study.panpaul.com/api/auth/callback/google
+ *   Account linking: a Google sign-in whose email Google reports
+ *   verified links to the existing account with that email (and so
+ *   claims the same study_users row via identity.ts). Google is
+ *   deliberately NOT in trustedProviders: linking requires the
+ *   verified-email signal, never email match alone.
  */
 
 export interface SendEmailBinding {
@@ -41,6 +54,13 @@ export interface AuthEnv {
   BETTER_AUTH_SECRET?: string
   TURNSTILE_SECRET_KEY?: string
   TURNSTILE_SITE_KEY?: string
+  GOOGLE_CLIENT_ID?: string
+  GOOGLE_CLIENT_SECRET?: string
+}
+
+/** Google SSO is on only when both OAuth credentials are present. */
+export function googleSsoEnabled(env: AuthEnv = getAuthEnv()): boolean {
+  return Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET)
 }
 
 export function getAuthEnv(): AuthEnv {
@@ -48,6 +68,8 @@ export function getAuthEnv(): AuthEnv {
     BETTER_AUTH_SECRET: process.env.BETTER_AUTH_SECRET,
     TURNSTILE_SECRET_KEY: process.env.TURNSTILE_SECRET_KEY,
     TURNSTILE_SITE_KEY: process.env.TURNSTILE_SITE_KEY,
+    GOOGLE_CLIENT_ID: process.env.GOOGLE_CLIENT_ID,
+    GOOGLE_CLIENT_SECRET: process.env.GOOGLE_CLIENT_SECRET,
   }
   try {
     const { env } = getCloudflareContext()
@@ -59,6 +81,9 @@ export function getAuthEnv(): AuthEnv {
       TURNSTILE_SECRET_KEY:
         cf.TURNSTILE_SECRET_KEY ?? fromProcess.TURNSTILE_SECRET_KEY,
       TURNSTILE_SITE_KEY: cf.TURNSTILE_SITE_KEY ?? fromProcess.TURNSTILE_SITE_KEY,
+      GOOGLE_CLIENT_ID: cf.GOOGLE_CLIENT_ID ?? fromProcess.GOOGLE_CLIENT_ID,
+      GOOGLE_CLIENT_SECRET:
+        cf.GOOGLE_CLIENT_SECRET ?? fromProcess.GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -147,6 +172,22 @@ export function createAuth(requestHeaders: Headers) {
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },
+    socialProviders: googleSsoEnabled(env)
+      ? {
+          google: {
+            clientId: env.GOOGLE_CLIENT_ID as string,
+            clientSecret: env.GOOGLE_CLIENT_SECRET as string,
+            prompt: 'select_account',
+          },
+        }
+      : {},
+    account: {
+      accountLinking: {
+        enabled: true,
+        // No trustedProviders: implicit linking only when Google
+        // reports the email verified (see header comment).
+      },
+    },
     emailAndPassword: {
       enabled: true,
       requireEmailVerification: true,
@@ -187,6 +228,7 @@ export function createAuth(requestHeaders: Headers) {
       max: 100,
       customRules: {
         '/sign-in/email': { window: 60, max: 10 },
+        '/sign-in/social': { window: 60, max: 20 },
         '/sign-up/email': { window: 3600, max: 10 },
         '/request-password-reset': { window: 3600, max: 5 },
         '/send-verification-email': { window: 3600, max: 5 },
