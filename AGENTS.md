@@ -1,7 +1,7 @@
 # AGENTS.md — personal-website-minified
 
 Next.js (App Router) personal site + Study hub
-(System Design, DSA, Leadership pilot, and Language Library sections),
+(System Design, DSA, Leadership, and Language Library sections),
 deployed to Cloudflare Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
 `NEXT_PUBLIC_SITE_URL`). Also served on `panpaul.com`.
