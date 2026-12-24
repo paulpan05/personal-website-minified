@@ -145,10 +145,10 @@ export interface NavEntry {
 export const NAV_ENTRIES: NavEntry[] = [...SECTION_REGISTRY, LIBRARY_DEF]
 
 /**
- * Nav layout for many sections: the first sections plus the library
- * stay as visible links; later sections move into a grouped "More"
- * dropdown so the bar never grows unboundedly. With the current
- * registry (and one more section) everything stays visible.
+ * Nav layout for many sections: a fixed-capacity set of primary
+ * links (a bar-width budget, not a section count) plus the library
+ * stay visible; every later registry section moves into a grouped
+ * "More" dropdown, so adding modules needs no nav change.
  */
 export const NAV_PRIMARY_SECTION_COUNT = 3
 
