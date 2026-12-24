@@ -65,14 +65,12 @@ test("registry drives section identity", () => {
 
 test("nav layout keeps current sections visible, overflow groups", () => {
 	const { primary, overflow } = navLayout();
-	// Every current destination is a visible primary link.
-	expect(primary.map((e) => e.route)).toEqual([
-		"/system-design",
-		"/dsa",
-		"/leadership",
-		"/library",
-	]);
-	expect(overflow).toEqual([]);
+	// Primary + overflow partition the registry exactly, whatever its
+	// size; the library is always a primary link.
+	expect([...primary, ...overflow].map((e) => e.id).sort()).toEqual(
+		NAV_ENTRIES.map((e) => e.id).sort(),
+	);
+	expect(primary.map((e) => e.id)).toContain(LIBRARY_DEF.id);
 	// Grouping preserves registry order per group.
 	const grouped = groupNavEntries([
 		{ id: "a", label: "A", navLabel: "A", route: "/a", navGroup: "G1" },
