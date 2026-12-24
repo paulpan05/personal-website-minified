@@ -10,6 +10,13 @@ import {
 	unionFindTrace,
 	visualizersForUnit,
 } from "../src/lib/dsa/visualizer/traces";
+import {
+	GpuDeviceManager,
+	resultMatchesSelection,
+	scaleErrorAdvice,
+	scaleResultHeading,
+	type ScaleResult,
+} from "../src/lib/dsa/visualizer/webgpu";
 
 const ORIGIN = "http://127.0.0.1:3100";
 // Contended CI/VM: page loads can exceed the 30s default.
@@ -112,4 +119,86 @@ test("learn unit detail deep-links into visualize", async ({ page }) => {
 		"aria-pressed",
 		"true",
 	);
+});
+
+// Regression (real-hardware, Dec 24): Chrome consumes a GPUAdapter on
+// requestDevice, so a second run on a cached adapter threw
+// 'adapter is "consumed"'. Headless Chromium here has no adapter, so
+// the lifecycle is tested against a mock that enforces consumption.
+test("scale device manager reuses one device across runs, re-acquires after loss", async () => {
+	let adapters = 0;
+	let devices = 0;
+	let loseDevice: (() => void) | null = null;
+	const gpu = {
+		requestAdapter: async () => {
+			adapters++;
+			let consumed = false;
+			return {
+				info: { vendor: "mock", architecture: "mock-1" },
+				limits: { maxBufferSize: 1024, maxComputeWorkgroupSizeX: 256 },
+				features: new Set(["timestamp-query"]),
+				requestDevice: async () => {
+					if (consumed)
+						throw new Error(
+							'Failed to execute \'requestDevice\' on \'GPUAdapter\': adapter is "consumed"',
+						);
+					consumed = true;
+					devices++;
+					return {
+						id: devices,
+						lost: new Promise((resolve) => {
+							loseDevice = () => resolve({ reason: "destroyed" });
+						}),
+					};
+				},
+			};
+		},
+	};
+	const manager = new GpuDeviceManager(() => gpu);
+	const probed = await manager.probe();
+	expect("info" in probed && probed.info.vendor).toBe("mock");
+	// Two consecutive runs (plus a concurrent pair) share one device.
+	const first = await manager.getDevice();
+	const second = await manager.getDevice();
+	const [a, b] = await Promise.all([manager.getDevice(), manager.getDevice()]);
+	expect(second).toBe(first);
+	expect(a).toBe(first);
+	expect(b).toBe(first);
+	expect(adapters).toBe(1);
+	expect(devices).toBe(1);
+	// After device loss, the next run re-requests adapter + device.
+	loseDevice!();
+	await Promise.resolve();
+	const third = await manager.getDevice();
+	expect(third).not.toBe(first);
+	expect(adapters).toBe(2);
+	expect(devices).toBe(2);
+	// Unsupported environments stay explicit.
+	const noGpu = new GpuDeviceManager(() => undefined);
+	const missing = await noGpu.probe();
+	expect("error" in missing && missing.error).toContain("WebGPU is not available");
+});
+
+// Regression (real-hardware, Dec 24): switching kernel relabeled a
+// stale verified result with the new kernel's name and old numbers.
+test("scale result is bound to its run parameters", () => {
+	const result: ScaleResult = {
+		kernel: "bitonic-sort", n: 65536, seed: 42, ok: true, detail: "ok",
+		gpuMedianMs: 5, cpuMs: 1, runsMs: [5], throughput: "x", sample: [1],
+	};
+	expect(resultMatchesSelection(result, "bitonic-sort", 65536, 42)).toBe(true);
+	expect(resultMatchesSelection(result, "prefix-sum", 65536, 42)).toBe(false);
+	expect(resultMatchesSelection(result, "bitonic-sort", 262144, 42)).toBe(false);
+	expect(resultMatchesSelection(result, "bitonic-sort", 65536, 7)).toBe(false);
+	const heading = scaleResultHeading(result);
+	expect(heading).toContain("Bitonic sort");
+	expect(heading).toContain("n=65,536");
+	expect(heading).toContain("seed=42");
+	expect(heading).not.toContain("Prefix sum");
+	// Error advice is accurate per failure class.
+	const consumed = scaleErrorAdvice(new Error('adapter is "consumed"'));
+	expect(consumed).toContain("re-acquire");
+	expect(consumed).not.toContain("smaller n");
+	expect(scaleErrorAdvice(new Error("out of memory"))).toContain("smaller n");
+	expect(scaleErrorAdvice(new Error("cancelled"))).toContain("cancelled");
 });
