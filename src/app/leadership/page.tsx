@@ -22,7 +22,7 @@ export default async function LeadershipStudyPage() {
         <p>
           Senior scope and project leadership from vetted practitioner
           sources — experience reports, not controlled evidence.
-          Normal and Accelerated plans, with short lectures,
+          Normal and Accelerated plans, with lectures,
           flashcards, quiz, and rubric-judged artifact practice.
         </p>
       }

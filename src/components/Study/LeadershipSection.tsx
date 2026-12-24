@@ -36,9 +36,9 @@ export default function LeadershipSection() {
             content, and assessment follows coverage, not a quota.
           </p>
           <p>
-            Lectures in this section are short-only by design —
-            leadership is judgment, not derivation, so there is no
-            deep-dive tier; the assigned reading remains the spine.
+            Each unit has one lecture; leadership is judgment, not
+            derivation, so depth comes from the artifact practice and
+            the assigned reading remains the spine.
           </p>
           <p>
             Provenance caveat: the assigned practitioner books are

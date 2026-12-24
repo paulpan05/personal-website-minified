@@ -769,7 +769,12 @@ function UnitDetail({
     <div className="study-unit-detail" id={`study-unit-detail-${unit.id}`}>
       <p className="study-reading"><strong>Assigned reading:</strong> {unit.reading}</p>
       <div className="study-video-slot">
-        <h4>Lecture videos</h4>
+        <h4>
+          Lecture video
+          {lectures && [lectures.short, lectures.deep].filter(Boolean).length > 1
+            ? 's'
+            : ''}
+        </h4>
         {lectures ? (
           <LecturePlayer section={section} unitId={unit.id} lectures={lectures} />
         ) : videoMetadata === null ? (
