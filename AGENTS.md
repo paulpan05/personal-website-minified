@@ -1,8 +1,8 @@
 # AGENTS.md — personal-website-minified
 
 Next.js (App Router) personal site + Study hub
-(System Design, DSA, Leadership, and Language Library sections),
-deployed to Cloudflare Workers via OpenNext. Canonical origin:
+(System Design, DSA, Leadership, and Language Library sections) +
+Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
 `NEXT_PUBLIC_SITE_URL`). Also served on `panpaul.com`.
 
@@ -115,3 +115,24 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
 - `cloudflare-env.d.ts` is force-tracked (generated, but fresh clones
   need it for `D1Database` types) — regenerate with `npm run cf-typegen`
   whenever bindings change and commit the result.
+
+## Cooking + D1
+
+- Cooking at cooking.paulpan.net + cooking.panpaul.com root (hub
+  `/`, `/recipes/<slug>`, `/recipes/new`, `/recipes/<slug>/edit`,
+  `/api/recipes*`); main and study hosts 404 those paths, cooking
+  hosts 404 study paths (host guards `src/lib/study/host-guard.ts`,
+  pairing in `src/lib/study/hosts.ts`). Recipes are public
+  signed-out and noindex; writes are owner-only (Better Auth
+  session whose `study_users` row is id `owner`; signed-out 401,
+  non-owner 403, no DB/missing table 503 explicit). Data:
+  `recipes` table in the same `personal-website` D1 (migration
+  `0012`, seeded 麻婆豆腐); validation shared editor/API in
+  `src/lib/cooking/recipes.ts`, server layer
+  `src/lib/cooking/recipes-server.ts`. Shared auth pages/API serve
+  on study + cooking hosts (main 404); Google SSO stays study-only
+  until cooking redirect URIs are registered (button/provider off
+  on cooking). Custom domains are dashboard-managed like study —
+  add after deploy. Full detail + rollout: `docs/cooking.md`.
+  Preview warning applies doubly: owner writes from a preview hit
+  production recipes.

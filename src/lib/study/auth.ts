@@ -3,7 +3,7 @@ import { betterAuth } from 'better-auth'
 import { captcha } from 'better-auth/plugins'
 import { Kysely } from 'kysely'
 import { D1Dialect } from 'kysely-d1'
-import { parentSiteForStudyHost } from './hosts'
+import { isCookingHost, parentSiteForHost, surfaceForHost } from './hosts'
 
 /**
  * Better Auth, self-hosted on the same D1 database as study progress
@@ -13,15 +13,20 @@ import { parentSiteForStudyHost } from './hosts'
  * `send_email` binding (EMAIL). No direct D1 adapter exists in Better
  * Auth — Kysely with the D1 dialect is the documented SQLite path.
  *
- * Auth gates only persistence (progress sync, drafts, history).
- * Content, lectures, and library media are public on study hosts.
+ * Auth gates only persistence (progress sync, drafts, history on
+ * study hosts; recipe writes on cooking hosts, owner-only — see
+ * src/lib/cooking/recipes-server.ts). Content, lectures, library
+ * media, and recipes are public on their hosts. The same account
+ * works on both apps; sessions are host-scoped cookies, so signing
+ * in on study does not sign you in on cooking.
  *
  * Required production config (dashboard, see docs/study.md):
  * - BETTER_AUTH_SECRET Worker secret (long random string).
  * - Email Sending domains onboarded for auth.paulpan.net and
  *   auth.panpaul.com (from address is
- *   no-reply@auth.<parent domain of the study host>; auth subdomain
- *   keeps apex DMARC p=none monitoring untouched).
+ *   no-reply@auth.<parent domain of the request host>, so
+ *   cooking.panpaul.com mail comes from no-reply@auth.panpaul.com;
+ *   auth subdomain keeps apex DMARC p=none monitoring untouched).
  * - Optional TURNSTILE_SECRET_KEY + TURNSTILE_SITE_KEY enable the
  *   captcha plugin on sign-up/sign-in/password-reset.
  * - Optional GOOGLE_CLIENT_ID + GOOGLE_CLIENT_SECRET (both) enable
@@ -31,6 +36,13 @@ import { parentSiteForStudyHost } from './hosts'
  *   host-derived, basePath /api/auth):
  *     https://study.paulpan.net/api/auth/callback/google
  *     https://study.panpaul.com/api/auth/callback/google
+ *   Cooking hosts deliberately get NO Google provider (and no
+ *   button): their redirect URIs are not registered, so Google
+ *   would reject the flow. Email/password only there until
+ *   https://cooking.paulpan.net/api/auth/callback/google and
+ *   https://cooking.panpaul.com/api/auth/callback/google are added
+ *   in Google Cloud Console and the isCookingHost gate below is
+ *   removed. Study Google SSO is unaffected.
  *   Account linking: a Google sign-in whose email Google reports
  *   verified links to the existing account with that email (and so
  *   claims the same study_users row via identity.ts). Google is
@@ -95,12 +107,17 @@ export function getAuthEnv(): AuthEnv {
 }
 
 function originForHost(host: string): string {
-  const h = host.toLowerCase()
-  if (h === 'study.paulpan.net' || h === 'study.panpaul.com') {
+  const h = host.toLowerCase().split(':')[0]
+  if (
+    h === 'study.paulpan.net' ||
+    h === 'study.panpaul.com' ||
+    h === 'cooking.paulpan.net' ||
+    h === 'cooking.panpaul.com'
+  ) {
     return `https://${h}`
   }
-  if (h.startsWith('localhost') || h.startsWith('127.0.0.1')) {
-    return `http://${h}`
+  if (h === 'localhost' || h === '127.0.0.1') {
+    return `http://${host.toLowerCase()}`
   }
   // Workers previews and anything else: canonical study origin for
   // links in email; trustedOrigins below still covers both domains.
@@ -115,7 +132,7 @@ async function sendAuthEmail(
   actionLabel: string,
   url: string,
 ): Promise<void> {
-  const from = `no-reply@auth.${parentSiteForStudyHost(host).label}`
+  const from = `no-reply@auth.${parentSiteForHost(host).label}`
   if (!env.EMAIL) {
     if (process.env.NODE_ENV !== 'production') {
       // Local dev has no send_email binding; surface the link in the
@@ -166,7 +183,7 @@ export function createAuth(requestHeaders: Headers) {
     dialect: new D1Dialect({ database: env.DB }),
   })
   return betterAuth({
-    appName: 'Study Hub',
+    appName: surfaceForHost(host) === 'cooking' ? 'Cooking' : 'Study Hub',
     // Surface provider errors (e.g. Google invalid_client vs
     // invalid_grant) in Workers logs; the callback redirect only
     // carries ?error=invalid_code, which is undiagnosable alone.
@@ -182,10 +199,14 @@ export function createAuth(requestHeaders: Headers) {
     trustedOrigins: [
       'https://study.paulpan.net',
       'https://study.panpaul.com',
+      'https://cooking.paulpan.net',
+      'https://cooking.panpaul.com',
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },
-    socialProviders: googleSsoEnabled(env)
+    // No Google provider on cooking hosts: redirect URIs are only
+    // registered for study hosts (see header comment).
+    socialProviders: googleSsoEnabled(env) && !isCookingHost(host)
       ? {
           google: {
             clientId: env.GOOGLE_CLIENT_ID as string,
@@ -210,7 +231,7 @@ export function createAuth(requestHeaders: Headers) {
           env,
           host,
           user.email,
-          'Reset your Study Hub password',
+          `Reset your ${surfaceForHost(host) === 'cooking' ? 'Cooking' : 'Study Hub'} password`,
           'Reset your password',
           url,
         )
@@ -224,7 +245,7 @@ export function createAuth(requestHeaders: Headers) {
           env,
           host,
           user.email,
-          'Verify your Study Hub email',
+          `Verify your ${surfaceForHost(host) === 'cooking' ? 'Cooking' : 'Study Hub'} email`,
           'Verify your email',
           url,
         )

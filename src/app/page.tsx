@@ -6,14 +6,23 @@ import Experience from '@/components/Experience/Experience'
 import HighlightedProjects from '@/components/HighlightedProjects/HighlightedProjects'
 import StudyGate from '@/components/Study/StudyGate'
 import StudyHub from '@/components/Study/StudyHub'
-import { isStudyHost } from '@/lib/study/hosts'
+import CookingHub from '@/components/Cooking/CookingHub'
+import { listRecipeSummaries } from '@/lib/cooking/recipes-server'
+import { isCookingHost, isStudyHost } from '@/lib/study/hosts'
 import { NAV_ENTRIES } from '@/lib/study/sections'
 
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata(): Promise<Metadata> {
   const host = (await headers()).get('host') ?? ''
-  if (isStudyHost(host.split(':')[0])) {
+  if (isCookingHost(host)) {
+    return {
+      title: 'Cooking',
+      description: 'Recipes, cooked step by step.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isStudyHost(host)) {
     return {
       title: 'Study Hub',
       description: `Study hub: ${NAV_ENTRIES.map((entry) =>
@@ -26,12 +35,16 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * One root route, two hosts: study subdomains serve the study hub,
- * main hosts serve the homepage.
+ * One root route, three hosts: cooking subdomains serve the
+ * cooking hub, study subdomains the study hub, main hosts the
+ * homepage.
  */
 export default async function Home() {
   const host = (await headers()).get('host') ?? ''
-  if (isStudyHost(host.split(':')[0])) {
+  if (isCookingHost(host)) {
+    return <CookingHub initial={await listRecipeSummaries()} />
+  }
+  if (isStudyHost(host)) {
     return (
       <StudyGate
         title="Study"

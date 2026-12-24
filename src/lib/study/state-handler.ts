@@ -1,4 +1,4 @@
-import { getCloudflareContext } from '@opennextjs/cloudflare'
+import { getDb } from '@/lib/db'
 import { resolveStudyUser } from '@/lib/study/identity'
 import {
   ASSESSMENT_SECTIONS,
@@ -15,6 +15,8 @@ import {
   LEGACY_SUBMISSION_SECTION,
 } from '@/lib/study/attempt-sections'
 
+export { getDb }
+
 /**
  * Section-scoped study state for the Study Hub.
  * GET ?section=<registered section>|library returns that section's
@@ -26,15 +28,6 @@ import {
  * migration 0011, with a pre-0011 fallback (attempt-sections.ts).
  * Without a database binding: 503 + explicit error (repo convention).
  */
-
-export function getDb(): D1Database | null {
-  try {
-    const { env } = getCloudflareContext()
-    return env.DB ?? null
-  } catch {
-    return null
-  }
-}
 
 export function unavailable(): Response {
   return Response.json(

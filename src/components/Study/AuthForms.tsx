@@ -176,9 +176,14 @@ function GoogleButton() {
 export function SignInForm({
   turnstileSiteKey,
   googleEnabled = false,
+  surface = 'study',
+  next = '/',
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
+  surface?: 'study' | 'cooking'
+  /** Same-site path to land on after sign-in (validated server-side). */
+  next?: string
 }) {
   const router = useRouter()
   const searchParams = useSearchParams()
@@ -197,7 +202,7 @@ export function SignInForm({
     setError('')
     const result = await authPost(
       '/sign-in/email',
-      { email, password, callbackURL: '/' },
+      { email, password, callbackURL: next },
       turnstile.token,
     )
     if (!result.ok) {
@@ -209,7 +214,7 @@ export function SignInForm({
       )
       return
     }
-    if (hasLocalProgress()) {
+    if (surface === 'study' && hasLocalProgress()) {
       try {
         setNotice(await mergeLocalProgress())
       } catch {
@@ -218,7 +223,7 @@ export function SignInForm({
         )
       }
     }
-    router.push('/')
+    router.push(next)
     router.refresh()
   }
 
@@ -257,8 +262,10 @@ export function SignInForm({
         New here? <Link href="/sign-up">Create an account</Link>
       </p>
       <p className="study-unit-meta">
-        No account needed to study — signing in only saves and syncs
-        your progress. <Link href="/privacy">Privacy Policy</Link>
+        {surface === 'cooking'
+          ? 'No account needed to browse recipes — signing in only enables recipe editing for the owner.'
+          : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
+        <Link href="/privacy">Privacy Policy</Link>
       </p>
     </form>
   )
@@ -267,9 +274,11 @@ export function SignInForm({
 export function SignUpForm({
   turnstileSiteKey,
   googleEnabled = false,
+  surface = 'study',
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
+  surface?: 'study' | 'cooking'
 }) {
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -300,12 +309,18 @@ export function SignUpForm({
     return (
       <div className="study-auth-form">
         <p className="study-callout" role="status">
-          Check your inbox to verify your email, then sign in. Progress
-          you made signed out merges into your account at sign-in.
+          Check your inbox to verify your email, then sign in.
+          {surface === 'study'
+            ? ' Progress you made signed out merges into your account at sign-in.'
+            : ''}
         </p>
         <p className="study-unit-meta">
           <Link href="/sign-in">Go to sign in</Link> ·{' '}
-          <Link href="/">Keep studying signed out</Link>
+          <Link href="/">
+            {surface === 'cooking'
+              ? 'Keep browsing recipes signed out'
+              : 'Keep studying signed out'}
+          </Link>
         </p>
       </div>
     )
@@ -535,7 +550,11 @@ interface SessionUser {
   emailVerified?: boolean
 }
 
-export function AccountPanel() {
+export function AccountPanel({
+  surface = 'study',
+}: {
+  surface?: 'study' | 'cooking'
+} = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)
   const [currentPassword, setCurrentPassword] = useState('')
@@ -563,8 +582,9 @@ export function AccountPanel() {
     return (
       <div className="study-auth-form">
         <p className="study-callout">
-          You are signed out. Studying works without an account;
-          progress is kept in this browser until you sign in.
+          {surface === 'cooking'
+            ? 'You are signed out. Browsing recipes works without an account; recipe editing is owner-only.'
+            : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
         </p>
         <p className="study-unit-meta">
           <Link href="/sign-in">Sign in</Link> ·{' '}

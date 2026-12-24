@@ -11,9 +11,10 @@ import { IBM_Plex_Mono, Sora } from 'next/font/google'
 import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
+  isCookingHost,
   isStudyHost,
   mainSiteForHost,
-  parentSiteForStudyHost,
+  parentSiteForHost,
 } from '@/lib/study/hosts'
 import BackToTop from '@/components/BackToTop/BackToTop'
 
@@ -52,7 +53,24 @@ const PERSONAL_METADATA: Metadata = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const host = (await headers()).get('host') ?? ''
-  if (isStudyHost(host.split(':')[0])) {
+  if (isCookingHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: `https://${bare}/` },
+      title: 'Cooking',
+      description: 'Recipes, cooked step by step.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Cooking',
+        description: 'Recipes, cooked step by step.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Cooking' },
+    }
+  }
+  if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${host.split(':')[0]}`),
@@ -99,8 +117,9 @@ export default async function RootLayout({
     <html lang="en" className={`${sora.variable} ${plexMono.variable}`}>
       <body>
         <SiteChrome
-          studyHost={isStudyHost(host.split(':')[0])}
-          parentSite={parentSiteForStudyHost(host)}
+          studyHost={isStudyHost(host)}
+          cookingHost={isCookingHost(host)}
+          parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
         >
           {children}

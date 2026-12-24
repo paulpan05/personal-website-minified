@@ -53,12 +53,17 @@ async function provision(
 export async function resolveStudyUser(
   db: D1Database | null,
   requestHeaders: Headers,
+  // What the session is for, in error copy ("save progress" for
+  // study persistence, "edit recipes" for cooking writes). The
+  // unavailable label names the calling app in 503s.
+  opts: { action?: string; unavailableLabel?: string } = {},
 ): Promise<StudyUserResult> {
+  const action = opts.action ?? 'save progress'
   if (!db) {
     return {
       ok: false,
       status: 503,
-      error: 'study unavailable: no database binding',
+      error: `${opts.unavailableLabel ?? 'study'} unavailable: no database binding`,
     }
   }
   try {
@@ -70,7 +75,7 @@ export async function resolveStudyUser(
           return {
             ok: false,
             status: 401,
-            error: 'unauthorized: verify your email to save progress',
+            error: `unauthorized: verify your email to ${action}`,
           }
         }
         return provision(db, normalizeEmail(session.user.email))
@@ -82,7 +87,7 @@ export async function resolveStudyUser(
   return {
     ok: false,
     status: 401,
-    error: 'unauthorized: sign in to save progress',
+    error: `unauthorized: sign in to ${action}`,
   }
 }
 

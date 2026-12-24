@@ -1,10 +1,10 @@
 import { createAuth } from '@/lib/study/auth'
-import { studyApiHostBlock } from '@/lib/study/host-guard'
+import { authApiHostBlock } from '@/lib/study/host-guard'
 
 export const dynamic = 'force-dynamic'
 
 async function handler(request: Request): Promise<Response> {
-  const block = studyApiHostBlock(request)
+  const block = authApiHostBlock(request)
   if (block) return block
   const auth = createAuth(request.headers)
   if (!auth) {

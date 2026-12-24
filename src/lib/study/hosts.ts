@@ -1,17 +1,42 @@
-// Study hub host routing. The hub is served natively at the root of
-// its subdomains (hub /, section routes from the registry, /api/*);
-// main hosts 404 those paths via the host guard. Both subdomains
-// serve it identically; study.paulpan.net is canonical.
+// Subdomain host routing for the Study hub and the Cooking app.
+// Both are served natively at the root of their subdomains by the
+// same Worker; main hosts 404 their paths via the host guards
+// (src/lib/study/host-guard.ts), and each app's hosts 404 the other
+// app's paths. Both subdomains of an app serve it identically; the
+// paulpan.net one is canonical. This module is the single source of
+// truth for main/parent domain pairing: *.panpaul.com pairs with
+// panpaul.com, *.paulpan.net with paulpan.net.
 export const STUDY_HOSTS = ["study.paulpan.net", "study.panpaul.com"] as const;
+export const COOKING_HOSTS = [
+	"cooking.paulpan.net",
+	"cooking.panpaul.com",
+] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 export const CANONICAL_STUDY_ORIGIN = "https://study.paulpan.net";
+export const CANONICAL_COOKING_ORIGIN = "https://cooking.paulpan.net";
 
-/** Subdomain that mirrors a main host's /study paths. */
+/** Bare hostname: lowercase, port stripped. */
+function bareHost(host: string): string {
+	return host.toLowerCase().split(":")[0];
+}
+
+/** Study subdomain paired with a main host. */
 export function studyHostForMainHost(host: string): string | null {
-	if (host === "paulpan.net" || host === "www.paulpan.net")
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
 		return "study.paulpan.net";
-	if (host === "panpaul.com" || host === "www.panpaul.com")
+	if (h === "panpaul.com" || h === "www.panpaul.com")
 		return "study.panpaul.com";
+	return null;
+}
+
+/** Cooking subdomain paired with a main host. */
+export function cookingHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "cooking.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "cooking.panpaul.com";
 	return null;
 }
 
@@ -20,26 +45,39 @@ export interface MainSite {
 	domain: string;
 	/** Study hub origin paired with that domain. */
 	studyHref: string;
+	/** Cooking origin paired with that domain. */
+	cookingHref: string;
 }
 
 /**
  * Main-site identity for a request host, so chrome links stay on the
- * domain being served: panpaul.com pairs with study.panpaul.com,
- * paulpan.net with study.paulpan.net. Localhost/Workers previews
- * default to paulpan.net. Section anchors are relative (/#about)
- * and need no domain at all.
+ * domain being served: panpaul.com pairs with study.panpaul.com and
+ * cooking.panpaul.com, paulpan.net with the paulpan.net subdomains.
+ * Localhost/Workers previews default to paulpan.net. Section anchors
+ * are relative (/#about) and need no domain at all.
  */
 export function mainSiteForHost(host: string): MainSite {
-	const h = host.toLowerCase().split(":")[0];
+	const h = bareHost(host);
 	const domain =
-		h === "panpaul.com" || h === "www.panpaul.com" || h === "study.panpaul.com"
+		h === "panpaul.com" ||
+		h === "www.panpaul.com" ||
+		h === "study.panpaul.com" ||
+		h === "cooking.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
-	return { domain, studyHref: `https://study.${domain}` };
+	return {
+		domain,
+		studyHref: `https://study.${domain}`,
+		cookingHref: `https://cooking.${domain}`,
+	};
 }
 
 export function isStudyHost(host: string): boolean {
-	return (STUDY_HOSTS as readonly string[]).includes(host);
+	return (STUDY_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isCookingHost(host: string): boolean {
+	return (COOKING_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export interface ParentSite {
@@ -48,27 +86,64 @@ export interface ParentSite {
 }
 
 /**
- * Main site a study host belongs to, for the chrome's external link:
- * study.panpaul.com links back to panpaul.com, study.paulpan.net to
- * paulpan.net. Localhost/Workers previews default to paulpan.net.
+ * Main site a study/cooking host belongs to, for the chrome's
+ * external link: *.panpaul.com links back to panpaul.com,
+ * *.paulpan.net to paulpan.net. Localhost/Workers previews default
+ * to paulpan.net.
  */
-export function parentSiteForStudyHost(host: string): ParentSite {
-	const h = host.toLowerCase().split(":")[0];
-	const label = h === "study.panpaul.com" ? "panpaul.com" : "paulpan.net";
+export function parentSiteForHost(host: string): ParentSite {
+	const h = bareHost(host);
+	const label =
+		h === "panpaul.com" || h.endsWith(".panpaul.com")
+			? "panpaul.com"
+			: "paulpan.net";
 	return { label, href: `https://${label}` };
 }
 
+/** Back-compat alias: same pairing for study hosts. */
+export function parentSiteForStudyHost(host: string): ParentSite {
+	return parentSiteForHost(host);
+}
+
+/** Local dev / Workers preview aliases serve every app (fail-closed
+ * server-side where persistence is involved). */
+function isDevServingHost(h: string): boolean {
+	return h === "localhost" || h === "127.0.0.1" || h.endsWith(".workers.dev");
+}
+
 /**
- * Hosts allowed to serve study pages/APIs: the study subdomains, plus
- * local dev and Workers preview aliases (still Access/JWT fail-closed
- * server-side). Main hosts and anything else get 404.
+ * Hosts allowed to serve study pages/APIs: the study subdomains,
+ * plus local dev and Workers preview aliases. Main hosts, cooking
+ * hosts, and anything else get 404.
  */
 export function isStudyServingHost(host: string): boolean {
-	const h = host.toLowerCase().split(":")[0];
-	return (
-		isStudyHost(h) ||
-		h === "localhost" ||
-		h === "127.0.0.1" ||
-		h.endsWith(".workers.dev")
-	);
+	const h = bareHost(host);
+	return isStudyHost(h) || isDevServingHost(h);
+}
+
+/**
+ * Hosts allowed to serve cooking pages/APIs: the cooking
+ * subdomains, plus local dev and Workers preview aliases. Main
+ * hosts, study hosts, and anything else get 404.
+ */
+export function isCookingServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isCookingHost(h) || isDevServingHost(h);
+}
+
+/**
+ * Hosts allowed to serve the shared auth surface (auth pages,
+ * /account, /privacy, /api/auth): study and cooking subdomains,
+ * plus local dev/previews. Main hosts get 404.
+ */
+export function isAuthServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isStudyHost(h) || isCookingHost(h) || isDevServingHost(h);
+}
+
+/** Which app a host belongs to, for host-aware copy/metadata. */
+export function surfaceForHost(host: string): "study" | "cooking" | null {
+	if (isCookingHost(host)) return "cooking";
+	if (isStudyHost(host)) return "study";
+	return null;
 }

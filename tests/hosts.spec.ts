@@ -1,8 +1,13 @@
 import { expect, test } from "@playwright/test";
 import {
+	cookingHostForMainHost,
+	isAuthServingHost,
+	isCookingHost,
+	isCookingServingHost,
 	isStudyHost,
 	mainSiteForHost,
 	isStudyServingHost,
+	parentSiteForHost,
 	parentSiteForStudyHost,
 	studyHostForMainHost,
 } from "../src/lib/study/hosts";
@@ -32,11 +37,37 @@ test("host mapping", () => {
 	expect(mainSiteForHost("paulpan.net")).toEqual({
 		domain: "paulpan.net",
 		studyHref: "https://study.paulpan.net",
+		cookingHref: "https://cooking.paulpan.net",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
 		domain: "panpaul.com",
 		studyHref: "https://study.panpaul.com",
+		cookingHref: "https://cooking.panpaul.com",
 	});
+	// Cooking host pairing mirrors study.
+	expect(cookingHostForMainHost("paulpan.net")).toBe("cooking.paulpan.net");
+	expect(cookingHostForMainHost("panpaul.com")).toBe("cooking.panpaul.com");
+	expect(cookingHostForMainHost("example.com")).toBeNull();
+	expect(isCookingHost("cooking.paulpan.net")).toBe(true);
+	expect(isCookingHost("cooking.panpaul.com")).toBe(true);
+	expect(isCookingHost("study.paulpan.net")).toBe(false);
+	expect(isCookingServingHost("cooking.paulpan.net")).toBe(true);
+	expect(isCookingServingHost("study.paulpan.net")).toBe(false);
+	expect(isCookingServingHost("paulpan.net")).toBe(false);
+	expect(isCookingServingHost("localhost:3100")).toBe(true);
+	expect(isStudyServingHost("cooking.paulpan.net")).toBe(false);
+	expect(isAuthServingHost("study.paulpan.net")).toBe(true);
+	expect(isAuthServingHost("cooking.panpaul.com")).toBe(true);
+	expect(isAuthServingHost("paulpan.net")).toBe(false);
+	expect(parentSiteForHost("cooking.paulpan.net")).toEqual({
+		label: "paulpan.net",
+		href: "https://paulpan.net",
+	});
+	expect(parentSiteForHost("cooking.panpaul.com")).toEqual({
+		label: "panpaul.com",
+		href: "https://panpaul.com",
+	});
+	expect(mainSiteForHost("cooking.panpaul.com").domain).toBe("panpaul.com");
 	expect(mainSiteForHost("www.panpaul.com").domain).toBe("panpaul.com");
 	expect(mainSiteForHost("localhost:3100").domain).toBe("paulpan.net");
 	expect(mainSiteForHost("feat-x.workers.dev").domain).toBe("paulpan.net");
@@ -140,6 +171,10 @@ test("study hosts get Study Hub chrome, main hosts personal chrome", async ({
 			expect(home.split(`href="/#${hash}"`).length - 1, host).toBeGreaterThanOrEqual(2);
 		}
 		expect(home.split(`href="https://study.${host}"`).length - 1, host).toBeGreaterThanOrEqual(2);
+		expect(home.split(`href="https://cooking.${host}"`).length - 1, host).toBeGreaterThanOrEqual(2);
+		const otherCooking =
+			host === "paulpan.net" ? "cooking.panpaul.com" : "cooking.paulpan.net";
+		expect(home, host).not.toContain(otherCooking);
 		const otherStudy =
 			host === "paulpan.net" ? "study.panpaul.com" : "study.paulpan.net";
 		expect(home, host).not.toContain(otherStudy);

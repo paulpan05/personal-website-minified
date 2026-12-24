@@ -1,33 +1,49 @@
 import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
-import { assertStudyHost } from '@/lib/study/host-guard'
+import { authAppName, authSurface } from '@/lib/study/auth-surface'
+import { assertAuthHost } from '@/lib/study/host-guard'
 
 export const dynamic = 'force-dynamic'
-export const metadata: Metadata = {
-  title: 'Privacy Policy · Study Hub',
-  description:
-    'How Study Hub handles account, progress, and browser-local data.',
-  alternates: { canonical: '/privacy' },
-  robots: { index: true, follow: true },
+
+export async function generateMetadata(): Promise<Metadata> {
+  const app = authAppName(await authSurface())
+  return {
+    title: `Privacy Policy · ${app}`,
+    description: `How ${app} handles account, progress, recipe, and browser-local data.`,
+    alternates: { canonical: '/privacy' },
+    robots: { index: true, follow: true },
+  }
 }
 
 export default async function Page() {
-  await assertStudyHost()
+  await assertAuthHost()
+  const cooking = (await authSurface()) === 'cooking'
   return (
     <StudyGate
       title="Privacy Policy"
       intro={<p>Effective December 23, 2026.</p>}
       backHref="/"
+      backLabel={cooking ? 'Cooking' : 'Study'}
+      mergePrompt={!cooking}
     >
       <div className="study-privacy">
         <section>
           <h2>Overview</h2>
-          <p>
-            Study Hub is a study site for system design, data structures
-            and algorithms, and programming-language libraries. You can
-            browse and study without an account. An account is only needed
-            to save and sync progress across devices.
-          </p>
+          {cooking ? (
+            <p>
+              Cooking is a recipe site. You can browse recipes without an
+              account. An account (shared with Study Hub) is only needed
+              for the owner to add and edit recipes, and to save and sync
+              study progress on Study Hub.
+            </p>
+          ) : (
+            <p>
+              Study Hub is a study site for system design, data structures
+              and algorithms, and programming-language libraries. You can
+              browse and study without an account. An account is only needed
+              to save and sync progress across devices.
+            </p>
+          )}
           <p>
             Study Hub does not run advertising or third-party analytics,
             and does not sell personal data.
@@ -96,6 +112,17 @@ export default async function Page() {
             submissions can be stored in your history. Signed-out code can
             be run or checked subject to rate limits, but submission
             history is only saved for signed-in users.
+          </p>
+        </section>
+
+        <section>
+          <h2>Recipe data</h2>
+          <p>
+            Recipes on Cooking are public and stored in the same
+            Cloudflare D1 database as account and study data. Only the
+            owner account can create, edit, or delete recipes; browsing
+            recipes stores nothing about you. Recipe-editor drafts are
+            kept in your browser’s local storage until saved.
           </p>
         </section>
 

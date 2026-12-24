@@ -3,25 +3,33 @@ import Link from 'next/link'
 import { repoLink } from '@/data/paragraphs'
 import { ProfileIconLinks, NewEmail } from '@/data/infos'
 
-// Relative anchors stay on the served main domain; Study is host-derived.
-function sectionLinks(studyHref: string) {
+// Relative anchors stay on the served main domain; Study/Cooking
+// are host-derived.
+function sectionLinks(studyHref: string, cookingHref: string) {
   return [
     { label: 'About', href: '/#about' },
     { label: 'Experience', href: '/#experience' },
     { label: 'Projects', href: '/#projects' },
     { label: 'Study', href: studyHref },
+    { label: 'Cooking', href: cookingHref },
     { label: 'Contact', href: '/#contact' },
   ]
 }
 
-export default function SiteFooter({ studyHref }: { studyHref: string }) {
+export default function SiteFooter({
+  studyHref,
+  cookingHref,
+}: {
+  studyHref: string
+  cookingHref: string
+}) {
   return (
     <footer className="site-footer">
       <Link href="/" className="site-wordmark" aria-label="Home">
         ~/paulpan
       </Link>
       <nav className="site-links" aria-label="Footer">
-        {sectionLinks(studyHref).map((link) => (
+        {sectionLinks(studyHref, cookingHref).map((link) => (
           <Link key={link.href} href={link.href}>
             {link.label}
           </Link>
