@@ -12,6 +12,13 @@ import {
   QUIZ as LEADERSHIP_QUIZ,
   UNITS as LEADERSHIP_UNITS,
 } from '@/lib/study/leadership/content'
+import {
+  CARDS as GPU_CARDS,
+  PRACTICE as GPU_PRACTICE,
+  QUIZ as GPU_QUIZ,
+  UNITS as GPU_UNITS,
+  GPU_EXERCISES,
+} from '@/lib/study/gpu/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'
 
@@ -61,6 +68,11 @@ export function citationGroups(): CitationGroup[] {
     { name: 'leadership cards', items: items('leadership', 'card', LEADERSHIP_CARDS) },
     { name: 'leadership quiz', items: items('leadership', 'quiz', LEADERSHIP_QUIZ) },
     { name: 'leadership prompts', items: items('leadership', 'prompt', LEADERSHIP_PRACTICE) },
+    { name: 'gpu bullets', items: bullets('gpu', GPU_UNITS) },
+    { name: 'gpu cards', items: items('gpu', 'card', GPU_CARDS) },
+    { name: 'gpu quiz', items: items('gpu', 'quiz', GPU_QUIZ) },
+    { name: 'gpu exercises', items: items('gpu', 'exercise', GPU_EXERCISES) },
+    { name: 'gpu prompts', items: items('gpu', 'prompt', GPU_PRACTICE) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },
     { name: 'library quiz', items: items('library', 'quiz', LIBRARY_QUIZ) },
   ]

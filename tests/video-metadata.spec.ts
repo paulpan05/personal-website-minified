@@ -39,6 +39,7 @@ const FIXTURE: VideoMetadata = {
 	lectures: {
 		"system-design": {},
 		leadership: {},
+		gpu: {},
 		dsa: {
 			"complexity-amortized": { short: tier(535), deep: tier(890) },
 		},
@@ -114,7 +115,7 @@ test("sidecars fold into the aggregate under their key identity", () => {
 	const metadata: VideoMetadata = {
 		version: 1,
 		generatedAt: null,
-		lectures: { "system-design": {}, dsa: {}, leadership: {} },
+		lectures: { "system-design": {}, dsa: {}, leadership: {}, gpu: {} },
 		library: {},
 	};
 	const location = parseMetadataKey("lectures/dsa/hash-tables/metadata.json");

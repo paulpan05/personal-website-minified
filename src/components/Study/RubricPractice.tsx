@@ -1,7 +1,13 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
-import type { SectionContext } from '@/components/Study/StudySection'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import Link from 'next/link'
+import {
+  useSectionState,
+  type SectionContext,
+} from '@/components/Study/StudySection'
+import { practiceRoute } from '@/lib/study/sections'
+import { rubricForPrompt } from '@/lib/study/rubric-registry'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { rubricDraftKind } from '@/lib/study/draft-logic'
 import type { StudySection } from '@/lib/study/sections'
@@ -542,3 +548,123 @@ export function RubricAttemptView({
   )
 }
 
+
+/**
+ * Shared rubric prompt list (P3, Dec 24 2026), parameterized by
+ * section: prompts grouped by kind with caller-supplied group
+ * labels, trend/attempted markers from section state. System
+ * Design and Leadership render exactly their previous lists through
+ * this; mixed sections (GPU) compose it with the code list.
+ */
+export function RubricPromptList({
+  section,
+  prompts,
+  ctx,
+  groups,
+  heading,
+  intro,
+}: {
+  section: StudySection
+  prompts: PracticePrompt[]
+  ctx: SectionContext
+  groups: Array<{ kind: string; label: string }>
+  heading?: ReactNode
+  intro?: ReactNode
+}) {
+  return (
+    <section className="study-section">
+      {heading ?? (
+        <h2>Practice — {prompts.length} prompts, self-judged against rubrics</h2>
+      )}
+      {intro}
+      {groups.map(({ kind, label }) => (
+        <div key={kind} className="study-practice-group">
+          <h3>{label}</h3>
+          <ul className="study-practice-list">
+            {prompts
+              .filter((p) => p.kind === kind)
+              .map((p) => {
+                const trend = trendLabel(
+                  attemptTrend(
+                    ctx.state.rubricAttempts.filter((a) => a.prompt_id === p.id),
+                  ),
+                )
+                return (
+                  <li key={p.id} className="study-practice-item">
+                    <Link
+                      className="study-unit-link"
+                      href={practiceRoute(section, p.id)}
+                    >
+                      {p.title}
+                    </Link>{' '}
+                    ({p.difficulty})
+                    {trend
+                      ? ` · ${trend}`
+                      : ctx.state.practiceSessions.some(
+                            (s) => s.question_id === p.id,
+                          )
+                        ? ' · attempted'
+                        : ''}
+                  </li>
+                )
+              })}
+          </ul>
+        </div>
+      ))}
+    </section>
+  )
+}
+
+/** Standalone per-prompt page body (/<section>/practice/[promptId]). */
+export function RubricProblemPage({
+  section,
+  prompts,
+  promptId,
+  backHref,
+  backLabel = '← All prompts',
+}: {
+  section: StudySection
+  prompts: PracticePrompt[]
+  promptId: string
+  backHref: string
+  backLabel?: string
+}) {
+  const { ctx, error } = useSectionState(section)
+  const prompt = prompts.find((p) => p.id === promptId)
+  if (!prompt) return null
+  const at = prompts.indexOf(prompt)
+  const prev = prompts[at - 1]
+  const next = prompts[at + 1]
+  return (
+    <div className="study-study">
+      <nav className="study-problem-nav" aria-label="Problem navigation">
+        <Link href={backHref}>{backLabel}</Link>
+        <span>
+          {prev && (
+            <Link href={practiceRoute(section, prev.id)}>
+              ← {prev.title}
+            </Link>
+          )}{' '}
+          {next && (
+            <Link href={practiceRoute(section, next.id)}>
+              {next.title} →
+            </Link>
+          )}
+        </span>
+      </nav>
+      {error && !ctx ? (
+        <p role="alert" className="study-alert">Progress unavailable: {error}</p>
+      ) : !ctx ? (
+        <p className="study-loading">Loading your study progress…</p>
+      ) : (
+        <RubricAttemptView
+          key={prompt.id}
+          section={section}
+          prompt={prompt}
+          rubric={rubricForPrompt(section, prompt.id)}
+          ctx={ctx}
+        />
+      )}
+    </div>
+  )
+}

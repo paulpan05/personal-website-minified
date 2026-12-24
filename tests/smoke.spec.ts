@@ -20,6 +20,9 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/system-design/practice/pastebin",
 		"/leadership",
 		"/leadership/practice/design-doc-full",
+		"/gpu",
+		"/gpu/practice/gpu-ex-roofline-verdict",
+		"/gpu/practice/gpu-tensor-core-design",
 	]) {
 		await page.goto(route);
 		const overflow = await page.evaluate(
@@ -42,6 +45,9 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		["/system-design/practice/pastebin", "System Design Study"],
 		["/leadership", "Leadership Study"],
 		["/leadership/practice/design-doc-full", "Leadership Study"],
+		["/gpu", "GPU / CUDA Systems Study"],
+		["/gpu/practice/gpu-ex-roofline-verdict", "GPU / CUDA Systems Study"],
+		["/gpu/practice/gpu-tensor-core-design", "GPU / CUDA Systems Study"],
 	] as const) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(200);
@@ -52,6 +58,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		"/dsa/practice/no-such-exercise",
 		"/system-design/practice/no-such-prompt",
 		"/leadership/practice/no-such-prompt",
+		"/gpu/practice/no-such-item",
 	]) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(404);
@@ -59,7 +66,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 
 	const gone = await request.get(`${baseURL}/study`, { maxRedirects: 0 });
 	expect(gone.status()).toBe(404);
-	for (const route of ["/system-design", "/dsa", "/leadership", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
+	for (const route of ["/system-design", "/dsa", "/leadership", "/gpu", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
 		const main = await request.get(`http://127.0.0.1:3100${route}`, {
 			headers: { host: "paulpan.net" },
 			maxRedirects: 0,

@@ -1,0 +1,328 @@
+'use client'
+
+import { useState } from 'react'
+import StudySection, {
+  type SectionContext,
+} from '@/components/Study/StudySection'
+import { CodeExerciseList, CodeProblemPage } from '@/components/Study/CodePractice'
+import {
+  RubricProblemPage,
+  RubricPromptList,
+} from '@/components/Study/RubricPractice'
+import { validateEstimatorInput } from '@/lib/study/polish-logic'
+import {
+  CARDS,
+  GPU_EXERCISES,
+  GPU_SOURCES,
+  PRACTICE,
+  QUIZ,
+  UNITS,
+} from '@/lib/study/gpu/content'
+import { nextGpuPractice } from '@/lib/study/gpu/next-practice'
+
+const SECTION = 'gpu' as const
+
+export default function GpuSection() {
+  return (
+    <StudySection
+      section={SECTION}
+      units={UNITS}
+      cards={CARDS}
+      quiz={QUIZ}
+      learnIntro={
+        <>
+          <p>
+            GPU architecture and CUDA systems for engineers with general
+            programming fluency and basic computer architecture (caches,
+            memory hierarchy). GPU-1 is the basics entry; later units name
+            their prerequisites in the assigned reading. Assigned reading
+            is vetted only: PMPP 4th edition, the Roofline and
+            FlashAttention papers, Narayanan et al. (SC 2021), and NVIDIA
+            official documentation version-pinned (CUDA 12.8.0, NCCL
+            2.28.9).
+          </p>
+          <p>
+            This section ships {UNITS.length} units ({CARDS.length} cards,{' '}
+            {QUIZ.length} quiz questions, {GPU_EXERCISES.length} judged
+            exercises, {PRACTICE.length} rubric prompts). Counts are
+            derived from the content, and assessment follows coverage, not
+            a quota. Per-generation specifications are fast-staling and
+            live only in the dated Reference appendix.
+          </p>
+          <p>
+            The judge has no GPU: judged practice is deterministic
+            CPU-side surrogates (roofline/occupancy arithmetic, index and
+            transaction counting, online softmax, collective cost
+            models), and design/diagnosis units are rubric-judged. Real
+            kernel writing is unjudged local lab on your own GPU.
+          </p>
+        </>
+      }
+      todayPracticeNote="Work practice in unit order: judged surrogates for the calculation/implementation units, rubric design/diagnosis for tensor cores, streams/graphs, and topology/profiling."
+      nextPractice={(state) => nextGpuPractice(state)}
+      practiceTab={{
+        id: 'practice',
+        label: 'Practice',
+        render: (ctx) => <Practice ctx={ctx} />,
+      }}
+      extraTabs={[
+        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+      ]}
+      footerNote="Exercises and rubrics are original problems traceable to the cited vetted sources; scenario figures are hypothetical exercise assumptions. NVIDIA documentation is version-pinned (CUDA 12.8.0, NCCL 2.28.9); per-generation specifications in the Reference appendix are dated Dec 24, 2026 and will stale."
+    />
+  )
+}
+
+function Practice({ ctx }: { ctx: SectionContext }) {
+  return (
+    <section className="study-section">
+      <h2>
+        Practice — {GPU_EXERCISES.length} judged exercises +{' '}
+        {PRACTICE.length} rubric prompts
+      </h2>
+      <p>
+        Mixed practice, interleaved by unit in the Today queue. Judged
+        exercises are CPU-side surrogates (the judge has no GPU) with
+        exact fixed-decimal output where numeric; rubric prompts judge
+        design and diagnosis decisions, never spec recall.
+      </p>
+      <CodeExerciseList
+        section={SECTION}
+        units={UNITS}
+        exercises={GPU_EXERCISES}
+        ctx={ctx}
+        heading={(solved) => (
+          <h3>
+            Judged exercises — {GPU_EXERCISES.length} ({solved} accepted)
+          </h3>
+        )}
+        intro={
+          <p>
+            Original stdin/stdout surrogate problems. Submit a whole
+            program; hidden tests run in the isolated judge container.
+            Numeric answers use the exact fixed-decimal format each
+            statement specifies.
+          </p>
+        }
+      />
+      <RubricPromptList
+        section={SECTION}
+        prompts={PRACTICE}
+        ctx={ctx}
+        groups={[
+          { kind: 'design', label: 'Design judgment' },
+          { kind: 'diagnosis', label: 'Profile diagnosis' },
+        ]}
+        heading={
+          <h3>
+            Rubric prompts — {PRACTICE.length}, self-judged against rubrics
+          </h3>
+        }
+        intro={
+          <p>
+            Write the design/diagnosis in its structured sections, reveal
+            the rubric and self-judge, then compare with the model answer.
+            A different decision scores full marks when the reasoning
+            meets the criterion.
+          </p>
+        }
+      />
+    </section>
+  )
+}
+
+/** Standalone practice page body (/gpu/practice/[itemId]): dispatches by kind. */
+export function GpuProblem({ itemId }: { itemId: string }) {
+  if (GPU_EXERCISES.some((e) => e.id === itemId)) {
+    return (
+      <CodeProblemPage
+        section={SECTION}
+        exercises={GPU_EXERCISES}
+        exerciseId={itemId}
+        backHref="/gpu?tab=practice"
+        backLabel="← All practice"
+      />
+    )
+  }
+  return (
+    <RubricProblemPage
+      section={SECTION}
+      prompts={PRACTICE}
+      promptId={itemId}
+      backHref="/gpu?tab=practice"
+      backLabel="← All practice"
+    />
+  )
+}
+
+function useFields(defs: Array<[string, string]>) {
+  const [values, setValues] = useState<string[]>(defs.map(([, v]) => v))
+  const fields = defs.map(([label], i) => ({
+    label,
+    value: values[i],
+    set: (next: string) =>
+      setValues((prev) => prev.map((v, j) => (j === i ? next : v))),
+  }))
+  const validated = fields.map((f) => validateEstimatorInput(f.value, f.label))
+  const errors = validated.flatMap((v) => (v.ok ? [] : [v.error]))
+  const nums = validated.map((v) => (v.ok ? v.value : 0))
+  return { fields, errors, nums }
+}
+
+function FieldInputs({
+  fields,
+  errors,
+}: {
+  fields: Array<{ label: string; value: string; set: (v: string) => void }>
+  errors: string[]
+}) {
+  return (
+    <>
+      <div className="study-estimator">
+        {fields.map((f) => (
+          <label key={f.label}>
+            {f.label}{' '}
+            <input
+              inputMode="decimal"
+              value={f.value}
+              onChange={(e) => f.set(e.target.value)}
+            />
+          </label>
+        ))}
+      </div>
+      {errors.length > 0 && (
+        <ul className="study-inline-error" role="alert">
+          {errors.map((error) => (
+            <li key={error}>{error}</li>
+          ))}
+        </ul>
+      )}
+    </>
+  )
+}
+
+function Reference() {
+  const roof = useFields([
+    ['Peak TFLOPS (named precision, dense)', '989'],
+    ['HBM bandwidth GB/s', '3350'],
+    ['Arithmetic intensity FLOP/byte', '10'],
+  ])
+  const [peak, bw, ai] = roof.nums
+  const ridge = bw > 0 ? (peak * 1000) / bw : 0
+  const bound = Math.min(peak, (ai * bw) / 1000)
+
+  const occ = useFields([
+    ['Threads per block', '256'],
+    ['Registers per thread', '64'],
+    ['Shared memory per block KB', '48'],
+    ['Max threads per SM', '2048'],
+    ['Max blocks per SM', '32'],
+    ['Registers per SM', '65536'],
+    ['Shared memory per SM KB', '228'],
+    ['Max warps per SM', '64'],
+  ])
+  const [tpb, rpt, spb, mt, mb, rsm, ssm, mwarp] = occ.nums
+  const byThreads = tpb > 0 ? Math.floor(mt / tpb) : 0
+  const byRegs = rpt > 0 && tpb > 0 ? Math.floor(rsm / (rpt * tpb)) : Infinity
+  const byShared = spb > 0 ? Math.floor(ssm / spb) : Infinity
+  const occLimits: Array<[string, number]> = [
+    ['registers', byRegs],
+    ['shared', byShared],
+    ['threads', byThreads],
+    ['blocks', mb],
+  ]
+  const blocks = Math.min(...occLimits.map(([, v]) => v))
+  const limiter = occLimits.find(([, v]) => v === blocks)?.[0]
+  const warps = blocks * Math.ceil(tpb / 32)
+  const occPct = mwarp > 0 ? (warps / mwarp) * 100 : 0
+
+  return (
+    <section className="study-section study-reference">
+      <h2>Reference — calculators & dated specifications appendix</h2>
+      <p>
+        Calculators implement the unit models exactly (roofline bound;
+        simplified occupancy without allocation-granularity rounding).
+        Inputs are your assumptions; defaults are H100-class figures
+        from the dated appendix below.
+      </p>
+
+      <h3>Roofline calculator</h3>
+      <FieldInputs fields={roof.fields} errors={roof.errors} />
+      {roof.errors.length === 0 && (
+        <ul className="study-estimator-results">
+          <li>Ridge point: {ridge.toFixed(2)} FLOP/byte</li>
+          <li>
+            Bound: {bound.toFixed(3)} TFLOPS —{' '}
+            {bound < peak ? 'memory-bound' : 'compute-bound'}
+          </li>
+        </ul>
+      )}
+
+      <h3>Occupancy calculator (simplified model)</h3>
+      <FieldInputs fields={occ.fields} errors={occ.errors} />
+      {occ.errors.length === 0 && (
+        <ul className="study-estimator-results">
+          <li>
+            Resident blocks/SM: {blocks} (limiter: {limiter})
+          </li>
+          <li>
+            Active warps: {warps} · occupancy {occPct.toFixed(2)}%
+          </li>
+          <li>
+            Occupancy is latency-hiding capacity, not speed — see GPU-4
+            before tuning toward 100%.
+          </li>
+        </ul>
+      )}
+
+      <h3>Dated specifications appendix — as of Dec 24, 2026</h3>
+      <p>
+        Per-generation figures stale quickly; this appendix is the only
+        place they live, and it is dated. Dense tensor figures (halve
+        vendor sparsity headlines). Verify against current official
+        datasheets before sizing real work.
+      </p>
+      <div className="study-lib-table-wrap">
+        <table className="study-lib-table">
+          <thead>
+            <tr>
+              <th>Specification</th>
+              <th>A100 SXM 80GB (Ampere)</th>
+              <th>H100 SXM 80GB (Hopper)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>SMs</td><td>108</td><td>132</td></tr>
+            <tr><td>FP64 / FP32 TFLOPS</td><td>9.7 / 19.5</td><td>34 / 67</td></tr>
+            <tr><td>TF32 tensor TFLOPS (dense)</td><td>156</td><td>494</td></tr>
+            <tr><td>FP16/BF16 tensor TFLOPS (dense)</td><td>312</td><td>989</td></tr>
+            <tr><td>FP8 tensor TFLOPS (dense)</td><td>—</td><td>1,979</td></tr>
+            <tr><td>HBM capacity / bandwidth</td><td>80 GB HBM2e / 2,039 GB/s</td><td>80 GB HBM3 / 3.35 TB/s</td></tr>
+            <tr><td>L2 cache</td><td>40 MB</td><td>50 MB</td></tr>
+            <tr><td>Shared memory per SM (max)</td><td>164 KB</td><td>228 KB</td></tr>
+            <tr><td>NVLink per GPU</td><td>600 GB/s</td><td>900 GB/s</td></tr>
+            <tr><td>Host link</td><td>PCIe Gen4</td><td>PCIe Gen5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Ridge points from these figures (dense FP16): A100 ≈ 153
+        FLOP/byte, H100 ≈ 295 FLOP/byte — most streaming kernels sit far
+        left of either ridge.
+      </p>
+      <h3>Appendix sources</h3>
+      <ul>
+        {[GPU_SOURCES.a100, GPU_SOURCES.h100, GPU_SOURCES.hopperTuning].map(
+          (source) => (
+            <li key={source.url}>
+              <a href={source.url} target="_blank" rel="noreferrer">
+                {source.title}
+              </a>{' '}
+              ({source.kind})
+            </li>
+          ),
+        )}
+      </ul>
+    </section>
+  )
+}
