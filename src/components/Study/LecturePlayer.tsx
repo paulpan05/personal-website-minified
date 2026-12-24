@@ -142,6 +142,7 @@ export function LecturePlayer({
   return (
     <div className="study-lecture-player">
       <div className="study-lecture-controls">
+        {tiers.length > 1 ? (
         <div className="study-lecture-tiers" role="group" aria-label="Lecture tier">
           {tiers.map((t) => (
             <button
@@ -161,6 +162,12 @@ export function LecturePlayer({
             </button>
           ))}
         </div>
+        ) : (
+          <span className="study-lecture-duration">
+            {formatLectureTime(info.durationSec)}
+            {progress.completed ? ' · watched ✓' : ''}
+          </span>
+        )}
         <label className="study-lecture-speed">
           Speed{' '}
           <select

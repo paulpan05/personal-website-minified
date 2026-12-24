@@ -312,7 +312,7 @@ export default function StudyHub() {
       </div>
       <p className="study-callout">
         ◐ Lecture videos accompany units and library families where
-        uploaded — short, deep-dive, or both, depending on the unit.
+        uploaded.
         Signed out, progress stays in this browser; sign in to sync it to your account.
       </p>
     </div>
