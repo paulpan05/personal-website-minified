@@ -753,20 +753,18 @@
   }
 
   // ---- Study hub ----
+  // Column count derives from card count and available width, never a
+  // hardcoded number of sections: new registry entries flow in.
   .study-hub-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
     gap: 1rem;
     margin-top: 1.5rem;
   }
 
-  @media (max-width: 720px) {
-    .study-hub-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
   .study-hub-card {
+    display: flex;
+    flex-direction: column;
     background-color: $surface;
     border: 1px solid $border;
     border-radius: $radius;
@@ -775,6 +773,11 @@
     h2 {
       margin-top: 0;
     }
+  }
+
+  .study-hub-card > p:last-child {
+    margin-top: auto;
+    padding-top: 0.75rem;
   }
 
   .study-hub-open {

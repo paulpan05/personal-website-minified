@@ -76,7 +76,7 @@ export const SECTION_REGISTRY = [
     lectureSectionId: 'leadership',
     navGroup: 'Engineering',
     blurb:
-      'Senior scope and project leadership from vetted practitioner sources (experience reports, not controlled evidence), with Normal and Accelerated plans, flashcards, quiz, and artifact practice self-judged against rubrics. Pilot unit first; short lectures only.',
+      'Senior scope and project leadership from vetted practitioner sources (experience reports, not controlled evidence), with Normal and Accelerated plans, flashcards, quiz, and artifact practice self-judged against rubrics. Short lectures accompany every unit.',
   },
 ] as const satisfies readonly StudySectionDef[]
 

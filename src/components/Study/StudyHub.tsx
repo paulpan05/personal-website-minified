@@ -298,8 +298,6 @@ export default function StudyHub() {
             results[section.id] ?? { summary: null, error: null },
           ),
         )}
-      </div>
-      <div className="study-hub-grid">
         <article className="study-hub-card">
           <h2>
             <Link href={LIBRARY_DEF.route}>{LIBRARY_DEF.label}</Link>
