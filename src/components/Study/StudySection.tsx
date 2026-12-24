@@ -26,6 +26,7 @@ import {
   applyLocalAction,
   loadLocalState,
 } from '@/lib/study/local-state'
+import { settingsPrefix as settingsPrefixFor } from '@/lib/study/sections'
 import type {
   Flashcard,
   QuizQuestion,
@@ -102,8 +103,6 @@ export interface StudySectionProps {
   units: StudyUnit[]
   cards: Flashcard[]
   quiz: QuizQuestion[]
-  /** Settings key prefix: 'system-design.' or 'dsa.'. */
-  settingsPrefix: string
   learnIntro: ReactNode
   todayPracticeNote: string
   practiceTab: ExtraTab
@@ -114,7 +113,8 @@ export interface StudySectionProps {
 }
 
 export default function StudySection(props: StudySectionProps) {
-  const { section, units, cards, quiz, settingsPrefix } = props
+  const { section, units, cards, quiz } = props
+  const settingsPrefix = settingsPrefixFor(section)
   const tabs: ExtraTab[] = [
     { id: 'today', label: 'Today', render: () => null },
     { id: 'learn', label: 'Learn', render: () => null },
@@ -770,9 +770,8 @@ function UnitDetail({
           <p className="study-video-empty">◐ Loading lecture videos…</p>
         ) : (
           <p className="study-video-empty">
-            ◐ Generated narrated lectures (short + deep-dive) for this unit
-            are not uploaded yet. The assigned reading below is the spine
-            until then.
+            ◐ Lecture video for this unit is not uploaded yet. The
+            assigned reading below is the spine until then.
           </p>
         )}
       </div>

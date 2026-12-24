@@ -7,6 +7,7 @@ import HighlightedProjects from '@/components/HighlightedProjects/HighlightedPro
 import StudyGate from '@/components/Study/StudyGate'
 import StudyHub from '@/components/Study/StudyHub'
 import { isStudyHost } from '@/lib/study/hosts'
+import { NAV_ENTRIES } from '@/lib/study/sections'
 
 export const dynamic = 'force-dynamic'
 
@@ -15,8 +16,9 @@ export async function generateMetadata(): Promise<Metadata> {
   if (isStudyHost(host.split(':')[0])) {
     return {
       title: 'Study Hub',
-      description:
-        'Study hub: system design, data structures & algorithms, and language library.',
+      description: `Study hub: ${NAV_ENTRIES.map((entry) =>
+        entry.label.toLowerCase(),
+      ).join(', ')}.`, 
       robots: { index: false, follow: false },
     }
   }
@@ -35,10 +37,9 @@ export default async function Home() {
         title="Study"
         intro={
           <p>
-            Vetted-source study sections: judged coding practice,
-            self-judged design practice, and per-language library
-            reference. Everything is open to browse — sign in only to
-            save and sync progress.
+            Vetted-source study sections with plans, flashcards, quiz,
+            and practice. Everything is open to browse — sign in only
+            to save and sync progress.
           </p>
         }
       >

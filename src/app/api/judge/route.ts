@@ -2,13 +2,19 @@ import { getCloudflareContext } from '@opennextjs/cloudflare'
 import { resolveOptionalStudyUser } from '@/lib/study/identity'
 import { getDb, str, touchActivity } from '@/lib/study/state-handler'
 import { isJudgeLanguage, type JudgeVerdict } from '@/lib/study/types'
-import { DSA_EXERCISES_SERVER } from '@/lib/dsa/exercises-server'
+import { resolveExercise } from '@/lib/study/exercise-registry'
+import { isStudySection, type StudySection } from '@/lib/study/sections'
+import {
+  hasSectionColumn,
+  LEGACY_SUBMISSION_SECTION,
+} from '@/lib/study/attempt-sections'
 import { studyApiHostBlock } from '@/lib/study/host-guard'
 
 export const dynamic = 'force-dynamic'
 
 /**
- * DSA code judge API. Practice is public: run/check/submit work
+ * Code judge API (any registered section with 'code' practice;
+ * DSA today). Practice is public: run/check/submit work
  * signed-out under a stricter per-IP quota; submissions are stored
  * only for signed-in users. Hidden tests
  * live server-side (src/lib/dsa/exercises-server.ts) and are sent only
@@ -16,11 +22,13 @@ export const dynamic = 'force-dynamic'
  * client, except the single first-failing wrong-answer test the judge
  * discloses for debugging (accepted tradeoff, see docs).
  *
- * POST { mode, exerciseId, language, source, stdin? }
+ * POST { mode, exerciseId, section?, language, source, stdin? }
+ * Exercises resolve across registered sections; `section`
+ * disambiguates ids that exist in more than one section.
  *   mode "submit" (default): hidden tests, submission stored per user.
  *   mode "run": sample/custom stdin, stdout/stderr returned, NOT stored.
  *   mode "check": compile-only diagnostics, NOT stored.
- * GET ?exerciseId= -> reference solutions (public reveal).
+ * GET ?exerciseId=[&section=] -> reference solutions (public reveal).
  * Without the JUDGE binding (local next dev/start): 503, explicit.
  *
  * Rollout compatibility: an old (contract v1) judge rejects run/check
@@ -120,13 +128,29 @@ async function judgeQuotaExceeded(
 export async function GET(request: Request): Promise<Response> {
   const block = studyApiHostBlock(request)
   if (block) return block
-  const exerciseId = new URL(request.url).searchParams.get('exerciseId') ?? ''
-  const exercise = DSA_EXERCISES_SERVER.find((e) => e.id === exerciseId)
-  if (!exercise) {
+  const params = new URL(request.url).searchParams
+  const exerciseId = params.get('exerciseId') ?? ''
+  const sectionParam = params.get('section')
+  if (sectionParam !== null && !isStudySection(sectionParam)) {
+    return Response.json({ error: 'unknown section' }, { status: 400 })
+  }
+  const resolved = resolveExercise(
+    exerciseId,
+    isStudySection(sectionParam) ? sectionParam : undefined,
+  )
+  if (resolved === 'ambiguous') {
+    return Response.json(
+      { error: 'exercise id exists in multiple sections; pass section' },
+      { status: 400 },
+    )
+  }
+  if (!resolved) {
     return Response.json({ error: 'unknown exercise' }, { status: 404 })
   }
+  const { section, exercise } = resolved
   return Response.json({
     exerciseId,
+    section,
     referencePython: exercise.referencePython,
     referenceCpp: exercise.referenceCpp,
     complexityNote: exercise.complexityNote,
@@ -144,6 +168,7 @@ export async function POST(request: Request): Promise<Response> {
   let body: {
     mode?: unknown
     exerciseId?: unknown
+    section?: unknown
     language?: unknown
     source?: unknown
     stdin?: unknown
@@ -159,10 +184,24 @@ export async function POST(request: Request): Promise<Response> {
     return Response.json({ error: 'unknown mode' }, { status: 400 })
   }
   const exerciseId = str(body.exerciseId, 200)
-  const exercise = DSA_EXERCISES_SERVER.find((e) => e.id === exerciseId)
-  if (!exercise) {
+  if (body.section !== undefined && !isStudySection(body.section)) {
+    return Response.json({ error: 'unknown section' }, { status: 400 })
+  }
+  const resolved = resolveExercise(
+    exerciseId,
+    isStudySection(body.section) ? body.section : undefined,
+  )
+  if (resolved === 'ambiguous') {
+    return Response.json(
+      { error: 'exercise id exists in multiple sections; pass section' },
+      { status: 400 },
+    )
+  }
+  if (!resolved) {
     return Response.json({ error: 'unknown exercise' }, { status: 404 })
   }
+  const section: StudySection = resolved.section
+  const exercise = resolved.exercise
   if (!isJudgeLanguage(body.language)) {
     return Response.json({ error: 'unknown language' }, { status: 400 })
   }
@@ -276,6 +315,7 @@ export async function POST(request: Request): Promise<Response> {
   if (mode === 'run') {
     return Response.json({
       mode,
+      section,
       status: result.status ?? 'judge-error',
       stdout: result.stdout ?? '',
       stderr: result.stderr ?? '',
@@ -290,6 +330,7 @@ export async function POST(request: Request): Promise<Response> {
   if (mode === 'check') {
     return Response.json({
       mode,
+      section,
       ok: result.ok === true,
       compileOutput: result.compileOutput ?? '',
       runtimeMs: Math.max(0, Math.round(result.totalRuntimeMs ?? 0)),
@@ -310,6 +351,7 @@ export async function POST(request: Request): Promise<Response> {
     // Signed-out submit: judged, but no history is saved.
     return Response.json({
       mode,
+      section,
       verdict: result.verdict,
       testsPassed,
       testsTotal: exercise.tests.length,
@@ -320,16 +362,46 @@ export async function POST(request: Request): Promise<Response> {
       saved: false,
     })
   }
+  // Pre-0011 judge_submissions has no section column and every row
+  // is the legacy section's: a non-legacy submission is judged but
+  // not stored (storing it would attribute it to the legacy
+  // section) until migration 0011 lands.
+  if (
+    section !== LEGACY_SUBMISSION_SECTION &&
+    !(await hasSectionColumn(db, 'judge_submissions'))
+  ) {
+    return Response.json({
+      mode,
+      section,
+      verdict: result.verdict,
+      testsPassed,
+      testsTotal: exercise.tests.length,
+      runtimeMs,
+      compileOutput: result.compileOutput,
+      results,
+      firstFailure: result.firstFailure ?? null,
+      saved: false,
+      saveNote:
+        'Judged, but not saved: migration 0011 must be applied before this section can store submissions.',
+    })
+  }
   try {
+    const scoped = await hasSectionColumn(db, 'judge_submissions')
     await db
       .prepare(
-        `INSERT INTO judge_submissions
-           (user_id, exercise_id, language, source, verdict, tests_passed,
-            tests_total, runtime_ms, detail, created_at)
-         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)`,
+        scoped
+          ? `INSERT INTO judge_submissions
+               (user_id, section, exercise_id, language, source, verdict,
+                tests_passed, tests_total, runtime_ms, detail, created_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)`
+          : `INSERT INTO judge_submissions
+               (user_id, exercise_id, language, source, verdict, tests_passed,
+                tests_total, runtime_ms, detail, created_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)`,
       )
       .bind(
         user.userId,
+        ...(scoped ? [section] : []),
         exerciseId,
         language,
         source,
@@ -362,6 +434,7 @@ export async function POST(request: Request): Promise<Response> {
 
   return Response.json({
     mode,
+    section,
     verdict: result.verdict,
     testsPassed,
     testsTotal: exercise.tests.length,
@@ -369,5 +442,6 @@ export async function POST(request: Request): Promise<Response> {
     compileOutput: result.compileOutput,
     results,
     firstFailure: result.firstFailure ?? null,
+    saved: true,
   })
 }

@@ -1,5 +1,5 @@
 // Study hub host routing. The hub is served natively at the root of
-// its subdomains (hub /, /system-design, /dsa, /library, /api/*);
+// its subdomains (hub /, section routes from the registry, /api/*);
 // main hosts 404 those paths via the host guard. Both subdomains
 // serve it identically; study.paulpan.net is canonical.
 export const STUDY_HOSTS = ["study.paulpan.net", "study.panpaul.com"] as const;

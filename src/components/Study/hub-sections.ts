@@ -1,0 +1,55 @@
+import { CARDS, PRACTICE, UNITS as SYSTEM_DESIGN_UNITS } from '@/lib/study/system-design/content'
+import { DSA_EXERCISES, DSA_FLASHCARDS, DSA_UNITS } from '@/lib/dsa/content'
+import type { StudySection } from '@/lib/study/sections'
+
+/**
+ * Per-section content wiring for the hub: unit/card totals, the
+ * practice detail line, and draft continue-target titles.
+ * Record<StudySection, …> so adding a registry section fails
+ * compilation until its hub wiring exists; StudyHub itself stays
+ * registry-driven with no per-section branches.
+ */
+export interface HubSectionContent {
+  unitCount: number
+  cardCount: number
+  /** Detail line from the section state payload (or local state). */
+  detail: (body: Record<string, unknown>) => string
+  /** Practice item title for draft continue targets, by practice kind. */
+  practiceTitle: Partial<
+    Record<'rubric' | 'code', (itemId: string) => string | undefined>
+  >
+}
+
+export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
+  'system-design': {
+    unitCount: SYSTEM_DESIGN_UNITS.length,
+    cardCount: CARDS.length,
+    detail: (body) => {
+      const attempts = (body.rubricAttempts as unknown[]) ?? []
+      return attempts.length
+        ? `${attempts.length} self-judged rubric attempt${attempts.length === 1 ? '' : 's'}`
+        : 'No rubric attempts yet'
+    },
+    practiceTitle: {
+      rubric: (id) => PRACTICE.find((p) => p.id === id)?.title,
+    },
+  },
+  dsa: {
+    unitCount: DSA_UNITS.length,
+    cardCount: DSA_FLASHCARDS.length,
+    detail: (body) => {
+      const subs =
+        (body.submissions as Array<{
+          verdict: string
+          exercise_id: string
+        }>) ?? []
+      const solved = new Set(
+        subs.filter((s) => s.verdict === 'accepted').map((s) => s.exercise_id),
+      )
+      return `${solved.size}/${DSA_EXERCISES.length} exercises accepted`
+    },
+    practiceTitle: {
+      code: (id) => DSA_EXERCISES.find((e) => e.id === id)?.title,
+    },
+  },
+}

@@ -1,5 +1,11 @@
 import { resolveStudyUser } from '@/lib/study/identity'
 import { getDb, unavailable } from '@/lib/study/state-handler'
+import { isStudySection, type StudySection } from '@/lib/study/sections'
+import {
+  hasSectionColumn,
+  LEGACY_RUBRIC_SECTION,
+  LEGACY_SUBMISSION_SECTION,
+} from '@/lib/study/attempt-sections'
 import {
   parseCheckedCriteria,
   parseHistoryId,
@@ -9,11 +15,14 @@ import {
 
 /**
  * Single-item history detail (fix PR 3): GET
- * /api/history?type=submission|rubric&id=N returns that row's
- * stored source/answers. Identity-scoped in the WHERE clause — a row
- * belonging to another user is indistinguishable from a missing row
- * (404 either way). The section state payload stays metadata-only;
- * heavy fields load only when a history item is opened.
+ * /api/history?type=submission|rubric&id=N[&section=<section>]
+ * returns that row's stored source/answers. Identity-scoped in the
+ * WHERE clause — a row belonging to another user (or, when a
+ * section is given, to another section) is indistinguishable from
+ * a missing row (404 either way). The section state payload stays
+ * metadata-only; heavy fields load only when a history item is
+ * opened. Section scoping uses migration 0011's column when
+ * present; pre-0011 rows belong to the legacy section for the type.
  */
 
 const SOURCE_CAP = 65536
@@ -29,17 +38,35 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
     const params = new URL(request.url).searchParams
     const type = params.get('type')
     const id = parseHistoryId(params.get('id'))
-    if ((type !== 'submission' && type !== 'rubric') || id === null) {
+    const sectionParam = params.get('section')
+    if (
+      (type !== 'submission' && type !== 'rubric') ||
+      id === null ||
+      (sectionParam !== null && !isStudySection(sectionParam))
+    ) {
       return Response.json({ error: 'unknown history item' }, { status: 400 })
     }
+    const section: StudySection | null = isStudySection(sectionParam)
+      ? sectionParam
+      : null
     if (type === 'submission') {
+      const scoped = await hasSectionColumn(db, 'judge_submissions')
+      if (!scoped && section !== null && section !== LEGACY_SUBMISSION_SECTION) {
+        return Response.json({ error: 'not found' }, { status: 404 })
+      }
       const row = await db
         .prepare(
-          `SELECT id, exercise_id, language, source, verdict, tests_passed,
+          `SELECT id, ${scoped ? 'section,' : ''} exercise_id, language, source, verdict, tests_passed,
                   tests_total, runtime_ms, detail, created_at
-           FROM judge_submissions WHERE id = ?1 AND user_id = ?2`,
+           FROM judge_submissions WHERE id = ?1 AND user_id = ?2${
+             scoped && section ? ' AND section = ?3' : ''
+           }`,
         )
-        .bind(id, user.userId)
+        .bind(
+          ...(scoped && section
+            ? [id, user.userId, section]
+            : [id, user.userId]),
+        )
         .first<Record<string, unknown>>()
       if (!row) {
         return Response.json({ error: 'not found' }, { status: 404 })
@@ -49,6 +76,10 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
         type,
         submission: {
           id: row.id,
+          section:
+            typeof row.section === 'string'
+              ? row.section
+              : LEGACY_SUBMISSION_SECTION,
           exercise_id: row.exercise_id,
           language: row.language,
           source: source.slice(0, SOURCE_CAP),
@@ -64,13 +95,21 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
         },
       })
     }
+    const scoped = await hasSectionColumn(db, 'study_rubric_attempts')
+    if (!scoped && section !== null && section !== LEGACY_RUBRIC_SECTION) {
+      return Response.json({ error: 'not found' }, { status: 404 })
+    }
     const row = await db
       .prepare(
-        `SELECT id, prompt_id, answers, checked_criteria, score,
+        `SELECT id, ${scoped ? 'section,' : ''} prompt_id, answers, checked_criteria, score,
                 total_points, duration_sec, created_at
-         FROM study_rubric_attempts WHERE id = ?1 AND user_id = ?2`,
+         FROM study_rubric_attempts WHERE id = ?1 AND user_id = ?2${
+           scoped && section ? ' AND section = ?3' : ''
+         }`,
       )
-      .bind(id, user.userId)
+      .bind(
+        ...(scoped && section ? [id, user.userId, section] : [id, user.userId]),
+      )
       .first<Record<string, unknown>>()
     if (!row) {
       return Response.json({ error: 'not found' }, { status: 404 })
@@ -79,6 +118,8 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
       type,
       attempt: {
         id: row.id,
+        section:
+          typeof row.section === 'string' ? row.section : LEGACY_RUBRIC_SECTION,
         prompt_id: row.prompt_id,
         answers: parseRubricAnswers(
           typeof row.answers === 'string' ? row.answers : '',

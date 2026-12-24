@@ -1,19 +1,29 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
 import { resolveStudyUser } from '@/lib/study/identity'
 import {
+  ASSESSMENT_SECTIONS,
   isAssessmentSection,
+  isStudySection,
+  sectionDef,
   type AssessmentSection,
-} from '@/lib/study/types'
-import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
+} from '@/lib/study/sections'
+import { rubricForPrompt } from '@/lib/study/rubric-registry'
+import { scoreRubric } from '@/lib/study/rubric-logic'
+import {
+  hasSectionColumn,
+  LEGACY_RUBRIC_SECTION,
+  LEGACY_SUBMISSION_SECTION,
+} from '@/lib/study/attempt-sections'
 
 /**
- * Section-scoped study state for the /study hub.
- * GET ?section=system-design|dsa returns that section's progress plus
- * shared settings/activity; POST applies one action for a section.
- * Auth/identity: resolveStudyUser — every query is scoped to that
- * user_id and a validated section; the client never sends a user id.
- * Settings keys are section-prefixed ('system-design.*', 'dsa.*');
- * 'dsa.*' keys to DSA (migration 0007 notes). Activity/streak shared.
+ * Section-scoped study state for the Study Hub.
+ * GET ?section=<registered section>|library returns that section's
+ * progress plus shared settings/activity; POST applies one action
+ * for a section. Auth/identity: resolveStudyUser — every query is
+ * scoped to that user_id and a validated section; the client never
+ * sends a user id. Settings keys are `<section>.*`-prefixed.
+ * Activity/streak shared. Attempt tables are section-scoped since
+ * migration 0011, with a pre-0011 fallback (attempt-sections.ts).
  * Without a database binding: 503 + explicit error (repo convention).
  */
 
@@ -55,6 +65,126 @@ function dbError(): Response {
     },
     { status: 503 },
   )
+}
+
+/**
+ * Judge submissions for one section. Post-0011: section-scoped.
+ * Pre-0011: all rows are the legacy section's, so only it reads
+ * them (unscoped) and other sections read empty.
+ */
+async function submissionsForSection(
+  db: D1Database,
+  uid: string,
+  section: AssessmentSection,
+): Promise<{ results: unknown[] }> {
+  if (!isStudySection(section)) return { results: [] }
+  if (!sectionDef(section).practiceKinds.includes('code')) {
+    return { results: [] }
+  }
+  if (await hasSectionColumn(db, 'judge_submissions')) {
+    return db
+      .prepare(
+        `SELECT id, exercise_id, language, verdict, tests_passed,
+                tests_total, runtime_ms, created_at
+         FROM judge_submissions WHERE user_id = ?1 AND section = ?2
+         ORDER BY id DESC LIMIT 50`,
+      )
+      .bind(uid, section)
+      .all()
+  }
+  if (section !== LEGACY_SUBMISSION_SECTION) return { results: [] }
+  return db
+    .prepare(
+      `SELECT id, exercise_id, language, verdict, tests_passed,
+              tests_total, runtime_ms, created_at
+       FROM judge_submissions WHERE user_id = ?1
+       ORDER BY id DESC LIMIT 50`,
+    )
+    .bind(uid)
+    .all()
+}
+
+/** Rubric attempts for one section; same 0011 fallback as above. */
+async function rubricAttemptsForSection(
+  db: D1Database,
+  uid: string,
+  section: AssessmentSection,
+): Promise<{ results: unknown[] }> {
+  if (!isStudySection(section)) return { results: [] }
+  if (!sectionDef(section).practiceKinds.includes('rubric')) {
+    return { results: [] }
+  }
+  if (await hasSectionColumn(db, 'study_rubric_attempts')) {
+    return db
+      .prepare(
+        `SELECT id, prompt_id, score, total_points, duration_sec, created_at
+         FROM study_rubric_attempts WHERE user_id = ?1 AND section = ?2
+         ORDER BY id DESC LIMIT 50`,
+      )
+      .bind(uid, section)
+      .all()
+  }
+  if (section !== LEGACY_RUBRIC_SECTION) return { results: [] }
+  return db
+    .prepare(
+      `SELECT id, prompt_id, score, total_points, duration_sec, created_at
+       FROM study_rubric_attempts WHERE user_id = ?1
+       ORDER BY id DESC LIMIT 50`,
+    )
+    .bind(uid)
+    .all()
+}
+
+/**
+ * Insert one rubric attempt, section-scoped post-0011. Returns
+ * false pre-0011 for a non-legacy section: storing it unscoped
+ * would attribute it to the legacy section, so the caller refuses
+ * (save) or skips (merge) instead.
+ */
+async function insertRubricAttempt(
+  db: D1Database,
+  row: {
+    uid: string
+    section: AssessmentSection
+    promptId: string
+    answers: string
+    checkedCriteria: string
+    score: number
+    totalPoints: number
+    durationSec: number
+    createdAt: string
+  },
+): Promise<boolean> {
+  if (await hasSectionColumn(db, 'study_rubric_attempts')) {
+    await db
+      .prepare(
+        `INSERT INTO study_rubric_attempts
+           (user_id, section, prompt_id, answers, checked_criteria, score,
+            total_points, duration_sec, created_at)
+         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)`,
+      )
+      .bind(
+        row.uid, row.section, row.promptId, row.answers,
+        row.checkedCriteria, row.score, row.totalPoints,
+        row.durationSec, row.createdAt,
+      )
+      .run()
+    return true
+  }
+  if (row.section !== LEGACY_RUBRIC_SECTION) return false
+  await db
+    .prepare(
+      `INSERT INTO study_rubric_attempts
+         (user_id, prompt_id, answers, checked_criteria, score,
+          total_points, duration_sec, created_at)
+       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)`,
+    )
+    .bind(
+      row.uid, row.promptId, row.answers, row.checkedCriteria,
+      row.score, row.totalPoints, row.durationSec, row.createdAt,
+    )
+    .run()
+  return true
 }
 
 export async function handleStateGet(
@@ -117,27 +247,8 @@ export async function handleStateGet(
           )
           .bind(uid)
           .all(),
-        section === 'dsa'
-          ? db
-              .prepare(
-                `SELECT id, exercise_id, language, verdict, tests_passed,
-                        tests_total, runtime_ms, created_at
-                 FROM judge_submissions WHERE user_id = ?1
-                 ORDER BY id DESC LIMIT 50`,
-              )
-              .bind(uid)
-              .all()
-          : Promise.resolve({ results: [] }),
-        section === 'system-design'
-          ? db
-              .prepare(
-                `SELECT id, prompt_id, score, total_points, duration_sec, created_at
-                 FROM study_rubric_attempts WHERE user_id = ?1
-                 ORDER BY id DESC LIMIT 50`,
-              )
-              .bind(uid)
-              .all()
-          : Promise.resolve({ results: [] }),
+        submissionsForSection(db, uid, section),
+        rubricAttemptsForSection(db, uid, section),
       ])
     return Response.json({
       source: 'd1',
@@ -308,53 +419,53 @@ export async function handleStatePost(
         break
       }
       case 'saveRubricAttempt': {
-        if (section !== 'system-design') {
+        if (
+          !isStudySection(section) ||
+          !sectionDef(section).practiceKinds.includes('rubric')
+        ) {
           return Response.json(
-            { error: 'rubric attempts are system-design only' },
+            { error: 'rubric attempts are not enabled for this section' },
             { status: 400 },
           )
         }
         const promptId = str(body.promptId, 200)
-        const rubric = SYSTEM_DESIGN_RUBRICS.find((r) => r.promptId === promptId)
+        const rubric = rubricForPrompt(section, promptId)
         if (!rubric) {
           return Response.json({ error: 'unknown prompt' }, { status: 400 })
         }
         const checkedRaw = Array.isArray(body.checkedCriteria)
           ? body.checkedCriteria
           : []
-        const checked = new Set(
-          checkedRaw.filter((v): v is string => typeof v === 'string'),
-        )
         // Score recomputed server-side from rubric data; client-sent
         // scores are ignored.
-        const validChecked = rubric.criteria
-          .filter((c) => checked.has(c.id))
-          .map((c) => c.id)
-        const score = rubric.criteria
-          .filter((c) => checked.has(c.id))
-          .reduce((sum, c) => sum + c.points, 0)
+        const { score, validChecked } = scoreRubric(
+          rubric,
+          checkedRaw.filter((v): v is string => typeof v === 'string'),
+        )
         const answers =
           body.answers && typeof body.answers === 'object'
             ? JSON.stringify(body.answers).slice(0, 60000)
             : '{}'
-        await db
-          .prepare(
-            `INSERT INTO study_rubric_attempts
-               (user_id, prompt_id, answers, checked_criteria, score,
-                total_points, duration_sec, created_at)
-             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)`,
+        const stored = await insertRubricAttempt(db, {
+          uid,
+          section,
+          promptId,
+          answers,
+          checkedCriteria: JSON.stringify(validChecked),
+          score,
+          totalPoints: rubric.totalPoints,
+          durationSec: Math.max(0, Math.round(num(body.durationSec))),
+          createdAt: now,
+        })
+        if (!stored) {
+          return Response.json(
+            {
+              error:
+                'rubric attempts for this section need migration 0011 applied first',
+            },
+            { status: 503 },
           )
-          .bind(
-            uid,
-            promptId,
-            answers,
-            JSON.stringify(validChecked),
-            score,
-            rubric.totalPoints,
-            Math.max(0, Math.round(num(body.durationSec))),
-            now,
-          )
-          .run()
+        }
         break
       }
       case 'setSetting': {
@@ -370,7 +481,10 @@ export async function handleStatePost(
         break
       }
       case 'resetProgress': {
-        // Section-scoped reset; settings and the other section survive.
+        // Section-scoped reset; settings and other sections survive.
+        // Attempt tables: scoped by section post-0011; pre-0011 only
+        // the legacy owner section deletes (its rows are the whole
+        // table) — resetting any other section must never wipe them.
         const statements = [
           db
             .prepare(
@@ -393,37 +507,63 @@ export async function handleStatePost(
             )
             .bind(uid, section),
         ]
-        if (section === 'dsa') {
-          statements.push(
-            db
-              .prepare('DELETE FROM judge_submissions WHERE user_id = ?1')
-              .bind(uid),
-          )
-        } else if (section === 'system-design') {
-          statements.push(
-            db
-              .prepare('DELETE FROM study_rubric_attempts WHERE user_id = ?1')
-              .bind(uid),
-          )
+        if (isStudySection(section)) {
+          const kinds = sectionDef(section).practiceKinds
+          if (kinds.includes('code')) {
+            if (await hasSectionColumn(db, 'judge_submissions')) {
+              statements.push(
+                db
+                  .prepare(
+                    'DELETE FROM judge_submissions WHERE user_id = ?1 AND section = ?2',
+                  )
+                  .bind(uid, section),
+              )
+            } else if (section === LEGACY_SUBMISSION_SECTION) {
+              statements.push(
+                db
+                  .prepare('DELETE FROM judge_submissions WHERE user_id = ?1')
+                  .bind(uid),
+              )
+            }
+          }
+          if (kinds.includes('rubric')) {
+            if (await hasSectionColumn(db, 'study_rubric_attempts')) {
+              statements.push(
+                db
+                  .prepare(
+                    'DELETE FROM study_rubric_attempts WHERE user_id = ?1 AND section = ?2',
+                  )
+                  .bind(uid, section),
+              )
+            } else if (section === LEGACY_RUBRIC_SECTION) {
+              statements.push(
+                db
+                  .prepare(
+                    'DELETE FROM study_rubric_attempts WHERE user_id = ?1',
+                  )
+                  .bind(uid),
+              )
+            }
+          }
         }
         await db.batch(statements)
-        // Drafts for this section go too; fail-soft pre-0008.
+        // Drafts for this section go too; fail-soft pre-0008. Kinds
+        // are `<section>-rubric` / `<section>-code`; shared kinds
+        // carry the section in the item id (`<section>:<unit>`).
         try {
-          if (section === 'dsa') {
-            await db
-              .prepare(
-                "DELETE FROM study_drafts WHERE user_id = ?1 AND (kind = 'dsa-code' OR (kind = 'unit-note' AND item_id LIKE 'dsa:%'))",
-              )
-              .bind(uid)
-              .run()
-          } else if (section === 'system-design') {
-            await db
-              .prepare(
-                "DELETE FROM study_drafts WHERE user_id = ?1 AND (kind = 'system-design-rubric' OR (kind = 'unit-note' AND item_id LIKE 'system-design:%'))",
-              )
-              .bind(uid)
-              .run()
-          }
+          await db
+            .prepare(
+              `DELETE FROM study_drafts WHERE user_id = ?1 AND (
+                 kind = ?2 OR kind = ?3 OR
+                 (kind = 'unit-note' AND item_id LIKE ?4))`,
+            )
+            .bind(
+              uid,
+              `${section}-rubric`,
+              `${section}-code`,
+              `${section}:%`,
+            )
+            .run()
         } catch {
           // study_drafts may not exist yet (migration 0008 pending).
         }
@@ -442,7 +582,7 @@ export async function handleStatePost(
             ? (body.sections as Record<string, unknown>)
             : {}
         let merged = 0
-        for (const sec of ['system-design', 'dsa', 'library'] as const) {
+        for (const sec of ASSESSMENT_SECTIONS) {
           const local = sections[sec] as
             | {
                 topics?: Array<Record<string, unknown>>
@@ -551,48 +691,57 @@ export async function handleStatePost(
               .run()
             merged += 1
           }
-          if (sec === 'system-design') {
+          if (
+            isStudySection(sec) &&
+            sectionDef(sec).practiceKinds.includes('rubric')
+          ) {
             for (const r of local.rubricAttempts ?? []) {
               const promptId = str(r.prompt_id, 200)
-              const rubric = SYSTEM_DESIGN_RUBRICS.find(
-                (x) => x.promptId === promptId,
-              )
+              const rubric = rubricForPrompt(sec, promptId)
               if (!rubric) continue
               const createdAt = str(r.created_at, 50) || now
-              const dup = await db
-                .prepare(
-                  'SELECT id FROM study_rubric_attempts WHERE user_id = ?1 AND prompt_id = ?2 AND created_at = ?3',
-                )
-                .bind(uid, promptId, createdAt)
-                .first()
+              const scoped = await hasSectionColumn(
+                db,
+                'study_rubric_attempts',
+              )
+              const dup = scoped
+                ? await db
+                    .prepare(
+                      'SELECT id FROM study_rubric_attempts WHERE user_id = ?1 AND section = ?2 AND prompt_id = ?3 AND created_at = ?4',
+                    )
+                    .bind(uid, sec, promptId, createdAt)
+                    .first()
+                : sec === LEGACY_RUBRIC_SECTION
+                  ? await db
+                      .prepare(
+                        'SELECT id FROM study_rubric_attempts WHERE user_id = ?1 AND prompt_id = ?2 AND created_at = ?3',
+                      )
+                      .bind(uid, promptId, createdAt)
+                      .first()
+                  : null
               if (dup) continue
               const checkedRaw = Array.isArray(r.checkedCriteria)
                 ? r.checkedCriteria
                 : []
-              const checked = new Set(
+              const { score, validChecked } = scoreRubric(
+                rubric,
                 checkedRaw.filter((v): v is string => typeof v === 'string'),
               )
-              const validChecked = rubric.criteria
-                .filter((c) => checked.has(c.id))
-                .map((c) => c.id)
-              const score = rubric.criteria
-                .filter((c) => checked.has(c.id))
-                .reduce((sum, c) => sum + c.points, 0)
-              await db
-                .prepare(
-                  `INSERT INTO study_rubric_attempts
-                     (user_id, prompt_id, answers, checked_criteria, score,
-                      total_points, duration_sec, created_at)
-                   VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)`,
-                )
-                .bind(uid, promptId,
+              const stored = await insertRubricAttempt(db, {
+                uid,
+                section: sec,
+                promptId,
+                answers:
                   r.answers && typeof r.answers === 'object'
                     ? JSON.stringify(r.answers).slice(0, 60000)
                     : '{}',
-                  JSON.stringify(validChecked), score, rubric.totalPoints,
-                  Math.max(0, Math.round(num(r.duration_sec))), createdAt)
-                .run()
-              merged += 1
+                checkedCriteria: JSON.stringify(validChecked),
+                score,
+                totalPoints: rubric.totalPoints,
+                durationSec: Math.max(0, Math.round(num(r.duration_sec))),
+                createdAt,
+              })
+              if (stored) merged += 1
             }
           }
           for (const [key, value] of Object.entries(local.settings ?? {})) {

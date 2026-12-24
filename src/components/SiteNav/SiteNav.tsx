@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useMemo, useState } from 'react'
+import { NAV_ENTRIES } from '@/lib/study/sections'
 
 interface NavEntry {
   label: string
@@ -120,9 +121,10 @@ export default function SiteNav({ studyHref }: { studyHref: string }) {
 
   const onHome = pathname === '/'
   const studyActive =
-    pathname.startsWith('/system-design') ||
-    pathname.startsWith('/dsa') ||
-    pathname.startsWith('/library') ||
+    NAV_ENTRIES.some(
+      (entry) =>
+        pathname === entry.route || pathname.startsWith(`${entry.route}/`),
+    ) ||
     (typeof window !== 'undefined' &&
       window.location.hostname.startsWith('study.'))
   const homeActive = onHome && activeHash === ''

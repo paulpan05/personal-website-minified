@@ -3,9 +3,15 @@
  * Shared by the lecture API handler and tests. No I/O here.
  *
  * Objects live in the private R2 bucket `study-lectures` under
- * `<section>/<unit-id>/<file>`; the API route is the only ingress and
+ * `lectures/<lectureSectionId>/<unit-id>/<file>` (registry); the API route is the only ingress and
  * identity is resolved before any of this runs.
  */
+
+import {
+  isStudySection,
+  sectionDef,
+  type StudySection,
+} from '@/lib/study/sections'
 
 export const LECTURE_FILES = [
   'short.mp4',
@@ -31,7 +37,7 @@ function lectureContentType(file: LectureFile): string {
 }
 
 export interface LectureKey {
-  section: 'system-design' | 'dsa'
+  section: StudySection
   unitId: string
   file: LectureFile
   /** R2 object key. */
@@ -50,7 +56,7 @@ export function parseLectureKey(
   unitId: string,
   file: string,
 ): LectureKey | null {
-  if (section !== 'system-design' && section !== 'dsa') return null
+  if (!isStudySection(section)) return null
   if (!UNIT_ID_RE.test(unitId)) return null
   if (!(LECTURE_FILES as readonly string[]).includes(file)) return null
   const f = file as LectureFile
@@ -58,7 +64,7 @@ export function parseLectureKey(
     section,
     unitId,
     file: f,
-    key: `lectures/${section}/${unitId}/${f}`,
+    key: `lectures/${sectionDef(section).lectureSectionId}/${unitId}/${f}`,
     contentType: lectureContentType(f),
   }
 }

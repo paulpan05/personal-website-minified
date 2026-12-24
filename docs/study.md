@@ -24,18 +24,43 @@ only needed to save/sync progress:
   labels, reference tables, short + deep-dive videos. No judged
   practice; progress is lecture watched state.
 
-Lecture videos (generated narrated slides, short + deep-dive per unit)
-are hosted privately in R2 and played in the unit Learn view; units
-without an uploaded lecture render an explicit empty state. See
-"Lecture hosting" below.
+Lecture videos (generated narrated slides; short, deep-dive, or
+both, depending on the unit) are hosted privately in R2 and played
+in the unit Learn view; units without an uploaded lecture render an
+explicit empty state. See "Lecture hosting" below.
 
 ## Content and data layout
 
+- Section registry: `src/lib/study/sections.ts` is the single source
+  for section ids, labels, routes, nav labels/groups, practice kinds
+  (`rubric` / `code`), and lecture R2 prefixes. The `StudySection`
+  type, state/local-state section lists, hub cards/summaries/continue
+  targets, chrome nav (primary links + grouped "More" overflow),
+  lecture whitelist/metadata keys, and draft kinds
+  (`<section>-rubric` / `<section>-code`) all derive from it. The
+  Language Library is a different shape and is not a registry
+  section (nav/hub presence via `LIBRARY_DEF`).
 - System Design content: `src/lib/study/system-design/content.ts`, rubrics:
   `src/lib/study/system-design/rubrics.ts`.
 - DSA content (public): `src/lib/dsa/content.ts`. Hidden tests +
   reference solutions (server-only): `src/lib/dsa/exercises-server.ts`,
-  imported exclusively by the judge API route.
+  reached only through `src/lib/study/exercise-registry.ts` (judge
+  route); rubrics resolve through `src/lib/study/rubric-registry.ts`.
+  Both registries are `Record<StudySection, …>`, as is hub wiring
+  (`src/components/Study/hub-sections.ts`), so a new registry section
+  fails compilation until its content wiring exists.
+- Rubric prompts define their own answer sections
+  (`PracticePrompt.answerSections`, optional `unitId`); criteria and
+  model answers key those section ids (`validateRubric` in
+  `src/lib/study/rubric-logic.ts`). Prompts without them keep the
+  System Design default (assumptions + seven judged sections). The
+  attempt UI is generic: `src/components/Study/RubricPractice.tsx`.
+- Adding a section: registry entry, content modules (units/cards/
+  quiz + practice), hub/rubric/exercise wiring records, route page
+  `src/app/<id>/page.tsx` (+ `practice/[itemId]`, host-guarded,
+  noindex), citation groups for the new content, and content tests.
+  No platform-logic edits. Mixed code+rubric sections still need a
+  combined practice tab (one `practiceTab` per section today).
 - Shared types/identity: `src/lib/study/`.
 - Citation check: every bullet (unit key point/trade-off/pitfall),
   card, quiz question, DSA exercise, and practice prompt in System
@@ -60,9 +85,10 @@ without an uploaded lecture render an explicit empty state. See
   per row.
 - Progress in D1 (`personal-website`, binding `DB`): `study_*` tables
   partitioned by `(user_id, section)` since migration `0007`;
-  `judge_submissions` and `study_rubric_attempts` hold judged attempts.
-  Settings keys: `system-design.*` = System Design, `dsa.*` = DSA.
-  Activity/streak is shared across sections. Reset is section-scoped.
+  `judge_submissions` and `study_rubric_attempts` hold judged attempts,
+  section-scoped since migration `0011`. Settings keys are
+  `<section>.*`-prefixed. Activity/streak is shared across sections.
+  Reset is section-scoped (attempts and drafts included).
 
 ## Privacy model (read before deploying)
 
@@ -174,6 +200,23 @@ move to `lectures/<section>/<unit>/...` via
 delete-old. Rollback: D1 Time Travel + previous code; R2 old keys
 remain until delete-old runs.
 
+### 0011 (attempt sections) — forgiving order
+
+Adds `section` to `judge_submissions` (default/backfill `dsa`) and
+`study_rubric_attempts` (default/backfill `system-design`) plus
+`(user_id, section, id)` indexes. The generalized code probes for
+the column (`src/lib/study/attempt-sections.ts`) and runs
+section-scoped when present, legacy-shaped when absent, so deploy
+and migration are safe in either order; existing sections behave
+identically both ways. A future section's rubric saves answer 503
+and its judge submissions are judged-but-not-saved until 0011
+lands, rather than being stored under the legacy section. Apply
+with `npx wrangler d1 migrations apply DB --remote` (or paste
+`migrations/0011_attempt_sections.sql` into the D1 console and
+record it in `d1_migrations`); verify `section` appears in
+`PRAGMA table_info(judge_submissions)` and
+`PRAGMA table_info(study_rubric_attempts)`.
+
 ### Earlier migrations
 
 `0005` created the original tables; `0006` partitioned by user;
@@ -197,13 +240,13 @@ the path, and streams from R2 with HTTP Range support
 Object key layout (six media files + one metadata sidecar per unit):
 
 ```
-lectures/<system-design|dsa>/<unit-id>/short.mp4
-lectures/<system-design|dsa>/<unit-id>/deep.mp4
-lectures/<system-design|dsa>/<unit-id>/short.vtt          (captions)
-lectures/<system-design|dsa>/<unit-id>/deep.vtt
-lectures/<system-design|dsa>/<unit-id>/short-transcript.md
-lectures/<system-design|dsa>/<unit-id>/deep-transcript.md
-lectures/<system-design|dsa>/<unit-id>/metadata.json      (sidecar)
+lectures/<lectureSectionId>/<unit-id>/short.mp4
+lectures/<lectureSectionId>/<unit-id>/deep.mp4
+lectures/<lectureSectionId>/<unit-id>/short.vtt          (captions)
+lectures/<lectureSectionId>/<unit-id>/deep.vtt
+lectures/<lectureSectionId>/<unit-id>/short-transcript.md
+lectures/<lectureSectionId>/<unit-id>/deep-transcript.md
+lectures/<lectureSectionId>/<unit-id>/metadata.json      (sidecar)
 ```
 
 Video metadata is **server-side driven, never a committed repo

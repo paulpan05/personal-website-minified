@@ -8,7 +8,8 @@ import {
 	DSA_UNITS,
 } from "../src/lib/dsa/content";
 import { DSA_EXERCISES_SERVER } from "../src/lib/dsa/exercises-server";
-import { RUBRIC_SECTIONS } from "../src/lib/study/types";
+import { RUBRIC_SECTIONS, promptJudgedSections } from "../src/lib/study/types";
+import { validateRubric } from "../src/lib/study/rubric-logic";
 import { LIBRARY_CARDS, LIBRARY_QUIZ } from "../src/lib/study/library-assessment";
 import { LIBRARY_FAMILIES } from "../src/lib/study/library";
 import {
@@ -50,20 +51,19 @@ test("every practice prompt has a complete rubric", () => {
 		const rubric = SYSTEM_DESIGN_RUBRICS.find((r) => r.promptId === prompt.id);
 		expect(rubric, prompt.id).toBeTruthy();
 		if (!rubric) continue;
-		const sum = rubric.criteria.reduce((acc, c) => acc + c.points, 0);
-		expect(sum, `${prompt.id} points`).toBe(rubric.totalPoints);
-		unique(rubric.criteria.map((c) => c.id), `${prompt.id} criteria`);
-		for (const section of RUBRIC_SECTIONS) {
+		// Generic completeness: criteria/model answers key the
+		// prompt's judged answer sections, points sum to the total.
+		expect(validateRubric(prompt, rubric), prompt.id).toEqual([]);
+		// SD prompts keep the default seven judged sections.
+		expect(promptJudgedSections(prompt).map((s) => s.id)).toEqual([
+			...RUBRIC_SECTIONS,
+		]);
+		if (prompt.unitId) {
 			expect(
-				rubric.criteria.some((c) => c.section === section),
-				`${prompt.id} criterion in ${section}`,
+				UNITS.some((u) => u.id === prompt.unitId),
+				`${prompt.id} unitId`,
 			).toBe(true);
-			expect(
-				(rubric.modelAnswer[section] ?? "").length,
-				`${prompt.id} model answer ${section}`,
-			).toBeGreaterThan(0);
 		}
-		expect(rubric.sources.length, `${prompt.id} sources`).toBeGreaterThan(0);
 	}
 });
 

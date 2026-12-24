@@ -2,16 +2,16 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import SiteNav from '@/components/SiteNav/SiteNav'
 import SiteFooter from '@/components/SiteFooter/SiteFooter'
 import type { MainSite, ParentSite } from '@/lib/study/hosts'
-
-const STUDY_LINKS = [
-  { label: 'System Design', href: '/system-design' },
-  { label: 'DSA', href: '/dsa' },
-  { label: 'Library', href: '/library' },
-]
+import {
+  NAV_ENTRIES,
+  groupNavEntries,
+  navLayout,
+  type NavEntry,
+} from '@/lib/study/sections'
 
 /** Routes that only exist on study-serving hosts. */
 const AUTH_ROUTES = [
@@ -27,10 +27,15 @@ const AUTH_ROUTES = [
 function isStudyRoute(pathname: string): boolean {
   return (
     AUTH_ROUTES.includes(pathname) ||
-    STUDY_LINKS.some(
-      (link) => pathname === link.href || pathname.startsWith(`${link.href}/`),
+    NAV_ENTRIES.some(
+      (entry) =>
+        pathname === entry.route || pathname.startsWith(`${entry.route}/`),
     )
   )
+}
+
+function isActive(pathname: string, entry: NavEntry): boolean {
+  return pathname === entry.route || pathname.startsWith(`${entry.route}/`)
 }
 
 function AccountLink() {
@@ -60,6 +65,84 @@ function AccountLink() {
   )
 }
 
+/**
+ * Overflow sections ("More") grouped by registry navGroup, so the
+ * bar stays bounded as sections are added: primary sections plus
+ * the library remain visible links (navLayout in sections.ts), the
+ * rest live here. Desktop: dropdown panel. Mobile (inside the
+ * Menu panel): group labels + links render inline, no nested
+ * toggle — see .study-nav-more rules in _components.scss.
+ */
+function MoreSections({
+  pathname,
+  onNavigate,
+}: {
+  pathname: string
+  onNavigate: () => void
+}) {
+  const { overflow } = navLayout()
+  const [open, setOpen] = useState(false)
+  const [openPathname, setOpenPathname] = useState(pathname)
+  const rootRef = useRef<HTMLSpanElement>(null)
+  if (pathname !== openPathname) {
+    setOpenPathname(pathname)
+    setOpen(false)
+  }
+  useEffect(() => {
+    if (!open) return
+    const onPointerDown = (event: PointerEvent) => {
+      if (!rootRef.current?.contains(event.target as Node)) setOpen(false)
+    }
+    document.addEventListener('pointerdown', onPointerDown)
+    return () => document.removeEventListener('pointerdown', onPointerDown)
+  }, [open])
+  if (overflow.length === 0) return null
+  const overflowActive = overflow.some((entry) => isActive(pathname, entry))
+  return (
+    <span
+      ref={rootRef}
+      className={`study-nav-more collapsible${open ? ' open' : ''}`}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setOpen(false)
+      }}
+    >
+      <button
+        type="button"
+        className={`study-nav-more-toggle${overflowActive ? ' active' : ''}`}
+        aria-expanded={open}
+        aria-haspopup="true"
+        onClick={() => setOpen((value) => !value)}
+      >
+        More <span aria-hidden="true">▾</span>
+      </button>
+      <span className="study-nav-more-panel">
+        {groupNavEntries(overflow).map(({ group, entries }) => (
+          <span key={group} className="study-nav-more-group">
+            <span className="study-nav-more-group-label">{group}</span>
+            {entries.map((entry) => {
+              const active = isActive(pathname, entry)
+              return (
+                <Link
+                  key={entry.route}
+                  href={entry.route}
+                  aria-current={active ? 'page' : undefined}
+                  className={active ? 'active' : undefined}
+                  onClick={() => {
+                    setOpen(false)
+                    onNavigate()
+                  }}
+                >
+                  {entry.navLabel}
+                </Link>
+              )
+            })}
+          </span>
+        ))}
+      </span>
+    </span>
+  )
+}
+
 function StudyNav({ parentSite }: { parentSite: ParentSite }) {
   const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
@@ -69,6 +152,7 @@ function StudyNav({ parentSite }: { parentSite: ParentSite }) {
     setMenuOpen(false)
   }
   const hubActive = pathname === '/'
+  const { primary } = navLayout()
   return (
     <nav
       className="site-nav study-nav"
@@ -91,23 +175,23 @@ function StudyNav({ parentSite }: { parentSite: ParentSite }) {
         className={`site-links${menuOpen ? ' open' : ''}`}
         onClick={() => setMenuOpen(false)}
       >
-        {STUDY_LINKS.map((link) => {
-          const active =
-            pathname === link.href || pathname.startsWith(`${link.href}/`)
+        {primary.map((entry) => {
+          const active = isActive(pathname, entry)
           return (
             <Link
-              key={link.href}
-              href={link.href}
+              key={entry.route}
+              href={entry.route}
               aria-current={active ? 'page' : undefined}
               className={
                 [active ? 'active' : '', 'collapsible'].join(' ').trim() ||
                 undefined
               }
             >
-              {link.label}
+              {entry.navLabel}
             </Link>
           )
         })}
+        <MoreSections pathname={pathname} onNavigate={() => setMenuOpen(false)} />
         <AccountLink />
         <a className="study-external" href={parentSite.href}>
           {parentSite.label} <span aria-hidden="true">↗</span>
@@ -133,9 +217,9 @@ function StudyFooter({ parentSite }: { parentSite: ParentSite }) {
         Study Hub
       </Link>
       <nav className="site-links" aria-label="Study footer">
-        {STUDY_LINKS.map((link) => (
-          <Link key={link.href} href={link.href}>
-            {link.label}
+        {NAV_ENTRIES.map((entry) => (
+          <Link key={entry.route} href={entry.route}>
+            {entry.navLabel}
           </Link>
         ))}
         <Link href="/privacy">Privacy</Link>

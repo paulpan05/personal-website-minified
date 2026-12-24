@@ -1,4 +1,8 @@
-import type { StudySection } from '@/lib/study/types'
+import {
+  SECTION_REGISTRY,
+  STUDY_SECTIONS,
+  type StudySection,
+} from '@/lib/study/sections'
 import type { LectureTier } from '@/lib/study/lecture-logic'
 
 /**
@@ -9,7 +13,7 @@ import type { LectureTier } from '@/lib/study/lecture-logic'
  * generated unit registers itself with a sidecar JSON object in the
  * private R2 bucket `study-lectures`, next to its media:
  *
- *   lectures/<section>/<unit-id>/metadata.json
+ *   lectures/<lectureSectionId>/<unit-id>/metadata.json
  *   library/<family>/<language>/metadata.json
  *
  *   { "version": 1, "kind": "lecture", "section": "dsa",
@@ -59,10 +63,16 @@ export interface VideoMetadata {
   library: Record<string, Partial<Record<string, UnitLectures>>>
 }
 
+function emptyLectures(): Record<StudySection, Record<string, UnitLectures>> {
+  return Object.fromEntries(
+    STUDY_SECTIONS.map((section) => [section, {}]),
+  ) as Record<StudySection, Record<string, UnitLectures>>
+}
+
 export const EMPTY_VIDEO_METADATA: VideoMetadata = {
   version: 1,
   generatedAt: null,
-  lectures: { 'system-design': {}, dsa: {} },
+  lectures: emptyLectures(),
   library: {},
 }
 
@@ -170,9 +180,12 @@ export function parseMetadataKey(key: string): MetadataSidecarKey | null {
   const parts = key.split('/')
   if (parts.length !== 4 || parts[3] !== 'metadata.json') return null
   const [root, a, b] = parts
-  if (root === 'lectures' && (a === 'system-design' || a === 'dsa')) {
-    if (!ID_RE.test(b)) return null
-    return { kind: 'lecture', section: a, unitId: b, key }
+  if (root === 'lectures') {
+    // R2 segment is the registry lectureSectionId, mapped back to
+    // the section id the aggregate is keyed by.
+    const def = SECTION_REGISTRY.find((entry) => entry.lectureSectionId === a)
+    if (!def || !ID_RE.test(b)) return null
+    return { kind: 'lecture', section: def.id, unitId: b, key }
   }
   if (root === 'library' && ID_RE.test(a) && LIBRARY_LANGUAGES.includes(b)) {
     return { kind: 'library', family: a, language: b, key }
@@ -213,12 +226,12 @@ export function normalizeVideoMetadata(value: unknown): VideoMetadata {
       isRecord(value) && typeof value.generatedAt === 'string'
         ? value.generatedAt
         : null,
-    lectures: { 'system-design': {}, dsa: {} },
+    lectures: emptyLectures(),
     library: {},
   }
   if (!isRecord(value)) return metadata
   if (isRecord(value.lectures)) {
-    for (const section of ['system-design', 'dsa'] as StudySection[]) {
+    for (const section of STUDY_SECTIONS) {
       const byUnit = value.lectures[section]
       if (!isRecord(byUnit)) continue
       for (const [unitId, tiers] of Object.entries(byUnit)) {

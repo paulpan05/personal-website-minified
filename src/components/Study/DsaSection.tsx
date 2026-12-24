@@ -9,7 +9,8 @@ import StudySection, {
 } from '@/components/Study/StudySection'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { diffTokens, sourceHash } from '@/lib/study/judge-diff'
-import { draftStorageKey } from '@/lib/study/draft-logic'
+import { codeDraftKind, draftStorageKey } from '@/lib/study/draft-logic'
+import { practiceRoute } from '@/lib/study/sections'
 import {
   DSA_EXERCISES,
   DSA_FLASHCARDS,
@@ -37,17 +38,18 @@ const ReferenceCode = dynamic(
   { ssr: false },
 )
 
+const SECTION = 'dsa' as const
+
 export const JUDGE_TIME_LIMIT_MS = 2000
 export const JUDGE_MEMORY_LIMIT_MB = 256
 
 export default function DsaSection() {
   return (
     <StudySection
-      section="dsa"
+      section={SECTION}
       units={DSA_UNITS}
       cards={DSA_FLASHCARDS}
       quiz={DSA_QUIZ}
-      settingsPrefix="dsa."
       learnIntro={
         <p>
           Assigned reading from vetted materials only: CLRS and Sedgewick
@@ -65,7 +67,7 @@ export default function DsaSection() {
         )
         const next = DSA_EXERCISES.find((e) => !accepted.has(e.id))
         return next
-          ? { label: `Next exercise: ${next.title}`, href: `/dsa/practice/${next.id}` }
+          ? { label: `Next exercise: ${next.title}`, href: practiceRoute(SECTION, next.id) }
           : null
       }}
       practiceTab={{
@@ -219,7 +221,7 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
                   </span>{' '}
                   <Link
                     className="study-unit-link"
-                    href={`/dsa/practice/${e.id}`}
+                    href={practiceRoute(SECTION, e.id)}
                   >
                     {e.title}
                   </Link>{' '}
@@ -235,9 +237,9 @@ function Exercises({ ctx }: { ctx: SectionContext }) {
   )
 }
 
-/** Standalone per-problem page body (/study/dsa/practice/[exerciseId]). */
+/** Standalone per-problem page body (/dsa/practice/[exerciseId]). */
 export function DsaProblem({ exerciseId }: { exerciseId: string }) {
-  const { ctx, error } = useSectionState('dsa')
+  const { ctx, error } = useSectionState(SECTION)
   const exercise = DSA_EXERCISES.find((e) => e.id === exerciseId)
   if (!exercise) return null
   const at = DSA_EXERCISES.indexOf(exercise)
@@ -249,10 +251,10 @@ export function DsaProblem({ exerciseId }: { exerciseId: string }) {
         <Link href="/dsa?tab=practice">← All exercises</Link>
         <span>
           {prev && (
-            <Link href={`/dsa/practice/${prev.id}`}>← {prev.title}</Link>
+            <Link href={practiceRoute(SECTION, prev.id)}>← {prev.title}</Link>
           )}{' '}
           {next && (
-            <Link href={`/dsa/practice/${next.id}`}>{next.title} →</Link>
+            <Link href={practiceRoute(SECTION, next.id)}>{next.title} →</Link>
           )}
         </span>
       </nav>
@@ -309,7 +311,7 @@ function ExerciseDetail({
     return isJudgeLanguage(savedLanguage) ? savedLanguage : 'cpp'
   })
   const draft = useDraft<CodeDraft>({
-    kind: 'dsa-code',
+    kind: codeDraftKind(SECTION),
     itemId: exercise.id,
     language,
     initial: { source: STARTERS[language], hintsRevealed: 0 },
@@ -398,6 +400,7 @@ function ExerciseDetail({
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({
             mode,
+            section: SECTION,
             exerciseId: exercise.id,
             language: snapshotLanguage,
             source: snapshot,
@@ -454,7 +457,7 @@ function ExerciseDetail({
   const revealReference = async () => {
     setConfirmReference(false)
     const res = await fetch(
-      `/api/judge?exerciseId=${encodeURIComponent(exercise.id)}`,
+      `/api/judge?section=${SECTION}&exerciseId=${encodeURIComponent(exercise.id)}`,
     )
     const body = (await res.json().catch(() => ({}))) as {
       referencePython?: string
@@ -493,7 +496,7 @@ function ExerciseDetail({
     setDetailError('')
     setConfirmRestore(false)
     try {
-      const res = await fetch(`/api/history?type=submission&id=${id}`)
+      const res = await fetch(`/api/history?type=submission&id=${id}&section=${SECTION}`)
       const body = (await res.json().catch(() => ({}))) as {
         submission?: SubmissionDetailView
         error?: string
@@ -528,7 +531,7 @@ function ExerciseDetail({
     }
     try {
       window.localStorage.setItem(
-        draftStorageKey('dsa-code', exercise.id, detailLanguage),
+        draftStorageKey(codeDraftKind(SECTION), exercise.id, detailLanguage),
         JSON.stringify(record),
       )
     } catch {
@@ -538,7 +541,7 @@ function ExerciseDetail({
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({
-        kind: 'dsa-code',
+        kind: codeDraftKind(SECTION),
         itemId: exercise.id,
         language: detailLanguage,
         payload: record.payload,
