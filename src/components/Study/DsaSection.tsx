@@ -11,6 +11,11 @@ import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { diffTokens, sourceHash } from '@/lib/study/judge-diff'
 import { codeDraftKind, draftStorageKey } from '@/lib/study/draft-logic'
 import { practiceRoute } from '@/lib/study/sections'
+const Visualizer = dynamic(() => import('@/components/Study/Visualizer'), {
+  ssr: false,
+  loading: () => <p className="study-loading">Loading visualizer…</p>,
+})
+import { VISUALIZERS } from '@/lib/dsa/visualizer/traces'
 import {
   DSA_EXERCISES,
   DSA_FLASHCARDS,
@@ -76,8 +81,32 @@ export default function DsaSection() {
         render: (ctx) => <Exercises ctx={ctx} />,
       }}
       extraTabs={[
+        {
+          id: 'visualize',
+          label: 'Visualize',
+          render: () => (
+            <>
+              <h2>Visualize — traces and GPU scale</h2>
+              <p>
+                Learn mode steps through each algorithm with its invariant
+                and counters. Scale mode runs parallel algorithms on your
+                GPU via WebGPU, verified against a CPU reference.
+              </p>
+              <Visualizer />
+            </>
+          ),
+        },
         { id: 'reference', label: 'Reference', render: () => <Reference /> },
       ]}
+      unitLinks={Object.fromEntries(
+        DSA_UNITS.map((u) => [
+          u.id,
+          VISUALIZERS.filter((v) => v.unitId === u.id).map((v) => ({
+            label: `Visualize: ${v.title}`,
+            href: `/dsa?tab=visualize&mode=learn&algo=${v.id}`,
+          })),
+        ]).filter(([, links]) => (links as unknown[]).length > 0),
+      )}
       footerNote="Exercises are original problems; statements, hidden tests, and reference solutions were authored for this site and trace to the cited vetted sources. No interview-site problem statements are reproduced."
     />
   )

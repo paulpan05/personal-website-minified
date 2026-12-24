@@ -86,6 +86,19 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
   (`hub-sections`, `rubric-registry`, `exercise-registry`) + route
   page, no platform-logic edits. Rubric prompts define their own
   answer sections (SD keeps its default seven).
+- DSA Visualize tab (`extraTabs` seam in `DsaSection`, deep link
+  `/dsa/visualize/<algorithm>`, host-guarded like `/dsa`): hybrid
+  visualizer, client-only, no persistence/API. Learn mode is
+  trace-based (`src/lib/dsa/visualizer/traces.ts` pure generators +
+  player in `src/components/Study/Visualizer.tsx`; quicksort,
+  mergesort, binary search, BFS/DFS, Dijkstra, heap, union-find),
+  works without WebGPU; Learn unit details deep-link in via the
+  generic `unitLinks` prop on `StudySection` and the visualizer links
+  back to `tab=learn&unit=<id>` (player is never embedded in Learn).
+  Scale mode is WebGPU-only raw WGSL (`.../visualizer/webgpu.ts`;
+  bitonic sort, prefix sum, histogram), results verified
+  element-for-element against a CPU reference, wall-time median
+  labeled incl. transfer. Styles `src/styles/_visualizer.scss`.
 - DSA judging runs in a separate Worker (`judge-worker/`, name
   `study-judge`, Cloudflare Container, no public route) reached via the
   `JUDGE` service binding — deliberately NOT a Durable Object in this

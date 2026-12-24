@@ -1,0 +1,87 @@
+@use 'tokens' as *;
+
+// DSA hybrid visualizer: flat bordered cards, pill controls, tokens only.
+.viz {
+  .viz-modes, .viz-algos, .viz-controls, .viz-player {
+    display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
+    margin: 0.75rem 0;
+  }
+  .viz-pill, .viz-btn {
+    font-family: $font-ui; min-height: 44px; padding: 0.5rem 1rem;
+    border: 1px solid $border; border-radius: $pill;
+    background-color: $surface; color: $text; cursor: pointer;
+  }
+  .viz-pill-on, .viz-btn-primary {
+    background-color: $accent; border-color: $accent; color: $on-accent;
+  }
+  .viz-btn:disabled, .viz-pill:disabled { opacity: 0.55; cursor: default; }
+  .viz-meta { font-family: $font-meta; font-size: 0.85rem; color: $dim; }
+  .viz-error { color: $red; background-color: $red-bg; border-radius: $radius-sm; padding: 0.5rem 0.75rem; }
+  .viz-controls label { display: inline-flex; gap: 0.4rem; align-items: center; min-height: 44px; }
+  .viz-controls select, .viz-controls input {
+    min-height: 44px; border: 1px solid $border; border-radius: $pill;
+    background-color: $surface; color: $text; padding: 0.35rem 0.7rem; max-width: 12rem;
+  }
+  .viz-stage {
+    border: 1px solid $border; border-radius: $radius; background-color: $surface;
+    padding: $card-pad; margin-top: 1rem;
+  }
+  .viz-stage:focus-visible { outline: 2px solid $accent; outline-offset: 2px; }
+  .viz-message { font-weight: 600; margin-top: 0.75rem; }
+  .viz-invariant { color: $dim; }
+  .viz-scrub { width: 100%; min-height: 44px; accent-color: $accent; }
+
+  .viz-bars { display: flex; align-items: flex-end; gap: 3px; height: 220px; }
+  .viz-bar {
+    flex: 1 1 0; min-width: 0; height: 100%;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+  }
+  .viz-bar-fill { width: 100%; background-color: $surface2; border: 1px solid $border; border-radius: 4px 4px 0 0; }
+  .viz-bar-range .viz-bar-fill { background-color: $amber-bg; border-color: $amber; }
+  .viz-bar-compare .viz-bar-fill { background-color: $amber; border-color: $amber; }
+  .viz-bar-pivot .viz-bar-fill { background-color: $accent; border-color: $accent; }
+  .viz-bar-settled .viz-bar-fill { background-color: $teal-bg; border-color: $teal; }
+  .viz-bar-glyph { font-size: 0.75rem; min-height: 1rem; color: $accent; }
+  .viz-bar-val { font-family: $font-meta; font-size: 0.8rem; }
+  .viz-bar-idx { font-family: $font-meta; font-size: 0.7rem; color: $dim; }
+
+  .viz-graph { width: 100%; max-height: 420px; }
+  .viz-edge { stroke: $border; stroke-width: 0.6; }
+  .viz-edge-label { font-family: $font-meta; font-size: 3.4px; fill: $dim; text-anchor: middle; }
+  .viz-node { fill: $surface; stroke: $border; stroke-width: 0.7; }
+  .viz-node-frontier { fill: $amber-bg; stroke: $amber; }
+  .viz-node-current { fill: $accent; stroke: $accent; }
+  .viz-node-settled { fill: $teal-bg; stroke: $teal; }
+  .viz-node-label { font-family: $font-ui; font-size: 4.6px; font-weight: 700; fill: $text; text-anchor: middle; }
+  .viz-node-current + .viz-node-label { fill: $on-accent; }
+  .viz-node-sub { font-family: $font-meta; font-size: 3.2px; fill: $dim; text-anchor: middle; }
+
+  .viz-uf { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .viz-uf-node {
+    border: 1px solid $border; border-radius: $radius-sm; background-color: $surface2;
+    padding: 0.6rem 0.8rem; display: flex; flex-direction: column; align-items: center; min-width: 4.5rem;
+    span { font-family: $font-meta; font-size: 0.75rem; color: $dim; }
+  }
+  .viz-uf-root { border: 2px solid $teal; background-color: $teal-bg; }
+  .viz-uf-active { outline: 2px solid $amber; }
+
+  .viz-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+  @media (max-width: 640px) { .viz-panels { grid-template-columns: 1fr; } }
+  .viz-panel {
+    border: 1px solid $border; border-radius: $radius; background-color: $surface;
+    padding: $card-pad; margin-top: 1rem;
+  }
+  .viz-panels .viz-panel { margin-top: 0; }
+  .viz-code { font-family: $font-meta; font-size: 0.85rem; padding-left: 1.4rem; }
+  .viz-code-on { background-color: $amber-bg; border-radius: 4px; font-weight: 700; }
+  .viz-counters { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0.5rem 0; }
+  .viz-counters dt { font-family: $font-meta; font-size: 0.75rem; color: $dim; }
+  .viz-counters dd { font-family: $font-meta; font-weight: 700; margin: 0; }
+  .viz-hist { display: flex; align-items: flex-end; gap: 1px; height: 140px; margin-top: 0.75rem; }
+  .viz-hist-bar { flex: 1 1 0; background-color: $accent; min-height: 2px; }
+  .viz-wgsl pre {
+    font-family: $font-meta; font-size: 0.8rem; overflow-x: auto;
+    border: 1px solid $border; border-radius: $radius-sm; padding: 1rem; background-color: $surface2;
+  }
+  .viz-wgsl summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+}

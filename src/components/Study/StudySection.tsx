@@ -107,6 +107,9 @@ export interface StudySectionProps {
   todayPracticeNote: string
   practiceTab: ExtraTab
   extraTabs?: ExtraTab[]
+  /** Deep links shown in a unit's Learn detail (e.g. Visualize entries),
+   *  keyed by unit id. Generalizable across sections. */
+  unitLinks?: Record<string, { label: string; href: string }[]>
   /** Next unaccepted/unattempted practice item for the Today queue. */
   nextPractice?: (state: SectionState) => { label: string; href: string } | null
   footerNote: string
@@ -485,6 +488,7 @@ export default function StudySection(props: StudySectionProps) {
                   </h3>
                   {open && (
                     <UnitDetail
+                      unitLinks={props.unitLinks?.[u.id] ?? []}
                       section={section}
                       unit={u}
                       row={row}
@@ -707,6 +711,7 @@ function PlanBar({
 }
 
 function UnitDetail({
+  unitLinks = [],
   section,
   unit,
   row,
@@ -715,6 +720,7 @@ function UnitDetail({
   onOpenUnit,
   onSave,
 }: {
+  unitLinks?: { label: string; href: string }[]
   section: SectionId
   unit: StudyUnit
   row?: TopicRow
@@ -804,6 +810,16 @@ function UnitDetail({
                   </>
                 )}
               </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {unitLinks.length > 0 && (
+        <div className="study-video-slot">
+          <h4>Visualize</h4>
+          <ul>
+            {unitLinks.map((link) => (
+              <li key={link.href}><Link href={link.href}>{link.label}</Link></li>
             ))}
           </ul>
         </div>
