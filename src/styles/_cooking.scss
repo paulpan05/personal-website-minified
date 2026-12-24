@@ -1,0 +1,733 @@
+@use 'tokens' as *;
+
+// Cooking app (cooking subdomains): same design system as Study —
+// flat bordered cards, pill controls, blueprint header, palette and
+// type only via tokens. Phone-first: every control is a ≥44px tap
+// target and nothing overflows a 390px viewport.
+.cooking-page {
+  padding: $section-gap $gutter 3rem;
+
+  > * {
+    max-width: $column;
+    margin-inline: auto;
+  }
+
+  a {
+    overflow-wrap: anywhere;
+  }
+
+  button,
+  input,
+  textarea {
+    font: inherit;
+    max-width: 100%;
+  }
+}
+
+.cooking-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 1.75rem $card-pad;
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    overflow-wrap: anywhere;
+  }
+
+  p {
+    margin-top: 0.625rem;
+    color: $dim;
+  }
+}
+
+.cooking-eyebrow {
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $amber;
+  margin: 0 0 0.5rem;
+}
+
+.cooking-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 0.5rem;
+  padding: 0.3125rem 0.875rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  color: $text;
+  font-family: $font-meta;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cooking-back:hover {
+  background-color: $surface2;
+}
+
+.cooking-meta {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+}
+
+.cooking-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.625rem;
+  margin-top: 1rem;
+}
+
+// Pill controls: bordered secondary, solid accent primary, red danger.
+.cooking-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.5rem 1.125rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  color: $text;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.cooking-button:visited {
+  color: $text;
+}
+
+.cooking-button:hover:not(:disabled) {
+  background-color: $surface2;
+}
+
+.cooking-button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.cooking-button-primary {
+  background-color: $accent;
+  border-color: $accent;
+  color: $on-accent;
+}
+
+.cooking-button-primary:visited {
+  color: $on-accent;
+}
+
+.cooking-button-primary:hover:not(:disabled) {
+  background-color: $accent;
+  color: $on-accent;
+}
+
+.cooking-button-danger {
+  border-color: $red;
+  color: $red;
+  background-color: $surface;
+}
+
+.cooking-button-danger:hover:not(:disabled) {
+  background-color: $red-bg;
+}
+
+.cooking-inline-button {
+  border: none;
+  background: none;
+  padding: 0.25rem;
+  min-height: 44px;
+  color: $accent;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.cooking-alert {
+  margin-top: $section-gap;
+  background-color: $red-bg;
+  color: $red;
+  border-radius: $radius;
+  padding: 1rem $card-pad;
+  font-weight: 600;
+}
+
+.cooking-callout {
+  background-color: $teal-bg;
+  color: $teal;
+  border-radius: $radius;
+  padding: 0.875rem $card-pad;
+  font-weight: 600;
+}
+
+.cooking-empty {
+  margin-top: $section-gap;
+  border: 1px dashed $border;
+  border-radius: $radius;
+  padding: 1.5rem $card-pad;
+  background-color: $surface;
+
+  p {
+    margin-top: 0.5rem;
+    color: $dim;
+  }
+}
+
+// Hub tools: search + derived tag chips.
+.cooking-tools {
+  margin-top: $section-gap;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.cooking-search {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $dim;
+
+  input {
+    font-family: $font-ui;
+    font-size: 1rem;
+    letter-spacing: normal;
+    text-transform: none;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    border: 1px solid $border;
+    border-radius: $pill;
+    background-color: $surface;
+    color: $text;
+    width: 100%;
+  }
+}
+
+.cooking-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cooking-chip {
+  min-height: 44px;
+  padding: 0.4375rem 1rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  color: $text;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cooking-chip:hover {
+  background-color: $surface2;
+}
+
+.cooking-chip.active {
+  background-color: $accent;
+  border-color: $accent;
+  color: $on-accent;
+}
+
+.cooking-cards {
+  margin-top: 1rem;
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 720px) {
+  .cooking-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.cooking-card {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: $card-pad;
+
+  h2 {
+    font-size: 1.375rem;
+
+    a {
+      color: $text;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: $accent;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }
+
+  p {
+    margin-top: 0.5rem;
+    color: $dim;
+  }
+}
+
+.cooking-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+.cooking-tag {
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid $border;
+  border-radius: $pill;
+  padding: 0.125rem 0.625rem;
+  background-color: $surface2;
+  color: $text;
+}
+
+// Detail sections.
+.cooking-section {
+  margin-top: $section-gap;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: $card-pad;
+}
+
+.cooking-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.cooking-scaler {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid $border;
+    border-radius: $pill;
+    background-color: $surface;
+    color: $text;
+    font-size: 1.125rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  button:hover:not(:disabled) {
+    background-color: $surface2;
+  }
+
+  button:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: $font-meta;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $dim;
+  }
+
+  input {
+    width: 4.5rem;
+    min-height: 44px;
+    padding: 0.375rem 0.625rem;
+    border: 1px solid $border;
+    border-radius: $pill;
+    background-color: $surface;
+    color: $text;
+    font-family: $font-ui;
+    font-size: 1rem;
+    text-align: center;
+  }
+}
+
+.cooking-checklist {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.75rem;
+
+  li {
+    border-top: 1px solid $border;
+  }
+
+  li:first-child {
+    border-top: none;
+  }
+
+  label {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.375rem 0.75rem;
+    min-height: 44px;
+    padding: 0.625rem 0.25rem;
+    cursor: pointer;
+  }
+
+  input[type='checkbox'] {
+    accent-color: $accent;
+    width: 1.25rem;
+    height: 1.25rem;
+    flex: none;
+    align-self: center;
+  }
+
+  li.checked .cooking-ingredient-name,
+  li.checked .cooking-ingredient-amount {
+    color: $dim;
+    text-decoration: line-through;
+  }
+}
+
+.cooking-ingredient-name {
+  font-weight: 600;
+}
+
+.cooking-ingredient-amount {
+  font-family: $font-meta;
+  font-weight: 600;
+  color: $accent;
+}
+
+.cooking-ingredient-note {
+  color: $dim;
+  font-size: 0.9375rem;
+}
+
+.cooking-steps {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  li {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+
+  h3 {
+    font-size: 1.0625rem;
+  }
+
+  p {
+    margin-top: 0.25rem;
+  }
+
+  li.checked h3,
+  li.checked p {
+    color: $dim;
+  }
+
+  li.checked h3 {
+    text-decoration: line-through;
+  }
+}
+
+.cooking-step-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  cursor: pointer;
+
+  input[type='checkbox'] {
+    accent-color: $accent;
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+
+.cooking-tips {
+  margin-top: 0.75rem;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+// Cooking mode: one big step, progress bar, timer, thumb actions.
+.cooking-mode {
+  margin-top: $section-gap;
+  border: 2px solid $accent;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: $card-pad;
+  scroll-margin-top: 4.5rem;
+
+  h2 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    margin-top: 0.75rem;
+  }
+}
+
+.cooking-progress {
+  height: 8px;
+  border-radius: $pill;
+  background-color: $surface2;
+  border: 1px solid $border;
+  overflow: hidden;
+  margin-top: 0.5rem;
+
+  span {
+    display: block;
+    height: 100%;
+    background-color: $accent;
+    transition: width 0.2s ease;
+  }
+}
+
+.cooking-mode-body {
+  font-size: 1.25rem;
+  line-height: 1.7;
+  margin-top: 0.75rem;
+}
+
+.cooking-timer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.625rem;
+  margin-top: 1rem;
+}
+
+.cooking-timer-clock {
+  font-family: $font-meta;
+  font-size: 1.75rem;
+  font-weight: 600;
+  min-width: 5.5rem;
+}
+
+.cooking-timer-clock.done {
+  color: $teal;
+}
+
+.cooking-mode-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 1.25rem;
+
+  .cooking-button {
+    flex: 1 1 auto;
+  }
+}
+
+// Editor.
+.cooking-editor {
+  margin-top: $section-gap;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+    font-family: $font-meta;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $dim;
+  }
+
+  input,
+  textarea {
+    font-family: $font-ui;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: normal;
+    text-transform: none;
+    color: $text;
+    background-color: $surface;
+    border: 1px solid $border;
+    border-radius: $radius-sm;
+    padding: 0.625rem 0.875rem;
+    min-height: 44px;
+    width: 100%;
+  }
+
+  textarea {
+    line-height: 1.6;
+    resize: vertical;
+  }
+
+  fieldset {
+    border: 1px solid $border;
+    border-radius: $radius;
+    background-color: $surface;
+    padding: $card-pad;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+  }
+
+  legend {
+    font-family: $font-meta;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $text;
+    padding: 0 0.5rem;
+  }
+}
+
+.cooking-editor-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .cooking-editor-row {
+    grid-template-columns: 10rem 1fr;
+  }
+}
+
+.cooking-editor-item {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 0.875rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background-color: $bg;
+}
+
+.cooking-editor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 720px) {
+  .cooking-editor-grid {
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+  }
+}
+
+.cooking-row-controls {
+  display: flex;
+  gap: 0.5rem;
+
+  button {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.4375rem 0.875rem;
+    border: 1px solid $border;
+    border-radius: $pill;
+    background-color: $surface;
+    color: $text;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  button:hover:not(:disabled) {
+    background-color: $surface2;
+  }
+
+  button:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+}
+
+.cooking-field-error {
+  font-family: $font-ui;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  color: $red;
+}
+
+.cooking-editor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.cooking-danger {
+  margin-top: $section-gap;
+  border: 1px solid $red;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: $card-pad;
+
+  h2 {
+    font-size: 1.125rem;
+    color: $red;
+  }
+
+  p {
+    margin: 0.625rem 0 1rem;
+  }
+}
+
+// Print: recipe content only, no chrome/controls.
+@media print {
+  .site-nav,
+  .site-footer,
+  .back-to-top,
+  .cooking-header-actions,
+  .cooking-mode,
+  .cooking-scaler button,
+  .cooking-editor,
+  .cooking-danger {
+    display: none !important;
+  }
+
+  .cooking-page {
+    padding: 0;
+  }
+
+  .cooking-header,
+  .cooking-section {
+    border: none;
+    background: none;
+    padding: 0.5rem 0;
+  }
+}
+
+.cooking-slug-url {
+  text-transform: none;
+  letter-spacing: normal;
+}

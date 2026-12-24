@@ -18,13 +18,15 @@ interface NavEntry {
 // Display order mirrors the homepage top-to-bottom. Contact targets the
 // footer contact block, which lives on every page. Anchors are relative
 // so they stay on whichever main domain served the page; the Study link
-// is host-derived (study.panpaul.com on panpaul.com, etc.).
-function navLinks(studyHref: string): NavEntry[] {
+// are host-derived (study.panpaul.com / cooking.panpaul.com on
+// panpaul.com, etc.).
+function navLinks(studyHref: string, cookingHref: string): NavEntry[] {
   return [
     { label: 'About', href: '/#about', hash: '#about' },
     { label: 'Experience', href: '/#experience', hash: '#experience' },
     { label: 'Projects', href: '/#projects', hash: '#projects' },
     { label: 'Study', href: studyHref, isPage: true },
+    { label: 'Cooking', href: cookingHref, isPage: true },
     { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
   ]
 }
@@ -34,8 +36,17 @@ function navLinks(studyHref: string): NavEntry[] {
 const BAND_TOP_FRACTION = 0.2
 const BAND_BOTTOM_FRACTION = 0.45
 
-export default function SiteNav({ studyHref }: { studyHref: string }) {
-  const NAV_LINKS = useMemo(() => navLinks(studyHref), [studyHref])
+export default function SiteNav({
+  studyHref,
+  cookingHref,
+}: {
+  studyHref: string
+  cookingHref: string
+}) {
+  const NAV_LINKS = useMemo(
+    () => navLinks(studyHref, cookingHref),
+    [studyHref, cookingHref],
+  )
   const pathname = usePathname()
   const [activeHash, setActiveHash] = useState('')
   const [menuOpen, setMenuOpen] = useState(false)
@@ -127,11 +138,18 @@ export default function SiteNav({ studyHref }: { studyHref: string }) {
     ) ||
     (typeof window !== 'undefined' &&
       window.location.hostname.startsWith('study.'))
+  const cookingActive =
+    pathname === '/recipes' ||
+    pathname.startsWith('/recipes/') ||
+    (typeof window !== 'undefined' &&
+      window.location.hostname.startsWith('cooking.'))
   const homeActive = onHome && activeHash === ''
 
   const renderLink = (link: NavEntry) => {
     const active = link.isPage
-      ? studyActive
+      ? link.label === 'Cooking'
+        ? cookingActive
+        : studyActive
       : onHome && activeHash === link.hash
     return (
       <Link

@@ -14,12 +14,15 @@ export default function StudyGate({
   intro,
   backHref,
   backLabel = 'Study',
+  mergePrompt = true,
   children,
 }: {
   title: string
   intro: ReactNode
   backHref?: string
   backLabel?: string
+  /** Signed-out study-progress merge prompt; off on cooking pages. */
+  mergePrompt?: boolean
   children: ReactNode
 }) {
   const back = backHref ? (
@@ -34,7 +37,7 @@ export default function StudyGate({
         <h1>{title}</h1>
         {intro}
       </header>
-      <LocalMergePrompt />
+      {mergePrompt ? <LocalMergePrompt /> : null}
       {children}
     </main>
   )

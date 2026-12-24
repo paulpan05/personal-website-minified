@@ -13,6 +13,11 @@ import {
   type NavEntry,
 } from '@/lib/study/sections'
 
+/** Routes that only exist on cooking-serving hosts. */
+function isCookingRoute(pathname: string): boolean {
+  return pathname === '/recipes' || pathname.startsWith('/recipes/')
+}
+
 /** Routes that only exist on study-serving hosts. */
 const AUTH_ROUTES = [
   '/sign-in',
@@ -231,38 +236,137 @@ function StudyFooter({ parentSite }: { parentSite: ParentSite }) {
   )
 }
 
+
+function CookingNav({ parentSite }: { parentSite: ParentSite }) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const hubActive = pathname === '/'
+  const addActive = pathname === '/recipes/new'
+  const recipesActive =
+    hubActive ||
+    (pathname.startsWith('/recipes/') && !addActive)
+  return (
+    <nav
+      className="site-nav study-nav cooking-nav"
+      aria-label="Cooking"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <Link
+        href="/"
+        className={`site-wordmark${hubActive ? ' active' : ''}`}
+        aria-current={hubActive ? 'page' : undefined}
+      >
+        Cooking
+      </Link>
+      <span
+        id="cooking-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href="/"
+          aria-current={recipesActive ? 'page' : undefined}
+          className={[recipesActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Recipes
+        </Link>
+        <Link
+          href="/recipes/new"
+          aria-current={addActive ? 'page' : undefined}
+          className={[addActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Add recipe
+        </Link>
+        <AccountLink />
+        <a className="study-external" href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="cooking-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function CookingFooter({ parentSite }: { parentSite: ParentSite }) {
+  return (
+    <footer className="site-footer study-footer cooking-footer">
+      <Link href="/" className="site-wordmark" aria-label="Cooking home">
+        Cooking
+      </Link>
+      <nav className="site-links" aria-label="Cooking footer">
+        <Link href="/">Recipes</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
 /**
- * Host-conditional chrome. Study subdomains get the Study Hub
- * header/footer; main hosts keep the personal chrome. On localhost
- * and Workers previews (which serve both), study routes get study
- * chrome and everything else personal chrome — study routes 404 on
- * main hosts, so route alone is a safe signal there.
+ * Host-conditional chrome. Cooking subdomains get the Cooking
+ * header/footer, study subdomains the Study Hub header/footer,
+ * main hosts the personal chrome. On localhost and Workers
+ * previews (which serve every app), cooking routes get cooking
+ * chrome, study routes study chrome, and everything else personal
+ * chrome — app routes 404 on the other hosts, so route alone is a
+ * safe signal there. Shared auth routes follow the host (study
+ * chrome on localhost, where the host cannot tell them apart).
  */
 export default function SiteChrome({
   studyHost,
+  cookingHost,
   parentSite,
   mainSite,
   children,
 }: {
   studyHost: boolean
+  cookingHost: boolean
   parentSite: ParentSite
   mainSite: MainSite
   children: React.ReactNode
 }) {
   const pathname = usePathname()
-  const study = studyHost || isStudyRoute(pathname)
+  const cooking = cookingHost || isCookingRoute(pathname)
+  const study = !cooking && (studyHost || isStudyRoute(pathname))
   return (
     <>
-      {study ? (
+      {cooking ? (
+        <CookingNav parentSite={parentSite} />
+      ) : study ? (
         <StudyNav parentSite={parentSite} />
       ) : (
-        <SiteNav studyHref={mainSite.studyHref} />
+        <SiteNav studyHref={mainSite.studyHref} cookingHref={mainSite.cookingHref} />
       )}
       {children}
-      {study ? (
+      {cooking ? (
+        <CookingFooter parentSite={parentSite} />
+      ) : study ? (
         <StudyFooter parentSite={parentSite} />
       ) : (
-        <SiteFooter studyHref={mainSite.studyHref} />
+        <SiteFooter studyHref={mainSite.studyHref} cookingHref={mainSite.cookingHref} />
       )}
     </>
   )

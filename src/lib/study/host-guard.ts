@@ -1,17 +1,54 @@
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
-import { isStudyServingHost } from './hosts'
+import {
+  isAuthServingHost,
+  isCookingServingHost,
+  isStudyServingHost,
+} from './hosts'
 
-/** 404 study pages on non-study hosts (main site unaffected). */
+async function requestHost(): Promise<string> {
+  return (await headers()).get('host') ?? ''
+}
+
+function apiHostBlock(
+  request: Request,
+  allowed: (host: string) => boolean,
+): Response | null {
+  const host = request.headers.get('host') ?? new URL(request.url).hostname
+  return allowed(host)
+    ? null
+    : Response.json({ error: 'not found' }, { status: 404 })
+}
+
+/** 404 study pages on non-study hosts (main/cooking unaffected). */
 export async function assertStudyHost(): Promise<void> {
-  const host = (await headers()).get('host') ?? ''
-  if (!isStudyServingHost(host)) notFound()
+  if (!isStudyServingHost(await requestHost())) notFound()
 }
 
 /** 404 response for study APIs on non-study hosts, else null. */
 export function studyApiHostBlock(request: Request): Response | null {
-  const host = request.headers.get('host') ?? new URL(request.url).hostname
-  return isStudyServingHost(host)
-    ? null
-    : Response.json({ error: 'not found' }, { status: 404 })
+  return apiHostBlock(request, isStudyServingHost)
+}
+
+/** 404 cooking pages on non-cooking hosts (main/study unaffected). */
+export async function assertCookingHost(): Promise<void> {
+  if (!isCookingServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for cooking APIs on non-cooking hosts, else null. */
+export function cookingApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isCookingServingHost)
+}
+
+/**
+ * 404 shared auth pages (/sign-in, /account, /privacy, …) except on
+ * study/cooking serving hosts. Main hosts still 404.
+ */
+export async function assertAuthHost(): Promise<void> {
+  if (!isAuthServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for /api/auth except on auth serving hosts. */
+export function authApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isAuthServingHost)
 }

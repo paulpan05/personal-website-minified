@@ -1,0 +1,151 @@
+# Cooking (cooking.paulpan.net / cooking.panpaul.com) — public recipes, owner editing
+
+Recipes in D1, open to browse signed-out; only the owner account
+can add/edit/delete. Same Worker, same repo, same Better Auth
+account as the Study hub (see `docs/study.md`).
+
+- **Hub** (`/` on cooking hosts): recipe cards, search over
+  title/description/tags/ingredient names, tag chips derived from
+  the data (default view shows everything).
+- **Recipe** (`/recipes/<slug>`): servings scaler (numeric amounts
+  scale proportionally; non-numeric amounts like 少许 stay as
+  written), ingredient/step check-off (persisted per recipe in
+  localStorage), cooking mode (one step at a time, progress,
+  optional per-step timer from `minutes`, Wake Lock when the
+  browser allows it), tips, print styles.
+- **Editor** (`/recipes/new`, `/recipes/<slug>/edit`): owner-only.
+  Ingredient/step rows with add/remove/reorder, slug auto-suggested
+  from ASCII titles (type it for Chinese titles), tags, tips.
+  Drafts autosave to localStorage per new/slug with a visible saved
+  state, restore on refresh, and clear on successful save.
+
+## Hosts and privacy model
+
+Cooking is served natively at the root of `cooking.paulpan.net`
+(canonical) and `cooking.panpaul.com` by the `personal-website`
+Worker, exactly like Study: host-switching root page/layout/chrome
+(`src/lib/study/hosts.ts` is the single source of truth for
+study/cooking/main pairing), host-guarded routes
+(`src/lib/study/host-guard.ts`). Main hosts and study hosts 404 all
+cooking routes/APIs; cooking hosts 404 study routes/APIs.
+Localhost/Workers previews serve every app (route decides chrome).
+
+Content is public and `noindex`, absent from the sitemap. No edge
+gate. Writes fail closed server-side: signed-out → 401, signed-in
+non-owner → 403, no DB binding or missing `recipes` table → 503
+with an explicit unavailable message (hub shows a distinct
+unavailable state, never a fake empty list).
+
+**Owner rule:** a write requires a Better Auth session (verified
+email) whose provisioned `study_users` row is the canonical owner
+row (`id = 'owner'`, claimed by verified-email match in
+`src/lib/study/identity.ts`). The client never sends a user id.
+`GET /api/recipes/session` is the chrome/editor probe
+(`{signedIn, isOwner, available}`).
+
+## Auth on cooking hosts
+
+The shared auth surface (`/sign-in`, `/sign-up`,
+`/forgot-password`, `/reset-password`, `/verify-email`,
+`/account`, `/privacy`, `/api/auth`) serves on cooking hosts as
+well as study hosts; main hosts still 404. Copy, titles, app name,
+and email subjects are host-aware (Cooking vs Study Hub);
+verification/reset mail comes from
+`no-reply@auth.<parent domain>` (cooking.panpaul.com →
+`no-reply@auth.panpaul.com`, already onboarded for Study). The
+sign-in page accepts a validated same-site `?next=` return path
+(the editor links there), landing back in the editor after
+sign-in; plain sign-in lands on the cooking hub. Sessions are
+host-scoped cookies: signing in on Study does not sign you in on
+Cooking, but it is the same account.
+
+**Google SSO is study-only for now.** The Google OAuth client's
+redirect URIs are registered only for the study hosts, so the
+provider and button are disabled on cooking hosts
+(email/password only) rather than sending users into a
+`redirect_uri_mismatch`. To enable it later: add
+`https://cooking.paulpan.net/api/auth/callback/google` and
+`https://cooking.panpaul.com/api/auth/callback/google` as
+authorized redirect URIs in Google Cloud Console, then remove the
+`isCookingHost` gates in `src/lib/study/auth.ts` and the
+sign-in/sign-up pages.
+
+## Data
+
+Migration `0012` creates `recipes` in the `personal-website` D1
+database (binding `DB`): `id`, unique `slug`, `title`,
+`description`, `servings` (base servings the amounts are written
+for), `ingredients`/`steps`/`tips`/`tags` as JSON text
+(ingredient `{name, amount|null, unit, note}`, step
+`{title, body, minutes|null}`), timestamps; slug + updated_at
+indexes. It seeds 麻婆豆腐 (`mapo-tofu`, base 2 servings for a
+2–3 人份 recipe) with a fixed id and `INSERT OR IGNORE`, so
+re-running never overwrites owner edits.
+
+API (`src/lib/cooking/recipes-server.ts`, validation shared with
+the editor in `src/lib/cooking/recipes.ts`):
+
+- `GET /api/recipes` — public summaries (incl. ingredient names
+  for search)
+- `POST /api/recipes` — owner create (201; slug conflict → 409)
+- `GET /api/recipes/<slug>` — public detail
+- `PUT /api/recipes/<slug>` — owner update (slug may change)
+- `DELETE /api/recipes/<slug>` — owner delete
+- `GET /api/recipes/session` — session/owner probe
+
+Validation is server-side: title required ≤200 chars, slug
+`^[a-z0-9]+(-[a-z0-9]+)*$` ≤80 (`new`/`session` reserved),
+servings 1–100, ingredient/step/tip/tag count and length caps,
+amount/minutes finite ≥0 or null. Invalid → 400 with the reason.
+
+**Preview warning:** Workers Builds previews share the production
+D1 (see AGENTS.md landmines). A preview deploy's owner-signed-in
+recipe writes hit production recipes. Browse previews signed out,
+or accept that edits are real.
+
+## Rollout (in order)
+
+1. Apply migration `0012` to production D1:
+   `npx wrangler d1 migrations apply DB --remote` (or paste
+   `migrations/0012_cooking_recipes.sql` into the D1 console and
+   record it in `d1_migrations`). Verify:
+   `SELECT slug, title, servings FROM recipes;` lists `mapo-tofu`.
+   Safe before the code deploy: nothing reads `recipes` yet. If
+   the code deploys first, cooking answers explicit 503s until the
+   table exists — still safe, just unavailable.
+2. Merge/deploy the site (Workers Builds on merge to `main`).
+   Verify main + study hosts unchanged and cooking routes 404
+   there.
+3. Add the custom domains to the `personal-website` Worker in the
+   Cloudflare dashboard (Workers & Pages → personal-website →
+   Settings → Domains & Routes → Add custom domain):
+   `cooking.paulpan.net`, then `cooking.panpaul.com`. This creates
+   the proxied DNS records; no `wrangler.jsonc` change (domains
+   are dashboard-managed, like study). Add domains only after the
+   deploy, or the new hosts briefly serve the homepage.
+4. Verify live on both cooking hosts: hub lists 麻婆豆腐, detail
+   scales/checks/cooking-mode works, signed-out writes 401,
+   owner sign-in (email/password) → add/edit/delete a test recipe
+   → delete it, non-owner account gets 403 on write. Confirm
+   study + main hosts still behave.
+5. Optional later: Google SSO redirect URIs (above).
+
+## Adding a recipe
+
+Owner signs in on either cooking host → Add recipe → fill in
+title/slug/servings/tags, ingredient rows (leave Amount empty for
+少许-style amounts; put the wording in Note), steps (Timer minutes
+only where a timer helps), tips one per line → Save. Drafts
+autosave in the browser until saved.
+
+## Local development
+
+Without a DB binding (`next start`) the hub/API show the explicit
+unavailable state. Full stack: apply migrations locally
+(`npx wrangler d1 migrations apply DB --local`), then
+`npm run preview` (Worker on :8787 with local D1). Reach the
+cooking hub locally with a host-resolver mapping, e.g. Chromium
+`--host-resolver-rules="MAP cooking.paulpan.net 127.0.0.1"` and
+`http://cooking.paulpan.net:8787/`; `/recipes/*` routes also work
+on plain localhost. Kill preview/workerd leftovers when done
+(AGENTS.md).
