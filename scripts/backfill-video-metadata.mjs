@@ -51,7 +51,7 @@ import { homedir, tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 
 const LANGUAGES = ['cpp', 'java', 'python', 'go', 'javascript']
-const SECTIONS = ['system-design', 'dsa']
+const SECTIONS = ['system-design', 'dsa', 'leadership']
 const TIERS = ['short', 'deep']
 
 const args = process.argv.slice(2)
@@ -145,6 +145,12 @@ function sidecarFor(dir, identity, name) {
   const updatedAt = meta.generatedAt ?? new Date().toISOString()
   const tiers = {}
   for (const tier of TIERS) {
+    // Short-only sections (Leadership) legitimately lack a deep tier:
+    // skip a tier only when neither its duration nor any file exists.
+    const anyFile = ['mp4', 'vtt'].some((ext) =>
+      existsSync(join(dir, `${tier}.${ext}`)),
+    ) || existsSync(join(dir, `${tier}-transcript.md`))
+    if (!meta.tiers?.[tier]?.durationSec && !anyFile) continue
     const files = {
       video: `${tier}.mp4`,
       captions: `${tier}.vtt`,
@@ -240,8 +246,9 @@ for (const unit of units) {
     else library++
     console.log(
       `${upload ? 'uploaded' : 'generated'} ${unit.key} ` +
-        `(short ${sidecar.tiers.short.durationSec}s/${sidecar.tiers.short.chapters.length}ch, ` +
-        `deep ${sidecar.tiers.deep.durationSec}s/${sidecar.tiers.deep.chapters.length}ch)`,
+        `(${Object.entries(sidecar.tiers)
+          .map(([t, v]) => `${t} ${v.durationSec}s/${v.chapters.length}ch`)
+          .join(', ')})`,
     )
   } catch (error) {
     failures++

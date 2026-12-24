@@ -38,8 +38,7 @@ export default function LeadershipSection() {
           <p>
             Lectures in this section are short-only by design —
             leadership is judgment, not derivation, so there is no
-            deep-dive tier. Short lectures are batched
-            after module content; the assigned reading is the spine until then.
+            deep-dive tier; the assigned reading remains the spine.
           </p>
           <p>
             Provenance caveat: the assigned practitioner books are
