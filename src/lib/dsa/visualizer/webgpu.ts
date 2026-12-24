@@ -92,20 +92,40 @@ export interface AdapterInfo {
 }
 
 export interface ScaleResult {
-  kernel: ScaleKernel; n: number; ok: boolean; detail: string;
+  kernel: ScaleKernel; n: number; seed: number; ok: boolean; detail: string;
   gpuMedianMs: number; cpuMs: number; runsMs: number[];
   throughput: string; sample: number[]; bins?: number[];
 }
 
+/** A result may only display for the exact run parameters that produced it. */
+export function resultMatchesSelection(
+  result: ScaleResult, kernel: ScaleKernel, n: number, seed: number,
+): boolean {
+  return result.kernel === kernel && result.n === n && result.seed === seed;
+}
+
+/** Heading derived from the result's own parameters, never current selection. */
+export function scaleResultHeading(result: ScaleResult): string {
+  const title = SCALE_KERNELS.find((k) => k.id === result.kernel)?.title ?? result.kernel;
+  return `${result.ok ? "✓ Verified" : "✗ Verification failed"} — ${title}, n=${result.n.toLocaleString()}, seed=${result.seed}`;
+}
+
+/** Accurate next-step advice per failure class (no blanket "smaller n"). */
+export function scaleErrorAdvice(error: unknown): string {
+  const msg = error instanceof Error ? error.message : String(error);
+  if (msg === "cancelled") return "Run cancelled between iterations.";
+  if (/consumed|requestDevice|device.*lost|lost.*device/i.test(msg))
+    return `GPU run failed: ${msg}. The GPU device was lost or unavailable — Run again to re-acquire it.`;
+  if (/out of memory|oom|buffer.*(size|too large)|maxBufferSize|allocation/i.test(msg))
+    return `GPU run failed: ${msg}. Try a smaller n, then Run again.`;
+  return `GPU run failed: ${msg}. Run again; if it persists, reload the page.`;
+}
+
 const STORAGE = 0x0080, COPY_SRC = 0x0004, COPY_DST = 0x0008, MAP_READ = 0x0001, UNIFORM = 0x0040;
 
-export async function getAdapter(): Promise<{ adapter: Any; info: AdapterInfo } | { error: string }> {
-  const gpu = (navigator as Any).gpu;
-  if (!gpu) return { error: "WebGPU is not available in this browser (navigator.gpu is missing). Scale mode requires WebGPU; Learn mode works without it." };
-  const adapter = await gpu.requestAdapter();
-  if (!adapter) return { error: "No WebGPU adapter was returned by this browser/device. Scale mode requires a GPU adapter; Learn mode works without it." };
+function adapterInfo(adapter: Any): AdapterInfo {
   const info = adapter.info ?? {};
-  return { adapter, info: {
+  return {
     vendor: info.vendor || "not exposed",
     architecture: info.architecture || "not exposed",
     description: info.description || "not exposed",
@@ -113,7 +133,70 @@ export async function getAdapter(): Promise<{ adapter: Any; info: AdapterInfo } 
     maxWorkgroupSizeX: adapter.limits?.maxComputeWorkgroupSizeX ?? 0,
     timestampQuery: adapter.features?.has?.("timestamp-query") ?? false,
     shaderF16: adapter.features?.has?.("shader-f16") ?? false,
-  } };
+  };
+}
+
+/**
+ * Owns the adapter/device lifecycle for Scale mode.
+ *
+ * A GPUAdapter is consumed by requestDevice() in Chrome: a second
+ * requestDevice() on the same adapter throws. So the adapter is
+ * probed once for info, the device is created once and reused across
+ * runs, and only a lost device triggers re-requesting adapter+device.
+ * Concurrent getDevice() calls share one in-flight acquisition.
+ */
+export class GpuDeviceManager {
+  private gpuProvider: () => Any;
+  private adapter: Any = null;
+  private info: AdapterInfo | null = null;
+  private device: Any = null;
+  private pending: Promise<Any> | null = null;
+
+  constructor(gpuProvider: () => Any = () => (navigator as Any).gpu) {
+    this.gpuProvider = gpuProvider;
+  }
+
+  /** Probe adapter info without consuming the adapter. */
+  async probe(): Promise<{ info: AdapterInfo } | { error: string }> {
+    if (this.info) return { info: this.info };
+    const gpu = this.gpuProvider();
+    if (!gpu) return { error: "WebGPU is not available in this browser (navigator.gpu is missing). Scale mode requires WebGPU; Learn mode works without it." };
+    const adapter = await gpu.requestAdapter();
+    if (!adapter) return { error: "No WebGPU adapter was returned by this browser/device. Scale mode requires a GPU adapter; Learn mode works without it." };
+    this.adapter = adapter;
+    this.info = adapterInfo(adapter);
+    return { info: this.info };
+  }
+
+  /** The shared device, created once; re-acquired only after loss. */
+  async getDevice(): Promise<Any> {
+    if (this.device) return this.device;
+    if (this.pending) return this.pending;
+    this.pending = (async () => {
+      const probed = await this.probe();
+      if ("error" in probed) throw new Error(probed.error);
+      const device = await this.adapter.requestDevice();
+      this.device = device;
+      // A lost device (and its consumed adapter) must not be reused:
+      // the next getDevice() re-requests adapter + device.
+      device.lost?.then(() => {
+        if (this.device === device) {
+          this.device = null; this.adapter = null; this.info = null;
+        }
+      }).catch(() => { /* lost promise itself never rejects per spec */ });
+      return device;
+    })();
+    try {
+      return await this.pending;
+    } finally {
+      this.pending = null;
+    }
+  }
+
+  /** Drop cached adapter/device after a device-class failure. */
+  invalidate(): void {
+    this.device = null; this.adapter = null; this.info = null; this.pending = null;
+  }
 }
 
 function seededData(n: number, seed: number, modulus: number): Uint32Array {
@@ -126,19 +209,42 @@ function seededData(n: number, seed: number, modulus: number): Uint32Array {
   return out;
 }
 
+// Pipelines are cached per device: the device now outlives a single
+// run, so recompiling shaders every iteration would be waste.
+const pipelineCache = new WeakMap<object, Map<string, Any>>();
+function pipelineFor(device: Any, code: string): Any {
+  let byCode = pipelineCache.get(device);
+  if (!byCode) { byCode = new Map(); pipelineCache.set(device, byCode); }
+  let pipe = byCode.get(code);
+  if (!pipe) {
+    pipe = device.createComputePipeline({
+      layout: "auto", compute: { module: device.createShaderModule({ code }), entryPoint: "main" },
+    });
+    byCode.set(code, pipe);
+  }
+  return pipe;
+}
+
 async function runOnce(device: Any, kernel: ScaleKernel, input: Uint32Array): Promise<Uint32Array> {
   const n = input.length;
   const bytes = n * 4;
-  const dataBuf = device.createBuffer({ size: bytes, usage: STORAGE | COPY_SRC | COPY_DST });
+  // The device is reused across runs, so every buffer created here is
+  // destroyed before returning (previously device.destroy() hid this).
+  const buffers: Any[] = [];
+  const makeBuffer = (desc: Any) => {
+    const b = device.createBuffer(desc);
+    buffers.push(b);
+    return b;
+  };
+  try {
+  const dataBuf = makeBuffer({ size: bytes, usage: STORAGE | COPY_SRC | COPY_DST });
   device.queue.writeBuffer(dataBuf, 0, input);
   const uniform = (vals: number[]) => {
-    const b = device.createBuffer({ size: 16, usage: UNIFORM | COPY_DST });
+    const b = makeBuffer({ size: 16, usage: UNIFORM | COPY_DST });
     device.queue.writeBuffer(b, 0, new Uint32Array(vals));
     return b;
   };
-  const pipeline = (code: string) => device.createComputePipeline({
-    layout: "auto", compute: { module: device.createShaderModule({ code }), entryPoint: "main" },
-  });
+  const pipeline = (code: string) => pipelineFor(device, code);
   const dispatch = (pipe: Any, entries: Any[], groups: number) => {
     const enc = device.createCommandEncoder();
     const pass = enc.beginComputePass();
@@ -161,7 +267,7 @@ async function runOnce(device: Any, kernel: ScaleKernel, input: Uint32Array): Pr
         ], groups);
   } else if (kernel === "prefix-sum") {
     const blocks = groups;
-    const sumsBuf = device.createBuffer({ size: blocks * 4, usage: STORAGE | COPY_SRC | COPY_DST });
+    const sumsBuf = makeBuffer({ size: blocks * 4, usage: STORAGE | COPY_SRC | COPY_DST });
     dispatch(pipeline(SCAN_BLOCK_WGSL), [
       { binding: 0, resource: { buffer: dataBuf } },
       { binding: 1, resource: { buffer: sumsBuf } },
@@ -170,7 +276,7 @@ async function runOnce(device: Any, kernel: ScaleKernel, input: Uint32Array): Pr
     const sums = await readBuffer(device, sumsBuf, blocks);
     const offsets = new Uint32Array(blocks);
     for (let i = 1; i < blocks; i++) offsets[i] = offsets[i - 1] + sums[i - 1];
-    const offBuf = device.createBuffer({ size: blocks * 4, usage: STORAGE | COPY_DST });
+    const offBuf = makeBuffer({ size: blocks * 4, usage: STORAGE | COPY_DST });
     device.queue.writeBuffer(offBuf, 0, offsets);
     dispatch(pipeline(SCAN_ADD_WGSL), [
       { binding: 0, resource: { buffer: dataBuf } },
@@ -178,7 +284,7 @@ async function runOnce(device: Any, kernel: ScaleKernel, input: Uint32Array): Pr
       { binding: 2, resource: { buffer: uniform([n, 0, 0, 0]) } },
     ], groups);
   } else {
-    const binsBuf = device.createBuffer({ size: 256 * 4, usage: STORAGE | COPY_SRC | COPY_DST });
+    const binsBuf = makeBuffer({ size: 256 * 4, usage: STORAGE | COPY_SRC | COPY_DST });
     dispatch(pipeline(HISTOGRAM_WGSL), [
       { binding: 0, resource: { buffer: dataBuf } },
       { binding: 1, resource: { buffer: binsBuf } },
@@ -186,7 +292,10 @@ async function runOnce(device: Any, kernel: ScaleKernel, input: Uint32Array): Pr
     ], groups);
     outBuf = binsBuf; outLen = 256;
   }
-  return readBuffer(device, outBuf, outLen);
+  return await readBuffer(device, outBuf, outLen);
+  } finally {
+    for (const b of buffers) b.destroy?.();
+  }
 }
 
 async function readBuffer(device: Any, buf: Any, len: number): Promise<Uint32Array> {
@@ -197,15 +306,19 @@ async function readBuffer(device: Any, buf: Any, len: number): Promise<Uint32Arr
   await staging.mapAsync(MAP_READ);
   const out = new Uint32Array(staging.getMappedRange().slice(0));
   staging.unmap();
+  staging.destroy?.();
   return out;
 }
 
+/**
+ * Run one kernel on an already-acquired device (see GpuDeviceManager).
+ * The device is NOT destroyed here: it is shared across runs.
+ */
 export async function runScale(
-  adapter: Any, kernel: ScaleKernel, n: number, seed: number,
+  device: Any, kernel: ScaleKernel, n: number, seed: number,
   isCancelled: () => boolean,
 ): Promise<ScaleResult> {
-  const device = await adapter.requestDevice();
-  try {
+  {
     const modulus = kernel === "prefix-sum" ? 4 : 1_000_000;
     const input = seededData(n, seed, modulus);
     // CPU reference (timed once; it is the correctness oracle).
@@ -238,7 +351,7 @@ export async function runScale(
       if (got[i] !== expected[i]) { ok = false; firstBad = i; break; }
     const perSec = n / (median / 1000);
     return {
-      kernel, n, ok,
+      kernel, n, seed, ok,
       detail: ok
         ? `Verified element-for-element against CPU reference (${expected.length.toLocaleString()} values).`
         : `MISMATCH at index ${firstBad}: GPU=${got?.[firstBad]} CPU=${expected[firstBad]}. Speed is not reported as a result for wrong output.`,
@@ -247,7 +360,5 @@ export async function runScale(
       sample: got ? Array.from(got.slice(0, 48)) : [],
       bins: kernel === "histogram" && got ? Array.from(got) : undefined,
     };
-  } finally {
-    device.destroy?.();
   }
 }

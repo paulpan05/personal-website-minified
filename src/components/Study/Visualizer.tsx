@@ -9,7 +9,8 @@ import {
   type Preset, type TraceStep, type VisualizerId,
 } from '@/lib/dsa/visualizer/traces'
 import {
-  SCALE_KERNELS, getAdapter, runScale,
+  GpuDeviceManager, SCALE_KERNELS, resultMatchesSelection, runScale,
+  scaleErrorAdvice, scaleResultHeading,
   type AdapterInfo, type ScaleKernel, type ScaleResult,
 } from '@/lib/dsa/visualizer/webgpu'
 
@@ -292,7 +293,10 @@ function ScaleMode() {
   const [kernel, setKernel] = useState<ScaleKernel>('bitonic-sort')
   const [n, setN] = useState(262144)
   const [seed, setSeed] = useState(42)
-  const [adapter, setAdapter] = useState<{ raw: unknown; info: AdapterInfo } | null>(null)
+  const [adapterInfo, setAdapterInfo] = useState<AdapterInfo | null>(null)
+  // One manager per mount: it owns adapter/device reuse across runs
+  // (a GPUAdapter is consumed by requestDevice in Chrome).
+  const [gpu] = useState(() => new GpuDeviceManager())
   const [unsupported, setUnsupported] = useState('')
   const [running, setRunning] = useState(false)
   const [result, setResult] = useState<ScaleResult | null>(null)
@@ -301,27 +305,33 @@ function ScaleMode() {
 
   useEffect(() => {
     let live = true
-    getAdapter().then((r) => {
+    gpu.probe().then((r) => {
       if (!live) return
       if ('error' in r) setUnsupported(r.error)
-      else setAdapter({ raw: r.adapter, info: r.info })
+      else setAdapterInfo(r.info)
     }).catch((e) => { if (live) setUnsupported(`WebGPU adapter request failed: ${e instanceof Error ? e.message : String(e)}`) })
     return () => { live = false }
-  }, [])
+  }, [gpu])
 
   const run = useCallback(async () => {
-    if (!adapter) return
+    if (!adapterInfo) return
     cancelRef.current = false
     setRunning(true); setError(''); setResult(null)
     try {
-      const r = await runScale(adapter.raw, kernel, n, seed, () => cancelRef.current)
+      const device = await gpu.getDevice()
+      const r = await runScale(device, kernel, n, seed, () => cancelRef.current)
       setResult(r)
     } catch (e) {
-      setError(e instanceof Error && e.message === 'cancelled'
-        ? 'Run cancelled between iterations.'
-        : `GPU run failed: ${e instanceof Error ? e.message : String(e)}. Try a smaller n, then Run again.`)
+      // Device-class failures must not reuse a consumed adapter/device.
+      const msg = e instanceof Error ? e.message : String(e)
+      if (/consumed|requestDevice|device.*lost|lost.*device/i.test(msg)) gpu.invalidate()
+      setError(scaleErrorAdvice(e))
     } finally { setRunning(false) }
-  }, [adapter, kernel, n, seed])
+  }, [adapterInfo, gpu, kernel, n, seed])
+
+  // A verified result belongs to its run parameters only: changing
+  // kernel/n/seed clears it so stale numbers can never relabel.
+  const clearResult = () => { setResult(null); setError('') }
 
   const kernelMeta = SCALE_KERNELS.find((k) => k.id === kernel)!
   return (
@@ -333,33 +343,33 @@ function ScaleMode() {
         labeled as such because GPU timestamp queries are not assumed.
       </p>
       {unsupported && <p role="alert" className="viz-error">{unsupported}</p>}
-      {adapter && (
+      {adapterInfo && (
         <dl className="viz-counters viz-adapter">
-          <div><dt>vendor</dt><dd>{adapter.info.vendor}</dd></div>
-          <div><dt>architecture</dt><dd>{adapter.info.architecture}</dd></div>
-          <div><dt>max buffer</dt><dd>{adapter.info.maxBufferSize ? `${Math.round(adapter.info.maxBufferSize / 1048576)} MiB` : 'not exposed'}</dd></div>
-          <div><dt>timestamp-query</dt><dd>{adapter.info.timestampQuery ? 'yes' : 'no'}</dd></div>
-          <div><dt>shader-f16</dt><dd>{adapter.info.shaderF16 ? 'yes' : 'no'}</dd></div>
+          <div><dt>vendor</dt><dd>{adapterInfo.vendor}</dd></div>
+          <div><dt>architecture</dt><dd>{adapterInfo.architecture}</dd></div>
+          <div><dt>max buffer</dt><dd>{adapterInfo.maxBufferSize ? `${Math.round(adapterInfo.maxBufferSize / 1048576)} MiB` : 'not exposed'}</dd></div>
+          <div><dt>timestamp-query</dt><dd>{adapterInfo.timestampQuery ? 'yes' : 'no'}</dd></div>
+          <div><dt>shader-f16</dt><dd>{adapterInfo.shaderF16 ? 'yes' : 'no'}</dd></div>
         </dl>
       )}
       <div className="viz-algos" role="group" aria-label="Scale kernel">
         {SCALE_KERNELS.map((k) => (
           <button key={k.id} type="button" aria-pressed={kernel === k.id} disabled={running}
             className={kernel === k.id ? 'viz-pill viz-pill-on' : 'viz-pill'}
-            onClick={() => setKernel(k.id)}>{k.title}</button>
+            onClick={() => { setKernel(k.id); clearResult() }}>{k.title}</button>
         ))}
       </div>
       <p>{kernelMeta.note}</p>
       <div className="viz-controls">
         <label>n{' '}
-          <select value={n} disabled={running} onChange={(e) => setN(Number(e.target.value))}>
+          <select value={n} disabled={running} onChange={(e) => { setN(Number(e.target.value)); clearResult() }}>
             {[65536, 262144, 1048576].map((v) => <option key={v} value={v}>{v.toLocaleString()}</option>)}
           </select>
         </label>
         <label>Seed{' '}
-          <input type="number" value={seed} disabled={running} onChange={(e) => setSeed(Number(e.target.value))} />
+          <input type="number" value={seed} disabled={running} onChange={(e) => { setSeed(Number(e.target.value)); clearResult() }} />
         </label>
-        <button type="button" className="viz-btn viz-btn-primary" disabled={!adapter || running} onClick={() => void run()}>
+        <button type="button" className="viz-btn viz-btn-primary" disabled={!adapterInfo || running} onClick={() => void run()}>
           {running ? 'Running…' : '▶ Run on GPU'}
         </button>
         {running && (
@@ -367,9 +377,9 @@ function ScaleMode() {
         )}
       </div>
       {error && <p role="alert" className="viz-error">{error}</p>}
-      {result && (
+      {result && resultMatchesSelection(result, kernel, n, seed) && (
         <div className="viz-panel" role="status">
-          <h4>{result.ok ? '✓ Verified' : '✗ Verification failed'} — {kernelMeta.title}, n={result.n.toLocaleString()}</h4>
+          <h4>{scaleResultHeading(result)}</h4>
           <p>{result.detail}</p>
           {result.ok && (
             <dl className="viz-counters">
