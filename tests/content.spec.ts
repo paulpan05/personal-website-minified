@@ -26,6 +26,17 @@ import {
 	UNITS as LEADERSHIP_UNITS,
 } from "../src/lib/study/leadership/content";
 import { LEADERSHIP_RUBRICS } from "../src/lib/study/leadership/rubrics";
+import {
+	CARDS as GPU_CARDS,
+	GPU_EXERCISES,
+	PRACTICE as GPU_PRACTICE,
+	QUIZ as GPU_QUIZ,
+	UNITS as GPU_UNITS,
+} from "../src/lib/study/gpu/content";
+import { GPU_EXERCISES_SERVER } from "../src/lib/study/gpu/exercises-server";
+import { GPU_RUBRICS } from "../src/lib/study/gpu/rubrics";
+import { nextGpuPractice } from "../src/lib/study/gpu/next-practice";
+
 
 // Content integrity: vetted-source rule + judging completeness.
 // These run in Node (no browser) as part of `npm test`.
@@ -225,4 +236,115 @@ test("citation validator rejects missing/unresolved/locator-less/disallowed cita
 			sourceRefs: [{ sourceId: "ddia-2e", locator: "Ch. 1" }],
 		}),
 	).toEqual([]);
+});
+
+test("gpu content integrity: units, plans, assessment, mixed practice", () => {
+	unique(GPU_UNITS.map((u) => u.id), "gpu units");
+	unique(GPU_CARDS.map((c) => c.id), "gpu cards");
+	unique(GPU_QUIZ.map((q) => q.id), "gpu quiz");
+	unique(GPU_EXERCISES.map((e) => e.id), "gpu exercises");
+	unique(GPU_PRACTICE.map((p) => p.id), "gpu prompts");
+	// Practice ids share one route namespace: no exercise/prompt collision.
+	unique(
+		[...GPU_EXERCISES.map((e) => e.id), ...GPU_PRACTICE.map((p) => p.id)],
+		"gpu practice ids",
+	);
+	// Roadmap Module 2: 11 units, hours sum to the roadmap total,
+	// Accelerated = GPU-1,2,3,5,8,10 (A+N), groupings as mapped.
+	expect(GPU_UNITS.length).toBe(11);
+	expect(GPU_UNITS.reduce((sum, u) => sum + u.hours, 0)).toBe(54);
+	expect(GPU_UNITS.filter((u) => u.accelerated).map((u) => u.id)).toEqual([
+		"gpu-architecture-roofline",
+		"cuda-programming-model",
+		"coalescing-divergence-banks",
+		"tiling-shared-memory-matmul",
+		"flashattention-case-study",
+		"collectives-nccl",
+	]);
+	expect([...new Set(GPU_UNITS.map((u) => u.module))]).toEqual([
+		"Architecture",
+		"Programming model",
+		"Optimization",
+		"Systems",
+	]);
+	const unitIds = new Set(GPU_UNITS.map((u) => u.id));
+	for (const unit of GPU_UNITS) {
+		expect(unit.id).toMatch(/^[a-z0-9][a-z0-9-]{0,63}$/);
+		expect(unit.sources.length, `${unit.id} sources`).toBeGreaterThan(0);
+		for (const s of unit.sources) {
+			expect(s.url).toMatch(/^https?:\/\//);
+			expect(s.kind.length, `${unit.id} source kind`).toBeGreaterThan(0);
+		}
+		expect(unit.reading.length, `${unit.id} reading`).toBeGreaterThan(0);
+		expect(unit.hours, `${unit.id} hours`).toBeGreaterThan(0);
+		expect(unit.normalWeek, `${unit.id} week`).toBeGreaterThan(0);
+		// Every unit is assessed: cards and quiz cover each unit.
+		expect(GPU_CARDS.some((c) => c.unitId === unit.id), `${unit.id} cards`).toBe(true);
+		expect(GPU_QUIZ.some((q) => q.unitId === unit.id), `${unit.id} quiz`).toBe(true);
+		// Every unit has practice of exactly one kind (roadmap mapping).
+		const hasExercise = GPU_EXERCISES.some((e) => e.unitId === unit.id);
+		const hasPrompt = GPU_PRACTICE.some((p) => p.unitId === unit.id);
+		expect(hasExercise !== hasPrompt, `${unit.id} practice kind`).toBe(true);
+	}
+	for (const card of GPU_CARDS) expect(unitIds.has(card.unitId), card.id).toBe(true);
+	for (const q of GPU_QUIZ) {
+		expect(unitIds.has(q.unitId), q.id).toBe(true);
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+		expect(q.explanation.length).toBeGreaterThan(0);
+	}
+	// Judged surrogates: hidden tests + both references per exercise.
+	expect(GPU_EXERCISES_SERVER.length).toBe(GPU_EXERCISES.length);
+	for (const exercise of GPU_EXERCISES) {
+		expect(unitIds.has(exercise.unitId), exercise.id).toBe(true);
+		const server = GPU_EXERCISES_SERVER.find((e) => e.id === exercise.id);
+		expect(server, exercise.id).toBeTruthy();
+		if (!server) continue;
+		expect(server.tests.length, `${exercise.id} tests`).toBeGreaterThanOrEqual(5);
+		expect(server.referencePython.length, `${exercise.id} py ref`).toBeGreaterThan(0);
+		expect(server.referenceCpp.length, `${exercise.id} cpp ref`).toBeGreaterThan(0);
+		expect(exercise.sampleInput.length).toBeGreaterThan(0);
+		expect(exercise.sampleOutput.length).toBeGreaterThan(0);
+		// Sample is itself a hidden test with the stated output.
+		const sample = server.tests.find((t) => t.stdin === exercise.sampleInput);
+		expect(sample?.expectedStdout, `${exercise.id} sample`).toBe(exercise.sampleOutput);
+	}
+	// Rubric prompts: unit-linked, own answer sections, complete
+	// rubrics summing to 100.
+	expect(GPU_RUBRICS.length).toBe(GPU_PRACTICE.length);
+	for (const prompt of GPU_PRACTICE) {
+		expect(prompt.unitId && unitIds.has(prompt.unitId), prompt.id).toBe(true);
+		expect(prompt.answerSections?.length, prompt.id).toBeGreaterThan(0);
+		const rubric = GPU_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeTruthy();
+		if (!rubric) continue;
+		expect(validateRubric(prompt, rubric), prompt.id).toEqual([]);
+		expect(rubric.totalPoints, prompt.id).toBe(100);
+	}
+});
+
+test("gpu today next-practice interleaves kinds by unit order", () => {
+	const none = { submissions: [], rubricAttempts: [] };
+	expect(nextGpuPractice(none)?.href).toBe(
+		"/gpu/practice/gpu-ex-roofline-verdict",
+	);
+	// Accept exercises through GPU-6: next is the GPU-7 rubric prompt,
+	// proving rubric items surface in unit order, not after all code.
+	const throughPatterns = GPU_EXERCISES.filter(
+		(e) =>
+			GPU_UNITS.findIndex((u) => u.id === e.unitId) <=
+			GPU_UNITS.findIndex((u) => u.id === "parallel-patterns"),
+	).map((e) => ({ verdict: "accepted", exercise_id: e.id }));
+	expect(
+		nextGpuPractice({ submissions: throughPatterns, rubricAttempts: [] })?.href,
+	).toBe("/gpu/practice/gpu-tensor-core-design");
+	// Everything done: revisit the first item.
+	const all = {
+		submissions: GPU_EXERCISES.map((e) => ({
+			verdict: "accepted",
+			exercise_id: e.id,
+		})),
+		rubricAttempts: GPU_PRACTICE.map((p) => ({ prompt_id: p.id })),
+	};
+	expect(nextGpuPractice(all)?.label).toMatch(/^Revisit exercise:/);
 });

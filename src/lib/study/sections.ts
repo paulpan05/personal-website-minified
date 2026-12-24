@@ -78,6 +78,17 @@ export const SECTION_REGISTRY = [
     blurb:
       'Senior scope and project leadership from vetted practitioner sources (experience reports, not controlled evidence), with Normal and Accelerated plans, flashcards, quiz, and artifact practice self-judged against rubrics. A lecture accompanies every unit.',
   },
+  {
+    id: 'gpu',
+    label: 'GPU / CUDA Systems',
+    navLabel: 'GPU',
+    route: '/gpu',
+    practiceKinds: ['code', 'rubric'],
+    lectureSectionId: 'gpu',
+    navGroup: 'Engineering',
+    blurb:
+      'GPU architecture and CUDA systems from vetted sources (PMPP, Roofline and FlashAttention papers, version-pinned NVIDIA documentation), with Normal and Accelerated plans, flashcards, quiz, judged CPU-surrogate exercises, and rubric-judged design practice. The judge has no GPU; real kernel writing is unjudged local lab.',
+  },
 ] as const satisfies readonly StudySectionDef[]
 
 export type StudySection = (typeof SECTION_REGISTRY)[number]['id']

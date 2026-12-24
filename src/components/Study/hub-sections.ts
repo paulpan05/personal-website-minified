@@ -5,6 +5,12 @@ import {
   PRACTICE as LEADERSHIP_PRACTICE,
   UNITS as LEADERSHIP_UNITS,
 } from '@/lib/study/leadership/content'
+import {
+  CARDS as GPU_CARDS,
+  GPU_EXERCISES,
+  PRACTICE as GPU_PRACTICE,
+  UNITS as GPU_UNITS,
+} from '@/lib/study/gpu/content'
 import type { StudySection } from '@/lib/study/sections'
 
 /**
@@ -68,6 +74,26 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
     },
     practiceTitle: {
       rubric: (id) => LEADERSHIP_PRACTICE.find((p) => p.id === id)?.title,
+    },
+  },
+  gpu: {
+    unitCount: GPU_UNITS.length,
+    cardCount: GPU_CARDS.length,
+    detail: (body) => {
+      const subs =
+        (body.submissions as Array<{
+          verdict: string
+          exercise_id: string
+        }>) ?? []
+      const solved = new Set(
+        subs.filter((x) => x.verdict === 'accepted').map((x) => x.exercise_id),
+      )
+      const attempts = (body.rubricAttempts as unknown[]) ?? []
+      return `${solved.size}/${GPU_EXERCISES.length} exercises accepted · ${attempts.length} rubric attempt${attempts.length === 1 ? '' : 's'}`
+    },
+    practiceTitle: {
+      code: (id) => GPU_EXERCISES.find((e) => e.id === id)?.title,
+      rubric: (id) => GPU_PRACTICE.find((p) => p.id === id)?.title,
     },
   },
 }

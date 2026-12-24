@@ -124,6 +124,7 @@ test("cooking hosts 404 study routes and APIs", async ({ request }) => {
 			"/dsa",
 			"/library",
 			"/leadership",
+			"/gpu",
 			"/api/state?section=dsa",
 			"/api/video-metadata",
 		]) {

@@ -3,15 +3,15 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import StudySection, {
-  useSectionState,
   type SectionContext,
 } from '@/components/Study/StudySection'
-import { RubricAttemptView } from '@/components/Study/RubricPractice'
+import {
+  RubricProblemPage,
+  RubricPromptList,
+} from '@/components/Study/RubricPractice'
 import { validateEstimatorInput } from '@/lib/study/polish-logic'
 import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '@/lib/study/system-design/content'
-import { rubricForPrompt } from '@/lib/study/rubric-registry'
 import { practiceRoute } from '@/lib/study/sections'
-import { attemptTrend, trendLabel } from '@/lib/study/history-logic'
 
 const SECTION = 'system-design' as const
 
@@ -132,94 +132,37 @@ function Checklist({ ctx }: { ctx: SectionContext }) {
 
 function Practice({ ctx }: { ctx: SectionContext }) {
   return (
-    <section className="study-section">
-      <h2>Practice — {PRACTICE.length} prompts, self-judged against rubrics</h2>
-      <p>
-        Write a structured answer, reveal the rubric and self-judge,
-        then compare with the model answer and save the attempt. Every
-        save is a new versioned attempt; history stays reviewable on
-        each prompt page. Rubrics and model answers are original
-        synthesis from the cited vetted sources.
-      </p>
-      {(['system', 'modern', 'oo'] as const).map((kind) => (
-        <div key={kind} className="study-practice-group">
-          <h3>
-            {kind === 'system'
-              ? 'Primer system design'
-              : kind === 'modern'
-                ? 'Modern prompts'
-                : 'Object-oriented'}
-          </h3>
-          <ul className="study-practice-list">
-            {PRACTICE.filter((p) => p.kind === kind).map((p) => {
-              const trend = trendLabel(
-                attemptTrend(
-                  ctx.state.rubricAttempts.filter((a) => a.prompt_id === p.id),
-                ),
-              )
-              return (
-                <li key={p.id} className="study-practice-item">
-                  <Link
-                    className="study-unit-link"
-                    href={practiceRoute(SECTION, p.id)}
-                  >
-                    {p.title}
-                  </Link>{' '}
-                  ({p.difficulty})
-                  {trend
-                    ? ` · ${trend}`
-                    : ctx.state.practiceSessions.some((s) => s.question_id === p.id)
-                      ? ' · attempted'
-                      : ''}
-                </li>
-              )
-            })}
-          </ul>
-        </div>
-      ))}
-    </section>
+    <RubricPromptList
+      section={SECTION}
+      prompts={PRACTICE}
+      ctx={ctx}
+      groups={[
+        { kind: 'system', label: 'Primer system design' },
+        { kind: 'modern', label: 'Modern prompts' },
+        { kind: 'oo', label: 'Object-oriented' },
+      ]}
+      intro={
+        <p>
+          Write a structured answer, reveal the rubric and self-judge,
+          then compare with the model answer and save the attempt. Every
+          save is a new versioned attempt; history stays reviewable on
+          each prompt page. Rubrics and model answers are original
+          synthesis from the cited vetted sources.
+        </p>
+      }
+    />
   )
 }
 
 /** Standalone per-problem page body (/system-design/practice/[promptId]). */
 export function SystemDesignProblem({ promptId }: { promptId: string }) {
-  const { ctx, error } = useSectionState(SECTION)
-  const prompt = PRACTICE.find((p) => p.id === promptId)
-  if (!prompt) return null
-  const at = PRACTICE.indexOf(prompt)
-  const prev = PRACTICE[at - 1]
-  const next = PRACTICE[at + 1]
   return (
-    <div className="study-study">
-      <nav className="study-problem-nav" aria-label="Problem navigation">
-        <Link href="/system-design?tab=practice">← All prompts</Link>
-        <span>
-          {prev && (
-            <Link href={practiceRoute(SECTION, prev.id)}>
-              ← {prev.title}
-            </Link>
-          )}{' '}
-          {next && (
-            <Link href={practiceRoute(SECTION, next.id)}>
-              {next.title} →
-            </Link>
-          )}
-        </span>
-      </nav>
-      {error && !ctx ? (
-        <p role="alert" className="study-alert">Progress unavailable: {error}</p>
-      ) : !ctx ? (
-        <p className="study-loading">Loading your study progress…</p>
-      ) : (
-        <RubricAttemptView
-          key={prompt.id}
-          section={SECTION}
-          prompt={prompt}
-          rubric={rubricForPrompt(SECTION, prompt.id)}
-          ctx={ctx}
-        />
-      )}
-    </div>
+    <RubricProblemPage
+      section={SECTION}
+      prompts={PRACTICE}
+      promptId={promptId}
+      backHref="/system-design?tab=practice"
+    />
   )
 }
 

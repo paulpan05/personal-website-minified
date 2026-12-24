@@ -24,6 +24,15 @@ only needed to save/sync progress:
   plans/cards/quiz machinery, rubric-judged artifact practice with
   per-prompt answer sections, short lectures only. Full module L1–L10; content in
   `src/lib/study/leadership/`.
+- **GPU / CUDA Systems** (`/gpu`): PMPP 4th ed., Roofline and
+  FlashAttention papers, Narayanan et al. (SC 2021), NVIDIA official
+  documentation version-pinned (CUDA 12.8.0, NCCL 2.28.9). Mixed
+  practice (P3): judged CPU-surrogate exercises (the judge has no
+  GPU; exact fixed-decimal output) plus rubric-judged
+  design/diagnosis prompts, interleaved by unit order in Today.
+  Reference tab: roofline/occupancy calculators and a dated
+  per-generation specifications appendix. Content in
+  `src/lib/study/gpu/`.
 - **Language Library** (`/library`): standard-library families generated
   separately per judge language from official documentation only —
   imports, constructions, calls, internal implementation, guarantee
@@ -65,12 +74,18 @@ explicit empty state. See "Lecture hosting" below.
   quiz + practice), hub/rubric/exercise wiring records, route page
   `src/app/<id>/page.tsx` (+ `practice/[itemId]`, host-guarded,
   noindex), citation groups for the new content, and content tests.
-  No platform-logic edits. Mixed code+rubric sections still need a
-  combined practice tab (one `practiceTab` per section today).
+  No platform-logic edits. Mixed code+rubric sections compose the
+  shared lists in one Practice tab (P3, Dec 24 2026):
+  `CodeExerciseList`/`CodeProblemPage`
+  (`src/components/Study/CodePractice.tsx`) and
+  `RubricPromptList`/`RubricProblemPage`
+  (`src/components/Study/RubricPractice.tsx`), parameterized by
+  section; DSA/Leadership/System Design render through the same
+  components with unchanged behavior.
 - Shared types/identity: `src/lib/study/`.
 - Citation check: every bullet (unit key point/trade-off/pitfall),
   card, quiz question, DSA exercise, and practice prompt in System
-  Design, DSA, Leadership, and the Language Library carries either `sourceRefs`
+  Design, DSA, Leadership, GPU, and the Language Library carries either `sourceRefs`
   (`{sourceId, locator}` into the registry in
   `src/lib/study/sources.ts` — stable ids, kinds limited to paper /
   preprint / textbook / RFC / official-doc / university /

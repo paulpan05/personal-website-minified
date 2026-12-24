@@ -55,6 +55,8 @@ test("registry drives section identity", () => {
 	}
 	expect(isStudySection("library")).toBe(false);
 	expect(isStudySection("leadership")).toBe(true); // pilot section
+	expect(isStudySection("gpu")).toBe(true);
+	expect(sectionDef("gpu").practiceKinds).toEqual(["code", "rubric"]);
 	expect(isAssessmentSection("library")).toBe(true);
 	expect(ASSESSMENT_SECTIONS).toEqual([...STUDY_SECTIONS, LIBRARY_DEF.id]);
 	expect(NAV_ENTRIES.map((e) => e.id)).toEqual([
@@ -94,6 +96,14 @@ test("draft kinds are registry-derived and backward compatible", () => {
 	// Kinds for sections/practices that do not exist are rejected.
 	expect(isDraftKind("leadership-rubric")).toBe(true);
 	expect(rubricDraftKind("leadership")).toBe("leadership-rubric");
+	expect(isDraftKind("gpu-code")).toBe(true);
+	expect(isDraftKind("gpu-rubric")).toBe(true);
+	expect(codeDraftKind("gpu")).toBe("gpu-code");
+	expect(rubricDraftKind("gpu")).toBe("gpu-rubric");
+	expect(parsePracticeDraftKind("gpu-code")).toEqual({
+		section: "gpu",
+		practice: "code",
+	});
 	expect(isDraftKind("dsa-rubric")).toBe(false);
 	expect(isDraftKind("system-design-code")).toBe(false);
 	expect(DRAFT_KINDS).toContain("system-design-rubric");
@@ -206,6 +216,16 @@ test("judge exercises resolve across registered sections", () => {
 	expect(resolveExercise("dsa-ex-doubling-ledger", "dsa")).toBeTruthy();
 	expect(resolveExercise("dsa-ex-doubling-ledger", "system-design")).toBeNull();
 	expect(resolveExercise("no-such-exercise")).toBeNull();
+	// Mixed section: GPU exercises resolve to gpu, rubric to gpu only.
+	const gpuResolved = resolveExercise("gpu-ex-roofline-verdict");
+	expect(gpuResolved).not.toBeNull();
+	expect(gpuResolved).not.toBe("ambiguous");
+	if (gpuResolved && gpuResolved !== "ambiguous") {
+		expect(gpuResolved.section).toBe("gpu");
+	}
+	expect(resolveExercise("gpu-ex-roofline-verdict", "dsa")).toBeNull();
+	expect(rubricForPrompt("gpu", "gpu-tensor-core-design")).toBeTruthy();
+	expect(rubricForPrompt("dsa", "gpu-tensor-core-design")).toBeUndefined();
 });
 
 test("migration 0011 adds section columns, backfills, indexes", () => {
