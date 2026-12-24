@@ -12,6 +12,7 @@ import { DSA_EXERCISES_SERVER } from '@/lib/dsa/exercises-server'
 export const EXERCISES_BY_SECTION: Record<StudySection, ExerciseServer[]> = {
   'system-design': [],
   dsa: DSA_EXERCISES_SERVER,
+  leadership: [],
 }
 
 export interface ResolvedExercise {

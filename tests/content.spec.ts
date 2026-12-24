@@ -19,6 +19,13 @@ import {
 	validateRegistry,
 } from "../src/lib/study/citations";
 import { citationGroups } from "../src/lib/study/citation-groups";
+import {
+	CARDS as LEADERSHIP_CARDS,
+	PRACTICE as LEADERSHIP_PRACTICE,
+	QUIZ as LEADERSHIP_QUIZ,
+	UNITS as LEADERSHIP_UNITS,
+} from "../src/lib/study/leadership/content";
+import { LEADERSHIP_RUBRICS } from "../src/lib/study/leadership/rubrics";
 
 // Content integrity: vetted-source rule + judging completeness.
 // These run in Node (no browser) as part of `npm test`.
@@ -64,6 +71,46 @@ test("every practice prompt has a complete rubric", () => {
 				`${prompt.id} unitId`,
 			).toBe(true);
 		}
+	}
+});
+
+test("leadership pilot content integrity", () => {
+	unique(LEADERSHIP_UNITS.map((u) => u.id), "leadership units");
+	unique(LEADERSHIP_CARDS.map((c) => c.id), "leadership cards");
+	unique(LEADERSHIP_QUIZ.map((q) => q.id), "leadership quiz");
+	unique(LEADERSHIP_PRACTICE.map((p) => p.id), "leadership prompts");
+	const unitIds = new Set(LEADERSHIP_UNITS.map((u) => u.id));
+	for (const unit of LEADERSHIP_UNITS) {
+		expect(unit.sources.length, `${unit.id} sources`).toBeGreaterThan(0);
+		for (const s of unit.sources) {
+			expect(s.url).toMatch(/^https?:\/\//);
+			expect(s.kind.length, `${unit.id} source kind`).toBeGreaterThan(0);
+		}
+		expect(unit.reading.length, `${unit.id} reading`).toBeGreaterThan(0);
+		expect(unit.hours, `${unit.id} hours`).toBeGreaterThan(0);
+	}
+	// Pilot unit L2 is in both plans (roadmap A+N).
+	const designDocs = LEADERSHIP_UNITS.find((u) => u.id === "design-docs");
+	expect(designDocs?.accelerated).toBe(true);
+	for (const card of LEADERSHIP_CARDS)
+		expect(unitIds.has(card.unitId), card.id).toBe(true);
+	for (const q of LEADERSHIP_QUIZ) {
+		expect(unitIds.has(q.unitId), q.id).toBe(true);
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+		expect(q.explanation.length).toBeGreaterThan(0);
+	}
+	// Every prompt is unit-linked, defines its own answer sections,
+	// and has a complete rubric summing to its total.
+	expect(LEADERSHIP_RUBRICS.length).toBe(LEADERSHIP_PRACTICE.length);
+	for (const prompt of LEADERSHIP_PRACTICE) {
+		expect(prompt.unitId && unitIds.has(prompt.unitId), prompt.id).toBe(true);
+		expect(prompt.answerSections?.length, prompt.id).toBeGreaterThan(0);
+		const rubric = LEADERSHIP_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeTruthy();
+		if (!rubric) continue;
+		expect(validateRubric(prompt, rubric), prompt.id).toEqual([]);
+		expect(rubric.totalPoints, prompt.id).toBe(100);
 	}
 });
 

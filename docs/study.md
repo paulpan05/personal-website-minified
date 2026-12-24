@@ -18,6 +18,13 @@ only needed to save/sync progress:
   canonical papers. Same plans/cards/quiz machinery, plus **original
   stdin/stdout coding exercises judged server-side** (C++, Java, Python,
   Go, JavaScript; hidden tests never reach the client).
+- **Leadership** (`/leadership`): senior scope / project leadership
+  from vetted practitioner books (experience reports, not controlled
+  evidence; provenance caveat in-module) and official docs. Same
+  plans/cards/quiz machinery, rubric-judged artifact practice with
+  per-prompt answer sections, short lectures only. Pilot: one unit
+  (`design-docs`) ahead of the full module; content in
+  `src/lib/study/leadership/`.
 - **Language Library** (`/library`): standard-library families generated
   separately per judge language from official documentation only —
   imports, constructions, calls, internal implementation, guarantee
@@ -64,7 +71,7 @@ explicit empty state. See "Lecture hosting" below.
 - Shared types/identity: `src/lib/study/`.
 - Citation check: every bullet (unit key point/trade-off/pitfall),
   card, quiz question, DSA exercise, and practice prompt in System
-  Design, DSA, and the Language Library carries either `sourceRefs`
+  Design, DSA, Leadership, and the Language Library carries either `sourceRefs`
   (`{sourceId, locator}` into the registry in
   `src/lib/study/sources.ts` — stable ids, kinds limited to paper /
   preprint / textbook / RFC / official-doc / university /

@@ -1,5 +1,10 @@
 import { CARDS, PRACTICE, UNITS as SYSTEM_DESIGN_UNITS } from '@/lib/study/system-design/content'
 import { DSA_EXERCISES, DSA_FLASHCARDS, DSA_UNITS } from '@/lib/dsa/content'
+import {
+  CARDS as LEADERSHIP_CARDS,
+  PRACTICE as LEADERSHIP_PRACTICE,
+  UNITS as LEADERSHIP_UNITS,
+} from '@/lib/study/leadership/content'
 import type { StudySection } from '@/lib/study/sections'
 
 /**
@@ -50,6 +55,19 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
     },
     practiceTitle: {
       code: (id) => DSA_EXERCISES.find((e) => e.id === id)?.title,
+    },
+  },
+  leadership: {
+    unitCount: LEADERSHIP_UNITS.length,
+    cardCount: LEADERSHIP_CARDS.length,
+    detail: (body) => {
+      const attempts = (body.rubricAttempts as unknown[]) ?? []
+      return attempts.length
+        ? `${attempts.length} self-judged rubric attempt${attempts.length === 1 ? '' : 's'}`
+        : 'No rubric attempts yet'
+    },
+    practiceTitle: {
+      rubric: (id) => LEADERSHIP_PRACTICE.find((p) => p.id === id)?.title,
     },
   },
 }

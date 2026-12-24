@@ -67,6 +67,17 @@ export const SECTION_REGISTRY = [
     blurb:
       'Vetted-source curriculum (CLRS, Sedgewick & Wayne, MIT OCW) with Normal and Accelerated plans, flashcards, quiz, and original coding exercises judged in C++, Java, Python, Go, and JavaScript.',
   },
+  {
+    id: 'leadership',
+    label: 'Leadership',
+    navLabel: 'Leadership',
+    route: '/leadership',
+    practiceKinds: ['rubric'],
+    lectureSectionId: 'leadership',
+    navGroup: 'Engineering',
+    blurb:
+      'Senior scope and project leadership from vetted practitioner sources (experience reports, not controlled evidence), with Normal and Accelerated plans, flashcards, quiz, and artifact practice self-judged against rubrics. Pilot unit first; short lectures only.',
+  },
 ] as const satisfies readonly StudySectionDef[]
 
 export type StudySection = (typeof SECTION_REGISTRY)[number]['id']

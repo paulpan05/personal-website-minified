@@ -54,7 +54,7 @@ test("registry drives section identity", () => {
 		expect(sectionDef(section.id)).toBe(section);
 	}
 	expect(isStudySection("library")).toBe(false);
-	expect(isStudySection("leadership")).toBe(false); // not added yet
+	expect(isStudySection("leadership")).toBe(true); // pilot section
 	expect(isAssessmentSection("library")).toBe(true);
 	expect(ASSESSMENT_SECTIONS).toEqual([...STUDY_SECTIONS, LIBRARY_DEF.id]);
 	expect(NAV_ENTRIES.map((e) => e.id)).toEqual([
@@ -69,6 +69,7 @@ test("nav layout keeps current sections visible, overflow groups", () => {
 	expect(primary.map((e) => e.route)).toEqual([
 		"/system-design",
 		"/dsa",
+		"/leadership",
 		"/library",
 	]);
 	expect(overflow).toEqual([]);
@@ -93,7 +94,8 @@ test("draft kinds are registry-derived and backward compatible", () => {
 	expect(isDraftKind("unit-note")).toBe(true);
 	expect(isDraftKind("lecture-progress")).toBe(true);
 	// Kinds for sections/practices that do not exist are rejected.
-	expect(isDraftKind("leadership-rubric")).toBe(false);
+	expect(isDraftKind("leadership-rubric")).toBe(true);
+	expect(rubricDraftKind("leadership")).toBe("leadership-rubric");
 	expect(isDraftKind("dsa-rubric")).toBe(false);
 	expect(isDraftKind("system-design-code")).toBe(false);
 	expect(DRAFT_KINDS).toContain("system-design-rubric");
@@ -126,8 +128,11 @@ test("lecture whitelist and metadata keys follow the registry", () => {
 			key: `lectures/${section.lectureSectionId}/some-unit/metadata.json`,
 		});
 	}
-	expect(parseLectureKey("leadership", "x", "short.mp4")).toBeNull();
-	expect(parseMetadataKey("lectures/leadership/x/metadata.json")).toBeNull();
+	expect(parseLectureKey("leadership", "design-docs", "short.mp4")?.key).toBe(
+		"lectures/leadership/design-docs/short.mp4",
+	);
+	expect(parseLectureKey("no-such-section", "x", "short.mp4")).toBeNull();
+	expect(parseMetadataKey("lectures/no-such-section/x/metadata.json")).toBeNull();
 });
 
 test("sd prompts keep the default seven judged sections", () => {

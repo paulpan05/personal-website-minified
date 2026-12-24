@@ -1,7 +1,7 @@
 # AGENTS.md — personal-website-minified
 
 Next.js (App Router) personal site + Study hub
-(System Design, DSA, and Language Library sections),
+(System Design, DSA, Leadership pilot, and Language Library sections),
 deployed to Cloudflare Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
 `NEXT_PUBLIC_SITE_URL`). Also served on `panpaul.com`.
@@ -70,7 +70,7 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
 ## Study hub + D1 + judge
 
 - Study hub at study.paulpan.net + study.panpaul.com root (`/`,
-  `/system-design`, `/dsa`, `/library`, `/api/*`); main hosts 404
+  `/system-design`, `/dsa`, `/leadership`, `/library`, `/api/*`); main hosts 404
   those paths (host guard `src/lib/study/host-guard.ts`). Content
   and media are public signed-out; only persistence needs an
   account (Better Auth self-hosted on D1, `src/lib/study/auth.ts`,
