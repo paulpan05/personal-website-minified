@@ -1,6 +1,7 @@
 import type { StudySection } from '@/lib/study/sections'
 import type { PromptRubric } from '@/lib/study/types'
 import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
+import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
 
 /**
  * Rubrics per section, client-safe (the practice UI renders criteria
@@ -11,6 +12,7 @@ import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
 export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> = {
   'system-design': SYSTEM_DESIGN_RUBRICS,
   dsa: [],
+  leadership: LEADERSHIP_RUBRICS,
 }
 
 export function rubricForPrompt(

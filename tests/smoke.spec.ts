@@ -18,6 +18,8 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/library",
 		"/dsa/practice/dsa-ex-doubling-ledger",
 		"/system-design/practice/pastebin",
+		"/leadership",
+		"/leadership/practice/design-doc-full",
 	]) {
 		await page.goto(route);
 		const overflow = await page.evaluate(
@@ -38,6 +40,8 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		["/library", "Language Library"],
 		["/dsa/practice/dsa-ex-doubling-ledger", "Data Structures"],
 		["/system-design/practice/pastebin", "System Design Study"],
+		["/leadership", "Leadership Study"],
+		["/leadership/practice/design-doc-full", "Leadership Study"],
 	] as const) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(200);
@@ -47,6 +51,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 	for (const route of [
 		"/dsa/practice/no-such-exercise",
 		"/system-design/practice/no-such-prompt",
+		"/leadership/practice/no-such-prompt",
 	]) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(404);
@@ -54,7 +59,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 
 	const gone = await request.get(`${baseURL}/study`, { maxRedirects: 0 });
 	expect(gone.status()).toBe(404);
-	for (const route of ["/system-design", "/dsa", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
+	for (const route of ["/system-design", "/dsa", "/leadership", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
 		const main = await request.get(`http://127.0.0.1:3100${route}`, {
 			headers: { host: "paulpan.net" },
 			maxRedirects: 0,

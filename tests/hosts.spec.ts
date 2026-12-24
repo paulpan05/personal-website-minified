@@ -51,6 +51,7 @@ test("study subdomains serve the hub natively at the root", async ({
 			["/system-design", "System Design Study"],
 			["/dsa", "Data Structures"],
 			["/library", "Language Library"],
+			["/leadership", "Leadership Study"],
 		] as const) {
 			const res = await request.get(`${ORIGIN}${route}`, {
 				headers: { host },
@@ -83,6 +84,7 @@ test("main hosts 404 study paths, homepage unaffected", async ({
 			"/system-design",
 			"/dsa",
 			"/library",
+			"/leadership",
 			"/api/state?section=dsa",
 			"/api/lecture/dsa/complexity-amortized/deep.vtt",
 		]) {

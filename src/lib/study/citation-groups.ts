@@ -6,6 +6,12 @@ import {
   DSA_UNITS,
 } from '@/lib/dsa/content'
 import { LIBRARY_CARDS, LIBRARY_QUIZ } from '@/lib/study/library-assessment'
+import {
+  CARDS as LEADERSHIP_CARDS,
+  PRACTICE as LEADERSHIP_PRACTICE,
+  QUIZ as LEADERSHIP_QUIZ,
+  UNITS as LEADERSHIP_UNITS,
+} from '@/lib/study/leadership/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'
 
@@ -51,6 +57,10 @@ export function citationGroups(): CitationGroup[] {
     { name: 'dsa cards', items: items('dsa', 'card', DSA_FLASHCARDS) },
     { name: 'dsa quiz', items: items('dsa', 'quiz', DSA_QUIZ) },
     { name: 'dsa exercises', items: items('dsa', 'exercise', DSA_EXERCISES) },
+    { name: 'leadership bullets', items: bullets('leadership', LEADERSHIP_UNITS) },
+    { name: 'leadership cards', items: items('leadership', 'card', LEADERSHIP_CARDS) },
+    { name: 'leadership quiz', items: items('leadership', 'quiz', LEADERSHIP_QUIZ) },
+    { name: 'leadership prompts', items: items('leadership', 'prompt', LEADERSHIP_PRACTICE) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },
     { name: 'library quiz', items: items('library', 'quiz', LIBRARY_QUIZ) },
   ]
