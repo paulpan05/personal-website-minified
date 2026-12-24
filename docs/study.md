@@ -22,8 +22,8 @@ only needed to save/sync progress:
   from vetted practitioner books (experience reports, not controlled
   evidence; provenance caveat in-module) and official docs. Same
   plans/cards/quiz machinery, rubric-judged artifact practice with
-  per-prompt answer sections, short lectures only. Pilot: one unit
-  (`design-docs`) ahead of the full module; content in
+  per-prompt answer sections, short lectures only (batched after
+  module content). Full module L1–L10; content in
   `src/lib/study/leadership/`.
 - **Language Library** (`/library`): standard-library families generated
   separately per judge language from official documentation only —

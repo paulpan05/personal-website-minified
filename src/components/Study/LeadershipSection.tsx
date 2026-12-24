@@ -29,18 +29,17 @@ export default function LeadershipSection() {
             fundamentals, not management theory.
           </p>
           <p>
-            Pilot: this section currently ships {UNITS.length}{' '}
-            {UNITS.length === 1 ? 'unit' : 'units'} ({CARDS.length} cards,{' '}
+            This section ships {UNITS.length} units ({CARDS.length} cards,{' '}
             {QUIZ.length} quiz questions, {PRACTICE.length} rubric
-            prompts) ahead of the full module, so format and level can be
-            judged before the rest is built. Counts are derived from the
+            prompts), from scope fundamentals to incident leadership and
+            bounded behavioral preparation. Counts are derived from the
             content, and assessment follows coverage, not a quota.
           </p>
           <p>
             Lectures in this section are short-only by design —
             leadership is judgment, not derivation, so there is no
-            deep-dive tier. The pilot unit’s short lecture is not
-            uploaded yet; the assigned reading is the spine until then.
+            deep-dive tier. Short lectures are batched
+            after module content; the assigned reading is the spine until then.
           </p>
           <p>
             Provenance caveat: the assigned practitioner books are

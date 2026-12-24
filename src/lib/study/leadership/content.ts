@@ -8,9 +8,8 @@ import type {
 } from '@/lib/study/types'
 
 /**
- * Leadership section pilot (Dec 24, 2026): one unit, `design-docs`
- * (roadmap L2), shipped ahead of the full module for approval of
- * format, level, and assessment density. Counts are coverage-derived
+ * Leadership section (Dec 24, 2026): full module L1-L10;
+ * `design-docs` (roadmap L2) shipped first as pilot. Counts are coverage-derived
  * from the checklist below, never quotas; copy derives counts from
  * these arrays.
  *
@@ -64,6 +63,10 @@ import type {
  * explicit), never agreement with a canonical answer.
  */
 
+import { CARDS_A, PRACTICE_A, QUIZ_A, UNITS_A } from './units-a'
+import { CARDS_B, PRACTICE_B, QUIZ_B, UNITS_B } from './units-b'
+import { CARDS_C, PRACTICE_C, QUIZ_C, UNITS_C } from './units-c'
+
 const SWE = 'https://abseil.io/resources/swe-book/html/ch10.html'
 const REILLY =
   'https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/'
@@ -104,7 +107,7 @@ const synth = (justification: string): CitationFields => ({
   synthesis: { justification },
 })
 
-export const UNITS: StudyUnit[] = [
+const PILOT_UNITS: StudyUnit[] = [
   {
     id: 'design-docs',
     title: 'Design docs / RFCs that get decisions',
@@ -246,7 +249,7 @@ const CARD_ROWS: Array<[string, string, string, CitationFields]> = [
   ['design-docs-vs-adr', 'Design doc vs ADR vs change description?', 'Design doc: proposal before building, alternatives open. ADR: short record of a decision already made and why. Change description: what/why of one diff. Match artifact to decision state.', synth('Original design-judgment synthesis for design-docs: artifact taxonomy is this unit’s framing; change-description role follows Google Engineering Practices, CL Author’s Guide.')],
 ]
 
-export const CARDS: Flashcard[] = CARD_ROWS.map(
+const PILOT_CARDS: Flashcard[] = CARD_ROWS.map(
   ([id, front, back, citation]) => ({
     id,
     unitId: 'design-docs',
@@ -275,7 +278,7 @@ const QUIZ_ROWS: Array<
   ['design-docs-q-adr', 'The team already chose a queue last month; a new hire asks why. Best artifact to write now?', ['A design doc proposing the queue', 'A short ADR recording the decision, alternatives considered, and trade-off', 'A tutorial', 'Nothing — code is documentation'], 1, 'Decision already made: record it as an ADR. A proposal written after the fact is theater.', synth('Original design-judgment synthesis for design-docs: artifact taxonomy is this unit’s framing.')],
 ]
 
-export const QUIZ: QuizQuestion[] = QUIZ_ROWS.map(
+const PILOT_QUIZ: QuizQuestion[] = QUIZ_ROWS.map(
   ([id, question, options, correct, explanation, citation]) => ({
     id,
     unitId: 'design-docs',
@@ -287,7 +290,7 @@ export const QUIZ: QuizQuestion[] = QUIZ_ROWS.map(
   }),
 )
 
-export const PRACTICE: PracticePrompt[] = [
+const PILOT_PRACTICE: PracticePrompt[] = [
   {
     id: 'design-doc-full',
     title: 'Write the design doc: real-time notifications',
@@ -358,3 +361,23 @@ export const PRACTICE: PracticePrompt[] = [
     ),
   },
 ]
+
+const WEEK_BY_UNIT: Record<string, number> = {
+  'senior-staff-scope': 1,
+  'design-docs': 2,
+  'technical-strategy': 3,
+  'cross-team-influence': 4,
+  'estimation-planning-migrations': 5,
+  'decision-making-ambiguity': 6,
+  'stakeholder-communication': 7,
+  'mentorship-code-review': 8,
+  'incident-leadership': 8,
+  'senior-behavioral-prep': 9,
+}
+const ORDER = Object.keys(WEEK_BY_UNIT)
+export const UNITS: StudyUnit[] = [...UNITS_A, ...PILOT_UNITS, ...UNITS_B, ...UNITS_C]
+  .map((u) => ({ ...u, normalWeek: WEEK_BY_UNIT[u.id] ?? u.normalWeek }))
+  .sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id))
+export const CARDS: Flashcard[] = [...CARDS_A, ...PILOT_CARDS, ...CARDS_B, ...CARDS_C]
+export const QUIZ: QuizQuestion[] = [...QUIZ_A, ...PILOT_QUIZ, ...QUIZ_B, ...QUIZ_C]
+export const PRACTICE: PracticePrompt[] = [...PRACTICE_A, ...PILOT_PRACTICE, ...PRACTICE_B, ...PRACTICE_C]

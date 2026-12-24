@@ -126,6 +126,13 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "tail-at-scale-2013", title: "The Tail at Scale (Communications of the ACM, 2013)", shortLabel: "Tail at Scale (2013)", url: "https://research.google/pubs/the-tail-at-scale/", kind: "paper" },
   { id: "token-bucket-rate-limiter-redis", title: "Token bucket rate limiter with Redis", shortLabel: "Token bucket rate limiter with Redis", url: "https://redis.io/docs/staging/DOC-6349-use-case-rate-limiter/develop/use-cases/rate-limiter/", kind: "official-doc" },
   { id: "ubiquitous-b-tree", title: "Douglas Comer, “The Ubiquitous B-Tree,” ACM Computing Surveys 11(2), 1979", shortLabel: "The Ubiquitous B-Tree,", url: "https://doi.org/10.1145/356770.356776", kind: "paper" },
+  { id: "amazon-leadership-principles", title: "Amazon Leadership Principles (official)", shortLabel: "Amazon Leadership Principles", url: "https://www.aboutamazon.com/about-us/leadership-principles", kind: "official-doc" },
+  { id: "fournier-managers-path", title: "The Manager’s Path (Camille Fournier, O’Reilly, 2017)", shortLabel: "Fournier, Manager’s Path", url: "https://www.oreilly.com/library/view/the-managers-path/9781491973882/", kind: "practitioner-book" },
+  { id: "larson-elegant-puzzle", title: "An Elegant Puzzle: Systems of Engineering Management (Will Larson, Stripe Press, 2019)", shortLabel: "Larson, An Elegant Puzzle", url: "https://stripe.press/book/an-elegant-puzzle", kind: "practitioner-book" },
+  { id: "larson-staff-engineer", title: "Staff Engineer: Leadership beyond the management track (Will Larson, 2021)", shortLabel: "Larson, Staff Engineer", url: "https://staffeng.com/book", kind: "practitioner-book" },
+  { id: "mcconnell-software-estimation", title: "Software Estimation: Demystifying the Black Art (Steve McConnell, Microsoft Press, 2006)", shortLabel: "McConnell, Software Estimation", url: "https://www.microsoftpressstore.com/store/software-estimation-demystifying-the-black-art-9780735605350", kind: "practitioner-book" },
+  { id: "rumelt-good-strategy-bad-strategy", title: "Good Strategy/Bad Strategy: The Difference and Why It Matters (Richard Rumelt, Crown, 2011)", shortLabel: "Rumelt, Good Strategy/Bad Strategy", url: "https://www.penguinrandomhouse.com/books/208668/good-strategy-bad-strategy-by-richard-rumelt/", kind: "practitioner-book" },
+  { id: "skelton-pais-team-topologies", title: "Team Topologies: Organizing Business and Technology Teams for Fast Flow (Matthew Skelton & Manuel Pais, IT Revolution, 2019; 2nd ed. 2025)", shortLabel: "Skelton & Pais, Team Topologies", url: "https://itrevolution.com/product/team-topologies-second-edition/", kind: "practitioner-book" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(

@@ -10,6 +10,9 @@
 
 import type { PromptRubric, RubricCriterion } from '@/lib/study/types'
 import { LEADERSHIP_SOURCES } from '@/lib/study/leadership/content'
+import { RUBRICS_A } from './units-a'
+import { RUBRICS_B } from './units-b'
+import { RUBRICS_C } from './units-c'
 
 const c = (
   id: string,
@@ -19,7 +22,7 @@ const c = (
   guidance: string,
 ): RubricCriterion => ({ id, section, criterion, points, guidance })
 
-export const LEADERSHIP_RUBRICS: PromptRubric[] = [
+const PILOT_RUBRICS: PromptRubric[] = [
   {
     promptId: 'design-doc-full',
     totalPoints: 100,
@@ -71,3 +74,5 @@ export const LEADERSHIP_RUBRICS: PromptRubric[] = [
     ],
   },
 ]
+
+export const LEADERSHIP_RUBRICS: PromptRubric[] = [...RUBRICS_A, ...PILOT_RUBRICS, ...RUBRICS_B, ...RUBRICS_C]
