@@ -1,6 +1,6 @@
 import { resolveStudyUser } from '@/lib/study/identity'
 import { getDb, str } from '@/lib/study/state-handler'
-import { isDraftKind } from '@/lib/study/draft-logic'
+import { isDraftKind, parsePracticeDraftKind } from '@/lib/study/draft-logic'
 import { isJudgeLanguage } from '@/lib/study/types'
 
 /**
@@ -22,7 +22,11 @@ function draftsUnavailable(): Response {
 }
 
 function validLanguage(kind: string, language: string): boolean {
-  return kind === 'dsa-code' ? isJudgeLanguage(language) : language === ''
+  // Code drafts (`<section>-code`) are per judge language; every
+  // other kind carries no language.
+  return parsePracticeDraftKind(kind)?.practice === 'code'
+    ? isJudgeLanguage(language)
+    : language === ''
 }
 
 export async function handleDraftGet(request: Request): Promise<Response> {

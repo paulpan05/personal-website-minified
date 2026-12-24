@@ -1,5 +1,10 @@
 import type { SectionState } from '@/components/Study/StudySection'
-import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
+import {
+  ASSESSMENT_SECTIONS,
+  isStudySection,
+} from '@/lib/study/sections'
+import { rubricForPrompt } from '@/lib/study/rubric-registry'
+import { scoreRubric } from '@/lib/study/rubric-logic'
 
 /**
  * Signed-out progress, kept in localStorage per section. Content is
@@ -45,7 +50,7 @@ export function saveLocalState(section: string, state: SectionState): void {
 }
 
 export function hasLocalProgress(): boolean {
-  for (const section of ['system-design', 'dsa', 'library']) {
+  for (const section of ASSESSMENT_SECTIONS) {
     const s = loadLocalState(section)
     if (
       s.topics.length ||
@@ -61,7 +66,7 @@ export function hasLocalProgress(): boolean {
 }
 
 export function clearLocalProgress(): void {
-  for (const section of ['system-design', 'dsa', 'library']) {
+  for (const section of ASSESSMENT_SECTIONS) {
     window.localStorage.removeItem(KEY_PREFIX + section)
   }
 }
@@ -143,22 +148,18 @@ export function applyLocalAction(
       break
     case 'saveRubricAttempt': {
       const promptId = str(payload.promptId)
-      const rubric = SYSTEM_DESIGN_RUBRICS.find((r) => r.promptId === promptId)
-      const checked = new Set(
-        Array.isArray(payload.checkedCriteria)
-          ? payload.checkedCriteria.filter(
-              (v): v is string => typeof v === 'string',
-            )
-          : [],
-      )
+      const rubric = isStudySection(section)
+        ? rubricForPrompt(section, promptId)
+        : undefined
+      const checked = Array.isArray(payload.checkedCriteria)
+        ? payload.checkedCriteria.filter(
+            (v): v is string => typeof v === 'string',
+          )
+        : []
       state.rubricAttempts.push({
         id: -Date.now(),
         prompt_id: promptId,
-        score: rubric
-          ? rubric.criteria
-              .filter((c) => checked.has(c.id))
-              .reduce((sum, c) => sum + c.points, 0)
-          : 0,
+        score: rubric ? scoreRubric(rubric, checked).score : 0,
         total_points: rubric?.totalPoints ?? 0,
         duration_sec: Math.max(0, Math.round(num(payload.durationSec))),
         created_at: now,
@@ -190,7 +191,7 @@ export function applyLocalAction(
  */
 export async function mergeLocalProgress(): Promise<string> {
   const sections: Record<string, SectionState> = {}
-  for (const section of ['system-design', 'dsa', 'library']) {
+  for (const section of ASSESSMENT_SECTIONS) {
     sections[section] = loadLocalState(section)
   }
   const res = await fetch('/api/state', {

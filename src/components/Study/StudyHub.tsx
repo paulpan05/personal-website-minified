@@ -2,16 +2,24 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import { CARDS, PRACTICE, UNITS as SYSTEM_DESIGN_UNITS } from '@/lib/study/system-design/content'
-import { DSA_EXERCISES, DSA_FLASHCARDS, DSA_UNITS } from '@/lib/dsa/content'
 import {
   computeStreak,
   DEFAULT_NEW_CARDS_PER_DAY,
   dueCardCounts,
 } from '@/lib/study/polish-logic'
 import { loadLocalState } from '@/lib/study/local-state'
+import {
+  LIBRARY_DEF,
+  SECTION_REGISTRY,
+  isStudySection,
+  practiceRoute,
+  sectionDef,
+  settingsPrefix,
+  type StudySection,
+} from '@/lib/study/sections'
+import { parsePracticeDraftKind } from '@/lib/study/draft-logic'
+import { HUB_SECTIONS } from '@/components/Study/hub-sections'
 
-type SectionId = 'system-design' | 'dsa'
 type ErrorKind = 'auth' | 'server'
 
 interface Summary {
@@ -36,18 +44,8 @@ interface ContinueTarget {
   detail: string
 }
 
-const SECTION_LABELS: Record<SectionId, string> = {
-  'system-design': 'System Design',
-  dsa: 'Data Structures & Algorithms',
-}
-
-async function fetchSummary(
-  section: SectionId,
-  total: number,
-  totalCards: number,
-  settingsPrefix: string,
-  detail: (body: Record<string, unknown>) => string,
-): Promise<SectionResult> {
+async function fetchSummary(section: StudySection): Promise<SectionResult> {
+  const content = HUB_SECTIONS[section]
   try {
     const res = await fetch(`/api/state?section=${section}`)
     if (!res.ok && res.status !== 401 && res.status !== 403) {
@@ -64,11 +62,12 @@ async function fetchSummary(
     }
     const done = (body.topics ?? []).filter((t) => t.status === 'done').length
     const { dueReviews, newCards } = dueCardCounts(
-      totalCards,
+      content.cardCount,
       body.cards ?? [],
       Date.now(),
     )
-    const capRaw = body.settings?.[`${settingsPrefix}newCardsPerDay`]
+    const capRaw =
+      body.settings?.[`${settingsPrefix(section)}newCardsPerDay`]
     const newCardsPerDay =
       capRaw === undefined || Number.isNaN(Number(capRaw))
         ? DEFAULT_NEW_CARDS_PER_DAY
@@ -77,12 +76,12 @@ async function fetchSummary(
       error: null,
       summary: {
         done,
-        total,
+        total: content.unitCount,
         dueReviews,
         newCards,
         newIncluded: newCardsPerDay <= 0 ? newCards : Math.min(newCards, newCardsPerDay),
         newCardsPerDay,
-        detail: detail(body),
+        detail: content.detail(body),
         activityDays: (body.activity ?? []).map((a) => a.day),
       },
     }
@@ -93,45 +92,39 @@ async function fetchSummary(
 
 /**
  * Most recent local draft problem, if any. Draft keys are
- * `study-draft:<kind>:<itemId>:<language>` with a JSON
- * `{ payload, updatedAt }` value (see draft-logic.ts).
+ * `study-draft:<section>-<practice>:<itemId>:<language>` with a JSON
+ * `{ payload, updatedAt }` value (see draft-logic.ts); the section
+ * and practice kind come from the registry-derived kind.
  */
 function mostRecentDraft(): ContinueTarget | null {
-  const kinds = [
-    {
-      prefix: 'study-draft:dsa-code:',
-      section: 'dsa' as SectionId,
-      title: (id: string) => DSA_EXERCISES.find((e) => e.id === id)?.title,
-    },
-    {
-      prefix: 'study-draft:system-design-rubric:',
-      section: 'system-design' as SectionId,
-      title: (id: string) => PRACTICE.find((p) => p.id === id)?.title,
-    },
-  ]
   let best: { target: ContinueTarget; updatedMs: number } | null = null
   for (let i = 0; i < window.localStorage.length; i++) {
     const key = window.localStorage.key(i)
-    if (!key) continue
-    const kind = kinds.find((k) => key.startsWith(k.prefix))
-    if (!kind) continue
-    const id = key.slice(kind.prefix.length).split(':')[0]
-    const title = id ? kind.title(id) : undefined
+    if (!key?.startsWith('study-draft:')) continue
+    const rest = key.slice('study-draft:'.length)
+    const kindEnd = rest.indexOf(':')
+    if (kindEnd < 0) continue
+    const parsed = parsePracticeDraftKind(rest.slice(0, kindEnd))
+    if (!parsed) continue
+    const id = rest.slice(kindEnd + 1).split(':')[0]
+    const title = id
+      ? HUB_SECTIONS[parsed.section].practiceTitle[parsed.practice]?.(id)
+      : undefined
     if (!id || !title) continue
     try {
-      const parsed = JSON.parse(
+      const draft = JSON.parse(
         window.localStorage.getItem(key) ?? '',
       ) as { updatedAt?: unknown }
-      if (typeof parsed.updatedAt !== 'string') continue
-      const updatedMs = Date.parse(parsed.updatedAt)
+      if (typeof draft.updatedAt !== 'string') continue
+      const updatedMs = Date.parse(draft.updatedAt)
       if (Number.isNaN(updatedMs)) continue
       if (!best || updatedMs > best.updatedMs) {
         best = {
           updatedMs,
           target: {
-            href: `/${kind.section}/practice/${id}`,
+            href: practiceRoute(parsed.section, id),
             label: title,
-            detail: `${SECTION_LABELS[kind.section]} draft · last edited ${new Date(updatedMs).toLocaleString()}`,
+            detail: `${sectionDef(parsed.section).label} draft · last edited ${new Date(updatedMs).toLocaleString()}`,
           },
         }
       }
@@ -143,8 +136,9 @@ function mostRecentDraft(): ContinueTarget | null {
 }
 
 export default function StudyHub() {
-  const [systemDesign, setSystemDesign] = useState<SectionResult>({ summary: null, error: null })
-  const [dsa, setDsa] = useState<SectionResult>({ summary: null, error: null })
+  const [results, setResults] = useState<
+    Partial<Record<StudySection, SectionResult>>
+  >({})
   const [loaded, setLoaded] = useState(false)
   const [lastTab, setLastTab] = useState<Record<string, string>>({})
   const [continueTarget, setContinueTarget] = useState<ContinueTarget | null>(
@@ -153,11 +147,10 @@ export default function StudyHub() {
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
-      const readTab = (section: SectionId) =>
-        window.localStorage.getItem(`study:last-tab:${section}`) ?? ''
-      const tabs: Record<SectionId, string> = {
-        'system-design': readTab('system-design'),
-        dsa: readTab('dsa'),
+      const tabs: Record<string, string> = {}
+      for (const section of SECTION_REGISTRY) {
+        tabs[section.id] =
+          window.localStorage.getItem(`study:last-tab:${section.id}`) ?? ''
       }
       setLastTab(tabs)
 
@@ -167,20 +160,17 @@ export default function StudyHub() {
         return
       }
       const stored = window.localStorage.getItem('study:last-section')
-      const tabbed = (Object.keys(tabs) as SectionId[]).filter(
-        (s) => tabs[s],
-      )
-      const lastSection: SectionId | null =
-        stored === 'system-design' || stored === 'dsa'
-          ? stored
-          : tabbed.length === 1
-            ? tabbed[0]
-            : null
+      const tabbed = SECTION_REGISTRY.map((s) => s.id).filter((s) => tabs[s])
+      const lastSection: StudySection | null = isStudySection(stored)
+        ? stored
+        : tabbed.length === 1
+          ? tabbed[0]
+          : null
       if (lastSection) {
         const tab = tabs[lastSection]
         setContinueTarget({
-          href: `/${lastSection}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`,
-          label: SECTION_LABELS[lastSection],
+          href: `${sectionDef(lastSection).route}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`,
+          label: sectionDef(lastSection).label,
           detail: tab
             ? `Last visited · ${tab} tab`
             : 'Last visited section',
@@ -190,38 +180,22 @@ export default function StudyHub() {
     return () => cancelAnimationFrame(frame)
   }, [])
 
-  const sectionHref = (section: SectionId) => {
+  const sectionHref = (section: StudySection) => {
     const tab = lastTab[section]
-    return `/${section}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`
+    return `${sectionDef(section).route}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`
   }
 
   useEffect(() => {
     let cancelled = false
     void (async () => {
-      const [systemDesignResult, dsaResult] = await Promise.all([
-        fetchSummary('system-design', SYSTEM_DESIGN_UNITS.length, CARDS.length, 'system-design.', (body) => {
-          const attempts = (body.rubricAttempts as unknown[]) ?? []
-          return attempts.length
-            ? `${attempts.length} self-judged rubric attempt${attempts.length === 1 ? '' : 's'}`
-            : 'No rubric attempts yet'
-        }),
-        fetchSummary('dsa', DSA_UNITS.length, DSA_FLASHCARDS.length, 'dsa.', (body) => {
-          const subs =
-            (body.submissions as Array<{
-              verdict: string
-              exercise_id: string
-            }>) ?? []
-          const solved = new Set(
-            subs
-              .filter((s) => s.verdict === 'accepted')
-              .map((s) => s.exercise_id),
-          )
-          return `${solved.size}/${DSA_EXERCISES.length} exercises accepted`
-        }),
-      ])
+      const entries = await Promise.all(
+        SECTION_REGISTRY.map(
+          async (section) =>
+            [section.id, await fetchSummary(section.id)] as const,
+        ),
+      )
       if (!cancelled) {
-        setSystemDesign(systemDesignResult)
-        setDsa(dsaResult)
+        setResults(Object.fromEntries(entries))
         setLoaded(true)
       }
     })()
@@ -230,18 +204,19 @@ export default function StudyHub() {
     }
   }, [])
 
-  // Activity is shared across sections; union both responses in case
+  // Activity is shared across sections; union every response in case
   // one section failed to load.
-  const activityDays = [
-    ...(systemDesign.summary?.activityDays ?? []),
-    ...(dsa.summary?.activityDays ?? []),
-  ]
+  const activityDays = SECTION_REGISTRY.flatMap(
+    (section) => results[section.id]?.summary?.activityDays ?? [],
+  )
   const streak =
-    loaded && (systemDesign.summary || dsa.summary)
+    loaded &&
+    SECTION_REGISTRY.some((section) => results[section.id]?.summary)
       ? computeStreak(activityDays, new Date().toISOString().slice(0, 10))
       : null
 
   const card = (
+    key: string,
     href: string,
     title: string,
     blurb: string,
@@ -250,7 +225,7 @@ export default function StudyHub() {
     const { summary, error } = result
     const heldBack = summary ? summary.newCards - summary.newIncluded : 0
     return (
-      <article className="study-hub-card">
+      <article key={key} className="study-hub-card">
         <h2>
           <Link href={href}>{title}</Link>
         </h2>
@@ -314,40 +289,33 @@ export default function StudyHub() {
         </p>
       )}
       <div className="study-hub-grid">
-        {card(
-          sectionHref('system-design'),
-          'System Design',
-          'Vetted-source curriculum (DDIA, papers, RFCs, official docs) with Normal and Accelerated plans, flashcards, quiz, and practice self-judged against rubrics. The Primer stays a checklist only.',
-          systemDesign,
-        )}
-        {card(
-          sectionHref('dsa'),
-          'Data Structures & Algorithms',
-          'Vetted-source curriculum (CLRS, Sedgewick & Wayne, MIT OCW) with Normal and Accelerated plans, flashcards, quiz, and original coding exercises judged in C++, Java, Python, Go, and JavaScript.',
-          dsa,
+        {SECTION_REGISTRY.map((section) =>
+          card(
+            section.id,
+            sectionHref(section.id),
+            section.label,
+            section.blurb,
+            results[section.id] ?? { summary: null, error: null },
+          ),
         )}
       </div>
       <div className="study-hub-grid">
         <article className="study-hub-card">
           <h2>
-            <Link href="/library">Language Library</Link>
+            <Link href={LIBRARY_DEF.route}>{LIBRARY_DEF.label}</Link>
           </h2>
+          <p>{LIBRARY_DEF.blurb}</p>
           <p>
-            Standard-library families (heaps, hash maps, sorting, …)
-            generated separately per judge language — imports, constructions,
-            calls, and internals from official documentation, with reference
-            tables. Each language has its own videos and reference table.
-          </p>
-          <p>
-            <Link href="/library" className="study-hub-open">
-              Open Language Library →
+            <Link href={LIBRARY_DEF.route} className="study-hub-open">
+              Open {LIBRARY_DEF.label} →
             </Link>
           </p>
         </article>
       </div>
       <p className="study-callout">
-        ◐ Units and library families carry short + deep-dive lecture
-        videos. Signed out, progress stays in this browser; sign in to sync it to your account.
+        ◐ Lecture videos accompany units and library families where
+        uploaded — short, deep-dive, or both, depending on the unit.
+        Signed out, progress stays in this browser; sign in to sync it to your account.
       </p>
     </div>
   )

@@ -78,7 +78,14 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
   sign-in). Identity is Better Auth session only, fail-closed
   (`src/lib/study/identity.ts`). Progress syncs in D1
   (`study_*` tables partitioned by user + section, migrations
-  `0005`–`0010`).
+  `0005`–`0011`). Sections are registry-driven
+  (`src/lib/study/sections.ts`): type/guards, hub, nav (primary +
+  grouped More overflow), lecture whitelist, draft kinds
+  (`<section>-rubric`/`-code`), and attempt scoping derive from it;
+  adding a section = registry entry + content + wiring records
+  (`hub-sections`, `rubric-registry`, `exercise-registry`) + route
+  page, no platform-logic edits. Rubric prompts define their own
+  answer sections (SD keeps its default seven).
 - DSA judging runs in a separate Worker (`judge-worker/`, name
   `study-judge`, Cloudflare Container, no public route) reached via the
   `JUDGE` service binding — deliberately NOT a Durable Object in this
@@ -93,7 +100,7 @@ deployed to Cloudflare Workers via OpenNext. Canonical origin:
   `synthesis` justification — enforced by `tests/content.spec.ts`,
   reported by `npm run citations`, backfilled for new items by
   `scripts/backfill-citations.mjs`. Exercises are original problems.
-  Lecture + library videos (short + deep-dive) live in private
+  Lecture + library videos (short and/or deep-dive per unit) live in private
   R2 (`study-lectures`); video metadata is server-side only — each
   unit registers a `metadata.json` sidecar in R2 next to its media,
   aggregated by `GET /api/video-metadata` (`src/lib/study/lectures.ts`

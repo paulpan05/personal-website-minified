@@ -1,7 +1,7 @@
-import type { PromptRubric, RubricSection } from '@/lib/study/types'
+import type { PromptRubric } from '@/lib/study/types'
 
 /**
- * Optional AI grading seam for System Design rubric attempts.
+ * Optional AI grading seam for rubric attempts in any section.
  *
  * Deliberately NOT wired to any provider: no API keys, no paid calls.
  * Rubric self-scoring (state-handler saveRubricAttempt) is the judge
@@ -15,7 +15,7 @@ import type { PromptRubric, RubricSection } from '@/lib/study/types'
 
 export interface AiGradeRequest {
   rubric: PromptRubric
-  answers: Partial<Record<RubricSection, string>>
+  answers: Record<string, string | undefined>
 }
 
 export interface AiGradeResult {

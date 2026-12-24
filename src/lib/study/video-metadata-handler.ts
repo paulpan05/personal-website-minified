@@ -77,9 +77,14 @@ async function listSidecarKeys(bucket: R2Bucket): Promise<string[]> {
 
 async function buildAggregate(bucket: R2Bucket): Promise<VideoMetadata> {
   const metadata: VideoMetadata = {
-    version: 1,
+    ...EMPTY_VIDEO_METADATA,
     generatedAt: new Date().toISOString(),
-    lectures: { 'system-design': {}, dsa: {} },
+    lectures: Object.fromEntries(
+      Object.keys(EMPTY_VIDEO_METADATA.lectures).map((section) => [
+        section,
+        {},
+      ]),
+    ) as VideoMetadata['lectures'],
     library: {},
   }
   const keys = await listSidecarKeys(bucket)

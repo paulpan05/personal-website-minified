@@ -1,26 +1,22 @@
 /**
- * Shared content model for the /study hub sections (System Design, DSA).
- * All content is faithful to vetted sources (peer-reviewed papers,
- * canonical textbooks, university materials, RFCs, official docs);
- * every unit/exercise/prompt carries its sources.
+ * Shared content model for the Study Hub sections. All content is
+ * faithful to vetted sources (peer-reviewed papers, canonical
+ * textbooks, university materials, RFCs, official docs); every
+ * unit/exercise/prompt carries its sources.
+ *
+ * The section registry itself lives in sections.ts (single source
+ * for ids, labels, routes, practice kinds, lecture prefixes);
+ * re-exported here so existing imports keep working.
  */
 
-export type StudySection = 'system-design' | 'dsa'
-
-export const STUDY_SECTIONS: StudySection[] = ['system-design', 'dsa']
-
-export function isStudySection(value: unknown): value is StudySection {
-  return value === 'system-design' || value === 'dsa'
-}
-
-/** Sections with card/quiz progress in /api/state (library has no units/plans). */
-export type AssessmentSection = StudySection | 'library'
-
-export function isAssessmentSection(
-  value: unknown,
-): value is AssessmentSection {
-  return isStudySection(value) || value === 'library'
-}
+export {
+  ASSESSMENT_SECTIONS,
+  isAssessmentSection,
+  isStudySection,
+  STUDY_SECTIONS,
+  type AssessmentSection,
+  type StudySection,
+} from '@/lib/study/sections'
 
 export interface SourceLink {
   title: string
@@ -113,16 +109,37 @@ export interface QuizQuestion extends CitationFields {
   explanation: string
 }
 
-/* ---- System Design practice ---- */
+/* ---- Rubric practice (per-prompt answer sections) ---- */
+
+/**
+ * One structured-answer section a prompt defines, in writing order.
+ * Criteria and model answers key on these ids. `judged: false`
+ * sections (e.g. System Design's assumptions) are written but carry
+ * no criteria/model answer — judged implicitly through other
+ * sections' criteria. Prompts without `answerSections` use the
+ * System Design default set below; new sections (Leadership
+ * artifacts, …) define their own per prompt.
+ */
+export interface AnswerSectionDef {
+  id: string
+  label: string
+  placeholder?: string
+  judged?: boolean
+}
 
 export interface PracticePrompt extends CitationFields {
   id: string
   title: string
-  kind: 'system' | 'oo' | 'modern'
+  /** Prompt family within its section (SD: 'system' | 'oo' | 'modern'). */
+  kind: string
   difficulty: string
   clarifying: string[]
   outline: string[]
   sources: SourceLink[]
+  /** Unit this prompt practices, when unit-linked. */
+  unitId?: string
+  /** Prompt-defined answer sections; absent = SD default set. */
+  answerSections?: AnswerSectionDef[]
 }
 
 export interface ChecklistItem {
@@ -131,7 +148,13 @@ export interface ChecklistItem {
   note: string
 }
 
-/** Structured-answer sections for System Design rubric judging, in interview order. */
+/**
+ * System Design default answer sections, in interview order.
+ * Existing SD prompts keep exactly these seven judged sections
+ * (plus unjudged assumptions first, recorded from the clarifying
+ * questions); other prompts define their own via
+ * PracticePrompt.answerSections.
+ */
 export const RUBRIC_SECTIONS = [
   'requirements',
   'estimates',
@@ -144,12 +167,6 @@ export const RUBRIC_SECTIONS = [
 
 export type RubricSection = (typeof RUBRIC_SECTIONS)[number]
 
-/**
- * Answer sections in writing order: assumptions first (recorded from
- * the clarifying questions), then the rubric sections. Criteria and
- * model answers key on RubricSection only — assumptions are judged
- * implicitly through the requirements criteria.
- */
 export const ANSWER_SECTIONS = ['assumptions', ...RUBRIC_SECTIONS] as const
 
 export type AnswerSection = (typeof ANSWER_SECTIONS)[number]
@@ -169,9 +186,39 @@ export const ANSWER_SECTION_LABELS: Record<AnswerSection, string> = {
   ...RUBRIC_SECTION_LABELS,
 }
 
+export const SYSTEM_DESIGN_ANSWER_SECTIONS: AnswerSectionDef[] =
+  ANSWER_SECTIONS.map((id) => ({
+    id,
+    label: ANSWER_SECTION_LABELS[id],
+    ...(id === 'assumptions'
+      ? {
+          judged: false,
+          placeholder:
+            'State what you are assuming from the clarifying questions (scale, scope, consistency needs…)',
+        }
+      : {}),
+  }))
+
+/** Answer sections for a prompt: its own, or the SD default set. */
+export function promptAnswerSections(
+  prompt: PracticePrompt,
+): AnswerSectionDef[] {
+  return prompt.answerSections ?? SYSTEM_DESIGN_ANSWER_SECTIONS
+}
+
+/** Sections criteria/model answers must cover (judged !== false). */
+export function promptJudgedSections(
+  prompt: PracticePrompt,
+): AnswerSectionDef[] {
+  return promptAnswerSections(prompt).filter(
+    (section) => section.judged !== false,
+  )
+}
+
 export interface RubricCriterion {
   id: string
-  section: RubricSection
+  /** Answer-section id from the prompt's answerSections. */
+  section: string
   criterion: string
   points: number
   guidance: string
@@ -181,11 +228,12 @@ export interface PromptRubric {
   promptId: string
   totalPoints: number
   criteria: RubricCriterion[]
-  modelAnswer: Record<RubricSection, string>
+  /** Model answer per judged answer-section id. */
+  modelAnswer: Record<string, string>
   sources: SourceLink[]
 }
 
-/* ---- DSA practice (code judge) ---- */
+/* ---- Code-judge practice (DSA today; any section with 'code') ---- */
 
 export type JudgeLanguage = 'cpp' | 'java' | 'python' | 'go' | 'javascript'
 
@@ -241,3 +289,7 @@ export interface DsaExerciseServer {
   referenceCpp: string
   complexityNote: string
 }
+
+/** Generic names for judge exercises in any section. */
+export type ExercisePublic = DsaExercisePublic
+export type ExerciseServer = DsaExerciseServer

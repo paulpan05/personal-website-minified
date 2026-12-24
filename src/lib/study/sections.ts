@@ -1,0 +1,166 @@
+/**
+ * Single registry of Study Hub sections (platform generalization,
+ * Dec 23 2026). Every section-shaped surface derives from this list:
+ * the StudySection type + guard, local-state section arrays,
+ * state-handler merge/reset scoping, hub summaries/cards/continue
+ * targets, StudyChrome nav, lecture manifest keys + whitelist, and
+ * draft kinds (`<section>-rubric` / `<section>-code`).
+ *
+ * Adding a section (e.g. Leadership) = one entry here, its content
+ * modules, a route page (`src/app/<id>/page.tsx`, host-guarded,
+ * noindex), and the per-section content/practice wiring records
+ * (hub-sections, rubric-registry, exercise-registry) — those are
+ * `Record<StudySection, …>`, so the compiler enumerates what is
+ * missing. No platform logic edits.
+ *
+ * The Language Library is a different shape (families × judge
+ * languages, no plans/cards/quiz/judged practice), so it is not a
+ * StudySection; it appears in nav/hub/assessment lists via
+ * LIBRARY_DEF below.
+ */
+
+export type PracticeKind = 'rubric' | 'code'
+
+export interface StudySectionDef {
+  /** Stable section id: state rows, settings prefix, draft kinds. */
+  id: string
+  /** Full label for hub cards and headings. */
+  label: string
+  /** Short label for the chrome nav. */
+  navLabel: string
+  /** Top-level route on the study hosts. */
+  route: string
+  /** Practice engines this section uses (rubric self-judging, code judge). */
+  practiceKinds: readonly PracticeKind[]
+  /**
+   * R2 lecture prefix segment: lectures/<lectureSectionId>/<unit-id>/.
+   * Equals the section id today; kept separate so media layout can
+   * diverge from routing/state ids without touching callers.
+   */
+  lectureSectionId: string
+  /** Nav grouping for overflow ("More") menu sections. */
+  navGroup: string
+  /** Hub card blurb. Counts in copy are derived, never hardcoded. */
+  blurb: string
+}
+
+export const SECTION_REGISTRY = [
+  {
+    id: 'system-design',
+    label: 'System Design',
+    navLabel: 'System Design',
+    route: '/system-design',
+    practiceKinds: ['rubric'],
+    lectureSectionId: 'system-design',
+    navGroup: 'Engineering',
+    blurb:
+      'Vetted-source curriculum (DDIA, papers, RFCs, official docs) with Normal and Accelerated plans, flashcards, quiz, and practice self-judged against rubrics. The Primer stays a checklist only.',
+  },
+  {
+    id: 'dsa',
+    label: 'Data Structures & Algorithms',
+    navLabel: 'DSA',
+    route: '/dsa',
+    practiceKinds: ['code'],
+    lectureSectionId: 'dsa',
+    navGroup: 'Engineering',
+    blurb:
+      'Vetted-source curriculum (CLRS, Sedgewick & Wayne, MIT OCW) with Normal and Accelerated plans, flashcards, quiz, and original coding exercises judged in C++, Java, Python, Go, and JavaScript.',
+  },
+] as const satisfies readonly StudySectionDef[]
+
+export type StudySection = (typeof SECTION_REGISTRY)[number]['id']
+
+export const STUDY_SECTIONS: StudySection[] = SECTION_REGISTRY.map(
+  (section) => section.id,
+)
+
+export function isStudySection(value: unknown): value is StudySection {
+  return SECTION_REGISTRY.some((section) => section.id === value)
+}
+
+export function sectionDef(section: StudySection): StudySectionDef {
+  // Registry-derived type: the entry always exists.
+  return SECTION_REGISTRY.find((entry) => entry.id === section)!
+}
+
+/** Settings keys are `<section>.*`-prefixed (plan, weeklyHours, …). */
+export function settingsPrefix(section: StudySection): string {
+  return `${section}.`
+}
+
+/** Practice item route: /<section>/practice/<itemId>. */
+export function practiceRoute(section: StudySection, itemId: string): string {
+  return `${sectionDef(section).route}/practice/${itemId}`
+}
+
+/**
+ * Language Library: nav/hub presence and card/quiz progress like a
+ * section, but a different content shape — not a StudySection.
+ */
+export const LIBRARY_DEF = {
+  id: 'library',
+  label: 'Language Library',
+  navLabel: 'Library',
+  route: '/library',
+  navGroup: 'Reference',
+  blurb:
+    'Standard-library families (heaps, hash maps, sorting, …) generated separately per judge language — imports, constructions, calls, and internals from official documentation, with reference tables. Each language has its own videos and reference table.',
+} as const
+
+/** Sections with card/quiz progress in /api/state (library has no units/plans). */
+export type AssessmentSection = StudySection | typeof LIBRARY_DEF.id
+
+export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
+  ...STUDY_SECTIONS,
+  LIBRARY_DEF.id,
+]
+
+export function isAssessmentSection(
+  value: unknown,
+): value is AssessmentSection {
+  return isStudySection(value) || value === LIBRARY_DEF.id
+}
+
+export interface NavEntry {
+  id: string
+  label: string
+  navLabel: string
+  route: string
+  navGroup: string
+}
+
+/** Every top-level study destination, registry order, library last. */
+export const NAV_ENTRIES: NavEntry[] = [...SECTION_REGISTRY, LIBRARY_DEF]
+
+/**
+ * Nav layout for many sections: the first sections plus the library
+ * stay as visible links; later sections move into a grouped "More"
+ * dropdown so the bar never grows unboundedly. With the current
+ * registry (and one more section) everything stays visible.
+ */
+export const NAV_PRIMARY_SECTION_COUNT = 3
+
+export function navLayout(): { primary: NavEntry[]; overflow: NavEntry[] } {
+  const sections: NavEntry[] = [...SECTION_REGISTRY]
+  return {
+    primary: [
+      ...sections.slice(0, NAV_PRIMARY_SECTION_COUNT),
+      LIBRARY_DEF,
+    ],
+    overflow: sections.slice(NAV_PRIMARY_SECTION_COUNT),
+  }
+}
+
+/** Overflow entries grouped by navGroup, registry order preserved. */
+export function groupNavEntries(
+  entries: NavEntry[],
+): Array<{ group: string; entries: NavEntry[] }> {
+  const groups: Array<{ group: string; entries: NavEntry[] }> = []
+  for (const entry of entries) {
+    const existing = groups.find((g) => g.group === entry.navGroup)
+    if (existing) existing.entries.push(entry)
+    else groups.push({ group: entry.navGroup, entries: [entry] })
+  }
+  return groups
+}

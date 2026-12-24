@@ -1,31 +1,67 @@
+import {
+  SECTION_REGISTRY,
+  isStudySection,
+  type PracticeKind,
+  type StudySection,
+} from '@/lib/study/sections'
+
 /**
  * Pure draft logic shared by the client hook and tests.
  * A draft is a JSON payload plus the client-clock ISO timestamp of the
  * last edit. Restore rule: newest updatedAt wins (localStorage vs D1);
  * a draft older than an optional baseline (e.g. a saved unit note's
  * updated_at) is ignored so stale drafts never resurrect old text.
+ *
+ * Practice draft kinds are registry-derived: `<section>-rubric` and
+ * `<section>-code`. The pre-generalization rows already use exactly
+ * those names (`system-design-rubric`, `dsa-code`), so existing
+ * localStorage/D1 drafts keep working with no migration.
  */
 
-export type DraftKind =
-  | 'dsa-code'
-  | 'system-design-rubric'
-  | 'unit-note'
-  | 'lecture-progress'
+export type PracticeDraftKind = `${StudySection}-${PracticeKind}`
+
+export type DraftKind = PracticeDraftKind | 'unit-note' | 'lecture-progress'
 
 export const DRAFT_KINDS: DraftKind[] = [
-  'dsa-code',
-  'system-design-rubric',
+  ...SECTION_REGISTRY.flatMap((section) =>
+    section.practiceKinds.map(
+      (practice) => `${section.id}-${practice}` as PracticeDraftKind,
+    ),
+  ),
   'unit-note',
   'lecture-progress',
 ]
 
 export function isDraftKind(value: unknown): value is DraftKind {
   return (
-    value === 'dsa-code' ||
-    value === 'system-design-rubric' ||
-    value === 'unit-note' ||
-    value === 'lecture-progress'
+    typeof value === 'string' && (DRAFT_KINDS as string[]).includes(value)
   )
+}
+
+export function rubricDraftKind(section: StudySection): PracticeDraftKind {
+  return `${section}-rubric`
+}
+
+export function codeDraftKind(section: StudySection): PracticeDraftKind {
+  return `${section}-code`
+}
+
+/**
+ * Which section/practice a draft kind belongs to, or null for the
+ * shared kinds (unit-note / lecture-progress, whose item ids carry
+ * the section as `<section>:<unit>`).
+ */
+export function parsePracticeDraftKind(
+  kind: string,
+): { section: StudySection; practice: PracticeKind } | null {
+  for (const practice of ['rubric', 'code'] as const) {
+    const suffix = `-${practice}`
+    if (kind.endsWith(suffix)) {
+      const section = kind.slice(0, -suffix.length)
+      if (isStudySection(section)) return { section, practice }
+    }
+  }
+  return null
 }
 
 export interface DraftRecord<T = unknown> {
