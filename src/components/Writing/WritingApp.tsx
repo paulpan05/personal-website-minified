@@ -10,7 +10,7 @@ import {
 } from "@/lib/writing/series";
 import { writingArticleHref, writingHomeHref } from "@/lib/study/hosts";
 
-// Phase 0 Writing surfaces: series index + draft anchor article.
+// Writing surfaces: series index + draft anchor/deep-dive articles.
 // Draft-marked outline packets only (owner rewrite pending) — see
 // src/lib/writing/series.ts for the writing-boundary rules. Links
 // are host-derived: `/` + `/<slug>` on writing hosts,
@@ -38,7 +38,8 @@ export function WritingIndex({ host }: { host: string }) {
 				<p className="writing-meta">
 					{WRITING_PIECES.length} pieces planned ·{" "}
 					{WRITING_PIECES.filter((p) => p.status === "draft").length} in
-					draft · {deepDives.length} deep-dives forthcoming
+					draft · {deepDives.filter((p) => p.status === "draft").length}{" "}
+					deep-dive outlines
 				</p>
 			</header>
 			<DraftBanner />
@@ -63,8 +64,16 @@ export function WritingIndex({ host }: { host: string }) {
 				<ul className="writing-piece-list">
 					{deepDives.map((piece) => (
 						<li key={piece.slug} className="writing-piece">
-							<p className="writing-meta">Deep-dive · Forthcoming</p>
-							<h3>{piece.title}</h3>
+							<p className="writing-meta">Deep-dive · Draft outline</p>
+							<h3>
+								{piece.status === "draft" ? (
+									<Link href={writingArticleHref(host, piece.slug)}>
+										{piece.title}
+									</Link>
+								) : (
+									piece.title
+								)}
+							</h3>
 							<p>{piece.oneLiner}</p>
 						</li>
 					))}

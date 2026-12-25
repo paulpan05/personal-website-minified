@@ -244,8 +244,9 @@ Workers via OpenNext. Canonical origin:
   Etch lesson route (Next one-slug-name rule). Owner approved
   rollout Dec 25, 2026: merged, writing.* custom domains added,
   Writing in main-site nav/footer (domain-paired) — live content
-  is still the draft-marked packet, noindex, pending owner
-  rewrite + indexing decision. Full detail: `docs/writing.md`.
+  is still draft-marked packets (anchor + all five deep-dives
+  scaffolded Dec 25, 2026), noindex, pending owner rewrite +
+  indexing decision. Full detail: `docs/writing.md`.
 ## Apologetics
 
 - Apologetics at apologetics.paulpan.net + apologetics.panpaul.com

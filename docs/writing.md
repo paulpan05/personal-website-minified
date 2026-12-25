@@ -38,8 +38,8 @@ single source of truth, guards in `src/lib/study/host-guard.ts`.
   serving host: `/sign-in`, `/account`, `/privacy`, `/api/auth`
   404 on writing hosts, and the chrome carries no account or
   privacy link. No Google Cloud project needed.
-- Phase 0 is **noindex** (indexing decided at publish). Only
-  `draft`-status pieces render a page; `forthcoming` deep-dives
+- **Noindex** until publish (indexing is the owner's decision).
+  Only `draft`-status pieces render a page; `forthcoming` pieces
   are listed on the index and 404 as articles.
 - The article route lives in `src/app/[topic]/page.tsx` (segment
   name shared with the Etch lesson route, as Next requires one
@@ -52,8 +52,11 @@ Phase 0 (Dec 24, 2026): platform + draft anchor
 deep-dive list. Owner approved rollout Dec 25, 2026 (merge +
 writing.* custom domains + main nav/footer) knowing the live
 content is the draft-marked outline packet, still noindex.
-Remaining: owner rewrite of the anchor, indexing decision,
-then deep-dives one at a time as the owner writes them.
+Deep-dive scaffolding (Dec 25, 2026, owner: continue until all
+phases done): all five deep-dives now render as draft-marked
+outline packets (headings + dated evidence bullets, banner +
+disclosure), linked from the index. Remaining, owner-only:
+rewrite of anchor + deep-dives in his voice, indexing decision.
 
 Rollout checklist (owner instruction Dec 24, 2026, after Etch
 launched missing from the main nav — do not repeat):

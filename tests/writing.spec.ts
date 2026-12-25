@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { WRITING_PIECES } from "../src/lib/writing/series";
 
-// Writing Phase 0 browser gate: 100% of rendered Writing surfaces
+// Writing browser gate: 100% of rendered Writing surfaces
 // (series index + every draft piece, derived from the content
 // data — never a sample, never a hardcoded count) checked for
 // clipping/overflow at phone widths, plus known-bad DOM mutations
@@ -101,19 +101,15 @@ test("real-use walk: index -> anchor -> back, draft-marked, no sign-in", async (
 			name: "How I Work With a Personal AI Agent",
 		}),
 	).toBeVisible();
-	// Draft banner + derived counts + forthcoming list, no auth.
+	// Draft banner + derived counts + every piece linked, no auth.
 	await expect(page.locator(".writing-banner")).toContainText(
 		"Draft — owner rewrite pending",
 	);
 	await expect(page.locator(".writing-meta").first()).toContainText(
 		`${WRITING_PIECES.length} pieces planned`,
 	);
-	for (const piece of WRITING_PIECES.filter(
-		(p) => p.status === "forthcoming",
-	)) {
-		await expect(
-			page.getByRole("heading", { name: piece.title }),
-		).toBeVisible();
+	for (const piece of WRITING_PIECES) {
+		await expect(page.getByRole("link", { name: piece.title })).toBeVisible();
 	}
 	await expect(page.getByRole("link", { name: "Sign in" })).toHaveCount(0);
 	await expect(page.locator('a[href="/privacy"]')).toHaveCount(0);
@@ -145,4 +141,23 @@ test("real-use walk: index -> anchor -> back, draft-marked, no sign-in", async (
 			name: "How I Work With a Personal AI Agent",
 		}),
 	).toBeVisible();
+});
+
+test("every draft piece renders banner, disclosure, and all sections", async ({
+	page,
+}) => {
+	for (const piece of DRAFT_PIECES) {
+		await page.goto(`/writing/${piece.slug}`);
+		await expect(page.getByRole("heading", { name: piece.title })).toBeVisible();
+		await expect(page.locator(".writing-banner")).toContainText(
+			"Draft — owner rewrite pending",
+		);
+		await expect(page.getByText(/Disclosure:/)).toBeVisible();
+		expect(piece.sections.length).toBeGreaterThan(0);
+		for (const section of piece.sections) {
+			await expect(
+				page.getByRole("heading", { name: section.heading }),
+			).toBeVisible();
+		}
+	}
 });
