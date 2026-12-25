@@ -5,6 +5,7 @@ import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
 import { GPU_RUBRICS } from '@/lib/study/gpu/rubrics'
 import { AI_RUBRICS } from '@/lib/study/ai-engineering/rubrics'
 import { MOBILE_RUBRICS } from '@/lib/study/mobile/rubrics'
+import { RELIABILITY_RUBRICS } from '@/lib/study/reliability/rubrics'
 import { APOLOGETICS_RUBRICS } from '@/lib/apologetics/content'
 
 /**
@@ -25,6 +26,7 @@ export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
   'ai-engineering': AI_RUBRICS,
   gpu: GPU_RUBRICS,
   mobile: MOBILE_RUBRICS,
+  reliability: RELIABILITY_RUBRICS,
   apologetics: APOLOGETICS_RUBRICS,
 }
 

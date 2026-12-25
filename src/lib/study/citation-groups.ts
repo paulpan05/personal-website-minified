@@ -37,6 +37,12 @@ import {
   QUIZ as MOBILE_QUIZ,
   UNITS as MOBILE_UNITS,
 } from '@/lib/study/mobile/content'
+import {
+  CARDS as RELIABILITY_CARDS,
+  PRACTICE as RELIABILITY_PRACTICE,
+  QUIZ as RELIABILITY_QUIZ,
+  UNITS as RELIABILITY_UNITS,
+} from '@/lib/study/reliability/content'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
@@ -103,6 +109,10 @@ export function citationGroups(): CitationGroup[] {
     { name: 'mobile quiz', items: items('mobile', 'quiz', MOBILE_QUIZ) },
     { name: 'mobile exercises', items: items('mobile', 'exercise', MOBILE_EXERCISES) },
     { name: 'mobile prompts', items: items('mobile', 'prompt', MOBILE_PRACTICE) },
+    { name: 'reliability bullets', items: bullets('reliability', RELIABILITY_UNITS) },
+    { name: 'reliability cards', items: items('reliability', 'card', RELIABILITY_CARDS) },
+    { name: 'reliability quiz', items: items('reliability', 'quiz', RELIABILITY_QUIZ) },
+    { name: 'reliability prompts', items: items('reliability', 'prompt', RELIABILITY_PRACTICE) },
     { name: 'gpu-platform cards', items: items('gpu-platform', 'card', GPU_PLATFORM_CARDS) },
     { name: 'gpu-platform quiz', items: items('gpu-platform', 'quiz', GPU_PLATFORM_QUIZ) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },

@@ -2,7 +2,7 @@
 
 Next.js (App Router) personal site + Study hub
 (System Design, DSA, Leadership, AI Engineering, GPU Systems concepts,
-GPU Platforms, Mobile, and Language Library sections) +
+GPU Platforms, Mobile, Reliability & Cost, and Language Library sections) +
 Cooking recipes + Etch visual microlearning, deployed to Cloudflare
 Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
@@ -101,7 +101,7 @@ Workers via OpenNext. Canonical origin:
 
 - Study hub at study.paulpan.net + study.panpaul.com root (`/`,
   `/system-design`, `/dsa`, `/leadership`, `/ai-engineering`, `/gpu`, `/mobile`,
-  `/gpu/platforms`,
+  `/gpu/platforms`, `/reliability`,
   `/library`, `/api/*`); main hosts 404
   those paths (host guard `src/lib/study/host-guard.ts`). Content
   and media are public signed-out; only persistence needs an

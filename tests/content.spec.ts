@@ -57,6 +57,13 @@ import { MOBILE_EXERCISES_SERVER } from "../src/lib/study/mobile/exercises-serve
 import { MOBILE_RUBRICS } from "../src/lib/study/mobile/rubrics";
 import { nextMobilePractice } from "../src/lib/study/mobile/next-practice";
 import {
+	CARDS as RELIABILITY_CARDS,
+	PRACTICE as RELIABILITY_PRACTICE,
+	QUIZ as RELIABILITY_QUIZ,
+	UNITS as RELIABILITY_UNITS,
+} from "../src/lib/study/reliability/content";
+import { RELIABILITY_RUBRICS } from "../src/lib/study/reliability/rubrics";
+import {
 	GPU_PLATFORMS,
 	GPU_PLATFORM_FAMILIES,
 	gpuPlatformFamily,
@@ -686,4 +693,80 @@ test("mobile today next-practice interleaves kinds by unit order", () => {
 		rubricAttempts: MOBILE_PRACTICE.map((p) => ({ prompt_id: p.id })),
 	};
 	expect(nextMobilePractice(all)?.label).toMatch(/^Revisit exercise:/);
+});
+
+test("reliability content integrity: units, plans, rubric-only practice", () => {
+	unique(RELIABILITY_UNITS.map((u) => u.id), "reliability units");
+	unique(RELIABILITY_CARDS.map((c) => c.id), "reliability cards");
+	unique(RELIABILITY_QUIZ.map((q) => q.id), "reliability quiz");
+	unique(RELIABILITY_PRACTICE.map((p) => p.id), "reliability prompts");
+	// Roadmap Module 4 R1-R10 (~48h); Accelerated = R1, R2, R5, R6.
+	expect(RELIABILITY_UNITS.map((u) => u.id)).toEqual([
+		"slo-error-budgets",
+		"observability-alerting",
+		"capacity-planning",
+		"load-testing-overload",
+		"stability-patterns-release-safety",
+		"incident-response-postmortems",
+		"oncall-health-toil",
+		"chaos-failure-testing",
+		"cost-engineering-finops",
+		"reliability-tradeoffs-capstone",
+	]);
+	expect(RELIABILITY_UNITS.reduce((sum, u) => sum + u.hours, 0)).toBe(48);
+	expect(RELIABILITY_UNITS.filter((u) => u.accelerated).map((u) => u.id)).toEqual([
+		"slo-error-budgets",
+		"observability-alerting",
+		"stability-patterns-release-safety",
+		"incident-response-postmortems",
+	]);
+	expect([...new Set(RELIABILITY_UNITS.map((u) => u.module))]).toEqual([
+		"SLOs",
+		"Capacity",
+		"Operations",
+		"Cost",
+	]);
+	const unitIds = new Set(RELIABILITY_UNITS.map((u) => u.id));
+	for (const unit of RELIABILITY_UNITS) {
+		expect(unit.id).toMatch(/^[a-z0-9][a-z0-9-]{0,63}$/);
+		expect(unit.sources.length, `${unit.id} sources`).toBeGreaterThan(0);
+		for (const s of unit.sources) {
+			expect(s.url).toMatch(/^https?:\/\//);
+			expect(s.kind.length, `${unit.id} source kind`).toBeGreaterThan(0);
+		}
+		expect(unit.reading.length, `${unit.id} reading`).toBeGreaterThan(0);
+		expect(unit.hours, `${unit.id} hours`).toBeGreaterThan(0);
+		expect(unit.normalWeek, `${unit.id} week`).toBeGreaterThan(0);
+		expect(RELIABILITY_CARDS.some((c) => c.unitId === unit.id), `${unit.id} cards`).toBe(true);
+		expect(RELIABILITY_QUIZ.some((q) => q.unitId === unit.id), `${unit.id} quiz`).toBe(true);
+		// Rubric-only practice: every unit has at least one prompt.
+		expect(RELIABILITY_PRACTICE.some((p) => p.unitId === unit.id), `${unit.id} practice`).toBe(true);
+	}
+	// Vendor-adjacent / ecosystem sources are labeled in-unit kinds.
+	const labeledKinds = RELIABILITY_UNITS.flatMap((u) => u.sources.map((s) => s.kind)).join(" | ");
+	expect(labeledKinds).toContain("vendor-adjacent, labeled, paired");
+	expect(labeledKinds).toContain("ecosystem source, labeled, paired");
+	expect(labeledKinds).toContain("survey research, limits labeled");
+	for (const card of RELIABILITY_CARDS) expect(unitIds.has(card.unitId), card.id).toBe(true);
+	for (const q of RELIABILITY_QUIZ) {
+		expect(unitIds.has(q.unitId), q.id).toBe(true);
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+		expect(new Set(q.options).size, q.id).toBe(q.options.length);
+		expect(q.explanation.length).toBeGreaterThan(0);
+	}
+	expect(RELIABILITY_RUBRICS.length).toBe(RELIABILITY_PRACTICE.length);
+	for (const prompt of RELIABILITY_PRACTICE) {
+		expect(prompt.unitId && unitIds.has(prompt.unitId), prompt.id).toBe(true);
+		expect(prompt.answerSections?.length, prompt.id).toBeGreaterThan(0);
+		const rubric = RELIABILITY_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeTruthy();
+		if (!rubric) continue;
+		expect(validateRubric(prompt, rubric), prompt.id).toEqual([]);
+		expect(rubric.totalPoints, prompt.id).toBe(100);
+		expect(
+			rubric.criteria.reduce((sum, criterion) => sum + criterion.points, 0),
+			prompt.id,
+		).toBe(100);
+	}
 });

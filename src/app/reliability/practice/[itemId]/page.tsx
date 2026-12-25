@@ -1,0 +1,52 @@
+import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
+import StudyGate from '@/components/Study/StudyGate'
+import { ReliabilityProblem } from '@/components/Study/ReliabilitySection'
+import { PRACTICE, UNITS } from '@/lib/study/reliability/content'
+import { assertStudyHost } from '@/lib/study/host-guard'
+
+export const dynamic = 'force-dynamic'
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ itemId: string }>
+}): Promise<Metadata> {
+  const { itemId } = await params
+  const prompt = PRACTICE.find((p) => p.id === itemId)
+  return {
+    title: prompt
+      ? `${prompt.title} — Reliability Practice — Study Hub`
+      : `Reliability Practice — Study Hub`,
+    description:
+      'Reliability/cost artifact or scenario prompt, self-judged against a rubric.',
+    robots: { index: false, follow: false },
+  }
+}
+
+export default async function ReliabilityProblemPage({
+  params,
+}: {
+  params: Promise<{ itemId: string }>
+}) {
+  await assertStudyHost()
+  const { itemId } = await params
+  const prompt = PRACTICE.find((p) => p.id === itemId)
+  if (!prompt) notFound()
+  const unit = UNITS.find((u) => u.id === prompt.unitId)
+  return (
+    <StudyGate
+      backHref="/"
+      title="Reliability & Cost Study"
+      intro={
+        <p>
+          Rubric-judged practice prompt. Answers autosave as a draft
+          while you write.
+          {unit ? ` · ${unit.title}` : ''}
+        </p>
+      }
+    >
+      <ReliabilityProblem promptId={itemId} />
+    </StudyGate>
+  )
+}

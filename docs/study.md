@@ -76,6 +76,23 @@ only needed to save/sync progress:
   dated store-policy/privacy appendix (as of Dec 25, 2026).
   Content in `src/lib/study/mobile/`. Lectures are a separate
   batch (units render the explicit empty state until then).
+- **Reliability & Cost** (`/reliability`): production reliability /
+  cost engineering, beginner-intermediate entry (R1 assumes only
+  having run or used a production service; R3/R4/R8 assume
+  backend/systems experience), from SRE book + Workbook, Art of
+  Capacity Planning, DDIA Ch. 1, Gregg Systems Performance, Nygard
+  Release It!, Basiri et al. chaos engineering (IEEE Software 2016),
+  Cloud FinOps, and Accelerate (survey research, method limits
+  stated). Roadmap Module 4 R1–R10 (~48 h); Accelerated = R1, R2,
+  R5, R6. Groupings: SLOs, Capacity, Operations, Cost. Rubric-only
+  practice with quantitative criteria in R1/R3/R9; Reference tab:
+  SLO/error-budget/burn-rate calculator. Vendor-adjacent sources
+  (Observability Engineering, FinOps Framework, AWS
+  Well-Architected pillars) are labeled and paired with
+  vendor-neutral sources. Content in `src/lib/study/reliability/`.
+  Lectures are a separate batch, mixed tiers per roadmap
+  (quantitative units short+deep, process units short); units
+  render the explicit empty state until then.
 - **GPU Platforms** (`/gpu/platforms`): the Language Library shape
   for GPU APIs — topic families (device/queue setup, kernel
   launch/dispatch, memory, synchronization, workgroup memory,

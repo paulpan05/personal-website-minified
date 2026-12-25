@@ -19,6 +19,7 @@ export const EXERCISES_BY_SECTION: Record<StudySection, ExerciseServer[]> = {
   'ai-engineering': AI_EXERCISES_SERVER,
   gpu: GPU_EXERCISES_SERVER,
   mobile: MOBILE_EXERCISES_SERVER,
+  reliability: [],
 }
 
 export interface ResolvedExercise {
