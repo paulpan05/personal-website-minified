@@ -119,6 +119,8 @@ export const GPU_PLATFORM_IDS = [
   'hip',
   'vulkan',
   'directx',
+  'triton',
+  'opencl-sycl',
 ] as const
 
 export interface GpuPlatformKey {

@@ -4,8 +4,11 @@
  * direction). The vendor-neutral concepts live in the `gpu` section
  * (/gpu); this section (/gpu/platforms) holds the per-platform
  * surfaces — CUDA, Metal, WebGPU/WGSL, HIP/ROCm, Vulkan,
- * DirectX/DirectML (Windows-only) — as separate
- * tracks, all shown, never combined and never hidden behind a
+ * DirectX/DirectML (Windows-only), Triton, and the combined
+ * OpenCL/SYCL/oneAPI track (owner direction Dec 24, 2026: one
+ * combined track, layers distinguished in its tables) — as
+ * separate tracks, all shown, never combined beyond that one
+ * owner-directed combination and never hidden behind a
  * toggle/filter (owner rule from the Language Library).
  *
  * Videos live in the private R2 bucket `study-lectures` under
@@ -29,6 +32,8 @@ export const GPU_PLATFORMS = [
   'hip',
   'vulkan',
   'directx',
+  'triton',
+  'opencl-sycl',
 ] as const
 
 export type GpuPlatform = (typeof GPU_PLATFORMS)[number]
@@ -40,6 +45,8 @@ export const GPU_PLATFORM_LABELS: Record<GpuPlatform, string> = {
   hip: 'HIP / ROCm',
   vulkan: 'Vulkan',
   directx: 'DirectX / DirectML',
+  triton: 'Triton',
+  'opencl-sycl': 'OpenCL / SYCL / oneAPI',
 }
 
 export function isGpuPlatform(value: unknown): value is GpuPlatform {

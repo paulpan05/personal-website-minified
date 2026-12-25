@@ -111,8 +111,10 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
   examples, never the core). GPU Platforms (`/gpu/platforms`) is the
   Language-Library shape for GPU APIs: topic families x separate
   CUDA / Metal / WebGPU-WGSL / HIP-ROCm / Vulkan /
-  DirectX-DirectML (Windows-only) tracks, all shown, never
-  combined or hidden behind a toggle; not a registry section
+  DirectX-DirectML (Windows-only) / Triton / combined
+  OpenCL-SYCL-oneAPI (owner-directed combination, layers
+  distinguished) tracks, all shown, never combined beyond that
+  or hidden behind a toggle; not a registry section
   (`GPU_PLATFORMS_DEF`), assessment progress section `gpu-platforms`,
   reference tables in `src/lib/study/gpu/platform-*.ts`, lectures
   under R2 `gpu-platforms/<family>/<platform>/` via

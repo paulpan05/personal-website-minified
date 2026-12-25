@@ -31,6 +31,8 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/gpu/platforms?family=matrix-tensor-ops&platform=webgpu",
 		"/gpu/platforms?family=matrix-tensor-ops&platform=vulkan",
 		"/gpu/platforms?family=matrix-tensor-ops&platform=directx",
+		"/gpu/platforms?family=matrix-tensor-ops&platform=triton",
+		"/gpu/platforms?family=multi-device-collectives&platform=opencl-sycl",
 	]) {
 		await page.goto(route);
 		const overflow = await page.evaluate(

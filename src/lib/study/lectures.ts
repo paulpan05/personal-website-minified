@@ -82,7 +82,7 @@ export const EMPTY_VIDEO_METADATA: VideoMetadata = {
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,63}$/
 const LIBRARY_LANGUAGES = ['cpp', 'java', 'python', 'go', 'javascript']
-const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip', 'vulkan', 'directx']
+const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip', 'vulkan', 'directx', 'triton', 'opencl-sycl']
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)

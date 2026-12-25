@@ -26,6 +26,8 @@ const SOURCE_ID: Record<GpuPlatform, string> = {
   hip: 'amd-hip-docs',
   vulkan: 'khronos-vulkan-spec',
   directx: 'microsoft-direct3d12-docs',
+  triton: 'triton-docs',
+  'opencl-sycl': 'khronos-opencl-spec',
 }
 
 const FAMILY_SOURCE_ID: Partial<Record<string, Partial<Record<GpuPlatform, string>>>> = {
@@ -42,6 +44,13 @@ const FAMILY_SOURCE_ID: Partial<Record<string, Partial<Record<GpuPlatform, strin
   synchronization: { webgpu: 'w3c-wgsl-spec', metal: 'apple-msl-spec' },
 }
 
+// The combined OpenCL/SYCL/oneAPI track cites all three layers:
+// its rows distinguish OpenCL, SYCL, and the oneAPI vendor layer,
+// so no single source covers a card.
+const EXTRA_SOURCE_IDS: Partial<Record<GpuPlatform, string[]>> = {
+  'opencl-sycl': ['khronos-sycl-spec', 'intel-oneapi-docs'],
+}
+
 function sourceRef(family: string, platform: GpuPlatform, locator: string) {
   return {
     sourceRefs: [
@@ -49,6 +58,10 @@ function sourceRef(family: string, platform: GpuPlatform, locator: string) {
         sourceId: FAMILY_SOURCE_ID[family]?.[platform] ?? SOURCE_ID[platform],
         locator,
       },
+      ...(EXTRA_SOURCE_IDS[platform] ?? []).map((sourceId) => ({
+        sourceId,
+        locator,
+      })),
     ],
   }
 }
