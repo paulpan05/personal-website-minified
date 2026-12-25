@@ -8,6 +8,16 @@ import {
   INFLATION_REAL_RETURNS_LESSON,
   RISK_DIVERSIFICATION_LESSON,
 } from './finance'
+import {
+  ARISTOTLE_LESSON,
+  DESCARTES_LESSON,
+  HUME_INDUCTION_LESSON,
+  HUME_IS_OUGHT_LESSON,
+  KANT_LESSON,
+  MILL_LESSON,
+  PLATO_LESSON,
+  RAWLS_LESSON,
+} from './philosophy'
 import type { VisualLesson, VisualTrack } from './types'
 
 /**
@@ -23,8 +33,9 @@ import type { VisualLesson, VisualTrack } from './types'
  * tracks (progress keys); validateTracks enforces it.
  *
  * Planned tracks (owner, Dec 25, 2026: "we will build those
- * eventually anyway"): Philosophy next, then Psychology,
- * History, Science. They are deliberately NOT registered until
+ * eventually anyway"): Philosophy added Dec 25, 2026; then
+ * Psychology, History, Science. They are deliberately NOT
+ * registered until
  * their lessons exist — an empty track would render a dead
  * index page, and validateTracks rejects empty tracks.
  */
@@ -43,6 +54,22 @@ export const BIG_IDEAS_TRACKS: VisualTrack[] = [
       EFFICIENT_MARKETS_LESSON,
       BONDS_LESSON,
       ALLOCATION_LESSON,
+    ],
+  },
+  {
+    id: 'philosophy',
+    title: 'Philosophy',
+    summary:
+      'Core arguments visually — Plato to Rawls, each with its honest limits.',
+    lessons: [
+      PLATO_LESSON,
+      ARISTOTLE_LESSON,
+      DESCARTES_LESSON,
+      HUME_INDUCTION_LESSON,
+      HUME_IS_OUGHT_LESSON,
+      KANT_LESSON,
+      MILL_LESSON,
+      RAWLS_LESSON,
     ],
   },
 ]

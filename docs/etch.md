@@ -40,8 +40,9 @@ registry. Lesson ids must be unique across tracks (progress is
 keyed by lesson id under `big-ideas`); `validateTracks` enforces
 registry integrity and rejects empty tracks, so planned tracks
 are registered only when their lessons exist. Owner plan
-(Dec 25, 2026): Philosophy next, then Psychology, History,
-Science ("we will build those eventually anyway").
+(Dec 25, 2026): Philosophy (added Dec 25, 2026), then
+Psychology, History, Science ("we will build those eventually
+anyway").
 
 Finance track (Phase 1): compounding (Phase 0), asset classes,
 risk/diversification, inflation/real returns, index funds/fee
@@ -54,6 +55,22 @@ contested); Sharpe's arithmetic carries that lesson. All figures
 are computed from stated hypothetical assumptions and labeled
 not financial advice. Diagram primitives: curve, bars, stack,
 timeline, argument map (premises → conclusion).
+
+Philosophy track (Dec 25, 2026, owner: "just pick one, we will
+build those eventually anyway" — core arguments visually):
+Plato's cave/Forms, Aristotle's four causes, Descartes'
+doubt/cogito, Hume's problem of induction and is–ought gap
+(split: distinct arguments, distinct literatures), Kant's
+categorical imperative, Mill's harm principle, Rawls' veil of
+ignorance. Argument maps carry the inference structure; stack
+diagrams are schematic partitions and say so — no invented
+quantities. Each lesson ends with honest limits or the standard
+objection; contested interpretation is labeled. Sources:
+Stanford Encyclopedia of Philosophy entries (university) plus
+Project Gutenberg primary texts (Republic/Jowett, Hume's
+Enquiry and Treatise, Mill's On Liberty), verified live before
+card copy. General philosophy only — no apologetics duplication;
+that surface is separate.
 
 ## Hosts and privacy model
 

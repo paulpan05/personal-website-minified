@@ -220,7 +220,7 @@ Workers via OpenNext. Canonical origin:
   `src/lib/big-ideas/` with per-card citations and coverage-derived
   quiz items; diagram figures computed in code, never hand-typed.
   Tracks are registry-driven (`src/lib/big-ideas/tracks.ts`):
-  adding a track (Philosophy next, then Psychology/History/
+  adding a track (Philosophy added Dec 25, 2026; then Psychology/History/
   Science) is pure content — registry entry + lessons + sources;
   home, track index, routes, citation groups, clipping gate, and
   quiz pool derive. Lesson ids unique across tracks (progress
