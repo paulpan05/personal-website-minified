@@ -1,8 +1,9 @@
 # Judge service
 
 Stdlib-only Node.js HTTP server that compiles and runs untrusted submissions
-inside a Cloudflare Container. Full integration report (wrangler config,
-Worker-side client, risks): `../judge-report.md`.
+inside a Cloudflare Container. Integration (wrangler config,
+Worker-side client, deploy order, risks): `../docs/study.md`,
+"Code judge" section.
 
 ## Run locally
 
@@ -82,5 +83,5 @@ file-size / fd / process-count caps, plus heap caps (`-Xmx`, Node
 Max 2 concurrent submissions per container (`JUDGE_MAX_CONCURRENT`), queue 8.
 
 The container is the sandbox boundary — see the security notes in
-`../judge-report.md`. The judge itself makes no network calls; keep
+`../docs/study.md`. The judge itself makes no network calls; keep
 `enableInternet: false` on the container so submissions can't either.
