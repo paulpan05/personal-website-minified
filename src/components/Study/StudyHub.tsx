@@ -9,6 +9,7 @@ import {
 } from '@/lib/study/polish-logic'
 import { loadLocalState } from '@/lib/study/local-state'
 import {
+  GPU_PLATFORMS_DEF,
   LIBRARY_DEF,
   SECTION_REGISTRY,
   isStudySection,
@@ -298,6 +299,17 @@ export default function StudyHub() {
             results[section.id] ?? { summary: null, error: null },
           ),
         )}
+        <article className="study-hub-card">
+          <h2>
+            <Link href={GPU_PLATFORMS_DEF.route}>{GPU_PLATFORMS_DEF.label}</Link>
+          </h2>
+          <p>{GPU_PLATFORMS_DEF.blurb}</p>
+          <p>
+            <Link href={GPU_PLATFORMS_DEF.route} className="study-hub-open">
+              Open {GPU_PLATFORMS_DEF.label} →
+            </Link>
+          </p>
+        </article>
         <article className="study-hub-card">
           <h2>
             <Link href={LIBRARY_DEF.route}>{LIBRARY_DEF.label}</Link>

@@ -7,9 +7,9 @@ import { assertStudyHost } from '@/lib/study/host-guard'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: `GPU / CUDA Systems Study — Study Hub`,
+  title: `GPU Systems Study — Study Hub`,
   description:
-    'GPU architecture and CUDA systems study plan from vetted sources (PMPP, papers, version-pinned NVIDIA documentation).',
+    'Vendor-neutral GPU concepts study plan from vetted sources (PMPP, Roofline and FlashAttention papers, Narayanan et al.). Platform APIs: GPU Platforms tracks.',
   robots: { index: false, follow: false },
 }
 
@@ -18,14 +18,15 @@ export default async function GpuStudyPage() {
   return (
     <StudyGate
       backHref="/"
-      title="GPU / CUDA Systems Study"
+      title="GPU Systems Study"
       intro={
         <p>
-          GPU architecture and CUDA systems from vetted sources — PMPP,
-          the Roofline and FlashAttention papers, and version-pinned
-          NVIDIA documentation. Normal and Accelerated plans, flashcards,
-          quiz, judged CPU-surrogate exercises, and rubric-judged design
-          practice.
+          Vendor-neutral GPU concepts from vetted sources — PMPP, the
+          Roofline and FlashAttention papers, and Narayanan et al.
+          Normal and Accelerated plans, flashcards, quiz, judged
+          CPU-surrogate exercises, and rubric-judged design practice.
+          CUDA, Metal, WebGPU/WGSL, and HIP/ROCm surfaces live in the
+          separate GPU Platforms tracks.
         </p>
       }
     >

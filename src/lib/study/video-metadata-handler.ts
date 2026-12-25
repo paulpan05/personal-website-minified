@@ -9,11 +9,11 @@ import { etagMatches } from '@/lib/study/lecture-logic'
 
 /**
  * GET|HEAD /api/video-metadata — aggregated server-side video
- * metadata for every lecture + library unit.
+ * metadata for every lecture, library, and GPU platform unit.
  *
  * Source of truth is R2, not the repo: each unit registers a
  * `metadata.json` sidecar next to its media (see lectures.ts for
- * the schema). This handler lists the `lectures/` and `library/`
+ * the schema). This handler lists the `lectures/`, `library/`, and `gpu-platforms/`
  * prefixes in the private `study-lectures` bucket (LECTURES
  * binding), gets every sidecar, validates it, and folds it into
  * one aggregate keyed by the sidecar's R2 key. Units without a
@@ -62,7 +62,7 @@ function weakEtag(body: string): string {
 
 async function listSidecarKeys(bucket: R2Bucket): Promise<string[]> {
   const keys: string[] = []
-  for (const prefix of ['lectures/', 'library/']) {
+  for (const prefix of ['lectures/', 'library/', 'gpu-platforms/']) {
     let cursor: string | undefined
     do {
       const page = await bucket.list({ prefix, cursor, limit: 1000 })
@@ -86,6 +86,7 @@ async function buildAggregate(bucket: R2Bucket): Promise<VideoMetadata> {
       ]),
     ) as VideoMetadata['lectures'],
     library: {},
+    gpuPlatforms: {},
   }
   const keys = await listSidecarKeys(bucket)
   const bodies = await Promise.all(

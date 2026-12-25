@@ -36,6 +36,18 @@ import {
 import { GPU_EXERCISES_SERVER } from "../src/lib/study/gpu/exercises-server";
 import { GPU_RUBRICS } from "../src/lib/study/gpu/rubrics";
 import { nextGpuPractice } from "../src/lib/study/gpu/next-practice";
+import {
+	GPU_PLATFORMS,
+	GPU_PLATFORM_FAMILIES,
+	gpuPlatformFamily,
+	gpuPlatformUnitId,
+	isGpuPlatform,
+} from "../src/lib/study/gpu/platforms";
+import { GPU_PLATFORM_TABLES } from "../src/lib/study/gpu/platform-tables";
+import {
+	GPU_PLATFORM_CARDS,
+	GPU_PLATFORM_QUIZ,
+} from "../src/lib/study/gpu/platform-assessment";
 
 
 // Content integrity: vetted-source rule + judging completeness.
@@ -255,11 +267,11 @@ test("gpu content integrity: units, plans, assessment, mixed practice", () => {
 	expect(GPU_UNITS.reduce((sum, u) => sum + u.hours, 0)).toBe(54);
 	expect(GPU_UNITS.filter((u) => u.accelerated).map((u) => u.id)).toEqual([
 		"gpu-architecture-roofline",
-		"cuda-programming-model",
+		"gpu-execution-model",
 		"coalescing-divergence-banks",
-		"tiling-shared-memory-matmul",
+		"tiling-onchip-matmul",
 		"flashattention-case-study",
-		"collectives-nccl",
+		"collectives-cost-models",
 	]);
 	expect([...new Set(GPU_UNITS.map((u) => u.module))]).toEqual([
 		"Architecture",
@@ -337,7 +349,7 @@ test("gpu today next-practice interleaves kinds by unit order", () => {
 	).map((e) => ({ verdict: "accepted", exercise_id: e.id }));
 	expect(
 		nextGpuPractice({ submissions: throughPatterns, rubricAttempts: [] })?.href,
-	).toBe("/gpu/practice/gpu-tensor-core-design");
+	).toBe("/gpu/practice/gpu-matrix-unit-design");
 	// Everything done: revisit the first item.
 	const all = {
 		submissions: GPU_EXERCISES.map((e) => ({
@@ -347,4 +359,78 @@ test("gpu today next-practice interleaves kinds by unit order", () => {
 		rubricAttempts: GPU_PRACTICE.map((p) => ({ prompt_id: p.id })),
 	};
 	expect(nextGpuPractice(all)?.label).toMatch(/^Revisit exercise:/);
+});
+
+test("gpu platforms integrity: families x separate tracks, coverage-derived assessment", () => {
+	// Concepts are vendor-neutral: no vendor/API naming in unit ids/titles.
+	for (const unit of GPU_UNITS) {
+		expect(unit.id, unit.id).not.toMatch(/cuda|nccl|tensor-core|shared-memory/);
+		expect(unit.title, unit.title).not.toMatch(/CUDA|NCCL|Tensor Core/);
+	}
+	const familyIds = GPU_PLATFORM_FAMILIES.map((f) => f.id);
+	unique(familyIds, "gpu platform families");
+	const conceptIds = new Set(GPU_UNITS.map((u) => u.id));
+	let tableCount = 0;
+	let rowCount = 0;
+	let partialCount = 0;
+	for (const family of GPU_PLATFORM_FAMILIES) {
+		expect(gpuPlatformFamily(family.id)).toBe(family);
+		for (const unitId of family.relatedUnits) {
+			expect(conceptIds.has(unitId), `${family.id} -> ${unitId}`).toBe(true);
+		}
+		for (const platform of GPU_PLATFORMS) {
+			const table = GPU_PLATFORM_TABLES[family.id]?.[platform];
+			expect(table, `${family.id}/${platform} table`).toBeTruthy();
+			if (!table) continue;
+			tableCount += 1;
+			if (table.support !== "supported") partialCount += 1;
+			expect(table.family).toBe(family.id);
+			expect(table.platform).toBe(platform);
+			expect(["supported", "partial", "not-supported"]).toContain(table.support);
+			expect(table.entry.facility.length).toBeGreaterThan(0);
+			expect(table.entry.imports.length, `${family.id}/${platform} imports`).toBeGreaterThan(0);
+			expect(table.entry.versions.length).toBeGreaterThan(0);
+			expect(table.entry.constructions.length).toBeGreaterThan(0);
+			expect(table.entry.operations.length).toBeGreaterThan(0);
+			expect(table.entry.internals.length).toBeGreaterThan(0);
+			expect(table.entry.orderSemantics.length).toBeGreaterThan(0);
+			expect(table.entry.pitfalls.length).toBeGreaterThan(0);
+			expect(table.entry.idiom.length).toBeGreaterThan(0);
+			expect(table.entry.sources.length).toBeGreaterThan(0);
+			const rows = [
+				...table.entry.constructions,
+				...table.entry.operations,
+				...table.entry.internals,
+			];
+			rowCount += rows.length;
+			for (const row of rows) {
+				expect(row.op.length).toBeGreaterThan(0);
+				expect(row.note.length).toBeGreaterThan(0);
+				expect(
+					["documented", "implementation-note", "not-guaranteed"],
+					`${family.id}/${platform} ${row.op}`,
+				).toContain(row.guarantee);
+			}
+			// Every family x platform is assessed.
+			const unitId = gpuPlatformUnitId(family.id, platform);
+			expect(GPU_PLATFORM_CARDS.some((c) => c.unitId === unitId), unitId).toBe(true);
+			expect(GPU_PLATFORM_QUIZ.some((q) => q.unitId === unitId), unitId).toBe(true);
+		}
+	}
+	expect(tableCount).toBe(GPU_PLATFORM_FAMILIES.length * GPU_PLATFORMS.length);
+	// Coverage-derived: one card per table row; quiz = guarantee +
+	// pitfall per table, plus support-status where not fully supported.
+	expect(GPU_PLATFORM_CARDS.length).toBe(rowCount);
+	expect(GPU_PLATFORM_QUIZ.length).toBe(tableCount * 2 + partialCount);
+	unique(GPU_PLATFORM_CARDS.map((c) => c.id), "gpu platform cards");
+	unique(GPU_PLATFORM_QUIZ.map((q) => q.id), "gpu platform quiz");
+	for (const q of GPU_PLATFORM_QUIZ) {
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+		expect(new Set(q.options).size, q.id).toBe(q.options.length);
+		expect(q.explanation.length).toBeGreaterThan(0);
+	}
+	expect(isGpuPlatform("cuda")).toBe(true);
+	expect(isGpuPlatform("webgpu")).toBe(true);
+	expect(isGpuPlatform("sycl")).toBe(false);
 });

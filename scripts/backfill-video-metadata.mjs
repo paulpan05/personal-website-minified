@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Generate (and optionally upload) R2 metadata sidecars for every
- * generated lecture + language-library unit.
+ * generated lecture, language-library, and GPU-platform unit.
  *
  * Video metadata is server-side only (see src/lib/study/lectures.ts):
  * each unit registers itself with a `metadata.json` object next to
@@ -9,6 +9,7 @@
  *
  *   lectures/<section>/<unit-id>/metadata.json
  *   library/<family>/<language>/metadata.json
+ *   gpu-platforms/<family>/<platform>/metadata.json
  *
  * GET /api/video-metadata aggregates the sidecars; nothing about a
  * unit's videos is committed to this repo. This script is the
@@ -19,7 +20,8 @@
  *
  * Usage:
  *   node scripts/backfill-video-metadata.mjs [--upload]
- *        [--only <section>/<unit> | library/<family>/<language>]...
+ *        [--only <section>/<unit> | library/<family>/<language>
+ *                | gpu-platforms/<family>/<platform>]...
  *        [--lectures-root <dir>] [--out <dir>] [--r2-helper <path>]
  *
  *   --upload        upload each sidecar via the R2 helper
@@ -28,9 +30,11 @@
  *                   the per-regen registration form, e.g.
  *                   --only dsa/hash-tables
  *                   --only library/heaps-priority-queues/cpp
+ *                   --only gpu-platforms/atomics/webgpu
  *   --lectures-root content tree root
  *                   (default ~/workspace/lectures, containing
- *                   system-design/, dsa/, library/)
+ *                   system-design/, dsa/, gpu/, library/,
+ *                   gpu-platforms/)
  *   --out           where generated sidecars are written before
  *                   upload (default: a temp directory)
  *   --r2-helper     r2.py path (default
@@ -51,7 +55,8 @@ import { homedir, tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 
 const LANGUAGES = ['cpp', 'java', 'python', 'go', 'javascript']
-const SECTIONS = ['system-design', 'dsa', 'leadership']
+const SECTIONS = ['system-design', 'dsa', 'leadership', 'gpu']
+const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip']
 const TIERS = ['short', 'deep']
 
 const args = process.argv.slice(2)
@@ -214,6 +219,21 @@ function discover() {
       }
     }
   }
+  const gpuPlatformsDir = join(lecturesRoot, 'gpu-platforms')
+  if (existsSync(gpuPlatformsDir)) {
+    for (const family of readdirSync(gpuPlatformsDir).sort()) {
+      for (const platform of GPU_PLATFORMS) {
+        const dir = join(gpuPlatformsDir, family, platform)
+        if (!existsSync(join(dir, 'meta.json'))) continue
+        units.push({
+          name: `gpu-platforms/${family}/${platform}`,
+          dir,
+          key: `gpu-platforms/${family}/${platform}/metadata.json`,
+          identity: { kind: 'gpu-platform', family, platform },
+        })
+      }
+    }
+  }
   return units
 }
 
@@ -231,6 +251,7 @@ if (units.length === 0) throw new Error(`no units found under ${lecturesRoot}`)
 let failures = 0
 let lectures = 0
 let library = 0
+let gpuPlatforms = 0
 for (const unit of units) {
   try {
     const sidecar = sidecarFor(unit.dir, unit.identity, unit.name)
@@ -243,6 +264,7 @@ for (const unit of units) {
       })
     }
     if (unit.identity.kind === 'lecture') lectures++
+    else if (unit.identity.kind === 'gpu-platform') gpuPlatforms++
     else library++
     console.log(
       `${upload ? 'uploaded' : 'generated'} ${unit.key} ` +
@@ -256,7 +278,7 @@ for (const unit of units) {
   }
 }
 console.log(
-  `done: ${lectures} lecture + ${library} library sidecars ` +
+  `done: ${lectures} lecture + ${library} library + ${gpuPlatforms} gpu-platform sidecars ` +
     `${upload ? 'uploaded' : 'generated (dry run; pass --upload to register)'}; ` +
     `${failures} failures; local copies in ${outDir}`,
 )

@@ -47,7 +47,7 @@ export default async function GpuProblemPage({
   return (
     <StudyGate
       backHref="/"
-      title="GPU / CUDA Systems Study"
+      title="GPU Systems Study"
       intro={
         <p>
           {item.kind === 'prompt'

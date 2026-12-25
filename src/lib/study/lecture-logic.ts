@@ -112,6 +112,43 @@ export function parseLibraryKey(
   }
 }
 
+export const GPU_PLATFORM_IDS = ['cuda', 'metal', 'webgpu', 'hip'] as const
+
+export interface GpuPlatformKey {
+  familyId: string
+  platform: (typeof GPU_PLATFORM_IDS)[number]
+  file: LectureFile
+  /** R2 object key: gpu-platforms/<family>/<platform>/<file>. */
+  key: string
+  contentType: string
+}
+
+/**
+ * Validate GPU Platforms route params against the whitelist: family
+ * id shape, one of the four platform tracks, one of the six lecture
+ * files. Anything else (including traversal attempts) returns null.
+ */
+export function parseGpuPlatformKey(
+  familyId: string,
+  platform: string,
+  file: string,
+): GpuPlatformKey | null {
+  if (!UNIT_ID_RE.test(familyId)) return null
+  if (!(GPU_PLATFORM_IDS as readonly string[]).includes(platform)) {
+    return null
+  }
+  if (!(LECTURE_FILES as readonly string[]).includes(file)) return null
+  const f = file as LectureFile
+  const p = platform as GpuPlatformKey['platform']
+  return {
+    familyId,
+    platform: p,
+    file: f,
+    key: `gpu-platforms/${familyId}/${p}/${f}`,
+    contentType: lectureContentType(f),
+  }
+}
+
 export type RangeResult =
   | { kind: 'range'; start: number; end: number } // inclusive end
   | { kind: 'unsatisfiable' }

@@ -1,7 +1,8 @@
 # AGENTS.md — personal-website-minified
 
 Next.js (App Router) personal site + Study hub
-(System Design, DSA, Leadership, GPU/CUDA, and Language Library sections) +
+(System Design, DSA, Leadership, GPU Systems concepts, GPU Platforms,
+and Language Library sections) +
 Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
 `NEXT_PUBLIC_SITE_URL`). Also served on `panpaul.com`.
@@ -70,7 +71,8 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
 ## Study hub + D1 + judge
 
 - Study hub at study.paulpan.net + study.panpaul.com root (`/`,
-  `/system-design`, `/dsa`, `/leadership`, `/gpu`, `/library`, `/api/*`); main hosts 404
+  `/system-design`, `/dsa`, `/leadership`, `/gpu`, `/gpu/platforms`,
+  `/library`, `/api/*`); main hosts 404
   those paths (host guard `src/lib/study/host-guard.ts`). Content
   and media are public signed-out; only persistence needs an
   account (Better Auth self-hosted on D1, `src/lib/study/auth.ts`,
@@ -86,10 +88,19 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
   (`hub-sections`, `rubric-registry`, `exercise-registry`) + route
   page, no platform-logic edits. Rubric prompts define their own
   answer sections (SD keeps its default seven). Mixed code+rubric
-  sections (GPU) compose shared `CodePractice.tsx` /
-  `RubricPractice.tsx` lists parameterized by section (P3); GPU
-  judged practice is CPU surrogates (no GPU in judge), per-generation
-  specs only in its dated Reference appendix.
+  sections (GPU Systems concepts, `/gpu`) compose shared
+  `CodePractice.tsx` / `RubricPractice.tsx` lists parameterized by
+  section (P3); GPU judged practice is CPU surrogates (no GPU in
+  judge), per-generation specs only in its dated Reference appendix
+  (labeled NVIDIA example; vendor names elsewhere are labeled
+  examples, never the core). GPU Platforms (`/gpu/platforms`) is the
+  Language-Library shape for GPU APIs: topic families x separate
+  CUDA / Metal / WebGPU-WGSL / HIP-ROCm tracks, all shown, never
+  combined or hidden behind a toggle; not a registry section
+  (`GPU_PLATFORMS_DEF`), assessment progress section `gpu-platforms`,
+  reference tables in `src/lib/study/gpu/platform-*.ts`, lectures
+  under R2 `gpu-platforms/<family>/<platform>/` via
+  `/api/gpu-platform/[family]/[platform]/[file]`.
 - DSA Visualize tab (`extraTabs` seam in `DsaSection`, deep link
   `/dsa/visualize/<algorithm>`, host-guarded like `/dsa`): hybrid
   visualizer, client-only, no persistence/API. Learn mode is

@@ -1,5 +1,12 @@
 import { expect, test } from "@playwright/test";
-import { parseLibraryKey } from "../src/lib/study/lecture-logic";
+import {
+	parseGpuPlatformKey,
+	parseLibraryKey,
+} from "../src/lib/study/lecture-logic";
+import {
+	GPU_PLATFORMS,
+	gpuPlatformFileUrl,
+} from "../src/lib/study/gpu/platforms";
 import {
 	LIBRARY_FAMILIES,
 	LIBRARY_LANGUAGES,
@@ -112,4 +119,28 @@ test("library urls and draft kinds", () => {
 	expect(isDraftKind("library-prefs")).toBe(false);
 	expect(isLibraryLanguage("javascript")).toBe(true);
 	expect(isLibraryLanguage("rust")).toBe(false);
+});
+
+test("gpu platform key whitelist accepts family/platform/six files, rejects unknowns", () => {
+	for (const platform of GPU_PLATFORMS) {
+		for (const file of [
+			"short.mp4",
+			"deep.mp4",
+			"short.vtt",
+			"deep.vtt",
+			"short-transcript.md",
+			"deep-transcript.md",
+		]) {
+			const parsed = parseGpuPlatformKey("device-queue-setup", platform, file);
+			expect(parsed?.key).toBe(
+				`gpu-platforms/device-queue-setup/${platform}/${file}`,
+			);
+		}
+	}
+	expect(parseGpuPlatformKey("../secret", "cuda", "short.mp4")).toBeNull();
+	expect(parseGpuPlatformKey("device-queue-setup", "sycl", "short.mp4")).toBeNull();
+	expect(parseGpuPlatformKey("device-queue-setup", "cuda", "metadata.json")).toBeNull();
+	expect(
+		gpuPlatformFileUrl("atomics", "webgpu", "short.mp4"),
+	).toBe("/api/gpu-platform/atomics/webgpu/short.mp4");
 });

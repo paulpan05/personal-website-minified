@@ -1,5 +1,6 @@
 import { studyApiHostBlock } from '@/lib/study/host-guard'
 import {
+  parseGpuPlatformKey,
   parseLectureKey,
   parseLibraryKey,
 } from '@/lib/study/lecture-logic'
@@ -11,6 +12,7 @@ export const dynamic = 'force-dynamic'
  * Issue a signed expiring media token for one unit scope.
  * GET /api/media-token?scope=lecture:<section>:<unit>
  * GET /api/media-token?scope=library:<family>:<language>
+ * GET /api/media-token?scope=gpu-platform:<family>:<platform>
  *
  * Not auth-gated: signed-out users consume content; the token only
  * stops permanent hotlinking of direct media URLs. Cheap per-IP
@@ -45,7 +47,9 @@ function scopeDir(scope: string): string | null {
       ? parseLectureKey(a, b, 'short.mp4')
       : kind === 'library'
         ? parseLibraryKey(a, b, 'short.mp4')
-        : null
+        : kind === 'gpu-platform'
+          ? parseGpuPlatformKey(a, b, 'short.mp4')
+          : null
   if (!parsed) return null
   return parsed.key.slice(0, parsed.key.lastIndexOf('/'))
 }

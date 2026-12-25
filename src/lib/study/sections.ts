@@ -13,10 +13,10 @@
  * `Record<StudySection, …>`, so the compiler enumerates what is
  * missing. No platform logic edits.
  *
- * The Language Library is a different shape (families × judge
- * languages, no plans/cards/quiz/judged practice), so it is not a
- * StudySection; it appears in nav/hub/assessment lists via
- * LIBRARY_DEF below.
+ * The Language Library and GPU Platforms are a different shape
+ * (families × languages/platforms, no plans/judged practice), so
+ * they are not StudySections; they appear in nav/hub/assessment
+ * lists via LIBRARY_DEF / GPU_PLATFORMS_DEF below.
  */
 
 export type PracticeKind = 'rubric' | 'code'
@@ -80,14 +80,14 @@ export const SECTION_REGISTRY = [
   },
   {
     id: 'gpu',
-    label: 'GPU / CUDA Systems',
+    label: 'GPU Systems',
     navLabel: 'GPU',
     route: '/gpu',
     practiceKinds: ['code', 'rubric'],
     lectureSectionId: 'gpu',
     navGroup: 'Engineering',
     blurb:
-      'GPU architecture and CUDA systems from vetted sources (PMPP, Roofline and FlashAttention papers, version-pinned NVIDIA documentation), with Normal and Accelerated plans, flashcards, quiz, judged CPU-surrogate exercises, and rubric-judged design practice. The judge has no GPU; real kernel writing is unjudged local lab.',
+      'Vendor-neutral GPU concepts from vetted sources (PMPP, Roofline and FlashAttention papers, Narayanan et al.), with Normal and Accelerated plans, flashcards, quiz, judged CPU-surrogate exercises, and rubric-judged design practice. Platform APIs live in the separate GPU Platforms tracks; the judge has no GPU, so real kernel writing is unjudged local lab.',
   },
 ] as const satisfies readonly StudySectionDef[]
 
@@ -120,6 +120,16 @@ export function practiceRoute(section: StudySection, itemId: string): string {
  * Language Library: nav/hub presence and card/quiz progress like a
  * section, but a different content shape — not a StudySection.
  */
+export const GPU_PLATFORMS_DEF = {
+  id: 'gpu-platforms',
+  label: 'GPU Platforms',
+  navLabel: 'GPU Platforms',
+  route: '/gpu/platforms',
+  navGroup: 'Reference',
+  blurb:
+    'GPU platform tracks generated separately per platform — CUDA, Metal, WebGPU/WGSL, HIP/ROCm: device/queue setup, dispatch, memory, synchronization, workgroup memory, atomics, matrix ops, profiling, and collectives from official documentation, with guarantee-labeled reference tables. Each platform has its own track, videos, and reference tables; all tracks are always shown.',
+} as const
+
 export const LIBRARY_DEF = {
   id: 'library',
   label: 'Language Library',
@@ -131,17 +141,25 @@ export const LIBRARY_DEF = {
 } as const
 
 /** Sections with card/quiz progress in /api/state (library has no units/plans). */
-export type AssessmentSection = StudySection | typeof LIBRARY_DEF.id
+export type AssessmentSection =
+  | StudySection
+  | typeof LIBRARY_DEF.id
+  | typeof GPU_PLATFORMS_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
   LIBRARY_DEF.id,
+  GPU_PLATFORMS_DEF.id,
 ]
 
 export function isAssessmentSection(
   value: unknown,
 ): value is AssessmentSection {
-  return isStudySection(value) || value === LIBRARY_DEF.id
+  return (
+    isStudySection(value) ||
+    value === LIBRARY_DEF.id ||
+    value === GPU_PLATFORMS_DEF.id
+  )
 }
 
 export interface NavEntry {
@@ -153,7 +171,11 @@ export interface NavEntry {
 }
 
 /** Every top-level study destination, registry order, library last. */
-export const NAV_ENTRIES: NavEntry[] = [...SECTION_REGISTRY, LIBRARY_DEF]
+export const NAV_ENTRIES: NavEntry[] = [
+  ...SECTION_REGISTRY,
+  GPU_PLATFORMS_DEF,
+  LIBRARY_DEF,
+]
 
 /**
  * Nav layout for many sections: a fixed-capacity set of primary
@@ -170,7 +192,7 @@ export function navLayout(): { primary: NavEntry[]; overflow: NavEntry[] } {
       ...sections.slice(0, NAV_PRIMARY_SECTION_COUNT),
       LIBRARY_DEF,
     ],
-    overflow: sections.slice(NAV_PRIMARY_SECTION_COUNT),
+    overflow: [...sections.slice(NAV_PRIMARY_SECTION_COUNT), GPU_PLATFORMS_DEF],
   }
 }
 
