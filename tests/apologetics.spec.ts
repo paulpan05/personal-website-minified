@@ -10,6 +10,11 @@ import {
 } from "../src/lib/apologetics/claim-status";
 import { SOURCE_BY_ID } from "../src/lib/study/sources";
 import {
+	rubricGateStatus,
+	scoreRubric,
+} from "../src/lib/study/rubric-logic";
+import { RUBRICS_BY_SECTION } from "../src/lib/study/rubric-registry";
+import {
 	isAssessmentSection,
 	isStudySection,
 	NAV_ENTRIES,
@@ -167,6 +172,62 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 			}
 		}
 	}
+});
+
+test("tone gate: unmet gate fails regardless of points; Study rubrics ungated", () => {
+	for (const unit of APOLOGETICS_UNITS) {
+		for (const rubric of unit.rubrics) {
+			const gates = rubric.criteria.filter((c) => c.gate);
+			expect(gates.length, rubric.promptId).toBe(1);
+			expect(gates[0].section).toBe("tone");
+			// Everything except the gate: high points, still FAILED.
+			const withoutGate = rubric.criteria
+				.filter((c) => !c.gate)
+				.map((c) => c.id);
+			expect(scoreRubric(rubric, withoutGate).score).toBeGreaterThanOrEqual(85);
+			expect(rubricGateStatus(rubric, withoutGate).failed).toBe(true);
+			// Gate met: normal pass.
+			const all = rubric.criteria.map((c) => c.id);
+			expect(rubricGateStatus(rubric, all).failed).toBe(false);
+			// Known-bad mutation: stripping the gate flag must change
+			// the verdict — proves the flag, not points, drives failure.
+			const mutated = {
+				...rubric,
+				criteria: rubric.criteria.map((c) => ({ ...c, gate: undefined })),
+			};
+			expect(rubricGateStatus(mutated, withoutGate).failed).toBe(false);
+		}
+	}
+	// Study rubrics carry no gate: unchecked criteria never gate-fail.
+	const studyRubric = RUBRICS_BY_SECTION["system-design"][0];
+	expect(studyRubric.criteria.some((c) => c.gate)).toBe(false);
+	expect(rubricGateStatus(studyRubric, []).failed).toBe(false);
+});
+
+test("tone gate in UI: FAILED shown until gate criterion checked", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(`${UNIT_PATH}/practice/${UNIT.prompts[0].id}`);
+	await page
+		.getByRole("button", { name: "Reveal rubric to self-judge" })
+		.click();
+	await expect(page.getByText("GATE — must pass")).toBeVisible();
+	const boxes = page.locator(".study-rubric-criterion input[type=checkbox]");
+	const count = await boxes.count();
+	expect(count).toBeGreaterThan(1);
+	// Check everything except the gate (tone) criterion.
+	const gateIndex = UNIT.rubrics[0].criteria.findIndex((c) => c.gate);
+	expect(gateIndex).toBeGreaterThanOrEqual(0);
+	for (let i = 0; i < count; i++) {
+		if (i !== gateIndex) await boxes.nth(i).check();
+	}
+	await expect(
+		page.getByText(/FAILED — gate criterion unmet/),
+	).toBeVisible();
+	await boxes.nth(gateIndex).check();
+	await expect(page.getByText(/gate passed/)).toBeVisible();
+	await expect(page.getByText(/FAILED — gate/)).toHaveCount(0);
 });
 
 /**

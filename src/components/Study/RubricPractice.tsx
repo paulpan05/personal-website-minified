@@ -8,6 +8,7 @@ import {
 } from '@/components/Study/StudySection'
 import { practiceRoute } from '@/lib/study/sections'
 import { rubricForPrompt } from '@/lib/study/rubric-registry'
+import { rubricGateStatus } from '@/lib/study/rubric-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { rubricDraftKind } from '@/lib/study/draft-logic'
 import type { StudySection } from '@/lib/study/sections'
@@ -158,6 +159,7 @@ export function RubricAttemptView({
         .filter((c) => checked.has(c.id))
         .reduce((sum, c) => sum + c.points, 0)
     : 0
+  const gate = rubric ? rubricGateStatus(rubric, checked) : null
   const signature = rubricSignature(answers, [...checked])
   const dirty = signature !== (value.lastSavedSignature ?? '')
   const [saving, setSaving] = useState(false)
@@ -387,6 +389,12 @@ export function RubricAttemptView({
                     />{' '}
                     <span>
                       <strong>{c.criterion}</strong> ({c.points} pts)
+                      {c.gate && (
+                        <strong className="study-rubric-gate">
+                          {' '}
+                          · GATE — must pass
+                        </strong>
+                      )}
                       <span className="study-rubric-guidance">{c.guidance}</span>
                     </span>
                   </label>
@@ -416,6 +424,11 @@ export function RubricAttemptView({
             <span className="study-plan-stats">
               Score {score}/{rubric.totalPoints} (
               {rubric.totalPoints ? Math.round((score / rubric.totalPoints) * 100) : 0}%)
+              {gate?.failed
+                ? ' · FAILED — gate criterion unmet (points shown for diagnosis only)'
+                : gate && gate.gateCriteria.length > 0
+                  ? ' · gate passed'
+                  : ''}
               {dirty ? ' · unsaved changes' : ' · saved'}
             </span>
             {stage === 'rubric' && (
@@ -496,6 +509,13 @@ export function RubricAttemptView({
               <h5>
                 Attempt {attemptDetail.created_at.slice(0, 16).replace('T', ' ')}{' '}
                 · {attemptDetail.score}/{attemptDetail.total_points}
+                {rubricGateStatus(rubric, attemptDetail.checkedCriteria)
+                  .failed && (
+                  <strong className="study-rubric-gate">
+                    {' '}
+                    · FAILED — gate criterion unmet
+                  </strong>
+                )}
               </h5>
               <div className="study-unit-controls">
                 {!confirmRestoreAttempt ? (
@@ -534,6 +554,7 @@ export function RubricAttemptView({
                           <li key={c.id}>
                             {attemptDetail.checkedCriteria.includes(c.id) ? '✓' : '○'}{' '}
                             {c.criterion} ({c.points} pts)
+                            {c.gate ? ' · GATE' : ''}
                           </li>
                         ))}
                       </ul>

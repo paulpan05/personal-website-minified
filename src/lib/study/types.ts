@@ -234,6 +234,12 @@ export interface RubricCriterion {
   criterion: string
   points: number
   guidance: string
+  /**
+   * Gate criterion: if unchecked, the attempt is FAILED regardless
+   * of points (apologetics tone, 1 Peter 3:15). Optional — Study
+   * rubrics without gates behave exactly as before.
+   */
+  gate?: boolean
 }
 
 export interface PromptRubric {
