@@ -88,14 +88,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Atheism and secular objections',
     summary:
       'Hiddenness, religion-as-invention, violence, morality and meaning without God, church hurt.',
-    plannedTopics: [
-      '“No evidence for God”; hiddenness of God',
-      'Religion as human invention: Feuerbach, Freud, Marx, CSR',
-      '“Religion causes violence” handled honestly both ways',
-      'Morality and meaning without God',
-      'New Atheism arguments steelmanned',
-      'Church hurt, hypocrisy, and scandal',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'I',
