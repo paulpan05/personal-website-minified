@@ -40,9 +40,8 @@ registry. Lesson ids must be unique across tracks (progress is
 keyed by lesson id under `big-ideas`); `validateTracks` enforces
 registry integrity and rejects empty tracks, so planned tracks
 are registered only when their lessons exist. Owner plan
-(Dec 25, 2026): Philosophy, Psychology, and History added
-Dec 25, 2026; Science remains queued ("we will build those
-eventually anyway").
+(Dec 25, 2026): Philosophy, Psychology, History, and Science all added
+Dec 25, 2026 ("we will build those eventually anyway").
 
 Finance track (Phase 1): compounding (Phase 0), asset classes,
 risk/diversification, inflation/real returns, index funds/fee
@@ -87,8 +86,18 @@ stacks are schematic and say so. Sources: Eisenstein/Dittmar,
 Shapin/Royal Society, Armitage/1789 Declaration/Ghachem,
 Allen vs Pomeranz, Snow/Koch/Szreter, Clark/Tooze/Tilly,
 Cooper/UN records, Kennan/Gaddis/Westad — verified live
-before card copy. Internet/computing deferred to the queued
-Science track's neighbourhood.
+before card copy. Internet/computing remains unbuilt; it was
+deferred from History and Science chose a how-we-know spine.
+
+Science track (Dec 25, 2026, fifth/final queued track):
+measurement/error, controlled experiments, evolution, central
+dogma, plate tectonics, relativity, quantum mechanics, climate
+attribution — methods first, then settled cores with honest
+frontiers. Claims graded settled/majority/contested/frontier;
+numbers only as sourced with units/ranges (NIST/GUM, Schulz
+1995, Lenski LTEE, NHGRI, USGS, Ashby GPS budget, Nobel 2022
+Bell background, IPCC AR6 graded language); schematic stacks
+say so. Sources verified live before card copy.
 
 ## Hosts and privacy model
 

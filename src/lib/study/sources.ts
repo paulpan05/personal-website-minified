@@ -648,6 +648,29 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "oppy-naturalism-religion", title: "Graham Oppy, Naturalism and Religion: A Contemporary Philosophical Investigation (Routledge, 2018) \u2014 naturalist steelman", shortLabel: "Oppy, Naturalism and Religion", url: "https://research.monash.edu/en/publications/naturalism-and-religion-a-contemporary-philosophical-investigatio/", kind: "academic-book" },
   { id: "humanist-manifesto-iii", title: "American Humanist Association, Humanism and Its Aspirations: Humanist Manifesto III (2003) \u2014 official, primary for position held", shortLabel: "Humanist Manifesto III", url: "https://www.humanists.org/blog/humanist-manifesto-iii/", kind: "official-doc" },
   { id: "bruce-voas-secularization-2023", title: "Steve Bruce and David Voas, Secularization Vindicated, Religions 14 (2023): 301 \u2014 peer-reviewed sociology, secularisation data scoped by country/cohort", shortLabel: "Bruce & Voas (2023)", url: "https://doi.org/10.3390/rel14030301", kind: "paper" },
+  // Etch Science track (Dec 25, 2026), hand-appended like the
+  // other Etch tracks. Same backfill hazard: rerunning
+  // scripts/backfill-citations.mjs would drop these — re-append.
+  // NIST/GUM, JAMA, NAS, Nature, USGS, LIGO, Nobel, SEP, and
+  // IPCC sources verified live Dec 25, 2026 before card copy.
+  { id: "nist-measurement-uncertainty", title: "National Institute of Standards and Technology, Measurement Uncertainty (GUM definitions and interpretation)", shortLabel: "NIST uncertainty", url: "https://www.nist.gov/itl/sed/topic-areas/measurement-uncertainty", kind: "official-doc" },
+  { id: "jcgm-gum-2008", title: "JCGM 100:2008, Evaluation of measurement data \u2014 Guide to the expression of uncertainty in measurement (GUM)", shortLabel: "GUM 2008", url: "https://www.bipm.org/documents/jcgm/JCGM_100_2008_E.pdf", kind: "official-doc" },
+  { id: "schulz-bias-1995", title: "Kenneth F. Schulz et al., Empirical evidence of bias, JAMA 273(5), 1995, pp. 408-412", shortLabel: "Schulz 1995", url: "https://pubmed.ncbi.nlm.nih.gov/7823387/", kind: "paper" },
+  { id: "fisher-design-experiments-1935", title: "R. A. Fisher, The Design of Experiments (Oliver and Boyd, 1935)", shortLabel: "Fisher 1935", url: "https://archive.org/details/in.ernet.dli.2015.502684", kind: "academic-book" },
+  { id: "nas-teaching-evolution-1998", title: "National Academy of Sciences, Teaching About Evolution and the Nature of Science (National Academies Press, 1998)", shortLabel: "NAS 1998", url: "https://www.nationalacademies.org/read/5787/chapter/2", kind: "academic-book" },
+  { id: "lenski-ltee-2023", title: "Richard E. Lenski, Revisiting the Design of the Long-Term Evolution Experiment with Escherichia coli, Journal of Molecular Evolution 91, 2023", shortLabel: "Lenski 2023", url: "https://doi.org/10.1007/s00239-023-10095-3", kind: "paper" },
+  { id: "crick-central-dogma-1970", title: "Francis Crick, Central Dogma of Molecular Biology, Nature 227, 1970, pp. 561-563", shortLabel: "Crick 1970", url: "https://doi.org/10.1038/227561a0", kind: "paper" },
+  { id: "nhgri-genetic-glossary", title: "National Human Genome Research Institute, Talking Glossary of Genetic Terms", shortLabel: "NHGRI glossary", url: "https://www.genome.gov/genetics-glossary", kind: "official-doc" },
+  { id: "watson-crick-1953", title: "J. D. Watson and F. H. C. Crick, Molecular Structure of Nucleic Acids, Nature 171, 1953, pp. 737-738", shortLabel: "Watson & Crick 1953", url: "https://doi.org/10.1038/171737a0", kind: "paper" },
+  { id: "usgs-dynamic-earth", title: "U.S. Geological Survey, This Dynamic Earth: The Story of Plate Tectonics", shortLabel: "USGS plate tectonics", url: "https://pubs.usgs.gov/gip/dynamic/understanding.html", kind: "official-doc" },
+  { id: "vine-matthews-1963", title: "F. J. Vine and D. H. Matthews, Magnetic Anomalies over Oceanic Ridges, Nature 199, 1963, pp. 947-949", shortLabel: "Vine & Matthews 1963", url: "https://doi.org/10.1038/199947a0", kind: "paper" },
+  { id: "ashby-gps-relativity-2003", title: "Neil Ashby, Relativity in the Global Positioning System, Living Reviews in Relativity 6, 2003", shortLabel: "Ashby 2003", url: "https://doi.org/10.12942/lrr-2003-1", kind: "paper" },
+  { id: "ligo-gw150914-2016", title: "LIGO Scientific and Virgo Collaborations, Observation of Gravitational Waves from a Binary Black Hole Merger, Physical Review Letters 116, 2016", shortLabel: "LIGO 2016", url: "https://ligo.org/detections/GW150914/", kind: "paper" },
+  { id: "einstein-relativity-1905", title: "Albert Einstein, On the Electrodynamics of Moving Bodies, Annalen der Physik 17, 1905", shortLabel: "Einstein 1905", url: "https://doi.org/10.1002/andp.19053221004", kind: "paper" },
+  { id: "bell-epr-1964", title: "J. S. Bell, On the Einstein Podolsky Rosen Paradox, Physics 1, 1964, pp. 195-200", shortLabel: "Bell 1964", url: "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195", kind: "paper" },
+  { id: "nobel-physics-2022", title: "Royal Swedish Academy of Sciences, Nobel Prize in Physics 2022: entangled photons and Bell inequalities (press and scientific background)", shortLabel: "Nobel Physics 2022", url: "https://www.nobelprize.org/prizes/physics/2022/popular-information/", kind: "official-doc" },
+  { id: "sep-qm-copenhagen", title: "Copenhagen Interpretation of Quantum Mechanics, Stanford Encyclopedia of Philosophy", shortLabel: "SEP Copenhagen", url: "https://plato.stanford.edu/archives/sum2019/entries/qm-copenhagen/", kind: "university" },
+  { id: "ipcc-ar6-syr-2023", title: "IPCC, Climate Change 2023: Synthesis Report, Summary for Policymakers (AR6)", shortLabel: "IPCC AR6 2023", url: "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/", kind: "official-doc" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(
