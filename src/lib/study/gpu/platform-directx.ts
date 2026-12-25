@@ -7,7 +7,7 @@ import {
 } from './platforms'
 
 /**
- * DirectX / DirectML track reference tables (GPU Platforms).
+ * Direct3D track reference tables (DirectML named inside units) (GPU Platforms).
  * Official claims only: Microsoft Direct3D 12 and DirectML
  * documentation. Windows-only track, labeled as such. Two distinct
  * surfaces share the track and are never conflated: D3D12 compute
@@ -40,7 +40,7 @@ function t(
     relatedUnits:
       GPU_PLATFORM_FAMILIES.find((f) => f.id === family)?.relatedUnits ?? [],
     guaranteeLegend: GPU_PLATFORM_GUARANTEE_LEGEND,
-    entry: { ...entry, platform: 'DirectX / DirectML' },
+    entry: { ...entry, platform: 'Direct3D' },
   }
 }
 

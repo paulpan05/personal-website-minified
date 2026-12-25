@@ -8,7 +8,8 @@ other; links are host-derived, never hardcoded to one domain.
 - **Study hub** — `study.paulpan.net` / `study.panpaul.com`:
   vetted-source System Design, DSA (server-judged exercises +
   visualizer), Leadership, vendor-neutral GPU Systems, GPU
-  Platforms (CUDA / Metal / WebGPU-WGSL / HIP-ROCm tracks), and
+  Platforms (CUDA, Metal, WebGPU, HIP, Vulkan, Direct3D,
+  Triton, SYCL tracks), and
   Language Library. Public signed-out; an account (Better Auth on
   D1, email/password + Google SSO) only saves/syncs progress.
   Lecture media is private R2 behind signed expiring URLs, with

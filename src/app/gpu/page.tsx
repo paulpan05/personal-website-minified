@@ -25,8 +25,8 @@ export default async function GpuStudyPage() {
           Roofline and FlashAttention papers, and Narayanan et al.
           Normal and Accelerated plans, flashcards, quiz, judged
           CPU-surrogate exercises, and rubric-judged design practice.
-          CUDA, Metal, WebGPU/WGSL, HIP/ROCm, Vulkan,
-          DirectX/DirectML, Triton, and OpenCL/SYCL/oneAPI surfaces
+          CUDA, Metal, WebGPU, HIP, Vulkan,
+          Direct3D, Triton, and SYCL surfaces
           live in the
           separate GPU Platforms tracks.
         </p>

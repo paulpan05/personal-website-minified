@@ -7,7 +7,7 @@ import {
 } from './platforms'
 
 /**
- * HIP/ROCm track reference tables (GPU Platforms). Official-docs
+ * HIP track reference tables (ROCm named inside units) (GPU Platforms). Official-docs
  * claims only: AMD HIP documentation (C++ language extensions,
  * runtime API), ROCm documentation (programming guide, rocprofv3),
  * and RCCL documentation for collectives. Wavefront width and
@@ -38,7 +38,7 @@ function t(
     relatedUnits:
       GPU_PLATFORM_FAMILIES.find((f) => f.id === family)?.relatedUnits ?? [],
     guaranteeLegend: GPU_PLATFORM_GUARANTEE_LEGEND,
-    entry: { ...entry, platform: 'HIP / ROCm' },
+    entry: { ...entry, platform: 'HIP' },
   }
 }
 
