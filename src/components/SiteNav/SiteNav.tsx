@@ -18,15 +18,17 @@ interface NavEntry {
 // Display order mirrors the homepage top-to-bottom. Contact targets the
 // footer contact block, which lives on every page. Anchors are relative
 // so they stay on whichever main domain served the page; the Study link
-// are host-derived (study.panpaul.com / cooking.panpaul.com on
+// are host-derived (study.panpaul.com / cooking.panpaul.com /
+// etch.panpaul.com on
 // panpaul.com, etc.).
-function navLinks(studyHref: string, cookingHref: string): NavEntry[] {
+function navLinks(studyHref: string, cookingHref: string, etchHref: string): NavEntry[] {
   return [
     { label: 'About', href: '/#about', hash: '#about' },
     { label: 'Experience', href: '/#experience', hash: '#experience' },
     { label: 'Projects', href: '/#projects', hash: '#projects' },
     { label: 'Study', href: studyHref, isPage: true },
     { label: 'Cooking', href: cookingHref, isPage: true },
+    { label: 'Etch', href: etchHref, isPage: true },
     { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
   ]
 }
@@ -39,13 +41,15 @@ const BAND_BOTTOM_FRACTION = 0.45
 export default function SiteNav({
   studyHref,
   cookingHref,
+  etchHref,
 }: {
   studyHref: string
   cookingHref: string
+  etchHref: string
 }) {
   const NAV_LINKS = useMemo(
-    () => navLinks(studyHref, cookingHref),
-    [studyHref, cookingHref],
+    () => navLinks(studyHref, cookingHref, etchHref),
+    [studyHref, cookingHref, etchHref],
   )
   const pathname = usePathname()
   const [activeHash, setActiveHash] = useState('')
@@ -143,13 +147,20 @@ export default function SiteNav({
     pathname.startsWith('/recipes/') ||
     (typeof window !== 'undefined' &&
       window.location.hostname.startsWith('cooking.'))
+  const etchActive =
+    pathname === '/etch' ||
+    pathname === '/quiz' ||
+    (typeof window !== 'undefined' &&
+      window.location.hostname.startsWith('etch.'))
   const homeActive = onHome && activeHash === ''
 
   const renderLink = (link: NavEntry) => {
     const active = link.isPage
       ? link.label === 'Cooking'
         ? cookingActive
-        : studyActive
+        : link.label === 'Etch'
+          ? etchActive
+          : studyActive
       : onHome && activeHash === link.hash
     return (
       <Link
