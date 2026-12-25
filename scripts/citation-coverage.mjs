@@ -49,4 +49,21 @@ const { citationGroups } = await import(
 
 const report = citationReport(citationGroups())
 console.log(formatCitationReport(report))
-if (report.errors.length > 0) process.exit(1)
+
+// Claim-status gate: every apologetics bullet must carry a valid
+// settled/majority/contested/framing label (no unlabeled bullets).
+const { claimStatusErrors, claimStatusCounts } = await import(
+  pathToFileURL(join(ROOT, 'src/lib/apologetics/claim-status.ts')).href
+)
+const { APOLOGETICS_UNITS } = await import(
+  pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
+)
+const statusErrors = claimStatusErrors(APOLOGETICS_UNITS)
+for (const unit of APOLOGETICS_UNITS) {
+  const counts = claimStatusCounts(unit)
+  console.log(
+    `claim status ${unit.id}: settled ${counts.settled}, majority ${counts.majority}, contested ${counts.contested}, framing ${counts.framing}`,
+  )
+}
+for (const error of statusErrors) console.error(`claim status: ${error}`)
+if (report.errors.length > 0 || statusErrors.length > 0) process.exit(1)

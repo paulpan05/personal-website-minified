@@ -17,7 +17,11 @@ import {
   APOLOGETICS_TRACKS,
   APOLOGETICS_UNITS,
 } from '@/lib/apologetics/content'
-import type { ApologeticsUnit } from '@/lib/apologetics/types'
+import type { ApologeticsUnit, ClaimStatus } from '@/lib/apologetics/types'
+import {
+  CLAIM_STATUS_LEGEND,
+  claimStatusCounts,
+} from '@/lib/apologetics/claim-status'
 
 /**
  * Apologetics client surfaces: home, argument-shaped unit reading,
@@ -211,10 +215,41 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
       </section>
       <p className="apologetics-meta">
         <Link href={homeHref}>Apologetics home</Link> · Every claim cites a
-        vetted source at chapter level; contested claims keep the
-        disagreement visible.
+        vetted source at chapter level and carries a status label —
+        settled, majority, contested, or framing — so nothing borrows
+        certainty it has not earned.
       </p>
     </main>
+  )
+}
+
+/* --------------------------- Claim status --------------------------- */
+
+/** Text badge on every bullet; color reinforces, never carries. */
+function StatusBadge({ status }: { status: ClaimStatus }) {
+  return (
+    <span className={`apologetics-badge apologetics-badge-${status}`}>
+      {status}
+    </span>
+  )
+}
+
+function ClaimStatusLegend({ unit }: { unit: ApologeticsUnit }) {
+  const counts = claimStatusCounts(unit)
+  return (
+    <div className="apologetics-legend">
+      <p className="apologetics-meta">
+        Every bullet is labeled — no label is never an option:
+      </p>
+      <ul>
+        {CLAIM_STATUS_LEGEND.map(({ status, definition }) => (
+          <li key={status}>
+            <StatusBadge status={status} /> {definition} ({counts[status]} in
+            this unit)
+          </li>
+        ))}
+      </ul>
+    </div>
   )
 }
 
@@ -257,6 +292,7 @@ export function ApologeticsUnitPage({
           · {unit.prompts.length} practice prompts · {assessed}/
           {unit.coverage.length} checklist claims assessed · {status}
         </p>
+        <ClaimStatusLegend unit={unit} />
         <SyncNotice error={error} />
         <p className="apologetics-actions">
           <Link
@@ -304,16 +340,15 @@ export function ApologeticsUnitPage({
           <ul className="apologetics-bullets">
             {section.bullets.map((bullet, i) => (
               <li key={`${section.id}-${i}`}>
-                {bullet.heading && (
+                {bullet.heading ? (
                   <p className="apologetics-bullet-heading">
                     {bullet.heading}
-                    {bullet.contested && (
-                      <span className="apologetics-badge">contested</span>
-                    )}
+                    <StatusBadge status={bullet.status} />
                   </p>
-                )}
-                {!bullet.heading && bullet.contested && (
-                  <span className="apologetics-badge">contested</span>
+                ) : (
+                  <p>
+                    <StatusBadge status={bullet.status} />
+                  </p>
                 )}
                 <p>
                   {bullet.text}

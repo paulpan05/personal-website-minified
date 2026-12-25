@@ -16,7 +16,9 @@ import type {
  * Content was generated from a source/coverage checklist verified
  * before writing (claims C01–C80): every bullet/card/quiz/prompt
  * carries the checklist claim ids it teaches and chapter/section
- * sourceRefs; contested claims keep the disagreement visible;
+ * sourceRefs; every bullet carries a required claim status
+ * (settled/majority/contested/framing, claim-status.ts) and
+ * contested claims keep the disagreement visible;
  * trade/popular sources are labeled kinds in the registry and a
  * popular source is never sole support. Scripture is cited BSB by
  * book/chapter/verse and paraphrased, never quoted from memory.
@@ -275,6 +277,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'The central objection',
           text: 'Dead people do not return to embodied life in ordinary experience. Testimony to such an event therefore needs extraordinarily strong evidence, and natural explanations — visions, legend, error, fraud — should be preferred until they fail. That is the objection at full strength; it is not “Christians are insincere.”',
           claimIds: ['C01'],
+          status: 'framing',
           sourceRefs: [
             { sourceId: 'hume-enquiry', locator: '§10 “Of Miracles”' },
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 4 “The Resurrection of Jesus: What We Cannot Know”' },
@@ -285,7 +288,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'The sources objection',
           text: 'The sources are confessional and differ in detail — who went to the tomb, how many figures were there, Galilee or Jerusalem appearances — so, the objection runs, they cannot bear a miracle claim. How much inconsistency undermines the core rather than the detail is itself contested; this unit keeps both halves visible instead of harmonizing them away.',
           claimIds: ['C02'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 4 “The Resurrection of Jesus: What We Cannot Know”' },
             { sourceId: 'vermes-resurrection', locator: 'ch. 11 “Initial Evaluation of the Accounts of the Resurrection of Jesus”' },
@@ -297,7 +300,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'The discrimination objection',
           text: 'Even granting early belief and experiences, belief and experience are exactly what vision, grief, and social-psychological theories predict — so the agreed data may not discriminate between resurrection and sincere error. This is the strongest form of the objection, and the unit engages it as a combination theory, not as a slogan.',
           claimIds: ['C03'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'ludemann-resurrection-christ', locator: 'ch. 4 “The Faith of the Early Christians in Jesus’ Resurrection — Origin and History of a Self-Deception”' },
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 5 “The Resurrection of Jesus: What We Can Know”' },
@@ -308,6 +311,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Why people ask',
           text: 'Resurrection is load-bearing: the Bible itself says that if Christ has not been raised, faith is futile. It also sounds publicly checkable — a tomb, named witnesses — and it collides with modern naturalism and with grief. Questioners are people, not debating opponents.',
           claimIds: ['C04'],
+          status: 'framing',
           sourceRefs: [
             { sourceId: 'bsb', locator: '1 Corinthians 15:12–19' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 1 “The Target and the Arrows”' },
@@ -318,7 +322,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Approaches, taught comparatively',
           text: 'Christians argue this differently, and no single method is “the” Christian method. Evidential/minimal-facts starts from data skeptics grant; cumulative-case/Bayesian weighs priors plus total evidence; classical argues God first so miracle becomes intelligible; presuppositional starts from worldview starting points (taught here as a label in the taxonomy — this unit makes no detailed claims for it without a verified primary source). Reformed distinctives, where they appear, are labeled as such.',
           claimIds: ['C05'],
-          contested: true,
+          status: 'framing',
           sourceRefs: [
             { sourceId: 'licona-resurrection-historiographical', locator: 'chs. 1–2' },
             { sourceId: 'swinburne-resurrection-god-incarnate', locator: 'chs. 1, 13' },
@@ -334,22 +338,25 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'Paul stakes everything on it: if Christ has not been raised, preaching and faith are empty and Christians are to be pitied; Christ raised is the “firstfruits” of the general resurrection. Scripture establishes what the biblical case claims; by itself it does not settle the historical argument for a skeptic, and this unit keeps those two uses distinct.',
           claimIds: ['C06'],
+          status: 'settled',
           sourceRefs: [{ sourceId: 'bsb', locator: '1 Corinthians 15:12–23' }],
         },
         {
           text: 'The earliest summary Paul passes on runs: Christ died for our sins according to the Scriptures, was buried, was raised on the third day according to the Scriptures, and appeared to Cephas, then to the Twelve.',
           claimIds: ['C07'],
+          status: 'settled',
           sourceRefs: [{ sourceId: 'bsb', locator: '1 Corinthians 15:3–5' }],
         },
         {
           text: 'Paul extends the list: more than five hundred at once (most still living when he writes), James, all the apostles, and “last of all” Paul himself. There are no names or narrative for the five hundred and no surviving record of anyone checking — “still living” invites checking in principle, and must not be overstated.',
           claimIds: ['C08'],
+          status: 'settled',
           sourceRefs: [{ sourceId: 'bsb', locator: '1 Corinthians 15:6–8' }],
         },
         {
           text: 'The Gospels narrate burial by Joseph of Arimathea (John adds Nicodemus), women discovering the empty tomb on the first day, and appearances with embodied features — touch, eating, wounds — alongside strange features such as non-recognition and appearing in locked rooms. Both feature sets belong in the case; selective quotation either way is a defect.',
           claimIds: ['C09'],
-          contested: true,
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Mark 15:33–16:8; Matthew 27:57–28:15; Luke 23:50–24:53; John 19:31–20:29' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'chs. 13–17' },
@@ -358,7 +365,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'Resurrection in the New Testament is bodily transformation, not mere resuscitation, not ghost or spirit survival, and not “his cause lives on”: the perishable raised imperishable, a “spiritual body” that is still a body. Visionary readings of Paul’s body language exist and are named in the evidence section; the mainstream bodily reading is taught with the dispute visible.',
           claimIds: ['C10'],
-          contested: true,
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: '1 Corinthians 15:35–50; Luke 24:39' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'chs. 5–7' },
@@ -368,7 +375,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'In Jewish hope, resurrection was normally corporate and at the end, not one man raised mid-history. The Christian claim splits that hope — “already” for Jesus, “not yet” for all — which is why contemporaries would find it odd, and why “not what anyone expected” carries some weight. That reconstruction is Wright’s and Dunn’s inference from the texts, labeled as such.',
           claimIds: ['C11'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Daniel 12:2' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'chs. 3–4, 12' },
@@ -378,6 +385,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'Acts presents resurrection proclamation as public, Jerusalem-first, and witness-based, tied to Jesus’ exaltation as Lord and Messiah and to coming judgment. Acts is a later, theological narrative: it shows the church’s self-understanding directly, and history only with source criticism.',
           claimIds: ['C12'],
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Acts 2:22–36; 3:15; 10:40–41; 13:30–31' },
             { sourceId: 'hurtado-lord-jesus-christ', locator: 'ch. 3 “Judean Jewish Christianity”' },
@@ -387,11 +395,13 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'Scripture commands the manner as well as the message: be ready to give a reason for the hope, with gentleness and respect, keeping a clear conscience. In this curriculum that is an assessed practice skill, not decoration.',
           claimIds: ['C13'],
+          status: 'settled',
           sourceRefs: [{ sourceId: 'bsb', locator: '1 Peter 3:15–16' }],
         },
         {
           text: 'Doubt is inside the story: the women’s fear and silence, disciples disbelieving the women, Thomas, Emmaus non-recognition, “some doubted.” The first witnesses are not presented as instantly certain, and questions are normal.',
           claimIds: ['C14'],
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Mark 16:8; Luke 24:11, 13–35; John 20:24–29; Matthew 28:17' },
           ],
@@ -406,7 +416,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Earliest proclamation',
           text: 'First Corinthians 15:3–5 is received tradition, not Paul’s invention: Paul says he delivered what he also received, and the formula’s vocabulary and structure are non-Pauline. Its exact extent (15:3–5, 3–7, or 3–8 with Paul adding himself) and origin community are debated, so no single extent or origin is asserted as settled.',
           claimIds: ['C15', 'C16'],
-          contested: true,
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: '1 Corinthians 15:1–8' },
             { sourceId: 'allison-resurrection-2021', locator: 'ch. 3 “Formulae and Confessions”' },
@@ -417,7 +427,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Earliest proclamation',
           text: 'Dating, honestly: Paul wrote 1 Corinthians around AD 53–55 and had delivered the tradition earlier; many scholars date the formula’s formation to within a few years of the crucifixion, and Ehrman’s trade statement puts it within one to two years. The precise year — “months after Easter” — is reconstruction from Paul’s conversion and Jerusalem-visit chronology, not a dated document. Early, within years, is strong; exact months are argued.',
           claimIds: ['C17'],
-          contested: true,
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Galatians 1:11–19; 1 Corinthians 15:1–3' },
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 5 “The Resurrection of Jesus: What We Can Know”' },
@@ -429,6 +439,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Earliest proclamation',
           text: 'So resurrection proclamation is not a late legend accreted over generations: died–buried–raised–appeared is present at the earliest recoverable layer. Earliness rules out slow legendary development of the core; it does not rule out rapid visionary or social formation, or later narrative elaboration of details. Both halves matter.',
           claimIds: ['C18'],
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'wright-resurrection-son-of-god', locator: 'chs. 6–8' },
             { sourceId: 'dunn-jesus-remembered', locator: '§18.4 “The Tradition within the Traditions”' },
@@ -438,7 +449,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Earliest proclamation',
           text: 'Other early confessional material — Romans 1:3–4 and 10:9, Philippians 2:6–11, Acts sermon formulae — shows resurrection and exaltation language embedded early and widely, not invented by one Gospel writer. Each formula’s date is argued case by case; they do not all inherit the 1 Corinthians 15 date.',
           claimIds: ['C19'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Romans 1:3–4; 10:9; Philippians 2:6–11' },
             { sourceId: 'hurtado-lord-jesus-christ', locator: 'chs. 2–3' },
@@ -449,6 +460,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Death by crucifixion',
           text: 'Jesus died by Roman crucifixion under Pontius Pilate; the year (around AD 30 or 33) is contested, the event is not. Tacitus, a hostile Roman source writing around AD 116, reports Christus executed under Pilate and the movement spreading after being checked; he says nothing about resurrection, burial, or a tomb. Skeptics such as Crossan, Ehrman, and Lüdemann grant the death — cite a skeptic granting it, not only Christians asserting it.',
           claimIds: ['C20'],
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'tacitus-annals', locator: 'Annals 15.44' },
             { sourceId: 'sanders-historical-figure', locator: 'p. 11' },
@@ -460,6 +472,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Death by crucifixion',
           text: 'Crucifixion was a public, shameful Roman execution, and a crucified Messiah was a scandal in Jewish terms — “Cursed is everyone who is hung on a tree” (Galatians 3:13) — not an obvious propaganda invention. The scandal explains why the claim needed vindication; it does not show that vindication occurred.',
           claimIds: ['C21'],
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Deuteronomy 21:22–23; Galatians 3:13' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 12 “Hope in Person: Jesus as Messiah and Lord”' },
@@ -469,7 +482,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Death by crucifixion',
           text: 'The exact physiological cause of death in crucifixion is not safely known: one medical review finds most specific theories unsubstantiated, while a later survey by Habermas, Kopel, and Shaw — Habermas being a leading resurrection apologist, so note the standpoint — argues an asphyxiation-dominant view among medical authors. Crucifixion was designed to kill and normally did; no single mechanism is taught as fact, and graphic medical detail is not proof.',
           claimIds: ['C22'],
-          contested: true,
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'maslen-mitchell-crucifixion-medical-2006', locator: 'whole paper' },
             { sourceId: 'habermas-medical-crucifixion-2021', locator: 'whole paper' },
@@ -479,6 +492,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Swoon, steelmanned and answered',
           text: 'Swoon or apparent death — Jesus survived and revived — is largely abandoned in current scholarship. It faces the executioners’ competence and intent, the Gospel death checks (Pilate’s surprise and the centurion’s confirmation in Mark; the spear in John, a single source), and Strauss’s classic objection that a half-dead survivor needing care would not generate worship of a conqueror of death. “Executioners don’t fail” is probability, not logic: argue implausibility in this case, not impossibility.',
           claimIds: ['C23', 'C53'],
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Mark 15:44–45; John 19:33–34' },
             { sourceId: 'licona-resurrection-historiographical', locator: 'ch. 5 “Weighing Hypotheses”' },
@@ -490,7 +504,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Burial and Joseph of Arimathea',
           text: 'Jewish law and custom required burial of the executed before nightfall so the land would not be defiled, and Josephus reports Jews taking down and burying the crucified before sunset — a later, revolt-era context that must be transferred with care. Roman practice was variable, not categorical: bodies were sometimes left exposed as deterrent spectacle, sometimes released for burial on request, with provincial officials exercising discretion. That refutes both “Romans never allowed burial” and “Romans always allowed burial”; its application to Pilate and Jesus is contested.',
           claimIds: ['C24', 'C25'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Deuteronomy 21:22–23' },
             { sourceId: 'josephus-jewish-war', locator: 'Jewish War 4.317' },
@@ -502,7 +516,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Burial and Joseph of Arimathea',
           text: 'All four Gospels name Joseph of Arimathea, and his portrait grows more honourable across them — council member awaiting God’s kingdom, rich disciple, righteous dissenter, secret disciple with Nicodemus. Critics read that growth as embellishment; defenders read it as complementary detail. Allison’s excursus on Joseph is the fair referee; Crossan and Ehrman deny the burial’s historicity.',
           claimIds: ['C26'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Mark 15:42–47; Matthew 27:57–61; Luke 23:50–56; John 19:38–42' },
             { sourceId: 'allison-resurrection-2021', locator: 'ch. 5 “The Story of the Tomb: Friday”' },
@@ -515,7 +529,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Burial and Joseph of Arimathea',
           text: 'For a historical burial in an identifiable tomb: the early “was buried” in the creed, multiple Gospel attestation, Jewish burial necessity plus Roman discretion, a named Joseph who is otherwise unknown, and women watching where he was laid, linking burial to discovery. Each strand is probabilistic, and multiple attestation may reflect shared tradition rather than independence.',
           claimIds: ['C27'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'evans-jewish-burial-2005', locator: 'whole paper' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 13 “General Issues in the Easter Stories”' },
@@ -526,7 +540,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Burial and Joseph of Arimathea',
           text: 'Against it, steelmanned: Paul never mentions Joseph, a tomb, or women — an argument from silence whose weight is debated; honourable rock-tomb burial for an executed insurrectionist is socially surprising; executed criminals could receive dishonourable or common burial. Crossan reconstructs a shallow grave exposed to scavengers and Ehrman a body left on the cross or in a common grave with the tomb story invented later. The general exposure practice is attested; Crossan’s specific dogs-and-shallow-grave picture has no direct textual attestation and is a minority position even among critical scholars.',
           claimIds: ['C28'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'crossan-who-killed-jesus', locator: 'ch. 6 “Burial”' },
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 4 “The Resurrection of Jesus: What We Cannot Know”' },
@@ -538,6 +552,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Burial and Joseph of Arimathea',
           text: 'Archaeology shows rock-cut family tombs, ossuaries, and at least one crucified man, Yehohanan, receiving tomb and ossuary burial — so tomb burial of a crucified Jew was possible in Jerusalem. Possibility is not this case, and Yehohanan’s family status may have differed from Jesus’.',
           claimIds: ['C29'],
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'evans-jewish-burial-2005', locator: 'whole paper' },
             { sourceId: 'cook-crucifixion-burial-2011', locator: 'whole paper' },
@@ -547,7 +562,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Empty tomb and women witnesses',
           text: 'The empty-tomb claim has a common core — on the first day of the week women, Mary Magdalene in all four Gospels, found the tomb empty or the stone moved, with a messenger interpreting it as resurrection — and varying detail in names, numbers, timing, and angelology. Show both; neither alone is the evidence.',
           claimIds: ['C30'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Mark 16:1–8; Matthew 28:1–10; Luke 24:1–12; John 20:1–18' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'chs. 13–17' },
@@ -558,7 +573,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Empty tomb and women witnesses',
           text: 'Paul’s “buried… raised” in a Jewish bodily-resurrection framework naturally implies the burial place was vacated, even though Paul narrates no tomb discovery and names no women or Joseph. Ehrman and Lüdemann deny Paul knows or cares about an empty tomb. Teach it as an inference with named dissent, never as “Paul teaches the empty tomb.”',
           claimIds: ['C31'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: '1 Corinthians 15:3–5' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'chs. 6–7' },
@@ -571,6 +586,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Empty tomb and women witnesses',
           text: 'Women as first witnesses: where women’s courtroom testimony carried reduced legal weight, inventing women as crown witnesses would be a strange apologetic choice, and the tradition is early and firmly entrenched with visible discomfort in transmission — Luke’s disbelief scene, Paul’s list omitting them. The limits matter just as much: women had recognized burial and mourning roles, so their presence at a tomb is socially natural; the argument is about witness status, not presence. “Women could not testify at all, so invention is impossible” is overbroad and false.',
           claimIds: ['C32'],
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'setzer-excellent-women-1997', locator: 'whole paper' },
             { sourceId: 'osiek-women-tomb-1997', locator: 'whole paper' },
@@ -581,7 +597,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Empty tomb and women witnesses',
           text: 'Embarrassment arguments — women witnesses, disciples’ flight and disbelief, Joseph the council member — suggest memory rather than free invention. But ancient authors also used verisimilitude, reversal, and the theological motif of God exalting the lowly, so embarrassment alone cannot certify historicity. Pair every embarrassment claim with Allison’s caution.',
           claimIds: ['C33'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'allison-resurrection-2021', locator: 'ch. 15 “Some Tenuous Arguments: Apologetical”' },
             { sourceId: 'bauckham-jesus-eyewitnesses', locator: 'chs. 3, 8' },
@@ -592,6 +608,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Mark’s ending',
           text: 'Mark’s earliest recoverable ending is 16:8: the women flee trembling and say nothing to anyone, for they were afraid; no appearance is narrated, though 16:7 promises a Galilee meeting. The longer ending, 16:9–20, is a later addition absent from Sinaiticus and Vaticanus and judged non-Markan by textual critics. Never use Mark 16:9–20 as Markan evidence without that note.',
           claimIds: ['C34'],
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Mark 16:1–8' },
             { sourceId: 'metzger-textual-commentary', locator: 'on Mark 16:9–20' },
@@ -602,7 +619,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Mark’s ending',
           text: 'What Mark 16:8 means is contested: an intended open ending of promise and failure, a lost final leaf, or interrupted composition. The women’s silence is temporary within the story world — otherwise no one would know — or a Markan discipleship warning. “The women never told anyone, so the story is false” and “…so the story is true” both overread.',
           claimIds: ['C35'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 14 “Fear and Trembling: Mark”' },
             { sourceId: 'allison-resurrection-2021', locator: 'ch. 6 “The Story of the Tomb: Sunday”' },
@@ -612,7 +629,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Empty tomb and women witnesses',
           text: 'Scholars split on the empty tomb: affirmed by Wright (a confessional Anglican scholar whose historical argument carries theological conclusions — label the seam), Evans, Dunn, and Allison cautiously (Allison: a critical scholar personally sympathetic to resurrection belief, relentless against overclaim on both sides); denied or treated as legendary by Crossan, Ehrman, and Lüdemann, with Vermes — a Jewish scholar of Second Temple Judaism who surveys the naturalistic theories, finds none stringent, and favours a spiritual/visionary reading without affirming bodily resurrection — leaning visionary. In Habermas’s survey of the published literature, a majority of authors who addressed the empty tomb favoured it — one scholar’s author-coded catalogue of authors who chose to publish on resurrection, not a random sample and not independently replicated. Majority in that survey, genuinely split: never “consensus,” and never a freestanding percentage.',
           claimIds: ['C36'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 18 “Easter and History”' },
             { sourceId: 'evans-jewish-burial-2005', locator: 'whole paper' },
@@ -628,7 +645,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Empty tomb and women witnesses',
           text: 'Proclamation began in or near Jerusalem, where a known occupied tomb or produced body could in principle have refuted it; no surviving source reports the body being produced, and the earliest reported counter-charge is theft, which presupposes an empty tomb in the story world. The limits: this is an argument from silence, opponents’ archives do not survive, identification grows harder with time, and Acts’ chronology is theological. Never state “enemies admitted the tomb was empty” as fact.',
           claimIds: ['C37'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Matthew 28:11–15; Acts 2:22–36' },
             { sourceId: 'habermas-licona-case-resurrection', locator: 'ch. 4 “A Quintet of Facts (4+1): The Last Three”' },
@@ -639,6 +656,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Empty tomb and women witnesses',
           text: 'Matthew’s guard and tomb-sealing are single-Gospel, apologetically shaped material. Even defenders of the empty tomb should not rest the case on the guard; teach source criticism inside the biblical case.',
           claimIds: ['C38'],
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Matthew 27:62–66; 28:11–15' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 15 “Earthquakes and Angels: Matthew”' },
@@ -650,6 +668,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Appearances',
           text: 'Appearance experiences are the strongest agreed datum as experiences and belief: followers, and later Paul, had experiences they took to be seeing Jesus alive after his death. What reality caused them is the disputed question. Sanders, Lüdemann, and Ehrman grant the experiences; do not convert their grant into agreement on resurrection.',
           claimIds: ['C39'],
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'sanders-historical-figure', locator: 'pp. 279–280' },
             { sourceId: 'ludemann-resurrection-christ', locator: 'ch. 4 “The Faith of the Early Christians in Jesus’ Resurrection — Origin and History of a Self-Deception”' },
@@ -661,7 +680,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Appearances',
           text: 'Appearance traditions come in multiple forms — Paul’s list, Gospel narratives of Mary Magdalene, the Emmaus pair, the Eleven, and Thomas, and Acts summaries. Independence of streams is argued, not automatic: the Synoptics share tradition and John may know the Synoptics.',
           claimIds: ['C40'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: '1 Corinthians 15:5–8; Luke 24:13–49; John 20:11–29' },
             { sourceId: 'allison-resurrection-2021', locator: 'ch. 4 “Appearances and Christophanies”' },
@@ -673,7 +692,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Appearances',
           text: 'Paul the persecutor became an apostle, by his own account because God revealed his Son to him and he saw Jesus; his conversion and subsequent suffering are early and self-attested. Use Paul’s letters first — the Acts Damascus narratives differ in detail. The nature of the experience is contested, and Paul listing himself in the same series as the others is used by both sides.',
           claimIds: ['C41'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Galatians 1:11–16; 1 Corinthians 9:1; 15:8' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 8 “When Paul Saw Jesus”' },
@@ -684,7 +703,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Appearances',
           text: 'James, Jesus’ brother, was not a follower during the ministry on the family tradition, later led the Jerusalem church, among those “reputed to be pillars” (Galatians 2:9), and was executed around AD 62; 1 Corinthians 15:7 lists an appearance to James. That the appearance caused his conversion is an inference: no narrative of his experience survives, “skeptic” is inferred for James personally from family texts, and leadership could have dynastic explanations alongside belief. Teach the inference as an inference.',
           claimIds: ['C42'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'John 7:5; Mark 3:21; 6:3; Galatians 2:9; 1 Corinthians 15:7' },
             { sourceId: 'josephus-antiquities', locator: 'Antiquities 20.200' },
@@ -696,7 +715,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Appearances',
           text: 'Group appearances — the Twelve, all the apostles, more than five hundred — are claimed in the earliest list, which, if historical as group experiences, strains purely individual-hallucination models. But there is no first-person testimony from the five hundred, no names, date, or place, and Gospel group scenes vary between Galilee and Jerusalem. Both halves are mandatory; “five hundred eyewitnesses testified” is false.',
           claimIds: ['C43'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: '1 Corinthians 15:5–7' },
             { sourceId: 'licona-resurrection-historiographical', locator: 'chs. 4–5' },
@@ -708,7 +727,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Appearances',
           text: 'The disciples moved from flight and fear to public proclamation and accepted suffering; some deaths are attested, while martyrdom traditions for others are later and varying. Sincerity is well supported; sincerity does not by itself prove accuracy, and “all the apostles died as martyrs refusing to recant” overstates the record.',
           claimIds: ['C44'],
-          contested: true,
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Acts 12:2' },
             { sourceId: 'sanders-historical-figure', locator: 'pp. 279–280' },
@@ -719,7 +738,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Origin of belief and Sunday worship',
           text: 'First-day gatherings are hinted in the New Testament and clear by the early second century. Bauckham argues an early, Palestinian, resurrection-linked origin alongside Sabbath observance; Samuele Bacchiocchi (From Sabbath to Sunday) argued a second-century Roman origin linked to anti-Judaism and sun worship — the sun-worship link largely rejected, the timing still debated — and mechanism remains debated. Sunday worship evidences early resurrection belief and commemoration; it does not independently prove the event, and Constantine did not invent it.',
           claimIds: ['C45'],
-          contested: true,
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Acts 20:7; 1 Corinthians 16:2; Revelation 1:10' },
             { sourceId: 'carson-sabbath-lords-day', locator: 'ch. 8 “The Lord’s Day” (Bauckham); ch. 9 “Sabbath and Sunday in the Post-Apostolic Church” (Bauckham)' },
@@ -730,7 +749,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Origin of belief and Sunday worship',
           text: 'The origin-of-belief puzzle is specific: a crucified Messiah, one man raised ahead of all, and devotion to Jesus as Lord within Jewish monotheism — prayer, hymns, baptism in his name — emerging within years. Any theory must explain that shape, not just that a movement survived. Hurtado’s and Wright’s inference from revelatory experiences must be shown alongside the alternative of exaltation Christology developing from visions.',
           claimIds: ['C46'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'hurtado-lord-jesus-christ', locator: 'chs. 1–3' },
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 12 “Hope in Person: Jesus as Messiah and Lord”' },
@@ -742,7 +761,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Origin of belief and Sunday worship',
           text: 'Other Jewish messianic movements typically dissolved or found a new leader after the leader’s death; proclaiming the executed leader raised and divine has, on Wright’s survey, no clear parallel. That is an argument from surviving parallels, and Allison’s collection of apparition and vision parallels complicates uniqueness claims.',
           claimIds: ['C47'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'wright-resurrection-son-of-god', locator: 'chs. 4, 12, 18' },
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 9–14' },
@@ -752,7 +771,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Counter-theories, steelmanned',
           text: 'Grief-vision theory at its best: bereavement experiences are common and non-pathological and can include sensing, hearing, or seeing the deceased. Rees interviewed 293 Welsh widows and widowers; 46.7% reported hallucinatory or quasi-hallucinatory experiences, sensed presence most common and visual experiences about 14%. Grimby’s 50 elderly Swedes reported, in the first month, 82% some contact experience — 52% sensed presence, 30% hearing, 26% seeing. Peter and Mary Magdalene are plausible first visionaries on this account, and Lüdemann and Ehrman develop it. Its costs: the samples are spousal and elderly, mostly sensed presence rather than embodied group meals; Paul and James were not grieving followers in the same way; and the empty tomb needs a separate explanation. Statistics must always carry their sample limits.',
           claimIds: ['C48'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'rees-hallucinations-widowhood-1971', locator: 'whole paper' },
             { sourceId: 'grimby-bereavement-1993', locator: 'whole paper' },
@@ -766,7 +785,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Counter-theories, steelmanned',
           text: 'Group-vision variants at their best: shared expectation, suggestion, and social reinforcement can produce collective apparition reports, and Allison collects modern cases including group sightings. “Groups can’t hallucinate” is false as a blanket claim — retire the slogan and argue specifics: modern parallels differ in duration, interaction, skeptics present, and tomb linkage, while the 1 Corinthians 15 group claims lack narrative detail to test.',
           claimIds: ['C49'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 9, 14' },
             { sourceId: 'bsb', locator: '1 Corinthians 15:5–7' },
@@ -776,7 +795,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Counter-theories, steelmanned',
           text: 'Subjective-vision or exaltation theory, respectfully named (Lüdemann and Goulder develop it; Vermes favours a spiritual/visionary reading): the disciples had genuine visionary experiences of Jesus exalted and vindicated by God, later narrated as bodily appearances, with resurrection language as theological interpretation of visions plus Scripture rereading. It explains Paul’s visionary experience well. Its costs: Jewish resurrection meant bodily, so why choose that category for a vision; and the Gospel embodied details and tomb must be secondary development.',
           claimIds: ['C50'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'ludemann-resurrection-christ', locator: 'ch. 4 “The Faith of the Early Christians in Jesus’ Resurrection — Origin and History of a Self-Deception”' },
             { sourceId: 'crossan-who-killed-jesus', locator: 'ch. 7 “Resurrection”' },
@@ -787,7 +806,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Counter-theories, steelmanned',
           text: 'Legend or development at its best: the narratives grow — Mark has no appearance and silent women; Matthew adds guard and earthquake; Luke and John add eating, touching, and Thomas — legendary accretion around a visionary core, or prophecy historicized. It explains discrepancies and development. Its cost: the core proclamation is early, within living memory, and Bauckham and Dunn argue for eyewitness-controlled tradition rather than anonymous folk accretion — Bauckham’s thesis itself contested. Distinguish detail development, widely granted, from core invention, contested.',
           claimIds: ['C51'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'crossan-who-killed-jesus', locator: 'chs. 6–7' },
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 4 “The Resurrection of Jesus: What We Cannot Know”' },
@@ -800,7 +819,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Counter-theories, steelmanned',
           text: 'Theft, fraud, or removal: disciples stole the body and lied; or Joseph or the authorities moved it after a temporary burial; or unknown removal. Each explains at most an empty tomb and needs a separate appearances theory. Deliberate fraud struggles with sincerity, suffering, and transformation; relocation is possible but unattested and must explain the silence when proclamation began. The theft charge is reported by Christians, so it shows the charge circulated, not that opponents conceded an empty tomb.',
           claimIds: ['C52'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'bsb', locator: 'Matthew 28:11–15' },
             { sourceId: 'licona-resurrection-historiographical', locator: 'ch. 5 “Weighing Hypotheses”' },
@@ -811,6 +830,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Counter-theories, steelmanned',
           text: 'Wrong tomb, Lake’s 1907 proposal: in dim light and grief, among many rock tombs, the women went to the wrong, empty tomb and misunderstood the young man or gardener. Its costs: the women watched the burial place if that narrative is historical; it explains neither the appearances nor why the correct tomb or body was never produced; and it needs the burial narrative true enough to have a right tomb but false in its link. A historical theory with minimal current scholarly support.',
           claimIds: ['C54'],
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'lake-historical-evidence-1907', locator: 'ch. 7 “The Facts Which Are Behind the Earliest Tradition”, pp. 250–253' },
             { sourceId: 'vermes-resurrection', locator: 'ch. 15 “The Meaning of the Concept of Resurrection in the New Testament”' },
@@ -821,7 +841,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Counter-theories, steelmanned',
           text: 'Cognitive dissonance: committed followers facing disconfirmation reduce dissonance by reinterpretation, intensified mission, and recruiting social support, as in Festinger’s failed-prophecy group; John G. Gager (Kingdom and Community) applied dissonance to early Christianity, mainly to delayed parousia and mission, not as a full Easter-origin theory. It explains persistence and reinterpretation in general. Its costs: that group reinterpreted failure as hidden success, not as a concrete checkable event with a tomb and named appearances; dissonance also predicts dissolution, so it underdetermines the specific resurrection claim. Do not diagnose the disciples.',
           claimIds: ['C55'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'festinger-when-prophecy-fails', locator: 'whole book, esp. reactions to disconfirmation' },
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 17–18' },
@@ -831,6 +851,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Counter-theories, steelmanned',
           text: 'Combination theories are the serious rival, not any single theory alone: grief visions plus Scripture rereading plus social reinforcement plus an unknown or removed body or later tomb legend plus narrative development. Refuting theft or swoon alone and declaring victory is a straw man. Conversely, combination costs add up — each auxiliary assumption needs support — and the same explanatory criteria apply to both sides.',
           claimIds: ['C56'],
+          status: 'framing',
           sourceRefs: [
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 17–18' },
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'chs. 4–5' },
@@ -841,6 +862,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'The resurrection hypothesis',
           text: 'The resurrection hypothesis — God raised Jesus bodily — explains empty tomb, appearances to individuals, groups, James (whose prior unbelief is inferred from family texts, not simply “a skeptic”), and Paul the persecutor, early proclamation, and the specific shape of belief with one cause. Its costs: it requires a God who acts and a prior openness to miracle, and historical data alone underdetermine the divine cause. Present it as inference to the best explanation or a cumulative case, not deductive proof.',
           claimIds: ['C57'],
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 18 “Easter and History”' },
             { sourceId: 'licona-resurrection-historiographical', locator: 'ch. 5 “Weighing Hypotheses”' },
@@ -852,6 +874,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Minimal facts and its critics',
           text: 'Minimal facts defined: argue only from data that are strongly evidenced and granted by nearly all scholars who publish on the subject, skeptics included. Habermas’s lists vary — four, four-plus-one with the empty tomb as the weaker “+1,” up to six, with a longer known-facts list — so a fixed canonical list misrepresents the approach. The empty tomb is explicitly not equal to death and appearances-belief.',
           claimIds: ['C58'],
+          status: 'framing',
           sourceRefs: [
             { sourceId: 'habermas-minimal-facts-2012', locator: 'whole paper' },
             { sourceId: 'habermas-licona-case-resurrection', locator: 'Part 2 introduction; chs. 3–4' },
@@ -862,7 +885,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Minimal facts and its critics',
           text: 'The inference step compares hypotheses by explanatory scope, power, plausibility, ad-hocness, and fit with accepted beliefs. Those criteria are philosophy of history, not neutral machinery: plausibility smuggles in priors about miracle, which is exactly where the argument is won or lost.',
           claimIds: ['C59'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'licona-resurrection-historiographical', locator: 'chs. 1, 5' },
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 17–18' },
@@ -872,7 +895,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Minimal facts and its critics',
           text: 'Critics steelmanned: consensus-by-survey is methodologically weak, coded by an advocate over a publishing population rather than the field; facts about belief and experience do not discriminate resurrection from vision; the empty tomb and James do not meet the stated near-unanimity bar; inference to miracle may exceed what historical method can certify; and list selection frames the outcome. Allison’s tenuous-arguments chapters cut against overclaim on both sides, and Licona’s published reply to Allison exists — show both.',
           claimIds: ['C60'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'chs. 4–5' },
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 15–18' },
@@ -884,6 +907,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Minimal facts and its critics',
           text: 'Concede the approach’s strengths: it forces argument from shared data, separates sincerity and belief facts from theological conclusions, and identifies genuinely strong data — death, early appearance-belief, Paul. Even critics grant much of the bedrock while rejecting the inference. Modeling concession is part of gentleness training.',
           claimIds: ['C61'],
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'licona-resurrection-historiographical', locator: 'ch. 4 “The Historical Bedrock Pertaining to the Fate of Jesus”' },
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 5 “The Resurrection of Jesus: What We Can Know”' },
@@ -894,7 +918,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Historical method, miracle, and testimony',
           text: 'Historians can establish, to degrees, the death, burial claims, early proclamation, experiences and belief, conversions, and that resurrection belief caused the movement. Whether history as a discipline can conclude “God raised Jesus” divides scholars: methodological naturalism and analogy principles on one side, open historiography allowing miracle as a possible explanation on the other. Teach it as a method dispute, not only a data dispute.',
           claimIds: ['C62'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'licona-resurrection-historiographical', locator: 'ch. 2 “The Historian and Miracles”' },
             { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 4 “The Resurrection of Jesus: What We Cannot Know”' },
@@ -906,13 +930,14 @@ const resurrection: ApologeticsUnit = {
           heading: 'Historical method, miracle, and testimony',
           text: 'Hume steelmanned: a miracle violates laws of nature established by uniform experience, and no testimony suffices unless its falsehood would be more miraculous than the event; in practice miracle reports come from credulous contexts and rival religions cancel each other. Hume sets an evidential bar; he does not quite say miracles are logically impossible. “Hume disproved miracles” is a straw man.',
           claimIds: ['C63'],
+          status: 'framing',
           sourceRefs: [{ sourceId: 'hume-enquiry', locator: '§10 “Of Miracles”' }],
         },
         {
           heading: 'Historical method, miracle, and testimony',
           text: 'Replies and limits: Bayesian formalization shows multiple independent witnesses can in principle overcome a low prior, and Earman — a non-theist — calls Hume’s argument a failure as formalized; “uniform experience” begs the question if it excludes the disputed reports in advance; and the prior probability of God and miracle does decisive work for both sides. Earman refutes Hume’s argument form; he does not affirm the resurrection. Any Bayesian percentage is model output from stipulated priors, never a measured probability.',
           claimIds: ['C64'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'earman-humes-abject-failure', locator: 'whole book, critique of Hume’s maxim' },
             { sourceId: 'swinburne-resurrection-god-incarnate', locator: 'chs. 1, 13 and Appendix' },
@@ -923,6 +948,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Historical method, miracle, and testimony',
           text: 'Historians routinely rely on interested, late, and inconsistent testimony with source criticism; resurrection testimony should get neither exemption nor special dismissal without argument. Eyewitness memory is reconstructive and fallible — concede that, then argue specifics: earliness, multiple streams, named witnesses.',
           claimIds: ['C65'],
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'licona-resurrection-historiographical', locator: 'chs. 1, 3' },
             { sourceId: 'bauckham-jesus-eyewitnesses', locator: 'chs. 1, 13' },
@@ -938,6 +964,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'There is no surviving eyewitness autograph, no archaeology identifying Jesus’ tomb, no opponent archive, and no neutral contemporary report of appearances. The evidence is texts — earliest, Paul’s letters and the tradition he received — read with source criticism.',
           claimIds: ['C66'],
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 3–6' },
             { sourceId: 'licona-resurrection-historiographical', locator: 'ch. 3 “Historical Sources Pertaining to the Resurrection of Jesus”' },
@@ -946,7 +973,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'The Gospel Easter narratives differ in detail and cannot be harmonized without remainder — women’s names and number, messenger or messengers, sequence, Galilee or Jerusalem. Harmonization that invents unrecorded trips must be labeled conjecture. How much this damages the core claims is contested.',
           claimIds: ['C67'],
-          contested: true,
+          status: 'contested',
           sourceRefs: [
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 4–6' },
             { sourceId: 'vermes-resurrection', locator: 'ch. 11 “Initial Evaluation of the Accounts of the Resurrection of Jesus”' },
@@ -956,6 +983,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'Christians and scholars disagree among themselves: bodily versus visionary readings, empty-tomb historicity, Mark’s ending, apologetic approach, and whether historical argument should be used evidentially at all. There is no monolithic “Christian scholarly view” to hide behind.',
           claimIds: ['C68'],
+          status: 'settled',
           sourceRefs: [
             { sourceId: 'allison-resurrection-2021', locator: 'chs. 2, 15–18' },
             { sourceId: 'dunn-jesus-remembered', locator: 'ch. 18 “Et Resurrexit”' },
@@ -964,6 +992,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'At its strongest, historical argument yields probability and best-explanation judgments conditional on priors about God and miracle. It does not yield mathematical certainty, compel assent from every rational person, or replace faith, Scripture, or the work of the Spirit. A Reformed framing of that limit may be labeled as such; it must not be smuggled in as neutral history.',
           claimIds: ['C69'],
+          status: 'majority',
           sourceRefs: [
             { sourceId: 'allison-resurrection-2021', locator: 'ch. 18 “Overreach and Modest Results”' },
             { sourceId: 'swinburne-resurrection-god-incarnate', locator: 'ch. 13 “The Balance of Probability”' },
@@ -973,6 +1002,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'If granted, resurrection vindicates Jesus and his message; it does not by itself prove every later doctrine, church practice, or political programme. And non-resurrection would falsify central Christian claims, which is why the question cannot be treated as optional decoration.',
           claimIds: ['C70'],
+          status: 'framing',
           sourceRefs: [
             { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 19 “The Risen Jesus as the Son of God”' },
             { sourceId: 'bsb', locator: '1 Corinthians 15:12–19' },
@@ -981,6 +1011,7 @@ const resurrection: ApologeticsUnit = {
         {
           text: 'For a bereaved or doubting person, argument may be the wrong first tool; presence, lament, and community precede debate. This site is a study library, not pastoral care, and practice prompts assess recognizing that.',
           claimIds: ['C71'],
+          status: 'framing',
           sourceRefs: [{ sourceId: 'bsb', locator: '1 Peter 3:15–16' }],
         },
       ],
@@ -993,6 +1024,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Three sentences',
           text: '“Christians claim Jesus was crucified, buried, and then seen alive by his followers, and that claim starts very early — Paul passes on a summary he received within years of the crucifixion. Historians across the spectrum generally grant the death and that followers sincerely believed they had seen him; the tomb and what caused the experiences are where honest disagreement sits. I find resurrection the best explanation of the whole pattern, but I won’t pretend it is a mathematical proof — can I show you the earliest text and hear where you get stuck?”',
           claimIds: ['C72'],
+          status: 'framing',
           synthesis: {
             justification:
               'Original spoken form assembled only from claims C07, C17, C20, C36, C39, C57, and C69 taught and cited in this unit; the hedges are part of the form.',
@@ -1002,6 +1034,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Concession first',
           text: 'Name what is true in the objection before answering: “You’re right that grief visions are real and common; here is why I don’t think that alone covers Paul, James, the group claims, and the tomb together.” Steelman before reply is an assessed skill.',
           claimIds: ['C73'],
+          status: 'framing',
           synthesis: {
             justification:
               'Original spoken form assembled only from claims C41–C43, C48, and C56 taught and cited in this unit.',
@@ -1011,6 +1044,7 @@ const resurrection: ApologeticsUnit = {
           heading: '“I don’t know”',
           text: 'On the exact creed date, Joseph details, Mark’s ending, and medical mechanism, say what is known, what is argued, and offer to find out. That is a trained skill, not a failure.',
           claimIds: ['C74'],
+          status: 'framing',
           synthesis: {
             justification:
               'Original spoken form assembled only from claims C17, C22, C26, and C35 taught and cited in this unit.',
@@ -1020,6 +1054,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'Ask, then listen',
           text: 'Ask what explanation the other person finds most plausible and what evidence would matter to them — priors do decisive work — rather than unloading every fact. Listening is assessed alongside accuracy.',
           claimIds: ['C75'],
+          status: 'framing',
           sourceRefs: [
             { sourceId: 'bsb', locator: '1 Peter 3:15–16' },
             { sourceId: 'swinburne-resurrection-god-incarnate', locator: 'chs. 1, 13' },
@@ -1029,6 +1064,7 @@ const resurrection: ApologeticsUnit = {
           heading: 'End with Jesus, not with winning',
           text: 'Apologetics serves evangelism; it does not replace it. End with Jesus and a next step — reading Mark 15–16 or 1 Corinthians 15 together — not with winning. No pressure tactics; respect a no.',
           claimIds: ['C76'],
+          status: 'framing',
           synthesis: {
             justification:
               'Original practice guidance applying the unit’s 1 Peter 3:15 tone standard (C13) to conversation endings; no historical claim is made.',

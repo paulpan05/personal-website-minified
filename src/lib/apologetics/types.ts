@@ -6,6 +6,9 @@ import type {
   QuizQuestion,
   SourceLink,
 } from '@/lib/study/types'
+import type { ClaimStatus } from '@/lib/apologetics/claim-status'
+
+export type { ClaimStatus }
 
 /**
  * Apologetics content model (Phase 0, Dec 24 2026).
@@ -65,8 +68,13 @@ export interface ArgumentBullet extends CitationFields {
   text: string
   /** Coverage-checklist claim ids (C01…) this bullet teaches. */
   claimIds: string[]
-  /** Contested claims must show the disagreement in the text. */
-  contested?: boolean
+  /**
+   * Required claim status (settled/majority/contested/framing —
+   * see claim-status.ts). No bullet is unlabeled: absence used to
+   * be ambiguous between settled and unflagged. Contested claims
+   * must show the disagreement in the text.
+   */
+  status: ClaimStatus
 }
 
 export interface ArgumentSection {
