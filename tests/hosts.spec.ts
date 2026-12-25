@@ -9,11 +9,16 @@ import {
 	isEtchHost,
 	isEtchServingHost,
 	isStudyHost,
+	isWritingHost,
+	isWritingServingHost,
 	mainSiteForHost,
 	isStudyServingHost,
 	parentSiteForHost,
 	parentSiteForStudyHost,
 	studyHostForMainHost,
+	writingArticleHref,
+	writingHomeHref,
+	writingHostForMainHost,
 } from "../src/lib/study/hosts";
 
 const ORIGIN = "http://127.0.0.1:3100";
@@ -106,6 +111,42 @@ test("host mapping", () => {
 	expect(mainSiteForHost("www.panpaul.com").domain).toBe("panpaul.com");
 	expect(mainSiteForHost("localhost:3100").domain).toBe("paulpan.net");
 	expect(mainSiteForHost("feat-x.workers.dev").domain).toBe("paulpan.net");
+	// Writing host pairing mirrors etch/cooking. Writing has no
+	// sign-in: never an auth serving host.
+	expect(writingHostForMainHost("paulpan.net")).toBe("writing.paulpan.net");
+	expect(writingHostForMainHost("panpaul.com")).toBe("writing.panpaul.com");
+	expect(writingHostForMainHost("example.com")).toBeNull();
+	expect(isWritingHost("writing.paulpan.net")).toBe(true);
+	expect(isWritingHost("writing.panpaul.com")).toBe(true);
+	expect(isWritingHost("etch.paulpan.net")).toBe(false);
+	expect(isWritingServingHost("writing.paulpan.net")).toBe(true);
+	expect(isWritingServingHost("study.paulpan.net")).toBe(false);
+	expect(isWritingServingHost("cooking.paulpan.net")).toBe(false);
+	expect(isWritingServingHost("etch.paulpan.net")).toBe(false);
+	expect(isWritingServingHost("paulpan.net")).toBe(false);
+	expect(isWritingServingHost("localhost:3100")).toBe(true);
+	expect(isStudyServingHost("writing.paulpan.net")).toBe(false);
+	expect(isCookingServingHost("writing.paulpan.net")).toBe(false);
+	expect(isEtchServingHost("writing.paulpan.net")).toBe(false);
+	expect(isAuthServingHost("writing.paulpan.net")).toBe(false);
+	expect(isAuthServingHost("writing.panpaul.com")).toBe(false);
+	expect(parentSiteForHost("writing.panpaul.com")).toEqual({
+		label: "panpaul.com",
+		href: "https://panpaul.com",
+	});
+	expect(mainSiteForHost("writing.panpaul.com").domain).toBe("panpaul.com");
+	// Writing home/article links: root + /<slug> on writing hosts,
+	// /writing + /writing/<slug> on dev/preview hosts.
+	expect(writingHomeHref("writing.paulpan.net")).toBe("/");
+	expect(writingHomeHref("writing.panpaul.com")).toBe("/");
+	expect(writingHomeHref("localhost:3100")).toBe("/writing");
+	expect(writingHomeHref("127.0.0.1:3100")).toBe("/writing");
+	expect(
+		writingArticleHref("writing.paulpan.net", "commissioning-gates-postmortems"),
+	).toBe("/commissioning-gates-postmortems");
+	expect(
+		writingArticleHref("localhost:3100", "commissioning-gates-postmortems"),
+	).toBe("/writing/commissioning-gates-postmortems");
 });
 
 test("study subdomains serve the hub natively at the root", async ({
@@ -362,4 +403,124 @@ test("preview hosts serve Etch home at /etch with host-aware back links", async 
 		expect(html, route).toContain('href="/"');
 		expect(html, route).not.toContain('href="/etch"');
 	}
+});
+
+const ANCHOR_SLUG = "commissioning-gates-postmortems";
+
+test("writing subdomains serve the series at the root, 404 other apps and auth", async ({
+	request,
+}) => {
+	for (const [host, parent] of [
+		["writing.paulpan.net", "paulpan.net"],
+		["writing.panpaul.com", "panpaul.com"],
+	] as const) {
+		const home = await request.get(`${ORIGIN}/`, { headers: { host } });
+		expect(home.status(), host).toBe(200);
+		const homeHtml = await home.text();
+		expect(homeHtml, host).toContain('aria-label="Writing"');
+		expect(homeHtml, host).toContain("How I Work With a Personal AI Agent");
+		expect(homeHtml, host).toContain("Draft — owner rewrite pending");
+		expect(homeHtml, host).toContain("noindex");
+		expect(homeHtml, host).toContain(`rel="canonical" href="https://${host}`);
+		expect(homeHtml, host).toContain(`href="https://${parent}"`);
+		// Article links are root-relative slugs on writing hosts.
+		expect(homeHtml, host).toContain(`href="/${ANCHOR_SLUG}"`);
+		expect(homeHtml, host).not.toContain(`href="/writing/${ANCHOR_SLUG}"`);
+		// No sign-in surface anywhere in the chrome.
+		expect(homeHtml, host).not.toContain('href="/sign-in"');
+		expect(homeHtml, host).not.toContain('href="/privacy"');
+
+		const article = await request.get(`${ORIGIN}/${ANCHOR_SLUG}`, {
+			headers: { host },
+		});
+		expect(article.status(), host).toBe(200);
+		const articleHtml = await article.text();
+		expect(articleHtml, host).toContain("Commissioning, Gates, and Postmortems");
+		expect(articleHtml, host).toContain("Draft — owner rewrite pending");
+		expect(articleHtml, host).toContain('href="/"');
+		expect(articleHtml, host).not.toContain('href="/writing"');
+
+		// Study/cooking/etch/auth/preview routes and unpublished
+		// pieces all 404 on writing hosts.
+		for (const route of [
+			"/system-design",
+			"/dsa",
+			"/library",
+			"/leadership",
+			"/gpu",
+			"/recipes",
+			"/quiz",
+			"/etch",
+			"/finance/compounding",
+			"/writing",
+			`/writing/${ANCHOR_SLUG}`,
+			"/guardrails-experiment",
+			"/no-such-piece",
+			"/sign-in",
+			"/sign-up",
+			"/account",
+			"/privacy",
+			"/api/recipes",
+			"/api/state?section=dsa",
+			"/api/auth/get-session",
+		]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+	}
+});
+
+test("main, study, cooking, and etch hosts 404 Writing routes", async ({
+	request,
+}) => {
+	for (const host of [
+		"paulpan.net",
+		"panpaul.com",
+		"study.paulpan.net",
+		"study.panpaul.com",
+		"cooking.paulpan.net",
+		"cooking.panpaul.com",
+		"etch.paulpan.net",
+		"etch.panpaul.com",
+	]) {
+		for (const route of ["/writing", `/writing/${ANCHOR_SLUG}`, `/${ANCHOR_SLUG}`]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+	}
+});
+
+test("preview hosts serve Writing at /writing with host-aware back links", async ({
+	request,
+}) => {
+	// Default request host is 127.0.0.1 (dev/preview class): root is
+	// the personal homepage, Writing index lives at /writing.
+	const home = await request.get(`${ORIGIN}/writing`);
+	expect(home.status()).toBe(200);
+	const homeHtml = await home.text();
+	expect(homeHtml).toContain('aria-label="Writing"');
+	expect(homeHtml).toContain("How I Work With a Personal AI Agent");
+	expect(homeHtml).toContain(`href="/writing/${ANCHOR_SLUG}"`);
+	expect(homeHtml).not.toContain(`href="/${ANCHOR_SLUG}"`);
+
+	const article = await request.get(`${ORIGIN}/writing/${ANCHOR_SLUG}`);
+	expect(article.status()).toBe(200);
+	const articleHtml = await article.text();
+	expect(articleHtml).toContain("Commissioning, Gates, and Postmortems");
+	// Back/wordmark links target /writing, never root.
+	expect(articleHtml).toContain('href="/writing"');
+	expect(articleHtml).not.toContain('href="/"');
+
+	// Forthcoming pieces have no page yet, even on previews.
+	const forthcoming = await request.get(
+		`${ORIGIN}/writing/guardrails-experiment`,
+		{ maxRedirects: 0 },
+	);
+	expect(forthcoming.status()).toBe(404);
 });

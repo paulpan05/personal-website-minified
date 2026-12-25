@@ -1,0 +1,109 @@
+@use 'tokens' as *;
+
+// Writing (writing.* hosts): draft-marked series index + article
+// outline pages. Same design system as study/cooking/etch — flat
+// bordered cards, pill-free prose column, palette/type only via
+// tokens. The page itself is the centered column (44rem content +
+// gutters), container-centered like .etch-page so no child margin
+// shorthand can pull content flush to the viewport edge.
+.writing-page {
+  width: min(100%, calc(44rem + 2 * #{$gutter}));
+  margin-inline: auto;
+  padding: $section-gap $gutter 3rem;
+  box-sizing: border-box;
+
+  a {
+    overflow-wrap: anywhere;
+  }
+
+  h2 {
+    margin: 2rem 0 0.75rem;
+  }
+}
+
+.writing-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+  }
+
+  p {
+    margin: 0.25rem 0;
+  }
+}
+
+.writing-eyebrow,
+.writing-meta {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+  letter-spacing: 0.02em;
+}
+
+.writing-eyebrow {
+  text-transform: uppercase;
+  margin-block: 0;
+}
+
+.writing-banner {
+  background-color: $amber-bg;
+  color: $amber;
+  border: 1px solid $amber;
+  border-radius: $radius-sm;
+  padding: 0.75rem 1rem;
+  font-family: $font-meta;
+  font-size: 0.875rem;
+}
+
+.writing-piece-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.writing-piece {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: $card-pad;
+
+  h3 {
+    margin: 0.25rem 0 0.5rem;
+  }
+
+  p {
+    margin: 0.25rem 0;
+  }
+}
+
+.writing-section {
+  ul {
+    margin: 0;
+    padding-left: 1.25rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  li {
+    max-width: 65ch;
+    overflow-wrap: anywhere;
+  }
+}
+
+.writing-note {
+  color: $dim;
+  margin-top: 2rem;
+}
+
+.writing-back {
+  font-family: $font-meta;
+  font-size: 0.875rem;
+  margin: 0 0 1rem;
+}

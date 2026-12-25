@@ -5,6 +5,8 @@ import {
   isCookingServingHost,
   isEtchServingHost,
   isStudyServingHost,
+  isWritingHost,
+  isWritingServingHost,
 } from './hosts'
 
 async function requestHost(): Promise<string> {
@@ -51,9 +53,25 @@ export function cookingApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isCookingServingHost)
 }
 
+/** 404 Writing pages on non-writing hosts (other apps unaffected). */
+export async function assertWritingHost(): Promise<void> {
+  if (!isWritingServingHost(await requestHost())) notFound()
+}
+
+/**
+ * 404 Writing article pages except on the writing subdomains
+ * themselves. Dev/preview hosts serve articles under
+ * /writing/<slug> instead, so /<slug> 404s there like everywhere
+ * else (main/study/cooking/etch included).
+ */
+export async function assertWritingArticleHost(): Promise<void> {
+  if (!isWritingHost(await requestHost())) notFound()
+}
+
 /**
  * 404 shared auth pages (/sign-in, /account, /privacy, …) except on
- * study/cooking serving hosts. Main hosts still 404.
+ * study/cooking/etch serving hosts. Main and writing hosts 404:
+ * Writing has no sign-in at all.
  */
 export async function assertAuthHost(): Promise<void> {
   if (!isAuthServingHost(await requestHost())) notFound()
