@@ -33,6 +33,7 @@ function isEtchRoute(pathname: string): boolean {
     'dsa',
     'leadership',
     'gpu',
+    'ai-engineering',
     'library',
     'recipes',
     'writing',

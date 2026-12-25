@@ -2,6 +2,7 @@ import { STUDY_SECTIONS, type StudySection } from '@/lib/study/sections'
 import type { ExerciseServer } from '@/lib/study/types'
 import { DSA_EXERCISES_SERVER } from '@/lib/dsa/exercises-server'
 import { GPU_EXERCISES_SERVER } from '@/lib/study/gpu/exercises-server'
+import { AI_EXERCISES_SERVER } from '@/lib/study/ai-engineering/exercises-server'
 
 /**
  * Server-only judge exercises per section (hidden tests + reference
@@ -14,6 +15,7 @@ export const EXERCISES_BY_SECTION: Record<StudySection, ExerciseServer[]> = {
   'system-design': [],
   dsa: DSA_EXERCISES_SERVER,
   leadership: [],
+  'ai-engineering': AI_EXERCISES_SERVER,
   gpu: GPU_EXERCISES_SERVER,
 }
 

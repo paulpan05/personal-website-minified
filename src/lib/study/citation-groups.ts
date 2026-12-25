@@ -23,6 +23,13 @@ import {
   GPU_PLATFORM_CARDS,
   GPU_PLATFORM_QUIZ,
 } from '@/lib/study/gpu/platform-assessment'
+import {
+  AI_EXERCISES,
+  CARDS as AI_CARDS,
+  PRACTICE as AI_PRACTICE,
+  QUIZ as AI_QUIZ,
+  UNITS as AI_UNITS,
+} from '@/lib/study/ai-engineering/content'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
@@ -74,6 +81,11 @@ export function citationGroups(): CitationGroup[] {
     { name: 'leadership cards', items: items('leadership', 'card', LEADERSHIP_CARDS) },
     { name: 'leadership quiz', items: items('leadership', 'quiz', LEADERSHIP_QUIZ) },
     { name: 'leadership prompts', items: items('leadership', 'prompt', LEADERSHIP_PRACTICE) },
+    { name: 'ai-engineering bullets', items: bullets('ai', AI_UNITS) },
+    { name: 'ai-engineering cards', items: items('ai', 'card', AI_CARDS) },
+    { name: 'ai-engineering quiz', items: items('ai', 'quiz', AI_QUIZ) },
+    { name: 'ai-engineering exercises', items: items('ai', 'exercise', AI_EXERCISES) },
+    { name: 'ai-engineering prompts', items: items('ai', 'prompt', AI_PRACTICE) },
     { name: 'gpu bullets', items: bullets('gpu', GPU_UNITS) },
     { name: 'gpu cards', items: items('gpu', 'card', GPU_CARDS) },
     { name: 'gpu quiz', items: items('gpu', 'quiz', GPU_QUIZ) },

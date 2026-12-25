@@ -198,6 +198,7 @@ test("study subdomains serve the hub natively at the root", async ({
 			["/dsa", "Data Structures"],
 			["/library", "Language Library"],
 			["/leadership", "Leadership Study"],
+			["/ai-engineering", "AI Engineering Study"],
 			["/gpu", "GPU Systems Study"],
 			["/gpu/platforms", "GPU Platforms"],
 		] as const) {
