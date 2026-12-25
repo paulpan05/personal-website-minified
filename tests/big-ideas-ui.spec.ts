@@ -99,6 +99,62 @@ test("clipping gate fails on known-bad mutations (break-the-fix)", async ({ page
 	expect((await clippingFailures(page)).length).toBeGreaterThan(0);
 });
 
+/**
+ * Left edges of every visible direct child of the Etch page column.
+ * At desktop widths all of them must share one edge: the column is
+ * centered as a container, so no child's own margin shorthand can
+ * pull it flush to the viewport edge (the Dec 24 quiz bug, where
+ * .etch-card-title / .etch-sources margin shorthands overrode the
+ * old `.etch-page > *` margin-inline centering). Invisible at phone
+ * widths, where the 40rem column is wider than the viewport.
+ */
+async function directChildLeftEdges(
+	page: Page,
+): Promise<Array<{ label: string; left: number }>> {
+	return page.evaluate(() => {
+		const main = document.querySelector("main.etch-page");
+		if (!main) return [];
+		return [...main.children]
+			.map((el) => {
+				const rect = el.getBoundingClientRect();
+				return {
+					label: `${el.tagName.toLowerCase()}.${el.className}`,
+					left: rect.left,
+					width: rect.width,
+					height: rect.height,
+				};
+			})
+			.filter((edge) => edge.width > 0 && edge.height > 0)
+			.map(({ label, left }) => ({ label, left }));
+	});
+}
+
+test("desktop: Etch column children share one left edge", async ({ page }) => {
+	await page.setViewportSize({ width: 1280, height: 900 });
+	const surfaces: Array<{ path: string; ready: string }> = [
+		// Quiz empty state: the exact surface from the owner screenshot
+		// (h1 + lesson list flush left, body centered).
+		{ path: "/quiz", ready: "text=Today’s questions" },
+		{ path: "/etch", ready: ".etch-header" },
+		{ path: `${LESSON_PATH}?card=1`, ready: ".etch-player" },
+	];
+	for (const { path, ready } of surfaces) {
+		await page.goto(path);
+		await expect(page.locator(ready)).toBeVisible();
+		const edges = await directChildLeftEdges(page);
+		expect(edges.length, `${path} direct children`).toBeGreaterThan(2);
+		const lefts = edges.map((edge) => edge.left);
+		const spread = Math.max(...lefts) - Math.min(...lefts);
+		expect(
+			spread,
+			`${path} left edges ${JSON.stringify(edges)}`,
+		).toBeLessThanOrEqual(2);
+		// And the shared edge is the centered column, not the viewport
+		// edge: (1280 - 40rem) / 2 = 320px at the default root size.
+		expect(Math.min(...lefts), `${path} column offset`).toBeGreaterThan(200);
+	}
+});
+
 test("signed-out walk: home, lesson, resume, daily quiz", async ({ page }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
 	await page.goto("/");

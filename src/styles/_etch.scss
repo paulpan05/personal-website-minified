@@ -5,13 +5,17 @@
 // palette/type only via tokens; diagram tones map to the same
 // semantic colors (accent primary, teal growth/trusted, amber
 // attention, red debt/error, dim comparison).
+// The page itself is the centered column (40rem content + gutters).
+// Centering children instead (`> * { margin-inline: auto }`) breaks
+// whenever a child class sets a `margin` shorthand later in the
+// cascade — equal specificity, shorthand resets margin-inline to 0
+// and that child goes flush to the viewport edge on desktop
+// (quiz h1/list, Dec 24). Container centering makes that class of
+// override impossible: children only ever lay out inside the column.
 .etch-page {
+  width: min(100%, calc(40rem + 2 * #{$gutter}));
+  margin-inline: auto;
   padding: $section-gap $gutter 3rem;
-
-  > * {
-    max-width: 40rem;
-    margin-inline: auto;
-  }
 
   a {
     overflow-wrap: anywhere;
@@ -79,7 +83,7 @@
 }
 
 .etch-topic {
-  margin: $section-gap auto 0.75rem;
+  margin: $section-gap 0 0.75rem;
 }
 
 .etch-lesson-grid {
@@ -135,7 +139,7 @@
   background-color: $surface2;
   border: 1px solid $border;
   overflow: hidden;
-  margin: 0.75rem auto 0.5rem;
+  margin: 0.75rem 0 0.5rem;
 
   span {
     display: block;
