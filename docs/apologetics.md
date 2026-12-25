@@ -9,8 +9,8 @@ Etch (`docs/etch.md`).
 
 Phase 0 (owner decision Dec 24, 2026, all recommended defaults):
 one unit — Track C, "The Resurrection: the empty tomb and the
-appearances" — end to end in preview, stopping for owner review
-before merge, custom domains, or further track generation. The
+appearances" — end to end; owner approved full rollout
+Dec 25, 2026. Further track generation is Phase 1, separate. The
 curriculum map covers ten tracks (A–J: foundations/method, God and
 worldview, Jesus and resurrection, Scripture, evil and suffering,
 science and faith, comparative religion with a fair-representation
@@ -118,22 +118,20 @@ would drop them.
 
 ## Rollout status
 
-Phase 0 preview only. Not merged, no custom domains added, no
-production migrations. Google project/consent/client and
-`APOLOGETICS_GOOGLE_*` Worker vars are **done** (Dec 24, 2026,
-above). Remaining rollout after owner review: merge, add
-`apologetics.paulpan.net` + `apologetics.panpaul.com` custom
-domains to the Worker, verify host isolation live and the live
-Google sign-in round-trip, add Apologetics to the main-site nav and
-footer on both apexes with domain pairing (paulpan.net →
-apologetics.paulpan.net, panpaul.com → apologetics.panpaul.com —
-Etch went live missing from main nav/footer and the owner caught
-it; do not repeat), check homepage/sitemap/other listings for
-consistency, add reciprocal footer cross-links from the other
-surfaces, and bump the privacy effective date if the copy change
-warrants it. Main-nav entry is rollout-only: Phase 0 preview does
-not add it, since the surface is not live yet.
+Owner approved full rollout Dec 25, 2026 ("Full rollout: merge,
+domains, nav, verify live"): merged to main, `apologetics.paulpan.net`
++ `apologetics.panpaul.com` custom domains added to the Worker via
+Cloudflare API, Apologetics added to main-site nav/footer on both
+apexes with domain pairing (paulpan.net → apologetics.paulpan.net,
+panpaul.com → apologetics.panpaul.com; Etch went live missing from
+main nav/footer — not repeated), homepage has no other section
+listing, sitemap stays homepage-only while Apologetics is noindex,
+privacy effective date bumped to Dec 25, 2026 (copy already covered
+apologetics progress/auth). Google project/consent/client and
+`APOLOGETICS_GOOGLE_*` Worker vars were done Dec 24, 2026 (above);
+the live Google sign-in round-trip still needs the owner's own
+sign-in to confirm. Phase 1 tracks remain a separate decision.
 
 Remember Workers Builds branch previews share production D1:
 signed-in writes from a preview hit production progress data. Do
-not sign in and write on the preview.
+not sign in and write on a preview.

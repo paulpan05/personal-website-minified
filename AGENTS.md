@@ -260,8 +260,11 @@ Workers via OpenNext. Canonical origin:
   books by chapter; trade/popular kinds labeled, popular never sole
   support) and coverage-derived assessment. Shared auth serves on
   apologetics hosts; Google SSO uses its own Google Cloud project
-  per surface (`APOLOGETICS_GOOGLE_*`, inert until console setup —
-  never add apologetics URIs to the Study client); email/password
-  interim. Phase 0 (Resurrection unit) preview only as of Dec 24,
-  2026 — not merged, no custom domains yet. Full detail:
-  `docs/apologetics.md`.
+  per surface (`APOLOGETICS_GOOGLE_*` — client ID plain var in
+  `wrangler.jsonc`, secret dashboard-only; project
+  `apologetics-518804` done Dec 24, 2026; never add apologetics
+  URIs to the Study client). Owner approved full rollout
+  Dec 25, 2026: merged, apologetics.* custom domains added,
+  Apologetics in main-site nav/footer (domain-paired), noindex,
+  one Resurrection unit live; Phase 1 tracks separate. Full
+  detail: `docs/apologetics.md`.

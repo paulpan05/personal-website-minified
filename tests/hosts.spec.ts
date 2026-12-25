@@ -265,6 +265,28 @@ test("main-site nav and footer link Writing paired to the serving domain", async
 	}
 });
 
+test("main-site nav and footer link Apologetics paired to the serving domain", async ({
+	request,
+}) => {
+	for (const [host, apologeticsHref] of [
+		["paulpan.net", "https://apologetics.paulpan.net"],
+		["panpaul.com", "https://apologetics.panpaul.com"],
+	] as const) {
+		const home = await (
+			await request.get(`${ORIGIN}/`, { headers: { host } })
+		).text();
+		// Nav + footer both carry the Apologetics tab, paired to this domain.
+		const links = home.split(`href="${apologeticsHref}"`).length - 1;
+		expect(links, host).toBeGreaterThanOrEqual(2);
+		expect(home, host).toContain(">Apologetics<");
+		const other =
+			apologeticsHref === "https://apologetics.paulpan.net"
+				? "https://apologetics.panpaul.com"
+				: "https://apologetics.paulpan.net";
+		expect(home, host).not.toContain(`href="${other}"`);
+	}
+});
+
 test("main hosts 404 study paths, homepage unaffected", async ({
 	request,
 }) => {

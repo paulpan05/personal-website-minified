@@ -730,6 +730,7 @@ export default function SiteChrome({
           cookingHref={mainSite.cookingHref}
           etchHref={mainSite.etchHref}
           writingHref={mainSite.writingHref}
+          apologeticsHref={mainSite.apologeticsHref}
         />
       )}
       {children}
@@ -753,6 +754,7 @@ export default function SiteChrome({
           cookingHref={mainSite.cookingHref}
           etchHref={mainSite.etchHref}
           writingHref={mainSite.writingHref}
+          apologeticsHref={mainSite.apologeticsHref}
         />
       )}
     </>
