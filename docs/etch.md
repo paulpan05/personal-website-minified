@@ -33,7 +33,11 @@ truth for main/study/cooking/etch pairing), host-guarded routes
 all Etch routes; etch hosts 404 study/cooking routes and APIs.
 Localhost/Workers previews serve every app (route decides chrome),
 so `/finance/compounding` and `/quiz` work on a branch preview even
-though its root `/` is the personal homepage.
+though its root `/` is the personal homepage. Etch home is at
+`/etch` on those hosts only (404 on every real host, etch included,
+where home is `/`), and all Etch home/back links are host-aware
+(`etchHomeHref` in `src/lib/study/hosts.ts`) so preview navigation
+never lands on the homepage.
 
 Content is public and `noindex`, absent from the sitemap. Sign-in is
 only to save/sync progress. Progress reuses the section-keyed state

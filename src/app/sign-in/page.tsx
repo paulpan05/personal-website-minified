@@ -6,7 +6,7 @@ import { SignInForm } from '@/components/Study/AuthForms'
 import { getAuthEnv, googleSsoEnabled } from '@/lib/study/auth'
 import { authAppName, authSurface, safeNextPath } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { isCookingHost, isEtchHost } from '@/lib/study/hosts'
+import { etchHomeHref, isCookingHost, isEtchHost } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -44,7 +44,7 @@ export default async function Page({
               : 'Sign in to save and sync your progress. Studying itself needs no account.'}
         </p>
       }
-      backHref="/"
+      backHref={surface === 'etch' ? etchHomeHref(host) : '/'}
       backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
       mergePrompt={!cooking}
     >

@@ -127,7 +127,8 @@ export function parentSiteForStudyHost(host: string): ParentSite {
 
 /** Local dev / Workers preview aliases serve every app (fail-closed
  * server-side where persistence is involved). */
-function isDevServingHost(h: string): boolean {
+export function isDevServingHost(host: string): boolean {
+	const h = bareHost(host);
 	return h === "localhost" || h === "127.0.0.1" || h.endsWith(".workers.dev");
 }
 
@@ -180,4 +181,21 @@ export function surfaceForHost(
 	if (isEtchHost(host)) return "etch";
 	if (isStudyHost(host)) return "study";
 	return null;
+}
+
+/**
+ * Etch home route on dev/preview hosts, where `/` is the personal
+ * homepage. Real hosts never serve it: etch hosts have home at `/`,
+ * main/study/cooking 404 it like every other Etch route.
+ */
+export const ETCH_PREVIEW_HOME_ROUTE = "/etch";
+
+/**
+ * Where Etch home links point for a request host: `/` on etch
+ * hosts, the preview home route on localhost/Workers previews.
+ * Etch pages only serve on those two host classes, so no other
+ * case reaches a rendered link.
+ */
+export function etchHomeHref(host: string): string {
+	return isEtchHost(host) ? "/" : ETCH_PREVIEW_HOME_ROUTE;
 }

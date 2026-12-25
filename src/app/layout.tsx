@@ -11,6 +11,7 @@ import { IBM_Plex_Mono, Sora } from 'next/font/google'
 import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
+  etchHomeHref,
   isCookingHost,
   isEtchHost,
   isStudyHost,
@@ -138,6 +139,7 @@ export default async function RootLayout({
           studyHost={isStudyHost(host)}
           cookingHost={isCookingHost(host)}
           etchHost={isEtchHost(host)}
+          etchHomeHref={etchHomeHref(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
         >

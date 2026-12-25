@@ -3,7 +3,9 @@ import { Suspense } from 'react'
 import { notFound } from 'next/navigation'
 import { EtchLesson } from '@/components/Etch/EtchApp'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
+import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
+import { etchHomeHref } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -44,7 +46,10 @@ export default async function Page({
   if (!lesson) notFound()
   return (
     <Suspense fallback={<p>Loading…</p>}>
-      <EtchLesson lesson={lesson} />
+      <EtchLesson
+        lesson={lesson}
+        homeHref={etchHomeHref((await headers()).get('host') ?? '')}
+      />
     </Suspense>
   )
 }

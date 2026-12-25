@@ -19,6 +19,7 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
   const twoSegment = next?.match(/^\/([a-z0-9-]+)\/[a-z0-9-]+$/)
   if (
     next === '/quiz' ||
+    next === '/etch' ||
     (twoSegment &&
       !['system-design', 'dsa', 'leadership', 'gpu', 'library', 'recipes'].includes(
         twoSegment[1],

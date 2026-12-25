@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { EtchQuiz } from '@/components/Etch/EtchApp'
+import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
+import { etchHomeHref } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -16,7 +18,7 @@ export default async function Page() {
   await assertEtchHost()
   return (
     <Suspense fallback={<p>Loading…</p>}>
-      <EtchQuiz />
+      <EtchQuiz homeHref={etchHomeHref((await headers()).get('host') ?? '')} />
     </Suspense>
   )
 }

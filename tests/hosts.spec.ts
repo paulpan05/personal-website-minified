@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 import {
 	cookingHostForMainHost,
+	etchHomeHref,
 	etchHostForMainHost,
 	isAuthServingHost,
 	isCookingHost,
@@ -69,6 +70,15 @@ test("host mapping", () => {
 		href: "https://panpaul.com",
 	});
 	expect(mainSiteForHost("etch.panpaul.com").domain).toBe("panpaul.com");
+	// Etch home links: root on etch hosts, /etch on dev/preview
+	// hosts where root is the personal homepage.
+	expect(etchHomeHref("etch.paulpan.net")).toBe("/");
+	expect(etchHomeHref("etch.panpaul.com")).toBe("/");
+	expect(etchHomeHref("localhost:3100")).toBe("/etch");
+	expect(etchHomeHref("127.0.0.1:3100")).toBe("/etch");
+	expect(etchHomeHref("85592c03-personal-website.pau.workers.dev")).toBe(
+		"/etch",
+	);
 	// Cooking host pairing mirrors study.
 	expect(cookingHostForMainHost("paulpan.net")).toBe("cooking.paulpan.net");
 	expect(cookingHostForMainHost("panpaul.com")).toBe("cooking.panpaul.com");
@@ -253,6 +263,7 @@ test("etch subdomains serve Etch at the root, 404 other apps", async ({
 			"/gpu",
 			"/recipes",
 			"/big-ideas",
+			"/etch",
 			"/api/recipes",
 			"/api/lecture/dsa/complexity-amortized/deep.vtt",
 		]) {
@@ -285,7 +296,7 @@ test("main, study, and cooking hosts 404 Etch routes", async ({ request }) => {
 		"cooking.paulpan.net",
 		"cooking.panpaul.com",
 	]) {
-		for (const route of ["/finance/compounding", "/quiz", "/big-ideas"]) {
+		for (const route of ["/finance/compounding", "/quiz", "/big-ideas", "/etch"]) {
 			const res = await request.get(`${ORIGIN}${route}`, {
 				headers: { host },
 				maxRedirects: 0,
@@ -298,4 +309,35 @@ test("main, study, and cooking hosts 404 Etch routes", async ({ request }) => {
 		headers: { host: "study.paulpan.net" },
 	});
 	expect(res.status()).toBe(404);
+});
+
+test("preview hosts serve Etch home at /etch with host-aware back links", async ({
+	request,
+}) => {
+	// Default request host is 127.0.0.1 (dev/preview class): root is
+	// the personal homepage, Etch home lives at /etch.
+	const home = await request.get(`${ORIGIN}/etch`);
+	expect(home.status()).toBe(200);
+	const homeHtml = await home.text();
+	expect(homeHtml).toContain('aria-label="Etch"');
+	expect(homeHtml).toContain("<title>Etch</title>");
+	expect(homeHtml).toContain("Visual microlearning");
+	// Lesson + quiz back/wordmark links target /etch, never root.
+	for (const route of ["/finance/compounding", "/quiz"]) {
+		const res = await request.get(`${ORIGIN}${route}`);
+		expect(res.status(), route).toBe(200);
+		const html = await res.text();
+		expect(html, route).toContain('href="/etch"');
+		expect(html, route).not.toContain('href="/"');
+	}
+	// On etch hosts the same links target root.
+	for (const route of ["/finance/compounding", "/quiz"]) {
+		const res = await request.get(`${ORIGIN}${route}`, {
+			headers: { host: "etch.paulpan.net" },
+		});
+		expect(res.status(), route).toBe(200);
+		const html = await res.text();
+		expect(html, route).toContain('href="/"');
+		expect(html, route).not.toContain('href="/etch"');
+	}
 });

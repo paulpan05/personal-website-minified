@@ -25,7 +25,7 @@ function isCookingRoute(pathname: string): boolean {
  * on localhost/previews.
  */
 function isEtchRoute(pathname: string): boolean {
-  if (pathname === '/quiz') return true
+  if (pathname === '/quiz' || pathname === '/etch') return true
   const match = pathname.match(/^\/([a-z0-9-]+)\/[a-z0-9-]+$/)
   if (!match) return false
   return ![
@@ -345,7 +345,13 @@ function CookingFooter({ parentSite }: { parentSite: ParentSite }) {
   )
 }
 
-function EtchNav({ parentSite }: { parentSite: ParentSite }) {
+function EtchNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
   const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
   const [menuPathname, setMenuPathname] = useState(pathname)
@@ -353,7 +359,7 @@ function EtchNav({ parentSite }: { parentSite: ParentSite }) {
     setMenuPathname(pathname)
     setMenuOpen(false)
   }
-  const homeActive = pathname === '/'
+  const homeActive = pathname === homeHref
   const quizActive = pathname === '/quiz'
   return (
     <nav
@@ -366,7 +372,7 @@ function EtchNav({ parentSite }: { parentSite: ParentSite }) {
       }}
     >
       <Link
-        href="/"
+        href={homeHref}
         className={`site-wordmark${homeActive ? ' active' : ''}`}
         aria-current={homeActive ? 'page' : undefined}
       >
@@ -378,7 +384,7 @@ function EtchNav({ parentSite }: { parentSite: ParentSite }) {
         onClick={() => setMenuOpen(false)}
       >
         <Link
-          href="/"
+          href={homeHref}
           aria-current={homeActive ? 'page' : undefined}
           className={[homeActive ? 'active' : '', 'collapsible']
             .join(' ')
@@ -413,14 +419,20 @@ function EtchNav({ parentSite }: { parentSite: ParentSite }) {
   )
 }
 
-function EtchFooter({ parentSite }: { parentSite: ParentSite }) {
+function EtchFooter({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
   return (
     <footer className="site-footer study-footer etch-footer">
-      <Link href="/" className="site-wordmark" aria-label="Etch home">
+      <Link href={homeHref} className="site-wordmark" aria-label="Etch home">
         Etch
       </Link>
       <nav className="site-links" aria-label="Etch footer">
-        <Link href="/">Lessons</Link>
+        <Link href={homeHref}>Lessons</Link>
         <Link href="/quiz">Daily quiz</Link>
         <Link href="/privacy">Privacy</Link>
         <a href={parentSite.href}>
@@ -445,6 +457,7 @@ export default function SiteChrome({
   studyHost,
   cookingHost,
   etchHost,
+  etchHomeHref,
   parentSite,
   mainSite,
   children,
@@ -452,6 +465,8 @@ export default function SiteChrome({
   studyHost: boolean
   cookingHost: boolean
   etchHost: boolean
+  /** Etch home for this host: `/` on etch hosts, `/etch` on previews. */
+  etchHomeHref: string
   parentSite: ParentSite
   mainSite: MainSite
   children: React.ReactNode
@@ -465,7 +480,7 @@ export default function SiteChrome({
       {cooking ? (
         <CookingNav parentSite={parentSite} />
       ) : etch ? (
-        <EtchNav parentSite={parentSite} />
+        <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
         <StudyNav parentSite={parentSite} />
       ) : (
@@ -475,7 +490,7 @@ export default function SiteChrome({
       {cooking ? (
         <CookingFooter parentSite={parentSite} />
       ) : etch ? (
-        <EtchFooter parentSite={parentSite} />
+        <EtchFooter parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
         <StudyFooter parentSite={parentSite} />
       ) : (

@@ -237,7 +237,14 @@ export function EtchHome() {
 
 /* ----------------------------- Lesson ------------------------------ */
 
-export function EtchLesson({ lesson }: { lesson: VisualLesson }) {
+export function EtchLesson({
+  lesson,
+  homeHref,
+}: {
+  lesson: VisualLesson
+  /** Etch home for this host: `/` on etch hosts, `/etch` on previews. */
+  homeHref: string
+}) {
   const { ctx, error } = useEtchState()
   const router = useRouter()
   const searchParams = useSearchParams()
@@ -354,7 +361,7 @@ export function EtchLesson({ lesson }: { lesson: VisualLesson }) {
   return (
     <main className="etch-page etch-lesson">
       <p>
-        <Link href="/" className="etch-back">
+        <Link href={homeHref} className="etch-back">
           ← Etch
         </Link>
       </p>
@@ -458,7 +465,7 @@ export function EtchLesson({ lesson }: { lesson: VisualLesson }) {
 
 /* ------------------------------ Quiz ------------------------------- */
 
-export function EtchQuiz() {
+export function EtchQuiz({ homeHref }: { homeHref: string }) {
   const { ctx, error } = useEtchState()
   const done = useMemo(() => completedIds(ctx?.state.topics), [ctx])
   const items = useMemo(
@@ -493,7 +500,7 @@ export function EtchQuiz() {
   return (
     <main className="etch-page etch-quiz">
       <p>
-        <Link href="/" className="etch-back">
+        <Link href={homeHref} className="etch-back">
           ← Etch
         </Link>
       </p>
@@ -530,7 +537,7 @@ export function EtchQuiz() {
               : 'Review the lesson cards behind the misses, then try again tomorrow.'}
           </p>
           <p>
-            <Link href="/" className="etch-button">
+            <Link href={homeHref} className="etch-button">
               Back to Etch home
             </Link>
           </p>
