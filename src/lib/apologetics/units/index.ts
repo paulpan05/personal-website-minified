@@ -1,6 +1,7 @@
 import type { ApologeticsUnit } from '@/lib/apologetics/types'
 import { TRACK_A_UNITS } from '@/lib/apologetics/units/track-a'
 import { TRACK_B_UNITS } from '@/lib/apologetics/units/track-b'
+import { TRACK_C_UNITS } from '@/lib/apologetics/units/track-c'
 
 /** Generated track units beyond the Phase 0 Resurrection unit. */
-export const TRACK_UNITS: ApologeticsUnit[] = [...TRACK_A_UNITS, ...TRACK_B_UNITS]
+export const TRACK_UNITS: ApologeticsUnit[] = [...TRACK_A_UNITS, ...TRACK_B_UNITS, ...TRACK_C_UNITS]
