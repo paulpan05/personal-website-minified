@@ -251,6 +251,26 @@ export const NAV_ENTRIES: NavEntry[] = [
 ]
 
 /**
+ * The single active nav entry for a pathname: the longest route
+ * that matches on a segment boundary (exact, or a prefix followed
+ * by `/`). Longest-match matters when one entry's route nests
+ * under another's (e.g. a platforms entry under its concepts
+ * section) — plain prefix matching would light both pills.
+ * Returns null outside every entry (hub, auth, unknown routes).
+ */
+export function activeNavEntry(pathname: string): NavEntry | null {
+  let best: NavEntry | null = null
+  for (const entry of NAV_ENTRIES) {
+    const matches =
+      pathname === entry.route || pathname.startsWith(`${entry.route}/`)
+    if (matches && (best === null || entry.route.length > best.route.length)) {
+      best = entry
+    }
+  }
+  return best
+}
+
+/**
  * Nav layout for many sections: a fixed-capacity set of primary
  * links (a bar-width budget, not a section count) plus the library
  * stay visible; every later registry section moves into a grouped
