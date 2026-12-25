@@ -33,7 +33,8 @@
  *                   --only gpu-platforms/atomics/webgpu
  *   --lectures-root content tree root
  *                   (default ~/workspace/lectures, containing
- *                   system-design/, dsa/, gpu/, library/,
+ *                   system-design/, dsa/, leadership/,
+ *                   ai-engineering/, gpu/, library/,
  *                   gpu-platforms/)
  *   --out           where generated sidecars are written before
  *                   upload (default: a temp directory)
@@ -55,7 +56,7 @@ import { homedir, tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 
 const LANGUAGES = ['cpp', 'java', 'python', 'go', 'javascript']
-const SECTIONS = ['system-design', 'dsa', 'leadership', 'gpu']
+const SECTIONS = ['system-design', 'dsa', 'leadership', 'ai-engineering', 'gpu']
 const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip', 'vulkan', 'directx', 'triton', 'opencl-sycl']
 const TIERS = ['short', 'deep']
 
