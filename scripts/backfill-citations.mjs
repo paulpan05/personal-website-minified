@@ -39,6 +39,7 @@ const dsa = await lib('dsa/content.ts')
 const rubrics = await lib('study/system-design/rubrics.ts')
 const library = await lib('study/library-assessment.ts')
 const libraryTables = await lib('study/library-tables.ts')
+const bigIdeas = await lib('big-ideas/content.ts')
 
 /* ------------------------------------------------------------------ */
 /* Registry construction                                               */
@@ -158,6 +159,12 @@ const ID_OVERRIDES = [
   [/^Signals \(OpenTelemetry/, 'opentelemetry-signals'],
   [/^LinkedHashMap \(Java/, 'oracle-linkedhashmap'],
   [/^HashMap source \(OpenJDK/, 'openjdk-hashmap-source'],
+  [/How does compound interest work/, 'cfpb-compound-interest'],
+  [/^What is compound interest\? \(Investor\.gov/, 'investor-gov-compound-interest'],
+  [/^Compound Interest Calculator \(Investor\.gov/, 'investor-gov-compound-calculator'],
+  [/Principles of Corporate Finance/, 'brealey-principles-corporate-finance'],
+  [/^Credit cards key terms/, 'cfpb-credit-card-key-terms'],
+  [/Federal Reserve Board FAQs/, 'federal-reserve-faqs'],
 ]
 
 const SHORT_LABELS = {
@@ -269,6 +276,7 @@ for (const p of sd.PRACTICE) allLinks.push(...p.sources)
 for (const r of rubrics.SYSTEM_DESIGN_RUBRICS) allLinks.push(...r.sources)
 for (const u of dsa.DSA_UNITS) allLinks.push(...u.sources)
 for (const e of dsa.DSA_EXERCISES) allLinks.push(...e.sources)
+for (const lesson of bigIdeas.BIG_IDEAS_LESSONS) allLinks.push(...lesson.sources)
 for (const link of allLinks) registerLink(link)
 
 /* Language Library official-doc sets (one registry entry per language;

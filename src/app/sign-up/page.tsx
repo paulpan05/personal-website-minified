@@ -6,7 +6,7 @@ import { SignUpForm } from '@/components/Study/AuthForms'
 import { getAuthEnv, googleSsoEnabled } from '@/lib/study/auth'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { isCookingHost } from '@/lib/study/hosts'
+import { isCookingHost, isEtchHost } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -33,13 +33,13 @@ export default async function Page() {
         </p>
       }
       backHref="/"
-      backLabel={cooking ? 'Cooking' : 'Study'}
+      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
       mergePrompt={!cooking}
     >
       <Suspense>
         <SignUpForm
           turnstileSiteKey={getAuthEnv().TURNSTILE_SITE_KEY ?? null}
-          googleEnabled={googleSsoEnabled() && !isCookingHost(host)}
+          googleEnabled={googleSsoEnabled() && !isCookingHost(host) && !isEtchHost(host)}
           surface={surface}
         />
       </Suspense>

@@ -11,9 +11,11 @@ export const COOKING_HOSTS = [
 	"cooking.paulpan.net",
 	"cooking.panpaul.com",
 ] as const;
+export const ETCH_HOSTS = ["etch.paulpan.net", "etch.panpaul.com"] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 export const CANONICAL_STUDY_ORIGIN = "https://study.paulpan.net";
 export const CANONICAL_COOKING_ORIGIN = "https://cooking.paulpan.net";
+export const CANONICAL_ETCH_ORIGIN = "https://etch.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -27,6 +29,16 @@ export function studyHostForMainHost(host: string): string | null {
 		return "study.paulpan.net";
 	if (h === "panpaul.com" || h === "www.panpaul.com")
 		return "study.panpaul.com";
+	return null;
+}
+
+/** Etch subdomain paired with a main host. */
+export function etchHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "etch.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "etch.panpaul.com";
 	return null;
 }
 
@@ -47,6 +59,8 @@ export interface MainSite {
 	studyHref: string;
 	/** Cooking origin paired with that domain. */
 	cookingHref: string;
+	/** Etch origin paired with that domain. */
+	etchHref: string;
 }
 
 /**
@@ -62,13 +76,15 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "panpaul.com" ||
 		h === "www.panpaul.com" ||
 		h === "study.panpaul.com" ||
-		h === "cooking.panpaul.com"
+		h === "cooking.panpaul.com" ||
+			h === "etch.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
 		domain,
 		studyHref: `https://study.${domain}`,
 		cookingHref: `https://cooking.${domain}`,
+		etchHref: `https://etch.${domain}`,
 	};
 }
 
@@ -78,6 +94,10 @@ export function isStudyHost(host: string): boolean {
 
 export function isCookingHost(host: string): boolean {
 	return (COOKING_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isEtchHost(host: string): boolean {
+	return (ETCH_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export interface ParentSite {
@@ -107,7 +127,8 @@ export function parentSiteForStudyHost(host: string): ParentSite {
 
 /** Local dev / Workers preview aliases serve every app (fail-closed
  * server-side where persistence is involved). */
-function isDevServingHost(h: string): boolean {
+export function isDevServingHost(host: string): boolean {
+	const h = bareHost(host);
 	return h === "localhost" || h === "127.0.0.1" || h.endsWith(".workers.dev");
 }
 
@@ -132,18 +153,49 @@ export function isCookingServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve Etch pages/APIs: the etch subdomains,
+ * plus local dev and Workers preview aliases. Main, study, and
+ * cooking hosts get 404. Code is inert until the etch custom
+ * domains are added to the Worker at rollout.
+ */
+export function isEtchServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isEtchHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve the shared auth surface (auth pages,
- * /account, /privacy, /api/auth): study and cooking subdomains,
- * plus local dev/previews. Main hosts get 404.
+ * /account, /privacy, /api/auth): study, cooking, and etch
+ * subdomains, plus local dev/previews. Main hosts get 404.
  */
 export function isAuthServingHost(host: string): boolean {
 	const h = bareHost(host);
-	return isStudyHost(h) || isCookingHost(h) || isDevServingHost(h);
+	return isStudyHost(h) || isCookingHost(h) || isEtchHost(h) || isDevServingHost(h);
 }
 
 /** Which app a host belongs to, for host-aware copy/metadata. */
-export function surfaceForHost(host: string): "study" | "cooking" | null {
+export function surfaceForHost(
+	host: string,
+): "study" | "cooking" | "etch" | null {
 	if (isCookingHost(host)) return "cooking";
+	if (isEtchHost(host)) return "etch";
 	if (isStudyHost(host)) return "study";
 	return null;
+}
+
+/**
+ * Etch home route on dev/preview hosts, where `/` is the personal
+ * homepage. Real hosts never serve it: etch hosts have home at `/`,
+ * main/study/cooking 404 it like every other Etch route.
+ */
+export const ETCH_PREVIEW_HOME_ROUTE = "/etch";
+
+/**
+ * Where Etch home links point for a request host: `/` on etch
+ * hosts, the preview home route on localhost/Workers previews.
+ * Etch pages only serve on those two host classes, so no other
+ * case reaches a rendered link.
+ */
+export function etchHomeHref(host: string): string {
+	return isEtchHost(host) ? "/" : ETCH_PREVIEW_HOME_ROUTE;
 }

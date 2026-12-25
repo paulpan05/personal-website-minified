@@ -17,13 +17,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function Page() {
   await assertAuthHost()
-  const cooking = (await authSurface()) === 'cooking'
+  const surface = await authSurface()
+  const cooking = surface === 'cooking'
   return (
     <StudyGate
       title="Privacy Policy"
       intro={<p>Effective December 23, 2026.</p>}
       backHref="/"
-      backLabel={cooking ? 'Cooking' : 'Study'}
+      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
       mergePrompt={!cooking}
     >
       <div className="study-privacy">
@@ -35,6 +36,13 @@ export default async function Page() {
               account. An account (shared with Study Hub) is only needed
               for the owner to add and edit recipes, and to save and sync
               study progress on Study Hub.
+            </p>
+          ) : surface === 'etch' ? (
+            <p>
+              Etch is a visual microlearning site. You can browse lessons
+              without an account. An account (shared with Study Hub) is
+              only needed to save and sync lesson progress, resume
+              position, and daily-quiz attempts.
             </p>
           ) : (
             <p>
@@ -101,7 +109,8 @@ export default async function Page() {
             When signed in, Study Hub stores the study data needed to sync
             your progress in a Cloudflare D1 database. This can include
             unit progress, notes, bookmarks, confidence ratings, flashcard
-            state, quiz attempts, practice sessions, settings, activity
+            state, quiz attempts (including Etch daily-quiz attempts and
+            lesson resume position), practice sessions, settings, activity
             dates, saved drafts, design-practice answers and rubric
             attempts, code submissions and judging results, and lecture or
             library viewing progress.

@@ -17,13 +17,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function Page() {
   await assertAuthHost()
-  const cooking = (await authSurface()) === 'cooking'
+  const surface = await authSurface()
+  const cooking = surface === 'cooking'
   return (
     <StudyGate
       title="Forgot password"
       intro={<p>We will email you a reset link.</p>}
       backHref="/"
-      backLabel={cooking ? 'Cooking' : 'Study'}
+      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
       mergePrompt={!cooking}
     >
       <Suspense>

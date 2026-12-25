@@ -2,7 +2,9 @@ import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
 import { AccountPanel } from '@/components/Study/AuthForms'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
+import { headers } from 'next/headers'
 import { assertAuthHost } from '@/lib/study/host-guard'
+import { etchHomeHref } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -16,6 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function Page() {
   await assertAuthHost()
   const surface = await authSurface()
+  const host = (await headers()).get('host') ?? ''
   const cooking = surface === 'cooking'
   return (
     <StudyGate
@@ -27,8 +30,8 @@ export default async function Page() {
             : 'Your account only saves and syncs progress.'}
         </p>
       }
-      backHref="/"
-      backLabel={cooking ? 'Cooking' : 'Study'}
+      backHref={surface === 'etch' ? etchHomeHref(host) : '/'}
+      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
       mergePrompt={!cooking}
     >
       <AccountPanel surface={surface} />

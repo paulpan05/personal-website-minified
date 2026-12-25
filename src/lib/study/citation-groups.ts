@@ -23,6 +23,7 @@ import {
   GPU_PLATFORM_CARDS,
   GPU_PLATFORM_QUIZ,
 } from '@/lib/study/gpu/platform-assessment'
+import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'
 
@@ -81,5 +82,17 @@ export function citationGroups(): CitationGroup[] {
     { name: 'gpu-platform quiz', items: items('gpu-platform', 'quiz', GPU_PLATFORM_QUIZ) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },
     { name: 'library quiz', items: items('library', 'quiz', LIBRARY_QUIZ) },
+    {
+      name: 'big-ideas cards',
+      items: BIG_IDEAS_LESSONS.flatMap((lesson) =>
+        items(`big-ideas ${lesson.id}`, 'card', lesson.cards),
+      ),
+    },
+    {
+      name: 'big-ideas quiz',
+      items: BIG_IDEAS_LESSONS.flatMap((lesson) =>
+        items(`big-ideas ${lesson.id}`, 'quiz', lesson.quiz),
+      ),
+    },
   ]
 }

@@ -181,7 +181,7 @@ export function SignInForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking'
+  surface?: 'study' | 'cooking' | 'etch'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -214,7 +214,7 @@ export function SignInForm({
       )
       return
     }
-    if (surface === 'study' && hasLocalProgress()) {
+    if (surface !== 'cooking' && hasLocalProgress()) {
       try {
         setNotice(await mergeLocalProgress())
       } catch {
@@ -264,7 +264,9 @@ export function SignInForm({
       <p className="study-unit-meta">
         {surface === 'cooking'
           ? 'No account needed to browse recipes — signing in only enables recipe editing for the owner.'
-          : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
+          : surface === 'etch'
+            ? 'No account needed for Etch lessons — signing in only saves and syncs your progress.'
+            : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
         <Link href="/privacy">Privacy Policy</Link>
       </p>
     </form>
@@ -278,7 +280,7 @@ export function SignUpForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking'
+  surface?: 'study' | 'cooking' | 'etch'
 }) {
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -310,7 +312,7 @@ export function SignUpForm({
       <div className="study-auth-form">
         <p className="study-callout" role="status">
           Check your inbox to verify your email, then sign in.
-          {surface === 'study'
+          {surface !== 'cooking'
             ? ' Progress you made signed out merges into your account at sign-in.'
             : ''}
         </p>
@@ -319,7 +321,9 @@ export function SignUpForm({
           <Link href="/">
             {surface === 'cooking'
               ? 'Keep browsing recipes signed out'
-              : 'Keep studying signed out'}
+              : surface === 'etch'
+                ? 'Keep learning signed out'
+                : 'Keep studying signed out'}
           </Link>
         </p>
       </div>
@@ -553,7 +557,7 @@ interface SessionUser {
 export function AccountPanel({
   surface = 'study',
 }: {
-  surface?: 'study' | 'cooking'
+  surface?: 'study' | 'cooking' | 'etch'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)
@@ -584,7 +588,9 @@ export function AccountPanel({
         <p className="study-callout">
           {surface === 'cooking'
             ? 'You are signed out. Browsing recipes works without an account; recipe editing is owner-only.'
-            : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
+            : surface === 'etch'
+              ? 'You are signed out. Etch lessons work without an account; progress is kept in this browser until you sign in.'
+              : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
         </p>
         <p className="study-unit-meta">
           <Link href="/sign-in">Sign in</Link> ·{' '}

@@ -11,7 +11,9 @@ import { IBM_Plex_Mono, Sora } from 'next/font/google'
 import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
+  etchHomeHref,
   isCookingHost,
+  isEtchHost,
   isStudyHost,
   mainSiteForHost,
   parentSiteForHost,
@@ -70,6 +72,23 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Cooking' },
     }
   }
+  if (isEtchHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: `https://${bare}/` },
+      title: 'Etch',
+      description: 'Visual microlearning: two-minute diagram-first lessons.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Etch',
+        description: 'Visual microlearning: two-minute diagram-first lessons.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Etch' },
+    }
+  }
   if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
@@ -119,6 +138,8 @@ export default async function RootLayout({
         <SiteChrome
           studyHost={isStudyHost(host)}
           cookingHost={isCookingHost(host)}
+          etchHost={isEtchHost(host)}
+          etchHomeHref={etchHomeHref(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
         >
