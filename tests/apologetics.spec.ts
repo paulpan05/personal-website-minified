@@ -3,6 +3,11 @@ import {
 	APOLOGETICS_TRACKS,
 	APOLOGETICS_UNITS,
 } from "../src/lib/apologetics/content";
+import {
+	CLAIM_STATUSES,
+	claimStatusCounts,
+	claimStatusErrors,
+} from "../src/lib/apologetics/claim-status";
 import { SOURCE_BY_ID } from "../src/lib/study/sources";
 import {
 	isAssessmentSection,
@@ -335,6 +340,60 @@ test("desktop: apologetics column children share one left edge", async ({
 		).toBeLessThanOrEqual(2);
 		expect(Math.min(...lefts), `${path} column offset`).toBeGreaterThan(50);
 	}
+});
+
+test("claim status: every bullet labeled, gate fails on known-bad", async ({
+	page,
+}) => {
+	// Real data passes; distribution is derived, all four labels used.
+	expect(claimStatusErrors(APOLOGETICS_UNITS)).toEqual([]);
+	const counts = claimStatusCounts(UNIT);
+	const bullets = UNIT.sections.reduce((n, s) => n + s.bullets.length, 0);
+	expect(
+		CLAIM_STATUSES.reduce((n, s) => n + counts[s], 0),
+	).toBe(bullets);
+	for (const status of CLAIM_STATUSES) {
+		expect(counts[status], status).toBeGreaterThan(0);
+	}
+	// Known-bad mutations: unlabeled and invalid-status bullets fail.
+	const unlabeled = [
+		{
+			id: "mutant",
+			sections: [{ id: "evidence", bullets: [{ claimIds: ["C99"] }] }],
+		},
+	];
+	expect(claimStatusErrors(unlabeled)).toHaveLength(1);
+	const invalid = [
+		{
+			id: "mutant",
+			sections: [
+				{
+					id: "evidence",
+					bullets: [{ claimIds: ["C99"], status: "proven" }],
+				},
+			],
+		},
+	];
+	expect(claimStatusErrors(invalid)).toHaveLength(1);
+
+	// UI: legend explains all four; every bullet shows its badge,
+	// per-label badge counts in the reading match the data.
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(UNIT_PATH);
+	await expect(page.locator(".apologetics-legend")).toBeVisible();
+	for (const status of CLAIM_STATUSES) {
+		await expect(
+			page.locator(`.apologetics-legend .apologetics-badge-${status}`),
+		).toHaveText(status);
+		await expect(
+			page.locator(
+				`.apologetics-bullets .apologetics-badge-${status}`,
+			),
+		).toHaveCount(counts[status]);
+	}
+	await expect(page.locator(".apologetics-bullets .apologetics-badge")).toHaveCount(
+		bullets,
+	);
 });
 
 test("signed-out walk: home, unit, cards, quiz, practice, back", async ({

@@ -25,8 +25,9 @@ Reformed distinctives labeled. Reading-first; lectures later.
   unit entry with completion state.
 - **Unit** (`/apologetics/<unit>`): objection steelmanned → biblical
   case → evidence → honest limits → how to say it to a person.
-  Contested claims carry a visible badge and keep the disagreement
-  in the text. Go-deeper reading in recommended order, trade/popular
+  Every bullet carries a claim-status badge (below) with a legend
+  in the unit header; contested claims keep the disagreement in
+  the text. Go-deeper reading in recommended order, trade/popular
   sources labeled.
 - **Flashcards** (`/apologetics/<unit>/cards`), **quiz**
   (`/apologetics/<unit>/quiz`), **practice**
@@ -115,6 +116,45 @@ Warning: apologetics (and Etch) registry entries in
 `src/lib/study/sources.ts` are hand-appended; rerunning
 `scripts/backfill-citations.mjs` regenerates the registry and
 would drop them.
+
+### Claim-status labels (owner decision Dec 25, 2026)
+
+"Contested" alone left non-contested bullets unlabeled — ambiguous
+between settled and merely unflagged. Every bullet now carries a
+required `status` (`src/lib/apologetics/claim-status.ts`, enforced
+by `npm run citations` and `tests/apologetics.spec.ts`, incl. a
+known-bad mutation test): **settled** (granted across the spectrum
+incl. skeptics, or plain textual fact), **majority** (majority
+scholarly position, real minority), **contested** (serious
+disagreement, both sides in the text), **framing** (not a factual
+claim: objection stated, method, practice guidance). Grading rule:
+grade the headline claim; stated caveats don't downgrade unless
+the headline itself is disputed; a majority existing only inside
+one author's survey (Habermas on the empty tomb) is contested,
+not majority. Biblical statements are settled only as textual
+facts; historicity is graded on scholarship.
+
+Resurrection unit classification (73 bullets, audited against the
+content checklist + independent review Dec 25, 2026; counts
+derived in UI, recorded here as the audit trail):
+
+- settled (13): C06, C07, C08, C09, C13, C14 (biblical textual
+  facts), C18 (early proclamation, not late legend), C20
+  (crucifixion death — skeptics grant), C29 (Yehohanan tomb
+  burial possible), C34 (Mark 16:8 textual), C39 (appearance
+  experiences/belief granted), C66 (no autograph/tomb
+  archaeology/opponent archive), C68 (scholars do disagree).
+- majority (14): C10, C12, C15+C16, C17, C21, C22, C23+C53, C38,
+  C44, C45, C54, C61, C65, C69.
+- contested (33): C02, C03, C11, C19, C24+C25, C26, C27, C28,
+  C30, C31, C32, C33, C35, C36, C37, C40, C41, C42, C43, C46,
+  C47, C48, C49, C50, C51, C52, C55, C57, C59, C60, C62, C64,
+  C67. (C32 women-witnesses argument and C57 resurrection
+  hypothesis were previously unlabeled; now flagged.)
+- framing (13): C01, C04, C05, C56, C58, C63, C70, C71,
+  C72–C76. Framing bullets may embed graded sub-claims (spoken
+  scripts, method definitions); those carry their own labels
+  where taught as evidence.
 
 ## Rollout status
 

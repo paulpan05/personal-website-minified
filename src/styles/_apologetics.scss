@@ -131,6 +131,51 @@
   vertical-align: middle;
 }
 
+// Claim-status variants: the text label carries the meaning, color
+// only reinforces. Settled = filled, majority = tinted, contested =
+// amber warning, framing = dashed/quiet (not a factual claim).
+.apologetics-badge-settled {
+  color: $on-accent;
+  background-color: $accent;
+  border-color: $accent;
+}
+
+.apologetics-badge-majority {
+  color: $accent;
+  background-color: $surface2;
+  border-color: $accent;
+}
+
+.apologetics-badge-contested {
+  color: $amber;
+  background-color: $amber-bg;
+  border-color: $amber;
+}
+
+.apologetics-badge-framing {
+  color: $dim;
+  background-color: $surface;
+  border-color: $dim;
+  border-style: dashed;
+}
+
+.apologetics-legend {
+  margin: 0.75rem 0;
+
+  ul {
+    margin: 0.25rem 0;
+    padding-left: 1.25rem;
+  }
+
+  li {
+    margin-bottom: 0.25rem;
+  }
+
+  .apologetics-badge {
+    margin-left: 0;
+  }
+}
+
 .apologetics-sources {
   margin: 0;
   padding-left: 1.25rem;
