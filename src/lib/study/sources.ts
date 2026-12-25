@@ -423,6 +423,27 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "sep-mill-moral-political", title: "David Brink, \u201cMill\u2019s Moral and Political Philosophy,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP Mill moral/political", url: "https://plato.stanford.edu/entries/mill-moral-political/", kind: "university" },
   { id: "mill-on-liberty-gutenberg", title: "John Stuart Mill, On Liberty (1859) (Project Gutenberg eBook #34901)", shortLabel: "Mill, On Liberty (Gutenberg)", url: "https://www.gutenberg.org/ebooks/34901", kind: "primary-text" },
   { id: "sep-original-position", title: "Samuel Freeman, \u201cOriginal Position,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP original position", url: "https://plato.stanford.edu/entries/original-position/", kind: "university" },
+  // Etch Psychology track (Dec 25, 2026), hand-appended like
+  // the Etch Finance/Philosophy entries above. Same backfill
+  // hazard: rerunning scripts/backfill-citations.mjs would drop
+  // these — re-append after any backfill run. Original papers
+  // and replication reports verified live Dec 25, 2026 (DOIs,
+  // abstracts, headline figures) before card copy was written.
+  { id: "tversky-kahneman-1974", title: "Amos Tversky & Daniel Kahneman, “Judgment under Uncertainty: Heuristics and Biases,” Science 185(4157), 1974, pp. 1124–1131", shortLabel: "Tversky & Kahneman 1974", url: "https://doi.org/10.1126/science.185.4157.1124", kind: "paper" },
+  { id: "tversky-kahneman-availability-1973", title: "Amos Tversky & Daniel Kahneman, “Availability: A Heuristic for Judging Frequency and Probability,” Cognitive Psychology 5(2), 1973, pp. 207–232", shortLabel: "Tversky & Kahneman 1973 (availability)", url: "https://doi.org/10.1016/0010-0285(73)90033-9", kind: "paper" },
+  { id: "kahneman-tversky-prediction-1973", title: "Daniel Kahneman & Amos Tversky, “On the Psychology of Prediction,” Psychological Review 80(4), 1973, pp. 237–251", shortLabel: "Kahneman & Tversky 1973", url: "https://doi.org/10.1037/h0034747", kind: "paper" },
+  { id: "wason-1960", title: "Peter C. Wason, “On the Failure to Eliminate Hypotheses in a Conceptual Task,” Quarterly Journal of Experimental Psychology 12(3), 1960, pp. 129–140", shortLabel: "Wason 1960", url: "https://doi.org/10.1080/17470216008416717", kind: "paper" },
+  { id: "nickerson-1998", title: "Raymond S. Nickerson, “Confirmation Bias: A Ubiquitous Phenomenon in Many Guises,” Review of General Psychology 2(2), 1998, pp. 175–220", shortLabel: "Nickerson 1998", url: "https://doi.org/10.1037/1089-2680.2.2.175", kind: "paper" },
+  { id: "hart-selective-exposure-2009", title: "William Hart et al., “Feeling Validated Versus Being Correct: A Meta-Analysis of Selective Exposure to Information,” Psychological Bulletin 135(4), 2009, pp. 555–588", shortLabel: "Hart et al. 2009", url: "https://doi.org/10.1037/a0015701", kind: "paper" },
+  { id: "kahneman-tversky-prospect-1979", title: "Daniel Kahneman & Amos Tversky, “Prospect Theory: An Analysis of Decision under Risk,” Econometrica 47(2), 1979, pp. 263–291", shortLabel: "Kahneman & Tversky 1979", url: "https://doi.org/10.2307/1914185", kind: "paper" },
+  { id: "tversky-kahneman-framing-1981", title: "Amos Tversky & Daniel Kahneman, “The Framing of Decisions and the Psychology of Choice,” Science 211(4481), 1981, pp. 453–458", shortLabel: "Tversky & Kahneman 1981", url: "https://doi.org/10.1126/science.7455683", kind: "paper" },
+  { id: "moore-healy-2008", title: "Don A. Moore & Paul J. Healy, “The Trouble with Overconfidence,” Psychological Review 115(2), 2008, pp. 502–517", shortLabel: "Moore & Healy 2008", url: "https://doi.org/10.1037/0033-295X.115.2.502", kind: "paper" },
+  { id: "galton-1886", title: "Francis Galton, “Regression towards Mediocrity in Hereditary Stature,” Journal of the Anthropological Institute 15, 1886, pp. 246–263", shortLabel: "Galton 1886", url: "https://doi.org/10.2307/2841583", kind: "paper" },
+  { id: "bargh-chen-burrows-1996", title: "John A. Bargh, Mark Chen & Lara Burrows, “Automaticity of Social Behavior: Direct Effects of Trait Construct and Stereotype Activation on Action,” Journal of Personality and Social Psychology 71(2), 1996, pp. 230–244", shortLabel: "Bargh et al. 1996", url: "https://doi.org/10.1037/0022-3514.71.2.230", kind: "paper" },
+  { id: "doyen-2012", title: "Stéphane Doyen et al., “Behavioral Priming: It's All in the Mind, but Whose Mind?” PLoS ONE 7(1), 2012, e29081", shortLabel: "Doyen et al. 2012", url: "https://doi.org/10.1371/journal.pone.0029081", kind: "paper" },
+  { id: "open-science-collaboration-2015", title: "Open Science Collaboration, “Estimating the Reproducibility of Psychological Science,” Science 349(6251), 2015, aac4716", shortLabel: "Open Science Collaboration 2015", url: "https://doi.org/10.1126/science.aac4716", kind: "paper" },
+  { id: "hagger-ego-depletion-2016", title: "Martin S. Hagger et al., “A Multilab Preregistered Replication of the Ego-Depletion Effect,” Perspectives on Psychological Science 11(4), 2016, pp. 546–573", shortLabel: "Hagger et al. 2016", url: "https://doi.org/10.1177/1745691616652873", kind: "paper" },
+  { id: "klein-many-labs-2014", title: "Richard A. Klein et al., “Investigating Variation in Replicability: A ‘Many Labs’ Replication Project,” Social Psychology 45(3), 2014, pp. 142–152", shortLabel: "Klein et al. 2014 (Many Labs)", url: "https://doi.org/10.1027/1864-9335/a000178", kind: "paper" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(

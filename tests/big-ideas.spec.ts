@@ -135,6 +135,33 @@ test("finance track figures re-derive from stated assumptions", () => {
 	expect(90000 - 0.6 * 130000).toBe(12000);
 });
 
+test("psychology track figures re-derive from reported values", () => {
+	// Anchoring: median gap between wheel groups.
+	expect(0.45 - 0.25).toBeCloseTo(0.2, 10);
+	// Availability: 105 of 152 judged first position more probable.
+	expect(105 / 152).toBeCloseTo(0.6908, 4);
+	expect(105 + 47).toBe(152);
+	// Base rates: Bayesian odds ratio across 70/30 vs 30/70 pools.
+	expect((70 / 30) / (30 / 70)).toBeCloseTo(5.44, 2);
+	// Wason outcomes sum to the sample.
+	expect(6 + 13 + 9 + 1).toBe(29);
+	// Framing: certain-choice share swings 72% -> 22% across frames.
+	expect(0.72 - 0.22).toBeCloseTo(0.5, 10);
+	expect(0.72 + 0.28).toBeCloseTo(1, 10);
+	expect(0.22 + 0.78).toBeCloseTo(1, 10);
+	// Certain program decomposition: 200 saved + 400 lost = 600.
+	expect(200 + 400).toBe(600);
+	// Overconfidence: observed miss rate vs calibrated expectation.
+	expect(0.3 / 0.02).toBeCloseTo(15, 10);
+	// Regression: Galton two-thirds ratio; r-shrinkage prediction.
+	expect(2 / 3).toBeCloseTo(0.6667, 4);
+	expect(0.5 * 2).toBe(1);
+	// Replication capstone: Many Labs outcomes sum to 13 effects;
+	// OSC significance drop is 61 points.
+	expect(10 + 1 + 2).toBe(13);
+	expect(0.97 - 0.36).toBeCloseTo(0.61, 10);
+});
+
 test("daily quiz draws only from completed lessons, deterministically", () => {
 	expect(dailyQuizItems(BIG_IDEAS_LESSONS, new Set(), "2026-12-25")).toEqual([]);
 	const done = new Set([COMPOUNDING_LESSON.id]);

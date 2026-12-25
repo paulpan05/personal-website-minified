@@ -18,6 +18,16 @@ import {
   PLATO_LESSON,
   RAWLS_LESSON,
 } from './philosophy'
+import {
+  ANCHORING_LESSON,
+  AVAILABILITY_LESSON,
+  CONFIRMATION_LESSON,
+  FRAMING_LESSON,
+  OVERCONFIDENCE_LESSON,
+  PRIMING_REPLICATION_LESSON,
+  REGRESSION_LESSON,
+  REPRESENTATIVENESS_LESSON,
+} from './psychology'
 import type { VisualLesson, VisualTrack } from './types'
 
 /**
@@ -33,9 +43,9 @@ import type { VisualLesson, VisualTrack } from './types'
  * tracks (progress keys); validateTracks enforces it.
  *
  * Planned tracks (owner, Dec 25, 2026: "we will build those
- * eventually anyway"): Philosophy added Dec 25, 2026; then
- * Psychology, History, Science. They are deliberately NOT
- * registered until
+ * eventually anyway"): Philosophy and Psychology added
+ * Dec 25, 2026; then History, Science. They are deliberately
+ * NOT registered until
  * their lessons exist — an empty track would render a dead
  * index page, and validateTracks rejects empty tracks.
  */
@@ -70,6 +80,22 @@ export const BIG_IDEAS_TRACKS: VisualTrack[] = [
       KANT_LESSON,
       MILL_LESSON,
       RAWLS_LESSON,
+    ],
+  },
+  {
+    id: 'psychology',
+    title: 'Psychology',
+    summary:
+      'Judgment and bias through the actual experiments — with each effect’s replication status stated, robust or fragile.',
+    lessons: [
+      ANCHORING_LESSON,
+      AVAILABILITY_LESSON,
+      REPRESENTATIVENESS_LESSON,
+      CONFIRMATION_LESSON,
+      FRAMING_LESSON,
+      OVERCONFIDENCE_LESSON,
+      REGRESSION_LESSON,
+      PRIMING_REPLICATION_LESSON,
     ],
   },
 ]
