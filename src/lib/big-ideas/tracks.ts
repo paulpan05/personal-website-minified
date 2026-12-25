@@ -38,6 +38,16 @@ import {
   SCIENTIFIC_REVOLUTION_LESSON,
   WORLD_WARS_LESSON,
 } from './history'
+import {
+  CENTRAL_DOGMA_LESSON,
+  CLIMATE_LESSON,
+  EVOLUTION_LESSON,
+  EXPERIMENTS_LESSON,
+  MEASUREMENT_LESSON,
+  PLATE_TECTONICS_LESSON,
+  QUANTUM_LESSON,
+  RELATIVITY_LESSON,
+} from './science'
 import type { VisualLesson, VisualTrack } from './types'
 
 /**
@@ -53,11 +63,11 @@ import type { VisualLesson, VisualTrack } from './types'
  * tracks (progress keys); validateTracks enforces it.
  *
  * Planned tracks (owner, Dec 25, 2026: "we will build those
- * eventually anyway"): Philosophy, Psychology, and History
- * added Dec 25, 2026; then Science. They are deliberately
- * NOT registered until
- * their lessons exist — an empty track would render a dead
- * index page, and validateTracks rejects empty tracks.
+ * eventually anyway"): Philosophy, Psychology, History, and
+ * Science all added Dec 25, 2026. Future tracks are
+ * deliberately NOT registered until their lessons exist —
+ * an empty track would render a dead index page, and
+ * validateTracks rejects empty tracks.
  */
 export const BIG_IDEAS_TRACKS: VisualTrack[] = [
   {
@@ -122,6 +132,22 @@ export const BIG_IDEAS_TRACKS: VisualTrack[] = [
       WORLD_WARS_LESSON,
       DECOLONIZATION_LESSON,
       COLD_WAR_LESSON,
+    ],
+  },
+  {
+    id: 'science',
+    title: 'Science',
+    summary:
+      'How we know: measurement and experiments first, then settled cores with honest frontiers — evolution to climate attribution.',
+    lessons: [
+      MEASUREMENT_LESSON,
+      EXPERIMENTS_LESSON,
+      EVOLUTION_LESSON,
+      CENTRAL_DOGMA_LESSON,
+      PLATE_TECTONICS_LESSON,
+      RELATIVITY_LESSON,
+      QUANTUM_LESSON,
+      CLIMATE_LESSON,
     ],
   },
 ]

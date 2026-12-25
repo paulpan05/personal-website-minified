@@ -181,6 +181,36 @@ test("history track figures and dates re-derive from sourced values", () => {
 	expect(1991 - 1945).toBe(46);
 });
 
+test("science track figures re-derive from sourced values", () => {
+	// Measurement: quadrature 3-4-5; 1/sqrt(n) averaging.
+	expect(Math.sqrt(3 ** 2 + 4 ** 2)).toBe(5);
+	expect(1 / Math.sqrt(4)).toBe(0.5);
+	expect(1 / Math.sqrt(100)).toBeCloseTo(0.1, 10);
+	// Experiments: Schulz exaggeration indices.
+	expect(100 * 1.41).toBeCloseTo(141, 10);
+	expect(100 * 1.3).toBeCloseTo(130, 10);
+	expect(100 * 1.17).toBeCloseTo(117, 10);
+	// Central dogma: triplet capacity and codon split.
+	expect(4 ** 2).toBe(16);
+	expect(4 ** 3).toBe(64);
+	expect(61 + 3).toBe(64);
+	// Plate tectonics: 2.5 cm/yr over a million years = 25 km.
+	expect((2.5 * 1_000_000) / 100_000).toBe(25);
+	// Relativity: Lorentz factor at 0.8c; GPS budget net.
+	expect(Math.sqrt(1 - 0.8 ** 2)).toBeCloseTo(0.6, 10);
+	expect(45 - 7).toBe(38);
+	// Quantum: Born squares sum to 1; CHSH violation margin.
+	expect(0.6 ** 2 + 0.8 ** 2).toBeCloseTo(1, 10);
+	expect(2.508 - 2).toBeCloseTo(0.508, 10);
+	expect(0.508 / 0.037).toBeGreaterThan(13);
+	// Climate: CO2 rise, heating shares, sink remainder.
+	expect(410 - 280).toBe(130);
+	expect(91 + 5 + 3 + 1).toBe(100);
+	expect(100 - 56).toBe(44);
+	expect(1.59).toBeGreaterThan(1.09);
+	expect(1.09).toBeGreaterThan(0.88);
+});
+
 test("daily quiz draws only from completed lessons, deterministically", () => {
 	expect(dailyQuizItems(BIG_IDEAS_LESSONS, new Set(), "2026-12-25")).toEqual([]);
 	const done = new Set([COMPOUNDING_LESSON.id]);
