@@ -60,16 +60,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Existence and nature of God',
     summary:
       'Cosmological, teleological, moral, and ontological arguments, each with its strongest objections.',
-    plannedTopics: [
-      'Cosmological arguments: Kalam, contingency, Thomistic',
-      'Teleological and fine-tuning arguments',
-      'The moral argument and the Euthyphro dilemma',
-      'The ontological argument',
-      'Consciousness and reason',
-      'Desire, beauty, and meaning (cumulative, not demonstrative)',
-      'Trinity and incarnation coherence',
-      'Divine attributes under pressure',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'E',
