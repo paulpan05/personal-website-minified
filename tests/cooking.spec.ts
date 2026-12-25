@@ -149,7 +149,8 @@ test("shared auth surface serves on cooking hosts, 404s on main", async ({
 		const html = await signIn.text();
 		expect(html, host).toContain("Sign in · Cooking");
 		expect(html, host).toContain("add and edit recipes");
-		// Google SSO is study-only until cooking redirect URIs exist.
+		// No COOKING_GOOGLE_* secrets in the test env: Google SSO
+		// stays inert on cooking hosts (per-surface credentials).
 		expect(html, host).not.toContain("Sign in with Google");
 		for (const route of [
 			"/sign-up",

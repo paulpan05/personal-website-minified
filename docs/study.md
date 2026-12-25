@@ -486,10 +486,18 @@ fail closed. Signing up
 with the same verified email claims the existing `study_users` row
 (owner id `owner`), preserving progress.
 
-Google SSO is a seam: the provider and the "Sign in with Google"
-button (sign-in/sign-up pages) activate only when BOTH
-`GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` Worker secrets are
-set, so deploys are safe before the OAuth client exists. The
+Google SSO is a seam, per-surface: each surface (Study Hub,
+Cooking, Etch) has its own Google Cloud project/consent name and
+credential pair — project/consent/client named for that surface
+only, serving only its hosts, renamed if scope expands —
+selected by request host
+(`src/lib/study/google-credentials.ts`) — study hosts use
+`GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET`, cooking hosts
+`COOKING_GOOGLE_*`, etch hosts `ETCH_GOOGLE_*`, never shared
+across surfaces. The provider and the "Sign in with Google"
+button (sign-in/sign-up pages) activate on a surface only when
+BOTH of that surface's Worker secrets are set, so deploys are
+safe before its OAuth client exists. The Study Hub
 Google OAuth client (Google Cloud Console, Web application) must
 allow exactly these authorized redirect URIs:
 `https://study.paulpan.net/api/auth/callback/google` and

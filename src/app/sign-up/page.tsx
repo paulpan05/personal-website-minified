@@ -3,10 +3,10 @@ import { headers } from 'next/headers'
 import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
 import { SignUpForm } from '@/components/Study/AuthForms'
-import { getAuthEnv, googleSsoEnabled } from '@/lib/study/auth'
+import { getAuthEnv } from '@/lib/study/auth'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
+import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { isCookingHost, isEtchHost } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -21,6 +21,7 @@ export default async function Page() {
   await assertAuthHost()
   const surface = await authSurface()
   const host = (await headers()).get('host') ?? ''
+  const env = getAuthEnv()
   const cooking = surface === 'cooking'
   return (
     <StudyGate
@@ -38,8 +39,8 @@ export default async function Page() {
     >
       <Suspense>
         <SignUpForm
-          turnstileSiteKey={getAuthEnv().TURNSTILE_SITE_KEY ?? null}
-          googleEnabled={googleSsoEnabled() && !isCookingHost(host) && !isEtchHost(host)}
+          turnstileSiteKey={env.TURNSTILE_SITE_KEY ?? null}
+          googleEnabled={googleCredentialsForHost(host, env) !== null}
           surface={surface}
         />
       </Suspense>

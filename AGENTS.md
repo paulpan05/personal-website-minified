@@ -194,10 +194,14 @@ Workers via OpenNext. Canonical origin:
   `0012`, seeded 麻婆豆腐); validation shared editor/API in
   `src/lib/cooking/recipes.ts`, server layer
   `src/lib/cooking/recipes-server.ts`. Shared auth pages/API serve
-  on study + cooking hosts (main 404); Google SSO stays study-only
-  until cooking redirect URIs are registered (button/provider off
-  on cooking). Custom domains are dashboard-managed like study —
-  add after deploy. Full detail + rollout: `docs/cooking.md`.
+  on study + cooking hosts (main 404); Google SSO is per-surface
+  (own Google Cloud project/consent name each, named for its
+  surface only; cooking hosts use only `COOKING_GOOGLE_*` — client
+  ID plain var in `wrangler.jsonc`, secret dashboard-only — inert
+  until both set; study `GOOGLE_*` never enables cooking).
+  Custom domains are
+  dashboard-managed like study — add after deploy. Full detail +
+  rollout: `docs/cooking.md`.
   Preview warning applies doubly: owner writes from a preview hit
   production recipes.
 
@@ -213,6 +217,9 @@ Workers via OpenNext. Canonical origin:
   `big-ideas`, study hosts 404 it). Lessons are typed data in
   `src/lib/big-ideas/` with per-card citations and coverage-derived
   quiz items; diagram figures computed in code, never hand-typed.
-  Shared auth serves on etch hosts; Google SSO off there until
-  redirect URIs are registered. Custom domains added Dec 24, 2026
+  Shared auth serves on etch hosts; Google SSO per-surface (etch
+  hosts use only `ETCH_GOOGLE_*` — client ID plain var in
+  `wrangler.jsonc`, secret dashboard-only — inert until both set;
+  `keep_vars` keeps dashboard vars across deploys).
+  Custom domains added Dec 24, 2026
   via Cloudflare API — Etch is live. Full detail: `docs/etch.md`.

@@ -3,7 +3,11 @@ import { betterAuth } from 'better-auth'
 import { captcha } from 'better-auth/plugins'
 import { Kysely } from 'kysely'
 import { D1Dialect } from 'kysely-d1'
-import { isCookingHost, isEtchHost, parentSiteForHost, surfaceForHost } from './hosts'
+import {
+  googleCredentialsForHost,
+  type GoogleCredentialsEnv,
+} from './google-credentials'
+import { parentSiteForHost, surfaceForHost } from './hosts'
 
 /**
  * Better Auth, self-hosted on the same D1 database as study progress
@@ -29,22 +33,42 @@ import { isCookingHost, isEtchHost, parentSiteForHost, surfaceForHost } from './
  *   auth subdomain keeps apex DMARC p=none monitoring untouched).
  * - Optional TURNSTILE_SECRET_KEY + TURNSTILE_SITE_KEY enable the
  *   captcha plugin on sign-up/sign-in/password-reset.
- * - Optional GOOGLE_CLIENT_ID + GOOGLE_CLIENT_SECRET (both) enable
- *   Google SSO; until both are set the provider and its button stay
- *   off, so deploys are safe before secrets exist. The Google OAuth
- *   client must allow exactly these redirect URIs (baseURL is
+ * - Optional per-surface Google SSO. Each surface has its OWN
+ *   Google Cloud project (owner decision Dec 24, 2026) so the
+ *   consent screen shows that surface's name — Study Hub, Cooking,
+ *   Etch — instead of one shared project. Naming must match scope:
+ *   each project, consent screen, and OAuth client is named for
+ *   its surface only and serves only that surface's hosts (the
+ *   Cooking project is cooking hosts only — never add another
+ *   surface's redirect URIs to it); if a project's scope ever
+ *   expands beyond its named surface, rename it to match.
+ *   Credentials are selected
+ *   by request host (src/lib/study/google-credentials.ts) and never
+ *   shared across surfaces:
+ *     study hosts   GOOGLE_CLIENT_ID + GOOGLE_CLIENT_SECRET
+ *     cooking hosts COOKING_GOOGLE_CLIENT_ID + COOKING_GOOGLE_CLIENT_SECRET
+ *     etch hosts    ETCH_GOOGLE_CLIENT_ID + ETCH_GOOGLE_CLIENT_SECRET
+ *   (dev-serving hosts — localhost, Workers previews — use the
+ *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
+ *   secrets are set, that surface's provider and button stay off
+ *   (email/password only), so deploys are safe before a surface's
+ *   OAuth client exists; setting one surface's secrets never
+ *   enables another. Client IDs are not secret: plain Worker vars,
+ *   set in the dashboard or in wrangler.jsonc `vars` (keep_vars is
+ *   on so dashboard vars survive deploys). Client secrets are
+ *   dashboard-only Worker secrets, never committed.
+ *   Each project's OAuth client (Web application)
+ *   must allow exactly its own surface's redirect URIs (baseURL is
  *   host-derived, basePath /api/auth):
- *     https://study.paulpan.net/api/auth/callback/google
- *     https://study.panpaul.com/api/auth/callback/google
- *   Cooking and Etch hosts deliberately get NO Google provider
- *   (and no button): their redirect URIs are not registered, so
- *   Google would reject the flow. Email/password only there until
- *   https://cooking.paulpan.net/api/auth/callback/google,
- *   https://cooking.panpaul.com/api/auth/callback/google,
- *   https://etch.paulpan.net/api/auth/callback/google, and
- *   https://etch.panpaul.com/api/auth/callback/google are added
- *   in Google Cloud Console and the host gate below is removed.
- *   Study Google SSO is unaffected.
+ *     Study Hub project:
+ *       https://study.paulpan.net/api/auth/callback/google
+ *       https://study.panpaul.com/api/auth/callback/google
+ *     Cooking project:
+ *       https://cooking.paulpan.net/api/auth/callback/google
+ *       https://cooking.panpaul.com/api/auth/callback/google
+ *     Etch project:
+ *       https://etch.paulpan.net/api/auth/callback/google
+ *       https://etch.panpaul.com/api/auth/callback/google
  *   Account linking: a Google sign-in whose email Google reports
  *   verified links to the existing account with that email (and so
  *   claims the same study_users row via identity.ts). Google is
@@ -62,19 +86,12 @@ export interface SendEmailBinding {
   }): Promise<{ messageId?: string }>
 }
 
-export interface AuthEnv {
+export interface AuthEnv extends GoogleCredentialsEnv {
   DB?: D1Database
   EMAIL?: SendEmailBinding
   BETTER_AUTH_SECRET?: string
   TURNSTILE_SECRET_KEY?: string
   TURNSTILE_SITE_KEY?: string
-  GOOGLE_CLIENT_ID?: string
-  GOOGLE_CLIENT_SECRET?: string
-}
-
-/** Google SSO is on only when both OAuth credentials are present. */
-export function googleSsoEnabled(env: AuthEnv = getAuthEnv()): boolean {
-  return Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET)
 }
 
 export function getAuthEnv(): AuthEnv {
@@ -88,6 +105,12 @@ export function getAuthEnv(): AuthEnv {
     TURNSTILE_SITE_KEY: process.env.TURNSTILE_SITE_KEY,
     GOOGLE_CLIENT_ID: clean(process.env.GOOGLE_CLIENT_ID),
     GOOGLE_CLIENT_SECRET: clean(process.env.GOOGLE_CLIENT_SECRET),
+    COOKING_GOOGLE_CLIENT_ID: clean(process.env.COOKING_GOOGLE_CLIENT_ID),
+    COOKING_GOOGLE_CLIENT_SECRET: clean(
+      process.env.COOKING_GOOGLE_CLIENT_SECRET,
+    ),
+    ETCH_GOOGLE_CLIENT_ID: clean(process.env.ETCH_GOOGLE_CLIENT_ID),
+    ETCH_GOOGLE_CLIENT_SECRET: clean(process.env.ETCH_GOOGLE_CLIENT_SECRET),
   }
   try {
     const { env } = getCloudflareContext()
@@ -102,6 +125,17 @@ export function getAuthEnv(): AuthEnv {
       GOOGLE_CLIENT_ID: clean(cf.GOOGLE_CLIENT_ID) ?? fromProcess.GOOGLE_CLIENT_ID,
       GOOGLE_CLIENT_SECRET:
         clean(cf.GOOGLE_CLIENT_SECRET) ?? fromProcess.GOOGLE_CLIENT_SECRET,
+      COOKING_GOOGLE_CLIENT_ID:
+        clean(cf.COOKING_GOOGLE_CLIENT_ID) ??
+        fromProcess.COOKING_GOOGLE_CLIENT_ID,
+      COOKING_GOOGLE_CLIENT_SECRET:
+        clean(cf.COOKING_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.COOKING_GOOGLE_CLIENT_SECRET,
+      ETCH_GOOGLE_CLIENT_ID:
+        clean(cf.ETCH_GOOGLE_CLIENT_ID) ?? fromProcess.ETCH_GOOGLE_CLIENT_ID,
+      ETCH_GOOGLE_CLIENT_SECRET:
+        clean(cf.ETCH_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.ETCH_GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -191,6 +225,9 @@ export function createAuth(requestHeaders: Headers) {
   const db = new Kysely<Record<string, never>>({
     dialect: new D1Dialect({ database: env.DB }),
   })
+  // Per-surface Google credentials for this host (null = SSO off
+  // on this surface until its own secrets exist; see header).
+  const google = googleCredentialsForHost(host, env)
   return betterAuth({
     appName: appNameForHost(host),
     // Surface provider errors (e.g. Google invalid_client vs
@@ -215,14 +252,11 @@ export function createAuth(requestHeaders: Headers) {
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },
-    // No Google provider on cooking/etch hosts: redirect URIs are
-    // only registered for study hosts (see header comment).
-    socialProviders:
-      googleSsoEnabled(env) && !isCookingHost(host) && !isEtchHost(host)
+    socialProviders: google
       ? {
           google: {
-            clientId: env.GOOGLE_CLIENT_ID as string,
-            clientSecret: env.GOOGLE_CLIENT_SECRET as string,
+            clientId: google.clientId,
+            clientSecret: google.clientSecret,
             prompt: 'select_account',
           },
         }
