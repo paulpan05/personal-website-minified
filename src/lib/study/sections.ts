@@ -79,6 +79,17 @@ export const SECTION_REGISTRY = [
       'Senior scope and project leadership from vetted practitioner sources (experience reports, not controlled evidence), with Normal and Accelerated plans, flashcards, quiz, and artifact practice self-judged against rubrics. A lecture accompanies every unit.',
   },
   {
+    id: 'ai-engineering',
+    label: 'AI Engineering',
+    navLabel: 'AI Engineering',
+    route: '/ai-engineering',
+    practiceKinds: ['code', 'rubric'],
+    lectureSectionId: 'ai-engineering',
+    navGroup: 'Engineering',
+    blurb:
+      'ML systems from vetted papers (Vaswani, Hoffmann, Megatron/GPipe/Narayanan, ZeRO/FSDP, Orca/PagedAttention, GPTQ/AWQ, speculative decoding, DPR/ColBERT/HNSW, RAG, HELM, ReAct, Sculley, DataComp-LM, Jouppi TPU) with Normal and Accelerated plans, flashcards, quiz, judged CPU-surrogate exercises, and rubric-judged design practice. Checkpointing, production RAG, and agent-failure guidance is labeled synthesis where no canonical source exists; the judge has no GPU/TPU.',
+  },
+  {
     id: 'gpu',
     label: 'GPU Systems',
     navLabel: 'GPU',

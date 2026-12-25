@@ -57,6 +57,9 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		["/system-design/practice/pastebin", "System Design Study"],
 		["/leadership", "Leadership Study"],
 		["/leadership/practice/design-doc-full", "Leadership Study"],
+		["/ai-engineering", "AI Engineering Study"],
+		["/ai-engineering/practice/ai-ex-paged-kv-scheduler", "AI Engineering Study"],
+		["/ai-engineering/practice/ai-eval-plan", "AI Engineering Study"],
 		["/gpu", "GPU Systems Study"],
 		["/gpu/platforms", "GPU Platforms"],
 		["/gpu/practice/gpu-ex-roofline-verdict", "GPU Systems Study"],
@@ -73,6 +76,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		"/dsa/practice/no-such-exercise",
 		"/system-design/practice/no-such-prompt",
 		"/leadership/practice/no-such-prompt",
+		"/ai-engineering/practice/no-such-item",
 		"/gpu/practice/no-such-item",
 		// Clean break: pre-refactor prompt id does not redirect.
 		"/gpu/practice/gpu-tensor-core-design",
@@ -83,7 +87,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 
 	const gone = await request.get(`${baseURL}/study`, { maxRedirects: 0 });
 	expect(gone.status()).toBe(404);
-	for (const route of ["/system-design", "/dsa", "/leadership", "/gpu", "/gpu/platforms", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
+	for (const route of ["/system-design", "/dsa", "/leadership", "/ai-engineering", "/gpu", "/gpu/platforms", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
 		const main = await request.get(`http://127.0.0.1:3100${route}`, {
 			headers: { host: "paulpan.net" },
 			maxRedirects: 0,

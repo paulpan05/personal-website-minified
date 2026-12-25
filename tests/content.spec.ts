@@ -37,6 +37,16 @@ import { GPU_EXERCISES_SERVER } from "../src/lib/study/gpu/exercises-server";
 import { GPU_RUBRICS } from "../src/lib/study/gpu/rubrics";
 import { nextGpuPractice } from "../src/lib/study/gpu/next-practice";
 import {
+	AI_EXERCISES,
+	CARDS as AI_CARDS,
+	PRACTICE as AI_PRACTICE,
+	QUIZ as AI_QUIZ,
+	UNITS as AI_UNITS,
+} from "../src/lib/study/ai-engineering/content";
+import { AI_EXERCISES_SERVER } from "../src/lib/study/ai-engineering/exercises-server";
+import { AI_RUBRICS } from "../src/lib/study/ai-engineering/rubrics";
+import { nextAiPractice } from "../src/lib/study/ai-engineering/next-practice";
+import {
 	GPU_PLATFORMS,
 	GPU_PLATFORM_FAMILIES,
 	gpuPlatformFamily,
@@ -440,4 +450,106 @@ test("gpu platforms integrity: families x separate tracks, coverage-derived asse
 	expect(isGpuPlatform("sycl")).toBe(false);
 	expect(isGpuPlatform("opencl")).toBe(false);
 	expect(isGpuPlatform("opengl")).toBe(false);
+});
+
+test("ai engineering content integrity: units, plans, assessment, mixed practice", () => {
+	unique(AI_UNITS.map((u) => u.id), "ai units");
+	unique(AI_CARDS.map((c) => c.id), "ai cards");
+	unique(AI_QUIZ.map((q) => q.id), "ai quiz");
+	unique(AI_EXERCISES.map((e) => e.id), "ai exercises");
+	unique(AI_PRACTICE.map((p) => p.id), "ai prompts");
+	unique(
+		[...AI_EXERCISES.map((e) => e.id), ...AI_PRACTICE.map((p) => p.id)],
+		"ai practice ids",
+	);
+	// Roadmap Module 3 AI-1..11 (58h) + owner-added AI-12 TPU/XLA
+	// (5h, Normal-only capstone in its own grouping).
+	expect(AI_UNITS.length).toBe(12);
+	expect(AI_UNITS.reduce((sum, u) => sum + u.hours, 0)).toBe(63);
+	expect(AI_UNITS.filter((u) => u.accelerated).map((u) => u.id)).toEqual([
+		"transformer-arithmetic-scaling",
+		"serving-kv-continuous-batching",
+		"embeddings-ann-retrieval",
+		"rag-systems",
+		"evals-reliability",
+	]);
+	expect([...new Set(AI_UNITS.map((u) => u.module))]).toEqual([
+		"Training",
+		"Serving",
+		"Retrieval",
+		"Quality",
+		"Accelerators & compilers",
+	]);
+	const unitIds = new Set(AI_UNITS.map((u) => u.id));
+	for (const unit of AI_UNITS) {
+		expect(unit.id).toMatch(/^[a-z0-9][a-z0-9-]{0,63}$/);
+		expect(unit.sources.length, `${unit.id} sources`).toBeGreaterThan(0);
+		for (const s of unit.sources) {
+			expect(s.url).toMatch(/^https?:\/\//);
+			expect(s.kind.length, `${unit.id} source kind`).toBeGreaterThan(0);
+		}
+		expect(unit.reading.length, `${unit.id} reading`).toBeGreaterThan(0);
+		expect(unit.hours, `${unit.id} hours`).toBeGreaterThan(0);
+		expect(unit.normalWeek, `${unit.id} week`).toBeGreaterThan(0);
+		expect(AI_CARDS.some((c) => c.unitId === unit.id), `${unit.id} cards`).toBe(true);
+		expect(AI_QUIZ.some((q) => q.unitId === unit.id), `${unit.id} quiz`).toBe(true);
+		// Every unit has practice of exactly one kind (roadmap mapping
+		// plus judged TPU/XLA arithmetic surrogate for AI-12).
+		const hasExercise = AI_EXERCISES.some((e) => e.unitId === unit.id);
+		const hasPrompt = AI_PRACTICE.some((p) => p.unitId === unit.id);
+		expect(hasExercise !== hasPrompt, `${unit.id} practice kind`).toBe(true);
+	}
+	for (const card of AI_CARDS) expect(unitIds.has(card.unitId), card.id).toBe(true);
+	for (const q of AI_QUIZ) {
+		expect(unitIds.has(q.unitId), q.id).toBe(true);
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+		expect(new Set(q.options).size, q.id).toBe(q.options.length);
+		expect(q.explanation.length).toBeGreaterThan(0);
+	}
+	expect(AI_EXERCISES_SERVER.length).toBe(AI_EXERCISES.length);
+	for (const exercise of AI_EXERCISES) {
+		expect(unitIds.has(exercise.unitId), exercise.id).toBe(true);
+		const server = AI_EXERCISES_SERVER.find((e) => e.id === exercise.id);
+		expect(server, exercise.id).toBeTruthy();
+		if (!server) continue;
+		expect(server.tests.length, `${exercise.id} tests`).toBeGreaterThanOrEqual(5);
+		expect(server.referencePython.length, `${exercise.id} py ref`).toBeGreaterThan(0);
+		expect(server.referenceCpp.length, `${exercise.id} cpp ref`).toBeGreaterThan(0);
+		expect(exercise.sampleInput.length).toBeGreaterThan(0);
+		expect(exercise.sampleOutput.length).toBeGreaterThan(0);
+		const sample = server.tests.find((t) => t.stdin === exercise.sampleInput);
+		expect(sample?.expectedStdout, `${exercise.id} sample`).toBe(exercise.sampleOutput);
+	}
+	expect(AI_RUBRICS.length).toBe(AI_PRACTICE.length);
+	for (const prompt of AI_PRACTICE) {
+		expect(prompt.unitId && unitIds.has(prompt.unitId), prompt.id).toBe(true);
+		expect(prompt.answerSections?.length, prompt.id).toBeGreaterThan(0);
+		const rubric = AI_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeTruthy();
+		if (!rubric) continue;
+		expect(validateRubric(prompt, rubric), prompt.id).toEqual([]);
+		expect(rubric.totalPoints, prompt.id).toBe(100);
+	}
+});
+
+test("ai engineering today next-practice interleaves kinds by unit order", () => {
+	const none = { submissions: [], rubricAttempts: [] };
+	expect(nextAiPractice(none)?.href).toBe(
+		"/ai-engineering/practice/ai-ex-transformer-arithmetic",
+	);
+	// Accept AI-1 exercise: next is the AI-2 rubric prompt, proving
+	// rubric items surface in unit order, not after all code.
+	const first = [{ verdict: "accepted", exercise_id: "ai-ex-transformer-arithmetic" }];
+	expect(
+		nextAiPractice({ submissions: first, rubricAttempts: [] })?.href,
+	).toBe("/ai-engineering/practice/ai-parallelism-placement");
+	const all = {
+		submissions: AI_EXERCISES.map((e) => ({
+			verdict: "accepted",
+			exercise_id: e.id,
+		})),
+		rubricAttempts: AI_PRACTICE.map((p) => ({ prompt_id: p.id })),
+	};
+	expect(nextAiPractice(all)?.label).toMatch(/^Revisit exercise:/);
 });

@@ -29,6 +29,21 @@ only needed to save/sync progress:
   plans/cards/quiz machinery, rubric-judged artifact practice with
   per-prompt answer sections, short lectures only. Full module L1–L10; content in
   `src/lib/study/leadership/`.
+- **AI Engineering** (`/ai-engineering`): ML systems from vetted
+  papers (Vaswani, Hoffmann, Megatron/GPipe/Narayanan, ZeRO/FSDP,
+  Micikevicius, Orca/PagedAttention/GQA, GPTQ/AWQ, speculative
+  decoding, DPR/ColBERT/HNSW/FAISS, RAG, HELM, Zheng et al.,
+  ReAct/Toolformer, Sculley, DataComp-LM, Jouppi TPU) plus
+  XLA/JAX/PyTorch official docs (labeled). Roadmap Module 3
+  AI-1..11 plus owner-added AI-12 TPU/XLA (Normal-only capstone,
+  own "Accelerators & compilers" grouping). Mixed practice (P3):
+  judged CPU-surrogate exercises (the judge has no GPU/TPU; exact
+  fixed-decimal output) plus rubric design/diagnosis prompts.
+  Honesty labels: checkpointing practice, production RAG, and
+  agent failure taxonomy are labeled synthesis. Reference tab:
+  sizing calculators and a dated fast-staling register.
+  Content in `src/lib/study/ai-engineering/`. Lectures are a
+  separate batch (units render the explicit empty state until then).
 - **GPU Systems** (`/gpu`): vendor-neutral GPU concepts — PMPP 4th
   ed., Roofline and FlashAttention papers, Narayanan et al.
   (SC 2021). No vendor API as core; vendor names appear only as
@@ -114,7 +129,7 @@ explicit empty state. See "Lecture hosting" below.
 - Shared types/identity: `src/lib/study/`.
 - Citation check: every bullet (unit key point/trade-off/pitfall),
   card, quiz question, DSA exercise, and practice prompt in System
-  Design, DSA, Leadership, GPU Systems, GPU Platforms, and the Language Library carries either `sourceRefs`
+  Design, DSA, Leadership, AI Engineering, GPU Systems, GPU Platforms, and the Language Library carries either `sourceRefs`
   (`{sourceId, locator}` into the registry in
   `src/lib/study/sources.ts` — stable ids, kinds limited to paper /
   preprint / textbook / RFC / official-doc / university /
