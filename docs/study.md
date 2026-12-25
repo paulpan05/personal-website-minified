@@ -93,6 +93,24 @@ only needed to save/sync progress:
   Lectures are a separate batch, mixed tiers per roadmap
   (quantitative units short+deep, process units short); units
   render the explicit empty state until then.
+- **Distributed Deep** (`/distributed-deep`): advanced distributed
+  systems deep-dive, optional/last; assumes System Design complete
+  and does not re-teach CAP slogans, quorum basics, Raft, Dynamo
+  eventual consistency, Spanner/TrueTime, Bigtable, GFS, or
+  tail-latency mitigation. Roadmap Module 6 D1–D10 (~81 h);
+  Accelerated = D1, D2, D5, D6. Groupings: Foundations,
+  Coordination, Data systems, Verification. Mixed practice: judged
+  deterministic simulations/checkers for D2–D10 (fixed-seed
+  schedules), rubric comparisons/designs per unit, TLA+ as unjudged
+  local lab. Vetted papers only plus one labeled technical report
+  (VR Revisited) and Lamport's textbook; caveats in the open:
+  original EPaxos (2013) recovery bugs vs EPaxos* (OPODIS 2025), no
+  peer-reviewed LevelDB/RocksDB paper exists (none cited), Elle as
+  methodology vs Jepsen reports as case material, Kreps et al.
+  2011 predates modern Kafka (labeled). Reference tab: model/
+  assumption table + caveats register. Content in
+  `src/lib/study/distributed-deep/`. Lectures are a separate batch;
+  units render the explicit empty state until then.
 - **GPU Platforms** (`/gpu/platforms`): the Language Library shape
   for GPU APIs — topic families (device/queue setup, kernel
   launch/dispatch, memory, synchronization, workgroup memory,

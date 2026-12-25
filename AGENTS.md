@@ -101,7 +101,7 @@ Workers via OpenNext. Canonical origin:
 
 - Study hub at study.paulpan.net + study.panpaul.com root (`/`,
   `/system-design`, `/dsa`, `/leadership`, `/ai-engineering`, `/gpu`, `/mobile`,
-  `/gpu/platforms`, `/reliability`,
+  `/gpu/platforms`, `/reliability`, `/distributed-deep`,
   `/library`, `/api/*`); main hosts 404
   those paths (host guard `src/lib/study/host-guard.ts`). Content
   and media are public signed-out; only persistence needs an

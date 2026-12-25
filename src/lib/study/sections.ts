@@ -122,6 +122,17 @@ export const SECTION_REGISTRY = [
     blurb:
       'Production reliability and cost engineering from vetted sources (SRE book and Workbook, Art of Capacity Planning, DDIA, Gregg, Nygard, Basiri et al. chaos engineering, Cloud FinOps, Accelerate with survey limits stated), with Normal and Accelerated plans, flashcards, quiz, and rubric-judged artifact practice. Vendor-adjacent sources (Observability Engineering, FinOps Framework, AWS Well-Architected pillars) are labeled and paired with vendor-neutral sources.',
   },
+  {
+    id: 'distributed-deep',
+    label: 'Distributed Deep',
+    navLabel: 'Distributed',
+    route: '/distributed-deep',
+    practiceKinds: ['code', 'rubric'],
+    lectureSectionId: 'distributed-deep',
+    navGroup: 'Engineering',
+    blurb:
+      'Advanced distributed systems deep-dive from vetted papers (FLP, Dwork-Lynch-Stockmeyer, Gilbert-Lynch, Paxos/VR/EPaxos with the OPODIS 2025 correctness caveat, PBFT/HotStuff, Lamport/Chandy-Lamport/HLC, Herlihy-Wing, Terry session guarantees, COPS, Shapiro CRDTs, CALM, LSM/RUM/Monkey, Percolator/Calvin, Dataflow/MillWheel/Flink, Elle), with Normal and Accelerated plans, flashcards, quiz, judged deterministic simulations/checkers, and rubric-judged comparison practice. Assumes System Design complete; TLA+ work is unjudged local lab.',
+  },
 ] as const satisfies readonly StudySectionDef[]
 
 export type StudySection = (typeof SECTION_REGISTRY)[number]['id']

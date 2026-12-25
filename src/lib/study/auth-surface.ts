@@ -32,6 +32,7 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
         'ai-engineering',
         'mobile',
         'reliability',
+        'distributed-deep',
         'library',
         'recipes',
         'apologetics',

@@ -64,6 +64,16 @@ import {
 } from "../src/lib/study/reliability/content";
 import { RELIABILITY_RUBRICS } from "../src/lib/study/reliability/rubrics";
 import {
+	CARDS as DISTRIBUTED_CARDS,
+	DISTRIBUTED_EXERCISES,
+	PRACTICE as DISTRIBUTED_PRACTICE,
+	QUIZ as DISTRIBUTED_QUIZ,
+	UNITS as DISTRIBUTED_UNITS,
+} from "../src/lib/study/distributed-deep/content";
+import { DISTRIBUTED_EXERCISES_SERVER } from "../src/lib/study/distributed-deep/exercises-server";
+import { DISTRIBUTED_RUBRICS } from "../src/lib/study/distributed-deep/rubrics";
+import { nextDistributedPractice } from "../src/lib/study/distributed-deep/next-practice";
+import {
 	GPU_PLATFORMS,
 	GPU_PLATFORM_FAMILIES,
 	gpuPlatformFamily,
@@ -769,4 +779,102 @@ test("reliability content integrity: units, plans, rubric-only practice", () => 
 			prompt.id,
 		).toBe(100);
 	}
+});
+
+test("distributed-deep content integrity: units, plans, mixed practice, caveats", () => {
+	unique(DISTRIBUTED_UNITS.map((u) => u.id), "distributed units");
+	unique(DISTRIBUTED_CARDS.map((c) => c.id), "distributed cards");
+	unique(DISTRIBUTED_QUIZ.map((q) => q.id), "distributed quiz");
+	unique(DISTRIBUTED_EXERCISES.map((e) => e.id), "distributed exercises");
+	unique(DISTRIBUTED_PRACTICE.map((p) => p.id), "distributed prompts");
+	expect(DISTRIBUTED_UNITS).toHaveLength(10);
+	expect(
+		DISTRIBUTED_UNITS.reduce((sum, u) => sum + u.hours, 0),
+		"roadmap Module 6 total hours",
+	).toBe(81);
+	// Accelerated = D1, D2, D5, D6 (roadmap Module 6).
+	expect(
+		DISTRIBUTED_UNITS.filter((u) => u.accelerated).map((u) => u.id),
+	).toEqual([
+		"models-impossibility-results",
+		"paxos-viewstamped-replication-epaxos",
+		"consistency-models-formally",
+		"crdts-coordination-free-computation",
+	]);
+	expect([...new Set(DISTRIBUTED_UNITS.map((u) => u.module))]).toEqual([
+		"Foundations",
+		"Coordination",
+		"Data systems",
+		"Verification",
+	]);
+	for (const unit of DISTRIBUTED_UNITS) {
+		expect(
+			DISTRIBUTED_CARDS.filter((c) => c.unitId === unit.id).length,
+			`${unit.id} cards`,
+		).toBeGreaterThan(0);
+		expect(
+			DISTRIBUTED_QUIZ.filter((q) => q.unitId === unit.id).length,
+			`${unit.id} quiz`,
+		).toBeGreaterThan(0);
+		expect(
+			DISTRIBUTED_PRACTICE.filter((p) => p.unitId === unit.id).length,
+			`${unit.id} prompts`,
+		).toBe(1);
+	}
+	// Judged simulations/checkers cover the D2-D10 code parts; D1 is
+	// rubric-only. TLA+ (D10) is unjudged local lab.
+	expect(DISTRIBUTED_EXERCISES.map((e) => e.unitId)).toEqual(
+		DISTRIBUTED_UNITS.slice(1).map((u) => u.id),
+	);
+	for (const exercise of DISTRIBUTED_EXERCISES) {
+		const server = DISTRIBUTED_EXERCISES_SERVER.find(
+			(e) => e.id === exercise.id,
+		);
+		expect(server, exercise.id).toBeDefined();
+		expect(server!.tests.length, exercise.id).toBeGreaterThanOrEqual(4);
+		expect(server!.tests[0].stdin, exercise.id).toBe(exercise.sampleInput);
+		expect(server!.tests[0].expectedStdout, exercise.id).toBe(
+			exercise.sampleOutput,
+		);
+		expect(server!.referencePython.length, exercise.id).toBeGreaterThan(0);
+		expect(server!.referenceCpp.length, exercise.id).toBeGreaterThan(0);
+	}
+	expect(DISTRIBUTED_RUBRICS).toHaveLength(DISTRIBUTED_PRACTICE.length);
+	for (const prompt of DISTRIBUTED_PRACTICE) {
+		const rubric = DISTRIBUTED_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeDefined();
+		expect(validateRubric(prompt, rubric!), prompt.id).toEqual([]);
+		expect(
+			rubric!.criteria.reduce((sum, criterion) => sum + criterion.points, 0),
+			prompt.id,
+		).toBe(100);
+	}
+	// Caveats: EPaxos 2025 correctness, VR technical report labeled,
+	// Kreps 2011 predates modern Kafka, no LevelDB/RocksDB paper cited.
+	const allSources = DISTRIBUTED_UNITS.flatMap((u) => u.sources);
+	expect(
+		allSources.some((s) => s.title.includes("Ryabinin") && s.title.includes("2025")) &&
+			allSources.some((s) => s.kind.includes("correctness caveat")),
+	).toBe(true);
+	expect(
+		allSources.some((s) => s.kind.includes("technical report (labeled)")),
+	).toBe(true);
+	expect(
+		allSources.some((s) => s.kind.includes("predates modern Kafka")),
+	).toBe(true);
+	expect(
+		allSources.some((s) => /leveldb|rocksdb/i.test(s.title)),
+		"no LevelDB/RocksDB paper cited",
+	).toBe(false);
+	// Today queue interleaves by unit: D1 rubric first, then the D2
+	// exercise once D1's prompt is attempted.
+	expect(
+		nextDistributedPractice({ submissions: [], rubricAttempts: [] })?.href,
+	).toBe("/distributed-deep/practice/distributed-classify-claims");
+	expect(
+		nextDistributedPractice({
+			submissions: [],
+			rubricAttempts: [{ prompt_id: "distributed-classify-claims" }],
+		})?.href,
+	).toBe("/distributed-deep/practice/distributed-ex-paxos-simulation");
 });
