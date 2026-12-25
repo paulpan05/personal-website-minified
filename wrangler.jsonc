@@ -7,6 +7,20 @@
 		"nodejs_compat",
 		"global_fetch_strictly_public"
 	],
+	// Dashboard-managed plain vars must survive deploys: without
+	// keep_vars, wrangler treats this file as the source of truth
+	// and deletes dashboard vars not listed here (e.g. a surface's
+	// Google client ID added in the dashboard before it lands in
+	// vars below). Secrets are dashboard-only, never in this file;
+	// Google client IDs are not secret and may live in vars.
+	"keep_vars": true,
+	"vars": {
+		// Per-surface Google OAuth client IDs (each surface's own
+		// Google Cloud project; client secrets are dashboard
+		// secrets). Per-surface selection: src/lib/study/auth.ts.
+		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
+		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com"
+	},
 	"assets": {
 		"binding": "ASSETS",
 		"directory": ".open-next/assets"

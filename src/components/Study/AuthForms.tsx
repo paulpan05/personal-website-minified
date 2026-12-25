@@ -95,9 +95,10 @@ async function authPost(
 }
 
 /**
- * Google SSO button. Rendered only when the server reports both
- * GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET set (googleEnabled
- * prop), so it never appears before the OAuth client exists.
+ * Google SSO button. Rendered only when the server reports this
+ * surface's Google credentials set (googleEnabled prop; per-surface
+ * projects, see src/lib/study/google-credentials.ts), so it never
+ * appears before the OAuth client exists.
  * Better Auth answers POST /sign-in/social with the Google
  * authorize URL; callback lands on the hub, where LocalMergePrompt
  * offers merging signed-out progress.

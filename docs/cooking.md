@@ -59,16 +59,30 @@ sign-in; plain sign-in lands on the cooking hub. Sessions are
 host-scoped cookies: signing in on Study does not sign you in on
 Cooking, but it is the same account.
 
-**Google SSO is study-only for now.** The Google OAuth client's
-redirect URIs are registered only for the study hosts, so the
-provider and button are disabled on cooking hosts
-(email/password only) rather than sending users into a
-`redirect_uri_mismatch`. To enable it later: add
+**Google SSO uses Cooking's own Google Cloud project** (owner
+decision Dec 24, 2026: separate project per surface so each
+consent screen shows its own name — Study Hub / Cooking / Etch;
+credentials are never shared across surfaces). Naming must match
+scope: the project, consent screen, and OAuth client are named
+"Cooking" and serve cooking hosts only — never add another
+surface's redirect URIs to it, and rename it if its scope ever
+expands beyond Cooking. Selection is by
+request host in `src/lib/study/google-credentials.ts`: cooking
+hosts use only `COOKING_GOOGLE_CLIENT_ID` +
+`COOKING_GOOGLE_CLIENT_SECRET` Worker secrets. Until both are set,
+the provider and button stay off on cooking hosts
+(email/password only) — the study `GOOGLE_*` secrets do not
+enable cooking. Console setup done Dec 24, 2026: Cooking
+project (`cooking-518804`) + Web OAuth client with authorized
+redirect URIs
 `https://cooking.paulpan.net/api/auth/callback/google` and
-`https://cooking.panpaul.com/api/auth/callback/google` as
-authorized redirect URIs in Google Cloud Console, then remove the
-`isCookingHost` gates in `src/lib/study/auth.ts` and the
-sign-in/sign-up pages.
+`https://cooking.panpaul.com/api/auth/callback/google`;
+`COOKING_GOOGLE_CLIENT_ID` is pinned as a plain var in
+`wrangler.jsonc` `vars` (client IDs are not secret; `keep_vars`
+is on so dashboard vars also survive deploys) and
+`COOKING_GOOGLE_CLIENT_SECRET` is a dashboard-only Worker
+secret, never committed. The button/provider light up once the
+per-host credential selection code is deployed.
 
 ## Data
 
@@ -130,7 +144,8 @@ or accept that edits are real.
    owner sign-in (email/password) → add/edit/delete a test recipe
    → delete it, non-owner account gets 403 on write. Confirm
    study + main hosts still behave.
-5. Optional later: Google SSO redirect URIs (above).
+5. Optional later: Cooking Google SSO project + `COOKING_GOOGLE_*`
+   secrets (above).
 
 ## Adding a recipe
 

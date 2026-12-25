@@ -56,9 +56,17 @@ The shared auth surface (`/sign-in`, `/sign-up`,
 `/privacy`, `/api/auth`) serves on etch hosts; main hosts still
 404. Email/password works as on cooking; copy, titles, app name,
 and email subjects are host-aware (Etch), and mail comes from
-`no-reply@auth.<parent domain>`. Google SSO is **off** on etch hosts
-(no provider, no button) until the redirect URIs below are
-registered — same as cooking. Sessions are host-scoped cookies:
+`no-reply@auth.<parent domain>`. Google SSO uses Etch's own
+Google Cloud project (separate project per surface, Dec 24, 2026;
+project/consent/client named "Etch", etch hosts only — rename if
+scope expands; selection by host in
+`src/lib/study/google-credentials.ts`): etch
+hosts use only `ETCH_GOOGLE_CLIENT_ID` (plain var) +
+`ETCH_GOOGLE_CLIENT_SECRET` (dashboard-only secret), and stay
+**off** (no provider, no button) until both are set —
+study/cooking secrets do not enable Etch. (Both were set in
+production Dec 24, 2026; see Rollout status.)
+Sessions are host-scoped cookies:
 signing in on Study/Cooking does not sign you in on Etch, but it is
 the same account.
 
@@ -87,12 +95,16 @@ verified: `/`, `/finance/compounding`, `/quiz`, `/sign-in` 200,
 study/cooking routes 404 on etch hosts, Etch routes 404 on
 main/study/cooking hosts).
 
-Still pending: Google SSO (dashboard-only): register
+Google SSO console setup done Dec 24, 2026: Etch's own Google
+Cloud project + Web OAuth client (redirect URIs
 `https://etch.paulpan.net/api/auth/callback/google` and
-`https://etch.panpaul.com/api/auth/callback/google` in Google
-Cloud console, then remove the etch host gate in
-`src/lib/study/auth.ts` and the sign-in/sign-up pages.
-Email/password sign-in works meanwhile.
+`https://etch.panpaul.com/api/auth/callback/google`);
+`ETCH_GOOGLE_CLIENT_ID` is a plain var (dashboard +
+`wrangler.jsonc` `vars`; client IDs are not secret, and
+`keep_vars` keeps dashboard vars across deploys) and
+`ETCH_GOOGLE_CLIENT_SECRET` is a dashboard-only Worker secret.
+The button/provider light up once the per-host credential
+selection code is deployed.
 
 Remember Workers Builds branch previews share production D1:
 signed-in writes from a preview hit production progress data.
