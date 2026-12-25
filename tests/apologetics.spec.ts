@@ -452,6 +452,12 @@ test("claim status: every bullet labeled, gate fails on known-bad", async ({
 	await page.setViewportSize({ width: 390, height: 844 });
 	await page.goto(UNIT_PATH);
 	await expect(page.locator(".apologetics-legend")).toBeVisible();
+	const connectionCounts = Object.fromEntries(
+		CLAIM_STATUSES.map((status) => [
+			status,
+			(UNIT.connections ?? []).filter((c) => c.status === status).length,
+		]),
+	) as Record<(typeof CLAIM_STATUSES)[number], number>;
 	for (const status of CLAIM_STATUSES) {
 		await expect(
 			page.locator(`.apologetics-legend .apologetics-badge-${status}`),
@@ -460,10 +466,10 @@ test("claim status: every bullet labeled, gate fails on known-bad", async ({
 			page.locator(
 				`.apologetics-bullets .apologetics-badge-${status}`,
 			),
-		).toHaveCount(counts[status]);
+		).toHaveCount(counts[status] + connectionCounts[status]);
 	}
 	await expect(page.locator(".apologetics-bullets .apologetics-badge")).toHaveCount(
-		bullets,
+		bullets + (UNIT.connections ?? []).length,
 	);
 });
 

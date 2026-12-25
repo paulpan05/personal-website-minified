@@ -444,6 +444,26 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "open-science-collaboration-2015", title: "Open Science Collaboration, “Estimating the Reproducibility of Psychological Science,” Science 349(6251), 2015, aac4716", shortLabel: "Open Science Collaboration 2015", url: "https://doi.org/10.1126/science.aac4716", kind: "paper" },
   { id: "hagger-ego-depletion-2016", title: "Martin S. Hagger et al., “A Multilab Preregistered Replication of the Ego-Depletion Effect,” Perspectives on Psychological Science 11(4), 2016, pp. 546–573", shortLabel: "Hagger et al. 2016", url: "https://doi.org/10.1177/1745691616652873", kind: "paper" },
   { id: "klein-many-labs-2014", title: "Richard A. Klein et al., “Investigating Variation in Replicability: A ‘Many Labs’ Replication Project,” Social Psychology 45(3), 2014, pp. 142–152", shortLabel: "Klein et al. 2014 (Many Labs)", url: "https://doi.org/10.1027/1864-9335/a000178", kind: "paper" },
+  // Apologetics Track C remainder (Dec 25, 2026), hand-appended.
+  // Same backfill hazard as above: rerunning
+  // scripts/backfill-citations.mjs would drop these — re-append
+  // after any backfill run. Primary texts and publisher/DOI
+  // records verified live Dec 25, 2026. Trade/popular/independent
+  // labels are load-bearing: never sole support for a claim.
+  { id: "pliny-letters", title: "Pliny the Younger, Letters 10.96–97 (to Trajan, on Christians)", shortLabel: "Pliny, Letters 10.96–97", url: "https://www.yorku.ca/pswarney/Texts/pliny-10-96-97.htm", kind: "primary-text" },
+  { id: "suetonius-claudius", title: "Suetonius, Divus Claudius 25.4 (Chrestus passage)", shortLabel: "Suetonius, Claudius 25.4", url: "https://www.perseus.tufts.edu/hopper/text?doc=Suet.+Cl.+25", kind: "primary-text" },
+  { id: "mara-bar-serapion", title: "Mara bar Serapion, Letter to His Son (wise king passage; date and identification disputed)", shortLabel: "Mara bar Serapion", url: "https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2877", kind: "primary-text" },
+  { id: "talmud-yeshu", title: "Babylonian Talmud, Sanhedrin 43a (Yeshu passage; late, hostile, relevance disputed)", shortLabel: "Talmud, Sanhedrin 43a", url: "https://www.sefaria.org/Sanhedrin.43a?lang=en", kind: "primary-text" },
+  { id: "ehrman-did-jesus-exist-2012", title: "Bart D. Ehrman, Did Jesus Exist? The Historical Argument for Jesus of Nazareth (HarperOne, 2012) — trade", shortLabel: "Ehrman, Did Jesus Exist? (trade)", url: "https://www.harpercollins.com/9780062089946/did-jesus-exist/", kind: "trade-book" },
+  { id: "casey-mythicist-myths-2014", title: "Maurice Casey, Jesus: Evidence and Argument or Mythicist Myths? (Bloomsbury T&T Clark, 2014)", shortLabel: "Casey, Mythicist Myths (2014)", url: "https://www.bloomsbury.com/us/jesus-evidence-and-argument-or-mythicist-myths-9780567294586/", kind: "academic-book" },
+  { id: "carrier-historicity-2014", title: "Richard Carrier, On the Historicity of Jesus: Why We Might Have Reason for Doubt (Sheffield Phoenix, 2014; revised 2023) — mythicist steelman source, 2014 pagination cited", shortLabel: "Carrier, Historicity (2014)", url: "https://books.google.com/books?id=UJX5oAEACAAJ", kind: "academic-book" },
+  { id: "doherty-jesus-puzzle-1999", title: "Earl Doherty, The Jesus Puzzle (Canadian Humanist Publications, 1999; revised as Jesus: Neither God Nor Man, 2009) — popular/independent, non-academic press", shortLabel: "Doherty, Jesus Puzzle (popular)", url: "https://books.google.com/books?id=iIR9AAAACAAJ", kind: "popular-book" },
+  { id: "gullotta-2017", title: "Daniel N. Gullotta, “On Richard Carrier’s Doubts: A Response to Richard Carrier’s On the Historicity of Jesus,” Journal for the Study of the Historical Jesus 15(2–3), 2017, pp. 310–346", shortLabel: "Gullotta (2017)", url: "https://doi.org/10.1163/17455197-01502009", kind: "paper" },
+  { id: "mcgrew-undesigned", title: "Lydia McGrew, Hidden in Plain View: Undesigned Coincidences in the Gospels and Acts (DeWard, 2017) — popular/independent scholar, never sole support", shortLabel: "McGrew, Undesigned Coincidences (popular)", url: "https://lydiamcgrew.com/curriculum-vitae/", kind: "popular-book" },
+  { id: "lewis-mere-christianity", title: "C. S. Lewis, Mere Christianity (1952) — popular; primary source for trilemma wording only", shortLabel: "Lewis, Mere Christianity (popular)", url: "https://books.google.com/books?id=OF-YSMKCVwMC", kind: "popular-book" },
+  { id: "justin-first-apology", title: "Justin Martyr, First Apology 67 (Sunday assembly)", shortLabel: "Justin, First Apology 67", url: "https://catholiclibrary.org/library/view?docId=/Synchronized-EN/anf.000028.JustinMartyr.TheFirstApology.html;chunk.id=00000137", kind: "primary-text" },
+  { id: "ignatius-magnesians", title: "Ignatius of Antioch, Letter to the Magnesians 9 (Lord’s Day)", shortLabel: "Ignatius, Magnesians 9", url: "https://www.ccel.org/ccel/richardson/fathers.vi.ii.iii.ii.html", kind: "primary-text" },
+  { id: "didache", title: "Didache (Teaching of the Twelve Apostles) 14 (Lord’s Day assembly; date disputed)", shortLabel: "Didache 14", url: "https://biblehub.com/library/richardson/early_christian_fathers/the_teaching_of_the_twelve.htm", kind: "primary-text" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(

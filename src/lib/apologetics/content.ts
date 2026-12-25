@@ -5,6 +5,10 @@ import {
   sourceLinks,
 } from '@/lib/apologetics/build'
 import { TRACK_UNITS } from '@/lib/apologetics/units/index'
+import {
+  RESURRECTION_CONNECTIONS,
+  RESURRECTION_OBJECTIONS,
+} from '@/lib/apologetics/units/resurrection-retrofit'
 import type {
   ApologeticsTrack,
   ApologeticsUnit,
@@ -49,16 +53,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Historical Jesus and the resurrection',
     summary:
       'Sources for Jesus, Gospel reliability, minimal facts and its critics, burial, empty tomb, and appearances.',
-    plannedTopics: [
-      'Sources for Jesus outside the Gospels',
-      'Gospel reliability: dating, authorship, eyewitness claims',
-      'The minimal-facts approach and its critics',
-      'Death, burial, empty tomb, and counter-theories',
-      'Appearances; Paul’s and James’s conversions',
-      'Origin of the church and Sunday worship',
-      '“Jesus never existed” stated fairly',
-      'Jesus’ claims to deity; trilemma and its limits',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'D',
@@ -1436,7 +1431,11 @@ const resurrection: ApologeticsUnit = {
 
 export const APOLOGETICS_UNITS: ApologeticsUnit[] = [
   ...TRACK_UNITS,
-  resurrection,
+  {
+    ...resurrection,
+    connections: RESURRECTION_CONNECTIONS,
+    objections: RESURRECTION_OBJECTIONS,
+  },
 ]
 export const APOLOGETICS_CARDS = APOLOGETICS_UNITS.flatMap((unit) => unit.cards)
 export const APOLOGETICS_QUIZ = APOLOGETICS_UNITS.flatMap((unit) => unit.quiz)
