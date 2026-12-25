@@ -40,9 +40,9 @@ registry. Lesson ids must be unique across tracks (progress is
 keyed by lesson id under `big-ideas`); `validateTracks` enforces
 registry integrity and rejects empty tracks, so planned tracks
 are registered only when their lessons exist. Owner plan
-(Dec 25, 2026): Philosophy (added Dec 25, 2026), then
-Psychology, History, Science ("we will build those eventually
-anyway").
+(Dec 25, 2026): Philosophy, Psychology, and History added
+Dec 25, 2026; Science remains queued ("we will build those
+eventually anyway").
 
 Finance track (Phase 1): compounding (Phase 0), asset classes,
 risk/diversification, inflation/real returns, index funds/fee
@@ -71,6 +71,24 @@ Project Gutenberg primary texts (Republic/Jowett, Hume's
 Enquiry and Treatise, Mill's On Liberty), verified live before
 card copy. General philosophy only — no apologetics duplication;
 that surface is separate.
+
+Psychology track (Dec 25, 2026): judgment and bias through
+the actual experiments, replication status stated per lesson.
+
+History track (Dec 25, 2026): turning points with causal
+structure, chronological — printing press, Scientific
+Revolution institutions, Atlantic revolutions, Industrial
+Revolution, germ theory/mortality transition, world wars and
+state capacity, decolonization, Cold War and its end. Settled
+fact, majority interpretation, and contested causation are
+labeled as such (Great Divergence, WWI causes, McKeown
+thesis, Cold War end); bars carry only sourced figures,
+stacks are schematic and say so. Sources: Eisenstein/Dittmar,
+Shapin/Royal Society, Armitage/1789 Declaration/Ghachem,
+Allen vs Pomeranz, Snow/Koch/Szreter, Clark/Tooze/Tilly,
+Cooper/UN records, Kennan/Gaddis/Westad — verified live
+before card copy. Internet/computing deferred to the queued
+Science track's neighbourhood.
 
 ## Hosts and privacy model
 

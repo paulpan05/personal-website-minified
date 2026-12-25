@@ -28,6 +28,16 @@ import {
   REGRESSION_LESSON,
   REPRESENTATIVENESS_LESSON,
 } from './psychology'
+import {
+  ATLANTIC_REVOLUTIONS_LESSON,
+  COLD_WAR_LESSON,
+  DECOLONIZATION_LESSON,
+  GERM_THEORY_LESSON,
+  INDUSTRIAL_REVOLUTION_LESSON,
+  PRINTING_PRESS_LESSON,
+  SCIENTIFIC_REVOLUTION_LESSON,
+  WORLD_WARS_LESSON,
+} from './history'
 import type { VisualLesson, VisualTrack } from './types'
 
 /**
@@ -43,8 +53,8 @@ import type { VisualLesson, VisualTrack } from './types'
  * tracks (progress keys); validateTracks enforces it.
  *
  * Planned tracks (owner, Dec 25, 2026: "we will build those
- * eventually anyway"): Philosophy and Psychology added
- * Dec 25, 2026; then History, Science. They are deliberately
+ * eventually anyway"): Philosophy, Psychology, and History
+ * added Dec 25, 2026; then Science. They are deliberately
  * NOT registered until
  * their lessons exist — an empty track would render a dead
  * index page, and validateTracks rejects empty tracks.
@@ -96,6 +106,22 @@ export const BIG_IDEAS_TRACKS: VisualTrack[] = [
       OVERCONFIDENCE_LESSON,
       REGRESSION_LESSON,
       PRIMING_REPLICATION_LESSON,
+    ],
+  },
+  {
+    id: 'history',
+    title: 'History',
+    summary:
+      'Turning points with causal structure, 1440s–1991 — settled facts, majority views, and contested causation labeled as such.',
+    lessons: [
+      PRINTING_PRESS_LESSON,
+      SCIENTIFIC_REVOLUTION_LESSON,
+      ATLANTIC_REVOLUTIONS_LESSON,
+      INDUSTRIAL_REVOLUTION_LESSON,
+      GERM_THEORY_LESSON,
+      WORLD_WARS_LESSON,
+      DECOLONIZATION_LESSON,
+      COLD_WAR_LESSON,
     ],
   },
 ]
