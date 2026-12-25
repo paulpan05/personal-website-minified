@@ -76,6 +76,8 @@ export interface MainSite {
 	cookingHref: string;
 	/** Etch origin paired with that domain. */
 	etchHref: string;
+	/** Writing origin paired with that domain. */
+	writingHref: string;
 }
 
 /**
@@ -101,6 +103,7 @@ export function mainSiteForHost(host: string): MainSite {
 		studyHref: `https://study.${domain}`,
 		cookingHref: `https://cooking.${domain}`,
 		etchHref: `https://etch.${domain}`,
+		writingHref: `https://writing.${domain}`,
 	};
 }
 

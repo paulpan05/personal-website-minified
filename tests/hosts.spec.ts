@@ -48,12 +48,14 @@ test("host mapping", () => {
 		studyHref: "https://study.paulpan.net",
 		cookingHref: "https://cooking.paulpan.net",
 		etchHref: "https://etch.paulpan.net",
+		writingHref: "https://writing.paulpan.net",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
 		domain: "panpaul.com",
 		studyHref: "https://study.panpaul.com",
 		cookingHref: "https://cooking.panpaul.com",
 		etchHref: "https://etch.panpaul.com",
+		writingHref: "https://writing.panpaul.com",
 	});
 	// Etch host pairing mirrors cooking.
 	expect(etchHostForMainHost("paulpan.net")).toBe("etch.paulpan.net");
@@ -200,6 +202,28 @@ test("main-site nav and footer link Etch paired to the serving domain", async ({
 			etchHref === "https://etch.paulpan.net"
 				? "https://etch.panpaul.com"
 				: "https://etch.paulpan.net";
+		expect(home, host).not.toContain(`href="${other}"`);
+	}
+});
+
+test("main-site nav and footer link Writing paired to the serving domain", async ({
+	request,
+}) => {
+	for (const [host, writingHref] of [
+		["paulpan.net", "https://writing.paulpan.net"],
+		["panpaul.com", "https://writing.panpaul.com"],
+	] as const) {
+		const home = await (
+			await request.get(`${ORIGIN}/`, { headers: { host } })
+		).text();
+		// Nav + footer both carry the Writing tab, paired to this domain.
+		const writingLinks = home.split(`href="${writingHref}"`).length - 1;
+		expect(writingLinks, host).toBeGreaterThanOrEqual(2);
+		expect(home, host).toContain(">Writing<");
+		const other =
+			writingHref === "https://writing.paulpan.net"
+				? "https://writing.panpaul.com"
+				: "https://writing.paulpan.net";
 		expect(home, host).not.toContain(`href="${other}"`);
 	}
 });

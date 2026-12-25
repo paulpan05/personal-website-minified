@@ -49,19 +49,19 @@ single source of truth, guards in `src/lib/study/host-guard.ts`.
 
 Phase 0 (Dec 24, 2026): platform + draft anchor
 ("Commissioning, Gates, and Postmortems") + forthcoming
-deep-dive list, in Workers preview for owner review. Custom
-domains are **not** added and nothing merges/deploys without the
-owner's explicit go-ahead. At rollout: owner rewrite of the
-anchor, indexing decision, domains via Cloudflare API, then
-deep-dives one at a time as the owner writes them.
+deep-dive list. Owner approved rollout Dec 25, 2026 (merge +
+writing.* custom domains + main nav/footer) knowing the live
+content is the draft-marked outline packet, still noindex.
+Remaining: owner rewrite of the anchor, indexing decision,
+then deep-dives one at a time as the owner writes them.
 
 Rollout checklist (owner instruction Dec 24, 2026, after Etch
 launched missing from the main nav — do not repeat):
 
-- Add Writing to the main-site nav/footer with domain pairing
+- [x] Writing in main-site nav/footer with domain pairing
   (paulpan.net → writing.paulpan.net, panpaul.com →
-  writing.panpaul.com); check homepage/sitemap/other section
-  listings for consistency. Not in Phase 0 preview.
+  writing.panpaul.com); homepage has no other section listing,
+  sitemap stays homepage-only while Writing is noindex.
 - If Writing ever gets Google sign-in (Phase 0: none): its own
   Google Cloud project/consent/client named for Writing, writing
   hosts only, per-host credentials (`WRITING_GOOGLE_*`) gated

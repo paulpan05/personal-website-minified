@@ -19,9 +19,13 @@ interface NavEntry {
 // footer contact block, which lives on every page. Anchors are relative
 // so they stay on whichever main domain served the page; the Study link
 // are host-derived (study.panpaul.com / cooking.panpaul.com /
-// etch.panpaul.com on
-// panpaul.com, etc.).
-function navLinks(studyHref: string, cookingHref: string, etchHref: string): NavEntry[] {
+// etch.panpaul.com / writing.panpaul.com on panpaul.com, etc.).
+function navLinks(
+  studyHref: string,
+  cookingHref: string,
+  etchHref: string,
+  writingHref: string,
+): NavEntry[] {
   return [
     { label: 'About', href: '/#about', hash: '#about' },
     { label: 'Experience', href: '/#experience', hash: '#experience' },
@@ -29,6 +33,7 @@ function navLinks(studyHref: string, cookingHref: string, etchHref: string): Nav
     { label: 'Study', href: studyHref, isPage: true },
     { label: 'Cooking', href: cookingHref, isPage: true },
     { label: 'Etch', href: etchHref, isPage: true },
+    { label: 'Writing', href: writingHref, isPage: true },
     { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
   ]
 }
@@ -42,14 +47,16 @@ export default function SiteNav({
   studyHref,
   cookingHref,
   etchHref,
+  writingHref,
 }: {
   studyHref: string
   cookingHref: string
   etchHref: string
+  writingHref: string
 }) {
   const NAV_LINKS = useMemo(
-    () => navLinks(studyHref, cookingHref, etchHref),
-    [studyHref, cookingHref, etchHref],
+    () => navLinks(studyHref, cookingHref, etchHref, writingHref),
+    [studyHref, cookingHref, etchHref, writingHref],
   )
   const pathname = usePathname()
   const [activeHash, setActiveHash] = useState('')
@@ -152,6 +159,11 @@ export default function SiteNav({
     pathname === '/quiz' ||
     (typeof window !== 'undefined' &&
       window.location.hostname.startsWith('etch.'))
+  const writingActive =
+    pathname === '/writing' ||
+    pathname.startsWith('/writing/') ||
+    (typeof window !== 'undefined' &&
+      window.location.hostname.startsWith('writing.'))
   const homeActive = onHome && activeHash === ''
 
   const renderLink = (link: NavEntry) => {
@@ -160,7 +172,9 @@ export default function SiteNav({
         ? cookingActive
         : link.label === 'Etch'
           ? etchActive
-          : studyActive
+          : link.label === 'Writing'
+            ? writingActive
+            : studyActive
       : onHome && activeHash === link.hash
     return (
       <Link

@@ -240,6 +240,8 @@ Workers via OpenNext. Canonical origin:
   (headings + dated evidence bullets, banner + agent disclosure),
   never AI prose in the owner's voice. Patterns-only security in
   copy. Article route shares the `[topic]` segment name with the
-  Etch lesson route (Next one-slug-name rule). Custom domains NOT added
-  in Phase 0 — preview only until owner go-ahead. Full detail:
-  `docs/writing.md`.
+  Etch lesson route (Next one-slug-name rule). Owner approved
+  rollout Dec 25, 2026: merged, writing.* custom domains added,
+  Writing in main-site nav/footer (domain-paired) — live content
+  is still the draft-marked packet, noindex, pending owner
+  rewrite + indexing decision. Full detail: `docs/writing.md`.

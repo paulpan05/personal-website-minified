@@ -596,6 +596,7 @@ export default function SiteChrome({
           studyHref={mainSite.studyHref}
           cookingHref={mainSite.cookingHref}
           etchHref={mainSite.etchHref}
+          writingHref={mainSite.writingHref}
         />
       )}
       {children}
@@ -612,6 +613,7 @@ export default function SiteChrome({
           studyHref={mainSite.studyHref}
           cookingHref={mainSite.cookingHref}
           etchHref={mainSite.etchHref}
+          writingHref={mainSite.writingHref}
         />
       )}
     </>
