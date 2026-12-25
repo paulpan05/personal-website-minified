@@ -3,7 +3,8 @@
  * Language Library shape applied to GPU APIs (Dec 24, 2026 owner
  * direction). The vendor-neutral concepts live in the `gpu` section
  * (/gpu); this section (/gpu/platforms) holds the per-platform
- * surfaces — CUDA, Metal, WebGPU/WGSL, HIP/ROCm — as separate
+ * surfaces — CUDA, Metal, WebGPU/WGSL, HIP/ROCm, Vulkan,
+ * DirectX/DirectML (Windows-only) — as separate
  * tracks, all shown, never combined and never hidden behind a
  * toggle/filter (owner rule from the Language Library).
  *
@@ -21,7 +22,14 @@
  * platform-assessment.ts, progress under section 'gpu-platforms'.
  */
 
-export const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip'] as const
+export const GPU_PLATFORMS = [
+  'cuda',
+  'metal',
+  'webgpu',
+  'hip',
+  'vulkan',
+  'directx',
+] as const
 
 export type GpuPlatform = (typeof GPU_PLATFORMS)[number]
 
@@ -30,6 +38,8 @@ export const GPU_PLATFORM_LABELS: Record<GpuPlatform, string> = {
   metal: 'Metal',
   webgpu: 'WebGPU / WGSL',
   hip: 'HIP / ROCm',
+  vulkan: 'Vulkan',
+  directx: 'DirectX / DirectML',
 }
 
 export function isGpuPlatform(value: unknown): value is GpuPlatform {

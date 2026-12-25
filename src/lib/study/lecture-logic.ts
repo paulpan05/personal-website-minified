@@ -112,7 +112,14 @@ export function parseLibraryKey(
   }
 }
 
-export const GPU_PLATFORM_IDS = ['cuda', 'metal', 'webgpu', 'hip'] as const
+export const GPU_PLATFORM_IDS = [
+  'cuda',
+  'metal',
+  'webgpu',
+  'hip',
+  'vulkan',
+  'directx',
+] as const
 
 export interface GpuPlatformKey {
   familyId: string
@@ -125,7 +132,7 @@ export interface GpuPlatformKey {
 
 /**
  * Validate GPU Platforms route params against the whitelist: family
- * id shape, one of the four platform tracks, one of the six lecture
+ * id shape, one of the platform tracks, one of the six lecture
  * files. Anything else (including traversal attempts) returns null.
  */
 export function parseGpuPlatformKey(

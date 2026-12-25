@@ -6,6 +6,8 @@ import { CUDA_TABLES } from './platform-cuda'
 import { HIP_TABLES } from './platform-hip'
 import { METAL_TABLES } from './platform-metal'
 import { WEBGPU_TABLES } from './platform-webgpu'
+import { VULKAN_TABLES } from './platform-vulkan'
+import { DIRECTX_TABLES } from './platform-directx'
 
 /**
  * GPU Platforms reference tables: families × platforms, one table
@@ -19,7 +21,14 @@ export const GPU_PLATFORM_TABLES: Record<
   Partial<Record<GpuPlatform, GpuPlatformReferenceTable>>
 > = {}
 
-for (const tables of [CUDA_TABLES, METAL_TABLES, WEBGPU_TABLES, HIP_TABLES]) {
+for (const tables of [
+  CUDA_TABLES,
+  METAL_TABLES,
+  WEBGPU_TABLES,
+  HIP_TABLES,
+  VULKAN_TABLES,
+  DIRECTX_TABLES,
+]) {
   for (const [family, table] of Object.entries(tables)) {
     GPU_PLATFORM_TABLES[family] ??= {}
     GPU_PLATFORM_TABLES[family][table.platform] = table

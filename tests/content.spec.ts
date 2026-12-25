@@ -432,5 +432,7 @@ test("gpu platforms integrity: families x separate tracks, coverage-derived asse
 	}
 	expect(isGpuPlatform("cuda")).toBe(true);
 	expect(isGpuPlatform("webgpu")).toBe(true);
+	expect(isGpuPlatform("vulkan")).toBe(true);
+	expect(isGpuPlatform("directx")).toBe(true);
 	expect(isGpuPlatform("sycl")).toBe(false);
 });

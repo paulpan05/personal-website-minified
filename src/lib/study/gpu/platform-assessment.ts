@@ -24,11 +24,18 @@ const SOURCE_ID: Record<GpuPlatform, string> = {
   metal: 'apple-metal-docs',
   webgpu: 'w3c-webgpu-spec',
   hip: 'amd-hip-docs',
+  vulkan: 'khronos-vulkan-spec',
+  directx: 'microsoft-direct3d12-docs',
 }
 
 const FAMILY_SOURCE_ID: Partial<Record<string, Partial<Record<GpuPlatform, string>>>> = {
   'multi-device-collectives': { cuda: 'nccl-docs-2-28-9', hip: 'amd-rocm-docs' },
-  'profiling-debugging': { cuda: 'nsight-compute-docs', hip: 'amd-rocm-docs' },
+  'profiling-debugging': {
+    cuda: 'nsight-compute-docs',
+    hip: 'amd-rocm-docs',
+    directx: 'microsoft-pix-docs',
+  },
+  'matrix-tensor-ops': { directx: 'microsoft-directml-docs' },
   'kernel-launch-dispatch': { webgpu: 'w3c-wgsl-spec', metal: 'apple-msl-spec' },
   'workgroup-memory': { webgpu: 'w3c-wgsl-spec', metal: 'apple-msl-spec' },
   atomics: { webgpu: 'w3c-wgsl-spec', metal: 'apple-msl-spec' },

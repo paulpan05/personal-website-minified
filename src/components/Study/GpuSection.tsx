@@ -45,8 +45,9 @@ export default function GpuSection() {
             reading. Assigned reading is vetted only: PMPP 4th edition,
             the Roofline and FlashAttention papers, and Narayanan et al.
             (SC 2021). No vendor API is core here — platform names appear
-            only as labeled examples; CUDA, Metal, WebGPU/WGSL, and
-            HIP/ROCm surfaces live in the separate GPU Platforms tracks.
+            only as labeled examples; CUDA, Metal, WebGPU/WGSL,
+            HIP/ROCm, Vulkan, and DirectX/DirectML surfaces live in the
+            separate GPU Platforms tracks.
           </p>
           <p>
             This section ships {UNITS.length} units ({CARDS.length} cards,{' '}
