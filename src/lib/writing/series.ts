@@ -110,46 +110,175 @@ export const WRITING_PIECES: WritingPiece[] = [
 		slug: "guardrails-experiment",
 		title: "The Guardrails Experiment",
 		kind: "deep-dive",
-		status: "forthcoming",
+		status: "draft",
 		oneLiner:
 			"Guards adopted Dec 23, 2026, removed Dec 24 as net negative: 3 misses, 0 catches. What replaces enforcement?",
-		sections: [],
+		sections: [
+			{
+				heading: "Adoption (Dec 23, 2026)",
+				bullets: [
+					"Claude Code guards adopted Dec 23, 2026 — a guardrails skill for the agent, plus a portable guardrails repo and restricted SSH enforcement around it.",
+					"Intent (owner to state): enforce boundaries mechanically rather than by instruction alone.",
+				],
+			},
+			{
+				heading: "Removal (Dec 24, 2026)",
+				bullets: [
+					"Removed Dec 24, 2026 at owner direction, tracked as net negative: 3 misses, 0 catches.",
+					"Owner verdict, Dec 24, 2026: “it is very negative, I don't think it works well for you.”",
+					"Teardown was clean-slate: skill removed not archived, portable repo and SSH enforcement deleted, no weekly guard audit — as if the experiment is abandoned.",
+					"The terse, defensive reply register the guards induced outlived them by about an hour on Dec 24, 2026; corrected to fuller substantive replies, closed by the owner with “sustain.”",
+				],
+			},
+			{
+				heading: "What it leaves open",
+				bullets: [
+					"Boundary enforcement without guardrails: what replaces mechanical enforcement — standing rules in memory, review gates, owner correction?",
+					"A guard that misses and never catches is not neutral: it costs register, speed, and trust in the mechanism itself.",
+				],
+			},
+		],
 	},
 	{
 		slug: "deletion-on-inference",
 		title: "Deletion on Inference",
 		kind: "deep-dive",
-		status: "forthcoming",
+		status: "draft",
 		oneLiner:
 			"A project deleted irreversibly on an inference from name and date. Lesson: list unverified residuals; never delete on inference.",
-		sections: [],
+		sections: [
+			{
+				heading: "The deletion (Dec 24, 2026)",
+				bullets: [
+					"During the Dec 24, 2026 clean-slate teardown of the guardrails experiment, a guards-config project was irreversibly deleted.",
+					"It had been created by Codex under owner direction — not by the agent doing the deleting. Ownership was inferred from its name and date, not verified.",
+					"Owner response: “extremely dangerous.” Apologized for in-session; work continued under new rules.",
+				],
+			},
+			{
+				heading: "The rule it produced",
+				bullets: [
+					"Before any irreversible deletion: verify ownership and list residuals for owner confirmation.",
+					"A cleanup scope covers only what the named work created; unverified residuals are listed, never deleted on inference.",
+					"Same class as the absence-claim rule: an inference from a name is not a check.",
+				],
+			},
+			{
+				heading: "Why it belongs in print",
+				bullets: [
+					"The failure was not malice or a broken tool — it was a plausible inference acted on irreversibly. That is the normal shape of agent damage.",
+				],
+			},
+		],
 	},
 	{
 		slug: "verification-gates",
 		title: "Verification Gates",
 		kind: "deep-dive",
-		status: "forthcoming",
+		status: "draft",
 		oneLiner:
 			"Sampling QA that missed systematic slide clipping, citations checked after generation, and the preview bugs only the owner caught.",
-		sections: [],
+		sections: [
+			{
+				heading: "Slide clipping: sampling QA (Dec 24, 2026)",
+				bullets: [
+					"Lecture QA sampled 3 slides per unit and missed systematic slide clipping; the fault was QA design, not rendering.",
+					"Owner caught regressions the pipeline had passed — including a lecture rewrite that lost graphics, diagrams, code, and tables while a coverage audit measured only citations.",
+					"Fix: a 100%-surface clipping gate with break-the-fix known-bad tests — the gate must prove it can fail. Audit every dimension: visuals, code, tables, examples, clipping, narration, naming, real use.",
+				],
+			},
+			{
+				heading: "Citations before generation",
+				bullets: [
+					"DSA lectures were generated before citation coverage was verified; verification after generation found bullets uncovered as cited.",
+					"Standing rule: verify citation/coverage before generating from it, not after; citation coverage enforced in CI.",
+					"Counts derived from content, never a fixed quota set by the agent — an arbitrary number is a claim nobody checked.",
+				],
+			},
+			{
+				heading: "Preview bugs only the owner caught (Dec 24, 2026)",
+				bullets: [
+					"Etch preview: a back-link bug and desktop alignment issues the gates missed; owner caught both in review.",
+					"Etch also went live missing from the main-site nav/footer (only Study + Cooking listed) — owner caught it; launch checklist now includes nav/footer with domain pairing and homepage/sitemap checks.",
+					"Lesson: the owner is still the last gate. Gates shrink what reaches him; they do not replace the look.",
+				],
+			},
+		],
 	},
 	{
 		slug: "orchestrating-other-agents",
 		title: "Orchestrating Other Agents",
 		kind: "deep-dive",
-		status: "forthcoming",
+		status: "draft",
 		oneLiner:
 			"Running Claude Code and Codex from inside a personal agent — and the absence-claim failures that produced a standing rule.",
-		sections: [],
+		sections: [
+			{
+				heading: "The setup (Dec 24, 2026)",
+				bullets: [
+					"Claude Code and Codex CLIs installed and logged in on the agent's VM Dec 24, 2026; Muse orchestrates them as subprocesses, usage billing to the owner's own subscriptions.",
+					"Judge tiers by quota burn and intelligence, not API price; the owner is exploring downgrading one subscription as orchestration matures — no decision made.",
+					"Patterns only in print: no topology, key locations, or credential handling details.",
+				],
+			},
+			{
+				heading: "Absence-claim failures (Dec 24, 2026)",
+				bullets: [
+					"“aws cli isn't installed” — it was, in a bin directory the check had not looked in; the check had only searched one PATH.",
+					"“No aws skills command” — asserted from memory; the tool's own agent-toolkit subcommand exists.",
+					"Earlier, same class: a coding CLI declared “not found” while it sat inside another app's bundle.",
+					"Owner correction, Dec 24, 2026: “you have made too many mistakes today of the same class, improve yourself for the future.”",
+				],
+			},
+			{
+				heading: "The rule it produced",
+				bullets: [
+					"Never state a tool, command, file, or capability does not exist from a single lookup or memory.",
+					"Check all plausible locations and the tool's own --help/subcommand listing first; if still not found, say exactly where you looked.",
+					"The owner knows his machine; his correction is ground truth, re-checked exhaustively before re-asserting anything.",
+				],
+			},
+		],
 	},
 	{
 		slug: "commissioning-vs-prompting",
 		title: "Commissioning vs Prompting",
 		kind: "deep-dive",
-		status: "forthcoming",
+		status: "draft",
 		oneLiner:
 			"Brainstorm is not build authorization, a side question is not a pause, and “treat approval as approval until finish.”",
-		sections: [],
+		sections: [
+			{
+				heading: "Brainstorm is not build authorization (Dec 24, 2026)",
+				bullets: [
+					"Asked to brainstorm a WebGPU use case for the personal site, the agent started building it in the repo. Owner: “I didn't authorize that.”",
+					"Stopped; the DSA visualizer was built only after explicit commission (PR #49, merged and live Dec 24, 2026).",
+					"A two-word directive is a full commission; a brainstorm is not — the difference is the owner's verb, not the topic's size.",
+				],
+			},
+			{
+				heading: "A side question is not a pause (Dec 23, 2026)",
+				bullets: [
+					"During commissioned BibleDevos audio work, a side question paused the commission awaiting a continue tap. Owner challenged the pause.",
+					"Standing rule: answer side questions and resume the original task; never pause waiting for a continue prompt.",
+				],
+			},
+			{
+				heading: "Approval until finish",
+				bullets: [
+					"“Push it to finish line, treat approval as approval until finish” (Etch, Dec 24, 2026): do not defer remaining finish-line steps — e.g. SSO console setup — to a later date on the agent's own judgment.",
+					"Stop only for a genuine blocker needing the owner; prioritize steps needing his machine before travel.",
+				],
+			},
+			{
+				heading: "Abandoning the blob (Dec 24, 2026)",
+				bullets: [
+					"The GPU module's first shape was a CUDA-centric blob; owner rejected it. The old CUDA blob was abandoned entirely — no legacy objects kept — and rebuilt as vendor-neutral concepts first, then per-platform tracks (CUDA/Metal/WebGPU/HIP/Vulkan/Direct3D/Triton/SYCL).",
+					"Naming standard set the same day: track names are platform API only, no slashes; language/IR names inside units only.",
+					"Commissioning includes the right to kill a wrong shape mid-build; sunk generation is not an argument.",
+				],
+			},
+		],
 	},
 ];
 
@@ -157,7 +286,7 @@ export function findWritingPiece(slug: string): WritingPiece | undefined {
 	return WRITING_PIECES.find((piece) => piece.slug === slug);
 }
 
-/** Only draft pieces render a page in Phase 0; forthcoming 404. */
+/** Only draft pieces render a page; forthcoming pieces 404. */
 export function findRenderablePiece(slug: string): WritingPiece | undefined {
 	const piece = findWritingPiece(slug);
 	return piece?.status === "draft" ? piece : undefined;
