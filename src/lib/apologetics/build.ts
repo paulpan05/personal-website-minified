@@ -15,7 +15,9 @@ import type {
   ArgumentBullet,
   ArgumentSection,
   ArgumentSectionId,
+  ClaimConnection,
   ClaimStatus,
+  ObjectionEntry,
 } from '@/lib/apologetics/types'
 
 /**
@@ -169,6 +171,8 @@ export interface UnitSpec {
   prompts: PromptSpec[]
   /** Go-deeper reading in order: [sourceId, note]. */
   reading: Array<[string, string]>
+  connections?: ClaimConnection[]
+  objections?: ObjectionEntry[]
 }
 
 const SECTION_TITLES: Record<ArgumentSectionId, string> = {
@@ -240,6 +244,8 @@ export function makeUnit(spec: UnitSpec): ApologeticsUnit {
     prompts,
     rubrics,
     coverage,
+    connections: spec.connections,
+    objections: spec.objections,
     sources: spec.reading.map(([id, note]) => ({
       ...sourceLinks([id])[0],
       note,

@@ -42,17 +42,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Scripture: reliability and authority',
     summary:
       'Canon, manuscripts, translation, archaeology, prophecy, and alleged contradictions — stated accurately.',
-    plannedTopics: [
-      'How we got the Bible: canon formation',
-      'Manuscript evidence and textual criticism',
-      'Old Testament textual history',
-      'Translation: why translations differ',
-      'Archaeology and the Bible',
-      'Prophecy claims handled carefully',
-      'Alleged contradictions and harmonization limits',
-      'Inspiration and inerrancy: definitions and positions',
-      'Moral objections to Scripture',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'C',
