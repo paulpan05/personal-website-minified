@@ -11,8 +11,12 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
 
 - `npm run dev` / `npm run build` / `npm run start` / `npm run lint`
 - `npm test` — self-sufficient: installs Playwright browsers (`pretest`),
-  builds, starts `next start -p 3100`, runs smoke tests (route 200s +
-  mobile overflow + study-tab privacy). No manual setup.
+  builds, starts `next start -p 3100`, runs the Playwright suite in
+  `tests/` (smoke/routes, content + citations, auth, hosts, cooking,
+  lectures/library, media tokens, video metadata, visualizer).
+  No manual setup.
+- `npm run citations` — citation-coverage report without a build
+  (the same check `tests/content.spec.ts` enforces).
 - Cloudflare dashboard Build command must be
   `npx @opennextjs/cloudflare build`. `npm run preview` serves the Worker
   build locally on `:8787` — kill it and any `workerd` leftovers when done.
@@ -60,13 +64,24 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
   tap/Escape/navigation, toggle pinned top-right via flex order). The
   footer repeats the section links. Keep footer `.site-links` rules out
   of nav-only selectors.
-- No snapshot/image tests. One suite: `tests/smoke.spec.ts` (route 200s +
-  mobile overflow + study-tab privacy, runs in `npm test`). Screenshot-
+- No snapshot/image tests; the Playwright suite in `tests/` runs in
+  `npm test`. Screenshot-
   check visual changes at desktop + 390px widths using Playwright's
   bundled chromium — never the system-Chrome `--screenshot` CLI, which
   mis-scales viewports and produces false overflow alarms. Capture
   full-page (`fullPage: true`) screenshots, scroll through step by step.
 - Keep `/test-results` and `/playwright-report` out of git (ignored).
+- Both apex domains are production (`paulpan.net` + `panpaul.com`, and
+  their study/cooking subdomains): derive links, auth senders, and
+  redirects from the request host, never hardcode one domain. Counts
+  shown in copy/UI (sections, units, cards, nav items) are derived
+  from the registry/content at render — never hardcode a set number
+  or grid size; new sections must flow in without copy edits.
+- Dashboard work is API-first: scoped Cloudflare (Workers/D1/R2/DNS,
+  both zones) and GitHub (Contents) API tokens drive deploy
+  verification, D1, DNS, R2, and branch cleanup from the CLI; the
+  signed-in browser is only for token creation, Google OAuth
+  console work, and visual QA. Never commit token values.
 
 ## Study hub + D1 + judge
 
@@ -80,7 +95,7 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
   sign-in). Identity is Better Auth session only, fail-closed
   (`src/lib/study/identity.ts`). Progress syncs in D1
   (`study_*` tables partitioned by user + section, migrations
-  `0005`–`0011`). Sections are registry-driven
+  `0005`–`0011`; cooking adds `0012`, see below). Sections are registry-driven
   (`src/lib/study/sections.ts`): type/guards, hub, nav (primary +
   grouped More overflow), lecture whitelist, draft kinds
   (`<section>-rubric`/`-code`), and attempt scoping derive from it;
@@ -133,9 +148,13 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
   unit registers a `metadata.json` sidecar in R2 next to its media,
   aggregated by `GET /api/video-metadata` (`src/lib/study/lectures.ts`
   holds types/fetch only, `library.ts` family structure only; never
-  commit durations/chapters). SD practice is self-judged against rubrics (no AI
-  grading), DSA exercises are server-judged, library has no judged
-  practice.
+  commit durations/chapters). Media URLs require a signed expiring
+  token (`/api/media-token`, unit-scoped; no download/PiP affordance);
+  the player shows a tier toggle only when metadata has more than
+  one tier (single-tier units show duration only, no "short" label).
+  SD practice is self-judged against rubrics (no AI
+  grading), DSA exercises are server-judged, library/GPU-platforms
+  have coverage-derived cards/quiz but no judged practice.
 - Study data lives in the `personal-website` D1 database (binding
   `DB`). The retired blog-search feature, its tables, and migrations
   `0001`–`0004` were removed in Dec 2026, and the old search-named
