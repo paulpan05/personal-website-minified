@@ -155,6 +155,10 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "microsoft-direct3d12-docs", title: "Microsoft Direct3D 12 programming guide (official documentation, Windows-only)", shortLabel: "Microsoft Direct3D 12 docs", url: "https://learn.microsoft.com/en-us/windows/win32/direct3d12/directx-12-programming-guide", kind: "official-doc" },
   { id: "microsoft-directml-docs", title: "Microsoft DirectML documentation (official documentation, Windows-only)", shortLabel: "Microsoft DirectML docs", url: "https://learn.microsoft.com/en-us/windows/win32/api/_directml/", kind: "official-doc" },
   { id: "microsoft-pix-docs", title: "Microsoft PIX documentation (official documentation, Windows-only)", shortLabel: "Microsoft PIX docs", url: "https://learn.microsoft.com/en-us/windows/pix/overview", kind: "official-doc" },
+  { id: "triton-docs", title: "Triton documentation — programming guide, tutorials, language API (official documentation)", shortLabel: "Triton docs", url: "https://triton-lang.org/", kind: "official-doc" },
+  { id: "khronos-opencl-spec", title: "Khronos OpenCL specification (official specification, unified)", shortLabel: "Khronos OpenCL spec", url: "https://registry.khronos.org/OpenCL/specs/unified/html/OpenCL_C.html", kind: "official-doc" },
+  { id: "khronos-sycl-spec", title: "Khronos SYCL 2020 specification (official specification)", shortLabel: "Khronos SYCL 2020 spec", url: "https://registry.khronos.org/SYCL/specs/sycl-2020/html/sycl-2020.html", kind: "official-doc" },
+  { id: "intel-oneapi-docs", title: "Intel oneAPI programming guide (official documentation, vendor layer)", shortLabel: "Intel oneAPI docs", url: "https://www.intel.com/content/www/us/en/docs/oneapi/programming-guide/2024-2/onednn-usage.html", kind: "official-doc" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(
