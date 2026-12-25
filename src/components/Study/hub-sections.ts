@@ -23,6 +23,11 @@ import {
   PRACTICE as MOBILE_PRACTICE,
   UNITS as MOBILE_UNITS,
 } from '@/lib/study/mobile/content'
+import {
+  CARDS as RELIABILITY_CARDS,
+  PRACTICE as RELIABILITY_PRACTICE,
+  UNITS as RELIABILITY_UNITS,
+} from '@/lib/study/reliability/content'
 import type { StudySection } from '@/lib/study/sections'
 
 /**
@@ -146,6 +151,18 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
     practiceTitle: {
       code: (id) => MOBILE_EXERCISES.find((e) => e.id === id)?.title,
       rubric: (id) => MOBILE_PRACTICE.find((p) => p.id === id)?.title,
+    },
+  },  reliability: {
+    unitCount: RELIABILITY_UNITS.length,
+    cardCount: RELIABILITY_CARDS.length,
+    detail: (body) => {
+      const attempts = (body.rubricAttempts as unknown[]) ?? []
+      return attempts.length
+        ? `${attempts.length} self-judged rubric attempt${attempts.length === 1 ? '' : 's'}`
+        : 'No rubric attempts yet'
+    },
+    practiceTitle: {
+      rubric: (id) => RELIABILITY_PRACTICE.find((p) => p.id === id)?.title,
     },
   },
 }

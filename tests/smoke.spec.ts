@@ -23,6 +23,8 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/system-design/practice/pastebin",
 		"/leadership",
 		"/leadership/practice/design-doc-full",
+		"/reliability",
+		"/reliability/practice/reliability-slo-proposal",
 		"/gpu",
 		"/gpu/practice/gpu-ex-roofline-verdict",
 		"/gpu/practice/gpu-matrix-unit-design",
@@ -67,6 +69,8 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		["/mobile", "Mobile Study"],
 		["/mobile/practice/mobile-ex-sync-conflict", "Mobile Study"],
 		["/mobile/practice/mobile-platform-decision", "Mobile Study"],
+		["/reliability", "Reliability &amp; Cost Study"],
+		["/reliability/practice/reliability-slo-proposal", "Reliability &amp; Cost Study"],
 		["/finance/compounding", "Compounding"],
 		["/quiz", "Daily quiz"],
 	] as const) {
@@ -82,6 +86,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		"/ai-engineering/practice/no-such-item",
 		"/gpu/practice/no-such-item",
 		"/mobile/practice/no-such-item",
+		"/reliability/practice/no-such-item",
 		// Clean break: pre-refactor prompt id does not redirect.
 		"/gpu/practice/gpu-tensor-core-design",
 	]) {
@@ -91,7 +96,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 
 	const gone = await request.get(`${baseURL}/study`, { maxRedirects: 0 });
 	expect(gone.status()).toBe(404);
-	for (const route of ["/system-design", "/dsa", "/leadership", "/ai-engineering", "/gpu", "/gpu/platforms", "/mobile", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
+	for (const route of ["/system-design", "/dsa", "/leadership", "/ai-engineering", "/gpu", "/gpu/platforms", "/mobile", "/reliability", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
 		const main = await request.get(`http://127.0.0.1:3100${route}`, {
 			headers: { host: "paulpan.net" },
 			maxRedirects: 0,

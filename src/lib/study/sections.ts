@@ -111,6 +111,17 @@ export const SECTION_REGISTRY = [
     blurb:
       'Mobile development for beginners through advanced, both iOS and Android in every unit (concepts first, platform specifics labeled), from official Apple/Google documentation, RFC 9110/9111, DDIA, Shapiro et al. CRDTs, and Fowler, with Normal and Accelerated plans, flashcards, quiz, judged surrogate exercises, and rubric-judged design practice. No Swift/Kotlin judging — real app builds are unjudged local lab; store policies live in a dated appendix.',
   },
+  {
+    id: 'reliability',
+    label: 'Reliability & Cost',
+    navLabel: 'Reliability',
+    route: '/reliability',
+    practiceKinds: ['rubric'],
+    lectureSectionId: 'reliability',
+    navGroup: 'Engineering',
+    blurb:
+      'Production reliability and cost engineering from vetted sources (SRE book and Workbook, Art of Capacity Planning, DDIA, Gregg, Nygard, Basiri et al. chaos engineering, Cloud FinOps, Accelerate with survey limits stated), with Normal and Accelerated plans, flashcards, quiz, and rubric-judged artifact practice. Vendor-adjacent sources (Observability Engineering, FinOps Framework, AWS Well-Architected pillars) are labeled and paired with vendor-neutral sources.',
+  },
 ] as const satisfies readonly StudySectionDef[]
 
 export type StudySection = (typeof SECTION_REGISTRY)[number]['id']

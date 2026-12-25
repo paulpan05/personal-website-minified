@@ -43,6 +43,7 @@ const FIXTURE: VideoMetadata = {
 		"ai-engineering": {},
 		gpu: {},
 		mobile: {},
+		reliability: {},
 		dsa: {
 			"complexity-amortized": { short: tier(535), deep: tier(890) },
 		},
@@ -133,7 +134,7 @@ test("sidecars fold into the aggregate under their key identity", () => {
 	const metadata: VideoMetadata = {
 		version: 1,
 		generatedAt: null,
-		lectures: { "system-design": {}, dsa: {}, leadership: {}, "ai-engineering": {}, gpu: {}, mobile: {} },
+		lectures: { "system-design": {}, dsa: {}, leadership: {}, "ai-engineering": {}, gpu: {}, mobile: {}, reliability: {} },
 		library: {},
 		gpuPlatforms: {},
 	};
@@ -255,7 +256,7 @@ test("gpu platform sidecars fold and select by family/platform", () => {
 	const metadata: VideoMetadata = {
 		version: 1,
 		generatedAt: null,
-		lectures: { "system-design": {}, dsa: {}, leadership: {}, "ai-engineering": {}, gpu: {}, mobile: {} },
+		lectures: { "system-design": {}, dsa: {}, leadership: {}, "ai-engineering": {}, gpu: {}, mobile: {}, reliability: {} },
 		library: {},
 		gpuPlatforms: {},
 	};
