@@ -56,7 +56,7 @@ import { homedir, tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 
 const LANGUAGES = ['cpp', 'java', 'python', 'go', 'javascript']
-const SECTIONS = ['system-design', 'dsa', 'leadership', 'ai-engineering', 'gpu']
+const SECTIONS = ['system-design', 'dsa', 'leadership', 'ai-engineering', 'gpu', 'mobile']
 const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip', 'vulkan', 'directx', 'triton', 'opencl-sycl']
 const TIERS = ['short', 'deep']
 

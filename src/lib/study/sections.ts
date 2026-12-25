@@ -100,6 +100,17 @@ export const SECTION_REGISTRY = [
     blurb:
       'Vendor-neutral GPU concepts from vetted sources (PMPP, Roofline and FlashAttention papers, Narayanan et al.), with Normal and Accelerated plans, flashcards, quiz, judged CPU-surrogate exercises, and rubric-judged design practice. Platform APIs live in the separate GPU Platforms tracks; the judge has no GPU, so real kernel writing is unjudged local lab.',
   },
+  {
+    id: 'mobile',
+    label: 'Mobile',
+    navLabel: 'Mobile',
+    route: '/mobile',
+    practiceKinds: ['code', 'rubric'],
+    lectureSectionId: 'mobile',
+    navGroup: 'Engineering',
+    blurb:
+      'Mobile development for beginners through advanced, both iOS and Android in every unit (concepts first, platform specifics labeled), from official Apple/Google documentation, RFC 9110/9111, DDIA, Shapiro et al. CRDTs, and Fowler, with Normal and Accelerated plans, flashcards, quiz, judged surrogate exercises, and rubric-judged design practice. No Swift/Kotlin judging — real app builds are unjudged local lab; store policies live in a dated appendix.',
+  },
 ] as const satisfies readonly StudySectionDef[]
 
 export type StudySection = (typeof SECTION_REGISTRY)[number]['id']
