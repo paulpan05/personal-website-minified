@@ -7,7 +7,7 @@ import {
 } from './platforms'
 
 /**
- * WebGPU/WGSL track reference tables (GPU Platforms). Official
+ * WebGPU track reference tables (WGSL named inside units) (GPU Platforms). Official
  * claims only: W3C WebGPU specification and W3C WGSL specification
  * (Candidate Recommendation track). Features/limits beyond the core
  * are explicitly feature-gated in the specs; rows label them so.
@@ -37,7 +37,7 @@ function t(
     relatedUnits:
       GPU_PLATFORM_FAMILIES.find((f) => f.id === family)?.relatedUnits ?? [],
     guaranteeLegend: GPU_PLATFORM_GUARANTEE_LEGEND,
-    entry: { ...entry, platform: 'WebGPU / WGSL' },
+    entry: { ...entry, platform: 'WebGPU' },
   }
 }
 

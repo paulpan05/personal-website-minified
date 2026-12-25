@@ -11,6 +11,7 @@ import { useVideoMetadata } from '@/lib/study/use-video-metadata'
 import {
   GPU_PLATFORMS,
   GPU_PLATFORM_FAMILIES,
+  GPU_PLATFORM_DESCRIPTORS,
   GPU_PLATFORM_LABELS,
   gpuPlatformFamily,
   gpuPlatformFileUrl,
@@ -119,8 +120,8 @@ function ReferenceTable({ table }: { table: GpuPlatformReferenceTable }) {
 
 /**
  * GPU Platforms: topic families × platform tracks (CUDA, Metal,
- * WebGPU/WGSL, HIP/ROCm, Vulkan, DirectX/DirectML, Triton, and
- * the combined OpenCL/SYCL/oneAPI track), the Language Library
+ * WebGPU, HIP, Vulkan, Direct3D, Triton, and
+ * SYCL), the Language Library
  * shape. All tracks always surface — separate videos/tables per platform, no
  * toggle or filter hiding tracks. Family detail reuses
  * LecturePlayer (progress keyed gpu-platforms/<family>/<platform>)
@@ -162,6 +163,10 @@ export default function GpuPlatformsSection() {
         <article className="study-lib-detail">
           <h2>{family.title}</h2>
           <p>{family.blurb}</p>
+          <p className="study-unit-meta">
+            {GPU_PLATFORM_LABELS[detailPlatform]} —{' '}
+            {GPU_PLATFORM_DESCRIPTORS[detailPlatform]}
+          </p>
           <div
             className="study-lib-picker"
             role="group"
@@ -254,11 +259,11 @@ export default function GpuPlatformsSection() {
   return (
     <div className="study-study">
       <p>
-        Separate tracks per platform — CUDA, Metal, WebGPU/WGSL,
-        HIP/ROCm, Vulkan, DirectX/DirectML (Windows-only), and
-        Triton are never combined; OpenCL/SYCL/oneAPI is one
-        combined track with its layers distinguished. Every track
-        is always shown.
+        Separate tracks per platform — CUDA, Metal, WebGPU,
+        HIP, Vulkan, Direct3D (Windows-only), Triton, and
+        SYCL are never combined. Track names are the platform
+        API only; kernel language, IR, runtime, and ML library
+        are named inside each unit. Every track is always shown.
         Concepts first in{' '}
         <Link href="/gpu">vendor-neutral GPU concepts</Link>; this
         section is the per-platform API surface from official

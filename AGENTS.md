@@ -111,11 +111,11 @@ Workers via OpenNext. Canonical origin:
   (labeled NVIDIA example; vendor names elsewhere are labeled
   examples, never the core). GPU Platforms (`/gpu/platforms`) is the
   Language-Library shape for GPU APIs: topic families x separate
-  CUDA / Metal / WebGPU-WGSL / HIP-ROCm / Vulkan /
-  DirectX-DirectML (Windows-only) / Triton / combined
-  OpenCL-SYCL-oneAPI (owner-directed combination, layers
-  distinguished) tracks, all shown, never combined beyond that
-  or hidden behind a toggle; not a registry section
+  CUDA / Metal / WebGPU / HIP / Vulkan /
+  Direct3D (Windows-only) / Triton / SYCL tracks, all shown,
+  never combined or hidden behind a toggle. Track names are
+  platform API only, no slashes (owner standard Dec 24, 2026);
+  language/IR/runtime/ML library named inside units only; not a registry section
   (`GPU_PLATFORMS_DEF`), assessment progress section `gpu-platforms`,
   reference tables in `src/lib/study/gpu/platform-*.ts`, lectures
   under R2 `gpu-platforms/<family>/<platform>/` via

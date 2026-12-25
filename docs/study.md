@@ -42,18 +42,18 @@ only needed to save/sync progress:
   for GPU APIs — topic families (device/queue setup, kernel
   launch/dispatch, memory, synchronization, workgroup memory,
   atomics, matrix/tensor ops, profiling/debugging,
-  multi-device/collectives) x separate CUDA, Metal, WebGPU/WGSL,
-  HIP/ROCm, Vulkan, DirectX/DirectML (Windows-only), Triton, and
-  the combined OpenCL/SYCL/oneAPI track (owner-directed
-  combination, layers distinguished in its tables), all shown,
-  never combined beyond that and never hidden
+  multi-device/collectives) x separate CUDA, Metal, WebGPU,
+  HIP, Vulkan, Direct3D (Windows-only), Triton, and SYCL,
+  all shown, never combined and never hidden
   behind a toggle/filter. Each family x platform table covers
   imports/includes, constructions/setup, calls/dispatch, and
   internal implementation/execution model from official docs only
-  (NVIDIA CUDA, Apple Metal/MSL, W3C WebGPU/WGSL, AMD HIP/ROCm,
-  Khronos Vulkan, Microsoft Direct3D 12/DirectML, Triton,
-  Khronos OpenCL + SYCL 2020, Intel oneAPI as labeled vendor
-  layer),
+  (track names are platform API only, no slashes — owner
+  standard Dec 24, 2026; layers named inside units: NVIDIA
+  CUDA C++, Apple Metal/MSL, W3C WebGPU/WGSL, AMD HIP C++ on
+  ROCm, Khronos Vulkan/SPIR-V, Microsoft Direct3D 12/HLSL
+  with DirectML, Triton, Khronos SYCL with OpenCL and Intel
+  oneAPI layers),
   with guarantee labels (`documented` / `implementation-note` /
   `not-guaranteed`) and explicit `partial` / `not-supported`
   support where a platform lacks the facility. Cards/quiz per
@@ -397,9 +397,9 @@ structure in `library.ts` fails the tables generator loudly.
 
 ## GPU platforms
 
-Topic families x platform tracks (CUDA, Metal, WebGPU/WGSL,
-HIP/ROCm, Vulkan, DirectX/DirectML — Windows-only, Triton, and
-the combined OpenCL/SYCL/oneAPI track), authored separately per
+Topic families x platform tracks (CUDA, Metal, WebGPU,
+HIP, Vulkan, Direct3D — Windows-only, Triton, and SYCL),
+authored separately per
 platform from official docs
 only; every family has a table on every platform, with explicit
 `partial` / `not-supported` where the facility is absent. UI:
@@ -429,8 +429,9 @@ Only ingress: `GET|HEAD /api/gpu-platform/[family]/[platform]/[file]`
 Range/ETag/`Cache-Control: public`). GPU Systems concept lectures
 use the ordinary `lectures/gpu/<unit-id>/` keys. Wiring a lecture
 batch = upload the media files per family x platform (separate
-lecture per track; the combined OpenCL/SYCL/oneAPI track gets
-one lecture per family distinguishing the layers), register each sidecar
+lecture per track; the SYCL track gets one lecture per
+family distinguishing its OpenCL/oneAPI layers inside the
+unit), register each sidecar
 (`node scripts/backfill-video-metadata.mjs --upload --only
 gpu-platforms/<family>/<platform>`); a combination with no sidecar
 renders the explicit "generating" state.

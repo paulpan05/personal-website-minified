@@ -127,7 +127,7 @@ export const GPU_PLATFORMS_DEF = {
   route: '/gpu/platforms',
   navGroup: 'Reference',
   blurb:
-    'GPU platform tracks generated separately per platform — CUDA, Metal, WebGPU/WGSL, HIP/ROCm, Vulkan, DirectX/DirectML (Windows-only), Triton, OpenCL/SYCL/oneAPI (combined track): device/queue setup, dispatch, memory, synchronization, workgroup memory, atomics, matrix ops, profiling, and collectives from official documentation, with guarantee-labeled reference tables. Each platform has its own track, videos, and reference tables; all tracks are always shown.',
+    'GPU platform tracks generated separately per platform — CUDA, Metal, WebGPU, HIP, Vulkan, Direct3D (Windows-only), Triton, SYCL: device/queue setup, dispatch, memory, synchronization, workgroup memory, atomics, matrix ops, profiling, and collectives from official documentation, with guarantee-labeled reference tables. Each platform has its own track, videos, and reference tables; all tracks are always shown.',
 } as const
 
 export const LIBRARY_DEF = {

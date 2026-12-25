@@ -44,7 +44,7 @@ const FAMILY_SOURCE_ID: Partial<Record<string, Partial<Record<GpuPlatform, strin
   synchronization: { webgpu: 'w3c-wgsl-spec', metal: 'apple-msl-spec' },
 }
 
-// The combined OpenCL/SYCL/oneAPI track cites all three layers:
+// The SYCL track cites its OpenCL and oneAPI layers inside units:
 // its rows distinguish OpenCL, SYCL, and the oneAPI vendor layer,
 // so no single source covers a card.
 const EXTRA_SOURCE_IDS: Partial<Record<GpuPlatform, string[]>> = {

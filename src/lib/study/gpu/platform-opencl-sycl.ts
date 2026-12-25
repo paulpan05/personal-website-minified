@@ -7,7 +7,7 @@ import {
 } from './platforms'
 
 /**
- * OpenCL / SYCL / oneAPI combined track (GPU Platforms, owner
+ * SYCL track (OpenCL/oneAPI layers inside units) (GPU Platforms, owner
  * direction Dec 24, 2026: one combined track, layers distinguished
  * honestly in every table).
  *
@@ -55,7 +55,7 @@ function t(
     relatedUnits:
       GPU_PLATFORM_FAMILIES.find((f) => f.id === family)?.relatedUnits ?? [],
     guaranteeLegend: GPU_PLATFORM_GUARANTEE_LEGEND,
-    entry: { ...entry, platform: 'OpenCL / SYCL / oneAPI' },
+    entry: { ...entry, platform: 'SYCL' },
   }
 }
 

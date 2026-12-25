@@ -14,8 +14,8 @@ import { OPENCL_SYCL_TABLES } from './platform-opencl-sycl'
 /**
  * GPU Platforms reference tables: families × platforms, one table
  * per combination, authored separately per platform track (never
- * combined, except the owner-directed combined OpenCL/SYCL/oneAPI
- * track, whose tables distinguish the layers). Every family has a
+ * combined; the SYCL track's tables distinguish its OpenCL and
+ * oneAPI layers inside the unit). Every family has a
  * table on every platform; where a
  * platform lacks the facility, the table says so explicitly with
  * support 'partial'/'not-supported' instead of omitting the track.

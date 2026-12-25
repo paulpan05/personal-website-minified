@@ -3,13 +3,18 @@
  * Language Library shape applied to GPU APIs (Dec 24, 2026 owner
  * direction). The vendor-neutral concepts live in the `gpu` section
  * (/gpu); this section (/gpu/platforms) holds the per-platform
- * surfaces — CUDA, Metal, WebGPU/WGSL, HIP/ROCm, Vulkan,
- * DirectX/DirectML (Windows-only), Triton, and the combined
- * OpenCL/SYCL/oneAPI track (owner direction Dec 24, 2026: one
- * combined track, layers distinguished in its tables) — as
- * separate tracks, all shown, never combined beyond that one
- * owner-directed combination and never hidden behind a
+ * surfaces — CUDA, Metal, WebGPU, HIP, Vulkan, Direct3D
+ * (Windows-only), Triton, and SYCL — as separate tracks, all
+ * shown, never combined and never hidden behind a
  * toggle/filter (owner rule from the Language Library).
+ * Naming standard (owner, Dec 24, 2026): track names are the
+ * platform API only, no slashes. Kernel language, IR, runtime/
+ * stack, and ML library (WGSL, ROCm, MSL, SPIR-V, HLSL,
+ * DirectML, OpenCL, oneAPI, ...) are named inside units only
+ * (descriptors, tables, lectures), never in track names. The
+ * SYCL track's tables distinguish its OpenCL and oneAPI layers
+ * inside the unit; ids/keys (directx, opencl-sycl) are stable
+ * internal identifiers, not display names.
  *
  * Videos live in the private R2 bucket `study-lectures` under
  * `gpu-platforms/<family>/<platform>/<file>` (same six files as
@@ -41,12 +46,30 @@ export type GpuPlatform = (typeof GPU_PLATFORMS)[number]
 export const GPU_PLATFORM_LABELS: Record<GpuPlatform, string> = {
   cuda: 'CUDA',
   metal: 'Metal',
-  webgpu: 'WebGPU / WGSL',
-  hip: 'HIP / ROCm',
+  webgpu: 'WebGPU',
+  hip: 'HIP',
   vulkan: 'Vulkan',
-  directx: 'DirectX / DirectML',
+  directx: 'Direct3D',
   triton: 'Triton',
-  'opencl-sycl': 'OpenCL / SYCL / oneAPI',
+  'opencl-sycl': 'SYCL',
+}
+
+/**
+ * Inside-unit layer descriptor per track: vendor, kernel
+ * language/IR, runtime/stack or ML library. Shown in unit
+ * detail only, never as part of the track name.
+ */
+export const GPU_PLATFORM_DESCRIPTORS: Record<GpuPlatform, string> = {
+  cuda: 'NVIDIA platform and runtime; kernels in CUDA C++',
+  metal: 'Apple API; kernels in the Metal Shading Language (MSL)',
+  webgpu: 'W3C API; compute shaders in WGSL',
+  hip: 'AMD API; kernels in HIP C++ on the ROCm stack',
+  vulkan: 'Khronos API; GLSL/HLSL shaders compiled to SPIR-V',
+  directx:
+    'Microsoft Direct3D 12 API (Windows-only); HLSL compute shaders, DirectML ML library',
+  triton: 'Python kernel language and compiler over GPU backends',
+  'opencl-sycl':
+    'Khronos SYCL model; OpenCL layer and Intel oneAPI stack distinguished inside the unit',
 }
 
 export function isGpuPlatform(value: unknown): value is GpuPlatform {
