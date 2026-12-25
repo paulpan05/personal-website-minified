@@ -119,6 +119,71 @@ export function buildCardQueue(
   }
 }
 
+/* ---- SM-2 grading (shared by Study and Apologetics cards) ---- */
+
+export interface CardStateLike extends CardRowLike {
+  ease: number
+  interval_days: number
+  repetitions: number
+}
+
+export interface Sm2Grade {
+  ease: number
+  intervalDays: number
+  repetitions: number
+  dueAt: string
+}
+
+/**
+ * SM-2 step for one grade. Quality follows the Study buttons:
+ * 0 Again, 3 Hard, 4 Good, 5 Easy. A lapse (quality < 3) resets
+ * repetitions; Again re-dues in ~15 minutes (0.01d) so the card
+ * requeues this session, Hard in 1d. Passing grades walk
+ * 1d → 6d → interval × ease, Easy × 1.3 bonus. Ease moves by the
+ * classic SM-2 delta, floored at 1.3. Progression is read from
+ * the saved row — grading never resets a mature card to day one
+ * unless it actually lapsed.
+ */
+export function gradeCardSm2(
+  row: CardStateLike | null | undefined,
+  quality: number,
+  nowMs: number,
+): Sm2Grade {
+  let ease = row?.ease ?? 2.5
+  let repetitions = row?.repetitions ?? 0
+  let interval = row?.interval_days ?? 0
+  if (quality < 3) {
+    repetitions = 0
+    interval = quality === 0 ? 0.01 : 1
+  } else {
+    repetitions += 1
+    interval =
+      repetitions === 1 ? 1 : repetitions === 2 ? 6 : Math.max(1, interval * ease)
+    if (quality === 5) interval *= 1.3
+  }
+  ease = Math.max(
+    1.3,
+    ease + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)),
+  )
+  return {
+    ease,
+    intervalDays: interval,
+    repetitions,
+    dueAt: new Date(nowMs + interval * 86400000).toISOString(),
+  }
+}
+
+/**
+ * localStorage key counting brand-new cards introduced today for a
+ * section, so buildCardQueue's daily cap holds across sessions
+ * (pass the stored count as `introducedToday`). Per browser, like
+ * the signed-out progress mirror; signed-in sync still owns the
+ * card rows themselves.
+ */
+export function introducedTodayKey(section: string, nowMs: number): string {
+  return `study:new-cards:${section}:${new Date(nowMs).toISOString().slice(0, 10)}`
+}
+
 /** Due counts for hub/Today without building a session queue. */
 export function dueCardCounts(
   totalCards: number,

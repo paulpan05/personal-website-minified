@@ -9,6 +9,8 @@ import {
   computePace,
   computeStreak,
   DEFAULT_NEW_CARDS_PER_DAY,
+  gradeCardSm2,
+  introducedTodayKey,
   shuffleQuiz,
   validateWeeklyHours,
 } from '@/lib/study/polish-logic'
@@ -303,7 +305,22 @@ export default function StudySection(props: StudySectionProps) {
     openUnit: (unitId) => setOpenUnitId(unitId),
   }
   const nextUnits = planUnits.filter((u) => !done(u.id)).slice(0, 3)
-  const cardQueue = buildCardQueue(cards, cardById, now, newCardsPerDay)
+  // Daily new-card cap counts cards already introduced today in
+  // this browser (Cards increments the counter on each new grade);
+  // without this the cap reset every session.
+  const introducedToday =
+    typeof window === 'undefined'
+      ? 0
+      : Number(
+          window.localStorage.getItem(introducedTodayKey(section, now)) ?? 0,
+        ) || 0
+  const cardQueue = buildCardQueue(
+    cards,
+    cardById,
+    now,
+    newCardsPerDay,
+    introducedToday,
+  )
   const nextPracticeItem = props.nextPractice?.(state) ?? null
   const activeExtra = tabs.find((t) => t.id === tab)
 
@@ -947,29 +964,17 @@ function Cards({
   } | null>(null)
   const [syncError, setSyncError] = useState('')
   const card = session[0]
-  const introducedKey = `study:new-cards:${section}:${new Date().toISOString().slice(0, 10)}`
+  const [introducedKey] = useState(() =>
+    introducedTodayKey(section, Date.now()),
+  )
 
   const grade = useCallback(
     (quality: number) => {
       if (!card) return
       const row = cardById.get(card.id) ?? null
       const wasNew = !row
-      let ease = row?.ease ?? 2.5
-      let repetitions = row?.repetitions ?? 0
-      let interval = row?.interval_days ?? 0
-      if (quality < 3) {
-        repetitions = 0
-        interval = quality === 0 ? 0.01 : 1
-      } else {
-        repetitions += 1
-        interval =
-          repetitions === 1 ? 1 : repetitions === 2 ? 6 : Math.max(1, interval * ease)
-        if (quality === 5) interval *= 1.3
-      }
-      ease = Math.max(
-        1.3,
-        ease + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)),
-      )
+      const { ease, intervalDays: interval, repetitions, dueAt } =
+        gradeCardSm2(row, quality, Date.now())
       // Optimistic: advance immediately, sync in background.
       setLastGrade({ card, prev: row, wasNew })
       setRevealed(false)
@@ -992,7 +997,7 @@ function Cards({
           ease,
           intervalDays: interval,
           repetitions,
-          dueAt: new Date(Date.now() + interval * 86400000).toISOString(),
+          dueAt,
         },
         { reload: false },
       ).then((ok) => {

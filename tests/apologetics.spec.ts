@@ -10,6 +10,20 @@ import {
 } from "../src/lib/apologetics/claim-status";
 import { SOURCE_BY_ID } from "../src/lib/study/sources";
 import {
+	apologeticsCardPool,
+	argumentMapEdges,
+	argumentSectionAnchor,
+	filterObjections,
+	objectionIndex,
+	objectionSettings,
+} from "../src/lib/apologetics/platform";
+import {
+	buildCardQueue,
+	dueCardCounts,
+	gradeCardSm2,
+	introducedTodayKey,
+} from "../src/lib/study/polish-logic";
+import {
 	rubricGateStatus,
 	scoreRubric,
 } from "../src/lib/study/rubric-logic";
@@ -268,6 +282,8 @@ test("100% of surfaces pass the clipping gate at 390px and 360px", async ({
 	test.setTimeout(600_000);
 	const surfaces = [
 		"/apologetics",
+		"/apologetics/objections",
+		"/apologetics/review",
 		UNIT_PATH,
 		`${UNIT_PATH}/cards`,
 		`${UNIT_PATH}/quiz`,
@@ -569,4 +585,297 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	).toBeVisible();
 	await page.goto("/apologetics");
 	await expect(page.getByText("completed").first()).toBeVisible();
+});
+
+test("objection finder index: derived, complete, mutation fails", () => {
+	const index = objectionIndex(APOLOGETICS_UNITS);
+	const sum = APOLOGETICS_UNITS.reduce(
+		(n, u) => n + (u.objections?.length ?? 0),
+		0,
+	);
+	expect(index.length).toBe(sum);
+	expect(sum).toBeGreaterThan(0);
+	// Every unit contributes exactly its own objections.
+	for (const unit of APOLOGETICS_UNITS) {
+		expect(
+			index.filter((e) => e.unitId === unit.id).length,
+			unit.id,
+		).toBe(unit.objections?.length ?? 0);
+		expect(unit.objections?.length ?? 0, `${unit.id} has objections`).toBeGreaterThan(0);
+		expect(unit.connections?.length ?? 0, `${unit.id} has connections`).toBeGreaterThan(0);
+	}
+	// Known-bad mutation: dropping a unit must shrink the index —
+	// proves the count is derived, not a hand-maintained list.
+	expect(objectionIndex(APOLOGETICS_UNITS.slice(1)).length).toBeLessThan(sum);
+	// Static finder/review segments never collide with a unit id.
+	expect(APOLOGETICS_UNITS.some((u) => u.id === "objections")).toBe(false);
+	expect(APOLOGETICS_UNITS.some((u) => u.id === "review")).toBe(false);
+	// Every entry points at a real section of its unit, with anchor.
+	for (const entry of index) {
+		const unit = APOLOGETICS_UNITS.find((u) => u.id === entry.unitId)!;
+		expect(unit.sections.some((sec) => sec.id === entry.sectionId)).toBe(true);
+		expect(entry.href).toBe(
+			`/apologetics/${entry.unitId}#${argumentSectionAnchor(entry.sectionId)}`,
+		);
+		expect(entry.says.length).toBeGreaterThan(0);
+		expect(entry.response.length).toBeGreaterThan(0);
+	}
+	// Settings + filtering are derived from the index.
+	const settings = objectionSettings(index);
+	expect(settings).toEqual(
+		[...new Set(index.map((e) => e.setting))].sort((a, b) =>
+			a.localeCompare(b),
+		),
+	);
+	// Setting filter is text matching (settings are descriptive
+	// sentences, mostly unique): every term must appear.
+	const settingWord = index[0].setting
+		.replace(/[^a-zA-Z ]/g, "")
+		.split(/\s+/)
+		.sort((a, b) => b.length - a.length)[0];
+	const bySetting = filterObjections(index, "", settingWord);
+	expect(bySetting.length).toBeGreaterThan(0);
+	expect(
+		bySetting.every((e) =>
+			e.setting.toLowerCase().includes(settingWord.toLowerCase()),
+		),
+	).toBe(true);
+	expect(bySetting.length).toBe(
+		index.filter((e) =>
+			e.setting.toLowerCase().includes(settingWord.toLowerCase()),
+		).length,
+	);
+	const word = index[0].says
+		.replace(/[^a-zA-Z ]/g, "")
+		.split(/\s+/)
+		.sort((a, b) => b.length - a.length)[0];
+	const hits = filterObjections(index, word.toUpperCase(), "");
+	expect(hits.length).toBeGreaterThan(0);
+	expect(hits.every((e) => e.says.toLowerCase().includes(word.toLowerCase()))).toBe(true);
+	expect(filterObjections(index, "zzz-no-such-objection-zzz", "")).toEqual([]);
+});
+
+test("argument map edges: derived from connections, empty without", () => {
+	for (const unit of APOLOGETICS_UNITS) {
+		const edges = argumentMapEdges(unit);
+		expect(edges.length, unit.id).toBe(unit.connections?.length ?? 0);
+		edges.forEach((edge, i) => {
+			const c = unit.connections![i];
+			expect(edge).toEqual({
+				from: c.from,
+				to: c.to,
+				relation: c.relation,
+				alternative: c.alternative,
+				status: c.status,
+			});
+		});
+	}
+	const bare = { ...UNIT, connections: undefined };
+	expect(argumentMapEdges(bare)).toEqual([]);
+});
+
+test("SRS: SM-2 progression preserved, cross-unit queue + daily cap", () => {
+	const now = Date.parse("2026-12-25T12:00:00Z");
+	// New card: Good -> 1d, rep 1, ease unchanged at quality 4.
+	const g1 = gradeCardSm2(null, 4, now);
+	expect(g1).toMatchObject({ repetitions: 1, intervalDays: 1, ease: 2.5 });
+	// Second Good -> 6d; third -> interval x ease (never reset).
+	const row = (g: typeof g1) => ({
+		card_id: "c",
+		ease: g.ease,
+		interval_days: g.intervalDays,
+		repetitions: g.repetitions,
+		due_at: g.dueAt,
+	});
+	const g2 = gradeCardSm2(row(g1), 4, now);
+	expect(g2).toMatchObject({ repetitions: 2, intervalDays: 6 });
+	const g3 = gradeCardSm2(row(g2), 4, now);
+	expect(g3.repetitions).toBe(3);
+	expect(g3.intervalDays).toBeCloseTo(15);
+	// Easy bonus + ease up; Hard (quality 3) still progresses, ease down.
+	const easy = gradeCardSm2(row(g2), 5, now);
+	expect(easy.intervalDays).toBeCloseTo(15 * 1.3);
+	expect(easy.ease).toBeCloseTo(2.6);
+	const hard = gradeCardSm2(row(g2), 3, now);
+	expect(hard.repetitions).toBe(3);
+	expect(hard.ease).toBeLessThan(2.5);
+	// Again lapses: repetitions reset, ~15min re-due, ease drops, floored.
+	const again = gradeCardSm2(row(g3), 0, now);
+	expect(again.repetitions).toBe(0);
+	expect(again.intervalDays).toBeCloseTo(0.01);
+	expect(again.ease).toBeLessThan(g3.ease);
+	expect(gradeCardSm2({ ...row(g3), ease: 1.3 }, 0, now).ease).toBe(1.3);
+	expect(new Date(g1.dueAt).getTime()).toBe(now + 86_400_000);
+
+	// Cross-unit pool + queue: due reviews uncapped, new capped by
+	// allowance minus already-introduced-today.
+	const pool = apologeticsCardPool(APOLOGETICS_UNITS);
+	expect(pool.length).toBe(
+		APOLOGETICS_UNITS.reduce((n, u) => n + u.cards.length, 0),
+	);
+	expect(new Set(pool.map((c) => c.unitId)).size).toBe(APOLOGETICS_UNITS.length);
+	const rows = new Map([
+		[pool[0].id, { card_id: pool[0].id, due_at: "2026-12-24T00:00:00Z" }],
+		[pool[1].id, { card_id: pool[1].id, due_at: "2027-01-01T00:00:00Z" }],
+	]);
+	const q = buildCardQueue(pool, rows, now, 20, 15);
+	expect(q.dueReviews).toBe(1);
+	expect(q.newIncluded).toBe(5);
+	expect(q.queue[0].id).toBe(pool[0].id);
+	expect(q.queue).toHaveLength(6);
+	// Cap fully consumed today: only the due review remains.
+	expect(buildCardQueue(pool, rows, now, 20, 20).queue.map((c) => c.id)).toEqual([
+		pool[0].id,
+	]);
+	expect(dueCardCounts(pool.length, [...rows.values()], now)).toEqual({
+		dueReviews: 1,
+		newCards: pool.length - 2,
+		dueTotal: pool.length - 1,
+	});
+	expect(introducedTodayKey("apologetics", now)).toBe(
+		"study:new-cards:apologetics:2026-12-25",
+	);
+});
+
+test("objection finder UI: search, setting filter, section deep link", async ({
+	page,
+}) => {
+	test.setTimeout(180_000);
+	const index = objectionIndex(APOLOGETICS_UNITS);
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto("/apologetics");
+	await expect(
+		page.getByRole("link", { name: `Objection finder (${index.length})` }),
+	).toBeVisible();
+	await expect(page.getByRole("link", { name: /Review due \(\d+ due/ })).toBeVisible();
+	await page.getByRole("link", { name: /Objection finder/ }).click();
+	await expect(page).toHaveURL(/\/apologetics\/objections$/);
+	await expect(page.locator(".apologetics-objection")).toHaveCount(index.length);
+
+	// Search by a distinctive word from a real objection.
+	const entry = index[0];
+	const word = entry.says
+		.replace(/[^a-zA-Z ]/g, "")
+		.split(/\s+/)
+		.sort((a, b) => b.length - a.length)[0];
+	await page.getByLabel("Search what they say").fill(word);
+	const expected = filterObjections(index, word, "").length;
+	await expect(page.locator(".apologetics-objection")).toHaveCount(expected);
+	await expect(page.getByText(`“${entry.says}”`)).toBeVisible();
+	await expect(page.getByText(entry.response.slice(0, 60))).toBeVisible();
+
+	// Setting text filter narrows to entries whose setting matches.
+	await page.getByLabel("Search what they say").fill("");
+	const settingWord = entry.setting
+		.replace(/[^a-zA-Z ]/g, "")
+		.split(/\s+/)
+		.sort((a, b) => b.length - a.length)[0];
+	await page.getByLabel("Filter by setting").fill(settingWord);
+	await expect(page.locator(".apologetics-objection")).toHaveCount(
+		filterObjections(index, "", settingWord).length,
+	);
+
+	// Deep link lands on the unit section anchor.
+	await page.getByLabel("Filter by setting").fill("");
+	await page.getByLabel("Search what they say").fill(word);
+	await page
+		.locator(`a[href="${entry.href}"]`)
+		.first()
+		.click();
+	await expect(page).toHaveURL(
+		new RegExp(`${entry.unitId}#${argumentSectionAnchor(entry.sectionId)}$`),
+	);
+	await expect(
+		page.locator(`#${argumentSectionAnchor(entry.sectionId)}`),
+	).toBeVisible();
+});
+
+test("argument map UI: diagram edges + text table alternative", async ({
+	page,
+}) => {
+	const edges = argumentMapEdges(UNIT);
+	expect(edges.length).toBeGreaterThan(0);
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(UNIT_PATH);
+	await expect(page.locator(".apologetics-map")).toBeVisible();
+	await expect(page.locator(".apologetics-map-edge")).toHaveCount(edges.length);
+	await expect(page.locator(".apologetics-map-node").first()).toHaveText(
+		edges[0].from,
+	);
+	// Text alternative: table with one row per edge, all fields.
+	await page
+		.getByText("Text version of the argument map (table)")
+		.click();
+	const rows = page.locator(".apologetics-map-table tbody tr");
+	await expect(rows).toHaveCount(edges.length);
+	await expect(rows.first()).toContainText(edges[0].from);
+	await expect(rows.first()).toContainText(edges[0].relation);
+	await expect(rows.first()).toContainText(edges[0].to);
+	await expect(rows.first()).toContainText(edges[0].alternative);
+	await expect(rows.first()).toContainText(edges[0].status);
+	expect(await clippingFailures(page)).toEqual([]);
+});
+
+test("review queue UI: signed-out due card, cap held, SM-2 grade saved", async ({
+	page,
+}) => {
+	test.setTimeout(180_000);
+	const pool = apologeticsCardPool(APOLOGETICS_UNITS);
+	const dueCard = pool[0];
+	// Seed local progress: one mature card due yesterday, daily cap
+	// already consumed today, so the queue is exactly that card.
+	await page.addInitScript(
+		({ cardId }) => {
+			const yesterday = new Date(Date.now() - 86_400_000).toISOString();
+			window.localStorage.setItem(
+				"study:local-progress:apologetics",
+				JSON.stringify({
+					topics: [],
+					cards: [
+						{
+							card_id: cardId,
+							ease: 2.5,
+							interval_days: 6,
+							repetitions: 2,
+							due_at: yesterday,
+						},
+					],
+					quizAttempts: [],
+					practiceSessions: [],
+					settings: { "apologetics.newCardsPerDay": "5" },
+					activity: [],
+					submissions: [],
+					rubricAttempts: [],
+				}),
+			);
+			const key = `study:new-cards:apologetics:${new Date()
+				.toISOString()
+				.slice(0, 10)}`;
+			window.localStorage.setItem(key, "5");
+		},
+		{ cardId: dueCard.id },
+	);
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto("/apologetics/review");
+	await expect(page.getByText(/1 due for review · 0 new today/)).toBeVisible();
+	await expect(page.locator(`[data-card-id="${dueCard.id}"]`)).toBeVisible();
+	await page.getByRole("button", { name: "Reveal answer" }).click();
+	// Hard/Good/Easy all present alongside Again.
+	for (const name of ["Again", "Hard", "Good", "Easy"]) {
+		await expect(page.getByRole("button", { name, exact: true })).toBeVisible();
+	}
+	await page.getByRole("button", { name: "Good", exact: true }).click();
+	await expect(page.getByText("Deck complete")).toBeVisible();
+	// Progression preserved: rep 2 -> 3, interval 6d -> 15d (6 x 2.5),
+	// not reset to a fixed 1d.
+	const local = await page.evaluate(() => {
+		const raw = window.localStorage.getItem("study:local-progress:apologetics");
+		return raw ? JSON.parse(raw) : null;
+	});
+	const row = local.cards.find(
+		(c: { card_id: string }) => c.card_id === dueCard.id,
+	);
+	expect(row.repetitions).toBe(3);
+	expect(row.interval_days).toBeCloseTo(15);
+	expect(new Date(row.due_at).getTime()).toBeGreaterThan(Date.now());
 });
