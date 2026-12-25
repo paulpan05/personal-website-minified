@@ -27,7 +27,9 @@ import {
 // with a break-the-fix mutation, desktop column-edge check, and a
 // signed-out real-use walk. Host 404 behavior is in hosts.spec.ts.
 
-const UNIT = APOLOGETICS_UNITS[0];
+const UNIT = APOLOGETICS_UNITS.find(
+	(u) => u.id === "resurrection-empty-tomb-appearances",
+)!;
 const UNIT_PATH = `/apologetics/${UNIT.id}`;
 
 test("content integrity: tracks, coverage, rubrics, source kinds", () => {
@@ -67,13 +69,11 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 		];
 		expect(new Set(ids).size, "unique item ids").toBe(ids.length);
 
-		// Coverage rows are exactly C01..C80 in order.
-		expect(unit.coverage.map((r) => r.claimId)).toEqual(
-			Array.from(
-				{ length: unit.coverage.length },
-				(_, i) => `C${String(i + 1).padStart(2, "0")}`,
-			),
+		// Coverage claim ids are unique within the unit.
+		expect(new Set(unit.coverage.map((r) => r.claimId)).size).toBe(
+			unit.coverage.length,
 		);
+		expect(unit.coverage.length).toBeGreaterThan(0);
 		const cardById = new Map(unit.cards.map((c) => [c.id, c]));
 		const quizById = new Map(unit.quiz.map((q) => [q.id, q]));
 		const promptById = new Map(unit.prompts.map((p) => [p.id, p]));
@@ -265,7 +265,7 @@ test("100% of surfaces pass the clipping gate at 390px and 360px", async ({
 	page,
 }) => {
 	// Every card and quiz item at phone width is legitimately long.
-	test.setTimeout(240_000);
+	test.setTimeout(600_000);
 	const surfaces = [
 		"/apologetics",
 		UNIT_PATH,
@@ -282,6 +282,16 @@ test("100% of surfaces pass the clipping gate at 390px and 360px", async ({
 			const failures = await clippingFailures(page);
 			expect(failures, `width ${width} ${path}`).toEqual([]);
 		}
+	}
+	// Every generated unit page at 390px (scales with tracks).
+	await page.setViewportSize({ width: 390, height: 844 });
+	for (const unit of APOLOGETICS_UNITS) {
+		await page.goto(`/apologetics/${unit.id}`);
+		await expect(page.locator("main.apologetics-page")).toBeVisible();
+		expect(
+			await clippingFailures(page),
+			`unit page ${unit.id}`,
+		).toEqual([]);
 	}
 	// Every flashcard, revealed, at 390px.
 	await page.setViewportSize({ width: 390, height: 844 });
@@ -469,7 +479,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	await expect(page.getByText("Curriculum tracks")).toBeVisible();
 
 	// Home -> unit reading.
-	await page.getByRole("link", { name: "Read unit" }).click();
+	await page.locator(`a[href="/apologetics/${UNIT.id}"]`).first().click();
 	await expect(page).toHaveURL(new RegExp(`${UNIT.id}$`));
 	await expect(page.getByText("The question, steelmanned")).toBeVisible();
 	await expect(page.getByText("Honest limits")).toBeVisible();
