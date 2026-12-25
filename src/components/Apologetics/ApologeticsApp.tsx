@@ -1,7 +1,13 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from 'react'
 import { CitationLine } from '@/components/Study/CitationLine'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
 import {
@@ -17,7 +23,26 @@ import {
   APOLOGETICS_TRACKS,
   APOLOGETICS_UNITS,
 } from '@/lib/apologetics/content'
-import type { ApologeticsUnit, ClaimStatus } from '@/lib/apologetics/types'
+import type {
+  ApologeticsCard,
+  ApologeticsUnit,
+  ClaimStatus,
+} from '@/lib/apologetics/types'
+import {
+  apologeticsCardPool,
+  argumentMapEdges,
+  argumentSectionAnchor,
+  filterObjections,
+  objectionIndex,
+  objectionSettings,
+} from '@/lib/apologetics/platform'
+import {
+  buildCardQueue,
+  DEFAULT_NEW_CARDS_PER_DAY,
+  dueCardCounts,
+  gradeCardSm2,
+  introducedTodayKey,
+} from '@/lib/study/polish-logic'
 import {
   CLAIM_STATUS_LEGEND,
   claimStatusCounts,
@@ -37,6 +62,47 @@ const SECTION = 'apologetics' as const
 
 export function unitHref(unit: ApologeticsUnit): string {
   return `/apologetics/${unit.id}`
+}
+
+export const OBJECTION_FINDER_HREF = '/apologetics/objections'
+export const REVIEW_HREF = '/apologetics/review'
+
+/** New-cards/day cap setting, same key shape as Study sections. */
+function newCardsPerDay(ctx: SectionContext | null): number {
+  const raw = ctx?.state.settings[`${SECTION}.newCardsPerDay`]
+  if (raw === undefined || Number.isNaN(Number(raw)))
+    return DEFAULT_NEW_CARDS_PER_DAY
+  return Number(raw) // 0 = no cap
+}
+
+function introducedToday(nowMs: number): number {
+  if (typeof window === 'undefined') return 0
+  return (
+    Number(window.localStorage.getItem(introducedTodayKey(SECTION, nowMs)) ?? 0) ||
+    0
+  )
+}
+
+/**
+ * Cross-unit review queue from saved card rows: due reviews first
+ * (never capped), then new cards up to today's remaining daily
+ * allowance. Rows for cards no longer in the pool are ignored so
+ * counts stay derived from current content.
+ */
+function reviewQueue(ctx: SectionContext | null, nowMs: number) {
+  const pool = apologeticsCardPool(APOLOGETICS_UNITS)
+  const poolIds = new Set(pool.map((c) => c.id))
+  const rows = (ctx?.state.cards ?? []).filter((r) => poolIds.has(r.card_id))
+  const rowById = new Map(rows.map((r) => [r.card_id, r]))
+  const queue = buildCardQueue(
+    pool,
+    rowById,
+    nowMs,
+    newCardsPerDay(ctx),
+    introducedToday(nowMs),
+  )
+  const counts = dueCardCounts(pool.length, rows, nowMs)
+  return { pool, rows, rowById, queue, counts }
 }
 
 function useApologeticsState(): { ctx: SectionContext | null; error: string } {
@@ -126,6 +192,7 @@ function unitStatus(
 
 export function ApologeticsHome({ homeHref }: { homeHref: string }) {
   const { ctx, error } = useApologeticsState()
+  const [now] = useState(() => Date.now())
   const totalCards = APOLOGETICS_UNITS.reduce((n, u) => n + u.cards.length, 0)
   const totalQuiz = APOLOGETICS_UNITS.reduce((n, u) => n + u.quiz.length, 0)
   const totalPrompts = APOLOGETICS_UNITS.reduce(
@@ -135,6 +202,10 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
   const done = APOLOGETICS_UNITS.filter(
     (u) => unitStatus(ctx, u) === 'completed',
   ).length
+  const objections = objectionIndex(APOLOGETICS_UNITS)
+  // Due count derived from saved rows + the daily new-card cap;
+  // null until progress loads so no count is fabricated.
+  const review = ctx ? reviewQueue(ctx, now) : null
 
   return (
     <main className="apologetics-page">
@@ -153,6 +224,16 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
           {APOLOGETICS_UNITS.length === 1 ? 'unit' : 'units'} · {totalCards}{' '}
           flashcards · {totalQuiz} quiz questions · {totalPrompts} practice
           prompts · {done}/{APOLOGETICS_UNITS.length} units completed
+        </p>
+        <p className="apologetics-actions">
+          <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
+            Objection finder ({objections.length})
+          </Link>
+          <Link href={REVIEW_HREF} className="apologetics-button">
+            {review
+              ? `Review due (${review.queue.dueReviews} due · ${review.queue.newIncluded} new today)`
+              : 'Review due'}
+          </Link>
         </p>
         <SyncNotice error={error} />
       </header>
@@ -253,6 +334,83 @@ function ClaimStatusLegend({ unit }: { unit: ApologeticsUnit }) {
   )
 }
 
+/* --------------------------- Argument map --------------------------- */
+
+/**
+ * Visual diagram of a unit's claim connections, derived from
+ * `unit.connections` (from → relation → to, alternative + status).
+ * Pure CSS flow (column on phones, wrapping row on wider screens),
+ * no new dependencies. The same edges are repeated as a table —
+ * the accessible text alternative — under a disclosure, so screen
+ * readers and anyone who prefers text get every edge, relation,
+ * alternative, and status without the diagram.
+ */
+function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
+  const edges = argumentMapEdges(unit)
+  if (edges.length === 0) return null
+  return (
+    <figure
+      className="apologetics-map"
+      aria-label={`Argument map: ${edges.length} connections`}
+    >
+      <figcaption className="apologetics-meta">
+        Argument map — {edges.length}{' '}
+        {edges.length === 1 ? 'connection' : 'connections'}, each with its
+        alternative explanation
+      </figcaption>
+      <ol className="apologetics-map-edges">
+        {edges.map((edge, i) => (
+          <li key={i} className="apologetics-map-edge">
+            <div className="apologetics-map-flow">
+              <span className="apologetics-map-node">{edge.from}</span>
+              <span className="apologetics-map-arrow">
+                <span aria-hidden="true">↓</span> {edge.relation}{' '}
+                <span aria-hidden="true">↓</span>
+              </span>
+              <span className="apologetics-map-node">{edge.to}</span>
+            </div>
+            <p className="apologetics-map-alternative">
+              <em>Alternative:</em> {edge.alternative}
+              <StatusBadge status={edge.status} />
+            </p>
+          </li>
+        ))}
+      </ol>
+      <details className="apologetics-map-text">
+        <summary>Text version of the argument map (table)</summary>
+        <div className="apologetics-map-table-wrap">
+          <table className="apologetics-map-table">
+            <caption>
+              Argument map for {unit.title}: every connection, its
+              relation, alternative explanation, and claim status.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">From</th>
+                <th scope="col">Relation</th>
+                <th scope="col">To</th>
+                <th scope="col">Alternative</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {edges.map((edge, i) => (
+                <tr key={i}>
+                  <td>{edge.from}</td>
+                  <td>{edge.relation}</td>
+                  <td>{edge.to}</td>
+                  <td>{edge.alternative}</td>
+                  <td>{edge.status}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </figure>
+  )
+}
+
 /* ------------------------------- Unit ------------------------------- */
 
 export function ApologeticsUnitPage({
@@ -333,7 +491,8 @@ export function ApologeticsUnitPage({
       {unit.sections.map((section) => (
         <section
           key={section.id}
-          className="apologetics-card"
+          id={argumentSectionAnchor(section.id)}
+          className="apologetics-card apologetics-anchor"
           aria-label={section.title}
         >
           <h2>{section.title}</h2>
@@ -368,6 +527,7 @@ export function ApologeticsUnitPage({
             each connection graded like any other claim. No probability
             multiplication, no freestanding percentages.
           </p>
+          <ArgumentMap unit={unit} />
           <ul className="apologetics-bullets">
             {unit.connections.map((c, i) => (
               <li key={i}>
@@ -425,6 +585,171 @@ export function ApologeticsUnitPage({
 
 /* ------------------------------ Cards ------------------------------- */
 
+/**
+ * One SM-2 card session, shared by the per-unit deck and the
+ * cross-unit due queue. Grades are Again/Hard/Good/Easy (quality
+ * 0/3/4/5, same mapping as Study) through gradeCardSm2, which
+ * reads the saved row's ease/interval/repetitions — progression
+ * is never reset by a fixed interval. Again requeues at the end
+ * of the session. Signed-out grades land in the local-state
+ * mirror; signed-in grades sync via /api/state (section
+ * `apologetics`, existing schema, no migration).
+ *
+ * The session list is snapshotted on mount: parents remount (key)
+ * to start a fresh session, so optimistic grading never reshuffles
+ * the queue under the student.
+ */
+function SrsSession({
+  initialCards,
+  ctx,
+  cardMeta,
+  empty,
+  finishedActions,
+}: {
+  initialCards: ApologeticsCard[]
+  ctx: SectionContext | null
+  /** Meta line above each card (position supplied by the session). */
+  cardMeta: (card: ApologeticsCard, position: string) => ReactNode
+  empty: ReactNode
+  finishedActions: (restart: () => void) => ReactNode
+}) {
+  // Snapshot the starting list: parents recompute the queue after
+  // each grade (local mode reloads state), and the session must
+  // not turn into the empty state or lose its restart deck.
+  const [initial] = useState<ApologeticsCard[]>(() => initialCards)
+  const [session, setSession] = useState<ApologeticsCard[]>(() => initial)
+  const [total, setTotal] = useState(() => initial.length)
+  const [doneCount, setDoneCount] = useState(0)
+  const [revealed, setRevealed] = useState(false)
+  // Cards graded this session, with their latest SM-2 row: a
+  // requeued Again card must grade from its just-saved row, not
+  // the stale snapshot in ctx (signed-in posts don't reload).
+  const gradedRows = useRef(
+    new Map<string, { ease: number; interval_days: number; repetitions: number; due_at: string }>(),
+  )
+  const card = session[0]
+
+  const grade = (quality: number) => {
+    if (!card) return
+    const now = Date.now()
+    const row =
+      gradedRows.current.get(card.id) ??
+      ctx?.state.cards.find((c) => c.card_id === card.id) ??
+      null
+    const wasNew = !row
+    const next = gradeCardSm2(
+      row ? { card_id: card.id, ...row } : null,
+      quality,
+      now,
+    )
+    gradedRows.current.set(card.id, {
+      ease: next.ease,
+      interval_days: next.intervalDays,
+      repetitions: next.repetitions,
+      due_at: next.dueAt,
+    })
+    if (wasNew) {
+      const key = introducedTodayKey(SECTION, now)
+      const introduced = Number(window.localStorage.getItem(key) ?? 0) || 0
+      window.localStorage.setItem(key, String(introduced + 1))
+    }
+    if (ctx) {
+      void ctx.post(
+        {
+          type: 'gradeCard',
+          cardId: card.id,
+          ease: next.ease,
+          intervalDays: next.intervalDays,
+          repetitions: next.repetitions,
+          dueAt: next.dueAt,
+        },
+        { reload: false },
+      )
+    }
+    setRevealed(false)
+    setSession((prev) => {
+      const rest = prev.slice(1)
+      return quality === 0 ? [...rest, card] : rest
+    })
+    if (quality === 0) setTotal((n) => n + 1)
+    else setDoneCount((n) => n + 1)
+  }
+
+  const restart = () => {
+    setSession(initial)
+    setTotal(initial.length)
+    setDoneCount(0)
+    setRevealed(false)
+  }
+
+  if (initial.length === 0) return <>{empty}</>
+  if (!card) {
+    return (
+      <article className="apologetics-card" data-card-id="end">
+        <p className="apologetics-meta">Deck complete</p>
+        <h2>{doneCount} cards reviewed</h2>
+        <p className="apologetics-actions">{finishedActions(restart)}</p>
+      </article>
+    )
+  }
+  return (
+    <article className="apologetics-card" data-card-id={card.id}>
+      <p className="apologetics-meta">
+        {cardMeta(card, `Card ${doneCount + 1} of ${total}`)}
+      </p>
+      <h2>{card.front}</h2>
+      {revealed ? (
+        <>
+          <p>
+            {card.back}
+            <CitationLine item={card} />
+          </p>
+          <p className="apologetics-actions">
+            <button
+              type="button"
+              className="apologetics-button apologetics-button-ghost"
+              onClick={() => grade(0)}
+            >
+              Again
+            </button>
+            <button
+              type="button"
+              className="apologetics-button apologetics-button-ghost"
+              onClick={() => grade(3)}
+            >
+              Hard
+            </button>
+            <button
+              type="button"
+              className="apologetics-button"
+              onClick={() => grade(4)}
+            >
+              Good
+            </button>
+            <button
+              type="button"
+              className="apologetics-button apologetics-button-ghost"
+              onClick={() => grade(5)}
+            >
+              Easy
+            </button>
+          </p>
+        </>
+      ) : (
+        <p className="apologetics-actions">
+          <button
+            type="button"
+            className="apologetics-button"
+            onClick={() => setRevealed(true)}
+          >
+            Reveal answer
+          </button>
+        </p>
+      )}
+    </article>
+  )
+}
+
 export function ApologeticsCards({
   unit,
   homeHref,
@@ -433,33 +758,8 @@ export function ApologeticsCards({
   homeHref: string
 }) {
   const { ctx, error } = useApologeticsState()
-  const [index, setIndex] = useState(0)
-  const [revealed, setRevealed] = useState(false)
-  const finished = index >= unit.cards.length
-  const card = finished ? null : unit.cards[index]
   const graded = new Set((ctx?.state.cards ?? []).map((c) => c.card_id))
   const gradedInUnit = unit.cards.filter((c) => graded.has(c.id)).length
-
-  const grade = (kind: 'again' | 'good' | 'easy') => {
-    if (!card) return
-    const now = Date.now()
-    const intervalDays = kind === 'again' ? 0 : kind === 'good' ? 1 : 4
-    if (ctx) {
-      void ctx.post(
-        {
-          type: 'gradeCard',
-          cardId: card.id,
-          ease: kind === 'again' ? 1.8 : kind === 'good' ? 2.5 : 2.8,
-          intervalDays,
-          repetitions: kind === 'again' ? 0 : 1,
-          dueAt: new Date(now + intervalDays * 86_400_000).toISOString(),
-        },
-        { reload: false },
-      )
-    }
-    setRevealed(false)
-    setIndex((i) => i + 1)
-  }
 
   return (
     <main className="apologetics-page">
@@ -470,27 +770,29 @@ export function ApologeticsCards({
         ·{' '}
         <Link href={homeHref} className="apologetics-back">
           Apologetics home
+        </Link>{' '}
+        ·{' '}
+        <Link href={REVIEW_HREF} className="apologetics-back">
+          Review due
         </Link>
       </p>
       <p className="apologetics-eyebrow">Flashcards</p>
       <h1 className="apologetics-page-title">{unit.title}</h1>
+      <p className="apologetics-meta">
+        {gradedInUnit}/{unit.cards.length} graded in your progress ·
+        Again/Hard/Good/Easy schedule each card (SM-2) — the{' '}
+        <Link href={REVIEW_HREF}>cross-unit due queue</Link> collects
+        what is due across every unit.
+      </p>
       <SyncNotice error={error} />
-      {finished ? (
-        <article className="apologetics-card" data-card-id="end">
-          <p className="apologetics-meta">Deck complete</p>
-          <h2>
-            {unit.cards.length} cards reviewed · {gradedInUnit}/
-            {unit.cards.length} graded in your progress
-          </h2>
-          <p className="apologetics-actions">
-            <button
-              type="button"
-              className="apologetics-button"
-              onClick={() => {
-                setIndex(0)
-                setRevealed(false)
-              }}
-            >
+      <SrsSession
+        initialCards={unit.cards}
+        ctx={ctx}
+        cardMeta={(_card, position) => position}
+        empty={<p className="apologetics-meta">No flashcards in this unit.</p>}
+        finishedActions={(restart) => (
+          <>
+            <button type="button" className="apologetics-button" onClick={restart}>
               Review again
             </button>
             <Link
@@ -505,65 +807,268 @@ export function ApologeticsCards({
             >
               Back to unit
             </Link>
+          </>
+        )}
+      />
+    </main>
+  )
+}
+
+/* ------------------------- Objection finder ------------------------- */
+
+/**
+ * Search every unit's objections by what a person actually says,
+ * filtered by setting. The index is derived from unit data
+ * (objectionIndex) — no hand-maintained list. Each hit shows the
+ * three-sentence response and links to the unit section it
+ * points at. Works signed out; no progress involved.
+ */
+export function ApologeticsObjectionFinder({
+  homeHref,
+}: {
+  homeHref: string
+}) {
+  const [query, setQuery] = useState('')
+  const [setting, setSetting] = useState('')
+  const index = objectionIndex(APOLOGETICS_UNITS)
+  const settings = objectionSettings(index)
+  const results = filterObjections(index, query, setting)
+
+  return (
+    <main className="apologetics-page">
+      <p>
+        <Link href={homeHref} className="apologetics-back">
+          ← Apologetics
+        </Link>
+      </p>
+      <header className="apologetics-header">
+        <p className="apologetics-eyebrow">Objection finder</p>
+        <h1>What they say — and a first answer</h1>
+        <p>
+          Every objection from every unit, indexed from the units
+          themselves. Search the words a person actually says, filter
+          by setting, read the three-sentence response, then open the
+          unit section behind it.
+        </p>
+        <p className="apologetics-meta" role="status">
+          {results.length} of {index.length} objections ·{' '}
+          {APOLOGETICS_UNITS.length} units · {settings.length} settings
+        </p>
+        <div className="apologetics-finder-controls">
+          <label className="apologetics-finder-field">
+            Search what they say
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="e.g. Constantine, suffering, science"
+            />
+          </label>
+          <label className="apologetics-finder-field">
+            Filter by setting
+            <input
+              type="search"
+              value={setting}
+              onChange={(e) => setSetting(e.target.value)}
+              placeholder="e.g. classroom, friend, pastoral"
+            />
+          </label>
+        </div>
+      </header>
+
+      {results.length === 0 ? (
+        <article className="apologetics-card">
+          <h2>No objection matches</h2>
+          <p>
+            Nothing in the index says it that way
+            {setting ? ` in a setting matching “${setting}”` : ''}. Try
+            fewer words, or clear the setting filter.
+          </p>
+          <p className="apologetics-actions">
+            <button
+              type="button"
+              className="apologetics-button"
+              onClick={() => {
+                setQuery('')
+                setSetting('')
+              }}
+            >
+              Clear search and filter
+            </button>
           </p>
         </article>
-      ) : card ? (
-        <article className="apologetics-card" data-card-id={card.id}>
-          <p className="apologetics-meta">
-            Card {index + 1} of {unit.cards.length}
+      ) : (
+        results.map((entry, i) => (
+          <article
+            key={`${entry.unitId}-${i}`}
+            className="apologetics-card apologetics-objection"
+            data-objection-unit={entry.unitId}
+          >
+            <p className="apologetics-meta">
+              {entry.setting} · Track {entry.trackId} · {entry.unitTitle}
+            </p>
+            <h2>“{entry.says}”</h2>
+            <p>{entry.response}</p>
+            <p className="apologetics-actions">
+              <Link href={entry.href} className="apologetics-button">
+                Read in {entry.unitTitle} — {entry.sectionTitle} →
+              </Link>
+            </p>
+          </article>
+        ))
+      )}
+    </main>
+  )
+}
+
+/* --------------------------- Review queue --------------------------- */
+
+/**
+ * Cross-unit SRS due queue: due reviews from every unit first
+ * (uncapped), then new cards up to today's daily allowance
+ * (buildCardQueue + introducedToday, same machinery as Study).
+ * Signed out, rows come from the local-state mirror; signed in,
+ * from /api/state section=apologetics. Same schema either way.
+ */
+export function ApologeticsReview({ homeHref }: { homeHref: string }) {
+  const { ctx, error } = useApologeticsState()
+  const [sessionKey, setSessionKey] = useState(0)
+  const [now, setNow] = useState(() => Date.now())
+  const review = ctx ? reviewQueue(ctx, now) : null
+  const cap = newCardsPerDay(ctx)
+  const nextDue = review
+    ? review.rows
+        .map((r) => r.due_at)
+        .filter((d) => new Date(d).getTime() > now)
+        .sort()[0]
+    : undefined
+  const unitById = new Map(APOLOGETICS_UNITS.map((u) => [u.id, u]))
+
+  return (
+    <main className="apologetics-page">
+      <p>
+        <Link href={homeHref} className="apologetics-back">
+          ← Apologetics
+        </Link>{' '}
+        ·{' '}
+        <Link href={OBJECTION_FINDER_HREF} className="apologetics-back">
+          Objection finder
+        </Link>
+      </p>
+      <p className="apologetics-eyebrow">Review</p>
+      <h1 className="apologetics-page-title">Due across every unit</h1>
+      <SyncNotice error={error} />
+      {!ctx || !review ? (
+        <p className="apologetics-meta" role="status">
+          Loading your review queue…
+        </p>
+      ) : (
+        <>
+          <p className="apologetics-meta" role="status">
+            {review.queue.dueReviews} due for review ·{' '}
+            {review.queue.newIncluded} new today
+            {review.queue.newHeldBack > 0
+              ? ` (${review.queue.newHeldBack} new held back by the daily cap)`
+              : ''}{' '}
+            · {review.counts.newCards} new in total ·{' '}
+            {review.pool.length} cards across {APOLOGETICS_UNITS.length}{' '}
+            units
           </p>
-          <h2>{card.front}</h2>
-          {revealed ? (
-            <>
-              <p>
-                {card.back}
-                <CitationLine item={card} />
-              </p>
-              <p className="apologetics-actions">
-                <button
-                  type="button"
-                  className="apologetics-button apologetics-button-ghost"
-                  onClick={() => grade('again')}
-                >
-                  Again
-                </button>
+          <p className="apologetics-review-cap">
+            <label>
+              New cards/day{' '}
+              <select
+                value={cap}
+                onChange={(e) => {
+                  void ctx
+                    .post({
+                      type: 'setSetting',
+                      key: `${SECTION}.newCardsPerDay`,
+                      value: e.target.value,
+                    })
+                    .then(() => setSessionKey((k) => k + 1))
+                }}
+              >
+                {[5, 10, 20, 40].map((n) => (
+                  <option key={n} value={n}>
+                    {n}
+                  </option>
+                ))}
+                <option value={0}>No cap</option>
+              </select>
+            </label>{' '}
+            <span className="apologetics-meta">
+              Due reviews are never capped; the cap only paces new cards.
+            </span>
+          </p>
+          <SrsSession
+            key={sessionKey}
+            initialCards={review.queue.queue as ApologeticsCard[]}
+            ctx={ctx}
+            cardMeta={(card, position) => {
+              const unit = unitById.get(card.unitId)
+              return (
+                <>
+                  {position}
+                  {unit ? (
+                    <>
+                      {' · '}
+                      <Link href={unitHref(unit)}>{unit.title}</Link>
+                    </>
+                  ) : null}
+                </>
+              )
+            }}
+            empty={
+              <article className="apologetics-card" data-card-id="end">
+                <p className="apologetics-meta">Queue empty</p>
+                <h2>Nothing due right now</h2>
+                <p>
+                  {nextDue
+                    ? `Next card comes due ${new Date(nextDue).toLocaleDateString()}. `
+                    : ''}
+                  {review.counts.newCards > 0
+                    ? 'New cards are held back by today’s cap — raise it above, or come back tomorrow.'
+                    : 'Every card has been introduced and none is due.'}
+                </p>
+                <p className="apologetics-actions">
+                  <Link href={homeHref} className="apologetics-button">
+                    Back to units
+                  </Link>
+                  <Link
+                    href={OBJECTION_FINDER_HREF}
+                    className="apologetics-button apologetics-button-ghost"
+                  >
+                    Objection finder
+                  </Link>
+                </p>
+              </article>
+            }
+            finishedActions={() => (
+              <>
                 <button
                   type="button"
                   className="apologetics-button"
-                  onClick={() => grade('good')}
+                  onClick={() => {
+                    void ctx.reload().then(() => {
+                      setNow(Date.now())
+                      setSessionKey((k) => k + 1)
+                    })
+                  }}
                 >
-                  Good
+                  Check for more due
                 </button>
-                <button
-                  type="button"
+                <Link
+                  href={homeHref}
                   className="apologetics-button apologetics-button-ghost"
-                  onClick={() => grade('easy')}
                 >
-                  Easy
-                </button>
-              </p>
-            </>
-          ) : (
-            <p className="apologetics-actions">
-              <button
-                type="button"
-                className="apologetics-button"
-                onClick={() => setRevealed(true)}
-              >
-                Reveal answer
-              </button>
-              <button
-                type="button"
-                className="apologetics-button apologetics-button-ghost"
-                disabled={index === 0}
-                onClick={() => setIndex((i) => Math.max(0, i - 1))}
-              >
-                ← Previous card
-              </button>
-            </p>
-          )}
-        </article>
-      ) : null}
+                  Back to units
+                </Link>
+              </>
+            )}
+          />
+        </>
+      )}
     </main>
   )
 }

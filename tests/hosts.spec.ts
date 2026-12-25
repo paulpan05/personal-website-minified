@@ -652,6 +652,8 @@ test("apologetics subdomains serve Apologetics at the root, 404 other apps", asy
 				"Extraordinary claims",
 			],
 			["/sign-in", "Sign in"],
+			["/apologetics/objections", "Objection finder"],
+			["/apologetics/review", "Due across every unit"],
 		] as const) {
 			const res = await request.get(`${ORIGIN}${route}`, {
 				headers: { host },
@@ -735,6 +737,8 @@ test("main, study, cooking, and etch hosts 404 Apologetics routes", async ({
 			`${APOLOGETICS_UNIT}/quiz`,
 			`${APOLOGETICS_UNIT}/practice`,
 			`${APOLOGETICS_UNIT}/practice/prompt-extraordinary-evidence`,
+			"/apologetics/objections",
+			"/apologetics/review",
 		]) {
 			const res = await request.get(`${ORIGIN}${route}`, {
 				headers: { host },
