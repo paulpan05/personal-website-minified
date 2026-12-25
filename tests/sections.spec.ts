@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import {
 	ASSESSMENT_SECTIONS,
+	GPU_PLATFORMS_DEF,
 	LIBRARY_DEF,
 	NAV_ENTRIES,
 	SECTION_REGISTRY,
@@ -54,15 +55,23 @@ test("registry drives section identity", () => {
 		expect(sectionDef(section.id)).toBe(section);
 	}
 	expect(isStudySection("library")).toBe(false);
+	expect(isStudySection("gpu-platforms")).toBe(false);
 	expect(isStudySection("leadership")).toBe(true); // pilot section
 	expect(isStudySection("gpu")).toBe(true);
 	expect(sectionDef("gpu").practiceKinds).toEqual(["code", "rubric"]);
 	expect(isAssessmentSection("library")).toBe(true);
-	expect(ASSESSMENT_SECTIONS).toEqual([...STUDY_SECTIONS, LIBRARY_DEF.id]);
-	expect(NAV_ENTRIES.map((e) => e.id)).toEqual([
+	expect(isAssessmentSection("gpu-platforms")).toBe(true);
+	expect(ASSESSMENT_SECTIONS).toEqual([
 		...STUDY_SECTIONS,
 		LIBRARY_DEF.id,
+		GPU_PLATFORMS_DEF.id,
 	]);
+	expect(NAV_ENTRIES.map((e) => e.id)).toEqual([
+		...STUDY_SECTIONS,
+		GPU_PLATFORMS_DEF.id,
+		LIBRARY_DEF.id,
+	]);
+	expect(GPU_PLATFORMS_DEF.route).toBe("/gpu/platforms");
 });
 
 test("nav layout keeps current sections visible, overflow groups", () => {
@@ -224,8 +233,8 @@ test("judge exercises resolve across registered sections", () => {
 		expect(gpuResolved.section).toBe("gpu");
 	}
 	expect(resolveExercise("gpu-ex-roofline-verdict", "dsa")).toBeNull();
-	expect(rubricForPrompt("gpu", "gpu-tensor-core-design")).toBeTruthy();
-	expect(rubricForPrompt("dsa", "gpu-tensor-core-design")).toBeUndefined();
+	expect(rubricForPrompt("gpu", "gpu-matrix-unit-design")).toBeTruthy();
+	expect(rubricForPrompt("dsa", "gpu-matrix-unit-design")).toBeUndefined();
 });
 
 test("migration 0011 adds section columns, backfills, indexes", () => {

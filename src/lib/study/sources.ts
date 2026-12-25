@@ -145,6 +145,12 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "nvidia-h100-official", title: "NVIDIA H100 Tensor Core GPU product specifications (official; dated appendix source)", shortLabel: "NVIDIA H100 specs (official)", url: "https://www.nvidia.com/en-us/data-center/h100.html", kind: "official-doc" },
   { id: "nvidia-a100-datasheet", title: "NVIDIA A100 Tensor Core GPU datasheet (official; dated appendix source)", shortLabel: "NVIDIA A100 datasheet", url: "https://images.nvidia.com/data-center/a100/a100-datasheet.pdf", kind: "official-doc" },
   { id: "nsight-compute-docs", title: "NVIDIA Nsight Compute documentation (official documentation)", shortLabel: "Nsight Compute docs", url: "https://docs.nvidia.com/nsight-compute/", kind: "official-doc" },
+  { id: "apple-metal-docs", title: "Apple Metal documentation — Performing calculations on a GPU (official documentation)", shortLabel: "Apple Metal docs", url: "https://developer.apple.com/documentation/metal/performing-calculations-on-a-gpu", kind: "official-doc" },
+  { id: "apple-msl-spec", title: "Apple Metal Shading Language Specification (official documentation)", shortLabel: "Metal Shading Language Spec", url: "https://developer.apple.com/metal/Metal-Shading-Language-Specification.pdf", kind: "official-doc" },
+  { id: "w3c-webgpu-spec", title: "W3C WebGPU specification (official, Candidate Recommendation track)", shortLabel: "W3C WebGPU spec", url: "https://www.w3.org/TR/webgpu/", kind: "official-doc" },
+  { id: "w3c-wgsl-spec", title: "W3C WebGPU Shading Language (WGSL) specification (official)", shortLabel: "W3C WGSL spec", url: "https://www.w3.org/TR/WGSL/", kind: "official-doc" },
+  { id: "amd-hip-docs", title: "AMD HIP documentation — HIP C++ language extensions (official documentation)", shortLabel: "AMD HIP docs", url: "https://rocm.docs.amd.com/projects/HIP/en/latest/how-to/hip_cpp_language_extensions.html", kind: "official-doc" },
+  { id: "amd-rocm-docs", title: "AMD ROCm documentation — GPU programming on ROCm (official documentation)", shortLabel: "AMD ROCm docs", url: "https://rocmdocs.amd.com/en/latest/reference/hip-programming.html", kind: "official-doc" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(

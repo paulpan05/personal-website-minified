@@ -23,7 +23,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     title: 'Roofline Verdict',
     difficulty: 'Warm-up',
     statement:
-      'For each kernel, given peak TFLOPS (for its precision), HBM bandwidth in GB/s, total FLOPs, and bytes moved from HBM, compute the roofline bound in TFLOPS: bound = min(peak, flops / bytes * bandwidth / 1000). Classify as memory-bound when bound < peak, otherwise compute-bound (an exact tie is compute-bound).',
+      'For each kernel, given peak TFLOPS (for its precision), device-memory bandwidth in GB/s, total FLOPs, and bytes moved from device memory, compute the roofline bound in TFLOPS: bound = min(peak, flops / bytes * bandwidth / 1000). Classify as memory-bound when bound < peak, otherwise compute-bound (an exact tie is compute-bound).',
     inputFormat:
       'First line: integer T. Each of the next T lines: peakTflops bandwidthGBs flops bytes (numbers; flops and bytes may be large).',
     outputFormat:
@@ -44,15 +44,15 @@ export const GPU_EXERCISES: ExercisePublic[] = [
   },
   {
     id: 'gpu-ex-grid-indexing',
-    unitId: 'cuda-programming-model',
+    unitId: 'gpu-execution-model',
     title: 'Grid Indexing Desk',
     difficulty: 'Warm-up',
     statement:
-      'A 1D kernel launch covers n elements with blockSize threads per block. Report the number of blocks and idle (out-of-range) threads in the launch. Then answer q index queries: for a global thread index, report its blockIdx and threadIdx, or out if the index is not a valid element index (index < 0 or index >= n). When n = 0 there are no blocks and no idle threads.',
+      'A 1D kernel launch covers n elements with blockSize threads per workgroup. Report the number of blocks and idle (out-of-range) threads in the launch. Then answer q index queries: for a global thread index, report its workgroupId and localId, or out if the index is not a valid element index (index < 0 or index >= n). When n = 0 there are no blocks and no idle threads.',
     inputFormat:
       'First line: n blockSize q. Second line (present when q > 0): q integers, the query indices.',
     outputFormat:
-      'First line: blocks idleThreads. Then q lines, each either "blockIdx threadIdx" or "out".',
+      'First line: blocks idleThreads. Then q lines, each either "workgroupId localId" or "out".',
     constraints: [
       '0 <= n <= 10^18, 1 <= blockSize <= 1024, 0 <= q <= 100000',
       'Query indices fit in signed 64-bit; use 64-bit arithmetic',
@@ -61,7 +61,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     sampleOutput: '4 24\n0 0\n3 231\nout\n',
     hints: [
       'Blocks are ceiling division; idle threads are blocks*blockSize - n (with n=0 special-cased).',
-      'blockIdx = index / blockSize, threadIdx = index % blockSize, after the range check.',
+      'workgroupId = index / blockSize, localId = index % blockSize, after the range check.',
     ],
     sources: [GPU_SOURCES.cudaGuide, GPU_SOURCES.pmpp],
     ...cudaGuideRef('Programming Model, Thread Hierarchy (indexing and grid sizing)'),
@@ -72,7 +72,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     title: 'Transaction Counting',
     difficulty: 'Medium',
     statement:
-      'A warp of 32 lanes reads global memory: lane i reads the 4-byte element at byte address offset + i*stride. Count the distinct 32-byte sectors touched. Separately, the warp reads shared memory: lane i reads 4-byte word index i*bankStride, where bank = wordIndex mod 32. Report the bank-conflict degree: the maximum number of lanes hitting one bank at distinct addresses. Lanes reading the same address broadcast and count once (so bankStride = 0 gives degree 1).',
+      'A warp of 32 lanes reads global memory: lane i reads the 4-byte element at byte address offset + i*stride. Count the distinct 32-byte sectors touched. Separately, the warp reads on-chip scratchpad memory: lane i reads 4-byte word index i*bankStride, where bank = wordIndex mod 32. Report the bank-conflict degree: the maximum number of lanes hitting one bank at distinct addresses. Lanes reading the same address broadcast and count once (so bankStride = 0 gives degree 1).',
     inputFormat: 'One line: strideBytes offsetBytes bankStrideWords (integers).',
     outputFormat: 'One line: sectors conflictDegree.',
     constraints: [
@@ -86,7 +86,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
       'For banks, group lanes by bank but collapse identical addresses first.',
     ],
     sources: [GPU_SOURCES.cudaBestPractices, GPU_SOURCES.pmpp],
-    ...bestPracticesRef('Ch. 9, Memory Optimizations (coalesced access; shared memory bank conflicts)'),
+    ...bestPracticesRef('Ch. 9, Memory Optimizations (coalesced access; on-chip scratchpad memory bank conflicts)'),
   },
   {
     id: 'gpu-ex-occupancy-calculator',
@@ -94,27 +94,27 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     title: 'Occupancy Calculator',
     difficulty: 'Medium',
     statement:
-      'Simplified occupancy model (no allocation-granularity rounding): resident blocks per SM are limited by threads (floor(maxThreadsPerSM / threadsPerBlock)), registers (floor(regsPerSM / (regsPerThread*threadsPerBlock)), unlimited when regsPerThread = 0), shared memory (floor(sharedPerSMKB / sharedPerBlockKB), unlimited when sharedPerBlockKB = 0), and maxBlocksPerSM. Report resident blocks, active warps (blocks * ceil(threadsPerBlock/32)), occupancy percent (activeWarps / maxWarpsPerSM * 100), and the binding limiter name. On ties for the minimum, report the first in this order: registers, shared, threads, blocks. Unlimited limiters never bind.',
+      'Simplified occupancy model (no allocation-granularity rounding): resident workgroups per compute unit are limited by threads (floor(maxThreadsPercompute unit / threadsPerBlock)), registers (floor(regsPercompute unit / (regsPerThread*threadsPerBlock)), unlimited when regsPerThread = 0), on-chip scratchpad memory (floor(sharedPerSMKB / sharedPerBlockKB), unlimited when sharedPerBlockKB = 0), and maxBlocksPercompute unit. Report resident workgroups, active warps (blocks * ceil(threadsPerBlock/32)), occupancy percent (activeWarps / maxWarpsPercompute unit * 100), and the binding limiter name. On ties for the minimum, report the first in this order: registers, scratchpad, threads, workgroups. Unlimited limiters never bind.',
     inputFormat:
-      'One line: threadsPerBlock regsPerThread sharedPerBlockKB maxThreadsPerSM maxBlocksPerSM regsPerSM sharedPerSMKB maxWarpsPerSM.',
+      'One line: threadsPerBlock regsPerThread sharedPerBlockKB maxThreadsPercompute unit maxBlocksPercompute unit regsPercompute unit sharedPerSMKB maxWarpsPercompute unit.',
     outputFormat:
-      'One line: blocks activeWarps occupancyPercent (exactly 2 decimals) limiter, where limiter is registers, shared, threads, or blocks.',
+      'One line: blocks activeWarps occupancyPercent (exactly 2 decimals) limiter, where limiter is registers, scratchpad, threads, or workgroups.',
     constraints: [
-      'threadsPerBlock >= 1; all other values >= 0; maxWarpsPerSM >= 1',
-      'Shared-memory values are integers (KB); a block that fits nowhere gives 0 blocks and 0.00 percent',
+      'threadsPerBlock >= 1; all other values >= 0; maxWarpsPercompute unit >= 1',
+      'Shared-memory values are integers (KB); a workgroup that fits nowhere gives 0 blocks and 0.00 percent',
     ],
     sampleInput: '256 64 48 2048 32 65536 164 64\n',
     sampleOutput: '3 24 37.50 shared\n',
     hints: [
-      'Compute each limiter’s block count separately, then take the minimum; the sample is shared-memory bound (floor(164/48)=3).',
-      'Warps per block round up: a 100-thread block still occupies 4 warps.',
+      'Compute each limiter’s workgroup count separately, then take the minimum; the sample is scratchpad bound (floor(164/48)=3).',
+      'Warps per workgroup round up: a 100-workgroup still occupies 4 warps.',
     ],
     sources: [GPU_SOURCES.cudaBestPractices, GPU_SOURCES.cudaGuide],
     ...bestPracticesRef('Ch. 10, Execution Configuration Optimizations (occupancy limiters)'),
   },
   {
     id: 'gpu-ex-tiled-matmul-traffic',
-    unitId: 'tiling-shared-memory-matmul',
+    unitId: 'tiling-onchip-matmul',
     title: 'Tiled Matmul Traffic',
     difficulty: 'Medium',
     statement:
@@ -164,7 +164,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     title: 'Online Softmax Attention',
     difficulty: 'Hard',
     statement:
-      'Single-query scaled dot-product attention: scores s_i = dot(q, K_i) / sqrt(d) for i in 0..n-1, output = sum_i softmax(s)_i * V_i. Process keys in blocks of blockSize using online softmax (running max, running sum, rescaling) so the computation is numerically stable for large scores; the result must equal exact softmax attention. Print 0.000000 rather than -0.000000 for values that round to zero.',
+      'Single-query scaled dot-product attention: scores s_i = dot(q, K_i) / sqrt(d) for i in 0..n-1, output = sum_i softmax(s)_i * V_i. Process keys in workgroups of blockSize using online softmax (running max, running sum, rescaling) so the computation is numerically stable for large scores; the result must equal exact softmax attention. Print 0.000000 rather than -0.000000 for values that round to zero.',
     inputFormat:
       'First line: d n blockSize. Second line: d numbers (query). Next n lines: d numbers each (keys). Next n lines: d numbers each (values).',
     outputFormat: 'One line: d output numbers, each with exactly 6 decimal places.',
@@ -186,7 +186,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
   },
   {
     id: 'gpu-ex-ring-allreduce-cost',
-    unitId: 'collectives-nccl',
+    unitId: 'collectives-cost-models',
     title: 'Ring All-Reduce Cost Model',
     difficulty: 'Medium',
     statement:
@@ -206,7 +206,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     ],
     sources: [GPU_SOURCES.nccl],
     ...synth(
-      'Original cost-model exercise for collectives-nccl: ring byte count derived from the reduce-scatter + all-gather decomposition in NCCL Collective Operations, with a stated simplified tree model.',
+      'Original cost-model exercise for collectives-cost-models: ring byte count derived from the reduce-scatter + all-gather decomposition in NCCL Collective Operations, with a stated simplified tree model.',
     ),
   },
 ]

@@ -15,6 +15,7 @@ import type { LectureTier } from '@/lib/study/lecture-logic'
  *
  *   lectures/<lectureSectionId>/<unit-id>/metadata.json
  *   library/<family>/<language>/metadata.json
+ *   gpu-platforms/<family>/<platform>/metadata.json
  *
  *   { "version": 1, "kind": "lecture", "section": "dsa",
  *     "unitId": "hash-tables", "title": "…", "updatedAt": "…Z",
@@ -25,7 +26,8 @@ import type { LectureTier } from '@/lib/study/lecture-logic'
  *                "deep": { … } } }
  *
  * Library sidecars use "kind": "library" with "family"/"language"
- * instead of "section"/"unitId". The API route aggregates every
+ * instead of "section"/"unitId"; GPU Platforms sidecars use
+ * "kind": "gpu-platform" with "family"/"platform". The API route aggregates every
  * sidecar server-side (see video-metadata-handler.ts); components
  * fetch that aggregate via useVideoMetadata(). A unit with no
  * sidecar (or a tier with no positive duration) is simply absent
@@ -61,6 +63,7 @@ export interface VideoMetadata {
   generatedAt: string | null
   lectures: Record<StudySection, Record<string, UnitLectures>>
   library: Record<string, Partial<Record<string, UnitLectures>>>
+  gpuPlatforms: Record<string, Partial<Record<string, UnitLectures>>>
 }
 
 function emptyLectures(): Record<StudySection, Record<string, UnitLectures>> {
@@ -74,10 +77,12 @@ export const EMPTY_VIDEO_METADATA: VideoMetadata = {
   generatedAt: null,
   lectures: emptyLectures(),
   library: {},
+  gpuPlatforms: {},
 }
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,63}$/
 const LIBRARY_LANGUAGES = ['cpp', 'java', 'python', 'go', 'javascript']
+const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip']
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
@@ -170,6 +175,7 @@ export function sanitizeUnitLectures(value: unknown): UnitLectures | null {
 export type MetadataSidecarKey =
   | { kind: 'lecture'; section: StudySection; unitId: string; key: string }
   | { kind: 'library'; family: string; language: string; key: string }
+  | { kind: 'gpu-platform'; family: string; platform: string; key: string }
 
 /**
  * Parse an R2 key as a metadata sidecar location. Identity comes
@@ -190,6 +196,9 @@ export function parseMetadataKey(key: string): MetadataSidecarKey | null {
   if (root === 'library' && ID_RE.test(a) && LIBRARY_LANGUAGES.includes(b)) {
     return { kind: 'library', family: a, language: b, key }
   }
+  if (root === 'gpu-platforms' && ID_RE.test(a) && GPU_PLATFORMS.includes(b)) {
+    return { kind: 'gpu-platform', family: a, platform: b, key }
+  }
   return null
 }
 
@@ -207,9 +216,12 @@ export function addSidecarToMetadata(
   if (!unit) return false
   if (location.kind === 'lecture') {
     metadata.lectures[location.section][location.unitId] = unit
-  } else {
+  } else if (location.kind === 'library') {
     metadata.library[location.family] ??= {}
     metadata.library[location.family][location.language] = unit
+  } else {
+    metadata.gpuPlatforms[location.family] ??= {}
+    metadata.gpuPlatforms[location.family][location.platform] = unit
   }
   return true
 }
@@ -228,6 +240,7 @@ export function normalizeVideoMetadata(value: unknown): VideoMetadata {
         : null,
     lectures: emptyLectures(),
     library: {},
+    gpuPlatforms: {},
   }
   if (!isRecord(value)) return metadata
   if (isRecord(value.lectures)) {
@@ -253,6 +266,18 @@ export function normalizeVideoMetadata(value: unknown): VideoMetadata {
       }
     }
   }
+  if (isRecord(value.gpuPlatforms)) {
+    for (const [family, byPlatform] of Object.entries(value.gpuPlatforms)) {
+      if (!ID_RE.test(family) || !isRecord(byPlatform)) continue
+      for (const [platform, tiers] of Object.entries(byPlatform)) {
+        if (!GPU_PLATFORMS.includes(platform)) continue
+        const unit = sanitizeUnitLectures(tiers)
+        if (!unit) continue
+        metadata.gpuPlatforms[family] ??= {}
+        metadata.gpuPlatforms[family][platform] = unit
+      }
+    }
+  }
   return metadata
 }
 
@@ -273,6 +298,16 @@ export function libraryLecturesFor(
   language: string,
 ): UnitLectures | null {
   const unit = metadata?.library[familyId]?.[language]
+  return unit && (unit.short || unit.deep) ? unit : null
+}
+
+/** Lectures for one GPU platform family×platform, or null if absent. */
+export function gpuPlatformLecturesFor(
+  metadata: VideoMetadata | null | undefined,
+  familyId: string,
+  platform: string,
+): UnitLectures | null {
+  const unit = metadata?.gpuPlatforms[familyId]?.[platform]
   return unit && (unit.short || unit.deep) ? unit : null
 }
 

@@ -19,6 +19,10 @@ import {
   UNITS as GPU_UNITS,
   GPU_EXERCISES,
 } from '@/lib/study/gpu/content'
+import {
+  GPU_PLATFORM_CARDS,
+  GPU_PLATFORM_QUIZ,
+} from '@/lib/study/gpu/platform-assessment'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'
 
@@ -73,6 +77,8 @@ export function citationGroups(): CitationGroup[] {
     { name: 'gpu quiz', items: items('gpu', 'quiz', GPU_QUIZ) },
     { name: 'gpu exercises', items: items('gpu', 'exercise', GPU_EXERCISES) },
     { name: 'gpu prompts', items: items('gpu', 'prompt', GPU_PRACTICE) },
+    { name: 'gpu-platform cards', items: items('gpu-platform', 'card', GPU_PLATFORM_CARDS) },
+    { name: 'gpu-platform quiz', items: items('gpu-platform', 'quiz', GPU_PLATFORM_QUIZ) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },
     { name: 'library quiz', items: items('library', 'quiz', LIBRARY_QUIZ) },
   ]

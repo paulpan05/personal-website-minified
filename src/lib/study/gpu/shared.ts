@@ -7,7 +7,7 @@ import type {
 } from '@/lib/study/types'
 
 /**
- * GPU/CUDA section shared sources + citation helpers (Dec 24, 2026).
+ * GPU Systems (vendor-neutral concepts) shared sources + citation helpers (Dec 24, 2026).
  * Vetted spine: PMPP 4th ed. (canonical textbook), Roofline (CACM
  * 2009), FlashAttention (NeurIPS 2022) / FlashAttention-2 (ICLR
  * 2024), Narayanan et al. (SC 2021), and NVIDIA official

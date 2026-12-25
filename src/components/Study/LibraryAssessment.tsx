@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import { LIBRARY_CARDS, LIBRARY_QUIZ } from '@/lib/study/library-assessment'
+import type { AssessmentSection } from '@/lib/study/sections'
+import type { Flashcard, QuizQuestion } from '@/lib/study/types'
 import {
   applyLocalAction,
   loadLocalState,
@@ -10,14 +12,27 @@ import type { SectionState } from '@/components/Study/StudySection'
 import { CitationLine } from '@/components/Study/CitationLine'
 
 /**
- * Per-family flashcards + quiz for the Language Library. Progress
- * uses the shared /api/state card/quiz tables under section
- * 'library' (signed-in) or localStorage (signed-out), same as the
- * System Design / DSA sections.
+ * Per-family flashcards + quiz for families×tracks sections
+ * (Language Library, GPU Platforms). Progress uses the shared
+ * /api/state card/quiz tables under the given assessment section
+ * (signed-in) or localStorage (signed-out), same as the System
+ * Design / DSA sections.
  */
-export default function LibraryAssessment({ familyId }: { familyId: string }) {
-  const cards = LIBRARY_CARDS.filter((c) => c.unitId === familyId)
-  const quiz = LIBRARY_QUIZ.filter((q) => q.unitId === familyId)
+export default function LibraryAssessment({
+  familyId,
+  section = 'library',
+  allCards = LIBRARY_CARDS,
+  allQuiz = LIBRARY_QUIZ,
+  scopeLabel = 'library',
+}: {
+  familyId: string
+  section?: AssessmentSection
+  allCards?: Flashcard[]
+  allQuiz?: QuizQuestion[]
+  scopeLabel?: string
+}) {
+  const cards = allCards.filter((c) => c.unitId === familyId)
+  const quiz = allQuiz.filter((q) => q.unitId === familyId)
   const [state, setState] = useState<SectionState | null>(null)
   const [signedOut, setSignedOut] = useState(false)
   const [cardIdx, setCardIdx] = useState(0)
@@ -29,39 +44,39 @@ export default function LibraryAssessment({ familyId }: { familyId: string }) {
     let cancelled = false
     ;(async () => {
       try {
-        const res = await fetch('/api/state?section=library')
+        const res = await fetch(`/api/state?section=${section}`)
         if (cancelled) return
         if (res.status === 401) {
           setSignedOut(true)
-          setState(loadLocalState('library'))
+          setState(loadLocalState(section))
           return
         }
         if (res.ok) setState((await res.json()) as SectionState)
       } catch {
         if (!cancelled) {
           setSignedOut(true)
-          setState(loadLocalState('library'))
+          setState(loadLocalState(section))
         }
       }
     })()
     return () => {
       cancelled = true
     }
-  }, [])
+  }, [section])
 
   const post = useCallback(
     async (payload: Record<string, unknown>) => {
       if (signedOut) {
-        setState(applyLocalAction('library', payload))
+        setState(applyLocalAction(section, payload))
         return
       }
       await fetch('/api/state', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ section: 'library', ...payload }),
+        body: JSON.stringify({ section, ...payload }),
       }).catch(() => undefined)
     },
-    [signedOut],
+    [signedOut, section],
   )
 
   if (cards.length === 0 && quiz.length === 0) return null
@@ -103,7 +118,7 @@ export default function LibraryAssessment({ familyId }: { familyId: string }) {
     <section aria-label="Practice for this family">
       <h4>Flashcards</h4>
       <p className="study-unit-meta">
-        {graded.size} of {LIBRARY_CARDS.length} library cards graded
+        {graded.size} of {allCards.length} {scopeLabel} cards graded
         {signedOut ? ' · saved on this device until you sign in' : ''}
       </p>
       {card && (

@@ -22,7 +22,10 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/leadership/practice/design-doc-full",
 		"/gpu",
 		"/gpu/practice/gpu-ex-roofline-verdict",
-		"/gpu/practice/gpu-tensor-core-design",
+		"/gpu/practice/gpu-matrix-unit-design",
+		"/gpu/platforms",
+		"/gpu/platforms?family=device-queue-setup&platform=webgpu",
+		"/gpu/platforms?family=matrix-tensor-ops&platform=webgpu",
 	]) {
 		await page.goto(route);
 		const overflow = await page.evaluate(
@@ -45,9 +48,10 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		["/system-design/practice/pastebin", "System Design Study"],
 		["/leadership", "Leadership Study"],
 		["/leadership/practice/design-doc-full", "Leadership Study"],
-		["/gpu", "GPU / CUDA Systems Study"],
-		["/gpu/practice/gpu-ex-roofline-verdict", "GPU / CUDA Systems Study"],
-		["/gpu/practice/gpu-tensor-core-design", "GPU / CUDA Systems Study"],
+		["/gpu", "GPU Systems Study"],
+		["/gpu/platforms", "GPU Platforms"],
+		["/gpu/practice/gpu-ex-roofline-verdict", "GPU Systems Study"],
+		["/gpu/practice/gpu-matrix-unit-design", "GPU Systems Study"],
 	] as const) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(200);
@@ -59,6 +63,8 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		"/system-design/practice/no-such-prompt",
 		"/leadership/practice/no-such-prompt",
 		"/gpu/practice/no-such-item",
+		// Clean break: pre-refactor prompt id does not redirect.
+		"/gpu/practice/gpu-tensor-core-design",
 	]) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(404);
@@ -66,7 +72,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 
 	const gone = await request.get(`${baseURL}/study`, { maxRedirects: 0 });
 	expect(gone.status()).toBe(404);
-	for (const route of ["/system-design", "/dsa", "/leadership", "/gpu", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
+	for (const route of ["/system-design", "/dsa", "/leadership", "/gpu", "/gpu/platforms", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
 		const main = await request.get(`http://127.0.0.1:3100${route}`, {
 			headers: { host: "paulpan.net" },
 			maxRedirects: 0,
@@ -101,6 +107,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 	for (const apiRoute of [
 		"/api/lecture/system-design/ddia-tradeoffs/short.mp4",
 		"/api/library/heaps-priority-queues/cpp/short.mp4",
+		"/api/gpu-platform/device-queue-setup/cuda/short.mp4",
 		"/api/video-metadata",
 		"/api/judge?exerciseId=whatever",
 	]) {

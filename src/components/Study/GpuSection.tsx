@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import StudySection, {
   type SectionContext,
 } from '@/components/Study/StudySection'
@@ -19,6 +20,11 @@ import {
   UNITS,
 } from '@/lib/study/gpu/content'
 import { nextGpuPractice } from '@/lib/study/gpu/next-practice'
+import {
+  GPU_PLATFORMS,
+  GPU_PLATFORM_FAMILIES,
+  GPU_PLATFORM_LABELS,
+} from '@/lib/study/gpu/platforms'
 
 const SECTION = 'gpu' as const
 
@@ -32,14 +38,15 @@ export default function GpuSection() {
       learnIntro={
         <>
           <p>
-            GPU architecture and CUDA systems for engineers with general
+            Vendor-neutral GPU concepts for engineers with general
             programming fluency and basic computer architecture (caches,
-            memory hierarchy). GPU-1 is the basics entry; later units name
-            their prerequisites in the assigned reading. Assigned reading
-            is vetted only: PMPP 4th edition, the Roofline and
-            FlashAttention papers, Narayanan et al. (SC 2021), and NVIDIA
-            official documentation version-pinned (CUDA 12.8.0, NCCL
-            2.28.9).
+            memory hierarchy). Architecture &amp; roofline is the basics
+            entry; later units name their prerequisites in the assigned
+            reading. Assigned reading is vetted only: PMPP 4th edition,
+            the Roofline and FlashAttention papers, and Narayanan et al.
+            (SC 2021). No vendor API is core here — platform names appear
+            only as labeled examples; CUDA, Metal, WebGPU/WGSL, and
+            HIP/ROCm surfaces live in the separate GPU Platforms tracks.
           </p>
           <p>
             This section ships {UNITS.length} units ({CARDS.length} cards,{' '}
@@ -58,7 +65,7 @@ export default function GpuSection() {
           </p>
         </>
       }
-      todayPracticeNote="Work practice in unit order: judged surrogates for the calculation/implementation units, rubric design/diagnosis for tensor cores, streams/graphs, and topology/profiling."
+      todayPracticeNote="Work practice in unit order: judged surrogates for the calculation/implementation units, rubric design/diagnosis for matrix units, async queues/graphs, and topology/profiling."
       nextPractice={(state) => nextGpuPractice(state)}
       practiceTab={{
         id: 'practice',
@@ -66,9 +73,10 @@ export default function GpuSection() {
         render: (ctx) => <Practice ctx={ctx} />,
       }}
       extraTabs={[
+        { id: 'platforms', label: 'Platforms', render: () => <Platforms /> },
         { id: 'reference', label: 'Reference', render: () => <Reference /> },
       ]}
-      footerNote="Exercises and rubrics are original problems traceable to the cited vetted sources; scenario figures are hypothetical exercise assumptions. NVIDIA documentation is version-pinned (CUDA 12.8.0, NCCL 2.28.9); per-generation specifications in the Reference appendix are dated Dec 24, 2026 and will stale."
+      footerNote="Exercises and rubrics are original problems traceable to the cited vetted sources; scenario figures are hypothetical exercise assumptions. Vendor names in this section are labeled examples only; per-generation specifications in the Reference appendix (NVIDIA example) are dated Dec 24, 2026 and will stale."
     />
   )
 }
@@ -201,10 +209,37 @@ function FieldInputs({
   )
 }
 
+function Platforms() {
+  return (
+    <section className="study-section">
+      <h2>GPU Platforms — separate track per platform</h2>
+      <p>
+        This section is vendor-neutral concepts. Each platform API
+        surface lives in its own track — never combined, never hidden
+        behind a toggle: {GPU_PLATFORM_FAMILIES.length} families ×{' '}
+        {GPU_PLATFORMS.length} platforms, with guarantee-labeled
+        reference tables, cards/quiz, and per-platform lectures.
+      </p>
+      <ul>
+        {GPU_PLATFORMS.map((platform) => (
+          <li key={platform}>
+            <Link href={`/gpu/platforms?family=${GPU_PLATFORM_FAMILIES[0].id}&platform=${platform}`}>
+              {GPU_PLATFORM_LABELS[platform]} track
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <p>
+        <Link href="/gpu/platforms">Open GPU Platforms →</Link>
+      </p>
+    </section>
+  )
+}
+
 function Reference() {
   const roof = useFields([
     ['Peak TFLOPS (named precision, dense)', '989'],
-    ['HBM bandwidth GB/s', '3350'],
+    ['Device-memory bandwidth GB/s', '3350'],
     ['Arithmetic intensity FLOP/byte', '10'],
   ])
   const [peak, bw, ai] = roof.nums
@@ -212,14 +247,14 @@ function Reference() {
   const bound = Math.min(peak, (ai * bw) / 1000)
 
   const occ = useFields([
-    ['Threads per block', '256'],
+    ['Threads per workgroup', '256'],
     ['Registers per thread', '64'],
-    ['Shared memory per block KB', '48'],
-    ['Max threads per SM', '2048'],
-    ['Max blocks per SM', '32'],
-    ['Registers per SM', '65536'],
-    ['Shared memory per SM KB', '228'],
-    ['Max warps per SM', '64'],
+    ['Scratchpad per workgroup KB', '48'],
+    ['Max threads per compute unit', '2048'],
+    ['Max workgroups per compute unit', '32'],
+    ['Registers per compute unit', '65536'],
+    ['Scratchpad per compute unit KB', '228'],
+    ['Max lane groups per compute unit', '64'],
   ])
   const [tpb, rpt, spb, mt, mb, rsm, ssm, mwarp] = occ.nums
   const byThreads = tpb > 0 ? Math.floor(mt / tpb) : 0
@@ -227,9 +262,9 @@ function Reference() {
   const byShared = spb > 0 ? Math.floor(ssm / spb) : Infinity
   const occLimits: Array<[string, number]> = [
     ['registers', byRegs],
-    ['shared', byShared],
+    ['scratchpad', byShared],
     ['threads', byThreads],
-    ['blocks', mb],
+    ['workgroups', mb],
   ]
   const blocks = Math.min(...occLimits.map(([, v]) => v))
   const limiter = occLimits.find(([, v]) => v === blocks)?.[0]
@@ -242,7 +277,7 @@ function Reference() {
       <p>
         Calculators implement the unit models exactly (roofline bound;
         simplified occupancy without allocation-granularity rounding).
-        Inputs are your assumptions; defaults are H100-class figures
+        Inputs are your assumptions; defaults are H100-class figures (NVIDIA example)
         from the dated appendix below.
       </p>
 
@@ -263,22 +298,22 @@ function Reference() {
       {occ.errors.length === 0 && (
         <ul className="study-estimator-results">
           <li>
-            Resident blocks/SM: {blocks} (limiter: {limiter})
+            Resident workgroups/compute unit: {blocks} (limiter: {limiter})
           </li>
           <li>
-            Active warps: {warps} · occupancy {occPct.toFixed(2)}%
+            Active lane groups: {warps} · occupancy {occPct.toFixed(2)}%
           </li>
           <li>
-            Occupancy is latency-hiding capacity, not speed — see GPU-4
+            Occupancy is latency-hiding capacity, not speed — see the occupancy unit
             before tuning toward 100%.
           </li>
         </ul>
       )}
 
-      <h3>Dated specifications appendix — as of Dec 24, 2026</h3>
+      <h3>Dated specifications appendix (NVIDIA example) — as of Dec 24, 2026</h3>
       <p>
         Per-generation figures stale quickly; this appendix is the only
-        place they live, and it is dated. Dense tensor figures (halve
+        place they live, and it is dated. Dense matrix-unit figures (halve
         vendor sparsity headlines). Verify against current official
         datasheets before sizing real work.
       </p>

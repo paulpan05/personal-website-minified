@@ -1,6 +1,7 @@
 import { getCloudflareContext } from '@opennextjs/cloudflare'
 import {
   etagMatches,
+  parseGpuPlatformKey,
   parseLectureKey,
   parseLibraryKey,
   parseRangeHeader,
@@ -25,8 +26,10 @@ import { verifyMediaToken } from '@/lib/study/media-token'
  *
  * Language-library files share this handler: GET|HEAD
  * /api/library/[family]/[language]/[file] serves
- * `library/<family>/<language>/<file>` keys with identical
- * whitelist, Range, and cache semantics.
+ * `library/<family>/<language>/<file>` keys, and GPU Platforms
+ * files GET|HEAD /api/gpu-platform/[family]/[platform]/[file]
+ * serve `gpu-platforms/<family>/<platform>/<file>` keys, with
+ * identical whitelist, Range, and cache semantics.
  */
 
 function getLecturesBucket(): R2Bucket | null {
@@ -60,7 +63,18 @@ export async function handleLibraryGet(
   return serveLectureObject(request, parsed)
 }
 
-/** Shared R2 serving: Range/ETag/cache semantics for both routes. */
+export async function handleGpuPlatformGet(
+  request: Request,
+  params: { family: string; platform: string; file: string },
+): Promise<Response> {
+  const parsed = parseGpuPlatformKey(params.family, params.platform, params.file)
+  if (!parsed) {
+    return Response.json({ error: 'unknown gpu platform file' }, { status: 404 })
+  }
+  return serveLectureObject(request, parsed)
+}
+
+/** Shared R2 serving: Range/ETag/cache semantics for all routes. */
 async function serveLectureObject(
   request: Request,
   parsed: { key: string; contentType: string },

@@ -3,6 +3,7 @@ import {
 	addSidecarToMetadata,
 	EMPTY_VIDEO_METADATA,
 	lecturesFor,
+	gpuPlatformLecturesFor,
 	libraryLecturesFor,
 	normalizeVideoMetadata,
 	parseMetadataKey,
@@ -44,6 +45,11 @@ const FIXTURE: VideoMetadata = {
 			"complexity-amortized": { short: tier(535), deep: tier(890) },
 		},
 	},
+	gpuPlatforms: {
+		"device-queue-setup": {
+			cuda: { short: tier(410), deep: tier(700) },
+		},
+	},
 	library: {
 		"heaps-priority-queues": {
 			cpp: { short: tier(502), deep: tier(864) },
@@ -66,12 +72,22 @@ test("sidecar key parsing: identity from key, unknowns rejected", () => {
 		language: "cpp",
 		key: "library/heaps-priority-queues/cpp/metadata.json",
 	});
+	expect(
+		parseMetadataKey("gpu-platforms/device-queue-setup/cuda/metadata.json"),
+	).toEqual({
+		kind: "gpu-platform",
+		family: "device-queue-setup",
+		platform: "cuda",
+		key: "gpu-platforms/device-queue-setup/cuda/metadata.json",
+	});
 	for (const key of [
 		"lectures/dsa/hash-tables/short.mp4",
 		"lectures/bogus/hash-tables/metadata.json",
 		"lectures/dsa/../metadata.json",
 		"library/heaps-priority-queues/rust/metadata.json",
 		"library/../cpp/metadata.json",
+		"gpu-platforms/device-queue-setup/sycl/metadata.json",
+		"gpu-platforms/../cuda/metadata.json",
 		"metadata.json",
 		"lectures/dsa/hash-tables/extra/metadata.json",
 	]) {
@@ -117,6 +133,7 @@ test("sidecars fold into the aggregate under their key identity", () => {
 		generatedAt: null,
 		lectures: { "system-design": {}, dsa: {}, leadership: {}, gpu: {} },
 		library: {},
+		gpuPlatforms: {},
 	};
 	const location = parseMetadataKey("lectures/dsa/hash-tables/metadata.json");
 	expect(location).not.toBeNull();
@@ -225,4 +242,32 @@ test("metadata API: public on study hosts, 404 on main hosts", async ({
 		maxRedirects: 0,
 	});
 	expect(main.status()).toBe(404);
+});
+
+test("gpu platform sidecars fold and select by family/platform", () => {
+	expect(
+		gpuPlatformLecturesFor(FIXTURE, "device-queue-setup", "cuda")?.short
+			?.durationSec,
+	).toBe(410);
+	expect(gpuPlatformLecturesFor(FIXTURE, "device-queue-setup", "metal")).toBeNull();
+	const metadata: VideoMetadata = {
+		version: 1,
+		generatedAt: null,
+		lectures: { "system-design": {}, dsa: {}, leadership: {}, gpu: {} },
+		library: {},
+		gpuPlatforms: {},
+	};
+	const location = parseMetadataKey(
+		"gpu-platforms/atomics/webgpu/metadata.json",
+	);
+	expect(location).not.toBeNull();
+	expect(
+		addSidecarToMetadata(metadata, location!, {
+			version: 1,
+			tiers: { short: tier(300) },
+		}),
+	).toBe(true);
+	expect(
+		gpuPlatformLecturesFor(metadata, "atomics", "webgpu")?.short?.durationSec,
+	).toBe(300);
 });

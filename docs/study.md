@@ -24,15 +24,31 @@ only needed to save/sync progress:
   plans/cards/quiz machinery, rubric-judged artifact practice with
   per-prompt answer sections, short lectures only. Full module L1–L10; content in
   `src/lib/study/leadership/`.
-- **GPU / CUDA Systems** (`/gpu`): PMPP 4th ed., Roofline and
-  FlashAttention papers, Narayanan et al. (SC 2021), NVIDIA official
-  documentation version-pinned (CUDA 12.8.0, NCCL 2.28.9). Mixed
-  practice (P3): judged CPU-surrogate exercises (the judge has no
-  GPU; exact fixed-decimal output) plus rubric-judged
-  design/diagnosis prompts, interleaved by unit order in Today.
-  Reference tab: roofline/occupancy calculators and a dated
-  per-generation specifications appendix. Content in
-  `src/lib/study/gpu/`.
+- **GPU Systems** (`/gpu`): vendor-neutral GPU concepts — PMPP 4th
+  ed., Roofline and FlashAttention papers, Narayanan et al.
+  (SC 2021). No vendor API as core; vendor names appear only as
+  labeled examples. Mixed practice (P3): judged CPU-surrogate
+  exercises (the judge has no GPU; exact fixed-decimal output) plus
+  rubric-judged design/diagnosis prompts, interleaved by unit order
+  in Today. Reference tab: roofline/occupancy calculators and a
+  dated per-generation specifications appendix (NVIDIA example).
+  Content in `src/lib/study/gpu/`.
+- **GPU Platforms** (`/gpu/platforms`): the Language Library shape
+  for GPU APIs — topic families (device/queue setup, kernel
+  launch/dispatch, memory, synchronization, workgroup memory,
+  atomics, matrix/tensor ops, profiling/debugging,
+  multi-device/collectives) x separate CUDA, Metal, WebGPU/WGSL,
+  and HIP/ROCm tracks, all shown, never combined and never hidden
+  behind a toggle/filter. Each family x platform table covers
+  imports/includes, constructions/setup, calls/dispatch, and
+  internal implementation/execution model from official docs only
+  (NVIDIA CUDA, Apple Metal/MSL, W3C WebGPU/WGSL, AMD HIP/ROCm),
+  with guarantee labels (`documented` / `implementation-note` /
+  `not-guaranteed`) and explicit `partial` / `not-supported`
+  support where a platform lacks the facility. Cards/quiz per
+  family x platform are coverage-derived from the tables
+  (progress section `gpu-platforms`); lectures are per
+  family x platform (see below).
 - **Language Library** (`/library`): standard-library families generated
   separately per judge language from official documentation only —
   imports, constructions, calls, internal implementation, guarantee
@@ -53,8 +69,9 @@ explicit empty state. See "Lecture hosting" below.
   targets, chrome nav (primary links + grouped "More" overflow),
   lecture whitelist/metadata keys, and draft kinds
   (`<section>-rubric` / `<section>-code`) all derive from it. The
-  Language Library is a different shape and is not a registry
-  section (nav/hub presence via `LIBRARY_DEF`).
+  Language Library and GPU Platforms are a different shape and are
+  not registry sections (nav/hub presence via `LIBRARY_DEF` /
+  `GPU_PLATFORMS_DEF`; both are assessment sections).
 - System Design content: `src/lib/study/system-design/content.ts`, rubrics:
   `src/lib/study/system-design/rubrics.ts`.
 - DSA content (public): `src/lib/dsa/content.ts`. Hidden tests +
@@ -85,7 +102,7 @@ explicit empty state. See "Lecture hosting" below.
 - Shared types/identity: `src/lib/study/`.
 - Citation check: every bullet (unit key point/trade-off/pitfall),
   card, quiz question, DSA exercise, and practice prompt in System
-  Design, DSA, Leadership, GPU, and the Language Library carries either `sourceRefs`
+  Design, DSA, Leadership, GPU Systems, GPU Platforms, and the Language Library carries either `sourceRefs`
   (`{sourceId, locator}` into the registry in
   `src/lib/study/sources.ts` — stable ids, kinds limited to paper /
   preprint / textbook / RFC / official-doc / university /
@@ -278,7 +295,7 @@ artifact**: durations/chapters/sizes live only in each unit's
 updatedAt}}}`; library sidecars carry `kind: "library"` +
 `family`/`language`). `GET|HEAD /api/video-metadata` (public
 signed-out, study-host-guarded, `Cache-Control: public` + weak ETag)
-lists the `lectures/` + `library/` prefixes through the `LECTURES`
+lists the `lectures/` + `library/` + `gpu-platforms/` prefixes through the `LECTURES`
 binding, validates every sidecar (identity comes from the R2 key,
 not the body), and serves one aggregate; the player/hub/library
 components fetch it (`src/lib/study/lectures.ts` is types +
@@ -298,6 +315,7 @@ deploy:
 ```
 node scripts/backfill-video-metadata.mjs --upload --only <section>/<unit-id>
 node scripts/backfill-video-metadata.mjs --upload --only library/<family>/<language>
+node scripts/backfill-video-metadata.mjs --upload --only gpu-platforms/<family>/<platform>
 node scripts/backfill-video-metadata.mjs --upload   # full backfill, all units
 ```
 
@@ -358,6 +376,43 @@ changed — run the tables generator, commit, deploy. A
 family×language with no sidecar renders the explicit "generating"
 state — never a placeholder player. A generated family missing
 structure in `library.ts` fails the tables generator loudly.
+
+## GPU platforms
+
+Topic families x platform tracks (CUDA, Metal, WebGPU/WGSL,
+HIP/ROCm), authored separately per platform from official docs
+only; every family has a table on every platform, with explicit
+`partial` / `not-supported` where the facility is absent. UI:
+`/gpu/platforms` (index lists every family with all four platform
+links; detail is `/gpu/platforms?family=<family>&platform=<platform>`,
+picker shows all tracks — navigation, not a filter). Structure:
+`src/lib/study/gpu/platforms.ts` (families/tracks),
+`platform-{cuda,metal,webgpu,hip}.ts` (tables),
+`platform-assessment.ts` (coverage-derived cards/quiz). Lecture
+progress keyed `gpu-platforms:<family>:<platform>`.
+
+Videos live in the same private R2 bucket under:
+
+```
+gpu-platforms/<family-id>/<cuda|metal|webgpu|hip>/short.mp4
+gpu-platforms/<family-id>/<platform>/deep.mp4
+gpu-platforms/<family-id>/<platform>/short.vtt          (captions)
+gpu-platforms/<family-id>/<platform>/deep.vtt
+gpu-platforms/<family-id>/<platform>/short-transcript.md
+gpu-platforms/<family-id>/<platform>/deep-transcript.md
+gpu-platforms/<family-id>/<platform>/metadata.json      (sidecar)
+```
+
+Only ingress: `GET|HEAD /api/gpu-platform/[family]/[platform]/[file]`
+(shared handler — signed-token gated, scope
+`gpu-platform:<family>:<platform>`, whitelist-validated,
+Range/ETag/`Cache-Control: public`). GPU Systems concept lectures
+use the ordinary `lectures/gpu/<unit-id>/` keys. Wiring a lecture
+batch = upload the six media files per family x platform (separate
+lecture per track, never combined), register each sidecar
+(`node scripts/backfill-video-metadata.mjs --upload --only
+gpu-platforms/<family>/<platform>`); a combination with no sidecar
+renders the explicit "generating" state.
 
 ## Local development
 
