@@ -201,5 +201,5 @@ Workers via OpenNext. Canonical origin:
   `src/lib/big-ideas/` with per-card citations and coverage-derived
   quiz items; diagram figures computed in code, never hand-typed.
   Shared auth serves on etch hosts; Google SSO off there until
-  redirect URIs are registered. Custom domains dashboard-managed —
-  code inert until added at rollout. Full detail: `docs/etch.md`.
+  redirect URIs are registered. Custom domains added Dec 24, 2026
+  via Cloudflare API — Etch is live. Full detail: `docs/etch.md`.

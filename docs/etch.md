@@ -78,19 +78,21 @@ figures; `tests/big-ideas-ui.spec.ts` runs the 100%-card
 clipping/overflow gate at 390px and 360px with a break-the-fix
 mutation.
 
-## Rollout (owner go-ahead only; not done in Phase 0)
+## Rollout status
 
-Code is inert until the custom domains exist. At merge/rollout:
+Live since Dec 24, 2026 (PR #58 merged; custom domains
+`etch.paulpan.net` + `etch.panpaul.com` added to the
+`personal-website` Worker via the Cloudflare API; both hosts
+verified: `/`, `/finance/compounding`, `/quiz`, `/sign-in` 200,
+study/cooking routes 404 on etch hosts, Etch routes 404 on
+main/study/cooking hosts).
 
-1. Add Cloudflare custom domains `etch.paulpan.net` and
-   `etch.panpaul.com` to the `personal-website` Worker.
-2. Verify on both hosts: `/` (Etch home), `/finance/compounding`,
-   `/quiz`, `/sign-in`; study/cooking routes 404; Etch routes 404 on
-   main/study/cooking hosts.
-3. Google SSO (optional, dashboard-only): register
-   `https://etch.paulpan.net/api/auth/callback/google` and
-   `https://etch.panpaul.com/api/auth/callback/google` in Google
-   Cloud console, then remove the etch host gate in
-   `src/lib/study/auth.ts` and the sign-in/sign-up pages.
-4. Remember Workers Builds branch previews share production D1:
-   signed-in writes from a preview hit production progress data.
+Still pending: Google SSO (dashboard-only): register
+`https://etch.paulpan.net/api/auth/callback/google` and
+`https://etch.panpaul.com/api/auth/callback/google` in Google
+Cloud console, then remove the etch host gate in
+`src/lib/study/auth.ts` and the sign-in/sign-up pages.
+Email/password sign-in works meanwhile.
+
+Remember Workers Builds branch previews share production D1:
+signed-in writes from a preview hit production progress data.
