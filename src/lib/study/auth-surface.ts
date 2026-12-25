@@ -1,7 +1,7 @@
 import { headers } from 'next/headers'
 import { surfaceForHost } from './hosts'
 
-export type AuthSurface = 'study' | 'cooking'
+export type AuthSurface = 'study' | 'cooking' | 'etch'
 
 /**
  * Which app an auth page is serving, for host-aware copy/titles.
@@ -16,11 +16,24 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
   if (next && (next === '/recipes' || next.startsWith('/recipes/'))) {
     return 'cooking'
   }
+  const twoSegment = next?.match(/^\/([a-z0-9-]+)\/[a-z0-9-]+$/)
+  if (
+    next === '/quiz' ||
+    next === '/etch' ||
+    (twoSegment &&
+      !['system-design', 'dsa', 'leadership', 'gpu', 'library', 'recipes'].includes(
+        twoSegment[1],
+      ))
+  ) {
+    // Etch lesson/quiz return paths (/finance/compounding, /quiz)
+    // on localhost/previews; known study/cooking prefixes excluded.
+    return 'etch'
+  }
   return 'study'
 }
 
 export function authAppName(surface: AuthSurface): string {
-  return surface === 'cooking' ? 'Cooking' : 'Study Hub'
+  return surface === 'cooking' ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study Hub'
 }
 
 /** Safe same-site return path from a `next` query param, else null.

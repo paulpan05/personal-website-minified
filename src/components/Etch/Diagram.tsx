@@ -1,0 +1,320 @@
+import type {
+  BarsDiagram,
+  CurveDiagram,
+  DiagramSpec,
+  StackDiagram,
+  TimelineDiagram,
+  ValueFormat,
+} from '@/lib/big-ideas/types'
+
+/**
+ * Inline-SVG diagram primitives for visual lessons. Structured specs
+ * in, themed SVG out (tones map to design tokens in
+ * _etch.scss, so light/dark follow prefers-color-scheme).
+ * Every numeric label is derived from spec values by formatValue —
+ * content never hand-types a figure into a diagram.
+ */
+
+export function formatValue(value: number, format: ValueFormat): string {
+  if (format === 'years') {
+    return `${Number.isInteger(value) ? value : value.toFixed(1)} yrs`
+  }
+  const sign = format === 'money-delta' && value > 0 ? '+' : ''
+  const abs = Math.abs(value)
+  const rounded =
+    abs >= 10000
+      ? Math.round(abs).toLocaleString('en-US')
+      : abs % 1 === 0
+        ? abs.toLocaleString('en-US')
+        : abs.toLocaleString('en-US', {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+          })
+  return `${sign}$${rounded}`
+}
+
+const W = 360
+const H = 232
+
+function Curve({ spec }: { spec: CurveDiagram }) {
+  const padT = 14
+  const padB = 30
+  const yMax = Math.max(...spec.series.flatMap((s) => s.points.map((p) => p[1]))) * 1.08
+  const ticks = [0, 0.5, 1].map((f) => f * (yMax / 1.08))
+  // Margins sized from the actual formatted labels (mono axis/end
+  // labels) so long values like $4,321.94 never clip the viewBox;
+  // the 100%-card browser gate verifies this on every card.
+  const tickChars = Math.max(
+    ...ticks.map((tick) => formatValue(tick, spec.yFormat).length),
+  )
+  const endChars = Math.max(
+    ...spec.series.map(
+      (series) =>
+        formatValue(series.points[series.points.length - 1][1], spec.yFormat)
+          .length,
+    ),
+  )
+  const padL = Math.max(44, tickChars * 7 + 12)
+  const padR = Math.max(56, endChars * 8 + 16)
+  const x = (v: number) => padL + (v / spec.xMax) * (W - padL - padR)
+  const y = (v: number) => H - padB - (v / yMax) * (H - padT - padB)
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={spec.ariaLabel} className="bi-diagram">
+      {ticks.map((tick) => (
+        <g key={tick}>
+          <line x1={padL} x2={W - padR} y1={y(tick)} y2={y(tick)} className="bi-grid" />
+          <text x={padL - 6} y={y(tick) + 4} textAnchor="end" className="bi-axis">
+            {formatValue(tick, spec.yFormat)}
+          </text>
+        </g>
+      ))}
+      {spec.series.map((series) => {
+        const last = series.points[series.points.length - 1]
+        const d = series.points
+          .map(([px, py], i) => `${i === 0 ? 'M' : 'L'}${x(px).toFixed(1)},${y(py).toFixed(1)}`)
+          .join(' ')
+        return (
+          <g key={series.label} className={`bi-tone-${series.tone}`}>
+            <path d={d} className={`bi-line${series.dashed ? ' bi-dashed' : ''}`} />
+            <circle cx={x(last[0])} cy={y(last[1])} r={3.5} className="bi-dot" />
+            <text
+              x={x(last[0]) + 7}
+              y={Math.max(padT + 4, Math.min(H - padB, y(last[1]) + 4))}
+              className="bi-end-label"
+            >
+              {formatValue(last[1], spec.yFormat)}
+            </text>
+          </g>
+        )
+      })}
+      <text x={padL} y={H - 8} className="bi-axis">
+        0
+      </text>
+      <text x={W - padR} y={H - 8} textAnchor="end" className="bi-axis">
+        {spec.xMax} {spec.xLabel.toLowerCase()}
+      </text>
+    </svg>
+  )
+}
+
+function Bars({ spec }: { spec: BarsDiagram }) {
+  // Margins sized from actual labels/values so nothing clips.
+  const labelW = Math.max(
+    64,
+    Math.max(...spec.bars.map((b) => b.label.length)) * 7.4 + 16,
+  )
+  const valueW = Math.max(
+    56,
+    Math.max(
+      ...spec.bars.map((b) => formatValue(b.value, spec.valueFormat).length),
+    ) *
+      8 +
+      16,
+  )
+  const rowH = 40
+  const height = spec.bars.length * rowH + 8
+  const max = Math.max(
+    ...spec.bars.map((b) => Math.max(b.value, b.markerValue ?? 0)),
+    1,
+  )
+  const scale = (v: number) => (v / max) * (W - labelW - valueW)
+  return (
+    <svg
+      viewBox={`0 0 ${W} ${height}`}
+      role="img"
+      aria-label={spec.ariaLabel}
+      className="bi-diagram"
+    >
+      {spec.bars.map((bar, i) => {
+        const top = i * rowH + 8
+        return (
+          <g key={bar.label}>
+            <text x={labelW - 8} y={top + 17} textAnchor="end" className="bi-bar-label">
+              {bar.label}
+            </text>
+            <rect
+              x={labelW}
+              y={top}
+              width={Math.max(bar.value > 0 ? 3 : 0, scale(bar.value))}
+              height={22}
+              rx={4}
+              className={`bi-bar bi-tone-${bar.tone}`}
+            />
+            {bar.markerValue !== undefined && (
+              <line
+                x1={labelW + scale(bar.markerValue)}
+                x2={labelW + scale(bar.markerValue)}
+                y1={top - 3}
+                y2={top + 25}
+                className="bi-marker"
+              />
+            )}
+            <text
+              x={labelW + scale(bar.value) + 7}
+              y={top + 17}
+              className="bi-end-label"
+            >
+              {formatValue(bar.value, spec.valueFormat)}
+            </text>
+          </g>
+        )
+      })}
+    </svg>
+  )
+}
+
+function Stack({ spec }: { spec: StackDiagram }) {
+  const rowH = 44
+  const height = spec.bars.length * rowH + 8
+  const totals = spec.bars.map((b) => b.segments.reduce((s, seg) => s + seg.value, 0))
+  const labelW = Math.max(
+    64,
+    Math.max(...spec.bars.map((b) => b.label.length)) * 7.4 + 16,
+  )
+  const valueW = Math.max(
+    56,
+    Math.max(...totals.map((t) => formatValue(t, spec.valueFormat).length)) *
+      8 +
+      16,
+  )
+  const max = Math.max(...totals, 1)
+  const scale = (v: number) => (v / max) * (W - labelW - valueW)
+  return (
+    <svg
+      viewBox={`0 0 ${W} ${height}`}
+      role="img"
+      aria-label={spec.ariaLabel}
+      className="bi-diagram"
+    >
+      {spec.bars.map((bar, i) => {
+        const top = i * rowH + 8
+        let cursor = labelW
+        return (
+          <g key={bar.label}>
+            <text x={labelW - 8} y={top + 18} textAnchor="end" className="bi-bar-label">
+              {bar.label}
+            </text>
+            {bar.segments.map((segment) => {
+              const width = scale(segment.value)
+              const rect = (
+                <rect
+                  key={segment.label}
+                  x={cursor}
+                  y={top}
+                  width={Math.max(0, width - 1.5)}
+                  height={24}
+                  rx={3}
+                  className={`bi-bar bi-tone-${segment.tone}`}
+                />
+              )
+              cursor += width
+              return rect
+            })}
+            <text x={cursor + 7} y={top + 18} className="bi-end-label">
+              {formatValue(totals[i], spec.valueFormat)}
+            </text>
+          </g>
+        )
+      })}
+    </svg>
+  )
+}
+
+function Timeline({ spec }: { spec: TimelineDiagram }) {
+  const padL = 8
+  const outcomeW = 76
+  const rowH = 62
+  const height = spec.rows.length * rowH + 26
+  const x = (v: number) => padL + (v / spec.xMax) * (W - padL - outcomeW)
+  return (
+    <svg
+      viewBox={`0 0 ${W} ${height}`}
+      role="img"
+      aria-label={spec.ariaLabel}
+      className="bi-diagram"
+    >
+      {spec.rows.map((row, i) => {
+        const top = i * rowH + 6
+        return (
+          <g key={row.label}>
+            <text x={padL} y={top + 12} className="bi-bar-label">
+              {row.label}
+            </text>
+            {row.spans.map((span) => (
+              <g key={`${span.from}-${span.to}-${span.label}`}>
+                <rect
+                  x={x(span.from)}
+                  y={top + 20}
+                  width={Math.max(3, x(span.to) - x(span.from) - 1.5)}
+                  height={22}
+                  rx={4}
+                  className={`bi-bar bi-tone-${span.tone}`}
+                />
+                <text
+                  x={(x(span.from) + x(span.to)) / 2}
+                  y={top + 35}
+                  textAnchor="middle"
+                  className="bi-span-label"
+                >
+                  {span.label}
+                </text>
+              </g>
+            ))}
+            <text x={W - 4} y={top + 36} textAnchor="end" className="bi-end-label">
+              {row.outcome}
+            </text>
+          </g>
+        )
+      })}
+      {[0, spec.xMax / 2, spec.xMax].map((tick) => (
+        <text
+          key={tick}
+          x={x(tick)}
+          y={height - 6}
+          textAnchor={tick === 0 ? 'start' : tick === spec.xMax ? 'end' : 'middle'}
+          className="bi-axis"
+        >
+          yr {tick}
+        </text>
+      ))}
+    </svg>
+  )
+}
+
+function legendItems(spec: DiagramSpec): Array<{ label: string; tone: string }> {
+  if (spec.kind === 'curve') {
+    return spec.series.map((s) => ({ label: s.label, tone: s.tone }))
+  }
+  if (spec.kind === 'stack') {
+    const seen = new Map<string, string>()
+    for (const bar of spec.bars) {
+      for (const segment of bar.segments) seen.set(segment.label, segment.tone)
+    }
+    return [...seen.entries()].map(([label, tone]) => ({ label, tone }))
+  }
+  return []
+}
+
+export default function Diagram({ spec }: { spec: DiagramSpec }) {
+  const legend = legendItems(spec)
+  const note = spec.kind === 'curve' ? undefined : spec.note
+  return (
+    <figure className="bi-figure">
+      {legend.length > 1 && (
+        <figcaption className="bi-legend">
+          {legend.map((item) => (
+            <span key={item.label} className="bi-legend-item">
+              <span className={`bi-swatch bi-tone-${item.tone}`} aria-hidden="true" />
+              {item.label}
+            </span>
+          ))}
+        </figcaption>
+      )}
+      {spec.kind === 'curve' && <Curve spec={spec} />}
+      {spec.kind === 'bars' && <Bars spec={spec} />}
+      {spec.kind === 'stack' && <Stack spec={spec} />}
+      {spec.kind === 'timeline' && <Timeline spec={spec} />}
+      {note && <figcaption className="bi-note">{note}</figcaption>}
+    </figure>
+  )
+}

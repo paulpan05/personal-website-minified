@@ -65,7 +65,16 @@ test("registry drives section identity", () => {
 		...STUDY_SECTIONS,
 		LIBRARY_DEF.id,
 		GPU_PLATFORMS_DEF.id,
+		// Etch progress key: assessment machinery only, never a study
+		// section, nav entry, or hub card.
+		"big-ideas",
 	]);
+	expect(isStudySection("big-ideas")).toBe(false);
+	expect(isAssessmentSection("big-ideas")).toBe(true);
+	expect(SECTION_REGISTRY.some((def) => (def.id as string) === "big-ideas")).toBe(false);
+	expect(NAV_ENTRIES.some((entry) => entry.route.includes("big-ideas"))).toBe(
+		false,
+	);
 	expect(NAV_ENTRIES.map((e) => e.id)).toEqual([
 		...STUDY_SECTIONS,
 		GPU_PLATFORMS_DEF.id,

@@ -3,7 +3,7 @@ import { betterAuth } from 'better-auth'
 import { captcha } from 'better-auth/plugins'
 import { Kysely } from 'kysely'
 import { D1Dialect } from 'kysely-d1'
-import { isCookingHost, parentSiteForHost, surfaceForHost } from './hosts'
+import { isCookingHost, isEtchHost, parentSiteForHost, surfaceForHost } from './hosts'
 
 /**
  * Better Auth, self-hosted on the same D1 database as study progress
@@ -36,13 +36,15 @@ import { isCookingHost, parentSiteForHost, surfaceForHost } from './hosts'
  *   host-derived, basePath /api/auth):
  *     https://study.paulpan.net/api/auth/callback/google
  *     https://study.panpaul.com/api/auth/callback/google
- *   Cooking hosts deliberately get NO Google provider (and no
- *   button): their redirect URIs are not registered, so Google
- *   would reject the flow. Email/password only there until
- *   https://cooking.paulpan.net/api/auth/callback/google and
- *   https://cooking.panpaul.com/api/auth/callback/google are added
- *   in Google Cloud Console and the isCookingHost gate below is
- *   removed. Study Google SSO is unaffected.
+ *   Cooking and Etch hosts deliberately get NO Google provider
+ *   (and no button): their redirect URIs are not registered, so
+ *   Google would reject the flow. Email/password only there until
+ *   https://cooking.paulpan.net/api/auth/callback/google,
+ *   https://cooking.panpaul.com/api/auth/callback/google,
+ *   https://etch.paulpan.net/api/auth/callback/google, and
+ *   https://etch.panpaul.com/api/auth/callback/google are added
+ *   in Google Cloud Console and the host gate below is removed.
+ *   Study Google SSO is unaffected.
  *   Account linking: a Google sign-in whose email Google reports
  *   verified links to the existing account with that email (and so
  *   claims the same study_users row via identity.ts). Google is
@@ -106,13 +108,20 @@ export function getAuthEnv(): AuthEnv {
   }
 }
 
+function appNameForHost(host: string): string {
+  const surface = surfaceForHost(host)
+  return surface === 'cooking' ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study Hub'
+}
+
 function originForHost(host: string): string {
   const h = host.toLowerCase().split(':')[0]
   if (
     h === 'study.paulpan.net' ||
     h === 'study.panpaul.com' ||
     h === 'cooking.paulpan.net' ||
-    h === 'cooking.panpaul.com'
+    h === 'cooking.panpaul.com' ||
+    h === 'etch.paulpan.net' ||
+    h === 'etch.panpaul.com'
   ) {
     return `https://${h}`
   }
@@ -183,7 +192,7 @@ export function createAuth(requestHeaders: Headers) {
     dialect: new D1Dialect({ database: env.DB }),
   })
   return betterAuth({
-    appName: surfaceForHost(host) === 'cooking' ? 'Cooking' : 'Study Hub',
+    appName: appNameForHost(host),
     // Surface provider errors (e.g. Google invalid_client vs
     // invalid_grant) in Workers logs; the callback redirect only
     // carries ?error=invalid_code, which is undiagnosable alone.
@@ -201,12 +210,15 @@ export function createAuth(requestHeaders: Headers) {
       'https://study.panpaul.com',
       'https://cooking.paulpan.net',
       'https://cooking.panpaul.com',
+      'https://etch.paulpan.net',
+      'https://etch.panpaul.com',
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },
-    // No Google provider on cooking hosts: redirect URIs are only
-    // registered for study hosts (see header comment).
-    socialProviders: googleSsoEnabled(env) && !isCookingHost(host)
+    // No Google provider on cooking/etch hosts: redirect URIs are
+    // only registered for study hosts (see header comment).
+    socialProviders:
+      googleSsoEnabled(env) && !isCookingHost(host) && !isEtchHost(host)
       ? {
           google: {
             clientId: env.GOOGLE_CLIENT_ID as string,
@@ -231,7 +243,7 @@ export function createAuth(requestHeaders: Headers) {
           env,
           host,
           user.email,
-          `Reset your ${surfaceForHost(host) === 'cooking' ? 'Cooking' : 'Study Hub'} password`,
+          `Reset your ${appNameForHost(host)} password`,
           'Reset your password',
           url,
         )
@@ -245,7 +257,7 @@ export function createAuth(requestHeaders: Headers) {
           env,
           host,
           user.email,
-          `Verify your ${surfaceForHost(host) === 'cooking' ? 'Cooking' : 'Study Hub'} email`,
+          `Verify your ${appNameForHost(host)} email`,
           'Verify your email',
           url,
         )

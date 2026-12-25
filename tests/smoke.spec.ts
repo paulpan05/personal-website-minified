@@ -29,6 +29,8 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/gpu/platforms",
 		"/gpu/platforms?family=device-queue-setup&platform=webgpu",
 		"/gpu/platforms?family=matrix-tensor-ops&platform=webgpu",
+		"/finance/compounding",
+		"/quiz",
 		"/gpu/platforms?family=matrix-tensor-ops&platform=vulkan",
 		"/gpu/platforms?family=matrix-tensor-ops&platform=directx",
 		"/gpu/platforms?family=matrix-tensor-ops&platform=triton",
@@ -59,6 +61,8 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		["/gpu/platforms", "GPU Platforms"],
 		["/gpu/practice/gpu-ex-roofline-verdict", "GPU Systems Study"],
 		["/gpu/practice/gpu-matrix-unit-design", "GPU Systems Study"],
+		["/finance/compounding", "Compounding"],
+		["/quiz", "Daily quiz"],
 	] as const) {
 		const res = await request.get(`${baseURL}${route}`);
 		expect(res.status(), route).toBe(200);
