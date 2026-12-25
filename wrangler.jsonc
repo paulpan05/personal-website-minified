@@ -19,7 +19,8 @@
 		// Google Cloud project; client secrets are dashboard
 		// secrets). Per-surface selection: src/lib/study/auth.ts.
 		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
-		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com"
+		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
+		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com"
 	},
 	"assets": {
 		"binding": "ASSETS",

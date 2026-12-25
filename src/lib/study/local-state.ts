@@ -1,8 +1,5 @@
 import type { SectionState } from '@/components/Study/StudySection'
-import {
-  ASSESSMENT_SECTIONS,
-  isStudySection,
-} from '@/lib/study/sections'
+import { ASSESSMENT_SECTIONS } from '@/lib/study/sections'
 import { rubricForPrompt } from '@/lib/study/rubric-registry'
 import { scoreRubric } from '@/lib/study/rubric-logic'
 
@@ -148,9 +145,7 @@ export function applyLocalAction(
       break
     case 'saveRubricAttempt': {
       const promptId = str(payload.promptId)
-      const rubric = isStudySection(section)
-        ? rubricForPrompt(section, promptId)
-        : undefined
+      const rubric = rubricForPrompt(section, promptId)
       const checked = Array.isArray(payload.checkedCriteria)
         ? payload.checkedCriteria.filter(
             (v): v is string => typeof v === 'string',

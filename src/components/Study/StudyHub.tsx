@@ -106,7 +106,8 @@ function mostRecentDraft(): ContinueTarget | null {
     const kindEnd = rest.indexOf(':')
     if (kindEnd < 0) continue
     const parsed = parsePracticeDraftKind(rest.slice(0, kindEnd))
-    if (!parsed) continue
+    // Apologetics drafts belong to their own hosts, not the hub.
+    if (!parsed || parsed.section === 'apologetics') continue
     const id = rest.slice(kindEnd + 1).split(':')[0]
     const title = id
       ? HUB_SECTIONS[parsed.section].practiceTitle[parsed.practice]?.(id)

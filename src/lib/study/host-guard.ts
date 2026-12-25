@@ -1,6 +1,7 @@
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import {
+  isApologeticsServingHost,
   isAuthServingHost,
   isCookingServingHost,
   isEtchServingHost,
@@ -41,6 +42,18 @@ export async function assertEtchHost(): Promise<void> {
 /** 404 response for Etch APIs on non-etch hosts, else null. */
 export function etchApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isEtchServingHost)
+}
+
+/** 404 apologetics pages on non-apologetics hosts. */
+export async function assertApologeticsHost(): Promise<void> {
+  if (!isApologeticsServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for apologetics APIs on other hosts, else null. */
+export function apologeticsApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isApologeticsServingHost)
 }
 
 /** 404 cooking pages on non-cooking hosts (main/study unaffected). */

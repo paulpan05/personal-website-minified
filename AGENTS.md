@@ -245,3 +245,23 @@ Workers via OpenNext. Canonical origin:
   Writing in main-site nav/footer (domain-paired) — live content
   is still the draft-marked packet, noindex, pending owner
   rewrite + indexing decision. Full detail: `docs/writing.md`.
+## Apologetics
+
+- Apologetics at apologetics.paulpan.net + apologetics.panpaul.com
+  root (home `/`, units `/apologetics/<unit>` with cards/quiz/
+  practice; preview home `/apologetics` on dev/preview hosts only);
+  main, study, cooking, and etch hosts 404 those paths, apologetics
+  hosts 404 other apps' paths. Public signed-out, noindex, sign-in
+  only for progress. Progress reuses section-keyed state under key
+  `apologetics` (assessment section only — never in Study nav/hub/
+  registry); `/api/state` is surface-scoped. Argument-shaped units
+  are typed data in `src/lib/apologetics/` with per-item citations
+  (Scripture BSB by book/chapter/verse, primary texts and academic
+  books by chapter; trade/popular kinds labeled, popular never sole
+  support) and coverage-derived assessment. Shared auth serves on
+  apologetics hosts; Google SSO uses its own Google Cloud project
+  per surface (`APOLOGETICS_GOOGLE_*`, inert until console setup —
+  never add apologetics URIs to the Study client); email/password
+  interim. Phase 0 (Resurrection unit) preview only as of Dec 24,
+  2026 — not merged, no custom domains yet. Full detail:
+  `docs/apologetics.md`.

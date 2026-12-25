@@ -68,6 +68,8 @@ test("registry drives section identity", () => {
 		// Etch progress key: assessment machinery only, never a study
 		// section, nav entry, or hub card.
 		"big-ideas",
+		// Apologetics progress key: same assessment-only pattern.
+		"apologetics",
 	]);
 	expect(isStudySection("big-ideas")).toBe(false);
 	expect(isAssessmentSection("big-ideas")).toBe(true);
@@ -75,6 +77,14 @@ test("registry drives section identity", () => {
 	expect(NAV_ENTRIES.some((entry) => entry.route.includes("big-ideas"))).toBe(
 		false,
 	);
+	expect(isStudySection("apologetics")).toBe(false);
+	expect(isAssessmentSection("apologetics")).toBe(true);
+	expect(
+		SECTION_REGISTRY.some((def) => (def.id as string) === "apologetics"),
+	).toBe(false);
+	expect(
+		NAV_ENTRIES.some((entry) => entry.route.includes("apologetics")),
+	).toBe(false);
 	expect(NAV_ENTRIES.map((e) => e.id)).toEqual([
 		...STUDY_SECTIONS,
 		GPU_PLATFORMS_DEF.id,

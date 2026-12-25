@@ -43,6 +43,18 @@ export const SOURCE_KINDS = [
   'official-doc',
   'university',
   'practitioner-book',
+  // Apologetics (Dec 24, 2026): Scripture cited by book/chapter/
+  // verse, primary historical/religious texts, and canonical
+  // academic books cited at chapter level. Trade books by
+  // credentialed scholars and popular apologetics are labeled as
+  // their own kinds so they can never masquerade as peer-reviewed
+  // findings; popular sources are never sole support (enforced in
+  // the apologetics content test). Same locator rule.
+  'scripture',
+  'primary-text',
+  'academic-book',
+  'trade-book',
+  'popular-book',
 ] as const
 
 export type SourceKind = (typeof SOURCE_KINDS)[number]

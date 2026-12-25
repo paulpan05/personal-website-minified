@@ -4,7 +4,7 @@ import { AccountPanel } from '@/components/Study/AuthForms'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { headers } from 'next/headers'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { etchHomeHref } from '@/lib/study/hosts'
+import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -30,8 +30,22 @@ export default async function Page() {
             : 'Your account only saves and syncs progress.'}
         </p>
       }
-      backHref={surface === 'etch' ? etchHomeHref(host) : '/'}
-      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
+      backHref={
+        surface === 'etch'
+          ? etchHomeHref(host)
+          : surface === 'apologetics'
+            ? apologeticsHomeHref(host)
+            : '/'
+      }
+      backLabel={
+        cooking
+          ? 'Cooking'
+          : surface === 'etch'
+            ? 'Etch'
+            : surface === 'apologetics'
+              ? 'Apologetics'
+              : 'Study'
+      }
       mergePrompt={!cooking}
     >
       <AccountPanel surface={surface} />

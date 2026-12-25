@@ -7,14 +7,21 @@ import {
   sectionDef,
   type AssessmentSection,
 } from '@/lib/study/sections'
-import { rubricForPrompt } from '@/lib/study/rubric-registry'
+import {
+  rubricForPrompt,
+  sectionHasRubrics,
+} from '@/lib/study/rubric-registry'
 import { scoreRubric } from '@/lib/study/rubric-logic'
 import {
   hasSectionColumn,
   LEGACY_RUBRIC_SECTION,
   LEGACY_SUBMISSION_SECTION,
 } from '@/lib/study/attempt-sections'
-import { isEtchHost, isStudyHost } from '@/lib/study/hosts'
+import {
+  isApologeticsHost,
+  isEtchHost,
+  isStudyHost,
+} from '@/lib/study/hosts'
 
 export { getDb }
 
@@ -32,10 +39,10 @@ export { getDb }
 
 /**
  * Host-surface scoping: Etch hosts serve only the `big-ideas`
- * progress key, study hosts serve everything except it. Localhost
- * and Workers previews serve every app (existing convention), so
- * they are unscoped. Cross-surface section access is a 404, like
- * cross-host routes.
+ * progress key, apologetics hosts only `apologetics`, study hosts
+ * everything except those two. Localhost and Workers previews
+ * serve every app (existing convention), so they are unscoped.
+ * Cross-surface section access is a 404, like cross-host routes.
  */
 function surfaceSectionAllowed(
   request: Request,
@@ -43,8 +50,23 @@ function surfaceSectionAllowed(
 ): boolean {
   const host = request.headers.get('host') ?? ''
   if (isEtchHost(host)) return section === 'big-ideas'
-  if (isStudyHost(host)) return section !== 'big-ideas'
+  if (isApologeticsHost(host)) return section === 'apologetics'
+  if (isStudyHost(host)) {
+    return section !== 'big-ideas' && section !== 'apologetics'
+  }
   return true
+}
+
+/**
+ * Rubric practice sections: Study sections with the rubric engine
+ * plus apologetics (assessment section reusing the same engine).
+ */
+function rubricEnabled(section: AssessmentSection): boolean {
+  return (
+    (isStudySection(section) &&
+      sectionDef(section).practiceKinds.includes('rubric')) ||
+    (section === 'apologetics' && sectionHasRubrics(section))
+  )
 }
 
 function surfaceSections(request: Request): AssessmentSection[] {
@@ -127,10 +149,7 @@ async function rubricAttemptsForSection(
   uid: string,
   section: AssessmentSection,
 ): Promise<{ results: unknown[] }> {
-  if (!isStudySection(section)) return { results: [] }
-  if (!sectionDef(section).practiceKinds.includes('rubric')) {
-    return { results: [] }
-  }
+  if (!rubricEnabled(section)) return { results: [] }
   if (await hasSectionColumn(db, 'study_rubric_attempts')) {
     return db
       .prepare(
@@ -446,10 +465,7 @@ export async function handleStatePost(
         break
       }
       case 'saveRubricAttempt': {
-        if (
-          !isStudySection(section) ||
-          !sectionDef(section).practiceKinds.includes('rubric')
-        ) {
+        if (!rubricEnabled(section)) {
           return Response.json(
             { error: 'rubric attempts are not enabled for this section' },
             { status: 400 },
@@ -534,6 +550,18 @@ export async function handleStatePost(
             )
             .bind(uid, section),
         ]
+        if (rubricEnabled(section) && !isStudySection(section)) {
+          // Apologetics: rubric attempts only (no judge submissions).
+          if (await hasSectionColumn(db, 'study_rubric_attempts')) {
+            statements.push(
+              db
+                .prepare(
+                  'DELETE FROM study_rubric_attempts WHERE user_id = ?1 AND section = ?2',
+                )
+                .bind(uid, section),
+            )
+          }
+        }
         if (isStudySection(section)) {
           const kinds = sectionDef(section).practiceKinds
           if (kinds.includes('code')) {
@@ -718,10 +746,7 @@ export async function handleStatePost(
               .run()
             merged += 1
           }
-          if (
-            isStudySection(sec) &&
-            sectionDef(sec).practiceKinds.includes('rubric')
-          ) {
+          if (rubricEnabled(sec)) {
             for (const r of local.rubricAttempts ?? []) {
               const promptId = str(r.prompt_id, 200)
               const rubric = rubricForPrompt(sec, promptId)

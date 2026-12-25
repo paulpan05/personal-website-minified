@@ -7,6 +7,7 @@ import { getAuthEnv } from '@/lib/study/auth'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
+import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -33,14 +34,35 @@ export default async function Page() {
             : 'An account saves and syncs progress across devices. Content stays free to browse signed out.'}
         </p>
       }
-      backHref="/"
-      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
+      backHref={
+        surface === 'etch'
+          ? etchHomeHref(host)
+          : surface === 'apologetics'
+            ? apologeticsHomeHref(host)
+            : '/'
+      }
+      backLabel={
+        cooking
+          ? 'Cooking'
+          : surface === 'etch'
+            ? 'Etch'
+            : surface === 'apologetics'
+              ? 'Apologetics'
+              : 'Study'
+      }
       mergePrompt={!cooking}
     >
       <Suspense>
         <SignUpForm
           turnstileSiteKey={env.TURNSTILE_SITE_KEY ?? null}
-          googleEnabled={googleCredentialsForHost(host, env) !== null}
+          googleEnabled={
+            surface === 'apologetics'
+              ? Boolean(
+                  env.APOLOGETICS_GOOGLE_CLIENT_ID &&
+                    env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+                )
+              : googleCredentialsForHost(host, env) !== null
+          }
           surface={surface}
         />
       </Suspense>

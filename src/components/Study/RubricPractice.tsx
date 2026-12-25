@@ -11,6 +11,15 @@ import { rubricForPrompt } from '@/lib/study/rubric-registry'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { rubricDraftKind } from '@/lib/study/draft-logic'
 import type { StudySection } from '@/lib/study/sections'
+
+/** Rubric sections: Study sections plus apologetics (own hosts). */
+export type RubricSectionId = StudySection | 'apologetics'
+
+function defaultPromptHref(section: RubricSectionId, promptId: string): string {
+  return section === 'apologetics'
+    ? `/apologetics/practice/${promptId}`
+    : practiceRoute(section, promptId)
+}
 import {
   promptAnswerSections,
   promptJudgedSections,
@@ -73,7 +82,7 @@ export function RubricAttemptView({
   rubric,
   ctx,
 }: {
-  section: StudySection
+  section: RubricSectionId
   prompt: PracticePrompt
   rubric: PromptRubric | undefined
   ctx: SectionContext
@@ -563,8 +572,11 @@ export function RubricPromptList({
   groups,
   heading,
   intro,
+  promptHref,
 }: {
-  section: StudySection
+  section: RubricSectionId
+  /** Prompt page link builder; defaults to the section route. */
+  promptHref?: (promptId: string) => string
   prompts: PracticePrompt[]
   ctx: SectionContext
   groups: Array<{ kind: string; label: string }>
@@ -593,7 +605,7 @@ export function RubricPromptList({
                   <li key={p.id} className="study-practice-item">
                     <Link
                       className="study-unit-link"
-                      href={practiceRoute(section, p.id)}
+                      href={promptHref ? promptHref(p.id) : defaultPromptHref(section, p.id)}
                     >
                       {p.title}
                     </Link>{' '}
@@ -622,8 +634,11 @@ export function RubricProblemPage({
   promptId,
   backHref,
   backLabel = '← All prompts',
+  promptHref,
 }: {
-  section: StudySection
+  section: RubricSectionId
+  /** Prompt page link builder; defaults to the section route. */
+  promptHref?: (promptId: string) => string
   prompts: PracticePrompt[]
   promptId: string
   backHref: string
@@ -641,12 +656,12 @@ export function RubricProblemPage({
         <Link href={backHref}>{backLabel}</Link>
         <span>
           {prev && (
-            <Link href={practiceRoute(section, prev.id)}>
+            <Link href={promptHref ? promptHref(prev.id) : defaultPromptHref(section, prev.id)}>
               ← {prev.title}
             </Link>
           )}{' '}
           {next && (
-            <Link href={practiceRoute(section, next.id)}>
+            <Link href={promptHref ? promptHref(next.id) : defaultPromptHref(section, next.id)}>
               {next.title} →
             </Link>
           )}

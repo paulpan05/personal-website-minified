@@ -11,7 +11,9 @@ import { IBM_Plex_Mono, Sora } from 'next/font/google'
 import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
+  apologeticsHomeHref,
   etchHomeHref,
+  isApologeticsHost,
   isCookingHost,
   isEtchHost,
   isStudyHost,
@@ -109,6 +111,25 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Etch' },
     }
   }
+  if (isApologeticsHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: `https://${bare}/` },
+      title: 'Apologetics',
+      description:
+        'Apologetics training for Christians: steelmanned objections, cited evidence, honest limits, and conversation practice.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Apologetics',
+        description:
+          'Apologetics training for Christians: steelmanned objections, cited evidence, honest limits, and conversation practice.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Apologetics' },
+    }
+  }
   if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
@@ -162,6 +183,8 @@ export default async function RootLayout({
           etchHomeHref={etchHomeHref(host)}
           writingHost={isWritingHost(host)}
           writingHomeHref={writingHomeHref(host)}
+          apologeticsHost={isApologeticsHost(host)}
+          apologeticsHomeHref={apologeticsHomeHref(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
         >

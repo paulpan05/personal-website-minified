@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
+import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
+import { headers } from 'next/headers'
 
 export const dynamic = 'force-dynamic'
 
@@ -18,13 +20,28 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function Page() {
   await assertAuthHost()
   const surface = await authSurface()
+  const host = (await headers()).get('host') ?? ''
   const cooking = surface === 'cooking'
   return (
     <StudyGate
       title="Privacy Policy"
       intro={<p>Effective December 24, 2026.</p>}
-      backHref="/"
-      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
+      backHref={
+        surface === 'etch'
+          ? etchHomeHref(host)
+          : surface === 'apologetics'
+            ? apologeticsHomeHref(host)
+            : '/'
+      }
+      backLabel={
+        cooking
+          ? 'Cooking'
+          : surface === 'etch'
+            ? 'Etch'
+            : surface === 'apologetics'
+              ? 'Apologetics'
+              : 'Study'
+      }
       mergePrompt={!cooking}
     >
       <div className="study-privacy">
@@ -43,6 +60,14 @@ export default async function Page() {
               without an account. An account (shared with Study Hub) is
               only needed to save and sync lesson progress, resume
               position, and daily-quiz attempts.
+            </p>
+          ) : surface === 'apologetics' ? (
+            <p>
+              Apologetics is a study site for Christians training in
+              apologetics. You can browse units without an account. An
+              account (shared with Study Hub) is only needed to save
+              and sync unit progress, flashcard state, quiz attempts,
+              and practice answers and rubric attempts.
             </p>
           ) : (
             <p>
@@ -109,7 +134,8 @@ export default async function Page() {
             When signed in, Study Hub stores the study data needed to sync
             your progress in a Cloudflare D1 database. This can include
             unit progress, notes, bookmarks, confidence ratings, flashcard
-            state, quiz attempts (including Etch daily-quiz attempts and
+            state, quiz attempts (including Etch daily-quiz and apologetics
+            quiz attempts and
             lesson resume position), practice sessions, settings, activity
             dates, saved drafts, design-practice answers and rubric
             attempts, code submissions and judging results, and lecture or

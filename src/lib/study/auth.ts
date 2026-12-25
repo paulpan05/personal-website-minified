@@ -36,7 +36,7 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  * - Optional per-surface Google SSO. Each surface has its OWN
  *   Google Cloud project (owner decision Dec 24, 2026) so the
  *   consent screen shows that surface's name — Study Hub, Cooking,
- *   Etch — instead of one shared project. Naming must match scope:
+ *   Etch, Apologetics — instead of one shared project. Naming must match scope:
  *   each project, consent screen, and OAuth client is named for
  *   its surface only and serves only that surface's hosts (the
  *   Cooking project is cooking hosts only — never add another
@@ -48,6 +48,8 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *     study hosts   GOOGLE_CLIENT_ID + GOOGLE_CLIENT_SECRET
  *     cooking hosts COOKING_GOOGLE_CLIENT_ID + COOKING_GOOGLE_CLIENT_SECRET
  *     etch hosts    ETCH_GOOGLE_CLIENT_ID + ETCH_GOOGLE_CLIENT_SECRET
+ *     apologetics   APOLOGETICS_GOOGLE_CLIENT_ID +
+ *                   APOLOGETICS_GOOGLE_CLIENT_SECRET
  *   (dev-serving hosts — localhost, Workers previews — use the
  *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
  *   secrets are set, that surface's provider and button stay off
@@ -69,6 +71,27 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *     Etch project:
  *       https://etch.paulpan.net/api/auth/callback/google
  *       https://etch.panpaul.com/api/auth/callback/google
+ *     https://study.paulpan.net/api/auth/callback/google
+ *     https://study.panpaul.com/api/auth/callback/google
+ *   Cooking and Etch hosts deliberately get NO Google provider
+ *   (and no button): their redirect URIs are not registered, so
+ *   Google would reject the flow. Email/password only there until
+ *   https://cooking.paulpan.net/api/auth/callback/google,
+ *   https://cooking.panpaul.com/api/auth/callback/google,
+ *   https://etch.paulpan.net/api/auth/callback/google, and
+ *   https://etch.panpaul.com/api/auth/callback/google are added
+ *   in Google Cloud Console and the host gate below is removed.
+ *   Apologetics hosts likewise get NO Google provider until
+ *   https://apologetics.paulpan.net/api/auth/callback/google and
+ *   https://apologetics.panpaul.com/api/auth/callback/google are
+ *   registered (Phase 0, Dec 24, 2026). Owner decision (Dec 24,
+ *   2026): separate Google Cloud project per surface, so each
+ *   consent screen shows its own name — apologetics uses its own
+ *   client via APOLOGETICS_GOOGLE_CLIENT_ID/SECRET below, never
+ *   the Study Hub client, and its redirect URIs are never added
+ *   to the Study client. Inert until that console setup exists;
+ *   email/password works meanwhile.
+ *   Study Google SSO is unaffected.
  *   Account linking: a Google sign-in whose email Google reports
  *   verified links to the existing account with that email (and so
  *   claims the same study_users row via identity.ts). Google is
@@ -111,6 +134,12 @@ export function getAuthEnv(): AuthEnv {
     ),
     ETCH_GOOGLE_CLIENT_ID: clean(process.env.ETCH_GOOGLE_CLIENT_ID),
     ETCH_GOOGLE_CLIENT_SECRET: clean(process.env.ETCH_GOOGLE_CLIENT_SECRET),
+    APOLOGETICS_GOOGLE_CLIENT_ID: clean(
+      process.env.APOLOGETICS_GOOGLE_CLIENT_ID,
+    ),
+    APOLOGETICS_GOOGLE_CLIENT_SECRET: clean(
+      process.env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+    ),
   }
   try {
     const { env } = getCloudflareContext()
@@ -136,6 +165,12 @@ export function getAuthEnv(): AuthEnv {
       ETCH_GOOGLE_CLIENT_SECRET:
         clean(cf.ETCH_GOOGLE_CLIENT_SECRET) ??
         fromProcess.ETCH_GOOGLE_CLIENT_SECRET,
+      APOLOGETICS_GOOGLE_CLIENT_ID:
+        clean(cf.APOLOGETICS_GOOGLE_CLIENT_ID) ??
+        fromProcess.APOLOGETICS_GOOGLE_CLIENT_ID,
+      APOLOGETICS_GOOGLE_CLIENT_SECRET:
+        clean(cf.APOLOGETICS_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.APOLOGETICS_GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -144,7 +179,13 @@ export function getAuthEnv(): AuthEnv {
 
 function appNameForHost(host: string): string {
   const surface = surfaceForHost(host)
-  return surface === 'cooking' ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study Hub'
+  return surface === 'cooking'
+    ? 'Cooking'
+    : surface === 'etch'
+      ? 'Etch'
+      : surface === 'apologetics'
+        ? 'Apologetics'
+        : 'Study Hub'
 }
 
 function originForHost(host: string): string {
@@ -155,7 +196,9 @@ function originForHost(host: string): string {
     h === 'cooking.paulpan.net' ||
     h === 'cooking.panpaul.com' ||
     h === 'etch.paulpan.net' ||
-    h === 'etch.panpaul.com'
+    h === 'etch.panpaul.com' ||
+    h === 'apologetics.paulpan.net' ||
+    h === 'apologetics.panpaul.com'
   ) {
     return `https://${h}`
   }
@@ -249,6 +292,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://cooking.panpaul.com',
       'https://etch.paulpan.net',
       'https://etch.panpaul.com',
+      'https://apologetics.paulpan.net',
+      'https://apologetics.panpaul.com',
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },

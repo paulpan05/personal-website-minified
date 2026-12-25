@@ -9,9 +9,11 @@ import StudyHub from '@/components/Study/StudyHub'
 import CookingHub from '@/components/Cooking/CookingHub'
 import { EtchHome } from '@/components/Etch/EtchApp'
 import { WritingIndex } from '@/components/Writing/WritingApp'
+import { ApologeticsHome } from '@/components/Apologetics/ApologeticsApp'
 import { SERIES_DEK, SERIES_TITLE } from '@/lib/writing/series'
 import { listRecipeSummaries } from '@/lib/cooking/recipes-server'
 import {
+  isApologeticsHost,
   isCookingHost,
   isEtchHost,
   isStudyHost,
@@ -37,6 +39,14 @@ export async function generateMetadata(): Promise<Metadata> {
       robots: { index: false, follow: false },
     }
   }
+  if (isApologeticsHost(host)) {
+    return {
+      title: 'Apologetics',
+      description:
+        'Apologetics training for Christians: argument-shaped units, flashcards, quiz, and practice judged on accuracy and gentleness.',
+      robots: { index: false, follow: false },
+    }
+  }
   if (isEtchHost(host)) {
     return {
       title: 'Etch',
@@ -57,8 +67,9 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * One root route, five hosts: writing subdomains serve the Writing
- * series index, cooking subdomains the cooking hub, etch
+ * One root route, six hosts: writing subdomains serve the Writing
+ * series index, apologetics subdomains the apologetics home,
+ * cooking subdomains the cooking hub, etch
  * subdomains the Etch home, study subdomains the study hub, main
  * hosts the homepage.
  */
@@ -66,6 +77,9 @@ export default async function Home() {
   const host = (await headers()).get('host') ?? ''
   if (isWritingHost(host)) {
     return <WritingIndex host={host} />
+  }
+  if (isApologeticsHost(host)) {
+    return <ApologeticsHome homeHref="/" />
   }
   if (isEtchHost(host)) {
     return <EtchHome />

@@ -13,6 +13,8 @@ const ALL: GoogleCredentialsEnv = {
 	COOKING_GOOGLE_CLIENT_SECRET: "cooking-secret",
 	ETCH_GOOGLE_CLIENT_ID: "etch-id",
 	ETCH_GOOGLE_CLIENT_SECRET: "etch-secret",
+	APOLOGETICS_GOOGLE_CLIENT_ID: "apologetics-id",
+	APOLOGETICS_GOOGLE_CLIENT_SECRET: "apologetics-secret",
 };
 
 test("google credential selection is per-surface", () => {
@@ -34,9 +36,15 @@ test("google credential selection is per-surface", () => {
 			clientSecret: "etch-secret",
 		});
 	}
+	for (const host of ["apologetics.paulpan.net", "apologetics.panpaul.com"]) {
+		expect(googleCredentialsForHost(host, ALL), host).toEqual({
+			clientId: "apologetics-id",
+			clientSecret: "apologetics-secret",
+		});
+	}
 });
 
-test("study credentials alone do not enable cooking or etch", () => {
+test("study credentials alone do not enable cooking, etch, or apologetics", () => {
 	const studyOnly: GoogleCredentialsEnv = {
 		GOOGLE_CLIENT_ID: "study-id",
 		GOOGLE_CLIENT_SECRET: "study-secret",
@@ -49,6 +57,12 @@ test("study credentials alone do not enable cooking or etch", () => {
 	expect(googleCredentialsForHost("cooking.panpaul.com", studyOnly)).toBeNull();
 	expect(googleCredentialsForHost("etch.paulpan.net", studyOnly)).toBeNull();
 	expect(googleCredentialsForHost("etch.panpaul.com", studyOnly)).toBeNull();
+	expect(
+		googleCredentialsForHost("apologetics.paulpan.net", studyOnly),
+	).toBeNull();
+	expect(
+		googleCredentialsForHost("apologetics.panpaul.com", studyOnly),
+	).toBeNull();
 });
 
 test("cooking/etch credentials alone do not enable other surfaces", () => {
