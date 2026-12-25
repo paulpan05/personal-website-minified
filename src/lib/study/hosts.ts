@@ -16,11 +16,17 @@ export const WRITING_HOSTS = [
 	"writing.paulpan.net",
 	"writing.panpaul.com",
 ] as const;
+export const APOLOGETICS_HOSTS = [
+	"apologetics.paulpan.net",
+	"apologetics.panpaul.com",
+] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 export const CANONICAL_STUDY_ORIGIN = "https://study.paulpan.net";
 export const CANONICAL_COOKING_ORIGIN = "https://cooking.paulpan.net";
 export const CANONICAL_ETCH_ORIGIN = "https://etch.paulpan.net";
 export const CANONICAL_WRITING_ORIGIN = "https://writing.paulpan.net";
+export const CANONICAL_APOLOGETICS_ORIGIN =
+	"https://apologetics.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -57,6 +63,16 @@ export function writingHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Apologetics subdomain paired with a main host. */
+export function apologeticsHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "apologetics.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "apologetics.panpaul.com";
+	return null;
+}
+
 /** Cooking subdomain paired with a main host. */
 export function cookingHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -78,6 +94,8 @@ export interface MainSite {
 	etchHref: string;
 	/** Writing origin paired with that domain. */
 	writingHref: string;
+	/** Apologetics origin paired with that domain. */
+	apologeticsHref: string;
 }
 
 /**
@@ -95,7 +113,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "study.panpaul.com" ||
 		h === "cooking.panpaul.com" ||
 		h === "etch.panpaul.com" ||
-		h === "writing.panpaul.com"
+		h === "writing.panpaul.com" ||
+		h === "apologetics.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -104,6 +123,7 @@ export function mainSiteForHost(host: string): MainSite {
 		cookingHref: `https://cooking.${domain}`,
 		etchHref: `https://etch.${domain}`,
 		writingHref: `https://writing.${domain}`,
+		apologeticsHref: `https://apologetics.${domain}`,
 	};
 }
 
@@ -121,6 +141,10 @@ export function isEtchHost(host: string): boolean {
 
 export function isWritingHost(host: string): boolean {
 	return (WRITING_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isApologeticsHost(host: string): boolean {
+	return (APOLOGETICS_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export interface ParentSite {
@@ -200,21 +224,39 @@ export function isWritingServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve apologetics pages/APIs: the apologetics
+ * subdomains, plus local dev and Workers preview aliases. Main,
+ * study, cooking, and etch hosts get 404. Code is inert until the
+ * apologetics custom domains are added to the Worker at rollout.
+ */
+export function isApologeticsServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isApologeticsHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve the shared auth surface (auth pages,
- * /account, /privacy, /api/auth): study, cooking, and etch
- * subdomains, plus local dev/previews. Main hosts get 404.
+ * /account, /privacy, /api/auth): study, cooking, etch, and
+ * apologetics subdomains, plus local dev/previews. Main hosts 404.
  */
 export function isAuthServingHost(host: string): boolean {
 	const h = bareHost(host);
-	return isStudyHost(h) || isCookingHost(h) || isEtchHost(h) || isDevServingHost(h);
+	return (
+		isStudyHost(h) ||
+		isCookingHost(h) ||
+		isEtchHost(h) ||
+		isApologeticsHost(h) ||
+		isDevServingHost(h)
+	);
 }
 
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | null {
+): "study" | "cooking" | "etch" | "apologetics" | null {
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
+	if (isApologeticsHost(host)) return "apologetics";
 	if (isStudyHost(host)) return "study";
 	return null;
 }
@@ -261,4 +303,24 @@ export function writingArticleHref(host: string, slug: string): string {
 	return isWritingHost(host)
 		? `/${slug}`
 		: `${WRITING_PREVIEW_HOME_ROUTE}/${slug}`;
+}
+
+/**
+ * Apologetics home route on dev/preview hosts, where `/` is the
+ * personal homepage. Real hosts never serve it: apologetics hosts
+ * have home at `/`, main/study/cooking/etch 404 it like every
+ * other apologetics route. Unit routes live under /apologetics/*
+ * on every serving host (static segment, so they never collide
+ * with Etch's /<topic>/<lesson> dynamic route on previews).
+ */
+export const APOLOGETICS_PREVIEW_HOME_ROUTE = "/apologetics";
+
+/**
+ * Where apologetics home links point for a request host: `/` on
+ * apologetics hosts, the preview home route on localhost/Workers
+ * previews. Apologetics pages only serve on those two host
+ * classes, so no other case reaches a rendered link.
+ */
+export function apologeticsHomeHref(host: string): string {
+	return isApologeticsHost(host) ? "/" : APOLOGETICS_PREVIEW_HOME_ROUTE;
 }

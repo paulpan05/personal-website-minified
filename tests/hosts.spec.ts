@@ -1,9 +1,13 @@
 import { expect, test } from "@playwright/test";
 import {
+	apologeticsHomeHref,
+	apologeticsHostForMainHost,
 	cookingHostForMainHost,
 	etchHomeHref,
 	etchHostForMainHost,
 	isAuthServingHost,
+	isApologeticsHost,
+	isApologeticsServingHost,
 	isCookingHost,
 	isCookingServingHost,
 	isEtchHost,
@@ -49,6 +53,7 @@ test("host mapping", () => {
 		cookingHref: "https://cooking.paulpan.net",
 		etchHref: "https://etch.paulpan.net",
 		writingHref: "https://writing.paulpan.net",
+		apologeticsHref: "https://apologetics.paulpan.net",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
 		domain: "panpaul.com",
@@ -56,6 +61,7 @@ test("host mapping", () => {
 		cookingHref: "https://cooking.panpaul.com",
 		etchHref: "https://etch.panpaul.com",
 		writingHref: "https://writing.panpaul.com",
+		apologeticsHref: "https://apologetics.panpaul.com",
 	});
 	// Etch host pairing mirrors cooking.
 	expect(etchHostForMainHost("paulpan.net")).toBe("etch.paulpan.net");
@@ -113,6 +119,37 @@ test("host mapping", () => {
 	expect(mainSiteForHost("www.panpaul.com").domain).toBe("panpaul.com");
 	expect(mainSiteForHost("localhost:3100").domain).toBe("paulpan.net");
 	expect(mainSiteForHost("feat-x.workers.dev").domain).toBe("paulpan.net");
+	// Apologetics host pairing mirrors etch/cooking.
+	expect(apologeticsHostForMainHost("paulpan.net")).toBe(
+		"apologetics.paulpan.net",
+	);
+	expect(apologeticsHostForMainHost("panpaul.com")).toBe(
+		"apologetics.panpaul.com",
+	);
+	expect(apologeticsHostForMainHost("example.com")).toBeNull();
+	expect(isApologeticsHost("apologetics.paulpan.net")).toBe(true);
+	expect(isApologeticsHost("apologetics.panpaul.com")).toBe(true);
+	expect(isApologeticsHost("etch.paulpan.net")).toBe(false);
+	expect(isApologeticsServingHost("apologetics.paulpan.net")).toBe(true);
+	expect(isApologeticsServingHost("etch.paulpan.net")).toBe(false);
+	expect(isApologeticsServingHost("study.paulpan.net")).toBe(false);
+	expect(isApologeticsServingHost("cooking.paulpan.net")).toBe(false);
+	expect(isApologeticsServingHost("paulpan.net")).toBe(false);
+	expect(isApologeticsServingHost("localhost:3100")).toBe(true);
+	expect(isStudyServingHost("apologetics.paulpan.net")).toBe(false);
+	expect(isCookingServingHost("apologetics.paulpan.net")).toBe(false);
+	expect(isEtchServingHost("apologetics.paulpan.net")).toBe(false);
+	expect(isAuthServingHost("apologetics.panpaul.com")).toBe(true);
+	expect(parentSiteForHost("apologetics.panpaul.com")).toEqual({
+		label: "panpaul.com",
+		href: "https://panpaul.com",
+	});
+	expect(mainSiteForHost("apologetics.panpaul.com").domain).toBe(
+		"panpaul.com",
+	);
+	expect(apologeticsHomeHref("apologetics.paulpan.net")).toBe("/");
+	expect(apologeticsHomeHref("apologetics.panpaul.com")).toBe("/");
+	expect(apologeticsHomeHref("localhost:3100")).toBe("/apologetics");
 	// Writing host pairing mirrors etch/cooking. Writing has no
 	// sign-in: never an auth serving host.
 	expect(writingHostForMainHost("paulpan.net")).toBe("writing.paulpan.net");
@@ -224,6 +261,28 @@ test("main-site nav and footer link Writing paired to the serving domain", async
 			writingHref === "https://writing.paulpan.net"
 				? "https://writing.panpaul.com"
 				: "https://writing.paulpan.net";
+		expect(home, host).not.toContain(`href="${other}"`);
+	}
+});
+
+test("main-site nav and footer link Apologetics paired to the serving domain", async ({
+	request,
+}) => {
+	for (const [host, apologeticsHref] of [
+		["paulpan.net", "https://apologetics.paulpan.net"],
+		["panpaul.com", "https://apologetics.panpaul.com"],
+	] as const) {
+		const home = await (
+			await request.get(`${ORIGIN}/`, { headers: { host } })
+		).text();
+		// Nav + footer both carry the Apologetics tab, paired to this domain.
+		const links = home.split(`href="${apologeticsHref}"`).length - 1;
+		expect(links, host).toBeGreaterThanOrEqual(2);
+		expect(home, host).toContain(">Apologetics<");
+		const other =
+			apologeticsHref === "https://apologetics.paulpan.net"
+				? "https://apologetics.panpaul.com"
+				: "https://apologetics.paulpan.net";
 		expect(home, host).not.toContain(`href="${other}"`);
 	}
 });
@@ -547,4 +606,160 @@ test("preview hosts serve Writing at /writing with host-aware back links", async
 		{ maxRedirects: 0 },
 	);
 	expect(forthcoming.status()).toBe(404);
+});
+
+const APOLOGETICS_UNIT = "/apologetics/resurrection-empty-tomb-appearances";
+
+test("apologetics subdomains serve Apologetics at the root, 404 other apps", async ({
+	request,
+}) => {
+	test.setTimeout(120_000);
+	for (const [host, parent] of [
+		["apologetics.paulpan.net", "paulpan.net"],
+		["apologetics.panpaul.com", "panpaul.com"],
+	] as const) {
+		for (const [route, heading] of [
+			["/", "Apologetics"],
+			[APOLOGETICS_UNIT, "empty tomb"],
+			[`${APOLOGETICS_UNIT}/cards`, "Flashcards"],
+			[`${APOLOGETICS_UNIT}/quiz`, "Quiz"],
+			[`${APOLOGETICS_UNIT}/practice`, "Practice"],
+			[
+				`${APOLOGETICS_UNIT}/practice/prompt-extraordinary-evidence`,
+				"Extraordinary claims",
+			],
+			["/sign-in", "Sign in"],
+		] as const) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+			});
+			expect(res.status(), `${host}${route}`).toBe(200);
+			expect(await res.text(), `${host}${route}`).toContain(heading);
+		}
+		const home = await (
+			await request.get(`${ORIGIN}/`, { headers: { host } })
+		).text();
+		expect(home, host).toContain('aria-label="Apologetics"');
+		expect(home, host).toContain("<title>Apologetics</title>");
+		expect(home, host).toContain('rel="canonical" href="https://' + host);
+		expect(home, host).toContain(`href="https://${parent}"`);
+		expect(home, host).toContain("noindex");
+		// Footer cross-links stay on the host's own parent domain.
+		expect(home, host).toContain(`href="https://study.${parent}"`);
+		expect(home, host).toContain(`href="https://etch.${parent}"`);
+		expect(home, host).toContain(`href="https://cooking.${parent}"`);
+		// Sign-in: email/password interim; no Google button without
+		// APOLOGETICS_GOOGLE_* credentials (separate project at rollout).
+		const signIn = await (
+			await request.get(`${ORIGIN}/sign-in`, { headers: { host } })
+		).text();
+		expect(signIn, host).not.toContain("Sign in with Google");
+		// Study/cooking/etch/main routes 404 on apologetics hosts.
+		for (const route of [
+			"/system-design",
+			"/dsa",
+			"/library",
+			"/leadership",
+			"/gpu",
+			"/recipes",
+			"/finance/compounding",
+			"/quiz",
+			"/etch",
+			"/apologetics",
+			"/api/recipes",
+			"/api/lecture/dsa/complexity-amortized/deep.vtt",
+		]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+		// State API: apologetics section reachable (fail-closed signed
+		// out / no local DB), other sections scoped out with 404.
+		const ownState = await request.get(
+			`${ORIGIN}/api/state?section=apologetics`,
+			{ headers: { host } },
+		);
+		expect([401, 503], host).toContain(ownState.status());
+		for (const section of ["dsa", "big-ideas"]) {
+			const otherState = await request.get(
+				`${ORIGIN}/api/state?section=${section}`,
+				{ headers: { host } },
+			);
+			expect(otherState.status(), `${host} ${section}`).toBe(404);
+		}
+	}
+});
+
+test("main, study, cooking, and etch hosts 404 Apologetics routes", async ({
+	request,
+}) => {
+	for (const host of [
+		"paulpan.net",
+		"panpaul.com",
+		"study.paulpan.net",
+		"study.panpaul.com",
+		"cooking.paulpan.net",
+		"cooking.panpaul.com",
+		"etch.paulpan.net",
+		"etch.panpaul.com",
+	]) {
+		for (const route of [
+			"/apologetics",
+			APOLOGETICS_UNIT,
+			`${APOLOGETICS_UNIT}/cards`,
+			`${APOLOGETICS_UNIT}/quiz`,
+			`${APOLOGETICS_UNIT}/practice`,
+			`${APOLOGETICS_UNIT}/practice/prompt-extraordinary-evidence`,
+		]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+	}
+	// Study and etch hosts also scope the apologetics progress key
+	// out of the state API.
+	for (const host of ["study.paulpan.net", "etch.paulpan.net"]) {
+		const res = await request.get(`${ORIGIN}/api/state?section=apologetics`, {
+			headers: { host },
+		});
+		expect(res.status(), host).toBe(404);
+	}
+});
+
+test("preview hosts serve Apologetics home at /apologetics with host-aware back links", async ({
+	request,
+}) => {
+	const home = await request.get(`${ORIGIN}/apologetics`);
+	expect(home.status()).toBe(200);
+	const homeHtml = await home.text();
+	expect(homeHtml).toContain('aria-label="Apologetics"');
+	expect(homeHtml).toContain("<title>Apologetics</title>");
+	expect(homeHtml).toContain("Curriculum tracks");
+	expect(homeHtml).toContain('id="units"');
+	// Unit/quiz/practice back links target /apologetics, never root.
+	for (const route of [
+		APOLOGETICS_UNIT,
+		`${APOLOGETICS_UNIT}/quiz`,
+		`${APOLOGETICS_UNIT}/practice`,
+	]) {
+		const res = await request.get(`${ORIGIN}${route}`);
+		expect(res.status(), route).toBe(200);
+		const html = await res.text();
+		expect(html, route).toContain('href="/apologetics"');
+		expect(html, route).not.toContain('href="/"');
+	}
+	// On apologetics hosts the same links target root.
+	for (const route of [APOLOGETICS_UNIT, `${APOLOGETICS_UNIT}/quiz`]) {
+		const res = await request.get(`${ORIGIN}${route}`, {
+			headers: { host: "apologetics.paulpan.net" },
+		});
+		expect(res.status(), route).toBe(200);
+		const html = await res.text();
+		expect(html, route).toContain('href="/"');
+		expect(html, route).not.toContain('href="/apologetics"');
+	}
 });

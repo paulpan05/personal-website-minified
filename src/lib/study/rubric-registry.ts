@@ -3,23 +3,37 @@ import type { PromptRubric } from '@/lib/study/types'
 import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
 import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
 import { GPU_RUBRICS } from '@/lib/study/gpu/rubrics'
+import { APOLOGETICS_RUBRICS } from '@/lib/apologetics/content'
 
 /**
  * Rubrics per section, client-safe (the practice UI renders criteria
  * and model answers; scoring is recomputed server-side from the
  * same data). Record<StudySection, …> so adding a registry section
  * fails compilation until its rubrics (possibly none) are wired.
+ * Apologetics is an assessment section, not a StudySection (own
+ * hosts, absent from Study nav/hub), but its conversation practice
+ * uses the same rubric engine, so it is wired here too.
  */
-export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> = {
+export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
+  apologetics: PromptRubric[]
+} = {
   'system-design': SYSTEM_DESIGN_RUBRICS,
   dsa: [],
   leadership: LEADERSHIP_RUBRICS,
   gpu: GPU_RUBRICS,
+  apologetics: APOLOGETICS_RUBRICS,
+}
+
+/** Sections whose practice is rubric-judged (Study + apologetics). */
+export function sectionHasRubrics(section: string): boolean {
+  return (RUBRICS_BY_SECTION[section as keyof typeof RUBRICS_BY_SECTION]?.length ?? 0) > 0
 }
 
 export function rubricForPrompt(
-  section: StudySection,
+  section: string,
   promptId: string,
 ): PromptRubric | undefined {
-  return RUBRICS_BY_SECTION[section].find((r) => r.promptId === promptId)
+  return RUBRICS_BY_SECTION[section as keyof typeof RUBRICS_BY_SECTION]?.find(
+    (r) => r.promptId === promptId,
+  )
 }

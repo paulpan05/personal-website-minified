@@ -24,6 +24,7 @@ import {
   GPU_PLATFORM_QUIZ,
 } from '@/lib/study/gpu/platform-assessment'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
+import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'
 
@@ -92,6 +93,36 @@ export function citationGroups(): CitationGroup[] {
       name: 'big-ideas quiz',
       items: BIG_IDEAS_LESSONS.flatMap((lesson) =>
         items(`big-ideas ${lesson.id}`, 'quiz', lesson.quiz),
+      ),
+    },
+    {
+      name: 'apologetics bullets',
+      items: APOLOGETICS_UNITS.flatMap((unit) =>
+        unit.sections.flatMap((section) =>
+          section.bullets.map((bullet, i) => ({
+            label: `apologetics bullet ${unit.id}.${section.id}[${i}]`,
+            sourceRefs: bullet.sourceRefs,
+            synthesis: bullet.synthesis,
+          })),
+        ),
+      ),
+    },
+    {
+      name: 'apologetics cards',
+      items: APOLOGETICS_UNITS.flatMap((unit) =>
+        items(`apologetics ${unit.id}`, 'card', unit.cards),
+      ),
+    },
+    {
+      name: 'apologetics quiz',
+      items: APOLOGETICS_UNITS.flatMap((unit) =>
+        items(`apologetics ${unit.id}`, 'quiz', unit.quiz),
+      ),
+    },
+    {
+      name: 'apologetics prompts',
+      items: APOLOGETICS_UNITS.flatMap((unit) =>
+        items(`apologetics ${unit.id}`, 'prompt', unit.prompts),
       ),
     },
   ]

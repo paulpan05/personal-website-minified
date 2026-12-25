@@ -36,6 +36,7 @@ function isEtchRoute(pathname: string): boolean {
     'library',
     'recipes',
     'writing',
+    'apologetics',
   ].includes(match[1])
 }
 
@@ -47,6 +48,11 @@ function isEtchRoute(pathname: string): boolean {
  */
 function isWritingRoute(pathname: string): boolean {
   return pathname === '/writing' || pathname.startsWith('/writing/')
+}
+
+/** Routes that only exist on apologetics-serving hosts. */
+function isApologeticsRoute(pathname: string): boolean {
+  return pathname === '/apologetics' || pathname.startsWith('/apologetics/')
 }
 
 /** Routes that only exist on study-serving hosts. */
@@ -552,6 +558,119 @@ function WritingFooter({
  * safe signal there. Shared auth routes follow the host (study
  * chrome on localhost, where the host cannot tell them apart).
  */
+function ApologeticsNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  const unitsActive = pathname.startsWith('/apologetics/')
+  return (
+    <nav
+      className="site-nav study-nav apologetics-nav"
+      aria-label="Apologetics"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Apologetics
+      </Link>
+      <span
+        id="apologetics-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Tracks
+        </Link>
+        <Link
+          href={`${homeHref}#units`}
+          aria-current={unitsActive ? 'page' : undefined}
+          className={[unitsActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Units
+        </Link>
+        <AccountLink />
+        <a className="study-external" href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="apologetics-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function ApologeticsFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer apologetics-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Apologetics home">
+        Apologetics
+      </Link>
+      <nav className="site-links" aria-label="Apologetics footer">
+        <Link href={homeHref}>Tracks</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.etchHref}>Etch</a>
+        <a href={mainSite.cookingHref}>Cooking</a>
+        <a href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
+/**
+ * Host-conditional chrome. Cooking subdomains get the Cooking
+ * header/footer, study subdomains the Study Hub header/footer,
+ * main hosts the personal chrome. On localhost and Workers
+ * previews (which serve every app), cooking routes get cooking
+ * chrome, study routes study chrome, and everything else personal
+ * chrome — app routes 404 on the other hosts, so route alone is a
+ * safe signal there. Shared auth routes follow the host (study
+ * chrome on localhost, where the host cannot tell them apart).
+ */
+
 export default function SiteChrome({
   studyHost,
   cookingHost,
@@ -559,6 +678,8 @@ export default function SiteChrome({
   etchHomeHref,
   writingHost,
   writingHomeHref,
+  apologeticsHost,
+  apologeticsHomeHref,
   parentSite,
   mainSite,
   children,
@@ -571,6 +692,9 @@ export default function SiteChrome({
   writingHost: boolean
   /** Writing home: `/` on writing hosts, `/writing` on previews. */
   writingHomeHref: string
+  apologeticsHost: boolean
+  /** Apologetics home: `/` on its hosts, `/apologetics` on previews. */
+  apologeticsHomeHref: string
   parentSite: ParentSite
   mainSite: MainSite
   children: React.ReactNode
@@ -578,15 +702,24 @@ export default function SiteChrome({
   const pathname = usePathname()
   const cooking = cookingHost || isCookingRoute(pathname)
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
-  const etch = !cooking && !writing && (etchHost || isEtchRoute(pathname))
+  const apologetics =
+    !cooking && !writing && (apologeticsHost || isApologeticsRoute(pathname))
+  const etch =
+    !cooking && !writing && !apologetics && (etchHost || isEtchRoute(pathname))
   const study =
-    !cooking && !writing && !etch && (studyHost || isStudyRoute(pathname))
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    !etch &&
+    (studyHost || isStudyRoute(pathname))
   return (
     <>
       {cooking ? (
         <CookingNav parentSite={parentSite} />
       ) : writing ? (
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
+      ) : apologetics ? (
+        <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
       ) : etch ? (
         <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -597,6 +730,7 @@ export default function SiteChrome({
           cookingHref={mainSite.cookingHref}
           etchHref={mainSite.etchHref}
           writingHref={mainSite.writingHref}
+          apologeticsHref={mainSite.apologeticsHref}
         />
       )}
       {children}
@@ -604,6 +738,12 @@ export default function SiteChrome({
         <CookingFooter parentSite={parentSite} />
       ) : writing ? (
         <WritingFooter parentSite={parentSite} homeHref={writingHomeHref} />
+      ) : apologetics ? (
+        <ApologeticsFooter
+          parentSite={parentSite}
+          homeHref={apologeticsHomeHref}
+          mainSite={mainSite}
+        />
       ) : etch ? (
         <EtchFooter parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -614,6 +754,7 @@ export default function SiteChrome({
           cookingHref={mainSite.cookingHref}
           etchHref={mainSite.etchHref}
           writingHref={mainSite.writingHref}
+          apologeticsHref={mainSite.apologeticsHref}
         />
       )}
     </>

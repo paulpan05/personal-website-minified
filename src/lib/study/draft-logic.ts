@@ -18,7 +18,11 @@ import {
  * localStorage/D1 drafts keep working with no migration.
  */
 
-export type PracticeDraftKind = `${StudySection}-${PracticeKind}`
+export type PracticeDraftKind =
+  | `${StudySection}-${PracticeKind}`
+  // Apologetics conversation practice reuses the rubric engine
+  // (assessment section, not a StudySection).
+  | 'apologetics-rubric'
 
 export type DraftKind = PracticeDraftKind | 'unit-note' | 'lecture-progress'
 
@@ -28,6 +32,7 @@ export const DRAFT_KINDS: DraftKind[] = [
       (practice) => `${section.id}-${practice}` as PracticeDraftKind,
     ),
   ),
+  'apologetics-rubric',
   'unit-note',
   'lecture-progress',
 ]
@@ -38,8 +43,10 @@ export function isDraftKind(value: unknown): value is DraftKind {
   )
 }
 
-export function rubricDraftKind(section: StudySection): PracticeDraftKind {
-  return `${section}-rubric`
+export function rubricDraftKind(
+  section: StudySection | 'apologetics',
+): PracticeDraftKind {
+  return `${section}-rubric` as PracticeDraftKind
 }
 
 export function codeDraftKind(section: StudySection): PracticeDraftKind {
@@ -53,12 +60,15 @@ export function codeDraftKind(section: StudySection): PracticeDraftKind {
  */
 export function parsePracticeDraftKind(
   kind: string,
-): { section: StudySection; practice: PracticeKind } | null {
+): { section: StudySection | 'apologetics'; practice: PracticeKind } | null {
   for (const practice of ['rubric', 'code'] as const) {
     const suffix = `-${practice}`
     if (kind.endsWith(suffix)) {
       const section = kind.slice(0, -suffix.length)
       if (isStudySection(section)) return { section, practice }
+      if (section === 'apologetics' && practice === 'rubric') {
+        return { section, practice }
+      }
     }
   }
   return null

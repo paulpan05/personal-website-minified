@@ -182,7 +182,7 @@ export function SignInForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking' | 'etch'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -267,6 +267,8 @@ export function SignInForm({
           ? 'No account needed to browse recipes — signing in only enables recipe editing for the owner.'
           : surface === 'etch'
             ? 'No account needed for Etch lessons — signing in only saves and syncs your progress.'
+            : surface === 'apologetics'
+              ? 'No account needed to study apologetics — signing in only saves and syncs your progress.'
             : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
         <Link href="/privacy">Privacy Policy</Link>
       </p>
@@ -281,7 +283,7 @@ export function SignUpForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking' | 'etch'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
 }) {
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -324,6 +326,8 @@ export function SignUpForm({
               ? 'Keep browsing recipes signed out'
               : surface === 'etch'
                 ? 'Keep learning signed out'
+                : surface === 'apologetics'
+                  ? 'Keep studying signed out'
                 : 'Keep studying signed out'}
           </Link>
         </p>
@@ -558,7 +562,7 @@ interface SessionUser {
 export function AccountPanel({
   surface = 'study',
 }: {
-  surface?: 'study' | 'cooking' | 'etch'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)
@@ -591,6 +595,8 @@ export function AccountPanel({
             ? 'You are signed out. Browsing recipes works without an account; recipe editing is owner-only.'
             : surface === 'etch'
               ? 'You are signed out. Etch lessons work without an account; progress is kept in this browser until you sign in.'
+              : surface === 'apologetics'
+                ? 'You are signed out. Apologetics units work without an account; progress is kept in this browser until you sign in.'
               : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
         </p>
         <p className="study-unit-meta">
