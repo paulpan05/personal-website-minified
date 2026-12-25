@@ -95,15 +95,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Cultural and moral objections',
     summary:
       'Sexuality, hell, exclusivity, women, slavery texts, politics, prosperity gospel, and doubt.',
-    plannedTopics: [
-      'Sexuality, marriage, gender',
-      'Hell, judgment, and “a loving God wouldn’t…”',
-      'Exclusivity: “how can Jesus be the only way?”',
-      'Women in church; slavery texts; conquest narratives',
-      'Politics, faith, and Christian nationalism',
-      'Prosperity gospel and false teaching',
-      'Doubt and deconstruction: helping a doubting friend',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'J',
