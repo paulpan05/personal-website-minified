@@ -362,6 +362,25 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "newcombe-aws-formal-methods-cacm-2015", title: "Newcombe et al., “How Amazon Web Services Uses Formal Methods,” CACM 58(4), 2015", shortLabel: "AWS formal methods (2015)", url: "https://doi.org/10.1145/2699417", kind: "paper" },
   { id: "lamport-specifying-systems-2002", title: "Lamport, Specifying Systems: The TLA+ Language and Tools for Hardware and Software Engineers (Addison-Wesley, 2002)", shortLabel: "Specifying Systems (2002)", url: "https://lamport.azurewebsites.net/tla/book.html", kind: "textbook" },
   { id: "hawblitzel-ironfleet-sosp-2015", title: "Hawblitzel et al., “IronFleet: Proving Practical Distributed Systems Correct,” SOSP 2015", shortLabel: "IronFleet (2015)", url: "https://doi.org/10.1145/2815400.2815428", kind: "paper" },
+  // Etch Philosophy track (Dec 25, 2026), hand-appended like the
+  // Etch Finance entries above. Same backfill hazard: rerunning
+  // scripts/backfill-citations.mjs would drop these — re-append
+  // after any backfill run. SEP entries (university) + primary
+  // texts verified live Dec 25, 2026; SEP slugs confirmed from
+  // archived-edition URLs in search results, registered at the
+  // canonical dynamic entry URL.
+  { id: "sep-plato-metaphysics", title: "Allan Silverman, \u201cPlato\u2019s Middle Period Metaphysics and Epistemology,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP Plato metaphysics", url: "https://plato.stanford.edu/entries/plato-metaphysics/", kind: "university" },
+  { id: "plato-republic-gutenberg", title: "Plato, The Republic, trans. Benjamin Jowett (Project Gutenberg eBook #1497)", shortLabel: "Plato, Republic (Jowett)", url: "https://www.gutenberg.org/ebooks/1497", kind: "primary-text" },
+  { id: "sep-aristotle-causality", title: "Andrea Falcon, \u201cAristotle on Causality,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP Aristotle causality", url: "https://plato.stanford.edu/entries/aristotle-causality/", kind: "university" },
+  { id: "sep-descartes-epistemology", title: "Lex Newman, \u201cDescartes\u2019 Epistemology,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP Descartes epistemology", url: "https://plato.stanford.edu/entries/descartes-epistemology/", kind: "university" },
+  { id: "sep-induction-problem", title: "\u201cThe Problem of Induction,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP problem of induction", url: "https://plato.stanford.edu/entries/induction-problem/", kind: "university" },
+  { id: "hume-enquiry-gutenberg", title: "David Hume, An Enquiry Concerning Human Understanding (1748), ed. L. A. Selby-Bigge (Project Gutenberg eBook #9662)", shortLabel: "Hume, Enquiry (Gutenberg)", url: "https://www.gutenberg.org/ebooks/9662", kind: "primary-text" },
+  { id: "sep-hume-moral", title: "Rachel Cohon, \u201cHume\u2019s Moral Philosophy,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP Hume moral", url: "https://plato.stanford.edu/entries/hume-moral/", kind: "university" },
+  { id: "hume-treatise-gutenberg", title: "David Hume, A Treatise of Human Nature (1739\u201340) (Project Gutenberg eBook #4705)", shortLabel: "Hume, Treatise (Gutenberg)", url: "https://m.gutenberg.org/ebooks/4705", kind: "primary-text" },
+  { id: "sep-kant-moral", title: "Robert Johnson, \u201cKant\u2019s Moral Philosophy,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP Kant moral", url: "https://plato.stanford.edu/entries/kant-moral/", kind: "university" },
+  { id: "sep-mill-moral-political", title: "David Brink, \u201cMill\u2019s Moral and Political Philosophy,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP Mill moral/political", url: "https://plato.stanford.edu/entries/mill-moral-political/", kind: "university" },
+  { id: "mill-on-liberty-gutenberg", title: "John Stuart Mill, On Liberty (1859) (Project Gutenberg eBook #34901)", shortLabel: "Mill, On Liberty (Gutenberg)", url: "https://www.gutenberg.org/ebooks/34901", kind: "primary-text" },
+  { id: "sep-original-position", title: "Samuel Freeman, \u201cOriginal Position,\u201d Stanford Encyclopedia of Philosophy", shortLabel: "SEP original position", url: "https://plato.stanford.edu/entries/original-position/", kind: "university" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(

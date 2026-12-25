@@ -389,6 +389,9 @@ test("etch subdomains serve Etch at the root, 404 other apps", async ({
 			["/finance", "Finance"],
 			["/finance/risk-diversification", "Risk and diversification"],
 			["/finance/asset-allocation-rebalancing", "Asset allocation"],
+			["/philosophy", "Philosophy"],
+			["/philosophy/plato-cave-forms", "cave"],
+			["/philosophy/rawls-veil-ignorance", "veil"],
 			["/quiz", "Daily quiz"],
 			["/sign-in", "Sign in"],
 		] as const) {
@@ -453,6 +456,8 @@ test("main, study, and cooking hosts 404 Etch routes", async ({ request }) => {
 			"/finance/compounding",
 			"/finance",
 			"/finance/risk-diversification",
+			"/philosophy",
+			"/philosophy/plato-cave-forms",
 			"/quiz",
 			"/big-ideas",
 			"/etch",
