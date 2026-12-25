@@ -50,7 +50,7 @@ import {
   QUIZ as DISTRIBUTED_QUIZ,
   UNITS as DISTRIBUTED_UNITS,
 } from '@/lib/study/distributed-deep/content'
-import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
+import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/tracks'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'

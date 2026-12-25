@@ -1,4 +1,4 @@
-import type { DiagramSpec, VisualLesson } from './types'
+import type { DiagramSpec, VisualLesson, VisualTrack } from './types'
 
 /**
  * Content-integrity validation for visual lessons, run by
@@ -69,6 +69,33 @@ export function validateDiagram(spec: DiagramSpec, where: string): string[] {
         }
       }
     }
+    if (spec.note) checkLabel(errors, where, spec.note, MAX_NOTE_CHARS)
+  } else if (spec.kind === 'argument') {
+    // Premise boxes share the 360-unit width: 3 across get ~112
+    // units each (~17 chars/line at 11.5px), conclusion spans the
+    // middle. Renderer wraps to at most 3 lines; budget chars so
+    // wrapping can always fit (long single words cannot wrap).
+    if (spec.premises.length < 1 || spec.premises.length > 3) {
+      errors.push(`${where}: argument needs 1–3 premises, has ${spec.premises.length}`)
+    }
+    const charsPerLine = spec.premises.length === 3 ? 17 : spec.premises.length === 2 ? 26 : 52
+    for (const premise of spec.premises) {
+      checkLabel(errors, where, premise.label, charsPerLine * 3)
+      for (const word of premise.label.split(/\s+/)) {
+        if (word.length > charsPerLine) {
+          errors.push(
+            `${where}: premise word "${word}" (${word.length} chars) wider than its ${charsPerLine}-char line — would clip`,
+          )
+        }
+      }
+    }
+    checkLabel(errors, where, spec.conclusion.label, 44 * 3)
+    for (const word of spec.conclusion.label.split(/\s+/)) {
+      if (word.length > 44) {
+        errors.push(`${where}: conclusion word "${word}" too wide — would clip`)
+      }
+    }
+    if (spec.inference) checkLabel(errors, where, spec.inference, 24)
     if (spec.note) checkLabel(errors, where, spec.note, MAX_NOTE_CHARS)
   } else {
     for (const row of spec.rows) {
@@ -146,6 +173,43 @@ export function validateLesson(lesson: VisualLesson): string[] {
   if (lesson.sources.length === 0) errors.push(`${lesson.id}: no go-deeper sources`)
   for (const source of lesson.sources) {
     if (!/^https:\/\//.test(source.url)) errors.push(`${lesson.id}: source url not https: ${source.url}`)
+  }
+  return errors
+}
+
+/**
+ * Track-registry integrity: unique track ids, unique lesson ids
+ * across all tracks (progress is keyed by lesson id), every
+ * lesson's trackId/topic matching its registry entry, and no
+ * empty tracks (an empty track would render a dead index page).
+ */
+export function validateTracks(tracks: VisualTrack[]): string[] {
+  const errors: string[] = []
+  const trackIds = new Set<string>()
+  const lessonIds = new Set<string>()
+  for (const track of tracks) {
+    if (trackIds.has(track.id)) errors.push(`duplicate track id "${track.id}"`)
+    trackIds.add(track.id)
+    if (!/^[a-z0-9][a-z0-9-]*$/.test(track.id)) {
+      errors.push(`track id "${track.id}" is not a route slug`)
+    }
+    if (track.lessons.length === 0) errors.push(`track "${track.id}" has no lessons`)
+    for (const lesson of track.lessons) {
+      if (lessonIds.has(lesson.id)) {
+        errors.push(`duplicate lesson id "${lesson.id}" across tracks (progress key collision)`)
+      }
+      lessonIds.add(lesson.id)
+      if (lesson.trackId !== track.id) {
+        errors.push(
+          `lesson "${lesson.id}" trackId "${lesson.trackId}" != registry track "${track.id}"`,
+        )
+      }
+      if (lesson.topic !== track.title) {
+        errors.push(
+          `lesson "${lesson.id}" topic "${lesson.topic}" != track title "${track.title}"`,
+        )
+      }
+    }
   }
   return errors
 }

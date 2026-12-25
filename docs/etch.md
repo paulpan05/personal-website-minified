@@ -4,23 +4,56 @@ Two-minute tap-through lessons where one SVG diagram per card carries
 the explanation, from vetted sources with per-card citations. Same
 Worker, same repo, same Better Auth account and D1 as the Study hub
 (see `docs/study.md`) and Cooking (see `docs/cooking.md`). Phase 0
-(owner decision Dec 24, 2026): one Finance lesson (compounding) as a
-format spike; the full track waits on owner phone review.
+(Dec 24, 2026) shipped one Finance lesson (compounding) as a format
+spike. Phase 1 (Dec 25, 2026, owner: "continue working until all
+their phases are done", habit test waived) completed the Finance
+track and generalized the track structure so further tracks are
+pure content.
 
-- **Home** (`/` on etch hosts): track/lesson list grouped by topic,
-  counts derived from lesson data, completion/resume state, daily
-  quiz entry point.
-- **Lesson** (`/<topic>/<lesson>`, e.g. `/finance/compounding`):
+- **Home** (`/` on etch hosts): lessons grouped by track, counts
+  and per-track progress derived from the track registry,
+  completion/resume state, daily quiz entry point.
+- **Track index** (`/<track>`, e.g. `/finance`): track summary and
+  its lessons. Shares the `[topic]` dynamic segment with Writing
+  articles (Next one-slug-name rule); host decides which surface
+  answers — etch/dev hosts get the track index, writing hosts the
+  article, every other host 404s.
+- **Lesson** (`/<track>/<lesson>`, e.g. `/finance/compounding`):
   8–15 cards, one idea and one diagram per card, ≤40 words of text
   per card, tap/swipe/keyboard advance and back, progress bar/dots,
   resume position saved. `?card=<n>` deep-links a card (refresh and
   browser Back follow it); the end screen lists go-deeper sources.
-- **Daily quiz** (`/quiz`): entry point only, no notifications.
-  Draws deterministically by date from completed lessons' quiz pools
-  (coverage-derived items, claim → item mapping kept with the
-  content in `src/lib/big-ideas/content.ts`). With one lesson in
-  Phase 0 the draw rotates within that lesson; cross-lesson spaced
-  review becomes real only as lessons are added.
+- **Daily quiz** (`/quiz`): entry point only, no notifications,
+  labeled locked until a lesson is completed. Draws
+  deterministically by date from completed lessons' quiz pools
+  across all tracks (coverage-derived items, claim → item mapping
+  kept with the content), so finishing lessons in two tracks
+  mixes their questions.
+
+## Tracks
+
+Registry: `src/lib/big-ideas/tracks.ts`. Adding a track is pure
+content — author lessons, append one registry entry, register new
+sources; home, track index, lesson routes, citation groups, the
+100%-card clipping gate, and the quiz pool derive from the
+registry. Lesson ids must be unique across tracks (progress is
+keyed by lesson id under `big-ideas`); `validateTracks` enforces
+registry integrity and rejects empty tracks, so planned tracks
+are registered only when their lessons exist. Owner plan
+(Dec 25, 2026): Philosophy next, then Psychology, History,
+Science ("we will build those eventually anyway").
+
+Finance track (Phase 1): compounding (Phase 0), asset classes,
+risk/diversification, inflation/real returns, index funds/fee
+drag, efficient markets, bonds/interest rates, asset
+allocation/rebalancing. Sources: Investor.gov/SEC guidance,
+Brealey et al., Sharpe 1991, Fama 1970/1991, Treasury yield-curve
+data, Federal Reserve FAQs — verified live before card copy.
+SPIVA percentages deliberately unused (perishable, methodology
+contested); Sharpe's arithmetic carries that lesson. All figures
+are computed from stated hypothetical assumptions and labeled
+not financial advice. Diagram primitives: curve, bars, stack,
+timeline, argument map (premises → conclusion).
 
 ## Hosts and privacy model
 
@@ -87,6 +120,10 @@ clipping/overflow gate at 390px and 360px with a break-the-fix
 mutation.
 
 ## Rollout status
+
+Phase 1 Finance track + track structure: Dec 25, 2026 (see git
+history for the PR; live verification on both etch hosts —
+all lesson routes, track index, quiz, sign-in, cross-host 404s).
 
 Live since Dec 24, 2026 (PR #58 merged; custom domains
 `etch.paulpan.net` + `etch.panpaul.com` added to the

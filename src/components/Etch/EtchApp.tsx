@@ -15,8 +15,13 @@ import { CitationLine } from '@/components/Study/CitationLine'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
 import type { SectionContext, SectionState } from '@/components/Study/StudySection'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
-import { BIG_IDEAS_LESSONS, dailyQuizItems } from '@/lib/big-ideas/content'
-import type { VisualLesson } from '@/lib/big-ideas/types'
+import { dailyQuizItems } from '@/lib/big-ideas/content'
+import {
+  BIG_IDEAS_LESSONS,
+  BIG_IDEAS_TRACKS,
+  lessonPath,
+} from '@/lib/big-ideas/tracks'
+import type { VisualLesson, VisualTrack } from '@/lib/big-ideas/types'
 import { computeStreak } from '@/lib/study/polish-logic'
 
 /**
@@ -31,7 +36,7 @@ import { computeStreak } from '@/lib/study/polish-logic'
 const SECTION = 'big-ideas' as const
 
 export function lessonHref(lesson: VisualLesson): string {
-  return `/${lesson.topic.toLowerCase()}/${lesson.id}`
+  return lessonPath(lesson)
 }
 
 function todayKey(): string {
@@ -136,7 +141,6 @@ export function EtchHome() {
   const quizToday = ctx?.state.quizAttempts.filter(
     (a) => a.scope === 'daily' && a.created_at.slice(0, 10) === todayKey(),
   )
-  const topics = [...new Set(lessons.map((l) => l.topic))]
 
   return (
     <main className="etch-page">
@@ -186,51 +190,120 @@ export function EtchHome() {
         )}
       </section>
 
-      {topics.map((topic) => (
-        <section key={topic} aria-label={`${topic} lessons`}>
-          <h2 className="etch-topic">{topic}</h2>
-          <div className="etch-lesson-grid">
-            {lessons
-              .filter((lesson) => lesson.topic === topic)
-              .map((lesson) => {
-                const resume = Number(
-                  ctx?.state.settings[`big-ideas.resume.${lesson.id}`] ?? 0,
-                )
-                const inProgress =
-                  !done.has(lesson.id) && resume > 0 && resume < lesson.cards.length
-                return (
-                  <article key={lesson.id} className="etch-card">
-                    <p className="etch-meta">
-                      {lesson.cards.length} cards · {lesson.quiz.length} quiz
-                      questions
-                      {done.has(lesson.id)
-                        ? ' · completed'
-                        : inProgress
-                          ? ` · resume at card ${resume + 1}`
-                          : ''}
-                    </p>
-                    <h3>
-                      <Link href={lessonHref(lesson)}>{lesson.title}</Link>
-                    </h3>
-                    <p>{lesson.summary}</p>
-                    <p>
-                      <Link href={lessonHref(lesson)} className="etch-button">
-                        {done.has(lesson.id)
-                          ? 'Review lesson'
-                          : inProgress
-                            ? 'Resume lesson'
-                            : 'Start lesson'}
-                      </Link>
-                    </p>
-                  </article>
-                )
-              })}
-          </div>
-        </section>
-      ))}
+      {BIG_IDEAS_TRACKS.map((track) => {
+        const trackDone = track.lessons.filter((l) => done.has(l.id)).length
+        return (
+          <section key={track.id} aria-label={`${track.title} lessons`}>
+            <h2 className="etch-topic">
+              <Link href={`/${track.id}`}>{track.title}</Link>
+            </h2>
+            <p>{track.summary}</p>
+            <p className="etch-meta">
+              {track.lessons.length} lessons · {trackDone} completed
+            </p>
+            <div className="etch-lesson-grid">
+              {track.lessons.map((lesson) => (
+                <LessonCard
+                  key={lesson.id}
+                  lesson={lesson}
+                  done={done.has(lesson.id)}
+                  resume={Number(
+                    ctx?.state.settings[`big-ideas.resume.${lesson.id}`] ?? 0,
+                  )}
+                />
+              ))}
+            </div>
+          </section>
+        )
+      })}
       <p className="etch-meta">
-        {done.size}/{lessons.length} lessons completed
+        {done.size}/{lessons.length} lessons completed across{' '}
+        {BIG_IDEAS_TRACKS.length}{' '}
+        {BIG_IDEAS_TRACKS.length === 1 ? 'track' : 'tracks'}
       </p>
+    </main>
+  )
+}
+
+function LessonCard({
+  lesson,
+  done,
+  resume,
+}: {
+  lesson: VisualLesson
+  done: boolean
+  resume: number
+}) {
+  const inProgress = !done && resume > 0 && resume < lesson.cards.length
+  return (
+    <article className="etch-card">
+      <p className="etch-meta">
+        {lesson.cards.length} cards · {lesson.quiz.length} quiz questions
+        {done
+          ? ' · completed'
+          : inProgress
+            ? ` · resume at card ${resume + 1}`
+            : ''}
+      </p>
+      <h3>
+        <Link href={lessonHref(lesson)}>{lesson.title}</Link>
+      </h3>
+      <p>{lesson.summary}</p>
+      <p>
+        <Link href={lessonHref(lesson)} className="etch-button">
+          {done ? 'Review lesson' : inProgress ? 'Resume lesson' : 'Start lesson'}
+        </Link>
+      </p>
+    </article>
+  )
+}
+
+/* --------------------------- Track index --------------------------- */
+
+export function EtchTrack({
+  track,
+  homeHref,
+}: {
+  track: VisualTrack
+  homeHref: string
+}) {
+  const { ctx, error } = useEtchState()
+  const done = completedIds(ctx?.state.topics)
+  const trackDone = track.lessons.filter((l) => done.has(l.id)).length
+  return (
+    <main className="etch-page">
+      <p>
+        <Link href={homeHref} className="etch-back">
+          ← Etch
+        </Link>
+      </p>
+      <header className="etch-header">
+        <p className="etch-eyebrow">Etch track</p>
+        <h1>{track.title}</h1>
+        <p>{track.summary}</p>
+        <p className="etch-meta">
+          {track.lessons.length} lessons · {trackDone} completed ·{' '}
+          {track.lessons.reduce((n, l) => n + l.cards.length, 0)} cards
+        </p>
+        {error && (
+          <p className="etch-alert" role="alert">
+            Sync unavailable ({error}) — progress is kept in this browser
+            for now.
+          </p>
+        )}
+      </header>
+      <div className="etch-lesson-grid">
+        {track.lessons.map((lesson) => (
+          <LessonCard
+            key={lesson.id}
+            lesson={lesson}
+            done={done.has(lesson.id)}
+            resume={Number(
+              ctx?.state.settings[`big-ideas.resume.${lesson.id}`] ?? 0,
+            )}
+          />
+        ))}
+      </div>
     </main>
   )
 }
@@ -517,13 +590,18 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
             The daily quiz draws only from lessons you have completed.
             Finish one first:
           </p>
-          <ul className="etch-sources">
-            {BIG_IDEAS_LESSONS.map((lesson) => (
-              <li key={lesson.id}>
-                <Link href={lessonHref(lesson)}>{lesson.title}</Link>
-              </li>
-            ))}
-          </ul>
+          {BIG_IDEAS_TRACKS.map((track) => (
+            <div key={track.id}>
+              <h2 className="etch-topic">{track.title}</h2>
+              <ul className="etch-sources">
+                {track.lessons.map((lesson) => (
+                  <li key={lesson.id}>
+                    <Link href={lessonHref(lesson)}>{lesson.title}</Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </>
       ) : finished ? (
         <article className="etch-card">

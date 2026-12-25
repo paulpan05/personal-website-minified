@@ -44,7 +44,7 @@ export function doublingYears(rate: number): number {
   return Math.log(2) / Math.log(1 + rate)
 }
 
-function curvePoints(
+export function curvePoints(
   years: number,
   valueAt: (year: number) => number,
 ): Array<[number, number]> {
@@ -57,6 +57,7 @@ const R = 0.05
 export const COMPOUNDING_LESSON: VisualLesson = {
   id: 'compounding',
   title: 'Compounding: growth on growth',
+  trackId: 'finance',
   topic: 'Finance',
   summary:
     'A two-minute orientation to compound growth — what it is, why time dominates it, and where it runs against you. Hypothetical constant-rate illustrations, not financial advice and not a return promise.',
@@ -627,7 +628,12 @@ export const COMPOUNDING_LESSON: VisualLesson = {
   ],
 }
 
-export const BIG_IDEAS_LESSONS: VisualLesson[] = [COMPOUNDING_LESSON]
+/**
+ * The lesson registry lives in tracks.ts (track -> lessons);
+ * BIG_IDEAS_LESSONS there is derived from it. This file keeps the
+ * Phase 0 compounding lesson, shared math helpers, and the daily
+ * quiz draw.
+ */
 
 /**
  * Daily quiz session length (plan §2: 3–5 questions drawn from
@@ -638,9 +644,9 @@ export const DAILY_QUIZ_SIZE = 4
 
 /**
  * Deterministic daily draw: same questions all day, rotating by
- * date, from the pool of lessons the learner has completed.
- * With one pilot lesson the pool is that lesson's quiz; spaced
- * review across lessons arrives with the full track.
+ * date, from the pool of lessons the learner has completed —
+ * across every track, so finishing lessons in two tracks mixes
+ * their questions (spaced review).
  */
 export function dailyQuizItems(
   lessons: VisualLesson[],

@@ -1,19 +1,53 @@
 import { expect, test } from "@playwright/test";
 import {
-	BIG_IDEAS_LESSONS,
 	COMPOUNDING_LESSON,
 	annuityValue,
 	dailyQuizItems,
 	doublingYears,
 	futureValue,
 } from "../src/lib/big-ideas/content";
-import { validateDiagram, validateLesson } from "../src/lib/big-ideas/validate";
+import {
+	bondPrice,
+	diversifiedVolatility,
+	feeDragValue,
+	realReturn,
+	twoAssetVolatility,
+} from "../src/lib/big-ideas/finance";
+import {
+	BIG_IDEAS_LESSONS,
+	BIG_IDEAS_TRACKS,
+	findLesson,
+	findTrack,
+	lessonPath,
+} from "../src/lib/big-ideas/tracks";
+import {
+	validateDiagram,
+	validateLesson,
+	validateTracks,
+} from "../src/lib/big-ideas/validate";
 import { citationReport } from "../src/lib/study/citations";
 import { citationGroups } from "../src/lib/study/citation-groups";
 
 // Etch Phase 0 content integrity (node-only): lesson shape, word
 // cap, coverage mapping, citation discipline, and independent
 // re-derivation of every headline figure the diagrams display.
+
+test("track registry validates: unique ids, track/lesson agreement", () => {
+	expect(validateTracks(BIG_IDEAS_TRACKS)).toEqual([]);
+	// Registry-derived lesson list matches the flat export.
+	expect(BIG_IDEAS_LESSONS.length).toBe(
+		BIG_IDEAS_TRACKS.reduce((n, t) => n + t.lessons.length, 0),
+	);
+	for (const track of BIG_IDEAS_TRACKS) {
+		expect(findTrack(track.id)).toBe(track);
+		for (const lesson of track.lessons) {
+			expect(findLesson(track.id, lesson.id)).toBe(lesson);
+			expect(lessonPath(lesson)).toBe(`/${track.id}/${lesson.id}`);
+		}
+	}
+	// Phase 0 route stability: compounding progress/URL unchanged.
+	expect(lessonPath(COMPOUNDING_LESSON)).toBe("/finance/compounding");
+});
 
 test("lessons validate: shape, word cap, coverage, diagram budgets", () => {
 	for (const lesson of BIG_IDEAS_LESSONS) {
@@ -64,6 +98,43 @@ test("diagram figures re-derive from stated assumptions", () => {
 	expect(1000 * (1 + 0.24 / 365) ** 1095).toBeCloseTo(2053.95, 2);
 });
 
+test("finance track figures re-derive from stated assumptions", () => {
+	// Diversification: two 20%-vol holdings, correlation lever.
+	expect(twoAssetVolatility(0.2, 1)).toBeCloseTo(0.2, 4);
+	expect(twoAssetVolatility(0.2, 0.5)).toBeCloseTo(0.1732, 4);
+	expect(twoAssetVolatility(0.2, 0)).toBeCloseTo(0.1414, 4);
+	expect(twoAssetVolatility(0.2, -0.5)).toBeCloseTo(0.1, 4);
+	// 1/sqrt(n) idiosyncratic decay.
+	expect(diversifiedVolatility(0.2, 10)).toBeCloseTo(0.0632, 4);
+	expect(diversifiedVolatility(0.2, 100)).toBeCloseTo(0.02, 4);
+	// Fisher real returns claimed on cards.
+	expect(realReturn(0.05, 0.02)).toBeCloseTo(0.0294, 4);
+	expect(realReturn(0.08, 0.03)).toBeCloseTo(0.0485, 4);
+	expect(realReturn(0.03, 0.05)).toBeCloseTo(-0.019, 4);
+	expect(1000 / 1.03 ** 10).toBeCloseTo(744.09, 2);
+	expect(2000 / 1.03 ** 20).toBeCloseTo(1107.35, 2);
+	// Fee drag: $10k, 6% gross, 30 years.
+	expect(feeDragValue(10000, 0.06, 0.0005, 30)).toBeCloseTo(56628.15, 0);
+	expect(feeDragValue(10000, 0.06, 0.005, 30)).toBeCloseTo(49839.53, 0);
+	expect(feeDragValue(10000, 0.06, 0.01, 30)).toBeCloseTo(43219.42, 0);
+	expect(
+		feeDragValue(10000, 0.06, 0.0005, 30) - feeDragValue(10000, 0.06, 0.01, 30),
+	).toBeCloseTo(13408.73, 0);
+	// Bond seesaw: 10y 4% coupon across yields; par at coupon=yield.
+	expect(bondPrice(0.04, 0.04, 10)).toBeCloseTo(1000, 2);
+	expect(bondPrice(0.04, 0.02, 10)).toBeCloseTo(1179.65, 0);
+	expect(bondPrice(0.04, 0.05, 10)).toBeCloseTo(922.78, 0);
+	expect(bondPrice(0.04, 0.06, 10)).toBeCloseTo(852.8, 0);
+	// Maturity sensitivity at yield 4% -> 5% (~-2% / -8% / -15%).
+	expect(bondPrice(0.04, 0.05, 2)).toBeCloseTo(981.41, 0);
+	expect(bondPrice(0.04, 0.05, 30)).toBeCloseTo(846.28, 0);
+	// Coupon cushion: low coupon falls further on a 1-pt rise.
+	expect(bondPrice(0.02, 0.03, 10)).toBeLessThan(bondPrice(0.06, 0.07, 10));
+	// Allocation drift: 60/40, stocks +50% -> 69.2% stocks, $12k move.
+	expect(90 / 130).toBeCloseTo(0.6923, 4);
+	expect(90000 - 0.6 * 130000).toBe(12000);
+});
+
 test("daily quiz draws only from completed lessons, deterministically", () => {
 	expect(dailyQuizItems(BIG_IDEAS_LESSONS, new Set(), "2026-12-25")).toEqual([]);
 	const done = new Set([COMPOUNDING_LESSON.id]);
@@ -73,6 +144,16 @@ test("daily quiz draws only from completed lessons, deterministically", () => {
 	expect(a.length).toBeGreaterThanOrEqual(3);
 	expect(a.length).toBeLessThanOrEqual(5);
 	expect(new Set(a.map((x) => x.item.id)).size).toBe(a.length);
+	// Cross-lesson pool: completing every lesson draws from the
+	// whole registry pool, still deterministic and unique.
+	const allDone = new Set(BIG_IDEAS_LESSONS.map((l) => l.id));
+	const pool = dailyQuizItems(BIG_IDEAS_LESSONS, allDone, "2026-12-26");
+	expect(pool.length).toBeGreaterThanOrEqual(3);
+	expect(pool.length).toBeLessThanOrEqual(5);
+	expect(new Set(pool.map((x) => x.item.id)).size).toBe(pool.length);
+	for (const entry of pool) {
+		expect(allDone.has(entry.lesson.id)).toBe(true);
+	}
 });
 
 test("diagram validator fails on known-bad mutations (break-the-fix)", () => {
@@ -93,4 +174,21 @@ test("diagram validator fails on known-bad mutations (break-the-fix)", () => {
 		wideSpan.rows[0].spans[0].label = "A span label far too wide for ten years";
 	}
 	expect(validateDiagram(wideSpan, "mutant").length).toBeGreaterThan(0);
+	// Mutation 4: argument premise with an unbreakable over-wide
+	// word must be caught (wrapping cannot save it).
+	const argument = BIG_IDEAS_LESSONS.flatMap((l) => l.cards).find(
+		(c) => c.visual.kind === "argument",
+	)!;
+	expect(validateDiagram(argument.visual, "ok")).toEqual([]);
+	const wideWord = structuredClone(argument.visual);
+	if (wideWord.kind === "argument") {
+		wideWord.premises[0].label =
+			"Antidisestablishmentarianismfloccinaucinihilipilification";
+	}
+	expect(validateDiagram(wideWord, "mutant").length).toBeGreaterThan(0);
+	// Mutation 5: duplicate lesson id across tracks must be caught
+	// (progress-key collision).
+	const dupTracks = structuredClone(BIG_IDEAS_TRACKS);
+	dupTracks[0].lessons.push(structuredClone(dupTracks[0].lessons[0]));
+	expect(validateTracks(dupTracks).length).toBeGreaterThan(0);
 });
