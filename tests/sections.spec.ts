@@ -7,6 +7,7 @@ import {
 	NAV_ENTRIES,
 	SECTION_REGISTRY,
 	STUDY_SECTIONS,
+	activeNavEntry,
 	groupNavEntries,
 	isAssessmentSection,
 	isStudySection,
@@ -111,6 +112,40 @@ test("nav layout keeps current sections visible, overflow groups", () => {
 		["G1", ["a", "c"]],
 		["G2", ["b"]],
 	]);
+});
+
+test("nav active state is the single longest route match", () => {
+	// Every entry lights itself on its route and on subroutes.
+	for (const entry of NAV_ENTRIES) {
+		expect(activeNavEntry(entry.route)?.id, entry.route).toBe(entry.id);
+		expect(activeNavEntry(`${entry.route}/some-unit`)?.id, entry.route).toBe(
+			entry.id,
+		);
+	}
+	// Prefix collisions derived from the registry: wherever one
+	// entry's route nests under another's, the nested (longer)
+	// entry wins and the parent does not also light. Regression:
+	// /gpu/platforms lit both GPU and GPU Platforms (Dec 25, 2026).
+	for (const parent of NAV_ENTRIES) {
+		for (const child of NAV_ENTRIES) {
+			if (child.route.startsWith(`${parent.route}/`)) {
+				expect(activeNavEntry(child.route)?.id).toBe(child.id);
+				expect(activeNavEntry(`${child.route}/deep`)?.id).toBe(child.id);
+				expect(activeNavEntry(parent.route)?.id).toBe(parent.id);
+			}
+		}
+	}
+	// Segment boundary: a path that merely shares a string prefix
+	// with a top-level route matches nothing, and neither do
+	// hub/auth/unknown routes.
+	for (const entry of NAV_ENTRIES) {
+		if (!entry.route.slice(1).includes("/")) {
+			expect(activeNavEntry(`${entry.route}-extra`)).toBeNull();
+		}
+	}
+	expect(activeNavEntry("/")).toBeNull();
+	expect(activeNavEntry("/sign-in")).toBeNull();
+	expect(activeNavEntry("/no-such-section")).toBeNull();
 });
 
 test("draft kinds are registry-derived and backward compatible", () => {

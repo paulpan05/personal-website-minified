@@ -8,6 +8,7 @@ import SiteFooter from '@/components/SiteFooter/SiteFooter'
 import type { MainSite, ParentSite } from '@/lib/study/hosts'
 import {
   NAV_ENTRIES,
+  activeNavEntry,
   groupNavEntries,
   navLayout,
   type NavEntry,
@@ -77,8 +78,13 @@ function isStudyRoute(pathname: string): boolean {
   )
 }
 
+/**
+ * Exactly one entry is active: the longest matching route
+ * (activeNavEntry), so a nested entry (platforms under its
+ * concepts section) does not also light its parent pill.
+ */
 function isActive(pathname: string, entry: NavEntry): boolean {
-  return pathname === entry.route || pathname.startsWith(`${entry.route}/`)
+  return activeNavEntry(pathname)?.route === entry.route
 }
 
 function AccountLink() {
