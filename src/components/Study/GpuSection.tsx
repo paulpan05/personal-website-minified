@@ -45,8 +45,10 @@ export default function GpuSection() {
             reading. Assigned reading is vetted only: PMPP 4th edition,
             the Roofline and FlashAttention papers, and Narayanan et al.
             (SC 2021). No vendor API is core here — platform names appear
-            only as labeled examples; CUDA, Metal, WebGPU/WGSL, and
-            HIP/ROCm surfaces live in the separate GPU Platforms tracks.
+            only as labeled examples; CUDA, Metal, WebGPU/WGSL,
+            HIP/ROCm, Vulkan, DirectX/DirectML, Triton, and
+            OpenCL/SYCL/oneAPI surfaces live in the
+            separate GPU Platforms tracks.
           </p>
           <p>
             This section ships {UNITS.length} units ({CARDS.length} cards,{' '}
@@ -215,8 +217,9 @@ function Platforms() {
       <h2>GPU Platforms — separate track per platform</h2>
       <p>
         This section is vendor-neutral concepts. Each platform API
-        surface lives in its own track — never combined, never hidden
-        behind a toggle: {GPU_PLATFORM_FAMILIES.length} families ×{' '}
+        surface lives in its own track (OpenCL/SYCL/oneAPI is one
+        combined track, layers distinguished) — never hidden behind
+        a toggle: {GPU_PLATFORM_FAMILIES.length} families ×{' '}
         {GPU_PLATFORMS.length} platforms, with guarantee-labeled
         reference tables, cards/quiz, and per-platform lectures.
       </p>

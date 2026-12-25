@@ -103,7 +103,7 @@ D1 (see AGENTS.md landmines). A preview deploy's owner-signed-in
 recipe writes hit production recipes. Browse previews signed out,
 or accept that edits are real.
 
-## Rollout (in order)
+## Rollout (completed Dec 24, 2026; kept as the rebuild record)
 
 1. Apply migration `0012` to production D1:
    `npx wrangler d1 migrations apply DB --remote` (or paste
@@ -123,6 +123,8 @@ or accept that edits are real.
    the proxied DNS records; no `wrangler.jsonc` change (domains
    are dashboard-managed, like study). Add domains only after the
    deploy, or the new hosts briefly serve the homepage.
+   (Both cooking custom domains were added Dec 24, 2026; six
+   custom domains total on the Worker.)
 4. Verify live on both cooking hosts: hub lists 麻婆豆腐, detail
    scales/checks/cooking-mode works, signed-out writes 401,
    owner sign-in (email/password) → add/edit/delete a test recipe

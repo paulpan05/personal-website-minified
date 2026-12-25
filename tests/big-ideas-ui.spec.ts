@@ -157,9 +157,18 @@ test("desktop: Etch column children share one left edge", async ({ page }) => {
 
 test("signed-out walk: home, lesson, resume, daily quiz", async ({ page }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
-	await page.goto("/");
-	// Localhost root is the personal homepage; Etch home renders on
-	// etch hosts (hosts.spec.ts). Lesson/quiz routes render here.
+	// Fresh signed-out state: home daily-quiz entry is labeled
+	// locked (completed-only draw), with no start button.
+	await page.goto("/etch");
+	await expect(
+		page.getByRole("heading", { name: "Daily quiz — locked" }),
+	).toBeVisible();
+	await expect(
+		page.getByText("Finish a lesson to unlock today’s questions"),
+	).toBeVisible();
+	await expect(
+		page.getByRole("link", { name: /today’s quiz/ }),
+	).toHaveCount(0);
 	await page.goto(LESSON_PATH);
 	await expect(page.locator(".etch-player")).toBeVisible();
 	await expect(page.getByText("Card 1 of")).toBeVisible();
@@ -204,4 +213,14 @@ test("signed-out walk: home, lesson, resume, daily quiz", async ({ page }) => {
 	});
 	expect(attempts.length).toBe(1);
 	expect(attempts[0].scope).toBe("daily");
+
+	// Home now shows the unlocked daily-quiz entry (no locked label).
+	await page.goto("/etch");
+	await expect(
+		page.getByRole("heading", { name: "Daily quiz", exact: true }),
+	).toBeVisible();
+	await expect(page.getByText("Daily quiz — locked")).toHaveCount(0);
+	await expect(
+		page.getByRole("link", { name: "Retake today’s quiz" }),
+	).toBeVisible();
 });

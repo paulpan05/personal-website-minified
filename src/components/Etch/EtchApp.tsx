@@ -163,11 +163,11 @@ export function EtchHome() {
       <LocalMergePrompt />
 
       <section className="etch-card etch-quiz-entry" aria-label="Daily quiz">
-        <h2>Daily quiz</h2>
+        <h2>{ctx && done.size === 0 ? 'Daily quiz — locked' : 'Daily quiz'}</h2>
         {done.size === 0 ? (
           <p>
-            Finish a lesson first — the daily quiz draws only from lessons
-            you have completed.
+            Finish a lesson to unlock today’s questions — the daily quiz
+            draws only from lessons you have completed.
           </p>
         ) : quizToday && quizToday.length > 0 ? (
           <p>

@@ -119,8 +119,9 @@ function ReferenceTable({ table }: { table: GpuPlatformReferenceTable }) {
 
 /**
  * GPU Platforms: topic families × platform tracks (CUDA, Metal,
- * WebGPU/WGSL, HIP/ROCm), the Language Library shape. All four
- * tracks always surface — separate videos/tables per platform, no
+ * WebGPU/WGSL, HIP/ROCm, Vulkan, DirectX/DirectML, Triton, and
+ * the combined OpenCL/SYCL/oneAPI track), the Language Library
+ * shape. All tracks always surface — separate videos/tables per platform, no
  * toggle or filter hiding tracks. Family detail reuses
  * LecturePlayer (progress keyed gpu-platforms/<family>/<platform>)
  * and renders the bundled reference table plus per-family×platform
@@ -253,8 +254,11 @@ export default function GpuPlatformsSection() {
   return (
     <div className="study-study">
       <p>
-        Separate tracks per platform — CUDA, Metal, WebGPU/WGSL, and
-        HIP/ROCm are never combined, and every track is always shown.
+        Separate tracks per platform — CUDA, Metal, WebGPU/WGSL,
+        HIP/ROCm, Vulkan, DirectX/DirectML (Windows-only), and
+        Triton are never combined; OpenCL/SYCL/oneAPI is one
+        combined track with its layers distinguished. Every track
+        is always shown.
         Concepts first in{' '}
         <Link href="/gpu">vendor-neutral GPU concepts</Link>; this
         section is the per-platform API surface from official

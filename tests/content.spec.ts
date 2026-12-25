@@ -432,5 +432,12 @@ test("gpu platforms integrity: families x separate tracks, coverage-derived asse
 	}
 	expect(isGpuPlatform("cuda")).toBe(true);
 	expect(isGpuPlatform("webgpu")).toBe(true);
+	expect(isGpuPlatform("vulkan")).toBe(true);
+	expect(isGpuPlatform("directx")).toBe(true);
+	expect(isGpuPlatform("triton")).toBe(true);
+	expect(isGpuPlatform("opencl-sycl")).toBe(true);
+	// Combined track id only: bare layer names are not tracks.
 	expect(isGpuPlatform("sycl")).toBe(false);
+	expect(isGpuPlatform("opencl")).toBe(false);
+	expect(isGpuPlatform("opengl")).toBe(false);
 });

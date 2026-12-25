@@ -17,7 +17,12 @@ only needed to save/sync progress:
   Wayne assigned by chapter/section, MIT 6.006/6.046 materials,
   canonical papers. Same plans/cards/quiz machinery, plus **original
   stdin/stdout coding exercises judged server-side** (C++, Java, Python,
-  Go, JavaScript; hidden tests never reach the client).
+  Go, JavaScript; hidden tests never reach the client) and a
+  **Visualize tab** (`/dsa/visualize/<algorithm>`): trace-based Learn
+  mode (quicksort, mergesort, binary search, BFS/DFS, Dijkstra, heap,
+  union-find; works without WebGPU) plus WebGPU-only Scale mode
+  (bitonic sort, prefix sum, histogram, CPU-verified). Client-only,
+  no persistence/API; Learn units deep-link in.
 - **Leadership** (`/leadership`): senior scope / project leadership
   from vetted practitioner books (experience reports, not controlled
   evidence; provenance caveat in-module) and official docs. Same
@@ -38,11 +43,17 @@ only needed to save/sync progress:
   launch/dispatch, memory, synchronization, workgroup memory,
   atomics, matrix/tensor ops, profiling/debugging,
   multi-device/collectives) x separate CUDA, Metal, WebGPU/WGSL,
-  and HIP/ROCm tracks, all shown, never combined and never hidden
+  HIP/ROCm, Vulkan, DirectX/DirectML (Windows-only), Triton, and
+  the combined OpenCL/SYCL/oneAPI track (owner-directed
+  combination, layers distinguished in its tables), all shown,
+  never combined beyond that and never hidden
   behind a toggle/filter. Each family x platform table covers
   imports/includes, constructions/setup, calls/dispatch, and
   internal implementation/execution model from official docs only
-  (NVIDIA CUDA, Apple Metal/MSL, W3C WebGPU/WGSL, AMD HIP/ROCm),
+  (NVIDIA CUDA, Apple Metal/MSL, W3C WebGPU/WGSL, AMD HIP/ROCm,
+  Khronos Vulkan, Microsoft Direct3D 12/DirectML, Triton,
+  Khronos OpenCL + SYCL 2020, Intel oneAPI as labeled vendor
+  layer),
   with guarantee labels (`documented` / `implementation-note` /
   `not-guaranteed`) and explicit `partial` / `not-supported`
   support where a platform lacks the facility. Cards/quiz per
@@ -52,8 +63,9 @@ only needed to save/sync progress:
 - **Language Library** (`/library`): standard-library families generated
   separately per judge language from official documentation only —
   imports, constructions, calls, internal implementation, guarantee
-  labels, reference tables, short + deep-dive videos. No judged
-  practice; progress is lecture watched state.
+  labels, reference tables, short + deep-dive videos, and
+  coverage-derived flashcards/quiz per family (progress section
+  `library`). No judged practice.
 
 Lecture videos (generated narrated slides; short, deep-dive, or
 both, depending on the unit) are hosted privately in R2 and played
@@ -195,7 +207,8 @@ session (verified email) only, else fail closed → provisioned
 scoped to. The client never sends a user id. See "Public auth"
 below.
 
-## Migration rollout
+## Migration rollout (all applied in production, Dec 2026; kept as
+the rebuild record)
 
 ### 0007 (study hub) — run back to back
 
@@ -275,7 +288,8 @@ the path, and streams from R2 with HTTP Range support
 (206/Content-Range for seeking, 416 unsatisfiable), ETag/304, and
 `Cache-Control: public`.
 
-Object key layout (six media files + one metadata sidecar per unit):
+Object key layout (three media files per present tier — short,
+deep-dive, or both depending on the unit — + one metadata sidecar):
 
 ```
 lectures/<lectureSectionId>/<unit-id>/short.mp4
@@ -302,13 +316,17 @@ components fetch it (`src/lib/study/lectures.ts` is types +
 normalization + fetch only, `library.ts` is family structure only).
 A unit with no sidecar is absent from the aggregate and renders the
 explicit empty state — never a placeholder player. Player: tier
-toggle, native `<video>` + captions track, chapter seek list,
+toggle only when metadata has more than one tier (single-tier
+units, e.g. Leadership, show duration only with no "short" label),
+native `<video>` + captions track, chapter seek list,
 transcript link; position/completed/speed persist per unit+tier via
 the drafts mechanism (`lecture-progress` kind, localStorage + D1).
 
 **Registration step (every generation/regen upload):** after
-uploading a unit's six media files to the keys above via the scoped
-R2 token helper and verifying a token-signed Range request returns
+uploading a unit's media files to the keys above via the scoped
+Cloudflare API token helper (the old R2-only token was retired
+Dec 24, 2026; the admin token carries R2 Read+Edit) and verifying
+a token-signed Range request returns
 206, register/refresh its metadata sidecar — no repo commit or
 deploy:
 
@@ -368,7 +386,7 @@ by:
 node scripts/generate-library-tables.mjs [contentRoot]
 ```
 
-Wiring a batch = upload its six media files per family×language to
+Wiring a batch = upload its media files per family×language to
 the keys above, register each sidecar
 (`node scripts/backfill-video-metadata.mjs --upload --only
 library/<family>/<language>`), and — only if reference tables
@@ -380,21 +398,23 @@ structure in `library.ts` fails the tables generator loudly.
 ## GPU platforms
 
 Topic families x platform tracks (CUDA, Metal, WebGPU/WGSL,
-HIP/ROCm), authored separately per platform from official docs
+HIP/ROCm, Vulkan, DirectX/DirectML — Windows-only, Triton, and
+the combined OpenCL/SYCL/oneAPI track), authored separately per
+platform from official docs
 only; every family has a table on every platform, with explicit
 `partial` / `not-supported` where the facility is absent. UI:
-`/gpu/platforms` (index lists every family with all four platform
+`/gpu/platforms` (index lists every family with all platform
 links; detail is `/gpu/platforms?family=<family>&platform=<platform>`,
 picker shows all tracks — navigation, not a filter). Structure:
 `src/lib/study/gpu/platforms.ts` (families/tracks),
-`platform-{cuda,metal,webgpu,hip}.ts` (tables),
+`platform-{cuda,metal,webgpu,hip,vulkan,directx,triton,opencl-sycl}.ts` (tables),
 `platform-assessment.ts` (coverage-derived cards/quiz). Lecture
 progress keyed `gpu-platforms:<family>:<platform>`.
 
 Videos live in the same private R2 bucket under:
 
 ```
-gpu-platforms/<family-id>/<cuda|metal|webgpu|hip>/short.mp4
+gpu-platforms/<family-id>/<cuda|metal|webgpu|hip|vulkan|directx|triton|opencl-sycl>/short.mp4
 gpu-platforms/<family-id>/<platform>/deep.mp4
 gpu-platforms/<family-id>/<platform>/short.vtt          (captions)
 gpu-platforms/<family-id>/<platform>/deep.vtt
@@ -408,8 +428,9 @@ Only ingress: `GET|HEAD /api/gpu-platform/[family]/[platform]/[file]`
 `gpu-platform:<family>:<platform>`, whitelist-validated,
 Range/ETag/`Cache-Control: public`). GPU Systems concept lectures
 use the ordinary `lectures/gpu/<unit-id>/` keys. Wiring a lecture
-batch = upload the six media files per family x platform (separate
-lecture per track, never combined), register each sidecar
+batch = upload the media files per family x platform (separate
+lecture per track; the combined OpenCL/SYCL/oneAPI track gets
+one lecture per family distinguishing the layers), register each sidecar
 (`node scripts/backfill-video-metadata.mjs --upload --only
 gpu-platforms/<family>/<platform>`); a combination with no sidecar
 renders the explicit "generating" state.
@@ -425,11 +446,19 @@ directly and point a local binding at it.
 
 ## Setup status
 
-- Live: public study hosts (no edge gate), Better Auth + Google
-  SSO, `study_*` tables in `personal-website` D1 (migrations
-  `0005`–`0010` applied), judge Worker deployed, lectures +
-  language library in R2 and wired, signed-out consumption with
-  local progress, signed-in sync. Main hosts 404 study paths.
+- Live (Dec 24, 2026): public study hosts (no edge gate;
+  Cloudflare Access removed Dec 23), Better Auth + Google SSO,
+  `study_*` tables in `personal-website` D1 (migrations
+  `0005`–`0012` applied, `0012` = cooking), judge Worker deployed,
+  System Design / DSA (+ visualizer) / Leadership / GPU Systems /
+  GPU Platforms / Language Library live, lectures + library media
+  in private R2 behind signed expiring URLs with server-side
+  metadata sidecars, signed-out consumption with local progress,
+  signed-in sync, `/privacy` on the study hosts. Main hosts 404
+  study paths. Dashboard operations (deploy verification, D1, DNS,
+  R2, branch cleanup) run through scoped Cloudflare/GitHub API
+  tokens; the browser is only for token creation, Google OAuth
+  console work, and visual QA.
 
 ## Public auth (Better Auth) + signed-out mode
 
@@ -456,7 +485,7 @@ fail closed. Signing up
 with the same verified email claims the existing `study_users` row
 (owner id `owner`), preserving progress.
 
-Google SSO is a seam: the provider and the "Continue with Google"
+Google SSO is a seam: the provider and the "Sign in with Google"
 button (sign-in/sign-up pages) activate only when BOTH
 `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` Worker secrets are
 set, so deploys are safe before the OAuth client exists. The

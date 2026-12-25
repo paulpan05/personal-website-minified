@@ -78,7 +78,7 @@ export const UNITS_A: StudyUnit[] = [
     title: 'GPU execution model',
     module: 'Programming model',
     reading:
-      'PMPP 4th ed., Ch. 2 (heterogeneous data parallel computing) and Ch. 3 (multidimensional grids and data), read as the abstract model: the book teaches it through one vendor API, but every claim below is stated vendor-neutrally, with platform names given only as labeled examples. The GPU Platforms tracks (CUDA, Metal, WebGPU/WGSL, HIP/ROCm) give each API surface separately. Prerequisite: the architecture/roofline unit. Real kernel writing is unjudged local lab; judged practice is the index-arithmetic surrogate.',
+      'PMPP 4th ed., Ch. 2 (heterogeneous data parallel computing) and Ch. 3 (multidimensional grids and data), read as the abstract model: the book teaches it through one vendor API, but every claim below is stated vendor-neutrally, with platform names given only as labeled examples. The GPU Platforms tracks (CUDA, Metal, WebGPU/WGSL, HIP/ROCm, Vulkan, DirectX/DirectML, Triton, and the combined OpenCL/SYCL/oneAPI track) give each API surface separately. Prerequisite: the architecture/roofline unit. Real kernel writing is unjudged local lab; judged practice is the index-arithmetic surrogate.',
     hours: 5,
     normalWeek: 2,
     accelerated: true,
