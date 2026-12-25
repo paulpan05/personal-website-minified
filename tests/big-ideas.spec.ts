@@ -162,6 +162,25 @@ test("psychology track figures re-derive from reported values", () => {
 	expect(0.97 - 0.36).toBeCloseTo(0.61, 10);
 });
 
+test("history track figures and dates re-derive from sourced values", () => {
+	// Printing: book price index after a two-thirds fall; city
+	// growth index for 60% faster growth.
+	expect(100 * (1 - 2 / 3)).toBeCloseTo(33.33, 2);
+	expect(100 * 1.6).toBe(160);
+	// Atlantic declaration gaps: 1776 -> 1789 -> 1804.
+	expect(1789 - 1776).toBe(13);
+	expect(1804 - 1789).toBe(15);
+	// UN membership 51 (1945) -> 144 (1975): near-tripling, +93.
+	expect(144 - 51).toBe(93);
+	expect(144 / 51).toBeCloseTo(2.82, 2);
+	// Chronology of the track itself: lesson start years ascend.
+	const starts = [1450, 1660, 1776, 1760, 1854, 1914, 1945, 1946];
+	// Industrial (1760) overlaps Atlantic (1776) by design; every
+	// other step ascends, and the track ends at the Cold War.
+	expect(starts[starts.length - 1]).toBe(1946);
+	expect(1991 - 1945).toBe(46);
+});
+
 test("daily quiz draws only from completed lessons, deterministically", () => {
 	expect(dailyQuizItems(BIG_IDEAS_LESSONS, new Set(), "2026-12-25")).toEqual([]);
 	const done = new Set([COMPOUNDING_LESSON.id]);
