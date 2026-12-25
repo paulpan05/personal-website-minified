@@ -209,7 +209,8 @@ Workers via OpenNext. Canonical origin:
 ## Etch (visual microlearning)
 
 - Etch at etch.paulpan.net + etch.panpaul.com root (home `/`,
-  lessons `/<topic>/<lesson>`, daily quiz `/quiz`); main, study,
+  track index `/<track>`, lessons `/<track>/<lesson>`, daily quiz
+  `/quiz`); main, study,
   and cooking hosts 404 those paths, etch hosts 404 study/cooking
   paths. Public signed-out, noindex, sign-in only for progress.
   Progress reuses section-keyed state under internal key
@@ -218,6 +219,13 @@ Workers via OpenNext. Canonical origin:
   `big-ideas`, study hosts 404 it). Lessons are typed data in
   `src/lib/big-ideas/` with per-card citations and coverage-derived
   quiz items; diagram figures computed in code, never hand-typed.
+  Tracks are registry-driven (`src/lib/big-ideas/tracks.ts`):
+  adding a track (Philosophy next, then Psychology/History/
+  Science) is pure content — registry entry + lessons + sources;
+  home, track index, routes, citation groups, clipping gate, and
+  quiz pool derive. Lesson ids unique across tracks (progress
+  keys). The `[topic]` segment dispatches by host: Etch track
+  index on etch/dev hosts, Writing article on writing hosts.
   Shared auth serves on etch hosts; Google SSO per-surface (etch
   hosts use only `ETCH_GOOGLE_*` — client ID plain var in
   `wrangler.jsonc`, secret dashboard-only — inert until both set;

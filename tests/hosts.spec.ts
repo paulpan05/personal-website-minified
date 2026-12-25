@@ -386,6 +386,9 @@ test("etch subdomains serve Etch at the root, 404 other apps", async ({
 		for (const [route, heading] of [
 			["/", "Etch"],
 			["/finance/compounding", "Compounding"],
+			["/finance", "Finance"],
+			["/finance/risk-diversification", "Risk and diversification"],
+			["/finance/asset-allocation-rebalancing", "Asset allocation"],
 			["/quiz", "Daily quiz"],
 			["/sign-in", "Sign in"],
 		] as const) {
@@ -446,7 +449,14 @@ test("main, study, and cooking hosts 404 Etch routes", async ({ request }) => {
 		"cooking.paulpan.net",
 		"cooking.panpaul.com",
 	]) {
-		for (const route of ["/finance/compounding", "/quiz", "/big-ideas", "/etch"]) {
+		for (const route of [
+			"/finance/compounding",
+			"/finance",
+			"/finance/risk-diversification",
+			"/quiz",
+			"/big-ideas",
+			"/etch",
+		]) {
 			const res = await request.get(`${ORIGIN}${route}`, {
 				headers: { host },
 				maxRedirects: 0,
@@ -539,9 +549,9 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 			"/quiz",
 			"/etch",
 			"/finance/compounding",
+			"/finance",
 			"/writing",
 			`/writing/${ANCHOR_SLUG}`,
-			"/guardrails-experiment",
 			"/no-such-piece",
 			"/sign-in",
 			"/sign-up",
@@ -604,12 +614,16 @@ test("preview hosts serve Writing at /writing with host-aware back links", async
 	expect(articleHtml).toContain('href="/writing"');
 	expect(articleHtml).not.toContain('href="/"');
 
-	// Forthcoming pieces have no page yet, even on previews.
-	const forthcoming = await request.get(
+	// Deep-dive draft scaffolding renders on previews too (PR #71);
+	// unknown slugs still 404.
+	const deepDive = await request.get(
 		`${ORIGIN}/writing/guardrails-experiment`,
-		{ maxRedirects: 0 },
 	);
-	expect(forthcoming.status()).toBe(404);
+	expect(deepDive.status()).toBe(200);
+	const unknown = await request.get(`${ORIGIN}/writing/no-such-piece`, {
+		maxRedirects: 0,
+	});
+	expect(unknown.status()).toBe(404);
 });
 
 const APOLOGETICS_UNIT = "/apologetics/resurrection-empty-tomb-appearances";

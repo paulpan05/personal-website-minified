@@ -1,5 +1,10 @@
 import { expect, test, type Page } from "@playwright/test";
 import { COMPOUNDING_LESSON } from "../src/lib/big-ideas/content";
+import {
+	BIG_IDEAS_LESSONS,
+	BIG_IDEAS_TRACKS,
+	lessonPath,
+} from "../src/lib/big-ideas/tracks";
 
 // Etch Phase 0 browser gate: 100% of lesson cards (never a sample)
 // checked for clipping/overflow at phone widths, plus a known-bad
@@ -60,15 +65,49 @@ async function clippingFailures(page: Page): Promise<string[]> {
 }
 
 test("100% of cards pass the clipping gate at 390px and 360px", async ({ page }) => {
+	test.setTimeout(300_000);
+	// Every card of every lesson in every track (registry-derived,
+	// never a sample), plus each lesson's end screen.
 	for (const width of [390, 360]) {
 		await page.setViewportSize({ width, height: 844 });
-		// Every card, plus the end screen (cards.length + 1).
-		for (let card = 1; card <= COMPOUNDING_LESSON.cards.length + 1; card++) {
-			await page.goto(`${LESSON_PATH}?card=${card}`);
-			await expect(page.locator(".etch-player")).toBeVisible();
-			const failures = await clippingFailures(page);
-			expect(failures, `width ${width} card ${card}`).toEqual([]);
+		for (const lesson of BIG_IDEAS_LESSONS) {
+			for (let card = 1; card <= lesson.cards.length + 1; card++) {
+				await page.goto(`${lessonPath(lesson)}?card=${card}`);
+				await expect(page.locator(".etch-player")).toBeVisible();
+				const failures = await clippingFailures(page);
+				expect(
+					failures,
+					`width ${width} ${lessonPath(lesson)} card ${card}`,
+				).toEqual([]);
+			}
 		}
+	}
+});
+
+test("home and track index list every registry lesson", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto("/etch");
+	await expect(page.locator(".etch-header")).toBeVisible();
+	for (const track of BIG_IDEAS_TRACKS) {
+		await expect(
+			page.getByRole("heading", { name: track.title }),
+		).toBeVisible();
+		// Track index route lists the same lessons.
+		await page.goto(`/${track.id}`);
+		await expect(
+			page.getByRole("heading", { name: track.title, exact: true }),
+		).toBeVisible();
+		for (const lesson of track.lessons) {
+			await expect(
+				page.locator(`a[href="${lessonPath(lesson)}"]`).first(),
+			).toBeVisible();
+		}
+		await page.goto("/etch");
+	}
+	for (const lesson of BIG_IDEAS_LESSONS) {
+		await expect(
+			page.locator(`a[href="${lessonPath(lesson)}"]`).first(),
+		).toBeVisible();
 	}
 });
 
@@ -94,6 +133,25 @@ test("clipping gate fails on known-bad mutations (break-the-fix)", async ({ page
 		if (text) {
 			text.textContent = "x".repeat(240);
 			text.style.whiteSpace = "nowrap";
+		}
+	});
+	expect((await clippingFailures(page)).length).toBeGreaterThan(0);
+
+	// Mutation 3: an over-long argument-map premise label must be
+	// caught on a card that uses the argument primitive.
+	const argLesson = BIG_IDEAS_LESSONS.find((l) =>
+		l.cards.some((c) => c.visual.kind === "argument"),
+	)!;
+	const argCard =
+		argLesson.cards.findIndex((c) => c.visual.kind === "argument") + 1;
+	await page.goto(`${lessonPath(argLesson)}?card=${argCard}`);
+	await expect(page.locator(".etch-player")).toBeVisible();
+	expect(await clippingFailures(page)).toEqual([]);
+	await page.evaluate(() => {
+		const label = document.querySelector("svg.bi-diagram .bi-arg-text");
+		if (label) {
+			label.textContent =
+				"An extremely long premise label that must overflow its box";
 		}
 	});
 	expect((await clippingFailures(page)).length).toBeGreaterThan(0);
@@ -173,11 +231,13 @@ test("signed-out walk: home, lesson, resume, daily quiz", async ({ page }) => {
 	await expect(page.locator(".etch-player")).toBeVisible();
 	await expect(page.getByText("Card 1 of")).toBeVisible();
 
-	// Advance three cards, then leave and resume.
+	// Advance three cards, then leave and resume. Wait for each
+	// card so a click landing before hydration cannot be lost
+	// silently under parallel load.
 	for (let i = 0; i < 3; i++) {
 		await page.getByRole("button", { name: "Next →" }).click();
+		await expect(page.getByText(`Card ${i + 2} of`)).toBeVisible();
 	}
-	await expect(page.getByText("Card 4 of")).toBeVisible();
 	await page.goto(LESSON_PATH);
 	await expect(page.getByText("Card 4 of")).toBeVisible();
 

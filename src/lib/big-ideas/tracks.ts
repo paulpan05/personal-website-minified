@@ -1,0 +1,69 @@
+import { COMPOUNDING_LESSON } from './content'
+import {
+  ALLOCATION_LESSON,
+  ASSET_CLASSES_LESSON,
+  BONDS_LESSON,
+  EFFICIENT_MARKETS_LESSON,
+  INDEX_FUNDS_LESSON,
+  INFLATION_REAL_RETURNS_LESSON,
+  RISK_DIVERSIFICATION_LESSON,
+} from './finance'
+import type { VisualLesson, VisualTrack } from './types'
+
+/**
+ * Etch track registry (expansion structure, Dec 25, 2026).
+ *
+ * Adding a track is pure content: author lessons (typed data,
+ * per-card citations, coverage-derived quiz), append one entry
+ * here, register any new sources in src/lib/study/sources.ts —
+ * home, track index (/<track>), lesson routes
+ * (/<track>/<lesson>), citation groups, the 100%-card clipping
+ * gate, and the daily-quiz pool all derive from this registry.
+ * No platform-logic edits. Lesson ids must be unique across
+ * tracks (progress keys); validateTracks enforces it.
+ *
+ * Planned tracks (owner, Dec 25, 2026: "we will build those
+ * eventually anyway"): Philosophy next, then Psychology,
+ * History, Science. They are deliberately NOT registered until
+ * their lessons exist — an empty track would render a dead
+ * index page, and validateTracks rejects empty tracks.
+ */
+export const BIG_IDEAS_TRACKS: VisualTrack[] = [
+  {
+    id: 'finance',
+    title: 'Finance',
+    summary:
+      'How money grows, what can hurt it, and how portfolios are assembled — hypothetical illustrations, not financial advice.',
+    lessons: [
+      COMPOUNDING_LESSON,
+      ASSET_CLASSES_LESSON,
+      RISK_DIVERSIFICATION_LESSON,
+      INFLATION_REAL_RETURNS_LESSON,
+      INDEX_FUNDS_LESSON,
+      EFFICIENT_MARKETS_LESSON,
+      BONDS_LESSON,
+      ALLOCATION_LESSON,
+    ],
+  },
+]
+
+/** Every lesson across every track, in registry order. Derived. */
+export const BIG_IDEAS_LESSONS: VisualLesson[] = BIG_IDEAS_TRACKS.flatMap(
+  (track) => track.lessons,
+)
+
+export function findTrack(trackId: string): VisualTrack | undefined {
+  return BIG_IDEAS_TRACKS.find((track) => track.id === trackId)
+}
+
+export function findLesson(
+  trackId: string,
+  lessonId: string,
+): VisualLesson | undefined {
+  return findTrack(trackId)?.lessons.find((lesson) => lesson.id === lessonId)
+}
+
+/** Canonical lesson route: /<track>/<lesson>. */
+export function lessonPath(lesson: VisualLesson): string {
+  return `/${lesson.trackId}/${lesson.id}`
+}
