@@ -151,6 +151,10 @@ export const SOURCE_REGISTRY: SourceEntry[] = [
   { id: "w3c-wgsl-spec", title: "W3C WebGPU Shading Language (WGSL) specification (official)", shortLabel: "W3C WGSL spec", url: "https://www.w3.org/TR/WGSL/", kind: "official-doc" },
   { id: "amd-hip-docs", title: "AMD HIP documentation — HIP C++ language extensions (official documentation)", shortLabel: "AMD HIP docs", url: "https://rocm.docs.amd.com/projects/HIP/en/latest/how-to/hip_cpp_language_extensions.html", kind: "official-doc" },
   { id: "amd-rocm-docs", title: "AMD ROCm documentation — GPU programming on ROCm (official documentation)", shortLabel: "AMD ROCm docs", url: "https://rocmdocs.amd.com/en/latest/reference/hip-programming.html", kind: "official-doc" },
+  { id: "khronos-vulkan-spec", title: "Khronos Vulkan API specification (official specification, core + registered extensions)", shortLabel: "Khronos Vulkan spec", url: "https://docs.vulkan.org/spec/latest/index.html", kind: "official-doc" },
+  { id: "microsoft-direct3d12-docs", title: "Microsoft Direct3D 12 programming guide (official documentation, Windows-only)", shortLabel: "Microsoft Direct3D 12 docs", url: "https://learn.microsoft.com/en-us/windows/win32/direct3d12/directx-12-programming-guide", kind: "official-doc" },
+  { id: "microsoft-directml-docs", title: "Microsoft DirectML documentation (official documentation, Windows-only)", shortLabel: "Microsoft DirectML docs", url: "https://learn.microsoft.com/en-us/windows/win32/api/_directml/", kind: "official-doc" },
+  { id: "microsoft-pix-docs", title: "Microsoft PIX documentation (official documentation, Windows-only)", shortLabel: "Microsoft PIX docs", url: "https://learn.microsoft.com/en-us/windows/pix/overview", kind: "official-doc" },
 ]
 
 export const SOURCE_BY_ID: ReadonlyMap<string, SourceEntry> = new Map(

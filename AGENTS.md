@@ -110,7 +110,8 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
   (labeled NVIDIA example; vendor names elsewhere are labeled
   examples, never the core). GPU Platforms (`/gpu/platforms`) is the
   Language-Library shape for GPU APIs: topic families x separate
-  CUDA / Metal / WebGPU-WGSL / HIP-ROCm tracks, all shown, never
+  CUDA / Metal / WebGPU-WGSL / HIP-ROCm / Vulkan /
+  DirectX-DirectML (Windows-only) tracks, all shown, never
   combined or hidden behind a toggle; not a registry section
   (`GPU_PLATFORMS_DEF`), assessment progress section `gpu-platforms`,
   reference tables in `src/lib/study/gpu/platform-*.ts`, lectures

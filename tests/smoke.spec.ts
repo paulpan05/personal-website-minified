@@ -10,6 +10,9 @@ test("routes return 200", async ({ request, baseURL }) => {
 });
 
 test("no horizontal overflow at mobile width", async ({ page }) => {
+	// 16 routes, each a full page load: the default 30s budget is
+	// per-test, not per-route.
+	test.setTimeout(120_000);
 	await page.setViewportSize({ width: 390, height: 844 });
 	for (const route of [
 		"/",
@@ -26,6 +29,8 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/gpu/platforms",
 		"/gpu/platforms?family=device-queue-setup&platform=webgpu",
 		"/gpu/platforms?family=matrix-tensor-ops&platform=webgpu",
+		"/gpu/platforms?family=matrix-tensor-ops&platform=vulkan",
+		"/gpu/platforms?family=matrix-tensor-ops&platform=directx",
 	]) {
 		await page.goto(route);
 		const overflow = await page.evaluate(

@@ -56,7 +56,7 @@ import { dirname, join } from 'node:path'
 
 const LANGUAGES = ['cpp', 'java', 'python', 'go', 'javascript']
 const SECTIONS = ['system-design', 'dsa', 'leadership', 'gpu']
-const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip']
+const GPU_PLATFORMS = ['cuda', 'metal', 'webgpu', 'hip', 'vulkan', 'directx']
 const TIERS = ['short', 'deep']
 
 const args = process.argv.slice(2)
