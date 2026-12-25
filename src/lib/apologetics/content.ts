@@ -81,16 +81,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Comparative religion',
     summary:
       'Each faith as its adherents would recognize it, from primary sources and insider scholars first.',
-    plannedTopics: [
-      'Judaism: shared Scriptures, Messiah disagreement',
-      'Islam: Qur’an, Muhammad, Jesus as prophet',
-      'Hinduism: karma, samsara, moksha',
-      'Buddhism: Four Noble Truths, no-self, nirvana',
-      'Sikhism, Jainism, Baháʼí, Taoism/Confucianism (survey)',
-      'Mormonism and Jehovah’s Witnesses',
-      'New Age spirituality and religious pluralism',
-      'Secular naturalism as a worldview',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'H',
