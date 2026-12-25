@@ -10,13 +10,14 @@ Etch (`docs/etch.md`).
 Phase 0 (owner decision Dec 24, 2026, all recommended defaults):
 one unit — Track C, "The Resurrection: the empty tomb and the
 appearances" — end to end; owner approved full rollout
-Dec 25, 2026. Further track generation is Phase 1, separate. The
-curriculum map covers ten tracks (A–J: foundations/method, God and
-worldview, Jesus and resurrection, Scripture, evil and suffering,
-science and faith, comparative religion with a fair-representation
-rule, culture and objections, church history, conversation craft);
-only Track C has a generated unit, other tracks list planned topics
-only. Approaches (classical, evidential/minimal-facts,
+Dec 25, 2026; owner expanded the same day (from flight): continue
+until all phases/tracks are done, sequential track PRs merged,
+deployed, and live-verified. The curriculum map covers ten tracks
+(A foundations, B Scripture, C historical Jesus/resurrection,
+D existence/nature of God, E problem of evil, F science/faith,
+G comparative religion with a fair-representation rule, H atheism/
+secular objections, I cultural/moral objections, J practice lab);
+plannedTopics shrink as units land. Approaches (classical, evidential/minimal-facts,
 presuppositional, cumulative-case) are taught comparatively with
 Reformed distinctives labeled. Reading-first; lectures later.
 
@@ -37,7 +38,13 @@ Reformed distinctives labeled. Reading-first; lectures later.
   `tests/apologetics.spec.ts`); counts derived from data, never
   hardcoded. Practice is self-judged against rubrics that assess
   steelmanning, accuracy, honest limits, and gentleness/respect
-  (1 Peter 3:15) — a tone failure is a prompt failure.
+  (1 Peter 3:15) — the tone criterion is a mechanical gate
+  (`RubricCriterion.gate`, Dec 25, 2026): unchecked, the attempt
+  shows FAILED regardless of points (points still shown for
+  diagnosis), in the score bar and attempt-history detail. There
+  is no prompt-completion derivation to override: unit completion
+  is manual topic status, so display + saved checked criteria are
+  the enforcement.
 
 ## Hosts and privacy model
 
@@ -72,7 +79,8 @@ browser-local progress merges on sign-in like study sections.
 The shared auth surface (`/sign-in`, `/sign-up`,
 `/forgot-password`, `/reset-password`, `/verify-email`, `/account`,
 `/privacy`, `/api/auth`) serves on apologetics hosts; main hosts
-still 404. Email/password is the interim sign-in; copy, titles, app
+still 404. Email/password and Google are both live sign-in paths;
+copy, titles, app
 name, and email subjects are host-aware (Apologetics), mail from
 `no-reply@auth.<parent domain>`.
 
@@ -85,7 +93,10 @@ apologetics origins and redirect URIs
 `https://apologetics.panpaul.com/api/auth/callback/google`;
 `APOLOGETICS_GOOGLE_CLIENT_ID` (plain, pinned in `wrangler.jsonc`
 vars) and `APOLOGETICS_GOOGLE_CLIENT_SECRET` (encrypted) are set
-in Worker production vars. Inert until merge + custom domains.
+in Worker production vars. Live since the Dec 25, 2026 rollout
+(merge + custom domains done; Google button verified on both
+hosts). The owner's own OAuth round-trip remains the one
+unverified check.
 Apologetics hosts only, no other surfaces' URIs; rename if scope
 expands. Do **not** add apologetics redirect URIs to the Study
 Hub client. Code reads per-host credentials via
@@ -170,7 +181,8 @@ privacy effective date bumped to Dec 25, 2026 (copy already covered
 apologetics progress/auth). Google project/consent/client and
 `APOLOGETICS_GOOGLE_*` Worker vars were done Dec 24, 2026 (above);
 the live Google sign-in round-trip still needs the owner's own
-sign-in to confirm. Phase 1 tracks remain a separate decision.
+sign-in to confirm. Owner then directed continuing through all
+tracks A–J (above).
 
 Remember Workers Builds branch previews share production D1:
 signed-in writes from a preview hit production progress data. Do

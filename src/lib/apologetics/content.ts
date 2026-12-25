@@ -218,12 +218,10 @@ const ANSWER_SECTIONS = [
 /**
  * Standard rubric shape for conversation practice. Criteria text is
  * prompt-specific; points are fixed by the shape so tone is never
- * crowded out by facts. The PromptRubric schema has no gate or
- * pass-threshold field, so tone failure cannot mechanically fail a
- * prompt by points alone (a tone-zero answer can still total ~85);
- * the tone criterion’s guidance therefore states the gate for the
- * judge — tone failure is a prompt failure regardless of total —
- * until the schema gains a gate field.
+ * crowded out by facts. The tone criterion is a mechanical gate
+ * (RubricCriterion.gate, Dec 25 2026): unchecked, the attempt is
+ * FAILED regardless of points — a tone-zero answer can total ~85
+ * and still fail, by design (1 Peter 3:15).
  */
 function makeRubric(
   promptId: string,
@@ -250,7 +248,7 @@ function makeRubric(
       { id: `${promptId}-sources`, section: 'answer', criterion: criteria.sources, points: 15, guidance: 'Biblical claim, historical datum, inference/prior, and consensus claim are distinguished, with chapter-level sources named.' },
       { id: `${promptId}-limits`, section: 'limits', criterion: criteria.limits, points: 15, guidance: 'Honest limits and scholarly disagreement are stated without prompting.' },
       { id: `${promptId}-no-overclaim`, section: 'limits', criterion: criteria.noOverclaim, points: 10, guidance: 'No overstated statistic, consensus claim, or proof language; “I don’t know” is used where the unit requires it.' },
-      { id: `${promptId}-tone`, section: 'tone', criterion: criteria.tone, points: 10, guidance: 'GATE: gentleness and respect (1 Peter 3:15) under pushback; the person is heard, not handled. If this criterion is unmet, the prompt is failed regardless of the points total.' },
+      { id: `${promptId}-tone`, section: 'tone', criterion: criteria.tone, points: 10, gate: true, guidance: 'GATE: gentleness and respect (1 Peter 3:15) under pushback; the person is heard, not handled. If this criterion is unmet, the prompt is failed regardless of the points total.' },
       { id: `${promptId}-next-step`, section: 'tone', criterion: criteria.nextStep, points: 5, guidance: 'Ends with a fitting question or next step, respecting a no; apologetics serves evangelism rather than replacing it.' },
     ],
     modelAnswer,

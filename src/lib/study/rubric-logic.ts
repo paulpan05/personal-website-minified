@@ -97,3 +97,22 @@ export function scoreRubric(
     validChecked: valid.map((c) => c.id),
   }
 }
+
+/**
+ * Gate evaluation: a rubric may mark criteria `gate: true`; an
+ * attempt with any gate criterion unchecked is failed regardless of
+ * its points total. Rubrics without gate criteria never fail here.
+ */
+export function rubricGateStatus(
+  rubric: PromptRubric,
+  checkedCriteria: Iterable<string>,
+): { gateCriteria: string[]; unmetGateCriteria: string[]; failed: boolean } {
+  const checked = new Set(checkedCriteria)
+  const gateCriteria = rubric.criteria.filter((c) => c.gate).map((c) => c.id)
+  const unmetGateCriteria = gateCriteria.filter((id) => !checked.has(id))
+  return {
+    gateCriteria,
+    unmetGateCriteria,
+    failed: unmetGateCriteria.length > 0,
+  }
+}
