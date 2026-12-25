@@ -67,13 +67,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Problem of evil and suffering',
     summary:
       'Logical and evidential problems at full strength, the responses and their costs, and pastoral limits.',
-    plannedTopics: [
-      'Logical vs evidential problem of evil',
-      'Free-will, soul-making, greater-good, skeptical theism',
-      'Natural evil, animal suffering, hell',
-      'Suffering in Scripture: Job, lament, the cross',
-      'Being present with a suffering person',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'F',
