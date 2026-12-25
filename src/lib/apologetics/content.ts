@@ -74,15 +74,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Science and faith',
     summary:
       'Models of relation, origins, evolution, cosmology, miracles, and scientism — without overclaiming.',
-    plannedTopics: [
-      'Conflict, independence, dialogue, integration',
-      'Genesis 1 readings represented fairly',
-      'Evolution: what the science claims and does not',
-      'Cosmology and careful non-overclaiming',
-      'Miracles, Hume, and methodological naturalism',
-      'Soul, consciousness, and neuroscience',
-      'Scientism vs science',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'G',

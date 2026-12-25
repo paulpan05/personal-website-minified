@@ -4,6 +4,7 @@ import { TRACK_B_UNITS } from '@/lib/apologetics/units/track-b'
 import { TRACK_C_UNITS } from '@/lib/apologetics/units/track-c'
 import { TRACK_D_UNITS } from '@/lib/apologetics/units/track-d'
 import { TRACK_E_UNITS } from '@/lib/apologetics/units/track-e'
+import { TRACK_F_UNITS } from '@/lib/apologetics/units/track-f'
 
 /** Generated track units beyond the Phase 0 Resurrection unit. */
-export const TRACK_UNITS: ApologeticsUnit[] = [...TRACK_A_UNITS, ...TRACK_B_UNITS, ...TRACK_C_UNITS, ...TRACK_D_UNITS, ...TRACK_E_UNITS]
+export const TRACK_UNITS: ApologeticsUnit[] = [...TRACK_A_UNITS, ...TRACK_B_UNITS, ...TRACK_C_UNITS, ...TRACK_D_UNITS, ...TRACK_E_UNITS, ...TRACK_F_UNITS]
