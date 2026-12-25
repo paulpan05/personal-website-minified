@@ -223,3 +223,25 @@ Workers via OpenNext. Canonical origin:
   `keep_vars` keeps dashboard vars across deploys).
   Custom domains added Dec 24, 2026
   via Cloudflare API — Etch is live. Full detail: `docs/etch.md`.
+
+## Writing (agent-workflow series)
+
+- Writing at writing.paulpan.net + writing.panpaul.com root
+  (series index `/`, articles `/<slug>`; previews `/writing`,
+  `/writing/<slug>`); main/study/cooking/etch hosts 404 those
+  paths, writing hosts 404 study/cooking/etch paths. Public,
+  noindex in Phase 0, and **no sign-in at all** — writing is not
+  an auth serving host (`/sign-in`/`/account`/`/privacy`/
+  `/api/auth` 404 there, no account/privacy chrome links), so no
+  Google Cloud project. Content is typed data in
+  `src/lib/writing/series.ts`, counts derived. Hard rule: pieces
+  are the owner's own writing (agent = editor/researcher only,
+  Dec 19, 2026); Phase 0 ships draft-marked outline packets
+  (headings + dated evidence bullets, banner + agent disclosure),
+  never AI prose in the owner's voice. Patterns-only security in
+  copy. Article route shares the `[topic]` segment name with the
+  Etch lesson route (Next one-slug-name rule). Owner approved
+  rollout Dec 25, 2026: merged, writing.* custom domains added,
+  Writing in main-site nav/footer (domain-paired) — live content
+  is still the draft-marked packet, noindex, pending owner
+  rewrite + indexing decision. Full detail: `docs/writing.md`.

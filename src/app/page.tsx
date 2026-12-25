@@ -8,8 +8,15 @@ import StudyGate from '@/components/Study/StudyGate'
 import StudyHub from '@/components/Study/StudyHub'
 import CookingHub from '@/components/Cooking/CookingHub'
 import { EtchHome } from '@/components/Etch/EtchApp'
+import { WritingIndex } from '@/components/Writing/WritingApp'
+import { SERIES_DEK, SERIES_TITLE } from '@/lib/writing/series'
 import { listRecipeSummaries } from '@/lib/cooking/recipes-server'
-import { isCookingHost, isEtchHost, isStudyHost } from '@/lib/study/hosts'
+import {
+  isCookingHost,
+  isEtchHost,
+  isStudyHost,
+  isWritingHost,
+} from '@/lib/study/hosts'
 import { NAV_ENTRIES } from '@/lib/study/sections'
 
 export const dynamic = 'force-dynamic'
@@ -20,6 +27,13 @@ export async function generateMetadata(): Promise<Metadata> {
     return {
       title: 'Cooking',
       description: 'Recipes, cooked step by step.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isWritingHost(host)) {
+    return {
+      title: `Writing · ${SERIES_TITLE}`,
+      description: SERIES_DEK,
       robots: { index: false, follow: false },
     }
   }
@@ -43,12 +57,16 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * One root route, four hosts: cooking subdomains serve the cooking
- * hub, etch subdomains the Etch home, study subdomains the study
- * hub, main hosts the homepage.
+ * One root route, five hosts: writing subdomains serve the Writing
+ * series index, cooking subdomains the cooking hub, etch
+ * subdomains the Etch home, study subdomains the study hub, main
+ * hosts the homepage.
  */
 export default async function Home() {
   const host = (await headers()).get('host') ?? ''
+  if (isWritingHost(host)) {
+    return <WritingIndex host={host} />
+  }
   if (isEtchHost(host)) {
     return <EtchHome />
   }

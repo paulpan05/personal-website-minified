@@ -15,9 +15,12 @@ import {
   isCookingHost,
   isEtchHost,
   isStudyHost,
+  isWritingHost,
   mainSiteForHost,
   parentSiteForHost,
+  writingHomeHref,
 } from '@/lib/study/hosts'
+import { SERIES_DEK, SERIES_TITLE } from '@/lib/writing/series'
 import BackToTop from '@/components/BackToTop/BackToTop'
 
 const PERSONAL_METADATA: Metadata = {
@@ -70,6 +73,23 @@ export async function generateMetadata(): Promise<Metadata> {
         type: 'website',
       },
       twitter: { card: 'summary', title: 'Cooking' },
+    }
+  }
+  if (isWritingHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: `https://${bare}/` },
+      title: `Writing · ${SERIES_TITLE}`,
+      description: SERIES_DEK,
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: `Writing · ${SERIES_TITLE}`,
+        description: SERIES_DEK,
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: `Writing · ${SERIES_TITLE}` },
     }
   }
   if (isEtchHost(host)) {
@@ -140,6 +160,8 @@ export default async function RootLayout({
           cookingHost={isCookingHost(host)}
           etchHost={isEtchHost(host)}
           etchHomeHref={etchHomeHref(host)}
+          writingHost={isWritingHost(host)}
+          writingHomeHref={writingHomeHref(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
         >

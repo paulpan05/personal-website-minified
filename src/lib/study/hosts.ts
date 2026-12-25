@@ -12,10 +12,15 @@ export const COOKING_HOSTS = [
 	"cooking.panpaul.com",
 ] as const;
 export const ETCH_HOSTS = ["etch.paulpan.net", "etch.panpaul.com"] as const;
+export const WRITING_HOSTS = [
+	"writing.paulpan.net",
+	"writing.panpaul.com",
+] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 export const CANONICAL_STUDY_ORIGIN = "https://study.paulpan.net";
 export const CANONICAL_COOKING_ORIGIN = "https://cooking.paulpan.net";
 export const CANONICAL_ETCH_ORIGIN = "https://etch.paulpan.net";
+export const CANONICAL_WRITING_ORIGIN = "https://writing.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -42,6 +47,16 @@ export function etchHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Writing subdomain paired with a main host. */
+export function writingHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "writing.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "writing.panpaul.com";
+	return null;
+}
+
 /** Cooking subdomain paired with a main host. */
 export function cookingHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -61,6 +76,8 @@ export interface MainSite {
 	cookingHref: string;
 	/** Etch origin paired with that domain. */
 	etchHref: string;
+	/** Writing origin paired with that domain. */
+	writingHref: string;
 }
 
 /**
@@ -77,7 +94,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "www.panpaul.com" ||
 		h === "study.panpaul.com" ||
 		h === "cooking.panpaul.com" ||
-			h === "etch.panpaul.com"
+		h === "etch.panpaul.com" ||
+		h === "writing.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -85,6 +103,7 @@ export function mainSiteForHost(host: string): MainSite {
 		studyHref: `https://study.${domain}`,
 		cookingHref: `https://cooking.${domain}`,
 		etchHref: `https://etch.${domain}`,
+		writingHref: `https://writing.${domain}`,
 	};
 }
 
@@ -98,6 +117,10 @@ export function isCookingHost(host: string): boolean {
 
 export function isEtchHost(host: string): boolean {
 	return (ETCH_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isWritingHost(host: string): boolean {
+	return (WRITING_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export interface ParentSite {
@@ -164,6 +187,19 @@ export function isEtchServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve Writing pages: the writing subdomains,
+ * plus local dev and Workers preview aliases. Main, study, cooking,
+ * and etch hosts get 404. Code is inert until the writing custom
+ * domains are added to the Worker at rollout. Writing has no
+ * sign-in at all, so it is deliberately NOT an auth serving host
+ * and NOT a surfaceForHost value (that type is the auth surface).
+ */
+export function isWritingServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isWritingHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve the shared auth surface (auth pages,
  * /account, /privacy, /api/auth): study, cooking, and etch
  * subdomains, plus local dev/previews. Main hosts get 404.
@@ -198,4 +234,31 @@ export const ETCH_PREVIEW_HOME_ROUTE = "/etch";
  */
 export function etchHomeHref(host: string): string {
 	return isEtchHost(host) ? "/" : ETCH_PREVIEW_HOME_ROUTE;
+}
+
+/**
+ * Writing series index route on dev/preview hosts, where `/` is the
+ * personal homepage. Real hosts never serve it: writing hosts have
+ * the index at `/`, main/study/cooking/etch 404 it like every other
+ * Writing route.
+ */
+export const WRITING_PREVIEW_HOME_ROUTE = "/writing";
+
+/**
+ * Where Writing home links point for a request host: `/` on writing
+ * hosts, the preview home route on localhost/Workers previews.
+ */
+export function writingHomeHref(host: string): string {
+	return isWritingHost(host) ? "/" : WRITING_PREVIEW_HOME_ROUTE;
+}
+
+/**
+ * Where a Writing article link points for a request host:
+ * `/<slug>` on writing hosts, `/writing/<slug>` on dev/previews.
+ * Host-derived, never a hardcoded domain.
+ */
+export function writingArticleHref(host: string, slug: string): string {
+	return isWritingHost(host)
+		? `/${slug}`
+		: `${WRITING_PREVIEW_HOME_ROUTE}/${slug}`;
 }
