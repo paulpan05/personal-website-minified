@@ -4,6 +4,7 @@ import { DSA_EXERCISES_SERVER } from '@/lib/dsa/exercises-server'
 import { GPU_EXERCISES_SERVER } from '@/lib/study/gpu/exercises-server'
 import { AI_EXERCISES_SERVER } from '@/lib/study/ai-engineering/exercises-server'
 import { MOBILE_EXERCISES_SERVER } from '@/lib/study/mobile/exercises-server'
+import { DISTRIBUTED_EXERCISES_SERVER } from '@/lib/study/distributed-deep/exercises-server'
 
 /**
  * Server-only judge exercises per section (hidden tests + reference
@@ -20,6 +21,7 @@ export const EXERCISES_BY_SECTION: Record<StudySection, ExerciseServer[]> = {
   gpu: GPU_EXERCISES_SERVER,
   mobile: MOBILE_EXERCISES_SERVER,
   reliability: [],
+  'distributed-deep': DISTRIBUTED_EXERCISES_SERVER,
 }
 
 export interface ResolvedExercise {

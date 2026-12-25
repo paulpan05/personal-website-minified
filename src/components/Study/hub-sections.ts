@@ -28,6 +28,12 @@ import {
   PRACTICE as RELIABILITY_PRACTICE,
   UNITS as RELIABILITY_UNITS,
 } from '@/lib/study/reliability/content'
+import {
+  CARDS as DISTRIBUTED_CARDS,
+  DISTRIBUTED_EXERCISES,
+  PRACTICE as DISTRIBUTED_PRACTICE,
+  UNITS as DISTRIBUTED_UNITS,
+} from '@/lib/study/distributed-deep/content'
 import type { StudySection } from '@/lib/study/sections'
 
 /**
@@ -163,6 +169,26 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
     },
     practiceTitle: {
       rubric: (id) => RELIABILITY_PRACTICE.find((p) => p.id === id)?.title,
+    },
+  },
+  'distributed-deep': {
+    unitCount: DISTRIBUTED_UNITS.length,
+    cardCount: DISTRIBUTED_CARDS.length,
+    detail: (body) => {
+      const subs =
+        (body.submissions as Array<{
+          verdict: string
+          exercise_id: string
+        }>) ?? []
+      const solved = new Set(
+        subs.filter((x) => x.verdict === 'accepted').map((x) => x.exercise_id),
+      )
+      const attempts = (body.rubricAttempts as unknown[]) ?? []
+      return `${solved.size}/${DISTRIBUTED_EXERCISES.length} exercises accepted · ${attempts.length} rubric attempt${attempts.length === 1 ? '' : 's'}`
+    },
+    practiceTitle: {
+      code: (id) => DISTRIBUTED_EXERCISES.find((e) => e.id === id)?.title,
+      rubric: (id) => DISTRIBUTED_PRACTICE.find((p) => p.id === id)?.title,
     },
   },
 }

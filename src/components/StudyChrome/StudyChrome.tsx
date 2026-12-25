@@ -37,6 +37,7 @@ function isEtchRoute(pathname: string): boolean {
     'ai-engineering',
     'mobile',
     'reliability',
+    'distributed-deep',
     'library',
     'recipes',
     'writing',

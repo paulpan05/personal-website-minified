@@ -43,6 +43,13 @@ import {
   QUIZ as RELIABILITY_QUIZ,
   UNITS as RELIABILITY_UNITS,
 } from '@/lib/study/reliability/content'
+import {
+  CARDS as DISTRIBUTED_CARDS,
+  DISTRIBUTED_EXERCISES,
+  PRACTICE as DISTRIBUTED_PRACTICE,
+  QUIZ as DISTRIBUTED_QUIZ,
+  UNITS as DISTRIBUTED_UNITS,
+} from '@/lib/study/distributed-deep/content'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
@@ -113,6 +120,11 @@ export function citationGroups(): CitationGroup[] {
     { name: 'reliability cards', items: items('reliability', 'card', RELIABILITY_CARDS) },
     { name: 'reliability quiz', items: items('reliability', 'quiz', RELIABILITY_QUIZ) },
     { name: 'reliability prompts', items: items('reliability', 'prompt', RELIABILITY_PRACTICE) },
+    { name: 'distributed-deep bullets', items: bullets('distributed-deep', DISTRIBUTED_UNITS) },
+    { name: 'distributed-deep cards', items: items('distributed-deep', 'card', DISTRIBUTED_CARDS) },
+    { name: 'distributed-deep quiz', items: items('distributed-deep', 'quiz', DISTRIBUTED_QUIZ) },
+    { name: 'distributed-deep exercises', items: items('distributed-deep', 'exercise', DISTRIBUTED_EXERCISES) },
+    { name: 'distributed-deep prompts', items: items('distributed-deep', 'prompt', DISTRIBUTED_PRACTICE) },
     { name: 'gpu-platform cards', items: items('gpu-platform', 'card', GPU_PLATFORM_CARDS) },
     { name: 'gpu-platform quiz', items: items('gpu-platform', 'quiz', GPU_PLATFORM_QUIZ) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },

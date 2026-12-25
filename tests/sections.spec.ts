@@ -60,6 +60,8 @@ test("registry drives section identity", () => {
 	expect(isStudySection("leadership")).toBe(true); // pilot section
 	expect(isStudySection("gpu")).toBe(true);
 	expect(isStudySection("reliability")).toBe(true);
+	expect(isStudySection("distributed-deep")).toBe(true);
+	expect(sectionDef("distributed-deep").practiceKinds).toEqual(["code", "rubric"]);
 	expect(sectionDef("reliability").practiceKinds).toEqual(["rubric"]);
 	expect(sectionDef("gpu").practiceKinds).toEqual(["code", "rubric"]);
 	expect(isAssessmentSection("library")).toBe(true);
