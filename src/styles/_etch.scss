@@ -303,6 +303,36 @@
   path.bi-line {
     fill: none;
   }
+
+  // Argument maps: outlined premise/conclusion boxes (tone is the
+  // border, never a solid fill behind text), inference arrows.
+  rect.bi-arg-box {
+    fill: none;
+    stroke-width: 1.5;
+  }
+
+  rect.bi-arg-conclusion {
+    stroke-width: 2.5;
+  }
+
+  .bi-arg-text {
+    font-size: 11.5px;
+    font-weight: 600;
+  }
+
+  .bi-arg-conclusion-text {
+    font-weight: 700;
+  }
+
+  .bi-arg-arrow {
+    stroke: $dim;
+    stroke-width: 1.5;
+  }
+
+  .bi-arg-head {
+    fill: $dim;
+    stroke: none;
+  }
 }
 
 .bi-legend {

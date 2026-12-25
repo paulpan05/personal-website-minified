@@ -1,4 +1,5 @@
 import type {
+  ArgumentDiagram,
   BarsDiagram,
   CurveDiagram,
   DiagramSpec,
@@ -18,6 +19,13 @@ import type {
 export function formatValue(value: number, format: ValueFormat): string {
   if (format === 'years') {
     return `${Number.isInteger(value) ? value : value.toFixed(1)} yrs`
+  }
+  if (format === 'percent') {
+    const pct = value * 100
+    return `${Number.isInteger(pct) ? pct : pct.toFixed(1)}%`
+  }
+  if (format === 'index') {
+    return Number.isInteger(value) ? String(value) : value.toFixed(1)
   }
   const sign = format === 'money-delta' && value > 0 ? '+' : ''
   const abs = Math.abs(value)
@@ -39,8 +47,13 @@ const H = 232
 function Curve({ spec }: { spec: CurveDiagram }) {
   const padT = 14
   const padB = 30
-  const yMax = Math.max(...spec.series.flatMap((s) => s.points.map((p) => p[1]))) * 1.08
-  const ticks = [0, 0.5, 1].map((f) => f * (yMax / 1.08))
+  const values = spec.series.flatMap((s) => s.points.map((p) => p[1]))
+  const hi = Math.max(0, ...values)
+  const lo = Math.min(0, ...values)
+  const span = (hi - lo) || 1
+  const yMax = hi + span * 0.08
+  const yMin = lo - span * 0.08
+  const ticks = [lo, lo + span / 2, hi]
   // Margins sized from the actual formatted labels (mono axis/end
   // labels) so long values like $4,321.94 never clip the viewBox;
   // the 100%-card browser gate verifies this on every card.
@@ -57,7 +70,8 @@ function Curve({ spec }: { spec: CurveDiagram }) {
   const padL = Math.max(44, tickChars * 7 + 12)
   const padR = Math.max(56, endChars * 8 + 16)
   const x = (v: number) => padL + (v / spec.xMax) * (W - padL - padR)
-  const y = (v: number) => H - padB - (v / yMax) * (H - padT - padB)
+  const y = (v: number) =>
+    H - padB - ((v - yMin) / (yMax - yMin)) * (H - padT - padB)
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={spec.ariaLabel} className="bi-diagram">
       {ticks.map((tick) => (
@@ -281,6 +295,117 @@ function Timeline({ spec }: { spec: TimelineDiagram }) {
   )
 }
 
+/** Greedy word wrap to a character budget per line (≤3 lines). */
+function wrapLabel(label: string, charsPerLine: number): string[] {
+  const lines: string[] = []
+  let current = ''
+  for (const word of label.split(/\s+/)) {
+    const next = current ? `${current} ${word}` : word
+    if (next.length > charsPerLine && current) {
+      lines.push(current)
+      current = word
+    } else {
+      current = next
+    }
+  }
+  if (current) lines.push(current)
+  return lines.slice(0, 3)
+}
+
+function Argument({ spec }: { spec: ArgumentDiagram }) {
+  const n = spec.premises.length
+  const gap = 8
+  const boxW = (W - 16 - gap * (n - 1)) / n
+  const charsPerLine = n === 3 ? 17 : n === 2 ? 26 : 52
+  const premiseLines = spec.premises.map((p) => wrapLabel(p.label, charsPerLine))
+  const conclusionLines = wrapLabel(spec.conclusion.label, 44)
+  const lineH = 15
+  const premiseH = Math.max(...premiseLines.map((l) => l.length)) * lineH + 18
+  const conclusionW = Math.min(W - 16, 300)
+  const conclusionH = conclusionLines.length * lineH + 18
+  const arrowH = 34
+  const height = premiseH + arrowH + conclusionH + 12
+  const conclusionX = (W - conclusionW) / 2
+  const conclusionY = premiseH + arrowH + 6
+  const boxText = (
+    lines: string[],
+    cx: number,
+    top: number,
+    boxHeight: number,
+    className: string,
+  ) => (
+    <text
+      x={cx}
+      y={top + boxHeight / 2 - ((lines.length - 1) * lineH) / 2 + 4}
+      textAnchor="middle"
+      className={className}
+    >
+      {lines.map((line, i) => (
+        <tspan key={i} x={cx} dy={i === 0 ? 0 : lineH}>
+          {line}
+        </tspan>
+      ))}
+    </text>
+  )
+  return (
+    <svg
+      viewBox={`0 0 ${W} ${height}`}
+      role="img"
+      aria-label={spec.ariaLabel}
+      className="bi-diagram"
+    >
+      {spec.premises.map((premise, i) => {
+        const bx = 8 + i * (boxW + gap)
+        const cx = bx + boxW / 2
+        return (
+          <g key={premise.label}>
+            <rect
+              x={bx}
+              y={6}
+              width={boxW}
+              height={premiseH}
+              rx={8}
+              className={`bi-arg-box bi-tone-${premise.tone ?? 'dim'}`}
+            />
+            {boxText(premiseLines[i], cx, 6, premiseH, 'bi-arg-text')}
+            <line
+              x1={cx}
+              x2={W / 2}
+              y1={6 + premiseH}
+              y2={conclusionY - 4}
+              className="bi-arg-arrow"
+            />
+          </g>
+        )
+      })}
+      <path
+        d={`M${W / 2 - 5},${conclusionY - 10} L${W / 2 + 5},${conclusionY - 10} L${W / 2},${conclusionY - 2} Z`}
+        className="bi-arg-head"
+      />
+      {spec.inference && (
+        <text x={W / 2 + 10} y={premiseH + arrowH / 2 + 10} className="bi-axis">
+          {spec.inference}
+        </text>
+      )}
+      <rect
+        x={conclusionX}
+        y={conclusionY}
+        width={conclusionW}
+        height={conclusionH}
+        rx={8}
+        className={`bi-arg-box bi-arg-conclusion bi-tone-${spec.conclusion.tone ?? 'accent'}`}
+      />
+      {boxText(
+        conclusionLines,
+        W / 2,
+        conclusionY,
+        conclusionH,
+        'bi-arg-text bi-arg-conclusion-text',
+      )}
+    </svg>
+  )
+}
+
 function legendItems(spec: DiagramSpec): Array<{ label: string; tone: string }> {
   if (spec.kind === 'curve') {
     return spec.series.map((s) => ({ label: s.label, tone: s.tone }))
@@ -314,6 +439,7 @@ export default function Diagram({ spec }: { spec: DiagramSpec }) {
       {spec.kind === 'bars' && <Bars spec={spec} />}
       {spec.kind === 'stack' && <Stack spec={spec} />}
       {spec.kind === 'timeline' && <Timeline spec={spec} />}
+      {spec.kind === 'argument' && <Argument spec={spec} />}
       {note && <figcaption className="bi-note">{note}</figcaption>}
     </figure>
   )

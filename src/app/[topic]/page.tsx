@@ -1,9 +1,15 @@
 import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
+import { EtchTrack } from '@/components/Etch/EtchApp'
 import { WritingArticle } from '@/components/Writing/WritingApp'
+import { findTrack } from '@/lib/big-ideas/tracks'
 import { findRenderablePiece } from '@/lib/writing/series'
-import { assertWritingArticleHost } from '@/lib/study/host-guard'
+import {
+  etchHomeHref,
+  isEtchServingHost,
+  isWritingHost,
+} from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,6 +19,15 @@ export async function generateMetadata({
   params: Promise<{ topic: string }>
 }): Promise<Metadata> {
   const { topic: slug } = await params
+  const host = (await headers()).get('host') ?? ''
+  if (isEtchServingHost(host)) {
+    const track = findTrack(slug)
+    return {
+      title: track ? `${track.title} · Etch` : 'Etch',
+      description: track?.summary,
+      robots: { index: false, follow: false },
+    }
+  }
   const piece = findRenderablePiece(slug)
   return {
     title: piece ? `${piece.title} · Writing` : 'Writing',
@@ -22,24 +37,34 @@ export async function generateMetadata({
 }
 
 /**
- * Writing article at /<slug> on the writing subdomains only. The
- * segment folder is [topic] (the Etch lesson route's name) because
- * Next requires one slug name per dynamic level; the value here is
- * the article slug.
- * Every other host 404s (dev/previews use /writing/<slug>), and
- * unknown or forthcoming slugs 404 on writing hosts too. Static
- * routes (study sections, auth, …) win over this segment and keep
- * their own host guards, so they still 404 on writing hosts.
+ * One dynamic segment, two surfaces (Next requires one slug name
+ * per dynamic level, and Etch lessons live at /<track>/<lesson>):
+ * - Etch hosts (and dev/preview hosts): /<track> is the Etch
+ *   track index, resolved from the track registry; unknown
+ *   tracks 404.
+ * - Writing subdomains: /<slug> is a Writing article; unknown
+ *   or forthcoming slugs 404. Dev/previews serve articles under
+ *   /writing/<slug> instead.
+ * - Every other host (main/study/cooking/apologetics): 404.
+ * Static routes (study sections, auth, …) win over this segment
+ * and keep their own host guards.
  */
 export default async function Page({
   params,
 }: {
   params: Promise<{ topic: string }>
 }) {
-  await assertWritingArticleHost()
   const { topic: slug } = await params
-  const piece = findRenderablePiece(slug)
-  if (!piece) notFound()
   const host = (await headers()).get('host') ?? ''
-  return <WritingArticle host={host} piece={piece} />
+  if (isEtchServingHost(host)) {
+    const track = findTrack(slug)
+    if (!track) notFound()
+    return <EtchTrack track={track} homeHref={etchHomeHref(host)} />
+  }
+  if (isWritingHost(host)) {
+    const piece = findRenderablePiece(slug)
+    if (!piece) notFound()
+    return <WritingArticle host={host} piece={piece} />
+  }
+  notFound()
 }

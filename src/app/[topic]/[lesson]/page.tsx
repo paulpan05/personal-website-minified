@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { notFound } from 'next/navigation'
 import { EtchLesson } from '@/components/Etch/EtchApp'
-import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
+import { findLesson } from '@/lib/big-ideas/tracks'
 import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
 import { etchHomeHref } from '@/lib/study/hosts'
@@ -10,16 +10,10 @@ import { etchHomeHref } from '@/lib/study/hosts'
 export const dynamic = 'force-dynamic'
 
 /**
- * Etch lesson route: /<topic>/<lesson> (e.g. /finance/compounding).
- * Topic segment keeps future tracks addressable without a catalog
- * page. Etch hosts only — 404 on main/study/cooking hosts.
+ * Etch lesson route: /<track>/<lesson> (e.g. /finance/compounding),
+ * resolved from the track registry (src/lib/big-ideas/tracks.ts).
+ * Etch hosts only — 404 on main/study/cooking/writing hosts.
  */
-function findLesson(topic: string, lessonId: string) {
-  return BIG_IDEAS_LESSONS.find(
-    (lesson) =>
-      lesson.topic.toLowerCase() === topic && lesson.id === lessonId,
-  )
-}
 
 export async function generateMetadata({
   params,

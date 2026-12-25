@@ -20,7 +20,12 @@ import type { CitationFields, SourceLink } from '@/lib/study/types'
 
 export type DiagramTone = 'accent' | 'teal' | 'amber' | 'red' | 'dim'
 
-export type ValueFormat = 'money' | 'years' | 'money-delta'
+/**
+ * How diagram values render. `percent` values are fractions
+ * (0.05 -> "5.0%"); `index` values are plain numbers (e.g. a
+ * price level or count) with one decimal trimmed.
+ */
+export type ValueFormat = 'money' | 'years' | 'money-delta' | 'percent' | 'index'
 
 /** Line chart: one or more series over a shared x domain (years). */
 export interface CurveDiagram {
@@ -83,11 +88,30 @@ export interface TimelineDiagram {
   note?: string
 }
 
+/**
+ * Argument map: premise boxes converging on a conclusion box.
+ * The visual carries the inference structure (what is assumed,
+ * what follows) that prose would have to spell out. Premise and
+ * conclusion text wraps inside its box; budgets in validate.ts
+ * keep every box inside the viewBox at phone widths.
+ */
+export interface ArgumentDiagram {
+  kind: 'argument'
+  ariaLabel: string
+  /** 1–3 premises, each a short claim (wraps to ≤3 lines). */
+  premises: Array<{ label: string; tone?: DiagramTone }>
+  conclusion: { label: string; tone?: DiagramTone }
+  /** Optional label on the inference arrow, e.g. "therefore". */
+  inference?: string
+  note?: string
+}
+
 export type DiagramSpec =
   | CurveDiagram
   | BarsDiagram
   | StackDiagram
   | TimelineDiagram
+  | ArgumentDiagram
 
 export interface VisualCard extends CitationFields {
   id: string
@@ -120,6 +144,14 @@ export interface CoverageRow {
 export interface VisualLesson {
   id: string
   title: string
+  /**
+   * Track slug this lesson belongs to (route segment:
+   * /<trackId>/<lesson id>). Must match a VisualTrack id in
+   * tracks.ts; validated. Progress keys use the lesson id only,
+   * so moving a lesson between tracks never orphans progress.
+   */
+  trackId: string
+  /** Display name of the track, denormalized for eyebrows. */
   topic: string
   /** One-line orientation shown before starting; depth honesty lives here. */
   summary: string
@@ -128,4 +160,21 @@ export interface VisualLesson {
   coverage: CoverageRow[]
   /** "Go deeper" sources; also the registry spine for sourceRefs. */
   sources: SourceLink[]
+}
+
+/**
+ * A track is one subject area (Finance, Philosophy, …). Adding a
+ * track is pure content: register it in tracks.ts with its
+ * lessons and the home page, track index route, lesson routes,
+ * and daily-quiz pool all derive from the registry. Lesson ids
+ * must be unique across ALL tracks (progress is keyed by lesson
+ * id under the `big-ideas` section).
+ */
+export interface VisualTrack {
+  /** Route segment and registry key, e.g. `finance`. */
+  id: string
+  title: string
+  /** One-line orientation shown on home and the track index. */
+  summary: string
+  lessons: VisualLesson[]
 }
