@@ -154,6 +154,16 @@ export function citationGroups(): CitationGroup[] {
       ),
     },
     {
+      name: 'apologetics connections',
+      items: APOLOGETICS_UNITS.flatMap((unit) =>
+        (unit.connections ?? []).map((c, i) => ({
+          label: `apologetics connection ${unit.id}[${i}]`,
+          sourceRefs: c.sourceRefs,
+          synthesis: c.synthesis,
+        })),
+      ),
+    },
+    {
       name: 'apologetics cards',
       items: APOLOGETICS_UNITS.flatMap((unit) =>
         items(`apologetics ${unit.id}`, 'card', unit.cards),

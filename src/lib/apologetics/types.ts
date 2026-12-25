@@ -117,6 +117,26 @@ export interface ApologeticsReadingSource extends SourceLink {
   note: string
 }
 
+/** A claim connection with its alternative explanation, graded. */
+export interface ClaimConnection extends CitationFields {
+  from: string
+  to: string
+  relation: string
+  /** Alternative explanation (shared source, coincidence, etc.). */
+  alternative: string
+  status: ClaimStatus
+  claimIds: string[]
+}
+
+/** Objection-finder entry: what a person actually says. */
+export interface ObjectionEntry {
+  says: string
+  setting: string
+  /** Three-sentence response. */
+  response: string
+  sectionId: ArgumentSectionId
+}
+
 export interface ApologeticsUnit {
   id: string
   trackId: ApologeticsTrackId
@@ -132,4 +152,6 @@ export interface ApologeticsUnit {
   coverage: ApologeticsCoverageRow[]
   /** "Go deeper" reading, in recommended order. */
   sources: ApologeticsReadingSource[]
+  connections?: ClaimConnection[]
+  objections?: ObjectionEntry[]
 }

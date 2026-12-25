@@ -360,6 +360,31 @@ export function ApologeticsUnitPage({
         </section>
       ))}
 
+      {unit.connections && unit.connections.length > 0 && (
+        <section className="apologetics-card" aria-label="Connections">
+          <h2>Connections — and their alternatives</h2>
+          <p>
+            How claims interlock, with the alternative explanation for
+            each connection graded like any other claim. No probability
+            multiplication, no freestanding percentages.
+          </p>
+          <ul className="apologetics-bullets">
+            {unit.connections.map((c, i) => (
+              <li key={i}>
+                <p>
+                  <StatusBadge status={c.status} />
+                </p>
+                <p>
+                  <strong>{c.from}</strong> → <strong>{c.to}</strong>:{' '}
+                  {c.relation} <em>Alternative:</em> {c.alternative}
+                  <CitationLine item={c} />
+                </p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="apologetics-card" aria-label="Go deeper">
         <h2>Go deeper</h2>
         <ul className="apologetics-sources">
