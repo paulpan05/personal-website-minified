@@ -47,6 +47,16 @@ import { AI_EXERCISES_SERVER } from "../src/lib/study/ai-engineering/exercises-s
 import { AI_RUBRICS } from "../src/lib/study/ai-engineering/rubrics";
 import { nextAiPractice } from "../src/lib/study/ai-engineering/next-practice";
 import {
+	CARDS as MOBILE_CARDS,
+	MOBILE_EXERCISES,
+	PRACTICE as MOBILE_PRACTICE,
+	QUIZ as MOBILE_QUIZ,
+	UNITS as MOBILE_UNITS,
+} from "../src/lib/study/mobile/content";
+import { MOBILE_EXERCISES_SERVER } from "../src/lib/study/mobile/exercises-server";
+import { MOBILE_RUBRICS } from "../src/lib/study/mobile/rubrics";
+import { nextMobilePractice } from "../src/lib/study/mobile/next-practice";
+import {
 	GPU_PLATFORMS,
 	GPU_PLATFORM_FAMILIES,
 	gpuPlatformFamily,
@@ -552,4 +562,128 @@ test("ai engineering today next-practice interleaves kinds by unit order", () =>
 		rubricAttempts: AI_PRACTICE.map((p) => ({ prompt_id: p.id })),
 	};
 	expect(nextAiPractice(all)?.label).toMatch(/^Revisit exercise:/);
+});
+
+test("mobile content integrity: units, plans, assessment, mixed practice", () => {
+	unique(MOBILE_UNITS.map((u) => u.id), "mobile units");
+	unique(MOBILE_CARDS.map((c) => c.id), "mobile cards");
+	unique(MOBILE_QUIZ.map((q) => q.id), "mobile quiz");
+	unique(MOBILE_EXERCISES.map((e) => e.id), "mobile exercises");
+	unique(MOBILE_PRACTICE.map((p) => p.id), "mobile prompts");
+	unique(
+		[...MOBILE_EXERCISES.map((e) => e.id), ...MOBILE_PRACTICE.map((p) => p.id)],
+		"mobile practice ids",
+	);
+	// Roadmap Module 5 M1-M11 (~55h); Accelerated = M1, M2, M3, M4, M6.
+	expect(MOBILE_UNITS.length).toBe(11);
+	expect(MOBILE_UNITS.reduce((sum, u) => sum + u.hours, 0)).toBe(55);
+	expect(MOBILE_UNITS.filter((u) => u.accelerated).map((u) => u.id)).toEqual([
+		"mobile-platforms-lifecycle",
+		"mobile-ui-architecture",
+		"state-navigation-architecture",
+		"networking-caching-api-clients",
+		"offline-first-sync",
+	]);
+	expect([...new Set(MOBILE_UNITS.map((u) => u.module))]).toEqual([
+		"Foundations",
+		"UI & state",
+		"Data",
+		"Quality & release",
+	]);
+	const unitIds = new Set(MOBILE_UNITS.map((u) => u.id));
+	for (const unit of MOBILE_UNITS) {
+		expect(unit.id).toMatch(/^[a-z0-9][a-z0-9-]{0,63}$/);
+		expect(unit.sources.length, `${unit.id} sources`).toBeGreaterThan(0);
+		for (const s of unit.sources) {
+			expect(s.url).toMatch(/^https?:\/\//);
+			expect(s.kind.length, `${unit.id} source kind`).toBeGreaterThan(0);
+		}
+		expect(unit.reading.length, `${unit.id} reading`).toBeGreaterThan(0);
+		expect(unit.hours, `${unit.id} hours`).toBeGreaterThan(0);
+		expect(unit.normalWeek, `${unit.id} week`).toBeGreaterThan(0);
+		expect(MOBILE_CARDS.some((c) => c.unitId === unit.id), `${unit.id} cards`).toBe(true);
+		expect(MOBILE_QUIZ.some((q) => q.unitId === unit.id), `${unit.id} quiz`).toBe(true);
+		// Every unit has practice: judged surrogates for M1-M9 code
+		// parts, rubric prompts for M1, M2, M5, M7-M11 (M1/M2/M5/M7/
+		// M8/M9 have both kinds; M10/M11 rubric only).
+		const hasExercise = MOBILE_EXERCISES.some((e) => e.unitId === unit.id);
+		const hasPrompt = MOBILE_PRACTICE.some((p) => p.unitId === unit.id);
+		expect(hasExercise || hasPrompt, `${unit.id} practice`).toBe(true);
+	}
+	// Practice mapping by unit (roadmap Module 5).
+	const exerciseUnits = [...new Set(MOBILE_EXERCISES.map((e) => e.unitId))];
+	expect(exerciseUnits).toEqual([
+		"mobile-platforms-lifecycle",
+		"mobile-ui-architecture",
+		"state-navigation-architecture",
+		"networking-caching-api-clients",
+		"persistence-local-data",
+		"offline-first-sync",
+		"concurrency-background-work",
+		"performance-memory-battery",
+		"testing-quality",
+	]);
+	expect(MOBILE_PRACTICE.map((p) => p.unitId)).toEqual([
+		"mobile-platforms-lifecycle",
+		"mobile-ui-architecture",
+		"persistence-local-data",
+		"concurrency-background-work",
+		"performance-memory-battery",
+		"testing-quality",
+		"release-engineering-stores",
+		"cross-platform-vs-native",
+	]);
+	for (const card of MOBILE_CARDS) expect(unitIds.has(card.unitId), card.id).toBe(true);
+	for (const q of MOBILE_QUIZ) {
+		expect(unitIds.has(q.unitId), q.id).toBe(true);
+		expect(q.correct).toBeGreaterThanOrEqual(0);
+		expect(q.correct).toBeLessThan(q.options.length);
+		expect(new Set(q.options).size, q.id).toBe(q.options.length);
+		expect(q.explanation.length).toBeGreaterThan(0);
+	}
+	expect(MOBILE_EXERCISES_SERVER.length).toBe(MOBILE_EXERCISES.length);
+	for (const exercise of MOBILE_EXERCISES) {
+		expect(unitIds.has(exercise.unitId), exercise.id).toBe(true);
+		const server = MOBILE_EXERCISES_SERVER.find((e) => e.id === exercise.id);
+		expect(server, exercise.id).toBeTruthy();
+		if (!server) continue;
+		expect(server.tests.length, `${exercise.id} tests`).toBeGreaterThanOrEqual(4);
+		expect(server.referencePython.length, `${exercise.id} py ref`).toBeGreaterThan(0);
+		expect(server.referenceCpp.length, `${exercise.id} cpp ref`).toBeGreaterThan(0);
+		expect(exercise.sampleInput.length).toBeGreaterThan(0);
+		expect(exercise.sampleOutput.length).toBeGreaterThan(0);
+		const sample = server.tests.find((t) => t.stdin === exercise.sampleInput);
+		expect(sample?.expectedStdout, `${exercise.id} sample`).toBe(exercise.sampleOutput);
+	}
+	expect(MOBILE_RUBRICS.length).toBe(MOBILE_PRACTICE.length);
+	for (const prompt of MOBILE_PRACTICE) {
+		expect(prompt.unitId && unitIds.has(prompt.unitId), prompt.id).toBe(true);
+		expect(prompt.answerSections?.length, prompt.id).toBeGreaterThan(0);
+		const rubric = MOBILE_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeTruthy();
+		if (!rubric) continue;
+		expect(validateRubric(prompt, rubric), prompt.id).toEqual([]);
+		expect(rubric.totalPoints, prompt.id).toBe(100);
+	}
+});
+
+test("mobile today next-practice interleaves kinds by unit order", () => {
+	const none = { submissions: [], rubricAttempts: [] };
+	expect(nextMobilePractice(none)?.href).toBe(
+		"/mobile/practice/mobile-ex-state-restoration",
+	);
+	// Accept the M1 exercise: next is the M1 rubric prompt, proving
+	// rubric items interleave by unit, not after all code.
+	const first = [{ verdict: "accepted", exercise_id: "mobile-ex-state-restoration" }];
+	expect(
+		nextMobilePractice({ submissions: first, rubricAttempts: [] })?.href,
+	).toBe("/mobile/practice/mobile-lifecycle-trace");
+	const all = {
+		submissions: MOBILE_EXERCISES.map((e) => ({
+			verdict: "accepted",
+			exercise_id: e.id,
+		})),
+		rubricAttempts: MOBILE_PRACTICE.map((p) => ({ prompt_id: p.id })),
+	};
+	expect(nextMobilePractice(all)?.label).toMatch(/^Revisit exercise:/);
 });

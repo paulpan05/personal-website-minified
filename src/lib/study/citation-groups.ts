@@ -30,6 +30,13 @@ import {
   QUIZ as AI_QUIZ,
   UNITS as AI_UNITS,
 } from '@/lib/study/ai-engineering/content'
+import {
+  CARDS as MOBILE_CARDS,
+  MOBILE_EXERCISES,
+  PRACTICE as MOBILE_PRACTICE,
+  QUIZ as MOBILE_QUIZ,
+  UNITS as MOBILE_UNITS,
+} from '@/lib/study/mobile/content'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/content'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
@@ -91,6 +98,11 @@ export function citationGroups(): CitationGroup[] {
     { name: 'gpu quiz', items: items('gpu', 'quiz', GPU_QUIZ) },
     { name: 'gpu exercises', items: items('gpu', 'exercise', GPU_EXERCISES) },
     { name: 'gpu prompts', items: items('gpu', 'prompt', GPU_PRACTICE) },
+    { name: 'mobile bullets', items: bullets('mobile', MOBILE_UNITS) },
+    { name: 'mobile cards', items: items('mobile', 'card', MOBILE_CARDS) },
+    { name: 'mobile quiz', items: items('mobile', 'quiz', MOBILE_QUIZ) },
+    { name: 'mobile exercises', items: items('mobile', 'exercise', MOBILE_EXERCISES) },
+    { name: 'mobile prompts', items: items('mobile', 'prompt', MOBILE_PRACTICE) },
     { name: 'gpu-platform cards', items: items('gpu-platform', 'card', GPU_PLATFORM_CARDS) },
     { name: 'gpu-platform quiz', items: items('gpu-platform', 'quiz', GPU_PLATFORM_QUIZ) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },

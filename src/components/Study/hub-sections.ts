@@ -17,6 +17,12 @@ import {
   PRACTICE as AI_PRACTICE,
   UNITS as AI_UNITS,
 } from '@/lib/study/ai-engineering/content'
+import {
+  CARDS as MOBILE_CARDS,
+  MOBILE_EXERCISES,
+  PRACTICE as MOBILE_PRACTICE,
+  UNITS as MOBILE_UNITS,
+} from '@/lib/study/mobile/content'
 import type { StudySection } from '@/lib/study/sections'
 
 /**
@@ -120,6 +126,26 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
     practiceTitle: {
       code: (id) => GPU_EXERCISES.find((e) => e.id === id)?.title,
       rubric: (id) => GPU_PRACTICE.find((p) => p.id === id)?.title,
+    },
+  },
+  mobile: {
+    unitCount: MOBILE_UNITS.length,
+    cardCount: MOBILE_CARDS.length,
+    detail: (body) => {
+      const subs =
+        (body.submissions as Array<{
+          verdict: string
+          exercise_id: string
+        }>) ?? []
+      const solved = new Set(
+        subs.filter((x) => x.verdict === 'accepted').map((x) => x.exercise_id),
+      )
+      const attempts = (body.rubricAttempts as unknown[]) ?? []
+      return `${solved.size}/${MOBILE_EXERCISES.length} exercises accepted · ${attempts.length} rubric attempt${attempts.length === 1 ? '' : 's'}`
+    },
+    practiceTitle: {
+      code: (id) => MOBILE_EXERCISES.find((e) => e.id === id)?.title,
+      rubric: (id) => MOBILE_PRACTICE.find((p) => p.id === id)?.title,
     },
   },
 }

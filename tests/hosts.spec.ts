@@ -200,6 +200,7 @@ test("study subdomains serve the hub natively at the root", async ({
 			["/leadership", "Leadership Study"],
 			["/ai-engineering", "AI Engineering Study"],
 			["/gpu", "GPU Systems Study"],
+			["/mobile", "Mobile Study"],
 			["/gpu/platforms", "GPU Platforms"],
 		] as const) {
 			const res = await request.get(`${ORIGIN}${route}`, {

@@ -53,6 +53,29 @@ only needed to save/sync progress:
   in Today. Reference tab: roofline/occupancy calculators and a
   dated per-generation specifications appendix (NVIDIA example).
   Content in `src/lib/study/gpu/`.
+- **Mobile** (`/mobile`): mobile development basics-to-advanced,
+  public-first (M1–M3 assume only general programming fluency),
+  both iOS and Android in every unit — concepts first, platform
+  specifics labeled — from official Apple/Google documentation,
+  RFC 9110/9111, DDIA replication chapters, Shapiro et al. CRDTs
+  (SSS 2011) plus the INRIA CRDT study (preprint, labeled), and
+  Fowler POEAA presentation patterns. Roadmap Module 5 M1–M11
+  (~55 h); Accelerated = M1, M2, M3, M4, M6. Groupings:
+  Foundations, UI & state, Data, Quality & release. Mixed
+  practice (P3): judged surrogate exercises for the M1–M9 code
+  parts (state restoration, reducer, navigation, cache,
+  pagination, backoff, migration, sync conflict, scheduling,
+  image sizing, testable state logic) plus rubric prompts for
+  M1, M2, M5, M7–M11, interleaved by unit order in Today. No
+  Swift/Kotlin judging and no mobile SDK in the judge; real
+  simulator/device builds are unjudged local lab. Honesty
+  labels: M10 store-review tactics and M11 cross-platform
+  comparisons have no canonical vetted source (labeled
+  synthesis; vendor docs labeled). Reference tab:
+  platform-decision matrix, image-sizing calculator, and a
+  dated store-policy/privacy appendix (as of Dec 25, 2026).
+  Content in `src/lib/study/mobile/`. Lectures are a separate
+  batch (units render the explicit empty state until then).
 - **GPU Platforms** (`/gpu/platforms`): the Language Library shape
   for GPU APIs — topic families (device/queue setup, kernel
   launch/dispatch, memory, synchronization, workgroup memory,

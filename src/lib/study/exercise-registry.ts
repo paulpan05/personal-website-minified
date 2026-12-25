@@ -3,6 +3,7 @@ import type { ExerciseServer } from '@/lib/study/types'
 import { DSA_EXERCISES_SERVER } from '@/lib/dsa/exercises-server'
 import { GPU_EXERCISES_SERVER } from '@/lib/study/gpu/exercises-server'
 import { AI_EXERCISES_SERVER } from '@/lib/study/ai-engineering/exercises-server'
+import { MOBILE_EXERCISES_SERVER } from '@/lib/study/mobile/exercises-server'
 
 /**
  * Server-only judge exercises per section (hidden tests + reference
@@ -17,6 +18,7 @@ export const EXERCISES_BY_SECTION: Record<StudySection, ExerciseServer[]> = {
   leadership: [],
   'ai-engineering': AI_EXERCISES_SERVER,
   gpu: GPU_EXERCISES_SERVER,
+  mobile: MOBILE_EXERCISES_SERVER,
 }
 
 export interface ResolvedExercise {
