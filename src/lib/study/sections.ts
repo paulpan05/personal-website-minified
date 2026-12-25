@@ -107,7 +107,7 @@ export function sectionDef(section: StudySection): StudySectionDef {
 }
 
 /** Settings keys are `<section>.*`-prefixed (plan, weeklyHours, …). */
-export function settingsPrefix(section: StudySection): string {
+export function settingsPrefix(section: string): string {
   return `${section}.`
 }
 
@@ -140,16 +140,39 @@ export const LIBRARY_DEF = {
     'Standard-library families (heaps, hash maps, sorting, …) generated separately per judge language — imports, constructions, calls, and internals from official documentation, with reference tables. Each language has its own videos and reference table.',
 } as const
 
+/**
+ * Big Ideas visual microlearning (Phase 0 pilot, Dec 24 2026):
+ * tap-through visual lessons, a different shape from study sections
+ * (no plans/practice/lectures), so — like the Library — it is not a
+ * StudySection and deliberately absent from NAV_ENTRIES and the hub.
+ * Owner decision (Dec 24, 2026): own product Etch on etch.* hosts,
+ * not a Study-hub section; the progress key stays `big-ideas`, and assessment
+ * membership below is what lets it reuse /api/state topics, quiz
+ * attempts, settings (resume position), activity, and local merge.
+ */
+export const BIG_IDEAS_DEF = {
+  id: 'big-ideas',
+  label: 'Etch',
+  navLabel: 'Etch',
+  // Etch home is the etch.* root; no study-host route exists.
+  route: '/',
+  navGroup: 'Etch',
+  blurb:
+    'Visual microlearning: two-minute tap-through lessons where the diagram carries the explanation, from vetted sources with per-card citations.',
+} as const
+
 /** Sections with card/quiz progress in /api/state (library has no units/plans). */
 export type AssessmentSection =
   | StudySection
   | typeof LIBRARY_DEF.id
   | typeof GPU_PLATFORMS_DEF.id
+  | typeof BIG_IDEAS_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
   LIBRARY_DEF.id,
   GPU_PLATFORMS_DEF.id,
+  BIG_IDEAS_DEF.id,
 ]
 
 export function isAssessmentSection(
@@ -158,7 +181,8 @@ export function isAssessmentSection(
   return (
     isStudySection(value) ||
     value === LIBRARY_DEF.id ||
-    value === GPU_PLATFORMS_DEF.id
+    value === GPU_PLATFORMS_DEF.id ||
+    value === BIG_IDEAS_DEF.id
   )
 }
 

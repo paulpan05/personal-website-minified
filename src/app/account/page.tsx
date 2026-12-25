@@ -28,7 +28,7 @@ export default async function Page() {
         </p>
       }
       backHref="/"
-      backLabel={cooking ? 'Cooking' : 'Study'}
+      backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
       mergePrompt={!cooking}
     >
       <AccountPanel surface={surface} />

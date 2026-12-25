@@ -1,9 +1,12 @@
 import { expect, test } from "@playwright/test";
 import {
 	cookingHostForMainHost,
+	etchHostForMainHost,
 	isAuthServingHost,
 	isCookingHost,
 	isCookingServingHost,
+	isEtchHost,
+	isEtchServingHost,
 	isStudyHost,
 	mainSiteForHost,
 	isStudyServingHost,
@@ -38,12 +41,34 @@ test("host mapping", () => {
 		domain: "paulpan.net",
 		studyHref: "https://study.paulpan.net",
 		cookingHref: "https://cooking.paulpan.net",
+		etchHref: "https://etch.paulpan.net",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
 		domain: "panpaul.com",
 		studyHref: "https://study.panpaul.com",
 		cookingHref: "https://cooking.panpaul.com",
+		etchHref: "https://etch.panpaul.com",
 	});
+	// Etch host pairing mirrors cooking.
+	expect(etchHostForMainHost("paulpan.net")).toBe("etch.paulpan.net");
+	expect(etchHostForMainHost("panpaul.com")).toBe("etch.panpaul.com");
+	expect(etchHostForMainHost("example.com")).toBeNull();
+	expect(isEtchHost("etch.paulpan.net")).toBe(true);
+	expect(isEtchHost("etch.panpaul.com")).toBe(true);
+	expect(isEtchHost("study.paulpan.net")).toBe(false);
+	expect(isEtchServingHost("etch.paulpan.net")).toBe(true);
+	expect(isEtchServingHost("study.paulpan.net")).toBe(false);
+	expect(isEtchServingHost("cooking.paulpan.net")).toBe(false);
+	expect(isEtchServingHost("paulpan.net")).toBe(false);
+	expect(isEtchServingHost("localhost:3100")).toBe(true);
+	expect(isStudyServingHost("etch.paulpan.net")).toBe(false);
+	expect(isCookingServingHost("etch.paulpan.net")).toBe(false);
+	expect(isAuthServingHost("etch.panpaul.com")).toBe(true);
+	expect(parentSiteForHost("etch.panpaul.com")).toEqual({
+		label: "panpaul.com",
+		href: "https://panpaul.com",
+	});
+	expect(mainSiteForHost("etch.panpaul.com").domain).toBe("panpaul.com");
 	// Cooking host pairing mirrors study.
 	expect(cookingHostForMainHost("paulpan.net")).toBe("cooking.paulpan.net");
 	expect(cookingHostForMainHost("panpaul.com")).toBe("cooking.panpaul.com");
@@ -189,4 +214,88 @@ test("study hosts get Study Hub chrome, main hosts personal chrome", async ({
 	// Localhost/preview: study routes still get study chrome.
 	const local = await (await request.get(`${ORIGIN}/dsa`)).text();
 	expect(local).toContain('aria-label="Study"');
+});
+
+test("etch subdomains serve Etch at the root, 404 other apps", async ({
+	request,
+}) => {
+	for (const [host, parent] of [
+		["etch.paulpan.net", "paulpan.net"],
+		["etch.panpaul.com", "panpaul.com"],
+	] as const) {
+		for (const [route, heading] of [
+			["/", "Etch"],
+			["/finance/compounding", "Compounding"],
+			["/quiz", "Daily quiz"],
+			["/sign-in", "Sign in"],
+		] as const) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+			});
+			expect(res.status(), `${host}${route}`).toBe(200);
+			expect(await res.text(), `${host}${route}`).toContain(heading);
+		}
+		const home = await (
+			await request.get(`${ORIGIN}/`, { headers: { host } })
+		).text();
+		expect(home, host).toContain('aria-label="Etch"');
+		expect(home, host).toContain("<title>Etch</title>");
+		expect(home, host).toContain('rel="canonical" href="https://' + host);
+		expect(home, host).toContain(`href="https://${parent}"`);
+		// noindex, like study/cooking.
+		expect(home, host).toContain("noindex");
+		// Study/cooking/main routes 404 on etch hosts.
+		for (const route of [
+			"/system-design",
+			"/dsa",
+			"/library",
+			"/leadership",
+			"/gpu",
+			"/recipes",
+			"/big-ideas",
+			"/api/recipes",
+			"/api/lecture/dsa/complexity-amortized/deep.vtt",
+		]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+		// State API: big-ideas section reachable (fail-closed signed
+		// out / no local DB), study sections scoped out with 404.
+		const etchState = await request.get(
+			`${ORIGIN}/api/state?section=big-ideas`,
+			{ headers: { host } },
+		);
+		expect([401, 503], host).toContain(etchState.status());
+		const studyState = await request.get(`${ORIGIN}/api/state?section=dsa`, {
+			headers: { host },
+		});
+		expect(studyState.status(), host).toBe(404);
+	}
+});
+
+test("main, study, and cooking hosts 404 Etch routes", async ({ request }) => {
+	for (const host of [
+		"paulpan.net",
+		"panpaul.com",
+		"study.paulpan.net",
+		"study.panpaul.com",
+		"cooking.paulpan.net",
+		"cooking.panpaul.com",
+	]) {
+		for (const route of ["/finance/compounding", "/quiz", "/big-ideas"]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+	}
+	// Study hosts also scope the big-ideas progress key out of the API.
+	const res = await request.get(`${ORIGIN}/api/state?section=big-ideas`, {
+		headers: { host: "study.paulpan.net" },
+	});
+	expect(res.status()).toBe(404);
 });

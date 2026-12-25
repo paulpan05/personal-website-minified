@@ -18,6 +18,26 @@ function isCookingRoute(pathname: string): boolean {
   return pathname === '/recipes' || pathname.startsWith('/recipes/')
 }
 
+/**
+ * Routes that only exist on etch-serving hosts: the daily quiz and
+ * two-segment lesson paths (/finance/compounding). Known study and
+ * cooking prefixes are excluded so their routes keep their chrome
+ * on localhost/previews.
+ */
+function isEtchRoute(pathname: string): boolean {
+  if (pathname === '/quiz') return true
+  const match = pathname.match(/^\/([a-z0-9-]+)\/[a-z0-9-]+$/)
+  if (!match) return false
+  return ![
+    'system-design',
+    'dsa',
+    'leadership',
+    'gpu',
+    'library',
+    'recipes',
+  ].includes(match[1])
+}
+
 /** Routes that only exist on study-serving hosts. */
 const AUTH_ROUTES = [
   '/sign-in',
@@ -325,6 +345,92 @@ function CookingFooter({ parentSite }: { parentSite: ParentSite }) {
   )
 }
 
+function EtchNav({ parentSite }: { parentSite: ParentSite }) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === '/'
+  const quizActive = pathname === '/quiz'
+  return (
+    <nav
+      className="site-nav study-nav etch-nav"
+      aria-label="Etch"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <Link
+        href="/"
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Etch
+      </Link>
+      <span
+        id="etch-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href="/"
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Lessons
+        </Link>
+        <Link
+          href="/quiz"
+          aria-current={quizActive ? 'page' : undefined}
+          className={[quizActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Daily quiz
+        </Link>
+        <AccountLink />
+        <a className="study-external" href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="etch-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function EtchFooter({ parentSite }: { parentSite: ParentSite }) {
+  return (
+    <footer className="site-footer study-footer etch-footer">
+      <Link href="/" className="site-wordmark" aria-label="Etch home">
+        Etch
+      </Link>
+      <nav className="site-links" aria-label="Etch footer">
+        <Link href="/">Lessons</Link>
+        <Link href="/quiz">Daily quiz</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
 /**
  * Host-conditional chrome. Cooking subdomains get the Cooking
  * header/footer, study subdomains the Study Hub header/footer,
@@ -338,23 +444,28 @@ function CookingFooter({ parentSite }: { parentSite: ParentSite }) {
 export default function SiteChrome({
   studyHost,
   cookingHost,
+  etchHost,
   parentSite,
   mainSite,
   children,
 }: {
   studyHost: boolean
   cookingHost: boolean
+  etchHost: boolean
   parentSite: ParentSite
   mainSite: MainSite
   children: React.ReactNode
 }) {
   const pathname = usePathname()
   const cooking = cookingHost || isCookingRoute(pathname)
-  const study = !cooking && (studyHost || isStudyRoute(pathname))
+  const etch = !cooking && (etchHost || isEtchRoute(pathname))
+  const study = !cooking && !etch && (studyHost || isStudyRoute(pathname))
   return (
     <>
       {cooking ? (
         <CookingNav parentSite={parentSite} />
+      ) : etch ? (
+        <EtchNav parentSite={parentSite} />
       ) : study ? (
         <StudyNav parentSite={parentSite} />
       ) : (
@@ -363,6 +474,8 @@ export default function SiteChrome({
       {children}
       {cooking ? (
         <CookingFooter parentSite={parentSite} />
+      ) : etch ? (
+        <EtchFooter parentSite={parentSite} />
       ) : study ? (
         <StudyFooter parentSite={parentSite} />
       ) : (

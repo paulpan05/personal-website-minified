@@ -14,6 +14,7 @@ import {
   LEGACY_RUBRIC_SECTION,
   LEGACY_SUBMISSION_SECTION,
 } from '@/lib/study/attempt-sections'
+import { isEtchHost, isStudyHost } from '@/lib/study/hosts'
 
 export { getDb }
 
@@ -28,6 +29,29 @@ export { getDb }
  * migration 0011, with a pre-0011 fallback (attempt-sections.ts).
  * Without a database binding: 503 + explicit error (repo convention).
  */
+
+/**
+ * Host-surface scoping: Etch hosts serve only the `big-ideas`
+ * progress key, study hosts serve everything except it. Localhost
+ * and Workers previews serve every app (existing convention), so
+ * they are unscoped. Cross-surface section access is a 404, like
+ * cross-host routes.
+ */
+function surfaceSectionAllowed(
+  request: Request,
+  section: AssessmentSection,
+): boolean {
+  const host = request.headers.get('host') ?? ''
+  if (isEtchHost(host)) return section === 'big-ideas'
+  if (isStudyHost(host)) return section !== 'big-ideas'
+  return true
+}
+
+function surfaceSections(request: Request): AssessmentSection[] {
+  return ASSESSMENT_SECTIONS.filter((section) =>
+    surfaceSectionAllowed(request, section),
+  )
+}
 
 export function unavailable(): Response {
   return Response.json(
@@ -186,16 +210,20 @@ export async function handleStateGet(
 ): Promise<Response> {
   const db = getDb()
   try {
-    const user = await resolveStudyUser(db, request.headers)
-    if (!user.ok) {
-      return Response.json({ error: user.error }, { status: user.status })
-    }
-    if (!db) return unavailable()
     const param = new URL(request.url).searchParams.get('section')
     const section = param === null ? defaultSection : param
     if (!isAssessmentSection(section)) {
       return Response.json({ error: 'unknown section' }, { status: 400 })
     }
+    // Cross-surface sections 404 before auth, like cross-host routes.
+    if (!surfaceSectionAllowed(request, section)) {
+      return Response.json({ error: 'not found' }, { status: 404 })
+    }
+    const user = await resolveStudyUser(db, request.headers)
+    if (!user.ok) {
+      return Response.json({ error: user.error }, { status: user.status })
+    }
+    if (!db) return unavailable()
     const uid = user.userId
     const [topics, cards, quiz, practice, settings, activity, submissions, rubricAttempts] =
       await Promise.all([
@@ -286,12 +314,6 @@ export async function handleStatePost(
   const db = getDb()
   const now = new Date().toISOString()
   try {
-    const user = await resolveStudyUser(db, request.headers)
-    if (!user.ok) {
-      return Response.json({ error: user.error }, { status: user.status })
-    }
-    if (!db) return unavailable()
-    const uid = user.userId
     let body: ActionBody
     try {
       body = (await request.json()) as ActionBody
@@ -303,6 +325,18 @@ export async function handleStatePost(
     if (!isAssessmentSection(section)) {
       return Response.json({ error: 'unknown section' }, { status: 400 })
     }
+    if (
+      body.type !== 'mergeLocal' &&
+      !surfaceSectionAllowed(request, section)
+    ) {
+      return Response.json({ error: 'not found' }, { status: 404 })
+    }
+    const user = await resolveStudyUser(db, request.headers)
+    if (!user.ok) {
+      return Response.json({ error: user.error }, { status: user.status })
+    }
+    if (!db) return unavailable()
+    const uid = user.userId
     switch (body.type) {
       case 'setTopic': {
         const topicId = str(body.topicId, 200)
@@ -575,7 +609,7 @@ export async function handleStatePost(
             ? (body.sections as Record<string, unknown>)
             : {}
         let merged = 0
-        for (const sec of ASSESSMENT_SECTIONS) {
+        for (const sec of surfaceSections(request)) {
           const local = sections[sec] as
             | {
                 topics?: Array<Record<string, unknown>>

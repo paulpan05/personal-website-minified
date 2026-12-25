@@ -28,6 +28,7 @@ import {
 } from '@/lib/study/local-state'
 import { settingsPrefix as settingsPrefixFor } from '@/lib/study/sections'
 import type {
+  AssessmentSection,
   Flashcard,
   QuizQuestion,
   StudySection as SectionId,
@@ -1373,7 +1374,7 @@ function Quiz({
  * State loader for standalone problem pages: same fetch/post contract
  * as the section view, without plan/tab chrome.
  */
-export function useSectionState(section: SectionId): {
+export function useSectionState(section: AssessmentSection): {
   ctx: SectionContext | null
   error: string
 } {

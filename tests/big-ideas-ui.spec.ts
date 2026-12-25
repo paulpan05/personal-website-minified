@@ -1,0 +1,151 @@
+import { expect, test, type Page } from "@playwright/test";
+import { COMPOUNDING_LESSON } from "../src/lib/big-ideas/content";
+
+// Etch Phase 0 browser gate: 100% of lesson cards (never a sample)
+// checked for clipping/overflow at phone widths, plus a known-bad
+// DOM mutation the same checker must fail on (break-the-fix), and a
+// signed-out real-use walk: home -> lesson -> resume -> daily quiz.
+// Localhost serves every app, so Etch routes render here; host
+// 404 behavior is covered in hosts.spec.ts.
+
+const LESSON_PATH = "/finance/compounding";
+
+/**
+ * Measure clipping/overflow on the current card. Returns a list of
+ * failures: document horizontal overflow, any SVG element whose
+ * rendered bounding box escapes its viewBox, and any card text
+ * block wider than the card.
+ */
+async function clippingFailures(page: Page): Promise<string[]> {
+	return page.evaluate(() => {
+		const failures: string[] = [];
+		const docOverflow =
+			document.documentElement.scrollWidth - window.innerWidth;
+		if (docOverflow > 1) failures.push(`document overflow ${docOverflow}px`);
+		for (const svg of document.querySelectorAll("svg.bi-diagram")) {
+			const viewBox = (svg as SVGSVGElement).viewBox.baseVal;
+			for (const el of svg.querySelectorAll("text, rect, path, circle, line")) {
+				const box = (el as SVGGraphicsElement).getBBox();
+				const tol = 1.5;
+				if (
+					box.x < viewBox.x - tol ||
+					box.y < viewBox.y - tol ||
+					box.x + box.width > viewBox.x + viewBox.width + tol ||
+					box.y + box.height > viewBox.y + viewBox.height + tol
+				) {
+					failures.push(
+						`svg ${el.tagName} "${el.textContent ?? ""}" bbox ` +
+							`${box.x.toFixed(1)},${box.y.toFixed(1)} ${box.width.toFixed(1)}x${box.height.toFixed(1)} ` +
+							`escapes viewBox ${viewBox.width}x${viewBox.height}`,
+					);
+				}
+			}
+		}
+		const card = document.querySelector(".etch-player");
+		if (card) {
+			const cardRect = card.getBoundingClientRect();
+			if (cardRect.left < -1 || cardRect.right > window.innerWidth + 1) {
+				failures.push("card extends past viewport");
+			}
+			for (const el of card.querySelectorAll("h1, p, li")) {
+				if ((el as HTMLElement).scrollWidth > (el as HTMLElement).clientWidth + 1) {
+					failures.push(
+						`text block overflow: "${(el.textContent ?? "").slice(0, 40)}"`,
+					);
+				}
+			}
+		}
+		return failures;
+	});
+}
+
+test("100% of cards pass the clipping gate at 390px and 360px", async ({ page }) => {
+	for (const width of [390, 360]) {
+		await page.setViewportSize({ width, height: 844 });
+		// Every card, plus the end screen (cards.length + 1).
+		for (let card = 1; card <= COMPOUNDING_LESSON.cards.length + 1; card++) {
+			await page.goto(`${LESSON_PATH}?card=${card}`);
+			await expect(page.locator(".etch-player")).toBeVisible();
+			const failures = await clippingFailures(page);
+			expect(failures, `width ${width} card ${card}`).toEqual([]);
+		}
+	}
+});
+
+test("clipping gate fails on known-bad mutations (break-the-fix)", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(`${LESSON_PATH}?card=4`);
+	await expect(page.locator(".etch-player")).toBeVisible();
+	expect(await clippingFailures(page)).toEqual([]);
+
+	// Mutation 1: an over-long SVG bar label must be caught.
+	await page.evaluate(() => {
+		const label = document.querySelector("svg.bi-diagram .bi-bar-label");
+		if (label) label.textContent = "An extremely long bar label that must clip";
+	});
+	expect((await clippingFailures(page)).length).toBeGreaterThan(0);
+
+	// Mutation 2: an unbroken over-long word in card text must be caught
+	// (fresh page so mutation 1 does not mask it).
+	await page.goto(`${LESSON_PATH}?card=4`);
+	await expect(page.locator(".etch-player")).toBeVisible();
+	await page.evaluate(() => {
+		const text = document.querySelector(".etch-card-text") as HTMLElement | null;
+		if (text) {
+			text.textContent = "x".repeat(240);
+			text.style.whiteSpace = "nowrap";
+		}
+	});
+	expect((await clippingFailures(page)).length).toBeGreaterThan(0);
+});
+
+test("signed-out walk: home, lesson, resume, daily quiz", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto("/");
+	// Localhost root is the personal homepage; Etch home renders on
+	// etch hosts (hosts.spec.ts). Lesson/quiz routes render here.
+	await page.goto(LESSON_PATH);
+	await expect(page.locator(".etch-player")).toBeVisible();
+	await expect(page.getByText("Card 1 of")).toBeVisible();
+
+	// Advance three cards, then leave and resume.
+	for (let i = 0; i < 3; i++) {
+		await page.getByRole("button", { name: "Next →" }).click();
+	}
+	await expect(page.getByText("Card 4 of")).toBeVisible();
+	await page.goto(LESSON_PATH);
+	await expect(page.getByText("Card 4 of")).toBeVisible();
+
+	// Back button returns to the previous card (URL-backed position).
+	await page.getByRole("button", { name: "← Back" }).click();
+	await expect(page.getByText("Card 3 of")).toBeVisible();
+
+	// Finish the lesson: end screen with go-deeper sources.
+	await page.goto(`${LESSON_PATH}?card=${COMPOUNDING_LESSON.cards.length}`);
+	await page.getByRole("button", { name: "Finish →" }).click();
+	await expect(page.getByText("Lesson complete")).toBeVisible();
+	await expect(page.getByText("Go deeper")).toBeVisible();
+
+	// Daily quiz unlocks after completion; answer through to a result.
+	await page.getByRole("link", { name: "Take today’s quiz" }).click();
+	await expect(page.getByText("Question 1 of")).toBeVisible();
+	for (let q = 0; q < 10; q++) {
+		const options = page.locator(".etch-option:not([disabled])");
+		if ((await options.count()) === 0) break;
+		await options.first().click();
+		await expect(page.locator(".etch-explanation")).toBeVisible();
+		await page
+			.getByRole("button", { name: /Next question|See result/ })
+			.click();
+		if (await page.getByText("Daily quiz complete").isVisible()) break;
+	}
+	await expect(page.getByText("Daily quiz complete")).toBeVisible();
+
+	// Attempt persisted in browser-local progress (signed out).
+	const attempts = await page.evaluate(() => {
+		const raw = window.localStorage.getItem("study:local-progress:big-ideas");
+		return raw ? (JSON.parse(raw).quizAttempts ?? []) : [];
+	});
+	expect(attempts.length).toBe(1);
+	expect(attempts[0].scope).toBe("daily");
+});

@@ -1,0 +1,401 @@
+@use 'tokens' as *;
+
+// Etch (visual microlearning, etch.* hosts): mobile-first tap-through
+// lessons. Flat bordered cards and pill controls like the study hub,
+// palette/type only via tokens; diagram tones map to the same
+// semantic colors (accent primary, teal growth/trusted, amber
+// attention, red debt/error, dim comparison).
+.etch-page {
+  padding: $section-gap $gutter 3rem;
+
+  > * {
+    max-width: 40rem;
+    margin-inline: auto;
+  }
+
+  a {
+    overflow-wrap: anywhere;
+  }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+}
+
+.etch-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+  }
+
+  p {
+    margin: 0.25rem 0;
+  }
+}
+
+.etch-eyebrow,
+.etch-meta {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+  letter-spacing: 0.02em;
+}
+
+.etch-eyebrow {
+  text-transform: uppercase;
+  margin-block: 0;
+}
+
+.etch-alert {
+  background-color: $amber-bg;
+  color: $text;
+  border: 1px solid $amber;
+  border-radius: $radius-sm;
+  padding: 0.625rem 0.875rem;
+}
+
+.etch-card {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+  overflow-wrap: anywhere;
+
+  h2,
+  h3 {
+    margin: 0.375rem 0 0.5rem;
+  }
+
+  p {
+    margin: 0.5rem 0;
+  }
+}
+
+.etch-topic {
+  margin: $section-gap auto 0.75rem;
+}
+
+.etch-lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: $section-gap;
+}
+
+.etch-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.625rem 1.375rem;
+  border-radius: $pill;
+  border: 1px solid $accent;
+  background-color: $accent;
+  color: $on-accent;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &:visited {
+    color: $on-accent;
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+}
+
+.etch-button-ghost {
+  background-color: $surface;
+  color: $text;
+  border-color: $border;
+
+  &:visited {
+    color: $text;
+  }
+}
+
+.etch-back {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+// Lesson player: one card, diagram first, large controls pinned in
+// thumb reach below the card.
+.etch-progress {
+  height: 6px;
+  border-radius: $pill;
+  background-color: $surface2;
+  border: 1px solid $border;
+  overflow: hidden;
+  margin: 0.75rem auto 0.5rem;
+
+  span {
+    display: block;
+    height: 100%;
+    background-color: $accent;
+    transition: width 0.2s ease;
+  }
+}
+
+.etch-dots {
+  display: flex;
+  gap: 0.375rem;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+
+  span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: $border;
+
+    &.on {
+      background-color: $accent;
+    }
+  }
+}
+
+.etch-player {
+  touch-action: pan-y;
+}
+
+.etch-card-title {
+  font-size: clamp(1.5rem, 6vw, 2rem);
+  margin: 0.25rem 0 0.75rem;
+}
+
+.etch-card-text {
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.etch-citation {
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  color: $dim;
+}
+
+.etch-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+
+  .etch-button {
+    min-width: 8.5rem;
+  }
+}
+
+.etch-go-deeper {
+  font-size: 1.125rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.etch-sources {
+  margin: 0.5rem 0;
+  padding-left: 1.25rem;
+
+  li {
+    margin: 0.375rem 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+// Diagrams (inline SVG from structured specs).
+.etch-figure,
+.bi-figure {
+  margin: 0.5rem 0;
+}
+
+.bi-diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  text {
+    font-family: $font-meta;
+    fill: $text;
+  }
+
+  .bi-axis {
+    font-size: 11px;
+    fill: $dim;
+  }
+
+  .bi-bar-label {
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .bi-end-label {
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+
+  .bi-span-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    fill: $on-accent;
+  }
+
+  .bi-grid {
+    stroke: $border;
+    stroke-width: 1;
+  }
+
+  .bi-line {
+    fill: none;
+    stroke-width: 2.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .bi-dashed {
+    stroke-dasharray: 5 4;
+  }
+
+  .bi-marker {
+    stroke: $text;
+    stroke-width: 2;
+  }
+
+  .bi-tone-accent {
+    stroke: $accent;
+    fill: $accent;
+  }
+
+  .bi-tone-teal {
+    stroke: $teal;
+    fill: $teal;
+  }
+
+  .bi-tone-amber {
+    stroke: $amber;
+    fill: $amber;
+  }
+
+  .bi-tone-red {
+    stroke: $red;
+    fill: $red;
+  }
+
+  .bi-tone-dim {
+    stroke: $dim;
+    fill: $dim;
+  }
+
+  // Bars/segments are fills; lines/dots take stroke+fill from tone.
+  rect.bi-bar {
+    stroke: none;
+  }
+
+  path.bi-line {
+    fill: none;
+  }
+}
+
+.bi-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem 1rem;
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+  margin-bottom: 0.25rem;
+}
+
+.bi-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.bi-swatch {
+  width: 14px;
+  height: 4px;
+  border-radius: 2px;
+
+  &.bi-tone-accent {
+    background-color: $accent;
+  }
+
+  &.bi-tone-teal {
+    background-color: $teal;
+  }
+
+  &.bi-tone-amber {
+    background-color: $amber;
+  }
+
+  &.bi-tone-red {
+    background-color: $red;
+  }
+
+  &.bi-tone-dim {
+    background-color: $dim;
+  }
+}
+
+.bi-note {
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  color: $dim;
+  margin-top: 0.25rem;
+}
+
+// Daily quiz.
+.etch-question {
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.etch-options {
+  display: grid;
+  gap: 0.625rem;
+  margin: 1rem 0;
+}
+
+.etch-option {
+  text-align: left;
+  min-height: 52px;
+  padding: 0.75rem 1rem;
+  border-radius: $radius-sm;
+  border: 1px solid $border;
+  background-color: $surface;
+  color: $text;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+
+  &:hover:not(:disabled) {
+    background-color: $surface2;
+  }
+
+  &.correct {
+    border-color: $teal;
+    background-color: $teal-bg;
+  }
+
+  &.wrong {
+    border-color: $red;
+    background-color: $red-bg;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 1;
+  }
+}
+
+.etch-explanation {
+  background-color: $surface2;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 0.75rem 1rem;
+}

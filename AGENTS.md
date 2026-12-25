@@ -3,7 +3,8 @@
 Next.js (App Router) personal site + Study hub
 (System Design, DSA, Leadership, GPU Systems concepts, GPU Platforms,
 and Language Library sections) +
-Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
+Cooking recipes + Etch visual microlearning, deployed to Cloudflare
+Workers via OpenNext. Canonical origin:
 `https://paulpan.net` (`src/lib/site.ts`, override with
 `NEXT_PUBLIC_SITE_URL`). Also served on `panpaul.com`.
 
@@ -164,3 +165,19 @@ Cooking recipes, deployed to Cloudflare Workers via OpenNext. Canonical origin:
   add after deploy. Full detail + rollout: `docs/cooking.md`.
   Preview warning applies doubly: owner writes from a preview hit
   production recipes.
+
+## Etch (visual microlearning)
+
+- Etch at etch.paulpan.net + etch.panpaul.com root (home `/`,
+  lessons `/<topic>/<lesson>`, daily quiz `/quiz`); main, study,
+  and cooking hosts 404 those paths, etch hosts 404 study/cooking
+  paths. Public signed-out, noindex, sign-in only for progress.
+  Progress reuses section-keyed state under internal key
+  `big-ideas` (assessment section only — never in Study nav/hub/
+  registry); `/api/state` is surface-scoped (etch hosts serve only
+  `big-ideas`, study hosts 404 it). Lessons are typed data in
+  `src/lib/big-ideas/` with per-card citations and coverage-derived
+  quiz items; diagram figures computed in code, never hand-typed.
+  Shared auth serves on etch hosts; Google SSO off there until
+  redirect URIs are registered. Custom domains dashboard-managed —
+  code inert until added at rollout. Full detail: `docs/etch.md`.

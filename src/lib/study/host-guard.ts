@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import {
   isAuthServingHost,
   isCookingServingHost,
+  isEtchServingHost,
   isStudyServingHost,
 } from './hosts'
 
@@ -28,6 +29,16 @@ export async function assertStudyHost(): Promise<void> {
 /** 404 response for study APIs on non-study hosts, else null. */
 export function studyApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isStudyServingHost)
+}
+
+/** 404 Etch pages on non-etch hosts (main/study/cooking unaffected). */
+export async function assertEtchHost(): Promise<void> {
+  if (!isEtchServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for Etch APIs on non-etch hosts, else null. */
+export function etchApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isEtchServingHost)
 }
 
 /** 404 cooking pages on non-cooking hosts (main/study unaffected). */
