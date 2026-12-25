@@ -1,5 +1,10 @@
-import { SOURCE_BY_ID } from '@/lib/study/sources'
-import type { PromptRubric, SourceLink } from '@/lib/study/types'
+import type { PromptRubric } from '@/lib/study/types'
+import {
+  ANSWER_SECTIONS,
+  makeRubric,
+  sourceLinks,
+} from '@/lib/apologetics/build'
+import { TRACK_UNITS } from '@/lib/apologetics/units/index'
 import type {
   ApologeticsTrack,
   ApologeticsUnit,
@@ -30,15 +35,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Foundations',
     summary:
       'What apologetics is, the approaches compared, logic, burden of proof, and the ethics of gentleness.',
-    plannedTopics: [
-      'What apologetics is (and is not); biblical mandate',
-      'Approaches compared: classical, evidential, presuppositional, cumulative case',
-      'Logic for apologists: validity, soundness, abduction',
-      'Fallacies field guide',
-      'Burden of proof and what “proof” can mean',
-      'The ethics and tone of apologetics',
-      'Worldview analysis: surfacing presuppositions',
-    ],
+    plannedTopics: [],
   },
   {
     id: 'B',
@@ -177,84 +174,6 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     ],
   },
 ]
-
-/** Registry entries as SourceLinks for prompts/rubrics/reading lists. */
-function sourceLinks(ids: string[]): SourceLink[] {
-  return ids.map((id) => {
-    const entry = SOURCE_BY_ID.get(id)
-    if (!entry) throw new Error(`unknown apologetics source id: ${id}`)
-    return { title: entry.title, url: entry.url, kind: entry.kind }
-  })
-}
-
-/** Conversation-practice answer sections: accuracy and tone both judged. */
-const ANSWER_SECTIONS = [
-  {
-    id: 'steelman',
-    label: 'Steelman and concession',
-    placeholder:
-      'State the objection as its proponent would recognize it, and concede what is true in it before answering…',
-  },
-  {
-    id: 'answer',
-    label: 'Accurate answer',
-    placeholder:
-      'Give the core answer with its earliest sources, distinguishing biblical claim, historical datum, and inference…',
-  },
-  {
-    id: 'limits',
-    label: 'Honest limits',
-    placeholder:
-      'Name what the evidence does not establish, where scholars disagree, and any “I don’t know” the answer needs…',
-  },
-  {
-    id: 'tone',
-    label: 'Gentleness, listening, next step',
-    placeholder:
-      'Respond to the person: listening question, gentleness and respect, and a fitting next step that respects a no…',
-  },
-]
-
-/**
- * Standard rubric shape for conversation practice. Criteria text is
- * prompt-specific; points are fixed by the shape so tone is never
- * crowded out by facts. The tone criterion is a mechanical gate
- * (RubricCriterion.gate, Dec 25 2026): unchecked, the attempt is
- * FAILED regardless of points — a tone-zero answer can total ~85
- * and still fail, by design (1 Peter 3:15).
- */
-function makeRubric(
-  promptId: string,
-  sourceIds: string[],
-  criteria: {
-    steelman: string
-    concession: string
-    answer: string
-    sources: string
-    limits: string
-    noOverclaim: string
-    tone: string
-    nextStep: string
-  },
-  modelAnswer: Record<string, string>,
-): PromptRubric {
-  return {
-    promptId,
-    totalPoints: 100,
-    criteria: [
-      { id: `${promptId}-steelman`, section: 'steelman', criterion: criteria.steelman, points: 15, guidance: 'The objection is stated in a form its proponent would recognize; no straw man, no mocking label.' },
-      { id: `${promptId}-concession`, section: 'steelman', criterion: criteria.concession, points: 10, guidance: 'What is true in the objection is conceded explicitly before any reply.' },
-      { id: `${promptId}-answer`, section: 'answer', criterion: criteria.answer, points: 20, guidance: 'Core claims match the unit’s cited evidence; contested claims keep the disagreement visible.' },
-      { id: `${promptId}-sources`, section: 'answer', criterion: criteria.sources, points: 15, guidance: 'Biblical claim, historical datum, inference/prior, and consensus claim are distinguished, with chapter-level sources named.' },
-      { id: `${promptId}-limits`, section: 'limits', criterion: criteria.limits, points: 15, guidance: 'Honest limits and scholarly disagreement are stated without prompting.' },
-      { id: `${promptId}-no-overclaim`, section: 'limits', criterion: criteria.noOverclaim, points: 10, guidance: 'No overstated statistic, consensus claim, or proof language; “I don’t know” is used where the unit requires it.' },
-      { id: `${promptId}-tone`, section: 'tone', criterion: criteria.tone, points: 10, gate: true, guidance: 'GATE: gentleness and respect (1 Peter 3:15) under pushback; the person is heard, not handled. If this criterion is unmet, the prompt is failed regardless of the points total.' },
-      { id: `${promptId}-next-step`, section: 'tone', criterion: criteria.nextStep, points: 5, guidance: 'Ends with a fitting question or next step, respecting a no; apologetics serves evangelism rather than replacing it.' },
-    ],
-    modelAnswer,
-    sources: sourceLinks(sourceIds),
-  }
-}
 
 const UNIT_ID = 'resurrection-empty-tomb-appearances'
 
@@ -1525,7 +1444,10 @@ const resurrection: ApologeticsUnit = {
   ],
 }
 
-export const APOLOGETICS_UNITS: ApologeticsUnit[] = [resurrection]
+export const APOLOGETICS_UNITS: ApologeticsUnit[] = [
+  ...TRACK_UNITS,
+  resurrection,
+]
 export const APOLOGETICS_CARDS = APOLOGETICS_UNITS.flatMap((unit) => unit.cards)
 export const APOLOGETICS_QUIZ = APOLOGETICS_UNITS.flatMap((unit) => unit.quiz)
 export const APOLOGETICS_PROMPTS = APOLOGETICS_UNITS.flatMap((unit) => unit.prompts)
