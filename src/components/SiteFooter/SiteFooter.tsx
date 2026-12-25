@@ -3,15 +3,16 @@ import Link from 'next/link'
 import { repoLink } from '@/data/paragraphs'
 import { ProfileIconLinks, NewEmail } from '@/data/infos'
 
-// Relative anchors stay on the served main domain; Study/Cooking
+// Relative anchors stay on the served main domain; Study/Cooking/Etch
 // are host-derived.
-function sectionLinks(studyHref: string, cookingHref: string) {
+function sectionLinks(studyHref: string, cookingHref: string, etchHref: string) {
   return [
     { label: 'About', href: '/#about' },
     { label: 'Experience', href: '/#experience' },
     { label: 'Projects', href: '/#projects' },
     { label: 'Study', href: studyHref },
     { label: 'Cooking', href: cookingHref },
+    { label: 'Etch', href: etchHref },
     { label: 'Contact', href: '/#contact' },
   ]
 }
@@ -19,9 +20,11 @@ function sectionLinks(studyHref: string, cookingHref: string) {
 export default function SiteFooter({
   studyHref,
   cookingHref,
+  etchHref,
 }: {
   studyHref: string
   cookingHref: string
+  etchHref: string
 }) {
   return (
     <footer className="site-footer">
@@ -29,7 +32,7 @@ export default function SiteFooter({
         ~/paulpan
       </Link>
       <nav className="site-links" aria-label="Footer">
-        {sectionLinks(studyHref, cookingHref).map((link) => (
+        {sectionLinks(studyHref, cookingHref, etchHref).map((link) => (
           <Link key={link.href} href={link.href}>
             {link.label}
           </Link>

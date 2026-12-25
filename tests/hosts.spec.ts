@@ -141,6 +141,28 @@ test("study subdomains serve the hub natively at the root", async ({
 	}
 });
 
+test("main-site nav and footer link Etch paired to the serving domain", async ({
+	request,
+}) => {
+	for (const [host, etchHref] of [
+		["paulpan.net", "https://etch.paulpan.net"],
+		["panpaul.com", "https://etch.panpaul.com"],
+	] as const) {
+		const home = await (
+			await request.get(`${ORIGIN}/`, { headers: { host } })
+		).text();
+		// Nav + footer both carry the Etch tab, paired to this domain.
+		const etchLinks = home.split(`href="${etchHref}"`).length - 1;
+		expect(etchLinks, host).toBeGreaterThanOrEqual(2);
+		expect(home, host).toContain(">Etch<");
+		const other =
+			etchHref === "https://etch.paulpan.net"
+				? "https://etch.panpaul.com"
+				: "https://etch.paulpan.net";
+		expect(home, host).not.toContain(`href="${other}"`);
+	}
+});
+
 test("main hosts 404 study paths, homepage unaffected", async ({
 	request,
 }) => {

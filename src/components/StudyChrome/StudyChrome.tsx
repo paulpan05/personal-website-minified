@@ -484,7 +484,11 @@ export default function SiteChrome({
       ) : study ? (
         <StudyNav parentSite={parentSite} />
       ) : (
-        <SiteNav studyHref={mainSite.studyHref} cookingHref={mainSite.cookingHref} />
+        <SiteNav
+          studyHref={mainSite.studyHref}
+          cookingHref={mainSite.cookingHref}
+          etchHref={mainSite.etchHref}
+        />
       )}
       {children}
       {cooking ? (
@@ -494,7 +498,11 @@ export default function SiteChrome({
       ) : study ? (
         <StudyFooter parentSite={parentSite} />
       ) : (
-        <SiteFooter studyHref={mainSite.studyHref} cookingHref={mainSite.cookingHref} />
+        <SiteFooter
+          studyHref={mainSite.studyHref}
+          cookingHref={mainSite.cookingHref}
+          etchHref={mainSite.etchHref}
+        />
       )}
     </>
   )
