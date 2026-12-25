@@ -22,7 +22,7 @@ export default async function Page() {
   return (
     <StudyGate
       title="Privacy Policy"
-      intro={<p>Effective December 23, 2026.</p>}
+      intro={<p>Effective December 24, 2026.</p>}
       backHref="/"
       backLabel={cooking ? 'Cooking' : surface === 'etch' ? 'Etch' : 'Study'}
       mergePrompt={!cooking}
