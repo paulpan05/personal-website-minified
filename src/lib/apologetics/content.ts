@@ -102,14 +102,7 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
     title: 'Practice lab',
     summary:
       'Objection drills by setting, steelman exercises, timed responses, listening, and capstone simulations.',
-    plannedTopics: [
-      'Objection drills: workplace, campus, family, online',
-      'Steelman-before-you-answer; spot-the-fallacy',
-      'Three-sentence and two-minute responses',
-      'Listening and question-asking without manipulation',
-      'Sharing the gospel itself',
-      'Capstone conversation simulations',
-    ],
+    plannedTopics: [],
   },
 ]
 
