@@ -101,6 +101,36 @@
   margin-top: 0.5rem;
 }
 
+.apologetics-video {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  margin-top: 0.5rem;
+  background-color: $surface2;
+}
+
+.apologetics-chapters {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+
+  li {
+    margin-bottom: 0.25rem;
+  }
+}
+
+.apologetics-chapter {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: $accent;
+  text-align: left;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
 .apologetics-unit-entry {
   border-top: 1px solid $border;
   padding-top: 0.75rem;

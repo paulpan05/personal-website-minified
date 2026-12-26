@@ -81,6 +81,19 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 			"honest-limits",
 			"how-to-say-it",
 		]);
+		// Governing principle: every unit lands an objective verdict
+		// (final honest-limits bullet), tradition-neutral — no
+		// "[Reformed distinctive]" standpoint labels anywhere.
+		const limits = unit.sections.find((s) => s.id === "honest-limits");
+		const verdict = limits?.bullets[limits.bullets.length - 1];
+		expect(verdict?.heading, unit.id).toContain(
+			"Verdict — which side is more likely right",
+		);
+		expect(verdict?.text.toLowerCase(), unit.id).toContain(
+			"what would change",
+		);
+		const unitText = JSON.stringify(unit);
+		expect(unitText, unit.id).not.toContain("[Reformed distinctive]");
 		const ids = [
 			...unit.cards.map((c) => c.id),
 			...unit.quiz.map((q) => q.id),

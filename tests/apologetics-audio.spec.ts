@@ -1,10 +1,11 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import {
-	APOLOGETICS_AUDIO_FILES,
 	APOLOGETICS_AUDIO_MANIFEST,
+	APOLOGETICS_LECTURE_MANIFEST,
 	apologeticsAudioFileUrl,
 	apologeticsAudioFor,
+	apologeticsLectureFor,
 	buildNarrationScript,
 	parseApologeticsAudioKey,
 	speakable,
@@ -41,11 +42,24 @@ test("manifest entries are real units with measured audio", () => {
 	}
 });
 
-test("audio key whitelist: manifest units and two files only", () => {
+test("audio key whitelist: manifest units and allowed files only", () => {
 	for (const entry of APOLOGETICS_AUDIO_MANIFEST) {
-		for (const file of APOLOGETICS_AUDIO_FILES) {
+		for (const file of ["audio.mp3", "transcript.txt"] as const) {
 			const parsed = parseApologeticsAudioKey(entry.unitId, file);
 			expect(parsed?.key).toBe(`apologetics/${entry.unitId}/${file}`);
+		}
+		// Lecture files only where a lecture entry exists.
+		for (const file of [
+			"lecture.mp4",
+			"lecture.vtt",
+			"lecture-transcript.md",
+		] as const) {
+			const parsed = parseApologeticsAudioKey(entry.unitId, file);
+			if (apologeticsLectureFor(entry.unitId)) {
+				expect(parsed?.key).toBe(`apologetics/${entry.unitId}/${file}`);
+			} else {
+				expect(parsed, `${entry.unitId}/${file}`).toBeNull();
+			}
 		}
 		expect(
 			parseApologeticsAudioKey(entry.unitId, "audio.mp3")?.contentType,
@@ -55,11 +69,10 @@ test("audio key whitelist: manifest units and two files only", () => {
 				?.contentType,
 		).toContain("text/plain");
 	}
-	// A real unit without audio has no route.
-	const noAudio = APOLOGETICS_UNITS.find(
-		(u) => !apologeticsAudioFor(u.id),
-	)!;
-	expect(parseApologeticsAudioKey(noAudio.id, "audio.mp3")).toBeNull();
+	// A unit id outside the manifests has no route (all real units
+	// have audio since the 70-unit batch).
+	expect(parseApologeticsAudioKey("not-a-unit", "audio.mp3")).toBeNull();
+	expect(parseApologeticsAudioKey("not-a-unit", "lecture.mp4")).toBeNull();
 	// Traversal and unknown files never match.
 	for (const [unit, file] of [
 		["../secret", "audio.mp3"],
@@ -164,12 +177,9 @@ test("audio route and token are apologetics-host only", async ({
 		const body = (await token.json()) as { exp: number; sig: string };
 		expect(body.sig.length).toBeGreaterThan(10);
 	}
-	const noAudio = APOLOGETICS_UNITS.find(
-		(u) => !apologeticsAudioFor(u.id),
-	)!;
 	const badToken = await request.get(
 		`${ORIGIN}/api/media-token?scope=${encodeURIComponent(
-			`apologetics:${noAudio.id}`,
+			"apologetics:not-a-unit",
 		)}`,
 		{ headers: { host: "apologetics.panpaul.com" } },
 	);
@@ -206,9 +216,90 @@ test("player renders only for manifest units, no download affordance", async ({
 	expect(overflow.playerRight).toBeLessThanOrEqual(1);
 	expect(overflow.playerLeft).toBeLessThanOrEqual(1);
 
-	const noAudio = APOLOGETICS_UNITS.find(
-		(u) => !apologeticsAudioFor(u.id),
+	// A unit without a lecture shows audio only, no video/toggle.
+	const noLecture = APOLOGETICS_UNITS.find(
+		(u) => apologeticsAudioFor(u.id) && !apologeticsLectureFor(u.id),
 	)!;
-	await page.goto(`/apologetics/${noAudio.id}`);
+	await page.goto(`/apologetics/${noLecture.id}`);
+	await expect(page.locator("audio.apologetics-audio")).toHaveCount(1);
+	await expect(page.locator("video.apologetics-video")).toHaveCount(0);
+});
+
+test("lecture manifest entries are real units with measured media", () => {
+	expect(APOLOGETICS_LECTURE_MANIFEST.length).toBeGreaterThan(0);
+	const ids = APOLOGETICS_LECTURE_MANIFEST.map((e) => e.unitId);
+	expect(new Set(ids).size).toBe(ids.length);
+	for (const entry of APOLOGETICS_LECTURE_MANIFEST) {
+		expect(
+			APOLOGETICS_UNITS.some((u) => u.id === entry.unitId),
+			entry.unitId,
+		).toBe(true);
+		// Lecture units keep the audio-only option.
+		expect(apologeticsAudioFor(entry.unitId), entry.unitId).toBeTruthy();
+		expect(entry.durationSec, entry.unitId).toBeGreaterThan(0);
+		expect(entry.bytes, entry.unitId).toBeGreaterThan(1_000_000);
+		expect(entry.slides, entry.unitId).toBeGreaterThan(0);
+		expect(entry.words, entry.unitId).toBeGreaterThan(0);
+		const wpm = entry.words / (entry.durationSec / 60);
+		expect(wpm, entry.unitId).toBeGreaterThan(100);
+		expect(wpm, entry.unitId).toBeLessThan(170);
+		// Chapters: one per slide, ordered, inside the duration.
+		expect(entry.chapters.length, entry.unitId).toBe(entry.slides);
+		let prev = -1;
+		for (const chapter of entry.chapters) {
+			expect(chapter.title.length).toBeGreaterThan(0);
+			expect(chapter.startSec).toBeGreaterThan(prev);
+			expect(chapter.startSec).toBeLessThan(entry.durationSec);
+			prev = chapter.startSec;
+		}
+		expect(
+			parseApologeticsAudioKey(entry.unitId, "lecture.mp4")?.contentType,
+		).toBe("video/mp4");
+		expect(
+			parseApologeticsAudioKey(entry.unitId, "lecture.vtt")?.contentType,
+		).toContain("text/vtt");
+		expect(
+			parseApologeticsAudioKey(entry.unitId, "lecture-transcript.md")
+				?.contentType,
+		).toContain("text/markdown");
+	}
+});
+
+test("lecture player: video default, captions, audio-only toggle", async ({
+	page,
+}) => {
+	const lecture = APOLOGETICS_LECTURE_MANIFEST[0];
+	const src = readFileSync(
+		"src/components/Apologetics/AudioPlayer.tsx",
+		"utf8",
+	);
+	expect(src).toContain("lecture.mp4");
+	expect(src).toContain("lecture.vtt");
+	expect(src).toContain("disablePictureInPicture");
+
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(`/apologetics/${lecture.unitId}`);
+	const video = page.locator("video.apologetics-video");
+	await expect(video).toHaveCount(1);
 	await expect(page.locator("audio.apologetics-audio")).toHaveCount(0);
+	await expect(page.getByRole("link", { name: "Transcript" })).toBeVisible();
+	// Clipping: no document overflow, video inside the viewport.
+	const overflow = await page.evaluate(() => {
+		const el = document.querySelector("video.apologetics-video");
+		const rect = el?.getBoundingClientRect();
+		return {
+			doc: document.documentElement.scrollWidth - window.innerWidth,
+			right: rect ? rect.right - window.innerWidth : 999,
+			left: rect ? -rect.left : 999,
+		};
+	});
+	expect(overflow.doc).toBeLessThanOrEqual(1);
+	expect(overflow.right).toBeLessThanOrEqual(1);
+	expect(overflow.left).toBeLessThanOrEqual(1);
+	// Audio-only toggle swaps in the audio player, and back.
+	await page.getByRole("button", { name: "Audio only" }).click();
+	await expect(page.locator("audio.apologetics-audio")).toHaveCount(1);
+	await expect(page.locator("video.apologetics-video")).toHaveCount(0);
+	await page.getByRole("button", { name: "Slides + narration" }).click();
+	await expect(page.locator("video.apologetics-video")).toHaveCount(1);
 });

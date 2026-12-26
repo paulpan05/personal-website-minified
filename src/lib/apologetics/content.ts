@@ -168,7 +168,7 @@ const resurrection: ApologeticsUnit = {
         },
         {
           heading: 'Approaches, taught comparatively',
-          text: 'Christians argue this differently, and no single method is “the” Christian method. Evidential/minimal-facts starts from data skeptics grant; cumulative-case/Bayesian weighs priors plus total evidence; classical argues God first so miracle becomes intelligible; presuppositional starts from worldview starting points (taught here as a label in the taxonomy — this unit makes no detailed claims for it without a verified primary source). Reformed distinctives, where they appear, are labeled as such.',
+          text: 'Christians argue this differently, and no single method is “the” Christian method. Evidential/minimal-facts starts from data skeptics grant; cumulative-case/Bayesian weighs priors plus total evidence; classical argues God first so miracle becomes intelligible; presuppositional starts from worldview starting points (taught here as a label in the taxonomy — this unit makes no detailed claims for it without a verified primary source). No tradition, Reformed included, is the standpoint: each approach is attributed to its proponents and weighed by the same evidence standard.',
           claimIds: ['C05'],
           status: 'framing',
           sourceRefs: [
@@ -838,7 +838,7 @@ const resurrection: ApologeticsUnit = {
           ],
         },
         {
-          text: 'At its strongest, historical argument yields probability and best-explanation judgments conditional on priors about God and miracle. It does not yield mathematical certainty, compel assent from every rational person, or replace faith, Scripture, or the work of the Spirit. A Reformed framing of that limit may be labeled as such; it must not be smuggled in as neutral history.',
+          text: 'At its strongest, historical argument yields probability and best-explanation judgments conditional on priors about God and miracle. It does not yield mathematical certainty, compel assent from every rational person, or replace faith, Scripture, or the work of the Spirit. Any tradition’s framing of that limit must be attributed as such; none may be smuggled in as neutral history.',
           claimIds: ['C69'],
           status: 'majority',
           sourceRefs: [
@@ -861,6 +861,18 @@ const resurrection: ApologeticsUnit = {
           claimIds: ['C71'],
           status: 'framing',
           sourceRefs: [{ sourceId: 'bsb', locator: '1 Peter 3:15–16' }],
+        },
+        {
+          heading: 'Verdict — which side is more likely right',
+          text: 'Verdict: conditional on God and miracle being antecedently possible at a non-negligible level, the weight moderately favours bodily resurrection over the combination rival as the best explanation; under a near-zero naturalist prior the combination wins by prior rather than by data, so across priors the question is explicitly prior-sensitive and no percentage is honest. Evidence quality/independence: the received tradition in 1 Corinthians 15 is early, appearance experiences and Paul the persecutor turned apostle are granted across the spectrum, and the empty tomb is majority only inside Habermas’s author-coded survey — while stream independence is argued not automatic, Gospel details differ without harmonisation, and there is no neutral contemporary archive. Explanatory scope/power: resurrection gives one cause for tomb, appearances, early proclamation and the specific belief-shape of a crucified Messiah raised ahead of all; the combination explains each piece with a known mechanism. Ad-hocness: the combination must conjoin grief visions, Scripture rereading, social reinforcement, an unknown or removed body and detail development, each tuned to the gap it fills; resurrection pays instead in metaphysical commitment. Prior sensitivity: decisive — Hume’s bar, Earman’s critique of its form, and Allison’s modest-results warning all show the same data rationally weighted differently. What would change it: identification of Jesus’ body or tomb, an early source showing vision-only origin or fraud, or independent contemporary corroboration of appearances.',
+          claimIds: ['C03', 'C39', 'C41', 'C46', 'C56', 'C57', 'C69'],
+          status: 'contested',
+          sourceRefs: [
+            { sourceId: 'allison-resurrection-2021', locator: 'chs. 17–18' },
+            { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 18 “Easter and History”' },
+            { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 4 “The Resurrection of Jesus: What We Cannot Know”' },
+            { sourceId: 'ludemann-resurrection-christ', locator: 'ch. 4 “The Faith of the Early Christians in Jesus’ Resurrection — Origin and History of a Self-Deception”' },
+          ],
         },
       ],
     },
@@ -1261,7 +1273,7 @@ const resurrection: ApologeticsUnit = {
       limits: '“I don’t know exactly what that reunion will be like, and I won’t pretend grief should feel smaller because of it. Doubt and tears are not failures here.”',
       tone: '“Would it help if I prayed with you, or would you rather I just sit here? I can also help with meals or errands this week, and we can talk more whenever you want.”',
     }),
-    makeRubric('prompt-capstone', ['allison-resurrection-2021', 'wright-resurrection-son-of-god', 'licona-resurrection-historiographical'], {
+    makeRubric('prompt-capstone', ['allison-resurrection-2021', 'wright-resurrection-son-of-god', 'licona-resurrection-historiographical', 'ehrman-how-jesus-became-god'], {
       steelman: 'Presents combination rival at full strength without caricature.',
       concession: 'Concedes each component explains something real.',
       answer: 'Presents resurrection explanation and explicit comparison criteria.',
@@ -1272,7 +1284,7 @@ const resurrection: ApologeticsUnit = {
       nextStep: 'Asks what evidence or prior would change the conclusion.',
     }, {
       steelman: '“Your combination is the serious rival: grief visions for some appearances, Scripture rereading for meaning, social reinforcement for persistence, an unknown or removed body or tomb legend for the tomb, and development for details. Each piece explains something.”',
-      answer: '“The resurrection explanation claims one cause for tomb, appearances, early proclamation, and the specific belief-shape — a crucified Messiah raised ahead of all and worshipped as Lord. Compare scope, power, plausibility, and ad-hocness. The combination multiplies independent pieces; resurrection multiplies metaphysical commitment. Which cost is higher depends partly on prior views about God.”',
+      answer: '“The resurrection explanation claims one cause for tomb, appearances, early proclamation, and the specific belief-shape — a crucified Messiah raised ahead of all and worshipped as Lord. Compare scope, power, plausibility, and ad-hocness. The combination multiplies independent pieces; resurrection multiplies metaphysical commitment. Which cost is higher depends partly on prior views about God. My verdict: with a non-negligible prior for God acting, resurrection is moderately favoured on scope and ad-hocness; with a near-zero naturalist prior, your combination wins by prior, and I would rather name that than fake a percentage.”',
       limits: '“I won’t give a percentage probability as if it were measured. My conclusion is a best-explanation judgment conditional on priors, and Allison shows why honest people can weigh it differently.”',
       tone: '“Which piece of your combination carries most weight for you, and what would change your mind?”',
     }),
