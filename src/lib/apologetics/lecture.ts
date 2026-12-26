@@ -1938,6 +1938,12 @@ export function speakable(text: string): string {
     .replace(/\bMr\./g, 'Mister')
     .replace(/\bMrs\./g, 'Missus')
     .replace(/\bSt\./g, 'Saint')
+  // Exponents: "10^n", "10^120" speak as powers, never a caret.
+  s = s.replace(
+    /\b(\d+)\^(\d+|[a-zA-Z])\b/g,
+    (_m, base, exp) =>
+      `${numberToWords(+base)} to the ${/^\d+$/.test(exp) ? numberToWords(+exp) : exp}`,
+  )
   // Ordinals, decimals, percents, numeric ranges, plain integers.
   s = s.replace(/\b(\d+)(?:st|nd|rd|th)\b/g, (_m, n) =>
     ordinalToWords(+n),

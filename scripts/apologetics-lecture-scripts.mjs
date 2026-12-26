@@ -623,13 +623,22 @@ function buildLectureSpec(unit) {
       ]),
       items: [],
       source: ensureFooter(footer(group, unit.title), unit, 'Connections'),
-      narration: group
-        .flatMap((c) => [
-          asSentence(`${clean(c.from)} to ${clean(c.to)}`),
-          asSentence(c.relation),
-          asSentence(c.alternative),
-        ])
-        .join(' '),
+      narration: (() => {
+        let narration = group
+          .flatMap((c) => [
+            asSentence(`${clean(c.from)} to ${clean(c.to)}`),
+            asSentence(c.relation),
+            asSentence(c.alternative),
+          ])
+          .join(' ')
+        // A short connections group can fall under the narration
+        // band; frame it with unit context (existing text, no new
+        // claim), mirroring the objection-finder fix below.
+        if (wordCount(narration) < 40) {
+          narration = `${asSentence(`Connections and alternatives for ${unit.title}`)} ${narration}`
+        }
+        return narration
+      })(),
     })
   })
 
