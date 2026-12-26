@@ -109,7 +109,9 @@ account.
 Typed data in `src/lib/apologetics/` (argument sections, not
 `StudyUnit`s: no plans/hours/lectures; cards/quiz/prompts/rubrics
 reuse Study types). Vetted sources only: Scripture (BSB, cited
-book/chapter/verse, paraphrased — never quoted from memory),
+book/chapter/verse; prose paraphrases — never quoted from memory —
+while the citation itself expands inline to the verbatim text, see
+below),
 primary historical texts, peer-reviewed scholarship, canonical
 academic books at chapter level. Trade and popular books are
 labeled kinds in `src/lib/study/sources.ts` and a popular source is
@@ -122,6 +124,32 @@ counter-theories are steelmanned at full strength; honest limits
 and scholarly disagreement stay visible (e.g. empty tomb is
 majority-in-Habermas's-survey, not consensus — the survey's
 population and coding limits travel with the claim).
+
+### BSB Scripture inline expand
+
+Every BSB citation on the unit page (bullets, connections, revealed
+cards, quiz explanations) is a tap-to-expand button showing the
+verbatim Berean Standard Bible text. The BSB was dedicated to the
+public domain on April 30, 2023 (terms:
+https://berean.bible/terms.htm — attribution appreciated, not
+required; verbatim text may bear the Berean name); each expansion
+carries the source file's attribution wording plus a terms link.
+Only cited verses ship: `scripts/generate-bsb-verses.mjs`
+(`npm run bsb`) downloads https://bereanbible.com/bsb.txt once,
+parses every cited locator (ranges, comma lists, cross-chapter,
+whole chapters/books, `;` continuations, `Psalms`->`Psalm`,
+annotations stripped), fails on any unresolved locator, and writes
+the deduped verses + locator map to the generated
+`src/lib/apologetics/bsb-verses.ts` with retrieval date and source
+SHA-256 in its header/meta. The data is a lazy-loaded chunk fetched
+on first expand, never in the initial bundle; long expansions
+render capped with a show-all control. Verses the BSB omits (empty
+rows in the source) render as an explicit "omitted in BSB" note —
+never substituted from another translation — and a failed load
+degrades to a reference-only note. `npm run citations` and
+`tests/apologetics.spec.ts` gate that every cited locator resolves
+in the generated data, so adding a Scripture citation means
+rerunning `npm run bsb`.
 
 Warning: apologetics (and Etch) registry entries in
 `src/lib/study/sources.ts` are hand-appended; rerunning

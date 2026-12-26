@@ -268,7 +268,12 @@ Workers via OpenNext. Canonical origin:
   are typed data in `src/lib/apologetics/` with per-item citations
   (Scripture BSB by book/chapter/verse, primary texts and academic
   books by chapter; trade/popular kinds labeled, popular never sole
-  support) and coverage-derived assessment. Shared auth serves on
+  support) and coverage-derived assessment. BSB citations expand
+  inline to the verbatim public-domain text (cited verses only,
+  generated `src/lib/apologetics/bsb-verses.ts` via `npm run bsb`,
+  lazy-loaded chunk; `npm run citations` gates locator coverage —
+  rerun the generator after adding a Scripture citation). Shared
+  auth serves on
   apologetics hosts; Google SSO uses its own Google Cloud project
   per surface (`APOLOGETICS_GOOGLE_*` — client ID plain var in
   `wrangler.jsonc`, secret dashboard-only; project

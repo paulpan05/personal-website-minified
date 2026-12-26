@@ -8,7 +8,7 @@ import {
   useState,
   type ReactNode,
 } from 'react'
-import { CitationLine } from '@/components/Study/CitationLine'
+import { ApologeticsCitationLine } from '@/components/Apologetics/ScriptureCitation'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
 import {
   RubricAttemptView,
@@ -511,7 +511,7 @@ export function ApologeticsUnitPage({
                 )}
                 <p>
                   {bullet.text}
-                  <CitationLine item={bullet} />
+                  <ApologeticsCitationLine item={bullet} />
                 </p>
               </li>
             ))}
@@ -537,7 +537,7 @@ export function ApologeticsUnitPage({
                 <p>
                   <strong>{c.from}</strong> → <strong>{c.to}</strong>:{' '}
                   {c.relation} <em>Alternative:</em> {c.alternative}
-                  <CitationLine item={c} />
+                  <ApologeticsCitationLine item={c} />
                 </p>
               </li>
             ))}
@@ -702,7 +702,7 @@ function SrsSession({
         <>
           <p>
             {card.back}
-            <CitationLine item={card} />
+            <ApologeticsCitationLine item={card} />
           </p>
           <p className="apologetics-actions">
             <button
@@ -1188,7 +1188,7 @@ export function ApologeticsQuiz({
               <p className="apologetics-explanation" role="status">
                 {picked === item.correct ? 'Correct. ' : 'Not quite. '}
                 {item.explanation}
-                <CitationLine item={item} />
+                <ApologeticsCitationLine item={item} />
               </p>
               <p>
                 <button
