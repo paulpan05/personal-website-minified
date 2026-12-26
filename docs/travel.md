@@ -83,16 +83,72 @@ to the Access login. Zero Trust Free plan, $0 (1 of 50 seats).
 
 D1 `travel_*` tables, migrations `0013` (identity, knowledge,
 source packs) + `0014` (destinations, places, prep items;
-knowledge gains `destination_id`; trip tables dropped).
+knowledge gains `destination_id`; trip tables dropped) +
+`0015` (origin/rationale + objective registry).
 Destination registry (`src/lib/travel/destinations.ts`) and
 source packs (`src/lib/travel/source-packs.ts`) mirror the
-migration seed for dev; tests keep ids in sync. Destination
-seed is generic prep structure from the owner's actual context
+migration seed for dev; tests keep ids in sync. Factual fields carry provenance + checked date + recheck
+flag, gaps are explicit research TODOs, nothing invented.
+
+## Selection criteria (objective registry)
+
+Owner correction Dec 26, 2026: "you hard steered to only the
+cities I prompted you on, it should be objective." The first
+9 destinations were prompt-seeded from owner context
 (remote-work candidates Hong Kong/Lisbon/Mérida/Astana, China
-specimen Guangzhou, Japan/Korea wishlist, Los Angeles/New York
-visited) — factual fields carry provenance + checked date +
-recheck flag, gaps are explicit research TODOs, nothing
-invented. Knowledge entries link to a destination (JFK food →
+specimen Guangzhou, Tokyo/Seoul, Los Angeles/New York) and are
+retained, labeled **owner-interest** (`origin` column + UI tag
++ filter) — they are not the objective set. Migration `0015`
+adds the **objective registry**: criteria first, cities derived
+from criteria. Criteria (also in-app, `SELECTION_CRITERIA` in
+`src/lib/travel/destinations.ts`):
+
+1. **Geographic coverage** — every inhabited continent and its
+   major regions represented at least once; no region silently
+   omitted (exclusions documented below).
+2. **Source-ecosystem diversity** — places where Google/
+   standard search/social are NOT the ecosystem deliberately
+   included: China (Amap/Baidu/Dianping/Xiaohongshu), Korea
+   (Naver/Kakao), Japan (Tabelog), Russia/CIS (Yandex/2GIS),
+   plus local super-app ecosystems (Grab/Gojek/GCash/M-Pesa/
+   UPI).
+3. **Prep-complexity diversity** — spread across visa
+   difficulty, payment systems, connectivity restrictions,
+   language/script families, transit models.
+4. **Global significance / visitor volume** — major world
+   cities anchor each region.
+5. **Safety / accessibility spread** — low-friction to flagged;
+   flagged entries (Moscow: sanctions/entry legality;
+   Jerusalem: volatile security) say so in their rationale,
+   never silently dropped or silently recommended.
+6. **Climate / season diversity** — tropical, desert,
+   Mediterranean, continental, subpolar, high-altitude,
+   monsoon, southern-hemisphere seasons.
+
+Objective additions by region (derived count in UI, never
+hardcoded in copy logic):
+
+- Africa: Cairo, Cape Town, Marrakech, Nairobi
+- Central Asia: Tashkent
+- East Asia: Beijing, Shanghai, Taipei
+- Europe: Amsterdam, Athens, Barcelona, Berlin, Istanbul, London, Moscow, Paris, Prague, Reykjavik, Rome
+- Middle East: Dubai, Jerusalem
+- North America: Mexico City, Toronto
+- Oceania: Auckland, Sydney
+- South America: Bogotá, Buenos Aires, Lima, Santiago
+- South Asia: Delhi, Kathmandu
+- Southeast Asia: Bali, Bangkok, Hanoi, Kuala Lumpur, Manila, Singapore
+
+Deliberately excluded: Antarctica (no permanent population /
+independent prep ecosystem); active war zones (e.g. Kyiv,
+Gaza, Khartoum at time of writing — revisit when travel is
+reasonably possible); small island states beyond the maritime
+anchors (deferred, add by criteria not prompt). New objective
+destinations are wishlist skeletons: rationale stating which
+criteria they satisfy, research TODOs, prep checklist from the
+country pack, coords + datum. Per-country source packs added
+for every new country (structure only, sources explicitly
+unverified until researched in the local language). Knowledge entries link to a destination (JFK food →
 New York) or stay general. No payment/passport/loyalty storage,
 ever; no personal trip data in the portal at all.
 
@@ -153,3 +209,7 @@ apologetics, workers.dev/preview): 404. Other surfaces' routes
 7. Destination-first pivot (Dec 26, 2026): migration `0014`
    applied to prod D1, knowledge rehomed to destinations,
    signed-out 302 + isolation re-verified.
+8. Objective registry (Dec 26, 2026): migration `0015` applied
+   to prod D1 before merge (old code ignores new columns/rows
+   safely), origin tags + methodology live, signed-out 302 +
+   isolation re-verified.

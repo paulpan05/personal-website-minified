@@ -32,7 +32,7 @@ function dbFailure<T>(error: unknown): DataResult<T> {
   const message = error instanceof Error ? error.message : ''
   if (/no such table|no such column/i.test(message)) {
     return unavailable(
-      'travel unavailable: tables missing (apply migration 0014)',
+      'travel unavailable: tables missing (apply migrations 0014 + 0015)',
     )
   }
   console.error('[travel] database error', message)
@@ -55,6 +55,8 @@ interface DestinationRow {
   country_code: string
   region: string
   status: string
+  origin: string
+  rationale: string
   pack_id: string
   lat: number | null
   lng: number | null
@@ -78,7 +80,7 @@ interface DestinationRow {
 }
 
 const DESTINATION_COLUMNS = `id, name, local_name, country, country_code,
-  region, status, pack_id, lat, lng, datum, languages, summary, why_go,
+  region, status, origin, rationale, pack_id, lat, lng, datum, languages, summary, why_go,
   best_season, entry_visa, money_payment, connectivity, getting_around,
   stay_areas, safety, budget_notes, phrases, research_todos, source,
   checked_on, recheck`
@@ -91,6 +93,8 @@ const rowToDestination = (r: DestinationRow): Destination => ({
   countryCode: r.country_code,
   region: r.region,
   status: r.status as Destination['status'],
+  origin: (r.origin || 'owner-interest') as Destination['origin'],
+  rationale: r.rationale || '',
   packId: r.pack_id,
   lat: r.lat,
   lng: r.lng,

@@ -324,8 +324,12 @@ Workers via OpenNext. Canonical origin:
   destinations/places/prep); destination registry
   `src/lib/travel/destinations.ts` + packs
   `src/lib/travel/source-packs.ts` mirror the migration seed,
-  ids test-synced. Country source packs (US, China, Japan,
-  Korea, HK, Portugal, Mexico, Kazakhstan) + map provider
+  ids test-synced. Destination selection is criteria-first
+  (docs/travel.md "Selection criteria"): prompt-seeded entries
+  labeled `owner-interest`, the rest derived as the
+  `objective-registry` — never present prompt history as the
+  set. Country source packs (one per registry country) + map
+  provider
   abstraction + WGS-84/GCJ-02/BD-09 datum conversion in
   `src/lib/travel/`; local-language research via cloud browser,
   owner logs in himself if auth blocks; no paid keys. Full
