@@ -17,6 +17,7 @@ import {
   isCookingHost,
   isEtchHost,
   isStudyHost,
+  isTravelHost,
   isWritingHost,
   mainSiteForHost,
   parentSiteForHost,
@@ -60,6 +61,19 @@ const PERSONAL_METADATA: Metadata = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const host = (await headers()).get('host') ?? ''
+  if (isTravelHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: `https://${bare}/` },
+      title: 'Travel',
+      description: 'Private travel portal.',
+      robots: { index: false, follow: false },
+      openGraph: { title: 'Travel', type: 'website' },
+      twitter: { card: 'summary', title: 'Travel' },
+      icons: PERSONAL_METADATA.icons,
+    }
+  }
   if (isCookingHost(host)) {
     const bare = host.split(':')[0]
     return {
@@ -185,6 +199,7 @@ export default async function RootLayout({
           writingHomeHref={writingHomeHref(host)}
           apologeticsHost={isApologeticsHost(host)}
           apologeticsHomeHref={apologeticsHomeHref(host)}
+          travelHost={isTravelHost(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
         >

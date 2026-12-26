@@ -20,6 +20,10 @@ export const APOLOGETICS_HOSTS = [
 	"apologetics.paulpan.net",
 	"apologetics.panpaul.com",
 ] as const;
+export const TRAVEL_HOSTS = [
+	"travel.paulpan.net",
+	"travel.panpaul.com",
+] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 export const CANONICAL_STUDY_ORIGIN = "https://study.paulpan.net";
 export const CANONICAL_COOKING_ORIGIN = "https://cooking.paulpan.net";
@@ -27,6 +31,7 @@ export const CANONICAL_ETCH_ORIGIN = "https://etch.paulpan.net";
 export const CANONICAL_WRITING_ORIGIN = "https://writing.paulpan.net";
 export const CANONICAL_APOLOGETICS_ORIGIN =
 	"https://apologetics.paulpan.net";
+export const CANONICAL_TRAVEL_ORIGIN = "https://travel.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -114,7 +119,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "cooking.panpaul.com" ||
 		h === "etch.panpaul.com" ||
 		h === "writing.panpaul.com" ||
-		h === "apologetics.panpaul.com"
+		h === "apologetics.panpaul.com" ||
+		h === "travel.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -145,6 +151,10 @@ export function isWritingHost(host: string): boolean {
 
 export function isApologeticsHost(host: string): boolean {
 	return (APOLOGETICS_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isTravelHost(host: string): boolean {
+	return (TRAVEL_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export interface ParentSite {
@@ -323,4 +333,20 @@ export const APOLOGETICS_PREVIEW_HOME_ROUTE = "/apologetics";
  */
 export function apologeticsHomeHref(host: string): string {
 	return isApologeticsHost(host) ? "/" : APOLOGETICS_PREVIEW_HOME_ROUTE;
+}
+
+/**
+ * Hosts allowed to serve the Travel portal: the travel subdomains
+ * plus localhost for local development ONLY. Unlike the public
+ * surfaces, Workers preview / workers.dev hosts deliberately do
+ * NOT serve travel: previews share the production D1, and trip
+ * data must never be reachable from a preview URL. Travel is also
+ * deliberately absent from the main-site nav/footer (owner
+ * decision Dec 25, 2026 — private portal; see docs/travel.md) and
+ * is NOT an auth serving host (no Better Auth surface; identity
+ * comes from the provider abstraction in src/lib/travel/auth.ts).
+ */
+export function isTravelServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isTravelHost(h) || h === "localhost" || h === "127.0.0.1";
 }

@@ -6,6 +6,7 @@ import {
   isCookingServingHost,
   isEtchServingHost,
   isStudyServingHost,
+  isTravelServingHost,
   isWritingHost,
   isWritingServingHost,
 } from './hosts'
@@ -93,4 +94,14 @@ export async function assertAuthHost(): Promise<void> {
 /** 404 response for /api/auth except on auth serving hosts. */
 export function authApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isAuthServingHost)
+}
+
+/** 404 Travel pages except on travel hosts (+ localhost dev). */
+export async function assertTravelHost(): Promise<void> {
+  if (!isTravelServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for Travel APIs except on travel hosts, else null. */
+export function travelApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isTravelServingHost)
 }

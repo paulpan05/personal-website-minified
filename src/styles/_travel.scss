@@ -1,0 +1,182 @@
+@use 'tokens' as *;
+
+// Travel portal (travel subdomains, owner-only): same design
+// system — flat bordered cards, pill controls, tokens only.
+// Mobile-first for airport use: one column, ≥44px tap targets,
+// nothing overflows 360px, long strings wrap anywhere.
+.travel-main {
+  padding: $section-gap $gutter 3rem;
+
+  > * {
+    max-width: $column;
+    margin-inline: auto;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    overflow-wrap: anywhere;
+  }
+
+  h2 {
+    margin-top: 2rem;
+    overflow-wrap: anywhere;
+  }
+
+  h3 {
+    margin-top: 0.75rem;
+    overflow-wrap: anywhere;
+  }
+
+  p,
+  li {
+    overflow-wrap: anywhere;
+  }
+
+  a {
+    overflow-wrap: anywhere;
+  }
+}
+
+.travel-eyebrow {
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $amber;
+  margin: 0 0 0.5rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+.travel-meta {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+}
+
+.travel-empty {
+  color: $dim;
+}
+
+.travel-error {
+  color: $red;
+  background-color: $red-bg;
+  border: 1px solid $red;
+  border-radius: $radius-sm;
+  padding: 0.625rem 0.875rem;
+}
+
+.travel-cards,
+.travel-timeline {
+  list-style: none;
+  margin: 1rem auto 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.travel-card {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: 1rem $card-pad;
+  min-width: 0;
+
+  h2,
+  h3 {
+    margin-top: 0.25rem;
+  }
+}
+
+.travel-next {
+  margin-top: 1rem;
+  border: 1px solid $teal;
+  background-color: $teal-bg;
+  border-radius: $radius;
+  padding: 0.875rem $card-pad;
+  font-weight: 700;
+}
+
+.travel-countdown {
+  font-family: $font-meta;
+  font-weight: 600;
+}
+
+.travel-home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.3125rem 1rem;
+    border: 1px solid $border;
+    border-radius: $pill;
+    background-color: $surface;
+    color: $text;
+    font-family: $font-meta;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  a:hover {
+    background-color: $surface2;
+  }
+}
+
+.travel-packing {
+  list-style: none;
+  margin: 0.75rem auto 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.travel-packing-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 44px;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background-color: $surface;
+  padding: 0.5rem 0.875rem;
+  cursor: pointer;
+
+  input[type='checkbox'] {
+    width: 1.375rem;
+    height: 1.375rem;
+    flex: none;
+    accent-color: $accent;
+  }
+
+  span {
+    min-width: 0;
+  }
+
+  .travel-meta {
+    margin-left: auto;
+    text-align: right;
+  }
+}
+
+.travel-packed {
+  color: $dim;
+  text-decoration: line-through;
+}
+
+.travel-sources {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.625rem;
+}
