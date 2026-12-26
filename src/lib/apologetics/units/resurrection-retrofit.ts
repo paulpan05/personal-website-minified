@@ -27,7 +27,7 @@ export const RESURRECTION_CONNECTIONS: ClaimConnection[] = [
     to: 'Early proclamation (C12)',
     relation: 'Received summary with named witnesses anchors proclamation within years, not decades',
     alternative:
-      'Alternative: rapid visionary/social formation produced the summary just as fast — graded contested; earliness constrains legend timelines, it does not by itself choose the cause',
+      'Rapid visionary/social formation produced the summary just as fast — graded contested; earliness constrains legend timelines, it does not by itself choose the cause',
     status: 'contested',
     claimIds: ['C12', 'C15', 'C16', 'C17', 'C18', 'C19'],
     sourceRefs: [R('bsb', '1 Corinthians 15:3–8'), R('wright-resurrection-son-of-god', 'chs. 3–7')],
@@ -37,7 +37,7 @@ export const RESURRECTION_CONNECTIONS: ClaimConnection[] = [
     to: 'Appearances (C39–C43)',
     relation: 'Tomb and appearances jointly point to bodily resurrection rather than either alone',
     alternative:
-      'Alternative: combination theory — theft or relocation plus visions, two independent causes — graded contested; resurrection pays metaphysical cost, combination pays unity cost',
+      'Combination theory — theft or relocation plus visions, two independent causes — graded contested; resurrection pays metaphysical cost, combination pays unity cost',
     status: 'contested',
     claimIds: ['C30', 'C36', 'C39', 'C56', 'C57'],
     sourceRefs: [R('allison-resurrection-2021', 'chs. on tomb and appearances')],
@@ -47,7 +47,7 @@ export const RESURRECTION_CONNECTIONS: ClaimConnection[] = [
     to: 'Tomb tradition earliness (C30–C31)',
     relation: 'Embarrassing witnesses fit memory better than invented triumph',
     alternative:
-      'Alternative: women present by burial role, or reversal motif chosen theologically — graded contested; embarrassment is judged by our guess at theirs',
+      'Women present by burial role, or reversal motif chosen theologically — graded contested; embarrassment is judged by our guess at theirs',
     status: 'contested',
     claimIds: ['C30', 'C31', 'C32', 'C33'],
     sourceRefs: [R('bsb', 'Mark 16:1–8'), R('allison-resurrection-2021', 'chs. on the tomb')],
@@ -57,7 +57,7 @@ export const RESURRECTION_CONNECTIONS: ClaimConnection[] = [
     to: 'James’s conversion (C42)',
     relation: 'Persecutor and skeptical brother both reverse on appearance claims',
     alternative:
-      'Alternative: visionary experience for Paul, family succession and community pressure for James — graded contested; each alternative is a different mechanism, not one explanation',
+      'Visionary experience for Paul, family succession and community pressure for James — graded contested; each alternative is a different mechanism, not one explanation',
     status: 'contested',
     claimIds: ['C41', 'C42'],
     sourceRefs: [R('bsb', 'Galatians 1:13–19; 1 Corinthians 15:7–8')],
@@ -67,7 +67,7 @@ export const RESURRECTION_CONNECTIONS: ClaimConnection[] = [
     to: 'Multiple attestation',
     relation: 'Paul, Mark’s ending tradition, Matthew, Luke, and John report appearances in differing forms',
     alternative:
-      'Alternative: shared tradition, synoptic dependence, and John knowing the Synoptics collapse streams into fewer sources — graded contested; independence must be demonstrated stream by stream, not assumed from book count',
+      'Shared tradition, synoptic dependence, and John knowing the Synoptics collapse streams into fewer sources — graded contested; independence must be demonstrated stream by stream, not assumed from book count',
     status: 'contested',
     claimIds: ['C39', 'C40'],
     sourceRefs: [R('dunn-jesus-remembered', 'chs. on dependence and tradition')],
@@ -77,7 +77,7 @@ export const RESURRECTION_CONNECTIONS: ClaimConnection[] = [
     to: 'Early resurrection belief (C46–C47)',
     relation: 'Assembly day and stated resurrection reason fit belief arising at the start',
     alternative:
-      'Alternative: later Roman or anti-Jewish development chose the day, resurrection reason rationalized after — graded contested; assembly predates Constantine, first-century cause is inferred',
+      'Later Roman or anti-Jewish development chose the day, resurrection reason rationalized after — graded contested; assembly predates Constantine, first-century cause is inferred',
     status: 'contested',
     claimIds: ['C45', 'C46', 'C47'],
     sourceRefs: [R('carson-sabbath-lords-day', 'chs. 8–9 (Bauckham)'), R('justin-first-apology', 'ch. 67 (Sunday assembly)')],
@@ -87,7 +87,7 @@ export const RESURRECTION_CONNECTIONS: ClaimConnection[] = [
     to: 'Shared data for rival hypotheses',
     relation: 'Crucifixion, experiences, and transformed belief are the common explanandum',
     alternative:
-      'Alternative: belief-facts do not discriminate vision from event — graded framing; bedrock starts the comparison, priors and tomb data carry the discrimination',
+      'Belief-facts do not discriminate vision from event — graded framing; bedrock starts the comparison, priors and tomb data carry the discrimination',
     status: 'framing',
     claimIds: ['C58', 'C59', 'C60', 'C61'],
     sourceRefs: [R('licona-resurrection-historiographical', 'chs. 4–5 (bedrock)')],

@@ -127,6 +127,70 @@ export function argumentMapEdges(
   }))
 }
 
+/* ---------------------- Repeated-label gate ----------------------- */
+
+/**
+ * Rendered-label duplication errors (owner-caught Dec 26, 2026:
+ * "Alternative: Alternative: ..." on unit pages). The UI renders
+ * fixed labels before some data values ("Alternative:" before a
+ * connection's alternative, "Question:" before a unit's question,
+ * a bullet's heading above its text), so a value that repeats its
+ * own label reads as a duplicated word. Also flags adjacent
+ * duplicated words in rendered unit text, with a named allowlist
+ * for legitimate cases (Euthyphro "the good good", "anti-steelman
+ * steelman"). Enforced by tests/apologetics.spec.ts, including
+ * known-bad mutations.
+ */
+const DUPLICATED_WORD_ALLOWLIST = [
+  'good good',
+  'steelman steelman',
+  'ii ii', // Aquinas, Summa Theologiae II-II
+]
+
+export function repeatedLabelErrors(
+  units: readonly ApologeticsUnit[],
+): string[] {
+  const errors: string[] = []
+  const checkAdjacent = (unitId: string, where: string, text: string) => {
+    for (const m of text.matchAll(/\b([A-Za-z]{2,})[-\s]+\1\b/gi)) {
+      const pair = `${m[1].toLowerCase()} ${m[1].toLowerCase()}`
+      if (!DUPLICATED_WORD_ALLOWLIST.includes(pair)) {
+        errors.push(`${unitId} ${where}: duplicated word "${pair}"`)
+      }
+    }
+  }
+  for (const unit of units) {
+    if (/^question:/i.test(unit.question.trim())) {
+      errors.push(`${unit.id}: question repeats its rendered label`)
+    }
+    checkAdjacent(unit.id, 'question', unit.question)
+    for (const section of unit.sections) {
+      for (const bullet of section.bullets) {
+        const headingWord = bullet.heading?.trim().split(/[\s—–-]+/)[0]
+        if (
+          headingWord &&
+          new RegExp(`^${headingWord}:`, 'i').test(bullet.text.trim())
+        ) {
+          errors.push(
+            `${unit.id} ${section.id}: bullet text repeats heading label "${headingWord}:"`,
+          )
+        }
+        checkAdjacent(unit.id, section.id, bullet.text)
+      }
+    }
+    for (const c of unit.connections ?? []) {
+      if (/^alternative:/i.test(c.alternative.trim())) {
+        errors.push(
+          `${unit.id}: alternative repeats its rendered label (${c.from} -> ${c.to})`,
+        )
+      }
+      checkAdjacent(unit.id, 'connection alternative', c.alternative)
+      checkAdjacent(unit.id, 'connection relation', c.relation)
+    }
+  }
+  return errors
+}
+
 /* --------------------------- Review queue --------------------------- */
 
 /** Every unit's cards as one cross-unit pool, curriculum order. */

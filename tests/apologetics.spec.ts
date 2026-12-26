@@ -21,6 +21,7 @@ import {
 	filterObjections,
 	objectionIndex,
 	objectionSettings,
+	repeatedLabelErrors,
 } from "../src/lib/apologetics/platform";
 import {
 	buildCardQueue,
@@ -694,6 +695,43 @@ test("argument map edges: derived from connections, empty without", () => {
 	}
 	const bare = { ...UNIT, connections: undefined };
 	expect(argumentMapEdges(bare)).toEqual([]);
+});
+
+test("repeated labels: no label+value duplication, gate fails on known-bad", () => {
+	// Owner-caught Dec 26, 2026: "Alternative: Alternative: ..." —
+	// the UI renders the label, so data values must not repeat it.
+	expect(repeatedLabelErrors(APOLOGETICS_UNITS)).toEqual([]);
+	const badAlternative = {
+		...UNIT,
+		connections: (UNIT.connections ?? []).map((c, i) =>
+			i === 0 ? { ...c, alternative: `Alternative: ${c.alternative}` } : c,
+		),
+	};
+	expect(repeatedLabelErrors([badAlternative]).length).toBeGreaterThan(0);
+	const badQuestion = { ...UNIT, question: `Question: ${UNIT.question}` };
+	expect(repeatedLabelErrors([badQuestion]).length).toBeGreaterThan(0);
+	const badBullet = {
+		...UNIT,
+		sections: UNIT.sections.map((s, i) =>
+			i === 0
+				? {
+						...s,
+						bullets: s.bullets.map((b, j) =>
+							j === 0
+								? {
+										...b,
+										heading: "Verdict — which side is more likely right",
+										text: `Verdict: ${b.text}`,
+									}
+								: b,
+						),
+					}
+				: s,
+		),
+	};
+	expect(repeatedLabelErrors([badBullet]).length).toBeGreaterThan(0);
+	const badDup = { ...UNIT, question: "Is the the claim true?" };
+	expect(repeatedLabelErrors([badDup]).length).toBeGreaterThan(0);
 });
 
 test("SRS: SM-2 progression preserved, cross-unit queue + daily cap", () => {
