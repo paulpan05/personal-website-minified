@@ -18,9 +18,9 @@ export const BSB_META = {
   retrieved: "2026-12-26",
   sourceSha256: "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
   attribution: "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.",
-  citedRefs: 833,
-  uniqueLocators: 434,
-  uniqueVerses: 5155,
+  citedRefs: 841,
+  uniqueLocators: 440,
+  uniqueVerses: 5180,
   omittedVerses: 3,
 } as const
 
@@ -3511,6 +3511,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Matthew 27:10": "and they gave them for the potter’s field, as the Lord had commanded me.”",
  "Matthew 27:45": "From the sixth hour until the ninth hour darkness came over all the land.",
  "Matthew 27:46": "About the ninth hour Jesus cried out in a loud voice, “Eli, Eli, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?”",
+ "Matthew 27:52": "The tombs broke open, and the bodies of many saints who had fallen asleep were raised.",
+ "Matthew 27:53": "After Jesus’ resurrection, when they had come out of the tombs, they entered the holy city and appeared to many people.",
  "Matthew 27:57": "When it was evening, there came a rich man from Arimathea named Joseph, who himself was a disciple of Jesus.",
  "Matthew 27:58": "He went to Pilate to ask for the body of Jesus, and Pilate ordered that it be given to him.",
  "Matthew 27:59": "So Joseph took the body, wrapped it in a clean linen cloth,",
@@ -3547,7 +3549,21 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 2:26": "During the high priesthood of Abiathar, he entered the house of God and ate the consecrated bread, which was lawful only for the priests. And he gave some to his companions as well.”",
  "Mark 2:28": "Therefore, the Son of Man is Lord even of the Sabbath.”",
  "Mark 3:21": "When His family heard about this, they went out to take custody of Him, saying, “He is out of His mind.”",
+ "Mark 5:1": "On the other side of the sea, they arrived in the region of the Gerasenes.",
+ "Mark 5:2": "As soon as Jesus got out of the boat, He was met by a man with an unclean spirit, who was coming from the tombs.",
+ "Mark 5:3": "This man had been living in the tombs and could no longer be restrained, even with chains.",
+ "Mark 5:4": "Though he was often bound with chains and shackles, he had broken the chains and shattered the shackles. Now there was no one with the strength to subdue him.",
+ "Mark 5:5": "Night and day in the tombs and in the mountains he kept crying out and cutting himself with stones.",
+ "Mark 5:6": "When the man saw Jesus from a distance, he ran and fell on his knees before Him.",
+ "Mark 5:7": "And he shouted in a loud voice, “What do You want with me, Jesus, Son of the Most High God? I beg You before God not to torture me!”",
+ "Mark 5:8": "For Jesus had already declared, “Come out of this man, you unclean spirit!”",
+ "Mark 5:9": "“What is your name?” Jesus asked. “My name is Legion,” he replied, “for we are many.”",
+ "Mark 5:10": "And he begged Jesus repeatedly not to send them out of that region.",
+ "Mark 5:11": "There on the nearby hillside a large herd of pigs was feeding.",
+ "Mark 5:12": "So the demons begged Jesus, “Send us to the pigs, so that we may enter them.”",
+ "Mark 5:13": "He gave them permission, and the unclean spirits came out and went into the pigs, and the herd of about two thousand rushed down the steep bank into the sea and drowned in the water.",
  "Mark 6:3": "Isn’t this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren’t His sisters here with us as well?” And they took offense at Him.",
+ "Mark 7:31": "Then Jesus left the region of Tyre and went through Sidon to the Sea of Galilee and into the region of the Decapolis.",
  "Mark 9:14": "When they returned to the other disciples, they saw a large crowd around them, and scribes arguing with them.",
  "Mark 9:15": "As soon as all the people saw Jesus, they were filled with awe and ran to greet Him.",
  "Mark 9:16": "“What are you disputing with them?” He asked.",
@@ -4539,6 +4555,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "1 Corinthians 7:38": "So then, he who marries the virgin does well, but he who does not marry her does even better.",
  "1 Corinthians 7:39": "A wife is bound to her husband as long as he lives. But if her husband dies, she is free to marry anyone she wishes, as long as he belongs to the Lord.",
  "1 Corinthians 7:40": "In my judgment, however, she is happier if she remains as she is. And I think that I too have the Spirit of God.",
+ "1 Corinthians 8:6": "yet for us there is but one God, the Father, from whom all things came and for whom we exist. And there is but one Lord, Jesus Christ, through whom all things came and through whom we exist.",
  "1 Corinthians 9:1": "Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are you yourselves not my workmanship in the Lord?",
  "1 Corinthians 9:5": "Have we no right to take along a believing wife, as do the other apostles and the Lord’s brothers and Cephas?",
  "1 Corinthians 11:1": "You are to imitate me, just as I imitate Christ.",
@@ -4782,6 +4799,9 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Galatians 3:28": "There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus.",
  "Galatians 3:29": "And if you belong to Christ, then you are Abraham’s seed and heirs according to the promise.",
  "Galatians 4:4": "But when the time had fully come, God sent His Son, born of a woman, born under the law,",
+ "Galatians 4:9": "But now that you know God, or rather are known by God, how is it that you are turning back to those weak and worthless principles? Do you wish to be enslaved by them all over again?",
+ "Galatians 4:10": "You are observing special days and months and seasons and years!",
+ "Galatians 4:11": "I fear for you, that my efforts for you may have been in vain.",
  "Ephesians 4:15": "Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head.",
  "Ephesians 4:25": "Therefore each of you must put off falsehood and speak truthfully to his neighbor, for we are all members of one another.",
  "Ephesians 5:1": "Be imitators of God, therefore, as beloved children,",
@@ -4857,6 +4877,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Colossians 1:19": "For God was pleased to have all His fullness dwell in Him,",
  "Colossians 1:20": "and through Him to reconcile to Himself all things, whether things on earth or things in heaven, by making peace through the blood of His cross.",
  "Colossians 2:8": "See to it that no one takes you captive through philosophy and empty deception, which are based on human tradition and the spiritual forces of the world rather than on Christ.",
+ "Colossians 2:16": "Therefore let no one judge you by what you eat or drink, or with regard to a feast, a New Moon, or a Sabbath.",
+ "Colossians 2:17": "These are a shadow of the things to come, but the body that casts it belongs to Christ.",
  "Colossians 3:22": "Slaves, obey your earthly masters in everything, not only to please them while they are watching, but with sincerity of heart and fear of the Lord.",
  "Colossians 3:23": "Whatever you do, work at it with your whole being, as for the Lord and not for men,",
  "Colossians 3:24": "because you know that you will receive an inheritance from the Lord as your reward. It is the Lord Christ you are serving.",
@@ -4986,6 +5008,9 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Hebrews 1:14": "Are not the angels ministering spirits sent to serve those who will inherit salvation?",
  "Hebrews 2:17": "For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people.",
  "Hebrews 2:18": "Because He Himself suffered when He was tempted, He is able to help those who are being tempted.",
+ "Hebrews 4:9": "There remains, then, a Sabbath rest for the people of God.",
+ "Hebrews 4:10": "For whoever enters God’s rest also rests from his own work, just as God did from His.",
+ "Hebrews 4:11": "Let us, therefore, make every effort to enter that rest, so that no one will fall by following the same pattern of disobedience.",
  "Hebrews 4:15": "For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.",
  "Hebrews 10:5": "Therefore, when Christ came into the world, He said: “Sacrifice and offering You did not desire, but a body You prepared for Me.",
  "Hebrews 10:6": "In burnt offerings and sin offerings You took no delight.",
@@ -5652,6 +5677,20 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 11:23",
   "1 Corinthians 11:24",
   "1 Corinthians 11:25"
+ ],
+ "1 Corinthians 8:6; 15:28": [
+  "1 Corinthians 8:6",
+  "1 Corinthians 15:28"
+ ],
+ "1 Corinthians 8:6; 15:28; Philippians 2:6–11": [
+  "1 Corinthians 8:6",
+  "1 Corinthians 15:28",
+  "Philippians 2:6",
+  "Philippians 2:7",
+  "Philippians 2:8",
+  "Philippians 2:9",
+  "Philippians 2:10",
+  "Philippians 2:11"
  ],
  "1 John 4:8, 16; Romans 2:14–15; Micah 6:8": [
   "1 John 4:8",
@@ -10066,6 +10105,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:6",
   "1 Corinthians 15:7",
   "1 Corinthians 15:8"
+ ],
+ "Galatians 1:18–19; 4:4; Romans 1:3": [
+  "Galatians 1:18",
+  "Galatians 1:19",
+  "Galatians 4:4",
+  "Romans 1:3"
  ],
  "Galatians 1:18–19; 4:4; Romans 1:3; 1 Corinthians 11:23–25": [
   "Galatians 1:18",
@@ -15881,6 +15926,26 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Luke 24:44": [
   "Luke 24:44"
  ],
+ "Luke 2:1–2; Mark 5:1–13; 7:31; Matthew 27:52–53": [
+  "Luke 2:1",
+  "Luke 2:2",
+  "Mark 5:1",
+  "Mark 5:2",
+  "Mark 5:3",
+  "Mark 5:4",
+  "Mark 5:5",
+  "Mark 5:6",
+  "Mark 5:7",
+  "Mark 5:8",
+  "Mark 5:9",
+  "Mark 5:10",
+  "Mark 5:11",
+  "Mark 5:12",
+  "Mark 5:13",
+  "Mark 7:31",
+  "Matthew 27:52",
+  "Matthew 27:53"
+ ],
  "Malachi 3:6; James 1:17": [
   "Malachi 3:6",
   "James 1:17"
@@ -19666,6 +19731,25 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Revelation 13:18",
   "1 Peter 3:15",
   "1 Peter 3:16"
+ ],
+ "Romans 14:5–6; Colossians 2:16–17": [
+  "Romans 14:5",
+  "Romans 14:6",
+  "Colossians 2:16",
+  "Colossians 2:17"
+ ],
+ "Romans 14:5–6; Colossians 2:16–17; Galatians 4:9–11; Hebrews 4:9–11; Revelation 1:10": [
+  "Romans 14:5",
+  "Romans 14:6",
+  "Colossians 2:16",
+  "Colossians 2:17",
+  "Galatians 4:9",
+  "Galatians 4:10",
+  "Galatians 4:11",
+  "Hebrews 4:9",
+  "Hebrews 4:10",
+  "Hebrews 4:11",
+  "Revelation 1:10"
  ],
  "Romans 14; 1 Peter 3:15-16": [
   "Romans 14:1",
