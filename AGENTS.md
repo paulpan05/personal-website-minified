@@ -329,8 +329,14 @@ Workers via OpenNext. Canonical origin:
   labeled `owner-interest`, the rest derived as the
   `objective-registry` — never present prompt history as the
   set. Country source packs (one per registry country) + map
-  provider
-  abstraction + WGS-84/GCJ-02/BD-09 datum conversion in
-  `src/lib/travel/`; local-language research via cloud browser,
-  owner logs in himself if auth blocks; no paid keys. Full
-  detail: `docs/travel.md`.
+  provider abstraction + WGS-84/GCJ-02/BD-09 datum conversion
+  in `src/lib/travel/`. Embedded maps use each ecosystem's
+  real JS library (MapLibre GL keyless default; Amap/Baidu/
+  Tencent/Kakao/Naver/Yandex SDKs key-gated via `TRAVEL_MAP_*`
+  env, MapLibre fallback + explicit key-not-configured state);
+  all provider/source URLs are data in
+  `src/lib/travel/registry.ts` — no hard-coded external URLs
+  in travel logic (grep-enforced test). Local-language
+  research via cloud browser, owner logs in himself if auth
+  blocks; no paid keys, no signups by Muse. Full detail:
+  `docs/travel.md`.

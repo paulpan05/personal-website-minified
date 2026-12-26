@@ -12,8 +12,18 @@ import {
 	convertDatum,
 	gcj02ToWgs84,
 	mapProviderForCountry,
+	resolveMapPlan,
 	wgs84ToGcj02,
 } from "../src/lib/travel/geo";
+import {
+	MAP_PROVIDER_REGISTRY,
+	SOURCE_LINKS,
+	fillTemplate,
+	mapProvidersForCountry,
+	sourceLink,
+} from "../src/lib/travel/registry";
+import { readdirSync, statSync } from "node:fs";
+import { join } from "node:path";
 import { SOURCE_PACKS, sourcePackById } from "../src/lib/travel/source-packs";
 import {
 	DESTINATIONS,
@@ -86,8 +96,8 @@ test("map providers convert datum at the edge and deep-link", () => {
 	expect(mapProviderForCountry("CN").id).toBe("amap");
 	expect(mapProviderForCountry("KR").id).toBe("naver");
 	expect(mapProviderForCountry("US").id).toBe("osm");
-	// No paid-key embeds.
-	expect(amapProvider.embedUrl({ name: "x", point: beijing })).toBeNull();
+	// Deep link is secondary; embedding is the SDK (registry-driven).
+	expect(amap).toContain("uri.amap.com");
 });
 
 test("source pack registry ids match migration seed", () => {
@@ -588,7 +598,7 @@ test("objective registry: criteria-first coverage, origin transparency", () => {
 	const objective = DESTINATIONS.filter(
 		(d) => d.origin === "objective-registry",
 	);
-	expect(ownerInterest.length).toBe(9);
+	expect(ownerInterest.length).toBe(7);
 	expect(objective.length).toBeGreaterThan(ownerInterest.length);
 	// Every destination states why it is in the registry; objective
 	// skeletons are wishlist with explicit gaps, never invented facts.
@@ -601,7 +611,11 @@ test("objective registry: criteria-first coverage, origin transparency", () => {
 	for (const d of objective) {
 		expect(d.status, d.id).toBe("wishlist");
 		expect(d.whyGo, d.id).toContain("Research TODO");
-		expect(d.checkedOn, d.id).toBe("");
+		// Empty, or a real checked date with provenance (NY/JFK).
+		expect(
+			d.checkedOn === "" || /^\d{4}-\d{2}-\d{2}$/.test(d.checkedOn),
+			d.id,
+		).toBe(true);
 	}
 	// Flagged entries say so in their rationale.
 	for (const id of ["moscow", "jerusalem"]) {
@@ -624,4 +638,172 @@ test("objective registry: criteria-first coverage, origin transparency", () => {
 	for (const id of ["cn", "kr", "jp", "ru", "th", "id", "ke", "in"]) {
 		expect(packIds.has(id), id).toBe(true);
 	}
+});
+
+test("map library adapters: selection per country, datum, key-absent fallback", () => {
+	// Local ecosystem first, MapLibre/OSM elsewhere.
+	expect(mapProvidersForCountry("CN").map((p) => p.id)).toEqual([
+		"amap",
+		"baidu",
+		"tencent",
+	]);
+	expect(mapProvidersForCountry("KR").map((p) => p.id)).toEqual([
+		"naver",
+		"kakao",
+	]);
+	expect(mapProvidersForCountry("RU").map((p) => p.id)).toEqual(["yandex"]);
+	expect(mapProvidersForCountry("FR").map((p) => p.id)).toEqual(["osm"]);
+	expect(mapProviderForCountry("CN").id).toBe("amap");
+	expect(mapProviderForCountry("KR").id).toBe("naver");
+	expect(mapProviderForCountry("UZ").id).toBe("yandex");
+	// Datum per provider.
+	const datumOf = (id: string) =>
+		MAP_PROVIDER_REGISTRY.find((p) => p.id === id)?.datum;
+	expect(datumOf("amap")).toBe("gcj02");
+	expect(datumOf("tencent")).toBe("gcj02");
+	expect(datumOf("baidu")).toBe("bd09");
+	expect(datumOf("kakao")).toBe("wgs84");
+	expect(datumOf("yandex")).toBe("wgs84");
+	// Key absent: local SDK inert, MapLibre fallback, explicit state.
+	const noKey = resolveMapPlan("CN", null, new Set());
+	expect(noKey.local.id).toBe("amap");
+	expect(noKey.render.id).toBe("osm");
+	expect(noKey.keyMissing).toBe(true);
+	expect(noKey.keyEnvVar).toBe("TRAVEL_MAP_AMAP_KEY");
+	// Key present (mocked env): local SDK renders.
+	const withKey = resolveMapPlan(
+		"CN",
+		"baidu",
+		new Set(["TRAVEL_MAP_BAIDU_AK"]),
+	);
+	expect(withKey.render.id).toBe("baidu");
+	expect(withKey.keyMissing).toBe(false);
+	// Keyless country always renders MapLibre, never keyMissing.
+	const france = resolveMapPlan("FR", null, new Set());
+	expect(france.render.id).toBe("osm");
+	expect(france.keyMissing).toBe(false);
+	// Every key-gated provider names its env var + registration.
+	for (const def of MAP_PROVIDER_REGISTRY) {
+		if (def.id === "osm") {
+			expect(def.keyEnvVar).toBeNull();
+		} else {
+			expect(def.keyEnvVar, def.id).toMatch(/^TRAVEL_MAP_/);
+			expect(def.registrationUrl, def.id).toBeTruthy();
+			expect(def.freeTier.length, def.id).toBeGreaterThan(20);
+			expect(def.eligibility.length, def.id).toBeGreaterThan(20);
+		}
+	}
+});
+
+test("URL registry: well-formed https, templates fill, source coverage", () => {
+	for (const def of MAP_PROVIDER_REGISTRY) {
+		for (const url of [def.homepage, def.docsUrl, def.registrationUrl]) {
+			if (!url) continue;
+			expect(new URL(url).protocol, `${def.id} ${url}`).toBe("https:");
+		}
+		const deep = fillTemplate(def.deepLinkTemplate, {
+			lat: 1.5,
+			lng: 2.5,
+			name: "A B",
+			address: "C D",
+		});
+		expect(deep, def.id).not.toContain("{");
+		expect(new URL(deep).protocol).toBe("https:");
+		if (def.sdk.loaderTemplate) {
+			const loader = fillTemplate(def.sdk.loaderTemplate, {
+				key: "test-key",
+				lang: "en_US",
+			});
+			expect(loader, def.id).toContain("test-key");
+			expect(loader, def.id).not.toContain("{");
+		}
+	}
+	for (const [packId, links] of Object.entries(SOURCE_LINKS)) {
+		for (const [name, link] of Object.entries(links)) {
+			expect(new URL(link.url).protocol, `${packId}/${name}`).toBe("https:");
+		}
+	}
+	// Every pack source either has a registry URL or is explicitly
+	// unverified (absence in SOURCE_LINKS renders "URL unverified").
+	let linked = 0;
+	let unverified = 0;
+	for (const pack of SOURCE_PACKS) {
+		for (const source of pack.sources) {
+			if (sourceLink(pack.id, source.name)) linked++;
+			else unverified++;
+		}
+	}
+	expect(linked).toBeGreaterThan(40);
+	expect(unverified).toBeGreaterThan(0);
+	// Docs carry the provider matrix.
+	const docs = readFileSync("docs/travel.md", "utf8");
+	for (const term of [
+		"Map libraries",
+		"TRAVEL_MAP_AMAP_KEY",
+		"TRAVEL_MAP_KAKAO_JS_KEY",
+		"TRAVEL_MAP_NAVER_KEY_ID",
+		"TRAVEL_MAP_YANDEX_KEY",
+		"TRAVEL_MAP_BAIDU_AK",
+		"registry.ts",
+	]) {
+		expect(docs, term).toContain(term);
+	}
+});
+
+test("no hard-coded external URLs in travel logic outside registry", () => {
+	const roots = [
+		"src/lib/travel",
+		"src/components/Travel",
+		"src/app/travel",
+		"src/app/destinations",
+		"src/app/knowledge",
+		"src/app/source-packs",
+	];
+	const allowlist = new Set([
+		"src/lib/travel/registry.ts", // the registry itself: data
+		"src/lib/travel/auth.ts", // https:// scheme prefix only
+	]);
+	const offenders: string[] = [];
+	const walk = (dir: string) => {
+		for (const entry of readdirSync(dir)) {
+			const path = join(dir, entry);
+			if (statSync(path).isDirectory()) walk(path);
+			else if (/\.(ts|tsx)$/.test(entry) && !allowlist.has(path)) {
+				const text = readFileSync(path, "utf8");
+				for (const match of text.matchAll(/https?:\/\/[^\s"'`]+/g)) {
+					offenders.push(`${path}: ${match[0]}`);
+				}
+			}
+		}
+	};
+	for (const root of roots) walk(root);
+	expect(offenders).toEqual([]);
+});
+
+test("no assumed home base / residence / personal-context framing", () => {
+	// Owner correction Dec 26, 2026: "you should not assume new
+	// york is my home base". Registry data is origin-neutral.
+	const data = JSON.stringify({ DESTINATIONS, SOURCE_PACKS }).toLowerCase();
+	for (const banned of [
+		"home base",
+		"home-base",
+		"great neck",
+		"family in california",
+		"repeat-visit",
+		"uber from home",
+		"from office",
+	]) {
+		expect(data, banned).not.toContain(banned);
+	}
+	for (const id of ["new-york", "los-angeles"]) {
+		const d = DESTINATIONS.find((x) => x.id === id);
+		expect(d?.origin, id).toBe("objective-registry");
+		expect(d?.status, id).toBe("wishlist");
+	}
+	const migration = readFileSync(
+		"migrations/0016_travel_no_home_base.sql",
+		"utf8",
+	);
+	expect(migration).toContain("new-york");
+	expect(migration).toContain("los-angeles");
 });

@@ -86,7 +86,7 @@ export const SOURCE_PACKS: SourcePack[] = [
       },
     ],
     practicalities: [
-      'Airport transport rule: Uber from home, LIRR + AirTrain from office.',
+      'JFK airport access: LIRR + AirTrain, subway + AirTrain, taxi/rideshare — compare per arrival point.',
       'Recheck terminal food hours before relying — morning departures rule out late-opening options.',
     ],
   },
