@@ -1,0 +1,804 @@
+#!/usr/bin/env node
+/**
+ * Apologetics slide-lecture script generator (pilot Dec 25, 2026).
+ *
+ * Derives ONE full lecture tier per unit (no short/deep split: the
+ * median unit narration is 1,115 words / ~9 min and already
+ * one-topic; the reading layer is the deep tier, so a short tier
+ * would only duplicate the summary — Leadership short-only is the
+ * precedent) as a Study-Hub-style slide script:
+ *   ~/workspace/apologetics-lectures/<unit>/scripts/lecture.json
+ * built by the copied pipeline in
+ *   ~/workspace/apologetics-lectures/_pipeline/build_lecture.py
+ *     --unit-dir ~/workspace/apologetics-lectures/<unit> --tier lecture
+ * (copy, not the Study original, so tier=lecture cannot break Study).
+ *
+ * Slides are derived ONLY from unit content — no new claims:
+ *   title slide (question as subtitle, summary/sections/reading
+ *   cards), section slides grouping bullets two or three per
+ *   slide (heading + claim-status badge text + condensed bullet
+ *   text), connection slides as tables (from -> to / relation /
+ *   alternative + status, the argument map preserved), one
+ *   compare slide per objection (what a person says vs the
+ *   unit's response), and sources slides (the reading list,
+ *   paginated when long). Display text is condensed by taking
+ *   leading sentences of the bullet text, never rewritten;
+ *   over-long display heads/titles are truncated at a word
+ *   boundary with an ellipsis (display only — narration keeps
+ *   the full text).
+ * Bullet grouping is a small DP over the unit's bullets in
+ * order: groups of 2-3 whose narration lands in the gate's
+ * 40-250 word band, preferring groups inside one section and
+ * the existing even pairing. That is what absorbs the many
+ * single-bullet sections (biblical-case / how-to-say-it in
+ * most tracks — a lone bullet merged with its neighbours
+ * instead of a one-item cards slide) and rebalances pairs or
+ * triples whose narration overruns the band. Only if no
+ * grouping fits is the longest bullet split at a sentence
+ * boundary into two items (second marked continued), then
+ * grouping retries; the words themselves are unchanged.
+ * Narration per slide is speakable() (src/lib/apologetics/audio.ts)
+ * applied to the full text of the items on that slide — the
+ * existing audio narration segmented by slide, plus the
+ * connections/objections/sources text the audio script omits.
+ * Source footer per slide comes from the items' sourceRefs
+ * (registry short label + locator); a footer too short to be
+ * useful is expanded with unit/track context, never invented
+ * citation detail.
+ *
+ * Usage (Node >= 22.6 for type-stripping imports):
+ *   node scripts/apologetics-lecture-scripts.mjs <unit-id> [unit-id…]
+ *   node scripts/apologetics-lecture-scripts.mjs --all
+ *   node scripts/apologetics-lecture-scripts.mjs --out <dir> <unit-id>…
+ */
+import { register } from 'node:module'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { homedir } from 'node:os'
+import { dirname, join } from 'node:path'
+import { fileURLToPath, pathToFileURL } from 'node:url'
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
+
+// Resolve the app's "@/..." alias and extensionless relative imports
+// to .ts files so plain Node can import the content modules (same
+// pattern as scripts/apologetics-audio-scripts.mjs).
+register(
+  'data:text/javascript,' +
+    encodeURIComponent(`
+      import { existsSync } from 'node:fs'
+      import { join } from 'node:path'
+      import { pathToFileURL } from 'node:url'
+      const ROOT = ${JSON.stringify(ROOT)}
+      export async function resolve(specifier, context, next) {
+        let candidate = null
+        if (specifier.startsWith('@/')) candidate = join(ROOT, 'src', specifier.slice(2))
+        else if (specifier.startsWith('.') && context.parentURL?.startsWith('file:')) {
+          candidate = new URL(specifier, context.parentURL).pathname
+        }
+        if (candidate) {
+          for (const path of [candidate, candidate + '.ts', candidate + '.tsx']) {
+            if (existsSync(path)) return { url: pathToFileURL(path).href, shortCircuit: true }
+          }
+        }
+        return next(specifier, context)
+      }
+    `),
+)
+
+const { APOLOGETICS_UNITS } = await import(
+  pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
+)
+const { speakable } = await import(
+  pathToFileURL(join(ROOT, 'src/lib/apologetics/audio.ts')).href
+)
+const { SOURCE_BY_ID } = await import(
+  pathToFileURL(join(ROOT, 'src/lib/study/sources.ts')).href
+)
+
+/** Display text: strip markdown/claim ids/status markers, keep words. */
+function clean(text) {
+  return text
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/(\*\*|__)(.+?)\1/g, '$2')
+    .replace(/(\*|_)(.+?)\1/g, '$2')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/\s*\((?:[A-J]\d+-\d+[a-z]?(?:, [A-J]\d+-\d+[a-z]?)*|C\d{2})\)/g, '')
+    .replace(/\b[A-J]\d+-\d+\b/g, '')
+    .replace(
+      /\s*\[(?:settled|majority|contested|framing|Reformed distinctive|trade\/popular[^\]]*|university|academic-book|textbook)\]/g,
+      '',
+    )
+    .replace(/\s+([,.;:!?])/g, '$1')
+    .replace(/\(\s*\)/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim()
+}
+
+/**
+ * Condense for display by leading sentences only (never rewritten):
+ * take sentences while they fit; a single over-long first sentence
+ * is cut at a word boundary with an ellipsis.
+ */
+function condense(text, maxChars) {
+  const s = clean(text)
+  if (s.length <= maxChars) return s
+  const sentences = s.split(/(?<=[.!?])\s+/)
+  let out = ''
+  for (const sentence of sentences) {
+    if (out && out.length + 1 + sentence.length > maxChars) break
+    out = out ? `${out} ${sentence}` : sentence
+    if (out.length >= maxChars * 0.55) break
+  }
+  if (out.length > maxChars) {
+    out = `${out.slice(0, maxChars - 1).replace(/\s+\S*$/, '')}…`
+  } else if (out.length < s.length && !/[.!?…]["”’)]?$/.test(out)) {
+    out = `${out}…`
+  }
+  return out
+}
+
+function wordCount(text) {
+  return text.split(/\s+/).filter(Boolean).length
+}
+
+/**
+ * Display-only truncation to maxChars at a word boundary with
+ * an ellipsis, preserving a suffix (claim-status badge, "they
+ * say") when given. Narration always keeps the full text, so
+ * this never changes what is claimed — only what fits a head.
+ */
+function truncateDisplay(text, maxChars, suffix = '') {
+  const s = clean(text)
+  if (s.length + suffix.length <= maxChars) return s + suffix
+  const room = maxChars - suffix.length - 1 // ellipsis
+  let cut = s.slice(0, Math.max(room, 1))
+  if (s.length > room && /\S/.test(s[room] ?? '')) {
+    cut = cut.replace(/\s+\S*$/, '')
+  }
+  cut = cut.replace(/[\s,;:]+$/, '')
+  return `${cut}…${suffix}`
+}
+
+const ONES = [
+  'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight',
+  'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen',
+  'sixteen', 'seventeen', 'eighteen', 'nineteen',
+]
+const TENS = [
+  '', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy',
+  'eighty', 'ninety',
+]
+
+function numberWords(n) {
+  if (n < 20) return ONES[n]
+  if (n < 100) {
+    return TENS[Math.floor(n / 10)] + (n % 10 ? `-${ONES[n % 10]}` : '')
+  }
+  if (n < 1000) {
+    return `${ONES[Math.floor(n / 100)]} hundred${
+      n % 100 ? ` ${numberWords(n % 100)}` : ''
+    }`
+  }
+  return `${numberWords(Math.floor(n / 1000))} thousand${
+    n % 1000 ? ` ${numberWords(n % 1000)}` : ''
+  }`
+}
+
+/** "1970s" -> "nineteen seventies"; "50s" -> "fifties". */
+function decadeWords(digits) {
+  const n = +digits
+  if (digits.length === 2) {
+    return n < 20 ? `${ONES[n]}s` : `${TENS[n / 10].replace(/y$/, 'ies')}`
+  }
+  const century = Math.floor(n / 100)
+  const decade = n % 100
+  const tail =
+    decade === 0 ? 'hundreds' : decade < 20 ? `${ONES[decade]}s` : decadeWords(String(decade))
+  return `${numberWords(century)} ${tail}`
+}
+
+/**
+ * Lecture narration must contain no digits (gate_lecture.py bans
+ * them), but speakable() in audio.ts deliberately leaves some
+ * digit tokens untouched — unit/track cross-refs (B8, E3),
+ * manuscript sigla (P52), decades (the 50s, 1970s), folio and
+ * Stephanus refs (Sanhedrin 43a, Euthyphro 10a-11b), claim ids
+ * with a letter suffix or in a range (H6-05b, C15-C19), glued
+ * forms (chapter1), and ISBN/DOI identifiers in source titles.
+ * Fix that here, generator-side only: speakable() itself is NOT
+ * changed, because the audio manifest hashes its output.
+ * Claim ids and ISBN/DOI identifiers are cross-reference only
+ * and are dropped (slide text keeps them), matching how
+ * speakable() already drops plain claim ids; everything else
+ * is spelled as it should sound, so no claim meaning changes.
+ * A digit-by-digit fallback guarantees zero
+ * digits even for token shapes not seen yet.
+ */
+function narrationSpeakable(text) {
+  let s = text
+    // Identifiers in source titles: cross-ref only, whether a
+    // whole parenthetical or trailing inside one ("..., ISBN 978…)").
+    .replace(/\s*\((?:ISBN|DOI)\b[^)]*\)/gi, '')
+    .replace(/\s*[,;]?\s*\bISBN\b\s*[\d-]+\b/gi, '')
+    .replace(/\s*[,;]?\s*\bDOI\b\s*[^\s)]+/gi, '')
+    .replace(/\bkm\/s\/Mpc\b/g, 'kilometers per second per megaparsec')
+    // Parenthetical claim-id lists/ranges: cross-ref only.
+    .replace(
+      /\s*\(\s*(?:claims?\s+)?(?:[A-J]\d+-\d+[a-z]?|C\d{2})(?:\s*(?:[-–,/]|to|and)\s*(?:[A-J]\d+-\d+[a-z]?|C\d{2}|\d+[a-z]?))*(?:\s+(?:there|here))?\s*\)/g,
+      '',
+    )
+    // Inline claim ids (incl. letter suffixes and slash/range
+    // lists) are cross-reference only, like the plain ids
+    // speakable() already strips; drop them the same way rather
+    // than having TTS read out claim codes.
+    .replace(
+      /\b(?:[A-J]\d+-\d+[a-z]?|C\d{2})(?:\s*(?:[-–,/]|to|and)\s*(?:[A-J]\d+-\d+[a-z]?|C\d{2}|\d+[a-z]?))*\b/g,
+      '',
+    )
+  s = speakable(s)
+  s = s
+    // Decades before the generic letter/number rules.
+    .replace(/\b(\d{4}|\d{2})s\b/g, (_m, d) => decadeWords(d))
+    // Folio/Stephanus ranges then singles: 56a-60a, 43a, 19A.
+    .replace(
+      /\b(\d+)([a-zA-Z])\s*[–-]\s*(\d+)([a-zA-Z])\b/g,
+      (_m, a, la, b, lb) =>
+        `${numberWords(+a)} ${la.toLowerCase()} to ${numberWords(+b)} ${lb.toLowerCase()}`,
+    )
+    .replace(
+      /\b(\d+)([a-zA-Z])\b/g,
+      (_m, n, letter) => `${numberWords(+n)} ${letter.toLowerCase()}`,
+    )
+    // Unit/track ranges then singles, incl. possessives:
+    // B2-B7, G1-G6, Track E3, B8's. Also covers S5, H0, P52, A6.
+    .replace(
+      /\b([A-Z])(\d+)\s*[–-]\s*([A-Z])(\d+)\b/g,
+      (_m, la, a, lb, b) =>
+        `${la} ${numberWords(+a)} to ${lb} ${numberWords(+b)}`,
+    )
+    .replace(
+      /\b([A-Z])(\d+)\b/g,
+      (_m, letter, n) => `${letter} ${numberWords(+n)}`,
+    )
+    // Glued word+number: chapter1 -> chapter one.
+    .replace(
+      /([a-z])(\d+)\b/g,
+      (_m, letter, n) => `${letter} ${numberWords(+n)}`,
+    )
+    // Gate also bans = and / (H0 = 67.4, n=41, claim-id slashes).
+    .replace(/\s*=\s*/g, ' equals ')
+    .replace(/\s*\/\s*/g, ', ')
+    // Fallback: any digit still standing is spelled digit by digit.
+    .replace(/\d/g, (d) => ` ${ONES[+d]} `)
+    .replace(/\s+([,.;:!?])/g, '$1')
+    .replace(/\(\s*[,;]?\s*\)/g, '')
+    .replace(/\(\s*[,;]\s*/g, '(')
+    .replace(/[,;]\s*\)/g, ')')
+    .replace(/,\s*,/g, ',')
+    .replace(/[,;]\s*([.;:!?])/g, '$1')
+    .replace(/\s{2,}/g, ' ')
+    .trim()
+  return s
+}
+
+function asSentence(text) {
+  const s = narrationSpeakable(text)
+  return /[.!?…]["”’)]?$/.test(s) ? s : `${s}.`
+}
+
+/** Footer from items' sourceRefs: short label + locator, capped. */
+function footer(items, fallback) {
+  const seen = new Set()
+  const parts = []
+  for (const item of items) {
+    for (const ref of item.sourceRefs ?? []) {
+      const label = SOURCE_BY_ID.get(ref.sourceId)?.shortLabel ?? ref.sourceId
+      const part = `${label}, ${ref.locator}`
+      if (!seen.has(part)) {
+        seen.add(part)
+        parts.push(part)
+      }
+    }
+  }
+  if (parts.length === 0) return fallback
+  let out = ''
+  let used = 0
+  for (const part of parts) {
+    const next = out ? `${out}; ${part}` : part
+    if (next.length > 205 && out) break
+    out = next
+    used++
+  }
+  if (used < parts.length) out += `; +${parts.length - used} more`
+  return out
+}
+
+/**
+ * Gate floor is a 40-char footer; a lone short locator
+ * ("BSB, 1 Peter 3:15") is honest but uninformative on a
+ * slide. Expand with unit/track/section context that is
+ * already true of the slide — no citation detail is invented.
+ */
+function ensureFooter(source, unit, sectionTitle) {
+  let out = source
+  const context = [
+    unit.title,
+    `Apologetics track ${unit.trackId}`,
+    sectionTitle,
+    unit.question,
+  ]
+  for (const part of context) {
+    if (out.length >= 40) break
+    if (part && !out.includes(part)) out = out ? `${out} · ${part}` : part
+  }
+  return out
+}
+
+function chunk(items, size) {
+  // Fixed-size chunks, but a lone last item merges into the
+  // previous group: 13 bullets -> 2,2,2,2,2,3; 3 -> one group of 3.
+  const out = []
+  for (let i = 0; i < items.length; i += size) out.push(items.slice(i, i + size))
+  if (out.length > 1 && out[out.length - 1].length === 1) {
+    out[out.length - 2].push(out.pop()[0])
+  }
+  return out
+}
+
+/**
+ * One narration/display entry per bullet (a split bullet is
+ * two entries sharing the bullet). Narration speaks each
+ * section title once, before its first bullet, wherever in a
+ * slide that bullet lands — so a merged single-bullet section
+ * still announces itself.
+ */
+function bulletEntries(unit) {
+  const entries = []
+  for (const section of unit.sections) {
+    section.bullets.forEach((bullet, indexInSection) => {
+      entries.push({
+        section,
+        bullet,
+        indexInSection,
+        text: bullet.text,
+        continued: false,
+        narration: [
+          ...(indexInSection === 0 ? [asSentence(section.title)] : []),
+          ...(bullet.heading ? [asSentence(bullet.heading)] : []),
+          asSentence(bullet.text),
+        ].join(' '),
+      })
+    })
+  }
+  return entries
+}
+
+/** Split an entry's text at the sentence boundary nearest its middle. */
+function splitEntry(entry) {
+  const sentences = entry.text.split(/(?<=[.!?])\s+/).filter(Boolean)
+  if (sentences.length < 2) return null
+  const total = wordCount(entry.text)
+  let best = 1
+  let bestDiff = Infinity
+  let seen = 0
+  for (let i = 1; i < sentences.length; i++) {
+    seen += wordCount(sentences[i - 1])
+    const diff = Math.abs(total - 2 * seen)
+    if (diff < bestDiff) {
+      bestDiff = diff
+      best = i
+    }
+  }
+  const firstText = sentences.slice(0, best).join(' ')
+  const secondText = sentences.slice(best).join(' ')
+  const first = {
+    ...entry,
+    text: firstText,
+    narration: [
+      ...(entry.indexInSection === 0 && !entry.continued
+        ? [asSentence(entry.section.title)]
+        : []),
+      ...(entry.bullet.heading && !entry.continued
+        ? [asSentence(entry.bullet.heading)]
+        : []),
+      asSentence(firstText),
+    ].join(' '),
+  }
+  const second = {
+    ...entry,
+    text: secondText,
+    continued: true,
+    narration: asSentence(secondText),
+  }
+  return [first, second]
+}
+
+/**
+ * Partition entries into slides of 2-3 items with narration
+ * in the gate's 40-250 word band. Costs prefer, in order:
+ * staying inside one section, pairs over triples, the
+ * existing even pairing within a section, and narration
+ * away from the band edges. Returns null when no partition
+ * fits (caller splits the longest bullet and retries).
+ */
+function groupEntries(entries) {
+  const n = entries.length
+  const words = entries.map((e) => wordCount(e.narration))
+  const dp = new Array(n + 1).fill(Infinity)
+  const next = new Array(n).fill(0)
+  dp[n] = 0
+  for (let i = n - 1; i >= 0; i--) {
+    for (const size of [2, 3]) {
+      if (i + size > n || dp[i + size] === Infinity) continue
+      const w = words.slice(i, i + size).reduce((a, b) => a + b, 0)
+      if (w < 40 || w > 250) continue
+      let cost = dp[i + size]
+      for (let j = i + 1; j < i + size; j++) {
+        if (entries[j].section !== entries[j - 1].section) cost += 60
+      }
+      if (size === 3) cost += 12
+      if (entries[i].indexInSection % 2 === 1) cost += 8
+      if (w > 210) cost += (w - 210) * 0.5
+      if (w < 55) cost += (55 - w) * 0.3
+      if (cost < dp[i]) {
+        dp[i] = cost
+        next[i] = size
+      }
+    }
+  }
+  if (dp[0] === Infinity) return null
+  const groups = []
+  for (let i = 0; i < n; i += next[i]) groups.push(entries.slice(i, i + next[i]))
+  return groups
+}
+
+function groupBullets(unit) {
+  let entries = bulletEntries(unit)
+  for (let splits = 0; ; splits++) {
+    const groups = groupEntries(entries)
+    if (groups) return groups
+    if (splits >= 12) {
+      throw new Error(`${unit.id}: no 2-3 item grouping fits the narration band`)
+    }
+    // No grouping fits: split the longest splittable bullet
+    // at a sentence boundary (words unchanged) and retry.
+    let at = -1
+    let longest = 0
+    entries.forEach((e, i) => {
+      const w = wordCount(e.text)
+      if (w > longest && splitEntry(e)) {
+        longest = w
+        at = i
+      }
+    })
+    if (at < 0) {
+      throw new Error(`${unit.id}: no grouping fits and no bullet can split`)
+    }
+    entries = [
+      ...entries.slice(0, at),
+      ...splitEntry(entries[at]),
+      ...entries.slice(at + 1),
+    ]
+  }
+}
+
+function buildLectureSpec(unit) {
+  const slides = []
+  const kickerBase = `APOLOGETICS · TRACK ${unit.trackId}`
+
+  slides.push({
+    id: 'title',
+    chapter: 'Title and question',
+    layout: 'title',
+    kicker: kickerBase,
+    // Display title capped at the gate's 70 chars; narration
+    // below still speaks the full unit title.
+    title: truncateDisplay(unit.title, 70),
+    subtitle: unit.question,
+    items: [
+      ['SUMMARY', condense(unit.summary, 210)],
+      [
+        'SECTIONS',
+        condense(unit.sections.map((s) => s.title).join(' · '), 210),
+      ],
+      [
+        'READING',
+        condense(
+          unit.sources.map((s) => clean(s.title)).join(' · '),
+          210,
+        ),
+      ],
+    ],
+    source: ensureFooter(
+      footer(
+        unit.sections.flatMap((s) => s.bullets),
+        unit.title,
+      ),
+      unit,
+    ),
+    narration: [
+      asSentence(unit.title),
+      asSentence(unit.question),
+      asSentence(unit.summary),
+    ].join(' '),
+  })
+
+  const groups = groupBullets(unit)
+  // Per-section slide counts/positions for kickers and ids:
+  // a group is numbered under the section it starts in.
+  const sectionGroups = new Map()
+  for (const group of groups) {
+    const id = group[0].section.id
+    sectionGroups.set(id, (sectionGroups.get(id) ?? 0) + 1)
+  }
+  const sectionSeen = new Map()
+  let pairFlip = false
+  for (const group of groups) {
+    const sections = [...new Set(group.map((e) => e.section))]
+    const first = group[0]
+    const gi = sectionSeen.get(first.section.id) ?? 0
+    sectionSeen.set(first.section.id, gi + 1)
+    const layout =
+      group.length === 3 ? 'checklist' : pairFlip ? 'cards' : 'compare'
+    pairFlip = !pairFlip
+    const maxBody = layout === 'checklist' ? 175 : 235
+    const sectionTitles = sections.map((s) => s.title)
+    slides.push({
+      id: `${first.section.id}-${gi + 1}`,
+      chapter: condense(
+        `${sectionTitles.join(' + ')}: ${
+          first.bullet.heading ?? first.text
+        }`,
+        72,
+      ),
+      layout,
+      kicker: truncateDisplay(
+        sections.length > 1
+          ? `TRACK ${unit.trackId} · ${sectionTitles
+              .join(' + ')
+              .toUpperCase()}`
+          : sectionGroups.get(first.section.id) > 1
+            ? `${kickerBase} · ${first.section.title.toUpperCase()} (${
+                gi + 1
+              }/${sectionGroups.get(first.section.id)})`
+            : `${kickerBase} · ${first.section.title.toUpperCase()}`,
+        64,
+      ),
+      title: truncateDisplay(sectionTitles.join(' · '), 70),
+      items: group.map((e) => {
+        const b = e.bullet
+        // Headings sometimes already end in the status word
+        // ("Priors for God? Contested"); strip it there so the
+        // badge does not duplicate it ("... Contested · contested").
+        const heading = clean(b.heading ?? e.section.title).replace(
+          new RegExp(`[,:]?\\s*${b.status}\\.?$`, 'i'),
+          '',
+        )
+        const head = e.continued
+          ? `${heading} continued`
+          : heading
+        return [
+          head
+            ? truncateDisplay(head, 60, ` · ${b.status}`)
+            : truncateDisplay(clean(b.heading ?? e.section.title), 60),
+          condense(e.text, maxBody),
+        ]
+      }),
+      source: ensureFooter(
+        footer(
+          group.map((e) => e.bullet),
+          unit.title,
+        ),
+        unit,
+        first.section.title,
+      ),
+      narration: group.map((e) => e.narration).join(' '),
+    })
+  }
+
+  const connections = unit.connections ?? []
+  chunk(connections, 2).forEach((group, gi, all) => {
+    slides.push({
+      id: `connections-${gi + 1}`,
+      chapter: `Connections and alternatives (${gi + 1}/${all.length})`,
+      layout: 'table',
+      kicker: `${kickerBase} · CONNECTIONS`,
+      title: 'Connections — and their alternatives',
+      head: ['CONNECTION', 'RELATION', 'ALTERNATIVE'],
+      rows: group.map((c) => [
+        // Reserve room for the status suffix before condensing:
+        // truncating "from → to · status" as one string cut the
+        // status off the longest connections (church-hurt), and
+        // alternative + status must stay visible per connection
+        // (the argument-map dimension). Display only; narration
+        // below keeps the full text.
+        `${condense(
+          `${clean(c.from)} → ${clean(c.to)}`,
+          150 - ` · ${c.status}`.length,
+        )} · ${c.status}`,
+        condense(c.relation, 185),
+        condense(c.alternative, 185),
+      ]),
+      items: [],
+      source: ensureFooter(footer(group, unit.title), unit, 'Connections'),
+      narration: group
+        .flatMap((c) => [
+          asSentence(`${clean(c.from)} to ${clean(c.to)}`),
+          asSentence(c.relation),
+          asSentence(c.alternative),
+        ])
+        .join(' '),
+    })
+  })
+
+  ;(unit.objections ?? []).forEach((o, i) => {
+    const section = unit.sections.find((s) => s.id === o.sectionId)
+    let narration = [
+      asSentence(o.setting),
+      asSentence(o.says),
+      asSentence(o.response),
+    ].join(' ')
+    // A very short objection falls under the narration band;
+    // frame it with its section/unit context (existing text,
+    // no new claim) rather than padding the response.
+    for (const context of [section?.title, unit.title]) {
+      if (wordCount(narration) >= 40) break
+      if (context) narration = `${asSentence(context)} ${narration}`
+    }
+    slides.push({
+      id: `objection-finder-${i + 1}`,
+      chapter: condense(`Objection: ${o.says}`, 72),
+      layout: 'compare',
+      kicker: `${kickerBase} · OBJECTION FINDER`,
+      title: 'What a person says — and the response',
+      items: [
+        [
+          truncateDisplay(o.setting, 60, ' · they say'),
+          condense(o.says, 235),
+        ],
+        ['Response', condense(o.response, 300)],
+      ],
+      source: ensureFooter(
+        section
+          ? `Objection finder · ${section.title} · ${unit.title}`
+          : `Objection finder · ${unit.title}`,
+        unit,
+        section?.title,
+      ),
+      narration,
+    })
+  })
+
+  // Sources paginate when the list outgrows one slide (gate:
+  // 3-8 items, narration <=250): balanced pages, each still
+  // a sources slide, last slide still sources.
+  const sourceNarration = unit.sources.map((s) =>
+    [asSentence(s.title), asSentence(s.note)].join(' '),
+  )
+  const sourceWords = sourceNarration.reduce(
+    (a, t) => a + wordCount(t),
+    0,
+  )
+  const pages = Math.max(
+    1,
+    Math.ceil(unit.sources.length / 8),
+    Math.ceil(sourceWords / 230),
+  )
+  // Balanced page sizes (differ by at most one item).
+  const pageSizes = Array.from({ length: pages }, (_, p) =>
+    Math.floor(unit.sources.length / pages) +
+    (p < unit.sources.length % pages ? 1 : 0),
+  )
+  if (pages > 1 && pageSizes.some((n) => n < 3 || n > 8)) {
+    throw new Error(`${unit.id}: sources cannot paginate into 3-8 item pages`)
+  }
+  let sourceAt = 0
+  for (let p = 0; p < pages; p++) {
+    const pageSources = unit.sources.slice(
+      sourceAt,
+      sourceAt + pageSizes[p],
+    )
+    const narration = sourceNarration
+      .slice(sourceAt, sourceAt + pageSizes[p])
+      .join(' ')
+    sourceAt += pageSizes[p]
+    if (wordCount(narration) > 250 || wordCount(narration) < 40) {
+      throw new Error(
+        `${unit.id}: sources page ${p + 1} narration ${wordCount(
+          narration,
+        )} outside 40-250`,
+      )
+    }
+    slides.push({
+      id: pages > 1 ? `sources-${p + 1}` : 'sources',
+      chapter:
+        pages > 1
+          ? `Sources and reading (${p + 1}/${pages})`
+          : 'Sources and reading',
+      layout: 'sources',
+      kicker:
+        pages > 1
+          ? `${kickerBase} · SOURCES (${p + 1}/${pages})`
+          : `${kickerBase} · SOURCES`,
+      title: 'Sources and reading',
+      items: pageSources.map((s) => [
+        truncateDisplay(clean(s.kind).toUpperCase(), 60),
+        condense(`${clean(s.title)} — ${clean(s.note)}`, 200),
+      ]),
+      source: ensureFooter(
+        footer(
+          unit.sections.flatMap((s) => s.bullets),
+          unit.title,
+        ),
+        unit,
+        'Sources and reading',
+      ),
+      narration,
+    })
+  }
+
+  // Chapters must be unique (transcript headings): repeated
+  // bullet headings within a section (resurrection evidence
+  // sub-topics) get a part suffix, display only.
+  const seenChapters = new Set()
+  for (const slide of slides) {
+    if (!seenChapters.has(slide.chapter)) {
+      seenChapters.add(slide.chapter)
+      continue
+    }
+    let part = 2
+    while (seenChapters.has(`${slide.chapter} (${part})`)) part++
+    slide.chapter = `${slide.chapter} (${part})`
+    seenChapters.add(slide.chapter)
+  }
+
+  return {
+    unit: unit.id,
+    title: unit.title,
+    sources_md: unit.sources.map(
+      (s) => `${clean(s.title)} — ${clean(s.note)} (${s.url})`,
+    ),
+    slides,
+  }
+}
+
+const args = process.argv.slice(2)
+let outDir = join(homedir(), 'workspace', 'apologetics-lectures')
+const ids = []
+for (let i = 0; i < args.length; i++) {
+  if (args[i] === '--out') outDir = args[++i]
+  else if (args[i] === '--all') ids.push(...APOLOGETICS_UNITS.map((u) => u.id))
+  else ids.push(args[i])
+}
+if (ids.length === 0) {
+  console.error('usage: apologetics-lecture-scripts.mjs [--out dir] <unit-id>… | --all')
+  process.exit(2)
+}
+
+for (const id of ids) {
+  const unit = APOLOGETICS_UNITS.find((u) => u.id === id)
+  if (!unit) {
+    console.error(`unknown unit: ${id}`)
+    process.exit(1)
+  }
+  const spec = buildLectureSpec(unit)
+  const dir = join(outDir, id, 'scripts')
+  mkdirSync(dir, { recursive: true })
+  // Write only on change: an unchanged spec must not bump
+  // mtime and make existing media look stale.
+  const path = join(dir, 'lecture.json')
+  const text = `${JSON.stringify(spec, null, 2)}\n`
+  if (!existsSync(path) || readFileSync(path, 'utf8') !== text) {
+    writeFileSync(path, text)
+  }
+  const words = spec.slides.reduce(
+    (a, s) => a + s.narration.split(/\s+/).filter(Boolean).length,
+    0,
+  )
+  const layouts = {}
+  for (const s of spec.slides) layouts[s.layout] = (layouts[s.layout] ?? 0) + 1
+  console.log(
+    `${id}  slides=${spec.slides.length} words=${words} layouts=${JSON.stringify(layouts)}`,
+  )
+}

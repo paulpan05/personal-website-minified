@@ -114,7 +114,87 @@ export function apologeticsAudioFor(
   return APOLOGETICS_AUDIO_MANIFEST.find((e) => e.unitId === unitId)
 }
 
-export const APOLOGETICS_AUDIO_FILES = ['audio.mp3', 'transcript.txt'] as const
+/**
+ * Slide-lecture pilot (Dec 25, 2026): Study-Hub-style narrated
+ * slide deck for one unit, single full tier (the median unit
+ * narration is 1,115 words / ~9 min and already one-topic; the
+ * reading layer is the deep tier, so no short tier). Slides and
+ * narration derive only from unit content via
+ * scripts/apologetics-lecture-scripts.mjs + the copied lecture
+ * pipeline (tier `lecture`); objects live beside the audio under
+ * `apologetics/<unit-id>/lecture.mp4|lecture.vtt|
+ * lecture-transcript.md`, same signed scope. The audio player
+ * stays as the audio-only option. Batching the remaining units
+ * is a separate owner decision — this manifest is the gate.
+ */
+export interface ApologeticsLectureEntry {
+  unitId: string
+  /** Measured mp4 duration, seconds. */
+  durationSec: number
+  /** Measured mp4 size, bytes. */
+  bytes: number
+  slides: number
+  /** Narration words across all slides. */
+  words: number
+  chapters: { title: string; startSec: number }[]
+}
+
+export const APOLOGETICS_LECTURE_MANIFEST: ApologeticsLectureEntry[] = [
+  {
+    unitId: 'foundations-logic',
+    durationSec: 1140,
+    bytes: 25316084,
+    slides: 17,
+    words: 2339,
+    chapters: [
+      { title: "Title and question", startSec: 0.0 },
+      { title: "The objection, steelmanned: “Logic is a cold game”", startSec: 31.8 },
+      { title: "The biblical case: Reasons presuppose inference", startSec: 110.9 },
+      { title: "Evidence and argument: What an argument is", startSec: 183.6 },
+      { title: "Evidence and argument: Soundness is validity plus truth", startSec: 256.4 },
+      { title: "Evidence and argument: Valid forms, formal fallacies", startSec: 325.7 },
+      { title: "Evidence and argument: Is IBE a norm? Contested", startSec: 406.0 },
+      { title: "Evidence and argument: Explanatory virtues, weighted by judgment", startSec: 479.4 },
+      { title: "Evidence and argument: Priors for God? Contested", startSec: 555.0 },
+      { title: "Honest limits: Simple circularity gives no support", startSec: 658.7 },
+      { title: "How to say it to a person: Name the premises", startSec: 766.0 },
+      { title: "Connections and alternatives (1/2)", startSec: 832.4 },
+      { title: "Connections and alternatives (2/2)", startSec: 905.2 },
+      { title: "Objection: Logic proves God exists, and anyone who disagrees is…", startSec: 974.2 },
+      { title: "Objection: Bayes gives a percentage probability that God exists.", startSec: 1002.3 },
+      { title: "Objection: Your whole argument is circular.", startSec: 1034.1 },
+      { title: "Sources and reading", startSec: 1065.7 },
+    ],
+  },
+]
+
+export function apologeticsLectureFor(
+  unitId: string,
+): ApologeticsLectureEntry | undefined {
+  return APOLOGETICS_LECTURE_MANIFEST.find((e) => e.unitId === unitId)
+}
+
+export const APOLOGETICS_AUDIO_FILES = [
+  'audio.mp3',
+  'transcript.txt',
+  'lecture.mp4',
+  'lecture.vtt',
+  'lecture-transcript.md',
+] as const
+
+const APOLOGETICS_LECTURE_FILES: readonly string[] = [
+  'lecture.mp4',
+  'lecture.vtt',
+  'lecture-transcript.md',
+]
+
+const APOLOGETICS_CONTENT_TYPES: Record<ApologeticsAudioFile, string> = {
+  'audio.mp3': 'audio/mpeg',
+  'transcript.txt': 'text/plain; charset=utf-8',
+  'lecture.mp4': 'video/mp4',
+  'lecture.vtt': 'text/vtt; charset=utf-8',
+  'lecture-transcript.md': 'text/markdown; charset=utf-8',
+}
 
 export type ApologeticsAudioFile = (typeof APOLOGETICS_AUDIO_FILES)[number]
 
@@ -127,26 +207,30 @@ export interface ApologeticsAudioKey {
 }
 
 /**
- * Validate route params against the whitelist: the unit must be in
- * the audio manifest (not merely a real unit — no audio, no route)
- * and the file one of the two allowed names. Traversal attempts
- * (`.`, `/`, `%`) never match a manifest id or file name.
+ * Validate route params against the whitelist: the file must be
+ * one of the allowed names and the unit must be in the matching
+ * manifest (audio files need an audio entry, lecture files a
+ * lecture entry — not merely a real unit; no media, no route).
+ * Traversal attempts (`.`, `/`, `%`) never match a manifest id
+ * or file name.
  */
 export function parseApologeticsAudioKey(
   unitId: string,
   file: string,
 ): ApologeticsAudioKey | null {
-  if (!apologeticsAudioFor(unitId)) return null
   if (!(APOLOGETICS_AUDIO_FILES as readonly string[]).includes(file)) {
     return null
   }
   const f = file as ApologeticsAudioFile
+  const inManifest = APOLOGETICS_LECTURE_FILES.includes(f)
+    ? apologeticsLectureFor(unitId)
+    : apologeticsAudioFor(unitId)
+  if (!inManifest) return null
   return {
     unitId,
     file: f,
     key: `apologetics/${unitId}/${f}`,
-    contentType:
-      f === 'audio.mp3' ? 'audio/mpeg' : 'text/plain; charset=utf-8',
+    contentType: APOLOGETICS_CONTENT_TYPES[f],
   }
 }
 

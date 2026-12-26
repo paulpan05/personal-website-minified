@@ -18,8 +18,9 @@ D existence/nature of God, E problem of evil, F science/faith,
 G comparative religion with a fair-representation rule, H atheism/
 secular objections, I cultural/moral objections, J practice lab);
 plannedTopics shrink as units land. Approaches (classical, evidential/minimal-facts,
-presuppositional, cumulative-case) are taught comparatively with
-Reformed distinctives labeled. Reading-first; lectures later.
+presuppositional, cumulative-case) are taught comparatively,
+attributed to their proponents in parallel. Reading-first;
+lectures later.
 
 - **Home** (`/` on apologetics hosts, `/apologetics` on
   localhost/Workers previews only): track list with derived counts,
@@ -104,6 +105,27 @@ Hub client. Code reads per-host credentials via
 Study does not sign you in on Apologetics, but it is the same
 account.
 
+## Governing principle (owner correction Dec 25, 2026)
+
+Be fair to both Christian and non-Christian vetted claims: apply
+the same evidence standard to every side, steelman both, and
+objectively decide which side is more likely right. The
+curriculum is tradition-neutral — it is not influenced by any
+tradition, Reformed included; no tradition is the standpoint,
+the default, or privileged in labels, cards, quiz answers, or
+model answers, and traditions are named only as attribution,
+stated in parallel with one another. Every unit lands a verdict:
+the final honest-limits bullet, headed "Verdict — which side is
+more likely right", states the verdict and its weight, the
+criteria (evidence quality/independence, explanatory
+scope/power, ad-hocness, prior sensitivity), and what would
+change it. Contested questions get a weight-favours verdict or
+an explicit underdetermination where the evidence really does
+underdetermine; no fake percentages. Practice-lab (Track J)
+verdicts judge method effectiveness. Sexuality, women,
+exclusivity, politics and prosperity are comparative and
+even-handed under the same rule.
+
 ## Content standard
 
 Typed data in `src/lib/apologetics/` (argument sections, not
@@ -173,7 +195,8 @@ one author's survey (Habermas on the empty tomb) is contested,
 not majority. Biblical statements are settled only as textual
 facts; historicity is graded on scholarship.
 
-Resurrection unit classification (73 bullets, audited against the
+Resurrection unit classification (74 bullets incl. the Dec 25, 2026
+verdict bullet, contested, audited against the
 content checklist + independent review Dec 25, 2026; counts
 derived in UI, recorded here as the audit trail):
 
@@ -185,7 +208,7 @@ derived in UI, recorded here as the audit trail):
   archaeology/opponent archive), C68 (scholars do disagree).
 - majority (14): C10, C12, C15+C16, C17, C21, C22, C23+C53, C38,
   C44, C45, C54, C61, C65, C69.
-- contested (33): C02, C03, C11, C19, C24+C25, C26, C27, C28,
+- contested (34, incl. the verdict bullet): C02, C03, C11, C19, C24+C25, C26, C27, C28,
   C30, C31, C32, C33, C35, C36, C37, C40, C41, C42, C43, C46,
   C47, C48, C49, C50, C51, C52, C55, C57, C59, C60, C62, C64,
   C67. (C32 women-witnesses argument and C57 resurrection
@@ -245,3 +268,36 @@ All 70 units generated and uploaded Dec 25, 2026 (Muse TTS,
 ~10.9 hours total, ~612 MB in R2 within existing plan limits).
 Owner listen spot-check still owed; no local transcriber was
 available for automated narration-vs-script checking.
+
+## Slide lecture pilot (foundations-logic, Dec 25, 2026)
+
+Study-Hub-style narrated slide deck, one unit end-to-end; batching
+the other 69 is a separate owner decision. Single full tier per
+unit (`lecture`): the median unit narration is 1,115 words / ~9 min
+and already one-topic, and the reading layer is the deep tier, so a
+short tier would only duplicate the summary (Leadership short-only
+precedent). Slides derive only from unit content — title
+(question/summary), section slides grouping bullets two per slide
+(heading + claim-status badge + condensed bullet text),
+connections as tables (from -> to / relation / alternative +
+status), one compare slide per objection, sources slide — with
+source footers from the items' `sourceRefs`. Narration is
+`speakable()` over the full text of each slide's items (the audio
+narration segmented by slide, plus connections/objections/sources
+text), Muse TTS voice `avocado_v2:chip` like Study lectures.
+
+Pipeline: `node scripts/apologetics-lecture-scripts.mjs <unit-id>`
+writes `~/workspace/apologetics-lectures/<unit>/scripts/lecture.json`;
+the builder is a copy of the Study pipeline at
+`~/workspace/apologetics-lectures/_pipeline/build_lecture.py`
+(tier `lecture`; the Study original is untouched), gated by
+`_pipeline/gate_lecture.py --render --require-media` (Study gate's
+DOM overlap/clipping render audit + caption/transcript parity +
+ffprobe/faststart). Objects: `apologetics/<unit>/lecture.mp4`,
+`lecture.vtt`, `lecture-transcript.md` beside the audio, same
+signed scope; measured entry + chapters in
+`APOLOGETICS_LECTURE_MANIFEST` (`src/lib/apologetics/audio.ts`)
+gate both the route whitelist and the player, which defaults to
+slides + narration with captions/chapter seek and keeps audio-only
+as a toggle. Pilot: foundations-logic, 17 slides, 2,339 narration
+words, 1,140 s, 25.3 MB. Owner watch spot-check still owed.
