@@ -22,11 +22,13 @@
 		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
 		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com",
 		// Travel portal auth provider selector (src/lib/travel/auth.ts).
-		// CF_ACCESS_TEAM_DOMAIN + TRAVEL_ACCESS_AUDS are dashboard vars
-		// only (keep_vars preserves them); deliberately NOT listed here
-		// so a deploy can never overwrite them with empty values.
-		// Until they are set the portal fails closed (403).
-		"TRAVEL_AUTH_PROVIDER": "access"
+		// Access team domain + AUD tag are not secret; pinned here
+		// (like the Google client IDs above) so deploys stay in sync
+		// with the dashboard vars set when the Access app went live
+		// Dec 26, 2026. Single Access app covers both travel hosts.
+		"TRAVEL_AUTH_PROVIDER": "access",
+		"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
+		"TRAVEL_ACCESS_AUDS": "ba3759a50498bfffd0dd21520e52b211b275c9eecb9c9112db3a68d242e6b00a"
 	},
 	"assets": {
 		"binding": "ASSETS",
