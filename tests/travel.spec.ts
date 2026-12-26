@@ -17,6 +17,8 @@ import {
 import { SOURCE_PACKS, sourcePackById } from "../src/lib/travel/source-packs";
 import {
 	DESTINATIONS,
+	REGISTRY_EXCLUSIONS,
+	SELECTION_CRITERIA,
 	filterDestinations,
 	prepTemplateForPack,
 	seedPrepItems,
@@ -91,7 +93,8 @@ test("map providers convert datum at the edge and deep-link", () => {
 test("source pack registry ids match migration seed", () => {
 	const sql =
 		readFileSync("migrations/0013_travel_portal.sql", "utf8") +
-		readFileSync("migrations/0014_travel_destinations.sql", "utf8");
+		readFileSync("migrations/0014_travel_destinations.sql", "utf8") +
+		readFileSync("migrations/0015_travel_objective_registry.sql", "utf8");
 	for (const pack of SOURCE_PACKS) {
 		expect(sql, pack.id).toContain(`('${pack.id}', '${pack.countryCode}'`);
 	}
@@ -113,7 +116,9 @@ test("source pack registry ids match migration seed", () => {
 });
 
 test("destination registry matches migration seed; prep templates derive from packs", () => {
-	const sql = readFileSync("migrations/0014_travel_destinations.sql", "utf8");
+	const sql =
+		readFileSync("migrations/0014_travel_destinations.sql", "utf8") +
+		readFileSync("migrations/0015_travel_objective_registry.sql", "utf8");
 	for (const d of DESTINATIONS) {
 		expect(sql, d.id).toContain(`('${d.id}', 'owner', '${d.name}'`);
 		const prep = seedPrepItems(d, sourcePackById(d.packId));
@@ -169,7 +174,7 @@ test("destination filter: search, region, status", () => {
 			region: "East Asia",
 			status: "wishlist",
 		}).map((d) => d.id),
-	).toEqual(expect.arrayContaining(["tokyo", "seoul"]));
+	).toEqual(expect.arrayContaining(["tokyo", "seoul", "taipei", "beijing"]));
 	expect(
 		filterDestinations(DESTINATIONS, { query: "zzzz", region: "", status: "" }),
 	).toEqual([]);
@@ -543,4 +548,80 @@ test("travel clipping gate fails on known-bad mutation (break-the-fix)", async (
 			return (await clippingFailures(page)).length;
 		})
 		.toBeGreaterThan(0);
+});
+
+test("objective registry: criteria-first coverage, origin transparency", () => {
+	// Criteria documented in code and docs.
+	expect(SELECTION_CRITERIA.length).toBeGreaterThanOrEqual(6);
+	expect(REGISTRY_EXCLUSIONS.length).toBeGreaterThan(0);
+	const docs = readFileSync("docs/travel.md", "utf8");
+	for (const heading of [
+		"Selection criteria",
+		"Geographic coverage",
+		"Source-ecosystem diversity",
+		"Prep-complexity diversity",
+		"owner-interest",
+		"objective registry",
+	]) {
+		expect(docs, heading).toContain(heading);
+	}
+	// Every inhabited continent / major region represented.
+	const regions = new Set(DESTINATIONS.map((d) => d.region));
+	for (const region of [
+		"North America",
+		"South America",
+		"Europe",
+		"Middle East",
+		"Africa",
+		"South Asia",
+		"Southeast Asia",
+		"East Asia",
+		"Central Asia",
+		"Oceania",
+	]) {
+		expect(regions.has(region), region).toBe(true);
+	}
+	// Origin split: prompt-seeded subset labeled, objective set larger.
+	const ownerInterest = DESTINATIONS.filter(
+		(d) => d.origin === "owner-interest",
+	);
+	const objective = DESTINATIONS.filter(
+		(d) => d.origin === "objective-registry",
+	);
+	expect(ownerInterest.length).toBe(9);
+	expect(objective.length).toBeGreaterThan(ownerInterest.length);
+	// Every destination states why it is in the registry; objective
+	// skeletons are wishlist with explicit gaps, never invented facts.
+	for (const d of DESTINATIONS) {
+		expect(d.rationale.length, d.id).toBeGreaterThan(10);
+		expect(sourcePackById(d.packId), d.id).not.toBeNull();
+		expect(d.lat, d.id).not.toBeNull();
+		expect(d.lng, d.id).not.toBeNull();
+	}
+	for (const d of objective) {
+		expect(d.status, d.id).toBe("wishlist");
+		expect(d.whyGo, d.id).toContain("Research TODO");
+		expect(d.checkedOn, d.id).toBe("");
+	}
+	// Flagged entries say so in their rationale.
+	for (const id of ["moscow", "jerusalem"]) {
+		expect(
+			DESTINATIONS.find((d) => d.id === id)?.rationale,
+			id,
+		).toContain("FLAGGED");
+	}
+	// Origin filter works.
+	expect(
+		filterDestinations(DESTINATIONS, {
+			query: "",
+			region: "",
+			status: "",
+			origin: "owner-interest",
+		}).length,
+	).toBe(ownerInterest.length);
+	// Source-ecosystem diversity: non-Google ecosystems present.
+	const packIds = new Set(SOURCE_PACKS.map((p) => p.id));
+	for (const id of ["cn", "kr", "jp", "ru", "th", "id", "ke", "in"]) {
+		expect(packIds.has(id), id).toBe(true);
+	}
 });

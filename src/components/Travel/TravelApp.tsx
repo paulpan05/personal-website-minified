@@ -7,6 +7,10 @@ import type {
   PortalData,
 } from '@/lib/travel/data'
 import { MAP_PROVIDERS, mapProviderForCountry } from '@/lib/travel/geo'
+import {
+  REGISTRY_EXCLUSIONS,
+  SELECTION_CRITERIA,
+} from '@/lib/travel/destinations'
 import { DestinationBrowser, PrepChecklist } from './TravelClient'
 
 /**
@@ -80,6 +84,31 @@ export function TravelHome({
 
       <DestinationBrowser summaries={data.destinations} />
 
+      <section aria-labelledby="travel-methodology">
+        <h2 id="travel-methodology">How destinations are chosen</h2>
+        <p>
+          Criteria first, cities derived — not prompt history. The
+          original prompt-seeded destinations are retained and labeled{' '}
+          <strong>owner-interest</strong>; the rest are the{' '}
+          <strong>objective registry</strong>, selected against these
+          criteria. Every card shows its origin; every destination page
+          states its rationale.
+        </p>
+        <ul className="travel-sources">
+          {SELECTION_CRITERIA.map((criterion) => (
+            <li key={criterion.title}>
+              <strong>{criterion.title}.</strong> {criterion.detail}
+            </li>
+          ))}
+        </ul>
+        <h3>Deliberately excluded</h3>
+        <ul className="travel-sources">
+          {REGISTRY_EXCLUSIONS.map((exclusion) => (
+            <li key={exclusion}>{exclusion}</li>
+          ))}
+        </ul>
+      </section>
+
       <section aria-labelledby="travel-research-workflow">
         <h2 id="travel-research-workflow">Research workflow</h2>
         <p>
@@ -149,11 +178,15 @@ export function TravelDestination({ detail }: { detail: DestinationDetail }) {
         {d.localName && d.localName !== d.name ? ` ${d.localName}` : ''}
       </h1>
       <p className="travel-meta">
-        {d.region} · {d.country} · {d.status} · {d.languages.join(', ')}
+        {d.region} · {d.country} · {d.status} · {d.origin} ·{' '}
+        {d.languages.join(', ')}
         {d.checkedOn ? ` · checked ${d.checkedOn}` : ''}
         {d.recheck ? ' · recheck before relying' : ''}
       </p>
       <p>{d.summary}</p>
+      {d.rationale ? (
+        <p className="travel-meta">Selection rationale: {d.rationale}</p>
+      ) : null}
       <p>
         <a
           href={provider.deepLink({ name: d.name, localAddress: d.localName, point })}
