@@ -18,9 +18,9 @@ export const BSB_META = {
   retrieved: "2026-12-26",
   sourceSha256: "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
   attribution: "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.",
-  citedRefs: 841,
-  uniqueLocators: 440,
-  uniqueVerses: 5180,
+  citedRefs: 856,
+  uniqueLocators: 448,
+  uniqueVerses: 5186,
   omittedVerses: 3,
 } as const
 
@@ -106,6 +106,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Genesis 3:22": "Then the LORD God said, “Behold, the man has become like one of Us, knowing good and evil. And now, lest he reach out his hand and take also from the tree of life, and eat, and live forever...”",
  "Genesis 3:23": "Therefore the LORD God banished him from the Garden of Eden to work the ground from which he had been taken.",
  "Genesis 3:24": "So He drove out the man and stationed cherubim on the east side of the Garden of Eden, along with a whirling sword of flame to guard the way to the tree of life.",
+ "Genesis 6:6": "And the LORD regretted that He had made man on the earth, and He was grieved in His heart.",
  "Genesis 15:16": "In the fourth generation your descendants will return here, for the iniquity of the Amorites is not yet complete.”",
  "Genesis 19:1": "Now the two angels arrived at Sodom in the evening, and Lot was sitting in the gateway of the city. When Lot saw them, he got up to meet them, bowed facedown,",
  "Genesis 19:2": "and said, “My lords, please turn aside into the house of your servant; wash your feet and spend the night. Then you can rise early and go on your way.” “No,” they answered, “we will spend the night in the square.”",
@@ -189,6 +190,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Exodus 21:34": "the owner of the pit shall make restitution; he must pay its owner, and the dead animal will be his.",
  "Exodus 21:35": "If a man’s ox injures his neighbor’s ox and it dies, they must sell the live one and divide the proceeds; they also must divide the dead animal.",
  "Exodus 21:36": "But if it was known that the ox had a habit of goring, yet its owner failed to restrain it, he shall pay full compensation, ox for ox, and the dead animal will be his.",
+ "Exodus 32:14": "So the LORD relented from the calamity He had threatened to bring on His people.",
  "Exodus 34:6": "Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness,",
  "Exodus 34:7": "maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the fathers on their children and grandchildren to the third and fourth generations.”",
  "Leviticus 18:22": "You must not lie with a man as with a woman; that is an abomination.",
@@ -217,6 +219,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Leviticus 25:53": "He shall be treated like a man hired from year to year, but a foreign owner must not rule over him harshly in your sight.",
  "Leviticus 25:54": "Even if he is not redeemed in any of these ways, he and his children shall be released in the Year of Jubilee.",
  "Leviticus 25:55": "For the Israelites are My servants. They are My servants, whom I brought out of the land of Egypt. I am the LORD your God.",
+ "Numbers 23:19": "God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act? Does He promise and not fulfill?",
  "Deuteronomy 4:2": "You must not add to or subtract from what I command you, so that you may keep the commandments of the LORD your God that I am giving you.",
  "Deuteronomy 6:4": "Hear, O Israel: The LORD our God, the LORD is One.",
  "Deuteronomy 6:5": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
@@ -3229,6 +3232,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Daniel 11:45": "He will pitch his royal tents between the sea and the beautiful holy mountain, but he will meet his end with no one to help him.",
  "Daniel 12:2": "And many who sleep in the dust of the earth will awake, some to everlasting life, but others to shame and everlasting contempt.",
  "Hosea 11:1": "When Israel was a child, I loved him, and out of Egypt I called My son.",
+ "Hosea 11:9": "I will not execute the full fury of My anger; I will not destroy Ephraim again. For I am God and not man—the Holy One among you—and I will not come in wrath.",
  "Amos 4:6": "“I afflicted all your cities with cleanness of teeth and all your towns with lack of bread, yet you did not return to Me,” declares the LORD.",
  "Jonah 3:1": "Then the word of the LORD came to Jonah a second time:",
  "Jonah 3:2": "“Get up! Go to the great city of Nineveh and proclaim to it the message that I give you.”",
@@ -3879,6 +3883,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "John 11:35": "Jesus wept.",
  "John 11:36": "Then the Jews said, “See how He loved him!”",
  "John 14:6": "Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me.",
+ "John 14:28": "You heard Me say, ‘I am going away, and I am coming back to you.’ If you loved Me, you would rejoice that I am going to the Father, because the Father is greater than I.",
+ "John 17:3": "Now this is eternal life, that they may know You, the only true God, and Jesus Christ, whom You have sent.",
  "John 17:17": "Sanctify them by the truth; Your word is truth.",
  "John 18:36": "Jesus answered, “My kingdom is not of this world; if it were, My servants would fight to prevent My arrest by the Jews. But now My kingdom is not of this realm.”",
  "John 19:30": "When Jesus had received the sour wine, He said, “It is finished.” And bowing His head, He yielded up His spirit.",
@@ -8417,6 +8423,13 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 11:35",
   "Romans 11:36"
  ],
+ "Deuteronomy 6:4; 1 Corinthians 8:6; John 17:3; John 14:28; Mark 13:32": [
+  "Deuteronomy 6:4",
+  "1 Corinthians 8:6",
+  "John 17:3",
+  "John 14:28",
+  "Mark 13:32"
+ ],
  "Deuteronomy 6:4; John 1:1–14; Matthew 28:19; 2 Corinthians 13:14": [
   "Deuteronomy 6:4",
   "John 1:1",
@@ -8618,6 +8631,52 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Ecclesiastes 12:12",
   "Ecclesiastes 12:13",
   "Ecclesiastes 12:14"
+ ],
+ "Ecclesiastes 1–2": [
+  "Ecclesiastes 1:1",
+  "Ecclesiastes 1:2",
+  "Ecclesiastes 1:3",
+  "Ecclesiastes 1:4",
+  "Ecclesiastes 1:5",
+  "Ecclesiastes 1:6",
+  "Ecclesiastes 1:7",
+  "Ecclesiastes 1:8",
+  "Ecclesiastes 1:9",
+  "Ecclesiastes 1:10",
+  "Ecclesiastes 1:11",
+  "Ecclesiastes 1:12",
+  "Ecclesiastes 1:13",
+  "Ecclesiastes 1:14",
+  "Ecclesiastes 1:15",
+  "Ecclesiastes 1:16",
+  "Ecclesiastes 1:17",
+  "Ecclesiastes 1:18",
+  "Ecclesiastes 2:1",
+  "Ecclesiastes 2:2",
+  "Ecclesiastes 2:3",
+  "Ecclesiastes 2:4",
+  "Ecclesiastes 2:5",
+  "Ecclesiastes 2:6",
+  "Ecclesiastes 2:7",
+  "Ecclesiastes 2:8",
+  "Ecclesiastes 2:9",
+  "Ecclesiastes 2:10",
+  "Ecclesiastes 2:11",
+  "Ecclesiastes 2:12",
+  "Ecclesiastes 2:13",
+  "Ecclesiastes 2:14",
+  "Ecclesiastes 2:15",
+  "Ecclesiastes 2:16",
+  "Ecclesiastes 2:17",
+  "Ecclesiastes 2:18",
+  "Ecclesiastes 2:19",
+  "Ecclesiastes 2:20",
+  "Ecclesiastes 2:21",
+  "Ecclesiastes 2:22",
+  "Ecclesiastes 2:23",
+  "Ecclesiastes 2:24",
+  "Ecclesiastes 2:25",
+  "Ecclesiastes 2:26"
  ],
  "Ecclesiastes 3:11; 12:13": [
   "Ecclesiastes 3:11",
@@ -9534,6 +9593,14 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Deuteronomy 15:23",
   "Deuteronomy 23:15",
   "Deuteronomy 23:16"
+ ],
+ "Exodus 32:14; Jonah 3:10": [
+  "Exodus 32:14",
+  "Jonah 3:10"
+ ],
+ "Exodus 32:14; Malachi 3:6": [
+  "Exodus 32:14",
+  "Malachi 3:6"
  ],
  "Exodus 34:6–7; 1 John 4:8, 16; Isaiah 40; Malachi 3:6; James 1:17; Psalms 13; 88": [
   "Exodus 34:6",
@@ -12136,6 +12203,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 8:28",
   "Matthew 27:45",
   "Matthew 27:46"
+ ],
+ "Genesis 6:6; Exodus 32:14; Jonah 3:10; Malachi 3:6": [
+  "Genesis 6:6",
+  "Exodus 32:14",
+  "Jonah 3:10",
+  "Malachi 3:6"
  ],
  "Hebrews 1": [
   "Hebrews 1:1",
@@ -14754,6 +14827,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 10:16",
   "Romans 10:17"
  ],
+ "John 17:3; John 20:28": [
+  "John 17:3",
+  "John 20:28"
+ ],
  "John 1:1–14; Colossians 1:15–17; Hebrews 1:1–3; Matthew 28:19": [
   "John 1:1",
   "John 1:2",
@@ -14775,6 +14852,30 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Hebrews 1:1",
   "Hebrews 1:2",
   "Hebrews 1:3",
+  "Matthew 28:19"
+ ],
+ "John 1:1–14; John 20:28; Philippians 2:6–11; Matthew 28:19": [
+  "John 1:1",
+  "John 1:2",
+  "John 1:3",
+  "John 1:4",
+  "John 1:5",
+  "John 1:6",
+  "John 1:7",
+  "John 1:8",
+  "John 1:9",
+  "John 1:10",
+  "John 1:11",
+  "John 1:12",
+  "John 1:13",
+  "John 1:14",
+  "John 20:28",
+  "Philippians 2:6",
+  "Philippians 2:7",
+  "Philippians 2:8",
+  "Philippians 2:9",
+  "Philippians 2:10",
+  "Philippians 2:11",
   "Matthew 28:19"
  ],
  "John 1:1–14; Matthew 28:19": [
@@ -15982,6 +16083,17 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  ],
  "Mark 13:32": [
   "Mark 13:32"
+ ],
+ "Mark 13:32; Philippians 2:6–11; Numbers 23:19; Hosea 11:9": [
+  "Mark 13:32",
+  "Philippians 2:6",
+  "Philippians 2:7",
+  "Philippians 2:8",
+  "Philippians 2:9",
+  "Philippians 2:10",
+  "Philippians 2:11",
+  "Numbers 23:19",
+  "Hosea 11:9"
  ],
  "Mark 15:33–16:8; Matthew 27:57–28:15; Luke 23:50–24:53; John 19:31–20:29": [
   "Mark 15:33",
