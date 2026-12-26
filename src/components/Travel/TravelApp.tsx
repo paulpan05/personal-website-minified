@@ -12,6 +12,28 @@ import {
   SELECTION_CRITERIA,
 } from '@/lib/travel/destinations'
 import { DestinationBrowser, PrepChecklist } from './TravelClient'
+import { TravelMap, type MapKeys } from './TravelMap'
+import {
+  MAP_PROVIDER_REGISTRY,
+  sourceLink,
+} from '@/lib/travel/registry'
+
+/** Browser map keys are public, domain-restricted values; read
+ * server-side from env so dashboard vars work without rebuild.
+ * Unset = key-gated SDK inert, MapLibre fallback renders. */
+function configuredMapKeys(): MapKeys {
+  const keys: Record<string, string> = {}
+  const extraKeys: Record<string, string> = {}
+  for (const def of MAP_PROVIDER_REGISTRY) {
+    if (def.keyEnvVar && process.env[def.keyEnvVar]) {
+      keys[def.id] = process.env[def.keyEnvVar] as string
+    }
+    if (def.extraKeyEnvVar && process.env[def.extraKeyEnvVar]) {
+      extraKeys[def.id] = process.env[def.extraKeyEnvVar] as string
+    }
+  }
+  return { keys, extraKeys }
+}
 
 /**
  * Travel portal surfaces: destination-first trip prep (owner
@@ -187,15 +209,38 @@ export function TravelDestination({ detail }: { detail: DestinationDetail }) {
       {d.rationale ? (
         <p className="travel-meta">Selection rationale: {d.rationale}</p>
       ) : null}
-      <p>
-        <a
-          href={provider.deepLink({ name: d.name, localAddress: d.localName, point })}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Open in {provider.label} ↗
-        </a>
-      </p>
+      {point ? (
+        <section aria-labelledby="travel-map">
+          <h2 id="travel-map">Map</h2>
+          <TravelMap
+            countryCode={d.countryCode}
+            center={point}
+            markers={[
+              { name: d.name, point },
+              ...places
+                .filter((place) => place.lat !== null && place.lng !== null)
+                .map((place) => ({
+                  name: place.name,
+                  point: { lat: place.lat as number, lng: place.lng as number },
+                })),
+            ]}
+            mapKeys={configuredMapKeys()}
+          />
+          <p>
+            <a
+              href={provider.deepLink({
+                name: d.name,
+                localAddress: d.localName,
+                point,
+              })}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open in {provider.label} app ↗
+            </a>
+          </p>
+        </section>
+      ) : null}
 
       <PrepSection title="Why go" body={d.whyGo} />
       <PrepSection title="Best season / weather" body={d.bestSeason} />
@@ -288,11 +333,29 @@ export function TravelDestination({ detail }: { detail: DestinationDetail }) {
             {pack.sources.map((source) => (
               <li key={source.name}>
                 <strong>
-                  {source.name}
-                  {source.localName ? ` ${source.localName}` : ''}
+                  {sourceLink(pack.id, source.name) ? (
+                    <a
+                      href={sourceLink(pack.id, source.name)?.url}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {source.name}
+                      {source.localName ? ` ${source.localName}` : ''} ↗
+                    </a>
+                  ) : (
+                    <>
+                      {source.name}
+                      {source.localName ? ` ${source.localName}` : ''}
+                    </>
+                  )}
                 </strong>{' '}
                 <span className="travel-meta">
                   {source.kind} · {source.language}
+                  {sourceLink(pack.id, source.name)
+                    ? sourceLink(pack.id, source.name)?.urlVerified
+                      ? ''
+                      : ' · URL unverified'
+                    : ' · URL unverified'}
                 </span>
                 <br />
                 {source.note}
@@ -402,11 +465,27 @@ export function TravelSourcePacks({ data }: { data: PortalData }) {
                 {pack.sources.map((source) => (
                   <li key={source.name}>
                     <strong>
-                      {source.name}
-                      {source.localName ? ` ${source.localName}` : ''}
+                      {sourceLink(pack.id, source.name) ? (
+                        <a
+                          href={sourceLink(pack.id, source.name)?.url}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {source.name}
+                          {source.localName ? ` ${source.localName}` : ''} ↗
+                        </a>
+                      ) : (
+                        <>
+                          {source.name}
+                          {source.localName ? ` ${source.localName}` : ''}
+                        </>
+                      )}
                     </strong>{' '}
                     <span className="travel-meta">
                       {source.kind} · {source.language}
+                      {sourceLink(pack.id, source.name)?.urlVerified
+                        ? ''
+                        : ' · URL unverified'}
                     </span>
                     <br />
                     {source.note}

@@ -94,11 +94,14 @@ flag, gaps are explicit research TODOs, nothing invented.
 
 Owner correction Dec 26, 2026: "you hard steered to only the
 cities I prompted you on, it should be objective." The first
-9 destinations were prompt-seeded from owner context
+destinations were prompt-seeded from owner context
 (remote-work candidates Hong Kong/Lisbon/Mérida/Astana, China
-specimen Guangzhou, Tokyo/Seoul, Los Angeles/New York) and are
-retained, labeled **owner-interest** (`origin` column + UI tag
-+ filter) — they are not the objective set. Migration `0015`
+specimen Guangzhou, Tokyo/Seoul) and are retained, labeled
+**owner-interest** (`origin` column + UI tag + filter) — they
+are not the objective set. Los Angeles/New York were initially
+seeded the same way and reclassified objective-registry
+Dec 26, 2026 (global-significance criteria; no assumed home
+base or personal context). Migration `0015`
 adds the **objective registry**: criteria first, cities derived
 from criteria. Criteria (also in-app, `SELECTION_CRITERIA` in
 `src/lib/travel/destinations.ts`):
@@ -158,11 +161,64 @@ New country = new pack (sources, language, map provider, datum,
 practicalities), not new code. China pack first non-Western:
 Amap/Baidu/Dianping/Xiaohongshu/Ctrip/Fliggy/12306/Baidu search,
 GCJ-02/BD-09 handling in `src/lib/travel/geo.ts` (canonical
-WGS-84 stored; convert at provider edge). Map abstraction:
-OSM/MapLibre keyless default embed, Amap/Baidu/Naver/Kakao deep
-links; embedded Amap waits for a verified free-tier key path.
-Local-language research via cloud browser; owner logs into his
-own accounts if a login wall blocks (never raw passwords).
+WGS-84 stored; convert at provider edge). Local-language
+research via cloud browser; owner logs into his own accounts
+if a login wall blocks (never raw passwords).
+
+### Map libraries (embedded SDKs, registry-driven)
+
+Owner Dec 24, 2026: "embed each country's maps" +
+"incorporate sources and libraries from other countries";
+Dec 26 corrections: integrate the libraries (not hard-coded
+map URLs), no hard-coded various URLs. All provider/source
+URLs, SDK loader templates, deep-link templates, key env vars,
+free-tier/eligibility notes, and verification dates live as
+data in `src/lib/travel/registry.ts`; logic consumes it and a
+grep-enforced test fails on external URL literals elsewhere
+in travel code. Destination pages embed one interactive map
+(`TravelMap`) with center + place markers, datum converted
+per provider; deep links remain a secondary "open in app"
+action. Source-pack entries link to verified official URLs
+from the registry or render "URL unverified" — never guessed.
+
+Provider matrix (verified Dec 26, 2026; details in registry):
+
+| Provider | Ecosystem | SDK | Key env var | Status |
+|---|---|---|---|---|
+| MapLibre GL + OSM | default everywhere | npm `maplibre-gl` | — keyless | **renders live today** (OSMF tile policy: light use, attribution, Referer) |
+| Amap 高德 | China | npm `@amap/amap-jsapi-loader`, JS API 2.0, GCJ-02 | `TRAVEL_MAP_AMAP_KEY` + `TRAVEL_MAP_AMAP_SECURITY_CODE` | integrated, key-gated |
+| Baidu 百度 | China (alt) | script BMapGL, BD-09 | `TRAVEL_MAP_BAIDU_AK` | integrated, key-gated |
+| Tencent 腾讯 | China (alt) | script TMap GL, GCJ-02 | `TRAVEL_MAP_TENCENT_KEY` | integrated, key-gated |
+| Naver 네이버 | Korea | script Web Dynamic Map v3 (`ncpKeyId`) | `TRAVEL_MAP_NAVER_KEY_ID` | integrated, key-gated |
+| Kakao 카카오 | Korea (alt) | script Maps JS SDK | `TRAVEL_MAP_KAKAO_JS_KEY` | integrated, key-gated |
+| Yandex Яндекс | Russia/CIS | script JS API 3.0 (`ymaps3`) | `TRAVEL_MAP_YANDEX_KEY` | integrated, key-gated |
+
+Key setup (owner registration only; Muse creates no accounts,
+no paid keys, no added cost): set the env var as a plain
+Worker variable (browser keys are public + domain-restricted;
+register both travel hosts + localhost in each console),
+redeploy not required for var-only change via dashboard.
+Until then the destination page shows MapLibre fallback with
+an explicit "key not configured" notice + registration link.
+
+Eligibility / free tier, checked Dec 26, 2026 (full text in
+registry): Amap domestic real-name verification generally
+expects Chinese mobile + ID; overseas path is Alibaba Cloud
+marketplace (Dynamic Maps JS 10,000 free/month then paid —
+cap/alert or don't enable). Baidu/Tencent similar China KYC,
+foreign path unclear. Kakao: free JS SDK quota (300k/day
+class, first app), domain registration, no Korean ID known
+required. Naver: NAVER Cloud Platform account + Maps app,
+monthly free amounts for the primary account only, set usage
+limits, payment method may be required at signup. Yandex:
+free license to 2.5M requests/year, Yandex ID + referer-
+restricted key. Overage billing must never be enabled —
+free tier or fallback.
+
+CSP: the site CSP is deliberately partial (frame/base/object/
+form only), so SDK script/connect/img domains are not blocked
+today; registry `cspDomains` lists what a future strict CSP
+must allow per provider, scoped to travel hosts.
 
 ## Research workflow
 
@@ -213,3 +269,12 @@ apologetics, workers.dev/preview): 404. Other surfaces' routes
    to prod D1 before merge (old code ignores new columns/rows
    safely), origin tags + methodology live, signed-out 302 +
    isolation re-verified.
+
+
+No assumed home base: New York and Los Angeles are ordinary
+objective-registry destinations (owner correction Dec 26,
+2026: "you should not assume new york is my home base").
+No destination, pack, template, or doc assumes residence,
+departure origin, or personal context; JFK knowledge stays
+as origin-neutral airport prep. Migration `0016`; test bans
+home-base/residence framing strings in registry data.

@@ -9,10 +9,12 @@
  * stored rows keep `lat`/`lng` (WGS-84) plus the datum they were
  * captured in, never a silently-mixed pair.
  *
- * No paid keys anywhere: default embedded map is MapLibre/OSM
- * (keyless, attribution), China/Korea/Japan handoff is deep links
- * into the local map apps. Amap JS API embedding stays behind this
- * interface until a free-tier key path is verified (plan §5).
+ * Embedded maps use each ecosystem's real JS library (MapLibre
+ * GL keyless default; Amap/Baidu/Tencent/Kakao/Naver/Yandex SDKs
+ * key-gated via env, MapLibre fallback when a key is absent).
+ * All provider URLs/templates live in registry.ts as data —
+ * no hard-coded external URLs in logic (owner correction
+ * Dec 26, 2026). Deep links are a secondary action only.
  */
 
 export interface LatLng {
@@ -112,8 +114,16 @@ export function convertDatum(point: LatLng, from: Datum, to: Datum): LatLng {
 }
 
 /* ------------------------------------------------------------------ */
-/* Map providers: one interface, per-country adapter                  */
+/* Map providers: registry data + datum conversion at the edge        */
 /* ------------------------------------------------------------------ */
+
+import {
+  MAP_PROVIDER_REGISTRY,
+  fillTemplate,
+  mapProviderDef,
+  mapProvidersForCountry,
+  type MapProviderDef,
+} from './registry'
 
 export interface MapPlace {
   name: string
@@ -127,101 +137,86 @@ export interface MapProvider {
   id: string
   label: string
   datum: Datum
-  /** Deep link that opens the place in the provider's app/site. */
+  def: MapProviderDef
+  /** Secondary action: open the place in the provider's app/site. */
   deepLink(place: MapPlace): string
-  /** Embeddable map URL, or null when deep-link-only (no key). */
-  embedUrl(place: MapPlace): string | null
 }
 
-const q = (s: string) => encodeURIComponent(s)
-
-export const osmProvider: MapProvider = {
-  id: 'osm',
-  label: 'OpenStreetMap',
-  datum: 'wgs84',
-  deepLink(place) {
-    return place.point
-      ? `https://www.openstreetmap.org/?mlat=${place.point.lat}&mlon=${place.point.lng}#map=16/${place.point.lat}/${place.point.lng}`
-      : `https://www.openstreetmap.org/search?query=${q(place.name)}`
-  },
-  embedUrl(place) {
-    if (!place.point) return null
-    const { lat, lng } = place.point
-    const d = 0.01
-    return `https://www.openstreetmap.org/export/embed.html?bbox=${lng - d}%2C${lat - d}%2C${lng + d}%2C${lat + d}&layer=mapnik&marker=${lat}%2C${lng}`
-  },
+function providerFromDef(def: MapProviderDef): MapProvider {
+  return {
+    id: def.id,
+    label: def.label,
+    datum: def.datum,
+    def,
+    deepLink(place) {
+      if (!place.point) {
+        return fillTemplate(def.searchTemplate, {
+          name: place.name,
+          address: place.localAddress ?? place.name,
+        })
+      }
+      const converted = convertDatum(place.point, 'wgs84', def.datum)
+      return fillTemplate(def.deepLinkTemplate, {
+        lat: converted.lat,
+        lng: converted.lng,
+        name: place.name,
+        address: place.localAddress ?? place.name,
+      })
+    },
+  }
 }
 
-export const amapProvider: MapProvider = {
-  id: 'amap',
-  label: 'Amap 高德地图',
-  datum: 'gcj02',
-  deepLink(place) {
-    if (place.point) {
-      const gcj = convertDatum(place.point, 'wgs84', 'gcj02')
-      return `https://uri.amap.com/marker?position=${gcj.lng},${gcj.lat}&name=${q(place.name)}&coordinate=gaode&callnative=1`
-    }
-    return `https://uri.amap.com/search?keyword=${q(place.localAddress ?? place.name)}&callnative=1`
-  },
-  // Embedded Amap JS API needs a developer key; deep-link only
-  // until a free-tier path is verified. No added cost rule.
-  embedUrl: () => null,
-}
+export const MAP_PROVIDERS: Record<string, MapProvider> = Object.fromEntries(
+  MAP_PROVIDER_REGISTRY.map((def) => [def.id, providerFromDef(def)]),
+)
 
-export const baiduProvider: MapProvider = {
-  id: 'baidu',
-  label: 'Baidu Maps 百度地图',
-  datum: 'bd09',
-  deepLink(place) {
-    if (place.point) {
-      const bd = convertDatum(place.point, 'wgs84', 'bd09')
-      return `https://api.map.baidu.com/marker?location=${bd.lat},${bd.lng}&title=${q(place.name)}&content=${q(place.localAddress ?? place.name)}&output=html&coord_type=bd09ll`
-    }
-    return `https://api.map.baidu.com/geocoder?address=${q(place.localAddress ?? place.name)}&output=html`
-  },
-  embedUrl: () => null,
-}
+export const osmProvider = MAP_PROVIDERS.osm
+export const amapProvider = MAP_PROVIDERS.amap
+export const baiduProvider = MAP_PROVIDERS.baidu
+export const naverProvider = MAP_PROVIDERS.naver
+export const kakaoProvider = MAP_PROVIDERS.kakao
+export const tencentProvider = MAP_PROVIDERS.tencent
+export const yandexProvider = MAP_PROVIDERS.yandex
 
-export const naverProvider: MapProvider = {
-  id: 'naver',
-  label: 'Naver Map 네이버지도',
-  datum: 'wgs84',
-  deepLink(place) {
-    return place.point
-      ? `https://map.naver.com/p/search/${q(place.name)}?c=${place.point.lng},${place.point.lat},16,0,0,0,dh`
-      : `https://map.naver.com/p/search/${q(place.localAddress ?? place.name)}`
-  },
-  embedUrl: () => null,
-}
-
-export const kakaoProvider: MapProvider = {
-  id: 'kakao',
-  label: 'KakaoMap 카카오맵',
-  datum: 'wgs84',
-  deepLink(place) {
-    return place.point
-      ? `https://map.kakao.com/link/map/${q(place.name)},${place.point.lat},${place.point.lng}`
-      : `https://map.kakao.com/link/search/${q(place.localAddress ?? place.name)}`
-  },
-  embedUrl: () => null,
-}
-
-export const MAP_PROVIDERS: Record<string, MapProvider> = {
-  osm: osmProvider,
-  amap: amapProvider,
-  baidu: baiduProvider,
-  naver: naverProvider,
-  kakao: kakaoProvider,
-}
-
-/** Default provider per country code; OSM everywhere else. */
+/** Primary local-ecosystem provider per country; MapLibre/OSM else. */
 export function mapProviderForCountry(countryCode: string): MapProvider {
-  switch (countryCode.toUpperCase()) {
-    case 'CN':
-      return amapProvider
-    case 'KR':
-      return naverProvider
-    default:
-      return osmProvider
+  return MAP_PROVIDERS[mapProvidersForCountry(countryCode)[0].id]
+}
+
+export function mapProviderById(id: string): MapProvider {
+  return MAP_PROVIDERS[mapProviderDef(id)?.id ?? 'osm']
+}
+
+export interface MapPlan {
+  /** Provider whose SDK should render (fallback applied). */
+  render: MapProviderDef
+  /** Local-ecosystem provider the destination belongs to. */
+  local: MapProviderDef
+  /** True when local SDK is key-gated and no key is configured. */
+  keyMissing: boolean
+  keyEnvVar: string | null
+}
+
+/**
+ * Resolve what renders for a destination given configured keys.
+ * Keyless MapLibre always renders; a local SDK renders only when
+ * its env key exists, otherwise MapLibre fallback + explicit
+ * key-not-configured state. Pure — unit-tested with mocked env.
+ */
+export function resolveMapPlan(
+  countryCode: string,
+  preferredProviderId: string | null,
+  configuredEnvVars: ReadonlySet<string>,
+): MapPlan {
+  const candidates = mapProvidersForCountry(countryCode)
+  const local =
+    candidates.find((c) => c.id === preferredProviderId) ?? candidates[0]
+  const keyMissing =
+    local.keyEnvVar !== null && !configuredEnvVars.has(local.keyEnvVar)
+  return {
+    render: keyMissing ? (mapProviderDef('osm') as MapProviderDef) : local,
+    local,
+    keyMissing,
+    keyEnvVar: local.keyEnvVar,
   }
 }
