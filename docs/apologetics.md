@@ -215,3 +215,33 @@ tracks A–J (above).
 Remember Workers Builds branch previews share production D1:
 signed-in writes from a preview hit production progress data. Do
 not sign in and write on a preview.
+
+## Unit audio (all 70 units, Dec 25, 2026)
+
+Narration derived only from unit content (title, question, summary,
+section titles, bullet headings + text; claim ids/citation/status
+markers and markdown stripped, numbers/abbreviations spelled
+speakably — `src/lib/apologetics/audio.ts`). Synthesis is Muse TTS
+(zero marginal cost, one default voice, serial pace), never paid
+TTS. Pipeline:
+
+1. `node scripts/apologetics-audio-scripts.mjs <unit-id>…` writes
+   scripts + manifest to `~/workspace/apologetics-audio/`.
+2. `/opt/hatch/bin/tts synthesize-script --script
+   ~/workspace/apologetics-audio/scripts/<unit>.tts.txt --speaker
+   Narrator=default --output
+   ~/workspace/apologetics-audio/audio/<unit>.mp3`
+3. Upload mp3 + script (as transcript) to private R2
+   `study-lectures` keys `apologetics/<unit>/audio.mp3` and
+   `apologetics/<unit>/transcript.txt` (transcript served from R2,
+   not bundled). Add a measured entry to
+   `APOLOGETICS_AUDIO_MANIFEST`; the player renders only for
+   manifest units and the route whitelists them.
+
+Serving mirrors lectures: `GET /api/apologetics-audio/[unit]/[file]`,
+apologetics hosts only, signed expiring media token
+(`scope=apologetics:<unit>`), Range/ETag, no download affordance.
+All 70 units generated and uploaded Dec 25, 2026 (Muse TTS,
+~10.9 hours total, ~612 MB in R2 within existing plan limits).
+Owner listen spot-check still owed; no local transcriber was
+available for automated narration-vs-script checking.

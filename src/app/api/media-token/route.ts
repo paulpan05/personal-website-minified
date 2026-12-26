@@ -1,4 +1,8 @@
-import { studyApiHostBlock } from '@/lib/study/host-guard'
+import { parseApologeticsAudioKey } from '@/lib/apologetics/audio'
+import {
+  apologeticsApiHostBlock,
+  studyApiHostBlock,
+} from '@/lib/study/host-guard'
 import {
   parseGpuPlatformKey,
   parseLectureKey,
@@ -13,6 +17,7 @@ export const dynamic = 'force-dynamic'
  * GET /api/media-token?scope=lecture:<section>:<unit>
  * GET /api/media-token?scope=library:<family>:<language>
  * GET /api/media-token?scope=gpu-platform:<family>:<platform>
+ * GET /api/media-token?scope=apologetics:<unit>  (apologetics hosts)
  *
  * Not auth-gated: signed-out users consume content; the token only
  * stops permanent hotlinking of direct media URLs. Cheap per-IP
@@ -40,6 +45,13 @@ function rateLimited(request: Request): boolean {
 
 function scopeDir(scope: string): string | null {
   const parts = scope.split(':')
+  if (parts[0] === 'apologetics') {
+    if (parts.length !== 2) return null
+    const parsed = parseApologeticsAudioKey(parts[1], 'audio.mp3')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
   if (parts.length !== 3) return null
   const [kind, a, b] = parts
   const parsed =
@@ -55,12 +67,16 @@ function scopeDir(scope: string): string | null {
 }
 
 export async function GET(request: Request): Promise<Response> {
-  const block = studyApiHostBlock(request)
+  const scope = new URL(request.url).searchParams.get('scope') ?? ''
+  // Apologetics audio tokens issue only on apologetics hosts;
+  // study media tokens only on study hosts. Dev/preview serves both.
+  const block = scope.startsWith('apologetics:')
+    ? apologeticsApiHostBlock(request)
+    : studyApiHostBlock(request)
   if (block) return block
   if (rateLimited(request)) {
     return Response.json({ error: 'rate limited' }, { status: 429 })
   }
-  const scope = new URL(request.url).searchParams.get('scope') ?? ''
   const dir = scopeDir(scope)
   if (!dir) {
     return Response.json({ error: 'unknown media scope' }, { status: 404 })

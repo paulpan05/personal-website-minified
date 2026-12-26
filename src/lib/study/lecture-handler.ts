@@ -74,8 +74,12 @@ export async function handleGpuPlatformGet(
   return serveLectureObject(request, parsed)
 }
 
-/** Shared R2 serving: Range/ETag/cache semantics for all routes. */
-async function serveLectureObject(
+/**
+ * Shared R2 serving: Range/ETag/cache semantics for all routes.
+ * Also used by apologetics audio (src/lib/apologetics/audio-handler.ts):
+ * same bucket, same signed-token scope rule (unit directory).
+ */
+export async function serveLectureObject(
   request: Request,
   parsed: { key: string; contentType: string },
 ): Promise<Response> {
