@@ -521,9 +521,11 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	// Home -> unit reading.
 	await page.locator(`a[href="/apologetics/${UNIT.id}"]`).first().click();
 	await expect(page).toHaveURL(new RegExp(`${UNIT.id}$`));
-	await expect(page.getByText("The question, steelmanned")).toBeVisible();
-	await expect(page.getByText("Honest limits")).toBeVisible();
-	await expect(page.getByText("Go deeper")).toBeVisible();
+	await expect(
+		page.getByRole("heading", { name: "The question, steelmanned" }),
+	).toBeVisible();
+	await expect(page.getByRole("heading", { name: "Honest limits" })).toBeVisible();
+	await expect(page.getByRole("heading", { name: "Go deeper" })).toBeVisible();
 
 	// Mark complete persists in browser-local progress.
 	await page.getByRole("button", { name: "Mark unit complete" }).click();
@@ -543,7 +545,9 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 
 	// Back navigation returns to the unit.
 	await page.goBack();
-	await expect(page.getByText("The question, steelmanned")).toBeVisible();
+	await expect(
+		page.getByRole("heading", { name: "The question, steelmanned" }),
+	).toBeVisible();
 
 	// Unit -> quiz: answer through to a result.
 	await page

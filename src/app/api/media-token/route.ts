@@ -1,4 +1,4 @@
-import { parseApologeticsAudioKey } from '@/lib/apologetics/audio'
+import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
 import {
   apologeticsApiHostBlock,
   studyApiHostBlock,
@@ -47,7 +47,7 @@ function scopeDir(scope: string): string | null {
   const parts = scope.split(':')
   if (parts[0] === 'apologetics') {
     if (parts.length !== 2) return null
-    const parsed = parseApologeticsAudioKey(parts[1], 'audio.mp3')
+    const parsed = parseApologeticsLectureKey(parts[1], 'lecture.mp4')
     return parsed
       ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
       : null
@@ -68,7 +68,7 @@ function scopeDir(scope: string): string | null {
 
 export async function GET(request: Request): Promise<Response> {
   const scope = new URL(request.url).searchParams.get('scope') ?? ''
-  // Apologetics audio tokens issue only on apologetics hosts;
+  // Apologetics lecture tokens issue only on apologetics hosts;
   // study media tokens only on study hosts. Dev/preview serves both.
   const block = scope.startsWith('apologetics:')
     ? apologeticsApiHostBlock(request)

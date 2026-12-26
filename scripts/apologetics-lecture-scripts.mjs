@@ -37,10 +37,10 @@
  * grouping fits is the longest bullet split at a sentence
  * boundary into two items (second marked continued), then
  * grouping retries; the words themselves are unchanged.
- * Narration per slide is speakable() (src/lib/apologetics/audio.ts)
+ * Narration per slide is speakable() (src/lib/apologetics/lecture.ts)
  * applied to the full text of the items on that slide — the
- * existing audio narration segmented by slide, plus the
- * connections/objections/sources text the audio script omits.
+ * unit reading segmented by slide, plus the
+ * connections/objections/sources text.
  * Source footer per slide comes from the items' sourceRefs
  * (registry short label + locator); a footer too short to be
  * useful is expanded with unit/track context, never invented
@@ -61,7 +61,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 
 // Resolve the app's "@/..." alias and extensionless relative imports
 // to .ts files so plain Node can import the content modules (same
-// pattern as scripts/apologetics-audio-scripts.mjs).
+// pattern as scripts/citation-coverage.mjs).
 register(
   'data:text/javascript,' +
     encodeURIComponent(`
@@ -89,7 +89,7 @@ const { APOLOGETICS_UNITS } = await import(
   pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
 )
 const { speakable } = await import(
-  pathToFileURL(join(ROOT, 'src/lib/apologetics/audio.ts')).href
+  pathToFileURL(join(ROOT, 'src/lib/apologetics/lecture.ts')).href
 )
 const { SOURCE_BY_ID } = await import(
   pathToFileURL(join(ROOT, 'src/lib/study/sources.ts')).href
@@ -200,14 +200,15 @@ function decadeWords(digits) {
 
 /**
  * Lecture narration must contain no digits (gate_lecture.py bans
- * them), but speakable() in audio.ts deliberately leaves some
+ * them), but speakable() in lecture.ts deliberately leaves some
  * digit tokens untouched — unit/track cross-refs (B8, E3),
  * manuscript sigla (P52), decades (the 50s, 1970s), folio and
  * Stephanus refs (Sanhedrin 43a, Euthyphro 10a-11b), claim ids
  * with a letter suffix or in a range (H6-05b, C15-C19), glued
  * forms (chapter1), and ISBN/DOI identifiers in source titles.
  * Fix that here, generator-side only: speakable() itself is NOT
- * changed, because the audio manifest hashes its output.
+ * changed, because synthesized lecture narration already
+ * embodies its output; changing it would stale every lecture.
  * Claim ids and ISBN/DOI identifiers are cross-reference only
  * and are dropped (slide text keeps them), matching how
  * speakable() already drops plain claim ids; everything else

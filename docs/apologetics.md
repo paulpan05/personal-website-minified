@@ -19,8 +19,8 @@ G comparative religion with a fair-representation rule, H atheism/
 secular objections, I cultural/moral objections, J practice lab);
 plannedTopics shrink as units land. Approaches (classical, evidential/minimal-facts,
 presuppositional, cumulative-case) are taught comparatively,
-attributed to their proponents in parallel. Reading-first;
-lectures later.
+attributed to their proponents in parallel. Reading-first,
+with a narrated slide lecture per unit (below).
 
 - **Home** (`/` on apologetics hosts, `/apologetics` on
   localhost/Workers previews only): track list with derived counts,
@@ -239,65 +239,51 @@ Remember Workers Builds branch previews share production D1:
 signed-in writes from a preview hit production progress data. Do
 not sign in and write on a preview.
 
-## Unit audio (all 70 units, Dec 25, 2026)
+## Slide lectures (all 70 units, Dec 25, 2026)
 
-Narration derived only from unit content (title, question, summary,
-section titles, bullet headings + text; claim ids/citation/status
-markers and markdown stripped, numbers/abbreviations spelled
-speakably — `src/lib/apologetics/audio.ts`). Synthesis is Muse TTS
-(zero marginal cost, one default voice, serial pace), never paid
-TTS. Pipeline:
+Study-Hub-style narrated slide deck per unit, single full tier
+(`lecture`): the median unit narration is ~1,115 words and
+already one-topic, and the reading layer is the deep tier, so a
+short tier would only duplicate the summary (Leadership
+short-only precedent). Slides derive only from unit content —
+title (question/summary), section slides grouping bullets two
+per slide (heading + claim-status badge + condensed bullet
+text), connections as tables (from -> to / relation /
+alternative + status), one compare slide per objection, sources
+slide — with source footers from the items' `sourceRefs`.
+Narration is `speakable()` (`src/lib/apologetics/lecture.ts`)
+over the full text of each slide's items (the unit reading
+segmented by slide, plus connections/objections/sources text),
+Muse TTS voice `avocado_v2:chip` like Study lectures, zero
+marginal cost, paced at jobs<=2 with retry/backoff. Every unit
+includes its verdict bullet in slides and narration.
 
-1. `node scripts/apologetics-audio-scripts.mjs <unit-id>…` writes
-   scripts + manifest to `~/workspace/apologetics-audio/`.
-2. `/opt/hatch/bin/tts synthesize-script --script
-   ~/workspace/apologetics-audio/scripts/<unit>.tts.txt --speaker
-   Narrator=default --output
-   ~/workspace/apologetics-audio/audio/<unit>.mp3`
-3. Upload mp3 + script (as transcript) to private R2
-   `study-lectures` keys `apologetics/<unit>/audio.mp3` and
-   `apologetics/<unit>/transcript.txt` (transcript served from R2,
-   not bundled). Add a measured entry to
-   `APOLOGETICS_AUDIO_MANIFEST`; the player renders only for
-   manifest units and the route whitelists them.
-
-Serving mirrors lectures: `GET /api/apologetics-audio/[unit]/[file]`,
-apologetics hosts only, signed expiring media token
-(`scope=apologetics:<unit>`), Range/ETag, no download affordance.
-All 70 units generated and uploaded Dec 25, 2026 (Muse TTS,
-~10.9 hours total, ~612 MB in R2 within existing plan limits).
-Owner listen spot-check still owed; no local transcriber was
-available for automated narration-vs-script checking.
-
-## Slide lecture pilot (foundations-logic, Dec 25, 2026)
-
-Study-Hub-style narrated slide deck, one unit end-to-end; batching
-the other 69 is a separate owner decision. Single full tier per
-unit (`lecture`): the median unit narration is 1,115 words / ~9 min
-and already one-topic, and the reading layer is the deep tier, so a
-short tier would only duplicate the summary (Leadership short-only
-precedent). Slides derive only from unit content — title
-(question/summary), section slides grouping bullets two per slide
-(heading + claim-status badge + condensed bullet text),
-connections as tables (from -> to / relation / alternative +
-status), one compare slide per objection, sources slide — with
-source footers from the items' `sourceRefs`. Narration is
-`speakable()` over the full text of each slide's items (the audio
-narration segmented by slide, plus connections/objections/sources
-text), Muse TTS voice `avocado_v2:chip` like Study lectures.
-
-Pipeline: `node scripts/apologetics-lecture-scripts.mjs <unit-id>`
+Pipeline: `node scripts/apologetics-lecture-scripts.mjs --all`
 writes `~/workspace/apologetics-lectures/<unit>/scripts/lecture.json`;
 the builder is a copy of the Study pipeline at
 `~/workspace/apologetics-lectures/_pipeline/build_lecture.py`
 (tier `lecture`; the Study original is untouched), gated by
-`_pipeline/gate_lecture.py --render --require-media` (Study gate's
-DOM overlap/clipping render audit + caption/transcript parity +
-ffprobe/faststart). Objects: `apologetics/<unit>/lecture.mp4`,
-`lecture.vtt`, `lecture-transcript.md` beside the audio, same
-signed scope; measured entry + chapters in
-`APOLOGETICS_LECTURE_MANIFEST` (`src/lib/apologetics/audio.ts`)
-gate both the route whitelist and the player, which defaults to
-slides + narration with captions/chapter seek and keeps audio-only
-as a toggle. Pilot: foundations-logic, 17 slides, 2,339 narration
-words, 1,140 s, 25.3 MB. Owner watch spot-check still owed.
+`_pipeline/gate_lecture.py --render --require-media` (Study
+gate's DOM overlap/clipping render audit + caption/transcript
+parity + ffprobe/faststart). Objects in private R2
+`study-lectures`: `apologetics/<unit>/lecture.mp4`,
+`lecture.vtt`, `lecture-transcript.md`; measured entry +
+chapters in `APOLOGETICS_LECTURE_MANIFEST`
+(`src/lib/apologetics/lecture.ts`) gate both the route
+whitelist (`GET /api/apologetics-lecture/[unit]/[file]`,
+apologetics hosts only, signed expiring media token
+`scope=apologetics:<unit>`, Range/ETag, no download
+affordance) and the player (slides + narration with
+captions/chapter seek + transcript link). Batch totals
+(measured): 70 units, 1,080 slides, 125,793 narration words,
+62,634 s (~17.4 h), 1,406,891,142 bytes of mp4 in R2. Owner
+watch spot-check still owed; no local transcriber was
+available for automated narration-vs-script checking.
+
+**No standalone audio-only narration** (owner decision
+Dec 25, 2026): the lecture narration is the same reading, so
+a second audio copy only cost storage. The earlier 70-unit
+audio batch (`audio.mp3` + `transcript.txt`, 612,992,722 bytes
+total) was deleted from R2 the same day, along with the
+audio-only player toggle, audio manifest, and audio serving
+route; `audio.mp3`/`transcript.txt` no longer resolve.
