@@ -463,3 +463,109 @@
     padding: 0.25rem 0.5rem;
   }
 }
+
+// BSB Scripture inline expand (ScriptureCitation.tsx): the citation
+// itself is the toggle; the panel is a block span (valid inside the
+// citation's <p>) with one block span per verse. Verse text is prose
+// voice at reading size, not the meta citation size it sits inside.
+.apologetics-bsb-toggle {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  font: inherit;
+  color: $accent;
+  background: none;
+  border: none;
+  border-bottom: 1px dotted $accent;
+  padding: 0 0.125rem;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+  text-align: left;
+
+  .apologetics-bsb-chevron {
+    display: inline-block;
+    margin-left: 0.25rem;
+    transition: transform 0.15s ease;
+  }
+
+  &[aria-expanded='true'] .apologetics-bsb-chevron {
+    transform: rotate(180deg);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 2px;
+  }
+}
+
+.apologetics-bsb-panel {
+  display: block;
+  margin: 0.625rem 0 0.375rem;
+  padding: 0.75rem 0.875rem;
+  border: 1px solid $border;
+  border-left: 3px solid $accent;
+  border-radius: $radius-sm;
+  background-color: $surface2;
+  font-family: $font-ui;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: $text;
+  overflow-wrap: anywhere;
+}
+
+.apologetics-bsb-verse {
+  display: block;
+  margin: 0.25rem 0;
+
+  sup {
+    font-family: $font-meta;
+    font-size: 0.6875rem;
+    color: $dim;
+  }
+}
+
+.apologetics-bsb-chapter {
+  display: block;
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: $dim;
+  margin: 0.5rem 0 0.125rem;
+}
+
+.apologetics-bsb-more {
+  font: inherit;
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $accent;
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $pill;
+  padding: 0.375rem 0.875rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 2px;
+  }
+}
+
+.apologetics-bsb-note {
+  display: block;
+  font-style: italic;
+  color: $dim;
+}
+
+.apologetics-bsb-attribution {
+  display: block;
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid $border;
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: $dim;
+}

@@ -66,4 +66,45 @@ for (const unit of APOLOGETICS_UNITS) {
   )
 }
 for (const error of statusErrors) console.error(`claim status: ${error}`)
-if (report.errors.length > 0 || statusErrors.length > 0) process.exit(1)
+
+// BSB inline-text gate: every Scripture locator cited in the
+// apologetics content must resolve in the generated verse data
+// (scripts/generate-bsb-verses.mjs), so a new citation can never
+// ship with a dead expand. Offline — no source download here.
+const { BSB_LOCATORS, BSB_META } = await import(
+  pathToFileURL(join(ROOT, 'src/lib/apologetics/bsb-verses.ts')).href
+)
+const bsbLocators = new Set()
+for (const unit of APOLOGETICS_UNITS) {
+  const items = [
+    ...unit.sections.flatMap((section) => section.bullets),
+    ...(unit.connections ?? []),
+    ...unit.cards,
+    ...unit.quiz,
+    ...unit.prompts,
+  ]
+  for (const item of items) {
+    for (const ref of item.sourceRefs ?? []) {
+      if (ref.sourceId === 'bsb') bsbLocators.add(ref.locator)
+    }
+  }
+}
+const bsbMissing = [...bsbLocators].filter(
+  (locator) => !BSB_LOCATORS[locator]?.length,
+)
+console.log(
+  `bsb inline: ${bsbLocators.size} unique locators, ` +
+    `${BSB_META.uniqueVerses} verses (${BSB_META.omittedVerses} omitted in BSB), ` +
+    `source retrieved ${BSB_META.retrieved}`,
+)
+for (const locator of bsbMissing) {
+  console.error(
+    `bsb inline: locator not in generated data (rerun npm run bsb): ${locator}`,
+  )
+}
+if (
+  report.errors.length > 0 ||
+  statusErrors.length > 0 ||
+  bsbMissing.length > 0
+)
+  process.exit(1)

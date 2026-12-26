@@ -13,7 +13,8 @@
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts",
-    "citations": "node scripts/citation-coverage.mjs"
+    "citations": "node scripts/citation-coverage.mjs",
+    "bsb": "node scripts/generate-bsb-verses.mjs"
   },
   "dependencies": {
     "@codemirror/autocomplete": "6.20.4",

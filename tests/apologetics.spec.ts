@@ -10,6 +10,11 @@ import {
 } from "../src/lib/apologetics/claim-status";
 import { SOURCE_BY_ID } from "../src/lib/study/sources";
 import {
+	BSB_LOCATORS,
+	BSB_META,
+	BSB_VERSES,
+} from "../src/lib/apologetics/bsb-verses";
+import {
 	apologeticsCardPool,
 	argumentMapEdges,
 	argumentSectionAnchor,
@@ -878,4 +883,156 @@ test("review queue UI: signed-out due card, cap held, SM-2 grade saved", async (
 	expect(row.repetitions).toBe(3);
 	expect(row.interval_days).toBeCloseTo(15);
 	expect(new Date(row.due_at).getTime()).toBeGreaterThan(Date.now());
+});
+
+test("BSB inline data: every cited locator resolves, samples verbatim", () => {
+	// Collect every BSB locator the content cites, all item kinds.
+	const cited = new Set<string>();
+	for (const unit of APOLOGETICS_UNITS) {
+		const items = [
+			...unit.sections.flatMap((section) => section.bullets),
+			...(unit.connections ?? []),
+			...unit.cards,
+			...unit.quiz,
+			...unit.prompts,
+		];
+		for (const item of items) {
+			for (const ref of item.sourceRefs ?? []) {
+				if (ref.sourceId === "bsb") cited.add(ref.locator);
+			}
+		}
+	}
+	expect(cited.size).toBeGreaterThan(0);
+	// Exact cover both ways: no cited locator without text (dead
+	// expand), no generated locator the content no longer cites
+	// (stale text shipped). Regenerate with `npm run bsb`.
+	expect([...cited].sort()).toEqual(Object.keys(BSB_LOCATORS).sort());
+	for (const locator of cited) {
+		const refs = BSB_LOCATORS[locator];
+		expect(refs.length, locator).toBeGreaterThan(0);
+		for (const ref of refs) {
+			expect(ref in BSB_VERSES, `${locator} -> ${ref}`).toBe(true);
+			const text = BSB_VERSES[ref];
+			// Null is the explicit omitted-in-BSB marker; anything
+			// else must be real verbatim text, never empty.
+			expect(text === null || text.trim().length > 0, ref).toBe(true);
+		}
+	}
+	// Every generated verse is cited by some locator (deduped set).
+	const used = new Set(Object.values(BSB_LOCATORS).flat());
+	expect([...used].sort()).toEqual(Object.keys(BSB_VERSES).sort());
+	// Exact wording samples against the source text.
+	expect(BSB_VERSES["1 Peter 3:15"]).toBe(
+		"But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect,",
+	);
+	expect(BSB_VERSES["Romans 1:20"]).toBe(
+		"For since the creation of the world God’s invisible qualities, His eternal power and divine nature, have been clearly seen, being understood from His workmanship, so that men are without excuse.",
+	);
+	// A verse the BSB omits stays an explicit null inside its
+	// whole-chapter expansion, never substituted text.
+	expect(BSB_LOCATORS["Matthew 23"]).toContain("Matthew 23:14");
+	expect(BSB_VERSES["Matthew 23:14"]).toBeNull();
+	// Provenance: public-domain dedication + terms + source hash.
+	expect(BSB_META.attribution).toContain("dedicated to the public domain");
+	expect(BSB_META.termsUrl).toBe("https://berean.bible/terms.htm");
+	expect(BSB_META.sourceSha256).toMatch(/^[0-9a-f]{64}$/);
+});
+
+test("BSB citation expands inline: text, attribution, cap, clipping", async ({
+	page,
+}) => {
+	// Short passage on the Resurrection unit: 1 Peter 3:15–16.
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(UNIT_PATH);
+	// Hydration signal: progress state loaded and re-rendered.
+	await expect(
+		page.getByRole("button", { name: /Mark unit complete|Mark in progress/ }),
+	).toBeVisible();
+	const toggle = page
+		.getByRole("button", {
+			name: "Show Berean Standard Bible text for 1 Peter 3:15–16",
+		})
+		.first();
+	await expect(toggle).toBeVisible();
+	await expect(toggle).toHaveAttribute("aria-expanded", "false");
+	await toggle.click();
+	// The open toggle's accessible name flips Show -> Hide.
+	await expect(
+		page
+			.getByRole("button", {
+				name: "Hide Berean Standard Bible text for 1 Peter 3:15–16",
+			})
+			.first(),
+	).toHaveAttribute("aria-expanded", "true");
+	const panel = page.locator(".apologetics-bsb-panel").first();
+	await expect(panel).toContainText(
+		"Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you.",
+	);
+	await expect(panel).toContainText("dedicated to the public domain");
+	await expect(
+		panel.getByRole("link", { name: "BSB terms" }),
+	).toHaveAttribute("href", "https://berean.bible/terms.htm");
+	await expect.poll(() => clippingFailures(page), { message: "390px expanded" }).toEqual([]);
+	await page.setViewportSize({ width: 360, height: 844 });
+	await expect.poll(() => clippingFailures(page), { message: "360px expanded" }).toEqual([]);
+	// Collapse hides the text again.
+	await page
+		.getByRole("button", {
+			name: "Hide Berean Standard Bible text for 1 Peter 3:15–16",
+		})
+		.first()
+		.click();
+	await expect(page.locator(".apologetics-bsb-panel")).toHaveCount(0);
+
+	// Long passage (whole chapter or more) renders capped, then
+	// show-all. Derived from content: first unit-page citation whose
+	// expansion exceeds the cap.
+	const longUnit = APOLOGETICS_UNITS.find((unit) =>
+		[
+			...unit.sections.flatMap((section) => section.bullets),
+			...(unit.connections ?? []),
+		].some((item) =>
+			(item.sourceRefs ?? []).some(
+				(ref) =>
+					ref.sourceId === "bsb" &&
+					BSB_LOCATORS[ref.locator].length > 12,
+			),
+		),
+	)!;
+	const longLocator = [
+		...longUnit.sections.flatMap((section) => section.bullets),
+		...(longUnit.connections ?? []),
+	]
+		.flatMap((item) => item.sourceRefs ?? [])
+		.find(
+			(ref) =>
+				ref.sourceId === "bsb" && BSB_LOCATORS[ref.locator].length > 12,
+		)!.locator;
+	const total = BSB_LOCATORS[longLocator].length;
+	expect(total).toBeGreaterThan(12);
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(`/apologetics/${longUnit.id}`);
+	await expect(
+		page.getByRole("button", { name: /Mark unit complete|Mark in progress/ }),
+	).toBeVisible();
+	await page
+		.getByRole("button", {
+			name: `Show Berean Standard Bible text for ${longLocator}`,
+			exact: true,
+		})
+		.first()
+		.click();
+	const psalmPanel = page.locator(".apologetics-bsb-panel").first();
+	await expect(
+		psalmPanel.getByRole("button", { name: `Show all ${total} verses` }),
+	).toBeVisible();
+	await expect(psalmPanel.locator(".apologetics-bsb-verse")).toHaveCount(12);
+	await expect.poll(() => clippingFailures(page), { message: "390px capped chapter" }).toEqual([]);
+	await psalmPanel
+		.getByRole("button", { name: `Show all ${total} verses` })
+		.click();
+	await expect(psalmPanel.locator(".apologetics-bsb-verse")).toHaveCount(
+		total,
+	);
+	await expect.poll(() => clippingFailures(page), { message: "390px full chapter" }).toEqual([]);
 });
