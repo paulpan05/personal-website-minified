@@ -1,26 +1,23 @@
 import { getDb } from '@/lib/db'
 import type { Identity } from './auth'
 import type {
-  DecisionEntry,
-  FlightLeg,
-  GroundTransport,
+  DestinationDetail,
   KnowledgeEntry,
-  PackingItem,
+  Place,
   PortalData,
-  Stay,
-  Trip,
-  TripDetail,
+  PrepItem,
 } from './data'
-import { devPortalData, devTripDetail } from './dev-fixture'
+import type { Destination, Phrase } from './destinations'
+import { devDestinationDetail, devPortalData } from './dev-fixture'
 import { SOURCE_PACKS, type SourcePack } from './source-packs'
 
 /**
- * Travel data layer (D1 `travel_*`, migration 0013). Every query
- * is scoped to the internal `owner_id` from the identity seam —
- * authorization is app-layer even behind the Access edge gate.
- * No DB binding / missing table answers an explicit unavailable
- * state (repo convention), never a 500. The localhost dev identity
- * reads the synthetic fixture instead of D1.
+ * Travel data layer (D1 `travel_*`, migrations 0013 + 0014).
+ * Destination-first trip prep; trip tables were dropped in 0014
+ * (owner decision Dec 26, 2026). Every query is scoped to the
+ * internal `owner_id` from the identity seam. No DB binding /
+ * missing table answers an explicit unavailable state, never a
+ * 500. The localhost dev identity reads the registry fixture.
  */
 
 export type DataResult<T> =
@@ -33,38 +30,148 @@ function unavailable<T>(error: string): DataResult<T> {
 
 function dbFailure<T>(error: unknown): DataResult<T> {
   const message = error instanceof Error ? error.message : ''
-  if (/no such table/i.test(message)) {
+  if (/no such table|no such column/i.test(message)) {
     return unavailable(
-      'travel unavailable: tables missing (apply migration 0013)',
+      'travel unavailable: tables missing (apply migration 0014)',
     )
   }
   console.error('[travel] database error', message)
   return unavailable('travel unavailable: database error')
 }
 
-interface TripRow {
-  id: string
-  title: string
-  destination: string
-  country_code: string
-  starts_on: string
-  ends_on: string
-  purpose: string
-  status: string
-  notes: string
+function parse<T>(raw: string, fallback: T): T {
+  try {
+    return JSON.parse(raw) as T
+  } catch {
+    return fallback
+  }
 }
 
-const rowToTrip = (r: TripRow): Trip => ({
+interface DestinationRow {
+  id: string
+  name: string
+  local_name: string
+  country: string
+  country_code: string
+  region: string
+  status: string
+  pack_id: string
+  lat: number | null
+  lng: number | null
+  datum: string
+  languages: string
+  summary: string
+  why_go: string
+  best_season: string
+  entry_visa: string
+  money_payment: string
+  connectivity: string
+  getting_around: string
+  stay_areas: string
+  safety: string
+  budget_notes: string
+  phrases: string
+  research_todos: string
+  source: string
+  checked_on: string
+  recheck: number
+}
+
+const DESTINATION_COLUMNS = `id, name, local_name, country, country_code,
+  region, status, pack_id, lat, lng, datum, languages, summary, why_go,
+  best_season, entry_visa, money_payment, connectivity, getting_around,
+  stay_areas, safety, budget_notes, phrases, research_todos, source,
+  checked_on, recheck`
+
+const rowToDestination = (r: DestinationRow): Destination => ({
   id: r.id,
-  title: r.title,
-  destination: r.destination,
+  name: r.name,
+  localName: r.local_name,
+  country: r.country,
   countryCode: r.country_code,
-  startsOn: r.starts_on,
-  endsOn: r.ends_on,
-  purpose: r.purpose,
-  status: r.status as Trip['status'],
-  notes: r.notes,
+  region: r.region,
+  status: r.status as Destination['status'],
+  packId: r.pack_id,
+  lat: r.lat,
+  lng: r.lng,
+  datum: r.datum as Destination['datum'],
+  languages: parse(r.languages, []),
+  summary: r.summary,
+  whyGo: r.why_go,
+  bestSeason: r.best_season,
+  entryVisa: r.entry_visa,
+  moneyPayment: r.money_payment,
+  connectivity: r.connectivity,
+  gettingAround: r.getting_around,
+  stayAreas: r.stay_areas,
+  safety: r.safety,
+  budgetNotes: r.budget_notes,
+  phrases: parse<Phrase[]>(r.phrases, []),
+  researchTodos: parse(r.research_todos, []),
+  source: r.source,
+  checkedOn: r.checked_on,
+  recheck: r.recheck === 1,
 })
+
+interface KnowledgeRow {
+  id: string
+  destination_id: string | null
+  title: string
+  category: string
+  body: string
+  source: string
+  language: string
+  checked_on: string
+  access_method: string
+  recheck: number
+}
+
+const rowToKnowledge = (r: KnowledgeRow): KnowledgeEntry => ({
+  id: r.id,
+  destinationId: r.destination_id,
+  title: r.title,
+  category: r.category,
+  body: r.body,
+  source: r.source,
+  language: r.language,
+  checkedOn: r.checked_on,
+  accessMethod: r.access_method,
+  recheck: r.recheck === 1,
+})
+
+async function loadPacks(
+  db: NonNullable<ReturnType<typeof getDb>>,
+): Promise<SourcePack[]> {
+  const packs = await db
+    .prepare(
+      `SELECT id, country_code, country, languages, map_provider_id,
+              datum, sources, practicalities
+       FROM travel_source_packs ORDER BY country ASC`,
+    )
+    .all<{
+      id: string
+      country_code: string
+      country: string
+      languages: string
+      map_provider_id: string
+      datum: string
+      sources: string
+      practicalities: string
+    }>()
+  if (packs.results.length === 0) return SOURCE_PACKS
+  return packs.results.map(
+    (r): SourcePack => ({
+      id: r.id,
+      countryCode: r.country_code,
+      country: r.country,
+      languages: parse(r.languages, []),
+      mapProviderId: r.map_provider_id,
+      datum: r.datum as SourcePack['datum'],
+      sources: parse(r.sources, []),
+      practicalities: parse(r.practicalities, []),
+    }),
+  )
+}
 
 export async function loadPortalData(
   identity: Identity,
@@ -73,90 +180,62 @@ export async function loadPortalData(
   const db = getDb()
   if (!db) return unavailable('travel unavailable: no database binding')
   try {
-    const trips = await db
+    const destinations = await db
       .prepare(
-        `SELECT id, title, destination, country_code, starts_on, ends_on,
-                purpose, status, notes
-         FROM travel_trips WHERE owner_id = ?1
-         ORDER BY starts_on DESC`,
+        `SELECT ${DESTINATION_COLUMNS} FROM travel_destinations
+         WHERE owner_id = ?1 ORDER BY region ASC, name ASC`,
       )
       .bind(identity.userId)
-      .all<TripRow>()
+      .all<DestinationRow>()
+    const prepCounts = await db
+      .prepare(
+        `SELECT destination_id, COUNT(*) AS total,
+                SUM(done) AS done
+         FROM travel_prep_items WHERE owner_id = ?1
+         GROUP BY destination_id`,
+      )
+      .bind(identity.userId)
+      .all<{ destination_id: string; total: number; done: number | null }>()
     const knowledge = await db
       .prepare(
-        `SELECT id, title, category, body, source, language, checked_on,
-                access_method, recheck
+        `SELECT id, destination_id, title, category, body, source,
+                language, checked_on, access_method, recheck
          FROM travel_knowledge WHERE owner_id = ?1
          ORDER BY category ASC, title ASC`,
       )
       .bind(identity.userId)
-      .all<{
-        id: string
-        title: string
-        category: string
-        body: string
-        source: string
-        language: string
-        checked_on: string
-        access_method: string
-        recheck: number
-      }>()
-    const packs = await db
+      .all<KnowledgeRow>()
+    const placeCounts = await db
       .prepare(
-        `SELECT id, country_code, country, languages, map_provider_id,
-                datum, sources, practicalities
-         FROM travel_source_packs ORDER BY country ASC`,
+        `SELECT destination_id, COUNT(*) AS total FROM travel_places
+         WHERE owner_id = ?1 GROUP BY destination_id`,
       )
-      .all<{
-        id: string
-        country_code: string
-        country: string
-        languages: string
-        map_provider_id: string
-        datum: string
-        sources: string
-        practicalities: string
-      }>()
-    const parse = <T,>(raw: string, fallback: T): T => {
-      try {
-        return JSON.parse(raw) as T
-      } catch {
-        return fallback
-      }
-    }
+      .bind(identity.userId)
+      .all<{ destination_id: string; total: number }>()
+    const prepById = new Map(prepCounts.results.map((r) => [r.destination_id, r]))
+    const placesById = new Map(
+      placeCounts.results.map((r) => [r.destination_id, r.total]),
+    )
+    const knowledgeEntries = knowledge.results.map(rowToKnowledge)
     return {
       ok: true,
       data: {
         devFixture: false,
-        trips: trips.results.map(rowToTrip),
-        knowledge: knowledge.results.map(
-          (r): KnowledgeEntry => ({
-            id: r.id,
-            title: r.title,
-            category: r.category,
-            body: r.body,
-            source: r.source,
-            language: r.language,
-            checkedOn: r.checked_on,
-            accessMethod: r.access_method,
-            recheck: r.recheck === 1,
-          }),
-        ),
-        packs:
-          packs.results.length > 0
-            ? packs.results.map(
-                (r): SourcePack => ({
-                  id: r.id,
-                  countryCode: r.country_code,
-                  country: r.country,
-                  languages: parse(r.languages, []),
-                  mapProviderId: r.map_provider_id,
-                  datum: r.datum as SourcePack['datum'],
-                  sources: parse(r.sources, []),
-                  practicalities: parse(r.practicalities, []),
-                }),
-              )
-            : SOURCE_PACKS,
+        destinations: destinations.results.map((r) => {
+          const destination = rowToDestination(r)
+          const prep = prepById.get(destination.id)
+          return {
+            destination,
+            prepDone: prep?.done ?? 0,
+            prepTotal: prep?.total ?? 0,
+            knowledgeCount: knowledgeEntries.filter(
+              (k) => k.destinationId === destination.id,
+            ).length,
+            placeCount: placesById.get(destination.id) ?? 0,
+          }
+        }),
+        knowledge: knowledgeEntries,
+        packs: await loadPacks(db),
       },
     }
   } catch (error) {
@@ -164,143 +243,109 @@ export async function loadPortalData(
   }
 }
 
-export async function loadTripDetail(
+export async function loadDestinationDetail(
   identity: Identity,
-  tripId: string,
-): Promise<DataResult<TripDetail | null>> {
+  destinationId: string,
+): Promise<DataResult<DestinationDetail | null>> {
   if (identity.provider === 'dev') {
-    return { ok: true, data: devTripDetail(tripId) }
+    return { ok: true, data: devDestinationDetail(destinationId) }
   }
   const db = getDb()
   if (!db) return unavailable('travel unavailable: no database binding')
   try {
-    const trip = await db
+    const row = await db
       .prepare(
-        `SELECT id, title, destination, country_code, starts_on, ends_on,
-                purpose, status, notes
-         FROM travel_trips WHERE owner_id = ?1 AND id = ?2`,
+        `SELECT ${DESTINATION_COLUMNS} FROM travel_destinations
+         WHERE owner_id = ?1 AND id = ?2`,
       )
-      .bind(identity.userId, tripId)
-      .first<TripRow>()
-    if (!trip) return { ok: true, data: null }
-    const legs = await db
+      .bind(identity.userId, destinationId)
+      .first<DestinationRow>()
+    if (!row) return { ok: true, data: null }
+    const destination = rowToDestination(row)
+    const places = await db
       .prepare(
-        `SELECT id, trip_id, airline, flight_number, from_code, from_terminal,
-                to_code, to_terminal, departs_at, departs_tz, arrives_at,
-                arrives_tz, seat, cabin, confirmation, checkin_status, status
-         FROM travel_flight_legs WHERE owner_id = ?1 AND trip_id = ?2
-         ORDER BY departs_at ASC`,
+        `SELECT id, destination_id, name, local_name, kind, area, note,
+                lat, lng, datum, source, checked_on, recheck
+         FROM travel_places
+         WHERE owner_id = ?1 AND destination_id = ?2
+         ORDER BY kind ASC, name ASC`,
       )
-      .bind(identity.userId, tripId)
-      .all<Record<string, string>>()
-    const stays = await db
-      .prepare(
-        `SELECT id, trip_id, name, area, checkin_on, checkout_on, details
-         FROM travel_stays WHERE owner_id = ?1 AND trip_id = ?2
-         ORDER BY checkin_on ASC`,
-      )
-      .bind(identity.userId, tripId)
-      .all<Record<string, string>>()
-    const ground = await db
-      .prepare(
-        `SELECT id, trip_id, mode, route, timing, cost_notes
-         FROM travel_ground_transport WHERE owner_id = ?1 AND trip_id = ?2
-         ORDER BY sort_order ASC`,
-      )
-      .bind(identity.userId, tripId)
-      .all<Record<string, string>>()
-    const decisions = await db
-      .prepare(
-        `SELECT id, trip_id, decided_on, title, decision, estimates,
-                alternatives, outcome
-         FROM travel_decisions WHERE owner_id = ?1 AND trip_id = ?2
-         ORDER BY decided_on ASC`,
-      )
-      .bind(identity.userId, tripId)
-      .all<Record<string, string>>()
-    const packing = await db
-      .prepare(
-        `SELECT id, trip_id, label, category, packed, sort_order
-         FROM travel_packing_items WHERE owner_id = ?1 AND trip_id = ?2
-         ORDER BY category ASC, sort_order ASC, label ASC`,
-      )
-      .bind(identity.userId, tripId)
+      .bind(identity.userId, destinationId)
       .all<{
         id: string
-        trip_id: string
+        destination_id: string
+        name: string
+        local_name: string
+        kind: string
+        area: string
+        note: string
+        lat: number | null
+        lng: number | null
+        datum: string
+        source: string
+        checked_on: string
+        recheck: number
+      }>()
+    const prep = await db
+      .prepare(
+        `SELECT id, destination_id, label, category, done, sort_order
+         FROM travel_prep_items
+         WHERE owner_id = ?1 AND destination_id = ?2
+         ORDER BY sort_order ASC, label ASC`,
+      )
+      .bind(identity.userId, destinationId)
+      .all<{
+        id: string
+        destination_id: string
         label: string
         category: string
-        packed: number
+        done: number
         sort_order: number
       }>()
+    const knowledge = await db
+      .prepare(
+        `SELECT id, destination_id, title, category, body, source,
+                language, checked_on, access_method, recheck
+         FROM travel_knowledge
+         WHERE owner_id = ?1 AND destination_id = ?2
+         ORDER BY category ASC, title ASC`,
+      )
+      .bind(identity.userId, destinationId)
+      .all<KnowledgeRow>()
+    const packs = await loadPacks(db)
     return {
       ok: true,
       data: {
-        trip: rowToTrip(trip),
-        legs: legs.results.map(
-          (r): FlightLeg => ({
+        destination,
+        pack: packs.find((p) => p.id === destination.packId) ?? null,
+        places: places.results.map(
+          (r): Place => ({
             id: r.id,
-            tripId: r.trip_id,
-            airline: r.airline,
-            flightNumber: r.flight_number,
-            fromCode: r.from_code,
-            fromTerminal: r.from_terminal,
-            toCode: r.to_code,
-            toTerminal: r.to_terminal,
-            departsAt: r.departs_at,
-            departsTz: r.departs_tz,
-            arrivesAt: r.arrives_at,
-            arrivesTz: r.arrives_tz,
-            seat: r.seat,
-            cabin: r.cabin,
-            confirmation: r.confirmation,
-            checkinStatus: r.checkin_status,
-            status: r.status,
-          }),
-        ),
-        stays: stays.results.map(
-          (r): Stay => ({
-            id: r.id,
-            tripId: r.trip_id,
+            destinationId: r.destination_id,
             name: r.name,
+            localName: r.local_name,
+            kind: r.kind as Place['kind'],
             area: r.area,
-            checkinOn: r.checkin_on,
-            checkoutOn: r.checkout_on,
-            details: r.details,
+            note: r.note,
+            lat: r.lat,
+            lng: r.lng,
+            datum: r.datum as Place['datum'],
+            source: r.source,
+            checkedOn: r.checked_on,
+            recheck: r.recheck === 1,
           }),
         ),
-        ground: ground.results.map(
-          (r): GroundTransport => ({
+        prep: prep.results.map(
+          (r): PrepItem => ({
             id: r.id,
-            tripId: r.trip_id,
-            mode: r.mode,
-            route: r.route,
-            timing: r.timing,
-            costNotes: r.cost_notes,
-          }),
-        ),
-        decisions: decisions.results.map(
-          (r): DecisionEntry => ({
-            id: r.id,
-            tripId: r.trip_id,
-            decidedOn: r.decided_on,
-            title: r.title,
-            decision: r.decision,
-            estimates: r.estimates,
-            alternatives: r.alternatives,
-            outcome: r.outcome,
-          }),
-        ),
-        packing: packing.results.map(
-          (r): PackingItem => ({
-            id: r.id,
-            tripId: r.trip_id,
+            destinationId: r.destination_id,
             label: r.label,
             category: r.category,
-            packed: r.packed === 1,
+            done: r.done === 1,
             sortOrder: r.sort_order,
           }),
         ),
+        knowledge: knowledge.results.map(rowToKnowledge),
       },
     }
   } catch (error) {
@@ -308,29 +353,29 @@ export async function loadTripDetail(
   }
 }
 
-/** Toggle one packing item; scoped to owner, returns new state. */
-export async function setPackingItem(
+/** Toggle one prep item; scoped to owner, returns new state. */
+export async function setPrepItem(
   identity: Identity,
   itemId: string,
-  packed: boolean,
-): Promise<DataResult<{ id: string; packed: boolean }>> {
+  done: boolean,
+): Promise<DataResult<{ id: string; done: boolean }>> {
   if (identity.provider === 'dev') {
-    return { ok: true, data: { id: itemId, packed } }
+    return { ok: true, data: { id: itemId, done } }
   }
   const db = getDb()
   if (!db) return unavailable('travel unavailable: no database binding')
   try {
     const result = await db
       .prepare(
-        `UPDATE travel_packing_items SET packed = ?1, updated_at = ?2
+        `UPDATE travel_prep_items SET done = ?1, updated_at = ?2
          WHERE owner_id = ?3 AND id = ?4`,
       )
-      .bind(packed ? 1 : 0, new Date().toISOString(), identity.userId, itemId)
+      .bind(done ? 1 : 0, new Date().toISOString(), identity.userId, itemId)
       .run()
     if (!result.meta || result.meta.changes === 0) {
-      return unavailable('packing item not found')
+      return unavailable('prep item not found')
     }
-    return { ok: true, data: { id: itemId, packed } }
+    return { ok: true, data: { id: itemId, done } }
   } catch (error) {
     return dbFailure(error)
   }

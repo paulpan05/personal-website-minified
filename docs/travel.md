@@ -1,16 +1,20 @@
 # Travel portal
 
-Owner-only travel portal at `travel.paulpan.net` +
-`travel.panpaul.com` (same Worker/repo as every surface).
-Commissioned Dec 25, 2026. Plan:
-`~/workspace/your_files/travel-portal-plan-2026-12-24.md`.
+Owner-only **destination-first trip-prep app** at
+`travel.paulpan.net` + `travel.panpaul.com` (same Worker/repo
+as every surface). Commissioned Dec 25, 2026; concept corrected
+by the owner Dec 26, 2026: prep for locations around the world,
+not a current-trip tracker. The trip feature (trips, legs,
+stays, ground, decisions, packing) was removed entirely the
+same day (migration `0014` drops its tables and seeded rows;
+flight info lives in the owner's calendar/memory).
 
 ## Deliberate exceptions — do not "fix"
 
 - **Hidden from main-site nav/footer** (owner decision Dec 25,
   2026). The surface-launch checklist's nav/footer step does not
   apply: this portal holds confirmation codes, seats, and dates,
-  and listing it advertises where trip data lives. Reach it by
+  and listing it advertises where prep data lives. Reach it by
   direct URL/bookmark. Homepage and sitemap likewise omit it.
 - **No public subset, no Better Auth, no Google project.**
   Knowledge entries are owner-only too. Identity is Cloudflare
@@ -77,16 +81,20 @@ to the Access login. Zero Trust Free plan, $0 (1 of 50 seats).
 
 ## Data + seed privacy
 
-D1 `travel_*` tables, migration `0013`. **This repo is public:
-trip seed rows are never committed.** Seed (trips, legs,
-knowledge) is applied to production D1 directly via the scoped
-helper (`cf.py d1-query ... --yes`) only after the fail-closed
-gate is verified live (signed-out 403 on both hosts, isolation
-404s elsewhere) or Access is live — confirmation codes last.
-Generic source packs (US, China) seed from the migration;
-`src/lib/travel/source-packs.ts` mirrors them for dev, ids kept
-in sync by test. No payment/passport/loyalty storage, ever.
-Confirmation codes: DB fields only, never URLs/titles/OG.
+D1 `travel_*` tables, migrations `0013` (identity, knowledge,
+source packs) + `0014` (destinations, places, prep items;
+knowledge gains `destination_id`; trip tables dropped).
+Destination registry (`src/lib/travel/destinations.ts`) and
+source packs (`src/lib/travel/source-packs.ts`) mirror the
+migration seed for dev; tests keep ids in sync. Destination
+seed is generic prep structure from the owner's actual context
+(remote-work candidates Hong Kong/Lisbon/Mérida/Astana, China
+specimen Guangzhou, Japan/Korea wishlist, Los Angeles/New York
+visited) — factual fields carry provenance + checked date +
+recheck flag, gaps are explicit research TODOs, nothing
+invented. Knowledge entries link to a destination (JFK food →
+New York) or stay general. No payment/passport/loyalty storage,
+ever; no personal trip data in the portal at all.
 
 ## Source packs + maps
 
@@ -100,11 +108,28 @@ links; embedded Amap waits for a verified free-tier key path.
 Local-language research via cloud browser; owner logs into his
 own accounts if a login wall blocks (never raw passwords).
 
+## Research workflow
+
+Country-local sources in the local language via cloud browser
+(Baidu/Dianping/Xiaohongshu for China, Tabelog for Japan,
+Naver/Kakao for Korea), not Western aggregators alone. Social
+discovery (Xiaohongshu etc.) is leads, not facts: cross-check
+hours/prices against primary listings, date everything, flag
+recheck. If a login wall blocks research, the owner logs into
+his own accounts himself — never raw passwords in chat. New
+destination = registry entry + pack; new country = new pack.
+
 ## Routes
 
-Travel hosts: `/` trips, `/trips/<id>`, `/knowledge`,
-`/source-packs`, `POST /api/travel/packing`,
-`GET /api/travel/trips` (owner/service, no confirmations).
+Travel hosts: `/` destinations (search/filter by region +
+prep status), `/destinations/<id>` (why go, season, entry,
+money, connectivity, transport, stay areas, food/sights,
+safety, phrases in local script, local source pack, persisted
+prep checklist, budget, research TODOs), `/knowledge`,
+`/source-packs`, `POST /api/travel/prep`,
+`GET /api/travel/destinations` (owner/service). Trip routes
+(`/trips*`, `/api/travel/trips`, `/api/travel/packing`) 404 —
+feature removed.
 Everywhere else (apex, study, cooking, etch, writing,
 apologetics, workers.dev/preview): 404. Other surfaces' routes
 404 on travel hosts. noindex always; bare "Travel" title.
@@ -119,8 +144,12 @@ apologetics, workers.dev/preview): 404. Other surfaces' routes
 4. Live-verify signed-out blocked (403/sign-in page) both hosts,
    isolation 404s, other surfaces unaffected, noindex, and that
    main nav/footer contain no Travel link.
-5. Seed trip/knowledge rows into prod D1 (confirmations only
-   after step 4 passes); read-back verify counts.
+5. Seed knowledge rows into prod D1 after step 4 passes;
+   read-back verify counts. (Trip seed from this step was
+   removed with the trip feature in step 7.)
 6. Access app (dashboard) → set vars → signed-in verification
    by owner; passkey enrollment. **Done Dec 26, 2026** (see
    Access app section above).
+7. Destination-first pivot (Dec 26, 2026): migration `0014`
+   applied to prod D1, knowledge rehomed to destinations,
+   signed-out 302 + isolation re-verified.

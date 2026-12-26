@@ -5,8 +5,8 @@ import { travelApiHostBlock } from '@/lib/study/host-guard'
 export const dynamic = 'force-dynamic'
 
 /**
- * GET trip summaries for the owner (or a scoped service-token
- * caller). Confirmation codes are never in this payload.
+ * GET destination summaries for the owner (or a scoped
+ * service-token caller).
  */
 export async function GET(request: Request): Promise<Response> {
   const blocked = travelApiHostBlock(request)
@@ -18,7 +18,19 @@ export async function GET(request: Request): Promise<Response> {
     return Response.json({ error: result.error }, { status: 503 })
   }
   return Response.json(
-    { trips: result.data.trips },
+    {
+      destinations: result.data.destinations.map(
+        ({ destination, prepDone, prepTotal }) => ({
+          id: destination.id,
+          name: destination.name,
+          country: destination.country,
+          region: destination.region,
+          status: destination.status,
+          prepDone,
+          prepTotal,
+        }),
+      ),
+    },
     { headers: { 'cache-control': 'no-store' } },
   )
 }

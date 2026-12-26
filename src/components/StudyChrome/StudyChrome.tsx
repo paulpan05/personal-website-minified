@@ -42,7 +42,7 @@ function isEtchRoute(pathname: string): boolean {
     'recipes',
     'writing',
     'apologetics',
-    'trips',
+    'destinations',
     'knowledge',
     'source-packs',
   ].includes(match[1])
@@ -69,8 +69,8 @@ function isTravelRoute(pathname: string): boolean {
     pathname === '/travel' ||
     pathname === '/knowledge' ||
     pathname === '/source-packs' ||
-    pathname === '/trips' ||
-    pathname.startsWith('/trips/')
+    pathname === '/destinations' ||
+    pathname.startsWith('/destinations/')
   )
 }
 
@@ -705,7 +705,7 @@ function TravelNav({ parentSite }: { parentSite: ParentSite }) {
     setMenuOpen(false)
   }
   const entries = [
-    { href: '/', label: 'Trips', active: pathname === '/' || pathname.startsWith('/trips/') },
+    { href: '/', label: 'Destinations', active: pathname === '/' || pathname.startsWith('/destinations/') },
     { href: '/knowledge', label: 'Knowledge', active: pathname === '/knowledge' },
     { href: '/source-packs', label: 'Source packs', active: pathname === '/source-packs' },
   ]
@@ -763,7 +763,7 @@ function TravelFooter({ parentSite }: { parentSite: ParentSite }) {
         Travel
       </Link>
       <nav className="site-links" aria-label="Travel footer">
-        <Link href="/">Trips</Link>
+        <Link href="/">Destinations</Link>
         <Link href="/knowledge">Knowledge</Link>
         <Link href="/source-packs">Source packs</Link>
         <a href={parentSite.href}>

@@ -3,22 +3,22 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import {
   TravelBlocked,
-  TravelTrip,
+  TravelDestination,
   TravelUnavailable,
 } from '@/components/Travel/TravelApp'
 import { getIdentity } from '@/lib/travel/auth'
-import { loadTripDetail } from '@/lib/travel/data-server'
+import { loadDestinationDetail } from '@/lib/travel/data-server'
 import { assertTravelHost } from '@/lib/study/host-guard'
 
 export const dynamic = 'force-dynamic'
 
-// No trip details in titles/metadata, ever.
 export const metadata: Metadata = {
   title: 'Travel',
+  description: 'Private travel portal.',
   robots: { index: false, follow: false },
 }
 
-export default async function TripPage({
+export default async function DestinationPage({
   params,
 }: {
   params: Promise<{ id: string }>
@@ -27,8 +27,8 @@ export default async function TripPage({
   const identity = await getIdentity(await headers())
   if (!identity || identity.role !== 'owner') return <TravelBlocked />
   const { id } = await params
-  const result = await loadTripDetail(identity, id)
+  const result = await loadDestinationDetail(identity, id)
   if (!result.ok) return <TravelUnavailable error={result.error} />
   if (!result.data) notFound()
-  return <TravelTrip detail={result.data} />
+  return <TravelDestination detail={result.data} />
 }

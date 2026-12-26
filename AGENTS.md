@@ -287,31 +287,46 @@ Workers via OpenNext. Canonical origin:
   `/api/apologetics-lecture/...`); no standalone audio-only
   narration (owner decision Dec 25, 2026 — storage). Full
   detail: `docs/apologetics.md`.
-## Travel (owner-only portal)
+## Travel (owner-only destination prep)
 
-- Travel at travel.paulpan.net + travel.panpaul.com root (trips
-  `/`, `/trips/<id>`, `/knowledge`, `/source-packs`,
-  `/api/travel/*`); every other host — apex, study, cooking, etch,
-  writing, apologetics, and deliberately workers.dev/previews —
-  404s those paths, travel hosts 404 other apps' paths (host
-  guards `src/lib/study/host-guard.ts`). Localhost serves it for
-  dev only. **Deliberately hidden from main nav/footer/homepage/
-  sitemap** (owner decision Dec 25, 2026 — sensitive trip data;
-  the launch-checklist nav step does not apply, do not "fix").
-  Owner-only, noindex, bare "Travel" title/metadata, no public
-  subset. Auth behind a provider abstraction
+- Travel at travel.paulpan.net + travel.panpaul.com root
+  (destinations `/` with search/region/status filters,
+  `/destinations/<id>` prep pages, `/knowledge`,
+  `/source-packs`, `/api/travel/*`); every other host — apex,
+  study, cooking, etch, writing, apologetics, and deliberately
+  workers.dev/previews — 404s those paths, travel hosts 404
+  other apps' paths (host guards `src/lib/study/host-guard.ts`).
+  Localhost serves it for dev only. **Deliberately hidden from
+  main nav/footer/homepage/sitemap** (owner decision Dec 25,
+  2026; launch-checklist nav step does not apply, do not
+  "fix"). Owner-only, noindex, bare "Travel" title/metadata, no
+  public subset. **Destination-first trip prep, not a trip
+  tracker** (owner correction Dec 26, 2026): home is
+  destinations around the world by region/prep status
+  (wishlist/researching/prepped/visited); destination pages
+  carry why/season/entry/money/connectivity/transport/stay/
+  food/sights/safety/phrases/budget + persisted prep checklist,
+  every factual entry provenance + checked date + recheck flag,
+  gaps as research TODOs, nothing invented. Trip feature
+  removed entirely Dec 26, 2026 (migration `0014` drops
+  trip/leg/stay/ground/decision/packing tables + seeded rows;
+  `/trips*` 404s). Auth behind a provider abstraction
   (`src/lib/travel/auth.ts`: `getIdentity(request)` seam, stable
   internal `travel_users.id`, `travel_identity_links` mapping,
   app-layer authorization): Cloudflare Access JWT adapter first
   (Access live Dec 26, 2026; `CF_ACCESS_TEAM_DOMAIN` +
   `TRAVEL_ACCESS_AUDS` plain vars pinned in `wrangler.jsonc`,
-  fail-closed if ever unset),
-  Better Auth/Google swappable later without route/schema
-  changes; dev adapter localhost-only. No Google project, travel
-  is not an auth serving host. Data: `travel_*` tables in the
-  same D1 (migration `0013`); **repo is public — trip seed rows
-  are applied to prod D1 directly, never committed** (generic
-  US/China source packs seed from the migration). Country source
-  packs + map provider abstraction + WGS-84/GCJ-02/BD-09 datum
-  conversion in `src/lib/travel/`; no paid keys. Full detail +
-  Access spec + rollout: `docs/travel.md`.
+  fail-closed if ever unset), Better Auth/Google swappable
+  later without route/schema changes; dev adapter
+  localhost-only. No Google project, travel is not an auth
+  serving host. Data: `travel_*` tables in the same D1
+  (migrations `0013` identity/knowledge/packs, `0014`
+  destinations/places/prep); destination registry
+  `src/lib/travel/destinations.ts` + packs
+  `src/lib/travel/source-packs.ts` mirror the migration seed,
+  ids test-synced. Country source packs (US, China, Japan,
+  Korea, HK, Portugal, Mexico, Kazakhstan) + map provider
+  abstraction + WGS-84/GCJ-02/BD-09 datum conversion in
+  `src/lib/travel/`; local-language research via cloud browser,
+  owner logs in himself if auth blocks; no paid keys. Full
+  detail: `docs/travel.md`.

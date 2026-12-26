@@ -1,76 +1,149 @@
 'use client'
 
-import { useState, useSyncExternalStore } from 'react'
-import type { PackingItem } from '@/lib/travel/data'
+import Link from 'next/link'
+import { useMemo, useState } from 'react'
+import type { DestinationSummary, PrepItem } from '@/lib/travel/data'
+import { filterDestinations } from '@/lib/travel/destinations'
 
-/** Live countdown to the next leg; renders a stable label first. */
-function subscribeMinute(onChange: () => void): () => void {
-  const timer = setInterval(onChange, 30_000)
-  return () => clearInterval(timer)
-}
-
-export function Countdown({ targetIso, label }: { targetIso: string; label: string }) {
-  const minute = useSyncExternalStore(
-    subscribeMinute,
-    () => Math.floor(Date.now() / 30_000),
-    () => null,
+/**
+ * Destination browser: search + region/status filters over the
+ * server-rendered summaries. Counts are derived from the data,
+ * never hardcoded.
+ */
+export function DestinationBrowser({
+  summaries,
+}: {
+  summaries: DestinationSummary[]
+}) {
+  const [query, setQuery] = useState('')
+  const [region, setRegion] = useState('')
+  const [status, setStatus] = useState('')
+  const regions = useMemo(
+    () => [...new Set(summaries.map((s) => s.destination.region))].sort(),
+    [summaries],
   )
-  const now = minute === null ? null : minute * 30_000
-  if (now === null) return <span className="travel-countdown">{label}</span>
-  const diffMs = new Date(targetIso).getTime() - now
-  if (diffMs <= 0) return <span className="travel-countdown">{label}: departed</span>
-  const totalMinutes = Math.floor(diffMs / 60_000)
-  const days = Math.floor(totalMinutes / 1440)
-  const hours = Math.floor((totalMinutes % 1440) / 60)
-  const minutes = totalMinutes % 60
-  const parts = [
-    days > 0 ? `${days}d` : null,
-    hours > 0 || days > 0 ? `${hours}h` : null,
-    `${minutes}m`,
-  ].filter(Boolean)
+  const statuses = useMemo(
+    () => [...new Set(summaries.map((s) => s.destination.status))].sort(),
+    [summaries],
+  )
+  const visible = useMemo(() => {
+    const matched = new Set(
+      filterDestinations(
+        summaries.map((s) => s.destination),
+        { query, region, status },
+      ).map((d) => d.id),
+    )
+    return summaries.filter((s) => matched.has(s.destination.id))
+  }, [summaries, query, region, status])
+
   return (
-    <span className="travel-countdown">
-      {label} in {parts.join(' ')}
-    </span>
+    <div>
+      <div className="travel-filters">
+        <label>
+          Search destinations
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="City, country, keyword…"
+          />
+        </label>
+        <label>
+          Region
+          <select value={region} onChange={(e) => setRegion(e.target.value)}>
+            <option value="">All regions</option>
+            {regions.map((r) => (
+              <option key={r} value={r}>
+                {r}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Prep status
+          <select value={status} onChange={(e) => setStatus(e.target.value)}>
+            <option value="">All statuses</option>
+            {statuses.map((s) => (
+              <option key={s} value={s}>
+                {s}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <p className="travel-meta">
+        {visible.length} of {summaries.length} destinations
+      </p>
+      {visible.length === 0 ? (
+        <p className="travel-empty">
+          No destinations match. Clear the search or filters.
+        </p>
+      ) : (
+        <ul className="travel-cards">
+          {visible.map(
+            ({ destination: d, prepDone, prepTotal, knowledgeCount, placeCount }) => (
+              <li key={d.id} className="travel-card">
+                <p className="travel-meta">
+                  {d.region} · {d.country} · {d.status}
+                </p>
+                <h2>
+                  <Link href={`/destinations/${d.id}`}>
+                    {d.name}
+                    {d.localName && d.localName !== d.name
+                      ? ` ${d.localName}`
+                      : ''}
+                  </Link>
+                </h2>
+                <p>{d.summary}</p>
+                <p className="travel-meta">
+                  Prep {prepDone}/{prepTotal} · {knowledgeCount} knowledge ·{' '}
+                  {placeCount} places
+                  {d.recheck ? ' · recheck before relying' : ''}
+                </p>
+              </li>
+            ),
+          )}
+        </ul>
+      )}
+    </div>
   )
 }
 
 /**
- * Packing checklist with persisted state. Optimistic toggle with
- * rollback + visible error on failure; checkbox is the control,
- * label tap target is the full row.
+ * Destination prep checklist with persisted state. Optimistic
+ * toggle with rollback + visible error on failure.
  */
-export function PackingChecklist({ items }: { items: PackingItem[] }) {
+export function PrepChecklist({ items }: { items: PrepItem[] }) {
   const [state, setState] = useState(items)
   const [error, setError] = useState<string | null>(null)
-  const packedCount = state.filter((i) => i.packed).length
+  const doneCount = state.filter((i) => i.done).length
 
-  async function toggle(item: PackingItem) {
-    const next = !item.packed
+  async function toggle(item: PrepItem) {
+    const next = !item.done
     setError(null)
     setState((prev) =>
-      prev.map((i) => (i.id === item.id ? { ...i, packed: next } : i)),
+      prev.map((i) => (i.id === item.id ? { ...i, done: next } : i)),
     )
     try {
-      const res = await fetch('/api/travel/packing', {
+      const res = await fetch('/api/travel/prep', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ itemId: item.id, packed: next }),
+        body: JSON.stringify({ itemId: item.id, done: next }),
       })
       if (!res.ok) throw new Error(`save failed (${res.status})`)
     } catch {
       setState((prev) =>
-        prev.map((i) => (i.id === item.id ? { ...i, packed: item.packed } : i)),
+        prev.map((i) => (i.id === item.id ? { ...i, done: item.done } : i)),
       )
       setError('Could not save — check connection and tap again.')
     }
   }
 
-  if (state.length === 0) return <p className="travel-empty">No packing items yet.</p>
+  if (state.length === 0) return <p className="travel-empty">No prep items yet.</p>
   return (
     <div>
       <p className="travel-meta">
-        {packedCount} of {state.length} packed
+        {doneCount} of {state.length} prepped
       </p>
       {error ? (
         <p className="travel-error" role="alert">
@@ -83,10 +156,10 @@ export function PackingChecklist({ items }: { items: PackingItem[] }) {
             <label className="travel-packing-row">
               <input
                 type="checkbox"
-                checked={item.packed}
+                checked={item.done}
                 onChange={() => void toggle(item)}
               />
-              <span className={item.packed ? 'travel-packed' : undefined}>
+              <span className={item.done ? 'travel-packed' : undefined}>
                 {item.label}
               </span>
               <span className="travel-meta">{item.category}</span>

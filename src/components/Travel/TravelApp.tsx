@@ -1,14 +1,19 @@
 import Link from 'next/link'
 import type { Identity } from '@/lib/travel/auth'
 import { travelLogoutUrl } from '@/lib/travel/auth'
-import { nextUpcomingLeg, type PortalData, type TripDetail } from '@/lib/travel/data'
+import type {
+  DestinationDetail,
+  KnowledgeEntry,
+  PortalData,
+} from '@/lib/travel/data'
 import { MAP_PROVIDERS, mapProviderForCountry } from '@/lib/travel/geo'
-import { Countdown, PackingChecklist } from './TravelClient'
+import { DestinationBrowser, PrepChecklist } from './TravelClient'
 
 /**
- * Travel portal surfaces. Server-rendered, mobile-first, minimal
- * JS (countdown + packing checklist only). Titles/metadata never
- * carry trip details — pages are just "Travel".
+ * Travel portal surfaces: destination-first trip prep (owner
+ * correction Dec 26, 2026 — not a current-trip tracker).
+ * Server-rendered, mobile-first. Titles/metadata stay bare
+ * "Travel"; no personal data in URLs/titles/OG.
  */
 
 export function TravelBlocked() {
@@ -19,8 +24,7 @@ export function TravelBlocked() {
       <p>
         This portal is owner-only. If you are the owner, sign in through
         Cloudflare Access — this page means the app could not verify an
-        identity (the Access gate may not be configured yet, in which case
-        the portal stays closed by design).
+        identity.
       </p>
     </main>
   )
@@ -33,45 +37,38 @@ export function TravelUnavailable({ error }: { error: string }) {
       <h1>Temporarily unavailable</h1>
       <p role="alert">{error}</p>
       <p>
-        <Link href="/">← Travel home</Link>
+        <Link href="/">← Destinations</Link>
       </p>
     </main>
   )
 }
 
-function formatWhen(iso: string, tz: string): string {
-  try {
-    return new Intl.DateTimeFormat('en-US', {
-      timeZone: tz,
-      weekday: 'short',
-      month: 'short',
-      day: 'numeric',
-      hour: 'numeric',
-      minute: '2-digit',
-      timeZoneName: 'short',
-    }).format(new Date(iso))
-  } catch {
-    return iso
-  }
+function TravelNav() {
+  return (
+    <nav className="travel-home-links" aria-label="Travel sections">
+      <Link href="/">Destinations</Link>
+      <Link href="/knowledge">Knowledge</Link>
+      <Link href="/source-packs">Source packs</Link>
+    </nav>
+  )
 }
 
 export function TravelHome({
   identity,
   data,
-  nextLegs,
 }: {
   identity: Identity
   data: PortalData
-  /** Next upcoming leg per trip id, for countdowns. */
-  nextLegs: Record<string, { departsAt: string; label: string } | null>
 }) {
   const logout = travelLogoutUrl()
   return (
     <main className="travel-main">
       <p className="travel-eyebrow">Travel · private</p>
-      <h1>Trips</h1>
+      <h1>Destinations</h1>
       <p className="travel-meta">
-        Signed in as {identity.email} ({identity.provider})
+        Trip prep for locations around the world — research before
+        going, provenance on every entry. Signed in as {identity.email} (
+        {identity.provider})
         {data.devFixture ? ' · dev fixture data' : ''}
         {logout ? (
           <>
@@ -81,124 +78,153 @@ export function TravelHome({
         ) : null}
       </p>
 
-      {data.trips.length === 0 ? (
-        <p className="travel-empty">No trips recorded yet.</p>
-      ) : (
-        <ul className="travel-cards">
-          {data.trips.map((trip) => {
-            const next = nextLegs[trip.id]
-            return (
-              <li key={trip.id} className="travel-card">
-                <p className="travel-meta">
-                  {trip.startsOn} → {trip.endsOn} · {trip.status}
-                </p>
-                <h2>
-                  <Link href={`/trips/${trip.id}`}>{trip.title}</Link>
-                </h2>
-                <p>{trip.destination}</p>
-                {next ? (
-                  <p>
-                    <Countdown targetIso={next.departsAt} label={next.label} />
-                  </p>
-                ) : null}
-              </li>
-            )
-          })}
-        </ul>
-      )}
+      <DestinationBrowser summaries={data.destinations} />
 
-      <nav className="travel-home-links" aria-label="Travel sections">
-        <Link href="/knowledge">
-          Knowledge ({data.knowledge.length})
-        </Link>
-        <Link href="/source-packs">
-          Source packs ({data.packs.length})
-        </Link>
-      </nav>
+      <section aria-labelledby="travel-research-workflow">
+        <h2 id="travel-research-workflow">Research workflow</h2>
+        <p>
+          Country-local sources in the local language via cloud browser
+          (Baidu/Dianping/Xiaohongshu, Tabelog, Naver/Kakao — see source
+          packs), not Western aggregators alone. Social discovery is
+          leads, not facts: cross-check hours/prices against primary
+          listings, date everything, flag recheck. If a login wall
+          blocks research, the owner logs into his own accounts himself
+          — never raw passwords in chat.
+        </p>
+      </section>
+
+      <TravelNav />
     </main>
   )
 }
 
-export function TravelTrip({ detail }: { detail: TripDetail }) {
-  const { trip, legs, stays, ground, decisions, packing } = detail
-  const nextLeg = nextUpcomingLeg(legs)
-  const provider = mapProviderForCountry(trip.countryCode || 'US')
+function PrepSection({ title, body }: { title: string; body: string }) {
+  return (
+    <section>
+      <h2>{title}</h2>
+      <p>{body || 'Research TODO — not yet verified.'}</p>
+    </section>
+  )
+}
+
+function KnowledgeList({ entries }: { entries: KnowledgeEntry[] }) {
+  if (entries.length === 0) {
+    return <p className="travel-empty">No knowledge entries yet.</p>
+  }
+  return (
+    <ul className="travel-cards">
+      {entries.map((entry) => (
+        <li key={entry.id} className="travel-card">
+          <p className="travel-meta">
+            {entry.category}
+            {entry.checkedOn ? ` · checked ${entry.checkedOn}` : ''}
+            {entry.recheck ? ' · recheck before relying' : ''}
+          </p>
+          <h3>{entry.title}</h3>
+          <p>{entry.body}</p>
+          <p className="travel-meta">
+            Source: {entry.source || 'unrecorded'} · {entry.language}
+            {entry.accessMethod ? ` · via ${entry.accessMethod}` : ''}
+          </p>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+export function TravelDestination({ detail }: { detail: DestinationDetail }) {
+  const { destination: d, pack, places, prep, knowledge } = detail
+  const provider =
+    (pack && MAP_PROVIDERS[pack.mapProviderId]) ||
+    mapProviderForCountry(d.countryCode || 'US')
+  const point =
+    d.lat !== null && d.lng !== null ? { lat: d.lat, lng: d.lng } : undefined
   return (
     <main className="travel-main">
       <p className="travel-eyebrow">
-        <Link href="/">← Trips</Link>
+        <Link href="/">← Destinations</Link>
       </p>
-      <h1>{trip.title}</h1>
+      <h1>
+        {d.name}
+        {d.localName && d.localName !== d.name ? ` ${d.localName}` : ''}
+      </h1>
       <p className="travel-meta">
-        {trip.startsOn} → {trip.endsOn} · {trip.status}
-        {trip.purpose ? ` · ${trip.purpose}` : ''}
+        {d.region} · {d.country} · {d.status} · {d.languages.join(', ')}
+        {d.checkedOn ? ` · checked ${d.checkedOn}` : ''}
+        {d.recheck ? ' · recheck before relying' : ''}
       </p>
-      <p>{trip.destination}</p>
-      {trip.notes ? <p>{trip.notes}</p> : null}
-      {nextLeg ? (
-        <p className="travel-next">
-          <Countdown
-            targetIso={nextLeg.departsAt}
-            label={`Next: ${nextLeg.flightNumber || nextLeg.airline} ${nextLeg.fromCode} → ${nextLeg.toCode}`}
-          />
-        </p>
-      ) : null}
+      <p>{d.summary}</p>
+      <p>
+        <a
+          href={provider.deepLink({ name: d.name, localAddress: d.localName, point })}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Open in {provider.label} ↗
+        </a>
+      </p>
 
-      <section aria-labelledby="travel-legs">
-        <h2 id="travel-legs">Flights</h2>
-        {legs.length === 0 ? (
-          <p className="travel-empty">No flight legs recorded.</p>
+      <PrepSection title="Why go" body={d.whyGo} />
+      <PrepSection title="Best season / weather" body={d.bestSeason} />
+      <PrepSection title="Entry / visa" body={d.entryVisa} />
+      <PrepSection title="Money / payment" body={d.moneyPayment} />
+      <PrepSection title="Connectivity" body={d.connectivity} />
+      <PrepSection title="Getting around" body={d.gettingAround} />
+      <PrepSection title="Stay areas" body={d.stayAreas} />
+      <PrepSection title="Safety" body={d.safety} />
+      <PrepSection title="Budget notes" body={d.budgetNotes} />
+
+      <section aria-labelledby="travel-phrases">
+        <h2 id="travel-phrases">Language / phrases</h2>
+        {d.phrases.length === 0 ? (
+          <p className="travel-empty">No phrases recorded yet.</p>
         ) : (
-          <ol className="travel-timeline">
-            {legs.map((leg) => (
-              <li key={leg.id} className="travel-card">
-                <p className="travel-meta">
-                  {leg.status}
-                  {leg.checkinStatus ? ` · check-in: ${leg.checkinStatus}` : ''}
-                </p>
-                <h3>
-                  {leg.airline} {leg.flightNumber}
-                </h3>
-                <p>
-                  {leg.fromCode}
-                  {leg.fromTerminal ? ` ${leg.fromTerminal}` : ''} → {leg.toCode}
-                  {leg.toTerminal ? ` ${leg.toTerminal}` : ''}
-                </p>
-                <p className="travel-meta">
-                  Departs {formatWhen(leg.departsAt, leg.departsTz)}
-                  <br />
-                  Arrives {formatWhen(leg.arrivesAt, leg.arrivesTz)}
-                </p>
-                <p className="travel-meta">
-                  {leg.seat ? `Seat ${leg.seat}` : 'Seat unrecorded'}
-                  {leg.cabin ? ` · ${leg.cabin}` : ''}
-                  {leg.confirmation ? ` · Conf ${leg.confirmation}` : ''}
-                </p>
+          <ul className="travel-sources">
+            {d.phrases.map((phrase) => (
+              <li key={phrase.local}>
+                <strong>{phrase.local}</strong>{' '}
+                <span className="travel-meta">
+                  {phrase.romanization} — {phrase.meaning}
+                </span>
               </li>
             ))}
-          </ol>
+          </ul>
         )}
       </section>
 
-      <section aria-labelledby="travel-stays">
-        <h2 id="travel-stays">Stay</h2>
-        {stays.length === 0 ? (
-          <p className="travel-empty">Stay unrecorded.</p>
+      <section aria-labelledby="travel-places">
+        <h2 id="travel-places">Food &amp; sights</h2>
+        {places.length === 0 ? (
+          <p className="travel-empty">
+            No places recorded yet — research TODO (local sources first).
+          </p>
         ) : (
           <ul className="travel-cards">
-            {stays.map((stay) => (
-              <li key={stay.id} className="travel-card">
-                <h3>{stay.name || 'Stay'}</h3>
+            {places.map((place) => (
+              <li key={place.id} className="travel-card">
                 <p className="travel-meta">
-                  {stay.checkinOn} → {stay.checkoutOn}
-                  {stay.area ? ` · ${stay.area}` : ''}
+                  {place.kind}
+                  {place.area ? ` · ${place.area}` : ''}
+                  {place.checkedOn ? ` · checked ${place.checkedOn}` : ''}
+                  {place.recheck ? ' · recheck' : ''}
                 </p>
-                {stay.details ? <p>{stay.details}</p> : null}
+                <h3>
+                  {place.name}
+                  {place.localName ? ` ${place.localName}` : ''}
+                </h3>
+                {place.note ? <p>{place.note}</p> : null}
+                <p className="travel-meta">
+                  Source: {place.source || 'unrecorded'}
+                </p>
                 <p>
                   <a
                     href={provider.deepLink({
-                      name: stay.name || trip.destination,
-                      localAddress: stay.area || undefined,
+                      name: place.name,
+                      localAddress: place.localName || place.area || undefined,
+                      point:
+                        place.lat !== null && place.lng !== null
+                          ? { lat: place.lat, lng: place.lng }
+                          : undefined,
                     })}
                     target="_blank"
                     rel="noreferrer"
@@ -212,68 +238,67 @@ export function TravelTrip({ detail }: { detail: TripDetail }) {
         )}
       </section>
 
-      <section aria-labelledby="travel-ground">
-        <h2 id="travel-ground">Ground transport</h2>
-        {ground.length === 0 ? (
-          <p className="travel-empty">No ground transport recorded.</p>
-        ) : (
-          <ul className="travel-cards">
-            {ground.map((g) => (
-              <li key={g.id} className="travel-card">
-                <h3>{g.mode}</h3>
-                <p>{g.route}</p>
-                <p className="travel-meta">
-                  {g.timing}
-                  {g.costNotes ? ` · ${g.costNotes}` : ''}
-                </p>
+      <section aria-labelledby="travel-prep">
+        <h2 id="travel-prep">Prep checklist</h2>
+        <PrepChecklist items={prep} />
+      </section>
+
+      <section aria-labelledby="travel-destination-knowledge">
+        <h2 id="travel-destination-knowledge">Knowledge</h2>
+        <KnowledgeList entries={knowledge} />
+      </section>
+
+      {pack ? (
+        <section aria-labelledby="travel-destination-pack">
+          <h2 id="travel-destination-pack">Local sources ({pack.country})</h2>
+          <ul className="travel-sources">
+            {pack.sources.map((source) => (
+              <li key={source.name}>
+                <strong>
+                  {source.name}
+                  {source.localName ? ` ${source.localName}` : ''}
+                </strong>{' '}
+                <span className="travel-meta">
+                  {source.kind} · {source.language}
+                </span>
+                <br />
+                {source.note}
               </li>
             ))}
           </ul>
-        )}
-      </section>
+          <p>
+            <Link href="/source-packs">All source packs →</Link>
+          </p>
+        </section>
+      ) : null}
 
-      <section aria-labelledby="travel-packing">
-        <h2 id="travel-packing">Packing</h2>
-        <PackingChecklist items={packing} />
-      </section>
-
-      <section aria-labelledby="travel-decisions">
-        <h2 id="travel-decisions">Decision log</h2>
-        {decisions.length === 0 ? (
-          <p className="travel-empty">No decisions logged.</p>
+      <section aria-labelledby="travel-research-todos">
+        <h2 id="travel-research-todos">Research TODOs</h2>
+        {d.researchTodos.length === 0 ? (
+          <p className="travel-empty">No open research TODOs.</p>
         ) : (
-          <ol className="travel-cards">
-            {decisions.map((d) => (
-              <li key={d.id} className="travel-card">
-                <p className="travel-meta">{d.decidedOn}</p>
-                <h3>{d.title}</h3>
-                <p>{d.decision}</p>
-                {d.estimates ? (
-                  <p className="travel-meta">Estimates then: {d.estimates}</p>
-                ) : null}
-                {d.alternatives ? (
-                  <p className="travel-meta">Alternatives: {d.alternatives}</p>
-                ) : null}
-                {d.outcome ? <p>Outcome: {d.outcome}</p> : null}
-              </li>
+          <ul className="travel-sources">
+            {d.researchTodos.map((todo) => (
+              <li key={todo}>{todo}</li>
             ))}
-          </ol>
+          </ul>
         )}
+        <p className="travel-meta">Provenance: {d.source || 'unrecorded'}</p>
       </section>
 
-      <nav className="travel-home-links" aria-label="Travel sections">
-        <Link href="/knowledge">Knowledge</Link>
-        <Link href="/source-packs">Source packs</Link>
-      </nav>
+      <TravelNav />
     </main>
   )
 }
 
 export function TravelKnowledge({ data }: { data: PortalData }) {
+  const destinationName = new Map(
+    data.destinations.map((s) => [s.destination.id, s.destination.name]),
+  )
   return (
     <main className="travel-main">
       <p className="travel-eyebrow">
-        <Link href="/">← Trips</Link>
+        <Link href="/">← Destinations</Link>
       </p>
       <h1>Knowledge</h1>
       <p className="travel-meta">
@@ -288,6 +313,9 @@ export function TravelKnowledge({ data }: { data: PortalData }) {
             <li key={entry.id} className="travel-card">
               <p className="travel-meta">
                 {entry.category}
+                {entry.destinationId
+                  ? ` · ${destinationName.get(entry.destinationId) ?? entry.destinationId}`
+                  : ' · general'}
                 {entry.checkedOn ? ` · checked ${entry.checkedOn}` : ''}
                 {entry.recheck ? ' · recheck before relying' : ''}
               </p>
@@ -297,10 +325,18 @@ export function TravelKnowledge({ data }: { data: PortalData }) {
                 Source: {entry.source || 'unrecorded'} · {entry.language}
                 {entry.accessMethod ? ` · via ${entry.accessMethod}` : ''}
               </p>
+              {entry.destinationId ? (
+                <p>
+                  <Link href={`/destinations/${entry.destinationId}`}>
+                    Destination prep →
+                  </Link>
+                </p>
+              ) : null}
             </li>
           ))}
         </ul>
       )}
+      <TravelNav />
     </main>
   )
 }
@@ -309,12 +345,13 @@ export function TravelSourcePacks({ data }: { data: PortalData }) {
   return (
     <main className="travel-main">
       <p className="travel-eyebrow">
-        <Link href="/">← Trips</Link>
+        <Link href="/">← Destinations</Link>
       </p>
       <h1>Source packs</h1>
       <p className="travel-meta">
         {data.packs.length} packs · a new country is a new pack, not new
-        code
+        code. Research in the local language via cloud browser; social
+        is leads, not facts.
       </p>
       <ul className="travel-cards">
         {data.packs.map((pack) => {
@@ -353,6 +390,7 @@ export function TravelSourcePacks({ data }: { data: PortalData }) {
           )
         })}
       </ul>
+      <TravelNav />
     </main>
   )
 }
