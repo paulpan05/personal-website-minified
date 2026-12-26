@@ -7,8 +7,7 @@ import {
   TravelUnavailable,
 } from '@/components/Travel/TravelApp'
 import { getIdentity } from '@/lib/travel/auth'
-import { nextUpcomingLeg } from '@/lib/travel/data'
-import { loadPortalData, loadTripDetail } from '@/lib/travel/data-server'
+import { loadPortalData } from '@/lib/travel/data-server'
 
 export const dynamic = 'force-dynamic'
 
@@ -31,22 +30,5 @@ export default async function TravelPreviewHome() {
   if (!identity || identity.role !== 'owner') return <TravelBlocked />
   const result = await loadPortalData(identity)
   if (!result.ok) return <TravelUnavailable error={result.error} />
-  const nextLegs: Record<string, { departsAt: string; label: string } | null> =
-    {}
-  for (const trip of result.data.trips) {
-    const detail = await loadTripDetail(identity, trip.id)
-    const next =
-      detail.ok && detail.data
-        ? nextUpcomingLeg(detail.data.legs)
-        : undefined
-    nextLegs[trip.id] = next
-      ? {
-          departsAt: next.departsAt,
-          label: `Next: ${next.flightNumber || next.airline} ${next.fromCode} → ${next.toCode}`,
-        }
-      : null
-  }
-  return (
-    <TravelHome identity={identity} data={result.data} nextLegs={nextLegs} />
-  )
+  return <TravelHome identity={identity} data={result.data} />
 }

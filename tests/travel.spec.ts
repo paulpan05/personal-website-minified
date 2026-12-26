@@ -14,7 +14,13 @@ import {
 	mapProviderForCountry,
 	wgs84ToGcj02,
 } from "../src/lib/travel/geo";
-import { SOURCE_PACKS } from "../src/lib/travel/source-packs";
+import { SOURCE_PACKS, sourcePackById } from "../src/lib/travel/source-packs";
+import {
+	DESTINATIONS,
+	filterDestinations,
+	prepTemplateForPack,
+	seedPrepItems,
+} from "../src/lib/travel/destinations";
 import {
 	isAuthServingHost,
 	isTravelHost,
@@ -83,7 +89,9 @@ test("map providers convert datum at the edge and deep-link", () => {
 });
 
 test("source pack registry ids match migration seed", () => {
-	const sql = readFileSync("migrations/0013_travel_portal.sql", "utf8");
+	const sql =
+		readFileSync("migrations/0013_travel_portal.sql", "utf8") +
+		readFileSync("migrations/0014_travel_destinations.sql", "utf8");
 	for (const pack of SOURCE_PACKS) {
 		expect(sql, pack.id).toContain(`('${pack.id}', '${pack.countryCode}'`);
 	}
@@ -93,6 +101,78 @@ test("source pack registry ids match migration seed", () => {
 		expect.arrayContaining(["Amap", "Dianping", "Xiaohongshu", "Ctrip", "12306"]),
 	);
 	expect(cn?.datum).toBe("gcj02");
+	// Japan/Korea packs carry their local ecosystems.
+	const jp = SOURCE_PACKS.find((p) => p.id === "jp");
+	expect(jp?.sources.map((s) => s.name)).toEqual(
+		expect.arrayContaining(["Tabelog", "NAVITIME", "Jalan"]),
+	);
+	const kr = SOURCE_PACKS.find((p) => p.id === "kr");
+	expect(kr?.sources.map((s) => s.name)).toEqual(
+		expect.arrayContaining(["Naver Map", "KakaoMap", "CatchTable"]),
+	);
+});
+
+test("destination registry matches migration seed; prep templates derive from packs", () => {
+	const sql = readFileSync("migrations/0014_travel_destinations.sql", "utf8");
+	for (const d of DESTINATIONS) {
+		expect(sql, d.id).toContain(`('${d.id}', 'owner', '${d.name}'`);
+		const prep = seedPrepItems(d, sourcePackById(d.packId));
+		expect(prep.length, d.id).toBeGreaterThan(0);
+		for (const item of prep) {
+			expect(sql, item.id).toContain(`('${item.id}', 'owner', '${d.id}'`);
+		}
+		// Every destination carries provenance or an explicit gap.
+		expect(d.source.length, d.id).toBeGreaterThan(0);
+		expect(d.researchTodos.length, d.id).toBeGreaterThan(0);
+	}
+	// Owner-context seeds present.
+	expect(DESTINATIONS.map((d) => d.id)).toEqual(
+		expect.arrayContaining([
+			"hong-kong",
+			"lisbon",
+			"merida",
+			"astana",
+			"guangzhou",
+			"tokyo",
+			"seoul",
+			"los-angeles",
+		]),
+	);
+	// China pack template adds datum + payment/rail setup items.
+	const cnTemplate = prepTemplateForPack(sourcePackById("cn"));
+	expect(cnTemplate.some((i) => i.label.includes("GCJ02"))).toBe(true);
+	expect(cnTemplate.length).toBeGreaterThan(
+		prepTemplateForPack(sourcePackById("us")).length,
+	);
+	// Trip tables dropped by the pivot migration.
+	for (const table of [
+		"travel_trips",
+		"travel_flight_legs",
+		"travel_stays",
+		"travel_ground_transport",
+		"travel_decisions",
+		"travel_packing_items",
+	]) {
+		expect(sql).toContain(`DROP TABLE IF EXISTS ${table};`);
+	}
+});
+
+test("destination filter: search, region, status", () => {
+	expect(
+		filterDestinations(DESTINATIONS, { query: "hong", region: "", status: "" }).map(
+			(d) => d.id,
+		),
+	).toEqual(["hong-kong"]);
+	expect(
+		filterDestinations(DESTINATIONS, {
+			query: "",
+			region: "East Asia",
+			status: "wishlist",
+		}).map((d) => d.id),
+	).toEqual(expect.arrayContaining(["tokyo", "seoul"]));
+	expect(
+		filterDestinations(DESTINATIONS, { query: "zzzz", region: "", status: "" }),
+	).toEqual([]);
 });
 
 /* ---------------- Access JWT contract ---------------- */
@@ -299,9 +379,9 @@ test("travel hosts: signed-out blocked, noindex, bare title, travel chrome", asy
 		expect(body, host).toContain("noindex");
 		expect(body, host).toContain("<title>Travel</title>");
 		expect(body, host).toContain('aria-label="Travel"');
-		// No trip data leaks signed-out.
-		expect(body, host).not.toContain("Confirmation");
-		for (const route of ["/knowledge", "/source-packs", "/trips/anything"]) {
+		// No destination data leaks signed-out.
+		expect(body, host).not.toContain("Hong Kong");
+		for (const route of ["/knowledge", "/source-packs", "/destinations/hong-kong"]) {
 			const res = await request.get(`${ORIGIN}${route}`, {
 				headers: { host },
 			});
@@ -311,15 +391,28 @@ test("travel hosts: signed-out blocked, noindex, bare title, travel chrome", asy
 			);
 		}
 		// APIs fail closed with 403.
-		const api = await request.get(`${ORIGIN}/api/travel/trips`, {
+		const api = await request.get(`${ORIGIN}/api/travel/destinations`, {
 			headers: { host },
 		});
 		expect(api.status(), host).toBe(403);
+		const prep = await request.post(`${ORIGIN}/api/travel/prep`, {
+			headers: { host },
+			data: { itemId: "x", done: true },
+		});
+		expect(prep.status(), host).toBe(403);
+		// Trip feature removed entirely: trip routes 404 even here.
+		for (const route of ["/trips", "/trips/anything", "/api/travel/trips"]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
 		const packing = await request.post(`${ORIGIN}/api/travel/packing`, {
 			headers: { host },
 			data: { itemId: "x", packed: true },
 		});
-		expect(packing.status(), host).toBe(403);
+		expect(packing.status(), host).toBe(404);
 		// Other surfaces + auth 404 on travel hosts.
 		for (const route of [
 			"/system-design",
@@ -357,6 +450,8 @@ test("travel routes 404 on every non-travel host; main nav hides Travel", async 
 			"/knowledge",
 			"/source-packs",
 			"/trips/anything",
+			"/destinations/hong-kong",
+			"/api/travel/destinations",
 			"/api/travel/trips",
 		]) {
 			const res = await request.get(`${ORIGIN}${route}`, {
