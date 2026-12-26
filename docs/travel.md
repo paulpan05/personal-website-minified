@@ -1,0 +1,123 @@
+# Travel portal
+
+Owner-only travel portal at `travel.paulpan.net` +
+`travel.panpaul.com` (same Worker/repo as every surface).
+Commissioned Dec 25, 2026. Plan:
+`~/workspace/your_files/travel-portal-plan-2026-12-24.md`.
+
+## Deliberate exceptions — do not "fix"
+
+- **Hidden from main-site nav/footer** (owner decision Dec 25,
+  2026). The surface-launch checklist's nav/footer step does not
+  apply: this portal holds confirmation codes, seats, and dates,
+  and listing it advertises where trip data lives. Reach it by
+  direct URL/bookmark. Homepage and sitemap likewise omit it.
+- **No public subset, no Better Auth, no Google project.**
+  Knowledge entries are owner-only too. Identity is Cloudflare
+  Access behind the provider abstraction (below); travel hosts
+  are not auth-serving hosts, so `/sign-in`, `/account`,
+  `/api/auth` 404 there.
+- **Workers preview / workers.dev hosts do not serve travel**
+  (unlike public surfaces). Previews share production D1; trip
+  data must never be reachable from a preview URL. Localhost
+  serves it for development only.
+
+## Auth abstraction (swap procedure)
+
+`src/lib/travel/auth.ts` is the single seam:
+`getIdentity(request) -> { userId, email, role, provider } | null`.
+Routes/data never see provider specifics; login/logout URLs come
+from the adapter. One adapter active at a time via
+`TRAVEL_AUTH_PROVIDER` (wrangler var, currently `access`); no
+provider OR-ing.
+
+- **Access adapter**: validates `Cf-Access-Jwt-Assertion`
+  (RS256 signature via team JWKS, issuer, audience, expiry).
+  Needs dashboard Worker vars `CF_ACCESS_TEAM_DOMAIN`
+  (e.g. `https://<team>.cloudflareaccess.com`) and
+  `TRAVEL_ACCESS_AUDS` (comma-separated AUD tags, one per Access
+  app/host). These are dashboard-only vars preserved by
+  `keep_vars`; they are deliberately absent from `wrangler.jsonc`
+  so a deploy cannot overwrite them. **Until they are set, every
+  travel request fails closed (403 / sign-in-required page).**
+- **Dev adapter** (`TRAVEL_AUTH_PROVIDER=dev`): localhost-only
+  synthetic owner + synthetic fixture data. Refuses non-localhost
+  hosts, so it cannot authenticate production.
+- **Identity keying**: data keys on stable internal
+  `travel_users.id` (`owner`); provider subjects live only in
+  `travel_identity_links`. First Access login claims the owner
+  row by verified email (`personal@panpaul.com`), then pins the
+  subject. Unknown identities get nothing (no auto-provisioning).
+  Service-token callers map to role `service` only with a
+  pre-seeded link row.
+- **Authorization is app-layer** regardless of the edge gate:
+  owner role required, every query scoped to `identity.userId`.
+
+Swap to Better Auth/Google later: (1) implement adapter against
+the interface + contract tests in `tests/travel.spec.ts`;
+(2) seed `travel_identity_links` mapping the new subject/email to
+`owner`; (3) flip `TRAVEL_AUTH_PROVIDER` in preview, verify;
+(4) flip prod, keep Access until verified, then remove it;
+(5) rollback = flip back. No data migration either direction.
+
+## Access app spec (dashboard step)
+
+Scoped API token has no Access permissions, so this is a
+dashboard/Chrome step: Zero Trust → Access controls →
+Applications → Add self-hosted app **Travel**, destinations
+`travel.paulpan.net` and `travel.panpaul.com` (whole hosts),
+policy **Allow** include email `personal@panpaul.com` only,
+session duration ~1 week, identity provider Cloudflare (passkey
+enrollment after first login). Then set Worker vars
+`CF_ACCESS_TEAM_DOMAIN` + `TRAVEL_ACCESS_AUDS` (AUD tag from the
+app) and redeploy/verify signed-in. Free Zero Trust plan covers
+one user; stop if anything prompts payment (no-added-cost rule).
+
+## Data + seed privacy
+
+D1 `travel_*` tables, migration `0013`. **This repo is public:
+trip seed rows are never committed.** Seed (trips, legs,
+knowledge) is applied to production D1 directly via the scoped
+helper (`cf.py d1-query ... --yes`) only after the fail-closed
+gate is verified live (signed-out 403 on both hosts, isolation
+404s elsewhere) or Access is live — confirmation codes last.
+Generic source packs (US, China) seed from the migration;
+`src/lib/travel/source-packs.ts` mirrors them for dev, ids kept
+in sync by test. No payment/passport/loyalty storage, ever.
+Confirmation codes: DB fields only, never URLs/titles/OG.
+
+## Source packs + maps
+
+New country = new pack (sources, language, map provider, datum,
+practicalities), not new code. China pack first non-Western:
+Amap/Baidu/Dianping/Xiaohongshu/Ctrip/Fliggy/12306/Baidu search,
+GCJ-02/BD-09 handling in `src/lib/travel/geo.ts` (canonical
+WGS-84 stored; convert at provider edge). Map abstraction:
+OSM/MapLibre keyless default embed, Amap/Baidu/Naver/Kakao deep
+links; embedded Amap waits for a verified free-tier key path.
+Local-language research via cloud browser; owner logs into his
+own accounts if a login wall blocks (never raw passwords).
+
+## Routes
+
+Travel hosts: `/` trips, `/trips/<id>`, `/knowledge`,
+`/source-packs`, `POST /api/travel/packing`,
+`GET /api/travel/trips` (owner/service, no confirmations).
+Everywhere else (apex, study, cooking, etch, writing,
+apologetics, workers.dev/preview): 404. Other surfaces' routes
+404 on travel hosts. noindex always; bare "Travel" title.
+
+## Rollout order
+
+1. Merge + deploy (code fail-closed without Access vars).
+2. Apply migration `0013` to prod D1; read-back verify tables,
+   owner row, pack rows.
+3. Add custom domains `travel.paulpan.net` +
+   `travel.panpaul.com` via `cf.py domain-add`.
+4. Live-verify signed-out blocked (403/sign-in page) both hosts,
+   isolation 404s, other surfaces unaffected, noindex, and that
+   main nav/footer contain no Travel link.
+5. Seed trip/knowledge rows into prod D1 (confirmations only
+   after step 4 passes); read-back verify counts.
+6. Access app (dashboard) → set vars → signed-in verification
+   by owner; passkey enrollment.

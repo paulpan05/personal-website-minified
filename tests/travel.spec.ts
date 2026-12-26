@@ -1,0 +1,451 @@
+import { expect, test, type Page } from "@playwright/test";
+import { generateKeyPairSync, createSign } from "node:crypto";
+import { readFileSync } from "node:fs";
+import {
+	getIdentity,
+	resolveIdentityFromClaim,
+	verifyAccessJwt,
+} from "../src/lib/travel/auth";
+import {
+	amapProvider,
+	baiduProvider,
+	convertDatum,
+	gcj02ToWgs84,
+	mapProviderForCountry,
+	wgs84ToGcj02,
+} from "../src/lib/travel/geo";
+import { SOURCE_PACKS } from "../src/lib/travel/source-packs";
+import {
+	isAuthServingHost,
+	isTravelHost,
+	isTravelServingHost,
+} from "../src/lib/study/hosts";
+
+const ORIGIN = "http://127.0.0.1:3100";
+const TEAM = "https://example.cloudflareaccess.com";
+const AUD = "test-aud-tag";
+
+/* ---------------- host mapping ---------------- */
+
+test("travel host mapping: travel + localhost only, never preview", () => {
+	expect(isTravelHost("travel.paulpan.net")).toBe(true);
+	expect(isTravelHost("travel.panpaul.com")).toBe(true);
+	expect(isTravelHost("paulpan.net")).toBe(false);
+	expect(isTravelServingHost("travel.paulpan.net")).toBe(true);
+	expect(isTravelServingHost("localhost:3100")).toBe(true);
+	expect(isTravelServingHost("127.0.0.1:3100")).toBe(true);
+	// Previews share prod D1: travel must not serve there.
+	expect(isTravelServingHost("feat-x-personal-website.pau.workers.dev")).toBe(false);
+	expect(isTravelServingHost("paulpan.net")).toBe(false);
+	expect(isTravelServingHost("study.paulpan.net")).toBe(false);
+	expect(isTravelServingHost("cooking.panpaul.com")).toBe(false);
+	// No Better Auth surface on travel hosts.
+	expect(isAuthServingHost("travel.paulpan.net")).toBe(false);
+	expect(isAuthServingHost("travel.panpaul.com")).toBe(false);
+});
+
+/* ---------------- datum conversion ---------------- */
+
+test("GCJ-02/BD-09 conversion: offset in China, identity outside, round-trips", () => {
+	const beijing = { lat: 39.908823, lng: 116.39747 }; // Tiananmen, WGS-84
+	const gcj = wgs84ToGcj02(beijing);
+	const offset = Math.hypot(gcj.lat - beijing.lat, gcj.lng - beijing.lng);
+	expect(offset).toBeGreaterThan(0.001);
+	expect(offset).toBeLessThan(0.01);
+	const back = gcj02ToWgs84(gcj);
+	expect(Math.abs(back.lat - beijing.lat)).toBeLessThan(1e-6);
+	expect(Math.abs(back.lng - beijing.lng)).toBeLessThan(1e-6);
+
+	const bd = convertDatum(beijing, "wgs84", "bd09");
+	const bdBack = convertDatum(bd, "bd09", "wgs84");
+	expect(Math.abs(bdBack.lat - beijing.lat)).toBeLessThan(1e-5);
+	expect(Math.abs(bdBack.lng - beijing.lng)).toBeLessThan(1e-5);
+	expect(convertDatum(beijing, "wgs84", "gcj02")).toEqual(gcj);
+
+	const nyc = { lat: 40.6413, lng: -73.7781 }; // JFK, outside China
+	expect(wgs84ToGcj02(nyc)).toEqual(nyc);
+	expect(gcj02ToWgs84(nyc)).toEqual(nyc);
+});
+
+test("map providers convert datum at the edge and deep-link", () => {
+	const beijing = { lat: 39.908823, lng: 116.39747 };
+	const amap = amapProvider.deepLink({ name: "天安门", point: beijing });
+	const gcj = wgs84ToGcj02(beijing);
+	expect(amap).toContain(`${gcj.lng},${gcj.lat}`);
+	expect(amap).not.toContain(`${beijing.lng},${beijing.lat}`);
+	const baidu = baiduProvider.deepLink({ name: "天安门", point: beijing });
+	expect(baidu).toContain("coord_type=bd09ll");
+	expect(mapProviderForCountry("CN").id).toBe("amap");
+	expect(mapProviderForCountry("KR").id).toBe("naver");
+	expect(mapProviderForCountry("US").id).toBe("osm");
+	// No paid-key embeds.
+	expect(amapProvider.embedUrl({ name: "x", point: beijing })).toBeNull();
+});
+
+test("source pack registry ids match migration seed", () => {
+	const sql = readFileSync("migrations/0013_travel_portal.sql", "utf8");
+	for (const pack of SOURCE_PACKS) {
+		expect(sql, pack.id).toContain(`('${pack.id}', '${pack.countryCode}'`);
+	}
+	// China pack carries the local ecosystem.
+	const cn = SOURCE_PACKS.find((p) => p.id === "cn");
+	expect(cn?.sources.map((s) => s.name)).toEqual(
+		expect.arrayContaining(["Amap", "Dianping", "Xiaohongshu", "Ctrip", "12306"]),
+	);
+	expect(cn?.datum).toBe("gcj02");
+});
+
+/* ---------------- Access JWT contract ---------------- */
+
+function makeKeys() {
+	const { publicKey, privateKey } = generateKeyPairSync("rsa", {
+		modulusLength: 2048,
+	});
+	const jwk = publicKey.export({ format: "jwk" }) as {
+		kty: string;
+		n: string;
+		e: string;
+	};
+	return { privateKey, jwk: { ...jwk, kid: "test-kid", alg: "RS256" } };
+}
+
+function signJwt(
+	privateKey: ReturnType<typeof generateKeyPairSync>["privateKey"],
+	claims: Record<string, unknown>,
+): string {
+	const enc = (obj: unknown) =>
+		Buffer.from(JSON.stringify(obj)).toString("base64url");
+	const data = `${enc({ alg: "RS256", kid: "test-kid", typ: "JWT" })}.${enc(claims)}`;
+	const signer = createSign("RSA-SHA256");
+	signer.update(data);
+	const signature = signer.sign(privateKey).toString("base64url");
+	return `${data}.${signature}`;
+}
+
+test("Access JWT contract: valid passes, every failure is null", async () => {
+	const { privateKey, jwk } = makeKeys();
+	const fetchJwks = async () => [jwk];
+	const now = Math.floor(Date.now() / 1000);
+	const base = {
+		sub: "subject-1",
+		email: "personal@panpaul.com",
+		aud: AUD,
+		iss: TEAM,
+		exp: now + 3600,
+		iat: now,
+		type: "app",
+	};
+	const opts = { teamDomain: TEAM, audiences: [AUD], fetchJwks };
+
+	const valid = signJwt(privateKey, base);
+	expect((await verifyAccessJwt(valid, opts))?.email).toBe(
+		"personal@panpaul.com",
+	);
+	// Expired.
+	expect(
+		await verifyAccessJwt(signJwt(privateKey, { ...base, exp: now - 10 }), opts),
+	).toBeNull();
+	// Wrong audience.
+	expect(
+		await verifyAccessJwt(signJwt(privateKey, { ...base, aud: "other" }), opts),
+	).toBeNull();
+	// Wrong issuer.
+	expect(
+		await verifyAccessJwt(
+			signJwt(privateKey, { ...base, iss: "https://evil.cloudflareaccess.com" }),
+			opts,
+		),
+	).toBeNull();
+	// Tampered payload (signature no longer matches).
+	const [h, , sig] = valid.split(".");
+	const forged = `${h}.${Buffer.from(
+		JSON.stringify({ ...base, email: "attacker@example.com" }),
+	).toString("base64url")}.${sig}`;
+	expect(await verifyAccessJwt(forged, opts)).toBeNull();
+	// Missing / malformed.
+	expect(await verifyAccessJwt("", opts)).toBeNull();
+	expect(await verifyAccessJwt("not-a-jwt", opts)).toBeNull();
+	// Unknown kid.
+	expect(
+		await verifyAccessJwt(valid, {
+			...opts,
+			fetchJwks: async () => [{ ...jwk, kid: "other-kid" }],
+		}),
+	).toBeNull();
+});
+
+/* ---------------- identity resolution ---------------- */
+
+function fakeDb() {
+	const links = new Map<string, { user_id: string; email: string; role: string }>();
+	const users = new Map([
+		["personal@panpaul.com", { id: "owner", email: "personal@panpaul.com", role: "owner" }],
+	]);
+	return {
+		links,
+		prepare(sql: string) {
+			let args: unknown[] = [];
+			return {
+				bind(...a: unknown[]) {
+					args = a;
+					return this;
+				},
+				async first() {
+					if (sql.includes("travel_identity_links")) {
+						return links.get(`${args[0]}:${args[1]}`) ?? null;
+					}
+					if (sql.includes("travel_users")) {
+						return users.get(String(args[0])) ?? null;
+					}
+					return null;
+				},
+				async run() {
+					if (sql.includes("INSERT OR IGNORE INTO travel_identity_links")) {
+						const key = `${args[0]}:${args[1]}`;
+						if (!links.has(key)) {
+							links.set(key, {
+								user_id: String(args[2]),
+								email: "personal@panpaul.com",
+								role: "owner",
+							});
+						}
+					}
+					return { meta: { changes: 1 } };
+				},
+			};
+		},
+	};
+}
+
+test("identity resolution: claim by email, pin subject, unknown gets null", async () => {
+	const db = fakeDb() as unknown as D1Database;
+	// First login: unknown subject, owner email -> claims owner row.
+	const first = await resolveIdentityFromClaim(db, "cloudflare-access", {
+		subject: "sub-1",
+		email: "Personal@Panpaul.com",
+	});
+	expect(first).toEqual({
+		userId: "owner",
+		email: "personal@panpaul.com",
+		role: "owner",
+		provider: "cloudflare-access",
+	});
+	// Second login: subject pinned, email no longer consulted.
+	const second = await resolveIdentityFromClaim(db, "cloudflare-access", {
+		subject: "sub-1",
+		email: "changed@example.com",
+	});
+	expect(second?.userId).toBe("owner");
+	// Unknown email, unknown subject: no auto-provisioning.
+	expect(
+		await resolveIdentityFromClaim(db, "cloudflare-access", {
+			subject: "sub-2",
+			email: "stranger@example.com",
+		}),
+	).toBeNull();
+	// Service token without a pre-seeded link: null.
+	expect(
+		await resolveIdentityFromClaim(db, "cloudflare-access", {
+			subject: "svc-1",
+			isServiceToken: true,
+		}),
+	).toBeNull();
+});
+
+test("getIdentity fails closed: unset Access vars, dev off-localhost", async () => {
+	const req = new Request("https://travel.paulpan.net/", {
+		headers: { host: "travel.paulpan.net" },
+	});
+	expect(
+		await getIdentity(req, { env: { TRAVEL_AUTH_PROVIDER: "access" }, db: null }),
+	).toBeNull();
+	expect(
+		await getIdentity(req, {
+			env: {
+				TRAVEL_AUTH_PROVIDER: "access",
+				CF_ACCESS_TEAM_DOMAIN: TEAM,
+				TRAVEL_ACCESS_AUDS: AUD,
+			},
+			db: null,
+		}),
+	).toBeNull(); // no JWT header
+	// Dev adapter refuses production hosts even if env says dev.
+	expect(
+		await getIdentity(req, { env: { TRAVEL_AUTH_PROVIDER: "dev" } }),
+	).toBeNull();
+	const local = new Request("http://localhost:3100/", {
+		headers: { host: "localhost:3100" },
+	});
+	expect(
+		(await getIdentity(local, { env: { TRAVEL_AUTH_PROVIDER: "dev" } }))
+			?.role,
+	).toBe("owner");
+	// Unknown provider: closed.
+	expect(
+		await getIdentity(local, { env: { TRAVEL_AUTH_PROVIDER: "bogus" } }),
+	).toBeNull();
+});
+
+/* ---------------- HTTP surface ---------------- */
+
+test("travel hosts: signed-out blocked, noindex, bare title, travel chrome", async ({
+	request,
+}) => {
+	for (const host of ["travel.paulpan.net", "travel.panpaul.com"]) {
+		const home = await request.get(`${ORIGIN}/`, { headers: { host } });
+		expect(home.status(), host).toBe(200);
+		const body = await home.text();
+		expect(body, host).toContain("Sign-in required");
+		expect(body, host).toContain("noindex");
+		expect(body, host).toContain("<title>Travel</title>");
+		expect(body, host).toContain('aria-label="Travel"');
+		// No trip data leaks signed-out.
+		expect(body, host).not.toContain("Confirmation");
+		for (const route of ["/knowledge", "/source-packs", "/trips/anything"]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+			});
+			expect(res.status(), `${host}${route}`).toBe(200);
+			expect(await res.text(), `${host}${route}`).toContain(
+				"Sign-in required",
+			);
+		}
+		// APIs fail closed with 403.
+		const api = await request.get(`${ORIGIN}/api/travel/trips`, {
+			headers: { host },
+		});
+		expect(api.status(), host).toBe(403);
+		const packing = await request.post(`${ORIGIN}/api/travel/packing`, {
+			headers: { host },
+			data: { itemId: "x", packed: true },
+		});
+		expect(packing.status(), host).toBe(403);
+		// Other surfaces + auth 404 on travel hosts.
+		for (const route of [
+			"/system-design",
+			"/dsa",
+			"/recipes",
+			"/quiz",
+			"/sign-in",
+			"/account",
+			"/api/auth/get-session",
+		]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+	}
+});
+
+test("travel routes 404 on every non-travel host; main nav hides Travel", async ({
+	request,
+}) => {
+	for (const host of [
+		"paulpan.net",
+		"panpaul.com",
+		"study.paulpan.net",
+		"cooking.paulpan.net",
+		"etch.panpaul.com",
+		"writing.paulpan.net",
+		"apologetics.panpaul.com",
+		"feat-x-personal-website.pau.workers.dev",
+	]) {
+		for (const route of [
+			"/travel",
+			"/knowledge",
+			"/source-packs",
+			"/trips/anything",
+			"/api/travel/trips",
+		]) {
+			const res = await request.get(`${ORIGIN}${route}`, {
+				headers: { host },
+				maxRedirects: 0,
+			});
+			expect(res.status(), `${host}${route}`).toBe(404);
+		}
+	}
+	// Deliberately unlisted: no Travel link in main nav/footer.
+	for (const host of ["paulpan.net", "panpaul.com"]) {
+		const home = await (
+			await request.get(`${ORIGIN}/`, { headers: { host } })
+		).text();
+		expect(home, host).not.toContain(`travel.${host}`);
+		expect(home, host).not.toContain(">Travel<");
+	}
+	// Sitemap omits travel.
+	const sitemap = await (
+		await request.get(`${ORIGIN}/sitemap.xml`, {
+			headers: { host: "paulpan.net" },
+		})
+	).text();
+	expect(sitemap).not.toContain("travel.");
+});
+
+/* ---------------- clipping gate ---------------- */
+
+async function clippingFailures(page: Page): Promise<string[]> {
+	return page.evaluate(() => {
+		const failures: string[] = [];
+		const docOverflow =
+			document.documentElement.scrollWidth - window.innerWidth;
+		if (docOverflow > 1) failures.push(`document overflow ${docOverflow}px`);
+		const main = document.querySelector("main.travel-main");
+		if (!main) return ["no travel main"];
+		const rect = main.getBoundingClientRect();
+		if (rect.left < -1 || rect.right > window.innerWidth + 1) {
+			failures.push("main column extends past viewport");
+		}
+		for (const el of main.querySelectorAll("h1, h2, h3, p, li, a, label")) {
+			const node = el as HTMLElement;
+			if (node.scrollWidth > node.clientWidth + 1) {
+				failures.push(
+					`text block overflow: <${node.tagName.toLowerCase()}> "${(node.textContent ?? "").slice(0, 40)}"`,
+				);
+			}
+		}
+		return failures;
+	});
+}
+
+test("travel blocked surface passes clipping gate at 390px and 360px", async ({
+	page,
+}) => {
+	// Blocked page is the signed-out surface; populated surfaces
+	// share the same .travel-main column/cards and are audited in
+	// dev-identity local runs (docs/travel.md).
+	// Localhost serves travel routes for dev; with the default
+	// Access provider and no JWT this is the blocked surface.
+	for (const width of [390, 360]) {
+		await page.setViewportSize({ width, height: 844 });
+		await page.goto(`${ORIGIN}/knowledge`);
+		await expect(page.locator("main.travel-main")).toBeVisible();
+		await expect(page.getByText("Sign-in required")).toBeVisible();
+		expect(await clippingFailures(page), `width ${width}`).toEqual([]);
+	}
+});
+
+test("travel clipping gate fails on known-bad mutation (break-the-fix)", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(`${ORIGIN}/knowledge`);
+	await expect(page.locator("main.travel-main")).toBeVisible();
+	expect(await clippingFailures(page)).toEqual([]);
+	await expect
+		.poll(async () => {
+			await page.evaluate(() => {
+				const text = document.querySelector(
+					"main.travel-main p",
+				) as HTMLElement | null;
+				if (text) {
+					text.textContent = "x".repeat(240);
+					text.style.whiteSpace = "nowrap";
+					text.style.overflowWrap = "normal";
+				}
+			});
+			return (await clippingFailures(page)).length;
+		})
+		.toBeGreaterThan(0);
+});

@@ -283,3 +283,30 @@ Workers via OpenNext. Canonical origin:
   Apologetics in main-site nav/footer (domain-paired), noindex,
   one Resurrection unit live; Phase 1 tracks separate. Full
   detail: `docs/apologetics.md`.
+## Travel (owner-only portal)
+
+- Travel at travel.paulpan.net + travel.panpaul.com root (trips
+  `/`, `/trips/<id>`, `/knowledge`, `/source-packs`,
+  `/api/travel/*`); every other host — apex, study, cooking, etch,
+  writing, apologetics, and deliberately workers.dev/previews —
+  404s those paths, travel hosts 404 other apps' paths (host
+  guards `src/lib/study/host-guard.ts`). Localhost serves it for
+  dev only. **Deliberately hidden from main nav/footer/homepage/
+  sitemap** (owner decision Dec 25, 2026 — sensitive trip data;
+  the launch-checklist nav step does not apply, do not "fix").
+  Owner-only, noindex, bare "Travel" title/metadata, no public
+  subset. Auth behind a provider abstraction
+  (`src/lib/travel/auth.ts`: `getIdentity(request)` seam, stable
+  internal `travel_users.id`, `travel_identity_links` mapping,
+  app-layer authorization): Cloudflare Access JWT adapter first
+  (fail-closed until dashboard vars `CF_ACCESS_TEAM_DOMAIN` +
+  `TRAVEL_ACCESS_AUDS` are set; never put them in wrangler vars),
+  Better Auth/Google swappable later without route/schema
+  changes; dev adapter localhost-only. No Google project, travel
+  is not an auth serving host. Data: `travel_*` tables in the
+  same D1 (migration `0013`); **repo is public — trip seed rows
+  are applied to prod D1 directly, never committed** (generic
+  US/China source packs seed from the migration). Country source
+  packs + map provider abstraction + WGS-84/GCJ-02/BD-09 datum
+  conversion in `src/lib/travel/`; no paid keys. Full detail +
+  Access spec + rollout: `docs/travel.md`.

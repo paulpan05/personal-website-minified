@@ -20,7 +20,13 @@
 		// secrets). Per-surface selection: src/lib/study/auth.ts.
 		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
 		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
-		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com"
+		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com",
+		// Travel portal auth provider selector (src/lib/travel/auth.ts).
+		// CF_ACCESS_TEAM_DOMAIN + TRAVEL_ACCESS_AUDS are dashboard vars
+		// only (keep_vars preserves them); deliberately NOT listed here
+		// so a deploy can never overwrite them with empty values.
+		// Until they are set the portal fails closed (403).
+		"TRAVEL_AUTH_PROVIDER": "access"
 	},
 	"assets": {
 		"binding": "ASSETS",

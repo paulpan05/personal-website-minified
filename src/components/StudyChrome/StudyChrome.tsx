@@ -42,6 +42,9 @@ function isEtchRoute(pathname: string): boolean {
     'recipes',
     'writing',
     'apologetics',
+    'trips',
+    'knowledge',
+    'source-packs',
   ].includes(match[1])
 }
 
@@ -58,6 +61,17 @@ function isWritingRoute(pathname: string): boolean {
 /** Routes that only exist on apologetics-serving hosts. */
 function isApologeticsRoute(pathname: string): boolean {
   return pathname === '/apologetics' || pathname.startsWith('/apologetics/')
+}
+
+/** Routes that only exist on travel hosts (+ localhost dev). */
+function isTravelRoute(pathname: string): boolean {
+  return (
+    pathname === '/travel' ||
+    pathname === '/knowledge' ||
+    pathname === '/source-packs' ||
+    pathname === '/trips' ||
+    pathname.startsWith('/trips/')
+  )
 }
 
 /** Routes that only exist on study-serving hosts. */
@@ -681,6 +695,85 @@ function ApologeticsFooter({
  * chrome on localhost, where the host cannot tell them apart).
  */
 
+
+function TravelNav({ parentSite }: { parentSite: ParentSite }) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const entries = [
+    { href: '/', label: 'Trips', active: pathname === '/' || pathname.startsWith('/trips/') },
+    { href: '/knowledge', label: 'Knowledge', active: pathname === '/knowledge' },
+    { href: '/source-packs', label: 'Source packs', active: pathname === '/source-packs' },
+  ]
+  return (
+    <nav
+      className="site-nav study-nav travel-nav"
+      aria-label="Travel"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link href="/" className="site-wordmark">
+        Travel
+      </Link>
+      <span
+        id="travel-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        {entries.map((entry) => (
+          <Link
+            key={entry.href}
+            href={entry.href}
+            aria-current={entry.active ? 'page' : undefined}
+            className={[entry.active ? 'active' : '', 'collapsible']
+              .join(' ')
+              .trim()}
+          >
+            {entry.label}
+          </Link>
+        ))}
+        {/* No account/sign-in link: identity is Cloudflare Access,
+            not the shared Better Auth surface. */}
+        <a className="study-external" href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="travel-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function TravelFooter({ parentSite }: { parentSite: ParentSite }) {
+  return (
+    <footer className="site-footer study-footer travel-footer">
+      <Link href="/" className="site-wordmark" aria-label="Travel home">
+        Travel
+      </Link>
+      <nav className="site-links" aria-label="Travel footer">
+        <Link href="/">Trips</Link>
+        <Link href="/knowledge">Knowledge</Link>
+        <Link href="/source-packs">Source packs</Link>
+        <a href={parentSite.href}>
+          {parentSite.label} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
 export default function SiteChrome({
   studyHost,
   cookingHost,
@@ -690,6 +783,7 @@ export default function SiteChrome({
   writingHomeHref,
   apologeticsHost,
   apologeticsHomeHref,
+  travelHost,
   parentSite,
   mainSite,
   children,
@@ -705,12 +799,15 @@ export default function SiteChrome({
   apologeticsHost: boolean
   /** Apologetics home: `/` on its hosts, `/apologetics` on previews. */
   apologeticsHomeHref: string
+  /** Travel portal host: private chrome, no main-site listing. */
+  travelHost: boolean
   parentSite: ParentSite
   mainSite: MainSite
   children: React.ReactNode
 }) {
   const pathname = usePathname()
-  const cooking = cookingHost || isCookingRoute(pathname)
+  const travel = travelHost || isTravelRoute(pathname)
+  const cooking = !travel && (cookingHost || isCookingRoute(pathname))
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
   const apologetics =
     !cooking && !writing && (apologeticsHost || isApologeticsRoute(pathname))
@@ -724,7 +821,9 @@ export default function SiteChrome({
     (studyHost || isStudyRoute(pathname))
   return (
     <>
-      {cooking ? (
+      {travel ? (
+        <TravelNav parentSite={parentSite} />
+      ) : cooking ? (
         <CookingNav parentSite={parentSite} />
       ) : writing ? (
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
@@ -744,7 +843,9 @@ export default function SiteChrome({
         />
       )}
       {children}
-      {cooking ? (
+      {travel ? (
+        <TravelFooter parentSite={parentSite} />
+      ) : cooking ? (
         <CookingFooter parentSite={parentSite} />
       ) : writing ? (
         <WritingFooter parentSite={parentSite} homeHref={writingHomeHref} />
