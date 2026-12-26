@@ -23,6 +23,8 @@ import {
   APOLOGETICS_TRACKS,
   APOLOGETICS_UNITS,
 } from '@/lib/apologetics/content'
+import { apologeticsAudioFor } from '@/lib/apologetics/audio'
+import { ApologeticsAudioPlayer } from '@/components/Apologetics/AudioPlayer'
 import type {
   ApologeticsCard,
   ApologeticsUnit,
@@ -487,6 +489,10 @@ export function ApologeticsUnitPage({
           )}
         </p>
       </header>
+
+      {apologeticsAudioFor(unit.id) && (
+        <ApologeticsAudioPlayer entry={apologeticsAudioFor(unit.id)!} />
+      )}
 
       {unit.sections.map((section) => (
         <section
