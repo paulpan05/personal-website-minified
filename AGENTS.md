@@ -303,8 +303,9 @@ Workers via OpenNext. Canonical origin:
   (`src/lib/travel/auth.ts`: `getIdentity(request)` seam, stable
   internal `travel_users.id`, `travel_identity_links` mapping,
   app-layer authorization): Cloudflare Access JWT adapter first
-  (fail-closed until dashboard vars `CF_ACCESS_TEAM_DOMAIN` +
-  `TRAVEL_ACCESS_AUDS` are set; never put them in wrangler vars),
+  (Access live Dec 26, 2026; `CF_ACCESS_TEAM_DOMAIN` +
+  `TRAVEL_ACCESS_AUDS` plain vars pinned in `wrangler.jsonc`,
+  fail-closed if ever unset),
   Better Auth/Google swappable later without route/schema
   changes; dev adapter localhost-only. No Google project, travel
   is not an auth serving host. Data: `travel_*` tables in the

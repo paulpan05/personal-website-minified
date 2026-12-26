@@ -33,13 +33,14 @@ provider OR-ing.
 
 - **Access adapter**: validates `Cf-Access-Jwt-Assertion`
   (RS256 signature via team JWKS, issuer, audience, expiry).
-  Needs dashboard Worker vars `CF_ACCESS_TEAM_DOMAIN`
-  (e.g. `https://<team>.cloudflareaccess.com`) and
-  `TRAVEL_ACCESS_AUDS` (comma-separated AUD tags, one per Access
-  app/host). These are dashboard-only vars preserved by
-  `keep_vars`; they are deliberately absent from `wrangler.jsonc`
-  so a deploy cannot overwrite them. **Until they are set, every
-  travel request fails closed (403 / sign-in-required page).**
+  Worker vars `CF_ACCESS_TEAM_DOMAIN`
+  (`https://paulpan.cloudflareaccess.com`) and
+  `TRAVEL_ACCESS_AUDS` (comma-separated AUD tags; one tag — a
+  single Access app covers both travel hosts) are pinned in
+  `wrangler.jsonc` (not secret, like the Google client IDs) and
+  match the dashboard vars set when Access went live Dec 26,
+  2026. If they are ever unset, every travel request fails
+  closed (403 / sign-in-required page).
 - **Dev adapter** (`TRAVEL_AUTH_PROVIDER=dev`): localhost-only
   synthetic owner + synthetic fixture data. Refuses non-localhost
   hosts, so it cannot authenticate production.
@@ -60,18 +61,19 @@ the interface + contract tests in `tests/travel.spec.ts`;
 (4) flip prod, keep Access until verified, then remove it;
 (5) rollback = flip back. No data migration either direction.
 
-## Access app spec (dashboard step)
+## Access app (live Dec 26, 2026)
 
-Scoped API token has no Access permissions, so this is a
-dashboard/Chrome step: Zero Trust → Access controls →
-Applications → Add self-hosted app **Travel**, destinations
+Created via the owner's Chrome (scoped API token has no Access
+permissions): single self-hosted app **Travel**, destinations
 `travel.paulpan.net` and `travel.panpaul.com` (whole hosts),
 policy **Allow** include email `personal@panpaul.com` only,
-session duration ~1 week, identity provider Cloudflare (passkey
-enrollment after first login). Then set Worker vars
-`CF_ACCESS_TEAM_DOMAIN` + `TRAVEL_ACCESS_AUDS` (AUD tag from the
-app) and redeploy/verify signed-in. Free Zero Trust plan covers
-one user; stop if anything prompts payment (no-added-cost rule).
+session duration 1 week, identity provider Cloudflare (no
+email OTP, no Google; passkey enrollment after first login).
+Team domain `paulpan.cloudflareaccess.com`. Worker vars
+`CF_ACCESS_TEAM_DOMAIN` + `TRAVEL_ACCESS_AUDS` set in the
+dashboard, deployed, and pinned in `wrangler.jsonc`. Signed-in
+verified on both hosts in the owner's Chrome; signed-out 302s
+to the Access login. Zero Trust Free plan, $0 (1 of 50 seats).
 
 ## Data + seed privacy
 
@@ -120,4 +122,5 @@ apologetics, workers.dev/preview): 404. Other surfaces' routes
 5. Seed trip/knowledge rows into prod D1 (confirmations only
    after step 4 passes); read-back verify counts.
 6. Access app (dashboard) → set vars → signed-in verification
-   by owner; passkey enrollment.
+   by owner; passkey enrollment. **Done Dec 26, 2026** (see
+   Access app section above).
