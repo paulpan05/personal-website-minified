@@ -281,7 +281,11 @@ Workers via OpenNext. Canonical origin:
   URIs to the Study client). Owner approved full rollout
   Dec 25, 2026: merged, apologetics.* custom domains added,
   Apologetics in main-site nav/footer (domain-paired), noindex,
-  one Resurrection unit live; Phase 1 tracks separate. Full
+  all 70 units live, each with a narrated slide lecture (R2
+  `apologetics/<unit>/lecture.*`, manifest in
+  `src/lib/apologetics/lecture.ts`, served via
+  `/api/apologetics-lecture/...`); no standalone audio-only
+  narration (owner decision Dec 25, 2026 — storage). Full
   detail: `docs/apologetics.md`.
 ## Travel (owner-only portal)
 
