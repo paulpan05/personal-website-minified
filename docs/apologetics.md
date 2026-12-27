@@ -256,7 +256,18 @@ over the full text of each slide's items (the unit reading
 segmented by slide, plus connections/objections/sources text),
 Muse TTS voice `avocado_v2:chip` like Study lectures, zero
 marginal cost, paced at jobs<=2 with retry/backoff. Every unit
-includes its verdict bullet in slides and narration.
+includes its verdict bullet in slides and narration. Claim-id
+cross-references in narration/slide text render grammatically
+via `renderClaimReferences` (`lecture.ts`, Dec 27, 2026):
+parenthetical/attributive/appositive refs delete as before,
+but subject/object/possessive refs ("governed by J4-06")
+render as "that claim"/"those claims" — blind deletion had
+broken 51 sentences across 18 lectures ("…governed by.").
+Generation fails on dangling constructions
+(`danglingLectureTextErrors`, named allowlist for legit
+stranded prepositions), gated in the generator and in
+`tests/apologetics-lecture.spec.ts`; the 18 affected lectures
+were regenerated/re-uploaded, manifest re-measured.
 
 Pipeline: `node scripts/apologetics-lecture-scripts.mjs --all`
 writes `~/workspace/apologetics-lectures/<unit>/scripts/lecture.json`;

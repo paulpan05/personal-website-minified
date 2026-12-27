@@ -2216,9 +2216,344 @@ const BOOK_NUMBER: Record<string, string> = {
   '3': 'Third',
 }
 
+/* --------------------- claim-reference rendering ------------------ */
+
+/**
+ * Claim ids (A1-01, H5-07b, C01…) are cross-references, not
+ * narration. Deleting every one blindly breaks sentences where
+ * the id is a grammatical subject/object/possessive — "the
+ * burden-reversal step is governed by J4-06" became "…governed
+ * by." (owner-caught Dec 27, 2026). renderClaimReferences is
+ * the single root fix shared by speakable() narration and the
+ * slide-display clean() in scripts/apologetics-lecture-scripts.mjs:
+ *
+ * - Parenthetical-only refs "(J4-06)", "(claims A1-01, A1-02
+ *   there)" are citation apparatus after a complete clause and
+ *   are deleted, exactly as before.
+ * - Bare refs whose removal is harmless — attributive modifiers
+ *   ("the J2-03 recognition test"), appositives ("the contested
+ *   claim I7-03."), parenthetical list labels ("(H3-03, consent
+ *   check…)"), "claims E3-07 to E3-10" — are deleted, exactly as
+ *   before, so unaffected lectures keep byte-identical narration.
+ * - Bare refs that carry grammar — subject ("A6-05 grades…"),
+ *   preposition/verb object ("governed by J4-06", "would move
+ *   F3-06"), possessive ("C4-05's ban"), copula complement
+ *   ("that split is F3-05."), "Track A5-03 on burdens…" — render
+ *   as "that claim" / "those claims" (plural for ranges/lists).
+ *   There is no claim short-label registry to resolve to (ids tie
+ *   items to checklist claims; bullets carry headings, not claim
+ *   labels), and reading raw codes aloud is what stripping was
+ *   avoiding; the noun phrase preserves the sentence and the
+ *   cross-reference's existence without inventing a label or
+ *   changing any claim's meaning, grading, or verdict.
+ */
+const CLAIM_REF = String.raw`(?:[A-J]\d+-\d+[a-z]?|C\d{2})`
+const CLAIM_CLUSTER = String.raw`${CLAIM_REF}(?:\s*(?:[-–,/]|to|and)\s*(?:${CLAIM_REF}|\d+[a-z]?))*`
+
+const CLAIM_PREPOSITIONS = new Set([
+  'by', 'in', 'of', 'to', 'from', 'under', 'with', 'as', 'on', 'at',
+  'for', 'than', 'into', 'against', 'between', 'through', 'after',
+  'before', 'per', 'via', 'upon', 'about', 'over', 'within',
+  'without', 'across', 'behind', 'beyond', 'among', 'toward',
+  'towards', 'following', 'including', 'regarding', 'concerning',
+])
+const CLAIM_COPULAS = new Set(['is', 'are', 'was', 'were', 'be', 'been', 'being'])
+const CLAIM_STATUS_WORDS = new Set(['contested', 'settled', 'majority', 'framing'])
+/** Verbs a claim ref can be subject/object of in unit prose. */
+const CLAIM_VERBS = new Set([
+  'grades', 'grade', 'requires', 'require', 'exist', 'exists', 'name',
+  'names', 'supplies', 'supply', 'adopts', 'adopt', 'applies', 'apply',
+  'forbids', 'forbid', 'treats', 'treat', 'presupposes', 'presuppose',
+  'present', 'presents', 'do', 'does', 'stays', 'stay', 'decides',
+  'decide', 'governs', 'govern', 'binds', 'bind', 'keeps', 'keep',
+  'holds', 'hold', 'states', 'state', 'shows', 'show', 'means', 'mean',
+  'gives', 'give', 'makes', 'make', 'sets', 'set', 'takes', 'take',
+  'leaves', 'leave', 'adds', 'add', 'runs', 'run', 'works', 'work',
+  'stands', 'stand', 'comes', 'come', 'goes', 'go', 'seems', 'seem',
+  'remains', 'remain', 'becomes', 'become', 'begins', 'begin', 'ends',
+  'end', 'continues', 'continue', 'follows', 'follow', 'precedes',
+  'precede', 'answers', 'answer', 'asks', 'ask', 'says', 'say',
+  'tells', 'tell', 'calls', 'call', 'counts', 'count', 'matters',
+  'matter', 'belongs', 'belong', 'depends', 'depend', 'rests', 'rest',
+  'lies', 'lie', 'turns', 'turn', 'points', 'point', 'speaks', 'speak',
+  'reads', 'read', 'teaches', 'teach', 'warns', 'warn', 'allows',
+  'allow', 'permits', 'permit', 'bars', 'bar', 'blocks', 'block',
+  'opens', 'open', 'closes', 'close', 'starts', 'start', 'stops',
+  'stop', 'helps', 'help', 'fails', 'fail', 'passes', 'pass', 'proves',
+  'prove', 'denies', 'deny', 'affirms', 'affirm', 'rejects', 'reject',
+  'accepts', 'accept', 'supports', 'support', 'undermines',
+  'undermine', 'limits', 'limit', 'defines', 'define', 'describes',
+  'describe', 'explains', 'explain', 'covers', 'cover', 'includes',
+  'include', 'excludes', 'exclude', 'contains', 'contain', 'carries',
+  'carry', 'bears', 'bear', 'owes', 'owe', 'needs', 'need', 'wants',
+  'want', 'seeks', 'seek', 'finds', 'find', 'gets', 'get', 'sees',
+  'see', 'hears', 'hear', 'knows', 'know', 'thinks', 'think',
+  'believes', 'believe', 'moves', 'move', 'handles', 'handle',
+  'assesses', 'assess', 'distinguishes', 'distinguish', 'licenses',
+  'license',
+])
+
+function claimNounPhrase(cluster: string, before: string): string {
+  const refs = cluster.match(new RegExp(CLAIM_REF, 'g')) ?? []
+  const plural =
+    refs.length > 1 ||
+    new RegExp(String.raw`^${CLAIM_REF}\s*[-–]\s*\d`).test(cluster)
+  const phrase = plural ? 'those claims' : 'that claim'
+  const trimmed = before.trimEnd()
+  const sentenceStart =
+    trimmed === '' || /[.!?]["”’)]?$/.test(trimmed) || /[(“‘]$/.test(trimmed)
+  return sentenceStart
+    ? phrase[0].toUpperCase() + phrase.slice(1)
+    : phrase
+}
+
+function wordBefore(text: string): string {
+  return (text.trimEnd().match(/([A-Za-z'-]+)$/)?.[1] ?? '').toLowerCase()
+}
+function wordAfter(text: string): string {
+  return (text.trimStart().match(/^([A-Za-z'-]+)/)?.[1] ?? '').toLowerCase()
+}
+
+/** Render claim-id references grammatically (see block comment). */
+export function renderClaimReferences(text: string): string {
+  let trackRefRendered = false
+  // Parenthetical-only refs: delete after a complete clause;
+  // render when the parenthetical itself is the object
+  // ("governed by (J4-06).").
+  let s = text.replace(
+    new RegExp(
+      String.raw`\s*\(\s*(?:claims?\s+)?(${CLAIM_CLUSTER})(?:\s+(?:there|here))?\s*\)`,
+      'g',
+    ),
+    (match, cluster: string, offset: number, whole: string) => {
+      const before = whole.slice(0, offset)
+      const prev = wordBefore(before)
+      // Only a preposition/conjunction object makes the
+      // parenthetical grammatical load-bearing; a verb/copula
+      // before it is a heading fragment ("What success is
+      // (A6-07)", "Why list binds (B2-04)") where deletion is
+      // the established rendering.
+      if (
+        CLAIM_PREPOSITIONS.has(prev) ||
+        prev === 'and' ||
+        prev === 'or' ||
+        prev === 'but'
+      ) {
+        return ` ${claimNounPhrase(cluster, before)}`
+      }
+      return ''
+    },
+  )
+  // Bare refs (incl. letter suffixes, ranges, slash/comma/and lists).
+  s = s.replace(
+    new RegExp(String.raw`\b${CLAIM_CLUSTER}\b`, 'g'),
+    (cluster: string, offset: number, whole: string) => {
+      const before = whole.slice(0, offset)
+      const after = whole.slice(offset + cluster.length)
+      const prev = wordBefore(before)
+      const next = wordAfter(after)
+      const afterTrimmed = after.trimStart()
+      const replace = () => claimNounPhrase(cluster, before)
+      if (/^['’]s\b/.test(afterTrimmed)) return replace() // possessive
+      if (prev === 'track') {
+        trackRefRendered = true
+        return replace()
+      }
+      if (prev === 'claim' || prev === 'claims') return ''
+      if (CLAIM_PREPOSITIONS.has(prev) || CLAIM_COPULAS.has(prev)) {
+        // "is F2-10 contested" -> "is contested" stays grammatical.
+        return CLAIM_STATUS_WORDS.has(next) ? '' : replace()
+      }
+      if (prev === 'and' || prev === 'or' || prev === 'but') {
+        // Conjoined subject/object, unless attributive ("and
+        // J5-12 discernment answer both…").
+        return next === '' ||
+          CLAIM_VERBS.has(next) ||
+          CLAIM_PREPOSITIONS.has(next) ||
+          CLAIM_STATUS_WORDS.has(next) ||
+          /^[.!?;:,)]/.test(afterTrimmed)
+          ? replace()
+          : ''
+      }
+      if (CLAIM_VERBS.has(prev)) {
+        // Verb object ("would move F3-06;"), unless attributive
+        // ("satisfying J2-03 recognition" — satisfying not listed,
+        // but the shape is the same for listed verbs + noun).
+        return next === '' ||
+          CLAIM_VERBS.has(next) ||
+          CLAIM_PREPOSITIONS.has(next) ||
+          CLAIM_STATUS_WORDS.has(next) ||
+          /^[.!?;:,)]/.test(afterTrimmed)
+          ? replace()
+          : ''
+      }
+      if (CLAIM_VERBS.has(next) || CLAIM_COPULAS.has(next)) return replace() // subject + verb/copula
+      if (CLAIM_PREPOSITIONS.has(next)) return replace() // subject + prep phrase
+      if (next === 'likewise' || next === 'also' || next === 'then') {
+        return replace()
+      }
+      // Appositive ("the contested claim I7-03.", "meaning,
+      // H4-02 to H4-08.") or attributive modifier ("the F2-06
+      // split", "(H3-03, consent check…)"): deletion is clean.
+      return ''
+    },
+  )
+  if (trackRefRendered) {
+    // "Track A5-03 on burdens…" -> "That claim on burdens…";
+    // mid-sentence "… Track G5-08 and G5-09 likewise…" likewise.
+    s = s
+      .replace(
+        /(^|[.!?]\s+)Track (that|those)\b/g,
+        (_m, lead: string, word: string) =>
+          `${lead}${word[0].toUpperCase()}${word.slice(1)}`,
+      )
+      .replace(/\bTrack (that|those)\b/g, '$1')
+  }
+  return s
+}
+
+/**
+ * Legitimate stranded-preposition / elliptical endings in unit
+ * prose that the dangling gate below would otherwise flag.
+ * Each entry is an exact fragment with its reason; the test
+ * suite asserts every fragment still occurs, so the list
+ * cannot rot into a blanket exemption.
+ */
+export const DANGLING_ALLOWLIST: { fragment: string; reason: string }[] = [
+  { fragment: 'expect to be judged by.', reason: 'relative stranded by' },
+  { fragment: 'grafted in.', reason: 'phrasal verb' },
+  { fragment: 'smuggled in.', reason: 'phrasal verb' },
+  { fragment: 'not waved at.', reason: 'phrasal verb' },
+  { fragment: 'whatever correct exegesis is.', reason: 'elliptical copula' },
+  { fragment: 'so none is.', reason: 'elliptical copula' },
+  { fragment: 'which objection it is.', reason: 'embedded question' },
+  { fragment: 'What success is.', reason: 'heading fragment, embedded question' },
+  { fragment: 'What an argument is.', reason: 'heading fragment, embedded question' },
+  { fragment: 'all there are.', reason: 'elliptical copula' },
+  { fragment: 'must the story be?', reason: 'inverted question' },
+  { fragment: 'hiding them is.', reason: 'elliptical copula' },
+  { fragment: 'who Jesus is.', reason: 'embedded question' },
+  { fragment: 'neither half alone is.', reason: 'elliptical copula' },
+  { fragment: 'however accurate its middle sentence is.', reason: 'elliptical copula' },
+  { fragment: 'not either, or.', reason: 'verdict label fragment' },
+  { fragment: 'label which.', reason: 'elliptical which' },
+  { fragment: 'Distinction the literature insists on.', reason: 'relative stranded on' },
+  { fragment: 'What the fight is actually about.', reason: 'embedded question, stranded about' },
+  { fragment: 'strong evidence against.', reason: 'elliptical against' },
+  { fragment: 'searched for.', reason: 'phrasal verb' },
+  { fragment: 'branch it reasons from.', reason: 'relative stranded from' },
+  { fragment: 'unchanging soul passing over.', reason: 'phrasal verb' },
+  { fragment: 'truth claim to win with.', reason: 'relative stranded with' },
+  { fragment: 'undermined from within.', reason: 'adverbial within' },
+  { fragment: 'met polemical labelling before.', reason: 'adverbial before' },
+  { fragment: 'I do not want mine to.', reason: 'elliptical infinitive' },
+  { fragment: 'result cuts in:', reason: 'phrasal verb before colon' },
+  { fragment: 'not gestured at:', reason: 'phrasal verb before colon' },
+  { fragment: 'Job never learns of, and', reason: 'relative stranded of before conjunction' },
+  { fragment: 'mere beliefs to assent to.', reason: 'relative stranded to' },
+  { fragment: 'impassibility sits uneasily with love that suffers-with.', reason: 'hyphenated suffers-with' },
+  { fragment: 'whether it succeeds is itself argued over.', reason: 'phrasal verb' },
+  { fragment: 'evil and hiddenness weighed against.', reason: 'elliptical against' },
+  { fragment: 'very weapon it warns against.', reason: 'relative stranded against' },
+  { fragment: 'living witnesses present early on.', reason: 'adverbial on' },
+  { fragment: 'tension is named, not smoothed over.', reason: 'phrasal verb' },
+  { fragment: 'are not established, slight against.', reason: 'verdict fragment' },
+  { fragment: 'concedes evil itself counts against.', reason: 'elliptical against' },
+  { fragment: 'one scholars actually split on.', reason: 'relative stranded on' },
+  { fragment: 'trade insults neither of us learns from.', reason: 'relative stranded from' },
+  { fragment: 'join a pile-on.', reason: 'hyphenated noun' },
+  { fragment: 'headline contested nine centuries on.', reason: 'adverbial on' },
+  { fragment: "parodies and Oppy's taxonomy keep the pressure on.", reason: 'phrasal verb' },
+  { fragment: 'strong scientism is false, with a strong verdict against.', reason: 'verdict fragment' },
+  { fragment: 'position no observation could count against.', reason: 'relative stranded against' },
+  { fragment: 'One scroll settles all books either way — graded settled against.', reason: 'connection verdict fragment' },
+  { fragment: 'response called for.', reason: 'phrasal verb' },
+  { fragment: 'response it calls for.', reason: 'relative stranded for' },
+  { fragment: 'I won’t ask it to.', reason: 'elliptical infinitive' },
+  { fragment: 'qualifiers his argument is about.', reason: 'embedded question, stranded about' },
+  { fragment: 'tension contested and move on.', reason: 'phrasal verb' },
+  { fragment: 'in a certain respect, it is.', reason: 'syadvada conditional predication, elliptical copula' },
+  { fragment: 'Anchor Bible nineteen a;', reason: 'Anchor Bible volume 19A spelled out' },
+  { fragment: 'attested, for example in the prologue', reason: 'for example + locative phrase, subject present' },
+  { fragment: 'or does it only seem to?', reason: 'elliptical infinitive question' },
+  { fragment: 'Sequenced verdict, not either/or.', reason: 'verdict label fragment, display form' },
+  { fragment: 'events science bears on and strict independence', reason: 'relative stranded on before conjunction' },
+  { fragment: 'ninety-seven b to ninety-nine a.', reason: 'Talmud folio 97b-99a spelled out' },
+]
+
+const DANGLING_PATTERNS: { label: string; pattern: RegExp }[] = [
+  { label: 'orphan possessive', pattern: /(?:^|[\s(])['’]s\b/ },
+  { label: 'double punctuation', pattern: /[,;:]\s*[.!?]|\(\s*[,;]|[,;]\s*\)|\(\s*\)/ },
+  {
+    // Sentence-final preposition: broken "governed by." vs legit
+    // stranded/phrasal endings on the allowlist. Comma/semicolon
+    // endings are too noisy (parenthetical insertions, connection
+    // verdict fragments) and are covered by narrower patterns.
+    label: 'preposition before sentence end',
+    pattern:
+      /\b(by|in|of|under|at|across|as|following|with|on|to|from|for|about|against|over|within|before)[.!?](?=\s|$|["”’])/,
+  },
+  {
+    label: 'preposition before colon',
+    pattern: /\b(under|in|on|at|by|of):(?=\s|$)/,
+  },
+  {
+    label: 'preposition before comma + conjunction',
+    pattern: /\b(in|across|at|to|of),\s+(and|or|but|with|not)\b/,
+  },
+  {
+    label: 'preposition before conjunction/copula',
+    pattern:
+      /\b(with|on|by|in|of|under|at|across)\s+and\b|\b(in|of|under|at|on|by|across)\s+(is|are|was|were)\b/,
+  },
+  {
+    label: 'article/conjunction before punctuation',
+    pattern: /(?<![A-Za-z0-9'’])(the|a|an|and|or|but)[.!?;](?=\s|$|["”’])/,
+  },
+  { label: 'copula before sentence end', pattern: /\b(is|are|was|were|be)[.!?](?=\s|$|["”’])/ },
+  {
+    label: 'subjectless clause-start verb',
+    pattern:
+      /(?:^|[.!?;]\s+|: )((?:grades|treats|adopts|supplies) [a-z]|requires (?:[a-z]+ing|the|a|that)\b|exist because|are (?:this|the)\b|name both|do not become)\b/,
+  },
+  {
+    label: 'subjectless subordinate verb',
+    pattern: /\b(as|where|what)\s+(grade|grades|applies|forbids|requires|treats|adopts)\b/,
+  },
+  { label: 'Track before preposition/adverb', pattern: /\bTrack\s+(on|in|likewise|also)\b/ },
+  { label: 'for example before preposition', pattern: /\bfor example\s+(on|in)\b/ },
+  { label: 'objectless verb before colon/semicolon', pattern: /\b(?!that\b|as\b|which\b|who\b)[A-Za-z'-]+ follows\s*:|\b(would|could|should) move\s*[;:]/ },
+]
+
+/**
+ * Regression gate for claim-id stripping (and same-class text
+ * damage): returns one error per dangling construction in
+ * generated lecture narration/display text, minus the named
+ * allowlist above. Idioms "in and of itself" / "by and large"
+ * are exempt in-pattern. Prove-it fixture: the original
+ * "…the burden-reversal step is governed by." must error.
+ */
+export function danglingLectureTextErrors(text: string): string[] {
+  let scrubbed = text
+    .replace(/\bin and of itself\b/g, 'in itself')
+    .replace(/\bby and large\b/g, 'largely')
+  for (const { fragment } of DANGLING_ALLOWLIST) {
+    scrubbed = scrubbed.split(fragment).join(' ')
+  }
+  const errors: string[] = []
+  for (const { label, pattern } of DANGLING_PATTERNS) {
+    const match = scrubbed.match(new RegExp(pattern, 'g'))
+    if (match) {
+      for (const hit of match) errors.push(`${label}: ${JSON.stringify(hit)}`)
+    }
+  }
+  return errors
+}
+
 /**
  * Turn one unit-content string into speakable text: strip markdown,
- * claim ids, citation/status markers; spell scripture references,
+ * render claim ids grammatically (renderClaimReferences), strip
+ * citation/status markers; spell scripture references,
  * numbers, and abbreviations as they should sound. Content words
  * are otherwise untouched — no new claims.
  */
@@ -2231,9 +2566,9 @@ export function speakable(text: string): string {
   s = s.replace(/(\*|_)(.+?)\1/g, '$2')
   s = s.replace(/`([^`]+)`/g, '$1')
   s = s.replace(/^#{1,6}\s+/gm, '')
-  // Claim ids (C01, A1-01, H5-07…) and bracketed status/kind labels.
-  s = s.replace(/\s*\((?:[A-J]\d+-\d+|C\d{2})\)/g, '')
-  s = s.replace(/\b[A-J]\d+-\d+\b/g, '')
+  // Claim ids render grammatically (never blindly deleted);
+  // bracketed status/kind labels strip.
+  s = renderClaimReferences(s)
   s = s.replace(
     /\s*\[(?:settled|majority|contested|framing|Reformed distinctive|trade\/popular[^\]]*)\]/g,
     '',
@@ -2316,9 +2651,14 @@ export function speakable(text: string): string {
     .replace(/\s*&\s*/g, ' and ')
     .replace(/(\w)\/(\w)/g, '$1, $2')
     .replace(/\s+\/\s+/g, ', ')
-  // Whitespace/punctuation tidy after stripping.
+  // Whitespace/punctuation tidy after stripping/rendering
+  // (appositive deletion can leave "meaning,." or "(E5, )").
   s = s
     .replace(/\s+([,.;:!?])/g, '$1')
+    .replace(/[,;]\s*([.!?])/g, '$1')
+    .replace(/\(\s*[,;]\s*/g, '(')
+    .replace(/[,;]\s*\)/g, ')')
+    .replace(/,\s*,/g, ',')
     .replace(/\(\s*\)/g, '')
     .replace(/\s{2,}/g, ' ')
     .trim()

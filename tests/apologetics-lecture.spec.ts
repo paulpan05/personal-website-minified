@@ -2,9 +2,13 @@ import { expect, test } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import {
 	APOLOGETICS_LECTURE_MANIFEST,
+	DANGLING_ALLOWLIST,
 	apologeticsLectureFileUrl,
 	apologeticsLectureFor,
+	danglingLectureTextErrors,
+	numberToWords,
 	parseApologeticsLectureKey,
+	renderClaimReferences,
 	speakable,
 } from "../src/lib/apologetics/lecture";
 import { APOLOGETICS_UNITS } from "../src/lib/apologetics/content";
@@ -96,7 +100,9 @@ test("speakable strips markers and spells references/numbers", () => {
 	expect(speakable("**Bold** and `code` [link](https://x.test)")).toBe(
 		"Bold and code link",
 	);
-	expect(speakable("claim (C01) and A1-01 [contested]")).toBe("claim and");
+	expect(speakable("claim (C01) and A1-01 [contested]")).toBe(
+		"claim and that claim",
+	);
 	expect(speakable("1 Peter 3:15–16")).toBe(
 		"First Peter chapter three, verses fifteen to sixteen",
 	);
@@ -112,6 +118,133 @@ test("speakable strips markers and spells references/numbers", () => {
 	expect(speakable("BSB text, ch. 4, §10")).toBe(
 		"B S B text, chapter four, section ten",
 	);
+});
+
+test("claim references render grammatically, never dangle", () => {
+	// Known-bad fixture (owner-caught Dec 27, 2026): blind id
+	// deletion produced "…the burden-reversal step is governed
+	// by." in transcript, captions, and audio. The gate must
+	// fail on that sentence and pass on the fixed rendering.
+	const broken =
+		"Normative grounding comes from Colossians and Beilby, not from the trade book, and the burden-reversal step is governed by.";
+	expect(danglingLectureTextErrors(broken).length).toBeGreaterThan(0);
+	const fixed = speakable(
+		"Normative grounding comes from Colossians and Beilby, not from the trade book, and the burden-reversal step is governed by J4-06.",
+	);
+	expect(fixed).toContain("is governed by that claim.");
+	expect(danglingLectureTextErrors(fixed)).toEqual([]);
+	// Subject, plural subject, possessive, copula complement,
+	// verb object, Track-ref, range/list, suffix forms.
+	expect(renderClaimReferences("A6-05 grades the same boundary.")).toBe(
+		"That claim grades the same boundary.",
+	);
+	expect(
+		renderClaimReferences("J4-06, J4-07 and J4-10 are the answer."),
+	).toBe("Those claims are the answer.");
+	expect(renderClaimReferences("C4-05's ban applies.")).toBe(
+		"That claim's ban applies.",
+	);
+	expect(renderClaimReferences("that split is F3-05.")).toBe(
+		"that split is that claim.",
+	);
+	expect(renderClaimReferences("a pathway would move F3-06; nothing moves.")).toBe(
+		"a pathway would move that claim; nothing moves.",
+	);
+	expect(renderClaimReferences("Track A5-03 on burdens presupposes it.")).toBe(
+		"That claim on burdens presupposes it.",
+	);
+	expect(renderClaimReferences("no false balance on F3-01 to F3-04.")).toBe(
+		"no false balance on those claims.",
+	);
+	expect(renderClaimReferences("paired with H6-05b and never used.")).toBe(
+		"paired with that claim and never used.",
+	);
+	expect(renderClaimReferences("governed by (J4-06).")).toBe(
+		"governed by that claim.",
+	);
+	// Harmless deletions render exactly as before the fix, so
+	// unaffected lectures keep byte-identical narration:
+	// parenthetical apparatus, attributive modifier, appositive,
+	// claims-noun, copula + status adjective.
+	expect(renderClaimReferences("defence (A5-02, A5-03), Christians included.")).toBe(
+		"defence, Christians included.",
+	);
+	expect(renderClaimReferences("the J2-03 recognition test decides.")).toBe(
+		"the  recognition test decides.",
+	);
+	expect(renderClaimReferences("the contested claim I7-03.")).toBe(
+		"the contested claim .",
+	);
+	expect(renderClaimReferences("in Track E3 claims E3-07 to E3-10, with care.")).toBe(
+		"in Track E3 claims , with care.",
+	);
+	expect(renderClaimReferences("what 'good' implies is F2-10 contested.")).toBe(
+		"what 'good' implies is  contested.",
+	);
+});
+
+test("no dangling constructions in any unit's lecture text", () => {
+	// Every field the lecture generator narrates or displays,
+	// through speakable() (the generator's narration root; its
+	// own gate additionally scans generated slides). Also pins
+	// the allowlist: every fragment must still occur, so it
+	// cannot rot into a blanket exemption.
+	const corpus: string[] = [];
+	for (const unit of APOLOGETICS_UNITS) {
+		const fields = [
+			unit.title,
+			unit.question,
+			unit.summary,
+			...unit.sections.flatMap((section) => [
+				section.title,
+				...section.bullets.flatMap((bullet) => [
+					bullet.heading ?? "",
+					bullet.text,
+				]),
+			]),
+			...(unit.connections ?? []).flatMap((c) => [
+				c.from,
+				c.to,
+				c.relation,
+				c.alternative,
+			]),
+			...(unit.objections ?? []).flatMap((o) => [
+				o.setting,
+				o.says,
+				o.response,
+			]),
+			...unit.sources.flatMap((source) => [source.title, source.note]),
+		];
+		for (const field of fields) {
+			if (!field) continue;
+			const spoken = speakable(field);
+			// Folio spelling ("19A" -> "nineteen a") happens in the
+			// generator's digit pass, after speakable(); mirror it
+			// here so allowlist fragments from narration occur.
+			const folioSpelled = spoken
+				.replace(
+					/\b(\d+)([A-Za-z])\s*[–-]\s*(\d+)([A-Za-z])\b/g,
+					(_m, a: string, la: string, b: string, lb: string) =>
+						`${numberToWords(+a)} ${la.toLowerCase()} to ${numberToWords(+b)} ${lb.toLowerCase()}`,
+				)
+				.replace(
+					/\b(\d+)([A-Za-z])\b/g,
+					(_m, n: string, letter: string) =>
+						`${numberToWords(+n)} ${letter.toLowerCase()}`,
+				);
+			corpus.push(field, spoken, `${spoken}.`, folioSpelled);
+			expect(
+				danglingLectureTextErrors(spoken),
+				`${unit.id}: ${field.slice(0, 120)}`,
+			).toEqual([]);
+			// No claim code survives into narration.
+			expect(spoken, unit.id).not.toMatch(/\b[A-J]\d+-\d+[a-z]?\b/);
+		}
+	}
+	const joined = corpus.join("\n");
+	for (const { fragment } of DANGLING_ALLOWLIST) {
+		expect(joined, `allowlist fragment: ${fragment}`).toContain(fragment);
+	}
 });
 
 test("lecture route and token are apologetics-host only", async ({
