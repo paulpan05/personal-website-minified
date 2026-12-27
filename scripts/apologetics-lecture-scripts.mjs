@@ -88,28 +88,33 @@ register(
 const { APOLOGETICS_UNITS } = await import(
   pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
 )
-const { speakable } = await import(
-  pathToFileURL(join(ROOT, 'src/lib/apologetics/lecture.ts')).href
-)
+const { speakable, renderClaimReferences, danglingLectureTextErrors } =
+  await import(pathToFileURL(join(ROOT, 'src/lib/apologetics/lecture.ts')).href)
 const { SOURCE_BY_ID } = await import(
   pathToFileURL(join(ROOT, 'src/lib/study/sources.ts')).href
 )
 
 /** Display text: strip markdown/claim ids/status markers, keep words. */
 function clean(text) {
-  return text
+  // Claim ids render grammatically, same root fix as narration
+  // (renderClaimReferences in lecture.ts): blind deletion broke
+  // slide sentences too ("governed by."), and letter-suffix ids
+  // (H6-05b) previously leaked through the bare-id regex.
+  return renderClaimReferences(text)
     .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/(\*\*|__)(.+?)\1/g, '$2')
     .replace(/(\*|_)(.+?)\1/g, '$2')
     .replace(/`([^`]+)`/g, '$1')
-    .replace(/\s*\((?:[A-J]\d+-\d+[a-z]?(?:, [A-J]\d+-\d+[a-z]?)*|C\d{2})\)/g, '')
-    .replace(/\b[A-J]\d+-\d+\b/g, '')
     .replace(
       /\s*\[(?:settled|majority|contested|framing|Reformed distinctive|trade\/popular[^\]]*|university|academic-book|textbook)\]/g,
       '',
     )
     .replace(/\s+([,.;:!?])/g, '$1')
+    .replace(/\(\s*[,;]\s*/g, '(')
+    .replace(/[,;]\s*\)/g, ')')
+    .replace(/,\s*,/g, ',')
+    .replace(/[,;]\s*([.!?])/g, '$1')
     .replace(/\(\s*\)/g, '')
     .replace(/\s{2,}/g, ' ')
     .trim()
@@ -206,12 +211,15 @@ function decadeWords(digits) {
  * Stephanus refs (Sanhedrin 43a, Euthyphro 10a-11b), claim ids
  * with a letter suffix or in a range (H6-05b, C15-C19), glued
  * forms (chapter1), and ISBN/DOI identifiers in source titles.
- * Fix that here, generator-side only: speakable() itself is NOT
- * changed, because synthesized lecture narration already
- * embodies its output; changing it would stale every lecture.
- * Claim ids and ISBN/DOI identifiers are cross-reference only
- * and are dropped (slide text keeps them), matching how
- * speakable() already drops plain claim ids; everything else
+ * Fix the digit tokens here, generator-side. Claim ids are NOT
+ * stripped here any more: speakable() renders them
+ * grammatically via renderClaimReferences (lecture.ts, Dec 27
+ * 2026) — the old blind deletion here and in speakable() broke
+ * sentences where an id was subject/object ("governed by.").
+ * That change is scoped so harmless deletions render exactly
+ * as before; only sentence-breaking refs change output, so
+ * only lectures containing one go stale. ISBN/DOI identifiers
+ * remain cross-reference only and are dropped; everything else
  * is spelled as it should sound, so no claim meaning changes.
  * A digit-by-digit fallback guarantees zero
  * digits even for token shapes not seen yet.
@@ -224,19 +232,9 @@ function narrationSpeakable(text) {
     .replace(/\s*[,;]?\s*\bISBN\b\s*[\d-]+\b/gi, '')
     .replace(/\s*[,;]?\s*\bDOI\b\s*[^\s)]+/gi, '')
     .replace(/\bkm\/s\/Mpc\b/g, 'kilometers per second per megaparsec')
-    // Parenthetical claim-id lists/ranges: cross-ref only.
-    .replace(
-      /\s*\(\s*(?:claims?\s+)?(?:[A-J]\d+-\d+[a-z]?|C\d{2})(?:\s*(?:[-–,/]|to|and)\s*(?:[A-J]\d+-\d+[a-z]?|C\d{2}|\d+[a-z]?))*(?:\s+(?:there|here))?\s*\)/g,
-      '',
-    )
-    // Inline claim ids (incl. letter suffixes and slash/range
-    // lists) are cross-reference only, like the plain ids
-    // speakable() already strips; drop them the same way rather
-    // than having TTS read out claim codes.
-    .replace(
-      /\b(?:[A-J]\d+-\d+[a-z]?|C\d{2})(?:\s*(?:[-–,/]|to|and)\s*(?:[A-J]\d+-\d+[a-z]?|C\d{2}|\d+[a-z]?))*\b/g,
-      '',
-    )
+    // Claim ids (parenthetical, bare, suffix, range/list forms)
+    // are rendered by speakable()/renderClaimReferences below —
+    // never blindly deleted here (see lecture.ts).
   s = speakable(s)
   s = s
     // Decades before the generic letter/number rules.
@@ -793,6 +791,30 @@ for (const id of ids) {
     process.exit(1)
   }
   const spec = buildLectureSpec(unit)
+  // Dangling-construction gate: generated narration and slide
+  // display text must contain no sentence broken by claim-id
+  // rendering (or same-class damage). Fails generation, so a
+  // regression cannot reach TTS/media. Allowlist + patterns:
+  // danglingLectureTextErrors in lecture.ts.
+  const dangling = []
+  for (const slide of spec.slides) {
+    // Narration + slide item bodies (full sentences). Heads and
+    // connection-table rows are fragments by design and are
+    // covered at the root by the speakable() unit gate instead.
+    const texts = [
+      slide.narration,
+      ...(slide.items ?? []).map((item) => item[1] ?? ''),
+    ]
+    for (const text of texts) {
+      for (const error of danglingLectureTextErrors(text)) {
+        dangling.push(`${id}/${slide.id}: ${error} in ${JSON.stringify(text.slice(0, 160))}`)
+      }
+    }
+  }
+  if (dangling.length > 0) {
+    console.error(`dangling lecture text:\n${dangling.join('\n')}`)
+    process.exit(1)
+  }
   const dir = join(outDir, id, 'scripts')
   mkdirSync(dir, { recursive: true })
   // Write only on change: an unchanged spec must not bump
