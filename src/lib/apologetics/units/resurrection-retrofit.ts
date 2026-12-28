@@ -12,11 +12,7 @@ import type { ClaimConnection, ObjectionEntry } from '@/lib/apologetics/types'
  * Owner corrections (Dec 25, 2026): no tradition's standpoint
  * is privileged here; alternatives are graded by the same
  * standard as the resurrection inference. This file carries
- * connections and objections only — the Resurrection unit's
- * objective conclusion bullet (final in its honest-limits,
- * headed “Verdict — which side is more likely right”) is
- * still needed in content.ts, where that unit lives; it is
- * deliberately not supplied from this retrofit file.
+ * connections and objections only.
  */
 
 const R = r

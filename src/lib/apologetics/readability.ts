@@ -1,5 +1,5 @@
 import { GLOSSARY_BY_TERM } from '@/lib/apologetics/glossary'
-import type { UnitEntry } from '@/lib/apologetics/types'
+import type { ApologeticsUnit, UnitEntry } from '@/lib/apologetics/types'
 
 /**
  * Executable readability gate for the entry layer (human-first
@@ -295,6 +295,55 @@ export function renderedTextErrors(
     const count = rendered.split(phrase).length - 1
     if (count > 2) {
       errors.push(`${label}: heading "${phrase}" repeated ${count} times`)
+    }
+  }
+  return errors
+}
+
+/**
+ * Verdict-data gate (owner cleanup, Dec 28 2026): the retired
+ * AI weight-stamped verdict bullets were removed from the data
+ * entirely, not merely hidden by a rendering filter — a filter
+ * left 70 verdict bullets plus Track C's rotated "Conclusion —"
+ * bullets in the shipped data. This gate fails if verdict-stamp
+ * data returns in any unit section bullet, rendered or not:
+ * a verdict heading, a "Conclusion — ... wins" stamp, a
+ * "Weight favors" stamp, or the judge-criteria boilerplate
+ * ("Evidence quality/independence:" + "Prior sensitivity:").
+ * Plain-prose conclusions in the entry layer are unaffected
+ * (entryReadabilityErrors gates their language separately).
+ */
+const VERDICT_DATA_PATTERNS: readonly RegExp[] = [
+  /\bverdict\b/i,
+  /(?:^|\s)Conclusion —/,
+  /\bweight favou?rs\b/i,
+  /\bwhich side is more likely right\b/i,
+]
+
+export function verdictDataErrors(
+  units: readonly ApologeticsUnit[],
+): string[] {
+  const errors: string[] = []
+  for (const unit of units) {
+    for (const section of unit.sections) {
+      for (const bullet of section.bullets) {
+        const text = `${bullet.heading ?? ''} ${bullet.text}`
+        for (const pattern of VERDICT_DATA_PATTERNS) {
+          if (pattern.test(text)) {
+            errors.push(
+              `${unit.id}/${section.id}: verdict data matches ${pattern}`,
+            )
+          }
+        }
+        if (
+          /Evidence quality\/independence:/.test(bullet.text) &&
+          /Prior sensitivity:/.test(bullet.text)
+        ) {
+          errors.push(
+            `${unit.id}/${section.id}: judge-criteria verdict boilerplate`,
+          )
+        }
+      }
     }
   }
   return errors

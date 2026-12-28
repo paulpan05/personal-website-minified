@@ -274,8 +274,8 @@ Workers via OpenNext. Canonical origin:
   process narration, no verdict stamps) over the cited study
   layer; conclusions land as plain prose + plain claim labels
   (broadly agreed/majority view/disputed/framing), AI
-  weight-stamped verdicts retired (verdict bullet stays in data
-  as provenance, never rendered); home is start-here +
+  weight-stamped verdicts retired and removed from data
+  Dec 28, 2026 (gate `verdictDataErrors`); home is start-here +
   conversation path, summary map off the hero with AI/priors
   disclosure. Argument-shaped units are typed data in
   `src/lib/apologetics/` with per-item citations (Scripture BSB by

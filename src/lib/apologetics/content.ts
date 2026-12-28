@@ -863,18 +863,6 @@ const resurrection: ApologeticsUnit = {
           status: 'framing',
           sourceRefs: [{ sourceId: 'bsb', locator: '1 Peter 3:15–16' }],
         },
-        {
-          heading: 'Verdict — which side is more likely right',
-          text: 'Conditional on God and miracle being antecedently possible at a non-negligible level, the weight leans toward bodily resurrection over the combination rival as the best explanation; under a near-zero naturalist prior the combination wins by prior rather than by data, so across priors the question is explicitly prior-sensitive and no percentage is honest. Evidence quality/independence: the received tradition in 1 Corinthians 15 is early, appearance experiences and Paul the persecutor turned apostle are granted across the spectrum, and the empty tomb is majority only inside Habermas’s author-coded survey — while stream independence is argued not automatic, Gospel details differ without harmonisation, and there is no neutral contemporary archive. Explanatory scope/power: resurrection gives one cause for tomb, appearances, early proclamation and the specific belief-shape of a crucified Messiah raised ahead of all; the combination explains each piece with a known mechanism. Ad-hocness: the combination must conjoin grief visions, Scripture rereading, social reinforcement, an unknown or removed body and detail development, each tuned to the gap it fills; resurrection pays instead in metaphysical commitment. Prior sensitivity: decisive — Hume’s bar, Earman’s critique of its form, and Allison’s modest-results warning all show the same data rationally weighted differently. What would change it: identification of Jesus’ body or tomb, an early source showing vision-only origin or fraud, or independent contemporary corroboration of appearances.',
-          claimIds: ['C03', 'C39', 'C41', 'C46', 'C56', 'C57', 'C69'],
-          status: 'contested',
-          sourceRefs: [
-            { sourceId: 'allison-resurrection-2021', locator: 'chs. 17–18' },
-            { sourceId: 'wright-resurrection-son-of-god', locator: 'ch. 18 “Easter and History”' },
-            { sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 4 “The Resurrection of Jesus: What We Cannot Know”' },
-            { sourceId: 'ludemann-resurrection-christ', locator: 'ch. 4 “The Faith of the Early Christians in Jesus’ Resurrection — Origin and History of a Self-Deception”' },
-          ],
-        },
       ],
     },
     {
