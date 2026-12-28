@@ -1,5 +1,7 @@
 'use client'
 
+import { dedupeSources } from '@/lib/study/source-list'
+
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { usePathname, useRouter, useSearchParams } from 'next/navigation'
 import Link from 'next/link'
@@ -855,7 +857,7 @@ function UnitDetail({
       <ul>{unit.pitfalls.map((n) => <li key={n.text}>{n.text}<CitationLine item={n} /></li>)}</ul>
       <h4>Sources / further reading</h4>
       <ul>
-        {unit.sources.map((s) => (
+        {dedupeSources(unit.sources).map((s) => (
           <li key={`${s.url}-${s.title}`}>
             <a href={s.url} target="_blank" rel="noreferrer" onClick={() => markVisited(s.url)}>{s.title}</a> ({s.kind})
             {visited.includes(s.url) ? ' · visited' : ''}

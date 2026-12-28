@@ -9,6 +9,8 @@ import {
 } from '@/components/Study/RubricPractice'
 import { CARDS, PRACTICE, QUIZ, UNITS } from '@/lib/study/leadership/content'
 import { practiceRoute } from '@/lib/study/sections'
+import { LEADERSHIP_REFERENCE } from '@/lib/study/leadership/reference'
+import { dedupeSources } from '@/lib/study/source-list'
 
 const SECTION = 'leadership' as const
 
@@ -35,9 +37,11 @@ export default function LeadershipSection() {
             content, and assessment follows coverage, not a quota.
           </p>
           <p>
-            Each unit has one lecture; leadership is judgment, not
-            derivation, so depth comes from the artifact practice and
-            the assigned reading remains the spine.
+            Lecture videos accompany units where uploaded, in the
+            tiers each unit&apos;s Learn view shows; leadership is
+            judgment, not derivation, so depth also comes from the
+            artifact practice and the assigned reading remains the
+            spine.
           </p>
           <p>
             Provenance caveat: the assigned practitioner books are
@@ -112,13 +116,31 @@ export function LeadershipProblem({ promptId }: { promptId: string }) {
 function Reference() {
   return (
     <section className="study-section study-reference">
-      <h2>Reference — design-doc frameworks</h2>
+      <h2>Reference — frameworks for every unit</h2>
       <p>
         Provenance: practitioner books are experience reports, not
         controlled evidence. These frameworks are hypotheses to test on
-        your current team; where this page prescribes a template, it is
-        labeled synthesis in the unit content.
+        your current team; each entry compresses its unit&apos;s cited
+        notes (the Learn view is the sourced version), and where this
+        page prescribes a template, it is labeled synthesis in the
+        unit content.
       </p>
+      {UNITS.map((unit) => {
+        const entry = LEADERSHIP_REFERENCE[unit.id]
+        if (!entry) return null
+        return (
+          <div key={unit.id}>
+            <h3>{unit.title}</h3>
+            <p>{entry.framework}</p>
+            <ul>
+              {entry.checks.map((check) => (
+                <li key={check}>{check}</li>
+              ))}
+            </ul>
+          </div>
+        )
+      })}
+      <h3>Design docs — template and closure</h3>
       <h3>Template skeleton (synthesis)</h3>
       <ol>
         <li>TL;DR — decision requested, in three sentences.</li>
@@ -155,7 +177,7 @@ function Reference() {
       </ul>
       <h3>Sources</h3>
       <ul>
-        {UNITS.flatMap((unit) => unit.sources).map((source) => (
+        {dedupeSources(UNITS.flatMap((unit) => unit.sources)).map((source) => (
           <li key={`${source.url}-${source.title}`}>
             <a href={source.url} target="_blank" rel="noreferrer">
               {source.title}

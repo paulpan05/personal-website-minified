@@ -76,7 +76,7 @@ export const SECTION_REGISTRY = [
     lectureSectionId: 'leadership',
     navGroup: 'Engineering',
     blurb:
-      'Senior scope and project leadership from vetted practitioner sources (experience reports, not controlled evidence), with Normal and Accelerated plans, flashcards, quiz, and artifact practice self-judged against rubrics. A lecture accompanies every unit.',
+      'Senior scope and project leadership from vetted practitioner sources (experience reports, not controlled evidence), with Normal and Accelerated plans, flashcards, quiz, and artifact practice self-judged against rubrics. Lecture videos accompany units where uploaded; each unit shows its available tiers.',
   },
   {
     id: 'ai-engineering',
@@ -109,7 +109,7 @@ export const SECTION_REGISTRY = [
     lectureSectionId: 'mobile',
     navGroup: 'Engineering',
     blurb:
-      'Mobile development for beginners through advanced, both iOS and Android in every unit (concepts first, platform specifics labeled), from official Apple/Google documentation, RFC 9110/9111, DDIA, Shapiro et al. CRDTs, and Fowler, with Normal and Accelerated plans, flashcards, quiz, judged surrogate exercises, and rubric-judged design practice. No Swift/Kotlin judging — real app builds are unjudged local lab; store policies live in a dated appendix.',
+      'Mobile development for beginners through advanced, both iOS and Android in every unit (concepts first, platform specifics labeled), from official Apple/Google documentation, RFC 9110/9111, DDIA, Shapiro et al. CRDTs, and Fowler, with Normal and Accelerated plans, flashcards, quiz, judged surrogate exercises, and rubric-judged design practice. No Swift/Kotlin judging — real app builds are unjudged local lab; store policies live in a dated appendix. Lecture videos accompany units where uploaded; each unit shows its available tiers.',
   },
   {
     id: 'reliability',
@@ -131,7 +131,7 @@ export const SECTION_REGISTRY = [
     lectureSectionId: 'distributed-deep',
     navGroup: 'Engineering',
     blurb:
-      'Advanced distributed systems deep-dive from vetted papers (FLP, Dwork-Lynch-Stockmeyer, Gilbert-Lynch, Paxos/VR/EPaxos with the OPODIS 2025 correctness caveat, PBFT/HotStuff, Lamport/Chandy-Lamport/HLC, Herlihy-Wing, Terry session guarantees, COPS, Shapiro CRDTs, CALM, LSM/RUM/Monkey, Percolator/Calvin, Dataflow/MillWheel/Flink, Elle), with Normal and Accelerated plans, flashcards, quiz, judged deterministic simulations/checkers, and rubric-judged comparison practice. Assumes System Design complete; TLA+ work is unjudged local lab.',
+      'Advanced distributed systems deep-dive from vetted papers (FLP, Dwork-Lynch-Stockmeyer, Gilbert-Lynch, Paxos/VR/EPaxos with the OPODIS 2025 correctness caveat, PBFT/HotStuff, Lamport/Chandy-Lamport/HLC, Herlihy-Wing, Terry session guarantees, COPS, Shapiro CRDTs, CALM, LSM/RUM/Monkey, Percolator/Calvin, Dataflow/MillWheel/Flink, Elle), with Normal and Accelerated plans, flashcards, quiz, judged deterministic simulations/checkers, and rubric-judged comparison practice. Assumes System Design complete; TLA+ work is unjudged local lab. Lecture videos accompany units where uploaded; each unit shows its available tiers.',
   },
 ] as const satisfies readonly StudySectionDef[]
 

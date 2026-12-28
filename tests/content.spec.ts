@@ -1,4 +1,7 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import { LEADERSHIP_REFERENCE } from "../src/lib/study/leadership/reference";
+import { dedupeSources } from "../src/lib/study/source-list";
 import { CARDS, PRACTICE, QUIZ, UNITS } from "../src/lib/study/system-design/content";
 import { SYSTEM_DESIGN_RUBRICS } from "../src/lib/study/system-design/rubrics";
 import {
@@ -171,6 +174,105 @@ test("leadership pilot content integrity", () => {
 		if (!rubric) continue;
 		expect(validateRubric(prompt, rubric), prompt.id).toEqual([]);
 		expect(rubric.totalPoints, prompt.id).toBe(100);
+	}
+	// Reference tab covers every unit, with no orphan entries.
+	expect(Object.keys(LEADERSHIP_REFERENCE).sort()).toEqual(
+		LEADERSHIP_UNITS.map((u) => u.id).sort(),
+	);
+	for (const unit of LEADERSHIP_UNITS) {
+		const entry = LEADERSHIP_REFERENCE[unit.id];
+		expect(entry.framework.length, unit.id).toBeGreaterThan(0);
+		expect(entry.checks.length, unit.id).toBeGreaterThanOrEqual(3);
+		unique(entry.checks, `${unit.id} reference checks`);
+	}
+	// Aggregated Reference sources dedupe (books cited by several
+	// units previously rendered duplicate React keys/rows).
+	const aggregated = LEADERSHIP_UNITS.flatMap((u) => u.sources);
+	const deduped = dedupeSources(aggregated);
+	expect(deduped.length).toBeLessThan(aggregated.length);
+	unique(
+		deduped.map((s) => `${s.url}-${s.title}`),
+		"leadership reference source keys",
+	);
+});
+
+test("source lists dedupe without duplicate keys in every section", () => {
+	const sections: Array<[string, Array<{ sources: Array<{ title: string; url: string; kind: string }> }>]> = [
+		["system-design", UNITS],
+		["dsa", DSA_UNITS],
+		["leadership", LEADERSHIP_UNITS],
+		["gpu", GPU_UNITS],
+		["ai-engineering", AI_UNITS],
+		["mobile", MOBILE_UNITS],
+		["reliability", RELIABILITY_UNITS],
+		["distributed-deep", DISTRIBUTED_UNITS],
+	];
+	for (const [name, units] of sections) {
+		const deduped = dedupeSources(units.flatMap((u) => u.sources));
+		unique(
+			deduped.map((s) => `${s.url}-${s.title}`),
+			`${name} aggregated source keys`,
+		);
+		// Per-unit lists render directly; they must already be clean.
+		for (const unit of units) {
+			unique(
+				unit.sources.map((s) => `${s.url}-${s.title}`),
+				`${name} unit source keys`,
+			);
+		}
+	}
+});
+
+test("gpu occupancy spec, sample, and hidden tests agree on limiter names", () => {
+	const exercise = GPU_EXERCISES.find(
+		(e) => e.id === "gpu-ex-occupancy-calculator",
+	);
+	expect(exercise).toBeTruthy();
+	if (!exercise) return;
+	const limiters = ["registers", "scratchpad", "threads", "workgroups"];
+	for (const name of limiters) {
+		expect(exercise.statement).toContain(name);
+		expect(exercise.outputFormat).toContain(name);
+	}
+	const publicText = [
+		exercise.statement,
+		exercise.inputFormat,
+		exercise.outputFormat,
+		...exercise.constraints,
+		...exercise.hints,
+	].join("\n");
+	expect(publicText).not.toContain("Percompute");
+	expect(publicText).not.toContain("sharedPerSM");
+	expect(exercise.sampleOutput.trim().split(/\s+/).at(-1)).toBe("scratchpad");
+	const server = GPU_EXERCISES_SERVER.find((e) => e.id === exercise.id);
+	expect(server).toBeTruthy();
+	if (!server) return;
+	for (const t of server.tests) {
+		expect(limiters, t.stdin).toContain(
+			t.expectedStdout.trim().split(/\s+/).at(-1),
+		);
+	}
+	expect(server.referencePython).toContain('"scratchpad"');
+	expect(server.referencePython).toContain('"workgroups"');
+	expect(server.referenceCpp).toContain('"scratchpad"');
+	expect(server.referenceCpp).toContain('"workgroups"');
+});
+
+test("lecture copy carries no stale batch or hardcoded tier claims", () => {
+	const files = [
+		"docs/study.md",
+		"src/components/Study/ReliabilitySection.tsx",
+		"src/components/Study/LeadershipSection.tsx",
+		"src/lib/study/reliability/content.ts",
+		"src/lib/study/sections.ts",
+	];
+	for (const file of files) {
+		const text = readFileSync(file, "utf8");
+		expect(text, file).not.toMatch(/separate batch/i);
+		expect(text, file).not.toMatch(/lectures arrive/i);
+		expect(text, file).not.toMatch(/short lectures only/i);
+		expect(text, file).not.toMatch(/each unit has one lecture/i);
+		expect(text, file).not.toMatch(/a lecture accompanies every unit/i);
 	}
 });
 

@@ -28,10 +28,10 @@ export { RELIABILITY_SOURCES } from './shared'
  * criteria carrying the math in R1/R3/R9. Vendor-adjacent sources
  * (Observability Engineering, FinOps Framework, AWS pillars) are
  * labeled and paired with vendor-neutral sources; Accelerate
- * survey limits are stated in R10. Lectures are a separate batch
- * with mixed tiers per roadmap (quantitative units short+deep,
- * process/culture units short only); units render the explicit
- * empty state until then.
+ * survey limits are stated in R10. Lecture availability/tiers are
+ * metadata-derived (R2 sidecars via /api/video-metadata), never
+ * stated in copy; units without an uploaded lecture render the
+ * explicit empty state.
  */
 
 export const UNITS: StudyUnit[] = [...UNITS_A, ...UNITS_B, ...UNITS_C]

@@ -94,20 +94,20 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     title: 'Occupancy Calculator',
     difficulty: 'Medium',
     statement:
-      'Simplified occupancy model (no allocation-granularity rounding): resident workgroups per compute unit are limited by threads (floor(maxThreadsPercompute unit / threadsPerBlock)), registers (floor(regsPercompute unit / (regsPerThread*threadsPerBlock)), unlimited when regsPerThread = 0), on-chip scratchpad memory (floor(sharedPerSMKB / sharedPerBlockKB), unlimited when sharedPerBlockKB = 0), and maxBlocksPercompute unit. Report resident workgroups, active warps (blocks * ceil(threadsPerBlock/32)), occupancy percent (activeWarps / maxWarpsPercompute unit * 100), and the binding limiter name. On ties for the minimum, report the first in this order: registers, scratchpad, threads, workgroups. Unlimited limiters never bind.',
+      'Simplified occupancy model (no allocation-granularity rounding): resident workgroups per compute unit are limited by threads (floor(maxThreadsPerComputeUnit / threadsPerWorkgroup)), registers (floor(regsPerComputeUnit / (regsPerThread * threadsPerWorkgroup)), unlimited when regsPerThread = 0), on-chip scratchpad memory (floor(scratchpadPerComputeUnitKB / scratchpadPerWorkgroupKB), unlimited when scratchpadPerWorkgroupKB = 0), and maxWorkgroupsPerComputeUnit. Report resident workgroups, active warps (workgroups * ceil(threadsPerWorkgroup / 32)), occupancy percent (activeWarps / maxWarpsPerComputeUnit * 100), and the binding limiter name. On ties for the minimum, report the first in this order: registers, scratchpad, threads, workgroups. Unlimited limiters never bind.',
     inputFormat:
-      'One line: threadsPerBlock regsPerThread sharedPerBlockKB maxThreadsPercompute unit maxBlocksPercompute unit regsPercompute unit sharedPerSMKB maxWarpsPercompute unit.',
+      'One line: threadsPerWorkgroup regsPerThread scratchpadPerWorkgroupKB maxThreadsPerComputeUnit maxWorkgroupsPerComputeUnit regsPerComputeUnit scratchpadPerComputeUnitKB maxWarpsPerComputeUnit.',
     outputFormat:
-      'One line: blocks activeWarps occupancyPercent (exactly 2 decimals) limiter, where limiter is registers, scratchpad, threads, or workgroups.',
+      'One line: workgroups activeWarps occupancyPercent (exactly 2 decimals) limiter, where limiter is registers, scratchpad, threads, or workgroups.',
     constraints: [
-      'threadsPerBlock >= 1; all other values >= 0; maxWarpsPercompute unit >= 1',
-      'Shared-memory values are integers (KB); a workgroup that fits nowhere gives 0 blocks and 0.00 percent',
+      'threadsPerWorkgroup >= 1; all other values >= 0; maxWarpsPerComputeUnit >= 1',
+      'Scratchpad values are integers (KB); a workgroup that fits nowhere gives 0 workgroups and 0.00 percent',
     ],
     sampleInput: '256 64 48 2048 32 65536 164 64\n',
-    sampleOutput: '3 24 37.50 shared\n',
+    sampleOutput: '3 24 37.50 scratchpad\n',
     hints: [
-      'Compute each limiter’s workgroup count separately, then take the minimum; the sample is scratchpad bound (floor(164/48)=3).',
-      'Warps per workgroup round up: a 100-workgroup still occupies 4 warps.',
+      'Compute each limiter’s workgroup count separately, then take the minimum; the sample is scratchpad-bound (floor(164/48) = 3).',
+      'Warps per workgroup round up: a 100-thread workgroup still occupies 4 warps.',
     ],
     sources: [GPU_SOURCES.cudaBestPractices, GPU_SOURCES.cudaGuide],
     ...bestPracticesRef('Ch. 10, Execution Configuration Optimizations (occupancy limiters)'),

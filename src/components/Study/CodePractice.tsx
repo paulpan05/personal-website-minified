@@ -1,5 +1,7 @@
 'use client'
 
+import { dedupeSources } from '@/lib/study/source-list'
+
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import Link from 'next/link'
 import dynamic from 'next/dynamic'
@@ -877,7 +879,7 @@ function ExerciseDetail({
       )}
       <h4>Sources</h4>
       <ul>
-        {exercise.sources.map((s) => (
+        {dedupeSources(exercise.sources).map((s) => (
           <li key={`${s.url}-${s.title}`}>
             <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> ({s.kind})
           </li>

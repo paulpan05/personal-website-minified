@@ -1,5 +1,7 @@
 'use client'
 
+import { dedupeSources } from '@/lib/study/source-list'
+
 import { useState } from 'react'
 import StudySection, {
   type SectionContext,
@@ -386,7 +388,7 @@ function Reference() {
       </div>
       <h3>Appendix sources</h3>
       <ul>
-        {[
+        {dedupeSources([
           MOBILE_SOURCES.appleReviewGuidelines,
           MOBILE_SOURCES.appleTestFlight,
           MOBILE_SOURCES.playRelease,
@@ -395,8 +397,8 @@ function Reference() {
           MOBILE_SOURCES.reactNativeDocs,
           MOBILE_SOURCES.flutterDocs,
           MOBILE_SOURCES.kmpDocs,
-        ].map((source) => (
-          <li key={source.url}>
+        ]).map((source) => (
+          <li key={`${source.url}-${source.title}`}>
             <a href={source.url} target="_blank" rel="noreferrer">
               {source.title}
             </a>{' '}

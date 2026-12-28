@@ -1,5 +1,7 @@
 'use client'
 
+import { dedupeSources } from '@/lib/study/source-list'
+
 import { useState } from 'react'
 import StudySection, {
   type SectionContext,
@@ -372,14 +374,14 @@ function Reference() {
       </div>
       <h3>Appendix sources</h3>
       <ul>
-        {[
+        {dedupeSources([
           AI_SOURCES.pytorchCheckpoint,
           AI_SOURCES.xlaDocs,
           AI_SOURCES.jaxDocs,
           AI_SOURCES.tpu2017,
           AI_SOURCES.tpuV4,
-        ].map((source) => (
-          <li key={source.url}>
+        ]).map((source) => (
+          <li key={`${source.url}-${source.title}`}>
             <a href={source.url} target="_blank" rel="noreferrer">
               {source.title}
             </a>{' '}

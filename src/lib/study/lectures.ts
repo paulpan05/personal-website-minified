@@ -311,6 +311,59 @@ export function gpuPlatformLecturesFor(
   return unit && (unit.short || unit.deep) ? unit : null
 }
 
+export interface LectureTierCounts {
+  /** Entries (units / family×language / family×platform) with any tier. */
+  entries: number
+  short: number
+  deep: number
+}
+
+/**
+ * Count uploaded lecture tiers in a metadata map (one section's
+ * units, or a nested family map flattened by the caller). Hub copy
+ * derives its lecture claims from this — never hardcode tier
+ * availability, it changes as batches upload.
+ */
+export function lectureTierCounts(
+  byEntry: Record<string, UnitLectures> | null | undefined,
+): LectureTierCounts {
+  const counts: LectureTierCounts = { entries: 0, short: 0, deep: 0 }
+  for (const tiers of Object.values(byEntry ?? {})) {
+    if (!tiers.short && !tiers.deep) continue
+    counts.entries += 1
+    if (tiers.short) counts.short += 1
+    if (tiers.deep) counts.deep += 1
+  }
+  return counts
+}
+
+/** Flatten a nested family×variant metadata map for counting. */
+export function flattenLectureMap(
+  nested: Record<string, Partial<Record<string, UnitLectures>>> | null | undefined,
+): Record<string, UnitLectures> {
+  const flat: Record<string, UnitLectures> = {}
+  for (const [family, byVariant] of Object.entries(nested ?? {})) {
+    for (const [variant, tiers] of Object.entries(byVariant)) {
+      if (tiers) flat[`${family}/${variant}`] = tiers
+    }
+  }
+  return flat
+}
+
+/**
+ * One-line hub summary of uploaded lectures, or null when metadata
+ * has none (unavailable/empty renders nothing rather than claiming
+ * no lectures exist).
+ */
+export function lectureCountsLine(counts: LectureTierCounts): string | null {
+  if (counts.entries === 0) return null
+  const tiers = [
+    counts.short > 0 ? `${counts.short} short` : null,
+    counts.deep > 0 ? `${counts.deep} deep-dive` : null,
+  ].filter(Boolean)
+  return `Lecture videos uploaded: ${tiers.join(' · ')}`
+}
+
 let cachedMetadata: Promise<VideoMetadata> | null = null
 
 /**
