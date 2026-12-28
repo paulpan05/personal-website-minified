@@ -1057,6 +1057,201 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     term: "Torah",
     definition: "God's teaching for Israel, especially the first five books.",
   },
+  {
+    term: "affirming",
+    definition: "Holding that faithful same-sex unions can be blessed by the church.",
+  },
+  {
+    term: "autonomy",
+    aliases: ["self-direction"],
+    definition: "A person's freedom to judge, choose, and refuse.",
+  },
+  {
+    term: "capstone",
+    aliases: ["joining exercise"],
+    definition: "A final practice that joins separate skills in one task.",
+  },
+  {
+    term: "Christian nationalism",
+    definition: "Treating one's nation as God's chosen people and seeking privilege for Christians.",
+  },
+  {
+    term: "civil religion",
+    definition: "Shared national beliefs and rituals that borrow religious language and loyalty.",
+  },
+  {
+    term: "complementarian",
+    definition: "Holding that men and women are equal in worth with different church roles.",
+  },
+  {
+    term: "conquest narratives",
+    definition: "Old Testament accounts of Israel taking the land, especially in Joshua.",
+  },
+  {
+    term: "deconstruction",
+    definition: "Taking apart inherited beliefs piece by piece to test what remains true.",
+  },
+  {
+    term: "deliberate practice",
+    aliases: ["targeted practice"],
+    definition: "Effortful work on a named weakness with feedback and retry.",
+  },
+  {
+    term: "disinhibition",
+    aliases: ["loosened restraint"],
+    definition: "Saying or doing online what restraint would stop face to face.",
+  },
+  {
+    term: "egalitarian",
+    definition: "Holding that women and men may hold the same church offices.",
+  },
+  {
+    term: "fair restatement",
+    aliases: ["strongest fair form"],
+    definition: "Stating the other person's view in its strongest fair form, in words they would recognise, before answering.",
+  },
+  {
+    term: "feedback",
+    aliases: ["response for improvement"],
+    definition: "Information about performance that points to a next change.",
+  },
+  {
+    term: "gender dysphoria",
+    definition: "Deep distress when a person's inner sense of gender and their body do not match.",
+  },
+  {
+    term: "gender identity",
+    definition: "A person's inner sense of their own gender, distinct from distress or treatment.",
+  },
+  {
+    term: "grace",
+    aliases: ["gift"],
+    definition: "God's favour given as gift, not earned as wages.",
+  },
+  {
+    term: "harassment",
+    aliases: ["unwelcome conduct"],
+    definition: "Severe or repeated unwelcome conduct that harms a work setting.",
+  },
+  {
+    term: "household codes",
+    definition: "New Testament instructions for husbands, wives, children, slaves, and masters.",
+  },
+  {
+    term: "intellectual humility",
+    aliases: ["honest limits"],
+    definition: "Knowing your reasoning can err and reflecting when peers disagree.",
+  },
+  {
+    term: "intersex",
+    definition: "Born with sex traits that do not fit typical male or female patterns neatly.",
+  },
+  {
+    term: "jargon",
+    aliases: ["insider words"],
+    definition: "Special words that block understanding when left undefined.",
+  },
+  {
+    term: "judgement",
+    aliases: ["wise choice in context"],
+    definition: "Choosing fitting words and actions when rules alone are not enough.",
+  },
+  {
+    term: "judgment",
+    definition: "God's final naming and answering of evil and good.",
+  },
+  {
+    term: "Junia",
+    definition: "A woman named in Romans 16 whose title, apostle or well known to the apostles, is disputed.",
+  },
+  {
+    term: "justification",
+    aliases: ["put right with God"],
+    definition: "God putting a person right with himself, forgiven and accepted; traditions explain its relation to renewal differently.",
+  },
+  {
+    term: "kingdom of God",
+    definition: "God's reign, announced by Jesus, which judges and outlasts every nation.",
+  },
+  {
+    term: "paraphrase",
+    aliases: ["saying back"],
+    definition: "Restating another person's meaning in your own words for checking.",
+  },
+  {
+    term: "positive confession",
+    definition: "Speaking desired outcomes aloud as a means of obtaining them by faith.",
+  },
+  {
+    term: "proselytism",
+    aliases: ["seeking converts"],
+    definition: "Trying to persuade someone to change religion, well or badly.",
+  },
+  {
+    term: "prosperity gospel",
+    aliases: ["health and wealth gospel"],
+    definition: "Teaching that believers have a right to health and wealth through confession and seed giving.",
+  },
+  {
+    term: "reactance",
+    aliases: ["pushback"],
+    definition: "Anger or resistance when freedom feels threatened.",
+  },
+  {
+    term: "reconciliation",
+    aliases: ["restored relationship"],
+    definition: "Estranged parties brought back into peace and right relation.",
+  },
+  {
+    term: "religious struggle",
+    definition: "Distress involving God, religious people, morality, doubt, or meaning.",
+  },
+  {
+    term: "repentance",
+    aliases: ["turning"],
+    definition: "Turning from harm and self-rule toward God and neighbour.",
+  },
+  {
+    term: "responsiveness",
+    aliases: ["answering the person"],
+    definition: "Showing that your reply follows what was actually said.",
+  },
+  {
+    term: "retrieval",
+    aliases: ["recall practice"],
+    definition: "Bringing an answer to mind from memory to strengthen later recall.",
+  },
+  {
+    term: "sacrament",
+    aliases: ["church rite"],
+    definition: "A church rite, such as baptism or communion, through which Christians believe God gives grace.",
+  },
+  {
+    term: "secular age",
+    definition: "A time when belief is one option among many, not society's default.",
+  },
+  {
+    term: "seed giving",
+    aliases: ["sowing seed"],
+    definition: "Donating money in expectation of a multiplied financial or healing return.",
+  },
+  {
+    term: "simulation",
+    aliases: ["rehearsal"],
+    definition: "A practice conversation that imitates real pressure without real harm.",
+  },
+  {
+    term: "traditional reading",
+    definition: "Holding that the Bible reserves sex for marriage between a man and a woman.",
+  },
+  {
+    term: "transition",
+    definition: "Social, legal, or medical steps some people take to live in line with their gender identity.",
+  },
+  {
+    term: "Word of Faith",
+    definition: "A charismatic movement emphasizing confession, healing, and prosperity teaching.",
+  },
 ]
 
 /** Lookup by lowercased term or alias. */
