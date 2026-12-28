@@ -259,7 +259,11 @@ Workers via OpenNext. Canonical origin:
 
 - Apologetics at apologetics.paulpan.net + apologetics.panpaul.com
   root (home `/`, units `/apologetics/<unit>` with cards/quiz/
-  practice; preview home `/apologetics` on dev/preview hosts only);
+  practice, overall summary/verdict `/apologetics/overall-verdict`
+  judged blind Dec 28, 2026 — verdict text in
+  `src/lib/apologetics/overall-verdict.ts` ships unaltered,
+  re-judge via the blind protocol rather than hand-editing;
+  preview home `/apologetics` on dev/preview hosts only);
   main, study, cooking, and etch hosts 404 those paths, apologetics
   hosts 404 other apps' paths. Public signed-out, noindex, sign-in
   only for progress. Progress reuses section-keyed state under key

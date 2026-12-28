@@ -31,6 +31,25 @@ with a narrated slide lecture per unit (below).
   in the unit header; contested claims keep the disagreement in
   the text. Go-deeper reading in recommended order, trade/popular
   sources labeled.
+- **Overall summary and verdict** (`/apologetics/overall-verdict`,
+  Dec 28, 2026): the curriculum-level verdict across all units,
+  judged blind by an independent agent with no prior context — no
+  site history, owner identity or tradition, or desired outcome in
+  its input, only the topic, task, judging criteria and weighting
+  rules fixed before judging, and an input package of every unit's
+  verdict, evidence bullets with claim-status labels, and cited
+  sources with locators (practice scripts, cards, quiz, and reading
+  lists excluded as derivatives). Direction and weight shipped
+  unaltered in `src/lib/apologetics/overall-verdict.ts`; page
+  framing copy is separate and counts are derived from unit data
+  (`overallVerdictInputStats` / `unitVerdictIndex` /
+  `overallVerdictSourceIndex` in `platform.ts`, test-gated incl.
+  mutations). Landed verdict: the non-Christian critical side more
+  likely right about Christianity's central truth claims,
+  slight-to-moderate weight. Re-judge by re-running the blind
+  protocol end to end; never hand-edit the verdict prose, and
+  re-judge if unit evidence changes materially (the derived counts
+  and bibliography ids on the page will shift, which is the signal).
 - **Flashcards** (`/apologetics/<unit>/cards`), **quiz**
   (`/apologetics/<unit>/quiz`), **practice**
   (`/apologetics/<unit>/practice[/<promptId>]`): coverage-derived
