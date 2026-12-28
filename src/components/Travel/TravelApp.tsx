@@ -109,12 +109,8 @@ export function TravelHome({
       <section aria-labelledby="travel-methodology">
         <h2 id="travel-methodology">How destinations are chosen</h2>
         <p>
-          Criteria first, cities derived — not prompt history. The
-          original prompt-seeded destinations are retained and labeled{' '}
-          <strong>owner-interest</strong>; the rest are the{' '}
-          <strong>objective registry</strong>, selected against these
-          criteria. Every card shows its origin; every destination page
-          states its rationale.
+          Criteria first, cities derived from the criteria alone.
+          Every destination page states the criterion it meets.
         </p>
         <ul className="travel-sources">
           {SELECTION_CRITERIA.map((criterion) => (
@@ -200,7 +196,7 @@ export function TravelDestination({ detail }: { detail: DestinationDetail }) {
         {d.localName && d.localName !== d.name ? ` ${d.localName}` : ''}
       </h1>
       <p className="travel-meta">
-        {d.region} · {d.country} · {d.status} · {d.origin} ·{' '}
+        {d.region} · {d.country} · {d.status} ·{' '}
         {d.languages.join(', ')}
         {d.checkedOn ? ` · checked ${d.checkedOn}` : ''}
         {d.recheck ? ' · recheck before relying' : ''}

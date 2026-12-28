@@ -84,7 +84,9 @@ to the Access login. Zero Trust Free plan, $0 (1 of 50 seats).
 D1 `travel_*` tables, migrations `0013` (identity, knowledge,
 source packs) + `0014` (destinations, places, prep items;
 knowledge gains `destination_id`; trip tables dropped) +
-`0015` (origin/rationale + objective registry).
+`0015` (rationale + registry expansion) + `0016`
+(generic destination copy) + `0017` (fully objective registry:
+personal-interest category removed, failing destinations removed).
 Destination registry (`src/lib/travel/destinations.ts`) and
 source packs (`src/lib/travel/source-packs.ts`) mirror the
 migration seed for dev; tests keep ids in sync. Factual fields carry provenance + checked date + recheck
@@ -92,18 +94,12 @@ flag, gaps are explicit research TODOs, nothing invented.
 
 ## Selection criteria (objective registry)
 
-Owner correction Dec 26, 2026: "you hard steered to only the
-cities I prompted you on, it should be objective." The first
-destinations were prompt-seeded from owner context
-(remote-work candidates Hong Kong/Lisbon/Mérida/Astana, China
-specimen Guangzhou, Tokyo/Seoul) and are retained, labeled
-**owner-interest** (`origin` column + UI tag + filter) — they
-are not the objective set. Los Angeles/New York were initially
-seeded the same way and reclassified objective-registry
-Dec 26, 2026 (global-significance criteria; no assumed home
-base or personal context). Migration `0015`
-adds the **objective registry**: criteria first, cities derived
-from criteria. Criteria (also in-app, `SELECTION_CRITERIA` in
+Every destination is in the registry on these criteria
+alone — there is no personal-interest category, label, or
+filter, and no destination is included because anyone
+mentioned, visited, or lives near it. Each destination's
+rationale records the criterion it meets. Criteria (also
+in-app, `SELECTION_CRITERIA` in
 `src/lib/travel/destinations.ts`):
 
 1. **Geographic coverage** — every inhabited continent and its
@@ -128,15 +124,15 @@ from criteria. Criteria (also in-app, `SELECTION_CRITERIA` in
    Mediterranean, continental, subpolar, high-altitude,
    monsoon, southern-hemisphere seasons.
 
-Objective additions by region (derived count in UI, never
-hardcoded in copy logic):
+Registry by region (derived count in UI, never hardcoded
+in copy logic):
 
 - Africa: Cairo, Cape Town, Marrakech, Nairobi
-- Central Asia: Tashkent
-- East Asia: Beijing, Shanghai, Taipei
-- Europe: Amsterdam, Athens, Barcelona, Berlin, Istanbul, London, Moscow, Paris, Prague, Reykjavik, Rome
+- Central Asia: Astana, Tashkent
+- East Asia: Beijing, Hong Kong, Seoul, Shanghai, Taipei, Tokyo
+- Europe: Amsterdam, Athens, Barcelona, Berlin, Istanbul, Lisbon, London, Moscow, Paris, Prague, Reykjavik, Rome
 - Middle East: Dubai, Jerusalem
-- North America: Mexico City, Toronto
+- North America: Los Angeles, Mexico City, New York, Toronto
 - Oceania: Auckland, Sydney
 - South America: Bogotá, Buenos Aires, Lima, Santiago
 - South Asia: Delhi, Kathmandu
@@ -146,7 +142,7 @@ Deliberately excluded: Antarctica (no permanent population /
 independent prep ecosystem); active war zones (e.g. Kyiv,
 Gaza, Khartoum at time of writing — revisit when travel is
 reasonably possible); small island states beyond the maritime
-anchors (deferred, add by criteria not prompt). New objective
+anchors (deferred, add by criteria not prompt). New
 destinations are wishlist skeletons: rationale stating which
 criteria they satisfy, research TODOs, prep checklist from the
 country pack, coords + datum. Per-country source packs added
@@ -265,16 +261,15 @@ apologetics, workers.dev/preview): 404. Other surfaces' routes
 7. Destination-first pivot (Dec 26, 2026): migration `0014`
    applied to prod D1, knowledge rehomed to destinations,
    signed-out 302 + isolation re-verified.
-8. Objective registry (Dec 26, 2026): migration `0015` applied
-   to prod D1 before merge (old code ignores new columns/rows
-   safely), origin tags + methodology live, signed-out 302 +
-   isolation re-verified.
+8. Registry expansion (Dec 26, 2026): migration `0015` +
+   methodology live, signed-out 302 + isolation re-verified.
+9. Fully objective registry (Dec 28, 2026): migration `0017`
+   removes the personal-interest category and destinations
+   failing the criteria; every remaining destination carries
+   its criterion in rationale.
 
 
-No assumed home base: New York and Los Angeles are ordinary
-objective-registry destinations (owner correction Dec 26,
-2026: "you should not assume new york is my home base").
 No destination, pack, template, or doc assumes residence,
-departure origin, or personal context; JFK knowledge stays
-as origin-neutral airport prep. Migration `0016`; test bans
-home-base/residence framing strings in registry data.
+departure point, or personal context; airport knowledge is
+generic prep content. Tests ban personal-context framing
+strings in registry data, UI, and docs.
