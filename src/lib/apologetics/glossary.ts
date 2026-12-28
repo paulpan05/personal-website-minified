@@ -734,6 +734,174 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     term: "vision theory",
     definition: "The view that appearances were inner experiences, not a body.",
   },
+  {
+    term: "biogeography",
+    definition: "Study of where species live and why.",
+  },
+  {
+    term: "category mistake",
+    definition: "Treating one kind of thing as if it were another kind.",
+  },
+  {
+    term: "common descent",
+    definition: "Life sharing ancestors over long time.",
+  },
+  {
+    term: "conditional immortality",
+    aliases: ["annihilationism"],
+    definition: "The view that the finally lost are destroyed, not tormented forever.",
+  },
+  {
+    term: "cosmic microwave background",
+    definition: "Faint afterglow radiation from the early hot universe.",
+  },
+  {
+    term: "day-age reading",
+    definition: "Reading each Genesis day as a long age.",
+  },
+  {
+    term: "defense",
+    definition: "A possible reason God might permit evil, not a claimed actual reason.",
+  },
+  {
+    term: "disorientation",
+    definition: "A season when life no longer makes sense before God.",
+  },
+  {
+    term: "eternal conscious torment",
+    definition: "The traditional view that hell is endless conscious suffering.",
+  },
+  {
+    term: "evidential problem of evil",
+    definition: "The claim that suffering counts as evidence against God.",
+  },
+  {
+    term: "framework reading",
+    definition: "Reading Genesis 1 as forming and filling pattern.",
+  },
+  {
+    term: "free will defense",
+    definition: "God permits chosen harm because real freedom is a great good.",
+  },
+  {
+    term: "genetic drift",
+    aliases: ["drift"],
+    definition: "Frequency change by sampling in populations.",
+  },
+  {
+    term: "greater good",
+    definition: "A good important enough that permitting evil for it could be right.",
+  },
+  {
+    term: "hominin",
+    definition: "Humans and close extinct relatives.",
+  },
+  {
+    term: "horrendous evil",
+    definition: "Evil so bad it can destroy a person's capacity for meaning.",
+  },
+  {
+    term: "image of God",
+    aliases: ["imago Dei"],
+    definition: "Human dignity and calling reflecting God.",
+  },
+  {
+    term: "inflation",
+    definition: "Proposed rapid expansion phase in the early universe.",
+  },
+  {
+    term: "Lambda-CDM",
+    definition: "Standard cosmology model with dark energy and cold dark matter.",
+  },
+  {
+    term: "lesion",
+    definition: "Area of damage in brain or body tissue.",
+  },
+  {
+    term: "logical problem of evil",
+    definition: "The claim that God and evil cannot both exist.",
+  },
+  {
+    term: "methodological naturalism",
+    definition: "Science testing natural causes only, by method.",
+  },
+  {
+    term: "moral evil",
+    definition: "Harm that comes from choices creatures make.",
+  },
+  {
+    term: "natural evil",
+    definition: "Harm from disease, disaster, and other natural causes.",
+  },
+  {
+    term: "natural selection",
+    definition: "Helpful traits spreading because they aid reproduction.",
+  },
+  {
+    term: "natural theology",
+    definition: "Reasoning about God from nature and reason.",
+  },
+  {
+    term: "nonreductive physicalism",
+    definition: "Persons are physical, yet mental life is real and not flatly reduced.",
+  },
+  {
+    term: "ontological naturalism",
+    definition: "Claim that nature is all there is.",
+  },
+  {
+    term: "oscillation",
+    definition: "Grief swinging between facing loss and rebuilding daily life.",
+  },
+  {
+    term: "presence",
+    definition: "Staying with a sufferer in person, over time, without fixing.",
+  },
+  {
+    term: "purgatory",
+    definition: "Catholic teaching of cleansing after death for those being saved.",
+  },
+  {
+    term: "quantum vacuum",
+    definition: "Lowest energy state with fields, laws, and potential.",
+  },
+  {
+    term: "religious coping",
+    definition: "Ways faith is used to handle major stress, helpful or harmful.",
+  },
+  {
+    term: "retribution logic",
+    definition: "The idea that suffering proves the sufferer's guilt.",
+  },
+  {
+    term: "skeptical theism",
+    definition: "Humility about our ability to see God's reasons for permitting evil.",
+  },
+  {
+    term: "solidarity",
+    definition: "Standing with sufferers in their pain, not above it.",
+  },
+  {
+    term: "soul making",
+    definition: "The idea that hardship can grow people toward maturity.",
+  },
+  {
+    term: "spontaneous remission",
+    definition: "Improvement or recovery without clear treatment cause.",
+  },
+  {
+    term: "theology of nature",
+    definition: "Rethinking faith teaching in light of science.",
+  },
+  {
+    term: "uniform experience",
+    definition: "Vast regular experience grounding laws of nature.",
+  },
+  {
+    term: "universal salvation",
+    aliases: ["universalism"],
+    definition: "The view that all people will finally be saved.",
+  },
 ]
 
 /** Lookup by lowercased term or alias. */
