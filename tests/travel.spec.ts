@@ -140,19 +140,10 @@ test("destination registry matches migration seed; prep templates derive from pa
 		expect(d.source.length, d.id).toBeGreaterThan(0);
 		expect(d.researchTodos.length, d.id).toBeGreaterThan(0);
 	}
-	// Owner-context seeds present.
-	expect(DESTINATIONS.map((d) => d.id)).toEqual(
-		expect.arrayContaining([
-			"hong-kong",
-			"lisbon",
-			"merida",
-			"astana",
-			"guangzhou",
-			"tokyo",
-			"seoul",
-			"los-angeles",
-		]),
-	);
+	// Destinations failing objective criteria are absent.
+	for (const id of ["merida", "guangzhou"]) {
+		expect(DESTINATIONS.map((d) => d.id), id).not.toContain(id);
+	}
 	// China pack template adds datum + payment/rail setup items.
 	const cnTemplate = prepTemplateForPack(sourcePackById("cn"));
 	expect(cnTemplate.some((i) => i.label.includes("GCJ02"))).toBe(true);
@@ -560,7 +551,7 @@ test("travel clipping gate fails on known-bad mutation (break-the-fix)", async (
 		.toBeGreaterThan(0);
 });
 
-test("objective registry: criteria-first coverage, origin transparency", () => {
+test("objective registry: criteria-first coverage, no personal-interest category", () => {
 	// Criteria documented in code and docs.
 	expect(SELECTION_CRITERIA.length).toBeGreaterThanOrEqual(6);
 	expect(REGISTRY_EXCLUSIONS.length).toBeGreaterThan(0);
@@ -570,8 +561,7 @@ test("objective registry: criteria-first coverage, origin transparency", () => {
 		"Geographic coverage",
 		"Source-ecosystem diversity",
 		"Prep-complexity diversity",
-		"owner-interest",
-		"objective registry",
+		"Fully objective registry",
 	]) {
 		expect(docs, heading).toContain(heading);
 	}
@@ -591,15 +581,6 @@ test("objective registry: criteria-first coverage, origin transparency", () => {
 	]) {
 		expect(regions.has(region), region).toBe(true);
 	}
-	// Origin split: prompt-seeded subset labeled, objective set larger.
-	const ownerInterest = DESTINATIONS.filter(
-		(d) => d.origin === "owner-interest",
-	);
-	const objective = DESTINATIONS.filter(
-		(d) => d.origin === "objective-registry",
-	);
-	expect(ownerInterest.length).toBe(7);
-	expect(objective.length).toBeGreaterThan(ownerInterest.length);
 	// Every destination states why it is in the registry; objective
 	// skeletons are wishlist with explicit gaps, never invented facts.
 	for (const d of DESTINATIONS) {
@@ -608,7 +589,7 @@ test("objective registry: criteria-first coverage, origin transparency", () => {
 		expect(d.lat, d.id).not.toBeNull();
 		expect(d.lng, d.id).not.toBeNull();
 	}
-	for (const d of objective) {
+	for (const d of DESTINATIONS) {
 		expect(d.status, d.id).toBe("wishlist");
 		expect(d.whyGo, d.id).toContain("Research TODO");
 		// Empty, or a real checked date with provenance (NY/JFK).
@@ -624,15 +605,6 @@ test("objective registry: criteria-first coverage, origin transparency", () => {
 			id,
 		).toContain("FLAGGED");
 	}
-	// Origin filter works.
-	expect(
-		filterDestinations(DESTINATIONS, {
-			query: "",
-			region: "",
-			status: "",
-			origin: "owner-interest",
-		}).length,
-	).toBe(ownerInterest.length);
 	// Source-ecosystem diversity: non-Google ecosystems present.
 	const packIds = new Set(SOURCE_PACKS.map((p) => p.id));
 	for (const id of ["cn", "kr", "jp", "ru", "th", "id", "ke", "in"]) {
@@ -784,6 +756,16 @@ test("no assumed home base / residence / personal-context framing", () => {
 	// Owner correction Dec 26, 2026: "you should not assume new
 	// york is my home base". Registry data is origin-neutral.
 	const data = JSON.stringify({ DESTINATIONS, SOURCE_PACKS }).toLowerCase();
+	const surfaces = [
+		"src/lib/travel/destinations.ts",
+		"src/lib/travel/data-server.ts",
+		"src/components/Travel/TravelApp.tsx",
+		"src/components/Travel/TravelClient.tsx",
+		"docs/travel.md",
+	]
+		.map((f) => readFileSync(f, "utf8"))
+		.join("\n")
+		.toLowerCase();
 	for (const banned of [
 		"home base",
 		"home-base",
@@ -792,12 +774,24 @@ test("no assumed home base / residence / personal-context framing", () => {
 		"repeat-visit",
 		"uber from home",
 		"from office",
+		"owner-interest",
+		"prompt-seeded",
+		"remote-work candidate",
+		"current trip",
 	]) {
 		expect(data, banned).not.toContain(banned);
+		expect(surfaces, banned).not.toContain(banned);
 	}
+	// Migration 0017 removes the category and failing destinations.
+	const m17 = readFileSync(
+		"migrations/0017_travel_fully_objective.sql",
+		"utf8",
+	);
+	expect(m17).toContain("DROP COLUMN origin");
+	expect(m17).toContain("'guangzhou'");
+	expect(m17).toContain("'merida'");
 	for (const id of ["new-york", "los-angeles"]) {
 		const d = DESTINATIONS.find((x) => x.id === id);
-		expect(d?.origin, id).toBe("objective-registry");
 		expect(d?.status, id).toBe("wishlist");
 	}
 	const migration = readFileSync(

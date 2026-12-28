@@ -303,7 +303,7 @@ Workers via OpenNext. Canonical origin:
   public subset. **Destination-first trip prep, not a trip
   tracker** (owner correction Dec 26, 2026): home is
   destinations around the world by region/prep status
-  (wishlist/researching/prepped/visited); destination pages
+  (wishlist/researching/prepped); destination pages
   carry why/season/entry/money/connectivity/transport/stay/
   food/sights/safety/phrases/budget + persisted prep checklist,
   every factual entry provenance + checked date + recheck flag,
@@ -325,10 +325,12 @@ Workers via OpenNext. Canonical origin:
   `src/lib/travel/destinations.ts` + packs
   `src/lib/travel/source-packs.ts` mirror the migration seed,
   ids test-synced. Destination selection is criteria-first
-  (docs/travel.md "Selection criteria"): prompt-seeded entries
-  labeled `owner-interest`, the rest derived as the
-  `objective-registry` — never present prompt history as the
-  set. Country source packs (one per registry country) + map
+  and fully objective (docs/travel.md "Selection criteria"):
+  every destination meets a documented criterion recorded in
+  its rationale; there is no personal-interest category, and
+  no destination is included because anyone mentioned,
+  visited, or lives near it. Country source packs (one per
+  registry country) + map
   provider abstraction + WGS-84/GCJ-02/BD-09 datum conversion
   in `src/lib/travel/`. Embedded maps use each ecosystem's
   real JS library (MapLibre GL keyless default; Amap/Baidu/

@@ -18,7 +18,6 @@ export function DestinationBrowser({
   const [query, setQuery] = useState('')
   const [region, setRegion] = useState('')
   const [status, setStatus] = useState('')
-  const [origin, setOrigin] = useState('')
   const regions = useMemo(
     () => [...new Set(summaries.map((s) => s.destination.region))].sort(),
     [summaries],
@@ -27,19 +26,15 @@ export function DestinationBrowser({
     () => [...new Set(summaries.map((s) => s.destination.status))].sort(),
     [summaries],
   )
-  const origins = useMemo(
-    () => [...new Set(summaries.map((s) => s.destination.origin))].sort(),
-    [summaries],
-  )
   const visible = useMemo(() => {
     const matched = new Set(
       filterDestinations(
         summaries.map((s) => s.destination),
-        { query, region, status, origin },
+        { query, region, status },
       ).map((d) => d.id),
     )
     return summaries.filter((s) => matched.has(s.destination.id))
-  }, [summaries, query, region, status, origin])
+  }, [summaries, query, region, status])
 
   return (
     <div>
@@ -75,30 +70,9 @@ export function DestinationBrowser({
             ))}
           </select>
         </label>
-        <label>
-          Origin
-          <select value={origin} onChange={(e) => setOrigin(e.target.value)}>
-            <option value="">All origins</option>
-            {origins.map((o) => (
-              <option key={o} value={o}>
-                {o}
-              </option>
-            ))}
-          </select>
-        </label>
       </div>
       <p className="travel-meta">
-        {visible.length} of {summaries.length} destinations ·{' '}
-        {
-          summaries.filter((s) => s.destination.origin === 'objective-registry')
-            .length
-        }{' '}
-        objective-registry ·{' '}
-        {
-          summaries.filter((s) => s.destination.origin === 'owner-interest')
-            .length
-        }{' '}
-        owner-interest
+        {visible.length} of {summaries.length} destinations
       </p>
       {visible.length === 0 ? (
         <p className="travel-empty">
@@ -110,7 +84,7 @@ export function DestinationBrowser({
             ({ destination: d, prepDone, prepTotal, knowledgeCount, placeCount }) => (
               <li key={d.id} className="travel-card">
                 <p className="travel-meta">
-                  {d.region} · {d.country} · {d.status} · {d.origin}
+                  {d.region} · {d.country} · {d.status}
                 </p>
                 <h2>
                   <Link href={`/destinations/${d.id}`}>
