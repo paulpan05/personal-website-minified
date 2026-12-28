@@ -25,7 +25,9 @@ import {
 	writingHostForMainHost,
 } from "../src/lib/study/hosts";
 
-const ORIGIN = "http://127.0.0.1:3100";
+// Overridable so parallel worktrees can run suites on distinct ports
+// instead of reusing another chat's server on :3100.
+const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
 
 test("host mapping", () => {
 	expect(studyHostForMainHost("paulpan.net")).toBe("study.paulpan.net");
@@ -789,4 +791,113 @@ test("preview hosts serve Apologetics home at /apologetics with host-aware back 
 		expect(html, route).toContain('href="/"');
 		expect(html, route).not.toContain('href="/apologetics"');
 	}
+});
+
+test("sitemap and robots pair to the serving apex", async ({ request }) => {
+	for (const domain of ["paulpan.net", "panpaul.com"]) {
+		const other = domain === "paulpan.net" ? "panpaul.com" : "paulpan.net";
+		const sitemap = await request.get(`${ORIGIN}/sitemap.xml`, {
+			headers: { host: domain },
+		});
+		expect(sitemap.status(), domain).toBe(200);
+		const sitemapBody = await sitemap.text();
+		expect(sitemapBody, domain).toContain(`<loc>https://${domain}</loc>`);
+		// No cross-domain entries, no retired /blog, no noindex surfaces.
+		expect(sitemapBody, domain).not.toContain(other);
+		expect(sitemapBody, domain).not.toContain("/blog");
+		expect(sitemapBody, domain).not.toContain("writing.");
+		expect(sitemapBody, domain).not.toContain("travel.");
+
+		const robots = await request.get(`${ORIGIN}/robots.txt`, {
+			headers: { host: domain },
+		});
+		expect(robots.status(), domain).toBe(200);
+		const robotsBody = await robots.text();
+		expect(robotsBody, domain).toContain(
+			`Sitemap: https://${domain}/sitemap.xml`,
+		);
+		expect(robotsBody, domain).not.toContain(other);
+	}
+});
+
+test("homepage surfaces listing pairs domains and hides Travel", async ({
+	request,
+}) => {
+	for (const domain of ["paulpan.net", "panpaul.com"]) {
+		const other = domain === "paulpan.net" ? "panpaul.com" : "paulpan.net";
+		const res = await request.get(`${ORIGIN}/`, {
+			headers: { host: domain },
+		});
+		expect(res.status(), domain).toBe(200);
+		const html = await res.text();
+		expect(html, domain).toContain('id="surfaces"');
+		for (const surface of [
+			"study",
+			"cooking",
+			"etch",
+			"writing",
+			"apologetics",
+		]) {
+			expect(html, `${domain} ${surface}`).toContain(
+				`href="https://${surface}.${domain}"`,
+			);
+			expect(html, `${domain} ${surface}`).not.toContain(
+				`href="https://${surface}.${other}"`,
+			);
+		}
+		// Travel is owner-only and hidden by design.
+		expect(html, domain).not.toContain("travel.");
+	}
+});
+
+test("legacy /blog is a clean 404 on both apexes", async ({ request }) => {
+	for (const host of ["paulpan.net", "panpaul.com"]) {
+		const res = await request.get(`${ORIGIN}/blog`, {
+			headers: { host },
+			maxRedirects: 0,
+		});
+		expect(res.status(), host).toBe(404);
+	}
+});
+
+test("homepage surfaces section passes clipping gate, break-the-fix fails", async ({
+	page,
+}) => {
+	async function surfacesFailures(): Promise<string[]> {
+		return page.evaluate(() => {
+			const failures: string[] = [];
+			const docOverflow =
+				document.documentElement.scrollWidth - window.innerWidth;
+			if (docOverflow > 1) failures.push(`document overflow ${docOverflow}px`);
+			const section = document.querySelector(".surfaces");
+			if (!section) {
+				failures.push("surfaces section missing");
+				return failures;
+			}
+			for (const el of section.querySelectorAll("h2, h3, p, a")) {
+				const htmlEl = el as HTMLElement;
+				if (htmlEl.scrollWidth > htmlEl.clientWidth + 1) {
+					failures.push(
+						`text block overflow: "${(el.textContent ?? "").slice(0, 40)}"`,
+					);
+				}
+			}
+			return failures;
+		});
+	}
+	for (const width of [390, 360]) {
+		await page.setViewportSize({ width, height: 844 });
+		await page.goto(`${ORIGIN}/`);
+		await expect(page.locator(".surfaces")).toBeVisible();
+		expect(await surfacesFailures(), `width ${width}`).toEqual([]);
+	}
+	// Known-bad mutation: an unbroken over-long surface label.
+	await page.evaluate(() => {
+		const label = document.querySelector(".surfaces .card h3");
+		if (label) {
+			label.textContent = "x".repeat(240);
+			(label as HTMLElement).style.whiteSpace = "nowrap";
+		}
+	});
+	expect((await surfacesFailures()).length).toBeGreaterThan(0);
 });

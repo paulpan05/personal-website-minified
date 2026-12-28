@@ -6,6 +6,8 @@ import {
 	SERIES_DEK,
 	SERIES_TITLE,
 	WRITING_PIECES,
+	findWritingPiece,
+	type WritingBullet,
 	type WritingPiece,
 } from "@/lib/writing/series";
 import { writingArticleHref, writingHomeHref } from "@/lib/study/hosts";
@@ -15,6 +17,40 @@ import { writingArticleHref, writingHomeHref } from "@/lib/study/hosts";
 // src/lib/writing/series.ts for the writing-boundary rules. Links
 // are host-derived: `/` + `/<slug>` on writing hosts,
 // `/writing` + `/writing/<slug>` on dev/preview hosts.
+
+/**
+ * One evidence bullet. Structured cross-reference segments render
+ * as links to the target piece: link text is that piece's title
+ * and the href is host-derived (writing hosts `/<slug>`, previews
+ * `/writing/<slug>`), so both domain pairings stay self-consistent.
+ * An unresolvable slug renders its slug as plain text rather than
+ * a dead link (tests assert every slug resolves to a draft piece).
+ */
+function Bullet({ host, bullet }: { host: string; bullet: WritingBullet }) {
+	if (typeof bullet === "string") return <>{bullet}</>;
+	return (
+		<>
+			{bullet.map((segment, index) => {
+				if (typeof segment === "string") {
+					return <span key={index}>{segment}</span>;
+				}
+				const target = findWritingPiece(segment.pieceSlug);
+				if (!target || target.status !== "draft") {
+					return <span key={index}>{target?.title ?? segment.pieceSlug}</span>;
+				}
+				return (
+					<Link
+						key={index}
+						className="writing-cross-ref"
+						href={writingArticleHref(host, target.slug)}
+					>
+						{target.title}
+					</Link>
+				);
+			})}
+		</>
+	);
+}
 
 function DraftBanner() {
 	return (
@@ -111,8 +147,10 @@ export function WritingArticle({
 				<section key={section.heading} className="writing-section">
 					<h2>{section.heading}</h2>
 					<ul>
-						{section.bullets.map((bullet) => (
-							<li key={bullet}>{bullet}</li>
+						{section.bullets.map((bullet, index) => (
+							<li key={index}>
+								<Bullet host={host} bullet={bullet} />
+							</li>
 						))}
 					</ul>
 				</section>

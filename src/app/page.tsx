@@ -4,6 +4,7 @@ import Header from '@/components/Header/Header'
 import About from '@/components/About/About'
 import Experience from '@/components/Experience/Experience'
 import HighlightedProjects from '@/components/HighlightedProjects/HighlightedProjects'
+import Surfaces from '@/components/Surfaces/Surfaces'
 import StudyGate from '@/components/Study/StudyGate'
 import StudyHub from '@/components/Study/StudyHub'
 import CookingHub from '@/components/Cooking/CookingHub'
@@ -134,6 +135,7 @@ export default async function Home() {
         <About />
         <Experience />
         <HighlightedProjects />
+        <Surfaces host={host} />
       </main>
     </>
   )
