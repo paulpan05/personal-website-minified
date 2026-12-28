@@ -131,14 +131,13 @@ export const PLATO_LESSON: VisualLesson = {
       title: 'The painful ascent',
       text: 'Freed, a prisoner climbs toward sunlight: dazzled at first, then seeing reflections, things themselves, and finally the sun.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Ascent: freed prisoner is dazzled, then sees reflections, then things, then the sun itself.',
-        premises: [
-          { label: 'Freed prisoner climbs, dazzled' },
-          { label: 'Eyes adjust by degrees' },
+        kind: 'stack',
+        ariaLabel: 'Ascent stages in order: dazzled, reflections, things themselves, then the sun.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Ascent', segments: [{ label: 'Dazzled', value: 1, tone: 'dim' }, { label: 'Reflections', value: 1, tone: 'amber' }, { label: 'Things', value: 1, tone: 'teal' }, { label: 'Sun', value: 1, tone: 'accent' }] },
         ],
-        conclusion: { label: 'At last he sees the sun itself' },
-        note: 'Education as turning the whole soul around.',
+        note: 'Schematic stages in order; widths are not duration.',
       },
       sourceRefs: [
         { sourceId: 'plato-republic-gutenberg', locator: 'Book VII (515c–517a); education (518b–d)' },
@@ -185,14 +184,12 @@ export const PLATO_LESSON: VisualLesson = {
       title: 'Honest limits',
       text: 'Plato himself pressed the theory: the Parmenides asks whether Forms explain participation, or multiply endlessly. Interpretation remains contested.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Objection: if a Form explains shared character, a further Form seems needed for Form and things together, without end.',
-        premises: [
-          { label: 'Form explains what things share' },
-          { label: 'Form and things share it too' },
-        ],
-        conclusion: { label: 'A further Form, then another — regress?' },
-        note: 'The third-man worry, raised in the Parmenides.',
+        kind: 'curve',
+        ariaLabel: 'Third-man regress: each explanatory step posits another Form, continuing beyond the plotted steps.',
+        xMax: 3,
+        xLabel: 'steps (schematic)',
+        yFormat: 'index',
+        series: [{ label: 'Forms required', tone: 'amber', dashed: true, points: [[0, 1], [1, 2], [2, 3], [3, 4]] }],
       },
       sourceRefs: [
         { sourceId: 'sep-plato-metaphysics', locator: 'range of Forms; interpretative problems' },
@@ -289,6 +286,11 @@ export const ARISTOTLE_LESSON: VisualLesson = {
       title: 'Aristotle on Causality (Stanford Encyclopedia of Philosophy)',
       url: 'https://plato.stanford.edu/entries/aristotle-causality/',
       kind: 'university encyclopedia',
+    },
+    {
+      title: 'Physics, Book II (MIT Internet Classics Archive)',
+      url: 'https://classics.mit.edu/Aristotle/physics.2.ii.html',
+      kind: 'primary text',
     },
   ],
   cards: [
@@ -401,13 +403,13 @@ export const ARISTOTLE_LESSON: VisualLesson = {
       title: 'Not only artifacts',
       text: 'The account covers nature and action too: teeth, roots, and growth are explained by what they are for.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'The four causes apply beyond artifacts to natural things and human action.',
-        premises: [
-          { label: 'Teeth grow sharp, roots grow down' },
-          { label: 'Regularly, and fittingly' },
+        kind: 'stack',
+        ariaLabel: 'Scope of the four causes: artifacts, nature, and action.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Applies to', segments: [{ label: 'Artifacts', value: 1, tone: 'dim' }, { label: 'Nature', value: 1, tone: 'teal' }, { label: 'Action', value: 1, tone: 'accent' }] },
         ],
-        conclusion: { label: 'Nature too admits final causes' },
+        note: 'Schematic scope, not relative importance.',
       },
       sourceRefs: [
         { sourceId: 'sep-aristotle-causality', locator: '§2 scope: production, action, nature' },
@@ -508,6 +510,16 @@ export const DESCARTES_LESSON: VisualLesson = {
       url: 'https://plato.stanford.edu/entries/descartes-epistemology/',
       kind: 'university encyclopedia',
     },
+    {
+      title: 'Meditations on First Philosophy (Project Gutenberg)',
+      url: 'https://www.gutenberg.org/ebooks/70091',
+      kind: 'primary text',
+    },
+    {
+      title: 'Discourse on the Method (Project Gutenberg)',
+      url: 'https://www.gutenberg.org/ebooks/59',
+      kind: 'primary text',
+    },
   ],
   cards: [
     {
@@ -566,13 +578,13 @@ export const DESCARTES_LESSON: VisualLesson = {
       title: 'The evil genius',
       text: 'Suppose a deceiver of utmost power bent on misleading me — even arithmetic could be implanted error. Doubt goes maximal.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Evil genius: a maximal deceiver could falsify even arithmetic, so doubt extends to everything.',
-        premises: [
-          { label: 'Suppose a maximal deceiver' },
-          { label: 'Even arithmetic could be implanted' },
+        kind: 'stack',
+        ariaLabel: 'Scope of maximal doubt: senses, external world, and arithmetic.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Doubt reaches', segments: [{ label: 'Senses', value: 1, tone: 'dim' }, { label: 'External world', value: 1, tone: 'amber' }, { label: 'Arithmetic', value: 1, tone: 'red' }] },
         ],
-        conclusion: { label: 'Everything is doubtable — almost' },
+        note: 'Schematic scope; cogito is the next card.',
       },
       sourceRefs: [
         { sourceId: 'sep-descartes-epistemology', locator: '§3.2 evil genius doubt' },
@@ -601,13 +613,14 @@ export const DESCARTES_LESSON: VisualLesson = {
       title: 'What am I, then?',
       text: 'Certain so far: a thinking thing. Body, world, other minds remain unproven at this stage of the argument.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'At this stage only the thinking self is certain; body and external world are not yet proven.',
-        premises: [
-          { label: 'Certain: I think, I exist' },
-          { label: 'Body and world still doubted' },
+        kind: 'stack',
+        ariaLabel: 'Epistemic status: thinking self certain; body, world, other minds unproven.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Certain', segments: [{ label: 'Thinking self', value: 1, tone: 'teal' }] },
+          { label: 'Unproven', segments: [{ label: 'Body', value: 1, tone: 'dim' }, { label: 'World', value: 1, tone: 'amber' }, { label: 'Other minds', value: 1, tone: 'red' }] },
         ],
-        conclusion: { label: 'So far: a thinking thing only' },
+        note: 'Schematic: totals count listed items only.',
       },
       sourceRefs: [
         { sourceId: 'sep-descartes-epistemology', locator: '§4.1 first item of knowledge' },
@@ -768,14 +781,13 @@ export const HUME_INDUCTION_LESSON: VisualLesson = {
       title: 'The hidden assumption',
       text: 'Every such inference assumes unobserved cases resemble observed ones — nature continues uniformly the same.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Induction assumes the uniformity principle: unobserved instances resemble observed ones.',
-        premises: [
-          { label: 'Observed: always so far' },
-          { label: 'Unobserved: not yet seen' },
+        kind: 'stack',
+        ariaLabel: 'Observed cases versus unobserved cases, bridged by the uniformity assumption.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Cases', segments: [{ label: 'Observed', value: 1, tone: 'teal' }, { label: 'Unobserved', value: 1, tone: 'amber' }] },
         ],
-        conclusion: { label: 'Assumption: nature is uniform' },
-        note: 'Treatise 1.3.6.4 states the principle.',
+        note: 'Schematic partition; bridge is the assumption.',
       },
       sourceRefs: [
         { sourceId: 'sep-induction-problem', locator: '§1 uniformity principle; Treatise 1.3.6.4' },
@@ -996,14 +1008,13 @@ export const HUME_IS_OUGHT_LESSON: VisualLesson = {
       title: "Hume's observation",
       text: 'Moral writers reason with "is" and "is not" — then suddenly every proposition connects with "ought" or "ought not."',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Hume observes moral systems sliding from is-propositions to ought-propositions without remark.',
-        premises: [
-          { label: 'Reasoning proceeds with "is"' },
-          { label: 'Suddenly: "ought", unremarked' },
+        kind: 'stack',
+        ariaLabel: 'Moral text: extended is-reasoning, then ought appears.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Moral text', segments: [{ label: 'Is / is not', value: 3, tone: 'dim' }, { label: 'Ought', value: 1, tone: 'red' }] },
         ],
-        conclusion: { label: 'A new relation has appeared' },
-        note: 'Treatise 3.1.1.27, the famous paragraph.',
+        note: 'Schematic proportions, not measured text length.',
       },
       sourceRefs: [
         { sourceId: 'sep-hume-moral', locator: '§5 is and ought; Treatise 3.1.1.27' },
@@ -1223,6 +1234,16 @@ export const KANT_LESSON: VisualLesson = {
       url: 'https://plato.stanford.edu/entries/kant-moral/',
       kind: 'university encyclopedia',
     },
+    {
+      title: 'Groundwork of the Metaphysic of Morals (Project Gutenberg)',
+      url: 'https://www.gutenberg.org/ebooks/5682',
+      kind: 'primary text',
+    },
+    {
+      title: 'Immanuel Kant (Internet Encyclopedia of Philosophy)',
+      url: 'https://iep.utm.edu/kantview/',
+      kind: 'university encyclopedia',
+    },
   ],
   cards: [
     {
@@ -1270,14 +1291,14 @@ export const KANT_LESSON: VisualLesson = {
       title: 'Test: false promising',
       text: 'Promise repayment you never intend. Universalized, nobody trusts promises — the practice your maxim needs collapses.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'False promising universalized destroys trust in promises, contradicting the maxim itself.',
-        premises: [
-          { label: 'Maxim: promise falsely when useful' },
-          { label: 'Everyone does it: trust collapses' },
+        kind: 'bars',
+        ariaLabel: 'False promising: trust intact alone, collapsed when universalized.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Maxim alone', value: 1, tone: 'teal' },
+          { label: 'Universalized', value: 0, tone: 'red' },
         ],
-        conclusion: { label: 'Maxim contradicts itself: forbidden' },
-        note: 'Contradiction in conception.',
+        note: 'Schematic: 1 = trust intact; 0 = collapsed.',
       },
       sourceRefs: [
         { sourceId: 'sep-kant-moral', locator: '§5 universal law examples' },
@@ -1305,13 +1326,14 @@ export const KANT_LESSON: VisualLesson = {
       title: '"Merely" does the work',
       text: 'Using a taxi driver as a means is fine — with consent, payment, respect. Merely as a means is the violation.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Using someone as a means with consent differs from using them merely as a means.',
-        premises: [
-          { label: 'Driver: paid, consenting, respected' },
-          { label: 'Deceived person: cannot consent' },
+        kind: 'bars',
+        ariaLabel: 'Means with consent versus merely as means without consent.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Taxi driver', value: 1, tone: 'teal' },
+          { label: 'Deceived', value: 0, tone: 'red' },
         ],
-        conclusion: { label: 'Only "merely" violates the formula' },
+        note: 'Schematic: 1 = consent; 0 = cannot consent.',
       },
       synthesis: {
         justification: 'Standard classroom illustration of the SEP §6 distinction; example is original.',
@@ -1339,13 +1361,15 @@ export const KANT_LESSON: VisualLesson = {
       title: 'The good will',
       text: 'Talents and fortune can serve evil; only a good will is good without qualification, acting from duty.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Good will: talents and fortune can serve evil ends; only the good will is unconditionally good.',
-        premises: [
-          { label: 'Cleverness can serve a villain' },
-          { label: 'Good will cannot be misused so' },
+        kind: 'bars',
+        ariaLabel: 'Talents and fortune fail unconditional goodness; good will passes.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Talents', value: 0, tone: 'dim' },
+          { label: 'Fortune', value: 0, tone: 'dim' },
+          { label: 'Good will', value: 1, tone: 'accent' },
         ],
-        conclusion: { label: 'Good without qualification' },
+        note: 'Schematic: 1 = good without qualification.',
       },
       sourceRefs: [
         { sourceId: 'sep-kant-moral', locator: '§2 good will, moral worth, duty' },
@@ -1515,14 +1539,16 @@ export const MILL_LESSON: VisualLesson = {
       title: 'Four grounds, one allowed',
       text: 'Paternalism, moralism, and mere offense do not justify compulsion. Harm prevention alone does.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Of paternalism, moralism, offense, and harm prevention, only harm prevention justifies compulsion.',
-        premises: [
-          { label: 'For your own good? No' },
-          { label: 'Immoral or offensive? No' },
-          { label: 'Harms others? Yes' },
+        kind: 'bars',
+        ariaLabel: 'Grounds for compulsion: only harm prevention qualifies.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Paternalism', value: 0, tone: 'dim' },
+          { label: 'Moralism', value: 0, tone: 'dim' },
+          { label: 'Offense', value: 0, tone: 'dim' },
+          { label: 'Harm', value: 1, tone: 'accent' },
         ],
-        conclusion: { label: 'Only harm prevention qualifies' },
+        note: 'Schematic: 1 = justifies compulsion; 0 = does not.',
       },
       sourceRefs: [
         { sourceId: 'sep-mill-moral-political', locator: '§3.1 categories of restriction' },
@@ -1550,13 +1576,13 @@ export const MILL_LESSON: VisualLesson = {
       title: 'Tyranny of the majority',
       text: 'Mill fears social coercion as much as law: public opinion can crush individuality without a single statute.',
       visual: {
-        kind: 'argument',
-        ariaLabel: 'Compulsion includes moral coercion of public opinion, not only legal penalties.',
-        premises: [
-          { label: 'Law compels by penalty' },
-          { label: 'Opinion compels by stigma' },
+        kind: 'stack',
+        ariaLabel: 'Sources of compulsion: legal penalty and public opinion.',
+        valueFormat: 'index',
+        bars: [
+          { label: 'Compulsion', segments: [{ label: 'Legal penalty', value: 1, tone: 'red' }, { label: 'Public opinion', value: 1, tone: 'amber' }] },
         ],
-        conclusion: { label: 'Principle governs both' },
+        note: 'Schematic sources, not relative strength.',
       },
       sourceRefs: [
         { sourceId: 'mill-on-liberty-gutenberg', locator: 'Chapter I, Introductory' },
@@ -1699,6 +1725,11 @@ export const RAWLS_LESSON: VisualLesson = {
     {
       title: 'Original Position (Stanford Encyclopedia of Philosophy)',
       url: 'https://plato.stanford.edu/entries/original-position/',
+      kind: 'university encyclopedia',
+    },
+    {
+      title: 'John Rawls (Stanford Encyclopedia of Philosophy)',
+      url: 'https://plato.stanford.edu/entries/rawls/',
       kind: 'university encyclopedia',
     },
   ],

@@ -64,25 +64,30 @@ async function clippingFailures(page: Page): Promise<string[]> {
 	});
 }
 
-test("100% of cards pass the clipping gate at 390px and 360px", async ({ page }) => {
-	test.setTimeout(300_000);
-	// Every card of every lesson in every track (registry-derived,
-	// never a sample), plus each lesson's end screen.
+// Every card of every lesson in every track (registry-derived,
+// never a sample), plus each lesson's end screen. Split per
+// track x width so Playwright parallelizes and each timeout
+// scales with that track's derived card count.
+for (const track of BIG_IDEAS_TRACKS) {
 	for (const width of [390, 360]) {
-		await page.setViewportSize({ width, height: 844 });
-		for (const lesson of BIG_IDEAS_LESSONS) {
-			for (let card = 1; card <= lesson.cards.length + 1; card++) {
-				await page.goto(`${lessonPath(lesson)}?card=${card}`);
-				await expect(page.locator(".etch-player")).toBeVisible();
-				const failures = await clippingFailures(page);
-				expect(
-					failures,
-					`width ${width} ${lessonPath(lesson)} card ${card}`,
-				).toEqual([]);
+		test(`100% of ${track.id} cards pass clipping gate at ${width}px`, async ({ page }) => {
+			const cards = track.lessons.reduce((n, l) => n + l.cards.length + 1, 0);
+			test.setTimeout(Math.max(120_000, cards * 4_000));
+			await page.setViewportSize({ width, height: 844 });
+			for (const lesson of track.lessons) {
+				for (let card = 1; card <= lesson.cards.length + 1; card++) {
+					await page.goto(`${lessonPath(lesson)}?card=${card}`);
+					await expect(page.locator(".etch-player")).toBeVisible();
+					const failures = await clippingFailures(page);
+					expect(
+						failures,
+						`width ${width} ${lessonPath(lesson)} card ${card}`,
+					).toEqual([]);
+				}
 			}
-		}
+		});
 	}
-});
+}
 
 test("home and track index list every registry lesson", async ({ page }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
