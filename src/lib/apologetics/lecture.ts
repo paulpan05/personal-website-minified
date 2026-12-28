@@ -2486,12 +2486,15 @@ const DANGLING_PATTERNS: { label: string; pattern: RegExp }[] = [
   { label: 'double punctuation', pattern: /[,;:]\s*[.!?]|\(\s*[,;]|[,;]\s*\)|\(\s*\)/ },
   {
     // Sentence-final preposition: broken "governed by." vs legit
-    // stranded/phrasal endings on the allowlist. Comma/semicolon
-    // endings are too noisy (parenthetical insertions, connection
-    // verdict fragments) and are covered by narrower patterns.
+    // stranded/phrasal endings on the allowlist. Question endings
+    // are exempt: stranded prepositions are normal in questions
+    // ("Where does that come from?") and claim-id stripping
+    // damage ends in a period. Comma/semicolon endings are too
+    // noisy (parenthetical insertions, connection verdict
+    // fragments) and are covered by narrower patterns.
     label: 'preposition before sentence end',
     pattern:
-      /\b(by|in|of|under|at|across|as|following|with|on|to|from|for|about|against|over|within|before)[.!?](?=\s|$|["”’])/,
+      /\b(by|in|of|under|at|across|as|following|with|on|to|from|for|about|against|over|within|before)[.!](?=\s|$|["”’])/,
   },
   {
     label: 'preposition before colon',

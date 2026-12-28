@@ -59,6 +59,7 @@ export type ArgumentSectionId =
   | 'objection'
   | 'biblical-case'
   | 'evidence'
+  | 'traditions'
   | 'honest-limits'
   | 'how-to-say-it'
 

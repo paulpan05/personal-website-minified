@@ -348,3 +348,97 @@ export function verdictDataErrors(
   }
   return errors
 }
+
+/**
+ * Study-layer readability gate (generate-all-new, Dec 28 2026).
+ * The entry gate alone let the study layer stay dense audit
+ * prose. This gate applies the same plain-language rules to
+ * every study bullet and to the assessment text derived from
+ * it: short sentences, defined terms only, no process
+ * narration, no verdict stamps. Applied in tests to every
+ * unit with the new six-section shape; the final rollout
+ * makes that every unit.
+ */
+export interface StudyTextUnit {
+  id: string
+  sections: ReadonlyArray<{
+    id: string
+    bullets: ReadonlyArray<{ text: string }>
+  }>
+  cards: ReadonlyArray<{ back: string }>
+  quiz: ReadonlyArray<{ explanation: string }>
+  objections?: ReadonlyArray<{ response: string }>
+  connections?: ReadonlyArray<{ relation: string; alternative: string }>
+}
+
+function plainTextErrors(label: string, text: string): string[] {
+  const errors: string[] = []
+  const parts = sentences(text)
+  if (parts.length > 0) {
+    const lengths = parts.map(wordCount)
+    const avg = lengths.reduce((a, b) => a + b, 0) / lengths.length
+    if (avg > ENTRY_MAX_AVG_SENTENCE_WORDS) {
+      errors.push(
+        `${label}: average sentence ${avg.toFixed(1)} words (max ${ENTRY_MAX_AVG_SENTENCE_WORDS})`,
+      )
+    }
+    const long = lengths.filter((n) => n > LONG_SENTENCE_WORDS).length
+    if (long / lengths.length > ENTRY_MAX_LONG_SENTENCE_SHARE) {
+      errors.push(
+        `${label}: ${long}/${lengths.length} sentences over ${LONG_SENTENCE_WORDS} words`,
+      )
+    }
+  }
+  for (const term of JARGON_TERMS) {
+    if (termPattern(term).test(text) && !GLOSSARY_BY_TERM.has(term)) {
+      errors.push(`${label}: undefined jargon term "${term}"`)
+    }
+  }
+  for (const pattern of PROCESS_NARRATION) {
+    if (pattern.test(text)) {
+      errors.push(`${label}: process narration matches ${pattern}`)
+    }
+  }
+  for (const pattern of VERDICT_STAMPS) {
+    if (pattern.test(text)) {
+      errors.push(`${label}: verdict stamp matches ${pattern}`)
+    }
+  }
+  return errors
+}
+
+export function studyReadabilityErrors(unit: StudyTextUnit): string[] {
+  const errors: string[] = []
+  for (const section of unit.sections) {
+    section.bullets.forEach((bullet, i) => {
+      const label = `${unit.id}/${section.id}[${i}]`
+      const words = wordCount(bullet.text)
+      if (words < 40 || words > 130) {
+        errors.push(`${label}: bullet is ${words} words (40-130)`)
+      }
+      errors.push(...plainTextErrors(label, bullet.text))
+    })
+  }
+  unit.cards.forEach((card, i) => {
+    errors.push(...plainTextErrors(`${unit.id} card[${i}]`, card.back))
+  })
+  unit.quiz.forEach((q, i) => {
+    errors.push(
+      ...plainTextErrors(`${unit.id} quiz[${i}]`, q.explanation),
+    )
+  })
+  ;(unit.objections ?? []).forEach((o, i) => {
+    errors.push(
+      ...plainTextErrors(`${unit.id} objection[${i}]`, o.response),
+    )
+  })
+  ;(unit.connections ?? []).forEach((c, i) => {
+    errors.push(
+      ...plainTextErrors(
+        `${unit.id} connection[${i}]`,
+        `${c.relation} ${c.alternative}`,
+      ),
+    )
+  })
+  return errors
+}

@@ -151,7 +151,9 @@ export interface UnitSpec {
   question: string
   summary: string
   claims: ClaimSpec[]
-  sections: Record<ArgumentSectionId, ArgumentBullet[]>
+  // Partial during the generate-all-new rollout: old units have no
+  // 'traditions' section yet. Final rollout makes this required again.
+  sections: Partial<Record<ArgumentSectionId, ArgumentBullet[]>>
   cards: Array<{
     id: string
     front: string
@@ -176,9 +178,10 @@ export interface UnitSpec {
 }
 
 const SECTION_TITLES: Record<ArgumentSectionId, string> = {
-  objection: 'The objection, steelmanned',
-  'biblical-case': 'The biblical case',
-  evidence: 'Evidence and argument',
+  objection: 'The strongest objections',
+  'biblical-case': 'What the Bible says',
+  evidence: 'Evidence and responses',
+  traditions: 'Where traditions differ',
   'honest-limits': 'Honest limits',
   'how-to-say-it': 'How to say it to a person',
 }
@@ -186,7 +189,13 @@ const SECTION_TITLES: Record<ArgumentSectionId, string> = {
 export function makeUnit(spec: UnitSpec): ApologeticsUnit {
   const sections: ArgumentSection[] = (
     Object.keys(SECTION_TITLES) as ArgumentSectionId[]
-  ).map((id) => ({ id, title: SECTION_TITLES[id], bullets: spec.sections[id] }))
+  )
+    .filter((id) => spec.sections[id])
+    .map((id) => ({
+      id,
+      title: SECTION_TITLES[id],
+      bullets: spec.sections[id]!,
+    }))
   const cards: ApologeticsCard[] = spec.cards.map((c) => ({
     id: c.id,
     unitId: spec.id,
