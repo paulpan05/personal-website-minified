@@ -902,6 +902,161 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     aliases: ["universalism"],
     definition: "The view that all people will finally be saved.",
   },
+  {
+    term: "agent detection",
+    definition: "Readily sensing beings who act on purpose.",
+  },
+  {
+    term: "ahimsa",
+    definition: "Nonviolence toward living beings, central in Jain life.",
+  },
+  {
+    term: "anatta",
+    aliases: ["no-self"],
+    definition: "Teaching that no permanent, independent self exists.",
+  },
+  {
+    term: "apostasy",
+    definition: "Falling away from true faith or church.",
+  },
+  {
+    term: "assent",
+    definition: "Agreeing that a claim is true, without yet trusting.",
+  },
+  {
+    term: "atman",
+    definition: "The self or soul in Hindu thought.",
+  },
+  {
+    term: "bodhisattva",
+    definition: "One who vows to help all beings reach awakening.",
+  },
+  {
+    term: "brahman",
+    definition: "Ultimate reality in many Hindu teachings.",
+  },
+  {
+    term: "cognitive science of religion",
+    definition: "Study of how ordinary mental tools produce religious ideas.",
+  },
+  {
+    term: "counterfactual",
+    definition: "What would have happened if history had gone differently.",
+  },
+  {
+    term: "cover-up",
+    definition: "Hiding wrongdoing to protect people or reputation.",
+  },
+  {
+    term: "Dao",
+    aliases: ["Tao"],
+    definition: "The Way, source and pattern of things in Taoism.",
+  },
+  {
+    term: "dukkha",
+    definition: "Suffering, pain, and deep unsatisfactoriness.",
+  },
+  {
+    term: "exclusivism",
+    definition: "View that one path is uniquely true or saving.",
+  },
+  {
+    term: "fundamentalism",
+    definition: "Rigid faith that resists questions, change, and outside correction.",
+  },
+  {
+    term: "idolatry",
+    definition: "Worshipping a made thing as if it were God.",
+  },
+  {
+    term: "inclusivism",
+    definition: "View that one path is fullest, others share real light.",
+  },
+  {
+    term: "just war",
+    definition: "Teaching that limits when and how a state may fight.",
+  },
+  {
+    term: "li",
+    definition: "Ritual propriety ordering relationships in Confucian life.",
+  },
+  {
+    term: "Manifestation",
+    definition: "Baha'i term for God's revealer in an age.",
+  },
+  {
+    term: "moral obligation",
+    definition: "The binding sense that something truly must or must not be done.",
+  },
+  {
+    term: "natural law",
+    definition: "Moral goods reason can discern in created human nature.",
+  },
+  {
+    term: "nonresistant nonbelief",
+    definition: "Unbelief without a closed or resisting heart.",
+  },
+  {
+    term: "nonviolence",
+    definition: "Refusing to use violence, as a matter of discipleship.",
+  },
+  {
+    term: "parsimony",
+    definition: "Preferring simpler explanations when they explain equally well.",
+  },
+  {
+    term: "projection",
+    definition: "Putting human qualities onto God and worshipping the result.",
+  },
+  {
+    term: "prophet",
+    definition: "A messenger who speaks God's word to people.",
+  },
+  {
+    term: "Qur'an",
+    aliases: ["Koran"],
+    definition: "Islam's scripture, received by Muslims as God's final revelation.",
+  },
+  {
+    term: "ren",
+    definition: "Humaneness, the central Confucian virtue.",
+  },
+  {
+    term: "restitution",
+    definition: "Repairing harm, including repayment where possible.",
+  },
+  {
+    term: "revelation",
+    definition: "God making himself and his will known.",
+  },
+  {
+    term: "sacred certainty",
+    definition: "Being sure God approves, in a way that removes restraint.",
+  },
+  {
+    term: "safeguarding",
+    definition: "Practices that protect children and vulnerable people from harm.",
+  },
+  {
+    term: "samsara",
+    definition: "The cycle of birth, death, and rebirth.",
+  },
+  {
+    term: "seva",
+    definition: "Selfless service, central in Sikh life.",
+  },
+  {
+    term: "spiritual abuse",
+    definition: "Coercive, controlling behavior in a religious context.",
+  },
+  {
+    term: "Tanakh",
+    definition: "The Jewish name for the Hebrew Scriptures: Torah, Prophets, and Writings.",
+  },
+  {
+    term: "Torah",
+    definition: "God's teaching for Israel, especially the first five books.",
+  },
 ]
 
 /** Lookup by lowercased term or alias. */
