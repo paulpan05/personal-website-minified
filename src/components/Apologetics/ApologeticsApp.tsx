@@ -42,7 +42,6 @@ import {
 } from '@/lib/apologetics/platform'
 import { APOLOGETICS_GLOSSARY, GLOSSARY_BY_TERM } from '@/lib/apologetics/glossary'
 import { entryText, glossaryTermsUsed, wordCount } from '@/lib/apologetics/readability'
-import { SUMMARY_MAP_SECTIONS } from '@/lib/apologetics/summary-map'
 import {
   buildCardQueue,
   DEFAULT_NEW_CARDS_PER_DAY,
@@ -74,7 +73,6 @@ export function unitHref(unit: ApologeticsUnit): string {
 
 export const OBJECTION_FINDER_HREF = '/apologetics/objections'
 export const REVIEW_HREF = '/apologetics/review'
-export const OVERALL_VERDICT_HREF = '/apologetics/overall-verdict'
 
 /** New-cards/day cap setting, same key shape as Study sections. */
 function newCardsPerDay(ctx: SectionContext | null): number {
@@ -224,12 +222,12 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
         <p className="apologetics-eyebrow">For Christians studying apologetics</p>
         <h1>Apologetics</h1>
         <p>
-          Training to give a reason for the hope, with gentleness and
-          respect (1 Peter 3:15). Each topic starts in plain words: the
-          question, what a friend might say, a short answer you can
-          repeat, and what not to claim. The evidence, sources, and
-          honest limits sit underneath for when you want to go deeper.
-          Browse freely — sign in only to save and sync progress.
+          Learn to explain your faith clearly and kindly when someone
+          asks hard questions. Every topic starts short and plain: the
+          question, what a friend might say, and an answer you can
+          repeat. Evidence, sources, and honest limits wait underneath
+          when you want more. Read freely. Sign in only to save your
+          place.
         </p>
         <SyncNotice error={error} />
       </header>
@@ -238,9 +236,8 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
       <section aria-label="Start here">
         <h2 className="apologetics-section-title">Start here</h2>
         <p>
-          New to this? Work through these in order, about one a week.
-          Each short version takes a few minutes. Go deeper only as far
-          as you want.
+          New here? Take these in order, about one a week. Each short
+          version takes a few minutes. Go deeper only if you want to.
         </p>
         <ol className="apologetics-start-here">
           {startHere.map((step, i) => (
@@ -264,9 +261,9 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
       <section aria-label="I have a conversation coming" className="apologetics-card">
         <h2>I have a conversation coming</h2>
         <p>
-          Search by what your friend actually says — “Didn’t the church
-          invent the Bible?”, “How can God allow suffering?” — and get a
-          first answer in three sentences, then the topic behind it.
+          Type what your friend actually says, like “Didn’t the church
+          invent the Bible?” You get a short first answer, then the
+          full topic behind it.
         </p>
         <p className="apologetics-actions">
           <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
@@ -322,25 +319,11 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
         })}
       </section>
 
-      <section aria-label="The whole picture" className="apologetics-card">
-        <h2>The whole picture</h2>
-        <p>
-          Where is the case strong, where is it genuinely contested, and
-          where do critics currently have the better of it? A plain map
-          of the whole curriculum, without a single headline score.
-        </p>
-        <p className="apologetics-actions">
-          <Link href={OVERALL_VERDICT_HREF} className="apologetics-button apologetics-button-ghost">
-            Where the case is strong, and where it is hard
-          </Link>
-        </p>
-      </section>
-
       <section aria-label="Words we use" className="apologetics-card" id="glossary">
         <h2>Words we use</h2>
         <p>
-          Plain definitions for the few technical words that remain.
-          Topics link here when they use one.
+          A few topics need a technical word. Each one is explained
+          here in plain English.
         </p>
         <dl className="apologetics-glossary">
           {APOLOGETICS_GLOSSARY.map((entry) => (
@@ -591,10 +574,10 @@ export function ApologeticsUnitPage({
       <section aria-label="Go deeper" className="apologetics-deeper">
         <h2 className="apologetics-section-title">Go deeper</h2>
         <p>
-          Everything below is the study layer: the objection at full
-          strength, the evidence point by point with sources, honest
-          limits, and how to say it to a person. Read as much as you
-          need; the short version above already stands on it.
+          Below is the longer version: the strongest objections, what
+          the Bible says, the evidence with sources, where traditions
+          differ, honest limits, and how to say it kindly. Read as
+          much as you need. The short version above stands on its own.
         </p>
         <ClaimStatusLegend unit={unit} />
         <p className="apologetics-meta" role="status">
@@ -1055,111 +1038,6 @@ export function ApologeticsObjectionFinder({
  * disclosed in plain words on the page itself. Counts and the
  * topic index are derived from unit data at render.
  */
-export function ApologeticsOverallVerdict({
-  homeHref,
-}: {
-  homeHref: string
-}) {
-  const evidenceBullets = APOLOGETICS_UNITS.reduce(
-    (n, u) => n + u.sections.reduce((m, s) => m + s.bullets.length, 0),
-    0,
-  )
-  return (
-    <main className="apologetics-page">
-      <p>
-        <Link href={homeHref} className="apologetics-back">
-          ← Apologetics
-        </Link>
-      </p>
-      <header className="apologetics-header">
-        <p className="apologetics-eyebrow">The whole picture</p>
-        <h1>Where the case is strong, and where it is hard</h1>
-        <p>
-          A plain map of all {APOLOGETICS_UNITS.length} topics: what is
-          firm, what is honestly disputed, and where critics currently
-          have the better of it. There is no single headline score for
-          Christianity here, on purpose.
-        </p>
-        <p>
-          How to read this map: it sums up the evidence in the topics
-          below, with help from an AI assistant. AI help is not neutral
-          — a model carries habits from its training, even when it is
-          given no context about this site or its owner. So treat this
-          as one careful synthesis to check against the topics
-          themselves, not as a measurement and not as pastoral counsel.
-          Nothing here tells you what to believe. It tells you where to
-          dig, and where to be honest about not knowing.
-        </p>
-        <p className="apologetics-meta" role="status">
-          {APOLOGETICS_UNITS.length} topics · {evidenceBullets} evidence
-          points underneath, each with sources
-        </p>
-      </header>
-
-      {SUMMARY_MAP_SECTIONS.map((section) => (
-        <section
-          key={section.title}
-          className="apologetics-card"
-          aria-label={section.title}
-        >
-          <h2>{section.title}</h2>
-          {section.paragraphs.map((paragraph) => (
-            <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-          ))}
-          {section.items && (
-            <ul>
-              {section.items.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          )}
-        </section>
-      ))}
-
-      <section className="apologetics-card" aria-label="Topic by topic">
-        <h2>Topic by topic: where each one lands</h2>
-        <p>
-          Every topic ends its short version with where it lands, in
-          plain words. Here they are together, so you can see the shape
-          of the whole without a score.
-        </p>
-        {APOLOGETICS_TRACKS.map((track) => {
-          const units = APOLOGETICS_UNITS.filter(
-            (u) => u.trackId === track.id && u.entry,
-          )
-          if (units.length === 0) return null
-          return (
-            <div key={track.id}>
-              <h3>{track.title}</h3>
-              <ul className="apologetics-bullets">
-                {units.map((unit) => (
-                  <li key={unit.id}>
-                    <p>
-                      <Link href={unitHref(unit)}>{unit.title}</Link>
-                    </p>
-                    <p>{unit.entry!.whereThisLands}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )
-        })}
-        <p className="apologetics-actions">
-          <Link href={homeHref} className="apologetics-button">
-            ← Apologetics home
-          </Link>
-          <Link
-            href={OBJECTION_FINDER_HREF}
-            className="apologetics-button apologetics-button-ghost"
-          >
-            What they say — first answers
-          </Link>
-        </p>
-      </section>
-    </main>
-  )
-}
-
 /* --------------------------- Review queue --------------------------- */
 
 /**

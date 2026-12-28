@@ -24,10 +24,10 @@ import {
 	objectionSettings,
 	repeatedLabelErrors,
 } from "../src/lib/apologetics/platform";
-import { SUMMARY_MAP_SECTIONS } from "../src/lib/apologetics/summary-map";
 import {
 	entryReadabilityErrors,
 	renderedTextErrors,
+	studyReadabilityErrors,
 	verdictDataErrors,
 } from "../src/lib/apologetics/readability";
 import { START_HERE } from "../src/lib/apologetics/platform";
@@ -83,13 +83,26 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 
 	for (const unit of APOLOGETICS_UNITS) {
 		expect(APOLOGETICS_TRACKS.some((t) => t.id === unit.trackId)).toBe(true);
-		expect(unit.sections.map((s) => s.id)).toEqual([
-			"objection",
-			"biblical-case",
-			"evidence",
-			"honest-limits",
-			"how-to-say-it",
-		]);
+		const sectionIds = unit.sections.map((s) => s.id);
+		if (sectionIds.includes("traditions")) {
+			// Generate-all-new shape (Dec 28, 2026).
+			expect(sectionIds).toEqual([
+				"objection",
+				"biblical-case",
+				"evidence",
+				"traditions",
+				"honest-limits",
+				"how-to-say-it",
+			]);
+		} else {
+			expect(sectionIds).toEqual([
+				"objection",
+				"biblical-case",
+				"evidence",
+				"honest-limits",
+				"how-to-say-it",
+			]);
+		}
 		// Human-first rebuild: every unit lands plainly in its
 		// entry layer ("Where this lands"); the retired AI
 		// weight-stamped verdict bullets were removed from the
@@ -308,7 +321,6 @@ test("100% of surfaces pass the clipping gate at 390px and 360px", async ({
 		"/apologetics",
 		"/apologetics/objections",
 		"/apologetics/review",
-		"/apologetics/overall-verdict",
 		UNIT_PATH,
 		`${UNIT_PATH}/cards`,
 		`${UNIT_PATH}/quiz`,
@@ -1098,63 +1110,25 @@ test("BSB citation expands inline: text, attribution, cap, clipping", async ({
 	await expect.poll(() => clippingFailures(page), { message: "390px full chapter" }).toEqual([]);
 });
 
-test("summary map: plain sections, no aggregate score, derived index", () => {
-	expect(SUMMARY_MAP_SECTIONS.map((s) => s.title)).toEqual([
-		"Where the case is strong",
-		"Where it is genuinely contested",
-		"Where critics currently have the better of it",
-		"What would change this map",
-	]);
-	const mapText = SUMMARY_MAP_SECTIONS.flatMap((s) => [
-		...s.paragraphs,
-		...(s.items ?? []),
-	]).join("\n");
-	// No headline direction or weight stamp anywhere on the map.
-	expect(mapText).not.toMatch(/verdict|more likely right|slight-to-moderate/i);
-	// Hard parts stay hard (retirement is purpose, not outcome).
-	expect(mapText).toContain("Suffering is the hardest");
-	expect(mapText).toContain("honestly disputed");
-	// Static overall-verdict segment never collides with a unit id;
-	// URL kept so existing links keep working.
+test("no aggregate assessment page: removed route, no home link", async ({
+	page,
+}) => {
+	// Generate-all-new (Dec 28, 2026): the summary-map page is
+	// removed entirely — no page, no links, no data. Each topic
+	// lands in its own plain prose instead.
 	expect(APOLOGETICS_UNITS.some((u) => u.id === "overall-verdict")).toBe(
 		false,
 	);
-	// Every unit contributes a plain where-this-lands to the index.
-	for (const unit of APOLOGETICS_UNITS) {
-		expect(unit.entry?.whereThisLands, unit.id).toBeTruthy();
-	}
-});
-
-test("summary map UI: lower home link, plain map, AI disclosure, back", async ({
-	page,
-}) => {
 	await page.setViewportSize({ width: 390, height: 844 });
+	const response = await page.goto("/apologetics/overall-verdict");
+	expect(response?.status()).toBe(404);
 	await page.goto("/apologetics");
-	await page
-		.getByRole("link", { name: "Where the case is strong, and where it is hard" })
-		.first()
-		.click();
-	await expect(page).toHaveURL(/\/apologetics\/overall-verdict$/);
 	await expect(
-		page.getByRole("heading", {
+		page.getByRole("link", {
 			name: "Where the case is strong, and where it is hard",
-			exact: true,
 		}),
-	).toBeVisible();
-	await expect(page.getByText(/no single headline score/i)).toBeVisible();
-	await expect(page.getByText(/training/i).first()).toBeVisible();
-	await expect(page.getByText(/slight-to-moderate/)).toHaveCount(0);
-	for (const section of SUMMARY_MAP_SECTIONS) {
-		await expect(
-			page.getByRole("heading", { name: section.title, exact: true }),
-		).toBeVisible();
-	}
-	await expect(
-		page.getByRole("heading", { name: "Topic by topic: where each one lands" }),
-	).toBeVisible();
-	expect(await clippingFailures(page)).toEqual([]);
-	await page.getByRole("link", { name: "← Apologetics", exact: true }).click();
-	await expect(page.getByText("Browse by topic")).toBeVisible();
+	).toHaveCount(0);
+	await expect(page.getByText("The whole picture")).toHaveCount(0);
 });
 
 test("unit UI: entry layer first, no verdict stamp rendered", async ({
@@ -1212,6 +1186,34 @@ test("readability gate: entries pass, known-bad mutations fail, start-here resol
 		expect(unit.quiz[0].id).toBe(`${unit.id}-entry-quiz`);
 		expect(unit.summary).toBe(unit.entry!.invitation);
 	}
+	// Study layer: every new-shape unit passes the plain-prose
+	// gate over bullets and derived assessment text.
+	for (const unit of APOLOGETICS_UNITS) {
+		if (!unit.sections.some((s) => s.id === "traditions")) continue;
+		expect(studyReadabilityErrors(unit), unit.id).toEqual([]);
+	}
+	// Known-bad study fixture proves the study gate can fail:
+	// dense sentence, undefined jargon, verdict stamp, process
+	// narration, over-long bullet.
+	const badStudy = {
+		id: "fixture",
+		sections: [
+			{
+				id: "evidence",
+				bullets: [
+					{
+						text:
+							"The verdict is that pluriformity " +
+							Array.from({ length: 60 }, () => "word").join(" ") +
+							" and this checklist was assessed.",
+					},
+				],
+			},
+		],
+		cards: [{ back: "Short." }],
+		quiz: [{ explanation: "Short." }],
+	};
+	expect(studyReadabilityErrors(badStudy).length).toBeGreaterThanOrEqual(4);
 	// Known-bad fixtures prove the gate can fail on each class.
 	const base = {
 		invitation: "A plain invitation.",
@@ -1285,14 +1287,9 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	await expect(
 		page.getByRole("heading", { name: "I have a conversation coming" }),
 	).toBeVisible();
-	// The overall page is a lower link, never a hero button, and
-	// no verdict headline greets a cold reader.
+	// No aggregate assessment page exists to link to, and no
+	// verdict headline greets a cold reader.
 	const hero = page.locator(".apologetics-header");
 	await expect(hero.getByText(/verdict/i)).toHaveCount(0);
-	await expect(
-		page.getByRole("link", {
-			name: "Where the case is strong, and where it is hard",
-		}),
-	).toBeVisible();
 	expect(await clippingFailures(page)).toEqual([]);
 });

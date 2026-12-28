@@ -26,31 +26,31 @@ import type {
 export const START_HERE: ReadonlyArray<{ unitId: string; note: string }> = [
   {
     unitId: 'foundations-what-apologetics-is',
-    note: 'What this is for, and what it is not.',
+    note: 'Begin with what giving reasons is for, and what it is not.',
   },
   {
     unitId: 'foundations-ethics-tone',
-    note: 'How to stay gentle and honest under pressure.',
+    note: 'Learn to stay kind and truthful when a talk gets hard.',
   },
   {
     unitId: 'resurrection-empty-tomb-appearances',
-    note: 'The centre of the faith, and the evidence for it.',
+    note: 'The centre of the Christian claim, and the evidence people cite.',
   },
   {
     unitId: 'logical-vs-evidential-evil',
-    note: 'The hardest objection, faced without flinching.',
+    note: 'Face the suffering question without looking away.',
   },
   {
     unitId: 'scripture-canon-formation',
-    note: '“Didn’t the church just pick the books it liked?”',
+    note: 'How the list of Bible books came to be.',
   },
   {
     unitId: 'islam-quran-jesus',
-    note: 'One other faith, stated as its followers would.',
+    note: 'Meet one other faith as its followers describe it.',
   },
   {
     unitId: 'three-sentence-two-minute-responses',
-    note: 'Saying it briefly, kindly, and well.',
+    note: 'Practise short answers you can actually say.',
   },
 ]
 
