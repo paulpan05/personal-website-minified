@@ -230,6 +230,231 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     definition:
       'Stating the other side’s argument in its strongest, fairest form before answering it.',
   },
+  {
+    term: "abduction",
+    aliases: ["inference to the best explanation"],
+    definition: "Choosing the explanation that best fits the evidence.",
+  },
+  {
+    term: "ad hominem",
+    definition: "Attacking the person instead of answering the claim.",
+  },
+  {
+    term: "apocalyptic",
+    definition: "Symbolic vision writing about crisis and God's rule.",
+  },
+  {
+    term: "category error",
+    definition: "Applying standards from one field to a different kind of question.",
+  },
+  {
+    term: "circular reasoning",
+    aliases: ["begging the question"],
+    definition: "Assuming what the argument claims to prove.",
+  },
+  {
+    term: "classical apologetics",
+    definition: "Starting with arguments for God, then moving to Christian claims.",
+  },
+  {
+    term: "close form translation",
+    aliases: ["formal equivalence"],
+    definition: "Translation staying near original wording and order.",
+  },
+  {
+    term: "compression",
+    definition: "Shortening events or time in retelling.",
+  },
+  {
+    term: "concession",
+    definition: "Admitting plainly what is true in an objection.",
+  },
+  {
+    term: "conclusion",
+    definition: "The claim an argument aims to support.",
+  },
+  {
+    term: "consent",
+    definition: "Free agreement that can be refused without punishment.",
+  },
+  {
+    term: "cumulative case",
+    definition: "Many lines of support combined, like strands in a cable.",
+  },
+  {
+    term: "deduction",
+    definition: "Reasoning where the conclusion follows necessarily from premises.",
+  },
+  {
+    term: "deuterocanonical books",
+    aliases: ["Apocrypha"],
+    definition: "Books in Catholic and Orthodox lists but not Protestant ones.",
+  },
+  {
+    term: "dictation",
+    definition: "Writers merely transcribing God's exact words.",
+  },
+  {
+    term: "equivocation",
+    definition: "Shifting a word's meaning during an argument.",
+  },
+  {
+    term: "evidential apologetics",
+    definition: "Starting with historical evidence, often about Jesus.",
+  },
+  {
+    term: "false dilemma",
+    definition: "Forcing two choices when more options exist.",
+  },
+  {
+    term: "fulfillment",
+    definition: "A later event or person completing an earlier pattern.",
+  },
+  {
+    term: "genre",
+    definition: "The kind of writing a text is.",
+  },
+  {
+    term: "harmonization",
+    definition: "Fitting differing accounts into one combined story.",
+  },
+  {
+    term: "hasty generalisation",
+    definition: "Judging a whole group from too few cases.",
+  },
+  {
+    term: "household code",
+    definition: "Instructions ordering relationships in an ancient home.",
+  },
+  {
+    term: "hyperbole",
+    definition: "Deliberate exaggeration for rhetorical effect.",
+  },
+  {
+    term: "idiom",
+    definition: "A phrase whose sense differs from its literal words.",
+  },
+  {
+    term: "induction",
+    definition: "Reasoning from observed cases to a probable pattern.",
+  },
+  {
+    term: "inscription",
+    definition: "Writing carved or stamped on a hard surface.",
+  },
+  {
+    term: "intellectual honesty",
+    definition: "Applying the same truth standards to your own side first.",
+  },
+  {
+    term: "lament",
+    definition: "Grief expressed honestly before God and others.",
+  },
+  {
+    term: "manipulation",
+    definition: "Using pressure, crisis, or hidden conditions to control someone.",
+  },
+  {
+    term: "Masoretic Text",
+    definition: "The carefully preserved standard Hebrew text.",
+  },
+  {
+    term: "materialist",
+    definition: "Someone who holds that only physical things are real.",
+  },
+  {
+    term: "maximalist",
+    definition: "A scholar defending most biblical history as written.",
+  },
+  {
+    term: "meaning based translation",
+    aliases: ["dynamic equivalence"],
+    definition: "Translation aiming for clear sense in modern speech.",
+  },
+  {
+    term: "minimalist",
+    definition: "A scholar doubting most early biblical history.",
+  },
+  {
+    term: "objection",
+    definition: "A reason given against a belief or argument.",
+  },
+  {
+    term: "parallel account",
+    definition: "Another telling of the same event or saying.",
+  },
+  {
+    term: "plausibility",
+    definition: "How believable something feels within a given outlook.",
+  },
+  {
+    term: "premise",
+    definition: "A reason given in support of a conclusion.",
+  },
+  {
+    term: "presumption",
+    definition: "A starting position taken until reasons move you.",
+  },
+  {
+    term: "presuppositional apologetics",
+    definition: "Starting by examining basic assumptions about reality and knowledge.",
+  },
+  {
+    term: "reception",
+    definition: "A community receiving and using a book as authority.",
+  },
+  {
+    term: "Septuagint",
+    definition: "The ancient Greek translation of Hebrew Scripture.",
+  },
+  {
+    term: "sound",
+    definition: "Valid, with premises that are actually true.",
+  },
+  {
+    term: "straw man",
+    definition: "Answering a weaker version of the other view.",
+  },
+  {
+    term: "testimony",
+    definition: "Reports from other people used as evidence.",
+  },
+  {
+    term: "tradition",
+    definition: "A handed-down pattern of teaching, worship, and practice.",
+  },
+  {
+    term: "valid",
+    definition: "The conclusion must follow if the premises are true.",
+  },
+  {
+    term: "variant",
+    definition: "A place where copies differ in wording.",
+  },
+  {
+    term: "warranted belief",
+    definition: "Belief held in a way that makes it rational to trust.",
+  },
+  {
+    term: "witness",
+    definition: "An ancient copy or translation used as evidence.",
+  },
+  {
+    term: 'ad hoc',
+    definition: 'Made up on the spot just to save a claim, with no independent reason.',
+  },
+  {
+    term: 'apophatic',
+    definition: 'Speaking of God by saying what God is not, rather than what God is.',
+  },
+  {
+    term: 'synthesis',
+    definition: 'A combined account that brings several pieces of evidence together.',
+  },
+  {
+    term: 'universalism',
+    definition: 'The belief that in the end every person will be saved.',
+  },
 ]
 
 /** Lookup by lowercased term or alias. */
