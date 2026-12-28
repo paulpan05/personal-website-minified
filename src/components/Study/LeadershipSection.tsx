@@ -35,9 +35,10 @@ export default function LeadershipSection() {
             content, and assessment follows coverage, not a quota.
           </p>
           <p>
-            Each unit has one lecture; leadership is judgment, not
-            derivation, so depth comes from the artifact practice and
-            the assigned reading remains the spine.
+            Each unit has a short lecture and a deep-dive lecture;
+            leadership is judgment, not derivation, so depth also
+            comes from the artifact practice and the assigned reading
+            remains the spine.
           </p>
           <p>
             Provenance caveat: the assigned practitioner books are

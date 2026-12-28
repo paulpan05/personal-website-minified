@@ -56,10 +56,8 @@ export default function ReliabilitySection() {
             FinOps Foundation Framework, AWS Well-Architected
             pillars — are labeled and paired, never sole support.
             Accelerate is survey research; its method limits are
-            stated wherever its findings are used. Lectures arrive
-            as a separate batch with mixed tiers (quantitative units
-            short + deep-dive, process units short); units without
-            one show the explicit empty state.
+            stated wherever its findings are used. Each unit has a
+            short lecture and a deep-dive lecture.
           </p>
         </>
       }
