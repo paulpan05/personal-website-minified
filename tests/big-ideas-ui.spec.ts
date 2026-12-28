@@ -46,6 +46,47 @@ async function clippingFailures(page: Page): Promise<string[]> {
 				}
 			}
 		}
+		// Label-vs-box: argument premise/conclusion text and timeline
+		// span labels must sit inside their own rect with padding.
+		// The viewBox check above cannot see this — a label can
+		// overflow its box while staying inside the SVG (Dec 28
+		// live tap-through: "Each side trusts wrong key" crossed
+		// both box borders at 540px and the gate passed).
+		for (const svg of document.querySelectorAll("svg.bi-diagram")) {
+			const pairs: Array<[Element, Element, number]> = [];
+			for (const text of svg.querySelectorAll(".bi-arg-text")) {
+				// Premise text shares a <g> with its rect; conclusion
+				// text directly follows its rect in the SVG root.
+				const prev = text.previousElementSibling;
+				const rect =
+					prev?.tagName === "rect"
+						? prev
+						: text.parentElement?.querySelector("rect.bi-arg-box");
+				if (rect) pairs.push([text, rect, 4]);
+			}
+			for (const text of svg.querySelectorAll(".bi-span-label")) {
+				if (!text.textContent?.trim()) continue;
+				const rect = text.previousElementSibling;
+				if (rect) pairs.push([text, rect, 2]);
+			}
+			for (const [text, rect, pad] of pairs) {
+				const t = (text as SVGGraphicsElement).getBBox();
+				const r = (rect as SVGGraphicsElement).getBBox();
+				if (
+					t.x < r.x + pad ||
+					t.y < r.y + 1 ||
+					t.x + t.width > r.x + r.width - pad ||
+					t.y + t.height > r.y + r.height - 1
+				) {
+					failures.push(
+						`label "${text.textContent ?? ""}" bbox ` +
+							`${t.x.toFixed(1)},${t.y.toFixed(1)} ${t.width.toFixed(1)}x${t.height.toFixed(1)} ` +
+							`overflows its box ${r.x.toFixed(1)},${r.y.toFixed(1)} ` +
+							`${r.width.toFixed(1)}x${r.height.toFixed(1)} (pad ${pad})`,
+					);
+				}
+			}
+		}
 		const card = document.querySelector(".etch-player");
 		if (card) {
 			const cardRect = card.getBoundingClientRect();
@@ -160,6 +201,39 @@ test("clipping gate fails on known-bad mutations (break-the-fix)", async ({ page
 		}
 	});
 	expect((await clippingFailures(page)).length).toBeGreaterThan(0);
+
+	// Mutation 4: label-vs-box only — shrink a premise box so its
+	// (unchanged) label overflows the box while staying well
+	// inside the viewBox. The old viewBox-only gate passed this
+	// exact defect class live; the label-vs-box check must fail
+	// with its own message.
+	await page.goto(`${lessonPath(argLesson)}?card=${argCard}`);
+	await expect(page.locator(".etch-player")).toBeVisible();
+	expect(await clippingFailures(page)).toEqual([]);
+	await page.evaluate(() => {
+		const rect = document.querySelector(
+			"svg.bi-diagram rect.bi-arg-box",
+		) as SVGRectElement | null;
+		if (rect) {
+			const cx = rect.x.baseVal.value + rect.width.baseVal.value / 2;
+			rect.setAttribute("width", "40");
+			rect.setAttribute("x", String(cx - 20));
+		}
+	});
+	const boxFailures = await clippingFailures(page);
+	expect(
+		boxFailures.some((f) => f.includes("overflows its box")),
+		`label-vs-box mutation failures: ${JSON.stringify(boxFailures)}`,
+	).toBe(true);
+});
+
+test("floating Top button never covers lesson card text", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 500 });
+	await page.goto(`${LESSON_PATH}?card=1`);
+	await expect(page.locator(".etch-player")).toBeVisible();
+	await page.evaluate(() => window.scrollTo(0, 900));
+	await page.waitForTimeout(150);
+	await expect(page.locator(".back-to-top")).toHaveCount(0);
 });
 
 /**

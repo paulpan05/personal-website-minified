@@ -269,6 +269,21 @@ function Timeline({ spec }: { spec: TimelineDiagram }) {
                   y={top + 35}
                   textAnchor="middle"
                   className="bi-span-label"
+                  // Shrink to fit the span: mono 11.5px ≈ 7 units/char,
+                  // keep 5 units padding each side (gate-verified).
+                  // Inline style, not the fontSize attribute: the
+                  // .bi-span-label CSS rule would override the latter.
+                  style={{
+                    fontSize: Math.min(
+                      11.5,
+                      Math.max(
+                        8.5,
+                        ((x(span.to) - x(span.from) - 10) /
+                          Math.max(1, span.label.length * 7)) *
+                          11.5,
+                      ),
+                    ),
+                  }}
                 >
                   {span.label}
                 </text>
@@ -295,13 +310,26 @@ function Timeline({ spec }: { spec: TimelineDiagram }) {
   )
 }
 
-/** Greedy word wrap to a character budget per line (≤3 lines). */
+/**
+ * Greedy word wrap to a character budget per line. A single word
+ * longer than the budget is hard-split so it can never overflow
+ * its box; lines are never truncated (box height derives from
+ * the line count).
+ */
 function wrapLabel(label: string, charsPerLine: number): string[] {
+  const budget = Math.max(4, charsPerLine)
+  const words = label
+    .split(/\s+/)
+    .flatMap((word) =>
+      word.length <= budget
+        ? [word]
+        : (word.match(new RegExp(`.{1,${budget}}`, 'g')) ?? [word]),
+    )
   const lines: string[] = []
   let current = ''
-  for (const word of label.split(/\s+/)) {
+  for (const word of words) {
     const next = current ? `${current} ${word}` : word
-    if (next.length > charsPerLine && current) {
+    if (next.length > budget && current) {
       lines.push(current)
       current = word
     } else {
@@ -309,19 +337,34 @@ function wrapLabel(label: string, charsPerLine: number): string[] {
     }
   }
   if (current) lines.push(current)
-  return lines.slice(0, 3)
+  return lines
 }
+
+// Argument-box text is IBM Plex Mono 11.5px in _etch.scss: advance
+// ≈ 0.6em ≈ 6.9 viewBox units/char. Budget chars from the actual
+// box width with padding, never a fixed per-count guess — the old
+// fixed budgets (26 chars in a 168-wide box ≈ 179 units of text)
+// overflowed every multi-box diagram. 7.1 units/char leaves slack
+// for font fallback; the label-vs-box gate verifies rendered fit.
+const ARG_CHAR_W = 7.1
+const ARG_PAD_X = 20
+const charsForBox = (boxWidth: number) =>
+  Math.floor((boxWidth - ARG_PAD_X) / ARG_CHAR_W)
 
 function Argument({ spec }: { spec: ArgumentDiagram }) {
   const n = spec.premises.length
   const gap = 8
   const boxW = (W - 16 - gap * (n - 1)) / n
-  const charsPerLine = n === 3 ? 17 : n === 2 ? 26 : 52
-  const premiseLines = spec.premises.map((p) => wrapLabel(p.label, charsPerLine))
-  const conclusionLines = wrapLabel(spec.conclusion.label, 44)
+  const premiseLines = spec.premises.map((p) =>
+    wrapLabel(p.label, charsForBox(boxW)),
+  )
+  const conclusionW = Math.min(W - 16, 300)
+  const conclusionLines = wrapLabel(
+    spec.conclusion.label,
+    charsForBox(conclusionW),
+  )
   const lineH = 15
   const premiseH = Math.max(...premiseLines.map((l) => l.length)) * lineH + 18
-  const conclusionW = Math.min(W - 16, 300)
   const conclusionH = conclusionLines.length * lineH + 18
   const arrowH = 34
   const height = premiseH + arrowH + conclusionH + 12
