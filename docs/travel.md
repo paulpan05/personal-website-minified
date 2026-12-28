@@ -86,7 +86,8 @@ source packs) + `0014` (destinations, places, prep items;
 knowledge gains `destination_id`; trip tables dropped) +
 `0015` (rationale + registry expansion) + `0016`
 (generic destination copy) + `0017` (fully objective registry:
-personal-interest category removed, failing destinations removed).
+personal-interest category removed, failing destinations
+removed) + `0018` (blind-derived registry, below).
 Destination registry (`src/lib/travel/destinations.ts`) and
 source packs (`src/lib/travel/source-packs.ts`) mirror the
 migration seed for dev; tests keep ids in sync. Factual fields carry provenance + checked date + recheck
@@ -117,8 +118,8 @@ in-app, `SELECTION_CRITERIA` in
 4. **Global significance / visitor volume** — major world
    cities anchor each region.
 5. **Safety / accessibility spread** — low-friction to flagged;
-   flagged entries (Moscow: sanctions/entry legality;
-   Jerusalem: volatile security) say so in their rationale,
+   flagged entries (safety/access restrictions as a defining
+   prep consideration) say so in their rationale,
    never silently dropped or silently recommended.
 6. **Climate / season diversity** — tropical, desert,
    Mediterranean, continental, subpolar, high-altitude,
@@ -127,29 +128,44 @@ in-app, `SELECTION_CRITERIA` in
 Registry by region (derived count in UI, never hardcoded
 in copy logic):
 
-- Africa: Cairo, Cape Town, Marrakech, Nairobi
-- Central Asia: Astana, Tashkent
-- East Asia: Beijing, Hong Kong, Seoul, Shanghai, Taipei, Tokyo
-- Europe: Amsterdam, Athens, Barcelona, Berlin, Istanbul, Lisbon, London, Moscow, Paris, Prague, Reykjavik, Rome
-- Middle East: Dubai, Jerusalem
-- North America: Los Angeles, Mexico City, New York, Toronto
-- Oceania: Auckland, Sydney
-- South America: Bogotá, Buenos Aires, Lima, Santiago
-- South Asia: Delhi, Kathmandu
-- Southeast Asia: Bali, Bangkok, Hanoi, Kuala Lumpur, Manila, Singapore
+- Africa: Accra, Addis Ababa, Cairo, Cape Town, Lagos, Marrakech, Nairobi
+- Central Asia: Almaty, Bishkek, Tashkent
+- East Asia: Beijing, Pyongyang, Seoul, Shanghai, Taipei, Tokyo, Ulaanbaatar
+- Europe: Istanbul, London, Moscow, Paris, Reykjavík, Rome
+- Middle East: Dubai, Muscat, Riyadh, Tehran
+- North America: Havana, Mexico City, New York City, Panama City, San José, Vancouver
+- Oceania: Auckland, Suva, Sydney
+- South America: Bogotá, Buenos Aires, Lima, Rio de Janeiro, Santiago
+- South Asia: Colombo, Delhi, Dhaka, Kathmandu, Mumbai
+- Southeast Asia: Bangkok, Hanoi, Jakarta, Manila, Singapore
 
 Deliberately excluded: Antarctica (no permanent population /
-independent prep ecosystem); active war zones (e.g. Kyiv,
-Gaza, Khartoum at time of writing — revisit when travel is
-reasonably possible); small island states beyond the maritime
-anchors (deferred, add by criteria not prompt). New
+independent prep ecosystem); active war zones (revisit when
+travel is reasonably possible). New
 destinations are wishlist skeletons: rationale stating which
 criteria they satisfy, research TODOs, prep checklist from the
 country pack, coords + datum. Per-country source packs added
 for every new country (structure only, sources explicitly
 unverified until researched in the local language). Knowledge entries link to a destination (JFK food →
-New York) or stay general. No payment/passport/loyalty storage,
+New York City) or stay general. No payment/passport/loyalty storage,
 ever; no personal trip data in the portal at all.
+
+### Blind derivation (Dec 28, 2026)
+
+The destination list was re-derived by an external agent
+(Codex CLI) run in an empty directory with user config and
+rules ignored, given only a sanitized prompt: generic product
+description, the selection criteria above, exclusions
+(active war zones, Antarctica), a 40–60 registry-size band,
+and an output format. No personal context, no prior list, no
+example cities; the prompt was grep-checked for leaked
+framing before the run. Prompt and raw output are preserved
+outside the repo as derivation evidence. That output is the
+registry exactly: destinations not on it were removed
+(migration `0018`), new ones are wishlist skeletons carrying
+the derivation's rationale, kept ones' rationale was replaced
+by the derivation's. Future additions follow the same rule:
+criteria first, never prompt history.
 
 ## Source packs + maps
 
@@ -267,6 +283,9 @@ apologetics, workers.dev/preview): 404. Other surfaces' routes
    removes the personal-interest category and destinations
    failing the criteria; every remaining destination carries
    its criterion in rationale.
+10. Blind-derived registry (Dec 28, 2026): migration `0018`
+    replaces the list with the blind derivation above;
+    signed-out isolation re-verified.
 
 
 No destination, pack, template, or doc assumes residence,

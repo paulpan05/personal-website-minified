@@ -293,14 +293,6 @@ export const SOURCE_LINKS: Record<string, Record<string, SourceLink>> = {
     CatchTable: { url: 'https://www.catchtable.co.kr', urlVerified: false },
     'Naver search': { url: 'https://www.naver.com', urlVerified: true },
   },
-  hk: {
-    OpenRice: { url: 'https://www.openrice.com', urlVerified: true },
-    MTR: { url: 'https://www.mtr.com.hk', urlVerified: true },
-    Octopus: { url: 'https://www.octopus.com.hk', urlVerified: true },
-  },
-  pt: {
-    'CP (Comboios de Portugal)': { url: 'https://www.cp.pt', urlVerified: true },
-  },
   mx: {
     'Local transit / ADO': { url: 'https://www.ado.com.mx', urlVerified: true },
   },
@@ -329,31 +321,13 @@ export const SOURCE_LINKS: Record<string, Record<string, SourceLink>> = {
     'RATP / Île-de-France Mobilités': { url: 'https://www.ratp.fr', urlVerified: false },
     'SNCF Connect': { url: 'https://www.sncf-connect.com', urlVerified: false },
   },
-  de: {
-    'BVG / local Verkehrsverbund': { url: 'https://www.bvg.de', urlVerified: true },
-    'Deutsche Bahn': { url: 'https://www.bahn.de', urlVerified: true },
-  },
   it: {
     'ATAC / local transit': { url: 'https://www.atac.roma.it', urlVerified: true },
     'Trenitalia / Italo': { url: 'https://www.trenitalia.com', urlVerified: true },
   },
-  es: {
-    TMB: { url: 'https://www.tmb.cat', urlVerified: true },
-    Renfe: { url: 'https://www.renfe.com', urlVerified: true },
-  },
-  nl: {
-    'GVB / NS': { url: 'https://www.ns.nl', urlVerified: true },
-  },
   is: {
     Strætó: { url: 'https://www.straeto.is', urlVerified: true },
     'Road.is / SafeTravel': { url: 'https://www.road.is', urlVerified: true },
-  },
-  gr: {
-    'OASA / STASY': { url: 'https://www.oasa.gr', urlVerified: true },
-  },
-  cz: {
-    'DPP / PID': { url: 'https://www.dpp.cz', urlVerified: true },
-    'České dráhy': { url: 'https://www.cd.cz', urlVerified: true },
   },
   tr: {
     'Istanbulkart / Metro İstanbul': {
@@ -394,9 +368,6 @@ export const SOURCE_LINKS: Record<string, Record<string, SourceLink>> = {
     'Gojek / Grab': { url: 'https://www.gojek.com', urlVerified: true },
   },
   vn: {
-    Grab: { url: 'https://www.grab.com', urlVerified: true },
-  },
-  my: {
     Grab: { url: 'https://www.grab.com', urlVerified: true },
   },
   ph: {
