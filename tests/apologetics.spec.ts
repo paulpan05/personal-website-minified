@@ -23,12 +23,12 @@ import {
 	objectionIndex,
 	objectionSettings,
 	repeatedLabelErrors,
-	UNIT_VERDICT_HEADING,
 } from "../src/lib/apologetics/platform";
 import { SUMMARY_MAP_SECTIONS } from "../src/lib/apologetics/summary-map";
 import {
 	entryReadabilityErrors,
 	renderedTextErrors,
+	verdictDataErrors,
 } from "../src/lib/apologetics/readability";
 import { START_HERE } from "../src/lib/apologetics/platform";
 import {
@@ -92,14 +92,12 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 		]);
 		// Human-first rebuild: every unit lands plainly in its
 		// entry layer ("Where this lands"); the retired AI
-		// weight-stamped verdict bullet remains in data as
-		// provenance only and is never rendered (UI test below).
+		// weight-stamped verdict bullets were removed from the
+		// data entirely (owner cleanup Dec 28, 2026); the gate
+		// below keeps verdict data from returning hidden.
 		// Tradition-neutral — no "[Reformed distinctive]" labels.
 		expect(unit.entry, unit.id).toBeTruthy();
 		expect(unit.entry!.whereThisLands.length, unit.id).toBeGreaterThan(40);
-		const limits = unit.sections.find((s) => s.id === "honest-limits");
-		const verdict = limits?.bullets[limits.bullets.length - 1];
-		expect(verdict?.heading, unit.id).toBe(UNIT_VERDICT_HEADING);
 		const unitText = JSON.stringify(unit);
 		expect(unitText, unit.id).not.toContain("[Reformed distinctive]");
 		const ids = [
@@ -501,27 +499,19 @@ test("claim status: every bullet labeled, gate fails on known-bad", async ({
 			(UNIT.connections ?? []).filter((c) => c.status === status).length,
 		]),
 	) as Record<(typeof CLAIM_STATUSES)[number], number>;
-	// The retired verdict bullet (one contested bullet) is in the
-	// data but never rendered, so rendered badges are one fewer.
 	const renderedBullets = UNIT.sections.reduce(
-		(n, s) =>
-			n + s.bullets.filter((b) => b.heading !== UNIT_VERDICT_HEADING).length,
+		(n, s) => n + s.bullets.length,
 		0,
 	);
 	for (const status of CLAIM_STATUSES) {
 		await expect(
 			page.locator(`.apologetics-legend .apologetics-badge-${status}`),
 		).toHaveText(CLAIM_STATUS_PLAIN[status]);
-		const hidden = UNIT.sections
-			.flatMap((s) => s.bullets)
-			.filter(
-				(b) => b.heading === UNIT_VERDICT_HEADING && b.status === status,
-			).length;
 		await expect(
 			page.locator(
 				`.apologetics-bullets .apologetics-badge-${status}`,
 			),
-		).toHaveCount(counts[status] - hidden + connectionCounts[status]);
+		).toHaveCount(counts[status] + connectionCounts[status]);
 	}
 	await expect(page.locator(".apologetics-bullets .apologetics-badge")).toHaveCount(
 		renderedBullets + (UNIT.connections ?? []).length,
@@ -1167,7 +1157,7 @@ test("summary map UI: lower home link, plain map, AI disclosure, back", async ({
 	await expect(page.getByText("Browse by topic")).toBeVisible();
 });
 
-test("unit UI: entry layer first, retired verdict bullet not rendered", async ({
+test("unit UI: entry layer first, no verdict stamp rendered", async ({
 	page,
 }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
@@ -1247,6 +1237,35 @@ test("readability gate: entries pass, known-bad mutations fail, start-here resol
 		}),
 	).toBeGreaterThan(0);
 	expect(renderedTextErrors("fixture", "Alternative: Alternative: x").length).toBeGreaterThan(0);
+	// Verdict-data gate: no verdict-stamp data in any unit section,
+	// and known-bad mutations (verdict bullet, rotated conclusion)
+	// prove it can fail.
+	expect(verdictDataErrors(APOLOGETICS_UNITS)).toEqual([]);
+	const withBullet = (patch: Partial<(typeof UNIT.sections)[0]["bullets"][0]>) => ({
+		...UNIT,
+		sections: UNIT.sections.map((s, i) =>
+			i === 0
+				? { ...s, bullets: s.bullets.map((b, j) => (j === 0 ? { ...b, ...patch } : b)) }
+				: s,
+		),
+	});
+	expect(
+		verdictDataErrors([
+			withBullet({ heading: "Verdict — which side is more likely right" }),
+		]).length,
+	).toBeGreaterThan(0);
+	expect(
+		verdictDataErrors([
+			withBullet({ text: "Conclusion — the other side wins strongly." }),
+		]).length,
+	).toBeGreaterThan(0);
+	expect(
+		verdictDataErrors([
+			withBullet({
+				text: "Weight favors us. Evidence quality/independence: x. Prior sensitivity: high.",
+			}),
+		]).length,
+	).toBeGreaterThan(0);
 	// Start-here path resolves against real units, in order.
 	for (const step of START_HERE) {
 		expect(

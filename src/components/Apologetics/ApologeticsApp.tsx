@@ -38,7 +38,6 @@ import {
   objectionIndex,
   objectionSettings,
   START_HERE,
-  UNIT_VERDICT_HEADING,
   entryReadingMinutes,
 } from '@/lib/apologetics/platform'
 import { APOLOGETICS_GLOSSARY, GLOSSARY_BY_TERM } from '@/lib/apologetics/glossary'
@@ -613,9 +612,7 @@ export function ApologeticsUnitPage({
         >
           <h2>{section.title}</h2>
           <ul className="apologetics-bullets">
-            {section.bullets
-              .filter((bullet) => bullet.heading !== UNIT_VERDICT_HEADING)
-              .map((bullet, i) => (
+            {section.bullets.map((bullet, i) => (
               <li key={`${section.id}-${i}`}>
                 {bullet.heading ? (
                   <p className="apologetics-bullet-heading">

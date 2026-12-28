@@ -245,18 +245,3 @@ export function apologeticsCardPool(
   return units.flatMap((unit) => unit.cards)
 }
 
-/* ------------------ Retired verdict bullet ------------------ */
-
-/**
- * Heading of the AI weight-stamped verdict bullet each unit
- * landed in honest limits before the human-first rebuild
- * (Dec 28, 2026). The bullet stays in the data as provenance
- * (coverage claims map to it), but it is never rendered: the
- * entry layer's plain "Where this lands" replaces it, because
- * a weight stamp from one AI model — training priors included,
- * unmeasured — does not serve a lay reader. The summary map at
- * /apologetics/overall-verdict likewise carries no aggregate
- * score. Do not re-render this bullet.
- */
-export const UNIT_VERDICT_HEADING =
-  'Verdict — which side is more likely right'

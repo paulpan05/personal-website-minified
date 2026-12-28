@@ -57,9 +57,10 @@ with a narrated slide lecture per unit (below).
   page. Retiring weight-stamped AI verdicts was the owner's
   purpose decision (scores do not serve lay readers; one model's
   priors are unmeasured), not an outcome decision — hard ground
-  stays hard on the map. The per-unit verdict bullet remains in
-  data as provenance (coverage maps to it) and is never rendered
-  (`UNIT_VERDICT_HEADING` filter in `ApologeticsApp.tsx`).
+  stays hard on the map. The per-unit verdict bullets were
+  removed from the data entirely Dec 28, 2026 (owner cleanup;
+  gate `verdictDataErrors` in `readability.ts` keeps verdict
+  data from returning hidden).
 - **Flashcards** (`/apologetics/<unit>/cards`), **quiz**
   (`/apologetics/<unit>/quiz`), **practice**
   (`/apologetics/<unit>/practice[/<promptId>]`): coverage-derived
@@ -223,8 +224,8 @@ one author's survey (Habermas on the empty tomb) is contested,
 not majority. Biblical statements are settled only as textual
 facts; historicity is graded on scholarship.
 
-Resurrection unit classification (74 bullets incl. the Dec 25, 2026
-verdict bullet, contested, audited against the
+Resurrection unit classification (73 bullets; the Dec 25, 2026
+verdict bullet was removed Dec 28, 2026; audited against the
 content checklist + independent review Dec 25, 2026; counts
 derived in UI, recorded here as the audit trail):
 
@@ -236,7 +237,7 @@ derived in UI, recorded here as the audit trail):
   archaeology/opponent archive), C68 (scholars do disagree).
 - majority (14): C10, C12, C15+C16, C17, C21, C22, C23+C53, C38,
   C44, C45, C54, C61, C65, C69.
-- contested (34, incl. the verdict bullet): C02, C03, C11, C19, C24+C25, C26, C27, C28,
+- contested (33): C02, C03, C11, C19, C24+C25, C26, C27, C28,
   C30, C31, C32, C33, C35, C36, C37, C40, C41, C42, C43, C46,
   C47, C48, C49, C50, C51, C52, C55, C57, C59, C60, C62, C64,
   C67. (C32 women-witnesses argument and C57 resurrection
@@ -284,7 +285,7 @@ over the full text of each slide's items (the unit reading
 segmented by slide, plus connections/objections/sources text),
 Muse TTS voice `avocado_v2:chip` like Study lectures, zero
 marginal cost, paced at jobs<=2 with retry/backoff. Every unit
-includes its verdict bullet in slides and narration. Claim-id
+includes its (since removed from data) verdict bullet in slides and narration. Claim-id
 cross-references in narration/slide text render grammatically
 via `renderClaimReferences` (`lecture.ts`, Dec 27, 2026):
 parenthetical/attributive/appositive refs delete as before,
