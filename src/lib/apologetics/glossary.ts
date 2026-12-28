@@ -455,6 +455,285 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     term: 'universalism',
     definition: 'The belief that in the end every person will be saved.',
   },
+  {
+    term: "appearance",
+    definition: "An experience disciples took as seeing the risen Jesus.",
+  },
+  {
+    term: "aseity",
+    aliases: ["self-existence"],
+    definition: "God exists from himself, needing no outside support.",
+  },
+  {
+    term: "brute fact",
+    definition: "Something that simply is so, with no explanation of why.",
+  },
+  {
+    term: "celestial",
+    definition: "Heavenly, belonging to the realm above earth.",
+  },
+  {
+    term: "consciousness",
+    definition: "Felt experience; what things are like from inside.",
+  },
+  {
+    term: "consensus",
+    definition: "Broad agreement among specialists in a field.",
+  },
+  {
+    term: "constants",
+    aliases: ["physical constants"],
+    definition: "Fixed numbers in physics, like the strength of gravity.",
+  },
+  {
+    term: "constructivism",
+    definition: "Building moral truth from rational agreement or human practice.",
+  },
+  {
+    term: "contingent",
+    aliases: ["contingency"],
+    definition: "Able to not exist; depending on conditions beyond itself.",
+  },
+  {
+    term: "dualism",
+    definition: "The view that mind and body are distinct kinds of thing.",
+  },
+  {
+    term: "Ebionites",
+    definition: "Jewish Christians who kept Torah customs for centuries.",
+  },
+  {
+    term: "Euthyphro dilemma",
+    definition: "Is an act good because God commands it, or commanded because it is good?",
+  },
+  {
+    term: "exaltation",
+    definition: "Being raised to a high status, here after resurrection.",
+  },
+  {
+    term: "eyewitness",
+    definition: "Someone who personally saw the events described.",
+  },
+  {
+    term: "Gentile",
+    definition: "A non-Jewish person.",
+  },
+  {
+    term: "grounding",
+    aliases: ["ground"],
+    definition: "What makes something real or true at the deepest level.",
+  },
+  {
+    term: "hallucination",
+    definition: "Seeing or sensing someone who is not present.",
+  },
+  {
+    term: "hard problem",
+    definition: "Why brain activity is accompanied by felt experience at all.",
+  },
+  {
+    term: "historicize",
+    definition: "To turn a mythic figure into a person in history.",
+  },
+  {
+    term: "immutability",
+    aliases: ["unchanging"],
+    definition: "God does not change in nature or faithfulness.",
+  },
+  {
+    term: "impassibility",
+    aliases: ["unaffected"],
+    definition: "God is not involuntarily affected or overwhelmed by the world.",
+  },
+  {
+    term: "interpolation",
+    aliases: ["later addition"],
+    definition: "Words added to an older text by a later copyist.",
+  },
+  {
+    term: "Joy",
+    aliases: ["longing"],
+    definition: "Lewis's name for piercing longing no earthly good satisfies.",
+  },
+  {
+    term: "Kalam",
+    definition: "The argument from a beginning of the universe to a cause of that beginning.",
+  },
+  {
+    term: "kenotic",
+    definition: "Speaking of the Son voluntarily limiting exercise of divine powers.",
+  },
+  {
+    term: "Lord's day",
+    definition: "The early Christian name for Sunday assembly day.",
+  },
+  {
+    term: "maximal greatness",
+    definition: "Perfect power, knowledge, and goodness in every possible world.",
+  },
+  {
+    term: "modalism",
+    aliases: ["three masks"],
+    definition: "The rejected view that Father, Son, and Spirit are mere modes or masks.",
+  },
+  {
+    term: "monotheism",
+    definition: "Belief that there is one God.",
+  },
+  {
+    term: "moral realism",
+    aliases: ["realist"],
+    definition: "The view that moral truths are real, not mere preferences.",
+  },
+  {
+    term: "multiverse",
+    aliases: ["many universes"],
+    definition: "The idea that countless universes exist with differing physics.",
+  },
+  {
+    term: "mythicism",
+    definition: "The view that Jesus began as a myth, not a man.",
+  },
+  {
+    term: "nature",
+    definition: "A what, the kind of being something is, divine or human.",
+  },
+  {
+    term: "necessary being",
+    aliases: ["necessary ground"],
+    definition: "A being that cannot fail to exist and needs no outside support.",
+  },
+  {
+    term: "nihilism",
+    definition: "The view that life has no meaning or value at all.",
+  },
+  {
+    term: "objective attractiveness",
+    definition: "Wolf's term for worth that does not depend only on feeling.",
+  },
+  {
+    term: "obligation",
+    definition: "A real must, not merely a strong preference or feeling.",
+  },
+  {
+    term: "observer selection",
+    definition: "We could only find ourselves where observers are possible.",
+  },
+  {
+    term: "omnipotence",
+    aliases: ["all-powerful"],
+    definition: "Maximal power over all logically possible acts.",
+  },
+  {
+    term: "omniscience",
+    aliases: ["all-knowing"],
+    definition: "Knowing all truths, with future free acts disputed.",
+  },
+  {
+    term: "ontological",
+    definition: "About being itself; here, arguing from God's idea to God's existence.",
+  },
+  {
+    term: "oral tradition",
+    definition: "Stories and sayings passed on by speaking before writing.",
+  },
+  {
+    term: "panpsychism",
+    definition: "The view that experience runs through nature at a basic level.",
+  },
+  {
+    term: "parallel",
+    definition: "A similar story in another religion, claimed as a source.",
+  },
+  {
+    term: "parody",
+    definition: "A parallel argument meant to show the original proves too much.",
+  },
+  {
+    term: "passion account",
+    definition: "The story of Jesus' arrest, trial, and crucifixion.",
+  },
+  {
+    term: "person",
+    definition: "A who, a centre of awareness and relation, in this doctrine.",
+  },
+  {
+    term: "physicalism",
+    aliases: ["materialism"],
+    definition: "The view that reality is fundamentally physical or material.",
+  },
+  {
+    term: "polemic",
+    definition: "Writing that argues fiercely against an opposing view.",
+  },
+  {
+    term: "possible world",
+    definition: "A complete way things could be, used to test necessity and possibility.",
+  },
+  {
+    term: "predicate",
+    definition: "A property said of something, like redness or heaviness.",
+  },
+  {
+    term: "preexistence",
+    definition: "Existing before birth, here before creation itself.",
+  },
+  {
+    term: "primary source",
+    definition: "A text written by someone close to the events it describes.",
+  },
+  {
+    term: "Q",
+    definition: "A proposed lost sayings source used by Matthew and Luke.",
+  },
+  {
+    term: "Sabbath",
+    definition: "The seventh day of rest commanded in Jewish Torah.",
+  },
+  {
+    term: "signpost",
+    definition: "Something pointing beyond itself, without proving what it points to.",
+  },
+  {
+    term: "simplicity",
+    aliases: ["divine simplicity"],
+    definition: "God has no parts and is identical with his attributes.",
+  },
+  {
+    term: "superstition",
+    definition: "The Roman label for a religion they thought excessive and foreign.",
+  },
+  {
+    term: "synoptic Gospels",
+    definition: "Matthew, Mark, and Luke, which share much wording and order.",
+  },
+  {
+    term: "Synoptics",
+    definition: "Matthew, Mark, and Luke, the three similar Gospels.",
+  },
+  {
+    term: "teleological",
+    aliases: ["design argument"],
+    definition: "Reasoning from order or purpose in nature to a designer.",
+  },
+  {
+    term: "Thomistic",
+    aliases: ["Five Ways"],
+    definition: "Aquinas's approach, asking what sustains things in existence now.",
+  },
+  {
+    term: "trilemma",
+    definition: "Lewis's three options: liar, lunatic, or Lord.",
+  },
+  {
+    term: "tritheism",
+    aliases: ["three gods"],
+    definition: "The rejected view that there are three separate gods.",
+  },
+  {
+    term: "vision theory",
+    definition: "The view that appearances were inner experiences, not a body.",
+  },
 ]
 
 /** Lookup by lowercased term or alias. */
