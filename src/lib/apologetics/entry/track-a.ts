@@ -1,0 +1,130 @@
+import type { UnitEntry } from '@/lib/apologetics/types'
+
+export const TRACK_A_ENTRY: Record<string, UnitEntry> = {
+  'foundations-what-apologetics-is': {
+    invitation: 'A friend asks why you believe, and the room suddenly goes quiet. You do not need a debate trophy or a clever comeback, only a reason for your hope given gently and honestly.',
+    whyItMatters: 'This comes up at work, at family meals, and in late-night messages from old friends. If you bluff, you lose trust you may never win back, and if you stay silent, you may feel you hid what matters most. A calm, honest answer protects both the friendship and the faith you are trying to commend, especially when the question comes from someone you love.',
+    friendSays: '“Honestly, apologetics looks like Christians who enjoy arguing. The Bible talks about love, patience, and suffering, not scoring points. Faith is supposed to be trust, not the conclusion of a clever argument. And centuries of arguments have not convinced the philosophers either. If your reasons actually proved anything, competent people would agree by now. And if faith needs this much defending, maybe it is weaker than you admit. So why do this at all?”',
+    shortAnswer: 'The word apologetics means giving a defence. It does not mean saying sorry for being a Christian. It also does not mean winning debates or humiliating opponents. Peter tells believers to be ready to give a reason for their hope. He adds gentleness, respect, and a clear conscience (1 Peter 3:15–16). Peter wrote to people facing slander, not to debaters on a stage. Other texts add different pieces of the picture. Jude urges defence against false teachers inside the church. Paul reasoned in public at Athens, and the response was mixed (Acts 17). Some were mocking, some were curious, and some believed. Titus joins refuting opponents with kindness and patience. Colossians warns against being captured by deceptive teaching. It does not ban thinking or philosophy altogether. Christians still define the task differently from one another. Catholics teach that faith and reason belong together. Many Orthodox writers put worship and mystery before argument. Anabaptist writers stress a nonviolent life as the witness. Critics reply that Christian arguments do not compel agreement. That criticism hits inflated proof-talk hard. It does not remove the call to give a reason. So aim lower and truer. Some Christians distinguish knowing the faith is true from showing it to others. That distinction itself is disputed, so hold it lightly. Offer your reason, clear away a misunderstanding, and admit your limits.',
+    canSay: [
+      'Peter commands readiness, a reason, gentleness, and respect, even when believers face slander for their hope.',
+      'No single text prescribes one debate method, one argument order, or one approved technique for everyone.',
+      'A defence can clear obstacles and show coherence without being a proof that compels agreement.',
+    ],
+    shouldNotClaim: [
+      'Do not claim the Bible mandates your favourite method over every other Christian approach to conversation.',
+      'Do not claim your arguments force every honest, competent person who hears them to agree with you.',
+      'Do not treat Jude as aimed first at outsiders who are asking honest questions about the faith.',
+    ],
+    sixtySeconds: 'I am not here to win a debate or to apologise for being a Christian. Peter tells me to give a reason for my hope, gently, respectfully, and with a clear conscience. Ask me the hardest version of your question, and I will tell you honestly where my reasons run out, without bluffing or changing the subject.',
+    whereThisLands: 'Christians broadly agree that readiness, a reason, gentleness, and respect are commanded in the texts. They genuinely disagree about method, definition, and what counts as success in a conversation. Critics and defenders also disagree about whether Christian arguments compel any competent hearer. A text prescribing one method, and forbidding the others, would change that picture in a way everyone could check.',
+  },
+  'foundations-approaches-compared': {
+    invitation: 'Christians argue for the faith in genuinely different ways, and each way has its champions. You can learn every approach fairly, in its own strongest form, without caricaturing any of them.',
+    whyItMatters: 'A friend may notice Christians disagreeing about method and wonder whom to trust. A fellow Christian may call your approach disobedient rather than merely different from theirs. Knowing what the real disagreement is keeps you calm in both conversations and stops you defending a version nobody actually holds in real life.',
+    friendSays: '“You Christians cannot even agree how to argue. One starts with proofs for God, one starts with history, and one starts with the Bible itself. Each group claims the Bible backs its method. It looks like the method gets chosen to protect the conclusion. And none of you meets your own advertised standard of proof. Pick the method that actually wins, or admit none of them does. Why should I trust any of them?”',
+    shortAnswer: 'Your friend is right that the disagreement is real. Christians document it themselves, in books where each side answers the others. Nobody surrenders, and nobody should pretend otherwise. But the disagreement is narrower than it first looks. All these approaches use reasons and evidence. They differ over neutral ground and over the final test. Some start with arguments that God exists. Then they ask whether that God is the God of Jesus. Some start with history, above all the resurrection. Some start with Scripture as the final test itself. Some gather many lines of evidence together into one case. Others say belief in God can be reasonable without argument first. Catholic writers add that God’s existence can be shown by reason. Many Orthodox writers warn that argument alone can distort mystery. Real people blend these approaches all the time. Labels describe tendencies, not tribes with membership cards. No approach has won agreement as the one biblical method. Each also fails its boldest proof claim, critics argue. A failed proof is not the same as a false claim. Modest work remains: clearing obstacles and showing the faith fits together. Each approach also answers a slightly different question from the others. That is why ranking them once for all is harder than it sounds. So name your starting point out loud, and fit it to this person.',
+    canSay: [
+      'The method disagreement is real and documented, but it is narrower than it first looks.',
+      'The deep dispute is over neutral ground, human autonomy, and what counts as the final test.',
+      'Naming your starting point out loud, with your reasons, is itself a fairness practice.',
+    ],
+    shouldNotClaim: [
+      'Do not claim one approach is the agreed Christian method that every believer must use.',
+      'Do not claim disagreement among Christians means every approach is equally good or equally biblical.',
+      'Do not describe a rival approach in a weaker form that its own holders would reject.',
+    ],
+    sixtySeconds: 'You are right that Christians argue differently, and we disagree about neutral ground, not reasons. Here is my starting point with you, and here is why. Push back on it directly and tell me where it fails.',
+    whereThisLands: 'There is broad agreement that no approach commands consensus as the one biblical method. Christians genuinely disagree about neutrality, sin’s effect on thinking, and the final test. Critics dispute every bold proof claim made on behalf of any approach. A proof winning wide agreement across traditions would change that picture.',
+  },
+  'foundations-logic': {
+    invitation: 'A good argument needs more than confidence and a loud, certain voice. You can learn to check the steps of any argument, starting by checking your own arguments first.',
+    whyItMatters: 'Conversations stall when nobody knows where the disagreement actually sits between you. One person grants the steps but doubts a starting claim, while another accepts the claims but denies the conclusion follows. Naming that exact spot saves both the friendship and the argument from going in circles while both of you grow frustrated and stop listening.',
+    friendSays: '“Best explanation just means your favourite story wins. You pick the qualities that favour God, weight them your way, and declare victory. The true explanation might be one nobody has even thought of yet. Logic is a cold game anyway. Real people do not change their minds because of argument forms. Your criteria always seem to crown the conclusion you brought with you.”',
+    shortAnswer: 'Your friend has a real point, and you should grant it. “Best explanation” can become a licence to crown a favourite story. So the phrase needs discipline before it earns trust. First, separate two different questions. Do the steps actually follow from the starting claims? And are those starting claims true in the first place? An argument can pass the first test and fail the second. Then it proves nothing, however tidy it looks. Most historical and scientific reasoning is weaker than proof. It makes a conclusion probable, not certain. Best-explanation reasoning works well in bounded areas. Doctors diagnose illnesses and detectives weigh suspects. The options are limited, and feedback corrects mistakes. Big questions about God are different in kind. The true rival may be one nobody has thought of yet. The best story you considered may still be false. Qualities like simplicity and scope can also pull apart. Weighting them reflects your starting assumptions about the world. Two reasonable people can weigh the same evidence and still disagree. So pay the full price out loud. A view can also fit together beautifully and still be false. Fiction does that all the time, so fit alone never proves truth. New information can also defeat a conclusion that once looked strong. Expecting that possibility is honesty, not weakness in your reasoning. Name the rivals, name the qualities, and admit other weightings land elsewhere.',
+    canSay: [
+      'Steps that follow perfectly do not guarantee that the starting claims are actually true.',
+      'Best-explanation reasoning needs named rivals, named qualities, and honest weightings stated out loud.',
+      'Most historical and scientific reasoning makes a conclusion probable rather than certain.',
+    ],
+    shouldNotClaim: [
+      'Do not call a best explanation a proof that ends discussion for everyone listening.',
+      'Do not hide the weighting of qualities that produced your favoured conclusion in the end.',
+      'Do not use a starting claim that quietly assumes the very conclusion you want.',
+    ],
+    sixtySeconds: 'Can we slow down and name the starting claims together before we argue further? Your steps may follow perfectly well from the claims you started with. My question is whether this particular claim is true, because that is where we actually disagree with each other.',
+    whereThisLands: 'The basic definitions are broadly agreed by people who study reasoning carefully. Best-explanation reasoning has a good record in bounded areas with real feedback. Its strength for unique, unobservable, worldview-level claims is genuinely disputed. An agreed weighting shown to track truth reliably would change that picture for both sides.',
+  },
+  'foundations-fallacies': {
+    invitation: 'Bad reasoning misleads everyone, including sincere Christians with good intentions and strong convictions. You can learn to spot it without turning labels into weapons, starting with your own side and your own arguments.',
+    whyItMatters: 'Online talk rewards quick labels, cheap wins, and humiliating strangers in public. A friend on the receiving end feels ambushed rather than answered, and stops listening. Fair diagnosis keeps the person in view, not just the point, and protects your own thinking from the same traps in your own arguments too.',
+    friendSays: '“Fallacy-spotting is just label-slinging with fancy names. Every disagreement becomes a straw man. Every feeling becomes an appeal to emotion. You name a fallacy and act like you have answered me. You have not answered anything, and your own side does it constantly. It feels like a game for people who cannot answer substance. And the labels always seem to land on the other side.”',
+    shortAnswer: 'Your friend is describing a real abuse, so grant it first. Naming a fallacy is not the same as answering a person. A label is a diagnosis you still have to argue for. Show the pattern in their actual words. Show why it misleads in this particular case. Then ask the question that could repair it. The same move is sometimes perfectly fair. An expert opinion counts when the expert is qualified and in field. Character counts when a witness is asking for your trust. Emotion counts when it is data, not a substitute for evidence. Some patterns are clearer than others. Attacking a weaker view nobody holds is unfair. Hiding known evidence that hurts your case is dishonest. A loaded question smuggles in a claim you never granted. A handful of loud examples cannot carry a big general claim. Popularity and pressure are not evidence either. Remember the limit of every diagnosis. Bad support does not prove the claim itself false. The conclusion may still be true. Absence of evidence also depends on whether anyone actually searched. In a searched room it matters greatly; in an unsearched one it barely does. A slope argument also needs evidence for every link in the chain. Asserted inevitability without those links is rhetoric, whichever side asserts it. And begin at home, with Christian cherry-picking first.',
+    canSay: [
+      'A fallacy label is a diagnosis you must argue for, not a refutation by itself.',
+      'Expert opinion can count when the expert is qualified, in field, and aware of dissent.',
+      'Bad support for a claim does not prove that the claim itself is false.',
+    ],
+    shouldNotClaim: [
+      'Do not treat naming a fallacy as though you have answered the person.',
+      'Do not call every appeal to emotion, authority, or character a fallacy automatically.',
+      'Do not attack a weaker version of a view your friend does not hold.',
+    ],
+    sixtySeconds: 'I think those few loud examples are doing too much work in your argument. Neither of us has counted the quiet majority who never post anything online. Can we find better data together before either of us generalises from so little evidence?',
+    whereThisLands: 'The core patterns are broadly recognised across different maps of bad reasoning. Experts genuinely disagree about the map itself, its edges, and its theory. Whether a particular move misleads depends on context and on answers given. A pattern shown to mislead in every context would change that picture for everyone.',
+  },
+  'foundations-burden-of-proof': {
+    invitation: '“Prove it” sounds simple, fair, and final when a friend says it. It quietly hides two separate questions: prove it how, and whose job is it anyway in this conversation?',
+    whyItMatters: 'This demand opens many hard conversations about God, faith, and evidence. Accept too much and you end up bluffing under pressure, but refuse everything and you look evasive or afraid. Fair allocation of the burden lets you answer honestly and calmly without gamesmanship or shifting burdens onto your friend.',
+    friendSays: '“Prove God exists, or admit it is blind faith. You cannot disprove an invisible teapot floating in space either. That gives nobody a reason to believe in the teapot. Extraordinary claims need extraordinary evidence, and yours is as extraordinary as it gets. Every year without proof makes the claim look weaker, not stronger. The burden is entirely yours, not mine. I am not going to do your homework for you.”',
+    shortAnswer: 'Accept your share of the burden first, before anything else. Peter tells you to be ready with a reason for your hope. Then ask what “prove” means in this conversation. Proof can mean strict deduction from certain starting claims. It can mean historical probability, like a courtroom case. It can mean personal certainty that settles your own heart. Those are very different achievements, with different attainability. Whoever makes a claim owes support for that claim. “There is no God” is also a claim. “Only natural causes exist” is also a claim. Once both sides assert, the burden is shared between you. Stronger claims do need stronger evidence, fairly enough. But what counts as extraordinary depends on background beliefs. Catholics teach that God can be known with certainty by reason. Other Christians argue from many lines of evidence together. Some say belief can be reasonable without public proof. None of that makes belief immune to serious objections. Failing to convince one person does not prove a claim false. But a claim qualified forever starts to look empty. Courtroom language helps only as an analogy in these conversations. There is no judge, no deadline, and the jury is your friend. Once you have made a first case, the burden shifts fairly. Your friend then owes a reply to a named premise. Say what would count against your view.',
+    canSay: [
+      'Christians accept a real burden to give a reason when someone asks about their hope.',
+      'The burden of proof attaches to claims people make, not to labels they wear.',
+      'Proof has several different senses, so name the one you actually mean.',
+    ],
+    shouldNotClaim: [
+      'Do not demand disproof from your friend instead of giving your own reasons first.',
+      'Do not present historical probability as though it were strict deduction from certain claims.',
+      'Do not treat your private certainty as though it were public proof for others.',
+    ],
+    sixtySeconds: 'I accept a burden to give you a real reason, not just a slogan. Help me aim it well before we start arguing past each other. What would count as proof for you, and what standard are you applying to your own claim about God?',
+    whereThisLands: 'Burden-sharing after a first case is broadly accepted in the study of dialogue. Whether unbelief is the default starting point is genuinely disputed among philosophers. Christians also disagree among themselves about what proof can mean. A proof from claims firmer than its conclusion would change that picture completely.',
+  },
+  'foundations-ethics-tone': {
+    invitation: 'How you answer is part of the answer you give to a person. Gentleness is not softness or fear of offence, but precision and honesty without humiliation of the other person.',
+    whyItMatters: 'A friend may carry real hurt from Christians, not just intellectual questions about doctrine. Contempt closes ears fast and confirms their worst expectations about believers. Fair, honest speech can keep a door open for years, and your conduct affects whether anyone trusts your testimony about Jesus at all.',
+    friendSays: '“This gentleness talk is just tone-policing. Jesus called religious leaders vipers and hypocrites to their faces. Paul cursed people who distorted the gospel. Truth offends people, and sometimes it should. Requiring gentleness silences conviction while everyone else mocks freely and wins. Nice words will not protect anyone from a false teacher. Your gentleness looks like fear of saying what you believe.”',
+    shortAnswer: 'Sharp words really are in the Bible, so do not deny it. Matthew 23 aims woes at corrupt religious leaders. Paul confronts teaching that distorts the gospel itself. But look carefully at the targets of those texts. They address insider power and predatory false teaching. They do not describe an ordinary questioner at your table. The default commands point in another direction. Peter binds defence to gentleness, respect, and a clear conscience. Paul joins truth with love, and gracious speech toward outsiders. Opponents are corrected gently, with patience and hope. Christians across traditions converge on this default. Catholic, Orthodox, Anabaptist, Pentecostal, and evangelical writers differ elsewhere. They still commend a gentle, fair, hospitable manner. Fairness means stating the other view accurately and recognisably. Honesty means admitting your limits and the counter-evidence you know. Persuasion leaves a person free to inspect and decline. Manipulation bypasses that freedom for the sake of a result. A narrow exception remains for public, predatory teaching. Misjudging a weak person as a predator is the chief risk. Listening comes before answering, so ask what kind of objection this is. Hurt, moral anger, and weak evidence need different responses from you. Your own consistency also affects whether people trust your testimony. Scandal gives people reason to distrust, even though it disproves nothing. Success is not a scoreboard of conversions.',
+    canSay: [
+      'Gentleness governs your manner of answering, not whether the truth itself offends someone.',
+      'The sharp rebuke texts chiefly target corrupt, predatory teaching inside the community.',
+      'Fair representation of opponents is a Christian duty, not merely good manners.',
+    ],
+    shouldNotClaim: [
+      'Do not use Matthew 23 as your script for talking with an honest questioner.',
+      'Do not hide counter-evidence you know about in order to protect your case.',
+      'Do not treat conversion numbers as the only measure of faithful success.',
+    ],
+    sixtySeconds: 'Christians have handled this badly before, and I will not defend that behaviour. Here is the claim stated fairly, here is my reason, and here is where it runs out. You are free to reject it, and I will not chase or shame you for that decision.',
+    whereThisLands: 'The gentle default rests on many texts and wide agreement across Christian traditions. The exact scope of the sharp exception is genuinely disputed among Christians. Nobody can guarantee a gentle, honest answer will be received well. Evidence that contempt persuades more durably would change the practical picture for everyone involved.',
+  },
+  'foundations-worldview-presuppositions': {
+    invitation: 'Everyone argues from somewhere, including you and the friend across from you. You can learn to surface starting points fairly, beginning with your own presuppositions before anyone else’s get examined at all.',
+    whyItMatters: 'Conversations stall when starting points stay hidden from both sides of the table. Each person calls the other biased and feels unheard, so nothing moves. Naming assumptions turns a shouting match into an actual comparison and shows you are not smuggling anything into the conversation without your friend noticing it.',
+    friendSays: '“Everyone has a worldview, so it is true for you and true for me. Your presuppositions filter the evidence one way. Mine filter it another way. There is no neutral ground anywhere to stand on. Your tests for comparing worldviews are just your worldview wearing a lab coat. Comparison is just tribal storytelling with better manners. Nobody escapes their own starting point, including you.”',
+    shortAnswer: 'Part of that is true, and granting it builds trust. Everyone has background beliefs they rarely examine. Those beliefs shape what counts as evidence and what seems plausible. That weaker claim is widely shared across schools of thought. A stronger claim is disputed, including among Christians themselves. It says there are no neutral facts at all. Every fact arrives already interpreted by a final commitment. Granting background beliefs does not concede that stronger claim. There is no complete view from nowhere, either. Standards themselves can smuggle in one side’s assumptions. Yet real comparison still happens every day. People share basic logic, arithmetic, and ordinary perception. Assumptions get revised piece by piece, not all at once. A tradition can even recognise its own failures honestly. A rival may explain those failures better than it can. Describe each worldview through its insiders first. Naturalists, Muslims, Hindus, and Buddhists should state their own commitments. Then compare on tests both sides can inspect. Does it fit together, cover the data, and can it be lived? Distinguish a worldview’s official claims from how its followers actually live. Mixing those two together creates unfair caricatures of everyone involved. Internal critique alone never establishes your own view as true. Pair it with a positive case, or state its limited goal. Livability can favour a comforting falsehood, so weight tests openly.',
+    canSay: [
+      'Everyone has background beliefs and presuppositions that quietly shape how they reason.',
+      'Having no fully neutral standpoint does not end rational comparison between worldviews.',
+      'Insiders should describe their own worldview before outsiders start grading it.',
+    ],
+    shouldNotClaim: [
+      'Do not claim background beliefs make every worldview equally true for its holders.',
+      'Do not diagnose a person’s presuppositions instead of answering their actual argument.',
+      'Do not treat refuting one rival worldview as proving Christianity true by itself.',
+    ],
+    sixtySeconds: 'We both argue from starting points, so let us surface both of them honestly. Then we can compare how each view fits together, covers the data, and can actually be lived. I will state my own weightings openly, and you are welcome to challenge them openly.',
+    whereThisLands: 'That presuppositions shape how evidence is read is broadly agreed across schools. Whether any fully neutral standpoint exists is genuinely disputed among philosophers. So is the stronger claim that there are no neutral facts. Neutral tests accepted across traditions would change that picture for both sides of the argument.',
+  },
+}
