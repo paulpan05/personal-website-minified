@@ -144,7 +144,7 @@ export const GPU_EXERCISES_SERVER: ExerciseServer[] = [
     "tests": [
       {
         "stdin": "256 64 48 2048 32 65536 164 64\n",
-        "expectedStdout": "3 24 37.50 shared\n"
+        "expectedStdout": "3 24 37.50 scratchpad\n"
       },
       {
         "stdin": "256 255 0 2048 32 65536 164 64\n",
@@ -160,11 +160,11 @@ export const GPU_EXERCISES_SERVER: ExerciseServer[] = [
       },
       {
         "stdin": "256 0 0 2048 4 65536 164 64\n",
-        "expectedStdout": "4 32 50.00 blocks\n"
+        "expectedStdout": "4 32 50.00 workgroups\n"
       },
       {
-        "stdin": "100 32 10 2048 32 65536 164 48\n",
-        "expectedStdout": "16 64 133.33 shared\n"
+        "stdin": "100 32 10 2048 32 65536 164 64\n",
+        "expectedStdout": "16 64 100.00 scratchpad\n"
       },
       {
         "stdin": "2048 64 200 2048 32 65536 164 64\n",
@@ -172,12 +172,24 @@ export const GPU_EXERCISES_SERVER: ExerciseServer[] = [
       },
       {
         "stdin": "32 32 1 1536 16 32768 48 48\n",
-        "expectedStdout": "16 16 33.33 blocks\n"
+        "expectedStdout": "16 16 33.33 workgroups\n"
+      },
+      {
+        "stdin": "256 32 32 4096 32 65536 256 64\n",
+        "expectedStdout": "8 64 100.00 registers\n"
+      },
+      {
+        "stdin": "256 0 32 2048 32 65536 256 64\n",
+        "expectedStdout": "8 64 100.00 scratchpad\n"
+      },
+      {
+        "stdin": "256 0 0 2048 8 65536 164 64\n",
+        "expectedStdout": "8 64 100.00 threads\n"
       }
     ],
-    "referencePython": "import sys, math\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    if not data: return\n    tpb, rpt, spb, mt, mb, rsm, ssm, mwarp = data[:8]\n    INF = float(\"inf\")\n    by_threads = mt // tpb\n    by_regs = INF if rpt == 0 else rsm // (rpt * tpb)\n    by_shared = INF if spb == 0 else ssm // spb\n    limits = [(\"registers\", by_regs), (\"shared\", by_shared),\n              (\"threads\", by_threads), (\"blocks\", mb)]\n    blocks = min(v for _, v in limits)\n    limiter = next(name for name, v in limits if v == blocks)\n    warps = blocks * ((tpb + 31) // 32)\n    occ = warps / mwarp * 100\n    print(f\"{blocks} {warps} {occ:.2f} {limiter}\")\nmain()",
-    "referenceCpp": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    ios::sync_with_stdio(false); cin.tie(nullptr);\n    long long tpb, rpt, spb, mt, mb, rsm, ssm, mwarp;\n    if (!(cin >> tpb >> rpt >> spb >> mt >> mb >> rsm >> ssm >> mwarp)) return 0;\n    const long long INF = (1LL << 60);\n    long long byThreads = mt / tpb;\n    long long byRegs = (rpt == 0) ? INF : rsm / (rpt * tpb);\n    long long byShared = (spb == 0) ? INF : ssm / spb;\n    vector<pair<string, long long>> limits = {\n        {\"registers\", byRegs}, {\"shared\", byShared},\n        {\"threads\", byThreads}, {\"blocks\", mb}};\n    long long blocks = INF; string limiter;\n    for (auto& kv : limits) if (kv.second < blocks) { blocks = kv.second; limiter = kv.first; }\n    long long warps = blocks * ((tpb + 31) / 32);\n    double occ = (double)warps / (double)mwarp * 100;\n    cout << blocks << ' ' << warps << ' ' << fixed << setprecision(2) << occ << ' ' << limiter << \"\\n\";\n}",
-    "complexityNote": "O(1) limiter arithmetic; minimum of thread/register/shared/block caps."
+    "referencePython": "import sys, math\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    if not data: return\n    tpb, rpt, spb, mt, mb, rsm, ssm, mwarp = data[:8]\n    INF = float(\"inf\")\n    by_threads = mt // tpb\n    by_regs = INF if rpt == 0 else rsm // (rpt * tpb)\n    by_scratchpad = INF if spb == 0 else ssm // spb\n    limits = [(\"registers\", by_regs), (\"scratchpad\", by_scratchpad),\n              (\"threads\", by_threads), (\"workgroups\", mb)]\n    blocks = min(v for _, v in limits)\n    limiter = next(name for name, v in limits if v == blocks)\n    warps = blocks * ((tpb + 31) // 32)\n    occ = warps / mwarp * 100\n    print(f\"{blocks} {warps} {occ:.2f} {limiter}\")\nmain()",
+    "referenceCpp": "#include <bits/stdc++.h>\nusing namespace std;\nint main() {\n    ios::sync_with_stdio(false); cin.tie(nullptr);\n    long long tpb, rpt, spb, mt, mb, rsm, ssm, mwarp;\n    if (!(cin >> tpb >> rpt >> spb >> mt >> mb >> rsm >> ssm >> mwarp)) return 0;\n    const long long INF = (1LL << 60);\n    long long byThreads = mt / tpb;\n    long long byRegs = (rpt == 0) ? INF : rsm / (rpt * tpb);\n    long long byScratchpad = (spb == 0) ? INF : ssm / spb;\n    vector<pair<string, long long>> limits = {\n        {\"registers\", byRegs}, {\"scratchpad\", byScratchpad},\n        {\"threads\", byThreads}, {\"workgroups\", mb}};\n    long long blocks = INF; string limiter;\n    for (auto& kv : limits) if (kv.second < blocks) { blocks = kv.second; limiter = kv.first; }\n    long long warps = blocks * ((tpb + 31) / 32);\n    double occ = (double)warps / (double)mwarp * 100;\n    cout << blocks << ' ' << warps << ' ' << fixed << setprecision(2) << occ << ' ' << limiter << \"\\n\";\n}",
+    "complexityNote": "O(1) limiter arithmetic; minimum of thread/register/scratchpad/workgroup caps."
   },
   {
     "id": "gpu-ex-tiled-matmul-traffic",

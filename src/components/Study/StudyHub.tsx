@@ -20,6 +20,13 @@ import {
 } from '@/lib/study/sections'
 import { parsePracticeDraftKind } from '@/lib/study/draft-logic'
 import { HUB_SECTIONS } from '@/components/Study/hub-sections'
+import {
+  fetchVideoMetadata,
+  flattenLectureMap,
+  lectureCountsLine,
+  lectureTierCounts,
+  type VideoMetadata,
+} from '@/lib/study/lectures'
 
 type ErrorKind = 'auth' | 'server'
 
@@ -146,6 +153,19 @@ export default function StudyHub() {
   const [continueTarget, setContinueTarget] = useState<ContinueTarget | null>(
     null,
   )
+  const [videoMetadata, setVideoMetadata] = useState<VideoMetadata | null>(
+    null,
+  )
+
+  useEffect(() => {
+    let cancelled = false
+    void fetchVideoMetadata().then((metadata) => {
+      if (!cancelled) setVideoMetadata(metadata)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
@@ -223,6 +243,7 @@ export default function StudyHub() {
     title: string,
     blurb: string,
     result: SectionResult,
+    lectureLine: string | null = null,
   ) => {
     const { summary, error } = result
     const heldBack = summary ? summary.newCards - summary.newIncluded : 0
@@ -232,6 +253,7 @@ export default function StudyHub() {
           <Link href={href}>{title}</Link>
         </h2>
         <p>{blurb}</p>
+        {lectureLine && <p className="study-unit-meta">{lectureLine}</p>}
         {!loaded ? (
           <>
             <span className="sr-only" role="status">
@@ -298,6 +320,9 @@ export default function StudyHub() {
             section.label,
             section.blurb,
             results[section.id] ?? { summary: null, error: null },
+            lectureCountsLine(
+              lectureTierCounts(videoMetadata?.lectures[section.id]),
+            ),
           ),
         )}
         <article className="study-hub-card">
@@ -305,6 +330,17 @@ export default function StudyHub() {
             <Link href={GPU_PLATFORMS_DEF.route}>{GPU_PLATFORMS_DEF.label}</Link>
           </h2>
           <p>{GPU_PLATFORMS_DEF.blurb}</p>
+          {lectureCountsLine(
+            lectureTierCounts(flattenLectureMap(videoMetadata?.gpuPlatforms)),
+          ) && (
+            <p className="study-unit-meta">
+              {lectureCountsLine(
+                lectureTierCounts(
+                  flattenLectureMap(videoMetadata?.gpuPlatforms),
+                ),
+              )}
+            </p>
+          )}
           <p>
             <Link href={GPU_PLATFORMS_DEF.route} className="study-hub-open">
               Open {GPU_PLATFORMS_DEF.label} →
@@ -316,6 +352,15 @@ export default function StudyHub() {
             <Link href={LIBRARY_DEF.route}>{LIBRARY_DEF.label}</Link>
           </h2>
           <p>{LIBRARY_DEF.blurb}</p>
+          {lectureCountsLine(
+            lectureTierCounts(flattenLectureMap(videoMetadata?.library)),
+          ) && (
+            <p className="study-unit-meta">
+              {lectureCountsLine(
+                lectureTierCounts(flattenLectureMap(videoMetadata?.library)),
+              )}
+            </p>
+          )}
           <p>
             <Link href={LIBRARY_DEF.route} className="study-hub-open">
               Open {LIBRARY_DEF.label} →

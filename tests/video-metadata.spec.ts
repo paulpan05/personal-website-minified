@@ -3,6 +3,9 @@ import {
 	addSidecarToMetadata,
 	EMPTY_VIDEO_METADATA,
 	lecturesFor,
+	lectureCountsLine,
+	lectureTierCounts,
+	flattenLectureMap,
 	gpuPlatformLecturesFor,
 	libraryLecturesFor,
 	normalizeVideoMetadata,
@@ -60,6 +63,24 @@ const FIXTURE: VideoMetadata = {
 		},
 	},
 };
+
+test("hub lecture counts derive from metadata tiers", () => {
+	expect(lectureTierCounts(undefined)).toEqual({ entries: 0, short: 0, deep: 0 });
+	expect(lectureCountsLine(lectureTierCounts({}))).toBeNull();
+	const counts = lectureTierCounts({
+		a: { short: tier(100) },
+		b: { short: tier(100), deep: tier(200) },
+		c: { deep: tier(200) },
+		d: {},
+	});
+	expect(counts).toEqual({ entries: 3, short: 2, deep: 2 });
+	expect(lectureCountsLine(counts)).toBe(
+		"Lecture videos uploaded: 2 short · 2 deep-dive",
+	);
+	expect(
+		lectureTierCounts(flattenLectureMap(FIXTURE.library)),
+	).toEqual({ entries: 1, short: 1, deep: 1 });
+});
 
 test("sidecar key parsing: identity from key, unknowns rejected", () => {
 	expect(parseMetadataKey("lectures/dsa/hash-tables/metadata.json")).toEqual({

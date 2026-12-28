@@ -1,5 +1,7 @@
 'use client'
 
+import { dedupeSources } from '@/lib/study/source-list'
+
 import { useState } from 'react'
 import Link from 'next/link'
 import StudySection, {
@@ -350,9 +352,9 @@ function Reference() {
       </p>
       <h3>Appendix sources</h3>
       <ul>
-        {[GPU_SOURCES.a100, GPU_SOURCES.h100, GPU_SOURCES.hopperTuning].map(
+        {dedupeSources([GPU_SOURCES.a100, GPU_SOURCES.h100, GPU_SOURCES.hopperTuning]).map(
           (source) => (
-            <li key={source.url}>
+            <li key={`${source.url}-${source.title}`}>
               <a href={source.url} target="_blank" rel="noreferrer">
                 {source.title}
               </a>{' '}

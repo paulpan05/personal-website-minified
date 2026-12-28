@@ -1,5 +1,7 @@
 'use client'
 
+import { dedupeSources } from '@/lib/study/source-list'
+
 import StudySection, {
   type SectionContext,
 } from '@/components/Study/StudySection'
@@ -344,14 +346,14 @@ function Reference() {
 
       <h3>Reference sources</h3>
       <ul>
-        {[
+        {dedupeSources([
           DISTRIBUTED_SOURCES.flp,
           DISTRIBUTED_SOURCES.dls,
           DISTRIBUTED_SOURCES.gilbertLynch,
           DISTRIBUTED_SOURCES.epaxosStar,
           DISTRIBUTED_SOURCES.elle,
-        ].map((source) => (
-          <li key={source.url}>
+        ]).map((source) => (
+          <li key={`${source.url}-${source.title}`}>
             <a href={source.url} target="_blank" rel="noreferrer">
               {source.title}
             </a>{' '}

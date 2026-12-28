@@ -1,5 +1,7 @@
 'use client'
 
+import { dedupeSources } from '@/lib/study/source-list'
+
 import { useState } from 'react'
 import StudySection, {
   type SectionContext,
@@ -56,10 +58,11 @@ export default function ReliabilitySection() {
             FinOps Foundation Framework, AWS Well-Architected
             pillars — are labeled and paired, never sole support.
             Accelerate is survey research; its method limits are
-            stated wherever its findings are used. Lectures arrive
-            as a separate batch with mixed tiers (quantitative units
-            short + deep-dive, process units short); units without
-            one show the explicit empty state.
+            stated wherever its findings are used. Lecture videos
+            accompany units where uploaded; each unit&apos;s Learn
+            view shows the tiers available for that unit, and units
+            without an uploaded lecture show the explicit empty
+            state.
           </p>
         </>
       }
@@ -272,7 +275,7 @@ function Reference() {
         stated method limits, not causal proof.
       </p>
       <ul>
-        {sources.map((source) => (
+        {dedupeSources(sources).map((source) => (
           <li key={`${source.url}-${source.title}`}>
             <a href={source.url} target="_blank" rel="noreferrer">
               {source.title}

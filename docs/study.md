@@ -27,7 +27,9 @@ only needed to save/sync progress:
   from vetted practitioner books (experience reports, not controlled
   evidence; provenance caveat in-module) and official docs. Same
   plans/cards/quiz machinery, rubric-judged artifact practice with
-  per-prompt answer sections, short lectures only. Full module L1–L10; content in
+  per-prompt answer sections. Lecture tiers are metadata-derived
+  (see "Lecture hosting"); copy never states tier availability.
+  Full module L1–L10; content in
   `src/lib/study/leadership/`.
 - **AI Engineering** (`/ai-engineering`): ML systems from vetted
   papers (Vaswani, Hoffmann, Megatron/GPipe/Narayanan, ZeRO/FSDP,
@@ -42,8 +44,9 @@ only needed to save/sync progress:
   Honesty labels: checkpointing practice, production RAG, and
   agent failure taxonomy are labeled synthesis. Reference tab:
   sizing calculators and a dated fast-staling register.
-  Content in `src/lib/study/ai-engineering/`. Lectures are a
-  separate batch (units render the explicit empty state until then).
+  Content in `src/lib/study/ai-engineering/`. Lecture tiers are
+  metadata-derived (see "Lecture hosting"); units without an
+  uploaded lecture render the explicit empty state.
 - **GPU Systems** (`/gpu`): vendor-neutral GPU concepts — PMPP 4th
   ed., Roofline and FlashAttention papers, Narayanan et al.
   (SC 2021). No vendor API as core; vendor names appear only as
@@ -74,8 +77,9 @@ only needed to save/sync progress:
   synthesis; vendor docs labeled). Reference tab:
   platform-decision matrix, image-sizing calculator, and a
   dated store-policy/privacy appendix (as of Dec 25, 2026).
-  Content in `src/lib/study/mobile/`. Lectures are a separate
-  batch (units render the explicit empty state until then).
+  Content in `src/lib/study/mobile/`. Lecture tiers are
+  metadata-derived (see "Lecture hosting"); units without an
+  uploaded lecture render the explicit empty state.
 - **Reliability & Cost** (`/reliability`): production reliability /
   cost engineering, beginner-intermediate entry (R1 assumes only
   having run or used a production service; R3/R4/R8 assume
@@ -90,9 +94,9 @@ only needed to save/sync progress:
   (Observability Engineering, FinOps Framework, AWS
   Well-Architected pillars) are labeled and paired with
   vendor-neutral sources. Content in `src/lib/study/reliability/`.
-  Lectures are a separate batch, mixed tiers per roadmap
-  (quantitative units short+deep, process units short); units
-  render the explicit empty state until then.
+  Lecture tiers are metadata-derived (see "Lecture hosting");
+  units without an uploaded lecture render the explicit empty
+  state.
 - **Distributed Deep** (`/distributed-deep`): advanced distributed
   systems deep-dive, optional/last; assumes System Design complete
   and does not re-teach CAP slogans, quorum basics, Raft, Dynamo
@@ -109,8 +113,9 @@ only needed to save/sync progress:
   methodology vs Jepsen reports as case material, Kreps et al.
   2011 predates modern Kafka (labeled). Reference tab: model/
   assumption table + caveats register. Content in
-  `src/lib/study/distributed-deep/`. Lectures are a separate batch;
-  units render the explicit empty state until then.
+  `src/lib/study/distributed-deep/`. Lecture tiers are
+  metadata-derived (see "Lecture hosting"); units without an
+  uploaded lecture render the explicit empty state.
 - **GPU Platforms** (`/gpu/platforms`): the Language Library shape
   for GPU APIs — topic families (device/queue setup, kernel
   launch/dispatch, memory, synchronization, workgroup memory,
