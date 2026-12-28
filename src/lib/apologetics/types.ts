@@ -137,6 +137,38 @@ export interface ObjectionEntry {
   sectionId: ArgumentSectionId
 }
 
+/**
+ * Plain-English entry layer (human-first rebuild, Dec 28 2026).
+ * Written for a lay Christian on a phone with no academic
+ * background: why it matters, the objection in ordinary speech,
+ * a short answer they can repeat, what they can say and should
+ * not claim, a 60-second spoken version, and where it lands in
+ * plain prose (no AI weight-stamped verdict). Every claim is
+ * derived from the unit's cited study-layer bullets, how-to-say
+ * and honest-limits material; hedges are preserved and nothing
+ * here may contradict the study layer below it. Enforced by the
+ * readability gate in readability.ts (word/sentence budgets,
+ * glossary terms, no process narration, no verdict stamps).
+ */
+export interface UnitEntry {
+  /** One or two plain sentences inviting the reader in (home). */
+  invitation: string
+  /** Two or three sentences: where this comes up, what's at stake. */
+  whyItMatters: string
+  /** The objection at full strength, in ordinary speech. */
+  friendSays: string
+  /** 150–250 words a layperson can repeat, honestly hedged. */
+  shortAnswer: string
+  /** Short list of things the reader can confidently say. */
+  canSay: string[]
+  /** Short list of claims the reader should not make. */
+  shouldNotClaim: string[]
+  /** Three sentences for an actual conversation. */
+  sixtySeconds: string
+  /** Plain-prose conclusion; replaces the weight-stamped verdict. */
+  whereThisLands: string
+}
+
 export interface ApologeticsUnit {
   id: string
   trackId: ApologeticsTrackId
@@ -144,6 +176,13 @@ export interface ApologeticsUnit {
   /** The question the unit trains the student to answer. */
   question: string
   summary: string
+  /**
+   * Entry layer, attached at assembly from
+   * src/lib/apologetics/entry/. Optional in the type only so
+   * track data files stay unchanged; the readability gate
+   * requires every assembled unit to carry one.
+   */
+  entry?: UnitEntry
   sections: ArgumentSection[]
   cards: ApologeticsCard[]
   quiz: ApologeticsQuizQuestion[]

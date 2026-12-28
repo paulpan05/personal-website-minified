@@ -37,17 +37,13 @@ import {
   filterObjections,
   objectionIndex,
   objectionSettings,
-  citedBibliographyIds,
-  overallVerdictInputStats,
-  overallVerdictSourceIndex,
-  unitVerdictIndex,
+  START_HERE,
+  UNIT_VERDICT_HEADING,
+  entryReadingMinutes,
 } from '@/lib/apologetics/platform'
-import { SOURCE_BY_ID } from '@/lib/study/sources'
-import {
-  OVERALL_VERDICT_DATE,
-  OVERALL_VERDICT_SECTIONS,
-  type OverallVerdictBlock,
-} from '@/lib/apologetics/overall-verdict'
+import { APOLOGETICS_GLOSSARY, GLOSSARY_BY_TERM } from '@/lib/apologetics/glossary'
+import { entryText, glossaryTermsUsed, wordCount } from '@/lib/apologetics/readability'
+import { SUMMARY_MAP_SECTIONS } from '@/lib/apologetics/summary-map'
 import {
   buildCardQueue,
   DEFAULT_NEW_CARDS_PER_DAY,
@@ -57,6 +53,7 @@ import {
 } from '@/lib/study/polish-logic'
 import {
   CLAIM_STATUS_LEGEND,
+  CLAIM_STATUS_PLAIN,
   claimStatusCounts,
 } from '@/lib/apologetics/claim-status'
 
@@ -216,9 +213,11 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
     (u) => unitStatus(ctx, u) === 'completed',
   ).length
   const objections = objectionIndex(APOLOGETICS_UNITS)
-  // Due count derived from saved rows + the daily new-card cap;
-  // null until progress loads so no count is fabricated.
   const review = ctx ? reviewQueue(ctx, now) : null
+  const startHere = START_HERE.map((step) => ({
+    ...step,
+    unit: APOLOGETICS_UNITS.find((u) => u.id === step.unitId),
+  })).filter((step) => step.unit)
 
   return (
     <main className="apologetics-page">
@@ -227,41 +226,67 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
         <h1>Apologetics</h1>
         <p>
           Training to give a reason for the hope, with gentleness and
-          respect (1 Peter 3:15). Each unit steelmans the objection,
-          makes the biblical case, weighs the evidence, states honest
-          limits, and trains how to say it to a person. Browse freely —
-          sign in only to save and sync progress.
-        </p>
-        <p className="apologetics-meta" role="status">
-          {APOLOGETICS_UNITS.length}{' '}
-          {APOLOGETICS_UNITS.length === 1 ? 'unit' : 'units'} · {totalCards}{' '}
-          flashcards · {totalQuiz} quiz questions · {totalPrompts} practice
-          prompts · {done}/{APOLOGETICS_UNITS.length} units completed
-        </p>
-        <p className="apologetics-actions">
-          <Link href={OVERALL_VERDICT_HREF} className="apologetics-button">
-            Overall summary and verdict
-          </Link>
-          <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
-            Objection finder ({objections.length})
-          </Link>
-          <Link href={REVIEW_HREF} className="apologetics-button">
-            {review
-              ? `Review due (${review.queue.dueReviews} due · ${review.queue.newIncluded} new today)`
-              : 'Review due'}
-          </Link>
+          respect (1 Peter 3:15). Each topic starts in plain words: the
+          question, what a friend might say, a short answer you can
+          repeat, and what not to claim. The evidence, sources, and
+          honest limits sit underneath for when you want to go deeper.
+          Browse freely — sign in only to save and sync progress.
         </p>
         <SyncNotice error={error} />
       </header>
       <LocalMergePrompt />
 
-      <section id="units" aria-label="Units by track">
-        <h2 className="apologetics-section-title">Curriculum tracks</h2>
+      <section aria-label="Start here">
+        <h2 className="apologetics-section-title">Start here</h2>
+        <p>
+          New to this? Work through these in order, about one a week.
+          Each short version takes a few minutes. Go deeper only as far
+          as you want.
+        </p>
+        <ol className="apologetics-start-here">
+          {startHere.map((step, i) => (
+            <li key={step.unitId} className="apologetics-card">
+              <p className="apologetics-meta">Step {i + 1}</p>
+              <h3>
+                <Link href={unitHref(step.unit!)}>{step.unit!.title}</Link>
+              </h3>
+              <p>{step.note}</p>
+              <p className="apologetics-meta">
+                {step.unit!.entry
+                  ? `About ${entryReadingMinutes(wordCount(entryText(step.unit!.entry)))} minutes for the short version`
+                  : 'Short version first, evidence underneath'}{' '}
+                · {unitStatus(ctx, step.unit!)}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-label="I have a conversation coming" className="apologetics-card">
+        <h2>I have a conversation coming</h2>
+        <p>
+          Search by what your friend actually says — “Didn’t the church
+          invent the Bible?”, “How can God allow suffering?” — and get a
+          first answer in three sentences, then the topic behind it.
+        </p>
+        <p className="apologetics-actions">
+          <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
+            Find what they say ({objections.length} objections)
+          </Link>
+          <Link href={REVIEW_HREF} className="apologetics-button apologetics-button-ghost">
+            {review
+              ? `Keep it fresh (${review.queue.dueReviews} cards to review)`
+              : 'Keep it fresh'}
+          </Link>
+        </p>
+      </section>
+
+      <section id="units" aria-label="Topics by track">
+        <h2 className="apologetics-section-title">Browse by topic</h2>
         {APOLOGETICS_TRACKS.map((track) => {
           const units = APOLOGETICS_UNITS.filter((u) => u.trackId === track.id)
           return (
             <article key={track.id} className="apologetics-card">
-              <p className="apologetics-meta">Track {track.id}</p>
               <h3>{track.title}</h3>
               <p>{track.summary}</p>
               {units.length > 0 ? (
@@ -271,33 +296,20 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
                       <Link href={unitHref(unit)}>{unit.title}</Link>
                     </h4>
                     <p>{unit.summary}</p>
-                    <p className="apologetics-meta">
-                      {unit.cards.length} flashcards · {unit.quiz.length}{' '}
-                      quiz questions · {unit.prompts.length} practice prompts
-                      · {unitStatus(ctx, unit)}
-                    </p>
                     <p className="apologetics-actions">
                       <Link href={unitHref(unit)} className="apologetics-button">
-                        Read unit
-                      </Link>
-                      <Link
-                        href={`${unitHref(unit)}/cards`}
-                        className="apologetics-button apologetics-button-ghost"
-                      >
-                        Flashcards
-                      </Link>
-                      <Link
-                        href={`${unitHref(unit)}/quiz`}
-                        className="apologetics-button apologetics-button-ghost"
-                      >
-                        Quiz
+                        Read the short version
                       </Link>
                       <Link
                         href={`${unitHref(unit)}/practice`}
                         className="apologetics-button apologetics-button-ghost"
                       >
-                        Practice
+                        Practise saying it
                       </Link>
+                    </p>
+                    <p className="apologetics-meta">
+                      {unitStatus(ctx, unit)} · flashcards, questions, and
+                      practice are at the end of each topic
                     </p>
                   </div>
                 ))
@@ -310,11 +322,45 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
           )
         })}
       </section>
+
+      <section aria-label="The whole picture" className="apologetics-card">
+        <h2>The whole picture</h2>
+        <p>
+          Where is the case strong, where is it genuinely contested, and
+          where do critics currently have the better of it? A plain map
+          of the whole curriculum, without a single headline score.
+        </p>
+        <p className="apologetics-actions">
+          <Link href={OVERALL_VERDICT_HREF} className="apologetics-button apologetics-button-ghost">
+            Where the case is strong, and where it is hard
+          </Link>
+        </p>
+      </section>
+
+      <section aria-label="Words we use" className="apologetics-card" id="glossary">
+        <h2>Words we use</h2>
+        <p>
+          Plain definitions for the few technical words that remain.
+          Topics link here when they use one.
+        </p>
+        <dl className="apologetics-glossary">
+          {APOLOGETICS_GLOSSARY.map((entry) => (
+            <div key={entry.term} id={`glossary-${entry.term.toLowerCase().replace(/\s+/g, '-')}`}>
+              <dt>{entry.term}</dt>
+              <dd>{entry.definition}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
       <p className="apologetics-meta">
-        <Link href={homeHref}>Apologetics home</Link> · Every claim cites a
-        vetted source at chapter level and carries a status label —
-        settled, majority, contested, or framing — so nothing borrows
-        certainty it has not earned.
+        <Link href={homeHref}>Apologetics home</Link> · {APOLOGETICS_UNITS.length}{' '}
+        topics · {totalCards} flashcards · {totalQuiz} quiz questions ·{' '}
+        {totalPrompts} practice prompts · {done}/{APOLOGETICS_UNITS.length}{' '}
+        topics completed. Every claim underneath cites a vetted source
+        and carries a plain label — broadly agreed, majority view,
+        disputed, or framing — so nothing borrows certainty it has not
+        earned.
       </p>
     </main>
   )
@@ -326,7 +372,7 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
 function StatusBadge({ status }: { status: ClaimStatus }) {
   return (
     <span className={`apologetics-badge apologetics-badge-${status}`}>
-      {status}
+      {CLAIM_STATUS_PLAIN[status]}
     </span>
   )
 }
@@ -336,13 +382,13 @@ function ClaimStatusLegend({ unit }: { unit: ApologeticsUnit }) {
   return (
     <div className="apologetics-legend">
       <p className="apologetics-meta">
-        Every bullet is labeled — no label is never an option:
+        How sure are we? Every point below carries one of these labels:
       </p>
       <ul>
         {CLAIM_STATUS_LEGEND.map(({ status, definition }) => (
           <li key={status}>
-            <StatusBadge status={status} /> {definition} ({counts[status]} in
-            this unit)
+            <StatusBadge status={status} /> {definition} ({counts[status]}{' '}
+            here)
           </li>
         ))}
       </ul>
@@ -416,7 +462,7 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
                   <td>{edge.relation}</td>
                   <td>{edge.to}</td>
                   <td>{edge.alternative}</td>
-                  <td>{edge.status}</td>
+                  <td>{CLAIM_STATUS_PLAIN[edge.status]}</td>
                 </tr>
               ))}
             </tbody>
@@ -424,6 +470,69 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
         </div>
       </details>
     </figure>
+  )
+}
+
+/* --------------------------- Entry layer --------------------------- */
+
+/**
+ * Plain-English front door of a unit (human-first rebuild,
+ * Dec 28 2026): why it matters, the objection in ordinary
+ * speech, a repeatable short answer, can-say / should-not-claim,
+ * a 60-second spoken version, and where it lands in plain prose.
+ * Glossary terms used here are defined at the foot of the entry
+ * so no reader needs the audit vocabulary to start.
+ */
+function UnitEntryLayer({ unit }: { unit: ApologeticsUnit }) {
+  const entry = unit.entry
+  if (!entry) return null
+  const terms = glossaryTermsUsed(entryText(entry))
+  return (
+    <section aria-label="The short version" className="apologetics-entry">
+      <p className="apologetics-meta">
+        The short version · about{' '}
+        {entryReadingMinutes(wordCount(entryText(entry)))} minutes · evidence
+        and sources below
+      </p>
+      <h2>Why it matters</h2>
+      <p>{entry.whyItMatters}</p>
+      <h2>What your friend might say</h2>
+      <blockquote className="apologetics-friend">{entry.friendSays}</blockquote>
+      <h2>The short answer</h2>
+      <p>{entry.shortAnswer}</p>
+      <h2>What you can say</h2>
+      <ul>
+        {entry.canSay.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+      <h2>What not to claim</h2>
+      <ul>
+        {entry.shouldNotClaim.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+      <h2>A 60-second version</h2>
+      <blockquote className="apologetics-friend">{entry.sixtySeconds}</blockquote>
+      <h2>Where this lands</h2>
+      <p>{entry.whereThisLands}</p>
+      {terms.length > 0 && (
+        <details className="apologetics-entry-glossary">
+          <summary>Words used above, in plain English</summary>
+          <dl className="apologetics-glossary">
+            {terms.map((term) => {
+              const def = GLOSSARY_BY_TERM.get(term.toLowerCase())
+              return def ? (
+                <div key={term}>
+                  <dt>{def.term}</dt>
+                  <dd>{def.definition}</dd>
+                </div>
+              ) : null
+            })}
+          </dl>
+        </details>
+      )}
+    </section>
   )
 }
 
@@ -439,10 +548,6 @@ export function ApologeticsUnitPage({
   const { ctx, error } = useApologeticsState()
   const track = APOLOGETICS_TRACKS.find((t) => t.id === unit.trackId)
   const status = unitStatus(ctx, unit)
-  const assessed = unit.coverage.filter(
-    (row) =>
-      row.cardIds.length + row.quizIds.length + row.promptIds.length > 0,
-  ).length
 
   return (
     <main className="apologetics-page">
@@ -452,38 +557,12 @@ export function ApologeticsUnitPage({
         </Link>
       </p>
       <header className="apologetics-header">
-        <p className="apologetics-eyebrow">
-          Track {unit.trackId}
-          {track ? ` · ${track.title}` : ''}
-        </p>
+        <p className="apologetics-eyebrow">{track ? track.title : ''}</p>
         <h1>{unit.title}</h1>
-        <p>
-          <strong>Question:</strong> {unit.question}
-        </p>
+        <p className="apologetics-question-line">{unit.question}</p>
         <p>{unit.summary}</p>
-        <p className="apologetics-meta" role="status">
-          {unit.cards.length} flashcards · {unit.quiz.length} quiz questions
-          · {unit.prompts.length} practice prompts · {assessed}/
-          {unit.coverage.length} checklist claims assessed · {status}
-        </p>
-        <ClaimStatusLegend unit={unit} />
         <SyncNotice error={error} />
         <p className="apologetics-actions">
-          <Link
-            href={`${unitHref(unit)}/cards`}
-            className="apologetics-button"
-          >
-            Flashcards
-          </Link>
-          <Link href={`${unitHref(unit)}/quiz`} className="apologetics-button">
-            Quiz
-          </Link>
-          <Link
-            href={`${unitHref(unit)}/practice`}
-            className="apologetics-button"
-          >
-            Practice prompts
-          </Link>
           {ctx && (
             <button
               type="button"
@@ -504,9 +583,26 @@ export function ApologeticsUnitPage({
         </p>
       </header>
 
+      <UnitEntryLayer unit={unit} />
+
       {apologeticsLectureFor(unit.id) && (
         <ApologeticsLecturePlayer lecture={apologeticsLectureFor(unit.id)!} />
       )}
+
+      <section aria-label="Go deeper" className="apologetics-deeper">
+        <h2 className="apologetics-section-title">Go deeper</h2>
+        <p>
+          Everything below is the study layer: the objection at full
+          strength, the evidence point by point with sources, honest
+          limits, and how to say it to a person. Read as much as you
+          need; the short version above already stands on it.
+        </p>
+        <ClaimStatusLegend unit={unit} />
+        <p className="apologetics-meta" role="status">
+          {status} · flashcards, questions, and practice are at the end
+          of this page
+        </p>
+      </section>
 
       {unit.sections.map((section) => (
         <section
@@ -517,7 +613,9 @@ export function ApologeticsUnitPage({
         >
           <h2>{section.title}</h2>
           <ul className="apologetics-bullets">
-            {section.bullets.map((bullet, i) => (
+            {section.bullets
+              .filter((bullet) => bullet.heading !== UNIT_VERDICT_HEADING)
+              .map((bullet, i) => (
               <li key={`${section.id}-${i}`}>
                 {bullet.heading ? (
                   <p className="apologetics-bullet-heading">
@@ -543,9 +641,9 @@ export function ApologeticsUnitPage({
         <section className="apologetics-card" aria-label="Connections">
           <h2>Connections — and their alternatives</h2>
           <p>
-            How claims interlock, with the alternative explanation for
-            each connection graded like any other claim. No probability
-            multiplication, no freestanding percentages.
+            How the claims connect, with the alternative explanation for
+            each connection stated beside it. No multiplied percentages,
+            no borrowed certainty.
           </p>
           <ArgumentMap unit={unit} />
           <ul className="apologetics-bullets">
@@ -565,8 +663,13 @@ export function ApologeticsUnitPage({
         </section>
       )}
 
-      <section className="apologetics-card" aria-label="Go deeper">
-        <h2>Go deeper</h2>
+      <section className="apologetics-card" aria-label="Reading and practice">
+        <h2>Reading, and practising it</h2>
+        <p>
+          Read further if you want the sources themselves. Then rehearse:
+          flashcards and questions help it stick, and practice is where
+          you try saying it to a person.
+        </p>
         <ul className="apologetics-sources">
           {unit.sources.map((source) => (
             <li key={source.url}>
@@ -589,7 +692,7 @@ export function ApologeticsUnitPage({
             href={`${unitHref(unit)}/practice`}
             className="apologetics-button"
           >
-            Practice prompts
+            Practise saying it
           </Link>
           <Link
             href={homeHref}
@@ -793,16 +896,20 @@ export function ApologeticsCards({
         </Link>{' '}
         ·{' '}
         <Link href={REVIEW_HREF} className="apologetics-back">
-          Review due
+          Keep it fresh
         </Link>
       </p>
       <p className="apologetics-eyebrow">Flashcards</p>
       <h1 className="apologetics-page-title">{unit.title}</h1>
+      <p>
+        Short prompts to help the main points stick. The first card is
+        the plain takeaway; the rest go deeper. Say your answer out
+        loud before you reveal it.
+      </p>
       <p className="apologetics-meta">
-        {gradedInUnit}/{unit.cards.length} graded in your progress ·
-        Again/Hard/Good/Easy schedule each card (SM-2) — the{' '}
-        <Link href={REVIEW_HREF}>cross-unit due queue</Link> collects
-        what is due across every unit.
+        Progress note: {gradedInUnit}/{unit.cards.length} cards seen ·
+        cards you find hard come back sooner ·{' '}
+        <Link href={REVIEW_HREF}>review across topics</Link>
       </p>
       <SyncNotice error={error} />
       <SrsSession
@@ -862,13 +969,12 @@ export function ApologeticsObjectionFinder({
         </Link>
       </p>
       <header className="apologetics-header">
-        <p className="apologetics-eyebrow">Objection finder</p>
+        <p className="apologetics-eyebrow">I have a conversation coming</p>
         <h1>What they say — and a first answer</h1>
         <p>
-          Every objection from every unit, indexed from the units
-          themselves. Search the words a person actually says, filter
-          by setting, read the three-sentence response, then open the
-          unit section behind it.
+          Search the words a person actually says. Each result gives a
+          first answer in three sentences, then links to the topic
+          behind it, short version first.
         </p>
         <p className="apologetics-meta" role="status">
           {results.length} of {index.length} objections ·{' '}
@@ -925,7 +1031,7 @@ export function ApologeticsObjectionFinder({
             data-objection-unit={entry.unitId}
           >
             <p className="apologetics-meta">
-              {entry.setting} · Track {entry.trackId} · {entry.unitTitle}
+              {entry.setting} · {entry.unitTitle}
             </p>
             <h2>“{entry.says}”</h2>
             <p>{entry.response}</p>
@@ -941,82 +1047,26 @@ export function ApologeticsObjectionFinder({
   )
 }
 
-/* ------------------------ Overall verdict ------------------------- */
+/* ------------------------- Summary map ------------------------- */
 
 /**
- * Minimal inline-markdown rendering for the judge's verbatim text:
- * **bold**, *italic*, and `code` only. The stored strings keep
- * their markdown markers so the shipped text stays character-for-
- * character the judge's; nothing else is interpreted.
- */
-function renderInlineMarkdown(text: string): ReactNode[] {
-  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g)
-  return parts.map((part, i) => {
-    if (part.startsWith('**') && part.endsWith('**')) {
-      return <strong key={i}>{part.slice(2, -2)}</strong>
-    }
-    if (part.startsWith('*') && part.endsWith('*') && part.length > 2) {
-      return <em key={i}>{part.slice(1, -1)}</em>
-    }
-    if (part.startsWith('`') && part.endsWith('`')) {
-      return <code key={i}>{part.slice(1, -1)}</code>
-    }
-    return part
-  })
-}
-
-function OverallVerdictBlocks({ blocks }: { blocks: OverallVerdictBlock[] }) {
-  return (
-    <>
-      {blocks.map((block, i) =>
-        block.kind === 'list' ? (
-          <ul key={i} className="apologetics-bullets">
-            {block.items.map((item, j) => (
-              <li key={j}>
-                <p>{renderInlineMarkdown(item)}</p>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p key={i}>{renderInlineMarkdown(block.text)}</p>
-        ),
-      )}
-    </>
-  )
-}
-
-/**
- * Curriculum-level summary and verdict. The verdict text is an
- * independent agent's, produced blind (no site history, owner
- * identity or tradition, or desired outcome in its input — only
- * the topic, task, pre-stated criteria, and every unit's verdict,
- * evidence bullets, and cited sources) and shipped unaltered in
- * src/lib/apologetics/overall-verdict.ts. The framing copy here is
- * the site's own and is kept separate from the judge's sections;
- * all counts are derived from unit data at render.
+ * Plain map of the whole curriculum (human-first rebuild,
+ * Dec 28 2026), replacing the aggregate AI verdict at the same
+ * URL. No headline score: where the case is strong, where it is
+ * genuinely contested, where critics have the better of it, and
+ * what would change things. AI involvement and its limits are
+ * disclosed in plain words on the page itself. Counts and the
+ * topic index are derived from unit data at render.
  */
 export function ApologeticsOverallVerdict({
   homeHref,
 }: {
   homeHref: string
 }) {
-  const stats = overallVerdictInputStats(APOLOGETICS_UNITS)
-  const verdicts = unitVerdictIndex(APOLOGETICS_UNITS)
-  // Resolve the judge's [S…] bibliography citations to registry
-  // sources, derived in the same first-citation order the input
-  // package used.
-  const sourceIndex = overallVerdictSourceIndex(APOLOGETICS_UNITS)
-  const judgeText = OVERALL_VERDICT_SECTIONS.flatMap((section) =>
-    section.blocks.flatMap((block) =>
-      block.kind === 'list' ? block.items : [block.text],
-    ),
-  ).join('\n')
-  const citedSources = citedBibliographyIds(judgeText)
-    .map((bibId) => {
-      const source = SOURCE_BY_ID.get(sourceIndex.get(bibId) ?? '')
-      return source ? { bibId, source } : null
-    })
-    .filter((entry) => entry !== null)
+  const evidenceBullets = APOLOGETICS_UNITS.reduce(
+    (n, u) => n + u.sections.reduce((m, s) => m + s.bullets.length, 0),
+    0,
+  )
   return (
     <main className="apologetics-page">
       <p>
@@ -1025,100 +1075,72 @@ export function ApologeticsOverallVerdict({
         </Link>
       </p>
       <header className="apologetics-header">
-        <p className="apologetics-eyebrow">
-          All {APOLOGETICS_TRACKS.length} tracks · overall summary and
-          verdict
-        </p>
-        <h1>Overall summary and verdict</h1>
+        <p className="apologetics-eyebrow">The whole picture</p>
+        <h1>Where the case is strong, and where it is hard</h1>
         <p>
-          Every unit in this curriculum lands its own verdict. This page
-          is the verdict on the whole: across all {stats.units} units
-          taken together, which side is more likely right, and with what
-          weight?
+          A plain map of all {APOLOGETICS_UNITS.length} topics: what is
+          firm, what is honestly disputed, and where critics currently
+          have the better of it. There is no single headline score for
+          Christianity here, on purpose.
         </p>
         <p>
-          It was judged blind. An independent agent with no prior
-          context — no site history, no owner identity or tradition, no
-          desired outcome — received only the topic, the task, judging
-          criteria and weighting rules fixed before judging, and the
-          full evidence package behind the unit verdicts: every
-          unit&apos;s verdict, its {stats.evidenceBullets} evidence
-          bullets with claim-status labels, and the {stats.citations}{' '}
-          citations to {stats.distinctSources} distinct sources behind
-          them. It was instructed to check the unit verdicts against
-          those sources, discount one-sided source bases and
-          double-counted evidence, and weight by centrality and
-          evidence quality rather than unit count. The sections below
-          are its output, shipped unaltered; this introduction is the
-          only site-written copy on the page.
+          How to read this map: it sums up the evidence in the topics
+          below, with help from an AI assistant. AI help is not neutral
+          — a model carries habits from its training, even when it is
+          given no context about this site or its owner. So treat this
+          as one careful synthesis to check against the topics
+          themselves, not as a measurement and not as pastoral counsel.
+          Nothing here tells you what to believe. It tells you where to
+          dig, and where to be honest about not knowing.
         </p>
         <p className="apologetics-meta" role="status">
-          Judged {OVERALL_VERDICT_DATE} · {stats.units} unit verdicts ·{' '}
-          {stats.evidenceBullets} evidence bullets · {stats.distinctSources}{' '}
-          distinct cited sources
+          {APOLOGETICS_UNITS.length} topics · {evidenceBullets} evidence
+          points underneath, each with sources
         </p>
       </header>
 
-      {OVERALL_VERDICT_SECTIONS.map((section) => (
+      {SUMMARY_MAP_SECTIONS.map((section) => (
         <section
           key={section.title}
           className="apologetics-card"
           aria-label={section.title}
         >
           <h2>{section.title}</h2>
-          <OverallVerdictBlocks blocks={section.blocks} />
+          {section.paragraphs.map((paragraph) => (
+            <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+          ))}
+          {section.items && (
+            <ul>
+              {section.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          )}
         </section>
       ))}
 
-      {citedSources.length > 0 && (
-        <section
-          className="apologetics-card"
-          aria-label="Sources cited in the verdict"
-        >
-          <h2>Sources cited in the verdict</h2>
-          <p>
-            The judge cited sources by the bibliography ids of its input
-            package. Resolved against the source registry, in the order
-            cited:
-          </p>
-          <ul className="apologetics-sources">
-            {citedSources.map(({ bibId, source }) => (
-              <li key={bibId}>
-                [{bibId}]{' '}
-                <a href={source.url} target="_blank" rel="noreferrer">
-                  {source.title}
-                </a>{' '}
-                <span className="apologetics-meta">({source.kind})</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      <section className="apologetics-card" aria-label="Unit verdicts">
-        <h2>Unit verdicts</h2>
+      <section className="apologetics-card" aria-label="Topic by topic">
+        <h2>Topic by topic: where each one lands</h2>
         <p>
-          The {verdicts.length} unit-level verdicts the overall verdict
-          was judged from, in curriculum order. Each links to the
-          honest-limits section of its unit, where the verdict sits
-          with the evidence behind it.
+          Every topic ends its short version with where it lands, in
+          plain words. Here they are together, so you can see the shape
+          of the whole without a score.
         </p>
         {APOLOGETICS_TRACKS.map((track) => {
-          const trackVerdicts = verdicts.filter(
-            (v) => v.trackId === track.id,
+          const units = APOLOGETICS_UNITS.filter(
+            (u) => u.trackId === track.id && u.entry,
           )
-          if (trackVerdicts.length === 0) return null
+          if (units.length === 0) return null
           return (
-            <div key={track.id} className="apologetics-unit-entry">
-              <p className="apologetics-meta">Track {track.id}</p>
+            <div key={track.id}>
               <h3>{track.title}</h3>
               <ul className="apologetics-bullets">
-                {trackVerdicts.map((entry) => (
-                  <li key={entry.unitId}>
+                {units.map((unit) => (
+                  <li key={unit.id}>
                     <p>
-                      <Link href={entry.href}>{entry.unitTitle}</Link>
-                      <StatusBadge status={entry.status} />
+                      <Link href={unitHref(unit)}>{unit.title}</Link>
                     </p>
+                    <p>{unit.entry!.whereThisLands}</p>
                   </li>
                 ))}
               </ul>
@@ -1126,14 +1148,14 @@ export function ApologeticsOverallVerdict({
           )
         })}
         <p className="apologetics-actions">
-          <Link
-            href={homeHref}
-            className="apologetics-button apologetics-button-ghost"
-          >
+          <Link href={homeHref} className="apologetics-button">
             ← Apologetics home
           </Link>
-          <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
-            Objection finder
+          <Link
+            href={OBJECTION_FINDER_HREF}
+            className="apologetics-button apologetics-button-ghost"
+          >
+            What they say — first answers
           </Link>
         </p>
       </section>
@@ -1172,11 +1194,16 @@ export function ApologeticsReview({ homeHref }: { homeHref: string }) {
         </Link>{' '}
         ·{' '}
         <Link href={OBJECTION_FINDER_HREF} className="apologetics-back">
-          Objection finder
+          What they say
         </Link>
       </p>
-      <p className="apologetics-eyebrow">Review</p>
-      <h1 className="apologetics-page-title">Due across every unit</h1>
+      <p className="apologetics-eyebrow">Keep it fresh</p>
+      <h1 className="apologetics-page-title">Cards to review</h1>
+      <p>
+        A few minutes here keeps the main points ready for a real
+        conversation. Cards you find hard return sooner; easy ones
+        wait longer.
+      </p>
       <SyncNotice error={error} />
       {!ctx || !review ? (
         <p className="apologetics-meta" role="status">
@@ -1185,7 +1212,7 @@ export function ApologeticsReview({ homeHref }: { homeHref: string }) {
       ) : (
         <>
           <p className="apologetics-meta" role="status">
-            {review.queue.dueReviews} due for review ·{' '}
+            {review.queue.dueReviews} to review ·{' '}
             {review.queue.newIncluded} new today
             {review.queue.newHeldBack > 0
               ? ` (${review.queue.newHeldBack} new held back by the daily cap)`
@@ -1218,7 +1245,7 @@ export function ApologeticsReview({ homeHref }: { homeHref: string }) {
               </select>
             </label>{' '}
             <span className="apologetics-meta">
-              Due reviews are never capped; the cap only paces new cards.
+              Reviews are never capped; this only paces new cards.
             </span>
           </p>
           <SrsSession
@@ -1259,7 +1286,7 @@ export function ApologeticsReview({ homeHref }: { homeHref: string }) {
                     href={OBJECTION_FINDER_HREF}
                     className="apologetics-button apologetics-button-ghost"
                   >
-                    Objection finder
+                    What they say — first answers
                   </Link>
                 </p>
               </article>
@@ -1330,8 +1357,13 @@ export function ApologeticsQuiz({
           Apologetics home
         </Link>
       </p>
-      <p className="apologetics-eyebrow">Quiz</p>
+      <p className="apologetics-eyebrow">Check yourself</p>
       <h1 className="apologetics-page-title">{unit.title}</h1>
+      <p>
+        A few questions to check the main points stuck. The first one
+        is about what not to claim — often the most useful thing to
+        know.
+      </p>
       <SyncNotice error={error} />
       {finished ? (
         <article className="apologetics-card">
@@ -1342,7 +1374,7 @@ export function ApologeticsQuiz({
           <p>
             {score === unit.quiz.length
               ? 'Clean sweep — now practise saying it to a person, gently.'
-              : 'Review the unit sections behind the misses, then retake.'}
+              : 'Re-read the short version, check the misses below it, then try again.'}
           </p>
           <p className="apologetics-actions">
             <button
@@ -1361,7 +1393,7 @@ export function ApologeticsQuiz({
               href={`${unitHref(unit)}/practice`}
               className="apologetics-button apologetics-button-ghost"
             >
-              Practice prompts
+              Practise saying it
             </Link>
             <Link
               href={unitHref(unit)}
@@ -1436,7 +1468,7 @@ export function ApologeticsQuiz({
 
 const PROMPT_GROUPS = [
   { kind: 'conversation', label: 'Conversation' },
-  { kind: 'steelman', label: 'Steelman and answer' },
+  { kind: 'steelman', label: 'State it fairly, then answer' },
   { kind: 'explanation', label: 'Explain and teach' },
   { kind: 'pastoral', label: 'Pastoral' },
 ]
@@ -1460,8 +1492,12 @@ export function ApologeticsPractice({
           Apologetics home
         </Link>
       </p>
-      <p className="apologetics-eyebrow">Practice</p>
+      <p className="apologetics-eyebrow">Rehearse the conversation</p>
       <h1 className="apologetics-page-title">{unit.title}</h1>
+      <p>
+        Your friend says something real. Try a reply here first, where
+        getting it wrong costs nothing.
+      </p>
       <SyncNotice error={error} />
       {!ctx ? (
         <p className="apologetics-meta" role="status">
@@ -1478,16 +1514,14 @@ export function ApologeticsPractice({
               `${unitHref(unit)}/practice/${promptId}`
             }
             heading={
-              <h2>
-                Practice — {unit.prompts.length} prompts, judged on accuracy
-                and gentleness
-              </h2>
+              <h2>Try a reply</h2>
             }
             intro={
               <p>
-                Write as you would speak. Self-judge against the rubric:
-                steelman, accurate answer, honest limits, and tone all
-                count — a tone failure is a prompt failure.
+                Write as you would speak. Then check yourself: did you
+                state their view fairly, answer accurately, admit the
+                limits, and stay gentle? Gentleness is not optional —
+                an unkind answer fails, however correct it is.
               </p>
             }
           />

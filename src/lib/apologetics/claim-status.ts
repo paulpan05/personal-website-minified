@@ -35,6 +35,19 @@ export const CLAIM_STATUSES: readonly ClaimStatus[] = [
   'framing',
 ]
 
+/**
+ * Plain display names (human-first rebuild, Dec 28 2026). The
+ * stored status ids stay stable; readers see words they already
+ * know. "Broadly agreed" must never be inflated into unanimity,
+ * and "majority view" keeps the minority visible.
+ */
+export const CLAIM_STATUS_PLAIN: Record<ClaimStatus, string> = {
+  settled: 'broadly agreed',
+  majority: 'majority view',
+  contested: 'disputed',
+  framing: 'framing',
+}
+
 /** One-line legend definitions, shown on the unit page. */
 export const CLAIM_STATUS_LEGEND: ReadonlyArray<{
   status: ClaimStatus
@@ -48,17 +61,17 @@ export const CLAIM_STATUS_LEGEND: ReadonlyArray<{
   {
     status: 'majority',
     definition:
-      'the majority scholarly position, with a real minority — say "most scholars", never "scholars agree".',
+      'where most scholars land, with a real minority — say "most scholars", never "scholars agree".',
   },
   {
     status: 'contested',
     definition:
-      'serious scholarly disagreement; the text shows both sides, and so must you.',
+      'serious disagreement among scholars; both sides are shown, and so must you show them.',
   },
   {
     status: 'framing',
     definition:
-      'not a factual claim — the objection stated, a method described, or practice guidance.',
+      'not a factual claim — the objection stated fairly, a method described, or practice guidance.',
   },
 ]
 
