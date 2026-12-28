@@ -13,10 +13,20 @@
 // Reader frame (owner, Dec 24, 2026): the process, not revenue;
 // economics is one context note, never the frame.
 
+/**
+ * A bullet is plain text, or text segments interleaved with
+ * structured cross-references to other pieces in the series.
+ * The renderer derives the link text (the target piece's title)
+ * and href (host-paired) from the slug — no hard-coded titles or
+ * URLs in the copy, and the surrounding prose is unchanged.
+ */
+export type WritingBulletSegment = string | { pieceSlug: string };
+export type WritingBullet = string | WritingBulletSegment[];
+
 export interface WritingSection {
 	heading: string;
 	/** Dated anecdote / evidence bullets for the owner to rewrite. */
-	bullets: string[];
+	bullets: WritingBullet[];
 }
 
 export interface WritingPiece {
@@ -56,25 +66,25 @@ export const WRITING_PIECES: WritingPiece[] = [
 				bullets: [
 					"One agent, many side chats as parallel workstreams — Study, Etch, Apologetics, Cooking, BibleDevos audio — with the main chat as the coordination layer.",
 					"Agent as infrastructure: custom connectors and scoped API access replacing dashboard clicking; a separate OAuth project per surface so consent screens name the surface being signed into (owner decision, Dec 24, 2026). Patterns only — no topology or scopes in print.",
-					"Other agents orchestrated from inside the agent: coding CLIs run as subprocesses on the agent's machine, usage billing to the owner's own subscriptions (deep-dive: Orchestrating Other Agents).",
+					["Other agents orchestrated from inside the agent: coding CLIs run as subprocesses on the agent's machine, usage billing to the owner's own subscriptions (deep-dive: ", { pieceSlug: "orchestrating-other-agents" }, ")."],
 				],
 			},
 			{
 				heading: "Commissioning, not prompting",
 				bullets: [
 					"Multi-hour autonomous builds with review gates, commissioned in a sentence: “work on all until complete”; “push it to finish line, treat approval as approval until finish” (Etch, Dec 24, 2026).",
-					"The commission has edges: brainstorming is not build authorization, and a side question does not pause commissioned work (deep-dive: Commissioning vs Prompting).",
+					["The commission has edges: brainstorming is not build authorization, and a side question does not pause commissioned work (deep-dive: ", { pieceSlug: "commissioning-vs-prompting" }, ")."],
 				],
 			},
 			{
 				heading: "The gates",
 				bullets: [
 					"Merge, deploy, and custom domains only on explicit go-ahead; sequential pull requests.",
-					"Verify citations before generating content from them, not after; citation coverage enforced in CI (deep-dive: Verification Gates).",
+					["Verify citations before generating content from them, not after; citation coverage enforced in CI (deep-dive: ", { pieceSlug: "verification-gates" }, ")."],
 					"Counts derived from the content they describe — never a hardcoded quota set by the agent.",
 					"Real-use audit before “done”: render and operate the thing, including a 100%-surface clipping check with a known-bad test proving the gate can fail.",
 					"Honest status: quiet-duration reporting, no optimistic filler.",
-					"Absence-claim rule: never assert a tool or capability does not exist from a single lookup (deep-dive: Orchestrating Other Agents).",
+					["Absence-claim rule: never assert a tool or capability does not exist from a single lookup (deep-dive: ", { pieceSlug: "orchestrating-other-agents" }, ")."],
 				],
 			},
 			{
@@ -90,9 +100,9 @@ export const WRITING_PIECES: WritingPiece[] = [
 			{
 				heading: "The failures index",
 				bullets: [
-					"Guardrails adopted Dec 23, 2026, removed Dec 24: 3 misses, 0 catches (deep-dive: The Guardrails Experiment).",
-					"A project created under owner direction, irreversibly deleted on an inference from its name and date (deep-dive: Deletion on Inference).",
-					"Absence claims that were wrong because the check looked in one place (deep-dive: Orchestrating Other Agents).",
+					["Guardrails adopted Dec 23, 2026, removed Dec 24: 3 misses, 0 catches (deep-dive: ", { pieceSlug: "guardrails-experiment" }, ")."],
+					["A project created under owner direction, irreversibly deleted on an inference from its name and date (deep-dive: ", { pieceSlug: "deletion-on-inference" }, ")."],
+					["Absence claims that were wrong because the check looked in one place (deep-dive: ", { pieceSlug: "orchestrating-other-agents" }, ")."],
 				],
 			},
 			{
@@ -284,6 +294,20 @@ export const WRITING_PIECES: WritingPiece[] = [
 
 export function findWritingPiece(slug: string): WritingPiece | undefined {
 	return WRITING_PIECES.find((piece) => piece.slug === slug);
+}
+
+/** Slugs a piece cross-references in its bullets, in order. */
+export function writingCrossRefSlugs(piece: WritingPiece): string[] {
+	const slugs: string[] = [];
+	for (const section of piece.sections) {
+		for (const bullet of section.bullets) {
+			if (typeof bullet === "string") continue;
+			for (const segment of bullet) {
+				if (typeof segment !== "string") slugs.push(segment.pieceSlug);
+			}
+		}
+	}
+	return slugs;
 }
 
 /** Only draft pieces render a page; forthcoming pieces 404. */

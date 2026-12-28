@@ -303,9 +303,10 @@
   }
 }
 
-// Experience + Projects: card grids, two columns on desktop.
+// Experience + Projects + Surfaces: card grids, two columns on desktop.
 .experience,
-.highlighted-projects {
+.highlighted-projects,
+.surfaces {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1rem;
@@ -318,7 +319,8 @@
 
 @media (min-width: 820px) {
   .experience,
-  .highlighted-projects {
+  .highlighted-projects,
+  .surfaces {
     grid-template-columns: 1fr 1fr;
   }
 }

@@ -1,5 +1,9 @@
 import { expect, test, type Page } from "@playwright/test";
-import { WRITING_PIECES } from "../src/lib/writing/series";
+import {
+	WRITING_PIECES,
+	findWritingPiece,
+	writingCrossRefSlugs,
+} from "../src/lib/writing/series";
 
 // Writing browser gate: 100% of rendered Writing surfaces
 // (series index + every draft piece, derived from the content
@@ -160,4 +164,67 @@ test("every draft piece renders banner, disclosure, and all sections", async ({
 			).toBeVisible();
 		}
 	}
+});
+
+test("in-article cross-references are links to the deep-dive pages", async ({
+	page,
+}) => {
+	// Every structured cross-reference in the data resolves to a
+	// draft piece (no dead links, derived — never a fixed count).
+	const allRefs = WRITING_PIECES.flatMap((piece) =>
+		writingCrossRefSlugs(piece).map((slug) => ({ from: piece, slug })),
+	);
+	expect(allRefs.length).toBeGreaterThan(0);
+	for (const { slug } of allRefs) {
+		expect(findWritingPiece(slug)?.status, slug).toBe("draft");
+	}
+
+	// On the anchor, each cross-reference renders as a link whose
+	// text is the target title and whose href is host-derived
+	// (/writing/<slug> on previews; /<slug> on writing hosts).
+	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	if (!anchor) throw new Error("anchor piece missing from content data");
+	const anchorRefs = writingCrossRefSlugs(anchor);
+	expect(anchorRefs.length).toBeGreaterThan(0);
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(`/writing/${anchor.slug}`);
+	const crossRefs = page.locator("a.writing-cross-ref");
+	await expect(crossRefs).toHaveCount(anchorRefs.length);
+	for (const [index, slug] of anchorRefs.entries()) {
+		const target = findWritingPiece(slug);
+		if (!target) throw new Error(`cross-ref target missing: ${slug}`);
+		await expect(crossRefs.nth(index)).toHaveText(target.title);
+		await expect(crossRefs.nth(index)).toHaveAttribute(
+			"href",
+			`/writing/${slug}`,
+		);
+	}
+	// No plain-text "(deep-dive: <Title>)" remains unlinked: the
+	// titles inside cross-reference parentheses are the links.
+	const bulletText = await page
+		.locator(".writing-section li")
+		.allTextContents();
+	for (const slug of new Set(anchorRefs)) {
+		const title = findWritingPiece(slug)?.title;
+		const mentions = bulletText.filter((text) =>
+			text.includes(`(deep-dive: ${title})`),
+		).length;
+		const linked = anchorRefs.filter((ref) => ref === slug).length;
+		expect(mentions, slug).toBe(linked);
+	}
+
+	// Real-use walk: anchor -> cross-ref -> deep-dive -> back.
+	const firstSlug = anchorRefs[0];
+	const firstTarget = findWritingPiece(firstSlug);
+	if (!firstTarget) throw new Error("first cross-ref target missing");
+	await crossRefs.first().click();
+	await expect(page).toHaveURL(new RegExp(`/writing/${firstSlug}$`));
+	await expect(
+		page.getByRole("heading", { name: firstTarget.title }),
+	).toBeVisible();
+	await expect(page.locator(".writing-banner")).toContainText(
+		"Draft — owner rewrite pending",
+	);
+	await page.goBack();
+	await expect(page).toHaveURL(new RegExp(`/writing/${anchor.slug}$`));
 });
