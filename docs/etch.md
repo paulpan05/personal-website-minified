@@ -61,9 +61,13 @@ Plato's cave/Forms, Aristotle's four causes, Descartes'
 doubt/cogito, Hume's problem of induction and is–ought gap
 (split: distinct arguments, distinct literatures), Kant's
 categorical imperative, Mill's harm principle, Rawls' veil of
-ignorance. Argument maps carry the inference structure; stack
-diagrams are schematic partitions and say so — no invented
-quantities. Each lesson ends with honest limits or the standard
+ignorance. Argument maps carry inference structure; where content is a
+partition, sequence, comparison, or regress, stack/bars/curve
+diagrams carry it instead (Dec 28, 2026 quality pass: 12 cards
+converted, 58/64 argument maps to 46/64; schematic encodings
+say so — no invented quantities). Thin go-deeper lists were
+filled the same pass (Aristotle, Descartes, Kant, Rawls,
+climate attribution now 2–4 sources each). Each lesson ends with honest limits or the standard
 objection; contested interpretation is labeled. Sources:
 Stanford Encyclopedia of Philosophy entries (university) plus
 Project Gutenberg primary texts (Republic/Jowett, Hume's

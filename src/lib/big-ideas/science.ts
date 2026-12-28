@@ -314,6 +314,9 @@ export const CLIMATE_LESSON: VisualLesson = {
   summary: "Human-caused warming is unequivocal in IPCC's graded language; regional and future details carry wider, stated uncertainty. " + SCIENCE_NOTE,
   sources: [
     { title: "Climate Change 2023: Synthesis Report, Summary for Policymakers (IPCC AR6)", url: "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/", kind: "official-doc" },
+    { title: "Evidence: How Do We Know Earth Is Warming? (NASA Science)", url: "https://science.nasa.gov/climate-change/evidence/", kind: "official-doc" },
+    { title: "What evidence exists that Earth is warming and that humans are the main cause? (NOAA Climate.gov)", url: "https://www.climate.gov/news-features/climate-qa/what-evidence-exists-earth-warming-and-humans-are-main-cause", kind: "official-doc" },
+    { title: "Climate Change: Evidence and Causes: Update 2020 (National Academies / Royal Society)", url: "https://www.nationalacademies.org/read/25733/chapter/10", kind: "official-doc" },
   ],
   cards: [
     card("greenhouse", "Greenhouse gases trap heat (settled)", "CO₂, methane, and nitrous oxide absorb outgoing infrared. Their concentrations since about 1750 rose unequivocally because of human emissions.", bars("Atmospheric CO2 concentration: about 280 ppm in 1750 rising to 410 ppm in 2019.", [{ label: "1750 CO₂", value: 280, tone: "dim" }, { label: "2019 CO₂", value: 410, tone: "red" }], "ppm, IPCC AR6."), [ref("ipcc-ar6-syr-2023", "A.1.1 concentrations 410 ppm in 2019")]),
