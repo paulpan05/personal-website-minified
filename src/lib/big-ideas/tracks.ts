@@ -48,6 +48,16 @@ import {
   QUANTUM_LESSON,
   RELATIVITY_LESSON,
 } from './science'
+import {
+  BITS_ENCODING_LESSON,
+  ENTROPY_LESSON,
+  ERROR_CORRECTION_LESSON,
+  IP_ROUTING_LESSON,
+  PACKET_SWITCHING_LESSON,
+  PUBLIC_KEY_LESSON,
+  TCP_LESSON,
+  UNIVERSAL_MACHINE_LESSON,
+} from './computing'
 import type { VisualLesson, VisualTrack } from './types'
 
 /**
@@ -148,6 +158,22 @@ export const BIG_IDEAS_TRACKS: VisualTrack[] = [
       RELATIVITY_LESSON,
       QUANTUM_LESSON,
       CLIMATE_LESSON,
+    ],
+  },
+  {
+    id: 'internet-computing',
+    title: 'Internet & Computing',
+    summary:
+      'How bits, programs, packets, and keys actually work — representation to trust, from the RFCs and primary papers.',
+    lessons: [
+      BITS_ENCODING_LESSON,
+      UNIVERSAL_MACHINE_LESSON,
+      ENTROPY_LESSON,
+      ERROR_CORRECTION_LESSON,
+      PACKET_SWITCHING_LESSON,
+      IP_ROUTING_LESSON,
+      TCP_LESSON,
+      PUBLIC_KEY_LESSON,
     ],
   },
 ]
