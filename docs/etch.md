@@ -90,8 +90,8 @@ stacks are schematic and say so. Sources: Eisenstein/Dittmar,
 Shapin/Royal Society, Armitage/1789 Declaration/Ghachem,
 Allen vs Pomeranz, Snow/Koch/Szreter, Clark/Tooze/Tilly,
 Cooper/UN records, Kennan/Gaddis/Westad — verified live
-before card copy. Internet/computing remains unbuilt; it was
-deferred from History and Science chose a how-we-know spine.
+before card copy. Internet/computing was deferred from History; built
+Dec 28, 2026 as its own track (below).
 
 Science track (Dec 25, 2026, fifth/final queued track):
 measurement/error, controlled experiments, evolution, central
@@ -102,6 +102,21 @@ numbers only as sourced with units/ranges (NIST/GUM, Schulz
 1995, Lenski LTEE, NHGRI, USGS, Ashby GPS budget, Nobel 2022
 Bell background, IPCC AR6 graded language); schematic stacks
 say so. Sources verified live before card copy.
+
+Internet & Computing track (Dec 28, 2026, deferred from
+History, owner "do for all"): bits/encoding, universal
+machine, entropy/compression, error correction, packet
+switching/end-to-end, IP addressing/BGP, TCP reliability/
+congestion, public-key cryptography. Selection criteria
+stated before pool (foundational, visual, vetted spine,
+non-overlap with Study technical sections — DNS/HTTP/TLS/
+consensus/DSA excluded as covered there, breadth across
+the stack); prompt-history-adjacent lessons tagged in
+computing.ts header. Sources: RFCs 3629/8200/4271/9293/
+5681, Unicode FAQ, SEP Turing machines, Shannon 1948,
+Hamming 1950, Cerf & Kahn 1974, Saltzer/Reed/Clark 1984,
+Diffie & Hellman 1976 — verified live before card copy;
+figures sourced or labeled derived/schematic.
 
 ## Hosts and privacy model
 
