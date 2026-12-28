@@ -5,6 +5,7 @@ import {
   sourceLinks,
 } from '@/lib/apologetics/build'
 import { TRACK_UNITS } from '@/lib/apologetics/units/index'
+import { APOLOGETICS_ENTRY } from '@/lib/apologetics/entry/index'
 import {
   RESURRECTION_CONNECTIONS,
   RESURRECTION_OBJECTIONS,
@@ -36,72 +37,72 @@ import type {
 export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
   {
     id: 'A',
-    title: 'Foundations',
+    title: 'Start with the basics',
     summary:
-      'What apologetics is, the approaches compared, logic, burden of proof, and the ethics of gentleness.',
+      'What apologetics is, how to think clearly, and how to stay gentle when a conversation gets hard.',
     plannedTopics: [],
   },
   {
     id: 'B',
-    title: 'Scripture: reliability and authority',
+    title: 'Can we trust the Bible we have?',
     summary:
-      'Canon, manuscripts, translation, archaeology, prophecy, and alleged contradictions — stated accurately.',
+      'Who chose the books, how the text was copied, and what to say about contradictions and hard passages.',
     plannedTopics: [],
   },
   {
     id: 'C',
-    title: 'Historical Jesus and the resurrection',
+    title: 'Jesus and the resurrection',
     summary:
-      'Sources for Jesus, Gospel reliability, minimal facts and its critics, burial, empty tomb, and appearances.',
+      'What we can know about Jesus, the empty tomb, and the appearances — and what remains disputed.',
     plannedTopics: [],
   },
   {
     id: 'D',
-    title: 'Existence and nature of God',
+    title: 'Does God exist?',
     summary:
-      'Cosmological, teleological, moral, and ontological arguments, each with its strongest objections.',
+      'The main arguments for God, each with its strongest objections, in plain words.',
     plannedTopics: [],
   },
   {
     id: 'E',
-    title: 'Problem of evil and suffering',
+    title: 'Suffering and evil',
     summary:
-      'Logical and evidential problems at full strength, the responses and their costs, and pastoral limits.',
+      'The hardest objection, stated at full strength, with honest answers and their limits.',
     plannedTopics: [],
   },
   {
     id: 'F',
     title: 'Science and faith',
     summary:
-      'Models of relation, origins, evolution, cosmology, miracles, and scientism — without overclaiming.',
+      'Evolution, the beginning of the universe, miracles, and what science can and cannot settle.',
     plannedTopics: [],
   },
   {
     id: 'G',
-    title: 'Comparative religion',
+    title: 'Other faiths, fairly stated',
     summary:
-      'Each faith as its adherents would recognize it, from primary sources and insider scholars first.',
+      'Judaism, Islam, Hinduism, Buddhism, and others as their own followers would describe them.',
     plannedTopics: [],
   },
   {
     id: 'H',
-    title: 'Atheism and secular objections',
+    title: '“There is no God” — and other charges',
     summary:
-      'Hiddenness, religion-as-invention, violence, morality and meaning without God, church hurt.',
+      'God’s hiddenness, religion as human invention, violence, meaning without God, and church hurt.',
     plannedTopics: [],
   },
   {
     id: 'I',
-    title: 'Cultural and moral objections',
+    title: 'Hard questions about Christian teaching',
     summary:
-      'Sexuality, hell, exclusivity, women, slavery texts, politics, prosperity gospel, and doubt.',
+      'Sexuality, hell, other religions, troubling Bible passages, politics, and doubt.',
     plannedTopics: [],
   },
   {
     id: 'J',
-    title: 'Practice lab',
+    title: 'Practice: saying it to a person',
     summary:
-      'Objection drills by setting, steelman exercises, timed responses, listening, and capstone simulations.',
+      'Short answers, listening well, and rehearsing real conversations before you have them.',
     plannedTopics: [],
   },
 ]
@@ -864,7 +865,7 @@ const resurrection: ApologeticsUnit = {
         },
         {
           heading: 'Verdict — which side is more likely right',
-          text: 'Conditional on God and miracle being antecedently possible at a non-negligible level, the weight moderately favours bodily resurrection over the combination rival as the best explanation; under a near-zero naturalist prior the combination wins by prior rather than by data, so across priors the question is explicitly prior-sensitive and no percentage is honest. Evidence quality/independence: the received tradition in 1 Corinthians 15 is early, appearance experiences and Paul the persecutor turned apostle are granted across the spectrum, and the empty tomb is majority only inside Habermas’s author-coded survey — while stream independence is argued not automatic, Gospel details differ without harmonisation, and there is no neutral contemporary archive. Explanatory scope/power: resurrection gives one cause for tomb, appearances, early proclamation and the specific belief-shape of a crucified Messiah raised ahead of all; the combination explains each piece with a known mechanism. Ad-hocness: the combination must conjoin grief visions, Scripture rereading, social reinforcement, an unknown or removed body and detail development, each tuned to the gap it fills; resurrection pays instead in metaphysical commitment. Prior sensitivity: decisive — Hume’s bar, Earman’s critique of its form, and Allison’s modest-results warning all show the same data rationally weighted differently. What would change it: identification of Jesus’ body or tomb, an early source showing vision-only origin or fraud, or independent contemporary corroboration of appearances.',
+          text: 'Conditional on God and miracle being antecedently possible at a non-negligible level, the weight leans toward bodily resurrection over the combination rival as the best explanation; under a near-zero naturalist prior the combination wins by prior rather than by data, so across priors the question is explicitly prior-sensitive and no percentage is honest. Evidence quality/independence: the received tradition in 1 Corinthians 15 is early, appearance experiences and Paul the persecutor turned apostle are granted across the spectrum, and the empty tomb is majority only inside Habermas’s author-coded survey — while stream independence is argued not automatic, Gospel details differ without harmonisation, and there is no neutral contemporary archive. Explanatory scope/power: resurrection gives one cause for tomb, appearances, early proclamation and the specific belief-shape of a crucified Messiah raised ahead of all; the combination explains each piece with a known mechanism. Ad-hocness: the combination must conjoin grief visions, Scripture rereading, social reinforcement, an unknown or removed body and detail development, each tuned to the gap it fills; resurrection pays instead in metaphysical commitment. Prior sensitivity: decisive — Hume’s bar, Earman’s critique of its form, and Allison’s modest-results warning all show the same data rationally weighted differently. What would change it: identification of Jesus’ body or tomb, an early source showing vision-only origin or fraud, or independent contemporary corroboration of appearances.',
           claimIds: ['C03', 'C39', 'C41', 'C46', 'C56', 'C57', 'C69'],
           status: 'contested',
           sourceRefs: [
@@ -974,7 +975,7 @@ const resurrection: ApologeticsUnit = {
     { id: 'q-romans-burial', unitId: UNIT_ID, question: '“Romans never buried crucified people.” Assess it.', options: ['True without exception', 'False: practice was variable and officials had discretion; Jewish custom required burial before nightfall', 'True for Jerusalem only, proven', 'Romans always released every body'], correct: 1, explanation: 'Cook’s survey finds discretion; Evans argues Jewish custom plus Roman permission. Neither “never” nor “always” survives.', claimIds: ['C24', 'C25'], sourceRefs: [{ sourceId: 'cook-crucifixion-burial-2011', locator: 'whole paper' }, { sourceId: 'evans-jewish-burial-2005', locator: 'whole paper' }] },
     { id: 'q-joseph', unitId: UNIT_ID, question: 'Which statement about Joseph of Arimathea is honest?', options: ['His honourable portrait is identical in all four Gospels', 'Paul names Joseph and the women', 'All four Gospels name him, his portrait grows more honourable, and historicity is contested', 'Crossan’s scavenger reconstruction is directly attested'], correct: 2, explanation: 'Growth across the Gospels, Paul’s silence, and competing reconstructions must all stay visible.', claimIds: ['C26', 'C28'], sourceRefs: [{ sourceId: 'allison-resurrection-2021', locator: 'ch. 5 “The Story of the Tomb: Friday”' }, { sourceId: 'crossan-who-killed-jesus', locator: 'ch. 6 “Burial”' }] },
     { id: 'q-women', unitId: UNIT_ID, question: 'What does the women-at-the-tomb tradition argue, and what does it not prove?', options: ['Women could not testify at all, so invention is impossible', 'Reduced legal weight plus entrenched tradition makes invention strange; burial roles and reversal motifs keep it probabilistic', 'Paul lists the women first', 'Presence at a tomb was socially impossible for women'], correct: 1, explanation: 'The argument concerns witness status, not presence, and embarrassment alone cannot certify historicity.', claimIds: ['C32', 'C33'], sourceRefs: [{ sourceId: 'setzer-excellent-women-1997', locator: 'whole paper' }, { sourceId: 'osiek-women-tomb-1997', locator: 'whole paper' }] },
-    { id: 'q-mark-ending', unitId: UNIT_ID, question: 'Which ending of Mark is earliest recoverable, and on what evidence?', options: ['16:9–20, present in Sinaiticus and Vaticanus', '16:8; the longer ending is absent from Sinaiticus and Vaticanus and judged non-Markan', 'Mark originally had no ending at all', '16:20, because it narrates appearances'], correct: 1, explanation: 'Textual criticism strongly favours 16:8 as earliest recoverable; its intended meaning remains contested.', claimIds: ['C34', 'C35'], sourceRefs: [{ sourceId: 'metzger-textual-commentary', locator: 'on Mark 16:9–20' }, { sourceId: 'bsb', locator: 'Mark 16:1–8' }] },
+    { id: 'q-mark-ending', unitId: UNIT_ID, question: 'Which ending of Mark is earliest recoverable, and on what evidence?', options: ['16:9–20, present in Sinaiticus and Vaticanus', '16:8; the longer ending is absent from Sinaiticus and Vaticanus and judged non-Markan', 'Mark originally had no ending at all', '16:20, because it narrates appearances'], correct: 1, explanation: 'Textual criticism points strongly toward 16:8 as earliest recoverable; its intended meaning remains contested.', claimIds: ['C34', 'C35'], sourceRefs: [{ sourceId: 'metzger-textual-commentary', locator: 'on Mark 16:9–20' }, { sourceId: 'bsb', locator: 'Mark 16:1–8' }] },
     { id: 'q-majority-consensus', unitId: UNIT_ID, question: 'Empty tomb: majority or consensus, and by what measure?', options: ['Consensus; 75% of scholars agree', 'Majority in Habermas’s author-coded survey of publishing authors (not a random sample, not independently replicated), genuinely split — not consensus', 'Minority in every survey', 'Unanimous among skeptics'], correct: 1, explanation: 'One scholar’s author-coded catalogue of publishing authors, not a random sample and not independently replicated: the population and coding limits travel with the claim; no freestanding percentage is honest.', claimIds: ['C36'], sourceRefs: [{ sourceId: 'habermas-resurrection-research-2005', locator: 'whole paper' }, { sourceId: 'allison-resurrection-2021', locator: 'ch. 6 “The Story of the Tomb: Sunday”' }] },
     { id: 'q-guard', unitId: UNIT_ID, question: 'How should Matthew’s guard at the tomb be used?', options: ['As established fact carrying the case', 'As single-Gospel, apologetically shaped material that must not carry the case', 'As Paul’s earliest evidence', 'As Tacitus’s report'], correct: 1, explanation: 'Source criticism belongs inside the biblical case.', claimIds: ['C38'], sourceRefs: [{ sourceId: 'bsb', locator: 'Matthew 27:62–66; 28:11–15' }, { sourceId: 'allison-resurrection-2021', locator: 'ch. 6 “The Story of the Tomb: Sunday”' }] },
     { id: 'q-grant', unitId: UNIT_ID, question: 'What exactly do Ehrman and Lüdemann grant about appearances?', options: ['That a body rose', 'That followers had experiences they believed were appearances; the cause is disputed', 'That the tomb was empty', 'Nothing at all'], correct: 1, explanation: 'Granting experiences and belief is not granting resurrection; quote-mining that distinction is a defect.', claimIds: ['C39'], sourceRefs: [{ sourceId: 'ehrman-how-jesus-became-god', locator: 'ch. 5 “The Resurrection of Jesus: What We Can Know”' }, { sourceId: 'ludemann-resurrection-christ', locator: 'ch. 4 “The Faith of the Early Christians in Jesus’ Resurrection — Origin and History of a Self-Deception”' }] },
@@ -1284,7 +1285,7 @@ const resurrection: ApologeticsUnit = {
       nextStep: 'Asks what evidence or prior would change the conclusion.',
     }, {
       steelman: '“Your combination is the serious rival: grief visions for some appearances, Scripture rereading for meaning, social reinforcement for persistence, an unknown or removed body or tomb legend for the tomb, and development for details. Each piece explains something.”',
-      answer: '“The resurrection explanation claims one cause for tomb, appearances, early proclamation, and the specific belief-shape — a crucified Messiah raised ahead of all and worshipped as Lord. Compare scope, power, plausibility, and ad-hocness. The combination multiplies independent pieces; resurrection multiplies metaphysical commitment. Which cost is higher depends partly on prior views about God. My verdict: with a non-negligible prior for God acting, resurrection is moderately favoured on scope and ad-hocness; with a near-zero naturalist prior, your combination wins by prior, and I would rather name that than fake a percentage.”',
+      answer: '“The resurrection explanation claims one cause for tomb, appearances, early proclamation, and the specific belief-shape — a crucified Messiah raised ahead of all and worshipped as Lord. Compare scope, power, plausibility, and ad-hocness. The combination multiplies independent pieces; resurrection multiplies metaphysical commitment. Which cost is higher depends partly on prior views about God. My conclusion: with a non-negligible prior for God acting, resurrection is moderately favoured on scope and ad-hocness; with a near-zero naturalist prior, your combination wins by prior, and I would rather name that than fake a percentage.”',
       limits: '“I won’t give a percentage probability as if it were measured. My conclusion is a best-explanation judgment conditional on priors, and Allison shows why honest people can weigh it differently.”',
       tone: '“Which piece of your combination carries most weight for you, and what would change your mind?”',
     }),
@@ -1387,6 +1388,65 @@ const resurrection: ApologeticsUnit = {
   ],
 }
 
+/**
+ * Attach the plain-English entry layer (human-first rebuild,
+ * Dec 28 2026). The home summary becomes the entry invitation;
+ * the first flashcard and first quiz question test the plain
+ * takeaway and are derived from the entry itself, mapped to the
+ * how-to-say claims it summarises, with the rest of the deck
+ * and quiz unchanged behind them.
+ */
+function withEntry(unit: ApologeticsUnit): ApologeticsUnit {
+  const entry = APOLOGETICS_ENTRY[unit.id]
+  if (!entry) return unit
+  const sayClaimIds = [
+    ...new Set(
+      unit.sections
+        .find((s) => s.id === 'how-to-say-it')
+        ?.bullets.flatMap((b) => b.claimIds) ?? [],
+    ),
+  ]
+  const claimIds = sayClaimIds.length > 0 ? sayClaimIds : [unit.coverage[0].claimId]
+  const synthesis = {
+    justification:
+      'Entry-layer takeaway derived from this unit’s cited study-layer bullets, how-to-say and honest-limits material.',
+  }
+  const entryCard = {
+    id: `${unit.id}-entry-card`,
+    unitId: unit.id,
+    front: unit.question,
+    back: entry.sixtySeconds,
+    claimIds,
+    synthesis,
+  }
+  const entryQuiz = {
+    id: `${unit.id}-entry-quiz`,
+    unitId: unit.id,
+    question: 'Which of these should you avoid claiming?',
+    options: [entry.canSay[0], entry.shouldNotClaim[0], entry.canSay[1]],
+    correct: 1,
+    explanation: `That overclaims what the evidence shows. Safer ground: ${entry.canSay[0]}`,
+    claimIds,
+    synthesis,
+  }
+  return {
+    ...unit,
+    entry,
+    summary: entry.invitation,
+    cards: [entryCard, ...unit.cards],
+    quiz: [entryQuiz, ...unit.quiz],
+    coverage: unit.coverage.map((row) =>
+      claimIds.includes(row.claimId)
+        ? {
+            ...row,
+            cardIds: [entryCard.id, ...row.cardIds],
+            quizIds: [entryQuiz.id, ...row.quizIds],
+          }
+        : row,
+    ),
+  }
+}
+
 export const APOLOGETICS_UNITS: ApologeticsUnit[] = [
   ...TRACK_UNITS,
   {
@@ -1394,7 +1454,7 @@ export const APOLOGETICS_UNITS: ApologeticsUnit[] = [
     connections: RESURRECTION_CONNECTIONS,
     objections: RESURRECTION_OBJECTIONS,
   },
-]
+].map(withEntry)
 export const APOLOGETICS_CARDS = APOLOGETICS_UNITS.flatMap((unit) => unit.cards)
 export const APOLOGETICS_QUIZ = APOLOGETICS_UNITS.flatMap((unit) => unit.quiz)
 export const APOLOGETICS_PROMPTS = APOLOGETICS_UNITS.flatMap((unit) => unit.prompts)

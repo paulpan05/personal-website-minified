@@ -23,33 +23,43 @@ attributed to their proponents in parallel. Reading-first,
 with a narrated slide lecture per unit (below).
 
 - **Home** (`/` on apologetics hosts, `/apologetics` on
-  localhost/Workers previews only): track list with derived counts,
-  unit entry with completion state.
-- **Unit** (`/apologetics/<unit>`): objection steelmanned → biblical
-  case → evidence → honest limits → how to say it to a person.
-  Every bullet carries a claim-status badge (below) with a legend
-  in the unit header; contested claims keep the disagreement in
-  the text. Go-deeper reading in recommended order, trade/popular
-  sources labeled.
-- **Overall summary and verdict** (`/apologetics/overall-verdict`,
-  Dec 28, 2026): the curriculum-level verdict across all units,
-  judged blind by an independent agent with no prior context — no
-  site history, owner identity or tradition, or desired outcome in
-  its input, only the topic, task, judging criteria and weighting
-  rules fixed before judging, and an input package of every unit's
-  verdict, evidence bullets with claim-status labels, and cited
-  sources with locators (practice scripts, cards, quiz, and reading
-  lists excluded as derivatives). Direction and weight shipped
-  unaltered in `src/lib/apologetics/overall-verdict.ts`; page
-  framing copy is separate and counts are derived from unit data
-  (`overallVerdictInputStats` / `unitVerdictIndex` /
-  `overallVerdictSourceIndex` in `platform.ts`, test-gated incl.
-  mutations). Landed verdict: the non-Christian critical side more
-  likely right about Christianity's central truth claims,
-  slight-to-moderate weight. Re-judge by re-running the blind
-  protocol end to end; never hand-edit the verdict prose, and
-  re-judge if unit evidence changes materially (the derived counts
-  and bibliography ids on the page will shift, which is the signal).
+  localhost/Workers previews only): plain intro, **Start here**
+  first-month path (`START_HERE` in `platform.ts`, reading time
+  derived from entry word count), conversation path (objection
+  finder reframed by what a friend says), plain track intros and
+  unit invitations, glossary, summary-map link low on the page,
+  counts demoted to a footer line. No aggregate verdict in the
+  hero (test-enforced).
+- **Unit** (`/apologetics/<unit>`): plain-English **entry layer**
+  first (`src/lib/apologetics/entry/track-*.ts`, attached in
+  `content.ts`): why it matters, what your friend might say, short
+  answer, what you can say / not claim, 60-second version, where
+  this lands in plain prose, glossary terms defined. Then optional
+  lecture, then **Go deeper** study layer: objection stated fairly
+  → biblical case → evidence → honest limits → how to say it, every
+  bullet with a plain claim label (broadly agreed / majority view /
+  disputed / framing; stored ids settled/majority/contested/framing
+  in `claim-status.ts`) and citations. Entry claims derive only
+  from the unit's cited bullets/how-to-say/honest-limits; hedges
+  preserved. The readability gate (`readability.ts`, test-enforced
+  incl. known-bad mutations) caps entry words/sentences, bans
+  undefined jargon (glossary in `glossary.ts`), process narration,
+  and verdict stamps. First flashcard/quiz item per unit is
+  entry-derived (plain takeaway / what-not-to-claim); the rest of
+  the deck/quiz is unchanged behind them.
+- **Summary map** (`/apologetics/overall-verdict`, URL kept;
+  human-first rebuild Dec 28, 2026): plain map — where the case is
+  strong / genuinely contested / where critics have the better of
+  it / what would change things (`summary-map.ts`) plus every
+  unit's where-this-lands. It replaces the Dec 28 blind-judge
+  aggregate AI verdict module: no headline direction or weight,
+  AI involvement and training-priors limitation disclosed on the
+  page. Retiring weight-stamped AI verdicts was the owner's
+  purpose decision (scores do not serve lay readers; one model's
+  priors are unmeasured), not an outcome decision — hard ground
+  stays hard on the map. The per-unit verdict bullet remains in
+  data as provenance (coverage maps to it) and is never rendered
+  (`UNIT_VERDICT_HEADING` filter in `ApologeticsApp.tsx`).
 - **Flashcards** (`/apologetics/<unit>/cards`), **quiz**
   (`/apologetics/<unit>/quiz`), **practice**
   (`/apologetics/<unit>/practice[/<promptId>]`): coverage-derived
@@ -124,24 +134,23 @@ Hub client. Code reads per-host credentials via
 Study does not sign you in on Apologetics, but it is the same
 account.
 
-## Governing principle (owner correction Dec 25, 2026)
+## Governing principle (owner corrections Dec 25 + Dec 28, 2026)
 
 Be fair to both Christian and non-Christian vetted claims: apply
-the same evidence standard to every side, steelman both, and
-objectively decide which side is more likely right. The
-curriculum is tradition-neutral — it is not influenced by any
-tradition, Reformed included; no tradition is the standpoint,
-the default, or privileged in labels, cards, quiz answers, or
-model answers, and traditions are named only as attribution,
-stated in parallel with one another. Every unit lands a verdict:
-the final honest-limits bullet, headed "Verdict — which side is
-more likely right", states the verdict and its weight, the
-criteria (evidence quality/independence, explanatory
-scope/power, ad-hocness, prior sensitivity), and what would
-change it. Contested questions get a weight-favours verdict or
-an explicit underdetermination where the evidence really does
-underdetermine; no fake percentages. Practice-lab (Track J)
-verdicts judge method effectiveness. Sexuality, women,
+the same evidence standard to every side, state both at full
+strength, and land plainly where the evidence lands — including
+against the Christian side where it goes there, and explicit
+"not settled" where it genuinely does not settle. No false
+balance, no fake percentages. The curriculum is
+tradition-neutral — no tradition, Reformed included, is the
+standpoint, default, or privileged in labels, cards, quiz
+answers, or model answers; traditions are named only as
+attribution. Since the Dec 28, 2026 human-first rebuild ("rebuild
+everything" after the readability audit), conclusions land as
+plain prose ("Where this lands") plus scholar-consensus labels,
+not AI weight-stamped verdicts: the owner questioned AI judging
+(training priors) and the site's readability for a human without
+context, and ordered the entry-layer rebuild. Sexuality, women,
 exclusivity, politics and prosperity are comparative and
 even-handed under the same rule.
 

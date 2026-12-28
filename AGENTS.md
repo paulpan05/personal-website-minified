@@ -259,28 +259,36 @@ Workers via OpenNext. Canonical origin:
 
 - Apologetics at apologetics.paulpan.net + apologetics.panpaul.com
   root (home `/`, units `/apologetics/<unit>` with cards/quiz/
-  practice, overall summary/verdict `/apologetics/overall-verdict`
-  judged blind Dec 28, 2026 — verdict text in
-  `src/lib/apologetics/overall-verdict.ts` ships unaltered,
-  re-judge via the blind protocol rather than hand-editing;
-  preview home `/apologetics` on dev/preview hosts only);
-  main, study, cooking, and etch hosts 404 those paths, apologetics
-  hosts 404 other apps' paths. Public signed-out, noindex, sign-in
-  only for progress. Progress reuses section-keyed state under key
+  practice, summary map `/apologetics/overall-verdict` — URL kept
+  from the retired aggregate-verdict module; preview home
+  `/apologetics` on dev/preview hosts only); main, study, cooking,
+  and etch hosts 404 those paths, apologetics hosts 404 other
+  apps' paths. Public signed-out, noindex, sign-in only for
+  progress. Progress reuses section-keyed state under key
   `apologetics` (assessment section only — never in Study nav/hub/
-  registry); `/api/state` is surface-scoped. Argument-shaped units
-  are typed data in `src/lib/apologetics/` with per-item citations
-  (Scripture BSB by book/chapter/verse, primary texts and academic
-  books by chapter; trade/popular kinds labeled, popular never sole
-  support) and coverage-derived assessment. BSB citations expand
-  inline to the verbatim public-domain text (cited verses only,
-  generated `src/lib/apologetics/bsb-verses.ts` via `npm run bsb`,
+  registry); `/api/state` is surface-scoped. Human-first rebuild
+  Dec 28, 2026 (owner: "rebuild everything" after readability
+  audit): every unit has a plain-English entry layer
+  (`src/lib/apologetics/entry/`, gate in `readability.ts` +
+  `glossary.ts`: word/sentence budgets, no undefined jargon, no
+  process narration, no verdict stamps) over the cited study
+  layer; conclusions land as plain prose + plain claim labels
+  (broadly agreed/majority view/disputed/framing), AI
+  weight-stamped verdicts retired (verdict bullet stays in data
+  as provenance, never rendered); home is start-here +
+  conversation path, summary map off the hero with AI/priors
+  disclosure. Argument-shaped units are typed data in
+  `src/lib/apologetics/` with per-item citations (Scripture BSB by
+  book/chapter/verse, primary texts and academic books by chapter;
+  trade/popular kinds labeled, popular never sole support) and
+  coverage-derived assessment. BSB citations expand inline to the
+  verbatim public-domain text (cited verses only, generated
+  `src/lib/apologetics/bsb-verses.ts` via `npm run bsb`,
   lazy-loaded chunk; `npm run citations` gates locator coverage —
   rerun the generator after adding a Scripture citation). Shared
-  auth serves on
-  apologetics hosts; Google SSO uses its own Google Cloud project
-  per surface (`APOLOGETICS_GOOGLE_*` — client ID plain var in
-  `wrangler.jsonc`, secret dashboard-only; project
+  auth serves on apologetics hosts; Google SSO uses its own Google
+  Cloud project per surface (`APOLOGETICS_GOOGLE_*` — client ID
+  plain var in `wrangler.jsonc`, secret dashboard-only; project
   `apologetics-518804` done Dec 24, 2026; never add apologetics
   URIs to the Study client). Owner approved full rollout
   Dec 25, 2026: merged, apologetics.* custom domains added,
@@ -288,9 +296,12 @@ Workers via OpenNext. Canonical origin:
   all 70 units live, each with a narrated slide lecture (R2
   `apologetics/<unit>/lecture.*`, manifest in
   `src/lib/apologetics/lecture.ts`, served via
-  `/api/apologetics-lecture/...`); no standalone audio-only
-  narration (owner decision Dec 25, 2026 — storage). Full
-  detail: `docs/apologetics.md`.
+  `/api/apologetics-lecture/...`); lecture audio/slides were NOT
+  regenerated in the human-first rebuild (chapter display titles
+  renamed in the manifest only; narration still contains the old
+  verdict wording). No standalone audio-only narration (owner
+  decision Dec 25, 2026 — storage). Full detail:
+  `docs/apologetics.md`.
 ## Travel (owner-only destination prep)
 
 - Travel at travel.paulpan.net + travel.panpaul.com root

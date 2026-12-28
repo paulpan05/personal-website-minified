@@ -52,10 +52,14 @@ export function ApologeticsLecturePlayer({
       : apologeticsLectureFileUrl(lecture.unitId, file)
 
   return (
-    <section className="apologetics-card" aria-label="Watch this unit">
-      <h2>Lecture</h2>
+    <section className="apologetics-card" aria-label="Watch or listen">
+      <h2>Prefer to watch or listen?</h2>
+      <p>
+        The same material as narrated slides, if you learn better by
+        ear. Optional — the short version above is enough to start.
+      </p>
       <p className="apologetics-meta">
-        {`Narrated slides for this unit's reading · ${formatDuration(lecture.durationSec)}`}
+        {`About ${Math.max(1, Math.round(lecture.durationSec / 60))} minutes`}
       </p>
       <video
         ref={videoRef}
@@ -78,6 +82,8 @@ export function ApologeticsLecturePlayer({
         )}
       </video>
       {lecture.chapters.length > 0 && (
+        <details className="apologetics-chapters-details">
+          <summary>Jump to a part</summary>
         <ol className="apologetics-chapters">
           {lecture.chapters.map((chapter) => (
             <li key={`${chapter.startSec}-${chapter.title}`}>
@@ -99,6 +105,7 @@ export function ApologeticsLecturePlayer({
             </li>
           ))}
         </ol>
+        </details>
       )}
       <p className="apologetics-actions">
         <a

@@ -14,6 +14,51 @@ import type {
  * directly (tests/apologetics.spec.ts).
  */
 
+/* --------------------------- Start here --------------------------- */
+
+/**
+ * The first-month path (human-first rebuild, Dec 28 2026): a
+ * named order for a beginner, one unit a week or so. Ids are
+ * resolved against unit data at render; a missing id is a test
+ * failure, never a silent hole. Reading time is derived from
+ * the entry layer's word count, not hand-stated.
+ */
+export const START_HERE: ReadonlyArray<{ unitId: string; note: string }> = [
+  {
+    unitId: 'foundations-what-apologetics-is',
+    note: 'What this is for, and what it is not.',
+  },
+  {
+    unitId: 'foundations-ethics-tone',
+    note: 'How to stay gentle and honest under pressure.',
+  },
+  {
+    unitId: 'resurrection-empty-tomb-appearances',
+    note: 'The centre of the faith, and the evidence for it.',
+  },
+  {
+    unitId: 'logical-vs-evidential-evil',
+    note: 'The hardest objection, faced without flinching.',
+  },
+  {
+    unitId: 'scripture-canon-formation',
+    note: '“Didn’t the church just pick the books it liked?”',
+  },
+  {
+    unitId: 'islam-quran-jesus',
+    note: 'One other faith, stated as its followers would.',
+  },
+  {
+    unitId: 'three-sentence-two-minute-responses',
+    note: 'Saying it briefly, kindly, and well.',
+  },
+]
+
+/** Honest reading-time estimate for an entry layer, in minutes. */
+export function entryReadingMinutes(words: number): number {
+  return Math.max(1, Math.round(words / 180))
+}
+
 /* ------------------------- Objection finder ------------------------- */
 
 export interface ObjectionIndexEntry {
@@ -200,144 +245,18 @@ export function apologeticsCardPool(
   return units.flatMap((unit) => unit.cards)
 }
 
-/* ----------------------- Overall verdict -------------------------- */
+/* ------------------ Retired verdict bullet ------------------ */
 
-/** Heading of the verdict bullet every unit lands in honest limits. */
+/**
+ * Heading of the AI weight-stamped verdict bullet each unit
+ * landed in honest limits before the human-first rebuild
+ * (Dec 28, 2026). The bullet stays in the data as provenance
+ * (coverage claims map to it), but it is never rendered: the
+ * entry layer's plain "Where this lands" replaces it, because
+ * a weight stamp from one AI model — training priors included,
+ * unmeasured — does not serve a lay reader. The summary map at
+ * /apologetics/overall-verdict likewise carries no aggregate
+ * score. Do not re-render this bullet.
+ */
 export const UNIT_VERDICT_HEADING =
   'Verdict — which side is more likely right'
-
-/**
- * Sections that carry evidential weight for the overall verdict.
- * `how-to-say-it` is practice script, excluded from the blind
- * judge's input package as a derivative (like cards and quiz).
- */
-export const OVERALL_VERDICT_EVIDENCE_SECTIONS: readonly ArgumentSectionId[] =
-  ['objection', 'biblical-case', 'evidence', 'honest-limits']
-
-export interface UnitVerdictEntry {
-  unitId: string
-  unitTitle: string
-  trackId: ApologeticsUnit['trackId']
-  /** Verdict bullet text, direction and weight as landed. */
-  verdict: string
-  status: ClaimStatus
-  /** Unit page anchor for the honest-limits section. */
-  href: string
-}
-
-/**
- * Every unit's verdict bullet, in curriculum order. Derived from
- * unit data: a unit without exactly one verdict bullet contributes
- * no entry, which the content test treats as a failure (the count
- * must equal the unit count).
- */
-export function unitVerdictIndex(
-  units: readonly ApologeticsUnit[],
-): UnitVerdictEntry[] {
-  const entries: UnitVerdictEntry[] = []
-  for (const unit of units) {
-    const verdicts = unit.sections.flatMap((section) =>
-      section.bullets.filter((b) => b.heading === UNIT_VERDICT_HEADING),
-    )
-    if (verdicts.length !== 1) continue
-    entries.push({
-      unitId: unit.id,
-      unitTitle: unit.title,
-      trackId: unit.trackId,
-      verdict: verdicts[0].text,
-      status: verdicts[0].status,
-      href: `/apologetics/${unit.id}#${argumentSectionAnchor('honest-limits')}`,
-    })
-  }
-  return entries
-}
-
-export interface OverallVerdictInputStats {
-  units: number
-  evidenceBullets: number
-  citations: number
-  distinctSources: number
-}
-
-/**
- * Size of the evidence package the overall verdict was judged from,
- * derived from current unit data so the page copy cannot go stale
- * silently (a changed count means the verdict should be re-judged).
- */
-export function overallVerdictInputStats(
-  units: readonly ApologeticsUnit[],
-): OverallVerdictInputStats {
-  let evidenceBullets = 0
-  let citations = 0
-  const sources = new Set<string>()
-  for (const unit of units) {
-    for (const section of unit.sections) {
-      if (!OVERALL_VERDICT_EVIDENCE_SECTIONS.includes(section.id)) continue
-      for (const bullet of section.bullets) {
-        evidenceBullets += 1
-        for (const ref of bullet.sourceRefs ?? []) {
-          citations += 1
-          sources.add(ref.sourceId)
-        }
-      }
-    }
-  }
-  return {
-    units: units.length,
-    evidenceBullets,
-    citations,
-    distinctSources: sources.size,
-  }
-}
-
-/**
- * Bibliography ids (S1, S2, …) as assigned in the blind judge's
- * input package: first-citation order over the evidence sections,
- * in curriculum order. Lets the page resolve the judge's [S…]
- * citations back to registry sources. Derived, never hand-listed;
- * if unit data changes the ids shift, which is exactly why the
- * overall verdict must then be re-judged rather than patched.
- */
-export function overallVerdictSourceIndex(
-  units: readonly ApologeticsUnit[],
-): Map<string, string> {
-  const index = new Map<string, string>()
-  const seen = new Set<string>()
-  for (const unit of units) {
-    for (const section of unit.sections) {
-      if (!OVERALL_VERDICT_EVIDENCE_SECTIONS.includes(section.id)) continue
-      for (const bullet of section.bullets) {
-        for (const ref of bullet.sourceRefs ?? []) {
-          if (seen.has(ref.sourceId)) continue
-          seen.add(ref.sourceId)
-          index.set(`S${index.size + 1}`, ref.sourceId)
-        }
-      }
-    }
-  }
-  return index
-}
-
-/**
- * Bibliography ids cited in a text, expanding ranges (S200–S201)
- * and comma lists, in first-mention order.
- */
-export function citedBibliographyIds(text: string): string[] {
-  const ids: string[] = []
-  const push = (n: number) => {
-    const id = `S${n}`
-    if (!ids.includes(id)) ids.push(id)
-  }
-  for (const bracket of text.matchAll(/\[([^\]]*S\d[^\]]*)\]/g)) {
-    for (const part of bracket[1].split(',')) {
-      const range = part.trim().match(/^S(\d+)[–-]S(\d+)$/)
-      if (range) {
-        for (let n = Number(range[1]); n <= Number(range[2]); n++) push(n)
-        continue
-      }
-      const single = part.trim().match(/^S(\d+)$/)
-      if (single) push(Number(single[1]))
-    }
-  }
-  return ids
-}

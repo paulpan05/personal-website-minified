@@ -1,0 +1,301 @@
+import { GLOSSARY_BY_TERM } from '@/lib/apologetics/glossary'
+import type { UnitEntry } from '@/lib/apologetics/types'
+
+/**
+ * Executable readability gate for the entry layer (human-first
+ * rebuild, Dec 28 2026). The old gates measured completeness —
+ * citations, labels, coverage — and passed while a lay reader
+ * could not read the page. This gate measures the front door:
+ * word and sentence budgets, undefined jargon, process
+ * narration, and verdict stamps. It is a proxy, not proof of
+ * comprehension; the human task test remains the real check
+ * (simulated cold reads are labelled as simulated, never as a
+ * human test). The test suite feeds it known-bad fixtures to
+ * prove it can fail before trusting its pass.
+ */
+
+export const ENTRY_MAX_WORDS = 900
+export const ENTRY_MAX_AVG_SENTENCE_WORDS = 20
+export const ENTRY_MAX_LONG_SENTENCE_SHARE = 0.1
+export const LONG_SENTENCE_WORDS = 25
+export const SHORT_ANSWER_MIN_WORDS = 150
+export const SHORT_ANSWER_MAX_WORDS = 250
+
+/**
+ * Jargon watch-list: terms a lay reader cannot be assumed to
+ * know. Using one is allowed only when the glossary defines it
+ * (the page then links it); anything else fails the gate.
+ * Deliberately broader than the glossary so new jargon cannot
+ * slip in undefined.
+ */
+export const JARGON_TERMS: readonly string[] = [
+  'apologetics',
+  'canon',
+  'deuterocanon',
+  'deuterocanonical',
+  'manuscript',
+  'manuscripts',
+  'textual criticism',
+  'inerrancy',
+  'inspiration',
+  'hermeneutics',
+  'hermeneutical',
+  'exegesis',
+  'eisegesis',
+  'theodicy',
+  'eschatology',
+  'soteriology',
+  'presupposition',
+  'presuppositions',
+  'presuppositional',
+  'worldview',
+  'naturalism',
+  'naturalist',
+  'scientism',
+  'cosmological argument',
+  'fine-tuning',
+  'ontological argument',
+  'moral argument',
+  'minimal facts',
+  'karma',
+  'moksha',
+  'nirvana',
+  'reincarnation',
+  'rebirth',
+  'pluralism',
+  'exclusivity',
+  'hell',
+  'trinity',
+  'incarnation',
+  'atonement',
+  'resurrection',
+  'gospel',
+  'gospels',
+  'apostle',
+  'apostles',
+  'apostolic',
+  'messiah',
+  'prophecy',
+  'prophecies',
+  'miracle',
+  'miracles',
+  'hiddenness',
+  'fallacy',
+  'fallacies',
+  'burden of proof',
+  'steelman',
+  // Watch-list terms with no glossary entry: use fails the gate
+  // until someone defines them in plain words or rewrites.
+  'pluriformity',
+  'apophatic',
+  'axis',
+  'ad hoc',
+  'ad-hoc',
+  'prior',
+  'priors',
+  'contested',
+  'settled',
+  'framing',
+  'synthesis',
+  'teleological',
+  'cumulative case',
+  'antilegomena',
+  'herem',
+  'vorlage',
+  'vorlagen',
+  'tripartite',
+  'jamnia',
+  'qumran',
+  'samsara',
+  'soteriological',
+  'eschatological',
+  'christology',
+  'pneumatology',
+  'ecclesiology',
+  'hamartiology',
+  'dispensationalism',
+  'cessationism',
+  'complementarian',
+  'egalitarian',
+  'universalism',
+  'annihilationism',
+  'premillennial',
+  'amillennial',
+  'postmillennial',
+]
+
+/** Process narration and audit-system language: never for readers. */
+export const PROCESS_NARRATION: readonly RegExp[] = [
+  /\brebuilt with\b/i,
+  /\bchecklist\b/i,
+  /\bassessed\b/i,
+  /\bcoverage\b/i,
+  /\bsm-2\b/i,
+  /\bdue queue\b/i,
+  /\brubric\b/i,
+  /\bthis unit (?:teaches|trains|lands)\b/i,
+  /\bcurriculum\b/i,
+  /\bflashcards?\b/i,
+  /\bquiz\b/i,
+]
+
+/** AI weight-stamped verdict language: retired Dec 28, 2026. */
+export const VERDICT_STAMPS: readonly RegExp[] = [
+  /\bverdict\b/i,
+  /\bmore likely right\b/i,
+  /\bslight-to-moderate\b/i,
+  /\bmoderately favou?rs?\b/i,
+  /\bstrongly favou?rs?\b/i,
+  /\bslightly favou?rs?\b/i,
+  /\bsplit by axis\b/i,
+  /\bprior[- ]sensitive\b/i,
+  /\bunderdetermined\b/i,
+  /\bweight(?:ed)? (?:favou?rs?|against)\b/i,
+]
+
+export function entryText(entry: UnitEntry): string {
+  return [
+    entry.invitation,
+    entry.whyItMatters,
+    entry.friendSays,
+    entry.shortAnswer,
+    ...entry.canSay,
+    ...entry.shouldNotClaim,
+    entry.sixtySeconds,
+    entry.whereThisLands,
+  ].join(' ')
+}
+
+export function wordCount(text: string): number {
+  return text.split(/\s+/).filter(Boolean).length
+}
+
+/**
+ * Sentence split tolerant of the abbreviations entry writing
+ * actually uses (book names with numbers, "e.g."). Writers are
+ * told to avoid abbreviations; this keeps the metric honest
+ * when one slips through.
+ */
+export function sentences(text: string): string[] {
+  const protectedText = text
+    .replace(/\be\.g\./gi, 'eg')
+    .replace(/\bi\.e\./gi, 'ie')
+    .replace(/\b(?:Dr|Mr|Mrs|Ms|St)\./g, (m) => m.slice(0, -1))
+  return protectedText
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9“"‘'(])/)
+    .map((s) => s.trim())
+    .filter(Boolean)
+}
+
+function termPattern(term: string): RegExp {
+  const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  return new RegExp(`\\b${escaped}\\b`, 'i')
+}
+
+/** Glossary terms actually used in a text, for linking/rendering. */
+export function glossaryTermsUsed(text: string): string[] {
+  const used: string[] = []
+  for (const [term, entry] of GLOSSARY_BY_TERM) {
+    if (termPattern(term).test(text) && !used.includes(entry.term)) {
+      used.push(entry.term)
+    }
+  }
+  return used
+}
+
+/**
+ * Gate one entry layer. Returns one error string per violation
+ * (empty = pass). `unitId` prefixes errors so a failure names
+ * the unit.
+ */
+export function entryReadabilityErrors(
+  unitId: string,
+  entry: UnitEntry,
+): string[] {
+  const errors: string[] = []
+  const text = entryText(entry)
+  const words = wordCount(text)
+  if (words > ENTRY_MAX_WORDS) {
+    errors.push(`${unitId}: entry is ${words} words (max ${ENTRY_MAX_WORDS})`)
+  }
+  const shortWords = wordCount(entry.shortAnswer)
+  if (
+    shortWords < SHORT_ANSWER_MIN_WORDS ||
+    shortWords > SHORT_ANSWER_MAX_WORDS
+  ) {
+    errors.push(
+      `${unitId}: short answer is ${shortWords} words (${SHORT_ANSWER_MIN_WORDS}–${SHORT_ANSWER_MAX_WORDS})`,
+    )
+  }
+  const parts = sentences(text)
+  if (parts.length > 0) {
+    const lengths = parts.map(wordCount)
+    const avg = lengths.reduce((a, b) => a + b, 0) / lengths.length
+    if (avg > ENTRY_MAX_AVG_SENTENCE_WORDS) {
+      errors.push(
+        `${unitId}: average sentence ${avg.toFixed(1)} words (max ${ENTRY_MAX_AVG_SENTENCE_WORDS})`,
+      )
+    }
+    const long = lengths.filter((n) => n > LONG_SENTENCE_WORDS).length
+    if (long / lengths.length > ENTRY_MAX_LONG_SENTENCE_SHARE) {
+      errors.push(
+        `${unitId}: ${long}/${lengths.length} sentences over ${LONG_SENTENCE_WORDS} words (max ${ENTRY_MAX_LONG_SENTENCE_SHARE * 100}%)`,
+      )
+    }
+  }
+  for (const term of JARGON_TERMS) {
+    if (termPattern(term).test(text) && !GLOSSARY_BY_TERM.has(term)) {
+      errors.push(`${unitId}: undefined jargon term "${term}"`)
+    }
+  }
+  for (const pattern of PROCESS_NARRATION) {
+    if (pattern.test(text)) {
+      errors.push(`${unitId}: process narration matches ${pattern}`)
+    }
+  }
+  for (const pattern of VERDICT_STAMPS) {
+    if (pattern.test(text)) {
+      errors.push(`${unitId}: verdict stamp matches ${pattern}`)
+    }
+  }
+  if (entry.canSay.length < 2) {
+    errors.push(`${unitId}: canSay needs at least 2 items`)
+  }
+  if (entry.shouldNotClaim.length < 2) {
+    errors.push(`${unitId}: shouldNotClaim needs at least 2 items`)
+  }
+  // Counts in entry copy go stale; numbers that are facts of the
+  // topic (dates, chapter numbers) are fine, system counts are not.
+  if (/\b\d+\s+(?:units|flashcards|quiz questions|practice prompts|cards)\b/i.test(text)) {
+    errors.push(`${unitId}: system count in entry copy`)
+  }
+  return errors
+}
+
+/**
+ * Rendered-text gate: catches label duplication and boilerplate
+ * collisions that only exist after labels join their values
+ * (the "Alternative: Alternative" class). Input is concatenated
+ * rendered copy; checks duplicated adjacent words and repeated
+ * heading phrases beyond a small budget.
+ */
+export function renderedTextErrors(
+  label: string,
+  rendered: string,
+): string[] {
+  const errors: string[] = []
+  const dup = rendered.match(/\b(\w{3,})[:\s]+\1\b/i)
+  if (dup) errors.push(`${label}: duplicated adjacent word "${dup[0]}"`)
+  for (const phrase of [
+    'What you can say',
+    'What not to claim',
+    'Where this lands',
+    'Go deeper',
+  ]) {
+    const count = rendered.split(phrase).length - 1
+    if (count > 2) {
+      errors.push(`${label}: heading "${phrase}" repeated ${count} times`)
+    }
+  }
+  return errors
+}

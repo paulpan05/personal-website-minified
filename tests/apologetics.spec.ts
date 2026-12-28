@@ -5,6 +5,7 @@ import {
 } from "../src/lib/apologetics/content";
 import {
 	CLAIM_STATUSES,
+	CLAIM_STATUS_PLAIN,
 	claimStatusCounts,
 	claimStatusErrors,
 } from "../src/lib/apologetics/claim-status";
@@ -18,16 +19,18 @@ import {
 	apologeticsCardPool,
 	argumentMapEdges,
 	argumentSectionAnchor,
-	citedBibliographyIds,
 	filterObjections,
 	objectionIndex,
 	objectionSettings,
-	overallVerdictInputStats,
-	overallVerdictSourceIndex,
 	repeatedLabelErrors,
-	unitVerdictIndex,
+	UNIT_VERDICT_HEADING,
 } from "../src/lib/apologetics/platform";
-import { OVERALL_VERDICT_SECTIONS } from "../src/lib/apologetics/overall-verdict";
+import { SUMMARY_MAP_SECTIONS } from "../src/lib/apologetics/summary-map";
+import {
+	entryReadabilityErrors,
+	renderedTextErrors,
+} from "../src/lib/apologetics/readability";
+import { START_HERE } from "../src/lib/apologetics/platform";
 import {
 	buildCardQueue,
 	dueCardCounts,
@@ -87,17 +90,17 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 			"honest-limits",
 			"how-to-say-it",
 		]);
-		// Governing principle: every unit lands an objective verdict
-		// (final honest-limits bullet), tradition-neutral — no
-		// "[Reformed distinctive]" standpoint labels anywhere.
+		// Human-first rebuild: every unit lands plainly in its
+		// entry layer ("Where this lands"); the retired AI
+		// weight-stamped verdict bullet remains in data as
+		// provenance only and is never rendered (UI test below).
+		// Tradition-neutral — no "[Reformed distinctive]" labels.
+		if (unit.entry) {
+			expect(unit.entry.whereThisLands.length, unit.id).toBeGreaterThan(40);
+		}
 		const limits = unit.sections.find((s) => s.id === "honest-limits");
 		const verdict = limits?.bullets[limits.bullets.length - 1];
-		expect(verdict?.heading, unit.id).toContain(
-			"Verdict — which side is more likely right",
-		);
-		expect(verdict?.text.toLowerCase(), unit.id).toContain(
-			"what would change",
-		);
+		expect(verdict?.heading, unit.id).toBe(UNIT_VERDICT_HEADING);
 		const unitText = JSON.stringify(unit);
 		expect(unitText, unit.id).not.toContain("[Reformed distinctive]");
 		const ids = [
@@ -499,18 +502,30 @@ test("claim status: every bullet labeled, gate fails on known-bad", async ({
 			(UNIT.connections ?? []).filter((c) => c.status === status).length,
 		]),
 	) as Record<(typeof CLAIM_STATUSES)[number], number>;
+	// The retired verdict bullet (one contested bullet) is in the
+	// data but never rendered, so rendered badges are one fewer.
+	const renderedBullets = UNIT.sections.reduce(
+		(n, s) =>
+			n + s.bullets.filter((b) => b.heading !== UNIT_VERDICT_HEADING).length,
+		0,
+	);
 	for (const status of CLAIM_STATUSES) {
 		await expect(
 			page.locator(`.apologetics-legend .apologetics-badge-${status}`),
-		).toHaveText(status);
+		).toHaveText(CLAIM_STATUS_PLAIN[status]);
+		const hidden = UNIT.sections
+			.flatMap((s) => s.bullets)
+			.filter(
+				(b) => b.heading === UNIT_VERDICT_HEADING && b.status === status,
+			).length;
 		await expect(
 			page.locator(
 				`.apologetics-bullets .apologetics-badge-${status}`,
 			),
-		).toHaveCount(counts[status] + connectionCounts[status]);
+		).toHaveCount(counts[status] - hidden + connectionCounts[status]);
 	}
 	await expect(page.locator(".apologetics-bullets .apologetics-badge")).toHaveCount(
-		bullets + (UNIT.connections ?? []).length,
+		renderedBullets + (UNIT.connections ?? []).length,
 	);
 });
 
@@ -523,7 +538,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	await expect(
 		page.getByRole("heading", { name: "Apologetics", exact: true }),
 	).toBeVisible();
-	await expect(page.getByText("Curriculum tracks")).toBeVisible();
+	await expect(page.getByText("Browse by topic")).toBeVisible();
 
 	// Home -> unit reading.
 	await page.locator(`a[href="/apologetics/${UNIT.id}"]`).first().click();
@@ -541,10 +556,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	).toBeVisible();
 
 	// Unit -> cards: reveal and grade the first card.
-	await page
-		.locator(".apologetics-header")
-		.getByRole("link", { name: "Flashcards" })
-		.click();
+	await page.getByRole("link", { name: "Flashcards" }).last().click();
 	await expect(page.getByText("Card 1 of")).toBeVisible();
 	await page.getByRole("button", { name: "Reveal answer" }).click();
 	await page.getByRole("button", { name: "Good" }).click();
@@ -557,10 +569,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	).toBeVisible();
 
 	// Unit -> quiz: answer through to a result.
-	await page
-		.locator(".apologetics-header")
-		.getByRole("link", { name: "Quiz", exact: true })
-		.click();
+	await page.getByRole("link", { name: "Quiz", exact: true }).last().click();
 	await expect(page.getByText("Question 1 of")).toBeVisible();
 	for (let i = 0; i < UNIT.quiz.length; i++) {
 		await page.locator(".apologetics-option:not([disabled])").first().click();
@@ -590,9 +599,9 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	expect(local.cards.length).toBeGreaterThan(0);
 
 	// Quiz -> practice list -> prompt page renders rubric stages.
-	await page.getByRole("link", { name: "Practice prompts" }).click();
+	await page.getByRole("link", { name: "Practise saying it" }).click();
 	await expect(
-		page.getByText(/judged on accuracy and gentleness/),
+		page.getByText(/Gentleness is not optional/),
 	).toBeVisible();
 	await page
 		.getByRole("link", { name: /Extraordinary claims/ })
@@ -610,7 +619,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	// Back to practice list, then unit, then home.
 	await page.getByRole("link", { name: "← All prompts" }).click();
 	await expect(
-		page.getByText(/judged on accuracy and gentleness/),
+		page.getByText(/Gentleness is not optional/),
 	).toBeVisible();
 	await page.goto("/apologetics");
 	await expect(page.getByText("completed").first()).toBeVisible();
@@ -811,10 +820,12 @@ test("objection finder UI: search, setting filter, section deep link", async ({
 	await page.setViewportSize({ width: 390, height: 844 });
 	await page.goto("/apologetics");
 	await expect(
-		page.getByRole("link", { name: `Objection finder (${index.length})` }),
+		page.getByRole("link", {
+			name: `Find what they say (${index.length} objections)`,
+		}),
 	).toBeVisible();
-	await expect(page.getByRole("link", { name: /Review due \(\d+ due/ })).toBeVisible();
-	await page.getByRole("link", { name: /Objection finder/ }).click();
+	await expect(page.getByRole("link", { name: /Keep it fresh \(\d+ cards to review\)/ })).toBeVisible();
+	await page.getByRole("link", { name: /Find what they say/ }).click();
 	await expect(page).toHaveURL(/\/apologetics\/objections$/);
 	await expect(page.locator(".apologetics-objection")).toHaveCount(index.length);
 
@@ -878,7 +889,7 @@ test("argument map UI: diagram edges + text table alternative", async ({
 	await expect(rows.first()).toContainText(edges[0].relation);
 	await expect(rows.first()).toContainText(edges[0].to);
 	await expect(rows.first()).toContainText(edges[0].alternative);
-	await expect(rows.first()).toContainText(edges[0].status);
+	await expect(rows.first()).toContainText(CLAIM_STATUS_PLAIN[edges[0].status]);
 	expect(await clippingFailures(page)).toEqual([]);
 });
 
@@ -923,7 +934,7 @@ test("review queue UI: signed-out due card, cap held, SM-2 grade saved", async (
 	);
 	await page.setViewportSize({ width: 390, height: 844 });
 	await page.goto("/apologetics/review");
-	await expect(page.getByText(/1 due for review · 0 new today/)).toBeVisible();
+	await expect(page.getByText(/1 to review · 0 new today/)).toBeVisible();
 	await expect(page.locator(`[data-card-id="${dueCard.id}"]`)).toBeVisible();
 	await page.getByRole("button", { name: "Reveal answer" }).click();
 	// Hard/Good/Easy all present alongside Again.
@@ -1098,103 +1109,172 @@ test("BSB citation expands inline: text, attribution, cap, clipping", async ({
 	await expect.poll(() => clippingFailures(page), { message: "390px full chapter" }).toEqual([]);
 });
 
-test("overall verdict: blind-judge sections, derived index, mutation fails", () => {
-	// The eight sections the blind judge was asked for, in order.
-	expect(OVERALL_VERDICT_SECTIONS.map((s) => s.title)).toEqual([
-		"Overall verdict",
-		"Summary by cluster",
-		"Strongest ground",
-		"Weakest ground and concessions",
-		"Source-base audit",
-		"Dependence and double-counting",
-		"What would change this verdict",
-		"How this verdict was weighted",
+test("summary map: plain sections, no aggregate score, derived index", () => {
+	expect(SUMMARY_MAP_SECTIONS.map((s) => s.title)).toEqual([
+		"Where the case is strong",
+		"Where it is genuinely contested",
+		"Where critics currently have the better of it",
+		"What would change this map",
 	]);
-	const judgeText = OVERALL_VERDICT_SECTIONS.flatMap((section) =>
-		section.blocks.flatMap((block) =>
-			block.kind === "list" ? block.items : [block.text],
-		),
-	).join("\n");
-	// Direction and weight as landed, shipped unaltered.
-	expect(judgeText).toContain(
-		"the non-Christian critical side is more likely right about Christianity’s central truth claims, with slight-to-moderate weight",
-	);
-	// No duplicated adjacent words in the rendered verdict text
-	// (the rendered-label defect class), allowlist as in platform.
-	for (const m of judgeText.matchAll(/\b([A-Za-z]{2,})[-\s]+\1\b/gi)) {
-		expect(
-			["good good", "steelman steelman", "ii ii"],
-			`duplicated word "${m[0]}"`,
-		).toContain(`${m[1].toLowerCase()} ${m[1].toLowerCase()}`);
-	}
-	// Every unit contributes exactly one verdict; count is derived.
-	const verdicts = unitVerdictIndex(APOLOGETICS_UNITS);
-	expect(verdicts.length).toBe(APOLOGETICS_UNITS.length);
-	expect(unitVerdictIndex(APOLOGETICS_UNITS.slice(1)).length).toBe(
-		verdicts.length - 1,
-	);
-	for (const entry of verdicts) {
-		expect(entry.verdict.length, entry.unitId).toBeGreaterThan(0);
-		expect(entry.href).toBe(
-			`/apologetics/${entry.unitId}#${argumentSectionAnchor("honest-limits")}`,
-		);
-	}
-	// Static overall-verdict segment never collides with a unit id.
+	const mapText = SUMMARY_MAP_SECTIONS.flatMap((s) => [
+		...s.paragraphs,
+		...(s.items ?? []),
+	]).join("\n");
+	// No headline direction or weight stamp anywhere on the map.
+	expect(mapText).not.toMatch(/verdict|more likely right|slight-to-moderate/i);
+	// Hard parts stay hard (retirement is purpose, not outcome).
+	expect(mapText).toContain("Suffering is the hardest");
+	expect(mapText).toContain("honestly disputed");
+	// Static overall-verdict segment never collides with a unit id;
+	// URL kept so existing links keep working.
 	expect(APOLOGETICS_UNITS.some((u) => u.id === "overall-verdict")).toBe(
 		false,
 	);
-	// Input-package stats and bibliography ids are derived from the
-	// same unit data the judge saw; dropping a unit must shrink them.
-	const stats = overallVerdictInputStats(APOLOGETICS_UNITS);
-	expect(stats.units).toBe(APOLOGETICS_UNITS.length);
-	expect(stats.evidenceBullets).toBeGreaterThan(0);
-	expect(stats.distinctSources).toBeGreaterThan(0);
-	expect(
-		overallVerdictInputStats(APOLOGETICS_UNITS.slice(1)).evidenceBullets,
-	).toBeLessThan(stats.evidenceBullets);
-	const sourceIndex = overallVerdictSourceIndex(APOLOGETICS_UNITS);
-	expect(sourceIndex.size).toBe(stats.distinctSources);
-	// Every [S…] citation in the judge text resolves to a registry
-	// source (ranges expanded).
-	const cited = citedBibliographyIds(judgeText);
-	expect(cited.length).toBeGreaterThan(0);
-	for (const bibId of cited) {
-		const sourceId = sourceIndex.get(bibId);
-		expect(sourceId, bibId).toBeDefined();
-		expect(SOURCE_BY_ID.has(sourceId!), bibId).toBe(true);
+	// Units with entries contribute where-this-lands to the index.
+	for (const unit of APOLOGETICS_UNITS.filter((u) => u.entry)) {
+		expect(unit.entry?.whereThisLands, unit.id).toBeTruthy();
 	}
 });
 
-test("overall verdict UI: home link, verdict renders, back navigation", async ({
+test("summary map UI: lower home link, plain map, AI disclosure, back", async ({
 	page,
 }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
 	await page.goto("/apologetics");
 	await page
-		.getByRole("link", { name: "Overall summary and verdict" })
+		.getByRole("link", { name: "Where the case is strong, and where it is hard" })
 		.first()
 		.click();
 	await expect(page).toHaveURL(/\/apologetics\/overall-verdict$/);
 	await expect(
 		page.getByRole("heading", {
-			name: "Overall summary and verdict",
+			name: "Where the case is strong, and where it is hard",
 			exact: true,
 		}),
 	).toBeVisible();
-	await expect(page.getByText(/judged blind/i).first()).toBeVisible();
-	await expect(
-		page.getByText(/slight-to-moderate weight/).first(),
-	).toBeVisible();
-	for (const section of OVERALL_VERDICT_SECTIONS) {
+	await expect(page.getByText(/no single headline score/i)).toBeVisible();
+	await expect(page.getByText(/training/i).first()).toBeVisible();
+	await expect(page.getByText(/slight-to-moderate/)).toHaveCount(0);
+	for (const section of SUMMARY_MAP_SECTIONS) {
 		await expect(
 			page.getByRole("heading", { name: section.title, exact: true }),
 		).toBeVisible();
 	}
 	await expect(
-		page.getByRole("heading", { name: "Unit verdicts", exact: true }),
+		page.getByRole("heading", { name: "Topic by topic: where each one lands" }),
 	).toBeVisible();
 	expect(await clippingFailures(page)).toEqual([]);
-	// Back to the apologetics home via visible navigation.
 	await page.getByRole("link", { name: "← Apologetics", exact: true }).click();
-	await expect(page.getByText("Curriculum tracks")).toBeVisible();
+	await expect(page.getByText("Browse by topic")).toBeVisible();
+});
+
+test("unit UI: entry layer first, retired verdict bullet not rendered", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(UNIT_PATH);
+	await expect(
+		page.getByRole("heading", { name: "Why it matters" }),
+	).toBeVisible();
+	await expect(
+		page.getByRole("heading", { name: "What your friend might say" }),
+	).toBeVisible();
+	await expect(
+		page.getByRole("heading", { name: "Where this lands" }),
+	).toBeVisible();
+	await expect(page.getByText("Verdict — which side")).toHaveCount(0);
+	await expect(page.getByText(/slight-to-moderate/)).toHaveCount(0);
+	// Entry precedes the study layer in document order.
+	const order = await page.evaluate(() => {
+		const text = document.body.innerText;
+		return [
+			text.indexOf("Why it matters"),
+			text.indexOf("Go deeper"),
+			text.indexOf("Honest limits"),
+		];
+	});
+	expect(order[0]).toBeGreaterThanOrEqual(0);
+	expect(order[0]).toBeLessThan(order[1]);
+	expect(order[1]).toBeLessThan(order[2]);
+});
+
+test("readability gate: entries pass, known-bad mutations fail, start-here resolves", () => {
+	// Every entry that exists must pass (strict completeness in
+	// the final track PR).
+	const withEntry = APOLOGETICS_UNITS.filter((u) => u.entry);
+	for (const unit of withEntry) {
+		expect(entryReadabilityErrors(unit.id, unit.entry!), unit.id).toEqual(
+			[],
+		);
+		// Rendered entry copy: no duplicated labels/boilerplate.
+		const rendered = [
+			"What you can say",
+			...unit.entry!.canSay,
+			"What not to claim",
+			...unit.entry!.shouldNotClaim,
+			"Where this lands",
+			unit.entry!.whereThisLands,
+			"Go deeper",
+		].join(" ");
+		expect(renderedTextErrors(unit.id, rendered), unit.id).toEqual([]);
+		// First card/quiz test the plain takeaway.
+		expect(unit.cards[0].id).toBe(`${unit.id}-entry-card`);
+		expect(unit.cards[0].back).toBe(unit.entry!.sixtySeconds);
+		expect(unit.quiz[0].id).toBe(`${unit.id}-entry-quiz`);
+		expect(unit.summary).toBe(unit.entry!.invitation);
+	}
+	// Known-bad fixtures prove the gate can fail on each class.
+	const base = {
+		invitation: "A plain invitation.",
+		whyItMatters: "It comes up with friends.",
+		friendSays: "I do not buy it.",
+		shortAnswer: Array.from({ length: 170 }, () => "word").join(" ") + ".",
+		canSay: ["Say this.", "Say that."],
+		shouldNotClaim: ["Not this.", "Not that."],
+		sixtySeconds: "One. Two. Three.",
+		whereThisLands: "Some is agreed. Some is disputed.",
+	};
+	expect(entryReadabilityErrors("fixture", base)).toEqual([]);
+	const bad = (patch: Partial<typeof base>) =>
+		entryReadabilityErrors("fixture", { ...base, ...patch }).length;
+	expect(bad({ whereThisLands: "The verdict moderately favours us." })).toBeGreaterThan(0);
+	expect(bad({ whyItMatters: "Rebuilt with voices; checklist assessed." })).toBeGreaterThan(0);
+	expect(bad({ whyItMatters: "Pluriformity and antilegomena abound here." })).toBeGreaterThan(0);
+	expect(bad({ shortAnswer: "Too short." })).toBeGreaterThan(0);
+	expect(
+		bad({
+			whyItMatters:
+				"This single sentence runs on and on with clause after clause after clause until no lay reader on a phone could possibly follow where it began or where it ends at all today.",
+		}),
+	).toBeGreaterThan(0);
+	expect(renderedTextErrors("fixture", "Alternative: Alternative: x").length).toBeGreaterThan(0);
+	// Start-here path resolves against real units, in order.
+	for (const step of START_HERE) {
+		expect(
+			APOLOGETICS_UNITS.some((u) => u.id === step.unitId),
+			step.unitId,
+		).toBe(true);
+	}
+	expect(START_HERE.length).toBeGreaterThanOrEqual(6);
+});
+
+test("home: start here first, no aggregate verdict in hero", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto("/apologetics");
+	await expect(
+		page.getByRole("heading", { name: "Start here", exact: true }),
+	).toBeVisible();
+	await expect(
+		page.getByRole("heading", { name: "I have a conversation coming" }),
+	).toBeVisible();
+	// The overall page is a lower link, never a hero button, and
+	// no verdict headline greets a cold reader.
+	const hero = page.locator(".apologetics-header");
+	await expect(hero.getByText(/verdict/i)).toHaveCount(0);
+	await expect(
+		page.getByRole("link", {
+			name: "Where the case is strong, and where it is hard",
+		}),
+	).toBeVisible();
+	expect(await clippingFailures(page)).toEqual([]);
 });

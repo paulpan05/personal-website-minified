@@ -647,15 +647,15 @@ test("apologetics subdomains serve Apologetics at the root, 404 other apps", asy
 			["/", "Apologetics"],
 			[APOLOGETICS_UNIT, "empty tomb"],
 			[`${APOLOGETICS_UNIT}/cards`, "Flashcards"],
-			[`${APOLOGETICS_UNIT}/quiz`, "Quiz"],
-			[`${APOLOGETICS_UNIT}/practice`, "Practice"],
+			[`${APOLOGETICS_UNIT}/quiz`, "Check yourself"],
+			[`${APOLOGETICS_UNIT}/practice`, "Rehearse the conversation"],
 			[
 				`${APOLOGETICS_UNIT}/practice/prompt-extraordinary-evidence`,
 				"Extraordinary claims",
 			],
 			["/sign-in", "Sign in"],
-			["/apologetics/objections", "Objection finder"],
-			["/apologetics/review", "Due across every unit"],
+			["/apologetics/objections", "What they say"],
+			["/apologetics/review", "Cards to review"],
 		] as const) {
 			const res = await request.get(`${ORIGIN}${route}`, {
 				headers: { host },
@@ -767,7 +767,8 @@ test("preview hosts serve Apologetics home at /apologetics with host-aware back 
 	const homeHtml = await home.text();
 	expect(homeHtml).toContain('aria-label="Apologetics"');
 	expect(homeHtml).toContain("<title>Apologetics</title>");
-	expect(homeHtml).toContain("Curriculum tracks");
+	expect(homeHtml).toContain("Browse by topic");
+	expect(homeHtml).toContain("Start here");
 	expect(homeHtml).toContain('id="units"');
 	// Unit/quiz/practice back links target /apologetics, never root.
 	for (const route of [
