@@ -9,7 +9,14 @@ export default function BackToTop() {
   const [footerVisible, setFooterVisible] = useState(false)
 
   useEffect(() => {
-    const sync = () => setVisible(window.scrollY > SHOW_AFTER_PX)
+    // Stand down inside the Etch lesson player: cards are short,
+    // and the floating pill covered card body text while scrolled
+    // (Dec 28 live tap-through).
+    const sync = () =>
+      setVisible(
+        window.scrollY > SHOW_AFTER_PX &&
+          !document.querySelector('.etch-player'),
+      )
     sync()
     window.addEventListener('scroll', sync, { passive: true })
     return () => window.removeEventListener('scroll', sync)
