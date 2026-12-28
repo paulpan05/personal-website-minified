@@ -18,9 +18,9 @@ export const BSB_META = {
   retrieved: "2026-12-28",
   sourceSha256: "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
   attribution: "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.",
-  citedRefs: 850,
-  uniqueLocators: 442,
-  uniqueVerses: 4711,
+  citedRefs: 784,
+  uniqueLocators: 383,
+  uniqueVerses: 4568,
   omittedVerses: 3,
 } as const
 
@@ -147,7 +147,9 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Genesis 19:37": "The older daughter gave birth to a son and named him Moab. He is the father of the Moabites of today.",
  "Genesis 19:38": "The younger daughter also gave birth to a son, and she named him Ben-ammi. He is the father of the Ammonites of today.",
  "Genesis 50:20": "As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people.",
+ "Exodus 3:13": "Then Moses asked God, “Suppose I go to the Israelites and say to them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is His name?’ What should I tell them?”",
  "Exodus 3:14": "God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”",
+ "Exodus 3:15": "God also told Moses, “Say to the Israelites, ‘The LORD, the God of your fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’ This is My name forever, and this is how I am to be remembered in every generation.",
  "Exodus 20:8": "Remember the Sabbath day by keeping it holy.",
  "Exodus 20:9": "Six days you shall labor and do all your work,",
  "Exodus 20:10": "but the seventh day is a Sabbath to the LORD your God, on which you must not do any work—neither you, nor your son or daughter, nor your manservant or maidservant or livestock, nor the foreigner within your gates.",
@@ -190,9 +192,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Exodus 21:35": "If a man’s ox injures his neighbor’s ox and it dies, they must sell the live one and divide the proceeds; they also must divide the dead animal.",
  "Exodus 21:36": "But if it was known that the ox had a habit of goring, yet its owner failed to restrain it, he shall pay full compensation, ox for ox, and the dead animal will be his.",
  "Exodus 22:21": "You must not exploit or oppress a foreign resident, for you yourselves were foreigners in the land of Egypt.",
- "Exodus 32:14": "So the LORD relented from the calamity He had threatened to bring on His people.",
- "Exodus 34:6": "Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness,",
- "Exodus 34:7": "maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the fathers on their children and grandchildren to the third and fourth generations.”",
  "Leviticus 18:22": "You must not lie with a man as with a woman; that is an abomination.",
  "Leviticus 18:24": "Do not defile yourselves by any of these practices, for by all these things the nations I am driving out before you have defiled themselves.",
  "Leviticus 18:25": "Even the land has become defiled, so I am punishing it for its sin, and the land will vomit out its inhabitants.",
@@ -219,7 +218,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Leviticus 25:53": "He shall be treated like a man hired from year to year, but a foreign owner must not rule over him harshly in your sight.",
  "Leviticus 25:54": "Even if he is not redeemed in any of these ways, he and his children shall be released in the Year of Jubilee.",
  "Leviticus 25:55": "For the Israelites are My servants. They are My servants, whom I brought out of the land of Egypt. I am the LORD your God.",
- "Numbers 23:19": "God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act? Does He promise and not fulfill?",
  "Numbers 31:17": "So now, kill all the boys, as well as every woman who has had relations with a man,",
  "Numbers 31:18": "but spare for yourselves every girl who has never had relations with a man.",
  "Deuteronomy 6:4": "Hear, O Israel: The LORD our God, the LORD is One.",
@@ -295,8 +293,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Deuteronomy 20:16": "However, in the cities of the nations that the LORD your God is giving you as an inheritance, you must not leave alive anything that breathes.",
  "Deuteronomy 20:17": "For you must devote them to complete destruction—the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites—as the LORD your God has commanded you,",
  "Deuteronomy 20:18": "so that they cannot teach you to do all the detestable things they do for their gods, and so cause you to sin against the LORD your God.",
- "Deuteronomy 21:22": "If a man has committed a sin worthy of death, and he is executed, and you hang his body on a tree,",
- "Deuteronomy 21:23": "you must not leave the body on the tree overnight, but you must be sure to bury him that day, because anyone who is hung on a tree is under God’s curse. You must not defile the land that the LORD your God is giving you as an inheritance.",
  "Deuteronomy 22:5": "A woman must not wear men’s clothing, and a man must not wear women’s clothing, for whoever does these things is detestable to the LORD your God.",
  "Deuteronomy 23:15": "Do not return a slave to his master if he has taken refuge with you.",
  "Deuteronomy 23:16": "Let him live among you wherever he chooses, in the town of his pleasing. Do not oppress him.",
@@ -1806,7 +1802,10 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Job 42:15": "No women as beautiful as Job’s daughters could be found in all the land, and their father granted them an inheritance among their brothers.",
  "Job 42:16": "After this, Job lived 140 years and saw his children and their children to the fourth generation.",
  "Job 42:17": "And so Job died, old and full of years.",
- "Psalm 2:7": "I will proclaim the decree spoken to Me by the LORD: “You are My Son; today I have become Your Father.",
+ "Psalm 8:3": "When I behold Your heavens, the work of Your fingers, the moon and the stars, which You have set in place—",
+ "Psalm 8:4": "what is man that You are mindful of him, or the son of man that You care for him?",
+ "Psalm 8:5": "You made him a little lower than the angels; You crowned him with glory and honor.",
+ "Psalm 8:6": "You made him ruler of the works of Your hands; You have placed everything under his feet:",
  "Psalm 13:1": "For the choirmaster. A Psalm of David. How long, O LORD? Will You forget me forever? How long will You hide Your face from me?",
  "Psalm 13:2": "How long must I wrestle in my soul, with sorrow in my heart each day? How long will my enemy dominate me?",
  "Psalm 13:3": "Consider me and respond, O LORD my God. Give light to my eyes, lest I sleep in death,",
@@ -1878,17 +1877,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Psalm 43:3": "Send out Your light and Your truth; let them lead me. Let them bring me to Your holy mountain and to the place where You dwell.",
  "Psalm 43:4": "Then I will go to the altar of God, to God, my greatest joy. I will praise You with the harp, O God, my God.",
  "Psalm 43:5": "Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him, my Savior and my God.",
- "Psalm 63:1": "A Psalm of David, when he was in the Wilderness of Judah. O God, You are my God. Earnestly I seek You; my soul thirsts for You. My body yearns for You in a dry and weary land without water.",
- "Psalm 63:2": "So I have seen You in the sanctuary and beheld Your power and glory.",
- "Psalm 63:3": "Because Your loving devotion is better than life, my lips will glorify You.",
- "Psalm 63:4": "So I will bless You as long as I live; in Your name I will lift my hands.",
- "Psalm 63:5": "My soul is satisfied as with the richest of foods; with joyful lips my mouth will praise You.",
- "Psalm 63:6": "When I remember You on my bed, I think of You through the watches of the night.",
- "Psalm 63:7": "For You are my help; I will sing for joy in the shadow of Your wings.",
- "Psalm 63:8": "My soul clings to You; Your right hand upholds me.",
- "Psalm 63:9": "But those who seek my life to destroy it will go into the depths of the earth.",
- "Psalm 63:10": "They will fall to the power of the sword; they will become a portion for foxes.",
- "Psalm 63:11": "But the king will rejoice in God; all who swear by Him will exult, for the mouths of liars will be shut.",
  "Psalm 73:1": "A Psalm of Asaph. Surely God is good to Israel, to those who are pure in heart.",
  "Psalm 73:2": "But as for me, my feet had almost stumbled; my steps had nearly slipped.",
  "Psalm 73:3": "For I envied the arrogant when I saw the prosperity of the wicked.",
@@ -1997,6 +1985,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Psalm 137:7": "Remember, O LORD, the sons of Edom on the day Jerusalem fell: “Destroy it,” they said, “tear it down to its foundations!”",
  "Psalm 137:8": "O Daughter of Babylon, doomed to destruction, blessed is he who repays you as you have done to us.",
  "Psalm 137:9": "Blessed is he who seizes your infants and dashes them against the rocks.",
+ "Psalm 145:17": "The LORD is righteous in all His ways and kind in all His deeds.",
+ "Psalm 147:5": "Great is our Lord, and mighty in power; His understanding has no limit.",
  "Proverbs 1:1": "These are the proverbs of Solomon son of David, king of Israel,",
  "Proverbs 1:2": "for gaining wisdom and discipline, for comprehending words of insight,",
  "Proverbs 1:3": "and for receiving instruction in wise living and in righteousness, justice, and equity.",
@@ -2428,6 +2418,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Song of Solomon 8:12": "But my own vineyard is mine to give; the thousand shekels are for you, O Solomon, and two hundred are for those who tend its fruit.",
  "Song of Solomon 8:13": "You who dwell in the gardens, my companions are listening for your voice. Let me hear it!",
  "Song of Solomon 8:14": "Come away, my beloved, and be like a gazelle or a young stag on the mountains of spices.",
+ "Isaiah 1:18": "“Come now, let us reason together,” says the LORD. “Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
  "Isaiah 11:1": "Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit.",
  "Isaiah 11:2": "The Spirit of the LORD will rest on Him—the Spirit of wisdom and understanding, the Spirit of counsel and strength, the Spirit of knowledge and fear of the LORD.",
  "Isaiah 11:3": "And He will delight in the fear of the LORD. He will not judge by what His eyes see, and He will not decide by what His ears hear,",
@@ -2455,26 +2446,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Isaiah 40:9": "Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up, do not be afraid! Say to the cities of Judah, “Here is your God!”",
  "Isaiah 40:10": "Behold, the Lord GOD comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him.",
  "Isaiah 40:11": "He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.",
- "Isaiah 40:12": "Who has measured the waters in the hollow of his hand, or marked off the heavens with the span of his hand? Who has held the dust of the earth in a basket, or weighed the mountains on a scale and the hills with a balance?",
- "Isaiah 40:13": "Who has directed the Spirit of the LORD, or informed Him as His counselor?",
- "Isaiah 40:14": "Whom did He consult to enlighten Him, and who taught Him the paths of justice? Who imparted knowledge to Him and showed Him the way of understanding?",
- "Isaiah 40:15": "Surely the nations are like a drop in a bucket; they are considered a speck of dust on the scales; He lifts up the islands like fine dust.",
- "Isaiah 40:16": "Lebanon is not sufficient for fuel, nor its animals enough for a burnt offering.",
- "Isaiah 40:17": "All the nations are as nothing before Him; He regards them as nothingness and emptiness.",
- "Isaiah 40:18": "To whom will you liken God? To what image will you compare Him?",
- "Isaiah 40:19": "To an idol that a craftsman casts and a metalworker overlays with gold and fits with silver chains?",
- "Isaiah 40:20": "One lacking such an offering chooses wood that will not rot. He seeks a skilled craftsman to set up an idol that will not topple.",
- "Isaiah 40:21": "Do you not know? Have you not heard? Has it not been declared to you from the beginning? Have you not understood since the foundation of the earth?",
- "Isaiah 40:22": "He sits enthroned above the circle of the earth; its dwellers are like grasshoppers. He stretches out the heavens like a curtain, and spreads them out like a tent to dwell in.",
- "Isaiah 40:23": "He brings the princes to nothing and makes the rulers of the earth meaningless.",
- "Isaiah 40:24": "No sooner are they planted, no sooner are they sown, no sooner have their stems taken root in the ground, than He blows on them and they wither, and a whirlwind sweeps them away like stubble.",
- "Isaiah 40:25": "“To whom will you liken Me, or who is My equal?” asks the Holy One.",
- "Isaiah 40:26": "Lift up your eyes on high: Who created all these? He leads forth the starry host by number; He calls each one by name. Because of His great power and mighty strength, not one of them is missing.",
- "Isaiah 40:27": "Why do you say, O Jacob, and why do you assert, O Israel, “My way is hidden from the LORD, and my claim is ignored by my God”?",
- "Isaiah 40:28": "Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth. He will not grow tired or weary; His understanding is beyond searching out.",
- "Isaiah 40:29": "He gives power to the faint and increases the strength of the weak.",
- "Isaiah 40:30": "Even youths grow tired and weary, and young men stumble and fall.",
- "Isaiah 40:31": "But those who wait upon the LORD will renew their strength; they will mount up with wings like eagles; they will run and not grow weary, they will walk and not faint.",
  "Isaiah 44:1": "But now listen, O Jacob My servant, Israel, whom I have chosen.",
  "Isaiah 44:2": "This is the word of the LORD, your Maker, who formed you from the womb and who will help you: “Do not be afraid, O Jacob My servant, Jeshurun, whom I have chosen.",
  "Isaiah 44:3": "For I will pour water on the thirsty land, and currents on the dry ground. I will pour out My Spirit on your descendants, and My blessing on your offspring.",
@@ -2869,11 +2840,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Daniel 7:26": "But the court will convene, and his dominion will be taken away and completely destroyed forever.",
  "Daniel 7:27": "Then the sovereignty, dominion, and greatness of the kingdoms under all of heaven will be given to the people, the saints of the Most High. His kingdom will be an everlasting kingdom, and all rulers will serve and obey Him.’",
  "Daniel 7:28": "Thus ends the matter. As for me, Daniel, my thoughts troubled me greatly, and my face turned pale. But I kept the matter to myself.”",
- "Daniel 12:2": "And many who sleep in the dust of the earth will awake, some to everlasting life, but others to shame and everlasting contempt.",
  "Hosea 11:1": "When Israel was a child, I loved him, and out of Egypt I called My son.",
- "Hosea 11:9": "I will not execute the full fury of My anger; I will not destroy Ephraim again. For I am God and not man—the Holy One among you—and I will not come in wrath.",
- "Jonah 3:10": "When God saw their actions—that they had turned from their evil ways—He relented from the disaster He had threatened to bring upon them.",
- "Micah 6:8": "He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?",
  "Habakkuk 1:2": "How long, O LORD, must I call for help but You do not hear, or cry out to You, “Violence!” but You do not save?",
  "Habakkuk 1:3": "Why do You make me see iniquity? Why do You tolerate wrongdoing? Destruction and violence are before me. Strife is ongoing, and conflict abounds.",
  "Habakkuk 1:4": "Therefore the law is paralyzed, and justice never goes forth. For the wicked hem in the righteous, so that justice is perverted.",
@@ -2989,9 +2956,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Matthew 11:28": "Come to Me, all you who are weary and burdened, and I will give you rest.",
  "Matthew 11:29": "Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls.",
  "Matthew 11:30": "For My yoke is easy and My burden is light.”",
- "Matthew 12:6": "But I tell you that One greater than the temple is here.",
- "Matthew 12:41": "The men of Nineveh will stand at the judgment with this generation and condemn it; for they repented at the preaching of Jonah, and now One greater than Jonah is here.",
- "Matthew 12:42": "The Queen of the South will rise at the judgment with this generation and condemn it; for she came from the ends of the earth to hear the wisdom of Solomon, and now One greater than Solomon is here.",
  "Matthew 18:6": "But if anyone causes one of these little ones who believe in Me to stumble, it would be better for him to have a large millstone hung around his neck and to be drowned in the depths of the sea.",
  "Matthew 18:7": "Woe to the world for the causes of sin. These stumbling blocks must come, but woe to the man through whom they come!",
  "Matthew 18:15": "If your brother sins against you, go and confront him privately. If he listens to you, you have won your brother over.",
@@ -3092,34 +3056,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Matthew 26:52": "“Put your sword back in its place,” Jesus said to him. “For all who draw the sword will die by the sword.",
  "Matthew 27:45": "From the sixth hour until the ninth hour darkness came over all the land.",
  "Matthew 27:46": "About the ninth hour Jesus cried out in a loud voice, “Eli, Eli, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?”",
- "Matthew 27:52": "The tombs broke open, and the bodies of many saints who had fallen asleep were raised.",
- "Matthew 27:53": "After Jesus’ resurrection, when they had come out of the tombs, they entered the holy city and appeared to many people.",
- "Matthew 27:57": "When it was evening, there came a rich man from Arimathea named Joseph, who himself was a disciple of Jesus.",
- "Matthew 27:58": "He went to Pilate to ask for the body of Jesus, and Pilate ordered that it be given to him.",
- "Matthew 27:59": "So Joseph took the body, wrapped it in a clean linen cloth,",
- "Matthew 27:60": "and placed it in his own new tomb that he had cut into the rock. Then he rolled a great stone across the entrance to the tomb and went away.",
- "Matthew 27:61": "Mary Magdalene and the other Mary were sitting there opposite the tomb.",
- "Matthew 27:62": "The next day, the one after Preparation Day, the chief priests and Pharisees assembled before Pilate.",
- "Matthew 27:63": "“Sir,” they said, “we remember that while He was alive that deceiver said, ‘After three days I will rise again.’",
- "Matthew 27:64": "So give the order that the tomb be secured until the third day. Otherwise, His disciples may come and steal Him away and tell the people He has risen from the dead. And this last deception would be worse than the first.”",
- "Matthew 27:65": "“You have a guard,” Pilate said. “Go, make the tomb as secure as you know how.”",
- "Matthew 27:66": "So they went and secured the tomb by sealing the stone and posting the guard.",
- "Matthew 28:1": "After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the other Mary went to see the tomb.",
- "Matthew 28:2": "Suddenly there was a great earthquake, for an angel of the Lord descended from heaven, rolled away the stone, and sat on it.",
- "Matthew 28:3": "His appearance was like lightning, and his clothes were white as snow.",
- "Matthew 28:4": "The guards trembled in fear of him and became like dead men.",
- "Matthew 28:5": "But the angel said to the women, “Do not be afraid, for I know that you are looking for Jesus, who was crucified.",
- "Matthew 28:6": "He is not here; He has risen, just as He said! Come, see the place where He lay.",
- "Matthew 28:7": "Then go quickly and tell His disciples, ‘He has risen from the dead and is going ahead of you into Galilee. There you will see Him.’ See, I have told you.”",
- "Matthew 28:8": "So they hurried away from the tomb in fear and great joy, and ran to tell His disciples.",
- "Matthew 28:9": "Suddenly Jesus met them and said, “Greetings!” They came to Him, grasped His feet, and worshiped Him.",
- "Matthew 28:10": "“Do not be afraid,” said Jesus. “Go and tell My brothers to go to Galilee. There they will see Me.”",
- "Matthew 28:11": "While the women were on their way, some of the guards went into the city and reported to the chief priests all that had happened.",
- "Matthew 28:12": "And after the chief priests had met with the elders and formed a plan, they gave the soldiers a large sum of money",
- "Matthew 28:13": "and instructed them: “You are to say, ‘His disciples came by night and stole Him away while we were asleep.’",
- "Matthew 28:14": "If this report reaches the governor, we will satisfy him and keep you out of trouble.”",
- "Matthew 28:15": "So the guards took the money and did as they were instructed. And this account has been circulated among the Jews to this very day.",
- "Matthew 28:17": "When they saw Him, they worshiped Him, but some doubted.",
  "Matthew 28:18": "Then Jesus came to them and said, “All authority in heaven and on earth has been given to Me.",
  "Matthew 28:19": "Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,",
  "Matthew 28:20": "and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”",
@@ -3138,22 +3074,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 2:11": "“I tell you, get up, pick up your mat, and go home.”",
  "Mark 2:12": "And immediately the man got up, picked up his mat, and walked out in front of them all. As a result, they were all astounded and glorified God, saying, “We have never seen anything like this!”",
  "Mark 2:28": "Therefore, the Son of Man is Lord even of the Sabbath.”",
- "Mark 3:21": "When His family heard about this, they went out to take custody of Him, saying, “He is out of His mind.”",
- "Mark 5:1": "On the other side of the sea, they arrived in the region of the Gerasenes.",
- "Mark 5:2": "As soon as Jesus got out of the boat, He was met by a man with an unclean spirit, who was coming from the tombs.",
- "Mark 5:3": "This man had been living in the tombs and could no longer be restrained, even with chains.",
- "Mark 5:4": "Though he was often bound with chains and shackles, he had broken the chains and shattered the shackles. Now there was no one with the strength to subdue him.",
- "Mark 5:5": "Night and day in the tombs and in the mountains he kept crying out and cutting himself with stones.",
- "Mark 5:6": "When the man saw Jesus from a distance, he ran and fell on his knees before Him.",
- "Mark 5:7": "And he shouted in a loud voice, “What do You want with me, Jesus, Son of the Most High God? I beg You before God not to torture me!”",
- "Mark 5:8": "For Jesus had already declared, “Come out of this man, you unclean spirit!”",
- "Mark 5:9": "“What is your name?” Jesus asked. “My name is Legion,” he replied, “for we are many.”",
- "Mark 5:10": "And he begged Jesus repeatedly not to send them out of that region.",
- "Mark 5:11": "There on the nearby hillside a large herd of pigs was feeding.",
- "Mark 5:12": "So the demons begged Jesus, “Send us to the pigs, so that we may enter them.”",
- "Mark 5:13": "He gave them permission, and the unclean spirits came out and went into the pigs, and the herd of about two thousand rushed down the steep bank into the sea and drowned in the water.",
- "Mark 6:3": "Isn’t this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren’t His sisters here with us as well?” And they took offense at Him.",
- "Mark 7:31": "Then Jesus left the region of Tyre and went through Sidon to the Sea of Galilee and into the region of the Decapolis.",
  "Mark 9:14": "When they returned to the other disciples, they saw a large crowd around them, and scribes arguing with them.",
  "Mark 9:15": "As soon as all the people saw Jesus, they were filled with awe and ran to greet Him.",
  "Mark 9:16": "“What are you disputing with them?” He asked.",
@@ -3170,24 +3090,30 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 9:27": "But Jesus took him by the hand and helped him to his feet, and he stood up.",
  "Mark 9:28": "After Jesus had gone into the house, His disciples asked Him privately, “Why couldn’t we drive it out?”",
  "Mark 9:29": "Jesus answered, “This kind cannot come out, except by prayer.”",
+ "Mark 10:18": "“Why do you call Me good?” Jesus replied. “No one is good except God alone.",
  "Mark 10:29": "“Truly I tell you,” Jesus replied, “no one who has left home or brothers or sisters or mother or father or children or fields for My sake and for the gospel",
  "Mark 10:30": "will fail to receive a hundredfold in the present age—houses and brothers and sisters and mothers and children and fields, along with persecutions—and in the age to come, eternal life.",
  "Mark 10:45": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”",
  "Mark 10:51": "“What do you want Me to do for you?” Jesus asked. “Rabboni,” said the blind man, “let me see again.”",
  "Mark 12:29": "Jesus replied, “This is the most important: ‘Hear, O Israel, the Lord our God, the Lord is One.",
- "Mark 13:32": "No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father.",
  "Mark 14:62": "“I am,” said Jesus, “and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven.”",
- "Mark 14:63": "At this, the high priest tore his clothes and declared, “Why do we need any more witnesses?",
- "Mark 14:64": "You have heard the blasphemy. What is your verdict?” And they all condemned Him as deserving of death.",
+ "Mark 15:1": "Early in the morning, the chief priests, elders, scribes, and the whole Sanhedrin devised a plan. They bound Jesus, led Him away, and handed Him over to Pilate.",
+ "Mark 15:2": "So Pilate questioned Him, “Are You the King of the Jews?” “You have said so,” Jesus replied.",
+ "Mark 15:3": "And the chief priests began to accuse Him of many things.",
+ "Mark 15:4": "Then Pilate questioned Him again, “Have You no answer? Look how many charges they are bringing against You!”",
+ "Mark 15:5": "But to Pilate’s amazement, Jesus made no further reply.",
+ "Mark 15:6": "Now it was Pilate’s custom at the feast to release to the people a prisoner of their choosing.",
+ "Mark 15:7": "And a man named Barabbas was imprisoned with the rebels who had committed murder during the insurrection.",
+ "Mark 15:8": "So the crowd went up and began asking Pilate to keep his custom.",
+ "Mark 15:9": "“Do you want me to release to you the King of the Jews?” Pilate asked.",
+ "Mark 15:10": "For he knew it was out of envy that the chief priests had handed Jesus over.",
+ "Mark 15:11": "But the chief priests stirred up the crowd to have him release Barabbas to them instead.",
+ "Mark 15:12": "So Pilate asked them again, “What then do you want me to do with the One you call the King of the Jews?”",
+ "Mark 15:13": "And they shouted back, “Crucify Him!”",
+ "Mark 15:14": "“Why?” asked Pilate. “What evil has He done?” But they shouted all the louder, “Crucify Him!”",
+ "Mark 15:15": "And wishing to satisfy the crowd, Pilate released Barabbas to them. But he had Jesus flogged, and handed Him over to be crucified.",
  "Mark 15:33": "From the sixth hour until the ninth hour darkness came over all the land.",
  "Mark 15:34": "At the ninth hour, Jesus cried out in a loud voice, “Eloi, Eloi, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?”",
- "Mark 15:35": "When some of those standing nearby heard this, they said, “Behold, He is calling Elijah.”",
- "Mark 15:36": "And someone ran and filled a sponge with sour wine. He put it on a reed and held it up for Jesus to drink, saying, “Leave Him alone. Let us see if Elijah comes to take Him down.”",
- "Mark 15:37": "But Jesus let out a loud cry and breathed His last.",
- "Mark 15:38": "And the veil of the temple was torn in two from top to bottom.",
- "Mark 15:39": "When the centurion standing there in front of Jesus saw how He had breathed His last, he said, “Truly this man was the Son of God!”",
- "Mark 15:40": "And there were also women watching from a distance. Among them were Mary Magdalene, Mary the mother of James the younger and of Joses, and Salome.",
- "Mark 15:41": "These women had followed Jesus and ministered to Him while He was in Galilee, and there were many other women who had come up to Jerusalem with Him.",
  "Mark 15:42": "Now it was already evening. Since it was Preparation Day (that is, the day before the Sabbath),",
  "Mark 15:43": "Joseph of Arimathea, a prominent Council member who himself was waiting for the kingdom of God, boldly went to Pilate to ask for the body of Jesus.",
  "Mark 15:44": "Pilate was surprised to hear that Jesus was already dead, so he summoned the centurion to ask if this was so.",
@@ -3206,8 +3132,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Luke 1:2": "just as they were handed down to us by the initial eyewitnesses and servants of the word.",
  "Luke 1:3": "Therefore, having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus,",
  "Luke 1:4": "so that you may know the certainty of the things you have been taught.",
- "Luke 2:1": "Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire.",
- "Luke 2:2": "This was the first census to take place while Quirinius was governor of Syria.",
+ "Luke 4:16": "Then Jesus came to Nazareth, where He had been brought up. As was His custom, He entered the synagogue on the Sabbath. And when He stood up to read,",
  "Luke 4:18": "“The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor. He has sent Me to proclaim liberty to the captives and recovery of sight to the blind, to release the oppressed,",
  "Luke 4:19": "to proclaim the year of the Lord’s favor.”",
  "Luke 6:20": "Looking up at His disciples, Jesus said: “Blessed are you who are poor, for yours is the kingdom of God.",
@@ -3268,13 +3193,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Luke 23:34": "Then Jesus said, “Father, forgive them, for they do not know what they are doing.” And they divided up His garments by casting lots.",
  "Luke 23:43": "And Jesus said to him, “Truly I tell you, today you will be with Me in Paradise.”",
  "Luke 23:46": "Then Jesus called out in a loud voice, “Father, into Your hands I commit My Spirit.” And when He had said this, He breathed His last.",
- "Luke 23:50": "Now there was a Council member named Joseph, a good and righteous man,",
- "Luke 23:51": "who had not consented to their decision or action. He was from the Judean town of Arimathea and was waiting for the kingdom of God.",
- "Luke 23:52": "He went to Pilate to ask for the body of Jesus.",
- "Luke 23:53": "Then he took it down, wrapped it in a linen cloth, and placed it in a tomb cut into the rock, where no one had yet been laid.",
- "Luke 23:54": "It was Preparation Day, and the Sabbath was beginning.",
- "Luke 23:55": "The women who had come with Jesus from Galilee followed, and they saw the tomb and how His body was placed.",
- "Luke 23:56": "Then they returned to prepare spices and perfumes. And they rested on the Sabbath, according to the commandment.",
  "Luke 24:1": "On the first day of the week, very early in the morning, the women came to the tomb, bringing the spices they had prepared.",
  "Luke 24:2": "They found the stone rolled away from the tomb,",
  "Luke 24:3": "but when they entered, they did not find the body of the Lord Jesus.",
@@ -3384,7 +3302,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "John 3:19": "And this is the verdict: The Light has come into the world, but men loved the darkness rather than the Light because their deeds were evil.",
  "John 3:20": "Everyone who does evil hates the Light, and does not come into the Light for fear that his deeds will be exposed.",
  "John 3:21": "But whoever practices the truth comes into the Light, so that it may be seen clearly that what he has done has been accomplished in God.”",
- "John 7:5": "For even His own brothers did not believe in Him.",
  "John 8:58": "“Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!”",
  "John 9:1": "Now as Jesus was passing by, He saw a man blind from birth,",
  "John 9:2": "and His disciples asked Him, “Rabbi, who sinned, this man or his parents, that he was born blind?”",
@@ -3402,30 +3319,14 @@ export const BSB_VERSES: Record<string, string | null> = {
  "John 10:17": "The reason the Father loves Me is that I lay down My life in order to take it up again.",
  "John 10:18": "No one takes it from Me, but I lay it down of My own accord. I have authority to lay it down and authority to take it up again. This charge I have received from My Father.”",
  "John 10:30": "I and the Father are one.”",
- "John 10:31": "At this, the Jews again picked up stones to stone Him.",
- "John 10:32": "But Jesus responded, “I have shown you many good works from the Father. For which of these do you stone Me?”",
- "John 10:33": "“We are not stoning You for any good work,” said the Jews, “but for blasphemy, because You, who are a man, make Yourself out to be God.”",
  "John 11:33": "When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply moved in spirit and troubled.",
  "John 11:34": "“Where have you put him?” He asked. “Come and see, Lord,” they answered.",
  "John 11:35": "Jesus wept.",
  "John 11:36": "Then the Jews said, “See how He loved him!”",
  "John 14:6": "Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me.",
  "John 14:28": "You heard Me say, ‘I am going away, and I am coming back to you.’ If you loved Me, you would rejoice that I am going to the Father, because the Father is greater than I.",
- "John 17:3": "Now this is eternal life, that they may know You, the only true God, and Jesus Christ, whom You have sent.",
  "John 18:36": "Jesus answered, “My kingdom is not of this world; if it were, My servants would fight to prevent My arrest by the Jews. But now My kingdom is not of this realm.”",
  "John 19:30": "When Jesus had received the sour wine, He said, “It is finished.” And bowing His head, He yielded up His spirit.",
- "John 19:31": "It was the day of Preparation, and the next day was a High Sabbath. In order that the bodies would not remain on the cross during the Sabbath, the Jews asked Pilate to have the legs broken and the bodies removed.",
- "John 19:32": "So the soldiers came and broke the legs of the first man who had been crucified with Jesus, and those of the other.",
- "John 19:33": "But when they came to Jesus and saw that He was already dead, they did not break His legs.",
- "John 19:34": "Instead, one of the soldiers pierced His side with a spear, and immediately blood and water flowed out.",
- "John 19:35": "The one who saw it has testified to this, and his testimony is true. He knows that he is telling the truth, so that you also may believe.",
- "John 19:36": "Now these things happened so that the Scripture would be fulfilled: “Not one of His bones will be broken.”",
- "John 19:37": "And, as another Scripture says: “They will look on the One they have pierced.”",
- "John 19:38": "Afterward, Joseph of Arimathea, who was a disciple of Jesus (but secretly for fear of the Jews), asked Pilate to let him remove the body of Jesus. Pilate gave him permission, so he came and removed His body.",
- "John 19:39": "Nicodemus, who had previously come to Jesus at night, also brought a mixture of myrrh and aloes, about seventy-five pounds.",
- "John 19:40": "So they took the body of Jesus and wrapped it in linen cloths with the spices, according to the Jewish burial custom.",
- "John 19:41": "Now there was a garden in the place where Jesus was crucified, and in the garden a new tomb in which no one had yet been laid.",
- "John 19:42": "And because it was the Jewish day of Preparation and the tomb was nearby, they placed Jesus there.",
  "John 20:1": "Early on the first day of the week, while it was still dark, Mary Magdalene went to the tomb and saw that the stone had been removed from the entrance.",
  "John 20:2": "So she came running to Simon Peter and the other disciple, the one whom Jesus loved. “They have taken the Lord out of the tomb,” she said, “and we do not know where they have put Him!”",
  "John 20:3": "Then Peter and the other disciple set out for the tomb.",
@@ -3613,7 +3514,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Acts 10:46": "For they heard them speaking in tongues and exalting God. Then Peter said,",
  "Acts 10:47": "“Can anyone withhold the water to baptize these people? They have received the Holy Spirit just as we have!”",
  "Acts 10:48": "So he ordered that they be baptized in the name of Jesus Christ. Then they asked him to stay for a few days.",
- "Acts 12:2": "He had James, the brother of John, put to death with the sword.",
  "Acts 13:16": "Paul stood up, motioned with his hand, and began to speak: “Men of Israel and you Gentiles who fear God, listen to me!",
  "Acts 13:17": "The God of the people of Israel chose our fathers. He made them into a great people during their stay in Egypt, and with an uplifted arm He led them out of that land.",
  "Acts 13:18": "He endured their conduct for about forty years in the wilderness.",
@@ -3666,7 +3566,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Acts 17:32": "When they heard about the resurrection of the dead, some began to mock him, but others said, “We want to hear you again on this topic.”",
  "Acts 17:33": "At that, Paul left the Areopagus.",
  "Acts 17:34": "But some joined him and believed, including Dionysius the Areopagite, a woman named Damaris, and others who were with them.",
- "Acts 18:2": "There he found a Jew named Aquila, a native of Pontus, who had recently come from Italy with his wife Priscilla because Claudius had ordered all the Jews to leave Rome. Paul went to visit them,",
  "Acts 18:24": "Meanwhile a Jew named Apollos, a native of Alexandria, came to Ephesus. He was an eloquent man, well versed in the Scriptures.",
  "Acts 18:25": "He had been instructed in the way of the Lord and was fervent in spirit. He spoke and taught accurately about Jesus, though he knew only the baptism of John.",
  "Acts 18:26": "And he began to speak boldly in the synagogue. When Priscilla and Aquila heard him, they took him aside and explained to him the way of God more accurately.",
@@ -3706,7 +3605,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Acts 26:31": "On their way out, they said to one another, “This man has done nothing worthy of death or imprisonment.”",
  "Acts 26:32": "And Agrippa said to Festus, “This man could have been released if he had not appealed to Caesar.”",
  "Romans 1:3": "regarding His Son, who was a descendant of David according to the flesh,",
- "Romans 1:4": "and who through the Spirit of holiness was declared with power to be the Son of God by His resurrection from the dead: Jesus Christ our Lord.",
  "Romans 1:18": "The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness.",
  "Romans 1:19": "For what may be known about God is plain to them, because God has made it plain to them.",
  "Romans 1:20": "For since the creation of the world God’s invisible qualities, His eternal power and divine nature, have been clearly seen, being understood from His workmanship, so that men are without excuse.",
@@ -4037,8 +3935,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "1 Corinthians 7:39": "A wife is bound to her husband as long as he lives. But if her husband dies, she is free to marry anyone she wishes, as long as he belongs to the Lord.",
  "1 Corinthians 7:40": "In my judgment, however, she is happier if she remains as she is. And I think that I too have the Spirit of God.",
  "1 Corinthians 8:6": "yet for us there is but one God, the Father, from whom all things came and for whom we exist. And there is but one Lord, Jesus Christ, through whom all things came and through whom we exist.",
- "1 Corinthians 9:1": "Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are you yourselves not my workmanship in the Lord?",
- "1 Corinthians 9:5": "Have we no right to take along a believing wife, as do the other apostles and the Lord’s brothers and Cephas?",
  "1 Corinthians 9:19": "Though I am free of obligation to anyone, I make myself a slave to everyone, to win as many as possible.",
  "1 Corinthians 9:20": "To the Jews I became like a Jew, to win the Jews. To those under the law I became like one under the law (though I myself am not under the law), to win those under the law.",
  "1 Corinthians 9:21": "To those without the law I became like one without the law (though I am not outside the law of God but am under the law of Christ), to win those without the law.",
@@ -4178,7 +4074,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "1 Corinthians 15:57": "But thanks be to God, who gives us the victory through our Lord Jesus Christ!",
  "1 Corinthians 15:58": "Therefore, my beloved brothers, be steadfast and immovable. Always excel in the work of the Lord, because you know that your labor in the Lord is not in vain.",
  "1 Corinthians 16:2": "On the first day of every week, each of you should set aside a portion of his income, saving it up, so that when I come no collections will be needed.",
- "1 Corinthians 16:22": "If anyone does not love the Lord, let him be under a curse. Come, O Lord!",
  "2 Corinthians 1:3": "Blessed be the God and Father of our Lord Jesus Christ, the Father of compassion and the God of all comfort,",
  "2 Corinthians 1:4": "who comforts us in all our troubles, so that we can comfort those in any trouble with the comfort we ourselves have received from God.",
  "2 Corinthians 1:5": "For just as the sufferings of Christ overflow to us, so also through Christ our comfort overflows.",
@@ -4228,7 +4123,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "2 Corinthians 12:8": "Three times I pleaded with the Lord to take it away from me.",
  "2 Corinthians 12:9": "But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me.",
  "2 Corinthians 12:10": "That is why, for the sake of Christ, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am strong.",
- "2 Corinthians 13:14": "The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you.",
  "Galatians 1:6": "I am amazed how quickly you are deserting the One who called you by the grace of Christ and are turning to a different gospel—",
  "Galatians 1:7": "which is not even a gospel. Evidently some people are troubling you and trying to distort the gospel of Christ.",
  "Galatians 1:8": "But even if we or an angel from heaven should preach a gospel contrary to the one we preached to you, let him be under a curse!",
@@ -4236,43 +4130,13 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Galatians 1:10": "Am I now seeking the approval of men, or of God? Or am I striving to please men? If I were still trying to please men, I would not be a servant of Christ.",
  "Galatians 1:11": "For I want you to know, brothers, that the gospel I preached was not devised by man.",
  "Galatians 1:12": "I did not receive it from any man, nor was I taught it; rather, I received it by revelation from Jesus Christ.",
- "Galatians 1:13": "For you have heard of my former way of life in Judaism, how severely I persecuted the church of God and tried to destroy it.",
- "Galatians 1:14": "I was advancing in Judaism beyond many of my contemporaries and was extremely zealous for the traditions of my fathers.",
- "Galatians 1:15": "But when God, who set me apart from my mother’s womb and called me by His grace, was pleased",
- "Galatians 1:16": "to reveal His Son in me so that I might preach Him among the Gentiles, I did not rush to consult with flesh and blood,",
- "Galatians 1:17": "nor did I go up to Jerusalem to the apostles who came before me, but I went into Arabia and later returned to Damascus.",
  "Galatians 1:18": "Only after three years did I go up to Jerusalem to confer with Cephas, and I stayed with him fifteen days.",
  "Galatians 1:19": "But I saw none of the other apostles except James, the Lord’s brother.",
- "Galatians 2:1": "Fourteen years later I went up again to Jerusalem, accompanied by Barnabas. I took Titus along also.",
- "Galatians 2:2": "I went in response to a revelation and set before them the gospel that I preach among the Gentiles. But I spoke privately to those recognized as leaders, for fear that I was running or had already run in vain.",
- "Galatians 2:3": "Yet not even Titus, who was with me, was compelled to be circumcised, even though he was a Greek.",
- "Galatians 2:4": "This issue arose because some false brothers had come in under false pretenses to spy on our freedom in Christ Jesus, in order to enslave us.",
- "Galatians 2:5": "We did not give in to them for a moment, so that the truth of the gospel would remain with you.",
- "Galatians 2:6": "But as for the highly esteemed—whatever they were makes no difference to me; God does not show favoritism—those leaders added nothing to me.",
- "Galatians 2:7": "On the contrary, they saw that I had been entrusted to preach the gospel to the uncircumcised, just as Peter had been to the circumcised.",
- "Galatians 2:8": "For the One who was at work in Peter’s apostleship to the circumcised was also at work in my apostleship to the Gentiles.",
- "Galatians 2:9": "And recognizing the grace that I had been given, James, Cephas, and John—those reputed to be pillars—gave me and Barnabas the right hand of fellowship, so that we should go to the Gentiles, and they to the circumcised.",
- "Galatians 2:10": "They only asked us to remember the poor, the very thing I was eager to do.",
- "Galatians 2:11": "When Cephas came to Antioch, however, I opposed him to his face, because he stood condemned.",
- "Galatians 2:12": "For before certain men came from James, he used to eat with the Gentiles. But when they arrived, he began to draw back and separate himself, for fear of those in the circumcision group.",
- "Galatians 2:13": "The other Jews joined him in his hypocrisy, so that by their hypocrisy even Barnabas was led astray.",
- "Galatians 2:14": "When I saw that they were not walking in line with the truth of the gospel, I said to Cephas in front of them all, “If you, who are a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”",
- "Galatians 2:15": "We who are Jews by birth and not Gentile “sinners”",
- "Galatians 2:16": "know that a man is not justified by works of the law, but by faith in Jesus Christ. So we, too, have believed in Christ Jesus, that we may be justified by faith in Christ and not by works of the law, because by works of the law no one will be justified.",
- "Galatians 2:17": "But if, while we seek to be justified in Christ, we ourselves are found to be sinners, does that make Christ a minister of sin? Certainly not!",
- "Galatians 2:18": "If I rebuild what I have already torn down, I prove myself to be a lawbreaker.",
- "Galatians 2:19": "For through the law I died to the law so that I might live to God.",
- "Galatians 2:20": "I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me.",
- "Galatians 2:21": "I do not set aside the grace of God. For if righteousness comes through the law, then Christ died for nothing.",
- "Galatians 3:13": "Christ redeemed us from the curse of the law by becoming a curse for us. For it is written: “Cursed is everyone who is hung on a tree.”",
  "Galatians 3:26": "You are all sons of God through faith in Christ Jesus.",
  "Galatians 3:27": "For all of you who were baptized into Christ have clothed yourselves with Christ.",
  "Galatians 3:28": "There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus.",
  "Galatians 3:29": "And if you belong to Christ, then you are Abraham’s seed and heirs according to the promise.",
  "Galatians 4:4": "But when the time had fully come, God sent His Son, born of a woman, born under the law,",
- "Galatians 4:9": "But now that you know God, or rather are known by God, how is it that you are turning back to those weak and worthless principles? Do you wish to be enslaved by them all over again?",
- "Galatians 4:10": "You are observing special days and months and seasons and years!",
- "Galatians 4:11": "I fear for you, that my efforts for you may have been in vain.",
  "Ephesians 2:8": "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God,",
  "Ephesians 2:9": "not by works, so that no one can boast.",
  "Ephesians 4:15": "Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head.",
@@ -4349,8 +4213,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Colossians 1:20": "and through Him to reconcile to Himself all things, whether things on earth or things in heaven, by making peace through the blood of His cross.",
  "Colossians 2:8": "See to it that no one takes you captive through philosophy and empty deception, which are based on human tradition and the spiritual forces of the world rather than on Christ.",
  "Colossians 2:15": "And having disarmed the powers and authorities, He made a public spectacle of them, triumphing over them by the cross.",
- "Colossians 2:16": "Therefore let no one judge you by what you eat or drink, or with regard to a feast, a New Moon, or a Sabbath.",
- "Colossians 2:17": "These are a shadow of the things to come, but the body that casts it belongs to Christ.",
  "Colossians 3:9": "Do not lie to one another, since you have taken off the old self with its practices,",
  "Colossians 3:22": "Slaves, obey your earthly masters in everything, not only to please them while they are watching, but with sincerity of heart and fear of the Lord.",
  "Colossians 3:23": "Whatever you do, work at it with your whole being, as for the Lord and not for men,",
@@ -4424,6 +4286,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "2 Timothy 3:16": "All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness,",
  "2 Timothy 3:17": "so that the man of God may be complete, fully equipped for every good work.",
  "2 Timothy 4:20": "Erastus has remained at Corinth, and Trophimus I left sick in Miletus.",
+ "Titus 1:2": "in the hope of eternal life, which God, who cannot lie, promised before time began.",
  "Philemon 1:1": "Paul, a prisoner of Christ Jesus, and Timothy our brother, To Philemon our beloved fellow worker,",
  "Philemon 1:2": "to Apphia our sister, to Archippus our fellow soldier, and to the church that meets at your house:",
  "Philemon 1:3": "Grace and peace to you from God our Father and the Lord Jesus Christ.",
@@ -4465,9 +4328,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Hebrews 1:14": "Are not the angels ministering spirits sent to serve those who will inherit salvation?",
  "Hebrews 2:17": "For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people.",
  "Hebrews 2:18": "Because He Himself suffered when He was tempted, He is able to help those who are being tempted.",
- "Hebrews 4:9": "There remains, then, a Sabbath rest for the people of God.",
- "Hebrews 4:10": "For whoever enters God’s rest also rests from his own work, just as God did from His.",
- "Hebrews 4:11": "Let us, therefore, make every effort to enter that rest, so that no one will fall by following the same pattern of disobedience.",
  "Hebrews 4:15": "For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.",
  "Hebrews 9:1": "Now the first covenant had regulations for worship and also an earthly sanctuary.",
  "Hebrews 9:2": "A tabernacle was prepared. In its first room were the lampstand, the table, and the consecrated bread. This was called the Holy Place.",
@@ -4606,7 +4466,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Hebrews 12:28": "Therefore, since we are receiving an unshakable kingdom, let us be filled with gratitude, and so worship God acceptably with reverence and awe.",
  "Hebrews 12:29": "“For our God is a consuming fire.”",
  "Hebrews 13:5": "Keep your lives free from the love of money and be content with what you have, for God has said: “Never will I leave you, never will I forsake you.”",
- "James 1:5": "Now if any of you lacks wisdom, he should ask God, who gives generously to all without finding fault, and it will be given to him.",
  "James 1:17": "Every good and perfect gift is from above, coming down from the Father of the heavenly lights, with whom there is no change or shifting shadow.",
  "James 1:19": "My beloved brothers, understand this: Everyone should be quick to listen, slow to speak, and slow to anger,",
  "James 1:20": "for man’s anger does not bring about the righteousness that God desires.",
@@ -4674,8 +4533,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "2 Peter 3:9": "The Lord is not slow in keeping His promise as some understand slowness, but is patient with you, not wanting anyone to perish but everyone to come to repentance.",
  "2 Peter 3:15": "Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him.",
  "2 Peter 3:16": "He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.",
- "1 John 4:8": "Whoever does not love does not know God, because God is love.",
- "1 John 4:16": "And we have come to know and believe the love that God has for us. God is love; whoever abides in love abides in God, and God in him.",
  "3 John 1:2": "Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.",
  "Jude 1:1": "Jude, a servant of Jesus Christ and a brother of James, To those who are called, loved by God the Father, and kept in Jesus Christ:",
  "Jude 1:2": "Mercy, peace, and love be multiplied to you.",
@@ -4741,6 +4598,11 @@ export const BSB_VERSES: Record<string, string | null> = {
 
 /** Cited locator exactly as written in content -> verse refs, in order. */
 export const BSB_LOCATORS: Record<string, string[]> = {
+ "1 Corinthians 11:23-25": [
+  "1 Corinthians 11:23",
+  "1 Corinthians 11:24",
+  "1 Corinthians 11:25"
+ ],
  "1 Corinthians 14:18-19": [
   "1 Corinthians 14:18",
   "1 Corinthians 14:19"
@@ -5007,58 +4869,13 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Hebrews 4:15",
   "Isaiah 63:9"
  ],
- "1 Corinthians 15:12–19": [
-  "1 Corinthians 15:12",
-  "1 Corinthians 15:13",
+ "1 Corinthians 15:14-19": [
   "1 Corinthians 15:14",
   "1 Corinthians 15:15",
   "1 Corinthians 15:16",
   "1 Corinthians 15:17",
   "1 Corinthians 15:18",
   "1 Corinthians 15:19"
- ],
- "1 Corinthians 15:12–23": [
-  "1 Corinthians 15:12",
-  "1 Corinthians 15:13",
-  "1 Corinthians 15:14",
-  "1 Corinthians 15:15",
-  "1 Corinthians 15:16",
-  "1 Corinthians 15:17",
-  "1 Corinthians 15:18",
-  "1 Corinthians 15:19",
-  "1 Corinthians 15:20",
-  "1 Corinthians 15:21",
-  "1 Corinthians 15:22",
-  "1 Corinthians 15:23"
- ],
- "1 Corinthians 15:1–8": [
-  "1 Corinthians 15:1",
-  "1 Corinthians 15:2",
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8"
- ],
- "1 Corinthians 15:1–8; Galatians 1:11–19": [
-  "1 Corinthians 15:1",
-  "1 Corinthians 15:2",
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8",
-  "Galatians 1:11",
-  "Galatians 1:12",
-  "Galatians 1:13",
-  "Galatians 1:14",
-  "Galatians 1:15",
-  "Galatians 1:16",
-  "Galatians 1:17",
-  "Galatians 1:18",
-  "Galatians 1:19"
  ],
  "1 Corinthians 15:3-8": [
   "1 Corinthians 15:3",
@@ -5078,217 +4895,21 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Mark 1:14",
   "Mark 1:15"
  ],
- "1 Corinthians 15:35–50": [
-  "1 Corinthians 15:35",
-  "1 Corinthians 15:36",
-  "1 Corinthians 15:37",
-  "1 Corinthians 15:38",
-  "1 Corinthians 15:39",
-  "1 Corinthians 15:40",
-  "1 Corinthians 15:41",
-  "1 Corinthians 15:42",
-  "1 Corinthians 15:43",
-  "1 Corinthians 15:44",
-  "1 Corinthians 15:45",
-  "1 Corinthians 15:46",
-  "1 Corinthians 15:47",
-  "1 Corinthians 15:48",
-  "1 Corinthians 15:49",
-  "1 Corinthians 15:50"
- ],
- "1 Corinthians 15:35–50; Daniel 12:2": [
-  "1 Corinthians 15:35",
-  "1 Corinthians 15:36",
-  "1 Corinthians 15:37",
-  "1 Corinthians 15:38",
-  "1 Corinthians 15:39",
-  "1 Corinthians 15:40",
-  "1 Corinthians 15:41",
-  "1 Corinthians 15:42",
-  "1 Corinthians 15:43",
-  "1 Corinthians 15:44",
-  "1 Corinthians 15:45",
-  "1 Corinthians 15:46",
-  "1 Corinthians 15:47",
-  "1 Corinthians 15:48",
-  "1 Corinthians 15:49",
-  "1 Corinthians 15:50",
-  "Daniel 12:2"
- ],
- "1 Corinthians 15:35–50; Luke 24:39": [
-  "1 Corinthians 15:35",
-  "1 Corinthians 15:36",
-  "1 Corinthians 15:37",
-  "1 Corinthians 15:38",
-  "1 Corinthians 15:39",
-  "1 Corinthians 15:40",
-  "1 Corinthians 15:41",
-  "1 Corinthians 15:42",
-  "1 Corinthians 15:43",
-  "1 Corinthians 15:44",
-  "1 Corinthians 15:45",
-  "1 Corinthians 15:46",
-  "1 Corinthians 15:47",
-  "1 Corinthians 15:48",
-  "1 Corinthians 15:49",
-  "1 Corinthians 15:50",
-  "Luke 24:39"
- ],
- "1 Corinthians 15:3–5": [
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5"
- ],
- "1 Corinthians 15:3–8": [
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8"
- ],
- "1 Corinthians 15:3–8, 12–23": [
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8",
-  "1 Corinthians 15:12",
-  "1 Corinthians 15:13",
-  "1 Corinthians 15:14",
-  "1 Corinthians 15:15",
-  "1 Corinthians 15:16",
-  "1 Corinthians 15:17",
-  "1 Corinthians 15:18",
-  "1 Corinthians 15:19",
-  "1 Corinthians 15:20",
-  "1 Corinthians 15:21",
-  "1 Corinthians 15:22",
-  "1 Corinthians 15:23"
- ],
- "1 Corinthians 15:3–8; Philippians 2:6–11": [
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11"
- ],
- "1 Corinthians 15:42–44": [
-  "1 Corinthians 15:42",
-  "1 Corinthians 15:43",
-  "1 Corinthians 15:44"
- ],
- "1 Corinthians 15:42–44; Luke 24:39–43": [
-  "1 Corinthians 15:42",
-  "1 Corinthians 15:43",
-  "1 Corinthians 15:44",
-  "Luke 24:39",
-  "Luke 24:40",
-  "Luke 24:41",
-  "Luke 24:42",
-  "Luke 24:43"
- ],
- "1 Corinthians 15:5–7": [
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
+ "1 Corinthians 15:7": [
   "1 Corinthians 15:7"
  ],
- "1 Corinthians 15:5–8; Luke 24:13–49; John 20:11–29": [
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8",
-  "Luke 24:13",
-  "Luke 24:14",
-  "Luke 24:15",
-  "Luke 24:16",
-  "Luke 24:17",
-  "Luke 24:18",
-  "Luke 24:19",
-  "Luke 24:20",
-  "Luke 24:21",
-  "Luke 24:22",
-  "Luke 24:23",
-  "Luke 24:24",
-  "Luke 24:25",
-  "Luke 24:26",
-  "Luke 24:27",
-  "Luke 24:28",
-  "Luke 24:29",
-  "Luke 24:30",
-  "Luke 24:31",
-  "Luke 24:32",
-  "Luke 24:33",
-  "Luke 24:34",
-  "Luke 24:35",
-  "Luke 24:36",
-  "Luke 24:37",
-  "Luke 24:38",
-  "Luke 24:39",
-  "Luke 24:40",
-  "Luke 24:41",
-  "Luke 24:42",
-  "Luke 24:43",
-  "Luke 24:44",
-  "Luke 24:45",
-  "Luke 24:46",
-  "Luke 24:47",
-  "Luke 24:48",
-  "Luke 24:49",
-  "John 20:11",
-  "John 20:12",
-  "John 20:13",
-  "John 20:14",
-  "John 20:15",
-  "John 20:16",
-  "John 20:17",
-  "John 20:18",
-  "John 20:19",
-  "John 20:20",
-  "John 20:21",
-  "John 20:22",
-  "John 20:23",
-  "John 20:24",
-  "John 20:25",
-  "John 20:26",
-  "John 20:27",
-  "John 20:28",
-  "John 20:29"
- ],
- "1 Corinthians 15:6": [
-  "1 Corinthians 15:6"
- ],
- "1 Corinthians 15:6–8": [
-  "1 Corinthians 15:6",
+ "1 Corinthians 15:7-8": [
   "1 Corinthians 15:7",
   "1 Corinthians 15:8"
  ],
- "1 Corinthians 16:22; Philippians 2:6–11": [
-  "1 Corinthians 16:22",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11"
+ "1 Corinthians 16:2": [
+  "1 Corinthians 16:2"
  ],
- "1 Corinthians 1:23; 16:22; Philippians 2:6–11": [
-  "1 Corinthians 1:23",
-  "1 Corinthians 16:22",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11"
+ "1 Corinthians 1:23": [
+  "1 Corinthians 1:23"
+ ],
+ "1 Corinthians 2:8": [
+  "1 Corinthians 2:8"
  ],
  "1 Corinthians 6:9-11; 1 Timothy 1:9-11": [
   "1 Corinthians 6:9",
@@ -5298,28 +4919,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Timothy 1:10",
   "1 Timothy 1:11"
  ],
- "1 Corinthians 7:10; 11:23–25": [
-  "1 Corinthians 7:10",
-  "1 Corinthians 11:23",
-  "1 Corinthians 11:24",
-  "1 Corinthians 11:25"
- ],
  "1 Corinthians 7:12": [
   "1 Corinthians 7:12"
- ],
- "1 Corinthians 8:6; 15:28": [
-  "1 Corinthians 8:6",
-  "1 Corinthians 15:28"
- ],
- "1 Corinthians 8:6; 15:28; Philippians 2:6–11": [
-  "1 Corinthians 8:6",
-  "1 Corinthians 15:28",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11"
  ],
  "1 Corinthians 8:6; Philippians 2:5-11; Isaiah 45:23": [
   "1 Corinthians 8:6",
@@ -5331,34 +4932,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Philippians 2:10",
   "Philippians 2:11",
   "Isaiah 45:23"
- ],
- "1 John 4:8, 16; Romans 2:14–15; Micah 6:8": [
-  "1 John 4:8",
-  "1 John 4:16",
-  "Romans 2:14",
-  "Romans 2:15",
-  "Micah 6:8"
- ],
- "1 John 4:8, 16; Romans 2:14–15; Micah 6:8; Psalm 19": [
-  "1 John 4:8",
-  "1 John 4:16",
-  "Romans 2:14",
-  "Romans 2:15",
-  "Micah 6:8",
-  "Psalm 19:1",
-  "Psalm 19:2",
-  "Psalm 19:3",
-  "Psalm 19:4",
-  "Psalm 19:5",
-  "Psalm 19:6",
-  "Psalm 19:7",
-  "Psalm 19:8",
-  "Psalm 19:9",
-  "Psalm 19:10",
-  "Psalm 19:11",
-  "Psalm 19:12",
-  "Psalm 19:13",
-  "Psalm 19:14"
  ],
  "1 Peter 3:13-17": [
   "1 Peter 3:13",
@@ -5426,24 +4999,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 5:46",
   "Matthew 5:47",
   "Matthew 5:48"
- ],
- "1 Peter 3:15–16": [
-  "1 Peter 3:15",
-  "1 Peter 3:16"
- ],
- "1 Peter 3:15–16; John 20:24–29; 1 Corinthians 15:20–23": [
-  "1 Peter 3:15",
-  "1 Peter 3:16",
-  "John 20:24",
-  "John 20:25",
-  "John 20:26",
-  "John 20:27",
-  "John 20:28",
-  "John 20:29",
-  "1 Corinthians 15:20",
-  "1 Corinthians 15:21",
-  "1 Corinthians 15:22",
-  "1 Corinthians 15:23"
  ],
  "1 Samuel 15:1-3": [
   "1 Samuel 15:1",
@@ -5963,9 +5518,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Timothy 2:3",
   "1 Timothy 2:4"
  ],
- "Acts 12:2": [
-  "Acts 12:2"
- ],
  "Acts 13:16-41; Acts 17:22-31; 1 Corinthians 9:19-23; 1 Peter 3:15-16; Colossians 4:5-6": [
   "Acts 13:16",
   "Acts 13:17",
@@ -6040,6 +5592,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Acts 17:32",
   "Acts 17:33",
   "Acts 17:34"
+ ],
+ "Acts 17:2-3": [
+  "Acts 17:2",
+  "Acts 17:3"
  ],
  "Acts 17:2-4": [
   "Acts 17:2",
@@ -6284,8 +5840,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:57",
   "1 Corinthians 15:58"
  ],
- "Acts 18:2": [
-  "Acts 18:2"
+ "Acts 17:24-28": [
+  "Acts 17:24",
+  "Acts 17:25",
+  "Acts 17:26",
+  "Acts 17:27",
+  "Acts 17:28"
  ],
  "Acts 18:26": [
   "Acts 18:26"
@@ -6300,10 +5860,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 9:22",
   "1 Corinthians 9:23"
  ],
- "Acts 20:7; 1 Corinthians 16:2; Revelation 1:10": [
-  "Acts 20:7",
-  "1 Corinthians 16:2",
-  "Revelation 1:10"
+ "Acts 20:7": [
+  "Acts 20:7"
  ],
  "Acts 26": [
   "Acts 26:1",
@@ -6339,7 +5897,7 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Acts 26:31",
   "Acts 26:32"
  ],
- "Acts 2:22–36; 3:15; 10:40–41; 13:30–31": [
+ "Acts 2:22-36": [
   "Acts 2:22",
   "Acts 2:23",
   "Acts 2:24",
@@ -6354,24 +5912,15 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Acts 2:33",
   "Acts 2:34",
   "Acts 2:35",
-  "Acts 2:36",
-  "Acts 3:15",
-  "Acts 10:40",
-  "Acts 10:41",
-  "Acts 13:30",
-  "Acts 13:31"
- ],
- "Acts 2:36": [
   "Acts 2:36"
  ],
- "Acts 2:36; Philippians 2:6–11": [
-  "Acts 2:36",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11"
+ "Acts 2:42-47": [
+  "Acts 2:42",
+  "Acts 2:43",
+  "Acts 2:44",
+  "Acts 2:45",
+  "Acts 2:46",
+  "Acts 2:47"
  ],
  "Acts 2; Acts 3; Acts 10; Acts 14:15-17; Acts 17:22-31": [
   "Acts 2:1",
@@ -6528,6 +6077,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Acts 8:24",
   "Hebrews 13:5"
  ],
+ "Colossians 1:16-17": [
+  "Colossians 1:16",
+  "Colossians 1:17"
+ ],
  "Colossians 2:8": [
   "Colossians 2:8"
  ],
@@ -6593,9 +6146,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  ],
  "Colossians 4:6": [
   "Colossians 4:6"
- ],
- "Daniel 12:2": [
-  "Daniel 12:2"
  ],
  "Deuteronomy 17:18-20": [
   "Deuteronomy 17:18",
@@ -6672,24 +6222,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Joshua 6:25",
   "Joshua 6:26",
   "Joshua 6:27"
- ],
- "Deuteronomy 21:22–23": [
-  "Deuteronomy 21:22",
-  "Deuteronomy 21:23"
- ],
- "Deuteronomy 21:22–23; Galatians 3:13": [
-  "Deuteronomy 21:22",
-  "Deuteronomy 21:23",
-  "Galatians 3:13"
- ],
- "Deuteronomy 21:23; Galatians 3:13": [
-  "Deuteronomy 21:23",
-  "Galatians 3:13"
- ],
- "Deuteronomy 21:23; Galatians 3:13; 1 Corinthians 1:23": [
-  "Deuteronomy 21:23",
-  "Galatians 3:13",
-  "1 Corinthians 1:23"
  ],
  "Deuteronomy 28; Malachi 3:8-12; Mark 10:29-30; 3 John 2": [
   "Deuteronomy 28:1",
@@ -6938,6 +6470,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Timothy 6:9",
   "1 Timothy 6:10"
  ],
+ "Deuteronomy 6:4": [
+  "Deuteronomy 6:4"
+ ],
  "Deuteronomy 6:4-9; Matthew 5:17-20; Romans 9-11": [
   "Deuteronomy 6:4",
   "Deuteronomy 6:5",
@@ -7039,36 +6574,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 11:34",
   "Romans 11:35",
   "Romans 11:36"
- ],
- "Deuteronomy 6:4; 1 Corinthians 8:6; John 17:3; John 14:28; Mark 13:32": [
-  "Deuteronomy 6:4",
-  "1 Corinthians 8:6",
-  "John 17:3",
-  "John 14:28",
-  "Mark 13:32"
- ],
- "Deuteronomy 6:4; John 1:1–14; Matthew 28:19; 2 Corinthians 13:14": [
-  "Deuteronomy 6:4",
-  "John 1:1",
-  "John 1:2",
-  "John 1:3",
-  "John 1:4",
-  "John 1:5",
-  "John 1:6",
-  "John 1:7",
-  "John 1:8",
-  "John 1:9",
-  "John 1:10",
-  "John 1:11",
-  "John 1:12",
-  "John 1:13",
-  "John 1:14",
-  "Matthew 28:19",
-  "2 Corinthians 13:14"
- ],
- "Deuteronomy 6:4; Matthew 28:19": [
-  "Deuteronomy 6:4",
-  "Matthew 28:19"
  ],
  "Deuteronomy 7; 20:16-18; Joshua 6:20-21; 10:28-43; 11:10-23; 1 Samuel 15": [
   "Deuteronomy 7:1",
@@ -7384,95 +6889,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:57",
   "1 Corinthians 15:58"
  ],
- "Ecclesiastes 1–2": [
-  "Ecclesiastes 1:1",
-  "Ecclesiastes 1:2",
-  "Ecclesiastes 1:3",
-  "Ecclesiastes 1:4",
-  "Ecclesiastes 1:5",
-  "Ecclesiastes 1:6",
-  "Ecclesiastes 1:7",
-  "Ecclesiastes 1:8",
-  "Ecclesiastes 1:9",
-  "Ecclesiastes 1:10",
-  "Ecclesiastes 1:11",
-  "Ecclesiastes 1:12",
-  "Ecclesiastes 1:13",
-  "Ecclesiastes 1:14",
-  "Ecclesiastes 1:15",
-  "Ecclesiastes 1:16",
-  "Ecclesiastes 1:17",
-  "Ecclesiastes 1:18",
-  "Ecclesiastes 2:1",
-  "Ecclesiastes 2:2",
-  "Ecclesiastes 2:3",
-  "Ecclesiastes 2:4",
-  "Ecclesiastes 2:5",
-  "Ecclesiastes 2:6",
-  "Ecclesiastes 2:7",
-  "Ecclesiastes 2:8",
-  "Ecclesiastes 2:9",
-  "Ecclesiastes 2:10",
-  "Ecclesiastes 2:11",
-  "Ecclesiastes 2:12",
-  "Ecclesiastes 2:13",
-  "Ecclesiastes 2:14",
-  "Ecclesiastes 2:15",
-  "Ecclesiastes 2:16",
-  "Ecclesiastes 2:17",
-  "Ecclesiastes 2:18",
-  "Ecclesiastes 2:19",
-  "Ecclesiastes 2:20",
-  "Ecclesiastes 2:21",
-  "Ecclesiastes 2:22",
-  "Ecclesiastes 2:23",
-  "Ecclesiastes 2:24",
-  "Ecclesiastes 2:25",
-  "Ecclesiastes 2:26"
- ],
- "Ecclesiastes 3:11; 12:13": [
-  "Ecclesiastes 3:11",
-  "Ecclesiastes 12:13"
- ],
- "Ecclesiastes 3:11; 12:13; Psalms 42; 63; 19": [
-  "Ecclesiastes 3:11",
-  "Ecclesiastes 12:13",
-  "Psalm 42:1",
-  "Psalm 42:2",
-  "Psalm 42:3",
-  "Psalm 42:4",
-  "Psalm 42:5",
-  "Psalm 42:6",
-  "Psalm 42:7",
-  "Psalm 42:8",
-  "Psalm 42:9",
-  "Psalm 42:10",
-  "Psalm 42:11",
-  "Psalm 63:1",
-  "Psalm 63:2",
-  "Psalm 63:3",
-  "Psalm 63:4",
-  "Psalm 63:5",
-  "Psalm 63:6",
-  "Psalm 63:7",
-  "Psalm 63:8",
-  "Psalm 63:9",
-  "Psalm 63:10",
-  "Psalm 63:11",
-  "Psalm 19:1",
-  "Psalm 19:2",
-  "Psalm 19:3",
-  "Psalm 19:4",
-  "Psalm 19:5",
-  "Psalm 19:6",
-  "Psalm 19:7",
-  "Psalm 19:8",
-  "Psalm 19:9",
-  "Psalm 19:10",
-  "Psalm 19:11",
-  "Psalm 19:12",
-  "Psalm 19:13",
-  "Psalm 19:14"
+ "Ecclesiastes 1:2": [
+  "Ecclesiastes 1:2"
  ],
  "Ecclesiastes 7:15; Ecclesiastes 8:14; Habakkuk 1:2–4; Habakkuk 3:17–19; Lamentations 3": [
   "Ecclesiastes 7:15",
@@ -7932,6 +7350,11 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Exodus 20:16": [
   "Exodus 20:16"
  ],
+ "Exodus 20:8-10": [
+  "Exodus 20:8",
+  "Exodus 20:9",
+  "Exodus 20:10"
+ ],
  "Exodus 21:20-21; Leviticus 25:39-55; Deuteronomy 20:10-18; Joshua 6; 10; 11; 13; Judges 1; Philemon": [
   "Exodus 21:20",
   "Exodus 21:21",
@@ -8232,140 +7655,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Exodus 22:21": [
   "Exodus 22:21"
  ],
- "Exodus 32:14; Jonah 3:10": [
-  "Exodus 32:14",
-  "Jonah 3:10"
- ],
- "Exodus 32:14; Malachi 3:6": [
-  "Exodus 32:14",
-  "Malachi 3:6"
- ],
- "Exodus 34:6–7; 1 John 4:8, 16; Isaiah 40; Malachi 3:6; James 1:17; Psalms 13; 88": [
-  "Exodus 34:6",
-  "Exodus 34:7",
-  "1 John 4:8",
-  "1 John 4:16",
-  "Isaiah 40:1",
-  "Isaiah 40:2",
-  "Isaiah 40:3",
-  "Isaiah 40:4",
-  "Isaiah 40:5",
-  "Isaiah 40:6",
-  "Isaiah 40:7",
-  "Isaiah 40:8",
-  "Isaiah 40:9",
-  "Isaiah 40:10",
-  "Isaiah 40:11",
-  "Isaiah 40:12",
-  "Isaiah 40:13",
-  "Isaiah 40:14",
-  "Isaiah 40:15",
-  "Isaiah 40:16",
-  "Isaiah 40:17",
-  "Isaiah 40:18",
-  "Isaiah 40:19",
-  "Isaiah 40:20",
-  "Isaiah 40:21",
-  "Isaiah 40:22",
-  "Isaiah 40:23",
-  "Isaiah 40:24",
-  "Isaiah 40:25",
-  "Isaiah 40:26",
-  "Isaiah 40:27",
-  "Isaiah 40:28",
-  "Isaiah 40:29",
-  "Isaiah 40:30",
-  "Isaiah 40:31",
-  "Malachi 3:6",
-  "James 1:17",
-  "Psalm 13:1",
-  "Psalm 13:2",
-  "Psalm 13:3",
-  "Psalm 13:4",
-  "Psalm 13:5",
-  "Psalm 13:6",
-  "Psalm 88:1",
-  "Psalm 88:2",
-  "Psalm 88:3",
-  "Psalm 88:4",
-  "Psalm 88:5",
-  "Psalm 88:6",
-  "Psalm 88:7",
-  "Psalm 88:8",
-  "Psalm 88:9",
-  "Psalm 88:10",
-  "Psalm 88:11",
-  "Psalm 88:12",
-  "Psalm 88:13",
-  "Psalm 88:14",
-  "Psalm 88:15",
-  "Psalm 88:16",
-  "Psalm 88:17",
-  "Psalm 88:18"
- ],
- "Exodus 34:6–7; 1 John 4:8, 16; Isaiah 40; Psalms 13; 88": [
-  "Exodus 34:6",
-  "Exodus 34:7",
-  "1 John 4:8",
-  "1 John 4:16",
-  "Isaiah 40:1",
-  "Isaiah 40:2",
-  "Isaiah 40:3",
-  "Isaiah 40:4",
-  "Isaiah 40:5",
-  "Isaiah 40:6",
-  "Isaiah 40:7",
-  "Isaiah 40:8",
-  "Isaiah 40:9",
-  "Isaiah 40:10",
-  "Isaiah 40:11",
-  "Isaiah 40:12",
-  "Isaiah 40:13",
-  "Isaiah 40:14",
-  "Isaiah 40:15",
-  "Isaiah 40:16",
-  "Isaiah 40:17",
-  "Isaiah 40:18",
-  "Isaiah 40:19",
-  "Isaiah 40:20",
-  "Isaiah 40:21",
-  "Isaiah 40:22",
-  "Isaiah 40:23",
-  "Isaiah 40:24",
-  "Isaiah 40:25",
-  "Isaiah 40:26",
-  "Isaiah 40:27",
-  "Isaiah 40:28",
-  "Isaiah 40:29",
-  "Isaiah 40:30",
-  "Isaiah 40:31",
-  "Psalm 13:1",
-  "Psalm 13:2",
-  "Psalm 13:3",
-  "Psalm 13:4",
-  "Psalm 13:5",
-  "Psalm 13:6",
-  "Psalm 88:1",
-  "Psalm 88:2",
-  "Psalm 88:3",
-  "Psalm 88:4",
-  "Psalm 88:5",
-  "Psalm 88:6",
-  "Psalm 88:7",
-  "Psalm 88:8",
-  "Psalm 88:9",
-  "Psalm 88:10",
-  "Psalm 88:11",
-  "Psalm 88:12",
-  "Psalm 88:13",
-  "Psalm 88:14",
-  "Psalm 88:15",
-  "Psalm 88:16",
-  "Psalm 88:17",
-  "Psalm 88:18"
- ],
- "Exodus 3:14": [
-  "Exodus 3:14"
+ "Exodus 3:13-15": [
+  "Exodus 3:13",
+  "Exodus 3:14",
+  "Exodus 3:15"
  ],
  "Ezekiel 18:23,32; 33:11": [
   "Ezekiel 18:23",
@@ -8636,94 +7929,13 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 18:6",
   "Matthew 18:7"
  ],
- "Galatians 1:11–16; 1 Corinthians 9:1; 15:8": [
+ "Galatians 1:11-12": [
   "Galatians 1:11",
-  "Galatians 1:12",
-  "Galatians 1:13",
-  "Galatians 1:14",
-  "Galatians 1:15",
-  "Galatians 1:16",
-  "1 Corinthians 9:1",
-  "1 Corinthians 15:8"
+  "Galatians 1:12"
  ],
- "Galatians 1:11–19; 1 Corinthians 15:1–3": [
-  "Galatians 1:11",
-  "Galatians 1:12",
-  "Galatians 1:13",
-  "Galatians 1:14",
-  "Galatians 1:15",
-  "Galatians 1:16",
-  "Galatians 1:17",
-  "Galatians 1:18",
-  "Galatians 1:19",
-  "1 Corinthians 15:1",
-  "1 Corinthians 15:2",
-  "1 Corinthians 15:3"
- ],
- "Galatians 1:13–19; 1 Corinthians 15:7–8": [
-  "Galatians 1:13",
-  "Galatians 1:14",
-  "Galatians 1:15",
-  "Galatians 1:16",
-  "Galatians 1:17",
-  "Galatians 1:18",
-  "Galatians 1:19",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8"
- ],
- "Galatians 1:18–19": [
+ "Galatians 1:18-19": [
   "Galatians 1:18",
   "Galatians 1:19"
- ],
- "Galatians 1:18–19; 1 Corinthians 15:3–8": [
-  "Galatians 1:18",
-  "Galatians 1:19",
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8"
- ],
- "Galatians 1:18–19; 1 Corinthians 9:5": [
-  "Galatians 1:18",
-  "Galatians 1:19",
-  "1 Corinthians 9:5"
- ],
- "Galatians 1:18–19; 2:1–10; 1 Corinthians 15:3–8": [
-  "Galatians 1:18",
-  "Galatians 1:19",
-  "Galatians 2:1",
-  "Galatians 2:2",
-  "Galatians 2:3",
-  "Galatians 2:4",
-  "Galatians 2:5",
-  "Galatians 2:6",
-  "Galatians 2:7",
-  "Galatians 2:8",
-  "Galatians 2:9",
-  "Galatians 2:10",
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8"
- ],
- "Galatians 1:18–19; 4:4; Romans 1:3": [
-  "Galatians 1:18",
-  "Galatians 1:19",
-  "Galatians 4:4",
-  "Romans 1:3"
- ],
- "Galatians 1:18–19; 4:4; Romans 1:3; 1 Corinthians 11:23–25": [
-  "Galatians 1:18",
-  "Galatians 1:19",
-  "Galatians 4:4",
-  "Romans 1:3",
-  "1 Corinthians 11:23",
-  "1 Corinthians 11:24",
-  "1 Corinthians 11:25"
  ],
  "Galatians 1:19": [
   "Galatians 1:19"
@@ -8811,44 +8023,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Hebrews 1:13",
   "Hebrews 1:14"
  ],
- "Galatians 2:11–21": [
-  "Galatians 2:11",
-  "Galatians 2:12",
-  "Galatians 2:13",
-  "Galatians 2:14",
-  "Galatians 2:15",
-  "Galatians 2:16",
-  "Galatians 2:17",
-  "Galatians 2:18",
-  "Galatians 2:19",
-  "Galatians 2:20",
-  "Galatians 2:21"
- ],
- "Galatians 2:11–21; 3:13": [
-  "Galatians 2:11",
-  "Galatians 2:12",
-  "Galatians 2:13",
-  "Galatians 2:14",
-  "Galatians 2:15",
-  "Galatians 2:16",
-  "Galatians 2:17",
-  "Galatians 2:18",
-  "Galatians 2:19",
-  "Galatians 2:20",
-  "Galatians 2:21",
-  "Galatians 3:13"
- ],
- "Galatians 2:9; 1 Corinthians 15:7": [
-  "Galatians 2:9",
-  "1 Corinthians 15:7"
- ],
- "Galatians 3:13": [
-  "Galatians 3:13"
- ],
- "Galatians 3:13; 1 Corinthians 1:23": [
-  "Galatians 3:13",
-  "1 Corinthians 1:23"
- ],
  "Galatians 3:28; 1 Peter 3:15": [
   "Galatians 3:28",
   "1 Peter 3:15"
@@ -8881,20 +8055,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Philemon 1:24",
   "Philemon 1:25"
  ],
- "Galatians 4:4; Romans 1:3; 1 Corinthians 11:23–25": [
-  "Galatians 4:4",
-  "Romans 1:3",
-  "1 Corinthians 11:23",
-  "1 Corinthians 11:24",
-  "1 Corinthians 11:25"
- ],
- "Galatians 4:4; Romans 1:3; 1 Corinthians 2:8; 11:23–25": [
-  "Galatians 4:4",
-  "Romans 1:3",
-  "1 Corinthians 2:8",
-  "1 Corinthians 11:23",
-  "1 Corinthians 11:24",
-  "1 Corinthians 11:25"
+ "Galatians 4:4": [
+  "Galatians 4:4"
  ],
  "Genesis 1-2; Hebrews 1; 1 Corinthians 15": [
   "Genesis 1:1",
@@ -9473,31 +8635,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Galatians 3:28",
   "Galatians 3:29"
  ],
- "Genesis 1:1; Colossians 1:15–17; Hebrews 11:3": [
+ "Genesis 1:1-2": [
   "Genesis 1:1",
-  "Colossians 1:15",
-  "Colossians 1:16",
-  "Colossians 1:17",
-  "Hebrews 11:3"
- ],
- "Genesis 1:1; Colossians 1:15–17; Hebrews 1:1–3; Acts 17:22–31": [
-  "Genesis 1:1",
-  "Colossians 1:15",
-  "Colossians 1:16",
-  "Colossians 1:17",
-  "Hebrews 1:1",
-  "Hebrews 1:2",
-  "Hebrews 1:3",
-  "Acts 17:22",
-  "Acts 17:23",
-  "Acts 17:24",
-  "Acts 17:25",
-  "Acts 17:26",
-  "Acts 17:27",
-  "Acts 17:28",
-  "Acts 17:29",
-  "Acts 17:30",
-  "Acts 17:31"
+  "Genesis 1:2"
  ],
  "Genesis 1:1–2:3": [
   "Genesis 1:1",
@@ -9870,6 +9010,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Colossians 1:16",
   "Colossians 1:17"
  ],
+ "Genesis 1:26-27": [
+  "Genesis 1:26",
+  "Genesis 1:27"
+ ],
  "Genesis 1:26-27; Romans 2:14-15; Romans 8:24-25; 1 Corinthians 15": [
   "Genesis 1:26",
   "Genesis 1:27",
@@ -10129,16 +9273,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Song of Solomon 8:13",
   "Song of Solomon 8:14"
  ],
- "Genesis 1:26–27": [
-  "Genesis 1:26",
-  "Genesis 1:27"
- ],
- "Genesis 1:26–27; Romans 12:2; James 1:5": [
-  "Genesis 1:26",
-  "Genesis 1:27",
-  "Romans 12:2",
-  "James 1:5"
- ],
  "Genesis 1:26–28; 1 Corinthians 15": [
   "Genesis 1:26",
   "Genesis 1:27",
@@ -10385,6 +9519,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:56",
   "1 Corinthians 15:57",
   "1 Corinthians 15:58"
+ ],
+ "Genesis 1:31": [
+  "Genesis 1:31"
  ],
  "Genesis 1:31; Genesis 3": [
   "Genesis 1:31",
@@ -10728,11 +9865,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 27:45",
   "Matthew 27:46"
  ],
- "Genesis 6:6; Exodus 32:14; Jonah 3:10; Malachi 3:6": [
-  "Genesis 6:6",
-  "Exodus 32:14",
-  "Jonah 3:10",
-  "Malachi 3:6"
+ "Genesis 6:6": [
+  "Genesis 6:6"
  ],
  "Hebrews 1": [
   "Hebrews 1:1",
@@ -10979,6 +10113,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:57",
   "1 Corinthians 15:58"
  ],
+ "Isaiah 1:18": [
+  "Isaiah 1:18"
+ ],
  "Isaiah 40:1-11": [
   "Isaiah 40:1",
   "Isaiah 40:2",
@@ -11195,6 +10332,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Isaiah 53:10",
   "Isaiah 53:11",
   "Isaiah 53:12"
+ ],
+ "James 1:17": [
+  "James 1:17"
  ],
  "James 1:19-20": [
   "James 1:19",
@@ -13195,6 +12335,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "John 1:50",
   "John 1:51"
  ],
+ "John 10:30": [
+  "John 10:30"
+ ],
+ "John 14:28": [
+  "John 14:28"
+ ],
  "John 14:6": [
   "John 14:6"
  ],
@@ -13298,79 +12444,27 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 10:16",
   "Romans 10:17"
  ],
- "John 17:3; John 20:28": [
-  "John 17:3",
-  "John 20:28"
+ "John 1:1-14": [
+  "John 1:1",
+  "John 1:2",
+  "John 1:3",
+  "John 1:4",
+  "John 1:5",
+  "John 1:6",
+  "John 1:7",
+  "John 1:8",
+  "John 1:9",
+  "John 1:10",
+  "John 1:11",
+  "John 1:12",
+  "John 1:13",
+  "John 1:14"
  ],
  "John 1:1; Galatians 1:8-9; 1 Peter 3:15": [
   "John 1:1",
   "Galatians 1:8",
   "Galatians 1:9",
   "1 Peter 3:15"
- ],
- "John 1:1–14; Colossians 1:15–17; Hebrews 1:1–3; Matthew 28:19": [
-  "John 1:1",
-  "John 1:2",
-  "John 1:3",
-  "John 1:4",
-  "John 1:5",
-  "John 1:6",
-  "John 1:7",
-  "John 1:8",
-  "John 1:9",
-  "John 1:10",
-  "John 1:11",
-  "John 1:12",
-  "John 1:13",
-  "John 1:14",
-  "Colossians 1:15",
-  "Colossians 1:16",
-  "Colossians 1:17",
-  "Hebrews 1:1",
-  "Hebrews 1:2",
-  "Hebrews 1:3",
-  "Matthew 28:19"
- ],
- "John 1:1–14; John 20:28; Philippians 2:6–11; Matthew 28:19": [
-  "John 1:1",
-  "John 1:2",
-  "John 1:3",
-  "John 1:4",
-  "John 1:5",
-  "John 1:6",
-  "John 1:7",
-  "John 1:8",
-  "John 1:9",
-  "John 1:10",
-  "John 1:11",
-  "John 1:12",
-  "John 1:13",
-  "John 1:14",
-  "John 20:28",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11",
-  "Matthew 28:19"
- ],
- "John 1:1–14; Matthew 28:19": [
-  "John 1:1",
-  "John 1:2",
-  "John 1:3",
-  "John 1:4",
-  "John 1:5",
-  "John 1:6",
-  "John 1:7",
-  "John 1:8",
-  "John 1:9",
-  "John 1:10",
-  "John 1:11",
-  "John 1:12",
-  "John 1:13",
-  "John 1:14",
-  "Matthew 28:19"
  ],
  "John 1; 1 Corinthians 15": [
   "John 1:1",
@@ -13767,12 +12861,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "John 20:28",
   "John 20:29"
  ],
+ "John 20:28": [
+  "John 20:28"
+ ],
  "John 20:30-31": [
   "John 20:30",
   "John 20:31"
- ],
- "John 21:24": [
-  "John 21:24"
  ],
  "John 21:24-25": [
   "John 21:24",
@@ -13786,29 +12880,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "John 3:21",
   "1 Peter 3:15"
  ],
- "John 7:5; Galatians 2:9; 1 Corinthians 15:7": [
-  "John 7:5",
-  "Galatians 2:9",
-  "1 Corinthians 15:7"
- ],
- "John 7:5; Mark 3:21; 6:3; Galatians 2:9; 1 Corinthians 15:7": [
-  "John 7:5",
-  "Mark 3:21",
-  "Mark 6:3",
-  "Galatians 2:9",
-  "1 Corinthians 15:7"
- ],
- "John 8:58; 10:30": [
-  "John 8:58",
-  "John 10:30"
- ],
- "John 8:58; 10:30–33; 20:28": [
-  "John 8:58",
-  "John 10:30",
-  "John 10:31",
-  "John 10:32",
-  "John 10:33",
-  "John 20:28"
+ "John 8:58": [
+  "John 8:58"
  ],
  "Joshua 10-11; Judges 1; 1 Samuel 15:3; Numbers 31:17-18": [
   "Joshua 10:1",
@@ -14513,63 +13586,14 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Luke 1:3",
   "Luke 1:4"
  ],
- "Luke 1:1–4": [
-  "Luke 1:1",
-  "Luke 1:2",
-  "Luke 1:3",
-  "Luke 1:4"
- ],
- "Luke 1:1–4; John 21:24": [
-  "Luke 1:1",
-  "Luke 1:2",
-  "Luke 1:3",
-  "Luke 1:4",
-  "John 21:24"
- ],
- "Luke 24:11; 1 Corinthians 15:5–8": [
-  "Luke 24:11",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8"
- ],
- "Luke 24:39–43; John 20:27; 1 Corinthians 15:42–44": [
-  "Luke 24:39",
-  "Luke 24:40",
-  "Luke 24:41",
-  "Luke 24:42",
-  "Luke 24:43",
-  "John 20:27",
-  "1 Corinthians 15:42",
-  "1 Corinthians 15:43",
-  "1 Corinthians 15:44"
- ],
  "Luke 24:44": [
   "Luke 24:44"
  ],
- "Luke 2:1–2; Mark 5:1–13; 7:31; Matthew 27:52–53": [
-  "Luke 2:1",
-  "Luke 2:2",
-  "Mark 5:1",
-  "Mark 5:2",
-  "Mark 5:3",
-  "Mark 5:4",
-  "Mark 5:5",
-  "Mark 5:6",
-  "Mark 5:7",
-  "Mark 5:8",
-  "Mark 5:9",
-  "Mark 5:10",
-  "Mark 5:11",
-  "Mark 5:12",
-  "Mark 5:13",
-  "Mark 7:31",
-  "Matthew 27:52",
-  "Matthew 27:53"
+ "Luke 4:16": [
+  "Luke 4:16"
  ],
- "Malachi 3:6; James 1:17": [
-  "Malachi 3:6",
-  "James 1:17"
+ "Mark 10:18": [
+  "Mark 10:18"
  ],
  "Mark 10:29-30": [
   "Mark 10:29",
@@ -14756,20 +13780,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:58",
   "1 Peter 3:15"
  ],
- "Mark 13:32": [
-  "Mark 13:32"
- ],
- "Mark 13:32; Philippians 2:6–11; Numbers 23:19; Hosea 11:9": [
-  "Mark 13:32",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11",
-  "Numbers 23:19",
-  "Hosea 11:9"
- ],
  "Mark 14:62; 1 Corinthians 15:3-8": [
   "Mark 14:62",
   "1 Corinthians 15:3",
@@ -14779,156 +13789,22 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:7",
   "1 Corinthians 15:8"
  ],
- "Mark 15:33–16:8; Matthew 27:57–28:15; Luke 23:50–24:53; John 19:31–20:29": [
-  "Mark 15:33",
-  "Mark 15:34",
-  "Mark 15:35",
-  "Mark 15:36",
-  "Mark 15:37",
-  "Mark 15:38",
-  "Mark 15:39",
-  "Mark 15:40",
-  "Mark 15:41",
-  "Mark 15:42",
-  "Mark 15:43",
-  "Mark 15:44",
-  "Mark 15:45",
-  "Mark 15:46",
-  "Mark 15:47",
-  "Mark 16:1",
-  "Mark 16:2",
-  "Mark 16:3",
-  "Mark 16:4",
-  "Mark 16:5",
-  "Mark 16:6",
-  "Mark 16:7",
-  "Mark 16:8",
-  "Matthew 27:57",
-  "Matthew 27:58",
-  "Matthew 27:59",
-  "Matthew 27:60",
-  "Matthew 27:61",
-  "Matthew 27:62",
-  "Matthew 27:63",
-  "Matthew 27:64",
-  "Matthew 27:65",
-  "Matthew 27:66",
-  "Matthew 28:1",
-  "Matthew 28:2",
-  "Matthew 28:3",
-  "Matthew 28:4",
-  "Matthew 28:5",
-  "Matthew 28:6",
-  "Matthew 28:7",
-  "Matthew 28:8",
-  "Matthew 28:9",
-  "Matthew 28:10",
-  "Matthew 28:11",
-  "Matthew 28:12",
-  "Matthew 28:13",
-  "Matthew 28:14",
-  "Matthew 28:15",
-  "Luke 23:50",
-  "Luke 23:51",
-  "Luke 23:52",
-  "Luke 23:53",
-  "Luke 23:54",
-  "Luke 23:55",
-  "Luke 23:56",
-  "Luke 24:1",
-  "Luke 24:2",
-  "Luke 24:3",
-  "Luke 24:4",
-  "Luke 24:5",
-  "Luke 24:6",
-  "Luke 24:7",
-  "Luke 24:8",
-  "Luke 24:9",
-  "Luke 24:10",
-  "Luke 24:11",
-  "Luke 24:12",
-  "Luke 24:13",
-  "Luke 24:14",
-  "Luke 24:15",
-  "Luke 24:16",
-  "Luke 24:17",
-  "Luke 24:18",
-  "Luke 24:19",
-  "Luke 24:20",
-  "Luke 24:21",
-  "Luke 24:22",
-  "Luke 24:23",
-  "Luke 24:24",
-  "Luke 24:25",
-  "Luke 24:26",
-  "Luke 24:27",
-  "Luke 24:28",
-  "Luke 24:29",
-  "Luke 24:30",
-  "Luke 24:31",
-  "Luke 24:32",
-  "Luke 24:33",
-  "Luke 24:34",
-  "Luke 24:35",
-  "Luke 24:36",
-  "Luke 24:37",
-  "Luke 24:38",
-  "Luke 24:39",
-  "Luke 24:40",
-  "Luke 24:41",
-  "Luke 24:42",
-  "Luke 24:43",
-  "Luke 24:44",
-  "Luke 24:45",
-  "Luke 24:46",
-  "Luke 24:47",
-  "Luke 24:48",
-  "Luke 24:49",
-  "Luke 24:50",
-  "Luke 24:51",
-  "Luke 24:52",
-  "Luke 24:53",
-  "John 19:31",
-  "John 19:32",
-  "John 19:33",
-  "John 19:34",
-  "John 19:35",
-  "John 19:36",
-  "John 19:37",
-  "John 19:38",
-  "John 19:39",
-  "John 19:40",
-  "John 19:41",
-  "John 19:42",
-  "John 20:1",
-  "John 20:2",
-  "John 20:3",
-  "John 20:4",
-  "John 20:5",
-  "John 20:6",
-  "John 20:7",
-  "John 20:8",
-  "John 20:9",
-  "John 20:10",
-  "John 20:11",
-  "John 20:12",
-  "John 20:13",
-  "John 20:14",
-  "John 20:15",
-  "John 20:16",
-  "John 20:17",
-  "John 20:18",
-  "John 20:19",
-  "John 20:20",
-  "John 20:21",
-  "John 20:22",
-  "John 20:23",
-  "John 20:24",
-  "John 20:25",
-  "John 20:26",
-  "John 20:27",
-  "John 20:28",
-  "John 20:29"
+ "Mark 15:1-15": [
+  "Mark 15:1",
+  "Mark 15:2",
+  "Mark 15:3",
+  "Mark 15:4",
+  "Mark 15:5",
+  "Mark 15:6",
+  "Mark 15:7",
+  "Mark 15:8",
+  "Mark 15:9",
+  "Mark 15:10",
+  "Mark 15:11",
+  "Mark 15:12",
+  "Mark 15:13",
+  "Mark 15:14",
+  "Mark 15:15"
  ],
  "Mark 15:34; Philippians 2:5-11; Matthew 25:31-46": [
   "Mark 15:34",
@@ -14956,41 +13832,15 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 25:45",
   "Matthew 25:46"
  ],
- "Mark 15:42–47; Matthew 27:57–61; Luke 23:50–56; John 19:38–42": [
+ "Mark 15:42-47": [
   "Mark 15:42",
   "Mark 15:43",
   "Mark 15:44",
   "Mark 15:45",
   "Mark 15:46",
-  "Mark 15:47",
-  "Matthew 27:57",
-  "Matthew 27:58",
-  "Matthew 27:59",
-  "Matthew 27:60",
-  "Matthew 27:61",
-  "Luke 23:50",
-  "Luke 23:51",
-  "Luke 23:52",
-  "Luke 23:53",
-  "Luke 23:54",
-  "Luke 23:55",
-  "Luke 23:56",
-  "John 19:38",
-  "John 19:39",
-  "John 19:40",
-  "John 19:41",
-  "John 19:42"
- ],
- "Mark 15:44–45; John 19:33–34": [
-  "Mark 15:44",
-  "Mark 15:45",
-  "John 19:33",
-  "John 19:34"
- ],
- "Mark 15:47": [
   "Mark 15:47"
  ],
- "Mark 16:1–8": [
+ "Mark 16:1-8": [
   "Mark 16:1",
   "Mark 16:2",
   "Mark 16:3",
@@ -14999,90 +13849,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Mark 16:6",
   "Mark 16:7",
   "Mark 16:8"
- ],
- "Mark 16:1–8; Matthew 28:1–10; Luke 24:1–12; John 20:1–18": [
-  "Mark 16:1",
-  "Mark 16:2",
-  "Mark 16:3",
-  "Mark 16:4",
-  "Mark 16:5",
-  "Mark 16:6",
-  "Mark 16:7",
-  "Mark 16:8",
-  "Matthew 28:1",
-  "Matthew 28:2",
-  "Matthew 28:3",
-  "Matthew 28:4",
-  "Matthew 28:5",
-  "Matthew 28:6",
-  "Matthew 28:7",
-  "Matthew 28:8",
-  "Matthew 28:9",
-  "Matthew 28:10",
-  "Luke 24:1",
-  "Luke 24:2",
-  "Luke 24:3",
-  "Luke 24:4",
-  "Luke 24:5",
-  "Luke 24:6",
-  "Luke 24:7",
-  "Luke 24:8",
-  "Luke 24:9",
-  "Luke 24:10",
-  "Luke 24:11",
-  "Luke 24:12",
-  "John 20:1",
-  "John 20:2",
-  "John 20:3",
-  "John 20:4",
-  "John 20:5",
-  "John 20:6",
-  "John 20:7",
-  "John 20:8",
-  "John 20:9",
-  "John 20:10",
-  "John 20:11",
-  "John 20:12",
-  "John 20:13",
-  "John 20:14",
-  "John 20:15",
-  "John 20:16",
-  "John 20:17",
-  "John 20:18"
- ],
- "Mark 16:8; Luke 24:11, 13–35; John 20:24–29; Matthew 28:17": [
-  "Mark 16:8",
-  "Luke 24:11",
-  "Luke 24:13",
-  "Luke 24:14",
-  "Luke 24:15",
-  "Luke 24:16",
-  "Luke 24:17",
-  "Luke 24:18",
-  "Luke 24:19",
-  "Luke 24:20",
-  "Luke 24:21",
-  "Luke 24:22",
-  "Luke 24:23",
-  "Luke 24:24",
-  "Luke 24:25",
-  "Luke 24:26",
-  "Luke 24:27",
-  "Luke 24:28",
-  "Luke 24:29",
-  "Luke 24:30",
-  "Luke 24:31",
-  "Luke 24:32",
-  "Luke 24:33",
-  "Luke 24:34",
-  "Luke 24:35",
-  "John 20:24",
-  "John 20:25",
-  "John 20:26",
-  "John 20:27",
-  "John 20:28",
-  "John 20:29",
-  "Matthew 28:17"
  ],
  "Mark 1:14-15; 1 Corinthians 15:3-8; 1 Peter 3:15-16": [
   "Mark 1:14",
@@ -15140,51 +13906,18 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:3",
   "1 Corinthians 15:4"
  ],
- "Mark 2:5–10": [
-  "Mark 2:5",
-  "Mark 2:6",
-  "Mark 2:7",
-  "Mark 2:8",
-  "Mark 2:9",
-  "Mark 2:10"
+ "Mark 2:28": [
+  "Mark 2:28"
  ],
- "Mark 2:5–10, 28; 14:62–64": [
+ "Mark 2:5-12": [
   "Mark 2:5",
   "Mark 2:6",
   "Mark 2:7",
   "Mark 2:8",
   "Mark 2:9",
   "Mark 2:10",
-  "Mark 2:28",
-  "Mark 14:62",
-  "Mark 14:63",
-  "Mark 14:64"
- ],
- "Mark 2:5–10, 28; 14:62–64; Matthew 12:6, 41–42": [
-  "Mark 2:5",
-  "Mark 2:6",
-  "Mark 2:7",
-  "Mark 2:8",
-  "Mark 2:9",
-  "Mark 2:10",
-  "Mark 2:28",
-  "Mark 14:62",
-  "Mark 14:63",
-  "Mark 14:64",
-  "Matthew 12:6",
-  "Matthew 12:41",
-  "Matthew 12:42"
- ],
- "Mark 2:5–10; Philippians 2:10–11; Isaiah 45:23": [
-  "Mark 2:5",
-  "Mark 2:6",
-  "Mark 2:7",
-  "Mark 2:8",
-  "Mark 2:9",
-  "Mark 2:10",
-  "Philippians 2:10",
-  "Philippians 2:11",
-  "Isaiah 45:23"
+  "Mark 2:11",
+  "Mark 2:12"
  ],
  "Matthew 10:28": [
   "Matthew 10:28"
@@ -15736,51 +14469,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Luke 23:46",
   "John 19:30"
  ],
- "Matthew 27:62–66; 28:11–15": [
-  "Matthew 27:62",
-  "Matthew 27:63",
-  "Matthew 27:64",
-  "Matthew 27:65",
-  "Matthew 27:66",
-  "Matthew 28:11",
-  "Matthew 28:12",
-  "Matthew 28:13",
-  "Matthew 28:14",
-  "Matthew 28:15"
- ],
- "Matthew 28:11–15": [
-  "Matthew 28:11",
-  "Matthew 28:12",
-  "Matthew 28:13",
-  "Matthew 28:14",
-  "Matthew 28:15"
- ],
- "Matthew 28:11–15; Acts 2:22–36": [
-  "Matthew 28:11",
-  "Matthew 28:12",
-  "Matthew 28:13",
-  "Matthew 28:14",
-  "Matthew 28:15",
-  "Acts 2:22",
-  "Acts 2:23",
-  "Acts 2:24",
-  "Acts 2:25",
-  "Acts 2:26",
-  "Acts 2:27",
-  "Acts 2:28",
-  "Acts 2:29",
-  "Acts 2:30",
-  "Acts 2:31",
-  "Acts 2:32",
-  "Acts 2:33",
-  "Acts 2:34",
-  "Acts 2:35",
-  "Acts 2:36"
- ],
- "Matthew 28:17; Luke 24:16; John 20:15": [
-  "Matthew 28:17",
-  "Luke 24:16",
-  "John 20:15"
+ "Matthew 28:19": [
+  "Matthew 28:19"
  ],
  "Matthew 2:15": [
   "Matthew 2:15"
@@ -15864,6 +14554,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  ],
  "Matthew 5:44": [
   "Matthew 5:44"
+ ],
+ "Matthew 5:48": [
+  "Matthew 5:48"
  ],
  "Matthew 5:9": [
   "Matthew 5:9"
@@ -16023,8 +14716,13 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Philemon 1:25",
   "Galatians 3:28"
  ],
- "Philippians 2:5–11": [
+ "Philippians 2:5-8": [
   "Philippians 2:5",
+  "Philippians 2:6",
+  "Philippians 2:7",
+  "Philippians 2:8"
+ ],
+ "Philippians 2:6-11": [
   "Philippians 2:6",
   "Philippians 2:7",
   "Philippians 2:8",
@@ -16053,24 +14751,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Mark 2:12",
   "Mark 12:29"
  ],
- "Philippians 2:6–11": [
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11"
- ],
- "Philippians 2:6–11; 1 Corinthians 16:22; Isaiah 45:23": [
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11",
-  "1 Corinthians 16:22",
-  "Isaiah 45:23"
- ],
  "Philippians 3:20; Revelation 21:24-26": [
   "Philippians 3:20",
   "Revelation 21:24",
@@ -16086,6 +14766,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Proverbs 1:7": [
   "Proverbs 1:7"
  ],
+ "Proverbs 3:19-20": [
+  "Proverbs 3:19",
+  "Proverbs 3:20"
+ ],
  "Psalm 13": [
   "Psalm 13:1",
   "Psalm 13:2",
@@ -16093,6 +14777,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Psalm 13:4",
   "Psalm 13:5",
   "Psalm 13:6"
+ ],
+ "Psalm 13:1-2": [
+  "Psalm 13:1",
+  "Psalm 13:2"
  ],
  "Psalm 13; 1 Peter 3:15-16": [
   "Psalm 13:1",
@@ -16798,53 +15486,20 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Psalm 88:17",
   "Psalm 88:18"
  ],
+ "Psalm 145:17": [
+  "Psalm 145:17"
+ ],
+ "Psalm 147:5": [
+  "Psalm 147:5"
+ ],
  "Psalm 14:1": [
   "Psalm 14:1"
  ],
- "Psalm 19:1–6; Genesis 1; Romans 1:18–23": [
+ "Psalm 19:1-4": [
   "Psalm 19:1",
   "Psalm 19:2",
   "Psalm 19:3",
-  "Psalm 19:4",
-  "Psalm 19:5",
-  "Psalm 19:6",
-  "Genesis 1:1",
-  "Genesis 1:2",
-  "Genesis 1:3",
-  "Genesis 1:4",
-  "Genesis 1:5",
-  "Genesis 1:6",
-  "Genesis 1:7",
-  "Genesis 1:8",
-  "Genesis 1:9",
-  "Genesis 1:10",
-  "Genesis 1:11",
-  "Genesis 1:12",
-  "Genesis 1:13",
-  "Genesis 1:14",
-  "Genesis 1:15",
-  "Genesis 1:16",
-  "Genesis 1:17",
-  "Genesis 1:18",
-  "Genesis 1:19",
-  "Genesis 1:20",
-  "Genesis 1:21",
-  "Genesis 1:22",
-  "Genesis 1:23",
-  "Genesis 1:24",
-  "Genesis 1:25",
-  "Genesis 1:26",
-  "Genesis 1:27",
-  "Genesis 1:28",
-  "Genesis 1:29",
-  "Genesis 1:30",
-  "Genesis 1:31",
-  "Romans 1:18",
-  "Romans 1:19",
-  "Romans 1:20",
-  "Romans 1:21",
-  "Romans 1:22",
-  "Romans 1:23"
+  "Psalm 19:4"
  ],
  "Psalm 19; Genesis 1:1–2:3": [
   "Psalm 19:1",
@@ -17639,19 +16294,14 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 1:22",
   "Romans 1:23"
  ],
- "Psalm 2:7": [
-  "Psalm 2:7"
- ],
- "Psalm 2:7; Daniel 7:13–14; Mark 14:62": [
-  "Psalm 2:7",
-  "Daniel 7:13",
-  "Daniel 7:14",
-  "Mark 14:62"
- ],
  "Psalm 40:6-8": [
   "Psalm 40:6",
   "Psalm 40:7",
   "Psalm 40:8"
+ ],
+ "Psalm 42:1-2": [
+  "Psalm 42:1",
+  "Psalm 42:2"
  ],
  "Psalm 73; 1 Peter 3:15-16": [
   "Psalm 73:1",
@@ -17878,45 +16528,14 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 11:29",
   "Matthew 11:30"
  ],
- "Psalms 42; 63; 19; Ecclesiastes 3:11; 12:13": [
-  "Psalm 42:1",
-  "Psalm 42:2",
-  "Psalm 42:3",
-  "Psalm 42:4",
-  "Psalm 42:5",
-  "Psalm 42:6",
-  "Psalm 42:7",
-  "Psalm 42:8",
-  "Psalm 42:9",
-  "Psalm 42:10",
-  "Psalm 42:11",
-  "Psalm 63:1",
-  "Psalm 63:2",
-  "Psalm 63:3",
-  "Psalm 63:4",
-  "Psalm 63:5",
-  "Psalm 63:6",
-  "Psalm 63:7",
-  "Psalm 63:8",
-  "Psalm 63:9",
-  "Psalm 63:10",
-  "Psalm 63:11",
-  "Psalm 19:1",
-  "Psalm 19:2",
-  "Psalm 19:3",
-  "Psalm 19:4",
-  "Psalm 19:5",
-  "Psalm 19:6",
-  "Psalm 19:7",
-  "Psalm 19:8",
-  "Psalm 19:9",
-  "Psalm 19:10",
-  "Psalm 19:11",
-  "Psalm 19:12",
-  "Psalm 19:13",
-  "Psalm 19:14",
-  "Ecclesiastes 3:11",
-  "Ecclesiastes 12:13"
+ "Psalm 8:3-6": [
+  "Psalm 8:3",
+  "Psalm 8:4",
+  "Psalm 8:5",
+  "Psalm 8:6"
+ ],
+ "Revelation 1:10": [
+  "Revelation 1:10"
  ],
  "Revelation 21:1–5": [
   "Revelation 21:1",
@@ -18389,25 +17008,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Peter 3:15",
   "1 Peter 3:16"
  ],
- "Romans 14:5–6; Colossians 2:16–17": [
-  "Romans 14:5",
-  "Romans 14:6",
-  "Colossians 2:16",
-  "Colossians 2:17"
- ],
- "Romans 14:5–6; Colossians 2:16–17; Galatians 4:9–11; Hebrews 4:9–11; Revelation 1:10": [
-  "Romans 14:5",
-  "Romans 14:6",
-  "Colossians 2:16",
-  "Colossians 2:17",
-  "Galatians 4:9",
-  "Galatians 4:10",
-  "Galatians 4:11",
-  "Hebrews 4:9",
-  "Hebrews 4:10",
-  "Hebrews 4:11",
-  "Revelation 1:10"
- ],
  "Romans 14; 1 Peter 3:15-16": [
   "Romans 14:1",
   "Romans 14:2",
@@ -18603,24 +17203,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Acts 17:30",
   "Acts 17:31"
  ],
- "Romans 1:18–23": [
-  "Romans 1:18",
+ "Romans 1:19-20": [
   "Romans 1:19",
-  "Romans 1:20",
-  "Romans 1:21",
-  "Romans 1:22",
-  "Romans 1:23"
+  "Romans 1:20"
  ],
- "Romans 1:3–4; 10:9; Philippians 2:6–11": [
-  "Romans 1:3",
-  "Romans 1:4",
-  "Romans 10:9",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8",
-  "Philippians 2:9",
-  "Philippians 2:10",
-  "Philippians 2:11"
+ "Romans 1:3": [
+  "Romans 1:3"
  ],
  "Romans 2:14-15": [
   "Romans 2:14",
@@ -19081,5 +17669,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 11:34",
   "Romans 11:35",
   "Romans 11:36"
+ ],
+ "Titus 1:2": [
+  "Titus 1:2"
  ]
 }
