@@ -95,9 +95,8 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 		// weight-stamped verdict bullet remains in data as
 		// provenance only and is never rendered (UI test below).
 		// Tradition-neutral — no "[Reformed distinctive]" labels.
-		if (unit.entry) {
-			expect(unit.entry.whereThisLands.length, unit.id).toBeGreaterThan(40);
-		}
+		expect(unit.entry, unit.id).toBeTruthy();
+		expect(unit.entry!.whereThisLands.length, unit.id).toBeGreaterThan(40);
 		const limits = unit.sections.find((s) => s.id === "honest-limits");
 		const verdict = limits?.bullets[limits.bullets.length - 1];
 		expect(verdict?.heading, unit.id).toBe(UNIT_VERDICT_HEADING);
@@ -1130,8 +1129,8 @@ test("summary map: plain sections, no aggregate score, derived index", () => {
 	expect(APOLOGETICS_UNITS.some((u) => u.id === "overall-verdict")).toBe(
 		false,
 	);
-	// Units with entries contribute where-this-lands to the index.
-	for (const unit of APOLOGETICS_UNITS.filter((u) => u.entry)) {
+	// Every unit contributes a plain where-this-lands to the index.
+	for (const unit of APOLOGETICS_UNITS) {
 		expect(unit.entry?.whereThisLands, unit.id).toBeTruthy();
 	}
 });
@@ -1199,9 +1198,9 @@ test("unit UI: entry layer first, retired verdict bullet not rendered", async ({
 });
 
 test("readability gate: entries pass, known-bad mutations fail, start-here resolves", () => {
-	// Every entry that exists must pass (strict completeness in
-	// the final track PR).
+	// Rollout complete: every unit carries an entry and passes.
 	const withEntry = APOLOGETICS_UNITS.filter((u) => u.entry);
+	expect(withEntry.length).toBe(APOLOGETICS_UNITS.length);
 	for (const unit of withEntry) {
 		expect(entryReadabilityErrors(unit.id, unit.entry!), unit.id).toEqual(
 			[],

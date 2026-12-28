@@ -1,0 +1,130 @@
+import type { UnitEntry } from '@/lib/apologetics/types'
+
+export const TRACK_F_ENTRY: Record<string, UnitEntry> = {
+  'science-faith-models': {
+    invitation: 'You may feel forced to pick a team, science or faith, before examining anything. You do not have to accept that choice, so start with the actual claims, not team labels.',
+    whyItMatters: 'This comes up when a friend mentions Galileo, evolution, or a miracle, and a slogan ends the talk fast. Total war and total peace both mislead you, in opposite directions. You need a calmer way to sort real clashes from imagined ones, claim by claim.',
+    friendSays: '“Look at the record. Whenever science and religion claim the same ground, science wins. The earth is old, life evolved, and theology keeps retreating and reinterpreting. Saying they cover separate areas was invented after those losses. And ‘dialogue’ is just conflict with better manners, unless you say in advance what faith would give up. If faith only survives by moving the goalposts, why trust it on anything you cannot see”?',
+    shortAnswer: 'Historians who study this history mostly reject the idea of constant war. They describe something messier: help, clash, borrowing, and change, varying by place and time. Galileo’s condemnation was real and wrong, and you should not soften it. But that one case does not prove every age was a war. Some claims really do overlap. The age of the earth, human origins, miracles, and the resurrection all touch the real world. You cannot protect faith by calling it only about meaning and values. That quietly redefines what Christians actually claim. At the same time, one real clash does not make every question a battle. Keeping science to natural, testable causes is a useful working rule. Joining both into one big picture is harder, because each attempt carries its own costs. A picture built on today’s science can also date quickly. Christians have contributed to science, but that is not proof Christianity was necessary for it. Other cultures did real science too. The Psalms present creation as ordered and declaring God’s glory. That alone does not tell you what kind of writing Genesis 1 is. Ask which claim is actually on the table before you answer. Origins, miracles, and meaning need different kinds of evidence, and lumping them together helps nobody.',
+    canSay: [
+      'Historians mostly reject constant war as the whole story, while still naming real clashes.',
+      'Some claims really overlap, so we should check them one by one, not hide behind slogans.',
+      'Galileo’s condemnation was real, and it should not be whitewashed or used as a slogan.',
+    ],
+    shouldNotClaim: [
+      'Do not claim faith and science can never conflict, because some claims clearly overlap.',
+      'Do not claim Christianity was necessary for modern science, because contribution is not necessity.',
+      'Do not claim dialogue means neither side ever revises anything, because then nothing is tested.',
+    ],
+    sixtySeconds: '“I do not think history shows constant war between science and faith, though Galileo shows real clashes happened. Some claims do overlap, including origins, miracles, and the resurrection, so separate boxes will not work either. Let us skip the slogans and examine the one claim that actually bothers you”.',
+    whereThisLands: 'There is broad agreement among historians that constant war is too simple, and that Galileo was wronged. Real overlap is also hard to deny once you name specific claims. What remains disputed is how faith and science should relate on those claims. Christians and critics still differ there, and each proposed way of joining them carries costs you should name.',
+  },
+  'genesis-1-readings': {
+    invitation: 'You can love Genesis 1 and still wonder how to read its days honestly. You are not alone, and Christians who respect Scripture read it in several serious ways.',
+    whyItMatters: 'This matters because one friend may call any other reading a compromise, while another calls Genesis 1 a myth. You need to name each reading fairly, without mocking anyone who holds it. You also need honesty about what science shows and what each reading costs you.',
+    friendSays: '“The plain reading is obvious. The days are numbered, with evening and morning. Exodus ties God’s six days to our work week. The family lists give a short history. Once you reinterpret under pressure from science, where do you stop? And if death came before Adam sinned, what did the fall actually break? It looks like you keep the Bible only where science lets you”.',
+    shortAnswer: 'Christians read Genesis 1 in at least five main ways. Some read six ordinary days and a young earth. Some read the days as long ages. Some see a literary pattern: places formed, then filled. Some keep a real order, but say God’s workdays pattern ours without matching our clock. Others accept evolution over deep time, and read Genesis 1 as teaching who created, not the mechanism. All these readings share common ground. God creates all things, creation is good and ordered, humans bear God’s image, and the seventh day is rest. Science is clear that the earth is very old. Mainstream geology and biology reject a young earth and flood geology. That is a real cost for the young-earth reading, and its holders accept it for reasons of biblical authority. Most Bible scholars also agree Genesis shares ancient ways of picturing the world. They still dispute how far that goes. Early Christian writers differed too, long before Darwin. Basil leaned literal, while Augustine did not read ordinary days. Adam, the fall, and death before the fall remain hard questions. No reading is cost-free, so name the cost you are carrying. Two church study committees, in 2000 and 2004, could not agree on the days. Their limits bind their own members, not every Christian.',
+    canSay: [
+      'Christians who take Scripture seriously read Genesis 1 in several ways, each with reasons.',
+      'Science is clear that the earth is very old, not thousands of years old.',
+      'Every reading shares one Creator, a good creation, human dignity, and Sabbath rest.',
+    ],
+    shouldNotClaim: [
+      'Do not claim one reading is simply the Christian view for everyone, because Christians differ.',
+      'Do not claim Genesis 1 secretly teaches modern science in code, because that forces the text.',
+      'Do not claim two church study reports decided the days for all Christians, because they did not.',
+    ],
+    sixtySeconds: '“Christians read Genesis 1 in several serious ways, and science is clear that the earth is very old. The young-earth reading has strong surface wording but clashes with that science, while other readings still wrestle with Adam and death. Which cost matters most to you, and shall we look at it together”?',
+    whereThisLands: 'The shared ground is clear in the text: one Creator, good order, image-bearing humans, and rest. Science is also clear about deep time, so a young earth carries a real clash. What Christians still dispute is the kind of writing Genesis 1 is. They also dispute Adam, the fall, and death before the fall, and no reading escapes those questions.',
+  },
+  'evolution-what-science-claims': {
+    invitation: 'You do not need to fear the word evolution, or stretch it further than it goes. You can accept what biology shows, then ask separately what it means for faith.',
+    whyItMatters: 'This comes up in classrooms, family talks, and late-night scrolling, often with strong feelings attached. One person says evolution disproves God, another says it is only a guess, and both mislead you. Sorting the science from the added philosophy protects both your honesty and your faith.',
+    friendSays: '“Evolution shows life came about by blind chance. Most species died out, and nature runs on predation, disease, and waste. If God guided that, he is not good. If he did not guide it, he is not needed. And do not hide in the remaining gaps, like how life began. A loving designer would not build life through billions of years of suffering”.',
+    shortAnswer: 'Within biology, the main picture is clear. The earth is about 4.5 billion years old. The universe is about 13.8 billion years old. Life has existed for at least 2.5 billion years. Living things, including humans, share common ancestors. We did not descend from living apes; we share ancestors with them. Fossils, body structures, geography, and DNA all point the same way. Mutation, selection, drift, and related processes are observed in the field and lab. Specialists still debate how much weight each process carries in particular cases. That debate is about how evolution proceeds, not whether shared ancestry happened. When biologists call mutation random, they mean it is not aimed at need. They do not mean it is uncaused, or proved purposeless. How life first began is a separate, unsolved question. Gaps there do not undo shared ancestry, and progress there is not a finished answer. Intelligent design is not established science, in the judgment of the scientific community. The waste and suffering in evolution are still a real theological problem. Christians who accept evolution must face death before the fall honestly. Some working scientists who are Christians or Muslims accept shared ancestry without accepting atheism. Their agreement on biology, while differing on God, shows evolution alone does not settle that question.',
+    canSay: [
+      'Biology is clear about deep time and shared ancestry, including ours, from several lines of evidence.',
+      'Random mutation means not aimed at need, not proved purposeless or uncaused.',
+      'How life first began is still unsolved, and separate from evolution after life began.',
+    ],
+    shouldNotClaim: [
+      'Do not claim evolution proves life is purposeless or God unreal, because that adds philosophy.',
+      'Do not claim evolution is just a guess with equal rival science, because the evidence converges.',
+      'Do not claim the origin of life is solved, or proved impossible, because neither is shown.',
+    ],
+    sixtySeconds: '“Biology is clear about deep time and shared ancestry, and I will not pretend otherwise to win a point. What evolution alone does not prove is that life is purposeless, and how life began is still open. Can we separate those three claims and take them one at a time”?',
+    whereThisLands: 'Deep time, shared ancestry, and human evolution are clear within science, supported by converging evidence. The origin of life remains an open frontier, neither solved nor proved impossible. What people still dispute is purpose, guidance, and how Adam and the fall fit. The suffering built into evolution is part of that dispute, not a small detail to wave away lightly.',
+  },
+  'cosmology-non-overclaiming': {
+    invitation: 'You can marvel at the early universe without claiming more than the evidence gives you. Careful words here will make you more credible with thoughtful friends, not less.',
+    whyItMatters: 'A headline may say science found God, or science removed God, and both usually claim too much. You need to know what telescopes and measurements actually show about the early universe. You also need to spot the point where philosophy quietly takes over from physics.',
+    friendSays: '“Physics can explain the universe from nothing. Quantum effects need no creator, and many universes would explain why this one suits life. Fine-tuning is just chance plus the fact that we are here to notice. God is unnecessary, and philosophy should retire. You are just keeping God in the shrinking space physics has not reached yet. Every gap you point to has closed before, so why think this one will stay open”?',
+    shortAnswer: 'The study of the universe shows a hot, dense early state. That was about 13.8 billion years ago, and the universe has expanded since. Background radiation, the lightest elements, and changing galaxies all support this picture. The exact age and expansion rate carry stated uncertainty. Different measurements still disagree somewhat, and specialists are working on why. That disagreement does not undo the hot, dense beginning state. The Big Bang was not an explosion in space. It was not a filmed moment of creation either. When physicists say ‘nothing,’ they often mean a vacuum, or no ordinary space and time. That is not nothing at all, in the plain sense. Arguments for a beginning depend on assumptions that break down near the earliest moment. The needed deeper physics is still untested. Many-universes ideas are also unconfirmed, and they face hard problems of their own. Some fine-tuning in physics looks real, even to specialists who disagree about God. But turning that into a chance calculation needs assumptions nobody yet supplies. Most Bible scholars read Genesis 1 in its ancient setting, not as modern physics. Scripture presents God as creator of heaven and earth, and as sustaining what he made. That presentation does not hand you a physics model or a date.',
+    canSay: [
+      'The universe was hot and dense about 13.8 billion years ago, and has expanded since.',
+      'Physics ‘nothing’ is not the same as nothing at all, so watch that word.',
+      'Exact numbers carry uncertainty, and specialists say so openly rather than hiding it.',
+    ],
+    shouldNotClaim: [
+      'Do not claim science proves creation from nothing at all, because physics ‘nothing’ differs.',
+      'Do not claim science proves there was no creator, because that goes beyond the measurements.',
+      'Do not claim Genesis 1 taught the Big Bang in advance, because that forces an ancient text.',
+    ],
+    sixtySeconds: '“The universe really was hot and dense about 13.8 billion years ago, with exact numbers still being refined. That does not by itself prove creation from nothing at all, and it does not rule a creator out. Physics uses ‘nothing’ in a narrower sense, so let us not trade on that confusion”.',
+    whereThisLands: 'The hot, dense early universe is clear within science, backed by several lines of evidence. Exact numbers are still being refined, and that refinement does not undo the main picture. Whether there was a beginning in the deepest sense remains disputed. Fine-tuning is a real puzzle, and neither side has solved it, so careful words beat headlines.',
+  },
+  'miracles-hume-methodological-naturalism': {
+    invitation: 'You can take miracle reports seriously without believing every story you hear from anyone. You can also respect science without letting its working rule decide every question.',
+    whyItMatters: 'This matters when someone shares a healing story, or dismisses one without even reading it. Christians claim God acts in history, above all in the resurrection, so you cannot dodge it. You need a fair standard for testimony, and the courage to apply it evenly.',
+    friendSays: '“Nature behaves the same way again and again. That is the strongest evidence we have. People love wonders, misremember, and exaggerate, especially where scrutiny is weak. Rival religions report rival miracles, so they cancel out. Even a strange event would not prove God caused it. Extraordinary claims need extraordinary evidence, and miracle stories never meet that bar. If a claim cannot be repeated and checked in public, why should anyone else believe it? Stories grow in the telling, memories bend toward hope, and nobody checks the failures with the same enthusiasm”.',
+    shortAnswer: 'People mean different things by a miracle. Some mean breaking a law of nature. Others mean an event beyond nature’s own power, pointing to God. The philosopher Hume made two arguments, and you should keep them apart. First, he argued testimony could never outweigh uniform experience. That depends heavily on what you already think is possible. If you start by ruling miracles out, no testimony will move you. Second, he argued no miracle has actually been well attested. That claim has to be checked case by case. Most modern claims shrink or collapse under careful medical and historical scrutiny. Large collections of reports are uneven, with much weak testimony and a smaller stronger set. At Lourdes, most claims failed strict checks, yet a small residue stayed unexplained. Science works by seeking natural, testable causes. That rule excludes miracle explanations by method, not by finding none happened. An unexplained event is also not yet proof that God caused it. The resurrection needs its own historical examination, not a slogan either way. Scripture presents God acting in history, with the resurrection as the climax. That presentation is clear, while judging each claim still takes historical and philosophical work.',
+    canSay: [
+      'Strong claims need strong testimony, checked case by case, with witnesses and records examined.',
+      'Science excludes miracle explanations by its working rule, not by disproof of every report.',
+      'An unexplained event is not yet proof God caused it, so keep those steps apart.',
+    ],
+    shouldNotClaim: [
+      'Do not claim science has disproved all miracles, because its method excludes them by rule.',
+      'Do not claim every miracle report should be believed, because most shrink under scrutiny.',
+      'Do not claim rival reports automatically cancel every case, because reports differ in quality.',
+    ],
+    sixtySeconds: '“Hume argued testimony can never outweigh uniform experience, and that no miracle is well attested in fact. The first point depends on what you already think possible, while the second needs case-by-case checking. Science rules miracle explanations out by method, which is not the same as finding none occurred”.',
+    whereThisLands: 'There is agreement that miracle claims need strong, checkable testimony, not just moving stories. Most claims do not survive that checking, and you should say so plainly. What remains disputed is whether any case does, including the resurrection. Your starting view of God and nature shapes how you weigh the reports you examine together with care.',
+  },
+  'soul-consciousness-neuroscience': {
+    invitation: 'You are more than a brain scan, but your brain plainly shapes your mind daily. You can hold both truths together without flinching from either one of them.',
+    whyItMatters: 'This becomes personal when dementia, injury, or mental illness touches someone you love and respect. A friend may say brain science proves there is no soul, while another treats mystery as proof. You need honesty about the brain that also protects every person’s dignity.',
+    friendSays: '“Every change in mind tracks a change in brain. Split the brain and the self seems split. Drugs, injury, and dementia can dissolve memory and personality. Evolution built minds gradually, with no point to insert a soul. A soul would be idle, or would break physics. At some point, keeping a soul explains nothing and only protects a belief you already hold. Damage the right brain area and a trait vanishes, so where exactly is the soul hiding? Children, animals, and brain injury all show mind changing by degrees, never switching on all at once”.',
+    shortAnswer: 'Brain science is clear that conscious experience depends closely on the brain. Injury, stimulation, drugs, development, and disease change mind and personality. You should not hedge that dependence. But dependence is not the same as identity. A scan showing where experience happens does not prove mind is only brain. The inner feel of experience still resists a full physical explanation. Specialists dispute whether that gap shows something deeper, or only our ignorance. Christians hold several views, and none should be mocked. Some see the soul as a separate, non-physical part of the person. That view struggles to explain how soul and body affect each other. Others, following older Christian teaching, call the soul the form of a living body. Others hold that the person is wholly physical, with hope placed in resurrection. That view struggles with soul language and life between death and resurrection. The Bible presents embodied people, made in God’s image. It uses soul and spirit language, and hopes for bodily resurrection. Which model the texts require is disputed among Christians. Some other views treat experience itself as basic to reality, without a separate soul. Those views struggle to explain how many small experiences become one person’s experience.',
+    canSay: [
+      'Mind depends closely and specifically on the brain, in ways doctors can test and repeat.',
+      'Dependence on the brain is not proof mind is only brain, because those claims differ.',
+      'Brain disease never reduces a person’s worth or dignity, whatever model you hold.',
+    ],
+    shouldNotClaim: [
+      'Do not claim brain scans prove there is no soul, because scans show dependence, not identity.',
+      'Do not claim inner experience by itself proves God exists, because that step needs argument.',
+      'Do not claim the Bible plainly forces one model on all Christians, because Christians differ.',
+    ],
+    sixtySeconds: '“Brain science is clear that mind depends closely on the brain, and dementia can change personality. Whether dependence means identity is a further question that scans alone do not answer. Christians also differ on how soul and body fit together, so which part presses on you”?',
+    whereThisLands: 'Brain and mind dependence is clear within science, and you should not soften it. The Bible’s picture of embodied people and bodily resurrection is also clear in the text. What remains disputed is whether mind is only brain, and how inner experience fits. Christians still differ on the best model of soul and body, each with costs.',
+  },
+  'scientism-vs-science': {
+    invitation: 'You can love science and still question scientism, the claim that science alone knows. Rejecting that extra claim is not rejecting telescopes, vaccines, or honest measurement.',
+    whyItMatters: 'This comes up when someone says only science gives real knowledge, and expects you to concede. Attacking science would lose both trust and truth, while accepting the slogan prices other knowledge near zero. You need the distinction between science and scientism, stated calmly and clearly.',
+    friendSays: '“Science is the only method with public, repeatable, self-correcting success. Every area it entered, from disease to species to mind, got a natural explanation. Philosophy and theology have produced no shared results in thousands of years. Other ways of knowing never state how they correct errors. The bet on science keeps winning. If your other ways of knowing worked, they would produce results everyone could check. Feelings, traditions, and ancient books are not knowledge, however comforting they may be to you. When science and tradition clash, tradition has lost every single time, so why keep giving it a hearing”?',
+    shortAnswer: 'Start by affirming the science itself. Deep time, shared ancestry, the hot early universe, and brain dependence are clear. Scientism adds a further claim: science is the only, or overwhelmingly best, way to know anything. That claim is philosophy about science, not a result inside science. Its strongest form struggles with its own test. Logic, mathematics, and basic norms of honesty are used by science, not produced by experiments. Its weaker form is more serious. It bets on science’s track record, and that record in natural questions is superb. Where claims can be tested, you should defer to good science. But success with nature does not automatically settle every other domain. History, law, mathematics, and moral knowledge have their own checks and corrections. They are not laboratory science, yet they are not mere opinion either. Defining morality as well-being, then measuring it, quietly assumes the value in dispute. The Bible presents wisdom as broader than technique, and creation studied with humility. That does not settle the debate, but it fits the wider picture. Science itself is disciplined, provisional, and self-correcting, which is why it earns trust. There is no single simple test that separates science from everything else.',
+    canSay: [
+      'Good science deserves deference on testable natural claims, because its track record is superb.',
+      'Scientism is philosophy about science, not a scientific result you can measure in a lab.',
+      'Rejecting scientism is not rejecting science itself, and you should make that clear early.',
+    ],
+    shouldNotClaim: [
+      'Do not call clear science ‘scientism’ just because you dislike it, because that dodges evidence.',
+      'Do not claim science proved science is the only knowledge, because no experiment shows that.',
+      'Do not appeal to other ways of knowing with no error correction, because that invites evasion.',
+    ],
+    sixtySeconds: '“I affirm the clear science: deep time, evolution, the hot early universe, and brain dependence. Scientism goes further and says science is the only real way to know anything at all. That extra claim is philosophy, not a lab result, so let us test where it reaches too far”.',
+    whereThisLands: 'Science is the most reliable guide we have for testable natural claims, and that is broadly agreed. Its weaker, track-record form deserves a serious answer, not a shrug. What remains disputed is how far that authority extends beyond natural questions. Morality, meaning, and inner experience still resist a purely scientific account, for now at least.',
+  },
+}
