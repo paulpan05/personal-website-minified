@@ -37,7 +37,17 @@ import {
   filterObjections,
   objectionIndex,
   objectionSettings,
+  citedBibliographyIds,
+  overallVerdictInputStats,
+  overallVerdictSourceIndex,
+  unitVerdictIndex,
 } from '@/lib/apologetics/platform'
+import { SOURCE_BY_ID } from '@/lib/study/sources'
+import {
+  OVERALL_VERDICT_DATE,
+  OVERALL_VERDICT_SECTIONS,
+  type OverallVerdictBlock,
+} from '@/lib/apologetics/overall-verdict'
 import {
   buildCardQueue,
   DEFAULT_NEW_CARDS_PER_DAY,
@@ -68,6 +78,7 @@ export function unitHref(unit: ApologeticsUnit): string {
 
 export const OBJECTION_FINDER_HREF = '/apologetics/objections'
 export const REVIEW_HREF = '/apologetics/review'
+export const OVERALL_VERDICT_HREF = '/apologetics/overall-verdict'
 
 /** New-cards/day cap setting, same key shape as Study sections. */
 function newCardsPerDay(ctx: SectionContext | null): number {
@@ -228,6 +239,9 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
           prompts · {done}/{APOLOGETICS_UNITS.length} units completed
         </p>
         <p className="apologetics-actions">
+          <Link href={OVERALL_VERDICT_HREF} className="apologetics-button">
+            Overall summary and verdict
+          </Link>
           <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
             Objection finder ({objections.length})
           </Link>
@@ -923,6 +937,206 @@ export function ApologeticsObjectionFinder({
           </article>
         ))
       )}
+    </main>
+  )
+}
+
+/* ------------------------ Overall verdict ------------------------- */
+
+/**
+ * Minimal inline-markdown rendering for the judge's verbatim text:
+ * **bold**, *italic*, and `code` only. The stored strings keep
+ * their markdown markers so the shipped text stays character-for-
+ * character the judge's; nothing else is interpreted.
+ */
+function renderInlineMarkdown(text: string): ReactNode[] {
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g)
+  return parts.map((part, i) => {
+    if (part.startsWith('**') && part.endsWith('**')) {
+      return <strong key={i}>{part.slice(2, -2)}</strong>
+    }
+    if (part.startsWith('*') && part.endsWith('*') && part.length > 2) {
+      return <em key={i}>{part.slice(1, -1)}</em>
+    }
+    if (part.startsWith('`') && part.endsWith('`')) {
+      return <code key={i}>{part.slice(1, -1)}</code>
+    }
+    return part
+  })
+}
+
+function OverallVerdictBlocks({ blocks }: { blocks: OverallVerdictBlock[] }) {
+  return (
+    <>
+      {blocks.map((block, i) =>
+        block.kind === 'list' ? (
+          <ul key={i} className="apologetics-bullets">
+            {block.items.map((item, j) => (
+              <li key={j}>
+                <p>{renderInlineMarkdown(item)}</p>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p key={i}>{renderInlineMarkdown(block.text)}</p>
+        ),
+      )}
+    </>
+  )
+}
+
+/**
+ * Curriculum-level summary and verdict. The verdict text is an
+ * independent agent's, produced blind (no site history, owner
+ * identity or tradition, or desired outcome in its input — only
+ * the topic, task, pre-stated criteria, and every unit's verdict,
+ * evidence bullets, and cited sources) and shipped unaltered in
+ * src/lib/apologetics/overall-verdict.ts. The framing copy here is
+ * the site's own and is kept separate from the judge's sections;
+ * all counts are derived from unit data at render.
+ */
+export function ApologeticsOverallVerdict({
+  homeHref,
+}: {
+  homeHref: string
+}) {
+  const stats = overallVerdictInputStats(APOLOGETICS_UNITS)
+  const verdicts = unitVerdictIndex(APOLOGETICS_UNITS)
+  // Resolve the judge's [S…] bibliography citations to registry
+  // sources, derived in the same first-citation order the input
+  // package used.
+  const sourceIndex = overallVerdictSourceIndex(APOLOGETICS_UNITS)
+  const judgeText = OVERALL_VERDICT_SECTIONS.flatMap((section) =>
+    section.blocks.flatMap((block) =>
+      block.kind === 'list' ? block.items : [block.text],
+    ),
+  ).join('\n')
+  const citedSources = citedBibliographyIds(judgeText)
+    .map((bibId) => {
+      const source = SOURCE_BY_ID.get(sourceIndex.get(bibId) ?? '')
+      return source ? { bibId, source } : null
+    })
+    .filter((entry) => entry !== null)
+  return (
+    <main className="apologetics-page">
+      <p>
+        <Link href={homeHref} className="apologetics-back">
+          ← Apologetics
+        </Link>
+      </p>
+      <header className="apologetics-header">
+        <p className="apologetics-eyebrow">
+          All {APOLOGETICS_TRACKS.length} tracks · overall summary and
+          verdict
+        </p>
+        <h1>Overall summary and verdict</h1>
+        <p>
+          Every unit in this curriculum lands its own verdict. This page
+          is the verdict on the whole: across all {stats.units} units
+          taken together, which side is more likely right, and with what
+          weight?
+        </p>
+        <p>
+          It was judged blind. An independent agent with no prior
+          context — no site history, no owner identity or tradition, no
+          desired outcome — received only the topic, the task, judging
+          criteria and weighting rules fixed before judging, and the
+          full evidence package behind the unit verdicts: every
+          unit&apos;s verdict, its {stats.evidenceBullets} evidence
+          bullets with claim-status labels, and the {stats.citations}{' '}
+          citations to {stats.distinctSources} distinct sources behind
+          them. It was instructed to check the unit verdicts against
+          those sources, discount one-sided source bases and
+          double-counted evidence, and weight by centrality and
+          evidence quality rather than unit count. The sections below
+          are its output, shipped unaltered; this introduction is the
+          only site-written copy on the page.
+        </p>
+        <p className="apologetics-meta" role="status">
+          Judged {OVERALL_VERDICT_DATE} · {stats.units} unit verdicts ·{' '}
+          {stats.evidenceBullets} evidence bullets · {stats.distinctSources}{' '}
+          distinct cited sources
+        </p>
+      </header>
+
+      {OVERALL_VERDICT_SECTIONS.map((section) => (
+        <section
+          key={section.title}
+          className="apologetics-card"
+          aria-label={section.title}
+        >
+          <h2>{section.title}</h2>
+          <OverallVerdictBlocks blocks={section.blocks} />
+        </section>
+      ))}
+
+      {citedSources.length > 0 && (
+        <section
+          className="apologetics-card"
+          aria-label="Sources cited in the verdict"
+        >
+          <h2>Sources cited in the verdict</h2>
+          <p>
+            The judge cited sources by the bibliography ids of its input
+            package. Resolved against the source registry, in the order
+            cited:
+          </p>
+          <ul className="apologetics-sources">
+            {citedSources.map(({ bibId, source }) => (
+              <li key={bibId}>
+                [{bibId}]{' '}
+                <a href={source.url} target="_blank" rel="noreferrer">
+                  {source.title}
+                </a>{' '}
+                <span className="apologetics-meta">({source.kind})</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section className="apologetics-card" aria-label="Unit verdicts">
+        <h2>Unit verdicts</h2>
+        <p>
+          The {verdicts.length} unit-level verdicts the overall verdict
+          was judged from, in curriculum order. Each links to the
+          honest-limits section of its unit, where the verdict sits
+          with the evidence behind it.
+        </p>
+        {APOLOGETICS_TRACKS.map((track) => {
+          const trackVerdicts = verdicts.filter(
+            (v) => v.trackId === track.id,
+          )
+          if (trackVerdicts.length === 0) return null
+          return (
+            <div key={track.id} className="apologetics-unit-entry">
+              <p className="apologetics-meta">Track {track.id}</p>
+              <h3>{track.title}</h3>
+              <ul className="apologetics-bullets">
+                {trackVerdicts.map((entry) => (
+                  <li key={entry.unitId}>
+                    <p>
+                      <Link href={entry.href}>{entry.unitTitle}</Link>
+                      <StatusBadge status={entry.status} />
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        })}
+        <p className="apologetics-actions">
+          <Link
+            href={homeHref}
+            className="apologetics-button apologetics-button-ghost"
+          >
+            ← Apologetics home
+          </Link>
+          <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
+            Objection finder
+          </Link>
+        </p>
+      </section>
     </main>
   )
 }

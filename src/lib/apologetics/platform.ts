@@ -199,3 +199,145 @@ export function apologeticsCardPool(
 ): ApologeticsCard[] {
   return units.flatMap((unit) => unit.cards)
 }
+
+/* ----------------------- Overall verdict -------------------------- */
+
+/** Heading of the verdict bullet every unit lands in honest limits. */
+export const UNIT_VERDICT_HEADING =
+  'Verdict — which side is more likely right'
+
+/**
+ * Sections that carry evidential weight for the overall verdict.
+ * `how-to-say-it` is practice script, excluded from the blind
+ * judge's input package as a derivative (like cards and quiz).
+ */
+export const OVERALL_VERDICT_EVIDENCE_SECTIONS: readonly ArgumentSectionId[] =
+  ['objection', 'biblical-case', 'evidence', 'honest-limits']
+
+export interface UnitVerdictEntry {
+  unitId: string
+  unitTitle: string
+  trackId: ApologeticsUnit['trackId']
+  /** Verdict bullet text, direction and weight as landed. */
+  verdict: string
+  status: ClaimStatus
+  /** Unit page anchor for the honest-limits section. */
+  href: string
+}
+
+/**
+ * Every unit's verdict bullet, in curriculum order. Derived from
+ * unit data: a unit without exactly one verdict bullet contributes
+ * no entry, which the content test treats as a failure (the count
+ * must equal the unit count).
+ */
+export function unitVerdictIndex(
+  units: readonly ApologeticsUnit[],
+): UnitVerdictEntry[] {
+  const entries: UnitVerdictEntry[] = []
+  for (const unit of units) {
+    const verdicts = unit.sections.flatMap((section) =>
+      section.bullets.filter((b) => b.heading === UNIT_VERDICT_HEADING),
+    )
+    if (verdicts.length !== 1) continue
+    entries.push({
+      unitId: unit.id,
+      unitTitle: unit.title,
+      trackId: unit.trackId,
+      verdict: verdicts[0].text,
+      status: verdicts[0].status,
+      href: `/apologetics/${unit.id}#${argumentSectionAnchor('honest-limits')}`,
+    })
+  }
+  return entries
+}
+
+export interface OverallVerdictInputStats {
+  units: number
+  evidenceBullets: number
+  citations: number
+  distinctSources: number
+}
+
+/**
+ * Size of the evidence package the overall verdict was judged from,
+ * derived from current unit data so the page copy cannot go stale
+ * silently (a changed count means the verdict should be re-judged).
+ */
+export function overallVerdictInputStats(
+  units: readonly ApologeticsUnit[],
+): OverallVerdictInputStats {
+  let evidenceBullets = 0
+  let citations = 0
+  const sources = new Set<string>()
+  for (const unit of units) {
+    for (const section of unit.sections) {
+      if (!OVERALL_VERDICT_EVIDENCE_SECTIONS.includes(section.id)) continue
+      for (const bullet of section.bullets) {
+        evidenceBullets += 1
+        for (const ref of bullet.sourceRefs ?? []) {
+          citations += 1
+          sources.add(ref.sourceId)
+        }
+      }
+    }
+  }
+  return {
+    units: units.length,
+    evidenceBullets,
+    citations,
+    distinctSources: sources.size,
+  }
+}
+
+/**
+ * Bibliography ids (S1, S2, …) as assigned in the blind judge's
+ * input package: first-citation order over the evidence sections,
+ * in curriculum order. Lets the page resolve the judge's [S…]
+ * citations back to registry sources. Derived, never hand-listed;
+ * if unit data changes the ids shift, which is exactly why the
+ * overall verdict must then be re-judged rather than patched.
+ */
+export function overallVerdictSourceIndex(
+  units: readonly ApologeticsUnit[],
+): Map<string, string> {
+  const index = new Map<string, string>()
+  const seen = new Set<string>()
+  for (const unit of units) {
+    for (const section of unit.sections) {
+      if (!OVERALL_VERDICT_EVIDENCE_SECTIONS.includes(section.id)) continue
+      for (const bullet of section.bullets) {
+        for (const ref of bullet.sourceRefs ?? []) {
+          if (seen.has(ref.sourceId)) continue
+          seen.add(ref.sourceId)
+          index.set(`S${index.size + 1}`, ref.sourceId)
+        }
+      }
+    }
+  }
+  return index
+}
+
+/**
+ * Bibliography ids cited in a text, expanding ranges (S200–S201)
+ * and comma lists, in first-mention order.
+ */
+export function citedBibliographyIds(text: string): string[] {
+  const ids: string[] = []
+  const push = (n: number) => {
+    const id = `S${n}`
+    if (!ids.includes(id)) ids.push(id)
+  }
+  for (const bracket of text.matchAll(/\[([^\]]*S\d[^\]]*)\]/g)) {
+    for (const part of bracket[1].split(',')) {
+      const range = part.trim().match(/^S(\d+)[–-]S(\d+)$/)
+      if (range) {
+        for (let n = Number(range[1]); n <= Number(range[2]); n++) push(n)
+        continue
+      }
+      const single = part.trim().match(/^S(\d+)$/)
+      if (single) push(Number(single[1]))
+    }
+  }
+  return ids
+}

@@ -18,11 +18,16 @@ import {
 	apologeticsCardPool,
 	argumentMapEdges,
 	argumentSectionAnchor,
+	citedBibliographyIds,
 	filterObjections,
 	objectionIndex,
 	objectionSettings,
+	overallVerdictInputStats,
+	overallVerdictSourceIndex,
 	repeatedLabelErrors,
+	unitVerdictIndex,
 } from "../src/lib/apologetics/platform";
+import { OVERALL_VERDICT_SECTIONS } from "../src/lib/apologetics/overall-verdict";
 import {
 	buildCardQueue,
 	dueCardCounts,
@@ -303,6 +308,7 @@ test("100% of surfaces pass the clipping gate at 390px and 360px", async ({
 		"/apologetics",
 		"/apologetics/objections",
 		"/apologetics/review",
+		"/apologetics/overall-verdict",
 		UNIT_PATH,
 		`${UNIT_PATH}/cards`,
 		`${UNIT_PATH}/quiz`,
@@ -1090,4 +1096,105 @@ test("BSB citation expands inline: text, attribution, cap, clipping", async ({
 		total,
 	);
 	await expect.poll(() => clippingFailures(page), { message: "390px full chapter" }).toEqual([]);
+});
+
+test("overall verdict: blind-judge sections, derived index, mutation fails", () => {
+	// The eight sections the blind judge was asked for, in order.
+	expect(OVERALL_VERDICT_SECTIONS.map((s) => s.title)).toEqual([
+		"Overall verdict",
+		"Summary by cluster",
+		"Strongest ground",
+		"Weakest ground and concessions",
+		"Source-base audit",
+		"Dependence and double-counting",
+		"What would change this verdict",
+		"How this verdict was weighted",
+	]);
+	const judgeText = OVERALL_VERDICT_SECTIONS.flatMap((section) =>
+		section.blocks.flatMap((block) =>
+			block.kind === "list" ? block.items : [block.text],
+		),
+	).join("\n");
+	// Direction and weight as landed, shipped unaltered.
+	expect(judgeText).toContain(
+		"the non-Christian critical side is more likely right about Christianity’s central truth claims, with slight-to-moderate weight",
+	);
+	// No duplicated adjacent words in the rendered verdict text
+	// (the rendered-label defect class), allowlist as in platform.
+	for (const m of judgeText.matchAll(/\b([A-Za-z]{2,})[-\s]+\1\b/gi)) {
+		expect(
+			["good good", "steelman steelman", "ii ii"],
+			`duplicated word "${m[0]}"`,
+		).toContain(`${m[1].toLowerCase()} ${m[1].toLowerCase()}`);
+	}
+	// Every unit contributes exactly one verdict; count is derived.
+	const verdicts = unitVerdictIndex(APOLOGETICS_UNITS);
+	expect(verdicts.length).toBe(APOLOGETICS_UNITS.length);
+	expect(unitVerdictIndex(APOLOGETICS_UNITS.slice(1)).length).toBe(
+		verdicts.length - 1,
+	);
+	for (const entry of verdicts) {
+		expect(entry.verdict.length, entry.unitId).toBeGreaterThan(0);
+		expect(entry.href).toBe(
+			`/apologetics/${entry.unitId}#${argumentSectionAnchor("honest-limits")}`,
+		);
+	}
+	// Static overall-verdict segment never collides with a unit id.
+	expect(APOLOGETICS_UNITS.some((u) => u.id === "overall-verdict")).toBe(
+		false,
+	);
+	// Input-package stats and bibliography ids are derived from the
+	// same unit data the judge saw; dropping a unit must shrink them.
+	const stats = overallVerdictInputStats(APOLOGETICS_UNITS);
+	expect(stats.units).toBe(APOLOGETICS_UNITS.length);
+	expect(stats.evidenceBullets).toBeGreaterThan(0);
+	expect(stats.distinctSources).toBeGreaterThan(0);
+	expect(
+		overallVerdictInputStats(APOLOGETICS_UNITS.slice(1)).evidenceBullets,
+	).toBeLessThan(stats.evidenceBullets);
+	const sourceIndex = overallVerdictSourceIndex(APOLOGETICS_UNITS);
+	expect(sourceIndex.size).toBe(stats.distinctSources);
+	// Every [S…] citation in the judge text resolves to a registry
+	// source (ranges expanded).
+	const cited = citedBibliographyIds(judgeText);
+	expect(cited.length).toBeGreaterThan(0);
+	for (const bibId of cited) {
+		const sourceId = sourceIndex.get(bibId);
+		expect(sourceId, bibId).toBeDefined();
+		expect(SOURCE_BY_ID.has(sourceId!), bibId).toBe(true);
+	}
+});
+
+test("overall verdict UI: home link, verdict renders, back navigation", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto("/apologetics");
+	await page
+		.getByRole("link", { name: "Overall summary and verdict" })
+		.first()
+		.click();
+	await expect(page).toHaveURL(/\/apologetics\/overall-verdict$/);
+	await expect(
+		page.getByRole("heading", {
+			name: "Overall summary and verdict",
+			exact: true,
+		}),
+	).toBeVisible();
+	await expect(page.getByText(/judged blind/i).first()).toBeVisible();
+	await expect(
+		page.getByText(/slight-to-moderate weight/).first(),
+	).toBeVisible();
+	for (const section of OVERALL_VERDICT_SECTIONS) {
+		await expect(
+			page.getByRole("heading", { name: section.title, exact: true }),
+		).toBeVisible();
+	}
+	await expect(
+		page.getByRole("heading", { name: "Unit verdicts", exact: true }),
+	).toBeVisible();
+	expect(await clippingFailures(page)).toEqual([]);
+	// Back to the apologetics home via visible navigation.
+	await page.getByRole("link", { name: "← Apologetics", exact: true }).click();
+	await expect(page.getByText("Curriculum tracks")).toBeVisible();
 });
