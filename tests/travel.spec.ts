@@ -104,7 +104,8 @@ test("source pack registry ids match migration seed", () => {
 	const sql =
 		readFileSync("migrations/0013_travel_portal.sql", "utf8") +
 		readFileSync("migrations/0014_travel_destinations.sql", "utf8") +
-		readFileSync("migrations/0015_travel_objective_registry.sql", "utf8");
+		readFileSync("migrations/0015_travel_objective_registry.sql", "utf8") +
+		readFileSync("migrations/0018_travel_blind_registry.sql", "utf8");
 	for (const pack of SOURCE_PACKS) {
 		expect(sql, pack.id).toContain(`('${pack.id}', '${pack.countryCode}'`);
 	}
@@ -128,9 +129,15 @@ test("source pack registry ids match migration seed", () => {
 test("destination registry matches migration seed; prep templates derive from packs", () => {
 	const sql =
 		readFileSync("migrations/0014_travel_destinations.sql", "utf8") +
-		readFileSync("migrations/0015_travel_objective_registry.sql", "utf8");
+		readFileSync("migrations/0015_travel_objective_registry.sql", "utf8") +
+		readFileSync("migrations/0018_travel_blind_registry.sql", "utf8");
 	for (const d of DESTINATIONS) {
-		expect(sql, d.id).toContain(`('${d.id}', 'owner', '${d.name}'`);
+		// Seeded by insert, or renamed by update (New York City).
+		expect(
+			sql.includes(`('${d.id}', 'owner', '${d.name}'`) ||
+				sql.includes(`name = '${d.name}'`),
+			d.id,
+		).toBe(true);
 		const prep = seedPrepItems(d, sourcePackById(d.packId));
 		expect(prep.length, d.id).toBeGreaterThan(0);
 		for (const item of prep) {
@@ -141,7 +148,24 @@ test("destination registry matches migration seed; prep templates derive from pa
 		expect(d.researchTodos.length, d.id).toBeGreaterThan(0);
 	}
 	// Destinations failing objective criteria are absent.
-	for (const id of ["merida", "guangzhou"]) {
+	for (const id of [
+		"merida",
+		"guangzhou",
+		// Not on the blind-derived registry (migration 0018).
+		"hong-kong",
+		"lisbon",
+		"astana",
+		"los-angeles",
+		"toronto",
+		"berlin",
+		"barcelona",
+		"amsterdam",
+		"athens",
+		"prague",
+		"jerusalem",
+		"bali",
+		"kuala-lumpur",
+	]) {
 		expect(DESTINATIONS.map((d) => d.id), id).not.toContain(id);
 	}
 	// China pack template adds datum + payment/rail setup items.
@@ -165,10 +189,10 @@ test("destination registry matches migration seed; prep templates derive from pa
 
 test("destination filter: search, region, status", () => {
 	expect(
-		filterDestinations(DESTINATIONS, { query: "hong", region: "", status: "" }).map(
+		filterDestinations(DESTINATIONS, { query: "tokyo", region: "", status: "" }).map(
 			(d) => d.id,
 		),
-	).toEqual(["hong-kong"]);
+	).toEqual(["tokyo"]);
 	expect(
 		filterDestinations(DESTINATIONS, {
 			query: "",
@@ -387,7 +411,7 @@ test("travel hosts: signed-out blocked, noindex, bare title, travel chrome", asy
 		expect(body, host).toContain('aria-label="Travel"');
 		// No destination data leaks signed-out.
 		expect(body, host).not.toContain("Hong Kong");
-		for (const route of ["/knowledge", "/source-packs", "/destinations/hong-kong"]) {
+		for (const route of ["/knowledge", "/source-packs", "/destinations/tokyo"]) {
 			const res = await request.get(`${ORIGIN}${route}`, {
 				headers: { host },
 			});
@@ -456,7 +480,7 @@ test("travel routes 404 on every non-travel host; main nav hides Travel", async 
 			"/knowledge",
 			"/source-packs",
 			"/trips/anything",
-			"/destinations/hong-kong",
+			"/destinations/tokyo",
 			"/api/travel/destinations",
 			"/api/travel/trips",
 		]) {
@@ -562,6 +586,7 @@ test("objective registry: criteria-first coverage, no personal-interest category
 		"Source-ecosystem diversity",
 		"Prep-complexity diversity",
 		"Fully objective registry",
+		"Blind derivation",
 	]) {
 		expect(docs, heading).toContain(heading);
 	}
@@ -599,7 +624,14 @@ test("objective registry: criteria-first coverage, no personal-interest category
 		).toBe(true);
 	}
 	// Flagged entries say so in their rationale.
-	for (const id of ["moscow", "jerusalem"]) {
+	for (const id of [
+		"havana",
+		"moscow",
+		"tehran",
+		"lagos",
+		"addis-ababa",
+		"pyongyang",
+	]) {
 		expect(
 			DESTINATIONS.find((d) => d.id === id)?.rationale,
 			id,
@@ -790,7 +822,7 @@ test("no assumed home base / residence / personal-context framing", () => {
 	expect(m17).toContain("DROP COLUMN origin");
 	expect(m17).toContain("'guangzhou'");
 	expect(m17).toContain("'merida'");
-	for (const id of ["new-york", "los-angeles"]) {
+	for (const id of ["new-york"]) {
 		const d = DESTINATIONS.find((x) => x.id === id);
 		expect(d?.status, id).toBe("wishlist");
 	}
@@ -800,4 +832,38 @@ test("no assumed home base / residence / personal-context framing", () => {
 	);
 	expect(migration).toContain("new-york");
 	expect(migration).toContain("los-angeles");
+});
+
+test("blind-derived registry: exact destination set, migration 0018", () => {
+	// Derived Dec 28, 2026 by an external agent given only the
+	// generic product description + selection criteria (no
+	// personal context, no prior list). This set is that output.
+	const blindIds = [
+		"accra", "addis-ababa", "almaty", "auckland", "bangkok",
+		"beijing", "bishkek", "bogota", "buenos-aires", "cairo",
+		"cape-town", "colombo", "delhi", "dhaka", "dubai", "hanoi",
+		"havana", "istanbul", "jakarta", "kathmandu", "lagos",
+		"lima", "london", "manila", "marrakech", "mexico-city",
+		"moscow", "mumbai", "muscat", "nairobi", "new-york",
+		"panama-city", "paris", "pyongyang", "reykjavik",
+		"rio-de-janeiro", "riyadh", "rome", "san-jose", "santiago",
+		"seoul", "shanghai", "singapore", "suva", "sydney",
+		"taipei", "tashkent", "tehran", "tokyo", "ulaanbaatar",
+		"vancouver",
+	];
+	expect(DESTINATIONS.map((d) => d.id).sort()).toEqual(blindIds);
+	const m18 = readFileSync(
+		"migrations/0018_travel_blind_registry.sql",
+		"utf8",
+	);
+	for (const id of ["hong-kong", "lisbon", "astana", "los-angeles"]) {
+		expect(m18, id).toContain(`'${id}'`);
+	}
+	// Every destination's pack exists; packs cover exactly the
+	// registry countries.
+	const packIds = new Set(SOURCE_PACKS.map((p) => p.id));
+	for (const d of DESTINATIONS) expect(packIds.has(d.packId), d.id).toBe(true);
+	expect([...packIds].sort()).toEqual(
+		[...new Set(DESTINATIONS.map((d) => d.packId))].sort(),
+	);
 });

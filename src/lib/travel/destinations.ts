@@ -1,10 +1,14 @@
 import type { SourcePack } from './source-packs'
 
 /**
- * Destination registry: the seed mirror for migration 0014
- * (travel_destinations + travel_prep_items). The DB is the prod
- * source of truth; this registry is the dev fallback and a test
- * keeps ids in sync with the migration.
+ * Destination registry: the seed mirror for migrations
+ * 0014/0015/0018 (travel_destinations + travel_prep_items).
+ * The DB is the prod source of truth; this registry is the dev
+ * fallback and a test keeps ids in sync with the migrations.
+ * The list was derived blind (Dec 28, 2026) by an external
+ * agent given only the generic product description and the
+ * selection criteria below — no personal context, no prior
+ * list; rationale per destination is that derivation's.
  *
  * Trip-prep, not trip tracking:
  * destinations around the world, prepped before going. Every
@@ -58,8 +62,7 @@ export const SELECTION_CRITERIA: { title: string; detail: string }[] = [
 
 export const REGISTRY_EXCLUSIONS: string[] = [
   'Antarctica: no permanent population or independent prep ecosystem; expedition-operator logistics are a different product.',
-  'Active war zones (e.g. Kyiv, Gaza, Khartoum at time of writing): excluded from the prep registry while travel is not reasonably possible; revisit when conditions change. Moscow and Jerusalem are included but flagged in their rationale because ecosystem coverage matters and conditions must be verified before any prep.',
-  'Small island states beyond Bali/Singapore/Manila: deferred — Oceania and maritime Southeast Asia anchors cover the prep patterns; add by criteria, not by prompt.',
+  'Active war zones: excluded from the prep registry while travel is not reasonably possible; revisit when conditions change. Destinations where safety or access restrictions are a defining prep consideration are included but flagged in their rationale, never silently recommended.',
 ]
 
 export interface Phrase {
@@ -126,6 +129,10 @@ export interface PrepItem {
 
 const TODO = 'Research TODO — not yet verified.'
 
+/** Destinations flagged at registry derivation: safety/access
+ * restrictions are a defining prep consideration. */
+const FLAGGED_IDS = new Set(['havana', 'moscow', 'tehran', 'lagos', 'addis-ababa', 'pyongyang'])
+
 
 /**
  * Registry skeleton: structure only. Every factual
@@ -162,7 +169,7 @@ function registryDestination(input: {
     safety: TODO,
     budgetNotes: TODO,
     researchTodos: [
-      ...(input.id === 'moscow' || input.id === 'jerusalem'
+      ...(FLAGGED_IDS.has(input.id)
         ? ['FLAGGED: legality/security verification before any other prep']
         : []),
       'Entry/visa rules for US passport, dated, primary source',
@@ -181,45 +188,6 @@ function registryDestination(input: {
 
 export const DESTINATIONS: Destination[] = [
   {
-    id: 'hong-kong',
-    name: 'Hong Kong',
-    localName: '香港',
-    country: 'Hong Kong',
-    countryCode: 'HK',
-    region: 'East Asia',
-    status: 'wishlist',
-    rationale:
-      'Coverage: East Asia hub; ecosystem diversity: Cantonese, Octopus/transit-card and local review platforms; significance: major global city (criteria 1, 2, 4).',
-    packId: 'hk',
-    lat: 22.3193,
-    lng: 114.1694,
-    datum: 'wgs84',
-    languages: ['zh-HK', 'en'],
-    summary: 'East Asia hub; Cantonese/English bilingual prep, distinct payment/transit ecosystem.',
-    whyGo: TODO,
-    bestSeason: TODO,
-    entryVisa: TODO,
-    moneyPayment: TODO,
-    connectivity: TODO,
-    gettingAround: TODO,
-    stayAreas: TODO,
-    safety: TODO,
-    budgetNotes: TODO,
-    phrases: [
-      { local: '你好', romanization: 'nei5 hou2', meaning: 'hello' },
-      { local: '唔該', romanization: 'm4 goi1', meaning: 'please / thank you (for service)' },
-    ],
-    researchTodos: [
-      'Entry/visa rules for US passport, dated',
-      'Best season + typhoon season timing',
-      'Stay areas + transit',
-      'Food shortlist from local sources in Cantonese/Chinese',
-    ],
-    source: 'Registry skeleton — content not yet researched',
-    checkedOn: '',
-    recheck: true,
-  },
-  {
     id: 'tokyo',
     name: 'Tokyo',
     localName: '東京',
@@ -227,8 +195,7 @@ export const DESTINATIONS: Destination[] = [
     countryCode: 'JP',
     region: 'East Asia',
     status: 'wishlist',
-    rationale:
-      'Coverage: East Asia; significance: largest metro economy, top visitor volume; ecosystem: Tabelog/NAVITIME, Japanese script (criteria 1, 2, 4).',
+    rationale: "A major global destination with extensive public transport, distinctive local services, and pronounced seasons.",
     packId: 'jp',
     lat: 35.6762,
     lng: 139.6503,
@@ -265,8 +232,7 @@ export const DESTINATIONS: Destination[] = [
     countryCode: 'KR',
     region: 'East Asia',
     status: 'wishlist',
-    rationale:
-      'Coverage: East Asia; ecosystem: Naver/Kakao where Google Maps is limited; prep: Hangul, transit cards (criteria 1, 2, 3).',
+    rationale: "A major visitor destination where prominent local maps and search platforms add source-ecosystem diversity.",
     packId: 'kr',
     lat: 37.5665,
     lng: 126.978,
@@ -296,125 +262,14 @@ export const DESTINATIONS: Destination[] = [
     recheck: true,
   },
   {
-    id: 'lisbon',
-    name: 'Lisbon',
-    localName: 'Lisboa',
-    country: 'Portugal',
-    countryCode: 'PT',
-    region: 'Europe',
-    status: 'wishlist',
-    rationale:
-      'Coverage: Western Iberia; prep diversity: Portuguese, Atlantic/Mediterranean climate, EU entry rules (criteria 1, 3, 6).',
-    packId: 'pt',
-    lat: 38.7223,
-    lng: -9.1393,
-    datum: 'wgs84',
-    languages: ['pt'],
-    summary: 'Western Iberia capital; Portuguese-language prep, Atlantic climate.',
-    whyGo: TODO,
-    bestSeason: TODO,
-    entryVisa: TODO,
-    moneyPayment: TODO,
-    connectivity: TODO,
-    gettingAround: TODO,
-    stayAreas: TODO,
-    safety: TODO,
-    budgetNotes: TODO,
-    phrases: [
-      { local: 'Olá', romanization: 'oh-LAH', meaning: 'hello' },
-      { local: 'Obrigado', romanization: 'oh-bree-GAH-doo', meaning: 'thank you' },
-    ],
-    researchTodos: [
-      'Entry rules (Schengen/ETIAS status), dated',
-      'Stay areas + transit',
-      'Best season',
-    ],
-    source: 'Registry skeleton — content not yet researched',
-    checkedOn: '',
-    recheck: true,
-  },
-  {
-    id: 'astana',
-    name: 'Astana',
-    localName: 'Астана',
-    country: 'Kazakhstan',
-    countryCode: 'KZ',
-    region: 'Central Asia',
-    status: 'wishlist',
-    rationale:
-      'Coverage: Central Asia capital; climate diversity: extreme continental winter; ecosystem: Kaspi/Yandex, Kazakh/Russian (criteria 1, 2, 6).',
-    packId: 'kz',
-    lat: 51.1694,
-    lng: 71.4491,
-    datum: 'wgs84',
-    languages: ['kk', 'ru'],
-    summary: 'Central Asia capital; Kazakh/Russian prep, extreme continental climate.',
-    whyGo: TODO,
-    bestSeason: TODO,
-    entryVisa: TODO,
-    moneyPayment: TODO,
-    connectivity: TODO,
-    gettingAround: TODO,
-    stayAreas: TODO,
-    safety: TODO,
-    budgetNotes: TODO,
-    phrases: [
-      { local: 'Сәлем', romanization: 'sälem', meaning: 'hello (Kazakh)' },
-      { local: 'Рақмет', romanization: 'raqmet', meaning: 'thank you (Kazakh)' },
-    ],
-    researchTodos: [
-      'Entry/visa rules, dated',
-      'Winter severity / best season',
-      'Payment reality (Kaspi etc.), verified',
-    ],
-    source: 'Registry skeleton — content not yet researched',
-    checkedOn: '',
-    recheck: true,
-  },
-  {
-    id: 'los-angeles',
-    name: 'Los Angeles',
-    localName: 'Los Angeles',
-    country: 'United States',
-    countryCode: 'US',
-    region: 'North America',
-    status: 'wishlist',
-    rationale:
-      'Coverage: North America west coast; significance: major global city and aviation hub (criteria 1, 4).',
-    packId: 'us',
-    lat: 34.0522,
-    lng: -118.2437,
-    datum: 'wgs84',
-    languages: ['en'],
-    summary: 'Destination prep entry; reusable knowledge, not a trip record.',
-    whyGo: TODO,
-    bestSeason: TODO,
-    entryVisa: 'Domestic (US).',
-    moneyPayment: 'Cards widely accepted; cash rarely needed.',
-    connectivity: 'Domestic carrier coverage; verify dead zones per area.',
-    gettingAround: TODO,
-    stayAreas: TODO,
-    safety: TODO,
-    budgetNotes: TODO,
-    phrases: [],
-    researchTodos: [
-      'LAX terminal/food notes, dated',
-      'Stay areas + driving vs transit notes',
-    ],
-    source: 'Structure seed; research TODO',
-    checkedOn: '',
-    recheck: true,
-  },
-  {
     id: 'new-york',
-    name: 'New York',
-    localName: 'New York',
+    name: 'New York City',
+    localName: 'New York City',
     country: 'United States',
     countryCode: 'US',
     region: 'North America',
     status: 'wishlist',
-    rationale:
-      'Coverage: North America east coast; significance: major global city and aviation hub (criteria 1, 4).',
+    rationale: "A major global visitor destination with extensive public transport and distinct seasonal conditions.",
     packId: 'us',
     lat: 40.7128,
     lng: -74.006,
@@ -437,226 +292,292 @@ export const DESTINATIONS: Destination[] = [
     recheck: true,
   },
   registryDestination({
-    id: "toronto", name: "Toronto", localName: "Toronto", country: "Canada", countryCode: "CA",
-    region: "North America", packId: "ca", lat: 43.6532, lng: -79.3832, languages: ["en", "fr"],
-    rationale: "Coverage: Canada / Great Lakes; prep contrast: easy entry, winter climate, bilingual signage.",
-    phrases: [{ local: "Hello", romanization: "", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
-  }),
-  registryDestination({
     id: "mexico-city", name: "Mexico City", localName: "Ciudad de México", country: "Mexico", countryCode: "MX",
     region: "North America", packId: "mx", lat: 19.4326, lng: -99.1332, languages: ["es"],
-    rationale: "Coverage: Mexico capital; significance: one of the world's largest metros; prep: altitude, Spanish, transit scale.",
+    rationale: "A major cultural destination whose altitude, urban transport, and neighborhood safety considerations add preparation diversity.",
     phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
   }),
   registryDestination({
     id: "bogota", name: "Bogotá", localName: "Bogotá", country: "Colombia", countryCode: "CO",
     region: "South America", packId: "co", lat: 4.7109, lng: -74.0721, languages: ["es"],
-    rationale: "Coverage: northern Andes; prep: high altitude, Spanish, safety verification spread.",
+    rationale: "A major Andean city that adds high-altitude conditions and urban safety considerations.",
     phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
   }),
   registryDestination({
     id: "lima", name: "Lima", localName: "Lima", country: "Peru", countryCode: "PE",
     region: "South America", packId: "pe", lat: -12.0464, lng: -77.0428, languages: ["es"],
-    rationale: "Coverage: Pacific South America; significance: food capital; prep: Spanish, coastal desert climate.",
+    rationale: "A major Pacific gateway for Andean travel, with transport, altitude, and seasonal planning for onward trips.",
     phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
   }),
   registryDestination({
     id: "buenos-aires", name: "Buenos Aires", localName: "Buenos Aires", country: "Argentina", countryCode: "AR",
     region: "South America", packId: "ar", lat: -34.6037, lng: -58.3816, languages: ["es"],
-    rationale: "Coverage: Southern Cone; prep: Spanish, currency/payment volatility to verify, southern-hemisphere seasons.",
+    rationale: "A major cultural destination that adds Southern Hemisphere seasons and payment and currency considerations.",
     phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
   }),
   registryDestination({
     id: "santiago", name: "Santiago", localName: "Santiago", country: "Chile", countryCode: "CL",
     region: "South America", packId: "cl", lat: -33.4489, lng: -70.6693, languages: ["es"],
-    rationale: "Coverage: Andean Pacific; prep: Spanish, earthquake awareness, gateway to Patagonia/Atacama.",
+    rationale: "A Southern Hemisphere gateway with Mediterranean seasons and access to the Andes.",
     phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
   }),
   registryDestination({
     id: "london", name: "London", localName: "London", country: "United Kingdom", countryCode: "GB",
     region: "Europe", packId: "gb", lat: 51.5074, lng: -0.1278, languages: ["en"],
-    rationale: "Coverage: Western Europe Anglophone hub; significance: top global visitor volume; prep: ETA/entry changes to verify.",
+    rationale: "A major global visitor destination with extensive transport options and relatively straightforward preparation.",
     phrases: [{ local: "Hello", romanization: "", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
   }),
   registryDestination({
     id: "paris", name: "Paris", localName: "Paris", country: "France", countryCode: "FR",
     region: "Europe", packId: "fr", lat: 48.8566, lng: 2.3522, languages: ["fr"],
-    rationale: "Coverage: Western Europe; significance: top global visitor volume; prep: French, transit strikes/pass systems.",
+    rationale: "A high-volume global destination that adds continental European transport and seasonal diversity.",
     phrases: [{ local: "Bonjour", romanization: "bon-ZHOOR", meaning: "hello" }, { local: "Merci", romanization: "mair-SEE", meaning: "thank you" }],
-  }),
-  registryDestination({
-    id: "berlin", name: "Berlin", localName: "Berlin", country: "Germany", countryCode: "DE",
-    region: "Europe", packId: "de", lat: 52.52, lng: 13.405, languages: ["de"],
-    rationale: "Coverage: Central Europe; prep: German, cash/card mix to verify, history density.",
-    phrases: [{ local: "Hallo", romanization: "HAH-loh", meaning: "hello" }, { local: "Danke", romanization: "DAHN-keh", meaning: "thank you" }],
   }),
   registryDestination({
     id: "rome", name: "Rome", localName: "Roma", country: "Italy", countryCode: "IT",
     region: "Europe", packId: "it", lat: 41.9028, lng: 12.4964, languages: ["it"],
-    rationale: "Coverage: Southern Europe; significance: antiquity + Vatican; prep: Italian, summer heat/crowds.",
+    rationale: "A major heritage destination where summer heat and seasonal visitor demand affect preparation.",
     phrases: [{ local: "Ciao", romanization: "chow", meaning: "hello" }, { local: "Grazie", romanization: "GRAHT-see-eh", meaning: "thank you" }],
-  }),
-  registryDestination({
-    id: "barcelona", name: "Barcelona", localName: "Barcelona", country: "Spain", countryCode: "ES",
-    region: "Europe", packId: "es", lat: 41.3874, lng: 2.1686, languages: ["es", "ca"],
-    rationale: "Coverage: Iberia Mediterranean; prep: Spanish/Catalan bilingual signage, overtourism rules to verify.",
-    phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
-  }),
-  registryDestination({
-    id: "amsterdam", name: "Amsterdam", localName: "Amsterdam", country: "Netherlands", countryCode: "NL",
-    region: "Europe", packId: "nl", lat: 52.3676, lng: 4.9041, languages: ["nl", "en"],
-    rationale: "Coverage: Low Countries; prep: cycling-first transport, English prevalence to verify.",
-    phrases: [{ local: "Hallo", romanization: "HAH-loh", meaning: "hello" }, { local: "Dank je", romanization: "dahnk yuh", meaning: "thank you" }],
   }),
   registryDestination({
     id: "reykjavik", name: "Reykjavik", localName: "Reykjavík", country: "Iceland", countryCode: "IS",
     region: "Europe", packId: "is", lat: 64.1466, lng: -21.9426, languages: ["is", "en"],
-    rationale: "Coverage: North Atlantic / Arctic edge; climate diversity: subpolar, aurora/midnight sun; prep: weather volatility, high cost.",
+    rationale: "An accessible northern destination with pronounced seasonal daylight, weather, and driving considerations.",
     phrases: [{ local: "Halló", romanization: "HAH-loh", meaning: "hello" }, { local: "Takk", romanization: "tahk", meaning: "thank you" }],
-  }),
-  registryDestination({
-    id: "athens", name: "Athens", localName: "Αθήνα", country: "Greece", countryCode: "GR",
-    region: "Europe", packId: "gr", lat: 37.9838, lng: 23.7275, languages: ["el"],
-    rationale: "Coverage: Southeast Europe; script diversity: Greek alphabet; prep: summer heat, island ferries.",
-    phrases: [{ local: "Γεια σας", romanization: "YAH sahs", meaning: "hello" }, { local: "Ευχαριστώ", romanization: "ef-hah-ree-STOH", meaning: "thank you" }],
-  }),
-  registryDestination({
-    id: "prague", name: "Prague", localName: "Praha", country: "Czechia", countryCode: "CZ",
-    region: "Europe", packId: "cz", lat: 50.0755, lng: 14.4378, languages: ["cs"],
-    rationale: "Coverage: Central/Eastern Europe; prep: Czech, non-euro currency, preserved old town.",
-    phrases: [{ local: "Dobrý den", romanization: "DOH-bree den", meaning: "hello" }, { local: "Děkuji", romanization: "DYEH-koo-yee", meaning: "thank you" }],
   }),
   registryDestination({
     id: "istanbul", name: "Istanbul", localName: "İstanbul", country: "Türkiye", countryCode: "TR",
     region: "Europe", packId: "tr", lat: 41.0082, lng: 28.9784, languages: ["tr"],
-    rationale: "Coverage: Europe–Asia transcontinental; prep: Turkish, currency volatility, mosque etiquette.",
+    rationale: "A major international crossroads with a complex urban transport network and cultural and linguistic diversity.",
     phrases: [{ local: "Merhaba", romanization: "MAIR-hah-bah", meaning: "hello" }, { local: "Teşekkürler", romanization: "teh-sheh-KOOR-lehr", meaning: "thank you" }],
   }),
   registryDestination({
     id: "moscow", name: "Moscow", localName: "Москва", country: "Russia", countryCode: "RU",
     region: "Europe", packId: "ru", lat: 55.7558, lng: 37.6173, languages: ["ru"],
-    rationale: "Source-ecosystem diversity: Yandex/2GIS/VK ecosystem, Cyrillic; FLAGGED: entry legality, sanctions/payment, and safety must be verified before any prep — included for ecosystem coverage, not as a recommendation.",
+    rationale: "FLAGGED: Local search, maps, and payment services add source-ecosystem diversity, while travel restrictions and financial access are defining preparation considerations.",
     phrases: [{ local: "Здравствуйте", romanization: "ZDRAH-stvooy-tyeh", meaning: "hello" }, { local: "Спасибо", romanization: "spah-SEE-bah", meaning: "thank you" }],
   }),
   registryDestination({
     id: "dubai", name: "Dubai", localName: "دبي", country: "United Arab Emirates", countryCode: "AE",
     region: "Middle East", packId: "ae", lat: 25.2048, lng: 55.2708, languages: ["ar", "en"],
-    rationale: "Coverage: Gulf; significance: global aviation hub; prep: extreme heat, local laws/etiquette, Arabic script.",
+    rationale: "A major international hub that adds desert heat and a comparatively straightforward transport and visitor infrastructure.",
     phrases: [{ local: "مرحبا", romanization: "mar-HAH-bah", meaning: "hello" }, { local: "شكرا", romanization: "SHOOK-ran", meaning: "thank you" }],
-  }),
-  registryDestination({
-    id: "jerusalem", name: "Jerusalem", localName: "ירושלים", country: "Israel", countryCode: "IL",
-    region: "Middle East", packId: "il", lat: 31.7683, lng: 35.2137, languages: ["he", "ar", "en"],
-    rationale: "Coverage: Levant; significance: religious/historical density; FLAGGED: security conditions volatile — dated verification gating.",
-    phrases: [{ local: "שלום", romanization: "shah-LOHM", meaning: "hello" }, { local: "תודה", romanization: "toh-DAH", meaning: "thank you" }],
   }),
   registryDestination({
     id: "cairo", name: "Cairo", localName: "القاهرة", country: "Egypt", countryCode: "EG",
     region: "Africa", packId: "eg", lat: 30.0444, lng: 31.2357, languages: ["ar"],
-    rationale: "Coverage: North Africa; significance: antiquity; prep: Arabic script, visa-on-arrival rules to verify, heat.",
+    rationale: "A major global heritage destination with desert heat, a large urban transport system, and substantial visitor volume.",
     phrases: [{ local: "مرحبا", romanization: "mar-HAH-bah", meaning: "hello" }, { local: "شكرا", romanization: "SHOOK-ran", meaning: "thank you" }],
   }),
   registryDestination({
     id: "marrakech", name: "Marrakech", localName: "مراكش", country: "Morocco", countryCode: "MA",
     region: "Africa", packId: "ma", lat: 31.6295, lng: -7.9811, languages: ["ar", "fr"],
-    rationale: "Coverage: Maghreb; prep: Arabic/French, medina navigation, bargaining norms.",
+    rationale: "A major North African visitor destination that adds seasonal heat, language, and local transport considerations.",
     phrases: [{ local: "مرحبا", romanization: "mar-HAH-bah", meaning: "hello" }, { local: "شكرا", romanization: "SHOOK-ran", meaning: "thank you" }],
   }),
   registryDestination({
     id: "nairobi", name: "Nairobi", localName: "Nairobi", country: "Kenya", countryCode: "KE",
     region: "Africa", packId: "ke", lat: -1.2921, lng: 36.8219, languages: ["en", "sw"],
-    rationale: "Coverage: East Africa; prep: safari gateway logistics, mobile-money (M-Pesa) ecosystem to verify, altitude.",
+    rationale: "An East African gateway where mobile money, regional transport, and seasonal wildlife travel add preparation diversity.",
     phrases: [{ local: "Jambo", romanization: "JAHM-boh", meaning: "hello" }, { local: "Asante", romanization: "ah-SAHN-teh", meaning: "thank you" }],
   }),
   registryDestination({
     id: "cape-town", name: "Cape Town", localName: "Cape Town", country: "South Africa", countryCode: "ZA",
     region: "Africa", packId: "za", lat: -33.9249, lng: 18.4241, languages: ["en", "af", "xh"],
-    rationale: "Coverage: Southern Africa; climate: Mediterranean/southern seasons; prep: safety spread within city, load-shedding to verify.",
+    rationale: "A major visitor destination that adds Southern Hemisphere seasons and urban safety planning.",
     phrases: [{ local: "Hello", romanization: "", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
   }),
   registryDestination({
     id: "delhi", name: "Delhi", localName: "दिल्ली", country: "India", countryCode: "IN",
     region: "South Asia", packId: "in", lat: 28.7041, lng: 77.1025, languages: ["hi", "en"],
-    rationale: "Coverage: South Asia capital; significance: population scale; prep: e-visa, air quality/season, Devanagari script, UPI payments to verify.",
+    rationale: "A major global gateway with substantial transport, language, air-quality, and seasonal heat considerations.",
     phrases: [{ local: "नमस्ते", romanization: "nah-mah-STEH", meaning: "hello" }, { local: "धन्यवाद", romanization: "dhahn-yah-VAHD", meaning: "thank you" }],
   }),
   registryDestination({
     id: "kathmandu", name: "Kathmandu", localName: "काठमाडौं", country: "Nepal", countryCode: "NP",
     region: "South Asia", packId: "np", lat: 27.7172, lng: 85.324, languages: ["ne"],
-    rationale: "Coverage: Himalaya gateway; prep: altitude/trekking permits, visa rules, Devanagari script.",
+    rationale: "A Himalayan gateway where altitude, trekking seasons, transport, and permits add preparation complexity.",
     phrases: [{ local: "नमस्ते", romanization: "nah-mah-STEH", meaning: "hello" }, { local: "धन्यवाद", romanization: "dhahn-yah-VAHD", meaning: "thank you" }],
   }),
   registryDestination({
     id: "bangkok", name: "Bangkok", localName: "กรุงเทพมหานคร", country: "Thailand", countryCode: "TH",
     region: "Southeast Asia", packId: "th", lat: 13.7563, lng: 100.5018, languages: ["th"],
-    rationale: "Coverage: mainland SE Asia; significance: top visitor volume; prep: Thai script, heat/monsoon, transit cards.",
+    rationale: "A high-volume international destination with extensive visitor infrastructure and tropical wet and dry seasons.",
     phrases: [{ local: "สวัสดี", romanization: "sah-wah-DEE", meaning: "hello" }, { local: "ขอบคุณ", romanization: "khop-KHOON", meaning: "thank you" }],
   }),
   registryDestination({
     id: "singapore", name: "Singapore", localName: "Singapore", country: "Singapore", countryCode: "SG",
     region: "Southeast Asia", packId: "sg", lat: 1.3521, lng: 103.8198, languages: ["en", "zh", "ms", "ta"],
-    rationale: "Coverage: SE Asia city-state hub; prep contrast: high order/cost, strict laws, equatorial climate.",
+    rationale: "A major global hub with accessible public transport and relatively low preparation complexity.",
     phrases: [{ local: "Hello", romanization: "", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
-  }),
-  registryDestination({
-    id: "bali", name: "Bali", localName: "Bali", country: "Indonesia", countryCode: "ID",
-    region: "Southeast Asia", packId: "id", lat: -8.4095, lng: 115.1889, languages: ["id"],
-    rationale: "Coverage: maritime SE Asia island; prep: visa/levy rules to verify, scooter transport norms, temple etiquette.",
-    phrases: [{ local: "Halo", romanization: "HAH-loh", meaning: "hello" }, { local: "Terima kasih", romanization: "teh-REE-mah KAH-seeh", meaning: "thank you" }],
   }),
   registryDestination({
     id: "hanoi", name: "Hanoi", localName: "Hà Nội", country: "Vietnam", countryCode: "VN",
     region: "Southeast Asia", packId: "vn", lat: 21.0278, lng: 105.8342, languages: ["vi"],
-    rationale: "Coverage: Vietnam north; prep: e-visa, Vietnamese tones/diacritics, motorbike traffic norms.",
+    rationale: "A major regional destination where language, local transport, and seasonal weather add preparation diversity.",
     phrases: [{ local: "Xin chào", romanization: "sin chow", meaning: "hello" }, { local: "Cảm ơn", romanization: "gahm uhn", meaning: "thank you" }],
-  }),
-  registryDestination({
-    id: "kuala-lumpur", name: "Kuala Lumpur", localName: "Kuala Lumpur", country: "Malaysia", countryCode: "MY",
-    region: "Southeast Asia", packId: "my", lat: 3.139, lng: 101.6869, languages: ["ms", "en"],
-    rationale: "Coverage: Malay Peninsula; prep: Malay/English, monsoon, e-wallet ecosystem to verify.",
-    phrases: [{ local: "Halo", romanization: "HAH-loh", meaning: "hello" }, { local: "Terima kasih", romanization: "teh-REE-mah KAH-seeh", meaning: "thank you" }],
   }),
   registryDestination({
     id: "manila", name: "Manila", localName: "Maynila", country: "Philippines", countryCode: "PH",
     region: "Southeast Asia", packId: "ph", lat: 14.5995, lng: 120.9842, languages: ["tl", "en"],
-    rationale: "Coverage: Philippines archipelago; prep: English prevalence, typhoon season, GCash ecosystem to verify.",
+    rationale: "A major island-nation gateway where urban transport and typhoon-season planning add complexity.",
     phrases: [{ local: "Kamusta", romanization: "kah-moos-TAH", meaning: "hello" }, { local: "Salamat", romanization: "sah-LAH-maht", meaning: "thank you" }],
   }),
   registryDestination({
     id: "taipei", name: "Taipei", localName: "臺北", country: "Taiwan", countryCode: "TW",
     region: "East Asia", packId: "tw", lat: 25.033, lng: 121.5654, languages: ["zh-TW"],
-    rationale: "Coverage: Taiwan; prep: traditional characters, EasyCard transit, night-market food research in Chinese.",
+    rationale: "An accessible East Asian destination with extensive public transport and seasonal typhoon considerations.",
     phrases: [{ local: "你好", romanization: "nǐ hǎo", meaning: "hello" }, { local: "謝謝", romanization: "xièxie", meaning: "thank you" }],
   }),
   registryDestination({
     id: "beijing", name: "Beijing", localName: "北京", country: "China", countryCode: "CN",
     region: "East Asia", packId: "cn", lat: 39.9042, lng: 116.4074, languages: ["zh-CN"],
-    rationale: "Coverage: China capital; source ecosystem: Amap/Baidu/Dianping, GCJ-02; prep: visa, real-name ticketing.",
+    rationale: "A globally significant destination where restricted global services and dominant local maps, search, booking, and payment apps require substantial preparation.",
     phrases: [{ local: "你好", romanization: "nǐ hǎo", meaning: "hello" }, { local: "谢谢", romanization: "xièxie", meaning: "thank you" }],
   }),
   registryDestination({
     id: "shanghai", name: "Shanghai", localName: "上海", country: "China", countryCode: "CN",
     region: "East Asia", packId: "cn", lat: 31.2304, lng: 121.4737, languages: ["zh-CN"],
-    rationale: "Coverage: China coastal megacity; source ecosystem as Beijing with different transit/payment details to verify.",
+    rationale: "A major international city that adds a distinct local digital and payment ecosystem and a complex urban transport network.",
     phrases: [{ local: "你好", romanization: "nǐ hǎo", meaning: "hello" }, { local: "谢谢", romanization: "xièxie", meaning: "thank you" }],
   }),
   registryDestination({
     id: "tashkent", name: "Tashkent", localName: "Toshkent", country: "Uzbekistan", countryCode: "UZ",
     region: "Central Asia", packId: "uz", lat: 41.2995, lng: 69.2401, languages: ["uz", "ru"],
-    rationale: "Coverage: Silk Road Central Asia (vs Astana); prep: Uzbek/Russian, Yandex ecosystem, visa-free rules to verify.",
+    rationale: "A Central Asian gateway where language, regional rail, and seasonal heat add preparation diversity.",
     phrases: [{ local: "Salom", romanization: "sah-LOHM", meaning: "hello" }, { local: "Rahmat", romanization: "rah-MAHT", meaning: "thank you" }],
   }),
   registryDestination({
     id: "sydney", name: "Sydney", localName: "Sydney", country: "Australia", countryCode: "AU",
     region: "Oceania", packId: "au", lat: -33.8688, lng: 151.2093, languages: ["en"],
-    rationale: "Coverage: Oceania / Australia; prep: ETA visa, southern seasons, long-haul logistics.",
+    rationale: "A major international destination with relatively accessible transport and Southern Hemisphere seasons.",
     phrases: [{ local: "Hello", romanization: "", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
   }),
   registryDestination({
     id: "auckland", name: "Auckland", localName: "Tāmaki Makaurau", country: "New Zealand", countryCode: "NZ",
     region: "Oceania", packId: "nz", lat: -36.8485, lng: 174.7633, languages: ["en", "mi"],
-    rationale: "Coverage: New Zealand; prep: NZeTA/biosecurity strictness, Māori place names, driving side.",
+    rationale: "A Pacific gateway that adds temperate maritime weather and seasonal outdoor travel.",
     phrases: [{ local: "Kia ora", romanization: "KEE-ah OH-rah", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "vancouver", name: "Vancouver", localName: "Vancouver", country: "Canada", countryCode: "CA",
+    region: "North America", packId: "ca", lat: 49.2827, lng: -123.1207, languages: ["en", "fr"],
+    rationale: "An accessible Pacific gateway that adds temperate coastal weather and seasonal mountain travel.",
+    phrases: [{ local: "Hello", romanization: "", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "havana", name: "Havana", localName: "La Habana", country: "Cuba", countryCode: "CU",
+    region: "North America", packId: "cu", lat: 23.1136, lng: -82.3666, languages: ["es"],
+    rationale: "FLAGGED: Payment limitations, connectivity, and entry requirements make access and practical preparation defining considerations.",
+    phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "san-jose", name: "San José", localName: "San José", country: "Costa Rica", countryCode: "CR",
+    region: "North America", packId: "cr", lat: 9.9281, lng: -84.0907, languages: ["es"],
+    rationale: "A Central American gateway that adds tropical wet and dry seasons and access to nature destinations.",
+    phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "panama-city", name: "Panama City", localName: "Ciudad de Panamá", country: "Panama", countryCode: "PA",
+    region: "North America", packId: "pa", lat: 8.9824, lng: -79.5199, languages: ["es"],
+    rationale: "A major transport hub that adds Central American coverage and a tropical climate.",
+    phrases: [{ local: "Hola", romanization: "OH-lah", meaning: "hello" }, { local: "Gracias", romanization: "GRAH-see-ahs", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "rio-de-janeiro", name: "Rio de Janeiro", localName: "Rio de Janeiro", country: "Brazil", countryCode: "BR",
+    region: "South America", packId: "br", lat: -22.9068, lng: -43.1729, languages: ["pt"],
+    rationale: "A globally significant visitor destination with a tropical coastal climate and notable urban safety planning.",
+    phrases: [{ local: "Olá", romanization: "oh-LAH", meaning: "hello" }, { local: "Obrigado", romanization: "oh-bree-GAH-doo", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "riyadh", name: "Riyadh", localName: "الرياض", country: "Saudi Arabia", countryCode: "SA",
+    region: "Middle East", packId: "sa", lat: 24.7136, lng: 46.6753, languages: ["ar"],
+    rationale: "An important regional center where entry rules, local customs, transport, and extreme heat add preparation complexity.",
+    phrases: [{ local: "مرحبا", romanization: "mar-HAH-bah", meaning: "hello" }, { local: "شكرا", romanization: "SHOOK-ran", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "muscat", name: "Muscat", localName: "مسقط", country: "Oman", countryCode: "OM",
+    region: "Middle East", packId: "om", lat: 23.588, lng: 58.3829, languages: ["ar"],
+    rationale: "Adds Arabian Peninsula coverage and seasonal desert and coastal travel conditions.",
+    phrases: [{ local: "مرحبا", romanization: "mar-HAH-bah", meaning: "hello" }, { local: "شكرا", romanization: "SHOOK-ran", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "tehran", name: "Tehran", localName: "تهران", country: "Iran", countryCode: "IR",
+    region: "Middle East", packId: "ir", lat: 35.6892, lng: 51.389, languages: ["fa"],
+    rationale: "FLAGGED: Entry restrictions, payment limitations, connectivity, and safety conditions are defining preparation considerations; local digital services also add ecosystem diversity.",
+    phrases: [{ local: "سلام", romanization: "sah-LAHM", meaning: "hello" }, { local: "متشکرم", romanization: "moh-teh-SHAH-keh-rahm", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "lagos", name: "Lagos", localName: "Lagos", country: "Nigeria", countryCode: "NG",
+    region: "Africa", packId: "ng", lat: 6.5244, lng: 3.3792, languages: ["en"],
+    rationale: "FLAGGED: A globally significant African metropolis where entry requirements, transport, and safety conditions require substantial preparation.",
+    phrases: [{ local: "Hello", romanization: "", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "accra", name: "Accra", localName: "Accra", country: "Ghana", countryCode: "GH",
+    region: "Africa", packId: "gh", lat: 5.6037, lng: -0.187, languages: ["en"],
+    rationale: "Adds West African coverage, tropical seasons, and entry and health preparation considerations.",
+    phrases: [{ local: "Hello", romanization: "", meaning: "hello" }, { local: "Thank you", romanization: "", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "addis-ababa", name: "Addis Ababa", localName: "አዲስ አበባ", country: "Ethiopia", countryCode: "ET",
+    region: "Africa", packId: "et", lat: 8.9806, lng: 38.7578, languages: ["am"],
+    rationale: "FLAGGED: A major African aviation hub with high-altitude conditions and access and security considerations for onward travel.",
+    phrases: [{ local: "ሰላም", romanization: "seh-LAHM", meaning: "hello" }, { local: "አመሰግናለሁ", romanization: "ah-meh-seh-geh-NAH-leh-hoo", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "mumbai", name: "Mumbai", localName: "मुंबई", country: "India", countryCode: "IN",
+    region: "South Asia", packId: "in", lat: 19.076, lng: 72.8777, languages: ["hi", "en"],
+    rationale: "A globally significant city that adds monsoon conditions and a diverse local booking, transport, and payment ecosystem.",
+    phrases: [{ local: "नमस्ते", romanization: "nah-mah-STEH", meaning: "hello" }, { local: "धन्यवाद", romanization: "dhahn-yah-VAHD", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "colombo", name: "Colombo", localName: "කොළඹ", country: "Sri Lanka", countryCode: "LK",
+    region: "South Asia", packId: "lk", lat: 6.9271, lng: 79.8612, languages: ["si", "ta"],
+    rationale: "An Indian Ocean gateway that adds tropical monsoon patterns and regional transport planning.",
+    phrases: [{ local: "ආයුබෝවන්", romanization: "ah-yoo-BOH-wahn", meaning: "hello" }, { local: "ස්තූතියි", romanization: "stoo-tee-yee", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "dhaka", name: "Dhaka", localName: "ঢাকা", country: "Bangladesh", countryCode: "BD",
+    region: "South Asia", packId: "bd", lat: 23.8103, lng: 90.4125, languages: ["bn"],
+    rationale: "A major South Asian metropolis that adds monsoon conditions and substantial language, transport, and connectivity preparation.",
+    phrases: [{ local: "হ্যালো", romanization: "HAH-loh", meaning: "hello" }, { local: "ধন্যবাদ", romanization: "dhon-noh-BAHD", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "jakarta", name: "Jakarta", localName: "Jakarta", country: "Indonesia", countryCode: "ID",
+    region: "Southeast Asia", packId: "id", lat: -6.2088, lng: 106.8456, languages: ["id"],
+    rationale: "A major Southeast Asian metropolis where local ride-hailing and payment apps, traffic, and tropical weather shape preparation.",
+    phrases: [{ local: "Halo", romanization: "HAH-loh", meaning: "hello" }, { local: "Terima kasih", romanization: "teh-REE-mah KAH-seeh", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "ulaanbaatar", name: "Ulaanbaatar", localName: "Улаанбаатар", country: "Mongolia", countryCode: "MN",
+    region: "East Asia", packId: "mn", lat: 47.8864, lng: 106.9057, languages: ["mn"],
+    rationale: "Adds a continental climate with extreme winters and substantial transport planning for travel beyond the city.",
+    phrases: [{ local: "Сайн байна уу", romanization: "sine BY-nah oo", meaning: "hello" }, { local: "Баярлалаа", romanization: "bah-yahr-lah-LAH", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "pyongyang", name: "Pyongyang", localName: "평양", country: "North Korea", countryCode: "KP",
+    region: "East Asia", packId: "kp", lat: 39.0392, lng: 125.7625, languages: ["ko"],
+    rationale: "FLAGGED: Severe entry restrictions, limited independent movement, and tightly constrained connectivity make access a defining preparation consideration.",
+    phrases: [{ local: "안녕하세요", romanization: "annyeonghaseyo", meaning: "hello" }, { local: "감사합니다", romanization: "gamsahamnida", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "almaty", name: "Almaty", localName: "Алматы", country: "Kazakhstan", countryCode: "KZ",
+    region: "Central Asia", packId: "kz", lat: 43.222, lng: 76.8512, languages: ["kk", "ru"],
+    rationale: "Adds Central Asian coverage, continental seasons, mountain access, and a mix of local and regional digital services.",
+    phrases: [{ local: "Сәлем", romanization: "sälem", meaning: "hello (Kazakh)" }, { local: "Рақмет", romanization: "raqmet", meaning: "thank you (Kazakh)" }],
+  }),
+  registryDestination({
+    id: "bishkek", name: "Bishkek", localName: "Бишкек", country: "Kyrgyzstan", countryCode: "KG",
+    region: "Central Asia", packId: "kg", lat: 42.8746, lng: 74.5698, languages: ["ky", "ru"],
+    rationale: "Adds mountain travel, continental seasons, and transport planning beyond major urban routes.",
+    phrases: [{ local: "Салам", romanization: "sah-LAHM", meaning: "hello" }, { local: "Рахмат", romanization: "rah-MAHT", meaning: "thank you" }],
+  }),
+  registryDestination({
+    id: "suva", name: "Suva", localName: "Suva", country: "Fiji", countryCode: "FJ",
+    region: "Oceania", packId: "fj", lat: -18.1248, lng: 178.4501, languages: ["en", "fj"],
+    rationale: "Adds Pacific island coverage, tropical cyclone-season considerations, and inter-island transport planning.",
+    phrases: [{ local: "Bula", romanization: "BOO-lah", meaning: "hello" }, { local: "Vinaka", romanization: "vee-NAH-kah", meaning: "thank you" }],
   }),
 ]
 

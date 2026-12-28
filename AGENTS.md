@@ -326,10 +326,12 @@ Workers via OpenNext. Canonical origin:
   `src/lib/travel/source-packs.ts` mirror the migration seed,
   ids test-synced. Destination selection is criteria-first
   and fully objective (docs/travel.md "Selection criteria"):
-  every destination meets a documented criterion recorded in
-  its rationale; there is no personal-interest category, and
-  no destination is included because anyone mentioned,
-  visited, or lives near it. Country source packs (one per
+  the list was derived blind by an external agent given only
+  the generic description + criteria (Dec 28, 2026, migration
+  `0018`); every destination's rationale is that derivation's,
+  there is no personal-interest category, and no destination
+  is included because anyone mentioned, visited, or lives
+  near it. Country source packs (one per
   registry country) + map
   provider abstraction + WGS-84/GCJ-02/BD-09 datum conversion
   in `src/lib/travel/`. Embedded maps use each ecosystem's

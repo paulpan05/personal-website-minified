@@ -48,7 +48,7 @@ function structurePack(input: {
     practicalities: [
       'Structure seed — practicalities are research TODOs, verify dated.',
       `Research in ${input.languages.join(', ')} via cloud browser; social = leads, cross-check primary listings.`,
-      ...(input.id === 'ru'
+      ...(['ru', 'ir', 'kp'].includes(input.id)
         ? [
             'FLAGGED: entry legality, sanctions/payment, and safety verification gating — ecosystem coverage only, not a recommendation.',
           ]
@@ -246,63 +246,6 @@ export const SOURCE_PACKS: SourcePack[] = [
     ],
   },
   {
-    id: 'hk',
-    countryCode: 'HK',
-    country: 'Hong Kong',
-    languages: ['zh-HK', 'en'],
-    mapProviderId: 'osm',
-    datum: 'wgs84',
-    sources: [
-      {
-        name: 'OpenRice',
-        kind: 'food',
-        language: 'zh-HK',
-        note: 'Restaurant reviews; re-verify prices/hours (Dec 2026 shortlist).',
-      },
-      {
-        name: 'MTR',
-        localName: '港鐵',
-        kind: 'transit',
-        language: 'zh-HK',
-        note: 'Metro network; verify fares/service before relying.',
-      },
-      {
-        name: 'Octopus',
-        localName: '八達通',
-        kind: 'payments',
-        language: 'zh-HK',
-        note: 'Transit/payment card; verify tourist options dated.',
-      },
-    ],
-    practicalities: [
-      'HK cafe shortlist researched Dec 12, 2026 — recheck before relying.',
-      'Entry/payment/connectivity practicalities are research TODOs.',
-    ],
-  },
-  {
-    id: 'pt',
-    countryCode: 'PT',
-    country: 'Portugal',
-    languages: ['pt'],
-    mapProviderId: 'osm',
-    datum: 'wgs84',
-    sources: [
-      {
-        name: 'CP (Comboios de Portugal)',
-        kind: 'rail',
-        language: 'pt',
-        note: 'National rail; verify schedules/fares primary.',
-      },
-      {
-        name: 'Local transit (Metro/Carris)',
-        kind: 'transit',
-        language: 'pt',
-        note: 'Lisbon metro/bus/tram; verify passes dated.',
-      },
-    ],
-    practicalities: ['Structure seed — practicalities are research TODOs, verify dated.'],
-  },
-  {
     id: 'mx',
     countryCode: 'MX',
     country: 'Mexico',
@@ -347,7 +290,7 @@ export const SOURCE_PACKS: SourcePack[] = [
   structurePack({
     id: "ca", countryCode: "CA", country: "Canada", languages: ["en", "fr"], mapProviderId: "osm",
     sources: [
-      { name: "TTC / local transit agency", kind: "transit", language: "en", note: "Per-city official transit; verify fares/service primary. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit agency", kind: "transit", language: "en", note: "Per-city official transit; verify fares/service primary. Unverified structure seed — confirm current local standard before relying." },
       { name: "Official tourism + parks", kind: "search", language: "en", note: "Primary source for entry/park rules; aggregators are leads. Unverified structure seed — confirm current local standard before relying." },
     ],
   }),
@@ -394,13 +337,6 @@ export const SOURCE_PACKS: SourcePack[] = [
     ],
   }),
   structurePack({
-    id: "de", countryCode: "DE", country: "Germany", languages: ["de"], mapProviderId: "osm",
-    sources: [
-      { name: "BVG / local Verkehrsverbund", kind: "transit", language: "de", note: "City transit; verify Deutschlandticket rules dated. Unverified structure seed — confirm current local standard before relying." },
-      { name: "Deutsche Bahn", kind: "rail", language: "de", note: "National rail; verify primary. Unverified structure seed — confirm current local standard before relying." },
-    ],
-  }),
-  structurePack({
     id: "it", countryCode: "IT", country: "Italy", languages: ["it"], mapProviderId: "osm",
     sources: [
       { name: "ATAC / local transit", kind: "transit", language: "it", note: "Rome transit; verify primary in Italian. Unverified structure seed — confirm current local standard before relying." },
@@ -408,38 +344,10 @@ export const SOURCE_PACKS: SourcePack[] = [
     ],
   }),
   structurePack({
-    id: "es", countryCode: "ES", country: "Spain", languages: ["es", "ca"], mapProviderId: "osm",
-    sources: [
-      { name: "TMB", kind: "transit", language: "ca", note: "Barcelona transit; verify passes primary. Unverified structure seed — confirm current local standard before relying." },
-      { name: "Renfe", kind: "rail", language: "es", note: "National rail; verify primary. Unverified structure seed — confirm current local standard before relying." },
-    ],
-  }),
-  structurePack({
-    id: "nl", countryCode: "NL", country: "Netherlands", languages: ["nl", "en"], mapProviderId: "osm",
-    sources: [
-      { name: "GVB / NS", kind: "transit", language: "nl", note: "Amsterdam transit + national rail; OV-chipkaart/OVpay verify dated. Unverified structure seed — confirm current local standard before relying." },
-      { name: "Official tourism", kind: "search", language: "en", note: "Primary guidance; verify dated. Unverified structure seed — confirm current local standard before relying." },
-    ],
-  }),
-  structurePack({
     id: "is", countryCode: "IS", country: "Iceland", languages: ["is", "en"], mapProviderId: "osm",
     sources: [
       { name: "Strætó", kind: "transit", language: "is", note: "Bus network; verify primary. Unverified structure seed — confirm current local standard before relying." },
       { name: "Road.is / SafeTravel", kind: "search", language: "en", note: "Official road/weather safety; check before driving. Unverified structure seed — confirm current local standard before relying." },
-    ],
-  }),
-  structurePack({
-    id: "gr", countryCode: "GR", country: "Greece", languages: ["el"], mapProviderId: "osm",
-    sources: [
-      { name: "OASA / STASY", kind: "transit", language: "el", note: "Athens transit; verify primary in Greek. Unverified structure seed — confirm current local standard before relying." },
-      { name: "Ferry operators (official)", kind: "booking", language: "el", note: "Island ferries; verify schedules primary, dated. Unverified structure seed — confirm current local standard before relying." },
-    ],
-  }),
-  structurePack({
-    id: "cz", countryCode: "CZ", country: "Czechia", languages: ["cs"], mapProviderId: "osm",
-    sources: [
-      { name: "DPP / PID", kind: "transit", language: "cs", note: "Prague transit; verify passes primary. Unverified structure seed — confirm current local standard before relying." },
-      { name: "České dráhy", kind: "rail", language: "cs", note: "National rail; verify primary. Unverified structure seed — confirm current local standard before relying." },
     ],
   }),
   structurePack({
@@ -454,13 +362,6 @@ export const SOURCE_PACKS: SourcePack[] = [
     sources: [
       { name: "RTA Dubai", kind: "transit", language: "ar", note: "Metro/tram/Nol card; verify primary. Unverified structure seed — confirm current local standard before relying." },
       { name: "Official tourism (Visit Dubai)", kind: "search", language: "en", note: "Primary rules/etiquette; verify dated. Unverified structure seed — confirm current local standard before relying." },
-    ],
-  }),
-  structurePack({
-    id: "il", countryCode: "IL", country: "Israel", languages: ["he", "ar", "en"], mapProviderId: "osm",
-    sources: [
-      { name: "Rav-Kav / Moovit", kind: "transit", language: "he", note: "Transit card + routing; verify current status dated — conditions volatile. Unverified structure seed — confirm current local standard before relying." },
-      { name: "Official travel guidance", kind: "search", language: "en", note: "FLAGGED: verify security/entry conditions current and primary before any prep. Unverified structure seed — confirm current local standard before relying." },
     ],
   }),
   structurePack({
@@ -524,7 +425,7 @@ export const SOURCE_PACKS: SourcePack[] = [
   structurePack({
     id: "id", countryCode: "ID", country: "Indonesia", languages: ["id"], mapProviderId: "osm",
     sources: [
-      { name: "Gojek / Grab", kind: "transit", language: "id", note: "Ride/food ecosystems; verify Bali coverage/status. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Gojek / Grab", kind: "transit", language: "id", note: "Ride/food ecosystems; verify coverage/status. Unverified structure seed — confirm current local standard before relying." },
       { name: "Official immigration", kind: "booking", language: "id", note: "Visa/levy rules; verify exact official domain, dated. Unverified structure seed — confirm current local standard before relying." },
     ],
   }),
@@ -534,13 +435,6 @@ export const SOURCE_PACKS: SourcePack[] = [
       { name: "Grab", kind: "transit", language: "vi", note: "Ride/food ecosystem; verify status. Unverified structure seed — confirm current local standard before relying." },
       { name: "Official e-visa portal", kind: "booking", language: "en", note: "Primary visa channel; verify exact official domain. Unverified structure seed — confirm current local standard before relying." },
       { name: "Foody / local food search", kind: "food", language: "vi", note: "Local reviews in Vietnamese; leads, cross-check. Unverified structure seed — confirm current local standard before relying." },
-    ],
-  }),
-  structurePack({
-    id: "my", countryCode: "MY", country: "Malaysia", languages: ["ms", "en"], mapProviderId: "osm",
-    sources: [
-      { name: "Touch 'n Go / RapidKL", kind: "transit", language: "ms", note: "Transit payment; verify primary. Unverified structure seed — confirm current local standard before relying." },
-      { name: "Grab", kind: "transit", language: "ms", note: "Ride/food ecosystem; verify status. Unverified structure seed — confirm current local standard before relying." },
     ],
   }),
   structurePack({
@@ -585,6 +479,118 @@ export const SOURCE_PACKS: SourcePack[] = [
       { name: "Yandex Maps", kind: "maps", language: "ru", note: "Primary local map ecosystem; SDK/key eligibility in map PR docs. Unverified structure seed — confirm current local standard before relying." },
       { name: "Yandex search", kind: "search", language: "ru", note: "Local-language search; Google ecosystem not assumed. Unverified structure seed — confirm current local standard before relying." },
       { name: "2GIS", kind: "maps", language: "ru", note: "Local maps/navigation; verify coverage. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "cu", countryCode: "CU", country: "Cuba", languages: ["es"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "es", note: "Primary entry rules for Cuba; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "es", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "cr", countryCode: "CR", country: "Costa Rica", languages: ["es"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "es", note: "Primary entry rules for Costa Rica; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "es", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "pa", countryCode: "PA", country: "Panama", languages: ["es"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "es", note: "Primary entry rules for Panama; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "es", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "br", countryCode: "BR", country: "Brazil", languages: ["pt"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "pt", note: "Primary entry rules for Brazil; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "pt", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "sa", countryCode: "SA", country: "Saudi Arabia", languages: ["ar"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "ar", note: "Primary entry rules for Saudi Arabia; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "ar", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "om", countryCode: "OM", country: "Oman", languages: ["ar"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "ar", note: "Primary entry rules for Oman; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "ar", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "ir", countryCode: "IR", country: "Iran", languages: ["fa"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "fa", note: "Primary entry rules for Iran; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "fa", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "ng", countryCode: "NG", country: "Nigeria", languages: ["en"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "en", note: "Primary entry rules for Nigeria; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "en", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "gh", countryCode: "GH", country: "Ghana", languages: ["en"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "en", note: "Primary entry rules for Ghana; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "en", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "et", countryCode: "ET", country: "Ethiopia", languages: ["am"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "am", note: "Primary entry rules for Ethiopia; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "am", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "lk", countryCode: "LK", country: "Sri Lanka", languages: ["si", "ta"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "si", note: "Primary entry rules for Sri Lanka; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "si", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "bd", countryCode: "BD", country: "Bangladesh", languages: ["bn"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "bn", note: "Primary entry rules for Bangladesh; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "bn", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "mn", countryCode: "MN", country: "Mongolia", languages: ["mn"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "mn", note: "Primary entry rules for Mongolia; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "mn", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "kp", countryCode: "KP", country: "North Korea", languages: ["ko"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "ko", note: "Primary entry rules for North Korea; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "ko", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "kg", countryCode: "KG", country: "Kyrgyzstan", languages: ["ky", "ru"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "ky", note: "Primary entry rules for Kyrgyzstan; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "ky", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
+    ],
+  }),
+  structurePack({
+    id: "fj", countryCode: "FJ", country: "Fiji", languages: ["en", "fj"], mapProviderId: "osm",
+    sources: [
+      { name: "Official immigration / entry guidance", kind: "search", language: "en", note: "Primary entry rules for Fiji; verify exact official channel, dated. Unverified structure seed — confirm current local standard before relying." },
+      { name: "Local transit / transport norms", kind: "transit", language: "en", note: "City transport systems and payment norms; verify primary, dated. Unverified structure seed — confirm current local standard before relying." },
     ],
   }),
 ]
