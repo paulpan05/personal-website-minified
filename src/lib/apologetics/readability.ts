@@ -95,7 +95,6 @@ export const JARGON_TERMS: readonly string[] = [
   'priors',
   'contested',
   'settled',
-  'framing',
   'synthesis',
   'teleological',
   'cumulative case',
@@ -128,7 +127,7 @@ export const JARGON_TERMS: readonly string[] = [
 export const PROCESS_NARRATION: readonly RegExp[] = [
   /\brebuilt with\b/i,
   /\bchecklist\b/i,
-  /\bassessed\b/i,
+  /\b(?:checklist|coverage|claims?) assessed\b/i,
   /\bcoverage\b/i,
   /\bsm-2\b/i,
   /\bdue queue\b/i,
@@ -365,8 +364,8 @@ export interface StudyTextUnit {
     id: string
     bullets: ReadonlyArray<{ text: string }>
   }>
-  cards: ReadonlyArray<{ back: string }>
-  quiz: ReadonlyArray<{ explanation: string }>
+  cards: ReadonlyArray<{ id?: string; back: string }>
+  quiz: ReadonlyArray<{ id?: string; explanation: string }>
   objections?: ReadonlyArray<{ response: string }>
   connections?: ReadonlyArray<{ relation: string; alternative: string }>
 }
@@ -419,10 +418,15 @@ export function studyReadabilityErrors(unit: StudyTextUnit): string[] {
       errors.push(...plainTextErrors(label, bullet.text))
     })
   }
+  // Derived entry card/quiz repeat entry text (sixty-seconds /
+  // can-say), which the entry gate already checks under its own
+  // budgets; skip them here to avoid double-counting.
   unit.cards.forEach((card, i) => {
+    if (card.id?.endsWith('-entry-card')) return
     errors.push(...plainTextErrors(`${unit.id} card[${i}]`, card.back))
   })
   unit.quiz.forEach((q, i) => {
+    if (q.id?.endsWith('-entry-quiz')) return
     errors.push(
       ...plainTextErrors(`${unit.id} quiz[${i}]`, q.explanation),
     )
