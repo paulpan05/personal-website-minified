@@ -9,10 +9,10 @@
  * scripts/apologetics-lecture-scripts.mjs + the copied lecture
  * pipeline (tier `lecture`, Muse TTS voice `avocado_v2:chip`,
  * zero marginal cost); objects live in the private R2 bucket
- * `study-lectures` under `apologetics/<unit-id>/lecture.mp4`,
+ * `study-lectures` under `apologetics-v2/<unit-id>/lecture.mp4`,
  * `lecture.vtt`, and `lecture-transcript.md`. Serving mirrors
  * Study lectures: whitelist + signed expiring media token
- * (scope `apologetics/<unit-id>`) + Range/ETag, apologetics
+ * (scope `apologetics-v2/<unit-id>`) + Range/ETag, apologetics
  * hosts only. The manifest below gates both the route whitelist
  * and the player; counts elsewhere stay derived from content.
  *
@@ -2137,14 +2137,14 @@ export function parseApologeticsLectureKey(
   return {
     unitId,
     file: f,
-    key: `apologetics/${unitId}/${f}`,
+    key: `apologetics-v2/${unitId}/${f}`,
     contentType: APOLOGETICS_CONTENT_TYPES[f],
   }
 }
 
 /** Media-token scope for a unit's lecture directory. */
 export function apologeticsLectureScope(unitId: string): string {
-  return `apologetics/${unitId}`
+  return `apologetics-v2/${unitId}`
 }
 
 export function apologeticsLectureFileUrl(

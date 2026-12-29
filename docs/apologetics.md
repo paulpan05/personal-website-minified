@@ -306,7 +306,7 @@ the builder is a copy of the Study pipeline at
 `_pipeline/gate_lecture.py --render --require-media` (Study
 gate's DOM overlap/clipping render audit + caption/transcript
 parity + ffprobe/faststart). Objects in private R2
-`study-lectures`: `apologetics/<unit>/lecture.mp4`,
+`study-lectures`: `apologetics-v2/<unit>/lecture.mp4`,
 `lecture.vtt`, `lecture-transcript.md`; measured entry +
 chapters in `APOLOGETICS_LECTURE_MANIFEST`
 (`src/lib/apologetics/lecture.ts`) gate both the route
