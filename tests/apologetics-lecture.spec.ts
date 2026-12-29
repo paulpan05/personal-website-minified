@@ -60,7 +60,7 @@ test("lecture key whitelist: manifest units and lecture files only", () => {
 			"lecture-transcript.md",
 		] as const) {
 			const parsed = parseApologeticsLectureKey(entry.unitId, file);
-			expect(parsed?.key).toBe(`apologetics/${entry.unitId}/${file}`);
+			expect(parsed?.key).toBe(`apologetics-v2/${entry.unitId}/${file}`);
 		}
 		// Standalone audio was removed; it must not resolve.
 		for (const file of ["audio.mp3", "transcript.txt"]) {
