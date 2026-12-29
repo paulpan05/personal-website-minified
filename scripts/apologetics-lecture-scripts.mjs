@@ -90,6 +90,12 @@ const { APOLOGETICS_UNITS } = await import(
 )
 const { speakable, renderClaimReferences, danglingLectureTextErrors } =
   await import(pathToFileURL(join(ROOT, 'src/lib/apologetics/lecture.ts')).href)
+const PLAIN_STATUS = {
+  settled: 'broadly agreed',
+  majority: 'majority view',
+  contested: 'disputed',
+  framing: 'framing',
+}
 const { SOURCE_BY_ID } = await import(
   pathToFileURL(join(ROOT, 'src/lib/study/sources.ts')).href
 )
@@ -520,8 +526,82 @@ function buildLectureSpec(unit) {
       asSentence(unit.title),
       asSentence(unit.question),
       asSentence(unit.summary),
+      'Here is the short version first, then the evidence, the strongest objections, where traditions differ, and how to say it to a person.',
     ].join(' '),
   })
+
+  // Entry-layer slides (generate-all-new): the plain short
+  // version first, mirroring the unit page. Text is the entry
+  // layer verbatim; display condensed, narration full.
+  if (unit.entry) {
+    const e = unit.entry
+    slides.push({
+      id: 'entry-friend',
+      chapter: 'What your friend might say',
+      layout: 'compare',
+      kicker: `${kickerBase} · START HERE`,
+      title: 'What your friend might say',
+      items: [
+        ['THEY MIGHT SAY', condense(e.friendSays, 235)],
+        ['WHY IT MATTERS', condense(e.whyItMatters, 235)],
+      ],
+      source: ensureFooter(footer([], unit.title), unit, 'Start here'),
+      narration: [asSentence(e.friendSays), asSentence(e.whyItMatters)].join(' '),
+    })
+    const answerSentences = e.shortAnswer.split(/(?<=[.!?])\s+/).filter(Boolean)
+    const answerParts = []
+    let current = []
+    for (const s of answerSentences) {
+      if (current.length && wordCount([...current, s].join(' ')) > 170) {
+        answerParts.push(current.join(' '))
+        current = []
+      }
+      current.push(s)
+    }
+    if (current.length) {
+      const tail = current.join(' ')
+      if (answerParts.length && wordCount(tail) < 40) {
+        answerParts[answerParts.length - 1] += ' ' + tail
+      } else answerParts.push(tail)
+    }
+    answerParts.forEach((part, i) => {
+      slides.push({
+        id: `entry-answer-${i + 1}`,
+        chapter: answerParts.length > 1 ? `The short answer (${i + 1}/${answerParts.length})` : 'The short answer',
+        layout: 'compare',
+        kicker: `${kickerBase} · START HERE`,
+        title: 'The short answer',
+        items: (() => {
+          const ss = part.split(/(?<=[.!?])\s+/).filter(Boolean)
+          const half = Math.max(1, Math.ceil(ss.length / 2))
+          return [
+            ['SHORT ANSWER', condense(ss.slice(0, half).join(' '), 320)],
+            ['AND SO', condense(ss.slice(half).join(' ') || ss[ss.length - 1], 320)],
+          ]
+        })(),
+        source: ensureFooter(footer([], unit.title), unit, 'Start here'),
+        narration: asSentence(part),
+      })
+    })
+    slides.push({
+      id: 'entry-lands',
+      chapter: 'Where this lands',
+      layout: 'checklist',
+      kicker: `${kickerBase} · START HERE`,
+      title: 'Where this lands',
+      items: [
+        ['YOU CAN SAY', condense(e.canSay.join(' '), 175)],
+        ['DO NOT CLAIM', condense(e.shouldNotClaim.join(' '), 175)],
+        ['WHERE THIS LANDS', condense(e.whereThisLands, 175)],
+      ],
+      source: ensureFooter(footer([], unit.title), unit, 'Start here'),
+      narration: [
+        ...e.canSay.map(asSentence),
+        ...e.shouldNotClaim.map(asSentence),
+        asSentence(e.whereThisLands),
+      ].join(' '),
+    })
+  }
 
   const groups = groupBullets(unit)
   // Per-section slide counts/positions for kickers and ids:
@@ -579,7 +659,7 @@ function buildLectureSpec(unit) {
           : heading
         return [
           head
-            ? truncateDisplay(head, 60, ` · ${b.status}`)
+            ? truncateDisplay(head, 60, ` · ${PLAIN_STATUS[b.status]}`)
             : truncateDisplay(clean(b.heading ?? e.section.title), 60),
           condense(e.text, maxBody),
         ]
@@ -614,8 +694,8 @@ function buildLectureSpec(unit) {
         // below keeps the full text.
         `${condense(
           `${clean(c.from)} → ${clean(c.to)}`,
-          150 - ` · ${c.status}`.length,
-        )} · ${c.status}`,
+          150 - ` · ${PLAIN_STATUS[c.status]}`.length,
+        )} · ${PLAIN_STATUS[c.status]}`,
         condense(c.relation, 185),
         condense(c.alternative, 185),
       ]),

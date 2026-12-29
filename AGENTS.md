@@ -259,8 +259,8 @@ Workers via OpenNext. Canonical origin:
 
 - Apologetics at apologetics.paulpan.net + apologetics.panpaul.com
   root (home `/`, units `/apologetics/<unit>` with cards/quiz/
-  practice, summary map `/apologetics/overall-verdict` — URL kept
-  from the retired aggregate-verdict module; preview home
+  practice; no aggregate/summary page — removed Dec 28, 2026;
+  preview home
   `/apologetics` on dev/preview hosts only); main, study, cooking,
   and etch hosts 404 those paths, apologetics hosts 404 other
   apps' paths. Public signed-out, noindex, sign-in only for
@@ -276,8 +276,9 @@ Workers via OpenNext. Canonical origin:
   (broadly agreed/majority view/disputed/framing), AI
   weight-stamped verdicts retired and removed from data
   Dec 28, 2026 (gate `verdictDataErrors`); home is start-here +
-  conversation path, summary map off the hero with AI/priors
-  disclosure. Argument-shaped units are typed data in
+  conversation path. Generate-all-new Dec 28, 2026: all 70 units
+  regenerated blind from scratch (steering-audited), six-section
+  study layer incl. traditions, study readability gate. Argument-shaped units are typed data in
   `src/lib/apologetics/` with per-item citations (Scripture BSB by
   book/chapter/verse, primary texts and academic books by chapter;
   trade/popular kinds labeled, popular never sole support) and

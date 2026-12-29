@@ -151,9 +151,7 @@ export interface UnitSpec {
   question: string
   summary: string
   claims: ClaimSpec[]
-  // Partial during the generate-all-new rollout: old units have no
-  // 'traditions' section yet. Final rollout makes this required again.
-  sections: Partial<Record<ArgumentSectionId, ArgumentBullet[]>>
+  sections: Record<ArgumentSectionId, ArgumentBullet[]>
   cards: Array<{
     id: string
     front: string
@@ -189,13 +187,7 @@ const SECTION_TITLES: Record<ArgumentSectionId, string> = {
 export function makeUnit(spec: UnitSpec): ApologeticsUnit {
   const sections: ArgumentSection[] = (
     Object.keys(SECTION_TITLES) as ArgumentSectionId[]
-  )
-    .filter((id) => spec.sections[id])
-    .map((id) => ({
-      id,
-      title: SECTION_TITLES[id],
-      bullets: spec.sections[id]!,
-    }))
+  ).map((id) => ({ id, title: SECTION_TITLES[id], bullets: spec.sections[id] }))
   const cards: ApologeticsCard[] = spec.cards.map((c) => ({
     id: c.id,
     unitId: spec.id,
