@@ -83,26 +83,14 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 
 	for (const unit of APOLOGETICS_UNITS) {
 		expect(APOLOGETICS_TRACKS.some((t) => t.id === unit.trackId)).toBe(true);
-		const sectionIds = unit.sections.map((s) => s.id);
-		if (sectionIds.includes("traditions")) {
-			// Generate-all-new shape (Dec 28, 2026).
-			expect(sectionIds).toEqual([
-				"objection",
-				"biblical-case",
-				"evidence",
-				"traditions",
-				"honest-limits",
-				"how-to-say-it",
-			]);
-		} else {
-			expect(sectionIds).toEqual([
-				"objection",
-				"biblical-case",
-				"evidence",
-				"honest-limits",
-				"how-to-say-it",
-			]);
-		}
+		expect(unit.sections.map((s) => s.id)).toEqual([
+			"objection",
+			"biblical-case",
+			"evidence",
+			"traditions",
+			"honest-limits",
+			"how-to-say-it",
+		]);
 		// Human-first rebuild: every unit lands plainly in its
 		// entry layer ("Where this lands"); the retired AI
 		// weight-stamped verdict bullets were removed from the
@@ -545,7 +533,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	await page.locator(`a[href="/apologetics/${UNIT.id}"]`).first().click();
 	await expect(page).toHaveURL(new RegExp(`${UNIT.id}$`));
 	await expect(
-		page.getByRole("heading", { name: "The question, steelmanned" }),
+		page.getByRole("heading", { name: "The strongest objections" }),
 	).toBeVisible();
 	await expect(page.getByRole("heading", { name: "Honest limits" })).toBeVisible();
 	await expect(page.getByRole("heading", { name: "Go deeper" })).toBeVisible();
@@ -566,7 +554,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	// Back navigation returns to the unit.
 	await page.goBack();
 	await expect(
-		page.getByRole("heading", { name: "The question, steelmanned" }),
+		page.getByRole("heading", { name: "The strongest objections" }),
 	).toBeVisible();
 
 	// Unit -> quiz: answer through to a result.
@@ -602,10 +590,10 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	// Quiz -> practice list -> prompt page renders rubric stages.
 	await page.getByRole("link", { name: "Practise saying it" }).click();
 	await expect(
-		page.getByText(/Gentleness is not optional/),
+		page.getByRole("link", { name: /Dead people stay dead/ }),
 	).toBeVisible();
 	await page
-		.getByRole("link", { name: /Extraordinary claims/ })
+		.getByRole("link", { name: /Dead people stay dead/ })
 		.first()
 		.click();
 	await expect(page.locator("textarea").first()).toBeVisible();
@@ -620,7 +608,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	// Back to practice list, then unit, then home.
 	await page.getByRole("link", { name: "← All prompts" }).click();
 	await expect(
-		page.getByText(/Gentleness is not optional/),
+		page.getByRole("heading", { name: "Dead people stay dead" }),
 	).toBeVisible();
 	await page.goto("/apologetics");
 	await expect(page.getByText("completed").first()).toBeVisible();
@@ -1002,8 +990,8 @@ test("BSB inline data: every cited locator resolves, samples verbatim", () => {
 		"For since the creation of the world God’s invisible qualities, His eternal power and divine nature, have been clearly seen, being understood from His workmanship, so that men are without excuse.",
 	);
 	// A verse the BSB omits stays an explicit null inside its
-	// whole-chapter expansion, never substituted text.
-	expect(BSB_LOCATORS["Matthew 23"]).toContain("Matthew 23:14");
+	// expansion, never substituted text.
+	expect(BSB_LOCATORS["Matthew 23:13-15"]).toContain("Matthew 23:14");
 	expect(BSB_VERSES["Matthew 23:14"]).toBeNull();
 	// Provenance: public-domain dedication + terms + source hash.
 	expect(BSB_META.attribution).toContain("dedicated to the public domain");
@@ -1014,7 +1002,7 @@ test("BSB inline data: every cited locator resolves, samples verbatim", () => {
 test("BSB citation expands inline: text, attribution, cap, clipping", async ({
 	page,
 }) => {
-	// Short passage on the Resurrection unit: 1 Peter 3:15–16.
+	// Short passage on the Resurrection unit: 1 Corinthians 15:3-8.
 	await page.setViewportSize({ width: 390, height: 844 });
 	await page.goto(UNIT_PATH);
 	// Hydration signal: progress state loaded and re-rendered.
@@ -1023,7 +1011,7 @@ test("BSB citation expands inline: text, attribution, cap, clipping", async ({
 	).toBeVisible();
 	const toggle = page
 		.getByRole("button", {
-			name: "Show Berean Standard Bible text for 1 Peter 3:15–16",
+			name: "Show Berean Standard Bible text for 1 Corinthians 15:3-8",
 		})
 		.first();
 	await expect(toggle).toBeVisible();
@@ -1033,14 +1021,12 @@ test("BSB citation expands inline: text, attribution, cap, clipping", async ({
 	await expect(
 		page
 			.getByRole("button", {
-				name: "Hide Berean Standard Bible text for 1 Peter 3:15–16",
+				name: "Hide Berean Standard Bible text for 1 Corinthians 15:3-8",
 			})
 			.first(),
 	).toHaveAttribute("aria-expanded", "true");
 	const panel = page.locator(".apologetics-bsb-panel").first();
-	await expect(panel).toContainText(
-		"Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you.",
-	);
+	await expect(panel).toContainText("Christ died for our sins");
 	await expect(panel).toContainText("dedicated to the public domain");
 	await expect(
 		panel.getByRole("link", { name: "BSB terms" }),
@@ -1051,7 +1037,7 @@ test("BSB citation expands inline: text, attribution, cap, clipping", async ({
 	// Collapse hides the text again.
 	await page
 		.getByRole("button", {
-			name: "Hide Berean Standard Bible text for 1 Peter 3:15–16",
+			name: "Hide Berean Standard Bible text for 1 Corinthians 15:3-8",
 		})
 		.first()
 		.click();
@@ -1189,7 +1175,6 @@ test("readability gate: entries pass, known-bad mutations fail, start-here resol
 	// Study layer: every new-shape unit passes the plain-prose
 	// gate over bullets and derived assessment text.
 	for (const unit of APOLOGETICS_UNITS) {
-		if (!unit.sections.some((s) => s.id === "traditions")) continue;
 		expect(studyReadabilityErrors(unit), unit.id).toEqual([]);
 	}
 	// Known-bad study fixture proves the study gate can fail:

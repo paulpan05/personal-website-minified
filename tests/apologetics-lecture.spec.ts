@@ -195,6 +195,14 @@ test("no dangling constructions in any unit's lecture text", () => {
 			unit.title,
 			unit.question,
 			unit.summary,
+			unit.entry!.invitation,
+			unit.entry!.whyItMatters,
+			unit.entry!.friendSays,
+			unit.entry!.shortAnswer,
+			...unit.entry!.canSay,
+			...unit.entry!.shouldNotClaim,
+			unit.entry!.sixtySeconds,
+			unit.entry!.whereThisLands,
 			...unit.sections.flatMap((section) => [
 				section.title,
 				...section.bullets.flatMap((bullet) => [

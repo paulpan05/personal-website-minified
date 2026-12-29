@@ -27,16 +27,17 @@ with a narrated slide lecture per unit (below).
   first-month path (`START_HERE` in `platform.ts`, reading time
   derived from entry word count), conversation path (objection
   finder reframed by what a friend says), plain track intros and
-  unit invitations, glossary, summary-map link low on the page,
-  counts demoted to a footer line. No aggregate verdict in the
-  hero (test-enforced).
+  unit invitations, glossary, counts demoted to a footer line.
+  No aggregate assessment page exists (removed Dec 28, 2026;
+  test-enforced 404 + no home link).
 - **Unit** (`/apologetics/<unit>`): plain-English **entry layer**
   first (`src/lib/apologetics/entry/track-*.ts`, attached in
   `content.ts`): why it matters, what your friend might say, short
   answer, what you can say / not claim, 60-second version, where
   this lands in plain prose, glossary terms defined. Then optional
-  lecture, then **Go deeper** study layer: objection stated fairly
-  → biblical case → evidence → honest limits → how to say it, every
+  lecture, then **Go deeper** study layer: strongest objections
+  → what the Bible says → evidence and responses → where
+  traditions differ → honest limits → how to say it, every
   bullet with a plain claim label (broadly agreed / majority view /
   disputed / framing; stored ids settled/majority/contested/framing
   in `claim-status.ts`) and citations. Entry claims derive only
@@ -47,20 +48,19 @@ with a narrated slide lecture per unit (below).
   and verdict stamps. First flashcard/quiz item per unit is
   entry-derived (plain takeaway / what-not-to-claim); the rest of
   the deck/quiz is unchanged behind them.
-- **Summary map** (`/apologetics/overall-verdict`, URL kept;
-  human-first rebuild Dec 28, 2026): plain map — where the case is
-  strong / genuinely contested / where critics have the better of
-  it / what would change things (`summary-map.ts`) plus every
-  unit's where-this-lands. It replaces the Dec 28 blind-judge
-  aggregate AI verdict module: no headline direction or weight,
-  AI involvement and training-priors limitation disclosed on the
-  page. Retiring weight-stamped AI verdicts was the owner's
-  purpose decision (scores do not serve lay readers; one model's
-  priors are unmeasured), not an outcome decision — hard ground
-  stays hard on the map. The per-unit verdict bullets were
-  removed from the data entirely Dec 28, 2026 (owner cleanup;
-  gate `verdictDataErrors` in `readability.ts` keeps verdict
-  data from returning hidden).
+- **No aggregate page** (owner decision Dec 28, 2026): the
+  summary map and its `/apologetics/overall-verdict` route were
+  removed entirely in the generate-all-new rebuild; each topic
+  lands in its own plain prose. Per-unit verdict bullets were
+  removed from the data the same day (gate `verdictDataErrors`
+  in `readability.ts` keeps verdict data from returning hidden).
+- **Generate-all-new** (Dec 28, 2026): all 70 units regenerated
+  from scratch by blind writers (criteria-before-pool source
+  selection, tradition-neutral, steering-audited), replacing the
+  earlier content wholesale; assessment item ids reset. The
+  study layer has its own executable readability gate
+  (`studyReadabilityErrors`) over bullets and derived assessment
+  text, alongside the entry gate.
 - **Flashcards** (`/apologetics/<unit>/cards`), **quiz**
   (`/apologetics/<unit>/quiz`), **practice**
   (`/apologetics/<unit>/practice[/<promptId>]`): coverage-derived
