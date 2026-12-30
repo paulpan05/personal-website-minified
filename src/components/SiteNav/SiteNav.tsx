@@ -2,8 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { useCallback, useEffect, useMemo, useState } from 'react'
-import { NAV_ENTRIES } from '@/lib/study/sections'
+import { useCallback, useEffect, useState } from 'react'
 
 interface NavEntry {
   label: string
@@ -16,54 +15,24 @@ interface NavEntry {
 }
 
 // Display order mirrors the homepage top-to-bottom. Contact targets the
-// footer contact block, which lives on every page. Anchors are relative
-// so they stay on whichever main domain served the page; the Study link
-// are host-derived (study.panpaul.com / cooking.panpaul.com /
-// etch.panpaul.com / writing.panpaul.com / apologetics.panpaul.com
-// on panpaul.com, etc.).
-function navLinks(
-  studyHref: string,
-  cookingHref: string,
-  etchHref: string,
-  writingHref: string,
-  apologeticsHref: string,
-): NavEntry[] {
-  return [
-    { label: 'About', href: '/#about', hash: '#about' },
-    { label: 'Experience', href: '/#experience', hash: '#experience' },
-    { label: 'Projects', href: '/#projects', hash: '#projects' },
-    { label: 'Sites Hub', href: '/sites', isPage: true },
-    { label: 'Study', href: studyHref, isPage: true },
-    { label: 'Cooking', href: cookingHref, isPage: true },
-    { label: 'Etch', href: etchHref, isPage: true },
-    { label: 'Writing', href: writingHref, isPage: true },
-    { label: 'Apologetics', href: apologeticsHref, isPage: true },
-    { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
-  ]
-}
+// footer contact block, which lives on every page. Individual surfaces
+// (Study/Cooking/Etch/Writing/Apologetics) are deliberately NOT in the
+// main nav: Sites Hub is the single tab to them (owner, Dec 30, 2026);
+// they remain in the footer for returning visitors.
+const NAV_LINKS: NavEntry[] = [
+  { label: 'About', href: '/#about', hash: '#about' },
+  { label: 'Experience', href: '/#experience', hash: '#experience' },
+  { label: 'Projects', href: '/#projects', hash: '#projects' },
+  { label: 'Sites Hub', href: '/sites', isPage: true },
+  { label: 'Contact', href: '/#contact', hash: '#contact', pinned: true },
+]
 
 // Active-section band, as fractions of viewport height (below the sticky
 // bar, above the fold). The section covering most of this band wins.
 const BAND_TOP_FRACTION = 0.2
 const BAND_BOTTOM_FRACTION = 0.45
 
-export default function SiteNav({
-  studyHref,
-  cookingHref,
-  etchHref,
-  writingHref,
-  apologeticsHref,
-}: {
-  studyHref: string
-  cookingHref: string
-  etchHref: string
-  writingHref: string
-  apologeticsHref: string
-}) {
-  const NAV_LINKS = useMemo(
-    () => navLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref),
-    [studyHref, cookingHref, etchHref, writingHref, apologeticsHref],
-  )
+export default function SiteNav() {
   const pathname = usePathname()
   const [activeHash, setActiveHash] = useState('')
   const [menuOpen, setMenuOpen] = useState(false)
@@ -123,7 +92,7 @@ export default function SiteNav({
       // Hero: no section in the band and no hash — underline the wordmark.
       setActiveHash('')
     }
-  }, [NAV_LINKS])
+  }, [])
 
   useEffect(() => {
     if (pathname !== '/') {
@@ -148,48 +117,11 @@ export default function SiteNav({
   }
 
   const onHome = pathname === '/'
-  const studyActive =
-    NAV_ENTRIES.some(
-      (entry) =>
-        pathname === entry.route || pathname.startsWith(`${entry.route}/`),
-    ) ||
-    (typeof window !== 'undefined' &&
-      window.location.hostname.startsWith('study.'))
-  const cookingActive =
-    pathname === '/recipes' ||
-    pathname.startsWith('/recipes/') ||
-    (typeof window !== 'undefined' &&
-      window.location.hostname.startsWith('cooking.'))
-  const etchActive =
-    pathname === '/etch' ||
-    pathname === '/quiz' ||
-    (typeof window !== 'undefined' &&
-      window.location.hostname.startsWith('etch.'))
-  const writingActive =
-    pathname === '/writing' ||
-    pathname.startsWith('/writing/') ||
-    (typeof window !== 'undefined' &&
-      window.location.hostname.startsWith('writing.'))
-  const apologeticsActive =
-    pathname === '/apologetics' ||
-    pathname.startsWith('/apologetics/') ||
-    (typeof window !== 'undefined' &&
-      window.location.hostname.startsWith('apologetics.'))
   const homeActive = onHome && activeHash === ''
 
   const renderLink = (link: NavEntry) => {
     const active = link.isPage
-      ? link.label === 'Cooking'
-        ? cookingActive
-        : link.label === 'Etch'
-          ? etchActive
-          : link.label === 'Writing'
-            ? writingActive
-            : link.label === 'Apologetics'
-              ? apologeticsActive
-              : link.label === 'Study'
-              ? studyActive
-              : pathname === '/sites'
+      ? pathname === '/sites'
       : onHome && activeHash === link.hash
     return (
       <Link

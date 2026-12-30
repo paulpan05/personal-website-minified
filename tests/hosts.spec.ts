@@ -1013,3 +1013,55 @@ test("sites hub lists public surfaces domain-paired, hides Travel, subdomain bac
 		expect(res.status(), host).toBe(404);
 	}
 });
+
+test("main nav has Sites Hub only, no individual surfaces; footer keeps them", async ({
+	request,
+}) => {
+	const surfaces = ["study", "cooking", "etch", "writing", "apologetics"];
+	const labels = ["Study", "Cooking", "Etch", "Writing", "Apologetics"];
+	function navFailures(html: string, domain: string): string[] {
+		const failures: string[] = [];
+		const nav = html.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0];
+		if (!nav) return ["main nav missing"];
+		if (!nav.includes('href="/sites"') || !nav.includes("Sites Hub"))
+			failures.push("Sites Hub tab missing from main nav");
+		for (const surface of surfaces) {
+			if (nav.includes(`href="https://${surface}.${domain}"`))
+				failures.push(`individual surface ${surface} in main nav`);
+		}
+		for (const label of labels) {
+			if (new RegExp(`>${label}<`).test(nav))
+				failures.push(`individual surface label ${label} in main nav`);
+		}
+		return failures;
+	}
+	for (const domain of ["paulpan.net", "panpaul.com"]) {
+		for (const path of ["/", "/sites"]) {
+			const res = await request.get(`${ORIGIN}${path}`, {
+				headers: { host: domain },
+			});
+			expect(res.status(), `${domain}${path}`).toBe(200);
+			const html = await res.text();
+			expect(navFailures(html, domain), `${domain}${path}`).toEqual([]);
+			// Footer keeps individual links for returning visitors.
+			const footer =
+				html.match(/<footer class="site-footer"[\s\S]*?<\/footer>/)?.[0] ??
+				"";
+			for (const surface of surfaces) {
+				expect(footer, `${domain}${path} footer ${surface}`).toContain(
+					`href="https://${surface}.${domain}"`,
+				);
+			}
+			// Known-bad mutation: re-adding a Study link to the main nav
+			// must fail this gate.
+			const mutated = html.replace(
+				'<nav class="site-nav"',
+				`<nav class="site-nav"><a href="https://study.${domain}">Study</a><span data-mutation="`,
+			);
+			expect(
+				navFailures(mutated, domain).length,
+				`${domain}${path} mutation`,
+			).toBeGreaterThan(0);
+		}
+	}
+});
