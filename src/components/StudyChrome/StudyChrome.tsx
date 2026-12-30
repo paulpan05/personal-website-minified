@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import SiteNav from '@/components/SiteNav/SiteNav'
 import SiteFooter from '@/components/SiteFooter/SiteFooter'
+import { WRITING_PIECES } from '@/lib/writing/series'
 import type { MainSite, ParentSite } from '@/lib/study/hosts'
 import {
   NAV_ENTRIES,
@@ -530,6 +531,39 @@ function WritingNav({
         >
           Series
         </Link>
+        {/* Piece links make the phone Menu useful (it previously
+            revealed only the Series link the wordmark already
+            provides). Hidden on desktop, where the index lists
+            every piece; shown as 44px rows in the open menu. */}
+        {WRITING_PIECES.filter((piece) => piece.status === 'draft').map(
+          (piece) => {
+            const href =
+              homeHref === '/' ? `/${piece.slug}` : `${homeHref}/${piece.slug}`
+            const active = pathname === href
+            return (
+              <Link
+                key={piece.slug}
+                href={href}
+                aria-current={active ? 'page' : undefined}
+                className={[
+                  active ? 'active' : '',
+                  'collapsible',
+                  'writing-nav-piece',
+                ]
+                  .join(' ')
+                  .trim()}
+              >
+                {piece.title}
+              </Link>
+            )
+          },
+        )}
+        <Link
+          href={homeHref === '/' ? '/privacy' : `${homeHref}/privacy`}
+          className="collapsible"
+        >
+          Privacy
+        </Link>
         {/* No sign-in/account link: Writing has no auth surface. */}
         <a className="study-external" href={parentSite.href}>
           {parentSite.label} <span aria-hidden="true">↗</span>
@@ -562,8 +596,9 @@ function WritingFooter({
       </Link>
       <nav className="site-links" aria-label="Writing footer">
         <Link href={homeHref}>Series</Link>
-        {/* No Privacy link: /privacy is an auth-surface route and
-            404s on writing hosts. */}
+        <Link href={homeHref === '/' ? '/privacy' : `${homeHref}/privacy`}>
+          Privacy
+        </Link>
         <a href={parentSite.href}>
           {parentSite.label} <span aria-hidden="true">↗</span>
         </a>

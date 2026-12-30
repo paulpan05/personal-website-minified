@@ -18,7 +18,7 @@ import {
 } from '@/components/Travel/TravelApp'
 import { getIdentity } from '@/lib/travel/auth'
 import { loadPortalData } from '@/lib/travel/data-server'
-import { SERIES_DEK, SERIES_TITLE } from '@/lib/writing/series'
+import { writingIndexMetadata } from '@/lib/writing/metadata'
 import { listRecipeSummaries } from '@/lib/cooking/recipes-server'
 import {
   isApologeticsHost,
@@ -58,11 +58,7 @@ export async function generateMetadata(): Promise<Metadata> {
     }
   }
   if (isWritingHost(host)) {
-    return {
-      title: `Writing · ${SERIES_TITLE}`,
-      description: SERIES_DEK,
-      robots: { index: false, follow: false },
-    }
+    return writingIndexMetadata(host)
   }
   if (isApologeticsHost(host)) {
     return {

@@ -2,15 +2,14 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { WritingIndex } from '@/components/Writing/WritingApp'
-import { SERIES_DEK, SERIES_TITLE } from '@/lib/writing/series'
+import { writingIndexMetadata } from '@/lib/writing/metadata'
 import { isDevServingHost } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
-export const metadata: Metadata = {
-  title: `Writing · ${SERIES_TITLE}`,
-  description: SERIES_DEK,
-  robots: { index: false, follow: false },
+export async function generateMetadata(): Promise<Metadata> {
+  const host = (await headers()).get('host') ?? ''
+  return writingIndexMetadata(host)
 }
 
 /**

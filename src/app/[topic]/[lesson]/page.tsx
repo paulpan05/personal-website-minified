@@ -5,7 +5,8 @@ import { EtchLesson } from '@/components/Etch/EtchApp'
 import { findLesson } from '@/lib/big-ideas/tracks'
 import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
-import { etchHomeHref } from '@/lib/study/hosts'
+import { etchHomeHref, isEtchServingHost } from '@/lib/study/hosts'
+import { surfaceNotFoundMetadata } from '@/components/NotFound/SurfaceNotFound'
 
 export const dynamic = 'force-dynamic'
 
@@ -21,6 +22,8 @@ export async function generateMetadata({
   params: Promise<{ topic: string; lesson: string }>
 }): Promise<Metadata> {
   const { topic, lesson: lessonId } = await params
+  const host = (await headers()).get('host') ?? ''
+  if (!isEtchServingHost(host)) return surfaceNotFoundMetadata(host)
   const lesson = findLesson(topic, lessonId)
   const title = lesson ? `${lesson.title} · Etch` : 'Etch'
   return {

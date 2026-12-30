@@ -50,7 +50,7 @@ const PERSONAL_METADATA: Metadata = {
     ],
     apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
-  manifest: '/manifest.json',
+  manifest: '/manifest.webmanifest',
   alternates: {
     // Single canonical domain (SITE_URL = paulpan.net) on both main hosts:
     // identical content, so panpaul.com consolidates SEO signals there
@@ -101,7 +101,9 @@ export async function generateMetadata(): Promise<Metadata> {
       alternates: { canonical: `https://${bare}/` },
       title: `Writing · ${SERIES_TITLE}`,
       description: SERIES_DEK,
-      robots: { index: false, follow: false },
+      // No robots at layout level for Writing: every Writing page
+      // sets its own, and a layout robots tag duplicates the
+      // noindex Next injects on 404s.
       openGraph: {
         title: `Writing · ${SERIES_TITLE}`,
         description: SERIES_DEK,

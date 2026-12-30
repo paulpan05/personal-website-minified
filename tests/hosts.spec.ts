@@ -530,9 +530,9 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 		// Article links are root-relative slugs on writing hosts.
 		expect(homeHtml, host).toContain(`href="/${ANCHOR_SLUG}"`);
 		expect(homeHtml, host).not.toContain(`href="/writing/${ANCHOR_SLUG}"`);
-		// No sign-in surface anywhere in the chrome.
+		// No sign-in surface anywhere in the chrome; privacy exists.
 		expect(homeHtml, host).not.toContain('href="/sign-in"');
-		expect(homeHtml, host).not.toContain('href="/privacy"');
+		expect(homeHtml, host).toContain('href="/privacy"');
 
 		const article = await request.get(`${ORIGIN}/${ANCHOR_SLUG}`, {
 			headers: { host },
@@ -543,6 +543,59 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 		expect(articleHtml, host).toContain("Draft — owner rewrite pending");
 		expect(articleHtml, host).toContain('href="/"');
 		expect(articleHtml, host).not.toContain('href="/writing"');
+		// Per-article share metadata: canonical self per host at the
+		// article path (never the series home), og:title per piece.
+		expect(articleHtml, host).toContain(
+			`rel="canonical" href="https://${host}/${ANCHOR_SLUG}"`,
+		);
+		expect(articleHtml, host).toContain(
+			'property="og:title" content="Commissioning, Gates, and Postmortems · Writing"',
+		);
+		expect(articleHtml.split('name="robots"').length - 1, host).toBe(1);
+
+		// Writing privacy page serves on writing hosts (no account,
+		// Cloudflare edge processing disclosed); manifest names the
+		// surface; unknown slugs get the Writing 404 with
+		// suggestions and no canonical-to-home.
+		const privacy = await request.get(`${ORIGIN}/privacy`, {
+			headers: { host },
+		});
+		expect(privacy.status(), host).toBe(200);
+		const privacyHtml = await privacy.text();
+		expect(privacyHtml, host).toContain("bot-detection script");
+		expect(privacyHtml, host).toContain(
+			`rel="canonical" href="https://${host}/privacy"`,
+		);
+		const manifest = await request.get(`${ORIGIN}/manifest.webmanifest`, {
+			headers: { host },
+		});
+		expect(manifest.status(), host).toBe(200);
+		expect(await manifest.text(), host).toContain('"short_name":"Writing"');
+		const missing = await request.get(`${ORIGIN}/no-such-piece`, {
+			headers: { host },
+			maxRedirects: 0,
+		});
+		expect(missing.status(), host).toBe(404);
+		const missingHtml = await missing.text();
+		expect(missingHtml, host).toContain("Page not found");
+		// Next streams not-found bodies as flight data (rendered
+		// suggestions are asserted in the browser in
+		// writing.spec.ts); the payload carries the piece links.
+		expect(missingHtml, host).toContain(ANCHOR_SLUG);
+		expect(missingHtml, host).toContain("Pieces in this series");
+		expect(missingHtml, host).not.toContain('rel="canonical"');
+		expect(missingHtml.split('name="robots"').length - 1, host).toBe(1);
+		// App-level robots is identical in shape on both hosts
+		// (the panpaul.com Cloudflare-managed block is dashboard
+		// level, outside app code).
+		const robots = await request.get(`${ORIGIN}/robots.txt`, {
+			headers: { host },
+		});
+		const robotsBody = await robots.text();
+		expect(robotsBody, host).toContain("Allow: /");
+		expect(robotsBody, host).toContain(
+			`Sitemap: https://${parent}/sitemap.xml`,
+		);
 
 		// Study/cooking/etch/auth/preview routes and unpublished
 		// pieces all 404 on writing hosts.
@@ -563,7 +616,6 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 			"/sign-in",
 			"/sign-up",
 			"/account",
-			"/privacy",
 			"/api/recipes",
 			"/api/state?section=dsa",
 			"/api/auth/get-session",
