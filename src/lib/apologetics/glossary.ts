@@ -10,6 +10,14 @@ export interface GlossaryTerm {
   term: string
   /** Other surface forms that count as this term. */
   aliases?: string[]
+  /**
+   * Polysemous ordinary words whose definition is one technical
+   * sense (person, nature, sound, defense, witness, judgment…):
+   * only display the definition on these units, where the entry
+   * actually uses that sense. Elsewhere the word is ordinary
+   * English and the technical definition would mislead.
+   */
+  units?: string[]
   definition: string
 }
 
@@ -212,6 +220,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "defense",
+    units: ["logical-vs-evidential-evil", "free-will-soul-making-skeptical-theism", "natural-evil-animal-suffering-hell"],
     definition: "A possible reason God might permit evil, not a claimed actual reason.",
   },
   {
@@ -353,6 +362,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   {
     term: "grounding",
     aliases: ["ground"],
+    units: ["cosmological-arguments", "moral-argument-euthyphro", "consciousness-and-reason", "secular-naturalism-worldview", "morality-meaning-without-god"],
     definition: "What makes something real or true at the deepest level.",
   },
   {
@@ -455,7 +465,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "Joy",
-    aliases: ["longing"],
+    units: ["desire-beauty-meaning-cumulative"],
     definition: "Lewis's name for piercing longing no earthly good satisfies.",
   },
   {
@@ -465,6 +475,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "judgment",
+    units: ["natural-evil-animal-suffering-hell", "hinduism-karma-moksha", "hell-judgment-loving-god"],
     definition: "God's final naming and answering of evil and good.",
   },
   {
@@ -599,6 +610,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "nature",
+    units: ["trinity-incarnation-coherence", "moral-argument-euthyphro", "divine-attributes-under-pressure"],
     definition: "A what, the kind of being something is, divine or human.",
   },
   {
@@ -691,6 +703,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "person",
+    units: ["trinity-incarnation-coherence", "latter-day-saints-jehovahs-witnesses"],
     definition: "A who, a centre of awareness and relation, in this doctrine.",
   },
   {
@@ -871,6 +884,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   {
     term: "simplicity",
     aliases: ["divine simplicity"],
+    units: ["divine-attributes-under-pressure"],
     definition: "God has no parts and is identical with his attributes.",
   },
   {
@@ -888,6 +902,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "sound",
+    units: ["foundations-logic"],
     definition: "Valid, with premises that are actually true.",
   },
   {
@@ -980,6 +995,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "witness",
+    units: ["scripture-ot-textual-history", "scripture-manuscripts-textual-criticism"],
     definition: "An ancient copy or translation used as evidence.",
   },
   {

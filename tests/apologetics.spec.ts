@@ -32,6 +32,19 @@ import {
 } from "../src/lib/apologetics/readability";
 import { START_HERE } from "../src/lib/apologetics/platform";
 import {
+	chapterTimestampErrors,
+	connectionStanceErrors,
+	entryOverclaimErrors,
+	glossarySenseErrors,
+	objectionAcceptNoErrors,
+	quizDoubleNegativeErrors,
+	readyToSayRepetitionErrors,
+} from "../src/lib/apologetics/audit-gates";
+import {
+	APOLOGETICS_LECTURE_MANIFEST,
+	formatLectureTimestamp,
+} from "../src/lib/apologetics/lecture";
+import {
 	buildCardQueue,
 	dueCardCounts,
 	gradeCardSm2,
@@ -691,6 +704,7 @@ test("argument map edges: derived from connections, empty without", () => {
 			expect(edge).toEqual({
 				from: c.from,
 				to: c.to,
+				stance: c.stance,
 				relation: c.relation,
 				alternative: c.alternative,
 				status: c.status,
@@ -736,6 +750,115 @@ test("repeated labels: no label+value duplication, gate fails on known-bad", () 
 	expect(repeatedLabelErrors([badBullet]).length).toBeGreaterThan(0);
 	const badDup = { ...UNIT, question: "Is the the claim true?" };
 	expect(repeatedLabelErrors([badDup]).length).toBeGreaterThan(0);
+});
+
+test("external audit gates: fixed classes stay fixed, known-bad fails", async () => {
+	// Dec 29 2026 external no-context audit findings, each gated.
+	expect(connectionStanceErrors(APOLOGETICS_UNITS)).toEqual([]);
+	expect(quizDoubleNegativeErrors(APOLOGETICS_UNITS)).toEqual([]);
+	expect(chapterTimestampErrors(APOLOGETICS_LECTURE_MANIFEST)).toEqual([]);
+	expect(readyToSayRepetitionErrors(APOLOGETICS_UNITS)).toEqual([]);
+	expect(entryOverclaimErrors(APOLOGETICS_UNITS)).toEqual([]);
+	expect(glossarySenseErrors(APOLOGETICS_UNITS)).toEqual([]);
+	expect(objectionAcceptNoErrors(APOLOGETICS_UNITS)).toEqual([]);
+	// Challenged inferences exist and render labelled.
+	const challenged = APOLOGETICS_UNITS.flatMap((u) =>
+		(u.connections ?? []).filter((c) => c.stance === "challenged"),
+	);
+	expect(challenged.length).toBeGreaterThan(0);
+	// Timestamp formatter never renders :60.
+	expect(formatLectureTimestamp(59.6)).toBe("1:00");
+	expect(formatLectureTimestamp(659.8)).toBe("11:00");
+	expect(formatLectureTimestamp(0)).toBe("0:00");
+	// Known-bad fixtures prove each gate can fail.
+	const badConn = {
+		...UNIT,
+		connections: [
+			{
+				from: "Selection explains adaptation",
+				to: "God does not exist",
+				relation: "The move needs an added claim.",
+				alternative: "Another account exists.",
+				status: "majority" as const,
+				claimIds: [],
+			},
+		],
+	};
+	expect(connectionStanceErrors([badConn]).length).toBeGreaterThan(0);
+	const badQuiz = {
+		...UNIT,
+		entry: {
+			...UNIT.entry!,
+			shouldNotClaim: ["Do not say everything happens for a reason."],
+		},
+		quiz: [
+			{
+				...UNIT.quiz[0],
+				question: "Which of these should you avoid claiming?",
+				options: ["A claim.", "Do not say everything happens for a reason."],
+				correct: 1,
+			},
+		],
+	};
+	expect(quizDoubleNegativeErrors([badQuiz]).length).toBeGreaterThanOrEqual(2);
+	expect(
+		chapterTimestampErrors([
+			{
+				unitId: "fixture",
+				durationSec: 60,
+				bytes: 1,
+				slides: 1,
+				words: 1,
+				chapters: [{ title: "Past end", startSec: 61 }],
+			},
+		]).length,
+	).toBeGreaterThan(0);
+	const badRep = {
+		...UNIT,
+		entry: {
+			...UNIT.entry!,
+			sixtySeconds:
+				"Worth discussing with the texts open, with the texts open between us.",
+		},
+	};
+	expect(readyToSayRepetitionErrors([badRep]).length).toBeGreaterThan(0);
+	const badOver = {
+		...UNIT,
+		entry: {
+			...UNIT.entry!,
+			sixtySeconds: "That floor rules out fraud and late legend.",
+		},
+	};
+	expect(entryOverclaimErrors([badOver]).length).toBeGreaterThan(0);
+	// Wrong-sense glossary display: technical definition must not
+	// show where the word is ordinary English.
+	const { glossaryTermsUsed, entryText } = await import(
+		"../src/lib/apologetics/readability"
+	);
+	const ordinary = {
+		...UNIT.entry!,
+		shortAnswer:
+			"The word comes from a Greek word for a defense speech, and misstating it harms witness.",
+	};
+	expect(
+		glossaryTermsUsed(entryText(ordinary), "foundations-what-apologetics-is"),
+	).not.toContain("defense");
+	expect(
+		glossaryTermsUsed(entryText(ordinary), "foundations-what-apologetics-is"),
+	).not.toContain("witness");
+	const badObjection = {
+		...UNIT,
+		objections: [
+			{
+				says: "Not at work.",
+				setting: "workplace" as const,
+				response:
+					"If I raise it again after you decline, please tell me and I will stop.",
+				sectionId: UNIT.sections[0].id,
+			},
+		],
+	};
+	expect(objectionAcceptNoErrors([badObjection]).length).toBeGreaterThan(0);
 });
 
 test("SRS: SM-2 progression preserved, cross-unit queue + daily cap", () => {

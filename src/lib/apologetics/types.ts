@@ -122,6 +122,13 @@ export interface ApologeticsReadingSource extends SourceLink {
 export interface ClaimConnection extends CitationFields {
   from: string
   to: string
+  /**
+   * 'challenged' = the lesson argues this move does not follow
+   * as stated (needs an added claim / exceeds its evidence).
+   * Rendered labelled as a challenged move, never as a plain
+   * conclusion arrow. Absent = supported/contested inference.
+   */
+  stance?: 'challenged'
   relation: string
   /** Alternative explanation (shared source, coincidence, etc.). */
   alternative: string

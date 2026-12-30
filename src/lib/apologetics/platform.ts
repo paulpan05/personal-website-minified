@@ -149,6 +149,7 @@ export function filterObjections(
 export interface ArgumentMapEdge {
   from: string
   to: string
+  stance?: 'challenged'
   relation: string
   alternative: string
   status: ClaimStatus
@@ -166,6 +167,7 @@ export function argumentMapEdges(
   return (unit.connections ?? []).map((c) => ({
     from: c.from,
     to: c.to,
+    stance: c.stance,
     relation: c.relation,
     alternative: c.alternative,
     status: c.status,

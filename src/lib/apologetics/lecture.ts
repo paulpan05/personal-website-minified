@@ -21,6 +21,14 @@
  * same reading, and a second copy only cost storage.
  */
 
+/** Chapter timestamp m:ss; rounds total seconds first so :60 never renders. */
+export function formatLectureTimestamp(sec: number): string {
+  const total = Math.max(0, Math.round(sec))
+  const m = Math.floor(total / 60)
+  const s = total % 60
+  return `${m}:${String(s).padStart(2, '0')}`
+}
+
 export interface ApologeticsLectureEntry {
   unitId: string
   /** Measured mp4 duration, seconds. */
@@ -475,26 +483,26 @@ export const APOLOGETICS_LECTURE_MANIFEST: ApologeticsLectureEntry[] = [
   },
   {
     unitId: 'minimal-facts-burial-appearances-audited',
-    durationSec: 781,
-    bytes: 17881471,
+    durationSec: 779,
+    bytes: 17847278,
     slides: 15,
-    words: 1711,
+    words: 1714,
     chapters: [
       { title: "Title and question", startSec: 0.0 },
       { title: "What your friend might say", startSec: 23.2 },
       { title: "The short answer", startSec: 53.7 },
-      { title: "Where this lands", startSec: 140.3 },
-      { title: "The strongest objections: Consensus by selection", startSec: 195.2 },
-      { title: "What the Bible says: Paul lists appearances early", startSec: 271.2 },
-      { title: "Evidence and responses: The solid part of the floor", startSec: 325.6 },
-      { title: "Evidence and responses: Empty tomb: many, not nearly all", startSec: 383.2 },
-      { title: "Where traditions differ: Traditions use the argument differently", startSec: 464.1 },
-      { title: "Honest limits + How to say it to a person: Percentages need their sample", startSec: 519.0 },
-      { title: "Connections and alternatives (1/1)", startSec: 604.9 },
-      { title: "Objection: Scholars do not all grant your facts.", startSec: 659.6 },
-      { title: "Objection: Joseph of Arimathea was invented for the plot.", startSec: 681.6 },
-      { title: "Objection: Grief visions explain everything.", startSec: 703.0 },
-      { title: "Sources and reading", startSec: 725.7 },
+      { title: "Where this lands", startSec: 138.3 },
+      { title: "The strongest objections: Consensus by selection", startSec: 193.2 },
+      { title: "What the Bible says: Paul lists appearances early", startSec: 269.2 },
+      { title: "Evidence and responses: The solid part of the floor", startSec: 323.6 },
+      { title: "Evidence and responses: Empty tomb: many, not nearly all", startSec: 381.2 },
+      { title: "Where traditions differ: Traditions use the argument differently", startSec: 462.1 },
+      { title: "Honest limits + How to say it to a person: Percentages need their sample", startSec: 517.0 },
+      { title: "Connections and alternatives (1/1)", startSec: 602.9 },
+      { title: "Objection: Scholars do not all grant your facts.", startSec: 657.6 },
+      { title: "Objection: Joseph of Arimathea was invented for the plot.", startSec: 679.6 },
+      { title: "Objection: Grief visions explain everything.", startSec: 701.0 },
+      { title: "Sources and reading", startSec: 723.7 },
     ],
   },
   {
@@ -1622,28 +1630,28 @@ export const APOLOGETICS_LECTURE_MANIFEST: ApologeticsLectureEntry[] = [
   },
   {
     unitId: 'three-sentence-two-minute-responses',
-    durationSec: 814,
-    bytes: 18493789,
+    durationSec: 819,
+    bytes: 18603862,
     slides: 17,
     words: 1824,
     chapters: [
       { title: "Title and question", startSec: 0.0 },
       { title: "What your friend might say", startSec: 27.1 },
       { title: "The short answer", startSec: 72.9 },
-      { title: "Where this lands", startSec: 144.1 },
-      { title: "The strongest objections: Slogan or lecture", startSec: 192.4 },
-      { title: "What the Bible says: A word in season", startSec: 273.8 },
-      { title: "Evidence and responses: Answer, reason, limit", startSec: 330.7 },
-      { title: "Evidence and responses: One reason, well chosen", startSec: 388.8 },
-      { title: "Evidence and responses: Feedback should point forward", startSec: 450.0 },
-      { title: "Where traditions differ: Different centres, same clarity", startSec: 504.4 },
-      { title: "Honest limits: Memory is not mastery", startSec: 564.7 },
-      { title: "How to say it to a person: Build three sentences", startSec: 621.8 },
-      { title: "Connections and alternatives (1/1)", startSec: 674.9 },
-      { title: "Objection: Give me proof in one sentence.", startSec: 711.7 },
-      { title: "Objection: Short answers are just marketing.", startSec: 730.3 },
-      { title: "Objection: You used a Greek word, so you are dodging.", startSec: 749.5 },
-      { title: "Sources and reading", startSec: 768.7 },
+      { title: "Where this lands", startSec: 148.9 },
+      { title: "The strongest objections: Slogan or lecture", startSec: 197.3 },
+      { title: "What the Bible says: A word in season", startSec: 278.6 },
+      { title: "Evidence and responses: Answer, reason, limit", startSec: 335.6 },
+      { title: "Evidence and responses: One reason, well chosen", startSec: 393.7 },
+      { title: "Evidence and responses: Feedback should point forward", startSec: 454.9 },
+      { title: "Where traditions differ: Different centres, same clarity", startSec: 509.2 },
+      { title: "Honest limits: Memory is not mastery", startSec: 569.5 },
+      { title: "How to say it to a person: Build three sentences", startSec: 626.6 },
+      { title: "Connections and alternatives (1/1)", startSec: 679.8 },
+      { title: "Objection: Give me proof in one sentence.", startSec: 716.6 },
+      { title: "Objection: Short answers are just marketing.", startSec: 735.2 },
+      { title: "Objection: You used a Greek word, so you are dodging.", startSec: 754.3 },
+      { title: "Sources and reading", startSec: 773.5 },
     ],
   },
   {
