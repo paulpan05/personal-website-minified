@@ -2,8 +2,9 @@
 // Both are served natively at the root of their subdomains by the
 // same Worker; main hosts 404 their paths via the host guards
 // (src/lib/study/host-guard.ts), and each app's hosts 404 the other
-// app's paths. Both subdomains of an app serve it identically; the
-// paulpan.net one is canonical. This module is the single source of
+// app's paths. Both subdomains of an app serve it identically and
+// both are production (self-canonical per serving host). This module
+// is the single source of
 // truth for main/parent domain pairing: *.panpaul.com pairs with
 // panpaul.com, *.paulpan.net with paulpan.net.
 export const STUDY_HOSTS = ["study.paulpan.net", "study.panpaul.com"] as const;

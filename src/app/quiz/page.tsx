@@ -11,6 +11,17 @@ export const metadata: Metadata = {
   title: 'Daily quiz · Etch',
   description: 'A few questions from Etch lessons you have completed.',
   robots: { index: false, follow: false },
+  alternates: { canonical: '/quiz' },
+  openGraph: {
+    title: 'Daily quiz · Etch',
+    description: 'A few questions from Etch lessons you have completed.',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Daily quiz · Etch',
+    description: 'A few questions from Etch lessons you have completed.',
+  },
 }
 
 /** Etch daily quiz. Etch hosts only — 404 elsewhere. */

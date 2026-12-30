@@ -21,6 +21,7 @@ import {
 	lessonPath,
 } from "../src/lib/big-ideas/tracks";
 import {
+	quizCueErrors,
 	validateDiagram,
 	validateLesson,
 	validateTracks,
@@ -267,4 +268,43 @@ test("diagram validator fails on known-bad mutations (break-the-fix)", () => {
 	const dupTracks = structuredClone(BIG_IDEAS_TRACKS);
 	dupTracks[0].lessons.push(structuredClone(dupTracks[0].lessons[0]));
 	expect(validateTracks(dupTracks).length).toBeGreaterThan(0);
+});
+
+test("quiz answer cues stay near chance across all lessons", () => {
+	// Aggregate over the whole pool: position distribution within
+	// 3- and 4-option subsets, correct-is-longest rate, length
+	// ratio, and absolute-word gap (audit F2, Dec 30 2026).
+	const items = BIG_IDEAS_LESSONS.flatMap((lesson) => lesson.quiz);
+	expect(items.length).toBeGreaterThan(0);
+	expect(quizCueErrors(items)).toEqual([]);
+});
+
+test("quiz cue gate fails on the pre-fix pattern (break-the-fix)", () => {
+	// Synthetic pool with the audited skew: correct always second,
+	// always the single longest option, absolutes only in wrongs.
+	const skewed = Array.from({ length: 40 }, (_, i) => ({
+		options: [
+			"Never this one",
+			`The correct and considerably more detailed answer ${i}`,
+			"Always that one",
+			"Only the other",
+		],
+		correct: 1,
+	}));
+	const errors = quizCueErrors(skewed);
+	expect(errors.length).toBeGreaterThan(0);
+	expect(errors.some((e) => e.includes("single longest"))).toBe(true);
+	expect(errors.some((e) => e.includes("position"))).toBe(true);
+	// A balanced pool of the same size passes, so the gate is not
+	// simply always-failing: positions rotate, lengths match.
+	const balanced = Array.from({ length: 40 }, (_, i) => ({
+		options: ["Option alpha here", "Option bravo here", "Option charlie ok", "Option delta here"],
+		correct: i % 4,
+	}));
+	expect(quizCueErrors(balanced)).toEqual([]);
+	// Synthesis prefix doubling is caught at lesson level.
+	const lesson = structuredClone(COMPOUNDING_LESSON);
+	const target = [...lesson.cards, ...lesson.quiz].find((x) => x.synthesis)!;
+	target.synthesis!.justification = `Synthesis: ${target.synthesis!.justification}`;
+	expect(validateLesson(lesson).some((e) => e.includes("Synthesis:"))).toBe(true);
 });

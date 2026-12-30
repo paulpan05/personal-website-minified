@@ -197,3 +197,19 @@ export function formatCitationReport(report: CitationReport): string {
   }
   return lines.join('\n')
 }
+
+/**
+ * Rendered synthesis justification with any leading "Synthesis:"
+ * label(s) stripped. The citation line adds its own "Synthesis: "
+ * prefix; some data justifications also carry the label, which
+ * rendered as "Synthesis: Synthesis: …" (Etch audit F5, 90 items).
+ * Stripping here is defensive: data may or may not carry the label,
+ * the rendered line never doubles it.
+ */
+export function synthesisJustificationText(justification: string): string {
+  let text = justification.trim()
+  while (/^synthesis\s*:\s*/i.test(text)) {
+    text = text.replace(/^synthesis\s*:\s*/i, '').trim()
+  }
+  return text
+}
