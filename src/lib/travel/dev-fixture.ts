@@ -1,6 +1,7 @@
 import type { DestinationDetail, PortalData } from './data'
 import { DESTINATIONS, seedPrepItems } from './destinations'
 import { SOURCE_PACKS, sourcePackById } from './source-packs'
+import { PLACES } from './content'
 
 /**
  * Localhost dev fixture: the destination registry itself (generic
@@ -17,7 +18,7 @@ export function devPortalData(): PortalData {
         prepDone: prep.filter((p) => p.done).length,
         prepTotal: prep.length,
         knowledgeCount: 0,
-        placeCount: 0,
+        placeCount: PLACES.filter((pl) => pl.destinationId === destination.id).length,
       }
     }),
     knowledge: [
@@ -45,7 +46,7 @@ export function devDestinationDetail(id: string): DestinationDetail | null {
   return {
     destination,
     pack,
-    places: [],
+    places: PLACES.filter((pl) => pl.destinationId === id),
     prep: seedPrepItems(destination, pack),
     knowledge: devPortalData().knowledge.filter(
       (k) => k.destinationId === id,

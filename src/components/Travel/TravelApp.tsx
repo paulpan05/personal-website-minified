@@ -127,6 +127,23 @@ export function TravelHome({
         </ul>
       </section>
 
+      <section aria-labelledby="travel-prep-standard">
+        <h2 id="travel-prep-standard">Prep standard</h2>
+        <p>
+          Every destination is researched to one standard: entry/visa
+          basics (generic, passport-dependent), best season, money and
+          payment, connectivity, getting around, stay areas, safety,
+          budget tier, local phrases, places, and the local source
+          ecosystem in its country pack — each entry dated with
+          provenance. Status reads prepped when that standard is met;
+          flagged destinations (access or safety restrictions define
+          the prep) stay researching and are framed honestly, never
+          recommended. Time-sensitive items remain explicit recheck
+          todos; unverified source URLs are marked unverified, never
+          guessed.
+        </p>
+      </section>
+
       <section aria-labelledby="travel-research-workflow">
         <h2 id="travel-research-workflow">Research workflow</h2>
         <p>
