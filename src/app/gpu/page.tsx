@@ -1,16 +1,24 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
+import { SectionFallback } from '@/components/Study/SectionFallback'
 import GpuSection from '@/components/Study/GpuSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { sectionPageTitle } from '@/lib/study/learner-text'
 
 export const dynamic = 'force-dynamic'
 
-export const metadata: Metadata = {
-  title: `GPU Systems Study — Study Hub`,
-  description:
-    'Vendor-neutral GPU concepts study plan from vetted sources (PMPP, Roofline and FlashAttention papers, Narayanan et al.). Platform APIs: GPU Platforms tracks.',
-  robots: { index: false, follow: false },
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>
+}): Promise<Metadata> {
+  return {
+    title: sectionPageTitle('GPU Systems', await searchParams),
+    description: 'Vendor-neutral GPU concepts study plan. Platform APIs are in the separate GPU Platforms section.',
+    robots: { index: false, follow: false },
+    alternates: { canonical: '/gpu' },
+  }
 }
 
 export default async function GpuStudyPage() {
@@ -18,21 +26,10 @@ export default async function GpuStudyPage() {
   return (
     <StudyGate
       backHref="/"
-      title="GPU Systems Study"
-      intro={
-        <p>
-          Vendor-neutral GPU concepts from vetted sources — PMPP, the
-          Roofline and FlashAttention papers, and Narayanan et al.
-          Normal and Accelerated plans, flashcards, quiz, judged
-          CPU-surrogate exercises, and rubric-judged design practice.
-          CUDA, Metal, WebGPU, HIP, Vulkan,
-          Direct3D, Triton, and SYCL surfaces
-          live in the
-          separate GPU Platforms tracks.
-        </p>
-      }
+      title="GPU Systems"
+      intro={<p>Vendor-neutral GPU concepts from named sources — Programming Massively Parallel Processors (PMPP), the Roofline and FlashAttention papers, and Narayanan et al. Normal and Accelerated plans, lecture videos in Short and Deep-dive tiers, flashcards, quiz, automatically judged exercises that simulate GPU arithmetic on a CPU (the judge has no GPU), and design practice you judge yourself against a scoring rubric. Units are coded GPU-1 to GPU-11 in the text; each unit heading shows its code. CUDA, Metal, WebGPU, HIP, Vulkan, Direct3D, Triton, and SYCL live in the separate GPU Platforms section.</p>}
     >
-      <Suspense fallback={<p>Loading…</p>}><GpuSection /></Suspense>
+      <Suspense fallback={<SectionFallback route="/gpu" />}><GpuSection /></Suspense>
     </StudyGate>
   )
 }

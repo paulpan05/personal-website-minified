@@ -24,6 +24,7 @@ import {
   writingHomeHref,
 } from '@/lib/study/hosts'
 import { SERIES_DEK, SERIES_TITLE } from '@/lib/writing/series'
+import { NAV_ENTRIES } from '@/lib/study/sections'
 import BackToTop from '@/components/BackToTop/BackToTop'
 
 const PERSONAL_METADATA: Metadata = {
@@ -65,7 +66,8 @@ export async function generateMetadata(): Promise<Metadata> {
     const bare = host.split(':')[0]
     return {
       metadataBase: new URL(`https://${bare}`),
-      alternates: { canonical: `https://${bare}/` },
+      alternates: { canonical: './' },
+      manifest: '/manifest-travel.json',
       title: 'Travel',
       description: 'Private travel portal.',
       robots: { index: false, follow: false },
@@ -82,6 +84,7 @@ export async function generateMetadata(): Promise<Metadata> {
       // No layout-level canonical: each cooking page names its own
       // (hub, recipe, editor, auth), never the home page (Dec 30 audit).
       alternates: {},
+      manifest: '/manifest-cooking.json',
       title: 'Cooking',
       description: 'Recipes, cooked step by step.',
       robots: { index: false, follow: false },
@@ -98,7 +101,8 @@ export async function generateMetadata(): Promise<Metadata> {
     return {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${bare}`),
-      alternates: { canonical: `https://${bare}/` },
+      alternates: { canonical: './' },
+      manifest: '/manifest-writing.json',
       title: `Writing · ${SERIES_TITLE}`,
       description: SERIES_DEK,
       // No robots at layout level for Writing: every Writing page
@@ -117,7 +121,8 @@ export async function generateMetadata(): Promise<Metadata> {
     return {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${bare}`),
-      alternates: { canonical: `https://${bare}/` },
+      alternates: { canonical: './' },
+      manifest: '/manifest-etch.json',
       title: 'Etch',
       description: 'Visual microlearning: two-minute diagram-first lessons.',
       robots: { index: false, follow: false },
@@ -134,7 +139,8 @@ export async function generateMetadata(): Promise<Metadata> {
     return {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${bare}`),
-      alternates: { canonical: `https://${bare}/` },
+      alternates: { canonical: './' },
+      manifest: '/manifest-apologetics.json',
       title: 'Apologetics',
       description:
         'Apologetics training for Christians: steelmanned objections, cited evidence, honest limits, and conversation practice.',
@@ -152,14 +158,18 @@ export async function generateMetadata(): Promise<Metadata> {
     return {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${host.split(':')[0]}`),
-      alternates: { canonical: `https://${host.split(':')[0]}/` },
+      alternates: { canonical: './' },
+      manifest: '/manifest-study.json',
       title: 'Study Hub',
-      description:
-        'Study Hub: system design, data structures & algorithms, leadership, GPU systems and platforms, and language library.',
+      description: `Study Hub: ${NAV_ENTRIES.map((entry) =>
+        entry.label.toLowerCase(),
+      ).join(', ')} — plans, lectures, flashcards, quiz, and practice.`,
       robots: { index: false, follow: false },
       openGraph: {
         title: 'Study Hub',
-        description: 'Study Hub.',
+        description: `Study Hub: ${NAV_ENTRIES.map((entry) =>
+          entry.label.toLowerCase(),
+        ).join(', ')}.`,
         type: 'website',
       },
       twitter: { card: 'summary', title: 'Study Hub' },
@@ -194,6 +204,9 @@ export default async function RootLayout({
   return (
     <html lang="en" className={`${sora.variable} ${plexMono.variable}`}>
       <body>
+        <a className="skip-link" href="#main-content">
+          Skip to main content
+        </a>
         <SiteChrome
           studyHost={isStudyHost(host)}
           cookingHost={isCookingHost(host)}
@@ -207,7 +220,9 @@ export default async function RootLayout({
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
         >
-          {children}
+          <div id="main-content" tabIndex={-1}>
+            {children}
+          </div>
         </SiteChrome>
         <BackToTop />
       </body>

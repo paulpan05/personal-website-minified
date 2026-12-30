@@ -20,6 +20,7 @@ export async function generateMetadata({
       : `Leadership Practice — Study Hub`,
     description: 'Leadership artifact prompt, self-judged against a rubric.',
     robots: { index: false, follow: false },
+    alternates: { canonical: './' },
   }
 }
 
@@ -34,11 +35,12 @@ export default async function LeadershipProblemPage({
   if (!prompt) notFound()
   return (
     <StudyGate
-      backHref="/"
-      title="Leadership Study"
+      backHref="/leadership"
+      backLabel="Leadership"
+      title={prompt.title}
       intro={
         <p>
-          Rubric-judged practice prompt. Answers autosave as a draft
+          Leadership practice prompt, judged by you against a scoring rubric. Answers autosave as a draft
           while you write.
         </p>
       }

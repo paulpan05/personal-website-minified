@@ -203,3 +203,43 @@ export interface LibraryReferenceTable {
   }
   snippetVerification?: string
 }
+
+export interface SnippetVerificationLabel {
+  /** True when the snippets behind the table were never executed. */
+  unverified: boolean
+  /** Learner-facing label, shown at the top of the reference table. */
+  text: string
+}
+
+/**
+ * Learner-facing snippet-verification label. The raw
+ * `snippetVerification` notes are authoring records: they name
+ * build-machine files learners cannot open and bury "not executed"
+ * at the bottom of the table. Render this instead, at the top:
+ * unverified (Java/Go) tables say so plainly; executed tables keep
+ * the toolchain/output evidence with file paths stripped.
+ */
+export function snippetVerificationLabel(
+  table: Pick<LibraryReferenceTable, 'language' | 'snippetVerification'>,
+): SnippetVerificationLabel | null {
+  const raw = table.snippetVerification?.trim()
+  if (!raw) return null
+  const language =
+    LIBRARY_LANGUAGE_LABELS[table.language as LibraryLanguage] ??
+    table.language
+  if (/not executed/i.test(raw)) {
+    return {
+      unverified: true,
+      text:
+        `Unverified snippets: the ${language} code behind this table has ` +
+        `not been executed (no ${language} toolchain was available when it ` +
+        `was authored); it follows documented APIs only. Treat code ` +
+        `details as unverified.`,
+    }
+  }
+  const cleaned = raw
+    .replace(/\(?snippets\/[^\s);]+\)?/g, 'the reference snippet')
+    .replace(/\s+/g, ' ')
+    .trim()
+  return { unverified: false, text: `Snippet verification: ${cleaned}` }
+}

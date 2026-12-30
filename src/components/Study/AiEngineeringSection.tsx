@@ -1,8 +1,8 @@
 'use client'
 
 import { dedupeSources } from '@/lib/study/source-list'
+import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 
-import { useState } from 'react'
 import StudySection, {
   type SectionContext,
 } from '@/components/Study/StudySection'
@@ -11,7 +11,7 @@ import {
   RubricProblemPage,
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
-import { validateEstimatorInput } from '@/lib/study/polish-logic'
+import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
 import {
   AI_EXERCISES,
   AI_SOURCES,
@@ -21,6 +21,7 @@ import {
   UNITS,
 } from '@/lib/study/ai-engineering/content'
 import { nextAiPractice } from '@/lib/study/ai-engineering/next-practice'
+import { AI_RUBRICS } from '@/lib/study/ai-engineering/rubrics'
 
 const SECTION = 'ai-engineering' as const
 
@@ -37,7 +38,7 @@ export default function AiEngineeringSection() {
             ML systems for engineers with linear-algebra literacy and
             distributed-systems basics. Transformer arithmetic is the
             basics entry; later units name their prerequisites in the
-            assigned reading. Assigned reading is vetted only:
+            assigned reading. Assigned reading comes from named, checkable sources only:
             peer-reviewed papers (Vaswani, Hoffmann, GPipe, Narayanan,
             ZeRO, FSDP, Micikevicius, Orca, PagedAttention, GQA, GPTQ,
             AWQ, speculative decoding, DPR, ColBERT, HNSW, FAISS, RAG,
@@ -54,21 +55,24 @@ export default function AiEngineeringSection() {
             derived from the content, and assessment follows coverage, not
             a quota. Honesty labels: checkpointing practice, production
             RAG recipes, and the agent failure taxonomy have no canonical
-            vetted source and are labeled synthesis. Fast-staling
-            specifics live only in the dated Reference appendix.
+            source and are labeled “Original synthesis”. Fast-staling areas
+            are named in the dated Reference register, which states
+            what stales and what the durable core is; it does not
+            reproduce versioned API or hardware specifics — verify
+            those against current official documentation.
           </p>
           <p>
             The judge has no GPU or TPU: judged practice is deterministic
-            CPU-side surrogates (transformer/ZeRO/precision arithmetic,
+            CPU simulations (transformer/ZeRO/precision arithmetic,
             paged-KV scheduling, speculative/quantization math, graph ANN
             recall, systolic padding), and design/diagnosis units are
-            rubric-judged. Real training and serving runs are unjudged
+            self-judged against a rubric. Real training and serving runs are unjudged
             local lab. The final unit (TPU &amp; XLA) is Normal-only and
             re-prices the same economics on a second accelerator family.
           </p>
         </>
       }
-      todayPracticeNote="Work practice in unit order: judged surrogates for the calculation/implementation units, rubric design/diagnosis for parallelism placement, RAG, evals, agents, and data pipelines."
+      todayPracticeNote="Work practice in unit order: judged simulation exercises for the calculation/implementation units, rubric design/diagnosis for parallelism placement, RAG, evals, agents, and data pipelines."
       nextPractice={(state) => nextAiPractice(state)}
       practiceTab={{
         id: 'practice',
@@ -78,7 +82,7 @@ export default function AiEngineeringSection() {
       extraTabs={[
         { id: 'reference', label: 'Reference', render: () => <Reference /> },
       ]}
-      footerNote="Exercises and rubrics are original problems traceable to the cited vetted sources; scenario figures are hypothetical exercise assumptions. Serving-engine, quantization-recipe, benchmark, FSDP/XLA/JAX API, and TPU-generation specifics in the Reference appendix are dated Dec 25, 2026 and will stale."
+      footerNote="Exercises and rubrics are original problems traceable to the cited sources; scenario figures are hypothetical exercise assumptions. The Reference register (dated Dec 25, 2026) names the fast-staling areas — serving engines, quantization recipes, benchmarks, FSDP/XLA/JAX APIs, TPU generations — without reproducing versioned specifics; verify those against current official documentation."
     />
   )
 }
@@ -92,7 +96,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
       </h2>
       <p>
         Mixed practice, interleaved by unit in the Today queue. Judged
-        exercises are CPU-side surrogates (the judge has no GPU/TPU) with
+        exercises are CPU simulations (the judge has no GPU/TPU) with
         exact fixed-decimal output where numeric; rubric prompts judge
         design and diagnosis decisions, never framework choice or spec
         recall.
@@ -109,7 +113,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
         )}
         intro={
           <p>
-            Original stdin/stdout surrogate problems. Submit a whole
+            Original stdin/stdout simulation problems. Submit a whole
             program; hidden tests run in the isolated judge container.
             Numeric answers use the exact fixed-decimal format each
             statement specifies.
@@ -157,6 +161,7 @@ export function AiProblem({ itemId }: { itemId: string }) {
   }
   return (
     <RubricProblemPage
+      rubrics={AI_RUBRICS}
       section={SECTION}
       prompts={PRACTICE}
       promptId={itemId}
@@ -166,19 +171,6 @@ export function AiProblem({ itemId }: { itemId: string }) {
   )
 }
 
-function useFields(defs: Array<[string, string]>) {
-  const [values, setValues] = useState<string[]>(defs.map(([, v]) => v))
-  const fields = defs.map(([label], i) => ({
-    label,
-    value: values[i],
-    set: (next: string) =>
-      setValues((prev) => prev.map((v, j) => (j === i ? next : v))),
-  }))
-  const validated = fields.map((f) => validateEstimatorInput(f.value, f.label))
-  const errors = validated.flatMap((v) => (v.ok ? [] : [v.error]))
-  const nums = validated.map((v) => (v.ok ? v.value : 0))
-  return { fields, errors, nums }
-}
 
 function FieldInputs({
   fields,
@@ -213,16 +205,16 @@ function FieldInputs({
 }
 
 function Reference() {
-  const model = useFields([
-    ['Layers', '32'],
-    ['Model width d', '4096'],
-    ['FFN width', '16384'],
-    ['Vocab', '32000'],
-    ['KV heads', '8'],
-    ['Head dimension', '128'],
-    ['KV bytes/element', '2'],
-    ['Context tokens', '8192'],
-    ['Concurrent sequences', '32'],
+  const model = useFields('ai-model', [
+    ['Layers', '32', { min: 0, exclusiveMin: true, integer: true }],
+    ['Model width d', '4096', { min: 0, exclusiveMin: true, integer: true }],
+    ['FFN width', '16384', { min: 0, exclusiveMin: true, integer: true }],
+    ['Vocab', '32000', { min: 0, exclusiveMin: true, integer: true }],
+    ['KV heads', '8', { min: 0, exclusiveMin: true, integer: true }],
+    ['Head dimension', '128', { min: 0, exclusiveMin: true, integer: true }],
+    ['KV bytes/element', '2', { min: 0, exclusiveMin: true }],
+    ['Context tokens', '8192', { min: 0, exclusiveMin: true, integer: true }],
+    ['Concurrent sequences', '32', { min: 0, exclusiveMin: true, integer: true }],
   ])
   const [layers, d, dff, vocab, kvHeads, headDim, kvBytes, context, seqs] =
     model.nums
@@ -231,9 +223,9 @@ function Reference() {
   const kvTotalGb = (kvPerToken * context * seqs) / 1e9
   const trainStateGb = (params * 16) / 1e9
 
-  const zero = useFields([
-    ['Parameters (billions)', '70'],
-    ['Data-parallel degree', '8'],
+  const zero = useFields('ai-zero', [
+    ['Parameters (billions)', '70', { min: 0, exclusiveMin: true }],
+    ['Data-parallel degree', '8', { min: 0, exclusiveMin: true, integer: true }],
   ])
   const [paramsB, dp] = zero.nums
   const stageGb = (stage: number) => {
@@ -249,10 +241,10 @@ function Reference() {
     return bytes / 1e9
   }
 
-  const spec = useFields([
-    ['Acceptance rate alpha (0–1)', '0.8'],
-    ['Draft length gamma', '4'],
-    ['Draft/target step cost ratio', '0.1'],
+  const spec = useFields('ai-spec', [
+    ['Acceptance rate alpha (0–1)', '0.8', { min: 0, max: 1 }],
+    ['Draft length gamma', '4', { min: 0, integer: true }],
+    ['Draft/target step cost ratio', '0.1', { min: 0 }],
   ])
   const [alpha, gamma, ratio] = spec.nums
   const expected =
@@ -266,6 +258,24 @@ function Reference() {
   return (
     <section className="study-section study-reference">
       <h2>Reference — sizing calculators & dated fast-staling appendix</h2>
+      <ReferenceCoverage
+        units={UNITS}
+        appendix="sizing calculators and a dated fast-staling register; versioned API/hardware specifics are not reproduced here — verify against current official documentation"
+        covered={{
+          'transformer-arithmetic-scaling': 'model/KV sizing calculator',
+          'training-parallelism-1': 'fast-staling register row (parallelism/placement tooling)',
+          'training-parallelism-2-zero-fsdp': 'ZeRO calculator and fast-staling register row',
+          'mixed-precision-checkpointing': 'fast-staling register row (FSDP/checkpoint APIs)',
+          'serving-kv-continuous-batching': 'fast-staling register row (serving engines)',
+          'serving-quantization-speculative': 'speculative-decoding calculator and fast-staling register row',
+          'embeddings-ann-retrieval': 'fast-staling register row (ANN index libraries)',
+          'rag-systems': 'fast-staling register row (RAG/agent tooling)',
+          'evals-reliability': 'fast-staling register row (benchmarks)',
+          'agents-tool-use-failures': 'fast-staling register row (RAG/agent tooling)',
+          'data-pipelines-ml': 'fast-staling register row (data curation recipes)',
+          'tpu-xla-accelerators-compilers': 'fast-staling register row (TPU generations and XLA/JAX APIs)',
+        }}
+      />
       <p>
         Calculators implement the unit models exactly (parameter/KV
         arithmetic from AI-1, ZeRO stage accounting from AI-3,
@@ -357,12 +367,22 @@ function Reference() {
             <tr>
               <td>RAG / agent tooling</td>
               <td>Frameworks, chunking recipes, tool protocols</td>
-              <td>Failure attribution, freshness, guardrails (AI-8/10, labeled synthesis)</td>
+              <td>Failure attribution, freshness, guardrails (AI-8/10, labeled “Original synthesis”)</td>
             </tr>
             <tr>
               <td>TPU generations & XLA/JAX APIs</td>
               <td>Per-generation specs, compiler flags, sharding APIs</td>
               <td>Systolic padding, fusion/tiling/sharding economics (AI-12)</td>
+            </tr>
+            <tr>
+              <td>Parallelism / placement tooling</td>
+              <td>Mesh/placement APIs, collective-library versions, topology labels</td>
+              <td>Data/tensor/pipeline placement arithmetic and communication volume (AI-2)</td>
+            </tr>
+            <tr>
+              <td>ANN index libraries</td>
+              <td>Index types, build/search parameters, library versions and defaults</td>
+              <td>Recall/latency/memory trade-offs and exact-search baselines (AI-7)</td>
             </tr>
             <tr>
               <td>Data curation recipes</td>

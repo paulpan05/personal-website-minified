@@ -28,7 +28,7 @@ export const AI_EXERCISES: ExercisePublic[] = [
     inputFormat:
       'First line: integer T. Each of the next T lines: L d dff vocab kvHeads headDim kvBytes tokens (integers; tokens may be large).',
     outputFormat:
-      'T lines, each: parameters kvBytesPerToken exaFLOPs, with exaFLOPs printed to exactly 3 decimal places.',
+      'T lines, each: parameters kvBytesPerToken exaFLOPs, with exaFLOPs printed to exactly 3 decimal places. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
       '1 <= T <= 1000',
       'L, d, dff, vocab, kvHeads, headDim, kvBytes >= 1; parameters fit in signed 64-bit',
@@ -55,7 +55,7 @@ export const AI_EXERCISES: ExercisePublic[] = [
     inputFormat:
       'First line: integer T. Each of the next T lines: P DP stage (P integer parameter count, DP integer >= 1, stage 0..3).',
     outputFormat:
-      'T lines, each: gigabytes factor, both to exactly 3 decimal places. Compute gigabytes in double precision as bytes / 1e9 using the formulas above.',
+      'T lines, each: gigabytes factor, both to exactly 3 decimal places. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages. Compute gigabytes in double precision as bytes / 1e9 using the formulas above.',
     constraints: ['1 <= T <= 1000', '1 <= P <= 10^13', '1 <= DP <= 100000', 'stage in {0,1,2,3}'],
     sampleInput: '2\n7000000000 8 3\n7000000000 8 0\n',
     sampleOutput: '14.000 1.500\n112.000 1.000\n',
@@ -76,7 +76,7 @@ export const AI_EXERCISES: ExercisePublic[] = [
     inputFormat:
       'First line: integer T. Each of the next T lines: ckptGB bwGBs intervalMin grad scale (numbers; grad and scale may be in scientific notation).',
     outputFormat:
-      'T lines, each: writeSeconds overheadPercent class, with both numbers to exactly 3 decimal places and class one of zero, underflow, ok, overflow.',
+      'T lines, each: writeSeconds overheadPercent class, with both numbers to exactly 3 decimal places and class one of zero, underflow, ok, overflow. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
       '1 <= T <= 1000',
       'ckptGB >= 0, bwGBs > 0, intervalMin > 0',
@@ -128,7 +128,7 @@ export const AI_EXERCISES: ExercisePublic[] = [
     inputFormat:
       'First line: integer T. Each of the next T lines: alpha gamma r qmin qmax b (alpha, r, qmin, qmax numbers; gamma, b integers).',
     outputFormat:
-      'T lines, each: expectedTokens speedup quantStep maxError, with expectedTokens and speedup to exactly 3 decimal places and quantStep and maxError to exactly 6 decimal places.',
+      'T lines, each: expectedTokens speedup quantStep maxError, with expectedTokens and speedup to exactly 3 decimal places and quantStep and maxError to exactly 6 decimal places. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
       '1 <= T <= 1000',
       '0 <= alpha <= 1, 0 <= gamma <= 64, r >= 0',
@@ -149,21 +149,21 @@ export const AI_EXERCISES: ExercisePublic[] = [
     title: 'Graph ANN Search & Recall',
     difficulty: 'Hard',
     statement:
-      'Run greedy graph search (the HNSW base-layer search) over a given undirected graph and measure recall against exact search. Distance is squared Euclidean. Search procedure for a query: visited = {entry}; candidates = min-heap containing (dist(entry), entry); results = max-heap containing (dist(entry), entry), capacity ef. Repeatedly pop the closest candidate (cDist, c) (ties: smaller id first). If results is full (size == ef) and cDist > worst distance in results, stop. For each neighbor v of c in the given adjacency order: if v not visited, mark visited, compute d = dist(v); if results size < ef or d < worst distance in results, push (d, v) to candidates and results, and if results size > ef remove its worst element (largest distance; ties: largest id). Note: when d equals the worst distance, v is not added. The answer set is the k closest elements of results (ordered by distance, then id); if results has fewer than k elements, return all of them. Exact top-k is by (distance, id) over all vectors. Recall@k = |answer set intersect exact top-k| / k.',
+      'Run greedy graph search (the HNSW base-layer search) over a given directed graph (adjacency is followed exactly as given; do not symmetrize it) and measure recall against exact search. Distance is squared Euclidean. Search procedure for a query: visited = {entry}; candidates = min-heap containing (dist(entry), entry); results = max-heap containing (dist(entry), entry), capacity ef. Repeatedly pop the closest candidate (cDist, c) (ties: smaller id first). If results is full (size == ef) and cDist > worst distance in results, stop. For each neighbor v of c in the given adjacency order: if v not visited, mark visited, compute d = dist(v); if results size < ef or d < worst distance in results, push (d, v) to candidates and results, and if results size > ef remove its worst element (largest distance; ties: largest id). Note: when d equals the worst distance, v is not added. The answer set is the k closest elements of results (ordered by distance, then id); if results has fewer than k elements, return all of them. Exact top-k is by (distance, id) over all vectors. Recall@k = |answer set intersect exact top-k| / k.',
     inputFormat:
       'First line: N d. Next N lines: d numbers each (vectors, ids 0..N-1). Next N lines: adjacency for each id: degree followed by degree neighbor ids. Next line: Q k ef entry. Next Q lines: d numbers each (queries).',
     outputFormat:
-      'Q lines, each: the answer ids in order, space-separated, then recall to exactly 3 decimal places. If the answer set is empty, print just the recall.',
+      'Q lines, each: the answer ids in order, space-separated, then recall to exactly 3 decimal places. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages. If the answer set is empty, print just the recall.',
     constraints: [
       '1 <= N <= 2000, 1 <= d <= 16, 1 <= Q <= 100',
-      '1 <= k <= N, 1 <= ef <= N, 0 <= entry < N',
+      '1 <= k <= N, 1 <= ef <= 10000 (ef may exceed N), 0 <= entry < N',
       'Adjacency may be asymmetric; follow it as given. Self-loops may appear.',
     ],
     sampleInput:
       '4 1\n0\n2\n3\n10\n1 1\n2 0 2\n2 1 3\n1 2\n1 2 10 0\n2.1\n',
     sampleOutput: '1 2 1.000\n',
     hints: [
-      'ef = N with a connected graph degenerates to exact search; small ef is where recall is lost.',
+      'ef >= N with a connected graph degenerates to exact search; small ef is where recall is lost.',
       'Tie rules matter for token equality: candidates pop smaller id first; results evict largest id among equal worst distances.',
     ],
     sources: [AI_SOURCES.hnsw, AI_SOURCES.faiss],
@@ -179,7 +179,7 @@ export const AI_EXERCISES: ExercisePublic[] = [
     inputFormat:
       'First line: integer T. Each of the next T lines: M N K tileM tileN peakTflops bandwidthGBs bytesPerElem (M, N, K, tiles, bytesPerElem integers; peak/bandwidth numbers).',
     outputFormat:
-      'T lines, each: efficiencyPercent stepTimeMicros label, with efficiency to exactly 2 decimal places and time to exactly 3 decimal places.',
+      'T lines, each: efficiencyPercent stepTimeMicros label, with efficiency to exactly 2 decimal places and time to exactly 3 decimal places. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
       '1 <= T <= 1000',
       '1 <= M, N, K <= 100000, 1 <= tileM, tileN <= 1024',

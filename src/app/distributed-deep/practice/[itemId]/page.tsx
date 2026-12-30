@@ -31,6 +31,7 @@ export async function generateMetadata({
         ? 'Distributed systems comparison/design prompt, self-judged against a rubric.'
         : 'Judged deterministic distributed-systems simulation/checker exercise.',
     robots: { index: false, follow: false },
+    alternates: { canonical: './' },
   }
 }
 
@@ -46,12 +47,13 @@ export default async function DistributedDeepProblemPage({
   const unit = UNITS.find((u) => u.id === item.unitId)
   return (
     <StudyGate
-      backHref="/"
-      title="Distributed Deep Study"
+      backHref="/distributed-deep"
+      backLabel="Distributed Deep"
+      title={item.title}
       intro={
         <p>
           {item.kind === 'prompt'
-            ? 'Rubric-judged practice prompt. Answers autosave as a draft while you write.'
+            ? 'Distributed Deep practice prompt, judged by you against a scoring rubric. Answers autosave as a draft while you write.'
             : 'Judged deterministic simulation/checker exercise. Drafts autosave per language; hidden tests run server-side in the judge container.'}
           {unit ? ` · ${unit.title}` : ''}
         </p>

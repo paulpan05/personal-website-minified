@@ -201,6 +201,14 @@ export const AI_EXERCISES_SERVER: ExerciseServer[] = [
       {
         "stdin": "1 3\n1 2 3\n1 0\n1 1 1 0\n1 2 4\n",
         "expectedStdout": "0 1.000\n"
+      },
+      {
+        "stdin": "3 1\n0\n10\n11\n1 1\n0\n0\n1 1 2 2\n10.4\n",
+        "expectedStdout": "2 0.000\n"
+      },
+      {
+        "stdin": "2 1\n0\n5\n1 1\n1 0\n1 1 10 0\n4.9\n",
+        "expectedStdout": "1 1.000\n"
       }
     ],
     "referencePython": "import sys, heapq\ndef main():\n    data = sys.stdin.read().split()\n    if not data: return\n    it = iter(data)\n    N = int(next(it)); d = int(next(it))\n    vecs = [[float(next(it)) for _ in range(d)] for _ in range(N)]\n    adj = []\n    for _ in range(N):\n        deg = int(next(it))\n        adj.append([int(next(it)) for _ in range(deg)])\n    Q = int(next(it)); k = int(next(it)); ef = int(next(it)); entry = int(next(it))\n    out = []\n    for _ in range(Q):\n        q = [float(next(it)) for _ in range(d)]\n        dist = [sum((vecs[i][j]-q[j])**2 for j in range(d)) for i in range(N)]\n        visited = {entry}\n        cand = [(dist[entry], entry)]\n        results = [(dist[entry], entry)]\n        while cand:\n            cdist, c = heapq.heappop(cand)\n            worst = max(results)\n            if len(results) >= ef and cdist > worst[0]:\n                break\n            for v in adj[c]:\n                if v in visited: continue\n                visited.add(v)\n                dv = dist[v]\n                worst = max(results)\n                if len(results) < ef or dv < worst[0]:\n                    heapq.heappush(cand, (dv, v))\n                    results.append((dv, v))\n                    if len(results) > ef:\n                        results.remove(max(results))\n        answer = [i for _, i in sorted(results)[:k]]\n        exact = [i for _, i in sorted((dist[i], i) for i in range(N))[:k]]\n        recall = len(set(answer) & set(exact)) / k\n        out.append(\" \".join(map(str, answer + [f\"{recall:.3f}\"])))\n    sys.stdout.write(\"\\n\".join(out) + \"\\n\")\nmain()",

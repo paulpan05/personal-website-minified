@@ -645,6 +645,7 @@ export async function handleStatePost(
                 quizAttempts?: Array<Record<string, unknown>>
                 practiceSessions?: Array<Record<string, unknown>>
                 rubricAttempts?: Array<Record<string, unknown>>
+                submissions?: Array<Record<string, unknown>>
                 settings?: Record<string, string>
               }
             | undefined
@@ -795,6 +796,57 @@ export async function handleStatePost(
               })
               if (stored) merged += 1
             }
+          }
+          // Signed-out judge verdicts recorded locally (F-14) merge
+          // like attempts: deduped by exercise + created_at, and
+          // pre-0011 tables only accept the legacy section.
+          for (const sub of local.submissions ?? []) {
+            const exerciseId = str(sub.exercise_id, 200)
+            if (!exerciseId) continue
+            const createdAt = str(sub.created_at, 50) || now
+            const scoped = await hasSectionColumn(db, 'judge_submissions')
+            if (!scoped && sec !== LEGACY_SUBMISSION_SECTION) continue
+            const dup = scoped
+              ? await db
+                  .prepare(
+                    'SELECT id FROM judge_submissions WHERE user_id = ?1 AND section = ?2 AND exercise_id = ?3 AND created_at = ?4',
+                  )
+                  .bind(uid, sec, exerciseId, createdAt)
+                  .first()
+              : await db
+                  .prepare(
+                    'SELECT id FROM judge_submissions WHERE user_id = ?1 AND exercise_id = ?2 AND created_at = ?3',
+                  )
+                  .bind(uid, exerciseId, createdAt)
+                  .first()
+            if (dup) continue
+            await db
+              .prepare(
+                scoped
+                  ? `INSERT INTO judge_submissions
+                       (user_id, section, exercise_id, language, source, verdict,
+                        tests_passed, tests_total, runtime_ms, detail, created_at)
+                     VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)`
+                  : `INSERT INTO judge_submissions
+                       (user_id, exercise_id, language, source, verdict, tests_passed,
+                        tests_total, runtime_ms, detail, created_at)
+                     VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)`,
+              )
+              .bind(
+                uid,
+                ...(scoped ? [sec] : []),
+                exerciseId,
+                str(sub.language, 50) || 'cpp',
+                str(sub.source, 60000),
+                str(sub.verdict, 50) || 'wrong-answer',
+                Math.max(0, Math.round(num(sub.tests_passed))),
+                Math.max(0, Math.round(num(sub.tests_total))),
+                Math.max(0, Math.round(num(sub.runtime_ms))),
+                JSON.stringify(sub.detail ?? {}).slice(0, 40000),
+                createdAt,
+              )
+              .run()
+            merged += 1
           }
           for (const [key, value] of Object.entries(local.settings ?? {})) {
             await db

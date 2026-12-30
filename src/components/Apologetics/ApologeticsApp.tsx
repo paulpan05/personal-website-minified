@@ -173,7 +173,7 @@ function useApologeticsState(): { ctx: SectionContext | null; error: string } {
   )
 
   if (!state) return { ctx: null, error }
-  return { ctx: { state, post, reload: load, openUnit: () => {} }, error }
+  return { ctx: { state, signedOut: localMode, post, reload: load, openUnit: () => {} }, error }
 }
 
 function SyncNotice({ error }: { error: string }) {

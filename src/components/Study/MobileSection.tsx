@@ -1,8 +1,8 @@
 'use client'
 
 import { dedupeSources } from '@/lib/study/source-list'
+import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 
-import { useState } from 'react'
 import StudySection, {
   type SectionContext,
 } from '@/components/Study/StudySection'
@@ -11,7 +11,7 @@ import {
   RubricProblemPage,
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
-import { validateEstimatorInput } from '@/lib/study/polish-logic'
+import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
 import {
   CARDS,
   MOBILE_EXERCISES,
@@ -21,6 +21,7 @@ import {
   UNITS,
 } from '@/lib/study/mobile/content'
 import { nextMobilePractice } from '@/lib/study/mobile/next-practice'
+import { MOBILE_RUBRICS } from '@/lib/study/mobile/rubrics'
 
 const SECTION = 'mobile' as const
 
@@ -54,26 +55,27 @@ export default function MobileSection() {
             quota. The Accelerated plan is the ship-a-real
             offline-capable-app core; Normal adds persistence depth,
             concurrency, performance, testing, release, and the
-            cross-platform decision. Assigned reading is vetted
-            only: official Apple/Google documentation, RFC
-            9110/9111, DDIA, Shapiro et al. CRDTs, and Fowler.
+            cross-platform decision. Assigned reading comes from named sources only: official
+            Apple/Google documentation, RFC 9110/9111, Designing
+            Data-Intensive Applications (DDIA), Shapiro et al. on
+            CRDTs, and Fowler.
           </p>
           <p>
             Honesty labels: cross-platform comparisons and
-            store-review tactics have no canonical vetted source and
-            are labeled synthesis; vendor documentation is labeled
+            store-review tactics have no canonical source and
+            are labeled “Original synthesis”; vendor documentation is labeled
             as vendor documentation. Store policies, privacy
             requirements, and framework APIs stale quickly and live
             only in the dated Reference appendix. The judge has no
             Swift/Kotlin toolchain or mobile SDK: judged practice is
-            deterministic surrogate logic (reducers, navigation,
+            deterministic simulated logic (reducers, navigation,
             cache/pagination/backoff, migration, sync conflict,
             scheduling, image sizing), and real simulator/device
             builds are unjudged local lab.
           </p>
         </>
       }
-      todayPracticeNote="Work practice in unit order: judged surrogates for the M1–M9 code parts, rubric traces/designs/diagnoses for lifecycle, screens, storage, background work, performance, testing, release, and the platform decision."
+      todayPracticeNote="Work practice in unit order: judged simulation exercises for the M1–M9 code parts, rubric traces/designs/diagnoses for lifecycle, screens, storage, background work, performance, testing, release, and the platform decision."
       nextPractice={(state) => nextMobilePractice(state)}
       practiceTab={{
         id: 'practice',
@@ -83,7 +85,7 @@ export default function MobileSection() {
       extraTabs={[
         { id: 'reference', label: 'Reference', render: () => <Reference /> },
       ]}
-      footerNote="Exercises and rubrics are original problems traceable to the cited vetted sources; scenario figures are hypothetical exercise assumptions. Store policies, privacy requirements, SDK minimum versions, and SwiftUI/Compose API specifics in the Reference appendix are dated Dec 25, 2026 and will stale."
+      footerNote="Exercises and rubrics are original problems traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Store policies, privacy requirements, SDK minimum versions, and SwiftUI/Compose API specifics in the Reference appendix are dated Dec 25, 2026 and will stale."
     />
   )
 }
@@ -97,7 +99,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
       </h2>
       <p>
         Mixed practice, interleaved by unit in the Today queue.
-        Judged exercises are surrogate logic in the judge&apos;s
+        Judged exercises are simulated logic in the judge&apos;s
         existing languages — no Swift/Kotlin judging and no mobile
         SDK in the judge, so real app builds are unjudged local lab.
         Rubric prompts judge traces, designs, diagnoses, and
@@ -116,7 +118,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
         )}
         intro={
           <p>
-            Original stdin/stdout surrogate problems: state
+            Original stdin/stdout simulation problems: state
             restoration, view-state reducer, navigation stack, LRU
             cache with TTL, pagination merge, retry backoff, schema
             migration, sync conflict resolution, unique-work
@@ -170,6 +172,7 @@ export function MobileProblem({ itemId }: { itemId: string }) {
   }
   return (
     <RubricProblemPage
+      rubrics={MOBILE_RUBRICS}
       section={SECTION}
       prompts={PRACTICE}
       promptId={itemId}
@@ -179,19 +182,6 @@ export function MobileProblem({ itemId }: { itemId: string }) {
   )
 }
 
-function useFields(defs: Array<[string, string]>) {
-  const [values, setValues] = useState<string[]>(defs.map(([, v]) => v))
-  const fields = defs.map(([label], i) => ({
-    label,
-    value: values[i],
-    set: (next: string) =>
-      setValues((prev) => prev.map((v, j) => (j === i ? next : v))),
-  }))
-  const validated = fields.map((f) => validateEstimatorInput(f.value, f.label))
-  const errors = validated.flatMap((v) => (v.ok ? [] : [v.error]))
-  const nums = validated.map((v) => (v.ok ? v.value : 0))
-  return { fields, errors, nums }
-}
 
 function FieldInputs({
   fields,
@@ -226,13 +216,13 @@ function FieldInputs({
 }
 
 function Reference() {
-  const image = useFields([
-    ['Image width (px)', '4000'],
-    ['Image height (px)', '3000'],
-    ['Target width (px)', '500'],
-    ['Target height (px)', '500'],
-    ['Bytes per pixel', '4'],
-    ['Cache budget (MB)', '64'],
+  const image = useFields('mobile-image', [
+    ['Image width (px)', '4000', { min: 0, exclusiveMin: true, integer: true }],
+    ['Image height (px)', '3000', { min: 0, exclusiveMin: true, integer: true }],
+    ['Target width (px)', '500', { min: 0, exclusiveMin: true, integer: true }],
+    ['Target height (px)', '500', { min: 0, exclusiveMin: true, integer: true }],
+    ['Bytes per pixel', '4', { min: 0, exclusiveMin: true }],
+    ['Cache budget (MB)', '64', { min: 0 }],
   ])
   const [w, h, tw, th, bpp, budgetMb] = image.nums
   let sample = 1
@@ -249,9 +239,25 @@ function Reference() {
   return (
     <section className="study-section study-reference">
       <h2>Reference — platform-decision matrix, sizing calculator & dated store-policy appendix</h2>
+      <ReferenceCoverage
+        units={UNITS}
+        appendix="platform-decision matrix, image-sizing calculator, and dated store-policy/fast-staling register"
+        covered={{
+          'mobile-ui-architecture': 'fast-staling register row (SwiftUI/Compose APIs)',
+          'state-navigation-architecture': 'fast-staling register row (state/navigation APIs)',
+          'networking-caching-api-clients': 'fast-staling register row (networking/caching APIs)',
+          'persistence-local-data': 'fast-staling register row (persistence APIs)',
+          'offline-first-sync': 'fast-staling register row (sync/background APIs)',
+          'concurrency-background-work': 'fast-staling register row (background limits and quotas)',
+          'performance-memory-battery': 'image-sizing calculator',
+          'testing-quality': 'fast-staling register row (privacy declarations)',
+          'release-engineering-stores': 'dated store-policy register rows',
+          'cross-platform-vs-native': 'platform-decision matrix and fast-staling register row',
+        }}
+      />
       <p>
         The matrix states where shared code stops for each option
-        (M11); it is decision criteria labeled synthesis — no vetted
+        (M11); it is decision criteria labeled “Original synthesis” — no independent
         comparative study exists, and vendor claims are labeled
         vendor claims. The calculator implements the M8
         power-of-two downsampling model exactly; inputs are your
@@ -335,8 +341,8 @@ function Reference() {
         from unit bullets; verify against current official
         documentation before submitting or sizing real work.
         Refresh cadence: re-date this appendix whenever a unit is
-        revised. Store-review tactics have no canonical vetted
-        source — official guidelines plus labeled synthesis only.
+        revised. Store-review tactics have no canonical
+        source — official guidelines plus labeled “Original synthesis” only.
       </p>
       <div className="study-lib-table-wrap">
         <table className="study-lib-table">
@@ -379,9 +385,24 @@ function Reference() {
               <td>Deferrable, resumable, idempotent work; push as hint (M7)</td>
             </tr>
             <tr>
+              <td>Networking / caching APIs</td>
+              <td>URLSession/Android networking API surface, cache-policy defaults, HTTP client behavior</td>
+              <td>Idempotency, retry/backoff, cache tiers with explicit policy (M4)</td>
+            </tr>
+            <tr>
+              <td>Persistence APIs</td>
+              <td>SwiftData/Core Data and Room/DataStore API surface, migration tooling</td>
+              <td>Schema versioning, migration safety, local store as source of truth (M5)</td>
+            </tr>
+            <tr>
+              <td>Sync / background-transfer APIs</td>
+              <td>Background upload/download session behavior, sync-framework specifics, push throttling</td>
+              <td>Offline-first queueing, conflict policy, idempotent replay (M6)</td>
+            </tr>
+            <tr>
               <td>Cross-platform frameworks</td>
               <td>Renderer/module architectures, version support windows</td>
-              <td>Shared-code boundary decision criteria (M11, labeled synthesis)</td>
+              <td>Shared-code boundary decision criteria (M11, labeled “Original synthesis”)</td>
             </tr>
           </tbody>
         </table>

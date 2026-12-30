@@ -1,8 +1,8 @@
 'use client'
 
 import { dedupeSources } from '@/lib/study/source-list'
+import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 
-import { useState } from 'react'
 import StudySection, {
   type SectionContext,
 } from '@/components/Study/StudySection'
@@ -10,7 +10,7 @@ import {
   RubricProblemPage,
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
-import { validateEstimatorInput } from '@/lib/study/polish-logic'
+import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
 import {
   CARDS,
   PRACTICE,
@@ -19,6 +19,7 @@ import {
   UNITS,
 } from '@/lib/study/reliability/content'
 import { practiceRoute } from '@/lib/study/sections'
+import { RELIABILITY_RUBRICS } from '@/lib/study/reliability/rubrics'
 
 const SECTION = 'reliability' as const
 
@@ -51,18 +52,15 @@ export default function ReliabilitySection() {
             the SLO, capacity, and cost units.
           </p>
           <p>
-            Provenance: the spine is vendor-neutral (SRE book and
+            Provenance: the main sources are vendor-neutral (SRE book and
             Workbook, capacity-planning and stability books, Basiri
             et al., Cloud FinOps). Vendor-adjacent sources —
             Observability Engineering (Honeycomb authors), the
             FinOps Foundation Framework, AWS Well-Architected
             pillars — are labeled and paired, never sole support.
             Accelerate is survey research; its method limits are
-            stated wherever its findings are used. Lecture videos
-            accompany units where uploaded; each unit&apos;s Learn
-            view shows the tiers available for that unit, and units
-            without an uploaded lecture show the explicit empty
-            state.
+            stated wherever its findings are used. Every unit has Short and Deep-dive lecture videos in its
+            Learn view.
           </p>
         </>
       }
@@ -86,7 +84,7 @@ export default function ReliabilitySection() {
       extraTabs={[
         { id: 'reference', label: 'Reference', render: () => <Reference /> },
       ]}
-      footerNote="Rubrics and model answers are original synthesis traceable to the cited vetted sources; scenario figures are hypothetical exercise assumptions. Vendor-adjacent sources are labeled and paired; Accelerate findings are survey correlations, not causal proof."
+      footerNote="Rubrics and model answers are original synthesis traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Vendor-adjacent sources are labeled and paired; Accelerate findings are survey correlations, not causal proof."
     />
   )
 }
@@ -120,6 +118,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 export function ReliabilityProblem({ promptId }: { promptId: string }) {
   return (
     <RubricProblemPage
+      rubrics={RELIABILITY_RUBRICS}
       section={SECTION}
       prompts={PRACTICE}
       promptId={promptId}
@@ -128,19 +127,6 @@ export function ReliabilityProblem({ promptId }: { promptId: string }) {
   )
 }
 
-function useFields(defs: Array<[string, string]>) {
-  const [values, setValues] = useState<string[]>(defs.map(([, v]) => v))
-  const fields = defs.map(([label], i) => ({
-    label,
-    value: values[i],
-    set: (next: string) =>
-      setValues((prev) => prev.map((v, j) => (j === i ? next : v))),
-  }))
-  const validated = fields.map((f) => validateEstimatorInput(f.value, f.label))
-  const errors = validated.flatMap((v) => (v.ok ? [] : [v.error]))
-  const nums = validated.map((v) => (v.ok ? v.value : 0))
-  return { fields, errors, nums }
-}
 
 function FieldInputs({
   fields,
@@ -175,12 +161,12 @@ function FieldInputs({
 }
 
 function Reference() {
-  const slo = useFields([
-    ['SLO target (%)', '99.9'],
-    ['Window (days)', '30'],
-    ['Valid events per day', '2000000'],
-    ['Current error rate (%)', '0.5'],
-    ['Full-outage minutes to price', '45'],
+  const slo = useFields('reliability-slo', [
+    ['SLO target (%)', '99.9', { min: 0, max: 100, exclusiveMin: true, exclusiveMax: true }],
+    ['Window (days)', '30', { min: 0, exclusiveMin: true }],
+    ['Valid events per day', '2000000', { min: 0 }],
+    ['Current error rate (%)', '0.5', { min: 0, max: 100 }],
+    ['Full-outage minutes to price', '45', { min: 0 }],
   ])
   const [targetPct, windowDays, eventsPerDay, errorPct, outageMinutes] =
     slo.nums
@@ -192,11 +178,7 @@ function Reference() {
   const exhaustDays = burn > 0 ? windowDays / burn : 0
   const outageFraction =
     budgetMinutes > 0 ? (outageMinutes / budgetMinutes) * 100 : 0
-  const rangeErrors: string[] = []
-  if (targetPct <= 0 || targetPct >= 100)
-    rangeErrors.push('SLO target (%) must be between 0 and 100, exclusive.')
-  if (windowDays <= 0) rangeErrors.push('Window (days) must be positive.')
-  const errors = [...slo.errors, ...rangeErrors]
+  const errors = slo.errors
 
   const sources = [
     RELIABILITY_SOURCES.sreBook,
@@ -218,6 +200,14 @@ function Reference() {
   return (
     <section className="study-section study-reference">
       <h2>Reference — SLO / error-budget / burn-rate calculator</h2>
+      <ReferenceCoverage
+        units={UNITS}
+        appendix="SLO/error-budget calculator, burn-rate alerting template, and source list"
+        covered={{
+          'slo-error-budgets': 'calculator and burn-rate alerting template',
+          'observability-alerting': 'burn-rate alerting template',
+        }}
+      />
       <p>
         The calculator implements the R1 model exactly: error budget
         = (1 − SLO) over the window, in bad events and in
@@ -241,9 +231,10 @@ function Reference() {
             full-outage minutes
           </li>
           <li>
-            Burn rate at {errorPct}% errors: {burn.toFixed(2)}× —
-            sustained, the budget exhausts in {exhaustDays.toFixed(2)}{' '}
-            days
+            Burn rate at {errorPct}% errors: {burn.toFixed(2)}× —{' '}
+            {burn > 0
+              ? `sustained, the budget exhausts in ${exhaustDays.toFixed(2)} days`
+              : 'at 0% errors the budget never exhausts'}
           </li>
           <li>
             A {outageMinutes}-minute full outage consumes{' '}
@@ -252,15 +243,20 @@ function Reference() {
           </li>
         </ul>
       )}
-      <h3>Burn-rate alerting template (Workbook Ch. 5)</h3>
+      <h3>Burn-rate alerting template (Workbook Ch. 5, Table 5-8)</h3>
       <ul>
         <li>
           <strong>Page:</strong> burn ≥ 14.4× over 1h confirmed over
           5m (≈2% of a 30-day budget in an hour).
         </li>
         <li>
-          <strong>Ticket:</strong> burn ≥ 3× over 24h confirmed over
-          6h; burn ≥ 1× over 3 days for slow leaks.
+          <strong>Page:</strong> burn ≥ 6× over 6h confirmed over
+          30m (≈5% of a 30-day budget in six hours).
+        </li>
+        <li>
+          <strong>Ticket:</strong> burn ≥ 1× over 3 days confirmed
+          over 6h (≈10% of a 30-day budget in three days, for slow
+          leaks).
         </li>
         <li>
           Tune thresholds to your window and budget policy; the

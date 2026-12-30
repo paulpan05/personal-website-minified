@@ -13,6 +13,7 @@ import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { diffTokens, sourceHash } from '@/lib/study/judge-diff'
 import { codeDraftKind, draftStorageKey } from '@/lib/study/draft-logic'
 import { practiceRoute, type StudySection } from '@/lib/study/sections'
+import { onTabListKeyDown } from '@/components/Study/tablist'
 import {
   isJudgeLanguage,
   JUDGE_LANGUAGES,
@@ -102,6 +103,9 @@ interface JudgeResult {
   /** Hash + language of the exact snapshot judged. */
   snapshotHash: string
   snapshotLanguage: JudgeLanguage
+  /** Server stored the submission (signed-in only). */
+  saved?: boolean
+  saveNote?: string
 }
 
 export function CodeExerciseList({
@@ -123,6 +127,29 @@ export function CodeExerciseList({
   const [query, setQuery] = useState('')
   const [difficulty, setDifficulty] = useState('all')
   const [status, setStatus] = useState('all')
+  const filtersRestored = useRef(false)
+  useEffect(() => {
+    if (filtersRestored.current) return
+    filtersRestored.current = true
+    try {
+      const raw = window.sessionStorage.getItem(`study:practice-filters:${section}`)
+      if (!raw) return
+      const saved = JSON.parse(raw) as Record<string, unknown>
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
+      if (typeof saved.query === 'string') setQuery(saved.query)
+      if (typeof saved.difficulty === 'string') setDifficulty(saved.difficulty)
+      if (typeof saved.status === 'string') setStatus(saved.status)
+    } catch { /* corrupt: defaults */ }
+  }, [section])
+  useEffect(() => {
+    if (!filtersRestored.current) return
+    try {
+      window.sessionStorage.setItem(
+        `study:practice-filters:${section}`,
+        JSON.stringify({ query, difficulty, status }),
+      )
+    } catch { /* storage unavailable */ }
+  }, [section, query, difficulty, status])
   const solved = new Set(
     ctx.state.submissions
       .filter((s) => s.verdict === 'accepted')
@@ -157,8 +184,10 @@ export function CodeExerciseList({
           Original stdin/stdout problems. Submit a whole program; hidden
           tests run in an isolated judge container (no network,{' '}
           {JUDGE_TIME_LIMIT_MS / 1000}s / {JUDGE_MEMORY_LIMIT_MB} MB per test).
-          Verdicts and submissions are stored per user. Run and Check do not
-          store anything.
+          {ctx.signedOut
+            ? 'Signed out, verdicts and submissions are stored in this browser only and merge into your account when you sign in and confirm. '
+            : 'Verdicts and submissions are stored per user. '}
+          Run and Check do not store anything.
         </p>
       )}
       <div className="study-practice-filters">
@@ -268,6 +297,8 @@ export function CodeProblemPage({
 
 interface CodeDraft {
   source: string
+  /** Custom Run stdin, persisted with the draft (F-12). */
+  customStdin?: string
   hintsRevealed?: number
   /** Submissions on record when the first hint was revealed. */
   hintAttempts?: number
@@ -302,11 +333,12 @@ function ExerciseDetail({
 }) {
   const savedLanguage = ctx.state.settings[`${section}.language`]
   const [language, setLanguage] = useState<JudgeLanguage>(() => {
-    const local =
-      typeof window === 'undefined'
-        ? null
-        : window.localStorage.getItem(`study:${section}-language`)
-    if (isJudgeLanguage(local)) return local
+    if (typeof window !== 'undefined') {
+      const fromUrl = new URLSearchParams(window.location.search).get('language')
+      if (isJudgeLanguage(fromUrl)) return fromUrl
+      const local = window.localStorage.getItem(`study:${section}-language`)
+      if (isJudgeLanguage(local)) return local
+    }
     return isJudgeLanguage(savedLanguage) ? savedLanguage : 'cpp'
   })
   const draft = useDraft<CodeDraft>({
@@ -327,7 +359,7 @@ function ExerciseDetail({
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [draft.setValue],
   )
-  const headingRef = useRef<HTMLHeadingElement>(null)
+  const headingRef = useRef<HTMLElement>(null)
   useEffect(() => {
     headingRef.current?.focus()
   }, [])
@@ -342,8 +374,9 @@ function ExerciseDetail({
   const [result, setResult] = useState<JudgeResult | null>(null)
   const [lastAction, setLastAction] = useState<JudgeMode | null>(null)
   const abortRef = useRef<AbortController | null>(null)
-  const [customStdin, setCustomStdin] = useState<string | null>(null)
-  const stdin = customStdin ?? exercise.sampleInput
+  const stdin = draft.value.customStdin ?? exercise.sampleInput
+  const setCustomStdin = (next: string) =>
+    draft.setValue((prev) => ({ ...prev, customStdin: next }))
   const [reference, setReference] = useState<{
     python: string
     cpp: string
@@ -418,7 +451,29 @@ function ExerciseDetail({
             ? body.error
             : (body.error ?? `judge request failed: ${res.status}`),
         })
-        if (res.ok && mode === 'submit') await ctx.reload()
+        if (res.ok && mode === 'submit') {
+          if (ctx.signedOut && body.verdict) {
+            // Judge stores nothing signed out; record the verdict
+            // (with source/detail) in this browser (F-14).
+            await ctx.post({
+              type: 'recordSubmission',
+              exerciseId: exercise.id,
+              language: snapshotLanguage,
+              verdict: body.verdict,
+              testsPassed: body.testsPassed ?? 0,
+              testsTotal: body.testsTotal ?? 0,
+              runtimeMs: body.runtimeMs ?? 0,
+              source: snapshot,
+              detail: {
+                results: body.results ?? [],
+                firstFailure: body.firstFailure ?? null,
+                compileOutput: body.compileOutput ?? '',
+              },
+            })
+          } else {
+            await ctx.reload()
+          }
+        }
       } catch (err) {
         const cancelled =
           err instanceof Error && err.name === 'AbortError'
@@ -442,7 +497,7 @@ function ExerciseDetail({
     },
     // ctx.reload identity changes per render; exercise/stdin/source are inputs.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [exercise.id, language, source, stdin],
+    [exercise.id, language, source, stdin, ctx.signedOut],
   )
 
   const revealHint = () => {
@@ -491,6 +546,28 @@ function ExerciseDetail({
       setSubmissionDetail(null)
       return
     }
+    const localRow = history.find((row) => row.id === id)
+    if (localRow && (id < 0 || ctx.signedOut)) {
+      // Signed-out history renders from the local record; there is
+      // no server row to fetch (negative local id).
+      setSubmissionDetail({
+        id: localRow.id,
+        exercise_id: localRow.exercise_id,
+        language: localRow.language,
+        source: localRow.source ?? '',
+        verdict: localRow.verdict,
+        tests_passed: localRow.tests_passed,
+        tests_total: localRow.tests_total,
+        runtime_ms: localRow.runtime_ms,
+        created_at: localRow.created_at,
+        detail: localRow.detail ?? {
+          results: [],
+          firstFailure: null,
+          compileOutput: '',
+        },
+      })
+      return
+    }
     setDetailLoadingId(id)
     setDetailError('')
     setConfirmRestore(false)
@@ -536,17 +613,8 @@ function ExerciseDetail({
     } catch {
       // D1 sync below still runs.
     }
-    void fetch('/api/drafts', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({
-        kind: codeDraftKind(section),
-        itemId: exercise.id,
-        language: detailLanguage,
-        payload: record.payload,
-        updatedAt: record.updatedAt,
-      }),
-    }).catch(() => undefined)
+    // No direct POST: the draft hook syncs a newer local draft on
+    // hydration when signed in, and never POSTs signed out (F-13).
     setLanguage(detailLanguage)
     window.localStorage.setItem(`study:${section}-language`, detailLanguage)
   }
@@ -571,8 +639,8 @@ function ExerciseDetail({
   }
 
   return (
-    <article className="study-practice-detail">
-      <h2 ref={headingRef} tabIndex={-1}>{exercise.title}</h2>
+    <article className="study-practice-detail" ref={headingRef} tabIndex={-1} aria-label={exercise.title}>
+      {/* Page H1 (StudyGate) carries the item title (F-67). */}
       <p className="study-unit-meta">
         {exercise.difficulty} · limits {JUDGE_TIME_LIMIT_MS / 1000}s /{' '}
         {JUDGE_MEMORY_LIMIT_MB} MB per test ·{' '}
@@ -583,18 +651,30 @@ function ExerciseDetail({
               ? ` (after ${draft.value.hintAttempts} submission${draft.value.hintAttempts === 1 ? '' : 's'})`
               : '')}
       </p>
+      {ctx.signedOut && (
+        <p className="study-callout">
+          You are signed out — Run, Check, and Submit all work, and
+          verdicts are kept in this browser only.{' '}
+          <Link
+            href={`/sign-in?next=${encodeURIComponent(practiceRoute(section, exercise.id))}`}
+          >
+            Sign in
+          </Link>{' '}
+          to sync them to your account.
+        </p>
+      )}
       <p>{exercise.statement}</p>
       <p><strong>Input:</strong> {exercise.inputFormat}</p>
       <p><strong>Output:</strong> {exercise.outputFormat}</p>
-      <h4>Constraints</h4>
+      <h2>Constraints</h2>
       <ul>{exercise.constraints.map((c) => <li key={c}>{c}</li>)}</ul>
       <div className="study-sample-grid">
         <div>
-          <h4>Sample input</h4>
+          <h2>Sample input</h2>
           <pre className="study-code-block">{exercise.sampleInput}</pre>
         </div>
         <div>
-          <h4>Sample output</h4>
+          <h2>Sample output</h2>
           <pre className="study-code-block">{exercise.sampleOutput}</pre>
         </div>
       </div>
@@ -754,15 +834,16 @@ function ExerciseDetail({
       {referenceError && <p role="alert" className="study-alert">{referenceError}</p>}
       {reference && (
         <div className="study-reference-solution">
-          <h4>Reference solution</h4>
+          <h2>Reference solution</h2>
           {reference.note && <p>{reference.note}</p>}
-          <div className="study-unit-controls" role="tablist" aria-label="Reference language">
+          <div className="study-unit-controls" role="tablist" aria-label="Reference language" onKeyDown={onTabListKeyDown}>
             {(['python', 'cpp'] as const).map((tab) => (
               <button
                 key={tab}
                 type="button"
                 role="tab"
                 aria-selected={referenceTab === tab}
+                tabIndex={referenceTab === tab ? 0 : -1}
                 className={referenceTab === tab ? 'study-primary' : undefined}
                 onClick={() => setReferenceTab(tab)}
               >
@@ -778,12 +859,12 @@ function ExerciseDetail({
       )}
       {history.length === 0 ? (
         <div className="study-history">
-          <h4>Your submissions</h4>
+          <h2>Your submissions</h2>
           <p>No submissions yet for this exercise.</p>
         </div>
       ) : (
         <div className="study-history">
-          <h4>Your submissions</h4>
+          <h2>Your submissions</h2>
           <ul className="study-history-list">
             {history.slice(0, 20).map((s) => (
               <li key={s.id}>
@@ -804,12 +885,12 @@ function ExerciseDetail({
           {detailError && <p role="alert" className="study-alert">{detailError}</p>}
           {submissionDetail && (
             <div className="study-history-detail">
-              <h5>
+              <h3>
                 Submission {submissionDetail.created_at.slice(0, 16).replace('T', ' ')}{' '}
                 · {submissionDetail.language} · {submissionDetail.verdict} ·{' '}
                 {submissionDetail.tests_passed}/{submissionDetail.tests_total} ·{' '}
                 {submissionDetail.runtime_ms} ms
-              </h5>
+              </h3>
               <div className="study-unit-controls">
                 <button type="button" onClick={() => void copyDetail()}>
                   {copiedDetail ? 'Copied ✓' : 'Copy source'}
@@ -877,7 +958,7 @@ function ExerciseDetail({
           )}
         </div>
       )}
-      <h4>Sources</h4>
+      <h2>Sources</h2>
       <ul>
         {dedupeSources(exercise.sources).map((s) => (
           <li key={`${s.url}-${s.title}`}>
@@ -950,15 +1031,15 @@ function JudgeResultView({
         </p>
         {result.compileOutput && (
           <>
-            <h5>Compiler diagnostics</h5>
+            <h3>Compiler diagnostics</h3>
             <pre className="study-code-block">{result.compileOutput}</pre>
           </>
         )}
-        <h5>stdout{result.stdoutTruncated ? ' (truncated)' : ''}</h5>
+        <h3>stdout{result.stdoutTruncated ? ' (truncated)' : ''}</h3>
         <pre className="study-code-block">{result.stdout || '(empty)'}</pre>
         {result.stderr && (
           <>
-            <h5>stderr{result.stderrTruncated ? ' (truncated)' : ''}</h5>
+            <h3>stderr{result.stderrTruncated ? ' (truncated)' : ''}</h3>
             <pre className="study-code-block">{result.stderr}</pre>
           </>
         )}
@@ -984,16 +1065,16 @@ function JudgeResultView({
       </p>
       {result.compileOutput && (
         <>
-          <h5>Compiler diagnostics</h5>
+          <h3>Compiler diagnostics</h3>
           <pre className="study-code-block">{result.compileOutput}</pre>
         </>
       )}
       {failure && diff && (
         <div className="study-first-failure">
-          <h5>
+          <h3>
             First failing test (#{failure.index + 1}) — disclosed for
             debugging; remaining tests stay hidden
-          </h5>
+          </h3>
           <p>Input{failure.stdinTruncated ? ' (truncated)' : ''}</p>
           <pre className="study-code-block">{failure.stdin || '(empty)'}</pre>
           <div className="study-sample-grid">

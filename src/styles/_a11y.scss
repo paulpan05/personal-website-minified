@@ -1,0 +1,170 @@
+@use 'tokens' as *;
+
+// Batch E accessibility fixes (F-67/F-68), layered after the surface
+// partials so shared-component rules win without editing each one.
+
+// Skip link: first focusable element on every page (layout.tsx).
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.625rem 1rem;
+  min-height: 44px;
+  border-radius: $pill;
+  background-color: $accent;
+  color: $on-accent;
+  font-weight: 700;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus-visible {
+  top: 1rem;
+  color: $on-accent;
+}
+
+#main-content:focus {
+  outline: none;
+}
+
+// Auth status/callout styles were scoped under .study-study, which
+// auth pages do not render inside, so success/error messages were
+// unstyled (F-68). Restate them at page scope.
+.study-page {
+  .study-callout {
+    background-color: $teal-bg;
+    color: $teal;
+    border-radius: $radius;
+    padding: 0.875rem $card-pad;
+    font-weight: 600;
+    margin-top: 1rem;
+    max-width: none;
+  }
+
+  .study-alert {
+    background-color: $red-bg;
+    color: $red;
+    border-radius: $radius;
+    padding: 1rem $card-pad;
+    font-weight: 600;
+    margin-top: 1rem;
+    max-width: none;
+  }
+
+  .study-unit-meta {
+    font-family: $font-meta;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: $dim;
+  }
+
+  // Field borders: $border on the page ground is ~1.26:1 (light) /
+  // ~1.7:1 (dark), below the 3:1 non-text contrast floor. $dim is
+  // 5.0:1 / 8.4:1 against the ground in the two schemes.
+  input:not([type='checkbox']):not([type='radio']),
+  select,
+  textarea {
+    border-color: $dim;
+  }
+
+  // 24px minimum targets (WCAG 2.5.8), 44px where the control is a
+  // standalone action rather than inline prose.
+  input[type='checkbox'],
+  input[type='radio'] {
+    width: 1.5rem;
+    height: 1.5rem;
+    min-width: 24px;
+    min-height: 24px;
+    vertical-align: middle;
+  }
+
+  button,
+  select {
+    min-height: 44px;
+  }
+
+  .study-auth-inline {
+    min-height: 44px;
+    padding-block: 0.5rem;
+  }
+
+  .study-hub-open,
+  .study-lib-availability a,
+  .study-lecture-meta a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-block: 0.375rem;
+  }
+
+  // Privacy jump links (F-67): one row of section anchors.
+  .study-privacy-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem 1rem;
+    margin-top: $section-gap;
+    padding: 0;
+    list-style: none;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
+  }
+
+  .study-privacy section {
+    scroll-margin-top: 1rem;
+  }
+}
+
+// Nav/footer links were ~21-22px tall (F-68).
+.site-nav .site-links a,
+.site-footer .site-links a,
+.site-nav .site-wordmark,
+.site-footer .site-wordmark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.375rem;
+}
+
+// Heading levels were corrected for outline order (F-67); keep the
+// visual scale the old levels had.
+.study-practice-detail {
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+}
+
+.study-lib-detail {
+  h3 {
+    font-size: 1.125rem;
+    margin-top: 1.25rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+}
+
+.study-page button[aria-disabled='true'] {
+  cursor: default;
+}
+
+// Unit-title buttons and section tabs sat at 36-40px (F-68).
+.study-page .study-study {
+  button.study-unit-link,
+  a.study-unit-link,
+  .study-tabs button {
+    min-height: 44px;
+  }
+}

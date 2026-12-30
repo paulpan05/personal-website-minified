@@ -1,6 +1,7 @@
 'use client'
 
 import { dedupeSources } from '@/lib/study/source-list'
+import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 
 import StudySection, {
   type SectionContext,
@@ -19,6 +20,7 @@ import {
   UNITS,
 } from '@/lib/study/distributed-deep/content'
 import { nextDistributedPractice } from '@/lib/study/distributed-deep/next-practice'
+import { DISTRIBUTED_RUBRICS } from '@/lib/study/distributed-deep/rubrics'
 
 const SECTION = 'distributed-deep' as const
 
@@ -53,7 +55,7 @@ export default function DistributedDeepSection() {
             Normal adds Byzantine replication, time/causality,
             storage engines, distributed transactions, stream
             semantics, and verification. Assigned reading is
-            vetted papers only, plus one labeled technical report
+            published papers only, plus one labeled technical report
             and Lamport&apos;s textbook.
           </p>
           <p>
@@ -62,7 +64,7 @@ export default function DistributedDeepSection() {
             EPaxos* (Ryabinin, Gotsman &amp; Sutra, OPODIS 2025) is
             the proved variant taught here. No peer-reviewed
             LevelDB/RocksDB design paper exists, so none is cited.
-            Elle is the vetted testing-methodology source;
+            Elle is the cited testing-methodology source;
             individual Jepsen reports are case material. Judged
             practice is deterministic simulation/checking with
             fixed-seed schedules in the input; TLA+ specification
@@ -81,7 +83,7 @@ export default function DistributedDeepSection() {
       extraTabs={[
         { id: 'reference', label: 'Reference', render: () => <Reference /> },
       ]}
-      footerNote="Exercises and rubrics are original problems traceable to the cited vetted papers; scenario figures are hypothetical exercise assumptions. EPaxos is taught with its OPODIS 2025 correctness caveat; no LevelDB/RocksDB paper is cited because none peer-reviewed exists."
+      footerNote="Exercises and rubrics are original problems traceable to the cited papers; scenario figures are hypothetical exercise assumptions. EPaxos is taught with its OPODIS 2025 correctness caveat; no LevelDB/RocksDB paper is cited because none peer-reviewed exists."
     />
   )
 }
@@ -169,6 +171,7 @@ export function DistributedDeepProblem({ itemId }: { itemId: string }) {
   }
   return (
     <RubricProblemPage
+      rubrics={DISTRIBUTED_RUBRICS}
       section={SECTION}
       prompts={PRACTICE}
       promptId={itemId}
@@ -182,6 +185,22 @@ function Reference() {
   return (
     <section className="study-section study-reference">
       <h2>Reference — model &amp; assumption table</h2>
+      <ReferenceCoverage
+        units={UNITS}
+        appendix="model/assumption tables and a caveats register, not per-unit summaries"
+        covered={{
+          'models-impossibility-results': 'timing/failure model rows',
+          'paxos-viewstamped-replication-epaxos': 'crash-quorum model row and caveats register',
+          'byzantine-fault-tolerant-replication': 'Byzantine model row',
+          'time-causality-consistent-snapshots': 'physical-clock model row',
+          'consistency-models-formally': 'consistency-model history table',
+          'crdts-coordination-free-computation': 'strong-eventual-consistency row',
+          'storage-engines-lsm-btrees': 'storage trade-off model row and caveats register',
+          'distributed-transactions': 'snapshot-isolation and clock model rows',
+          'stream-processing-semantics-state': 'clock model row and caveats register',
+          'testing-verifying-distributed-systems': 'checker rows in the consistency table and caveats register',
+        }}
+      />
       <p>
         Every claim in this section is stated against a model. This
         table collects the models, what each permits, and where the
@@ -242,6 +261,12 @@ function Reference() {
               <td>NTP-disciplined clocks; honest output is an interval</td>
               <td>Ordering only outside uncertainty overlap; HLC adds causality</td>
               <td>D4, D8, D9</td>
+            </tr>
+            <tr>
+              <td>Storage-engine trade-off (RUM)</td>
+              <td>Read, update, and memory/space costs trade against each other; no engine minimizes all three</td>
+              <td>LSM vs B-tree choice is a workload-dependent frontier decision, not a ranking</td>
+              <td>D7</td>
             </tr>
           </tbody>
         </table>
@@ -318,7 +343,7 @@ function Reference() {
             <tr>
               <td>LevelDB / RocksDB</td>
               <td>No peer-reviewed design paper exists</td>
-              <td>None cited; LSM principles from O&apos;Neil/RUM/Monkey, engine claims labeled synthesis</td>
+              <td>None cited; LSM principles from O&apos;Neil/RUM/Monkey, engine claims labeled “Original synthesis”</td>
             </tr>
             <tr>
               <td>Jepsen reports</td>

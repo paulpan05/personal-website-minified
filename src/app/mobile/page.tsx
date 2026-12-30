@@ -1,16 +1,24 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
+import { SectionFallback } from '@/components/Study/SectionFallback'
 import MobileSection from '@/components/Study/MobileSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { sectionPageTitle } from '@/lib/study/learner-text'
 
 export const dynamic = 'force-dynamic'
 
-export const metadata: Metadata = {
-  title: `Mobile Study — Study Hub`,
-  description:
-    'Mobile development study plan, basics to advanced, both iOS and Android: lifecycle, declarative UI, state and navigation, networking, persistence, offline sync, concurrency, performance, testing, release, and the cross-platform decision.',
-  robots: { index: false, follow: false },
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>
+}): Promise<Metadata> {
+  return {
+    title: sectionPageTitle('Mobile', await searchParams),
+    description: 'Mobile development study plan, basics to advanced, both iOS and Android: lifecycle, UI, state and navigation, networking, persistence, offline sync, concurrency, performance, testing, release, and the cross-platform decision.',
+    robots: { index: false, follow: false },
+    alternates: { canonical: '/mobile' },
+  }
 }
 
 export default async function MobileStudyPage() {
@@ -18,19 +26,10 @@ export default async function MobileStudyPage() {
   return (
     <StudyGate
       backHref="/"
-      title="Mobile Study"
-      intro={
-        <p>
-          Mobile development from basics to advanced — both iOS and
-          Android in every unit, concepts first with platform
-          specifics labeled. Normal and Accelerated plans,
-          flashcards, quiz, judged surrogate exercises, and
-          rubric-judged design practice. No Swift/Kotlin judging:
-          real app builds are unjudged local lab.
-        </p>
-      }
+      title="Mobile"
+      intro={<p>Mobile development from basics to advanced — both iOS and Android in every unit, concepts first with platform specifics labeled. Normal and Accelerated plans, lecture videos in Short and Deep-dive tiers, flashcards, quiz, automatically judged logic exercises, and design practice you judge yourself against a scoring rubric. Units are coded M1–M11 in the text; each unit heading shows its code. Swift/Kotlin apps themselves are not judged: real app builds are unjudged local practice.</p>}
     >
-      <Suspense fallback={<p>Loading…</p>}><MobileSection /></Suspense>
+      <Suspense fallback={<SectionFallback route="/mobile" />}><MobileSection /></Suspense>
     </StudyGate>
   )
 }

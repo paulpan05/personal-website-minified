@@ -4,7 +4,7 @@ import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
 import { SignUpForm } from '@/components/Study/AuthForms'
 import { getAuthEnv } from '@/lib/study/auth'
-import { authAppName, authSurface } from '@/lib/study/auth-surface'
+import { authAppName, authSurface, safeNextPath } from '@/lib/study/auth-surface'
 import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
@@ -19,9 +19,14 @@ export async function generateMetadata(): Promise<Metadata> {
   }
 }
 
-export default async function Page() {
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ next?: string }>
+}) {
   await assertAuthHost()
-  const surface = await authSurface()
+  const next = safeNextPath((await searchParams).next) ?? '/'
+  const surface = await authSurface(next)
   const host = (await headers()).get('host') ?? ''
   const env = getAuthEnv()
   const cooking = surface === 'cooking'
@@ -65,6 +70,7 @@ export default async function Page() {
               : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
+          next={next}
         />
       </Suspense>
     </StudyGate>

@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 import Link from 'next/link'
 import StudySection, {
   type SectionContext,
@@ -9,9 +10,10 @@ import {
   RubricProblemPage,
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
-import { validateEstimatorInput } from '@/lib/study/polish-logic'
+import { useEstimatorFields } from '@/lib/study/use-estimator-fields'
 import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '@/lib/study/system-design/content'
 import { practiceRoute } from '@/lib/study/sections'
+import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
 
 const SECTION = 'system-design' as const
 
@@ -24,7 +26,7 @@ export default function SystemDesignSection() {
       quiz={QUIZ}
       learnIntro={
         <p>
-          Assigned reading from vetted materials only: peer-reviewed papers,
+          Assigned reading from named materials only: peer-reviewed papers,
           canonical textbooks, university materials, RFCs, official docs.
           DDIA text is assigned, not reproduced.
         </p>
@@ -53,7 +55,7 @@ export default function SystemDesignSection() {
           render: (ctx) => <Checklist ctx={ctx} />,
         },
       ]}
-      footerNote="Vetted spine vs Primer checklist provenance is labeled throughout. Practice rubrics and model answers are original synthesis traceable to cited vetted sources; scale figures are hypothetical estimates unless sourced."
+      footerNote="Which points come from the main sources versus the Primer checklist is labeled throughout. Practice rubrics and model answers are original synthesis traceable to cited sources; scale figures are hypothetical estimates unless sourced."
     />
   )
 }
@@ -147,7 +149,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
           then compare with the model answer and save the attempt. Every
           save is a new versioned attempt; history stays reviewable on
           each prompt page. Rubrics and model answers are original
-          synthesis from the cited vetted sources.
+          synthesis from the cited sources.
         </p>
       }
     />
@@ -158,6 +160,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 export function SystemDesignProblem({ promptId }: { promptId: string }) {
   return (
     <RubricProblemPage
+      rubrics={SYSTEM_DESIGN_RUBRICS}
       section={SECTION}
       prompts={PRACTICE}
       promptId={promptId}
@@ -167,24 +170,26 @@ export function SystemDesignProblem({ promptId }: { promptId: string }) {
 }
 
 function Reference() {
-  const [dau, setDau] = useState('1000000')
-  const [perUser, setPerUser] = useState('20')
-  const [peak, setPeak] = useState('3')
-  const [bytes, setBytes] = useState('1000')
-  const fields = [
-    { label: 'DAU', value: dau, set: setDau },
-    { label: 'Requests/user/day', value: perUser, set: setPerUser },
-    { label: 'Peak factor', value: peak, set: setPeak },
-    { label: 'Bytes/request', value: bytes, set: setBytes },
-  ]
-  const validated = fields.map((f) => validateEstimatorInput(f.value, f.label))
-  const errors = validated.flatMap((v) => (v.ok ? [] : [v.error]))
-  const values = validated.map((v) => (v.ok ? v.value : 0))
+  const estimator = useEstimatorFields('system-design-envelope', [
+    ['DAU', '1000000', { min: 0, exclusiveMin: true }],
+    ['Requests/user/day', '20', { min: 0, exclusiveMin: true }],
+    ['Peak factor', '3', { min: 1 }],
+    ['Bytes/request', '1000', { min: 0, exclusiveMin: true }],
+  ])
+  const { fields, validated, errors, nums: values } = estimator
   const reqDay = values[0] * values[1]
   const avgQps = reqDay / 86400
   return (
     <section className="study-section study-reference">
       <h2>Reference</h2>
+      <ReferenceCoverage
+        units={UNITS}
+        appendix="back-of-the-envelope estimator, availability nines, powers of two, latency guidance"
+        covered={{
+          'capacity-estimation': 'estimator and powers-of-two table',
+          'observability-slos': 'availability-nines arithmetic and latency guidance',
+        }}
+      />
       <h3>Back-of-the-envelope estimator</h3>
       <p>Inputs are your hypothetical assumptions, not measured company figures.</p>
       <div className="study-estimator">

@@ -13,7 +13,7 @@ export type DraftStatus =
   | 'loading'
   | 'saved' // synced to D1
   | 'saving'
-  | 'local-only' // D1 unavailable (e.g. migration 0008 not applied yet)
+  | 'local-only' // signed out, or D1 unavailable: kept in this browser
   | 'restored'
 
 const SYNC_DEBOUNCE_MS = 800
@@ -21,11 +21,17 @@ const SYNC_DEBOUNCE_MS = 800
 /**
  * Draft persistence for one piece of in-progress work.
  * Edits save to localStorage immediately and sync to D1 debounced
- * (POST /api/drafts). On mount/key change the newest of
- * localStorage vs D1 is restored. If the drafts API is unavailable
- * (503, e.g. migration 0008 pending) drafts stay local-only and the
- * status says so — work is never silently dropped. A beforeunload
- * guard arms only while a sync is pending.
+ * (POST /api/drafts) — but only once the drafts GET has proven a
+ * signed-in session. Signed out (401) nothing is ever POSTed
+ * (F-13: draft text must not leave the device when the UI says
+ * "this device only"), pending sync is cleared, and no
+ * beforeunload warning arms for work that is safely in
+ * localStorage. On mount/key change the newest of localStorage vs
+ * D1 is restored; a local draft newer than the server copy (e.g.
+ * written signed out, then signed in) syncs up on hydration.
+ * The value resets synchronously when the key changes (language /
+ * item switch), so a previous draft can never render under the
+ * new key (F-11).
  */
 export function useDraft<T>(options: {
   kind: DraftKind
@@ -39,14 +45,44 @@ export function useDraft<T>(options: {
   const key = draftStorageKey(kind, itemId, language)
   const [value, setValueState] = useState<T>(options.initial)
   const [status, setStatus] = useState<DraftStatus>('loading')
-  const initialRef = useRef(options.initial)
   const valueRef = useRef(value)
-  const pendingRef = useRef<DraftRecord<T> | null>(null)
+  const pendingRef = useRef<{ key: string; kind: DraftKind; itemId: string; language: string; record: DraftRecord<T> } | null>(null)
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
-  const hydratedKeyRef = useRef<string | null>(null)
+  // null = session unknown yet (sync gated), false = signed out
+  // (never POST), true = signed in.
+  const signedInRef = useRef<boolean | null>(null)
+  const localSavedRef = useRef(true)
+  const keyRef = useRef(key)
+  const initialRef = useRef(options.initial)
+
+  // Key change (language/item switch): reset to this key's initial
+  // value during render, before anything paints, and drop the old
+  // key's pending sync/session knowledge.
+  /* eslint-disable react-hooks/refs -- render-phase key reset: refs must not leak the previous draft */
+  if (keyRef.current !== key) {
+    keyRef.current = key
+    initialRef.current = options.initial
+    if (pendingRef.current && signedInRef.current === true) {
+      const old = pendingRef.current
+      void fetch('/api/drafts', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ kind: old.kind, itemId: old.itemId, language: old.language, payload: old.record.payload, updatedAt: old.record.updatedAt }),
+        keepalive: true,
+      }).catch(() => undefined)
+    }
+    pendingRef.current = null
+    signedInRef.current = null
+    if (timerRef.current) clearTimeout(timerRef.current)
+    valueRef.current = options.initial
+    setValueState(options.initial)
+    setStatus('loading')
+  }
+  /* eslint-enable react-hooks/refs */
 
   const sync = useCallback(
     async (record: DraftRecord<T>, keepalive = false) => {
+      if (signedInRef.current !== true) return
       try {
         const res = await fetch('/api/drafts', {
           method: 'POST',
@@ -60,14 +96,21 @@ export function useDraft<T>(options: {
           }),
           keepalive,
         })
+        if (res.status === 401) {
+          // Session ended: stop POSTing, keep the local copy.
+          signedInRef.current = false
+          pendingRef.current = null
+          setStatus('local-only')
+          return
+        }
         if (!res.ok) throw new Error(`draft sync ${res.status}`)
-        if (pendingRef.current?.updatedAt === record.updatedAt) {
+        if (pendingRef.current?.record.updatedAt === record.updatedAt) {
           pendingRef.current = null
           setStatus('saved')
         }
       } catch {
-        // Local copy is already saved; surface local-only, keep pending
-        // so beforeunload still warns and the next edit retries.
+        // Local copy is already saved; surface local-only. The
+        // next edit (or hydration) retries the sync.
         setStatus('local-only')
       }
     },
@@ -77,7 +120,7 @@ export function useDraft<T>(options: {
   // Hydrate on mount / key change: local first (instant), then D1.
   useEffect(() => {
     let cancelled = false
-    hydratedKeyRef.current = null
+    const forKey = key
     // One-time rename migration: rubric drafts used kind 'sd-rubric'
     // before migration 0009; move the local copy to the current key.
     if (kind === 'system-design-rubric' && !window.localStorage.getItem(key)) {
@@ -90,25 +133,21 @@ export function useDraft<T>(options: {
     }
     const local = parseDraft<T>(window.localStorage.getItem(key))
     const localPick = pickNewestDraft(local, null, baselineUpdatedAt)
-    const frame = requestAnimationFrame(() => {
-      if (cancelled) return
-      setStatus('loading')
-      if (localPick) {
-        setValueState(localPick.payload)
-        valueRef.current = localPick.payload
-        setStatus('restored')
-      } else {
-        setValueState(initialRef.current)
-        valueRef.current = initialRef.current
-      }
-    })
+    if (localPick && !pendingRef.current) {
+      setValueState(localPick.payload)
+      valueRef.current = localPick.payload
+      setStatus('restored')
+    }
     void (async () => {
       let remote: DraftRecord<T> | null = null
       let remoteOk = false
+      let signedOut = false
       try {
         const params = new URLSearchParams({ kind, itemId, language })
         const res = await fetch(`/api/drafts?${params}`)
-        if (res.ok) {
+        if (res.status === 401) {
+          signedOut = true
+        } else if (res.ok) {
           remoteOk = true
           const body = (await res.json()) as {
             draft: DraftRecord<T> | null
@@ -118,28 +157,43 @@ export function useDraft<T>(options: {
       } catch {
         remoteOk = false
       }
-      if (cancelled) return
-      hydratedKeyRef.current = key
+      if (cancelled || keyRef.current !== forKey) return
+      if (signedOut) {
+        signedInRef.current = false
+        // Anything typed before the session check is local-only;
+        // it must never be POSTed (F-13).
+        pendingRef.current = null
+        if (timerRef.current) clearTimeout(timerRef.current)
+        setStatus('local-only')
+        return
+      }
+      signedInRef.current = remoteOk ? true : signedInRef.current
       const newest = pickNewestDraft(local, remote, baselineUpdatedAt)
       // Don't clobber edits made while the fetch was in flight.
-      if (newest && !pendingRef.current) {
-        if (newest !== localPick) {
-          setValueState(newest.payload)
-          valueRef.current = newest.payload
+      if (pendingRef.current) {
+        if (remoteOk) void sync(pendingRef.current.record)
+        return
+      }
+      if (newest && newest !== localPick) {
+        setValueState(newest.payload)
+        valueRef.current = newest.payload
+        try {
           window.localStorage.setItem(key, JSON.stringify(newest))
-          setStatus('restored')
-        } else if (localPick) {
-          setStatus(remoteOk ? 'saved' : 'local-only')
-        } else {
-          setStatus(remoteOk ? 'saved' : 'local-only')
+        } catch {
+          // Storage full/blocked: server copy still restored.
         }
-      } else if (!pendingRef.current) {
+        setStatus('restored')
+      } else if (newest && remoteOk && newest.updatedAt !== remote?.updatedAt) {
+        // Local draft is newer than the server copy (written signed
+        // out or on another device): sync it up now.
+        pendingRef.current = { key, kind, itemId, language, record: newest }
+        void sync(newest)
+      } else {
         setStatus(remoteOk ? 'saved' : 'local-only')
       }
     })()
     return () => {
       cancelled = true
-      cancelAnimationFrame(frame)
     }
     // initial/baseline are mount-time inputs for this key.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -159,35 +213,53 @@ export function useDraft<T>(options: {
       }
       try {
         window.localStorage.setItem(key, JSON.stringify(record))
+        localSavedRef.current = true
       } catch {
-        // Storage full/blocked: D1 sync below still runs.
+        localSavedRef.current = false
       }
-      pendingRef.current = record
+      if (signedInRef.current === false) {
+        // Signed out: localStorage is the whole story.
+        pendingRef.current = null
+        setStatus('local-only')
+        return
+      }
+      pendingRef.current = { key, kind, itemId, language, record }
       setStatus('saving')
       if (timerRef.current) clearTimeout(timerRef.current)
       timerRef.current = setTimeout(() => void sync(record), SYNC_DEBOUNCE_MS)
     },
-    [key, sync],
+[key, kind, itemId, language, sync],
   )
 
-  // Flush pending sync on page hide; warn on unload only if unsynced.
+  // Flush pending sync on page hide. Warn on unload only when the
+  // work is genuinely unsaved anywhere (localStorage write failed
+  // and the server sync has not landed) — a locally saved draft
+  // must never trigger a false "Leave site?" (F-13).
   useEffect(() => {
     const onBeforeUnload = (e: BeforeUnloadEvent) => {
-      if (pendingRef.current) {
+      if (pendingRef.current && !localSavedRef.current) {
         e.preventDefault()
-        void sync(pendingRef.current, true)
       }
+      if (pendingRef.current) void sync(pendingRef.current.record, true)
     }
     const onPageHide = () => {
-      if (pendingRef.current) void sync(pendingRef.current, true)
+      if (pendingRef.current) void sync(pendingRef.current.record, true)
+    }
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden' && pendingRef.current) {
+        if (timerRef.current) clearTimeout(timerRef.current)
+        void sync(pendingRef.current.record, true)
+      }
     }
     window.addEventListener('beforeunload', onBeforeUnload)
     window.addEventListener('pagehide', onPageHide)
+    document.addEventListener('visibilitychange', onVisibility)
     return () => {
       window.removeEventListener('beforeunload', onBeforeUnload)
       window.removeEventListener('pagehide', onPageHide)
+      document.removeEventListener('visibilitychange', onVisibility)
       if (timerRef.current) clearTimeout(timerRef.current)
-      if (pendingRef.current) void sync(pendingRef.current, true)
+      if (pendingRef.current) void sync(pendingRef.current.record, true)
     }
   }, [sync])
 

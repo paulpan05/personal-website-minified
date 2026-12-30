@@ -212,7 +212,7 @@ function useEtchState(): { ctx: SectionContext | null; error: string } {
 
   if (!state) return { ctx: null, error }
   return {
-    ctx: { state, post, reload: load, openUnit: () => {} },
+    ctx: { state, signedOut: localMode, post, reload: load, openUnit: () => {} },
     error,
   }
 }

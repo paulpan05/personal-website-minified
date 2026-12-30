@@ -364,22 +364,44 @@ export function lectureCountsLine(counts: LectureTierCounts): string | null {
   return `Lecture videos uploaded: ${tiers.join(' · ')}`
 }
 
-let cachedMetadata: Promise<VideoMetadata> | null = null
+export interface VideoMetadataResult {
+  metadata: VideoMetadata
+  /** True when the fetch failed (network/HTTP) — distinct from a
+   * successful fetch that simply has no lectures yet (F-30). */
+  error: boolean
+}
+
+let cachedMetadata: Promise<VideoMetadataResult> | null = null
 
 /**
  * Fetch the aggregated metadata once per page load (module-level
- * cache shared by every component). Failures resolve to empty
- * metadata so callers render the empty state, never an error page.
+ * cache shared by every component). Failures resolve with
+ * `error: true` and are NOT cached, so a retry can succeed;
+ * callers must not report a fetch failure as "videos still
+ * generating".
  */
-export function fetchVideoMetadata(): Promise<VideoMetadata> {
+export function fetchVideoMetadataResult(): Promise<VideoMetadataResult> {
   cachedMetadata ??= fetch('/api/video-metadata', {
     headers: { accept: 'application/json' },
   })
-    .then(async (response) =>
-      normalizeVideoMetadata(await response.json().catch(() => null)),
-    )
-    .catch(() => EMPTY_VIDEO_METADATA)
+    .then(async (response) => {
+      if (!response.ok) throw new Error(`video-metadata ${response.status}`)
+      return {
+        metadata: normalizeVideoMetadata(
+          await response.json().catch(() => null),
+        ),
+        error: false,
+      }
+    })
+    .catch(() => {
+      cachedMetadata = null
+      return { metadata: EMPTY_VIDEO_METADATA, error: true }
+    })
   return cachedMetadata
+}
+
+export function fetchVideoMetadata(): Promise<VideoMetadata> {
+  return fetchVideoMetadataResult().then((r) => r.metadata)
 }
 
 /** Same-origin API URL for a lecture file (signed-token gated). */

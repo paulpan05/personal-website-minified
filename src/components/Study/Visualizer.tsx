@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { CitationLine } from '@/components/Study/CitationLine'
+import { onTabListKeyDown } from '@/components/Study/tablist'
 import {
   PRESETS, VISUALIZERS, VISUALIZER_BY_ID, parseCustomArray, presetArray, traceFor,
   type Preset, type TraceStep, type VisualizerId,
@@ -34,13 +35,64 @@ export default function Visualizer({ initialAlgo = 'quicksort', initialMode = 'l
     const s = Number(searchParams.get('seed'))
     return Number.isFinite(s) && searchParams.get('seed') ? s : 42
   })
-  const [custom, setCustom] = useState('')
+  // Custom input/target/step/speed restore from the share URL
+  // first, then this browser's last settings (F-12).
+  const stored = (() => {
+    if (typeof window === 'undefined') return null
+    try {
+      return JSON.parse(
+        window.localStorage.getItem('study:visualizer-settings') ?? 'null',
+      ) as Record<string, unknown> | null
+    } catch {
+      return null
+    }
+  })()
+  const urlCustom = searchParams.get('custom')
+  const initialCustom =
+    urlCustom ??
+    (typeof stored?.custom === 'string' ? stored.custom : '')
+  const [custom, setCustom] = useState(initialCustom)
   const [customError, setCustomError] = useState('')
-  const [customValues, setCustomValues] = useState<number[] | null>(null)
-  const [target, setTarget] = useState(28)
-  const [stepIdx, setStepIdx] = useState(0)
+  const [customValues, setCustomValues] = useState<number[] | null>(() => {
+    if (!initialCustom) return null
+    const parsed = parseCustomArray(initialCustom)
+    return parsed.error ? null : (parsed.values ?? null)
+  })
+  const [target, setTarget] = useState(() => {
+    const fromUrl = Number(searchParams.get('target'))
+    if (searchParams.get('target') && Number.isFinite(fromUrl)) return fromUrl
+    return typeof stored?.target === 'number' ? stored.target : 28
+  })
+  const [stepIdx, setStepIdx] = useState(() => {
+    const fromUrl = Number(searchParams.get('step'))
+    return searchParams.get('step') && Number.isFinite(fromUrl) && fromUrl >= 0
+      ? Math.floor(fromUrl)
+      : 0
+  })
   const [playing, setPlaying] = useState(false)
-  const [speed, setSpeed] = useState(1)
+  const [speed, setSpeed] = useState(() => {
+    const fromUrl = Number(searchParams.get('speed'))
+    if ([0.5, 1, 2, 4].includes(fromUrl)) return fromUrl
+    return typeof stored?.speed === 'number' ? stored.speed : 1
+  })
+  const [scaleKernel, setScaleKernel] = useState<ScaleKernel>(() => {
+    const fromUrl = searchParams.get('kernel')
+    if (SCALE_KERNELS.some((k) => k.id === fromUrl)) return fromUrl as ScaleKernel
+    return typeof stored?.kernel === 'string' &&
+      SCALE_KERNELS.some((k) => k.id === stored.kernel)
+      ? (stored.kernel as ScaleKernel)
+      : 'bitonic-sort'
+  })
+  const [scaleN, setScaleN] = useState(() => {
+    const fromUrl = Number(searchParams.get('n'))
+    if ([65536, 262144, 1048576].includes(fromUrl)) return fromUrl
+    return typeof stored?.n === 'number' ? stored.n : 262144
+  })
+  const [scaleSeed, setScaleSeed] = useState(() => {
+    const fromUrl = Number(searchParams.get('scaleSeed'))
+    if (searchParams.get('scaleSeed') && Number.isFinite(fromUrl)) return fromUrl
+    return typeof stored?.scaleSeed === 'number' ? stored.scaleSeed : 42
+  })
 
   const meta = VISUALIZER_BY_ID.get(algo)!
   const input = useMemo(
@@ -49,18 +101,46 @@ export default function Visualizer({ initialAlgo = 'quicksort', initialMode = 'l
   const steps = useMemo(() => traceFor(algo, input, target), [algo, input, target])
   const step = steps[Math.min(stepIdx, steps.length - 1)]
 
-  // Reflect state in the URL so a configuration is bookmarkable and
-  // Back/refresh restore it (replaceState: no history spam per step).
+  // Reflect the full state in the URL so a shared link reproduces
+  // it exactly — custom array, target, step, speed, and Scale
+  // kernel/n/seed included (F-12) — and persist settings locally.
+  // On the standalone route the path canonicalizes to the selected
+  // algorithm instead of keeping a stale slug (F-35).
   useEffect(() => {
     const url = new URL(window.location.href)
+    if (url.pathname.startsWith('/dsa/visualize/')) {
+      url.pathname = `/dsa/visualize/${algo}`
+    }
     url.searchParams.set('mode', mode)
     url.searchParams.set('algo', algo)
     if (mode === 'learn') {
       url.searchParams.set('preset', preset)
       url.searchParams.set('seed', String(seed))
+      url.searchParams.set('target', String(target))
+      url.searchParams.set('step', String(stepIdx))
+      url.searchParams.set('speed', String(speed))
+      if (customValues) url.searchParams.set('custom', customValues.join(' '))
+      else url.searchParams.delete('custom')
+    } else {
+      url.searchParams.set('kernel', scaleKernel)
+      url.searchParams.set('n', String(scaleN))
+      url.searchParams.set('scaleSeed', String(scaleSeed))
     }
     window.history.replaceState(null, '', url)
-  }, [mode, algo, preset, seed])
+    try {
+      window.localStorage.setItem(
+        'study:visualizer-settings',
+        JSON.stringify({
+          custom: customValues ? customValues.join(' ') : '',
+          target,
+          speed,
+          kernel: scaleKernel,
+          n: scaleN,
+          scaleSeed,
+        }),
+      )
+    } catch { /* storage unavailable */ }
+  }, [mode, algo, preset, seed, target, stepIdx, speed, customValues, scaleKernel, scaleN, scaleSeed])
 
   // Reset the player when the trace identity changes (render-time
   // state adjustment, per React docs — not an effect).
@@ -92,16 +172,25 @@ export default function Visualizer({ initialAlgo = 'quicksort', initialMode = 'l
 
   return (
     <div className="viz">
-      <div className="viz-modes" role="tablist" aria-label="Visualizer mode">
-        <button type="button" role="tab" aria-selected={mode === 'learn'}
+      <div className="viz-modes" role="tablist" aria-label="Visualizer mode" onKeyDown={onTabListKeyDown}>
+        <button type="button" role="tab" aria-selected={mode === 'learn'} tabIndex={mode === 'learn' ? 0 : -1}
           className={mode === 'learn' ? 'viz-pill viz-pill-on' : 'viz-pill'}
           onClick={() => setMode('learn')}>Learn — step-by-step trace</button>
-        <button type="button" role="tab" aria-selected={mode === 'scale'}
+        <button type="button" role="tab" aria-selected={mode === 'scale'} tabIndex={mode === 'scale' ? 0 : -1}
           className={mode === 'scale' ? 'viz-pill viz-pill-on' : 'viz-pill'}
           onClick={() => setMode('scale')}>Scale — WebGPU parallel lab</button>
       </div>
 
-      {mode === 'scale' ? <ScaleMode /> : (
+            {mode === 'scale' ? (
+        <ScaleMode
+          kernel={scaleKernel}
+          setKernel={setScaleKernel}
+          n={scaleN}
+          setN={setScaleN}
+          seed={scaleSeed}
+          setSeed={setScaleSeed}
+        />
+      ) : (
         <>
           <div className="viz-algos" role="group" aria-label="Algorithm">
             {VISUALIZERS.map((v) => (
@@ -192,8 +281,12 @@ export default function Visualizer({ initialAlgo = 'quicksort', initialMode = 'l
                 ))}
               </dl>
               <p className="viz-meta">
-                Deep link: <Link href={`/dsa/visualize/${algo}?mode=learn&preset=${preset}&seed=${seed}`}>
-                  /dsa/visualize/{algo}</Link>
+                Deep link:{' '}
+                <Link
+                  href={`/dsa/visualize/${algo}?mode=learn&preset=${preset}&seed=${seed}&target=${target}&step=${stepIdx}&speed=${speed}${customValues ? `&custom=${encodeURIComponent(customValues.join(' '))}` : ''}`}
+                >
+                  /dsa/visualize/{algo} (carries custom input, target, step)
+                </Link>
               </p>
             </div>
           </div>
@@ -289,10 +382,21 @@ function UnionFindView({ step }: { step: TraceStep }) {
   )
 }
 
-function ScaleMode() {
-  const [kernel, setKernel] = useState<ScaleKernel>('bitonic-sort')
-  const [n, setN] = useState(262144)
-  const [seed, setSeed] = useState(42)
+function ScaleMode({
+  kernel,
+  setKernel,
+  n,
+  setN,
+  seed,
+  setSeed,
+}: {
+  kernel: ScaleKernel
+  setKernel: (kernel: ScaleKernel) => void
+  n: number
+  setN: (n: number) => void
+  seed: number
+  setSeed: (seed: number) => void
+}) {
   const [adapterInfo, setAdapterInfo] = useState<AdapterInfo | null>(null)
   // One manager per mount: it owns adapter/device reuse across runs
   // (a GPUAdapter is consumed by requestDevice in Chrome).

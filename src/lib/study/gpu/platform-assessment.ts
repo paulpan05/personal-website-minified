@@ -17,6 +17,17 @@ import { GPU_PLATFORM_TABLES } from './platform-tables'
  * guarantee/support distinctions its rows and pitfalls name.
  * Counts are an output of table coverage, never a quota. unitId
  * carries `<family>/<platform>`; progress section 'gpu-platforms'.
+ *
+ * Answer-cue discipline (Dec 30, 2026 audit F-38/F-40): every
+ * option in an item carries the same form, so formatting cannot
+ * mark the key. Q1 options are the same row note under four
+ * guarantee labels (only the label discriminates); Q2 distractors
+ * are the same family's documented pitfalls on other platform
+ * tracks, chosen for comparable length; Q3 options are four
+ * parallel support-status statements with the facility detail in
+ * the explanation. No option is the lone carrier of "(label: …)",
+ * a "Partially/Not supported:" prefix, or the shortest text by
+ * construction.
  */
 
 const SOURCE_ID: Record<GpuPlatform, string> = {
@@ -66,6 +77,26 @@ function sourceRef(family: string, platform: GpuPlatform, locator: string) {
   }
 }
 
+const GUARANTEE_LABELS = [
+  'documented',
+  'implementation-note',
+  'not-guaranteed',
+  // The classic misreading: assuming a facility behaves identically
+  // on every platform. Not a label the tables ever assign.
+  'guaranteed-everywhere',
+] as const
+
+const SUPPORT_OPTIONS: Record<string, string> = {
+  supported:
+    'Fully supported on this platform with its own complete API surface.',
+  partial:
+    'Partially supported on this platform, with gaps the track states.',
+  'not-supported':
+    'Not supported on this platform; the absence is stated explicitly.',
+  'compatibility-layer':
+    'Supported only through a third-party compatibility layer here.',
+}
+
 function build(): { cards: Flashcard[]; quiz: QuizQuestion[] } {
   const cards: Flashcard[] = []
   const quiz: QuizQuestion[] = []
@@ -86,75 +117,104 @@ function build(): { cards: Flashcard[]; quiz: QuizQuestion[] } {
           unitId,
           front: `${label} · ${family.title} · ${row.group}: ${row.op} — semantics and guarantee?`,
           back: `${row.note} Guarantee: ${row.guarantee}${row.complexity !== '—' ? ` · Cost: ${row.complexity}` : ''}.`,
-          ...sourceRef(family.id, platform, `${family.title} (${label})`),
+          ...sourceRef(
+            family.id,
+            platform,
+            `${family.title} (${label}): ${row.op}`,
+          ),
         })
       })
       // Quiz 1: guarantee discrimination on the least-guaranteed row.
+      // All four options state the same note; only the guarantee
+      // label differs, so neither length nor a lone "(label: …)"
+      // suffix can mark the key.
       const weakest =
         rows.find((row) => row.guarantee === 'not-guaranteed') ??
         rows.find((row) => row.guarantee === 'implementation-note') ??
         rows[0]
       if (weakest) {
-        const correct = `${weakest.note} (label: ${weakest.guarantee})`
-        const distractors = [
-          'It is guaranteed identical on every GPU platform.',
-          'It synchronizes the whole device/grid.',
-          'It is not supported on this platform at all.',
-        ]
         const correctIdx = (family.id.length + platform.length) % 4
-        const options = [...distractors]
-        options.splice(correctIdx, 0, correct)
+        const labels = GUARANTEE_LABELS.filter(
+          (l) => l !== weakest.guarantee,
+        )
+        const options = labels.map(
+          (l) => `${weakest.note} (label: ${l})`,
+        )
+        options.splice(
+          correctIdx,
+          0,
+          `${weakest.note} (label: ${weakest.guarantee})`,
+        )
         quiz.push({
           id: `gpuplat-${family.id}-${platform}-q1`,
           unitId,
           question: `${label} · ${family.title}: which statement about “${weakest.op}” is correct?`,
           options,
           correct: correctIdx,
-          explanation: `The table labels this ${weakest.guarantee}: ${table.guaranteeLegend[weakest.guarantee]}. Cross-platform identity, implicit device synchronization, and absence are the three classic misreadings.`,
-          ...sourceRef(family.id, platform, `${family.title} (${label})`),
+          explanation: `The table labels this ${weakest.guarantee}: ${table.guaranteeLegend[weakest.guarantee]}. The other labels overclaim: documented means the specification states it, implementation-note means current implementations do it without a portable promise, and no row is guaranteed identical on every platform.`,
+          ...sourceRef(
+            family.id,
+            platform,
+            `${family.title} (${label}): ${weakest.op}`,
+          ),
         })
       }
-      // Quiz 2: pitfall discrimination.
+      // Quiz 2: pitfall discrimination. Distractors are the same
+      // family's documented pitfalls on other platform tracks —
+      // same statement form, comparable length (nearest lengths
+      // chosen deterministically) — so the key is not the lone
+      // short failure-mode text among idiom/order/facility prose.
       const pitfall = table.entry.pitfalls[0]
       if (pitfall) {
+        const others = GPU_PLATFORMS.filter((p) => p !== platform)
+          .map((p) => GPU_PLATFORM_TABLES[family.id]?.[p]?.entry.pitfalls[0])
+          .filter((p): p is string => Boolean(p) && p !== pitfall)
+          .sort(
+            (a, b) =>
+              Math.abs(a.length - pitfall.length) -
+                Math.abs(b.length - pitfall.length) ||
+              a.localeCompare(b),
+          )
+        const distractors = [...new Set(others)].slice(0, 3)
         const correctIdx = (family.id.length * 2 + platform.length) % 4
-        const options = [
-          table.entry.idiom,
-          table.entry.orderSemantics,
-          `Facility: ${table.entry.facility}.`,
-        ]
+        const options = [...distractors]
         options.splice(correctIdx, 0, pitfall)
         quiz.push({
           id: `gpuplat-${family.id}-${platform}-q2`,
           unitId,
-          question: `${label} · ${family.title}: which of these is a documented pitfall?`,
+          question: `${label} · ${family.title}: which of these is the documented pitfall for this track?`,
           options,
           correct: correctIdx,
-          explanation: `Pitfall: ${pitfall} The other options are the idiom, the ordering semantics, and the facility description — none is a failure mode.`,
-          ...sourceRef(family.id, platform, `${family.title} (${label})`),
+          explanation: `Pitfall on the ${label} track: ${pitfall} The other options are documented pitfalls for this family on other platform tracks, not this one.`,
+          ...sourceRef(
+            family.id,
+            platform,
+            `${family.title} (${label}): pitfalls`,
+          ),
         })
       }
-      // Quiz 3 (only where support is not full): support-status discrimination.
+      // Quiz 3 (only where support is not full): support-status
+      // discrimination. Four parallel status statements of
+      // comparable length; the facility detail that proves the
+      // status lives in the explanation, not only in the key.
       if (table.support !== 'supported') {
-        const correct =
-          table.support === 'not-supported'
-            ? `Not supported: ${table.entry.facility}.`
-            : `Partially supported: ${table.entry.facility}.`
         const correctIdx = (family.id.length + platform.length * 3) % 4
-        const options = [
-          'Fully supported with the same API shape as the other platforms.',
-          'Supported only through a third-party compatibility layer.',
-          'Supported, but hidden behind a toggle that hides other tracks.',
-        ]
-        options.splice(correctIdx, 0, correct)
+        const options = Object.entries(SUPPORT_OPTIONS)
+          .filter(([status]) => status !== table.support)
+          .map(([, text]) => text)
+        options.splice(correctIdx, 0, SUPPORT_OPTIONS[table.support])
         quiz.push({
           id: `gpuplat-${family.id}-${platform}-q3`,
           unitId,
           question: `${label} · ${family.title}: what is the support status?`,
           options,
           correct: correctIdx,
-          explanation: `The track states it explicitly rather than omitting the combination: ${correct}`,
-          ...sourceRef(family.id, platform, `${family.title} (${label})`),
+          explanation: `The track states it explicitly rather than omitting the combination: ${table.entry.facility}`,
+          ...sourceRef(
+            family.id,
+            platform,
+            `${family.title} (${label}): support status`,
+          ),
         })
       }
     }

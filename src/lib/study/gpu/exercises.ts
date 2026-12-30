@@ -27,7 +27,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     inputFormat:
       'First line: integer T. Each of the next T lines: peakTflops bandwidthGBs flops bytes (numbers; flops and bytes may be large).',
     outputFormat:
-      'T lines, each: bound with exactly 3 decimal places, a space, then memory-bound or compute-bound.',
+      'T lines, each: bound with exactly 3 decimal places, a space, then memory-bound or compute-bound. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
       '1 <= T <= 1000',
       'peakTflops > 0, bandwidthGBs > 0, bytes > 0, flops >= 0',
@@ -72,18 +72,18 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     title: 'Transaction Counting',
     difficulty: 'Medium',
     statement:
-      'A warp of 32 lanes reads global memory: lane i reads the 4-byte element at byte address offset + i*stride. Count the distinct 32-byte sectors touched. Separately, the warp reads on-chip scratchpad memory: lane i reads 4-byte word index i*bankStride, where bank = wordIndex mod 32. Report the bank-conflict degree: the maximum number of lanes hitting one bank at distinct addresses. Lanes reading the same address broadcast and count once (so bankStride = 0 gives degree 1).',
+      'A warp of 32 lanes reads global memory: lane i reads the 4-byte element at byte address offset + i*stride, covering bytes offset + i*stride through offset + i*stride + 3. Count the distinct 32-byte sectors touched by any of those bytes: an unaligned read that straddles a sector boundary touches both sectors (for example, stride 0 and offset 31 touches sectors 0 and 1). Separately, the warp reads on-chip scratchpad memory: lane i reads 4-byte word index i*bankStride, where bank = wordIndex mod 32. Report the bank-conflict degree: the maximum number of lanes hitting one bank at distinct addresses. Lanes reading the same address broadcast and count once (so bankStride = 0 gives degree 1).',
     inputFormat: 'One line: strideBytes offsetBytes bankStrideWords (integers).',
     outputFormat: 'One line: sectors conflictDegree.',
     constraints: [
       '0 <= strideBytes <= 10^6, 0 <= offsetBytes <= 10^6, 0 <= bankStrideWords <= 10^6',
-      'Sector of an address is floor(address / 32); addresses are non-negative',
+      'Sector of a byte address is floor(address / 32); addresses are non-negative and need not be aligned',
     ],
     sampleInput: '4 0 32\n',
     sampleOutput: '4 32\n',
     hints: [
       'Coalesced float reads (stride 4, offset 0) touch 128 bytes = 4 sectors; column access to a 32-wide tile is the 32-way conflict.',
-      'For banks, group lanes by bank but collapse identical addresses first.',
+      'For banks, group lanes by bank but collapse identical addresses first. For sectors, count both sectors of a straddling 4-byte read.',
     ],
     sources: [GPU_SOURCES.cudaBestPractices, GPU_SOURCES.pmpp],
     ...bestPracticesRef('Ch. 9, Memory Optimizations (coalesced access; on-chip scratchpad memory bank conflicts)'),
@@ -98,7 +98,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     inputFormat:
       'One line: threadsPerWorkgroup regsPerThread scratchpadPerWorkgroupKB maxThreadsPerComputeUnit maxWorkgroupsPerComputeUnit regsPerComputeUnit scratchpadPerComputeUnitKB maxWarpsPerComputeUnit.',
     outputFormat:
-      'One line: workgroups activeWarps occupancyPercent (exactly 2 decimals) limiter, where limiter is registers, scratchpad, threads, or workgroups.',
+      'One line: workgroups activeWarps occupancyPercent (exactly 2 decimals) limiter, where limiter is registers, scratchpad, threads, or workgroups. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
       'threadsPerWorkgroup >= 1; all other values >= 0; maxWarpsPerComputeUnit >= 1',
       'Scratchpad values are integers (KB); a workgroup that fits nowhere gives 0 workgroups and 0.00 percent',
@@ -121,7 +121,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
       'GEMM C = A·B with A M×K, B K×N, element size elemBytes. FLOPs = 2*M*N*K. Naive kernel element loads = 2*M*N*K (each output loads a row and a column). Tiled kernel with TILE=tile: each A element is loaded ceil(N/tile) times and each B element ceil(M/tile) times, so tiled element loads = M*K*ceil(N/tile) + K*N*ceil(M/tile). Report FLOPs, naive bytes, tiled bytes, and tiled arithmetic intensity (FLOPs / tiled bytes).',
     inputFormat: 'One line: M K N tile elemBytes (integers).',
     outputFormat:
-      'One line: flops naiveBytes tiledBytes intensity (exactly 3 decimal places).',
+      'One line: flops naiveBytes tiledBytes intensity (exactly 3 decimal places). Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
       '1 <= M, K, N <= 100000; 1 <= tile <= 1024; elemBytes is 1, 2, 4, or 8',
       'Use 64-bit integers: FLOPs can reach 2*10^15',
@@ -129,7 +129,7 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     sampleInput: '1024 1024 1024 32 4\n',
     sampleOutput: '2147483648 8589934592 268435456 8.000\n',
     hints: [
-      'Square case check: tiling divides traffic by tile (32× in the sample), intensity becomes tile/2 FLOP/byte in FP32... verify: 2N³ FLOPs over 2N²·(N/tile)·4 bytes.',
+      'Square case check: tiling divides traffic by tile (32× in the sample), and intensity becomes tile/4 FLOP/byte in FP32: 2N³ FLOPs over 2N²·(N/tile)·4 bytes, so tile 32 gives 8.000.',
       'Ceiling division handles non-multiple dimensions; skinny shapes (M=1) get almost no reuse.',
     ],
     sources: [GPU_SOURCES.pmpp, GPU_SOURCES.cudaBestPractices],
@@ -167,9 +167,10 @@ export const GPU_EXERCISES: ExercisePublic[] = [
       'Single-query scaled dot-product attention: scores s_i = dot(q, K_i) / sqrt(d) for i in 0..n-1, output = sum_i softmax(s)_i * V_i. Process keys in workgroups of blockSize using online softmax (running max, running sum, rescaling) so the computation is numerically stable for large scores; the result must equal exact softmax attention. Print 0.000000 rather than -0.000000 for values that round to zero.',
     inputFormat:
       'First line: d n blockSize. Second line: d numbers (query). Next n lines: d numbers each (keys). Next n lines: d numbers each (values).',
-    outputFormat: 'One line: d output numbers, each with exactly 6 decimal places.',
+    outputFormat: 'One line: d output numbers, each with exactly 6 decimal places. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
-      '1 <= d <= 128, 1 <= n <= 100000, 1 <= blockSize <= n',
+      '1 <= d <= 128, 1 <= n <= 100000, 1 <= blockSize <= n, n * d <= 1000000',
+      'Stream key/value rows (storing scores is fine); storing all keys and values as language-level floats can exceed the 256 MB judge limit',
       'Scores can be as large as 1000 in magnitude: naive exp(s) overflows; stability is required, not optional',
       'Inputs are decimal numbers; use double precision',
     ],
@@ -190,10 +191,10 @@ export const GPU_EXERCISES: ExercisePublic[] = [
     title: 'Ring All-Reduce Cost Model',
     difficulty: 'Medium',
     statement:
-      'Alpha–beta cost model for all-reduce of S megabytes across n ranks, per-step latency alpha microseconds, link bandwidth beta GB/s (1 GB = 1000 MB). Ring: bytes per rank = 2*(n-1)/n*S MB, time = 2*(n-1)*alpha + bytesPerRank/beta*1000 microseconds. Tree (simplified): steps = 2*ceil(log2(n)) (0 when n = 1), time = steps*alpha + 2*S/beta*1000 microseconds. Report ring bytes per rank, ring time, tree time, and which is faster (ring, tree, or tie on exact equality).',
+      'Alpha–beta cost model for all-reduce of S megabytes across n ranks, per-step latency alpha microseconds, link bandwidth beta GB/s (1 GB = 1000 MB). Ring: bytes per rank = 2*(n-1)/n*S MB, time = 2*(n-1)*alpha + bytesPerRank/beta*1000 microseconds. Tree (simplified): steps = 2*ceil(log2(n)) (0 when n = 1), time = steps*alpha + 2*S/beta*1000 microseconds. Report ring bytes per rank, ring time, tree time, and which is faster (ring, tree, or tie on exact equality of the unrounded times). When n = 1 both times are defined as 0 (tie), overriding the tree formula above.',
     inputFormat: 'One line: n S alpha beta (n integer; S, alpha, beta numbers).',
     outputFormat:
-      'One line: bytesPerRankMB (exactly 4 decimals) ringUs (exactly 3 decimals) treeUs (exactly 3 decimals) faster.',
+      'One line: bytesPerRankMB (exactly 4 decimals) ringUs (exactly 3 decimals) treeUs (exactly 3 decimals) faster. Rounding: fixed-decimal values are rounded half-to-even on the exact double-precision result (Python format / C++ iostream / Go fmt default); Java and JavaScript default formatting rounds half-up, so implement half-to-even explicitly in those languages.',
     constraints: [
       '1 <= n <= 100000, S >= 0, alpha >= 0, beta > 0',
       'n = 1 is the degenerate case: zero bytes, zero time, tie',

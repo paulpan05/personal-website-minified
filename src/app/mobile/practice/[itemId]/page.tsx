@@ -29,8 +29,9 @@ export async function generateMetadata({
     description:
       item?.kind === 'prompt'
         ? 'Mobile trace/design/diagnosis prompt, self-judged against a rubric.'
-        : 'Judged mobile surrogate-logic exercise (no Swift/Kotlin judging).',
+        : 'Mobile logic exercise, judged automatically (no Swift/Kotlin judging).',
     robots: { index: false, follow: false },
+    alternates: { canonical: './' },
   }
 }
 
@@ -46,13 +47,14 @@ export default async function MobileProblemPage({
   const unit = UNITS.find((u) => u.id === item.unitId)
   return (
     <StudyGate
-      backHref="/"
-      title="Mobile Study"
+      backHref="/mobile"
+      backLabel="Mobile"
+      title={item.title}
       intro={
         <p>
           {item.kind === 'prompt'
-            ? 'Rubric-judged practice prompt. Answers autosave as a draft while you write.'
-            : 'Judged surrogate-logic exercise. Drafts autosave per language; hidden tests run server-side in the judge container.'}
+            ? 'Mobile practice prompt, judged by you against a scoring rubric. Answers autosave as a draft while you write.'
+            : 'Mobile logic exercise, judged automatically (Swift/Kotlin apps themselves are not judged). Drafts autosave per language; hidden tests run server-side.'}
           {unit ? ` · ${unit.title}` : ''}
         </p>
       }

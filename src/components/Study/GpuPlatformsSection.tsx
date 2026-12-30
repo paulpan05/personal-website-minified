@@ -7,7 +7,7 @@ import {
   formatLectureTime,
   gpuPlatformLecturesFor,
 } from '@/lib/study/lectures'
-import { useVideoMetadata } from '@/lib/study/use-video-metadata'
+import { useVideoMetadataState } from '@/lib/study/use-video-metadata'
 import {
   GPU_PLATFORMS,
   GPU_PLATFORM_FAMILIES,
@@ -43,7 +43,8 @@ function TableRows({ title, rows }: { title: string; rows: GpuPlatformTableRow[]
   if (rows.length === 0) return null
   return (
     <>
-      <h5>{title}</h5>
+      <h4>{title}</h4>
+      <p className="study-table-hint">Table: all columns fit — scroll sideways if text is enlarged.</p>
       <div className="study-lib-table-wrap">
         <table className="study-lib-table">
           <thead>
@@ -78,30 +79,30 @@ function ReferenceTable({ table }: { table: GpuPlatformReferenceTable }) {
   const { entry } = table
   return (
     <div className="study-lib-reference">
-      <h4>
+      <h3>
         Reference — {entry.platform}
         {table.support !== 'supported' ? ` (${table.support})` : ''}
-      </h4>
+      </h3>
       <p>
         <strong>Facility:</strong> <code>{entry.facility}</code>
       </p>
-      <h5>Imports / includes</h5>
+      <h4>Imports / includes</h4>
       <pre className="study-lib-code">{entry.imports.join('\n')}</pre>
       <p className="study-unit-meta">{entry.versions}</p>
       <TableRows title="Constructions / setup" rows={entry.constructions} />
       <TableRows title="Calls / dispatch" rows={entry.operations} />
       <TableRows title="Internals / execution model" rows={entry.internals} />
-      <h5>Order semantics</h5>
+      <h4>Order semantics</h4>
       <p>{entry.orderSemantics}</p>
-      <h5>Pitfalls</h5>
+      <h4>Pitfalls</h4>
       <ul>
         {entry.pitfalls.map((p) => (
           <li key={p}>{p}</li>
         ))}
       </ul>
-      <h5>Idiom</h5>
+      <h4>Idiom</h4>
       <p>{entry.idiom}</p>
-      <h5>Sources</h5>
+      <h4>Sources</h4>
       <ul>
         {entry.sources.map((s) => (
           <li key={s}>{s}</li>
@@ -132,7 +133,8 @@ export default function GpuPlatformsSection() {
   const router = useRouter()
   const searchParams = useSearchParams()
   const platforms = GPU_PLATFORMS
-  const videoMetadata = useVideoMetadata()
+  const { metadata: videoMetadata, error: metadataError, retry: retryMetadata } =
+    useVideoMetadataState()
 
   const familyId = searchParams.get('family') ?? ''
   const family = gpuPlatformFamily(familyId)
@@ -204,7 +206,7 @@ export default function GpuPlatformsSection() {
             })}
           </div>
           <div className="study-video-slot">
-            <h4>{GPU_PLATFORM_LABELS[detailPlatform]} lectures</h4>
+            <h3>{GPU_PLATFORM_LABELS[detailPlatform]} lectures</h3>
             {lectures ? (
               <LecturePlayer
                 section="gpu"
@@ -216,6 +218,12 @@ export default function GpuPlatformsSection() {
                 progressItemId={`gpu-platforms:${family.id}:${detailPlatform}`}
                 mediaScope={`gpu-platform:${family.id}:${detailPlatform}`}
               />
+            ) : metadataError ? (
+              <p className="study-video-empty" role="alert">
+                Lecture list failed to load — videos may exist; this is
+                a loading error, not a missing upload.{' '}
+                <button type="button" onClick={retryMetadata}>Retry</button>
+              </p>
             ) : videoMetadata === null ? (
               <p className="study-video-empty">◐ Loading lecture videos…</p>
             ) : (
@@ -234,14 +242,22 @@ export default function GpuPlatformsSection() {
               arrives with its videos.
             </p>
           )}
+          <p className="study-unit-meta">
+            Practice scope: flashcards and quiz below cover only the{' '}
+            {GPU_PLATFORM_LABELS[detailPlatform]} track for this
+            family — other platforms have their own decks on their
+            track pages.
+          </p>
           <LibraryAssessment
+            key={gpuPlatformUnitId(family.id, detailPlatform)}
+            practiceScope={detailPlatform}
             familyId={gpuPlatformUnitId(family.id, detailPlatform)}
             section="gpu-platforms"
             allCards={GPU_PLATFORM_CARDS}
             allQuiz={GPU_PLATFORM_QUIZ}
             scopeLabel="GPU platform"
           />
-          <h4>Related concept units</h4>
+          <h3>Related concept units</h3>
           <ul>
             {family.relatedUnits.map((unitId) => (
               <li key={unitId}>
@@ -267,11 +283,27 @@ export default function GpuPlatformsSection() {
         Concepts first in{' '}
         <Link href="/gpu">vendor-neutral GPU concepts</Link>; this
         section is the per-platform API surface from official
-        documentation, with guarantee labels on every claim.{' '}
+        documentation and specifications, with guarantee labels on
+        the reference-table rows (prose summaries are sourced but
+        not badged claim by claim).{' '}
         {GPU_PLATFORM_FAMILIES.length} families × {platforms.length}{' '}
         platforms, {GPU_PLATFORM_CARDS.length} cards,{' '}
         {GPU_PLATFORM_QUIZ.length} quiz questions (counts derived from
         the reference tables).
+      </p>
+      <p className="study-callout">
+        Start here:{' '}
+        <Link href={`/gpu/platforms?family=${GPU_PLATFORM_FAMILIES[0].id}`}>
+          {GPU_PLATFORM_FAMILIES[0].title}
+        </Link>{' '}
+        — or pick any family below.
+        {metadataError ? (
+          <>
+            {' '}
+            Lecture list failed to load.{' '}
+            <button type="button" onClick={retryMetadata}>Retry</button>
+          </>
+        ) : null}
       </p>
       <div className="study-hub-grid">
         {GPU_PLATFORM_FAMILIES.map((fam) => (
@@ -302,9 +334,9 @@ export default function GpuPlatformsSection() {
                         : ''}
                       {lectures ? (
                         <>
-                          short{' '}
+                          Short{' '}
                           {formatLectureTime(lectures.short?.durationSec ?? 0)}
-                          {' · '}deep{' '}
+                          {' · '}Deep-dive{' '}
                           {formatLectureTime(lectures.deep?.durationSec ?? 0)}
                         </>
                       ) : videoMetadata === null ? (

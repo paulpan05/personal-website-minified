@@ -47,7 +47,7 @@ export const MOBILE_EXERCISES_SERVER: ExerciseServer[] = [
     ],
     "referencePython": "import sys\ndef main():\n    lines = sys.stdin.read().splitlines()\n    if not lines: return\n    n = int(lines[0]); mem = {}; saved = None; out = []\n    for line in lines[1:1+n]:\n        p = line.split()\n        if not p: continue\n        op = p[0]\n        if op == 'SET': mem[p[1]] = p[2]\n        elif op == 'CLEAR': mem.pop(p[1], None)\n        elif op == 'SAVE': saved = dict(mem)\n        elif op == 'KILL': mem = {}\n        elif op == 'RESTORE': mem = dict(saved) if saved is not None else {}\n        elif op == 'ROTATE':\n            saved = dict(mem); mem = dict(saved)\n        elif op == 'GET': out.append(mem.get(p[1], 'MISSING'))\n    sys.stdout.write('\\n'.join(out) + ('\\n' if out else ''))\nmain()",
     "referenceCpp": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){ ios::sync_with_stdio(false); cin.tie(nullptr);\n int n; if(!(cin>>n)) return 0;\n map<string,string> mem, saved; bool hasSaved=false;\n for(int i=0;i<n;i++){ string op; cin>>op;\n  if(op==\"SET\"){string k,v;cin>>k>>v;mem[k]=v;}\n  else if(op==\"CLEAR\"){string k;cin>>k;mem.erase(k);}\n  else if(op==\"SAVE\"){saved=mem;hasSaved=true;}\n  else if(op==\"KILL\"){mem.clear();}\n  else if(op==\"RESTORE\"){mem=hasSaved?saved:map<string,string>();}\n  else if(op==\"ROTATE\"){saved=mem;hasSaved=true;mem=saved;}\n  else if(op==\"GET\"){string k;cin>>k;auto it=mem.find(k);cout<<(it==mem.end()?\"MISSING\":it->second)<<\"\\n\";}\n } }",
-    "complexityNote": "O(N) map operations; snapshot semantics for saved instance state."
+    "complexityNote": "Map operations are O(1) average, but SAVE/RESTORE/ROTATE copy the whole snapshot: O(map size) per snapshot operation, O(N^2) entries copied in the worst case at N <= 10000."
   },
   {
     "id": "mobile-ex-view-state-reducer",
@@ -211,10 +211,18 @@ export const MOBILE_EXERCISES_SERVER: ExerciseServer[] = [
       {
         "stdin": "1 3\n10 j 100\n9 i 9\n10 j2 50\n",
         "expectedStdout": "9 i 9 unknown\n10 j 100 unknown\nQUARANTINED 1\n"
+      },
+      {
+        "stdin": "1 3\n1 a 9223372036854775807\n2 b 9223372036854775808\n3 c 99999999999999999999999\n",
+        "expectedStdout": "1 a 9223372036854775807 unknown\nQUARANTINED 2\n"
+      },
+      {
+        "stdin": "1 2\n1 a 00000000000000000000042\n2 b 000\n",
+        "expectedStdout": "1 a 42 unknown\n2 b 0 unknown\nQUARANTINED 0\n"
       }
     ],
-    "referencePython": "import sys\ndef main():\n    lines = sys.stdin.read().splitlines()\n    if not lines: return\n    v, r = map(int, lines[0].split())\n    kept = {}; q = 0\n    for line in lines[1:1+r]:\n        p = line.split(); i = int(p[0]); name = p[1]; age_text = p[2]\n        email = p[3] if v == 2 else 'unknown'\n        if not age_text.isdigit() or i in kept:\n            q += 1; continue\n        kept[i] = (name, int(age_text), email)\n    out = [f\"{i} {kept[i][0]} {kept[i][1]} {kept[i][2]}\" for i in sorted(kept)]\n    out.append(f\"QUARANTINED {q}\")\n    sys.stdout.write('\\n'.join(out) + '\\n')\nmain()",
-    "referenceCpp": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){ ios::sync_with_stdio(false); cin.tie(nullptr);\n int V,R; if(!(cin>>V>>R)) return 0;\n map<long long,tuple<string,long long,string>> kept; long long q=0;\n for(int i=0;i<R;i++){ long long id; string name,ageText,email=\"unknown\"; cin>>id>>name>>ageText; if(V==2) cin>>email;\n  bool digits=!ageText.empty() && all_of(ageText.begin(),ageText.end(),[](char c){return isdigit((unsigned char)c);});\n  if(!digits || kept.count(id)){ q++; continue; }\n  kept[id]={name, stoll(ageText), email}; }\n for(auto &kv:kept) cout<<kv.first<<\" \"<<get<0>(kv.second)<<\" \"<<get<1>(kv.second)<<\" \"<<get<2>(kv.second)<<\"\\n\";\n cout<<\"QUARANTINED \"<<q<<\"\\n\"; }",
+    "referencePython": "import sys\nMAX_AGE = 9223372036854775807  # signed 64-bit maximum\ndef parse_age(text):\n    if not text.isdigit():\n        return None\n    stripped = text.lstrip('0') or '0'\n    if len(stripped) > 19:\n        return None\n    value = int(stripped)\n    return value if value <= MAX_AGE else None\ndef main():\n    lines = sys.stdin.read().splitlines()\n    if not lines: return\n    v, r = map(int, lines[0].split())\n    kept = {}; q = 0\n    for line in lines[1:1+r]:\n        p = line.split(); i = int(p[0]); name = p[1]; age_text = p[2]\n        email = p[3] if v == 2 else 'unknown'\n        age = parse_age(age_text)\n        if age is None or i in kept:\n            q += 1; continue\n        kept[i] = (name, age, email)\n    out = [f\"{i} {kept[i][0]} {kept[i][1]} {kept[i][2]}\" for i in sorted(kept)]\n    out.append(f\"QUARANTINED {q}\")\n    sys.stdout.write('\\n'.join(out) + '\\n')\nmain()",
+    "referenceCpp": "#include <bits/stdc++.h>\nusing namespace std;\n// Age is valid iff digits only and value fits in signed 64-bit;\n// checked on the digit string so no parse can overflow.\nbool parseAge(const string& text, long long& age) {\n  if (text.empty()) return false;\n  for (char c : text) if (!isdigit((unsigned char)c)) return false;\n  size_t pos = text.find_first_not_of('0');\n  string stripped = pos == string::npos ? \"0\" : text.substr(pos);\n  const string kMax = \"9223372036854775807\";\n  if (stripped.size() > kMax.size()) return false;\n  if (stripped.size() == kMax.size() && stripped > kMax) return false;\n  age = stoll(stripped);\n  return true;\n}\nint main(){ ios::sync_with_stdio(false); cin.tie(nullptr);\n int V,R; if(!(cin>>V>>R)) return 0;\n map<long long,tuple<string,long long,string>> kept; long long q=0;\n for(int i=0;i<R;i++){ long long id; string name,ageText,email=\"unknown\";\n  cin>>id>>name>>ageText; if(V==2) cin>>email;\n  long long age;\n  if(!parseAge(ageText,age) || kept.count(id)){ q++; continue; }\n  kept[id]={name, age, email}; }\n for(auto &kv:kept) cout<<kv.first<<\" \"<<get<0>(kv.second)<<\" \"\n   <<get<1>(kv.second)<<\" \"<<get<2>(kv.second)<<\"\\n\";\n cout<<\"QUARANTINED \"<<q<<\"\\n\"; }",
     "complexityNote": "O(R log R) sort by id; quarantine invalid/duplicate rows."
   },
   {
@@ -239,11 +247,31 @@ export const MOBILE_EXERCISES_SERVER: ExerciseServer[] = [
       {
         "stdin": "3\n9 100 z last 0\n9 99 z earlier 0\n9 100 a other 0\n",
         "expectedStdout": "9 last\nCONFLICTS 1\n"
+      },
+      {
+        "stdin": "2\n1 5 a gone 1\n1 5 b other 1\n",
+        "expectedStdout": "1 DELETED\nCONFLICTS 0\n"
+      },
+      {
+        "stdin": "2\n1 5 a first 0\n1 5 a second 0\n",
+        "expectedStdout": "1 second\nCONFLICTS 0\n"
+      },
+      {
+        "stdin": "3\n1 -5 a old 0\n1 -1 a x 0\n1 -1 b y 0\n",
+        "expectedStdout": "1 y\nCONFLICTS 1\n"
+      },
+      {
+        "stdin": "2\n1 5 a keep 0\n1 5 b gone 1\n",
+        "expectedStdout": "1 DELETED\nCONFLICTS 1\n"
+      },
+      {
+        "stdin": "2\n1 5 a keep 0\n1 5 a gone 1\n",
+        "expectedStdout": "1 DELETED\nCONFLICTS 0\n"
       }
     ],
-    "referencePython": "import sys\ndef main():\n    lines = sys.stdin.read().splitlines()\n    if not lines: return\n    u = int(lines[0]); by_id = {}\n    for line in lines[1:1+u]:\n        p = line.split(); i = int(p[0]); ts = int(p[1]); dev = p[2]; val = p[3]; dele = int(p[4])\n        by_id.setdefault(i, []).append((ts, dev, val, dele))\n    out = []; conflicts = 0\n    for i in sorted(by_id):\n        ups = by_id[i]\n        winner = max(ups, key=lambda x: (x[0], x[1]))\n        max_ts = max(x[0] for x in ups)\n        top = [x for x in ups if x[0] == max_ts]\n        outcomes = {(x[2], x[3]) for x in top}\n        devices = {x[1] for x in top}\n        if len(devices) > 1 and len(outcomes) > 1: conflicts += 1\n        out.append(f\"{i} DELETED\" if winner[3] == 1 else f\"{i} {winner[2]}\")\n    out.append(f\"CONFLICTS {conflicts}\")\n    sys.stdout.write('\\n'.join(out) + '\\n')\nmain()",
-    "referenceCpp": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){ ios::sync_with_stdio(false); cin.tie(nullptr);\n int U; if(!(cin>>U)) return 0;\n struct Up{ long long ts; string dev,val; int del; };\n map<long long,vector<Up>> by;\n for(int i=0;i<U;i++){ long long id,ts; string dev,val; int del; cin>>id>>ts>>dev>>val>>del; by[id].push_back({ts,dev,val,del}); }\n long long conflicts=0;\n for(auto &kv:by){ auto &ups=kv.second;\n  Up w=*max_element(ups.begin(),ups.end(),[](const Up&a,const Up&b){ return tie(a.ts,a.dev)<tie(b.ts,b.dev); });\n  long long maxTs=0; for(auto &x:ups) maxTs=max(maxTs,x.ts);\n  set<string> devices; set<pair<string,int>> outcomes;\n  for(auto &x:ups) if(x.ts==maxTs){ devices.insert(x.dev); outcomes.insert({x.val,x.del}); }\n  if(devices.size()>1 && outcomes.size()>1) conflicts++;\n  cout<<kv.first<<\" \"<<(w.del?\"DELETED\":w.val)<<\"\\n\"; }\n cout<<\"CONFLICTS \"<<conflicts<<\"\\n\"; }",
-    "complexityNote": "O(U log U) grouping; deterministic (timestamp, device) winner."
+    "referencePython": "import sys\ndef main():\n    lines = sys.stdin.read().splitlines()\n    if not lines: return\n    u = int(lines[0]); by_id = {}\n    for seq, line in enumerate(lines[1:1+u]):\n        p = line.split(); i = int(p[0]); ts = int(p[1]); dev = p[2]; val = p[3]; dele = int(p[4])\n        # A tombstone's placeholder value is ignored: its outcome is DELETED.\n        outcome = None if dele == 1 else val\n        by_id.setdefault(i, []).append((ts, dev, seq, outcome))\n    out = []; conflicts = 0\n    for i in sorted(by_id):\n        ups = by_id[i]\n        # Winner: greatest (timestamp, device); exact ties go to the\n        # later update in input order.\n        winner = max(ups, key=lambda x: (x[0], x[1], x[2]))\n        max_ts = max(x[0] for x in ups)\n        top = [x for x in ups if x[0] == max_ts]\n        # Conflict: at the maximal timestamp, different devices hold\n        # different outcomes (tombstone placeholders do not count).\n        if len({x[1] for x in top}) > 1 and len({x[3] for x in top}) > 1:\n            conflicts += 1\n        out.append(f\"{i} DELETED\" if winner[3] is None else f\"{i} {winner[3]}\")\n    out.append(f\"CONFLICTS {conflicts}\")\n    sys.stdout.write('\\n'.join(out) + '\\n')\nmain()",
+    "referenceCpp": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){ ios::sync_with_stdio(false); cin.tie(nullptr);\n int U; if(!(cin>>U)) return 0;\n struct Up{ long long ts; string dev; long long seq; string outcome; bool deleted; };\n map<long long,vector<Up>> by;\n for(int i=0;i<U;i++){ long long id,ts; string dev,val; int del;\n  cin>>id>>ts>>dev>>val>>del;\n  by[id].push_back({ts,dev,i,del?\"\":val,del!=0}); }\n long long conflicts=0;\n for(auto &kv:by){ auto &ups=kv.second;\n  Up w=*max_element(ups.begin(),ups.end(),[](const Up&a,const Up&b){\n    return tie(a.ts,a.dev,a.seq)<tie(b.ts,b.dev,b.seq); });\n  long long maxTs=ups[0].ts;\n  for(auto &x:ups) maxTs=max(maxTs,x.ts);\n  set<string> devices; set<pair<bool,string>> outcomes;\n  for(auto &x:ups) if(x.ts==maxTs){\n    devices.insert(x.dev); outcomes.insert({x.deleted,x.outcome}); }\n  if(devices.size()>1 && outcomes.size()>1) conflicts++;\n  cout<<kv.first<<\" \"<<(w.deleted?\"DELETED\":w.outcome)<<\"\\n\"; }\n cout<<\"CONFLICTS \"<<conflicts<<\"\\n\"; }",
+    "complexityNote": "O(U log U) grouping; deterministic (timestamp, device, input-order) winner; tombstone placeholder values are ignored."
   },
   {
     "id": "mobile-ex-work-scheduling",
@@ -271,7 +299,7 @@ export const MOBILE_EXERCISES_SERVER: ExerciseServer[] = [
     ],
     "referencePython": "import sys\nfrom collections import deque\ndef main():\n    lines = sys.stdin.read().splitlines()\n    if not lines: return\n    n = int(lines[0]); running = None; queue = deque(); out = []\n    def start_next():\n        nonlocal running\n        if running is None and queue: running = queue.popleft()\n    for line in lines[1:1+n]:\n        p = line.split()\n        if not p: continue\n        if p[0] == 'ENQUEUE':\n            name, policy, dur = p[1], p[2], int(p[3])\n            exists = (running and running[0] == name) or any(q[0] == name for q in queue)\n            if policy == 'KEEP' and exists:\n                pass\n            else:\n                if policy == 'REPLACE':\n                    if running and running[0] == name: running = None\n                    queue = deque(q for q in queue if q[0] != name)\n                    start_next()\n                queue.append([name, dur]); start_next()\n        elif p[0] == 'TICK':\n            m = int(p[1])\n            while m > 0 and running is not None:\n                use = min(m, running[1]); running[1] -= use; m -= use\n                if running[1] == 0:\n                    running = None; start_next()\n        elif p[0] == 'QUERY':\n            out.append(f\"{running[0] if running else 'NONE'} {','.join(q[0] for q in queue) if queue else 'EMPTY'}\")\n    sys.stdout.write('\\n'.join(out) + ('\\n' if out else ''))\nmain()",
     "referenceCpp": "#include <bits/stdc++.h>\nusing namespace std;\nint main(){ ios::sync_with_stdio(false); cin.tie(nullptr);\n int N; if(!(cin>>N)) return 0;\n deque<pair<string,long long>> q; bool hasRun=false; pair<string,long long> run;\n auto startNext=[&](){ if(!hasRun && !q.empty()){ run=q.front(); q.pop_front(); hasRun=true; } };\n for(int i=0;i<N;i++){ string op;cin>>op;\n  if(op==\"ENQUEUE\"){ string name,policy; long long dur; cin>>name>>policy>>dur;\n   bool exists=(hasRun&&run.first==name); for(auto &x:q) if(x.first==name) exists=true;\n   if(policy==\"KEEP\"&&exists){}\n   else { if(policy==\"REPLACE\"){ if(hasRun&&run.first==name) hasRun=false;\n      deque<pair<string,long long>> nq; for(auto &x:q) if(x.first!=name) nq.push_back(x); q=nq; startNext(); }\n    q.push_back({name,dur}); startNext(); } }\n  else if(op==\"TICK\"){ long long m;cin>>m;\n   while(m>0&&hasRun){ long long use=min(m,run.second); run.second-=use; m-=use;\n    if(run.second==0){ hasRun=false; startNext(); } } }\n  else if(op==\"QUERY\"){ cout<<(hasRun?run.first:\"NONE\")<<\" \";\n   if(q.empty()) cout<<\"EMPTY\\n\"; else { bool first=true; for(auto &x:q){ if(!first) cout<<\",\"; first=false; cout<<x.first; } cout<<\"\\n\"; } }\n } }",
-    "complexityNote": "O(N) queue simulation; unique-work policies."
+    "complexityNote": "Queue simulation; KEEP/REPLACE scan queued names, so worst case is O(N^2) name comparisons at N <= 10000 (each job still completes at most once across TICK cascades)."
   },
   {
     "id": "mobile-ex-image-sizing",

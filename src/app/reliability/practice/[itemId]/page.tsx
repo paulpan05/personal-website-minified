@@ -21,6 +21,7 @@ export async function generateMetadata({
     description:
       'Reliability/cost artifact or scenario prompt, self-judged against a rubric.',
     robots: { index: false, follow: false },
+    alternates: { canonical: './' },
   }
 }
 
@@ -36,11 +37,12 @@ export default async function ReliabilityProblemPage({
   const unit = UNITS.find((u) => u.id === prompt.unitId)
   return (
     <StudyGate
-      backHref="/"
-      title="Reliability & Cost Study"
+      backHref="/reliability"
+      backLabel="Reliability & Cost"
+      title={prompt.title}
       intro={
         <p>
-          Rubric-judged practice prompt. Answers autosave as a draft
+          Reliability & Cost practice prompt, judged by you against a scoring rubric. Answers autosave as a draft
           while you write.
           {unit ? ` · ${unit.title}` : ''}
         </p>

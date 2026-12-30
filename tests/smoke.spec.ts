@@ -54,28 +54,28 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 // auth-blocked (locally they 503/404 for missing bindings/ids).
 test("study content public, persistence gated", async ({ request, baseURL, page }) => {
 	for (const [route, heading] of [
-		["/system-design", "System Design Study"],
+		["/system-design", "System Design"],
 		["/dsa", "Data Structures"],
 		["/library", "Language Library"],
 		["/dsa/practice/dsa-ex-doubling-ledger", "Data Structures"],
-		["/system-design/practice/pastebin", "System Design Study"],
-		["/leadership", "Leadership Study"],
-		["/leadership/practice/design-doc-full", "Leadership Study"],
-		["/ai-engineering", "AI Engineering Study"],
-		["/ai-engineering/practice/ai-ex-paged-kv-scheduler", "AI Engineering Study"],
-		["/ai-engineering/practice/ai-eval-plan", "AI Engineering Study"],
-		["/gpu", "GPU Systems Study"],
+		["/system-design/practice/pastebin", "System Design"],
+		["/leadership", "Leadership"],
+		["/leadership/practice/design-doc-full", "Leadership"],
+		["/ai-engineering", "AI Engineering"],
+		["/ai-engineering/practice/ai-ex-paged-kv-scheduler", "AI Engineering"],
+		["/ai-engineering/practice/ai-eval-plan", "AI Engineering"],
+		["/gpu", "GPU Systems"],
 		["/gpu/platforms", "GPU Platforms"],
-		["/gpu/practice/gpu-ex-roofline-verdict", "GPU Systems Study"],
-		["/gpu/practice/gpu-matrix-unit-design", "GPU Systems Study"],
-		["/mobile", "Mobile Study"],
-		["/mobile/practice/mobile-ex-sync-conflict", "Mobile Study"],
-		["/mobile/practice/mobile-platform-decision", "Mobile Study"],
-		["/reliability", "Reliability &amp; Cost Study"],
-		["/reliability/practice/reliability-slo-proposal", "Reliability &amp; Cost Study"],
-		["/distributed-deep", "Distributed Deep Study"],
-		["/distributed-deep/practice/distributed-ex-paxos-simulation", "Distributed Deep Study"],
-		["/distributed-deep/practice/distributed-consensus-comparison", "Distributed Deep Study"],
+		["/gpu/practice/gpu-ex-roofline-verdict", "GPU Systems"],
+		["/gpu/practice/gpu-matrix-unit-design", "GPU Systems"],
+		["/mobile", "Mobile"],
+		["/mobile/practice/mobile-ex-sync-conflict", "Mobile"],
+		["/mobile/practice/mobile-platform-decision", "Mobile"],
+		["/reliability", "Reliability &amp; Cost"],
+		["/reliability/practice/reliability-slo-proposal", "Reliability &amp; Cost"],
+		["/distributed-deep", "Distributed Deep"],
+		["/distributed-deep/practice/distributed-ex-paxos-simulation", "Distributed Deep"],
+		["/distributed-deep/practice/distributed-consensus-comparison", "Distributed Deep"],
 		["/finance/compounding", "Compounding"],
 		["/quiz", "Daily quiz"],
 	] as const) {
@@ -154,15 +154,15 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 });
 
 test("section pages link back to the study hub", async ({ request, baseURL }) => {
-	for (const route of [
-		"/system-design",
-		"/dsa",
-		"/library",
-		"/dsa/practice/dsa-ex-doubling-ledger",
-		"/system-design/practice/pastebin",
-	]) {
+	for (const [route, backHref] of [
+		["/system-design", "/"],
+		["/dsa", "/"],
+		["/library", "/"],
+		["/dsa/practice/dsa-ex-doubling-ledger", "/dsa"],
+		["/system-design/practice/pastebin", "/system-design"],
+	] as const) {
 		const html = await (await request.get(`${baseURL}${route}`)).text();
-		expect(html, route).toContain('class="study-back" href="/"');
+		expect(html, route).toContain(`class="study-back" href="${backHref}"`);
 		expect(html, route).toContain("←");
 	}
 	const hub = await (await request.get("http://127.0.0.1:3100/", { headers: { host: "study.paulpan.net" } })).text();

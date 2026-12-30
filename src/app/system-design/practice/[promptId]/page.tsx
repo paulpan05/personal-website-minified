@@ -20,6 +20,7 @@ export async function generateMetadata({
       : `System Design Practice — Study Hub`,
     description: 'System design prompt, self-judged against a rubric.',
     robots: { index: false, follow: false },
+    alternates: { canonical: './' },
   }
 }
 
@@ -34,11 +35,12 @@ export default async function SystemDesignProblemPage({
   if (!prompt) notFound()
   return (
     <StudyGate
-      backHref="/"
-      title="System Design Study"
+      backHref="/system-design"
+      backLabel="System Design"
+      title={prompt.title}
       intro={
         <p>
-          Rubric-judged practice prompt. Answers autosave as a draft
+          System Design practice prompt, judged by you against a scoring rubric. Answers autosave as a draft
           while you write.
         </p>
       }

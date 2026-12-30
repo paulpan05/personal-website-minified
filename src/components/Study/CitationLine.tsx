@@ -1,11 +1,13 @@
 import { synthesisJustificationText } from '@/lib/study/citations'
 import { SOURCE_BY_ID } from '@/lib/study/sources'
+import { learnerSynthesisText } from '@/lib/study/learner-text'
 import type { CitationFields } from '@/lib/study/types'
 
 /**
  * Per-item citation line: registry short label + locator for cited
- * items, explicit synthesis label + justification for original
- * derived/design-judgment content. Renders nothing only for legacy
+ * items, plain original-synthesis label + justification (internal
+ * unit slugs stripped, F-69) for derived/design-judgment content.
+ * Renders nothing only for legacy
  * items without either (the content test fails those in study data).
  */
 export function CitationLine({ item }: { item: CitationFields }) {
@@ -13,7 +15,7 @@ export function CitationLine({ item }: { item: CitationFields }) {
     return (
       <span className="study-citation">
         {' '}
-        — Synthesis: {synthesisJustificationText(item.synthesis.justification)}
+        — {learnerSynthesisText(synthesisJustificationText(item.synthesis.justification))}
       </span>
     )
   }

@@ -1,16 +1,24 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
+import { SectionFallback } from '@/components/Study/SectionFallback'
 import AiEngineeringSection from '@/components/Study/AiEngineeringSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { sectionPageTitle } from '@/lib/study/learner-text'
 
 export const dynamic = 'force-dynamic'
 
-export const metadata: Metadata = {
-  title: `AI Engineering Study — Study Hub`,
-  description:
-    'ML systems study plan from vetted papers: training parallelism, serving, retrieval, evals, agents, data pipelines, TPU/XLA.',
-  robots: { index: false, follow: false },
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>
+}): Promise<Metadata> {
+  return {
+    title: sectionPageTitle('AI Engineering', await searchParams),
+    description: 'AI/ML systems study plan from published papers: training parallelism, serving, retrieval, evaluation, agents, and data pipelines.',
+    robots: { index: false, follow: false },
+    alternates: { canonical: '/ai-engineering' },
+  }
 }
 
 export default async function AiEngineeringStudyPage() {
@@ -18,18 +26,10 @@ export default async function AiEngineeringStudyPage() {
   return (
     <StudyGate
       backHref="/"
-      title="AI Engineering Study"
-      intro={
-        <p>
-          ML systems from vetted papers — training parallelism and
-          ZeRO/FSDP, KV-cache serving and quantization, embeddings and
-          RAG, evals, agents, data pipelines, and TPU/XLA. Normal and
-          Accelerated plans, flashcards, quiz, judged CPU-surrogate
-          exercises, and rubric-judged design practice.
-        </p>
-      }
+      title="AI Engineering"
+      intro={<p>ML systems from published papers — training parallelism, inference serving, retrieval, evaluation, agents, data pipelines, and TPU/XLA. Normal and Accelerated plans, lecture videos in Short and Deep-dive tiers, flashcards, quiz, automatically judged exercises that simulate the arithmetic on a CPU (the judge has no GPU or TPU), and design practice you judge yourself against a scoring rubric. Units are coded AI-1 to AI-12 in the text; each unit heading shows its code.</p>}
     >
-      <Suspense fallback={<p>Loading…</p>}><AiEngineeringSection /></Suspense>
+      <Suspense fallback={<SectionFallback route="/ai-engineering" />}><AiEngineeringSection /></Suspense>
     </StudyGate>
   )
 }
