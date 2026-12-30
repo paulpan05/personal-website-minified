@@ -219,6 +219,11 @@ const POLYSEMOUS_TERMS = [
   'simplicity',
   'grounding',
   'affirming',
+  'naturalism',
+  'justification',
+  'paraphrase',
+  'manifestation',
+  'ontological',
 ]
 
 export function glossarySenseErrors(

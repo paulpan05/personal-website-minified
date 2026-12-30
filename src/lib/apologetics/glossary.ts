@@ -281,7 +281,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "exaltation",
-    definition: "Being raised to a high status, here after resurrection.",
+    definition: "Being raised to a high status.",
   },
   {
     term: "exclusivism",
@@ -295,10 +295,6 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     term: "fair restatement",
     aliases: ["strongest fair form"],
     definition: "Stating the other person's view in its strongest fair form, in words they would recognise, before answering.",
-  },
-  {
-    term: "fallacy",
-    definition: "A reasoning error making an argument look stronger than it is.",
   },
   {
     term: "false dilemma",
@@ -347,8 +343,12 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     definition: "A non-Jewish person.",
   },
   {
+    term: "Gospels",
+    definition: "The four New Testament books about Jesus: Matthew, Mark, Luke, and John.",
+  },
+  {
     term: "gospel",
-    aliases: ["good news", "gospels"],
+    aliases: ["good news"],
     definition: "Good news of God's reconciliation and renewal through Jesus.",
   },
   {
@@ -414,7 +414,6 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "immutability",
-    aliases: ["unchanging"],
     definition: "God does not change in nature or faithfulness.",
   },
   {
@@ -452,7 +451,6 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "intellectual humility",
-    aliases: ["honest limits"],
     definition: "Knowing your reasoning can err and reflecting when peers disagree.",
   },
   {
@@ -490,6 +488,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   {
     term: "justification",
     aliases: ["put right with God"],
+    units: ["sharing-the-gospel-itself"],
     definition: "God putting a person right with himself, forgiven and accepted; traditions explain its relation to renewal differently.",
   },
   {
@@ -522,6 +521,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "Manifestation",
+    units: ["survey-sikh-jain-bahai-daoist-confucian"],
     definition: "Baha'i term for God's revealer in an age.",
   },
   {
@@ -607,6 +607,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "naturalism",
+    units: ["secular-naturalism-worldview", "consciousness-and-reason"],
     definition: "View that nature is all, or all explanation needs.",
   },
   {
@@ -667,6 +668,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "ontological",
+    units: ["ontological-argument"],
     definition: "About being itself; here, arguing from God's idea to God's existence.",
   },
   {
@@ -688,6 +690,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   {
     term: "paraphrase",
     aliases: ["saying back"],
+    units: ["listening-questions-without-manipulation"],
     definition: "Restating another person's meaning in your own words for checking.",
   },
   {
@@ -811,7 +814,6 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "repentance",
-    aliases: ["turning"],
     definition: "Turning from harm and self-rule toward God and neighbour.",
   },
   {
