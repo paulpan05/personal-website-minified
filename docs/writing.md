@@ -35,10 +35,24 @@ single source of truth, guards in `src/lib/study/host-guard.ts`.
 - Main/study/cooking/etch hosts 404 all Writing routes; writing
   hosts 404 study/cooking/etch routes and APIs.
 - **No sign-in at all.** Writing is deliberately not an auth
-  serving host: `/sign-in`, `/account`, `/privacy`, `/api/auth`
-  404 on writing hosts, and the chrome carries no account or
-  privacy link. No Google Cloud project needed.
+  serving host: `/sign-in`, `/account`, `/api/auth` 404 on
+  writing hosts, and the chrome carries no account link. No
+  Google Cloud project needed. `/privacy` does serve on writing
+  hosts (added Dec 30, 2026 audit fixes): a Writing-specific
+  page — no account/data collection, no site-added analytics,
+  but Cloudflare edge bot-detection script + network-error
+  logging disclosed as verified in live HTML. Previews serve
+  the same page at `/writing/privacy` (preview `/privacy` is
+  the shared auth-surface page).
 - **Noindex** until publish (indexing is the owner's decision).
+  Signals are consistent with that: per-article canonical
+  (self per host, like the other subdomain surfaces) and
+  og/twitter metadata, sitemap stays apex-homepage-only (no
+  writing routes listed while noindex), app robots.txt allows
+  crawling so the noindex is visible. The panpaul.com
+  Cloudflare-managed robots block (content signals / AI-crawler
+  disallows) is dashboard-level, not app code — aligning it
+  with paulpan.net is an owner/dashboard item.
   Only `draft`-status pieces render a page; `forthcoming` pieces
   are listed on the index and 404 as articles.
 - The article route lives in `src/app/[topic]/page.tsx` (segment
@@ -71,3 +85,19 @@ launched missing from the main nav — do not repeat):
   inert until console setup; never add writing redirect URIs to
   the Study Hub/Etch/Cooking clients. Project/consent naming
   must match scope; rename if scope expands.
+
+## Dec 30, 2026 audit fixes
+
+External audit (writing F1–F8) fixes: disclosure now states the
+pages are AI-prepared outline packets (not owner-written, rewrite
+pending); editorial notes rephrased as neutral reader-facing
+labels; factual terms glossary (index + article details) from
+existing site copy; per-article og/twitter/canonical; h2 ids +
+in-page TOC + skip link; prev/next, anchor, and related-piece
+nav (structured `relatedSlugs` + bullet cross-refs); Writing
+404 with piece suggestions; derived counts copy, economics note
+index-only, phone Menu lists pieces, 44px tap targets; Writing
+privacy page + footer/nav links; host-aware manifest name.
+Still owner-blocked: finished prose in the owner's voice,
+conclusions, first-person voice, and glosses for quoted phrases
+("I want that itch", "sustain") — nothing here writes those.

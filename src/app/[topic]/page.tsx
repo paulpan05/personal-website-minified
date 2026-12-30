@@ -5,6 +5,7 @@ import { EtchTrack } from '@/components/Etch/EtchApp'
 import { WritingArticle } from '@/components/Writing/WritingApp'
 import { findTrack } from '@/lib/big-ideas/tracks'
 import { findRenderablePiece } from '@/lib/writing/series'
+import { writingArticleMetadata } from '@/lib/writing/metadata'
 import {
   etchHomeHref,
   isEtchServingHost,
@@ -29,11 +30,7 @@ export async function generateMetadata({
     }
   }
   const piece = findRenderablePiece(slug)
-  return {
-    title: piece ? `${piece.title} · Writing` : 'Writing',
-    description: piece?.oneLiner,
-    robots: { index: false, follow: false },
-  }
+  return writingArticleMetadata(host, piece)
 }
 
 /**

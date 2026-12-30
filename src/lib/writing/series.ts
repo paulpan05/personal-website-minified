@@ -20,7 +20,9 @@
  * and href (host-paired) from the slug — no hard-coded titles or
  * URLs in the copy, and the surrounding prose is unchanged.
  */
-export type WritingBulletSegment = string | { pieceSlug: string };
+export type WritingBulletSegment =
+	| string
+	| { pieceSlug: string; label?: string };
 export type WritingBullet = string | WritingBulletSegment[];
 
 export interface WritingSection {
@@ -31,6 +33,9 @@ export interface WritingSection {
 
 export interface WritingPiece {
 	slug: string;
+	/** Named cross-references rendered in the related-pieces nav,
+	 * beyond prev/next and the anchor link (structured data). */
+	relatedSlugs?: string[];
 	title: string;
 	kind: "anchor" | "deep-dive";
 	/** draft = outline packet rendered; forthcoming = listed only. */
@@ -47,10 +52,10 @@ export const DRAFT_BANNER =
 	"Draft — owner rewrite pending. This page is an AI-prepared outline packet (headings and dated evidence bullets), not finished writing and not in the owner's voice.";
 
 export const AGENT_DISCLOSURE =
-	"Disclosure: this series is written by the owner, with the agent as editor/researcher — outlines, evidence gathering, and platform work. The form is part of the subject.";
+	"Disclosure: these pages are AI-prepared outline packets — headings and dated evidence bullets gathered by the agent as editor/researcher — not finished writing and not in the owner's voice. The series they outline is the owner's to write; his rewrite is pending.";
 
 export const ECONOMICS_NOTE =
-	"Context, once: the systems described are live but non-commercial by design — learning, church, and craft. The real spend is subscriptions, domains, and hosting; a subsidized agent allowance changes commissioning behavior (commission bigger than feels reasonable, let the gates catch the excess).";
+	"Context: the systems described are live but non-commercial by design — learning, church, and craft. The real spend is subscriptions, domains, and hosting; a subsidized agent allowance changes commissioning behavior (commission bigger than feels reasonable, let the gates catch the excess).";
 
 export const WRITING_PIECES: WritingPiece[] = [
 	{
@@ -65,7 +70,7 @@ export const WRITING_PIECES: WritingPiece[] = [
 				heading: "The setup",
 				bullets: [
 					"One agent, many side chats as parallel workstreams — Study, Etch, Apologetics, Cooking, BibleDevos audio — with the main chat as the coordination layer.",
-					"Agent as infrastructure: custom connectors and scoped API access replacing dashboard clicking; a separate OAuth project per surface so consent screens name the surface being signed into (owner decision, Dec 24, 2026). Patterns only — no topology or scopes in print.",
+					"Agent as infrastructure: custom connectors and scoped API access replacing dashboard clicking; a separate OAuth project per surface so consent screens name the surface being signed into (owner decision, Dec 24, 2026). Security details are kept at pattern level in this outline.",
 					["Other agents orchestrated from inside the agent: coding CLIs run as subprocesses on the agent's machine, usage billing to the owner's own subscriptions (deep-dive: ", { pieceSlug: "orchestrating-other-agents" }, ")."],
 				],
 			},
@@ -128,7 +133,7 @@ export const WRITING_PIECES: WritingPiece[] = [
 				heading: "Adoption (Dec 23, 2026)",
 				bullets: [
 					"Claude Code guards adopted Dec 23, 2026 — a guardrails skill for the agent, plus a portable guardrails repo and restricted SSH enforcement around it.",
-					"Intent (owner to state): enforce boundaries mechanically rather than by instruction alone.",
+					"Stated intent: enforce boundaries mechanically rather than by instruction alone.",
 				],
 			},
 			{
@@ -151,6 +156,7 @@ export const WRITING_PIECES: WritingPiece[] = [
 	},
 	{
 		slug: "deletion-on-inference",
+		relatedSlugs: ["guardrails-experiment", "orchestrating-other-agents"],
 		title: "Deletion on Inference",
 		kind: "deep-dive",
 		status: "draft",
@@ -160,7 +166,7 @@ export const WRITING_PIECES: WritingPiece[] = [
 			{
 				heading: "The deletion (Dec 24, 2026)",
 				bullets: [
-					"During the Dec 24, 2026 clean-slate teardown of the guardrails experiment, a guards-config project was irreversibly deleted.",
+					["During the Dec 24, 2026 clean-slate teardown of the ", { pieceSlug: "guardrails-experiment", label: "guardrails experiment" }, ", a guards-config project was irreversibly deleted."],
 					"It had been created by Codex under owner direction — not by the agent doing the deleting. Ownership was inferred from its name and date, not verified.",
 					"Owner response: “extremely dangerous.” Apologized for in-session; work continued under new rules.",
 				],
@@ -170,7 +176,7 @@ export const WRITING_PIECES: WritingPiece[] = [
 				bullets: [
 					"Before any irreversible deletion: verify ownership and list residuals for owner confirmation.",
 					"A cleanup scope covers only what the named work created; unverified residuals are listed, never deleted on inference.",
-					"Same class as the absence-claim rule: an inference from a name is not a check.",
+					["Same class as the ", { pieceSlug: "orchestrating-other-agents", label: "absence-claim rule" }, ": an inference from a name is not a check."],
 				],
 			},
 			{
@@ -228,7 +234,7 @@ export const WRITING_PIECES: WritingPiece[] = [
 				bullets: [
 					"Claude Code and Codex CLIs installed and logged in on the agent's VM Dec 24, 2026; Muse orchestrates them as subprocesses, usage billing to the owner's own subscriptions.",
 					"Judge tiers by quota burn and intelligence, not API price; the owner is exploring downgrading one subscription as orchestration matures — no decision made.",
-					"Patterns only in print: no topology, key locations, or credential handling details.",
+					"Security details are kept at pattern level in this outline.",
 				],
 			},
 			{
@@ -291,6 +297,82 @@ export const WRITING_PIECES: WritingPiece[] = [
 		],
 	},
 ];
+
+/**
+ * Factual platform terms a cold reader needs, derived from the
+ * site's own copy (homepage surface blurbs, project cards, and the
+ * outlines themselves). Definitions only — no conclusions and no
+ * owner-voice prose. `surface` terms link to that surface on the
+ * serving domain; `href` terms link to the named external site.
+ */
+export interface WritingTerm {
+	term: string;
+	definition: string;
+	surface?: "etch" | "study";
+	surfacePath?: string;
+	href?: string;
+}
+
+export const WRITING_TERMS: WritingTerm[] = [
+	{
+		term: "Side chats",
+		definition:
+			"Separate parallel conversations with the same personal agent, each running one workstream, with the main chat as the coordination layer.",
+	},
+	{
+		term: "Muse",
+		definition:
+			"The personal AI agent these outlines describe — the agent being commissioned, gated, and corrected in the bullets below.",
+	},
+	{
+		term: "Etch",
+		definition:
+			"The owner's visual-microlearning site: short card lessons and a daily quiz.",
+		surface: "etch",
+	},
+	{
+		term: "BibleDevos",
+		definition:
+			"The owner's scripture-linked study-notes app, shipped on web, iOS, and Android.",
+		href: "https://bibledevos.com/",
+	},
+	{
+		term: "DSA visualizer",
+		definition:
+			"An interactive data-structures-and-algorithms visualizer inside the owner's Study hub.",
+		surface: "study",
+		surfacePath: "/dsa",
+	},
+	{
+		term: "Guards / guardrails",
+		definition:
+			"Mechanical enforcement around the agent — a guardrails skill, a portable guardrails repo, and restricted SSH enforcement — adopted Dec 23, 2026 and removed Dec 24.",
+	},
+	{
+		term: "CUDA-centric blob",
+		definition:
+			"The GPU study module's first shape, organized around CUDA; abandoned and rebuilt as vendor-neutral concepts first, then per-platform tracks.",
+	},
+];
+
+/** URL fragment id for a section heading, derived from its text. */
+export function writingSectionId(heading: string): string {
+	return heading
+		.toLowerCase()
+		.replace(/[^a-z0-9]+/g, "-")
+		.replace(/^-+|-+$/g, "");
+}
+
+/** Previous/next draft pieces in series order (anchor first). */
+export function writingNeighbors(piece: WritingPiece): {
+	previous?: WritingPiece;
+	next?: WritingPiece;
+} {
+	const drafts = WRITING_PIECES.filter((p) => p.status === "draft");
+	const index = drafts.findIndex((p) => p.slug === piece.slug);
+	if (index === -1) return {};
+	return { previous: drafts[index - 1], next: drafts[index + 1] };
+}
 
 export function findWritingPiece(slug: string): WritingPiece | undefined {
 	return WRITING_PIECES.find((piece) => piece.slug === slug);

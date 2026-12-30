@@ -3,6 +3,7 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { WritingArticle } from '@/components/Writing/WritingApp'
 import { findRenderablePiece } from '@/lib/writing/series'
+import { writingArticleMetadata } from '@/lib/writing/metadata'
 import { isDevServingHost } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
@@ -13,12 +14,8 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>
 }): Promise<Metadata> {
   const { slug } = await params
-  const piece = findRenderablePiece(slug)
-  return {
-    title: piece ? `${piece.title} · Writing` : 'Writing',
-    description: piece?.oneLiner,
-    robots: { index: false, follow: false },
-  }
+  const host = (await headers()).get('host') ?? ''
+  return writingArticleMetadata(host, findRenderablePiece(slug))
 }
 
 /**

@@ -6,11 +6,19 @@ import {
 	SERIES_DEK,
 	SERIES_TITLE,
 	WRITING_PIECES,
+	WRITING_TERMS,
 	findWritingPiece,
+	writingCrossRefSlugs,
+	writingNeighbors,
+	writingSectionId,
 	type WritingBullet,
 	type WritingPiece,
 } from "@/lib/writing/series";
-import { writingArticleHref, writingHomeHref } from "@/lib/study/hosts";
+import {
+	mainSiteForHost,
+	writingArticleHref,
+	writingHomeHref,
+} from "@/lib/study/hosts";
 
 // Writing surfaces: series index + draft anchor/deep-dive articles.
 // Draft-marked outline packets only (owner rewrite pending) — see
@@ -20,11 +28,12 @@ import { writingArticleHref, writingHomeHref } from "@/lib/study/hosts";
 
 /**
  * One evidence bullet. Structured cross-reference segments render
- * as links to the target piece: link text is that piece's title
- * and the href is host-derived (writing hosts `/<slug>`, previews
- * `/writing/<slug>`), so both domain pairings stay self-consistent.
- * An unresolvable slug renders its slug as plain text rather than
- * a dead link (tests assert every slug resolves to a draft piece).
+ * as links to the target piece: link text is the segment label or
+ * that piece's title, and the href is host-derived (writing hosts
+ * `/<slug>`, previews `/writing/<slug>`), so both domain pairings
+ * stay self-consistent. An unresolvable slug renders as plain
+ * text rather than a dead link (tests assert every slug resolves
+ * to a draft piece).
  */
 function Bullet({ host, bullet }: { host: string; bullet: WritingBullet }) {
 	if (typeof bullet === "string") return <>{bullet}</>;
@@ -36,7 +45,9 @@ function Bullet({ host, bullet }: { host: string; bullet: WritingBullet }) {
 				}
 				const target = findWritingPiece(segment.pieceSlug);
 				if (!target || target.status !== "draft") {
-					return <span key={index}>{target?.title ?? segment.pieceSlug}</span>;
+					return (
+						<span key={index}>{segment.label ?? target?.title ?? segment.pieceSlug}</span>
+					);
 				}
 				return (
 					<Link
@@ -44,7 +55,7 @@ function Bullet({ host, bullet }: { host: string; bullet: WritingBullet }) {
 						className="writing-cross-ref"
 						href={writingArticleHref(host, target.slug)}
 					>
-						{target.title}
+						{segment.label ?? target.title}
 					</Link>
 				);
 			})}
@@ -60,64 +71,107 @@ function DraftBanner() {
 	);
 }
 
+function SkipLink() {
+	return (
+		<a className="writing-skip-link" href="#writing-main">
+			Skip to content
+		</a>
+	);
+}
+
+/**
+ * Factual term definitions (platform-level, from the site's own
+ * copy). Surface terms link to that surface on the serving
+ * domain; external terms link to the named site.
+ */
+function WritingTerms({ host }: { host: string }) {
+	const site = mainSiteForHost(host);
+	return (
+		<dl className="writing-terms">
+			{WRITING_TERMS.map((entry) => {
+				const href =
+					entry.href ??
+					(entry.surface === "etch"
+						? site.etchHref
+						: entry.surface === "study"
+							? `${site.studyHref}${entry.surfacePath ?? ""}`
+							: undefined);
+				return (
+					<div key={entry.term} className="writing-term">
+						<dt>{href ? <a href={href}>{entry.term}</a> : entry.term}</dt>
+						<dd>{entry.definition}</dd>
+					</div>
+				);
+			})}
+		</dl>
+	);
+}
+
 export function WritingIndex({ host }: { host: string }) {
 	const anchor = WRITING_PIECES.filter((piece) => piece.kind === "anchor");
 	const deepDives = WRITING_PIECES.filter(
 		(piece) => piece.kind === "deep-dive",
 	);
+	const drafts = WRITING_PIECES.filter((piece) => piece.status === "draft");
 	return (
-		<main className="writing-page">
-			<header className="writing-header">
-				<p className="writing-eyebrow">Writing · Series</p>
-				<h1>{SERIES_TITLE}</h1>
-				<p>{SERIES_DEK}</p>
-				<p className="writing-meta">
-					{WRITING_PIECES.length} pieces planned ·{" "}
-					{WRITING_PIECES.filter((p) => p.status === "draft").length} in
-					draft · {deepDives.filter((p) => p.status === "draft").length}{" "}
-					deep-dive outlines
-				</p>
-			</header>
-			<DraftBanner />
-			<section aria-labelledby="writing-anchor-heading">
-				<h2 id="writing-anchor-heading">Start here</h2>
-				<ul className="writing-piece-list">
-					{anchor.map((piece) => (
-						<li key={piece.slug} className="writing-piece">
-							<p className="writing-meta">Anchor · Draft outline</p>
-							<h3>
-								<Link href={writingArticleHref(host, piece.slug)}>
-									{piece.title}
-								</Link>
-							</h3>
-							<p>{piece.oneLiner}</p>
-						</li>
-					))}
-				</ul>
-			</section>
-			<section aria-labelledby="writing-deep-dives-heading">
-				<h2 id="writing-deep-dives-heading">Deep-dives</h2>
-				<ul className="writing-piece-list">
-					{deepDives.map((piece) => (
-						<li key={piece.slug} className="writing-piece">
-							<p className="writing-meta">Deep-dive · Draft outline</p>
-							<h3>
-								{piece.status === "draft" ? (
+		<>
+			<SkipLink />
+			<main className="writing-page" id="writing-main" tabIndex={-1}>
+				<header className="writing-header">
+					<p className="writing-eyebrow">Writing · Series</p>
+					<h1>{SERIES_TITLE}</h1>
+					<p>{SERIES_DEK}</p>
+					<p className="writing-meta">
+						{drafts.length} draft outlines ({anchor.length} anchor +{" "}
+						{deepDives.filter((p) => p.status === "draft").length}{" "}
+						deep-dives) · none finished yet
+					</p>
+				</header>
+				<DraftBanner />
+				<section aria-labelledby="writing-anchor-heading">
+					<h2 id="writing-anchor-heading">Start here</h2>
+					<ul className="writing-piece-list">
+						{anchor.map((piece) => (
+							<li key={piece.slug} className="writing-piece">
+								<p className="writing-meta">Anchor · Draft outline</p>
+								<h3>
 									<Link href={writingArticleHref(host, piece.slug)}>
 										{piece.title}
 									</Link>
-								) : (
-									piece.title
-								)}
-							</h3>
-							<p>{piece.oneLiner}</p>
-						</li>
-					))}
-				</ul>
-			</section>
-			<p className="writing-note">{ECONOMICS_NOTE}</p>
-			<p className="writing-note">{AGENT_DISCLOSURE}</p>
-		</main>
+								</h3>
+								<p>{piece.oneLiner}</p>
+							</li>
+						))}
+					</ul>
+				</section>
+				<section aria-labelledby="writing-deep-dives-heading">
+					<h2 id="writing-deep-dives-heading">Deep-dives</h2>
+					<ul className="writing-piece-list">
+						{deepDives.map((piece) => (
+							<li key={piece.slug} className="writing-piece">
+								<p className="writing-meta">Deep-dive · Draft outline</p>
+								<h3>
+									{piece.status === "draft" ? (
+										<Link href={writingArticleHref(host, piece.slug)}>
+											{piece.title}
+										</Link>
+									) : (
+										piece.title
+									)}
+								</h3>
+								<p>{piece.oneLiner}</p>
+							</li>
+						))}
+					</ul>
+				</section>
+				<section aria-labelledby="writing-terms-heading">
+					<h2 id="writing-terms-heading">Terms used in this series</h2>
+					<WritingTerms host={host} />
+				</section>
+				<p className="writing-note">{ECONOMICS_NOTE}</p>
+				<p className="writing-note">{AGENT_DISCLOSURE}</p>
+			</main>
+		</>
 	);
 }
 
@@ -129,37 +183,228 @@ export function WritingArticle({
 	piece: WritingPiece;
 }) {
 	const homeHref = writingHomeHref(host);
+	const { previous, next } = writingNeighbors(piece);
+	const anchor = WRITING_PIECES.find(
+		(p) => p.kind === "anchor" && p.status === "draft",
+	);
+	// Related pieces: named cross-references from the data (bullet
+	// cross-refs + relatedSlugs), deduped, excluding prev/next and
+	// the anchor (both get their own nav entries below).
+	const relatedSlugs = [
+		...new Set([...(piece.relatedSlugs ?? []), ...writingCrossRefSlugs(piece)]),
+	].filter(
+		(slug) =>
+			slug !== piece.slug &&
+			slug !== previous?.slug &&
+			slug !== next?.slug &&
+			slug !== anchor?.slug,
+	);
+	const related = relatedSlugs
+		.map((slug) => findWritingPiece(slug))
+		.filter((p): p is WritingPiece => p?.status === "draft");
 	return (
-		<main className="writing-page">
-			<p className="writing-back">
-				<Link href={homeHref}>← {SERIES_TITLE}</Link>
-			</p>
-			<header className="writing-header">
-				<p className="writing-eyebrow">
-					{piece.kind === "anchor" ? "Anchor piece" : "Deep-dive"} · Draft
-					outline
+		<>
+			<SkipLink />
+			<main className="writing-page" id="writing-main" tabIndex={-1}>
+				<p className="writing-back">
+					<Link href={homeHref}>← {SERIES_TITLE}</Link>
 				</p>
-				<h1>{piece.title}</h1>
-				<p>{piece.oneLiner}</p>
-			</header>
-			<DraftBanner />
-			{piece.sections.map((section) => (
-				<section key={section.heading} className="writing-section">
-					<h2>{section.heading}</h2>
+				<header className="writing-header">
+					<p className="writing-eyebrow">
+						{piece.kind === "anchor" ? "Anchor piece" : "Deep-dive"} · Draft
+						outline
+					</p>
+					<h1>{piece.title}</h1>
+					<p>{piece.oneLiner}</p>
+				</header>
+				<DraftBanner />
+				<nav className="writing-toc" aria-label="On this page">
+					<p className="writing-meta">On this page</p>
 					<ul>
-						{section.bullets.map((bullet, index) => (
-							<li key={index}>
-								<Bullet host={host} bullet={bullet} />
+						{piece.sections.map((section) => (
+							<li key={section.heading}>
+								<a href={`#${writingSectionId(section.heading)}`}>
+									{section.heading}
+								</a>
+							</li>
+						))}
+					</ul>
+				</nav>
+				{piece.sections.map((section) => (
+					<section key={section.heading} className="writing-section">
+						<h2 id={writingSectionId(section.heading)}>{section.heading}</h2>
+						<ul>
+							{section.bullets.map((bullet, index) => (
+								<li key={index}>
+									<Bullet host={host} bullet={bullet} />
+								</li>
+							))}
+						</ul>
+					</section>
+				))}
+				<details className="writing-terms-details">
+					<summary>Terms used in this series</summary>
+					<WritingTerms host={host} />
+				</details>
+				<p className="writing-note">{AGENT_DISCLOSURE}</p>
+				<nav className="writing-piece-nav" aria-label="More in this series">
+					{piece.kind !== "anchor" && anchor ? (
+						<p>
+							Start here:{" "}
+							<Link href={writingArticleHref(host, anchor.slug)}>
+								{anchor.title}
+							</Link>
+						</p>
+					) : null}
+					{related.length > 0 ? (
+						<p>
+							Related:{" "}
+							{related.map((target, index) => (
+								<span key={target.slug}>
+									{index > 0 ? " · " : ""}
+									<Link href={writingArticleHref(host, target.slug)}>
+										{target.title}
+									</Link>
+								</span>
+							))}
+						</p>
+					) : null}
+					<div className="writing-prev-next">
+						{previous ? (
+							<Link
+								className="writing-prev"
+								href={writingArticleHref(host, previous.slug)}
+							>
+								← Previous: {previous.title}
+							</Link>
+						) : (
+							<span />
+						)}
+						{next ? (
+							<Link
+								className="writing-next"
+								href={writingArticleHref(host, next.slug)}
+							>
+								Next: {next.title} →
+							</Link>
+						) : null}
+					</div>
+					<p className="writing-back">
+						<Link href={homeHref}>← All pieces in the series</Link>
+					</p>
+				</nav>
+			</main>
+		</>
+	);
+}
+
+/** Writing 404 body: suggestions instead of the framework default. */
+export function WritingNotFound({ host }: { host: string }) {
+	const drafts = WRITING_PIECES.filter((piece) => piece.status === "draft");
+	return (
+		<>
+			<SkipLink />
+			<main className="writing-page" id="writing-main" tabIndex={-1}>
+				<header className="writing-header">
+					<p className="writing-eyebrow">Writing · 404</p>
+					<h1>Page not found</h1>
+					<p>
+						That page does not exist in this series. It may have been
+						renamed, or the link may be mistyped.
+					</p>
+				</header>
+				<section aria-labelledby="writing-404-heading">
+					<h2 id="writing-404-heading">Pieces in this series</h2>
+					<ul className="writing-piece-list">
+						{drafts.map((piece) => (
+							<li key={piece.slug} className="writing-piece">
+								<p className="writing-meta">
+									{piece.kind === "anchor" ? "Anchor" : "Deep-dive"} · Draft
+									outline
+								</p>
+								<h3>
+									<Link href={writingArticleHref(host, piece.slug)}>
+										{piece.title}
+									</Link>
+								</h3>
+								<p>{piece.oneLiner}</p>
 							</li>
 						))}
 					</ul>
 				</section>
-			))}
-			<p className="writing-note">{ECONOMICS_NOTE}</p>
-			<p className="writing-note">{AGENT_DISCLOSURE}</p>
-			<p className="writing-back">
-				<Link href={homeHref}>← All pieces in the series</Link>
-			</p>
-		</main>
+				<p className="writing-back">
+					<Link href={writingHomeHref(host)}>← {SERIES_TITLE}</Link>
+				</p>
+			</main>
+		</>
+	);
+}
+
+/**
+ * Writing privacy page. Accurate to what the surface does: no
+ * account or sign-in, no advertising, no analytics script added
+ * by the site itself — but Cloudflare hosting injects a
+ * bot-detection script and network-error-logging headers at the
+ * edge (verified in live HTML Dec 30, 2026), so the page says so
+ * instead of claiming no third-party processing.
+ */
+export function WritingPrivacy({ host }: { host: string }) {
+	return (
+		<>
+			<SkipLink />
+			<main className="writing-page" id="writing-main" tabIndex={-1}>
+				<p className="writing-back">
+					<Link href={writingHomeHref(host)}>← {SERIES_TITLE}</Link>
+				</p>
+				<header className="writing-header">
+					<p className="writing-eyebrow">Writing · Privacy</p>
+					<h1>Privacy</h1>
+					<p>Effective December 30, 2026.</p>
+				</header>
+				<section className="writing-section">
+					<h2 id="writing-privacy-overview">Overview</h2>
+					<p>
+						Writing is a public series of draft outlines. There is no
+						account, no sign-in, and nothing to submit: reading a page
+						stores nothing about you in any account or database, and the
+						site sets no cookies of its own and keeps no browser-local
+						data.
+					</p>
+					<p>
+						The site itself adds no advertising and no analytics
+						scripts, and does not sell personal data.
+					</p>
+				</section>
+				<section className="writing-section">
+					<h2 id="writing-privacy-hosting">Hosting and security processing</h2>
+					<p>
+						The site is hosted on Cloudflare. Like most Cloudflare
+						sites, responses pass through Cloudflare&apos;s edge, which
+						injects a bot-detection script into pages and sends
+						network-error-logging headers. That processing can involve
+						your IP address and browser signals, handled by Cloudflare
+						to deliver and protect the site; the bot-detection script
+						may set cookies in a real browser visit. Server logs at the
+						edge likewise record requests as part of normal hosting.
+					</p>
+					<p>
+						Links from these pages to other surfaces (Study, Etch) or
+						external sites are governed by those sites&apos; own
+						privacy policies.
+					</p>
+				</section>
+				<section className="writing-section">
+					<h2 id="writing-privacy-questions">Questions</h2>
+					<p>
+						Privacy questions can be sent to{" "}
+						<a href="mailto:personal@panpaul.com">personal@panpaul.com</a>.
+					</p>
+					<p>
+						If this page changes, the updated version will be posted
+						here with a new effective date.
+					</p>
+				</section>
+			</main>
+		</>
 	);
 }

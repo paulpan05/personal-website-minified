@@ -18,6 +18,8 @@ const DRAFT_PIECES = WRITING_PIECES.filter((p) => p.status === "draft");
 const SURFACES = [
 	"/writing",
 	...DRAFT_PIECES.map((piece) => `/writing/${piece.slug}`),
+	"/writing/privacy",
+	"/writing/no-such-piece",
 ];
 
 /**
@@ -55,6 +57,7 @@ async function clippingFailures(page: Page): Promise<string[]> {
 test("100% of Writing surfaces pass the clipping gate at 390px and 360px", async ({
 	page,
 }) => {
+	test.setTimeout(180_000);
 	for (const width of [390, 360]) {
 		await page.setViewportSize({ width, height: 844 });
 		for (const route of SURFACES) {
@@ -110,13 +113,19 @@ test("real-use walk: index -> anchor -> back, draft-marked, no sign-in", async (
 		"Draft — owner rewrite pending",
 	);
 	await expect(page.locator(".writing-meta").first()).toContainText(
-		`${WRITING_PIECES.length} pieces planned`,
+		`${DRAFT_PIECES.length} draft outlines`,
+	);
+	await expect(page.locator(".writing-meta").first()).toContainText(
+		"none finished yet",
 	);
 	for (const piece of WRITING_PIECES) {
 		await expect(page.getByRole("link", { name: piece.title })).toBeVisible();
 	}
 	await expect(page.getByRole("link", { name: "Sign in" })).toHaveCount(0);
-	await expect(page.locator('a[href="/privacy"]')).toHaveCount(0);
+	// Privacy exists (preview route); sign-in still does not.
+	await expect(
+		page.locator('a[href="/writing/privacy"]').first(),
+	).toBeAttached();
 
 	// Into the anchor via its index link.
 	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
@@ -227,4 +236,182 @@ test("in-article cross-references are links to the deep-dive pages", async ({
 	);
 	await page.goBack();
 	await expect(page).toHaveURL(new RegExp(`/writing/${anchor.slug}$`));
+});
+
+test("disclosure is accurate and editorial notes are not reader-visible", async ({
+	page,
+}) => {
+	for (const route of SURFACES.slice(0, 1 + DRAFT_PIECES.length)) {
+		await page.goto(route);
+		const text = await page.locator("body").innerText();
+		expect(text, route).toContain("AI-prepared outline packet");
+		expect(text, route).not.toContain("written by the owner");
+		expect(text, route).not.toContain("owner to state");
+		expect(text, route).not.toContain("Patterns only");
+		expect(text, route).not.toContain("Context, once:");
+	}
+	// Economics context note lives on the index only, not repeated
+	// on every article.
+	await page.goto("/writing");
+	await expect(page.getByText(/non-commercial by design/)).toBeVisible();
+	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	if (!anchor) throw new Error("anchor missing");
+	await page.goto(`/writing/${anchor.slug}`);
+	await expect(page.getByText(/non-commercial by design/)).toHaveCount(0);
+});
+
+test("terms glossary explains platform jargon with paired links", async ({
+	page,
+}) => {
+	await page.goto("/writing");
+	await expect(
+		page.getByRole("heading", { name: "Terms used in this series" }),
+	).toBeVisible();
+	for (const term of ["Side chats", "Muse", "Etch", "BibleDevos", "DSA visualizer"]) {
+		await expect(page.locator(".writing-term dt", { hasText: term }).first()).toBeVisible();
+	}
+	// Preview host pairs to the paulpan.net surfaces.
+	await expect(
+		page.locator('.writing-term dt a[href="https://etch.paulpan.net"]'),
+	).toBeVisible();
+	await expect(
+		page.locator('.writing-term dt a[href="https://study.paulpan.net/dsa"]'),
+	).toBeVisible();
+	// Articles carry the same glossary behind a disclosure control.
+	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	if (!anchor) throw new Error("anchor missing");
+	await page.goto(`/writing/${anchor.slug}`);
+	await page.getByText("Terms used in this series").click();
+	await expect(
+		page.locator(".writing-terms-details .writing-term dt").first(),
+	).toBeVisible();
+});
+
+test("article TOC, h2 ids, skip link, prev/next and related nav walk", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	if (!anchor) throw new Error("anchor missing");
+	await page.goto(`/writing/${anchor.slug}`);
+	// Skip link targets the main landmark.
+	const skip = page.getByRole("link", { name: "Skip to content" });
+	await expect(skip).toHaveAttribute("href", "#writing-main");
+	await skip.focus();
+	await page.keyboard.press("Enter");
+	await expect(page).toHaveURL(/#writing-main$/);
+	// Every section heading has a derived id and a TOC link to it.
+	const tocLinks = page.locator(".writing-toc a");
+	await expect(tocLinks).toHaveCount(anchor.sections.length);
+	for (const [index, section] of anchor.sections.entries()) {
+		const href = await tocLinks.nth(index).getAttribute("href");
+		expect(href, section.heading).toMatch(/^#[a-z0-9-]+$/);
+		await expect(page.locator(`h2${href}`)).toHaveText(section.heading);
+	}
+	await tocLinks.last().click();
+	await expect(page).toHaveURL(/#[a-z0-9-]+$/);
+	// Prev/next chain walks the whole series in order.
+	await page.goto(`/writing/${anchor.slug}`);
+	for (const piece of DRAFT_PIECES.slice(1)) {
+		await page.getByRole("link", { name: new RegExp(`Next: ${piece.title}`) }).click();
+		await expect(page).toHaveURL(new RegExp(`/writing/${piece.slug}$`));
+		// Every deep-dive links back to the anchor.
+		await expect(
+			page.locator(".writing-piece-nav").getByRole("link", { name: anchor.title, exact: true }),
+		).toBeVisible();
+	}
+	// Deletion page: named cross-refs are links with reader labels.
+	await page.goto("/writing/deletion-on-inference");
+	await expect(
+		page.locator('a.writing-cross-ref[href="/writing/guardrails-experiment"]'),
+	).toHaveText("guardrails experiment");
+	await expect(
+		page.locator('a.writing-cross-ref[href="/writing/orchestrating-other-agents"]'),
+	).toHaveText("absence-claim rule");
+});
+
+test("per-article metadata, privacy page, and 404 suggestions", async ({
+	page,
+	request,
+}) => {
+	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	if (!anchor) throw new Error("anchor missing");
+	const article = await request.get(`/writing/${anchor.slug}`);
+	const html = await article.text();
+	expect(html).toContain(`property="og:title" content="${anchor.title} · Writing"`);
+	expect(html).toMatch(
+		new RegExp(
+			`rel="canonical" href="http://(localhost|127\\.0\\.0\\.1):\\d+/writing/${anchor.slug}"`,
+		),
+	);
+	expect(html).toMatch(
+		new RegExp(
+			`property="og:url" content="http://(localhost|127\\.0\\.0\\.1):\\d+/writing/${anchor.slug}"`,
+		),
+	);
+	expect(html.split('name="robots"').length - 1).toBe(1);
+	expect(html).toContain("noindex");
+
+	await page.goto("/writing/privacy");
+	await expect(page.getByRole("heading", { name: "Privacy" })).toBeVisible();
+	await expect(page.getByText(/no sign-in/)).toBeVisible();
+	await expect(page.getByText(/bot-detection script/)).toBeVisible();
+	await expect(page.getByText(/network-error-logging/)).toBeVisible();
+
+	const missing = await page.goto("/writing/no-such-piece");
+	expect(missing?.status()).toBe(404);
+	await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
+	await expect(page.getByRole("link", { name: anchor.title })).toBeVisible();
+	const missingHtml = await (await request.get("/writing/no-such-piece")).text();
+	expect(missingHtml).not.toContain('rel="canonical"');
+	expect(missingHtml.split('name="robots"').length - 1).toBe(1);
+});
+
+test("phone menu lists pieces, Escape closes, tap targets are 44px", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto("/writing");
+	const toggle = page.getByRole("button", { name: /Menu/ });
+	await expect(toggle).toHaveAttribute("aria-expanded", "false");
+	await toggle.click();
+	await expect(toggle).toHaveAttribute("aria-expanded", "true");
+	const menuPiece = page.locator(".writing-nav-piece").first();
+	await expect(menuPiece).toBeVisible();
+	await page.keyboard.press("Escape");
+	await expect(toggle).toHaveAttribute("aria-expanded", "false");
+	await expect(menuPiece).toBeHidden();
+	// Reopen and navigate by tapping a piece row.
+	await toggle.click();
+	await menuPiece.click();
+	await expect(page).toHaveURL(/\/writing\/[a-z-]+$/);
+
+	// Tap targets: back link, footer links, index titles,
+	// cross-references all measure at least 44px tall.
+	async function heights(selector: string): Promise<number[]> {
+		return page.evaluate((sel) => {
+			return [...document.querySelectorAll(sel)]
+				.filter((el) => (el as HTMLElement).offsetParent !== null)
+				.map((el) => el.getBoundingClientRect().height);
+		}, selector);
+	}
+	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	if (!anchor) throw new Error("anchor missing");
+	await page.goto(`/writing/${anchor.slug}`);
+	for (const selector of [
+		".writing-back a",
+		".writing-footer .site-links a",
+		".writing-toc a",
+		"a.writing-cross-ref",
+	]) {
+		const measured = await heights(selector);
+		expect(measured.length, selector).toBeGreaterThan(0);
+		for (const height of measured) {
+			expect(height, selector).toBeGreaterThanOrEqual(43.5);
+		}
+	}
+	await page.goto("/writing");
+	for (const height of await heights(".writing-piece h3 a")) {
+		expect(height).toBeGreaterThanOrEqual(43.5);
+	}
 });
