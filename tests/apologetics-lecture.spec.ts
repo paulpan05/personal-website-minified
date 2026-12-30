@@ -6,6 +6,7 @@ import {
 	apologeticsLectureFileUrl,
 	apologeticsLectureFor,
 	danglingLectureTextErrors,
+	entryLandsNarration,
 	numberToWords,
 	parseApologeticsLectureKey,
 	renderClaimReferences,
@@ -49,6 +50,29 @@ test("lecture manifest covers every unit with measured media", () => {
 			expect(chapter.startSec).toBeLessThan(entry.durationSec);
 			prev = chapter.startSec;
 		}
+	}
+});
+
+test("entry-lands narration speaks caution headings; manifest is new-format", () => {
+	for (const unit of APOLOGETICS_UNITS) {
+		const narration = entryLandsNarration(unit.entry!);
+		const can = narration.indexOf("What you can say.");
+		const cannot = narration.indexOf("What not to claim.");
+		const lands = narration.indexOf("Where this lands.");
+		expect(can, unit.id).toBe(0);
+		expect(cannot, unit.id).toBeGreaterThan(can);
+		expect(lands, unit.id).toBeGreaterThan(cannot);
+		for (const claim of unit.entry!.shouldNotClaim) {
+			expect(narration.indexOf(claim), unit.id).toBeGreaterThan(cannot);
+			expect(narration.indexOf(claim), unit.id).toBeLessThan(lands);
+		}
+	}
+	// Stale-manifest regression (Dec 29 2026): chapters must be
+	// the new entry-first lectures, not the old 23-slide ones.
+	for (const entry of APOLOGETICS_LECTURE_MANIFEST) {
+		const titles = entry.chapters.map((c) => c.title);
+		expect(titles, entry.unitId).toContain("What your friend might say");
+		expect(titles, entry.unitId).toContain("Where this lands");
 	}
 });
 

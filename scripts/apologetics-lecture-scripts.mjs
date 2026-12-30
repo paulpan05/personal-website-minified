@@ -88,7 +88,7 @@ register(
 const { APOLOGETICS_UNITS } = await import(
   pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
 )
-const { speakable, renderClaimReferences, danglingLectureTextErrors } =
+const { speakable, renderClaimReferences, danglingLectureTextErrors, entryLandsNarration } =
   await import(pathToFileURL(join(ROOT, 'src/lib/apologetics/lecture.ts')).href)
 const PLAIN_STATUS = {
   settled: 'broadly agreed',
@@ -242,6 +242,12 @@ function narrationSpeakable(text) {
     // are rendered by speakable()/renderClaimReferences below —
     // never blindly deleted here (see lecture.ts).
   s = speakable(s)
+  s = s
+    .replace(/\bAD (\d+)\b/g, (_m, n) => `AD ${numberWords(+n)}`)
+    .replace(
+      /\b(Genesis|Exodus|Psalm|Psalms|Isaiah|Matthew|Mark|Luke|John|Acts|Romans|Hebrews|Revelation) (\d+)\b/g,
+      (_m, book, n) => `${book} chapter ${numberWords(+n)}`,
+    )
   s = s
     // Decades before the generic letter/number rules.
     .replace(/\b(\d{4}|\d{2})s\b/g, (_m, d) => decadeWords(d))
@@ -595,11 +601,7 @@ function buildLectureSpec(unit) {
         ['WHERE THIS LANDS', condense(e.whereThisLands, 175)],
       ],
       source: ensureFooter(footer([], unit.title), unit, 'Start here'),
-      narration: [
-        ...e.canSay.map(asSentence),
-        ...e.shouldNotClaim.map(asSentence),
-        asSentence(e.whereThisLands),
-      ].join(' '),
+      narration: asSentence(entryLandsNarration(e)),
     })
   }
 
