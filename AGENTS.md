@@ -78,13 +78,16 @@ Workers via OpenNext. Canonical origin:
   shown in copy/UI (sections, units, cards, nav items) are derived
   from the registry/content at render — never hardcode a set number
   or grid size; new sections must flow in without copy edits.
-- New surface/subdomain launch checklist: it joins the main-site
-  nav (`SiteNav`) and footer (`SiteFooter`) at launch, paired to
+- New surface/subdomain launch checklist: it joins the Sites Hub
+  listing (`/sites`, registry `src/lib/surfaces.ts`) and footer
+  (`SiteFooter`) at launch — not the main nav, whose single surface
+  tab is Sites Hub (owner, Dec 30, 2026) — paired to
   the serving domain (`paulpan.net` -> `<surface>.paulpan.net`,
   `panpaul.com` -> `<surface>.panpaul.com`, via `mainSiteForHost`
   in `src/lib/study/hosts.ts`), and other section listings
   (homepage, sitemap) are checked for consistency. Etch went live
-  missing from the main nav/footer — owner caught it Dec 24, 2026.
+  missing from the main nav/footer — owner caught it Dec 24, 2026;
+  individual surfaces left the main nav Dec 30, 2026 (Sites Hub).
 - Google Cloud project/consent naming must match scope: separate
   project per surface so each consent screen shows its own name;
   rename a project/consent if it expands beyond its named surface;
