@@ -192,9 +192,13 @@ function termPattern(term: string): RegExp {
 }
 
 /** Glossary terms actually used in a text, for linking/rendering. */
-export function glossaryTermsUsed(text: string): string[] {
+export function glossaryTermsUsed(text: string, unitId?: string): string[] {
   const used: string[] = []
   for (const [term, entry] of GLOSSARY_BY_TERM) {
+    // Polysemous terms carry a unit allowlist: their definition
+    // is one technical sense and must not display where the
+    // word is used in its ordinary sense.
+    if (entry.units && !(unitId && entry.units.includes(unitId))) continue
     if (termPattern(term).test(text) && !used.includes(entry.term)) {
       used.push(entry.term)
     }

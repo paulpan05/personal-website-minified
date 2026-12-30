@@ -408,8 +408,13 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
             <div className="apologetics-map-flow">
               <span className="apologetics-map-node">{edge.from}</span>
               <span className="apologetics-map-arrow">
-                <span aria-hidden="true">↓</span> {edge.relation}{' '}
-                <span aria-hidden="true">↓</span>
+                <span aria-hidden="true">↓</span>{' '}
+                {edge.stance === 'challenged' && (
+                  <strong>
+                    Challenged move — this does not follow as stated:{' '}
+                  </strong>
+                )}
+                {edge.relation} <span aria-hidden="true">↓</span>
               </span>
               <span className="apologetics-map-node">{edge.to}</span>
             </div>
@@ -441,7 +446,11 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
               {edges.map((edge, i) => (
                 <tr key={i}>
                   <td>{edge.from}</td>
-                  <td>{edge.relation}</td>
+                  <td>
+                    {edge.stance === 'challenged'
+                      ? `Challenged move — does not follow as stated. ${edge.relation}`
+                      : edge.relation}
+                  </td>
                   <td>{edge.to}</td>
                   <td>{edge.alternative}</td>
                   <td>{CLAIM_STATUS_PLAIN[edge.status]}</td>
@@ -468,7 +477,7 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
 function UnitEntryLayer({ unit }: { unit: ApologeticsUnit }) {
   const entry = unit.entry
   if (!entry) return null
-  const terms = glossaryTermsUsed(entryText(entry))
+  const terms = glossaryTermsUsed(entryText(entry), unit.id)
   return (
     <section aria-label="The short version" className="apologetics-entry">
       <p className="apologetics-meta">
@@ -633,8 +642,12 @@ export function ApologeticsUnitPage({
                   <StatusBadge status={c.status} />
                 </p>
                 <p>
-                  <strong>{c.from}</strong> → <strong>{c.to}</strong>:{' '}
-                  {c.relation} <em>Alternative:</em> {c.alternative}
+                  <strong>{c.from}</strong>{' '}
+                  {c.stance === 'challenged'
+                    ? '— challenged move, does not follow as stated →'
+                    : '→'}{' '}
+                  <strong>{c.to}</strong>: {c.relation}{' '}
+                  <em>Alternative:</em> {c.alternative}
                   <ApologeticsCitationLine item={c} />
                 </p>
               </li>

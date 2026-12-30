@@ -650,8 +650,8 @@ test("apologetics subdomains serve Apologetics at the root, 404 other apps", asy
 			[`${APOLOGETICS_UNIT}/quiz`, "Check yourself"],
 			[`${APOLOGETICS_UNIT}/practice`, "Rehearse the conversation"],
 			[
-				`${APOLOGETICS_UNIT}/practice/prompt-extraordinary-evidence`,
-				"Extraordinary claims",
+				`${APOLOGETICS_UNIT}/practice/resurrection-empty-tomb-appearances-prompt-1`,
+				"Dead people stay dead",
 			],
 			["/sign-in", "Sign in"],
 			["/apologetics/objections", "What they say"],
@@ -738,7 +738,7 @@ test("main, study, cooking, and etch hosts 404 Apologetics routes", async ({
 			`${APOLOGETICS_UNIT}/cards`,
 			`${APOLOGETICS_UNIT}/quiz`,
 			`${APOLOGETICS_UNIT}/practice`,
-			`${APOLOGETICS_UNIT}/practice/prompt-extraordinary-evidence`,
+			`${APOLOGETICS_UNIT}/practice/resurrection-empty-tomb-appearances-prompt-1`,
 			"/apologetics/objections",
 			"/apologetics/review",
 		]) {

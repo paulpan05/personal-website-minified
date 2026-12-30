@@ -3,15 +3,10 @@
 import { useEffect, useRef, useState } from 'react'
 import {
   apologeticsLectureFileUrl,
+  formatLectureTimestamp,
   type ApologeticsLectureEntry,
   type ApologeticsLectureFile,
 } from '@/lib/apologetics/lecture'
-
-function formatDuration(sec: number): string {
-  const m = Math.floor(sec / 60)
-  const s = Math.round(sec % 60)
-  return `${m}:${String(s).padStart(2, '0')}`
-}
 
 /**
  * Unit slide-lecture player. Rendered only for units in the
@@ -98,7 +93,7 @@ export function ApologeticsLecturePlayer({
                 }}
               >
                 <span className="apologetics-meta">
-                  {formatDuration(chapter.startSec)}
+                  {formatLectureTimestamp(chapter.startSec)}
                 </span>{' '}
                 {chapter.title}
               </button>
