@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import { mainSiteForHost } from '@/lib/study/hosts'
+import { isEtchHost, mainSiteForHost } from '@/lib/study/hosts'
 
 // Per-host sitemap: both apexes are production and mirror each
 // other, so each serves a sitemap naming its own domain
@@ -13,6 +13,11 @@ export const dynamic = 'force-dynamic'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const host = (await headers()).get('host') ?? ''
+  // Etch hosts: every Etch page is intentionally noindex, so the
+  // honest sitemap is empty. Previously an etch host served the
+  // paired apex's sitemap (apex homepage only), which reads as if
+  // the apex homepage lived on the etch host (Etch audit F10).
+  if (isEtchHost(host)) return []
   const { domain } = mainSiteForHost(host)
   return [{ url: `https://${domain}` }]
 }

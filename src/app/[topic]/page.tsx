@@ -22,10 +22,14 @@ export async function generateMetadata({
   const host = (await headers()).get('host') ?? ''
   if (isEtchServingHost(host)) {
     const track = findTrack(slug)
+    const title = track ? `${track.title} · Etch` : 'Etch'
     return {
-      title: track ? `${track.title} · Etch` : 'Etch',
+      title,
       description: track?.summary,
       robots: { index: false, follow: false },
+      alternates: { canonical: `/${slug}` },
+      openGraph: { title, description: track?.summary, type: 'website' },
+      twitter: { card: 'summary', title, description: track?.summary },
     }
   }
   const piece = findRenderablePiece(slug)

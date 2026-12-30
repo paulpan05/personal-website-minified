@@ -67,11 +67,36 @@ function Curve({ spec }: { spec: CurveDiagram }) {
           .length,
     ),
   )
-  const padL = Math.max(44, tickChars * 7 + 12)
-  const padR = Math.max(56, endChars * 8 + 16)
+  const padL = Math.max(44, tickChars * 7.7 + 12)
+  const padR = Math.max(56, endChars * 8.4 + 16)
   const x = (v: number) => padL + (v / spec.xMax) * (W - padL - padR)
   const y = (v: number) =>
     H - padB - ((v - yMin) / (yMax - yMin)) * (H - padT - padB)
+  // End labels de-overlapped (audit F11: near-equal ends like
+  // $57,435 / $56,628 printed on top of each other). Greedy
+  // top-down pass enforcing a minimum gap, then a bottom-up pass
+  // if the stack ran past the plot floor.
+  const endLabelY = (() => {
+    const minGap = 20
+    const top = padT + 6
+    const bottom = H - padB + 4
+    const ys = spec.series.map((series) => {
+      const last = series.points[series.points.length - 1]
+      return Math.max(top, Math.min(bottom, y(last[1]) + 4))
+    })
+    const order = ys.map((_, i) => i).sort((a, b) => ys[a] - ys[b])
+    for (let k = 1; k < order.length; k++) {
+      const prev = order[k - 1]
+      const cur = order[k]
+      if (ys[cur] < ys[prev] + minGap) ys[cur] = ys[prev] + minGap
+    }
+    for (let k = order.length - 1; k >= 0; k--) {
+      const cur = order[k]
+      const limit = k === order.length - 1 ? bottom : ys[order[k + 1]] - minGap
+      if (ys[cur] > limit) ys[cur] = Math.max(top, limit)
+    }
+    return ys
+  })()
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={spec.ariaLabel} className="bi-diagram">
       {ticks.map((tick) => (
@@ -82,7 +107,7 @@ function Curve({ spec }: { spec: CurveDiagram }) {
           </text>
         </g>
       ))}
-      {spec.series.map((series) => {
+      {spec.series.map((series, seriesIndex) => {
         const last = series.points[series.points.length - 1]
         const d = series.points
           .map(([px, py], i) => `${i === 0 ? 'M' : 'L'}${x(px).toFixed(1)},${y(py).toFixed(1)}`)
@@ -93,7 +118,7 @@ function Curve({ spec }: { spec: CurveDiagram }) {
             <circle cx={x(last[0])} cy={y(last[1])} r={3.5} className="bi-dot" />
             <text
               x={x(last[0]) + 7}
-              y={Math.max(padT + 4, Math.min(H - padB, y(last[1]) + 4))}
+              y={endLabelY[seriesIndex]}
               className="bi-end-label"
             >
               {formatValue(last[1], spec.yFormat)}
@@ -115,14 +140,14 @@ function Bars({ spec }: { spec: BarsDiagram }) {
   // Margins sized from actual labels/values so nothing clips.
   const labelW = Math.max(
     64,
-    Math.max(...spec.bars.map((b) => b.label.length)) * 7.4 + 16,
+    Math.max(...spec.bars.map((b) => b.label.length)) * 8 + 16,
   )
   const valueW = Math.max(
     56,
     Math.max(
       ...spec.bars.map((b) => formatValue(b.value, spec.valueFormat).length),
     ) *
-      8 +
+      8.4 +
       16,
   )
   const rowH = 40
@@ -183,12 +208,12 @@ function Stack({ spec }: { spec: StackDiagram }) {
   const totals = spec.bars.map((b) => b.segments.reduce((s, seg) => s + seg.value, 0))
   const labelW = Math.max(
     64,
-    Math.max(...spec.bars.map((b) => b.label.length)) * 7.4 + 16,
+    Math.max(...spec.bars.map((b) => b.label.length)) * 8 + 16,
   )
   const valueW = Math.max(
     56,
     Math.max(...totals.map((t) => formatValue(t, spec.valueFormat).length)) *
-      8 +
+      8.4 +
       16,
   )
   const max = Math.max(...totals, 1)
@@ -236,7 +261,7 @@ function Stack({ spec }: { spec: StackDiagram }) {
 
 function Timeline({ spec }: { spec: TimelineDiagram }) {
   const padL = 8
-  const outcomeW = 76
+  const outcomeW = 86
   const rowH = 62
   const height = spec.rows.length * rowH + 26
   const x = (v: number) => padL + (v / spec.xMax) * (W - padL - outcomeW)
@@ -269,18 +294,21 @@ function Timeline({ spec }: { spec: TimelineDiagram }) {
                   y={top + 35}
                   textAnchor="middle"
                   className="bi-span-label"
-                  // Shrink to fit the span: mono 11.5px ≈ 7 units/char,
-                  // keep 5 units padding each side (gate-verified).
+                  // Shrink to fit the span: mono 12.5px ≈ 8.3
+                  // units/char rendered (bbox-measured, gate-
+                  // verified), keep 5 units padding each side,
+                  // floor 10.25 so labels stay legible at phone
+                  // widths (audit F11).
                   // Inline style, not the fontSize attribute: the
                   // .bi-span-label CSS rule would override the latter.
                   style={{
                     fontSize: Math.min(
-                      11.5,
+                      12.5,
                       Math.max(
-                        8.5,
+                        10.25,
                         ((x(span.to) - x(span.from) - 10) /
-                          Math.max(1, span.label.length * 7)) *
-                          11.5,
+                          Math.max(1, span.label.length * 8.3)) *
+                          12.5,
                       ),
                     ),
                   }}
@@ -340,13 +368,13 @@ function wrapLabel(label: string, charsPerLine: number): string[] {
   return lines
 }
 
-// Argument-box text is IBM Plex Mono 11.5px in _etch.scss: advance
-// ≈ 0.6em ≈ 6.9 viewBox units/char. Budget chars from the actual
+// Argument-box text is IBM Plex Mono 12.5px in _etch.scss: advance
+// ≈ 0.6em ≈ 7.5 viewBox units/char. Budget chars from the actual
 // box width with padding, never a fixed per-count guess — the old
 // fixed budgets (26 chars in a 168-wide box ≈ 179 units of text)
-// overflowed every multi-box diagram. 7.1 units/char leaves slack
+// overflowed every multi-box diagram. 7.9 units/char leaves slack
 // for font fallback; the label-vs-box gate verifies rendered fit.
-const ARG_CHAR_W = 7.1
+const ARG_CHAR_W = 7.9
 const ARG_PAD_X = 20
 const charsForBox = (boxWidth: number) =>
   Math.floor((boxWidth - ARG_PAD_X) / ARG_CHAR_W)
@@ -363,7 +391,7 @@ function Argument({ spec }: { spec: ArgumentDiagram }) {
     spec.conclusion.label,
     charsForBox(conclusionW),
   )
-  const lineH = 15
+  const lineH = 16.5
   const premiseH = Math.max(...premiseLines.map((l) => l.length)) * lineH + 18
   const conclusionH = conclusionLines.length * lineH + 18
   const arrowH = 34

@@ -363,3 +363,261 @@ test("signed-out walk: home, lesson, resume, daily quiz", async ({ page }) => {
 		page.getByRole("link", { name: "Retake today’s quiz" }),
 	).toBeVisible();
 });
+
+/* ---- Dec 30 external-audit UX/state fixes (F1/F3/F4/F8/F8b/F11/F12) ---- */
+
+async function seedEtchState(
+	page: Page,
+	state: Record<string, unknown>,
+): Promise<void> {
+	await page.goto("/etch");
+	await page.evaluate((seed) => {
+		window.localStorage.setItem(
+			"study:local-progress:big-ideas",
+			JSON.stringify({
+				topics: [],
+				cards: [],
+				quizAttempts: [],
+				practiceSessions: [],
+				settings: {},
+				activity: [],
+				submissions: [],
+				rubricAttempts: [],
+				...seed,
+			}),
+		);
+	}, state);
+}
+
+function doneTopic(lessonId: string, day = new Date().toISOString()) {
+	return {
+		topic_id: lessonId,
+		status: "done",
+		confidence: 0,
+		bookmark: 0,
+		note: "",
+		updated_at: day,
+	};
+}
+
+async function answerQuizToResult(page: Page): Promise<void> {
+	for (let q = 0; q < 12; q++) {
+		if (await page.getByText(/quiz complete/).isVisible()) return;
+		const options = page.locator(".etch-option:not([disabled])");
+		if ((await options.count()) === 0) break;
+		await options.first().click();
+		await expect(page.locator(".etch-explanation")).toBeVisible();
+		await page
+			.getByRole("button", { name: /Next question|See result/ })
+			.click();
+	}
+	await expect(page.getByText(/quiz complete/)).toBeVisible();
+}
+
+async function storedAttempts(page: Page) {
+	return page.evaluate(() => {
+		const raw = window.localStorage.getItem("study:local-progress:big-ideas");
+		return raw ? (JSON.parse(raw).quizAttempts ?? []) : [];
+	});
+}
+
+test("F3: Back/Forward restores every card including the no-param entry", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(LESSON_PATH);
+	await expect(page.getByText("Card 1 of")).toBeVisible();
+	await page.getByRole("button", { name: "Next →" }).click();
+	await expect(page.getByText("Card 2 of")).toBeVisible();
+	await page.getByRole("button", { name: "Next →" }).click();
+	await expect(page.getByText("Card 3 of")).toBeVisible();
+	await page.goBack();
+	await expect(page.getByText("Card 2 of")).toBeVisible();
+	// The initial history entry has no ?card= — it is card 1, not
+	// "stay where you are" (the audit defect).
+	await page.goBack();
+	await expect(page.getByText("Card 1 of")).toBeVisible();
+	await page.goForward();
+	await expect(page.getByText("Card 2 of")).toBeVisible();
+	await page.goForward();
+	await expect(page.getByText("Card 3 of")).toBeVisible();
+});
+
+test("F8: invalid and end deep links never complete a lesson", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	const len = COMPOUNDING_LESSON.cards.length;
+	await page.goto(`${LESSON_PATH}?card=999`);
+	await expect(page.getByText("Card 1 of")).toBeVisible();
+	await page.goto(`${LESSON_PATH}?card=abc`);
+	await expect(page.getByText("Card 1 of")).toBeVisible();
+	// End screen by URL alone: shown, but not marked complete.
+	await page.goto(`${LESSON_PATH}?card=${len + 1}`);
+	await expect(page.locator('[data-card-id="end"]')).toBeVisible();
+	await expect(page.getByText("not marked complete")).toBeVisible();
+	await expect(
+		page.getByRole("link", { name: "Quiz this lesson" }),
+	).toBeVisible();
+	const statusAfterDeepLinks = await page.evaluate(() => {
+		const raw = window.localStorage.getItem("study:local-progress:big-ideas");
+		const topics = raw ? (JSON.parse(raw).topics ?? []) : [];
+		return topics.find((t: { topic_id: string }) => t.topic_id === "compounding")
+			?.status;
+	});
+	expect(statusAfterDeepLinks).not.toBe("done");
+	// In-app Finish from the last card does complete it.
+	await page.goto(`${LESSON_PATH}?card=${len}`);
+	await page.getByRole("button", { name: "Finish →" }).click();
+	await expect(page.getByText("Lesson complete", { exact: true })).toBeVisible();
+	await expect
+		.poll(async () =>
+			page.evaluate(() => {
+				const raw = window.localStorage.getItem(
+					"study:local-progress:big-ideas",
+				);
+				const topics = raw ? (JSON.parse(raw).topics ?? []) : [];
+				return topics.find(
+					(t: { topic_id: string }) => t.topic_id === "compounding",
+				)?.status;
+			}),
+		)
+		.toBe("done");
+});
+
+test("F4: Review lesson opens card 1, not the capped resume card", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await seedEtchState(page, {
+		topics: [doneTopic("compounding")],
+		settings: {
+			"big-ideas.resume.compounding": String(
+				COMPOUNDING_LESSON.cards.length - 1,
+			),
+		},
+	});
+	await page.goto("/etch");
+	const review = page.getByRole("link", { name: "Review lesson" }).first();
+	await expect(review).toHaveAttribute("href", `${LESSON_PATH}?card=1`);
+	await review.click();
+	await expect(page.getByText("Card 1 of")).toBeVisible();
+	// Plain URL for a completed lesson also restarts at card 1.
+	await page.goto(LESSON_PATH);
+	await expect(page.getByText("Card 1 of")).toBeVisible();
+});
+
+test("F1: daily quiz survives refresh mid-run and at the result; retake re-records once", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await seedEtchState(page, { topics: [doneTopic("compounding")] });
+	await page.goto("/quiz");
+	await expect(page.getByText("Question 1 of")).toBeVisible();
+	await page.locator(".etch-option:not([disabled])").first().click();
+	await expect(page.locator(".etch-explanation")).toBeVisible();
+	await page.getByRole("button", { name: /Next question|See result/ }).click();
+	await expect(page.getByText("Question 2 of")).toBeVisible();
+	// Mid-quiz refresh resumes at question 2 (was: back to Q1).
+	await page.reload();
+	await expect(page.getByText("Question 2 of")).toBeVisible();
+	await answerQuizToResult(page);
+	await expect(page.getByText("Daily quiz complete")).toBeVisible();
+	await expect
+		.poll(async () => (await storedAttempts(page)).length)
+		.toBe(1);
+	// Refreshing the result restores it and does not re-record.
+	await page.reload();
+	await expect(page.getByText("Daily quiz complete")).toBeVisible();
+	expect((await storedAttempts(page)).length).toBe(1);
+	// Explicit retake resets; completing it records a second attempt.
+	await page.getByRole("button", { name: "Retake quiz" }).click();
+	await expect(page.getByText("Question 1 of")).toBeVisible();
+	await answerQuizToResult(page);
+	await expect
+		.poll(async () => (await storedAttempts(page)).length)
+		.toBe(2);
+	const attempts = await storedAttempts(page);
+	expect(attempts.every((a: { scope: string }) => a.scope === "daily")).toBe(true);
+});
+
+test("F8b: per-lesson quiz plays that lesson's items and records its scope", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(`/quiz?lesson=${COMPOUNDING_LESSON.id}`);
+	await expect(
+		page.getByText(`Question 1 of ${COMPOUNDING_LESSON.quiz.length}`),
+	).toBeVisible();
+	await page.locator(".etch-option:not([disabled])").first().click();
+	await page.getByRole("button", { name: /Next question|See result/ }).click();
+	await expect(page.getByText("Question 2 of")).toBeVisible();
+	await page.reload();
+	await expect(page.getByText("Question 2 of")).toBeVisible();
+	await answerQuizToResult(page);
+	await expect(page.getByText("Lesson quiz complete")).toBeVisible();
+	await expect
+		.poll(async () => (await storedAttempts(page)).length)
+		.toBe(1);
+	const attempts = await storedAttempts(page);
+	expect(attempts.length).toBe(1);
+	expect(attempts[0].scope).toBe(`lesson:${COMPOUNDING_LESSON.id}`);
+	expect(attempts[0].total).toBe(COMPOUNDING_LESSON.quiz.length);
+	// Unknown lesson id is an honest dead end, not the daily quiz.
+	await page.goto("/quiz?lesson=no-such-lesson");
+	await expect(page.getByText("No lesson matches that link.")).toBeVisible();
+});
+
+test("F12: streak counts completions/quizzes, not merely opening cards", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	const today = new Date().toISOString().slice(0, 10);
+	await seedEtchState(page, {
+		topics: [
+			{ ...doneTopic("compounding"), status: "in-progress" },
+		],
+		activity: [{ day: today, count: 3 }],
+	});
+	await page.goto("/etch");
+	await expect(page.locator(".etch-header")).toBeVisible();
+	await expect(page.getByText(/-day streak/)).toHaveCount(0);
+	await seedEtchState(page, { topics: [doneTopic("compounding")] });
+	await page.goto("/etch");
+	await expect(page.getByText("1-day streak")).toBeVisible();
+});
+
+test("F11: skip link, 44px Etch links, diagram label size and end-label separation", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	for (const path of ["/etch", `${LESSON_PATH}?card=1`, "/quiz"]) {
+		await page.goto(path);
+		await expect(page.locator("a.etch-skip")).toHaveCount(1);
+		await expect(page.locator("main#etch-main")).toHaveCount(1);
+	}
+	await page.goto(`${LESSON_PATH}?card=1`);
+	const backBox = await page.locator("a.etch-back").boundingBox();
+	expect(backBox?.height ?? 0).toBeGreaterThanOrEqual(44);
+
+	// The audit's colliding end labels ($57,435 / $56,628).
+	const lesson = BIG_IDEAS_LESSONS.find((l) =>
+		l.cards.some((c) => c.id === "tracking-difference"),
+	)!;
+	const cardIndex =
+		lesson.cards.findIndex((c) => c.id === "tracking-difference") + 1;
+	await page.goto(`${lessonPath(lesson)}?card=${cardIndex}`);
+	await expect(page.locator(".etch-player")).toBeVisible();
+	const labelCheck = await page.evaluate(() => {
+		const labels = [...document.querySelectorAll("svg.bi-diagram .bi-end-label")];
+		const boxes = labels.map((el) => {
+			const r = (el as SVGGraphicsElement).getBBox();
+			return { text: el.textContent ?? "", x: r.x, y: r.y, w: r.width, h: r.height };
+		});
+		const svg = document.querySelector("svg.bi-diagram") as SVGSVGElement;
+		const scale = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width;
+		const axis = document.querySelector("svg.bi-diagram .bi-axis");
+		const axisPx = axis
+			? parseFloat(getComputedStyle(axis).fontSize) * scale
+			: 0;
+		return { boxes, axisPx };
+	});
+	expect(labelCheck.boxes.length).toBeGreaterThanOrEqual(2);
+	for (let i = 0; i < labelCheck.boxes.length; i++) {
+		for (let j = i + 1; j < labelCheck.boxes.length; j++) {
+			const a = labelCheck.boxes[i];
+			const b = labelCheck.boxes[j];
+			const overlap =
+				a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+			expect(overlap, `end labels ${a.text} / ${b.text} overlap`).toBe(false);
+		}
+	}
+	// Axis text was 9.7px rendered at 390px; now >= 10.5px.
+	expect(labelCheck.axisPx).toBeGreaterThanOrEqual(10.5);
+});
