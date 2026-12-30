@@ -310,11 +310,11 @@ export const ASSET_CLASSES_LESSON: VisualLesson = {
       id: 'q-residual-claim',
       question: 'A share of stock is best described as…',
       options: [
-        'A loan the company must repay with interest',
         'A residual ownership claim, paid after lenders and costs',
-        'A deposit insured against loss',
+        'A loan the company must repay with interest on schedule',
+        'A deposit insured against loss by a government agency',
       ],
-      correct: 1,
+      correct: 0,
       explanation:
         'Shareholders own what is left. That residual position is why stock returns are not promised.',
       sourceRefs: [
@@ -324,7 +324,7 @@ export const ASSET_CLASSES_LESSON: VisualLesson = {
     {
       id: 'q-bond-contract',
       question: 'A bond held to maturity pays its stated coupons and face value unless…',
-      options: ['Stock prices fall', 'The borrower defaults', 'Inflation rises'],
+      options: ['Stock prices fall sharply', 'The borrower defaults on it', 'Inflation rises faster'],
       correct: 1,
       explanation:
         'The payments are contractual; default is the failure mode. Inflation changes what they buy, not what is paid.',
@@ -335,8 +335,8 @@ export const ASSET_CLASSES_LESSON: VisualLesson = {
     {
       id: 'q-cash-risk',
       question: '$1,000 cash sits untouched for 10 years at 3% inflation. Its purchasing power is roughly…',
-      options: ['$1,000 — cash does not move', 'About $744', 'About $1,344'],
-      correct: 1,
+      options: ['$1,000 — cash does not move', 'About $1,344', 'About $744'],
+      correct: 2,
       explanation: '$1,000 / 1.03^10 ≈ $744 in today’s dollars. Nominal calm, real erosion.',
       sourceRefs: [
         { sourceId: 'federal-reserve-faqs', locator: 'inflation and purchasing power' },
@@ -345,8 +345,8 @@ export const ASSET_CLASSES_LESSON: VisualLesson = {
     {
       id: 'q-historical-order',
       question: 'In SEC guidance, which class has historically had the greatest risk and highest returns?',
-      options: ['Cash equivalents', 'Bonds', 'Stocks'],
-      correct: 2,
+      options: ['Cash equivalents', 'Stocks', 'Bonds'],
+      correct: 1,
       explanation:
         'Stocks top both orderings historically — a statement about the past, not a promise about any future decade.',
       sourceRefs: [
@@ -357,11 +357,11 @@ export const ASSET_CLASSES_LESSON: VisualLesson = {
       id: 'q-horizon',
       question: 'Why does a two-year goal argue against holding mostly stocks?',
       options: [
-        'Stocks never recover from drops',
+        'Stocks rarely recover from sharp drops at all',
+        'Stocks are restricted for goals under five years',
         'A drop may not recover before the money is needed',
-        'Stocks are illegal for short goals',
       ],
-      correct: 1,
+      correct: 2,
       explanation:
         'The risk is timing: being forced to sell during a drop. A long horizon can wait; a short one cannot.',
       sourceRefs: [
@@ -597,8 +597,8 @@ export const RISK_DIVERSIFICATION_LESSON: VisualLesson = {
       id: 'q-correlation-effect',
       question:
         'Two holdings are each 20% volatile, held half and half. If they are uncorrelated, portfolio volatility is about…',
-      options: ['20% — averaging changes nothing', 'About 14%', 'About 2%'],
-      correct: 1,
+      options: ['20% — averaging changes nothing', 'About 2%', 'About 14%'],
+      correct: 2,
       explanation:
         '0.20 × √((1+0)/2) ≈ 14.1%. Imperfect correlation is exactly where the reduction comes from.',
       synthesis: {
@@ -609,8 +609,8 @@ export const RISK_DIVERSIFICATION_LESSON: VisualLesson = {
     {
       id: 'q-one-of-many',
       question: 'One of 30 equal holdings halves in value; the rest are flat. The portfolio loses about…',
-      options: ['50%', 'About 1.7%', 'About 17%'],
-      correct: 1,
+      options: ['About 1.7% of the portfolio', 'About 50% of the portfolio', 'About 17% of the portfolio'],
+      correct: 0,
       explanation: 'The holding is 1/30 of the portfolio, so a 50% loss there costs 50/30 ≈ 1.7% overall.',
       synthesis: {
         justification: 'Worked arithmetic on equal weights; no source states this exact example.',
@@ -620,11 +620,11 @@ export const RISK_DIVERSIFICATION_LESSON: VisualLesson = {
       id: 'q-what-remains',
       question: 'Diversification mainly removes which risk?',
       options: [
-        'Market-wide risk',
+        'Market-wide risk hitting every holding',
+        'Inflation risk eroding purchasing power',
         'Company-specific (idiosyncratic) risk',
-        'Inflation risk',
       ],
-      correct: 1,
+      correct: 2,
       explanation:
         'Company shocks average out across holdings. Market-wide moves hit the whole portfolio at once.',
       sourceRefs: [
@@ -635,11 +635,11 @@ export const RISK_DIVERSIFICATION_LESSON: VisualLesson = {
       id: 'q-two-levels',
       question: 'Holding 30 stocks, all in one industry sector, is…',
       options: [
-        'Fully diversified — 30 is plenty',
+        'Fully diversified — 30 holdings is plenty of spread',
+        'Not diversified in any meaningful sense at all here',
         'Diversified within a class but concentrated by sector',
-        'Not diversified at all',
       ],
-      correct: 1,
+      correct: 2,
       explanation:
         'SEC guidance separates within-class spread from between-class and sector spread. One sector is still one shared shock.',
       sourceRefs: [
@@ -650,11 +650,11 @@ export const RISK_DIVERSIFICATION_LESSON: VisualLesson = {
       id: 'q-no-guarantee',
       question: 'A well-diversified stock portfolio in a market crash will…',
       options: [
-        'Be protected from loss',
         'Still fall, roughly with the market',
+        'Be protected from loss',
         'Rise, because diversification inverts losses',
       ],
-      correct: 1,
+      correct: 0,
       explanation:
         'Diversification removes company risk, not market risk. It softens; it does not shield.',
       sourceRefs: [
@@ -683,7 +683,7 @@ export const INFLATION_REAL_RETURNS_LESSON: VisualLesson = {
   sources: [
     {
       title: 'Federal Reserve Board FAQs — inflation and purchasing power',
-      url: 'https://www.federalreserve.gov/faqs.htm',
+      url: 'https://www.federalreserve.gov/faqs/economy_14419.htm',
       kind: 'official documentation',
     },
     {
@@ -886,8 +886,8 @@ export const INFLATION_REAL_RETURNS_LESSON: VisualLesson = {
     {
       id: 'q-negative-real',
       question: 'An account earns 3% in a year when inflation is 5%. Purchasing power…',
-      options: ['Rose 3%', 'Fell about 1.9%', 'Was unchanged'],
-      correct: 1,
+      options: ['Fell about 1.9% in real terms', 'Rose about 3% in real terms', 'Stayed exactly unchanged overall'],
+      correct: 0,
       explanation: '(1.03 / 1.05) − 1 ≈ −1.9%. A nominal gain can be a real loss.',
       synthesis: {
         justification: 'Worked arithmetic from the Fisher relation with stated hypothetical inputs.',
@@ -896,8 +896,8 @@ export const INFLATION_REAL_RETURNS_LESSON: VisualLesson = {
     {
       id: 'q-price-doubling',
       question: 'At a steady 3% inflation, the price level doubles in roughly…',
-      options: ['About 12 years', 'About 23 years', 'About 33 years'],
-      correct: 1,
+      options: ['About 12 years', 'About 33 years', 'About 23 years'],
+      correct: 2,
       explanation: 'Rule of 72: 72 ÷ 3 = 24, exact ln2/ln1.03 ≈ 23.4 years.',
       sourceRefs: [
         { sourceId: 'federal-reserve-faqs', locator: 'what is inflation' },
@@ -907,11 +907,11 @@ export const INFLATION_REAL_RETURNS_LESSON: VisualLesson = {
       id: 'q-surprise-inflation',
       question: 'Inflation comes in far above what was expected. For an existing fixed-rate loan, that…',
       options: [
-        'Helps the lender',
+        'Helps the lender, whose claim grows in real value',
+        'Changes nothing real for lender or borrower either',
         'Helps the borrower, who repays in cheaper dollars',
-        'Changes nothing for either',
       ],
-      correct: 1,
+      correct: 2,
       explanation:
         'Payments are fixed in nominal terms; surprise inflation shrinks their purchasing power.',
       sourceRefs: [
@@ -1148,9 +1148,9 @@ export const INDEX_FUNDS_LESSON: VisualLesson = {
       id: 'q-expense-ratio',
       question: 'A fund’s expense ratio is…',
       options: [
-        'A fee charged only in profitable years',
-        'Annual operating expenses as a percent of fund assets, paid from the fund',
-        'The manager’s bonus rate',
+        'A performance fee charged in profitable years for the fund',
+        'Annual operating expenses as a percent of fund assets',
+        'The manager\'s bonus rate, paid out of fund profits',
       ],
       correct: 1,
       explanation:
@@ -1163,8 +1163,8 @@ export const INDEX_FUNDS_LESSON: VisualLesson = {
       id: 'q-fee-gap',
       question:
         '$10,000, hypothetical 6% gross, 30 years. A 1% fee vs a 0.05% fee ends roughly how far behind?',
-      options: ['About $950 — 0.95% of the deposit', 'About $13,400', 'About $134,000'],
-      correct: 1,
+      options: ['About $13,400', 'About $950 — 0.95% of the deposit', 'About $134,000'],
+      correct: 0,
       explanation:
         'About $43,219 vs $56,628. The fee compounds: each year it also removes money that would have grown.',
       synthesis: {
@@ -1175,11 +1175,11 @@ export const INDEX_FUNDS_LESSON: VisualLesson = {
       id: 'q-sharpe-average',
       question: "Sharpe's arithmetic says the average actively managed dollar, after higher costs, must…",
       options: [
-        'Beat the average passive dollar',
         'Trail the average passive dollar',
-        'Exactly match it',
+        'Beat the average passive dollar',
+        'Exactly match it after all costs',
       ],
-      correct: 1,
+      correct: 0,
       explanation:
         'Before costs the averages are equal by identity; higher active costs then force the after-cost average below.',
       sourceRefs: [
@@ -1190,11 +1190,11 @@ export const INDEX_FUNDS_LESSON: VisualLesson = {
       id: 'q-some-managers',
       question: 'Does Sharpe’s arithmetic prove no active manager can beat an index fund?',
       options: [
-        'Yes — it is impossible',
+        'Yes — Sharpe\'s identity makes it impossible in principle',
+        'Yes, unless the active managers charge zero fees at all',
         'No — it constrains the average dollar, not every manager',
-        'Yes, unless fees are zero',
       ],
-      correct: 1,
+      correct: 2,
       explanation:
         'Sharpe is explicit: some managers can win; they must manage a minority of active dollars.',
       sourceRefs: [
@@ -1205,11 +1205,11 @@ export const INDEX_FUNDS_LESSON: VisualLesson = {
       id: 'q-index-diversification',
       question: 'Buying one single-country stock index fund gives you…',
       options: [
-        'Complete diversification across everything',
-        'Broad diversification inside that one basket only',
-        'No diversification at all',
+        'Complete diversification across asset classes and countries',
+        'No real diversification, since it is a single fund',
+        'Broad diversification inside that one basket of stocks',
       ],
-      correct: 1,
+      correct: 2,
       explanation:
         'The fund diversifies within its basket. Asset class, country, and cap-weight concentration remain your choices.',
       synthesis: {
@@ -1430,11 +1430,11 @@ export const EFFICIENT_MARKETS_LESSON: VisualLesson = {
       id: 'q-three-forms',
       question: 'Semi-strong form efficiency says prices reflect…',
       options: [
-        'Only past prices',
         'All public information',
+        'Only past prices',
         'Even private insider information',
       ],
-      correct: 1,
+      correct: 0,
       explanation:
         'Weak = past prices, semi-strong = public information, strong = everything including private.',
       sourceRefs: [
@@ -1445,11 +1445,11 @@ export const EFFICIENT_MARKETS_LESSON: VisualLesson = {
       id: 'q-joint-hypothesis',
       question: 'A study finds returns a pricing model cannot explain. The joint-hypothesis problem says…',
       options: [
-        'Efficiency is disproven',
-        'Either the market is inefficient or the model is wrong — the test cannot separate them',
-        'The data must be faulty',
+        'Market efficiency stands disproven by the anomaly alone',
+        'The return data behind the study must be faulty somehow',
+        'Either markets are inefficient or the pricing model is wrong',
       ],
-      correct: 1,
+      correct: 2,
       explanation:
         'Efficiency is only testable jointly with a model of correct prices, so anomalies indict the pair.',
       sourceRefs: [
@@ -1460,9 +1460,9 @@ export const EFFICIENT_MARKETS_LESSON: VisualLesson = {
       id: 'q-costs-limit',
       question: 'Why can prices never reflect information perfectly?',
       options: [
-        'Traders are irrational',
-        'Information costs money, so reflection stops where acting stops paying',
-        'Exchanges close at night',
+        'Traders are too irrational to price information correctly in markets',
+        'Costly information stops reflection where acting stops paying',
+        'Exchanges close overnight, so prices lag the news by a full day',
       ],
       correct: 1,
       explanation:
@@ -1475,9 +1475,9 @@ export const EFFICIENT_MARKETS_LESSON: VisualLesson = {
       id: 'q-strong-form',
       question: 'Evidence on strong-form efficiency (private information in prices) shows…',
       options: [
-        'It holds fully',
-        'Insiders clearly hold unreflected information; manager evidence is murky',
-        'Nobody has private information',
+        'It holds fully — private information is already in prices',
+        'Insiders clearly hold unreflected information; managers, murkier',
+        'Nobody actually holds private information worth trading on',
       ],
       correct: 1,
       explanation: 'That is Fama’s 1991 summary of the private-information tests.',
@@ -1489,11 +1489,11 @@ export const EFFICIENT_MARKETS_LESSON: VisualLesson = {
       id: 'q-efficient-not-right',
       question: 'A market crash, by itself, shows that…',
       options: [
-        'Markets are inefficient',
-        'Prices were wrong before',
-        'Neither — efficiency is about information reflection, not price correctness',
+        'Markets must be inefficient for prices to fall that far that fast',
+        'Neither — efficiency is about information, not price correctness',
+        'Prices were simply wrong before the crash revealed the error to all',
       ],
-      correct: 2,
+      correct: 1,
       explanation:
         'Bad news efficiently reflected also produces crashes. The claim and the crash are compatible.',
       synthesis: {
@@ -1739,7 +1739,7 @@ export const BONDS_LESSON: VisualLesson = {
     {
       id: 'q-coupon-vs-yield',
       question: 'You buy that bond at $923 and hold to maturity. Your yield to maturity is…',
-      options: ['4% — the coupon rate', '5% — above the coupon', 'Below 4%'],
+      options: ['4% — exactly the stated coupon rate', '5% — above the stated coupon rate', 'Below 4% — under the coupon rate'],
       correct: 1,
       explanation:
         'Yield reflects purchase price: discount to face plus coupons earns 5%, even though the coupon stays 4%.',
@@ -1762,9 +1762,9 @@ export const BONDS_LESSON: VisualLesson = {
       id: 'q-hold-maturity',
       question: 'A government bond’s market price falls below face. The government guarantee covers…',
       options: [
-        'The market price whenever you sell',
-        'Coupons and face at maturity, not the interim price',
-        'Protection against inflation',
+        'The market price whenever you choose to sell it',
+        'Coupons and face value at maturity, not interim price',
+        'Protection of purchasing power against rising inflation',
       ],
       correct: 1,
       explanation:
@@ -1777,9 +1777,9 @@ export const BONDS_LESSON: VisualLesson = {
       id: 'q-yield-curve',
       question: 'A yield curve plots…',
       options: [
-        'Bond prices over time',
+        'Bond prices plotted across calendar time',
         'Yield against maturity at a point in time',
-        'Inflation against growth',
+        'Inflation plotted against economic growth',
       ],
       correct: 1,
       explanation:
@@ -2015,8 +2015,8 @@ export const ALLOCATION_LESSON: VisualLesson = {
     {
       id: 'q-drift-math',
       question: 'A 60/40 stock/bond portfolio: stocks rise 50%, bonds flat. Stock weight is now about…',
-      options: ['60% — no trades happened', 'About 69%', 'About 90%'],
-      correct: 1,
+      options: ['60% — no trades happened', 'About 90%', 'About 69%'],
+      correct: 2,
       explanation: '$60k becomes $90k of a $130k portfolio: 90/130 ≈ 69%. Drift needs no trades.',
       synthesis: {
         justification: 'Worked arithmetic on stated hypothetical returns and weights.',
@@ -2026,9 +2026,9 @@ export const ALLOCATION_LESSON: VisualLesson = {
       id: 'q-rebalance-purpose',
       question: 'The primary purpose of rebalancing is to…',
       options: [
-        'Guarantee higher returns',
-        'Restore the chosen risk level',
-        'Avoid all taxes',
+        'Guarantee higher returns than buy-and-hold',
+        'Restore the portfolio\'s chosen risk level',
+        'Avoid taxes on gains inside the portfolio',
       ],
       correct: 1,
       explanation:
@@ -2041,11 +2041,11 @@ export const ALLOCATION_LESSON: VisualLesson = {
       id: 'q-rebalance-direction',
       question: 'Rebalancing a drifted portfolio mechanically means…',
       options: [
-        'Buying more of what rose most',
+        'Buying more of whatever has risen the most lately',
+        'Selling the whole portfolio and rebuilding it yearly',
         'Trimming relative winners, adding to relative losers',
-        'Selling everything annually',
       ],
-      correct: 1,
+      correct: 2,
       explanation: 'That is the SEC’s buy-low/sell-high description of restoring target weights.',
       sourceRefs: [
         { sourceId: 'investor-gov-asset-allocation', locator: 'Rebalancing: buy low and sell high' },
@@ -2055,9 +2055,9 @@ export const ALLOCATION_LESSON: VisualLesson = {
       id: 'q-rebalance-cadence',
       question: 'SEC guidance cites which rebalancing conventions?',
       options: [
-        'Daily, to stay exact',
+        'Daily, to keep weights exact at every close',
         'Every 6–12 months, or past a preset drift band',
-        'Only at retirement',
+        'At retirement, when the horizon finally shortens',
       ],
       correct: 1,
       explanation: 'Relatively infrequent rebalancing tends to work best, per the guidance.',

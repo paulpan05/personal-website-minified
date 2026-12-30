@@ -129,6 +129,64 @@
 .etch-back {
   font-weight: 600;
   text-decoration: none;
+  // >=44px tap target (audit F11).
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.5rem;
+}
+
+// Screen-reader-only text (e.g. which quiz option was correct —
+// otherwise conveyed by colour alone).
+.etch-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+// Skip link: visually hidden until keyboard focus (audit F11).
+// It sits inside the Etch main landmark, after the site chrome,
+// so it skips the Etch header/quiz entry rather than the nav.
+.etch-skip {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+
+  &:focus-visible {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    border: 1px solid $accent;
+    border-radius: $pill;
+    font-weight: 700;
+  }
+}
+
+// Etch-owned text links get >=44px tap height (audit F11).
+// Footer/menu chrome lives in _components.scss, not here.
+.etch-topic a,
+.etch-card h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.etch-sources li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.375rem;
 }
 
 // Lesson player: one card, diagram first, large controls pinned in
@@ -229,22 +287,22 @@
   }
 
   .bi-axis {
-    font-size: 11px;
+    font-size: 12.5px;
     fill: $dim;
   }
 
   .bi-bar-label {
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 600;
   }
 
   .bi-end-label {
-    font-size: 12.5px;
+    font-size: 13.5px;
     font-weight: 700;
   }
 
   .bi-span-label {
-    font-size: 11.5px;
+    font-size: 12.5px;
     font-weight: 700;
     fill: $on-accent;
   }
@@ -316,7 +374,7 @@
   }
 
   .bi-arg-text {
-    font-size: 11.5px;
+    font-size: 12.5px;
     font-weight: 600;
   }
 
@@ -432,4 +490,28 @@
   border: 1px solid $border;
   border-radius: $radius-sm;
   padding: 0.75rem 1rem;
+}
+
+@media (min-width: 48rem) {
+  .etch-lesson {
+    padding-top: 1rem;
+
+    .etch-player {
+      padding-block: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .bi-diagram {
+      max-width: 26rem;
+      margin-inline: auto;
+    }
+
+    .etch-card-title {
+      margin-bottom: 0.375rem;
+    }
+
+    .etch-dots {
+      margin-bottom: 0.5rem;
+    }
+  }
 }

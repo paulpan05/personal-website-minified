@@ -1,7 +1,10 @@
 # Etch (etch.paulpan.net / etch.panpaul.com) — visual microlearning
 
 Two-minute tap-through lessons where one SVG diagram per card carries
-the explanation, from vetted sources with per-card citations. Same
+the explanation. Cards cite a vetted source or are explicitly labeled
+synthesis (original derived/design-judgment content with a stated
+justification) — not every card has a source, and copy must not claim
+otherwise (external audit F5, Dec 30, 2026). Same
 Worker, same repo, same Better Auth account and D1 as the Study hub
 (see `docs/study.md`) and Cooking (see `docs/cooking.md`). Phase 0
 (Dec 24, 2026) shipped one Finance lesson (compounding) as a format
@@ -165,6 +168,42 @@ production Dec 24, 2026; see Rollout status.)
 Sessions are host-scoped cookies:
 signing in on Study/Cooking does not sign you in on Etch, but it is
 the same account.
+
+## Discoverability, manifest, privacy copy (audit F6/F9/F10)
+
+Etch is intentionally unlisted: every Etch page is
+`noindex, nofollow` except `/privacy`, which stays indexable as the
+public policy page linked from sign-in/Google consent. The coherent
+signal set (Dec 30, 2026) is:
+
+- **robots.txt on etch hosts**: `Allow: /` with **no** Sitemap
+  directive. Allow is deliberate — a `Disallow` would stop crawlers
+  fetching pages, so they would never see the `noindex` and URLs
+  could still be indexed sight-unseen from links. Allow + noindex
+  is how an unlisted-but-public surface stays out of the index.
+- **sitemap.xml on etch hosts**: empty (no `<url>` entries). Etch
+  pages are noindex, so listing them would contradict that; serving
+  the paired apex's sitemap (previous behavior) misleadingly listed
+  the apex homepage under the etch host.
+- **Canonical**: self-canonical per host (each page canonicalizes to
+  its own path on the serving etch host). Both domains are
+  production and links derive from the request host (repo rule), so
+  neither mirror is declared preferred; with noindex this is
+  belt-and-braces, not an SEO consolidation choice.
+- **Manifest**: `/manifest.json` is a host-aware route
+  (`src/app/manifest.json/route.ts`): name/short_name `Etch` on etch
+  hosts, `Paul Pan` elsewhere (unchanged).
+- **Privacy**: `/privacy` is surface-aware — Etch hosts get an
+  Etch-titled policy covering Etch + the shared account (no recipe
+  or code-judging sections), including the per-host signed-out
+  storage note. It discloses the Cloudflare Web Analytics beacon
+  that Cloudflare injects at the edge (dashboard-controlled, not in
+  this repo; Cloudflare documents it as cookie-free performance
+  measurement). Disabling it is a Cloudflare dashboard option
+  (Web Analytics → Manage site → Disable), free;
+  the repo-side fix is the disclosure. The panpaul.com
+  Cloudflare-managed robots crawler blocks are likewise
+  dashboard-managed, not repo content.
 
 ## Content standard
 

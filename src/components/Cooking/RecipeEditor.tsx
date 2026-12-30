@@ -10,6 +10,7 @@ import {
   type Recipe,
   type RecipeInput,
 } from '@/lib/cooking/recipes'
+import { contentLang, draftDecision } from '@/lib/cooking/cooking-state'
 import { useRecipeSession } from './session'
 
 interface IngredientRow {
@@ -132,12 +133,17 @@ export default function RecipeEditor({
   const [loadError, setLoadError] = useState('')
   const [baseUpdatedAt, setBaseUpdatedAt] = useState<string | null>(null)
   const [draftRestoredAt, setDraftRestoredAt] = useState<string | null>(null)
+  const [staleDraft, setStaleDraft] = useState<Draft | null>(null)
   const [draftSavedAt, setDraftSavedAt] = useState<string | null>(null)
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   const [confirmDelete, setConfirmDelete] = useState(false)
   const hydrated = useRef(false)
   const serverState = useRef<EditorState | null>(null)
+  // Snapshot the editor loaded with; a draft is written only once
+  // the owner actually changes something (Dec 30 audit: merely
+  // opening the editor signed out wrote a full-copy draft).
+  const initialState = useRef<string | null>(null)
 
   // Load the recipe (edit) and/or restore a local draft. A draft
   // wins over the server copy (it is the owner's unsaved work) and
@@ -172,12 +178,21 @@ export default function RecipeEditor({
           }
           serverState.current = stateFromRecipe(body.recipe)
           setBaseUpdatedAt(body.recipe.updatedAt)
-          if (draft?.state) {
+          const decision = draft?.state
+            ? draftDecision(draft, body.recipe.updatedAt)
+            : 'none'
+          if (decision === 'restore' && draft) {
             setState(draft.state)
+            initialState.current = JSON.stringify(draft.state)
             setDraftRestoredAt(draft.savedAt)
             setSlugTouched(true)
           } else {
+            // Stale draft (based on an older server copy): show the
+            // server recipe and offer the draft explicitly — never
+            // silently prefer it and risk overwriting newer edits.
+            if (decision === 'stale' && draft) setStaleDraft(draft)
             setState(serverState.current)
+            initialState.current = JSON.stringify(serverState.current)
           }
         } catch {
           if (!cancelled) {
@@ -186,8 +201,11 @@ export default function RecipeEditor({
         }
       } else if (draft?.state) {
         setState(draft.state)
+        initialState.current = JSON.stringify(draft.state)
         setDraftRestoredAt(draft.savedAt)
         setSlugTouched(Boolean(draft.state.slug))
+      } else {
+        initialState.current = JSON.stringify(EMPTY)
       }
       if (!cancelled) {
         setLoaded(true)
@@ -203,6 +221,10 @@ export default function RecipeEditor({
   // synchronous and the payload is small).
   useEffect(() => {
     if (!hydrated.current || !loaded) return
+    // Owner-only + actually-edited only: signed-out/non-owner
+    // visits and untouched editors write nothing to localStorage.
+    if (!session?.isOwner) return
+    if (initialState.current === JSON.stringify(state)) return
     const id = window.setTimeout(() => {
       try {
         const draft: Draft = {
@@ -217,7 +239,7 @@ export default function RecipeEditor({
       }
     }, 400)
     return () => window.clearTimeout(id)
-  }, [state, loaded, draftKey, baseUpdatedAt])
+  }, [state, loaded, draftKey, baseUpdatedAt, session])
 
   const input = useMemo(() => buildInput(state), [state])
   const validation = useMemo(() => validateRecipeInput(input), [input])
@@ -246,8 +268,21 @@ export default function RecipeEditor({
     }
     setDraftRestoredAt(null)
     setDraftSavedAt(null)
+    setStaleDraft(null)
+    initialState.current = JSON.stringify(serverState.current ?? EMPTY)
     setState(serverState.current ?? EMPTY)
     setSlugTouched(mode === 'edit')
+  }
+
+  function restoreStaleDraft() {
+    if (!staleDraft) return
+    setState(staleDraft.state)
+    // Explicit owner choice: from here the draft is based on the
+    // current server copy, so autosave may persist it again.
+    initialState.current = null
+    setDraftRestoredAt(staleDraft.savedAt)
+    setStaleDraft(null)
+    setSlugTouched(true)
   }
 
   async function onSave() {
@@ -324,7 +359,7 @@ export default function RecipeEditor({
 
   if (session === null || !loaded) {
     return (
-      <main className="cooking-page">
+      <main className="cooking-page" id="main-content" tabIndex={-1}>
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -338,7 +373,7 @@ export default function RecipeEditor({
 
   if (!session.available) {
     return (
-      <main className="cooking-page">
+      <main className="cooking-page" id="main-content" tabIndex={-1}>
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -356,7 +391,7 @@ export default function RecipeEditor({
 
   if (!session.signedIn) {
     return (
-      <main className="cooking-page">
+      <main className="cooking-page" id="main-content" tabIndex={-1}>
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -385,7 +420,7 @@ export default function RecipeEditor({
 
   if (!session.isOwner) {
     return (
-      <main className="cooking-page">
+      <main className="cooking-page" id="main-content" tabIndex={-1}>
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -411,7 +446,7 @@ export default function RecipeEditor({
 
   if (loadError) {
     return (
-      <main className="cooking-page">
+      <main className="cooking-page" id="main-content" tabIndex={-1}>
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -426,7 +461,7 @@ export default function RecipeEditor({
   }
 
   return (
-    <main className="cooking-page">
+    <main className="cooking-page" id="main-content" tabIndex={-1}>
       <header className="cooking-header">
         <Link className="cooking-back" href={mode === 'edit' ? `/recipes/${slug}` : '/'}>
           ← {mode === 'edit' ? 'Recipe' : 'Recipes'}
@@ -440,6 +475,21 @@ export default function RecipeEditor({
         {draftRestoredAt ? (
           <p className="cooking-callout" role="status">
             Restored an unsaved draft from {draftRestoredAt.slice(0, 16).replace('T', ' ')} UTC.{' '}
+            <button type="button" className="cooking-inline-button" onClick={discardDraft}>
+              Discard draft
+            </button>
+          </p>
+        ) : null}
+        {staleDraft ? (
+          <p className="cooking-callout" role="alert">
+            An unsaved draft from{' '}
+            {staleDraft.savedAt.slice(0, 16).replace('T', ' ')} UTC is based
+            on an older version of this recipe, so the current saved
+            recipe is shown instead. Restoring the draft and saving
+            would overwrite newer changes.{' '}
+            <button type="button" className="cooking-inline-button" onClick={restoreStaleDraft}>
+              Restore stale draft anyway
+            </button>{' '}
             <button type="button" className="cooking-inline-button" onClick={discardDraft}>
               Discard draft
             </button>
@@ -469,6 +519,7 @@ export default function RecipeEditor({
             value={state.title}
             onChange={(e) => onTitleChange(e.target.value)}
             placeholder="麻婆豆腐"
+            lang={contentLang(state.title)}
           />
         </label>
         <label>

@@ -1,8 +1,9 @@
 'use client'
 
 import Link from 'next/link'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import type { RecipeSummary } from '@/lib/cooking/recipes'
+import { containsCjk, contentLang } from '@/lib/cooking/cooking-state'
 import type { ListResult } from '@/lib/cooking/recipes-server'
 import { useRecipeSession } from './session'
 
@@ -10,13 +11,51 @@ import { useRecipeSession } from './session'
  * Cooking hub (root of cooking hosts). Recipes are public; only
  * the owner can add/edit. Search matches title, description, tags,
  * and ingredient names; tag chips derive from the data and the
- * default view shows everything. A missing DB/table renders an
- * explicit unavailable state, distinct from an empty list.
+ * default view shows everything. Search + tag live in the URL
+ * (?q=&tag=) so Back restores them and filters are linkable
+ * (Dec 30 audit). A missing DB/table renders an explicit
+ * unavailable state, distinct from an empty list.
  */
 export default function CookingHub({ initial }: { initial: ListResult }) {
   const session = useRecipeSession()
   const [query, setQuery] = useState('')
   const [activeTag, setActiveTag] = useState<string | null>(null)
+  const urlReady = useRef(false)
+
+  // Initialize from the URL and follow Back/Forward.
+  useEffect(() => {
+    const read = () => {
+      const params = new URLSearchParams(window.location.search)
+      setQuery(params.get('q') ?? '')
+      setActiveTag(params.get('tag'))
+    }
+    read()
+    urlReady.current = true
+    window.addEventListener('popstate', read)
+    return () => window.removeEventListener('popstate', read)
+  }, [])
+
+  function syncUrl(nextQuery: string, nextTag: string | null, push: boolean) {
+    if (!urlReady.current) return
+    const params = new URLSearchParams()
+    if (nextQuery.trim()) params.set('q', nextQuery)
+    if (nextTag) params.set('tag', nextTag)
+    const qs = params.toString()
+    const url = qs ? `${window.location.pathname}?${qs}` : window.location.pathname
+    if (url === window.location.pathname + window.location.search) return
+    if (push) window.history.pushState(null, '', url)
+    else window.history.replaceState(null, '', url)
+  }
+
+  function changeQuery(value: string) {
+    setQuery(value)
+    syncUrl(value, activeTag, false)
+  }
+
+  function changeTag(tag: string | null) {
+    setActiveTag(tag)
+    syncUrl(query, tag, true)
+  }
 
   const recipes = useMemo(
     () => (initial.ok ? initial.recipes : []),
@@ -47,7 +86,7 @@ export default function CookingHub({ initial }: { initial: ListResult }) {
   }, [recipes, query, activeTag])
 
   return (
-    <main className="cooking-page">
+    <main className="cooking-page" id="main-content" tabIndex={-1}>
       <header className="cooking-header">
         <p className="cooking-eyebrow">Recipes</p>
         <h1>Cooking</h1>
@@ -91,7 +130,7 @@ export default function CookingHub({ initial }: { initial: ListResult }) {
               <input
                 type="search"
                 value={query}
-                onChange={(e) => setQuery(e.target.value)}
+                onChange={(e) => changeQuery(e.target.value)}
                 placeholder="Title, tag, or ingredient…"
               />
             </label>
@@ -101,7 +140,7 @@ export default function CookingHub({ initial }: { initial: ListResult }) {
                   type="button"
                   className={activeTag === null ? 'cooking-chip active' : 'cooking-chip'}
                   aria-pressed={activeTag === null}
-                  onClick={() => setActiveTag(null)}
+                  onClick={() => changeTag(null)}
                 >
                   All
                 </button>
@@ -111,7 +150,8 @@ export default function CookingHub({ initial }: { initial: ListResult }) {
                     type="button"
                     className={activeTag === tag ? 'cooking-chip active' : 'cooking-chip'}
                     aria-pressed={activeTag === tag}
-                    onClick={() => setActiveTag(activeTag === tag ? null : tag)}
+                    lang={contentLang(tag)}
+                    onClick={() => changeTag(activeTag === tag ? null : tag)}
                   >
                     {tag}
                   </button>
@@ -125,13 +165,21 @@ export default function CookingHub({ initial }: { initial: ListResult }) {
               <h2>Nothing matches</h2>
               <p>
                 No recipe matches that search
-                {activeTag ? ` under “${activeTag}”` : ''}.{' '}
+                {activeTag ? (
+                  <>
+                    {' under “'}
+                    <span lang={contentLang(activeTag)}>{activeTag}</span>
+                    {'”'}
+                  </>
+                ) : null}
+                .{' '}
                 <button
                   type="button"
                   className="cooking-inline-button"
                   onClick={() => {
                     setQuery('')
                     setActiveTag(null)
+                    syncUrl('', null, true)
                   }}
                 >
                   Show everything
@@ -152,24 +200,45 @@ export default function CookingHub({ initial }: { initial: ListResult }) {
 }
 
 function RecipeCard({ recipe }: { recipe: RecipeSummary }) {
+  const chinese = containsCjk(`${recipe.title} ${recipe.description}`)
   return (
     <li className="cooking-card">
-      <h2>
-        <Link href={`/recipes/${recipe.slug}`}>{recipe.title}</Link>
-      </h2>
-      {recipe.description ? <p>{recipe.description}</p> : null}
-      <p className="cooking-meta">
-        {recipe.servings} servings · updated {recipe.updatedAt.slice(0, 10)}
-      </p>
-      {recipe.tags.length > 0 ? (
-        <p className="cooking-card-tags">
-          {recipe.tags.map((tag) => (
-            <span key={tag} className="cooking-tag">
-              {tag}
-            </span>
-          ))}
+      {/* Whole card is the link (Dec 30 audit: card body was inert,
+          only the 86x27px title navigated). */}
+      <Link
+        className="cooking-card-link"
+        href={`/recipes/${recipe.slug}`}
+        aria-label={
+          chinese ? `${recipe.title} (recipe in Chinese)` : recipe.title
+        }
+      >
+        <h2 lang={contentLang(recipe.title)}>{recipe.title}</h2>
+        {recipe.description ? (
+          <p lang={contentLang(recipe.description)}>{recipe.description}</p>
+        ) : null}
+        <p className="cooking-meta">
+          {recipe.servings} servings · updated {recipe.updatedAt.slice(0, 10)}
+          {chinese ? (
+            <>
+              {' · '}
+              <span lang="zh">中文</span>
+              <span className="sr-only">
+                {' '}
+                (recipe in Chinese)
+              </span>
+            </>
+          ) : null}
         </p>
-      ) : null}
+        {recipe.tags.length > 0 ? (
+          <p className="cooking-card-tags">
+            {recipe.tags.map((tag) => (
+              <span key={tag} className="cooking-tag" lang={contentLang(tag)}>
+                {tag}
+              </span>
+            ))}
+          </p>
+        ) : null}
+      </Link>
     </li>
   )
 }

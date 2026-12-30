@@ -135,6 +135,13 @@ export function validateLesson(lesson: VisualLesson): string[] {
     }
     errors.push(...validateDiagram(card.visual, `${lesson.id} card ${card.id}`))
   }
+  // The citation line renders its own "Synthesis:" prefix, so a
+  // justification carrying the prefix doubles the label.
+  for (const item of [...lesson.cards, ...lesson.quiz]) {
+    if (item.synthesis && /^synthesis:/i.test(item.synthesis.justification.trim())) {
+      errors.push(`${lesson.id} ${item.id}: synthesis justification repeats the "Synthesis:" prefix`)
+    }
+  }
   const quizIds = new Set<string>()
   for (const item of lesson.quiz) {
     if (quizIds.has(item.id)) errors.push(`${lesson.id}: duplicate quiz id "${item.id}"`)
@@ -210,6 +217,114 @@ export function validateTracks(tracks: VisualTrack[]): string[] {
         )
       }
     }
+  }
+  return errors
+}
+
+/**
+ * Quiz answer-cue gate (external audit Dec 30, 2026, finding F2):
+ * stored options once put the correct answer second in 80% of
+ * items and made it the single longest option in 71% (1.78x the
+ * mean wrong-option length), so the daily quiz — which shows
+ * options in stored order — could be passed by pattern. The fix
+ * is authoring balance, not a runtime shuffle: positions rotate
+ * near-uniformly and option lengths are written in parallel.
+ * This aggregate check over a whole item pool keeps it that way.
+ * Chance rates: correct is single-longest ~1/k of the time in a
+ * k-option subset (~28% blended across the current pool), and
+ * each position holds ~1/k of correct answers.
+ */
+export const QUIZ_CUE_LIMITS = {
+  /** Correct answer single-longest (or single-shortest) share. */
+  maxLengthExtremeShare: 0.35,
+  /** Mean correct-length / mean wrong-length ratio bounds. */
+  minLengthRatio: 0.85,
+  maxLengthRatio: 1.15,
+  /** Per-position correct share within an option-count subset. */
+  minPositionShare: 0.15,
+  maxPositionShare: 0.4,
+  /** |absolute-word rate in wrong options − rate in correct|. */
+  maxAbsoluteRateGap: 0.05,
+  /** Subsets smaller than this are too noisy to gate. */
+  minSubsetSize: 20,
+} as const
+
+const ABSOLUTE_WORDS = /\b(always|never|only|all|none|every)\b/i
+
+export interface QuizCueItem {
+  options: string[]
+  correct: number
+}
+
+export function quizCueErrors(items: QuizCueItem[]): string[] {
+  const errors: string[] = []
+  const limits = QUIZ_CUE_LIMITS
+  if (items.length < limits.minSubsetSize) return errors
+  const pct = (share: number) => `${(share * 100).toFixed(1)}%`
+
+  let singleLongest = 0
+  let singleShortest = 0
+  let ratioSum = 0
+  let absoluteCorrect = 0
+  let absoluteWrong = 0
+  let wrongCount = 0
+  const subsets = new Map<number, { n: number; positions: number[] }>()
+  for (const item of items) {
+    const lengths = item.options.map((o) => o.length)
+    const correctLength = lengths[item.correct]
+    const wrongLengths = lengths.filter((_, i) => i !== item.correct)
+    if (correctLength > Math.max(...wrongLengths)) singleLongest++
+    if (correctLength < Math.min(...wrongLengths)) singleShortest++
+    ratioSum += correctLength / (wrongLengths.reduce((a, b) => a + b, 0) / wrongLengths.length)
+    if (ABSOLUTE_WORDS.test(item.options[item.correct])) absoluteCorrect++
+    item.options.forEach((option, i) => {
+      if (i === item.correct) return
+      wrongCount++
+      if (ABSOLUTE_WORDS.test(option)) absoluteWrong++
+    })
+    const subset = subsets.get(item.options.length) ?? {
+      n: 0,
+      positions: Array(item.options.length).fill(0),
+    }
+    subset.n++
+    subset.positions[item.correct]++
+    subsets.set(item.options.length, subset)
+  }
+
+  const longestShare = singleLongest / items.length
+  if (longestShare > limits.maxLengthExtremeShare) {
+    errors.push(
+      `quiz cues: correct answer is single longest in ${pct(longestShare)} of ${items.length} items (max ${pct(limits.maxLengthExtremeShare)})`,
+    )
+  }
+  const shortestShare = singleShortest / items.length
+  if (shortestShare > limits.maxLengthExtremeShare) {
+    errors.push(
+      `quiz cues: correct answer is single shortest in ${pct(shortestShare)} of ${items.length} items (max ${pct(limits.maxLengthExtremeShare)})`,
+    )
+  }
+  const ratio = ratioSum / items.length
+  if (ratio > limits.maxLengthRatio || ratio < limits.minLengthRatio) {
+    errors.push(
+      `quiz cues: correct options average ${ratio.toFixed(2)}x wrong-option length (allowed ${limits.minLengthRatio}–${limits.maxLengthRatio})`,
+    )
+  }
+  const absoluteGap = Math.abs(absoluteWrong / wrongCount - absoluteCorrect / items.length)
+  if (absoluteGap > limits.maxAbsoluteRateGap) {
+    errors.push(
+      `quiz cues: absolute-word rate gap ${pct(absoluteGap)} between wrong (${pct(absoluteWrong / wrongCount)}) and correct (${pct(absoluteCorrect / items.length)}) options (max ${pct(limits.maxAbsoluteRateGap)})`,
+    )
+  }
+  for (const [optionCount, subset] of subsets) {
+    if (subset.n < limits.minSubsetSize) continue
+    subset.positions.forEach((count, position) => {
+      const share = count / subset.n
+      if (share < limits.minPositionShare || share > limits.maxPositionShare) {
+        errors.push(
+          `quiz cues: position ${position + 1} holds ${pct(share)} of correct answers among ${subset.n} ${optionCount}-option items (allowed ${pct(limits.minPositionShare)}–${pct(limits.maxPositionShare)})`,
+        )
+      }
+    })
   }
   return errors
 }
