@@ -87,7 +87,8 @@ knowledge gains `destination_id`; trip tables dropped) +
 `0015` (rationale + registry expansion) + `0016`
 (generic destination copy) + `0017` (fully objective registry:
 personal-interest category removed, failing destinations
-removed) + `0018` (blind-derived registry, below).
+removed) + `0018` (blind-derived registry, below) + `0019`
+(content completion, below).
 Destination registry (`src/lib/travel/destinations.ts`) and
 source packs (`src/lib/travel/source-packs.ts`) mirror the
 migration seed for dev; tests keep ids in sync. Factual fields carry provenance + checked date + recheck
@@ -141,12 +142,7 @@ in copy logic):
 
 Deliberately excluded: Antarctica (no permanent population /
 independent prep ecosystem); active war zones (revisit when
-travel is reasonably possible). New
-destinations are wishlist skeletons: rationale stating which
-criteria they satisfy, research TODOs, prep checklist from the
-country pack, coords + datum. Per-country source packs added
-for every new country (structure only, sources explicitly
-unverified until researched in the local language). Knowledge entries link to a destination (JFK food →
+travel is reasonably possible). Knowledge entries link to a destination (JFK food →
 New York City) or stay general. No payment/passport/loyalty storage,
 ever; no personal trip data in the portal at all.
 
@@ -162,10 +158,30 @@ example cities; the prompt was grep-checked for leaked
 framing before the run. Prompt and raw output are preserved
 outside the repo as derivation evidence. That output is the
 registry exactly: destinations not on it were removed
-(migration `0018`), new ones are wishlist skeletons carrying
-the derivation's rationale, kept ones' rationale was replaced
+(migration `0018`), kept ones' rationale was replaced
 by the derivation's. Future additions follow the same rule:
 criteria first, never prompt history.
+
+### Prep standard + content completion (Dec 30, 2026)
+
+Every registry destination is researched to one standard
+(migration `0019`, mirror `src/lib/travel/content.ts`): summary,
+why, best season, entry/visa basics (generic and
+passport-dependent, official authority named), money/payment,
+connectivity, getting around, stay areas, safety, budget tier
+(relative, no invented prices), phrases, 4-6 places, and a
+prep checklist derived from its country pack; provenance +
+checked date + recheck flag on every entry. Status: `prepped`
+when the standard is met; flagged destinations (Havana,
+Moscow, Tehran, Lagos, Addis Ababa, Pyongyang — access/safety
+restrictions define the prep) stay `researching`, framed
+honestly, never recommended. Every country pack carries real
+local sources (maps/search/social/food/booking/rail/payments/
+transit locals actually use) with official URLs in the URL
+registry, fetch-verified or marked unverified — never guessed.
+Time-sensitive items (entry rules, advisories, seasonal
+disruption) remain explicit recheck todos, not placeholders
+masquerading as content.
 
 ## Source packs + maps
 
@@ -286,6 +302,9 @@ apologetics, workers.dev/preview): 404. Other surfaces' routes
 10. Blind-derived registry (Dec 28, 2026): migration `0018`
     replaces the list with the blind derivation above;
     signed-out isolation re-verified.
+11. Content completion (Dec 30, 2026): migration `0019`
+    researches every destination + pack to the prep standard
+    above; counts derived in tests, not hardcoded here.
 
 
 No destination, pack, template, or doc assumes residence,

@@ -38,6 +38,7 @@ import {
 	isTravelHost,
 	isTravelServingHost,
 } from "../src/lib/study/hosts";
+import { PLACES } from "../src/lib/travel/content";
 
 const ORIGIN = "http://127.0.0.1:3100";
 const TEAM = "https://example.cloudflareaccess.com";
@@ -140,7 +141,9 @@ test("destination registry matches migration seed; prep templates derive from pa
 		).toBe(true);
 		const prep = seedPrepItems(d, sourcePackById(d.packId));
 		expect(prep.length, d.id).toBeGreaterThan(0);
-		for (const item of prep) {
+		// Base checklist items are in the migration seed; pack-derived
+		// extras track current pack sources (content completion).
+		for (const item of prep.slice(0, 11)) {
 			expect(sql, item.id).toContain(`('${item.id}', 'owner', '${d.id}'`);
 		}
 		// Every destination carries provenance or an explicit gap.
@@ -197,7 +200,7 @@ test("destination filter: search, region, status", () => {
 		filterDestinations(DESTINATIONS, {
 			query: "",
 			region: "East Asia",
-			status: "wishlist",
+			status: "prepped",
 		}).map((d) => d.id),
 	).toEqual(expect.arrayContaining(["tokyo", "seoul", "taipei", "beijing"]));
 	expect(
@@ -606,8 +609,7 @@ test("objective registry: criteria-first coverage, no personal-interest category
 	]) {
 		expect(regions.has(region), region).toBe(true);
 	}
-	// Every destination states why it is in the registry; objective
-	// skeletons are wishlist with explicit gaps, never invented facts.
+	// Every destination states why it is in the registry.
 	for (const d of DESTINATIONS) {
 		expect(d.rationale.length, d.id).toBeGreaterThan(10);
 		expect(sourcePackById(d.packId), d.id).not.toBeNull();
@@ -615,13 +617,9 @@ test("objective registry: criteria-first coverage, no personal-interest category
 		expect(d.lng, d.id).not.toBeNull();
 	}
 	for (const d of DESTINATIONS) {
-		expect(d.status, d.id).toBe("wishlist");
-		expect(d.whyGo, d.id).toContain("Research TODO");
-		// Empty, or a real checked date with provenance (NY/JFK).
-		expect(
-			d.checkedOn === "" || /^\d{4}-\d{2}-\d{2}$/.test(d.checkedOn),
-			d.id,
-		).toBe(true);
+		expect(d.status, d.id).not.toBe("wishlist");
+		expect(d.whyGo, d.id).not.toContain("Research TODO");
+		expect(/^\d{4}-\d{2}-\d{2}$/.test(d.checkedOn), d.id).toBe(true);
 	}
 	// Flagged entries say so in their rationale.
 	for (const id of [
@@ -824,7 +822,7 @@ test("no assumed home base / residence / personal-context framing", () => {
 	expect(m17).toContain("'merida'");
 	for (const id of ["new-york"]) {
 		const d = DESTINATIONS.find((x) => x.id === id);
-		expect(d?.status, id).toBe("wishlist");
+		expect(d?.status, id).toBe("prepped");
 	}
 	const migration = readFileSync(
 		"migrations/0016_travel_no_home_base.sql",
@@ -866,4 +864,48 @@ test("blind-derived registry: exact destination set, migration 0018", () => {
 	expect([...packIds].sort()).toEqual(
 		[...new Set(DESTINATIONS.map((d) => d.packId))].sort(),
 	);
+});
+
+test("content completion: every destination + pack meets prep standard", () => {
+	const flagged = new Set([
+		"havana", "moscow", "tehran", "lagos", "addis-ababa", "pyongyang",
+	]);
+	const fields = [
+		"summary", "whyGo", "bestSeason", "entryVisa", "moneyPayment",
+		"connectivity", "gettingAround", "stayAreas", "safety", "budgetNotes",
+	] as const;
+	for (const d of DESTINATIONS) {
+		for (const f of fields) {
+			expect(d[f].length, `${d.id}.${f}`).toBeGreaterThan(40);
+			expect(d[f], `${d.id}.${f}`).not.toContain("Research TODO");
+			expect(d[f], `${d.id}.${f}`).not.toContain("skeleton");
+		}
+		expect(d.status, d.id).toBe(flagged.has(d.id) ? "researching" : "prepped");
+		expect(d.source.length, d.id).toBeGreaterThan(10);
+		const places = PLACES.filter((pl) => pl.destinationId === d.id);
+		expect(places.length, d.id).toBeGreaterThanOrEqual(4);
+		for (const pl of places) {
+			expect(pl.lat, pl.id).not.toBeNull();
+			expect(pl.checkedOn, pl.id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+		}
+	}
+	for (const pack of SOURCE_PACKS) {
+		expect(pack.sources.length, pack.id).toBeGreaterThanOrEqual(4);
+		expect(pack.practicalities.length, pack.id).toBeGreaterThanOrEqual(3);
+		for (const src of pack.sources) {
+			expect(src.note, `${pack.id}/${src.name}`).not.toContain("structure seed");
+			const link = sourceLink(pack.id, src.name);
+			if (link) expect(link.url, `${pack.id}/${src.name}`).toMatch(/^https:\/\//);
+		}
+		for (const item of pack.practicalities) {
+			expect(item, pack.id).not.toContain("research TODOs");
+		}
+	}
+	// Migration 0019 mirrors the content for prod D1.
+	const m19 = readFileSync(
+		"migrations/0019_travel_content_completion.sql",
+		"utf8",
+	);
+	for (const d of DESTINATIONS) expect(m19, d.id).toContain(`'${d.id}'`);
+	for (const pack of SOURCE_PACKS) expect(m19, pack.id).toContain(`'${pack.id}'`);
 });

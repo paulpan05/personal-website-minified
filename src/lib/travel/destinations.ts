@@ -1,4 +1,5 @@
 import type { SourcePack } from './source-packs'
+import { DESTINATION_CONTENT } from './content'
 
 /**
  * Destination registry: the seed mirror for migrations
@@ -186,7 +187,7 @@ function registryDestination(input: {
   }
 }
 
-export const DESTINATIONS: Destination[] = [
+const REGISTRY_DESTINATIONS: Destination[] = [
   {
     id: 'tokyo',
     name: 'Tokyo',
@@ -581,6 +582,12 @@ export const DESTINATIONS: Destination[] = [
   }),
 ]
 
+/** Registry identity/rationale merged with researched content
+ * (content.ts, migration 0019). */
+export const DESTINATIONS: Destination[] = REGISTRY_DESTINATIONS.map(
+  (d) => ({ ...d, ...DESTINATION_CONTENT[d.id] }),
+)
+
 /**
  * Prep checklist template generated from the country pack: same
  * skeleton everywhere, pack-specific items appended. Seeded into
@@ -591,7 +598,7 @@ export function prepTemplateForPack(pack: SourcePack | null): {
   category: string
 }[] {
   const base = [
-    { label: 'Entry/visa rules verified (dated, primary source)', category: 'entry' },
+    { label: 'Entry/visa rules verified for your passport (dated, primary source)', category: 'entry' },
     { label: 'Best season / weather window checked', category: 'timing' },
     { label: 'Money + payment method ready', category: 'money' },
     { label: 'Connectivity plan (eSIM/roaming/VPN if needed)', category: 'connectivity' },

@@ -262,7 +262,7 @@ export function fillTemplate(
 /**
  * Official URLs for source-pack entries, keyed packId -> source
  * name. Absence = explicitly unverified (UI says so); never
- * guess a URL to fill the gap. Verified Dec 26, 2026 by fetch
+ * guess a URL to fill the gap. Verified Dec 26-30, 2026 by fetch
  * unless urlVerified=false (official host, fetch blocked).
  */
 export interface SourceLink {
@@ -271,128 +271,1296 @@ export interface SourceLink {
 }
 
 export const SOURCE_LINKS: Record<string, Record<string, SourceLink>> = {
-  us: {},
-  cn: {
-    Amap: { url: 'https://lbs.amap.com', urlVerified: true },
-    'Baidu Maps': { url: 'https://lbsyun.baidu.com', urlVerified: true },
-    Dianping: { url: 'https://www.dianping.com', urlVerified: true },
-    Xiaohongshu: { url: 'https://www.xiaohongshu.com', urlVerified: true },
-    Ctrip: { url: 'https://www.ctrip.com', urlVerified: true },
-    Fliggy: { url: 'https://www.fliggy.com', urlVerified: true },
-    '12306': { url: 'https://www.12306.cn', urlVerified: true },
-    'Baidu search': { url: 'https://www.baidu.com', urlVerified: true },
-  },
-  jp: {
-    Tabelog: { url: 'https://tabelog.com', urlVerified: false },
-    NAVITIME: { url: 'https://www.navitime.co.jp', urlVerified: false },
-    Jalan: { url: 'https://www.jalan.net', urlVerified: true },
-  },
-  kr: {
-    'Naver Map': { url: 'https://map.naver.com', urlVerified: true },
-    KakaoMap: { url: 'https://map.kakao.com', urlVerified: true },
-    CatchTable: { url: 'https://www.catchtable.co.kr', urlVerified: false },
-    'Naver search': { url: 'https://www.naver.com', urlVerified: true },
-  },
-  mx: {
-    'Local transit / ADO': { url: 'https://www.ado.com.mx', urlVerified: true },
-  },
-  kz: {
-    '2GIS': { url: 'https://2gis.kz', urlVerified: true },
-    Kaspi: { url: 'https://kaspi.kz', urlVerified: true },
-  },
-  ca: {
-    'TTC / local transit agency': { url: 'https://www.ttc.ca', urlVerified: true },
-  },
-  co: {
-    'TransMilenio / local transit': {
-      url: 'https://www.transmilenio.gov.co',
-      urlVerified: true,
+  "ae": {
+    "RTA Dubai": {
+      "url": "https://www.rta.ae",
+      "urlVerified": true
     },
-  },
-  ar: {},
-  cl: {
-    'Metro de Santiago / Red': { url: 'https://www.metro.cl', urlVerified: true },
-  },
-  gb: {
-    TfL: { url: 'https://www.tfl.gov.uk', urlVerified: false },
-    'GOV.UK': { url: 'https://www.gov.uk', urlVerified: true },
-  },
-  fr: {
-    'RATP / Île-de-France Mobilités': { url: 'https://www.ratp.fr', urlVerified: false },
-    'SNCF Connect': { url: 'https://www.sncf-connect.com', urlVerified: false },
-  },
-  it: {
-    'ATAC / local transit': { url: 'https://www.atac.roma.it', urlVerified: true },
-    'Trenitalia / Italo': { url: 'https://www.trenitalia.com', urlVerified: true },
-  },
-  is: {
-    Strætó: { url: 'https://www.straeto.is', urlVerified: true },
-    'Road.is / SafeTravel': { url: 'https://www.road.is', urlVerified: true },
-  },
-  tr: {
-    'Istanbulkart / Metro İstanbul': {
-      url: 'https://www.metro.istanbul',
-      urlVerified: false,
+    "Careem": {
+      "url": "https://www.careem.com",
+      "urlVerified": false
     },
-    TCDD: { url: 'https://www.tcdd.gov.tr', urlVerified: true },
-  },
-  ae: {
-    'RTA Dubai': { url: 'https://www.rta.ae', urlVerified: true },
-    'Official tourism (Visit Dubai)': {
-      url: 'https://www.visitdubai.com',
-      urlVerified: false,
+    "Talabat": {
+      "url": "https://www.talabat.com",
+      "urlVerified": true
     },
+    "noon": {
+      "url": "https://www.noon.com",
+      "urlVerified": false
+    },
+    "Dubizzle": {
+      "url": "https://www.dubizzle.com",
+      "urlVerified": true
+    },
+    "Emirates": {
+      "url": "https://www.emirates.com",
+      "urlVerified": false
+    }
   },
-  eg: {},
-  ma: {
-    ONCF: { url: 'https://www.oncf.ma', urlVerified: false },
+  "ar": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Mercado Pago Argentina": {
+      "url": "https://www.mercadopago.com.ar",
+      "urlVerified": true
+    },
+    "PedidosYa Argentina": {
+      "url": "https://www.pedidosya.com.ar",
+      "urlVerified": true
+    },
+    "Guia Oleo": {
+      "url": "https://www.guiaoleo.com.ar",
+      "urlVerified": true
+    },
+    "SUBE": {
+      "url": "https://www.argentina.gob.ar/sube",
+      "urlVerified": true
+    },
+    "Cabify Argentina": {
+      "url": "https://cabify.com",
+      "urlVerified": true
+    }
   },
-  ke: {
-    'M-Pesa': { url: 'https://www.safaricom.co.ke', urlVerified: false },
+  "au": {
+    "Transport for NSW Trip Planner": {
+      "url": "https://transportnsw.info/",
+      "urlVerified": true
+    },
+    "Broadsheet Sydney": {
+      "url": "https://www.broadsheet.com.au/sydney",
+      "urlVerified": true
+    },
+    "Sydney.com": {
+      "url": "https://www.sydney.com/",
+      "urlVerified": true
+    },
+    "Bureau of Meteorology": {
+      "url": "https://www.bom.gov.au/",
+      "urlVerified": true
+    },
+    "PayID": {
+      "url": "https://www.payid.com.au/",
+      "urlVerified": true
+    },
+    "Qantas": {
+      "url": "https://www.qantas.com/",
+      "urlVerified": true
+    }
   },
-  za: {
-    MyCiTi: { url: 'https://www.myciti.org.za', urlVerified: true },
+  "bd": {
+    "bKash": {
+      "url": "https://www.bkash.com",
+      "urlVerified": true
+    },
+    "Pathao Bangladesh": {
+      "url": "https://www.pathao.com",
+      "urlVerified": true
+    },
+    "Foodpanda Bangladesh": {
+      "url": "https://www.foodpanda.com.bd",
+      "urlVerified": true
+    },
+    "Daraz Bangladesh": {
+      "url": "https://www.daraz.com.bd",
+      "urlVerified": true
+    },
+    "Shohoz": {
+      "url": "https://www.shohoz.com",
+      "urlVerified": true
+    },
+    "Bangladesh Railway E-Ticket": {
+      "url": "https://eticket.railway.gov.bd",
+      "urlVerified": true
+    }
   },
-  in: {
-    IRCTC: { url: 'https://www.irctc.co.in', urlVerified: false },
+  "br": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Waze": {
+      "url": "https://www.waze.com",
+      "urlVerified": true
+    },
+    "iFood": {
+      "url": "https://www.ifood.com.br",
+      "urlVerified": false
+    },
+    "99": {
+      "url": "https://99app.com",
+      "urlVerified": false
+    },
+    "Banco Central do Brasil": {
+      "url": "https://www.bcb.gov.br",
+      "urlVerified": true
+    },
+    "RioCard Mais": {
+      "url": "https://www.riocardmais.com.br",
+      "urlVerified": true
+    }
   },
-  th: {
-    'BTS / MRT': { url: 'https://www.bts.co.th', urlVerified: false },
-    Grab: { url: 'https://www.grab.com', urlVerified: true },
-    Wongnai: { url: 'https://www.wongnai.com', urlVerified: true },
+  "ca": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "TransLink": {
+      "url": "https://www.translink.ca",
+      "urlVerified": true
+    },
+    "Compass Card": {
+      "url": "https://www.compasscard.ca",
+      "urlVerified": true
+    },
+    "Yelp Canada": {
+      "url": "https://www.yelp.ca",
+      "urlVerified": true
+    },
+    "Interac": {
+      "url": "https://www.interac.ca",
+      "urlVerified": true
+    },
+    "SkipTheDishes": {
+      "url": "https://www.skipthedishes.com",
+      "urlVerified": true
+    }
   },
-  sg: {
-    'LTA / SimplyGo': { url: 'https://www.lta.gov.sg', urlVerified: true },
+  "cl": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Metro de Santiago": {
+      "url": "https://www.metro.cl",
+      "urlVerified": true
+    },
+    "Red Movilidad": {
+      "url": "https://www.red.cl",
+      "urlVerified": true
+    },
+    "Mercado Pago Chile": {
+      "url": "https://www.mercadopago.cl",
+      "urlVerified": true
+    },
+    "PedidosYa Chile": {
+      "url": "https://www.pedidosya.cl",
+      "urlVerified": true
+    },
+    "Cabify Chile": {
+      "url": "https://cabify.com",
+      "urlVerified": true
+    }
   },
-  id: {
-    'Gojek / Grab': { url: 'https://www.gojek.com', urlVerified: true },
+  "cn": {
+    "Amap": {
+      "url": "https://www.amap.com/",
+      "urlVerified": true
+    },
+    "Baidu Maps": {
+      "url": "https://www.baidu.com/",
+      "urlVerified": true
+    },
+    "Dianping": {
+      "url": "https://www.dianping.com/",
+      "urlVerified": true
+    },
+    "Xiaohongshu": {
+      "url": "https://www.xiaohongshu.com/",
+      "urlVerified": true
+    },
+    "Alipay": {
+      "url": "https://www.alipay.com/",
+      "urlVerified": true
+    },
+    "12306": {
+      "url": "https://www.12306.cn/",
+      "urlVerified": true
+    },
+    "Ctrip": {
+      "url": "https://www.ctrip.com/",
+      "urlVerified": true
+    }
   },
-  vn: {
-    Grab: { url: 'https://www.grab.com', urlVerified: true },
+  "co": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Waze": {
+      "url": "https://www.waze.com",
+      "urlVerified": true
+    },
+    "Rappi Colombia": {
+      "url": "https://www.rappi.com.co",
+      "urlVerified": true
+    },
+    "Nequi": {
+      "url": "https://www.nequi.com.co",
+      "urlVerified": true
+    },
+    "Daviplata": {
+      "url": "https://www.daviplata.com",
+      "urlVerified": true
+    },
+    "TransMilenio": {
+      "url": "https://www.transmilenio.gov.co",
+      "urlVerified": true
+    }
   },
-  ph: {
-    GCash: { url: 'https://www.gcash.com', urlVerified: true },
-    Grab: { url: 'https://www.grab.com', urlVerified: true },
+  "cr": {
+    "Waze": {
+      "url": "https://www.waze.com",
+      "urlVerified": true
+    },
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Uber Costa Rica": {
+      "url": "https://www.uber.com",
+      "urlVerified": false
+    },
+    "DiDi Costa Rica": {
+      "url": "https://www.didiglobal.com",
+      "urlVerified": true
+    },
+    "Banco Central de Costa Rica": {
+      "url": "https://www.bccr.fi.cr",
+      "urlVerified": true
+    },
+    "Visit Costa Rica": {
+      "url": "https://www.visitcostarica.com",
+      "urlVerified": true
+    }
   },
-  tw: {
-    EasyCard: { url: 'https://www.easycard.com.tw', urlVerified: true },
-    'Taiwan Railways / THSR': { url: 'https://www.railway.gov.tw', urlVerified: true },
+  "cu": {
+    "ETECSA": {
+      "url": "https://www.etecsa.cu",
+      "urlVerified": true
+    },
+    "Cuba Travel": {
+      "url": "https://www.cuba.travel",
+      "urlVerified": true
+    },
+    "eVisaCuba": {
+      "url": "https://evisacuba.cu",
+      "urlVerified": false
+    },
+    "OsmAnd": {
+      "url": "https://osmand.net",
+      "urlVerified": true
+    },
+    "Revolico": {
+      "url": "https://www.revolico.com",
+      "urlVerified": true
+    }
   },
-  uz: {
-    'Yandex Go / Yandex Maps': { url: 'https://yandex.uz', urlVerified: true },
-    'Uzbekistan Railways': { url: 'https://www.railway.uz', urlVerified: true },
+  "eg": {
+    "Talabat Egypt": {
+      "url": "https://www.talabat.com/egypt",
+      "urlVerified": true
+    },
+    "Careem Egypt": {
+      "url": "https://www.careem.com/en-eg/",
+      "urlVerified": true
+    },
+    "Egyptian National Railways": {
+      "url": "https://enr.gov.eg/",
+      "urlVerified": true
+    },
+    "InstaPay Egypt": {
+      "url": "https://www.instapay.eg/",
+      "urlVerified": true
+    },
+    "Elmenus": {
+      "url": "https://www.elmenus.com/",
+      "urlVerified": true
+    }
   },
-  au: {
-    'Opal / local transit': { url: 'https://transportnsw.info', urlVerified: true },
+  "et": {
+    "RIDE Ethiopia": {
+      "url": "https://ride8294.com/",
+      "urlVerified": true
+    },
+    "Feres Ethiopia": {
+      "url": "https://feres.et/",
+      "urlVerified": false
+    },
+    "Ethio telecom telebirr": {
+      "url": "https://www.ethiotelecom.et/",
+      "urlVerified": false
+    },
+    "Ethiopian Airlines": {
+      "url": "https://www.ethiopianairlines.com/",
+      "urlVerified": true
+    },
+    "Ethiopian Railways Corporation": {
+      "url": "https://erc.gov.et/",
+      "urlVerified": false
+    }
   },
-  nz: {
-    'AT HOP / local transit': { url: 'https://at.govt.nz', urlVerified: true },
+  "fj": {
+    "Tourism Fiji": {
+      "url": "https://www.tourismfiji.com/",
+      "urlVerified": true
+    },
+    "Fiji Airways": {
+      "url": "https://www.fijiairways.com/",
+      "urlVerified": true
+    },
+    "Pacific Transport": {
+      "url": "https://www.pacifictransport.com.fj/",
+      "urlVerified": true
+    },
+    "Sunbeam Transport": {
+      "url": "https://www.sunbeamfiji.com/",
+      "urlVerified": true
+    },
+    "Digicel Pacific": {
+      "url": "https://www.digicelpacific.com/",
+      "urlVerified": true
+    },
+    "Fiji Immigration Department": {
+      "url": "https://www.immigration.gov.fj/",
+      "urlVerified": true
+    }
   },
-  ru: {
-    'Yandex Maps': { url: 'https://yandex.ru/maps', urlVerified: true },
-    'Yandex search': { url: 'https://yandex.ru', urlVerified: true },
-    '2GIS': { url: 'https://www.2gis.ru', urlVerified: true },
+  "fr": {
+    "SNCF Connect": {
+      "url": "https://www.sncf-connect.com",
+      "urlVerified": true
+    },
+    "RATP": {
+      "url": "https://www.ratp.fr",
+      "urlVerified": true
+    },
+    "TheFork France": {
+      "url": "https://www.thefork.fr",
+      "urlVerified": true
+    },
+    "BlaBlaCar": {
+      "url": "https://www.blablacar.fr",
+      "urlVerified": true
+    },
+    "Leboncoin": {
+      "url": "https://www.leboncoin.fr",
+      "urlVerified": true
+    }
   },
+  "gb": {
+    "Transport for London": {
+      "url": "https://tfl.gov.uk",
+      "urlVerified": true
+    },
+    "National Rail": {
+      "url": "https://www.nationalrail.co.uk",
+      "urlVerified": true
+    },
+    "Trainline": {
+      "url": "https://www.thetrainline.com",
+      "urlVerified": true
+    },
+    "Deliveroo": {
+      "url": "https://deliveroo.co.uk",
+      "urlVerified": true
+    },
+    "Citymapper": {
+      "url": "https://citymapper.com",
+      "urlVerified": true
+    },
+    "OpenTable UK": {
+      "url": "https://www.opentable.co.uk",
+      "urlVerified": true
+    }
+  },
+  "gh": {
+    "Yango Ghana": {
+      "url": "https://yango.com/en_gh/",
+      "urlVerified": true
+    },
+    "MTN Ghana MoMo": {
+      "url": "https://mtn.com.gh/",
+      "urlVerified": true
+    },
+    "Glovo Ghana": {
+      "url": "https://glovoapp.com/",
+      "urlVerified": true
+    },
+    "Jumia Ghana": {
+      "url": "https://www.jumia.com.gh/",
+      "urlVerified": true
+    },
+    "Ghana Railway Development Authority": {
+      "url": "https://grda.gov.gh/",
+      "urlVerified": true
+    },
+    "Tonaton": {
+      "url": "https://tonaton.com/",
+      "urlVerified": false
+    }
+  },
+  "id": {
+    "Gojek": {
+      "url": "https://www.gojek.com",
+      "urlVerified": true
+    },
+    "Grab Indonesia": {
+      "url": "https://www.grab.com/id",
+      "urlVerified": true
+    },
+    "OVO": {
+      "url": "https://www.ovo.id",
+      "urlVerified": true
+    },
+    "DANA": {
+      "url": "https://dana.id",
+      "urlVerified": true
+    },
+    "Tokopedia": {
+      "url": "https://tokopedia.com",
+      "urlVerified": true
+    },
+    "Traveloka": {
+      "url": "https://www.traveloka.com",
+      "urlVerified": true
+    },
+    "KAI (Kereta Api Indonesia)": {
+      "url": "https://www.kai.id",
+      "urlVerified": true
+    }
+  },
+  "in": {
+    "IRCTC": {
+      "url": "https://www.irctc.co.in",
+      "urlVerified": true
+    },
+    "Zomato": {
+      "url": "https://www.zomato.com/india",
+      "urlVerified": true
+    },
+    "Swiggy": {
+      "url": "https://www.swiggy.com",
+      "urlVerified": true
+    },
+    "MakeMyTrip": {
+      "url": "https://www.makemytrip.com",
+      "urlVerified": true
+    },
+    "PhonePe": {
+      "url": "https://www.phonepe.com",
+      "urlVerified": true
+    },
+    "redBus": {
+      "url": "https://www.redbus.in",
+      "urlVerified": true
+    },
+    "Ola": {
+      "url": "https://www.olacabs.com",
+      "urlVerified": true
+    }
+  },
+  "ir": {
+    "Snapp": {
+      "url": "https://snapp.ir",
+      "urlVerified": true
+    },
+    "Divar": {
+      "url": "https://divar.ir",
+      "urlVerified": true
+    },
+    "Digikala": {
+      "url": "https://www.digikala.com",
+      "urlVerified": true
+    },
+    "Aparat": {
+      "url": "https://www.aparat.com",
+      "urlVerified": true
+    },
+    "Iran Air": {
+      "url": "https://www.iranair.com",
+      "urlVerified": false
+    },
+    "RAJA Rail": {
+      "url": "https://www.raja.ir",
+      "urlVerified": true
+    }
+  },
+  "is": {
+    "Strætó": {
+      "url": "https://www.straeto.is",
+      "urlVerified": true
+    },
+    "Road.is": {
+      "url": "https://www.road.is",
+      "urlVerified": true
+    },
+    "SafeTravel.is": {
+      "url": "https://safetravel.is",
+      "urlVerified": true
+    },
+    "Guide to Iceland": {
+      "url": "https://guidetoiceland.is",
+      "urlVerified": true
+    },
+    "Wolt": {
+      "url": "https://wolt.com",
+      "urlVerified": true
+    }
+  },
+  "it": {
+    "Trenitalia": {
+      "url": "https://www.trenitalia.com",
+      "urlVerified": true
+    },
+    "Italo": {
+      "url": "https://www.italotreno.com",
+      "urlVerified": true
+    },
+    "ATAC Roma": {
+      "url": "https://www.atac.roma.it",
+      "urlVerified": true
+    },
+    "TheFork Italia": {
+      "url": "https://www.thefork.it",
+      "urlVerified": true
+    },
+    "Glovo": {
+      "url": "https://glovoapp.com",
+      "urlVerified": true
+    }
+  },
+  "jp": {
+    "NAVITIME": {
+      "url": "https://www.navitime.co.jp/",
+      "urlVerified": true
+    },
+    "Tabelog": {
+      "url": "https://tabelog.com/",
+      "urlVerified": true
+    },
+    "Yahoo! JAPAN": {
+      "url": "https://www.yahoo.co.jp/",
+      "urlVerified": true
+    },
+    "LINE": {
+      "url": "https://line.me/en/",
+      "urlVerified": true
+    },
+    "SmartEX": {
+      "url": "https://smart-ex.jp/en/",
+      "urlVerified": true
+    },
+    "PayPay": {
+      "url": "https://paypay.ne.jp/",
+      "urlVerified": true
+    },
+    "Jalan": {
+      "url": "https://www.jalan.net/",
+      "urlVerified": true
+    }
+  },
+  "ke": {
+    "Safaricom M-PESA": {
+      "url": "https://www.safaricom.co.ke/",
+      "urlVerified": true
+    },
+    "Bolt Kenya": {
+      "url": "https://bolt.eu/",
+      "urlVerified": true
+    },
+    "Little Cab": {
+      "url": "https://little.africa/",
+      "urlVerified": true
+    },
+    "Jumia Kenya": {
+      "url": "https://www.jumia.co.ke/",
+      "urlVerified": true
+    },
+    "Kenya Railways": {
+      "url": "https://krc.co.ke/",
+      "urlVerified": true
+    },
+    "Uber Eats Kenya": {
+      "url": "https://www.ubereats.com/",
+      "urlVerified": true
+    }
+  },
+  "kg": {
+    "2GIS": {
+      "url": "https://2gis.kg/",
+      "urlVerified": true
+    },
+    "Yandex Go": {
+      "url": "https://go.yandex.com/",
+      "urlVerified": true
+    },
+    "Namba": {
+      "url": "https://namba.kg/",
+      "urlVerified": true
+    },
+    "MBank": {
+      "url": "https://mbank.kg/",
+      "urlVerified": false
+    },
+    "O!Dengi": {
+      "url": "https://odengi.kg/",
+      "urlVerified": false
+    },
+    "Glovo Kyrgyzstan": {
+      "url": "https://glovoapp.com/",
+      "urlVerified": true
+    },
+    "Lalafo": {
+      "url": "https://lalafo.kg/",
+      "urlVerified": true
+    }
+  },
+  "kp": {
+    "Naenara": {
+      "url": "https://www.naenara.com.kp/",
+      "urlVerified": false
+    },
+    "KCNA (Korean Central News Agency)": {
+      "url": "https://www.kcna.kp/",
+      "urlVerified": false
+    },
+    "Air Koryo": {
+      "url": "https://www.airkoryo.com.kp/",
+      "urlVerified": false
+    },
+    "Koryo Tours": {
+      "url": "https://koryotours.com/",
+      "urlVerified": true
+    },
+    "Young Pioneer Tours": {
+      "url": "https://www.youngpioneertours.com/",
+      "urlVerified": true
+    }
+  },
+  "kr": {
+    "Naver Map": {
+      "url": "https://map.naver.com/",
+      "urlVerified": true
+    },
+    "KakaoMap": {
+      "url": "https://map.kakao.com/",
+      "urlVerified": true
+    },
+    "Naver": {
+      "url": "https://www.naver.com/",
+      "urlVerified": true
+    },
+    "Kakao T": {
+      "url": "https://www.kakaomobility.com/",
+      "urlVerified": true
+    },
+    "Korail (Let's Korail)": {
+      "url": "https://www.letskorail.com/",
+      "urlVerified": true
+    },
+    "Baemin (Baedal Minjok)": {
+      "url": "https://www.baemin.com/",
+      "urlVerified": true
+    },
+    "T-money": {
+      "url": "https://www.t-money.co.kr/",
+      "urlVerified": false
+    },
+    "CatchTable": {
+      "url": "https://www.catchtable.co.kr",
+      "urlVerified": false
+    }
+  },
+  "kz": {
+    "2GIS": {
+      "url": "https://2gis.kz/",
+      "urlVerified": true
+    },
+    "Kaspi.kz": {
+      "url": "https://kaspi.kz/",
+      "urlVerified": false
+    },
+    "Yandex Go": {
+      "url": "https://go.yandex.com/",
+      "urlVerified": true
+    },
+    "KTZ (Kazakhstan Temir Zholy) tickets": {
+      "url": "https://bilet.railways.kz/",
+      "urlVerified": false
+    },
+    "Wolt Kazakhstan": {
+      "url": "https://wolt.com/en/kaz/almaty",
+      "urlVerified": true
+    },
+    "Chocotravel": {
+      "url": "https://chocotravel.com/",
+      "urlVerified": true
+    },
+    "eGov.kz": {
+      "url": "https://egov.kz/",
+      "urlVerified": true
+    }
+  },
+  "lk": {
+    "PickMe": {
+      "url": "https://pickme.lk",
+      "urlVerified": true
+    },
+    "Daraz Sri Lanka": {
+      "url": "https://www.daraz.lk",
+      "urlVerified": true
+    },
+    "ikman.lk": {
+      "url": "https://ikman.lk",
+      "urlVerified": true
+    },
+    "Kapruka": {
+      "url": "https://www.kapruka.com",
+      "urlVerified": true
+    },
+    "Sri Lanka Tourism": {
+      "url": "https://www.srilanka.travel",
+      "urlVerified": true
+    },
+    "Sri Lanka Railways": {
+      "url": "https://www.railway.gov.lk",
+      "urlVerified": false
+    }
+  },
+  "ma": {
+    "Glovo Morocco": {
+      "url": "https://glovoapp.com/",
+      "urlVerified": true
+    },
+    "ONCF": {
+      "url": "https://www.oncf.ma/",
+      "urlVerified": false
+    },
+    "inDrive Morocco": {
+      "url": "https://indrive.com/",
+      "urlVerified": true
+    },
+    "Avito.ma": {
+      "url": "https://www.avito.ma/",
+      "urlVerified": true
+    },
+    "Jumia Morocco": {
+      "url": "https://www.jumia.ma/",
+      "urlVerified": true
+    }
+  },
+  "mn": {
+    "UBCab": {
+      "url": "https://ubcab.mn/",
+      "urlVerified": true
+    },
+    "QPay": {
+      "url": "https://qpay.mn/",
+      "urlVerified": true
+    },
+    "SocialPay": {
+      "url": "https://www.socialpay.mn/",
+      "urlVerified": false
+    },
+    "Khan Bank": {
+      "url": "https://www.khanbank.com/",
+      "urlVerified": false
+    },
+    "e-Mongolia": {
+      "url": "https://e-mongolia.mn/",
+      "urlVerified": true
+    },
+    "Mongolian Railways (MTZ)": {
+      "url": "https://mtz.mn/",
+      "urlVerified": true
+    },
+    "Tapatrip": {
+      "url": "https://tapatrip.com/",
+      "urlVerified": true
+    }
+  },
+  "mx": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Waze": {
+      "url": "https://www.waze.com",
+      "urlVerified": true
+    },
+    "Uber Mexico": {
+      "url": "https://www.uber.com",
+      "urlVerified": false
+    },
+    "DiDi Mexico": {
+      "url": "https://www.didiglobal.com",
+      "urlVerified": true
+    },
+    "Rappi Mexico": {
+      "url": "https://www.rappi.com.mx",
+      "urlVerified": true
+    },
+    "OpenTable Mexico": {
+      "url": "https://www.opentable.com.mx",
+      "urlVerified": true
+    }
+  },
+  "ng": {
+    "Chowdeck": {
+      "url": "https://chowdeck.com/",
+      "urlVerified": true
+    },
+    "OPay Nigeria": {
+      "url": "https://www.opayweb.com/ng/",
+      "urlVerified": true
+    },
+    "Bolt Nigeria": {
+      "url": "https://bolt.eu/",
+      "urlVerified": true
+    },
+    "inDrive Nigeria": {
+      "url": "https://indrive.com/",
+      "urlVerified": true
+    },
+    "Jumia Nigeria": {
+      "url": "https://www.jumia.com.ng/",
+      "urlVerified": true
+    },
+    "Nigerian Railway Corporation": {
+      "url": "https://nrc.gov.ng/",
+      "urlVerified": true
+    }
+  },
+  "np": {
+    "eSewa": {
+      "url": "https://esewa.com.np",
+      "urlVerified": true
+    },
+    "Khalti": {
+      "url": "https://khalti.com",
+      "urlVerified": true
+    },
+    "Pathao Nepal": {
+      "url": "https://pathao.com",
+      "urlVerified": true
+    },
+    "Foodmandu": {
+      "url": "https://foodmandu.com",
+      "urlVerified": true
+    },
+    "Daraz Nepal": {
+      "url": "https://www.daraz.com.np",
+      "urlVerified": true
+    },
+    "Buddha Air": {
+      "url": "https://www.buddhaair.com",
+      "urlVerified": true
+    },
+    "Yeti Airlines": {
+      "url": "https://www.yetiairlines.com",
+      "urlVerified": true
+    }
+  },
+  "nz": {
+    "Auckland Transport": {
+      "url": "https://at.govt.nz/",
+      "urlVerified": true
+    },
+    "Bookme": {
+      "url": "https://www.bookme.co.nz/",
+      "urlVerified": true
+    },
+    "First Table": {
+      "url": "https://www.firsttable.co.nz/",
+      "urlVerified": true
+    },
+    "Great Journeys New Zealand": {
+      "url": "https://www.greatjourneysnz.com/",
+      "urlVerified": true
+    },
+    "Neighbourly": {
+      "url": "https://www.neighbourly.co.nz/",
+      "urlVerified": true
+    },
+    "EFTPOS NZ": {
+      "url": "https://www.eftpos.co.nz/",
+      "urlVerified": true
+    },
+    "Aucklandnz.com": {
+      "url": "https://www.aucklandnz.com/",
+      "urlVerified": true
+    }
+  },
+  "om": {
+    "Mwasalat": {
+      "url": "https://mwasalat.om",
+      "urlVerified": false
+    },
+    "Oman Air": {
+      "url": "https://www.omanair.com",
+      "urlVerified": true
+    },
+    "Talabat Oman": {
+      "url": "https://www.talabat.com/oman",
+      "urlVerified": true
+    },
+    "OpenSooq Oman": {
+      "url": "https://om.opensooq.com",
+      "urlVerified": true
+    },
+    "Thawani": {
+      "url": "https://thawani.om",
+      "urlVerified": true
+    }
+  },
+  "pa": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Waze": {
+      "url": "https://www.waze.com",
+      "urlVerified": true
+    },
+    "Metro de Panama": {
+      "url": "https://www.elmetrodepanama.com",
+      "urlVerified": true
+    },
+    "MiBus": {
+      "url": "https://www.mibus.com.pa",
+      "urlVerified": false
+    },
+    "Yappy": {
+      "url": "https://www.yappy.com.pa",
+      "urlVerified": true
+    },
+    "Visit Panama": {
+      "url": "https://www.visitpanama.com",
+      "urlVerified": true
+    }
+  },
+  "pe": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Waze": {
+      "url": "https://www.waze.com",
+      "urlVerified": true
+    },
+    "Rappi Peru": {
+      "url": "https://www.rappi.com",
+      "urlVerified": true
+    },
+    "PedidosYa Peru": {
+      "url": "https://www.pedidosya.com.pe",
+      "urlVerified": true
+    },
+    "Yape": {
+      "url": "https://www.yape.com.pe",
+      "urlVerified": true
+    },
+    "Plin": {
+      "url": "https://www.plin.pe",
+      "urlVerified": false
+    }
+  },
+  "ph": {
+    "GCash": {
+      "url": "https://www.gcash.com",
+      "urlVerified": true
+    },
+    "Maya": {
+      "url": "https://www.maya.ph",
+      "urlVerified": true
+    },
+    "Grab Philippines": {
+      "url": "https://www.grab.com/ph",
+      "urlVerified": true
+    },
+    "Angkas": {
+      "url": "https://www.angkas.com",
+      "urlVerified": true
+    },
+    "Shopee Philippines": {
+      "url": "https://shopee.ph",
+      "urlVerified": true
+    },
+    "Foodpanda Philippines": {
+      "url": "https://www.foodpanda.ph",
+      "urlVerified": true
+    }
+  },
+  "ru": {
+    "Yandex Maps": {
+      "url": "https://yandex.com/maps",
+      "urlVerified": true
+    },
+    "Yandex Go": {
+      "url": "https://go.yandex.com",
+      "urlVerified": true
+    },
+    "Russian Railways (RZD)": {
+      "url": "https://www.rzd.ru",
+      "urlVerified": false
+    },
+    "Avito": {
+      "url": "https://www.avito.ru",
+      "urlVerified": true
+    },
+    "VK": {
+      "url": "https://vk.com",
+      "urlVerified": true
+    },
+    "Sberbank": {
+      "url": "https://www.sberbank.ru",
+      "urlVerified": false
+    }
+  },
+  "sa": {
+    "Saudi Arabia Railways": {
+      "url": "https://www.sar.com.sa",
+      "urlVerified": true
+    },
+    "Royal Commission for Riyadh City": {
+      "url": "https://www.rcrc.gov.sa",
+      "urlVerified": true
+    },
+    "HungerStation": {
+      "url": "https://hungerstation.com",
+      "urlVerified": true
+    },
+    "Jahez": {
+      "url": "https://www.jahez.net",
+      "urlVerified": true
+    },
+    "STC Pay": {
+      "url": "https://www.stcpay.com.sa",
+      "urlVerified": false
+    },
+    "Haraj": {
+      "url": "https://haraj.com.sa",
+      "urlVerified": true
+    }
+  },
+  "sg": {
+    "Grab Singapore": {
+      "url": "https://www.grab.com/sg",
+      "urlVerified": true
+    },
+    "EZ-Link": {
+      "url": "https://www.ezlink.com.sg",
+      "urlVerified": true
+    },
+    "DBS Bank (PayNow)": {
+      "url": "https://www.dbs.com.sg",
+      "urlVerified": true
+    },
+    "Burpple": {
+      "url": "https://www.burpple.com",
+      "urlVerified": true
+    },
+    "Carousell Singapore": {
+      "url": "https://www.carousell.com.sg",
+      "urlVerified": true
+    },
+    "SISTIC": {
+      "url": "https://www.sistic.com.sg",
+      "urlVerified": true
+    }
+  },
+  "th": {
+    "Grab Thailand": {
+      "url": "https://www.grab.com/th",
+      "urlVerified": true
+    },
+    "Wongnai": {
+      "url": "https://www.wongnai.com",
+      "urlVerified": true
+    },
+    "Bank of Thailand (PromptPay)": {
+      "url": "https://www.bot.or.th",
+      "urlVerified": true
+    },
+    "Agoda": {
+      "url": "https://www.agoda.com",
+      "urlVerified": true
+    },
+    "12Go": {
+      "url": "https://12go.asia",
+      "urlVerified": true
+    },
+    "BTS Skytrain": {
+      "url": "https://www.bts.co.th",
+      "urlVerified": false
+    }
+  },
+  "tr": {
+    "Turkish Airlines": {
+      "url": "https://www.turkishairlines.com",
+      "urlVerified": true
+    },
+    "TCDD Taşımacılık": {
+      "url": "https://www.tcddtasimacilik.gov.tr",
+      "urlVerified": true
+    },
+    "İETT": {
+      "url": "https://www.iett.istanbul",
+      "urlVerified": true
+    },
+    "Yemeksepeti": {
+      "url": "https://www.yemeksepeti.com",
+      "urlVerified": true
+    },
+    "Getir": {
+      "url": "https://getir.com",
+      "urlVerified": true
+    },
+    "Sahibinden": {
+      "url": "https://www.sahibinden.com",
+      "urlVerified": true
+    }
+  },
+  "tw": {
+    "Taipei Metro": {
+      "url": "https://www.metro.taipei/",
+      "urlVerified": true
+    },
+    "Taiwan High Speed Rail (THSR)": {
+      "url": "https://www.thsrc.com.tw/",
+      "urlVerified": true
+    },
+    "Taiwan Railways": {
+      "url": "https://www.railway.gov.tw/",
+      "urlVerified": true
+    },
+    "EasyCard": {
+      "url": "https://www.easycard.com.tw/",
+      "urlVerified": true
+    },
+    "Dcard": {
+      "url": "https://www.dcard.tw/",
+      "urlVerified": true
+    },
+    "PTT": {
+      "url": "https://www.ptt.cc/",
+      "urlVerified": true
+    },
+    "foodpanda Taiwan": {
+      "url": "https://www.foodpanda.com.tw/",
+      "urlVerified": true
+    }
+  },
+  "us": {
+    "Google Maps": {
+      "url": "https://www.google.com/maps",
+      "urlVerified": true
+    },
+    "Yelp": {
+      "url": "https://www.yelp.com",
+      "urlVerified": true
+    },
+    "Resy": {
+      "url": "https://resy.com",
+      "urlVerified": true
+    },
+    "MTA": {
+      "url": "https://www.mta.info",
+      "urlVerified": true
+    },
+    "Venmo": {
+      "url": "https://venmo.com",
+      "urlVerified": true
+    },
+    "Reddit": {
+      "url": "https://www.reddit.com",
+      "urlVerified": true
+    }
+  },
+  "uz": {
+    "Yandex Maps": {
+      "url": "https://yandex.com/maps/",
+      "urlVerified": true
+    },
+    "Yandex Go": {
+      "url": "https://go.yandex.com/",
+      "urlVerified": true
+    },
+    "Telegram": {
+      "url": "https://telegram.org/",
+      "urlVerified": true
+    },
+    "Click": {
+      "url": "https://click.uz/",
+      "urlVerified": true
+    },
+    "Payme": {
+      "url": "https://payme.uz/",
+      "urlVerified": true
+    },
+    "Uzbekistan Railways": {
+      "url": "https://railway.uz/en/",
+      "urlVerified": true
+    },
+    "Uzum": {
+      "url": "https://uzum.uz/en",
+      "urlVerified": true
+    }
+  },
+  "vn": {
+    "Grab Vietnam": {
+      "url": "https://www.grab.com/vn",
+      "urlVerified": true
+    },
+    "MoMo": {
+      "url": "https://momo.vn",
+      "urlVerified": true
+    },
+    "Zalo": {
+      "url": "https://zalo.me",
+      "urlVerified": false
+    },
+    "Shopee Vietnam": {
+      "url": "https://shopee.vn",
+      "urlVerified": true
+    },
+    "VeXeRe": {
+      "url": "https://vexere.com",
+      "urlVerified": true
+    },
+    "Foody": {
+      "url": "https://www.foody.vn",
+      "urlVerified": true
+    }
+  },
+  "za": {
+    "Mr D": {
+      "url": "https://www.mrd.com/",
+      "urlVerified": false
+    },
+    "Gautrain": {
+      "url": "https://www.gautrain.co.za/",
+      "urlVerified": true
+    },
+    "Takealot": {
+      "url": "https://www.takealot.com/",
+      "urlVerified": true
+    },
+    "SnapScan": {
+      "url": "https://www.snapscan.co.za/",
+      "urlVerified": true
+    },
+    "Bolt South Africa": {
+      "url": "https://bolt.eu/",
+      "urlVerified": true
+    },
+    "Uber Eats South Africa": {
+      "url": "https://www.ubereats.com/za",
+      "urlVerified": true
+    }
+  }
 }
 
 export function sourceLink(packId: string, sourceName: string): SourceLink | null {

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import { mainSiteForHost } from '@/lib/study/hosts'
+import { isTravelHost, mainSiteForHost } from '@/lib/study/hosts'
 
 // Per-host robots: the Sitemap directive names the sitemap on
 // the domain being served, matching sitemap.ts pairing. No
@@ -12,6 +12,11 @@ export const dynamic = 'force-dynamic'
 
 export default async function robots(): Promise<MetadataRoute.Robots> {
   const host = (await headers()).get('host') ?? ''
+  // Travel is owner-only behind Access: never invite indexing,
+  // and never advertise a sitemap from a travel host.
+  if (isTravelHost(host)) {
+    return { rules: { userAgent: '*', disallow: '/' } }
+  }
   const { domain } = mainSiteForHost(host)
   return {
     rules: { userAgent: '*', allow: '/' },

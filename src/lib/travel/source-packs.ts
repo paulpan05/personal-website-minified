@@ -1,3 +1,5 @@
+import { PACK_CONTENT } from './content'
+
 /**
  * Country source packs: the scalability core. A new country is a
  * new pack (sources locals actually use, language, map provider,
@@ -57,7 +59,7 @@ function structurePack(input: {
   }
 }
 
-export const SOURCE_PACKS: SourcePack[] = [
+const REGISTRY_PACKS: SourcePack[] = [
   {
     id: 'us',
     countryCode: 'US',
@@ -594,6 +596,12 @@ export const SOURCE_PACKS: SourcePack[] = [
     ],
   }),
 ]
+
+/** Pack identity merged with completed local sources
+ * (content.ts, migration 0019). */
+export const SOURCE_PACKS: SourcePack[] = REGISTRY_PACKS.map(
+  (pack) => ({ ...pack, ...PACK_CONTENT[pack.id] }),
+)
 
 export function sourcePackById(id: string): SourcePack | null {
   return SOURCE_PACKS.find((pack) => pack.id === id) ?? null

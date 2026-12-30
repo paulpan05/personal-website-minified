@@ -21,6 +21,14 @@ const nextConfig: NextConfig = {
 					},
 				],
 			},
+			{
+				// Owner-only travel hosts: belt-and-braces noindex header
+				// alongside per-page metadata (Access gate redirects are
+				// Cloudflare-edge responses and carry neither).
+				source: "/(.*)",
+				has: [{ type: "host", value: "travel\\..*" }],
+				headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+			},
 		];
 	},
 };
