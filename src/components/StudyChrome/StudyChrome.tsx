@@ -824,7 +824,12 @@ export default function SiteChrome({
       {travel ? (
         <TravelNav parentSite={parentSite} />
       ) : cooking ? (
-        <CookingNav parentSite={parentSite} />
+        <>
+          <a className="cooking-skip-link" href="#main-content">
+            Skip to content
+          </a>
+          <CookingNav parentSite={parentSite} />
+        </>
       ) : writing ? (
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
       ) : apologetics ? (

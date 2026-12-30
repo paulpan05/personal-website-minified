@@ -8,12 +8,18 @@ import { headers } from 'next/headers'
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const app = authAppName(await authSurface())
+  const surface = await authSurface()
+  const app = authAppName(surface)
   return {
     title: `Privacy Policy · ${app}`,
     description: `How ${app} handles account, progress, recipe, and browser-local data.`,
     alternates: { canonical: '/privacy' },
-    robots: { index: true, follow: true },
+    // Cooking is public-but-noindex as a surface; its privacy page
+    // follows the same signal instead of asking to be indexed.
+    robots:
+      surface === 'cooking'
+        ? { index: false, follow: false }
+        : { index: true, follow: true },
   }
 }
 
@@ -78,9 +84,23 @@ export default async function Page() {
             </p>
           )}
           <p>
-            Study Hub does not run advertising or third-party analytics,
-            and does not sell personal data.
+            {cooking ? 'Cooking' : 'Study Hub'} does not run advertising
+            and does not sell personal data. The site is hosted and
+            protected by Cloudflare, which may inject its own security
+            scripts (for example a bot-check/challenge script) and
+            process network signals as described under “Email and
+            service providers” below.
           </p>
+          {cooking ? (
+            <p>
+              Browsing recipes needs no account and sends no recipe
+              data to a server, but your browser does store cooking
+              progress locally (servings, check-offs, cooking-mode
+              position and timers) and, for the owner, unsaved editor
+              drafts — see “Recipe data” and “Signed-out and
+              browser-local data” below.
+            </p>
+          ) : null}
         </section>
 
         <section>
@@ -155,9 +175,15 @@ export default async function Page() {
           <p>
             Recipes on Cooking are public and stored in the same
             Cloudflare D1 database as account and study data. Only the
-            owner account can create, edit, or delete recipes; browsing
-            recipes stores nothing about you. Recipe-editor drafts are
-            kept in your browser’s local storage until saved.
+            owner account can create, edit, or delete recipes.
+            Browsing recipes creates no account record, but viewing a
+            recipe writes your cooking progress (servings, ingredient
+            and step check-offs, cooking-mode position, and any step
+            timer) to your browser’s local storage on that device;
+            it is not sent to the server. Recipe-editor drafts are
+            likewise kept in your browser’s local storage — written
+            only when the signed-in owner actually edits — until
+            saved or discarded.
           </p>
         </section>
 
@@ -172,8 +198,10 @@ export default async function Page() {
           </p>
           <p>
             Study Hub uses cookies needed for sign-in sessions and the
-            Google sign-in flow. It does not use advertising or analytics
-            cookies.
+            Google sign-in flow. It does not use advertising cookies.
+            Cloudflare’s security features may set their own cookies
+            or use browser storage to distinguish people from
+            automated abuse.
           </p>
         </section>
 
@@ -184,9 +212,13 @@ export default async function Page() {
             stored in Cloudflare D1, lecture and library media in
             Cloudflare R2, and verification and password-reset emails are
             sent through Cloudflare Email Service from an{' '}
-            <code>auth.</code> subdomain. If bot protection is enabled,
-            Cloudflare Turnstile may process browser and network signals
-            to distinguish people from automated abuse.
+            <code>auth.</code> subdomain. Cloudflare also provides the
+            site’s network edge: its security/challenge scripts may be
+            injected into pages, response headers may direct browsers
+            to report network errors to Cloudflare, and if bot
+            protection is enabled, Cloudflare Turnstile may process
+            browser and network signals to distinguish people from
+            automated abuse.
           </p>
           <p>
             These providers process data only as needed to host, secure,

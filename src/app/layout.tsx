@@ -79,7 +79,9 @@ export async function generateMetadata(): Promise<Metadata> {
     return {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${bare}`),
-      alternates: { canonical: `https://${bare}/` },
+      // No layout-level canonical: each cooking page names its own
+      // (hub, recipe, editor, auth), never the home page (Dec 30 audit).
+      alternates: {},
       title: 'Cooking',
       description: 'Recipes, cooked step by step.',
       robots: { index: false, follow: false },
@@ -151,11 +153,11 @@ export async function generateMetadata(): Promise<Metadata> {
       alternates: { canonical: `https://${host.split(':')[0]}/` },
       title: 'Study Hub',
       description:
-        'Study hub: system design, data structures & algorithms, leadership, GPU systems and platforms, and language library.',
+        'Study Hub: system design, data structures & algorithms, leadership, GPU systems and platforms, and language library.',
       robots: { index: false, follow: false },
       openGraph: {
         title: 'Study Hub',
-        description: 'Study hub.',
+        description: 'Study Hub.',
         type: 'website',
       },
       twitter: { card: 'summary', title: 'Study Hub' },

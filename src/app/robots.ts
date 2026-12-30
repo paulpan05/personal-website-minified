@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import { isTravelHost, mainSiteForHost } from '@/lib/study/hosts'
+import { isCookingHost, isTravelHost, mainSiteForHost } from '@/lib/study/hosts'
 
 // Per-host robots: the Sitemap directive names the sitemap on
 // the domain being served, matching sitemap.ts pairing. No
@@ -16,6 +16,12 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
   // and never advertise a sitemap from a travel host.
   if (isTravelHost(host)) {
     return { rules: { userAgent: '*', disallow: '/' } }
+  }
+  if (isCookingHost(host)) {
+    // Cooking is public-but-noindex by owner choice: crawling is
+    // allowed so the per-page noindex is seen, and no sitemap is
+    // advertised (the apex sitemap lists no cooking URLs).
+    return { rules: { userAgent: '*', allow: '/' } }
   }
   const { domain } = mainSiteForHost(host)
   return {

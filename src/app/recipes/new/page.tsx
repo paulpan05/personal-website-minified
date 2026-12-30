@@ -5,6 +5,7 @@ import { assertCookingHost } from '@/lib/study/host-guard'
 export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
   title: 'Add recipe · Cooking',
+  alternates: { canonical: '/recipes/new' },
   robots: { index: false, follow: false },
 }
 

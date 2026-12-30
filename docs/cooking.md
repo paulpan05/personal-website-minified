@@ -4,15 +4,25 @@ Recipes in D1, open to browse signed-out; only the owner account
 can add/edit/delete. Same Worker, same repo, same Better Auth
 account as the Study hub (see `docs/study.md`).
 
-- **Hub** (`/` on cooking hosts): recipe cards, search over
-  title/description/tags/ingredient names, tag chips derived from
-  the data (default view shows everything).
+- **Hub** (`/` on cooking hosts): whole-card recipe links, search
+  over title/description/tags/ingredient names, tag chips derived
+  from the data (default view shows everything); search + tag sync
+  to `?q=`/`?tag=` so Back restores them and filters are linkable.
+  Recipe content language is derived from the content (CJK →
+  `lang="zh"` + a 中文 card marker); the UI stays English.
 - **Recipe** (`/recipes/<slug>`): servings scaler (numeric amounts
   scale proportionally; non-numeric amounts like 少许 stay as
-  written), ingredient/step check-off (persisted per recipe in
-  localStorage), cooking mode (one step at a time, progress,
+  written; invalid servings input is flagged live, amounts never
+  silently stale), ingredient/step check-off (persisted per recipe
+  in localStorage), cooking mode (one step at a time, progress,
   optional per-step timer from `minutes`, Wake Lock when the
-  browser allows it), tips, print styles.
+  browser allows it), tips, print styles. Cooking-mode position
+  and the step timer (deadline-based) persist in localStorage:
+  Next/Prev, exiting cooking mode, and reload never discard a
+  running timer. Recipe pages carry their own canonical/og
+  metadata (never the home page) and stay noindex; cooking-host
+  robots.txt advertises no sitemap and the cooking sitemap is
+  empty, matching the public-but-noindex model.
 - **Editor** (`/recipes/new`, `/recipes/<slug>/edit`): owner-only.
   Ingredient/step rows with add/remove/reorder, slug auto-suggested
   from ASCII titles (type it for Chinese titles), tags, tips.
