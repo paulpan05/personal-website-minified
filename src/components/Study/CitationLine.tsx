@@ -1,3 +1,4 @@
+import { synthesisJustificationText } from '@/lib/study/citations'
 import { SOURCE_BY_ID } from '@/lib/study/sources'
 import type { CitationFields } from '@/lib/study/types'
 
@@ -12,7 +13,7 @@ export function CitationLine({ item }: { item: CitationFields }) {
     return (
       <span className="study-citation">
         {' '}
-        — Synthesis: {item.synthesis.justification}
+        — Synthesis: {synthesisJustificationText(item.synthesis.justification)}
       </span>
     )
   }

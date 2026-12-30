@@ -114,8 +114,8 @@
 
 .site-nav .site-links a {
   // Comfortable pointer targets without growing the bar.
-  padding: 0.4375rem 0.875rem;
-  min-height: 36px;
+  padding: 0.25rem 0.875rem;
+  min-height: 44px;
   display: inline-flex;
   align-items: center;
 }
@@ -226,6 +226,12 @@
     gap: 0.5rem 1.25rem;
     margin: 0;
     font-weight: 600;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
   }
 
   // Contact block: full details (social icons, email) on every page.
@@ -459,8 +465,8 @@
   background: none;
   border: none;
   border-radius: $pill;
-  padding: 0.4375rem 0.875rem;
-  min-height: 36px;
+  padding: 0.25rem 0.875rem;
+  min-height: 44px;
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;

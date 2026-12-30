@@ -10,16 +10,24 @@ export const dynamic = 'force-dynamic'
 export async function generateMetadata(): Promise<Metadata> {
   const surface = await authSurface()
   const app = authAppName(surface)
+  const description =
+    surface === 'etch'
+      ? 'How Etch handles account, lesson-progress, and browser-local data.'
+      : surface === 'cooking'
+        ? 'How Cooking handles account, recipe, and browser-local data.'
+        : `How ${app} handles account, progress, and browser-local data.`
   return {
     title: `Privacy Policy · ${app}`,
-    description: `How ${app} handles account, progress, recipe, and browser-local data.`,
+    description,
     alternates: { canonical: '/privacy' },
     // Cooking is public-but-noindex as a surface; its privacy page
-    // follows the same signal instead of asking to be indexed.
+    // follows the same signal. Other surfaces: privacy stays
+    // indexable (public policy linked from sign-in/Google consent).
     robots:
       surface === 'cooking'
         ? { index: false, follow: false }
         : { index: true, follow: true },
+    openGraph: { title: `Privacy Policy · ${app}`, description },
   }
 }
 
@@ -28,10 +36,15 @@ export default async function Page() {
   const surface = await authSurface()
   const host = (await headers()).get('host') ?? ''
   const cooking = surface === 'cooking'
+  const etch = surface === 'etch'
+  // Generic sections name the serving surface on Etch hosts; other
+  // surfaces keep their existing "Study Hub" wording verbatim (the
+  // account itself is shared and named Study Hub in the overview).
+  const app = etch ? 'Etch' : 'Study Hub'
   return (
     <StudyGate
       title="Privacy Policy"
-      intro={<p>Effective December 25, 2026.</p>}
+      intro={<p>Effective December 30, 2026.</p>}
       backHref={
         surface === 'etch'
           ? etchHomeHref(host)
@@ -84,12 +97,17 @@ export default async function Page() {
             </p>
           )}
           <p>
-            {cooking ? 'Cooking' : 'Study Hub'} does not run advertising
-            and does not sell personal data. The site is hosted and
-            protected by Cloudflare, which may inject its own security
-            scripts (for example a bot-check/challenge script) and
-            process network signals as described under “Email and
-            service providers” below.
+            {cooking ? 'Cooking' : app} does not run advertising and
+            does not sell personal data. Cloudflare, which hosts and
+            protects the site, injects its Web Analytics beacon into
+            pages at the edge; Cloudflare describes it as
+            privacy-focused performance measurement that does not use
+            cookies or other client-side storage for analytics.
+            Cloudflare may also inject its own security scripts (for
+            example a bot-check/challenge script) and process network
+            signals as described under “Email and service providers”
+            below. No other analytics or advertising scripts are
+            added by the site itself.
           </p>
           {cooking ? (
             <p>
@@ -105,7 +123,7 @@ export default async function Page() {
 
         <section>
           <h2>Data stored for an account</h2>
-          <p>If you create an account, Study Hub stores:</p>
+          <p>If you create an account, {app} stores:</p>
           <ul>
             <li>
               Your name and email address, whether the email is verified,
@@ -113,7 +131,7 @@ export default async function Page() {
             </li>
             <li>
               For email-and-password accounts, a password hash created by
-              Better Auth. Study Hub does not store your plain-text
+              Better Auth. {app} does not store your plain-text
               password.
             </li>
             <li>
@@ -124,7 +142,8 @@ export default async function Page() {
             <li>
               Verification and password-reset records while those flows
               are active, and rate-limit counters used to limit abuse of
-              sign-in, sign-up, email, and code-judging endpoints.
+              sign-in, sign-up, and email endpoints
+            {etch ? '' : ', and code-judging endpoints'}.
             </li>
           </ul>
         </section>
@@ -133,13 +152,13 @@ export default async function Page() {
           <h2>Google sign-in</h2>
           <p>
             If you choose “Continue with Google,” Google authenticates you
-            and provides Study Hub with basic profile information under
+            and provides {app} with basic profile information under
             the OpenID Connect <code>openid</code>, <code>email</code>, and{' '}
             <code>profile</code> scopes: typically your name, email
-            address, email-verification status, and profile image. Study
-            Hub uses this only to create or sign in to your Study Hub
-            account and to link it to an existing account with the same
-            verified email address. Study Hub does not request access to
+            address, email-verification status, and profile image. {app}{' '}
+            uses this only to create or sign in to your{' '}
+            {etch ? 'Etch (shared Study Hub)' : 'Study Hub'} account and to link it to an existing account with the same
+            verified email address. {app} does not request access to
             your Gmail, Drive, Calendar, or other Google data.
           </p>
           <p>
@@ -149,27 +168,41 @@ export default async function Page() {
         </section>
 
         <section>
-          <h2>Study data</h2>
-          <p>
-            When signed in, Study Hub stores the study data needed to sync
-            your progress in a Cloudflare D1 database. This can include
-            unit progress, notes, bookmarks, confidence ratings, flashcard
-            state, quiz attempts (including Etch daily-quiz and apologetics
-            quiz attempts and
-            lesson resume position), practice sessions, settings, activity
-            dates, saved drafts, design-practice answers and rubric
-            attempts, code submissions and judging results, and lecture or
-            library viewing progress.
-          </p>
-          <p>
-            Code you submit for judging is sent to Study Hub’s judging
-            service to compile and run it against exercise tests. Signed-in
-            submissions can be stored in your history. Signed-out code can
-            be run or checked subject to rate limits, but submission
-            history is only saved for signed-in users.
-          </p>
+          <h2>{etch ? 'Lesson progress data' : 'Study data'}</h2>
+          {etch ? (
+            <p>
+              When signed in, Etch stores the data needed to sync your
+              progress in a Cloudflare D1 database: lessons completed,
+              lesson resume position, daily-quiz attempts, and activity
+              dates. The same shared account can also hold Study Hub
+              study data if you use that site.
+            </p>
+          ) : (
+            <>
+              <p>
+                When signed in, Study Hub stores the study data needed to
+                sync your progress in a Cloudflare D1 database. This can
+                include unit progress, notes, bookmarks, confidence
+                ratings, flashcard state, quiz attempts (including Etch
+                daily-quiz and apologetics quiz attempts and lesson resume
+                position), practice sessions, settings, activity dates,
+                saved drafts, design-practice answers and rubric attempts,
+                code submissions and judging results, and lecture or
+                library viewing progress.
+              </p>
+              <p>
+                Code you submit for judging is sent to Study Hub’s judging
+                service to compile and run it against exercise tests.
+                Signed-in submissions can be stored in your history.
+                Signed-out code can be run or checked subject to rate
+                limits, but submission history is only saved for signed-in
+                users.
+              </p>
+            </>
+          )}
         </section>
 
+        {!etch && (
         <section>
           <h2>Recipe data</h2>
           <p>
@@ -186,19 +219,30 @@ export default async function Page() {
             saved or discarded.
           </p>
         </section>
+        )}
 
         <section>
           <h2>Signed-out and browser-local data</h2>
           <p>
-            Signed-out progress, drafts, viewing position, and preferences
-            such as editor settings are stored in your browser’s local
-            storage. This data stays on your device unless you sign in and
+            {etch
+              ? 'Signed-out lesson progress, resume position, and quiz attempts are stored in your browser’s local storage.'
+              : 'Signed-out progress, drafts, viewing position, and preferences such as editor settings are stored in your browser’s local storage.'} This data stays on your device unless you sign in and
             merge it into your account. Clearing your browser’s site data
             deletes the browser-local copy.
           </p>
+          {etch && (
+            <p>
+              Browser storage is per host: signed-out Etch progress saved
+              on this Etch host does not carry over to the Etch host on
+              the other domain, or to Study Hub or Cooking. Signing in
+              is what syncs progress across hosts and devices.
+            </p>
+          )}
           <p>
-            Study Hub uses cookies needed for sign-in sessions and the
-            Google sign-in flow. It does not use advertising cookies.
+            {cooking ? 'Cooking' : app} uses cookies needed for
+            sign-in sessions and the Google sign-in flow. It does not
+            use advertising cookies, and the Cloudflare Web Analytics
+            beacon described above does not use analytics cookies.
             Cloudflare’s security features may set their own cookies
             or use browser storage to distinguish people from
             automated abuse.
@@ -208,9 +252,10 @@ export default async function Page() {
         <section>
           <h2>Email and service providers</h2>
           <p>
-            Study Hub is hosted on Cloudflare. Account and study data are
-            stored in Cloudflare D1, lecture and library media in
-            Cloudflare R2, and verification and password-reset emails are
+            {app} is hosted on Cloudflare. Account and progress data are
+            stored in Cloudflare D1
+            {etch ? '' : ', lecture and library media in Cloudflare R2'},
+            and verification and password-reset emails are
             sent through Cloudflare Email Service from an{' '}
             <code>auth.</code> subdomain. Cloudflare also provides the
             site’s network edge: its security/challenge scripts may be
@@ -222,7 +267,7 @@ export default async function Page() {
           </p>
           <p>
             These providers process data only as needed to host, secure,
-            and operate Study Hub. Study Hub does not sell personal data
+            and operate {app}. {app} does not sell personal data
             or share it for advertising.
           </p>
         </section>
@@ -230,28 +275,29 @@ export default async function Page() {
         <section>
           <h2>Retention and deletion</h2>
           <p>
-            Account and synced study data are retained while your account
+            Account and synced progress data are retained while your account
             exists, so your progress remains available when you return.
             Session, verification, reset, and rate-limit records are kept
             only as needed for sign-in, account recovery, and abuse
             prevention.
           </p>
           <p>
-            To request deletion of your account and synced study data, or
+            To request deletion of your account and synced progress data, or
             to ask a privacy question, email{' '}
             <a href="mailto:personal@panpaul.com">
               personal@panpaul.com
             </a>{' '}
             from the email address on the account. Browser-local data can
-            be deleted at any time by clearing site data for the Study Hub
-            domain in your browser.
+            be deleted at any time by clearing site data for{' '}
+            {etch ? 'this Etch host' : 'the Study Hub domain'} in your
+            browser.
           </p>
         </section>
 
         <section>
           <h2>Security</h2>
           <p>
-            Study Hub is served over HTTPS. Passwords are hashed, account
+            {app} is served over HTTPS. Passwords are hashed, account
             sessions use cookies, media links are signed and expire, and
             persistence APIs require a signed-in account. No online service
             can guarantee absolute security.

@@ -90,7 +90,7 @@ export const COMPOUNDING_LESSON: VisualLesson = {
     },
     {
       title: 'Federal Reserve Board FAQs — inflation and purchasing power',
-      url: 'https://www.federalreserve.gov/faqs.htm',
+      url: 'https://www.federalreserve.gov/faqs/economy_14419.htm',
       kind: 'official documentation',
     },
   ],
@@ -451,8 +451,8 @@ export const COMPOUNDING_LESSON: VisualLesson = {
       id: 'q-second-year-base',
       question:
         '$1,000 earns a hypothetical 5% in year one, reaching $1,050. In year two, the 5% is calculated on…',
-      options: ['$1,000 — the original deposit', '$1,050 — deposit plus earned interest', '$50 — last year’s interest only'],
-      correct: 1,
+      options: ['$1,000 — the original deposit alone', '$50 — just last year\'s interest amount', '$1,050 — deposit plus first-year interest'],
+      correct: 2,
       explanation:
         'Compounding applies the rate to the whole balance, including interest already earned: 5% of $1,050 is $52.50.',
       sourceRefs: [
@@ -463,11 +463,11 @@ export const COMPOUNDING_LESSON: VisualLesson = {
       id: 'q-gap-grows',
       question: 'Why does the gap between compound and simple interest keep widening?',
       options: [
-        'The compound rate rises each year',
-        'Each year’s interest is figured on a larger balance',
-        'Simple interest stops after ten years',
+        'The compound rate itself rises each year',
+        'Simple interest payments stop after ten years',
+        'Each year\'s interest is figured on a larger balance',
       ],
-      correct: 1,
+      correct: 2,
       explanation:
         'The rate is constant; the base grows. Simple interest always applies 5% to the original $1,000.',
       sourceRefs: [
@@ -477,8 +477,8 @@ export const COMPOUNDING_LESSON: VisualLesson = {
     {
       id: 'q-rule-of-72',
       question: 'Using the Rule of 72, money growing at a constant 6%/yr doubles in about…',
-      options: ['6 years', '12 years', '18 years'],
-      correct: 1,
+      options: ['12 years', '6 years', '18 years'],
+      correct: 0,
       explanation: '72 ÷ 6 = 12 years (exact: about 11.9 years).',
       sourceRefs: [{ sourceId: 'investor-gov-compound-interest', locator: 'Rule of 72' }],
     },
@@ -487,11 +487,11 @@ export const COMPOUNDING_LESSON: VisualLesson = {
       question:
         'Saver A deposits $2,400/yr for 10 years then stops; saver B deposits $2,400/yr for the following 20 years. At a hypothetical 5%, who ends ahead after 30 years?',
       options: [
-        'B — twice the total deposits must win',
         'A, slightly — early deposits get more years of growth',
-        'Exactly tied',
+        'B, clearly — twice the total deposits must win',
+        'Exactly tied, since the rate is the same for both',
       ],
-      correct: 1,
+      correct: 0,
       explanation:
         'A ends near $80,095 on $24,000 paid in; B near $79,358 on $48,000. Time in the exponent beat deposit count.',
       synthesis: {
@@ -516,11 +516,11 @@ export const COMPOUNDING_LESSON: VisualLesson = {
       question:
         'A balance grows 5%/yr while prices rise 2%/yr. After 30 years, its purchasing power has grown by roughly…',
       options: [
-        'The same 4.3× as the dollar balance',
         'About 2.4× — inflation compounds against it',
-        'Nothing — inflation cancels growth exactly',
+        'The same 4.3× as the nominal dollar balance',
+        'Nothing at all — inflation cancels growth exactly',
       ],
-      correct: 1,
+      correct: 0,
       explanation:
         'Real growth is (1.05/1.02)^30 ≈ 2.39×, even though the nominal balance grew about 4.32×.',
       sourceRefs: [
@@ -531,8 +531,8 @@ export const COMPOUNDING_LESSON: VisualLesson = {
       id: 'q-debt-daily',
       question:
         'A $1,000 card balance at a hypothetical 24% APR is left untouched (no payments, no fees) for three years. It grows to roughly…',
-      options: ['$1,720 — 24% × 3 years added on', 'About $2,054 — interest compounds on interest', '$1,240 — one year of interest, then it stops'],
-      correct: 1,
+      options: ['$1,720 — 24% times 3 years simply added on', '$1,240 — one year of interest, then it stops', 'About $2,054 — interest compounds on interest'],
+      correct: 2,
       explanation:
         'Daily compounding charges interest on a balance that already includes yesterday’s interest: $1,000 × (1 + 0.24/365)^1095 ≈ $2,054.',
       sourceRefs: [
@@ -543,9 +543,9 @@ export const COMPOUNDING_LESSON: VisualLesson = {
       id: 'q-constant-rate',
       question: 'A projection shows $1,000 becoming $4,322 in 30 years at 5%. That number is…',
       options: [
-        'A guaranteed outcome if you wait 30 years',
+        'A guaranteed outcome if you wait the 30 years',
         'The result of assuming a constant 5% every year',
-        'The average of all possible outcomes',
+        'The average outcome across every possible path',
       ],
       correct: 1,
       explanation:
@@ -643,11 +643,47 @@ export const COMPOUNDING_LESSON: VisualLesson = {
 export const DAILY_QUIZ_SIZE = 4
 
 /**
- * Deterministic daily draw: same questions all day, rotating by
- * date, from the pool of lessons the learner has completed —
- * across every track, so finishing lessons in two tracks mixes
- * their questions (spaced review).
+ * Deterministic daily draw: same questions all day, from the pool
+ * of lessons the learner has completed — across every track, so
+ * finishing lessons in two tracks mixes their questions (spaced
+ * review). Each day is a seeded shuffle of the whole pool (never a
+ * consecutive block whose start creeps by one, which repeated 3 of
+ * 4 questions on 318/364 consecutive days — Dec 30 audit F7), and
+ * yesterday's actual draw is excluded whenever the pool allows, so
+ * consecutive days share nothing while pool >= 2 * size.
+ *
+ * Excluding yesterday's *actual* draw (itself an exclusion draw)
+ * needs the chain from a fixed epoch; iterating day by day from
+ * the epoch keeps every day's draw identical no matter which day
+ * asks. The chain is bounded by days since the epoch and each step
+ * shuffles only the completed pool, so it stays trivial compute.
  */
+const DAILY_DRAW_EPOCH = '2026-01-01'
+
+function seededShuffle<T>(items: readonly T[], seedText: string): T[] {
+  // FNV-1a seed + mulberry32: small, deterministic across runs and
+  // platforms (no Math.random, no Date), stable for a given dayKey.
+  let hash = 0x811c9dc5
+  for (const ch of seedText) {
+    hash ^= ch.charCodeAt(0)
+    hash = Math.imul(hash, 0x01000193) >>> 0
+  }
+  let state = hash >>> 0
+  const next = () => {
+    state = (state + 0x6d2b79f5) >>> 0
+    let t = state
+    t = Math.imul(t ^ (t >>> 15), t | 1)
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+  const out = [...items]
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(next() * (i + 1))
+    ;[out[i], out[j]] = [out[j], out[i]]
+  }
+  return out
+}
+
 export function dailyQuizItems(
   lessons: VisualLesson[],
   completedLessonIds: ReadonlySet<string>,
@@ -657,9 +693,46 @@ export function dailyQuizItems(
     .filter((lesson) => completedLessonIds.has(lesson.id))
     .flatMap((lesson) => lesson.quiz.map((item) => ({ lesson, item })))
   if (pool.length === 0) return []
-  let hash = 0
-  for (const ch of dayKey) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0
-  const start = hash % pool.length
   const size = Math.min(DAILY_QUIZ_SIZE, pool.length)
-  return Array.from({ length: size }, (_, i) => pool[(start + i) % pool.length])
+  const dayMs = 24 * 60 * 60 * 1000
+  const target = Date.parse(`${dayKey}T00:00:00Z`)
+  const epoch = Date.parse(`${DAILY_DRAW_EPOCH}T00:00:00Z`)
+  // Invalid or pre-epoch dayKey: plain seeded shuffle, no chain.
+  const steps =
+    Number.isFinite(target) && target > epoch
+      ? Math.round((target - epoch) / dayMs)
+      : 0
+  if (steps === 0 && dayKey !== DAILY_DRAW_EPOCH) {
+    return seededShuffle(pool, `etch-daily:${dayKey}`).slice(0, size)
+  }
+  // Memoized chain per pool: sequential days extend it one shuffle
+  // at a time instead of replaying from the epoch on every call.
+  const fingerprint = pool.map((entry) => entry.item.id).join(',')
+  if (!dailyDrawCache || dailyDrawCache.fingerprint !== fingerprint) {
+    dailyDrawCache = { fingerprint, draws: [] }
+  }
+  const { draws } = dailyDrawCache
+  while (draws.length <= steps) {
+    const step = draws.length
+    const previousIds = new Set(
+      (draws[step - 1] ?? []).map((entry) => entry.item.id),
+    )
+    const key = new Date(epoch + step * dayMs).toISOString().slice(0, 10)
+    const shuffled = seededShuffle(pool, `etch-daily:${key}`)
+    // Prefer items not drawn yesterday; fall back to yesterday's
+    // items only when the pool is too small to fill the quiz.
+    const fresh = shuffled.filter((entry) => !previousIds.has(entry.item.id))
+    draws.push(
+      [...fresh, ...shuffled.filter((e) => previousIds.has(e.item.id))].slice(
+        0,
+        size,
+      ),
+    )
+  }
+  return [...draws[steps]]
 }
+
+let dailyDrawCache: {
+  fingerprint: string
+  draws: Array<Array<{ lesson: VisualLesson; item: VisualLesson['quiz'][number] }>>
+} | null = null

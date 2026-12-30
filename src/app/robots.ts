@@ -1,13 +1,19 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import { isCookingHost, isTravelHost, mainSiteForHost } from '@/lib/study/hosts'
+import { isCookingHost, isEtchHost, isTravelHost, mainSiteForHost } from '@/lib/study/hosts'
 
-// Per-host robots: the Sitemap directive names the sitemap on
-// the domain being served, matching sitemap.ts pairing. No
-// path rules here — indexability is per-page metadata (the
-// subdomain surfaces are noindex), and the retired /blog route
-// is a clean 404, so crawlers drop it without a disallow rule
-// (a Disallow would keep the stale URL indexed sight-unseen).
+// Per-host robots. Indexability is per-page metadata, not robots:
+// the subdomain surfaces are intentionally noindex (unlisted), and
+// a robots Disallow would stop crawlers fetching the page at all,
+// so they would never see the noindex and the URL could still be
+// indexed sight-unseen from links. Allow + noindex is therefore
+// the coherent pair for an unlisted surface (Etch audit F10).
+//
+// Sitemap directive: only hosts whose sitemap lists their own
+// indexable URLs advertise one. Etch hosts do not: their pages are
+// noindex and their sitemap is empty (see sitemap.ts), so pointing
+// crawlers at a sitemap there — previously the apex sitemap, which
+// lists only the apex homepage — was a conflicting signal.
 export const dynamic = 'force-dynamic'
 
 export default async function robots(): Promise<MetadataRoute.Robots> {
@@ -17,10 +23,9 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
   if (isTravelHost(host)) {
     return { rules: { userAgent: '*', disallow: '/' } }
   }
-  if (isCookingHost(host)) {
-    // Cooking is public-but-noindex by owner choice: crawling is
-    // allowed so the per-page noindex is seen, and no sitemap is
-    // advertised (the apex sitemap lists no cooking URLs).
+  if (isEtchHost(host) || isCookingHost(host)) {
+    // Etch/Cooking are public-but-noindex: crawling allowed so the
+    // per-page noindex is seen; no sitemap advertised.
     return { rules: { userAgent: '*', allow: '/' } }
   }
   const { domain } = mainSiteForHost(host)

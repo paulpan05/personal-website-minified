@@ -22,10 +22,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { topic, lesson: lessonId } = await params
   const lesson = findLesson(topic, lessonId)
+  const title = lesson ? `${lesson.title} · Etch` : 'Etch'
   return {
-    title: lesson ? `${lesson.title} · Etch` : 'Etch',
+    title,
     description: lesson?.summary,
     robots: { index: false, follow: false },
+    alternates: { canonical: `/${topic}/${lessonId}` },
+    openGraph: { title, description: lesson?.summary, type: 'website' },
+    twitter: { card: 'summary', title, description: lesson?.summary },
   }
 }
 

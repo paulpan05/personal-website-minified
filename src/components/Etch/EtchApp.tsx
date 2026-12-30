@@ -44,6 +44,105 @@ function todayKey(): string {
 }
 
 /**
+ * ?card= resolution (audit F3/F4/F8). Cards are 1-based in the URL;
+ * cardCount + 1 is the end screen; anything else (0, negative,
+ * fractional, non-numeric, beyond the end) is invalid and lands on
+ * card 1 — a mistyped or shared link must never complete a lesson.
+ */
+export type CardParam =
+  | { kind: 'missing' }
+  | { kind: 'invalid' }
+  | { kind: 'card'; index: number }
+  | { kind: 'end' }
+
+export function parseCardParam(
+  raw: string | null,
+  cardCount: number,
+): CardParam {
+  if (raw === null || raw === '') return { kind: 'missing' }
+  const value = Number(raw)
+  if (!Number.isInteger(value) || value < 1 || value > cardCount + 1) {
+    return { kind: 'invalid' }
+  }
+  return value === cardCount + 1
+    ? { kind: 'end' }
+    : { kind: 'card', index: value - 1 }
+}
+
+/**
+ * First mount: an explicit valid ?card= wins (deep link / refresh);
+ * invalid lands on card 1; no param resumes an in-progress lesson
+ * but a completed lesson restarts at card 1 (Review, audit F4 —
+ * the saved resume position is capped at the last card).
+ */
+export function initialCardIndex(
+  raw: string | null,
+  cardCount: number,
+  resume: number,
+  done: boolean,
+): number {
+  const parsed = parseCardParam(raw, cardCount)
+  if (parsed.kind === 'card') return parsed.index
+  if (parsed.kind === 'end') return cardCount
+  if (parsed.kind === 'invalid') return 0
+  if (done) return 0
+  return Math.min(Math.max(resume, 0), cardCount - 1)
+}
+
+/**
+ * Back/Forward after mount: the URL is the truth, including the
+ * no-param initial history entry, which is card 1 (audit F3 —
+ * ignoring a missing param left card 2 on screen). Resume applies
+ * only on first mount, never here.
+ */
+export function followedCardIndex(
+  raw: string | null,
+  cardCount: number,
+  initialIndex = 0,
+): number {
+  const parsed = parseCardParam(raw, cardCount)
+  if (parsed.kind === 'card') return parsed.index
+  if (parsed.kind === 'end') return cardCount
+  // The no-param entry is the initial mount position (card 1 for a
+  // fresh/review open, the resume card for an in-progress one);
+  // an invalid param entry was card 1. Never "stay put" (F3).
+  return parsed.kind === 'missing' ? initialIndex : 0
+}
+
+/**
+ * Days that count toward the Etch streak (audit F12): a lesson
+ * completion or a recorded quiz attempt. Merely opening cards
+ * writes an in-progress topic row (and generic activity) — that
+ * must not mint a streak. Completion day comes from the done
+ * topic's updated_at; Etch never rewrites a done row, so it stays
+ * the completion date.
+ */
+export function etchStreakDays(
+  topics: Array<{ status: string; updated_at?: string }> | undefined,
+  quizAttempts: Array<{ created_at: string }> | undefined,
+): string[] {
+  const days = new Set<string>()
+  for (const topic of topics ?? []) {
+    if (topic.status === 'done' && topic.updated_at) {
+      days.add(topic.updated_at.slice(0, 10))
+    }
+  }
+  for (const attempt of quizAttempts ?? []) {
+    days.add(attempt.created_at.slice(0, 10))
+  }
+  return [...days]
+}
+
+/** Skip link + main landmark id, on every Etch surface (F11). */
+function SkipLink() {
+  return (
+    <a className="etch-skip" href="#etch-main">
+      Skip to content
+    </a>
+  )
+}
+
+/**
  * Progress state with signed-out local fallback. Mirrors
  * useSectionState's contract, except a 503 (no database binding,
  * e.g. local `next start`) also falls back to browser-local
@@ -134,7 +233,7 @@ export function EtchHome() {
   const done = completedIds(ctx?.state.topics)
   const streak = ctx
     ? computeStreak(
-        ctx.state.activity.map((a) => a.day),
+        etchStreakDays(ctx.state.topics, ctx.state.quizAttempts),
         todayKey(),
       )
     : null
@@ -143,13 +242,14 @@ export function EtchHome() {
   )
 
   return (
-    <main className="etch-page">
+    <main className="etch-page" id="etch-main" tabIndex={-1}>
+      <SkipLink />
       <header className="etch-header">
         <p className="etch-eyebrow">Visual microlearning</p>
         <h1>Etch</h1>
         <p>
           Two-minute lessons where the diagram carries the explanation.
-          Every card cites a vetted source. Browse freely — sign in only
+          Every card cites a vetted source or is labeled synthesis. Browse freely — sign in only
           to save and sync progress.
         </p>
         {streak !== null && streak > 0 && (
@@ -235,6 +335,8 @@ function LessonCard({
   resume: number
 }) {
   const inProgress = !done && resume > 0 && resume < lesson.cards.length
+  // Review starts at card 1, never the capped resume position (F4).
+  const href = done ? `${lessonHref(lesson)}?card=1` : lessonHref(lesson)
   return (
     <article className="etch-card">
       <p className="etch-meta">
@@ -246,12 +348,18 @@ function LessonCard({
             : ''}
       </p>
       <h3>
-        <Link href={lessonHref(lesson)}>{lesson.title}</Link>
+        <Link href={href}>{lesson.title}</Link>
       </h3>
       <p>{lesson.summary}</p>
       <p>
-        <Link href={lessonHref(lesson)} className="etch-button">
+        <Link href={href} className="etch-button">
           {done ? 'Review lesson' : inProgress ? 'Resume lesson' : 'Start lesson'}
+        </Link>{' '}
+        <Link
+          href={`/quiz?lesson=${lesson.id}`}
+          className="etch-button etch-button-ghost"
+        >
+          Lesson quiz
         </Link>
       </p>
     </article>
@@ -271,7 +379,8 @@ export function EtchTrack({
   const done = completedIds(ctx?.state.topics)
   const trackDone = track.lessons.filter((l) => done.has(l.id)).length
   return (
-    <main className="etch-page">
+    <main className="etch-page" id="etch-main" tabIndex={-1}>
+      <SkipLink />
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
@@ -321,46 +430,67 @@ export function EtchLesson({
   const { ctx, error } = useEtchState()
   const router = useRouter()
   const searchParams = useSearchParams()
-  const cardParam = Number(searchParams.get('card') ?? '')
+  const cardRaw = searchParams.get('card')
   const resumeSetting = Number(
     ctx?.state.settings[`big-ideas.resume.${lesson.id}`] ?? 0,
   )
+  const alreadyDone =
+    ctx?.state.topics.some(
+      (t) => t.topic_id === lesson.id && t.status === 'done',
+    ) ?? false
   const [index, setIndex] = useState<number | null>(null)
   const touchStartX = useRef<number | null>(null)
   const markedRef = useRef<string>('')
+  // Last ?card= value this component has accounted for. Back/Forward
+  // is a *change* from it; the initial value (which may mean
+  // "resume") must not be re-followed as card 1 after mount.
+  const seenParamRef = useRef<string | null | undefined>(undefined)
+  const initialIndexRef = useRef(0)
+  // Completion is earned only by in-app navigation to the end
+  // (Finish / Next / swipe / arrow past the last card). Arriving at
+  // the end screen from a URL — deep link ?card=<len+1>, or Forward
+  // back to such an entry — shows it without marking done (F8).
+  const [earnedEnd, setEarnedEnd] = useState(false)
 
-  // Initial position: explicit ?card= wins (deep link / refresh /
-  // Back), else the saved resume position, else the first card.
+  // Initial position: explicit valid ?card= wins (deep link /
+  // refresh), invalid lands on card 1, no param resumes an
+  // in-progress lesson and restarts a completed one (F3/F4/F8).
   useEffect(() => {
     if (index !== null || !ctx) return
-    const fromParam =
-      Number.isInteger(cardParam) && cardParam >= 1
-        ? Math.min(cardParam - 1, lesson.cards.length)
-        : null
-    const frame = requestAnimationFrame(() => {
-      setIndex(
-        fromParam ??
-          Math.min(Math.max(resumeSetting, 0), lesson.cards.length - 1),
-      )
-    })
+    seenParamRef.current = cardRaw
+    const initial = initialCardIndex(
+      cardRaw,
+      lesson.cards.length,
+      resumeSetting,
+      alreadyDone,
+    )
+    initialIndexRef.current = initial
+    const frame = requestAnimationFrame(() => setIndex(initial))
     return () => cancelAnimationFrame(frame)
-  }, [ctx, index, cardParam, resumeSetting, lesson.cards.length])
+  }, [ctx, index, cardRaw, resumeSetting, alreadyDone, lesson.cards.length])
 
-  // Back/forward: follow ?card= changes after initial mount.
+  // Back/Forward: follow ?card= changes after initial mount,
+  // including back to the no-param entry, which is card 1 (F3).
   useEffect(() => {
-    if (index === null) return
-    if (Number.isInteger(cardParam) && cardParam >= 1) {
-      const target = Math.min(cardParam - 1, lesson.cards.length)
-      if (target !== index) {
-        const frame = requestAnimationFrame(() => setIndex(target))
-        return () => cancelAnimationFrame(frame)
-      }
+    if (index === null || seenParamRef.current === undefined) return
+    if (cardRaw === seenParamRef.current) return
+    seenParamRef.current = cardRaw
+    const target = followedCardIndex(
+      cardRaw,
+      lesson.cards.length,
+      initialIndexRef.current,
+    )
+    if (target !== index) {
+      const frame = requestAnimationFrame(() => setIndex(target))
+      return () => cancelAnimationFrame(frame)
     }
-  }, [cardParam, index, lesson.cards.length])
+  }, [cardRaw, index, lesson.cards.length])
 
   const goTo = useCallback(
     (next: number) => {
       const clamped = Math.max(0, Math.min(next, lesson.cards.length))
+      if (clamped >= lesson.cards.length) setEarnedEnd(true)
+      seenParamRef.current = String(clamped + 1)
       setIndex(clamped)
       router.push(`${lessonHref(lesson)}?card=${clamped + 1}`, {
         scroll: false,
@@ -382,10 +512,12 @@ export function EtchLesson({
   const atEnd = index !== null && index >= lesson.cards.length
 
   // Completion / in-progress marking, once per state transition.
+  // The end screen reached by URL alone marks nothing (F8).
   useEffect(() => {
     if (!ctx || index === null) return
-    const status = atEnd ? 'done' : 'in-progress'
     const current = ctx.state.topics.find((t) => t.topic_id === lesson.id)
+    if (atEnd && !earnedEnd && current?.status !== 'done') return
+    const status = atEnd ? 'done' : 'in-progress'
     if (current?.status === 'done' && status !== 'done') return
     if (current?.status === status) return
     const mark = `${lesson.id}:${status}`
@@ -395,7 +527,7 @@ export function EtchLesson({
       { type: 'setTopic', topicId: lesson.id, status },
       { reload: false },
     )
-  }, [ctx, index, atEnd, lesson.id])
+  }, [ctx, index, atEnd, earnedEnd, lesson.id])
 
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
@@ -409,7 +541,8 @@ export function EtchLesson({
 
   if (index === null) {
     return (
-      <main className="etch-page">
+      <main className="etch-page" id="etch-main" tabIndex={-1}>
+        <SkipLink />
         <p className="etch-meta" role="status">
           Loading lesson…
         </p>
@@ -432,7 +565,8 @@ export function EtchLesson({
   }
 
   return (
-    <main className="etch-page etch-lesson">
+    <main className="etch-page etch-lesson" id="etch-main" tabIndex={-1}>
+      <SkipLink />
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
@@ -485,7 +619,11 @@ export function EtchLesson({
         </article>
       ) : (
         <article className="etch-card etch-player" data-card-id="end">
-          <p className="etch-meta">Lesson complete</p>
+          <p className="etch-meta">
+            {alreadyDone || earnedEnd
+              ? 'Lesson complete'
+              : 'End of lesson — not marked complete'}
+          </p>
           <h1 className="etch-card-title">That’s the orientation</h1>
           <p className="etch-card-text">
             Two minutes buys the shape of the idea, not mastery. The sources
@@ -503,7 +641,10 @@ export function EtchLesson({
             ))}
           </ul>
           <p>
-            <Link href="/quiz" className="etch-button">
+            <Link href={`/quiz?lesson=${lesson.id}`} className="etch-button">
+              Quiz this lesson
+            </Link>{' '}
+            <Link href="/quiz" className="etch-button etch-button-ghost">
               Take today’s quiz
             </Link>{' '}
             <button type="button" className="etch-button etch-button-ghost" onClick={() => goTo(0)}>
@@ -538,31 +679,191 @@ export function EtchLesson({
 
 /* ------------------------------ Quiz ------------------------------- */
 
+/**
+ * In-progress quiz persistence (audit F1). Position, picks, score
+ * and the recorded flag live in localStorage under an Etch-local
+ * key (not the shared section state: this is device-local session
+ * state, and signed-in attempts still record through /api/state).
+ * A saved run restores only for the same scope, same day (daily),
+ * and same item set; a finished run restores its result with
+ * recorded=true so refreshing the result never re-records.
+ * Completed retakes do record a fresh attempt each time — home
+ * shows the latest — but only via the explicit Retake reset.
+ */
+interface SavedQuizRun {
+  day: string | null
+  itemIds: string[]
+  position: number
+  picks: Array<number | null>
+  score: number
+  recorded: boolean
+}
+
+function quizRunKey(scope: string): string {
+  return `etch:quiz-run:v1:${scope}`
+}
+
+function loadQuizRun(scope: string): SavedQuizRun | null {
+  try {
+    const raw = window.localStorage.getItem(quizRunKey(scope))
+    if (!raw) return null
+    const parsed = JSON.parse(raw) as Partial<SavedQuizRun>
+    if (
+      !Array.isArray(parsed.itemIds) ||
+      !Array.isArray(parsed.picks) ||
+      typeof parsed.position !== 'number'
+    ) {
+      return null
+    }
+    return {
+      day: typeof parsed.day === 'string' ? parsed.day : null,
+      itemIds: parsed.itemIds.filter(
+        (id): id is string => typeof id === 'string',
+      ),
+      position: parsed.position,
+      picks: parsed.picks.map((pick) =>
+        typeof pick === 'number' ? pick : null,
+      ),
+      score: typeof parsed.score === 'number' ? parsed.score : 0,
+      recorded: parsed.recorded === true,
+    }
+  } catch {
+    return null
+  }
+}
+
+function saveQuizRun(scope: string, run: SavedQuizRun): void {
+  try {
+    window.localStorage.setItem(quizRunKey(scope), JSON.stringify(run))
+  } catch {
+    // Storage full/blocked: the run simply will not survive refresh.
+  }
+}
+
 export function EtchQuiz({ homeHref }: { homeHref: string }) {
   const { ctx, error } = useEtchState()
+  const searchParams = useSearchParams()
+  const lessonId = searchParams.get('lesson')
+  const lesson = lessonId
+    ? BIG_IDEAS_LESSONS.find((l) => l.id === lessonId)
+    : undefined
+  const scope = lesson ? `lesson:${lesson.id}` : 'daily'
   const done = useMemo(() => completedIds(ctx?.state.topics), [ctx])
   const items = useMemo(
-    () => dailyQuizItems(BIG_IDEAS_LESSONS, done, todayKey()),
-    [done],
+    () =>
+      lesson
+        ? lesson.quiz.map((item) => ({ lesson, item }))
+        : dailyQuizItems(BIG_IDEAS_LESSONS, done, todayKey()),
+    [done, lesson],
   )
   const [position, setPosition] = useState(0)
-  const [picked, setPicked] = useState<number | null>(null)
-  const [score, setScore] = useState(0)
-  const recordedRef = useRef(false)
-  const finished = items.length > 0 && position >= items.length
+  const [picks, setPicks] = useState<Array<number | null>>([])
+  const [recorded, setRecorded] = useState(false)
+  const recordingRef = useRef<string | null>(null)
+  // Ready is per-scope: daily <-> lesson-quiz is a client-side
+  // search-param change on this same component (no remount), so a
+  // scope switch must re-restore instead of leaking the other
+  // scope's position/picks into it.
+  const [readyScope, setReadyScope] = useState<string | null>(null)
+  const ready = readyScope === scope
+  const score = items.reduce(
+    (n, entry, i) => n + (picks[i] === entry.item.correct ? 1 : 0),
+    0,
+  )
+  const finished = ready && items.length > 0 && position >= items.length
+  const picked = picks[position] ?? null
 
+  // Restore a saved run once the item set is known (daily needs the
+  // completed-lesson set from ctx). Same scope + day + item ids or
+  // it starts fresh.
   useEffect(() => {
-    if (!finished || !ctx || recordedRef.current) return
-    recordedRef.current = true
-    void ctx.post(
-      { type: 'recordQuiz', scope: 'daily', score, total: items.length },
-      { reload: false },
-    )
-  }, [finished, ctx, score, items.length])
+    if (ready || !ctx) return
+    const saved = loadQuizRun(scope)
+    const itemIds = items.map((entry) => entry.item.id)
+    const restorable =
+      saved !== null &&
+      items.length > 0 &&
+      (scope !== 'daily' || saved.day === todayKey()) &&
+      saved.itemIds.length === itemIds.length &&
+      saved.itemIds.every((id, i) => id === itemIds[i])
+    const frame = requestAnimationFrame(() => {
+      if (restorable) {
+        setPosition(Math.min(Math.max(saved.position, 0), items.length))
+        setPicks(itemIds.map((_, i) => saved.picks[i] ?? null))
+        setRecorded(saved.recorded)
+      } else {
+        setPosition(0)
+        setPicks(itemIds.map(() => null))
+        setRecorded(false)
+      }
+      setReadyScope(scope)
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [ready, ctx, scope, items])
+
+  // Persist every change after restore, so refresh/leave resumes
+  // mid-quiz and a finished result reloads as the result (F1).
+  useEffect(() => {
+    if (!ready || items.length === 0) return
+    saveQuizRun(scope, {
+      day: scope === 'daily' ? todayKey() : null,
+      itemIds: items.map((entry) => entry.item.id),
+      position,
+      picks,
+      score,
+      recorded,
+    })
+  }, [ready, scope, items, position, picks, score, recorded])
+
+  // Record a completed run exactly once: the recorded flag is
+  // persisted before the post, so refreshing the result screen
+  // cannot double-record. If the post fails, the flag is cleared
+  // in storage so a later visit retries instead of losing it.
+  useEffect(() => {
+    if (!finished || !ctx || recorded) return
+    // Synchronous in-flight guard: ctx identity can change (state
+    // reload) before the recorded state lands, re-running this
+    // effect and double-posting the attempt.
+    const runKey = `${scope}:${items.map((e) => e.item.id).join(',')}:${score}`
+    if (recordingRef.current === runKey) return
+    recordingRef.current = runKey
+    // Persist the flag synchronously, before the post, closing the
+    // refresh-in-between double-record window.
+    saveQuizRun(scope, {
+      day: scope === 'daily' ? todayKey() : null,
+      itemIds: items.map((entry) => entry.item.id),
+      position,
+      picks,
+      score,
+      recorded: true,
+    })
+    const frame = requestAnimationFrame(() => setRecorded(true))
+    void ctx
+      .post(
+        { type: 'recordQuiz', scope, score, total: items.length },
+        { reload: false },
+      )
+      .then((ok) => {
+        if (!ok) {
+          recordingRef.current = null
+          const saved = loadQuizRun(scope)
+          if (saved) saveQuizRun(scope, { ...saved, recorded: false })
+        }
+      })
+    return () => cancelAnimationFrame(frame)
+  }, [finished, ctx, recorded, scope, score, items, position, picks])
+
+  const retake = useCallback(() => {
+    recordingRef.current = null
+    setPosition(0)
+    setPicks(items.map(() => null))
+    setRecorded(false)
+  }, [items])
 
   if (!ctx && !error) {
     return (
-      <main className="etch-page">
+      <main className="etch-page" id="etch-main" tabIndex={-1}>
+        <SkipLink />
         <p className="etch-meta" role="status">
           Loading quiz…
         </p>
@@ -570,21 +871,35 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
     )
   }
 
+  const title = lesson ? `${lesson.title} quiz` : 'Today’s questions'
+  const eyebrow = lesson ? 'Lesson quiz' : 'Daily quiz'
+  const completeLabel = lesson ? 'Lesson quiz complete' : 'Daily quiz complete'
+
   return (
-    <main className="etch-page etch-quiz">
+    <main className="etch-page etch-quiz" id="etch-main" tabIndex={-1}>
+      <SkipLink />
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
         </Link>
       </p>
-      <p className="etch-eyebrow">Daily quiz</p>
-      <h1 className="etch-card-title">Today’s questions</h1>
+      <p className="etch-eyebrow">{eyebrow}</p>
+      <h1 className="etch-card-title">{title}</h1>
       {error && (
         <p className="etch-alert" role="alert">
           Sync unavailable ({error}) — attempts are kept in this browser for now.
         </p>
       )}
-      {items.length === 0 ? (
+      {lessonId && !lesson ? (
+        <>
+          <p>No lesson matches that link.</p>
+          <p>
+            <Link href={homeHref} className="etch-button">
+              Back to Etch home
+            </Link>
+          </p>
+        </>
+      ) : items.length === 0 ? (
         <>
           <p>
             The daily quiz draws only from lessons you have completed.
@@ -594,28 +909,48 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
             <div key={track.id}>
               <h2 className="etch-topic">{track.title}</h2>
               <ul className="etch-sources">
-                {track.lessons.map((lesson) => (
-                  <li key={lesson.id}>
-                    <Link href={lessonHref(lesson)}>{lesson.title}</Link>
+                {track.lessons.map((trackLesson) => (
+                  <li key={trackLesson.id}>
+                    <Link href={lessonHref(trackLesson)}>
+                      {trackLesson.title}
+                    </Link>
                   </li>
                 ))}
               </ul>
             </div>
           ))}
         </>
+      ) : !ready ? (
+        <p className="etch-meta" role="status">
+          Loading quiz…
+        </p>
       ) : finished ? (
         <article className="etch-card">
-          <p className="etch-meta">Daily quiz complete</p>
+          <p className="etch-meta">{completeLabel}</p>
           <h2>
             {score}/{items.length}
           </h2>
           <p>
-            {score === items.length
-              ? 'Clean sweep. Come back tomorrow for a fresh draw.'
-              : 'Review the lesson cards behind the misses, then try again tomorrow.'}
+            {lesson
+              ? score === items.length
+                ? 'Clean sweep on this lesson.'
+                : 'Review the lesson cards behind the misses, then retake.'
+              : score === items.length
+                ? 'Clean sweep. Come back tomorrow for a fresh draw.'
+                : 'Review the lesson cards behind the misses, then try again tomorrow.'}
           </p>
           <p>
-            <Link href={homeHref} className="etch-button">
+            <button type="button" className="etch-button" onClick={retake}>
+              Retake quiz
+            </button>{' '}
+            {lesson && (
+              <>
+                <Link href="/quiz" className="etch-button etch-button-ghost">
+                  Take today’s quiz
+                </Link>{' '}
+              </>
+            )}
+            <Link href={homeHref} className="etch-button etch-button-ghost">
               Back to Etch home
             </Link>
           </p>
@@ -644,12 +979,25 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
                   type="button"
                   className={`etch-option${state}`}
                   disabled={picked !== null}
-                  onClick={() => {
-                    setPicked(i)
-                    if (i === item.correct) setScore((s) => s + 1)
-                  }}
+                  onClick={() =>
+                    setPicks((prev) =>
+                      prev.map((pick, j) => (j === position ? i : pick)),
+                    )
+                  }
                 >
                   {option}
+                  {picked !== null && i === item.correct && (
+                    <span className="etch-visually-hidden">
+                      {' '}
+                      (correct answer)
+                    </span>
+                  )}
+                  {picked !== null && i === picked && i !== item.correct && (
+                    <span className="etch-visually-hidden">
+                      {' '}
+                      (your answer)
+                    </span>
+                  )}
                 </button>
               )
             })}
@@ -667,10 +1015,7 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
                 <button
                   type="button"
                   className="etch-button"
-                  onClick={() => {
-                    setPicked(null)
-                    setPosition((p) => p + 1)
-                  }}
+                  onClick={() => setPosition((pos) => pos + 1)}
                 >
                   {position === items.length - 1 ? 'See result →' : 'Next question →'}
                 </button>

@@ -77,6 +77,13 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'Etch',
       description: 'Visual microlearning: two-minute diagram-first lessons.',
       robots: { index: false, follow: false },
+      alternates: { canonical: '/' },
+      openGraph: {
+        title: 'Etch',
+        description: 'Visual microlearning: two-minute diagram-first lessons.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Etch' },
     }
   }
   if (isStudyHost(host)) {

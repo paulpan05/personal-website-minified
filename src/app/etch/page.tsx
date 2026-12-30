@@ -10,6 +10,13 @@ export const metadata: Metadata = {
   title: 'Etch',
   description: 'Visual microlearning: two-minute diagram-first lessons.',
   robots: { index: false, follow: false },
+  alternates: { canonical: '/etch' },
+  openGraph: {
+    title: 'Etch',
+    description: 'Visual microlearning: two-minute diagram-first lessons.',
+    type: 'website',
+  },
+  twitter: { card: 'summary', title: 'Etch' },
 }
 
 /**
