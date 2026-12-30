@@ -261,7 +261,7 @@ function StudyNav({ parentSite }: { parentSite: ParentSite }) {
         <MoreSections pathname={pathname} onNavigate={() => setMenuOpen(false)} />
         <AccountLink />
         <a className="study-external" href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
       <button
@@ -291,7 +291,7 @@ function StudyFooter({ parentSite }: { parentSite: ParentSite }) {
         ))}
         <Link href="/privacy">Privacy</Link>
         <a href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </nav>
     </footer>
@@ -354,7 +354,7 @@ function CookingNav({ parentSite }: { parentSite: ParentSite }) {
         </Link>
         <AccountLink />
         <a className="study-external" href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
       <button
@@ -380,7 +380,7 @@ function CookingFooter({ parentSite }: { parentSite: ParentSite }) {
         <Link href="/">Recipes</Link>
         <Link href="/privacy">Privacy</Link>
         <a href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </nav>
     </footer>
@@ -445,7 +445,7 @@ function EtchNav({
         </Link>
         <AccountLink />
         <a className="study-external" href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
       <button
@@ -478,7 +478,7 @@ function EtchFooter({
         <Link href="/quiz">Daily quiz</Link>
         <Link href="/privacy">Privacy</Link>
         <a href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </nav>
     </footer>
@@ -566,7 +566,7 @@ function WritingNav({
         </Link>
         {/* No sign-in/account link: Writing has no auth surface. */}
         <a className="study-external" href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
       <button
@@ -600,7 +600,7 @@ function WritingFooter({
           Privacy
         </Link>
         <a href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </nav>
     </footer>
@@ -675,7 +675,7 @@ function ApologeticsNav({
         </Link>
         <AccountLink />
         <a className="study-external" href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
       <button
@@ -712,7 +712,7 @@ function ApologeticsFooter({
         <a href={mainSite.etchHref}>Etch</a>
         <a href={mainSite.cookingHref}>Cooking</a>
         <a href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </nav>
     </footer>
@@ -775,7 +775,7 @@ function TravelNav({ parentSite }: { parentSite: ParentSite }) {
         {/* No account/sign-in link: identity is Cloudflare Access,
             not the shared Better Auth surface. */}
         <a className="study-external" href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
       <button
@@ -802,7 +802,7 @@ function TravelFooter({ parentSite }: { parentSite: ParentSite }) {
         <Link href="/knowledge">Knowledge</Link>
         <Link href="/source-packs">Source packs</Link>
         <a href={parentSite.href}>
-          {parentSite.label} <span aria-hidden="true">↗</span>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </nav>
     </footer>

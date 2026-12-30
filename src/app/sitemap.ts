@@ -6,7 +6,7 @@ import { isCookingHost, isEtchHost, mainSiteForHost } from '@/lib/study/hosts'
 // other, so each serves a sitemap naming its own domain
 // (paulpan.net -> https://paulpan.net, panpaul.com ->
 // https://panpaul.com), derived from the request host like every
-// other link. Only the homepage is indexable; the subdomain
+// other link. Homepage and Sites Hub are indexable; the subdomain
 // surfaces are public but noindex and stay out, and the retired
 // /blog route (clean 404 on both apexes) is not listed.
 export const dynamic = 'force-dynamic'
@@ -18,5 +18,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // surface URL (Dec 30 audit).
   if (isEtchHost(host) || isCookingHost(host)) return []
   const { domain } = mainSiteForHost(host)
-  return [{ url: `https://${domain}` }]
+  return [{ url: `https://${domain}` }, { url: `https://${domain}/sites` }]
 }
