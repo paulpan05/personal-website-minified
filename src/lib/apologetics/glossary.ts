@@ -33,6 +33,7 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "affirming",
+    units: ["sexuality-marriage-gender"],
     definition: "Holding that faithful same-sex unions can be blessed by the church.",
   },
   {

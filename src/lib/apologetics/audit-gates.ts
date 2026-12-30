@@ -149,6 +149,25 @@ export function readyToSayRepetitionErrors(
       errors.push(`objection boilerplate tail repeated ${n}x: "${tail}"`)
     }
   }
+  // Repeated 5-word phrases across objection replies are
+  // boilerplate tics ("with patience and open minds",
+  // "and I will not pretend otherwise").
+  const grams = new Map<string, number>()
+  for (const unit of units) {
+    for (const o of unit.objections ?? []) {
+      const words = o.response.toLowerCase().match(/[a-z']+/g) ?? []
+      const seen = new Set<string>()
+      for (let i = 0; i + 5 <= words.length; i++) {
+        seen.add(words.slice(i, i + 5).join(' '))
+      }
+      for (const g of seen) grams.set(g, (grams.get(g) ?? 0) + 1)
+    }
+  }
+  for (const [gram, n] of grams) {
+    if (n > 3) {
+      errors.push(`objection boilerplate phrase repeated ${n}x: "${gram}"`)
+    }
+  }
   return errors
 }
 
@@ -161,7 +180,7 @@ export function entryOverclaimErrors(
   units: readonly ApologeticsUnit[],
 ): string[] {
   const errors: string[] = []
-  const pattern = /\brules out (fraud|late legend)\b/i
+  const pattern = /\brules out (fraud|late|a late|legend)\b/i
   for (const unit of units) {
     const texts: [string, string][] = []
     if (unit.entry) {
@@ -170,6 +189,11 @@ export function entryOverclaimErrors(
       texts.push(['whereThisLands', unit.entry.whereThisLands])
     }
     for (const card of unit.cards) texts.push([card.id, card.back])
+    for (const section of unit.sections) {
+      for (const bullet of section.bullets) {
+        texts.push([section.id, `${bullet.heading ?? ''} ${bullet.text}`])
+      }
+    }
     for (const [where, text] of texts) {
       if (pattern.test(text)) {
         errors.push(`${unit.id} ${where}: overclaim "rules out" for contested alternative`)
@@ -194,6 +218,7 @@ const POLYSEMOUS_TERMS = [
   'judgment',
   'simplicity',
   'grounding',
+  'affirming',
 ]
 
 export function glossarySenseErrors(
