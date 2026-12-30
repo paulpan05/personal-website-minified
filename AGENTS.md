@@ -240,9 +240,10 @@ Workers via OpenNext. Canonical origin:
   `/writing/<slug>`); main/study/cooking/etch hosts 404 those
   paths, writing hosts 404 study/cooking/etch paths. Public,
   noindex in Phase 0, and **no sign-in at all** — writing is not
-  an auth serving host (`/sign-in`/`/account`/`/privacy`/
-  `/api/auth` 404 there, no account/privacy chrome links), so no
-  Google Cloud project. Content is typed data in
+  an auth serving host (`/sign-in`/`/account`/`/api/auth` 404
+  there, no account chrome link), so no Google Cloud project.
+  `/privacy` serves a Writing-specific page there (previews:
+  `/writing/privacy`); shared auth is untouched. Content is typed data in
   `src/lib/writing/series.ts`, counts derived. Hard rule: pieces
   are the owner's own writing (agent = editor/researcher only,
   Dec 19, 2026); Phase 0 ships draft-marked outline packets

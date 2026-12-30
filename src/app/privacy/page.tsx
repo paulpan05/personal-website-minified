@@ -2,12 +2,16 @@ import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
+import { apologeticsHomeHref, etchHomeHref, isWritingHost } from '@/lib/study/hosts'
+import { WritingPrivacy } from '@/components/Writing/WritingApp'
+import { writingPrivacyMetadata } from '@/lib/writing/metadata'
 import { headers } from 'next/headers'
 
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata(): Promise<Metadata> {
+  const host = (await headers()).get('host') ?? ''
+  if (isWritingHost(host)) return writingPrivacyMetadata(host)
   const surface = await authSurface()
   const app = authAppName(surface)
   const description =
@@ -32,6 +36,14 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function Page() {
+  // Writing has no account/auth surface, but it does have a
+  // privacy page (hosting/security processing still applies).
+  // Shared auth stays untouched: sign-in/account/api-auth still
+  // 404 on writing hosts.
+  const requestHost = (await headers()).get('host') ?? ''
+  if (isWritingHost(requestHost)) {
+    return <WritingPrivacy host={requestHost} />
+  }
   await assertAuthHost()
   const surface = await authSurface()
   const host = (await headers()).get('host') ?? ''

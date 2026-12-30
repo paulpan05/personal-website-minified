@@ -5,6 +5,8 @@ import { EtchTrack } from '@/components/Etch/EtchApp'
 import { WritingArticle } from '@/components/Writing/WritingApp'
 import { findTrack } from '@/lib/big-ideas/tracks'
 import { findRenderablePiece } from '@/lib/writing/series'
+import { writingArticleMetadata } from '@/lib/writing/metadata'
+import { surfaceNotFoundMetadata } from '@/components/NotFound/SurfaceNotFound'
 import {
   etchHomeHref,
   isEtchServingHost,
@@ -32,12 +34,13 @@ export async function generateMetadata({
       twitter: { card: 'summary', title, description: track?.summary },
     }
   }
-  const piece = findRenderablePiece(slug)
-  return {
-    title: piece ? `${piece.title} · Writing` : 'Writing',
-    description: piece?.oneLiner,
-    robots: { index: false, follow: false },
+  if (isWritingHost(host)) {
+    const piece = findRenderablePiece(slug)
+    return writingArticleMetadata(host, piece)
   }
+  // Main/study/cooking/apologetics hosts 404 this segment; the
+  // metadata must name that surface, not Writing.
+  return surfaceNotFoundMetadata(host)
 }
 
 /**
