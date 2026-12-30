@@ -16,6 +16,7 @@ function sectionLinks(
     { label: 'About', href: '/#about' },
     { label: 'Experience', href: '/#experience' },
     { label: 'Projects', href: '/#projects' },
+    { label: 'Sites Hub', href: '/sites' },
     { label: 'Study', href: studyHref },
     { label: 'Cooking', href: cookingHref },
     { label: 'Etch', href: etchHref },

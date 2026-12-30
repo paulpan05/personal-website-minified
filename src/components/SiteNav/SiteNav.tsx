@@ -32,6 +32,7 @@ function navLinks(
     { label: 'About', href: '/#about', hash: '#about' },
     { label: 'Experience', href: '/#experience', hash: '#experience' },
     { label: 'Projects', href: '/#projects', hash: '#projects' },
+    { label: 'Sites Hub', href: '/sites', isPage: true },
     { label: 'Study', href: studyHref, isPage: true },
     { label: 'Cooking', href: cookingHref, isPage: true },
     { label: 'Etch', href: etchHref, isPage: true },
@@ -186,7 +187,9 @@ export default function SiteNav({
             ? writingActive
             : link.label === 'Apologetics'
               ? apologeticsActive
-              : studyActive
+              : link.label === 'Study'
+              ? studyActive
+              : pathname === '/sites'
       : onHome && activeHash === link.hash
     return (
       <Link

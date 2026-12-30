@@ -72,7 +72,7 @@ export function SurfaceNotFound({ host }: { host: string }) {
             {cooking ? 'Browse recipes' : 'Go to the home page'}
           </Link>{' '}
           <a className={cooking ? 'cooking-button' : undefined} href={parent.href}>
-            {parent.label}
+            {parent.hubLabel}
           </a>
         </p>
       </header>

@@ -1,0 +1,75 @@
+import type { Metadata } from 'next'
+import { headers } from 'next/headers'
+import { notFound } from 'next/navigation'
+import { publicSurfacesForHost } from '@/lib/surfaces'
+import {
+  isApologeticsHost,
+  isCookingHost,
+  isEtchHost,
+  isStudyHost,
+  isTravelHost,
+  isWritingHost,
+  mainSiteForHost,
+} from '@/lib/study/hosts'
+
+export const dynamic = 'force-dynamic'
+
+export async function generateMetadata(): Promise<Metadata> {
+  const host = (await headers()).get('host') ?? ''
+  const { domain } = mainSiteForHost(host)
+  return {
+    title: 'Sites Hub',
+    description:
+      'Every public site here in one place: Study, Cooking, Etch, Writing, and Apologetics.',
+    alternates: { canonical: `https://${domain}/sites` },
+    openGraph: {
+      title: 'Sites Hub',
+      description:
+        'Every public site here in one place: Study, Cooking, Etch, Writing, and Apologetics.',
+      type: 'website',
+      url: `https://${domain}/sites`,
+    },
+    twitter: { card: 'summary', title: 'Sites Hub' },
+  }
+}
+
+/**
+ * Sites Hub: the single listing of public surfaces, served on both
+ * apexes. Subdomain chrome links back here instead of the homepage.
+ * Surface hosts 404 it like other main-site routes; Travel stays
+ * hidden and unlisted.
+ */
+export default async function SitesHubPage() {
+  const host = (await headers()).get('host') ?? ''
+  if (
+    isStudyHost(host) ||
+    isCookingHost(host) ||
+    isEtchHost(host) ||
+    isWritingHost(host) ||
+    isApologeticsHost(host) ||
+    isTravelHost(host)
+  ) {
+    notFound()
+  }
+  const surfaces = publicSurfacesForHost(host)
+  return (
+    <main className="content">
+      <section className="surfaces" aria-labelledby="sites-hub-heading">
+        <h1 id="sites-hub-heading">
+          <span aria-hidden="true" className="prompt">$ </span>Sites Hub
+        </h1>
+        <p>Every public site here, in one place.</p>
+        {surfaces.map((surface) => (
+          <article key={surface.label} className="card">
+            <h2>{surface.label}</h2>
+            <p>{surface.blurb}</p>
+            <p>{surface.audience}</p>
+            <p className="meta-block">
+              <a href={surface.href}>{surface.href.replace('https://', '')}</a>
+            </p>
+          </article>
+        ))}
+      </section>
+    </main>
+  )
+}

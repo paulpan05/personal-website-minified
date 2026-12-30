@@ -26,6 +26,8 @@ export const TRAVEL_HOSTS = [
 	"travel.panpaul.com",
 ] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
+/** Sites Hub route on both apexes: the single listing of public surfaces. */
+export const SITES_HUB_ROUTE = "/sites";
 export const CANONICAL_STUDY_ORIGIN = "https://study.paulpan.net";
 export const CANONICAL_COOKING_ORIGIN = "https://cooking.paulpan.net";
 export const CANONICAL_ETCH_ORIGIN = "https://etch.paulpan.net";
@@ -102,6 +104,8 @@ export interface MainSite {
 	writingHref: string;
 	/** Apologetics origin paired with that domain. */
 	apologeticsHref: string;
+	/** Sites Hub URL paired with that domain. */
+	sitesHubHref: string;
 }
 
 /**
@@ -131,6 +135,7 @@ export function mainSiteForHost(host: string): MainSite {
 		etchHref: `https://etch.${domain}`,
 		writingHref: `https://writing.${domain}`,
 		apologeticsHref: `https://apologetics.${domain}`,
+		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
 }
 
@@ -159,8 +164,13 @@ export function isTravelHost(host: string): boolean {
 }
 
 export interface ParentSite {
+	/** Bare parent domain, e.g. "panpaul.com" (also used for auth mail). */
 	label: string;
+	/** Sites Hub URL on the parent domain: subdomain chrome links here,
+	 * not to the homepage (owner direction Dec 30, 2026). */
 	href: string;
+	/** Display label for the back link. */
+	hubLabel: string;
 }
 
 /**
@@ -175,7 +185,7 @@ export function parentSiteForHost(host: string): ParentSite {
 		h === "panpaul.com" || h.endsWith(".panpaul.com")
 			? "panpaul.com"
 			: "paulpan.net";
-	return { label, href: `https://${label}` };
+	return { label, href: `https://${label}${SITES_HUB_ROUTE}`, hubLabel: "Sites Hub" };
 }
 
 /** Back-compat alias: same pairing for study hosts. */

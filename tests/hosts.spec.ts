@@ -41,11 +41,13 @@ test("host mapping", () => {
 	expect(isStudyServingHost("localhost:3100")).toBe(true);
 	expect(parentSiteForStudyHost("study.paulpan.net")).toEqual({
 		label: "paulpan.net",
-		href: "https://paulpan.net",
+		href: "https://paulpan.net/sites",
+		hubLabel: "Sites Hub",
 	});
 	expect(parentSiteForStudyHost("study.panpaul.com")).toEqual({
 		label: "panpaul.com",
-		href: "https://panpaul.com",
+		href: "https://panpaul.com/sites",
+		hubLabel: "Sites Hub",
 	});
 	expect(parentSiteForStudyHost("localhost:3100").label).toBe("paulpan.net");
 	expect(parentSiteForStudyHost("feat-x.workers.dev").label).toBe("paulpan.net");
@@ -56,6 +58,7 @@ test("host mapping", () => {
 		etchHref: "https://etch.paulpan.net",
 		writingHref: "https://writing.paulpan.net",
 		apologeticsHref: "https://apologetics.paulpan.net",
+		sitesHubHref: "https://paulpan.net/sites",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
 		domain: "panpaul.com",
@@ -64,6 +67,7 @@ test("host mapping", () => {
 		etchHref: "https://etch.panpaul.com",
 		writingHref: "https://writing.panpaul.com",
 		apologeticsHref: "https://apologetics.panpaul.com",
+		sitesHubHref: "https://panpaul.com/sites",
 	});
 	// Etch host pairing mirrors cooking.
 	expect(etchHostForMainHost("paulpan.net")).toBe("etch.paulpan.net");
@@ -82,7 +86,8 @@ test("host mapping", () => {
 	expect(isAuthServingHost("etch.panpaul.com")).toBe(true);
 	expect(parentSiteForHost("etch.panpaul.com")).toEqual({
 		label: "panpaul.com",
-		href: "https://panpaul.com",
+		href: "https://panpaul.com/sites",
+		hubLabel: "Sites Hub",
 	});
 	expect(mainSiteForHost("etch.panpaul.com").domain).toBe("panpaul.com");
 	// Etch home links: root on etch hosts, /etch on dev/preview
@@ -111,11 +116,13 @@ test("host mapping", () => {
 	expect(isAuthServingHost("paulpan.net")).toBe(false);
 	expect(parentSiteForHost("cooking.paulpan.net")).toEqual({
 		label: "paulpan.net",
-		href: "https://paulpan.net",
+		href: "https://paulpan.net/sites",
+		hubLabel: "Sites Hub",
 	});
 	expect(parentSiteForHost("cooking.panpaul.com")).toEqual({
 		label: "panpaul.com",
-		href: "https://panpaul.com",
+		href: "https://panpaul.com/sites",
+		hubLabel: "Sites Hub",
 	});
 	expect(mainSiteForHost("cooking.panpaul.com").domain).toBe("panpaul.com");
 	expect(mainSiteForHost("www.panpaul.com").domain).toBe("panpaul.com");
@@ -144,7 +151,8 @@ test("host mapping", () => {
 	expect(isAuthServingHost("apologetics.panpaul.com")).toBe(true);
 	expect(parentSiteForHost("apologetics.panpaul.com")).toEqual({
 		label: "panpaul.com",
-		href: "https://panpaul.com",
+		href: "https://panpaul.com/sites",
+		hubLabel: "Sites Hub",
 	});
 	expect(mainSiteForHost("apologetics.panpaul.com").domain).toBe(
 		"panpaul.com",
@@ -173,7 +181,8 @@ test("host mapping", () => {
 	expect(isAuthServingHost("writing.panpaul.com")).toBe(false);
 	expect(parentSiteForHost("writing.panpaul.com")).toEqual({
 		label: "panpaul.com",
-		href: "https://panpaul.com",
+		href: "https://panpaul.com/sites",
+		hubLabel: "Sites Hub",
 	});
 	expect(mainSiteForHost("writing.panpaul.com").domain).toBe("panpaul.com");
 	// Writing home/article links: root + /<slug> on writing hosts,
@@ -953,4 +962,54 @@ test("homepage surfaces section passes clipping gate, break-the-fix fails", asyn
 		}
 	});
 	expect((await surfacesFailures()).length).toBeGreaterThan(0);
+});
+
+test("sites hub lists public surfaces domain-paired, hides Travel, subdomain backlinks point to hub", async ({
+	request,
+}) => {
+	for (const domain of ["paulpan.net", "panpaul.com"]) {
+		const other = domain === "paulpan.net" ? "panpaul.com" : "paulpan.net";
+		const res = await request.get(`${ORIGIN}/sites`, {
+			headers: { host: domain },
+		});
+		expect(res.status(), domain).toBe(200);
+		const html = await res.text();
+		expect(html, domain).toContain("Sites Hub");
+		for (const surface of ["study", "cooking", "etch", "writing", "apologetics"]) {
+			expect(html, `${domain} ${surface}`).toContain(
+				`href="https://${surface}.${domain}"`,
+			);
+			expect(html, `${domain} ${surface}`).not.toContain(
+				`href="https://${surface}.${other}"`,
+			);
+		}
+		expect(html, domain).not.toContain("travel.");
+		// Main nav carries the Sites Hub tab.
+		expect(html, domain).toContain('href="/sites"');
+	}
+	// Every subdomain chrome backlink points to the paired Sites Hub,
+	// never the bare homepage. Known-bad mutation: a homepage backlink
+	// (href="https://paulpan.net") must fail this gate.
+	for (const surface of ["study", "cooking", "etch", "writing", "apologetics", "travel"]) {
+		for (const domain of ["paulpan.net", "panpaul.com"]) {
+			const res = await request.get(`${ORIGIN}/`, {
+				headers: { host: `${surface}.${domain}` },
+			});
+			const html = await res.text();
+			expect(html, `${surface}.${domain}`).toContain(
+				`href="https://${domain}/sites"`,
+			);
+			expect(html, `${surface}.${domain}`).not.toContain(
+				`href="https://${domain}"`,
+			);
+		}
+	}
+	// Hub 404s on surface hosts.
+	for (const host of ["study.paulpan.net", "travel.panpaul.com"]) {
+		const res = await request.get(`${ORIGIN}/sites`, {
+			headers: { host },
+			maxRedirects: 0,
+		});
+		expect(res.status(), host).toBe(404);
+	}
 });
