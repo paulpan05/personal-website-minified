@@ -14,6 +14,7 @@ export const dynamic = 'force-dynamic'
 export async function generateMetadata(): Promise<Metadata> {
   return {
     title: `Create account · ${authAppName(await authSurface())}`,
+    alternates: { canonical: '/sign-up' },
     robots: { index: false, follow: false },
   }
 }
@@ -30,7 +31,7 @@ export default async function Page() {
       intro={
         <p>
           {cooking
-            ? 'Recipes are free to browse signed out. Recipe editing is owner-only; the same account also saves study progress on the Study hub.'
+            ? 'Recipes are free to browse signed out, and recipe editing is owner-only — an account does not enable editing. The same account also saves study progress on Study Hub.'
             : 'An account saves and syncs progress across devices. Content stays free to browse signed out.'}
         </p>
       }

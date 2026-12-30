@@ -5,6 +5,17 @@ import {
 	slugifyTitle,
 	validateRecipeInput,
 } from "../src/lib/cooking/recipes";
+import {
+	contentLang,
+	draftDecision,
+	newTimer,
+	pauseTimer,
+	parseTimer,
+	servingsInputError,
+	startTimer,
+	timerRemainingAt,
+} from "../src/lib/cooking/cooking-state";
+
 
 const ORIGIN = "http://127.0.0.1:3100";
 const COOKING_HOSTS = ["cooking.paulpan.net", "cooking.panpaul.com"] as const;
@@ -249,4 +260,130 @@ test("editor route explains itself signed out, no mobile overflow", async ({
 		() => document.documentElement.scrollWidth - window.innerWidth,
 	);
 	expect(overflow).toBeLessThanOrEqual(1);
+});
+
+test("audit gates: timer survives navigation, exit, and reload (deadline-derived)", () => {
+	const t0 = 1_700_000_000_000;
+	const started = startTimer(newTimer(3, 4), t0);
+	// Next then Prev 3s later: same state object, remaining derived
+	// from the deadline — never reset to 4:00 (the audit defect).
+	expect(timerRemainingAt(started, t0 + 3000)).toBe(237);
+	// Persist + restore (reload / exit + re-enter): identical.
+	const restored = parseTimer(JSON.parse(JSON.stringify(started)));
+	expect(restored).not.toBeNull();
+	expect(timerRemainingAt(restored!, t0 + 60_000)).toBe(180);
+	// Pause freezes remaining; resume continues from it.
+	const paused = pauseTimer(started, t0 + 30_000);
+	expect(timerRemainingAt(paused, t0 + 999_000)).toBe(210);
+	const resumed = startTimer(paused, t0 + 999_000);
+	expect(timerRemainingAt(resumed, t0 + 999_000 + 10_000)).toBe(200);
+	// Past the deadline reads done, not negative or reset.
+	expect(timerRemainingAt(started, t0 + 999_000)).toBe(0);
+	expect(parseTimer({ stepIndex: -1 })).toBeNull();
+	expect(parseTimer(null)).toBeNull();
+});
+
+test("audit gates: stale draft never silently wins; servings + lang derivation", () => {
+	expect(draftDecision(null, "2026-12-30T00:00:00Z")).toBe("none");
+	expect(
+		draftDecision({ baseUpdatedAt: "2026-12-30T00:00:00Z" }, "2026-12-30T00:00:00Z"),
+	).toBe("restore");
+	// Draft based on an older server copy = stale (explicit choice).
+	expect(
+		draftDecision({ baseUpdatedAt: "2026-12-29T00:00:00Z" }, "2026-12-30T00:00:00Z"),
+	).toBe("stale");
+	expect(draftDecision({ baseUpdatedAt: null }, "2026-12-30T00:00:00Z")).toBe("stale");
+	expect(draftDecision({ baseUpdatedAt: null }, null)).toBe("restore");
+
+	for (const bad of ["0", "-3", "1000", "", "2.5", "abc"]) {
+		expect(servingsInputError(bad), bad).not.toBeNull();
+	}
+	for (const good of ["1", "2", "100"]) {
+		expect(servingsInputError(good), good).toBeNull();
+	}
+
+	expect(contentLang("麻婆豆腐")).toBe("zh");
+	expect(contentLang("Mapo tofu")).toBeUndefined();
+	expect(contentLang("80–100 g 牛肉末")).toBe("zh");
+});
+
+test("audit gates: cooking metadata, robots, sitemap, manifest, privacy, 404", async ({
+	request,
+	page,
+}) => {
+	for (const host of COOKING_HOSTS) {
+		const headers = { host };
+		// Recipe canonical/og name the recipe, not the home page.
+		const recipe = await (
+			await request.get(`${ORIGIN}/recipes/mapo-tofu`, { headers })
+		).text();
+		expect(recipe, host).toContain(
+			`rel="canonical" href="https://${host}/recipes/mapo-tofu"`,
+		);
+		expect(recipe, host).toContain('property="og:url"');
+		expect(recipe, host).toContain(`/recipes/mapo-tofu"`);
+		// Auth/editor canonicals are self, never home.
+		for (const route of ["/sign-in", "/sign-up", "/recipes/new", "/recipes/mapo-tofu/edit"]) {
+			const html = await (
+				await request.get(`${ORIGIN}${route}`, { headers })
+			).text();
+			expect(html, `${host}${route}`).toContain(
+				`rel="canonical" href="https://${host}${route}"`,
+			);
+		}
+		// Robots: crawl allowed (so noindex is seen), no apex sitemap.
+		const robots = await (
+			await request.get(`${ORIGIN}/robots.txt`, { headers })
+		).text();
+		expect(robots, host).toContain("Allow: /");
+		expect(robots, host).not.toContain("Sitemap:");
+		// Sitemap on a cooking host lists nothing.
+		const sitemap = await (
+			await request.get(`${ORIGIN}/sitemap.xml`, { headers })
+		).text();
+		expect(sitemap, host).not.toContain("<loc>");
+		// Manifest names the surface.
+		const manifest = await (
+			await request.get(`${ORIGIN}/manifest.json`, { headers })
+		).json();
+		expect(manifest.name, host).toBe("Cooking");
+		// Privacy: noindex like the rest of cooking, accurate copy.
+		const privacy = await (
+			await request.get(`${ORIGIN}/privacy`, { headers })
+		).text();
+		expect(privacy, host).toContain('name="robots" content="noindex, nofollow"');
+		expect(privacy, host).toContain("local storage");
+		expect(privacy, host).not.toContain("browsing recipes stores nothing");
+		// Skip link present; 404 has main + surface title + way back.
+		const hub = await (await request.get(`${ORIGIN}/`, { headers })).text();
+		expect(hub, host).toContain("Skip to content");
+		expect(hub, host).toContain('id="main-content"');
+		const missing = await request.get(`${ORIGIN}/nope-not-a-page`, {
+			headers,
+			maxRedirects: 0,
+		});
+		expect(missing.status(), host).toBe(404);
+		const missingHtml = await missing.text();
+		expect(missingHtml, host).toContain("Page not found · Cooking");
+		// Rendered DOM carries the main landmark + way back (the
+		// not-found boundary streams in after the shell; browsers
+		// cannot override Host, so render-check on localhost and
+		// title/status-check per cooking host above).
+		await page.goto(`${ORIGIN}/nope-not-a-page`);
+		await expect(page.locator("main#main-content")).toBeVisible();
+		await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
+	}
+});
+
+test("audit gates: opening the editor signed out writes no draft", async ({
+	page,
+}) => {
+	for (const route of ["/recipes/new", "/recipes/mapo-tofu/edit"]) {
+		await page.goto(route);
+		await page.waitForTimeout(900);
+		const drafts = await page.evaluate(() =>
+			Object.keys(localStorage).filter((k) => k.startsWith("cooking-draft:")),
+		);
+		expect(drafts, route).toEqual([]);
+	}
 });

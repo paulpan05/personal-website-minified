@@ -11,6 +11,7 @@ export const dynamic = 'force-dynamic'
 export async function generateMetadata(): Promise<Metadata> {
   return {
     title: `Verify email · ${authAppName(await authSurface())}`,
+    alternates: { canonical: '/verify-email' },
     robots: { index: false, follow: false },
   }
 }

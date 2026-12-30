@@ -1,44 +1,76 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import {
   formatIngredientAmount,
   type Recipe,
 } from '@/lib/cooking/recipes'
+import {
+  contentLang,
+  newTimer,
+  parseTimer,
+  pauseTimer,
+  servingsInputError,
+  startTimer,
+  timerRemainingAt,
+  type StepTimerState,
+} from '@/lib/cooking/cooking-state'
 import { useRecipeSession } from './session'
 
 interface Progress {
   servings: number
   checkedIngredients: number[]
   checkedSteps: number[]
+  /** Cooking-mode position, restored after reload (audit Dec 30). */
+  cookingMode: boolean
+  stepIndex: number
+  /** Running/paused step timer; deadline-based so it survives
+   * step navigation, exiting cooking mode, and reload. */
+  timer: StepTimerState | null
 }
 
 function progressKey(slug: string): string {
   return `cooking-progress:${slug}`
 }
 
-function loadProgress(slug: string, baseServings: number): Progress {
+function loadProgress(recipe: Recipe): Progress {
   const fallback: Progress = {
-    servings: baseServings,
+    servings: recipe.servings,
     checkedIngredients: [],
     checkedSteps: [],
+    cookingMode: false,
+    stepIndex: 0,
+    timer: null,
   }
   try {
-    const raw = localStorage.getItem(progressKey(slug))
+    const raw = localStorage.getItem(progressKey(recipe.slug))
     if (!raw) return fallback
     const parsed = JSON.parse(raw) as Partial<Progress>
+    const stepIndex =
+      Number.isInteger(parsed.stepIndex) &&
+      (parsed.stepIndex as number) >= 0 &&
+      (parsed.stepIndex as number) < recipe.steps.length
+        ? (parsed.stepIndex as number)
+        : 0
+    const timer = parseTimer(parsed.timer)
     return {
       servings:
-        typeof parsed.servings === 'number' && parsed.servings >= 1
+        typeof parsed.servings === 'number' &&
+        parsed.servings >= 1 &&
+        parsed.servings <= 100
           ? parsed.servings
-          : baseServings,
+          : recipe.servings,
       checkedIngredients: Array.isArray(parsed.checkedIngredients)
         ? parsed.checkedIngredients.filter((n) => Number.isInteger(n))
         : [],
       checkedSteps: Array.isArray(parsed.checkedSteps)
         ? parsed.checkedSteps.filter((n) => Number.isInteger(n))
         : [],
+      cookingMode: parsed.cookingMode === true && recipe.steps.length > 0,
+      stepIndex,
+      timer:
+        timer && timer.stepIndex < recipe.steps.length ? timer : null,
     }
   } catch {
     return fallback
@@ -49,33 +81,40 @@ function loadProgress(slug: string, baseServings: number): Progress {
  * Recipe detail: servings scaler (numeric amounts scale,
  * non-numeric stay as written), ingredient/step check-off
  * (persisted per recipe in localStorage), and a one-step-at-a-time
- * cooking mode with optional per-step timer and Wake Lock.
+ * cooking mode with optional per-step timer and Wake Lock. The
+ * timer lives here, not in the step panel, so Next/Prev, exiting
+ * cooking mode, and reload never discard it.
  */
 export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
   const session = useRecipeSession()
   const [servings, setServings] = useState(recipe.servings)
   const [servingsText, setServingsText] = useState(String(recipe.servings))
+  const [servingsError, setServingsError] = useState<string | null>(null)
   const [checkedIngredients, setCheckedIngredients] = useState<Set<number>>(
     new Set(),
   )
   const [checkedSteps, setCheckedSteps] = useState<Set<number>>(new Set())
   const [cooking, setCooking] = useState(false)
   const [stepIndex, setStepIndex] = useState(0)
+  const [timer, setTimer] = useState<StepTimerState | null>(null)
   const hydrated = useRef(false)
 
-  // Restore check-offs/servings after mount (localStorage is
-  // client-only; SSR renders the base recipe).
+  // Restore check-offs/servings/cooking-mode/timer after mount
+  // (localStorage is client-only; SSR renders the base recipe).
   useEffect(() => {
     const id = requestAnimationFrame(() => {
-      const progress = loadProgress(recipe.slug, recipe.servings)
+      const progress = loadProgress(recipe)
       setServings(progress.servings)
       setServingsText(String(progress.servings))
       setCheckedIngredients(new Set(progress.checkedIngredients))
       setCheckedSteps(new Set(progress.checkedSteps))
+      setCooking(progress.cookingMode)
+      setStepIndex(progress.stepIndex)
+      setTimer(progress.timer)
       hydrated.current = true
     })
     return () => cancelAnimationFrame(id)
-  }, [recipe.slug, recipe.servings])
+  }, [recipe])
 
   useEffect(() => {
     if (!hydrated.current) return
@@ -84,12 +123,15 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
         servings,
         checkedIngredients: [...checkedIngredients],
         checkedSteps: [...checkedSteps],
+        cookingMode: cooking,
+        stepIndex,
+        timer,
       }
       localStorage.setItem(progressKey(recipe.slug), JSON.stringify(progress))
     } catch {
-      // Storage full/blocked: check-offs still work for the session.
+      // Storage full/blocked: state still works for the session.
     }
-  }, [recipe.slug, servings, checkedIngredients, checkedSteps])
+  }, [recipe.slug, servings, checkedIngredients, checkedSteps, cooking, stepIndex, timer])
 
   const scale = servings / recipe.servings
 
@@ -103,6 +145,7 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
   function changeServings(value: number) {
     setServings(value)
     setServingsText(String(value))
+    setServingsError(null)
   }
 
   function resetProgress() {
@@ -110,20 +153,30 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
     setCheckedIngredients(new Set())
     setCheckedSteps(new Set())
     setStepIndex(0)
+    setTimer(null)
   }
 
   return (
-    <main className="cooking-page">
+    <main className="cooking-page" id="main-content" tabIndex={-1}>
       <header className="cooking-header">
         <Link className="cooking-back" href="/">
           ← Recipes
         </Link>
-        <h1>{recipe.title}</h1>
-        {recipe.description ? <p>{recipe.description}</p> : null}
+        <h1 lang={contentLang(recipe.title)}>{recipe.title}</h1>
+        {recipe.description ? (
+          <p lang={contentLang(recipe.description)}>{recipe.description}</p>
+        ) : null}
         <p className="cooking-meta">
           Base {recipe.servings} servings · updated{' '}
           {recipe.updatedAt.slice(0, 10)}
-          {recipe.tags.length > 0 ? ` · ${recipe.tags.join(' · ')}` : ''}
+          {recipe.tags.length > 0 ? (
+            <>
+              {' · '}
+              <span lang={contentLang(recipe.tags.join(' '))}>
+                {recipe.tags.join(' · ')}
+              </span>
+            </>
+          ) : null}
         </p>
         <p className="cooking-header-actions">
           <button
@@ -134,7 +187,9 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
               setStepIndex((i) => Math.min(i, recipe.steps.length - 1))
             }}
           >
-            Start cooking mode
+            {cooking || stepIndex > 0 || timer
+              ? 'Resume cooking mode'
+              : 'Start cooking mode'}
           </button>
           {session?.isOwner ? (
             <Link
@@ -148,6 +203,9 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
             Reset checks
           </button>
         </p>
+        {timer && !cooking ? (
+          <TimerBanner timer={timer} onOpen={() => { setStepIndex(timer.stepIndex); setCooking(true) }} />
+        ) : null}
       </header>
 
       {cooking ? (
@@ -158,6 +216,8 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
           checkedSteps={checkedSteps}
           onToggleStep={(i) => setCheckedSteps((s) => toggle(s, i))}
           onExit={() => setCooking(false)}
+          timer={timer}
+          onTimerChange={setTimer}
         />
       ) : null}
 
@@ -180,14 +240,18 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
                 min={1}
                 max={100}
                 value={servingsText}
+                aria-invalid={servingsError !== null}
+                aria-describedby={servingsError ? 'servings-error' : undefined}
                 onChange={(e) => {
                   setServingsText(e.target.value)
-                  const value = Number(e.target.value)
-                  if (Number.isInteger(value) && value >= 1 && value <= 100) {
-                    setServings(value)
-                  }
+                  const error = servingsInputError(e.target.value)
+                  setServingsError(error)
+                  if (!error) setServings(Number(e.target.value))
                 }}
-                onBlur={() => setServingsText(String(servings))}
+                onBlur={() => {
+                  setServingsText(String(servings))
+                  setServingsError(null)
+                }}
               />
             </label>
             <button
@@ -200,10 +264,16 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
             </button>
           </div>
         </div>
+        {servingsError ? (
+          <p className="cooking-field-error" id="servings-error" role="alert">
+            {servingsError} Amounts still show {servings}{' '}
+            {servings === 1 ? 'serving' : 'servings'}.
+          </p>
+        ) : null}
         {servings !== recipe.servings ? (
           <p className="cooking-meta">
             Amounts scaled from the {recipe.servings}-serving base.
-            Amounts without a number stay as written.
+            Amounts without a number, and notes, stay as written.
           </p>
         ) : null}
         <ul className="cooking-checklist">
@@ -220,15 +290,24 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
                       setCheckedIngredients((s) => toggle(s, i))
                     }
                   />
-                  <span className="cooking-ingredient-name">
+                  <span
+                    className="cooking-ingredient-name"
+                    lang={contentLang(ingredient.name)}
+                  >
                     {ingredient.name}
                   </span>
                   {amount ? (
                     <span className="cooking-ingredient-amount">{amount}</span>
                   ) : null}
                   {ingredient.note ? (
-                    <span className="cooking-ingredient-note">
+                    <span
+                      className="cooking-ingredient-note"
+                      lang={contentLang(ingredient.note)}
+                    >
                       {ingredient.note}
+                      {scale !== 1 && /\d/.test(ingredient.note)
+                        ? ' (as written, not scaled)'
+                        : ''}
                     </span>
                   ) : null}
                 </label>
@@ -255,12 +334,15 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
                 </label>
                 <div>
                   <h3>
-                    {i + 1}. {step.title || `Step ${i + 1}`}
+                    {i + 1}.{' '}
+                    <span lang={contentLang(step.title)}>
+                      {step.title || `Step ${i + 1}`}
+                    </span>
                     {step.minutes !== null ? (
                       <span className="cooking-meta"> · {step.minutes} min</span>
                     ) : null}
                   </h3>
-                  <p>{step.body}</p>
+                  <p lang={contentLang(step.body)}>{step.body}</p>
                 </div>
               </li>
             )
@@ -273,12 +355,52 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
           <h2 id="tips-heading">Tips</h2>
           <ul className="cooking-tips">
             {recipe.tips.map((tip, i) => (
-              <li key={i}>{tip}</li>
+              <li key={i} lang={contentLang(tip)}>
+                {tip}
+              </li>
             ))}
           </ul>
         </section>
       ) : null}
     </main>
+  )
+}
+
+function formatClock(totalSeconds: number): string {
+  const mm = Math.floor(totalSeconds / 60)
+  const ss = String(totalSeconds % 60).padStart(2, '0')
+  return `${mm}:${ss}`
+}
+
+/** Live countdown text for a timer owned by the page. Ticks only
+ * while running; the deadline in state is the source of truth. */
+function useTimerRemaining(timer: StepTimerState | null): number {
+  const [now, setNow] = useState(() => Date.now())
+  useEffect(() => {
+    if (!timer?.running) return
+    const id = window.setInterval(() => setNow(Date.now()), 250)
+    return () => window.clearInterval(id)
+  }, [timer?.running, timer?.deadlineEpochMs])
+  return timer ? timerRemainingAt(timer, now) : 0
+}
+
+function TimerBanner({
+  timer,
+  onOpen,
+}: {
+  timer: StepTimerState
+  onOpen: () => void
+}) {
+  const remaining = useTimerRemaining(timer)
+  return (
+    <p className="cooking-callout" role="status">
+      Step {timer.stepIndex + 1} timer{' '}
+      {remaining === 0 ? 'is done' : `${formatClock(remaining)} left`}
+      {timer.running ? ' (running)' : ''}.{' '}
+      <button type="button" className="cooking-inline-button" onClick={onOpen}>
+        Open cooking mode
+      </button>
+    </p>
   )
 }
 
@@ -289,6 +411,8 @@ function CookingMode({
   checkedSteps,
   onToggleStep,
   onExit,
+  timer,
+  onTimerChange,
 }: {
   recipe: Recipe
   stepIndex: number
@@ -296,6 +420,8 @@ function CookingMode({
   checkedSteps: Set<number>
   onToggleStep: (index: number) => void
   onExit: () => void
+  timer: StepTimerState | null
+  onTimerChange: (timer: StepTimerState | null) => void
 }) {
   const step = recipe.steps[stepIndex]
   const total = recipe.steps.length
@@ -337,6 +463,10 @@ function CookingMode({
 
   if (!step) return null
   const checked = checkedSteps.has(stepIndex)
+  const stepTimer =
+    timer && timer.stepIndex === stepIndex ? timer : null
+  const otherTimer =
+    timer && timer.stepIndex !== stepIndex ? timer : null
 
   return (
     <section
@@ -358,11 +488,32 @@ function CookingMode({
         <span style={{ width: `${((stepIndex + 1) / total) * 100}%` }} />
       </div>
       <h2>
-        {stepIndex + 1}. {step.title || `Step ${stepIndex + 1}`}
+        {stepIndex + 1}.{' '}
+        <span lang={contentLang(step.title)}>
+          {step.title || `Step ${stepIndex + 1}`}
+        </span>
       </h2>
-      <p className="cooking-mode-body">{step.body}</p>
+      <p className="cooking-mode-body" lang={contentLang(step.body)}>
+        {step.body}
+      </p>
+      {otherTimer ? (
+        <TimerBanner
+          timer={otherTimer}
+          onOpen={() => onStepChange(otherTimer.stepIndex)}
+        />
+      ) : null}
       {step.minutes !== null && step.minutes > 0 ? (
-        <StepTimer key={stepIndex} minutes={step.minutes} />
+        <StepTimer
+          minutes={step.minutes}
+          timer={stepTimer}
+          onTimerChange={(t) =>
+            onTimerChange(
+              t ?? newTimer(stepIndex, step.minutes as number),
+            )
+          }
+          onClear={() => onTimerChange(null)}
+          stepIndex={stepIndex}
+        />
       ) : null}
       <div className="cooking-mode-actions">
         <button
@@ -406,72 +557,68 @@ function CookingMode({
   )
 }
 
-function StepTimer({ minutes }: { minutes: number }) {
-  const totalSeconds = Math.round(minutes * 60)
-  const [remaining, setRemaining] = useState(totalSeconds)
-  const [running, setRunning] = useState(false)
-  const deadlineRef = useRef<number | null>(null)
+function StepTimer({
+  minutes,
+  timer,
+  onTimerChange,
+  onClear,
+  stepIndex,
+}: {
+  minutes: number
+  timer: StepTimerState | null
+  onTimerChange: (timer: StepTimerState) => void
+  onClear: () => void
+  stepIndex: number
+}) {
+  const effective = timer ?? newTimer(stepIndex, minutes)
+  const remaining = useTimerRemaining(effective)
+  const done = remaining === 0 && timer !== null
+  const announced = useRef(false)
 
-  const stop = useCallback(() => {
-    setRunning(false)
-    deadlineRef.current = null
-  }, [])
-
+  // Completion signal once per run (vibrate + beep); state itself
+  // is deadline-derived, so a reload past the deadline shows done.
   useEffect(() => {
-    if (!running) return
-    deadlineRef.current = Date.now() + remaining * 1000
-    const tick = () => {
-      if (deadlineRef.current === null) return
-      const left = Math.max(
-        0,
-        Math.round((deadlineRef.current - Date.now()) / 1000),
-      )
-      setRemaining(left)
-      if (left <= 0) {
-        stop()
-        try {
-          navigator.vibrate?.(300)
-        } catch {
-          // No vibration support; the visual state still shows done.
-        }
-        try {
-          const Ctx =
-            window.AudioContext ??
-            (window as unknown as { webkitAudioContext?: typeof AudioContext })
-              .webkitAudioContext
-          if (Ctx) {
-            const ctx = new Ctx()
-            const osc = ctx.createOscillator()
-            const gain = ctx.createGain()
-            osc.frequency.value = 880
-            gain.gain.value = 0.08
-            osc.connect(gain).connect(ctx.destination)
-            osc.start()
-            osc.stop(ctx.currentTime + 0.6)
-            osc.onended = () => void ctx.close().catch(() => {})
-          }
-        } catch {
-          // Audio blocked; timer state is still visible.
-        }
-      }
+    if (!done || announced.current) return
+    announced.current = true
+    if (timer?.running) onTimerChange(pauseTimer(timer, Date.now()))
+    try {
+      navigator.vibrate?.(300)
+    } catch {
+      // No vibration support; the visual state still shows done.
     }
-    const id = window.setInterval(tick, 250)
-    return () => window.clearInterval(id)
-    // remaining is read once at start; deadline drives the rest.
+    try {
+      const Ctx =
+        window.AudioContext ??
+        (window as unknown as { webkitAudioContext?: typeof AudioContext })
+          .webkitAudioContext
+      if (Ctx) {
+        const ctx = new Ctx()
+        const osc = ctx.createOscillator()
+        const gain = ctx.createGain()
+        osc.frequency.value = 880
+        gain.gain.value = 0.08
+        osc.connect(gain).connect(ctx.destination)
+        osc.start()
+        osc.stop(ctx.currentTime + 0.6)
+        osc.onended = () => void ctx.close().catch(() => {})
+      }
+    } catch {
+      // Audio blocked; timer state is still visible.
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [running, stop])
-
-  const mm = Math.floor(remaining / 60)
-  const ss = String(remaining % 60).padStart(2, '0')
-  const done = remaining === 0
+  }, [done])
 
   return (
     <div className="cooking-timer" role="timer" aria-label="Step timer">
       <span className={done ? 'cooking-timer-clock done' : 'cooking-timer-clock'}>
-        {done ? 'Time!' : `${mm}:${ss}`}
+        {done ? 'Time!' : formatClock(remaining)}
       </span>
-      {running ? (
-        <button type="button" className="cooking-button" onClick={stop}>
+      {effective.running ? (
+        <button
+          type="button"
+          className="cooking-button"
+          onClick={() => onTimerChange(pauseTimer(effective, Date.now()))}
+        >
           Pause timer
         </button>
       ) : (
@@ -479,17 +626,23 @@ function StepTimer({ minutes }: { minutes: number }) {
           type="button"
           className="cooking-button"
           disabled={done}
-          onClick={() => setRunning(true)}
+          onClick={() => {
+            announced.current = false
+            onTimerChange(startTimer(effective, Date.now()))
+          }}
         >
-          {remaining === totalSeconds ? `Start ${minutes} min timer` : 'Resume timer'}
+          {remaining === effective.totalSeconds
+            ? `Start ${minutes} min timer`
+            : 'Resume timer'}
         </button>
       )}
       <button
         type="button"
         className="cooking-button"
+        disabled={timer === null}
         onClick={() => {
-          stop()
-          setRemaining(totalSeconds)
+          announced.current = false
+          onClear()
         }}
       >
         Reset timer
