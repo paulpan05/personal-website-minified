@@ -19,6 +19,7 @@ export async function generateMetadata({
   const surface = await authSurface(safeNextPath((await searchParams).next))
   return {
     title: `Sign in · ${authAppName(surface)}`,
+    alternates: { canonical: '/sign-in' },
     robots: { index: false, follow: false },
   }
 }

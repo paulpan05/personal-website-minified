@@ -1783,6 +1783,14 @@ button.study-google-button:disabled {
   cursor: pointer;
 }
 
+// Auth text links are phone targets too (Dec 30 audit: 21px).
+.study-auth-form a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.5rem;
+}
+
 .study-privacy {
   margin-top: $section-gap;
   display: flex;

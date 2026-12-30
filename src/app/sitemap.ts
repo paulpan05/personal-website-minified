@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import { mainSiteForHost } from '@/lib/study/hosts'
+import { isCookingHost, mainSiteForHost } from '@/lib/study/hosts'
 
 // Per-host sitemap: both apexes are production and mirror each
 // other, so each serves a sitemap naming its own domain
@@ -13,6 +13,9 @@ export const dynamic = 'force-dynamic'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const host = (await headers()).get('host') ?? ''
+  // Cooking hosts are noindex and list nothing — not the apex
+  // homepage under a cooking URL (Dec 30 audit).
+  if (isCookingHost(host)) return []
   const { domain } = mainSiteForHost(host)
   return [{ url: `https://${domain}` }]
 }

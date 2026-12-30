@@ -10,6 +10,7 @@ export const dynamic = 'force-dynamic'
 export async function generateMetadata(): Promise<Metadata> {
   return {
     title: `Reset password · ${authAppName(await authSurface())}`,
+    alternates: { canonical: '/reset-password' },
     robots: { index: false, follow: false },
   }
 }

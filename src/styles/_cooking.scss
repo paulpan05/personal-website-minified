@@ -263,21 +263,10 @@
   border: 1px solid $border;
   border-radius: $radius;
   background-color: $surface;
-  padding: $card-pad;
+  padding: 0;
 
   h2 {
     font-size: 1.375rem;
-
-    a {
-      color: $text;
-      text-decoration: none;
-    }
-
-    a:hover {
-      color: $accent;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
   }
 
   p {
@@ -730,4 +719,60 @@
 .cooking-slug-url {
   text-transform: none;
   letter-spacing: normal;
+}
+
+// Whole-card link (Dec 30 audit): the bordered card is the target.
+.cooking-card-link {
+  display: block;
+  min-height: 44px;
+  padding: $card-pad;
+  color: $text;
+  text-decoration: none;
+  border-radius: $radius;
+}
+
+.cooking-card-link:hover h2,
+.cooking-card-link:focus-visible h2 {
+  color: $accent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+// Skip link: hidden until keyboard focus (Dec 30 audit).
+.cooking-skip-link {
+  position: absolute;
+  left: $gutter;
+  top: -4rem;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  color: $text;
+  font-weight: 600;
+}
+
+.cooking-skip-link:focus-visible {
+  top: 0.5rem;
+}
+
+// Cooking chrome phone targets ≥44px (Dec 30 audit: footer links
+// 22-26px, header brand/apex 36px). Scoped to cooking chrome so
+// other surfaces' bars are untouched.
+.cooking-nav .site-wordmark,
+.cooking-footer .site-wordmark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.cooking-nav .site-links a,
+.cooking-footer .site-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.625rem;
 }
