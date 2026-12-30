@@ -96,7 +96,18 @@ export default function CookingHub({ initial }: { initial: ListResult }) {
           only).
         </p>
         <p className="cooking-header-actions">
-          <Link className="cooking-button cooking-button-primary" href="/recipes/new">
+          {/* Owner-only action: filled primary only once the owner
+              session is known; signed-out visitors get a secondary
+              button so search/recipes stay the prominent path
+              (Codex re-audit Dec 30). */}
+          <Link
+            className={
+              session?.isOwner
+                ? 'cooking-button cooking-button-primary'
+                : 'cooking-button'
+            }
+            href="/recipes/new"
+          >
             Add recipe
           </Link>
           {session && !session.isOwner ? (

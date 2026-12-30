@@ -41,7 +41,7 @@ export default async function Page({
       intro={
         <p>
           {cooking
-            ? 'Sign in to add and edit recipes. Browsing recipes needs no account.'
+            ? 'Recipe editing is owner-only: sign in with the owner account to add and edit recipes. Browsing recipes needs no account, and an account alone does not grant editing.'
             : surface === 'etch'
               ? 'Sign in to save and sync your Etch progress. Lessons themselves need no account.'
               : surface === 'apologetics'

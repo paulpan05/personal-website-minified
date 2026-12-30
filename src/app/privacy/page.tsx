@@ -54,6 +54,63 @@ export default async function Page() {
   // surfaces keep their existing "Study Hub" wording verbatim (the
   // account itself is shared and named Study Hub in the overview).
   const app = etch ? 'Etch' : 'Study Hub'
+  // Cooking hosts: recipe/local-storage sections first (the
+  // cooking-relevant content), Study Hub account detour after.
+  const recipeDataSection = (
+        <section id="recipe-data">
+          <h2>Recipe data</h2>
+          <p>
+            Recipes on Cooking are public and stored in the same
+            Cloudflare D1 database as account and study data. Only the
+            owner account can create, edit, or delete recipes.
+            Browsing recipes creates no account record, but viewing a
+            recipe writes your cooking progress (servings, ingredient
+            and step check-offs, cooking-mode position, and any step
+            timer) to your browser’s local storage on that device;
+            it is not sent to the server. Recipe-editor drafts are
+            likewise kept in your browser’s local storage — written
+            only when the signed-in owner actually edits — until
+            saved or discarded.
+          </p>
+        </section>
+  )
+  const localDataSection = (
+        <section id="browser-local">
+          <h2>Signed-out and browser-local data</h2>
+          <p>
+            {etch
+              ? 'Signed-out lesson progress, resume position, and quiz attempts are stored in your browser’s local storage.'
+              : 'Signed-out progress, drafts, viewing position, and preferences such as editor settings are stored in your browser’s local storage.'} This data stays on your device unless you sign in and
+            merge it into your account. Clearing your browser’s site data
+            deletes the browser-local copy.
+          </p>
+          {surface === 'study' && (
+            <p>
+              Local storage is separate for each domain. Signed-out
+              progress on one Study Hub domain stays there until you
+              sign in and choose to sync it across domains and devices.
+            </p>
+          )}
+          {etch && (
+            <p>
+              Browser storage is per host: signed-out Etch progress saved
+              on this Etch host does not carry over to the Etch host on
+              the other domain, or to Study Hub or Cooking. Signing in
+              and choosing to merge syncs progress across hosts and devices.
+            </p>
+          )}
+          <p>
+            {cooking ? 'Cooking' : app} uses cookies needed for
+            sign-in sessions and the Google sign-in flow. It does not
+            use advertising cookies; if Cloudflare’s Web Analytics
+            beacon is enabled, Cloudflare describes it as not using
+            analytics cookies.
+            Cloudflare’s security features may set their own cookies
+            or use browser storage to distinguish people from
+            automated abuse.
+          </p>
+        </section>
+  )
   return (
     <StudyGate
       title="Privacy Policy"
@@ -143,7 +200,22 @@ export default async function Page() {
           )}
           <p>
             {cooking ? 'Cooking' : app} does not run advertising and
-            does not sell personal data. Cloudflare, which hosts and
+{cooking ? (
+            <>
+does not sell personal data, and the site itself adds no
+            analytics or advertising scripts. Cloudflare, which hosts
+            and protects the site, may inject its own scripts at the
+            edge — for example a bot-check/challenge script, and, if
+            enabled for the zone, its Web Analytics beacon, which
+            Cloudflare describes as privacy-focused performance
+            measurement that does not use cookies or other
+            client-side storage for analytics — and may process
+            network signals as described under “Email and service
+            providers” below.
+            </>
+          ) : (
+            <>
+does not sell personal data. Cloudflare, which hosts and
             protects the site, injects its Web Analytics beacon into
             pages at the edge (see <a href="#analytics">Analytics</a>). Cloudflare describes it as
             privacy-focused performance measurement that does not use
@@ -153,6 +225,8 @@ export default async function Page() {
             signals as described under “Email and service providers”
             below. No other analytics or advertising scripts are
             added by the site itself.
+            </>
+          )}
           </p>
           {cooking ? (
             <p>
@@ -165,6 +239,8 @@ export default async function Page() {
             </p>
           ) : null}
         </section>
+        {cooking ? recipeDataSection : null}
+        {cooking ? localDataSection : null}
 
         <section id="account-data">
           <h2>Data stored for an account</h2>
@@ -247,64 +323,15 @@ export default async function Page() {
           )}
         </section>
 
-        {!etch && (
-        <section id="recipe-data">
-          <h2>Recipe data</h2>
-          <p>
-            Recipes on Cooking are public and stored in the same
-            Cloudflare D1 database as account and study data. Only the
-            owner account can create, edit, or delete recipes.
-            Browsing recipes creates no account record, but viewing a
-            recipe writes your cooking progress (servings, ingredient
-            and step check-offs, cooking-mode position, and any step
-            timer) to your browser’s local storage on that device;
-            it is not sent to the server. Recipe-editor drafts are
-            likewise kept in your browser’s local storage — written
-            only when the signed-in owner actually edits — until
-            saved or discarded.
-          </p>
-        </section>
-        )}
-
-        <section id="browser-local">
-          <h2>Signed-out and browser-local data</h2>
-          <p>
-            {etch
-              ? 'Signed-out lesson progress, resume position, and quiz attempts are stored in your browser’s local storage.'
-              : 'Signed-out progress, drafts, viewing position, and preferences such as editor settings are stored in your browser’s local storage.'} This data stays on your device unless you sign in and
-            merge it into your account. Clearing your browser’s site data
-            deletes the browser-local copy.
-          </p>
-          {surface === 'study' && (
-            <p>
-              Local storage is separate for each domain. Signed-out
-              progress on one Study Hub domain stays there until you
-              sign in and choose to sync it across domains and devices.
-            </p>
-          )}
-          {etch && (
-            <p>
-              Browser storage is per host: signed-out Etch progress saved
-              on this Etch host does not carry over to the Etch host on
-              the other domain, or to Study Hub or Cooking. Signing in
-              and choosing to merge syncs progress across hosts and devices.
-            </p>
-          )}
-          <p>
-            {cooking ? 'Cooking' : app} uses cookies needed for
-            sign-in sessions and the Google sign-in flow. It does not
-            use advertising cookies, and the Cloudflare Web Analytics
-            beacon described above does not use analytics cookies.
-            Cloudflare’s security features may set their own cookies
-            or use browser storage to distinguish people from
-            automated abuse.
-          </p>
-        </section>
+        {!cooking && !etch ? recipeDataSection : null}
+        {cooking ? null : localDataSection}
 
         <section id="analytics">
           <h2>Analytics</h2>
           <p>
-            Pages load the Cloudflare Web Analytics beacon (a script from{' '}
+            {cooking
+              ? 'Cloudflare may add its Web Analytics beacon to pages (a script from '
+              : 'Pages load the Cloudflare Web Analytics beacon (a script from '}{' '}
             <code>static.cloudflareinsights.com</code>, added by Cloudflare
             when it serves the page). It reports page views and load
             performance — such as the page visited, referring site,

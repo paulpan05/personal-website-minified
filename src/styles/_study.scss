@@ -110,7 +110,9 @@
 
 // Back-to-hub link above section titles: mono pill, matches controls.
 .study-back {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   margin-bottom: 0.875rem;
   padding: 0.3125rem 0.875rem;
   border: 1px solid $border;
@@ -1700,8 +1702,11 @@
   }
 }
 
-.study-auth-submit {
+button.study-auth-submit {
   align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: 0.625rem 1.5rem;
   border: 1px solid $border;
   border-radius: $pill;
@@ -1713,11 +1718,11 @@
   cursor: pointer;
 }
 
-.study-auth-submit:hover:not(:disabled) {
+button.study-auth-submit:hover:not(:disabled) {
   background-color: $surface2;
 }
 
-.study-auth-submit:disabled {
+button.study-auth-submit:disabled {
   opacity: 0.55;
   cursor: default;
 }
@@ -1732,7 +1737,7 @@ button.study-google-button {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
-  min-height: 2.5rem;
+  min-height: 44px;
   padding: 0.5625rem 1rem;
   border: 1px solid #747775;
   border-radius: 0.25rem;
@@ -1779,7 +1784,10 @@ button.study-google-button:disabled {
   }
 }
 
-.study-auth-inline {
+button.study-auth-inline {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: 0.125rem 0.75rem;
   border: 1px solid $border;
   border-radius: $pill;
@@ -1826,6 +1834,15 @@ button.study-google-button:disabled {
   code {
     font-family: $font-meta;
     font-size: 0.92em;
+  }
+
+  // Inline links (e.g. privacy contact email) are phone targets
+  // too (Codex re-audit Dec 30: 21px).
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-block: 0.5rem;
   }
 }
 
