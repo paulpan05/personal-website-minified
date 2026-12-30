@@ -11,9 +11,11 @@ import {
 	newTimer,
 	pauseTimer,
 	parseTimer,
+	resetChecks,
 	servingsInputError,
 	startTimer,
 	timerRemainingAt,
+	timerStartDecision,
 } from "../src/lib/cooking/cooking-state";
 
 
@@ -88,12 +90,13 @@ test("cooking subdomains serve the hub at the root", async ({ request }) => {
 		expect(html, host).toContain(`rel="canonical" href="https://${host}"`);
 		expect(html, host).toContain('name="robots" content="noindex, nofollow"');
 		expect(html, host).toContain("Add recipe");
-		// Parent link matches the host's own domain, header + footer.
+		// Parent-domain Sites Hub link matches the host's own
+		// domain, header + footer (chrome since PR #150/#151).
 		expect(
-			html.split(`href="https://${parent}"`).length - 1,
+			html.split(`href="https://${parent}/sites"`).length - 1,
 			host,
 		).toBeGreaterThanOrEqual(2);
-		expect(html, host).not.toContain(`href="https://${other}"`);
+		expect(html, host).not.toContain(`href="https://${other}`);
 		expect(html, host).not.toContain('aria-label="Study"');
 		// No DB binding under `next start`: graceful unavailable state,
 		// never a crash or a fake empty list presented as real.
@@ -386,4 +389,97 @@ test("audit gates: opening the editor signed out writes no draft", async ({
 		);
 		expect(drafts, route).toEqual([]);
 	}
+});
+
+test("reaudit gates: reset checks scope + timer replace choice", () => {
+	const t0 = 1_700_000_000_000;
+	const running = startTimer(newTimer(0, 1), t0);
+	const progress = {
+		servings: 3,
+		checkedIngredients: [0, 2],
+		checkedSteps: [0],
+		cookingMode: true,
+		stepIndex: 1,
+		timer: running,
+	};
+	// Reset checks: only check-offs clear; servings, mode, step,
+	// and the live timer survive (incl. through persistence).
+	const reset = resetChecks(progress);
+	expect(reset.checkedIngredients).toEqual([]);
+	expect(reset.checkedSteps).toEqual([]);
+	expect(reset.servings).toBe(3);
+	expect(reset.cookingMode).toBe(true);
+	expect(reset.stepIndex).toBe(1);
+	expect(reset.timer).toEqual(running);
+	const restored = JSON.parse(JSON.stringify(reset));
+	expect(restored.servings).toBe(3);
+	expect(restored.stepIndex).toBe(1);
+	expect(timerRemainingAt(parseTimer(restored.timer)!, t0 + 2000)).toBe(58);
+
+	// Starting another step's timer needs an explicit choice,
+	// running or paused; same-step and no-timer start directly.
+	expect(timerStartDecision(running, 3)).toBe("confirm-replace");
+	expect(timerStartDecision(pauseTimer(running, t0 + 5000), 3)).toBe(
+		"confirm-replace",
+	);
+	expect(timerStartDecision(running, 0)).toBe("start");
+	expect(timerStartDecision(null, 3)).toBe("start");
+});
+
+test("reaudit gates: Add demoted signed out, sign-in owner copy, privacy order, targets", async ({
+	request,
+	page,
+}) => {
+	for (const host of COOKING_HOSTS) {
+		const headers = { host };
+		// Sign-in qualifies owner-only above the form.
+		const signIn = await (
+			await request.get(`${ORIGIN}/sign-in`, { headers })
+		).text();
+		expect(signIn, host).toContain("Recipe editing is owner-only");
+		expect(signIn.indexOf("Recipe editing is owner-only"), host).toBeLessThan(
+			signIn.indexOf("<form"),
+		);
+		// Privacy: cooking sections before the Study Hub detour.
+		const privacy = await (
+			await request.get(`${ORIGIN}/privacy`, { headers })
+		).text();
+		expect(privacy.indexOf("Recipe data"), host).toBeGreaterThan(-1);
+		expect(privacy.indexOf("Recipe data"), host).toBeLessThan(
+			privacy.indexOf("Study data"),
+		);
+		expect(privacy.indexOf("Signed-out and browser-local data"), host).toBeLessThan(
+			privacy.indexOf("Data stored for an account"),
+		);
+		// Beacon wording claims neither presence nor absence.
+		expect(privacy, host).not.toContain(
+			"injects its Web Analytics beacon into",
+		);
+	}
+	// Signed out, Add recipe is not the filled primary (SSR class;
+	// primary only once the owner session is known client-side).
+	for (const host of COOKING_HOSTS) {
+		const hub = await (
+			await request.get(`${ORIGIN}/`, { headers: { host } })
+		).text();
+		expect(hub, host).toContain(
+			'class="cooking-button" href="/recipes/new"',
+		);
+		expect(hub, host).not.toContain(
+			'cooking-button-primary" href="/recipes/new"',
+		);
+	}
+	// Auth/privacy targets are >=44px at phone width.
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto("/sign-in");
+	for (const selector of [".study-back", ".study-auth-submit"]) {
+		const box = await page.locator(selector).first().boundingBox();
+		expect(box, selector).not.toBeNull();
+		expect(box!.height, selector).toBeGreaterThanOrEqual(44);
+	}
+	await page.goto("/privacy");
+	const email = page.locator('a[href^="mailto:"]').first();
+	const emailBox = await email.boundingBox();
+	expect(emailBox).not.toBeNull();
+	expect(emailBox!.height).toBeGreaterThanOrEqual(44);
 });

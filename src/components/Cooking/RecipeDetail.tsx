@@ -11,24 +11,19 @@ import {
   newTimer,
   parseTimer,
   pauseTimer,
+  resetChecks,
   servingsInputError,
   startTimer,
   timerRemainingAt,
+  timerStartDecision,
+  type CookingProgress,
   type StepTimerState,
 } from '@/lib/cooking/cooking-state'
 import { useRecipeSession } from './session'
 
-interface Progress {
-  servings: number
-  checkedIngredients: number[]
-  checkedSteps: number[]
-  /** Cooking-mode position, restored after reload (audit Dec 30). */
-  cookingMode: boolean
-  stepIndex: number
-  /** Running/paused step timer; deadline-based so it survives
-   * step navigation, exiting cooking mode, and reload. */
-  timer: StepTimerState | null
-}
+/** Cooking-mode position + deadline-based timer are restored
+ * after reload and survive step navigation / exiting the mode. */
+type Progress = CookingProgress
 
 function progressKey(slug: string): string {
   return `cooking-progress:${slug}`
@@ -148,12 +143,33 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
     setServingsError(null)
   }
 
+  // Reset checks clears check-offs ONLY (Codex re-audit Dec 30:
+  // it silently discarded servings, step position, and a live
+  // timer). Servings/mode/step/timer are unrelated work.
   function resetProgress() {
-    changeServings(recipe.servings)
-    setCheckedIngredients(new Set())
-    setCheckedSteps(new Set())
-    setStepIndex(0)
-    setTimer(null)
+    const next = resetChecks({
+      servings,
+      checkedIngredients: [...checkedIngredients],
+      checkedSteps: [...checkedSteps],
+      cookingMode: cooking,
+      stepIndex,
+      timer,
+    })
+    setCheckedIngredients(new Set(next.checkedIngredients))
+    setCheckedSteps(new Set(next.checkedSteps))
+  }
+
+  // Header action: open cooking mode if closed, and always bring
+  // the panel into view — while already open it was inert
+  // (Codex re-audit Dec 30).
+  function goToCookingMode() {
+    setCooking(true)
+    setStepIndex((i) => Math.min(i, recipe.steps.length - 1))
+    requestAnimationFrame(() => {
+      document
+        .getElementById('cooking-mode-panel')
+        ?.scrollIntoView({ block: 'start' })
+    })
   }
 
   return (
@@ -182,14 +198,13 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
           <button
             type="button"
             className="cooking-button cooking-button-primary"
-            onClick={() => {
-              setCooking(true)
-              setStepIndex((i) => Math.min(i, recipe.steps.length - 1))
-            }}
+            onClick={goToCookingMode}
           >
-            {cooking || stepIndex > 0 || timer
-              ? 'Resume cooking mode'
-              : 'Start cooking mode'}
+            {cooking
+              ? 'Go to cooking mode'
+              : stepIndex > 0 || timer
+                ? 'Resume cooking mode'
+                : 'Start cooking mode'}
           </button>
           {session?.isOwner ? (
             <Link
@@ -204,7 +219,18 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
           </button>
         </p>
         {timer && !cooking ? (
-          <TimerBanner timer={timer} onOpen={() => { setStepIndex(timer.stepIndex); setCooking(true) }} />
+          <TimerBanner
+            timer={timer}
+            onOpen={() => {
+              setStepIndex(timer.stepIndex)
+              setCooking(true)
+              requestAnimationFrame(() => {
+                document
+                  .getElementById('cooking-mode-panel')
+                  ?.scrollIntoView({ block: 'start' })
+              })
+            }}
+          />
         ) : null}
       </header>
 
@@ -471,6 +497,7 @@ function CookingMode({
   return (
     <section
       ref={panelRef}
+      id="cooking-mode-panel"
       className="cooking-mode"
       aria-label={`Cooking mode, step ${stepIndex + 1} of ${total}`}
     >
@@ -506,6 +533,7 @@ function CookingMode({
         <StepTimer
           minutes={step.minutes}
           timer={stepTimer}
+          conflictTimer={otherTimer}
           onTimerChange={(t) =>
             onTimerChange(
               t ?? newTimer(stepIndex, step.minutes as number),
@@ -560,20 +588,32 @@ function CookingMode({
 function StepTimer({
   minutes,
   timer,
+  conflictTimer,
   onTimerChange,
   onClear,
   stepIndex,
 }: {
   minutes: number
   timer: StepTimerState | null
+  /** Another step's running/paused timer: starting this one must
+   * be an explicit replace/keep choice, never silent loss. */
+  conflictTimer: StepTimerState | null
   onTimerChange: (timer: StepTimerState) => void
   onClear: () => void
   stepIndex: number
 }) {
   const effective = timer ?? newTimer(stepIndex, minutes)
   const remaining = useTimerRemaining(effective)
+  const conflictRemaining = useTimerRemaining(conflictTimer)
   const done = remaining === 0 && timer !== null
   const announced = useRef(false)
+  const [confirmingReplace, setConfirmingReplace] = useState(false)
+
+  function startThisTimer() {
+    announced.current = false
+    setConfirmingReplace(false)
+    onTimerChange(startTimer(effective, Date.now()))
+  }
 
   // Completion signal once per run (vibrate + beep); state itself
   // is deadline-derived, so a reload past the deadline shows done.
@@ -627,8 +667,14 @@ function StepTimer({
           className="cooking-button"
           disabled={done}
           onClick={() => {
-            announced.current = false
-            onTimerChange(startTimer(effective, Date.now()))
+            if (
+              timerStartDecision(conflictTimer, stepIndex) ===
+              'confirm-replace'
+            ) {
+              setConfirmingReplace(true)
+            } else {
+              startThisTimer()
+            }
           }}
         >
           {remaining === effective.totalSeconds
@@ -636,6 +682,28 @@ function StepTimer({
             : 'Resume timer'}
         </button>
       )}
+      {confirmingReplace && conflictTimer ? (
+        <p className="cooking-callout" role="alert">
+          Step {conflictTimer.stepIndex + 1} timer is{' '}
+          {conflictTimer.running ? 'running' : 'paused'} (
+          {formatClock(conflictRemaining)} left). Starting this timer
+          replaces it.{' '}
+          <button
+            type="button"
+            className="cooking-inline-button"
+            onClick={startThisTimer}
+          >
+            Replace step {conflictTimer.stepIndex + 1} timer
+          </button>{' '}
+          <button
+            type="button"
+            className="cooking-inline-button"
+            onClick={() => setConfirmingReplace(false)}
+          >
+            Keep step {conflictTimer.stepIndex + 1} timer
+          </button>
+        </p>
+      ) : null}
       <button
         type="button"
         className="cooking-button"

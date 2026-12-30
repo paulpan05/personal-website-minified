@@ -138,3 +138,38 @@ export function containsCjk(text: string): boolean {
 export function contentLang(text: string): 'zh' | undefined {
   return containsCjk(text) ? 'zh' : undefined
 }
+
+/** Persisted per-recipe progress shape (localStorage). */
+export interface CookingProgress {
+  servings: number
+  checkedIngredients: number[]
+  checkedSteps: number[]
+  cookingMode: boolean
+  stepIndex: number
+  timer: StepTimerState | null
+}
+
+/**
+ * "Reset checks" scope (Codex re-audit Dec 30): only check-offs
+ * clear. Servings, cooking-mode position, and a running/paused
+ * timer are unrelated work and must survive the reset.
+ */
+export function resetChecks(progress: CookingProgress): CookingProgress {
+  return { ...progress, checkedIngredients: [], checkedSteps: [] }
+}
+
+/**
+ * Starting a timer while another step's timer exists (running or
+ * paused) must be an explicit choice, never a silent replacement
+ * (Codex re-audit Dec 30). Same-step start/resume is direct.
+ */
+export type TimerStartDecision = 'start' | 'confirm-replace'
+
+export function timerStartDecision(
+  existing: StepTimerState | null,
+  stepIndex: number,
+): TimerStartDecision {
+  return existing && existing.stepIndex !== stepIndex
+    ? 'confirm-replace'
+    : 'start'
+}

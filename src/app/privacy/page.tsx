@@ -5,7 +5,6 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import { apologeticsHomeHref, etchHomeHref, isWritingHost } from '@/lib/study/hosts'
 import { WritingPrivacy } from '@/components/Writing/WritingApp'
 import { writingPrivacyMetadata } from '@/lib/writing/metadata'
-import { NAV_ENTRIES } from '@/lib/study/sections'
 import { headers } from 'next/headers'
 
 export const dynamic = 'force-dynamic'
@@ -17,10 +16,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const app = authAppName(surface)
   const description =
     surface === 'etch'
-      ? 'How Etch handles account, lesson-progress, browser-local, and analytics data.'
+      ? 'How Etch handles account, lesson-progress, and browser-local data.'
       : surface === 'cooking'
-        ? 'How Cooking handles account, recipe, browser-local, and analytics data.'
-        : `How ${app} handles account, progress, browser-local, and analytics data.`
+        ? 'How Cooking handles account, recipe, and browser-local data.'
+        : `How ${app} handles account, progress, and browser-local data.`
   return {
     title: `Privacy Policy · ${app}`,
     description,
@@ -54,6 +53,57 @@ export default async function Page() {
   // surfaces keep their existing "Study Hub" wording verbatim (the
   // account itself is shared and named Study Hub in the overview).
   const app = etch ? 'Etch' : 'Study Hub'
+  // Cooking hosts: recipe/local-storage sections first (the
+  // cooking-relevant content), Study Hub account detour after.
+  const recipeDataSection = (
+
+        <section>
+          <h2>Recipe data</h2>
+          <p>
+            Recipes on Cooking are public and stored in the same
+            Cloudflare D1 database as account and study data. Only the
+            owner account can create, edit, or delete recipes.
+            Browsing recipes creates no account record, but viewing a
+            recipe writes your cooking progress (servings, ingredient
+            and step check-offs, cooking-mode position, and any step
+            timer) to your browser’s local storage on that device;
+            it is not sent to the server. Recipe-editor drafts are
+            likewise kept in your browser’s local storage — written
+            only when the signed-in owner actually edits — until
+            saved or discarded.
+          </p>
+        </section>
+  )
+  const localDataSection = (
+        <section>
+          <h2>Signed-out and browser-local data</h2>
+          <p>
+            {etch
+              ? 'Signed-out lesson progress, resume position, and quiz attempts are stored in your browser’s local storage.'
+              : 'Signed-out progress, drafts, viewing position, and preferences such as editor settings are stored in your browser’s local storage.'} This data stays on your device unless you sign in and
+            merge it into your account. Clearing your browser’s site data
+            deletes the browser-local copy.
+          </p>
+          {etch && (
+            <p>
+              Browser storage is per host: signed-out Etch progress saved
+              on this Etch host does not carry over to the Etch host on
+              the other domain, or to Study Hub or Cooking. Signing in
+              is what syncs progress across hosts and devices.
+            </p>
+          )}
+          <p>
+            {cooking ? 'Cooking' : app} uses cookies needed for
+            sign-in sessions and the Google sign-in flow. It does not
+            use advertising cookies; if Cloudflare’s Web Analytics
+            beacon is enabled, Cloudflare describes it as not using
+            analytics cookies.
+            Cloudflare’s security features may set their own cookies
+            or use browser storage to distinguish people from
+            automated abuse.
+          </p>
+        </section>
+  )
   return (
     <StudyGate
       title="Privacy Policy"
@@ -76,30 +126,8 @@ export default async function Page() {
       }
       mergePrompt={!cooking}
     >
-      <>
-      <nav aria-label="Privacy policy sections">
-        <ul className="study-privacy-jump">
-          {[
-            ['overview', 'Overview'],
-            ['account-data', 'Account data'],
-            ['google-sign-in', 'Google sign-in'],
-            ['study-data', etch ? 'Lesson progress data' : 'Study data'],
-            ...(etch ? [] : [['recipe-data', 'Recipe data']]),
-            ['browser-local', 'Browser-local data'],
-            ['analytics', 'Analytics'],
-            ['providers', 'Service providers'],
-            ['retention', 'Retention and deletion'],
-            ['security', 'Security'],
-            ['changes', 'Changes'],
-          ].map(([id, label]) => (
-            <li key={id}>
-              <a href={`#${id}`}>{label}</a>
-            </li>
-          ))}
-        </ul>
-      </nav>
       <div className="study-privacy">
-        <section id="overview">
+        <section>
           <h2>Overview</h2>
           {cooking ? (
             <p>
@@ -124,35 +152,25 @@ export default async function Page() {
               and practice answers and rubric attempts.
             </p>
           ) : (
-            <>
             <p>
-              Study Hub is a study site with{' '}
-              {NAV_ENTRIES.length} sections:{' '}
-              {NAV_ENTRIES.map((entry) => entry.label).join(', ')}. You
-              can browse and study without an account. An account is only
-              needed to save and sync progress across devices.
+              Study Hub is a study site for system design, data structures
+              and algorithms, and programming-language libraries. You can
+              browse and study without an account. An account is only needed
+              to save and sync progress across devices.
             </p>
-            <p>
-              The same account also works on three sibling sites run by
-              the same owner: Cooking (recipes), Etch (visual
-              microlearning lessons), and Apologetics (apologetics
-              training). This policy covers all four; sections below say
-              which site they apply to.
-            </p>
-            </>
           )}
           <p>
             {cooking ? 'Cooking' : app} does not run advertising and
-            does not sell personal data. Cloudflare, which hosts and
-            protects the site, injects its Web Analytics beacon into
-            pages at the edge (see <a href="#analytics">Analytics</a>). Cloudflare describes it as
-            privacy-focused performance measurement that does not use
-            cookies or other client-side storage for analytics.
-            Cloudflare may also inject its own security scripts (for
-            example a bot-check/challenge script) and process network
-            signals as described under “Email and service providers”
-            below. No other analytics or advertising scripts are
-            added by the site itself.
+            does not sell personal data, and the site itself adds no
+            analytics or advertising scripts. Cloudflare, which hosts
+            and protects the site, may inject its own scripts at the
+            edge — for example a bot-check/challenge script, and, if
+            enabled for the zone, its Web Analytics beacon, which
+            Cloudflare describes as privacy-focused performance
+            measurement that does not use cookies or other
+            client-side storage for analytics — and may process
+            network signals as described under “Email and service
+            providers” below.
           </p>
           {cooking ? (
             <p>
@@ -165,8 +183,10 @@ export default async function Page() {
             </p>
           ) : null}
         </section>
+        {cooking ? recipeDataSection : null}
+        {cooking ? localDataSection : null}
 
-        <section id="account-data">
+        <section>
           <h2>Data stored for an account</h2>
           <p>If you create an account, {app} stores:</p>
           <ul>
@@ -193,10 +213,10 @@ export default async function Page() {
           </ul>
         </section>
 
-        <section id="google-sign-in">
+        <section>
           <h2>Google sign-in</h2>
           <p>
-            If you choose “Sign in with Google,” Google authenticates you
+            If you choose “Continue with Google,” Google authenticates you
             and provides {app} with basic profile information under
             the OpenID Connect <code>openid</code>, <code>email</code>, and{' '}
             <code>profile</code> scopes: typically your name, email
@@ -212,7 +232,7 @@ export default async function Page() {
           </p>
         </section>
 
-        <section id="study-data">
+        <section>
           <h2>{etch ? 'Lesson progress data' : 'Study data'}</h2>
           {etch ? (
             <p>
@@ -247,77 +267,10 @@ export default async function Page() {
           )}
         </section>
 
-        {!etch && (
-        <section id="recipe-data">
-          <h2>Recipe data</h2>
-          <p>
-            Recipes on Cooking are public and stored in the same
-            Cloudflare D1 database as account and study data. Only the
-            owner account can create, edit, or delete recipes.
-            Browsing recipes creates no account record, but viewing a
-            recipe writes your cooking progress (servings, ingredient
-            and step check-offs, cooking-mode position, and any step
-            timer) to your browser’s local storage on that device;
-            it is not sent to the server. Recipe-editor drafts are
-            likewise kept in your browser’s local storage — written
-            only when the signed-in owner actually edits — until
-            saved or discarded.
-          </p>
-        </section>
-        )}
+        {!cooking && !etch ? recipeDataSection : null}
+        {cooking ? null : localDataSection}
 
-        <section id="browser-local">
-          <h2>Signed-out and browser-local data</h2>
-          <p>
-            {etch
-              ? 'Signed-out lesson progress, resume position, and quiz attempts are stored in your browser’s local storage.'
-              : 'Signed-out progress, drafts, viewing position, and preferences such as editor settings are stored in your browser’s local storage.'} This data stays on your device unless you sign in and
-            merge it into your account. Clearing your browser’s site data
-            deletes the browser-local copy.
-          </p>
-          {surface === 'study' && (
-            <p>
-              Local storage is separate for each domain. Signed-out
-              progress on one Study Hub domain stays there until you
-              sign in and choose to sync it across domains and devices.
-            </p>
-          )}
-          {etch && (
-            <p>
-              Browser storage is per host: signed-out Etch progress saved
-              on this Etch host does not carry over to the Etch host on
-              the other domain, or to Study Hub or Cooking. Signing in
-              and choosing to merge syncs progress across hosts and devices.
-            </p>
-          )}
-          <p>
-            {cooking ? 'Cooking' : app} uses cookies needed for
-            sign-in sessions and the Google sign-in flow. It does not
-            use advertising cookies, and the Cloudflare Web Analytics
-            beacon described above does not use analytics cookies.
-            Cloudflare’s security features may set their own cookies
-            or use browser storage to distinguish people from
-            automated abuse.
-          </p>
-        </section>
-
-        <section id="analytics">
-          <h2>Analytics</h2>
-          <p>
-            Pages load the Cloudflare Web Analytics beacon (a script from{' '}
-            <code>static.cloudflareinsights.com</code>, added by Cloudflare
-            when it serves the page). It reports page views and load
-            performance — such as the page visited, referring site,
-            browser and device type, country, and timing measurements —
-            to Cloudflare so the owner can see which pages are used and
-            how fast they load. Cloudflare states that Web Analytics uses
-            no cookies or browser storage and does not fingerprint
-            visitors or track them across sites. The beacon is not used
-            for advertising, and analytics data is not sold.
-          </p>
-        </section>
-
-        <section id="providers">
+        <section>
           <h2>Email and service providers</h2>
           <p>
             {app} is hosted on Cloudflare. Account and progress data are
@@ -340,7 +293,7 @@ export default async function Page() {
           </p>
         </section>
 
-        <section id="retention">
+        <section>
           <h2>Retention and deletion</h2>
           <p>
             Account and synced progress data are retained while your account
@@ -362,7 +315,7 @@ export default async function Page() {
           </p>
         </section>
 
-        <section id="security">
+        <section>
           <h2>Security</h2>
           <p>
             {app} is served over HTTPS. Passwords are hashed, account
@@ -372,7 +325,7 @@ export default async function Page() {
           </p>
         </section>
 
-        <section id="changes">
+        <section>
           <h2>Changes</h2>
           <p>
             If this policy changes, the updated version will be posted on
@@ -380,7 +333,6 @@ export default async function Page() {
           </p>
         </section>
       </div>
-      </>
     </StudyGate>
   )
 }

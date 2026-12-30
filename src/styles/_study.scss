@@ -110,7 +110,9 @@
 
 // Back-to-hub link above section titles: mono pill, matches controls.
 .study-back {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   margin-bottom: 0.875rem;
   padding: 0.3125rem 0.875rem;
   border: 1px solid $border;
@@ -950,13 +952,6 @@
     }
   }
 
-  .study-lib-verification {
-    border: 1px solid $amber;
-    background-color: $amber-bg;
-    border-radius: $radius-sm;
-    padding: 0.625rem $card-pad;
-  }
-
   .study-lib-code {
     font-family: $font-meta;
     font-size: 0.85rem;
@@ -1700,8 +1695,11 @@
   }
 }
 
-.study-auth-submit {
+button.study-auth-submit {
   align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: 0.625rem 1.5rem;
   border: 1px solid $border;
   border-radius: $pill;
@@ -1713,11 +1711,11 @@
   cursor: pointer;
 }
 
-.study-auth-submit:hover:not(:disabled) {
+button.study-auth-submit:hover:not(:disabled) {
   background-color: $surface2;
 }
 
-.study-auth-submit:disabled {
+button.study-auth-submit:disabled {
   opacity: 0.55;
   cursor: default;
 }
@@ -1732,7 +1730,7 @@ button.study-google-button {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
-  min-height: 2.5rem;
+  min-height: 44px;
   padding: 0.5625rem 1rem;
   border: 1px solid #747775;
   border-radius: 0.25rem;
@@ -1779,7 +1777,10 @@ button.study-google-button:disabled {
   }
 }
 
-.study-auth-inline {
+button.study-auth-inline {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: 0.125rem 0.75rem;
   border: 1px solid $border;
   border-radius: $pill;
@@ -1827,157 +1828,13 @@ button.study-google-button:disabled {
     font-family: $font-meta;
     font-size: 0.92em;
   }
-}
 
-// ---- Audit Batch A: phone first screen, overflow, feedback ----
-// Auth notices render outside .study-study; give them the callout
-// treatment so merge/reset feedback is visible (F-18).
-.study-auth-form .study-callout,
-.study-gate > .study-callout {
-  background-color: $teal-bg;
-  color: $teal;
-  border-radius: $radius;
-  padding: 0.875rem $card-pad;
-  font-weight: 600;
-  margin: 1rem 0;
-}
-
-.study-study {
-  // Opened-unit heading clears the sticky nav when scrolled to
-  // programmatically (F-05/F-06).
-  .study-unit-detail h3[id^='study-unit-heading-'] {
-    scroll-margin-top: 5.5rem;
-  }
-
-  // Unbreakable citations/labels/tokens wrap instead of widening
-  // the page on phone (F-29).
-  .study-citation,
-  .study-unit-meta,
-  fieldset,
-  legend,
-  label {
-    overflow-wrap: anywhere;
-  }
-
-  fieldset {
-    min-width: 0;
-  }
-
-  // Scope/filter selects shrink with their row; a long unit title
-  // must not push the page wider than the viewport (F-28).
-  .study-search {
-    label {
-      min-width: 0;
-    }
-
-    input,
-    select {
-      min-width: 0;
-      flex: 1 1 min(16rem, 100%);
-      max-width: 100%;
-    }
-  }
-
-  .study-plan select,
-  .study-plan input {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .study-plan-confirm {
-    flex-basis: 100%;
-    border: 1px dashed $border;
-    border-radius: $radius-sm;
-    padding: 0.75rem 1rem;
-  }
-
-  // Table scroll hint only where scrolling can still occur.
-  .study-table-hint {
-    display: none;
-    font-family: $font-meta;
-    font-size: 0.75rem;
-    color: $dim;
-  }
-
-  @media (max-width: 640px) {
-    // First screen = tabs + start action, setup below (F-27):
-    // compact header/callout, plan bar moves under the tab panel.
-    &.study-section-root {
-      display: flex;
-      flex-direction: column;
-
-      > .study-tabs {
-        order: 1;
-        margin-bottom: 0.75rem;
-      }
-
-      > .study-tab-panel {
-        order: 2;
-      }
-
-      > .study-plan {
-        order: 3;
-        margin-top: 1rem;
-      }
-
-      > .study-reset {
-        order: 4;
-      }
-
-      > .study-footer {
-        order: 5;
-      }
-
-      > .study-callout {
-        order: 0;
-        margin: 0 0 0.75rem;
-        padding: 0.625rem 0.875rem;
-      }
-    }
-
-    .study-search select,
-    .study-search input {
-      flex-basis: 100%;
-      width: 100%;
-    }
-
-    // Reference tables fit the phone width: narrower columns and
-    // wrapping badges instead of a 640px pan (F-29).
-    .study-lib-table {
-      min-width: 0;
-      font-size: 0.8125rem;
-
-      th,
-      td {
-        padding: 0.375rem 0.5rem;
-      }
-    }
-
-    .study-lib-guarantee {
-      white-space: normal;
-    }
-
-    .study-table-hint {
-      display: block;
-    }
-  }
-}
-
-@media (max-width: 640px) {
-  .study-header {
-    padding: 1rem;
-
-    h1 {
-      font-size: 1.625rem;
-    }
-
-    p {
-      margin-top: 0.375rem;
-      font-size: 0.9375rem;
-    }
-  }
-
-  .study-study {
-    margin-top: 1rem;
+  // Inline links (e.g. privacy contact email) are phone targets
+  // too (Codex re-audit Dec 30: 21px).
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-block: 0.5rem;
   }
 }
