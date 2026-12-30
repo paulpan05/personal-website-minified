@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 import dynamic from 'next/dynamic'
 import StudySection from '@/components/Study/StudySection'
 import {
@@ -35,7 +36,7 @@ export default function DsaSection() {
       quiz={DSA_QUIZ}
       learnIntro={
         <p>
-          Assigned reading from vetted materials only: CLRS and Sedgewick
+          Assigned reading from named materials only: CLRS and Sedgewick
           &amp; Wayne by chapter/section, MIT 6.006/6.046 course materials,
           and canonical papers. Textbook text is assigned, not reproduced.{' '}
           Standard-library depth lives in the{' '}
@@ -92,7 +93,7 @@ export default function DsaSection() {
           })),
         ]).filter(([, links]) => (links as unknown[]).length > 0),
       )}
-      footerNote="Exercises are original problems; statements, hidden tests, and reference solutions were authored for this site and trace to the cited vetted sources. No interview-site problem statements are reproduced."
+      footerNote="Exercises are original problems; statements, hidden tests, and reference solutions were authored for this site and trace to the cited sources. No interview-site problem statements are reproduced."
     />
   )
 }
@@ -113,6 +114,13 @@ function Reference() {
   return (
     <section className="study-section study-reference">
       <h2>Reference</h2>
+      <ReferenceCoverage
+        units={DSA_UNITS}
+        appendix="growth-rate strip and the judge contract"
+        covered={{
+          'complexity-amortized': 'growth-rate order strip',
+        }}
+      />
       <h3>Growth-rate order (asymptotic)</h3>
       <p className="study-code-block">
         1 &lt; log n &lt; √n &lt; n &lt; n log n &lt; n² &lt; n³ &lt; 2ⁿ &lt; n!

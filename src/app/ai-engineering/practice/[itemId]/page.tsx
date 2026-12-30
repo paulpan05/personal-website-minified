@@ -29,8 +29,9 @@ export async function generateMetadata({
     description:
       item?.kind === 'prompt'
         ? 'AI engineering design/diagnosis prompt, self-judged against a rubric.'
-        : 'Judged AI engineering CPU-surrogate exercise.',
+        : 'AI engineering exercise, judged automatically; simulates the arithmetic on a CPU (no GPU/TPU in the judge).',
     robots: { index: false, follow: false },
+    alternates: { canonical: './' },
   }
 }
 
@@ -46,13 +47,14 @@ export default async function AiProblemPage({
   const unit = UNITS.find((u) => u.id === item.unitId)
   return (
     <StudyGate
-      backHref="/"
-      title="AI Engineering Study"
+      backHref="/ai-engineering"
+      backLabel="AI Engineering"
+      title={item.title}
       intro={
         <p>
           {item.kind === 'prompt'
-            ? 'Rubric-judged practice prompt. Answers autosave as a draft while you write.'
-            : 'Judged CPU-surrogate exercise. Drafts autosave per language; hidden tests run server-side in the judge container.'}
+            ? 'AI Engineering practice prompt, judged by you against a scoring rubric. Answers autosave as a draft while you write.'
+            : 'AI Engineering exercise, judged automatically; it simulates the arithmetic on a CPU (the judge has no GPU). Drafts autosave per language; hidden tests run server-side.'}
           {unit ? ` · ${unit.title}` : ''}
         </p>
       }

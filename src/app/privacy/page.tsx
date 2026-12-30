@@ -5,6 +5,7 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import { apologeticsHomeHref, etchHomeHref, isWritingHost } from '@/lib/study/hosts'
 import { WritingPrivacy } from '@/components/Writing/WritingApp'
 import { writingPrivacyMetadata } from '@/lib/writing/metadata'
+import { NAV_ENTRIES } from '@/lib/study/sections'
 import { headers } from 'next/headers'
 
 export const dynamic = 'force-dynamic'
@@ -16,10 +17,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const app = authAppName(surface)
   const description =
     surface === 'etch'
-      ? 'How Etch handles account, lesson-progress, and browser-local data.'
+      ? 'How Etch handles account, lesson-progress, browser-local, and analytics data.'
       : surface === 'cooking'
-        ? 'How Cooking handles account, recipe, and browser-local data.'
-        : `How ${app} handles account, progress, and browser-local data.`
+        ? 'How Cooking handles account, recipe, browser-local, and analytics data.'
+        : `How ${app} handles account, progress, browser-local, and analytics data.`
   return {
     title: `Privacy Policy · ${app}`,
     description,
@@ -75,8 +76,30 @@ export default async function Page() {
       }
       mergePrompt={!cooking}
     >
+      <>
+      <nav aria-label="Privacy policy sections">
+        <ul className="study-privacy-jump">
+          {[
+            ['overview', 'Overview'],
+            ['account-data', 'Account data'],
+            ['google-sign-in', 'Google sign-in'],
+            ['study-data', etch ? 'Lesson progress data' : 'Study data'],
+            ...(etch ? [] : [['recipe-data', 'Recipe data']]),
+            ['browser-local', 'Browser-local data'],
+            ['analytics', 'Analytics'],
+            ['providers', 'Service providers'],
+            ['retention', 'Retention and deletion'],
+            ['security', 'Security'],
+            ['changes', 'Changes'],
+          ].map(([id, label]) => (
+            <li key={id}>
+              <a href={`#${id}`}>{label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
       <div className="study-privacy">
-        <section>
+        <section id="overview">
           <h2>Overview</h2>
           {cooking ? (
             <p>
@@ -101,18 +124,28 @@ export default async function Page() {
               and practice answers and rubric attempts.
             </p>
           ) : (
+            <>
             <p>
-              Study Hub is a study site for system design, data structures
-              and algorithms, and programming-language libraries. You can
-              browse and study without an account. An account is only needed
-              to save and sync progress across devices.
+              Study Hub is a study site with{' '}
+              {NAV_ENTRIES.length} sections:{' '}
+              {NAV_ENTRIES.map((entry) => entry.label).join(', ')}. You
+              can browse and study without an account. An account is only
+              needed to save and sync progress across devices.
             </p>
+            <p>
+              The same account also works on three sibling sites run by
+              the same owner: Cooking (recipes), Etch (visual
+              microlearning lessons), and Apologetics (apologetics
+              training). This policy covers all four; sections below say
+              which site they apply to.
+            </p>
+            </>
           )}
           <p>
             {cooking ? 'Cooking' : app} does not run advertising and
             does not sell personal data. Cloudflare, which hosts and
             protects the site, injects its Web Analytics beacon into
-            pages at the edge; Cloudflare describes it as
+            pages at the edge (see <a href="#analytics">Analytics</a>). Cloudflare describes it as
             privacy-focused performance measurement that does not use
             cookies or other client-side storage for analytics.
             Cloudflare may also inject its own security scripts (for
@@ -133,7 +166,7 @@ export default async function Page() {
           ) : null}
         </section>
 
-        <section>
+        <section id="account-data">
           <h2>Data stored for an account</h2>
           <p>If you create an account, {app} stores:</p>
           <ul>
@@ -160,10 +193,10 @@ export default async function Page() {
           </ul>
         </section>
 
-        <section>
+        <section id="google-sign-in">
           <h2>Google sign-in</h2>
           <p>
-            If you choose “Continue with Google,” Google authenticates you
+            If you choose “Sign in with Google,” Google authenticates you
             and provides {app} with basic profile information under
             the OpenID Connect <code>openid</code>, <code>email</code>, and{' '}
             <code>profile</code> scopes: typically your name, email
@@ -179,7 +212,7 @@ export default async function Page() {
           </p>
         </section>
 
-        <section>
+        <section id="study-data">
           <h2>{etch ? 'Lesson progress data' : 'Study data'}</h2>
           {etch ? (
             <p>
@@ -215,7 +248,7 @@ export default async function Page() {
         </section>
 
         {!etch && (
-        <section>
+        <section id="recipe-data">
           <h2>Recipe data</h2>
           <p>
             Recipes on Cooking are public and stored in the same
@@ -233,7 +266,7 @@ export default async function Page() {
         </section>
         )}
 
-        <section>
+        <section id="browser-local">
           <h2>Signed-out and browser-local data</h2>
           <p>
             {etch
@@ -242,12 +275,19 @@ export default async function Page() {
             merge it into your account. Clearing your browser’s site data
             deletes the browser-local copy.
           </p>
+          {surface === 'study' && (
+            <p>
+              Local storage is separate for each domain. Signed-out
+              progress on one Study Hub domain stays there until you
+              sign in and choose to sync it across domains and devices.
+            </p>
+          )}
           {etch && (
             <p>
               Browser storage is per host: signed-out Etch progress saved
               on this Etch host does not carry over to the Etch host on
               the other domain, or to Study Hub or Cooking. Signing in
-              is what syncs progress across hosts and devices.
+              and choosing to merge syncs progress across hosts and devices.
             </p>
           )}
           <p>
@@ -261,7 +301,23 @@ export default async function Page() {
           </p>
         </section>
 
-        <section>
+        <section id="analytics">
+          <h2>Analytics</h2>
+          <p>
+            Pages load the Cloudflare Web Analytics beacon (a script from{' '}
+            <code>static.cloudflareinsights.com</code>, added by Cloudflare
+            when it serves the page). It reports page views and load
+            performance — such as the page visited, referring site,
+            browser and device type, country, and timing measurements —
+            to Cloudflare so the owner can see which pages are used and
+            how fast they load. Cloudflare states that Web Analytics uses
+            no cookies or browser storage and does not fingerprint
+            visitors or track them across sites. The beacon is not used
+            for advertising, and analytics data is not sold.
+          </p>
+        </section>
+
+        <section id="providers">
           <h2>Email and service providers</h2>
           <p>
             {app} is hosted on Cloudflare. Account and progress data are
@@ -284,7 +340,7 @@ export default async function Page() {
           </p>
         </section>
 
-        <section>
+        <section id="retention">
           <h2>Retention and deletion</h2>
           <p>
             Account and synced progress data are retained while your account
@@ -306,7 +362,7 @@ export default async function Page() {
           </p>
         </section>
 
-        <section>
+        <section id="security">
           <h2>Security</h2>
           <p>
             {app} is served over HTTPS. Passwords are hashed, account
@@ -316,7 +372,7 @@ export default async function Page() {
           </p>
         </section>
 
-        <section>
+        <section id="changes">
           <h2>Changes</h2>
           <p>
             If this policy changes, the updated version will be posted on
@@ -324,6 +380,7 @@ export default async function Page() {
           </p>
         </section>
       </div>
+      </>
     </StudyGate>
   )
 }

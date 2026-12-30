@@ -1,16 +1,24 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import StudyGate from '@/components/Study/StudyGate'
+import { SectionFallback } from '@/components/Study/SectionFallback'
 import DistributedDeepSection from '@/components/Study/DistributedDeepSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { sectionPageTitle } from '@/lib/study/learner-text'
 
 export const dynamic = 'force-dynamic'
 
-export const metadata: Metadata = {
-  title: `Distributed Deep Study — Study Hub`,
-  description:
-    'Advanced distributed systems deep-dive: models and impossibility, Paxos/VR/EPaxos, Byzantine replication, time and causality, formal consistency models, CRDTs, storage engines, distributed transactions, stream semantics, and verification.',
-  robots: { index: false, follow: false },
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>
+}): Promise<Metadata> {
+  return {
+    title: sectionPageTitle('Distributed Deep', await searchParams),
+    description: 'Advanced distributed systems: consensus, replication, time and causality, consistency models, CRDTs, storage engines, distributed transactions, stream semantics, and verification.',
+    robots: { index: false, follow: false },
+    alternates: { canonical: '/distributed-deep' },
+  }
 }
 
 export default async function DistributedDeepStudyPage() {
@@ -18,19 +26,10 @@ export default async function DistributedDeepStudyPage() {
   return (
     <StudyGate
       backHref="/"
-      title="Distributed Deep Study"
-      intro={
-        <p>
-          Distributed systems deep-dive for learners who have
-          finished System Design: definitions, proofs, invariants,
-          and measured trade-offs from the vetted papers. Normal
-          and Accelerated plans, flashcards, quiz, judged
-          deterministic simulations/checkers, and rubric-judged
-          comparison practice. TLA+ work is unjudged local lab.
-        </p>
-      }
+      title="Distributed Deep"
+      intro={<p>Advanced distributed systems for learners who have finished System Design: definitions, proofs, invariants, and measured trade-offs from the original papers. Normal and Accelerated plans, lecture videos in Short and Deep-dive tiers, flashcards, quiz, automatically judged simulations and checkers, and comparison practice you judge yourself against a scoring rubric. Units are coded D1–D10 in the text and in each unit title. Formal-specification (TLA+) work is unjudged local practice.</p>}
     >
-      <Suspense fallback={<p>Loading…</p>}><DistributedDeepSection /></Suspense>
+      <Suspense fallback={<SectionFallback route="/distributed-deep" />}><DistributedDeepSection /></Suspense>
     </StudyGate>
   )
 }

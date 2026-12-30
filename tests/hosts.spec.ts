@@ -205,15 +205,15 @@ test("study subdomains serve the hub natively at the root", async ({
 	for (const host of ["study.paulpan.net", "study.panpaul.com"]) {
 		for (const [route, heading] of [
 			["/", "Study"],
-			["/system-design", "System Design Study"],
+			["/system-design", "System Design"],
 			["/dsa", "Data Structures"],
 			["/library", "Language Library"],
-			["/leadership", "Leadership Study"],
-			["/ai-engineering", "AI Engineering Study"],
-			["/gpu", "GPU Systems Study"],
-			["/mobile", "Mobile Study"],
-			["/reliability", "Reliability &amp; Cost Study"],
-			["/distributed-deep", "Distributed Deep Study"],
+			["/leadership", "Leadership"],
+			["/ai-engineering", "AI Engineering"],
+			["/gpu", "GPU Systems"],
+			["/mobile", "Mobile"],
+			["/reliability", "Reliability &amp; Cost"],
+			["/distributed-deep", "Distributed Deep"],
 			["/gpu/platforms", "GPU Platforms"],
 		] as const) {
 			const res = await request.get(`${ORIGIN}${route}`, {

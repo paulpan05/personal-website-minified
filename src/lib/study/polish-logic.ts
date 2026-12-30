@@ -81,6 +81,18 @@ export interface CardQueue {
 
 export const DEFAULT_NEW_CARDS_PER_DAY = 20
 
+/** New cards still allowed today: cap minus already introduced.
+ * Shared by the section queue and the hub summary (F-21) so the
+ * two can never disagree. Cap <= 0 means uncapped. */
+export function newCardAllowance(
+  newCardsPerDay: number,
+  introducedToday: number,
+  available: number,
+): number {
+  if (newCardsPerDay <= 0) return available
+  return Math.min(available, Math.max(0, newCardsPerDay - introducedToday))
+}
+
 /**
  * Due reviews are never capped (forgetting curve wins); brand-new
  * cards are capped per session/day so day one is not the whole deck.
@@ -105,10 +117,7 @@ export function buildCardQueue(
       new Date(rows.get(a.id)!.due_at).getTime() -
       new Date(rows.get(b.id)!.due_at).getTime(),
   )
-  const allowance =
-    newCardsPerDay <= 0
-      ? fresh.length
-      : Math.max(0, newCardsPerDay - introducedToday)
+  const allowance = newCardAllowance(newCardsPerDay, introducedToday, fresh.length)
   const included = fresh.slice(0, allowance)
   return {
     queue: [...reviews, ...included],
@@ -309,15 +318,48 @@ export function validateWeeklyHours(
   return { ok: true, value }
 }
 
+export interface EstimatorDomain {
+  /** Inclusive lower bound (default 0). */
+  min?: number
+  /** Inclusive upper bound. */
+  max?: number
+  /** Lower bound is exclusive (value must be > min). */
+  exclusiveMin?: boolean
+  /** Upper bound is exclusive (value must be < max). */
+  exclusiveMax?: boolean
+  integer?: boolean
+}
+
+/**
+ * Calculator input validation with an explicit domain (F-31):
+ * out-of-domain values are errors, never silently clamped into a
+ * plausible-looking wrong result.
+ */
 export function validateEstimatorInput(
   raw: string,
   label: string,
+  domain: EstimatorDomain = {},
 ): { ok: true; value: number } | { ok: false; error: string } {
   if (raw.trim() === '') return { ok: false, error: `${label} is required.` }
   const value = Number(raw)
   if (!Number.isFinite(value))
     return { ok: false, error: `${label} must be a number.` }
-  if (value < 0) return { ok: false, error: `${label} cannot be negative.` }
+  const min = domain.min ?? 0
+  const range =
+    domain.max !== undefined
+      ? `${label} must be ${domain.exclusiveMin ? 'above' : 'at least'} ${min} and ${domain.exclusiveMax ? 'below' : 'at most'} ${domain.max}.`
+      : domain.exclusiveMin || min > 0
+        ? `${label} must be ${domain.exclusiveMin ? 'above' : 'at least'} ${min}.`
+        : `${label} cannot be negative.`
+  if (domain.exclusiveMin ? value <= min : value < min)
+    return { ok: false, error: range }
+  if (
+    domain.max !== undefined &&
+    (domain.exclusiveMax ? value >= domain.max : value > domain.max)
+  )
+    return { ok: false, error: range }
+  if (domain.integer && !Number.isInteger(value))
+    return { ok: false, error: `${label} must be a whole number.` }
   return { ok: true, value }
 }
 

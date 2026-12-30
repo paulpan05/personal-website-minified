@@ -11,6 +11,7 @@ import { CARDS, PRACTICE, QUIZ, UNITS } from '@/lib/study/leadership/content'
 import { practiceRoute } from '@/lib/study/sections'
 import { LEADERSHIP_REFERENCE } from '@/lib/study/leadership/reference'
 import { dedupeSources } from '@/lib/study/source-list'
+import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
 
 const SECTION = 'leadership' as const
 
@@ -37,11 +38,10 @@ export default function LeadershipSection() {
             content, and assessment follows coverage, not a quota.
           </p>
           <p>
-            Lecture videos accompany units where uploaded, in the
-            tiers each unit&apos;s Learn view shows; leadership is
-            judgment, not derivation, so depth also comes from the
-            artifact practice and the assigned reading remains the
-            spine.
+            Every unit has Short and Deep-dive lecture videos in its
+            Learn view. Leadership is judgment, not derivation, so
+            depth also comes from the artifact practice and the
+            assigned reading.
           </p>
           <p>
             Provenance caveat: the assigned practitioner books are
@@ -105,6 +105,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 export function LeadershipProblem({ promptId }: { promptId: string }) {
   return (
     <RubricProblemPage
+      rubrics={LEADERSHIP_RUBRICS}
       section={SECTION}
       prompts={PRACTICE}
       promptId={promptId}
@@ -122,7 +123,7 @@ function Reference() {
         controlled evidence. These frameworks are hypotheses to test on
         your current team; each entry compresses its unit&apos;s cited
         notes (the Learn view is the sourced version), and where this
-        page prescribes a template, it is labeled synthesis in the
+        page prescribes a template, it is labeled “Original synthesis” in the
         unit content.
       </p>
       {UNITS.map((unit) => {

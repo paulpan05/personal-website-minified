@@ -1,21 +1,17 @@
 import type { Metadata } from 'next'
 import { headers } from 'next/headers'
+import Link from 'next/link'
 import Header from '@/components/Header/Header'
 import About from '@/components/About/About'
 import Experience from '@/components/Experience/Experience'
 import HighlightedProjects from '@/components/HighlightedProjects/HighlightedProjects'
 import Surfaces from '@/components/Surfaces/Surfaces'
 import StudyGate from '@/components/Study/StudyGate'
-import StudyHub from '@/components/Study/StudyHub'
-import CookingHub from '@/components/Cooking/CookingHub'
-import { EtchHome } from '@/components/Etch/EtchApp'
-import { WritingIndex } from '@/components/Writing/WritingApp'
-import { ApologeticsHome } from '@/components/Apologetics/ApologeticsApp'
-import {
-  TravelBlocked,
-  TravelHome,
-  TravelUnavailable,
-} from '@/components/Travel/TravelApp'
+import { hubSectionData } from '@/components/Study/hub-sections'
+// One root route serves every surface host; each surface home is
+// imported only inside its host branch below, so a study visit
+// never downloads apologetics/etch/cooking/writing/travel chunks
+// (F-32). Top-level dynamic() declarations preload every branch.
 import { getIdentity } from '@/lib/travel/auth'
 import { loadPortalData } from '@/lib/travel/data-server'
 import { writingIndexMetadata } from '@/lib/writing/metadata'
@@ -89,6 +85,7 @@ export async function generateMetadata(): Promise<Metadata> {
         entry.label.toLowerCase(),
       ).join(', ')}.`, 
       robots: { index: false, follow: false },
+      alternates: { canonical: '/' },
     }
   }
   return {}
@@ -106,36 +103,58 @@ export default async function Home() {
   const host = requestHeaders.get('host') ?? ''
   if (isTravelHost(host)) {
     const identity = await getIdentity(requestHeaders)
+    const { TravelBlocked, TravelHome, TravelUnavailable } =
+      await import('@/components/Travel/TravelApp')
     if (!identity || identity.role !== 'owner') return <TravelBlocked />
     const result = await loadPortalData(identity)
     if (!result.ok) return <TravelUnavailable error={result.error} />
     return <TravelHome identity={identity} data={result.data} />
   }
   if (isWritingHost(host)) {
+    const { WritingIndex } = await import('@/components/Writing/WritingApp')
     return <WritingIndex host={host} />
   }
   if (isApologeticsHost(host)) {
+    const { ApologeticsHome } =
+      await import('@/components/Apologetics/ApologeticsApp')
     return <ApologeticsHome homeHref="/" />
   }
   if (isEtchHost(host)) {
+    const { EtchHome } = await import('@/components/Etch/EtchApp')
     return <EtchHome />
   }
   if (isCookingHost(host)) {
+    const { default: CookingHub } =
+      await import('@/components/Cooking/CookingHub')
     return <CookingHub initial={await listRecipeSummaries()} />
   }
   if (isStudyHost(host)) {
+    const { default: StudyHub } =
+      await import('@/components/Study/StudyHub')
     return (
       <StudyGate
-        title="Study"
+        title="Study Hub"
         intro={
-          <p>
-            Vetted-source study sections with plans, flashcards, quiz,
-            and practice. Everything is open to browse — sign in only
-            to save and sync progress.
-          </p>
+          <>
+            <p>
+              Study sections with plans, lecture videos, flashcards,
+              quiz, and practice, each built from named sources
+              (textbooks, papers, RFCs, official documentation) with
+              citations on the claims. Everything is open to browse
+              and study without an account.
+            </p>
+            <p>
+              Signed out, your progress is saved in this browser, on
+              this domain only — progress saved here will not appear
+              on the mirror domain, or on another device.{' '}
+              <Link href="/sign-in">Sign in</Link> to save it to your account
+              and sync it across devices and domains; browser-local
+              progress merges into your account when you sign in.
+            </p>
+          </>
         }
       >
-        <StudyHub />
+        <StudyHub data={hubSectionData()} />
       </StudyGate>
     )
   }

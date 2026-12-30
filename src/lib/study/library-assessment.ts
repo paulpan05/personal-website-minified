@@ -1,4 +1,5 @@
 import type { Flashcard, QuizQuestion } from '@/lib/study/types'
+import { shuffled } from '@/lib/study/polish-logic'
 
 /**
  * Language Library assessment: coverage-derived flashcards/quiz per
@@ -2530,16 +2531,16 @@ export const LIBRARY_CARDS: Flashcard[] = [
   }
 ]
 
-export const LIBRARY_QUIZ: QuizQuestion[] = [
+const LIBRARY_QUIZ_ROWS: QuizQuestion[] = [
   {
     "id": "lib-heaps-priority-queues-q01",
     "unitId": "heaps-priority-queues",
     "question": "In C++, std::priority_queue<int> pq; pq.push(3); pq.push(9); — pq.top() is:",
     "options": [
-      "9, because the default Compare=std::less makes the largest the top (documented)",
-      "3, because priority_queue is a min-heap by default",
-      "Unspecified; either may be on top",
-      "9 only in libstdc++ (implementation-specific)"
+      "9, since the default std::less puts the largest on top",
+      "3, since the default adaptor is configured as a min-heap",
+      "Either one, since the top stays unsettled until a pop",
+      "3, since top() hands back the earliest element pushed"
     ],
     "correct": 0,
     "explanation": "C++ default is a max-heap (documented); use std::greater<T> for a min-heap. Java/Python/Go default to least.",
@@ -2548,26 +2549,26 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
   {
     "id": "lib-heaps-priority-queues-q02",
     "unitId": "heaps-priority-queues",
-    "question": "Python heapq push/pop logarithmic cost is best labelled:",
+    "question": "What backs the claim that Python heapq push/pop take logarithmic time?",
     "options": [
-      "documented API bound",
-      "theory — argued in the heapq docs' Theory section",
-      "implementation-note",
-      "not-guaranteed and usually linear"
+      "An explicit big-O bound in each function's API entry",
+      "The algorithm argument in the heapq docs' Theory section",
+      "A CPython-only remark about the C accelerator module",
+      "A language-reference rule that binds every interpreter"
     ],
     "correct": 1,
-    "explanation": "The table labels heappush/heappop 'theory': logarithmic removal is argued in docs Theory, not stated as an API bound.",
+    "explanation": "Logarithmic removal is argued in the heapq docs' Theory section; it is not stated as a bound in the heappush/heappop API entries.",
     "sourceRefs": [{ "sourceId": "python-docs", "locator": "heapq" }]
   },
   {
     "id": "lib-heaps-priority-queues-q03",
     "unitId": "heaps-priority-queues",
-    "question": "You need Dijkstra decrease-key in Java PriorityQueue. The table-supported approach is:",
+    "question": "You need decrease-key behavior for Dijkstra with a Java PriorityQueue. The workable approach is:",
     "options": [
-      "Call decreaseKey(), added in Java 8",
-      "Iterate and mutate the entry in place; the heap re-sifts automatically",
-      "Lazy deletion: offer improved entries and skip stale polls",
-      "Use peek() order as sorted order to find the entry"
+      "Call decreaseKey() on the stored entry to re-sift it upward",
+      "Mutate the entry's priority in place so the heap re-sifts it",
+      "Offer an improved entry and skip stale ones when polling",
+      "Walk the iterator in priority order and edit the first match"
     ],
     "correct": 2,
     "explanation": "No decrease-key exists; lazy deletion is the idiom, and iterator order is not guaranteed.",
@@ -2578,10 +2579,10 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "heaps-priority-queues",
     "question": "Java PriorityQueue remove(Object) cost is:",
     "options": [
-      "O(1)",
-      "O(log n)",
+      "O(1) hash lookup",
+      "O(log n) sift",
       "O(n) scan",
-      "Amortized O(1)"
+      "O(n log n) rebuild"
     ],
     "correct": 2,
     "explanation": "remove(Object)/contains are O(n) scans, which is why lazy deletion beats in-place priority updates.",
@@ -2592,13 +2593,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "heaps-priority-queues",
     "question": "Which empty-heap behavior is undefined behavior rather than an exception/null/panic?",
     "options": [
-      "Java peek() returning null",
-      "Python heappop raising IndexError",
-      "Go heap.Pop panicking",
-      "C++ top()/pop() on an empty priority_queue"
+      "Java peek() on an empty PriorityQueue",
+      "Python heappop() on an empty list",
+      "Go heap.Pop() on an empty heap",
+      "C++ pop() on an empty priority_queue"
     ],
     "correct": 3,
-    "explanation": "C++ documents empty top/pop as UB. The others have defined null/exception/panic behavior; JS hand-rolled behavior is your choice (not-guaranteed).",
+    "explanation": "C++ leaves top/pop on an empty priority_queue undefined. Java peek returns null, Python heappop raises IndexError and Go heap.Pop panics; hand-rolled JavaScript behavior is whatever you write.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Array.prototype.sort, TypedArray.prototype.sort" }, { "sourceId": "cppreference", "locator": "std::priority_queue" }]
   },
   {
@@ -2606,13 +2607,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "hash-maps-sets",
     "question": "Deterministic output from a Go map requires:",
     "options": [
-      "Sorting keys explicitly, e.g. slices.Sorted(maps.Keys(m)); range order is unspecified/randomized",
-      "Relying on insertion order, which Go guarantees",
+      "Sorting the keys before ranging over them",
+      "Inserting keys in the order to be printed",
       "Using map[K]struct{} instead of map[K]V",
-      "Iterating twice and taking the common prefix"
+      "Building the map with a fixed capacity hint"
     ],
     "correct": 0,
-    "explanation": "Go spec leaves map iteration order unspecified; runtime randomizes start (documented). Python dict and JS Map do guarantee insertion order — Go and C++/Java HashMap do not.",
+    "explanation": "Go spec leaves map iteration order unspecified and the runtime randomizes the start, so sort keys explicitly, e.g. slices.Sorted(maps.Keys(m)). Python dict and JS Map do guarantee insertion order; Go maps and C++/Java hash maps do not.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Map, Set, Keyed collections" }, { "sourceId": "cppreference", "locator": "std::unordered_map / unordered_set / std::hash" }, { "sourceId": "oracle-java-api", "locator": "java.util.HashMap / HashSet / LinkedHashMap / Map" }, { "sourceId": "python-docs", "locator": "Built-in Types, Data model, hash randomization" }, { "sourceId": "go-docs", "locator": "Map types, index expressions, range statements" }]
   },
   {
@@ -2620,27 +2621,27 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "hash-maps-sets",
     "question": "In C++, reading m[k] for an absent k on a non-const unordered_map:",
     "options": [
-      "Throws std::out_of_range",
-      "Inserts a value-initialized T and returns a reference to it (documented)",
-      "Returns a default without inserting",
-      "Is undefined behavior"
+      "Throws std::out_of_range for the missing key",
+      "Inserts a value-initialized T and returns it",
+      "Returns a temporary default without inserting",
+      "Is undefined behavior, as with end() access"
     ],
     "correct": 1,
-    "explanation": "operator[] inserts on read and fails on const maps; at() throws, find()/contains() test without inserting.",
+    "explanation": "operator[] inserts on read, returning a reference to the new element, and is unavailable on const maps; at() throws, find()/contains() test without inserting.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::unordered_map / unordered_set / std::hash" }]
   },
   {
     "id": "lib-hash-maps-sets-q03",
     "unitId": "hash-maps-sets",
-    "question": "Python dict average-O(1) lookup is labelled in the tables as:",
+    "question": "Python dict lookup is average O(1). What is the basis for that claim?",
     "options": [
-      "documented big-O bound",
-      "implementation-note",
-      "theory — expected average, docs state no big-O",
-      "not-guaranteed; dicts are usually linear"
+      "A big-O bound stated in the dict reference docs",
+      "A language rule binding every implementation",
+      "Expected hash-table behavior, not a doc bound",
+      "A worst-case guarantee from randomized hashing"
     ],
     "correct": 2,
-    "explanation": "Python docs state no big-O for dict/set; the average-O(1) claim is theory. C++ documents average O(1)/worst O(n).",
+    "explanation": "Python docs state no big-O for dict/set; the average-O(1) claim is expected hash-table behavior from theory. C++ documents average O(1) and worst O(n).",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::unordered_map / unordered_set / std::hash" }, { "sourceId": "python-docs", "locator": "Built-in Types, Data model, hash randomization" }]
   },
   {
@@ -2648,10 +2649,10 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "hash-maps-sets",
     "question": "Which correctly distinguishes absent from a stored zero value in a Go map?",
     "options": [
-      "m[k] == zero value",
-      "Comma-ok: v, ok := m[k]",
-      "len(m) before and after reading m[k]",
-      "m[k] != nil"
+      "Comparing m[k] to the zero value",
+      "Reading with v, ok := m[k]",
+      "Comparing len(m) around a read",
+      "Checking that m[k] != nil"
     ],
     "correct": 1,
     "explanation": "m[k] returns the zero value for absent keys; comma-ok disambiguates.",
@@ -2664,7 +2665,7 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "options": [
       "map.get(k) === undefined",
       "map.has(k)",
-      "map.size before and after get",
+      "map.get(k) == null",
       "k in map"
     ],
     "correct": 1,
@@ -2677,9 +2678,9 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "question": "Which sort is guaranteed stable including under reverse ordering?",
     "options": [
       "Python sorted(xs, reverse=True)",
-      "C++ std::sort with greater<T>",
-      "Go slices.SortFunc with reversed cmp",
-      "Java Arrays.sort(int[])"
+      "C++ std::sort with std::greater",
+      "Go slices.SortFunc, reversed cmp",
+      "Java Arrays.sort on an int[] array"
     ],
     "correct": 0,
     "explanation": "Python stability including reverse=True is documented. C++/Go need the explicitly stable variants; Java primitive sort promises no stability.",
@@ -2690,10 +2691,10 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "sorting",
     "question": "JavaScript [10,9,100].sort() yields [10,100,9] because:",
     "options": [
-      "V8 uses an unstable algorithm (implementation-specific)",
-      "Default sort converts elements to strings and orders by UTF-16 code units (documented)",
-      "Numbers are sorted by hash",
-      "sort() is descending by default"
+      "V8's unstable algorithm reorders values that compare as close",
+      "Default sort converts to strings and compares code units",
+      "Numbers are bucketed by hash before the merge step runs",
+      "Default sort is numeric but runs in descending order first"
     ],
     "correct": 1,
     "explanation": "Default Array sort is lexicographic UTF-16; pass (a,b)=>a-b. TypedArray sort is numeric by default.",
@@ -2704,27 +2705,27 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "sorting",
     "question": "A C++ comparator returning a<=b causes:",
     "options": [
-      "A stable sort",
-      "An exception",
-      "Undefined behavior — strict weak ordering is required (documented)",
-      "Slower but correct sorting"
+      "A sort that keeps equal elements stable",
+      "A std::invalid_argument exception",
+      "Undefined behavior in the sort call",
+      "A slower but still correct ordering"
     ],
     "correct": 2,
-    "explanation": "<= violates irreflexivity; violation is UB in C++. Java may throw IllegalArgumentException; JS behavior is not well-defined.",
+    "explanation": "std::sort requires a strict weak ordering; <= violates irreflexivity, so the behavior is undefined. Java may throw IllegalArgumentException; JS order is not well-defined.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Array.prototype.sort/toSorted, TypedArray sort, localeCompare/Intl.Collator" }, { "sourceId": "cppreference", "locator": "sort/stable_sort/partial_sort/nth_element/is_sorted + Compare requirement" }, { "sourceId": "oracle-java-api", "locator": "Arrays / Collections / List / Comparator" }]
   },
   {
     "id": "lib-sorting-q04",
     "unitId": "sorting",
-    "question": "Go slices.SortFunc algorithm identity/complexity is labelled:",
+    "question": "What do the Go API docs promise about slices.SortFunc's algorithm and complexity?",
     "options": [
-      "documented pdqsort bound",
-      "implementation-note",
-      "theory",
-      "not-guaranteed — not named or bounded in API docs"
+      "They name pdqsort and state an O(n log n) worst case",
+      "They name merge sort and promise that order is stable",
+      "They give an O(n log n) average but name no method",
+      "They name no algorithm and state no complexity bound"
     ],
     "correct": 3,
-    "explanation": "pdqsort since Go 1.19 is implementation-specific; the API docs name no algorithm or bound.",
+    "explanation": "pdqsort since Go 1.19 is an implementation detail; the API docs name no algorithm or bound.",
     "sourceRefs": [{ "sourceId": "go-docs", "locator": "slices / sort / cmp" }]
   },
   {
@@ -2732,13 +2733,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "binary-search-bounds",
     "question": "Java binarySearch returns -4. The insertion point is:",
     "options": [
-      "3, from ip = -r-1",
-      "4",
-      "-4, meaning not found with no position",
-      "0"
+      "Index 3",
+      "Index 4",
+      "Index -4",
+      "Index 5"
     ],
     "correct": 0,
-    "explanation": "Absent encoding is -(ip)-1 (documented), so -4 means insertion point 3. Treating any negative as plain -1 loses the position.",
+    "explanation": "An absent key is encoded as -(insertion point)-1, so -4 means insertion point 3. Treating any negative as plain -1 loses the position.",
     "sourceRefs": [{ "sourceId": "oracle-java-api", "locator": "java.util.Arrays.binarySearch -1 encoding, undefined if unsorted)" }]
   },
   {
@@ -2748,8 +2749,8 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "options": [
       "binary_search(x) ? 1 : 0",
       "upper_bound(x) - lower_bound(x)",
-      "lower_bound(x) alone",
-      "equal_range end minus begin only in Python"
+      "lower_bound(x) - begin()",
+      "upper_bound(x) - begin()"
     ],
     "correct": 1,
     "explanation": "Bounds bracket the equal run: first=lower, past-last=upper, count=difference. Java binarySearch alone cannot give first/last/count.",
@@ -2762,11 +2763,11 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "options": [
       "O(n log n) overall",
       "O(n) overall",
-      "O(n^2): O(log n) search + O(n) insert each time (documented insert cost)",
-      "Undefined behavior"
+      "O(n^2) overall",
+      "O(log^2 n) overall"
     ],
     "correct": 2,
-    "explanation": "bisect search is logarithmic but list insertion shifts linearly; same trap for C++ vector insert, Go slices.Insert, JS splice.",
+    "explanation": "Each insort does an O(log n) search but an O(n) list insertion, so n of them cost O(n^2); the same trap applies to C++ vector insert, Go slices.Insert and JS splice.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Array.prototype.sort" }, { "sourceId": "cppreference", "locator": "std::lower_bound / upper_bound / equal_range / binary_search +O comparisons" }, { "sourceId": "python-docs", "locator": "bisect — Array bisection algorithm, key= since 3.10, key asymmetry, discarded key results)" }, { "sourceId": "go-docs", "locator": "Search, SearchInts, SearchFloat64s, SearchStrings )" }]
   },
   {
@@ -2774,13 +2775,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "binary-search-bounds",
     "question": "Which statement about JavaScript binary search is correct?",
     "options": [
-      "Array.prototype.binarySearch exists since ES2019",
-      "No builtin binary search; bounds are hand-rolled (not-guaranteed)",
-      "sort() then indexOf is logarithmic",
-      "TypedArray has binarySearch"
+      "Array.prototype.binarySearch arrived with ES2019",
+      "Lower and upper bounds have to be hand-written",
+      "sort() followed by indexOf searches in O(log n)",
+      "TypedArray types provide a native binarySearch"
     ],
     "correct": 1,
-    "explanation": "JS bounds are hand-rolled (not-guaranteed).",
+    "explanation": "JavaScript has no builtin binary search; bounds are hand-rolled.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Array.prototype.sort" }]
   },
   {
@@ -2788,13 +2789,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "binary-search-bounds",
     "question": "Which statement about Go upper bound is correct?",
     "options": [
-      "slices.UpperBound exists since Go 1.21",
-      "SearchInts returns the upper bound",
-      "No upper-bound function; use sort.Search with an a[i] > x predicate",
-      "BinarySearch returns past-last index"
+      "Call slices.UpperBound, added alongside Go 1.21",
+      "Call sort.SearchInts with the target value x",
+      "Call sort.Search with the predicate a[i] > x",
+      "Call slices.BinarySearch and use its index"
     ],
     "correct": 2,
-    "explanation": "Go upper bound is sort.Search with a[i]>x. Python bisect_right is after equals (upper).",
+    "explanation": "Go has no upper-bound function; sort.Search with a[i] > x gives it. SearchInts and BinarySearch locate the first position at or above x. Python bisect_right is the upper bound.",
     "sourceRefs": [{ "sourceId": "python-docs", "locator": "bisect — Array bisection algorithm, key= since 3.10, key asymmetry, discarded key results)" }, { "sourceId": "go-docs", "locator": "Search, SearchInts, SearchFloat64s, SearchStrings )" }]
   },
   {
@@ -2802,13 +2803,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "stacks-queues-deques",
     "question": "Python queue via list.pop(0) in a BFS loop is:",
     "options": [
-      "O(n) per pop; use collections.deque popleft (~O(1), documented)",
-      "Amortized O(1), documented",
-      "Faster than deque",
-      "Undefined behavior"
+      "O(n) per pop, as items shift",
+      "Amortized O(1) for each pop",
+      "O(log n) per pop via bisection",
+      "O(1) per pop by moving a head"
     ],
     "correct": 0,
-    "explanation": "Front removal shifts the list. deque ends are approximately O(1) in docs' wording.",
+    "explanation": "Front removal shifts the rest of the list. Use collections.deque popleft, which the docs describe as approximately O(1).",
     "sourceRefs": [{ "sourceId": "python-docs", "locator": "collections.deque" }]
   },
   {
@@ -2816,13 +2817,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "stacks-queues-deques",
     "question": "Java ArrayDeque poll() vs pop() on empty:",
     "options": [
-      "Both return null",
-      "poll returns null; pop throws NoSuchElementException (documented)",
-      "Both throw",
+      "Both methods return null",
+      "poll returns null; pop throws",
+      "Both methods throw an exception",
       "poll throws; pop returns null"
     ],
     "correct": 1,
-    "explanation": "Queue-style poll/peek return null; stack/Deque-style pop/remove/getFirst throw. ArrayDeque also rejects null elements.",
+    "explanation": "Queue-style poll/peek return null; stack/Deque-style pop/remove/getFirst throw NoSuchElementException. ArrayDeque also rejects null elements.",
     "sourceRefs": [{ "sourceId": "oracle-java-api", "locator": "java.util.ArrayDeque / Deque / Queue" }]
   },
   {
@@ -2830,10 +2831,10 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "stacks-queues-deques",
     "question": "C++ std::queue<T, std::vector<T>> fails because:",
     "options": [
-      "vector is not contiguous",
-      "queue requires a hash container",
-      "vector has no pop_front, which queue requires",
-      "It compiles but is O(n)"
+      "vector storage is not contiguous enough",
+      "queue requires an associative container",
+      "vector has no pop_front for queue to call",
+      "vector cannot grow while queue holds it"
     ],
     "correct": 2,
     "explanation": "Adaptors require specific container operations; default deque satisfies both ends. Stack on vector compiles but reintroduces reallocation invalidation.",
@@ -2842,12 +2843,12 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
   {
     "id": "lib-stacks-queues-deques-q04",
     "unitId": "stacks-queues-deques",
-    "question": "JavaScript Array push/pop complexity is labelled:",
+    "question": "What complexity does ECMAScript guarantee for Array push and pop?",
     "options": [
-      "documented amortized O(1) in the spec",
-      "implementation-note",
-      "theory with a spec bound",
-      "not-guaranteed — return/length documented, complexity not spec-guaranteed"
+      "Amortized O(1) for both operations",
+      "Worst-case O(1) for both operations",
+      "O(1) for pop and O(log n) for push",
+      "No bound; only behavior is specified"
     ],
     "correct": 3,
     "explanation": "Engines make end ops fast in practice (implementation-specific), but ECMAScript promises no complexity bound.",
@@ -2858,13 +2859,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "dynamic-arrays",
     "question": "Go: s := make([]int, 3); s = append(s, 7) gives:",
     "options": [
-      "Length 4: three zeros then 7",
+      "[0 0 0 7]",
       "[7]",
-      "A compile error",
+      "[0 0 0]",
       "[7 0 0]"
     ],
     "correct": 0,
-    "explanation": "make with length n creates n zeros; append goes after them. Preallocate with make([]T,0,n). Discarding append's return also loses reallocation.",
+    "explanation": "make with length 3 creates three zeros; append goes after them. Preallocate with make([]T,0,n). Discarding append's return also loses reallocation.",
     "sourceRefs": [{ "sourceId": "go-docs", "locator": "slices, append/make/copy, slice expressions" }]
   },
   {
@@ -2872,13 +2873,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "dynamic-arrays",
     "question": "C++ vector<bool> element access returns:",
     "options": [
-      "bool& like other vectors",
-      "A proxy reference; the specialization is bit-packed (documented)",
-      "A copy that cannot be assigned",
-      "Undefined behavior"
+      "A bool& into the array, like other vectors",
+      "A proxy object standing in for one packed bit",
+      "A const copy that rejects any assignment",
+      "A bool* pointing at the element's own byte"
     ],
     "correct": 1,
-    "explanation": "vector<bool> is the documented bit-packed specialization; prefer vector<char> or bitset when real references matter.",
+    "explanation": "vector<bool> is the bit-packed specialization and hands back a proxy reference; prefer vector<char> or bitset when real references matter.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::vector" }, { "sourceId": "oracle-java-api", "locator": "java.util.ArrayList / Arrays.asList / List" }]
   },
   {
@@ -2886,13 +2887,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "dynamic-arrays",
     "question": "Which append-cost claim is implementation-specific rather than documented?",
     "options": [
-      "C++ vector push_back amortized O(1)",
-      "Java ArrayList add amortized O(1)",
-      "Python list append amortized O(1) (CPython)",
-      "Java ArrayList adding n elements is O(n) total"
+      "C++ vector push_back being amortized O(1)",
+      "Java ArrayList add being amortized O(1)",
+      "CPython list append being amortized O(1)",
+      "Java ArrayList taking O(n) for n appends"
     ],
     "correct": 2,
-    "explanation": "Python docs don't bound list append; the table labels CPython costs implementation-specific. Go's amortized bound is not-guaranteed in spec; JS push is engine practice.",
+    "explanation": "Python docs don't bound list append, so the amortized cost is a CPython implementation property. Go's spec gives no amortized bound either; JS push speed is engine practice.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Array, length, sort, sparse arrays, TypedArray" }, { "sourceId": "python-docs", "locator": "list methods, sequence operations, sorting" }, { "sourceId": "go-docs", "locator": "slices, append/make/copy, slice expressions" }]
   },
   {
@@ -2900,13 +2901,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "dynamic-arrays",
     "question": "Java list.remove(1) on ArrayList<Integer> removes:",
     "options": [
-      "The value 1",
-      "Both if present",
-      "Nothing; it throws",
-      "The element at index 1 (documented remove(int) overload)"
+      "The first element equal to 1",
+      "Every element equal to 1",
+      "The last element equal to 1",
+      "The element at index 1"
     ],
     "correct": 3,
-    "explanation": "remove(int) is by index; remove(Object) is by value — Integer lists make the trap easy.",
+    "explanation": "The remove(int) overload removes by index; remove(Object) removes by value, so Integer lists make the trap easy.",
     "sourceRefs": [{ "sourceId": "oracle-java-api", "locator": "java.util.ArrayList / Arrays.asList / List" }]
   },
   {
@@ -2914,24 +2915,24 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "ordered-maps-sets",
     "question": "Python needs a maintained sorted multiset. Stdlib reality:",
     "options": [
-      "bisect/insort on a list: O(log n) search, O(n) insert (documented)",
-      "sortedcontainers is stdlib",
-      "dict keeps keys sorted",
-      "heapq gives predecessor and range queries"
+      "Keep a list ordered with bisect.insort",
+      "Import sortedcontainers from the stdlib",
+      "Use a dict, which keeps its keys sorted",
+      "Use heapq for predecessor and range queries"
     ],
     "correct": 0,
-    "explanation": "No builtin sorted container; dict order is insertion, heapq gives only the minimum. insort cost is dominated by insertion.",
+    "explanation": "There is no builtin sorted container: bisect on a list gives O(log n) search but O(n) insert. dict keeps insertion order, and heapq exposes only the minimum.",
     "sourceRefs": [{ "sourceId": "python-docs", "locator": "bisect, dict, heapq" }]
   },
   {
     "id": "lib-ordered-maps-sets-q01-2",
     "unitId": "ordered-maps-sets",
-    "question": "With a sorted Python list maintained by insort, the sliding-window median is:",
+    "question": "With a sorted Python list maintained by insort and an odd-sized sliding window, the median is:",
     "options": [
-      "heapq median in O(1)",
-      "The middle index element",
-      "bisect_left of the mean",
-      "Not obtainable without a tree"
+      "The root of a heapq heap over the window",
+      "The element at the list's middle index",
+      "The value bisect_left returns for the mean",
+      "Unavailable without a balanced search tree"
     ],
     "correct": 1,
     "explanation": "Sorted-array rank/index access gives the median directly, paid for with O(n) inserts.",
@@ -2942,13 +2943,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "ordered-maps-sets",
     "question": "Java TreeMap with a comparator inconsistent with equals:",
     "options": [
-      "Throws on put",
-      "Silently treats compare==0 keys as the same key, replacing entries (documented contract warning)",
-      "Falls back to hashCode",
-      "Keeps both keys sorted by equals"
+      "put throws once the two orderings disagree",
+      "Keys comparing as 0 are treated as one key",
+      "The map falls back to hashCode to split ties",
+      "Both keys are kept and then ordered by equals"
     ],
     "correct": 1,
-    "explanation": "Ordering defines key identity in TreeMap; BigDecimal 1.0 vs 1.00 is the table's example.",
+    "explanation": "Ordering defines key identity in TreeMap, so a later put on a compare==0 key replaces the value; BigDecimal 1.0 vs 1.00 under a compareTo ordering is a classic case.",
     "sourceRefs": [{ "sourceId": "oracle-java-api", "locator": "TreeMap/TreeSet/NavigableMap" }]
   },
   {
@@ -2956,10 +2957,10 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "ordered-maps-sets",
     "question": "C++ multiset erase(key) vs erase(find(key)):",
     "options": [
-      "Both remove one",
-      "erase(key) removes one; erase(iterator) removes all",
-      "erase(key) removes all duplicates; erase(iterator) removes one (documented)",
-      "Both are UB with duplicates"
+      "Both forms remove exactly one matching element",
+      "The key form removes one; the iterator form all",
+      "The key form removes all; the iterator form one",
+      "Both forms are undefined with duplicate keys"
     ],
     "correct": 2,
     "explanation": "Key-erase removes the whole equivalent range — the sliding-window trap.",
@@ -2970,13 +2971,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "ordered-maps-sets",
     "question": "Which gives rank (number of keys below x) directly?",
     "options": [
-      "C++ std::map lower_bound + distance in O(log n)",
-      "Java TreeMap floorKey",
-      "JavaScript Map size",
-      "Sorted-array lower_bound index in Python/Go/JS idiom"
+      "std::distance to lower_bound on a C++ std::map",
+      "The floorKey lookup on a Java TreeMap",
+      "The size property on a JavaScript Map",
+      "The lower_bound index in a sorted array"
     ],
     "correct": 3,
-    "explanation": "Trees in the tables have no rank op; distance over a range is O(k). Sorted-array index is rank, paid for with O(n) inserts.",
+    "explanation": "These ordered tree maps have no rank operation, and std::distance over map iterators walks O(k) nodes. A sorted-array index is the rank, paid for with O(n) inserts.",
     "synthesis": { "justification": "Cross-language synthesis from the family's per-language reference tables; no single official-doc section states the combined claim." }
   },
   {
@@ -2984,10 +2985,10 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "strings",
     "question": "len/length of an astral emoji is 1 in which language's model?",
     "options": [
-      "Python len(s) — code points",
-      "Java String.length()",
+      "Python len(s)",
+      "Java s.length()",
       "JavaScript s.length",
-      "Go len(s) — bytes"
+      "Go len(s)"
     ],
     "correct": 0,
     "explanation": "Python counts code points. Java/JS count UTF-16 units (2), Go/C++ count bytes (4 for UTF-8). None counts grapheme clusters.",
@@ -2999,12 +3000,12 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "question": "C++ s.find(t) absent result must be compared to:",
     "options": [
       "-1",
-      "string::npos (documented)",
+      "std::string::npos",
       "nullptr",
       "s.size()"
     ],
     "correct": 1,
-    "explanation": "npos is the sentinel; -1 comparison is the pitfall the table names. Java/Python/Go/JS searches do return -1.",
+    "explanation": "npos is the sentinel; comparing against -1 by habit is the pitfall. Java/Python/Go/JS searches do return -1.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "String reference" }, { "sourceId": "cppreference", "locator": "std::basic_string" }, { "sourceId": "oracle-java-api", "locator": "java.lang.String / StringBuilder" }, { "sourceId": "python-docs", "locator": "Built-in Types" }, { "sourceId": "go-docs", "locator": "strings / bytes / unicode/utf8 / strconv" }]
   },
   {
@@ -3012,13 +3013,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "strings",
     "question": "Which concatenation advice is portable across the immutable-string languages?",
     "options": [
-      "s += piece in a loop; engines optimize it",
-      "Use + with reserve()",
-      "Collect parts and join / use a builder; loop += is quadratic in the documented model (JS rope speed is implementation-specific)",
-      "Intern each piece"
+      "Append with += in a loop and rely on engine tuning",
+      "Call reserve() up front and then append with +",
+      "Collect the parts, then join or use a builder",
+      "Intern each piece before concatenating it on"
     ],
     "correct": 2,
-    "explanation": "StringBuilder/join, ''.join, strings.Builder/Join, parts.join. C++ is the mutable exception: reserve then +=.",
+    "explanation": "StringBuilder/join, ''.join, strings.Builder/Join, parts.join: loop += is quadratic in the immutable-string model, and JS rope speed is engine-specific. C++ is the mutable exception: reserve then +=.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::basic_string" }, { "sourceId": "oracle-java-api", "locator": "java.lang.String / StringBuilder" }]
   },
   {
@@ -3026,13 +3027,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "strings",
     "question": "Go substring retention: a small slice of a huge string kept long-term should be:",
     "options": [
-      "Kept as-is; substrings copy",
-      "Converted with string(65)",
-      "Ranged over to copy runes",
-      "strings.Clone'd, because slicing shares/retains the parent backing (documented byte-slice semantics)"
+      "Kept as-is, since slicing already copies the bytes",
+      "Converted with string() applied to its first byte",
+      "Ranged over so each rune is read into the cache",
+      "Copied out with strings.Clone before storing"
     ],
     "correct": 3,
-    "explanation": "Go string slicing is O(1) sharing; Clone detaches. C++ analogue is dangling string_view; JS V8 slice retention is implementation-specific.",
+    "explanation": "Go string slicing is O(1) and shares the parent's backing bytes, so the large string stays alive; Clone detaches. The C++ analogue is a dangling string_view; JS V8 slice retention is implementation-specific.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "String reference" }, { "sourceId": "cppreference", "locator": "std::basic_string" }, { "sourceId": "go-docs", "locator": "strings / bytes / unicode/utf8 / strconv" }]
   },
   {
@@ -3041,12 +3042,12 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "question": "Java queue/stack work should default to:",
     "options": [
       "ArrayDeque",
-      "LinkedList, because it implements Deque",
-      "Legacy Stack",
+      "LinkedList",
+      "Stack",
       "PriorityQueue"
     ],
     "correct": 0,
-    "explanation": "Tables direct queue/stack/deque to ArrayDeque (documented amortized O(1) ends, no nulls).",
+    "explanation": "ArrayDeque is the default for queue, stack and deque work: amortized O(1) ends, no nulls. LinkedList also implements Deque and Stack is legacy.",
     "sourceRefs": [{ "sourceId": "oracle-java-api", "locator": "LinkedList, Deque, ListIterator" }]
   },
   {
@@ -3054,13 +3055,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "linked-lists",
     "question": "Java LinkedList is still the choice when you need:",
     "options": [
-      "Fastest queue ends",
-      "Held-ListIterator middle edits, null elements, or List+Deque in one type",
-      "Null rejection",
-      "Amortized O(1) ends"
+      "The fastest possible operations at both queue ends",
+      "Middle edits through a held ListIterator position",
+      "A container that rejects null elements on insert",
+      "Constant-time access to elements by their index"
     ],
     "correct": 1,
-    "explanation": "LinkedList's niche is iterator-position edits/nulls/combined interfaces, not queue/stack defaults.",
+    "explanation": "LinkedList's niche is edits at a held iterator position, null elements, or List plus Deque in one type, not queue/stack defaults.",
     "sourceRefs": [{ "sourceId": "oracle-java-api", "locator": "LinkedList, Deque, ListIterator" }]
   },
   {
@@ -3068,27 +3069,27 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "linked-lists",
     "question": "C++ list splice of a range from another list is:",
     "options": [
-      "Always O(1)",
-      "O(range) for the range form (documented); single-element splice is the O(1) relink",
-      "UB in all forms",
-      "O(n log n)"
+      "O(1) for any range, since only links change",
+      "Linear in the size of the moved range",
+      "Undefined behavior across two distinct lists",
+      "O(n log n), as nodes are re-sorted on insert"
     ],
     "correct": 1,
-    "explanation": "Range splice must count/validate in the general form; LRU splice(begin,list,it) single-element is the idiom.",
+    "explanation": "The range form from another list must count the moved elements. Single-element splice is the O(1) relink used in LRU: splice(begin, list, it).",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::list / std::forward_list" }]
   },
   {
     "id": "lib-linked-lists-q03",
     "unitId": "linked-lists",
-    "question": "Python OrderedDict.move_to_end cost label in the tables:",
+    "question": "What do the Python docs state about OrderedDict.move_to_end cost?",
     "options": [
-      "documented O(1) bound",
-      "implementation-note",
-      "not-guaranteed — formal bound not stated in docs, designed for frequent reordering",
-      "theory O(n)"
+      "A worst-case O(1) bound in the method entry",
+      "An amortized O(log n) bound for relinking",
+      "No formal bound, only a fast-reorder design",
+      "A linear O(n) bound as entries are shifted"
     ],
     "correct": 2,
-    "explanation": "Label honestly: docs state no formal bound. deque ends by contrast are 'approximately O(1)' in docs' wording (documented).",
+    "explanation": "The docs state no formal bound, only that OrderedDict is designed to be good at reordering. deque ends by contrast are 'approximately O(1)' in the docs' wording.",
     "sourceRefs": [{ "sourceId": "python-docs", "locator": "collections.deque / OrderedDict" }]
   },
   {
@@ -3096,13 +3097,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "linked-lists",
     "question": "JS Map LRU refresh on hit requires:",
     "options": [
-      "m.set(k,v) again; update moves it to newest",
-      "Sorting keys",
-      "m.size() to check capacity",
-      "delete+set; update alone keeps position (documented insertion-order semantics)"
+      "m.set(k, v) on the existing key",
+      "Sorting the keys after each hit",
+      "m.get(k) on the existing key",
+      "m.delete(k) then m.set(k, v)"
     ],
     "correct": 3,
-    "explanation": "Re-set keeps position; delete+re-set appends at newest end. size is a property, not a method.",
+    "explanation": "Re-setting or reading a key keeps its position in insertion order; delete then set appends it at the newest end.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Map" }]
   },
   {
@@ -3111,12 +3112,12 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "question": "JavaScript (1<<31) is:",
     "options": [
       "2147483648",
-      "-2147483648 — 32-bit coercion (documented)",
-      "TypeError",
-      "4294967296"
+      "-2147483648",
+      "2147483647",
+      "-2147483647"
     ],
     "correct": 1,
-    "explanation": "Number bitwise ops coerce to Int32; >>>0 reinterprets unsigned. Use BigInt beyond 31 bits.",
+    "explanation": "Number bitwise operators coerce to Int32, so the top bit is the sign; >>>0 reinterprets as unsigned. Use BigInt beyond 31 bits.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "bitwise operators" }]
   },
   {
@@ -3126,8 +3127,8 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "options": [
       "4294967296",
       "0",
-      "1 — shift count mod 32 (documented)",
-      "TypeError"
+      "1",
+      "-1"
     ],
     "correct": 2,
     "explanation": "Shift counts are taken mod 32, so shifting by 32 is shifting by 0.",
@@ -3136,15 +3137,15 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
   {
     "id": "lib-bitsets-bit-operations-q02",
     "unitId": "bitsets-bit-operations",
-    "question": "Python ~0 and fixed-width complement:",
+    "question": "In Python, ~0 evaluates to:",
     "options": [
-      "0",
-      "-1; infinite sign-bit model — mask to width yourself (documented)",
-      "ValueError",
+      "4294967295",
+      "-1",
+      "-0",
       "255"
     ],
     "correct": 1,
-    "explanation": "~x=-x-1. No wraparound; apply & ((1<<w)-1).",
+    "explanation": "~x = -x-1 under Python's infinite sign-bit model. There is no wraparound; mask with & ((1<<w)-1) for a fixed width.",
     "sourceRefs": [{ "sourceId": "python-docs", "locator": "Numeric Types" }]
   },
   {
@@ -3153,7 +3154,7 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "question": "Which dynamic/growable bitset is a documented stdlib type?",
     "options": [
       "C++ std::dynamic_bitset",
-      "Go bits.Set",
+      "Go math/bits.Set",
       "Java java.util.BitSet",
       "JavaScript BitSet"
     ],
@@ -3168,11 +3169,11 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "options": [
       "-1",
       "0",
-      "Undefined behavior",
-      "The width (32/64) (documented)"
+      "1",
+      "The type's bit width"
     ],
     "correct": 3,
-    "explanation": "Zero input is defined as width in both. C++ countr_zero(0) likewise returns the width in <bit> semantics per tables' family.",
+    "explanation": "Zero input is defined to return the width (32 or 64) in both. C++ countr_zero(0) likewise returns the width.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::bitset" }, { "sourceId": "oracle-java-api", "locator": "java.util.BitSet" }, { "sourceId": "go-docs", "locator": "math/bits" }]
   },
   {
@@ -3180,13 +3181,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "numeric-math",
     "question": "Python -7 // 2 and -7 % 2 are:",
     "options": [
-      "-4 and 1 (floor division, remainder follows divisor, documented)",
-      "-3 and -1 (truncating)",
+      "-4 and 1",
+      "-3 and -1",
       "-3 and 1",
       "-4 and -1"
     ],
     "correct": 0,
-    "explanation": "Python floors. C++/Java/Go/JS % remainder follows the dividend; Java floorMod gives the Python-like result.",
+    "explanation": "Python floors the quotient and the remainder follows the divisor. C++/Java/Go/JS % follows the dividend; Java floorMod gives the Python-like result.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Number.MAX_SAFE_INTEGER, Number.EPSILON, Math.trunc/floor/round, BigInt and BigInt.asIntN" }, { "sourceId": "cppreference", "locator": "arithmetic operators, <numeric> gcd/lcm, <cmath> pow/abs/floor/ceil" }, { "sourceId": "oracle-java-api", "locator": "java.lang.Math, java.math.BigInteger, Integer/Long bounds and unsigned helpers." }, { "sourceId": "python-docs", "locator": "math module, built-in functions, built-in types" }, { "sourceId": "go-docs", "locator": "integer wraparound, truncating division, MIN/-1, float formats, platform-sized int" }]
   },
   {
@@ -3195,12 +3196,12 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "question": "Java Math.abs(Integer.MIN_VALUE) returns:",
     "options": [
       "2147483648",
-      "Integer.MIN_VALUE itself (documented)",
-      "0",
-      "Throws ArithmeticException"
+      "Integer.MIN_VALUE",
+      "Integer.MAX_VALUE",
+      "An ArithmeticException"
     ],
     "correct": 1,
-    "explanation": "No positive counterpart exists; absExact (Java 15) throws instead. C++ abs(INT_MIN) is UB.",
+    "explanation": "No positive counterpart exists, so the negative value comes back unchanged; absExact (Java 15) throws instead. C++ abs(INT_MIN) is UB.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "arithmetic operators, <numeric> gcd/lcm, <cmath> pow/abs/floor/ceil" }, { "sourceId": "oracle-java-api", "locator": "java.lang.Math, java.math.BigInteger, Integer/Long bounds and unsigned helpers." }]
   },
   {
@@ -3208,13 +3209,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "numeric-math",
     "question": "Exact modular exponentiation out of the box in Python:",
     "options": [
-      "math.pow with modulus",
-      "pow(a, e, m) three-argument form (documented)",
-      "a ** e % m is the only form",
-      "numpy required"
+      "math.pow(a, e) % m",
+      "pow(a, e, m)",
+      "math.fmod(a ** e, m)",
+      "numpy.power(a, e) % m"
     ],
     "correct": 1,
-    "explanation": "Python three-arg pow is documented exact modular exponentiation.",
+    "explanation": "Python's three-argument pow performs exact modular exponentiation on integers.",
     "sourceRefs": [{ "sourceId": "python-docs", "locator": "math module, built-in functions, built-in types" }]
   },
   {
@@ -3223,12 +3224,12 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "question": "Exact modular exponentiation out of the box in Java:",
     "options": [
       "Math.pow on doubles",
-      "BigInteger.modPow (documented)",
-      "Integer.modPow",
-      "No facility; hand-roll only"
+      "BigInteger.modPow",
+      "Math.floorMod of Math.pow",
+      "Long.remainderUnsigned"
     ],
     "correct": 1,
-    "explanation": "BigInteger.modPow is documented. C++/JS hand-roll; JS Math refuses BigInt and Math.pow is double.",
+    "explanation": "BigInteger.modPow is the built-in. Math.pow works in doubles and loses exactness; C++ and JS require a hand-rolled version.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Number.MAX_SAFE_INTEGER, Number.EPSILON, Math.trunc/floor/round, BigInt and BigInt.asIntN" }, { "sourceId": "cppreference", "locator": "arithmetic operators, <numeric> gcd/lcm, <cmath> pow/abs/floor/ceil" }, { "sourceId": "oracle-java-api", "locator": "java.lang.Math, java.math.BigInteger, Integer/Long bounds and unsigned helpers." }]
   },
   {
@@ -3236,13 +3237,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "numeric-math",
     "question": "JavaScript integers past 2^53:",
     "options": [
-      "Wrap two's-complement",
-      "Throw RangeError",
-      "Become BigInt automatically",
-      "Merge/round — safe integers end at 2^53-1 (documented); use BigInt for exact work"
+      "Wrap around in two's complement",
+      "Throw a RangeError on overflow",
+      "Promote to BigInt automatically",
+      "Silently round to nearby values"
     ],
     "correct": 3,
-    "explanation": "Number is binary64. Bitwise ops additionally truncate to 32 bits.",
+    "explanation": "Number is binary64, so integers are safe only up to 2^53-1; use BigInt for exact work. Bitwise ops additionally truncate to 32 bits.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Number.MAX_SAFE_INTEGER, Number.EPSILON, Math.trunc/floor/round, BigInt and BigInt.asIntN" }]
   },
   {
@@ -3250,13 +3251,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "random-shuffle",
     "question": "A die roll 1..6 in Python:",
     "options": [
-      "randint(1,6) — inclusive both ends",
-      "randrange(1,6)",
-      "random()*6 truncated",
-      "randint(0,6)"
+      "randint(1, 6)",
+      "randrange(1, 6)",
+      "int(random() * 6)",
+      "randint(0, 6)"
     ],
     "correct": 0,
-    "explanation": "randint is closed/inclusive; randrange is half-open like range.",
+    "explanation": "randint is closed at both ends; randrange is half-open like range.",
     "sourceRefs": [{ "sourceId": "python-docs", "locator": "random module" }]
   },
   {
@@ -3264,13 +3265,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "random-shuffle",
     "question": "A die roll 1..6 in Java:",
     "options": [
-      "nextInt(6) alone",
-      "nextInt(6)+1 — half-open bound",
-      "nextInt(1,6)",
+      "nextInt(6)",
+      "nextInt(6) + 1",
+      "nextInt(1, 6)",
       "nextInt(7)"
     ],
     "correct": 1,
-    "explanation": "nextInt(bound) is half-open [0,bound). C++ uniform_int_distribution(0,6) likewise has seven outcomes, wrong for indices 0..5.",
+    "explanation": "nextInt(bound) is half-open [0,bound), as is nextInt(origin,bound). C++ uniform_int_distribution(0,6) by contrast is closed and has seven outcomes.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::shuffle / std::sample" }, { "sourceId": "oracle-java-api", "locator": "java.util.Random rejection algorithm, thread-safe with contention)" }]
   },
   {
@@ -3279,12 +3280,12 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "question": "Seeded shuffle golden output in tests is portable for:",
     "options": [
       "C++ std::shuffle across standard libraries",
-      "Java Random with same seed+calls (documented identical stream)",
-      "Python shuffle across versions",
-      "JavaScript Math.random with a seed"
+      "Java Random with the same seed and calls",
+      "Python random.shuffle across any versions",
+      "JavaScript Math.random with a fixed seed"
     ],
     "correct": 1,
-    "explanation": "Java Random stream is specified. C++ mapping and Python shuffle stream are not-guaranteed across libraries/versions; Math.random cannot be seeded.",
+    "explanation": "The java.util.Random stream is specified. C++ shuffle mapping and the Python shuffle stream are not guaranteed across libraries or versions; Math.random cannot be seeded.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::shuffle / std::sample" }, { "sourceId": "oracle-java-api", "locator": "java.util.Random rejection algorithm, thread-safe with contention)" }, { "sourceId": "python-docs", "locator": "random module" }]
   },
   {
@@ -3292,13 +3293,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "random-shuffle",
     "question": "JS arr.sort(() => Math.random()-0.5) is:",
     "options": [
-      "Uniform Fisher-Yates",
-      "Uniform since ES2019 stability",
-      "Biased, engine-dependent (not-guaranteed) — hand-roll Fisher-Yates",
-      "Cryptographically secure"
+      "A uniform shuffle equivalent to Fisher-Yates",
+      "Uniform as long as the engine's sort is stable",
+      "Biased, with results that depend on the engine",
+      "Cryptographically secure on modern engines"
     ],
     "correct": 2,
-    "explanation": "Comparator inconsistency breaks uniformity. Fisher-Yates j=floor(rand()*(i+1)) is the theory-correct form.",
+    "explanation": "An inconsistent comparator breaks uniformity. Hand-roll Fisher-Yates with j = floor(rand()*(i+1)).",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Math.random, seed cannot be chosen/reset, not cryptographically secure)" }]
   },
   {
@@ -3306,13 +3307,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "random-shuffle",
     "question": "Tokens/secrets should use:",
     "options": [
-      "mt19937 seeded from time",
-      "Math.random",
-      "Go math/rand/v2 global",
-      "secrets / SecureRandom / crypto/rand / crypto.getRandomValues+rejection per language (documented guidance)"
+      "A Mersenne Twister freshly seeded from the time",
+      "The runtime's default Math.random-style generator",
+      "The global generator from a math/rand/v2 package",
+      "The platform's cryptographic random source"
     ],
     "correct": 3,
-    "explanation": "General PRNGs are predictable/state-recoverable; tables direct secrets to the crypto facilities.",
+    "explanation": "General PRNGs are predictable or state-recoverable. Use secrets, SecureRandom, crypto/rand or crypto.getRandomValues with rejection sampling.",
     "synthesis": { "justification": "Cross-language synthesis from the family's per-language reference tables; no single official-doc section states the combined claim." }
   },
   {
@@ -3320,13 +3321,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "graph-helpers",
     "question": "Python adjacency g=[[]]*n then g[0].append(1) results in:",
     "options": [
-      "Every row gains it — one aliased inner list",
-      "Only g[0] gains the edge",
-      "TypeError",
-      "A copy-on-write row"
+      "Every row gaining the value 1",
+      "Only g[0] gaining the value 1",
+      "A TypeError on the append call",
+      "Row 0 copied first, then changed"
     ],
     "correct": 0,
-    "explanation": "[[]]*n repeats the same list object. Use [[] for _ in range(n)]; JS analogue is fill([]) vs Array.from factory.",
+    "explanation": "[[]]*n repeats one list object. Use [[] for _ in range(n)]; the JS analogue is fill([]) versus an Array.from factory.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Map / Set" }, { "sourceId": "python-docs", "locator": "collections.deque / defaultdict ends" }]
   },
   {
@@ -3334,13 +3335,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "graph-helpers",
     "question": "BFS visited should be marked:",
     "options": [
-      "On dequeue, to save memory",
-      "On enqueue/push, so each vertex enters the frontier once",
-      "After exploring neighbors",
-      "Only for the source"
+      "When it is dequeued, to save memory",
+      "When it is pushed onto the frontier",
+      "After all its neighbors are explored",
+      "When a later level first expands it"
     ],
     "correct": 1,
-    "explanation": "Marking on dequeue lets duplicates flood the frontier in all five idioms.",
+    "explanation": "Marking on enqueue means each vertex enters the frontier once; marking on dequeue lets duplicates flood it.",
     "synthesis": { "justification": "Cross-language synthesis from the family's per-language reference tables; no single official-doc section states the combined claim." }
   },
   {
@@ -3348,13 +3349,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "graph-helpers",
     "question": "C++ Dijkstra priority_queue without greater<> is:",
     "options": [
-      "A min-heap by pair order",
-      "Undefined behavior",
-      "A max-heap — largest pair on top (documented default)",
-      "Sorted order iterable"
+      "A min-heap keyed by the pair's order",
+      "Undefined behavior for pair elements",
+      "A max-heap with the largest pair on top",
+      "A container iterable in sorted order"
     ],
     "correct": 2,
-    "explanation": "Default Compare=less gives max-heap; pair<dist,node> with greater<> is the idiom.",
+    "explanation": "Default Compare=less gives a max-heap; pair<dist,node> with greater<> is the idiom.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "std::vector / queue / stack / priority_queue" }]
   },
   {
@@ -3362,13 +3363,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "graph-helpers",
     "question": "Deterministic vertex iteration from a Go map adjacency requires:",
     "options": [
-      "Range order, which is insertion order",
-      "Using map[int][]int instead of [][]int",
-      "fmt printing, which sorts traversal",
-      "Sorting keys explicitly; map iteration is unspecified/randomized (documented)"
+      "Ranging directly, as order follows insertion",
+      "Using map[int][]int with a capacity hint",
+      "Printing with fmt, which sorts the traversal",
+      "Collecting and sorting the keys first"
     ],
     "correct": 3,
-    "explanation": "Sort keys for output/traversal determinism. Python dict and JS Map do guarantee insertion order.",
+    "explanation": "Map iteration order is unspecified and randomized, so sort keys for deterministic traversal. Python dict and JS Map do guarantee insertion order.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Map / Set" }, { "sourceId": "python-docs", "locator": "collections.deque / defaultdict ends" }, { "sourceId": "go-docs", "locator": "slices, append, make, map types, range" }]
   },
   {
@@ -3376,13 +3377,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "fast-io-parsing",
     "question": "Java nextInt() followed by nextLine() typically returns:",
     "options": [
-      "The remainder of the current line (often empty) — token/line mixing trap",
-      "The next full line",
-      "Null",
-      "Throws NoSuchElementException"
+      "The rest of the current line, often empty",
+      "The whole line that follows the number's line",
+      "A null reference, since input is mid-line",
+      "A NoSuchElementException at the line break"
     ],
     "correct": 0,
-    "explanation": "Token reads leave the line terminator/remainder pending. Consume it or stay in one mode.",
+    "explanation": "Token reads leave the line terminator or remainder pending. Consume it or stay in one mode.",
     "sourceRefs": [{ "sourceId": "oracle-java-api", "locator": "BufferedReader/StringTokenizer/Scanner" }]
   },
   {
@@ -3390,13 +3391,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "fast-io-parsing",
     "question": "Go bufio.Scanner default token limit trap:",
     "options": [
-      "Scanner reads whole input always",
-      "Tokens over 64KiB stop scanning with ErrTooLong unless Buffer is raised and Err checked (documented)",
-      "ScanWords is the default split",
-      "Bytes() copies each token"
+      "The Scanner always buffers the whole input first",
+      "A token over the 64KiB default stops the scan",
+      "The default split yields words, breaking lines",
+      "Bytes() copies each token, exhausting memory"
     ],
     "correct": 1,
-    "explanation": "Default split is ScanLines; Bytes aliases the buffer and is invalidated by next Scan.",
+    "explanation": "An oversized token ends scanning with ErrTooLong unless Buffer is raised, so check Err. Default split is ScanLines; Bytes aliases the buffer and is invalidated by the next Scan.",
     "sourceRefs": [{ "sourceId": "oracle-java-api", "locator": "BufferedReader/StringTokenizer/Scanner" }, { "sourceId": "go-docs", "locator": "pkg.go.dev/bufio" }]
   },
   {
@@ -3404,27 +3405,27 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "fast-io-parsing",
     "question": "JS parseInt('12abc',10) vs Number('12abc'):",
     "options": [
-      "Both NaN",
-      "Both 12",
-      "parseInt prefix-parses to 12 masking garbage; Number is whole-string grammar giving NaN (documented)",
-      "parseInt throws"
+      "Both reject the string and yield NaN",
+      "Both read the leading digits and yield 12",
+      "parseInt yields 12; Number yields NaN",
+      "parseInt throws; Number yields 12"
     ],
     "correct": 2,
-    "explanation": "Use Number/BigInt for strict judge tokens; parseInt only when prefix semantics are intended.",
+    "explanation": "parseInt prefix-parses and masks trailing garbage; Number applies whole-string grammar. Use Number/BigInt for strict judge tokens.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "fs/readline/process/console" }]
   },
   {
     "id": "lib-fast-io-parsing-q04",
     "unitId": "fast-io-parsing",
-    "question": "Claim 'buffered path is N× faster than Scanner/cin/console.log' is labelled:",
+    "question": "A claim says buffered I/O is a fixed N× faster than Scanner/cin/console.log. What actually holds?",
     "options": [
-      "documented",
-      "implementation-note",
-      "theory with a bound",
-      "not-guaranteed — mechanism documented, ratio not"
+      "The ratio is stated in each library's reference",
+      "The ratio is fixed by the default buffer size",
+      "The ratio follows from asymptotic complexity",
+      "The mechanism is real; no set ratio is promised"
     ],
     "correct": 3,
-    "explanation": "All five fast-io tables refuse speed ratios. Benchmark on the target instead of quoting a factor.",
+    "explanation": "The buffering mechanism is documented but no speed ratio is. Benchmark on the target instead of quoting a factor.",
     "sourceRefs": [{ "sourceId": "node-docs", "locator": "fs/readline/process/console" }, { "sourceId": "cppreference", "locator": "ios_base::sync_with_stdio, basic_ios::tie, endl" }, { "sourceId": "oracle-java-api", "locator": "BufferedReader/StringTokenizer/Scanner" }]
   },
   {
@@ -3432,13 +3433,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "iteration-combinators",
     "question": "Python groupby on unsorted data groups:",
     "options": [
-      "Consecutive runs only — sort first for global groups (documented)",
-      "Globally by key",
-      "By hash bucket",
-      "Nothing; it throws"
+      "Only consecutive runs of equal keys",
+      "All items sharing a key, globally",
+      "Items that land in one hash bucket",
+      "Nothing, since it raises on disorder"
     ],
     "correct": 0,
-    "explanation": "groupby is run-length grouping. Java groupingBy / JS Map.groupBy are the global forms.",
+    "explanation": "groupby is run-length grouping, so sort first for global groups. Java groupingBy and JS Map.groupBy are the global forms.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Iteration protocols, Symbol.iterator, function*" }, { "sourceId": "oracle-java-api", "locator": "Stream, IntStream, Collectors" }, { "sourceId": "python-docs", "locator": "itertools" }]
   },
   {
@@ -3446,13 +3447,13 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "iteration-combinators",
     "question": "Second pass over a Python generator / JS spent generator yields:",
     "options": [
-      "The same values again",
-      "Silently empty — iterators are single-pass (documented semantics)",
-      "TypeError always",
-      "Values in reverse"
+      "The same values, from the start",
+      "No values, with no error raised",
+      "A TypeError on the first next()",
+      "The same values in reverse order"
     ],
     "correct": 1,
-    "explanation": "Materialize to a list/array for reuse. Java stream reuse may throw IllegalStateException instead.",
+    "explanation": "Iterators are single-pass; materialize to a list/array for reuse. Java stream reuse may throw IllegalStateException instead.",
     "sourceRefs": [{ "sourceId": "mdn-javascript", "locator": "Iteration protocols, Symbol.iterator, function*" }, { "sourceId": "oracle-java-api", "locator": "Stream, IntStream, Collectors" }, { "sourceId": "python-docs", "locator": "itertools" }]
   },
   {
@@ -3460,27 +3461,49 @@ export const LIBRARY_QUIZ: QuizQuestion[] = [
     "unitId": "iteration-combinators",
     "question": "C++ accumulate(first,last,0) over large ints traps because:",
     "options": [
-      "accumulate is parallel",
-      "It skips the first element",
-      "Init type is the result type — int init overflows; widen the init (documented)",
-      "It requires sorted input"
+      "accumulate may reorder the additions in parallel",
+      "accumulate skips the first element of the range",
+      "The int initial value fixes the running sum's type",
+      "accumulate overflows unless the input is sorted"
     ],
     "correct": 2,
-    "explanation": "Use 0LL/double init as appropriate. reduce additionally may reassociate floating-point.",
+    "explanation": "The init type is the result type, so an int init overflows; use 0LL or a double init as appropriate. reduce additionally may reassociate floating-point.",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "Ranges library, iota/filter/transform views" }]
   },
   {
     "id": "lib-iteration-combinators-q04",
     "unitId": "iteration-combinators",
-    "question": "Which combinator is stdlib-direct only in Python among these tables?",
+    "question": "Which operation is a direct stdlib facility in Python but largely hand-rolled in C++, Java, Go and JavaScript?",
     "options": [
-      "filter/map",
-      "accumulate/reduce",
-      "enumerate/zip-style pairing in some form",
-      "itertools.permutations/combinations/product"
+      "Element-wise filtering and mapping",
+      "Folding with accumulate or reduce",
+      "Sorting by a caller-supplied order",
+      "Generating combinations and products"
     ],
     "correct": 3,
-    "explanation": "Others hand-roll permutations (C++ next_permutation is the partial exception for permutations only).",
+    "explanation": "itertools provides permutations, combinations and product. The others hand-roll them (C++ next_permutation is the partial exception, for permutations only).",
     "sourceRefs": [{ "sourceId": "cppreference", "locator": "Ranges library, iota/filter/transform views" }, { "sourceId": "python-docs", "locator": "itertools" }]
   }
 ]
+
+/**
+ * Options are shuffled deterministically per item (seeded by item
+ * id) at export: authored key positions ran A→D non-decreasing
+ * within families, and the Library practice component renders
+ * options in data order, so authored order was displayed order
+ * (Dec 30, 2026 audit F-38). Question order stays authored;
+ * correct indexes are remapped to the shuffled options.
+ */
+export const LIBRARY_QUIZ: QuizQuestion[] = LIBRARY_QUIZ_ROWS.map(
+  (q) => {
+    const optionOrder = shuffled(
+      q.options.map((_, i) => i),
+      `library:options:${q.id}`,
+    )
+    return {
+      ...q,
+      options: optionOrder.map((i) => q.options[i]),
+      correct: optionOrder.indexOf(q.correct),
+    }
+  },
+)

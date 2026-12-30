@@ -88,6 +88,10 @@ import {
 	GPU_PLATFORM_CARDS,
 	GPU_PLATFORM_QUIZ,
 } from "../src/lib/study/gpu/platform-assessment";
+import {
+	quizCueErrors,
+	quizLetterReferenceErrors,
+} from "../src/lib/study/quiz-cue-logic";
 
 
 // Content integrity: vetted-source rule + judging completeness.
@@ -693,7 +697,8 @@ test("mobile content integrity: units, plans, assessment, mixed practice", () =>
 		[...MOBILE_EXERCISES.map((e) => e.id), ...MOBILE_PRACTICE.map((p) => p.id)],
 		"mobile practice ids",
 	);
-	// Roadmap Module 5 M1-M11 (~55h); Accelerated = M1, M2, M3, M4, M6.
+	// Roadmap Module 5 M1-M11 (~55h); Accelerated = M1-M6 (M5 persistence
+	// is M6's stated prerequisite, F-47).
 	expect(MOBILE_UNITS.length).toBe(11);
 	expect(MOBILE_UNITS.reduce((sum, u) => sum + u.hours, 0)).toBe(55);
 	expect(MOBILE_UNITS.filter((u) => u.accelerated).map((u) => u.id)).toEqual([
@@ -701,6 +706,7 @@ test("mobile content integrity: units, plans, assessment, mixed practice", () =>
 		"mobile-ui-architecture",
 		"state-navigation-architecture",
 		"networking-caching-api-clients",
+		"persistence-local-data",
 		"offline-first-sync",
 	]);
 	expect([...new Set(MOBILE_UNITS.map((u) => u.module))]).toEqual([
@@ -894,12 +900,14 @@ test("distributed-deep content integrity: units, plans, mixed practice, caveats"
 		DISTRIBUTED_UNITS.reduce((sum, u) => sum + u.hours, 0),
 		"roadmap Module 6 total hours",
 	).toBe(81);
-	// Accelerated = D1, D2, D5, D6 (roadmap Module 6).
+	// Accelerated = D1, D2, D4, D5, D6 (roadmap Module 6; D4 causality
+	// is D5's stated prerequisite, F-47).
 	expect(
 		DISTRIBUTED_UNITS.filter((u) => u.accelerated).map((u) => u.id),
 	).toEqual([
 		"models-impossibility-results",
 		"paxos-viewstamped-replication-epaxos",
+		"time-causality-consistent-snapshots",
 		"consistency-models-formally",
 		"crdts-coordination-free-computation",
 	]);
@@ -979,4 +987,28 @@ test("distributed-deep content integrity: units, plans, mixed practice, caveats"
 			rubricAttempts: [{ prompt_id: "distributed-classify-claims" }],
 		})?.href,
 	).toBe("/distributed-deep/practice/distributed-ex-paxos-simulation");
+});
+
+test("quiz banks carry no length/wording answer cue (F-38/F-39)", () => {
+	// Dec 30, 2026 external audits: correct option uniquely longest
+	// in 713/876 items whole-set. Every bank must stay under the
+	// cue limits in quiz-cue-logic.ts, and explanations must not
+	// reference fixed option letters (options shuffle at display).
+	const banks = {
+		"system-design": QUIZ,
+		dsa: DSA_QUIZ,
+		leadership: LEADERSHIP_QUIZ,
+		"ai-engineering": AI_QUIZ,
+		gpu: GPU_QUIZ,
+		mobile: MOBILE_QUIZ,
+		reliability: RELIABILITY_QUIZ,
+		distributed: DISTRIBUTED_QUIZ,
+		library: LIBRARY_QUIZ,
+		"gpu-platforms": GPU_PLATFORM_QUIZ,
+	};
+	const errors = Object.entries(banks).flatMap(([name, bank]) => [
+		...quizCueErrors(name, bank),
+		...quizLetterReferenceErrors(name, bank),
+	]);
+	expect(errors).toEqual([]);
 });

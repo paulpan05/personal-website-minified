@@ -106,7 +106,13 @@ function isActive(pathname: string, entry: NavEntry): boolean {
 }
 
 function AccountLink() {
+  const pathname = usePathname()
   const [signedIn, setSignedIn] = useState<boolean | null>(null)
+  const [next, setNext] = useState(pathname)
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
+    setNext(`${window.location.pathname}${window.location.search}`)
+  }, [pathname])
   useEffect(() => {
     void (async () => {
       try {
@@ -120,15 +126,14 @@ function AccountLink() {
       }
     })()
   }, [])
-  if (signedIn === null) return null
+  // Rendered in SSR/no-JS output as Sign in (F-33) and pinned
+  // outside the phone Menu (no `collapsible`, F-36); swaps to
+  // Account once the session check lands. Sign-in carries the
+  // current page as `next` (F-18).
   return signedIn ? (
-    <Link href="/account" className="collapsible">
-      Account
-    </Link>
+    <Link href="/account">Account</Link>
   ) : (
-    <Link href="/sign-in" className="collapsible">
-      Sign in
-    </Link>
+    <Link href={`/sign-in?next=${encodeURIComponent(next)}`}>Sign in</Link>
   )
 }
 
@@ -260,7 +265,7 @@ function StudyNav({ parentSite }: { parentSite: ParentSite }) {
         })}
         <MoreSections pathname={pathname} onNavigate={() => setMenuOpen(false)} />
         <AccountLink />
-        <a className="study-external" href={parentSite.href}>
+        <a className="study-external collapsible" href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
@@ -353,7 +358,7 @@ function CookingNav({ parentSite }: { parentSite: ParentSite }) {
           Add recipe
         </Link>
         <AccountLink />
-        <a className="study-external" href={parentSite.href}>
+        <a className="study-external collapsible" href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
@@ -444,7 +449,7 @@ function EtchNav({
           Daily quiz
         </Link>
         <AccountLink />
-        <a className="study-external" href={parentSite.href}>
+        <a className="study-external collapsible" href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
@@ -565,7 +570,7 @@ function WritingNav({
           Privacy
         </Link>
         {/* No sign-in/account link: Writing has no auth surface. */}
-        <a className="study-external" href={parentSite.href}>
+        <a className="study-external collapsible" href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
@@ -674,7 +679,7 @@ function ApologeticsNav({
           Units
         </Link>
         <AccountLink />
-        <a className="study-external" href={parentSite.href}>
+        <a className="study-external collapsible" href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>
@@ -774,7 +779,7 @@ function TravelNav({ parentSite }: { parentSite: ParentSite }) {
         ))}
         {/* No account/sign-in link: identity is Cloudflare Access,
             not the shared Better Auth surface. */}
-        <a className="study-external" href={parentSite.href}>
+        <a className="study-external collapsible" href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
       </span>

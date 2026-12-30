@@ -2718,8 +2718,8 @@ export const DSA_FLASHCARDS: Flashcard[] = [
   {
     "id": "dsa-card-bit-manipulation-cov1",
     "unitId": "bit-manipulation",
-    "front": "x & (x - 1) does what?",
-    "back": "Clears the lowest set bit of x; repeating it counts set bits in time proportional to their number (Warren Ch. 2, Ch. 5).",
+    "front": "Clearing vs isolating the lowest set bit: which expression does which?",
+    "back": "x & (x - 1) clears the lowest set bit; x & -x isolates it (two's complement). Repeating the first counts set bits in time proportional to their number (Warren Ch. 2, Ch. 5).",
     "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
@@ -2841,7 +2841,7 @@ export const DSA_QUIZ: QuizQuestion[] = [
   {
     "id": "dsa-quiz-complexity-amortized-1",
     "unitId": "complexity-amortized",
-    "question": "A sequence of n operations costs O(n^2) total in the worst case, with most operations O(1). The amortized cost per operation is:",
+    "question": "A sequence of n operations costs O(n^2) total in the worst case, with most operations O(1). The tightest guaranteed amortized cost per operation is:",
     "options": [
       "O(1)",
       "O(n)",
@@ -2857,13 +2857,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "complexity-amortized",
     "question": "Amortized O(1) per operation means every individual operation is O(1). True or false?",
     "options": [
-      "True",
-      "False: individual operations may be expensive; the bound is on the average over a sequence",
-      "True only for dynamic arrays",
-      "True only in expectation"
+      "True: each operation in the sequence is O(1)",
+      "False: it bounds the average over a sequence",
+      "True, but only for doubling dynamic arrays",
+      "False: it bounds the mean over random inputs"
     ],
     "correct": 1,
-    "explanation": "Amortized analysis bounds total cost over a sequence; a single operation (e.g. a resize) can cost Θ(n).",
+    "explanation": "Amortized analysis bounds total cost over a sequence, so individual operations may be expensive: a single one (e.g. a resize) can cost Θ(n).",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
@@ -2871,10 +2871,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "complexity-amortized",
     "question": "Expected O(1) and amortized O(1) are synonyms. True or false?",
     "options": [
-      "True",
-      "False: expected averages over randomness; amortized bounds any sequence with no randomness assumed",
-      "True when inputs are random",
-      "True for hash tables only"
+      "True: both average the cost over many operations",
+      "False: only expected cost relies on randomness",
+      "True whenever the inputs are drawn at random",
+      "False: only amortized cost relies on randomness"
     ],
     "correct": 1,
     "explanation": "Expected cost averages over random choices/inputs; amortized cost is a worst-case-over-sequences guarantee.",
@@ -2885,10 +2885,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "complexity-amortized",
     "question": "Amortized bounds hold for any sequence of operations, with no randomness assumed. True or false?",
     "options": [
-      "False: they need random inputs",
+      "False: they assume the inputs are random",
       "False: they hold only in expectation",
-      "True",
-      "True only for sequences of equal operations"
+      "True: they are worst-case over sequences",
+      "False: they assume identical operations"
     ],
     "correct": 2,
     "explanation": "Amortized analysis is a worst-case-over-sequences guarantee; no input distribution is assumed.",
@@ -2899,13 +2899,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "complexity-amortized",
     "question": "Θ notation describes the average case. True or false?",
     "options": [
-      "True",
-      "False: Θ is a tight asymptotic bound; notation and case (worst/average/expected) are separate choices",
-      "True for Θ(n log n) sorts",
-      "False: Θ describes the worst case"
+      "True: Θ is reserved for the average case",
+      "False: Θ is a tight bound, for any chosen case",
+      "True: Θ averages the best and worst cases",
+      "False: Θ is reserved for the worst case"
     ],
     "correct": 1,
-    "explanation": "Θ says growth is tight up to constants; which case it bounds must be stated separately.",
+    "explanation": "Θ says growth is tight up to constants; notation and case (worst/average/expected) are separate choices, so which case it bounds must be stated separately.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
   },
   {
@@ -2913,13 +2913,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "arrays-strings",
     "question": "Range-sum queries over a static array, many queries: best preprocessing?",
     "options": [
-      "Sort the array",
-      "Prefix sums, O(1) per query",
-      "Hash set of values",
-      "Binary search tree"
+      "Sort the array once",
+      "Store all prefix sums",
+      "Hash all the values",
+      "Build a search tree"
     ],
     "correct": 1,
-    "explanation": "Prefix sums answer any range sum by one subtraction.",
+    "explanation": "Prefix sums answer any range sum in O(1) by one subtraction.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
   },
   {
@@ -2955,13 +2955,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "linked-lists",
     "question": "Slow/fast pointers detect a cycle because:",
     "options": [
-      "The fast pointer eventually reaches null",
-      "On a cycle, relative speed 1 guarantees the fast pointer laps the slow one",
-      "Hashing visited nodes is O(1) space",
-      "The list is sorted"
+      "The fast pointer reaches null inside any cycle",
+      "On a cycle, the gap closes by one node each step",
+      "The slow pointer records every node it has visited",
+      "On a cycle, the slow pointer stops at the entry"
     ],
     "correct": 1,
-    "explanation": "Relative motion closes the gap by one each step on a cycle.",
+    "explanation": "Relative speed is one node per step, so once both are on the cycle the fast pointer is guaranteed to meet the slow one.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
   },
   {
@@ -2983,10 +2983,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "stacks-queues",
     "question": "Queue via two stacks is O(1) amortized per dequeue if you:",
     "options": [
-      "Transfer on every operation",
+      "Transfer all items before and after every dequeue",
       "Transfer only when the out-stack is empty",
-      "Use recursion",
-      "Sort the stacks"
+      "Transfer one item on each enqueue operation",
+      "Transfer whenever the in-stack is the larger one"
     ],
     "correct": 1,
     "explanation": "Each element transfers at most once.",
@@ -2997,13 +2997,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "hash-tables",
     "question": "Load factor α = n/m growing without resizing causes:",
     "options": [
-      "Expected O(1 + α) search to degrade",
-      "Faster search",
-      "Sorted iteration",
-      "O(log n) search"
+      "Longer expected searches",
+      "Fewer expected probes",
+      "Keys iterating in order",
+      "O(log n) worst-case search"
     ],
     "correct": 0,
-    "explanation": "Longer chains/probe sequences raise expected cost; resizing restores it.",
+    "explanation": "Expected search cost is O(1 + α), so longer chains or probe sequences raise it; resizing restores it.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
   },
   {
@@ -3011,10 +3011,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "hash-tables",
     "question": "Deleting in open addressing by simply clearing the slot is wrong because:",
     "options": [
-      "It wastes memory",
+      "The freed slot can never be reused by inserts",
       "It can break probe chains for other keys",
-      "Hashes change",
-      "Load factor rises"
+      "The hashes of the remaining keys would change",
+      "The load factor rises with each cleared slot"
     ],
     "correct": 1,
     "explanation": "Keys that probed past the slot become unreachable; use tombstones or rehashing.",
@@ -3053,10 +3053,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "balanced-trees",
     "question": "B-trees are preferred for disk-resident indexes because:",
     "options": [
-      "They are binary",
+      "Binary nodes keep each disk read very small",
       "High fan-out means few block reads per search",
-      "They need no balancing",
-      "Keys are hashed"
+      "They skip rebalancing, so writes stay local",
+      "Hashed keys let a search jump to one block"
     ],
     "correct": 1,
     "explanation": "Node size matched to block size minimizes I/O levels.",
@@ -3109,10 +3109,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "tries",
     "question": "Prefix counting in a trie is fast because:",
     "options": [
-      "Keys are hashed",
-      "All words with a prefix share the path to that prefix node",
-      "The trie is balanced",
-      "Alphabet is binary"
+      "Words are hashed by their prefix into one bucket",
+      "Words with a prefix share the path to its node",
+      "The trie stays height-balanced as words are added",
+      "Words are kept in a sorted array inside each node"
     ],
     "correct": 1,
     "explanation": "Shared prefixes are stored once; subtree counts give the answer at the prefix node.",
@@ -3137,10 +3137,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "sorting",
     "question": "Counting sort is linear only when:",
     "options": [
-      "Input is sorted",
-      "Key range is bounded comparably to n",
-      "n is a power of two",
-      "Keys are distinct"
+      "The input is already nearly in sorted order",
+      "The key range is bounded comparably to n",
+      "The keys are spread uniformly over any range",
+      "The keys are distinct, so no counts exceed one"
     ],
     "correct": 1,
     "explanation": "Its cost is O(n + range); a huge range destroys linearity.",
@@ -3165,10 +3165,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "binary-search",
     "question": "Searching on the answer requires the predicate to be:",
     "options": [
-      "Random",
+      "Unimodal over the range",
       "Monotone over the range",
-      "True everywhere",
-      "Evaluated in O(1)"
+      "True across the whole range",
+      "Computable in constant time"
     ],
     "correct": 1,
     "explanation": "Monotonicity makes the feasible set a suffix/prefix that halving can locate.",
@@ -3179,10 +3179,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "binary-search",
     "question": "lo + (hi - lo) / 2 is preferred over (lo + hi) / 2 because:",
     "options": [
-      "It is faster",
+      "It saves one arithmetic step",
       "It avoids fixed-width overflow",
-      "It rounds differently",
-      "It works on unsorted data"
+      "It rounds the midpoint upward",
+      "It tolerates unsorted input"
     ],
     "correct": 1,
     "explanation": "lo + hi can overflow; the difference form cannot when lo ≤ hi.",
@@ -3193,13 +3193,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "graphs-traversal",
     "question": "BFS gives shortest paths when:",
     "options": [
-      "Edges have positive weights",
-      "Graph is unweighted (unit edges)",
-      "Graph is a tree",
-      "Weights are distinct"
+      "All edge weights are positive",
+      "All edges have the same weight",
+      "The graph has no directed cycles",
+      "All edge weights are distinct"
     ],
     "correct": 1,
-    "explanation": "Layer-by-layer expansion orders vertices by edge count.",
+    "explanation": "With unit (equal) edge weights, layer-by-layer expansion orders vertices by path cost.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
   },
   {
@@ -3221,10 +3221,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "shortest-paths",
     "question": "Dijkstra can fail when:",
     "options": [
-      "Graph is dense",
-      "Negative edge weights exist",
-      "Source has degree 0",
-      "Weights are integers"
+      "The graph is very dense",
+      "Some edge weights are negative",
+      "The graph contains a cycle",
+      "Several edge weights are equal"
     ],
     "correct": 1,
     "explanation": "A settled vertex could later be improved via a negative edge, breaking the greedy invariant.",
@@ -3249,10 +3249,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "minimum-spanning-trees",
     "question": "Kruskal adds an edge when its endpoints are:",
     "options": [
-      "Adjacent in sorted order",
+      "Both already visited",
       "In different components",
-      "The two smallest vertices",
-      "Already connected"
+      "The closest to the source",
+      "In the same component"
     ],
     "correct": 1,
     "explanation": "Different components means no cycle is formed.",
@@ -3265,8 +3265,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "options": [
       "Every cut's heaviest edge is in some MST",
       "Every cut's lightest edge is in some MST",
-      "MSTs are unique",
-      "MST paths are shortest paths"
+      "Every cycle's lightest edge is in every MST",
+      "Every vertex's heaviest edge is in no MST"
     ],
     "correct": 1,
     "explanation": "Lightest crossing edge is safe to include.",
@@ -3277,10 +3277,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "union-find",
     "question": "Path compression plus union by rank gives per-operation:",
     "options": [
-      "O(log n) worst case always",
+      "O(α(n)) worst case",
       "O(α(n)) amortized",
       "O(1) worst case",
-      "O(n) amortized"
+      "O(1) amortized"
     ],
     "correct": 1,
     "explanation": "Inverse-Ackermann amortized bound (CLRS Ch. 19).",
@@ -3291,13 +3291,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "union-find",
     "question": "Union-find is the wrong tool when the problem needs:",
     "options": [
-      "Incremental connectivity",
-      "Edge deletions splitting components",
-      "Kruskal cycle tests",
-      "Component counting under insertions"
+      "Connectivity as edges arrive",
+      "Splits after edge deletions",
+      "Cycle tests inside Kruskal",
+      "Component counts under unions"
     ],
     "correct": 1,
-    "explanation": "It supports insertions only; deletions need another approach.",
+    "explanation": "It supports merging only; edge deletions that split components need another approach.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
   },
   {
@@ -3333,10 +3333,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "dynamic-programming",
     "question": "Capacity-indexed knapsack DP is:",
     "options": [
-      "Polynomial in input bit length",
+      "Polynomial in bit length",
       "Pseudo-polynomial",
-      "Exponential always",
-      "Greedy"
+      "Strongly polynomial",
+      "Exponential in item count"
     ],
     "correct": 1,
     "explanation": "Polynomial in numeric capacity, exponential in its bit length.",
@@ -3347,10 +3347,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "dynamic-programming",
     "question": "Rolling-array space optimization is valid when:",
     "options": [
-      "Transitions reach back a bounded number of rows",
-      "n is small",
-      "Values are positive",
-      "Recursion is used"
+      "Transitions read a bounded number of earlier rows",
+      "The table has fewer rows than it has columns",
+      "All table values are non-negative and only increase",
+      "The recurrence is evaluated top-down with a memo"
     ],
     "correct": 0,
     "explanation": "Only the rows transitions read need to be kept.",
@@ -3361,10 +3361,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "greedy",
     "question": "Earliest-finish greedy solves:",
     "options": [
-      "Weighted interval scheduling",
-      "Maximum number of non-overlapping intervals",
-      "Knapsack",
-      "Shortest paths with negative edges"
+      "Maximizing total weight of compatible intervals",
+      "Maximizing the count of non-overlapping intervals",
+      "Minimizing the number of rooms to host all intervals",
+      "Maximizing total time covered by compatible intervals"
     ],
     "correct": 1,
     "explanation": "Exchange argument: earliest finish leaves maximal room.",
@@ -3375,10 +3375,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "greedy",
     "question": "A greedy rule is established by:",
     "options": [
-      "Testing many examples",
-      "An exchange argument or greedy-choice proof",
-      "Its O(n log n) runtime",
-      "Sorting first"
+      "Passing many randomized test cases",
+      "A greedy-choice (exchange) proof",
+      "Meeting an O(n log n) running time",
+      "Sorting the input by a natural key"
     ],
     "correct": 1,
     "explanation": "Examples refute; only proof establishes.",
@@ -3389,10 +3389,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "backtracking",
     "question": "Forgetting to undo a choice causes:",
     "options": [
-      "Faster search",
-      "Corrupted state for sibling branches",
-      "Better pruning",
-      "Memoization"
+      "Faster search of later branches",
+      "Corrupted state in sibling branches",
+      "Stronger pruning of later branches",
+      "Automatic memoization of subtrees"
     ],
     "correct": 1,
     "explanation": "Shared state must be restored exactly on backtrack.",
@@ -3417,10 +3417,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "bit-manipulation",
     "question": "x & -x (two's complement) gives:",
     "options": [
-      "x with lowest set bit cleared",
-      "The lowest set bit of x alone",
-      "Bitwise NOT of x",
-      "x doubled"
+      "x with its lowest set bit cleared",
+      "Only the lowest set bit of x",
+      "Only the highest set bit of x",
+      "x with its trailing zeros set"
     ],
     "correct": 1,
     "explanation": "Negation flips bits above the lowest set bit, so AND isolates it.",
@@ -3431,13 +3431,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "bit-manipulation",
     "question": "Submask enumeration (sub-1) & mask visits:",
     "options": [
-      "All numbers below mask",
-      "Exactly the subsets of mask",
-      "Only powers of two",
-      "Subsets in sorted order"
+      "All integers below mask",
+      "The nonzero subsets of mask",
+      "The single bits set in mask",
+      "The supersets of mask"
     ],
     "correct": 1,
-    "explanation": "It decrements within the bits of mask, enumerating its subsets.",
+    "explanation": "It decrements within the bits of mask, enumerating its subsets; with a loop that stops at zero, these are the nonzero ones.",
     "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
@@ -3445,10 +3445,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "string-algorithms",
     "question": "KMP's text pointer:",
     "options": [
-      "Moves backward on mismatch",
+      "Backs up on each mismatch",
       "Never moves backward",
-      "Skips by pattern length",
-      "Needs hashing"
+      "Skips by the pattern length",
+      "Jumps back by π[j] places"
     ],
     "correct": 1,
     "explanation": "Prefix-function fallback replaces backtracking, giving Θ(n + m).",
@@ -3459,13 +3459,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "string-algorithms",
     "question": "Rabin-Karp fingerprint equality implies:",
     "options": [
-      "Certain match",
-      "Probable match; verify unless collision risk is accepted by design",
-      "No match",
-      "Pattern is periodic"
+      "A certain match, so report it",
+      "A probable match, so verify it",
+      "A certain mismatch, so skip it",
+      "A periodic pattern, so shift it"
     ],
     "correct": 1,
-    "explanation": "Hash collisions are possible; verification or bounded-risk design is required.",
+    "explanation": "Hash collisions are possible; verify the match unless a bounded collision risk is accepted by design.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
 {
@@ -3473,13 +3473,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "complexity-amortized",
   "question": "A dynamic array append is amortized O(1). Its worst-case single append is:",
   "options": [
-    "O(1)",
-    "Θ(n), when a resize copies all elements",
-    "Θ(log n)",
-    "Undefined"
+    "O(1), same as amortized",
+    "Θ(n), when it resizes",
+    "Θ(log n), when it resizes",
+    "Θ(n^2), when it resizes"
   ],
   "correct": 1,
-  "explanation": "Amortized bounds the average over a sequence; the resizing append itself copies Θ(n) elements. Claiming worst-case O(1) is the pitfall.",
+  "explanation": "Amortized bounds the average over a sequence; the resizing append itself copies all Θ(n) elements. Claiming worst-case O(1) is the pitfall.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 5, Ch. 16" }]
 },
 {
@@ -3487,10 +3487,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "complexity-amortized",
   "question": "f(n)=Ω(g(n)) means:",
   "options": [
-    "f grows no faster than g",
+    "f grows no faster than g, up to constants",
     "f grows at least as fast as g, up to constants",
-    "f and g are equal",
-    "f is the average case"
+    "f and g grow at the same rate, up to constants",
+    "f grows strictly slower than g, for any constant"
   ],
   "correct": 1,
   "explanation": "Ω is an asymptotic lower bound; O is upper, Θ is both. Notation and case (worst/average) are separate choices.",
@@ -3501,10 +3501,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "complexity-amortized",
   "question": "In the potential method, amortized cost of an operation is:",
   "options": [
-    "Actual cost minus potential",
+    "Actual cost − (Φ after − Φ before)",
     "Actual cost + (Φ after − Φ before)",
-    "Φ after alone",
-    "Total cost divided by n"
+    "Actual cost + Φ after the operation",
+    "Total actual cost of all operations / n"
   ],
   "correct": 1,
   "explanation": "Amortized cost = actual cost + ΔΦ; stored potential pays for expensive operations later (CLRS Ch. 16).",
@@ -3515,10 +3515,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "arrays-strings",
   "question": "Inserting into the middle of an array of n elements costs:",
   "options": [
-    "O(1)",
-    "Θ(n) shifting of later elements",
-    "Θ(log n)",
-    "O(1) amortized always"
+    "O(1), by direct indexing",
+    "Θ(n), by shifting elements",
+    "Θ(log n), by binary search",
+    "O(1) amortized, by doubling"
   ],
   "correct": 1,
   "explanation": "Contiguity gives O(1) indexing but middle insertion shifts Θ(n) elements.",
@@ -3529,13 +3529,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "arrays-strings",
   "question": "Many range-sum queries, one static array, occasional updates: prefix sums are:",
   "options": [
-    "Ideal, updates are O(1)",
-    "Poor: each update invalidates Θ(n) prefix entries",
-    "Impossible with negatives",
-    "Only valid sorted"
+    "Ideal: each update touches one entry",
+    "Poor: each update can cost Θ(n)",
+    "Ideal: updates are absorbed at query time",
+    "Poor: each query must rescan the range"
   ],
   "correct": 1,
-  "explanation": "Prefix sums assume a static array; a point update changes all later prefix entries. Dynamic queries need another structure.",
+  "explanation": "Prefix sums assume a static array; a point update invalidates all later prefix entries. Dynamic queries need another structure.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
 },
 {
@@ -3543,13 +3543,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "arrays-strings",
   "question": "Summing 10^9 values each up to 10^9 into a 32-bit signed int:",
   "options": [
-    "Safe, ints wrap to correct value",
-    "Overflows: total up to 10^18 needs 64-bit",
-    "Safe if values are positive",
-    "Only overflows in C++"
+    "Is safe: wraparound restores the true total",
+    "Overflows: the total needs 64 bits",
+    "Is safe as long as every value is positive",
+    "Is safe: each value fits in 32 bits"
   ],
   "correct": 1,
-  "explanation": "Fixed-width overflow is silent in many languages; size the accumulator to the stated bounds.",
+  "explanation": "The total can reach 10^18. Fixed-width overflow is silent in many languages; size the accumulator to the stated bounds.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "§10.1, §16.4" }]
 },
 {
@@ -3557,13 +3557,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "linked-lists",
   "question": "Deleting a known node (only a pointer to it) in a singly linked list:",
   "options": [
-    "O(1), just relink",
-    "Not O(1) in general: the predecessor must be found, Θ(n) worst case",
-    "O(log n)",
-    "Impossible"
+    "Is O(1): relink the node to itself",
+    "Is Θ(n): the predecessor must be found",
+    "Is O(log n): search for the predecessor",
+    "Is O(1): the node stores its predecessor"
   ],
   "correct": 1,
-  "explanation": "Splice is O(1) after a known predecessor; without it, finding the predecessor is a scan. Doubly linked lists fix this.",
+  "explanation": "Splice is O(1) after a known predecessor; without it, unlinking is not O(1) in general because finding the predecessor is a scan. Doubly linked lists fix this.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
@@ -3571,13 +3571,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "linked-lists",
   "question": "After partitioning a list into two lists, forgetting to null-terminate a tail causes:",
   "options": [
-    "Nothing, lengths are stored",
-    "The tail still points into the other list: cycles/shared nodes",
-    "Only slower traversal",
-    "Compile error"
+    "No harm, as traversal stops at the stored length",
+    "Shared nodes or cycles via the stale pointer",
+    "Only a slower traversal of the second list",
+    "A compile error on the unterminated tail"
   ],
   "correct": 1,
-  "explanation": "Stale next pointers merge the lists back together or create cycles.",
+  "explanation": "A tail that still points into the other list merges the lists back together or creates cycles.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }]
 },
 {
@@ -3585,10 +3585,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "linked-lists",
   "question": "In reversal, the correct order inside the loop is:",
   "options": [
-    "curr.next=prev; next=curr.next; advance",
+    "curr.next=prev; next=curr.next; prev=curr; curr=next",
     "next=curr.next; curr.next=prev; prev=curr; curr=next",
-    "prev=curr; curr=curr.next; curr.next=prev",
-    "next=prev; prev=curr; curr=next"
+    "next=curr.next; prev=curr; curr.next=prev; curr=next",
+    "next=curr.next; curr.next=prev; curr=next; prev=curr"
   ],
   "correct": 1,
   "explanation": "Save next before overwriting curr.next, or the rest of the list is lost.",
@@ -3599,10 +3599,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "stacks-queues",
   "question": "BFS layer order requires which frontier discipline?",
   "options": [
-    "Stack (LIFO)",
-    "Queue (FIFO)",
-    "Priority queue by value",
-    "Any, order does not matter"
+    "A stack (LIFO)",
+    "A queue (FIFO)",
+    "A max-heap by id",
+    "An unordered set"
   ],
   "correct": 1,
   "explanation": "FIFO gives layer-by-layer exploration and shortest paths in edges; a stack gives DFS order instead.",
@@ -3613,10 +3613,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "stacks-queues",
   "question": "Popping from an empty stack on malformed input should be:",
   "options": [
-    "Ignored, return 0",
-    "Validated and reported as an error",
-    "Retried",
-    "Treated as end of input silently"
+    "Ignored, with 0 returned as the value",
+    "Detected and reported as an error",
+    "Retried until another item is pushed",
+    "Treated silently as the end of input"
   ],
   "correct": 1,
   "explanation": "Empty-pop is how malformed input (e.g. unbalanced delimiters) manifests; validate rather than crash or fabricate a value.",
@@ -3627,10 +3627,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "stacks-queues",
   "question": "A bounded circular buffer distinguishes full from empty by:",
   "options": [
-    "Head equals tail means full",
-    "A size count, or wasting one slot",
-    "Checking the last element",
-    "It cannot; capacity must be a power of two"
+    "Treating head == tail as always full",
+    "A size count, or one unused slot",
+    "Checking whether the last slot is used",
+    "Making the capacity a power of two"
   ],
   "correct": 1,
   "explanation": "head==tail is ambiguous; track size or leave one slot unused.",
@@ -3641,13 +3641,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "hash-tables",
   "question": "Using a mutable object as a hash key, then mutating it, causes:",
   "options": [
-    "Automatic rehashing",
-    "The entry becomes unfindable: it sits in the bucket of its old hash",
-    "Only slower lookups",
-    "A compile-time error in all languages"
+    "The table rehashes the entry automatically",
+    "The entry can be stranded under its old hash",
+    "Lookups still succeed, only more slowly",
+    "The language rejects the change at compile time"
   ],
   "correct": 1,
-  "explanation": "Hash must be stable while the key is in the table; mutation strands the entry.",
+  "explanation": "The hash must be stable while the key is in the table; after mutation the entry sits in the bucket of its old hash and becomes unfindable.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
 },
 {
@@ -3655,13 +3655,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "hash-tables",
   "question": "Iteration order of a hash map is:",
   "options": [
-    "Sorted by key",
-    "Insertion order in every implementation",
-    "Implementation-defined; assume neither sorted nor stable",
-    "Reverse sorted"
+    "Sorted ascending by the key",
+    "Always the order of insertion",
+    "Implementation-defined",
+    "Sorted ascending by hash value"
   ],
   "correct": 2,
-  "explanation": "Order is not part of the hash-table contract; use a balanced BST or sort explicitly if order matters.",
+  "explanation": "Order is not part of the hash-table contract, so assume neither sorted nor stable order; use a balanced BST or sort explicitly if order matters.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }]
 },
 {
@@ -3669,10 +3669,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "hash-tables",
   "question": "Under adversarial keys crafted to collide, hash lookup degrades to:",
   "options": [
-    "O(log n)",
-    "Θ(n) per operation in the worst case",
-    "Still expected O(1) guaranteed",
-    "O(1) amortized"
+    "O(log n) per operation",
+    "Θ(n) per operation",
+    "O(1) expected per operation",
+    "O(1) amortized per operation"
   ],
   "correct": 1,
   "explanation": "Expected O(1) rests on hashing assumptions; worst case is linear, unlike a balanced BST's guaranteed O(log n).",
@@ -3683,13 +3683,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "trees-bst",
   "question": "Validating a BST by checking each node against its parent only is:",
   "options": [
-    "Sufficient",
-    "Insufficient: bounds from all ancestors must be propagated as an allowed (low, high) range",
-    "Sufficient if tree is balanced",
-    "Sufficient for distinct keys"
+    "Sufficient, since parent order chains upward",
+    "Insufficient: ancestor bounds also apply",
+    "Sufficient whenever the tree is balanced",
+    "Sufficient whenever all keys are distinct"
   ],
   "correct": 1,
-  "explanation": "A node can satisfy its parent yet violate a grandparent's bound.",
+  "explanation": "A node can satisfy its parent yet violate a grandparent's bound, so bounds from all ancestors must be propagated as an allowed (low, high) range.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 12" }]
 },
 {
@@ -3711,10 +3711,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "trees-bst",
   "question": "k-th smallest in O(h) requires:",
   "options": [
-    "A hash set of keys",
-    "Subtree sizes augmented at each node",
-    "Balancing only",
-    "Inorder traversal, which is O(n)"
+    "A hash set of all keys",
+    "Subtree sizes at each node",
+    "Height balancing alone",
+    "A full inorder traversal"
   ],
   "correct": 1,
   "explanation": "Compare k with left subtree size and descend one side; without augmentation, finding k-th is a traversal.",
@@ -3725,10 +3725,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "balanced-trees",
     "question": "A rotation that updates child pointers but not parent pointers:",
     "options": [
-      "Is fine, parents are recomputed",
-      "Corrupts later rebalancing that walks up via parents",
-      "Only affects deletion",
-      "Makes the tree a B-tree"
+      "Is harmless, as parents are recomputed on read",
+      "Breaks later rebalancing that walks upward",
+      "Only breaks later deletions, never insertions",
+      "Breaks the BST key order of the rotated nodes"
     ],
     "correct": 1,
     "explanation": "Rotations must maintain every invariant the structure relies on, including parent links.",
@@ -3739,13 +3739,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "balanced-trees",
     "question": "A rotation that updates child pointers but not augmented metadata (subtree sizes/heights):",
     "options": [
-      "Is fine, metadata is recomputed on read",
-      "Corrupts augmented queries such as order statistics",
-      "Only affects insertion",
-      "Makes the tree a B-tree"
+      "Is harmless, as metadata is recomputed on read",
+      "Corrupts later augmented queries",
+      "Only corrupts the results of later insertions",
+      "Breaks the BST key order of the rotated nodes"
     ],
     "correct": 1,
-    "explanation": "Augmented metadata on rotated nodes must be recomputed bottom-up, or queries using it go wrong.",
+    "explanation": "Augmented metadata on rotated nodes must be recomputed bottom-up, or queries using it, such as order statistics, go wrong.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
   },
 {
@@ -3753,13 +3753,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "balanced-trees",
   "question": "Claiming a library's ordered map is a red-black tree without checking docs is:",
   "options": [
-    "Safe, all are",
-    "Unsafe: implementations vary (red-black, AVL, B-tree, skip list); check documentation",
-    "Safe if keys are integers",
-    "Required for complexity claims"
+    "Safe: ordered maps are all red-black trees",
+    "Unsafe: implementations vary, so check docs",
+    "Safe whenever the map keys are plain integers",
+    "Required before citing any complexity bound"
   ],
   "correct": 1,
-  "explanation": "Guarantees come from the documented contract, not assumed internals.",
+  "explanation": "Implementations vary (red-black, AVL, B-tree, skip list); guarantees come from the documented contract, not assumed internals.",
   "sourceRefs": [{ "sourceId": "skip-lists-probabilistic-alternative-to-balanced", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
 },
 {
@@ -3768,12 +3768,12 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "question": "CLRS minimum degree t=2 means non-root B-tree nodes hold:",
   "options": [
     "Exactly 2 keys",
-    "1 to 3 keys (t-1 to 2t-1)",
+    "1 to 3 keys",
     "2 to 4 keys",
-    "At most t keys"
+    "0 to 2 keys"
   ],
   "correct": 1,
-  "explanation": "Minimum-degree and max-keys/order conventions differ; convert before comparing.",
+  "explanation": "Non-root nodes hold t−1 to 2t−1 keys. Minimum-degree and max-keys/order conventions differ; convert before comparing.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 17, Ch. 18" }]
 },
 {
@@ -3781,13 +3781,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "heaps-priority-queues",
   "question": "In a min-heap array, the elements after the root are:",
   "options": [
-    "In sorted order",
-    "Not sorted; only parent ≤ children is guaranteed",
-    "In reverse sorted order",
-    "All larger than their siblings"
+    "Sorted in ascending order by index",
+    "Ordered only parent ≤ child",
+    "Sorted in ascending order within levels",
+    "Each smaller than its right sibling"
   ],
   "correct": 1,
-  "explanation": "Heap order is a partial order; assuming sortedness beyond the root is the classic pitfall.",
+  "explanation": "Heap order is a partial order: the array is not sorted, and only parent ≤ children is guaranteed. Assuming sortedness beyond the root is the classic pitfall.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
 },
 {
@@ -3795,13 +3795,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "heaps-priority-queues",
   "question": "Equal-priority items in most language priority queues come out:",
   "options": [
-    "In insertion order (stable)",
-    "In unspecified order unless a sequence tie-breaker is added",
-    "In reverse insertion order",
-    "Alphabetically"
+    "In insertion order, as the heap is stable",
+    "In unspecified order without a tie-breaker",
+    "In reverse insertion order, newest first",
+    "In the natural ordering of their payloads"
   ],
   "correct": 1,
-  "explanation": "Priority queues are generally not stable; add a monotonic counter as tie-breaker if stability matters.",
+  "explanation": "Priority queues are generally not stable; add a monotonic sequence counter as tie-breaker if stability matters.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
 },
 {
@@ -3809,13 +3809,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "heaps-priority-queues",
   "question": "Decrease-key on a plain binary heap without handles is:",
   "options": [
-    "O(log n) directly",
-    "Not supported efficiently; use an index map or lazy deletion with stale-entry skipping",
-    "O(1)",
-    "Done by re-heapifying in O(n) each time as best practice"
+    "O(log n), since the heap can locate any item",
+    "Inefficient, since the item must be searched for",
+    "O(1), since only the root ever needs to move",
+    "O(log n), by binary search over the heap array"
   ],
   "correct": 1,
-  "explanation": "Finding the element is Θ(n) without handles; lazy deletion trades memory for simplicity.",
+  "explanation": "Finding the element is Θ(n) without handles; use an index map, or lazy deletion with stale-entry skipping, which trades memory for simplicity.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 6 (incl. Problem 6-2, d-ary heaps)" }]
 },
 {
@@ -3823,10 +3823,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "tries",
   "question": "A trie without end-of-word markers reports 'car' as stored when only 'cart' was inserted because:",
   "options": [
-    "Hash collision",
-    "The path exists; nothing distinguishes a stored word from a prefix of one",
-    "Alphabet is too small",
-    "Subtree counts are missing"
+    "Two different words collide in one node",
+    "A path alone cannot tell word from prefix",
+    "The alphabet is too small to separate them",
+    "Subtree counts are missing from the nodes"
   ],
   "correct": 1,
   "explanation": "End-of-word markers (or value presence) separate membership from prefix existence.",
@@ -3837,13 +3837,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "tries",
   "question": "Assuming lowercase-ASCII children arrays when input may contain other characters:",
   "options": [
-    "Is fine, other characters are ignored",
-    "Breaks indexing/correctness; size the alphabet to the actual input or use map children",
-    "Only wastes memory",
-    "Makes lookup O(n)"
+    "Is fine, as other characters are skipped safely",
+    "Breaks indexing unless the alphabet fits input",
+    "Only wastes memory on the unused child slots",
+    "Keeps results right but makes lookups O(n)"
   ],
   "correct": 1,
-  "explanation": "Alphabet assumption must match input spec; otherwise use ternary or map-of-children nodes.",
+  "explanation": "The alphabet assumption must match the input spec; otherwise size it to the actual input or use ternary or map-of-children nodes.",
   "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§5.2" }]
 },
 {
@@ -3851,10 +3851,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "tries",
   "question": "Longest stored prefix of a query string in a trie is found by:",
   "options": [
-    "Hashing all prefixes",
-    "Walking down following query characters, remembering the last end-of-word node passed",
-    "Binary search over words only",
-    "Scanning all stored words"
+    "Hashing each query prefix and keeping any hit",
+    "Walking the query, noting the last word end",
+    "Walking the query and returning the final node",
+    "Scanning every stored word for the best match"
   ],
   "correct": 1,
   "explanation": "The walk is O(query length); each end-of-word node on the path is a stored prefix.",
@@ -3865,13 +3865,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "sorting",
   "question": "A comparator returning a<=b instead of a<b:",
   "options": [
-    "Is equivalent",
-    "Violates strict weak ordering; sort behavior is undefined/wrong",
-    "Only affects stability",
-    "Makes sort descending"
+    "Is equivalent to a<b for any sort routine",
+    "Violates strict weak ordering",
+    "Only loses stability among equal elements",
+    "Reverses the resulting order to descending"
   ],
   "correct": 1,
-  "explanation": "Comparators must be irreflexive and transitive; ≤ claims a precedes itself.",
+  "explanation": "Comparators must be irreflexive and transitive; ≤ claims a precedes itself, so sort behavior is undefined or wrong.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
 },
 {
@@ -3879,10 +3879,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "sorting",
   "question": "Comparator (a,b)->a-b for 32-bit ints fails when:",
   "options": [
-    "Values are equal",
-    "a-b overflows for extreme values, flipping the sign",
-    "Array is sorted",
-    "Values are negative"
+    "Some of the values are equal",
+    "a-b overflows and flips sign",
+    "The array is already sorted",
+    "Both of the values are negative"
   ],
   "correct": 1,
   "explanation": "Subtraction comparators overflow; compare directly instead.",
@@ -3893,13 +3893,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "sorting",
   "question": "Only the 10 largest of 10^7 items are needed. Best choice:",
   "options": [
-    "Full sort O(n log n)",
-    "Size-10 heap scan O(n log 10), O(10) space",
-    "Counting sort always",
-    "Quicksort with early exit"
+    "Full sort, then slice off the top 10",
+    "Scan with a min-heap of size 10",
+    "Counting sort over the whole key range",
+    "Scan with a max-heap of all the items"
   ],
   "correct": 1,
-  "explanation": "Selection/heap beats full sort when k≪n; sort when most of the order is needed.",
+  "explanation": "A size-10 min-heap scan costs O(n log 10) with O(10) space, beating a full sort when k≪n; sort when most of the order is needed.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 2, Ch. 7, Ch. 8" }]
 },
 {
@@ -3907,10 +3907,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "binary-search",
   "question": "upper_bound(x) - lower_bound(x) in a sorted array equals:",
   "options": [
-    "Index of first x",
-    "Count of occurrences of x",
-    "Insertion point",
-    "0 if x present"
+    "The index of the first x",
+    "The number of copies of x",
+    "The insertion point of x",
+    "The index of the last x"
   ],
   "correct": 1,
   "explanation": "lower_bound is first ≥x, upper_bound first >x; their difference counts equals.",
@@ -3921,13 +3921,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "binary-search",
   "question": "Binary search on a rotated sorted array works because:",
   "options": [
-    "Rotation preserves full sortedness",
-    "At each step one half can be certified sorted and the target range-checked against it",
-    "Duplicates help",
-    "It is really linear search"
+    "Rotation preserves the full sorted order",
+    "One half around mid is always sorted",
+    "Both halves around mid are always sorted",
+    "The pivot always sits at the midpoint"
   ],
   "correct": 1,
-  "explanation": "Certify the sorted half via endpoint comparisons, discard the other half.",
+  "explanation": "Certify the sorted half via endpoint comparisons, range-check the target against it, and discard the other half.",
   "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
 {
@@ -3935,13 +3935,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "binary-search",
   "question": "lo=mid (instead of mid+1) when mid is ruled out causes:",
   "options": [
-    "Faster convergence",
-    "Possible infinite loop: interval may not shrink",
-    "Overflow",
-    "Skipping the answer"
+    "Faster convergence on the answer",
+    "A possible infinite loop",
+    "Integer overflow in the midpoint",
+    "Skipping past the true answer"
   ],
   "correct": 1,
-  "explanation": "Every update must strictly shrink [lo,hi); check the two-element case.",
+  "explanation": "The interval may fail to shrink. Every update must strictly shrink [lo,hi); check the two-element case.",
   "sourceRefs": [{ "sourceId": "sedgewick-wayne-4e", "locator": "§1.1, §3.1" }]
 },
 {
@@ -3949,10 +3949,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "graphs-traversal",
   "question": "Marking BFS visited at dequeue instead of enqueue causes:",
   "options": [
-    "Wrong distances",
-    "Duplicate queue entries and repeated work on dense frontiers",
-    "Missed vertices",
-    "DFS order"
+    "Incorrect shortest-path distances",
+    "Duplicate entries in the queue",
+    "Some reachable vertices are missed",
+    "Vertices are explored in DFS order"
   ],
   "correct": 1,
   "explanation": "Many neighbors can enqueue the same vertex before it is processed.",
@@ -3963,10 +3963,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "graphs-traversal",
   "question": "A traversal that starts only from vertex 0 on a disconnected graph:",
   "options": [
-    "Visits all vertices anyway",
-    "Misses other components; restart from every unvisited vertex",
-    "Detects cycles instead",
-    "Is correct for DAGs"
+    "Still reaches every vertex via back edges",
+    "Misses vertices in other components",
+    "Loops forever seeking the other components",
+    "Is complete whenever the graph is a DAG"
   ],
   "correct": 1,
   "explanation": "Restart traversal from each unvisited vertex to cover all components.",
@@ -3977,13 +3977,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "graphs-traversal",
   "question": "Reverse DFS finish order is a topological order only if:",
   "options": [
-    "Graph is undirected",
-    "Graph is acyclic; a back edge (cycle) must be checked for",
-    "Graph is a tree",
-    "BFS was used"
+    "The graph is undirected",
+    "The graph is acyclic",
+    "The graph is a rooted tree",
+    "The DFS starts at a source"
   ],
   "correct": 1,
-  "explanation": "On a cyclic digraph no topological order exists; finish order alone does not certify acyclicity.",
+  "explanation": "On a cyclic digraph no topological order exists; finish order alone does not certify acyclicity, so a back edge (cycle) must be checked for.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 20" }]
 },
 {
@@ -3991,13 +3991,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "shortest-paths",
   "question": "Popping (d,v) from Dijkstra's heap with d greater than recorded dist[v] means:",
   "options": [
-    "dist[v] must increase",
-    "Stale entry from lazy deletion; skip it",
-    "Negative edge present",
-    "Heap is corrupted"
+    "dist[v] must be raised to d",
+    "The entry is stale; skip it",
+    "A negative edge was relaxed",
+    "The heap order is corrupted"
   ],
   "correct": 1,
-  "explanation": "Skip stale entries; the smaller entry already finalized v.",
+  "explanation": "Lazy deletion leaves old entries behind; skip them, since the smaller entry already finalized v.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
 {
@@ -4005,13 +4005,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "shortest-paths",
   "question": "Relaxing edge (u,v) when dist[u]=INF risks:",
   "options": [
-    "Nothing",
-    "INF+w overflow/wrap creating a fake short distance; guard unreachable u",
-    "Slower heap",
-    "Negative cycle"
+    "Nothing, as INF+w always stays INF",
+    "Overflow creating a false short path",
+    "A slower heap from extra INF entries",
+    "A false report of a negative cycle"
   ],
   "correct": 1,
-  "explanation": "Skip relaxation from unreachable vertices and size integers to bounds.",
+  "explanation": "INF+w can wrap in fixed-width integers; skip relaxation from unreachable vertices and size integers to bounds.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
 {
@@ -4019,13 +4019,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "shortest-paths",
   "question": "Edge weights are only 0 or 1. The right frontier is:",
   "options": [
-    "Binary heap, as always",
-    "Deque: push-front on 0-edges, push-back on 1-edges, O(V+E) total",
-    "Stack",
-    "Sorted array"
+    "A stack, pushing each relaxed vertex on top",
+    "A deque: 0-edges to front, 1-edges to back",
+    "A deque: 1-edges to front, 0-edges to back",
+    "A FIFO queue, pushing every vertex at back"
   ],
   "correct": 1,
-  "explanation": "0-1 BFS keeps the frontier distance-ordered without heap log factor.",
+  "explanation": "0-1 BFS keeps the frontier distance-ordered in O(V+E), without the heap log factor.",
   "sourceRefs": [{ "sourceId": "algorithm-360-shortest-path-forest-topological", "locator": "whole paper" }, { "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }]
 },
 {
@@ -4033,13 +4033,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "minimum-spanning-trees",
   "question": "Applying Kruskal/Prim to a directed graph gives:",
   "options": [
-    "Minimum arborescence",
-    "Not a defined MST; directed spanning tree is a different problem (arborescences)",
-    "Shortest paths",
-    "A topological order"
+    "A minimum arborescence from any root",
+    "No guaranteed minimum directed tree",
+    "A shortest-path tree from the start",
+    "A topological order of the vertices"
   ],
   "correct": 1,
-  "explanation": "MST is for undirected graphs; directed version needs different algorithms.",
+  "explanation": "MST algorithms are for undirected graphs; a directed spanning tree (arborescence) is a different problem needing different algorithms.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
@@ -4047,13 +4047,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "minimum-spanning-trees",
   "question": "Two MSTs of the same graph can differ when:",
   "options": [
-    "Graph is disconnected only",
-    "Equal-weight edges exist; total weight is still minimal and equal",
-    "Weights are distinct",
-    "Prim is used"
+    "The graph is disconnected",
+    "Some edge weights are equal",
+    "All edge weights are distinct",
+    "One uses Prim, one Kruskal"
   ],
   "correct": 1,
-  "explanation": "Uniqueness requires distinct weights; check total weight, not edge set.",
+  "explanation": "Uniqueness is guaranteed by distinct weights; with ties, edge sets can differ while the total weight stays minimal and equal. Check total weight, not edge set.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 21" }]
 },
 {
@@ -4061,10 +4061,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "minimum-spanning-trees",
   "question": "For a dense graph (E≈V^2), Prim with adjacency matrix is attractive because:",
   "options": [
-    "It sorts edges faster",
-    "O(V^2) with no heap and no edge sort suits dense graphs",
-    "Union-find is faster dense",
-    "It handles directed graphs"
+    "It sorts the dense edge list faster",
+    "O(V^2) with no heap or edge sort",
+    "O(V) with one pass over the matrix",
+    "It also handles directed edges"
   ],
   "correct": 1,
   "explanation": "Kruskal's edge sort dominates dense cases; matrix Prim avoids it.",
@@ -4075,13 +4075,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "union-find",
   "question": "Union by size vs by rank:",
   "options": [
-    "Size gives better asymptotic bound",
-    "Equivalent guarantees; size also yields component cardinality",
-    "Rank yields cardinality",
-    "Neither needs path compression"
+    "Size gives a better asymptotic bound",
+    "Same bound; size also counts members",
+    "Same bound; rank also counts members",
+    "Rank gives a better asymptotic bound"
   ],
   "correct": 1,
-  "explanation": "Both keep trees shallow; size doubles as a component-size query.",
+  "explanation": "Both keep trees shallow with equivalent guarantees; size doubles as a component-size query.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
@@ -4089,13 +4089,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "union-find",
   "question": "Path halving differs from full compression in that it:",
   "options": [
-    "Does not flatten at all",
-    "Points each node at its grandparent iteratively — similar effect, no recursion",
-    "Requires union by rank",
-    "Changes connectivity"
+    "Points every node directly at the root",
+    "Points nodes at their grandparents",
+    "Only works alongside union by rank",
+    "Detaches half of each path from its set"
   ],
   "correct": 1,
-  "explanation": "Halving is the iterative, constant-factor variant of compression.",
+  "explanation": "Halving is the iterative, recursion-free, constant-factor variant of compression with a similar effect.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
@@ -4103,13 +4103,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "union-find",
   "question": "a and b are connected iff:",
   "options": [
-    "parent[a]==parent[b]",
-    "find(a)==find(b), both fully resolved to roots",
-    "a is in b's subtree",
-    "rank[a]==rank[b]"
+    "parent[a] == parent[b]",
+    "find(a) == find(b)",
+    "parent[a] == b or parent[b] == a",
+    "rank[a] == rank[b]"
   ],
   "correct": 1,
-  "explanation": "Compare roots after resolving both finds; partial resolution gives false negatives.",
+  "explanation": "Compare roots after fully resolving both finds; comparing immediate parents gives false negatives.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 19" }]
 },
 {
@@ -4117,13 +4117,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "divide-and-conquer",
   "question": "Quickselect recursing into both partition sides:",
   "options": [
-    "Still expected Θ(n)",
-    "Loses the linear bound; recurse only into the side containing k",
-    "Gives worst-case Θ(n)",
-    "Is mergesort"
+    "Keeps the expected Θ(n) bound",
+    "Loses the expected linear bound",
+    "Guarantees worst-case Θ(n) time",
+    "Improves the expected time to Θ(log n)"
   ],
   "correct": 1,
-  "explanation": "Selection needs one side only; both sides is sorting-like work.",
+  "explanation": "Selection needs only the side containing k; recursing into both sides is sorting-like work.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
 },
 {
@@ -4131,13 +4131,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "divide-and-conquer",
   "question": "Copying subarrays at every recursion level adds:",
   "options": [
-    "O(n) total",
-    "Θ(n log n) total copying if unaccounted",
-    "O(1)",
-    "Nothing, copies are free"
+    "O(n) total work",
+    "Θ(n log n) work",
+    "O(log n) total work",
+    "O(1) total work"
   ],
   "correct": 1,
-  "explanation": "Pass index ranges; account for allocation/copying in the analysis.",
+  "explanation": "With balanced halving, each level copies Θ(n) across Θ(log n) levels. Pass index ranges, and account for allocation/copying in the analysis.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
 },
 {
@@ -4145,13 +4145,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "divide-and-conquer",
   "question": "Subproblems overlap heavily across branches. The right move is:",
   "options": [
-    "Deeper recursion",
-    "Memoization/tabulation — it has become DP",
-    "Randomized pivots",
-    "Larger base cases"
+    "Recurse in parallel",
+    "Memoize or tabulate",
+    "Randomize the pivots",
+    "Enlarge base cases"
   ],
   "correct": 1,
-  "explanation": "Overlapping subproblems are DP's defining condition; plain D&C recomputes them.",
+  "explanation": "Overlapping subproblems are the defining condition for DP; plain D&C recomputes them.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 4, Ch. 9" }]
 },
 {
@@ -4159,13 +4159,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "dynamic-programming",
   "question": "A DP state that omits information affecting future costs:",
   "options": [
-    "Is an optimization",
-    "Is incorrect: histories reaching it are not interchangeable",
-    "Only affects space",
-    "Is fixed by memoization"
+    "Is a safe way to shrink the table",
+    "Merges histories that are not equivalent",
+    "Only increases the memory the table needs",
+    "Is repaired by switching to memoization"
   ],
   "correct": 1,
-  "explanation": "State must be a sufficient statistic of the past for the recurrence to be valid.",
+  "explanation": "State must be a sufficient statistic of the past; otherwise the histories reaching it are not interchangeable and the recurrence is incorrect.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
 {
@@ -4173,13 +4173,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "dynamic-programming",
   "question": "Iterating DP in an order that reads uncomputed states:",
   "options": [
-    "Works with memoization only",
-    "Produces wrong values; order must respect dependencies (e.g. 0/1 knapsack capacity descending in-place)",
-    "Is faster",
-    "Only matters for reconstruction"
+    "Is harmless, as later passes fix the values",
+    "Can produce wrong values",
+    "Is faster and reaches the same final values",
+    "Only affects reconstruction of the choices"
   ],
   "correct": 1,
-  "explanation": "Evaluation order is part of the DP definition.",
+  "explanation": "Order must respect dependencies (e.g. in-place 0/1 knapsack iterates capacity descending); evaluation order is part of the DP definition.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 14" }]
 },
 {
@@ -4187,10 +4187,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "dynamic-programming",
   "question": "Recovering the optimal choices (not just value) requires:",
   "options": [
-    "The final DP value alone",
-    "Parent/choice pointers or a second pass comparing DP values",
-    "Re-running with larger table",
-    "Greedy reconstruction always"
+    "Only the final optimal value in the table",
+    "Choice pointers or a backward value pass",
+    "A second run using a larger value table",
+    "A greedy pass over the original input"
   ],
   "correct": 1,
   "explanation": "The optimum value does not encode which choices achieved it.",
@@ -4201,13 +4201,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "greedy",
     "question": "Earliest-start greedy for interval scheduling (maximum non-overlapping intervals) is:",
     "options": [
-      "Optimal",
-      "Not optimal in general; earliest finish is the provable rule",
-      "Optimal for the weighted case",
-      "Optimal if intervals are sorted"
+      "Optimal, as starting early leaves most room",
+      "Not optimal in general",
+      "Optimal only for the weighted variant",
+      "Optimal once intervals are sorted by start"
     ],
     "correct": 1,
-    "explanation": "An early-starting long interval can block many short ones; earliest finish has the exchange proof.",
+    "explanation": "An early-starting long interval can block many short ones; earliest finish is the rule with the exchange proof.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
@@ -4215,13 +4215,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "greedy",
     "question": "Shortest-interval greedy for interval scheduling (maximum non-overlapping intervals) is:",
     "options": [
-      "Optimal",
-      "Not optimal in general; earliest finish is the provable rule",
-      "Optimal for the weighted case",
-      "Optimal if intervals are sorted"
+      "Optimal, as short intervals block the least",
+      "Not optimal in general",
+      "Optimal only for the weighted variant",
+      "Optimal once intervals are sorted by length"
     ],
     "correct": 1,
-    "explanation": "A short interval in the middle can block two compatible ones; earliest finish has the exchange proof.",
+    "explanation": "A short interval in the middle can block two compatible ones; earliest finish is the rule with the exchange proof.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
 {
@@ -4229,13 +4229,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "greedy",
   "question": "Denominations 1,3,4, amount 6: largest-first greedy gives:",
   "options": [
-    "3+3, optimal",
-    "4+1+1 (3 coins) vs optimal 3+3 (2 coins)",
-    "Impossible",
-    "6 coins"
+    "3+3, which is optimal",
+    "4+1+1, not optimal",
+    "4+1+1, which is optimal",
+    "No way to make 6"
   ],
   "correct": 1,
-  "explanation": "Greedy fails without the exchange property; coin change in general needs DP.",
+  "explanation": "Largest-first uses 3 coins where 3+3 uses 2. Greedy fails without the exchange property; coin change in general needs DP.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
 },
   {
@@ -4243,13 +4243,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "greedy",
     "question": "Zero-length intervals mainly threaten interval-scheduling greedy via:",
     "options": [
-      "Sorting cost",
-      "Endpoint compatibility: whether [start, end) touching counts as compatible must be defined consistently",
-      "Overflow",
-      "Recursion depth"
+      "Extra sorting cost for the empty intervals",
+      "Ambiguous compatibility at shared endpoints",
+      "Integer overflow when computing their lengths",
+      "Deeper recursion from selecting each of them"
     ],
     "correct": 1,
-    "explanation": "Define compatibility at endpoints (touching allowed?) and apply it consistently.",
+    "explanation": "Define whether touching [start, end) endpoints count as compatible, and apply that definition consistently.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 15" }]
   },
   {
@@ -4257,10 +4257,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "greedy",
     "question": "Equal finish times mainly threaten interval-scheduling greedy via:",
     "options": [
-      "Sorting cost",
-      "Tie-breaking that breaks feasibility/compatibility at endpoints",
-      "Overflow",
-      "Recursion depth"
+      "Extra sorting cost from the repeated keys",
+      "Tie-breaking that clashes with compatibility",
+      "Integer overflow while comparing the keys",
+      "Deeper recursion from each tied interval"
     ],
     "correct": 1,
     "explanation": "Tie-break equal finish times consistently with the compatibility definition.",
@@ -4271,10 +4271,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "backtracking",
   "question": "Generating permutations when combinations were intended causes:",
   "options": [
-    "Missing solutions",
-    "Duplicate solutions: same set in many orders",
-    "Stack overflow",
-    "No pruning"
+    "Missing sets, as some orders are skipped",
+    "Each set repeated in many orders",
+    "Stack overflow from unbounded recursion depth",
+    "Sets that reuse one element several times"
   ],
   "correct": 1,
   "explanation": "Enforce an ordering (e.g. next index > previous) to generate each combination once.",
@@ -4285,13 +4285,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "backtracking",
   "question": "Copying the partial solution at every node costs:",
   "options": [
-    "O(1)",
-    "Time/space proportional to depth per node; mutate-and-undo instead",
-    "Nothing if small",
-    "Only memory"
+    "O(1) per node, since copies share storage",
+    "Time and space that grow with depth",
+    "Nothing once the branches have been pruned",
+    "Extra memory only, with no added time"
   ],
   "correct": 1,
-  "explanation": "In-place choice + exact undo avoids per-node copying.",
+  "explanation": "Each copy costs time and space proportional to depth; in-place choice with exact undo avoids per-node copying.",
   "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
 },
 {
@@ -4299,13 +4299,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "backtracking",
   "question": "Forward checking in backtracking:",
   "options": [
-    "Changes worst-case class to polynomial",
-    "Prunes earlier by detecting dead ends for unassigned variables; worst-case class unchanged",
-    "Replaces undo",
-    "Is memoization"
+    "Turns the worst case into polynomial time",
+    "Prunes dead ends earlier; same worst case",
+    "Removes the need to undo earlier choices",
+    "Caches solved subtrees to avoid repeats"
   ],
   "correct": 1,
-  "explanation": "Ordering/forward checking shrink the explored tree in practice, not the worst-case class.",
+  "explanation": "Forward checking detects dead ends among unassigned variables; it shrinks the explored tree in practice, not the worst-case class.",
   "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }]
 },
 {
@@ -4313,10 +4313,10 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "bit-manipulation",
   "question": "Shifting a 32-bit value by 32 or more in C/C++ is:",
   "options": [
-    "Defined as 0",
+    "Defined to give 0",
     "Undefined behavior",
     "Defined as shift by 0",
-    "Saturating"
+    "Defined to saturate"
   ],
   "correct": 1,
   "explanation": "Shift width must be less than the type width; mask counts explicitly.",
@@ -4327,13 +4327,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "bit-manipulation",
     "question": "In Python, ~x in a fixed-width bit trick needs care because:",
     "options": [
-      "Python ints are 32-bit",
-      "Python integers are unbounded, so ~x flips infinitely many high bits (~0 = -1); mask explicitly to the intended width",
-      "Python has no XOR",
-      "Shifts are arithmetic only"
+      "Python ints wrap at 32 bits, so ~x can overflow",
+      "Python ints are unbounded, so masking is needed",
+      "Python ints are unsigned, so ~x stays positive",
+      "Python ~ is logical NOT, so it returns a bool"
     ],
     "correct": 1,
-    "explanation": "Width assumptions from fixed-width languages do not transfer; mask to the intended width.",
+    "explanation": "Unbounded integers mean ~x behaves as if infinitely many high bits flip (~0 = -1). Width assumptions from fixed-width languages do not transfer; mask to the intended width.",
     "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
   },
   {
@@ -4341,8 +4341,8 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "bit-manipulation",
     "question": "In Python, shifting by a negative count:",
     "options": [
-      "Shifts the other way",
-      "Is treated as shift by 0",
+      "Shifts in the other direction",
+      "Is treated as a shift by 0",
       "Raises ValueError",
       "Saturates at the type width"
     ],
@@ -4355,13 +4355,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "bit-manipulation",
   "question": "Arithmetic right shift of a negative signed value:",
   "options": [
-    "Fills with zeros",
-    "Fills with sign bits; mask after shifting for a logical shift",
-    "Is undefined everywhere",
-    "Equals division rounding toward zero always"
+    "Fills the high bits with zeros",
+    "Copies the sign bit into high bits",
+    "Is undefined in every language",
+    "Divides, rounding toward zero"
   ],
   "correct": 1,
-  "explanation": "Sign extension surprises when testing high bits; mask to extract fields.",
+  "explanation": "Sign extension surprises when testing high bits; mask after shifting to get a logical shift or extract fields.",
   "sourceRefs": [{ "sourceId": "hackers-delight-2e", "locator": "Ch. 2, Ch. 5, Ch. 13" }]
 },
 {
@@ -4369,13 +4369,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "string-algorithms",
   "question": "After a full KMP match, resetting match length to 0:",
   "options": [
-    "Is correct",
-    "Misses overlapping occurrences; fall back via prefix link j=π[j-1]",
-    "Speeds up search",
-    "Only affects period finding"
+    "Is correct and finds every occurrence",
+    "Can miss overlapping occurrences",
+    "Speeds the search and loses no matches",
+    "Makes the text pointer move backward"
   ],
   "correct": 1,
-  "explanation": "Overlaps like 'aaa' in 'aaaa' require the prefix-link fallback.",
+  "explanation": "Overlaps like 'aaa' in 'aaaa' require falling back via the prefix link, j=π[j-1].",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
 },
 {
@@ -4383,13 +4383,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
   "unitId": "string-algorithms",
   "question": "Rolling-hash update producing negative intermediate values is fixed by:",
   "options": [
-    "Ignoring sign",
-    "Adding the modulus before taking % (language-dependent % semantics)",
-    "Using a smaller base",
-    "Verifying matches only"
+    "Taking the absolute value of the result",
+    "Normalizing the residue to be non-negative",
+    "Choosing a smaller base for the polynomial",
+    "Relying on verification of each match"
   ],
   "correct": 1,
-  "explanation": "Modular subtraction must be normalized; negative residues break fingerprint equality.",
+  "explanation": "Add the modulus before taking % (semantics of % vary by language); negative residues break fingerprint equality.",
   "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
 },
   {
@@ -4397,13 +4397,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "string-algorithms",
     "question": "Double-modulus rolling hash vs single:",
     "options": [
-      "Double is always required",
-      "Double lowers collision risk at ~2x constant factor",
-      "Single has no collisions",
-      "Double makes it deterministic"
+      "Is mandatory for any correct matcher",
+      "Cuts collision risk at extra cost",
+      "Removes collisions that one modulus has",
+      "Makes the matching fully deterministic"
     ],
     "correct": 1,
-    "explanation": "Trade collision risk against constant factor when choosing the number of moduli.",
+    "explanation": "A second modulus lowers collision risk at about a 2x constant factor; trade one against the other when choosing the number of moduli.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   },
   {
@@ -4411,13 +4411,13 @@ export const DSA_QUIZ: QuizQuestion[] = [
     "unitId": "string-algorithms",
     "question": "Direct verification of rolling-hash fingerprint matches:",
     "options": [
-      "Is never needed with two moduli",
-      "Removes collision risk entirely at match time, at comparison cost on matches",
-      "Makes the hash deterministic for all inputs",
-      "Only helps for single-modulus hashing"
+      "Is redundant once two moduli are used",
+      "Removes false positives, at some cost",
+      "Makes the hash values collision-free",
+      "Only helps when one modulus is used"
     ],
     "correct": 1,
-    "explanation": "Character-by-character verification of matches eliminates false positives regardless of modulus choice.",
+    "explanation": "Character-by-character verification costs comparisons on each fingerprint match and eliminates false positives regardless of modulus choice.",
     "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 32" }]
   }
 
@@ -4436,8 +4436,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "0 <= n <= 10^9",
       "Use 64-bit integers for the total cost."
     ],
-    "sampleInput": "0\n",
-    "sampleOutput": "0 1\n",
+    "sampleInput": "5\n",
+    "sampleOutput": "12 8\n",
     "hints": [
       "Simulate only the resizes, not every append: capacities are powers of two.",
       "Total copy cost is a geometric series; appends themselves contribute exactly n."
@@ -4459,7 +4459,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "kind": "university course material (MIT OCW)"
       }
     ],
-    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.4" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 5" }]
+    "sourceRefs": [{"sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§1.4"}, {"sourceId": "mit-6046j-2015", "locator": "Lecture 5"}]
   },
   {
     "id": "dsa-ex-loop-census",
@@ -4473,11 +4473,11 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "0 <= n <= 10^18",
       "The answer fits in a signed 64-bit integer."
     ],
-    "sampleInput": "0\n",
-    "sampleOutput": "0\n",
+    "sampleInput": "10\n",
+    "sampleOutput": "15\n",
     "hints": [
       "The outer loop takes i = 1, 2, 4, ... while i <= n.",
-      "Sum the geometric series 1 + 2 + 4 + ... + largest power of two <= n."
+      "Sum the geometric series 1 + 2 + 4 + ... + largest power of two <= n (the empty sum, 0, when n = 0)."
     ],
     "sources": [
       {
@@ -4496,7 +4496,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "kind": "university course material (MIT OCW)"
       }
     ],
-    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.4" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 5" }]
+    "sourceRefs": [{"sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§1.4"}, {"sourceId": "mit-6046j-2015", "locator": "Lecture 5"}]
   },
   {
     "id": "dsa-ex-shift-register",
@@ -4592,14 +4592,14 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
     "inputFormat": "First line: q. Then q lines, each one operation as described.",
     "outputFormat": "One line: the final list values separated by spaces, or EMPTY if the list is empty.",
     "constraints": [
-      "0 <= q <= 200000",
+      "0 <= q <= 5000",
       "Values fit in signed 64-bit integers."
     ],
     "sampleInput": "5\nPUSH 1\nPUSH 2\nAPPEND 3\nREV\nDEL 2\n",
     "sampleOutput": "3 1\n",
     "hints": [
       "Keep head and tail references; REV swaps their roles.",
-      "A dummy head node simplifies DEL when the head matches."
+      "A dummy head node simplifies DEL when the head matches. DEL scans from the head, so it is O(length) worst case; the q bound keeps worst-case scanning feasible in every judge language."
     ],
     "sources": [
       {
@@ -4613,25 +4613,25 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "kind": "canonical textbook (assigned)"
       }
     ],
-    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
+    "sourceRefs": [{"sourceId": "clrs-4e", "locator": "Ch. 10"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§1.3"}]
   },
   {
     "id": "dsa-ex-merge-two-chains",
     "unitId": "linked-lists",
     "title": "Merge Two Chains",
     "difficulty": "Warm-up",
-    "statement": "Two chains of integers are each sorted in nondecreasing order. Merge them into one sorted chain containing all elements, preserving duplicates. When values are equal, take from the first chain first (stability does not affect the printed values, but the merge discipline matters for the intended solution).",
+    "statement": "Two chains of integers are each sorted in nondecreasing order. Merge them into one sorted chain containing all elements, preserving duplicates. When values are equal, take from the first chain first. To make that stability checkable, tag each output element with its source chain: suffix a for the first chain, b for the second (for example, -5 from the first chain prints as -5a).",
     "inputFormat": "First line: n m. Second line: n integers (first chain). Third line: m integers (second chain).",
-    "outputFormat": "One line: the merged n + m integers separated by spaces, or EMPTY if both chains are empty.",
+    "outputFormat": "One line: the merged n + m tagged values separated by spaces, or EMPTY if both chains are empty.",
     "constraints": [
       "0 <= n, m <= 200000",
       "Each chain is sorted in nondecreasing order.",
       "Values fit in signed 64-bit integers."
     ],
     "sampleInput": "3 3\n1 3 5\n2 4 6\n",
-    "sampleOutput": "1 2 3 4 5 6\n",
+    "sampleOutput": "1a 2b 3a 4b 5a 6b\n",
     "hints": [
-      "Two pointers, always emit the smaller head.",
+      "Two pointers, always emit the smaller head; on a tie emit the first chain's head (tagged a) before the second chain's (tagged b).",
       "Append the remainder of the non-exhausted chain."
     ],
     "sources": [
@@ -4646,7 +4646,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "kind": "canonical textbook (assigned)"
       }
     ],
-    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 10" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.3" }]
+    "sourceRefs": [{"sourceId": "clrs-4e", "locator": "Ch. 10"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§1.3"}]
   },
   {
     "id": "dsa-ex-postfix-ledger",
@@ -5328,9 +5328,9 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
     "unitId": "shortest-paths",
     "title": "Negative Roads",
     "difficulty": "Hard",
-    "statement": "A directed graph has n nodes (1..n) and m edges whose weights may be negative. Given source s: if a negative-weight cycle is reachable from s and can reach some node, shortest paths are ill-defined for affected nodes — for this task, if any negative cycle is reachable from s at all, print NEGATIVE CYCLE. Otherwise print shortest distances from s (-1 for unreachable).",
+    "statement": "A directed graph has n nodes (1..n) and m edges whose weights may be negative. Given source s: if any negative-weight cycle is reachable from s, print NEGATIVE CYCLE (a negative cycle that is not reachable from s does not count). Otherwise print the shortest distance from s to each node, printing INF for unreachable nodes. INF is a distinct token, not a number: a real distance may be -1 or any other negative value, as in the sample.",
     "inputFormat": "First line: n m s. Then m lines, each u v w.",
-    "outputFormat": "Either the line NEGATIVE CYCLE, or one line of n distances (-1 if unreachable).",
+    "outputFormat": "Either the line NEGATIVE CYCLE, or one line of n tokens: each distance, or INF if that node is unreachable.",
     "constraints": [
       "1 <= n <= 2000",
       "0 <= m <= 20000",
@@ -5359,7 +5359,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "kind": "university course material (MIT OCW)"
       }
     ],
-    "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§4.4" }, { "sourceId": "mit-6006-2020", "locator": "Lectures 11–14" }]
+    "sourceRefs": [{"sourceId": "clrs-4e", "locator": "Ch. 22, Ch. 23"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§4.4"}, {"sourceId": "mit-6006-2020", "locator": "Lectures 11–14"}]
   },
   {
     "id": "dsa-ex-connect-the-villages",
@@ -5717,8 +5717,8 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "0 <= n <= 12",
       "For n = 0, the empty placement counts as 1."
     ],
-    "sampleInput": "1\n",
-    "sampleOutput": "1\n",
+    "sampleInput": "4\n",
+    "sampleOutput": "2\n",
     "hints": [
       "Place queens row by row; track occupied columns and both diagonal families.",
       "Bitmasks make the occupancy tests O(1)."
@@ -5740,7 +5740,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
         "kind": "canonical textbook (assigned)"
       }
     ],
-    "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.4" }, { "sourceId": "clrs-4e", "locator": "Ch. 34 “NP-Completeness”" }]
+    "sourceRefs": [{"sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§5.4"}, {"sourceId": "clrs-4e", "locator": "Ch. 34 “NP-Completeness”"}]
   },
   {
     "id": "dsa-ex-subset-census",
@@ -5922,18 +5922,18 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
   "unitId": "complexity-amortized",
   "title": "The Binary Counter",
   "difficulty": "Warm-up",
-  "statement": "A binary counter starts at 0. You increment it n times. Each increment flips the trailing 1-bits to 0 and the next 0-bit to 1; count flipped bits. Report the total number of bit flips over all n increments and the maximum flips in any single increment. Do not simulate increment by increment for large n.",
+  "statement": "A binary counter starts at 0. You increment it n times. Each increment flips the trailing 1-bits to 0 and the next 0-bit to 1; count flipped bits. Report the total number of bit flips over all n increments and the maximum flips in any single increment. Do not simulate increment by increment for large n. When n = 0 there are no increments, so both reported values are 0.",
   "inputFormat": "First line: integer n.",
   "outputFormat": "One line: total flips and maximum single-increment flips, separated by a space.",
   "constraints": [
     "0 <= n <= 10^18",
     "Use 64-bit integers."
   ],
-  "sampleInput": "0\n",
-  "sampleOutput": "0 0\n",
+  "sampleInput": "10\n",
+  "sampleOutput": "18 4\n",
   "hints": [
     "Increment k flips (trailing ones of k-1)+1 bits.",
-    "Total telescopes to 2n - popcount(n); the costliest increment is at the largest power of two not exceeding n."
+    "Total telescopes to 2n - popcount(n); for n >= 1 the costliest increment flips bit_length(n) bits (at the largest power of two not exceeding n), and the maximum is 0 when n = 0."
   ],
   "sources": [
     {
@@ -5952,7 +5952,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "kind": "university course material (MIT OCW)"
     }
   ],
-  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§1.4" }, { "sourceId": "mit-6046j-2015", "locator": "Lecture 5" }]
+  "sourceRefs": [{"sourceId": "clrs-4e", "locator": "Ch. 3, Ch. 16"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§1.4"}, {"sourceId": "mit-6046j-2015", "locator": "Lecture 5"}]
 },
 {
   "id": "dsa-ex-cov-range-sum-ledger",
@@ -6070,14 +6070,15 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
   "outputFormat": "q lines, each a slot index or -1.",
   "constraints": [
     "1 <= m <= 100000",
-    "0 <= q <= 200000",
+    "0 <= q <= 4000",
     "0 <= x <= 10^9"
   ],
   "sampleInput": "5 6\nI 7\nI 12\nS 7\nD 7\nS 12\nI 17\n",
   "sampleOutput": "2\n3\n2\n2\n3\n2\n",
   "hints": [
     "Probe (h, h+1, ...) mod m; tombstones are skipped on search but reusable on insert.",
-    "Insert must continue past a tombstone to confirm the key is not already present later in the chain."
+    "Insert must continue past a tombstone to confirm the key is not already present later in the chain.",
+    "Worst case is a full cluster: an operation can probe O(m) slots, which is why q is bounded even though expected probing is O(1) at bounded load."
   ],
   "sources": [
     {
@@ -6096,7 +6097,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "kind": "university course material (MIT OCW)"
     }
   ],
-  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 11" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.4" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 4" }]
+  "sourceRefs": [{"sourceId": "clrs-4e", "locator": "Ch. 11"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§3.4"}, {"sourceId": "mit-6006-2020", "locator": "Lecture 4"}]
 },
 {
   "id": "dsa-ex-cov-bst-audit-kth",
@@ -6140,18 +6141,18 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
   "unitId": "balanced-trees",
   "title": "B-Tree Bounds",
   "difficulty": "Warm-up",
-  "statement": "A B-tree has minimum degree t (CLRS convention: every non-root node holds between t-1 and 2t-1 keys) and height h measured in edges from root to leaves (a single node has h=0). Report the minimum and maximum possible number of keys in such a tree.",
+  "statement": "A B-tree has minimum degree t (CLRS convention: every non-root node holds between t-1 and 2t-1 keys) and height h measured in edges from root to leaves (a single node has h=0). Report the minimum and maximum possible number of keys in such a tree. At h = 0 the tree is a single root node, which is never empty: it holds between 1 and 2t-1 keys, so the answer is 1 and 2t-1.",
   "inputFormat": "First line: t h.",
   "outputFormat": "One line: minimum keys and maximum keys, separated by a space.",
   "constraints": [
     "2 <= t <= 10",
     "0 <= h <= 12"
   ],
-  "sampleInput": "2 0\n",
-  "sampleOutput": "1 3\n",
+  "sampleInput": "2 2\n",
+  "sampleOutput": "7 63\n",
   "hints": [
     "Maximum: every node full (2t-1 keys, 2t children) — a geometric series.",
-    "Minimum: root holds 1 key (unless h=0), other nodes t-1 keys with t children (CLRS Ch. 18)."
+    "Minimum: root holds 1 key (including at h = 0, where the single root holds 1..2t-1 keys), other nodes t-1 keys with t children (CLRS Ch. 18)."
   ],
   "sources": [
     {
@@ -6170,7 +6171,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "kind": "university course material (MIT OCW)"
     }
   ],
-  "sourceRefs": [{ "sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 18" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§3.3" }, { "sourceId": "mit-6006-2020", "locator": "Lecture 7" }]
+  "sourceRefs": [{"sourceId": "clrs-4e", "locator": "Ch. 13, Ch. 18"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§3.3"}, {"sourceId": "mit-6006-2020", "locator": "Lecture 7"}]
 },
 {
   "id": "dsa-ex-cov-k-largest-ledger",
@@ -6559,7 +6560,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
   "unitId": "backtracking",
   "title": "Combination Census",
   "difficulty": "Medium",
-  "statement": "List all k-element subsets of {1, 2, ..., n} in lexicographic order. First print the count, then each subset on its own line with elements separated by spaces in increasing order. If k=0 there is one empty subset: print 1 followed by an empty line. If k>n print only 0.",
+  "statement": "List all k-element subsets of {1, 2, ..., n} in lexicographic order. First print the count, then each subset on its own line with elements separated by spaces in increasing order. If k=0 there is one empty subset: print 1 followed by the line EMPTY (a literal token, so the empty subset is distinguishable in the output). If k>n print only 0.",
   "inputFormat": "First line: n k.",
   "outputFormat": "First line: count. Then one line per subset.",
   "constraints": [
@@ -6590,7 +6591,7 @@ export const DSA_EXERCISES: DsaExercisePublic[] = [
       "kind": "canonical textbook (assigned)"
     }
   ],
-  "sourceRefs": [{ "sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”" }, { "sourceId": "sedgewick-wayne-4e", "locator": "§5.4" }, { "sourceId": "clrs-4e", "locator": "Ch. 34 “NP-Completeness”" }]
+  "sourceRefs": [{"sourceId": "knuth-taocp-vol4b", "locator": "§7.2.2 “Backtrack Programming”"}, {"sourceId": "sedgewick-wayne-4e", "locator": "§5.4"}, {"sourceId": "clrs-4e", "locator": "Ch. 34 “NP-Completeness”"}]
 },
 {
   "id": "dsa-ex-cov-submask-census",

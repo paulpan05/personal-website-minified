@@ -18,7 +18,7 @@ export { DISTRIBUTED_SOURCES } from './shared'
  * non-overlap rule — CAP slogans, quorum basics, Raft, Dynamo
  * eventual consistency, Spanner/TrueTime, Bigtable, GFS, and
  * tail-latency mitigation are prerequisites, not re-taught.
- * Accelerated = D1, D2, D5, D6. Groupings: Foundations
+ * Accelerated = D1, D2, D4, D5, D6 (D4 causality is D5's stated prerequisite, so it is not deferred). Groupings: Foundations
  * (D1, D4, D5), Coordination (D2, D3, D6), Data systems
  * (D7, D8, D9), Verification (D10). Counts are coverage-derived
  * from the checklists in units-a/b/c.ts, never quotas; copy

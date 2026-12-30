@@ -1,7 +1,8 @@
-import type { SectionState } from '@/components/Study/StudySection'
+import type {
+  SectionState,
+  SubmissionDetail,
+} from '@/components/Study/StudySection'
 import { ASSESSMENT_SECTIONS } from '@/lib/study/sections'
-import { rubricForPrompt } from '@/lib/study/rubric-registry'
-import { scoreRubric } from '@/lib/study/rubric-logic'
 
 /**
  * Signed-out progress, kept in localStorage per section. Content is
@@ -54,6 +55,7 @@ export function hasLocalProgress(): boolean {
       s.cards.length ||
       s.quizAttempts.length ||
       s.practiceSessions.length ||
+      s.submissions.length ||
       s.rubricAttempts.length
     ) {
       return true
@@ -144,20 +146,54 @@ export function applyLocalAction(
       touchLocalActivity(state)
       break
     case 'saveRubricAttempt': {
+      // Full attempt (answers + checked criteria) is stored locally
+      // (F-15) so signed-out history can reproduce the written
+      // answer; score/total are computed by the caller, which owns
+      // the section's rubric — this module must not import every
+      // section's rubrics (F-32 bundle). The server recomputes the
+      // score from the checked criteria at merge time.
       const promptId = str(payload.promptId)
-      const rubric = rubricForPrompt(section, promptId)
       const checked = Array.isArray(payload.checkedCriteria)
         ? payload.checkedCriteria.filter(
             (v): v is string => typeof v === 'string',
           )
         : []
+      const answers =
+        payload.answers && typeof payload.answers === 'object'
+          ? (payload.answers as Record<string, string>)
+          : {}
       state.rubricAttempts.push({
         id: -Date.now(),
         prompt_id: promptId,
-        score: rubric ? scoreRubric(rubric, checked).score : 0,
-        total_points: rubric?.totalPoints ?? 0,
+        score: Math.max(0, Math.round(num(payload.score))),
+        total_points: Math.max(0, Math.round(num(payload.totalPoints))),
         duration_sec: Math.max(0, Math.round(num(payload.durationSec))),
         created_at: now,
+        answers,
+        checkedCriteria: checked,
+      })
+      touchLocalActivity(state)
+      break
+    }
+    case 'recordSubmission': {
+      // Signed-out judged verdict (F-14): the judge API stores
+      // nothing without a user, so the client records the verdict
+      // (and source/detail for history) in this browser; it merges
+      // into the account at sign-in like every other local row.
+      state.submissions.push({
+        id: -Date.now(),
+        exercise_id: str(payload.exerciseId),
+        language: str(payload.language),
+        verdict: str(payload.verdict) || 'judge-error',
+        tests_passed: Math.max(0, Math.round(num(payload.testsPassed))),
+        tests_total: Math.max(0, Math.round(num(payload.testsTotal))),
+        runtime_ms: Math.max(0, Math.round(num(payload.runtimeMs))),
+        created_at: now,
+        source: str(payload.source),
+        detail:
+          payload.detail && typeof payload.detail === 'object'
+            ? (payload.detail as SubmissionDetail)
+            : undefined,
       })
       touchLocalActivity(state)
       break

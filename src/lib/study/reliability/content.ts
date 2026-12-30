@@ -180,7 +180,7 @@ export const PRACTICE: PracticePrompt[] = [
     difficulty: 'Hard',
     unitId: 'load-testing-overload',
     clarifying: [
-      'Hypothetical service (exercise assumptions): the R3 API (8,000 req/s peak) has never been load tested above 1.3× peak. Clients retry up to 3 attempts; two internal layers also retry. Optional features: recommendations, personalization, freshness-sensitive feed. Core journey: checkout.',
+      'Hypothetical service (exercise assumptions): the R3 API (8,000 req/s peak) has never been load tested above 1.3× peak. Clients retry up to 3 attempts total; two internal layers each also retry up to 3 attempts total. Optional features: recommendations, personalization, freshness-sensitive feed. Core journey: checkout.',
       'Deliverable: (1) load-test plan — workload characterization, open vs closed loop, ramp/soak phases, success criteria tied to SLO, production-test safety/abort. (2) Overload policy — degradation menu by journey, shedding priority classes, retry budget arithmetic (worst-case amplification today vs after policy), queue/deadline rules, metastable-failure recovery steps.',
     ],
     outline: [
@@ -209,7 +209,7 @@ export const PRACTICE: PracticePrompt[] = [
     difficulty: 'Hard',
     unitId: 'stability-patterns-release-safety',
     clarifying: [
-      'Hypothetical topology (exercise assumptions): Web tier → API (shared thread pool 200) → Auth (timeout 30s), Inventory (no timeout, retries 3×), Payments (timeout 5s, no idempotency key on charge), Recommendations (optional, synchronous, no breaker). Config pushes roll to all replicas at once. One tenant generates 40% of traffic.',
+      'Hypothetical topology (exercise assumptions): Web tier → API (shared thread pool 200) → Auth (timeout 30s), Inventory (no timeout, retries up to 3 attempts total), Payments (timeout 5s, no idempotency key on charge), Recommendations (optional, synchronous, no breaker). Config pushes roll to all replicas at once. One tenant generates 40% of traffic.',
       'Deliverable: cascade-path audit — for each integration point, failure mode and resource-exhaustion path; prioritized pattern fixes (timeouts/deadline budget, breaker, bulkheads, idempotency, async/degrade recommendations, config rollout) with the chain link each cuts.',
     ],
     outline: [
@@ -334,7 +334,7 @@ export const PRACTICE: PracticePrompt[] = [
     difficulty: 'Hard',
     unitId: 'chaos-failure-testing',
     clarifying: [
-      'Hypothetical system (exercise assumptions): checkout API, 30 instances / 3 AZs, SLO 99.9%/30d with 70% budget remaining, burn-rate alerts and wide events in place, rollback rehearsed. Suspected weakness: AZ loss pushes survivors past latency knee (R3 model says 90% utilization). No production chaos has been run before.',
+      'Hypothetical system (exercise assumptions): checkout API, 30 instances / 3 AZs, SLO 99.9%/30d with 70% budget remaining, burn-rate alerts and wide events in place, rollback rehearsed. Suspected weakness: AZ loss leaves survivors at exactly their sustainable rate with zero headroom (R3 model: 20 survivors × 400 req/s = 8,000 req/s peak, ~73% of the latency knee). No production chaos has been run before.',
       'Deliverable: experiment proposal — steady-state hypothesis with metrics, variable and scope progression (game day → bounded production), blast-radius controls, abort criteria tied to burn, owner/comms, and what each outcome (hypothesis holds/fails) triggers next.',
     ],
     outline: [

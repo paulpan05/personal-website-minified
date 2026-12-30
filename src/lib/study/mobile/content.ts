@@ -17,8 +17,9 @@ export { MOBILE_SOURCES } from './shared'
  * entry, M1-M3 basics assuming only general programming
  * fluency, both iOS and Android in every unit (concepts first,
  * platform specifics labeled), cross-platform last as a
- * decision. Accelerated = M1, M2, M3, M4, M6 (the "ship a real
- * offline-capable app" core); Normal adds M5, M7-M11.
+ * decision. Accelerated = M1, M2, M3, M4, M5, M6 (the "ship a real
+ * offline-capable app" core; M5 persistence is M6's stated
+ * prerequisite, so it is not deferred); Normal adds M7-M11.
  * Groupings: Foundations (M1, M7), UI & state (M2, M3), Data
  * (M4-M6), Quality & release (M8-M11). Counts are
  * coverage-derived from the checklists in units-a/b/c.ts, never

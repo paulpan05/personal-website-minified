@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import Link from 'next/link'
-import { LocalMergePrompt } from '@/components/Study/AuthForms'
+import { AuthFlash, LocalMergePrompt } from '@/components/Study/AuthForms'
 
 /**
  * Study page shell. Content is public on study hosts — no auth wall.
@@ -37,7 +37,15 @@ export default function StudyGate({
         <h1>{title}</h1>
         {intro}
       </header>
+      <AuthFlash />
       {mergePrompt ? <LocalMergePrompt /> : null}
+      <noscript>
+        <p className="study-callout">
+          JavaScript is off: reading and navigation links still work,
+          but progress, quizzes, flashcards, and sign-in need
+          JavaScript enabled.
+        </p>
+      </noscript>
       {children}
     </main>
   )

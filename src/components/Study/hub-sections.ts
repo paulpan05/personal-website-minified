@@ -46,6 +46,8 @@ import type { StudySection } from '@/lib/study/sections'
 export interface HubSectionContent {
   unitCount: number
   cardCount: number
+  exerciseCount: number
+  hasRubric: boolean
   /** Detail line from the section state payload (or local state). */
   detail: (body: Record<string, unknown>) => string
   /** Practice item title for draft continue targets, by practice kind. */
@@ -58,6 +60,8 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
   'system-design': {
     unitCount: SYSTEM_DESIGN_UNITS.length,
     cardCount: CARDS.length,
+    exerciseCount: 0,
+    hasRubric: true,
     detail: (body) => {
       const attempts = (body.rubricAttempts as unknown[]) ?? []
       return attempts.length
@@ -71,6 +75,8 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
   dsa: {
     unitCount: DSA_UNITS.length,
     cardCount: DSA_FLASHCARDS.length,
+    exerciseCount: DSA_EXERCISES.length,
+    hasRubric: false,
     detail: (body) => {
       const subs =
         (body.submissions as Array<{
@@ -89,6 +95,8 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
   leadership: {
     unitCount: LEADERSHIP_UNITS.length,
     cardCount: LEADERSHIP_CARDS.length,
+    exerciseCount: 0,
+    hasRubric: true,
     detail: (body) => {
       const attempts = (body.rubricAttempts as unknown[]) ?? []
       return attempts.length
@@ -102,6 +110,8 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
   'ai-engineering': {
     unitCount: AI_UNITS.length,
     cardCount: AI_CARDS.length,
+    exerciseCount: AI_EXERCISES.length,
+    hasRubric: true,
     detail: (body) => {
       const subs =
         (body.submissions as Array<{
@@ -122,6 +132,8 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
   gpu: {
     unitCount: GPU_UNITS.length,
     cardCount: GPU_CARDS.length,
+    exerciseCount: GPU_EXERCISES.length,
+    hasRubric: true,
     detail: (body) => {
       const subs =
         (body.submissions as Array<{
@@ -142,6 +154,8 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
   mobile: {
     unitCount: MOBILE_UNITS.length,
     cardCount: MOBILE_CARDS.length,
+    exerciseCount: MOBILE_EXERCISES.length,
+    hasRubric: true,
     detail: (body) => {
       const subs =
         (body.submissions as Array<{
@@ -161,6 +175,8 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
   },  reliability: {
     unitCount: RELIABILITY_UNITS.length,
     cardCount: RELIABILITY_CARDS.length,
+    exerciseCount: 0,
+    hasRubric: true,
     detail: (body) => {
       const attempts = (body.rubricAttempts as unknown[]) ?? []
       return attempts.length
@@ -174,6 +190,8 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
   'distributed-deep': {
     unitCount: DISTRIBUTED_UNITS.length,
     cardCount: DISTRIBUTED_CARDS.length,
+    exerciseCount: DISTRIBUTED_EXERCISES.length,
+    hasRubric: true,
     detail: (body) => {
       const subs =
         (body.submissions as Array<{
@@ -191,4 +209,59 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
       rubric: (id) => DISTRIBUTED_PRACTICE.find((p) => p.id === id)?.title,
     },
   },
+}
+
+/** Serializable hub data computed on the server so the client hub
+ * bundle carries counts/titles only, not every section's content
+ * (F-32). Counts remain derived from the content arrays above. */
+export interface HubSectionData {
+  unitCount: number
+  cardCount: number
+  exerciseCount: number
+  hasRubric: boolean
+  practiceTitles: {
+    rubric: Record<string, string>
+    code: Record<string, string>
+  }
+}
+
+export function hubSectionData(): Record<StudySection, HubSectionData> {
+  const titles = (
+    section: StudySection,
+    kind: 'rubric' | 'code',
+    items: Array<{ id: string; title: string }>,
+  ) =>
+    Object.fromEntries(
+      items
+        .filter((item) => HUB_SECTIONS[section].practiceTitle[kind]?.(item.id))
+        .map((item) => [item.id, item.title]),
+    )
+  const allPractice: Record<StudySection, { rubric: Array<{id:string;title:string}>; code: Array<{id:string;title:string}> }> = {
+    'system-design': { rubric: PRACTICE, code: [] },
+    dsa: { rubric: [], code: DSA_EXERCISES },
+    leadership: { rubric: LEADERSHIP_PRACTICE, code: [] },
+    'ai-engineering': { rubric: AI_PRACTICE, code: AI_EXERCISES },
+    gpu: { rubric: GPU_PRACTICE, code: GPU_EXERCISES },
+    mobile: { rubric: MOBILE_PRACTICE, code: MOBILE_EXERCISES },
+    reliability: { rubric: RELIABILITY_PRACTICE, code: [] },
+    'distributed-deep': { rubric: DISTRIBUTED_PRACTICE, code: DISTRIBUTED_EXERCISES },
+  }
+  return Object.fromEntries(
+    (Object.keys(HUB_SECTIONS) as StudySection[]).map((section) => {
+      const content = HUB_SECTIONS[section]
+      return [
+        section,
+        {
+          unitCount: content.unitCount,
+          cardCount: content.cardCount,
+          exerciseCount: content.exerciseCount,
+          hasRubric: content.hasRubric,
+          practiceTitles: {
+            rubric: titles(section, 'rubric', allPractice[section].rubric),
+            code: titles(section, 'code', allPractice[section].code),
+          },
+        },
+      ]
+    }),
+  ) as Record<StudySection, HubSectionData>
 }

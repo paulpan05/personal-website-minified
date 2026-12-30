@@ -8074,7 +8074,7 @@ export const LIBRARY_TABLES: Record<
           "heapq has no predecessor/range",
           "sortedcontainers is not stdlib"
         ],
-        "idiom": "Range count/neighbors/rank via bisect indices. Sliding window: insort enter + pop(bisect_left(leave)); median = middle index.",
+        "idiom": "Range count/neighbors/rank via bisect indices. Sliding window: insort enter + pop(bisect_left(leave)); median = middle index for an odd-sized window (for even windows, state a lower/upper/mean convention — the middle index alone does not define it).",
         "sources": [
           "docs.python.org: bisect, dict, heapq",
           "CPython _bisect/list (implementation-specific)"

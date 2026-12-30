@@ -29,8 +29,9 @@ export async function generateMetadata({
     description:
       item?.kind === 'prompt'
         ? 'GPU design/diagnosis prompt, self-judged against a rubric.'
-        : 'Judged GPU CPU-surrogate exercise.',
+        : 'GPU exercise, judged automatically; simulates GPU arithmetic on a CPU (no GPU in the judge).',
     robots: { index: false, follow: false },
+    alternates: { canonical: './' },
   }
 }
 
@@ -46,13 +47,14 @@ export default async function GpuProblemPage({
   const unit = UNITS.find((u) => u.id === item.unitId)
   return (
     <StudyGate
-      backHref="/"
-      title="GPU Systems Study"
+      backHref="/gpu"
+      backLabel="GPU Systems"
+      title={item.title}
       intro={
         <p>
           {item.kind === 'prompt'
-            ? 'Rubric-judged practice prompt. Answers autosave as a draft while you write.'
-            : 'Judged CPU-surrogate exercise. Drafts autosave per language; hidden tests run server-side in the judge container.'}
+            ? 'GPU Systems practice prompt, judged by you against a scoring rubric. Answers autosave as a draft while you write.'
+            : 'GPU Systems exercise, judged automatically; it simulates the arithmetic on a CPU (the judge has no GPU). Drafts autosave per language; hidden tests run server-side.'}
           {unit ? ` · ${unit.title}` : ''}
         </p>
       }

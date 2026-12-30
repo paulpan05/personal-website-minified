@@ -20,6 +20,7 @@ export async function generateMetadata({
       : `DSA Practice — Study Hub`,
     description: 'Judged coding exercise.',
     robots: { index: false, follow: false },
+    alternates: { canonical: './' },
   }
 }
 
@@ -35,13 +36,13 @@ export default async function DsaProblemPage({
   const unit = DSA_UNITS.find((u) => u.id === exercise.unitId)
   return (
     <StudyGate
-      backHref="/"
-      title="Data Structures & Algorithms"
+      backHref="/dsa"
+      backLabel="Data Structures & Algorithms"
+      title={exercise.title}
       intro={
         <p>
-          Judged exercise{unit ? ` · ${unit.title}` : ''}. Drafts autosave
-          per language; hidden tests run server-side in the judge
-          container.
+          Data Structures & Algorithms exercise, judged automatically{unit ? ` · ${unit.title}` : ''}. Drafts autosave
+          per language; hidden tests run server-side.
         </p>
       }
     >

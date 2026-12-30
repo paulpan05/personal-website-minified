@@ -1,8 +1,8 @@
 'use client'
 
 import { dedupeSources } from '@/lib/study/source-list'
+import ReferenceCoverage from '@/components/Study/ReferenceCoverage'
 
-import { useState } from 'react'
 import Link from 'next/link'
 import StudySection, {
   type SectionContext,
@@ -12,7 +12,7 @@ import {
   RubricProblemPage,
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
-import { validateEstimatorInput } from '@/lib/study/polish-logic'
+import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
 import {
   CARDS,
   GPU_EXERCISES,
@@ -27,6 +27,7 @@ import {
   GPU_PLATFORM_FAMILIES,
   GPU_PLATFORM_LABELS,
 } from '@/lib/study/gpu/platforms'
+import { GPU_RUBRICS } from '@/lib/study/gpu/rubrics'
 
 const SECTION = 'gpu' as const
 
@@ -44,9 +45,13 @@ export default function GpuSection() {
             programming fluency and basic computer architecture (caches,
             memory hierarchy). Architecture &amp; roofline is the basics
             entry; later units name their prerequisites in the assigned
-            reading. Assigned reading is vetted only: PMPP 4th edition,
-            the Roofline and FlashAttention papers, and Narayanan et al.
-            (SC 2021). No vendor API is core here — platform names appear
+            reading. Core assigned reading is vendor-neutral: PMPP 4th
+            edition, the Roofline and FlashAttention papers, and
+            Narayanan et al. (SC 2021). Some units also list vendor
+            documentation (for example NVIDIA architecture and tuning
+            guides) as labeled platform-example sources for concrete
+            figures — those are examples, never the core claim, and no
+            vendor API is core here. Platform names appear
             only as labeled examples; CUDA, Metal, WebGPU,
             HIP, Vulkan, Direct3D, Triton, and
             SYCL surfaces live in the
@@ -62,14 +67,14 @@ export default function GpuSection() {
           </p>
           <p>
             The judge has no GPU: judged practice is deterministic
-            CPU-side surrogates (roofline/occupancy arithmetic, index and
+            CPU simulations (roofline/occupancy arithmetic, index and
             transaction counting, online softmax, collective cost
-            models), and design/diagnosis units are rubric-judged. Real
+            models), and design/diagnosis units are self-judged against a rubric. Real
             kernel writing is unjudged local lab on your own GPU.
           </p>
         </>
       }
-      todayPracticeNote="Work practice in unit order: judged surrogates for the calculation/implementation units, rubric design/diagnosis for matrix units, async queues/graphs, and topology/profiling."
+      todayPracticeNote="Work practice in unit order: judged simulation exercises for the calculation/implementation units, rubric design/diagnosis for matrix units, async queues/graphs, and topology/profiling."
       nextPractice={(state) => nextGpuPractice(state)}
       practiceTab={{
         id: 'practice',
@@ -80,7 +85,7 @@ export default function GpuSection() {
         { id: 'platforms', label: 'Platforms', render: () => <Platforms /> },
         { id: 'reference', label: 'Reference', render: () => <Reference /> },
       ]}
-      footerNote="Exercises and rubrics are original problems traceable to the cited vetted sources; scenario figures are hypothetical exercise assumptions. Vendor names in this section are labeled examples only; per-generation specifications in the Reference appendix (NVIDIA example) are dated Dec 24, 2026 and will stale."
+      footerNote="Exercises and rubrics are original problems traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Vendor names in this section are labeled examples only; per-generation specifications in the Reference appendix (NVIDIA example) are dated Dec 24, 2026 and will stale."
     />
   )
 }
@@ -94,7 +99,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
       </h2>
       <p>
         Mixed practice, interleaved by unit in the Today queue. Judged
-        exercises are CPU-side surrogates (the judge has no GPU) with
+        exercises are CPU simulations (the judge has no GPU) with
         exact fixed-decimal output where numeric; rubric prompts judge
         design and diagnosis decisions, never spec recall.
       </p>
@@ -110,7 +115,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
         )}
         intro={
           <p>
-            Original stdin/stdout surrogate problems. Submit a whole
+            Original stdin/stdout simulation problems. Submit a whole
             program; hidden tests run in the isolated judge container.
             Numeric answers use the exact fixed-decimal format each
             statement specifies.
@@ -158,6 +163,7 @@ export function GpuProblem({ itemId }: { itemId: string }) {
   }
   return (
     <RubricProblemPage
+      rubrics={GPU_RUBRICS}
       section={SECTION}
       prompts={PRACTICE}
       promptId={itemId}
@@ -167,19 +173,6 @@ export function GpuProblem({ itemId }: { itemId: string }) {
   )
 }
 
-function useFields(defs: Array<[string, string]>) {
-  const [values, setValues] = useState<string[]>(defs.map(([, v]) => v))
-  const fields = defs.map(([label], i) => ({
-    label,
-    value: values[i],
-    set: (next: string) =>
-      setValues((prev) => prev.map((v, j) => (j === i ? next : v))),
-  }))
-  const validated = fields.map((f) => validateEstimatorInput(f.value, f.label))
-  const errors = validated.flatMap((v) => (v.ok ? [] : [v.error]))
-  const nums = validated.map((v) => (v.ok ? v.value : 0))
-  return { fields, errors, nums }
-}
 
 function FieldInputs({
   fields,
@@ -242,24 +235,24 @@ function Platforms() {
 }
 
 function Reference() {
-  const roof = useFields([
-    ['Peak TFLOPS (named precision, dense)', '989'],
-    ['Device-memory bandwidth GB/s', '3350'],
-    ['Arithmetic intensity FLOP/byte', '10'],
+  const roof = useFields('gpu-roofline', [
+    ['Peak TFLOPS (named precision, dense)', '989', { min: 0, exclusiveMin: true }],
+    ['Device-memory bandwidth GB/s', '3350', { min: 0, exclusiveMin: true }],
+    ['Arithmetic intensity FLOP/byte', '10', { min: 0 }],
   ])
   const [peak, bw, ai] = roof.nums
   const ridge = bw > 0 ? (peak * 1000) / bw : 0
   const bound = Math.min(peak, (ai * bw) / 1000)
 
-  const occ = useFields([
-    ['Threads per workgroup', '256'],
-    ['Registers per thread', '64'],
-    ['Scratchpad per workgroup KB', '48'],
-    ['Max threads per compute unit', '2048'],
-    ['Max workgroups per compute unit', '32'],
-    ['Registers per compute unit', '65536'],
-    ['Scratchpad per compute unit KB', '228'],
-    ['Max lane groups per compute unit', '64'],
+  const occ = useFields('gpu-occupancy', [
+    ['Threads per workgroup', '256', { min: 0, exclusiveMin: true, integer: true }],
+    ['Registers per thread', '64', { min: 0, exclusiveMin: true, integer: true }],
+    ['Scratchpad per workgroup KB', '48', { min: 0 }],
+    ['Max threads per compute unit', '2048', { min: 0, exclusiveMin: true, integer: true }],
+    ['Max workgroups per compute unit', '32', { min: 0, exclusiveMin: true, integer: true }],
+    ['Registers per compute unit', '65536', { min: 0, exclusiveMin: true, integer: true }],
+    ['Scratchpad per compute unit KB', '228', { min: 0 }],
+    ['Max lane groups per compute unit', '64', { min: 0, exclusiveMin: true, integer: true }],
   ])
   const [tpb, rpt, spb, mt, mb, rsm, ssm, mwarp] = occ.nums
   const byThreads = tpb > 0 ? Math.floor(mt / tpb) : 0
@@ -273,12 +266,22 @@ function Reference() {
   ]
   const blocks = Math.min(...occLimits.map(([, v]) => v))
   const limiter = occLimits.find(([, v]) => v === blocks)?.[0]
-  const warps = blocks * Math.ceil(tpb / 32)
+  const warps = Math.min(mwarp, blocks * Math.ceil(tpb / 32))
   const occPct = mwarp > 0 ? (warps / mwarp) * 100 : 0
 
   return (
     <section className="study-section study-reference">
       <h2>Reference — calculators & dated specifications appendix</h2>
+      <ReferenceCoverage
+        units={UNITS}
+        appendix="roofline and occupancy calculators plus a dated per-generation specifications table (NVIDIA example)"
+        covered={{
+          'gpu-architecture-roofline': 'roofline calculator and dated device figures',
+          'occupancy-latency-hiding': 'occupancy calculator (simplified model)',
+          'matrix-units-low-precision': 'dated matrix-unit figures in the specifications table',
+          'collectives-cost-models': 'dated interconnect figures in the specifications table',
+        }}
+      />
       <p>
         Calculators implement the unit models exactly (roofline bound;
         simplified occupancy without allocation-granularity rounding).
@@ -304,6 +307,9 @@ function Reference() {
         <ul className="study-estimator-results">
           <li>
             Resident workgroups/compute unit: {blocks} (limiter: {limiter})
+            {blocks === 0
+              ? ' — a workgroup does not fit under these limits'
+              : ''}
           </li>
           <li>
             Active lane groups: {warps} · occupancy {occPct.toFixed(2)}%

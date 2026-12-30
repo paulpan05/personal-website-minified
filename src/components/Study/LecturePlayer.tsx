@@ -59,27 +59,84 @@ export function LecturePlayer({
   const baseUrlFor =
     fileUrl ?? ((file: string) => lectureFileUrl(section, unitId, file))
   const scope = mediaScope ?? `lecture:${section}:${unitId}`
-  const [mediaToken, setMediaToken] = useState<string | null>(null)
+  const progressId = progressItemId ?? `${section}:${unitId}`
+  // Token is bound to its scope: switching language/platform/unit
+  // can never reuse the previous track's token for captions or
+  // video (F-37). Failure is an explicit error with retry (F-30),
+  // never a dead player.
+  const [tokenState, setTokenState] = useState<{
+    scope: string
+    token: string | null
+    error: boolean
+  }>({ scope, token: null, error: false })
+  const [tokenAttempt, setTokenAttempt] = useState(0)
   useEffect(() => {
     let cancelled = false
     fetch(`/api/media-token?scope=${encodeURIComponent(scope)}`)
-      .then((r) =>
-        r.ok ? (r.json() as Promise<{ exp: number; sig: string }>) : null,
-      )
-      .then((t) => {
-        if (!cancelled && t) setMediaToken(`exp=${t.exp}&sig=${t.sig}`)
+      .then(async (r) => {
+        if (!r.ok) throw new Error(`media-token ${r.status}`)
+        return (await r.json()) as { exp: number; sig: string }
       })
-      .catch(() => {})
+      .then((t) => {
+        if (!cancelled)
+          setTokenState({ scope, token: `exp=${t.exp}&sig=${t.sig}`, error: false })
+      })
+      .catch(() => {
+        if (!cancelled) setTokenState({ scope, token: null, error: true })
+      })
     return () => {
       cancelled = true
     }
-  }, [scope])
+  }, [scope, tokenAttempt])
+  const mediaToken = tokenState.scope === scope ? tokenState.token : null
+  const tokenError = tokenState.scope === scope && tokenState.error
   const urlFor = (file: string) =>
     mediaToken ? `${baseUrlFor(file)}?${mediaToken}` : baseUrlFor(file)
   const tiers = (['short', 'deep'] as LectureTier[]).filter(
     (tier) => lectures[tier],
   )
-  const [tier, setTier] = useState<LectureTier>(tiers[0] ?? 'short')
+  // Tier lives in the URL (?tier=deep) and a per-unit preference,
+  // so refresh/Back/share restore it instead of snapping to Short
+  // (F-03). URL wins over the stored preference.
+  const [tier, setTierState] = useState<LectureTier>(tiers[0] ?? 'short')
+  const [chapterSec, setChapterSec] = useState<number | null>(null)
+  useEffect(() => {
+    const applyFromUrl = () => {
+      const params = new URLSearchParams(window.location.search)
+      const urlTier = params.get('tier')
+      const stored = window.localStorage.getItem(`study:lecture-tier:${progressId}`)
+      const wanted =
+        urlTier === 'deep' || urlTier === 'short'
+          ? urlTier
+          : stored === 'deep' || stored === 'short'
+            ? stored
+            : null
+      if (wanted && tiers.includes(wanted)) setTierState(wanted)
+      const chapter = Number(params.get('chapter'))
+      setChapterSec(
+        params.get('chapter') && Number.isFinite(chapter) && chapter >= 0
+          ? chapter
+          : null,
+      )
+    }
+    applyFromUrl()
+    window.addEventListener('popstate', applyFromUrl)
+    return () => window.removeEventListener('popstate', applyFromUrl)
+    // tiers identity changes per render; progressId scopes the pref.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [progressId])
+  const setTier = (next: LectureTier) => {
+    setTierState(next)
+    try {
+      window.localStorage.setItem(`study:lecture-tier:${progressId}`, next)
+    } catch { /* storage unavailable */ }
+    const url = new URL(window.location.href)
+    if (next === 'short') url.searchParams.delete('tier')
+    else url.searchParams.set('tier', next)
+    url.searchParams.delete('chapter')
+    setChapterSec(null)
+    window.history.replaceState(null, '', url)
+  }
   const info = lectures[tier]
   const videoRef = useRef<HTMLVideoElement | null>(null)
   const lastSaveRef = useRef(0)
@@ -112,6 +169,7 @@ export function LecturePlayer({
   const recordPosition = (force = false) => {
     const video = videoRef.current
     if (!video || !Number.isFinite(video.currentTime)) return
+    // eslint-disable-next-line react-hooks/purity -- handler-only clock read
     const now = Date.now()
     if (!force && now - lastSaveRef.current < SAVE_INTERVAL_MS) return
     lastSaveRef.current = now
@@ -130,6 +188,10 @@ export function LecturePlayer({
     if (!video) return
     video.currentTime = atSec
     setResumeDismissed(true)
+    const url = new URL(window.location.href)
+    url.searchParams.set('chapter', String(Math.floor(atSec)))
+    if (tier !== 'short') url.searchParams.set('tier', tier)
+    window.history.replaceState(null, '', url)
     if (play) void video.play().catch(() => {})
   }
 
@@ -198,8 +260,17 @@ export function LecturePlayer({
         </p>
       )}
 
+      {tokenError && (
+        <p className="study-video-empty" role="alert">
+          Video access failed to load — the lecture exists, but its
+          playback token could not be fetched.{' '}
+          <button type="button" onClick={() => setTokenAttempt((n) => n + 1)}>
+            Retry
+          </button>
+        </p>
+      )}
       <video
-        key={`${progressItemId ?? `${section}:${unitId}`}:${tier}`}
+        key={`${progressId}:${tier}:${scope}:${mediaToken ?? 'pending'}`}
         ref={videoRef}
         className="study-lecture-video"
         controls
@@ -210,6 +281,11 @@ export function LecturePlayer({
         src={mediaToken ? urlFor(info.video ?? `${tier}.mp4`) : undefined}
         onLoadedMetadata={(e) => {
           e.currentTarget.playbackRate = speed
+          // Restore ?chapter= position without autoplaying (F-03).
+          if (chapterSec !== null && chapterSec < info.durationSec) {
+            e.currentTarget.currentTime = chapterSec
+            setResumeDismissed(true)
+          }
         }}
         onTimeUpdate={() => recordPosition()}
         onPause={() => recordPosition(true)}
@@ -235,13 +311,17 @@ export function LecturePlayer({
           : progress.positionSec >= RESUME_MIN_SEC
             ? `Progress ${formatLectureTime(progress.positionSec)} / ${formatLectureTime(info.durationSec)} · `
             : ''}
-        <a
-          href={urlFor(info.transcript ?? `${tier}-transcript.md`)}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Transcript
-        </a>
+        {mediaToken ? (
+          <a
+            href={urlFor(info.transcript ?? `${tier}-transcript.md`)}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Transcript
+          </a>
+        ) : (
+          <span>Transcript {tokenError ? 'unavailable (see retry above)' : 'loading…'}</span>
+        )}
       </p>
 
       {info.chapters && info.chapters.length > 0 && (

@@ -186,6 +186,11 @@ export default function CodeEditor({
   const viewRef = useRef<EditorView | null>(null)
   const languageCompartment = useRef(new Compartment())
   const readOnlyCompartment = useRef(new Compartment())
+  const ariaCompartment = useRef(new Compartment())
+  // External value syncs (draft restore / language swap) must not
+  // echo back through onChange: that would overwrite the restored
+  // draft with the starter under the new key (F-11).
+  const syncingExternalRef = useRef(false)
   const callbacksRef = useRef({ onChange, onSubmit, onRun })
   useEffect(() => {
     callbacksRef.current = { onChange, onSubmit, onRun }
@@ -256,13 +261,15 @@ export default function CodeEditor({
           indentWithTab,
         ]),
         EditorView.updateListener.of((update) => {
-          if (update.docChanged) {
+          if (update.docChanged && !syncingExternalRef.current) {
             const next = update.state.doc.toString()
             lastEmittedRef.current = next
             callbacksRef.current.onChange(next)
           }
         }),
-        EditorView.contentAttributes.of({ 'aria-label': ariaLabel }),
+        ariaCompartment.current.of(
+          EditorView.contentAttributes.of({ 'aria-label': ariaLabel }),
+        ),
       ],
     })
     const view = new EditorView({ state, parent: hostRef.current })
@@ -302,14 +309,31 @@ export default function CodeEditor({
     })
   }, [readOnly])
 
+  useEffect(() => {
+    const view = viewRef.current
+    if (!view) return
+    view.dispatch({
+      effects: [
+        ariaCompartment.current.reconfigure(
+          EditorView.contentAttributes.of({ 'aria-label': ariaLabel }),
+        ),
+      ],
+    })
+  }, [ariaLabel])
+
   // External value (draft hydration / language draft swap).
   useEffect(() => {
     const view = viewRef.current
     if (!view || value === lastEmittedRef.current) return
     lastEmittedRef.current = value
-    view.dispatch({
-      changes: { from: 0, to: view.state.doc.length, insert: value },
-    })
+    syncingExternalRef.current = true
+    try {
+      view.dispatch({
+        changes: { from: 0, to: view.state.doc.length, insert: value },
+      })
+    } finally {
+      syncingExternalRef.current = false
+    }
   }, [value])
 
   return (

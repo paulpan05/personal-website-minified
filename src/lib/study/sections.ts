@@ -26,8 +26,16 @@ export interface StudySectionDef {
   id: string
   /** Full label for hub cards and headings. */
   label: string
-  /** Short label for the chrome nav. */
+  /** Nav/footer label — the same name as the hub card and page
+   * heading (F-65: one name per section everywhere). */
   navLabel: string
+  /**
+   * Unit-code prefix used in this section's prose (L1, M6, R3,
+   * AI-4, GPU-2, D7), or '' when units are not coded. The code for
+   * unit i is `${unitCodePrefix}${i + 1}`; headings show it so
+   * in-text references resolve (F-65).
+   */
+  unitCodePrefix: string
   /** Top-level route on the study hosts. */
   route: string
   /** Practice engines this section uses (rubric self-judging, code judge). */
@@ -53,19 +61,21 @@ export const SECTION_REGISTRY = [
     practiceKinds: ['rubric'],
     lectureSectionId: 'system-design',
     navGroup: 'Engineering',
+    unitCodePrefix: '',
     blurb:
-      'Vetted-source curriculum (DDIA, papers, RFCs, official docs) with Normal and Accelerated plans, flashcards, quiz, and practice self-judged against rubrics. The Primer stays a checklist only.',
+      'How large systems are designed and scaled: storage, caching, queues, and consistency trade-offs. Based on Designing Data-Intensive Applications (DDIA), research papers, RFCs (internet standards), and official documentation. Normal and Accelerated plans, flashcards, quiz, and design practice you judge yourself against a scoring rubric. The System Design Primer is a coverage checklist only.',
   },
   {
     id: 'dsa',
     label: 'Data Structures & Algorithms',
-    navLabel: 'DSA',
+    navLabel: 'Data Structures & Algorithms',
     route: '/dsa',
     practiceKinds: ['code'],
     lectureSectionId: 'dsa',
     navGroup: 'Engineering',
+    unitCodePrefix: '',
     blurb:
-      'Vetted-source curriculum (CLRS, Sedgewick & Wayne, MIT OCW) with Normal and Accelerated plans, flashcards, quiz, and original coding exercises judged in C++, Java, Python, Go, and JavaScript.',
+      'Core data structures and algorithms, with original coding exercises judged automatically in C++, Java, Python, Go, and JavaScript. Based on CLRS (Introduction to Algorithms), Sedgewick & Wayne, and MIT OpenCourseWare. Normal and Accelerated plans, flashcards, and quiz.',
   },
   {
     id: 'leadership',
@@ -75,8 +85,9 @@ export const SECTION_REGISTRY = [
     practiceKinds: ['rubric'],
     lectureSectionId: 'leadership',
     navGroup: 'Engineering',
+    unitCodePrefix: 'L',
     blurb:
-      'Senior scope and project leadership from vetted practitioner sources (experience reports, not controlled evidence), with Normal and Accelerated plans, flashcards, quiz, and artifact practice self-judged against rubrics. Lecture videos accompany units where uploaded; each unit shows its available tiers.',
+      'Senior-scope and project-leadership skills: design docs, estimation, stakeholder communication, and incident leadership. Based on practitioner books — experience reports, not controlled evidence. Normal and Accelerated plans, flashcards, quiz, lecture videos in Short and Deep-dive tiers, and writing practice you judge yourself against a scoring rubric.',
   },
   {
     id: 'ai-engineering',
@@ -86,19 +97,21 @@ export const SECTION_REGISTRY = [
     practiceKinds: ['code', 'rubric'],
     lectureSectionId: 'ai-engineering',
     navGroup: 'Engineering',
+    unitCodePrefix: 'AI-',
     blurb:
-      'ML systems from vetted papers (Vaswani, Hoffmann, Megatron/GPipe/Narayanan, ZeRO/FSDP, Orca/PagedAttention, GPTQ/AWQ, speculative decoding, DPR/ColBERT/HNSW, RAG, HELM, ReAct, Sculley, DataComp-LM, Jouppi TPU) with Normal and Accelerated plans, flashcards, quiz, judged CPU-surrogate exercises, and rubric-judged design practice. Checkpointing, production RAG, and agent-failure guidance is labeled synthesis where no canonical source exists; the judge has no GPU/TPU.',
+      'How large AI models are trained and served: parallelism, inference serving, retrieval, evaluation, agents, and data pipelines. Based on published papers. Normal and Accelerated plans, flashcards, quiz, automatically judged exercises that simulate the arithmetic on a CPU (the judge has no GPU or TPU), and design practice you judge yourself against a scoring rubric. Where no canonical source exists, guidance is labeled as original synthesis.',
   },
   {
     id: 'gpu',
     label: 'GPU Systems',
-    navLabel: 'GPU',
+    navLabel: 'GPU Systems',
     route: '/gpu',
     practiceKinds: ['code', 'rubric'],
     lectureSectionId: 'gpu',
     navGroup: 'Engineering',
+    unitCodePrefix: 'GPU-',
     blurb:
-      'Vendor-neutral GPU concepts from vetted sources (PMPP, Roofline and FlashAttention papers, Narayanan et al.), with Normal and Accelerated plans, flashcards, quiz, judged CPU-surrogate exercises, and rubric-judged design practice. Platform APIs live in the separate GPU Platforms tracks; the judge has no GPU, so real kernel writing is unjudged local lab.',
+      'Vendor-neutral GPU concepts: execution model, memory hierarchy, occupancy, and matrix units. Based on Programming Massively Parallel Processors (PMPP) and the Roofline and FlashAttention papers. Normal and Accelerated plans, flashcards, quiz, automatically judged exercises that simulate GPU arithmetic on a CPU (the judge has no GPU, so real kernel writing is unjudged local practice), and design practice you judge yourself against a scoring rubric. Platform APIs live in the separate GPU Platforms section.',
   },
   {
     id: 'mobile',
@@ -108,30 +121,33 @@ export const SECTION_REGISTRY = [
     practiceKinds: ['code', 'rubric'],
     lectureSectionId: 'mobile',
     navGroup: 'Engineering',
+    unitCodePrefix: 'M',
     blurb:
-      'Mobile development for beginners through advanced, both iOS and Android in every unit (concepts first, platform specifics labeled), from official Apple/Google documentation, RFC 9110/9111, DDIA, Shapiro et al. CRDTs, and Fowler, with Normal and Accelerated plans, flashcards, quiz, judged surrogate exercises, and rubric-judged design practice. No Swift/Kotlin judging — real app builds are unjudged local lab; store policies live in a dated appendix. Lecture videos accompany units where uploaded; each unit shows its available tiers.',
+      'Mobile development from beginner to advanced, covering both iOS and Android in every unit (concepts first, platform specifics labeled): lifecycle, UI, state, networking, offline sync, performance, testing, and release. Based on official Apple/Google documentation and internet standards (RFC 9110/9111). Normal and Accelerated plans, flashcards, quiz, lecture videos in Short and Deep-dive tiers, automatically judged logic exercises, and design practice you judge yourself against a scoring rubric. Swift/Kotlin apps themselves are not judged — real app builds are unjudged local practice.',
   },
   {
     id: 'reliability',
     label: 'Reliability & Cost',
-    navLabel: 'Reliability',
+    navLabel: 'Reliability & Cost',
     route: '/reliability',
     practiceKinds: ['rubric'],
     lectureSectionId: 'reliability',
     navGroup: 'Engineering',
+    unitCodePrefix: 'R',
     blurb:
-      'Production reliability and cost engineering from vetted sources (SRE book and Workbook, Art of Capacity Planning, DDIA, Gregg, Nygard, Basiri et al. chaos engineering, Cloud FinOps, Accelerate with survey limits stated), with Normal and Accelerated plans, flashcards, quiz, and rubric-judged artifact practice. Vendor-adjacent sources (Observability Engineering, FinOps Framework, AWS Well-Architected pillars) are labeled and paired with vendor-neutral sources.',
+      'Production reliability and cost engineering: SLOs (service-level objectives) and error budgets, observability, capacity, overload, incidents, and cloud cost. Based on Google\'s SRE books and other named sources, with vendor-adjacent sources labeled as such. Normal and Accelerated plans, flashcards, quiz, and practice you judge yourself against a scoring rubric.',
   },
   {
     id: 'distributed-deep',
     label: 'Distributed Deep',
-    navLabel: 'Distributed',
+    navLabel: 'Distributed Deep',
     route: '/distributed-deep',
     practiceKinds: ['code', 'rubric'],
     lectureSectionId: 'distributed-deep',
     navGroup: 'Engineering',
+    unitCodePrefix: 'D',
     blurb:
-      'Advanced distributed systems deep-dive from vetted papers (FLP, Dwork-Lynch-Stockmeyer, Gilbert-Lynch, Paxos/VR/EPaxos with the OPODIS 2025 correctness caveat, PBFT/HotStuff, Lamport/Chandy-Lamport/HLC, Herlihy-Wing, Terry session guarantees, COPS, Shapiro CRDTs, CALM, LSM/RUM/Monkey, Percolator/Calvin, Dataflow/MillWheel/Flink, Elle), with Normal and Accelerated plans, flashcards, quiz, judged deterministic simulations/checkers, and rubric-judged comparison practice. Assumes System Design complete; TLA+ work is unjudged local lab. Lecture videos accompany units where uploaded; each unit shows its available tiers.',
+      'Advanced distributed systems: consensus (Paxos and successors), replication, time and causality, consistency models, and storage engines, from the original research papers. Assumes System Design is complete. Normal and Accelerated plans, flashcards, quiz, lecture videos in Short and Deep-dive tiers, automatically judged simulations and checkers, and comparison practice you judge yourself against a scoring rubric. Formal-specification (TLA+) work is unjudged local practice.',
   },
 ] as const satisfies readonly StudySectionDef[]
 
@@ -148,6 +164,12 @@ export function isStudySection(value: unknown): value is StudySection {
 export function sectionDef(section: StudySection): StudySectionDef {
   // Registry-derived type: the entry always exists.
   return SECTION_REGISTRY.find((entry) => entry.id === section)!
+}
+
+/** Display code for the unit at `index` (e.g. "M6"), or null. */
+export function unitCode(section: StudySection, index: number): string | null {
+  const prefix = sectionDef(section).unitCodePrefix
+  return prefix ? `${prefix}${index + 1}` : null
 }
 
 /** Settings keys are `<section>.*`-prefixed (plan, weeklyHours, …). */
@@ -171,17 +193,17 @@ export const GPU_PLATFORMS_DEF = {
   route: '/gpu/platforms',
   navGroup: 'Reference',
   blurb:
-    'GPU platform tracks generated separately per platform — CUDA, Metal, WebGPU, HIP, Vulkan, Direct3D (Windows-only), Triton, SYCL: device/queue setup, dispatch, memory, synchronization, workgroup memory, atomics, matrix ops, profiling, and collectives from official documentation, with guarantee-labeled reference tables. Each platform has its own track, videos, and reference tables; all tracks are always shown.',
+    'One track per GPU programming platform — CUDA, Metal, WebGPU, HIP, Vulkan, Direct3D (the Windows graphics/compute API), Triton, and SYCL (whose track also covers its OpenCL and oneAPI layers inside the units): device and queue setup, dispatch, memory, synchronization, atomics, and profiling, from official documentation, with reference tables that label what each platform guarantees. Each platform has its own videos and tables; all tracks are always shown.',
 } as const
 
 export const LIBRARY_DEF = {
   id: 'library',
   label: 'Language Library',
-  navLabel: 'Library',
+  navLabel: 'Language Library',
   route: '/library',
   navGroup: 'Reference',
   blurb:
-    'Standard-library families (heaps, hash maps, sorting, …) generated separately per judge language — imports, constructions, calls, and internals from official documentation, with reference tables. Each language has its own videos and reference table.',
+    'Standard-library families (heaps, hash maps, sorting, …), one version per programming language: imports, constructions, calls, and internals from official documentation, with reference tables. Each language has its own videos and reference table.',
 } as const
 
 /**

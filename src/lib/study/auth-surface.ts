@@ -57,12 +57,4 @@ export function authAppName(surface: AuthSurface): string {
         : 'Study Hub'
 }
 
-/** Safe same-site return path from a `next` query param, else null.
- * Rejects absolute/protocol-relative/backslash tricks. */
-export function safeNextPath(next: string | null | undefined): string | null {
-  if (!next) return null
-  if (!next.startsWith('/') || next.startsWith('//') || next.includes('\\')) {
-    return null
-  }
-  return next
-}
+export { safeNextPath } from './next-path'

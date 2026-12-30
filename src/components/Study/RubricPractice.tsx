@@ -9,7 +9,6 @@ import {
   type SectionContext,
 } from '@/components/Study/StudySection'
 import { practiceRoute } from '@/lib/study/sections'
-import { rubricForPrompt } from '@/lib/study/rubric-registry'
 import { rubricGateStatus } from '@/lib/study/rubric-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { rubricDraftKind } from '@/lib/study/draft-logic'
@@ -114,7 +113,7 @@ export function RubricAttemptView({
   const patch = (next: Partial<RubricDraft>) =>
     draft.setValue((prev) => ({ ...prev, ...next }))
 
-  const headingRef = useRef<HTMLHeadingElement>(null)
+  const headingRef = useRef<HTMLElement>(null)
   useEffect(() => {
     headingRef.current?.focus()
   }, [])
@@ -178,6 +177,10 @@ export function RubricAttemptView({
       answers,
       checkedCriteria: [...checked],
       durationSec: seconds,
+      // Local (signed-out) store records the full attempt with its
+      // score (F-15); the server recomputes from checked criteria.
+      score,
+      totalPoints: rubric.totalPoints,
     })
     setSaving(false)
     if (okSave) {
@@ -214,6 +217,22 @@ export function RubricAttemptView({
   const openAttempt = async (id: number) => {
     if (attemptDetail?.id === id) {
       setAttemptDetail(null)
+      return
+    }
+    const localRow = attempts.find((row) => row.id === id)
+    if (localRow && (id < 0 || ctx.signedOut)) {
+      // Signed-out history renders from the local record, answers
+      // and checked criteria included (F-15).
+      setAttemptDetail({
+        id: localRow.id,
+        prompt_id: localRow.prompt_id,
+        answers: (localRow.answers as Record<string, string>) ?? {},
+        checkedCriteria: localRow.checkedCriteria ?? [],
+        score: localRow.score,
+        total_points: localRow.total_points,
+        duration_sec: localRow.duration_sec,
+        created_at: localRow.created_at,
+      })
       return
     }
     setAttemptLoadingId(id)
@@ -265,14 +284,14 @@ export function RubricAttemptView({
   const filledSections = completeness.filter((c) => c.words > 0).length
 
   return (
-    <article className="study-practice-detail">
-      <h2 ref={headingRef} tabIndex={-1}>{prompt.title}</h2>
+    <article className="study-practice-detail" ref={headingRef} tabIndex={-1} aria-label={prompt.title}>
+      {/* Page H1 (StudyGate) carries the item title (F-67). */}
       <p className="study-unit-meta">
         {prompt.difficulty} ·{' '}
         <span role="status">{draftStatusLabel(draft.status)}</span>
         {attempts.length > 0 && ` · ${trendLabel(attemptTrend(attempts))}`}
       </p>
-      <h4>Clarifying questions</h4>
+      <h2>Clarifying questions</h2>
       <ul>{prompt.clarifying.map((c) => <li key={c}>{c}</li>)}</ul>
 
       <div className="study-rubric-stages" aria-label="Attempt stages">
@@ -316,12 +335,12 @@ export function RubricAttemptView({
         </span>
       </p>
 
-      <h4>
+      <h2>
         Your structured answer{' '}
         <span className="study-completeness">
           {filledSections}/{answerSections.length} sections started
         </span>
-      </h4>
+      </h2>
       {answerSections.map((def) => {
         const words = wordCount(answers[def.id] ?? '')
         return (
@@ -358,7 +377,7 @@ export function RubricAttemptView({
         </div>
       ) : (
         <>
-          <h4>Rubric — self-judge</h4>
+          <h2>Rubric — self-judge</h2>
           <p>
             Check only criteria your written answer actually satisfies.
             {stage === 'rubric' &&
@@ -370,7 +389,7 @@ export function RubricAttemptView({
             const answerText = (answers[def.id] ?? '').trim()
             return (
               <div key={def.id} className="study-rubric-group">
-                <h5>{def.label}</h5>
+                <h3>{def.label}</h3>
                 <details className="study-your-answer">
                   <summary>
                     Your answer — {wordCount(answerText)} words
@@ -412,7 +431,7 @@ export function RubricAttemptView({
           })}
           {stage === 'model' && (
             <>
-              <h4>Rubric sources</h4>
+              <h2>Rubric sources</h2>
               <ul>
                 {dedupeSources(rubric.sources).map((s) => (
                   <li key={`${s.url}-${s.title}`}>
@@ -481,12 +500,12 @@ export function RubricAttemptView({
 
       {attempts.length === 0 ? (
         <div className="study-history">
-          <h4>Attempt history</h4>
+          <h2>Attempt history</h2>
           <p>No attempts yet — your saved attempts will appear here.</p>
         </div>
       ) : (
         <div className="study-history">
-          <h4>Attempt history — {trendLabel(attemptTrend(attempts))}</h4>
+          <h2>Attempt history — {trendLabel(attemptTrend(attempts))}</h2>
           <ul className="study-history-list">
             {attempts.slice(0, 20).map((a) => (
               <li key={a.id}>
@@ -508,7 +527,7 @@ export function RubricAttemptView({
           {attemptError && <p role="alert" className="study-alert">{attemptError}</p>}
           {attemptDetail && rubric && (
             <div className="study-history-detail">
-              <h5>
+              <h3>
                 Attempt {attemptDetail.created_at.slice(0, 16).replace('T', ' ')}{' '}
                 · {attemptDetail.score}/{attemptDetail.total_points}
                 {rubricGateStatus(rubric, attemptDetail.checkedCriteria)
@@ -518,7 +537,7 @@ export function RubricAttemptView({
                     · FAILED — gate criterion unmet
                   </strong>
                 )}
-              </h5>
+              </h3>
               <div className="study-unit-controls">
                 {!confirmRestoreAttempt ? (
                   <button type="button" onClick={() => setConfirmRestoreAttempt(true)}>
@@ -548,7 +567,7 @@ export function RubricAttemptView({
                 if (!text && criteria.length === 0) return null
                 return (
                   <div key={def.id} className="study-rubric-group">
-                    <h5>{def.label}</h5>
+                    <h3>{def.label}</h3>
                     <p className="study-history-answer">{text || '(empty)'}</p>
                     {criteria.length > 0 && (
                       <ul className="study-history-criteria">
@@ -654,6 +673,7 @@ export function RubricPromptList({
 export function RubricProblemPage({
   section,
   prompts,
+  rubrics,
   promptId,
   backHref,
   backLabel = '← All prompts',
@@ -663,6 +683,9 @@ export function RubricProblemPage({
   /** Prompt page link builder; defaults to the section route. */
   promptHref?: (promptId: string) => string
   prompts: PracticePrompt[]
+  /** This section's rubrics only — never the all-section registry,
+   * which would bundle every section's content (F-32). */
+  rubrics: PromptRubric[]
   promptId: string
   backHref: string
   backLabel?: string
@@ -699,7 +722,7 @@ export function RubricProblemPage({
           key={prompt.id}
           section={section}
           prompt={prompt}
-          rubric={rubricForPrompt(section, prompt.id)}
+          rubric={rubrics.find((r) => r.promptId === prompt.id)}
           ctx={ctx}
         />
       )}

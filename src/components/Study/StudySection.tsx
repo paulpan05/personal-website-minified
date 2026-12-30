@@ -18,7 +18,7 @@ import {
 } from '@/lib/study/polish-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { lecturesFor, libraryLecturesFor } from '@/lib/study/lectures'
-import { useVideoMetadata } from '@/lib/study/use-video-metadata'
+import { useVideoMetadataState } from '@/lib/study/use-video-metadata'
 import {
   LIBRARY_LANGUAGE_LABELS,
   LIBRARY_LANGUAGES,
@@ -30,7 +30,11 @@ import {
   applyLocalAction,
   loadLocalState,
 } from '@/lib/study/local-state'
-import { settingsPrefix as settingsPrefixFor } from '@/lib/study/sections'
+import {
+  settingsPrefix as settingsPrefixFor,
+  unitCode,
+} from '@/lib/study/sections'
+import { onTabListKeyDown } from '@/components/Study/tablist'
 import type {
   AssessmentSection,
   Flashcard,
@@ -56,6 +60,11 @@ export interface CardRow {
   repetitions: number
   due_at: string
 }
+export interface SubmissionDetail {
+  results: Array<Record<string, unknown>>
+  firstFailure: Record<string, unknown> | null
+  compileOutput: string
+}
 export interface SubmissionRow {
   id: number
   exercise_id: string
@@ -65,6 +74,9 @@ export interface SubmissionRow {
   tests_total: number
   runtime_ms: number
   created_at: string
+  /** Local (signed-out) rows carry source/detail for history (F-14). */
+  source?: string
+  detail?: SubmissionDetail
 }
 export interface RubricAttemptRow {
   id: number
@@ -89,6 +101,8 @@ export interface SectionState {
 
 export interface SectionContext {
   state: SectionState
+  /** True when progress is local-only (no session). */
+  signedOut: boolean
   post: (
     payload: Record<string, unknown>,
     opts?: { reload?: boolean },
@@ -140,6 +154,38 @@ export default function StudySection(props: StudySectionProps) {
   const openUnitId =
     tab === 'learn' && units.some((u) => u.id === unitParam) ? unitParam : null
   const quizScopeParam = searchParams.get('scope') ?? 'all'
+  // Learn search/filters persist per section across Back/refresh (F-34).
+  const [search, setSearch] = useState('')
+  const [statusFilter, setStatusFilter] = useState('all')
+  const [moduleFilter, setModuleFilter] = useState('all')
+  const [bookmarkOnly, setBookmarkOnly] = useState(false)
+  const filtersRestoredRef = useRef(false)
+  useEffect(() => {
+    if (filtersRestoredRef.current) return
+    filtersRestoredRef.current = true
+    try {
+      const raw = window.sessionStorage.getItem(`study:learn-filters:${section}`)
+      if (!raw) return
+      const saved = JSON.parse(raw) as Record<string, unknown>
+      // A deep-linked unit wins over restored filters (F-06/F-07).
+      if (searchParams.get('unit')) return
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
+      if (typeof saved.search === 'string') setSearch(saved.search)
+      if (typeof saved.statusFilter === 'string') setStatusFilter(saved.statusFilter)
+      if (typeof saved.moduleFilter === 'string') setModuleFilter(saved.moduleFilter)
+      if (typeof saved.bookmarkOnly === 'boolean') setBookmarkOnly(saved.bookmarkOnly)
+    } catch { /* corrupt: defaults */ }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [section])
+  useEffect(() => {
+    if (!filtersRestoredRef.current) return
+    try {
+      window.sessionStorage.setItem(
+        `study:learn-filters:${section}`,
+        JSON.stringify({ search, statusFilter, moduleFilter, bookmarkOnly }),
+      )
+    } catch { /* storage unavailable */ }
+  }, [section, search, statusFilter, moduleFilter, bookmarkOnly])
   const setParams = useCallback(
     (patch: Record<string, string | null>) => {
       const next = new URLSearchParams(searchParams.toString())
@@ -160,22 +206,29 @@ export default function StudySection(props: StudySectionProps) {
     [section, setParams],
   )
   const setOpenUnitId = useCallback(
-    (unitId: string | null) => setParams({ tab: 'learn', unit: unitId }),
+    (unitId: string | null) => {
+      // Navigating to a unit must never land on a filtered-out,
+      // invisible target (F-07): clear Learn search/filters.
+      if (unitId) {
+        setSearch('')
+        setStatusFilter('all')
+        setModuleFilter('all')
+        setBookmarkOnly(false)
+      }
+      setParams({ tab: 'learn', unit: unitId })
+    },
     [setParams],
   )
   const [state, setState] = useState<SectionState | null>(null)
   const [signedOut, setSignedOut] = useState(false)
   const [error, setError] = useState('')
-  const [search, setSearch] = useState('')
-  const [statusFilter, setStatusFilter] = useState('all')
-  const [moduleFilter, setModuleFilter] = useState('all')
-  const [bookmarkOnly, setBookmarkOnly] = useState(false)
   const [now, setNow] = useState(() => Date.now())
 
   // Remember section/tab for hub "continue" links.
   useEffect(() => {
     window.localStorage.setItem(`study:last-tab:${section}`, tab)
     window.localStorage.setItem('study:last-section', section)
+    window.localStorage.setItem(`study:last-visit:${section}`, String(Date.now()))
   }, [section, tab])
 
   const load = useCallback(async () => {
@@ -196,7 +249,15 @@ export default function StudySection(props: StudySectionProps) {
       setNow(Date.now())
       setError('')
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'progress unavailable')
+      // Sync unavailable must not block public content (F-30):
+      // fall back to this browser's progress with a visible notice.
+      // New work stays local and merges only after sign-in + prompt.
+      setSignedOut(true)
+      setState(loadLocalState(section))
+      setNow(Date.now())
+      setError(
+        `Progress sync unavailable (${e instanceof Error ? e.message : 'network error'}) — showing this browser's progress; new work is kept here until sync returns.`,
+      )
     }
   }, [section])
 
@@ -204,6 +265,28 @@ export default function StudySection(props: StudySectionProps) {
     const frame = requestAnimationFrame(() => void load())
     return () => cancelAnimationFrame(frame)
   }, [load])
+
+  // Opening a unit (Next, Today, cold deep link) scrolls its heading
+  // into view and moves focus there (F-05/F-06). Runs once per
+  // opened unit after state renders the detail; router pushes use
+  // scroll:false, so without this the new lesson can sit thousands
+  // of px above the viewport and look skipped.
+  const scrolledUnitRef = useRef<string | null>(null)
+  useEffect(() => {
+    if (!state || tab !== 'learn' || !openUnitId) {
+      if (!openUnitId) scrolledUnitRef.current = null
+      return
+    }
+    if (scrolledUnitRef.current === openUnitId) return
+    const frame = requestAnimationFrame(() => {
+      const heading = document.getElementById(`study-unit-heading-${openUnitId}`)
+      if (!heading) return
+      scrolledUnitRef.current = openUnitId
+      heading.scrollIntoView({ block: 'start' })
+      heading.focus({ preventScroll: true })
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [state, tab, openUnitId])
 
   const post = useCallback(
     async (
@@ -293,15 +376,39 @@ export default function StudySection(props: StudySectionProps) {
   if (!state)
     return (
       <div className="study-study" aria-busy="true">
+        <nav className="study-tabs" aria-label="Study sections">
+          {tabs.map((t) => (
+            <Link
+              key={t.id}
+              href={t.id === 'today' ? pathname : `${pathname}?tab=${t.id}`}
+            >
+              {t.label}
+            </Link>
+          ))}
+        </nav>
         <p className="study-loading">Loading your study progress…</p>
-        <div className="study-skeleton" aria-hidden="true">
-          <span /><span /><span />
-        </div>
+        <noscript>
+          <p>
+            Study progress, flashcards, and quizzes need JavaScript;
+            the units in this section are:
+          </p>
+        </noscript>
+        <ol className="study-queue">
+          {units.map((u) => (
+            <li key={u.id} className="study-queue-item">
+              <Link href={`${pathname}?tab=learn&unit=${u.id}`}>{u.title}</Link>{' '}
+              <span className="study-unit-meta">
+                {u.module} · ~{u.hours}h. {u.reading}
+              </span>
+            </li>
+          ))}
+        </ol>
       </div>
     )
 
   const ctx: SectionContext = {
     state,
+    signedOut,
     post,
     reload: load,
     openUnit: (unitId) => setOpenUnitId(unitId),
@@ -324,23 +431,76 @@ export default function StudySection(props: StudySectionProps) {
     introducedToday,
   )
   const nextPracticeItem = props.nextPractice?.(state) ?? null
+  // Plan-relative week: cumulative plan hours at the chosen pace.
+  // Accelerated units must not keep their Normal week numbers (F-23),
+  // and plan duration labels derive from hours/week (F-24).
+  const planWeek = (unit: StudyUnit): number => {
+    if (plan === 'normal') return unit.normalWeek
+    let cumulative = 0
+    for (const u of planUnits) {
+      cumulative += u.hours
+      if (u.id === unit.id) break
+    }
+    return Math.max(1, Math.ceil(cumulative / Math.max(1, weeklyHours)))
+  }
+  const planWeeks = (list: StudyUnit[]) =>
+    Math.max(1, Math.ceil(list.reduce((sum, u) => sum + u.hours, 0) / Math.max(1, weeklyHours)))
+  const planNeighbors = (unit: StudyUnit) => {
+    const at = planUnits.findIndex((u) => u.id === unit.id)
+    if (at >= 0)
+      return { prev: planUnits[at - 1] ?? null, next: planUnits[at + 1] ?? null }
+    // Deferred unit opened directly: neighbors are the nearest plan
+    // units around it, never another deferred unit on Accelerated.
+    const unitAt = units.indexOf(unit)
+    const before = planUnits.filter((u) => units.indexOf(u) < unitAt)
+    const after = planUnits.filter((u) => units.indexOf(u) > unitAt)
+    return { prev: before[before.length - 1] ?? null, next: after[0] ?? null }
+  }
   const activeExtra = tabs.find((t) => t.id === tab)
 
   return (
-    <div className="study-study">
+    <div className="study-study study-section-root">
       {error ? <p role="alert" className="study-alert">{error}</p> : null}
       {signedOut ? (
         <p className="study-callout">
           You are browsing signed out — everything works, and progress is
-          kept in this browser only. <Link href="/sign-in">Sign in</Link>{' '}
+          kept in this browser on this domain only.{' '}
+          <Link href={`/sign-in?next=${encodeURIComponent(pathname)}`}>
+            Sign in
+          </Link>{' '}
           or <Link href="/sign-up">create an account</Link> to save and
-          sync it; local progress merges into your account.
+          sync it; after signing in you will be asked before anything
+          merges into your account.
         </p>
       ) : null}
+      <div
+        className="study-tabs"
+        role="tablist"
+        aria-label="Study sections"
+        onKeyDown={onTabListKeyDown}
+      >
+        {tabs.map((t) => (
+          <button
+            key={t.id}
+            type="button"
+            role="tab"
+            id={`study-tab-${t.id}`}
+            aria-selected={tab === t.id}
+            aria-controls={`study-panel-${t.id}`}
+            tabIndex={tab === t.id ? 0 : -1}
+            className={tab === t.id ? 'active' : undefined}
+            onClick={() => setTab(t.id)}
+          >
+            {t.label}
+            {t.id === 'cards' ? ` (${cardQueue.dueReviews} reviews + ${cardQueue.newIncluded} new)` : ''}
+          </button>
+        ))}
+      </div>
+
       <PlanBar
         plan={plan}
-        normalPlanLabel={`Normal (~${Math.max(...units.map((u) => u.normalWeek))} weeks)`}
-        acceleratedPlanLabel={`Accelerated (~${Math.ceil(units.filter((u) => u.accelerated).reduce((s, u) => s + u.hours, 0) / 11)} weeks)`}
+        normalPlanLabel={`Normal (~${planWeeks(units)} weeks at ${weeklyHours}h/week)`}
+        acceleratedPlanLabel={`Accelerated (~${planWeeks(units.filter((u) => u.accelerated))} weeks at ${weeklyHours}h/week)`}
         weeklyHours={weeklyHours}
         targetDate={targetDate}
         planStart={planStart}
@@ -353,26 +513,8 @@ export default function StudySection(props: StudySectionProps) {
         }
       />
 
-      <div className="study-tabs" role="tablist" aria-label="Study sections">
-        {tabs.map((t) => (
-          <button
-            key={t.id}
-            type="button"
-            role="tab"
-            id={`study-tab-${t.id}`}
-            aria-selected={tab === t.id}
-            aria-controls={`study-panel-${t.id}`}
-            className={tab === t.id ? 'active' : undefined}
-            onClick={() => setTab(t.id)}
-          >
-            {t.label}
-            {t.id === 'cards' ? ` (${cardQueue.queue.length} due)` : ''}
-          </button>
-        ))}
-      </div>
-
       {tab === 'today' && (
-        <section className="study-section" role="tabpanel" id="study-panel-today" aria-labelledby="study-tab-today">
+        <section className="study-section study-tab-panel" role="tabpanel" id="study-panel-today" aria-labelledby="study-tab-today">
           <h2>Today&apos;s queue</h2>
           <p className="study-callout" role="status">
             {pace.status === 'complete'
@@ -382,6 +524,17 @@ export default function StudySection(props: StudySectionProps) {
                 : `Week ${pace.weekNumber} · ${pace.status === 'behind' ? 'behind pace' : 'on track'} (${Math.abs(pace.deltaHours ?? 0).toFixed(1)}h ${pace.status === 'behind' ? 'behind' : 'ahead'}; ~${(pace.expectedHours ?? 0).toFixed(1)}h expected by now) · projected finish ${pace.projectedFinish}${targetDate ? pace.meetsTarget ? `, meets target ${targetDate}` : `, misses target ${targetDate}` : ''}.`}
           </p>
           <ol className="study-queue">
+            {nextUnits.map((u, i) => (
+              <li key={u.id} className="study-queue-item">
+                {i === 0 ? <strong>Start here — read: </strong> : null}
+                <button type="button" className="study-unit-link" onClick={() => ctx.openUnit(u.id)}>
+                  {u.title}
+                </button>{' '}
+                <span className="study-unit-meta">
+                  — {plan === 'accelerated' ? 'Accelerated' : 'Normal'} week {planWeek(u)}, ~{u.hours}h. {u.reading}
+                </span>
+              </li>
+            ))}
             <li className="study-queue-item">
               <strong>Flashcards:</strong>{' '}
               {cardQueue.queue.length > 0 ? (
@@ -401,16 +554,6 @@ export default function StudySection(props: StudySectionProps) {
                 'nothing due today.'
               )}
             </li>
-            {nextUnits.map((u) => (
-              <li key={u.id} className="study-queue-item">
-                <button type="button" className="study-unit-link" onClick={() => ctx.openUnit(u.id)}>
-                  {u.title}
-                </button>{' '}
-                <span className="study-unit-meta">
-                  — week {u.normalWeek}, ~{u.hours}h. {u.reading}
-                </span>
-              </li>
-            ))}
             {nextPracticeItem && (
               <li className="study-queue-item">
                 <strong>Practice:</strong>{' '}
@@ -431,8 +574,15 @@ export default function StudySection(props: StudySectionProps) {
       )}
 
       {tab === 'learn' && (
-        <section className="study-section" role="tabpanel" id="study-panel-learn" aria-labelledby="study-tab-learn">
-          <h2>Learn — vetted spine</h2>
+        <section className="study-section study-tab-panel" role="tabpanel" id="study-panel-learn" aria-labelledby="study-tab-learn">
+          <h2>Learn — units in order</h2>
+          <p>
+            Each unit is built from named sources (textbooks, papers,
+            RFCs, official documentation); key points carry a citation
+            to the source and chapter or section. Points labeled
+            “Original synthesis” are this site’s own derivation or
+            design judgment, not a claim from a cited source.
+          </p>
           {props.learnIntro}
           <div className="study-filters">
             <label className="study-search">
@@ -462,8 +612,8 @@ export default function StudySection(props: StudySectionProps) {
               Bookmarked only
             </label>
           </div>
-          {units
-            .filter((u) => {
+          {(() => {
+            const visible = units.filter((u) => {
               const row = topicById.get(u.id)
               if (statusFilter !== 'all' && (row?.status ?? 'not-started') !== statusFilter) return false
               if (moduleFilter !== 'all' && u.module !== moduleFilter) return false
@@ -474,16 +624,16 @@ export default function StudySection(props: StudySectionProps) {
                 .toLowerCase()
               return haystack.includes(search.toLowerCase())
             })
-            .map((u) => {
+            const renderUnit = (u: StudyUnit) => {
               const row = topicById.get(u.id)
               const open = openUnitId === u.id
-              const at = units.indexOf(u)
               return (
                 <article
                   key={u.id}
+                  id={`study-unit-${u.id}`}
                   className={`study-unit${row?.status === 'done' ? ' study-unit-done' : row?.status === 'in-progress' ? ' study-unit-progress' : ''}${u.accelerated ? '' : ' study-unit-deferred'}`}
                 >
-                  <h3>
+                  <h3 id={`study-unit-heading-${u.id}`} tabIndex={-1}>
                     <span aria-hidden="true" className="study-status-glyph">
                       {row?.status === 'done' ? '✓' : row?.status === 'in-progress' ? '◐' : '○'}
                     </span>
@@ -497,10 +647,15 @@ export default function StudySection(props: StudySectionProps) {
                       aria-controls={`study-unit-detail-${u.id}`}
                       onClick={() => setOpenUnitId(open ? null : u.id)}
                     >
-                      {u.title}
+                      {(() => {
+                        const code = unitCode(section, units.indexOf(u))
+                        return code && !u.title.includes(`(${code})`)
+                          ? `${code} · ${u.title}`
+                          : u.title
+                      })()}
                     </button>{' '}
                     <small className="study-unit-meta">
-                      {u.module} · week {u.normalWeek} · ~{u.hours}h
+                      {u.module} · {plan === 'accelerated' && u.accelerated ? `Accelerated week ${planWeek(u)}` : `week ${u.normalWeek}`} · ~{u.hours}h
                       {u.accelerated ? ' · in Accelerated' : ' · deferred on Accelerated'}
                       {row?.status === 'done' ? ' · done' : ''}
                       {row?.bookmark ? ' · ★ bookmarked' : ''}
@@ -512,8 +667,8 @@ export default function StudySection(props: StudySectionProps) {
                       section={section}
                       unit={u}
                       row={row}
-                      prevUnit={units[at - 1] ?? null}
-                      nextUnit={units[at + 1] ?? null}
+                      prevUnit={planNeighbors(u).prev}
+                      nextUnit={planNeighbors(u).next}
                       onOpenUnit={(id) => setOpenUnitId(id)}
                       onSave={(patch) =>
                         post({
@@ -530,12 +685,31 @@ export default function StudySection(props: StudySectionProps) {
                   )}
                 </article>
               )
-            })}
+            }
+            return visible.length === 0 ? (
+              <p className="study-callout" role="status">
+                No units match the current search/filters.{' '}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSearch('')
+                    setStatusFilter('all')
+                    setModuleFilter('all')
+                    setBookmarkOnly(false)
+                  }}
+                >
+                  Clear search and filters
+                </button>
+              </p>
+            ) : (
+              <>{visible.map(renderUnit)}</>
+            )
+          })()}
         </section>
       )}
 
       {tab === 'cards' && (
-        <div role="tabpanel" id="study-panel-cards" aria-labelledby="study-tab-cards">
+        <div className="study-tab-panel" role="tabpanel" id="study-panel-cards" aria-labelledby="study-tab-cards">
           <Cards
             section={section}
             cards={cards}
@@ -555,7 +729,7 @@ export default function StudySection(props: StudySectionProps) {
         </div>
       )}
       {tab === 'quiz' && (
-        <div role="tabpanel" id="study-panel-quiz" aria-labelledby="study-tab-quiz">
+        <div className="study-tab-panel" role="tabpanel" id="study-panel-quiz" aria-labelledby="study-tab-quiz">
           <Quiz
             section={section}
             units={units}
@@ -570,7 +744,7 @@ export default function StudySection(props: StudySectionProps) {
         </div>
       )}
       {activeExtra && !['today', 'learn', 'cards', 'quiz'].includes(tab) ? (
-        <div role="tabpanel" id={`study-panel-${tab}`} aria-labelledby={`study-tab-${tab}`}>
+        <div className="study-tab-panel" role="tabpanel" id={`study-panel-${tab}`} aria-labelledby={`study-tab-${tab}`}>
           {activeExtra.render(ctx)}
         </div>
       ) : null}
@@ -637,6 +811,10 @@ function PlanBar({
   const [hoursDraft, setHoursDraft] = useState(String(weeklyHours))
   const [hoursError, setHoursError] = useState('')
   const [savedNote, setSavedNote] = useState('')
+  const [confirmAccelerated, setConfirmAccelerated] = useState(false)
+  const hoursDraftRef = useRef(hoursDraft)
+  // eslint-disable-next-line react-hooks/refs -- latest-value ref for flush handlers
+  hoursDraftRef.current = hoursDraft
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
   useEffect(() => {
     const frame = requestAnimationFrame(() => setHoursDraft(String(weeklyHours)))
@@ -648,26 +826,47 @@ function PlanBar({
     if (ok) setTimeout(() => setSavedNote(''), 2500)
     return ok
   }
+  const flushHours = useCallback(() => {
+    if (timer.current) clearTimeout(timer.current)
+    const raw = hoursDraftRef.current
+    if (raw === String(weeklyHours)) return
+    const checked = validateWeeklyHours(raw)
+    if (!checked.ok) {
+      setHoursError(checked.error)
+      return
+    }
+    setHoursError('')
+    void save('weeklyHours', String(checked.value))
+    // save is recreated per render; weeklyHours is the input that matters.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [weeklyHours])
   const onHours = (raw: string) => {
     setHoursDraft(raw)
+    hoursDraftRef.current = raw
     if (timer.current) clearTimeout(timer.current)
-    timer.current = setTimeout(() => {
-      const checked = validateWeeklyHours(raw)
-      if (!checked.ok) {
-        setHoursError(checked.error)
-        return
-      }
-      setHoursError('')
-      void save('weeklyHours', String(checked.value))
-    }, 800)
+    timer.current = setTimeout(flushHours, 800)
   }
+  // Flush a pending hours edit on blur/hide/unmount instead of
+  // losing it inside the debounce window (F-34).
+  useEffect(() => {
+    const onHide = () => {
+      if (document.visibilityState === 'hidden') flushHours()
+    }
+    document.addEventListener('visibilitychange', onHide)
+    window.addEventListener('pagehide', flushHours)
+    return () => {
+      document.removeEventListener('visibilitychange', onHide)
+      window.removeEventListener('pagehide', flushHours)
+    }
+  }, [flushHours])
   const onPlan = (next: string) => {
     if (next === 'accelerated' && plan !== 'accelerated') {
-      const preview = deferredTitles.length
-        ? `Accelerated defers ${deferredTitles.length} units (still visible, progress kept):\n${deferredTitles.join('\n')}\n\nSwitch?`
-        : 'Switch to Accelerated?'
-      if (!window.confirm(preview)) return
+      // Inline confirmation (F-25): a dismissed native dialog made
+      // Accelerated look unselectable with no explanation.
+      setConfirmAccelerated(true)
+      return
     }
+    setConfirmAccelerated(false)
     void save('plan', next)
   }
   return (
@@ -688,6 +887,7 @@ function PlanBar({
           value={hoursDraft}
           aria-invalid={Boolean(hoursError)}
           onChange={(e) => onHours(e.target.value)}
+          onBlur={flushHours}
         />
       </label>
       <label>
@@ -706,6 +906,26 @@ function PlanBar({
           onChange={(e) => void save('targetDate', e.target.value)}
         />
       </label>
+      {confirmAccelerated && (
+        <span className="study-plan-confirm" role="alertdialog" aria-label="Confirm Accelerated plan">
+          Accelerated defers {deferredTitles.length} units (still
+          visible, progress kept)
+          {deferredTitles.length ? `: ${deferredTitles.join('; ')}` : ''}.{' '}
+          <button
+            type="button"
+            className="study-primary"
+            onClick={() => {
+              setConfirmAccelerated(false)
+              void save('plan', 'accelerated')
+            }}
+          >
+            Switch to Accelerated
+          </button>{' '}
+          <button type="button" onClick={() => setConfirmAccelerated(false)}>
+            Keep Normal
+          </button>
+        </span>
+      )}
       {hoursError && (
         <span className="study-inline-error" role="alert">{hoursError}</span>
       )}
@@ -783,7 +1003,8 @@ function UnitDetail({
   const note = draft.value.note
   const setNote = (next: string) => draft.setValue({ note: next })
   const save = (patch: Record<string, unknown>) => onSave({ note, ...patch })
-  const videoMetadata = useVideoMetadata()
+  const { metadata: videoMetadata, error: metadataError, retry: retryMetadata } =
+    useVideoMetadataState()
   const lectures = lecturesFor(videoMetadata, section, unit.id)
   return (
     <div className="study-unit-detail" id={`study-unit-detail-${unit.id}`}>
@@ -797,12 +1018,20 @@ function UnitDetail({
         </h4>
         {lectures ? (
           <LecturePlayer section={section} unitId={unit.id} lectures={lectures} />
+        ) : metadataError ? (
+          <p className="study-video-empty" role="alert">
+            Lecture list failed to load — the videos may exist; this is
+            a loading error, not a missing upload.{' '}
+            <button type="button" onClick={retryMetadata}>
+              Retry
+            </button>
+          </p>
         ) : videoMetadata === null ? (
           <p className="study-video-empty">◐ Loading lecture videos…</p>
         ) : (
           <p className="study-video-empty">
-            ◐ Lecture video for this unit is not uploaded yet. The
-            assigned reading below is the spine until then.
+            ◐ Lecture video for this unit is not available yet. Use the
+            assigned reading and key points below.
           </p>
         )}
       </div>
@@ -969,6 +1198,29 @@ function Cards({
   const [introducedKey] = useState(() =>
     introducedTodayKey(section, Date.now()),
   )
+  // Reveal state survives refresh for the same card (F-34).
+  useEffect(() => {
+    if (!card) return
+    try {
+      if (window.localStorage.getItem(`study:card-revealed:${section}`) === card.id)
+        // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
+        setRevealed(true)
+    } catch { /* storage unavailable */ }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [card?.id])
+  const reveal = useCallback(() => {
+    setRevealed(true)
+    if (card) {
+      try {
+        window.localStorage.setItem(`study:card-revealed:${section}`, card.id)
+      } catch { /* storage unavailable */ }
+    }
+  }, [card, section])
+  const skip = useCallback(() => {
+    if (!card || session.length < 2) return
+    setRevealed(false)
+    setSession((prev) => [...prev.slice(1), prev[0]])
+  }, [card, session.length])
 
   const grade = useCallback(
     (quality: number) => {
@@ -1062,7 +1314,7 @@ function Cards({
         return
       if (e.code === 'Space' && card && !revealed) {
         e.preventDefault()
-        setRevealed(true)
+        reveal()
       } else if (revealed && ['1', '2', '3', '4'].includes(e.key)) {
         grade([0, 3, 4, 5][Number(e.key) - 1])
       } else if (e.key.toLowerCase() === 'u') {
@@ -1071,7 +1323,7 @@ function Cards({
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [card, grade, revealed, undo])
+  }, [card, grade, revealed, undo, reveal])
 
   const capControl = (
     <label>
@@ -1086,7 +1338,9 @@ function Cards({
         <option value={0}>No cap</option>
       </select>{' '}
       <span className="study-unit-meta">
-        (due reviews are never capped; cap applies next session)
+        (due reviews are never capped; a changed cap applies next
+        session: {queue.dueReviews} reviews + {queue.newIncluded} new
+        then)
       </span>
     </label>
   )
@@ -1117,8 +1371,9 @@ function Cards({
   return (
     <section className="study-section">
       <h2>
-        Cards — {session.length} left this session ({queue.dueReviews}{' '}
-        reviews, {queue.newIncluded} new
+        Cards — card {Math.min(doneCount + 1, total)} of {total} this
+        session ({session.length} left; session started with{' '}
+        {queue.dueReviews} reviews + {queue.newIncluded} new
         {queue.newHeldBack > 0 ? `, ${queue.newHeldBack} new held by cap` : ''})
       </h2>
       <p className="study-card-session-meta" role="status">
@@ -1143,9 +1398,16 @@ function Cards({
         {revealed ? (
           <p className="study-card-back">{card.back}<CitationLine item={card} /></p>
         ) : (
-          <button type="button" className="study-primary" onClick={() => setRevealed(true)}>
-            Reveal answer (Space)
-          </button>
+          <>
+            <button type="button" className="study-primary" onClick={reveal}>
+              Reveal answer (Space)
+            </button>{' '}
+            {session.length > 1 && (
+              <button type="button" onClick={skip}>
+                Skip for now
+              </button>
+            )}
+          </>
         )}
       </div>
       {revealed && (
@@ -1197,7 +1459,9 @@ function Quiz({
   scope: string
   onScopeChange: (scope: string) => void
 }) {
-  const sessionKey = `study-session:${section}:quiz`
+  // One session slot per scope (F-04): switching scope preserves
+  // every other scope's attempt instead of discarding it.
+  const sessionKey = `study-session:${section}:quiz:${scope}`
   const [seed, setSeed] = useState(() => `${Date.now()}-${Math.random()}`)
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<number | null>(null)
@@ -1206,7 +1470,8 @@ function Quiz({
   const [finished, setFinished] = useState(false)
   const [recorded, setRecorded] = useState(false)
   const [recording, setRecording] = useState(false)
-  const restoredScopeRef = useRef<string | null>(null)
+  const [restoredScope, setRestoredScope] = useState<string | null>(null)
+  const nextButtonRef = useRef<HTMLButtonElement | null>(null)
   const baseQuestions = scope === 'all' ? quiz : quiz.filter((q) => q.unitId === scope)
   const questions = useMemo(
     () => shuffleQuiz(baseQuestions, `${section}:${scope}:${seed}`),
@@ -1215,51 +1480,69 @@ function Quiz({
     [section, scope, seed, quiz],
   )
   const q = questions[index]
-  // Resume an in-progress session for this scope (refresh / tab switch /
-  // abandoning mid-quiz saves partial progress locally).
+  // Resume an in-progress session for this scope (refresh / tab
+  // switch / abandoning mid-quiz). Restore runs synchronously in
+  // the effect and the save effect below is gated on it, so the
+  // initial empty state can never overwrite the saved session
+  // before it is read (F-01).
   useEffect(() => {
-    if (restoredScopeRef.current === scope) return
-    restoredScopeRef.current = scope
-    const frame = requestAnimationFrame(() => {
+    if (restoredScope === scope) return
+    let saved: QuizSession | null = null
+    try {
+      // Migrate the pre-F-04 single-slot session if it is this scope's.
+      const legacy = window.localStorage.getItem(`study-session:${section}:quiz`)
+      if (legacy) {
+        const parsed = JSON.parse(legacy) as QuizSession
+        if (parsed.scope === scope && !window.localStorage.getItem(sessionKey)) {
+          window.localStorage.setItem(sessionKey, legacy)
+        }
+        window.localStorage.removeItem(`study-session:${section}:quiz`)
+      }
+      const raw = window.localStorage.getItem(sessionKey)
+      if (raw) saved = JSON.parse(raw) as QuizSession
+    } catch {
+      saved = null
+    }
+    if (saved && saved.scope === scope) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
+      if (saved.seed) setSeed(saved.seed)
+      setIndex(Math.min(saved.index, Math.max(0, baseQuestions.length - 1)))
+      setPicked(saved.picked)
+      setScore(saved.score)
+      setAnswers(saved.answers ?? [])
+      setFinished(saved.finished)
+      setRecorded(saved.recorded)
+    } else {
       setIndex(0); setPicked(null); setScore(0); setAnswers([])
       setFinished(false); setRecorded(false)
       setSeed(`${Date.now()}-${Math.random()}`)
-      try {
-        const raw = window.localStorage.getItem(sessionKey)
-        if (!raw) return
-        const saved = JSON.parse(raw) as QuizSession
-        if (saved.scope !== scope) return
-        if (saved.seed) setSeed(saved.seed)
-        setIndex(Math.min(saved.index, Math.max(0, baseQuestions.length - 1)))
-        setPicked(saved.picked)
-        setScore(saved.score)
-        setAnswers(saved.answers ?? [])
-        setFinished(saved.finished)
-        setRecorded(saved.recorded)
-      } catch {
-        // Corrupt session: start fresh.
-      }
-    })
-    return () => cancelAnimationFrame(frame)
+    }
+    setRestoredScope(scope)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [scope, sessionKey])
   useEffect(() => {
-    if (restoredScopeRef.current !== scope) return
+    if (restoredScope !== scope) return
     const session: QuizSession = {
       scope, seed, index, picked, score, answers, finished, recorded,
     }
-    window.localStorage.setItem(sessionKey, JSON.stringify(session))
-  }, [scope, seed, index, picked, score, answers, finished, recorded, sessionKey])
+    try {
+      window.localStorage.setItem(sessionKey, JSON.stringify(session))
+    } catch { /* storage unavailable */ }
+  }, [restoredScope, scope, seed, index, picked, score, answers, finished, recorded, sessionKey])
+  // Keep keyboard focus on the flow after answering (was <body>).
+  useEffect(() => {
+    if (picked !== null) nextButtonRef.current?.focus()
+  }, [picked, index])
   const restart = (nextScope: string) => {
-    window.localStorage.removeItem(sessionKey)
-    restoredScopeRef.current = null
     if (nextScope === scope) {
-      // Same scope retake: fresh shuffle seed, reset in place.
-      restoredScopeRef.current = scope
+      // Same scope retake: clear only this scope's session, fresh
+      // shuffle seed, reset in place. Other scopes keep theirs.
+      window.localStorage.removeItem(sessionKey)
       setSeed(`${Date.now()}-${Math.random()}`)
       setIndex(0); setPicked(null); setScore(0); setAnswers([])
       setFinished(false); setRecorded(false)
     } else {
+      // Scope switch preserves both scopes' sessions (F-04).
       onScopeChange(nextScope)
     }
   }
@@ -1274,7 +1557,10 @@ function Quiz({
     .filter((item): item is NonNullable<typeof item> => Boolean(item))
   return (
     <section className="study-section">
-      <h2>Quiz — {quiz.length} questions</h2>
+      <h2>
+        Quiz — {questions.length} questions in scope ({scopeLabel})
+        {scope !== 'all' ? ` · ${quiz.length} in the full bank` : ''}
+      </h2>
       <label className="study-search">
         Scope{' '}
         <select value={scope} onChange={(e) => restart(e.target.value)}>
@@ -1323,8 +1609,9 @@ function Quiz({
                 <button
                   type="button"
                   className={`study-quiz-option${picked !== null && i === q.correct ? ' study-option-correct' : picked === i ? ' study-option-wrong' : ''}`}
-                  disabled={picked !== null}
+                  aria-disabled={picked !== null}
                   onClick={() => {
+                    if (picked !== null) return
                     setPicked(i)
                     const correct = i === q.correct
                     if (correct) setScore((s) => s + 1)
@@ -1345,6 +1632,7 @@ function Quiz({
                 {picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}<CitationLine item={q} />
               </p>
               <button
+                ref={nextButtonRef}
                 type="button"
                 className="study-primary"
                 disabled={recording}
@@ -1441,7 +1729,7 @@ export function useSectionState(section: AssessmentSection): {
   )
   if (!state) return { ctx: null, error }
   return {
-    ctx: { state, post, reload: load, openUnit: () => {} },
+    ctx: { state, signedOut, post, reload: load, openUnit: () => {} },
     error,
   }
 }

@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import { formatLectureTime, libraryLecturesFor } from '@/lib/study/lectures'
-import { useVideoMetadata } from '@/lib/study/use-video-metadata'
+import { useVideoMetadataState } from '@/lib/study/use-video-metadata'
 import {
   LIBRARY_FAMILIES,
   LIBRARY_LANGUAGES,
@@ -12,6 +12,7 @@ import {
   isLibraryLanguage,
   libraryFamily,
   libraryFileUrl,
+  snippetVerificationLabel,
   type LibraryLanguage,
   type LibraryReferenceTable,
   type LibraryTableRow,
@@ -34,7 +35,8 @@ function TableRows({ title, rows }: { title: string; rows: LibraryTableRow[] }) 
   if (rows.length === 0) return null
   return (
     <>
-      <h5>{title}</h5>
+      <h4>{title}</h4>
+      <p className="study-table-hint">Table: all columns fit — scroll sideways if text is enlarged.</p>
       <div className="study-lib-table-wrap">
         <table className="study-lib-table">
           <thead>
@@ -67,9 +69,22 @@ function TableRows({ title, rows }: { title: string; rows: LibraryTableRow[] }) 
 
 function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
   const { entry } = table
+  const verification = snippetVerificationLabel(table)
   return (
     <div className="study-lib-reference">
-      <h4>Reference — {entry.language}</h4>
+      <h3>Reference — {entry.language}</h3>
+      {verification && (
+        <p
+          className={
+            verification.unverified
+              ? 'study-lib-verification is-unverified'
+              : 'study-unit-meta'
+          }
+          role={verification.unverified ? 'note' : undefined}
+        >
+          {verification.text}
+        </p>
+      )}
       <p>
         <strong>Facility:</strong> <code>{entry.facility}</code>
         {entry.topByDefault ? (
@@ -79,23 +94,23 @@ function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
           </>
         ) : null}
       </p>
-      <h5>Imports</h5>
+      <h4>Imports</h4>
       <pre className="study-lib-code">{entry.imports.join('\n')}</pre>
       <p className="study-unit-meta">{entry.versions}</p>
       <TableRows title="Constructions" rows={entry.constructions} />
       <TableRows title="Calls" rows={entry.operations} />
       <TableRows title="Internals" rows={entry.internals} />
-      <h5>Order semantics</h5>
+      <h4>Order semantics</h4>
       <p>{entry.orderSemantics}</p>
-      <h5>Pitfalls</h5>
+      <h4>Pitfalls</h4>
       <ul>
         {entry.pitfalls.map((p) => (
           <li key={p}>{p}</li>
         ))}
       </ul>
-      <h5>Idiom</h5>
+      <h4>Idiom</h4>
       <p>{entry.idiom}</p>
-      <h5>Sources</h5>
+      <h4>Sources</h4>
       <ul>
         {entry.sources.map((s) => (
           <li key={s}>{s}</li>
@@ -108,11 +123,6 @@ function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
           .join('; ')}
         .
       </p>
-      {table.snippetVerification && (
-        <p className="study-unit-meta">
-          Snippet verification: {table.snippetVerification}
-        </p>
-      )}
     </div>
   )
 }
@@ -128,7 +138,8 @@ export default function LibrarySection() {
   const router = useRouter()
   const searchParams = useSearchParams()
   const languages = LIBRARY_LANGUAGES
-  const videoMetadata = useVideoMetadata()
+  const { metadata: videoMetadata, error: metadataError, retry: retryMetadata } =
+    useVideoMetadataState()
 
   const familyId = searchParams.get('family') ?? ''
   const family = libraryFamily(familyId)
@@ -182,9 +193,9 @@ export default function LibrarySection() {
             })}
           </div>
           <div className="study-video-slot">
-            <h4>
+            <h3>
               {LIBRARY_LANGUAGE_LABELS[detailLanguage]} lectures
-            </h4>
+            </h3>
             {lectures ? (
               <LecturePlayer
                 section="dsa"
@@ -196,6 +207,12 @@ export default function LibrarySection() {
                 progressItemId={`library:${family.id}:${detailLanguage}`}
                 mediaScope={`library:${family.id}:${detailLanguage}`}
               />
+            ) : metadataError ? (
+              <p className="study-video-empty" role="alert">
+                Lecture list failed to load — videos may exist; this is
+                a loading error, not a missing upload.{' '}
+                <button type="button" onClick={retryMetadata}>Retry</button>
+              </p>
             ) : videoMetadata === null ? (
               <p className="study-video-empty">◐ Loading lecture videos…</p>
             ) : (
@@ -215,8 +232,19 @@ export default function LibrarySection() {
               videos.
             </p>
           )}
-          <LibraryAssessment familyId={family.id} />
-          <h4>Related DSA units</h4>
+          <p className="study-unit-meta">
+            Practice scope: flashcards and quiz below are cross-language
+            for this family — they cover all judge languages together,
+            not only {LIBRARY_LANGUAGE_LABELS[detailLanguage]}. That is
+            deliberate: the deck tests guarantee differences between
+            languages.
+          </p>
+          <LibraryAssessment
+            key={`${family.id}:${detailLanguage}`}
+            familyId={family.id}
+            practiceScope={detailLanguage}
+          />
+          <h3>Related DSA units</h3>
           <ul>
             {family.relatedUnits.map((unitId) => (
               <li key={unitId}>
@@ -233,6 +261,21 @@ export default function LibrarySection() {
 
   return (
     <div className="study-study">
+      <p className="study-callout">
+        Start here:{' '}
+        <Link href={`/library?family=${LIBRARY_FAMILIES[0].id}`}>
+          {LIBRARY_FAMILIES[0].title}
+        </Link>{' '}
+        — or pick any family below. Each family has lectures per
+        language, a reference table, flashcards, and a quiz.
+        {metadataError ? (
+          <>
+            {' '}
+            Lecture list failed to load.{' '}
+            <button type="button" onClick={retryMetadata}>Retry</button>
+          </>
+        ) : null}
+      </p>
       <div className="study-hub-grid">
         {LIBRARY_FAMILIES.map((fam) => (
           <article className="study-hub-card" key={fam.id}>
@@ -252,8 +295,8 @@ export default function LibrarySection() {
                     </Link>{' '}
                     {lectures ? (
                       <span className="study-unit-meta">
-                        short {formatLectureTime(lectures.short?.durationSec ?? 0)}
-                        {' · '}deep{' '}
+                        Short {formatLectureTime(lectures.short?.durationSec ?? 0)}
+                        {' · '}Deep-dive{' '}
                         {formatLectureTime(lectures.deep?.durationSec ?? 0)}
                       </span>
                     ) : (

@@ -6,6 +6,8 @@ import {
   computeStreak,
   DEFAULT_NEW_CARDS_PER_DAY,
   dueCardCounts,
+  introducedTodayKey,
+  newCardAllowance,
 } from '@/lib/study/polish-logic'
 import { loadLocalState } from '@/lib/study/local-state'
 import {
@@ -19,9 +21,9 @@ import {
   type StudySection,
 } from '@/lib/study/sections'
 import { parsePracticeDraftKind } from '@/lib/study/draft-logic'
-import { HUB_SECTIONS } from '@/components/Study/hub-sections'
+import type { HubSectionData } from '@/components/Study/hub-sections'
 import {
-  fetchVideoMetadata,
+  fetchVideoMetadataResult,
   flattenLectureMap,
   lectureCountsLine,
   lectureTierCounts,
@@ -52,8 +54,37 @@ interface ContinueTarget {
   detail: string
 }
 
-async function fetchSummary(section: StudySection): Promise<SectionResult> {
-  const content = HUB_SECTIONS[section]
+function detailLine(
+  content: HubSectionData,
+  body: Record<string, unknown>,
+): string {
+  const attempts = (body.rubricAttempts as unknown[]) ?? []
+  const parts: string[] = []
+  if (content.exerciseCount > 0) {
+    const subs =
+      (body.submissions as Array<{ verdict: string; exercise_id: string }>) ??
+      []
+    const solved = new Set(
+      subs.filter((x) => x.verdict === 'accepted').map((x) => x.exercise_id),
+    )
+    parts.push(`${solved.size}/${content.exerciseCount} exercises accepted`)
+  }
+  if (content.hasRubric) {
+    parts.push(
+      content.exerciseCount > 0
+        ? `${attempts.length} rubric attempt${attempts.length === 1 ? '' : 's'}`
+        : attempts.length
+          ? `${attempts.length} self-judged rubric attempt${attempts.length === 1 ? '' : 's'}`
+          : 'No rubric attempts yet',
+    )
+  }
+  return parts.join(' · ')
+}
+
+async function fetchSummary(
+  section: StudySection,
+  content: HubSectionData,
+): Promise<SectionResult> {
   try {
     const res = await fetch(`/api/state?section=${section}`)
     if (!res.ok && res.status !== 401 && res.status !== 403) {
@@ -80,6 +111,13 @@ async function fetchSummary(section: StudySection): Promise<SectionResult> {
       capRaw === undefined || Number.isNaN(Number(capRaw))
         ? DEFAULT_NEW_CARDS_PER_DAY
         : Number(capRaw) // 0 = no cap
+    // Cards already introduced today count against the cap (F-21):
+    // same allowance formula as the section queue.
+    const introducedToday =
+      Number(
+        window.localStorage.getItem(introducedTodayKey(section, Date.now())) ??
+          0,
+      ) || 0
     return {
       error: null,
       summary: {
@@ -87,9 +125,9 @@ async function fetchSummary(section: StudySection): Promise<SectionResult> {
         total: content.unitCount,
         dueReviews,
         newCards,
-        newIncluded: newCardsPerDay <= 0 ? newCards : Math.min(newCards, newCardsPerDay),
+        newIncluded: newCardAllowance(newCardsPerDay, introducedToday, newCards),
         newCardsPerDay,
-        detail: content.detail(body),
+        detail: detailLine(content, body),
         activityDays: (body.activity ?? []).map((a) => a.day),
       },
     }
@@ -104,8 +142,10 @@ async function fetchSummary(section: StudySection): Promise<SectionResult> {
  * `{ payload, updatedAt }` value (see draft-logic.ts); the section
  * and practice kind come from the registry-derived kind.
  */
-function mostRecentDraft(): ContinueTarget | null {
-  let best: { target: ContinueTarget; updatedMs: number } | null = null
+function mostRecentDraft(
+  data: Record<StudySection, HubSectionData>,
+): (ContinueTarget & { updatedMs: number }) | null {
+  let best: { target: ContinueTarget & { updatedMs: number }; updatedMs: number } | null = null
   for (let i = 0; i < window.localStorage.length; i++) {
     const key = window.localStorage.key(i)
     if (!key?.startsWith('study-draft:')) continue
@@ -115,9 +155,11 @@ function mostRecentDraft(): ContinueTarget | null {
     const parsed = parsePracticeDraftKind(rest.slice(0, kindEnd))
     // Apologetics drafts belong to their own hosts, not the hub.
     if (!parsed || parsed.section === 'apologetics') continue
-    const id = rest.slice(kindEnd + 1).split(':')[0]
+    const parts = rest.slice(kindEnd + 1).split(':')
+    const id = parts[0]
+    const language = parts[1] ?? ''
     const title = id
-      ? HUB_SECTIONS[parsed.section].practiceTitle[parsed.practice]?.(id)
+      ? data[parsed.section].practiceTitles[parsed.practice]?.[id]
       : undefined
     if (!id || !title) continue
     try {
@@ -131,9 +173,10 @@ function mostRecentDraft(): ContinueTarget | null {
         best = {
           updatedMs,
           target: {
-            href: practiceRoute(parsed.section, id),
+            href: `${practiceRoute(parsed.section, id)}${language ? `?language=${encodeURIComponent(language)}` : ''}`,
             label: title,
-            detail: `${sectionDef(parsed.section).label} draft · last edited ${new Date(updatedMs).toLocaleString()}`,
+            detail: `${sectionDef(parsed.section).label} draft${language ? ` (${language})` : ''} · last edited ${new Date(updatedMs).toLocaleString()}`,
+            updatedMs,
           },
         }
       }
@@ -144,7 +187,11 @@ function mostRecentDraft(): ContinueTarget | null {
   return best?.target ?? null
 }
 
-export default function StudyHub() {
+export default function StudyHub({
+  data,
+}: {
+  data: Record<StudySection, HubSectionData>
+}) {
   const [results, setResults] = useState<
     Partial<Record<StudySection, SectionResult>>
   >({})
@@ -156,16 +203,21 @@ export default function StudyHub() {
   const [videoMetadata, setVideoMetadata] = useState<VideoMetadata | null>(
     null,
   )
+  const [metadataError, setMetadataError] = useState(false)
+  const [metadataAttempt, setMetadataAttempt] = useState(0)
 
   useEffect(() => {
     let cancelled = false
-    void fetchVideoMetadata().then((metadata) => {
-      if (!cancelled) setVideoMetadata(metadata)
+    void fetchVideoMetadataResult().then((result) => {
+      if (!cancelled) {
+        setVideoMetadata(result.metadata)
+        setMetadataError(result.error)
+      }
     })
     return () => {
       cancelled = true
     }
-  }, [])
+  }, [metadataAttempt])
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
@@ -176,11 +228,7 @@ export default function StudyHub() {
       }
       setLastTab(tabs)
 
-      const draft = mostRecentDraft()
-      if (draft) {
-        setContinueTarget(draft)
-        return
-      }
+      const draft = mostRecentDraft(data)
       const stored = window.localStorage.getItem('study:last-section')
       const tabbed = SECTION_REGISTRY.map((s) => s.id).filter((s) => tabs[s])
       const lastSection: StudySection | null = isStudySection(stored)
@@ -188,6 +236,15 @@ export default function StudyHub() {
         : tabbed.length === 1
           ? tabbed[0]
           : null
+      const lastVisitMs = lastSection
+        ? Number(window.localStorage.getItem(`study:last-visit:${lastSection}`) ?? 0) || 0
+        : 0
+      // Most recent activity wins: an old draft must not outrank a
+      // section visited after it was edited (F-22).
+      if (draft && draft.updatedMs >= lastVisitMs) {
+        setContinueTarget(draft)
+        return
+      }
       if (lastSection) {
         const tab = tabs[lastSection]
         setContinueTarget({
@@ -197,10 +254,12 @@ export default function StudyHub() {
             ? `Last visited · ${tab} tab`
             : 'Last visited section',
         })
+      } else if (draft) {
+        setContinueTarget(draft)
       }
     })
     return () => cancelAnimationFrame(frame)
-  }, [])
+  }, [data])
 
   const sectionHref = (section: StudySection) => {
     const tab = lastTab[section]
@@ -213,7 +272,7 @@ export default function StudyHub() {
       const entries = await Promise.all(
         SECTION_REGISTRY.map(
           async (section) =>
-            [section.id, await fetchSummary(section.id)] as const,
+            [section.id, await fetchSummary(section.id, data[section.id])] as const,
         ),
       )
       if (!cancelled) {
@@ -224,7 +283,7 @@ export default function StudyHub() {
     return () => {
       cancelled = true
     }
-  }, [])
+  }, [data])
 
   // Activity is shared across sections; union every response in case
   // one section failed to load.
@@ -294,8 +353,24 @@ export default function StudyHub() {
     )
   }
 
+  const firstSection = SECTION_REGISTRY[0]
   return (
     <div className="study-study">
+      {!continueTarget && firstSection && (
+        <article className="study-continue">
+          <p className="study-unit-meta">Start here</p>
+          <h2>
+            <Link href={sectionHref(firstSection.id)}>
+              {firstSection.label} →
+            </Link>
+          </h2>
+          <p className="study-unit-meta">
+            Open a section, read today&apos;s first unit, then do its
+            cards and practice. Everything works signed out; progress
+            is kept in this browser until you sign in.
+          </p>
+        </article>
+      )}
       {continueTarget && (
         <article className="study-continue">
           <p className="study-unit-meta">Continue where you left off</p>
@@ -369,9 +444,21 @@ export default function StudyHub() {
         </article>
       </div>
       <p className="study-callout">
-        ◐ Lecture videos accompany units and library families where
-        uploaded.
-        Signed out, progress stays in this browser; sign in to sync it to your account.
+        Signed out, progress stays in this browser on this domain only;{' '}
+        <Link href="/sign-in?next=/">sign in</Link> to sync it to your
+        account across devices and domains (you will be asked before local progress merges).
+        {metadataError ? (
+          <>
+            {' '}
+            Lecture list failed to load.{' '}
+            <button
+              type="button"
+              onClick={() => setMetadataAttempt((n) => n + 1)}
+            >
+              Retry
+            </button>
+          </>
+        ) : null}
       </p>
     </div>
   )

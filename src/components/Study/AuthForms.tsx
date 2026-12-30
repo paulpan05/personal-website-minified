@@ -4,6 +4,53 @@ import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { hasLocalProgress, mergeLocalProgress } from '@/lib/study/local-state'
+import { safeNextPath } from '@/lib/study/next-path'
+
+/** One-shot message carried across the post-auth navigation (F-18). */
+export function setAuthFlash(message: string) {
+  try {
+    window.sessionStorage.setItem('study:auth-flash', message)
+  } catch { /* storage unavailable */ }
+}
+
+export function AuthFlash() {
+  const [message, setMessage] = useState('')
+  useEffect(() => {
+    try {
+      const flash = window.sessionStorage.getItem('study:auth-flash')
+      if (flash) {
+        window.sessionStorage.removeItem('study:auth-flash')
+        // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
+        setMessage(flash)
+      }
+    } catch { /* storage unavailable */ }
+  }, [])
+  if (!message) return null
+  return (
+    <p className="study-callout" role="status">
+      {message}
+    </p>
+  )
+}
+
+/** Remember the typed email (never the password) across Back/refresh (F-34). */
+function useRememberedEmail() {
+  const [email, setEmailState] = useState('')
+  useEffect(() => {
+    try {
+      const saved = window.sessionStorage.getItem('study:auth-email')
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
+      if (saved) setEmailState(saved)
+    } catch { /* storage unavailable */ }
+  }, [])
+  const setEmail = (next: string) => {
+    setEmailState(next)
+    try {
+      window.sessionStorage.setItem('study:auth-email', next)
+    } catch { /* storage unavailable */ }
+  }
+  return [email, setEmail] as const
+}
 
 /**
  * Email/password + optional Google SSO forms talking to Better
@@ -103,7 +150,7 @@ async function authPost(
  * authorize URL; callback lands on the hub, where LocalMergePrompt
  * offers merging signed-out progress.
  */
-function GoogleButton() {
+function GoogleButton({ next = '/' }: { next?: string }) {
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   async function onClick() {
@@ -113,7 +160,7 @@ function GoogleButton() {
       const res = await fetch('/api/auth/sign-in/social', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ provider: 'google', callbackURL: '/' }),
+        body: JSON.stringify({ provider: 'google', callbackURL: safeNextPath(next) ?? '/' }),
       })
       const data = (await res.json().catch(() => ({}))) as {
         url?: string
@@ -188,14 +235,51 @@ export function SignInForm({
 }) {
   const router = useRouter()
   const searchParams = useSearchParams()
-  const [email, setEmail] = useState('')
+  const [email, setEmail] = useRememberedEmail()
   const [password, setPassword] = useState('')
-  const [error, setError] = useState('')
-  const [notice, setNotice] = useState(
-    searchParams.get('verified') ? 'Email verified — sign in to continue.' : '',
+  const verifyError = searchParams.get('error')
+  const [error, setError] = useState(
+    verifyError
+      ? 'Email verification failed — that link is invalid or expired. Resend a verification email below, then use the newest link.'
+      : '',
   )
+  const [notice, setNotice] = useState('')
+  const [localProgress, setLocalProgress] = useState(false)
   const [busy, setBusy] = useState(false)
   const turnstile = useTurnstile(turnstileSiteKey)
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
+    setLocalProgress(surface !== 'cooking' && hasLocalProgress())
+  }, [surface])
+  // "Email verified" is claimed only when the session actually
+  // reports a verified email (auto-sign-in after verification);
+  // a bare ?verified=1 proves nothing (F-16).
+  useEffect(() => {
+    if (!searchParams.get('verified') || verifyError) return
+    let cancelled = false
+    void (async () => {
+      try {
+        const res = await fetch('/api/auth/get-session')
+        const body = (await res.json().catch(() => null)) as {
+          user?: { emailVerified?: boolean }
+        } | null
+        if (cancelled) return
+        if (res.ok && body?.user?.emailVerified) {
+          setNotice('Email verified — you are signed in. Continue below or go to the hub.')
+        } else {
+          setNotice(
+            'Verification not confirmed yet — sign in below; if it asks you to verify, resend the verification email and use the newest link.',
+          )
+        }
+      } catch {
+        if (!cancelled)
+          setNotice('Sign in below to continue; resend the verification email if asked.')
+      }
+    })()
+    return () => {
+      cancelled = true
+    }
+  }, [searchParams, verifyError])
 
   async function onSubmit(event: FormEvent) {
     event.preventDefault()
@@ -215,15 +299,14 @@ export function SignInForm({
       )
       return
     }
-    if (surface !== 'cooking' && hasLocalProgress()) {
-      try {
-        setNotice(await mergeLocalProgress())
-      } catch {
-        setNotice(
-          'Signed in. Local progress could not merge yet — it is kept in this browser; use the merge prompt on the hub.',
-        )
-      }
-    }
+    // Never auto-merge signed-out progress into whichever account
+    // signs in (F-19): the landing page prompts first, and the
+    // local copy survives until the user confirms.
+    setAuthFlash(
+      surface !== 'cooking' && hasLocalProgress()
+        ? 'Signed in. This browser has signed-out progress — review the merge prompt before it is added to your account.'
+        : 'Signed in.',
+    )
     router.push(next)
     router.refresh()
   }
@@ -232,7 +315,7 @@ export function SignInForm({
     <form className="study-auth-form" onSubmit={onSubmit}>
       {notice ? <p className="study-callout" role="status">{notice}</p> : null}
       {error ? <p className="study-alert" role="alert">{error}</p> : null}
-      {googleEnabled ? <GoogleButton /> : null}
+      {googleEnabled ? <GoogleButton next={next} /> : null}
       <label>
         Email
         <input
@@ -257,6 +340,14 @@ export function SignInForm({
       <button type="submit" className="study-auth-submit" disabled={busy}>
         {busy ? 'Signing in…' : 'Sign in'}
       </button>
+      {localProgress && (
+        <p className="study-callout" role="status">
+          This browser has progress from studying signed out. It will
+          not merge automatically — after signing in you will be asked
+          first, so a shared browser cannot add it to the wrong
+          account.
+        </p>
+      )}
       <p className="study-unit-meta">
         <Link href="/forgot-password">Forgot password?</Link> ·{' '}
         <Link href="/verify-email">Resend verification email</Link> ·{' '}
@@ -280,13 +371,15 @@ export function SignUpForm({
   turnstileSiteKey,
   googleEnabled = false,
   surface = 'study',
+  next = '/',
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
   surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
+  next?: string
 }) {
   const [name, setName] = useState('')
-  const [email, setEmail] = useState('')
+  const [email, setEmail] = useRememberedEmail()
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
   const [done, setDone] = useState(false)
@@ -337,7 +430,7 @@ export function SignUpForm({
   return (
     <form className="study-auth-form" onSubmit={onSubmit}>
       {error ? <p className="study-alert" role="alert">{error}</p> : null}
-      {googleEnabled ? <GoogleButton /> : null}
+      {googleEnabled ? <GoogleButton next={next} /> : null}
       <label>
         Name
         <input
@@ -385,7 +478,7 @@ export function ForgotPasswordForm({
 }: {
   turnstileSiteKey: string | null
 }) {
-  const [email, setEmail] = useState('')
+  const [email, setEmail] = useRememberedEmail()
   const [error, setError] = useState('')
   const [done, setDone] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -443,9 +536,14 @@ export function ResetPasswordForm() {
   const router = useRouter()
   const searchParams = useSearchParams()
   const token = searchParams.get('token') ?? ''
+  const resetError = searchParams.get('error')
   const [password, setPassword] = useState('')
   const [error, setError] = useState(
-    token ? '' : 'This reset link is missing its token — request a new one.',
+    resetError
+      ? 'This reset link is invalid or expired — request a new one below.'
+      : token
+        ? ''
+        : 'This reset link is missing its token — request a new one below.',
   )
   const [busy, setBusy] = useState(false)
 
@@ -460,9 +558,14 @@ export function ResetPasswordForm() {
     )
     setBusy(false)
     if (!result.ok) {
-      setError(result.message)
+      setError(
+        /token|invalid|expired/i.test(result.message)
+          ? 'This reset link is invalid or expired — request a new one below.'
+          : result.message,
+      )
       return
     }
+    setAuthFlash('Password reset — sign in with your new password.')
     router.push('/sign-in')
   }
 
@@ -499,7 +602,7 @@ export function VerifyEmailForm({
 }: {
   turnstileSiteKey: string | null
 }) {
-  const [email, setEmail] = useState('')
+  const [email, setEmail] = useRememberedEmail()
   const [error, setError] = useState('')
   const [done, setDone] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -711,7 +814,9 @@ export function LocalMergePrompt() {
   if (!show) return null
   return (
     <p className="study-callout">
-      This browser has progress from studying signed out.{' '}
+      This browser has progress from studying signed out. Merge it
+      into this account only if it is yours — it stays in this
+      browser until you confirm.{' '}
       <button
         type="button"
         className="study-auth-inline"
@@ -738,7 +843,7 @@ export function LocalMergePrompt() {
         className="study-auth-inline"
         onClick={() => setShow(false)}
       >
-        Not now
+        Keep it in this browser
       </button>
     </p>
   )
