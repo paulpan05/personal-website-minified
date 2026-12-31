@@ -74,6 +74,13 @@ import {
 	UNITS as AGENTIC_UNITS,
 } from "../src/lib/study/agentic-engineering/content";
 import {
+	PLATFORM_RUBRICS,
+	CARDS as PLATFORM_CARDS,
+	PRACTICE as PLATFORM_PRACTICE,
+	QUIZ as PLATFORM_QUIZ,
+	UNITS as PLATFORM_UNITS,
+} from "../src/lib/study/agentic-platforms/content";
+import {
 	CARDS as DISTRIBUTED_CARDS,
 	DISTRIBUTED_EXERCISES,
 	PRACTICE as DISTRIBUTED_PRACTICE,
@@ -218,6 +225,7 @@ test("source lists dedupe without duplicate keys in every section", () => {
 		["reliability", RELIABILITY_UNITS],
 		["distributed-deep", DISTRIBUTED_UNITS],
 		["agentic-engineering", AGENTIC_UNITS],
+		["agentic-platforms", PLATFORM_UNITS],
 	];
 	for (const [name, units] of sections) {
 		const deduped = dedupeSources(units.flatMap((u) => u.sources));
@@ -1030,6 +1038,58 @@ test("agentic engineering content integrity: 18 units, plans, evidence labels, a
 	expect(allText).not.toMatch(/owner'?s (own )?(setup|practice|experience)/i);
 });
 
+test("agentic platforms content integrity: 34 units, plans, disclosure, absence gates", () => {
+	unique(PLATFORM_UNITS.map((u) => u.id), "platform units");
+	unique(PLATFORM_CARDS.map((c) => c.id), "platform cards");
+	unique(PLATFORM_QUIZ.map((q) => q.id), "platform quiz");
+	unique(PLATFORM_PRACTICE.map((p) => p.id), "platform prompts");
+	expect(PLATFORM_UNITS).toHaveLength(34);
+	const normalHours = PLATFORM_UNITS.reduce((s, u) => s + u.hours, 0);
+	const accel = PLATFORM_UNITS.filter((u) => u.accelerated);
+	const accelHours = accel.reduce((s, u) => s + u.hours, 0);
+	expect(normalHours).toBeGreaterThanOrEqual(80);
+	expect(normalHours).toBeLessThanOrEqual(110);
+	// Accelerated: one per family plus frameworks core.
+	expect(accel.map((u) => u.id)).toEqual([
+		"claude-code",
+		"chatgpt-deep-research",
+		"claude-cowork",
+		"data-agents",
+		"claude-in-chrome",
+		"openclaw",
+		"n8n",
+		"langgraph",
+		"openai-agents-sdk",
+		"claude-agent-sdk",
+		"microsoft-agent-framework",
+	]);
+	expect(accelHours).toBeGreaterThan(0);
+	expect(accelHours).toBeLessThan(normalHours);
+	const unitIds = new Set(PLATFORM_UNITS.map((u) => u.id));
+	for (const item of [...PLATFORM_CARDS, ...PLATFORM_QUIZ]) expect(unitIds.has(item.unitId), item.id).toBe(true);
+	for (const prompt of PLATFORM_PRACTICE) {
+		expect(unitIds.has(prompt.unitId ?? ""), prompt.id).toBe(true);
+		const rubric = PLATFORM_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeTruthy();
+		expect(rubric!.criteria.reduce((s, c) => s + c.points, 0)).toBe(100);
+		const sections = new Set((prompt.answerSections ?? []).map((s) => s.id));
+		for (const c of rubric!.criteria) expect(sections.has(c.section), `${prompt.id}/${c.id}`).toBe(true);
+		for (const s of sections) expect(rubric!.modelAnswer[s], `${prompt.id}/${s}`).toBeTruthy();
+	}
+	// Every unit covers the deep template; Muse self-reference is
+	// disclosed; absence gates: no stated prices, no fabricated
+	// lecture durations.
+	for (const unit of PLATFORM_UNITS) {
+		expect(unit.notes.length, unit.id).toBeGreaterThanOrEqual(10);
+		expect(unit.videos, unit.id).toBeUndefined();
+	}
+	const muse = PLATFORM_UNITS.find((u) => u.id === "muse")!;
+	expect(JSON.stringify(muse)).toMatch(/self-referen/i);
+	const allText = JSON.stringify([PLATFORM_UNITS, PLATFORM_CARDS, PLATFORM_QUIZ]);
+	expect(allText).not.toMatch(/\$\d/);
+	expect(allText).toMatch(/specification for its own system only/i);
+});
+
 test("quiz banks carry no length/wording answer cue (F-38/F-39)", () => {
 	// Dec 30, 2026 external audits: correct option uniquely longest
 	// in 713/876 items whole-set. Every bank must stay under the
@@ -1045,6 +1105,7 @@ test("quiz banks carry no length/wording answer cue (F-38/F-39)", () => {
 		reliability: RELIABILITY_QUIZ,
 		distributed: DISTRIBUTED_QUIZ,
 		"agentic-engineering": AGENTIC_QUIZ,
+		"agentic-platforms": PLATFORM_QUIZ,
 		library: LIBRARY_QUIZ,
 		"gpu-platforms": GPU_PLATFORM_QUIZ,
 	};

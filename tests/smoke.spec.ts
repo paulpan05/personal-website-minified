@@ -27,6 +27,8 @@ test("no horizontal overflow at mobile width", async ({ page }) => {
 		"/reliability/practice/reliability-slo-proposal",
 		"/agentic-engineering",
 		"/agentic-engineering/practice/agentic-what-agentic-engineering-is",
+		"/agentic-platforms",
+		"/agentic-platforms/practice/platforms-claude-code",
 		"/distributed-deep",
 		"/distributed-deep/practice/distributed-ex-paxos-simulation",
 		"/gpu",
@@ -75,6 +77,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 		["/mobile/practice/mobile-platform-decision", "Mobile"],
 		["/reliability", "Reliability &amp; Cost"],
 		["/agentic-engineering", "Agentic Engineering"],
+		["/agentic-platforms", "Agentic Platforms"],
 		["/reliability/practice/reliability-slo-proposal", "Reliability &amp; Cost"],
 		["/distributed-deep", "Distributed Deep"],
 		["/distributed-deep/practice/distributed-ex-paxos-simulation", "Distributed Deep"],
@@ -105,7 +108,7 @@ test("study content public, persistence gated", async ({ request, baseURL, page 
 
 	const gone = await request.get(`${baseURL}/study`, { maxRedirects: 0 });
 	expect(gone.status()).toBe(404);
-	for (const route of ["/system-design", "/dsa", "/leadership", "/ai-engineering", "/gpu", "/gpu/platforms", "/mobile", "/reliability", "/agentic-engineering", "/distributed-deep", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
+	for (const route of ["/system-design", "/dsa", "/leadership", "/ai-engineering", "/gpu", "/gpu/platforms", "/mobile", "/reliability", "/agentic-engineering", "/agentic-platforms", "/distributed-deep", "/library", "/sign-in", "/api/state?section=dsa", "/api/auth/get-session", "/api/video-metadata"]) {
 		const main = await request.get(`http://127.0.0.1:3100${route}`, {
 			headers: { host: "paulpan.net" },
 			maxRedirects: 0,

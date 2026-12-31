@@ -56,6 +56,12 @@ import {
   QUIZ as AGENTIC_QUIZ,
   UNITS as AGENTIC_UNITS,
 } from '@/lib/study/agentic-engineering/content'
+import {
+  CARDS as PLATFORM_CARDS,
+  PRACTICE as PLATFORM_PRACTICE,
+  QUIZ as PLATFORM_QUIZ,
+  UNITS as PLATFORM_UNITS,
+} from '@/lib/study/agentic-platforms/content'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/tracks'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
@@ -135,6 +141,10 @@ export function citationGroups(): CitationGroup[] {
     { name: 'agentic-engineering cards', items: items('agentic-engineering', 'card', AGENTIC_CARDS) },
     { name: 'agentic-engineering quiz', items: items('agentic-engineering', 'quiz', AGENTIC_QUIZ) },
     { name: 'agentic-engineering prompts', items: items('agentic-engineering', 'prompt', AGENTIC_PRACTICE) },
+    { name: 'agentic-platforms bullets', items: bullets('agentic-platforms', PLATFORM_UNITS) },
+    { name: 'agentic-platforms cards', items: items('agentic-platforms', 'card', PLATFORM_CARDS) },
+    { name: 'agentic-platforms quiz', items: items('agentic-platforms', 'quiz', PLATFORM_QUIZ) },
+    { name: 'agentic-platforms prompts', items: items('agentic-platforms', 'prompt', PLATFORM_PRACTICE) },
     { name: 'gpu-platform cards', items: items('gpu-platform', 'card', GPU_PLATFORM_CARDS) },
     { name: 'gpu-platform quiz', items: items('gpu-platform', 'quiz', GPU_PLATFORM_QUIZ) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },

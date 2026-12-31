@@ -8,6 +8,7 @@ import { MOBILE_RUBRICS } from '@/lib/study/mobile/rubrics'
 import { RELIABILITY_RUBRICS } from '@/lib/study/reliability/rubrics'
 import { DISTRIBUTED_RUBRICS } from '@/lib/study/distributed-deep/rubrics'
 import { AGENTIC_RUBRICS } from '@/lib/study/agentic-engineering/content'
+import { PLATFORM_RUBRICS } from '@/lib/study/agentic-platforms/content'
 import { APOLOGETICS_RUBRICS } from '@/lib/apologetics/content'
 
 /**
@@ -31,6 +32,7 @@ export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
   reliability: RELIABILITY_RUBRICS,
   'distributed-deep': DISTRIBUTED_RUBRICS,
   'agentic-engineering': AGENTIC_RUBRICS,
+  'agentic-platforms': PLATFORM_RUBRICS,
   apologetics: APOLOGETICS_RUBRICS,
 }
 
