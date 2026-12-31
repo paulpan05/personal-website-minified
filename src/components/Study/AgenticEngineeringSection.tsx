@@ -171,7 +171,7 @@ function Reference() {
       <h3>Evidence-strength labels (used in every unit)</h3>
       <ul>
         <li><strong>[RCT]</strong> randomized controlled trial.</li>
-        <li><strong>[Field]</strong> field experiment or observational study with a design.</li>
+        <li><strong>[Field]</strong> real-work study without random assignment (a randomized workplace trial is [RCT]).</li>
         <li><strong>[Survey]</strong> self-report survey (for example DORA).</li>
         <li><strong>[Taxonomy]</strong> expert framework (OWASP, MAESTRO, NIST) — categories, not prevalence.</li>
         <li><strong>[Spec]</strong> official protocol or specification.</li>
