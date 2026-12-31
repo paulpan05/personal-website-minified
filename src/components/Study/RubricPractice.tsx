@@ -319,7 +319,7 @@ export function RubricAttemptView({
             onChange={(e) => patch({ targetMin: Number(e.target.value) })}
             aria-label="Target minutes"
           >
-            {[30, 45, 60, 90].map((m) => (
+            {[2, 5, 10, 15, 30, 45, 60, 90].map((m) => (
               <option key={m} value={m}>{m} min</option>
             ))}
           </select>

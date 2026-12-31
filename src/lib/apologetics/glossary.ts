@@ -1340,6 +1340,14 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     term: "malakoi",
     definition: "Greek word in 1 Corinthians 6:9 meaning soft ones; its scope is argued over.",
   },
+  {
+    term: "almah / parthenos",
+    definition: "Hebrew almah, a young woman; Greek parthenos, virgin, in Isaiah 7:14.",
+  },
+  {
+    term: "transworld depravity",
+    definition: "Plantinga's suggestion that some persons would freely go wrong in any world God could actualise.",
+  },
 ]
 
 /** Lookup by lowercased term or alias. */

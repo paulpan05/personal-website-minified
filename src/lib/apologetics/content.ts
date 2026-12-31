@@ -114,14 +114,17 @@ export const APOLOGETICS_TRACKS: ApologeticsTrack[] = [
  * that …" in the correct option of 23-31 units, and the
  * correct option was uniquely shortest in 45 of 70. The
  * derivation therefore strips a leading complementizer
- * "that" (the frame supplies it), normalises terminal and
- * internal punctuation uniformly, and chooses the safe pair,
- * the avoid item, any safe-claim trim, and conversational
- * padding adjuncts jointly so the correct option is never
- * uniquely shortest or longest. Padding, when used at all,
- * is applied to every option so its presence cannot mark the
- * key. `entryQuizCueErrors` in platform.ts gates all of this
- * over every unit, with known-bad mutations in the tests.
+ * "that" (the frame supplies it) and normalises terminal and
+ * internal punctuation uniformly. Re-audit (Dec 31) found the
+ * conversational padding adjuncts used to equalise lengths
+ * were themselves filler that marked the key ("when speaking
+ * honestly…" correct in 18/20) and left the key middle-length
+ * in 56/70. Padding is gone: the safe pair, avoid item, and
+ * safe-claim trims are chosen jointly to hit a hash-targeted
+ * length rank for the key — shortest, middle, or longest,
+ * about a third of units each — so length carries no signal.
+ * `entryQuizCueErrors` in platform.ts gates all of this over
+ * every unit, with known-bad mutations in the tests.
  */
 const ENTRY_QUIZ_STEMS = [
   'Which of these claims should you avoid making?',
@@ -148,28 +151,6 @@ const ENTRY_QUIZ_FRAMES: ReadonlyArray<{
   },
 ]
 
-/**
- * Conversational padding adjuncts, graded by length. Appended
- * to a clause they scope the claim to conversation without
- * changing what it asserts; the optimiser below uses them
- * (on every option, or on none) to keep option lengths
- * comparable. Several wordings per length band so no single
- * phrase becomes a marker.
- */
-const ENTRY_QUIZ_ADJUNCTS = [
-  '',
-  ', with a friend',
-  ', when you speak',
-  ', in conversation',
-  ', in an honest conversation',
-  ', as a claim in conversation',
-  ', when speaking with a friend',
-  ', when speaking honestly with a friend',
-  ', as a claim made in honest conversation',
-  ', in conversation with a friend who asks',
-  ', when speaking honestly with a friend who asks',
-  ', when speaking honestly with a friend who asks you about it',
-] as const
 
 /**
  * Opening proper nouns that keep their capital inside a
@@ -298,9 +279,9 @@ function safeClauseVariants(claim: string): string[] {
       variants.push(head)
     }
   }
-  for (const separator of [', and ', ', but ']) {
+  for (const separator of [', and ', ', but ', ', ']) {
     const index = full.lastIndexOf(separator)
-    if (index >= 45 && full.length - index <= 45) {
+    if (index >= 35 && full.length - index <= 60) {
       variants.push(full.slice(0, index))
     }
   }
@@ -337,7 +318,7 @@ function entryQuizFor(unit: ApologeticsUnit, entry: NonNullable<ApologeticsUnit[
   // safe claims by construction, instead of framing a
   // question into a garbled clause.
   let safePool = embeddable(entry.canSay)
-  if (safePool.length < 2) {
+  if (safePool.length < 8) {
     const avoidLengths = avoidPool.map((item) => asClause(item).length)
     const target =
       avoidLengths.reduce((a, b) => a + b, 0) / avoidLengths.length
@@ -359,19 +340,18 @@ function entryQuizFor(unit: ApologeticsUnit, entry: NonNullable<ApologeticsUnit[
           Math.abs(asClause(a).length - target) -
           Math.abs(asClause(b).length - target),
       )
-    safePool = [...safePool, ...new Set(sentences ?? [])].slice(0, 6)
+    safePool = [...safePool, ...new Set(sentences ?? [])].slice(0, 10)
   }
   if (safePool.length < 2) safePool = entry.canSay
 
-  // Joint choice of safe pair, safe trims, avoid item, and
-  // padding adjuncts. Hard constraints dominate the score:
-  // the correct option must not be uniquely shortest or
-  // longest, and the length spread stays small; subject to
-  // that, minimise padding/trimming distortion and adjunct
-  // length disparity. A small hash jitter varies which
-  // near-equal candidate wins across units. Adjuncts are
-  // all-or-none so padding presence cannot mark the key.
-  const adjunctLengths = ENTRY_QUIZ_ADJUNCTS.map((adjunct) => adjunct.length)
+  // Joint choice of safe pair, safe trims, and avoid item.
+  // No padding filler: lengths come only from the claims
+  // themselves. The key's length rank (shortest / middle /
+  // longest) is hash-targeted per unit so each rank lands in
+  // about a third of units; subject to hitting the target
+  // rank, minimise trim distortion and length spread. A small
+  // hash jitter varies which near-equal candidate wins.
+  const targetRank = pick(11, 3)
   const safeVariants = safePool.map((item) => safeClauseVariants(item))
   const safeFullLengths = safeVariants.map((variants) => variants[0].length)
   const avoidClauses = avoidPool.map((item) => asClause(item))
@@ -379,7 +359,6 @@ function entryQuizFor(unit: ApologeticsUnit, entry: NonNullable<ApologeticsUnit[
     score: number
     safe: [string, string]
     clauses: [string, string, string]
-    adjuncts: [string, string, string]
   } | undefined
   let candidateIndex = 0
   for (let i = 0; i < safePool.length; i++) {
@@ -392,71 +371,32 @@ function entryQuizFor(unit: ApologeticsUnit, entry: NonNullable<ApologeticsUnit[
             safeClauseA.length +
             (safeFullLengths[j] - safeClauseB.length)
           for (const avoidClause of avoidClauses) {
-            const base0 = safeClauseA.length
-            const base1 = safeClauseB.length
-            const base2 = avoidClause.length
-            const maxBase = Math.max(base0, base1, base2)
-            // Prune adjuncts per option to those bringing its
-            // total near the longest clause (plus the empty
-            // adjunct for the all-unpadded case): the full
-            // adjunct cube is never useful and this derivation
-            // runs at module import, including in the browser.
-            const candidates = [base0, base1, base2].map((base) => {
-              const near = adjunctLengths
-                .map((length, index) => ({ length, index }))
-                .filter(
-                  ({ length }) =>
-                    length === 0 ||
-                    (base + length >= maxBase - 5 &&
-                      base + length <= maxBase + 30),
-                )
-                .map(({ index }) => index)
-              return near.length > 1 ? near : [0, adjunctLengths.length - 1]
-            })
-            for (const a of candidates[0]) {
-              for (const b of candidates[1]) {
-                for (const c of candidates[2]) {
-                  const pad0 = adjunctLengths[a]
-                  const pad1 = adjunctLengths[b]
-                  const pad2 = adjunctLengths[c]
-                  const padded =
-                    (pad0 > 0 ? 1 : 0) + (pad1 > 0 ? 1 : 0) + (pad2 > 0 ? 1 : 0)
-                  if (padded !== 0 && padded !== 3) continue
-                  const length0 = base0 + pad0
-                  const length1 = base1 + pad1
-                  const correctLength = base2 + pad2
-                  const safeMin = Math.min(length0, length1)
-                  const safeMax = Math.max(length0, length1)
-                  const uniquelyExtreme =
-                    correctLength < safeMin || correctLength > safeMax
-                  const spread =
-                    Math.max(safeMax, correctLength) -
-                    Math.min(safeMin, correctLength)
-                  const jitter =
-                    ((hash ^ Math.imul(candidateIndex++, 2654435761)) >>> 0) % 7
-                  const score =
-                    (uniquelyExtreme ? 100_000 : 0) +
-                    Math.max(0, spread - 20) * 1_000 +
-                    pad0 +
-                    pad1 +
-                    pad2 +
-                    2 * trim +
-                    (Math.max(pad0, pad1, pad2) - Math.min(pad0, pad1, pad2)) +
-                    spread * 0.5 +
-                    jitter
-                  if (!best || score < best.score) {
-                    best = {
-                      score,
-                      safe,
-                      clauses: [safeClauseA, safeClauseB, avoidClause],
-                      adjuncts: [
-                        ENTRY_QUIZ_ADJUNCTS[a],
-                        ENTRY_QUIZ_ADJUNCTS[b],
-                        ENTRY_QUIZ_ADJUNCTS[c],
-                      ],
-                    }
-                  }
-                }
+            const length0 = safeClauseA.length
+            const length1 = safeClauseB.length
+            const correctLength = avoidClause.length
+            const safeMin = Math.min(length0, length1)
+            const safeMax = Math.max(length0, length1)
+            const rank =
+              correctLength < safeMin ? 0 : correctLength > safeMax ? 2 : 1
+            const tied =
+              correctLength === length0 || correctLength === length1
+            const spread =
+              Math.max(safeMax, correctLength) -
+              Math.min(safeMin, correctLength)
+            const jitter =
+              ((hash ^ Math.imul(candidateIndex++, 2654435761)) >>> 0) % 7
+            const score =
+              (rank === targetRank ? 0 : 100_000) +
+              (tied ? 10_000 : 0) +
+              Math.max(0, spread - 45) * 100 +
+              2 * trim +
+              spread * 0.5 +
+              jitter
+            if (!best || score < best.score) {
+              best = {
+                score,
+                safe,
+                clauses: [safeClauseA, safeClauseB, avoidClause],
               }
             }
           }
@@ -466,9 +406,7 @@ function entryQuizFor(unit: ApologeticsUnit, entry: NonNullable<ApologeticsUnit[
   }
   if (!best) throw new Error(`no entry quiz candidate for ${unit.id}`)
 
-  const bodies = best.clauses.map(
-    (clause, index) => `${clause}${best!.adjuncts[index]}`,
-  )
+  const bodies = best.clauses
   const entryItems = new Set([...entry.canSay, ...entry.shouldNotClaim])
   const eligibleFrames = ENTRY_QUIZ_FRAMES.filter((frame) =>
     bodies.every((body) => {
@@ -511,7 +449,7 @@ function withEntry(unit: ApologeticsUnit): ApologeticsUnit {
   const claimIds = sayClaimIds.length > 0 ? sayClaimIds : [unit.coverage[0].claimId]
   const synthesis = {
     justification:
-      'Entry-layer takeaway derived from this unit’s cited study-layer bullets, how-to-say and honest-limits material.',
+      'The short version of this unit, drawn from its cited sources below.',
   }
   const entryCard = {
     id: `${unit.id}-entry-card`,
@@ -528,10 +466,13 @@ function withEntry(unit: ApologeticsUnit): ApologeticsUnit {
     question: derived.question,
     options: derived.options,
     correct: derived.correct,
-    // Neutral feedback: the claim to avoid may be false, not
-    // merely an overclaim, so the explanation must not assert
-    // which. It names the safer ground instead.
-    explanation: `That is the claim to avoid. Safer ground: ${derived.safeGround.replace(/[.!?]*$/, '.')}`,
+    // Feedback names the claim to avoid explicitly: the old
+    // "That is the claim to avoid" read as endorsing a wrong
+    // pick after "Not quite." (re-audit M4). The claim may be
+    // false, not merely an overclaim, so the explanation does
+    // not assert which; it quotes the claim and the safer
+    // ground.
+    explanation: `The claim to avoid is: “${derived.options[derived.correct].replace(/[.!?]*$/, '')}.” Safer ground: ${derived.safeGround.replace(/[.!?]*$/, '.')}`,
     claimIds,
     synthesis,
   }

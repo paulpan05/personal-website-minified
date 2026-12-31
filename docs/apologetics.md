@@ -4,11 +4,8 @@ Apologetics training for Christians being equipped to defend the
 faith — a study curriculum in an owned Christian voice, not a
 seeker-facing site and not a neutral referee. The positive case
 comes first; objections are then answered at full strength.
-Lessons are AI-drafted under stated criteria (vetted sources
-only, no claim stronger than its evidence), marked "AI-drafted
-under stated criteria, not yet owner-reviewed" on the home page
-and every unit page — no faked owner sign-off — and the owner
-can overrule any of it. Home and practice framing point beyond
+Lessons aim for vetted sources only and no claim stronger
+than its evidence. Home and practice framing point beyond
 technique to Christ himself and the response he calls for, and
 guard against technique-without-dependence: prayer and
 dependence on God, gentleness and respect, and honesty about
@@ -160,9 +157,7 @@ fairness is how the case is argued, not a standpoint above it.
 Conclusions land as plain prose ("Where this lands"). There are
 no claim-status labels, badges, legends, or AI weight-stamped
 verdicts: confidence is stated in sentences a reader can weigh,
-never as a stamp. Lessons are AI-drafted under the criteria
-above; the owner can overrule any of it, and the home page says
-so. Traditions are named as attribution where they differ;
+never as a stamp. Traditions are named as attribution where they differ;
 sexuality, women, exclusivity, politics and prosperity are
 handled comparatively and even-handedly under the same rule.
 
