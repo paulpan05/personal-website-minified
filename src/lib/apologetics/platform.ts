@@ -233,6 +233,162 @@ export function repeatedLabelErrors(
   return errors
 }
 
+/* --------------------- Entry-quiz cue gate ---------------------- */
+
+/**
+ * Derived entry-quiz cue errors (final-audit fix). The derived
+ * entry quiz once gave its key away three ways: "that that"
+ * duplication only in the correct option (23-31 units), the
+ * correct option uniquely shortest (45 of 70), and feedback
+ * asserting every claim to avoid was an overclaim. This gate
+ * scans every unit's derived entry quiz and fails on any of:
+ * a duplicated adjacent word in any option, non-uniform
+ * terminal punctuation, semicolon/question/exclamation marks
+ * the derivation should have normalised away, the correct
+ * option uniquely shortest or longest, or stem/feedback
+ * language that misdescribes the claim to avoid as an
+ * overclaim. Enforced by tests/apologetics.spec.ts over all
+ * units, including known-bad mutations of each class.
+ */
+export function entryQuizCueErrors(
+  units: readonly ApologeticsUnit[],
+): string[] {
+  const errors: string[] = []
+  for (const unit of units) {
+    const quiz = unit.quiz.find((q) => q.id === `${unit.id}-entry-quiz`)
+    if (!quiz) {
+      errors.push(`${unit.id}: derived entry quiz missing`)
+      continue
+    }
+    if (quiz.options.length !== 3) {
+      errors.push(`${unit.id}: entry quiz has ${quiz.options.length} options`)
+      continue
+    }
+    for (const option of quiz.options) {
+      const dup = option.match(/\b([A-Za-z]{2,})[-\s]+\1\b/i)
+      if (dup) {
+        errors.push(
+          `${unit.id}: entry quiz option has duplicated word "${dup[0]}"`,
+        )
+      }
+      if (/[;?!]/.test(option)) {
+        errors.push(
+          `${unit.id}: entry quiz option has unnormalised punctuation: ${option}`,
+        )
+      }
+    }
+    const terminals = new Set(
+      quiz.options.map((option) => option.trim().slice(-1)),
+    )
+    if (terminals.size !== 1 || !terminals.has('.')) {
+      errors.push(
+        `${unit.id}: entry quiz options do not share uniform terminal punctuation`,
+      )
+    }
+    const lengths = quiz.options.map((option) => option.length)
+    const correctLength = lengths[quiz.correct]
+    const otherLengths = lengths.filter((_, i) => i !== quiz.correct)
+    if (otherLengths.every((length) => correctLength < length)) {
+      errors.push(`${unit.id}: entry quiz correct option is uniquely shortest`)
+    }
+    if (otherLengths.every((length) => correctLength > length)) {
+      errors.push(`${unit.id}: entry quiz correct option is uniquely longest`)
+    }
+    if (/overstat|overclaim/i.test(quiz.question)) {
+      errors.push(`${unit.id}: entry quiz stem misdescribes the claim to avoid`)
+    }
+    if (!quiz.explanation.startsWith('That is the claim to avoid.')) {
+      errors.push(
+        `${unit.id}: entry quiz feedback is not the neutral claim-to-avoid wording`,
+      )
+    }
+    if (/overclaims what the evidence shows/i.test(quiz.explanation)) {
+      errors.push(`${unit.id}: entry quiz feedback asserts an overclaim`)
+    }
+  }
+  return errors
+}
+
+/* -------------------- Rubric guidance gate ---------------------- */
+
+/**
+ * Practice-rubric pairing errors (final-audit fix). All 140
+ * rubrics once paired prompt-specific criteria with the same
+ * eight fixed guidance lines, whatever the criterion said:
+ * the gentleness gate sat on substantive criteria, and the
+ * guidance asked users to sort claims into categories in a
+ * scored view. Guidance is now derived from the criterion
+ * text (build.ts) and gentleness is its own gate criterion.
+ * This gate fails on: guidance that does not quote its own
+ * criterion (the pairing proof), claim-category sorting
+ * language in guidance or answer-section placeholders, a
+ * missing/duplicated gate, or a gate whose criterion is not
+ * about gentleness. Enforced by tests/apologetics.spec.ts,
+ * including known-bad mutations.
+ */
+const CLAIM_CATEGORY_LANGUAGE =
+  /\b(?:biblical claim|historical datum|consensus claim|inference\/prior)\b/i
+
+export function rubricGuidanceErrors(
+  units: readonly ApologeticsUnit[],
+): string[] {
+  const errors: string[] = []
+  for (const unit of units) {
+    for (const prompt of unit.prompts) {
+      for (const section of prompt.answerSections ?? []) {
+        if (CLAIM_CATEGORY_LANGUAGE.test(section.placeholder ?? '')) {
+          errors.push(
+            `${prompt.id}: answer placeholder asks for claim-category sorting`,
+          )
+        }
+      }
+    }
+    for (const rubric of unit.rubrics) {
+      const gates = rubric.criteria.filter((c) => c.gate)
+      if (gates.length !== 1) {
+        errors.push(
+          `${rubric.promptId}: rubric has ${gates.length} gate criteria`,
+        )
+      }
+      for (const criterion of rubric.criteria) {
+        const quoted = criterion.criterion.trim().replace(/[.!?]+$/, '')
+        if (!criterion.guidance.includes(`“${quoted}.”`)) {
+          errors.push(
+            `${criterion.id}: guidance does not quote its own criterion`,
+          )
+        }
+        // Test the guidance's own wording, not the quoted
+        // criterion: a criterion may mention e.g. "every
+        // biblical claim" as ordinary prose, which is not
+        // category sorting.
+        const guidanceOwnWording = criterion.guidance.replace(
+          `“${quoted}.”`,
+          '',
+        )
+        if (CLAIM_CATEGORY_LANGUAGE.test(guidanceOwnWording)) {
+          errors.push(
+            `${criterion.id}: guidance asks for claim-category sorting`,
+          )
+        }
+        if (criterion.gate) {
+          if (!/gentle/i.test(criterion.criterion)) {
+            errors.push(
+              `${criterion.id}: gate criterion is not about gentleness`,
+            )
+          }
+          if (!/gentleness/i.test(criterion.guidance)) {
+            errors.push(`${criterion.id}: gate guidance omits gentleness`)
+          }
+          if (criterion.section !== 'tone') {
+            errors.push(`${criterion.id}: gate is not in the tone section`)
+          }
+        }
+      }
+    }
+  }
+  return errors
+}
+
 /* --------------------------- Review queue --------------------------- */
 
 /** Every unit's cards as one cross-unit pool, curriculum order. */

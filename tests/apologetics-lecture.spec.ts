@@ -114,8 +114,9 @@ test("lecture generator: disclosure, positive case first, spoken connections/bib
 		"utf8",
 	);
 	expect(src).toContain(
-		"This lecture was AI-drafted under stated criteria and owner-approved on December 31, 2026.",
+		"This lecture was AI-drafted under stated criteria.",
 	);
+	expect(src).not.toContain("owner-reviewed");
 	expect(src).not.toContain("Here is the short version first");
 	const order = src.slice(src.indexOf("LECTURE_SECTION_ORDER"));
 	expect(order.indexOf("'biblical-case'")).toBeLessThan(

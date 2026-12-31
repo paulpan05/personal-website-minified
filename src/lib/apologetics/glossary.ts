@@ -481,7 +481,8 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "illusion",
-    definition: "In Freud's use, a belief held because we wish it were true, not because evidence supports it.",
+    units: ["logical-vs-evidential-evil", "buddhism-four-truths", "religion-human-invention"],
+    definition: "Something that seems real but is not: suffering or the self treated as unreal, or in Freud's use a belief held because we wish it were true.",
   },
   {
     term: "image of God",
@@ -1322,6 +1323,22 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   {
     term: "tahrif",
     definition: "Muslim charge that earlier Scripture was distorted in wording, meaning, or both.",
+  },
+  {
+    term: "a god (John 1:1)",
+    definition: "Jehovah's Witness translation of John 1:1, teaching Jesus is a created lesser god.",
+  },
+  {
+    term: "arsenokoitai",
+    definition: "Greek word in 1 Corinthians 6:9 joining male and bed; its scope is argued over.",
+  },
+  {
+    term: "i'jaz",
+    definition: "Muslim teaching that the Qur'an is inimitable, unmatched in eloquence and guidance.",
+  },
+  {
+    term: "malakoi",
+    definition: "Greek word in 1 Corinthians 6:9 meaning soft ones; its scope is argued over.",
   },
 ]
 
