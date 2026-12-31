@@ -454,9 +454,11 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
 
 /**
  * Plain-English front door of a unit (human-first rebuild,
- * Dec 28 2026): why it matters, the objection in ordinary
- * speech, a repeatable short answer, can-say / should-not-claim,
- * a 60-second spoken version, and where it lands in plain prose.
+ * Dec 28 2026): why it matters, the positive case as a
+ * repeatable short answer, then the objection in ordinary
+ * speech, can-say / should-not-claim, a 60-second spoken
+ * version, and where it lands in plain prose. Positive case
+ * first, matching the home page's stated order.
  * Glossary terms used here are defined at the foot of the entry
  * so no reader needs the audit vocabulary to start.
  */
@@ -473,10 +475,10 @@ function UnitEntryLayer({ unit }: { unit: ApologeticsUnit }) {
       </p>
       <h2>Why it matters</h2>
       <p>{entry.whyItMatters}</p>
-      <h2>What your friend might say</h2>
-      <blockquote className="apologetics-friend">{entry.friendSays}</blockquote>
       <h2>The short answer</h2>
       <p>{entry.shortAnswer}</p>
+      <h2>What your friend might say</h2>
+      <blockquote className="apologetics-friend">{entry.friendSays}</blockquote>
       <h2>What you can say</h2>
       <ul>
         {entry.canSay.map((item) => (

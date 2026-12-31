@@ -124,6 +124,15 @@ test("lecture generator: disclosure, positive case first, spoken connections/bib
 	expect(order.indexOf("'evidence'")).toBeLessThan(
 		order.indexOf("'objection'"),
 	);
+	// Entry opening is positive case first: short-answer slides
+	// before the friend slide (chapter order follows slide
+	// order). The order is fingerprint-covered via
+	// LECTURE_GENERATOR_ORDER_TOKEN, so stale renders fail the
+	// fingerprint gate above until regenerated.
+	expect(src.indexOf("id: `entry-answer-")).toBeGreaterThanOrEqual(0);
+	expect(src.indexOf("id: `entry-answer-")).toBeLessThan(
+		src.indexOf("id: 'entry-friend'"),
+	);
 	expect(src).toContain("One connection starts with this claim:");
 	expect(src).toContain("spokenBibliography");
 	expect(src).not.toContain("asSentence(`${clean(c.from)} to");
