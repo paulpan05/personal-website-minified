@@ -304,7 +304,7 @@ function asSentence(text) {
  * from the disclosure the unit page shows.
  */
 const LECTURE_DISCLOSURE =
-  'This lecture was AI-drafted under stated criteria and is not yet owner-reviewed.'
+  'This lecture was AI-drafted under stated criteria and owner-approved on December 31, 2026.'
 
 /**
  * Lecture section order: the positive case (what the Bible says,
