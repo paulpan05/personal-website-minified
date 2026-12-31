@@ -111,7 +111,7 @@ only needed to save/sync progress:
   states no vetted productivity evidence was found. Owner practice
   not included in v1. Rubric-only practice; Reference tab:
   evidence-label key, cost-per-solved-task calculator, dated
-  fast-staling register (quarterly review proposed). Content in
+  fast-staling register (quarterly review; first review due March 2027). Content in
   `src/lib/study/agentic-engineering/`. Lecture tiers are
   metadata-derived (see "Lecture hosting"); units without an
   uploaded lecture render the explicit empty state.
