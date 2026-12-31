@@ -540,7 +540,7 @@ function WritingNav({
             revealed only the Series link the wordmark already
             provides). Hidden on desktop, where the index lists
             every piece; shown as 44px rows in the open menu. */}
-        {WRITING_PIECES.filter((piece) => piece.status === 'draft').map(
+        {WRITING_PIECES.filter((piece) => piece.status === 'published').map(
           (piece) => {
             const href =
               homeHref === '/' ? `/${piece.slug}` : `${homeHref}/${piece.slug}`

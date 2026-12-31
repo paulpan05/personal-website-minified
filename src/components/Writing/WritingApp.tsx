@@ -1,9 +1,8 @@
 import Link from "next/link";
 import {
 	AGENT_DISCLOSURE,
-	DRAFT_BANNER,
-	ECONOMICS_NOTE,
 	SERIES_DEK,
+	SERIES_PUBLISHED_LABEL,
 	SERIES_TITLE,
 	WRITING_PIECES,
 	WRITING_TERMS,
@@ -11,7 +10,7 @@ import {
 	writingCrossRefSlugs,
 	writingNeighbors,
 	writingSectionId,
-	type WritingBullet,
+	type WritingParagraph,
 	type WritingPiece,
 } from "@/lib/writing/series";
 import {
@@ -20,31 +19,37 @@ import {
 	writingHomeHref,
 } from "@/lib/study/hosts";
 
-// Writing surfaces: series index + draft anchor/deep-dive articles.
-// Draft-marked outline packets only (owner rewrite pending) — see
-// src/lib/writing/series.ts for the writing-boundary rules. Links
+// Writing surfaces: series index + published anchor/deep-dive
+// articles (Dec 30, 2026; AI-drafted at the owner's direction,
+// disclosure on every page — see src/lib/writing/series.ts). Links
 // are host-derived: `/` + `/<slug>` on writing hosts,
 // `/writing` + `/writing/<slug>` on dev/preview hosts.
 
 /**
- * One evidence bullet. Structured cross-reference segments render
+ * One prose paragraph. Structured cross-reference segments render
  * as links to the target piece: link text is the segment label or
  * that piece's title, and the href is host-derived (writing hosts
  * `/<slug>`, previews `/writing/<slug>`), so both domain pairings
  * stay self-consistent. An unresolvable slug renders as plain
  * text rather than a dead link (tests assert every slug resolves
- * to a draft piece).
+ * to a published piece).
  */
-function Bullet({ host, bullet }: { host: string; bullet: WritingBullet }) {
-	if (typeof bullet === "string") return <>{bullet}</>;
+function Paragraph({
+	host,
+	paragraph,
+}: {
+	host: string;
+	paragraph: WritingParagraph;
+}) {
+	if (typeof paragraph === "string") return <p>{paragraph}</p>;
 	return (
-		<>
-			{bullet.map((segment, index) => {
+		<p>
+			{paragraph.map((segment, index) => {
 				if (typeof segment === "string") {
 					return <span key={index}>{segment}</span>;
 				}
 				const target = findWritingPiece(segment.pieceSlug);
-				if (!target || target.status !== "draft") {
+				if (!target || target.status !== "published") {
 					return (
 						<span key={index}>{segment.label ?? target?.title ?? segment.pieceSlug}</span>
 					);
@@ -59,14 +64,15 @@ function Bullet({ host, bullet }: { host: string; bullet: WritingBullet }) {
 					</Link>
 				);
 			})}
-		</>
+		</p>
 	);
 }
 
-function DraftBanner() {
+/** The one identical disclosure, on the index and every piece. */
+function Disclosure() {
 	return (
-		<p className="writing-banner" role="note">
-			{DRAFT_BANNER}
+		<p className="writing-disclosure" role="note">
+			{AGENT_DISCLOSURE}
 		</p>
 	);
 }
@@ -112,7 +118,9 @@ export function WritingIndex({ host }: { host: string }) {
 	const deepDives = WRITING_PIECES.filter(
 		(piece) => piece.kind === "deep-dive",
 	);
-	const drafts = WRITING_PIECES.filter((piece) => piece.status === "draft");
+	const published = WRITING_PIECES.filter(
+		(piece) => piece.status === "published",
+	);
 	return (
 		<>
 			<SkipLink />
@@ -122,18 +130,18 @@ export function WritingIndex({ host }: { host: string }) {
 					<h1>{SERIES_TITLE}</h1>
 					<p>{SERIES_DEK}</p>
 					<p className="writing-meta">
-						{drafts.length} draft outlines ({anchor.length} anchor +{" "}
-						{deepDives.filter((p) => p.status === "draft").length}{" "}
-						deep-dives) · none finished yet
+						{published.length} pieces ({anchor.length} anchor +{" "}
+						{deepDives.filter((p) => p.status === "published").length}{" "}
+						deep-dives) · published {SERIES_PUBLISHED_LABEL}
 					</p>
 				</header>
-				<DraftBanner />
+				<Disclosure />
 				<section aria-labelledby="writing-anchor-heading">
 					<h2 id="writing-anchor-heading">Start here</h2>
 					<ul className="writing-piece-list">
 						{anchor.map((piece) => (
 							<li key={piece.slug} className="writing-piece">
-								<p className="writing-meta">Anchor · Draft outline</p>
+								<p className="writing-meta">Anchor</p>
 								<h3>
 									<Link href={writingArticleHref(host, piece.slug)}>
 										{piece.title}
@@ -149,9 +157,9 @@ export function WritingIndex({ host }: { host: string }) {
 					<ul className="writing-piece-list">
 						{deepDives.map((piece) => (
 							<li key={piece.slug} className="writing-piece">
-								<p className="writing-meta">Deep-dive · Draft outline</p>
+								<p className="writing-meta">Deep-dive</p>
 								<h3>
-									{piece.status === "draft" ? (
+									{piece.status === "published" ? (
 										<Link href={writingArticleHref(host, piece.slug)}>
 											{piece.title}
 										</Link>
@@ -168,8 +176,7 @@ export function WritingIndex({ host }: { host: string }) {
 					<h2 id="writing-terms-heading">Terms used in this series</h2>
 					<WritingTerms host={host} />
 				</section>
-				<p className="writing-note">{ECONOMICS_NOTE}</p>
-				<p className="writing-note">{AGENT_DISCLOSURE}</p>
+				<Disclosure />
 			</main>
 		</>
 	);
@@ -185,9 +192,9 @@ export function WritingArticle({
 	const homeHref = writingHomeHref(host);
 	const { previous, next } = writingNeighbors(piece);
 	const anchor = WRITING_PIECES.find(
-		(p) => p.kind === "anchor" && p.status === "draft",
+		(p) => p.kind === "anchor" && p.status === "published",
 	);
-	// Related pieces: named cross-references from the data (bullet
+	// Related pieces: named cross-references from the data (prose
 	// cross-refs + relatedSlugs), deduped, excluding prev/next and
 	// the anchor (both get their own nav entries below).
 	const relatedSlugs = [
@@ -201,7 +208,7 @@ export function WritingArticle({
 	);
 	const related = relatedSlugs
 		.map((slug) => findWritingPiece(slug))
-		.filter((p): p is WritingPiece => p?.status === "draft");
+		.filter((p): p is WritingPiece => p?.status === "published");
 	return (
 		<>
 			<SkipLink />
@@ -211,42 +218,49 @@ export function WritingArticle({
 				</p>
 				<header className="writing-header">
 					<p className="writing-eyebrow">
-						{piece.kind === "anchor" ? "Anchor piece" : "Deep-dive"} · Draft
-						outline
+						{piece.kind === "anchor" ? "Anchor piece" : "Deep-dive"} ·
+						{SERIES_PUBLISHED_LABEL}
 					</p>
 					<h1>{piece.title}</h1>
 					<p>{piece.oneLiner}</p>
 				</header>
-				<DraftBanner />
+				<Disclosure />
 				<nav className="writing-toc" aria-label="On this page">
 					<p className="writing-meta">On this page</p>
 					<ul>
-						{piece.sections.map((section) => (
-							<li key={section.heading}>
-								<a href={`#${writingSectionId(section.heading)}`}>
-									{section.heading}
-								</a>
-							</li>
-						))}
-					</ul>
-				</nav>
-				{piece.sections.map((section) => (
-					<section key={section.heading} className="writing-section">
-						<h2 id={writingSectionId(section.heading)}>{section.heading}</h2>
-						<ul>
-							{section.bullets.map((bullet, index) => (
-								<li key={index}>
-									<Bullet host={host} bullet={bullet} />
+						{piece.sections
+							.filter((section) => section.heading)
+							.map((section) => (
+								<li key={section.heading}>
+									<a
+										href={`#${writingSectionId(section.heading ?? "")}`}
+									>
+										{section.heading}
+									</a>
 								</li>
 							))}
-						</ul>
+					</ul>
+				</nav>
+				{piece.sections.map((section, sectionIndex) => (
+					<section
+						key={section.heading ?? `opening-${sectionIndex}`}
+						className="writing-section"
+					>
+						{section.heading ? (
+							<h2 id={writingSectionId(section.heading)}>
+								{section.heading}
+							</h2>
+						) : null}
+						{section.paragraphs.map((paragraph, index) => (
+							<Paragraph key={index} host={host} paragraph={paragraph} />
+						))}
 					</section>
 				))}
 				<details className="writing-terms-details">
 					<summary>Terms used in this series</summary>
 					<WritingTerms host={host} />
 				</details>
-				<p className="writing-note">{AGENT_DISCLOSURE}</p>
+				<Disclosure />
 				<nav className="writing-piece-nav" aria-label="More in this series">
 					{piece.kind !== "anchor" && anchor ? (
 						<p>
@@ -300,7 +314,9 @@ export function WritingArticle({
 
 /** Writing 404 body: suggestions instead of the framework default. */
 export function WritingNotFound({ host }: { host: string }) {
-	const drafts = WRITING_PIECES.filter((piece) => piece.status === "draft");
+	const published = WRITING_PIECES.filter(
+		(piece) => piece.status === "published",
+	);
 	return (
 		<>
 			<SkipLink />
@@ -316,11 +332,10 @@ export function WritingNotFound({ host }: { host: string }) {
 				<section aria-labelledby="writing-404-heading">
 					<h2 id="writing-404-heading">Pieces in this series</h2>
 					<ul className="writing-piece-list">
-						{drafts.map((piece) => (
+						{published.map((piece) => (
 							<li key={piece.slug} className="writing-piece">
 								<p className="writing-meta">
-									{piece.kind === "anchor" ? "Anchor" : "Deep-dive"} · Draft
-									outline
+									{piece.kind === "anchor" ? "Anchor" : "Deep-dive"}
 								</p>
 								<h3>
 									<Link href={writingArticleHref(host, piece.slug)}>
@@ -364,7 +379,7 @@ export function WritingPrivacy({ host }: { host: string }) {
 				<section className="writing-section">
 					<h2 id="writing-privacy-overview">Overview</h2>
 					<p>
-						Writing is a public series of draft outlines. There is no
+						Writing is a public series of essays. There is no
 						account, no sign-in, and nothing to submit: reading a page
 						stores nothing about you in any account or database, and the
 						site sets no cookies of its own and keeps no browser-local

@@ -1,7 +1,7 @@
 @use 'tokens' as *;
 
-// Writing (writing.* hosts): draft-marked series index + article
-// outline pages. Same design system as study/cooking/etch — flat
+// Writing (writing.* hosts): published series index + article
+// prose pages. Same design system as study/cooking/etch — flat
 // bordered cards, pill-free prose column, palette/type only via
 // tokens. The page itself is the centered column (44rem content +
 // gutters), container-centered like .etch-page so no child margin
@@ -50,14 +50,14 @@
   margin-block: 0;
 }
 
-.writing-banner {
-  background-color: $amber-bg;
-  color: $amber;
-  border: 1px solid $amber;
+.writing-disclosure {
+  background-color: $surface;
+  color: $dim;
+  border: 1px solid $border;
   border-radius: $radius-sm;
   padding: 0.75rem 1rem;
-  font-family: $font-meta;
   font-size: 0.875rem;
+  margin-top: $section-gap;
 }
 
 .writing-piece-list {
@@ -84,16 +84,11 @@
 }
 
 .writing-section {
-  ul {
-    margin: 0;
-    padding-left: 1.25rem;
-    display: grid;
-    gap: 0.5rem;
-  }
-
-  li {
+  p {
     max-width: 65ch;
     overflow-wrap: anywhere;
+    margin: 0.75rem 0;
+    line-height: 1.65;
   }
 }
 
@@ -147,7 +142,7 @@
     padding-block: 0.375rem;
   }
 
-  // Cross-references sit inline in bullet text: expand the hit
+  // Cross-references sit inline in prose: expand the hit
   // area with padding cancelled by negative margin so line
   // layout does not move.
   .writing-cross-ref {
