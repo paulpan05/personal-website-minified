@@ -159,7 +159,7 @@ export const SECTION_REGISTRY = [
     navGroup: 'Engineering',
     unitCodePrefix: 'AP',
     blurb:
-      'Per-platform fluency across real agent systems — coding, research, knowledge work, data, browser and computer use, personal agents, operations and workflow, and frameworks/SDKs: configuration and context, permissions and approvals, tools and connectors, delegation, automation, dated economics, failure modes and migration. Based on official vendor documentation, which is specification for each vendor\'s own system only, never superiority evidence; renames and status are dated in a Reference appendix refreshed quarterly, and the Muse unit is self-referential and disclosed. Normal and Accelerated plans, flashcards, quiz, and practice you judge yourself against a scoring rubric.',
+      'Per-platform fluency across real agent systems — coding, research, knowledge work, data, browser and computer use, personal agents, operations and workflow, and frameworks/SDKs: configuration and context, permissions and approvals, tools and connectors, delegation, automation, dated economics, failure modes and migration. Based on official vendor documentation, which is specification for each vendor\'s own system only, never superiority evidence; renames and status are dated in a Reference appendix refreshed quarterly, and the Muse unit is self-referential and disclosed. Normal and Accelerated plans, flashcards, quiz, lecture videos in Short and Deep-dive tiers, and practice you judge yourself against a scoring rubric.',
   },
   {
     id: 'distributed-deep',
