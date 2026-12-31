@@ -53,6 +53,13 @@ export default function AgenticEngineeringSection() {
             December 2026; fast-staling names and versions live in the
             Reference tab with as-of dates.
           </p>
+          <p>
+            Authorship disclosure: this section was AI-drafted from the
+            cited sources under the evidence rules above and approved by
+            the site owner on December 31, 2026. Approval is the
+            owner&apos;s stated decision; it is not a claim that every
+            line was human-written.
+          </p>
         </>
       }
       todayPracticeNote="Write the artifact or scenario answer, self-judge it against its rubric (check the arithmetic where the rubric carries numbers), then compare with the model answer."
@@ -65,7 +72,7 @@ export default function AgenticEngineeringSection() {
       }}
       practiceTab={{ id: 'practice', label: 'Practice', render: (ctx) => <Practice ctx={ctx} /> }}
       extraTabs={[{ id: 'reference', label: 'Reference', render: () => <Reference /> }]}
-      footerNote="Rubrics and model answers are original synthesis traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Evidence labels state design strength; vendor-authored evidence is labelled, never neutral proof."
+      footerNote="AI-drafted from the cited sources and owner-approved December 31, 2026. Rubrics and model answers are original synthesis traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Evidence labels state design strength; vendor-authored evidence is labelled, never neutral proof."
     />
   )
 }
