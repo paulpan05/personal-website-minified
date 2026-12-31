@@ -18,9 +18,9 @@ export const BSB_META = {
   retrieved: "2026-12-31",
   sourceSha256: "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
   attribution: "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.",
-  citedRefs: 1675,
-  uniqueLocators: 469,
-  uniqueVerses: 1583,
+  citedRefs: 1689,
+  uniqueLocators: 474,
+  uniqueVerses: 1597,
   omittedVerses: 2,
 } as const
 
@@ -143,6 +143,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Exodus 21:21": "However, if the servant gets up after a day or two, the owner shall not be punished, since the servant is his property.",
  "Exodus 34:6": "Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness,",
  "Exodus 34:7": "maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the fathers on their children and grandchildren to the third and fourth generations.”",
+ "Leviticus 18:22": "You must not lie with a man as with a woman; that is an abomination.",
  "Leviticus 25:39": "If a countryman among you becomes destitute and sells himself to you, then you must not force him into slave labor.",
  "Leviticus 25:40": "Let him stay with you as a hired worker or temporary resident; he is to work for you until the Year of Jubilee.",
  "Leviticus 25:41": "Then he and his children are to be released, and he may return to his clan and to the property of his fathers.",
@@ -246,6 +247,13 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Job 38:5": "Who fixed its measurements? Surely you know! Or who stretched a measuring line across it?",
  "Job 38:6": "On what were its foundations set, or who laid its cornerstone,",
  "Job 38:7": "while the morning stars sang together and all the sons of God shouted for joy?",
+ "Job 40:2": "“Will the faultfinder contend with the Almighty? Let him who argues with God give an answer.”",
+ "Job 40:3": "Then Job answered the LORD:",
+ "Job 40:4": "“Behold, I am insignificant. How can I reply to You? I place my hand over my mouth.",
+ "Job 40:5": "I have spoken once, but I have no answer—twice, but I have nothing to add.”",
+ "Job 40:6": "Then the LORD answered Job out of the whirlwind and said:",
+ "Job 40:7": "“Now brace yourself like a man; I will question you, and you shall inform Me.",
+ "Job 40:8": "Would you really annul My justice? Would you condemn Me to justify yourself?",
  "Job 42:1": "Then Job replied to the LORD:",
  "Job 42:2": "“I know that You can do all things and that no plan of Yours can be thwarted.",
  "Job 42:3": "You asked, ‘Who is this who conceals My counsel without knowledge?’ Surely I spoke of things I did not understand, things too wonderful for me to know.",
@@ -676,6 +684,10 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 12:16": "So they brought it, and He asked them, “Whose image is this? And whose inscription?” “Caesar’s,” they answered.",
  "Mark 12:17": "Then Jesus told them, “Give to Caesar what is Caesar’s, and to God what is God’s.” And they marveled at Him.",
  "Mark 13:32": "No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father.",
+ "Mark 14:22": "While they were eating, Jesus took bread, spoke a blessing and broke it, and gave it to the disciples, saying, “Take it; this is My body.”",
+ "Mark 14:23": "Then He took the cup, gave thanks, and gave it to them, and they all drank from it.",
+ "Mark 14:24": "He said to them, “This is My blood of the covenant, which is poured out for many.",
+ "Mark 14:25": "Truly I tell you, I will no longer drink of the fruit of the vine until that day when I drink it anew in the kingdom of God.”",
  "Mark 14:61": "But Jesus remained silent and made no reply. Again the high priest questioned Him, “Are You the Christ, the Son of the Blessed One?”",
  "Mark 14:62": "“I am,” said Jesus, “and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven.”",
  "Mark 15:1": "Early in the morning, the chief priests, elders, scribes, and the whole Sanhedrin devised a plan. They bound Jesus, led Him away, and handed Him over to Pilate.",
@@ -955,6 +967,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "John 10:34": "Jesus replied, “Is it not written in your Law: ‘I have said you are gods’?",
  "John 10:35": "If he called them gods to whom the word of God came—and the Scripture cannot be broken—",
  "John 10:36": "then what about the One whom the Father sanctified and sent into the world? How then can you accuse Me of blasphemy for stating that I am the Son of God?",
+ "John 10:37": "If I am not doing the works of My Father, then do not believe Me.",
+ "John 10:38": "But if I am doing them, even though you do not believe Me, believe the works themselves, so that you may know and understand that the Father is in Me, and I am in the Father.”",
  "John 11:25": "Jesus said to her, “I am the resurrection and the life. Whoever believes in Me will live, even though he dies.",
  "John 11:26": "And everyone who lives and believes in Me will never die. Do you believe this?”",
  "John 11:32": "When Mary came to Jesus and saw Him, she fell at His feet and said, “Lord, if You had been here, my brother would not have died.”",
@@ -3007,6 +3021,15 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Job 38:6",
   "Job 38:7"
  ],
+ "Job 40:2-8": [
+  "Job 40:2",
+  "Job 40:3",
+  "Job 40:4",
+  "Job 40:5",
+  "Job 40:6",
+  "Job 40:7",
+  "Job 40:8"
+ ],
  "Job 42:1-6": [
   "Job 42:1",
   "Job 42:2",
@@ -3014,6 +3037,17 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Job 42:4",
   "Job 42:5",
   "Job 42:6"
+ ],
+ "Job 42:1-9": [
+  "Job 42:1",
+  "Job 42:2",
+  "Job 42:3",
+  "Job 42:4",
+  "Job 42:5",
+  "Job 42:6",
+  "Job 42:7",
+  "Job 42:8",
+  "Job 42:9"
  ],
  "Job 42:10-17": [
   "Job 42:10",
@@ -3052,20 +3086,36 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "John 10:17",
   "John 10:18"
  ],
- "John 10:27-33": [
+ "John 10:27-38": [
   "John 10:27",
   "John 10:28",
   "John 10:29",
   "John 10:30",
   "John 10:31",
   "John 10:32",
-  "John 10:33"
+  "John 10:33",
+  "John 10:34",
+  "John 10:35",
+  "John 10:36",
+  "John 10:37",
+  "John 10:38"
  ],
  "John 10:30-33": [
   "John 10:30",
   "John 10:31",
   "John 10:32",
   "John 10:33"
+ ],
+ "John 10:30-38": [
+  "John 10:30",
+  "John 10:31",
+  "John 10:32",
+  "John 10:33",
+  "John 10:34",
+  "John 10:35",
+  "John 10:36",
+  "John 10:37",
+  "John 10:38"
  ],
  "John 10:34-36": [
   "John 10:34",
@@ -3457,6 +3507,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Judges 4:4",
   "Judges 4:5"
  ],
+ "Leviticus 18:22": [
+  "Leviticus 18:22"
+ ],
  "Leviticus 25:39-46": [
   "Leviticus 25:39",
   "Leviticus 25:40",
@@ -3748,6 +3801,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  ],
  "Mark 13:32": [
   "Mark 13:32"
+ ],
+ "Mark 14:22-25": [
+  "Mark 14:22",
+  "Mark 14:23",
+  "Mark 14:24",
+  "Mark 14:25"
  ],
  "Mark 14:61-62": [
   "Mark 14:61",

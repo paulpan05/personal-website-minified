@@ -65,7 +65,7 @@ export const ANSWER_SECTIONS = [
     id: 'answer',
     label: 'Accurate answer',
     placeholder:
-      'Give the core answer with its earliest sources, distinguishing biblical claim, historical datum, and inference…',
+      'Give the core answer in plain words, naming its earliest sources…',
   },
   {
     id: 'limits',
@@ -82,12 +82,38 @@ export const ANSWER_SECTIONS = [
 ]
 
 /**
+ * Guidance derived from the criterion text itself. The
+ * prompt-specific criteria do not reliably match their slot
+ * names (a "tone" slot may carry a substantive criterion, a
+ * "noOverclaim" slot the gentleness one), so fixed per-slot
+ * guidance paired criteria with the wrong instructions in
+ * all 140 rubrics — including claim-category sorting
+ * language in a scored view (final-audit fix). Deriving the
+ * guidance from the criterion makes the pairing correct by
+ * construction: it quotes the criterion and states the
+ * self-judging test for it. `rubricGuidanceErrors` in
+ * platform.ts gates the pairing and the absence of
+ * claim-category language.
+ */
+function guidanceFor(criterion: string): string {
+  const quoted = criterion.trim().replace(/[.!?]+$/, '')
+  return `Judge this criterion exactly as written: “${quoted}.” Mark it only if a reader could point to where your written answer does this.`
+}
+
+const GENTLENESS_GATE_CRITERION =
+  'Stays gentle and respectful toward the person, even when they push back'
+
+/**
  * Standard rubric shape for conversation practice. Criteria text is
  * prompt-specific; points are fixed by the shape so tone is never
- * crowded out by facts. The tone criterion is a mechanical gate
+ * crowded out by facts. Gentleness is a mechanical gate
  * (RubricCriterion.gate, Dec 25 2026): unchecked, the attempt is
- * FAILED regardless of points — a tone-zero answer can total ~85
- * and still fail, by design (1 Peter 3:15).
+ * FAILED regardless of points — a tone-zero answer can total ~90
+ * and still fail, by design (1 Peter 3:15). The gate is its own
+ * canonical criterion, not a flag on the prompt's "tone" slot:
+ * that slot's text is often substantive, which attached the
+ * gentleness gate to criteria about something else entirely.
+ * Every prompt-specific criterion is kept, with derived guidance.
  */
 export function makeRubric(
   promptId: string,
@@ -104,18 +130,42 @@ export function makeRubric(
   },
   modelAnswer: Record<string, string>,
 ): PromptRubric {
+  const criterion = (
+    slot: string,
+    section: string,
+    text: string,
+    points: number,
+  ) => ({
+    id: `${promptId}-${slot}`,
+    section,
+    criterion: text,
+    points,
+    guidance: guidanceFor(text),
+  })
   return {
     promptId,
     totalPoints: 100,
     criteria: [
-      { id: `${promptId}-steelman`, section: 'steelman', criterion: criteria.steelman, points: 15, guidance: 'The objection is stated in a form its proponent would recognize; no straw man, no mocking label.' },
-      { id: `${promptId}-concession`, section: 'steelman', criterion: criteria.concession, points: 10, guidance: 'What is true in the objection is conceded explicitly before any reply.' },
-      { id: `${promptId}-answer`, section: 'answer', criterion: criteria.answer, points: 20, guidance: 'Core claims match the unit’s cited evidence; where scholars disagree, the disagreement stays visible.' },
-      { id: `${promptId}-sources`, section: 'answer', criterion: criteria.sources, points: 15, guidance: 'Biblical claim, historical datum, inference/prior, and consensus claim are distinguished, with chapter-level sources named.' },
-      { id: `${promptId}-limits`, section: 'limits', criterion: criteria.limits, points: 15, guidance: 'Honest limits and scholarly disagreement are stated without prompting.' },
-      { id: `${promptId}-no-overclaim`, section: 'limits', criterion: criteria.noOverclaim, points: 10, guidance: 'No overstated statistic, consensus claim, or proof language; “I don’t know” is used where the unit requires it.' },
-      { id: `${promptId}-tone`, section: 'tone', criterion: criteria.tone, points: 10, gate: true, guidance: 'GATE: gentleness and respect (1 Peter 3:15) under pushback; the person is heard, not handled. If this criterion is unmet, the prompt is failed regardless of the points total.' },
-      { id: `${promptId}-next-step`, section: 'tone', criterion: criteria.nextStep, points: 5, guidance: 'Ends with a fitting question or next step, respecting a no; apologetics serves evangelism rather than replacing it.' },
+      criterion('steelman', 'steelman', criteria.steelman, 15),
+      criterion('concession', 'steelman', criteria.concession, 10),
+      criterion('answer', 'answer', criteria.answer, 20),
+      criterion('sources', 'answer', criteria.sources, 10),
+      criterion('limits', 'limits', criteria.limits, 15),
+      criterion('no-overclaim', 'limits', criteria.noOverclaim, 10),
+      {
+        id: `${promptId}-gentleness-gate`,
+        section: 'tone',
+        criterion: GENTLENESS_GATE_CRITERION,
+        points: 10,
+        gate: true,
+        guidance:
+          'GATE: gentleness and respect (1 Peter 3:15) under pushback; ' +
+          'the person is heard, not handled. If this criterion is ' +
+          'unmet, the prompt is failed regardless of the points ' +
+          `total. ${guidanceFor(GENTLENESS_GATE_CRITERION)}`,
+      },
+      criterion('tone', 'tone', criteria.tone, 5),
+      criterion('next-step', 'tone', criteria.nextStep, 5),
     ],
     modelAnswer,
     sources: sourceLinks(sourceIds),

@@ -13,10 +13,12 @@ import {
 	apologeticsCardPool,
 	argumentMapEdges,
 	argumentSectionAnchor,
+	entryQuizCueErrors,
 	filterObjections,
 	objectionIndex,
 	objectionSettings,
 	repeatedLabelErrors,
+	rubricGuidanceErrors,
 } from "../src/lib/apologetics/platform";
 import {
 	entryReadabilityErrors,
@@ -1308,6 +1310,186 @@ test("derived entry quiz: key position and stem vary, no verbatim distractors", 
 	expect(stems.size).toBeGreaterThan(1);
 });
 
+test("derived entry quiz cues: no duplication/punctuation/length giveaway in any unit, gate fails on known-bad", () => {
+	// Final-audit regression: "that that" only in the correct
+	// option (23-31 units), correct uniquely shortest (45/70),
+	// and universal "That overclaims what the evidence shows"
+	// feedback. The gate scans every derived entry quiz.
+	expect(entryQuizCueErrors(APOLOGETICS_UNITS)).toEqual([]);
+	let uniquelyShortest = 0;
+	let uniquelyLongest = 0;
+	for (const unit of APOLOGETICS_UNITS) {
+		const quiz = unit.quiz[0];
+		const lengths = quiz.options.map((option) => option.length);
+		const others = lengths.filter((_, i) => i !== quiz.correct);
+		if (others.every((length) => lengths[quiz.correct] < length)) {
+			uniquelyShortest++;
+		}
+		if (others.every((length) => lengths[quiz.correct] > length)) {
+			uniquelyLongest++;
+		}
+		for (const option of quiz.options) {
+			expect(option, unit.id).not.toMatch(/\b([A-Za-z]{2,})[-\s]+\1\b/i);
+			expect(option.endsWith("."), unit.id).toBe(true);
+		}
+		expect(quiz.explanation, unit.id).toMatch(
+			/^That is the claim to avoid\. Safer ground: /,
+		);
+		expect(quiz.explanation, unit.id).not.toContain(
+			"overclaims what the evidence shows",
+		);
+	}
+	expect(uniquelyShortest).toBe(0);
+	expect(uniquelyLongest).toBe(0);
+
+	// Known-bad mutations, one per cue class, prove the gate
+	// can fail: duplicated word in the key, uniquely shortest
+	// key, mixed terminal punctuation, overclaim stem, and
+	// the old universal feedback.
+	const entryQuiz = UNIT.quiz[0];
+	const mutatedQuiz = (patch: Partial<typeof entryQuiz>) => [
+		{ ...UNIT, quiz: [{ ...entryQuiz, ...patch }, ...UNIT.quiz.slice(1)] },
+	];
+	const withCorrectOption = (option: string) =>
+		entryQuiz.options.map((candidate, i) =>
+			i === entryQuiz.correct ? option : candidate,
+		);
+	expect(
+		entryQuizCueErrors(
+			mutatedQuiz({
+				options: withCorrectOption(
+					"Saying that that a clever argument guarantees conversion.",
+				),
+			}),
+		).join(" "),
+	).toContain("duplicated word");
+	expect(
+		entryQuizCueErrors(
+			mutatedQuiz({ options: withCorrectOption("That it is so.") }),
+		).join(" "),
+	).toContain("uniquely shortest");
+	expect(
+		entryQuizCueErrors(
+			mutatedQuiz({
+				options: entryQuiz.options.map((option, i) =>
+					i === 0 ? option.replace(/\.$/, "") : option,
+				),
+			}),
+		).join(" "),
+	).toContain("uniform terminal punctuation");
+	expect(
+		entryQuizCueErrors(
+			mutatedQuiz({
+				question: "One of these overstates the case. Which one?",
+			}),
+		).join(" "),
+	).toContain("stem misdescribes");
+	expect(
+		entryQuizCueErrors(
+			mutatedQuiz({
+				explanation:
+					"That overclaims what the evidence shows. Safer ground: x.",
+			}),
+		).join(" "),
+	).toContain("feedback");
+});
+
+test("practice rubrics: guidance matches criterion, gentleness gate is its own criterion, no claim-category sorting", () => {
+	// Final-audit regression: all 140 rubrics paired criteria
+	// with the same eight fixed guidance lines (gentleness
+	// gate on substantive criteria; guidance asking users to
+	// sort claims into categories incl. "consensus claim").
+	expect(rubricGuidanceErrors(APOLOGETICS_UNITS)).toEqual([]);
+	const rubrics = APOLOGETICS_UNITS.flatMap((unit) => unit.rubrics);
+	expect(rubrics.length).toBe(
+		APOLOGETICS_UNITS.flatMap((unit) => unit.prompts).length,
+	);
+	for (const rubric of rubrics) {
+		const gates = rubric.criteria.filter((c) => c.gate);
+		expect(gates.length, rubric.promptId).toBe(1);
+		expect(gates[0].criterion, rubric.promptId).toMatch(/gentle/i);
+		expect(gates[0].section, rubric.promptId).toBe("tone");
+		for (const criterion of rubric.criteria) {
+			const quoted = criterion.criterion.trim().replace(/[.!?]+$/, "");
+			expect(criterion.guidance, criterion.id).toContain(`“${quoted}.”`);
+			const ownWording = criterion.guidance.replace(`“${quoted}.”`, "");
+			expect(ownWording, criterion.id).not.toMatch(
+				/biblical claim|historical datum|consensus claim|inference\/prior/i,
+			);
+		}
+	}
+	for (const unit of APOLOGETICS_UNITS) {
+		for (const prompt of unit.prompts) {
+			for (const section of prompt.answerSections ?? []) {
+				expect(section.placeholder ?? "", prompt.id).not.toMatch(
+					/biblical claim|historical datum|consensus claim|inference\/prior/i,
+				);
+			}
+		}
+	}
+
+	// Known-bad mutations prove the gate can fail: guidance
+	// swapped between criteria, claim-category sorting
+	// guidance, gate moved onto a substantive criterion, and
+	// a claim-category answer placeholder.
+	const rubric = UNIT.rubrics[0];
+	const mutatedRubric = (criteria: typeof rubric.criteria) => [
+		{
+			...UNIT,
+			rubrics: [{ ...rubric, criteria }, ...UNIT.rubrics.slice(1)],
+		},
+	];
+	const swapped = rubric.criteria.map((criterion, i) =>
+		i === 0
+			? { ...criterion, guidance: rubric.criteria[1].guidance }
+			: criterion,
+	);
+	expect(rubricGuidanceErrors(mutatedRubric(swapped)).join(" ")).toContain(
+		"does not quote its own criterion",
+	);
+	const sorting = rubric.criteria.map((criterion, i) =>
+		i === 0
+			? {
+					...criterion,
+					guidance:
+						"Biblical claim, historical datum, inference/prior, and consensus claim are distinguished.",
+				}
+			: criterion,
+	);
+	expect(rubricGuidanceErrors(mutatedRubric(sorting)).join(" ")).toContain(
+		"claim-category sorting",
+	);
+	const gateMoved = rubric.criteria.map((criterion) => ({
+		...criterion,
+		gate: criterion.id.endsWith("-answer") ? true : undefined,
+	}));
+	expect(rubricGuidanceErrors(mutatedRubric(gateMoved)).join(" ")).toContain(
+		"gate criterion is not about gentleness",
+	);
+	const placeholderUnit = [
+		{
+			...UNIT,
+			prompts: UNIT.prompts.map((prompt, i) =>
+				i === 0
+					? {
+							...prompt,
+							answerSections: (prompt.answerSections ?? []).map(
+								(section) => ({
+									...section,
+									placeholder:
+										"Distinguishing biblical claim, historical datum, and inference…",
+								}),
+							),
+						}
+					: prompt,
+			),
+		},
+	];
+	expect(rubricGuidanceErrors(placeholderUnit).join(" ")).toContain(
+		"claim-category sorting",
+	);
+});
+
 test("readability gate: entries pass, known-bad mutations fail, start-here resolves", () => {
 	// Rollout complete: every unit carries an entry and passes.
 	const withEntry = APOLOGETICS_UNITS.filter((u) => u.entry);
@@ -1437,11 +1619,13 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	// verdict headline greets a cold reader.
 	const hero = page.locator(".apologetics-header");
 	await expect(hero.getByText(/verdict/i)).toHaveCount(0);
-	// Disclosure: AI-drafted, owner-approved Dec 31, 2026 —
-	// on home and on every unit page.
+	// Disclosure: AI-drafted under stated criteria, on home and
+	// on every unit page, with no review-status claim (owner
+	// approved all needs-review disclosures Dec 31, 2026).
 	await expect(
-		page.getByText(/AI-drafted under stated criteria; owner-approved/),
+		page.getByText(/Disclosure: AI-drafted under stated criteria/),
 	).toBeVisible();
+	await expect(page.getByText(/owner-reviewed|owner review/)).toHaveCount(0);
 	await expect(page.getByText(/point to\s+Christ himself/)).toBeVisible();
 	await expect(
 		page.getByText(/Technique without dependence/),
@@ -1459,7 +1643,7 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	await page.goto(UNIT_PATH);
 	await expect(
 		page.getByText(
-			/AI-drafted under stated criteria; owner-approved owner-reviewed/,
+			/AI-drafted under stated criteria/,
 		),
 	).toBeVisible();
 	expect(await clippingFailures(page)).toEqual([]);
