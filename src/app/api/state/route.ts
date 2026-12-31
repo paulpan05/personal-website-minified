@@ -1,6 +1,7 @@
 import { handleStateGet, handleStatePost } from '@/lib/study/state-handler'
 import {
   isApologeticsServingHost,
+  isEarthAstronomyServingHost,
   isEtchServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
@@ -9,15 +10,17 @@ export const dynamic = 'force-dynamic'
 
 /**
  * Progress state serves study hosts (study sections), etch hosts
- * (big-ideas key only), and apologetics hosts (apologetics key
- * only), scoped in the handler; main/cooking hosts 404.
+ * (big-ideas key only), apologetics hosts (apologetics key only),
+ * and earth-astronomy hosts (earth-astronomy key only), scoped in
+ * the handler; main/cooking hosts 404.
  * Localhost/previews serve all, per existing convention.
  */
 function hostBlock(request: Request): Response | null {
   const host = request.headers.get('host') ?? new URL(request.url).hostname
   return isStudyServingHost(host) ||
     isEtchServingHost(host) ||
-    isApologeticsServingHost(host)
+    isApologeticsServingHost(host) ||
+    isEarthAstronomyServingHost(host)
     ? null
     : Response.json({ error: 'not found' }, { status: 404 })
 }

@@ -3,7 +3,12 @@ import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref, isWritingHost } from '@/lib/study/hosts'
+import {
+  apologeticsHomeHref,
+  earthAstronomyHomeHref,
+  etchHomeHref,
+  isWritingHost,
+} from '@/lib/study/hosts'
 import { WritingPrivacy } from '@/components/Writing/WritingApp'
 import { writingPrivacyMetadata } from '@/lib/writing/metadata'
 import { NAV_ENTRIES } from '@/lib/study/sections'
@@ -128,7 +133,9 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : '/'
+            : surface === 'earth-astronomy'
+              ? earthAstronomyHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -137,7 +144,9 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : 'Study'
+              : surface === 'earth-astronomy'
+                ? 'Earth & Astronomy'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -189,6 +198,15 @@ export default async function Page() {
               and sync unit progress, flashcard state, quiz attempts,
               and practice answers and rubric attempts.
             </p>
+          ) : surface === 'earth-astronomy' ? (
+            <p>
+              Earth &amp; Astronomy is a study site for Earth-system
+              science and astronomy. You can browse units without an
+              account, and progress saves in this browser signed out.
+              An account (shared with Study Hub) is only needed to
+              save and sync unit progress, flashcard state, quiz
+              attempts, practice checks, and lecture position.
+            </p>
           ) : (
             <>
             <p>
@@ -199,11 +217,12 @@ export default async function Page() {
               needed to save and sync progress across devices.
             </p>
             <p>
-              The same account also works on three sibling sites run by
+              The same account also works on four sibling sites run by
               the same owner: Cooking (recipes), Etch (visual
-              microlearning lessons), and Apologetics (apologetics
-              training). This policy covers all four; sections below say
-              which site they apply to.
+              microlearning lessons), Apologetics (apologetics
+              training), and Earth &amp; Astronomy (Earth-system
+              science and astronomy). This policy covers all five;
+              sections below say which site they apply to.
             </p>
             </>
           )}

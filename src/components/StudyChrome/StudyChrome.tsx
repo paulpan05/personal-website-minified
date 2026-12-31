@@ -44,6 +44,7 @@ function isEtchRoute(pathname: string): boolean {
     'recipes',
     'writing',
     'apologetics',
+    'earth-astronomy',
     'destinations',
     'knowledge',
     'source-packs',
@@ -63,6 +64,16 @@ function isWritingRoute(pathname: string): boolean {
 /** Routes that only exist on apologetics-serving hosts. */
 function isApologeticsRoute(pathname: string): boolean {
   return pathname === '/apologetics' || pathname.startsWith('/apologetics/')
+}
+
+/** Earth/Astronomy preview routes on dev/preview hosts. On its own
+ * hosts the hub is `/` and sections/units are root-relative, decided
+ * by the earthAstronomyHost prop instead of the path. */
+function isEarthAstronomyRoute(pathname: string): boolean {
+  return (
+    pathname === '/earth-astronomy' ||
+    pathname.startsWith('/earth-astronomy/')
+  )
 }
 
 /** Routes that only exist on travel hosts (+ localhost dev). */
@@ -754,6 +765,92 @@ function ApologeticsFooter({
  */
 
 
+function EarthAstronomyNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  return (
+    <nav
+      className="site-nav study-nav earth-astronomy-nav"
+      aria-label="Earth and Astronomy"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Earth &amp; Astronomy
+      </Link>
+      <span
+        id="earth-astronomy-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link href={`${homeHref}#earth`} className="collapsible">
+          Earth
+        </Link>
+        <Link href={`${homeHref}#astronomy`} className="collapsible">
+          Astronomy
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="earth-astronomy-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function EarthAstronomyFooter({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  return (
+    <footer className="site-footer study-footer earth-astronomy-footer">
+      <Link
+        href={homeHref}
+        className="site-wordmark"
+        aria-label="Earth and Astronomy home"
+      >
+        Earth &amp; Astronomy
+      </Link>
+      <nav className="site-links" aria-label="Earth and Astronomy footer">
+        <Link href={homeHref}>Hub</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
 function TravelNav({ parentSite }: { parentSite: ParentSite }) {
   const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
@@ -841,6 +938,8 @@ export default function SiteChrome({
   writingHomeHref,
   apologeticsHost,
   apologeticsHomeHref,
+  earthAstronomyHost,
+  earthAstronomyHomeHref,
   travelHost,
   parentSite,
   mainSite,
@@ -857,6 +956,9 @@ export default function SiteChrome({
   apologeticsHost: boolean
   /** Apologetics home: `/` on its hosts, `/apologetics` on previews. */
   apologeticsHomeHref: string
+  earthAstronomyHost: boolean
+  /** Earth/Astronomy home: `/` on its hosts, `/earth-astronomy` on previews. */
+  earthAstronomyHomeHref: string
   /** Travel portal host: private chrome, no main-site listing. */
   travelHost: boolean
   parentSite: ParentSite
@@ -869,12 +971,22 @@ export default function SiteChrome({
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
   const apologetics =
     !cooking && !writing && (apologeticsHost || isApologeticsRoute(pathname))
+  const earthAstronomy =
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    (earthAstronomyHost || isEarthAstronomyRoute(pathname))
   const etch =
-    !cooking && !writing && !apologetics && (etchHost || isEtchRoute(pathname))
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    !earthAstronomy &&
+    (etchHost || isEtchRoute(pathname))
   const study =
     !cooking &&
     !writing &&
     !apologetics &&
+    !earthAstronomy &&
     !etch &&
     (studyHost || isStudyRoute(pathname))
   return (
@@ -887,6 +999,11 @@ export default function SiteChrome({
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
       ) : apologetics ? (
         <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
+      ) : earthAstronomy ? (
+        <EarthAstronomyNav
+          parentSite={parentSite}
+          homeHref={earthAstronomyHomeHref}
+        />
       ) : etch ? (
         <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -907,6 +1024,11 @@ export default function SiteChrome({
           homeHref={apologeticsHomeHref}
           mainSite={mainSite}
         />
+      ) : earthAstronomy ? (
+        <EarthAstronomyFooter
+          parentSite={parentSite}
+          homeHref={earthAstronomyHomeHref}
+        />
       ) : etch ? (
         <EtchFooter parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -918,6 +1040,7 @@ export default function SiteChrome({
           etchHref={mainSite.etchHref}
           writingHref={mainSite.writingHref}
           apologeticsHref={mainSite.apologeticsHref}
+          earthAstronomyHref={mainSite.earthAstronomyHref}
         />
       )}
     </>

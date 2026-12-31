@@ -19,6 +19,7 @@ import { listRecipeSummaries } from '@/lib/cooking/recipes-server'
 import {
   isApologeticsHost,
   isCookingHost,
+  isEarthAstronomyHost,
   isEtchHost,
   isStudyHost,
   isTravelHost,
@@ -63,6 +64,22 @@ export async function generateMetadata(): Promise<Metadata> {
       description:
         'Apologetics training for Christians: argument-shaped units, flashcards, quiz, and practice judged on accuracy and gentleness.',
       robots: { index: false, follow: false },
+    }
+  }
+  if (isEarthAstronomyHost(host)) {
+    return {
+      title: 'Earth & Astronomy',
+      description:
+        'College-depth Earth-system science and astronomy/astrophysics: cited units with diagrams, practice, flashcards, quiz, and lectures.',
+      robots: { index: false, follow: false },
+      alternates: { canonical: '/' },
+      openGraph: {
+        title: 'Earth & Astronomy',
+        description:
+          'College-depth Earth-system science and astronomy/astrophysics.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Earth & Astronomy' },
     }
   }
   if (isEtchHost(host)) {
@@ -118,6 +135,17 @@ export default async function Home() {
     const { ApologeticsHome } =
       await import('@/components/Apologetics/ApologeticsApp')
     return <ApologeticsHome homeHref="/" />
+  }
+  if (isEarthAstronomyHost(host)) {
+    const { EarthAstronomyHub } =
+      await import('@/components/EarthAstronomy/EarthAstronomyApp')
+    const { parentSiteForHost } = await import('@/lib/study/hosts')
+    return (
+      <EarthAstronomyHub
+        basePath=""
+        sitesHubHref={parentSiteForHost(host).href}
+      />
+    )
   }
   if (isEtchHost(host)) {
     const { EtchHome } = await import('@/components/Etch/EtchApp')

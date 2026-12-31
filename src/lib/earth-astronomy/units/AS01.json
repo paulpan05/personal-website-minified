@@ -1,0 +1,780 @@
+{
+ "id": "AS01",
+ "slug": "sky-coordinates-time-seasons",
+ "title": "The sky: coordinates, time, seasons",
+ "half": "astronomy",
+ "sectionId": "astronomy-a",
+ "sectionTitle": "Foundations and observational astronomy",
+ "prereqs": [],
+ "accelerated": true,
+ "hours": 3.0,
+ "question": "How do we turn a direction in the sky into coordinates, a clock reading, and a season?",
+ "summary": "Celestial coordinates are projections of Earth's rotation axis and orbit onto the sky. Hour angle, sidereal time, and declination predict where an object appears; axial tilt, not changing distance, drives the seasons.",
+ "entry": {
+  "invitation": "Every star you see has an address, and that address changes as Earth turns. Learning to read it is the first skill of observational astronomy.",
+  "whyItMatters": "Coordinates and timekeeping underlie telescope pointing, survey footprints, eclipse prediction, and every catalogue position. Confusing solar with sidereal time, or tilt with distance, corrupts all of them by degrees or minutes that matter.",
+  "shortAnswer": "Imagine Earth at the centre of a great sphere. Extending the rotation axis gives the celestial poles; extending the equator gives the celestial equator. A star's declination is its angle north or south of that equator, from −90° to +90°. Its right ascension is measured eastward along the equator from the March equinox direction, usually in hours, where 24 hours make a full circle. Those two numbers fix a direction independent of where you stand. What you actually see depends on your latitude and on local sidereal time, which tracks which right ascension is crossing your meridian. Altitude and azimuth then follow from spherical trigonometry. Seasons come from a different geometry: Earth's axis is tilted about 23.5° to its orbit, so each hemisphere takes turns leaning toward the Sun, changing both the Sun's noon height and the length of day. Together these ideas explain why the same star rises earlier each night and why observing plans always state date, time, and place.",
+  "canSay": [
+   "Right ascension and declination fix a direction on the celestial sphere.",
+   "Sidereal time tells which right ascension is on the meridian now.",
+   "Axial tilt of about 23.5 degrees, not distance, causes seasons.",
+   "Altitude depends on latitude, declination, and hour angle together."
+  ],
+  "shouldNotClaim": [
+   "Seasons happen because Earth is closer to the Sun in summer.",
+   "Right ascension is measured from the observer's local meridian.",
+   "A star's declination changes noticeably during a single night."
+  ],
+  "whereThisLands": "With coordinates, sidereal time, and tilt geometry you can predict rise, transit, and set for any object and explain the annual solar path."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Declination and right ascension form an equatorial coordinate system tied to Earth's axis and the equinox direction."
+  },
+  {
+   "id": "C02",
+   "claim": "Hour angle equals local sidereal time minus right ascension, and is zero at meridian transit."
+  },
+  {
+   "id": "C03",
+   "claim": "A sidereal day is about 3 minutes 56 seconds shorter than a mean solar day because Earth orbits the Sun."
+  },
+  {
+   "id": "C04",
+   "claim": "Altitude at upper culmination is 90 degrees minus the absolute difference between latitude and declination."
+  },
+  {
+   "id": "C05",
+   "claim": "Objects with declination beyond 90 degrees minus latitude, same sign, are circumpolar and never set."
+  },
+  {
+   "id": "C06",
+   "claim": "The Sun's declination varies between about plus and minus 23.44 degrees over the year due to axial tilt."
+  },
+  {
+   "id": "C07",
+   "claim": "Seasons are driven by tilt changing solar altitude and day length, while Earth-Sun distance varies only about 3.3 percent."
+  },
+  {
+   "id": "C08",
+   "claim": "Precession moves the equinox about 50.3 arcseconds per year, so coordinates need an epoch such as J2000."
+  },
+  {
+   "id": "C09",
+   "claim": "Atmospheric refraction lifts objects near the horizon by about 34 arcminutes, comparable to the Sun's angular diameter."
+  },
+  {
+   "id": "C10",
+   "claim": "Equation of time, from orbital eccentricity and tilt, shifts apparent solar noon by up to about 16 minutes."
+  },
+  {
+   "id": "C11",
+   "claim": "Rise and set hour angles follow cos H equals minus tan latitude times tan declination, when a solution exists."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: projecting Earth onto the sky",
+   "bullets": [
+    {
+     "text": "The celestial sphere is a direction map, not a physical shell. Declination measures angle from the celestial equator, the projection of Earth's equator, while right ascension runs eastward from the vernal equinox. Because both are tied to Earth's axis, a star keeps nearly fixed coordinates over years, apart from slow precession and its own proper motion.",
+     "claimIds": [
+      "C01",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "celestial sphere: coordinates, time and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Local appearance needs a second, horizon-based system: altitude above the horizon and azimuth around it. The link is hour angle, defined as local sidereal time minus right ascension. Hour angle grows at fifteen degrees per sidereal hour as Earth rotates, is negative before transit, zero on the meridian, and positive afterward.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "celestial sphere, hour angle and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Sidereal time is Earth's rotation measured against distant stars; solar time is measured against the Sun. Earth advances about one degree per day along its orbit, so it must rotate roughly one extra degree, taking about three minutes fifty-six seconds, to bring the Sun back to the meridian after one sidereal rotation.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "Earth, Moon and sky: coordinates and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Axial tilt of about twenty-three point four four degrees to the orbital plane makes the Sun's declination swing between plus and minus that angle at the solstices. The ecliptic, the Sun's annual path, is therefore inclined to the celestial equator, crossing it at the equinoxes where declination is zero and day and night are nearly equal.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "celestial sphere: coordinates, time and seasons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence and geometry in practice",
+   "bullets": [
+    {
+     "text": "At upper culmination an object's altitude is ninety degrees minus the absolute difference between observer latitude and declination. From latitude forty degrees north, a star at declination plus ten degrees culminates at sixty degrees altitude, high enough for good observing, while declination minus forty degrees culminates at only ten degrees, through thick, turbulent air.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "celestial sphere: coordinates, time and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Circumpolar behaviour follows the same geometry. From latitude forty degrees north, stars with declination above plus fifty degrees never set, circling the north celestial pole, which itself sits forty degrees above the northern horizon. Stars below declination minus fifty degrees never rise at all from that latitude, which is why southern constellations are invisible there.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "celestial sphere, hour angle and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Rise and set times come from setting altitude to zero in the spherical-trigonometry relation, giving cosine of hour angle equals minus tangent of latitude times tangent of declination. When the right side exceeds one in magnitude there is no solution: the object is circumpolar or never rises, exactly matching the declination limits above.",
+     "claimIds": [
+      "C11",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "celestial sphere, hour angle and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Refraction bends light downward in denser lower air, lifting apparent positions. At the horizon the lift is about thirty-four arcminutes, slightly more than the Sun's angular radius, so the solar disc is geometrically below the horizon at apparent sunset. The correction falls to about one arcminute at forty-five degrees altitude and matters for precision pointing.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "celestial sphere: coordinates, time and seasons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reading: seasons and clocks",
+   "bullets": [
+    {
+     "text": "Seasonal forcing is quantifiable. At latitude forty degrees, noon solar altitude ranges from about twenty-six point six degrees at December solstice to seventy-three point four degrees at June solstice. Sunlight per unit horizontal area scales with the sine of altitude, a factor near two between solstices, before day-length changes amplify the contrast further.",
+     "claimIds": [
+      "C07",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "celestial sphere: coordinates, time and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Distance is a minor player by comparison. Earth-Sun distance varies from about one hundred forty-seven million kilometres at perihelion in early January to one hundred fifty-two million at aphelion, a flux change near seven percent. Northern winter occurs near perihelion, which alone refutes the idea that closeness causes summer in the north.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "celestial sphere, hour angle and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Day length follows the rise-set formula applied to the Sun. At latitude forty degrees and solar declination plus twenty-three point four four degrees, the half-day hour angle is about one hundred eleven degrees, giving roughly fourteen point eight hours of daylight. At the December solstice the same calculation gives about nine point two hours.",
+     "claimIds": [
+      "C11",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "Earth, Moon and sky: coordinates and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Apparent solar time differs from mean clock time by the equation of time, up to about sixteen minutes, because Earth's orbit is elliptical and the ecliptic is tilted to the equator. Sundials read apparent time; clocks keep the uniform mean. The analemma, the Sun's figure-eight at fixed clock time, plots exactly this combined declination and equation-of-time variation.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "celestial sphere: coordinates, time and seasons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits, epochs, and error bars",
+   "bullets": [
+    {
+     "text": "Coordinates are epoch-dependent. Precession swings Earth's axis in a cone with a period near twenty-five thousand eight hundred years, moving the equinox about fifty point three arcseconds per year. A J2000 position used uncorrected in 2026 is off by roughly twenty-two arcminutes in longitude terms, far larger than modern telescope pointing tolerances of arcseconds.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "celestial sphere: coordinates, time and seasons"
+      },
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "celestial sphere, hour angle and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Nutation, a smaller nodding of the axis with an eighteen point six year period and amplitude near nine arcseconds, plus polar motion of metres at Earth's surface, matter for milliarcsecond astrometry but not for naked-eye work. The lesson is scale awareness: each correction has a size, and you include those above your error budget.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "celestial sphere, hour angle and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Proper motion moves nearby stars measurably: Barnard's star shifts about ten point three arcseconds per year, the largest known. Over a century that is nearly a third of a degree. Catalogues therefore store position at epoch plus proper motion, and propagation to the observing date is part of using any position correctly.",
+     "claimIds": [
+      "C01",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "Earth, Moon and sky: coordinates and seasons"
+      }
+     ]
+    },
+    {
+     "text": "Time systems carry their own traps. UTC inserts leap seconds to track Earth's irregular rotation, while terrestrial time runs uniformly for ephemerides, differing by over a minute in recent decades. Stating which time scale a prediction uses is not pedantry; eclipse and occultation timings shift by that full offset if the scale is confused.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iau-codata",
+       "locator": "IAU coordinate systems, epochs and time scales"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Equatorial and horizon coordinates",
+   "kind": "orbit",
+   "spec": "Celestial sphere schematic: equator, ecliptic tilted 23.44 deg, poles, observer horizon at latitude 40 deg; mark declination, right ascension from equinox, hour angle to meridian; angles in degrees.",
+   "alt": "Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer."
+  },
+  {
+   "id": "d2",
+   "title": "Noon solar altitude and day length versus date",
+   "kind": "plot",
+   "spec": "x: day of year 0-365; left y: noon altitude deg at latitude 40 from 90-|40-dec|, dec=23.44 sin curve; right y: day length hours from cosH=-tan40 tan(dec); mark solstices and equinoxes with values.",
+   "alt": "Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes."
+  }
+ ],
+ "practice": {
+  "title": "Day length at the solstices",
+  "prompt": "An observer is at latitude 40.0 degrees north. Using cos H = -tan(latitude) tan(declination) with solar declination +23.44 degrees at June solstice, compute the day length in hours (ignore refraction and solar radius).",
+  "checker": {
+   "type": "numeric",
+   "expected": 14.85,
+   "tolerance": 0.1,
+   "unit": "hours"
+  },
+  "rubric": [
+   "Converts latitude and declination consistently in the cosine formula",
+   "Solves for half-day hour angle H in degrees or hours",
+   "Doubles H (dividing by 15 deg per hour if needed) for full day length",
+   "States result in hours with sensible precision"
+  ],
+  "solution": "tan40 x tan23.44 = 0.8391 x 0.4336 = 0.3638, so cos H = -0.3638, H = 111.3 degrees = 7.42 h. Day length = 2 x 7.42 = about 14.85 h."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What fixes right ascension zero?",
+   "back": "The vernal (March) equinox direction, where the Sun crosses the celestial equator moving north.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "celestial sphere: coordinates, time and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Hour angle definition?",
+   "back": "Local sidereal time minus right ascension; zero at meridian transit, growing 15 degrees per sidereal hour.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "celestial sphere, hour angle and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Why is a sidereal day shorter?",
+   "back": "Earth orbits about 1 degree per day, so it rotates that extra degree, about 3 min 56 s, to face the Sun again.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "Earth, Moon and sky: coordinates and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Culmination altitude formula?",
+   "back": "90 degrees minus |latitude - declination|, for upper culmination.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "celestial sphere, hour angle and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Circumpolar condition, latitude 40 N?",
+   "back": "Declination above +50 degrees never sets; below -50 degrees never rises.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "celestial sphere: coordinates, time and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What causes the seasons?",
+   "back": "Axial tilt near 23.44 degrees changing solar altitude and day length; distance varies only about 3.3 percent.",
+   "claimIds": [
+    "C06",
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "celestial sphere: coordinates, time and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Precession rate and consequence?",
+   "back": "About 50.3 arcseconds per year; coordinates need an epoch such as J2000 and propagation to date.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "celestial sphere, hour angle and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Refraction at the horizon?",
+   "back": "About 34 arcminutes of lift, slightly more than the Sun's angular diameter (about 32 arcminutes).",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "Earth, Moon and sky: coordinates and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Equation of time maximum?",
+   "back": "About 16 minutes, from orbital eccentricity plus ecliptic tilt; sundials differ from clocks by this.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "celestial sphere: coordinates, time and seasons"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Rise/set hour-angle formula?",
+   "back": "cos H = -tan(latitude) tan(declination); no solution means circumpolar or never-rising.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "celestial sphere, hour angle and seasons"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A star transits when its hour angle is:",
+   "options": [
+    "Zero, on the meridian",
+    "90° east of north",
+    "Equal to local solar noon",
+    "Half its right ascension"
+   ],
+   "answerIndex": 0,
+   "explanation": "Transit is meridian crossing, hour angle zero by definition.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "celestial sphere, hour angle and seasons"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "The sidereal day is shorter than the solar day by about:",
+   "options": [
+    "24 minutes each day",
+    "1 hour each week",
+    "About 4 minutes daily",
+    "30 seconds each day"
+   ],
+   "answerIndex": 2,
+   "explanation": "About 3 minutes 56 seconds, from Earth's roughly one-degree daily orbital motion.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "Earth, Moon and sky: coordinates and seasons"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "From latitude 40 N, which declination is circumpolar?",
+   "options": [
+    "Declination exactly 0°",
+    "Declination +60°",
+    "Declination +20°",
+    "Declination −60°"
+   ],
+   "answerIndex": 1,
+   "explanation": "Circumpolar needs declination above 90 minus 40, that is above +50 degrees.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "celestial sphere, hour angle and seasons"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Northern summer occurs mainly because:",
+   "options": [
+    "North pole tilts sunward",
+    "Earth is nearest the Sun then",
+    "Ocean currents reverse each year",
+    "Solar wind output peaks then"
+   ],
+   "answerIndex": 0,
+   "explanation": "Tilt raises noon altitude and lengthens days; perihelion actually falls in northern winter.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "celestial sphere: coordinates, time and seasons"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Noon solar altitude at latitude 40 on June solstice is about:",
+   "options": [
+    "50° high",
+    "27° high",
+    "90° high",
+    "73° high"
+   ],
+   "answerIndex": 3,
+   "explanation": "90 - |40 - 23.44| = 73.44 degrees.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "celestial sphere: coordinates, time and seasons"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Coordinates labelled J2000 need correction mainly for:",
+   "options": [
+    "Stellar parallax each year",
+    "Atmospheric refraction daily",
+    "Precession of the axis",
+    "Earth's orbital eccentricity"
+   ],
+   "answerIndex": 2,
+   "explanation": "Precession moves the equinox about 50 arcseconds per year.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "Earth, Moon and sky: coordinates and seasons"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Apparent sunset happens when the Sun is geometrically:",
+   "options": [
+    "Slightly below the horizon",
+    "At declination 0°",
+    "1° above the horizon",
+    "Exactly on the horizon line"
+   ],
+   "answerIndex": 0,
+   "explanation": "Refraction lifts the disc by about 34 arcminutes at the horizon.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "celestial sphere: coordinates, time and seasons"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "The equation of time arises from:",
+   "options": [
+    "Leap seconds in UTC clocks",
+    "Eccentric orbit plus axial tilt",
+    "Lunar tides slowing rotation",
+    "Magnetic field reversals past"
+   ],
+   "answerIndex": 1,
+   "explanation": "Both effects make apparent solar time run unevenly against mean time.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "celestial sphere, hour angle and seasons"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Primary undergraduate treatment of coordinates and time."
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Clarity cross-check for spherical geometry."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry readability floor."
+  },
+  {
+   "sourceId": "iau-codata",
+   "note": "Epoch and time-scale conventions."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "TT − UTC = 69.184 s since the 2017-01-01 leap second; UTC leap seconds track Earth's irregular rotation",
+   "asOf": "2017-01-01",
+   "sourceId": "iau-codata"
+  },
+  {
+   "fact": "Barnard's star has the largest known proper motion, about 10.3 arcseconds per year, as reported in OpenStax Astronomy 2e",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Rise, transit, and set from coordinates",
+  "code": "import math\ndef rise_set(lat_deg, dec_deg):\n    lat, dec = map(math.radians, (lat_deg, dec_deg))\n    c = -math.tan(lat) * math.tan(dec)\n    if c < -1: return 'circumpolar: never sets'\n    if c > 1: return 'never rises'\n    H = math.degrees(math.acos(c)) / 15.0  # hours from transit\n    alt_max = 90 - abs(lat_deg - dec_deg)\n    return f'half-day {H:.2f} h, day length {2*H:.2f} h, culmination alt {alt_max:.1f} deg'\nfor dec in (23.44, 0.0, -23.44, 60.0):\n    print('dec', dec, rise_set(40.0, dec))",
+  "explanation": "Implements cos H = -tan(lat) tan(dec); the no-solution cases are circumpolar and never-rise objects, and culmination altitude checks observing quality."
+ }
+}

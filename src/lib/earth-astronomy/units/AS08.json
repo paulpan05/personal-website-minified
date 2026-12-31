@@ -1,0 +1,792 @@
+{
+ "id": "AS08",
+ "slug": "imaging-seeing-adaptive-optics-interferometry",
+ "title": "Imaging, seeing, adaptive optics, interferometry",
+ "half": "astronomy",
+ "sectionId": "astronomy-a",
+ "sectionTitle": "Foundations and observational astronomy",
+ "prereqs": [
+  "AS07"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "Why are ground-based images blurred, and how do adaptive optics and interferometers recover sharpness?",
+ "summary": "Atmospheric turbulence limits resolution to seeing scale r0. Adaptive optics corrects wavefronts in real time; interferometers synthesize large apertures from separated telescopes, measuring Fourier components of the sky.",
+ "entry": {
+  "invitation": "Stars twinkle because air bends their light. That same turbulence, not the mirror, usually sets image sharpness from the ground.",
+  "whyItMatters": "Resolution decides whether binaries separate, galaxy cores resolve, and exoplanet hosts can be imaged. Understanding seeing, correction, and interferometry is understanding what images can and cannot show.",
+  "shortAnswer": "Turbulent air cells with slightly different temperatures refract light differently, corrugating the incoming wavefront. A long exposure averages this into a seeing disc, typically 0.5–1 arcsecond in visible light at good sites, far larger than the diffraction limit of a large mirror. The Fried parameter r0, about 10–20 cm in visible light, is the aperture size over which wavefront error is about one radian; bigger mirrors collect more light but not sharper uncorrected images. Adaptive optics measures wavefront distortion with a guide star, natural or laser-created, hundreds to thousands of times per second, and deforms a mirror to cancel it, restoring near-diffraction cores especially in the infrared where r0 is larger. Interferometry takes the opposite route: combine light from separated telescopes so fringe patterns encode Fourier components of the source brightness at spatial frequencies set by baseline over wavelength. Many baselines synthesize an aperture as large as their separation, reaching milliarcsecond resolution, at the cost of sparse coverage and complex image reconstruction.",
+  "canSay": [
+   "Seeing, not diffraction, limits uncorrected ground-based resolution.",
+   "Fried parameter r0 grows with wavelength to the six-fifths power.",
+   "Adaptive optics corrects wavefronts using guide-star measurements.",
+   "Interferometer resolution is wavelength over maximum baseline."
+  ],
+  "shouldNotClaim": [
+   "A larger ground mirror always gives proportionally sharper images.",
+   "Adaptive optics removes clouds and sky background as well.",
+   "Interferometers collect light like a filled mirror of baseline size."
+  ],
+  "whereThisLands": "Sharpness is a wavefront problem: correct it, synthesize around it, or go to space."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Seeing FWHM approx 0.98 lambda / r0; r0 near 10-20 cm at 500 nm at good sites."
+  },
+  {
+   "id": "C02",
+   "claim": "r0 scales as lambda^(6/5), so infrared seeing and AO correction are easier than visible."
+  },
+  {
+   "id": "C03",
+   "claim": "Strehl ratio measures peak intensity relative to perfect diffraction; AO systems target Strehl above 0.3-0.8 in infrared."
+  },
+  {
+   "id": "C04",
+   "claim": "AO loop rates of hundreds to thousands of Hz match atmospheric coherence time near milliseconds to tens of ms."
+  },
+  {
+   "id": "C05",
+   "claim": "Laser guide stars create artificial beacons but cannot measure overall tip-tilt, needing natural star for that."
+  },
+  {
+   "id": "C06",
+   "claim": "Interferometer fringe spacing lambda/B gives resolution; 100 m baseline at 2 microns reaches about 4 mas."
+  },
+  {
+   "id": "C07",
+   "claim": "Visibility amplitude and phase sample Fourier transform of sky brightness at spatial frequency B/lambda."
+  },
+  {
+   "id": "C08",
+   "claim": "Closure phase cancels atmospheric phase errors using three telescopes, enabling imaging."
+  },
+  {
+   "id": "C09",
+   "claim": "Point spread function wings and variability limit contrast for exoplanet imaging to 1e-6 or deeper with coronagraphs."
+  },
+  {
+   "id": "C10",
+   "claim": "Speckle imaging and lucky imaging exploit short exposures freezing turbulence, recovering diffraction information."
+  },
+  {
+   "id": "C11",
+   "claim": "Image reconstruction from sparse uv coverage is ill-posed; priors and regularization affect results and must be stated."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: turbulent wavefronts and Fourier optics",
+   "bullets": [
+    {
+     "text": "Refractive index fluctuations from temperature turbulence impose phase delays across the pupil. The phase structure function grows as (separation over r0) to the five-thirds power in Kolmogorov turbulence. Long-exposure image width is about lambda over r0 regardless of mirror diameter once D exceeds r0, explaining why eight-metre telescopes saw one-arcsecond stars before correction.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      },
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "observational techniques: seeing and imaging"
+      }
+     ]
+    },
+    {
+     "text": "Short exposures freeze speckles: the image breaks into diffraction-sized speckles within the seeing envelope, each speckle size lambda over D. Speckle interferometry recovers high-resolution power spectra from many such frames; lucky imaging keeps the sharpest few percent. Both trade photons for resolution, feasible mainly for bright targets.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      }
+     ]
+    },
+    {
+     "text": "Adaptive optics closes the loop: wavefront sensor, often Shack-Hartmann lenslets, measures local slopes; real-time computer drives deformable mirror actuators to flatten phase. Residual error budget includes fitting error from finite actuators, temporal lag, measurement noise, and anisoplanatism, decorrelation away from guide star direction, limiting corrected field to arcminutes in infrared.",
+     "claimIds": [
+      "C03",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      }
+     ]
+    },
+    {
+     "text": "Interferometry measures complex visibility, the normalized Fourier transform of brightness distribution, at spatial frequency baseline projected over wavelength. Earth rotation sweeps baselines through uv plane, filling coverage over hours. Fringe phase is corrupted by atmosphere per telescope, but closure phase around a triangle cancels telescope-based errors, preserving source asymmetry information.",
+     "claimIds": [
+      "C07",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "thompson-interferometry-3e",
+       "locator": "visibility, closure phase and synthesis imaging"
+      },
+      {
+       "sourceId": "condon-ransom-radio",
+       "locator": "interferometry and aperture synthesis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: corrected cores and milliarcsecond images",
+   "bullets": [
+    {
+     "text": "Infrared adaptive optics on eight-to-ten-metre telescopes routinely delivers cores near zero point zero five arcseconds at two microns, resolving Galactic centre stellar orbits that later weighed the central black hole. Strehl ratios of thirty to eighty percent in K band contrast with percent-level visible performance, matching r0 wavelength scaling quantitatively.",
+     "claimIds": [
+      "C03",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      }
+     ]
+    },
+    {
+     "text": "Optical interferometers resolve stellar surfaces: Betelgeuse disc near forty milliarcseconds, Cepheid pulsation diameter changes, and binary orbits at milliarcsecond scale. Radio interferometers go further; very-long-baseline arrays reach tens of microarcseconds, imaging relativistic jets.",
+     "claimIds": [
+      "C06",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "thompson-interferometry-3e",
+       "locator": "visibility, closure phase and synthesis imaging"
+      }
+     ]
+    },
+    {
+     "text": "Exoplanet direct imaging combines extreme adaptive optics, coronagraphs blocking starlight, and differential techniques to reach contrasts near one part in a million at fractions of an arcsecond. Detections are young, massive, wide planets; the contrast curve versus separation, not a single number, is the honest performance statement for any such instrument.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      },
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "observational techniques: seeing and imaging"
+      }
+     ]
+    },
+    {
+     "text": "Seeing statistics drive site selection: premier sites show median seeing near zero point six arcseconds, r0 near fifteen centimetres, with coherence times of several milliseconds. Dome seeing, mirror temperature mismatch, and local turbulence can dominate if engineering lags, so delivered image quality is a system budget, not a site slogan.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "observational techniques: seeing and imaging"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reading: resolution and error budgets",
+   "bullets": [
+    {
+     "text": "Resolution arithmetic: lambda over B for baseline one hundred metres at two microns is two times ten to the minus eight radians, about four milliarcseconds. A filled eight-metre telescope at same wavelength diffracts at about sixty milliarcseconds. Interferometry gains factor baseline over diameter in resolution while collecting area stays sum of small apertures, hence bright-target bias.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      },
+      {
+       "sourceId": "thompson-interferometry-3e",
+       "locator": "visibility, closure phase and synthesis imaging"
+      }
+     ]
+    },
+    {
+     "text": "Strehl ratio approximates exp(-sigma_phi squared) for rms phase error sigma_phi in radians, Maréchal approximation. Strehl zero point five needs sigma near zero point eight three radians, about lambda over seven point five wavefront rms. Error budgets allocate this among fitting, temporal, noise, and anisoplanatic terms added in quadrature.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      }
+     ]
+    },
+    {
+     "text": "Isoplanatic angle, field over which correction holds, scales as r0 over turbulence height, typically tens of arcseconds in visible, arcminutes in infrared. Multi-conjugate adaptive optics uses several guide stars and deformable mirrors conjugated to layers to widen field, at large complexity cost, for wide-field surveys needing uniform correction.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      }
+     ]
+    },
+    {
+     "text": "Visibility calibration needs unresolved reference stars to measure instrumental and atmospheric transfer function. Quoted visibility errors near one percent and closure phases near a degree set image fidelity. Reconstruction algorithms with different regularization can shift features at low signal-to-noise; publishing uv coverage and residuals lets readers judge which structures data require.",
+     "claimIds": [
+      "C07",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "thompson-interferometry-3e",
+       "locator": "visibility, closure phase and synthesis imaging"
+      },
+      {
+       "sourceId": "condon-ransom-radio",
+       "locator": "interferometry and aperture synthesis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: contrast, coverage, and interpretation",
+   "bullets": [
+    {
+     "text": "Adaptive optics does not fix clouds, sky brightness, or thermal background, and laser guide stars suffer cone effect, sampling a cone rather than cylinder of turbulence, plus no tip-tilt information. Faint natural guide stars limit sky coverage for visible correction; infrared systems with laser beacons cover far more sky, a selection effect in samples.",
+     "claimIds": [
+      "C05",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      }
+     ]
+    },
+    {
+     "text": "Interferometric images are reconstructions, not photographs. Sparse uv coverage creates sidelobes; deconvolution priors can invent or suppress structure. Model fitting in visibility domain, comparing predicted visibilities for discs, binaries, or spots, is often more defensible than pixel images, and uncertainties should come from visibility noise, not image aesthetics.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "thompson-interferometry-3e",
+       "locator": "visibility, closure phase and synthesis imaging"
+      }
+     ]
+    },
+    {
+     "text": "Point spread function stability limits high-contrast imaging: quasi-static speckles from optics mimic planets and evolve slowly. Angular and spectral differential imaging subtract them using rotation or wavelength scaling, but also subtract some planet signal, requiring throughput correction. Contrast claims without injection-recovery tests overstate sensitivity, paralleling survey completeness logic.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "telescopes: seeing, adaptive optics and interferometry"
+      }
+     ]
+    },
+    {
+     "text": "Space telescopes avoid seeing but face aperture limits from launch mass and cost; diffraction at 2 microns for a 6.5-metre aperture is about 77 milliarcseconds (1.22 lambda/D), worse than ground adaptive optics cores, while stability and background are superb. Choice is regime-dependent: resolution, contrast stability, wavelength, and field trade differently per science case.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "observational techniques: seeing and imaging"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Seeing disc versus diffraction core",
+   "kind": "profile",
+   "spec": "Radial PSF profile log intensity vs arcsec 0-2; seeing Gaussian FWHM 0.8 arcsec, AO core FWHM 0.05 arcsec with halo, diffraction Airy pattern; annotate Strehl peak ratio.",
+   "alt": "Adaptive optics concentrates light into a diffraction core inside the seeing halo."
+  },
+  {
+   "id": "d2",
+   "title": "uv coverage of an interferometer",
+   "kind": "map",
+   "spec": "uv plane axes in millions of wavelengths; points tracing elliptical arcs from Earth rotation for 6 baselines; conjugate points mirrored; mark max baseline resolution lambda/B.",
+   "alt": "Each baseline samples one Fourier component; rotation fills the uv plane."
+  }
+ ],
+ "practice": {
+  "title": "Interferometer resolution",
+  "prompt": "An interferometer has maximum baseline B = 130 m observing at wavelength 1.65 microns. Estimate resolution lambda/B in milliarcseconds. (1 radian = 206265 arcseconds.)",
+  "checker": {
+   "type": "numeric",
+   "expected": 2.6,
+   "tolerance": 0.2,
+   "unit": "mas"
+  },
+  "rubric": [
+   "Computes lambda/B = 1.65e-6/130 = 1.27e-8 rad",
+   "Converts with 206265 arcsec per rad",
+   "Gets about 0.0026 arcsec = 2.6 mas",
+   "Notes collecting area is not that of a 130 m filled mirror"
+  ],
+  "solution": "theta = 1.65e-6/130 = 1.27e-8 rad x 206265 = 0.00262 arcsec = about 2.6 mas."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Seeing FWHM formula?",
+   "back": "About 0.98 lambda/r0; r0 10-20 cm at 500 nm gives roughly 0.5-1 arcsec.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "r0 wavelength scaling?",
+   "back": "r0 proportional to lambda^(6/5); infrared correction is easier.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Strehl ratio meaning?",
+   "back": "Peak intensity versus perfect diffraction; exp(-sigma_phi^2) approximation.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Laser guide star limitation?",
+   "back": "No overall tip-tilt measurement; needs natural star, plus cone effect.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Interferometer resolution?",
+   "back": "Lambda over maximum baseline; 100 m at 2 microns about 4 mas.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Visibility meaning?",
+   "back": "Fourier transform of sky brightness at spatial frequency B/lambda.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "thompson-interferometry-3e",
+     "locator": "visibility, closure phase and synthesis imaging"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Closure phase purpose?",
+   "back": "Cancels telescope-based atmospheric phase using three-telescope triangle sum.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "condon-ransom-radio",
+     "locator": "interferometry and aperture synthesis"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "AO loop rate and isoplanatic angle?",
+   "back": "Loops run at hundreds to thousands of Hz against coherence times of milliseconds to tens of ms. Correction holds over the isoplanatic angle: tens of arcsec in visible light, arcminutes in infrared.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Speckle imaging idea?",
+   "back": "Short exposures freeze speckles of size lambda/D inside seeing envelope.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "High-contrast limit statement?",
+   "back": "Contrast curve versus separation with injection-recovery, not single number.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Uncorrected seeing width is set mainly by:",
+   "options": [
+    "Detector pixel size",
+    "Mirror diameter alone",
+    "Fried parameter r0 value",
+    "Telescope focal length"
+   ],
+   "answerIndex": 2,
+   "explanation": "Seeing FWHM about lambda/r0 once D exceeds r0.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Adaptive optics works better in infrared because:",
+   "options": [
+    "Sky is darker there always",
+    "r0 is larger there",
+    "Mirrors reflect more there",
+    "Stars are brighter there"
+   ],
+   "answerIndex": 1,
+   "explanation": "r0 scales as lambda to the six-fifths.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Interferometer resolution improves with:",
+   "options": [
+    "Longer maximum baseline",
+    "Shorter maximum baseline",
+    "Larger individual mirrors only",
+    "Longer exposure time only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Resolution is lambda/B.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "thompson-interferometry-3e",
+     "locator": "visibility, closure phase and synthesis imaging"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Closure phase cancels:",
+   "options": [
+    "Sky background photons",
+    "Source structure signal",
+    "Detector read noise",
+    "Telescope phase errors"
+   ],
+   "answerIndex": 3,
+   "explanation": "Triangle sum removes per-telescope phase terms.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "condon-ransom-radio",
+     "locator": "interferometry and aperture synthesis"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Strehl ratio of 0.5 means peak intensity is:",
+   "options": [
+    "Zero at image centre",
+    "Half perfect diffraction peak",
+    "Twice diffraction peak",
+    "Half the seeing disc"
+   ],
+   "answerIndex": 1,
+   "explanation": "By definition relative to ideal PSF peak.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Laser guide stars cannot measure:",
+   "options": [
+    "Overall image tip-tilt",
+    "Higher order aberrations",
+    "Atmospheric turbulence strength",
+    "Wavefront slopes at all"
+   ],
+   "answerIndex": 0,
+   "explanation": "Return path tip-tilt is degenerate with uplink.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "observational techniques: seeing and imaging"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Visibility samples which transform of brightness?",
+   "options": [
+    "Wavelet transform domain",
+    "Laplace transform domain",
+    "Fourier transform domain",
+    "Hilbert transform domain"
+   ],
+   "answerIndex": 2,
+   "explanation": "Van Cittert-Zernike theorem.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "telescopes: seeing, adaptive optics and interferometry"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Sparse uv coverage means images are:",
+   "options": [
+    "Free of sidelobes",
+    "Ill-posed reconstructions",
+    "Exact photographs in all cases",
+    "Independent of priors"
+   ],
+   "answerIndex": 1,
+   "explanation": "Ill-posed inversion requires stated priors.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "thompson-interferometry-3e",
+     "locator": "visibility, closure phase and synthesis imaging"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate imaging treatment."
+  },
+  {
+   "sourceId": "thompson-interferometry-3e",
+   "note": "Interferometry formalism."
+  },
+  {
+   "sourceId": "condon-ransom-radio",
+   "note": "Radio synthesis context."
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Cross-check on resolution limits."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Infrared AO Strehl 0.3–0.8 and VLBI tens-of-microarcsecond performance as of Ryden & Peterson; EHT-era results are outside these sources and not quoted",
+   "asOf": "2020",
+   "sourceId": "ryden-peterson"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Seeing, r0 scaling, and interferometer resolution",
+  "code": "import math\ndef seeing_arcsec(lam_nm, r0_cm_at_500=15):\n    r0=r0_cm_at_500*(lam_nm/500)**(6/5)/100  # metres\n    return 0.98*(lam_nm*1e-9)/r0*206265, r0*100\nfor lam in (500,1000,2200):\n    s,r0=seeing_arcsec(lam); print(lam,'nm r0=',round(r0,1),'cm seeing=',round(s,2),'arcsec')\nfor B,lam in [(100,2e-6),(8000e3,1.3e-3)]:\n    print('baseline',B,'m res mas=',round(lam/B*206265*1000,3))",
+  "explanation": "r0 grows as lambda^(6/5); interferometer resolution is lambda over baseline."
+ }
+}

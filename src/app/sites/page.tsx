@@ -6,6 +6,7 @@ import { SITE_OG_IMAGE } from '@/lib/site'
 import {
   isApologeticsHost,
   isCookingHost,
+  isEarthAstronomyHost,
   isEtchHost,
   isStudyHost,
   isTravelHost,
@@ -21,12 +22,12 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: 'Sites Hub',
     description:
-      'Every public site here in one place: Study, Cooking, Etch, Writing, and Apologetics.',
+      'Every public site here in one place: Study, Cooking, Etch, Writing, Earth & Astronomy, and Apologetics.',
     alternates: { canonical: `https://${domain}/sites` },
     openGraph: {
       title: 'Sites Hub',
       description:
-        'Every public site here in one place: Study, Cooking, Etch, Writing, and Apologetics.',
+        'Every public site here in one place: Study, Cooking, Etch, Writing, Earth & Astronomy, and Apologetics.',
       type: 'website',
       url: `https://${domain}/sites`,
       images: [SITE_OG_IMAGE],
@@ -49,6 +50,7 @@ export default async function SitesHubPage() {
     isEtchHost(host) ||
     isWritingHost(host) ||
     isApologeticsHost(host) ||
+    isEarthAstronomyHost(host) ||
     isTravelHost(host)
   ) {
     notFound()

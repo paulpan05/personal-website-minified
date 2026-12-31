@@ -239,7 +239,7 @@ export function SignInForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'earth-astronomy'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -374,7 +374,9 @@ export function SignInForm({
             ? 'No account needed for Etch lessons — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
             : surface === 'apologetics'
               ? 'No account needed to study apologetics — signing in only saves and syncs your progress.'
-            : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
+              : surface === 'earth-astronomy'
+                ? 'No account needed for Earth & Astronomy units — signing in only saves and syncs your progress.'
+                : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
         <Link href="/privacy">Privacy Policy</Link>
       </p>
     </form>
@@ -389,7 +391,7 @@ export function SignUpForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'earth-astronomy'
   next?: string
 }) {
   const [name, setName] = useState('')
@@ -679,7 +681,7 @@ interface SessionUser {
 export function AccountPanel({
   surface = 'study',
 }: {
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'earth-astronomy'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)
@@ -714,7 +716,9 @@ export function AccountPanel({
               ? 'You are signed out. Etch lessons work without an account; progress is kept in this browser until you sign in.'
               : surface === 'apologetics'
                 ? 'You are signed out. Apologetics units work without an account; progress is kept in this browser until you sign in.'
-              : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
+                : surface === 'earth-astronomy'
+                  ? 'You are signed out. Earth & Astronomy units work without an account; progress is kept in this browser until you sign in.'
+                  : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
         </p>
         <p className="study-unit-meta">
           <Link href="/sign-in">Sign in</Link> ·{' '}
