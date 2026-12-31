@@ -20,6 +20,14 @@ export default function AgenticEngineeringSection() {
       learnIntro={
         <>
           <p>
+            Imagine asking an AI assistant to organize a community event:
+            it can prepare a schedule, draft invitations, and check for
+            conflicts — but you still decide what it may access, which
+            decisions need your approval, and how to check the result.
+            The same shape holds for personal work (planning a trip,
+            sorting household paperwork) and professional work alike.
+          </p>
+          <p>
             Agentic engineering is the work of designing the system around
             an AI agent — its context, tools, delegation contracts, checks,
             approvals, and audit trail — so a human stays responsible for
@@ -139,11 +147,13 @@ function Reference() {
     ['Human review minutes per task', '6', { min: 0 }],
     ['Human cost per hour ($)', '60', { min: 0 }],
     ['Success rate per task (%)', '80', { min: 0, max: 100, exclusiveMin: true }],
+    ['Rework/cleanup minutes per failed task', '15', { min: 0 }],
   ])
-  const [attempts, costPerAttempt, reviewMin, hourly, successPct] = calc.nums
+  const [attempts, costPerAttempt, reviewMin, hourly, successPct, reworkMin] = calc.nums
   const modelCost = attempts * costPerAttempt
   const humanCost = (reviewMin / 60) * hourly
-  const perTask = modelCost + humanCost
+  const reworkCost = (1 - successPct / 100) * (reworkMin / 60) * hourly
+  const perTask = modelCost + humanCost + reworkCost
   const perSolved = perTask / (successPct / 100)
   const sources = Object.values(AGENTIC_SOURCES)
   return (
@@ -172,7 +182,8 @@ function Reference() {
       <h3>Cost per solved task calculator (AE13 model)</h3>
       <p>
         Cost per solved task = (attempts × cost per attempt + review
-        minutes/60 × hourly cost) ÷ success rate. Human review time is a
+        minutes/60 × hourly cost + expected rework/cleanup cost) ÷
+        success rate. Human review time is a
         cost, retries multiply model cost, and a cheaper attempt that
         lowers the success rate can raise the cost per solved task. Inputs
         are your assumptions; no named model or price is stated here
@@ -183,6 +194,7 @@ function Reference() {
         <ul className="study-estimator-results">
           <li>Model/tool cost per task: ${modelCost.toFixed(2)}</li>
           <li>Human review cost per task: ${humanCost.toFixed(2)}</li>
+          <li>Expected rework/cleanup cost per task: ${reworkCost.toFixed(2)}</li>
           <li>Total per attempted task: ${perTask.toFixed(2)}</li>
           <li>Cost per solved task at {successPct}% success: ${perSolved.toFixed(2)}</li>
         </ul>

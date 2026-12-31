@@ -29,7 +29,7 @@ const textSources = [s.noy, s.dellacqua, s.judge, s.helm]
 const opsSources = [s.support, s.dellacqua, s.nist, s.owasp]
 const pilot = synth('Original pilot design separating task mix, review effort and release harm. No estimated treatment effect.')
 const editing = synth('Editorial safeguards derived from tracing a claim back to its evidence and accountable author. No measured error rate.')
-const care = synth('Original privacy and escalation design for a hypothetical office. No vetted ministry productivity evidence in the assigned pool.')
+const care = synth('Original privacy and escalation design for a hypothetical office. No vetted ministry productivity evidence was found.')
 const consulting = '[RCT] A tool can help on some tasks and mislead on others. Dell’Acqua et al. (Organization Science 2026, chatbot era, 758 BCG consultants) report 12.2% more tasks and 25.1% faster work inside the tested capability boundary, but correctness fell 19 percentage points outside it.'
 
 export const UNITS_F: StudyUnit[] = [
@@ -40,7 +40,7 @@ export const UNITS_F: StudyUnit[] = [
     notes: [
       b('[RCT] Ask what work the trial actually timed before promising savings. Peng et al. studied developer productivity with random assignment. Flag GitHub and Microsoft authorship when interpreting the result.', pengRef('whole paper')),
       b('[RCT] A separate trial deserves a separate entry in the evidence table. Record Cui et al. as randomized evidence with Microsoft co-authors and compare outcome definitions before combining results.', cuiRef('whole paper')),
-      b('[Field] Check who built the tools and who studied them. Paradis et al. report on Google tools with Google authors, so keep that setting visible beside the trials.', paradisRef('whole paper')),
+      b('[RCT] Check who built the tools and who studied them. Paradis et al. randomized 96 Google engineers on Google tools with Google authors, so keep that setting visible beside the estimate.', paradisRef('abstract')),
       b('[RCT] A result can age even when its original comparison was fair. Nonprofit evaluator METR marks its early-2025 task study out of date. Funding remains unverified.', metrRef('whole paper')),
       b('[Field] The follow-up leaves the direction uncertain. METR calls its late-2025 estimates unreliable and their intervals cross zero. That leaves both gains and losses possible.', metrUpdateRef('whole report')),
       b('[Synthesis] A new project can still be unfamiliar to its developer. Record new versus legacy code separately from developer familiarity, then compare assisted and ordinary work within each group.', pilot),
@@ -58,7 +58,7 @@ export const UNITS_F: StudyUnit[] = [
     pitfalls: [
       b('[Synthesis] Selection bias appears when volunteers give the assistant only easy fixes. Assign comparable tickets by chance within task groups.', pilot),
       b('[Synthesis] Review bypass occurs when green tests trigger a merge. Limit tools to a branch, stop on failed checks and log maintainer approval before merge.', pilot),
-      b('[Synthesis] False precision appears as a pooled savings figure. The assigned summaries lack trial sample sizes and effect details. Leave those cells unknown.', pilot),
+      b('[Synthesis] False precision appears as a pooled savings figure. The trials differ in population, outcome, selection, and tool era — Peng 95 developers/55.8% less time (completers), Cui 4,867/+26.08% tasks, Paradis 96/about 21% less time adjusted (p = .086), METR 16/246 tasks/+19% time early-2025 — so report them side by side, never pooled into one savings number.', pilot),
       b('[Synthesis] Weak cross-domain transfer becomes a budget error when a patch score sets staffing for a writing desk. Run a separate editorial evaluation.', pilot),
     ], sources: codeSources,
   },
@@ -70,7 +70,7 @@ export const UNITS_F: StudyUnit[] = [
       b('[RCT] Writers finished sooner and their work scored better. Noy & Zhang (Science 2023, chatbot era, 453 professionals) report 40% less time and 18% higher quality on assigned writing tasks.', noyRef('whole paper')),
       b(consulting, dellacquaRef('whole paper')),
       b('[Synthesis] The boundary can cut through a single assignment. Treat reshaping a verified paragraph and deciding whether a study supports it as separate tasks. Transfer from consulting to research is indirect.', editing),
-      b('[Synthesis] The assigned pool contains no agent-era writing RCT as of Dec 2026. Test a draft-only workflow locally with an editor checking sources and logging approval before publication.', editing),
+      b('[Synthesis] No agent-era writing RCT was found as of Dec 2026. Test a draft-only workflow locally with an editor checking sources and logging approval before publication.', editing),
       b('[Synthesis] Make each factual sentence traceable. Record its source, section, supporting passage and limits, then mark any inference in separate words.', editing),
       b('[Synthesis] A made-up citation can look ordinary. A draft can combine plausible author names and titles without retrieving a paper. Open the original and check both identity and meaning.', editing),
       b('[Synthesis] The byline carries responsibility for the words. Ask the author to approve first-person claims and disclose who drafted, verified and signed off.', editing),
@@ -95,10 +95,10 @@ export const UNITS_F: StudyUnit[] = [
     module: 'Practice & domains', hours: 4, normalWeek: 9, accelerated: false,
     reading: 'Read Brynjolfsson, Li & Raymond and Dell’Acqua alongside NIST AI RMF and OWASP agentic risks. Evidence as of Dec 2026.',
     notes: [
-      b('[Field] Support workers resolved more requests per hour. Brynjolfsson, Li & Raymond (QJE 2025, chatbot-era customer support field study) report a 14% increase in resolutions per hour. Sample size is unavailable in the assigned summary.', supportRef('whole paper')),
+      b('[Field] Support workers resolved more requests per hour. Brynjolfsson, Li & Raymond (QJE 2025, chatbot-era customer support, staggered rollout to 5,172 agents) report about a 15% increase in resolutions per hour, larger for less-experienced workers.', supportRef('abstract and main estimate')),
       b(consulting, dellacquaRef('whole paper')),
       b('[Synthesis] Neither setting establishes a result for community work. Transfer is weak because a resolved ticket and a responsibly handled personal request have different success conditions.', care),
-      b('[Synthesis] No vetted ministry or community productivity evidence was found in the assigned pool as of Dec 2026. A savings claim here is unverifiable. Teach the procedure as a proposal only.', care),
+      b('[Synthesis] No vetted ministry or community productivity evidence was found as of Dec 2026. A savings claim here is unverifiable; treat any procedure here as a proposal to test, not a proven saving.', care),
       b('[Synthesis] Start with a routine job such as drafting room reminders. Give the drafting tool only approved event fields and keep recipient selection and sending with a coordinator.', care),
       b('[Synthesis] Permission has a purpose. Check whether people agreed to the proposed use before processing their data. Hold unclear requests for a human and keep private notes out of drafts.', care),
       b('[Taxonomy] Make someone responsible for risk decisions. Use the NIST AI Risk Management Framework to organize questions about ownership, possible harms and how to monitor them.', nistRef('AI RMF, Govern')),
@@ -124,7 +124,7 @@ export const UNITS_F: StudyUnit[] = [
 export const CARDS_F: Flashcard[] = [
   card(software, 'peng', 'What belongs beside Peng’s study design?', '[RCT] Record random assignment and GitHub/Microsoft authorship so readers can evaluate the potential conflict.', pengRef('whole paper')),
   card(software, 'cui', 'Why flag Cui separately in a trial table?', '[RCT] The study has Microsoft co-authors. Preserve that disclosure and the trial’s own outcome definition.', cuiRef('whole paper')),
-  card(software, 'paradis', 'Which links matter for interpreting Paradis?', '[Field] Google supplied both authors and tools. Keep the workplace context visible.', paradisRef('whole paper')),
+  card(software, 'paradis', 'Which links matter for interpreting Paradis?', '[RCT] Google supplied both authors and tools in a randomized trial of 96 engineers. Keep the workplace context visible.', paradisRef('whole paper')),
   card(software, 'age', 'How should a team use the original METR trial today?', '[RCT] Treat it as historical evidence. METR marks it out of date and its funding remains to be verified.', metrRef('whole paper')),
   card(software, 'update', 'What does an interval crossing zero tell a planning team?', '[Field] Both improvement and slowdown remain compatible with the interval. METR also flags the estimates as unreliable.', metrUpdateRef('whole report')),
   card(software, 'context', 'Why separate code age from familiarity?', '[Synthesis] A newcomer can inherit old code or join a fresh project. Record both attributes to avoid mixing their effects.', pilot),
@@ -138,7 +138,7 @@ export const CARDS_F: Flashcard[] = [
   card(writing, 'writing', 'Which outcomes improved in the writing experiment?', '[RCT] Noy & Zhang found shorter completion time and higher writing quality among professionals using chatbot-era assistance.', noyRef('whole paper')),
   card(writing, 'inside', 'What happened inside the consulting task boundary?', '[RCT] BCG consultants completed more tasks and worked faster with chatbot-era assistance.', dellacquaRef('whole paper')),
   card(writing, 'outside', 'Why test hard judgments separately from rewriting?', '[RCT] Correctness fell outside the tested consulting boundary. [Synthesis] Applying that warning to editorial judgment is indirect.', dellacquaRef('whole paper')),
-  card(writing, 'gap', 'What is missing for a delegated research workflow?', '[Synthesis] The assigned pool lacks an agent-era writing RCT. Test draft preparation locally with a human controlling publication.', editing),
+  card(writing, 'gap', 'What is missing for a delegated research workflow?', '[Synthesis] No agent-era writing RCT was found. Test draft preparation locally with a human controlling publication.', editing),
   card(writing, 'ledger', 'How can an editor retrace a sentence?', '[Synthesis] Keep a record of the exact claim, source, section, supporting text and limits.', editing),
   card(writing, 'phantom', 'How can a convincing bibliography contain fiction?', '[Synthesis] Plausible titles and authors can be assembled without retrieval. Verify identity and inspect the passage.', editing),
   card(writing, 'inference', 'How should a proposed explanation for a result be presented?', '[Synthesis] Mark it as inference and separate it from the observation the paper supports.', editing),
