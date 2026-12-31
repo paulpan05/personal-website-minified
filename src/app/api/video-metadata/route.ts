@@ -1,5 +1,12 @@
-import { studyApiHostBlock } from '@/lib/study/host-guard'
-import { handleVideoMetadataGet } from '@/lib/study/video-metadata-handler'
+import {
+  mathApiHostBlock,
+  studyApiHostBlock,
+} from '@/lib/study/host-guard'
+import { isDevServingHost, isMathHost } from '@/lib/study/hosts'
+import {
+  handleMathVideoMetadataGet,
+  handleVideoMetadataGet,
+} from '@/lib/study/video-metadata-handler'
 
 export const dynamic = 'force-dynamic'
 
@@ -8,14 +15,25 @@ export const dynamic = 'force-dynamic'
  * GET|HEAD /api/video-metadata — public signed-out like content,
  * host-guarded like every study API.
  */
-export async function GET(request: Request): Promise<Response> {
+function dispatch(request: Request): Promise<Response> {
+  const host = request.headers.get('host') ?? new URL(request.url).hostname
+  const mathPreview =
+    isDevServingHost(host) &&
+    new URL(request.url).searchParams.get('surface') === 'math'
+  if (isMathHost(host) || mathPreview) {
+    const block = mathApiHostBlock(request)
+    if (block) return Promise.resolve(block)
+    return handleMathVideoMetadataGet(request)
+  }
   const block = studyApiHostBlock(request)
-  if (block) return block
+  if (block) return Promise.resolve(block)
   return handleVideoMetadataGet(request)
 }
 
-export async function HEAD(request: Request): Promise<Response> {
-  const block = studyApiHostBlock(request)
-  if (block) return block
-  return handleVideoMetadataGet(request)
+export function GET(request: Request): Promise<Response> {
+  return dispatch(request)
+}
+
+export function HEAD(request: Request): Promise<Response> {
+  return dispatch(request)
 }

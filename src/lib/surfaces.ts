@@ -44,6 +44,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For people building with AI agents.",
 		},
 		{
+			label: "Math",
+			href: site.mathHref,
+			blurb:
+				"University mathematics from proof foundations through calculus, linear algebra, discrete mathematics, and probability — plans, flashcards, quiz, and practice from vetted textbooks.",
+			audience: "For self-learners and engineers building real fluency.",
+		},
+		{
 			label: "Apologetics",
 			href: site.apologeticsHref,
 			blurb:

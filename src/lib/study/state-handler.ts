@@ -20,6 +20,7 @@ import {
 import {
   isApologeticsHost,
   isEtchHost,
+  isMathHost,
   isStudyHost,
 } from '@/lib/study/hosts'
 
@@ -51,8 +52,13 @@ function surfaceSectionAllowed(
   const host = request.headers.get('host') ?? ''
   if (isEtchHost(host)) return section === 'big-ideas'
   if (isApologeticsHost(host)) return section === 'apologetics'
+  if (isMathHost(host)) return section === 'math'
   if (isStudyHost(host)) {
-    return section !== 'big-ideas' && section !== 'apologetics'
+    return (
+      section !== 'big-ideas' &&
+      section !== 'apologetics' &&
+      section !== 'math'
+    )
   }
   return true
 }

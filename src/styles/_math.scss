@@ -1,0 +1,400 @@
+@use 'tokens' as *;
+
+// Math (math.* hosts): sections/units with KaTeX typesetting,
+// computed diagrams, cards/quiz/practice. Flat bordered cards and
+// pill controls like the study hub; palette/type only via tokens.
+// Display math and wide diagrams/tables scroll inside their own
+// box so the page never overflows at phone widths.
+.math-page {
+  width: min(100%, calc(64rem + 2 * #{$gutter}));
+  margin-inline: auto;
+  padding: $section-gap $gutter 3rem;
+  overflow-wrap: anywhere;
+
+  a {
+    overflow-wrap: anywhere;
+  }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+
+  > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  section {
+    margin-bottom: $section-gap;
+  }
+}
+
+.math-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: clamp(1.75rem, 5vw, 2.75rem);
+  }
+
+  p {
+    margin: 0.25rem 0;
+    max-width: 72ch;
+  }
+}
+
+.math-eyebrow,
+.math-meta {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+}
+
+.math-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+.math-alert {
+  border: 1px solid $amber;
+  background: $amber-bg;
+  border-radius: $radius-sm;
+  padding: 0.75rem 1rem;
+}
+
+.math-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+
+.math-card {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  padding: $card-pad;
+
+  h2,
+  h3 {
+    margin: 0.25rem 0 0.5rem;
+  }
+
+  p {
+    margin: 0.25rem 0;
+  }
+}
+
+.math-path-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.math-unit-list {
+  list-style: none;
+  margin: 0 0 $section-gap;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.math-back,
+.math-next {
+  font-family: $font-meta;
+  font-size: 0.875rem;
+}
+
+.math-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.75rem 0;
+}
+
+.math-button {
+  border: 1px solid $accent;
+  background: $accent;
+  color: $on-accent;
+  border-radius: $pill;
+  padding: 0.45rem 1rem;
+  font-weight: 600;
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+.math-button-ghost {
+  background: transparent;
+  color: $accent;
+}
+
+// KaTeX: display formulas scroll horizontally in place; inline
+// math never forces page overflow.
+.math-display {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 0.5rem 0;
+  -webkit-overflow-scrolling: touch;
+
+  .katex-display {
+    margin: 0;
+    text-align: left;
+  }
+}
+
+.math-page .katex {
+  font-size: 1.05em;
+}
+
+.math-block {
+  border: 1px solid $border;
+  border-left: 4px solid $accent;
+  border-radius: $radius-sm;
+  background: $surface;
+  padding: $card-pad;
+  margin: 1rem 0;
+
+  p {
+    margin: 0.35rem 0;
+    max-width: 72ch;
+  }
+}
+
+.math-block-definition {
+  border-left-color: $teal;
+}
+
+.math-block-theorem {
+  border-left-color: $accent;
+  background: $surface2;
+}
+
+.math-block-example {
+  border-left-color: $dim;
+}
+
+.math-block-counterexample,
+.math-block-warning {
+  border-left-color: $amber;
+  background: $amber-bg;
+}
+
+.math-block-heading {
+  margin: 1.5rem 0 0.5rem;
+}
+
+.math-proof {
+  margin-top: 0.5rem;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: $accent;
+  }
+}
+
+.math-diagram {
+  margin: 1rem 0;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $surface;
+  padding: $card-pad;
+
+  figcaption {
+    margin-top: 0.5rem;
+    color: $dim;
+    font-size: 0.9375rem;
+  }
+}
+
+.math-diagram-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+.math-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 320px;
+  color: $text;
+}
+
+.math-svg-wide {
+  min-width: 560px;
+}
+
+.math-svg-grid {
+  stroke: $border;
+  stroke-width: 1;
+}
+
+.math-axis {
+  stroke: $dim;
+  stroke-width: 1.5;
+}
+
+.math-curve {
+  stroke: $accent;
+  stroke-width: 2.5;
+}
+
+.math-segment {
+  stroke: $accent;
+  stroke-width: 2;
+}
+
+.math-point {
+  fill: $amber;
+  stroke: $surface;
+  stroke-width: 1.5;
+}
+
+.math-node-box {
+  fill: $surface2;
+  stroke: $border;
+}
+
+.math-arrow-head {
+  fill: $accent;
+}
+
+.math-svg-label {
+  fill: $text;
+  font-family: $font-meta;
+  font-size: 13px;
+}
+
+.math-table {
+  border-collapse: collapse;
+  width: 100%;
+  // Wide tables scroll inside .math-diagram-scroll instead of
+  // squeezing header words apart at phone widths.
+  min-width: 34rem;
+  font-size: 0.9375rem;
+
+  th,
+  td {
+    border: 1px solid $border;
+    padding: 0.45rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background: $surface2;
+    font-family: $font-meta;
+    font-size: 0.8125rem;
+  }
+}
+
+.math-code {
+  margin: 1rem 0;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $surface2;
+  padding: $card-pad;
+
+  pre {
+    overflow-x: auto;
+    margin: 0;
+    font-family: $font-meta;
+    font-size: 0.875rem;
+  }
+
+  figcaption {
+    margin-top: 0.5rem;
+    color: $dim;
+  }
+}
+
+.math-flashcard {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  color: $text;
+  padding: $card-pad;
+  min-height: 9rem;
+
+  .math-meta {
+    display: block;
+    margin-top: 1rem;
+  }
+}
+
+.math-quiz-item {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $surface;
+  padding: $card-pad;
+  margin: 0 0 1rem;
+
+  legend {
+    font-weight: 600;
+    padding: 0 0.25rem;
+  }
+}
+
+.math-quiz-option {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  padding: 0.45rem 0.6rem;
+  border-radius: $radius-sm;
+  cursor: pointer;
+
+  input {
+    flex: none;
+  }
+}
+
+.math-quiz-correct {
+  background: $teal-bg;
+}
+
+.math-quiz-wrong {
+  background: $red-bg;
+}
+
+.math-quiz-explanation {
+  margin: 0.5rem 0 0;
+  max-width: 72ch;
+}
+
+.math-practice-item {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $surface;
+  padding: $card-pad;
+  margin: 0 0 1rem;
+
+  p {
+    max-width: 72ch;
+  }
+}
+
+.math-sources {
+  padding-left: 1.25rem;
+
+  li {
+    margin: 0.35rem 0;
+  }
+}
+
+.math-lecture video {
+  max-width: 100%;
+}

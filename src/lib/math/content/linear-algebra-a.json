@@ -1,0 +1,3632 @@
+{
+ "section": {
+  "id": "linear-algebra",
+  "number": 5,
+  "title": "Linear Algebra",
+  "tagline": "Vectors, transformations, and the factorizations that make them computable",
+  "overview": "Linear algebra studies vector spaces, linear maps, and matrices as their coordinates. This section builds from bases and systems through eigenvalues and orthogonality to the SVD, then connects the theory to computation and data. Each unit pairs geometric intuition with exact statements and worked numeric examples.",
+  "normalWeeks": 8,
+  "acceleratedWeeks": 5
+ },
+ "sources": [
+  {
+   "id": "strang-introduction-to-linear-algebra",
+   "title": "Introduction to Linear Algebra (5th edition)",
+   "author": "Gilbert Strang",
+   "kind": "textbook",
+   "publisher": "Wellesley-Cambridge Press"
+  },
+  {
+   "id": "axler-linear-algebra-done-right",
+   "title": "Linear Algebra Done Right (4th edition)",
+   "author": "Sheldon Axler",
+   "kind": "open-textbook",
+   "publisher": "Springer (open access edition)"
+  },
+  {
+   "id": "beezer-first-course-linear-algebra",
+   "title": "A First Course in Linear Algebra",
+   "author": "Robert A. Beezer",
+   "kind": "open-textbook",
+   "publisher": "Congruent Press (open edition)"
+  },
+  {
+   "id": "mit-1806-linear-algebra",
+   "title": "MIT 18.06 Linear Algebra",
+   "author": "Gilbert Strang",
+   "kind": "university-course",
+   "publisher": "MIT OpenCourseWare"
+  }
+ ],
+ "units": [
+  {
+   "id": "vector-spaces-and-subspaces",
+   "title": "Vector spaces & subspaces",
+   "minutes": 165,
+   "accelerated": true,
+   "prereqs": [
+    "vectors-and-geometry-in-r-n"
+   ],
+   "entry": "A vector is often drawn as an arrow, but the same algebra also works for lists of numbers, polynomials, functions, and signals. A vector space is a collection of such objects where you can add two of them and stretch one by a number, with the familiar rules holding. This abstraction matters because one proof then covers geometry, data, and differential equations at once. A subspace is a smaller collection inside it that is closed under those same operations, like a plane through the origin inside three-dimensional space. Recognizing subspaces is the first step toward describing every solution set in linear algebra.",
+   "objectives": [
+    "Test whether a set with given operations is a vector space",
+    "Apply the subspace test, including checking the zero vector",
+    "Describe spans and decide whether a vector lies in a span",
+    "Prove that intersections of subspaces are subspaces"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "From arrows to an abstract structure"
+    },
+    {
+     "type": "para",
+     "text": "In $\\mathbb{R}^n$ we add coordinate by coordinate and multiply every coordinate by a scalar. Polynomials of degree at most $2$, written $a+bx+cx^2$, support the same two operations, as do continuous functions on an interval. The definition below isolates exactly the rules these examples share, so results proved once apply to all of them.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1A-1B"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Vector space",
+     "text": "A vector space over a field $\\mathbb{F}$ (here $\\mathbb{R}$ or $\\mathbb{C}$) is a set $V$ with addition and scalar multiplication such that addition is commutative and associative, there is a zero vector $0$ and additive inverses, $1v=v$, and scalar multiplication distributes over both vector addition and scalar addition: $a(u+v)=au+av$ and $(a+b)v=av+bv$, with $(ab)v=a(bv)$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1B"
+      },
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §VS"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Testing nonstandard operations",
+     "text": "Operations, not just the set, must pass the axioms. Keep ordinary addition on $\\mathbb{R}^2$ but define scalar multiplication by $c\\odot(x,y)=(cx,y)$. Then $1\\odot(x,y)=(x,y)$, yet distributivity over scalar addition fails: $(1+1)\\odot(0,1)=(0,1)$, while $1\\odot(0,1)+1\\odot(0,1)=(0,1)+(0,1)=(0,2)$. The same failure appears as $0\\odot(0,1)=(0,1)\\ne(0,0)$. So $\\mathbb{R}^2$ with these operations is not a vector space, even though the underlying set and addition are familiar.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1B"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Subspace and span",
+     "text": "A subspace $W$ of $V$ is a nonempty subset closed under addition and scalar multiplication; it is then itself a vector space. The span of vectors $v_1,\\dots,v_k$ is the set of all linear combinations $c_1v_1+\\cdots+c_kv_k$, and it is the smallest subspace containing them.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.1"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 6: Column space and nullspace"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Subspace test",
+     "text": "A nonempty subset $W$ of a vector space $V$ is a subspace if and only if $au+bv\\in W$ for every $u,v\\in W$ and all scalars $a,b$. In particular every subspace contains $0$, obtained by taking $a=b=0$.",
+     "proof": "If $W$ is a subspace, closure under scalar multiplication and addition gives $au+bv\\in W$. Conversely, taking $a=b=1$ gives closure under addition, and taking $b=0$ gives closure under scalar multiplication; the remaining axioms are inherited from $V$, and $0\\in W$ supplies the identity and, with $a=-1$, inverses.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §S"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1C"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A plane through the origin",
+     "text": "Let $W=\\{(x,y,z)\\in\\mathbb{R}^3 : x+2y-z=0\\}$. If $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$ satisfy the equation, so does any combination $a(x_1,y_1,z_1)+b(x_2,y_2,z_2)$, because the left side becomes $a\\cdot 0+b\\cdot 0=0$. Hence $W$ is a subspace. For instance $(1,1,3)$ and $(2,-1,0)$ lie in $W$, and their sum $(3,0,3)$ satisfies $3+0-3=0$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Membership in a span",
+     "text": "Is $(5,5)$ in the span of $(1,2)$ and $(3,1)$? Solving $a(1,2)+b(3,1)=(5,5)$ gives $a+3b=5$ and $2a+b=5$. Subtracting the second equation from twice the first gives $5b=5$, so $b=1$, and then $a=5-3b=2$. Since a solution exists, $(5,5)=2(1,2)+1(3,1)$ is in the span; in fact these two vectors span all of $\\mathbb{R}^2$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 5: Transposes, permutations, spaces"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Sets that fail closure",
+     "text": "The set of polynomials of degree exactly $2$ is not a subspace: $(x^2+x)+( -x^2+1)=x+1$ has degree $1$, and the zero polynomial is absent. Likewise $\\{(x,y):x^2+y^2=1\\}$ fails because $(1,0)+(0,1)=(1,1)$ is not on the unit circle, and $\\{(x,y,z):x+2y-z=1\\}$ fails because it does not contain $0$; it is a shifted plane, an affine set rather than a subspace.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1C"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Two vectors in the plane and a linear combination of them; their span is the whole plane.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "A": [
+        1,
+        2
+       ],
+       "B": [
+        3,
+        1
+       ],
+       "C": [
+        5,
+        5
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "A"
+       ],
+       [
+        "O",
+        "B"
+       ],
+       [
+        "O",
+        "C"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      "Subspaces of $\\mathbb{R}^2$ are exactly $\\{0\\}$, lines through the origin, and $\\mathbb{R}^2$ itself.",
+      "Subspaces of $\\mathbb{R}^3$ also include planes through the origin.",
+      "Solution sets of homogeneous linear equations $Ax=0$ are subspaces; nonhomogeneous sets $Ax=b$ with $b\\ne 0$ are not."
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nu = np.array([1, 1, 3]); v = np.array([2, -1, 0])\nw = 2*u - 3*v\nprint(w, w[0] + 2*w[1] - w[2])  # expect [-4  5  6] 0",
+     "caption": "Checking closure numerically for the plane x + 2y - z = 0; expected output [-4  5  6] 0."
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Checking only that a set contains $0$ is not enough: the union of the two coordinate axes in $\\mathbb{R}^2$ contains $0$ and is closed under scaling, but $(1,0)+(0,1)=(1,1)$ leaves the set, so it is not a subspace. Closure under addition must be checked separately."
+    }
+   ],
+   "cards": [
+    {
+     "front": "What are the two operations defining a vector space?",
+     "back": "Addition of vectors and multiplication of a vector by a scalar, satisfying the eight standard axioms (commutativity, associativity, zero, inverses, identity scalar, and the three distributive/associativity laws).",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1B"
+      }
+     ]
+    },
+    {
+     "front": "State the subspace test.",
+     "back": "A nonempty subset W is a subspace iff au + bv is in W for all u, v in W and all scalars a, b.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §S"
+      }
+     ]
+    },
+    {
+     "front": "Why must every subspace contain 0?",
+     "back": "Take any w in W; closure under scalar multiplication gives 0w = 0 in W.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1C"
+      }
+     ]
+    },
+    {
+     "front": "What is the span of a set of vectors?",
+     "back": "The set of all finite linear combinations of them; it is the smallest subspace containing the set.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "front": "Is $\\{(x,y):y=x^2\\}$ a subspace of $\\mathbb{R}^2$?",
+     "back": "No. (1,1) and (-1,1) are in the set but their sum (0,2) is not, so addition is not closed.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original counterexample applying the subspace test."
+      }
+     ]
+    },
+    {
+     "front": "Give a vector space whose elements are not arrows.",
+     "back": "Polynomials of degree at most 2, or continuous functions on [0,1], with pointwise addition and scalar multiplication.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1B"
+      }
+     ]
+    },
+    {
+     "front": "When is the solution set of $Ax=b$ a subspace?",
+     "back": "Exactly when b = 0, since otherwise the zero vector is not a solution.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 7: Solving Ax = 0"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which set is a subspace of $\\mathbb{R}^3$?",
+     "options": [
+      "$\\{(x,y,z):x-y+2z=3\\}$",
+      "$\\{(x,y,z):xyz=0\\}$",
+      "$\\{(x,y,z):x-y+2z=0\\}$",
+      "$\\{(x,y,z):x^2+y^2+z^2\\le 1\\}$"
+     ],
+     "answer": 2,
+     "explanation": "A homogeneous linear equation is preserved under linear combinations; the others fail zero or closure.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "q": "If $W$ is a subspace and $u,v\\in W$, which vector is guaranteed to be in $W$?",
+     "options": [
+      "$3u-5v$ as a combination",
+      "$u/v$ coordinatewise ratio",
+      "$u$ with each coordinate squared",
+      "$u^2+v^2$ coordinatewise"
+     ],
+     "answer": 0,
+     "explanation": "Closure under scalar multiplication and addition gives $3u-5v\\in W$; division and coordinatewise squares are not vector-space operations.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1C"
+      }
+     ]
+    },
+    {
+     "q": "The span of $(2,4)$ in $\\mathbb{R}^2$ is:",
+     "options": [
+      "the whole plane $\\mathbb{R}^2$ itself",
+      "the line $y=2x+1$ shifted up",
+      "the single point $(2,4)$ alone",
+      "the line $y=2x$ through the origin"
+     ],
+     "answer": 3,
+     "explanation": "Multiples $t(2,4)=(2t,4t)$ trace the line $y=2x$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 6: Column space and nullspace"
+      }
+     ]
+    },
+    {
+     "q": "Which condition alone does not prove a nonempty set $W$ is a subspace?",
+     "options": [
+      "W is a span of some set of vectors",
+      "W contains the zero vector",
+      "W is closed under addition and under scaling",
+      "$au+bv\\in W$ for all $u,v\\in W$, scalars $a,b$"
+     ],
+     "answer": 1,
+     "explanation": "Containing zero is necessary but not sufficient. The other conditions do prove it for nonempty $W$: closure under addition and scaling is the subspace test, and a span is always a subspace. Nonemptiness matters: the empty set satisfies the closure conditions vacuously but is not a subspace.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §S"
+      }
+     ]
+    },
+    {
+     "q": "Polynomials of degree at most $3$ form a vector space because:",
+     "options": [
+      "products of them keep degree $\\le 3$",
+      "they can all be factored over $\\mathbb{R}$",
+      "every such polynomial has a real root",
+      "sums and scalar multiples keep degree $\\le 3$"
+     ],
+     "answer": 3,
+     "explanation": "Addition and scaling cannot raise degree above 3; multiplication is not a vector-space operation.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1B"
+      }
+     ]
+    },
+    {
+     "q": "The intersection of two subspaces of $V$ is:",
+     "options": [
+      "never a subspace unless it equals $\\{0\\}$",
+      "a subspace only if one contains the other",
+      "always a subspace of $V$",
+      "a subspace only in finite dimensions"
+     ],
+     "answer": 2,
+     "explanation": "Zero lies in both, and closure in each gives closure in the intersection.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1C"
+      }
+     ]
+    },
+    {
+     "q": "$(4,1)$ lies in the span of $(1,1)$ and $(1,-1)$ with coefficients ($a$ for $(1,1)$, $b$ for $(1,-1)$):",
+     "options": [
+      "$a=\\tfrac52$, $b=\\tfrac32$",
+      "$a=\\tfrac32$, $b=\\tfrac52$",
+      "$a=4$, $b=1$",
+      "$a=2$, $b=2$"
+     ],
+     "answer": 0,
+     "explanation": "$a+b=4$ and $a-b=1$ give $a=5/2$, $b=3/2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original computation; coefficients recomputed by solving the 2x2 system."
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "proof",
+     "prompt": "Prove that the intersection of any collection of subspaces of $V$ is a subspace of $V$.",
+     "rubric": [
+      "Shows 0 belongs to every subspace in the collection, hence to the intersection",
+      "Shows closure: u, v in the intersection lie in each subspace, so au + bv lies in each",
+      "Concludes with the subspace test rather than rechecking all axioms"
+     ],
+     "solution": "Each subspace contains $0$, so $0$ is in the intersection, which is therefore nonempty. If $u,v$ are in the intersection, they belong to every subspace in the collection; by closure in each one, $au+bv$ belongs to every one of them, hence to the intersection. By the subspace test, the intersection is a subspace.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1C"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Decide whether $(7,3)$ is in the span of $(2,1)$ and $(1,-1)$, and give coefficients if it is.",
+     "rubric": [
+      "Sets up a(2,1) + b(1,-1) = (7,3) as two equations",
+      "Solves to get a = 10/3, b = 1/3",
+      "Verifies the combination reproduces (7,3)"
+     ],
+     "solution": "The equations are $2a+b=7$ and $a-b=3$. Adding gives $3a=10$, so $a=10/3$ and $b=a-3=1/3$. Check: $\\tfrac{10}{3}(2,1)+\\tfrac13(1,-1)=(7,3)$, so yes, it is in the span.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Show that $W=\\{(x,y,z):x=2y\\}$ is a subspace of $\\mathbb{R}^3$, and find two vectors whose span is $W$.",
+     "rubric": [
+      "Applies the subspace test to a general combination",
+      "Exhibits two spanning vectors, e.g. (2,1,0) and (0,0,1)",
+      "Shows an arbitrary element of W is a combination of them"
+     ],
+     "solution": "If $x_1=2y_1$ and $x_2=2y_2$, then $ax_1+bx_2=2(ay_1+by_2)$, so combinations stay in $W$; $W$ is a subspace. Every element has the form $(2y,y,z)=y(2,1,0)+z(0,0,1)$, so $W$ is the span of $(2,1,0)$ and $(0,0,1)$.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §S"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Decide whether $\\mathbb{R}$ with ordinary addition and scalar multiplication $c\\odot x=c^2x$ is a vector space. If it is not, name a failing axiom and give a concrete counterexample.",
+     "rubric": [
+      "Tests an axiom with concrete scalars, not only closure",
+      "Counterexample such as $(1+1)\\odot1=4$ versus $1\\odot1+1\\odot1=2$",
+      "Concludes it is not a vector space because distributivity over scalar addition fails"
+     ],
+     "solution": "It is not a vector space. Distributivity over scalar addition would require $(a+b)\\odot x=a\\odot x+b\\odot x$ for all scalars $a,b$ and all $x$. But with $a=b=x=1$, the left side is $(1+1)\\odot1=2^2\\cdot1=4$, while the right side is $1\\odot1+1\\odot1=1+1=2$. One failing axiom is enough.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 1, §1B"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python checks closure and span membership numerically with NumPy; the proofs themselves are done by hand.",
+   "lecture": {
+    "shortOutline": [
+     "Why abstract vectors",
+     "The vector space axioms",
+     "Subspaces and the subspace test",
+     "Span as smallest subspace",
+     "Examples: planes and polynomials",
+     "Nonstandard operations and failed closure"
+    ],
+    "deepOutline": [
+     "Arrows, lists, functions",
+     "Fields and scalars",
+     "Axioms in detail",
+     "First consequences: zero and inverses",
+     "Testing nonstandard operations",
+     "Subspaces defined",
+     "The subspace test proved",
+     "Planes through the origin",
+     "Span and linear combinations",
+     "Membership as a linear system",
+     "Affine sets versus subspaces",
+     "Intersections of subspaces",
+     "Summary and preview of basis"
+    ]
+   }
+  },
+  {
+   "id": "linear-independence-basis-dimension",
+   "title": "Linear independence, basis, dimension",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "vector-spaces-and-subspaces"
+   ],
+   "entry": "When you describe a location with coordinates, you want enough reference directions to reach every point, but no wasted direction that repeats what the others already do. Linear independence captures the no-waste condition: no vector in the list is a combination of the others. A basis is a list that is both independent and spanning, so every vector gets exactly one set of coordinates. The number of vectors in any basis is the same, and that number, the dimension, measures the true size of the space. These ideas turn vague talk about degrees of freedom into exact counting that later controls ranks, solutions, and data compression.",
+   "objectives": [
+    "Test lists of vectors for linear independence",
+    "Show a list is a basis and compute coordinates in it",
+    "Use dimension to bound sizes of independent and spanning lists",
+    "Extend an independent list to a basis and extract a basis from a spanning list"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "No redundancy, no gaps"
+    },
+    {
+     "type": "definition",
+     "title": "Linear independence",
+     "text": "Vectors $v_1,\\dots,v_k$ are linearly independent if $c_1v_1+\\cdots+c_kv_k=0$ forces every $c_i=0$. Otherwise they are dependent: some nontrivial combination gives $0$, equivalently one of them is a combination of the others.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2A"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Basis and coordinates",
+     "text": "A basis of $V$ is an independent list that spans $V$. Every $v\\in V$ then has a unique expression $v=c_1v_1+\\cdots+c_nv_n$; the scalars $c_i$ are its coordinates in that basis.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §B"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 9: Independence, basis, dimension"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Dimension is well defined",
+     "text": "If $V$ has a finite basis, every basis of $V$ has the same number of vectors, called $\\dim V$. Consequently any independent list has at most $\\dim V$ vectors, any spanning list has at least $\\dim V$, and a list of exactly $\\dim V$ vectors is a basis if it is either independent or spanning.",
+     "proof": "The key step is the exchange (Steinitz) lemma: if $u_1,\\dots,u_m$ are independent and $w_1,\\dots,w_n$ span $V$, then $m\\le n$, proved by successively replacing spanning vectors with the $u_i$ while preserving the span. Applying it both ways to two bases gives equal lengths, and the bounds follow by comparing an arbitrary list with a basis.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2B-2C"
+      },
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §D"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Dependent and independent triples",
+     "text": "In $\\mathbb{R}^2$, $(1,2),(2,4),(1,0)$ are dependent because $2(1,2)-(2,4)+0(1,0)=0$ is a nontrivial relation; three vectors in a $2$-dimensional space must be dependent. In $\\mathbb{R}^3$, $(1,0,1),(0,1,1),(1,1,0)$ are independent: $a(1,0,1)+b(0,1,1)+c(1,1,0)=0$ gives $a+c=0$, $b+c=0$, $a+b=0$, and adding the first two and subtracting the third gives $2c=0$, so $c=0$ and then $a=b=0$. Being three independent vectors in $\\mathbb{R}^3$, they form a basis.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Coordinates in a tilted basis",
+     "text": "With basis $b_1=(1,1)$, $b_2=(1,-1)$ of $\\mathbb{R}^2$, the vector $(5,7)$ satisfies $a+b=5$, $a-b=7$, so $a=6$, $b=-1$ and $(5,7)=6b_1-b_2$. The coordinate vector is $(6,-1)$, different numbers describing the same arrow in a different frame.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 9: Independence, basis, dimension"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Dimension of a plane",
+     "text": "The subspace $W=\\{(x,y,z):x+2y-z=0\\}$ has basis $(-2,1,0)$ and $(1,0,1)$: both satisfy the equation, neither is a multiple of the other, and any $(x,y,z)\\in W$ equals $y(-2,1,0)+z(1,0,1)$ because $x=z-2y$. Hence $\\dim W=2$: one independent linear equation in $\\mathbb{R}^3$ leaves two degrees of freedom.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Extracting a basis from a spanning list",
+     "text": "The list $(1,0,0)$, $(0,1,0)$, $(1,1,0)$, $(0,0,1)$, $(1,1,1)$ spans $\\mathbb{R}^3$. Delete redundant vectors one at a time: $(1,1,0)=(1,0,0)+(0,1,0)$, so deleting it does not change the span; then $(1,1,1)=(1,0,0)+(0,1,0)+(0,0,1)$, so it too can be deleted. What remains, $(1,0,0)$, $(0,1,0)$, $(0,0,1)$, still spans $\\mathbb{R}^3$ and is independent, hence a basis. Deleting a vector that is a combination of the others never shrinks the span, which is why every spanning list contains a basis.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Spanning is not enough",
+     "text": "The list $(1,0),(0,1),(1,1)$ spans $\\mathbb{R}^2$ but is not a basis, since $(1,1)=(1,0)+(0,1)$ gives non-unique coordinates: $(1,1)$ is both $1(1,0)+1(0,1)+0(1,1)$ and $0(1,0)+0(0,1)+1(1,1)$. Uniqueness of coordinates is exactly what independence adds.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2A"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "A tilted basis of the plane: coordinates of (5,7) are (6,-1) in the basis (1,1), (1,-1).",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "B1": [
+        1,
+        1
+       ],
+       "B2": [
+        1,
+        -1
+       ],
+       "V": [
+        5,
+        7
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "B1"
+       ],
+       [
+        "O",
+        "B2"
+       ],
+       [
+        "O",
+        "V"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      "$\\dim\\mathbb{R}^n=n$; polynomials of degree at most $n$ have dimension $n+1$ with basis $1,x,\\dots,x^n$.",
+      "Any independent list in a finite-dimensional space extends to a basis.",
+      "Any spanning list contains a basis, obtained by deleting redundant vectors.",
+      "A subspace $W$ of $V$ has $\\dim W\\le\\dim V$, with equality only if $W=V$."
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[1,0,1],[0,1,1],[1,1,0]], dtype=float)  # columns are the vectors\nprint(round(np.linalg.det(A)))  # nonzero det => independent; expect -2",
+     "caption": "Determinant test for independence of three vectors in R^3; expected output -2 (nonzero, so independent)."
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Independence is a property of a list, not of individual vectors: two nonzero vectors are dependent exactly when one is a scalar multiple of the other, but for three or more, pairwise non-multiples can still be dependent, as $(1,0),(0,1),(1,1)$ shows."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define linear independence.",
+     "back": "$c_1v_1+\\cdots+c_kv_k=0$ implies all $c_i=0$; the only relation is the trivial one.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2A"
+      }
+     ]
+    },
+    {
+     "front": "What two properties make a basis?",
+     "back": "Linear independence (no redundancy) and spanning (no gaps); together they give unique coordinates.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §B"
+      }
+     ]
+    },
+    {
+     "front": "Why is dimension well defined?",
+     "back": "The exchange lemma shows an independent list is no longer than a spanning list; applied both ways, all bases have equal length.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2C"
+      }
+     ]
+    },
+    {
+     "front": "Dimension of polynomials of degree $\\le 4$?",
+     "back": "5, with basis 1, x, x^2, x^3, x^4.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2B"
+      }
+     ]
+    },
+    {
+     "front": "Can 4 vectors in $\\mathbb{R}^3$ be independent?",
+     "back": "No: an independent list has at most dim R^3 = 3 vectors.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 9: Independence, basis, dimension"
+      }
+     ]
+    },
+    {
+     "front": "Coordinates of $(3,1)$ in basis $(1,1),(1,-1)$?",
+     "back": "$(2,1)$, since $2(1,1)+1(1,-1)=(3,1)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original computation, verified by substitution."
+      }
+     ]
+    },
+    {
+     "front": "How do you extend an independent list to a basis?",
+     "back": "Keep adding vectors outside the current span; the process stops at a spanning independent list.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2B"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which list is linearly independent in $\\mathbb{R}^3$?",
+     "options": [
+      "$(1,2,3),(2,4,6),(0,1,0)$",
+      "$(1,0,0),(0,1,0),(0,0,1)$",
+      "$(2,0,0),(0,3,0),(1,1,0)$",
+      "$(1,0,1),(0,1,1),(1,1,2)$"
+     ],
+     "answer": 1,
+     "explanation": "The standard basis is independent; each other list has a relation (a multiple, a sum, or a combination in the xy-plane).",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "q": "The number of vectors in a basis of a $5$-dimensional space is:",
+     "options": [
+      "any number of vectors at all",
+      "at least $5$ vectors in total",
+      "at most $5$ vectors in total",
+      "exactly $5$ vectors in total"
+     ],
+     "answer": 3,
+     "explanation": "All bases have the same length, the dimension.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2C"
+      }
+     ]
+    },
+    {
+     "q": "If $v_1,\\dots,v_4$ are independent in $\\mathbb{R}^4$, they:",
+     "options": [
+      "form a basis of $\\mathbb{R}^4$ already",
+      "cannot exist in $\\mathbb{R}^4$ at all",
+      "must contain the zero vector too",
+      "span only a $3$-dimensional subspace"
+     ],
+     "answer": 0,
+     "explanation": "An independent list of length dim V is automatically spanning.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2C"
+      }
+     ]
+    },
+    {
+     "q": "The dimension of $\\{(x,y,z,w):x+y+z+w=0\\}$ is:",
+     "options": [
+      "$1$, since there is one equation",
+      "$2$, since the equation is symmetric",
+      "$3$, one equation in four unknowns",
+      "$4$, since it sits inside $\\mathbb{R}^4$"
+     ],
+     "answer": 2,
+     "explanation": "Solve x = -y-z-w; three free variables give dimension 3.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "q": "Unique coordinates for every vector require the list to be:",
+     "options": [
+      "independent and spanning together",
+      "independent, with spanning optional",
+      "spanning, with independence optional",
+      "orthogonal, with spanning optional"
+     ],
+     "answer": 0,
+     "explanation": "Spanning gives existence of coordinates; independence gives uniqueness.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §B"
+      }
+     ]
+    },
+    {
+     "q": "$(1,1),(2,2)$ in $\\mathbb{R}^2$ are dependent because:",
+     "options": [
+      "both vectors have equal coordinates",
+      "$(2,2)=2(1,1)$ is a multiple",
+      "their dot product is not zero",
+      "neither vector is a unit vector"
+     ],
+     "answer": 1,
+     "explanation": "One is a scalar multiple of the other, giving a nontrivial relation.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 9: Independence, basis, dimension"
+      }
+     ]
+    },
+    {
+     "q": "If $\\dim W=2$ and $W\\subseteq V$ with $\\dim V=2$, then:",
+     "options": [
+      "$W$ is a proper subspace of $V$",
+      "nothing can be concluded at all",
+      "$W$ must equal $\\{0\\}$ inside $V$",
+      "$W=V$ as subspaces of $V$"
+     ],
+     "answer": 3,
+     "explanation": "A basis of W is an independent list of length dim V, hence a basis of V, so W = V.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2C"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $v_1,\\dots,v_k$ are independent and $v$ is not in their span, then $v_1,\\dots,v_k,v$ are independent.",
+     "rubric": [
+      "Starts from a relation c1 v1 + ... + ck vk + cv = 0",
+      "Shows c must be 0, else v is a combination of the vi",
+      "Then independence of the vi forces all ci = 0"
+     ],
+     "solution": "Suppose $c_1v_1+\\cdots+c_kv_k+cv=0$. If $c\\ne0$, then $v=-(c_1/c)v_1-\\cdots-(c_k/c)v_k$ lies in the span, contradicting the hypothesis. So $c=0$, leaving $c_1v_1+\\cdots+c_kv_k=0$, and independence gives every $c_i=0$. Hence the longer list is independent.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 2, §2A"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Find a basis for $W=\\{(x,y,z):x-y+z=0\\}$ and state $\\dim W$.",
+     "rubric": [
+      "Parametrizes using two free variables",
+      "Exhibits two vectors and checks they lie in W",
+      "Argues independence and spanning"
+     ],
+     "solution": "Write $x=y-z$, so $(x,y,z)=y(1,1,0)+z(-1,0,1)$. Both $(1,1,0)$ and $(-1,0,1)$ satisfy $x-y+z=0$, neither is a multiple of the other, and the displayed formula shows they span $W$. Thus they form a basis and $\\dim W=2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python (NumPy) to test independence of $(1,2,0),(0,1,3),(2,0,1)$ by computing the rank of the matrix with these columns, and state the conclusion.",
+     "rubric": [
+      "Builds the 3x3 matrix with the vectors as columns",
+      "Uses matrix_rank and compares with 3",
+      "States rank 3 means independent (a basis of R^3)"
+     ],
+     "solution": "In Python: A = np.array([[1,0,2],[2,1,0],[0,3,1]], dtype=float), then np.linalg.matrix_rank(A) returns 3. The rank is $3$, equal to the number of vectors, so they are independent and form a basis of $\\mathbb{R}^3$. (The determinant is $13\\ne0$, confirming this.)",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 9: Independence, basis, dimension"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy rank/determinant checks independence numerically; exact proofs use relations by hand.",
+   "lecture": {
+    "shortOutline": [
+     "Redundancy versus gaps",
+     "Independence defined",
+     "Basis and unique coordinates",
+     "Dimension is well defined",
+     "Counting degrees of freedom",
+     "Tilted bases and coordinates"
+    ],
+    "deepOutline": [
+     "Why coordinates should be unique",
+     "Relations among vectors",
+     "Independence tested",
+     "Spanning revisited",
+     "Basis defined",
+     "Uniqueness of coordinates",
+     "Exchange lemma idea",
+     "Dimension well defined",
+     "Bounds on list lengths",
+     "Extending and extracting bases",
+     "Subspace dimensions",
+     "Worked plane example"
+    ]
+   }
+  },
+  {
+   "id": "linear-maps-and-matrices",
+   "title": "Linear maps & matrices",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "linear-independence-basis-dimension"
+   ],
+   "entry": "Many transformations respect addition and scaling: rotating a picture, differentiating a polynomial, or projecting data onto fewer coordinates all send sums to sums and stretched inputs to stretched outputs. Such rules are called linear maps, and they are the central objects of this subject. The key discovery is that, once bases are chosen, every linear map between finite-dimensional spaces is completely recorded by a rectangular table of numbers, a matrix, and composing maps corresponds to multiplying those tables. This is why matrices appear everywhere from graphics to machine learning: they are not just arrays, they are transformations in disguise, and matrix algebra is the algebra of those transformations.",
+   "objectives": [
+    "Verify linearity of a map and find its kernel and image",
+    "Build the matrix of a linear map from images of basis vectors",
+    "Relate composition of maps to matrix multiplication",
+    "Use kernel and image to decide injectivity and surjectivity"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Transformations that respect the algebra"
+    },
+    {
+     "type": "definition",
+     "title": "Linear map",
+     "text": "A map $T:V\\to W$ is linear if $T(u+v)=T(u)+T(v)$ and $T(cv)=cT(v)$ for all $u,v\\in V$ and scalars $c$. It follows that $T(0)=0$ and $T$ preserves all linear combinations. The kernel (null space) is $\\{v:T(v)=0\\}$ and the image (range, column space for matrices) is $\\{T(v):v\\in V\\}$; both are subspaces.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3A-3B"
+      },
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. LT, §LT"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Matrix of a linear map",
+     "text": "Given bases of $V$ and $W$, the matrix of $T$ has as its $j$-th column the coordinates of $T$ applied to the $j$-th basis vector of $V$. Then coordinates of $T(v)$ equal the matrix times coordinates of $v$. For $T:\\mathbb{R}^n\\to\\mathbb{R}^m$ with standard bases, $T(x)=Ax$ for an $m\\times n$ matrix $A$, and the columns of $A$ are $T(e_1),\\dots,T(e_n)$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 8, §8.2"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 30: Linear transformations"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Composition is matrix multiplication",
+     "text": "If $S:V\\to W$ and $T:W\\to U$ are linear with matrices $B$ and $A$ in chosen bases, then $T\\circ S$ has matrix $AB$. In particular matrix multiplication is associative because composition of maps is, but it is not commutative in general because composition is not.",
+     "proof": "The $j$-th column of the matrix of $T\\circ S$ is the coordinate vector of $T(S(e_j))$. Writing $S(e_j)$ in the basis of $W$ using column $j$ of $B$ and applying $T$ expresses the result as the same combination of columns of $A$, which is exactly column $j$ of $AB$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3C"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Building a matrix from a formula",
+     "text": "Let $T(x,y)=(2x+y,\\ x-3y)$. Then $T(e_1)=T(1,0)=(2,1)$ and $T(e_2)=T(0,1)=(1,-3)$, so $A=\\begin{pmatrix}2&1\\\\1&-3\\end{pmatrix}$. Check: $A(3,2)=(2\\cdot3+2,\\ 3-6)=(8,-3)$, matching $T(3,2)=(8,-3)$ directly.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 30: Linear transformations"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Differentiation as a matrix",
+     "text": "Differentiate polynomials of degree at most $2$ (basis $1,x,x^2$) landing in degree at most $1$ (basis $1,x$). Since $D(1)=0$, $D(x)=1$, $D(x^2)=2x$, the matrix is $\\begin{pmatrix}0&1&0\\\\0&0&2\\end{pmatrix}$. Applied to coordinates $(a,b,c)$ of $a+bx+cx^2$ it gives $(b,2c)$, the coordinates of $b+2cx$, as expected. The kernel is the constants, dimension $1$; the image is all of the codomain.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3C"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Rotation and projection",
+     "text": "Rotation of the plane by $90^\\circ$ counterclockwise sends $e_1\\mapsto e_2$ and $e_2\\mapsto -e_1$, giving $\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}$. Projection onto the $x$-axis, $(x,y)\\mapsto(x,0)$, has matrix $\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$, kernel the $y$-axis, and image the $x$-axis.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Maps that are not linear",
+     "text": "$T(x,y)=(x+1,y)$ is not linear because $T(0,0)=(1,0)\\ne0$; translations move the origin. $T(x)=x^2$ on $\\mathbb{R}$ fails additivity: $T(1+1)=4$ but $T(1)+T(1)=2$. Checking $T(0)=0$ quickly rules out many impostors, though it is not sufficient by itself.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. LT, §LT"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Rotation by 90 degrees: E1 = (1,0) maps to F1 = (0,1), which is also the point e2, and e2 = (0,1) maps to F2 = (-1,0); the columns of the matrix are these images.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "E1": [
+        1,
+        0
+       ],
+       "F1": [
+        0,
+        1
+       ],
+       "F2": [
+        -1,
+        0
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "E1"
+       ],
+       [
+        "O",
+        "F1"
+       ],
+       [
+        "O",
+        "F2"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      "$T$ is injective if and only if $\\ker T=\\{0\\}$.",
+      "$T$ is surjective if and only if its image is the whole codomain.",
+      "For $T:V\\to V$ finite-dimensional, injective, surjective, and invertible are equivalent.",
+      "Changing bases replaces $A$ by $P^{-1}AP$ (similar matrices) for maps $V\\to V$."
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[2,1],[1,-3]])\nprint(A @ np.array([3,2]))  # expect [8 -3]",
+     "caption": "Applying the matrix of T(x,y) = (2x+y, x-3y) to (3,2); expected output [8 -3]."
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "The matrix of a map depends on the chosen bases; the same transformation has many matrices. Also, $AB$ means apply $B$ first, then $A$, matching function composition order, a frequent source of sign and order mistakes."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define a linear map.",
+     "back": "$T(u+v)=T(u)+T(v)$ and $T(cv)=cT(v)$ for all vectors and scalars.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3A"
+      }
+     ]
+    },
+    {
+     "front": "What are kernel and image?",
+     "back": "Kernel: $\\{v:T(v)=0\\}$. Image: $\\{T(v):v\\in V\\}$. Both are subspaces.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      }
+     ]
+    },
+    {
+     "front": "How is the matrix of T built?",
+     "back": "Column $j$ is the coordinates of $T$ applied to the $j$-th domain basis vector.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "front": "Why is matrix multiplication not commutative?",
+     "back": "It records composition of maps, and doing transformations in different orders generally gives different results.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "front": "When is $T$ injective?",
+     "back": "Exactly when $\\ker T=\\{0\\}$. ",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      }
+     ]
+    },
+    {
+     "front": "Matrix of $(x,y)\\mapsto(y,x)$?",
+     "back": "$\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$, reflection across the line $y=x$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original example; columns are T(e1)=(0,1) and T(e2)=(1,0)."
+      }
+     ]
+    },
+    {
+     "front": "For $T:V\\to V$ finite-dimensional, injective implies?",
+     "back": "Surjective, and hence invertible; all three properties are equivalent.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3D"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which map $\\mathbb{R}^2\\to\\mathbb{R}^2$ is linear?",
+     "options": [
+      "$T(x,y)=(|x|,\\ y)$",
+      "$T(x,y)=(x+1,\\ y-2)$",
+      "$T(x,y)=(xy,\\ x+y)$",
+      "$T(x,y)=(x-y,\\ 2x+3y)$"
+     ],
+     "answer": 3,
+     "explanation": "Only $T(x,y)=(x-y,\\ 2x+3y)$ preserves addition and scaling. The translation moves the origin; $(xy,\\ x+y)$ fails additivity since the product term does not split over sums; $(|x|,\\ y)$ fails scaling by $-1$. Fixing the origin alone would not settle it, since the last two maps also fix the origin.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. LT, §LT"
+      }
+     ]
+    },
+    {
+     "q": "The columns of the matrix of $T$ are:",
+     "options": [
+      "eigenvectors of the transformation",
+      "images of the domain basis vectors",
+      "rows of the inverse transformation",
+      "images of the codomain basis vectors"
+     ],
+     "answer": 1,
+     "explanation": "Column $j$ records $T$ of the $j$-th basis vector.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "q": "If $A$ is $3\\times2$ and $B$ is $2\\times4$, then $AB$ is:",
+     "options": [
+      "$4\\times3$, reversing both sizes",
+      "undefined, since sizes must match",
+      "$3\\times4$, matching composition sizes",
+      "$2\\times2$, matching inner dimensions"
+     ],
+     "answer": 2,
+     "explanation": "A maps R^2 to R^3 and B maps R^4 to R^2, so AB maps R^4 to R^3.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "q": "$\\ker T=\\{0\\}$ is equivalent to $T$ being:",
+     "options": [
+      "injective as a map between spaces",
+      "the zero map on its domain space",
+      "surjective onto its codomain space",
+      "an orthogonal map between spaces"
+     ],
+     "answer": 0,
+     "explanation": "T(u)=T(v) iff T(u-v)=0 iff u=v when the kernel is trivial.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      }
+     ]
+    },
+    {
+     "q": "Differentiation on polynomials of degree $\\le2$ has kernel:",
+     "options": [
+      "the linear polynomials, dimension $2$",
+      "the constant polynomials, dimension $1$",
+      "only the zero polynomial, dimension $0$",
+      "all polynomials, since derivative lowers degree"
+     ],
+     "answer": 1,
+     "explanation": "Exactly the constants differentiate to zero.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      }
+     ]
+    },
+    {
+     "q": "$T(x,y)=(2x+y,x-3y)$ applied to $(1,1)$ gives:",
+     "options": [
+      "$(2,-2)$ by direct substitution",
+      "$(1,-2)$ by direct substitution",
+      "$(3,2)$ by direct substitution",
+      "$(3,-2)$ by direct substitution"
+     ],
+     "answer": 3,
+     "explanation": "$2(1)+1=3$ and $1-3(1)=-2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original computation, recomputed by substitution."
+      }
+     ]
+    },
+    {
+     "q": "Similar matrices $P^{-1}AP$ represent:",
+     "options": [
+      "the transpose map in any basis",
+      "different maps with equal determinants only",
+      "the same map in different bases",
+      "the inverse map in the same basis"
+     ],
+     "answer": 2,
+     "explanation": "Change of basis conjugates the matrix without changing the transformation.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 31: Change of basis"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "proof",
+     "prompt": "Prove that $T:V\\to W$ linear is injective if and only if $\\ker T=\\{0\\}$.",
+     "rubric": [
+      "Forward: uses T(0)=0 and injectivity",
+      "Reverse: from T(u)=T(v) deduces u-v in kernel",
+      "Uses linearity to write T(u-v)=T(u)-T(v)"
+     ],
+     "solution": "If $T$ is injective and $T(v)=0=T(0)$, then $v=0$, so $\\ker T=\\{0\\}$. Conversely, if $\\ker T=\\{0\\}$ and $T(u)=T(v)$, then $T(u-v)=T(u)-T(v)=0$, so $u-v\\in\\ker T$ and $u-v=0$, giving $u=v$. Hence $T$ is injective.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Find the matrix (standard bases) of $T:\\mathbb{R}^3\\to\\mathbb{R}^2$, $T(x,y,z)=(x+2z,\\ y-z)$, and its kernel.",
+     "rubric": [
+      "Computes T(e1), T(e2), T(e3) as columns",
+      "Solves x+2z=0 and y-z=0 for the kernel",
+      "Parametrizes kernel as multiples of one vector"
+     ],
+     "solution": "$T(e_1)=(1,0)$, $T(e_2)=(0,1)$, $T(e_3)=(2,-1)$, so $A=\\begin{pmatrix}1&0&2\\\\0&1&-1\\end{pmatrix}$. The kernel solves $x=-2z$, $y=z$, giving multiples of $(-2,1,1)$; it is $1$-dimensional and $T$ is surjective since its columns span $\\mathbb{R}^2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 8, §8.2"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Use Python to verify that for $A=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}$ and $B=\\begin{pmatrix}1&0\\\\3&1\\end{pmatrix}$, $AB\\ne BA$, and report both products.",
+     "rubric": [
+      "Defines A and B with NumPy",
+      "Computes A@B and B@A",
+      "Reports AB = [[7,2],[3,1]] and BA = [[1,2],[3,7]]"
+     ],
+     "solution": "NumPy gives $AB=\\begin{pmatrix}7&2\\\\3&1\\end{pmatrix}$ and $BA=\\begin{pmatrix}1&2\\\\3&7\\end{pmatrix}$, which differ, illustrating noncommutativity of composition (shears in different directions).",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 3: Multiplication and inverse matrices"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy matrix multiplication illustrates composition and noncommutativity concretely.",
+   "lecture": {
+    "shortOutline": [
+     "Maps that respect algebra",
+     "Kernel and image",
+     "Matrices from basis images",
+     "Composition as multiplication",
+     "Differentiation as a matrix",
+     "Injective versus surjective"
+    ],
+    "deepOutline": [
+     "Transformations everywhere",
+     "Linearity axioms",
+     "First consequences",
+     "Kernel as a subspace",
+     "Image as a subspace",
+     "Choosing bases",
+     "Columns are basis images",
+     "Composition and products",
+     "Order matters",
+     "Differentiation example",
+     "Rotation and projection",
+     "Change of basis preview"
+    ]
+   }
+  },
+  {
+   "id": "systems-rank-and-nullity",
+   "title": "Systems, rank & nullity",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "linear-maps-and-matrices"
+   ],
+   "entry": "Solving a system of linear equations is one of the oldest computational tasks, and it still sits inside engineering, economics, and data science. This unit reframes a system as a single matrix equation, written $Ax=b$ with $A$ a table of coefficients, $x$ the list of unknowns, and $b$ the list of right-hand sides, and asks two structural questions: for which right-hand sides does a solution exist, and how many solutions are there when one does? The answers are governed by two numbers, the rank, which counts independent equations or directions reached, and the nullity, which counts free directions that change nothing. Their sum is forced to equal the number of unknowns, a conservation law that predicts solution behavior before any arithmetic is done.",
+   "objectives": [
+    "Solve linear systems by elimination and describe all solutions",
+    "Compute rank and nullity and identify pivot and free variables",
+    "Decide consistency of Ax = b via the column space",
+    "Apply the rank-nullity theorem to maps and matrices"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "One equation, two counting numbers"
+    },
+    {
+     "type": "para",
+     "text": "Writing a system as $Ax=b$ views $b$ as a combination of the columns of $A$: a solution exists exactly when $b$ lies in the column space. If $x_p$ is one solution, every solution is $x_p+x_h$ where $Ax_h=0$, so the solution set is a shifted copy of the null space.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 8: Solving Ax = b"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Rank and nullity",
+     "text": "Elimination means using row operations (swap rows, scale a row, add a multiple of one row to another) to reach echelon form, where each nonzero row begins with a leading entry strictly to the right of the row above. That leading entry is a pivot; its column is a pivot column, and variables in non-pivot columns are free variables, which may be assigned arbitrary values. The rank of $A$ (or of a linear map $T$) is the dimension of its image (column space). The nullity is the dimension of its kernel (null space). In elimination, rank equals the number of pivots and nullity equals the number of free variables.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §D"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 10: The four fundamental subspaces"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Rank-nullity theorem",
+     "text": "For a linear map $T:V\\to W$ with $V$ finite-dimensional, $\\dim\\ker T+\\dim\\operatorname{image}T=\\dim V$. For an $m\\times n$ matrix, nullity plus rank equals $n$, the number of columns.",
+     "proof": "Take a basis $u_1,\\dots,u_k$ of $\\ker T$ and extend it to a basis $u_1,\\dots,u_k,v_1,\\dots,v_r$ of $V$. The images $T(v_1),\\dots,T(v_r)$ span the image because $T(u_i)=0$, and they are independent because a relation among them would put a combination of the $v_j$ in the kernel, contradicting independence of the full basis. Hence $r=\\dim\\operatorname{image}T$ and $k+r=\\dim V$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A system with a line of solutions",
+     "text": "For $A=\\begin{pmatrix}1&2&3\\\\2&5&7\\end{pmatrix}$, elimination (row $2$ minus twice row $1$) gives $\\begin{pmatrix}1&2&3\\\\0&1&1\\end{pmatrix}$, so rank is $2$ and nullity is $3-2=1$. The homogeneous solutions satisfy $y=-z$ and $x=-z$, i.e. multiples of $(-1,-1,1)$; check $A(-1,-1,1)=(-1-2+3,\\ -2-5+7)=(0,0)$. Each consistent $Ax=b$ therefore has a line of solutions.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 7: Solving Ax = 0"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Consistent versus inconsistent",
+     "text": "With $A=\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$, the column space is the line spanned by $(1,2)$. The system $Ax=(3,6)$ is consistent with solutions $x=3-2t$, $y=t$ for any $t$, while $Ax=(3,7)$ has no solution because $(3,7)$ is not a multiple of $(1,2)$. Rank is $1$, nullity is $1$, and $1+1=2$ columns.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Reading a reduced system",
+     "text": "If elimination reduces a system in variables $x,y,z$ to $x+2z=4$, $y-z=1$, then $z$ is free, rank is $2$, nullity is $1$, and solutions are $(4-2t,\\ 1+t,\\ t)$: a particular solution $(4,1,0)$ plus $t$ times the null vector $(-2,1,1)$.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. SLE, §RREF"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "More equations need not mean a unique solution",
+     "text": "Three equations in two unknowns can still have infinitely many solutions if the equations are dependent: $x+y=2$, $2x+2y=4$, $3x+3y=6$ all describe the same line. What matters is rank, not the raw count of equations; here rank is $1<2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original example showing equation count does not determine uniqueness."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Elimination bookkeeping: pivots count rank, free variables count nullity, and the two sum to the number of columns.",
+     "data": {
+      "headers": [
+       "Matrix",
+       "Pivots (rank)",
+       "Free variables (nullity)",
+       "Columns"
+      ],
+      "rows": [
+       [
+        "2 by 3 example",
+        2,
+        1,
+        3
+       ],
+       [
+        "Singular 2 by 2 example",
+        1,
+        1,
+        2
+       ],
+       [
+        "Invertible 3 by 3",
+        3,
+        0,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      "$Ax=b$ is consistent for every $b$ iff rank equals the number of rows $m$ (columns span $\\mathbb{R}^m$).",
+      "Solutions are unique when they exist iff nullity is $0$, i.e. rank equals $n$.",
+      "Row rank equals column rank: both equal the number of pivots.",
+      "Adding equations can only shrink the solution set; adding variables can only grow the null space."
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[1,2,3],[2,5,7]], dtype=float)\nprint(np.linalg.matrix_rank(A))       # expect 2\nprint(A @ np.array([-1,-1,1]))        # expect [0. 0.]",
+     "caption": "Rank and a null vector for the worked example; expected output 2 then [0. 0.]."
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Rank-nullity counts columns (domain dimension), not rows: for a $2\\times3$ matrix of rank $2$, nullity is $1$, not $0$. Also, a consistent system with free variables has infinitely many solutions over $\\mathbb{R}$, never exactly two."
+    }
+   ],
+   "cards": [
+    {
+     "front": "State the rank-nullity theorem.",
+     "back": "$\\dim\\ker T+\\dim\\operatorname{image}T=\\dim V$; for matrices, nullity + rank = number of columns.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      }
+     ]
+    },
+    {
+     "front": "When is $Ax=b$ consistent?",
+     "back": "Exactly when $b$ lies in the column space of $A$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 8: Solving Ax = b"
+      }
+     ]
+    },
+    {
+     "front": "What do pivots and free variables count?",
+     "back": "Pivots count rank; free variables count nullity.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. SLE, §RREF"
+      }
+     ]
+    },
+    {
+     "front": "Describe all solutions of $Ax=b$ from one solution.",
+     "back": "$x_p+x_h$ where $x_p$ is a particular solution and $x_h$ ranges over the null space.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "front": "Rank $3$ matrix with $5$ columns: nullity?",
+     "back": "2, by rank-nullity: 5 - 3 = 2.",
+     "sourceRefs": [
+      {
+       "synthesis": "Direct application of rank-nullity."
+      }
+     ]
+    },
+    {
+     "front": "When are solutions unique if they exist?",
+     "back": "When nullity is 0, equivalently rank equals the number of columns.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "front": "Row rank versus column rank?",
+     "back": "They are always equal; both equal the number of pivots.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 10: The four fundamental subspaces"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A $4\\times6$ matrix of rank $3$ has nullity:",
+     "options": [
+      "$3$, since $6-3=3$ by rank-nullity",
+      "$0$, since rank is below rows",
+      "$2$, since $6-4=2$ by rank-nullity",
+      "$1$, since $4-3=1$ by rank-nullity"
+     ],
+     "answer": 0,
+     "explanation": "Nullity = columns - rank = 6 - 3 = 3.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      }
+     ]
+    },
+    {
+     "q": "$Ax=b$ has a solution for every $b\\in\\mathbb{R}^m$ iff:",
+     "options": [
+      "nullity equals $m$, the number of rows",
+      "$A$ is square with nonzero diagonal",
+      "rank equals $m$, the number of rows",
+      "rank equals $n$, the number of columns"
+     ],
+     "answer": 2,
+     "explanation": "The columns must span all of R^m, so column-space dimension (rank) must be m.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 8: Solving Ax = b"
+      }
+     ]
+    },
+    {
+     "q": "If $Ax=b$ is consistent and nullity is positive, solutions are:",
+     "options": [
+      "unique, since consistency forces uniqueness",
+      "infinitely many, forming a shifted subspace",
+      "exactly two, symmetric about the origin",
+      "finitely many, one per free variable"
+     ],
+     "answer": 1,
+     "explanation": "Adding any null vector to a particular solution gives another solution.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "q": "The null space of $A=\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$ is spanned by:",
+     "options": [
+      "$(1,2)$, since it spans the columns",
+      "$(2,1)$, since $2\\cdot1-1\\cdot2=0$",
+      "$(1,-2)$, since $2\\cdot1+(-2)=0$",
+      "$(-2,1)$, since $-2+2=0$ in row one"
+     ],
+     "answer": 3,
+     "explanation": "$x+2y=0$ gives $(x,y)=t(-2,1)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original computation from the homogeneous equation."
+      }
+     ]
+    },
+    {
+     "q": "Elimination producing pivots in columns $1$ and $3$ of a $3$-column coefficient matrix means:",
+     "options": [
+      "the system is always inconsistent",
+      "column $2$ must be the zero column",
+      "column $2$ is a free variable",
+      "rank is $3$ and nullity is $0$"
+     ],
+     "answer": 2,
+     "explanation": "Non-pivot columns of the coefficient matrix correspond to free variables; rank is 2, nullity 1. (A pivot in an augmented right-hand-side column would instead signal inconsistency.)",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. SLE, §RREF"
+      }
+     ]
+    },
+    {
+     "q": "A linear map $T:\\mathbb{R}^5\\to\\mathbb{R}^3$ must have:",
+     "options": [
+      "nullity at least $2$ by rank-nullity",
+      "image equal to all of $\\mathbb{R}^5$",
+      "nullity exactly $0$ by rank-nullity",
+      "rank exactly $5$ by rank-nullity"
+     ],
+     "answer": 0,
+     "explanation": "Rank is at most 3, so nullity = 5 - rank is at least 2; T cannot be injective.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3B"
+      }
+     ]
+    },
+    {
+     "q": "Row rank and column rank of any matrix are:",
+     "options": [
+      "related by rows minus columns",
+      "always equal to each other",
+      "equal only for invertible matrices",
+      "equal only for square matrices"
+     ],
+     "answer": 1,
+     "explanation": "Both equal the number of pivots in elimination.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 10: The four fundamental subspaces"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Solve $x+2y+z=4$, $2x+5y+3z=9$ completely, giving rank, nullity, and all solutions.",
+     "rubric": [
+      "Eliminates to a system with pivots in x and y",
+      "Finds a particular solution and the null direction",
+      "Writes solutions as particular plus t times null vector"
+     ],
+     "solution": "Subtracting twice the first equation from the second gives $y+z=1$. With $z=t$ free, $y=1-t$ and $x=4-2(1-t)-t=2+t$. Rank is $2$, nullity is $1$, and solutions are $(2,1,0)+t(1,-1,1)$; check the null vector: $1-2+1=0$ and $2-5+3=0$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 8: Solving Ax = b"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $x_p$ solves $Ax=b$, then every solution has the form $x_p+x_h$ with $Ax_h=0$.",
+     "rubric": [
+      "Shows x_p + x_h is a solution when A x_h = 0",
+      "Shows difference of two solutions lies in null space",
+      "Concludes the solution set is a shift of the null space"
+     ],
+     "solution": "If $Ax_h=0$ then $A(x_p+x_h)=b+0=b$, so all such vectors are solutions. Conversely, if $Ax=b$, then $A(x-x_p)=b-b=0$, so $x=x_p+(x-x_p)$ has the required form with $x_h=x-x_p$ in the null space.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Use Python to find the rank of $\\begin{pmatrix}1&2&3\\\\2&4&6\\\\1&1&1\\end{pmatrix}$ and verify a null vector you propose.",
+     "rubric": [
+      "Computes rank with NumPy and reports 2",
+      "Proposes a null vector, e.g. (1,-2,1)",
+      "Verifies A times the vector is zero"
+     ],
+     "solution": "NumPy reports rank $2$ (row two is twice row one), so nullity is $1$. The vector $(1,-2,1)$ satisfies $1-4+3=0$, $2-8+6=0$, and $1-2+1=0$, so it spans the null space.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. VS, §D"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy rank plus explicit null-vector verification ties elimination counts to computation.",
+   "lecture": {
+    "shortOutline": [
+     "Systems as Ax = b",
+     "Column space and consistency",
+     "Pivots, rank, free variables",
+     "Rank-nullity theorem",
+     "Particular plus homogeneous",
+     "Uniqueness criteria"
+    ],
+    "deepOutline": [
+     "From systems to one equation",
+     "Columns and combinations",
+     "Consistency as membership",
+     "Elimination recap",
+     "Pivots and free variables",
+     "Rank defined",
+     "Nullity defined",
+     "Rank-nullity proof",
+     "Worked line of solutions",
+     "Inconsistent systems",
+     "Row rank equals column rank",
+     "Predicting solution behavior"
+    ]
+   }
+  },
+  {
+   "id": "determinants",
+   "title": "Determinants",
+   "minutes": 165,
+   "accelerated": true,
+   "prereqs": [
+    "systems-rank-and-nullity"
+   ],
+   "entry": "A square matrix either stretches space in a way that can be undone, or it flattens space onto something smaller, losing information forever. The determinant is a single number that detects which case you are in and measures how much volumes are scaled, including whether orientation is flipped. It appears when solving systems by formulas, changing variables in integrals, and finding eigenvalues. Although computing it by brute force from the definition is hopeless for large matrices, a short list of rules, especially how row operations affect it, makes determinants both computable and conceptually clean. This unit builds those rules and the geometric meaning behind them.",
+   "objectives": [
+    "Compute determinants by expansion and by row reduction",
+    "Use row-operation rules and multiplicativity correctly",
+    "Decide invertibility and solve systems with Cramer's rule",
+    "Interpret determinant as signed volume scaling"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "One number measuring volume and invertibility"
+    },
+    {
+     "type": "definition",
+     "title": "Determinant",
+     "text": "The determinant is the unique function of a square matrix that is linear in each row separately, changes sign when two rows are swapped, and equals $1$ on the identity. For $2\\times2$ matrices, $\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc$. It also equals the signed volume of the parallelepiped spanned by the columns (or rows).",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 9, §9C"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Row operations and products",
+     "text": "Swapping two rows negates the determinant; multiplying a row by $c$ multiplies it by $c$; adding a multiple of one row to another leaves it unchanged. A triangular matrix has determinant equal to the product of its diagonal entries. Moreover $\\det(AB)=\\det A\\det B$ and $\\det(A^T)=\\det A$.",
+     "proof": "Row-addition invariance comes from linearity plus the fact that a matrix with two equal rows has determinant $0$ (swapping them both fixes and negates it); the swap and scaling rules are the alternating and linearity properties restated. Expanding each row in standard basis vectors using multilinearity and alternation gives the permutation formula $\\det A=\\sum_{\\sigma}\\operatorname{sign}(\\sigma)\\,a_{1\\sigma(1)}\\cdots a_{n\\sigma(n)}$. For an upper triangular matrix a term can be nonzero only if $\\sigma(i)\\ge i$ for every $i$, and since $\\sum_i\\sigma(i)=\\sum_i i$ this forces $\\sigma$ to be the identity; for a lower triangular matrix the same argument with $\\sigma(i)\\le i$ again leaves only the identity. Either way the determinant is the product of the diagonal entries, including when some diagonal entry is $0$. Transposing replaces each permutation by its inverse, which has the same sign, so $\\det(A^T)=\\det A$. Multiplicativity follows by fixing $B$ and noting that $A\\mapsto\\det(AB)$ is alternating and multilinear in the rows of $A$ and equals $\\det B$ at $A=I$, so it is $\\det B$ times the normalized determinant.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 18: Properties of determinants"
+      },
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. D, §PDM"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Invertibility criterion",
+     "text": "A square matrix $A$ is invertible if and only if $\\det A\\ne0$. In that case $\\det(A^{-1})=1/\\det A$, and Cramer's rule gives the solution of $Ax=b$ as $x_i=\\det A_i/\\det A$, where $A_i$ is $A$ with column $i$ replaced by $b$.",
+     "proof": "If $A$ is invertible, $1=\\det I=\\det(AA^{-1})=\\det A\\det(A^{-1})$, so $\\det A\\ne0$. If $A$ is singular, elimination by row swaps and row additions reaches a matrix with a zero row, which has determinant $0$. Those operations change the determinant only by sign, so $\\det A=0$; contrapositively, $\\det A\\ne0$ implies $A$ is invertible. Cramer's rule follows by writing $b$ as a combination of columns and using linearity in the replaced column.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 20: Cramer's rule, inverse, volume"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Cofactor expansion",
+     "text": "Expand along the first row, with cofactor sign $(-1)^{i+j}$ for the entry in row $i$, column $j$ (a checkerboard of $+$ and $-$ starting with $+$ in the corner): $\\det\\begin{pmatrix}1&2&3\\\\0&1&4\\\\5&6&0\\end{pmatrix}=1(1\\cdot0-4\\cdot6)-2(0\\cdot0-4\\cdot5)+3(0\\cdot6-1\\cdot5)=-24+40-15=1$. Since the determinant is nonzero, the matrix is invertible; determinant $1$ also means it preserves volume exactly.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 19: Determinant formulas and cofactors"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Determinant by row reduction",
+     "text": "For $A=\\begin{pmatrix}2&1&3\\\\4&3&5\\\\0&1&2\\end{pmatrix}$, subtract twice row $1$ from row $2$ to get $\\begin{pmatrix}2&1&3\\\\0&1&-1\\\\0&1&2\\end{pmatrix}$, then subtract the new row $2$ from row $3$ to get the triangular $\\begin{pmatrix}2&1&3\\\\0&1&-1\\\\0&0&3\\end{pmatrix}$. Row additions do not change the determinant, and no swaps or row scalings were used, so $\\det A=2\\cdot1\\cdot3=6$. Had a swap been needed, the sign would flip; had a row been scaled by $c$, the determinant would gain a factor of $c$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 18: Properties of determinants"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Cramer's rule in action",
+     "text": "Solve $2x+y=5$, $x+3y=5$. The coefficient determinant is $2\\cdot3-1\\cdot1=5$. Then $x=\\det\\begin{pmatrix}5&1\\\\5&3\\end{pmatrix}/5=(15-5)/5=2$ and $y=\\det\\begin{pmatrix}2&5\\\\1&5\\end{pmatrix}/5=(10-5)/5=1$. Check: $4+1=5$ and $2+3=5$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Area scaling",
+     "text": "The parallelogram spanned by $(2,1)$ and $(1,3)$ has area $|\\det\\begin{pmatrix}2&1\\\\1&3\\end{pmatrix}|=|6-1|=5$. The positive sign says the ordered pair is positively oriented; swapping the vectors would give determinant $-5$ with the same area.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 20: Cramer's rule, inverse, volume"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Determinant is not additive",
+     "text": "In general $\\det(A+B)\\ne\\det A+\\det B$: with $A=B=I$ in $2\\times2$, $\\det(A+B)=\\det(2I)=4$ while $\\det A+\\det B=2$. Scaling is also dimension-sensitive: $\\det(cA)=c^n\\det A$ for $n\\times n$ matrices, not $c\\det A$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original counterexample to additivity and naive scaling."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Parallelogram spanned by (2,1) and (1,3); its area is the absolute determinant, 5.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "A": [
+        2,
+        1
+       ],
+       "B": [
+        1,
+        3
+       ],
+       "C": [
+        3,
+        4
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "A"
+       ],
+       [
+        "A",
+        "C"
+       ],
+       [
+        "C",
+        "B"
+       ],
+       [
+        "B",
+        "O"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      "A matrix with a zero row, or two equal or proportional rows, has determinant $0$.",
+      "$\\det A=0$ exactly when columns are dependent, i.e. rank is less than $n$.",
+      "Permutation matrices have determinant equal to the sign of the permutation.",
+      "Cramer's rule is a formula, not an efficient algorithm for large systems."
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[1,2,3],[0,1,4],[5,6,0]], dtype=float)\nprint(round(np.linalg.det(A)))  # expect 1",
+     "caption": "Determinant of the cofactor example; expected output 1."
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Row operations used in elimination change the determinant in tracked ways: forgetting a sign flip from a swap, or a factor from scaling a row, is the standard mistake. Adding a multiple of one row to another is the safe operation that changes nothing."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Determinant of $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$?",
+     "back": "$ad-bc$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "front": "How do row swaps and row scaling affect det?",
+     "back": "A swap negates it; scaling a row by c multiplies it by c; adding a multiple of one row to another leaves it unchanged.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 18: Properties of determinants"
+      }
+     ]
+    },
+    {
+     "front": "$\\det(AB)$ equals what?",
+     "back": "$\\det A\\det B$; determinants multiply over products.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. D, §PDM"
+      }
+     ]
+    },
+    {
+     "front": "When is a square matrix invertible, via det?",
+     "back": "Exactly when its determinant is nonzero.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "front": "$\\det(cA)$ for $n\\times n$ $A$?",
+     "back": "$c^n\\det A$, one factor of $c$ per row.",
+     "sourceRefs": [
+      {
+       "synthesis": "Follows from linearity in each of the n rows."
+      }
+     ]
+    },
+    {
+     "front": "Geometric meaning of |det A|?",
+     "back": "The factor by which A scales volumes (areas in 2D); the sign records orientation.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 20: Cramer's rule, inverse, volume"
+      }
+     ]
+    },
+    {
+     "front": "Determinant of a triangular matrix?",
+     "back": "The product of its diagonal entries.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$\\det\\begin{pmatrix}3&1\\\\2&4\\end{pmatrix}$ equals:",
+     "options": [
+      "$5$, since $3+2=5$",
+      "$-10$, since $2-12=-10$",
+      "$14$, since $12+2=14$",
+      "$10$, since $12-2=10$"
+     ],
+     "answer": 3,
+     "explanation": "$ad-bc=3\\cdot4-1\\cdot2=10$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.1"
+      }
+     ]
+    },
+    {
+     "q": "Swapping two rows of a matrix:",
+     "options": [
+      "squares the determinant's value",
+      "negates the determinant's value",
+      "leaves the determinant unchanged",
+      "makes the determinant zero always"
+     ],
+     "answer": 1,
+     "explanation": "Alternating property: a swap flips the sign.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 18: Properties of determinants"
+      }
+     ]
+    },
+    {
+     "q": "If $\\det A=2$ and $\\det B=3$ (same size), $\\det(AB)$ is:",
+     "options": [
+      "$5$, by additivity of determinant",
+      "$1$, by cancellation of determinants",
+      "$6$, by multiplicativity of determinant",
+      "$8$, by cubing the smaller value"
+     ],
+     "answer": 2,
+     "explanation": "$\\det(AB)=\\det A\\det B=6$.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. D, §PDM"
+      }
+     ]
+    },
+    {
+     "q": "A square matrix with determinant $0$ is:",
+     "options": [
+      "singular, with dependent columns",
+      "invertible, with independent columns",
+      "diagonal, with zero diagonal entries",
+      "orthogonal, with orthonormal columns"
+     ],
+     "answer": 0,
+     "explanation": "Nonzero determinant is equivalent to invertibility.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "q": "$\\det(3I)$ for $2\\times2$ identity $I$ equals:",
+     "options": [
+      "$1$, since scaling changes nothing",
+      "$9$, since $3^2\\det I=9$ total",
+      "$3$, since $3\\det I=3$ total",
+      "$6$, since $2\\cdot3=6$ total"
+     ],
+     "answer": 1,
+     "explanation": "$\\det(cA)=c^n\\det A$ with $n=2$ gives $9$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original computation using row linearity."
+      }
+     ]
+    },
+    {
+     "q": "The area of the parallelogram spanned by $(1,0)$ and $(1,2)$ is:",
+     "options": [
+      "$3$, from adding coordinate entries",
+      "$\\sqrt5$, from the longer side length",
+      "$1$, from the base length alone",
+      "$2$, from $|\\det\\begin{pmatrix}1&1\\\\0&2\\end{pmatrix}|=2$"
+     ],
+     "answer": 3,
+     "explanation": "Area equals absolute determinant: $|1\\cdot2-1\\cdot0|=2$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 20: Cramer's rule, inverse, volume"
+      }
+     ]
+    },
+    {
+     "q": "Cramer's rule requires which condition?",
+     "options": [
+      "$A$ symmetric so entries mirror",
+      "$b=0$ so the system is homogeneous",
+      "$\\det A\\ne0$ so division is valid",
+      "$\\det A=0$ so columns are dependent"
+     ],
+     "answer": 2,
+     "explanation": "The formula divides by det A, so A must be invertible.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Compute $\\det\\begin{pmatrix}3&1&2\\\\0&2&1\\\\1&0&1\\end{pmatrix}$ by row reduction, tracking every swap and scaling, check the answer by cofactor expansion, and state whether the matrix is invertible.",
+     "rubric": [
+      "Row reduction to triangular form with swaps tracked",
+      "Determinant from the triangular diagonal with the swap sign applied",
+      "Cofactor expansion agrees, arithmetic gives determinant 3",
+      "Concludes invertible since determinant is nonzero"
+     ],
+     "solution": "Swap rows $1$ and $3$ (one sign flip): $\\begin{pmatrix}1&0&1\\\\0&2&1\\\\3&1&2\\end{pmatrix}$. Subtract $3$ times row $1$ from row $3$: $\\begin{pmatrix}1&0&1\\\\0&2&1\\\\0&1&-1\\end{pmatrix}$. Swap rows $2$ and $3$ (a second flip, cancelling the first): $\\begin{pmatrix}1&0&1\\\\0&1&-1\\\\0&2&1\\end{pmatrix}$, then subtract twice row $2$ from row $3$ to reach $\\begin{pmatrix}1&0&1\\\\0&1&-1\\\\0&0&3\\end{pmatrix}$. The diagonal product is $3$ and the two swaps cancel, so the determinant is $3$. Cofactor expansion along the first row agrees: $3(2\\cdot1-1\\cdot0)-1(0\\cdot1-1\\cdot1)+2(0\\cdot0-2\\cdot1)=6+1-4=3$. Nonzero, so the matrix is invertible.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 19: Determinant formulas and cofactors"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that a matrix with two equal rows has determinant $0$, using only the defining properties.",
+     "rubric": [
+      "Swaps the equal rows; matrix unchanged",
+      "Swap must negate the determinant",
+      "Concludes det = -det, hence det = 0"
+     ],
+     "solution": "Swapping the two equal rows leaves the matrix unchanged, so its determinant is unchanged. But the alternating property says a row swap negates the determinant. Hence $\\det A=-\\det A$, forcing $\\det A=0$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 9, §9C"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Use Cramer's rule to solve $3x+y=7$, $x+2y=4$.",
+     "rubric": [
+      "Computes coefficient determinant 5",
+      "Computes x = 10/5 = 2 and y = 5/5 = 1",
+      "Verifies the solution in both equations"
+     ],
+     "solution": "The coefficient determinant is $3\\cdot2-1\\cdot1=5$. Then $x=\\det\\begin{pmatrix}7&1\\\\4&2\\end{pmatrix}/5=(14-4)/5=2$ and $y=\\det\\begin{pmatrix}3&7\\\\1&4\\end{pmatrix}/5=(12-7)/5=1$. Check: $6+1=7$ and $2+2=4$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy determinant checks cofactor computations; exact values are derived by hand.",
+   "lecture": {
+    "shortOutline": [
+     "Volume scaling and sign",
+     "Defining properties",
+     "Row operation rules",
+     "Triangular matrices",
+     "Invertibility criterion",
+     "Cramer's rule and area"
+    ],
+    "deepOutline": [
+     "Flattening versus stretching",
+     "Signed volume intuition",
+     "Three defining properties",
+     "Two-by-two formula",
+     "Equal rows give zero",
+     "Row operations tracked",
+     "Cofactor expansion",
+     "Multiplicativity",
+     "Invertibility equivalence",
+     "Cramer's rule derived",
+     "Area and orientation",
+     "Why formulas are not algorithms"
+    ]
+   }
+  },
+  {
+   "id": "eigenvalues-and-eigenvectors",
+   "title": "Eigenvalues & eigenvectors",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "determinants",
+    "linear-maps-and-matrices"
+   ],
+   "entry": "Most vectors change direction when a transformation acts on them, but occasionally a vector is merely stretched, shrunk, or flipped, keeping its line. Those special directions are eigenvectors, and the stretch factor is the eigenvalue. They matter far beyond pure mathematics: vibration modes of a bridge, stable populations in ecology, ranking of web pages, and principal components of data are all eigenvector problems. Finding them reduces to solving a polynomial equation built from the determinant, then finding null spaces. This unit develops that machinery and the geometric reading of eigenvalues as the transformation's preferred axes, where its action becomes simple scaling.",
+   "objectives": [
+    "Define eigenvalues and eigenvectors and verify candidates",
+    "Compute characteristic polynomials and eigenvalues of small matrices",
+    "Find eigenspaces as null spaces of A - lambda I",
+    "Relate eigenvalues to trace, determinant, and triangular form"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Directions the map only stretches"
+    },
+    {
+     "type": "definition",
+     "title": "Eigenvalue and eigenvector",
+     "text": "A nonzero vector $v$ is an eigenvector of a square matrix $A$ (or linear map $T$) if $Av=\\lambda v$ for some scalar $\\lambda$, the eigenvalue. The eigenspace for $\\lambda$ is $\\ker(A-\\lambda I)$, which includes $0$ together with all eigenvectors for $\\lambda$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Characteristic equation",
+     "text": "$\\lambda$ is an eigenvalue of $A$ if and only if $\\det(A-\\lambda I)=0$. The polynomial $\\det(A-\\lambda I)$ (up to sign convention) is the characteristic polynomial; its degree is $n$ for an $n\\times n$ matrix, so over $\\mathbb{C}$ there are $n$ eigenvalues counting algebraic multiplicity.",
+     "proof": "$\\lambda$ is an eigenvalue exactly when $(A-\\lambda I)v=0$ has a nonzero solution, i.e. when $A-\\lambda I$ is singular, which by the determinant criterion is $\\det(A-\\lambda I)=0$. Expanding the determinant shows it is a polynomial in $\\lambda$ of degree $n$ with leading coefficient $(-1)^n$.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. E, §EE"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 21: Eigenvalues and eigenvectors"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A symmetric example",
+     "text": "For $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$, $\\det(A-\\lambda I)=(2-\\lambda)^2-1=\\lambda^2-4\\lambda+3=(\\lambda-3)(\\lambda-1)$. For $\\lambda=3$, $A-3I=\\begin{pmatrix}-1&1\\\\1&-1\\end{pmatrix}$ has null space spanned by $(1,1)$; indeed $A(1,1)=(3,3)$. For $\\lambda=1$, the eigenspace is spanned by $(1,-1)$, and $A(1,-1)=(1,-1)$. Note trace $4=3+1$ and determinant $3=3\\cdot1$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Two distinct eigenvalues",
+     "text": "For $A=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$, the characteristic polynomial is $(4-\\lambda)(3-\\lambda)-2=\\lambda^2-7\\lambda+10=(\\lambda-5)(\\lambda-2)$. For $\\lambda=5$: $A-5I=\\begin{pmatrix}-1&1\\\\2&-2\\end{pmatrix}$, null space spanned by $(1,1)$. For $\\lambda=2$: $A-2I=\\begin{pmatrix}2&1\\\\2&1\\end{pmatrix}$, null space spanned by $(1,-2)$. Trace $7=5+2$, determinant $10=5\\cdot2$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 21: Eigenvalues and eigenvectors"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Rotation has no real eigenvalues",
+     "text": "Rotation by $90^\\circ$, $A=\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}$, has characteristic polynomial $\\lambda^2+1$, so no real eigenvalues: no real direction is preserved. Over $\\mathbb{C}$ the eigenvalues are $\\pm i$, with eigenvector $(1,-i)$ for $\\lambda=i$ since $A(1,-i)=(i,1)=i(1,-i)$. Field matters: eigenvalue existence is guaranteed over $\\mathbb{C}$, not over $\\mathbb{R}$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Independence across eigenvalues",
+     "text": "Eigenvectors belonging to distinct eigenvalues are linearly independent. Hence a matrix with $n$ distinct eigenvalues (in the field) has a basis of eigenvectors.",
+     "proof": "Take a shortest dependence relation among such eigenvectors; applying $A$ and subtracting a multiple of the original relation produces a shorter one unless only one term remains, which is impossible since eigenvectors are nonzero. The contradiction shows independence.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A"
+      },
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. E, §PEE"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Eigenvalues do not add over matrix sums",
+     "text": "Eigenvalues of $A+B$ are not sums of eigenvalues of $A$ and $B$ in general, because $A$ and $B$ need not share eigenvectors. For instance $A=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$ and $B=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$ have eigenvalues $\\{1,0\\}$ and $\\{1,-1\\}$, but $A+B=\\begin{pmatrix}1&1\\\\1&0\\end{pmatrix}$ has characteristic polynomial $\\lambda^2-\\lambda-1$, eigenvalues $(1\\pm\\sqrt5)/2$, not pairwise sums.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original counterexample; characteristic polynomial recomputed directly."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Eigenvectors (1,1) and (1,-1) of the symmetric example: A stretches the first by 3 and fixes the second.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "V": [
+        1,
+        1
+       ],
+       "W": [
+        1,
+        -1
+       ],
+       "AV": [
+        3,
+        3
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "V"
+       ],
+       [
+        "O",
+        "W"
+       ],
+       [
+        "O",
+        "AV"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      "Eigenvalues of a triangular matrix are its diagonal entries.",
+      "$\\lambda=0$ is an eigenvalue iff $A$ is singular.",
+      "Over $\\mathbb{C}$, the eigenvalues of $A^k$ are $\\lambda^k$ for the eigenvalues $\\lambda$ of $A$ counted with algebraic multiplicity; over $\\mathbb{R}$ this can fail, since the $90^\\circ$ rotation has no real eigenvalues while its square has eigenvalue $-1$. If $A$ is invertible, the eigenvalues of $A^{-1}$ are $1/\\lambda$.",
+      "Sum of eigenvalues (with multiplicity, over $\\mathbb{C}$) is the trace; product is the determinant."
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[4,1],[2,3]], dtype=float)\nprint(np.sort(np.linalg.eigvals(A)))  # expect [2. 5.]",
+     "caption": "Eigenvalues of the worked example; expected output [2. 5.]."
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "The zero vector is never an eigenvector, even though it satisfies $A0=\\lambda0$ for every $\\lambda$; excluding it is what makes eigenvalues well defined. Also, algebraic multiplicity (root multiplicity) can exceed the eigenspace dimension, as the next unit shows."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define eigenvector and eigenvalue.",
+     "back": "Nonzero $v$ with $Av=\\lambda v$; $\\lambda$ is the eigenvalue, $v$ the eigenvector.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A"
+      }
+     ]
+    },
+    {
+     "front": "How are eigenvalues computed?",
+     "back": "Solve $\\det(A-\\lambda I)=0$, the characteristic equation.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. E, §EE"
+      }
+     ]
+    },
+    {
+     "front": "How is an eigenspace found?",
+     "back": "As $\\ker(A-\\lambda I)$, the null space for that $\\lambda$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 21: Eigenvalues and eigenvectors"
+      }
+     ]
+    },
+    {
+     "front": "Eigenvalues of a triangular matrix?",
+     "back": "Its diagonal entries.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "front": "Trace and determinant versus eigenvalues?",
+     "back": "Trace is the sum of eigenvalues, determinant the product, counting multiplicity over C.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "front": "Why does rotation by 90 degrees have no real eigenvalue?",
+     "back": "No real direction is preserved; its characteristic polynomial lambda^2+1 has no real roots.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A"
+      }
+     ]
+    },
+    {
+     "front": "Eigenvectors for distinct eigenvalues are?",
+     "back": "Linearly independent.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$v=(1,1)$ is an eigenvector of $\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$ with eigenvalue:",
+     "options": [
+      "$2$, since diagonal entries are $2$",
+      "$1$, since $A(1,1)=(1,1)$ holds",
+      "$3$, since $A(1,1)=(3,3)=3(1,1)$",
+      "$4$, since the trace equals $4$"
+     ],
+     "answer": 2,
+     "explanation": "$A(1,1)=(2+1,1+2)=(3,3)$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "q": "Eigenvalues are found by solving:",
+     "options": [
+      "$\\det(A-\\lambda I)=0$ for $\\lambda$",
+      "$\\det(A+\\lambda I)=1$ for $\\lambda$",
+      "$A\\lambda=\\lambda$ entrywise for $\\lambda$",
+      "$\\operatorname{tr}(A-\\lambda I)=0$ for $\\lambda$"
+     ],
+     "answer": 0,
+     "explanation": "Singularity of A - lambda I is exactly a nonzero solution of (A - lambda I)v = 0.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. E, §EE"
+      }
+     ]
+    },
+    {
+     "q": "Eigenvalues of $\\begin{pmatrix}5&9\\\\0&-2\\end{pmatrix}$ are:",
+     "options": [
+      "$9$ and $0$, the off-diagonal entries",
+      "$5$ and $2$, the magnitudes of the diagonal entries",
+      "$3$ and $-10$, from trace and determinant",
+      "$5$ and $-2$, the diagonal entries"
+     ],
+     "answer": 3,
+     "explanation": "Triangular matrices have diagonal entries as eigenvalues.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    },
+    {
+     "q": "$0$ is an eigenvalue of $A$ if and only if:",
+     "options": [
+      "$A$ is triangular, with zero diagonal",
+      "$A$ is singular, with nontrivial kernel",
+      "$A$ is invertible, with trivial kernel",
+      "$A$ is symmetric, with real spectrum"
+     ],
+     "answer": 1,
+     "explanation": "$Av=0$ for nonzero $v$ means $A$ is not invertible.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 21: Eigenvalues and eigenvectors"
+      }
+     ]
+    },
+    {
+     "q": "If $Av=4v$ with $v\\ne0$, then $A^2v$ equals:",
+     "options": [
+      "$2v$, taking a square root factor",
+      "$4v$, unchanged by second application",
+      "$8v$, doubling the stretch factor",
+      "$16v$, applying the stretch twice"
+     ],
+     "answer": 3,
+     "explanation": "$A^2v=A(4v)=4Av=16v$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Direct consequence of the eigenvector definition."
+      }
+     ]
+    },
+    {
+     "q": "A $3\\times3$ real matrix must have:",
+     "options": [
+      "no real eigenvalues in some cases",
+      "eigenvalues equal to its diagonal",
+      "at least one real eigenvalue always",
+      "three distinct real eigenvalues always"
+     ],
+     "answer": 2,
+     "explanation": "Its characteristic polynomial has odd degree $3$, so it has a real root.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5B"
+      }
+     ]
+    },
+    {
+     "q": "Eigenvectors for distinct eigenvalues are:",
+     "options": [
+      "linearly independent as a list",
+      "always scalar multiples of each other",
+      "always orthogonal to each other",
+      "dependent whenever there are three"
+     ],
+     "answer": 0,
+     "explanation": "Distinct-eigenvalue eigenvectors are independent; orthogonality needs symmetry.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find eigenvalues and eigenspaces of $A=\\begin{pmatrix}5&2\\\\2&2\\end{pmatrix}$.",
+     "rubric": [
+      "Characteristic polynomial lambda^2 - 7 lambda + 6",
+      "Eigenvalues 6 and 1",
+      "Eigenspaces spanned by (2,1) and (1,-2) respectively"
+     ],
+     "solution": "$\\det(A-\\lambda I)=(5-\\lambda)(2-\\lambda)-4=\\lambda^2-7\\lambda+6=(\\lambda-6)(\\lambda-1)$. For $\\lambda=6$, $A-6I=\\begin{pmatrix}-1&2\\\\2&-4\\end{pmatrix}$ gives $x=2y$, spanned by $(2,1)$; check $A(2,1)=(12,6)=6(2,1)$. For $\\lambda=1$, $A-I=\\begin{pmatrix}4&2\\\\2&1\\end{pmatrix}$ gives $y=-2x$, spanned by $(1,-2)$; check $A(1,-2)=(1,-2)$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 21: Eigenvalues and eigenvectors"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that eigenvectors $v_1,v_2$ for distinct eigenvalues $\\lambda_1\\ne\\lambda_2$ are linearly independent.",
+     "rubric": [
+      "Assumes c1 v1 + c2 v2 = 0",
+      "Applies A and subtracts lambda1 times the relation",
+      "Uses lambda2 - lambda1 nonzero and vi nonzero"
+     ],
+     "solution": "Suppose $c_1v_1+c_2v_2=0$. Applying $A$ gives $c_1\\lambda_1v_1+c_2\\lambda_2v_2=0$; subtracting $\\lambda_1$ times the first relation gives $c_2(\\lambda_2-\\lambda_1)v_2=0$. Since $\\lambda_2\\ne\\lambda_1$ and $v_2\\ne0$, $c_2=0$, and then $c_1v_1=0$ gives $c_1=0$. Hence they are independent.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Use Python to compute eigenvalues of $\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$ and verify $A(1,-1)=(1,-1)$.",
+     "rubric": [
+      "Uses np.linalg.eigvals and reports 1 and 3",
+      "Multiplies A by (1,-1)",
+      "Confirms the result equals (1,-1), eigenvalue 1"
+     ],
+     "solution": "NumPy reports eigenvalues $1$ and $3$ (order may vary). Direct multiplication gives $A(1,-1)=(2-1,1-2)=(1,-1)$, confirming $(1,-1)$ is an eigenvector with eigenvalue $1$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.1"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy eigvals cross-checks hand-computed characteristic polynomials.",
+   "lecture": {
+    "shortOutline": [
+     "Preferred directions",
+     "Eigenvalue definition",
+     "Characteristic equation",
+     "Eigenspaces as null spaces",
+     "Rotation and complex eigenvalues",
+     "Trace and determinant"
+    ],
+    "deepOutline": [
+     "Stretching without turning",
+     "Definition and zero excluded",
+     "Eigenspaces",
+     "Characteristic polynomial",
+     "Worked symmetric example",
+     "Worked nonsymmetric example",
+     "Triangular shortcut",
+     "Singularity and zero eigenvalue",
+     "Complex eigenvalues",
+     "Independence across eigenvalues",
+     "Powers and inverses",
+     "Preview of diagonalization"
+    ]
+   }
+  },
+  {
+   "id": "diagonalization-and-jordan-form",
+   "title": "Diagonalization & Jordan form",
+   "minutes": 180,
+   "accelerated": false,
+   "prereqs": [
+    "eigenvalues-and-eigenvectors"
+   ],
+   "entry": "If a transformation has a full basis of eigenvectors, then in that basis it does nothing but stretch each coordinate independently, the simplest possible behavior. Writing a matrix in that form is diagonalization, and it makes powers, exponentials, and long-term behavior easy to compute. Not every matrix is so cooperative: some lack enough eigenvectors, and those defective cases need a fallback. Jordan form is that fallback, the closest thing to diagonal that always exists over the complex numbers, with ones just above the diagonal (on the superdiagonal) marking exactly where eigenvectors run short. Together these forms classify matrices up to change of basis and explain repeated eigenvalues honestly.",
+   "objectives": [
+    "Diagonalize a matrix as A = P D P^{-1} and compute powers",
+    "Decide diagonalizability from eigenspace dimensions",
+    "Recognize defective matrices and Jordan blocks",
+    "State what Jordan form guarantees and what it does not"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Diagonal when possible, Jordan when necessary"
+    },
+    {
+     "type": "definition",
+     "title": "Diagonalizable",
+     "text": "A square matrix $A$ is diagonalizable if there is a basis of eigenvectors, equivalently $A=PDP^{-1}$ where columns of $P$ are eigenvectors and $D$ is diagonal with matching eigenvalues. Then $A^k=PD^kP^{-1}$, and $D^k$ just raises diagonal entries to the $k$-th power.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.2"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 22: Diagonalization and powers of A"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Diagonalizability criterion",
+     "text": "$A$ is diagonalizable (over a field where its characteristic polynomial splits) if and only if for every eigenvalue, geometric multiplicity (eigenspace dimension) equals algebraic multiplicity (multiplicity as a root). In particular, $n$ distinct eigenvalues guarantee diagonalizability, and a repeated eigenvalue is allowed provided its eigenspace is large enough.",
+     "proof": "Geometric multiplicity never exceeds algebraic multiplicity: extending a basis of the $\\lambda$-eigenspace to a basis of the whole space puts $A$ in block form $\\begin{pmatrix}\\lambda I&*\\\\0&B\\end{pmatrix}$, so $(\\lambda-t)^{\\text{geom}}$ divides the characteristic polynomial. Eigenspaces for distinct eigenvalues form a direct sum, so eigenvector bases of the eigenspaces combine into an independent list whose length is the sum of geometric multiplicities. This reaches $n$, giving a basis, exactly when each geometric multiplicity equals its algebraic multiplicity, since algebraic multiplicities sum to $n$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5D"
+      },
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. E, §SD"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Diagonalizing and powering",
+     "text": "For $A=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$ with eigenvalues $5,2$ and eigenvectors $(1,1),(1,-2)$, take $P=\\begin{pmatrix}1&1\\\\1&-2\\end{pmatrix}$ and $D=\\begin{pmatrix}5&0\\\\0&2\\end{pmatrix}$. Then $A=PDP^{-1}$, and $A^2=PD^2P^{-1}=\\begin{pmatrix}18&7\\\\14&11\\end{pmatrix}$, matching direct multiplication $A^2=\\begin{pmatrix}4\\cdot4+1\\cdot2&4\\cdot1+1\\cdot3\\\\2\\cdot4+3\\cdot2&2\\cdot1+3\\cdot3\\end{pmatrix}$. Large powers are now trivial: replace $25,4$ by $5^k,2^k$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 22: Diagonalization and powers of A"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Repeated eigenvalue, still diagonalizable",
+     "text": "The identity $I$ has only eigenvalue $1$ with algebraic multiplicity $n$, but its eigenspace is the whole space, geometric multiplicity $n$, so it is already diagonal. More generally any diagonal matrix, and any matrix similar to one, can have repeated eigenvalues without being defective.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5D"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "A defective matrix",
+     "text": "$A=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}$ has characteristic polynomial $(2-\\lambda)^2$, so $\\lambda=2$ has algebraic multiplicity $2$. But $A-2I=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$ has null space spanned only by $(1,0)$: geometric multiplicity $1<2$. There is no eigenvector basis, so $A$ is not diagonalizable. It is itself a single Jordan block.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.2"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 28: Similar matrices and Jordan form"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Jordan form and generalized eigenvectors",
+     "text": "A Jordan block $J_m(\\lambda)$ has $\\lambda$ on the diagonal, $1$s on the superdiagonal (the diagonal just above the main diagonal), and $0$s elsewhere. Over $\\mathbb{C}$, every square matrix is similar to a block-diagonal matrix of Jordan blocks, unique up to block order. A generalized eigenvector for $\\lambda$ is a nonzero vector $v$ with $(A-\\lambda I)^kv=0$ for some $k\\ge1$ (ordinary eigenvectors are the case $k=1$; the zero vector is excluded, just as for eigenvectors); chains of them fill the gap left by missing eigenvectors, e.g. for the defective example $(0,1)$ satisfies $(A-2I)(0,1)=(1,0)$, an eigenvector.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 8, §8A, §8C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 28: Similar matrices and Jordan form"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Powers of a Jordan block",
+     "text": "For $A=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}=2I+N$ with $N=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$ and $N^2=0$, the binomial theorem gives $A^k=2^kI+k2^{k-1}N=\\begin{pmatrix}2^k&k2^{k-1}\\\\0&2^k\\end{pmatrix}$. The extra factor $k$ is the fingerprint of defectiveness: growth is polynomial times exponential, not purely exponential.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Algebraic versus geometric multiplicity decides diagonalizability.",
+     "data": {
+      "headers": [
+       "Matrix",
+       "Eigenvalue",
+       "Algebraic mult.",
+       "Geometric mult.",
+       "Diagonalizable"
+      ],
+      "rows": [
+       [
+        "[[4,1],[2,3]]",
+        "5 and 2",
+        1,
+        1,
+        "yes"
+       ],
+       [
+        "Identity 2x2",
+        "1",
+        2,
+        2,
+        "yes"
+       ],
+       [
+        "[[2,1],[0,2]]",
+        "2",
+        2,
+        1,
+        "no"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      "Similar matrices share eigenvalues, characteristic polynomial, trace, determinant, and Jordan form.",
+      "Over $\\mathbb{C}$, diagonalizable matrices are dense among all matrices: tiny perturbations usually split repeated eigenvalues. Over $\\mathbb{R}$ this fails, since matrices near a $90^\\circ$ rotation all have non-real eigenvalues and so cannot be diagonalized over $\\mathbb{R}$.",
+      "Jordan form is theoretically complete but numerically unstable to compute; practical algorithms use Schur form instead.",
+      "Real symmetric matrices are always diagonalizable with orthogonal $P$, a later unit's spectral theorem. Complex symmetric is not enough: $\\begin{pmatrix}1&i\\\\i&-1\\end{pmatrix}$ is symmetric and nonzero but squares to $0$, so it is not diagonalizable; the complex analogue needs Hermitian, $A^*=A$."
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[4,1],[2,3]], dtype=float)\nP = np.array([[1,1],[1,-2]], dtype=float)\nD = np.diag([5,2])\nprint(np.round(P @ D @ np.linalg.inv(P)))  # expect [[4. 1.] [2. 3.]]",
+     "caption": "Reconstructing A from P D P inverse; expected output [[4. 1.] [2. 3.]]."
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Repeated eigenvalues do not by themselves block diagonalization; only a shortfall of eigenvectors does. Conversely, distinct eigenvalues guarantee diagonalizability but say nothing about orthogonality of eigenvectors, which needs symmetry."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Diagonalization formula and use?",
+     "back": "$A=PDP^{-1}$ with eigenvector columns in $P$; then $A^k=PD^kP^{-1}$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "front": "Algebraic versus geometric multiplicity?",
+     "back": "Algebraic: multiplicity as a characteristic root. Geometric: dimension of the eigenspace. Diagonalizable iff equal for every eigenvalue.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5D"
+      }
+     ]
+    },
+    {
+     "front": "Why is [[2,1],[0,2]] defective?",
+     "back": "Eigenvalue 2 has algebraic multiplicity 2 but eigenspace dimension 1, so no eigenvector basis exists.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 28: Similar matrices and Jordan form"
+      }
+     ]
+    },
+    {
+     "front": "What does Jordan form guarantee?",
+     "back": "Over C, every square matrix is similar to a block diagonal of Jordan blocks, unique up to block order.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 8, §8C"
+      }
+     ]
+    },
+    {
+     "front": "Generalized eigenvector definition?",
+     "back": "A nonzero vector $v$ with $(A-\\lambda I)^kv=0$ for some $k\\ge1$; chains of them end at ordinary eigenvectors. The zero vector is excluded.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 8, §8A"
+      }
+     ]
+    },
+    {
+     "front": "An $n\\times n$ matrix with $n$ distinct eigenvalues in the field implies?",
+     "back": "Diagonalizable over that field, since eigenvectors for distinct eigenvalues are independent and there are $n$ of them.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. E, §SD"
+      }
+     ]
+    },
+    {
+     "front": "Why avoid computing Jordan form numerically?",
+     "back": "It is discontinuous under perturbation: tiny errors can change block structure, so Schur form is used instead.",
+     "sourceRefs": [
+      {
+       "synthesis": "Standard numerical-linear-algebra caution, stated qualitatively."
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$A$ is diagonalizable if and only if it has:",
+     "options": [
+      "a basis consisting of eigenvectors",
+      "distinct eigenvalues with no repeats",
+      "a symmetric matrix of eigenvectors",
+      "eigenvalues that are all nonzero"
+     ],
+     "answer": 0,
+     "explanation": "An eigenvector basis is exactly the columns of P in A = P D P inverse.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "q": "For $A=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}$, geometric multiplicity of $2$ is:",
+     "options": [
+      "$2$, since the algebraic multiplicity is $2$",
+      "$2$, since the matrix is upper triangular",
+      "$1$, since the eigenspace is spanned by $(1,0)$",
+      "$0$, since $2$ is not an eigenvalue"
+     ],
+     "answer": 2,
+     "explanation": "$\\ker(A-2I)$ solves $y=0$, giving multiples of $(1,0)$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 28: Similar matrices and Jordan form"
+      }
+     ]
+    },
+    {
+     "q": "If $A=PDP^{-1}$, then $A^{10}$ equals:",
+     "options": [
+      "$10PDP^{-1}$ by linearity of powers",
+      "$PD^{10}P^{-1}$ with diagonal powers",
+      "$P^{10}D^{10}P^{-10}$ factorwise",
+      "$D^{10}$ alone, since $P$ cancels out"
+     ],
+     "answer": 1,
+     "explanation": "Inner $P^{-1}P$ factors cancel, leaving $PD^{10}P^{-1}$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 22: Diagonalization and powers of A"
+      }
+     ]
+    },
+    {
+     "q": "An $n\\times n$ matrix with $n$ distinct eigenvalues in the field is:",
+     "options": [
+      "necessarily orthogonal in its columns",
+      "similar to a single Jordan block",
+      "defective unless it is also symmetric",
+      "diagonalizable over the field"
+     ],
+     "answer": 3,
+     "explanation": "Distinct eigenvalues give n independent eigenvectors, hence an eigenvector basis; the eigenvalues must lie in the field for those eigenvectors to exist there.",
+     "sourceRefs": [
+      {
+       "source": "beezer-first-course-linear-algebra",
+       "locator": "ch. E, §SD"
+      }
+     ]
+    },
+    {
+     "q": "Jordan form exists for every square matrix over:",
+     "options": [
+      "$\\mathbb{Q}$, where roots are always rational",
+      "any field, with no conditions needed",
+      "$\\mathbb{C}$, where characteristic polynomials split",
+      "$\\mathbb{R}$, where rotations diagonalize"
+     ],
+     "answer": 2,
+     "explanation": "Existence needs the characteristic polynomial to split, guaranteed over C.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 8, §8C"
+      }
+     ]
+    },
+    {
+     "q": "Repeated eigenvalue with full eigenspace, like identity, is:",
+     "options": [
+      "diagonalizable despite the repetition",
+      "similar to one large Jordan block",
+      "defective because of the repetition",
+      "not diagonalizable over any field"
+     ],
+     "answer": 0,
+     "explanation": "Geometric multiplicity equals algebraic multiplicity for the identity.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5D"
+      }
+     ]
+    },
+    {
+     "q": "Similar matrices always share:",
+     "options": [
+      "entries, eigenvectors, and symmetry",
+      "eigenvalues, trace, and determinant",
+      "row sums, column sums, and entries",
+      "singular values in every case too"
+     ],
+     "answer": 1,
+     "explanation": "Similarity is change of basis; spectrum, trace, determinant are basis-independent.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 28: Similar matrices and Jordan form"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Diagonalize $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$: give $P$, $D$, and $A^k$ in factored form.",
+     "rubric": [
+      "Eigenvalues 3 and 1 with eigenvectors (1,1), (1,-1)",
+      "P columns are those eigenvectors, D = diag(3,1)",
+      "A^k = P diag(3^k, 1) P inverse"
+     ],
+     "solution": "Eigenvalues are $3$ and $1$ with eigenvectors $(1,1)$ and $(1,-1)$. Take $P=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$, $D=\\begin{pmatrix}3&0\\\\0&1\\end{pmatrix}$; then $A=PDP^{-1}$ and $A^k=P\\begin{pmatrix}3^k&0\\\\0&1\\end{pmatrix}P^{-1}$. (Explicitly, $A^k=\\tfrac12\\begin{pmatrix}3^k+1&3^k-1\\\\3^k-1&3^k+1\\end{pmatrix}$.)",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Show $\\begin{pmatrix}3&1\\\\0&3\\end{pmatrix}$ is not diagonalizable.",
+     "rubric": [
+      "Characteristic polynomial (3 - lambda)^2, algebraic multiplicity 2",
+      "Eigenspace is multiples of (1,0), dimension 1",
+      "Geometric < algebraic, so no eigenvector basis"
+     ],
+     "solution": "The only eigenvalue is $3$ with algebraic multiplicity $2$. The eigenspace $\\ker\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$ consists of multiples of $(1,0)$, dimension $1$. Since geometric multiplicity $1$ is less than algebraic multiplicity $2$, there is no basis of eigenvectors and the matrix is not diagonalizable; it is a single Jordan block.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5D"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Compute $\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}^3$ using the Jordan block power formula and verify by multiplication.",
+     "rubric": [
+      "Uses [[2^k, k 2^(k-1)],[0,2^k]] with k=3",
+      "Gets [[8,12],[0,8]]",
+      "Verifies by squaring then multiplying once more"
+     ],
+     "solution": "With $k=3$: $\\begin{pmatrix}8&3\\cdot4\\\\0&8\\end{pmatrix}=\\begin{pmatrix}8&12\\\\0&8\\end{pmatrix}$. Check: $A^2=\\begin{pmatrix}4&4\\\\0&4\\end{pmatrix}$, and $A^3=A^2A=\\begin{pmatrix}8&4+8\\\\0&8\\end{pmatrix}=\\begin{pmatrix}8&12\\\\0&8\\end{pmatrix}$, agreeing.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.2"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy verifies P D P inverse reconstruction; Jordan structure is determined exactly by hand.",
+   "lecture": {
+    "shortOutline": [
+     "Eigenvector bases",
+     "Diagonalization formula",
+     "Powers made easy",
+     "Multiplicities compared",
+     "Defective matrices",
+     "Jordan form fallback"
+    ],
+    "deepOutline": [
+     "Simplest possible action",
+     "Diagonalizable defined",
+     "Columns of P",
+     "Powers and exponentials",
+     "Algebraic multiplicity",
+     "Geometric multiplicity",
+     "Criterion proved in outline",
+     "Repeated but fine",
+     "Defective example",
+     "Generalized eigenvectors",
+     "Jordan blocks and uniqueness",
+     "Numerical caution"
+    ]
+   }
+  },
+  {
+   "id": "inner-products-and-orthogonality",
+   "title": "Inner products & orthogonality",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "vector-spaces-and-subspaces",
+    "linear-independence-basis-dimension"
+   ],
+   "entry": "Length and angle are not part of a bare vector space; they come from extra structure called an inner product, which assigns a number to each pair of vectors measuring how aligned they are. The familiar dot product is one example, but integrals of products of functions and weighted sums in statistics are others, and the same theorems govern all of them. Orthogonality, meaning inner product zero, is the algebraic form of perpendicularity, and it unlocks projections, best approximations, and orthonormal bases where coordinates become effortless. This unit builds that geometry carefully, since least squares, Fourier series, and the spectral theorem all rest on it.",
+   "objectives": [
+    "Verify inner product axioms on concrete examples",
+    "Compute norms, angles, and orthogonal projections",
+    "Apply Cauchy-Schwarz and Pythagoras correctly",
+    "Describe orthogonal complements and orthonormal coordinates"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Adding length and angle to algebra"
+    },
+    {
+     "type": "definition",
+     "title": "Inner product",
+     "text": "An inner product on a real vector space $V$ assigns $\\langle u,v\\rangle$ to each pair, linear in each argument, symmetric ($\\langle u,v\\rangle=\\langle v,u\\rangle$), and positive definite: $\\langle v,v\\rangle\\ge0$ with equality only for $v=0$. The norm is $\\|v\\|=\\sqrt{\\langle v,v\\rangle}$, and $u,v$ are orthogonal if $\\langle u,v\\rangle=0$. Over $\\mathbb{C}$, symmetry becomes conjugate symmetry ($\\langle u,v\\rangle=\\overline{\\langle v,u\\rangle}$) and the convention here is linearity in the first argument with conjugate linearity in the second; the projection and coordinate formulas below then hold verbatim over $\\mathbb{C}$, while angles are a real-only notion.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Cauchy-Schwarz and triangle inequalities",
+     "text": "For all $u,v$, $|\\langle u,v\\rangle|\\le\\|u\\|\\|v\\|$, with equality iff $u,v$ are linearly dependent. Consequently $\\|u+v\\|\\le\\|u\\|+\\|v\\|$, and, in the real case, the angle between nonzero vectors is defined by $\\cos\\theta=\\langle u,v\\rangle/(\\|u\\|\\|v\\|)$.",
+     "proof": "Written for the real case; over $\\mathbb{C}$ the same argument with $t=\\langle u,v\\rangle/\\|v\\|^2$ and $|\\langle u,v\\rangle|^2$ in place of $\\langle u,v\\rangle^2$ works verbatim. If $v=0$ both sides are $0$. Otherwise expand $0\\le\\|u-tv\\|^2=\\|u\\|^2-2t\\langle u,v\\rangle+t^2\\|v\\|^2$ and choose $t=\\langle u,v\\rangle/\\|v\\|^2$ to get $\\langle u,v\\rangle^2\\le\\|u\\|^2\\|v\\|^2$. Equality forces $\\|u-tv\\|=0$ for this $t$, so $u=tv$ and the two vectors are dependent (and $v=0$ is dependent trivially); conversely, substituting $u=tv$ shows dependent vectors give equality. The triangle inequality follows by expanding $\\|u+v\\|^2$ and bounding the cross term with Cauchy-Schwarz.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Pythagoras and projection",
+     "text": "If $u\\perp v$ then $\\|u+v\\|^2=\\|u\\|^2+\\|v\\|^2$. For nonzero $w$, the projection of $v$ onto the line spanned by $w$ is $\\operatorname{proj}_w v=\\frac{\\langle v,w\\rangle}{\\langle w,w\\rangle}w$, and the residual $v-\\operatorname{proj}_w v$ is orthogonal to $w$, making the projection the closest point of the line to $v$.",
+     "proof": "Expand $\\|u+v\\|^2=\\|u\\|^2+2\\langle u,v\\rangle+\\|v\\|^2$ and use orthogonality. For projection, $\\langle v-cw,w\\rangle=0$ forces $c=\\langle v,w\\rangle/\\langle w,w\\rangle$; closeness follows from Pythagoras applied to $v-cw$ split along and across the line.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 15: Projections onto subspaces"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Dot product computations",
+     "text": "For $u=(3,4)$, $\\|u\\|=\\sqrt{9+16}=5$. The angle between $(1,0)$ and $(1,1)$ satisfies $\\cos\\theta=1/(1\\cdot\\sqrt2)$, so $\\theta=45^\\circ$. The projection of $(2,3)$ onto $(1,1)$ is $\\frac{5}{2}(1,1)=(2.5,2.5)$, and the residual $(-0.5,0.5)$ is orthogonal to $(1,1)$ since $-0.5+0.5=0$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 14: Orthogonal vectors and subspaces"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Inner product of functions",
+     "text": "On continuous functions on $[0,1]$, $\\langle f,g\\rangle=\\int_0^1 f(x)g(x)\\,dx$ is an inner product, and each axiom is a property of the integral: linearity in each argument follows from linearity of integration, symmetry from $fg=gf$, and positive definiteness from $\\langle f,f\\rangle=\\int_0^1 f(x)^2dx\\ge0$, with equality only for $f=0$ — if a continuous $f$ were nonzero at some point, $f^2$ would be positive on a small interval around that point and the integral would be positive. For $f(x)=x$ and $g(x)=1$: $\\langle f,g\\rangle=\\int_0^1x\\,dx=\\tfrac12$, $\\|g\\|=1$, $\\|f\\|=\\sqrt{\\int_0^1x^2dx}=1/\\sqrt3$. Cauchy-Schwarz reads $\\tfrac12\\le1/\\sqrt3\\approx0.577$, which holds. The projection of $f$ onto constants is the constant $\\tfrac12$, the average value of $f$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Orthogonal complement and orthonormal bases",
+     "text": "The orthogonal complement of a subspace $W$ is $W^\\perp=\\{v:\\langle v,w\\rangle=0\\text{ for all }w\\in W\\}$. In finite dimensions $V=W\\oplus W^\\perp$ and $\\dim W+\\dim W^\\perp=\\dim V$. A basis is orthonormal if its vectors are pairwise orthogonal unit vectors; coordinates are then $v=\\sum_i\\langle v,e_i\\rangle e_i$ and $\\|v\\|^2=\\sum_i|\\langle v,e_i\\rangle|^2$ (Parseval; the absolute values matter over $\\mathbb{C}$).",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6C"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Orthogonal complement of a line",
+     "text": "In $\\mathbb{R}^2$ with the dot product, the complement of $\\operatorname{span}\\{(1,2)\\}$ is $\\operatorname{span}\\{(2,-1)\\}$, since $1\\cdot2+2\\cdot(-1)=0$ and dimensions $1+1=2$ account for the whole plane. Every vector splits uniquely into a part along $(1,2)$ and a part along $(2,-1)$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 14: Orthogonal vectors and subspaces"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "A bilinear form that is not an inner product",
+     "text": "On $\\mathbb{R}^2$, $\\langle u,v\\rangle=u_1v_1-u_2v_2$ is symmetric and bilinear but not positive definite: $\\langle(0,1),(0,1)\\rangle=-1<0$, and $\\langle(1,1),(1,1)\\rangle=0$ for a nonzero vector. Lengths and angles from Cauchy-Schwarz fail; such indefinite forms appear in relativity, not in normed geometry.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original counterexample isolating positive definiteness."
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Projection of (2,3) onto the line spanned by (1,1) is (2.5,2.5); the residual is perpendicular to the line.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "W": [
+        1,
+        1
+       ],
+       "V": [
+        2,
+        3
+       ],
+       "P": [
+        2.5,
+        2.5
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "W"
+       ],
+       [
+        "O",
+        "V"
+       ],
+       [
+        "V",
+        "P"
+       ],
+       [
+        "O",
+        "P"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "list",
+     "items": [
+      "Orthogonal nonzero vectors are automatically linearly independent.",
+      "Bessel's inequality: $\\sum_i|\\langle v,e_i\\rangle|^2\\le\\|v\\|^2$ for any orthonormal list.",
+      "Weighted dot products $\\sum_i w_i u_iv_i$ with every $w_i>0$ are inner products used in statistics: symmetry and bilinearity are term-by-term, and $\\sum_i w_i u_i^2=0$ forces every $u_i=0$ because each term is nonnegative.",
+      "Gram-Schmidt, next unit, manufactures orthonormal bases from arbitrary ones."
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nv = np.array([2.,3.]); w = np.array([1.,1.])\np = (v @ w) / (w @ w) * w\nprint(p, v - p)  # expect [2.5 2.5] [-0.5 0.5]",
+     "caption": "Projection onto span{(1,1)} and its orthogonal residual; expected output [2.5 2.5] [-0.5 0.5]."
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Orthogonality depends on the chosen inner product: vectors orthogonal for the dot product need not be orthogonal for a weighted one. Also, the projection formula divides by $\\langle w,w\\rangle$; omitting it is correct only when $w$ is already a unit vector."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Inner product axioms (real case)?",
+     "back": "Bilinear, symmetric, and positive definite: <v,v> >= 0 with equality only at v = 0.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "front": "Norm from inner product?",
+     "back": "$\\|v\\|=\\sqrt{\\langle v,v\\rangle}$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "front": "Cauchy-Schwarz inequality?",
+     "back": "$|\\langle u,v\\rangle|\\le\\|u\\|\\|v\\|$, equality iff dependent.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "front": "Projection onto span{w} formula?",
+     "back": "$\\frac{\\langle v,w\\rangle}{\\langle w,w\\rangle}w$, with residual orthogonal to $w$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "front": "Pythagorean theorem form?",
+     "back": "$u\\perp v$ implies $\\|u+v\\|^2=\\|u\\|^2+\\|v\\|^2$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "front": "Orthogonal complement dimension?",
+     "back": "$\\dim W+\\dim W^\\perp=\\dim V$ in finite dimensions, and $V=W\\oplus W^\\perp$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6C"
+      }
+     ]
+    },
+    {
+     "front": "Coordinates in an orthonormal basis?",
+     "back": "$v=\\sum_i\\langle v,e_i\\rangle e_i$; no system to solve.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$\\|(3,4)\\|$ under the dot product equals:",
+     "options": [
+      "$7$, since $3+4=7$ by addition",
+      "$5$, since $\\sqrt{9+16}=5$ exactly",
+      "$\\sqrt7$, since $\\sqrt{16-9}=\\sqrt7$",
+      "$25$, since $9+16=25$ exactly"
+     ],
+     "answer": 1,
+     "explanation": "$\\sqrt{3^2+4^2}=\\sqrt{25}=5$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 14: Orthogonal vectors and subspaces"
+      }
+     ]
+    },
+    {
+     "q": "Which pair is orthogonal under the dot product?",
+     "options": [
+      "$(1,2)$ and $(2,1)$",
+      "$(1,1)$ and $(1,1)$",
+      "$(2,0)$ and $(3,0)$",
+      "$(2,-1)$ and $(1,2)$"
+     ],
+     "answer": 3,
+     "explanation": "$2\\cdot1+(-1)\\cdot2=0$; the others have positive dot products.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.1"
+      }
+     ]
+    },
+    {
+     "q": "Cauchy-Schwarz says $|\\langle u,v\\rangle|$ is at most:",
+     "options": [
+      "$\\|u\\|\\|v\\|$, the product of norms",
+      "$|\\|u\\|-\\|v\\||$, the norm gap",
+      "$\\|u-v\\|$, the norm of difference",
+      "$\\|u\\|+\\|v\\|$, the sum of norms"
+     ],
+     "answer": 0,
+     "explanation": "$|\\langle u,v\\rangle|\\le\\|u\\|\\|v\\|$ with equality iff dependent.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "q": "Projection of $(4,0)$ onto $(1,1)$ is:",
+     "options": [
+      "$(2,0)$, since it halves the input",
+      "$(1,1)$, since it lands on the line",
+      "$(2,2)$, since coefficient is $4/2=2$",
+      "$(4,4)$, since coefficient is $4$ here"
+     ],
+     "answer": 2,
+     "explanation": "$\\frac{\\langle(4,0),(1,1)\\rangle}{\\langle(1,1),(1,1)\\rangle}(1,1)=\\frac42(1,1)=(2,2)$.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 15: Projections onto subspaces"
+      }
+     ]
+    },
+    {
+     "q": "If $u\\perp v$, $\\|u\\|=3$, $\\|v\\|=4$, then $\\|u+v\\|$ is:",
+     "options": [
+      "$5$, by Pythagoras $9+16=25$",
+      "$1$, by subtracting lengths $4-3$",
+      "$7$, by adding lengths $3+4$",
+      "$25$, by squaring the total length"
+     ],
+     "answer": 0,
+     "explanation": "$\\|u+v\\|^2=9+16=25$, so $\\|u+v\\|=5$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "q": "$\\langle f,g\\rangle=\\int_0^1fg$ for $f(x)=x$, $g(x)=x$ equals:",
+     "options": [
+      "$\\tfrac12$, from $\\int_0^1x\\,dx$ evaluated",
+      "$\\tfrac13$, from $\\int_0^1x^2dx$ evaluated",
+      "$1$, from evaluating at $x=1$ only",
+      "$\\tfrac14$, from squaring $\\tfrac12$ here"
+     ],
+     "answer": 1,
+     "explanation": "$\\int_0^1x^2\\,dx=[x^3/3]_0^1=1/3$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "q": "In an orthonormal basis, coordinate $i$ of $v$ is:",
+     "options": [
+      "$\\|v\\|/\\|e_i\\|$, a ratio of norms",
+      "found only by solving a full system",
+      "$\\langle v,e_i\\rangle^2$, a squared value",
+      "$\\langle v,e_i\\rangle$, a single inner product"
+     ],
+     "answer": 3,
+     "explanation": "Taking inner product with $e_i$ isolates coordinate $i$ by orthonormality.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Project $v=(3,1)$ onto $w=(1,2)$, and verify the residual is orthogonal to $w$.",
+     "rubric": [
+      "Coefficient <v,w>/<w,w> = 5/5 = 1",
+      "Projection is (1,2), residual is (2,-1)",
+      "Dot product of residual with w is 0"
+     ],
+     "solution": "$\\langle v,w\\rangle=3+2=5$ and $\\langle w,w\\rangle=5$, so the projection is $1\\cdot(1,2)=(1,2)$. The residual $(3,1)-(1,2)=(2,-1)$ satisfies $\\langle(2,-1),(1,2)\\rangle=2-2=0$, confirming orthogonality.",
+     "sourceRefs": [
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 15: Projections onto subspaces"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that a list of nonzero pairwise orthogonal vectors is linearly independent.",
+     "rubric": [
+      "Assumes a relation sum c_i v_i = 0",
+      "Takes inner product with v_j to isolate c_j",
+      "Uses <v_j,v_j> nonzero to conclude c_j = 0"
+     ],
+     "solution": "Suppose $\\sum_i c_iv_i=0$. Taking the inner product with $v_j$ kills every term except $i=j$ by orthogonality, leaving $c_j\\langle v_j,v_j\\rangle=0$. Since $v_j\\ne0$, $\\langle v_j,v_j\\rangle>0$, so $c_j=0$. This holds for each $j$, proving independence.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6B"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "With $\\langle f,g\\rangle=\\int_0^1fg\\,dx$, find the projection of $f(x)=x^2$ onto the constant function $1$.",
+     "rubric": [
+      "<f,1> = integral of x^2 = 1/3",
+      "<1,1> = 1",
+      "Projection is constant 1/3, the average value"
+     ],
+     "solution": "$\\langle f,1\\rangle=\\int_0^1x^2dx=\\tfrac13$ and $\\langle1,1\\rangle=1$, so the projection is $\\tfrac13\\cdot1$, the constant function $1/3$ — the average value of $x^2$ on $[0,1]$, and the best constant approximation in this inner product.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Verify that $\\langle u,v\\rangle=2u_1v_1+3u_2v_2$ is an inner product on $\\mathbb{R}^2$. Compute $\\|(1,1)\\|$ and give a nonzero vector orthogonal to $(1,1)$ in this inner product.",
+     "rubric": [
+      "Symmetry and bilinearity checked term by term",
+      "Positive definiteness: $2u_1^2+3u_2^2\\ge0$, zero only at $u=0$",
+      "Norm $\\sqrt5$ and an orthogonal vector such as $(3,-2)$"
+     ],
+     "solution": "Symmetry holds because $2u_1v_1+3u_2v_2=2v_1u_1+3v_2u_2$, and bilinearity holds because each term is a constant times a product of one coordinate from each vector. Also $\\langle u,u\\rangle=2u_1^2+3u_2^2\\ge0$, and this sum of nonnegative terms is $0$ only when $u_1=u_2=0$, so the form is positive definite and hence an inner product. Thus $\\|(1,1)\\|=\\sqrt{2+3}=\\sqrt5$. A vector $(a,b)$ is orthogonal to $(1,1)$ when $2a+3b=0$, for example $(3,-2)$, since $2\\cdot3+3\\cdot(-2)=0$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6A"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy dot products compute projections and residuals; function inner products are done by integration.",
+   "lecture": {
+    "shortOutline": [
+     "Length and angle added",
+     "Inner product axioms",
+     "Norms and orthogonality",
+     "Cauchy-Schwarz",
+     "Projection onto a line",
+     "Orthogonal complements"
+    ],
+    "deepOutline": [
+     "Why bare vector spaces lack geometry",
+     "Axioms and examples",
+     "Norms defined",
+     "Angles via cosine",
+     "Cauchy-Schwarz proved",
+     "Triangle inequality",
+     "Pythagoras",
+     "Projection formula",
+     "Closest point property",
+     "Function inner products",
+     "Orthogonal complements",
+     "Orthonormal coordinates"
+    ]
+   }
+  }
+ ]
+}

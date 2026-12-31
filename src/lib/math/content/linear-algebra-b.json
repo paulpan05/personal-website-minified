@@ -1,0 +1,4175 @@
+{
+ "section": {
+  "id": "linear-algebra",
+  "number": 5,
+  "title": "Linear Algebra",
+  "tagline": "Vectors, transformations, and the factorizations that make them computable",
+  "overview": "Linear algebra studies vector spaces, linear maps, and matrices as their coordinates. This section builds from bases and systems through eigenvalues and orthogonality to the SVD, then connects the theory to computation and data. Each unit pairs geometric intuition with exact statements and worked numeric examples.",
+  "normalWeeks": 8,
+  "acceleratedWeeks": 5
+ },
+ "sources": [
+  {
+   "id": "strang-introduction-to-linear-algebra",
+   "title": "Introduction to Linear Algebra (5th edition)",
+   "author": "Gilbert Strang",
+   "kind": "textbook",
+   "publisher": "Wellesley-Cambridge Press"
+  },
+  {
+   "id": "axler-linear-algebra-done-right",
+   "title": "Linear Algebra Done Right (4th edition)",
+   "author": "Sheldon Axler",
+   "kind": "open-textbook",
+   "publisher": "Springer (open access edition)"
+  },
+  {
+   "id": "golub-van-loan-matrix-computations",
+   "title": "Matrix Computations (4th edition)",
+   "author": "Gene H. Golub and Charles F. Van Loan",
+   "kind": "textbook",
+   "publisher": "Johns Hopkins University Press"
+  },
+  {
+   "id": "mit-1806-linear-algebra",
+   "title": "MIT 18.06 Linear Algebra",
+   "author": "Gilbert Strang",
+   "kind": "university-course",
+   "publisher": "MIT OpenCourseWare"
+  },
+  {
+   "id": "bishop-pattern-recognition-and-machine-learning",
+   "title": "Pattern Recognition and Machine Learning",
+   "author": "Christopher M. Bishop",
+   "kind": "textbook",
+   "publisher": "Springer"
+  }
+ ],
+ "units": [
+  {
+   "id": "gram-schmidt-and-qr",
+   "title": "Gram–Schmidt & QR",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "inner-products-and-orthogonality",
+    "linear-independence-basis-dimension"
+   ],
+   "entry": "Suppose several arrows point in partly overlapping directions and you want a clean set of perpendicular unit arrows that spans exactly the same flat space. Gram-Schmidt builds them one at a time: keep the first direction, then remove from each new vector every component along directions already chosen, and rescale what remains to length one. Nothing essential is lost, because each original vector is a combination of the new ones. Recording those combination coefficients gives the QR factorization of a matrix, a workhorse for solving equations, fitting data, and computing eigenvalues reliably in software.",
+   "objectives": [
+    "Run Gram-Schmidt on independent vectors and verify orthonormality",
+    "Read Q and R from the process and check A = QR",
+    "Explain why R is upper triangular and when its diagonal can vanish",
+    "Choose between classical, modified, and Householder QR on numerical grounds"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Removing overlap, one direction at a time"
+    },
+    {
+     "type": "para",
+     "text": "Work in $\\mathbb{R}^m$ with the standard dot product. Given linearly independent $a_1,\\dots,a_n$, set $v_1=a_1$ and $q_1=v_1/\\|v_1\\|$. For each later vector subtract its projections onto the orthonormal vectors already built: $$v_k=a_k-\\sum_{j<k}(q_j^T a_k)q_j,\\qquad q_k=v_k/\\|v_k\\|.$$ Independence is exactly what guarantees $v_k\\ne 0$: if the remainder vanished, $a_k$ would lie in the span of its predecessors.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Orthonormal set and QR factorization",
+     "text": "Vectors $q_1,\\dots,q_n$ are orthonormal when $q_i^Tq_j=1$ for $i=j$ and $0$ otherwise, equivalently $Q^TQ=I$ for $Q=[q_1\\ \\cdots\\ q_n]$. A QR factorization of an $m\\times n$ matrix $A$ writes $A=QR$ with $Q$ having orthonormal columns and $R$ upper triangular; in the reduced form $Q$ is $m\\times n$ and $R$ is $n\\times n$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Gram-Schmidt produces QR",
+     "text": "If $A$ has linearly independent columns, Gram-Schmidt yields $A=QR$ where $Q^TQ=I$, $R$ is upper triangular with positive diagonal entries $r_{kk}=\\|v_k\\|$, and $r_{jk}=q_j^Ta_k$ for $j<k$. The factorization with positive diagonal is unique.",
+     "proof": "Each $a_k$ equals $\\sum_{j<k}(q_j^Ta_k)q_j+\\|v_k\\|q_k$, which is column $k$ of $QR$; no $q_j$ with $j>k$ appears, so $R$ is upper triangular. For uniqueness, the first column forces $q_1$ up to sign and positivity fixes the sign; induct on later columns.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Two vectors in $\\mathbb{R}^3$",
+     "text": "Take $a_1=(1,1,0)$ and $a_2=(1,0,1)$. Then $q_1=(1,1,0)/\\sqrt{2}$ and $r_{11}=\\sqrt{2}$. Next $r_{12}=q_1^Ta_2=1/\\sqrt{2}$, so $v_2=a_2-(1/\\sqrt{2})q_1=(1/2,-1/2,1)$, with $\\|v_2\\|=\\sqrt{6}/2$. Hence $q_2=(1,-1,2)/\\sqrt{6}$ and $$A=\\begin{bmatrix}1&1\\\\1&0\\\\0&1\\end{bmatrix}=\\begin{bmatrix}1/\\sqrt{2}&1/\\sqrt{6}\\\\1/\\sqrt{2}&-1/\\sqrt{6}\\\\0&2/\\sqrt{6}\\end{bmatrix}\\begin{bmatrix}\\sqrt{2}&1/\\sqrt{2}\\\\0&\\sqrt{6}/2\\end{bmatrix}.$$ Multiplying the right side returns $A$ column by column, and $q_1^Tq_2=0$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Reading R as coordinates",
+     "text": "In the example, column 2 of $R$ says $a_2=(1/\\sqrt{2})q_1+(\\sqrt{6}/2)q_2$. Because the $q$'s are orthonormal, $\\|a_2\\|^2=1/2+6/4=2$, matching $1^2+0^2+1^2$. In general $A^TA=R^TR$, so $R$ is a triangular square root of the Gram matrix $A^TA$.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, orthogonalization"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Projecting onto the original $a_j$ instead of the finished orthonormal $q_j$, or forgetting to normalize the remainder $v_k$ before using it as $q_k$, breaks orthogonality. Rescaling an input $a_k$ by a nonzero constant before its step is harmless: it rescales the remainder by the same constant and normalization removes it. Subtract projections onto orthonormal vectors, then normalize the remainder; check $Q^TQ=I$ numerically rather than trusting the algebra."
+    },
+    {
+     "type": "counterexample",
+     "title": "Dependent input has no such QR with positive diagonal",
+     "text": "For $a_1=(1,0)$ and $a_2=(2,0)$, the remainder is $v_2=(2,0)-2(1,0)=0$, so there is no second direction to normalize. A QR factorization still exists with a zero diagonal entry in $R$, but $R$ is singular and the positive-diagonal uniqueness statement fails. The zero remainder is a feature: it detects dependence.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Two orthonormal directions in the plane: equal length, perpendicular, spanning the same space as any basis they came from.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "Q1": [
+        0.707,
+        0.707
+       ],
+       "Q2": [
+        0.707,
+        -0.707
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "Q1"
+       ],
+       [
+        "O",
+        "Q2"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "Numerically, classical Gram-Schmidt can lose orthogonality when columns are nearly dependent, because cancellation leaves a small remainder contaminated by rounding. Modified Gram-Schmidt subtracts one projection at a time and is more accurate; Householder reflections, the usual library default, are more accurate still and produce a full orthogonal $Q$. An algorithm is backward stable when its computed result is the exact result for a slightly perturbed input, with the perturbation comparable to rounding error relative to the size of the data; Householder QR has this property, which is why libraries prefer it. The mathematics is the same factorization; only the rounding behaviour differs.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, Householder and modified Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[1.,1.],[1.,0.],[0.,1.]])\nQ, R = np.linalg.qr(A)\nprint(np.round(Q.T @ Q, 10))\nprint(np.round(Q @ R, 10))",
+     "caption": "Expected output: the 2x2 identity, then A itself. Library signs for columns of Q may differ from the hand computation, with matching signs in R."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Orthonormal columns make coordinates easy: coordinates of $x$ in the span are $Q^Tx$.",
+      "$R$ records original vectors in the new basis; triangularity comes from building in order.",
+      "A zero remainder signals linear dependence, not a computational mistake."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "State the Gram-Schmidt step for $a_k$.",
+     "back": "Subtract projections onto earlier orthonormal vectors: $v_k=a_k-\\sum_{j<k}(q_j^Ta_k)q_j$, then $q_k=v_k/\\|v_k\\|$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "front": "What does $Q^TQ=I$ say entry by entry?",
+     "back": "Diagonal entries say each column has unit length; off-diagonal entries say distinct columns are perpendicular.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "front": "Why is $R$ upper triangular in $A=QR$?",
+     "back": "Column $a_k$ is built only from $q_1,\\dots,q_k$, so entries below row $k$ in column $k$ of $R$ are zero.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "front": "What is $r_{kk}$ in Gram-Schmidt QR?",
+     "back": "The length of the remainder $v_k$ after removing earlier components; positive exactly when columns so far are independent.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "front": "How do you solve $Ax=b$ from a QR factorization?",
+     "back": "For square nonsingular $A$, solve $Rx=Q^Tb$ by back substitution. For tall $A$ with linearly independent columns, $R$ is invertible and the same triangular solve gives the least-squares solution, which solves $Ax=b$ exactly only when the system is consistent; otherwise the residual $b-Ax$ is the nonzero component of $b$ perpendicular to the column space. If the columns are dependent, $R$ is singular and back substitution fails, so use column-pivoted QR or the SVD instead.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, least squares via QR"
+      }
+     ]
+    },
+    {
+     "front": "Classical vs modified Gram-Schmidt?",
+     "back": "Same exact-arithmetic result; modified subtracts projections sequentially and keeps orthogonality better in floating point.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, modified Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "front": "What identity links $R$ to $A^TA$?",
+     "back": "$A^TA=R^TQ^TQR=R^TR$, so $R$ is a triangular factor of the Gram matrix.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $a_1=(3,4)$, what is $q_1$ in Gram-Schmidt?",
+     "options": [
+      "$(4/5,3/5)$",
+      "$(3/5,4/5)$",
+      "$(3,4)/7$",
+      "$(1,1)/\\sqrt{2}$"
+     ],
+     "answer": 1,
+     "explanation": "$\\|a_1\\|=5$, so divide each component by 5.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "q": "If $q_1=(1,0)$ and $a_2=(2,3)$, the remainder $v_2$ is:",
+     "options": [
+      "$(2,0)$",
+      "$(0,2)$",
+      "$(2,3)$",
+      "$(0,3)$"
+     ],
+     "answer": 3,
+     "explanation": "Subtract the projection $2q_1=(2,0)$ from $(2,3)$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "q": "In reduced QR of a $5\\times 3$ matrix, the shapes are:",
+     "options": [
+      "$Q$ is $5\\times3$, $R$ is $3\\times3$",
+      "$Q$ is $3\\times5$, $R$ is $5\\times5$",
+      "$Q$ is $5\\times5$, $R$ is $5\\times3$",
+      "$Q$ is $3\\times3$, $R$ is $3\\times5$"
+     ],
+     "answer": 0,
+     "explanation": "Reduced $Q$ keeps one orthonormal column per column of $A$; $R$ is square triangular.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "q": "A zero remainder $v_k=0$ during Gram-Schmidt means:",
+     "options": [
+      "$a_k$ has length zero in every basis",
+      "the arithmetic must contain an error",
+      "$a_k$ lies in the span of earlier columns",
+      "$a_k$ is perpendicular to all earlier columns"
+     ],
+     "answer": 2,
+     "explanation": "Everything in $a_k$ was explained by earlier directions, which is linear dependence.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "q": "With $A=QR$ and $Q^TQ=I$, $A^TA$ equals:",
+     "options": [
+      "$R^TR$",
+      "$Q^TR$",
+      "$R^TQ$",
+      "$RR^T$"
+     ],
+     "answer": 0,
+     "explanation": "$A^TA=R^TQ^TQR=R^TR$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "q": "Which method is the usual numerically stable library QR?",
+     "options": [
+      "Normal equations formed explicitly",
+      "Householder reflections",
+      "Classical Gram-Schmidt without reorthogonalization",
+      "Power iteration on the Gram matrix"
+     ],
+     "answer": 1,
+     "explanation": "Householder QR is backward stable — its computed factors are exact for a slightly perturbed matrix, with the perturbation at rounding-error scale — and it is standard in libraries such as LAPACK.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, Householder QR"
+      }
+     ]
+    },
+    {
+     "q": "If $R$ has a zero diagonal entry, then $A$:",
+     "options": [
+      "has orthonormal columns",
+      "is necessarily square",
+      "has determinant one",
+      "has dependent columns"
+     ],
+     "answer": 3,
+     "explanation": "A zero $r_{kk}$ means column $k$ added no new direction, so columns are dependent.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Apply Gram-Schmidt to $a_1=(2,1,0)$, $a_2=(1,2,1)$ and write $A=QR$ explicitly, verifying $Q^TQ=I$ and $QR=A$.",
+     "rubric": [
+      "Correct $q_1$ and $r_{11}$",
+      "Projection $r_{12}$ and remainder $v_2$ shown",
+      "$q_2$ normalized correctly",
+      "Both verification products checked"
+     ],
+     "solution": "$q_1=(2,1,0)/\\sqrt5$ and $r_{11}=\\sqrt5$. Next $r_{12}=q_1^Ta_2=4/\\sqrt5$, so $v_2=a_2-(4/\\sqrt5)q_1=(-3/5,6/5,1)$, with $\\|v_2\\|=\\sqrt{70}/5$ and $q_2=(-3,6,5)/\\sqrt{70}$. Hence $R=[[\\sqrt5,4/\\sqrt5],[0,\\sqrt{70}/5]]$. Check: $q_1^Tq_2=(-6+6+0)/\\sqrt{350}=0$, both $q_i$ have unit norm, column 1 of $QR$ is $\\sqrt5\\,q_1=(2,1,0)=a_1$, and column 2 is $(4/\\sqrt5)q_1+(\\sqrt{70}/5)q_2=(8/5,4/5,0)+(-3/5,6/5,1)=(1,2,1)=a_2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $A=QR$ with $Q^TQ=I$ and $R$ upper triangular with positive diagonal, then the columns of $A$ are linearly independent and $\\|Ax\\|=\\|Rx\\|$ for all $x$.",
+     "rubric": [
+      "Uses positivity to show $R$ invertible or $Rx\\ne0$ for $x\\ne0$",
+      "Norm identity via $Q^TQ=I$",
+      "Independence concluded from $Ax=0$ forcing $x=0$"
+     ],
+     "solution": "For any $x$, $\\|Ax\\|^2=x^TR^TQ^TQRx=x^TR^TRx=\\|Rx\\|^2$. A triangular matrix with nonzero diagonal is invertible, so $Rx=0$ only for $x=0$; hence $Ax=0$ only for $x=0$, which says the columns of $A$ are linearly independent.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 17, orthogonal matrices and Gram-Schmidt"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "In Python with NumPy, compute QR for a random $6\\times3$ matrix with a fixed seed, and print $\\|Q^TQ-I\\|$ and $\\|QR-A\\|$ using the Frobenius norm. State what sizes you expect and why sign differences from a hand computation are acceptable.",
+     "rubric": [
+      "Fixed seed and correct shapes",
+      "Both residuals printed",
+      "Residuals near machine precision, not exactly zero",
+      "Sign convention explained"
+     ],
+     "solution": "Example: seed 0, $A$ from standard normal entries, $Q,R$ from numpy.linalg.qr. Both residuals should be around $10^{-16}$ to $10^{-15}$, because floating-point arithmetic rounds. Flipping the sign of a column of $Q$ and the matching row of $R$ leaves $QR$ unchanged, so signs need not match a hand computation; requiring positive diagonal of $R$ removes that freedom.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, orthogonalization"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python/NumPy QR check in practice; compare residuals and sign conventions.",
+   "lecture": {
+    "shortOutline": [
+     "Why orthonormal bases are easy",
+     "One Gram-Schmidt step",
+     "A worked example in three dimensions",
+     "Reading A = QR",
+     "Dependence and zero remainders",
+     "Numerical variants: modified and Householder",
+     "Solving systems with QR"
+    ],
+    "deepOutline": [
+     "Projections onto a direction",
+     "Building orthonormal sets in order",
+     "The worked example, slowly",
+     "R as coordinates in the new basis",
+     "Uniqueness with positive diagonal",
+     "Gram matrix identity A-transpose-A = R-transpose-R",
+     "Classical Gram-Schmidt and cancellation",
+     "Modified Gram-Schmidt",
+     "Householder reflections",
+     "Reduced versus full QR",
+     "QR for least squares preview",
+     "Checks: orthonormality and reconstruction"
+    ]
+   }
+  },
+  {
+   "id": "least-squares-and-projections",
+   "title": "Least squares & projections",
+   "minutes": 165,
+   "accelerated": true,
+   "prereqs": [
+    "gram-schmidt-and-qr",
+    "systems-rank-and-nullity"
+   ],
+   "entry": "Measurements rarely fit a simple model exactly: a straight line through scattered points will miss most of them. Least squares chooses the line, plane, or other model whose predictions are closest overall, where closeness means the sum of squared misses. Geometrically, the best prediction is the shadow, or projection, of the data vector onto the flat space of all predictions the model can make. That single picture explains the normal equations (the equations saying the residual is perpendicular to every model direction), and how the QR factorization from the previous unit solves fitting problems stably; the singular value decomposition, two units later, handles the rank-deficient cases.",
+   "objectives": [
+    "Set up a least-squares problem from data and a model",
+    "Derive and solve the normal equations",
+    "Use projection matrices and residual orthogonality",
+    "Recognize rank deficiency and explain why forming $A^TA$ can lose accuracy, so QR is preferred"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "The closest point in a subspace"
+    },
+    {
+     "type": "para",
+     "text": "For a subspace $W$ of $\\mathbb{R}^m$ and a vector $b$, the projection $p$ of $b$ onto $W$ is the point of $W$ nearest $b$. Its defining property is that the residual $b-p$ is perpendicular to every vector in $W$. If columns of $A$ span $W$ and $p=A\\hat x$, perpendicularity to each column gives $A^T(b-A\\hat x)=0$, the normal equations $A^TA\\hat x=A^Tb$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Least-squares solution and projection matrix",
+     "text": "A least-squares solution of $Ax=b$ minimizes $\\|Ax-b\\|^2$. When $A$ has independent columns, the projection matrix onto its column space is $P=A(A^TA)^{-1}A^T$; it satisfies $P^2=P$ and $P^T=P$, and $Pb$ is the closest point to $b$ in the column space.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Normal equations characterize least squares",
+     "text": "For any $A$ and $b$, $\\hat x$ minimizes $\\|Ax-b\\|^2$ if and only if $A^TA\\hat x=A^Tb$. The fitted vector $A\\hat x$ is always unique; $\\hat x$ itself is unique if and only if $A$ has linearly independent columns.",
+     "proof": "Write $f(x)=\\|Ax-b\\|^2$. Expanding around $\\hat x$ gives $f(\\hat x+h)=f(\\hat x)+2h^TA^T(A\\hat x-b)+\\|Ah\\|^2$. If the normal equations hold, the middle term vanishes and $f$ only grows. If they fail, a small $h$ in the direction $-A^T(A\\hat x-b)$ decreases $f$. Uniqueness of $A\\hat x$ is uniqueness of projection; $\\hat x$ can vary only by nullspace vectors.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Fitting a line",
+     "text": "Fit $y=c+dt$ to $(0,1),(1,2),(2,2),(3,4)$. Then $A$ has rows $[1\\ t]$ and $b=(1,2,2,4)$. Compute $A^TA=\\begin{bmatrix}4&6\\\\6&14\\end{bmatrix}$ and $A^Tb=(9,18)$. Solving gives $c=0.9$, $d=0.9$. Predictions are $(0.9,1.8,2.7,3.6)$, residuals $(0.1,0.2,-0.7,0.4)$, and squared error $0.01+0.04+0.49+0.16=0.70$. Check orthogonality: residuals sum to $0$, and $0(0.1)+1(0.2)+2(-0.7)+3(0.4)=0$, so the residual is perpendicular to both columns of $A$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Projection onto a line through the origin",
+     "text": "Project $b=(3,1)$ onto the span of $a=(1,1)$. The coefficient is $(a^Tb)/(a^Ta)=4/2=2$, so $p=(2,2)$ and the residual is $(1,-1)$, indeed perpendicular to $(1,1)$. Every other point $t(1,1)$ is farther: $\\|b-t a\\|^2=2(t-2)^2+2$, minimized at $t=2$ with value $2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Common error: Solving the normal equations squares the condition number: when $A$ has full column rank, $\\kappa(A^TA)=\\kappa(A)^2$, where $\\kappa$ is the ratio of largest to smallest singular value, defined in the SVD unit. For ill-conditioned $A$ this can destroy accuracy that QR would keep, and that the SVD (defined two units later) would expose directly. Normal equations are fine for small well-conditioned problems and for theory; production fitting usually uses QR or SVD."
+    },
+    {
+     "type": "counterexample",
+     "title": "Least squares need not be unique",
+     "text": "Fit $y=c+dt$ using only points at $t=1$, say $(1,2)$ and $(1,4)$. Both columns of $A$ equal $(1,1)$, so only $c+d$ is determined: the best fit needs $c+d=3$, and every $(c,d)$ with that sum gives residuals $(-1,1)$. The fitted values are unique; the parameters are not. Regularization or a minimum-norm choice is an extra decision, not something the data decides.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Projection of b = (3,1) onto the line spanned by (1,1): the residual to p = (2,2) is perpendicular to the line.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "P": [
+        2,
+        2
+       ],
+       "B": [
+        3,
+        1
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "P"
+       ],
+       [
+        "P",
+        "B"
+       ],
+       [
+        "O",
+        "B"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "With $A=QR$ and $A$ of full column rank, so that $R$ is invertible, the normal equations become $R\\hat x=Q^Tb$, solved by back substitution without forming $A^TA$; if the columns are dependent, $R$ is singular and that triangular solve is unavailable. With the SVD (the singular value decomposition, defined two units later), tiny singular values can be truncated or damped, which is how rank-deficient and noisy fits are handled. Weighted least squares replaces the dot product by $x^TWy$ for a positive definite weight matrix $W$, giving $A^TW A\\hat x=A^TWb$; the geometry is identical in the weighted inner product.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, least squares problems"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 12, §12.3"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[1.,0.],[1.,1.],[1.,2.],[1.,3.]])\nb = np.array([1.,2.,2.,4.])\nx, *_ = np.linalg.lstsq(A, b, rcond=None)\nprint(x, b - A @ x)",
+     "caption": "Expected output: coefficients [0.9 0.9] and residuals [0.1 0.2 -0.7 0.4], matching the hand computation."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Residual orthogonality $A^T(b-A\\hat x)=0$ is the testable signature of a correct fit.",
+      "Fitted values are unique even when parameters are not.",
+      "Choose the algorithm by accuracy needs: normal equations, then QR, then SVD (defined two units later) in increasing robustness."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What does a least-squares solution minimize?",
+     "back": "The sum of squared residuals $\\|Ax-b\\|^2$ over all $x$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "front": "State the normal equations.",
+     "back": "$A^TA\\hat x=A^Tb$, equivalently $A^T(b-A\\hat x)=0$: residual perpendicular to every column of $A$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "front": "Projection matrix onto column space of $A$ (independent columns)?",
+     "back": "$P=A(A^TA)^{-1}A^T$, symmetric and idempotent: $P^T=P$, $P^2=P$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "front": "When is the least-squares solution unique?",
+     "back": "Exactly when $A$ has linearly independent columns; fitted values $A\\hat x$ are unique regardless.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "front": "How does QR solve least squares?",
+     "back": "When $A$ has independent columns, $R$ is invertible: from $A=QR$, solve $R\\hat x=Q^Tb$ by back substitution, avoiding $A^TA$. With dependent columns $R$ is singular, so use column-pivoted QR or the SVD.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, least squares via QR"
+      }
+     ]
+    },
+    {
+     "front": "Why can normal equations lose accuracy?",
+     "back": "For full-column-rank $A$ they square the condition number, $\\kappa(A^TA)=\\kappa(A)^2$, amplifying rounding error.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, normal equations and conditioning"
+      }
+     ]
+    },
+    {
+     "front": "Projection of $b$ onto span of unit vector $q$?",
+     "back": "$(q^Tb)q$; the residual $b-(q^Tb)q$ is perpendicular to $q$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The residual at a least-squares optimum is:",
+     "options": [
+      "perpendicular to every column of $A$",
+      "parallel to every column of the matrix $A$",
+      "always the zero vector",
+      "equal to the fitted vector"
+     ],
+     "answer": 0,
+     "explanation": "Normal equations $A^T(b-A\\hat x)=0$ say exactly this.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "q": "Fitting a constant $c$ to values $2,4,9$ by least squares gives:",
+     "options": [
+      "$c=15$",
+      "$c=4$",
+      "$c=5$",
+      "$c=5.5$"
+     ],
+     "answer": 2,
+     "explanation": "The best constant is the mean $(2+4+9)/3=5$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "q": "An orthogonal projection matrix $P$ always satisfies:",
+     "options": [
+      "$P^2=0$ and $P^T=P$",
+      "$P^2=P$ and $P^T=P$",
+      "$P^{-1}=P^T$ and $\\det P=1$",
+      "$P^2=I$ and $P^T=-P$"
+     ],
+     "answer": 1,
+     "explanation": "Projecting twice changes nothing ($P^2=P$, which oblique projections also satisfy), and orthogonal projection is additionally symmetric ($P^T=P$).",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "q": "If $A$ has dependent columns, least squares still determines:",
+     "options": [
+      "the inverse of $A^TA$",
+      "a zero residual",
+      "each individual parameter value uniquely",
+      "the fitted values $A\\hat x$ uniquely"
+     ],
+     "answer": 3,
+     "explanation": "Projection onto the column space is unique; parameters vary by nullspace vectors.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "q": "Projecting $(3,1)$ onto the span of $(1,1)$ gives:",
+     "options": [
+      "$(1,1)$",
+      "$(3,3)$",
+      "$(2,2)$",
+      "$(4,0)$"
+     ],
+     "answer": 2,
+     "explanation": "Coefficient $(3+1)/2=2$ times $(1,1)$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "q": "Compared with QR, normal equations mainly risk:",
+     "options": [
+      "squaring the condition number",
+      "using too little memory for large systems",
+      "failing on square nonsingular systems",
+      "producing complex solutions"
+     ],
+     "answer": 0,
+     "explanation": "$\\kappa(A^TA)=\\kappa(A)^2$, which can lose about twice as many digits.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, conditioning"
+      }
+     ]
+    },
+    {
+     "q": "Weighted least squares with weights $W$ solves:",
+     "options": [
+      "$A^TAx=A^Tb$ unchanged",
+      "$A^TW Ax=A^TWb$",
+      "$A^TW^{-1}Ax=b$",
+      "$WAx=Wb$ exactly"
+     ],
+     "answer": 1,
+     "explanation": "Orthogonality in the weighted inner product gives $A^TW(b-Ax)=0$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 12, §12.3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Fit $y=c+dt$ to $(0,2),(1,3),(2,3),(3,6)$ by least squares. Give $c$, $d$, residuals, and squared error, and verify residual orthogonality.",
+     "rubric": [
+      "Correct $A$ and $b$",
+      "Normal equations formed and solved",
+      "Residuals and squared error correct",
+      "Orthogonality to both columns verified"
+     ],
+     "solution": "$A$ has rows $[1\\ t]$ and $b=(2,3,3,6)$, so $A^TA=[[4,6],[6,14]]$ and $A^Tb=(14,27)$. Solving gives $c=1.7$, $d=1.2$. Predictions are $(1.7,2.9,4.1,5.3)$, residuals $(0.3,0.1,-1.1,0.7)$, and squared error $0.09+0.01+1.21+0.49=1.80$. Residuals sum to zero and their dot product with $(0,1,2,3)$ is $0.1-2.2+2.1=0$, so the residual is perpendicular to both columns of $A$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 4, §4.2-4.3"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 15-16, projections and least squares"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that the projection $p$ of $b$ onto a subspace $W$ is the unique closest point of $W$ to $b$, using residual orthogonality.",
+     "rubric": [
+      "Decomposes $b-w$ via $p$",
+      "Pythagoras applied with perpendicular parts",
+      "Uniqueness concluded"
+     ],
+     "solution": "For any $w$ in $W$, write $b-w=(b-p)+(p-w)$. The first term is perpendicular to $W$ and the second lies in $W$, so Pythagoras gives $\\|b-w\\|^2=\\|b-p\\|^2+\\|p-w\\|^2\\ge\\|b-p\\|^2$, with equality only when $w=p$. Hence $p$ is the unique closest point.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 6, §6C"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Use NumPy lstsq to fit a quadratic $y=c+dt+et^2$ to points $(t,t^2+1)$ for $t=0,1,2,3$ with the last $y$ perturbed to $11$. Report coefficients and residuals, and check $A^T r$ is near zero.",
+     "rubric": [
+      "Design matrix with columns $1,t,t^2$",
+      "Coefficients and residuals reported",
+      "Orthogonality check near machine precision",
+      "Perturbation effect commented on"
+     ],
+     "solution": "One correct run gives coefficients $(1.05,-0.45,1.25)$ and residuals $(-0.05,0.15,-0.15,0.05)$; $A^Tr$ is near zero up to rounding. The single perturbed point pulls all three coefficients away from $(1,0,1)$, showing least squares spreads one outlier's error across the fit.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original numeric exercise; method from Strang ch. 4 and Golub-Van Loan ch. 5"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy lstsq practice with an orthogonality check on the residual.",
+   "lecture": {
+    "shortOutline": [
+     "When equations have no exact solution",
+     "Projection as closest point",
+     "Residual orthogonality",
+     "Normal equations",
+     "Fitting a line, fully worked",
+     "Uniqueness and rank deficiency",
+     "QR and SVD in practice"
+    ],
+    "deepOutline": [
+     "Overdetermined systems from data",
+     "Closest point in a subspace",
+     "Pythagoras and uniqueness of projection",
+     "Deriving the normal equations",
+     "The line fit with every number checked",
+     "Projection matrices: symmetric and idempotent",
+     "Rank-deficient fits and minimum norm",
+     "Conditioning and the squared condition number",
+     "Solving by QR",
+     "Solving and truncating by SVD",
+     "Weighted least squares",
+     "Outliers and what least squares assumes"
+    ]
+   }
+  },
+  {
+   "id": "spectral-theorem",
+   "title": "Spectral theorem",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "eigenvalues-and-eigenvectors",
+    "inner-products-and-orthogonality"
+   ],
+   "entry": "Some transformations stretch space along perpendicular axes without any rotation or shearing mixed in. The spectral theorem says exactly which matrices behave this way: the symmetric ones, where the entry in row i, column j equals the entry in row j, column i. Such a matrix has real stretching factors, called eigenvalues, and a full set of perpendicular directions, called eigenvectors. That is why symmetric matrices appear everywhere from vibrating strings to data analysis: their geometry is as simple as a transformation can be, and diagonalizing them is numerically trustworthy.",
+   "objectives": [
+    "State the spectral theorem for real symmetric and complex Hermitian matrices",
+    "Diagonalize a symmetric matrix with an orthogonal matrix",
+    "Use the Rayleigh quotient and variational characterization of eigenvalues",
+    "Explain why symmetry gives real eigenvalues and orthogonal eigenvectors"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Symmetry forces a perpendicular eigenbasis"
+    },
+    {
+     "type": "para",
+     "text": "A real matrix $A$ is symmetric when $A^T=A$. Its eigenvalues are automatically real and eigenvectors for distinct eigenvalues are automatically perpendicular. The spectral theorem strengthens this: even with repeated eigenvalues, a full orthonormal basis of eigenvectors exists, so $A=Q\\Lambda Q^T$ with $Q$ orthogonal and $\\Lambda$ diagonal.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Spectral decomposition",
+     "text": "A spectral decomposition of a symmetric $A$ is $A=Q\\Lambda Q^T=\\sum_i \\lambda_i q_iq_i^T$, where $q_i$ are orthonormal eigenvectors and $\\lambda_i$ the corresponding real eigenvalues. Each term $\\lambda_iq_iq_i^T$ is the stretch by $\\lambda_i$ along direction $q_i$ and zero on its perpendicular complement.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Spectral theorem (real and Hermitian forms)",
+     "text": "Every real symmetric matrix $A$ can be written $A=Q\\Lambda Q^T$ with $Q$ orthogonal and $\\Lambda$ real diagonal. Every complex Hermitian matrix ($A^*=A$) can be written $A=U\\Lambda U^*$ with $U$ unitary and $\\Lambda$ real diagonal.",
+     "proof": "For the real case, maximize the Rayleigh quotient $x^TAx$ over the unit sphere; compactness gives a maximizer $q_1$, and a Lagrange-multiplier or perturbation argument shows $Aq_1=\\lambda_1q_1$ with $\\lambda_1=q_1^TAq_1$ real. Symmetry makes the perpendicular complement of $q_1$ invariant under $A$, so restrict and induct. The Hermitian proof is the same with conjugate transposes.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Diagonalizing a symmetric matrix",
+     "text": "Let $A=\\begin{bmatrix}5&2\\\\2&2\\end{bmatrix}$. Its trace is $7$ and determinant $6$, so eigenvalues satisfy $\\lambda^2-7\\lambda+6=0$, giving $\\lambda=6$ and $\\lambda=1$. For $\\lambda=6$, $-x+2y=0$, so $q_1=(2,1)/\\sqrt5$. For $\\lambda=1$, $4x+2y=0$, so $q_2=(1,-2)/\\sqrt5$. These are perpendicular, and with $Q=[q_1\\ q_2]$, $A=Q\\operatorname{diag}(6,1)Q^T$. Geometrically $A$ stretches by $6$ along $(2,1)$ and by $1$ along $(1,-2)$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Rayleigh quotient bounds",
+     "text": "For the same $A$, $x^TAx/\\|x\\|^2$ always lies between $1$ and $6$. At $x=(1,0)$ the quotient is $5$; at $x=(0,1)$ it is $2$; the extremes occur exactly at the eigenvectors $(2,1)$ and $(1,-2)$. So the largest eigenvalue is the maximum stretch of the quadratic form on unit vectors.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§8.1, Properties and Decompositions (symmetric eigenvalue problems)"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Orthogonal eigenvectors are guaranteed for symmetric matrices, not in general. A diagonalizable non-symmetric matrix can have eigenvectors at a shallow angle, and nearly parallel eigenvectors make diagonalization ill-conditioned even when eigenvalues are tame."
+    },
+    {
+     "type": "counterexample",
+     "title": "A non-symmetric matrix can fail completely",
+     "text": "The matrix $\\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}$ has only eigenvalue $1$ and only one eigenvector direction, $(1,0)$; no eigenbasis exists at all. The rotation $\\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}$ has no real eigenvalues. Symmetry rules out both failures at once.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 5, §5A, §5D"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Eigenvector directions of [[5,2],[2,2]]: stretch by 6 along (2,1) and by 1 along (1,-2), perpendicular axes.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "Q1": [
+        2,
+        1
+       ],
+       "Q2": [
+        1,
+        -2
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "Q1"
+       ],
+       [
+        "O",
+        "Q2"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "Functions of a symmetric matrix are defined eigenvalue by eigenvalue: $f(A)=Q\\operatorname{diag}(f(\\lambda_i))Q^T$. This gives square roots of positive semidefinite matrices, exponentials for diffusion and Markov chains, and powers $A^k$ whose long-run behaviour is governed by the eigenvalue of largest absolute value. Numerically, symmetric eigenvalue problems are well conditioned: small symmetric perturbations move eigenvalues by at most the perturbation's operator norm (Weyl's inequality).",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 8, symmetric eigenvalue problem; ch. 9, functions of matrices"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[5.,2.],[2.,2.]])\nw, Q = np.linalg.eigh(A)\nprint(w)\nprint(np.round(Q.T @ Q, 10))\nprint(np.round(Q @ np.diag(w) @ Q.T, 10))",
+     "caption": "Expected output: eigenvalues [1. 6.] in ascending order, the identity, and A reconstructed. eigh assumes symmetry and uses only one triangle."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Symmetric means real eigenvalues and an orthonormal eigenbasis, always.",
+      "$A=\\sum \\lambda_iq_iq_i^T$ separates the action into perpendicular rank-one stretches.",
+      "Extremal eigenvalues are extrema of the Rayleigh quotient."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "State the real spectral theorem.",
+     "back": "Symmetric $A$ equals $Q\\Lambda Q^T$ with $Q$ orthogonal and $\\Lambda$ real diagonal.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "front": "Why are eigenvalues of a symmetric matrix real?",
+     "back": "For eigenvector $x$ (possibly complex), $\\lambda\\|x\\|^2=x^*Ax$ and the right side equals its own conjugate when $A$ is Hermitian, so $\\lambda$ is real.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "front": "Eigenvectors for distinct eigenvalues of symmetric $A$?",
+     "back": "They are perpendicular: $\\lambda x^Ty=(Ax)^Ty=x^TAy=\\mu x^Ty$ forces $x^Ty=0$ when $\\lambda\\ne\\mu$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "front": "What is the Rayleigh quotient and its range?",
+     "back": "$x^TAx/\\|x\\|^2$; for symmetric $A$ it ranges between the smallest and largest eigenvalues.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§8.1, Properties and Decompositions (symmetric eigenvalue problems)"
+      }
+     ]
+    },
+    {
+     "front": "Write $A$ as a sum of rank-one terms.",
+     "back": "$A=\\sum_i\\lambda_iq_iq_i^T$ with orthonormal eigenvectors $q_i$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "front": "Hermitian version of the theorem?",
+     "back": "$A=U\\Lambda U^*$ with $U$ unitary and $\\Lambda$ real diagonal, when $A^*=A$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      }
+     ]
+    },
+    {
+     "front": "How are functions $f(A)$ defined for symmetric $A$?",
+     "back": "Apply $f$ to each eigenvalue: $f(A)=Q\\operatorname{diag}(f(\\lambda_i))Q^T$.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 9, §9.1, functions of matrices by eigenvalue methods"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Every real symmetric matrix has:",
+     "options": [
+      "determinant equal to one",
+      "complex eigenvalues in conjugate pairs",
+      "a full orthonormal eigenbasis",
+      "exactly one eigenvector direction"
+     ],
+     "answer": 2,
+     "explanation": "That is the spectral theorem.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "q": "Eigenvalues of $\\begin{bmatrix}5&2\\\\2&2\\end{bmatrix}$ are:",
+     "options": [
+      "$6$ and $1$",
+      "$3$ and $4$",
+      "$7$ and $0$",
+      "$5$ and $2$"
+     ],
+     "answer": 0,
+     "explanation": "Trace $7$ and determinant $6$ give roots $6$ and $1$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "q": "For symmetric $A$, eigenvectors with distinct eigenvalues are:",
+     "options": [
+      "never perpendicular",
+      "equal in length",
+      "always parallel",
+      "perpendicular"
+     ],
+     "answer": 3,
+     "explanation": "The identity $(\\lambda-\\mu)x^Ty=0$ forces orthogonality.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "q": "The largest eigenvalue of symmetric $A$ equals:",
+     "options": [
+      "the trace of $A$ divided by $n$",
+      "the maximum of $x^TAx$ over unit $x$",
+      "the largest absolute entry appearing in $A$",
+      "the determinant of $A$"
+     ],
+     "answer": 1,
+     "explanation": "Rayleigh quotient maximum, attained at a top eigenvector.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§8.1, Properties and Decompositions (symmetric eigenvalue problems)"
+      }
+     ]
+    },
+    {
+     "q": "Which matrix is guaranteed a real orthonormal eigenbasis?",
+     "options": [
+      "$\\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}$",
+      "$\\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&2\\\\0&3\\end{bmatrix}$",
+      "$\\begin{bmatrix}2&1\\\\1&2\\end{bmatrix}$"
+     ],
+     "answer": 3,
+     "explanation": "Only $\\begin{bmatrix}2&1\\\\1&2\\end{bmatrix}$ is real symmetric, so the spectral theorem guarantees it a real orthonormal eigenbasis. The rotation $\\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}$ has no real eigenvectors at all (its orthonormal eigenbasis is complex). The defective $\\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}$ has only one eigenvector direction, so it has no eigenbasis. The triangular $\\begin{bmatrix}1&2\\\\0&3\\end{bmatrix}$ has eigenvectors $(1,0)$ and $(1,1)$, which are not perpendicular.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "q": "If $A=Q\\Lambda Q^T$ is symmetric, $A^2$ equals:",
+     "options": [
+      "$Q\\Lambda Q^T$ unchanged",
+      "$\\Lambda^2$ in the original basis",
+      "$Q\\Lambda^2Q^T$",
+      "$Q^2\\Lambda^2(Q^T)^2$ only"
+     ],
+     "answer": 2,
+     "explanation": "Middle factors cancel: $Q^TQ=I$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "q": "A Hermitian matrix satisfies:",
+     "options": [
+      "$A^*=A$, conjugate transpose equals itself",
+      "all entries are real numbers",
+      "$A^T=-A$ with all entries real numbers",
+      "$A^{-1}=A^T$ together with $\\det A=1$"
+     ],
+     "answer": 0,
+     "explanation": "Hermitian is the complex analogue of symmetric.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7A"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Diagonalize $A=\\begin{bmatrix}5&3\\\\3&5\\end{bmatrix}$ with an orthogonal $Q$, and verify $Q^TAQ$ is diagonal.",
+     "rubric": [
+      "Eigenvalues found",
+      "Unit eigenvectors, mutually perpendicular",
+      "$Q$ assembled with matching order",
+      "Verification product shown"
+     ],
+     "solution": "Trace $10$ and determinant $16$ give eigenvalues $8$ and $2$. For $\\lambda=8$, $-3x+3y=0$, so $q_1=(1,1)/\\sqrt2$; for $\\lambda=2$, $3x+3y=0$, so $q_2=(1,-1)/\\sqrt2$. These are perpendicular unit vectors, and with $Q=[q_1\\ q_2]$, $Q^TAQ=\\operatorname{diag}(8,2)$; equivalently $AQ=Q\\operatorname{diag}(8,2)$ column by column, since $A(1,1)=(8,8)=8(1,1)$ and $A(1,-1)=(2,-2)=2(1,-1)$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove eigenvectors of a real symmetric matrix for distinct eigenvalues are perpendicular, and that all eigenvalues are real.",
+     "rubric": [
+      "Uses $A^T=A$ in the inner-product identity",
+      "Handles possibly complex eigenvectors for reality",
+      "Concludes both statements"
+     ],
+     "solution": "If $Ax=\\lambda x$ and $Ay=\\mu y$ with real vectors, then $\\lambda x^Ty=(Ax)^Ty=x^TA^Ty=x^TAy=\\mu x^Ty$, so $(\\lambda-\\mu)x^Ty=0$ and $x^Ty=0$ when $\\lambda\\ne\\mu$. For reality, allow complex $x\\ne0$: $\\lambda x^*x=x^*Ax$, and conjugating gives $\\bar\\lambda x^*x=x^*A^*x=x^*Ax$ since $A$ real symmetric is Hermitian. Hence $\\lambda=\\bar\\lambda$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7B"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.4"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 25, symmetric matrices and positive definiteness"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Use numpy.linalg.eigh on a random symmetric $5\\times5$ matrix (seed fixed, symmetrize a random matrix). Verify orthonormality of eigenvectors and reconstruction of $A$, and compare eigenvalues with numpy.linalg.eigvals sorted.",
+     "rubric": [
+      "Matrix explicitly symmetrized",
+      "eigh used, ascending order noted",
+      "Orthonormality and reconstruction residuals small",
+      "Comparison with general eigensolver reported"
+     ],
+     "solution": "Residuals $\\|Q^TQ-I\\|$ and $\\|Q\\Lambda Q^T-A\\|$ should be near $10^{-15}$. General eigvals returns the same real values up to rounding, possibly with tiny imaginary parts and in arbitrary order; eigh exploits symmetry for speed, reality, and orthonormal vectors.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 8, symmetric eigenvalue problem"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy eigh practice; symmetry is exploited, not merely checked.",
+   "lecture": {
+    "shortOutline": [
+     "Symmetric matrices as pure stretch",
+     "Real eigenvalues, perpendicular eigenvectors",
+     "The spectral theorem stated",
+     "Diagonalizing [[5,2],[2,2]]",
+     "Rayleigh quotient intuition",
+     "What fails without symmetry",
+     "Why numerics loves symmetry"
+    ],
+    "deepOutline": [
+     "Stretch, rotation, and shear separated",
+     "Reality of eigenvalues",
+     "Orthogonality for distinct eigenvalues",
+     "Maximizing the Rayleigh quotient",
+     "Invariant perpendicular complement and induction",
+     "Repeated eigenvalues still give a full basis",
+     "Rank-one spectral expansion",
+     "Functions of symmetric matrices",
+     "Powers and long-run behaviour",
+     "Weyl perturbation bound",
+     "Hermitian matrices over the complex numbers",
+     "eigh in practice"
+    ]
+   }
+  },
+  {
+   "id": "svd-and-low-rank-approximation",
+   "title": "SVD & low-rank approximation",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "spectral-theorem",
+    "gram-schmidt-and-qr"
+   ],
+   "entry": "Any matrix, however irregular, secretly does three simple things: rotate or reflect, stretch along perpendicular axes, then rotate or reflect again. The singular value decomposition, or SVD, makes that precise and ranks the stretches from largest to smallest. Keeping only the largest few stretches gives the best possible simplified version of the matrix with that budget, which is how images are compressed, noisy data is cleaned, and recommendation systems guess ratings. It is arguably the single most useful factorization in applied mathematics, and this unit builds it from the spectral theorem.",
+   "objectives": [
+    "State the SVD with correct shapes and ordering of singular values",
+    "Compute an SVD for a small matrix via A-transpose-A",
+    "Use Eckart-Young to get best low-rank approximations and their errors",
+    "Interpret singular values as gains, rank, and conditioning"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Every matrix is rotate, stretch, rotate"
+    },
+    {
+     "type": "para",
+     "text": "For any real $m\\times n$ matrix $A$ there are orthonormal bases in which $A$ acts diagonally: $A=U\\Sigma V^T$, where $U$ and $V$ have orthonormal columns, $\\Sigma$ is diagonal with singular values $\\sigma_1\\ge\\sigma_2\\ge\\cdots\\ge0$, and $Av_i=\\sigma_iu_i$. The $v_i$ are eigenvectors of $A^TA$ with eigenvalues $\\sigma_i^2$; the $u_i$ are eigenvectors of $AA^T$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Singular values and rank",
+     "text": "The singular values of $A$ are the nonnegative square roots of the eigenvalues of $A^TA$, sorted decreasingly. The number of strictly positive singular values equals the rank of $A$. For a full-column-rank matrix $A$ — in particular for invertible square $A$ — the condition number is $\\kappa(A)=\\sigma_{\\max}/\\sigma_{\\min}$, where $\\sigma_{\\min}$ is the smallest of its $n$ singular values, hence positive; this is the definition the least-squares unit uses for tall matrices, and it gives $\\kappa(A^TA)=\\kappa(A)^2$ because the eigenvalues of $A^TA$ are the $\\sigma_i^2$. A rank-deficient matrix has $\\sigma_{\\min}=0$ and condition number $\\infty$ by convention. Two matrix norms recur below: the Frobenius norm $\\|A\\|_F=\\sqrt{\\sum_{i,j}a_{ij}^2}=\\sqrt{\\sum_i\\sigma_i^2}$, the root-sum-square of all entries, and the operator norm $\\|A\\|_2=\\max_{\\|x\\|=1}\\|Ax\\|=\\sigma_1$, the largest stretch applied to any unit vector.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.6, The Sensitivity of Square Systems"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Existence of the SVD and Eckart-Young",
+     "text": "Every real matrix has an SVD $A=U\\Sigma V^T$ as above. For each $k$, the truncated sum $A_k=\\sum_{i\\le k}\\sigma_iu_iv_i^T$ is a best rank-at-most-$k$ approximation to $A$ in both Frobenius and operator norm, with errors $\\|A-A_k\\|_F=\\sqrt{\\sum_{i>k}\\sigma_i^2}$ and $\\|A-A_k\\|_2=\\sigma_{k+1}$.",
+     "proof": "Apply the spectral theorem to symmetric $A^TA$ to get orthonormal $v_i$ and $\\sigma_i^2\\ge0$; for $\\sigma_i>0$ set $u_i=Av_i/\\sigma_i$, which are orthonormal since $u_i^Tu_j=v_i^TA^TAv_j/(\\sigma_i\\sigma_j)=\\delta_{ij}$, then extend to bases. Eckart-Young follows because any rank-$k$ matrix annihilates some unit vector in the span of $v_1,\\dots,v_{k+1}$, forcing error at least $\\sigma_{k+1}$ in operator norm, and a dimension-counting version gives the Frobenius bound; truncation attains both.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "SVD of a rectangular matrix",
+     "text": "Let $A=\\begin{bmatrix}1&0\\\\0&1\\\\1&1\\end{bmatrix}$. Then $A^TA=\\begin{bmatrix}2&1\\\\1&2\\end{bmatrix}$ with eigenvalues $3,1$ and unit eigenvectors $v_1=(1,1)/\\sqrt2$, $v_2=(1,-1)/\\sqrt2$. So $\\sigma_1=\\sqrt3$, $\\sigma_2=1$, and $u_1=Av_1/\\sqrt3=(1,1,2)/\\sqrt6$, $u_2=Av_2=(1,-1,0)/\\sqrt2$. The rank-one approximation is $A_1=\\sqrt3\\,u_1v_1^T=\\begin{bmatrix}1/2&1/2\\\\1/2&1/2\\\\1&1\\end{bmatrix}$, with Frobenius error $\\sigma_2=1$; since $\\|A\\|_F=2$, one rank captures $3/4$ of the squared energy.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Singular values are gains",
+     "text": "For $A=\\operatorname{diag}(1,0.01)$, singular values are $1$ and $0.01$: some unit input is stretched by $1$, another shrunk to $0.01$, and solving $Ax=b$ can amplify errors by $\\kappa=100$. Eigenvalues tell the same story here only because $A$ is diagonal; for $\\begin{bmatrix}0&2\\\\0&0\\end{bmatrix}$ both eigenvalues are $0$ yet $\\sigma_1=2$, and the matrix plainly stretches $(0,1)$ to length $2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Singular values are not eigenvalues except in special cases such as symmetric positive semidefinite matrices, where they coincide. For general $A$, eigenvalues can be complex or misleadingly small while singular values measure actual stretching."
+    },
+    {
+     "type": "counterexample",
+     "title": "Low rank is not always a good summary",
+     "text": "For the identity $I_4$, all singular values equal $1$, so the best rank-$2$ approximation still has Frobenius error $\\sqrt2$ out of $\\|I_4\\|_F=2$: half the energy is lost. Compression works when singular values decay; flat spectra mean the matrix genuinely uses all its dimensions.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Singular values and best-approximation errors for the worked rectangular example.",
+     "data": {
+      "headers": [
+       "Approximation",
+       "Rank",
+       "Frobenius error",
+       "Squared energy kept"
+      ],
+      "rows": [
+       [
+        "Zero matrix",
+        0,
+        2,
+        "0%"
+       ],
+       [
+        "Truncated SVD",
+        1,
+        1,
+        "75%"
+       ],
+       [
+        "Full matrix",
+        2,
+        0,
+        "100%"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "Storage explains the appeal: a rank-$k$ approximation of an $m\\times n$ matrix needs about $k(m+n)$ numbers instead of $mn$. The same truncation denoises data when signal concentrates in top singular directions and noise spreads evenly, and it defines principal component analysis: top right singular vectors of centered data are the directions of greatest variance.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "synthesis": "Synthesis connecting SVD truncation to PCA, developed in the data and ML unit"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[1.,0.],[0.,1.],[1.,1.]])\nU, s, Vt = np.linalg.svd(A, full_matrices=False)\nA1 = s[0] * np.outer(U[:,0], Vt[0])\nprint(s)\nprint(np.round(A1, 10), np.linalg.norm(A - A1))",
+     "caption": "Expected output: singular values [1.73205081 1.], the rank-one matrix with rows [0.5 0.5], [0.5 0.5], [1. 1.], and error 1.0 up to sign conventions in U and Vt."
+    },
+    {
+     "type": "list",
+     "items": [
+      "$A=\\sum\\sigma_iu_iv_i^T$: independent rank-one layers, ordered by importance.",
+      "Positive singular values count the rank; their ratio is the condition number.",
+      "Truncation is optimal, not heuristic, in Frobenius and operator norm."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "State the SVD.",
+     "back": "$A=U\\Sigma V^T$ with orthonormal columns in $U,V$ and diagonal $\\Sigma$ holding $\\sigma_1\\ge\\cdots\\ge0$; $Av_i=\\sigma_iu_i$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "front": "How are singular values computed from $A^TA$?",
+     "back": "They are square roots of its eigenvalues; right singular vectors are its eigenvectors.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "front": "Eckart-Young theorem in one line?",
+     "back": "Truncating the SVD after $k$ terms gives the best rank-$k$ approximation in Frobenius and operator norm.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "front": "Frobenius error of rank-$k$ truncation?",
+     "back": "$\\sqrt{\\sigma_{k+1}^2+\\sigma_{k+2}^2+\\cdots}$, the root-sum-square of discarded singular values.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "front": "Rank and condition number from singular values?",
+     "back": "Rank counts positive $\\sigma_i$; for full-column-rank $A$ (including invertible square $A$), $\\kappa(A)=\\sigma_{\\max}/\\sigma_{\\min}$, and $\\kappa(A^TA)=\\kappa(A)^2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.6, The Sensitivity of Square Systems"
+      }
+     ]
+    },
+    {
+     "front": "Storage cost of a rank-$k$ approximation?",
+     "back": "About $k(m+n)$ numbers for an $m\\times n$ matrix, versus $mn$ originally.",
+     "sourceRefs": [
+      {
+       "synthesis": "Counting entries of truncated SVD factors"
+      }
+     ]
+    },
+    {
+     "front": "When do singular values equal eigenvalues?",
+     "back": "For symmetric positive semidefinite matrices; in general singular values are nonnegative gains, eigenvalues may be complex.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Singular values of $\\operatorname{diag}(3,-2)$ are:",
+     "options": [
+      "$9$ and $4$",
+      "$-3$ and $2$",
+      "$3$ and $-2$",
+      "$3$ and $2$"
+     ],
+     "answer": 3,
+     "explanation": "Singular values are nonnegative: square roots of eigenvalues $9,4$ of $A^TA$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "q": "The number of positive singular values equals:",
+     "options": [
+      "the trace",
+      "the rank of $A$",
+      "the determinant",
+      "the number of rows"
+     ],
+     "answer": 1,
+     "explanation": "Rank counts independent directions actually reached.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "q": "Best rank-one Frobenius error when $\\sigma=(5,3,1)$ is:",
+     "options": [
+      "$4$",
+      "$3$",
+      "$\\sqrt{10}$",
+      "$\\sqrt{35}$"
+     ],
+     "answer": 2,
+     "explanation": "Discarded energy $3^2+1^2=10$, so error $\\sqrt{10}$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "q": "Right singular vectors are eigenvectors of:",
+     "options": [
+      "$A^TA$",
+      "$AA^T$",
+      "$A+A^T$",
+      "$A^{-1}$"
+     ],
+     "answer": 0,
+     "explanation": "$A^TA=V\\Sigma^2V^T$ by direct multiplication.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "q": "Condition number of $\\operatorname{diag}(1,0.01)$ is:",
+     "options": [
+      "$0.01$",
+      "$100$",
+      "$10000$",
+      "$1.01$"
+     ],
+     "answer": 1,
+     "explanation": "Ratio of largest to smallest singular value, $1/0.01$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.6, The Sensitivity of Square Systems"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "q": "Truncating the SVD is optimal among rank-$k$ matrices in:",
+     "options": [
+      "the determinant",
+      "entrywise maximum norm and no other norm",
+      "no norm at all; it is only a heuristic",
+      "Frobenius and operator norms"
+     ],
+     "answer": 3,
+     "explanation": "This is the Eckart-Young theorem.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "q": "For $\\begin{bmatrix}0&2\\\\0&0\\end{bmatrix}$, the largest singular value is:",
+     "options": [
+      "$\\sqrt2$",
+      "$4$",
+      "$2$",
+      "$0$"
+     ],
+     "answer": 2,
+     "explanation": "It maps $(0,1)$ to $(2,0)$, a stretch by $2$, though eigenvalues are $0$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Compute the full SVD of $A=\\begin{bmatrix}2&0\\\\0&1\\\\2&0\\end{bmatrix}$ (all three left singular vectors and the $3\\times2$ matrix $\\Sigma$) and its best rank-one approximation with Frobenius error.",
+     "rubric": [
+      "$A^TA$ and its eigenpairs correct",
+      "Singular values $2\\sqrt2,1$",
+      "$u_1,u_2$ from $Av_i/\\sigma_i$ and a third orthonormal $u_3$ completing the basis",
+      "Full $\\Sigma$ is $3\\times2$; rank-one matrix and error $1$ stated"
+     ],
+     "solution": "The columns of $A$ are orthogonal, and $A^TA=\\operatorname{diag}(8,1)$, so $v_1=(1,0)$, $v_2=(0,1)$ with $\\sigma_1=2\\sqrt2$, $\\sigma_2=1$. Then $u_1=Av_1/\\sigma_1=(1,0,1)/\\sqrt2$ and $u_2=Av_2=(0,1,0)$. The full SVD needs a third left singular vector completing an orthonormal basis of $\\mathbb{R}^3$, for example $u_3=(1,0,-1)/\\sqrt2$, and $\\Sigma$ is the $3\\times2$ matrix with rows $(2\\sqrt2,0)$, $(0,1)$, $(0,0)$; $u_3$ contributes nothing because it is multiplied by the zero row of $\\Sigma$ (there is no third singular value: this $3\\times2$ matrix has exactly two, $2\\sqrt2$ and $1$). The best rank-one approximation is $A_1=\\sigma_1u_1v_1^T=\\begin{bmatrix}2&0\\\\0&0\\\\2&0\\end{bmatrix}$, with Frobenius error $\\sigma_2=1$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      },
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lecture 29, singular value decomposition"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that $\\|A\\|_2=\\sigma_1$ and that $\\|A\\|_F^2=\\sum_i\\sigma_i^2$, using the SVD.",
+     "rubric": [
+      "Expands $x$ in the $v_i$ basis",
+      "Uses orthonormality of $u_i$",
+      "Identifies maxima and sums correctly"
+     ],
+     "solution": "Write $x=\\sum c_iv_i$ with $\\sum c_i^2=\\|x\\|^2$. Then $Ax=\\sum\\sigma_ic_iu_i$, so $\\|Ax\\|^2=\\sum\\sigma_i^2c_i^2\\le\\sigma_1^2\\|x\\|^2$, with equality at $x=v_1$; hence $\\|A\\|_2=\\sigma_1$. Also $\\|A\\|_F^2=\\operatorname{tr}(A^TA)=\\operatorname{tr}(V\\Sigma^2V^T)=\\sum\\sigma_i^2$, since trace is unchanged by orthogonal conjugation.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.3-2.4, Matrix Norms and The Singular Value Decomposition"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Load any grayscale image as a NumPy array (or generate a structured $50\\times50$ test matrix), compute its SVD, and report relative Frobenius error and storage for ranks $1,5,10$. Comment on how singular value decay controls compressibility.",
+     "rubric": [
+      "SVD computed once and reused",
+      "Errors match discarded singular values",
+      "Storage $k(m+n)$ compared with $mn$",
+      "Decay interpretation stated"
+     ],
+     "solution": "```python\nimport numpy as np\n\ni = np.arange(50)\nA = np.exp(-((i[:, None] - i[None, :]) / 10.0) ** 2)  # structured test matrix\nU, s, Vt = np.linalg.svd(A)\nfor k in (1, 5, 10):\n    rel_err = np.sqrt(np.sum(s[k:] ** 2)) / np.linalg.norm(A, \"fro\")\n    print(k, round(rel_err, 4), \"storage\", k * (50 + 50), \"vs\", 50 * 50)\n```\nFor this structured $50\\times50$ matrix the relative Frobenius errors at ranks $1, 5, 10$ are about $0.727$, $0.065$ and $0.0003$, while storage $k(m+n)$ is $100$, $500$ and $1000$ numbers against $2500$ for the full matrix — rank $10$ keeps $40\\%$ of the storage at $0.03\\%$ relative error. In general the error equals $\\sqrt{\\sum_{i>k}\\sigma_i^2}/\\|A\\|_F$ exactly up to rounding, so compressibility is exactly singular value decay: structured data with fast decay compress well at modest rank, while random noise matrices decay slowly and compress poorly, matching the identity-matrix counterexample.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original computational exercise applying Eckart-Young"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy SVD practice; sign conventions in U and V may flip together.",
+   "lecture": {
+    "shortOutline": [
+     "Rotate, stretch, rotate",
+     "Singular values from A-transpose-A",
+     "A rectangular SVD by hand",
+     "Rank-one layers and energy",
+     "Eckart-Young optimality",
+     "Compression and denoising",
+     "Conditioning through singular values"
+    ],
+    "deepOutline": [
+     "Why eigenvalues are not enough",
+     "Spectral theorem applied to A-transpose-A",
+     "Constructing u from v",
+     "Full versus reduced SVD",
+     "Outer-product expansion",
+     "Operator and Frobenius norms",
+     "Proof idea for Eckart-Young",
+     "Energy capture and decay rates",
+     "Flat spectra resist compression",
+     "Pseudoinverse preview",
+     "PCA preview",
+     "Computing the SVD reliably"
+    ]
+   }
+  },
+  {
+   "id": "positive-definite-matrices-and-quadratic-forms",
+   "title": "Positive definite matrices & quadratic forms",
+   "minutes": 165,
+   "accelerated": true,
+   "prereqs": [
+    "spectral-theorem",
+    "least-squares-and-projections"
+   ],
+   "entry": "A bowl shape has a single lowest point, and near any smooth minimum a function looks like a bowl. Positive definite matrices are the algebra of bowls: they turn a vector into a positive energy value, zero only at the origin. That one property guarantees unique minimizers in optimization, valid covariance matrices in statistics (the tables of variances and covariances of random quantities), stable equilibria in physics, and factorizations that never break down in exact arithmetic, with clear warning signs when data is nearly degenerate. This unit connects the energy viewpoint, eigenvalues, elimination pivots (the diagonal entries that appear when a matrix is reduced to triangular form), and the Cholesky factorization (writing the matrix as a triangular factor times its transpose), and shows how indefinite forms, shaped like saddles, behave differently.",
+   "objectives": [
+    "Test positive definiteness by eigenvalues, pivots, minors, and Cholesky",
+    "Write and analyze quadratic forms, including completing the square",
+    "Connect positive definiteness to strict convexity and unique minimizers",
+    "Classify indefinite and semidefinite forms and their geometry"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Energy that is positive in every direction"
+    },
+    {
+     "type": "para",
+     "text": "For symmetric $A$, the quadratic form is $q(x)=x^TAx$. Only the symmetric part of a matrix matters, since $x^TAx=x^T((A+A^T)/2)x$, so symmetry is assumed throughout. The form is a homogeneous degree-two function: $q(tx)=t^2q(x)$, and its level sets are ellipsoids, hyperboloids, or degenerate versions depending on the signs of eigenvalues.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Positive definite, semidefinite, indefinite",
+     "text": "Symmetric $A$ is positive definite when $x^TAx>0$ for all $x\\ne0$; positive semidefinite when $x^TAx\\ge0$ for all $x$; indefinite when $x^TAx$ takes both positive and negative values. Equivalently, all eigenvalues are positive, nonnegative, or of both signs, respectively.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Equivalent tests for positive definiteness",
+     "text": "For symmetric $A$, the following are equivalent: $A$ is positive definite; all eigenvalues are positive; all leading principal minors are positive (Sylvester's criterion); Gaussian elimination without row exchanges produces all positive pivots; and $A=LL^T$ for a unique lower triangular $L$ with positive diagonal (Cholesky), equivalently $A=B^TB$ for some invertible $B$.",
+     "proof": "Spectral decomposition gives $x^TAx=\\sum\\lambda_i(q_i^Tx)^2$, so positivity for all nonzero $x$ matches all $\\lambda_i>0$. If $A$ is positive definite, restricting $x$ to its first $k$ coordinates shows each leading $k\\times k$ block is itself positive definite, so its determinant — the $k$-th leading principal minor — is positive (a product of positive eigenvalues); in particular the minors are nonzero, so elimination without row exchanges writes $A=LDL^T$ with pivots in $D$, each pivot the ratio of consecutive leading minors and hence positive. Conversely, $x^TAx$ becomes a sum of pivot-weighted squares after a triangular change of variables, so positive pivots (equivalently, by the same ratio, positive leading minors) give positive definiteness. Cholesky is $L\\sqrt{D}$; conversely $x^TB^TBx=\\|Bx\\|^2>0$ for invertible $B$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Testing and factoring a matrix",
+     "text": "Let $A=\\begin{bmatrix}4&2\\\\2&5\\end{bmatrix}$. Leading minors are $4$ and $20-4=16$, both positive, so $A$ is positive definite. Cholesky: $\\ell_{11}=2$, $\\ell_{21}=2/2=1$, $\\ell_{22}=\\sqrt{5-1}=2$, so $A=\\begin{bmatrix}2&0\\\\1&2\\end{bmatrix}\\begin{bmatrix}2&1\\\\0&2\\end{bmatrix}$. The quadratic form is $q(x,y)=4x^2+4xy+5y^2=(2x+y)^2+(2y)^2$, visibly positive unless $x=y=0$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Completing the square finds a minimum",
+     "text": "Minimize $f(x,y)=4x^2+4xy+5y^2-6x-8y$. Complete the square using $4x^2+4xy+5y^2=(2x+y)^2+(2y)^2$ from the previous example. With $u=2x+y$ and $v=2y$, the linear terms become $-6x-8y=-3u-\\tfrac52v$, so $f=u^2-3u+v^2-\\tfrac52v=(u-\\tfrac32)^2+(v-\\tfrac54)^2-\\tfrac{61}{16}$. The squares vanish exactly when $u=3/2$ and $v=5/4$, i.e. $y=5/8$ and $2x=3/2-5/8=7/8$, so $x=7/16$. This is the unique global minimum, with value $-61/16$; no calculus was needed, though setting the gradient to zero gives the same point, since it solves $A[x\\ y]^T=(3,4)$ for the matrix $A$ above, whose positive definiteness is what makes the completed squares open upwards.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Positive definiteness and strict convexity",
+     "text": "For symmetric $A$, the quadratic $f(x)=x^TAx-2b^Tx$ satisfies $f(tx+(1-t)y)=tf(x)+(1-t)f(y)-t(1-t)(x-y)^TA(x-y)$ for $0<t<1$. So when $A$ is positive definite and $x\\ne y$, the subtracted term is positive and $f$ is strictly convex: its graph lies strictly below every chord, it has at most one minimizer, and completing the square shows the minimizer $A^{-1}b$ exists, so it is unique. Positive semidefinite $A$ gives convexity without strictness, matching the flat valley direction. Strict convexity alone does not guarantee a minimizer for a general function — $e^x$ is strictly convex with positive second derivative everywhere and has none — which is why the quadratic case uses completing the square, not convexity alone, for existence.",
+     "proof": "Expand both sides using symmetry of $A$: the linear terms $-2b^Tx$ agree exactly, and for the quadratic part $q(x)=x^TAx$ one checks $q(tx+(1-t)y)=tq(x)+(1-t)q(y)-t(1-t)q(x-y)$ by collecting the coefficients of $x^TAx$, $y^TAy$, and $x^TAy$. Positive definiteness makes $q(x-y)>0$ when $x\\ne y$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "synthesis": "Strict-convexity identity for a positive definite quadratic, derived from the quadratic form"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Positive diagonal entries and positive determinant do not suffice in dimension three or more. Sylvester's criterion needs every leading principal minor, and it applies only to symmetric matrices; for non-symmetric $A$, test the symmetric part."
+    },
+    {
+     "type": "counterexample",
+     "title": "A saddle from an indefinite form",
+     "text": "For $A=\\begin{bmatrix}1&2\\\\2&1\\end{bmatrix}$, eigenvalues are $3$ and $-1$, and $q(x,y)=x^2+4xy+y^2$. Along $(1,1)$, $q=6>0$; along $(1,-1)$, $q=-2<0$. Level sets are hyperbolas and the origin is a saddle of $q$, not a minimum, even though both diagonal entries are positive.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A semidefinite form: a valley, not a bowl",
+     "text": "For $A=\\begin{bmatrix}1&1\\\\1&1\\end{bmatrix}$, the form is $q(x,y)=x^2+2xy+y^2=(x+y)^2\\ge0$, so $A$ is positive semidefinite. Its eigenvalues are $2$ and $0$: it stretches along $(1,1)$ and is flat along $(1,-1)$, where $q=0$ for nonzero vectors, so it is not positive definite. Level sets $q=1$ are the two parallel lines $x+y=\\pm1$, and the graph is a valley with a whole line of minima rather than a single lowest point. Cholesky with positive diagonal fails here (the second pivot is $0$), and $A$ is singular, matching the zero eigenvalue.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Quadratic form values in three directions: positive definite form stays positive; indefinite form changes sign.",
+     "data": {
+      "headers": [
+       "Direction",
+       "4x^2+4xy+5y^2",
+       "x^2+4xy+y^2"
+      ],
+      "rows": [
+       [
+        "(1,0)",
+        4,
+        1
+       ],
+       [
+        "(1,1)",
+        13,
+        6
+       ],
+       [
+        "(1,-1)",
+        5,
+        -2
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "Gram matrices $A^TA$ are always positive semidefinite, and definite exactly when $A$ has independent columns. Least-squares normal equations are always solvable, as the least-squares unit proved; independent columns are what make the solution unique, because then $A^TA$ is invertible. Covariance matrices are semidefinite for the same reason. In optimization, the Hessian of a function — its matrix of second partial derivatives — being positive definite at a critical point (where the gradient vanishes) certifies a strict local minimum — the critical-point hypothesis is essential, since $f(x)=x^2$ at $x=1$ has positive second derivative but no minimum there, and $e^x$ has positive second derivative everywhere with no minimizer at all — and where the gradient is nonzero it makes the Newton direction, the step $d$ solving $Hd=-\\nabla f$ for Hessian $H$, a descent direction; Cholesky solves such systems at about half the cost of general LU.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky factorization"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nA = np.array([[4.,2.],[2.,5.]])\nprint(np.linalg.cholesky(A))\nprint(np.linalg.eigvalsh(A))",
+     "caption": "Expected output: Cholesky factor [[2. 0.] [1. 2.]] and two positive eigenvalues, approximately 2.44 and 6.56."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Definiteness is a statement about every direction, checked by eigenvalues, minors, pivots, or Cholesky.",
+      "Quadratic forms diagonalize in an orthonormal eigenbasis: $q=\\sum\\lambda_i y_i^2$.",
+      "For a quadratic, a positive definite (constant) Hessian (second-derivative matrix) means a strictly convex bowl with a unique global minimizer and stable solves; for a general function, a positive definite Hessian at a critical point gives only a strict local minimum."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define positive definite.",
+     "back": "Symmetric $A$ with $x^TAx>0$ for every nonzero $x$; equivalently all eigenvalues positive.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "front": "Sylvester's criterion?",
+     "back": "Symmetric $A$ is positive definite iff every leading principal minor is positive.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "front": "Cholesky factorization form?",
+     "back": "$A=LL^T$ with $L$ lower triangular and positive diagonal; exists iff $A$ is positive definite.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky factorization"
+      }
+     ]
+    },
+    {
+     "front": "Why is $A^TA$ always positive semidefinite?",
+     "back": "$x^TA^TAx=\\|Ax\\|^2\\ge0$; definite iff $Ax\\ne0$ for $x\\ne0$, i.e. independent columns.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "front": "Quadratic form in eigenbasis coordinates?",
+     "back": "If $A=Q\\Lambda Q^T$ and $y=Q^Tx$, then $x^TAx=\\sum\\lambda_i y_i^2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "front": "Indefinite means what geometrically?",
+     "back": "The form takes both signs; level sets are hyperboloid-like and critical points are saddles.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "front": "Positive definite Hessian at a critical point implies?",
+     "back": "A strict local minimum (the Hessian is the matrix of second partial derivatives); for a quadratic, the unique global minimum.",
+     "sourceRefs": [
+      {
+       "synthesis": "Standard multivariable calculus consequence of a positive quadratic form"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which matrix is positive definite?",
+     "options": [
+      "$\\begin{bmatrix}4&2\\\\2&5\\end{bmatrix}$",
+      "$\\begin{bmatrix}-1&0\\\\0&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&2\\\\2&1\\end{bmatrix}$"
+     ],
+     "answer": 0,
+     "explanation": "Leading minors $4$ and $16$ are positive; others have a negative eigenvalue.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "q": "Eigenvalues of a positive definite matrix are:",
+     "options": [
+      "of both signs",
+      "all negative",
+      "all positive",
+      "all equal to one"
+     ],
+     "answer": 2,
+     "explanation": "In eigenbasis coordinates the form is $\\sum\\lambda_i y_i^2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "q": "Cholesky factor $L$ of $\\begin{bmatrix}4&2\\\\2&5\\end{bmatrix}$ is:",
+     "options": [
+      "$\\begin{bmatrix}2&1\\\\0&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}2&0\\\\1&2\\end{bmatrix}$",
+      "$\\begin{bmatrix}4&0\\\\2&5\\end{bmatrix}$",
+      "$\\begin{bmatrix}1&0\\\\2&2\\end{bmatrix}$"
+     ],
+     "answer": 1,
+     "explanation": "$LL^T$ must return $A$; check the $(2,1)$ entry $1\\cdot2=2$.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky factorization"
+      }
+     ]
+    },
+    {
+     "q": "The form $x^2+4xy+y^2$ is:",
+     "options": [
+      "positive definite",
+      "positive semidefinite only",
+      "negative definite",
+      "indefinite"
+     ],
+     "answer": 3,
+     "explanation": "It equals $6$ at $(1,1)$ and $-2$ at $(1,-1)$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "q": "$A^TA$ is positive definite exactly when:",
+     "options": [
+      "$A$ is symmetric",
+      "$A$ is a square matrix with nonzero determinant",
+      "$A$ has linearly independent columns",
+      "$A$ has positive entries"
+     ],
+     "answer": 2,
+     "explanation": "$\\|Ax\\|^2>0$ for all nonzero $x$ means the nullspace is trivial.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "q": "Sylvester's criterion requires positivity of:",
+     "options": [
+      "every leading principal minor",
+      "every eigenvalue of $A^{-1}$ sign-flipped",
+      "the determinant only",
+      "the diagonal entries only"
+     ],
+     "answer": 0,
+     "explanation": "All leading principal minors, for a symmetric matrix.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "q": "Level sets $x^TAx=1$ for positive definite $A$ are:",
+     "options": [
+      "pairs of lines",
+      "ellipsoids",
+      "empty sets",
+      "hyperbolas"
+     ],
+     "answer": 1,
+     "explanation": "In eigenbasis coordinates, $\\sum\\lambda_i y_i^2=1$ with $\\lambda_i>0$ is an ellipsoid.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Show $A=\\begin{bmatrix}9&3\\\\3&5\\end{bmatrix}$ is positive definite in two ways, find its Cholesky factor, and write $x^TAx$ as a sum of squares.",
+     "rubric": [
+      "Two valid tests, e.g. minors and eigenvalues or squares",
+      "Cholesky factor correct",
+      "Sum-of-squares form matches the quadratic form"
+     ],
+     "solution": "Leading minors $9>0$ and $45-9=36>0$ give definiteness by Sylvester; also $x^TAx=9x^2+6xy+5y^2=(3x+y)^2+(2y)^2>0$ unless $x=y=0$. Cholesky factor $L=[[3,0],[1,2]]$, and indeed $LL^T=A$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $A$ is positive definite then $f(x)=x^TAx-2b^Tx$ has a unique global minimizer, and find it.",
+     "rubric": [
+      "Completes the square, or uses the strict-convexity identity plus a critical point",
+      "Identifies minimizer $A^{-1}b$",
+      "Uniqueness from strict positivity"
+     ],
+     "solution": "Write $f(x)=(x-A^{-1}b)^TA(x-A^{-1}b)-b^TA^{-1}b$, using symmetry of $A$ and hence of $A^{-1}$. The first term is positive unless $x=A^{-1}b$, where it is zero. The identity $f(tx+(1-t)y)=tf(x)+(1-t)f(y)-t(1-t)(x-y)^TA(x-y)$ shows $f$ is strictly convex, so there is at most one minimizer; the completed square shows one exists. So the unique global minimizer is $x^*=A^{-1}b$ with minimum value $-b^TA^{-1}b$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 7, §7C"
+      },
+      {
+       "source": "mit-1806-linear-algebra",
+       "locator": "Lectures 25 and 27, symmetric matrices, positive definiteness, and minima"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write a Python function that attempts Cholesky via NumPy and reports positive definite or not, then test it on $[[4,2],[2,5]]$, $[[1,2],[2,1]]$, and a random Gram matrix $B^TB$ with $B$ of shape $6\\times4$. Explain the Gram case.",
+     "rubric": [
+      "Uses LinAlgError handling or eigenvalue check",
+      "Three cases classified correctly",
+      "Gram matrix definiteness explained via rank"
+     ],
+     "solution": "```python\nimport numpy as np\n\ndef is_positive_definite(A):\n    A = np.asarray(A, dtype=float)\n    if not np.allclose(A, A.T):\n        return False  # cholesky reads one triangle and ignores asymmetry\n    try:\n        np.linalg.cholesky(A)\n        return True\n    except np.linalg.LinAlgError:\n        return False\n\nrng = np.random.default_rng(0)\nB = rng.standard_normal((6, 4))\nprint(is_positive_definite([[4, 2], [2, 5]]))   # True\nprint(is_positive_definite([[1, 2], [2, 1]]))   # False: indefinite\nprint(is_positive_definite(B.T @ B))             # True\n```\nThe symmetry check matters: NumPy's Cholesky uses only one triangle, so without it an asymmetric matrix could pass on the strength of half its entries. The first matrix succeeds, the second raises `LinAlgError` because it is indefinite (eigenvalues $3$ and $-1$), and $B^TB$ succeeds with probability one since a random $6\\times4$ matrix has independent columns almost surely, making $\\|Bx\\|^2>0$ for nonzero $x$. If $B$ had dependent columns, $B^TB$ would be only semidefinite and Cholesky would fail or need pivoting.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky factorization"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy Cholesky as a definiteness test, with the semidefinite caveat.",
+   "lecture": {
+    "shortOutline": [
+     "Quadratic forms as energy",
+     "Definite, semidefinite, indefinite",
+     "Eigenvalue test",
+     "Minors, pivots, and Cholesky",
+     "Completing the square",
+     "Saddles versus bowls",
+     "Where definiteness is used"
+    ],
+    "deepOutline": [
+     "Only the symmetric part matters",
+     "Level sets and ellipsoid geometry",
+     "Diagonalizing the form",
+     "Sylvester's criterion",
+     "Elimination pivots as squares",
+     "Cholesky algorithm and cost",
+     "Gram matrices and least squares",
+     "Covariance matrices",
+     "Strict convexity and unique minimizers",
+     "Hessians and strict minima",
+     "Newton directions",
+     "Semidefinite boundary cases",
+     "Testing definiteness in software"
+    ]
+   }
+  },
+  {
+   "id": "dual-spaces-and-tensors-preview",
+   "title": "Dual spaces & tensors (preview)",
+   "minutes": 150,
+   "accelerated": false,
+   "prereqs": [
+    "linear-maps-and-matrices",
+    "inner-products-and-orthogonality",
+    "svd-and-low-rank-approximation"
+   ],
+   "entry": "A vector can be measured: temperature gradient dotted with a displacement, a price list applied to a shopping basket, a sensor reading a signal. Each measurement that respects addition and scaling is a linear functional, and the collection of all of them forms the dual space. Tensors generalize this idea to measurements with several vector and functional slots at once, which is the language of stress in materials, curvature in geometry, and multi-way data in machine learning. This preview builds dual bases and tensor products concretely, with matrices as the first examples.",
+   "objectives": [
+    "Define linear functionals and the dual space, and compute dual bases",
+    "Distinguish vectors from covectors under change of basis",
+    "Construct tensor products and recognize rank-one tensors",
+    "Identify linear operators, bilinear forms, and traces as tensors of specific types"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Measurements form a space of their own"
+    },
+    {
+     "type": "para",
+     "text": "A linear functional on a vector space $V$ is a linear map $\\varphi:V\\to\\mathbb{R}$. On $\\mathbb{R}^n$ every functional is a dot product $\\varphi(x)=a^Tx$ for a unique $a$, but that identification depends on the chosen inner product; abstractly, functionals are rows where vectors are columns, and they transform differently when bases change.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Dual space and dual basis",
+     "text": "The dual space $V^*$ is the vector space of all linear functionals on $V$ — functionals are also called covectors, to mark that they pair with vectors to produce numbers and transform oppositely under change of basis. Given a basis $e_1,\\dots,e_n$ of $V$, the dual basis $e^1,\\dots,e^n$ of $V^*$ is defined by $e^i(e_j)=\\delta_{ij}$; $e^i$ extracts the $i$-th coordinate of a vector in that basis. For finite-dimensional $V$, $\\dim V^*=\\dim V$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Double dual and evaluation",
+     "text": "For finite-dimensional $V$, the evaluation map $V\\to V^{**}$, sending $v$ to the functional $\\varphi\\mapsto\\varphi(v)$, is a canonical isomorphism: it needs no choice of basis or inner product. By contrast, any isomorphism $V\\to V^*$ requires extra structure such as an inner product.",
+     "proof": "The evaluation map is linear and injective, since a nonzero $v$ has some coordinate functional nonzero on it in any basis containing $v$. Dimensions of $V$, $V^*$, and $V^{**}$ all agree in finite dimensions, so injectivity gives isomorphism. No basis appears in the definition, unlike coordinate identifications.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Dual basis for a skewed basis",
+     "text": "In $\\mathbb{R}^2$ take $b_1=(1,1)$, $b_2=(1,-1)$. A vector $(x,y)$ equals $\\frac{x+y}{2}b_1+\\frac{x-y}{2}b_2$, so the dual functionals are $b^1(x,y)=(x+y)/2$ and $b^2(x,y)=(x-y)/2$. Check: $b^1(b_1)=1$, $b^1(b_2)=0$, $b^2(b_1)=0$, $b^2(b_2)=1$. For $v=(3,1)$, coordinates are $b^1(v)=2$, $b^2(v)=1$, and indeed $2b_1+b_2=(3,1)$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A functional and its representing vector",
+     "text": "The functional $\\varphi(x,y)=3x-y$ satisfies $\\varphi(2,3)=3$. With the standard inner product it is represented by $a=(3,-1)$ since $\\varphi(x)=a^Tx$. Change the inner product and the representing vector changes, while $\\varphi$ itself, a measurement rule, does not. This is the practical content of distinguishing $V$ from $V^*$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Coordinates of a vector and components of a functional transform in opposite ways. If a basis vector $b_i$ is scaled up, the coordinates of a fixed vector along it scale down, and the dual basis functional $b^i$ also scales down so that $b^i(b_i)=1$ is preserved. But the components of a fixed functional $\\varphi=\\sum_i\\varphi(b_i)b^i$ are the numbers $\\varphi(b_i)$, and those scale up with $b_i$; the upward scaling of components cancels the downward scaling of the dual basis, which is what keeps the pairing $\\varphi(v)$ fixed. Mixing the two transformation laws is the classic source of inverse errors with gradients and Jacobians."
+    },
+    {
+     "type": "definition",
+     "title": "Tensor product and tensor types",
+     "text": "The tensor product $V\\otimes W$ is spanned by symbols $v\\otimes w$ subject to bilinearity: $(v_1+v_2)\\otimes w=v_1\\otimes w+v_2\\otimes w$, and similarly in the second slot, with scalars moving freely across $\\otimes$. A tensor of type $(r,s)$ lives in $V^{\\otimes r}\\otimes (V^*)^{\\otimes s}$ and can be viewed as a multilinear machine eating $r$ functionals and $s$ vectors and returning a number. A linear operator is type $(1,1)$; a bilinear form is type $(0,2)$; a vector is type $(1,0)$ and a functional is type $(0,1)$; an outer product $u\\otimes w$ of two vectors is type $(2,0)$. One numerical array can represent a $(2,0)$, $(1,1)$, or $(0,2)$ tensor — what distinguishes them is the transformation law of each slot under change of basis, not the entries.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 9, §9D"
+      },
+      {
+       "synthesis": "Standard tensor type conventions, preview level"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Outer products are rank-one tensors",
+     "text": "For $u=(1,2)$ and $w=(3,-1)$, the tensor $u\\otimes w$ has type $(2,0)$, since both factors are vectors. In the standard basis its components form the matrix $uw^T=\\begin{bmatrix}3&-1\\\\6&-2\\end{bmatrix}$, which has rank one and determinant $0$. Reading that matrix as a linear operator — a $(1,1)$ tensor — additionally uses the standard inner product to identify the second vector slot with the functional $w^T$; that identification is extra structure, not part of the $(2,0)$ tensor itself. A general tensor is a sum of such rank-one pieces; the fewest pieces needed is its tensor rank. Already for matrices this is ordinary rank, but for three-way arrays tensor rank is subtler and generally hard to compute.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original numeric example of an outer product"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Not every array of numbers is a tensor in the geometric sense",
+     "text": "A spreadsheet of measurements indexed by two categories is an array, but calling it a tensor adds content only when its entries transform by definite rules under changes of basis in each slot. Without transformation rules, tensor is just a synonym for array, as in much machine-learning usage; with them, quantities like trace and contraction are basis-independent.",
+     "sourceRefs": [
+      {
+       "synthesis": "Conceptual distinction between arrays and geometric tensors"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "tree",
+     "caption": "Tensor types by slots: vectors, functionals, matrices, and bilinear forms in one family.",
+     "data": {
+      "root": "Tensors",
+      "children": [
+       "Type (1,0): vectors",
+       "Type (0,1): functionals",
+       "Type (2,0): outer products of vectors",
+       "Type (1,1): linear operators (matrices in a basis)",
+       "Type (0,2): bilinear forms",
+       "Higher types: multilinear machines"
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "Contraction pairs one vector slot with one functional slot and sums, reducing type $(r,s)$ to $(r-1,s-1)$; the trace of a linear operator — a matrix in a chosen basis — is the contraction of its $(1,1)$ tensor, which is why trace is basis-independent. In data science, multi-way arrays, attention score tables, and covariance-like objects are manipulated with the same slot discipline even when no basis change is intended.",
+     "sourceRefs": [
+      {
+       "synthesis": "Synthesis of contraction and trace at preview level"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nu = np.array([1.,2.]); w = np.array([3.,-1.])\nT = np.outer(u, w)\nprint(T, np.linalg.matrix_rank(T))\nprint(np.trace(np.array([[1.,2.],[3.,4.]])))",
+     "caption": "Expected output: [[3. -1.] [6. -2.]], rank 1, and trace 5."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Functionals are measurements; dual bases extract coordinates.",
+      "Pairings $\\varphi(v)$ are basis-independent even though components are not.",
+      "Tensors are multilinear machines with typed slots; contraction and trace are the basic reductions."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What is the dual space $V^*$?",
+     "back": "The vector space of all linear functionals $\\varphi:V\\to\\mathbb{R}$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "front": "Define the dual basis.",
+     "back": "Functionals $e^i$ with $e^i(e_j)=\\delta_{ij}$; $e^i$ extracts the $i$-th coordinate.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "front": "Dimension of $V^*$ for finite-dimensional $V$?",
+     "back": "Equal to $\\dim V$, witnessed by the dual basis.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "front": "Why is $V\\cong V^{**}$ canonical but $V\\cong V^*$ not?",
+     "back": "Evaluation needs no choices; identifying vectors with functionals needs an inner product or basis.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "front": "What is $u\\otimes w$ as a matrix?",
+     "back": "The outer product $uw^T$, always rank at most one.",
+     "sourceRefs": [
+      {
+       "synthesis": "Outer product identification"
+      }
+     ]
+    },
+    {
+     "front": "Tensor type of a bilinear form?",
+     "back": "Type $(0,2)$: it eats two vectors and returns a number, linearly in each.",
+     "sourceRefs": [
+      {
+       "synthesis": "Tensor type conventions"
+      }
+     ]
+    },
+    {
+     "front": "What is contraction?",
+     "back": "Pairing one vector slot with one functional slot and summing, as trace does for matrices.",
+     "sourceRefs": [
+      {
+       "synthesis": "Contraction at preview level"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A linear functional on $\\mathbb{R}^2$ must satisfy:",
+     "options": [
+      "$\\varphi(0)=1$ always",
+      "$\\varphi(x+y)=\\varphi(x)+\\varphi(y)$ and scaling",
+      "$\\varphi(x+y)=\\varphi(x)\\varphi(y)$ for all inputs $x$ and $y$",
+      "$\\varphi(x)\\ge0$ for all $x$"
+     ],
+     "answer": 1,
+     "explanation": "Linearity is additivity plus homogeneity.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "q": "For basis $b_1=(1,1),b_2=(1,-1)$, the dual functional $b^1$ is:",
+     "options": [
+      "$(x-y)/2$",
+      "$x+y$",
+      "$x-y$",
+      "$(x+y)/2$"
+     ],
+     "answer": 3,
+     "explanation": "It must give $1$ on $b_1$ and $0$ on $b_2$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "q": "If a basis vector is doubled, its dual functional:",
+     "options": [
+      "is halved",
+      "is doubled",
+      "becomes zero",
+      "is unchanged"
+     ],
+     "answer": 0,
+     "explanation": "The pairing $e^i(e_i)=1$ must be preserved.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "q": "The outer product of $(1,2)$ and $(3,-1)$ has rank:",
+     "options": [
+      "three",
+      "two",
+      "one",
+      "zero"
+     ],
+     "answer": 2,
+     "explanation": "Outer products are rank-one tensors.",
+     "sourceRefs": [
+      {
+       "synthesis": "Outer product rank"
+      }
+     ]
+    },
+    {
+     "q": "Trace is basis-independent because it is:",
+     "options": [
+      "a contraction of a $(1,1)$ tensor",
+      "always an integer",
+      "defined using coordinates",
+      "a sum of all the matrix entries, computed entry by entry"
+     ],
+     "answer": 0,
+     "explanation": "Contraction pairs the vector and functional slots of a $(1,1)$ tensor without choosing a basis, so the result cannot depend on one; a sum of all entries, by contrast, generally changes under a change of basis.",
+     "sourceRefs": [
+      {
+       "synthesis": "Trace as contraction"
+      }
+     ]
+    },
+    {
+     "q": "A bilinear form has tensor type:",
+     "options": [
+      "$(1,1)$",
+      "$(0,2)$",
+      "$(0,0)$",
+      "$(2,0)$"
+     ],
+     "answer": 1,
+     "explanation": "Two vector slots, no functional slots.",
+     "sourceRefs": [
+      {
+       "synthesis": "Tensor types"
+      }
+     ]
+    },
+    {
+     "q": "In $\\varphi(x)=\\langle a,x\\rangle$, the representing vector $a$ depends on:",
+     "options": [
+      "the single value $\\varphi(0)$ at the origin",
+      "nothing at all, in any coordinate system",
+      "only a basis of the dual space",
+      "the chosen inner product"
+     ],
+     "answer": 3,
+     "explanation": "The functional is fixed, but which vector represents it through an inner product changes when the inner product changes.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find the dual basis for $b_1=(2,0)$, $b_2=(1,1)$ in $\\mathbb{R}^2$, and use it to write $v=(5,3)$ in this basis.",
+     "rubric": [
+      "Dual functionals satisfy $b^i(b_j)=\\delta_{ij}$",
+      "Coordinates computed from dual functionals",
+      "Reconstruction verified"
+     ],
+     "solution": "Write $(x,y)=\\alpha(2,0)+\\beta(1,1)$, so $\\beta=y$ and $\\alpha=(x-y)/2$. Thus $b^1(x,y)=(x-y)/2$ and $b^2(x,y)=y$. For $v=(5,3)$: coordinates $(1,3)$, and $1(2,0)+3(1,1)=(5,3)$.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that evaluation $V\\to V^{**}$ is injective for any vector space, and an isomorphism when $V$ is finite-dimensional.",
+     "rubric": [
+      "Nonzero vector has a functional nonzero on it",
+      "Linearity noted",
+      "Dimension count finishes finite case"
+     ],
+     "solution": "If $v\\ne0$, extend $\\{v\\}$ to a basis and let $\\varphi$ be the coordinate functional with $\\varphi(v)=1$; then evaluation at $v$ is a nonzero functional on $V^*$, so the map has trivial kernel and is injective. In finite dimensions $\\dim V=\\dim V^*=\\dim V^{**}$, so an injective linear map between equal finite dimensions is an isomorphism.",
+     "sourceRefs": [
+      {
+       "source": "axler-linear-algebra-done-right",
+       "locator": "ch. 3, §3F"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "In NumPy, form outer products of random vectors in $\\mathbb{R}^4$ and $\\mathbb{R}^5$, check rank one via SVD singular values, then sum two such outer products and check the rank. Report singular values.",
+     "rubric": [
+      "Outer products formed correctly",
+      "Singular values show one nonzero",
+      "Sum rank at most two, generically two",
+      "Interpretation as tensor rank stated"
+     ],
+     "solution": "```python\nimport numpy as np\n\nrng = np.random.default_rng(0)\nu, w = rng.standard_normal(4), rng.standard_normal(5)\nu2, w2 = rng.standard_normal(4), rng.standard_normal(5)\nprint(np.linalg.svd(np.outer(u, w), compute_uv=False))\nprint(np.linalg.svd(np.outer(u, w) + np.outer(u2, w2), compute_uv=False))\n```\nWith this seed the single outer product has singular values about $[1.263,\\ 9.7\\times10^{-17},\\ 1.3\\times10^{-17},\\ 7.3\\times10^{-18}]$: exactly one positive value, equal to $\\|u\\|\\|w\\|\\approx1.263$, the rest zero up to rounding — rank one. The sum of two generic outer products has singular values about $[4.497,\\ 1.017,\\ 5.9\\times10^{-16},\\ 1.7\\times10^{-17}]$, two positive values, so rank two. This illustrates that matrix tensor rank is ordinary rank, and sums of rank-one pieces build general tensors.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original computational exercise on rank-one tensors"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy outer products and SVD rank checks.",
+   "lecture": {
+    "shortOutline": [
+     "Measurements as linear functionals",
+     "The dual space",
+     "Dual bases extract coordinates",
+     "Vectors versus covectors",
+     "Tensor products and rank one",
+     "Types: matrices and bilinear forms",
+     "Contraction and trace"
+    ],
+    "deepOutline": [
+     "Rows versus columns",
+     "Functionals on R-n and representing vectors",
+     "Dual basis construction",
+     "Worked skewed-basis example",
+     "Transformation laws, opposite directions",
+     "Double dual and canonicity",
+     "Bilinearity defining tensor products",
+     "Outer products and tensor rank",
+     "Type (r,s) bookkeeping",
+     "Contraction as slot pairing",
+     "Arrays versus geometric tensors",
+     "Tensors in data and geometry"
+    ]
+   }
+  },
+  {
+   "id": "matrix-factorizations-lu-cholesky-qr-svd-compared",
+   "title": "Matrix factorizations (LU/Cholesky/QR/SVD compared)",
+   "minutes": 180,
+   "accelerated": false,
+   "prereqs": [
+    "svd-and-low-rank-approximation",
+    "positive-definite-matrices-and-quadratic-forms",
+    "gram-schmidt-and-qr"
+   ],
+   "entry": "Factoring a matrix is like factoring a number: it replaces one hard object with simpler pieces whose structure does the work. LU splits a square matrix into triangular factors for fast solving; Cholesky does the same at half cost when the matrix is positive definite; QR separates rotation-like behaviour from triangular stretching and handles rectangular least squares; SVD reveals rank, conditioning, and best approximations for any matrix at all. Choosing among them is an engineering decision about shape, symmetry, stability, and what question you are asking, and this unit makes the trade-offs explicit.",
+   "objectives": [
+    "State applicability, form, and cost of LU, Cholesky, QR, and SVD",
+    "Solve systems and least-squares problems with the appropriate factorization",
+    "Compare stability, including pivoting and condition squaring",
+    "Diagnose rank and conditioning from factorization output"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Four factorizations, four questions"
+    },
+    {
+     "type": "para",
+     "text": "Each factorization answers a different question. LU: solve square systems repeatedly. Cholesky: the same, exploiting positive definiteness. QR: project and fit, with orthogonal transformations that preserve lengths. SVD: understand the matrix itself, its rank, gains, and approximations. Ordered by cost for dense square matrices, Cholesky is cheapest at about half the work of LU, then LU, then QR, then the SVD; roughly, the information returned rises with the cost.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3-5, LU, Cholesky, and QR; §2.4, SVD"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.6; ch. 4, §4.4; ch. 6, §6.5; ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "The four factorizations",
+     "text": "LU: $PA=LU$ for square $A$, with permutation $P$, unit lower triangular $L$, upper triangular $U$. Cholesky: $A=LL^T$ for symmetric positive definite $A$. QR: $A=QR$ with orthonormal $Q$ and upper triangular $R$, for any shape. SVD: $A=U\\Sigma V^T$ with orthonormal $U,V$ and nonnegative diagonal $\\Sigma$, for any shape.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3-5, LU, Cholesky, and QR; §2.4, SVD"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.6; ch. 4, §4.4; ch. 6, §6.5; ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Existence and uniqueness summary",
+     "text": "LU with partial pivoting exists for every square $A$; without pivoting it certainly exists when all leading principal minors are nonzero, and for invertible $A$ that condition is also necessary. Cholesky with positive diagonal exists and is unique exactly for positive definite $A$. Reduced QR with positive diagonal in $R$ is unique when $A$ has independent columns. The SVD always exists, with singular values unique and singular vectors unique up to signs and rotations within equal-singular-value subspaces.",
+     "proof": "LU is Gaussian elimination recorded as matrices, with row swaps collected in $P$. Cholesky uniqueness: the first column of $L$ is forced, since $\\ell_{11}=\\sqrt{a_{11}}$ by positivity of the diagonal and $\\ell_{i1}=a_{i1}/\\ell_{11}$; deleting the first row and column leaves the same problem for the Schur complement, and induction finishes. QR uniqueness was proved in its unit. SVD existence came from the spectral theorem applied to $A^TA$; singular values are square roots of its eigenvalues, hence unique.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3-5, LU, Cholesky, and QR; §2.4, SVD"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.6; ch. 4, §4.4; ch. 6, §6.5; ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "LU by elimination",
+     "text": "For $A=\\begin{bmatrix}2&1\\\\4&3\\end{bmatrix}$, subtract twice row 1 from row 2 to get $U=\\begin{bmatrix}2&1\\\\0&1\\end{bmatrix}$; the multiplier $2$ goes into $L=\\begin{bmatrix}1&0\\\\2&1\\end{bmatrix}$, and $LU=A$. Solving $Ax=(5,11)$: forward substitution $Ly=(5,11)$ gives $y=(5,1)$; back substitution $Ux=y$ gives $x=(2,1)$. A second right-hand side reuses $L,U$ at quadratic rather than cubic cost.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3, LU factorization"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.6"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Same matrix, different factorizations",
+     "text": "For positive definite $A=\\begin{bmatrix}4&2\\\\2&5\\end{bmatrix}$, Cholesky gives $L=\\begin{bmatrix}2&0\\\\1&2\\end{bmatrix}$ and needs no pivoting for stability. Its eigenvalues are about $2.44$ and $6.56$, so singular values match them and $\\kappa\\approx2.7$: every method is comfortable. Contrast $\\operatorname{diag}(1,10^{-8})$: LU and Cholesky succeed formally, but $\\kappa=10^8$ warns that solutions can lose eight digits; SVD states this directly in its diagonal.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky; §2.4, SVD and conditioning"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Never invert a matrix to solve a system when a factorization is available. Explicit inverses cost more, destroy sparsity and structure, and are usually less accurate; factor once and solve for each right-hand side."
+    },
+    {
+     "type": "counterexample",
+     "title": "LU without pivoting can fail on a perfectly invertible matrix",
+     "text": "$A=\\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}$ is its own inverse, but elimination immediately needs a nonzero pivot in position $(1,1)$. Partial pivoting swaps rows first, giving $PA=I$ with trivial factors. Failure of unpivoted LU says something about leading minors, not about invertibility.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3, Gaussian elimination with pivoting"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Choosing a factorization by matrix type, task, and relative cost.",
+     "data": {
+      "headers": [
+       "Factorization",
+       "Applies to",
+       "Best for",
+       "Relative cost"
+      ],
+      "rows": [
+       [
+        "LU with pivoting",
+        "Square",
+        "Repeated solves",
+        "Baseline cubic"
+       ],
+       [
+        "Cholesky",
+        "Symmetric positive definite",
+        "Fast stable solves",
+        "About half of LU"
+       ],
+       [
+        "QR",
+        "Any shape, full rank typical",
+        "Least squares, projections",
+        "More than LU"
+       ],
+       [
+        "SVD",
+        "Any shape, any rank",
+        "Rank, conditioning, approximation",
+        "Most expensive"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "Stability summary: an algorithm is backward stable when its computed result is the exact result for a slightly perturbed input, with the perturbation comparable to rounding error relative to the size of the data, so the error is governed by the conditioning of the problem rather than by extra damage from the algorithm. In those terms, partial-pivoting LU is backward stable in practice, Cholesky is stable without pivoting because positive definiteness controls growth, Householder QR is backward stable and preserves norms exactly in its transformations, and SVD algorithms are backward stable while also exposing near-rank-deficiency. Rank-revealing QR with column pivoting is a cheaper middle ground when only rank and a basis for the column space are needed.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, QR with column pivoting; §8.6, Computing the SVD"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nfrom scipy.linalg import lu\nA = np.array([[2.,1.],[4.,3.]])\nP, L, U = lu(A)  # SciPy returns A = P @ L @ U\nprint(P.T @ A - L @ U)  # P.T @ A = L @ U, the PA = LU form used in this unit\nprint(np.linalg.solve(A, [5.,11.]))",
+     "caption": "Expected output: a zero matrix up to rounding, and solution [2. 1.]. SciPy's lu returns A = PLU, so the check is P.T @ A - L @ U; using P @ A would be wrong in general. If SciPy is unavailable, verify a hand LU by multiplying L and U."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Match factorization to structure: square, definite, rectangular, or rank-uncertain.",
+      "Factor once, solve many times; do not form inverses.",
+      "The SVD costs most and tells most: rank, gains, conditioning, approximation."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "When does unpivoted LU exist?",
+     "back": "Nonzero leading principal minors are sufficient, and for invertible $A$ also necessary; they are not necessary in general, since the singular $\\begin{bmatrix}1&1\\\\1&1\\end{bmatrix}=\\begin{bmatrix}1&0\\\\1&1\\end{bmatrix}\\begin{bmatrix}1&1\\\\0&0\\end{bmatrix}$ has an unpivoted LU. With partial pivoting, LU exists for every square matrix.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3, LU factorization"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.6"
+      }
+     ]
+    },
+    {
+     "front": "Cholesky applies exactly when?",
+     "back": "$A$ is symmetric positive definite; then $A=LL^T$ uniquely with positive diagonal, at about half LU cost.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky factorization"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "Why QR for least squares?",
+     "back": "Orthogonal transformations preserve norms and conditioning, reducing the fit to triangular back substitution.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, least squares via QR"
+      }
+     ]
+    },
+    {
+     "front": "What extra information does SVD give?",
+     "back": "Rank, singular values, condition number, nullspaces, and best low-rank approximations.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "front": "Cost order of the four factorizations?",
+     "back": "Cholesky cheapest for definite systems, then LU, then QR, then SVD most expensive, all cubic-scale for dense square matrices.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3-5 and §8.6, factorization costs"
+      }
+     ]
+    },
+    {
+     "front": "Why avoid explicit inverses for solving?",
+     "back": "More cost, less accuracy, and loss of sparsity or structure compared with factor-and-solve.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3, solving linear systems"
+      }
+     ]
+    },
+    {
+     "front": "Rank-revealing QR adds what?",
+     "back": "Column pivoting that exposes numerical rank and a well-conditioned basis for the column space, cheaper than SVD.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, QR with column pivoting"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Best factorization for many solves with one positive definite matrix:",
+     "options": [
+      "SVD each time",
+      "QR without reuse",
+      "Explicit inverse",
+      "Cholesky once"
+     ],
+     "answer": 3,
+     "explanation": "Cholesky is cheapest and stable for definite systems; reuse the factor.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky factorization"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "q": "Unpivoted LU fails but the matrix is invertible when:",
+     "options": [
+      "the matrix is symmetric with positive diagonal",
+      "a leading principal minor is zero",
+      "the determinant is nonzero only",
+      "all pivots are positive"
+     ],
+     "answer": 1,
+     "explanation": "Example: the swap matrix needs a row exchange first.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3, LU factorization and pivoting"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.6"
+      }
+     ]
+    },
+    {
+     "q": "For rank-deficient least squares, the safest default is:",
+     "options": [
+      "Cholesky of $A$ itself",
+      "normal equations",
+      "SVD with truncation",
+      "unpivoted LU"
+     ],
+     "answer": 2,
+     "explanation": "SVD exposes tiny singular values and gives minimum-norm style solutions.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, least squares; §2.4, SVD"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "q": "Partial pivoting in LU primarily controls:",
+     "options": [
+      "growth of rounding error",
+      "symmetry of the factors",
+      "the number of right-hand sides",
+      "matrix sparsity exactly"
+     ],
+     "answer": 0,
+     "explanation": "Choosing the largest available pivot limits element growth.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3, partial pivoting"
+      }
+     ]
+    },
+    {
+     "q": "QR is preferred over normal equations because it:",
+     "options": [
+      "needs no triangular solve",
+      "avoids squaring the condition number",
+      "works only for square matrices",
+      "uses fewer arithmetic operations in every case"
+     ],
+     "answer": 1,
+     "explanation": "Normal equations square $\\kappa$; Householder QR does not.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 5, conditioning"
+      }
+     ]
+    },
+    {
+     "q": "Singular values directly reveal:",
+     "options": [
+      "the multipliers appearing in an LU factorization",
+      "eigenvectors of the symmetrized matrix $A+A^T$",
+      "Cholesky diagonal signs",
+      "rank and condition number"
+     ],
+     "answer": 3,
+     "explanation": "Positive count is rank; ratio of extremes is $\\kappa$.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "§2.4, The Singular Value Decomposition"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.2"
+      }
+     ]
+    },
+    {
+     "q": "Cholesky needs no pivoting for stability because:",
+     "options": [
+      "it is exact in floating-point arithmetic always",
+      "triangular matrices are orthogonal",
+      "positive definiteness controls growth",
+      "it computes eigenvalues first"
+     ],
+     "answer": 2,
+     "explanation": "Definiteness bounds intermediate quantities, so no pivoting is needed; the algorithm is backward stable, meaning its computed factor is exact for a slightly perturbed matrix, with the perturbation at rounding-error scale.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky stability"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Factor $A=\\begin{bmatrix}3&1\\\\6&4\\end{bmatrix}$ as $LU$ without pivoting and solve $Ax=(7,16)$ and $Ax=(4,10)$ reusing the factors.",
+     "rubric": [
+      "Multiplier and $U$ correct",
+      "Forward then back substitution shown",
+      "Both solutions correct",
+      "Reuse benefit stated"
+     ],
+     "solution": "Subtracting twice row 1 from row 2 gives $L=[[1,0],[2,1]]$, $U=[[3,1],[0,2]]$. For $(7,16)$: forward substitution gives $y=(7,2)$, then $x_2=1$ and $x_1=(7-1)/3=2$, so $x=(2,1)$. For $(4,10)$: $y=(4,2)$, then $x_2=1$ and $x_1=(4-1)/3=1$, so $x=(1,1)$. Each extra right-hand side costs only triangular solves.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 3, LU factorization"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 2, §2.6"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $A$ is symmetric positive definite and $A=LU$ is its unpivoted LU factorization with unit diagonal $L$, then all pivots in $U$ are positive.",
+     "rubric": [
+      "Relates pivots to leading principal minors",
+      "Uses positivity of minors for definite matrices",
+      "Concludes pivot signs"
+     ],
+     "solution": "Pivot $u_{kk}$ equals the ratio of leading principal minors $\\det A_k/\\det A_{k-1}$, since elimination on the leading block multiplies determinants by unit-triangular factors. Positive definiteness makes every leading principal minor positive by Sylvester's criterion, so each ratio is positive.",
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 4, Cholesky and pivots"
+      },
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Time NumPy solve, Cholesky-based solve via scipy if available, QR least squares, and SVD on random dense matrices of sizes $200,400,800$ (symmetrize and shift for the definite case). Report scaling and residuals, not just times.",
+     "rubric": [
+      "Same matrices across methods where applicable",
+      "Residuals reported alongside timings",
+      "Cubic scaling commented on",
+      "Definite construction correct"
+     ],
+     "solution": "Timings vary by machine, and doubling the size should multiply dense factorization time by roughly eight (cubic scaling). Report two different quantities, not one blurred \"residual\": for a backward stable solve the scaled residual $\\|b-A\\hat x\\|/(\\|A\\|\\|\\hat x\\|)$ stays near machine precision whatever the condition number $\\kappa(A)$ is, while the relative solution error $\\|\\hat x-x\\|/\\|x\\|$ is what can grow like $\\kappa(A)$ times machine precision. If the residual is instead scaled by $\\|b\\|$, the bound $\\|\\hat x-x\\|/\\|x\\|\\le\\kappa(A)\\,\\|b-A\\hat x\\|/\\|b\\|$ is only a worst case. So a tiny residual does not by itself certify an accurate solution on an ill-conditioned matrix. Cholesky should beat general LU on the definite matrix, and SVD should be slowest while returning the most information.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original benchmarking exercise; cost model from Golub-Van Loan"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Benchmarking practice; report residuals with timings to avoid speed-only conclusions.",
+   "lecture": {
+    "shortOutline": [
+     "Factorization as structured simplification",
+     "LU and pivoting",
+     "Cholesky for definite systems",
+     "QR for projections and fitting",
+     "SVD for rank and conditioning",
+     "Cost and stability compared",
+     "Choosing in practice"
+    ],
+    "deepOutline": [
+     "Questions each factorization answers",
+     "Gaussian elimination recorded as LU",
+     "Pivoting and growth factors",
+     "Cholesky cost and stability",
+     "Householder QR recap",
+     "Rank-revealing QR",
+     "SVD information content",
+     "Condition numbers across methods",
+     "Sparsity and structure preservation",
+     "Backward stability, defined",
+     "Factor once, solve many",
+     "Why not invert",
+     "Decision table and examples"
+    ]
+   }
+  },
+  {
+   "id": "linear-algebra-for-data-and-ml",
+   "title": "Linear algebra for data & ML",
+   "minutes": 180,
+   "accelerated": false,
+   "prereqs": [
+    "svd-and-low-rank-approximation",
+    "least-squares-and-projections",
+    "positive-definite-matrices-and-quadratic-forms"
+   ],
+   "entry": "A dataset is a matrix: rows are examples, columns are features. Almost every classical machine-learning method is linear algebra applied to that matrix. Regression projects labels onto feature space, principal component analysis finds the directions where data varies most, embeddings place words or users in a geometry where dot products mean similarity, and neural networks stack matrix multiplications with simple nonlinearities. This capstone unit ties the section together, showing how projections, spectra, and singular values become algorithms, and where conditioning, scaling, and careful validation decide whether those algorithms actually work on real, messy data rather than only on textbook examples.",
+   "objectives": [
+    "Formulate regression, PCA, and embedding similarity in matrix terms",
+    "Compute PCA from SVD and interpret variance explained",
+    "Apply ridge regularization and explain its spectral effect",
+    "Recognize conditioning, scaling, and rank issues in data matrices"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Data as a matrix, methods as geometry"
+    },
+    {
+     "type": "para",
+     "text": "Let $X$ be an $n\\times d$ data matrix with examples as rows. A linear model predicts $Xw$; least squares projects the label vector onto the column space of $X$. Centering columns makes the covariance matrix proportional to $X^TX$, whose eigenvectors are principal component directions and whose eigenvalues are variances along them. The SVD of centered $X$ gives both at once.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Principal components and variance explained",
+     "text": "For centered $X$ with SVD $X=U\\Sigma V^T$, columns of $V$ are principal component directions, scores are $XV=U\\Sigma$, and variance along component $i$ is $\\sigma_i^2/(n-1)$. The fraction of variance explained by the top $k$ components is $\\sum_{i\\le k}\\sigma_i^2/\\sum_i\\sigma_i^2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "PCA is best low-rank approximation of centered data",
+     "text": "Among all rank-at-most-$k$ matrices, truncated SVD of centered $X$ minimizes reconstruction error; equivalently, top-$k$ principal components maximize retained variance among all $k$-dimensional orthogonal projections.",
+     "proof": "This is Eckart-Young applied to $X$, plus the identity that total squared norm splits into retained plus residual parts under orthogonal projection, so minimizing residual maximizes retained variance.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "PCA on four points",
+     "text": "Take centered points $(2,0),(0,1),(-2,0),(0,-1)$ as rows of $X$. Then $X^TX=\\operatorname{diag}(8,2)$, so the covariance $X^TX/3=\\operatorname{diag}(8/3,2/3)$ and singular values are $\\sqrt8$ and $\\sqrt2$. The first principal component is the $x$-axis, explaining $8/(8+2)=80\\%$ of variance; projecting onto it keeps $(\\pm2,0)$ and sends the other points to $(0,0)$, with squared reconstruction error $2$, the discarded $\\sigma_2^2$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Ridge regression shrinks small directions",
+     "text": "Ridge solves $(X^TX+\\lambda I)w=X^Ty$ for $\\lambda>0$. In the SVD basis each component of the least-squares solution is multiplied by $\\sigma_i^2/(\\sigma_i^2+\\lambda)$: directions with large singular values pass nearly unchanged, while tiny-$\\sigma_i$ directions, where noise is amplified, are shrunk toward zero. The matrix $X^TX+\\lambda I$ is positive definite even when $X$ is rank-deficient, so the solution is unique.",
+     "sourceRefs": [
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 3, §3.1.4"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Feature scaling changes the geometry. PCA and ridge penalize directions according to raw units, so a feature measured in millimetres dominates one measured in kilometres for no substantive reason. Standardize deliberately, and remember that centering is required for PCA variance interpretation."
+    },
+    {
+     "type": "counterexample",
+     "title": "Perfect fit can mean pure memorization",
+     "text": "With $n$ examples and $d\\ge n$ generic features, $Xw=y$ usually has exact solutions, including for random labels. Zero training error then certifies nothing about generalization; rank, regularization, and held-out evaluation, not residual size alone, decide whether a model learned structure.",
+     "sourceRefs": [
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 3, §3.2"
+      },
+      {
+       "synthesis": "Overparameterized interpolation as a cautionary example"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "PCA variance split for the four-point example, from singular values sqrt(8) and sqrt(2).",
+     "data": {
+      "headers": [
+       "Component",
+       "Singular value",
+       "Variance share",
+       "Cumulative"
+      ],
+      "rows": [
+       [
+        "PC1 (x-axis)",
+        2.828,
+        "80%",
+        "80%"
+       ],
+       [
+        "PC2 (y-axis)",
+        1.414,
+        "20%",
+        "100%"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "Embeddings reuse the same geometry: items become vectors, similarity is a dot product or cosine, and low-rank factorization of a user-item rating matrix predicts missing entries from latent factors: related to truncated SVD, but fitted only to observed entries, since truncated SVD itself needs a fully observed matrix and the missing-entry problem is generally nonconvex, outside the Eckart-Young guarantee. Attention in transformers computes $\\operatorname{softmax}(QK^T/\\sqrt{d})V$, a data-dependent weighted average built from dot-product similarities; the linear algebra of projections and spectra still governs scaling and stability.",
+     "sourceRefs": [
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.2"
+      },
+      {
+       "synthesis": "Synthesis connecting embeddings and attention to dot-product geometry; attention itself postdates the cited sources"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import numpy as np\nX = np.array([[2.,0.],[0.,1.],[-2.,0.],[0.,-1.]])\nU, s, Vt = np.linalg.svd(X, full_matrices=False)\nprint(s, s**2 / np.sum(s**2))\nprint(Vt)",
+     "caption": "Expected output: singular values [2.82842712 1.41421356], variance shares [0.8 0.2], and component directions along the coordinate axes up to sign."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Regression is projection; PCA is truncated SVD of centered data.",
+      "Ridge shrinks directions by $\\sigma_i^2/(\\sigma_i^2+\\lambda)$, taming small singular values.",
+      "Scaling, centering, rank, and conditioning are modelling decisions, not preprocessing trivia."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "PCA directions from centered $X$ are:",
+     "back": "Right singular vectors of $X$, equivalently eigenvectors of covariance proportional to $X^TX$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "front": "Variance explained by top $k$ components?",
+     "back": "$\\sum_{i\\le k}\\sigma_i^2/\\sum_i\\sigma_i^2$ using singular values of centered $X$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "front": "Ridge regression normal equations?",
+     "back": "$(X^TX+\\lambda I)w=X^Ty$ with $\\lambda>0$, always uniquely solvable.",
+     "sourceRefs": [
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 3, §3.1.4"
+      }
+     ]
+    },
+    {
+     "front": "Spectral shrinkage factor in ridge?",
+     "back": "Each SVD component is scaled by $\\sigma_i^2/(\\sigma_i^2+\\lambda)$ relative to least squares.",
+     "sourceRefs": [
+      {
+       "synthesis": "Ridge spectral filter"
+      }
+     ]
+    },
+    {
+     "front": "Cosine similarity of $u$ and $v$?",
+     "back": "$u^Tv/(\\|u\\|\\|v\\|)$, the cosine of the angle between embedding vectors.",
+     "sourceRefs": [
+      {
+       "synthesis": "Cosine similarity as normalized dot product, applied to embeddings"
+      }
+     ]
+    },
+    {
+     "front": "Why center before PCA?",
+     "back": "So covariance measures variation around the mean; otherwise the first component chases the mean offset.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "front": "Low-rank matrix completion idea?",
+     "back": "Approximate a partially observed rating matrix by a low-rank product of latent user and item factors.",
+     "sourceRefs": [
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.2"
+      },
+      {
+       "synthesis": "Latent-factor completion fitted to observed entries only"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "First principal component of centered data maximizes:",
+     "options": [
+      "distance from the origin of the mean",
+      "training label error",
+      "variance of projected data",
+      "number of nonzero features"
+     ],
+     "answer": 2,
+     "explanation": "PCA retains maximum variance among unit directions.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "q": "Singular values $3,1$ give PC1 variance share:",
+     "options": [
+      "$90\\%$",
+      "$10\\%$",
+      "$75\\%$",
+      "$30\\%$"
+     ],
+     "answer": 0,
+     "explanation": "Shares use squares: $9/(9+1)=90\\%$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "q": "Ridge with larger $\\lambda$ generally:",
+     "options": [
+      "removes the need for data",
+      "increases solution norm",
+      "fits training data more exactly",
+      "shrinks weights toward zero"
+     ],
+     "answer": 3,
+     "explanation": "The penalty $\\lambda\\|w\\|^2$ trades fit for smaller weights.",
+     "sourceRefs": [
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 3, §3.1.4"
+      }
+     ]
+    },
+    {
+     "q": "Cosine similarity is unchanged when a vector is:",
+     "options": [
+      "negated, reversing its direction entirely",
+      "scaled by a positive constant",
+      "made orthogonal to the other vector",
+      "rotated by ninety degrees in its plane"
+     ],
+     "answer": 1,
+     "explanation": "Normalization cancels positive scaling.",
+     "sourceRefs": [
+      {
+       "synthesis": "Cosine similarity invariance under positive scaling"
+      }
+     ]
+    },
+    {
+     "q": "If $d\\ge n$ and $X$ is generic, least squares can:",
+     "options": [
+      "only fit constant labels",
+      "never fit the training labels exactly",
+      "avoid all overfitting",
+      "fit labels exactly, even random ones"
+     ],
+     "answer": 3,
+     "explanation": "More unknowns than equations generically allows exact interpolation.",
+     "sourceRefs": [
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 3, §3.2"
+      },
+      {
+       "synthesis": "Overparameterized interpolation"
+      }
+     ]
+    },
+    {
+     "q": "Attention scores $QK^T/\\sqrt{d}$ are built from:",
+     "options": [
+      "eigenvalues of the query matrix $Q$ alone",
+      "determinants of the key matrix $K$ alone",
+      "dot-product similarities",
+      "Cholesky factors"
+     ],
+     "answer": 2,
+     "explanation": "Each score is a scaled dot product of a query and a key.",
+     "sourceRefs": [
+      {
+       "synthesis": "Attention scores as scaled dot products; synthesis connecting transformers to the dot-product geometry of this section"
+      }
+     ]
+    },
+    {
+     "q": "Standardizing features before PCA matters because PCA:",
+     "options": [
+      "is sensitive to feature units and scales",
+      "requires all entries to be integers exactly",
+      "ignores variance entirely",
+      "only works on square data"
+     ],
+     "answer": 0,
+     "explanation": "Variance in raw units decides which directions dominate.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "For centered points $(3,0),(0,2),(-3,0),(0,-2)$, compute covariance, principal components, variance shares, and rank-one reconstruction error.",
+     "rubric": [
+      "Covariance matrix correct",
+      "Components along coordinate axes",
+      "Shares $9/13$ and $4/13$",
+      "Squared error equals discarded $\\sigma_2^2=8$"
+     ],
+     "solution": "Rows form $X$ with $X^TX=\\operatorname{diag}(18,8)$, so covariance with $1/(n-1)=1/3$ scaling is $\\operatorname{diag}(6,8/3)$. Principal components are the coordinate axes, singular values $\\sqrt{18}=3\\sqrt2$ and $\\sqrt8=2\\sqrt2$, variance shares $18/26=9/13$ and $8/26=4/13$. Rank-one reconstruction keeps the $x$-coordinates and has squared Frobenius error $\\sigma_2^2=8$.",
+     "sourceRefs": [
+      {
+       "source": "strang-introduction-to-linear-algebra",
+       "locator": "ch. 7, §7.3"
+      },
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 12, §12.1"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove ridge regression $\\min_w \\|Xw-y\\|^2+\\lambda\\|w\\|^2$ with $\\lambda>0$ has a unique minimizer, and derive its normal equations.",
+     "rubric": [
+      "Expands objective or sets gradient to zero",
+      "Shows $X^TX+\\lambda I$ positive definite",
+      "Uniqueness concluded"
+     ],
+     "solution": "The gradient is $2X^T(Xw-y)+2\\lambda w$, so critical points satisfy $(X^TX+\\lambda I)w=X^Ty$. For nonzero $w$, $w^T(X^TX+\\lambda I)w=\\|Xw\\|^2+\\lambda\\|w\\|^2>0$, so the matrix is positive definite, hence invertible, giving exactly one critical point; strict convexity makes it the unique global minimizer.",
+     "sourceRefs": [
+      {
+       "source": "bishop-pattern-recognition-and-machine-learning",
+       "locator": "ch. 3, §3.1.4"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Generate correlated 2D data in NumPy with a fixed seed, standardize, run PCA via SVD, and report variance shares and reconstruction error at rank one. Compare with PCA on unstandardized data after scaling one feature by $100$.",
+     "rubric": [
+      "Centering and standardizing explicit",
+      "Variance shares and error reported",
+      "Scale sensitivity demonstrated",
+      "Interpretation stated"
+     ],
+     "solution": "```python\nimport numpy as np\n\nrng = np.random.default_rng(0)\nz = rng.standard_normal((200, 2))\nX = np.column_stack([z[:, 0], 0.8 * z[:, 0] + 0.6 * z[:, 1]])\n\ndef pca_report(M):\n    Mc = M - M.mean(axis=0)\n    s = np.linalg.svd(Mc, compute_uv=False)\n    shares = s ** 2 / np.sum(s ** 2)\n    rank1_err = np.sqrt(np.sum(s[1:] ** 2)) / np.linalg.norm(Mc, \"fro\")\n    return shares, rank1_err\n\nXs = (X - X.mean(axis=0)) / X.std(axis=0)  # center and standardize\nprint(pca_report(Xs))                      # standardized\nprint(pca_report(X * np.array([1.0, 100.0])))  # scaled, not standardized\n```\nStandardized, the variance shares are about $[0.902, 0.098]$ — one dominant component, as the correlation construction intends — and the relative rank-one reconstruction error is about $0.313$ (the square root of the discarded share). After scaling the second feature by $100$ without standardizing, the shares become about $[0.99997, 0.00003]$ with rank-one relative error about $0.0057$: PC1 aligns almost entirely with the scaled feature regardless of the correlation structure. PCA answers a question about the chosen units, which is why standardizing is a modeling decision, not a preprocessing reflex.",
+     "sourceRefs": [
+      {
+       "synthesis": "Original computational exercise on PCA and scaling"
+      }
+     ]
+    }
+   ],
+   "codeNote": "NumPy SVD-based PCA; compare standardized and raw scales.",
+   "lecture": {
+    "shortOutline": [
+     "Data matrices and linear models",
+     "Regression as projection",
+     "PCA from the SVD",
+     "Variance explained",
+     "Ridge shrinkage spectrally",
+     "Embeddings and similarity",
+     "Scaling and conditioning warnings"
+    ],
+    "deepOutline": [
+     "Rows as examples, columns as features",
+     "Least squares recap in data language",
+     "Centering and covariance",
+     "PCA equals best low-rank approximation",
+     "Four-point PCA worked fully",
+     "Choosing the number of components",
+     "Ridge regression and positive definiteness",
+     "Spectral shrinkage of noisy directions",
+     "Matrix completion and latent factors",
+     "Cosine similarity and embeddings",
+     "Attention as dot-product geometry",
+     "Overparameterization and evaluation"
+    ]
+   }
+  }
+ ]
+}

@@ -13,9 +13,11 @@ import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
   apologeticsHomeHref,
   etchHomeHref,
+  mathHomeHref,
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isMathHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -157,6 +159,26 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Apologetics' },
     }
   }
+  if (isMathHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: {},
+      manifest: '/manifest.webmanifest',
+      title: 'Math',
+      description:
+        'University mathematics with plans, flashcards, quiz, and practice from vetted textbooks.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Math',
+        description:
+          'University mathematics with plans, flashcards, quiz, and practice from vetted textbooks.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Math' },
+    }
+  }
   if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
@@ -224,6 +246,8 @@ export default async function RootLayout({
           writingHomeHref={writingHomeHref(host)}
           apologeticsHost={isApologeticsHost(host)}
           apologeticsHomeHref={apologeticsHomeHref(host)}
+          mathHost={isMathHost(host)}
+          mathHomeHref={mathHomeHref(host)}
           travelHost={isTravelHost(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}
