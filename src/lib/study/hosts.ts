@@ -21,6 +21,10 @@ export const APOLOGETICS_HOSTS = [
 	"apologetics.paulpan.net",
 	"apologetics.panpaul.com",
 ] as const;
+export const EARTH_ASTRONOMY_HOSTS = [
+	"earth-astronomy.paulpan.net",
+	"earth-astronomy.panpaul.com",
+] as const;
 export const TRAVEL_HOSTS = [
 	"travel.paulpan.net",
 	"travel.panpaul.com",
@@ -35,6 +39,8 @@ export const CANONICAL_WRITING_ORIGIN = "https://writing.paulpan.net";
 export const CANONICAL_APOLOGETICS_ORIGIN =
 	"https://apologetics.paulpan.net";
 export const CANONICAL_TRAVEL_ORIGIN = "https://travel.paulpan.net";
+export const CANONICAL_EARTH_ASTRONOMY_ORIGIN =
+	"https://earth-astronomy.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -81,6 +87,16 @@ export function apologeticsHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Earth/Astronomy subdomain paired with a main host. */
+export function earthAstronomyHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "earth-astronomy.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "earth-astronomy.panpaul.com";
+	return null;
+}
+
 /** Cooking subdomain paired with a main host. */
 export function cookingHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -104,6 +120,8 @@ export interface MainSite {
 	writingHref: string;
 	/** Apologetics origin paired with that domain. */
 	apologeticsHref: string;
+	/** Earth/Astronomy origin paired with that domain. */
+	earthAstronomyHref: string;
 	/** Sites Hub URL paired with that domain. */
 	sitesHubHref: string;
 }
@@ -125,6 +143,7 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "etch.panpaul.com" ||
 		h === "writing.panpaul.com" ||
 		h === "apologetics.panpaul.com" ||
+		h === "earth-astronomy.panpaul.com" ||
 		h === "travel.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
@@ -135,6 +154,7 @@ export function mainSiteForHost(host: string): MainSite {
 		etchHref: `https://etch.${domain}`,
 		writingHref: `https://writing.${domain}`,
 		apologeticsHref: `https://apologetics.${domain}`,
+		earthAstronomyHref: `https://earth-astronomy.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
 }
@@ -157,6 +177,10 @@ export function isWritingHost(host: string): boolean {
 
 export function isApologeticsHost(host: string): boolean {
 	return (APOLOGETICS_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isEarthAstronomyHost(host: string): boolean {
+	return (EARTH_ASTRONOMY_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isTravelHost(host: string): boolean {
@@ -256,9 +280,21 @@ export function isApologeticsServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve Earth/Astronomy pages/APIs: the
+ * earth-astronomy subdomains, plus local dev and Workers preview
+ * aliases (preview home at /earth-astronomy). Main, study, cooking,
+ * etch, writing, and apologetics hosts get 404.
+ */
+export function isEarthAstronomyServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isEarthAstronomyHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve the shared auth surface (auth pages,
- * /account, /privacy, /api/auth): study, cooking, etch, and
- * apologetics subdomains, plus local dev/previews. Main hosts 404.
+ * /account, /privacy, /api/auth): study, cooking, etch,
+ * apologetics, and earth-astronomy subdomains, plus local
+ * dev/previews. Main hosts 404.
  */
 export function isAuthServingHost(host: string): boolean {
 	const h = bareHost(host);
@@ -267,6 +303,7 @@ export function isAuthServingHost(host: string): boolean {
 		isCookingHost(h) ||
 		isEtchHost(h) ||
 		isApologeticsHost(h) ||
+		isEarthAstronomyHost(h) ||
 		isDevServingHost(h)
 	);
 }
@@ -274,10 +311,11 @@ export function isAuthServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "earth-astronomy" | null {
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
 	if (isApologeticsHost(host)) return "apologetics";
+	if (isEarthAstronomyHost(host)) return "earth-astronomy";
 	if (isStudyHost(host)) return "study";
 	return null;
 }
@@ -344,6 +382,30 @@ export const APOLOGETICS_PREVIEW_HOME_ROUTE = "/apologetics";
  */
 export function apologeticsHomeHref(host: string): string {
 	return isApologeticsHost(host) ? "/" : APOLOGETICS_PREVIEW_HOME_ROUTE;
+}
+
+/**
+ * Earth/Astronomy home route on dev/preview hosts, where `/` is the
+ * personal homepage. Real hosts never serve it: earth-astronomy
+ * hosts have home at `/` (sections `/<section>`, units
+ * `/<section>/<slug>`), other real hosts 404 every earth-astronomy
+ * route. On dev/previews the whole tree lives under the preview
+ * prefix (`/earth-astronomy/<section>/<slug>`).
+ */
+export const EARTH_ASTRONOMY_PREVIEW_HOME_ROUTE = "/earth-astronomy";
+
+/** Base path for earth-astronomy links on a request host. */
+export function earthAstronomyBasePath(host: string): string {
+	return isEarthAstronomyHost(host)
+		? ""
+		: EARTH_ASTRONOMY_PREVIEW_HOME_ROUTE;
+}
+
+/** Where earth-astronomy home links point for a request host. */
+export function earthAstronomyHomeHref(host: string): string {
+	return isEarthAstronomyHost(host)
+		? "/"
+		: EARTH_ASTRONOMY_PREVIEW_HOME_ROUTE;
 }
 
 /**

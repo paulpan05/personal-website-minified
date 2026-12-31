@@ -1,6 +1,7 @@
 import {
   isApologeticsHost,
   isCookingHost,
+  isEarthAstronomyHost,
   isDevServingHost,
   isEtchHost,
   isStudyHost,
@@ -8,7 +9,8 @@ import {
 
 /**
  * Per-surface Google OAuth credentials. Each surface (Study Hub,
- * Cooking, Etch, Apologetics) has its own Google Cloud project so the consent
+ * Cooking, Etch, Apologetics, Earth & Astronomy) has its own Google
+ * Cloud project so the consent
  * screen shows that surface's name; credentials are never shared
  * across surfaces. A surface's Google SSO stays inert (no provider,
  * no button) until BOTH of its secrets are set, so deploys are safe
@@ -28,6 +30,9 @@ export interface GoogleCredentialsEnv {
   /** Apologetics project. */
   APOLOGETICS_GOOGLE_CLIENT_ID?: string
   APOLOGETICS_GOOGLE_CLIENT_SECRET?: string
+  /** Earth & Astronomy project. */
+  EARTH_ASTRONOMY_GOOGLE_CLIENT_ID?: string
+  EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET?: string
 }
 
 export interface GoogleCredentials {
@@ -46,7 +51,8 @@ function pair(
  * The Google credentials for a request host, or null when Google
  * SSO is off there: cooking hosts use only COOKING_GOOGLE_*, etch
  * hosts only ETCH_GOOGLE_*, apologetics hosts only
- * APOLOGETICS_GOOGLE_*, study hosts GOOGLE_*. Dev-serving hosts
+ * APOLOGETICS_GOOGLE_*, earth-astronomy hosts only
+ * EARTH_ASTRONOMY_GOOGLE_*, study hosts GOOGLE_*. Dev-serving hosts
  * (localhost, Workers previews) keep the historical GOOGLE_*
  * behavior. Anything else (main hosts, unknown hosts) gets none.
  */
@@ -64,6 +70,12 @@ export function googleCredentialsForHost(
     return pair(
       env.APOLOGETICS_GOOGLE_CLIENT_ID,
       env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+    )
+  }
+  if (isEarthAstronomyHost(host)) {
+    return pair(
+      env.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID,
+      env.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
     )
   }
   if (isStudyHost(host) || isDevServingHost(host)) {

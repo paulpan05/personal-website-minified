@@ -4,6 +4,7 @@ import {
   isApologeticsServingHost,
   isAuthServingHost,
   isCookingServingHost,
+  isEarthAstronomyServingHost,
   isEtchServingHost,
   isStudyServingHost,
   isTravelServingHost,
@@ -55,6 +56,18 @@ export function apologeticsApiHostBlock(
   request: Request,
 ): Response | null {
   return apiHostBlock(request, isApologeticsServingHost)
+}
+
+/** 404 earth-astronomy pages on non-earth-astronomy hosts. */
+export async function assertEarthAstronomyHost(): Promise<void> {
+  if (!isEarthAstronomyServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for earth-astronomy APIs on other hosts, else null. */
+export function earthAstronomyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isEarthAstronomyServingHost)
 }
 
 /** 404 cooking pages on non-cooking hosts (main/study unaffected). */

@@ -44,6 +44,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For people building with AI agents.",
 		},
 		{
+			label: "Earth & Astronomy",
+			href: site.earthAstronomyHref,
+			blurb:
+				"College-depth Earth-system science and astronomy/astrophysics: cited units with diagrams, practice, flashcards, quiz, and short/deep lectures.",
+			audience: "For self-learners studying the planet and the cosmos.",
+		},
+		{
 			label: "Apologetics",
 			href: site.apologeticsHref,
 			blurb:

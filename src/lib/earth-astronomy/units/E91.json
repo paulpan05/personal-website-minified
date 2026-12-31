@@ -1,0 +1,780 @@
+{
+ "id": "E91",
+ "slug": "capstone-observation-models-uncertainty-investigation",
+ "title": "Capstone: observation, models, uncertainty, data investigation",
+ "half": "earth",
+ "sectionId": "earth-j",
+ "sectionTitle": "J. Geochemistry, resources, planetary interface, capstone",
+ "prereqs": [
+  "E03"
+ ],
+ "accelerated": true,
+ "hours": 4,
+ "question": "How do you design, execute, and honestly report an Earth-science data investigation from question to conclusion?",
+ "summary": "The capstone integrates the course: frame a testable question, choose primary data with known provenance, quantify uncertainty from measurement through model structure, validate against independent evidence, and report what the result does and does not show. Method, not topic, is the assessed skill.",
+ "entry": {
+  "invitation": "You now have mechanisms, data sources, and quantitative tools. This capstone asks you to combine them into one investigation whose conclusions a sceptical reader could check.",
+  "whyItMatters": "Earth science advances through investigations that survive scrutiny: stated questions, traceable data, propagated uncertainty, and conclusions matched to evidence. Practising that full chain \u2014 including its failure modes \u2014 is the difference between knowing results and being able to produce them.",
+  "shortAnswer": "Start with a question narrow enough to test, such as whether a tide gauge shows accelerating sea-level rise, and state in advance what evidence would change your mind. Choose primary data \u2014 gauge records, satellite products, reanalysis, catalogues \u2014 and record provenance: product, version, access date, and known biases. Clean data transparently, documenting gaps, datum shifts, and homogenisation rather than silently editing. Analyse with a method matched to the data structure, accounting for autocorrelation, seasonality, and nonstationarity where they occur. Propagate uncertainty from measurement error through sampling and model choice, using resampling or Monte Carlo where analytic formulas fail. Validate against independent data or held-out periods, and test sensitivity to reasonable alternative choices. Report the result with its uncertainty, the choices that matter, and the conclusions the data cannot support. A reproducible pipeline \u2014 scripted from raw download to figure \u2014 lets others verify every step, which is the standard this capstone assesses.",
+  "canSay": [
+   "A testable question states in advance what evidence would change the conclusion.",
+   "Data provenance \u2014 product, version, access date, biases \u2014 is part of the result.",
+   "Uncertainty includes measurement, sampling, and model-structure components, not just fit error.",
+   "Reproducibility means a scripted pipeline from raw data to figure that others can rerun."
+  ],
+  "shouldNotClaim": [
+   "That a high correlation or small p-value alone establishes a physical mechanism.",
+   "That reanalysis or model output is raw observation without model influence.",
+   "That uncertainty can be omitted because the central estimate looks clean."
+  ],
+  "whereThisLands": "The deliverable is not a particular answer but a defensible one: question, data, method, uncertainty, and limits, documented so the investigation can be checked, extended, or refuted."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "A testable investigation question specifies the quantity, population, and evidence that would change the conclusion."
+  },
+  {
+   "id": "C02",
+   "claim": "Primary data provenance \u2014 product, version, access date, and known biases \u2014 must be recorded for results to be checkable."
+  },
+  {
+   "id": "C03",
+   "claim": "Reanalysis blends observations with a model and must not be treated as raw observation."
+  },
+  {
+   "id": "C04",
+   "claim": "Data cleaning decisions such as gap handling, datum shifts, and homogenisation must be documented and sensitivity-tested."
+  },
+  {
+   "id": "C05",
+   "claim": "Autocorrelation and seasonality inflate effective sample size illusions and must be accounted for in trend significance."
+  },
+  {
+   "id": "C06",
+   "claim": "Uncertainty propagates from measurement, sampling, and model structure; reporting only fit error understates it."
+  },
+  {
+   "id": "C07",
+   "claim": "Monte Carlo and bootstrap resampling propagate uncertainty when analytic formulas are unavailable or assumptions are doubtful."
+  },
+  {
+   "id": "C08",
+   "claim": "Validation against independent data or held-out periods tests whether a model generalises beyond its fitting set."
+  },
+  {
+   "id": "C09",
+   "claim": "Sensitivity analysis over reasonable alternative choices shows which conclusions are robust and which are choice-dependent."
+  },
+  {
+   "id": "C10",
+   "claim": "Honest visualisation uses labelled axes, stated baselines, and uncertainty display rather than truncated or dual-axis distortion."
+  },
+  {
+   "id": "C11",
+   "claim": "A scripted, versioned pipeline from raw data to figures makes an investigation reproducible and auditable."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Designing the investigation",
+   "bullets": [
+    {
+     "text": "A workable question names a measurable quantity, a place and period, and a comparison: not 'is sea level rising' but 'has the rate at this gauge changed between 1950\u20131985 and 1986\u20132020, beyond what internal variability produces'. Stating the decision rule in advance \u2014 what result would count against your expectation \u2014 protects against quietly moving the goalposts after seeing data.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, framing and methods"
+      }
+     ]
+    },
+    {
+     "text": "Choose data by fitness for the question, not convenience. Tide gauges measure relative sea level at a coast, including land motion; satellite altimetry measures open-ocean height; GNSS at the gauge separates land from ocean signal. Using the wrong observable answers a different question precisely, which is worse than answering the right one approximately.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "tide gauge records and datum documentation"
+      },
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "satellite altimetry and Earthdata product guides"
+      }
+     ]
+    },
+    {
+     "text": "Record provenance for every dataset: provider, product name and version, spatial and temporal coverage, access date, and known issues such as instrument changes or station moves. Datasets are revised; without version and date, another investigator downloading 'the same' data may get different numbers and be unable to reproduce your result.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "Earthdata product guides and versioning"
+      }
+     ]
+    },
+    {
+     "text": "Reanalysis products such as ERA5 assimilate observations into a weather model, producing complete gridded fields. That completeness is their strength and their trap: trends can reflect changing observing systems as well as climate, and fields in data-sparse regions are largely model. Treat reanalysis as model-observation blend and cross-check key results against raw records.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ecmwf-era5",
+       "locator": "ERA5 documentation and known limitations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Cleaning, structure, and statistical honesty",
+   "bullets": [
+    {
+     "text": "Cleaning is analysis, not housekeeping. Filling gaps, removing outliers, correcting datum shifts, and homogenising station records each embed assumptions that can create or erase trends. Document every operation, keep the raw data untouched, and rerun the analysis under alternative cleaning choices to show whether conclusions survive them.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "GHCN homogenisation documentation"
+      }
+     ]
+    },
+    {
+     "text": "Earth data are autocorrelated: this year's temperature, discharge, or sea level resembles last year's. Ignoring autocorrelation overstates effective sample size and makes trends look far more significant than they are. Methods include pre-whitening, block bootstrap, and effective-sample-size corrections; the honest standard error is usually the larger one.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "statistical methods for hydrologic and geologic data"
+      }
+     ]
+    },
+    {
+     "text": "Seasonality, diurnal cycles, and known oscillations such as ENSO must be modelled or removed before trend estimation, or they leak into the trend depending on endpoints. Choosing start and end dates at oscillation peaks or troughs can double or halve an apparent trend \u2014 a sensitivity every report should display, not hide.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 2, variability and trend estimation"
+      }
+     ]
+    },
+    {
+     "text": "Correlation is a starting point, not a mechanism. Two trending series correlate spuriously; a physical claim needs a proposed process, correct timing and sign, and ideally a fingerprint that competing explanations do not share \u2014 the attribution logic of earlier units applied at project scale.",
+     "claimIds": [
+      "C01",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 3, detection and attribution logic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Uncertainty, validation, and sensitivity",
+   "bullets": [
+    {
+     "text": "Total uncertainty combines measurement error, sampling error from finite records, and structural uncertainty from model and method choices. In many Earth investigations structural uncertainty dominates, which is why multi-model and multi-dataset comparisons exist. Reporting only the regression standard error presents the smallest component as if it were the whole.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance"
+      }
+     ]
+    },
+    {
+     "text": "Monte Carlo propagation draws plausible values of uncertain inputs from stated distributions, runs the analysis many times, and reports the output distribution. Bootstrap resampling does the same for sampling uncertainty by resampling the data itself, preserving autocorrelation if blocks are resampled. Both make assumptions explicit and testable, unlike a single error bar of unknown origin.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "statistical methods for hydrologic and geologic data"
+      }
+     ]
+    },
+    {
+     "text": "Validation asks whether the model works where it was not fitted: hold out the last decade, predict a neighbouring gauge, or compare against an independent instrument. A model that only reproduces its training data has demonstrated memory, not understanding, and its projections deserve correspondingly little weight.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "satellite product validation documentation"
+      }
+     ]
+    },
+    {
+     "text": "Sensitivity analysis varies each consequential choice \u2014 dataset version, period, cleaning rule, model form \u2014 across its reasonable range and reports which conclusions flip. Robust findings survive all reasonable choices; fragile ones are reported as conditional. This is the project-scale version of assessed ranges in climate science.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1, assessed ranges and confidence language"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Reporting, reproducibility, and limits",
+   "bullets": [
+    {
+     "text": "Figures must not argue harder than the data: label axes with units, state baselines and anomaly reference periods, show uncertainty bands, and avoid truncated axes that exaggerate change or dual axes that manufacture correlation. A reader should be able to read the numbers off the figure and get the same conclusion as the text.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance and communication"
+      }
+     ]
+    },
+    {
+     "text": "Reproducibility requires a scripted pipeline from raw download to final figure, with software versions and random seeds recorded, data files checksummed or version-pinned, and no manual spreadsheet edits in between. If a step cannot be scripted, it is documented as a manual decision with rationale. Auditable beats elegant.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "data management and reproducibility guidance"
+      }
+     ]
+    },
+    {
+     "text": "Report negative and null results with the same care as positive ones, and state what the investigation cannot decide: the record too short, the signal below variability, the mechanism untested. Naming limits is not weakness; it is what allows the next investigation to be designed better than this one.",
+     "claimIds": [
+      "C01",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, confidence and likelihood"
+      }
+     ]
+    },
+    {
+     "text": "The capstone assessment weights method over topic: question quality, provenance, cleaning documentation, uncertainty propagation, validation, sensitivity, visualisation honesty, and reproducibility. A modest question answered defensibly outranks an ambitious claim resting on untraceable data \u2014 the standard applied throughout this course, now applied to your own work.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "data management and reproducibility guidance"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Investigation workflow with uncertainty entry points",
+   "kind": "timeline",
+   "spec": "Flow diagram left to right: question and decision rule, data selection with provenance, documented cleaning, analysis matched to data structure, uncertainty propagation, validation and sensitivity, reporting with limits. Beneath each stage, annotate the uncertainty entering there (measurement, sampling, structural) and the artefact produced (protocol, data log, script, figure). Feedback arrow from sensitivity back to question refinement.",
+   "alt": "Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits."
+  },
+  {
+   "id": "d2",
+   "title": "Trend estimate with honest uncertainty",
+   "kind": "plot",
+   "spec": "Line plot, x-axis year 1970-2020, y-axis sea-level anomaly in mm relative to 1993-2012 mean, range -80 to +120. Synthetic series computed as 3.0 mm/yr trend plus seasonal cycle amplitude 8 mm plus AR(1) noise phi=0.6, sd 12 mm, seed fixed. Overlay fitted trend with 95% confidence band computed with autocorrelation correction, and dashed naive band ignoring autocorrelation, visibly narrower. Annotate both slopes and intervals.",
+   "alt": "Accounting for autocorrelation widens the trend confidence band substantially; the naive band overstates significance."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "End-to-end pipeline: trend with bootstrap uncertainty",
+  "code": "import random, statistics\nrandom.seed(42)\n# Synthetic annual series: trend + autocorrelated noise (pinned)\nyears = list(range(1970, 2021))\nnoise, series = 0.0, []\nfor i in range(len(years)):\n    noise = 0.6 * noise + random.gauss(0, 10)\n    series.append(3.0 * i + noise)          # mm, true trend 3 mm/yr\ndef slope(xs, ys):\n    mx, my = statistics.mean(xs), statistics.mean(ys)\n    num = sum((x - mx) * (v - my) for x, v in zip(xs, ys))\n    den = sum((x - mx) ** 2 for x in xs)\n    return num / den\nfit = slope(years, series)\nprint(f'Fitted trend: {fit:.2f} mm/yr (true 3.00)')\n# Block bootstrap (block = 5 yr) preserves autocorrelation\nresid = [v - fit * i for i, v in enumerate(series)]\nblocks = [resid[i:i + 5] for i in range(0, len(resid) - 4, 5)]\nslopes = []\nfor _ in range(1000):\n    sample = [v for b in random.choices(blocks, k=11) for v in b][:len(years)]\n    synth = [fit * i + s for i, s in enumerate(sample)]\n    slopes.append(slope(years, synth))\nslopes.sort()\nprint(f'95% bootstrap interval: {slopes[25]:.2f} to {slopes[974]:.2f} mm/yr')",
+  "explanation": "The scripted pipeline fits 2.97 mm/yr to a pinned synthetic record whose true trend is 3.00 mm/yr, and the 5-year block bootstrap gives a 95 percent interval of 2.68 to 3.27 mm/yr, which contains the true value. Preserving autocorrelation in the resampling is what makes that interval honest; it is the reproducible pattern expected in the capstone project."
+ },
+ "practice": {
+  "title": "Capstone investigation proposal and mini-analysis",
+  "prompt": "Design and execute a mini-investigation using these pinned data: annual mean temperature anomalies (\u00b0C) for 2001\u20132020 at one station: 0.42, 0.48, 0.51, 0.47, 0.55, 0.60, 0.58, 0.63, 0.61, 0.66, 0.70, 0.68, 0.72, 0.75, 0.79, 0.85, 0.82, 0.88, 0.90, 0.94. (a) State a testable question and decision rule. (b) Compute the linear trend in \u00b0C per decade by least squares. (c) Estimate uncertainty acknowledging autocorrelation qualitatively or by splitting the record into two halves and comparing means. (d) List provenance items you would record for the real dataset and one validation you would perform. (e) State one conclusion these data cannot support.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.256,
+   "tolerance": 0.03,
+   "unit": "degC per decade trend"
+  },
+  "rubric": [
+   "Testable question with quantity, period, and decision rule stated in advance",
+   "Trend computed near 0.26 \u00b0C per decade with method shown",
+   "Uncertainty discussion addresses autocorrelation or split-half comparison, not just fit error",
+   "Provenance items and an independent validation named; unsupported conclusion identified"
+  ],
+  "solution": "(a) Example: has this station warmed between 2001\u20132020 at a rate exceeding 0.1 \u00b0C/decade, judged by the least-squares trend and its autocorrelation-aware interval excluding that threshold. (b) Least-squares slope is about 0.026 \u00b0C/yr, i.e. roughly 0.26 \u00b0C/decade. (c) Split-half means: 2001\u20132010 average about 0.55 \u00b0C, 2011\u20132020 about 0.81 \u00b0C, difference 0.26 \u00b0C over the decade separation, consistent with the trend; autocorrelation means the effective sample size is well below twenty, widening the interval beyond the naive fit error. (d) Record provider, product and version, station history, homogenisation, access date; validate against a neighbouring station or reanalysis grid cell. (e) One station over twenty years cannot by itself attribute warming to a specific forcing or establish a global trend."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What makes an investigation question testable?",
+   "back": "It names a measurable quantity, place, period, and comparison, plus in advance what evidence would change the conclusion.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "List four provenance items to record for any dataset.",
+   "back": "Provider, product name and version, coverage, access date \u2014 plus known biases such as instrument changes or station moves.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-earthdata",
+     "locator": "product guides"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Why is reanalysis not raw observation?",
+   "back": "It assimilates observations into a model; complete fields partly reflect model physics and changing observing systems.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ecmwf-era5",
+     "locator": "ERA5 documentation"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why must data cleaning be documented and sensitivity-tested?",
+   "back": "Gap filling, outlier removal, and homogenisation embed assumptions that can create or erase trends; alternatives must be shown not to flip conclusions.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "noaa-ncei",
+     "locator": "GHCN documentation"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How does autocorrelation affect trend significance?",
+   "back": "Correlated years carry less independent information, so effective sample size falls and honest standard errors grow larger.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "statistical methods"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Three components of total uncertainty?",
+   "back": "Measurement error, sampling error from finite records, and structural uncertainty from model and method choices.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Monte Carlo versus bootstrap: what does each resample?",
+   "back": "Monte Carlo draws uncertain inputs from stated distributions; bootstrap resamples the data itself, in blocks to preserve autocorrelation.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "statistical methods"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What does held-out validation demonstrate?",
+   "back": "That a model generalises beyond its fitting data \u2014 memory of training data alone is not understanding.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-earthdata",
+     "locator": "validation documentation"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Purpose of sensitivity analysis in a report?",
+   "back": "To show which conclusions survive all reasonable choices and which are conditional on specific datasets, periods, or methods.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "assessed ranges"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What makes a pipeline reproducible?",
+   "back": "Scripted steps from raw data to figure, version-pinned inputs, recorded software and seeds, and no undocumented manual edits.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "data management"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A testable capstone question should specify in advance:",
+   "options": [
+    "The conclusion the investigator prefers",
+    "What evidence would change the conclusion",
+    "Which journal will publish the result",
+    "How large the final figure will be"
+   ],
+   "answerIndex": 1,
+   "explanation": "A decision rule stated beforehand prevents goalpost moving.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Recording dataset version and access date matters because:",
+   "options": [
+    "Older versions are always more accurate than revised ones",
+    "Providers require citation in that exact format",
+    "Datasets are revised and results must be reproducible",
+    "It increases the statistical significance of the result"
+   ],
+   "answerIndex": 2,
+   "explanation": "Without version pinning, others cannot retrieve identical data.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-earthdata",
+     "locator": "versioning"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "ERA5 reanalysis fields are best described as:",
+   "options": [
+    "A model-observation blend with model influence",
+    "Pure observations on a complete grid",
+    "Satellite images without any processing",
+    "Forecasts issued before the observations were taken"
+   ],
+   "answerIndex": 0,
+   "explanation": "Assimilation blends model physics with observations.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ecmwf-era5",
+     "locator": "ERA5 documentation"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Ignoring autocorrelation in a trend test typically:",
+   "options": [
+    "Makes the trend slope exactly zero always",
+    "Removes seasonality from the record fully",
+    "Doubles the length of the data record",
+    "Makes significance look stronger than it is"
+   ],
+   "answerIndex": 3,
+   "explanation": "Effective sample size is overstated, shrinking error bars.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "statistical methods"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Reporting only regression standard error understates uncertainty because it omits:",
+   "options": [
+    "The units of the measured quantity itself",
+    "The names of the investigators involved",
+    "Sampling and structural uncertainty components",
+    "The colour scheme of the final figure"
+   ],
+   "answerIndex": 2,
+   "explanation": "Structural and sampling terms often dominate total uncertainty.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Block bootstrap is preferred over single-point resampling when data are:",
+   "options": [
+    "Autocorrelated in time or space",
+    "Measured in metric units throughout",
+    "Collected by a government agency",
+    "Plotted on a logarithmic axis scale"
+   ],
+   "answerIndex": 0,
+   "explanation": "Blocks preserve correlation structure in resamples.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "statistical methods"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "A model that fits its training data but fails held-out data has shown:",
+   "options": [
+    "Genuine predictive understanding of process",
+    "That the held-out data must be faulty",
+    "That more parameters are always better",
+    "Memory without generalisation to new cases"
+   ],
+   "answerIndex": 3,
+   "explanation": "Validation failure means little weight for projections.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-earthdata",
+     "locator": "validation"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Honest visualisation requires, among other things:",
+   "options": [
+    "Truncated axes to emphasise the change",
+    "Labelled units, baselines, and uncertainty shown",
+    "Dual axes to align unrelated series closely",
+    "Removing inconvenient outlier points without saying so"
+   ],
+   "answerIndex": 1,
+   "explanation": "Figures must not argue harder than the data.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 1, uncertainty communication"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Uncertainty guidance, attribution logic, and assessment method."
+  },
+  {
+   "sourceId": "noaa-ncei",
+   "note": "Station and tide-gauge records, homogenisation, baselines."
+  },
+  {
+   "sourceId": "nasa-earthdata",
+   "note": "Satellite product provenance, versioning, and validation."
+  },
+  {
+   "sourceId": "ecmwf-era5",
+   "note": "Reanalysis documentation and limitations."
+  },
+  {
+   "sourceId": "usgs",
+   "note": "Statistical methods and data-management guidance."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "ERA5 is the ECMWF/Copernicus reanalysis blending observations with a weather model; its fields must not be treated as raw observations",
+   "asOf": "current ECMWF/Copernicus product documentation",
+   "sourceId": "ecmwf-era5"
+  },
+  {
+   "fact": "IPCC AR6 confidence and likelihood language is the assessment framework referenced here for reporting uncertainty and limits",
+   "asOf": "2021 (IPCC AR6 WG1)",
+   "sourceId": "ipcc-ar6"
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ]
+}

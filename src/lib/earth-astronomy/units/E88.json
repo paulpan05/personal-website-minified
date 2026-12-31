@@ -1,0 +1,795 @@
+{
+ "id": "E88",
+ "slug": "element-cycles-weathering-climate-feedback",
+ "title": "Element cycles, weathering–climate feedback",
+ "half": "earth",
+ "sectionId": "earth-j",
+ "sectionTitle": "J. Geochemistry, resources, planetary interface, capstone",
+ "prereqs": [
+  "E39",
+  "E68",
+  "E87"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How do element cycles couple rocks, ocean, atmosphere, and life, and how does silicate weathering stabilise climate over geologic time?",
+ "summary": "Carbon, oxygen, nitrogen, phosphorus, and sulfur cycle between reservoirs at rates set by weathering, burial, volcanism, and biology. The silicate-weathering feedback acts as a slow thermostat: warmer, wetter climates weather faster, drawing down carbon dioxide over hundreds of thousands of years.",
+ "entry": {
+  "invitation": "Rain falling on granite is, very slowly, regulating Earth's climate. This unit traces how dissolving rock, burying carbon, and recycling nutrients keep the planet habitable over billions of years.",
+  "whyItMatters": "Element cycles explain why Earth has stayed within liquid-water temperatures despite a brightening Sun, why oxygen accumulated, and what limits ocean productivity. They also set the timescale on which the Earth system can absorb perturbations — fast for some cycles, glacially slow for carbon.",
+  "shortAnswer": "Volcanoes and metamorphism release carbon dioxide; silicate weathering consumes it. Rainwater charged with carbon dioxide forms weak acid that dissolves calcium and magnesium silicates, delivering alkalinity (acid-neutralising capacity, carried mainly as bicarbonate) and dissolved carbon to rivers and ocean, where carbonate precipitation and burial lock carbon into limestone. Net, each mole of silicate weathered and buried removes about one mole of carbon dioxide. Weathering rates rise with temperature, rainfall, and fresh mineral surface, so a warmer climate weathers faster and draws carbon dioxide down — a negative feedback operating over roughly one hundred thousand to a million years. Organic carbon burial additionally releases oxygen, while pyrite burial and oxidation couple sulfur and oxygen budgets. Phosphorus, supplied only by rock weathering, limits productivity on geologic timescales; nitrogen is fixed from the air by biology and lightning and returned to inert N₂ by denitrification (microbes converting nitrate back to nitrogen gas). These cycles share reservoirs and rate-limiting steps, so perturbing one — by uplift, glaciation, or rapid fossil carbon release — propagates through the others at speeds set by reservoir sizes.",
+  "canSay": [
+   "Silicate weathering plus carbonate burial is a net carbon dioxide sink balancing volcanic outgassing.",
+   "The weathering feedback stabilises climate but operates over 10⁵-year timescales, far slower than human emissions.",
+   "Phosphorus supply from weathering limits long-term ocean productivity because it has no gas phase.",
+   "Organic carbon and pyrite burial are the long-term sources of atmospheric oxygen."
+  ],
+  "shouldNotClaim": [
+   "That the weathering thermostat will quickly cancel rapid modern carbon emissions.",
+   "That weathering rate depends on temperature alone, ignoring runoff, lithology, and soil age.",
+   "That element cycles are independent; carbon, oxygen, sulfur, and nutrient cycles are coupled."
+  ],
+  "whereThisLands": "Earth's habitability is maintained by coupled geochemical feedbacks whose strength is reassuring on geologic timescales and whose slowness is the point on human ones."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Silicate weathering consumes carbon dioxide and delivers alkalinity to the ocean; carbonate burial completes a net long-term carbon sink."
+  },
+  {
+   "id": "C02",
+   "claim": "Volcanic and metamorphic outgassing balances weathering drawdown over geologic time, setting the long-term carbon dioxide level."
+  },
+  {
+   "id": "C03",
+   "claim": "The weathering feedback is negative: warming accelerates weathering, which lowers carbon dioxide and cools climate, over about 10⁵–10⁶ years."
+  },
+  {
+   "id": "C04",
+   "claim": "Weathering rates depend on temperature, runoff, lithology, vegetation, and fresh mineral supply, not temperature alone."
+  },
+  {
+   "id": "C05",
+   "claim": "Basalt weathers faster than granite per unit area, so large igneous provinces and tropical basalt terrains are disproportionate carbon sinks."
+  },
+  {
+   "id": "C06",
+   "claim": "Organic carbon burial releases oxygen to the atmosphere; oxidative weathering of old organic carbon consumes it."
+  },
+  {
+   "id": "C07",
+   "claim": "Pyrite burial and oxidation couple the sulfur and oxygen cycles and modulate ocean sulfate and alkalinity."
+  },
+  {
+   "id": "C08",
+   "claim": "Phosphorus has no significant gas phase, so rock weathering supply limits productivity and organic burial on long timescales."
+  },
+  {
+   "id": "C09",
+   "claim": "Nitrogen fixation and denitrification, largely biological, control the reactive nitrogen inventory on shorter timescales."
+  },
+  {
+   "id": "C10",
+   "claim": "Reverse weathering in marine sediments consumes alkalinity and releases carbon dioxide, partly offsetting continental weathering."
+  },
+  {
+   "id": "C11",
+   "claim": "Reservoir size divided by flux gives residence time, which sets how fast each cycle can respond to perturbation."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "The silicate-weathering thermostat",
+   "bullets": [
+    {
+     "text": "Carbon dioxide dissolved in rain forms carbonic acid that attacks calcium silicate minerals, schematically CaSiO3 plus two CO2 plus water yielding dissolved calcium, two bicarbonate ions, and silica. Rivers carry the alkalinity, the acid-neutralising capacity held mainly in bicarbonate ions, to the ocean, where carbonate precipitation returns one CO2 and buries CaCO3. Net removal is about one mole of CO2 per mole of silicate weathered and buried.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on weathering and the carbon cycle"
+      }
+     ]
+    },
+    {
+     "text": "Against this sink stand volcanic outgassing, metamorphic decarbonation (heat-driven release of CO₂ from buried carbonates), and oxidation of ancient organic matter, together releasing on the order of a tenth of a gigatonne of carbon per year. Over millions of years sink and source must balance; the carbon dioxide level at which they balance is set by how fast weathering responds to climate.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "chapters on long-term carbon cycle"
+      }
+     ]
+    },
+    {
+     "text": "Weathering kinetics follow an Arrhenius-style temperature dependence (reaction rates rising steeply, roughly exponentially, with temperature) and increase with runoff, soil carbon dioxide from roots and microbes, and supply of fresh mineral surfaces by erosion and uplift. A warmer, wetter world therefore weathers faster, drawing carbon dioxide down until cooling slows weathering again — the negative feedback proposed by Walker, Hays, and Kasting.",
+     "claimIds": [
+      "C03",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on climate regulation"
+      }
+     ]
+    },
+    {
+     "text": "Lithology, the rock type, matters as much as climate: basaltic terrains weather several times faster per unit area than granitic shields, and young volcanic islands in the wet tropics are among Earth's strongest carbon sinks per square kilometre. Fresh flood basalts after large igneous province eruptions may have driven some past cooling episodes once eruption outgassing waned.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on weathering rates and lithology"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Coupled cycles: oxygen, sulfur, nutrients",
+   "bullets": [
+    {
+     "text": "Photosynthesis produces oxygen, but respiration and decay consume it back; only the small fraction of organic carbon buried in sediments — roughly a tenth of a percent of production — leaves net oxygen behind. Atmospheric oxygen near twenty-one percent is thus a burial-maintained disequilibrium, balanced by oxidative weathering of old organic carbon and reduced volcanic gases.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on oxygen and the biosphere"
+      }
+     ]
+    },
+    {
+     "text": "Pyrite burial in marine sediments similarly releases oxygen and removes sulfur, while pyrite oxidation during uplift consumes oxygen and generates acid. The coupled carbon-sulfur-oxygen system explains why ocean sulfate, carbon isotope records, and oxygen estimates co-vary through the Phanerozoic, and why no one cycle can be modelled in isolation.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on coupled carbon, sulfur, and oxygen cycles"
+      }
+     ]
+    },
+    {
+     "text": "Phosphorus enters the ocean only from rock weathering and dust, with a residence time near tens of thousands of years, and is removed by burial. Because nitrogen can be fixed from the vast atmospheric reservoir but phosphorus has no such gas phase, phosphorus supply limits total productivity and organic carbon burial on geologic timescales — a control knob linking uplift and weathering to oxygen.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on nutrient cycles"
+      }
+     ]
+    },
+    {
+     "text": "Reactive nitrogen is fixed by diazotrophs (nitrogen-fixing bacteria and archaea) and by lightning, and is returned to inert N₂ by denitrification, microbes converting nitrate back to nitrogen gas, mostly in ocean oxygen-minimum zones and sediments. Its residence time is only a few thousand years, so the nitrogen cycle responds far faster than phosphorus or carbon, and its inventory adjusts to the ocean redox state, the balance between oxidising and reducing conditions.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on nutrient cycles"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Residence times, budgets, and feedback strength",
+   "bullets": [
+    {
+     "text": "Residence time — reservoir divided by through-flux — orders the cycles: atmospheric carbon dioxide turns over in years against gross exchange but its geologic removal takes about one hundred thousand years; ocean phosphorus resides tens of thousands of years; sodium in the ocean, tens of millions. Perturbations shorter than the residence time accumulate; longer ones are buffered.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on reservoir and flux budgets"
+      }
+     ]
+    },
+    {
+     "text": "The weathering feedback's strength can be expressed as the fractional change in weathering per degree of warming, combining direct kinetics and runoff change; model estimates cluster around a few percent to ten percent per degree, implying carbon dioxide adjusts over roughly one hundred thousand to a million years after a perturbation such as a large igneous province.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "chapters on weathering feedback"
+      }
+     ]
+    },
+    {
+     "text": "Reverse weathering — formation of authigenic clays, clays formed in place within marine sediments, from dissolved silica, cations, and bicarbonate — consumes alkalinity and releases carbon dioxide, offsetting perhaps a tenth or more of continental weathering. Its magnitude is debated because it is hard to measure directly, and it may strengthen when silica supply is high.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on ocean chemistry"
+      }
+     ]
+    },
+    {
+     "text": "Glacial cycles modulate the machinery: ice sheets grind fresh mineral flour that weathers rapidly on deglaciation, sea-level fall exposes shelf organic matter to oxidation and shelf carbonates to dissolution and weathering, and ocean circulation changes burial efficiency. These fast modulations ride on the slow thermostat without replacing it, contributing to glacial-interglacial carbon dioxide swings of about eighty parts per million.",
+     "claimIds": [
+      "C03",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "chapters on glacial carbon cycle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Debates, limits, and timescale honesty",
+   "bullets": [
+    {
+     "text": "The uplift-weathering hypothesis — that Himalayan uplift accelerated weathering and cooled the Cenozoic climate — remains debated: strontium isotope shifts record changed weathering sources, but total flux change is harder to prove, and organic burial changes offer a competing explanation. Tracer evidence constrains source and process more tightly than global flux.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "chapters on uplift, weathering, and long-term climate"
+      },
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on weathering and climate regulation"
+      }
+     ]
+    },
+    {
+     "text": "Supply limitation caps the feedback: in old, deeply weathered tropical soils, minerals are already exhausted and weathering becomes transport-limited, insensitive to further warming. The thermostat works where fresh rock, water, and warmth coincide, which is why geography — where continents sit relative to rainfall belts — shapes long-term climate.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on weathering rates, soils, and supply limitation"
+      }
+     ]
+    },
+    {
+     "text": "Timescale separation is the central practical point. Human carbon emissions near ten gigatonnes of carbon per year exceed geologic outgassing by roughly two orders of magnitude, so the weathering sink, however reliable over a hundred thousand years, removes only a small fraction on policy-relevant decades. Ocean uptake and carbonate compensation (dissolution of carbonate on the seafloor neutralising added CO₂) act faster but are also capacity-limited.",
+     "claimIds": [
+      "C02",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 5, carbon cycle timescales"
+      }
+     ]
+    },
+    {
+     "text": "Enhanced weathering — spreading crushed silicate rock to accelerate drawdown — applies this unit's mechanism deliberately, but its rate is limited by the same kinetics, surface area, and transport discussed here, and its assessment belongs with mitigation options outside this physical-science treatment. The mechanism is real; the achievable rate is the uncertain quantity.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 5, carbon dioxide removal context"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Weathering thermostat feedback loop",
+   "kind": "feedback",
+   "spec": "Feedback diagram with four boxes: atmospheric CO2 (ppm), global temperature (°C), weathering rate (Gt C/yr), alkalinity delivery and carbonate burial (Gt C/yr). Arrows signed: CO2 increase raises temperature; temperature and runoff raise weathering; weathering lowers CO2. Annotate loop timescale 10^5-10^6 yr and volcanic outgassing input ~0.1 Gt C/yr balancing sink. Negative loop sign marked.",
+   "alt": "Warming accelerates silicate weathering, which draws down carbon dioxide and cools climate — a slow negative feedback balancing volcanic outgassing."
+  },
+  {
+   "id": "d2",
+   "title": "Residence times across element cycles",
+   "kind": "plot",
+   "spec": "Horizontal bar chart, log x-axis time in years from 1 to 10^8 (log scale declared), showing illustrative order-of-magnitude residence times, except phosphorus, which is computed from the stated budget (reservoir 3.0x10^15 mol divided by river input 1.0x10^11 mol/yr gives 3x10^4 yr): reactive nitrogen in the ocean about 3x10^3 yr, ocean phosphorus 3x10^4 yr, ocean sulfate about 1x10^7 yr, ocean sodium about 6x10^7 yr. A separate bar marks geologic CO2 adjustment at about 1x10^5 yr; that is an adjustment time for the weathering feedback, not a reservoir-divided-by-flux residence time. Annotate: response time scales with residence time, so response speed scales inversely — nitrogen responds fastest and sodium slowest. Label the figure 'illustrative timescales'.",
+   "alt": "Illustrative timescales: response time grows with residence time, so nitrogen responds in millennia, phosphorus over tens of millennia, geologic carbon adjustment over about a hundred millennia, and major ocean ions such as sodium slowest, over tens of millions of years."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Single-box model of the weathering thermostat",
+  "code": "# Simplified box model: atmospheric CO2 vs weathering feedback\n# (ocean buffering omitted, so the pace is illustrative, not a forecast)\n# dC/dt = outgassing - weathering, weathering scales with (C/C0)^beta\nC = 560.0        # ppm, doubled preindustrial starting point\nC0 = 280.0\noutgas = 0.10    # GtC/yr geologic source, in ppm-equivalent units below\nk = 0.10         # weathering at C0 balances outgassing\nbeta = 0.5       # weathering sensitivity to CO2 (via temperature/runoff)\ndt = 1000.0     # years per step; 1 ppm ~ 2.12 GtC in atmosphere\nfor step in range(201):\n    if step % 50 == 0:\n        print(f'year {step*1000:6d}: CO2 = {C:6.1f} ppm')\n    weathering = k * (C / C0) ** beta\n    C += (outgas - weathering) / 2.12 * dt\nprint(f'Final CO2 after 200 kyr: {C:.1f} ppm (equilibrium 280)')",
+  "explanation": "Starting from doubled carbon dioxide (560 ppm), weathering exceeds outgassing and draws CO₂ back toward the 280 ppm equilibrium: about 284 ppm after 50,000 years and essentially 280 ppm by 100,000 years in this single-box model. Its near-equilibrium adjustment time is about 12,000 years, roughly ten times shorter than the 10⁵–10⁶-year adjustment taught in the sections, because the model omits ocean buffering: the ocean holds far more carbon than the atmosphere, so in reality each increment of drawdown must also drain that much larger reservoir, stretching the approach. The feedback is reliable but slow, and slower than this simplified model suggests."
+ },
+ "practice": {
+  "title": "Residence time and feedback response from stated budgets",
+  "prompt": "Stated values: ocean phosphorus reservoir = 3.0×10¹⁵ mol; river input = 1.0×10¹¹ mol/yr. Atmospheric-ocean carbon excess from a perturbation = 1000 GtC; weathering sink enhancement = 0.05 GtC/yr above outgassing, assumed constant for this estimate. (a) Compute the phosphorus residence time in years. (b) Compute how long the carbon excess would take to remove at that constant rate, in years. (c) State why the real removal slows as CO₂ falls.",
+  "checker": {
+   "type": "numeric",
+   "expected": 30000,
+   "tolerance": 1000,
+   "unit": "years phosphorus residence time"
+  },
+  "rubric": [
+   "Residence time computed as reservoir/flux = 3.0×10^4 years with units",
+   "Carbon removal time computed as 1000/0.05 = 20,000 years at a constant rate (linear depletion, not e-folding)",
+   "Notes weathering enhancement declines as temperature and CO2 fall, stretching removal",
+   "Distinguishes the constant-rate linear estimate from the feedback-shaped approach with its long tail"
+  ],
+  "solution": "(a) 3.0×10¹⁵ / 1.0×10¹¹ = 3.0×10⁴ years. (b) 1000 GtC / 0.05 GtC/yr = 20,000 years if the enhanced sink stayed constant; a constant sink depletes the excess linearly, so this is a removal time, not an e-folding time. (c) In reality the weathering enhancement scales with the climate perturbation, so as CO₂ and temperature fall toward equilibrium the sink weakens and removal stretches into a long tail, taking several times the constant-rate estimate to mostly complete."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Net reaction of silicate weathering plus carbonate burial?",
+   "back": "About one mole of CO₂ removed per mole of calcium silicate weathered and buried as carbonate; the second CO₂ returns during precipitation.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "carbon cycle"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What balances weathering drawdown over geologic time?",
+   "back": "Volcanic and metamorphic outgassing plus oxidation of ancient organic carbon, roughly a tenth of a gigatonne of carbon per year.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "long-term carbon cycle"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "State the weathering feedback and its timescale.",
+   "back": "Warming speeds weathering, drawing down CO₂ and cooling climate — a negative feedback acting over about 10⁵ to 10⁶ years.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "climate regulation"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Name four controls on weathering rate besides temperature.",
+   "back": "Runoff, lithology, vegetation and soil CO₂, and fresh mineral supply from erosion and uplift; old depleted soils become supply-limited.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on weathering rates and soils"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why are tropical basalt terrains strong carbon sinks?",
+   "back": "Basalt weathers several times faster per unit area than granite, and warm wet climates maximise kinetics and runoff together.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on weathering rates and lithology"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What maintains atmospheric oxygen against consumption?",
+   "back": "Burial of organic carbon (and pyrite) leaves net oxygen behind; oxidative weathering and reduced gases consume it in balance.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "oxygen and biosphere"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "How are sulfur and oxygen cycles coupled?",
+   "back": "Pyrite burial releases oxygen and removes sulfur; pyrite oxidation consumes oxygen and generates acid, linking sulfate and oxygen budgets.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "coupled element cycles"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why does phosphorus limit long-term productivity?",
+   "back": "It has no gas phase and enters only by rock weathering, so its supply caps total production and organic burial over geologic time.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "nutrient cycles"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What sets reactive nitrogen inventory?",
+   "back": "Biological fixation and lightning add it; denitrification returns it to inert N₂, with a residence time of only a few thousand years.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "nutrient cycles"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What is reverse weathering and why does it matter?",
+   "back": "Authigenic clay formation (clays formed in place in marine sediments) consumes alkalinity and releases CO₂, offsetting part of continental weathering drawdown.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "ocean chemistry"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Silicate weathering followed by carbonate burial nets approximately:",
+   "options": [
+    "Two moles of CO₂ removed per mole of silicate",
+    "One mole of CO₂ removed per mole of silicate",
+    "No net change in atmospheric CO₂ over time",
+    "One mole of CO₂ released per mole of silicate"
+   ],
+   "answerIndex": 1,
+   "explanation": "Precipitation returns one of the two CO₂ consumed in dissolution.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on weathering and the carbon cycle"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "The weathering thermostat is a feedback of which sign and speed?",
+   "options": [
+    "Positive and fast, acting within decades",
+    "Positive and slow, acting over 10⁶ years",
+    "Negative and slow, acting over 10⁵ years",
+    "Negative and fast, acting within decades"
+   ],
+   "answerIndex": 2,
+   "explanation": "Warming accelerates drawdown, but over geologic timescales.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on climate regulation"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "In the same warm, wet climate, which terrain weathers fastest per unit area?",
+   "options": [
+    "Young basalt flows with fresh mineral surfaces",
+    "Old granitic shield with depleted soils",
+    "Quartz-rich sandstone with resistant grains",
+    "Gneiss terrain with thick weathered cover"
+   ],
+   "answerIndex": 0,
+   "explanation": "Basalt kinetics are faster than granite or quartz-rich rock at the same climate.",
+   "claimIds": [
+    "C05",
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on weathering rates and lithology"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Net atmospheric oxygen is maintained primarily by:",
+   "options": [
+    "Photosynthesis proceeding without any burial",
+    "Volcanic outgassing of oxygen gas itself",
+    "Photolysis of water vapour in the stratosphere",
+    "Burial of organic carbon and of pyrite"
+   ],
+   "answerIndex": 3,
+   "explanation": "Only burial leaves oxygen unconsumed by respiration.",
+   "claimIds": [
+    "C06",
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on oxygen and the biosphere"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Phosphorus limits long-term productivity because it:",
+   "options": [
+    "Escapes rapidly to the upper atmosphere",
+    "Is toxic to most marine phytoplankton species",
+    "Has no significant gas phase in its cycle",
+    "Is locked in sediments beyond any recycling"
+   ],
+   "answerIndex": 2,
+   "explanation": "Supply depends entirely on rock-weathering input.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on nutrient cycles"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Residence time of a reservoir is defined as:",
+   "options": [
+    "Reservoir size divided by through-flux",
+    "Through-flux divided by reservoir size",
+    "Time elapsed since the reservoir first formed",
+    "Half-life of its most abundant isotope"
+   ],
+   "answerIndex": 0,
+   "explanation": "Size over flux gives the mean residence time.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on reservoir and flux budgets"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Reverse weathering in marine sediments tends to:",
+   "options": [
+    "Produce alkalinity and consume CO₂ gas",
+    "Fix nitrogen into reactive compounds",
+    "Bury phosphorus at much faster rates",
+    "Consume alkalinity and release CO₂ gas"
+   ],
+   "answerIndex": 3,
+   "explanation": "Clay formation reverses part of continental weathering.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on ocean chemistry"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Human carbon emissions compared with geologic outgassing are:",
+   "options": [
+    "About equal in magnitude each year",
+    "Roughly one hundred times larger in total",
+    "Roughly one hundred times smaller in total",
+    "Within a factor of two of each other"
+   ],
+   "answerIndex": 1,
+   "explanation": "About ten versus a tenth of a gigatonne of carbon per year.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 5, human carbon emissions"
+    },
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on geologic outgassing rates"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "langmuir-broecker-habitable",
+   "note": "Synthesis of element cycles, weathering feedback, and oxygenation."
+  },
+  {
+   "sourceId": "ruddiman-climate-3e",
+   "note": "Long-term carbon cycle and weathering feedback treatment."
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Weathering, uplift, and surface-process background."
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Carbon-cycle timescales and removal context, assessed values."
+  },
+  {
+   "sourceId": "bradley-paleoclimatology-3e",
+   "note": "Geochemical records of coupled cycles through time."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Human carbon emissions near 10 GtC/yr, roughly two orders of magnitude above geologic outgassing near 0.1 GtC/yr",
+   "asOf": "2021 (IPCC AR6 WG1)",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Weathering-feedback adjustment timescale of roughly 10^5–10^6 years",
+   "asOf": "2012 (Langmuir & Broecker, rev. ed.)",
+   "sourceId": "langmuir-broecker-habitable"
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q6"
+   ]
+  }
+ ]
+}

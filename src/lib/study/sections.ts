@@ -275,6 +275,27 @@ export const APOLOGETICS_DEF = {
     'Apologetics training for Christians: argument-shaped units with steelmanned objections, cited evidence, honest limits, flashcards, quiz, and conversation practice judged on accuracy and tone.',
 } as const
 
+/**
+ * Earth/Astronomy: own product on earth-astronomy.* hosts with Study
+ * format, NOT a Study-hub section — like Etch/Apologetics it is not a
+ * StudySection and is deliberately absent from NAV_ENTRIES and the
+ * hub. Assessment membership below is what lets it reuse /api/state
+ * topics/cards/quiz/settings, activity, and local merge under the
+ * stable key `earth-astronomy`.
+ */
+export const EARTH_ASTRONOMY_DEF = {
+  id: 'earth-astronomy',
+  label: 'Earth & Astronomy',
+  navLabel: 'Earth & Astronomy',
+  // Earth/Astronomy home is the earth-astronomy.* root; section and
+  // unit routes live at /<section> and /<section>/<slug> there.
+  // No study-host route.
+  route: '/',
+  navGroup: 'Earth & Astronomy',
+  blurb:
+    'College-depth Earth-system science and astronomy/astrophysics: cited units with diagrams, quantitative practice, flashcards, quiz, and short/deep lectures.',
+} as const
+
 /** Sections with card/quiz progress in /api/state (library has no units/plans). */
 export type AssessmentSection =
   | StudySection
@@ -282,6 +303,7 @@ export type AssessmentSection =
   | typeof GPU_PLATFORMS_DEF.id
   | typeof BIG_IDEAS_DEF.id
   | typeof APOLOGETICS_DEF.id
+  | typeof EARTH_ASTRONOMY_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
@@ -289,6 +311,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   GPU_PLATFORMS_DEF.id,
   BIG_IDEAS_DEF.id,
   APOLOGETICS_DEF.id,
+  EARTH_ASTRONOMY_DEF.id,
 ]
 
 export function isAssessmentSection(
@@ -299,7 +322,8 @@ export function isAssessmentSection(
     value === LIBRARY_DEF.id ||
     value === GPU_PLATFORMS_DEF.id ||
     value === BIG_IDEAS_DEF.id ||
-    value === APOLOGETICS_DEF.id
+    value === APOLOGETICS_DEF.id ||
+    value === EARTH_ASTRONOMY_DEF.id
   )
 }
 

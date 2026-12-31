@@ -19,6 +19,7 @@ import {
 } from '@/lib/study/attempt-sections'
 import {
   isApologeticsHost,
+  isEarthAstronomyHost,
   isEtchHost,
   isStudyHost,
 } from '@/lib/study/hosts'
@@ -39,8 +40,9 @@ export { getDb }
 
 /**
  * Host-surface scoping: Etch hosts serve only the `big-ideas`
- * progress key, apologetics hosts only `apologetics`, study hosts
- * everything except those two. Localhost and Workers previews
+ * progress key, apologetics hosts only `apologetics`,
+ * earth-astronomy hosts only `earth-astronomy`, study hosts
+ * everything except those three. Localhost and Workers previews
  * serve every app (existing convention), so they are unscoped.
  * Cross-surface section access is a 404, like cross-host routes.
  */
@@ -51,8 +53,13 @@ function surfaceSectionAllowed(
   const host = request.headers.get('host') ?? ''
   if (isEtchHost(host)) return section === 'big-ideas'
   if (isApologeticsHost(host)) return section === 'apologetics'
+  if (isEarthAstronomyHost(host)) return section === 'earth-astronomy'
   if (isStudyHost(host)) {
-    return section !== 'big-ideas' && section !== 'apologetics'
+    return (
+      section !== 'big-ideas' &&
+      section !== 'apologetics' &&
+      section !== 'earth-astronomy'
+    )
   }
   return true
 }
