@@ -173,7 +173,8 @@ function build(): { cards: Flashcard[]; quiz: QuizQuestion[] } {
         const others = GPU_PLATFORMS.filter((p) => p !== platform)
           .map((p) => GPU_PLATFORM_TABLES[family.id]?.[p]?.entry.pitfalls[0])
           .filter(
-            (p): p is string => Boolean(p) && norm(p) !== norm(pitfall),
+            (p): p is string =>
+              p !== undefined && p !== '' && norm(p) !== norm(pitfall),
           )
           .sort(
             (a, b) =>
