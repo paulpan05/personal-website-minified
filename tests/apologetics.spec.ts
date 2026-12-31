@@ -1258,18 +1258,54 @@ test("unit UI: entry layer first, no verdict stamp rendered", async ({
 	).toBeVisible();
 	await expect(page.getByText("Verdict — which side")).toHaveCount(0);
 	await expect(page.getByText(/slight-to-moderate/)).toHaveCount(0);
-	// Entry precedes the study layer in document order.
+	// Entry precedes the study layer in document order, and
+	// inside the entry the positive case (short answer) comes
+	// before what a friend might say.
 	const order = await page.evaluate(() => {
 		const text = document.body.innerText;
 		return [
 			text.indexOf("Why it matters"),
+			text.indexOf("The short answer"),
+			text.indexOf("What your friend might say"),
 			text.indexOf("Go deeper"),
 			text.indexOf("Honest limits"),
 		];
 	});
 	expect(order[0]).toBeGreaterThanOrEqual(0);
-	expect(order[0]).toBeLessThan(order[1]);
-	expect(order[1]).toBeLessThan(order[2]);
+	for (let i = 1; i < order.length; i++) {
+		expect(order[i - 1]).toBeLessThan(order[i]);
+	}
+});
+
+test("derived entry quiz: key position and stem vary, no verbatim distractors", () => {
+	// Regression: the derived entry quiz used to be
+	// [canSay, shouldNotClaim, canSay] with the key always in
+	// the middle, one stem for every unit, and distractors
+	// repeating can-say items verbatim.
+	const positions = [0, 0, 0];
+	const stems = new Set<string>();
+	for (const unit of APOLOGETICS_UNITS) {
+		const quiz = unit.quiz[0];
+		expect(quiz.id, unit.id).toBe(`${unit.id}-entry-quiz`);
+		expect(quiz.options.length, unit.id).toBe(3);
+		expect(new Set(quiz.options).size, unit.id).toBe(3);
+		expect(quiz.correct, unit.id).toBeGreaterThanOrEqual(0);
+		expect(quiz.correct, unit.id).toBeLessThan(3);
+		positions[quiz.correct]++;
+		stems.add(quiz.question);
+		// No option repeats an entry item verbatim, so the safe
+		// options cannot be recognised from the can-say list.
+		for (const option of quiz.options) {
+			expect(unit.entry!.canSay, unit.id).not.toContain(option);
+			expect(unit.entry!.shouldNotClaim, unit.id).not.toContain(option);
+		}
+	}
+	// Every key position is used and none dominates.
+	for (const count of positions) {
+		expect(count).toBeGreaterThan(0);
+		expect(count).toBeLessThanOrEqual(APOLOGETICS_UNITS.length / 2);
+	}
+	expect(stems.size).toBeGreaterThan(1);
 });
 
 test("readability gate: entries pass, known-bad mutations fail, start-here resolves", () => {

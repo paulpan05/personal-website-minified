@@ -1319,6 +1319,10 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     term: "yom",
     definition: "The Hebrew word translated day in Genesis 1; elsewhere in Scripture it can mean daylight, an ordinary day, or a longer period, which is why its sense here is argued from context.",
   },
+  {
+    term: "tahrif",
+    definition: "Muslim charge that earlier Scripture was distorted in wording, meaning, or both.",
+  },
 ]
 
 /** Lookup by lowercased term or alias. */

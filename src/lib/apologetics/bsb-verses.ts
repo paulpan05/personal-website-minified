@@ -18,9 +18,9 @@ export const BSB_META = {
   retrieved: "2026-12-31",
   sourceSha256: "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
   attribution: "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.",
-  citedRefs: 1654,
-  uniqueLocators: 460,
-  uniqueVerses: 1563,
+  citedRefs: 1675,
+  uniqueLocators: 469,
+  uniqueVerses: 1583,
   omittedVerses: 2,
 } as const
 
@@ -139,6 +139,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Exodus 20:11": "For in six days the LORD made the heavens and the earth and the sea and all that is in them, but on the seventh day He rested. Therefore the LORD blessed the Sabbath day and set it apart as holy.",
  "Exodus 20:16": "You shall not bear false witness against your neighbor.",
  "Exodus 21:16": "Whoever kidnaps another man must be put to death, whether he sells him or the man is found in his possession.",
+ "Exodus 21:20": "If a man strikes his manservant or maidservant with a rod, and the servant dies by his hand, he shall surely be punished.",
+ "Exodus 21:21": "However, if the servant gets up after a day or two, the owner shall not be punished, since the servant is his property.",
  "Exodus 34:6": "Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness,",
  "Exodus 34:7": "maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the fathers on their children and grandchildren to the third and fourth generations.”",
  "Leviticus 25:39": "If a countryman among you becomes destitute and sells himself to you, then you must not force him into slave labor.",
@@ -154,6 +156,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Deuteronomy 6:5": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
  "Deuteronomy 10:12": "And now, O Israel, what does the LORD your God ask of you but to fear the LORD your God by walking in all His ways, to love Him, to serve the LORD your God with all your heart and with all your soul,",
  "Deuteronomy 10:13": "and to keep the commandments and statutes of the LORD that I am giving you this day for your own good?",
+ "Deuteronomy 12:31": "You must not worship the LORD your God in this way, because they practice for their gods every abomination which the LORD hates. They even burn their sons and daughters in the fire as sacrifices to their gods.",
  "Deuteronomy 13:1": "If a prophet or dreamer of dreams arises among you and proclaims a sign or wonder to you,",
  "Deuteronomy 13:2": "and if the sign or wonder he has spoken to you comes about, but he says, “Let us follow other gods (which you have not known) and let us worship them,”",
  "Deuteronomy 13:3": "you must not listen to the words of that prophet or dreamer. For the LORD your God is testing you to find out whether you love Him with all your heart and with all your soul.",
@@ -445,6 +448,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Ezekiel 34:16": "I will seek the lost, bring back the strays, bind up the broken, and strengthen the weak; but the sleek and strong I will destroy. I will shepherd them with justice.’",
  "Ezekiel 36:26": "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh.",
  "Ezekiel 36:27": "And I will put My Spirit within you and cause you to walk in My statutes and to carefully observe My ordinances.",
+ "Daniel 7:13": "In my vision in the night I continued to watch, and I saw One like the Son of Man coming with the clouds of heaven. He approached the Ancient of Days and was led into His presence.",
+ "Daniel 7:14": "And He was given dominion, glory, and kingship, that the people of every nation and language should serve Him. His dominion is an everlasting dominion that will not pass away, and His kingdom is one that will never be destroyed.",
  "Hosea 11:1": "When Israel was a child, I loved him, and out of Egypt I called My son.",
  "Jonah 4:11": "So should I not care about the great city of Nineveh, which has more than 120,000 people who cannot tell their right hand from their left, and many cattle as well?”",
  "Micah 5:2": "But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel—One whose origins are of old, from the days of eternity.",
@@ -671,6 +676,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 12:16": "So they brought it, and He asked them, “Whose image is this? And whose inscription?” “Caesar’s,” they answered.",
  "Mark 12:17": "Then Jesus told them, “Give to Caesar what is Caesar’s, and to God what is God’s.” And they marveled at Him.",
  "Mark 13:32": "No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father.",
+ "Mark 14:61": "But Jesus remained silent and made no reply. Again the high priest questioned Him, “Are You the Christ, the Son of the Blessed One?”",
+ "Mark 14:62": "“I am,” said Jesus, “and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven.”",
  "Mark 15:1": "Early in the morning, the chief priests, elders, scribes, and the whole Sanhedrin devised a plan. They bound Jesus, led Him away, and handed Him over to Pilate.",
  "Mark 15:2": "So Pilate questioned Him, “Are You the King of the Jews?” “You have said so,” Jesus replied.",
  "Mark 15:3": "And the chief priests began to accuse Him of many things.",
@@ -1434,6 +1441,11 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Ephesians 4:5": "one Lord, one faith, one baptism;",
  "Ephesians 4:6": "one God and Father of all, who is over all and through all and in all.",
  "Ephesians 4:15": "Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head.",
+ "Ephesians 6:5": "Slaves, obey your earthly masters with respect and fear and sincerity of heart, just as you would obey Christ.",
+ "Ephesians 6:6": "And do this not only to please them while they are watching, but as servants of Christ, doing the will of God from your heart.",
+ "Ephesians 6:7": "Serve with good will, as to the Lord and not to men,",
+ "Ephesians 6:8": "because you know that the Lord will reward each one for whatever good he does, whether he is slave or free.",
+ "Ephesians 6:9": "And masters, do the same for your slaves. Give up your use of threats, because you know that He who is both their Master and yours is in heaven, and there is no favoritism with Him.",
  "Ephesians 6:19": "Pray also for me, that whenever I open my mouth, words may be given me so that I will boldly make known the mystery of the gospel,",
  "Ephesians 6:20": "for which I am an ambassador in chains. Pray that I may proclaim it fearlessly, as I should.",
  "Philippians 1:21": "For to me, to live is Christ, and to die is gain.",
@@ -1464,8 +1476,11 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Colossians 2:9": "For in Christ all the fullness of the Deity dwells in bodily form.",
  "Colossians 2:10": "And you have been made complete in Christ, who is the head over every ruler and authority.",
  "Colossians 3:5": "Put to death, therefore, the components of your earthly nature: sexual immorality, impurity, lust, evil desires, and greed, which is idolatry.",
+ "Colossians 3:22": "Slaves, obey your earthly masters in everything, not only to please them while they are watching, but with sincerity of heart and fear of the Lord.",
  "Colossians 3:23": "Whatever you do, work at it with your whole being, as for the Lord and not for men,",
  "Colossians 3:24": "because you know that you will receive an inheritance from the Lord as your reward. It is the Lord Christ you are serving.",
+ "Colossians 3:25": "Whoever does wrong will be repaid for his wrong, and there is no favoritism.",
+ "Colossians 4:1": "Masters, supply your slaves with what is right and fair, since you know that you also have a Master in heaven.",
  "Colossians 4:2": "Devote yourselves to prayer, being watchful and thankful,",
  "Colossians 4:3": "as you pray also for us, that God may open to us a door for the word, so that we may proclaim the mystery of Christ, for which I am in chains.",
  "Colossians 4:4": "Pray that I may declare it clearly, as I should.",
@@ -1488,6 +1503,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "1 Timothy 2:13": "For Adam was formed first, and then Eve.",
  "1 Timothy 2:14": "And it was not Adam who was deceived, but the woman who was deceived and fell into transgression.",
  "1 Timothy 2:15": "Women, however, will be saved through childbearing, if they continue in faith, love, and holiness, with self-control.",
+ "1 Timothy 6:1": "All who are under the yoke of slavery should regard their masters as fully worthy of honor, so that God’s name and our teaching will not be discredited.",
+ "1 Timothy 6:2": "Those who have believing masters should not show disrespect because they are brothers, but should serve them all the more, since those receiving their good service are beloved believers. Teach and encourage these principles.",
  "1 Timothy 6:6": "Of course, godliness with contentment is great gain.",
  "1 Timothy 6:7": "For we brought nothing into the world, so we cannot carry anything out of it.",
  "1 Timothy 6:8": "But if we have food and clothing, we will be content with these.",
@@ -1549,6 +1566,9 @@ export const BSB_VERSES: Record<string, string | null> = {
  "1 Peter 1:9": "now that you are receiving the goal of your faith, the salvation of your souls.",
  "1 Peter 1:24": "For, “All flesh is like grass, and all its glory like the flowers of the field; the grass withers and the flowers fall,",
  "1 Peter 1:25": "but the word of the Lord stands forever.” And this is the word that was proclaimed to you.",
+ "1 Peter 2:18": "Servants, submit yourselves to your masters with all respect, not only to those who are good and gentle, but even to those who are unreasonable.",
+ "1 Peter 2:19": "For if anyone endures the pain of unjust suffering because he is conscious of God, this is to be commended.",
+ "1 Peter 2:20": "How is it to your credit if you are beaten for doing wrong and you endure it? But if you suffer for doing good and you endure it, this is commendable before God.",
  "1 Peter 2:21": "For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps:",
  "1 Peter 2:22": "“He committed no sin, and no deceit was found in His mouth.”",
  "1 Peter 2:23": "When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly.",
@@ -1782,6 +1802,16 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Peter 1:8",
   "1 Peter 1:9"
  ],
+ "1 Peter 2:18-25": [
+  "1 Peter 2:18",
+  "1 Peter 2:19",
+  "1 Peter 2:20",
+  "1 Peter 2:21",
+  "1 Peter 2:22",
+  "1 Peter 2:23",
+  "1 Peter 2:24",
+  "1 Peter 2:25"
+ ],
  "1 Peter 2:21-23": [
   "1 Peter 2:21",
   "1 Peter 2:22",
@@ -1852,6 +1882,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Timothy 2:13",
   "1 Timothy 2:14",
   "1 Timothy 2:15"
+ ],
+ "1 Timothy 6:1-2": [
+  "1 Timothy 6:1",
+  "1 Timothy 6:2"
  ],
  "1 Timothy 6:6-10": [
   "1 Timothy 6:6",
@@ -2192,6 +2226,13 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Colossians 2:9": [
   "Colossians 2:9"
  ],
+ "Colossians 3:22-4:1": [
+  "Colossians 3:22",
+  "Colossians 3:23",
+  "Colossians 3:24",
+  "Colossians 3:25",
+  "Colossians 4:1"
+ ],
  "Colossians 3:23-24": [
   "Colossians 3:23",
   "Colossians 3:24"
@@ -2210,9 +2251,16 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Colossians 4:5",
   "Colossians 4:6"
  ],
+ "Daniel 7:13-14": [
+  "Daniel 7:13",
+  "Daniel 7:14"
+ ],
  "Deuteronomy 10:12-13": [
   "Deuteronomy 10:12",
   "Deuteronomy 10:13"
+ ],
+ "Deuteronomy 12:31": [
+  "Deuteronomy 12:31"
  ],
  "Deuteronomy 13:1-5": [
   "Deuteronomy 13:1",
@@ -2220,6 +2268,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Deuteronomy 13:3",
   "Deuteronomy 13:4",
   "Deuteronomy 13:5"
+ ],
+ "Deuteronomy 18:9-12": [
+  "Deuteronomy 18:9",
+  "Deuteronomy 18:10",
+  "Deuteronomy 18:11",
+  "Deuteronomy 18:12"
  ],
  "Deuteronomy 18:9-14": [
   "Deuteronomy 18:9",
@@ -2286,6 +2340,13 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Ephesians 6:19",
   "Ephesians 6:20"
  ],
+ "Ephesians 6:5-9": [
+  "Ephesians 6:5",
+  "Ephesians 6:6",
+  "Ephesians 6:7",
+  "Ephesians 6:8",
+  "Ephesians 6:9"
+ ],
  "Exodus 14:13-31": [
   "Exodus 14:13",
   "Exodus 14:14",
@@ -2330,6 +2391,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  ],
  "Exodus 21:16": [
   "Exodus 21:16"
+ ],
+ "Exodus 21:20-21": [
+  "Exodus 21:20",
+  "Exodus 21:21"
  ],
  "Exodus 34:6-7": [
   "Exodus 34:6",
@@ -3683,6 +3748,10 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  ],
  "Mark 13:32": [
   "Mark 13:32"
+ ],
+ "Mark 14:61-62": [
+  "Mark 14:61",
+  "Mark 14:62"
  ],
  "Mark 15:1-15": [
   "Mark 15:1",

@@ -17,7 +17,8 @@
  *   title slide (question as subtitle, summary/sections/reading
  *   cards, AI-drafted disclosure in the summary card and as the
  *   closing narration sentence so standalone audio/video carries
- *   it), entry friend/short-answer opening, then section slides
+ *   it), entry short-answer/friend opening (positive
+ *   case first), then section slides
  *   in lecture order — biblical case and evidence (the positive
  *   case) before the extended objections, then traditions,
  *   honest limits, how to say it — grouping bullets two or three per
@@ -308,7 +309,7 @@ const LECTURE_DISCLOSURE =
 /**
  * Lecture section order: the positive case (what the Bible says,
  * then evidence) before the extended objections. The entry
- * friend/short-answer opening still comes first; the reading
+ * short-answer/friend opening still comes first; the reading
  * layer's stored section order is unchanged.
  */
 const LECTURE_SECTION_ORDER = [
@@ -331,7 +332,7 @@ function lectureSections(unit) {
 /**
  * Topic-specific orientation replacing the old universal
  * boilerplate roadmap sentence. The promised order is the
- * actual lecture order: entry friend/short answer, biblical
+ * actual lecture order: entry short answer, friend, biblical
  * case, evidence, strongest objections, traditions, honest
  * limits, how to say it.
  */
@@ -695,23 +696,14 @@ function buildLectureSpec(unit) {
   })
 
   // Entry-layer slides (generate-all-new): the plain short
-  // version first, mirroring the unit page. Text is the entry
-  // layer verbatim; display condensed, narration full.
+  // version first, mirroring the unit page — short answer
+  // (positive case) before what a friend might say, then
+  // can-say / where it lands. Slide order is covered by
+  // LECTURE_GENERATOR_ORDER_TOKEN in the source fingerprint
+  // (lecture.ts): bump it if this order changes. Text is the
+  // entry layer verbatim; display condensed, narration full.
   if (unit.entry) {
     const e = unit.entry
-    slides.push({
-      id: 'entry-friend',
-      chapter: 'What your friend might say',
-      layout: 'compare',
-      kicker: `${kickerBase} · START HERE`,
-      title: 'What your friend might say',
-      items: [
-        ['THEY MIGHT SAY', condense(e.friendSays, 235)],
-        ['WHY IT MATTERS', condense(e.whyItMatters, 235)],
-      ],
-      source: ensureFooter(footer([], unit.title), unit, 'Start here'),
-      narration: ['Here is what a friend might say to you.', asSentence(e.friendSays), 'Why this matters:', asSentence(e.whyItMatters)].join(' '),
-    })
     const answerSentences = e.shortAnswer.split(/(?<=[.!?])\s+/).filter(Boolean)
     const answerParts = []
     let current = []
@@ -746,6 +738,19 @@ function buildLectureSpec(unit) {
         source: ensureFooter(footer([], unit.title), unit, 'Start here'),
         narration: asSentence(part),
       })
+    })
+    slides.push({
+      id: 'entry-friend',
+      chapter: 'What your friend might say',
+      layout: 'compare',
+      kicker: `${kickerBase} · START HERE`,
+      title: 'What your friend might say',
+      items: [
+        ['THEY MIGHT SAY', condense(e.friendSays, 235)],
+        ['WHY IT MATTERS', condense(e.whyItMatters, 235)],
+      ],
+      source: ensureFooter(footer([], unit.title), unit, 'Start here'),
+      narration: ['Now hear what a friend might say to you.', asSentence(e.friendSays), 'Why this matters:', asSentence(e.whyItMatters)].join(' '),
     })
     slides.push({
       id: 'entry-lands',
