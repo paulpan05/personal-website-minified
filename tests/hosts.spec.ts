@@ -339,10 +339,10 @@ test("study hosts get Study Hub chrome, main hosts personal chrome", async ({
 		const hub = await (await request.get(`${ORIGIN}/`, { headers: { host } })).text();
 		expect(hub, host).toContain('aria-label="Study"');
 		expect(hub, host).toContain("Study Hub");
-		// External link matches the host's own parent domain, header + footer.
-		expect(hub.split(`href="https://${parent}"`).length - 1, host).toBeGreaterThanOrEqual(2);
-		expect(hub, host).toContain(`>${parent}<!-- -->`);
-		expect(hub, host).not.toContain(`href="https://${other}"`);
+		// Sites Hub backlink matches the host's own parent domain, header + footer.
+		expect(hub.split(`href="https://${parent}/sites"`).length - 1, host).toBeGreaterThanOrEqual(2);
+		expect(hub, host).toContain("Sites Hub");
+		expect(hub, host).not.toContain(`href="https://${other}/sites"`);
 		// Canonical/metadata base is the study host itself.
 		expect(hub, host).toContain(`rel="canonical" href="https://${host}"`);
 		expect(hub, host).toContain("<title>Study Hub</title>");
@@ -418,7 +418,7 @@ test("etch subdomains serve Etch at the root, 404 other apps", async ({
 		expect(home, host).toContain('aria-label="Etch"');
 		expect(home, host).toContain("<title>Etch</title>");
 		expect(home, host).toContain('rel="canonical" href="https://' + host);
-		expect(home, host).toContain(`href="https://${parent}"`);
+		expect(home, host).toContain(`href="https://${parent}/sites"`);
 		// noindex, like study/cooking.
 		expect(home, host).toContain("noindex");
 		// Study/cooking/main routes 404 on etch hosts.
@@ -532,10 +532,13 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 		const homeHtml = await home.text();
 		expect(homeHtml, host).toContain('aria-label="Writing"');
 		expect(homeHtml, host).toContain("How I Work With a Personal AI Agent");
-		expect(homeHtml, host).toContain("Draft — owner rewrite pending");
+		expect(homeHtml, host).not.toContain("Draft — owner rewrite pending");
+		expect(homeHtml, host).not.toContain("[OWNER");
+		expect(homeHtml, host).toContain("AI drafted this series on December 30, 2026");
+		expect(homeHtml, host).toContain("free access to Muse as a dogfooder");
 		expect(homeHtml, host).toContain("noindex");
 		expect(homeHtml, host).toContain(`rel="canonical" href="https://${host}`);
-		expect(homeHtml, host).toContain(`href="https://${parent}"`);
+		expect(homeHtml, host).toContain(`href="https://${parent}/sites"`);
 		// Article links are root-relative slugs on writing hosts.
 		expect(homeHtml, host).toContain(`href="/${ANCHOR_SLUG}"`);
 		expect(homeHtml, host).not.toContain(`href="/writing/${ANCHOR_SLUG}"`);
@@ -549,7 +552,9 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 		expect(article.status(), host).toBe(200);
 		const articleHtml = await article.text();
 		expect(articleHtml, host).toContain("Commissioning, Gates, and Postmortems");
-		expect(articleHtml, host).toContain("Draft — owner rewrite pending");
+		expect(articleHtml, host).not.toContain("Draft — owner rewrite pending");
+		expect(articleHtml, host).not.toContain("[OWNER");
+		expect(articleHtml, host).toContain("AI drafted this series on December 30, 2026");
 		expect(articleHtml, host).toContain('href="/"');
 		expect(articleHtml, host).not.toContain('href="/writing"');
 		// Per-article share metadata: canonical self per host at the
@@ -682,7 +687,7 @@ test("preview hosts serve Writing at /writing with host-aware back links", async
 	expect(articleHtml).toContain('href="/writing"');
 	expect(articleHtml).not.toContain('href="/"');
 
-	// Deep-dive draft scaffolding renders on previews too (PR #71);
+	// Published deep-dives render on previews too;
 	// unknown slugs still 404.
 	const deepDive = await request.get(
 		`${ORIGIN}/writing/guardrails-experiment`,
@@ -730,7 +735,7 @@ test("apologetics subdomains serve Apologetics at the root, 404 other apps", asy
 		expect(home, host).toContain('aria-label="Apologetics"');
 		expect(home, host).toContain("<title>Apologetics</title>");
 		expect(home, host).toContain('rel="canonical" href="https://' + host);
-		expect(home, host).toContain(`href="https://${parent}"`);
+		expect(home, host).toContain(`href="https://${parent}/sites"`);
 		expect(home, host).toContain("noindex");
 		// Footer cross-links stay on the host's own parent domain.
 		expect(home, host).toContain(`href="https://study.${parent}"`);

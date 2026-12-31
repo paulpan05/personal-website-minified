@@ -1,12 +1,13 @@
 import { expect, test, type Page } from "@playwright/test";
 import {
+	AGENT_DISCLOSURE,
 	WRITING_PIECES,
 	findWritingPiece,
 	writingCrossRefSlugs,
 } from "../src/lib/writing/series";
 
 // Writing browser gate: 100% of rendered Writing surfaces
-// (series index + every draft piece, derived from the content
+// (series index + every published piece, derived from the content
 // data — never a sample, never a hardcoded count) checked for
 // clipping/overflow at phone widths, plus known-bad DOM mutations
 // the same checker must fail on (break-the-fix), and a real-use
@@ -14,10 +15,12 @@ import {
 // Writing routes render here under /writing; host 404 behavior is
 // covered in hosts.spec.ts.
 
-const DRAFT_PIECES = WRITING_PIECES.filter((p) => p.status === "draft");
+const PUBLISHED_PIECES = WRITING_PIECES.filter(
+	(p) => p.status === "published",
+);
 const SURFACES = [
 	"/writing",
-	...DRAFT_PIECES.map((piece) => `/writing/${piece.slug}`),
+	...PUBLISHED_PIECES.map((piece) => `/writing/${piece.slug}`),
 	"/writing/privacy",
 	"/writing/no-such-piece",
 ];
@@ -87,18 +90,20 @@ test("clipping gate fails on known-bad mutations (break-the-fix)", async ({
 	});
 	expect((await clippingFailures(page)).length).toBeGreaterThan(0);
 
-	// Mutation 2: a fixed over-wide banner (fresh page so mutation
-	// 1 does not mask it).
+	// Mutation 2: a fixed over-wide disclosure block (fresh page
+	// so mutation 1 does not mask it).
 	await page.goto("/writing");
 	await expect(page.locator(".writing-page")).toBeVisible();
 	await page.evaluate(() => {
-		const banner = document.querySelector(".writing-banner") as HTMLElement;
-		if (banner) banner.style.width = "900px";
+		const block = document.querySelector(
+			".writing-disclosure",
+		) as HTMLElement;
+		if (block) block.style.width = "900px";
 	});
 	expect((await clippingFailures(page)).length).toBeGreaterThan(0);
 });
 
-test("real-use walk: index -> anchor -> back, draft-marked, no sign-in", async ({
+test("real-use walk: index -> anchor -> back, published prose, no sign-in", async ({
 	page,
 }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
@@ -108,15 +113,17 @@ test("real-use walk: index -> anchor -> back, draft-marked, no sign-in", async (
 			name: "How I Work With a Personal AI Agent",
 		}),
 	).toBeVisible();
-	// Draft banner + derived counts + every piece linked, no auth.
-	await expect(page.locator(".writing-banner")).toContainText(
-		"Draft — owner rewrite pending",
+	// No draft banner; identical disclosure + derived counts +
+	// every piece linked, no auth.
+	await expect(page.locator(".writing-banner")).toHaveCount(0);
+	await expect(page.locator(".writing-disclosure").first()).toHaveText(
+		AGENT_DISCLOSURE,
 	);
 	await expect(page.locator(".writing-meta").first()).toContainText(
-		`${DRAFT_PIECES.length} draft outlines`,
+		`${PUBLISHED_PIECES.length} pieces`,
 	);
 	await expect(page.locator(".writing-meta").first()).toContainText(
-		"none finished yet",
+		"published December 30, 2026",
 	);
 	for (const piece of WRITING_PIECES) {
 		await expect(page.getByRole("link", { name: piece.title })).toBeVisible();
@@ -128,22 +135,28 @@ test("real-use walk: index -> anchor -> back, draft-marked, no sign-in", async (
 	).toBeAttached();
 
 	// Into the anchor via its index link.
-	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	const anchor = PUBLISHED_PIECES.find((p) => p.kind === "anchor");
 	if (!anchor) throw new Error("anchor piece missing from content data");
 	await page.getByRole("link", { name: anchor.title }).click();
 	await expect(page).toHaveURL(new RegExp(`/writing/${anchor.slug}$`));
 	await expect(
 		page.getByRole("heading", { name: anchor.title }),
 	).toBeVisible();
-	await expect(page.locator(".writing-banner")).toContainText(
-		"not in the owner's voice",
-	);
+	await expect(page.locator(".writing-banner")).toHaveCount(0);
 	for (const section of anchor.sections) {
+		if (!section.heading) continue;
 		await expect(
-			page.getByRole("heading", { name: section.heading }),
+			page.getByRole("heading", { name: section.heading, exact: true }),
 		).toBeVisible();
 	}
-	await expect(page.getByText(/Disclosure:/)).toBeVisible();
+	// Full prose, not an outline: the anchor body is long-form.
+	const anchorWords = (await page.locator(".writing-section").allInnerTexts())
+		.join(" ")
+		.split(/\s+/).length;
+	expect(anchorWords).toBeGreaterThan(800);
+	await expect(page.locator(".writing-disclosure").first()).toHaveText(
+		AGENT_DISCLOSURE,
+	);
 
 	// Back to the index via the article back link (host-derived:
 	// /writing on previews, never the personal homepage root).
@@ -156,22 +169,31 @@ test("real-use walk: index -> anchor -> back, draft-marked, no sign-in", async (
 	).toBeVisible();
 });
 
-test("every draft piece renders banner, disclosure, and all sections", async ({
+test("every published piece renders disclosure, prose, and all sections", async ({
 	page,
 }) => {
-	for (const piece of DRAFT_PIECES) {
+	for (const piece of PUBLISHED_PIECES) {
 		await page.goto(`/writing/${piece.slug}`);
 		await expect(page.getByRole("heading", { name: piece.title })).toBeVisible();
-		await expect(page.locator(".writing-banner")).toContainText(
-			"Draft — owner rewrite pending",
-		);
-		await expect(page.getByText(/Disclosure:/)).toBeVisible();
+		await expect(page.locator(".writing-banner")).toHaveCount(0);
+		// One identical disclosure format on every piece.
+		for (const block of await page.locator(".writing-disclosure").all()) {
+			await expect(block).toHaveText(AGENT_DISCLOSURE);
+		}
 		expect(piece.sections.length).toBeGreaterThan(0);
 		for (const section of piece.sections) {
+			if (!section.heading) continue;
 			await expect(
-				page.getByRole("heading", { name: section.heading }),
+				page.getByRole("heading", { name: section.heading, exact: true }),
 			).toBeVisible();
 		}
+		// Finished prose: every piece carries substantial body text
+		// and no editorial flags.
+		const body = (await page.locator(".writing-section").allInnerTexts()).join(
+			" ",
+		);
+		expect(body.split(/\s+/).length, piece.slug).toBeGreaterThan(400);
+		expect(body, piece.slug).not.toContain("[OWNER");
 	}
 });
 
@@ -179,19 +201,19 @@ test("in-article cross-references are links to the deep-dive pages", async ({
 	page,
 }) => {
 	// Every structured cross-reference in the data resolves to a
-	// draft piece (no dead links, derived — never a fixed count).
+	// published piece (no dead links, derived — never a fixed count).
 	const allRefs = WRITING_PIECES.flatMap((piece) =>
 		writingCrossRefSlugs(piece).map((slug) => ({ from: piece, slug })),
 	);
 	expect(allRefs.length).toBeGreaterThan(0);
 	for (const { slug } of allRefs) {
-		expect(findWritingPiece(slug)?.status, slug).toBe("draft");
+		expect(findWritingPiece(slug)?.status, slug).toBe("published");
 	}
 
 	// On the anchor, each cross-reference renders as a link whose
 	// text is the target title and whose href is host-derived
 	// (/writing/<slug> on previews; /<slug> on writing hosts).
-	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	const anchor = PUBLISHED_PIECES.find((p) => p.kind === "anchor");
 	if (!anchor) throw new Error("anchor piece missing from content data");
 	const anchorRefs = writingCrossRefSlugs(anchor);
 	expect(anchorRefs.length).toBeGreaterThan(0);
@@ -208,18 +230,12 @@ test("in-article cross-references are links to the deep-dive pages", async ({
 			`/writing/${slug}`,
 		);
 	}
-	// No plain-text "(deep-dive: <Title>)" remains unlinked: the
-	// titles inside cross-reference parentheses are the links.
-	const bulletText = await page
-		.locator(".writing-section li")
+	// No scaffold-era plain-text "(deep-dive: ...)" remains.
+	const proseText = await page
+		.locator(".writing-section p")
 		.allTextContents();
-	for (const slug of new Set(anchorRefs)) {
-		const title = findWritingPiece(slug)?.title;
-		const mentions = bulletText.filter((text) =>
-			text.includes(`(deep-dive: ${title})`),
-		).length;
-		const linked = anchorRefs.filter((ref) => ref === slug).length;
-		expect(mentions, slug).toBe(linked);
+	for (const text of proseText) {
+		expect(text).not.toContain("(deep-dive:");
 	}
 
 	// Real-use walk: anchor -> cross-ref -> deep-dive -> back.
@@ -231,33 +247,37 @@ test("in-article cross-references are links to the deep-dive pages", async ({
 	await expect(
 		page.getByRole("heading", { name: firstTarget.title }),
 	).toBeVisible();
-	await expect(page.locator(".writing-banner")).toContainText(
-		"Draft — owner rewrite pending",
-	);
+	await expect(page.locator(".writing-banner")).toHaveCount(0);
 	await page.goBack();
 	await expect(page).toHaveURL(new RegExp(`/writing/${anchor.slug}$`));
 });
 
-test("disclosure is accurate and editorial notes are not reader-visible", async ({
+test("disclosure is accurate and no draft/editorial residue is reader-visible", async ({
 	page,
 }) => {
-	for (const route of SURFACES.slice(0, 1 + DRAFT_PIECES.length)) {
+	for (const route of SURFACES.slice(0, 1 + PUBLISHED_PIECES.length)) {
 		await page.goto(route);
 		const text = await page.locator("body").innerText();
-		expect(text, route).toContain("AI-prepared outline packet");
-		expect(text, route).not.toContain("written by the owner");
+		// Honest published disclosure, identical everywhere.
+		expect(text, route).toContain(AGENT_DISCLOSURE);
+		expect(text, route).toContain("free access to Muse as a dogfooder");
+		// No draft banner, flags, or editorial notes; no claim the
+		// owner hand-wrote the prose.
+		expect(text, route).not.toContain("Draft — owner rewrite pending");
+		expect(text, route).not.toContain("Draft outline");
+		expect(text, route).not.toContain("[OWNER");
+		expect(text, route).not.toContain("outline packet");
 		expect(text, route).not.toContain("owner to state");
 		expect(text, route).not.toContain("Patterns only");
 		expect(text, route).not.toContain("Context, once:");
+		expect(text, route).not.toContain("I wrote this");
+		expect(text, route).not.toContain("written by the owner");
 	}
-	// Economics context note lives on the index only, not repeated
-	// on every article.
-	await page.goto("/writing");
-	await expect(page.getByText(/non-commercial by design/)).toBeVisible();
-	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	// Economics context lives in the anchor's Costs section.
+	const anchor = PUBLISHED_PIECES.find((p) => p.kind === "anchor");
 	if (!anchor) throw new Error("anchor missing");
 	await page.goto(`/writing/${anchor.slug}`);
-	await expect(page.getByText(/non-commercial by design/)).toHaveCount(0);
+	await expect(page.getByText(/These projects are non-commercial/)).toBeVisible();
 });
 
 test("terms glossary explains platform jargon with paired links", async ({
@@ -278,7 +298,7 @@ test("terms glossary explains platform jargon with paired links", async ({
 		page.locator('.writing-term dt a[href="https://study.paulpan.net/dsa"]'),
 	).toBeVisible();
 	// Articles carry the same glossary behind a disclosure control.
-	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	const anchor = PUBLISHED_PIECES.find((p) => p.kind === "anchor");
 	if (!anchor) throw new Error("anchor missing");
 	await page.goto(`/writing/${anchor.slug}`);
 	await page.getByText("Terms used in this series").click();
@@ -291,7 +311,7 @@ test("article TOC, h2 ids, skip link, prev/next and related nav walk", async ({
 	page,
 }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
-	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	const anchor = PUBLISHED_PIECES.find((p) => p.kind === "anchor");
 	if (!anchor) throw new Error("anchor missing");
 	await page.goto(`/writing/${anchor.slug}`);
 	// Skip link targets the main landmark.
@@ -302,8 +322,11 @@ test("article TOC, h2 ids, skip link, prev/next and related nav walk", async ({
 	await expect(page).toHaveURL(/#writing-main$/);
 	// Every section heading has a derived id and a TOC link to it.
 	const tocLinks = page.locator(".writing-toc a");
-	await expect(tocLinks).toHaveCount(anchor.sections.length);
-	for (const [index, section] of anchor.sections.entries()) {
+	const headedSections = anchor.sections.filter(
+		(s): s is typeof s & { heading: string } => Boolean(s.heading),
+	);
+	await expect(tocLinks).toHaveCount(headedSections.length);
+	for (const [index, section] of headedSections.entries()) {
 		const href = await tocLinks.nth(index).getAttribute("href");
 		expect(href, section.heading).toMatch(/^#[a-z0-9-]+$/);
 		await expect(page.locator(`h2${href}`)).toHaveText(section.heading);
@@ -312,7 +335,7 @@ test("article TOC, h2 ids, skip link, prev/next and related nav walk", async ({
 	await expect(page).toHaveURL(/#[a-z0-9-]+$/);
 	// Prev/next chain walks the whole series in order.
 	await page.goto(`/writing/${anchor.slug}`);
-	for (const piece of DRAFT_PIECES.slice(1)) {
+	for (const piece of PUBLISHED_PIECES.slice(1)) {
 		await page.getByRole("link", { name: new RegExp(`Next: ${piece.title}`) }).click();
 		await expect(page).toHaveURL(new RegExp(`/writing/${piece.slug}$`));
 		// Every deep-dive links back to the anchor.
@@ -324,17 +347,17 @@ test("article TOC, h2 ids, skip link, prev/next and related nav walk", async ({
 	await page.goto("/writing/deletion-on-inference");
 	await expect(
 		page.locator('a.writing-cross-ref[href="/writing/guardrails-experiment"]'),
-	).toHaveText("guardrails experiment");
+	).toHaveText("the guardrails experiment");
 	await expect(
-		page.locator('a.writing-cross-ref[href="/writing/orchestrating-other-agents"]'),
-	).toHaveText("absence-claim rule");
+		page.locator('a.writing-cross-ref[href="/writing/verification-gates"]'),
+	).toHaveText("Verification Gates");
 });
 
 test("per-article metadata, privacy page, and 404 suggestions", async ({
 	page,
 	request,
 }) => {
-	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	const anchor = PUBLISHED_PIECES.find((p) => p.kind === "anchor");
 	if (!anchor) throw new Error("anchor missing");
 	const article = await request.get(`/writing/${anchor.slug}`);
 	const html = await article.text();
@@ -395,7 +418,7 @@ test("phone menu lists pieces, Escape closes, tap targets are 44px", async ({
 				.map((el) => el.getBoundingClientRect().height);
 		}, selector);
 	}
-	const anchor = DRAFT_PIECES.find((p) => p.kind === "anchor");
+	const anchor = PUBLISHED_PIECES.find((p) => p.kind === "anchor");
 	if (!anchor) throw new Error("anchor missing");
 	await page.goto(`/writing/${anchor.slug}`);
 	for (const selector of [

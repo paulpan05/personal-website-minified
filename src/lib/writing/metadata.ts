@@ -7,7 +7,8 @@ import { SERIES_DEK, SERIES_TITLE, type WritingPiece } from "./series";
 // host canonicalises to itself; neither mirror is declared
 // primary) — but per article path, never the series home. URLs
 // are host-derived: absolute on writing hosts, the preview route
-// on dev/preview hosts. noindex stays until the owner publishes.
+// on dev/preview hosts. noindex is retained after publication (Dec 30, 2026) until the
+// owner makes the indexing decision.
 function writingPageMetadata(
 	host: string,
 	path: string,

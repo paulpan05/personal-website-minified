@@ -247,18 +247,21 @@ Workers via OpenNext. Canonical origin:
   there, no account chrome link), so no Google Cloud project.
   `/privacy` serves a Writing-specific page there (previews:
   `/writing/privacy`); shared auth is untouched. Content is typed data in
-  `src/lib/writing/series.ts`, counts derived. Hard rule: pieces
-  are the owner's own writing (agent = editor/researcher only,
-  Dec 19, 2026); Phase 0 ships draft-marked outline packets
-  (headings + dated evidence bullets, banner + agent disclosure),
-  never AI prose in the owner's voice. Patterns-only security in
-  copy. Article route shares the `[topic]` segment name with the
-  Etch lesson route (Next one-slug-name rule). Owner approved
-  rollout Dec 25, 2026: merged, writing.* custom domains added,
-  Writing in main-site nav/footer (domain-paired) — live content
-  is still draft-marked packets (anchor + all five deep-dives
-  scaffolded Dec 25, 2026), noindex, pending owner rewrite +
-  indexing decision. Full detail: `docs/writing.md`.
+  `src/lib/writing/series.ts`, counts derived. Writing boundary:
+  Dec 19, 2026 rule was owner-written only (agent =
+  editor/researcher; Phase 0 draft-marked outline packets); on
+  Dec 30, 2026 the owner superseded it for this series ("write
+  for me and publish for me in my voice") and approved publishing
+  AI-drafted prose — one identical disclosure on index + every
+  piece (AI-drafted at his direction, published with approval,
+  free-access/dogfooder stated plainly; never claim he
+  hand-wrote it). Patterns-only security in copy. Article route
+  shares the `[topic]` segment name with the Etch lesson route
+  (Next one-slug-name rule). Rollout Dec 25, 2026 (merged,
+  writing.* domains, nav/footer domain-paired); published full
+  prose Dec 30, 2026 (anchor + five deep-dives), noindex
+  retained pending the owner's indexing decision. Full detail:
+  `docs/writing.md`.
 ## Apologetics
 
 - Apologetics at apologetics.paulpan.net + apologetics.panpaul.com
