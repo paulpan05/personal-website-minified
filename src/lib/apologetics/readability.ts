@@ -7,7 +7,9 @@ import type { ApologeticsUnit, UnitEntry } from '@/lib/apologetics/types'
  * citations, labels, coverage — and passed while a lay reader
  * could not read the page. This gate measures the front door:
  * word and sentence budgets, undefined jargon, process
- * narration, and verdict stamps. It is a proxy, not proof of
+ * narration, verdict stamps, and claim-status label words
+ * (retired Dec 30, 2026 — confidence is stated in plain prose,
+ * never as a badge). It is a proxy, not proof of
  * comprehension; the human task test remains the real check
  * (simulated cold reads are labelled as simulated, never as a
  * human test). The test suite feeds it known-bad fixtures to
@@ -152,6 +154,27 @@ export const VERDICT_STAMPS: readonly RegExp[] = [
   /\bweight(?:ed)? (?:favou?rs?|against)\b/i,
 ]
 
+/**
+ * Claim-status label language: retired Dec 30, 2026 (owner
+ * re-spec). No bullet or connection carries a status, and no
+ * reader text may present one. "Broadly agreed" / "majority
+ * view" and the stored ids "settled" / "contested" are banned
+ * outright (they only ever existed as labels). "Disputed" and
+ * "framing" are ordinary English in prose ("disputed
+ * interpretation", "that framing removes restraints"), so they
+ * are banned in label position: a badge suffix after a separator,
+ * a parenthetical, or an explicit label/status/badge prefix.
+ */
+export const LABEL_WORDS: readonly RegExp[] = [
+  /\bbroadly agreed\b/i,
+  /\bmajority view\b/i,
+  /\bsettled\b/i,
+  /\bcontested\b/i,
+  /[·—–-]\s*(?:broadly agreed|majority view|disputed|framing|settled|contested|majority)\s*(?:[.!?)\]]|$)/im,
+  /\(\s*(?:broadly agreed|majority view|disputed|framing|settled|contested)\s*\)/i,
+  /\b(?:claim[- ]?status|label|badge|status)\s*[:=]\s*(?:broadly agreed|majority view|disputed|framing|settled|contested)\b/i,
+]
+
 export function entryText(entry: UnitEntry): string {
   return [
     entry.invitation,
@@ -261,6 +284,11 @@ export function entryReadabilityErrors(
       errors.push(`${unitId}: verdict stamp matches ${pattern}`)
     }
   }
+  for (const pattern of LABEL_WORDS) {
+    if (pattern.test(text)) {
+      errors.push(`${unitId}: claim-status label matches ${pattern}`)
+    }
+  }
   if (entry.canSay.length < 2) {
     errors.push(`${unitId}: canSay needs at least 2 items`)
   }
@@ -328,8 +356,20 @@ export function verdictDataErrors(
 ): string[] {
   const errors: string[] = []
   for (const unit of units) {
+    for (const connection of unit.connections ?? []) {
+      if ('status' in connection) {
+        errors.push(
+          `${unit.id}/connections: claim-status field present in data`,
+        )
+      }
+    }
     for (const section of unit.sections) {
       for (const bullet of section.bullets) {
+        if ('status' in bullet) {
+          errors.push(
+            `${unit.id}/${section.id}: claim-status field present in data`,
+          )
+        }
         const text = `${bullet.heading ?? ''} ${bullet.text}`
         for (const pattern of VERDICT_DATA_PATTERNS) {
           if (pattern.test(text)) {
@@ -366,12 +406,17 @@ export interface StudyTextUnit {
   id: string
   sections: ReadonlyArray<{
     id: string
-    bullets: ReadonlyArray<{ text: string }>
+    bullets: ReadonlyArray<{ text: string; heading?: string }>
   }>
   cards: ReadonlyArray<{ id?: string; back: string }>
   quiz: ReadonlyArray<{ id?: string; explanation: string }>
   objections?: ReadonlyArray<{ response: string }>
-  connections?: ReadonlyArray<{ relation: string; alternative: string }>
+  connections?: ReadonlyArray<{
+    from?: string
+    to?: string
+    relation: string
+    alternative: string
+  }>
 }
 
 function plainTextErrors(label: string, text: string): string[] {
@@ -407,6 +452,11 @@ function plainTextErrors(label: string, text: string): string[] {
       errors.push(`${label}: verdict stamp matches ${pattern}`)
     }
   }
+  for (const pattern of LABEL_WORDS) {
+    if (pattern.test(text)) {
+      errors.push(`${label}: claim-status label matches ${pattern}`)
+    }
+  }
   return errors
 }
 
@@ -420,6 +470,14 @@ export function studyReadabilityErrors(unit: StudyTextUnit): string[] {
         errors.push(`${label}: bullet is ${words} words (40-130)`)
       }
       errors.push(...plainTextErrors(label, bullet.text))
+      // Headings are where a label badge used to sit; gate them
+      // for label words specifically (sentence budgets don't
+      // apply to a heading).
+      for (const pattern of LABEL_WORDS) {
+        if (bullet.heading && pattern.test(bullet.heading)) {
+          errors.push(`${label}: heading claim-status label matches ${pattern}`)
+        }
+      }
     })
   }
   // Derived entry card/quiz repeat entry text (sixty-seconds /
@@ -441,6 +499,14 @@ export function studyReadabilityErrors(unit: StudyTextUnit): string[] {
     )
   })
   ;(unit.connections ?? []).forEach((c, i) => {
+    // From/to are claim phrases, not sentences: label words only.
+    for (const pattern of LABEL_WORDS) {
+      if (pattern.test(`${c.from ?? ''} ${c.to ?? ''}`)) {
+        errors.push(
+          `${unit.id} connection[${i}]: claim-status label matches ${pattern}`,
+        )
+      }
+    }
     errors.push(
       ...plainTextErrors(
         `${unit.id} connection[${i}]`,

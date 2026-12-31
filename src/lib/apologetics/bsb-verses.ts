@@ -15,13 +15,13 @@ export const BSB_META = {
   sourceUrl: "https://bereanbible.com/bsb.txt",
   termsUrl: "https://berean.bible/terms.htm",
   edition: 'Berean Standard Bible (BSB), 3rd Printing text',
-  retrieved: "2026-12-28",
+  retrieved: "2026-12-31",
   sourceSha256: "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
   attribution: "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.",
-  citedRefs: 610,
-  uniqueLocators: 255,
-  uniqueVerses: 1102,
-  omittedVerses: 3,
+  citedRefs: 1654,
+  uniqueLocators: 460,
+  uniqueVerses: 1563,
+  omittedVerses: 2,
 } as const
 
 /** Verse ref ("1 Peter 3:15") -> verbatim BSB text, null if omitted. */
@@ -82,86 +82,115 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Genesis 2:23": "And the man said: “This is now bone of my bones and flesh of my flesh; she shall be called ‘woman,’ for out of man she was taken.”",
  "Genesis 2:24": "For this reason a man will leave his father and mother and be united to his wife, and they will become one flesh.",
  "Genesis 2:25": "And the man and his wife were both naked, and they were not ashamed.",
- "Genesis 3:1": "Now the serpent was more crafty than any beast of the field that the LORD God had made. And he said to the woman, “Did God really say, ‘You must not eat from any tree in the garden?’”",
- "Genesis 3:2": "The woman answered the serpent, “We may eat the fruit of the trees of the garden,",
- "Genesis 3:3": "but about the fruit of the tree in the middle of the garden, God has said, ‘You must not eat of it or touch it, or you will die.’”",
- "Genesis 3:4": "“You will not surely die,” the serpent told the woman.",
- "Genesis 3:5": "“For God knows that in the day you eat of it, your eyes will be opened and you will be like God, knowing good and evil.”",
- "Genesis 3:6": "When the woman saw that the tree was good for food and pleasing to the eyes, and that it was desirable for obtaining wisdom, she took the fruit and ate it. She also gave some to her husband who was with her, and he ate it.",
- "Genesis 3:7": "And the eyes of both of them were opened, and they knew that they were naked; so they sewed together fig leaves and made coverings for themselves.",
- "Genesis 3:8": "Then the man and his wife heard the voice of the LORD God walking in the garden in the breeze of the day, and they hid themselves from the presence of the LORD God among the trees of the garden.",
  "Genesis 3:9": "But the LORD God called out to the man, “Where are you?”",
- "Genesis 3:10": "“I heard Your voice in the garden,” he replied, “and I was afraid because I was naked; so I hid myself.”",
- "Genesis 3:11": "“Who told you that you were naked?” asked the LORD God. “Have you eaten from the tree of which I commanded you not to eat?”",
- "Genesis 3:12": "And the man answered, “The woman whom You gave me, she gave me fruit from the tree, and I ate it.”",
- "Genesis 3:13": "Then the LORD God said to the woman, “What is this you have done?” “The serpent deceived me,” she replied, “and I ate.”",
  "Genesis 3:14": "So the LORD God said to the serpent: “Because you have done this, cursed are you above all livestock and every beast of the field! On your belly will you go, and dust you will eat, all the days of your life.",
  "Genesis 3:15": "And I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.”",
  "Genesis 3:16": "To the woman He said: “I will sharply increase your pain in childbirth; in pain you will bring forth children. Your desire will be for your husband, and he will rule over you.”",
  "Genesis 3:17": "And to Adam He said: “Because you have listened to the voice of your wife and have eaten from the tree of which I commanded you not to eat, cursed is the ground because of you; through toil you will eat of it all the days of your life.",
  "Genesis 3:18": "Both thorns and thistles it will yield for you, and you will eat the plants of the field.",
  "Genesis 3:19": "By the sweat of your brow you will eat your bread, until you return to the ground—because out of it were you taken. For dust you are, and to dust you shall return.”",
- "Genesis 3:20": "And Adam named his wife Eve, because she would be the mother of all the living.",
- "Genesis 3:21": "And the LORD God made garments of skin for Adam and his wife, and He clothed them.",
- "Genesis 3:22": "Then the LORD God said, “Behold, the man has become like one of Us, knowing good and evil. And now, lest he reach out his hand and take also from the tree of life, and eat, and live forever...”",
- "Genesis 3:23": "Therefore the LORD God banished him from the Garden of Eden to work the ground from which he had been taken.",
- "Genesis 3:24": "So He drove out the man and stationed cherubim on the east side of the Garden of Eden, along with a whirling sword of flame to guard the way to the tree of life.",
- "Genesis 4:1": "And Adam had relations with his wife Eve, and she conceived and gave birth to Cain. “With the help of the LORD I have brought forth a man,” she said.",
- "Genesis 4:2": "Later she gave birth to Cain’s brother Abel. Now Abel was a keeper of sheep, while Cain was a tiller of the soil.",
- "Genesis 4:3": "So in the course of time, Cain brought some of the fruit of the soil as an offering to the LORD,",
- "Genesis 4:4": "while Abel brought the best portions of the firstborn of his flock. And the LORD looked with favor on Abel and his offering,",
- "Genesis 4:5": "but He had no regard for Cain and his offering. So Cain became very angry, and his countenance fell.",
- "Genesis 4:6": "“Why are you angry,” said the LORD to Cain, “and why has your countenance fallen?",
- "Genesis 4:7": "If you do what is right, will you not be accepted? But if you refuse to do what is right, sin is crouching at your door; it desires you, but you must master it.”",
- "Genesis 4:8": "Then Cain said to his brother Abel, “Let us go out to the field.” And while they were in the field, Cain rose up against his brother Abel and killed him.",
- "Genesis 4:9": "And the LORD said to Cain, “Where is your brother Abel?” “I do not know!” he answered. “Am I my brother’s keeper?”",
- "Genesis 4:10": "“What have you done?” replied the LORD. “The voice of your brother’s blood cries out to Me from the ground.",
- "Genesis 4:11": "Now you are cursed and banished from the ground, which has opened its mouth to receive your brother’s blood from your hand.",
- "Genesis 4:12": "When you till the ground, it will no longer yield its produce to you. You will be a fugitive and a wanderer on the earth.”",
- "Genesis 4:13": "But Cain said to the LORD, “My punishment is greater than I can bear.",
- "Genesis 4:14": "Behold, this day You have driven me from the face of the earth, and from Your face I will be hidden; I will be a fugitive and a wanderer on the earth, and whoever finds me will kill me.”",
- "Genesis 4:15": "“Not so!” replied the LORD. “If anyone slays Cain, then Cain will be avenged sevenfold.” And the LORD placed a mark on Cain, so that no one who found him would kill him.",
- "Genesis 4:16": "So Cain went out from the presence of the LORD and settled in the land of Nod, east of Eden.",
- "Genesis 4:17": "And Cain had relations with his wife, and she conceived and gave birth to Enoch. Then Cain built a city and named it after his son Enoch.",
- "Genesis 4:18": "Now to Enoch was born Irad, and Irad was the father of Mehujael, and Mehujael was the father of Methusael, and Methusael was the father of Lamech.",
- "Genesis 4:19": "And Lamech married two women, one named Adah and the other Zillah.",
- "Genesis 4:20": "Adah gave birth to Jabal; he was the father of those who dwell in tents and raise livestock.",
- "Genesis 4:21": "And his brother’s name was Jubal; he was the father of all who play the harp and flute.",
- "Genesis 4:22": "And Zillah gave birth to Tubal-cain, a forger of every implement of bronze and iron. And the sister of Tubal-cain was Naamah.",
- "Genesis 4:23": "Then Lamech said to his wives: “Adah and Zillah, hear my voice; wives of Lamech, listen to my speech. For I have slain a man for wounding me, a young man for striking me.",
- "Genesis 4:24": "If Cain is avenged sevenfold, then Lamech seventy-sevenfold.”",
- "Genesis 4:25": "And Adam again had relations with his wife, and she gave birth to a son and named him Seth, saying, “God has granted me another seed in place of Abel, since Cain killed him.”",
- "Genesis 4:26": "And to Seth also a son was born, and he called him Enosh. At that time men began to call upon the name of the LORD.",
- "Genesis 6:6": "And the LORD regretted that He had made man on the earth, and He was grieved in His heart.",
- "Genesis 12:1": "Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you.",
- "Genesis 12:2": "I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing.",
- "Genesis 12:3": "I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”",
- "Exodus 3:13": "Then Moses asked God, “Suppose I go to the Israelites and say to them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is His name?’ What should I tell them?”",
+ "Genesis 15:13": "Then the LORD said to Abram, “Know for certain that your descendants will be strangers in a land that is not their own, and they will be enslaved and mistreated four hundred years.",
+ "Genesis 15:14": "But I will judge the nation they serve as slaves, and afterward they will depart with many possessions.",
+ "Genesis 15:15": "You, however, will go to your fathers in peace and be buried at a ripe old age.",
+ "Genesis 15:16": "In the fourth generation your descendants will return here, for the iniquity of the Amorites is not yet complete.”",
+ "Genesis 18:23": "Abraham stepped forward and said, “Will You really sweep away the righteous with the wicked?",
+ "Genesis 18:24": "What if there are fifty righteous ones in the city? Will You really sweep it away and not spare the place for the sake of the fifty righteous ones who are there?",
+ "Genesis 18:25": "Far be it from You to do such a thing—to kill the righteous with the wicked, so that the righteous and the wicked are treated alike. Far be it from You! Will not the Judge of all the earth do what is right?”",
+ "Genesis 18:26": "So the LORD replied, “If I find fifty righteous ones within the city of Sodom, on their account I will spare the whole place.”",
+ "Genesis 18:27": "Then Abraham answered, “Now that I have ventured to speak to the Lord—though I am but dust and ashes—",
+ "Genesis 18:28": "suppose the fifty righteous ones lack five. Will You destroy the whole city for the lack of five?” He replied, “If I find forty-five there, I will not destroy it.”",
+ "Genesis 18:29": "Once again Abraham spoke to the LORD, “Suppose forty are found there?” He answered, “On account of the forty, I will not do it.”",
+ "Genesis 18:30": "Then Abraham said, “May the Lord not be angry, but let me speak further. Suppose thirty are found there?” He replied, “If I find thirty there, I will not do it.”",
+ "Genesis 18:31": "And Abraham said, “Now that I have ventured to speak to the Lord, suppose twenty are found there?” He answered, “On account of the twenty, I will not destroy it.”",
+ "Genesis 18:32": "Finally, Abraham said, “May the Lord not be angry, but let me speak once more. Suppose ten are found there?” And He answered, “On account of the ten, I will not destroy it.”",
+ "Genesis 18:33": "When the LORD had finished speaking with Abraham, He departed, and Abraham returned home.",
+ "Genesis 50:20": "As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people.",
  "Exodus 3:14": "God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”",
- "Exodus 3:15": "God also told Moses, “Say to the Israelites, ‘The LORD, the God of your fathers—the God of Abraham, the God of Isaac, and the God of Jacob—has sent me to you.’ This is My name forever, and this is how I am to be remembered in every generation.",
+ "Exodus 14:13": "But Moses told the people, “Do not be afraid. Stand firm and you will see the LORD’s salvation, which He will accomplish for you today; for the Egyptians you see today, you will never see again.",
+ "Exodus 14:14": "The LORD will fight for you; you need only to be still.”",
+ "Exodus 14:15": "Then the LORD said to Moses, “Why are you crying out to Me? Tell the Israelites to go forward.",
+ "Exodus 14:16": "And as for you, lift up your staff and stretch out your hand over the sea and divide it, so that the Israelites can go through the sea on dry ground.",
+ "Exodus 14:17": "And I will harden the hearts of the Egyptians so that they will go in after them. Then I will gain honor by means of Pharaoh and all his army and chariots and horsemen.",
+ "Exodus 14:18": "The Egyptians will know that I am the LORD when I am honored through Pharaoh, his chariots, and his horsemen.”",
+ "Exodus 14:19": "And the angel of God, who had gone before the camp of Israel, withdrew and went behind them. The pillar of cloud also moved from before them and stood behind them,",
+ "Exodus 14:20": "so that it came between the camps of Egypt and Israel. The cloud was there in the darkness, but it lit up the night. So all night long neither camp went near the other.",
+ "Exodus 14:21": "Then Moses stretched out his hand over the sea, and all that night the LORD drove back the sea with a strong east wind that turned it into dry land. So the waters were divided,",
+ "Exodus 14:22": "and the Israelites went through the sea on dry ground, with walls of water on their right and on their left.",
+ "Exodus 14:23": "And the Egyptians chased after them—all Pharaoh’s horses, chariots, and horsemen—and followed them into the sea.",
+ "Exodus 14:24": "At morning watch, however, the LORD looked down on the army of the Egyptians from the pillar of fire and cloud, and He threw their camp into confusion.",
+ "Exodus 14:25": "He caused their chariot wheels to wobble, so that they had difficulty driving. “Let us flee from the Israelites,” said the Egyptians, “for the LORD is fighting for them against Egypt!”",
+ "Exodus 14:26": "Then the LORD said to Moses, “Stretch out your hand over the sea, so that the waters may flow back over the Egyptians and their chariots and horsemen.”",
+ "Exodus 14:27": "So Moses stretched out his hand over the sea, and at daybreak the sea returned to its normal state. As the Egyptians were retreating, the LORD swept them into the sea.",
+ "Exodus 14:28": "The waters flowed back and covered the chariots and horsemen—the entire army of Pharaoh that had chased the Israelites into the sea. Not one of them survived.",
+ "Exodus 14:29": "But the Israelites had walked through the sea on dry ground, with walls of water on their right and on their left.",
+ "Exodus 14:30": "That day the LORD saved Israel from the hand of the Egyptians, and Israel saw the Egyptians dead on the shore.",
+ "Exodus 14:31": "When Israel saw the great power that the LORD had exercised over the Egyptians, the people feared the LORD and believed in Him and in His servant Moses.",
+ "Exodus 18:17": "But Moses’ father-in-law said to him, “What you are doing is not good.",
+ "Exodus 18:18": "Surely you and these people with you will wear yourselves out, because the task is too heavy for you. You cannot handle it alone.",
+ "Exodus 18:19": "Now listen to me; I will give you some advice, and may God be with you. You must be the people’s representative before God and bring their causes to Him.",
+ "Exodus 18:20": "Teach them the statutes and laws, and show them the way to live and the work they must do.",
+ "Exodus 18:21": "Furthermore, select capable men from among the people—God-fearing, trustworthy men who are averse to dishonest gain. Appoint them over the people as leaders of thousands, of hundreds, of fifties, and of tens.",
+ "Exodus 18:22": "Have these men judge the people at all times. Then they can bring you any major issue, but all minor cases they can judge on their own, so that your load may be lightened as they share it with you.",
+ "Exodus 18:23": "If you follow this advice and God so directs you, then you will be able to endure, and all these people can go home in peace.”",
+ "Exodus 20:2": "“I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery.",
  "Exodus 20:8": "Remember the Sabbath day by keeping it holy.",
  "Exodus 20:9": "Six days you shall labor and do all your work,",
  "Exodus 20:10": "but the seventh day is a Sabbath to the LORD your God, on which you must not do any work—neither you, nor your son or daughter, nor your manservant or maidservant or livestock, nor the foreigner within your gates.",
  "Exodus 20:11": "For in six days the LORD made the heavens and the earth and the sea and all that is in them, but on the seventh day He rested. Therefore the LORD blessed the Sabbath day and set it apart as holy.",
  "Exodus 20:16": "You shall not bear false witness against your neighbor.",
- "Exodus 22:21": "You must not exploit or oppress a foreign resident, for you yourselves were foreigners in the land of Egypt.",
- "Leviticus 18:22": "You must not lie with a man as with a woman; that is an abomination.",
+ "Exodus 21:16": "Whoever kidnaps another man must be put to death, whether he sells him or the man is found in his possession.",
+ "Exodus 34:6": "Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness,",
+ "Exodus 34:7": "maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the fathers on their children and grandchildren to the third and fourth generations.”",
+ "Leviticus 25:39": "If a countryman among you becomes destitute and sells himself to you, then you must not force him into slave labor.",
+ "Leviticus 25:40": "Let him stay with you as a hired worker or temporary resident; he is to work for you until the Year of Jubilee.",
+ "Leviticus 25:41": "Then he and his children are to be released, and he may return to his clan and to the property of his fathers.",
+ "Leviticus 25:42": "Because the Israelites are My servants, whom I brought out of the land of Egypt, they are not to be sold as slaves.",
+ "Leviticus 25:43": "You are not to rule over them harshly, but you shall fear your God.",
+ "Leviticus 25:44": "Your menservants and maidservants shall come from the nations around you, from whom you may purchase them.",
+ "Leviticus 25:45": "You may also purchase them from the foreigners residing among you or their clans living among you who are born in your land. These may become your property.",
+ "Leviticus 25:46": "You may leave them to your sons after you to inherit as property; you can make them slaves for life. But as for your brothers, the Israelites, no man may rule harshly over his brother.",
+ "Numbers 23:19": "God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act? Does He promise and not fulfill?",
  "Deuteronomy 6:4": "Hear, O Israel: The LORD our God, the LORD is One.",
+ "Deuteronomy 6:5": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+ "Deuteronomy 10:12": "And now, O Israel, what does the LORD your God ask of you but to fear the LORD your God by walking in all His ways, to love Him, to serve the LORD your God with all your heart and with all your soul,",
+ "Deuteronomy 10:13": "and to keep the commandments and statutes of the LORD that I am giving you this day for your own good?",
  "Deuteronomy 13:1": "If a prophet or dreamer of dreams arises among you and proclaims a sign or wonder to you,",
  "Deuteronomy 13:2": "and if the sign or wonder he has spoken to you comes about, but he says, “Let us follow other gods (which you have not known) and let us worship them,”",
  "Deuteronomy 13:3": "you must not listen to the words of that prophet or dreamer. For the LORD your God is testing you to find out whether you love Him with all your heart and with all your soul.",
  "Deuteronomy 13:4": "You are to follow the LORD your God and fear Him. Keep His commandments and listen to His voice; serve Him and hold fast to Him.",
  "Deuteronomy 13:5": "Such a prophet or dreamer must be put to death, because he has advocated rebellion against the LORD your God, who brought you out of the land of Egypt and redeemed you from the house of slavery; he has tried to turn you from the way in which the LORD your God has commanded you to walk. So you must purge the evil from among you.",
- "Deuteronomy 17:18": "When he is seated on his royal throne, he must write for himself a copy of this instruction on a scroll in the presence of the Levitical priests.",
- "Deuteronomy 17:19": "It is to remain with him, and he is to read from it all the days of his life, so that he may learn to fear the LORD his God by carefully observing all the words of this instruction and these statutes.",
- "Deuteronomy 17:20": "Then his heart will not be exalted above his countrymen, and he will not turn aside from the commandment, to the right or to the left, in order that he and his sons may reign many years over his kingdom in Israel.",
- "Deuteronomy 18:21": "You may ask in your heart, “How can we recognize a message that the LORD has not spoken?”",
- "Deuteronomy 18:22": "When a prophet speaks in the name of the LORD and the message does not come to pass or come true, that is a message the LORD has not spoken. The prophet has spoken presumptuously. Do not be afraid of him.",
- "Deuteronomy 19:15": "A lone witness is not sufficient to establish any wrongdoing or sin against a man, regardless of what offense he may have committed. A matter must be established by the testimony of two or three witnesses.",
- "Deuteronomy 20:16": "However, in the cities of the nations that the LORD your God is giving you as an inheritance, you must not leave alive anything that breathes.",
- "Deuteronomy 20:17": "For you must devote them to complete destruction—the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites—as the LORD your God has commanded you,",
- "Deuteronomy 20:18": "so that they cannot teach you to do all the detestable things they do for their gods, and so cause you to sin against the LORD your God.",
- "Joshua 6:21": "With the edge of the sword they devoted to destruction everything in the city—man and woman, young and old, oxen, sheep, and donkeys.",
+ "Deuteronomy 18:9": "When you enter the land that the LORD your God is giving you, do not imitate the detestable ways of the nations there.",
+ "Deuteronomy 18:10": "Let no one be found among you who sacrifices his son or daughter in the fire, practices divination or conjury, interprets omens, practices sorcery,",
+ "Deuteronomy 18:11": "casts spells, consults a medium or spiritist, or inquires of the dead.",
+ "Deuteronomy 18:12": "For whoever does these things is detestable to the LORD. And because of these detestable things, the LORD your God is driving out the nations before you.",
+ "Deuteronomy 18:13": "You must be blameless before the LORD your God.",
+ "Deuteronomy 18:14": "Though these nations, which you will dispossess, listen to conjurers and diviners, the LORD your God has not permitted you to do so.",
+ "Deuteronomy 23:15": "Do not return a slave to his master if he has taken refuge with you.",
+ "Deuteronomy 23:16": "Let him live among you wherever he chooses, in the town of his pleasing. Do not oppress him.",
+ "Deuteronomy 29:29": "The secret things belong to the LORD our God, but the things revealed belong to us and to our children forever, so that we may follow all the words of this law.",
+ "Deuteronomy 30:15": "See, I have set before you today life and prosperity, as well as death and disaster.",
+ "Deuteronomy 30:16": "For I am commanding you today to love the LORD your God, to walk in His ways, and to keep His commandments, statutes, and ordinances, so that you may live and increase, and the LORD your God may bless you in the land that you are entering to possess.",
+ "Deuteronomy 30:17": "But if your heart turns away and you do not listen, but are drawn away to bow down to other gods and worship them,",
+ "Deuteronomy 30:18": "I declare to you today that you will surely perish; you shall not prolong your days in the land that you are crossing the Jordan to possess.",
+ "Deuteronomy 30:19": "I call heaven and earth as witnesses against you today that I have set before you life and death, blessing and cursing. Therefore choose life, so that you and your descendants may live,",
+ "Deuteronomy 30:20": "and that you may love the LORD your God, obey Him, and hold fast to Him. For He is your life, and He will prolong your life in the land that the LORD swore to give to your fathers, to Abraham, Isaac, and Jacob.”",
+ "Joshua 2:8": "Before the spies lay down for the night, Rahab went up on the roof",
+ "Joshua 2:9": "and said to them, “I know that the LORD has given you this land and that the fear of you has fallen on us, so that all who dwell in the land are melting in fear of you.",
+ "Joshua 2:10": "For we have heard how the LORD dried up the waters of the Red Sea before you when you came out of Egypt, and what you did to Sihon and Og, the two kings of the Amorites across the Jordan, whom you devoted to destruction.",
+ "Joshua 2:11": "When we heard this, our hearts melted and everyone’s courage failed because of you, for the LORD your God is God in the heavens above and on the earth below.",
+ "Joshua 2:12": "Now therefore, please swear to me by the LORD that you will indeed show kindness to my family, because I showed kindness to you. Give me a sure sign",
+ "Joshua 2:13": "that you will spare the lives of my father and mother, my brothers and sisters, and all who belong to them, and that you will deliver us from death.”",
+ "Joshua 2:14": "“Our lives for your lives!” the men agreed. “If you do not report our mission, we will show you kindness and faithfulness when the LORD gives us the land.”",
+ "Joshua 4:6": "to serve as a sign among you. In the future, when your children ask, ‘What do these stones mean to you?’",
+ "Joshua 4:7": "you are to tell them, ‘The waters of the Jordan were cut off before the ark of the covenant of the LORD. When it crossed the Jordan, the waters were cut off.’ Therefore these stones will be a memorial to the Israelites forever.”",
+ "Joshua 10:40": "So Joshua conquered the whole region—the hill country, the Negev, the foothills, and the slopes, together with all their kings—leaving no survivors. He devoted to destruction everything that breathed, just as the LORD, the God of Israel, had commanded.",
+ "Joshua 10:41": "Joshua conquered the area from Kadesh-barnea to Gaza, and the whole region of Goshen as far as Gibeon.",
+ "Joshua 10:42": "And because the LORD, the God of Israel, fought for Israel, Joshua captured all these kings and their land in one campaign.",
+ "Joshua 11:23": "So Joshua took the entire land, in keeping with all that the LORD had spoken to Moses. And Joshua gave it as an inheritance to Israel according to the allotments to their tribes. Then the land had rest from war.",
+ "Joshua 13:1": "Now Joshua was old and well along in years, and the LORD said to him, “You are old and well along in years, but very much of the land remains to be possessed.",
+ "Joshua 13:2": "This is the land that remains: All the territory of the Philistines and the Geshurites,",
+ "Joshua 24:14": "Now, therefore, fear the LORD and serve Him in sincerity and truth; cast aside the gods your fathers served beyond the Euphrates and in Egypt, and serve the LORD.",
+ "Joshua 24:15": "But if it is unpleasing in your sight to serve the LORD, then choose for yourselves this day whom you will serve, whether the gods your fathers served beyond the Euphrates, or the gods of the Amorites in whose land you are living. As for me and my house, we will serve the LORD!”",
  "Judges 1:27": "At that time Manasseh failed to drive out the inhabitants of Beth-shean, Taanach, Dor, Ibleam, Megiddo, and their villages; for the Canaanites were determined to dwell in that land.",
  "Judges 1:28": "When Israel became stronger, they pressed the Canaanites into forced labor, but they never drove them out completely.",
  "Judges 1:29": "Ephraim also failed to drive out the Canaanites living in Gezer; so the Canaanites continued to dwell among them in Gezer.",
@@ -174,50 +203,26 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Judges 1:36": "And the border of the Amorites extended from the Ascent of Akrabbim to Sela and beyond.",
  "Judges 4:4": "Now Deborah, a prophetess, the wife of Lappidoth, was judging Israel at that time.",
  "Judges 4:5": "And she would sit under the Palm of Deborah between Ramah and Bethel in the hill country of Ephraim, where the Israelites would go up to her for judgment.",
- "1 Samuel 15:1": "Then Samuel said to Saul, “The LORD sent me to anoint you king over His people Israel. Now therefore, listen to the words of the LORD.",
- "1 Samuel 15:2": "This is what the LORD of Hosts says: ‘I witnessed what the Amalekites did to the Israelites when they opposed them on their way up from Egypt.",
- "1 Samuel 15:3": "Now go and attack the Amalekites and devote to destruction all that belongs to them. Do not spare them, but put to death men and women, children and infants, oxen and sheep, camels and donkeys.’”",
- "2 Kings 18:13": "In the fourteenth year of Hezekiah’s reign, Sennacherib king of Assyria attacked and captured all the fortified cities of Judah.",
- "2 Kings 18:14": "So Hezekiah king of Judah sent word to the king of Assyria at Lachish, saying, “I have done wrong; withdraw from me, and I will pay whatever you demand from me.” And the king of Assyria exacted from Hezekiah king of Judah three hundred talents of silver and thirty talents of gold.",
- "2 Kings 18:15": "Hezekiah gave him all the silver that was found in the house of the LORD and in the treasuries of the royal palace.",
- "2 Kings 18:16": "At that time Hezekiah stripped the gold with which he had plated the doors and doorposts of the temple of the LORD, and he gave it to the king of Assyria.",
- "2 Kings 25:1": "So in the ninth year of Zedekiah’s reign, on the tenth day of the tenth month, Nebuchadnezzar king of Babylon marched against Jerusalem with his entire army. They encamped outside the city and built a siege wall all around it.",
- "2 Kings 25:2": "And the city was kept under siege until King Zedekiah’s eleventh year.",
- "2 Kings 25:3": "By the ninth day of the fourth month, the famine in the city was so severe that the people of the land had no food.",
- "2 Kings 25:4": "Then the city was breached; and though the Chaldeans had surrounded the city, all the men of war fled by night by way of the gate between the two walls near the king’s garden. They headed toward the Arabah,",
- "2 Kings 25:5": "but the army of the Chaldeans pursued the king and overtook him in the plains of Jericho, and his whole army deserted him.",
- "2 Kings 25:6": "The Chaldeans seized the king and brought him up to the king of Babylon at Riblah, where they pronounced judgment on him.",
- "2 Kings 25:7": "And they slaughtered the sons of Zedekiah before his eyes. Then they put out his eyes, bound him with bronze shackles, and took him to Babylon.",
- "2 Kings 25:8": "On the seventh day of the fifth month, in the nineteenth year of Nebuchadnezzar’s reign over Babylon, Nebuzaradan captain of the guard, a servant of the king of Babylon, entered Jerusalem.",
- "2 Kings 25:9": "He burned down the house of the LORD, the royal palace, and all the houses of Jerusalem—every significant building.",
- "2 Kings 25:10": "And the whole army of the Chaldeans under the captain of the guard broke down the walls around Jerusalem.",
- "2 Kings 25:11": "Then Nebuzaradan captain of the guard carried into exile the people who remained in the city, along with the deserters who had defected to the king of Babylon and the rest of the population.",
- "2 Kings 25:12": "But the captain of the guard left behind some of the poorest of the land to tend the vineyards and fields.",
- "2 Kings 25:13": "Moreover, the Chaldeans broke up the bronze pillars and stands and the bronze Sea in the house of the LORD, and they carried the bronze to Babylon.",
- "2 Kings 25:14": "They also took away the pots, shovels, wick trimmers, dishes, and all the articles of bronze used in the temple service.",
- "2 Kings 25:15": "The captain of the guard also took away the censers and sprinkling bowls—anything made of pure gold or fine silver.",
- "2 Kings 25:16": "As for the two pillars, the Sea, and the movable stands that Solomon had made for the house of the LORD, the weight of the bronze from all these articles was beyond measure.",
- "2 Kings 25:17": "Each pillar was eighteen cubits tall. The bronze capital atop one pillar was three cubits high, with a network of bronze pomegranates all around. The second pillar, with its network, was similar.",
- "2 Kings 25:18": "The captain of the guard also took away Seraiah the chief priest, Zephaniah the priest of second rank, and the three doorkeepers.",
- "2 Kings 25:19": "Of those still in the city, he took a court official who had been appointed over the men of war, as well as five royal advisors. He also took the scribe of the captain of the army, who had enlisted the people of the land, and sixty men who were found in the city.",
- "2 Kings 25:20": "Nebuzaradan captain of the guard took them and brought them to the king of Babylon at Riblah.",
- "2 Kings 25:21": "There at Riblah in the land of Hamath, the king of Babylon struck them down and put them to death. So Judah was taken into exile, away from its own land.",
- "2 Chronicles 36:11": "Zedekiah was twenty-one years old when he became king, and he reigned in Jerusalem eleven years.",
- "2 Chronicles 36:12": "And he did evil in the sight of the LORD his God and did not humble himself before Jeremiah the prophet, who spoke for the LORD.",
- "2 Chronicles 36:13": "He also rebelled against King Nebuchadnezzar, who had made him swear by God. But Zedekiah stiffened his neck and hardened his heart against turning to the LORD, the God of Israel.",
- "2 Chronicles 36:14": "Furthermore, all the leaders of the priests and the people multiplied their unfaithful deeds, following all the abominations of the nations, and they defiled the house of the LORD, which He had consecrated in Jerusalem.",
- "2 Chronicles 36:15": "Again and again the LORD, the God of their fathers, sent word to His people through His messengers because He had compassion on them and on His dwelling place.",
- "2 Chronicles 36:16": "But they mocked the messengers of God, despising His words and scoffing at His prophets, until the wrath of the LORD against His people was stirred up beyond remedy.",
- "2 Chronicles 36:17": "So He brought up against them the king of the Chaldeans, who put their young men to the sword in the sanctuary, sparing neither young men nor young women, neither elderly nor infirm. God gave them all into the hand of Nebuchadnezzar,",
- "2 Chronicles 36:18": "who carried off everything to Babylon—all the articles of the house of God, both large and small, and the treasures of the house of the LORD and of the king and his officials.",
- "2 Chronicles 36:19": "Then the Chaldeans set fire to the house of God and broke down the wall of Jerusalem. They burned down all the palaces and destroyed every article of value.",
- "2 Chronicles 36:20": "Those who escaped the sword were carried by Nebuchadnezzar into exile in Babylon, and they became servants to him and his sons until the kingdom of Persia came to power.",
- "2 Chronicles 36:21": "So the land enjoyed its Sabbath rest all the days of the desolation, until seventy years were completed, in fulfillment of the word of the LORD spoken through Jeremiah.",
- "Job 1:1": "There was a man in the land of Uz whose name was Job. And this man was blameless and upright, fearing God and shunning evil.",
- "Job 1:2": "He had seven sons and three daughters,",
- "Job 1:3": "and he owned 7,000 sheep, 3,000 camels, 500 yoke of oxen, 500 female donkeys, and a very large number of servants. Job was the greatest man of all the people of the East.",
- "Job 1:4": "Job’s sons would take turns holding feasts in their homes, and they would invite their three sisters to eat and drink with them.",
- "Job 1:5": "And when the days of feasting were over, Job would send for his children to purify them, rising early in the morning to offer burnt offerings for all of them. For Job thought, “Perhaps my children have sinned and cursed God in their hearts.” This was Job’s regular practice.",
+ "Judges 19:22": "While they were enjoying themselves, suddenly the wicked men of the city surrounded the house. Pounding on the door, they said to the old man who owned the house, “Bring out the man who came to your house, so we can have relations with him!”",
+ "Judges 19:23": "The owner of the house went out and said to them, “No, my brothers, do not do this wicked thing! After all, this man is a guest in my house. Do not commit this outrage.",
+ "Judges 19:24": "Look, let me bring out my virgin daughter and the man’s concubine, and you can use them and do with them as you wish. But do not do such a vile thing to this man.”",
+ "Judges 19:25": "But the men would not listen to him. So the Levite took his concubine and sent her outside to them, and they raped her and abused her throughout the night, and at dawn they let her go.",
+ "Judges 19:26": "Early that morning, the woman went back to the house where her master was staying, collapsed at the doorway, and lay there until it was light.",
+ "Judges 19:27": "In the morning, when her master got up and opened the doors of the house to go out on his journey, there was his concubine, collapsed in the doorway of the house, with her hands on the threshold.",
+ "Judges 19:28": "“Get up,” he told her. “Let us go.” But there was no response. So the man put her on his donkey and set out for home.",
+ "Judges 19:29": "When he reached his house, he picked up a knife, took hold of his concubine, cut her limb by limb into twelve pieces, and sent her throughout the territory of Israel.",
+ "Judges 19:30": "And everyone who saw it said, “Nothing like this has been seen or done from the day the Israelites came out of the land of Egypt until this day. Think it over, take counsel, and speak up!”",
+ "Ruth 1:16": "But Ruth replied: “Do not urge me to leave you or to turn from following you. For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God.",
+ "Ruth 1:17": "Where you die, I will die, and there I will be buried. May the LORD punish me, and ever so severely, if anything but death separates you and me.”",
+ "2 Kings 20:20": "As for the rest of the acts of Hezekiah, along with all his might and how he constructed the pool and the tunnel to bring water into the city, are they not written in the Book of the Chronicles of the Kings of Judah?",
+ "2 Kings 22:14": "So Hilkiah the priest, Ahikam, Achbor, Shaphan, and Asaiah went and spoke to Huldah the prophetess, the wife of Shallum son of Tikvah, the son of Harhas, the keeper of the wardrobe. She lived in Jerusalem, in the Second District.",
+ "2 Kings 22:15": "And Huldah said to them, “This is what the LORD, the God of Israel, says: ‘Tell the man who sent you",
+ "2 Kings 22:16": "that this is what the LORD says: I am about to bring calamity on this place and on its people, according to all the words of the book that the king of Judah has read,",
+ "2 Kings 22:17": "because they have forsaken Me and burned incense to other gods, that they might provoke Me to anger with all the works of their hands. My wrath will be kindled against this place and will not be quenched.’",
+ "2 Kings 22:18": "But as for the king of Judah, who sent you to inquire of the LORD, tell him that this is what the LORD, the God of Israel, says: ‘As for the words that you heard,",
+ "2 Kings 22:19": "because your heart was tender and you humbled yourself before the LORD when you heard what I spoke against this place and against its people, that they would become a desolation and a curse, and because you have torn your clothes and wept before Me, I have heard you,’ declares the LORD.",
+ "2 Kings 22:20": "‘Therefore I will indeed gather you to your fathers, and you will be gathered to your grave in peace. Your eyes will not see all the calamity that I will bring on this place.’” So they brought her answer back to the king.",
+ "2 Chronicles 32:30": "It was Hezekiah who blocked the upper outlet of the Spring of Gihon and channeled it down to the west side of the City of David. And Hezekiah prospered in all that he did.",
  "Job 1:6": "One day the sons of God came to present themselves before the LORD, and Satan also came with them.",
  "Job 1:7": "“Where have you come from?” said the LORD to Satan. “From roaming through the earth,” he replied, “and walking back and forth in it.”",
  "Job 1:8": "Then the LORD said to Satan, “Have you considered My servant Job? For there is no one on earth like him, a man who is blameless and upright, who fears God and shuns evil.”",
@@ -225,57 +230,12 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Job 1:10": "Have You not placed a hedge on every side around him and his household and all that he owns? You have blessed the work of his hands, and his possessions have increased in the land.",
  "Job 1:11": "But stretch out Your hand and strike all that he has, and he will surely curse You to Your face.”",
  "Job 1:12": "“Very well,” said the LORD to Satan. “Everything he has is in your hands, but you must not lay a hand on the man himself.” Then Satan went out from the presence of the LORD.",
- "Job 1:13": "One day, while Job’s sons and daughters were eating and drinking wine in their oldest brother’s house,",
- "Job 1:14": "a messenger came and reported to Job: “While the oxen were plowing and the donkeys were grazing nearby,",
- "Job 1:15": "the Sabeans swooped down and took them away. They put the servants to the sword, and I alone have escaped to tell you!”",
- "Job 1:16": "While he was still speaking, another messenger came and reported: “The fire of God fell from heaven. It burned and consumed the sheep and the servants, and I alone have escaped to tell you!”",
- "Job 1:17": "While he was still speaking, another messenger came and reported: “The Chaldeans formed three bands, raided the camels, and took them away. They put the servants to the sword, and I alone have escaped to tell you!”",
- "Job 1:18": "While he was still speaking, another messenger came and reported: “Your sons and daughters were eating and drinking wine in their oldest brother’s house,",
- "Job 1:19": "when suddenly a mighty wind swept in from the desert and struck the four corners of the house. It collapsed on the young people and they are dead, and I alone have escaped to tell you!”",
- "Job 1:20": "Then Job stood up, tore his robe, and shaved his head. He fell to the ground and worshiped,",
- "Job 1:21": "saying: “Naked I came from my mother’s womb, and naked I will return. The LORD gave, and the LORD has taken away. Blessed be the name of the LORD.”",
- "Job 1:22": "In all this, Job did not sin or charge God with wrongdoing.",
- "Job 2:1": "On another day the sons of God came to present themselves before the LORD, and Satan also came with them to present himself before Him.",
- "Job 2:2": "“Where have you come from?” said the LORD to Satan. “From roaming through the earth,” he replied, “and walking back and forth in it.”",
- "Job 2:3": "Then the LORD said to Satan, “Have you considered My servant Job? For there is no one on earth like him, a man who is blameless and upright, who fears God and shuns evil. He still retains his integrity, even though you incited Me against him to ruin him without cause.”",
- "Job 2:4": "“Skin for skin!” Satan replied. “A man will give up all he owns in exchange for his life.",
- "Job 2:5": "But stretch out Your hand and strike his flesh and bones, and he will surely curse You to Your face.”",
- "Job 2:6": "“Very well,” said the LORD to Satan. “He is in your hands, but you must spare his life.”",
- "Job 2:7": "So Satan went out from the presence of the LORD and infected Job with terrible boils from the soles of his feet to the crown of his head.",
- "Job 2:8": "And Job took a piece of broken pottery to scrape himself as he sat among the ashes.",
- "Job 2:9": "Then Job’s wife said to him, “Do you still retain your integrity? Curse God and die!”",
- "Job 2:10": "“You speak as a foolish woman speaks,” he told her. “Should we accept from God only good and not adversity?” In all this, Job did not sin in what he said.",
  "Job 2:11": "Now when Job’s three friends—Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite—heard about all this adversity that had come upon him, each of them came from his home, and they met together to go and sympathize with Job and comfort him.",
  "Job 2:12": "When they lifted up their eyes from afar, they could barely recognize Job. They began to weep aloud, and each man tore his robe and threw dust in the air over his head.",
  "Job 2:13": "Then they sat on the ground with him for seven days and seven nights, but no one spoke a word to him because they saw how intense his suffering was.",
- "Job 3:1": "After this, Job opened his mouth and cursed the day of his birth.",
- "Job 3:2": "And this is what he said:",
- "Job 3:3": "“May the day of my birth perish, and the night it was said, ‘A boy is conceived.’",
- "Job 3:4": "If only that day had turned to darkness! May God above disregard it; may no light shine upon it.",
- "Job 3:5": "May darkness and gloom reclaim it, and a cloud settle over it; may the blackness of the day overwhelm it.",
- "Job 3:6": "If only darkness had taken that night away! May it not appear among the days of the year; may it never be entered in any of the months.",
- "Job 3:7": "Behold, may that night be barren; may no joyful voice come into it.",
- "Job 3:8": "May it be cursed by those who curse the day—those prepared to rouse Leviathan.",
- "Job 3:9": "May its morning stars grow dark; may it wait in vain for daylight; may it not see the breaking of dawn.",
- "Job 3:10": "For that night did not shut the doors of the womb to hide the sorrow from my eyes.",
- "Job 3:11": "Why did I not perish at birth; why did I not die as I came from the womb?",
- "Job 3:12": "Why were there knees to receive me, and breasts that I should be nursed?",
- "Job 3:13": "For now I would be lying down in peace; I would be asleep and at rest",
- "Job 3:14": "with kings and counselors of the earth, who built for themselves cities now in ruins,",
- "Job 3:15": "or with princes who had gold, who filled their houses with silver.",
- "Job 3:16": "Or why was I not hidden like a stillborn child, like an infant who never sees daylight?",
- "Job 3:17": "There the wicked cease from raging, and there the weary find rest.",
- "Job 3:18": "The captives enjoy their ease; they do not hear the voice of the oppressor.",
- "Job 3:19": "Both small and great are there, and the slave is freed from his master.",
- "Job 3:20": "Why is light given to the miserable, and life to the bitter of soul,",
- "Job 3:21": "who long for death that does not come, and search for it like hidden treasure,",
- "Job 3:22": "who rejoice and greatly exult when they reach the grave?",
- "Job 3:23": "Why is life given to a man whose way is hidden, whom God has hedged in?",
- "Job 3:24": "I sigh when food is put before me, and my groans pour out like water.",
- "Job 3:25": "For the thing I feared has overtaken me, and what I dreaded has befallen me.",
- "Job 3:26": "I am not at ease or quiet; I have no rest, for trouble has come.”",
- "Job 23:8": "If I go east, He is not there, and if I go west, I cannot find Him.",
- "Job 23:9": "When He is at work in the north, I cannot behold Him; when He turns to the south, I cannot see Him.",
+ "Job 4:7": "Consider now, I plead: Who, being innocent, has ever perished? Or where have the upright been destroyed?",
+ "Job 4:8": "As I have observed, those who plow iniquity and those who sow trouble reap the same.",
+ "Job 4:9": "By the breath of God they perish, and by the blast of His anger they are consumed.",
  "Job 38:1": "Then the LORD answered Job out of the whirlwind and said:",
  "Job 38:2": "“Who is this who obscures My counsel by words without knowledge?",
  "Job 38:3": "Now brace yourself like a man; I will question you, and you shall inform Me.",
@@ -283,128 +243,12 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Job 38:5": "Who fixed its measurements? Surely you know! Or who stretched a measuring line across it?",
  "Job 38:6": "On what were its foundations set, or who laid its cornerstone,",
  "Job 38:7": "while the morning stars sang together and all the sons of God shouted for joy?",
- "Job 38:8": "Who enclosed the sea behind doors when it burst forth from the womb,",
- "Job 38:9": "when I made the clouds its garment and thick darkness its blanket,",
- "Job 38:10": "when I fixed its boundaries and set in place its bars and doors,",
- "Job 38:11": "and I declared: ‘You may come this far, but no farther; here your proud waves must stop’?",
- "Job 38:12": "In your days, have you commanded the morning or assigned the dawn its place,",
- "Job 38:13": "that it might spread to the ends of the earth and shake the wicked out of it?",
- "Job 38:14": "The earth takes shape like clay under a seal; its hills stand out like the folds of a garment.",
- "Job 38:15": "Light is withheld from the wicked, and their upraised arm is broken.",
- "Job 38:16": "Have you journeyed to the vents of the sea or walked in the trenches of the deep?",
- "Job 38:17": "Have the gates of death been revealed to you? Have you seen the gates of the shadow of death?",
- "Job 38:18": "Have you surveyed the extent of the earth? Tell Me, if you know all this.",
- "Job 38:19": "Where is the way to the home of light? Do you know where darkness resides,",
- "Job 38:20": "so you can lead it back to its border? Do you know the paths to its home?",
- "Job 38:21": "Surely you know, for you were already born! And the number of your days is great!",
- "Job 38:22": "Have you entered the storehouses of snow or observed the storehouses of hail,",
- "Job 38:23": "which I hold in reserve for times of trouble, for the day of war and battle?",
- "Job 38:24": "In which direction is the lightning dispersed, or the east wind scattered over the earth?",
- "Job 38:25": "Who cuts a channel for the flood or clears a path for the thunderbolt,",
- "Job 38:26": "to bring rain on a barren land, on a desert where no man lives,",
- "Job 38:27": "to satisfy the parched wasteland and make it sprout with tender grass?",
- "Job 38:28": "Does the rain have a father? Who has begotten the drops of dew?",
- "Job 38:29": "From whose womb does the ice emerge? Who gives birth to the frost from heaven,",
- "Job 38:30": "when the waters become hard as stone and the surface of the deep is frozen?",
- "Job 38:31": "Can you bind the chains of the Pleiades or loosen the belt of Orion?",
- "Job 38:32": "Can you bring forth the constellations in their seasons or lead out the Bear and her cubs?",
- "Job 38:33": "Do you know the laws of the heavens? Can you set their dominion over the earth?",
- "Job 38:34": "Can you command the clouds so that a flood of water covers you?",
- "Job 38:35": "Can you send the lightning bolts on their way? Do they report to you, ‘Here we are’?",
- "Job 38:36": "Who has put wisdom in the heart or given understanding to the mind?",
- "Job 38:37": "Who has the wisdom to count the clouds? Or who can tilt the water jars of the heavens",
- "Job 38:38": "when the dust hardens into a mass and the clods of earth stick together?",
- "Job 38:39": "Can you hunt the prey for a lioness or satisfy the hunger of young lions",
- "Job 38:40": "when they crouch in their dens and lie in wait in the thicket?",
- "Job 38:41": "Who provides food for the raven when its young cry out to God as they wander about for lack of food?",
- "Job 39:1": "“Do you know when mountain goats give birth? Have you watched the doe bear her fawn?",
- "Job 39:2": "Can you count the months they are pregnant? Do you know the time they give birth?",
- "Job 39:3": "They crouch down and bring forth their young; they deliver their newborn.",
- "Job 39:4": "Their young ones thrive and grow up in the open field; they leave and do not return.",
- "Job 39:5": "Who set the wild donkey free? Who released the swift donkey from the harness?",
- "Job 39:6": "I made the wilderness his home and the salt flats his dwelling.",
- "Job 39:7": "He scorns the tumult of the city and never hears the shouts of a driver.",
- "Job 39:8": "He roams the mountains for pasture, searching for any green thing.",
- "Job 39:9": "Will the wild ox consent to serve you? Will he stay by your manger at night?",
- "Job 39:10": "Can you hold him to the furrow with a harness? Will he plow the valleys behind you?",
- "Job 39:11": "Can you rely on his great strength? Will you leave your hard work to him?",
- "Job 39:12": "Can you trust him to bring in your grain and gather it to your threshing floor?",
- "Job 39:13": "The wings of the ostrich flap joyfully, but cannot match the pinions and feathers of the stork.",
- "Job 39:14": "For she leaves her eggs on the ground and lets them warm in the sand.",
- "Job 39:15": "She forgets that a foot may crush them, or a wild animal may trample them.",
- "Job 39:16": "She treats her young harshly, as if not her own, with no concern that her labor was in vain.",
- "Job 39:17": "For God has deprived her of wisdom; He has not endowed her with understanding.",
- "Job 39:18": "Yet when she proudly spreads her wings, she laughs at the horse and its rider.",
- "Job 39:19": "Do you give strength to the horse or adorn his neck with a mane?",
- "Job 39:20": "Do you make him leap like a locust, striking terror with his proud snorting?",
- "Job 39:21": "He paws in the valley and rejoices in his strength; he charges into battle.",
- "Job 39:22": "He laughs at fear, frightened of nothing; he does not turn back from the sword.",
- "Job 39:23": "A quiver rattles at his side, along with a flashing spear and lance.",
- "Job 39:24": "Trembling with excitement, he devours the distance; he cannot stand still when the ram’s horn sounds.",
- "Job 39:25": "At the blast of the horn, he snorts with fervor. He catches the scent of battle from afar, the shouts of captains and the cry of war.",
- "Job 39:26": "Does the hawk take flight by your understanding and spread his wings toward the south?",
- "Job 39:27": "Does the eagle soar at your command and make his nest on high?",
- "Job 39:28": "He dwells on a cliff and lodges there; his stronghold is on a rocky crag.",
- "Job 39:29": "From there he spies out food; his eyes see it from afar.",
- "Job 39:30": "His young ones feast on blood; and where the slain are, there he is.”",
- "Job 40:1": "And the LORD said to Job:",
- "Job 40:2": "“Will the faultfinder contend with the Almighty? Let him who argues with God give an answer.”",
- "Job 40:3": "Then Job answered the LORD:",
- "Job 40:4": "“Behold, I am insignificant. How can I reply to You? I place my hand over my mouth.",
- "Job 40:5": "I have spoken once, but I have no answer—twice, but I have nothing to add.”",
- "Job 40:6": "Then the LORD answered Job out of the whirlwind and said:",
- "Job 40:7": "“Now brace yourself like a man; I will question you, and you shall inform Me.",
- "Job 40:8": "Would you really annul My justice? Would you condemn Me to justify yourself?",
- "Job 40:9": "Do you have an arm like God’s? Can you thunder with a voice like His?",
- "Job 40:10": "Then adorn yourself with majesty and splendor, and clothe yourself with honor and glory.",
- "Job 40:11": "Unleash the fury of your wrath; look on every proud man and bring him low.",
- "Job 40:12": "Look on every proud man and humble him; trample the wicked where they stand.",
- "Job 40:13": "Bury them together in the dust; imprison them in the grave.",
- "Job 40:14": "Then I will confess to you that your own right hand can save you.",
- "Job 40:15": "Look at Behemoth, which I made along with you. He feeds on grass like an ox.",
- "Job 40:16": "See the strength of his loins and the power in the muscles of his belly.",
- "Job 40:17": "His tail sways like a cedar; the sinews of his thighs are tightly knit.",
- "Job 40:18": "His bones are tubes of bronze; his limbs are rods of iron.",
- "Job 40:19": "He is the foremost of God’s works; only his Maker can draw the sword against him.",
- "Job 40:20": "The hills yield him their produce, while all the beasts of the field play nearby.",
- "Job 40:21": "He lies under the lotus plants, hidden among the reeds of the marsh.",
- "Job 40:22": "The lotus plants conceal him in their shade; the willows of the brook surround him.",
- "Job 40:23": "Though the river rages, Behemoth is unafraid; he remains secure, though the Jordan surges to his mouth.",
- "Job 40:24": "Can anyone capture him as he looks on, or pierce his nose with a snare?",
- "Job 41:1": "“Can you pull in Leviathan with a hook or tie down his tongue with a rope?",
- "Job 41:2": "Can you put a cord through his nose or pierce his jaw with a hook?",
- "Job 41:3": "Will he beg you for mercy or speak to you softly?",
- "Job 41:4": "Will he make a covenant with you to take him as a slave for life?",
- "Job 41:5": "Can you pet him like a bird or put him on a leash for your maidens?",
- "Job 41:6": "Will traders barter for him or divide him among the merchants?",
- "Job 41:7": "Can you fill his hide with harpoons or his head with fishing spears?",
- "Job 41:8": "If you lay a hand on him, you will remember the battle and never repeat it!",
- "Job 41:9": "Surely hope of overcoming him is false. Is not the sight of him overwhelming?",
- "Job 41:10": "No one is so fierce as to rouse Leviathan. Then who is able to stand against Me?",
- "Job 41:11": "Who has given to Me that I should repay him? Everything under heaven is Mine.",
- "Job 41:12": "I cannot keep silent about his limbs, his power and graceful form.",
- "Job 41:13": "Who can strip off his outer coat? Who can approach him with a bridle?",
- "Job 41:14": "Who can open his jaws, ringed by his fearsome teeth?",
- "Job 41:15": "His rows of scales are his pride, tightly sealed together.",
- "Job 41:16": "One scale is so near to another that no air can pass between them.",
- "Job 41:17": "They are joined to one another; they clasp and cannot be separated.",
- "Job 41:18": "His snorting flashes with light, and his eyes are like the rays of dawn.",
- "Job 41:19": "Firebrands stream from his mouth; fiery sparks shoot forth!",
- "Job 41:20": "Smoke billows from his nostrils as from a boiling pot over burning reeds.",
- "Job 41:21": "His breath sets coals ablaze, and flames pour from his mouth.",
- "Job 41:22": "Strength resides in his neck, and dismay leaps before him.",
- "Job 41:23": "The folds of his flesh are tightly joined; they are firm and immovable.",
- "Job 41:24": "His chest is as hard as a rock, as hard as a lower millstone!",
- "Job 41:25": "When Leviathan rises up, the mighty are terrified; they withdraw before his thrashing.",
- "Job 41:26": "The sword that reaches him has no effect, nor does the spear or dart or arrow.",
- "Job 41:27": "He regards iron as straw and bronze as rotten wood.",
- "Job 41:28": "No arrow can make him flee; slingstones become like chaff to him.",
- "Job 41:29": "A club is regarded as straw, and he laughs at the sound of the lance.",
- "Job 41:30": "His undersides are jagged potsherds, spreading out the mud like a threshing sledge.",
- "Job 41:31": "He makes the depths seethe like a cauldron; he makes the sea like a jar of ointment.",
- "Job 41:32": "He leaves a glistening wake behind him; one would think the deep had white hair!",
- "Job 41:33": "Nothing on earth is his equal—a creature devoid of fear!",
- "Job 41:34": "He looks down on all the haughty; he is king over all the proud.”",
+ "Job 42:1": "Then Job replied to the LORD:",
+ "Job 42:2": "“I know that You can do all things and that no plan of Yours can be thwarted.",
+ "Job 42:3": "You asked, ‘Who is this who conceals My counsel without knowledge?’ Surely I spoke of things I did not understand, things too wonderful for me to know.",
+ "Job 42:4": "You said, ‘Listen now, and I will speak. I will question you, and you shall inform Me.’",
+ "Job 42:5": "My ears had heard of You, but now my eyes have seen You.",
+ "Job 42:6": "Therefore I despise myself, and I repent in dust and ashes.”",
  "Job 42:7": "After the LORD had spoken these words to Job, He said to Eliphaz the Temanite, “My wrath is kindled against you and your two friends. For you have not spoken about Me accurately, as My servant Job has.",
  "Job 42:8": "So now, take seven bulls and seven rams, go to My servant Job, and sacrifice a burnt offering for yourselves. Then My servant Job will pray for you, for I will accept his prayer and not deal with you according to your folly. For you have not spoken accurately about Me, as My servant Job has.”",
  "Job 42:9": "So Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite went and did as the LORD had told them; and the LORD accepted Job’s prayer.",
@@ -416,15 +260,12 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Job 42:15": "No women as beautiful as Job’s daughters could be found in all the land, and their father granted them an inheritance among their brothers.",
  "Job 42:16": "After this, Job lived 140 years and saw his children and their children to the fourth generation.",
  "Job 42:17": "And so Job died, old and full of years.",
- "Psalm 8:1": "For the choirmaster. According to Gittith. A Psalm of David. O LORD, our Lord, how majestic is Your name in all the earth! You have set Your glory above the heavens.",
- "Psalm 8:2": "From the mouths of children and infants You have ordained praise on account of Your adversaries, to silence the enemy and avenger.",
  "Psalm 8:3": "When I behold Your heavens, the work of Your fingers, the moon and the stars, which You have set in place—",
  "Psalm 8:4": "what is man that You are mindful of him, or the son of man that You care for him?",
  "Psalm 8:5": "You made him a little lower than the angels; You crowned him with glory and honor.",
  "Psalm 8:6": "You made him ruler of the works of Your hands; You have placed everything under his feet:",
  "Psalm 8:7": "all sheep and oxen, and even the beasts of the field,",
  "Psalm 8:8": "the birds of the air and the fish of the sea, all that swim the paths of the seas.",
- "Psalm 8:9": "O LORD, our Lord, how majestic is Your name in all the earth!",
  "Psalm 13:1": "For the choirmaster. A Psalm of David. How long, O LORD? Will You forget me forever? How long will You hide Your face from me?",
  "Psalm 13:2": "How long must I wrestle in my soul, with sorrow in my heart each day? How long will my enemy dominate me?",
  "Psalm 13:3": "Consider me and respond, O LORD my God. Give light to my eyes, lest I sleep in death,",
@@ -432,6 +273,8 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Psalm 13:5": "But I have trusted in Your loving devotion; my heart will rejoice in Your salvation.",
  "Psalm 13:6": "I will sing to the LORD, for He has been good to me.",
  "Psalm 14:1": "For the choirmaster. Of David. The fool says in his heart, “There is no God.” They are corrupt; their acts are vile. There is no one who does good.",
+ "Psalm 14:2": "The LORD looks down from heaven upon the sons of men to see if any understand, if any seek God.",
+ "Psalm 14:3": "All have turned away, they have together become corrupt; there is no one who does good, not even one.",
  "Psalm 19:1": "For the choirmaster. A Psalm of David. The heavens declare the glory of God; the skies proclaim the work of His hands.",
  "Psalm 19:2": "Day after day they pour forth speech; night after night they reveal knowledge.",
  "Psalm 19:3": "Without speech or language, without a sound to be heard,",
@@ -443,18 +286,49 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Psalm 19:9": "The fear of the LORD is pure, enduring forever; the judgments of the LORD are true, being altogether righteous.",
  "Psalm 19:10": "They are more precious than gold, than much pure gold; they are sweeter than honey, than honey from the comb.",
  "Psalm 19:11": "By them indeed Your servant is warned; in keeping them is great reward.",
- "Psalm 19:12": "Who can discern his own errors? Cleanse me from my hidden faults.",
- "Psalm 19:13": "Keep Your servant also from willful sins; may they not rule over me. Then I will be blameless and cleansed of great transgression.",
- "Psalm 19:14": "May the words of my mouth and the meditation of my heart be pleasing in Your sight, O LORD, my Rock and my Redeemer.",
- "Psalm 40:6": "Sacrifice and offering You did not desire, but my ears You have opened. Burnt offerings and sin offerings You did not require.",
- "Psalm 40:7": "Then I said, “Here I am, I have come—it is written about me in the scroll:",
- "Psalm 40:8": "I delight to do Your will, O my God; Your law is within my heart.”",
+ "Psalm 22:1": "For the choirmaster. To the tune of “The Doe of the Dawn.” A Psalm of David. My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning?",
+ "Psalm 22:2": "I cry out by day, O my God, but You do not answer, and by night, but I have no rest.",
+ "Psalm 22:3": "Yet You are holy, enthroned on the praises of Israel.",
+ "Psalm 22:4": "In You our fathers trusted; they trusted and You delivered them.",
+ "Psalm 22:5": "They cried out to You and were set free; they trusted in You and were not disappointed.",
+ "Psalm 22:6": "But I am a worm and not a man, scorned by men and despised by the people.",
+ "Psalm 22:7": "All who see me mock me; they sneer and shake their heads:",
+ "Psalm 22:8": "“He trusts in the LORD, let the LORD deliver him; let the LORD rescue him, since He delights in him.”",
+ "Psalm 22:9": "Yet You brought me forth from the womb; You made me secure at my mother’s breast.",
+ "Psalm 22:10": "From birth I was cast upon You; from my mother’s womb You have been my God.",
+ "Psalm 22:11": "Be not far from me, for trouble is near and there is no one to help.",
+ "Psalm 22:12": "Many bulls surround me; strong bulls of Bashan encircle me.",
+ "Psalm 22:13": "They open their jaws against me like lions that roar and maul.",
+ "Psalm 22:14": "I am poured out like water, and all my bones are disjointed. My heart is like wax; it melts away within me.",
+ "Psalm 22:15": "My strength is dried up like a potsherd, and my tongue sticks to the roof of my mouth. You lay me in the dust of death.",
+ "Psalm 22:16": "For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet.",
+ "Psalm 22:17": "I can count all my bones; they stare and gloat over me.",
+ "Psalm 22:18": "They divide my garments among them and cast lots for my clothing.",
+ "Psalm 22:19": "But You, O LORD, be not far off; O my Strength, come quickly to help me.",
+ "Psalm 22:20": "Deliver my soul from the sword, my precious life from the power of wild dogs.",
+ "Psalm 22:21": "Save me from the mouth of the lion; at the horns of the wild oxen You have answered me!",
+ "Psalm 22:22": "I will proclaim Your name to my brothers; I will praise You in the assembly.",
+ "Psalm 22:23": "You who fear the LORD, praise Him! All descendants of Jacob, honor Him! All offspring of Israel, revere Him!",
+ "Psalm 22:24": "For He has not despised or detested the torment of the afflicted. He has not hidden His face from him, but has attended to his cry for help.",
+ "Psalm 22:25": "My praise for You resounds in the great assembly; I will fulfill my vows before those who fear You.",
+ "Psalm 22:26": "The poor will eat and be satisfied; those who seek the LORD will praise Him. May your hearts live forever!",
+ "Psalm 22:27": "All the ends of the earth will remember and turn to the LORD. All the families of the nations will bow down before Him.",
+ "Psalm 22:28": "For dominion belongs to the LORD and He rules over the nations.",
+ "Psalm 22:29": "All the rich of the earth will feast and worship; all who go down to the dust will kneel before Him—even those unable to preserve their lives.",
+ "Psalm 22:30": "Posterity will serve Him; they will declare the Lord to a new generation.",
+ "Psalm 22:31": "They will come and proclaim His righteousness to a people yet unborn—all that He has done.",
+ "Psalm 27:4": "One thing I have asked of the LORD; this is what I desire: to dwell in the house of the LORD all the days of my life, to gaze on the beauty of the LORD and seek Him in His temple.",
  "Psalm 42:1": "For the choirmaster. A Maskil of the sons of Korah. As the deer pants for streams of water, so my soul longs after You, O God.",
  "Psalm 42:2": "My soul thirsts for God, the living God. When shall I come and appear in God’s presence?",
- "Psalm 44:23": "Wake up, O Lord! Why are You sleeping? Arise! Do not reject us forever.",
- "Psalm 44:24": "Why do You hide Your face and forget our affliction and oppression?",
- "Psalm 44:25": "For our soul has sunk to the dust; our bodies cling to the earth.",
- "Psalm 44:26": "Rise up; be our help! Redeem us on account of Your loving devotion.",
+ "Psalm 42:3": "My tears have been my food both day and night, while men ask me all day long, “Where is your God?”",
+ "Psalm 42:4": "These things come to mind as I pour out my soul: how I walked with the multitude, leading the festive procession to the house of God with shouts of joy and praise.",
+ "Psalm 42:5": "Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him for the salvation of His presence.",
+ "Psalm 42:6": "O my God, my soul despairs within me. Therefore I remember You from the land of Jordan and the peaks of Hermon—even from Mount Mizar.",
+ "Psalm 42:7": "Deep calls to deep in the roar of Your waterfalls; all Your breakers and waves have rolled over me.",
+ "Psalm 42:8": "The LORD decrees His loving devotion by day, and at night His song is with me as a prayer to the God of my life.",
+ "Psalm 42:9": "I say to God my Rock, “Why have You forgotten me? Why must I walk in sorrow because of the enemy’s oppression?”",
+ "Psalm 42:10": "Like the crushing of my bones, my enemies taunt me, while they say to me all day long, “Where is your God?”",
+ "Psalm 42:11": "Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him, my Savior and my God.",
  "Psalm 88:1": "A song. A Psalm of the sons of Korah. For the choirmaster. According to Mahalath Leannoth. A Maskil of Heman the Ezrahite. O LORD, the God of my salvation, day and night I cry out before You.",
  "Psalm 88:2": "May my prayer come before You; incline Your ear to my cry.",
  "Psalm 88:3": "For my soul is full of troubles, and my life draws near to Sheol.",
@@ -473,109 +347,147 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Psalm 88:16": "Your wrath has swept over me; Your terrors have destroyed me.",
  "Psalm 88:17": "All day long they engulf me like water; they enclose me on every side.",
  "Psalm 88:18": "You have removed my beloved and my friend; darkness is my closest companion.",
- "Psalm 104:1": "Bless the LORD, O my soul! O LORD my God, You are very great; You are clothed with splendor and majesty.",
- "Psalm 104:2": "He wraps Himself in light as with a garment; He stretches out the heavens like a tent,",
- "Psalm 104:3": "laying the beams of His chambers in the waters above, making the clouds His chariot, walking on the wings of the wind.",
- "Psalm 104:4": "He makes the winds His messengers, flames of fire His servants.",
- "Psalm 104:5": "He set the earth on its foundations, never to be moved.",
- "Psalm 104:6": "You covered it with the deep like a garment; the waters stood above the mountains.",
- "Psalm 104:7": "At Your rebuke the waters fled; at the sound of Your thunder they hurried away—",
- "Psalm 104:8": "the mountains rose and the valleys sank to the place You assigned for them—",
- "Psalm 104:9": "You set a boundary they cannot cross, that they may never again cover the earth.",
- "Psalm 104:10": "He sends forth springs in the valleys; they flow between the mountains.",
- "Psalm 104:11": "They give drink to every beast of the field; the wild donkeys quench their thirst.",
- "Psalm 104:12": "The birds of the air nest beside the springs; they sing among the branches.",
- "Psalm 104:13": "He waters the mountains from His chambers; the earth is satisfied by the fruit of His works.",
- "Psalm 104:14": "He makes the grass grow for the livestock and provides crops for man to cultivate, bringing forth food from the earth:",
- "Psalm 104:15": "wine that gladdens the heart of man, oil that makes his face to shine, and bread that sustains his heart.",
- "Psalm 104:16": "The trees of the LORD have their fill, the cedars of Lebanon that He planted,",
- "Psalm 104:17": "where the birds build their nests; the stork makes her home in the cypresses.",
- "Psalm 104:18": "The high mountains are for the wild goats, the cliffs a refuge for the rock badgers.",
- "Psalm 104:19": "He made the moon to mark the seasons; the sun knows when to set.",
- "Psalm 104:20": "You bring darkness, and it becomes night, when all the beasts of the forest prowl.",
- "Psalm 104:21": "The young lions roar for their prey and seek their food from God.",
- "Psalm 104:22": "The sun rises, and they withdraw; they lie down in their dens.",
- "Psalm 104:23": "Man goes forth to his work and to his labor until evening.",
- "Psalm 104:24": "How many are Your works, O LORD! In wisdom You have made them all; the earth is full of Your creatures.",
- "Psalm 104:25": "Here is the sea, vast and wide, teeming with creatures beyond number, living things both great and small.",
- "Psalm 104:26": "There the ships pass, and Leviathan, which You formed to frolic there.",
- "Psalm 104:27": "All creatures look to You to give them their food in due season.",
- "Psalm 104:28": "When You give it to them, they gather it up; when You open Your hand, they are satisfied with good things.",
- "Psalm 104:29": "When You hide Your face, they are terrified; when You take away their breath, they die and return to dust.",
- "Psalm 104:30": "When You send Your Spirit, they are created, and You renew the face of the earth.",
- "Psalm 104:31": "May the glory of the LORD endure forever; may the LORD rejoice in His works.",
- "Psalm 104:32": "He looks on the earth, and it trembles; He touches the mountains, and they smolder.",
- "Psalm 104:33": "I will sing to the LORD all my life; I will sing praise to my God while I have my being.",
- "Psalm 104:34": "May my meditation be pleasing to Him, for I rejoice in the LORD.",
- "Psalm 104:35": "May sinners vanish from the earth and the wicked be no more. Bless the LORD, O my soul. Hallelujah!",
- "Psalm 115:4": "Their idols are silver and gold, made by the hands of men.",
- "Psalm 115:5": "They have mouths, but cannot speak; they have eyes, but cannot see;",
- "Psalm 115:6": "they have ears, but cannot hear; they have noses, but cannot smell;",
- "Psalm 115:7": "they have hands, but cannot feel; they have feet, but cannot walk; they cannot even clear their throats.",
- "Psalm 115:8": "Those who make them become like them, as do all who trust in them.",
+ "Psalm 90:2": "Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God.",
+ "Psalm 96:13": "before the LORD, for He is coming—He is coming to judge the earth. He will judge the world in righteousness and the peoples in His faithfulness.",
+ "Psalm 100:5": "For the LORD is good, and His loving devotion endures forever; His faithfulness continues to all generations.",
  "Psalm 139:13": "For You formed my inmost being; You knit me together in my mother’s womb.",
  "Psalm 139:14": "I praise You, for I am fearfully and wonderfully made. Marvelous are Your works, and I know this very well.",
  "Psalm 139:15": "My frame was not hidden from You when I was made in secret, when I was woven together in the depths of the earth.",
  "Psalm 139:16": "Your eyes saw my unformed body; all my days were written in Your book and ordained for me before one of them came to be.",
- "Psalm 145:17": "The LORD is righteous in all His ways and kind in all His deeds.",
- "Psalm 147:3": "He heals the brokenhearted and binds up their wounds.",
+ "Psalm 139:23": "Search me, O God, and know my heart; test me and know my concerns.",
+ "Psalm 139:24": "See if there is any offensive way in me; lead me in the way everlasting.",
  "Psalm 147:5": "Great is our Lord, and mighty in power; His understanding has no limit.",
- "Proverbs 1:7": "The fear of the LORD is the beginning of knowledge, but fools despise wisdom and discipline.",
- "Proverbs 3:19": "The LORD founded the earth by wisdom and established the heavens by understanding.",
- "Proverbs 3:20": "By His knowledge the watery depths were broken open, and the clouds dripped with dew.",
- "Proverbs 15:23": "A man takes joy in a fitting reply—and how good is a timely word!",
+ "Proverbs 8:27": "I was there when He established the heavens, when He inscribed a circle on the face of the deep,",
+ "Proverbs 8:28": "when He established the clouds above, when the fountains of the deep gushed forth,",
+ "Proverbs 8:29": "when He set a boundary for the sea, so that the waters would not surpass His command, when He marked out the foundations of the earth.",
+ "Proverbs 8:30": "Then I was a skilled craftsman at His side, and His delight day by day, rejoicing always in His presence.",
+ "Proverbs 8:31": "I was rejoicing in His whole world, delighting together in the sons of men.",
+ "Proverbs 15:1": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
+ "Proverbs 18:2": "A fool does not delight in understanding, but only in airing his opinions.",
  "Proverbs 18:13": "He who answers a matter before he hears it—this is folly and disgrace to him.",
- "Proverbs 18:17": "The first to state his case seems right until another comes and cross-examines him.",
  "Ecclesiastes 1:2": "“Futility of futilities,” says the Teacher, “futility of futilities! Everything is futile!”",
+ "Ecclesiastes 1:3": "What does a man gain from all his labor, at which he toils under the sun?",
  "Ecclesiastes 3:7": "a time to tear and a time to mend, a time to be silent and a time to speak,",
- "Ecclesiastes 12:7": "before the dust returns to the ground from which it came and the spirit returns to God who gave it.",
- "Isaiah 1:15": "When you spread out your hands in prayer, I will hide My eyes from you; even though you multiply your prayers, I will not listen. Your hands are covered with blood.",
- "Isaiah 1:16": "Wash and cleanse yourselves. Remove your evil deeds from My sight. Stop doing evil!",
- "Isaiah 1:17": "Learn to do right; seek justice and correct the oppressor. Defend the fatherless and plead the case of the widow.”",
+ "Ecclesiastes 3:11": "He has made everything beautiful in its time. He has also set eternity in the hearts of men, yet they cannot fathom the work that God has done from beginning to end.",
+ "Ecclesiastes 12:13": "When all has been heard, the conclusion of the matter is this: Fear God and keep His commandments, because this is the whole duty of man.",
+ "Ecclesiastes 12:14": "For God will bring every deed into judgment, along with every hidden thing, whether good or evil.",
  "Isaiah 1:18": "“Come now, let us reason together,” says the LORD. “Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
- "Isaiah 40:1": "“Comfort, comfort My people,” says your God.",
- "Isaiah 40:2": "“Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the LORD double for all her sins.”",
- "Isaiah 40:3": "A voice of one calling: “Prepare the way for the LORD in the wilderness; make a straight highway for our God in the desert.",
- "Isaiah 40:4": "Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain.",
- "Isaiah 40:5": "And the glory of the LORD will be revealed, and all humanity together will see it.” For the mouth of the LORD has spoken.",
- "Isaiah 40:6": "A voice says, “Cry out!” And I asked, “What should I cry out?” “All flesh is like grass, and all its glory like the flowers of the field.",
- "Isaiah 40:7": "The grass withers and the flowers fall when the breath of the LORD blows on them; indeed, the people are grass.",
+ "Isaiah 2:2": "In the last days the mountain of the house of the LORD will be established as the chief of the mountains; it will be raised above the hills, and all nations will stream to it.",
+ "Isaiah 2:3": "And many peoples will come and say: “Come, let us go up to the mountain of the LORD, to the house of the God of Jacob. He will teach us His ways so that we may walk in His paths.” For the law will go forth from Zion, and the word of the LORD from Jerusalem.",
+ "Isaiah 2:4": "Then He will judge between the nations and arbitrate for many peoples. They will beat their swords into plowshares and their spears into pruning hooks. Nation will no longer take up the sword against nation, nor train anymore for war.",
+ "Isaiah 7:14": "Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel.",
+ "Isaiah 11:6": "The wolf will live with the lamb, and the leopard will lie down with the goat; the calf and young lion and fatling will be together, and a little child will lead them.",
+ "Isaiah 11:7": "The cow will graze with the bear, their young will lie down together, and the lion will eat straw like the ox.",
+ "Isaiah 11:8": "The infant will play by the cobra’s den, and the toddler will reach into the viper’s nest.",
+ "Isaiah 11:9": "They will neither harm nor destroy on all My holy mountain, for the earth will be full of the knowledge of the LORD as the sea is full of water.",
  "Isaiah 40:8": "The grass withers and the flowers fall, but the word of our God stands forever.”",
- "Isaiah 40:9": "Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up, do not be afraid! Say to the cities of Judah, “Here is your God!”",
- "Isaiah 40:10": "Behold, the Lord GOD comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him.",
- "Isaiah 40:11": "He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.",
- "Isaiah 40:21": "Do you not know? Have you not heard? Has it not been declared to you from the beginning? Have you not understood since the foundation of the earth?",
- "Isaiah 40:22": "He sits enthroned above the circle of the earth; its dwellers are like grasshoppers. He stretches out the heavens like a curtain, and spreads them out like a tent to dwell in.",
- "Isaiah 40:23": "He brings the princes to nothing and makes the rulers of the earth meaningless.",
- "Isaiah 40:24": "No sooner are they planted, no sooner are they sown, no sooner have their stems taken root in the ground, than He blows on them and they wither, and a whirlwind sweeps them away like stubble.",
- "Isaiah 40:25": "“To whom will you liken Me, or who is My equal?” asks the Holy One.",
- "Isaiah 40:26": "Lift up your eyes on high: Who created all these? He leads forth the starry host by number; He calls each one by name. Because of His great power and mighty strength, not one of them is missing.",
- "Jeremiah 7:8": "But look, you keep trusting in deceptive words to no avail.",
- "Jeremiah 7:9": "Will you steal and murder, commit adultery and perjury, burn incense to Baal, and follow other gods that you have not known,",
- "Jeremiah 7:10": "and then come and stand before Me in this house, which bears My Name, and say, ‘We are delivered, so we can continue with all these abominations’?",
- "Jeremiah 7:11": "Has this house, which bears My Name, become a den of robbers in your sight? Yes, I too have seen it, declares the LORD.",
+ "Isaiah 40:12": "Who has measured the waters in the hollow of his hand, or marked off the heavens with the span of his hand? Who has held the dust of the earth in a basket, or weighed the mountains on a scale and the hills with a balance?",
+ "Isaiah 40:13": "Who has directed the Spirit of the LORD, or informed Him as His counselor?",
+ "Isaiah 40:14": "Whom did He consult to enlighten Him, and who taught Him the paths of justice? Who imparted knowledge to Him and showed Him the way of understanding?",
+ "Isaiah 40:28": "Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth. He will not grow tired or weary; His understanding is beyond searching out.",
+ "Isaiah 44:15": "It serves as fuel for man. He takes some of it to warm himself, and he kindles a fire and bakes his bread. He also fashions it into a god and worships it; he makes an idol and bows down to it.",
+ "Isaiah 44:16": "He burns half of it in the fire, and he roasts meat on that half. He eats the roast and is satisfied. Indeed, he warms himself and says, “Ah! I am warm; I see the fire.”",
+ "Isaiah 44:17": "From the rest he makes a god, his graven image. He bows down to it and worships; he prays to it and says, “Save me, for you are my god.”",
+ "Isaiah 44:18": "They do not comprehend or discern, for He has shut their eyes so they cannot see and closed their minds so they cannot understand.",
+ "Isaiah 44:19": "And no one considers in his heart, no one has the knowledge or insight to say, “I burned half of it in the fire, and I baked bread on its coals; I roasted meat and I ate. Shall I make something detestable with the rest of it? Shall I bow down to a block of wood?”",
+ "Isaiah 44:20": "He feeds on ashes. His deluded heart has led him astray, and he cannot deliver himself or say, “Is not this thing in my right hand a lie?”",
+ "Isaiah 45:1": "This is what the LORD says to Cyrus His anointed, whose right hand I have grasped to subdue nations before him, to disarm kings, to open the doors before him, so that the gates will not be shut:",
+ "Isaiah 45:2": "“I will go before you and level the mountains; I will break down the gates of bronze and cut through the bars of iron.",
+ "Isaiah 45:3": "I will give you the treasures of darkness and the riches hidden in secret places, so that you may know that I am the LORD, the God of Israel, who calls you by name.",
+ "Isaiah 45:4": "For the sake of Jacob My servant and Israel My chosen one, I call you by name; I have given you a title of honor, though you have not known Me.",
+ "Isaiah 45:5": "I am the LORD, and there is no other; there is no God but Me. I will equip you for battle, though you have not known Me,",
+ "Isaiah 45:6": "so that all may know, from where the sun rises to where it sets, that there is none but Me; I am the LORD, and there is no other.",
+ "Isaiah 45:7": "I form the light and create the darkness; I bring prosperity and create calamity. I, the LORD, do all these things.",
+ "Isaiah 45:8": "Drip down, O heavens, from above, and let the skies pour down righteousness. Let the earth open up that salvation may sprout and righteousness spring up with it; I, the LORD, have created it.",
+ "Isaiah 45:9": "Woe to him who quarrels with his Maker—one clay pot among many. Does the clay ask the potter, ‘What are you making?’ Does your work say, ‘He has no hands’?",
+ "Isaiah 45:10": "Woe to him who says to his father, ‘What have you begotten?’ or to his mother, ‘What have you brought forth?’”",
+ "Isaiah 45:11": "Thus says the LORD, the Holy One of Israel, and its Maker: “Concerning things to come, do you question Me about My sons, or instruct Me in the work of My hands?",
+ "Isaiah 45:12": "It is I who made the earth and created man upon it. It was My hands that stretched out the heavens, and I ordained all their host.",
+ "Isaiah 45:13": "I will raise up Cyrus in righteousness, and I will make all his ways straight. He will rebuild My city and set My exiles free, but not for payment or reward, says the LORD of Hosts.”",
+ "Isaiah 45:14": "This is what the LORD says: “The products of Egypt and the merchandise of Cush, along with the Sabeans, men of stature, will come over to you and will be yours; they will trudge behind you; they will come over in chains and bow down to you. They will confess to you: ‘God is indeed with you, and there is no other; there is no other God.’”",
+ "Isaiah 45:15": "Truly You are a God who hides Himself, O God of Israel, the Savior.",
+ "Isaiah 45:23": "By Myself I have sworn; truth has gone out from My mouth, a word that will not be revoked: Every knee will bow before Me, every tongue will swear allegiance.",
+ "Isaiah 46:9": "Remember what happened long ago, for I am God, and there is no other; I am God, and there is none like Me.",
+ "Isaiah 52:13": "Behold, My Servant will prosper; He will be raised and lifted up and highly exalted.",
+ "Isaiah 52:14": "Just as many were appalled at Him—His appearance was disfigured beyond that of any man, and His form was marred beyond human likeness—",
+ "Isaiah 52:15": "so He will sprinkle many nations. Kings will shut their mouths because of Him. For they will see what they have not been told, and they will understand what they have not heard.",
+ "Isaiah 53:1": "Who has believed our message? And to whom has the arm of the LORD been revealed?",
+ "Isaiah 53:2": "He grew up before Him like a tender shoot, and like a root out of dry ground. He had no stately form or majesty to attract us, no beauty that we should desire Him.",
+ "Isaiah 53:3": "He was despised and rejected by men, a man of sorrows, acquainted with grief. Like one from whom men hide their faces, He was despised, and we esteemed Him not.",
+ "Isaiah 53:4": "Surely He took up our infirmities and carried our sorrows; yet we considered Him stricken, struck down by God, and afflicted.",
+ "Isaiah 53:5": "But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.",
+ "Isaiah 53:6": "We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all.",
+ "Isaiah 53:7": "He was oppressed and afflicted, yet He did not open His mouth. He was led like a lamb to the slaughter, and as a sheep before her shearers is silent, so He did not open His mouth.",
+ "Isaiah 53:8": "By oppression and judgment He was taken away, and who can recount His descendants? For He was cut off from the land of the living; He was stricken for the transgression of My people.",
+ "Isaiah 53:9": "He was assigned a grave with the wicked, and with a rich man in His death, although He had done no violence, nor was any deceit in His mouth.",
+ "Isaiah 53:10": "Yet it was the LORD’s will to crush Him and to cause Him to suffer; and when His soul is made a guilt offering, He will see His offspring, He will prolong His days, and the good pleasure of the LORD will prosper in His hand.",
+ "Isaiah 53:11": "After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities.",
+ "Isaiah 53:12": "Therefore I will allot Him a portion with the great, and He will divide the spoils with the strong, because He has poured out His life unto death, and He was numbered with the transgressors. Yet He bore the sin of many and made intercession for the transgressors.",
+ "Jeremiah 29:4": "This is what the LORD of Hosts, the God of Israel, says to all the exiles who were carried away from Jerusalem to Babylon:",
+ "Jeremiah 29:5": "“Build houses and settle down. Plant gardens and eat their produce.",
+ "Jeremiah 29:6": "Take wives and have sons and daughters. Take wives for your sons and give your daughters in marriage, so that they too may have sons and daughters. Multiply there; do not decrease.",
  "Jeremiah 29:7": "Seek the prosperity of the city to which I have sent you as exiles. Pray to the LORD on its behalf, for if it prospers, you too will prosper.”",
- "Jeremiah 29:10": "For this is what the LORD says: “When Babylon’s seventy years are complete, I will attend to you and confirm My promise to restore you to this place.",
- "Jeremiah 29:11": "For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you, to give you a future and a hope.",
- "Jeremiah 29:12": "Then you will call upon Me and come and pray to Me, and I will listen to you.",
- "Jeremiah 29:13": "You will seek Me and find Me when you search for Me with all your heart.",
- "Jeremiah 29:14": "I will be found by you, declares the LORD, and I will restore you from captivity and gather you from all the nations and places to which I have banished you, declares the LORD. I will restore you to the place from which I sent you into exile.”",
+ "Ezekiel 34:1": "Then the word of the LORD came to me, saying,",
+ "Ezekiel 34:2": "“Son of man, prophesy against the shepherds of Israel. Prophesy and tell them that this is what the Lord GOD says: ‘Woe to the shepherds of Israel, who only feed themselves! Should not the shepherds feed their flock?",
+ "Ezekiel 34:3": "You eat the fat, wear the wool, and butcher the fattened sheep, but you do not feed the flock.",
+ "Ezekiel 34:4": "You have not strengthened the weak, healed the sick, bound up the injured, brought back the strays, or searched for the lost. Instead, you have ruled them with violence and cruelty.",
+ "Ezekiel 34:5": "They were scattered for lack of a shepherd, and when they were scattered they became food for all the wild beasts.",
+ "Ezekiel 34:6": "My flock went astray on all the mountains and every high hill. They were scattered over the face of all the earth, with no one to search for them or seek them out.’",
+ "Ezekiel 34:7": "Therefore, you shepherds, hear the word of the LORD:",
+ "Ezekiel 34:8": "‘As surely as I live, declares the Lord GOD, because My flock lacks a shepherd and has become prey and food for every wild beast, and because My shepherds did not search for My flock but fed themselves instead,",
+ "Ezekiel 34:9": "therefore, you shepherds, hear the word of the LORD!’",
+ "Ezekiel 34:10": "This is what the Lord GOD says: ‘Behold, I am against the shepherds, and I will demand from them My flock and remove them from tending the flock, so that they can no longer feed themselves. For I will deliver My flock from their mouths, and it will no longer be food for them.’",
+ "Ezekiel 34:11": "For this is what the Lord GOD says: ‘Behold, I Myself will search for My flock and seek them out.",
+ "Ezekiel 34:12": "As a shepherd looks for his scattered sheep when he is among the flock, so I will look for My flock. I will rescue them from all the places to which they were scattered on a day of clouds and darkness.",
+ "Ezekiel 34:13": "I will bring them out from the peoples, gather them from the countries, and bring them into their own land. I will feed them on the mountains of Israel, in the ravines, and in all the settlements of the land.",
+ "Ezekiel 34:14": "I will feed them in good pasture, and the lofty mountains of Israel will be their grazing land. There they will lie down in a good grazing land; they will feed in rich pasture on the mountains of Israel.",
+ "Ezekiel 34:15": "I will tend My flock and make them lie down, declares the Lord GOD.",
+ "Ezekiel 34:16": "I will seek the lost, bring back the strays, bind up the broken, and strengthen the weak; but the sleek and strong I will destroy. I will shepherd them with justice.’",
+ "Ezekiel 36:26": "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh.",
+ "Ezekiel 36:27": "And I will put My Spirit within you and cause you to walk in My statutes and to carefully observe My ordinances.",
  "Hosea 11:1": "When Israel was a child, I loved him, and out of Egypt I called My son.",
+ "Jonah 4:11": "So should I not care about the great city of Nineveh, which has more than 120,000 people who cannot tell their right hand from their left, and many cattle as well?”",
+ "Micah 5:2": "But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel—One whose origins are of old, from the days of eternity.",
  "Micah 6:8": "He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?",
+ "Habakkuk 3:17": "Though the fig tree does not bud and no fruit is on the vines, though the olive crop fails and the fields produce no food, though the sheep are cut off from the fold and no cattle are in the stalls,",
+ "Habakkuk 3:18": "yet I will exult in the LORD; I will rejoice in the God of my salvation!",
+ "Habakkuk 3:19": "GOD the Lord is my strength; He makes my feet like those of a deer; He makes me walk upon the heights! For the choirmaster. With stringed instruments.",
+ "Malachi 3:6": "“Because I, the LORD, do not change, you descendants of Jacob have not been destroyed.",
+ "Matthew 1:22": "All this took place to fulfill what the Lord had said through the prophet:",
+ "Matthew 1:23": "“Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us”).",
+ "Matthew 2:5": "“In Bethlehem in Judea,” they replied, “for this is what the prophet has written:",
+ "Matthew 2:6": "‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for out of you will come a ruler who will be the shepherd of My people Israel.’”",
  "Matthew 2:15": "where he stayed until the death of Herod. This fulfilled what the Lord had spoken through the prophet: “Out of Egypt I called My Son.”",
- "Matthew 3:16": "As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him.",
- "Matthew 3:17": "And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!”",
- "Matthew 4:8": "Again, the devil took Him to a very high mountain and showed Him all the kingdoms of the world and their glory.",
- "Matthew 4:9": "“All this I will give You,” he said, “if You will fall down and worship me.”",
- "Matthew 4:10": "“Away from Me, Satan!” Jesus told him. “For it is written: ‘Worship the Lord your God and serve Him only.’”",
  "Matthew 5:9": "Blessed are the peacemakers, for they will be called sons of God.",
+ "Matthew 5:14": "You are the light of the world. A city on a hill cannot be hidden.",
+ "Matthew 5:15": "Neither do people light a lamp and put it under a basket. Instead, they set it on a stand, and it gives light to everyone in the house.",
+ "Matthew 5:16": "In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven.",
  "Matthew 5:17": "Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them.",
  "Matthew 5:18": "For I tell you truly, until heaven and earth pass away, not a single jot, not a stroke of a pen, will disappear from the Law until everything is accomplished.",
  "Matthew 5:43": "You have heard that it was said, ‘Love your neighbor’ and ‘Hate your enemy.’",
  "Matthew 5:44": "But I tell you, love your enemies and pray for those who persecute you,",
  "Matthew 5:45": "that you may be sons of your Father in heaven. He causes His sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous.",
+ "Matthew 5:46": "If you love those who love you, what reward will you get? Do not even tax collectors do the same?",
+ "Matthew 5:47": "And if you greet only your brothers, what are you doing more than others? Do not even Gentiles do the same?",
  "Matthew 5:48": "Be perfect, therefore, as your heavenly Father is perfect.",
+ "Matthew 6:6": "But when you pray, go into your inner room, shut your door, and pray to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you.",
+ "Matthew 6:7": "And when you pray, do not babble on like pagans, for they think that by their many words they will be heard.",
+ "Matthew 6:8": "Do not be like them, for your Father knows what you need before you ask Him.",
+ "Matthew 6:9": "So then, this is how you should pray: ‘Our Father in heaven, hallowed be Your name.",
+ "Matthew 6:10": "Your kingdom come, Your will be done, on earth as it is in heaven.",
  "Matthew 6:11": "Give us this day our daily bread.",
+ "Matthew 6:12": "And forgive us our debts, as we also have forgiven our debtors.",
+ "Matthew 6:13": "And lead us not into temptation, but deliver us from the evil one.’",
+ "Matthew 6:25": "Therefore I tell you, do not worry about your life, what you will eat or drink; or about your body, what you will wear. Is not life more than food, and the body more than clothes?",
+ "Matthew 6:26": "Look at the birds of the air: They do not sow or reap or gather into barns, and yet your heavenly Father feeds them. Are you not much more valuable than they?",
+ "Matthew 6:27": "Who of you by worrying can add a single hour to his life?",
+ "Matthew 6:28": "And why do you worry about clothes? Consider how the lilies of the field grow: They do not labor or spin.",
+ "Matthew 6:29": "Yet I tell you that not even Solomon in all his glory was adorned like one of these.",
+ "Matthew 6:30": "If that is how God clothes the grass of the field, which is here today and tomorrow is thrown into the furnace, will He not much more clothe you, O you of little faith?",
+ "Matthew 6:31": "Therefore do not worry, saying, ‘What shall we eat?’ or ‘What shall we drink?’ or ‘What shall we wear?’",
+ "Matthew 6:32": "For the Gentiles strive after all these things, and your heavenly Father knows that you need them.",
+ "Matthew 6:33": "But seek first the kingdom of God and His righteousness, and all these things will be added unto you.",
+ "Matthew 6:34": "Therefore do not worry about tomorrow, for tomorrow will worry about itself. Today has enough trouble of its own.",
  "Matthew 7:3": "Why do you look at the speck in your brother’s eye but fail to notice the beam in your own eye?",
  "Matthew 7:4": "How can you say to your brother, ‘Let me take the speck out of your eye,’ while there is still a beam in your own eye?",
  "Matthew 7:5": "You hypocrite! First take the beam out of your own eye, and then you will see clearly to remove the speck from your brother’s eye.",
@@ -585,18 +497,51 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Matthew 7:18": "A good tree cannot bear bad fruit, and a bad tree cannot bear good fruit.",
  "Matthew 7:19": "Every tree that does not bear good fruit is cut down and thrown into the fire.",
  "Matthew 7:20": "So then, by their fruit you will recognize them.",
- "Matthew 7:21": "Not everyone who says to Me, ‘Lord, Lord,’ will enter the kingdom of heaven, but only he who does the will of My Father in heaven.",
- "Matthew 7:22": "Many will say to Me on that day, ‘Lord, Lord, did we not prophesy in Your name, and in Your name drive out demons and perform many miracles?’",
- "Matthew 7:23": "Then I will tell them plainly, ‘I never knew you; depart from Me, you workers of lawlessness!’",
  "Matthew 10:28": "Do not be afraid of those who kill the body but cannot kill the soul. Instead, fear the One who can destroy both soul and body in hell.",
+ "Matthew 11:2": "Meanwhile John heard in prison about the works of Christ, and he sent his disciples",
+ "Matthew 11:3": "to ask Him, “Are You the One who was to come, or should we look for someone else?”",
+ "Matthew 11:4": "Jesus replied, “Go back and report to John what you hear and see:",
+ "Matthew 11:5": "The blind receive sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the good news is preached to the poor.",
+ "Matthew 11:6": "Blessed is the one who does not fall away on account of Me.”",
  "Matthew 11:28": "Come to Me, all you who are weary and burdened, and I will give you rest.",
  "Matthew 11:29": "Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls.",
  "Matthew 11:30": "For My yoke is easy and My burden is light.”",
+ "Matthew 12:25": "Knowing their thoughts, Jesus said to them, “Every kingdom divided against itself will be laid waste, and every city or household divided against itself will not stand.",
+ "Matthew 12:26": "If Satan drives out Satan, he is divided against himself. How then can his kingdom stand?",
+ "Matthew 12:27": "And if I drive out demons by Beelzebul, by whom do your sons drive them out? So then, they will be your judges.",
+ "Matthew 12:28": "But if I drive out demons by the Spirit of God, then the kingdom of God has come upon you.",
+ "Matthew 14:33": "Then those who were in the boat worshiped Him, saying, “Truly You are the Son of God!”",
+ "Matthew 16:13": "When Jesus came to the region of Caesarea Philippi, He questioned His disciples: “Who do people say the Son of Man is?”",
+ "Matthew 16:14": "They replied, “Some say John the Baptist; others say Elijah; and still others, Jeremiah or one of the prophets.”",
+ "Matthew 16:15": "“But what about you?” Jesus asked. “Who do you say I am?”",
+ "Matthew 16:16": "Simon Peter answered, “You are the Christ, the Son of the living God.”",
+ "Matthew 16:17": "Jesus replied, “Blessed are you, Simon son of Jonah! For this was not revealed to you by flesh and blood, but by My Father in heaven.",
  "Matthew 16:18": "And I tell you that you are Peter, and on this rock I will build My church, and the gates of Hades will not prevail against it.",
+ "Matthew 16:19": "I will give you the keys of the kingdom of heaven. Whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.”",
+ "Matthew 18:1": "At that time the disciples came to Jesus and asked, “Who then is the greatest in the kingdom of heaven?”",
+ "Matthew 18:2": "Jesus invited a little child to stand among them.",
+ "Matthew 18:3": "“Truly I tell you,” He said, “unless you change and become like little children, you will never enter the kingdom of heaven.",
+ "Matthew 18:4": "Therefore, whoever humbles himself like this little child is the greatest in the kingdom of heaven.",
+ "Matthew 18:5": "And whoever welcomes a little child like this in My name welcomes Me.",
  "Matthew 18:6": "But if anyone causes one of these little ones who believe in Me to stumble, it would be better for him to have a large millstone hung around his neck and to be drowned in the depths of the sea.",
+ "Matthew 18:7": "Woe to the world for the causes of sin. These stumbling blocks must come, but woe to the man through whom they come!",
+ "Matthew 18:8": "If your hand or your foot causes you to sin, cut it off and throw it away. It is better for you to enter life crippled or lame than to have two hands and two feet and be thrown into the eternal fire.",
+ "Matthew 18:9": "And if your eye causes you to sin, gouge it out and throw it away. It is better for you to enter life with one eye than to have two eyes and be thrown into the fire of hell.",
+ "Matthew 18:10": "See that you do not look down on any of these little ones. For I tell you that their angels in heaven always see the face of My Father in heaven.",
+ "Matthew 18:11": null,
+ "Matthew 18:12": "What do you think? If a man has a hundred sheep and one of them goes astray, will he not leave the ninety-nine on the hills and go out to search for the one that is lost?",
+ "Matthew 18:13": "And if he finds it, truly I tell you, he rejoices more over that one sheep than over the ninety-nine that did not go astray.",
+ "Matthew 18:14": "In the same way, your Father in heaven is not willing that any of these little ones should perish.",
+ "Matthew 18:15": "If your brother sins against you, go and confront him privately. If he listens to you, you have won your brother over.",
+ "Matthew 18:16": "But if he will not listen, take one or two others along, so that ‘every matter may be established by the testimony of two or three witnesses.’",
+ "Matthew 18:17": "If he refuses to listen to them, tell it to the church. And if he refuses to listen even to the church, regard him as you would a pagan or a tax collector.",
  "Matthew 19:4": "Jesus answered, “Have you not read that from the beginning the Creator ‘made them male and female,’",
  "Matthew 19:5": "and said, ‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh’?",
  "Matthew 19:6": "So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.”",
+ "Matthew 19:8": "Jesus replied, “Moses permitted you to divorce your wives because of your hardness of heart. But it was not this way from the beginning.",
+ "Matthew 19:13": "Then little children were brought to Jesus for Him to place His hands on them and pray for them. And the disciples rebuked those who brought them.",
+ "Matthew 19:14": "But Jesus said, “Let the little children come to Me, and do not hinder them! For the kingdom of heaven belongs to such as these.”",
+ "Matthew 19:15": "And after He had placed His hands on them, He went on from there.",
  "Matthew 22:15": "Then the Pharisees went out and conspired to trap Jesus in His words.",
  "Matthew 22:16": "They sent their disciples to Him along with the Herodians. “Teacher,” they said, “we know that You are honest and that You teach the way of God in accordance with the truth. You seek favor from no one, because You pay no attention to external appearance.",
  "Matthew 22:17": "So tell us what You think: Is it lawful to pay taxes to Caesar or not?”",
@@ -612,6 +557,30 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Matthew 23:13": "Woe to you, scribes and Pharisees, you hypocrites! You shut the kingdom of heaven in men’s faces. You yourselves do not enter, nor will you let in those who wish to enter.",
  "Matthew 23:14": null,
  "Matthew 23:15": "Woe to you, scribes and Pharisees, you hypocrites! You traverse land and sea to win a single convert, and when he becomes one, you make him twice as much a son of hell as you are.",
+ "Matthew 23:16": "Woe to you, blind guides! You say, ‘If anyone swears by the temple, it means nothing; but if anyone swears by the gold of the temple, he is bound by his oath.’",
+ "Matthew 23:17": "You blind fools! Which is greater: the gold, or the temple that makes it sacred?",
+ "Matthew 23:18": "And you say, ‘If anyone swears by the altar, it means nothing; but if anyone swears by the gift on it, he is bound by his oath.’",
+ "Matthew 23:19": "You blind men! Which is greater: the gift, or the altar that makes it sacred?",
+ "Matthew 23:20": "So then, he who swears by the altar swears by it and by everything on it.",
+ "Matthew 23:21": "And he who swears by the temple swears by it and by the One who dwells in it.",
+ "Matthew 23:22": "And he who swears by heaven swears by God’s throne and by the One who sits on it.",
+ "Matthew 23:23": "Woe to you, scribes and Pharisees, you hypocrites! You pay tithes of mint, dill, and cumin. But you have disregarded the weightier matters of the law: justice, mercy, and faithfulness. You should have practiced the latter, without neglecting the former.",
+ "Matthew 23:24": "You blind guides! You strain out a gnat but swallow a camel.",
+ "Matthew 23:25": "Woe to you, scribes and Pharisees, you hypocrites! You clean the outside of the cup and dish, but inside they are full of greed and self-indulgence.",
+ "Matthew 23:26": "Blind Pharisee! First clean the inside of the cup and dish, so that the outside may become clean as well.",
+ "Matthew 23:27": "Woe to you, scribes and Pharisees, you hypocrites! You are like whitewashed tombs, which look beautiful on the outside but on the inside are full of dead men’s bones and every kind of impurity.",
+ "Matthew 23:28": "In the same way, on the outside you appear to be righteous, but on the inside you are full of hypocrisy and wickedness.",
+ "Matthew 23:29": "Woe to you, scribes and Pharisees, you hypocrites! You build tombs for the prophets and decorate the monuments of the righteous.",
+ "Matthew 23:30": "And you say, ‘If we had lived in the days of our fathers, we would not have been partners with them in shedding the blood of the prophets.’",
+ "Matthew 23:31": "So you testify against yourselves that you are the sons of those who murdered the prophets.",
+ "Matthew 23:32": "Fill up, then, the measure of the sin of your fathers.",
+ "Matthew 23:33": "You snakes! You brood of vipers! How will you escape the sentence of hell?",
+ "Matthew 23:34": "Because of this, I am sending you prophets and wise men and teachers. Some of them you will kill and crucify, and others you will flog in your synagogues and persecute from town to town.",
+ "Matthew 23:35": "And so upon you will come all the righteous blood shed on earth, from the blood of righteous Abel to the blood of Zechariah son of Berechiah, whom you murdered between the temple and the altar.",
+ "Matthew 23:36": "Truly I tell you, all these things will come upon this generation.",
+ "Matthew 23:37": "O Jerusalem, Jerusalem, who kills the prophets and stones those sent to her, how often I have longed to gather your children together, as a hen gathers her chicks under her wings, but you were unwilling!",
+ "Matthew 23:38": "Look, your house is left to you desolate.",
+ "Matthew 23:39": "For I tell you that you will not see Me again until you say, ‘Blessed is He who comes in the name of the Lord.’”",
  "Matthew 25:31": "When the Son of Man comes in His glory, and all the angels with Him, He will sit on His glorious throne.",
  "Matthew 25:32": "All the nations will be gathered before Him, and He will separate the people one from another, as a shepherd separates the sheep from the goats.",
  "Matthew 25:33": "He will place the sheep on His right and the goats on His left.",
@@ -628,14 +597,33 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Matthew 25:44": "And they too will reply, ‘Lord, when did we see You hungry or thirsty or a stranger or naked or sick or in prison, and did not minister to You?’",
  "Matthew 25:45": "Then the King will answer, ‘Truly I tell you, whatever you did not do for one of the least of these, you did not do for Me.’",
  "Matthew 25:46": "And they will go away into eternal punishment, but the righteous into eternal life.”",
- "Matthew 26:52": "“Put your sword back in its place,” Jesus said to him. “For all who draw the sword will die by the sword.",
+ "Matthew 27:3": "When Judas, who had betrayed Him, saw that Jesus was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders.",
+ "Matthew 27:4": "“I have sinned by betraying innocent blood,” he said. “What is that to us?” they replied. “You bear the responsibility.”",
+ "Matthew 27:5": "So Judas threw the silver into the temple and left. Then he went away and hanged himself.",
+ "Matthew 27:6": "The chief priests picked up the pieces of silver and said, “It is unlawful to put this into the treasury, since it is blood money.”",
+ "Matthew 27:7": "After conferring together, they used the money to buy the potter’s field as a burial place for foreigners.",
+ "Matthew 27:8": "That is why it has been called the Field of Blood to this day.",
  "Matthew 27:45": "From the sixth hour until the ninth hour darkness came over all the land.",
  "Matthew 27:46": "About the ninth hour Jesus cried out in a loud voice, “Eli, Eli, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?”",
  "Matthew 27:47": "When some of those standing there heard this, they said, “He is calling Elijah.”",
  "Matthew 27:48": "One of them quickly ran and brought a sponge. He filled it with sour wine, put it on a reed, and held it up for Jesus to drink.",
  "Matthew 27:49": "But the others said, “Leave Him alone. Let us see if Elijah comes to save Him.”",
  "Matthew 27:50": "When Jesus had cried out again in a loud voice, He yielded up His spirit.",
+ "Matthew 28:2": "Suddenly there was a great earthquake, for an angel of the Lord descended from heaven, rolled away the stone, and sat on it.",
+ "Matthew 28:3": "His appearance was like lightning, and his clothes were white as snow.",
+ "Matthew 28:4": "The guards trembled in fear of him and became like dead men.",
+ "Matthew 28:5": "But the angel said to the women, “Do not be afraid, for I know that you are looking for Jesus, who was crucified.",
+ "Matthew 28:6": "He is not here; He has risen, just as He said! Come, see the place where He lay.",
+ "Matthew 28:7": "Then go quickly and tell His disciples, ‘He has risen from the dead and is going ahead of you into Galilee. There you will see Him.’ See, I have told you.”",
+ "Matthew 28:11": "While the women were on their way, some of the guards went into the city and reported to the chief priests all that had happened.",
+ "Matthew 28:12": "And after the chief priests had met with the elders and formed a plan, they gave the soldiers a large sum of money",
+ "Matthew 28:13": "and instructed them: “You are to say, ‘His disciples came by night and stole Him away while we were asleep.’",
+ "Matthew 28:14": "If this report reaches the governor, we will satisfy him and keep you out of trouble.”",
+ "Matthew 28:15": "So the guards took the money and did as they were instructed. And this account has been circulated among the Jews to this very day.",
+ "Matthew 28:18": "Then Jesus came to them and said, “All authority in heaven and on earth has been given to Me.",
  "Matthew 28:19": "Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,",
+ "Matthew 28:20": "and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”",
+ "Mark 1:1": "This is the beginning of the gospel of Jesus Christ, the Son of God.",
  "Mark 1:14": "After the arrest of John, Jesus went into Galilee and proclaimed the gospel of God.",
  "Mark 1:15": "“The time is fulfilled,” He said, “and the kingdom of God is near. Repent and believe in the gospel!”",
  "Mark 1:40": "Then a leper came to Jesus, begging on his knees: “If You are willing, You can make me clean.”",
@@ -644,6 +632,10 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 1:43": "Jesus promptly sent him away with a stern warning:",
  "Mark 1:44": "“See that you don’t tell anyone. But go, show yourself to the priest and present the offering Moses prescribed for your cleansing, as a testimony to them.”",
  "Mark 1:45": "But the man went out and openly began to proclaim and spread the news. Consequently, Jesus could no longer enter a town in plain view, but He stayed out in solitary places. Yet people came to Him from every quarter.",
+ "Mark 2:1": "A few days later Jesus went back to Capernaum. And when the people heard that He was home,",
+ "Mark 2:2": "they gathered in such large numbers that there was no more room, not even outside the door, as Jesus spoke the word to them.",
+ "Mark 2:3": "Then a paralytic was brought to Him, carried by four men.",
+ "Mark 2:4": "Since they were unable to get to Jesus through the crowd, they uncovered the roof above Him, made an opening, and lowered the paralytic on his mat.",
  "Mark 2:5": "When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.”",
  "Mark 2:6": "But some of the scribes were sitting there and thinking in their hearts,",
  "Mark 2:7": "“Why does this man speak like this? He is blaspheming! Who can forgive sins but God alone?”",
@@ -652,15 +644,33 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 2:10": "But so that you may know that the Son of Man has authority on earth to forgive sins...” He said to the paralytic,",
  "Mark 2:11": "“I tell you, get up, pick up your mat, and go home.”",
  "Mark 2:12": "And immediately the man got up, picked up his mat, and walked out in front of them all. As a result, they were all astounded and glorified God, saying, “We have never seen anything like this!”",
- "Mark 2:28": "Therefore, the Son of Man is Lord even of the Sabbath.”",
- "Mark 9:43": "If your hand causes you to sin, cut it off. It is better for you to enter life crippled than to have two hands and go into hell, into the unquenchable fire.",
- "Mark 9:44": null,
- "Mark 9:45": "If your foot causes you to sin, cut it off. It is better for you to enter life lame than to have two feet and be thrown into hell.",
- "Mark 9:46": null,
- "Mark 9:47": "And if your eye causes you to sin, pluck it out. It is better for you to enter the kingdom of God with one eye than to have two eyes and be thrown into hell,",
- "Mark 9:48": "where ‘their worm never dies, and the fire is never quenched.’",
- "Mark 10:18": "“Why do you call Me good?” Jesus replied. “No one is good except God alone.",
+ "Mark 8:34": "Then Jesus called the crowd to Him along with His disciples, and He told them, “If anyone wants to come after Me, he must deny himself and take up his cross and follow Me.",
+ "Mark 8:35": "For whoever wants to save his life will lose it, but whoever loses his life for My sake and for the gospel will save it.",
+ "Mark 8:36": "What does it profit a man to gain the whole world, yet forfeit his soul?",
+ "Mark 8:37": "Or what can a man give in exchange for his soul?",
+ "Mark 9:24": "Immediately the boy’s father cried out, “I do believe; help my unbelief!”",
+ "Mark 10:23": "Then Jesus looked around and said to His disciples, “How hard it is for the rich to enter the kingdom of God!”",
+ "Mark 10:24": "And the disciples were amazed at His words. But Jesus said to them again, “Children, how hard it is to enter the kingdom of God!",
+ "Mark 10:25": "It is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.”",
+ "Mark 10:26": "They were even more astonished and said to one another, “Who then can be saved?”",
+ "Mark 10:27": "Jesus looked at them and said, “With man this is impossible, but not with God. For all things are possible with God.”",
+ "Mark 10:42": "So Jesus called them together and said, “You know that those regarded as rulers of the Gentiles lord it over them, and their superiors exercise authority over them.",
+ "Mark 10:43": "But it shall not be this way among you. Instead, whoever wants to become great among you must be your servant,",
+ "Mark 10:44": "and whoever wants to be first must be the slave of all.",
+ "Mark 10:45": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”",
+ "Mark 10:46": "Next, they came to Jericho. And as Jesus and His disciples were leaving Jericho with a large crowd, a blind beggar named Bartimaeus, the son of Timaeus, was sitting beside the road.",
+ "Mark 10:47": "When he heard that it was Jesus of Nazareth, he began to cry out, “Jesus, Son of David, have mercy on me!”",
+ "Mark 10:48": "Many people admonished him to be silent, but he cried out all the louder, “Son of David, have mercy on me!”",
+ "Mark 10:49": "Jesus stopped and said, “Call him.” So they called the blind man. “Take courage!” they said. “Get up! He is calling for you.”",
+ "Mark 10:50": "Throwing off his cloak, Bartimaeus jumped up and came to Jesus.",
  "Mark 10:51": "“What do you want Me to do for you?” Jesus asked. “Rabboni,” said the blind man, “let me see again.”",
+ "Mark 10:52": "“Go,” said Jesus, “your faith has healed you.” And immediately he received his sight and followed Jesus along the road.",
+ "Mark 12:13": "Later, they sent some of the Pharisees and Herodians to catch Jesus in His words.",
+ "Mark 12:14": "“Teacher,” they said, “we know that You are honest and seek favor from no one. Indeed, You are impartial and teach the way of God in accordance with the truth. Is it lawful to pay taxes to Caesar or not? Should we pay them or not?”",
+ "Mark 12:15": "But Jesus saw through their hypocrisy and said, “Why are you testing Me? Bring Me a denarius to inspect.”",
+ "Mark 12:16": "So they brought it, and He asked them, “Whose image is this? And whose inscription?” “Caesar’s,” they answered.",
+ "Mark 12:17": "Then Jesus told them, “Give to Caesar what is Caesar’s, and to God what is God’s.” And they marveled at Him.",
+ "Mark 13:32": "No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father.",
  "Mark 15:1": "Early in the morning, the chief priests, elders, scribes, and the whole Sanhedrin devised a plan. They bound Jesus, led Him away, and handed Him over to Pilate.",
  "Mark 15:2": "So Pilate questioned Him, “Are You the King of the Jews?” “You have said so,” Jesus replied.",
  "Mark 15:3": "And the chief priests began to accuse Him of many things.",
@@ -676,6 +686,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 15:13": "And they shouted back, “Crucify Him!”",
  "Mark 15:14": "“Why?” asked Pilate. “What evil has He done?” But they shouted all the louder, “Crucify Him!”",
  "Mark 15:15": "And wishing to satisfy the crowd, Pilate released Barabbas to them. But he had Jesus flogged, and handed Him over to be crucified.",
+ "Mark 15:21": "Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his way in from the country, and the soldiers forced him to carry the cross of Jesus.",
  "Mark 15:33": "From the sixth hour until the ninth hour darkness came over all the land.",
  "Mark 15:34": "At the ninth hour, Jesus cried out in a loud voice, “Eloi, Eloi, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?”",
  "Mark 15:35": "When some of those standing nearby heard this, they said, “Behold, He is calling Elijah.”",
@@ -697,43 +708,154 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Mark 16:6": "But he said to them, “Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here! See the place where they put Him.",
  "Mark 16:7": "But go, tell His disciples and Peter, ‘He is going ahead of you into Galilee. There you will see Him, just as He told you.’”",
  "Mark 16:8": "So the women left the tomb and ran away, trembling and bewildered. And in their fear they did not say a word to anyone.",
+ "Mark 16:9": "Early on the first day of the week, after Jesus had risen, He appeared first to Mary Magdalene, from whom He had driven out seven demons.",
+ "Mark 16:10": "She went and told those who had been with Him, who were mourning and weeping.",
+ "Mark 16:11": "And when they heard that Jesus was alive and she had seen Him, they did not believe it.",
+ "Mark 16:12": "After this, Jesus appeared in a different form to two of them as they walked along in the country.",
+ "Mark 16:13": "And they went back and reported it to the rest, but they did not believe them either.",
+ "Mark 16:14": "Later, as they were eating, Jesus appeared to the Eleven and rebuked them for their unbelief and hardness of heart, because they did not believe those who had seen Him after He had risen.",
+ "Mark 16:15": "And He said to them, “Go into all the world and preach the gospel to every creature.",
+ "Mark 16:16": "Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.",
+ "Mark 16:17": "And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues;",
+ "Mark 16:18": "they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well.”",
+ "Mark 16:19": "After the Lord Jesus had spoken to them, He was taken up into heaven and sat down at the right hand of God.",
+ "Mark 16:20": "And they went out and preached everywhere, and the Lord worked through them, confirming His word by the signs that accompanied it.",
  "Luke 1:1": "Many have undertaken to compose an account of the things that have been fulfilled among us,",
  "Luke 1:2": "just as they were handed down to us by the initial eyewitnesses and servants of the word.",
  "Luke 1:3": "Therefore, having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus,",
  "Luke 1:4": "so that you may know the certainty of the things you have been taught.",
- "Luke 3:8": "Produce fruit, then, in keeping with repentance. And do not begin to say to yourselves, ‘We have Abraham as our father.’ For I tell you that out of these stones God can raise up children for Abraham.",
+ "Luke 2:25": "Now there was a man in Jerusalem named Simeon, who was righteous and devout. He was waiting for the consolation of Israel, and the Holy Spirit was upon him.",
+ "Luke 2:26": "The Holy Spirit had revealed to him that he would not see death before he had seen the Lord’s Christ.",
+ "Luke 2:27": "Led by the Spirit, he went into the temple courts. And when the parents brought in the child Jesus to do for Him what was customary under the Law,",
+ "Luke 2:28": "Simeon took Him in his arms and blessed God, saying:",
+ "Luke 2:29": "“Sovereign Lord, as You have promised, You now dismiss Your servant in peace.",
+ "Luke 2:30": "For my eyes have seen Your salvation,",
+ "Luke 2:31": "which You have prepared in the sight of all people,",
+ "Luke 2:32": "a light for revelation to the Gentiles, and for glory to Your people Israel.”",
+ "Luke 3:1": "In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of Judea, Herod tetrarch of Galilee, his brother Philip tetrarch of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene,",
+ "Luke 3:2": "during the high priesthood of Annas and Caiaphas, the word of God came to John son of Zechariah in the wilderness.",
  "Luke 4:16": "Then Jesus came to Nazareth, where He had been brought up. As was His custom, He entered the synagogue on the Sabbath. And when He stood up to read,",
- "Luke 9:58": "Jesus replied, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay His head.”",
- "Luke 10:25": "One day an expert in the law stood up to test Him. “Teacher,” he asked, “what must I do to inherit eternal life?”",
- "Luke 10:26": "“What is written in the Law?” Jesus replied. “How do you read it?”",
- "Luke 10:27": "He answered, “‘Love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind’ and ‘Love your neighbor as yourself.’”",
- "Luke 10:28": "“You have answered correctly,” Jesus said. “Do this and you will live.”",
- "Luke 10:29": "But wanting to justify himself, he asked Jesus, “And who is my neighbor?”",
- "Luke 10:30": "Jesus took up this question and said, “A man was going down from Jerusalem to Jericho when he fell into the hands of robbers. They stripped him, beat him, and went away, leaving him half dead.",
- "Luke 10:31": "Now by chance a priest was going down the same road, but when he saw him, he passed by on the other side.",
- "Luke 10:32": "So too, when a Levite came to that spot and saw him, he passed by on the other side.",
+ "Luke 4:17": "the scroll of the prophet Isaiah was handed to Him. Unrolling it, He found the place where it was written:",
+ "Luke 4:18": "“The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor. He has sent Me to proclaim liberty to the captives and recovery of sight to the blind, to release the oppressed,",
+ "Luke 4:19": "to proclaim the year of the Lord’s favor.”",
+ "Luke 4:20": "Then He rolled up the scroll, returned it to the attendant, and sat down. The eyes of everyone in the synagogue were fixed on Him,",
+ "Luke 4:21": "and He began by saying, “Today this Scripture is fulfilled in your hearing.”",
+ "Luke 6:27": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,",
+ "Luke 6:28": "bless those who curse you, pray for those who mistreat you.",
+ "Luke 6:29": "If someone strikes you on one cheek, turn to him the other also. And if someone takes your cloak, do not withhold your tunic as well.",
+ "Luke 6:30": "Give to everyone who asks you, and if anyone takes what is yours, do not demand it back.",
+ "Luke 6:31": "Do to others as you would have them do to you.",
+ "Luke 6:32": "If you love those who love you, what credit is that to you? Even sinners love those who love them.",
+ "Luke 6:33": "If you do good to those who do good to you, what credit is that to you? Even sinners do the same.",
+ "Luke 6:34": "And if you lend to those from whom you expect repayment, what credit is that to you? Even sinners lend to sinners, expecting to be repaid in full.",
+ "Luke 6:35": "But love your enemies, do good to them, and lend to them, expecting nothing in return. Then your reward will be great, and you will be sons of the Most High; for He is kind to the ungrateful and wicked.",
+ "Luke 6:36": "Be merciful, just as your Father is merciful.",
+ "Luke 9:23": "Then Jesus said to all of them, “If anyone wants to come after Me, he must deny himself and take up his cross daily and follow Me.",
+ "Luke 9:24": "For whoever wants to save his life will lose it, but whoever loses his life for My sake will save it.",
+ "Luke 9:25": "What does it profit a man to gain the whole world, yet lose or forfeit his very self?",
+ "Luke 10:1": "After this, the Lord appointed seventy-two others and sent them two by two ahead of Him to every town and place He was about to visit.",
+ "Luke 10:2": "And He told them, “The harvest is plentiful, but the workers are few. Ask the Lord of the harvest, therefore, to send out workers into His harvest.",
+ "Luke 10:3": "Go! I am sending you out like lambs among wolves.",
+ "Luke 10:4": "Carry no purse or bag or sandals. Do not greet anyone along the road.",
+ "Luke 10:5": "Whatever house you enter, begin by saying, ‘Peace to this house.’",
+ "Luke 10:6": "If a man of peace is there, your peace will rest on him; if not, it will return to you.",
+ "Luke 10:7": "Stay at the same house, eating and drinking whatever you are offered. For the worker is worthy of his wages. Do not move around from house to house.",
+ "Luke 10:8": "If you enter a town and they welcome you, eat whatever is set before you.",
+ "Luke 10:9": "Heal the sick who are there and tell them, ‘The kingdom of God is near you.’",
+ "Luke 10:10": "But if you enter a town and they do not welcome you, go into the streets and declare,",
+ "Luke 10:11": "‘Even the dust of your town that clings to our feet, we wipe off as a testimony against you. Yet be sure of this: The kingdom of God is near.’",
+ "Luke 10:12": "I tell you, it will be more bearable on that day for Sodom than for that town.",
+ "Luke 10:13": "Woe to you, Chorazin! Woe to you, Bethsaida! For if the miracles that were performed in you had been performed in Tyre and Sidon, they would have repented long ago, sitting in sackcloth and ashes.",
+ "Luke 10:14": "But it will be more bearable for Tyre and Sidon at the judgment than for you.",
+ "Luke 10:15": "And you, Capernaum, will you be lifted up to heaven? No, you will be brought down to Hades!",
+ "Luke 10:16": "Whoever listens to you listens to Me; whoever rejects you rejects Me; and whoever rejects Me rejects the One who sent Me.”",
+ "Luke 10:17": "The seventy-two returned with joy and said, “Lord, even the demons submit to us in Your name.”",
+ "Luke 10:18": "So He told them, “I saw Satan fall like lightning from heaven.",
+ "Luke 10:19": "Behold, I have given you authority to tread on snakes and scorpions, and over all the power of the enemy. Nothing will harm you.",
+ "Luke 10:20": "Nevertheless, do not rejoice that the spirits submit to you, but rejoice that your names are written in heaven.”",
  "Luke 10:33": "But a Samaritan on a journey came upon him, and when he saw him, he had compassion.",
  "Luke 10:34": "He went to him and bandaged his wounds, pouring on oil and wine. Then he put him on his own animal, brought him to an inn, and took care of him.",
  "Luke 10:35": "The next day he took out two denarii and gave them to the innkeeper. ‘Take care of him,’ he said, ‘and on my return I will repay you for any additional expense.’",
- "Luke 10:36": "Which of these three do you think was a neighbor to the man who fell into the hands of robbers?”",
- "Luke 10:37": "“The one who showed him mercy,” replied the expert in the law. Then Jesus told him, “Go and do likewise.”",
- "Luke 16:19": "Now there was a rich man dressed in purple and fine linen, who lived each day in joyous splendor.",
- "Luke 16:20": "And a beggar named Lazarus lay at his gate, covered with sores",
- "Luke 16:21": "and longing to be fed with the crumbs that fell from the rich man’s table. Even the dogs came and licked his sores.",
- "Luke 16:22": "One day the beggar died and was carried by the angels to Abraham’s side. And the rich man also died and was buried.",
- "Luke 16:23": "In Hades, where he was in torment, he looked up and saw Abraham from afar, with Lazarus by his side.",
- "Luke 16:24": "So he cried out, ‘Father Abraham, have mercy on me and send Lazarus to dip the tip of his finger in water and cool my tongue. For I am in agony in this fire.’",
- "Luke 16:25": "But Abraham answered, ‘Child, remember that during your lifetime you received your good things, while Lazarus received bad things. But now he is comforted here, while you are in agony.",
- "Luke 16:26": "And besides all this, a great chasm has been fixed between us and you, so that even those who wish cannot cross from here to you, nor can anyone cross from there to us.’",
+ "Luke 12:6": "Are not five sparrows sold for two pennies? Yet not one of them is forgotten by God.",
+ "Luke 12:7": "And even the very hairs of your head are all numbered. So do not be afraid; you are worth more than many sparrows.",
+ "Luke 13:1": "At that time some of those present told Jesus about the Galileans whose blood Pilate had mixed with their sacrifices.",
+ "Luke 13:2": "To this He replied, “Do you think that these Galileans were worse sinners than all the other Galileans, because they suffered this way?",
+ "Luke 13:3": "No, I tell you. But unless you repent, you too will all perish.",
+ "Luke 13:4": "Or those eighteen who were killed when the tower of Siloam collapsed on them: Do you think that they were more sinful than all the others living in Jerusalem?",
+ "Luke 13:5": "No, I tell you. But unless you repent, you too will all perish.”",
+ "Luke 13:34": "O Jerusalem, Jerusalem, who kills the prophets and stones those sent to her, how often I have longed to gather your children together as a hen gathers her chicks under her wings, but you were unwilling!",
+ "Luke 14:25": "Now large crowds were traveling with Jesus, and He turned and said to them,",
+ "Luke 14:26": "“If anyone comes to Me and does not hate his father and mother and wife and children and brothers and sisters—yes, even his own life—he cannot be My disciple.",
+ "Luke 14:27": "And whoever does not carry his cross and follow Me cannot be My disciple.",
+ "Luke 14:28": "Which of you, wishing to build a tower, does not first sit down and count the cost to see if he has the resources to complete it?",
+ "Luke 14:29": "Otherwise, if he lays the foundation and is unable to finish the work, everyone who sees it will ridicule him,",
+ "Luke 14:30": "saying, ‘This man could not finish what he started to build.’",
+ "Luke 14:31": "Or what king on his way to war with another king will not first sit down and consider whether he can engage with ten thousand men the one coming against him with twenty thousand?",
+ "Luke 14:32": "And if he is unable, he will send a delegation while the other king is still far off, to ask for terms of peace.",
+ "Luke 14:33": "In the same way, any one of you who does not give up everything he has cannot be My disciple.",
  "Luke 16:27": "‘Then I beg you, father,’ he said, ‘send Lazarus to my father’s house,",
  "Luke 16:28": "for I have five brothers. Let him warn them, so that they will not also end up in this place of torment.’",
  "Luke 16:29": "But Abraham replied, ‘They have Moses and the Prophets; let your brothers listen to them.’",
  "Luke 16:30": "‘No, father Abraham,’ he said, ‘but if someone is sent to them from the dead, they will repent.’",
  "Luke 16:31": "Then Abraham said to him, ‘If they do not listen to Moses and the Prophets, they will not be persuaded even if someone rises from the dead.’”",
- "Luke 19:8": "But Zacchaeus stood up and said to the Lord, “Look, Lord, half of my possessions I give to the poor, and if I have cheated anyone, I will repay it fourfold.”",
- "Luke 19:9": "Jesus said to him, “Today salvation has come to this house, because this man too is a son of Abraham.",
- "Luke 19:10": "For the Son of Man came to seek and to save the lost.”",
+ "Luke 19:41": "As Jesus approached Jerusalem and saw the city, He wept over it",
+ "Luke 19:42": "and said, “If only you had known on this day what would bring you peace! But now it is hidden from your eyes.",
+ "Luke 19:43": "For the days will come upon you when your enemies will barricade you and surround you and hem you in on every side.",
+ "Luke 19:44": "They will level you to the ground—you and the children within your walls. They will not leave one stone on another, because you did not recognize the time of your visitation from God.”",
+ "Luke 22:42": "“Father, if You are willing, take this cup from Me. Yet not My will, but Yours be done.”",
+ "Luke 23:34": "Then Jesus said, “Father, forgive them, for they do not know what they are doing.” And they divided up His garments by casting lots.",
+ "Luke 23:43": "And Jesus said to him, “Truly I tell you, today you will be with Me in Paradise.”",
+ "Luke 23:44": "It was now about the sixth hour, and darkness came over all the land until the ninth hour.",
+ "Luke 23:45": "The sun was darkened, and the veil of the temple was torn down the middle.",
+ "Luke 23:46": "Then Jesus called out in a loud voice, “Father, into Your hands I commit My Spirit.” And when He had said this, He breathed His last.",
+ "Luke 24:1": "On the first day of the week, very early in the morning, the women came to the tomb, bringing the spices they had prepared.",
+ "Luke 24:2": "They found the stone rolled away from the tomb,",
+ "Luke 24:3": "but when they entered, they did not find the body of the Lord Jesus.",
+ "Luke 24:4": "While they were puzzling over this, suddenly two men in radiant apparel stood beside them.",
+ "Luke 24:5": "As the women bowed their faces to the ground in terror, the two men asked them, “Why do you look for the living among the dead?",
+ "Luke 24:6": "He is not here; He has risen! Remember how He told you while He was still in Galilee:",
+ "Luke 24:7": "‘The Son of Man must be delivered into the hands of sinful men, and be crucified, and on the third day rise again.’”",
+ "Luke 24:8": "Then they remembered His words.",
+ "Luke 24:9": "And when they returned from the tomb, they reported all these things to the Eleven and to all the others.",
+ "Luke 24:10": "It was Mary Magdalene, Joanna, Mary the mother of James, and the other women with them who told this to the apostles.",
+ "Luke 24:11": "But their words seemed like nonsense to them, and they did not believe the women.",
+ "Luke 24:12": "Peter, however, got up and ran to the tomb. And after bending down and seeing only the linen cloths, he went away, wondering to himself what had happened.",
+ "Luke 24:13": "That same day two of them were going to a village called Emmaus, about seven miles from Jerusalem.",
+ "Luke 24:14": "They were talking with each other about everything that had happened.",
+ "Luke 24:15": "And as they talked and deliberated, Jesus Himself came up and walked along with them.",
+ "Luke 24:16": "But their eyes were kept from recognizing Him.",
+ "Luke 24:17": "He asked them, “What are you discussing so intently as you walk along?” They stood still, with sadness on their faces.",
+ "Luke 24:18": "One of them, named Cleopas, asked Him, “Are You the only visitor to Jerusalem who does not know the things that have happened there in recent days?”",
+ "Luke 24:19": "“What things?” He asked. “The events involving Jesus of Nazareth,” they answered. “This man was a prophet, powerful in speech and action before God and all the people.",
+ "Luke 24:20": "Our chief priests and rulers delivered Him up to the sentence of death, and they crucified Him.",
+ "Luke 24:21": "But we were hoping He was the One who would redeem Israel. And besides all this, it is the third day since these things took place.",
+ "Luke 24:22": "Furthermore, some of our women astounded us. They were at the tomb early this morning,",
+ "Luke 24:23": "but they did not find His body. They came and told us they had seen a vision of angels, who said that Jesus was alive.",
+ "Luke 24:24": "Then some of our companions went to the tomb and found it just as the women had described. But Him they did not see.”",
+ "Luke 24:25": "Then Jesus said to them, “O foolish ones, and slow of heart to believe all that the prophets have spoken!",
+ "Luke 24:26": "Was it not necessary for the Christ to suffer these things and then to enter His glory?”",
+ "Luke 24:27": "And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.",
+ "Luke 24:28": "As they approached the village where they were headed, He seemed to be going farther.",
+ "Luke 24:29": "But they pleaded with Him, “Stay with us, for it is nearly evening and the day is almost over.” So He went in to stay with them.",
+ "Luke 24:30": "While He was reclining at the table with them, He took bread, spoke a blessing and broke it, and gave it to them.",
+ "Luke 24:31": "Then their eyes were opened and they recognized Jesus—and He disappeared from their sight.",
+ "Luke 24:32": "They asked each other, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?”",
+ "Luke 24:33": "And they got up that very hour and returned to Jerusalem. There they found the Eleven and those with them, gathered together",
+ "Luke 24:34": "and saying, “The Lord has indeed risen and has appeared to Simon!”",
+ "Luke 24:35": "Then the two told what had happened on the road, and how they had recognized Jesus in the breaking of the bread.",
+ "Luke 24:36": "While they were describing these events, Jesus Himself stood among them and said, “Peace be with you.”",
+ "Luke 24:37": "But they were startled and frightened, thinking they had seen a spirit.",
+ "Luke 24:38": "“Why are you troubled,” Jesus asked, “and why do doubts arise in your hearts?",
+ "Luke 24:39": "Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have flesh and bones, as you see I have.”",
+ "Luke 24:40": "And when He had said this, He showed them His hands and feet.",
+ "Luke 24:41": "While they were still in disbelief because of their joy and amazement, He asked them, “Do you have anything here to eat?”",
+ "Luke 24:42": "So they gave Him a piece of broiled fish,",
+ "Luke 24:43": "and He took it and ate it in front of them.",
  "Luke 24:44": "Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”",
+ "Luke 24:45": "Then He opened their minds to understand the Scriptures.",
+ "Luke 24:46": "And He told them, “This is what is written: The Christ will suffer and rise from the dead on the third day,",
+ "Luke 24:47": "and in His name repentance and forgiveness of sins will be proclaimed to all nations, beginning in Jerusalem.",
+ "Luke 24:48": "You are witnesses of these things.",
  "John 1:1": "In the beginning was the Word, and the Word was with God, and the Word was God.",
  "John 1:2": "He was with God in the beginning.",
  "John 1:3": "Through Him all things were made, and without Him nothing was made that has been made.",
@@ -748,25 +870,141 @@ export const BSB_VERSES: Record<string, string | null> = {
  "John 1:12": "But to all who did receive Him, to those who believed in His name, He gave the right to become children of God—",
  "John 1:13": "children born not of blood, nor of the desire or will of man, but born of God.",
  "John 1:14": "The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth.",
- "John 1:15": "John testified concerning Him. He cried out, saying, “This is He of whom I said, ‘He who comes after me has surpassed me because He was before me.’”",
- "John 1:16": "From His fullness we have all received grace upon grace.",
- "John 1:17": "For the law was given through Moses; grace and truth came through Jesus Christ.",
- "John 1:18": "No one has ever seen God, but the one and only Son, who is Himself God and is at the Father’s side, has made Him known.",
+ "John 3:1": "Now there was a man of the Pharisees named Nicodemus, a leader of the Jews.",
+ "John 3:2": "He came to Jesus at night and said, “Rabbi, we know that You are a teacher who has come from God. For no one could perform the signs You are doing if God were not with him.”",
+ "John 3:3": "Jesus replied, “Truly, truly, I tell you, no one can see the kingdom of God unless he is born again.”",
+ "John 3:4": "“How can a man be born when he is old?” Nicodemus asked. “Can he enter his mother’s womb a second time to be born?”",
+ "John 3:5": "Jesus answered, “Truly, truly, I tell you, no one can enter the kingdom of God unless he is born of water and the Spirit.",
+ "John 3:6": "Flesh is born of flesh, but spirit is born of the Spirit.",
+ "John 3:7": "Do not be amazed that I said, ‘You must be born again.’",
+ "John 3:8": "The wind blows where it wishes. You hear its sound, but you do not know where it comes from or where it is going. So it is with everyone born of the Spirit.”",
  "John 3:16": "For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life.",
- "John 6:35": "Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst.",
+ "John 3:17": "For God did not send His Son into the world to condemn the world, but to save the world through Him.",
+ "John 3:18": "Whoever believes in Him is not condemned, but whoever does not believe has already been condemned, because he has not believed in the name of God’s one and only Son.",
+ "John 4:7": "When a Samaritan woman came to draw water, Jesus said to her, “Give Me a drink.”",
+ "John 4:8": "(His disciples had gone into the town to buy food.)",
+ "John 4:9": "“You are a Jew,” said the woman. “How can You ask for a drink from me, a Samaritan woman?” (For Jews do not associate with Samaritans.)",
+ "John 4:10": "Jesus answered, “If you knew the gift of God and who is asking you for a drink, you would have asked Him, and He would have given you living water.”",
+ "John 4:11": "“Sir,” the woman replied, “You have nothing to draw with and the well is deep. Where then will You get this living water?",
+ "John 4:12": "Are You greater than our father Jacob, who gave us this well and drank from it himself, as did his sons and his livestock?”",
+ "John 4:13": "Jesus said to her, “Everyone who drinks this water will be thirsty again.",
+ "John 4:14": "But whoever drinks the water I give him will never thirst. Indeed, the water I give him will become in him a fount of water springing up to eternal life.”",
+ "John 4:15": "The woman said to Him, “Sir, give me this water so that I will not get thirsty and have to keep coming here to draw water.”",
+ "John 4:16": "Jesus told her, “Go, call your husband and come back.”",
+ "John 4:17": "“I have no husband,” the woman replied. Jesus said to her, “You are correct to say that you have no husband.",
+ "John 4:18": "In fact, you have had five husbands, and the man you now have is not your husband. You have spoken truthfully.”",
+ "John 4:19": "“Sir,” the woman said, “I see that You are a prophet.",
+ "John 4:20": "Our fathers worshiped on this mountain, but you Jews say that the place where one must worship is in Jerusalem.”",
+ "John 4:21": "“Believe Me, woman,” Jesus replied, “a time is coming when you will worship the Father neither on this mountain nor in Jerusalem.",
+ "John 4:22": "You worship what you do not know; we worship what we do know, for salvation is from the Jews.",
+ "John 4:23": "But a time is coming and has now come when the true worshipers will worship the Father in spirit and in truth, for the Father is seeking such as these to worship Him.",
+ "John 4:24": "God is Spirit, and His worshipers must worship Him in spirit and in truth.”",
+ "John 4:25": "The woman said, “I know that Messiah” (called Christ) “is coming. When He comes, He will explain everything to us.”",
+ "John 4:26": "Jesus answered, “I who speak to you am He.”",
+ "John 4:27": "Just then His disciples returned and were surprised that He was speaking with a woman. But no one asked Him, “What do You want from her?” or “Why are You talking with her?”",
+ "John 4:28": "Then the woman left her water jar, went back into the town, and said to the people,",
+ "John 4:29": "“Come, see a man who told me everything I ever did. Could this be the Christ?”",
+ "John 4:30": "So they left the town and made their way toward Jesus.",
+ "John 7:5": "For even His own brothers did not believe in Him.",
+ "John 7:53": "Then each went to his own home.",
+ "John 8:1": "But Jesus went to the Mount of Olives.",
+ "John 8:2": "Early in the morning He went back into the temple courts. All the people came to Him, and He sat down to teach them.",
+ "John 8:3": "The scribes and Pharisees, however, brought to Him a woman caught in adultery. They made her stand before them",
+ "John 8:4": "and said, “Teacher, this woman was caught in the act of adultery.",
+ "John 8:5": "In the Law Moses commanded us to stone such a woman. So what do You say?”",
+ "John 8:6": "They said this to test Him, in order to have a basis for accusing Him. But Jesus bent down and began to write on the ground with His finger.",
+ "John 8:7": "When they continued to question Him, He straightened up and said to them, “Let him who is without sin among you be the first to cast a stone at her.”",
+ "John 8:8": "And again He bent down and wrote on the ground.",
+ "John 8:9": "When they heard this, they began to go away one by one, beginning with the older ones, until only Jesus was left, with the woman standing there.",
+ "John 8:10": "Then Jesus straightened up and asked her, “Woman, where are your accusers? Has no one condemned you?”",
+ "John 8:11": "“No one, Lord,” she answered. “Then neither do I condemn you,” Jesus declared. “Now go and sin no more.”",
+ "John 8:56": "Your father Abraham rejoiced that he would see My day. He saw it and was glad.”",
+ "John 8:57": "Then the Jews said to Him, “You are not yet fifty years old, and You have seen Abraham?”",
  "John 8:58": "“Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!”",
+ "John 8:59": "At this, they picked up stones to throw at Him. But Jesus was hidden and went out of the temple area.",
  "John 9:1": "Now as Jesus was passing by, He saw a man blind from birth,",
  "John 9:2": "and His disciples asked Him, “Rabbi, who sinned, this man or his parents, that he was born blind?”",
  "John 9:3": "Jesus answered, “Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him.",
+ "John 9:4": "While it is daytime, we must do the works of Him who sent Me. Night is coming, when no one can work.",
+ "John 9:5": "While I am in the world, I am the light of the world.”",
+ "John 9:6": "When Jesus had said this, He spit on the ground, made some mud, and applied it to the man’s eyes.",
+ "John 9:7": "Then He told him, “Go, wash in the Pool of Siloam” (which means “Sent”). So the man went and washed, and came back seeing.",
+ "John 10:10": "The thief comes only to steal and kill and destroy. I have come that they may have life, and have it in all its fullness.",
+ "John 10:11": "I am the good shepherd. The good shepherd lays down His life for the sheep.",
+ "John 10:12": "The hired hand is not the shepherd, and the sheep are not his own. When he sees the wolf coming, he abandons the sheep and runs away. Then the wolf pounces on them and scatters the flock.",
+ "John 10:13": "The man runs away because he is a hired servant and is unconcerned for the sheep.",
+ "John 10:14": "I am the good shepherd. I know My sheep and My sheep know Me,",
+ "John 10:15": "just as the Father knows Me and I know the Father. And I lay down My life for the sheep.",
+ "John 10:16": "I have other sheep that are not of this fold. I must bring them in as well, and they will listen to My voice. Then there will be one flock and one shepherd.",
+ "John 10:17": "The reason the Father loves Me is that I lay down My life in order to take it up again.",
+ "John 10:18": "No one takes it from Me, but I lay it down of My own accord. I have authority to lay it down and authority to take it up again. This charge I have received from My Father.”",
+ "John 10:27": "My sheep listen to My voice; I know them, and they follow Me.",
+ "John 10:28": "I give them eternal life, and they will never perish. No one can snatch them out of My hand.",
+ "John 10:29": "My Father who has given them to Me is greater than all. No one can snatch them out of My Father’s hand.",
  "John 10:30": "I and the Father are one.”",
+ "John 10:31": "At this, the Jews again picked up stones to stone Him.",
+ "John 10:32": "But Jesus responded, “I have shown you many good works from the Father. For which of these do you stone Me?”",
+ "John 10:33": "“We are not stoning You for any good work,” said the Jews, “but for blasphemy, because You, who are a man, make Yourself out to be God.”",
+ "John 10:34": "Jesus replied, “Is it not written in your Law: ‘I have said you are gods’?",
+ "John 10:35": "If he called them gods to whom the word of God came—and the Scripture cannot be broken—",
+ "John 10:36": "then what about the One whom the Father sanctified and sent into the world? How then can you accuse Me of blasphemy for stating that I am the Son of God?",
+ "John 11:25": "Jesus said to her, “I am the resurrection and the life. Whoever believes in Me will live, even though he dies.",
+ "John 11:26": "And everyone who lives and believes in Me will never die. Do you believe this?”",
  "John 11:32": "When Mary came to Jesus and saw Him, she fell at His feet and said, “Lord, if You had been here, my brother would not have died.”",
  "John 11:33": "When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply moved in spirit and troubled.",
  "John 11:34": "“Where have you put him?” He asked. “Come and see, Lord,” they answered.",
  "John 11:35": "Jesus wept.",
  "John 11:36": "Then the Jews said, “See how He loved him!”",
+ "John 11:37": "But some of them asked, “Could not this man who opened the eyes of the blind also have kept Lazarus from dying?”",
+ "John 11:38": "Jesus, once again deeply moved, came to the tomb. It was a cave with a stone laid across the entrance.",
+ "John 11:39": "“Take away the stone,” Jesus said. “Lord, by now he stinks,” said Martha, the sister of the dead man. “It has already been four days.”",
+ "John 11:40": "Jesus replied, “Did I not tell you that if you believed, you would see the glory of God?”",
+ "John 11:41": "So they took away the stone. Then Jesus lifted His eyes upward and said, “Father, I thank You that You have heard Me.",
+ "John 11:42": "I knew that You always hear Me, but I say this for the benefit of the people standing here, so they may believe that You sent Me.”",
+ "John 11:43": "After Jesus had said this, He called out in a loud voice, “Lazarus, come out!”",
+ "John 11:44": "The man who had been dead came out with his hands and feet bound in strips of linen, and his face wrapped in a cloth. “Unwrap him and let him go,” Jesus told them.",
+ "John 11:49": "But one of them, named Caiaphas, who was high priest that year, said to them, “You know nothing at all!",
+ "John 11:50": "You do not realize that it is better for you that one man die for the people than that the whole nation perish.”",
+ "John 11:51": "Caiaphas did not say this on his own. Instead, as high priest that year, he was prophesying that Jesus would die for the nation,",
+ "John 11:52": "and not only for the nation, but also for the scattered children of God, to gather them together into one.",
+ "John 13:14": "So if I, your Lord and Teacher, have washed your feet, you also should wash one another’s feet.",
+ "John 13:15": "I have set you an example so that you should do as I have done for you.",
+ "John 14:1": "“Do not let your hearts be troubled. You believe in God; believe in Me as well.",
+ "John 14:2": "In My Father’s house are many rooms. If it were not so, would I have told you that I am going there to prepare a place for you?",
+ "John 14:3": "And if I go and prepare a place for you, I will come back and welcome you into My presence, so that you also may be where I am.",
+ "John 14:4": "You know the way to the place where I am going.”",
+ "John 14:5": "“Lord,” said Thomas, “we do not know where You are going, so how can we know the way?”",
  "John 14:6": "Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me.",
+ "John 14:7": "If you had known Me, you would know My Father as well. From now on you do know Him and have seen Him.”",
  "John 14:28": "You heard Me say, ‘I am going away, and I am coming back to you.’ If you loved Me, you would rejoice that I am going to the Father, because the Father is greater than I.",
+ "John 15:18": "If the world hates you, understand that it hated Me first.",
+ "John 15:19": "If you were of the world, it would love you as its own. Instead, the world hates you, because you are not of the world, but I have chosen you out of the world.",
+ "John 15:20": "Remember the word that I spoke to you: ‘No servant is greater than his master.’ If they persecuted Me, they will persecute you as well; if they kept My word, they will keep yours as well.",
+ "John 16:33": "I have told you these things so that in Me you may have peace. In the world you will have tribulation. But take courage; I have overcome the world!”",
+ "John 18:33": "Pilate went back into the Praetorium, summoned Jesus, and asked Him, “Are You the King of the Jews?”",
+ "John 18:34": "“Are you saying this on your own,” Jesus asked, “or did others tell you about Me?”",
+ "John 18:35": "“Am I a Jew?” Pilate replied. “Your own people and chief priests handed You over to me. What have You done?”",
  "John 18:36": "Jesus answered, “My kingdom is not of this world; if it were, My servants would fight to prevent My arrest by the Jews. But now My kingdom is not of this realm.”",
+ "John 18:37": "“Then You are a king!” Pilate said. “You say that I am a king,” Jesus answered. “For this reason I was born and have come into the world, to testify to the truth. Everyone who belongs to the truth listens to My voice.”",
+ "John 20:1": "Early on the first day of the week, while it was still dark, Mary Magdalene went to the tomb and saw that the stone had been removed from the entrance.",
+ "John 20:2": "So she came running to Simon Peter and the other disciple, the one whom Jesus loved. “They have taken the Lord out of the tomb,” she said, “and we do not know where they have put Him!”",
+ "John 20:3": "Then Peter and the other disciple set out for the tomb.",
+ "John 20:4": "The two were running together, but the other disciple outran Peter and reached the tomb first.",
+ "John 20:5": "He bent down and looked in at the linen cloths lying there, but he did not go in.",
+ "John 20:6": "Simon Peter arrived just after him. He entered the tomb and saw the linen cloths lying there.",
+ "John 20:7": "The cloth that had been around Jesus’ head was rolled up, lying separate from the linen cloths.",
+ "John 20:8": "Then the other disciple, who had reached the tomb first, also went in. And he saw and believed.",
+ "John 20:9": "For they still did not understand from the Scripture that Jesus had to rise from the dead.",
+ "John 20:10": "Then the disciples returned to their homes.",
+ "John 20:11": "But Mary stood outside the tomb weeping. And as she wept, she bent down to look into the tomb,",
+ "John 20:12": "and she saw two angels in white sitting where the body of Jesus had lain, one at the head and the other at the feet.",
+ "John 20:13": "“Woman, why are you weeping?” they asked. “Because they have taken my Lord away,” she said, “and I do not know where they have put Him.”",
+ "John 20:14": "When she had said this, she turned around and saw Jesus standing there. But she did not recognize that it was Jesus.",
+ "John 20:15": "“Woman, why are you weeping?” Jesus asked. “Whom are you seeking?” Thinking He was the gardener, she said, “Sir, if you have carried Him off, tell me where you have put Him, and I will get Him.”",
+ "John 20:16": "Jesus said to her, “Mary.” She turned and said to Him in Hebrew, “Rabboni!” (which means “Teacher”).",
+ "John 20:17": "“Do not cling to Me,” Jesus said, “for I have not yet ascended to the Father. But go and tell My brothers, ‘I am ascending to My Father and your Father, to My God and your God.’”",
+ "John 20:18": "Mary Magdalene went and announced to the disciples, “I have seen the Lord!” And she told them what He had said to her.",
+ "John 20:19": "It was the first day of the week, and that very evening, while the disciples were together with the doors locked for fear of the Jews, Jesus came and stood among them. “Peace be with you!” He said to them.",
  "John 20:24": "Now Thomas called Didymus, one of the Twelve, was not with the disciples when Jesus came.",
  "John 20:25": "So the other disciples told him, “We have seen the Lord!” But he replied, “Unless I see the nail marks in His hands, and put my finger where the nails have been, and put my hand into His side, I will never believe.”",
  "John 20:26": "Eight days later, His disciples were once again inside with the doors locked, and Thomas was with them. Jesus came and stood among them and said, “Peace be with you.”",
@@ -775,8 +1013,31 @@ export const BSB_VERSES: Record<string, string | null> = {
  "John 20:29": "Jesus said to him, “Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed.”",
  "John 20:30": "Jesus performed many other signs in the presence of His disciples, which are not written in this book.",
  "John 20:31": "But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name.",
+ "John 21:1": "Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He made Himself known in this way:",
+ "John 21:2": "Simon Peter, Thomas called Didymus, Nathanael from Cana in Galilee, the sons of Zebedee, and two other disciples were together.",
+ "John 21:3": "Simon Peter told them, “I am going fishing.” “We will go with you,” they said. So they went out and got into the boat, but caught nothing that night.",
+ "John 21:4": "Early in the morning, Jesus stood on the shore, but the disciples did not recognize that it was Jesus.",
+ "John 21:5": "So He called out to them, “Children, do you have any fish?” “No,” they answered.",
+ "John 21:6": "He told them, “Cast the net on the right side of the boat, and you will find some.” So they cast it there, and they were unable to haul it in because of the great number of fish.",
+ "John 21:7": "Then the disciple whom Jesus loved said to Peter, “It is the Lord!” As soon as Simon Peter heard that it was the Lord, he put on his outer garment (for he had removed it) and jumped into the sea.",
+ "John 21:8": "The other disciples came ashore in the boat. They dragged in the net full of fish, for they were not far from land, only about a hundred yards.",
+ "John 21:9": "When they landed, they saw a charcoal fire there with fish on it, and some bread.",
+ "John 21:10": "Jesus told them, “Bring some of the fish you have just caught.”",
+ "John 21:11": "So Simon Peter went aboard and dragged the net ashore. It was full of large fish, 153, but even with so many, the net was not torn.",
+ "John 21:12": "“Come, have breakfast,” Jesus said to them. None of the disciples dared to ask Him, “Who are You?” They knew it was the Lord.",
+ "John 21:13": "Jesus came and took the bread and gave it to them, and He did the same with the fish.",
+ "John 21:14": "This was now the third time that Jesus appeared to the disciples after He was raised from the dead.",
  "John 21:24": "This is the disciple who testifies to these things and who has written them down. And we know that his testimony is true.",
- "John 21:25": "There are many more things that Jesus did. If all of them were written down, I suppose that not even the world itself would have space for the books that would be written.",
+ "Acts 1:6": "So when they came together, they asked Him, “Lord, will You at this time restore the kingdom to Israel?”",
+ "Acts 1:7": "Jesus replied, “It is not for you to know times or seasons that the Father has fixed by His own authority.",
+ "Acts 1:16": "“Brothers, the Scripture had to be fulfilled that the Holy Spirit foretold through the mouth of David concerning Judas, who became a guide for those who arrested Jesus.",
+ "Acts 1:17": "He was one of our number and shared in this ministry.”",
+ "Acts 1:18": "(Now with the reward for his wickedness Judas bought a field; there he fell headlong and burst open in the middle, and all his intestines spilled out.",
+ "Acts 1:19": "This became known to all who lived in Jerusalem, so they called that field in their own language Akeldama, that is, Field of Blood.)",
+ "Acts 2:8": "How is it then that each of us hears them in his own native language?",
+ "Acts 2:9": "Parthians, Medes, and Elamites; residents of Mesopotamia, Judea and Cappadocia, Pontus and Asia,",
+ "Acts 2:10": "Phrygia and Pamphylia, Egypt and the parts of Libya near Cyrene; visitors from Rome,",
+ "Acts 2:11": "both Jews and converts to Judaism; Cretans and Arabs—we hear them declaring the wonders of God in our own tongues!”",
  "Acts 2:22": "Men of Israel, listen to this message: Jesus of Nazareth was a man certified by God to you by miracles, wonders, and signs, which God did among you through Him, as you yourselves know.",
  "Acts 2:23": "He was delivered up by God’s set plan and foreknowledge, and you, by the hands of the lawless, put Him to death by nailing Him to the cross.",
  "Acts 2:24": "But God raised Him from the dead, releasing Him from the agony of death, because it was impossible for death to keep Him in its grip.",
@@ -792,29 +1053,84 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Acts 2:34": "For David did not ascend into heaven, but he himself says: ‘The Lord said to my Lord, “Sit at My right hand",
  "Acts 2:35": "until I make Your enemies a footstool for Your feet.”’",
  "Acts 2:36": "Therefore let all Israel know with certainty that God has made this Jesus, whom you crucified, both Lord and Christ!”",
+ "Acts 2:37": "When the people heard this, they were cut to the heart and asked Peter and the other apostles, “Brothers, what shall we do?”",
+ "Acts 2:38": "Peter replied, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit.",
+ "Acts 2:39": "This promise belongs to you and your children and to all who are far off—to all whom the Lord our God will call to Himself.”",
+ "Acts 2:40": "With many other words he testified, and he urged them, “Be saved from this corrupt generation.”",
+ "Acts 2:41": "Those who embraced his message were baptized, and about three thousand were added to the believers that day.",
  "Acts 2:42": "They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer.",
  "Acts 2:43": "A sense of awe came over everyone, and the apostles performed many wonders and signs.",
  "Acts 2:44": "All the believers were together and had everything in common.",
  "Acts 2:45": "Selling their possessions and goods, they shared with anyone who was in need.",
  "Acts 2:46": "With one accord they continued to meet daily in the temple courts and to break bread from house to house, sharing their meals with gladness and sincerity of heart,",
  "Acts 2:47": "praising God and enjoying the favor of all the people. And the Lord added to their number daily those who were being saved.",
- "Acts 3:1": "One afternoon Peter and John were going up to the temple at the hour of prayer, the ninth hour.",
- "Acts 3:2": "And a man who was lame from birth was being carried to the temple gate called Beautiful, where he was put every day to beg from those entering the temple courts.",
- "Acts 3:3": "When he saw Peter and John about to enter, he asked them for money.",
- "Acts 3:4": "Peter looked directly at him, as did John. “Look at us!” said Peter.",
- "Acts 3:5": "So the man gave them his attention, expecting to receive something from them.",
- "Acts 3:6": "But Peter said, “Silver or gold I do not have, but what I have I give you: In the name of Jesus Christ of Nazareth, get up and walk!”",
- "Acts 3:7": "Taking him by the right hand, Peter helped him up, and at once the man’s feet and ankles were made strong.",
- "Acts 3:8": "He sprang to his feet and began to walk. Then he went with them into the temple courts, walking and leaping and praising God.",
- "Acts 3:9": "When all the people saw him walking and praising God,",
- "Acts 3:10": "they recognized him as the man who used to sit begging at the Beautiful Gate of the temple, and they were filled with wonder and amazement at what had happened to him.",
- "Acts 3:11": "While the man clung to Peter and John, all the people were astonished and ran to them in the walkway called Solomon’s Colonnade.",
- "Acts 3:12": "And when Peter saw this, he addressed the people: “Men of Israel, why are you surprised by this? Why do you stare at us as if by our own power or godliness we had made this man walk?",
- "Acts 3:13": "The God of Abraham, Isaac, and Jacob, the God of our fathers, has glorified His servant Jesus. You handed Him over and rejected Him before Pilate, even though he had decided to release Him.",
- "Acts 3:14": "You rejected the Holy and Righteous One and asked that a murderer be released to you.",
- "Acts 3:15": "You killed the Author of life, but God raised Him from the dead, and we are witnesses of this fact.",
- "Acts 3:16": "By faith in the name of Jesus, this man whom you see and know has been made strong. It is Jesus’ name and the faith that comes through Him that has given him this complete healing in your presence.",
+ "Acts 3:18": "But in this way God has fulfilled what He foretold through all the prophets, saying that His Christ would suffer.",
+ "Acts 3:19": "Repent, then, and turn back, so that your sins may be wiped away,",
+ "Acts 3:20": "that times of refreshing may come from the presence of the Lord, and that He may send Jesus, the Christ, who has been appointed for you.",
+ "Acts 3:21": "Heaven must take Him in until the time comes for the restoration of all things, which God announced long ago through His holy prophets.",
+ "Acts 3:22": "For Moses said, ‘The Lord your God will raise up for you a prophet like me from among your brothers. You must listen to Him in everything He tells you.",
+ "Acts 3:23": "Everyone who does not listen to Him will be completely cut off from among his people.’",
+ "Acts 3:24": "Indeed, all the prophets from Samuel on, as many as have spoken, have proclaimed these days.",
+ "Acts 3:25": "And you are sons of the prophets and of the covenant God made with your fathers when He said to Abraham, ‘Through your offspring all the families of the earth will be blessed.’",
+ "Acts 3:26": "When God raised up His Servant, He sent Him first to you to bless you by turning each of you from your wicked ways.”",
+ "Acts 4:8": "Then Peter, filled with the Holy Spirit, said to them, “Rulers and elders of the people!",
+ "Acts 4:9": "If we are being examined today about a kind service to a man who was lame, to determine how he was healed,",
+ "Acts 4:10": "then let this be known to all of you and to all the people of Israel: It is by the name of Jesus Christ of Nazareth, whom you crucified but whom God raised from the dead, that this man stands before you healed.",
+ "Acts 4:11": "This Jesus is ‘the stone you builders rejected, which has become the cornerstone.’",
  "Acts 4:12": "Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved.”",
+ "Acts 4:13": "When they saw the boldness of Peter and John and realized that they were unschooled, ordinary men, they marveled and took note that these men had been with Jesus.",
+ "Acts 4:14": "And seeing the man who had been healed standing there with them, they had nothing to say in response.",
+ "Acts 4:15": "So they ordered them to leave the Sanhedrin and then conferred together.",
+ "Acts 4:16": "“What shall we do with these men?” they asked. “It is clear to everyone living in Jerusalem that a remarkable miracle has occurred through them, and we cannot deny it.",
+ "Acts 4:17": "But to keep this message from spreading any further among the people, we must warn them not to speak to anyone in this name.”",
+ "Acts 4:18": "Then they called them in again and commanded them not to speak or teach at all in the name of Jesus.",
+ "Acts 4:19": "But Peter and John replied, “Judge for yourselves whether it is right in God’s sight to listen to you rather than God.",
+ "Acts 4:20": "For we cannot stop speaking about what we have seen and heard.”",
+ "Acts 6:1": "In those days when the disciples were increasing in number, the Grecian Jews among them began to grumble against the Hebraic Jews because their widows were being overlooked in the daily distribution of food.",
+ "Acts 6:2": "So the Twelve summoned all the disciples and said, “It is unacceptable for us to neglect the word of God in order to wait on tables.",
+ "Acts 6:3": "Therefore, brothers, select from among you seven men confirmed to be full of the Spirit and wisdom. We will assign this responsibility to them",
+ "Acts 6:4": "and will devote ourselves to prayer and to the ministry of the word.”",
+ "Acts 6:5": "This proposal pleased the whole group. They chose Stephen, a man full of faith and of the Holy Spirit, as well as Philip, Prochorus, Nicanor, Timon, Parmenas, and Nicolas from Antioch, a convert to Judaism.",
+ "Acts 6:6": "They presented these seven to the apostles, who prayed and laid their hands on them.",
+ "Acts 8:30": "So Philip ran up and heard the man reading Isaiah the prophet. “Do you understand what you are reading?” Philip asked.",
+ "Acts 8:31": "“How can I,” he said, “unless someone guides me?” And he invited Philip to come up and sit with him.",
+ "Acts 8:32": "The eunuch was reading this passage of Scripture: “He was led like a sheep to the slaughter, and as a lamb before the shearer is silent, so He did not open His mouth.",
+ "Acts 8:33": "In His humiliation He was deprived of justice. Who can recount His descendants? For His life was removed from the earth.”",
+ "Acts 8:34": "“Tell me,” said the eunuch, “who is the prophet talking about, himself or someone else?”",
+ "Acts 8:35": "Then Philip began with this very Scripture and told him the good news about Jesus.",
+ "Acts 10:1": "At Caesarea there was a man named Cornelius, a centurion in what was called the Italian Regiment.",
+ "Acts 10:2": "He and all his household were devout and God-fearing. He gave generously to the people and prayed to God regularly.",
+ "Acts 10:3": "One day at about the ninth hour, he had a clear vision of an angel of God who came to him and said, “Cornelius!”",
+ "Acts 10:4": "Cornelius stared at him in fear and asked, “What is it, Lord?” The angel answered, “Your prayers and gifts to the poor have ascended as a memorial offering before God.",
+ "Acts 10:5": "Now send men to Joppa to call for a man named Simon who is called Peter.",
+ "Acts 10:6": "He is staying with Simon the tanner, whose house is by the sea.”",
+ "Acts 10:7": "When the angel who spoke to him had gone, Cornelius called two of his servants and a devout soldier from among his attendants.",
+ "Acts 10:8": "He explained what had happened and sent them to Joppa.",
+ "Acts 10:9": "The next day at about the sixth hour, as the men were approaching the city on their journey, Peter went up on the roof to pray.",
+ "Acts 10:10": "He became hungry and wanted something to eat, but while the meal was being prepared, he fell into a trance.",
+ "Acts 10:11": "He saw heaven open and something like a large sheet being let down to earth by its four corners.",
+ "Acts 10:12": "It contained all kinds of four-footed animals and reptiles of the earth, as well as birds of the air.",
+ "Acts 10:13": "Then a voice said to him: “Get up, Peter, kill and eat!”",
+ "Acts 10:14": "“No, Lord!” Peter answered. “I have never eaten anything impure or unclean.”",
+ "Acts 10:15": "The voice spoke to him a second time: “Do not call anything impure that God has made clean.”",
+ "Acts 10:16": "This happened three times, and all at once the sheet was taken back up into heaven.",
+ "Acts 10:17": "While Peter was puzzling over the meaning of the vision, the men sent by Cornelius found Simon’s house and approached the gate.",
+ "Acts 10:18": "They called out to ask if Simon called Peter was staying there.",
+ "Acts 10:19": "As Peter continued to reflect on the vision, the Spirit said to him, “Behold, three men are looking for you.",
+ "Acts 10:20": "So get up! Go downstairs and accompany them without hesitation, because I have sent them.”",
+ "Acts 10:21": "So Peter went down to the men and said, “Here am I, the one you are looking for. Why have you come?”",
+ "Acts 10:22": "“Cornelius the centurion has sent us,” they said. “He is a righteous and God-fearing man with a good reputation among the whole Jewish nation. A holy angel instructed him to request your presence in his home so he could hear a message from you.”",
+ "Acts 10:23": "So Peter invited them in as his guests. And the next day he got ready and went with them, accompanied by some of the brothers from Joppa.",
+ "Acts 10:24": "The following day he arrived in Caesarea, where Cornelius was expecting them and had called together his relatives and close friends.",
+ "Acts 10:25": "As Peter was about to enter, Cornelius met him and fell at his feet to worship him.",
+ "Acts 10:26": "But Peter helped him up. “Stand up,” he said, “I am only a man myself.”",
+ "Acts 10:27": "As Peter talked with him, he went inside and found many people gathered together.",
+ "Acts 10:28": "He said to them, “You know how unlawful it is for a Jew to associate with a foreigner or visit him. But God has shown me that I should not call any man impure or unclean.",
+ "Acts 10:29": "So when I was invited, I came without objection. I ask, then, why have you sent for me?”",
+ "Acts 10:30": "Cornelius answered: “Four days ago I was in my house praying at this, the ninth hour. Suddenly a man in radiant clothing stood before me",
+ "Acts 10:31": "and said, ‘Cornelius, your prayer has been heard, and your gifts to the poor have been remembered before God.",
+ "Acts 10:32": "Therefore send to Joppa for Simon, who is called Peter. He is a guest in the home of Simon the tanner, by the sea.’",
+ "Acts 10:33": "So I sent for you immediately, and you were kind enough to come. Now then, we are all here in the presence of God to listen to everything the Lord has instructed you to tell us.”",
  "Acts 10:34": "Then Peter began to speak: “I now truly understand that God does not show favoritism,",
  "Acts 10:35": "but welcomes those from every nation who fear Him and do what is right.",
  "Acts 10:36": "He has sent this message to the people of Israel, proclaiming the gospel of peace through Jesus Christ, who is Lord of all.",
@@ -825,16 +1141,19 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Acts 10:41": "not by all the people, but by the witnesses God had chosen beforehand, by us who ate and drank with Him after He rose from the dead.",
  "Acts 10:42": "And He commanded us to preach to the people and to testify that He is the One appointed by God to judge the living and the dead.",
  "Acts 10:43": "All the prophets testify about Him that everyone who believes in Him receives forgiveness of sins through His name.”",
+ "Acts 10:44": "While Peter was still speaking these words, the Holy Spirit fell upon all who heard his message.",
+ "Acts 10:45": "All the circumcised believers who had accompanied Peter were astounded that the gift of the Holy Spirit had been poured out even on the Gentiles.",
+ "Acts 10:46": "For they heard them speaking in tongues and exalting God. Then Peter said,",
+ "Acts 10:47": "“Can anyone withhold the water to baptize these people? They have received the Holy Spirit just as we have!”",
+ "Acts 10:48": "So he ordered that they be baptized in the name of Jesus Christ. Then they asked him to stay for a few days.",
+ "Acts 14:23": "Paul and Barnabas appointed elders for them in each church, praying and fasting as they entrusted them to the Lord, in whom they had believed.",
+ "Acts 16:14": "Among those listening was a woman named Lydia, a dealer in purple cloth from the city of Thyatira, who was a worshiper of God. The Lord opened her heart to respond to Paul’s message.",
  "Acts 17:2": "As was his custom, Paul went into the synagogue, and on three Sabbaths he reasoned with them from the Scriptures,",
  "Acts 17:3": "explaining and proving that the Christ had to suffer and rise from the dead. “This Jesus I am proclaiming to you is the Christ,” he declared.",
  "Acts 17:4": "Some of the Jews were persuaded and joined Paul and Silas, along with a large number of God-fearing Greeks and quite a few leading women.",
+ "Acts 17:10": "As soon as night had fallen, the brothers sent Paul and Silas away to Berea. On arriving there, they went into the Jewish synagogue.",
  "Acts 17:11": "Now the Bereans were more noble-minded than the Thessalonians, for they received the message with great eagerness and examined the Scriptures every day to see if these teachings were true.",
- "Acts 17:16": "While Paul was waiting for them in Athens, he was deeply disturbed in his spirit to see that the city was full of idols.",
- "Acts 17:17": "So he reasoned in the synagogue with the Jews and God-fearing Gentiles, and in the marketplace with those he met each day.",
- "Acts 17:18": "Some Epicurean and Stoic philosophers also began to debate with him. Some of them asked, “What is this babbler trying to say?” Others said, “He seems to be advocating foreign gods.” They said this because Paul was proclaiming the good news of Jesus and the resurrection.",
- "Acts 17:19": "So they took Paul and brought him to the Areopagus, where they asked him, “May we know what this new teaching is that you are presenting?",
- "Acts 17:20": "For you are bringing some strange notions to our ears, and we want to know what they mean.”",
- "Acts 17:21": "Now all the Athenians and foreigners who lived there spent their time doing nothing more than hearing and articulating new ideas.",
+ "Acts 17:12": "As a result, many of them believed, along with quite a few prominent Greek women and men.",
  "Acts 17:22": "Then Paul stood up in the meeting of the Areopagus and said, “Men of Athens, I see that in every way you are very religious.",
  "Acts 17:23": "For as I walked around and examined your objects of worship, I even found an altar with this inscription: TO AN UNKNOWN GOD. Therefore what you worship as something unknown, I now proclaim to you.",
  "Acts 17:24": "The God who made the world and everything in it is the Lord of heaven and earth and does not live in temples made by human hands.",
@@ -845,24 +1164,33 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Acts 17:29": "Therefore, being offspring of God, we should not think that the Divine Being is like gold or silver or stone, an image formed by man’s skill and imagination.",
  "Acts 17:30": "Although God overlooked the ignorance of earlier times, He now commands all people everywhere to repent.",
  "Acts 17:31": "For He has set a day when He will judge the world with justice by the Man He has appointed. He has given proof of this to everyone by raising Him from the dead.”",
- "Acts 17:32": "When they heard about the resurrection of the dead, some began to mock him, but others said, “We want to hear you again on this topic.”",
- "Acts 17:33": "At that, Paul left the Areopagus.",
- "Acts 17:34": "But some joined him and believed, including Dionysius the Areopagite, a woman named Damaris, and others who were with them.",
+ "Acts 18:24": "Meanwhile a Jew named Apollos, a native of Alexandria, came to Ephesus. He was an eloquent man, well versed in the Scriptures.",
+ "Acts 18:25": "He had been instructed in the way of the Lord and was fervent in spirit. He spoke and taught accurately about Jesus, though he knew only the baptism of John.",
  "Acts 18:26": "And he began to speak boldly in the synagogue. When Priscilla and Aquila heard him, they took him aside and explained to him the way of God more accurately.",
  "Acts 20:7": "On the first day of the week we came together to break bread. Since Paul was ready to leave the next day, he talked to them and kept on speaking until midnight.",
+ "Acts 26:24": "At this stage of Paul’s defense, Festus exclaimed in a loud voice, “You are insane, Paul! Your great learning is driving you to madness!”",
+ "Acts 26:25": "But Paul answered, “I am not insane, most excellent Festus; I am speaking words of truth and sobriety.",
+ "Acts 26:26": "For the king knows about these matters, and I can speak freely to him. I am confident that none of this has escaped his notice, because it was not done in a corner.",
+ "Acts 26:27": "King Agrippa, do you believe the prophets? I know you do.”",
+ "Acts 26:28": "Then Agrippa said to Paul, “Can you persuade me in such a short time to become a Christian?”",
+ "Acts 26:29": "“Short time or long,” Paul replied, “I wish to God that not only you but all who hear me this day may become what I am, except for these chains.”",
  "Romans 1:3": "regarding His Son, who was a descendant of David according to the flesh,",
  "Romans 1:4": "and who through the Spirit of holiness was declared with power to be the Son of God by His resurrection from the dead: Jesus Christ our Lord.",
- "Romans 1:16": "I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek.",
- "Romans 1:17": "For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.”",
  "Romans 1:18": "The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness.",
  "Romans 1:19": "For what may be known about God is plain to them, because God has made it plain to them.",
  "Romans 1:20": "For since the creation of the world God’s invisible qualities, His eternal power and divine nature, have been clearly seen, being understood from His workmanship, so that men are without excuse.",
+ "Romans 1:21": "For although they knew God, they neither glorified Him as God nor gave thanks to Him, but they became futile in their thinking and darkened in their foolish hearts.",
+ "Romans 1:22": "Although they claimed to be wise, they became fools,",
+ "Romans 1:23": "and exchanged the glory of the immortal God for images of mortal man and birds and animals and reptiles.",
+ "Romans 1:24": "Therefore God gave them over in the desires of their hearts to impurity for the dishonoring of their bodies with one another.",
+ "Romans 1:25": "They exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator, who is forever worthy of praise! Amen.",
  "Romans 1:26": "For this reason God gave them over to dishonorable passions. Even their women exchanged natural relations for unnatural ones.",
  "Romans 1:27": "Likewise, the men abandoned natural relations with women and burned with lust for one another. Men committed indecent acts with other men and received in themselves the due penalty for their error.",
- "Romans 2:1": "You, therefore, have no excuse, you who pass judgment on another. For on whatever grounds you judge the other, you are condemning yourself, because you who pass judgment do the same things.",
- "Romans 2:2": "And we know that God’s judgment against those who do such things is based on truth.",
- "Romans 2:3": "So when you, O man, pass judgment on others, yet do the same things, do you think you will escape God’s judgment?",
- "Romans 2:4": "Or do you disregard the riches of His kindness, tolerance, and patience, not realizing that God’s kindness leads you to repentance?",
+ "Romans 1:28": "Furthermore, since they did not see fit to acknowledge God, He gave them up to a depraved mind, to do what ought not to be done.",
+ "Romans 1:29": "They have become filled with every kind of wickedness, evil, greed, and depravity. They are full of envy, murder, strife, deceit, and malice. They are gossips,",
+ "Romans 1:30": "slanderers, God-haters, insolent, arrogant, and boastful. They invent new forms of evil; they disobey their parents.",
+ "Romans 1:31": "They are senseless, faithless, heartless, merciless.",
+ "Romans 1:32": "Although they know God’s righteous decree that those who do such things are worthy of death, they not only continue to do these things, but also approve of those who practice them.",
  "Romans 2:5": "But because of your hard and unrepentant heart, you are storing up wrath against yourself for the day of wrath, when God’s righteous judgment will be revealed.",
  "Romans 2:6": "God “will repay each one according to his deeds.”",
  "Romans 2:7": "To those who by perseverance in doing good seek glory, honor, and immortality, He will give eternal life.",
@@ -870,13 +1198,35 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Romans 2:9": "There will be trouble and distress for every human being who does evil, first for the Jew, then for the Greek;",
  "Romans 2:10": "but glory, honor, and peace for everyone who does good, first for the Jew, then for the Greek.",
  "Romans 2:11": "For God does not show favoritism.",
- "Romans 2:12": "All who sin apart from the law will also perish apart from the law, and all who sin under the law will be judged by the law.",
- "Romans 2:13": "For it is not the hearers of the law who are righteous before God, but it is the doers of the law who will be declared righteous.",
  "Romans 2:14": "Indeed, when Gentiles, who do not have the law, do by nature what the law requires, they are a law to themselves, even though they do not have the law.",
  "Romans 2:15": "So they show that the work of the law is written on their hearts, their consciences also bearing witness, and their thoughts either accusing or defending them",
  "Romans 2:16": "on the day when God will judge men’s secrets through Christ Jesus, as proclaimed by my gospel.",
- "Romans 5:1": "Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ,",
- "Romans 5:2": "through whom we have gained access by faith into this grace in which we stand. And we rejoice in the hope of the glory of God.",
+ "Romans 2:17": "Now you, if you call yourself a Jew; if you rely on the law and boast in God;",
+ "Romans 2:18": "if you know His will and approve of what is superior because you are instructed by the law;",
+ "Romans 2:19": "if you are convinced that you are a guide for the blind, a light for those in darkness,",
+ "Romans 2:20": "an instructor of the foolish, a teacher of infants, because you have in the law the embodiment of knowledge and truth—",
+ "Romans 2:21": "you, then, who teach others, do you not teach yourself? You who preach against stealing, do you steal?",
+ "Romans 2:22": "You who forbid adultery, do you commit adultery? You who abhor idols, do you rob temples?",
+ "Romans 2:23": "You who boast in the law, do you dishonor God by breaking the law?",
+ "Romans 2:24": "As it is written: “God’s name is blasphemed among the Gentiles because of you.”",
+ "Romans 3:9": "What then? Are we any better? Not at all. For we have already made the charge that Jews and Greeks alike are all under sin.",
+ "Romans 3:10": "As it is written: “There is no one righteous, not even one.",
+ "Romans 3:11": "There is no one who understands, no one who seeks God.",
+ "Romans 3:12": "All have turned away, they have together become worthless; there is no one who does good, not even one.”",
+ "Romans 3:13": "“Their throats are open graves; their tongues practice deceit.” “The venom of vipers is on their lips.”",
+ "Romans 3:14": "“Their mouths are full of cursing and bitterness.”",
+ "Romans 3:15": "“Their feet are swift to shed blood;",
+ "Romans 3:16": "ruin and misery lie in their wake,",
+ "Romans 3:17": "and the way of peace they have not known.”",
+ "Romans 3:18": "“There is no fear of God before their eyes.”",
+ "Romans 3:19": "Now we know that whatever the law says, it says to those who are under the law, so that every mouth may be silenced and the whole world held accountable to God.",
+ "Romans 3:20": "Therefore no one will be justified in His sight by works of the law. For the law merely brings awareness of sin.",
+ "Romans 3:21": "But now, apart from the law, the righteousness of God has been revealed, as attested by the Law and the Prophets.",
+ "Romans 3:22": "And this righteousness from God comes through faith in Jesus Christ to all who believe. There is no distinction,",
+ "Romans 3:23": "for all have sinned and fall short of the glory of God,",
+ "Romans 3:24": "and are justified freely by His grace through the redemption that is in Christ Jesus.",
+ "Romans 3:25": "God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand.",
+ "Romans 3:26": "He did this to demonstrate His righteousness at the present time, so as to be just and to justify the one who has faith in Jesus.",
  "Romans 5:3": "Not only that, but we also rejoice in our sufferings, because we know that suffering produces perseverance;",
  "Romans 5:4": "perseverance, character; and character, hope.",
  "Romans 5:5": "And hope does not disappoint us, because God has poured out His love into our hearts through the Holy Spirit, whom He has given us.",
@@ -894,17 +1244,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Romans 5:20": "The law came in so that the trespass would increase; but where sin increased, grace increased all the more,",
  "Romans 5:21": "so that, just as sin reigned in death, so also grace might reign through righteousness to bring eternal life through Jesus Christ our Lord.",
  "Romans 6:23": "For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.",
- "Romans 7:15": "I do not understand what I do. For what I want to do, I do not do. But what I hate, I do.",
- "Romans 7:16": "And if I do what I do not want to do, I admit that the law is good.",
- "Romans 7:17": "In that case, it is no longer I who do it, but it is sin living in me that does it.",
- "Romans 7:18": "I know that nothing good lives in me, that is, in my flesh; for I have the desire to do what is good, but I cannot carry it out.",
- "Romans 7:19": "For I do not do the good I want to do. Instead, I keep on doing the evil I do not want to do.",
- "Romans 7:20": "And if I do what I do not want, it is no longer I who do it, but it is sin living in me that does it.",
- "Romans 7:21": "So this is the principle I have discovered: When I want to do good, evil is right there with me.",
- "Romans 7:22": "For in my inner being I delight in God’s law.",
- "Romans 7:23": "But I see another law at work in my body, warring against the law of my mind and holding me captive to the law of sin that dwells within me.",
- "Romans 7:24": "What a wretched man I am! Who will rescue me from this body of death?",
- "Romans 7:25": "Thanks be to God, through Jesus Christ our Lord! So then, with my mind I serve the law of God, but with my flesh I serve the law of sin.",
  "Romans 8:18": "I consider that our present sufferings are not comparable to the glory that will be revealed in us.",
  "Romans 8:19": "The creation waits in eager expectation for the revelation of the sons of God.",
  "Romans 8:20": "For the creation was subjected to futility, not by its own will, but because of the One who subjected it, in hope",
@@ -913,12 +1252,44 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Romans 8:23": "Not only that, but we ourselves, who have the firstfruits of the Spirit, groan inwardly as we wait eagerly for our adoption as sons, the redemption of our bodies.",
  "Romans 8:24": "For in this hope we were saved; but hope that is seen is no hope at all. Who hopes for what he can already see?",
  "Romans 8:25": "But if we hope for what we do not yet see, we wait for it patiently.",
+ "Romans 8:28": "And we know that God works all things together for the good of those who love Him, who are called according to His purpose.",
+ "Romans 8:29": "For those God foreknew, He also predestined to be conformed to the image of His Son, so that He would be the firstborn among many brothers.",
+ "Romans 8:30": "And those He predestined, He also called; those He called, He also justified; those He justified, He also glorified.",
+ "Romans 8:32": "He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?",
+ "Romans 9:1": "I speak the truth in Christ; I am not lying, as confirmed by my conscience in the Holy Spirit.",
+ "Romans 9:2": "I have deep sorrow and unceasing anguish in my heart.",
+ "Romans 9:3": "For I could wish that I myself were cursed and cut off from Christ for the sake of my brothers, my own flesh and blood,",
+ "Romans 10:1": "Brothers, my heart’s desire and prayer to God for the Israelites is for their salvation.",
+ "Romans 10:2": "For I testify about them that they are zealous for God, but not on the basis of knowledge.",
+ "Romans 10:3": "Because they were ignorant of God’s righteousness and sought to establish their own, they did not submit to God’s righteousness.",
+ "Romans 10:4": "For Christ is the end of the law, to bring righteousness to everyone who believes.",
+ "Romans 10:14": "How then can they call on the One in whom they have not believed? And how can they believe in the One of whom they have not heard? And how can they hear without someone to preach?",
+ "Romans 10:15": "And how can they preach unless they are sent? As it is written: “How beautiful are the feet of those who bring good news!”",
+ "Romans 10:16": "But not all of them welcomed the good news. For Isaiah says, “Lord, who has believed our message?”",
+ "Romans 10:17": "Consequently, faith comes by hearing, and hearing by the word of Christ.",
  "Romans 11:1": "I ask then, did God reject His people? Certainly not! I am an Israelite myself, a descendant of Abraham, from the tribe of Benjamin.",
  "Romans 11:2": "God did not reject His people, whom He foreknew. Do you not know what the Scripture says about Elijah, how he appealed to God against Israel:",
+ "Romans 11:17": "Now if some branches have been broken off, and you, a wild olive shoot, have been grafted in among the others to share in the nourishment of the olive root,",
+ "Romans 11:18": "do not boast over those branches. If you do, remember this: You do not support the root, but the root supports you.",
+ "Romans 11:19": "You will say then, “Branches were broken off so that I could be grafted in.”",
+ "Romans 11:20": "That is correct: They were broken off because of unbelief, but you stand by faith. Do not be arrogant, but be afraid.",
+ "Romans 11:21": "For if God did not spare the natural branches, He will certainly not spare you either.",
+ "Romans 11:22": "Take notice, therefore, of the kindness and severity of God: severity to those who fell, but kindness to you, if you continue in His kindness. Otherwise you also will be cut off.",
+ "Romans 11:23": "And if they do not persist in unbelief, they will be grafted in, for God is able to graft them in again.",
+ "Romans 11:24": "For if you were cut from a wild olive tree, and contrary to nature were grafted into one that is cultivated, how much more readily will these, the natural branches, be grafted into their own olive tree!",
+ "Romans 11:25": "I do not want you to be ignorant of this mystery, brothers, so that you will not be conceited: A hardening in part has come to Israel, until the full number of the Gentiles has come in.",
+ "Romans 11:26": "And so all Israel will be saved, as it is written: “The Deliverer will come from Zion; He will remove godlessness from Jacob.",
+ "Romans 11:27": "And this is My covenant with them when I take away their sins.”",
  "Romans 11:28": "Regarding the gospel, they are enemies on your account; but regarding election, they are loved on account of the patriarchs.",
  "Romans 11:29": "For God’s gifts and His call are irrevocable.",
+ "Romans 11:33": "O, the depth of the riches of the wisdom and knowledge of God! How unsearchable are His judgments, and untraceable His ways!",
+ "Romans 11:34": "“Who has known the mind of the Lord? Or who has been His counselor?”",
+ "Romans 11:35": "“Who has first given to God, that God should repay him?”",
+ "Romans 11:36": "For from Him and through Him and to Him are all things. To Him be the glory forever! Amen.",
  "Romans 12:2": "Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God.",
+ "Romans 12:14": "Bless those who persecute you. Bless and do not curse.",
  "Romans 12:15": "Rejoice with those who rejoice; weep with those who weep.",
+ "Romans 12:16": "Live in harmony with one another. Do not be proud, but associate with the lowly. Do not be conceited.",
  "Romans 12:17": "Do not repay anyone evil for evil. Carefully consider what is right in the eyes of everybody.",
  "Romans 12:18": "If it is possible on your part, live at peace with everyone.",
  "Romans 12:19": "Do not avenge yourselves, beloved, but leave room for God’s wrath. For it is written: “Vengeance is Mine; I will repay, says the Lord.”",
@@ -950,27 +1321,47 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Romans 16:5": "Greet also the church that meets at their house. Greet my beloved Epenetus, who was the first convert to Christ in the province of Asia.",
  "Romans 16:6": "Greet Mary, who has worked very hard for you.",
  "Romans 16:7": "Greet Andronicus and Junia, my fellow countrymen and fellow prisoners. They are outstanding among the apostles, and they were in Christ before I was.",
+ "1 Corinthians 1:22": "Jews demand signs and Greeks search for wisdom,",
  "1 Corinthians 1:23": "but we preach Christ crucified, a stumbling block to Jews and foolishness to Gentiles,",
- "1 Corinthians 2:8": "None of the rulers of this age understood it. For if they had, they would not have crucified the Lord of glory.",
+ "1 Corinthians 1:24": "but to those who are called, both Jews and Greeks, Christ the power of God and the wisdom of God.",
+ "1 Corinthians 1:25": "For the foolishness of God is wiser than man’s wisdom, and the weakness of God is stronger than man’s strength.",
+ "1 Corinthians 1:26": "Brothers, consider the time of your calling: Not many of you were wise by human standards; not many were powerful; not many were of noble birth.",
+ "1 Corinthians 1:27": "But God chose the foolish things of the world to shame the wise; God chose the weak things of the world to shame the strong.",
+ "1 Corinthians 1:28": "He chose the lowly and despised things of the world, and the things that are not, to nullify the things that are,",
+ "1 Corinthians 1:29": "so that no one may boast in His presence.",
+ "1 Corinthians 1:30": "It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption.",
+ "1 Corinthians 3:6": "I planted the seed and Apollos watered it, but God made it grow.",
+ "1 Corinthians 3:7": "So neither he who plants nor he who waters is anything, but only God, who makes things grow.",
  "1 Corinthians 6:9": "Do you not know that the wicked will not inherit the kingdom of God? Do not be deceived: Neither the sexually immoral, nor idolaters, nor adulterers, nor men who submit to or perform homosexual acts,",
  "1 Corinthians 6:10": "nor thieves, nor the greedy, nor drunkards, nor verbal abusers, nor swindlers, will inherit the kingdom of God.",
- "1 Corinthians 7:12": "To the rest I say this (I, not the Lord): If a brother has an unbelieving wife and she is willing to live with him, he must not divorce her.",
- "1 Corinthians 8:1": "Now about food sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up.",
- "1 Corinthians 8:2": "The one who thinks he knows something does not yet know as he ought to know.",
- "1 Corinthians 8:3": "But the one who loves God is known by God.",
+ "1 Corinthians 6:11": "And that is what some of you were. But you were washed, you were sanctified, you were justified, in the name of the Lord Jesus Christ and by the Spirit of our God.",
+ "1 Corinthians 7:7": "I wish that all men were as I am. But each man has his own gift from God; one has this gift, another has that.",
+ "1 Corinthians 7:8": "Now to the unmarried and widows I say this: It is good for them to remain unmarried, as I am.",
+ "1 Corinthians 9:19": "Though I am free of obligation to anyone, I make myself a slave to everyone, to win as many as possible.",
+ "1 Corinthians 9:20": "To the Jews I became like a Jew, to win the Jews. To those under the law I became like one under the law (though I myself am not under the law), to win those under the law.",
+ "1 Corinthians 9:21": "To those without the law I became like one without the law (though I am not outside the law of God but am under the law of Christ), to win those without the law.",
+ "1 Corinthians 9:22": "To the weak I became weak, to win the weak. I have become all things to all people so that by all possible means I might save some.",
+ "1 Corinthians 9:23": "I do all this for the sake of the gospel, so that I may share in its blessings.",
+ "1 Corinthians 11:5": "And every woman who prays or prophesies with her head uncovered dishonors her head, for it is just as if her head were shaved.",
  "1 Corinthians 11:23": "For I received from the Lord what I also passed on to you: The Lord Jesus, on the night He was betrayed, took bread,",
  "1 Corinthians 11:24": "and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.”",
  "1 Corinthians 11:25": "In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.”",
- "1 Corinthians 14:18": "I thank God that I speak in tongues more than all of you.",
- "1 Corinthians 14:19": "But in the church, I would rather speak five coherent words to instruct others than ten thousand words in a tongue.",
- "1 Corinthians 15:1": "Now, brothers, I want to remind you of the gospel I preached to you, which you received, and in which you stand firm.",
- "1 Corinthians 15:2": "By this gospel you are saved, if you hold firmly to the word I preached to you. Otherwise, you have believed in vain.",
+ "1 Corinthians 11:26": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes.",
+ "1 Corinthians 13:9": "For we know in part and we prophesy in part,",
+ "1 Corinthians 13:10": "but when the perfect comes, the partial passes away.",
+ "1 Corinthians 13:11": "When I was a child, I talked like a child, I thought like a child, I reasoned like a child. When I became a man, I set aside childish ways.",
+ "1 Corinthians 13:12": "Now we see but a dim reflection as in a mirror; then we shall see face to face. Now I know in part; then I shall know fully, even as I am fully known.",
+ "1 Corinthians 14:34": "Women are to be silent in the churches. They are not permitted to speak, but must be in submission, as the law says.",
+ "1 Corinthians 14:35": "If they wish to inquire about something, they are to ask their own husbands at home; for it is dishonorable for a woman to speak in the church.",
  "1 Corinthians 15:3": "For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures,",
  "1 Corinthians 15:4": "that He was buried, that He was raised on the third day according to the Scriptures,",
  "1 Corinthians 15:5": "and that He appeared to Cephas and then to the Twelve.",
  "1 Corinthians 15:6": "After that, He appeared to more than five hundred brothers at once, most of whom are still living, though some have fallen asleep.",
  "1 Corinthians 15:7": "Then He appeared to James, then to all the apostles.",
  "1 Corinthians 15:8": "And last of all He appeared to me also, as to one of untimely birth.",
+ "1 Corinthians 15:9": "For I am the least of the apostles and am unworthy to be called an apostle, because I persecuted the church of God.",
+ "1 Corinthians 15:10": "But by the grace of God I am what I am, and His grace to me was not in vain. No, I worked harder than all of them—yet not I, but the grace of God that was with me.",
+ "1 Corinthians 15:11": "Whether, then, it was I or they, this is what we preach, and this is what you believed.",
  "1 Corinthians 15:12": "But if it is preached that Christ has been raised from the dead, how can some of you say that there is no resurrection of the dead?",
  "1 Corinthians 15:13": "If there is no resurrection of the dead, then not even Christ has been raised.",
  "1 Corinthians 15:14": "And if Christ has not been raised, our preaching is worthless, and so is your faith.",
@@ -986,15 +1377,6 @@ export const BSB_VERSES: Record<string, string | null> = {
  "1 Corinthians 15:24": "Then the end will come, when He hands over the kingdom to God the Father after He has destroyed all dominion, authority, and power.",
  "1 Corinthians 15:25": "For He must reign until He has put all His enemies under His feet.",
  "1 Corinthians 15:26": "The last enemy to be destroyed is death.",
- "1 Corinthians 15:27": "For “God has put everything under His feet.” Now when it says that everything has been put under Him, this clearly does not include the One who put everything under Him.",
- "1 Corinthians 15:28": "And when all things have been subjected to Him, then the Son Himself will be made subject to Him who put all things under Him, so that God may be all in all.",
- "1 Corinthians 15:35": "But someone will ask, “How are the dead raised? With what kind of body will they come?”",
- "1 Corinthians 15:36": "You fool! What you sow does not come to life unless it dies.",
- "1 Corinthians 15:37": "And what you sow is not the body that will be, but just a seed, perhaps of wheat or something else.",
- "1 Corinthians 15:38": "But God gives it a body as He has designed, and to each kind of seed He gives its own body.",
- "1 Corinthians 15:39": "Not all flesh is the same: Men have one kind of flesh, animals have another, birds another, and fish another.",
- "1 Corinthians 15:40": "There are also heavenly bodies and earthly bodies. But the splendor of the heavenly bodies is of one degree, and the splendor of the earthly bodies is of another.",
- "1 Corinthians 15:41": "The sun has one degree of splendor, the moon another, and the stars another; and star differs from star in splendor.",
  "1 Corinthians 15:42": "So will it be with the resurrection of the dead: What is sown is perishable; it is raised imperishable.",
  "1 Corinthians 15:43": "It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power.",
  "1 Corinthians 15:44": "It is sown a natural body; it is raised a spiritual body. If there is a natural body, there is also a spiritual body.",
@@ -1004,51 +1386,62 @@ export const BSB_VERSES: Record<string, string | null> = {
  "1 Corinthians 15:48": "As was the earthly man, so also are those who are of the earth; and as is the heavenly man, so also are those who are of heaven.",
  "1 Corinthians 15:49": "And just as we have borne the likeness of the earthly man, so also shall we bear the likeness of the heavenly man.",
  "1 Corinthians 16:2": "On the first day of every week, each of you should set aside a portion of his income, saving it up, so that when I come no collections will be needed.",
- "2 Corinthians 5:17": "Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come!",
- "2 Corinthians 5:18": "All this is from God, who reconciled us to Himself through Christ and gave us the ministry of reconciliation:",
- "2 Corinthians 5:19": "that God was reconciling the world to Himself in Christ, not counting men’s trespasses against them. And He has committed to us the message of reconciliation.",
- "2 Corinthians 5:20": "Therefore we are ambassadors for Christ, as though God were making His appeal through us. We implore you on behalf of Christ: Be reconciled to God.",
- "2 Corinthians 5:21": "God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God.",
- "2 Corinthians 8:1": "Now, brothers, we want you to know about the grace that God has given the churches of Macedonia.",
- "2 Corinthians 8:2": "In the terrible ordeal they suffered, their abundant joy and deep poverty overflowed into rich generosity.",
- "2 Corinthians 8:3": "For I testify that they gave according to their ability and even beyond it. Of their own accord,",
- "2 Corinthians 8:4": "they earnestly pleaded with us for the privilege of sharing in this service to the saints.",
- "2 Corinthians 8:5": "And not only did they do as we expected, but they gave themselves first to the Lord and then to us, through the will of God.",
- "2 Corinthians 8:6": "So we urged Titus to help complete your act of grace, just as he had started it.",
- "2 Corinthians 8:7": "But just as you excel in everything—in faith, in speech, in knowledge, in complete earnestness, and in the love we inspired in you—see that you also excel in this grace of giving.",
- "2 Corinthians 8:8": "I am not giving a command, but I am testing the sincerity of your love through the earnestness of others.",
- "2 Corinthians 8:9": "For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich.",
- "2 Corinthians 8:10": "And this is my opinion about what is helpful for you in this matter: Last year you were the first not only to give, but even to have such a desire.",
- "2 Corinthians 8:11": "Now finish the work, so that you may complete it with the same eager desire, according to your means.",
- "2 Corinthians 8:12": "For if the eagerness is there, the gift is acceptable according to what one has, not according to what he does not have.",
- "2 Corinthians 8:13": "It is not our intention that others may be relieved while you are burdened, but that there may be equality.",
- "2 Corinthians 8:14": "At the present time, your surplus will meet their need, so that in turn their surplus will meet your need. This way there will be equality.",
- "2 Corinthians 8:15": "As it is written: “He who gathered much had no excess, and he who gathered little had no shortfall.”",
- "2 Corinthians 11:14": "And no wonder, for Satan himself masquerades as an angel of light.",
+ "2 Corinthians 4:2": "Instead, we have renounced secret and shameful ways. We do not practice deceit, nor do we distort the word of God. On the contrary, by open proclamation of the truth, we commend ourselves to every man’s conscience in the sight of God.",
+ "2 Corinthians 5:1": "For we know that if the earthly tent we live in is dismantled, we have a building from God, an eternal house in heaven, not built by human hands.",
+ "2 Corinthians 5:2": "For in this tent we groan, longing to be clothed with our heavenly dwelling,",
+ "2 Corinthians 5:3": "because when we are clothed, we will not be found naked.",
+ "2 Corinthians 5:4": "For while we are in this tent, we groan under our burdens, because we do not wish to be unclothed but clothed, so that our mortality may be swallowed up by life.",
+ "2 Corinthians 5:5": "And it is God who has prepared us for this very purpose and has given us the Spirit as a pledge of what is to come.",
+ "2 Corinthians 5:6": "Therefore we are always confident, although we know that while we are at home in the body, we are away from the Lord.",
+ "2 Corinthians 5:7": "For we walk by faith, not by sight.",
+ "2 Corinthians 5:8": "We are confident, then, and would prefer to be away from the body and at home with the Lord.",
+ "2 Corinthians 10:4": "The weapons of our warfare are not the weapons of the flesh. Instead, they have divine power to demolish strongholds.",
+ "2 Corinthians 10:5": "We demolish arguments and every presumption set up against the knowledge of God; and we take captive every thought to make it obedient to Christ.",
  "2 Corinthians 12:7": "or because of these surpassingly great revelations. So to keep me from becoming conceited, I was given a thorn in my flesh, a messenger of Satan, to torment me.",
  "2 Corinthians 12:8": "Three times I pleaded with the Lord to take it away from me.",
  "2 Corinthians 12:9": "But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me.",
  "2 Corinthians 12:10": "That is why, for the sake of Christ, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am strong.",
- "Galatians 1:11": "For I want you to know, brothers, that the gospel I preached was not devised by man.",
- "Galatians 1:12": "I did not receive it from any man, nor was I taught it; rather, I received it by revelation from Jesus Christ.",
+ "Galatians 1:6": "I am amazed how quickly you are deserting the One who called you by the grace of Christ and are turning to a different gospel—",
+ "Galatians 1:7": "which is not even a gospel. Evidently some people are troubling you and trying to distort the gospel of Christ.",
+ "Galatians 1:8": "But even if we or an angel from heaven should preach a gospel contrary to the one we preached to you, let him be under a curse!",
+ "Galatians 1:9": "As we have said before, so now I say again: If anyone is preaching to you a gospel contrary to the one you received, let him be under a curse!",
+ "Galatians 1:13": "For you have heard of my former way of life in Judaism, how severely I persecuted the church of God and tried to destroy it.",
+ "Galatians 1:14": "I was advancing in Judaism beyond many of my contemporaries and was extremely zealous for the traditions of my fathers.",
+ "Galatians 1:15": "But when God, who set me apart from my mother’s womb and called me by His grace, was pleased",
+ "Galatians 1:16": "to reveal His Son in me so that I might preach Him among the Gentiles, I did not rush to consult with flesh and blood,",
+ "Galatians 1:17": "nor did I go up to Jerusalem to the apostles who came before me, but I went into Arabia and later returned to Damascus.",
  "Galatians 1:18": "Only after three years did I go up to Jerusalem to confer with Cephas, and I stayed with him fifteen days.",
  "Galatians 1:19": "But I saw none of the other apostles except James, the Lord’s brother.",
+ "Galatians 1:20": "I assure you before God that what I am writing to you is no lie.",
+ "Galatians 1:21": "Later I went to the regions of Syria and Cilicia.",
+ "Galatians 1:22": "I was personally unknown, however, to the churches of Judea that are in Christ.",
+ "Galatians 1:23": "They only heard the account: “The man who formerly persecuted us is now preaching the faith he once tried to destroy.”",
+ "Galatians 1:24": "And they glorified God because of me.",
+ "Galatians 3:13": "Christ redeemed us from the curse of the law by becoming a curse for us. For it is written: “Cursed is everyone who is hung on a tree.”",
  "Galatians 3:28": "There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus.",
  "Galatians 4:4": "But when the time had fully come, God sent His Son, born of a woman, born under the law,",
+ "Galatians 5:22": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,",
+ "Galatians 5:23": "gentleness, and self-control. Against such things there is no law.",
+ "Galatians 6:2": "Carry one another’s burdens, and in this way you will fulfill the law of Christ.",
+ "Galatians 6:7": "Do not be deceived: God is not to be mocked. Whatever a man sows, he will reap in return.",
+ "Galatians 6:8": "The one who sows to please his flesh, from the flesh will reap destruction; but the one who sows to please the Spirit, from the Spirit will reap eternal life.",
+ "Galatians 6:9": "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up.",
+ "Galatians 6:14": "But as for me, may I never boast, except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world.",
  "Ephesians 2:8": "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God,",
  "Ephesians 2:9": "not by works, so that no one can boast.",
  "Ephesians 2:10": "For we are God’s workmanship, created in Christ Jesus to do good works, which God prepared in advance as our way of life.",
+ "Ephesians 4:4": "There is one body and one Spirit, just as you were called to one hope when you were called;",
+ "Ephesians 4:5": "one Lord, one faith, one baptism;",
+ "Ephesians 4:6": "one God and Father of all, who is over all and through all and in all.",
  "Ephesians 4:15": "Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head.",
- "Ephesians 6:5": "Slaves, obey your earthly masters with respect and fear and sincerity of heart, just as you would obey Christ.",
- "Ephesians 6:6": "And do this not only to please them while they are watching, but as servants of Christ, doing the will of God from your heart.",
- "Ephesians 6:7": "Serve with good will, as to the Lord and not to men,",
- "Ephesians 6:8": "because you know that the Lord will reward each one for whatever good he does, whether he is slave or free.",
- "Ephesians 6:9": "And masters, do the same for your slaves. Give up your use of threats, because you know that He who is both their Master and yours is in heaven, and there is no favoritism with Him.",
+ "Ephesians 6:19": "Pray also for me, that whenever I open my mouth, words may be given me so that I will boldly make known the mystery of the gospel,",
+ "Ephesians 6:20": "for which I am an ambassador in chains. Pray that I may proclaim it fearlessly, as I should.",
  "Philippians 1:21": "For to me, to live is Christ, and to die is gain.",
  "Philippians 1:22": "But if I go on living in the body, this will mean fruitful labor for me. So what shall I choose? I do not know.",
  "Philippians 1:23": "I am torn between the two. I desire to depart and be with Christ, which is far better indeed.",
  "Philippians 1:24": "But it is more necessary for you that I remain in the body.",
- "Philippians 2:5": "Let this mind be in you which was also in Christ Jesus:",
+ "Philippians 2:3": "Do nothing out of selfish ambition or empty pride, but in humility consider others more important than yourselves.",
+ "Philippians 2:4": "Each of you should look not only to your own interests, but also to the interests of others.",
  "Philippians 2:6": "Who, existing in the form of God, did not consider equality with God something to be grasped,",
  "Philippians 2:7": "but emptied Himself, taking the form of a servant, being made in human likeness.",
  "Philippians 2:8": "And being found in appearance as a man, He humbled Himself and became obedient to death—even death on a cross.",
@@ -1056,78 +1449,146 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Philippians 2:10": "that at the name of Jesus every knee should bow, in heaven and on earth and under the earth,",
  "Philippians 2:11": "and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.",
  "Philippians 3:20": "But our citizenship is in heaven, and we eagerly await a Savior from there, the Lord Jesus Christ,",
+ "Philippians 4:11": "I am not saying this out of need, for I have learned to be content regardless of my circumstances.",
+ "Philippians 4:12": "I know how to live humbly, and I know how to abound. In any and every situation I have learned the secret of being filled and being hungry, of having plenty and having need.",
+ "Philippians 4:13": "I can do all things through Christ who gives me strength.",
  "Colossians 1:15": "The Son is the image of the invisible God, the firstborn over all creation.",
  "Colossians 1:16": "For in Him all things were created, things in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities. All things were created through Him and for Him.",
  "Colossians 1:17": "He is before all things, and in Him all things hold together.",
+ "Colossians 1:18": "And He is the head of the body, the church; He is the beginning and firstborn from among the dead, so that in all things He may have preeminence.",
  "Colossians 1:19": "For God was pleased to have all His fullness dwell in Him,",
  "Colossians 1:20": "and through Him to reconcile to Himself all things, whether things on earth or things in heaven, by making peace through the blood of His cross.",
+ "Colossians 2:2": "that they may be encouraged in heart, knit together in love, and filled with the full riches of complete understanding, so that they may know the mystery of God, namely Christ,",
+ "Colossians 2:3": "in whom are hidden all the treasures of wisdom and knowledge.",
  "Colossians 2:8": "See to it that no one takes you captive through philosophy and empty deception, which are based on human tradition and the spiritual forces of the world rather than on Christ.",
- "Colossians 3:9": "Do not lie to one another, since you have taken off the old self with its practices,",
+ "Colossians 2:9": "For in Christ all the fullness of the Deity dwells in bodily form.",
+ "Colossians 2:10": "And you have been made complete in Christ, who is the head over every ruler and authority.",
+ "Colossians 3:5": "Put to death, therefore, the components of your earthly nature: sexual immorality, impurity, lust, evil desires, and greed, which is idolatry.",
+ "Colossians 3:23": "Whatever you do, work at it with your whole being, as for the Lord and not for men,",
+ "Colossians 3:24": "because you know that you will receive an inheritance from the Lord as your reward. It is the Lord Christ you are serving.",
+ "Colossians 4:2": "Devote yourselves to prayer, being watchful and thankful,",
+ "Colossians 4:3": "as you pray also for us, that God may open to us a door for the word, so that we may proclaim the mystery of Christ, for which I am in chains.",
+ "Colossians 4:4": "Pray that I may declare it clearly, as I should.",
  "Colossians 4:5": "Act wisely toward outsiders, redeeming the time.",
  "Colossians 4:6": "Let your speech always be gracious, seasoned with salt, so that you may know how to answer everyone.",
- "Colossians 4:16": "After this letter has been read among you, make sure that it is also read in the church of the Laodiceans, and that you in turn read the letter from Laodicea.",
+ "1 Thessalonians 4:13": "Brothers, we do not want you to be uninformed about those who sleep in death, so that you will not grieve like the rest, who are without hope.",
+ "1 Thessalonians 4:14": "For since we believe that Jesus died and rose again, we also believe that God will bring with Jesus those who have fallen asleep in Him.",
+ "1 Thessalonians 4:15": "By the word of the Lord, we declare to you that we who are alive and remain until the coming of the Lord will by no means precede those who have fallen asleep.",
+ "1 Thessalonians 4:16": "For the Lord Himself will descend from heaven with a loud command, with the voice of an archangel, and with the trumpet of God, and the dead in Christ will be the first to rise.",
+ "1 Thessalonians 4:17": "After that, we who are alive and remain will be caught up together with them in the clouds to meet the Lord in the air. And so we will always be with the Lord.",
+ "1 Thessalonians 4:18": "Therefore encourage one another with these words.",
+ "1 Thessalonians 5:19": "Do not extinguish the Spirit.",
+ "1 Thessalonians 5:20": "Do not treat prophecies with contempt,",
  "1 Thessalonians 5:21": "but test all things. Hold fast to what is good.",
  "1 Thessalonians 5:27": "I charge you before the Lord to have this letter read to all the brothers.",
- "1 Timothy 2:3": "This is good and pleasing in the sight of God our Savior,",
- "1 Timothy 2:4": "who wants everyone to be saved and to come to the knowledge of the truth.",
+ "2 Thessalonians 1:8": "in blazing fire, inflicting vengeance on those who do not know God and do not obey the gospel of our Lord Jesus.",
+ "2 Thessalonians 1:9": "They will suffer the penalty of eternal destruction, separated from the presence of the Lord and the glory of His might,",
  "1 Timothy 2:11": "A woman must learn in quietness and full submissiveness.",
  "1 Timothy 2:12": "I do not permit a woman to teach or to exercise authority over a man; she is to remain quiet.",
- "1 Timothy 6:3": "If anyone teaches another doctrine and disagrees with the sound words of our Lord Jesus Christ and with godly teaching,",
- "1 Timothy 6:4": "he is conceited and understands nothing. Instead, he has an unhealthy interest in controversies and disputes about words, out of which come envy, strife, abusive talk, evil suspicions,",
- "1 Timothy 6:5": "and constant friction between men of depraved mind who are devoid of the truth. These men regard godliness as a means of gain.",
+ "1 Timothy 2:13": "For Adam was formed first, and then Eve.",
+ "1 Timothy 2:14": "And it was not Adam who was deceived, but the woman who was deceived and fell into transgression.",
+ "1 Timothy 2:15": "Women, however, will be saved through childbearing, if they continue in faith, love, and holiness, with self-control.",
  "1 Timothy 6:6": "Of course, godliness with contentment is great gain.",
  "1 Timothy 6:7": "For we brought nothing into the world, so we cannot carry anything out of it.",
  "1 Timothy 6:8": "But if we have food and clothing, we will be content with these.",
  "1 Timothy 6:9": "Those who want to be rich, however, fall into temptation and become ensnared by many foolish and harmful desires that plunge them into ruin and destruction.",
  "1 Timothy 6:10": "For the love of money is the root of all kinds of evil. By craving it, some have wandered away from the faith and pierced themselves with many sorrows.",
+ "2 Timothy 1:5": "I am reminded of your sincere faith, which first dwelt in your grandmother Lois and your mother Eunice, and I am convinced is in you as well.",
+ "2 Timothy 1:14": "Guard the treasure entrusted to you, with the help of the Holy Spirit who dwells in us.",
  "2 Timothy 2:24": "And a servant of the Lord must not be quarrelsome, but must be kind to everyone, able to teach, and forbearing.",
  "2 Timothy 2:25": "He must gently reprove those who oppose him, in the hope that God may grant them repentance leading to a knowledge of the truth.",
- "2 Timothy 2:26": "Then they will come to their senses and escape the snare of the devil, who has taken them captive to his will.",
  "2 Timothy 3:16": "All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness,",
  "2 Timothy 3:17": "so that the man of God may be complete, fully equipped for every good work.",
  "Titus 1:2": "in the hope of eternal life, which God, who cannot lie, promised before time began.",
- "Titus 3:4": "But when the kindness of God our Savior and His love for mankind appeared,",
- "Titus 3:5": "He saved us, not by the righteous deeds we had done, but according to His mercy, through the washing of new birth and renewal by the Holy Spirit.",
- "Titus 3:6": "This is the Spirit He poured out on us abundantly through Jesus Christ our Savior,",
- "Titus 3:7": "so that, having been justified by His grace, we would become heirs with the hope of eternal life.",
+ "Titus 2:11": "For the grace of God has appeared, bringing salvation to everyone.",
+ "Titus 2:12": "It instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age,",
+ "Titus 2:13": "as we await the blessed hope and glorious appearance of our great God and Savior Jesus Christ.",
+ "Titus 2:14": "He gave Himself for us to redeem us from all lawlessness and to purify for Himself a people for His own possession, zealous for good deeds.",
  "Philemon 1:15": "For perhaps this is why he was separated from you for a while, so that you might have him back for good—",
  "Philemon 1:16": "no longer as a slave, but better than a slave, as a beloved brother. He is especially beloved to me, but even more so to you, both in person and in the Lord.",
+ "Philemon 1:17": "So if you consider me a partner, receive him as you would receive me.",
+ "Hebrews 1:1": "On many past occasions and in many different ways, God spoke to our fathers through the prophets.",
+ "Hebrews 1:2": "But in these last days He has spoken to us by His Son, whom He appointed heir of all things, and through whom He made the universe.",
+ "Hebrews 1:3": "The Son is the radiance of God’s glory and the exact representation of His nature, upholding all things by His powerful word. After He had provided purification for sins, He sat down at the right hand of the Majesty on high.",
+ "Hebrews 1:4": "So He became as far superior to the angels as the name He has inherited is excellent beyond theirs.",
+ "Hebrews 1:5": "For to which of the angels did God ever say: “You are My Son; today I have become Your Father”? Or again: “I will be His Father, and He will be My Son”?",
+ "Hebrews 1:6": "And again, when God brings His firstborn into the world, He says: “Let all God’s angels worship Him.”",
+ "Hebrews 1:7": "Now about the angels He says: “He makes His angels winds, His servants flames of fire.”",
+ "Hebrews 1:8": "But about the Son He says: “Your throne, O God, endures forever and ever, and justice is the scepter of Your kingdom.",
+ "Hebrews 2:14": "Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,",
+ "Hebrews 2:15": "and free those who all their lives were held in slavery by their fear of death.",
+ "Hebrews 2:16": "For surely it is not the angels He helps, but the descendants of Abraham.",
+ "Hebrews 2:17": "For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people.",
+ "Hebrews 4:15": "For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.",
  "Hebrews 9:27": "Just as man is appointed to die once, and after that to face judgment,",
  "Hebrews 9:28": "so also Christ was offered once to bear the sins of many; and He will appear a second time, not to bear sin, but to bring salvation to those who eagerly await Him.",
- "Hebrews 10:5": "Therefore, when Christ came into the world, He said: “Sacrifice and offering You did not desire, but a body You prepared for Me.",
- "Hebrews 10:6": "In burnt offerings and sin offerings You took no delight.",
- "Hebrews 10:7": "Then I said, ‘Here I am, it is written about Me in the scroll: I have come to do Your will, O God.’”",
+ "Hebrews 10:24": "And let us consider how to spur one another on to love and good deeds.",
+ "Hebrews 10:25": "Let us not neglect meeting together, as some have made a habit, but let us encourage one another, and all the more as you see the Day approaching.",
+ "Hebrews 11:35": "Women received back their dead, raised to life again. Others were tortured and refused their release, so that they might gain a better resurrection.",
  "Hebrews 11:36": "Still others endured mocking and flogging, and even chains and imprisonment.",
  "Hebrews 11:37": "They were stoned, they were sawed in two, they were put to death by the sword. They went around in sheepskins and goatskins, destitute, oppressed, and mistreated.",
  "Hebrews 11:38": "The world was not worthy of them. They wandered in deserts and mountains, and hid in caves and holes in the ground.",
- "James 1:2": "Consider it pure joy, my brothers, when you encounter trials of many kinds,",
- "James 1:3": "because you know that the testing of your faith develops perseverance.",
- "James 1:4": "Allow perseverance to finish its work, so that you may be mature and complete, not lacking anything.",
+ "Hebrews 11:39": "These were all commended for their faith, yet they did not receive what was promised.",
+ "Hebrews 11:40": "God had planned something better for us, so that together with us they would be made perfect.",
+ "James 1:13": "When tempted, no one should say, “God is tempting me.” For God cannot be tempted by evil, nor does He tempt anyone.",
+ "James 1:14": "But each one is tempted when by his own evil desires he is lured away and enticed.",
+ "James 1:15": "Then after desire has conceived, it gives birth to sin; and sin, when it is full-grown, gives birth to death.",
  "James 1:17": "Every good and perfect gift is from above, coming down from the Father of the heavenly lights, with whom there is no change or shifting shadow.",
  "James 1:19": "My beloved brothers, understand this: Everyone should be quick to listen, slow to speak, and slow to anger,",
  "James 1:20": "for man’s anger does not bring about the righteousness that God desires.",
+ "James 1:22": "Be doers of the word, and not hearers only. Otherwise, you are deceiving yourselves.",
  "James 5:14": "Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord.",
  "James 5:15": "And the prayer offered in faith will restore the one who is sick. The Lord will raise him up. If he has sinned, he will be forgiven.",
  "James 5:16": "Therefore confess your sins to each other and pray for each other so that you may be healed. The prayer of a righteous man has great power to prevail.",
- "1 Peter 2:17": "Treat everyone with high regard: Love the brotherhood of believers, fear God, honor the king.",
+ "1 Peter 1:3": "Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead,",
+ "1 Peter 1:4": "and into an inheritance that is imperishable, undefiled, and unfading, reserved in heaven for you,",
+ "1 Peter 1:5": "who through faith are shielded by God’s power for the salvation that is ready to be revealed in the last time.",
+ "1 Peter 1:6": "In this you greatly rejoice, though now for a little while you may have had to suffer grief in various trials",
+ "1 Peter 1:7": "so that the proven character of your faith—more precious than gold, which perishes even though refined by fire—may result in praise, glory, and honor at the revelation of Jesus Christ.",
+ "1 Peter 1:8": "Though you have not seen Him, you love Him; and though you do not see Him now, you believe in Him and rejoice with an inexpressible and glorious joy,",
+ "1 Peter 1:9": "now that you are receiving the goal of your faith, the salvation of your souls.",
+ "1 Peter 1:24": "For, “All flesh is like grass, and all its glory like the flowers of the field; the grass withers and the flowers fall,",
+ "1 Peter 1:25": "but the word of the Lord stands forever.” And this is the word that was proclaimed to you.",
+ "1 Peter 2:21": "For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps:",
+ "1 Peter 2:22": "“He committed no sin, and no deceit was found in His mouth.”",
+ "1 Peter 2:23": "When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly.",
+ "1 Peter 2:24": "He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”",
+ "1 Peter 2:25": "For “you were like sheep going astray,” but now you have returned to the Shepherd and Overseer of your souls.",
+ "1 Peter 3:13": "Who can harm you if you are zealous for what is good?",
+ "1 Peter 3:14": "But even if you should suffer for what is right, you are blessed. “Do not fear what they fear; do not be shaken.”",
  "1 Peter 3:15": "But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect,",
  "1 Peter 3:16": "keeping a clear conscience, so that those who slander you may be put to shame by your good behavior in Christ.",
- "1 Peter 4:17": "For it is time for judgment to begin with the family of God; and if it begins with us, what will the outcome be for those who disobey the gospel of God?",
- "2 Peter 1:20": "Above all, you must understand that no prophecy of Scripture comes from one’s own interpretation.",
- "2 Peter 1:21": "For no such prophecy was ever brought forth by the will of man, but men spoke from God as they were carried along by the Holy Spirit.",
+ "1 Peter 3:17": "For it is better, if it is God’s will, to suffer for doing good than for doing evil.",
+ "1 Peter 5:1": "As a fellow elder, a witness of Christ’s sufferings, and a partaker of the glory to be revealed, I appeal to the elders among you:",
+ "1 Peter 5:2": "Be shepherds of God’s flock that is among you, watching over them not out of compulsion, but willingly, as God would have you; not out of greed, but out of eagerness;",
+ "1 Peter 5:3": "not lording it over those entrusted to you, but being examples to the flock.",
+ "1 Peter 5:4": "And when the Chief Shepherd appears, you will receive the crown of glory that will never fade away.",
+ "2 Peter 2:1": "Now there were also false prophets among the people, just as there will be false teachers among you. They will secretly introduce destructive heresies, even denying the Master who bought them—bringing swift destruction on themselves.",
+ "2 Peter 2:2": "Many will follow in their depravity, and because of them the way of truth will be defamed.",
+ "2 Peter 2:3": "In their greed, these false teachers will exploit you with deceptive words. The longstanding verdict against them remains in force, and their destruction does not sleep.",
  "2 Peter 3:15": "Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him.",
  "2 Peter 3:16": "He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.",
+ "1 John 1:9": "If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.",
+ "1 John 2:22": "Who is the liar, if it is not the one who denies that Jesus is the Christ? This is the antichrist, who denies the Father and the Son.",
+ "1 John 2:23": "Whoever denies the Son does not have the Father, but whoever confesses the Son has the Father as well.",
  "1 John 4:1": "Beloved, do not believe every spirit, but test the spirits to see whether they are from God. For many false prophets have gone out into the world.",
  "1 John 4:2": "By this you will know the Spirit of God: Every spirit that confesses that Jesus Christ has come in the flesh is from God,",
  "1 John 4:3": "and every spirit that does not confess Jesus is not from God. This is the spirit of the antichrist, which you have heard is coming and which is already in the world at this time.",
+ "Jude 1:3": "Beloved, although I made every effort to write to you about the salvation we share, I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to the saints.",
  "Revelation 1:10": "On the Lord’s day I was in the Spirit, and I heard behind me a loud voice like a trumpet,",
+ "Revelation 2:4": "But I have this against you: You have abandoned your first love.",
+ "Revelation 2:5": "Therefore, keep in mind how far you have fallen. Repent and perform the deeds you did at first. But if you do not repent, I will come to you and remove your lampstand from its place.",
+ "Revelation 4:11": "“Worthy are You, our Lord and God, to receive glory and honor and power, for You created all things; by Your will they exist and were created.”",
+ "Revelation 5:13": "And I heard every creature in heaven and on earth and under the earth and in the sea, and all that is in them, saying: “To Him who sits on the throne and to the Lamb be praise and honor and glory and power forever and ever!”",
+ "Revelation 5:14": "And the four living creatures said, “Amen,” and the elders fell down and worshiped.",
+ "Revelation 7:9": "After this I looked and saw a multitude too large to count, from every nation and tribe and people and tongue, standing before the throne and before the Lamb. They were wearing white robes and holding palm branches in their hands.",
+ "Revelation 7:10": "And they cried out in a loud voice: “Salvation to our God, who sits on the throne, and to the Lamb!”",
  "Revelation 21:1": "Then I saw a new heaven and a new earth, for the first heaven and earth had passed away, and the sea was no more.",
  "Revelation 21:2": "I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband.",
  "Revelation 21:3": "And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God.",
  "Revelation 21:4": "‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”",
  "Revelation 21:5": "And the One seated on the throne said, “Behold, I make all things new.” Then He said, “Write this down, for these words are faithful and true.”",
- "Revelation 22:18": "I testify to everyone who hears the words of prophecy in this book: If anyone adds to them, God will add to him the plagues described in this book.",
- "Revelation 22:19": "And if anyone takes away from the words of this book of prophecy, God will take away his share in the tree of life and the holy city, which are described in this book."
+ "Revelation 22:17": "The Spirit and the bride say, “Come!” Let the one who hears say, “Come!” And let the one who is thirsty come, and the one who desires the water of life drink freely."
 }
 
 /** Cited locator exactly as written in content -> verse refs, in order. */
@@ -1137,19 +1598,24 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 11:24",
   "1 Corinthians 11:25"
  ],
- "1 Corinthians 14:18-19": [
-  "1 Corinthians 14:18",
-  "1 Corinthians 14:19"
+ "1 Corinthians 11:23-26": [
+  "1 Corinthians 11:23",
+  "1 Corinthians 11:24",
+  "1 Corinthians 11:25",
+  "1 Corinthians 11:26"
  ],
- "1 Corinthians 15:1-8": [
-  "1 Corinthians 15:1",
-  "1 Corinthians 15:2",
-  "1 Corinthians 15:3",
-  "1 Corinthians 15:4",
-  "1 Corinthians 15:5",
-  "1 Corinthians 15:6",
-  "1 Corinthians 15:7",
-  "1 Corinthians 15:8"
+ "1 Corinthians 11:5": [
+  "1 Corinthians 11:5"
+ ],
+ "1 Corinthians 13:9-12": [
+  "1 Corinthians 13:9",
+  "1 Corinthians 13:10",
+  "1 Corinthians 13:11",
+  "1 Corinthians 13:12"
+ ],
+ "1 Corinthians 14:34-35": [
+  "1 Corinthians 14:34",
+  "1 Corinthians 14:35"
  ],
  "1 Corinthians 15:12-19": [
   "1 Corinthians 15:12",
@@ -1172,12 +1638,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:19",
   "1 Corinthians 15:20"
  ],
- "1 Corinthians 15:14-17": [
-  "1 Corinthians 15:14",
-  "1 Corinthians 15:15",
-  "1 Corinthians 15:16",
-  "1 Corinthians 15:17"
- ],
  "1 Corinthians 15:14-19": [
   "1 Corinthians 15:14",
   "1 Corinthians 15:15",
@@ -1186,16 +1646,49 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:18",
   "1 Corinthians 15:19"
  ],
- "1 Corinthians 15:20-28": [
+ "1 Corinthians 15:14-20": [
+  "1 Corinthians 15:14",
+  "1 Corinthians 15:15",
+  "1 Corinthians 15:16",
+  "1 Corinthians 15:17",
+  "1 Corinthians 15:18",
+  "1 Corinthians 15:19",
+  "1 Corinthians 15:20"
+ ],
+ "1 Corinthians 15:20-23": [
+  "1 Corinthians 15:20",
+  "1 Corinthians 15:21",
+  "1 Corinthians 15:22",
+  "1 Corinthians 15:23"
+ ],
+ "1 Corinthians 15:20-26": [
   "1 Corinthians 15:20",
   "1 Corinthians 15:21",
   "1 Corinthians 15:22",
   "1 Corinthians 15:23",
   "1 Corinthians 15:24",
   "1 Corinthians 15:25",
-  "1 Corinthians 15:26",
-  "1 Corinthians 15:27",
-  "1 Corinthians 15:28"
+  "1 Corinthians 15:26"
+ ],
+ "1 Corinthians 15:3-20": [
+  "1 Corinthians 15:3",
+  "1 Corinthians 15:4",
+  "1 Corinthians 15:5",
+  "1 Corinthians 15:6",
+  "1 Corinthians 15:7",
+  "1 Corinthians 15:8",
+  "1 Corinthians 15:9",
+  "1 Corinthians 15:10",
+  "1 Corinthians 15:11",
+  "1 Corinthians 15:12",
+  "1 Corinthians 15:13",
+  "1 Corinthians 15:14",
+  "1 Corinthians 15:15",
+  "1 Corinthians 15:16",
+  "1 Corinthians 15:17",
+  "1 Corinthians 15:18",
+  "1 Corinthians 15:19",
+  "1 Corinthians 15:20"
  ],
  "1 Corinthians 15:3-8": [
   "1 Corinthians 15:3",
@@ -1204,23 +1697,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:6",
   "1 Corinthians 15:7",
   "1 Corinthians 15:8"
- ],
- "1 Corinthians 15:35-49": [
-  "1 Corinthians 15:35",
-  "1 Corinthians 15:36",
-  "1 Corinthians 15:37",
-  "1 Corinthians 15:38",
-  "1 Corinthians 15:39",
-  "1 Corinthians 15:40",
-  "1 Corinthians 15:41",
-  "1 Corinthians 15:42",
-  "1 Corinthians 15:43",
-  "1 Corinthians 15:44",
-  "1 Corinthians 15:45",
-  "1 Corinthians 15:46",
-  "1 Corinthians 15:47",
-  "1 Corinthians 15:48",
-  "1 Corinthians 15:49"
  ],
  "1 Corinthians 15:42-49": [
   "1 Corinthians 15:42",
@@ -1232,53 +1708,131 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "1 Corinthians 15:48",
   "1 Corinthians 15:49"
  ],
- "1 Corinthians 15:7": [
-  "1 Corinthians 15:7"
- ],
- "1 Corinthians 15:7-8": [
+ "1 Corinthians 15:5-8": [
+  "1 Corinthians 15:5",
+  "1 Corinthians 15:6",
   "1 Corinthians 15:7",
   "1 Corinthians 15:8"
  ],
  "1 Corinthians 16:2": [
   "1 Corinthians 16:2"
  ],
+ "1 Corinthians 1:22-24": [
+  "1 Corinthians 1:22",
+  "1 Corinthians 1:23",
+  "1 Corinthians 1:24"
+ ],
  "1 Corinthians 1:23": [
   "1 Corinthians 1:23"
  ],
- "1 Corinthians 2:8": [
-  "1 Corinthians 2:8"
+ "1 Corinthians 1:24-30": [
+  "1 Corinthians 1:24",
+  "1 Corinthians 1:25",
+  "1 Corinthians 1:26",
+  "1 Corinthians 1:27",
+  "1 Corinthians 1:28",
+  "1 Corinthians 1:29",
+  "1 Corinthians 1:30"
  ],
- "1 Corinthians 6:9-10": [
+ "1 Corinthians 3:6-7": [
+  "1 Corinthians 3:6",
+  "1 Corinthians 3:7"
+ ],
+ "1 Corinthians 6:9-11": [
   "1 Corinthians 6:9",
-  "1 Corinthians 6:10"
+  "1 Corinthians 6:10",
+  "1 Corinthians 6:11"
  ],
- "1 Corinthians 7:12": [
-  "1 Corinthians 7:12"
+ "1 Corinthians 7:7-8": [
+  "1 Corinthians 7:7",
+  "1 Corinthians 7:8"
  ],
- "1 Corinthians 8:1-3": [
-  "1 Corinthians 8:1",
-  "1 Corinthians 8:2",
-  "1 Corinthians 8:3"
+ "1 Corinthians 9:19-23": [
+  "1 Corinthians 9:19",
+  "1 Corinthians 9:20",
+  "1 Corinthians 9:21",
+  "1 Corinthians 9:22",
+  "1 Corinthians 9:23"
+ ],
+ "1 John 1:9": [
+  "1 John 1:9"
+ ],
+ "1 John 2:22-23": [
+  "1 John 2:22",
+  "1 John 2:23"
+ ],
+ "1 John 4:1": [
+  "1 John 4:1"
  ],
  "1 John 4:1-3": [
   "1 John 4:1",
   "1 John 4:2",
   "1 John 4:3"
  ],
- "1 Peter 2:17": [
-  "1 Peter 2:17"
+ "1 Peter 1:24-25": [
+  "1 Peter 1:24",
+  "1 Peter 1:25"
+ ],
+ "1 Peter 1:3-9": [
+  "1 Peter 1:3",
+  "1 Peter 1:4",
+  "1 Peter 1:5",
+  "1 Peter 1:6",
+  "1 Peter 1:7",
+  "1 Peter 1:8",
+  "1 Peter 1:9"
+ ],
+ "1 Peter 2:21-23": [
+  "1 Peter 2:21",
+  "1 Peter 2:22",
+  "1 Peter 2:23"
+ ],
+ "1 Peter 2:21-25": [
+  "1 Peter 2:21",
+  "1 Peter 2:22",
+  "1 Peter 2:23",
+  "1 Peter 2:24",
+  "1 Peter 2:25"
+ ],
+ "1 Peter 3:13-17": [
+  "1 Peter 3:13",
+  "1 Peter 3:14",
+  "1 Peter 3:15",
+  "1 Peter 3:16",
+  "1 Peter 3:17"
+ ],
+ "1 Peter 3:14-15": [
+  "1 Peter 3:14",
+  "1 Peter 3:15"
+ ],
+ "1 Peter 3:15": [
+  "1 Peter 3:15"
  ],
  "1 Peter 3:15-16": [
   "1 Peter 3:15",
   "1 Peter 3:16"
  ],
- "1 Peter 4:17": [
-  "1 Peter 4:17"
+ "1 Peter 3:16": [
+  "1 Peter 3:16"
  ],
- "1 Samuel 15:1-3": [
-  "1 Samuel 15:1",
-  "1 Samuel 15:2",
-  "1 Samuel 15:3"
+ "1 Peter 5:1-4": [
+  "1 Peter 5:1",
+  "1 Peter 5:2",
+  "1 Peter 5:3",
+  "1 Peter 5:4"
+ ],
+ "1 Thessalonians 4:13-18": [
+  "1 Thessalonians 4:13",
+  "1 Thessalonians 4:14",
+  "1 Thessalonians 4:15",
+  "1 Thessalonians 4:16",
+  "1 Thessalonians 4:17",
+  "1 Thessalonians 4:18"
+ ],
+ "1 Thessalonians 5:19-21": [
+  "1 Thessalonians 5:19",
+  "1 Thessalonians 5:20",
+  "1 Thessalonians 5:21"
  ],
  "1 Thessalonians 5:21": [
   "1 Thessalonians 5:21"
@@ -1286,39 +1840,32 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "1 Thessalonians 5:27": [
   "1 Thessalonians 5:27"
  ],
- "1 Timothy 2:11-12": [
+ "1 Timothy 2:11-14": [
   "1 Timothy 2:11",
-  "1 Timothy 2:12"
+  "1 Timothy 2:12",
+  "1 Timothy 2:13",
+  "1 Timothy 2:14"
  ],
- "1 Timothy 2:3-4": [
-  "1 Timothy 2:3",
-  "1 Timothy 2:4"
+ "1 Timothy 2:11-15": [
+  "1 Timothy 2:11",
+  "1 Timothy 2:12",
+  "1 Timothy 2:13",
+  "1 Timothy 2:14",
+  "1 Timothy 2:15"
  ],
- "1 Timothy 6:3-10": [
-  "1 Timothy 6:3",
-  "1 Timothy 6:4",
-  "1 Timothy 6:5",
+ "1 Timothy 6:6-10": [
   "1 Timothy 6:6",
   "1 Timothy 6:7",
   "1 Timothy 6:8",
   "1 Timothy 6:9",
   "1 Timothy 6:10"
  ],
- "2 Chronicles 36:11-21": [
-  "2 Chronicles 36:11",
-  "2 Chronicles 36:12",
-  "2 Chronicles 36:13",
-  "2 Chronicles 36:14",
-  "2 Chronicles 36:15",
-  "2 Chronicles 36:16",
-  "2 Chronicles 36:17",
-  "2 Chronicles 36:18",
-  "2 Chronicles 36:19",
-  "2 Chronicles 36:20",
-  "2 Chronicles 36:21"
+ "2 Chronicles 32:30": [
+  "2 Chronicles 32:30"
  ],
- "2 Corinthians 11:14": [
-  "2 Corinthians 11:14"
+ "2 Corinthians 10:4-5": [
+  "2 Corinthians 10:4",
+  "2 Corinthians 10:5"
  ],
  "2 Corinthians 12:7-10": [
   "2 Corinthians 12:7",
@@ -1326,90 +1873,95 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "2 Corinthians 12:9",
   "2 Corinthians 12:10"
  ],
- "2 Corinthians 5:17-21": [
-  "2 Corinthians 5:17",
-  "2 Corinthians 5:18",
-  "2 Corinthians 5:19",
-  "2 Corinthians 5:20",
-  "2 Corinthians 5:21"
+ "2 Corinthians 12:9": [
+  "2 Corinthians 12:9"
  ],
- "2 Corinthians 8:1-15": [
-  "2 Corinthians 8:1",
-  "2 Corinthians 8:2",
-  "2 Corinthians 8:3",
-  "2 Corinthians 8:4",
-  "2 Corinthians 8:5",
-  "2 Corinthians 8:6",
-  "2 Corinthians 8:7",
-  "2 Corinthians 8:8",
-  "2 Corinthians 8:9",
-  "2 Corinthians 8:10",
-  "2 Corinthians 8:11",
-  "2 Corinthians 8:12",
-  "2 Corinthians 8:13",
-  "2 Corinthians 8:14",
-  "2 Corinthians 8:15"
+ "2 Corinthians 4:2": [
+  "2 Corinthians 4:2"
  ],
- "2 Kings 18:13-16": [
-  "2 Kings 18:13",
-  "2 Kings 18:14",
-  "2 Kings 18:15",
-  "2 Kings 18:16"
+ "2 Corinthians 5:1-8": [
+  "2 Corinthians 5:1",
+  "2 Corinthians 5:2",
+  "2 Corinthians 5:3",
+  "2 Corinthians 5:4",
+  "2 Corinthians 5:5",
+  "2 Corinthians 5:6",
+  "2 Corinthians 5:7",
+  "2 Corinthians 5:8"
  ],
- "2 Kings 25:1-21": [
-  "2 Kings 25:1",
-  "2 Kings 25:2",
-  "2 Kings 25:3",
-  "2 Kings 25:4",
-  "2 Kings 25:5",
-  "2 Kings 25:6",
-  "2 Kings 25:7",
-  "2 Kings 25:8",
-  "2 Kings 25:9",
-  "2 Kings 25:10",
-  "2 Kings 25:11",
-  "2 Kings 25:12",
-  "2 Kings 25:13",
-  "2 Kings 25:14",
-  "2 Kings 25:15",
-  "2 Kings 25:16",
-  "2 Kings 25:17",
-  "2 Kings 25:18",
-  "2 Kings 25:19",
-  "2 Kings 25:20",
-  "2 Kings 25:21"
+ "2 Kings 20:20": [
+  "2 Kings 20:20"
  ],
- "2 Kings 25:1-7": [
-  "2 Kings 25:1",
-  "2 Kings 25:2",
-  "2 Kings 25:3",
-  "2 Kings 25:4",
-  "2 Kings 25:5",
-  "2 Kings 25:6",
-  "2 Kings 25:7"
+ "2 Kings 22:14-20": [
+  "2 Kings 22:14",
+  "2 Kings 22:15",
+  "2 Kings 22:16",
+  "2 Kings 22:17",
+  "2 Kings 22:18",
+  "2 Kings 22:19",
+  "2 Kings 22:20"
  ],
- "2 Peter 1:20-21": [
-  "2 Peter 1:20",
-  "2 Peter 1:21"
+ "2 Peter 2:1-3": [
+  "2 Peter 2:1",
+  "2 Peter 2:2",
+  "2 Peter 2:3"
  ],
  "2 Peter 3:15-16": [
   "2 Peter 3:15",
   "2 Peter 3:16"
  ],
- "2 Timothy 2:24-26": [
+ "2 Thessalonians 1:8-9": [
+  "2 Thessalonians 1:8",
+  "2 Thessalonians 1:9"
+ ],
+ "2 Timothy 1:14": [
+  "2 Timothy 1:14"
+ ],
+ "2 Timothy 1:5": [
+  "2 Timothy 1:5"
+ ],
+ "2 Timothy 2:24-25": [
   "2 Timothy 2:24",
-  "2 Timothy 2:25",
-  "2 Timothy 2:26"
+  "2 Timothy 2:25"
  ],
  "2 Timothy 3:16-17": [
   "2 Timothy 3:16",
   "2 Timothy 3:17"
  ],
- "Acts 10:34-35": [
-  "Acts 10:34",
-  "Acts 10:35"
- ],
- "Acts 10:34-43": [
+ "Acts 10:1-48": [
+  "Acts 10:1",
+  "Acts 10:2",
+  "Acts 10:3",
+  "Acts 10:4",
+  "Acts 10:5",
+  "Acts 10:6",
+  "Acts 10:7",
+  "Acts 10:8",
+  "Acts 10:9",
+  "Acts 10:10",
+  "Acts 10:11",
+  "Acts 10:12",
+  "Acts 10:13",
+  "Acts 10:14",
+  "Acts 10:15",
+  "Acts 10:16",
+  "Acts 10:17",
+  "Acts 10:18",
+  "Acts 10:19",
+  "Acts 10:20",
+  "Acts 10:21",
+  "Acts 10:22",
+  "Acts 10:23",
+  "Acts 10:24",
+  "Acts 10:25",
+  "Acts 10:26",
+  "Acts 10:27",
+  "Acts 10:28",
+  "Acts 10:29",
+  "Acts 10:30",
+  "Acts 10:31",
+  "Acts 10:32",
+  "Acts 10:33",
   "Acts 10:34",
   "Acts 10:35",
   "Acts 10:36",
@@ -1419,31 +1971,23 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Acts 10:40",
   "Acts 10:41",
   "Acts 10:42",
-  "Acts 10:43"
+  "Acts 10:43",
+  "Acts 10:44",
+  "Acts 10:45",
+  "Acts 10:46",
+  "Acts 10:47",
+  "Acts 10:48"
  ],
- "Acts 17:11": [
-  "Acts 17:11"
+ "Acts 14:23": [
+  "Acts 14:23"
  ],
- "Acts 17:16-34": [
-  "Acts 17:16",
-  "Acts 17:17",
-  "Acts 17:18",
-  "Acts 17:19",
-  "Acts 17:20",
-  "Acts 17:21",
-  "Acts 17:22",
-  "Acts 17:23",
-  "Acts 17:24",
-  "Acts 17:25",
-  "Acts 17:26",
-  "Acts 17:27",
-  "Acts 17:28",
-  "Acts 17:29",
-  "Acts 17:30",
-  "Acts 17:31",
-  "Acts 17:32",
-  "Acts 17:33",
-  "Acts 17:34"
+ "Acts 16:14": [
+  "Acts 16:14"
+ ],
+ "Acts 17:10-12": [
+  "Acts 17:10",
+  "Acts 17:11",
+  "Acts 17:12"
  ],
  "Acts 17:2-3": [
   "Acts 17:2",
@@ -1473,38 +2017,76 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Acts 17:27",
   "Acts 17:28"
  ],
- "Acts 18:26": [
+ "Acts 17:28": [
+  "Acts 17:28"
+ ],
+ "Acts 17:30-31": [
+  "Acts 17:30",
+  "Acts 17:31"
+ ],
+ "Acts 18:24-26": [
+  "Acts 18:24",
+  "Acts 18:25",
   "Acts 18:26"
+ ],
+ "Acts 1:16-19": [
+  "Acts 1:16",
+  "Acts 1:17",
+  "Acts 1:18",
+  "Acts 1:19"
+ ],
+ "Acts 1:6-7": [
+  "Acts 1:6",
+  "Acts 1:7"
  ],
  "Acts 20:7": [
   "Acts 20:7"
  ],
- "Acts 2:22-36": [
+ "Acts 26:24-29": [
+  "Acts 26:24",
+  "Acts 26:25",
+  "Acts 26:26",
+  "Acts 26:27",
+  "Acts 26:28",
+  "Acts 26:29"
+ ],
+ "Acts 2:22-24": [
   "Acts 2:22",
   "Acts 2:23",
-  "Acts 2:24",
+  "Acts 2:24"
+ ],
+ "Acts 2:25-31": [
   "Acts 2:25",
   "Acts 2:26",
   "Acts 2:27",
   "Acts 2:28",
   "Acts 2:29",
   "Acts 2:30",
-  "Acts 2:31",
+  "Acts 2:31"
+ ],
+ "Acts 2:32": [
+  "Acts 2:32"
+ ],
+ "Acts 2:32-36": [
   "Acts 2:32",
   "Acts 2:33",
   "Acts 2:34",
   "Acts 2:35",
   "Acts 2:36"
  ],
- "Acts 2:29-36": [
-  "Acts 2:29",
-  "Acts 2:30",
-  "Acts 2:31",
-  "Acts 2:32",
-  "Acts 2:33",
-  "Acts 2:34",
-  "Acts 2:35",
-  "Acts 2:36"
+ "Acts 2:36-47": [
+  "Acts 2:36",
+  "Acts 2:37",
+  "Acts 2:38",
+  "Acts 2:39",
+  "Acts 2:40",
+  "Acts 2:41",
+  "Acts 2:42",
+  "Acts 2:43",
+  "Acts 2:44",
+  "Acts 2:45",
+  "Acts 2:46",
+  "Acts 2:47"
  ],
  "Acts 2:42-47": [
   "Acts 2:42",
@@ -1514,31 +2096,81 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Acts 2:46",
   "Acts 2:47"
  ],
- "Acts 3:1-16": [
-  "Acts 3:1",
-  "Acts 3:2",
-  "Acts 3:3",
-  "Acts 3:4",
-  "Acts 3:5",
-  "Acts 3:6",
-  "Acts 3:7",
-  "Acts 3:8",
-  "Acts 3:9",
-  "Acts 3:10",
-  "Acts 3:11",
-  "Acts 3:12",
-  "Acts 3:13",
-  "Acts 3:14",
-  "Acts 3:15",
-  "Acts 3:16"
+ "Acts 2:44-45": [
+  "Acts 2:44",
+  "Acts 2:45"
+ ],
+ "Acts 2:8-11": [
+  "Acts 2:8",
+  "Acts 2:9",
+  "Acts 2:10",
+  "Acts 2:11"
+ ],
+ "Acts 3:18-26": [
+  "Acts 3:18",
+  "Acts 3:19",
+  "Acts 3:20",
+  "Acts 3:21",
+  "Acts 3:22",
+  "Acts 3:23",
+  "Acts 3:24",
+  "Acts 3:25",
+  "Acts 3:26"
  ],
  "Acts 4:12": [
   "Acts 4:12"
+ ],
+ "Acts 4:13-20": [
+  "Acts 4:13",
+  "Acts 4:14",
+  "Acts 4:15",
+  "Acts 4:16",
+  "Acts 4:17",
+  "Acts 4:18",
+  "Acts 4:19",
+  "Acts 4:20"
+ ],
+ "Acts 4:8-12": [
+  "Acts 4:8",
+  "Acts 4:9",
+  "Acts 4:10",
+  "Acts 4:11",
+  "Acts 4:12"
+ ],
+ "Acts 6:1-6": [
+  "Acts 6:1",
+  "Acts 6:2",
+  "Acts 6:3",
+  "Acts 6:4",
+  "Acts 6:5",
+  "Acts 6:6"
+ ],
+ "Acts 8:30-35": [
+  "Acts 8:30",
+  "Acts 8:31",
+  "Acts 8:32",
+  "Acts 8:33",
+  "Acts 8:34",
+  "Acts 8:35"
+ ],
+ "Acts 8:32-35": [
+  "Acts 8:32",
+  "Acts 8:33",
+  "Acts 8:34",
+  "Acts 8:35"
  ],
  "Colossians 1:15-17": [
   "Colossians 1:15",
   "Colossians 1:16",
   "Colossians 1:17"
+ ],
+ "Colossians 1:15-20": [
+  "Colossians 1:15",
+  "Colossians 1:16",
+  "Colossians 1:17",
+  "Colossians 1:18",
+  "Colossians 1:19",
+  "Colossians 1:20"
  ],
  "Colossians 1:16-17": [
   "Colossians 1:16",
@@ -1548,18 +2180,39 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Colossians 1:19",
   "Colossians 1:20"
  ],
- "Colossians 2:8": [
-  "Colossians 2:8"
+ "Colossians 2:2-3": [
+  "Colossians 2:2",
+  "Colossians 2:3"
  ],
- "Colossians 3:9": [
-  "Colossians 3:9"
+ "Colossians 2:8-10": [
+  "Colossians 2:8",
+  "Colossians 2:9",
+  "Colossians 2:10"
  ],
- "Colossians 4:16": [
-  "Colossians 4:16"
+ "Colossians 2:9": [
+  "Colossians 2:9"
+ ],
+ "Colossians 3:23-24": [
+  "Colossians 3:23",
+  "Colossians 3:24"
+ ],
+ "Colossians 3:5": [
+  "Colossians 3:5"
+ ],
+ "Colossians 4:2-6": [
+  "Colossians 4:2",
+  "Colossians 4:3",
+  "Colossians 4:4",
+  "Colossians 4:5",
+  "Colossians 4:6"
  ],
  "Colossians 4:5-6": [
   "Colossians 4:5",
   "Colossians 4:6"
+ ],
+ "Deuteronomy 10:12-13": [
+  "Deuteronomy 10:12",
+  "Deuteronomy 10:13"
  ],
  "Deuteronomy 13:1-5": [
   "Deuteronomy 13:1",
@@ -1568,31 +2221,46 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Deuteronomy 13:4",
   "Deuteronomy 13:5"
  ],
- "Deuteronomy 17:18-20": [
-  "Deuteronomy 17:18",
-  "Deuteronomy 17:19",
-  "Deuteronomy 17:20"
+ "Deuteronomy 18:9-14": [
+  "Deuteronomy 18:9",
+  "Deuteronomy 18:10",
+  "Deuteronomy 18:11",
+  "Deuteronomy 18:12",
+  "Deuteronomy 18:13",
+  "Deuteronomy 18:14"
  ],
- "Deuteronomy 18:21-22": [
-  "Deuteronomy 18:21",
-  "Deuteronomy 18:22"
+ "Deuteronomy 23:15-16": [
+  "Deuteronomy 23:15",
+  "Deuteronomy 23:16"
  ],
- "Deuteronomy 19:15": [
-  "Deuteronomy 19:15"
+ "Deuteronomy 29:29": [
+  "Deuteronomy 29:29"
  ],
- "Deuteronomy 20:16-18": [
-  "Deuteronomy 20:16",
-  "Deuteronomy 20:17",
-  "Deuteronomy 20:18"
+ "Deuteronomy 30:15-20": [
+  "Deuteronomy 30:15",
+  "Deuteronomy 30:16",
+  "Deuteronomy 30:17",
+  "Deuteronomy 30:18",
+  "Deuteronomy 30:19",
+  "Deuteronomy 30:20"
  ],
  "Deuteronomy 6:4": [
   "Deuteronomy 6:4"
  ],
- "Ecclesiastes 12:7": [
-  "Ecclesiastes 12:7"
+ "Deuteronomy 6:4-5": [
+  "Deuteronomy 6:4",
+  "Deuteronomy 6:5"
  ],
- "Ecclesiastes 1:2": [
-  "Ecclesiastes 1:2"
+ "Ecclesiastes 12:13-14": [
+  "Ecclesiastes 12:13",
+  "Ecclesiastes 12:14"
+ ],
+ "Ecclesiastes 1:2-3": [
+  "Ecclesiastes 1:2",
+  "Ecclesiastes 1:3"
+ ],
+ "Ecclesiastes 3:11": [
+  "Ecclesiastes 3:11"
  ],
  "Ecclesiastes 3:7": [
   "Ecclesiastes 3:7"
@@ -1602,23 +2270,57 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Ephesians 2:9",
   "Ephesians 2:10"
  ],
+ "Ephesians 2:8-9": [
+  "Ephesians 2:8",
+  "Ephesians 2:9"
+ ],
  "Ephesians 4:15": [
   "Ephesians 4:15"
  ],
- "Ephesians 6:5-9": [
-  "Ephesians 6:5",
-  "Ephesians 6:6",
-  "Ephesians 6:7",
-  "Ephesians 6:8",
-  "Ephesians 6:9"
+ "Ephesians 4:4-6": [
+  "Ephesians 4:4",
+  "Ephesians 4:5",
+  "Ephesians 4:6"
+ ],
+ "Ephesians 6:19-20": [
+  "Ephesians 6:19",
+  "Ephesians 6:20"
+ ],
+ "Exodus 14:13-31": [
+  "Exodus 14:13",
+  "Exodus 14:14",
+  "Exodus 14:15",
+  "Exodus 14:16",
+  "Exodus 14:17",
+  "Exodus 14:18",
+  "Exodus 14:19",
+  "Exodus 14:20",
+  "Exodus 14:21",
+  "Exodus 14:22",
+  "Exodus 14:23",
+  "Exodus 14:24",
+  "Exodus 14:25",
+  "Exodus 14:26",
+  "Exodus 14:27",
+  "Exodus 14:28",
+  "Exodus 14:29",
+  "Exodus 14:30",
+  "Exodus 14:31"
+ ],
+ "Exodus 18:17-23": [
+  "Exodus 18:17",
+  "Exodus 18:18",
+  "Exodus 18:19",
+  "Exodus 18:20",
+  "Exodus 18:21",
+  "Exodus 18:22",
+  "Exodus 18:23"
  ],
  "Exodus 20:16": [
   "Exodus 20:16"
  ],
- "Exodus 20:8-10": [
-  "Exodus 20:8",
-  "Exodus 20:9",
-  "Exodus 20:10"
+ "Exodus 20:2": [
+  "Exodus 20:2"
  ],
  "Exodus 20:8-11": [
   "Exodus 20:8",
@@ -1626,24 +2328,84 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Exodus 20:10",
   "Exodus 20:11"
  ],
- "Exodus 22:21": [
-  "Exodus 22:21"
+ "Exodus 21:16": [
+  "Exodus 21:16"
  ],
- "Exodus 3:13-15": [
-  "Exodus 3:13",
-  "Exodus 3:14",
-  "Exodus 3:15"
+ "Exodus 34:6-7": [
+  "Exodus 34:6",
+  "Exodus 34:7"
  ],
- "Galatians 1:11-12": [
-  "Galatians 1:11",
-  "Galatians 1:12"
+ "Exodus 3:14": [
+  "Exodus 3:14"
+ ],
+ "Ezekiel 34:1-10": [
+  "Ezekiel 34:1",
+  "Ezekiel 34:2",
+  "Ezekiel 34:3",
+  "Ezekiel 34:4",
+  "Ezekiel 34:5",
+  "Ezekiel 34:6",
+  "Ezekiel 34:7",
+  "Ezekiel 34:8",
+  "Ezekiel 34:9",
+  "Ezekiel 34:10"
+ ],
+ "Ezekiel 34:1-16": [
+  "Ezekiel 34:1",
+  "Ezekiel 34:2",
+  "Ezekiel 34:3",
+  "Ezekiel 34:4",
+  "Ezekiel 34:5",
+  "Ezekiel 34:6",
+  "Ezekiel 34:7",
+  "Ezekiel 34:8",
+  "Ezekiel 34:9",
+  "Ezekiel 34:10",
+  "Ezekiel 34:11",
+  "Ezekiel 34:12",
+  "Ezekiel 34:13",
+  "Ezekiel 34:14",
+  "Ezekiel 34:15",
+  "Ezekiel 34:16"
+ ],
+ "Ezekiel 34:11-16": [
+  "Ezekiel 34:11",
+  "Ezekiel 34:12",
+  "Ezekiel 34:13",
+  "Ezekiel 34:14",
+  "Ezekiel 34:15",
+  "Ezekiel 34:16"
+ ],
+ "Ezekiel 36:26-27": [
+  "Ezekiel 36:26",
+  "Ezekiel 36:27"
+ ],
+ "Galatians 1:13-24": [
+  "Galatians 1:13",
+  "Galatians 1:14",
+  "Galatians 1:15",
+  "Galatians 1:16",
+  "Galatians 1:17",
+  "Galatians 1:18",
+  "Galatians 1:19",
+  "Galatians 1:20",
+  "Galatians 1:21",
+  "Galatians 1:22",
+  "Galatians 1:23",
+  "Galatians 1:24"
  ],
  "Galatians 1:18-19": [
   "Galatians 1:18",
   "Galatians 1:19"
  ],
- "Galatians 1:19": [
-  "Galatians 1:19"
+ "Galatians 1:6-9": [
+  "Galatians 1:6",
+  "Galatians 1:7",
+  "Galatians 1:8",
+  "Galatians 1:9"
+ ],
+ "Galatians 3:13": [
+  "Galatians 3:13"
  ],
  "Galatians 3:28": [
   "Galatians 3:28"
@@ -1651,7 +2413,55 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Galatians 4:4": [
   "Galatians 4:4"
  ],
- "Genesis 1-4": [
+ "Galatians 5:22-23": [
+  "Galatians 5:22",
+  "Galatians 5:23"
+ ],
+ "Galatians 6:14": [
+  "Galatians 6:14"
+ ],
+ "Galatians 6:2": [
+  "Galatians 6:2"
+ ],
+ "Galatians 6:7-8": [
+  "Galatians 6:7",
+  "Galatians 6:8"
+ ],
+ "Galatians 6:7-9": [
+  "Galatians 6:7",
+  "Galatians 6:8",
+  "Galatians 6:9"
+ ],
+ "Genesis 15:13-16": [
+  "Genesis 15:13",
+  "Genesis 15:14",
+  "Genesis 15:15",
+  "Genesis 15:16"
+ ],
+ "Genesis 18:23-33": [
+  "Genesis 18:23",
+  "Genesis 18:24",
+  "Genesis 18:25",
+  "Genesis 18:26",
+  "Genesis 18:27",
+  "Genesis 18:28",
+  "Genesis 18:29",
+  "Genesis 18:30",
+  "Genesis 18:31",
+  "Genesis 18:32",
+  "Genesis 18:33"
+ ],
+ "Genesis 18:25": [
+  "Genesis 18:25"
+ ],
+ "Genesis 1:1": [
+  "Genesis 1:1"
+ ],
+ "Genesis 1:1-2": [
+  "Genesis 1:1",
+  "Genesis 1:2"
+ ],
+ "Genesis 1:1-28": [
   "Genesis 1:1",
   "Genesis 1:2",
   "Genesis 1:3",
@@ -1679,94 +2489,7 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Genesis 1:25",
   "Genesis 1:26",
   "Genesis 1:27",
-  "Genesis 1:28",
-  "Genesis 1:29",
-  "Genesis 1:30",
-  "Genesis 1:31",
-  "Genesis 2:1",
-  "Genesis 2:2",
-  "Genesis 2:3",
-  "Genesis 2:4",
-  "Genesis 2:5",
-  "Genesis 2:6",
-  "Genesis 2:7",
-  "Genesis 2:8",
-  "Genesis 2:9",
-  "Genesis 2:10",
-  "Genesis 2:11",
-  "Genesis 2:12",
-  "Genesis 2:13",
-  "Genesis 2:14",
-  "Genesis 2:15",
-  "Genesis 2:16",
-  "Genesis 2:17",
-  "Genesis 2:18",
-  "Genesis 2:19",
-  "Genesis 2:20",
-  "Genesis 2:21",
-  "Genesis 2:22",
-  "Genesis 2:23",
-  "Genesis 2:24",
-  "Genesis 2:25",
-  "Genesis 3:1",
-  "Genesis 3:2",
-  "Genesis 3:3",
-  "Genesis 3:4",
-  "Genesis 3:5",
-  "Genesis 3:6",
-  "Genesis 3:7",
-  "Genesis 3:8",
-  "Genesis 3:9",
-  "Genesis 3:10",
-  "Genesis 3:11",
-  "Genesis 3:12",
-  "Genesis 3:13",
-  "Genesis 3:14",
-  "Genesis 3:15",
-  "Genesis 3:16",
-  "Genesis 3:17",
-  "Genesis 3:18",
-  "Genesis 3:19",
-  "Genesis 3:20",
-  "Genesis 3:21",
-  "Genesis 3:22",
-  "Genesis 3:23",
-  "Genesis 3:24",
-  "Genesis 4:1",
-  "Genesis 4:2",
-  "Genesis 4:3",
-  "Genesis 4:4",
-  "Genesis 4:5",
-  "Genesis 4:6",
-  "Genesis 4:7",
-  "Genesis 4:8",
-  "Genesis 4:9",
-  "Genesis 4:10",
-  "Genesis 4:11",
-  "Genesis 4:12",
-  "Genesis 4:13",
-  "Genesis 4:14",
-  "Genesis 4:15",
-  "Genesis 4:16",
-  "Genesis 4:17",
-  "Genesis 4:18",
-  "Genesis 4:19",
-  "Genesis 4:20",
-  "Genesis 4:21",
-  "Genesis 4:22",
-  "Genesis 4:23",
-  "Genesis 4:24",
-  "Genesis 4:25",
-  "Genesis 4:26"
- ],
- "Genesis 12:1-3": [
-  "Genesis 12:1",
-  "Genesis 12:2",
-  "Genesis 12:3"
- ],
- "Genesis 1:1-2": [
-  "Genesis 1:1",
-  "Genesis 1:2"
+  "Genesis 1:28"
  ],
  "Genesis 1:1-2:3": [
   "Genesis 1:1",
@@ -1837,15 +2560,20 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Genesis 1:30",
   "Genesis 1:31"
  ],
- "Genesis 1:1-8": [
+ "Genesis 1:1-5": [
   "Genesis 1:1",
   "Genesis 1:2",
   "Genesis 1:3",
   "Genesis 1:4",
-  "Genesis 1:5",
-  "Genesis 1:6",
-  "Genesis 1:7",
-  "Genesis 1:8"
+  "Genesis 1:5"
+ ],
+ "Genesis 1:14-19": [
+  "Genesis 1:14",
+  "Genesis 1:15",
+  "Genesis 1:16",
+  "Genesis 1:17",
+  "Genesis 1:18",
+  "Genesis 1:19"
  ],
  "Genesis 1:26-27": [
   "Genesis 1:26",
@@ -1856,34 +2584,204 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Genesis 1:27",
   "Genesis 1:28"
  ],
+ "Genesis 1:26-2:3": [
+  "Genesis 1:26",
+  "Genesis 1:27",
+  "Genesis 1:28",
+  "Genesis 1:29",
+  "Genesis 1:30",
+  "Genesis 1:31",
+  "Genesis 2:1",
+  "Genesis 2:2",
+  "Genesis 2:3"
+ ],
+ "Genesis 1:26-31": [
+  "Genesis 1:26",
+  "Genesis 1:27",
+  "Genesis 1:28",
+  "Genesis 1:29",
+  "Genesis 1:30",
+  "Genesis 1:31"
+ ],
  "Genesis 1:27": [
   "Genesis 1:27"
+ ],
+ "Genesis 1:27-31": [
+  "Genesis 1:27",
+  "Genesis 1:28",
+  "Genesis 1:29",
+  "Genesis 1:30",
+  "Genesis 1:31"
+ ],
+ "Genesis 1:3-19": [
+  "Genesis 1:3",
+  "Genesis 1:4",
+  "Genesis 1:5",
+  "Genesis 1:6",
+  "Genesis 1:7",
+  "Genesis 1:8",
+  "Genesis 1:9",
+  "Genesis 1:10",
+  "Genesis 1:11",
+  "Genesis 1:12",
+  "Genesis 1:13",
+  "Genesis 1:14",
+  "Genesis 1:15",
+  "Genesis 1:16",
+  "Genesis 1:17",
+  "Genesis 1:18",
+  "Genesis 1:19"
+ ],
+ "Genesis 1:3-5": [
+  "Genesis 1:3",
+  "Genesis 1:4",
+  "Genesis 1:5"
  ],
  "Genesis 1:31": [
   "Genesis 1:31"
  ],
+ "Genesis 1:31-2:3": [
+  "Genesis 1:31",
+  "Genesis 2:1",
+  "Genesis 2:2",
+  "Genesis 2:3"
+ ],
+ "Genesis 1:6-8": [
+  "Genesis 1:6",
+  "Genesis 1:7",
+  "Genesis 1:8"
+ ],
+ "Genesis 2:1-3": [
+  "Genesis 2:1",
+  "Genesis 2:2",
+  "Genesis 2:3"
+ ],
+ "Genesis 2:15": [
+  "Genesis 2:15"
+ ],
  "Genesis 2:24": [
   "Genesis 2:24"
+ ],
+ "Genesis 2:4": [
+  "Genesis 2:4"
+ ],
+ "Genesis 2:4-17": [
+  "Genesis 2:4",
+  "Genesis 2:5",
+  "Genesis 2:6",
+  "Genesis 2:7",
+  "Genesis 2:8",
+  "Genesis 2:9",
+  "Genesis 2:10",
+  "Genesis 2:11",
+  "Genesis 2:12",
+  "Genesis 2:13",
+  "Genesis 2:14",
+  "Genesis 2:15",
+  "Genesis 2:16",
+  "Genesis 2:17"
+ ],
+ "Genesis 2:4-25": [
+  "Genesis 2:4",
+  "Genesis 2:5",
+  "Genesis 2:6",
+  "Genesis 2:7",
+  "Genesis 2:8",
+  "Genesis 2:9",
+  "Genesis 2:10",
+  "Genesis 2:11",
+  "Genesis 2:12",
+  "Genesis 2:13",
+  "Genesis 2:14",
+  "Genesis 2:15",
+  "Genesis 2:16",
+  "Genesis 2:17",
+  "Genesis 2:18",
+  "Genesis 2:19",
+  "Genesis 2:20",
+  "Genesis 2:21",
+  "Genesis 2:22",
+  "Genesis 2:23",
+  "Genesis 2:24",
+  "Genesis 2:25"
+ ],
+ "Genesis 2:5": [
+  "Genesis 2:5"
  ],
  "Genesis 2:7": [
   "Genesis 2:7"
  ],
- "Genesis 3:8-9": [
-  "Genesis 3:8",
+ "Genesis 2:7-15": [
+  "Genesis 2:7",
+  "Genesis 2:8",
+  "Genesis 2:9",
+  "Genesis 2:10",
+  "Genesis 2:11",
+  "Genesis 2:12",
+  "Genesis 2:13",
+  "Genesis 2:14",
+  "Genesis 2:15"
+ ],
+ "Genesis 3:14-19": [
+  "Genesis 3:14",
+  "Genesis 3:15",
+  "Genesis 3:16",
+  "Genesis 3:17",
+  "Genesis 3:18",
+  "Genesis 3:19"
+ ],
+ "Genesis 3:9": [
   "Genesis 3:9"
  ],
- "Genesis 6:6": [
-  "Genesis 6:6"
+ "Genesis 50:20": [
+  "Genesis 50:20"
  ],
- "Hebrews 10:5-7": [
-  "Hebrews 10:5",
-  "Hebrews 10:6",
-  "Hebrews 10:7"
+ "Habakkuk 3:17-19": [
+  "Habakkuk 3:17",
+  "Habakkuk 3:18",
+  "Habakkuk 3:19"
  ],
- "Hebrews 11:36-38": [
+ "Hebrews 10:24-25": [
+  "Hebrews 10:24",
+  "Hebrews 10:25"
+ ],
+ "Hebrews 11:35-40": [
+  "Hebrews 11:35",
   "Hebrews 11:36",
   "Hebrews 11:37",
-  "Hebrews 11:38"
+  "Hebrews 11:38",
+  "Hebrews 11:39",
+  "Hebrews 11:40"
+ ],
+ "Hebrews 1:1-3": [
+  "Hebrews 1:1",
+  "Hebrews 1:2",
+  "Hebrews 1:3"
+ ],
+ "Hebrews 1:1-8": [
+  "Hebrews 1:1",
+  "Hebrews 1:2",
+  "Hebrews 1:3",
+  "Hebrews 1:4",
+  "Hebrews 1:5",
+  "Hebrews 1:6",
+  "Hebrews 1:7",
+  "Hebrews 1:8"
+ ],
+ "Hebrews 1:3": [
+  "Hebrews 1:3"
+ ],
+ "Hebrews 1:6": [
+  "Hebrews 1:6"
+ ],
+ "Hebrews 2:14-17": [
+  "Hebrews 2:14",
+  "Hebrews 2:15",
+  "Hebrews 2:16",
+  "Hebrews 2:17"
+ ],
+ "Hebrews 4:15": [
+  "Hebrews 4:15"
  ],
  "Hebrews 9:27-28": [
   "Hebrews 9:27",
@@ -1892,37 +2790,104 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Hosea 11:1": [
   "Hosea 11:1"
  ],
- "Isaiah 1:15-17": [
-  "Isaiah 1:15",
-  "Isaiah 1:16",
-  "Isaiah 1:17"
- ],
- "Isaiah 1:17": [
-  "Isaiah 1:17"
+ "Isaiah 11:6-9": [
+  "Isaiah 11:6",
+  "Isaiah 11:7",
+  "Isaiah 11:8",
+  "Isaiah 11:9"
  ],
  "Isaiah 1:18": [
   "Isaiah 1:18"
  ],
- "Isaiah 40:1-11": [
-  "Isaiah 40:1",
-  "Isaiah 40:2",
-  "Isaiah 40:3",
-  "Isaiah 40:4",
-  "Isaiah 40:5",
-  "Isaiah 40:6",
-  "Isaiah 40:7",
-  "Isaiah 40:8",
-  "Isaiah 40:9",
-  "Isaiah 40:10",
-  "Isaiah 40:11"
+ "Isaiah 2:2-4": [
+  "Isaiah 2:2",
+  "Isaiah 2:3",
+  "Isaiah 2:4"
  ],
- "Isaiah 40:21-26": [
-  "Isaiah 40:21",
-  "Isaiah 40:22",
-  "Isaiah 40:23",
-  "Isaiah 40:24",
-  "Isaiah 40:25",
-  "Isaiah 40:26"
+ "Isaiah 40:12-14": [
+  "Isaiah 40:12",
+  "Isaiah 40:13",
+  "Isaiah 40:14"
+ ],
+ "Isaiah 40:28": [
+  "Isaiah 40:28"
+ ],
+ "Isaiah 40:8": [
+  "Isaiah 40:8"
+ ],
+ "Isaiah 44:15-20": [
+  "Isaiah 44:15",
+  "Isaiah 44:16",
+  "Isaiah 44:17",
+  "Isaiah 44:18",
+  "Isaiah 44:19",
+  "Isaiah 44:20"
+ ],
+ "Isaiah 45:1-15": [
+  "Isaiah 45:1",
+  "Isaiah 45:2",
+  "Isaiah 45:3",
+  "Isaiah 45:4",
+  "Isaiah 45:5",
+  "Isaiah 45:6",
+  "Isaiah 45:7",
+  "Isaiah 45:8",
+  "Isaiah 45:9",
+  "Isaiah 45:10",
+  "Isaiah 45:11",
+  "Isaiah 45:12",
+  "Isaiah 45:13",
+  "Isaiah 45:14",
+  "Isaiah 45:15"
+ ],
+ "Isaiah 45:15": [
+  "Isaiah 45:15"
+ ],
+ "Isaiah 45:23": [
+  "Isaiah 45:23"
+ ],
+ "Isaiah 46:9": [
+  "Isaiah 46:9"
+ ],
+ "Isaiah 52:13-53:12": [
+  "Isaiah 52:13",
+  "Isaiah 52:14",
+  "Isaiah 52:15",
+  "Isaiah 53:1",
+  "Isaiah 53:2",
+  "Isaiah 53:3",
+  "Isaiah 53:4",
+  "Isaiah 53:5",
+  "Isaiah 53:6",
+  "Isaiah 53:7",
+  "Isaiah 53:8",
+  "Isaiah 53:9",
+  "Isaiah 53:10",
+  "Isaiah 53:11",
+  "Isaiah 53:12"
+ ],
+ "Isaiah 53:3-6": [
+  "Isaiah 53:3",
+  "Isaiah 53:4",
+  "Isaiah 53:5",
+  "Isaiah 53:6"
+ ],
+ "Isaiah 53:3-9": [
+  "Isaiah 53:3",
+  "Isaiah 53:4",
+  "Isaiah 53:5",
+  "Isaiah 53:6",
+  "Isaiah 53:7",
+  "Isaiah 53:8",
+  "Isaiah 53:9"
+ ],
+ "Isaiah 7:14": [
+  "Isaiah 7:14"
+ ],
+ "James 1:13-15": [
+  "James 1:13",
+  "James 1:14",
+  "James 1:15"
  ],
  "James 1:17": [
   "James 1:17"
@@ -1934,254 +2899,39 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "James 1:19",
   "James 1:20"
  ],
- "James 1:2-4": [
-  "James 1:2",
-  "James 1:3",
-  "James 1:4"
+ "James 1:22": [
+  "James 1:22"
  ],
  "James 5:14-16": [
   "James 5:14",
   "James 5:15",
   "James 5:16"
  ],
- "Jeremiah 29:10-14": [
-  "Jeremiah 29:10",
-  "Jeremiah 29:11",
-  "Jeremiah 29:12",
-  "Jeremiah 29:13",
-  "Jeremiah 29:14"
+ "James 5:16": [
+  "James 5:16"
+ ],
+ "Jeremiah 29:4-7": [
+  "Jeremiah 29:4",
+  "Jeremiah 29:5",
+  "Jeremiah 29:6",
+  "Jeremiah 29:7"
  ],
  "Jeremiah 29:7": [
   "Jeremiah 29:7"
  ],
- "Jeremiah 7:8-11": [
-  "Jeremiah 7:8",
-  "Jeremiah 7:9",
-  "Jeremiah 7:10",
-  "Jeremiah 7:11"
- ],
- "Job 1-3": [
-  "Job 1:1",
-  "Job 1:2",
-  "Job 1:3",
-  "Job 1:4",
-  "Job 1:5",
+ "Job 1:6-12": [
   "Job 1:6",
   "Job 1:7",
   "Job 1:8",
   "Job 1:9",
   "Job 1:10",
   "Job 1:11",
-  "Job 1:12",
-  "Job 1:13",
-  "Job 1:14",
-  "Job 1:15",
-  "Job 1:16",
-  "Job 1:17",
-  "Job 1:18",
-  "Job 1:19",
-  "Job 1:20",
-  "Job 1:21",
-  "Job 1:22",
-  "Job 2:1",
-  "Job 2:2",
-  "Job 2:3",
-  "Job 2:4",
-  "Job 2:5",
-  "Job 2:6",
-  "Job 2:7",
-  "Job 2:8",
-  "Job 2:9",
-  "Job 2:10",
-  "Job 2:11",
-  "Job 2:12",
-  "Job 2:13",
-  "Job 3:1",
-  "Job 3:2",
-  "Job 3:3",
-  "Job 3:4",
-  "Job 3:5",
-  "Job 3:6",
-  "Job 3:7",
-  "Job 3:8",
-  "Job 3:9",
-  "Job 3:10",
-  "Job 3:11",
-  "Job 3:12",
-  "Job 3:13",
-  "Job 3:14",
-  "Job 3:15",
-  "Job 3:16",
-  "Job 3:17",
-  "Job 3:18",
-  "Job 3:19",
-  "Job 3:20",
-  "Job 3:21",
-  "Job 3:22",
-  "Job 3:23",
-  "Job 3:24",
-  "Job 3:25",
-  "Job 3:26"
- ],
- "Job 23:8-9": [
-  "Job 23:8",
-  "Job 23:9"
+  "Job 1:12"
  ],
  "Job 2:11-13": [
   "Job 2:11",
   "Job 2:12",
   "Job 2:13"
- ],
- "Job 38-41": [
-  "Job 38:1",
-  "Job 38:2",
-  "Job 38:3",
-  "Job 38:4",
-  "Job 38:5",
-  "Job 38:6",
-  "Job 38:7",
-  "Job 38:8",
-  "Job 38:9",
-  "Job 38:10",
-  "Job 38:11",
-  "Job 38:12",
-  "Job 38:13",
-  "Job 38:14",
-  "Job 38:15",
-  "Job 38:16",
-  "Job 38:17",
-  "Job 38:18",
-  "Job 38:19",
-  "Job 38:20",
-  "Job 38:21",
-  "Job 38:22",
-  "Job 38:23",
-  "Job 38:24",
-  "Job 38:25",
-  "Job 38:26",
-  "Job 38:27",
-  "Job 38:28",
-  "Job 38:29",
-  "Job 38:30",
-  "Job 38:31",
-  "Job 38:32",
-  "Job 38:33",
-  "Job 38:34",
-  "Job 38:35",
-  "Job 38:36",
-  "Job 38:37",
-  "Job 38:38",
-  "Job 38:39",
-  "Job 38:40",
-  "Job 38:41",
-  "Job 39:1",
-  "Job 39:2",
-  "Job 39:3",
-  "Job 39:4",
-  "Job 39:5",
-  "Job 39:6",
-  "Job 39:7",
-  "Job 39:8",
-  "Job 39:9",
-  "Job 39:10",
-  "Job 39:11",
-  "Job 39:12",
-  "Job 39:13",
-  "Job 39:14",
-  "Job 39:15",
-  "Job 39:16",
-  "Job 39:17",
-  "Job 39:18",
-  "Job 39:19",
-  "Job 39:20",
-  "Job 39:21",
-  "Job 39:22",
-  "Job 39:23",
-  "Job 39:24",
-  "Job 39:25",
-  "Job 39:26",
-  "Job 39:27",
-  "Job 39:28",
-  "Job 39:29",
-  "Job 39:30",
-  "Job 40:1",
-  "Job 40:2",
-  "Job 40:3",
-  "Job 40:4",
-  "Job 40:5",
-  "Job 40:6",
-  "Job 40:7",
-  "Job 40:8",
-  "Job 40:9",
-  "Job 40:10",
-  "Job 40:11",
-  "Job 40:12",
-  "Job 40:13",
-  "Job 40:14",
-  "Job 40:15",
-  "Job 40:16",
-  "Job 40:17",
-  "Job 40:18",
-  "Job 40:19",
-  "Job 40:20",
-  "Job 40:21",
-  "Job 40:22",
-  "Job 40:23",
-  "Job 40:24",
-  "Job 41:1",
-  "Job 41:2",
-  "Job 41:3",
-  "Job 41:4",
-  "Job 41:5",
-  "Job 41:6",
-  "Job 41:7",
-  "Job 41:8",
-  "Job 41:9",
-  "Job 41:10",
-  "Job 41:11",
-  "Job 41:12",
-  "Job 41:13",
-  "Job 41:14",
-  "Job 41:15",
-  "Job 41:16",
-  "Job 41:17",
-  "Job 41:18",
-  "Job 41:19",
-  "Job 41:20",
-  "Job 41:21",
-  "Job 41:22",
-  "Job 41:23",
-  "Job 41:24",
-  "Job 41:25",
-  "Job 41:26",
-  "Job 41:27",
-  "Job 41:28",
-  "Job 41:29",
-  "Job 41:30",
-  "Job 41:31",
-  "Job 41:32",
-  "Job 41:33",
-  "Job 41:34"
- ],
- "Job 38:1-18": [
-  "Job 38:1",
-  "Job 38:2",
-  "Job 38:3",
-  "Job 38:4",
-  "Job 38:5",
-  "Job 38:6",
-  "Job 38:7",
-  "Job 38:8",
-  "Job 38:9",
-  "Job 38:10",
-  "Job 38:11",
-  "Job 38:12",
-  "Job 38:13",
-  "Job 38:14",
-  "Job 38:15",
-  "Job 38:16",
-  "Job 38:17",
-  "Job 38:18"
  ],
  "Job 38:1-7": [
   "Job 38:1",
@@ -2191,6 +2941,14 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Job 38:5",
   "Job 38:6",
   "Job 38:7"
+ ],
+ "Job 42:1-6": [
+  "Job 42:1",
+  "Job 42:2",
+  "Job 42:3",
+  "Job 42:4",
+  "Job 42:5",
+  "Job 42:6"
  ],
  "Job 42:10-17": [
   "Job 42:10",
@@ -2210,8 +2968,51 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Job 42:8",
   "Job 42:9"
  ],
- "John 10:30": [
-  "John 10:30"
+ "Job 4:7-9": [
+  "Job 4:7",
+  "Job 4:8",
+  "Job 4:9"
+ ],
+ "John 10:10-11": [
+  "John 10:10",
+  "John 10:11"
+ ],
+ "John 10:11-18": [
+  "John 10:11",
+  "John 10:12",
+  "John 10:13",
+  "John 10:14",
+  "John 10:15",
+  "John 10:16",
+  "John 10:17",
+  "John 10:18"
+ ],
+ "John 10:27-33": [
+  "John 10:27",
+  "John 10:28",
+  "John 10:29",
+  "John 10:30",
+  "John 10:31",
+  "John 10:32",
+  "John 10:33"
+ ],
+ "John 10:30-33": [
+  "John 10:30",
+  "John 10:31",
+  "John 10:32",
+  "John 10:33"
+ ],
+ "John 10:34-36": [
+  "John 10:34",
+  "John 10:35",
+  "John 10:36"
+ ],
+ "John 10:35": [
+  "John 10:35"
+ ],
+ "John 11:25-26": [
+  "John 11:25",
+  "John 11:26"
  ],
  "John 11:32-36": [
   "John 11:32",
@@ -2220,14 +3021,79 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "John 11:35",
   "John 11:36"
  ],
+ "John 11:33-36": [
+  "John 11:33",
+  "John 11:34",
+  "John 11:35",
+  "John 11:36"
+ ],
+ "John 11:33-44": [
+  "John 11:33",
+  "John 11:34",
+  "John 11:35",
+  "John 11:36",
+  "John 11:37",
+  "John 11:38",
+  "John 11:39",
+  "John 11:40",
+  "John 11:41",
+  "John 11:42",
+  "John 11:43",
+  "John 11:44"
+ ],
+ "John 11:49-52": [
+  "John 11:49",
+  "John 11:50",
+  "John 11:51",
+  "John 11:52"
+ ],
+ "John 13:14-15": [
+  "John 13:14",
+  "John 13:15"
+ ],
+ "John 14:1-6": [
+  "John 14:1",
+  "John 14:2",
+  "John 14:3",
+  "John 14:4",
+  "John 14:5",
+  "John 14:6"
+ ],
+ "John 14:1-7": [
+  "John 14:1",
+  "John 14:2",
+  "John 14:3",
+  "John 14:4",
+  "John 14:5",
+  "John 14:6",
+  "John 14:7"
+ ],
  "John 14:28": [
   "John 14:28"
  ],
  "John 14:6": [
   "John 14:6"
  ],
+ "John 15:18-20": [
+  "John 15:18",
+  "John 15:19",
+  "John 15:20"
+ ],
+ "John 16:33": [
+  "John 16:33"
+ ],
+ "John 18:33-37": [
+  "John 18:33",
+  "John 18:34",
+  "John 18:35",
+  "John 18:36",
+  "John 18:37"
+ ],
  "John 18:36": [
   "John 18:36"
+ ],
+ "John 1:1": [
+  "John 1:1"
  ],
  "John 1:1-14": [
   "John 1:1",
@@ -2250,22 +3116,53 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "John 1:2",
   "John 1:3"
  ],
- "John 1:1-5": [
+ "John 1:1-9": [
   "John 1:1",
   "John 1:2",
   "John 1:3",
   "John 1:4",
-  "John 1:5"
+  "John 1:5",
+  "John 1:6",
+  "John 1:7",
+  "John 1:8",
+  "John 1:9"
  ],
  "John 1:14": [
   "John 1:14"
  ],
- "John 1:14-18": [
-  "John 1:14",
-  "John 1:15",
-  "John 1:16",
-  "John 1:17",
-  "John 1:18"
+ "John 20:1-10": [
+  "John 20:1",
+  "John 20:2",
+  "John 20:3",
+  "John 20:4",
+  "John 20:5",
+  "John 20:6",
+  "John 20:7",
+  "John 20:8",
+  "John 20:9",
+  "John 20:10"
+ ],
+ "John 20:1-2": [
+  "John 20:1",
+  "John 20:2"
+ ],
+ "John 20:11-18": [
+  "John 20:11",
+  "John 20:12",
+  "John 20:13",
+  "John 20:14",
+  "John 20:15",
+  "John 20:16",
+  "John 20:17",
+  "John 20:18"
+ ],
+ "John 20:16-18": [
+  "John 20:16",
+  "John 20:17",
+  "John 20:18"
+ ],
+ "John 20:19": [
+  "John 20:19"
  ],
  "John 20:24-29": [
   "John 20:24",
@@ -2275,33 +3172,209 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "John 20:28",
   "John 20:29"
  ],
+ "John 20:24-31": [
+  "John 20:24",
+  "John 20:25",
+  "John 20:26",
+  "John 20:27",
+  "John 20:28",
+  "John 20:29",
+  "John 20:30",
+  "John 20:31"
+ ],
  "John 20:28": [
   "John 20:28"
+ ],
+ "John 20:29-31": [
+  "John 20:29",
+  "John 20:30",
+  "John 20:31"
  ],
  "John 20:30-31": [
   "John 20:30",
   "John 20:31"
  ],
- "John 21:24-25": [
-  "John 21:24",
-  "John 21:25"
+ "John 21:1-14": [
+  "John 21:1",
+  "John 21:2",
+  "John 21:3",
+  "John 21:4",
+  "John 21:5",
+  "John 21:6",
+  "John 21:7",
+  "John 21:8",
+  "John 21:9",
+  "John 21:10",
+  "John 21:11",
+  "John 21:12",
+  "John 21:13",
+  "John 21:14"
  ],
- "John 3:16": [
-  "John 3:16"
+ "John 21:24": [
+  "John 21:24"
  ],
- "John 6:35": [
-  "John 6:35"
+ "John 3:1-8": [
+  "John 3:1",
+  "John 3:2",
+  "John 3:3",
+  "John 3:4",
+  "John 3:5",
+  "John 3:6",
+  "John 3:7",
+  "John 3:8"
  ],
- "John 8:58": [
-  "John 8:58"
+ "John 3:16-17": [
+  "John 3:16",
+  "John 3:17"
  ],
- "John 9:1-3": [
+ "John 3:16-18": [
+  "John 3:16",
+  "John 3:17",
+  "John 3:18"
+ ],
+ "John 3:3-8": [
+  "John 3:3",
+  "John 3:4",
+  "John 3:5",
+  "John 3:6",
+  "John 3:7",
+  "John 3:8"
+ ],
+ "John 3:5-8": [
+  "John 3:5",
+  "John 3:6",
+  "John 3:7",
+  "John 3:8"
+ ],
+ "John 4:25-26": [
+  "John 4:25",
+  "John 4:26"
+ ],
+ "John 4:7-26": [
+  "John 4:7",
+  "John 4:8",
+  "John 4:9",
+  "John 4:10",
+  "John 4:11",
+  "John 4:12",
+  "John 4:13",
+  "John 4:14",
+  "John 4:15",
+  "John 4:16",
+  "John 4:17",
+  "John 4:18",
+  "John 4:19",
+  "John 4:20",
+  "John 4:21",
+  "John 4:22",
+  "John 4:23",
+  "John 4:24",
+  "John 4:25",
+  "John 4:26"
+ ],
+ "John 4:7-30": [
+  "John 4:7",
+  "John 4:8",
+  "John 4:9",
+  "John 4:10",
+  "John 4:11",
+  "John 4:12",
+  "John 4:13",
+  "John 4:14",
+  "John 4:15",
+  "John 4:16",
+  "John 4:17",
+  "John 4:18",
+  "John 4:19",
+  "John 4:20",
+  "John 4:21",
+  "John 4:22",
+  "John 4:23",
+  "John 4:24",
+  "John 4:25",
+  "John 4:26",
+  "John 4:27",
+  "John 4:28",
+  "John 4:29",
+  "John 4:30"
+ ],
+ "John 7:5": [
+  "John 7:5"
+ ],
+ "John 7:53-8:11": [
+  "John 7:53",
+  "John 8:1",
+  "John 8:2",
+  "John 8:3",
+  "John 8:4",
+  "John 8:5",
+  "John 8:6",
+  "John 8:7",
+  "John 8:8",
+  "John 8:9",
+  "John 8:10",
+  "John 8:11"
+ ],
+ "John 8:56-59": [
+  "John 8:56",
+  "John 8:57",
+  "John 8:58",
+  "John 8:59"
+ ],
+ "John 9:1-7": [
   "John 9:1",
   "John 9:2",
-  "John 9:3"
+  "John 9:3",
+  "John 9:4",
+  "John 9:5",
+  "John 9:6",
+  "John 9:7"
  ],
- "Joshua 6:21": [
-  "Joshua 6:21"
+ "Jonah 4:11": [
+  "Jonah 4:11"
+ ],
+ "Joshua 10:40-42": [
+  "Joshua 10:40",
+  "Joshua 10:41",
+  "Joshua 10:42"
+ ],
+ "Joshua 11:23": [
+  "Joshua 11:23"
+ ],
+ "Joshua 13:1-2": [
+  "Joshua 13:1",
+  "Joshua 13:2"
+ ],
+ "Joshua 24:14-15": [
+  "Joshua 24:14",
+  "Joshua 24:15"
+ ],
+ "Joshua 2:8-14": [
+  "Joshua 2:8",
+  "Joshua 2:9",
+  "Joshua 2:10",
+  "Joshua 2:11",
+  "Joshua 2:12",
+  "Joshua 2:13",
+  "Joshua 2:14"
+ ],
+ "Joshua 4:6-7": [
+  "Joshua 4:6",
+  "Joshua 4:7"
+ ],
+ "Jude 1:3": [
+  "Jude 1:3"
+ ],
+ "Judges 19:22-30": [
+  "Judges 19:22",
+  "Judges 19:23",
+  "Judges 19:24",
+  "Judges 19:25",
+  "Judges 19:26",
+  "Judges 19:27",
+  "Judges 19:28",
+  "Judges 19:29",
+  "Judges 19:30"
  ],
  "Judges 1:27-36": [
   "Judges 1:27",
@@ -2319,45 +3392,90 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Judges 4:4",
   "Judges 4:5"
  ],
- "Leviticus 18:22": [
-  "Leviticus 18:22"
+ "Leviticus 25:39-46": [
+  "Leviticus 25:39",
+  "Leviticus 25:40",
+  "Leviticus 25:41",
+  "Leviticus 25:42",
+  "Leviticus 25:43",
+  "Leviticus 25:44",
+  "Leviticus 25:45",
+  "Leviticus 25:46"
  ],
- "Luke 10:25-37": [
-  "Luke 10:25",
-  "Luke 10:26",
-  "Luke 10:27",
-  "Luke 10:28",
-  "Luke 10:29",
-  "Luke 10:30",
-  "Luke 10:31",
-  "Luke 10:32",
+ "Leviticus 25:44-46": [
+  "Leviticus 25:44",
+  "Leviticus 25:45",
+  "Leviticus 25:46"
+ ],
+ "Luke 10:1-20": [
+  "Luke 10:1",
+  "Luke 10:2",
+  "Luke 10:3",
+  "Luke 10:4",
+  "Luke 10:5",
+  "Luke 10:6",
+  "Luke 10:7",
+  "Luke 10:8",
+  "Luke 10:9",
+  "Luke 10:10",
+  "Luke 10:11",
+  "Luke 10:12",
+  "Luke 10:13",
+  "Luke 10:14",
+  "Luke 10:15",
+  "Luke 10:16",
+  "Luke 10:17",
+  "Luke 10:18",
+  "Luke 10:19",
+  "Luke 10:20"
+ ],
+ "Luke 10:33-35": [
   "Luke 10:33",
   "Luke 10:34",
-  "Luke 10:35",
-  "Luke 10:36",
-  "Luke 10:37"
+  "Luke 10:35"
  ],
- "Luke 16:19-31": [
-  "Luke 16:19",
-  "Luke 16:20",
-  "Luke 16:21",
-  "Luke 16:22",
-  "Luke 16:23",
-  "Luke 16:24",
-  "Luke 16:25",
-  "Luke 16:26",
+ "Luke 12:6-7": [
+  "Luke 12:6",
+  "Luke 12:7"
+ ],
+ "Luke 13:1-5": [
+  "Luke 13:1",
+  "Luke 13:2",
+  "Luke 13:3",
+  "Luke 13:4",
+  "Luke 13:5"
+ ],
+ "Luke 13:34": [
+  "Luke 13:34"
+ ],
+ "Luke 14:25-33": [
+  "Luke 14:25",
+  "Luke 14:26",
+  "Luke 14:27",
+  "Luke 14:28",
+  "Luke 14:29",
+  "Luke 14:30",
+  "Luke 14:31",
+  "Luke 14:32",
+  "Luke 14:33"
+ ],
+ "Luke 14:28-30": [
+  "Luke 14:28",
+  "Luke 14:29",
+  "Luke 14:30"
+ ],
+ "Luke 16:27-31": [
   "Luke 16:27",
   "Luke 16:28",
   "Luke 16:29",
   "Luke 16:30",
   "Luke 16:31"
  ],
- "Luke 19:10": [
-  "Luke 19:10"
- ],
- "Luke 19:8-9": [
-  "Luke 19:8",
-  "Luke 19:9"
+ "Luke 19:41-44": [
+  "Luke 19:41",
+  "Luke 19:42",
+  "Luke 19:43",
+  "Luke 19:44"
  ],
  "Luke 1:1-4": [
   "Luke 1:1",
@@ -2365,23 +3483,206 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Luke 1:3",
   "Luke 1:4"
  ],
- "Luke 24:44": [
-  "Luke 24:44"
+ "Luke 22:42": [
+  "Luke 22:42"
  ],
- "Luke 3:8": [
-  "Luke 3:8"
+ "Luke 23:34": [
+  "Luke 23:34"
  ],
- "Luke 4:16": [
-  "Luke 4:16"
+ "Luke 23:43-46": [
+  "Luke 23:43",
+  "Luke 23:44",
+  "Luke 23:45",
+  "Luke 23:46"
  ],
- "Luke 9:58": [
-  "Luke 9:58"
+ "Luke 24:1-12": [
+  "Luke 24:1",
+  "Luke 24:2",
+  "Luke 24:3",
+  "Luke 24:4",
+  "Luke 24:5",
+  "Luke 24:6",
+  "Luke 24:7",
+  "Luke 24:8",
+  "Luke 24:9",
+  "Luke 24:10",
+  "Luke 24:11",
+  "Luke 24:12"
  ],
- "Mark 10:18": [
-  "Mark 10:18"
+ "Luke 24:13-35": [
+  "Luke 24:13",
+  "Luke 24:14",
+  "Luke 24:15",
+  "Luke 24:16",
+  "Luke 24:17",
+  "Luke 24:18",
+  "Luke 24:19",
+  "Luke 24:20",
+  "Luke 24:21",
+  "Luke 24:22",
+  "Luke 24:23",
+  "Luke 24:24",
+  "Luke 24:25",
+  "Luke 24:26",
+  "Luke 24:27",
+  "Luke 24:28",
+  "Luke 24:29",
+  "Luke 24:30",
+  "Luke 24:31",
+  "Luke 24:32",
+  "Luke 24:33",
+  "Luke 24:34",
+  "Luke 24:35"
+ ],
+ "Luke 24:13-43": [
+  "Luke 24:13",
+  "Luke 24:14",
+  "Luke 24:15",
+  "Luke 24:16",
+  "Luke 24:17",
+  "Luke 24:18",
+  "Luke 24:19",
+  "Luke 24:20",
+  "Luke 24:21",
+  "Luke 24:22",
+  "Luke 24:23",
+  "Luke 24:24",
+  "Luke 24:25",
+  "Luke 24:26",
+  "Luke 24:27",
+  "Luke 24:28",
+  "Luke 24:29",
+  "Luke 24:30",
+  "Luke 24:31",
+  "Luke 24:32",
+  "Luke 24:33",
+  "Luke 24:34",
+  "Luke 24:35",
+  "Luke 24:36",
+  "Luke 24:37",
+  "Luke 24:38",
+  "Luke 24:39",
+  "Luke 24:40",
+  "Luke 24:41",
+  "Luke 24:42",
+  "Luke 24:43"
+ ],
+ "Luke 24:25-27": [
+  "Luke 24:25",
+  "Luke 24:26",
+  "Luke 24:27"
+ ],
+ "Luke 24:27": [
+  "Luke 24:27"
+ ],
+ "Luke 24:36-43": [
+  "Luke 24:36",
+  "Luke 24:37",
+  "Luke 24:38",
+  "Luke 24:39",
+  "Luke 24:40",
+  "Luke 24:41",
+  "Luke 24:42",
+  "Luke 24:43"
+ ],
+ "Luke 24:4-7": [
+  "Luke 24:4",
+  "Luke 24:5",
+  "Luke 24:6",
+  "Luke 24:7"
+ ],
+ "Luke 24:44-47": [
+  "Luke 24:44",
+  "Luke 24:45",
+  "Luke 24:46",
+  "Luke 24:47"
+ ],
+ "Luke 24:44-48": [
+  "Luke 24:44",
+  "Luke 24:45",
+  "Luke 24:46",
+  "Luke 24:47",
+  "Luke 24:48"
+ ],
+ "Luke 2:25-32": [
+  "Luke 2:25",
+  "Luke 2:26",
+  "Luke 2:27",
+  "Luke 2:28",
+  "Luke 2:29",
+  "Luke 2:30",
+  "Luke 2:31",
+  "Luke 2:32"
+ ],
+ "Luke 3:1-2": [
+  "Luke 3:1",
+  "Luke 3:2"
+ ],
+ "Luke 4:16-21": [
+  "Luke 4:16",
+  "Luke 4:17",
+  "Luke 4:18",
+  "Luke 4:19",
+  "Luke 4:20",
+  "Luke 4:21"
+ ],
+ "Luke 6:27-36": [
+  "Luke 6:27",
+  "Luke 6:28",
+  "Luke 6:29",
+  "Luke 6:30",
+  "Luke 6:31",
+  "Luke 6:32",
+  "Luke 6:33",
+  "Luke 6:34",
+  "Luke 6:35",
+  "Luke 6:36"
+ ],
+ "Luke 9:23-25": [
+  "Luke 9:23",
+  "Luke 9:24",
+  "Luke 9:25"
+ ],
+ "Malachi 3:6": [
+  "Malachi 3:6"
+ ],
+ "Mark 10:23-27": [
+  "Mark 10:23",
+  "Mark 10:24",
+  "Mark 10:25",
+  "Mark 10:26",
+  "Mark 10:27"
+ ],
+ "Mark 10:42-45": [
+  "Mark 10:42",
+  "Mark 10:43",
+  "Mark 10:44",
+  "Mark 10:45"
+ ],
+ "Mark 10:45": [
+  "Mark 10:45"
+ ],
+ "Mark 10:46-52": [
+  "Mark 10:46",
+  "Mark 10:47",
+  "Mark 10:48",
+  "Mark 10:49",
+  "Mark 10:50",
+  "Mark 10:51",
+  "Mark 10:52"
  ],
  "Mark 10:51": [
   "Mark 10:51"
+ ],
+ "Mark 12:13-17": [
+  "Mark 12:13",
+  "Mark 12:14",
+  "Mark 12:15",
+  "Mark 12:16",
+  "Mark 12:17"
+ ],
+ "Mark 13:32": [
+  "Mark 13:32"
  ],
  "Mark 15:1-15": [
   "Mark 15:1",
@@ -2399,6 +3700,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Mark 15:13",
   "Mark 15:14",
   "Mark 15:15"
+ ],
+ "Mark 15:21": [
+  "Mark 15:21"
  ],
  "Mark 15:33-39": [
   "Mark 15:33",
@@ -2427,6 +3731,23 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Mark 16:7",
   "Mark 16:8"
  ],
+ "Mark 16:9-20": [
+  "Mark 16:9",
+  "Mark 16:10",
+  "Mark 16:11",
+  "Mark 16:12",
+  "Mark 16:13",
+  "Mark 16:14",
+  "Mark 16:15",
+  "Mark 16:16",
+  "Mark 16:17",
+  "Mark 16:18",
+  "Mark 16:19",
+  "Mark 16:20"
+ ],
+ "Mark 1:1": [
+  "Mark 1:1"
+ ],
  "Mark 1:14-15": [
   "Mark 1:14",
   "Mark 1:15"
@@ -2439,8 +3760,19 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Mark 1:44",
   "Mark 1:45"
  ],
- "Mark 2:28": [
-  "Mark 2:28"
+ "Mark 2:1-12": [
+  "Mark 2:1",
+  "Mark 2:2",
+  "Mark 2:3",
+  "Mark 2:4",
+  "Mark 2:5",
+  "Mark 2:6",
+  "Mark 2:7",
+  "Mark 2:8",
+  "Mark 2:9",
+  "Mark 2:10",
+  "Mark 2:11",
+  "Mark 2:12"
  ],
  "Mark 2:5-12": [
   "Mark 2:5",
@@ -2452,32 +3784,93 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Mark 2:11",
   "Mark 2:12"
  ],
- "Mark 9:43-48": [
-  "Mark 9:43",
-  "Mark 9:44",
-  "Mark 9:45",
-  "Mark 9:46",
-  "Mark 9:47",
-  "Mark 9:48"
+ "Mark 8:34-37": [
+  "Mark 8:34",
+  "Mark 8:35",
+  "Mark 8:36",
+  "Mark 8:37"
+ ],
+ "Mark 9:24": [
+  "Mark 9:24"
  ],
  "Matthew 10:28": [
   "Matthew 10:28"
+ ],
+ "Matthew 11:2-6": [
+  "Matthew 11:2",
+  "Matthew 11:3",
+  "Matthew 11:4",
+  "Matthew 11:5",
+  "Matthew 11:6"
  ],
  "Matthew 11:28-30": [
   "Matthew 11:28",
   "Matthew 11:29",
   "Matthew 11:30"
  ],
- "Matthew 16:18": [
-  "Matthew 16:18"
+ "Matthew 12:25-28": [
+  "Matthew 12:25",
+  "Matthew 12:26",
+  "Matthew 12:27",
+  "Matthew 12:28"
  ],
- "Matthew 18:6": [
-  "Matthew 18:6"
+ "Matthew 14:33": [
+  "Matthew 14:33"
+ ],
+ "Matthew 16:13-19": [
+  "Matthew 16:13",
+  "Matthew 16:14",
+  "Matthew 16:15",
+  "Matthew 16:16",
+  "Matthew 16:17",
+  "Matthew 16:18",
+  "Matthew 16:19"
+ ],
+ "Matthew 18:1-17": [
+  "Matthew 18:1",
+  "Matthew 18:2",
+  "Matthew 18:3",
+  "Matthew 18:4",
+  "Matthew 18:5",
+  "Matthew 18:6",
+  "Matthew 18:7",
+  "Matthew 18:8",
+  "Matthew 18:9",
+  "Matthew 18:10",
+  "Matthew 18:11",
+  "Matthew 18:12",
+  "Matthew 18:13",
+  "Matthew 18:14",
+  "Matthew 18:15",
+  "Matthew 18:16",
+  "Matthew 18:17"
+ ],
+ "Matthew 18:15-17": [
+  "Matthew 18:15",
+  "Matthew 18:16",
+  "Matthew 18:17"
+ ],
+ "Matthew 18:5-7": [
+  "Matthew 18:5",
+  "Matthew 18:6",
+  "Matthew 18:7"
+ ],
+ "Matthew 19:13-15": [
+  "Matthew 19:13",
+  "Matthew 19:14",
+  "Matthew 19:15"
  ],
  "Matthew 19:4-6": [
   "Matthew 19:4",
   "Matthew 19:5",
   "Matthew 19:6"
+ ],
+ "Matthew 19:8": [
+  "Matthew 19:8"
+ ],
+ "Matthew 1:22-23": [
+  "Matthew 1:22",
+  "Matthew 1:23"
  ],
  "Matthew 22:15-22": [
   "Matthew 22:15",
@@ -2489,8 +3882,8 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 22:21",
   "Matthew 22:22"
  ],
- "Matthew 22:21": [
-  "Matthew 22:21"
+ "Matthew 22:37": [
+  "Matthew 22:37"
  ],
  "Matthew 22:37-40": [
   "Matthew 22:37",
@@ -2502,6 +3895,45 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 23:13",
   "Matthew 23:14",
   "Matthew 23:15"
+ ],
+ "Matthew 23:13-36": [
+  "Matthew 23:13",
+  "Matthew 23:14",
+  "Matthew 23:15",
+  "Matthew 23:16",
+  "Matthew 23:17",
+  "Matthew 23:18",
+  "Matthew 23:19",
+  "Matthew 23:20",
+  "Matthew 23:21",
+  "Matthew 23:22",
+  "Matthew 23:23",
+  "Matthew 23:24",
+  "Matthew 23:25",
+  "Matthew 23:26",
+  "Matthew 23:27",
+  "Matthew 23:28",
+  "Matthew 23:29",
+  "Matthew 23:30",
+  "Matthew 23:31",
+  "Matthew 23:32",
+  "Matthew 23:33",
+  "Matthew 23:34",
+  "Matthew 23:35",
+  "Matthew 23:36"
+ ],
+ "Matthew 23:23-28": [
+  "Matthew 23:23",
+  "Matthew 23:24",
+  "Matthew 23:25",
+  "Matthew 23:26",
+  "Matthew 23:27",
+  "Matthew 23:28"
+ ],
+ "Matthew 23:37-39": [
+  "Matthew 23:37",
+  "Matthew 23:38",
+  "Matthew 23:39"
  ],
  "Matthew 25:31-46": [
   "Matthew 25:31",
@@ -2521,8 +3953,25 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 25:45",
   "Matthew 25:46"
  ],
- "Matthew 26:52": [
-  "Matthew 26:52"
+ "Matthew 25:35-40": [
+  "Matthew 25:35",
+  "Matthew 25:36",
+  "Matthew 25:37",
+  "Matthew 25:38",
+  "Matthew 25:39",
+  "Matthew 25:40"
+ ],
+ "Matthew 27:3-8": [
+  "Matthew 27:3",
+  "Matthew 27:4",
+  "Matthew 27:5",
+  "Matthew 27:6",
+  "Matthew 27:7",
+  "Matthew 27:8"
+ ],
+ "Matthew 27:45-46": [
+  "Matthew 27:45",
+  "Matthew 27:46"
  ],
  "Matthew 27:45-50": [
   "Matthew 27:45",
@@ -2532,48 +3981,89 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 27:49",
   "Matthew 27:50"
  ],
- "Matthew 27:46": [
-  "Matthew 27:46"
+ "Matthew 28:11-15": [
+  "Matthew 28:11",
+  "Matthew 28:12",
+  "Matthew 28:13",
+  "Matthew 28:14",
+  "Matthew 28:15"
+ ],
+ "Matthew 28:18-20": [
+  "Matthew 28:18",
+  "Matthew 28:19",
+  "Matthew 28:20"
  ],
  "Matthew 28:19": [
   "Matthew 28:19"
  ],
+ "Matthew 28:2-7": [
+  "Matthew 28:2",
+  "Matthew 28:3",
+  "Matthew 28:4",
+  "Matthew 28:5",
+  "Matthew 28:6",
+  "Matthew 28:7"
+ ],
  "Matthew 2:15": [
   "Matthew 2:15"
  ],
- "Matthew 3:16-17": [
-  "Matthew 3:16",
-  "Matthew 3:17"
+ "Matthew 2:5-6": [
+  "Matthew 2:5",
+  "Matthew 2:6"
  ],
- "Matthew 4:8-10": [
-  "Matthew 4:8",
-  "Matthew 4:9",
-  "Matthew 4:10"
+ "Matthew 5:14-16": [
+  "Matthew 5:14",
+  "Matthew 5:15",
+  "Matthew 5:16"
  ],
  "Matthew 5:17-18": [
   "Matthew 5:17",
   "Matthew 5:18"
- ],
- "Matthew 5:43-44": [
-  "Matthew 5:43",
-  "Matthew 5:44"
  ],
  "Matthew 5:43-45": [
   "Matthew 5:43",
   "Matthew 5:44",
   "Matthew 5:45"
  ],
+ "Matthew 5:43-48": [
+  "Matthew 5:43",
+  "Matthew 5:44",
+  "Matthew 5:45",
+  "Matthew 5:46",
+  "Matthew 5:47",
+  "Matthew 5:48"
+ ],
  "Matthew 5:44": [
   "Matthew 5:44"
- ],
- "Matthew 5:48": [
-  "Matthew 5:48"
  ],
  "Matthew 5:9": [
   "Matthew 5:9"
  ],
- "Matthew 6:11": [
-  "Matthew 6:11"
+ "Matthew 6:25-34": [
+  "Matthew 6:25",
+  "Matthew 6:26",
+  "Matthew 6:27",
+  "Matthew 6:28",
+  "Matthew 6:29",
+  "Matthew 6:30",
+  "Matthew 6:31",
+  "Matthew 6:32",
+  "Matthew 6:33",
+  "Matthew 6:34"
+ ],
+ "Matthew 6:6-13": [
+  "Matthew 6:6",
+  "Matthew 6:7",
+  "Matthew 6:8",
+  "Matthew 6:9",
+  "Matthew 6:10",
+  "Matthew 6:11",
+  "Matthew 6:12",
+  "Matthew 6:13"
+ ],
+ "Matthew 6:9-10": [
+  "Matthew 6:9",
+  "Matthew 6:10"
  ],
  "Matthew 7:15-20": [
   "Matthew 7:15",
@@ -2583,22 +4073,28 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 7:19",
   "Matthew 7:20"
  ],
- "Matthew 7:21-23": [
-  "Matthew 7:21",
-  "Matthew 7:22",
-  "Matthew 7:23"
- ],
  "Matthew 7:3-5": [
   "Matthew 7:3",
   "Matthew 7:4",
   "Matthew 7:5"
  ],
+ "Micah 5:2": [
+  "Micah 5:2"
+ ],
  "Micah 6:8": [
   "Micah 6:8"
+ ],
+ "Numbers 23:19": [
+  "Numbers 23:19"
  ],
  "Philemon 1:15-16": [
   "Philemon 1:15",
   "Philemon 1:16"
+ ],
+ "Philemon 1:15-17": [
+  "Philemon 1:15",
+  "Philemon 1:16",
+  "Philemon 1:17"
  ],
  "Philippians 1:21-24": [
   "Philippians 1:21",
@@ -2606,11 +4102,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Philippians 1:23",
   "Philippians 1:24"
  ],
- "Philippians 2:5-8": [
-  "Philippians 2:5",
-  "Philippians 2:6",
-  "Philippians 2:7",
-  "Philippians 2:8"
+ "Philippians 2:3-4": [
+  "Philippians 2:3",
+  "Philippians 2:4"
  ],
  "Philippians 2:6-11": [
   "Philippians 2:6",
@@ -2620,76 +4114,42 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Philippians 2:10",
   "Philippians 2:11"
  ],
+ "Philippians 2:6-8": [
+  "Philippians 2:6",
+  "Philippians 2:7",
+  "Philippians 2:8"
+ ],
+ "Philippians 2:9-11": [
+  "Philippians 2:9",
+  "Philippians 2:10",
+  "Philippians 2:11"
+ ],
  "Philippians 3:20": [
   "Philippians 3:20"
  ],
- "Proverbs 15:23": [
-  "Proverbs 15:23"
+ "Philippians 4:11-13": [
+  "Philippians 4:11",
+  "Philippians 4:12",
+  "Philippians 4:13"
+ ],
+ "Proverbs 15:1": [
+  "Proverbs 15:1"
  ],
  "Proverbs 18:13": [
   "Proverbs 18:13"
  ],
- "Proverbs 18:17": [
-  "Proverbs 18:17"
+ "Proverbs 18:2": [
+  "Proverbs 18:2"
  ],
- "Proverbs 1:7": [
-  "Proverbs 1:7"
+ "Proverbs 8:27-31": [
+  "Proverbs 8:27",
+  "Proverbs 8:28",
+  "Proverbs 8:29",
+  "Proverbs 8:30",
+  "Proverbs 8:31"
  ],
- "Proverbs 3:19-20": [
-  "Proverbs 3:19",
-  "Proverbs 3:20"
- ],
- "Psalm 104:1-35": [
-  "Psalm 104:1",
-  "Psalm 104:2",
-  "Psalm 104:3",
-  "Psalm 104:4",
-  "Psalm 104:5",
-  "Psalm 104:6",
-  "Psalm 104:7",
-  "Psalm 104:8",
-  "Psalm 104:9",
-  "Psalm 104:10",
-  "Psalm 104:11",
-  "Psalm 104:12",
-  "Psalm 104:13",
-  "Psalm 104:14",
-  "Psalm 104:15",
-  "Psalm 104:16",
-  "Psalm 104:17",
-  "Psalm 104:18",
-  "Psalm 104:19",
-  "Psalm 104:20",
-  "Psalm 104:21",
-  "Psalm 104:22",
-  "Psalm 104:23",
-  "Psalm 104:24",
-  "Psalm 104:25",
-  "Psalm 104:26",
-  "Psalm 104:27",
-  "Psalm 104:28",
-  "Psalm 104:29",
-  "Psalm 104:30",
-  "Psalm 104:31",
-  "Psalm 104:32",
-  "Psalm 104:33",
-  "Psalm 104:34",
-  "Psalm 104:35"
- ],
- "Psalm 115:4-8": [
-  "Psalm 115:4",
-  "Psalm 115:5",
-  "Psalm 115:6",
-  "Psalm 115:7",
-  "Psalm 115:8"
- ],
- "Psalm 13": [
-  "Psalm 13:1",
-  "Psalm 13:2",
-  "Psalm 13:3",
-  "Psalm 13:4",
-  "Psalm 13:5",
-  "Psalm 13:6"
+ "Psalm 100:5": [
+  "Psalm 100:5"
  ],
  "Psalm 139:13-16": [
   "Psalm 139:13",
@@ -2697,23 +4157,27 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Psalm 139:15",
   "Psalm 139:16"
  ],
- "Psalm 13:1-2": [
+ "Psalm 139:23-24": [
+  "Psalm 139:23",
+  "Psalm 139:24"
+ ],
+ "Psalm 13:1-6": [
   "Psalm 13:1",
-  "Psalm 13:2"
- ],
- "Psalm 145:17": [
-  "Psalm 145:17"
- ],
- "Psalm 147:3": [
-  "Psalm 147:3"
+  "Psalm 13:2",
+  "Psalm 13:3",
+  "Psalm 13:4",
+  "Psalm 13:5",
+  "Psalm 13:6"
  ],
  "Psalm 147:5": [
   "Psalm 147:5"
  ],
- "Psalm 14:1": [
-  "Psalm 14:1"
+ "Psalm 14:1-3": [
+  "Psalm 14:1",
+  "Psalm 14:2",
+  "Psalm 14:3"
  ],
- "Psalm 19:1-14": [
+ "Psalm 19:1-11": [
   "Psalm 19:1",
   "Psalm 19:2",
   "Psalm 19:3",
@@ -2724,10 +4188,7 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Psalm 19:8",
   "Psalm 19:9",
   "Psalm 19:10",
-  "Psalm 19:11",
-  "Psalm 19:12",
-  "Psalm 19:13",
-  "Psalm 19:14"
+  "Psalm 19:11"
  ],
  "Psalm 19:1-4": [
   "Psalm 19:1",
@@ -2735,48 +4196,58 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Psalm 19:3",
   "Psalm 19:4"
  ],
- "Psalm 19:1-6": [
-  "Psalm 19:1",
-  "Psalm 19:2",
-  "Psalm 19:3",
-  "Psalm 19:4",
-  "Psalm 19:5",
-  "Psalm 19:6"
+ "Psalm 22:1-31": [
+  "Psalm 22:1",
+  "Psalm 22:2",
+  "Psalm 22:3",
+  "Psalm 22:4",
+  "Psalm 22:5",
+  "Psalm 22:6",
+  "Psalm 22:7",
+  "Psalm 22:8",
+  "Psalm 22:9",
+  "Psalm 22:10",
+  "Psalm 22:11",
+  "Psalm 22:12",
+  "Psalm 22:13",
+  "Psalm 22:14",
+  "Psalm 22:15",
+  "Psalm 22:16",
+  "Psalm 22:17",
+  "Psalm 22:18",
+  "Psalm 22:19",
+  "Psalm 22:20",
+  "Psalm 22:21",
+  "Psalm 22:22",
+  "Psalm 22:23",
+  "Psalm 22:24",
+  "Psalm 22:25",
+  "Psalm 22:26",
+  "Psalm 22:27",
+  "Psalm 22:28",
+  "Psalm 22:29",
+  "Psalm 22:30",
+  "Psalm 22:31"
  ],
- "Psalm 40:6-8": [
-  "Psalm 40:6",
-  "Psalm 40:7",
-  "Psalm 40:8"
+ "Psalm 27:4": [
+  "Psalm 27:4"
+ ],
+ "Psalm 42:1-11": [
+  "Psalm 42:1",
+  "Psalm 42:2",
+  "Psalm 42:3",
+  "Psalm 42:4",
+  "Psalm 42:5",
+  "Psalm 42:6",
+  "Psalm 42:7",
+  "Psalm 42:8",
+  "Psalm 42:9",
+  "Psalm 42:10",
+  "Psalm 42:11"
  ],
  "Psalm 42:1-2": [
   "Psalm 42:1",
   "Psalm 42:2"
- ],
- "Psalm 44:23-26": [
-  "Psalm 44:23",
-  "Psalm 44:24",
-  "Psalm 44:25",
-  "Psalm 44:26"
- ],
- "Psalm 88": [
-  "Psalm 88:1",
-  "Psalm 88:2",
-  "Psalm 88:3",
-  "Psalm 88:4",
-  "Psalm 88:5",
-  "Psalm 88:6",
-  "Psalm 88:7",
-  "Psalm 88:8",
-  "Psalm 88:9",
-  "Psalm 88:10",
-  "Psalm 88:11",
-  "Psalm 88:12",
-  "Psalm 88:13",
-  "Psalm 88:14",
-  "Psalm 88:15",
-  "Psalm 88:16",
-  "Psalm 88:17",
-  "Psalm 88:18"
  ],
  "Psalm 88:1-18": [
   "Psalm 88:1",
@@ -2798,31 +4269,22 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Psalm 88:17",
   "Psalm 88:18"
  ],
- "Psalm 8:1-9": [
-  "Psalm 8:1",
-  "Psalm 8:2",
+ "Psalm 8:3-8": [
   "Psalm 8:3",
   "Psalm 8:4",
   "Psalm 8:5",
   "Psalm 8:6",
   "Psalm 8:7",
-  "Psalm 8:8",
-  "Psalm 8:9"
+  "Psalm 8:8"
  ],
- "Psalm 8:3-6": [
-  "Psalm 8:3",
-  "Psalm 8:4",
-  "Psalm 8:5",
-  "Psalm 8:6"
+ "Psalm 90:2": [
+  "Psalm 90:2"
+ ],
+ "Psalm 96:13": [
+  "Psalm 96:13"
  ],
  "Revelation 1:10": [
   "Revelation 1:10"
- ],
- "Revelation 21:1-4": [
-  "Revelation 21:1",
-  "Revelation 21:2",
-  "Revelation 21:3",
-  "Revelation 21:4"
  ],
  "Revelation 21:1-5": [
   "Revelation 21:1",
@@ -2831,17 +4293,99 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Revelation 21:4",
   "Revelation 21:5"
  ],
- "Revelation 22:18-19": [
-  "Revelation 22:18",
-  "Revelation 22:19"
+ "Revelation 21:3-4": [
+  "Revelation 21:3",
+  "Revelation 21:4"
+ ],
+ "Revelation 21:3-5": [
+  "Revelation 21:3",
+  "Revelation 21:4",
+  "Revelation 21:5"
+ ],
+ "Revelation 22:17": [
+  "Revelation 22:17"
+ ],
+ "Revelation 2:4-5": [
+  "Revelation 2:4",
+  "Revelation 2:5"
+ ],
+ "Revelation 4:11": [
+  "Revelation 4:11"
+ ],
+ "Revelation 5:13-14": [
+  "Revelation 5:13",
+  "Revelation 5:14"
+ ],
+ "Revelation 7:9-10": [
+  "Revelation 7:9",
+  "Revelation 7:10"
+ ],
+ "Romans 10:1-4": [
+  "Romans 10:1",
+  "Romans 10:2",
+  "Romans 10:3",
+  "Romans 10:4"
+ ],
+ "Romans 10:14-17": [
+  "Romans 10:14",
+  "Romans 10:15",
+  "Romans 10:16",
+  "Romans 10:17"
  ],
  "Romans 11:1-2": [
   "Romans 11:1",
   "Romans 11:2"
  ],
+ "Romans 11:17-24": [
+  "Romans 11:17",
+  "Romans 11:18",
+  "Romans 11:19",
+  "Romans 11:20",
+  "Romans 11:21",
+  "Romans 11:22",
+  "Romans 11:23",
+  "Romans 11:24"
+ ],
+ "Romans 11:17-29": [
+  "Romans 11:17",
+  "Romans 11:18",
+  "Romans 11:19",
+  "Romans 11:20",
+  "Romans 11:21",
+  "Romans 11:22",
+  "Romans 11:23",
+  "Romans 11:24",
+  "Romans 11:25",
+  "Romans 11:26",
+  "Romans 11:27",
+  "Romans 11:28",
+  "Romans 11:29"
+ ],
+ "Romans 11:18-21": [
+  "Romans 11:18",
+  "Romans 11:19",
+  "Romans 11:20",
+  "Romans 11:21"
+ ],
  "Romans 11:28-29": [
   "Romans 11:28",
   "Romans 11:29"
+ ],
+ "Romans 11:33-36": [
+  "Romans 11:33",
+  "Romans 11:34",
+  "Romans 11:35",
+  "Romans 11:36"
+ ],
+ "Romans 12:14-21": [
+  "Romans 12:14",
+  "Romans 12:15",
+  "Romans 12:16",
+  "Romans 12:17",
+  "Romans 12:18",
+  "Romans 12:19",
+  "Romans 12:20",
+  "Romans 12:21"
  ],
  "Romans 12:15": [
   "Romans 12:15"
@@ -2879,9 +4423,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 14:11",
   "Romans 14:12"
  ],
- "Romans 16:1-2": [
-  "Romans 16:1",
-  "Romans 16:2"
+ "Romans 14:5-6": [
+  "Romans 14:5",
+  "Romans 14:6"
  ],
  "Romans 16:1-7": [
   "Romans 16:1",
@@ -2892,18 +4436,70 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 16:6",
   "Romans 16:7"
  ],
- "Romans 1:16-17": [
-  "Romans 1:16",
-  "Romans 1:17"
+ "Romans 16:3-5": [
+  "Romans 16:3",
+  "Romans 16:4",
+  "Romans 16:5"
+ ],
+ "Romans 16:7": [
+  "Romans 16:7"
  ],
  "Romans 1:18-20": [
   "Romans 1:18",
   "Romans 1:19",
   "Romans 1:20"
  ],
+ "Romans 1:18-21": [
+  "Romans 1:18",
+  "Romans 1:19",
+  "Romans 1:20",
+  "Romans 1:21"
+ ],
+ "Romans 1:18-23": [
+  "Romans 1:18",
+  "Romans 1:19",
+  "Romans 1:20",
+  "Romans 1:21",
+  "Romans 1:22",
+  "Romans 1:23"
+ ],
+ "Romans 1:18-25": [
+  "Romans 1:18",
+  "Romans 1:19",
+  "Romans 1:20",
+  "Romans 1:21",
+  "Romans 1:22",
+  "Romans 1:23",
+  "Romans 1:24",
+  "Romans 1:25"
+ ],
+ "Romans 1:18-32": [
+  "Romans 1:18",
+  "Romans 1:19",
+  "Romans 1:20",
+  "Romans 1:21",
+  "Romans 1:22",
+  "Romans 1:23",
+  "Romans 1:24",
+  "Romans 1:25",
+  "Romans 1:26",
+  "Romans 1:27",
+  "Romans 1:28",
+  "Romans 1:29",
+  "Romans 1:30",
+  "Romans 1:31",
+  "Romans 1:32"
+ ],
  "Romans 1:19-20": [
   "Romans 1:19",
   "Romans 1:20"
+ ],
+ "Romans 1:20": [
+  "Romans 1:20"
+ ],
+ "Romans 1:22-23": [
+  "Romans 1:22",
+  "Romans 1:23"
  ],
  "Romans 1:26-27": [
   "Romans 1:26",
@@ -2916,24 +4512,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 1:3",
   "Romans 1:4"
  ],
- "Romans 2:1-16": [
-  "Romans 2:1",
-  "Romans 2:2",
-  "Romans 2:3",
-  "Romans 2:4",
-  "Romans 2:5",
-  "Romans 2:6",
-  "Romans 2:7",
-  "Romans 2:8",
-  "Romans 2:9",
-  "Romans 2:10",
-  "Romans 2:11",
-  "Romans 2:12",
-  "Romans 2:13",
-  "Romans 2:14",
-  "Romans 2:15",
-  "Romans 2:16"
- ],
  "Romans 2:14-15": [
   "Romans 2:14",
   "Romans 2:15"
@@ -2943,7 +4521,21 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 2:15",
   "Romans 2:16"
  ],
- "Romans 2:6-11": [
+ "Romans 2:17-24": [
+  "Romans 2:17",
+  "Romans 2:18",
+  "Romans 2:19",
+  "Romans 2:20",
+  "Romans 2:21",
+  "Romans 2:22",
+  "Romans 2:23",
+  "Romans 2:24"
+ ],
+ "Romans 2:24": [
+  "Romans 2:24"
+ ],
+ "Romans 2:5-11": [
+  "Romans 2:5",
   "Romans 2:6",
   "Romans 2:7",
   "Romans 2:8",
@@ -2951,12 +4543,46 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 2:10",
   "Romans 2:11"
  ],
- "Romans 5:1-5": [
-  "Romans 5:1",
-  "Romans 5:2",
-  "Romans 5:3",
-  "Romans 5:4",
-  "Romans 5:5"
+ "Romans 3:21-26": [
+  "Romans 3:21",
+  "Romans 3:22",
+  "Romans 3:23",
+  "Romans 3:24",
+  "Romans 3:25",
+  "Romans 3:26"
+ ],
+ "Romans 3:23": [
+  "Romans 3:23"
+ ],
+ "Romans 3:23-26": [
+  "Romans 3:23",
+  "Romans 3:24",
+  "Romans 3:25",
+  "Romans 3:26"
+ ],
+ "Romans 3:25-26": [
+  "Romans 3:25",
+  "Romans 3:26"
+ ],
+ "Romans 3:9-26": [
+  "Romans 3:9",
+  "Romans 3:10",
+  "Romans 3:11",
+  "Romans 3:12",
+  "Romans 3:13",
+  "Romans 3:14",
+  "Romans 3:15",
+  "Romans 3:16",
+  "Romans 3:17",
+  "Romans 3:18",
+  "Romans 3:19",
+  "Romans 3:20",
+  "Romans 3:21",
+  "Romans 3:22",
+  "Romans 3:23",
+  "Romans 3:24",
+  "Romans 3:25",
+  "Romans 3:26"
  ],
  "Romans 5:12-21": [
   "Romans 5:12",
@@ -2970,6 +4596,11 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 5:20",
   "Romans 5:21"
  ],
+ "Romans 5:3-5": [
+  "Romans 5:3",
+  "Romans 5:4",
+  "Romans 5:5"
+ ],
  "Romans 5:6-8": [
   "Romans 5:6",
   "Romans 5:7",
@@ -2977,19 +4608,6 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  ],
  "Romans 6:23": [
   "Romans 6:23"
- ],
- "Romans 7:15-25": [
-  "Romans 7:15",
-  "Romans 7:16",
-  "Romans 7:17",
-  "Romans 7:18",
-  "Romans 7:19",
-  "Romans 7:20",
-  "Romans 7:21",
-  "Romans 7:22",
-  "Romans 7:23",
-  "Romans 7:24",
-  "Romans 7:25"
  ],
  "Romans 8:18-25": [
   "Romans 8:18",
@@ -3001,13 +4619,34 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Romans 8:24",
   "Romans 8:25"
  ],
+ "Romans 8:22-23": [
+  "Romans 8:22",
+  "Romans 8:23"
+ ],
+ "Romans 8:28-30": [
+  "Romans 8:28",
+  "Romans 8:29",
+  "Romans 8:30"
+ ],
+ "Romans 8:32": [
+  "Romans 8:32"
+ ],
+ "Romans 9:1-3": [
+  "Romans 9:1",
+  "Romans 9:2",
+  "Romans 9:3"
+ ],
+ "Ruth 1:16-17": [
+  "Ruth 1:16",
+  "Ruth 1:17"
+ ],
  "Titus 1:2": [
   "Titus 1:2"
  ],
- "Titus 3:4-7": [
-  "Titus 3:4",
-  "Titus 3:5",
-  "Titus 3:6",
-  "Titus 3:7"
+ "Titus 2:11-14": [
+  "Titus 2:11",
+  "Titus 2:12",
+  "Titus 2:13",
+  "Titus 2:14"
  ]
 }

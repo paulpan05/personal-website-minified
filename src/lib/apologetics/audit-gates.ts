@@ -14,35 +14,21 @@ import {
  */
 
 /**
- * Argument maps must not present a rejected inference as a plain
- * conclusion. A connection whose relation/alternative text says
- * the move needs an added claim or does not follow must carry
- * stance 'challenged' so it renders labelled as challenged.
+ * No claim-status/stance labels anywhere (owner re-spec Dec 30,
+ * 2026; re-audit M1). Connections carry attribution in prose;
+ * a stance field or "challenged move" label must never return.
  */
-const CHALLENGED_MARKERS = [
-  /needs an added claim/i,
-  /adds ontological/i,
-  /added philosophical step/i,
-  /needs separate argument/i,
-  /does not erase the core/i,
-  /do not settle truth by themselves/i,
-  /without further argument/i,
-]
-
 export function connectionStanceErrors(
   units: readonly ApologeticsUnit[],
 ): string[] {
   const errors: string[] = []
   for (const unit of units) {
     for (const c of unit.connections ?? []) {
-      const text = `${c.relation} ${c.alternative}`
-      if (
-        CHALLENGED_MARKERS.some((m) => m.test(text)) &&
-        c.stance !== 'challenged'
-      ) {
-        errors.push(
-          `${unit.id}: challenged inference not labelled challenged (${c.from} -> ${c.to})`,
-        )
+      if ('stance' in c) {
+        errors.push(`${unit.id}: stance label present (${c.from} -> ${c.to})`)
+      }
+      if (/challenged move/i.test(`${c.relation} ${c.alternative}`)) {
+        errors.push(`${unit.id}: challenged-move label in prose`)
       }
     }
   }

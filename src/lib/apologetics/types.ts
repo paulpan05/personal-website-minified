@@ -6,10 +6,6 @@ import type {
   QuizQuestion,
   SourceLink,
 } from '@/lib/study/types'
-import type { ClaimStatus } from '@/lib/apologetics/claim-status'
-
-export type { ClaimStatus }
-
 /**
  * Apologetics content model (Phase 0, Dec 24 2026).
  *
@@ -69,13 +65,6 @@ export interface ArgumentBullet extends CitationFields {
   text: string
   /** Coverage-checklist claim ids (C01…) this bullet teaches. */
   claimIds: string[]
-  /**
-   * Required claim status (settled/majority/contested/framing —
-   * see claim-status.ts). No bullet is unlabeled: absence used to
-   * be ambiguous between settled and unflagged. Contested claims
-   * must show the disagreement in the text.
-   */
-  status: ClaimStatus
 }
 
 export interface ArgumentSection {
@@ -118,21 +107,13 @@ export interface ApologeticsReadingSource extends SourceLink {
   note: string
 }
 
-/** A claim connection with its alternative explanation, graded. */
+/** A claim connection with its alternative explanation. */
 export interface ClaimConnection extends CitationFields {
   from: string
   to: string
-  /**
-   * 'challenged' = the lesson argues this move does not follow
-   * as stated (needs an added claim / exceeds its evidence).
-   * Rendered labelled as a challenged move, never as a plain
-   * conclusion arrow. Absent = supported/contested inference.
-   */
-  stance?: 'challenged'
   relation: string
   /** Alternative explanation (shared source, coincidence, etc.). */
   alternative: string
-  status: ClaimStatus
   claimIds: string[]
 }
 

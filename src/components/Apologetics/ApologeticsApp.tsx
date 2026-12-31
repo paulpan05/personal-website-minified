@@ -28,7 +28,6 @@ import { ApologeticsLecturePlayer } from '@/components/Apologetics/LecturePlayer
 import type {
   ApologeticsCard,
   ApologeticsUnit,
-  ClaimStatus,
 } from '@/lib/apologetics/types'
 import {
   apologeticsCardPool,
@@ -49,11 +48,6 @@ import {
   gradeCardSm2,
   introducedTodayKey,
 } from '@/lib/study/polish-logic'
-import {
-  CLAIM_STATUS_LEGEND,
-  CLAIM_STATUS_PLAIN,
-  claimStatusCounts,
-} from '@/lib/apologetics/claim-status'
 
 /**
  * Apologetics client surfaces: home, argument-shaped unit reading,
@@ -197,6 +191,14 @@ function unitStatus(
 
 /* ------------------------------- Home ------------------------------- */
 
+function AiDisclosure() {
+  return (
+    <p className="apologetics-meta">
+      AI-drafted under stated criteria, not yet owner-reviewed.
+    </p>
+  )
+}
+
 export function ApologeticsHome({ homeHref }: { homeHref: string }) {
   const { ctx, error } = useApologeticsState()
   const [now] = useState(() => Date.now())
@@ -219,15 +221,39 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
   return (
     <main className="apologetics-page">
       <header className="apologetics-header">
-        <p className="apologetics-eyebrow">For Christians studying apologetics</p>
+        <p className="apologetics-eyebrow">
+          For Christians learning to defend the faith
+        </p>
         <h1>Apologetics</h1>
         <p>
-          Learn to explain your faith clearly and kindly when someone
-          asks hard questions. Every topic starts short and plain: the
-          question, what a friend might say, and an answer you can
-          repeat. Evidence, sources, and honest limits wait underneath
-          when you want more. Read freely. Sign in only to save your
-          place.
+          We believe the Christian faith is true, and that it can be
+          explained clearly and kindly when someone asks hard
+          questions. This site equips you to do that. Each topic makes
+          the positive case first — what we confess and why we hold
+          it — then answers the strongest objections honestly, with
+          evidence and sources underneath when you want more. But
+          reasons are not the point by themselves. They point to
+          Christ himself, and to the response he calls for: repent,
+          believe, and follow him. A well-answered objection that
+          never reaches Jesus has not finished its work.
+        </p>
+        <p>
+          Technique without dependence will not carry this. Pray
+          before you answer, and while you listen. God opens hearts;
+          arguments only clear the ground. So hold confidence and
+          gentleness together: be ready to give a reason, with
+          respect for the person in front of you, and be honest about
+          what the evidence does not settle. Read freely. Sign in
+          only to save your place.
+        </p>
+        <p className="apologetics-meta">
+          Disclosure: AI-drafted under stated criteria, not yet
+          owner-reviewed. The stated criteria were to aim for vetted
+          sources, state objections at full strength, and make no
+          claim stronger than its evidence. The site owner can
+          overrule any of it. Where we land is said in plain words,
+          so check the Scripture references and sources given and
+          weigh it yourself.
         </p>
         <SyncNotice error={error} />
       </header>
@@ -339,42 +365,11 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
         <Link href={homeHref}>Apologetics home</Link> · {APOLOGETICS_UNITS.length}{' '}
         topics · {totalCards} flashcards · {totalQuiz} quiz questions ·{' '}
         {totalPrompts} practice prompts · {done}/{APOLOGETICS_UNITS.length}{' '}
-        topics completed. Every claim underneath cites a vetted source
-        and carries a plain label — broadly agreed, majority view,
-        disputed, or framing — so nothing borrows certainty it has not
-        earned.
+        topics completed. Teaching sections include Scripture
+        references and sources for further checking. AI-drafted,
+        awaiting owner review.
       </p>
     </main>
-  )
-}
-
-/* --------------------------- Claim status --------------------------- */
-
-/** Text badge on every bullet; color reinforces, never carries. */
-function StatusBadge({ status }: { status: ClaimStatus }) {
-  return (
-    <span className={`apologetics-badge apologetics-badge-${status}`}>
-      {CLAIM_STATUS_PLAIN[status]}
-    </span>
-  )
-}
-
-function ClaimStatusLegend({ unit }: { unit: ApologeticsUnit }) {
-  const counts = claimStatusCounts(unit)
-  return (
-    <div className="apologetics-legend">
-      <p className="apologetics-meta">
-        How sure are we? Every point below carries one of these labels:
-      </p>
-      <ul>
-        {CLAIM_STATUS_LEGEND.map(({ status, definition }) => (
-          <li key={status}>
-            <StatusBadge status={status} /> {definition} ({counts[status]}{' '}
-            here)
-          </li>
-        ))}
-      </ul>
-    </div>
   )
 }
 
@@ -382,12 +377,12 @@ function ClaimStatusLegend({ unit }: { unit: ApologeticsUnit }) {
 
 /**
  * Visual diagram of a unit's claim connections, derived from
- * `unit.connections` (from → relation → to, alternative + status).
+ * `unit.connections` (from → relation → to, with alternative).
  * Pure CSS flow (column on phones, wrapping row on wider screens),
  * no new dependencies. The same edges are repeated as a table —
  * the accessible text alternative — under a disclosure, so screen
  * readers and anyone who prefers text get every edge, relation,
- * alternative, and status without the diagram.
+ * and alternative without the diagram.
  */
 function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
   const edges = argumentMapEdges(unit)
@@ -409,18 +404,13 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
               <span className="apologetics-map-node">{edge.from}</span>
               <span className="apologetics-map-arrow">
                 <span aria-hidden="true">↓</span>{' '}
-                {edge.stance === 'challenged' && (
-                  <strong>
-                    Challenged move — this does not follow as stated:{' '}
-                  </strong>
-                )}
-                {edge.relation} <span aria-hidden="true">↓</span>
+                {edge.relation}
+                <span aria-hidden="true">↓</span>
               </span>
               <span className="apologetics-map-node">{edge.to}</span>
             </div>
             <p className="apologetics-map-alternative">
               <em>Alternative:</em> {edge.alternative}
-              <StatusBadge status={edge.status} />
             </p>
           </li>
         ))}
@@ -431,7 +421,7 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
           <table className="apologetics-map-table">
             <caption>
               Argument map for {unit.title}: every connection, its
-              relation, alternative explanation, and claim status.
+              relation, and alternative explanation.
             </caption>
             <thead>
               <tr>
@@ -439,7 +429,6 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
                 <th scope="col">Relation</th>
                 <th scope="col">To</th>
                 <th scope="col">Alternative</th>
-                <th scope="col">Status</th>
               </tr>
             </thead>
             <tbody>
@@ -447,13 +436,10 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
                 <tr key={i}>
                   <td>{edge.from}</td>
                   <td>
-                    {edge.stance === 'challenged'
-                      ? `Challenged move — does not follow as stated. ${edge.relation}`
-                      : edge.relation}
+{edge.relation}
                   </td>
                   <td>{edge.to}</td>
                   <td>{edge.alternative}</td>
-                  <td>{CLAIM_STATUS_PLAIN[edge.status]}</td>
                 </tr>
               ))}
             </tbody>
@@ -552,6 +538,11 @@ export function ApologeticsUnitPage({
         <h1>{unit.title}</h1>
         <p className="apologetics-question-line">{unit.question}</p>
         <p>{unit.summary}</p>
+        <p className="apologetics-meta">
+          AI-drafted under stated criteria, not yet owner-reviewed.
+          Confidence here is stated in plain words, with gentleness
+          and respect, and honest limits where the evidence runs out.
+        </p>
         <SyncNotice error={error} />
         <p className="apologetics-actions">
           {ctx && (
@@ -583,12 +574,12 @@ export function ApologeticsUnitPage({
       <section aria-label="Go deeper" className="apologetics-deeper">
         <h2 className="apologetics-section-title">Go deeper</h2>
         <p>
-          Below is the longer version: the strongest objections, what
-          the Bible says, the evidence with sources, where traditions
+          Below is the longer version: what the Bible says, the
+          evidence with sources, the strongest objections answered,
+          where traditions
           differ, honest limits, and how to say it kindly. Read as
           much as you need. The short version above stands on its own.
         </p>
-        <ClaimStatusLegend unit={unit} />
         <p className="apologetics-meta" role="status">
           {status} · flashcards, questions, and practice are at the end
           of this page
@@ -606,14 +597,9 @@ export function ApologeticsUnitPage({
           <ul className="apologetics-bullets">
             {section.bullets.map((bullet, i) => (
               <li key={`${section.id}-${i}`}>
-                {bullet.heading ? (
+                {bullet.heading && (
                   <p className="apologetics-bullet-heading">
                     {bullet.heading}
-                    <StatusBadge status={bullet.status} />
-                  </p>
-                ) : (
-                  <p>
-                    <StatusBadge status={bullet.status} />
                   </p>
                 )}
                 <p>
@@ -631,23 +617,18 @@ export function ApologeticsUnitPage({
           <h2>Connections — and their alternatives</h2>
           <p>
             How the claims connect, with the alternative explanation for
-            each connection stated beside it. No multiplied percentages,
-            no borrowed certainty.
+            each connection stated beside it, so you can check each step
+            against Scripture and the sources below.
           </p>
           <ArgumentMap unit={unit} />
           <ul className="apologetics-bullets">
             {unit.connections.map((c, i) => (
               <li key={i}>
                 <p>
-                  <StatusBadge status={c.status} />
-                </p>
-                <p>
                   <strong>{c.from}</strong>{' '}
-                  {c.stance === 'challenged'
-                    ? '— challenged move, does not follow as stated →'
-                    : '→'}{' '}
-                  <strong>{c.to}</strong>: {c.relation}{' '}
-                  <em>Alternative:</em> {c.alternative}
+{'→'}{' '}
+                  <strong>{c.to}</strong>:{' '}
+                  {c.relation} <em>Alternative:</em> {c.alternative}
                   <ApologeticsCitationLine item={c} />
                 </p>
               </li>
@@ -661,7 +642,8 @@ export function ApologeticsUnitPage({
         <p>
           Read further if you want the sources themselves. Then rehearse:
           flashcards and questions help it stick, and practice is where
-          you try saying it to a person.
+          you try saying it to a person — gently, honestly about limits,
+          and in dependence on God rather than on technique.
         </p>
         <ul className="apologetics-sources">
           {unit.sources.map((source) => (
@@ -899,6 +881,7 @@ export function ApologeticsCards({
         the plain takeaway; the rest go deeper. Say your answer out
         loud before you reveal it.
       </p>
+      <AiDisclosure />
       <p className="apologetics-meta">
         Progress note: {gradedInUnit}/{unit.cards.length} cards seen ·
         cards you find hard come back sooner ·{' '}
@@ -969,6 +952,7 @@ export function ApologeticsObjectionFinder({
           first answer in three sentences, then links to the topic
           behind it, short version first.
         </p>
+        <AiDisclosure />
         <p className="apologetics-meta" role="status">
           {results.length} of {index.length} objections ·{' '}
           {APOLOGETICS_UNITS.length} units · {settings.length} settings
@@ -1092,6 +1076,7 @@ export function ApologeticsReview({ homeHref }: { homeHref: string }) {
         conversation. Cards you find hard return sooner; easy ones
         wait longer.
       </p>
+      <AiDisclosure />
       <SyncNotice error={error} />
       {!ctx || !review ? (
         <p className="apologetics-meta" role="status">
@@ -1248,10 +1233,11 @@ export function ApologeticsQuiz({
       <p className="apologetics-eyebrow">Check yourself</p>
       <h1 className="apologetics-page-title">{unit.title}</h1>
       <p>
-        A few questions to check the main points stuck. The first one
-        is about what not to claim — often the most useful thing to
-        know.
+        A few questions to check the main points stuck, including
+        what we can say with confidence and what we should not
+        claim.
       </p>
+      <AiDisclosure />
       <SyncNotice error={error} />
       {finished ? (
         <article className="apologetics-card">
@@ -1262,7 +1248,7 @@ export function ApologeticsQuiz({
           <p>
             {score === unit.quiz.length
               ? 'Clean sweep — now practise saying it to a person, gently.'
-              : 'Re-read the short version, check the misses below it, then try again.'}
+              : 'Re-read the short version above, then try the questions again.'}
           </p>
           <p className="apologetics-actions">
             <button
@@ -1384,8 +1370,13 @@ export function ApologeticsPractice({
       <h1 className="apologetics-page-title">{unit.title}</h1>
       <p>
         Your friend says something real. Try a reply here first, where
-        getting it wrong costs nothing.
+        getting it wrong costs nothing. Pray for them as you practise:
+        technique without dependence on God will not open a heart.
+        Aim for confidence with gentleness and respect, honesty about
+        limits, and an answer that points to Christ himself — not
+        merely a point won.
       </p>
+      <AiDisclosure />
       <SyncNotice error={error} />
       {!ctx ? (
         <p className="apologetics-meta" role="status">
@@ -1469,6 +1460,7 @@ export function ApologeticsPromptPage({
           )}
         </span>
       </nav>
+      <AiDisclosure />
       <SyncNotice error={error} />
       {!ctx ? (
         <p className="apologetics-meta" role="status">

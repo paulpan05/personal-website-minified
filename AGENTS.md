@@ -279,11 +279,16 @@ Workers via OpenNext. Canonical origin:
   (`src/lib/apologetics/entry/`, gate in `readability.ts` +
   `glossary.ts`: word/sentence budgets, no undefined jargon, no
   process narration, no verdict stamps) over the cited study
-  layer; conclusions land as plain prose + plain claim labels
-  (broadly agreed/majority view/disputed/framing), AI
+  layer; conclusions land as plain prose, AI
   weight-stamped verdicts retired and removed from data
-  Dec 28, 2026 (gate `verdictDataErrors`); home is start-here +
-  conversation path. Generate-all-new Dec 28, 2026: all 70 units
+  Dec 28, 2026 (gate `verdictDataErrors`). Owner re-spec
+  Dec 30, 2026: claim-status label system removed entirely
+  (no status field/badges/legend; readability gates ban label
+  words in reader text), voice is an owned Christian confession
+  equipping Christians to defend the faith — positive case
+  first, objections answered at full strength, AI-drafted-under-
+  stated-criteria disclosure on home, owner can overrule; home
+  is start-here + conversation path. Generate-all-new Dec 28, 2026: all 70 units
   regenerated blind from scratch (steering-audited), six-section
   study layer incl. traditions, study readability gate. Argument-shaped units are typed data in
   `src/lib/apologetics/` with per-item citations (Scripture BSB by
