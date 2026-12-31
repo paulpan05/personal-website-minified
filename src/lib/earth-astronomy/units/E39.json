@@ -1,0 +1,755 @@
+{
+ "id": "E39",
+ "slug": "weathering-kinetics",
+ "title": "Weathering: chemical/physical breakdown kinetics",
+ "half": "earth",
+ "sectionId": "earth-e",
+ "sectionTitle": "E. Surface processes and geomorphology",
+ "prereqs": [
+  "E09"
+ ],
+ "accelerated": true,
+ "hours": 3,
+ "question": "How fast do rocks break down at Earth's surface, and what controls whether chemistry or fracture does the work?",
+ "summary": "Weathering converts bedrock to regolith through dissolution, hydrolysis, oxidation, and physical fracture. Rates depend on mineral stability, water, acidity, temperature, surface area, and time, and they feed soils, rivers, and long-term carbon cycling. Laboratory rate laws and field profiles agree on controls but differ in absolute rate because surfaces and water contact differ.",
+ "entry": {
+  "invitation": "Granite that seems permanent crumbles to sand and clay, while quartz grains survive rivers and beaches for millions of years.",
+  "whyItMatters": "Weathering sets soil fertility, slope strength, sediment supply, and the silicate-weathering sink for atmospheric carbon dioxide. Quantifying its kinetics connects mineral chemistry to landscape and climate timescales.",
+  "shortAnswer": "Chemical weathering attacks minerals that formed at high temperature and pressure and are unstable in cool, wet, oxidizing surface conditions. Olivine and calcium plagioclase alter rapidly, feldspars hydrolyse to clays releasing cations and dissolved silica, iron oxidizes to rusty oxides, and quartz dissolves extremely slowly, which is why quartz dominates sands. Rates rise with temperature following an Arrhenius dependence, with acidity from carbon dioxide and organic acids, and with reactive surface area, so fractured, fine-grained, warm, wet rock weathers fastest. Physical weathering by frost wedging, thermal stress, salt growth, root growth, and unloading fractures rock without changing mineral identity, multiplying surface area for chemical attack. Field weathering profiles, often metres to tens of metres thick in the humid tropics, record the balance between advance of the weathering front and erosion stripping material from the top. Laboratory dissolution rates measured on fresh powders commonly exceed field rates by orders of magnitude because natural grains are coated, water contact is intermittent, and solutions approach saturation. Carbonate dissolution is fast and reversible, while silicate weathering consumes carbon dioxide on geologic timescales and helps stabilize climate.",
+  "canSay": [
+   "Rank common minerals by surface stability and explain the ranking.",
+   "Write hydrolysis and carbonate dissolution in words with products.",
+   "Explain why laboratory rates exceed field rates."
+  ],
+  "shouldNotClaim": [
+   "Treat physical and chemical weathering as independent in real profiles.",
+   "Apply a powder dissolution rate directly to a hillslope.",
+   "Claim carbonate weathering is a permanent carbon sink like silicate weathering."
+  ],
+  "whereThisLands": "Weathering is surface chemistry paced by water, temperature, and fracture-created area; its products become soil, sediment, and dissolved river load."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Minerals formed far from surface conditions, such as olivine and calcic plagioclase, weather fastest; quartz is among the slowest."
+  },
+  {
+   "id": "C02",
+   "claim": "Feldspar hydrolysis produces clay minerals, dissolved cations, and silica while consuming acidity."
+  },
+  {
+   "id": "C03",
+   "claim": "Carbonate dissolution by carbonic acid is rapid and reversible when water degasses or evaporates."
+  },
+  {
+   "id": "C04",
+   "claim": "Iron oxidation converts ferrous iron in silicates to ferric oxides and hydroxides, reddening profiles."
+  },
+  {
+   "id": "C05",
+   "claim": "Reaction rates increase with temperature in an Arrhenius fashion and with acidity and reactive surface area."
+  },
+  {
+   "id": "C06",
+   "claim": "Physical fracture multiplies surface area and admits water, accelerating chemical weathering without itself changing mineral identity."
+  },
+  {
+   "id": "C07",
+   "claim": "Profile thickness reflects weathering-front advance minus erosion, not weathering rate alone."
+  },
+  {
+   "id": "C08",
+   "claim": "Laboratory powder rates often exceed field rates by orders of magnitude due to coatings, saturation, and intermittent wetting."
+  },
+  {
+   "id": "C09",
+   "claim": "Silicate weathering consumes atmospheric carbon dioxide over geologic time; carbonate weathering is approximately neutral over a full cycle."
+  },
+  {
+   "id": "C10",
+   "claim": "Climate, relief, parent material, organisms, and time jointly set weathering regime, so no single factor predicts rate everywhere."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanisms: dissolution, hydrolysis, oxidation, fracture",
+   "bullets": [
+    {
+     "text": "Goldich stability mirrors Bowen reaction series in reverse: olivine and calcium-rich plagioclase, crystallized hottest, alter first at the surface, while quartz and muscovite persist. The ranking is thermodynamic disequilibrium expressed kinetically, modified by grain size, defects, and water access.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "weathering and soils"
+      }
+     ]
+    },
+    {
+     "text": "Hydrolysis breaks feldspar frameworks with water and hydrogen ions. Potassium feldspar plus carbonic acid yields kaolinite clay, potassium and bicarbonate ions, and dissolved silica, so a hard framework mineral becomes soft clay plus solutes that rivers carry to the ocean.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chemical weathering"
+      }
+     ]
+    },
+    {
+     "text": "Carbonate rocks dissolve where water charged with carbon dioxide forms weak carbonic acid, producing calcium and bicarbonate ions. When that water degasses in caves or springs, calcite reprecipitates, making limestone weathering fast, reversible, and capable of carving karst voids.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "weathering, karst, and soils"
+      }
+     ]
+    },
+    {
+     "text": "Oxidation converts ferrous iron in olivine, pyroxene, and biotite to ferric iron oxides and hydroxides such as hematite and goethite. Volume and structural disruption help disaggregate rock, and red or yellow colours record oxidizing, often seasonally wet, profile conditions.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chemical weathering and oxidation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: profiles and mineral survival",
+   "bullets": [
+    {
+     "text": "Physical weathering fractures rock by frost wedging in water-filled cracks, thermal expansion contrasts, salt crystal growth, root prying, and unloading joints as overburden erodes. Mineral identity is unchanged, but block size falls and reactive surface area rises sharply.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "physical weathering"
+      }
+     ]
+    },
+    {
+     "text": "Biological activity couples both modes. Roots wedge cracks, microbes and fungi excrete organic acids and chelating compounds, and burrowing mixes regolith, so vegetation can accelerate breakdown even while plant cover reduces direct rain impact and surface erosion.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "weathering, climate, and landscapes"
+      }
+     ]
+    },
+    {
+     "text": "A weathering profile grades from fresh bedrock through fractured saprolite that retains rock fabric to soil-like material at the top. Humid tropical profiles reach tens of metres where front advance outpaces erosion; steep or arid slopes keep thin, rocky regolith.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "weathering profiles and soils"
+      }
+     ]
+    },
+    {
+     "text": "Mineral survival in sediment is field evidence. Quartz-rich sand, feldspar-rich arkose near rapidly eroding granite, and clay-rich mud each record how far hydrolysis proceeded before transport removed grains, linking source climate and relief to downstream deposits.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "weathering and soils"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reasoning: rate laws and scaling",
+   "bullets": [
+    {
+     "text": "Corestones of fresh granite surrounded by grus show weathering advancing along joints, spheroidally peeling shells. The geometry proves water access and fracture spacing control reaction fronts at outcrop scale, not simply regional temperature or rainfall averages.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "physical weathering"
+      }
+     ]
+    },
+    {
+     "text": "Rate laws commonly write dissolution rate as a rate constant times reactive surface area times a function of acidity and saturation state. Far from equilibrium, rates are fastest; as pore water approaches saturation with products, net dissolution slows toward zero.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "weathering rates and carbon cycle"
+      }
+     ]
+    },
+    {
+     "text": "Temperature dependence follows an Arrhenius form, rate proportional to exp of minus activation energy over R T. With activation energy near 60 kilojoules per mole, warming from 5 to 25 degrees Celsius multiplies a typical silicate rate about 5.7-fold, other factors equal.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "weathering rates and carbon cycle"
+      }
+     ]
+    },
+    {
+     "text": "Surface area scaling is brutal: crushing a one-metre cube into one-millimetre grains increases area about a thousandfold. Laboratory powders therefore react far faster per gram than boulders, and any rate must state whether area is geometric or measured by gas adsorption.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "weathering rates and carbon cycle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: lab-field gap and carbon accounting",
+   "bullets": [
+    {
+     "text": "Field rates inferred from solute fluxes or profile ages are often one hundred to ten thousand times slower than fresh-powder laboratory rates. Coatings, secondary clays, intermittent wetting, near-saturated pore waters, and only a fraction of grains reacting explain much of the gap.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "water chemistry and solute fluxes"
+      }
+     ]
+    },
+    {
+     "text": "Silicate weathering consumes carbon dioxide when calcium and magnesium silicates hydrolyse and the resulting bicarbonate is buried as marine carbonate. Over millions of years this feedback can stabilize climate, because warmer, wetter conditions generally accelerate the sink.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "silicate weathering and long-term carbon cycle"
+      }
+     ]
+    },
+    {
+     "text": "Carbonate weathering also consumes carbon dioxide during dissolution, but reprecipitation of carbonate returns it, so the full cycle is approximately neutral. Counting limestone dissolution as permanent sequestration double-counts carbon that was already in rock.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "silicate weathering and long-term carbon cycle"
+      }
+     ]
+    },
+    {
+     "text": "Predictions fail when one factor is extrapolated alone. High rainfall on quartzite yields little solute, steep Himalayan slopes export physically eroded fresh mineral that weathers downstream, and old stable cratons may be transport-limited rather than reaction-limited.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "weathering, climate, and landscapes"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Weathering profile and front",
+   "kind": "profile",
+   "spec": "Cross-section, depth 0-30 m vertical, horizontal 0-100 m, schematic layer boundaries: soil 0-1 m, saprolite with corestones along joints 1-12 m, fractured bedrock 12-20 m, fresh bedrock below 20 m. Arrows: infiltration down, solute export lateral, erosion stripping top, weathering front advancing down. Annotate thickness change = front advance minus erosion (rates in m/yr left as variables). Label schematic.",
+   "alt": "Schematic profile: thickness is a race between downward front advance and surface erosion."
+  },
+  {
+   "id": "d2",
+   "title": "Arrhenius rate scaling",
+   "kind": "plot",
+   "spec": "X temperature 0-40 C, y relative rate log scale, exp[-Ea/R*(1/T-1/298.15)], normalized at 25 C. Curves Ea=40, 60, 80 kJ/mol. Checkpoints at 5 C: 0.31, 0.18, 0.10; at 25 C: 1.00 each; at 35 C: 1.69, 2.19, 2.85. Mark 5 C and 25 C on the 60 kJ/mol curve (0.18 and 1, ratio about 5.7).",
+   "alt": "Warming multiplies silicate rates severalfold, with sensitivity set by activation energy."
+  }
+ ],
+ "practice": {
+  "title": "Temperature effect on a rate law",
+  "prompt": "A silicate dissolution reaction has activation energy 60 kJ/mol. By what factor does its rate constant increase from 5 C to 25 C, other factors equal? Use R = 8.314 J/mol/K.",
+  "checker": {
+   "type": "numeric",
+   "expected": 5.7,
+   "tolerance": 0.6,
+   "unit": "dimensionless factor"
+  },
+  "rubric": [
+   "Converts Celsius to kelvin",
+   "Applies Arrhenius ratio with correct sign",
+   "Reports a dimensionless factor near five",
+   "States other factors held equal"
+  ],
+  "solution": "Ratio = exp[-60000/8.314 x (1/298.15 - 1/278.15)] = exp(1.74) = about 5.7 using these constants; accept roughly 5-6. Warming accelerates the reaction severalfold."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Which common mineral weathers slowest, and why?",
+   "back": "Quartz, formed at low temperature in Bowen series and near stability at surface conditions, dissolves extremely slowly.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "weathering and soils"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What does feldspar hydrolysis produce?",
+   "back": "Clay minerals such as kaolinite, dissolved cations and silica, while consuming acidity.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chemical weathering"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Why is carbonate dissolution reversible?",
+   "back": "CO2-charged water dissolves calcite; degassing or evaporation reprecipitates it as travertine or speleothem.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "weathering, karst, and soils"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What does iron oxidation do to a profile?",
+   "back": "Converts ferrous iron to ferric oxides/hydroxides, reddening material and helping disaggregate rock.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chemical weathering and oxidation"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How does temperature affect weathering rate?",
+   "back": "Arrhenius increase; about 5.7-fold from 5 to 25 C for activation energy near 60 kJ/mol.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "weathering rates and carbon cycle"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What is physical weathering's main chemical role?",
+   "back": "Fracture multiplies surface area and admits water, accelerating chemical attack.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "physical weathering"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What sets profile thickness?",
+   "back": "Weathering-front advance minus erosion stripping the top, integrated over time.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "weathering profiles and soils"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why do lab rates exceed field rates?",
+   "back": "Fresh powders, full wetting, and far-from-equilibrium solutions versus coatings, saturation, intermittent water.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "water chemistry and solute fluxes"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why is silicate weathering a long-term CO2 sink?",
+   "back": "Ca/Mg silicate hydrolysis plus marine carbonate burial removes carbon over geologic time.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "silicate weathering and long-term carbon cycle"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why does no single factor predict weathering rate?",
+   "back": "Climate, relief, parent material, organisms, and time act jointly; a wet quartzite and a steep fresh-mineral slope behave oppositely.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "weathering, climate, and landscapes"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Which mineral should alter first in a wet surface profile?",
+   "options": [
+    "Olivine from a basalt exposed to rainwater",
+    "Quartz from a granite exposed to rainwater",
+    "Muscovite flakes in a dry desert pavement",
+    "Zircon grains in an ancient sandstone bed"
+   ],
+   "answerIndex": 0,
+   "explanation": "High-temperature minerals are least stable at surface.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "weathering and soils"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Feldspar hydrolysis characteristically produces:",
+   "options": [
+    "Only quartz sand plus oxygen gas bubbles",
+    "Calcite cement plus liquid petroleum residue",
+    "Clay plus dissolved cations and silica",
+    "Metallic iron plus hydrogen sulfide gas"
+   ],
+   "answerIndex": 2,
+   "explanation": "Framework breakdown yields clays and solutes.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chemical weathering"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Limestone dissolves fastest where water is:",
+   "options": [
+    "Pure, warm, and completely free of carbon dioxide",
+    "Saturated with calcium and bicarbonate already",
+    "Frozen solid inside wide open fractures only",
+    "Charged with carbon dioxide and slightly acidic"
+   ],
+   "answerIndex": 3,
+   "explanation": "Carbonic acid drives carbonate dissolution.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "weathering, karst, and soils"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Frost wedging is classified as physical weathering because it:",
+   "options": [
+    "Fractures rock, mineral identity unchanged",
+    "Converts feldspar directly into clay minerals",
+    "Oxidizes iron to red hematite coatings",
+    "Dissolves calcite into bicarbonate solution"
+   ],
+   "answerIndex": 0,
+   "explanation": "Fracture alone is physical; chemistry may follow.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "physical weathering"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Crushing rock to finer grains accelerates reaction mainly by:",
+   "options": [
+    "Lowering the activation energy to zero always",
+    "Removing water from all mineral surfaces",
+    "Changing quartz into olivine at the surface",
+    "Increasing reactive surface area per unit mass"
+   ],
+   "answerIndex": 3,
+   "explanation": "Area scaling can reach orders of magnitude.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "weathering rates and carbon cycle"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "A thick tropical saprolite profile indicates:",
+   "options": [
+    "Erosion removed material faster than weathering",
+    "Front advance outpaced erosion for a long time",
+    "No water ever entered the rock profile",
+    "Parent rock contained only quartz minerals"
+   ],
+   "answerIndex": 1,
+   "explanation": "Thickness records advance minus stripping.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "weathering profiles and soils"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Laboratory powder rates exceed field rates largely because:",
+   "options": [
+    "Field temperatures are always below freezing point",
+    "Grains are coated, waters near saturation",
+    "Rivers carry no dissolved weathering products",
+    "Minerals react faster when completely dry"
+   ],
+   "answerIndex": 1,
+   "explanation": "Wetting, coatings, and saturation slow field rates.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "water chemistry and solute fluxes"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Over a full dissolution-reprecipitation cycle, carbonate weathering is:",
+   "options": [
+    "A permanent sink equal to silicate weathering",
+    "A source larger than fossil fuel combustion",
+    "Irrelevant because limestone never dissolves",
+    "Approximately neutral for atmospheric CO2"
+   ],
+   "answerIndex": 3,
+   "explanation": "Reprecipitation returns the CO2 consumed.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "silicate weathering and long-term carbon cycle"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open mechanism treatment"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Profile and landscape context"
+  },
+  {
+   "sourceId": "langmuir-broecker-habitable",
+   "note": "Carbon-cycle feedback"
+  },
+  {
+   "sourceId": "dingman-hydrology-3e",
+   "note": "Solute-flux measurement"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Field weathering rates commonly 100 to 10,000 times slower than fresh-powder laboratory rates",
+   "asOf": "2019 (Earle 2nd ed.)",
+   "sourceId": "earle-physical-geology-2e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Arrhenius weathering factor",
+  "code": "import math\nR=8.314; Ea=60000\ndef rel(Tc): return math.exp(-Ea/R*(1/(Tc+273.15)-1/298.15))\nfor Tc in [0,5,15,25,35]: print(Tc, round(rel(Tc),3))",
+  "explanation": "Compares dissolution rate constants across temperature for a stated activation energy."
+ }
+}

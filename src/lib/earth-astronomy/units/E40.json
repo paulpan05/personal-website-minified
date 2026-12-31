@@ -1,0 +1,745 @@
+{
+ "id": "E40",
+ "slug": "soils-formation-profiles-landscape",
+ "title": "Soils: formation, profiles, landscape position",
+ "half": "earth",
+ "sectionId": "earth-e",
+ "sectionTitle": "E. Surface processes and geomorphology",
+ "prereqs": [
+  "E39"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "Why does the same climate produce deep red soil on a ridge, dark fertile soil in a valley, and almost no soil on a steep slope?",
+ "summary": "Soil is weathered material reorganized by water movement, organisms, and time into horizons. Climate, parent material, relief, organisms, and time jointly control profile development, while landscape position redistributes water and sediment. Reading horizons, texture, structure, and chemistry lets a profile be interpreted as a record of process, not just a colour.",
+ "entry": {
+  "invitation": "Dig two pits a hundred metres apart and the layers can differ more than soils on different continents.",
+  "whyItMatters": "Soils store carbon and water, feed ecosystems and agriculture, record past climates, and fail or hold slopes. Their profiles integrate weathering, hydrology, biology, and landscape history in a form that can be read in the field.",
+  "shortAnswer": "Soil forms where weathering, organic matter input, mixing by organisms, leaching, and deposition reorganize parent material into horizons: typically an organic-rich topsoil, a leached or transitional layer, a subsoil where clay, iron, or carbonate accumulates, and weathered parent material below. Five factors govern development: climate sets water and temperature regimes, organisms supply acids and mixing, relief controls drainage and erosion, parent material sets starting chemistry and texture, and time allows horizons to differentiate. Landscape position matters because ridges shed water and erode, footslopes receive sediment and moisture, and depressions collect fines and may become waterlogged and gleyed (grey from iron reduced under oxygen-poor water). In humid climates leaching removes bases (base cations such as calcium, magnesium, and potassium); under intense humid-tropical leaching silica is also lost, leaving acidic, clay- and oxide-rich profiles. In dry climates infrequent wetting carries dissolved carbonate partway down, precipitating calcic horizons where wetting fronts usually stall. Texture, the proportions of sand, silt, and clay, controls water holding and permeability, while structure, the aggregation of particles, controls pores and roots. A soil name without horizon evidence is a label; the assessable skill is inferring process and drainage from profile properties.",
+  "canSay": [
+   "Describe O, A, E, B, C, and R horizons and what each records.",
+   "Predict drainage and accumulation from landscape position.",
+   "Link texture and structure to water behaviour."
+  ],
+  "shouldNotClaim": [
+   "Infer soil age from thickness alone without erosion and parent material.",
+   "Treat colour alone as a complete soil classification.",
+   "Assume fertile-looking dark soil is always well drained."
+  ],
+  "whereThisLands": "A soil profile is a process record: horizons show where water carried material, where organisms mixed it, and how long the surface has been stable."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Soil horizons form by additions, losses, translocations, and transformations of material within the profile."
+  },
+  {
+   "id": "C02",
+   "claim": "Climate, organisms, relief, parent material, and time jointly govern soil development; no factor acts alone."
+  },
+  {
+   "id": "C03",
+   "claim": "Ridges shed water and erode, footslopes accumulate moisture and sediment, depressions may waterlog and gley."
+  },
+  {
+   "id": "C04",
+   "claim": "Intense humid-tropical leaching removes bases and silica, leaving acidic clay- and oxide-rich subsoils."
+  },
+  {
+   "id": "C05",
+   "claim": "In drylands, carbonate carried downward by wetting fronts precipitates in calcic horizons at depths reflecting wetting frequency."
+  },
+  {
+   "id": "C06",
+   "claim": "Texture proportions of sand, silt, and clay control water holding, permeability, and workability."
+  },
+  {
+   "id": "C07",
+   "claim": "Structure and aggregation create pores that govern infiltration, roots, and gas exchange."
+  },
+  {
+   "id": "C08",
+   "claim": "Organic matter darkens topsoil, supplies nutrients and acidity, and stabilizes aggregates."
+  },
+  {
+   "id": "C09",
+   "claim": "Buried soils and truncated profiles record deposition and erosion episodes in landscape history."
+  },
+  {
+   "id": "C10",
+   "claim": "Soil carbon storage depends on inputs, decomposition, mineral protection, and disturbance, not vegetation alone."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanisms: horizons and the five factors",
+   "bullets": [
+    {
+     "text": "Pedogenesis, soil formation, reorganizes parent material through four process families: additions such as litter and dust, losses by leaching and erosion, translocations of clay or iron within the profile, and transformations such as feldspar altering to clay. Horizons are the visible result.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "weathering and soils"
+      }
+     ]
+    },
+    {
+     "text": "The classic horizon sequence runs from organic O and mineral-organic A topsoil, through a pale leached E where present, to B subsoil accumulating clay, oxides, or carbonate, then C weathered parent material and R bedrock. Not every profile has every horizon.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "weathering and soils"
+      }
+     ]
+    },
+    {
+     "text": "Climate sets the water and energy budget. Where precipitation exceeds evapotranspiration, percolation leaches bases (base cations such as calcium, magnesium, and potassium) downward; where evaporation dominates, salts and carbonate accumulate. The five factors interact, so no factor acts alone. Temperature controls reaction and decomposition rates, so warm humid profiles differentiate fastest, other factors equal.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "soils and landscapes"
+      }
+     ]
+    },
+    {
+     "text": "Organisms supply litter, root acids, and mixing. Earthworms and burrowers homogenize topsoil, roots create channels and add carbon at depth, and microbes mediate nutrient cycling, so a grassland and a forest on identical parent material develop different profiles. Soil organic matter darkens topsoil, supplies nutrients and acidity as it decomposes, and binds particles into stable aggregates.",
+     "claimIds": [
+      "C02",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "soils and landscapes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: reading profiles and catenas",
+   "bullets": [
+    {
+     "text": "Relief redistributes water and sediment along a catena, the linked sequence of soils down a slope. Convex shoulders erode and stay thin, linear backslopes transport, concave footslopes accumulate colluvium (sediment moved downslope by gravity and wash) and moisture, and flat depressions pond water.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "soils, slopes, and drainage"
+      }
+     ]
+    },
+    {
+     "text": "Parent material sets initial chemistry and grain size. Basalt yields clay- and iron-rich soils, granite yields sandy acidic soils, limestone yields shallow base-rich soils, and loess, wind-blown silt, yields deep silty profiles with high water holding capacity.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "soils and landscapes"
+      }
+     ]
+    },
+    {
+     "text": "Time allows differentiation only where surfaces remain stable. A young floodplain soil may show little beyond a darkened A horizon, while an old stable terrace develops strong clay accumulation, oxide reddening, and deep leaching under the same climate.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "soils and landscapes"
+      }
+     ]
+    },
+    {
+     "text": "In humid tropical profiles, intense leaching removes silica and bases, concentrating iron and aluminium oxides that give red and yellow colours and low natural fertility. Nutrient capital sits largely in living biomass and topsoil organic matter, vulnerable to clearing.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "soils and climate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reasoning: texture, water, carbon",
+   "bullets": [
+    {
+     "text": "In drylands, infrequent wetting fronts carry dissolved carbonate only partway down, precipitating nodules and eventually continuous caliche, a hard carbonate-cemented layer, in a calcic horizon as water is lost to evaporation and roots at the stall depth. Depth to carbonate increases with effective moisture, making it a rough paleoclimate indicator with stated uncertainty.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "soils and climate"
+      }
+     ]
+    },
+    {
+     "text": "Waterlogged soils develop gley colours: grey and blue-green reduced iron where oxygen is excluded, mottled orange where roots or cracks admit air. Mottling depth records seasonal water-table fluctuation more reliably than a single visit on a dry day.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "soils, slopes, and drainage"
+      }
+     ]
+    },
+    {
+     "text": "Texture is measured as percentages of sand, silt, and clay in fine earth. A loam near 40 percent sand, 40 percent silt, and 20 percent clay balances drainage and storage; doubling clay content sharply raises water retention and shrink-swell behaviour and makes soil stickier and harder to work, so texture also controls workability.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "soil water and infiltration"
+      }
+     ]
+    },
+    {
+     "text": "Available water capacity, the water held between field capacity (what remains after free drainage) and wilting point (below which plants cannot extract water), is roughly 0.05 cubic metres per cubic metre in sands and 0.15 to 0.25 in loams. A one-metre loam profile therefore stores about 150 to 250 millimetres of plant-available water.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "soil water and infiltration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: classification, age, and disturbance",
+   "bullets": [
+    {
+     "text": "Structure describes aggregates, from granular topsoil crumbs to blocky or prismatic subsoil peds (natural soil aggregates), held together partly by organic matter. Macropores between aggregates drain freely, admit roots, and allow gas exchange, while the fine pores inside aggregates retain water, so two soils of identical texture can behave differently.",
+     "claimIds": [
+      "C07",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "soil water and infiltration"
+      }
+     ]
+    },
+    {
+     "text": "Soil organic carbon in the top metre globally is of order 1,500 gigatonnes, comparable to or larger than atmospheric carbon, though estimates carry wide uncertainty. Storage reflects plant inputs minus decomposition, mineral association with clays and oxides protecting some carbon for centuries to millennia, and disturbance such as clearing, ploughing, or fire releasing it.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "soils and carbon storage"
+      }
+     ]
+    },
+    {
+     "text": "Buried A horizons beneath floodplain sediment or loess mark former stable surfaces, and truncated profiles missing their topsoil mark erosion episodes. Stacked paleosols (buried ancient soils) in loess and alluvium therefore archive alternating stability, deposition, and climate shifts.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "soils, landscapes, and buried profiles"
+      }
+     ]
+    },
+    {
+     "text": "Classification names summarize properties for mapping, but management and interpretation need the underlying evidence: horizon depths, texture, pH, drainage signs, and parent material. A map-unit name can hide inclusions, and a disturbed or ploughed profile may no longer match its mapped class.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "weathering and soils"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Catena across a hillslope",
+   "kind": "cross-section",
+   "spec": "Slope cross-section 0-200 m horizontal, 0-20 m elevation, with an inset profile column at each position whose horizon thickness is vertically exaggerated about twentyfold so horizons are visible; inset depths are labelled with true values and marked not to scale: ridge A 0-0.15 m over C/R; backslope A 0-0.25 m, B 0.25-0.7 m; footslope A 0-0.4 m, clay-rich B 0.4-1.2 m; depression A 0-0.3 m, gleyed B below 0.3 m with water table at 0.3 m depth. Arrows for runoff, throughflow, and deposition. Label the profile insets schematic with exaggerated thickness.",
+   "alt": "Schematic catena: landscape position redistributes water and sediment, so one climate yields a soil sequence."
+  },
+  {
+   "id": "d2",
+   "title": "Texture triangle with water behaviour",
+   "kind": "plot",
+   "spec": "Ternary diagram of sand-silt-clay percentages summing to 100, with standard texture-class fields. Plot pinned samples (sand/silt/clay): 80/10/10 (sandy loam near the loamy-sand boundary), 40/40/20, 20/30/50. Annotate typical approximate available water capacity 0.10, 0.20, 0.18 m3/m3 respectively, labelled typical approximate values, not measurements of these samples.",
+   "alt": "Texture predicts water storage and permeability better than colour alone."
+  }
+ ],
+ "practice": {
+  "title": "Interpret a catena",
+  "prompt": "Three pits on one slope in a humid climate: Pit 1 on a convex ridge has 15 cm A horizon over fractured bedrock. Pit 2 on a concave footslope has 40 cm dark A, clay-rich B to 120 cm, no mottles. Pit 3 in a depression has grey matrix with orange mottles below 30 cm. For each pit state drainage class, dominant process, and one management implication.",
+  "checker": {
+   "type": "rubric"
+  },
+  "rubric": [
+   "Assigns ridge as eroding and drought-prone",
+   "Assigns footslope as accumulating and better drained",
+   "Reads mottles as seasonal waterlogging in depression",
+   "Gives a defensible implication for each position"
+  ],
+  "solution": "Pit 1: well to excessively drained, erosion-limited, thin rooting and low water storage; management implication: protect the surface from erosion and expect drought stress, so favour perennial cover over intensive cultivation. Pit 2: moderately well drained, colluvial accumulation plus clay translocation, deepest rooting; management implication: the most productive position for cropping, while avoiding compaction of the clay-rich subsoil. Pit 3: poorly drained, reduction and mottling from a fluctuating water table; management implication: avoid trafficking or planting when wet, since root oxygen and trafficability limit use, and consider it for water-tolerant vegetation or a buffer."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What four process families form horizons?",
+   "back": "Additions, losses, translocations within the profile, and transformations of minerals and organic matter.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "weathering and soils"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Name the five soil-forming factors.",
+   "back": "Climate, organisms, relief, parent material, and time, acting jointly.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils and landscapes"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "How does landscape position affect soil?",
+   "back": "Ridges shed water and erode; footslopes accumulate; depressions waterlog and develop gley colours.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils, slopes, and drainage"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What does intense humid-tropical leaching leave behind?",
+   "back": "Acidic, clay- and iron/aluminium-oxide-rich subsoils depleted in bases and silica.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "soils and climate"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What does a calcic horizon record?",
+   "back": "Carbonate carried down by wetting fronts and precipitated where they usually stall, deeper with greater effective moisture.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "soils and climate"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What is soil texture?",
+   "back": "Percentages of sand, silt, and clay in fine earth, controlling water holding and permeability.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "soil water and infiltration"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why does structure matter beyond texture?",
+   "back": "Aggregates create macropores for drainage, roots, and air while fine pores retain water.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "soil water and infiltration"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What darkens and stabilizes topsoil?",
+   "back": "Organic matter, which also supplies nutrients and acidity and binds aggregates.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils and organic matter"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What do buried or truncated profiles record?",
+   "back": "Former stable surfaces buried by deposition, or erosion removing upper horizons.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils, landscapes, and buried profiles"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What controls soil carbon storage?",
+   "back": "Inputs, decomposition rate, mineral protection by clay and oxides, and disturbance.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils and carbon storage"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A pale E horizon most directly records:",
+   "options": [
+    "Carbonate accumulation from arid evaporation",
+    "Waterlogging that reduced iron to grey forms",
+    "Leaching removed iron, clay, and organics",
+    "Fresh bedrock with no alteration at all"
+   ],
+   "answerIndex": 2,
+   "explanation": "E horizons are eluviated, material washed out.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "weathering and soils"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "On a catena, the thickest accumulating soil is usually at the:",
+   "options": [
+    "Convex ridge shedding water and eroding",
+    "Steepest backslope transporting material fastest",
+    "Concave footslope receiving sediment, moisture",
+    "Bare rock outcrop at the slope crest"
+   ],
+   "answerIndex": 2,
+   "explanation": "Footslopes collect colluvium and throughflow.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils, slopes, and drainage"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Grey matrix with orange mottles indicates:",
+   "options": [
+    "Permanent dryness under desert evaporation",
+    "Seasonal waterlogging with fluctuating oxygen",
+    "Very young soil on fresh volcanic ash",
+    "Carbonate cementation throughout the profile"
+   ],
+   "answerIndex": 1,
+   "explanation": "Reduction plus local re-oxidation makes mottles.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils, slopes, and drainage"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A loam texture is valued because it balances:",
+   "options": [
+    "Maximum clay swelling with minimum porosity",
+    "Sand-like drainage with no water retention",
+    "Salt accumulation with extreme acidity always",
+    "Drainage balanced with water storage"
+   ],
+   "answerIndex": 3,
+   "explanation": "Mixed particle sizes balance pores and storage.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "soil water and infiltration"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Depth to a calcic horizon generally increases with:",
+   "options": [
+    "Less rainfall and shallower wetting fronts",
+    "Greater effective moisture and deeper wetting",
+    "Steeper slopes and faster surface erosion",
+    "Higher clay content in the parent rock"
+   ],
+   "answerIndex": 1,
+   "explanation": "Wetting fronts carry carbonate deeper when wetter.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "soils and climate"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Basalt parent material tends to produce soils that are:",
+   "options": [
+    "Sandy, acidic, and quartz-rich throughout",
+    "Clay-rich and iron-rich, often reddish",
+    "Shallow, pale, and carbonate-cemented",
+    "Silty, deep, and highly water-retentive"
+   ],
+   "answerIndex": 1,
+   "explanation": "Parent chemistry sets starting composition.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils and landscapes"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "A buried dark A horizon beneath floodplain sediment marks:",
+   "options": [
+    "A horizon formed entirely after burial completed",
+    "Bedrock that was never weathered at surface",
+    "A calcic horizon dissolved by groundwater",
+    "A former surface later covered by sediment"
+   ],
+   "answerIndex": 3,
+   "explanation": "Paleosols archive past surface stability.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils, landscapes, and buried profiles"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Soil organic carbon persists longest where it is:",
+   "options": [
+    "Bound to clays and oxides in aggregates",
+    "Exposed as loose litter on a warm surface",
+    "Dissolved in rapidly draining sandy pores",
+    "Burned frequently by surface wildfires"
+   ],
+   "answerIndex": 0,
+   "explanation": "Mineral protection slows decomposition greatly.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "soils and carbon storage"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2",
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open profile treatment"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Landscape context"
+  },
+  {
+   "sourceId": "dingman-hydrology-3e",
+   "note": "Soil-water quantities"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Soil organic carbon in the top metre globally is of order 1,500 gigatonnes, with wide uncertainty",
+   "asOf": "2022 (Marshak 7th ed.)",
+   "sourceId": "marshak-earth-7e"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Profile interpretation is the skill here: read horizons, texture, drainage signs, and landscape position together before naming a soil."
+}

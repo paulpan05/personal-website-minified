@@ -1,0 +1,814 @@
+{
+ "id": "E19",
+ "slug": "stress-strain-rheology-rock-deformation",
+ "title": "Stress, strain, rheology, rock deformation",
+ "half": "earth",
+ "sectionId": "earth-c",
+ "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "prereqs": [
+  "E11"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How do rocks respond to force, from elastic bending to flowing?",
+ "summary": "Stress drives strain through elastic, brittle and ductile mechanisms depending on temperature, pressure, fluids and time. Rheology links laboratory deformation to faults, folds and mantle flow.",
+ "entry": {
+  "invitation": "Rock seems rigid, yet mountain ranges fold like cloth over millions of years. Time, temperature and water decide whether rock snaps or flows.",
+  "whyItMatters": "Rheology controls earthquake nucleation, mountain height, basin subsidence and mantle convection. The same material law, scaled correctly, connects a laboratory press to a subduction zone.",
+  "shortAnswer": "Stress is force per area, described by principal stresses acting in three perpendicular directions, while strain measures the resulting change in shape or volume. At small stress rocks deform elastically and recover; beyond yield they fracture brittlely, breaking along cracks, near the surface or flow ductilely, deforming without a through-going fracture, at depth where temperature activates crystal-plastic mechanisms such as dislocation creep. Confining pressure suppresses fracture and promotes ductile flow, whereas pore fluid pressure reduces effective stress and promotes fault slip. Strain rate matters enormously: rock that shatters in a laboratory test can flow over millions of years at geologic strain rates, the fractional shape change per second, near ten to the minus fourteen per second. Rheological models, meaning models of how rock flows and deforms over time, in elastic, viscous, plastic and combined forms, predict how lithosphere bends under loads and how faults lock and creep. The brittle-ductile transition, commonly ten to fifteen kilometres deep in continental crust, separates earthquake-generating faulting above from aseismic flow below. Mapping that transition therefore predicts where earthquakes can nucleate and where deformation instead proceeds silently by creep.",
+  "canSay": [
+   "Effective stress, total stress minus pore pressure, controls frictional failure.",
+   "Temperature and strain rate decide brittle versus ductile behaviour.",
+   "Geologic strain rates are far slower than laboratory rates, requiring extrapolation."
+  ],
+  "shouldNotClaim": [
+   "Rocks are either brittle or ductile regardless of conditions.",
+   "High pore pressure strengthens faults.",
+   "Laboratory strength directly equals crustal strength at scale."
+  ],
+  "whereThisLands": "Deformation is a competition between stress, temperature, fluids and time, summarized by rheology."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Stress is a tensor with three principal stresses; differential stress drives deformation."
+  },
+  {
+   "id": "C02",
+   "claim": "Elastic strain is recoverable and described by moduli such as Young's modulus."
+  },
+  {
+   "id": "C03",
+   "claim": "Brittle failure follows Mohr-Coulomb criteria depending on cohesion and friction."
+  },
+  {
+   "id": "C04",
+   "claim": "Effective stress equals total stress minus pore fluid pressure."
+  },
+  {
+   "id": "C05",
+   "claim": "Ductile creep is temperature-sensitive (Arrhenius): dislocation creep follows a stress power law, while diffusion creep is Newtonian (n equals 1) and grain-size sensitive."
+  },
+  {
+   "id": "C06",
+   "claim": "Confining pressure inhibits fracture opening and promotes ductile flow."
+  },
+  {
+   "id": "C07",
+   "claim": "Strain is measured by stretch, shear strain and finite strain ellipsoid axes."
+  },
+  {
+   "id": "C08",
+   "claim": "Brittle-ductile transition depth varies with geothermal gradient and composition."
+  },
+  {
+   "id": "C09",
+   "claim": "Quartz weakens at lower temperature than feldspar or olivine, controlling crustal strength profiles."
+  },
+  {
+   "id": "C10",
+   "claim": "Viscosity relates stress to strain rate; lithospheric effective viscosity is orders above asthenosphere."
+  },
+  {
+   "id": "C11",
+   "claim": "Anisotropy and pre-existing fabric localize strain into shear zones."
+  },
+  {
+   "id": "C12",
+   "claim": "Laboratory-to-nature extrapolation requires scaling laws and field calibration."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Stress and strain fundamentals",
+   "bullets": [
+    {
+     "text": "Stress at a point is a tensor: three principal stresses, sigma one largest to sigma three smallest, act on perpendicular planes with no shear. Hydrostatic stress changes volume, while differential stress, sigma one minus sigma three, drives shape change, faulting and folding in tectonic settings.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "chapter on stress and strain fundamentals"
+      }
+     ]
+    },
+    {
+     "text": "Elastic behaviour follows Hooke's law: strain equals stress divided by Young's modulus, typically 50 to 100 gigapascals for crustal rocks. A differential stress of 100 megapascals therefore produces elastic strain near 0.1 to 0.2 percent, recovered when load is removed unless failure intervenes.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapter on elasticity and rock mechanics"
+      }
+     ]
+    },
+    {
+     "text": "Finite strain is described by the strain ellipsoid with axes X longest, Y intermediate and Z shortest. A stretched pebble conglomerate with X/Z ratio of 3 records strong flattening or constriction depending on Y, distinguishing tectonic regimes from shape alone when original shapes are estimated.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "chapter on finite strain and strain ellipsoid"
+      }
+     ]
+    },
+    {
+     "text": "Strain rate separates worlds: earthquakes slip at metres per second, plate tectonics strains rock near $10^{-14}$ per second, and laboratory tests run near $10^{-5}$ per second. Mechanisms dominating at one rate may be irrelevant at another, so rate is a variable, not a detail.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapter on rheology and strain rate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Brittle failure and fluids",
+   "bullets": [
+    {
+     "text": "Intact-rock failure and sliding on an existing fault are distinct. Mohr-Coulomb failure of intact rock predicts shear fracture when shear stress reaches cohesion, typically tens of megapascals, plus a friction coefficient times effective normal stress. Once a fault surface exists, cohesion drops near zero and sliding friction follows Byerlee's empirical relation (1978): friction coefficient near 0.85 at low normal stress and near 0.6 at high normal stress for most rocks. Byerlee friction describes reactivation of pre-existing surfaces, not the strength of intact rock.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "chapter on brittle deformation and Mohr circle"
+      }
+     ]
+    },
+    {
+     "text": "Pore fluid pressure subtracts from total normal stress to give effective stress controlling friction. Raising fluid pressure toward lithostatic, as in overpressured basins or fault valving, can trigger slip at far lower differential stress, explaining induced seismicity from fluid injection.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapter on effective stress and pore pressure"
+      }
+     ]
+    },
+    {
+     "text": "Faults form near 30 degrees to maximum principal stress in intact rock, the Coulomb angle for typical friction. Normal faults imply vertical sigma one, thrust faults horizontal sigma one, and strike-slip faults vertical sigma two, linking fault geometry to regional stress regime.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "chapter on fault mechanics and Anderson regimes"
+      }
+     ]
+    },
+    {
+     "text": "Fracture mode depends on confining pressure: at low pressure rocks split in extension, at moderate pressure they shear fault, and at high pressure they flow cataclastically or ductilely. The same granite therefore behaves differently at 1 kilometre and 15 kilometres depth.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapter on experimental rock deformation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Ductile flow and rheology",
+   "bullets": [
+    {
+     "text": "Dislocation creep follows a power law: strain rate proportional to stress to power n, typically 3 to 5, times an Arrhenius temperature term. Raising temperature 100 degrees Celsius can increase creep rate by an order of magnitude, making geotherm uncertainty first-order in strength models.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "chapter on ductile deformation mechanisms"
+      }
+     ]
+    },
+    {
+     "text": "Mineralogy sets strength: wet quartz becomes weak above roughly 300 degrees Celsius, feldspar above 450, and olivine above 600, at geologic strain rates. Continental crustal strength therefore peaks in the middle crust and falls below, while oceanic lithosphere strength is olivine-controlled.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapter on lithospheric strength profiles"
+      }
+     ]
+    },
+    {
+     "text": "Effective viscosity, stress divided by twice strain rate, is near $10^{19}$ pascal-seconds for asthenosphere and $10^{23}$ or more for strong lithosphere. Those contrasts let plates move as coherent caps over convecting mantle while still bending elastically under volcanic and sedimentary loads over geologic time.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapter on viscosity and lithosphere rheology"
+      }
+     ]
+    },
+    {
+     "text": "Diffusion creep, grain-size sensitive and Newtonian with n equals 1, dominates at small grain size and low stress, while dislocation creep dominates at high stress. Grain-size reduction in shear zones can switch mechanism and localize strain into narrow weak bands.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "chapter on creep mechanisms and shear zones"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Strength profiles and limits",
+   "bullets": [
+    {
+     "text": "The brittle-ductile transition in continental crust, where frictional strength rising with depth meets ductile strength falling with temperature, commonly lies 10 to 15 kilometres deep. In continental crust, earthquakes nucleate mostly above it (deep earthquakes in cold subducting slabs are an exception), while below it, faults creep or shear zones flow aseismically without generating large earthquakes.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "chapter on brittle-ductile transition"
+      }
+     ]
+    },
+    {
+     "text": "Yield-strength envelopes integrate brittle and ductile laws to predict total lithospheric strength, but results swing with assumed geotherm, water content, composition and strain rate. A wet quartz-rich lower crust may be ten to a hundred times weaker than dry mafic lower crust at same temperature.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapter on strength envelopes and uncertainty"
+      }
+     ]
+    },
+    {
+     "text": "Pre-existing fabric, bedding, foliation and old faults, makes rocks anisotropic and reactivates weak planes at stresses below intact strength. Andersonian predictions fail where inherited structure dominates, common in intraplate regions and inverted sedimentary basins with long, complex, multi-stage deformation histories recorded in their fabrics.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "chapter on anisotropy and reactivation"
+      }
+     ]
+    },
+    {
+     "text": "Laboratory samples are centimetres, dry or controlled, and tested for hours; natural faults are kilometres, fluid-bearing, and loaded for millennia. Scaling uses mechanism-based flow laws plus field calibration from postglacial rebound, flexure and geodesy, with uncertainties stated rather than hidden.",
+     "claimIds": [
+      "C12"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapter on scaling rheology to nature"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Yield strength envelope",
+   "kind": "profile",
+   "spec": "x: differential stress MPa 0-600; y: depth 0-40 km inverted; brittle line rising with depth, ductile curves for quartz/feldspar/olivine falling with T; mark brittle-ductile transition 10-15 km, earthquake zone",
+   "alt": "Strength peaks mid-crust where brittle and ductile curves cross."
+  },
+  {
+   "id": "d2",
+   "title": "Mohr circle failure diagram",
+   "kind": "plot",
+   "spec": "x: normal stress MPa 0-300; y: shear stress MPa 0-150; Mohr circles for increasing differential stress touching Coulomb line tau=C+mu sigma_n; show pore pressure shifting circle left",
+   "alt": "Failure when circle touches envelope; fluids shift effective stress toward failure."
+  }
+ ],
+ "practice": {
+  "title": "Effective stress and failure",
+  "prompt": "An existing fault plane has normal stress 300 MPa, shear stress 150 MPa, cohesion 0, and the high-normal-stress Byerlee friction coefficient 0.6. (a) Is it stable dry? (b) Pore pressure rises to 120 MPa: recompute frictional strength and stability, reporting the wet frictional strength in MPa as the numeric answer.",
+  "checker": {
+   "type": "numeric",
+   "expected": 108,
+   "tolerance": 3,
+   "unit": "MPa frictional strength"
+  },
+  "rubric": [
+   "Dry strength 180 MPa, stable",
+   "Effective normal stress 180 MPa",
+   "Wet strength 108 MPa below shear 150 MPa, slips",
+   "Explains fluid-triggered slip"
+  ],
+  "solution": "Dry strength = 0.6 x 300 = 180 MPa > 150 MPa, stable. With pore pressure 120 MPa, effective normal stress = 180 MPa and strength = 0.6 x 180 = 108 MPa < 150 MPa shear, so the fault slips. Fluids weaken faults without changing total stress."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Differential stress definition?",
+   "back": "Sigma1 minus sigma3; drives shape change and failure.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "section on principal stresses and differential stress"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Effective stress law?",
+   "back": "Total stress minus pore fluid pressure.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on pore pressure and effective stress"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Byerlee friction range (sliding on existing faults)?",
+   "back": "Coefficient about 0.85 at low normal stress and 0.6 at high normal stress, with cohesion near zero; intact rock additionally has cohesion of tens of megapascals.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "section on Mohr-Coulomb failure and Byerlee friction"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Coulomb fault angle?",
+   "back": "About 30 degrees to sigma1 in intact rock.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "chapter on fault mechanics and Anderson regimes"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Creep power law exponent n?",
+   "back": "Typically 3-5 for dislocation creep.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "section on dislocation creep and power-law flow"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Weakest major crustal mineral when wet?",
+   "back": "Quartz above roughly 300 C at geologic rates.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on mineral strength and lithospheric strength profiles"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Brittle-ductile transition depth?",
+   "back": "Commonly 10-15 km in continental crust.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on the brittle-ductile transition"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Strain ellipsoid axes?",
+   "back": "X longest, Y intermediate, Z shortest stretch directions.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "section on finite strain and the strain ellipsoid"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Asthenosphere viscosity order?",
+   "back": "Near 1e19 Pa s, far below lithosphere.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on viscosity of lithosphere and asthenosphere"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why fluids trigger earthquakes?",
+   "back": "Pore pressure lowers effective normal stress and frictional strength.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on pore pressure and effective stress"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "front": "Effect of confining pressure on failure?",
+   "back": "Higher confining pressure suppresses open fracture and promotes shear faulting, then cataclastic or ductile flow.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on confining pressure in rock deformation experiments"
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "front": "Why is lab-to-nature scaling hard?",
+   "back": "Samples are centimetres and tested for hours at fast strain rates; natural faults are kilometres, fluid-bearing and loaded for millennia, so mechanism-based flow laws need field calibration.",
+   "claimIds": [
+    "C12"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on scaling laboratory rheology to nature"
+    }
+   ]
+  },
+  {
+   "id": "k13",
+   "front": "How does pre-existing fabric affect deformation?",
+   "back": "Bedding, foliation, and old faults make rock anisotropic, reactivate weak planes below intact strength, and localize strain into shear zones.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "chapter on anisotropy and reactivation"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Fault slip is promoted by:",
+   "options": [
+    "Higher pore pressure",
+    "Lower pore pressure",
+    "Higher cohesion",
+    "Lower shear stress"
+   ],
+   "answerIndex": 0,
+   "explanation": "Effective normal stress falls as pore pressure rises.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on pore pressure and effective stress"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Normal faulting implies sigma1 is:",
+   "options": [
+    "Horizontal stress",
+    "Absent entirely",
+    "Vertical stress",
+    "Equal to sigma3"
+   ],
+   "answerIndex": 2,
+   "explanation": "Anderson regime: vertical maximum stress extends crust.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "chapter on fault mechanics and Anderson regimes"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Creep rate is most sensitive to:",
+   "options": [
+    "Temperature",
+    "Rock age",
+    "Sample shape",
+    "Grain colour"
+   ],
+   "answerIndex": 0,
+   "explanation": "Arrhenius dependence makes temperature first-order.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "section on dislocation creep and power-law flow"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Elastic strain at 100 MPa, E=50 GPa is:",
+   "options": [
+    "2 percent",
+    "0.2 percent",
+    "20 percent",
+    "0.002 percent"
+   ],
+   "answerIndex": 1,
+   "explanation": "100 MPa / 50 GPa = 0.002 = 0.2%.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on elasticity and Young's modulus"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Wet quartz weakens above roughly:",
+   "options": [
+    "100 C",
+    "300 C",
+    "900 C",
+    "1500 C"
+   ],
+   "answerIndex": 1,
+   "explanation": "Quartz plasticity controls mid-crustal strength.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "section on mineral strength and lithospheric strength profiles"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Differential stress is:",
+   "options": [
+    "Mean stress value",
+    "Pore pressure only",
+    "Shear stress only",
+    "Sigma1 minus sigma3"
+   ],
+   "answerIndex": 3,
+   "explanation": "It drives distortion and failure.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "section on principal stresses and differential stress"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "In continental crust, earthquakes nucleate mainly:",
+   "options": [
+    "Below the transition",
+    "In asthenosphere",
+    "Above the transition",
+    "At surface only"
+   ],
+   "answerIndex": 2,
+   "explanation": "Brittle upper continental crust stores elastic strain; deep subduction-zone earthquakes in cold slabs are an exception.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on the brittle-ductile transition"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Diffusion creep exponent n equals:",
+   "options": [
+    "One",
+    "Three",
+    "Five",
+    "Ten"
+   ],
+   "answerIndex": 0,
+   "explanation": "Newtonian, grain-size sensitive flow.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "fossen-structural-2e",
+     "locator": "chapter on creep mechanisms and shear zones"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3",
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k2",
+    "k10"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k11"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k13"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [
+    "k12"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "fossen-structural-2e",
+   "note": "Stress, strain, brittle-ductile mechanisms"
+  },
+  {
+   "sourceId": "turcotte-schubert-3e",
+   "note": "Rheology, viscosity, strength profiles"
+  },
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Entry layer on deformation"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Byerlee's empirical friction relation for rocks dates to 1978",
+   "asOf": "1978",
+   "sourceId": "fossen-structural-2e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Strain and creep-rate sensitivity",
+  "code": "import numpy as np\n# elastic strain\nfor E_GPa in [50,100]: print(E_GPa,'GPa strain at 100 MPa',100e6/(E_GPa*1e9))\n# Arrhenius creep ratio for +100 C, Q=200 kJ/mol\nR=8.314; Q=200e3\nfor T in [600,700]:\n    ratio=np.exp(-Q/R*(1/(T+100+273)-1/(T+273)))\n    print('creep x from',T,'to',T+100,'C:',round(ratio,1))\n# finite strain axes\nprint('X/Z for stretches 1.8,0.55:',round(1.8/0.55,2))",
+  "explanation": "Elastic strain is tiny; creep rate is exponentially temperature sensitive."
+ }
+}

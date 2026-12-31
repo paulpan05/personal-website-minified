@@ -1,0 +1,764 @@
+{
+ "id": "E31",
+ "slug": "mantle-convection-plumes-lithosphere-dynamics",
+ "title": "Mantle convection, plumes, lithosphere dynamics",
+ "half": "earth",
+ "sectionId": "earth-c",
+ "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "prereqs": [
+  "E07",
+  "E22",
+  "E28"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How does the solid mantle flow, drive plates, and occasionally send plumes of hot rock upward?",
+ "summary": "The mantle convects as a very viscous fluid heated from within and below, with plates as its cold upper boundary layer. Slab pull, ridge push, and mantle drag partition driving forces, while plumes, delamination, and dynamic topography record deeper upwellings and lithospheric instability.",
+ "entry": {
+  "invitation": "Solid rock can flow if you wait long enough. The mantle does, at centimetres per year, carrying continents like rafts on an extremely slow river.",
+  "whyItMatters": "Convection is the engine linking internal heat loss to plate tectonics, volcanism away from plate boundaries, and long-wavelength surface uplift and subsidence. Its parameters, especially viscosity structure, are inferred, not measured directly, so uncertainty handling is central.",
+  "shortAnswer": "Mantle rock at high temperature creeps by solid-state diffusion and dislocation motion, behaving as a fluid with viscosity near ten to the twenty-first pascal-seconds in the upper mantle, about twenty orders of magnitude more viscous than water. Heated by radioactivity and by the core below, and cooled from above by subducting slabs, the mantle convects with Rayleigh number of order ten to the seventh to ten to the eighth, far above the critical value for convection. Plates are the cold thermal boundary layer of this system: slab pull from dense sinking lithosphere is generally the largest driving force, ridge push smaller, and basal drag can drive or resist depending on relative motion. Hot upwellings called plumes may rise from deep thermal boundary layers, producing hotspot volcanism, uplift, and large igneous provinces, though plume geometry and depth of origin are debated for individual hotspots. The lithosphere itself can thicken, delaminate, or be eroded from below, changing elevation and magmatism. Dynamic topography, surface deflection from mantle flow stresses of hundreds of metres over thousands of kilometres, must be separated from isostatic elevation in sea-level and basin studies.",
+  "canSay": [
+   "Plates are the cold upper boundary layer of mantle convection, not passengers on it.",
+   "Slab pull is generally the largest plate-driving force; drag can resist or drive.",
+   "Mantle viscosity is inferred from rebound and geoid data, with order-of-magnitude structure."
+  ],
+  "shouldNotClaim": [
+   "That the mantle is liquid magma on which plates float.",
+   "That every hotspot is proven to be a narrow plume from the core-mantle boundary.",
+   "That convection cells are simple rolls with fixed upwellings under ridges."
+  ],
+  "whereThisLands": "Plate tectonics is mantle convection expressed at the surface, and its details follow from viscosity, heating mode, and boundary-layer behaviour."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Mantle rock creeps as a viscous fluid with viscosity around 10^21 pascal-seconds in the upper mantle."
+  },
+  {
+   "id": "C02",
+   "claim": "Rayleigh number of order 10^7 to 10^8 means mantle convection is vigorous and time-dependent."
+  },
+  {
+   "id": "C03",
+   "claim": "Plates form the cold upper thermal boundary layer; slabs are downwellings of that layer."
+  },
+  {
+   "id": "C04",
+   "claim": "Slab pull generally dominates plate driving forces, with ridge push and drag secondary."
+  },
+  {
+   "id": "C05",
+   "claim": "Postglacial rebound constrains mantle viscosity structure as a function of depth."
+  },
+  {
+   "id": "C06",
+   "claim": "The geoid reflects internal density anomalies and flow, constraining viscosity contrasts."
+  },
+  {
+   "id": "C07",
+   "claim": "Plumes are hot upwellings that may produce hotspots, uplift, and large igneous provinces."
+  },
+  {
+   "id": "C08",
+   "claim": "Plume depth of origin and geometry remain debated for many individual hotspots."
+  },
+  {
+   "id": "C09",
+   "claim": "Dynamic topography deflects the surface by hundreds of metres over long wavelengths."
+  },
+  {
+   "id": "C10",
+   "claim": "Lithospheric delamination and removal can cause uplift and magmatism in orogens."
+  },
+  {
+   "id": "C11",
+   "claim": "Phase transitions at 410 and 660 km modulate slab penetration and flow patterns."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: creep, buoyancy, boundary layers",
+   "bullets": [
+    {
+     "text": "At mantle temperatures above about 1000 degrees Celsius, olivine deforms by dislocation creep and diffusion creep, with strain rate strongly dependent on stress, grain size, water content, and temperature. Effective viscosity near ten to the twenty-first pascal-seconds lets rock flow centimetres per year under stresses of megapascals sustained over geological time.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: mantle viscosity and creep"
+      }
+     ]
+    },
+    {
+     "text": "Convection is driven by thermal buoyancy: hot rock expands, with thermal expansivity near three times ten to the minus fifth per kelvin, becoming less dense and rising, while cold slabs sink. Internal radiogenic heating and basal heating from the core both contribute, in proportions that affect flow pattern and surface heat flow.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: Rayleigh number and mantle convection"
+      }
+     ]
+    },
+    {
+     "text": "Plates are not separate from convection; oceanic lithosphere is the cold upper boundary layer that eventually founders as slabs. Ridges are largely passive features where plates separate and mantle rises to fill the gap, rather than active jets pushing plates apart, as plate speed correlations with slab length indicate.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: plates as thermal boundary layer"
+      }
+     ]
+    },
+    {
+     "text": "Plumes, if they rise from the core-mantle boundary thermal layer, would be narrow conduits a few hundred kilometres wide with excess temperature of 100 to 300 degrees. Their heads may spread to produce large igneous provinces of millions of cubic kilometres erupted in a few million years, as in the Deccan and Siberian traps.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: mantle plumes and hotspots"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: rebound, geoid, tomography",
+   "bullets": [
+    {
+     "text": "Postglacial rebound in Scandinavia and Canada, where land rises up to about 10 millimetres per year after ice removal, measures mantle viscosity through relaxation times of thousands of years. Inversions give upper-mantle viscosity near ten to the twenty-first and lower-mantle several times higher, with trade-offs against ice history.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: GNSS postglacial rebound observations"
+      }
+     ]
+    },
+    {
+     "text": "The geoid, the equipotential surface approximating sea level, has undulations of plus or minus 100 metres from internal density anomalies and flow-induced boundary deflections. Fitting geoid and dynamic topography together constrains viscosity increase with depth, commonly a factor of 10 to 100 into the lower mantle.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: geoid and viscosity structure"
+      }
+     ]
+    },
+    {
+     "text": "Tomography images fast slabs descending into the lower mantle and slow anomalies beneath some hotspots, while hotspot tracks such as Hawaii-Emperor record plate motion over a relatively fixed melting anomaly for tens of millions of years. Track bends date changes in plate motion or plume drift, which must be distinguished.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: mantle plumes and hotspots"
+      }
+     ]
+    },
+    {
+     "text": "Large igneous provinces coincide in time with some mass extinctions and rapid climate change, linking deep mantle upwelling to surface catastrophe through volatile release. The causal chain runs through eruption rate and gas flux, not merely total volume, so dating precision at sub-million-year scale matters.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: mantle plumes and hotspots"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative: Rayleigh number and viscosity",
+   "bullets": [
+    {
+     "text": "Rayleigh number, buoyancy forcing divided by viscous and thermal diffusion resistance, is about eight times ten to the seventh for the whole mantle using viscosity ten to the twenty-first pascal-seconds and the values in the code below. Critical Rayleigh for onset is near one thousand, so the mantle is deeply supercritical and flow is time-dependent, not steady laminar rolls.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: Rayleigh number and mantle convection"
+      }
+     ]
+    },
+    {
+     "text": "Plate speed budgets quantify forces: plates with long subducting slabs move fastest, up to about 10 centimetres per year, while plates bounded mainly by ridges move slowly. Torque balance models attribute most driving torque to slab pull, with ridge push contributing roughly a tenth, within model uncertainty.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: plate driving forces"
+      }
+     ]
+    },
+    {
+     "text": "Dynamic topography models predict surface deflections of plus or minus several hundred metres at wavelengths of thousands of kilometres, changing as slabs and plumes evolve over tens of millions of years. Continental flooding histories, such as Cretaceous interior seaways, partly record this signal after eustatic and isostatic effects are removed.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: dynamic topography"
+      }
+     ]
+    },
+    {
+     "text": "Viscosity depends exponentially on temperature, so cold slabs are 100 to 1000 times stiffer than ambient mantle and hot plume material weaker. This contrast controls slab bending, trench migration, and plume conduit width, and is a major uncertainty when extrapolating laboratory creep laws to mantle conditions.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: mantle viscosity and creep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "text": "Whether convection is whole-mantle or layered was long debated; tomography showing slabs crossing 660 kilometres in many regions supports whole-mantle flow modulated by phase transitions and viscosity jump, rather than two isolated layers. Some slabs stagnate temporarily, so exchange is episodic, not uniform.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: tomography of slabs at 660 km"
+      }
+     ]
+    },
+    {
+     "text": "Plume existence is not in question as a physical possibility, but individual hotspot origins are: some may be shallow, lithosphere-controlled, or fed by slab-edge flow. Claiming a core-mantle boundary plume requires converging evidence from tomography resolution tests, geochemistry, uplift history, and track geometry.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: plume origin debate"
+      }
+     ]
+    },
+    {
+     "text": "Lithospheric removal events are inferred where rapid uplift, magmatism, and basin changes follow crustal thickening, as proposed for parts of the Andes and Tibet. Distinguishing delamination of mantle lithosphere from lower-crustal flow or slab breakoff requires timing and geochemical fingerprints, often incompletely preserved.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: lithospheric delamination"
+      }
+     ]
+    },
+    {
+     "text": "Numerical convection models depend on assumed viscosity law, heating mode, and boundary conditions; different choices reproduce similar plate speeds with different internal flow. Model results should be reported as conditional on those assumptions, with sensitivity tests, rather than as direct images of Earth's interior.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: Rayleigh number and mantle convection"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Whole-mantle convection schematic",
+   "kind": "cross-section",
+   "spec": "Cross-section width 6000 km, depth 0 to 2900 km, vertical scale compressed and stated. Show ridge upwelling passive, slab descending to lower mantle, plume conduit from core-mantle boundary to hotspot, phase boundaries at 410 and 660 km, plates labelled with velocities cm per year, dynamic topography curve above surface plus/minus 500 m.",
+   "alt": "Plates and slabs are the cold boundary layer of whole-mantle convection, with plumes as hot upwellings."
+  },
+  {
+   "id": "d2",
+   "title": "Viscosity profile with depth",
+   "kind": "profile",
+   "spec": "Plot x axis viscosity log scale 10^19 to 10^24 pascal-seconds, y axis depth 0 to 2900 km downward. Curve low in asthenosphere near 10^19 to 10^20, rising to 10^21 upper mantle, jump at 660 km to 10^22 lower mantle, shaded uncertainty band factor of ten. Log scale declared in axis label.",
+   "alt": "Viscosity rises with depth by orders of magnitude, with broad uncertainty bands."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Rayleigh number estimate",
+  "code": "g=9.8; alpha=3e-5; dT=2500.0; d=2.9e6\nrho=4500.0; kappa=1e-6; eta=1e21\nRa=rho*g*alpha*dT*d**3/(kappa*eta)\nprint(f'Rayleigh number {Ra:.1e}')\nprint('critical value about 1e3, so mantle convection is vigorous')",
+  "explanation": "Computes whole-mantle Rayleigh number from standard parameter values."
+ },
+ "practice": {
+  "title": "Rayleigh number scaling",
+  "prompt": "Using the code values, the mantle Rayleigh number is about 8 x 10^7. If viscosity were 100 times larger with all else fixed, what would the Rayleigh number become, and would convection still occur given a critical value near 1000?",
+  "checker": {
+   "type": "numeric",
+   "expected": 800000,
+   "tolerance": 200000,
+   "unit": "dimensionless"
+  },
+  "rubric": [
+   "Notes Rayleigh number is inversely proportional to viscosity.",
+   "Divides 8 x 10^7 by 100 to get about 8 x 10^5.",
+   "Compares with critical value near 1000.",
+   "Concludes convection still occurs, less vigorously."
+  ],
+  "solution": "Ra scales as 1/viscosity, so 100 times larger viscosity gives Ra near 8 x 10^5. That remains far above the critical value near 10^3, so convection still occurs but with slower, less vigorous flow."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Typical upper-mantle viscosity?",
+   "back": "About 10^21 pascal-seconds, inferred from postglacial rebound and geoid modelling.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: mantle viscosity and creep"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What is the Rayleigh number of the mantle?",
+   "back": "Of order 10^7 to 10^8, far above critical near 10^3, so convection is vigorous and time-dependent.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: Rayleigh number and mantle convection"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Largest plate-driving force?",
+   "back": "Slab pull from dense sinking lithosphere; ridge push is secondary and drag may resist.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: plate driving forces"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "How is viscosity with depth constrained?",
+   "back": "Postglacial rebound relaxation and geoid fitting, giving increase into the lower mantle.",
+   "claimIds": [
+    "C05",
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: postglacial rebound and viscosity"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What is dynamic topography?",
+   "back": "Surface deflection of hundreds of metres over thousands of kilometres from mantle flow stresses.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: dynamic topography"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Evidence cited for plumes?",
+   "back": "Hotspot tracks, uplift, large igneous provinces, geochemistry, and slow tomographic anomalies.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: mantle plumes and hotspots"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why are ridges called passive?",
+   "back": "Mantle rises to fill the gap as plates separate; ridges do not mainly push plates apart.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: plates as thermal boundary layer"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Effect of 660 km phase transition on slabs?",
+   "back": "It can slow or stagnate slabs temporarily, but many slabs penetrate into the lower mantle.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: tomography of slabs at 660 km"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What happens in lithospheric delamination?",
+   "back": "Dense mantle lithosphere peels and sinks, causing uplift and magmatism above.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: lithospheric delamination"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why is mantle not liquid magma?",
+   "back": "It is solid rock creeping by crystal deformation; seismic S waves traverse it, proving rigidity.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: mantle viscosity and creep"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Plates in convection theory are best described as what part of the system?",
+   "options": [
+    "Crust only, with mantle lithosphere left behind",
+    "Rigid shells unrelated to mantle flow below at depth",
+    "Rafts floating passively on liquid magma seas",
+    "The cold upper thermal boundary layer itself"
+   ],
+   "answerIndex": 3,
+   "explanation": "Oceanic plates form, cool, and sink as boundary layer.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: plates as thermal boundary layer"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Postglacial rebound primarily constrains which mantle property?",
+   "options": [
+    "Magnetic polarity during the last reversal",
+    "Viscosity structure as a function of depth",
+    "Chemical composition of the outer core liquid",
+    "Age of the oldest oceanic crust preserved"
+   ],
+   "answerIndex": 1,
+   "explanation": "Relaxation rates after ice unloading measure viscosity.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: postglacial rebound and viscosity"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "A Rayleigh number near 10^8 compared with critical 10^3 implies convection is what?",
+   "options": [
+    "Impossible under present mantle conditions",
+    "Restricted to a thin layer near the surface",
+    "Vigorous and time-dependent, not marginal",
+    "Exactly at the threshold of beginning at depth"
+   ],
+   "answerIndex": 2,
+   "explanation": "Far supercritical values give vigorous flow.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: Rayleigh number and mantle convection"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Plate speed correlates most strongly with which boundary property?",
+   "options": [
+    "Area of continental crust carried by plate",
+    "Length of mid-ocean ridge bounding the plate",
+    "Length of subducting slab attached to plate",
+    "Number of hotspots located within the plate at depth"
+   ],
+   "answerIndex": 2,
+   "explanation": "Slab pull dominates torque balance.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: plate driving forces"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Dynamic topography differs from isostatic elevation because it is caused by what?",
+   "options": [
+    "Sediment loading in foreland basin systems",
+    "Erosion removing mass from mountain ranges",
+    "Density contrast between crust and mantle rock",
+    "Flow stresses from mantle convection below over geological time"
+   ],
+   "answerIndex": 3,
+   "explanation": "Mantle flow deflects the surface dynamically.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: dynamic topography"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Claiming a deep plume for a hotspot requires which kind of support?",
+   "options": [
+    "Converging tomographic, geochemical, and uplift evidence",
+    "Absence of earthquakes near the hotspot",
+    "A single volcanic island with basaltic lava flows",
+    "Warm weather recorded above the hotspot region"
+   ],
+   "answerIndex": 0,
+   "explanation": "Individual plume origins need multiple independent tests.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: plume origin debate"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Cold slabs are much stiffer than ambient mantle mainly because viscosity depends how on temperature?",
+   "options": [
+    "Inversely, falling as temperature falls in rock",
+    "Exponentially, rising sharply as temperature falls",
+    "Linearly, changing little across mantle temperatures",
+    "Not; viscosity is a constant property"
+   ],
+   "answerIndex": 1,
+   "explanation": "Arrhenius creep makes cold rock far more viscous.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: mantle viscosity and creep"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Whole-mantle convection is supported most directly by tomography showing what?",
+   "options": [
+    "Slabs crossing 660 km into the lower mantle",
+    "A completely uniform mantle velocity structure",
+    "No velocity anomalies anywhere in the mantle",
+    "Plumes stopping exactly at the Moho boundary"
+   ],
+   "answerIndex": 0,
+   "explanation": "Slab penetration argues against isolated layers.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: tomography of slabs at 660 km"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1",
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "turcotte-schubert-3e",
+   "note": "Convection, viscosity, and geodynamics theory"
+  },
+  {
+   "sourceId": "kearey-global-tectonics-3e",
+   "note": "Plate driving forces and hotspot tracks"
+  },
+  {
+   "sourceId": "earthscope-iris",
+   "note": "Tomographic imaging of slabs and upwellings"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "As of 2025, GNSS and tide-gauge records show postglacial uplift up to about 10 millimetres per year in formerly ice-covered Canada and Scandinavia.",
+   "asOf": "2025",
+   "sourceId": "earthscope-iris"
+  }
+ ]
+}

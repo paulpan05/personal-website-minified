@@ -1,0 +1,767 @@
+{
+ "id": "E36",
+ "slug": "cenozoic-earth-cooling-gateways-icehouse-onset",
+ "title": "Cenozoic Earth: cooling, gateways, icehouse onset",
+ "half": "earth",
+ "sectionId": "earth-d",
+ "sectionTitle": "D. Earth history",
+ "prereqs": [
+  "E08",
+  "E26"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "How did Earth cool from a warm greenhouse world into the present icehouse with polar ice caps?",
+ "summary": "From 66 million years ago to present, collisions raised Tibet and the Andes, ocean gateways opened and closed, carbon dioxide fell, Antarctica glaciated near 34 million years ago, and Northern Hemisphere ice sheets grew in the last few million years.",
+ "entry": {
+  "invitation": "Sixty-six million years ago there were palm trees near the poles. Today there are ice caps. The Cenozoic is the long cooling between those worlds.",
+  "whyItMatters": "Cenozoic cooling created modern ocean circulation, monsoons, grasslands, and ice ages, and its carbon dioxide-temperature relationship calibrates climate sensitivity. Gateway and uplift mechanisms are testable with isotope and sediment records.",
+  "shortAnswer": "The Cenozoic Era, 66 million years ago to present, began warm: Paleocene-Eocene Thermal Maximum near 56 million years ago saw rapid carbon release and warming of 5 to 8 degrees. Long-term cooling followed as carbon dioxide declined, driven in part by silicate weathering enhanced by Himalayan and Andean uplift after India-Asia and Andean collisions, and by changing ocean gateways. Opening of Drake Passage and Tasman gateway isolated Antarctica with a circumpolar current, and near 34 million years ago, at the Eocene-Oligocene transition, Antarctic ice sheets grew rapidly as carbon dioxide crossed a threshold near 750 parts per million in model estimates. Miocene warmth interrupted cooling, then late Miocene expansion of grasslands and C4 plants recorded drying and low carbon dioxide. Closure of the Panama gateway near 3 million years ago reorganized Atlantic circulation and moisture transport, and Northern Hemisphere ice sheets grew from about 2.7 million years ago, intensifying into Pleistocene glacial cycles. Benthic foraminiferal oxygen isotopes provide the continuous record of deep-ocean temperature and ice volume against which mechanisms are tested.",
+  "canSay": [
+   "Antarctic glaciation began near 34 million years ago at the Eocene-Oligocene transition.",
+   "Carbon dioxide decline, uplift weathering, and gateway changes together drove cooling.",
+   "Northern Hemisphere ice sheets are young, growing mainly in the last 2.7 million years."
+  ],
+  "shouldNotClaim": [
+   "That cooling was smooth and monotonic; warm intervals punctuated it.",
+   "That one gateway opening alone caused Antarctic glaciation, ignoring carbon dioxide threshold.",
+   "That the Paleocene-Eocene Thermal Maximum is an exact analogue for present change in rate and cause."
+  ],
+  "whereThisLands": "The Cenozoic turned a greenhouse planet into an icehouse through carbon, tectonics, and ocean circulation acting together over tens of millions of years."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "The Cenozoic spans 66 million years ago to present, Paleogene, Neogene, Quaternary."
+  },
+  {
+   "id": "C02",
+   "claim": "Paleocene-Eocene Thermal Maximum near 56 Ma warmed Earth 5 to 8 degrees rapidly."
+  },
+  {
+   "id": "C03",
+   "claim": "Long-term carbon dioxide decline drove Cenozoic cooling from greenhouse to icehouse."
+  },
+  {
+   "id": "C04",
+   "claim": "India-Asia collision and Himalayan uplift enhanced weathering and monsoon systems."
+  },
+  {
+   "id": "C05",
+   "claim": "Drake Passage and Tasman gateway opening isolated Antarctica oceanographically."
+  },
+  {
+   "id": "C06",
+   "claim": "Antarctic ice sheets grew rapidly near 34 Ma at the Eocene-Oligocene transition."
+  },
+  {
+   "id": "C07",
+   "claim": "Miocene warmth and later grassland expansion record climate and vegetation shifts."
+  },
+  {
+   "id": "C08",
+   "claim": "Panama gateway closure near 3 Ma reorganized Atlantic circulation and moisture transport."
+  },
+  {
+   "id": "C09",
+   "claim": "Northern Hemisphere glaciation intensified from about 2.7 Ma into Pleistocene cycles."
+  },
+  {
+   "id": "C10",
+   "claim": "Benthic oxygen isotopes record combined deep temperature and global ice volume."
+  },
+  {
+   "id": "C11",
+   "claim": "Carbon dioxide thresholds for glaciation are model estimates tested against proxies."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: carbon, uplift, gateways",
+   "bullets": [
+    {
+     "text": "Silicate weathering consumes carbon dioxide and delivers alkalinity to oceans, where carbonate burial completes removal. Uplift of fresh, fractured rock in the Himalayas and Andes, with strong monsoon rainfall, accelerates weathering, providing a tectonic thermostat that can lower carbon dioxide over millions of years if degassing does not keep pace.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Himalayan uplift, weathering and monsoons"
+      }
+     ]
+    },
+    {
+     "text": "Ocean gateways reroute heat and moisture: Drake Passage opening let the Antarctic Circumpolar Current flow, thermally isolating Antarctica, while Tethys closure and Panama closure redirected warm currents. Gateway effects amplify or trigger transitions but generally act with carbon dioxide change, not instead of it, in model experiments.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Drake Passage, Tasman gateway and circumpolar current"
+      }
+     ]
+    },
+    {
+     "text": "Carbon release at the Paleocene-Eocene Thermal Maximum, from methane hydrates, volcanism, or organic carbon, warmed climate and acidified oceans, recorded by a negative carbon isotope excursion. Recovery over about 100,000 years through weathering and burial measures Earth system carbon removal rates under warm conditions.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: Paleocene-Eocene Thermal Maximum proxy records"
+      }
+     ]
+    },
+    {
+     "text": "Ice-sheet growth is threshold behaviour: once summer temperatures and carbon dioxide fall enough for snow to survive, albedo feedback expands ice rapidly. Antarctic glaciation near 34 million years was geologically abrupt, within hundreds of thousands of years, after long Eocene preconditioning by cooling and gateway opening.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Eocene-Oligocene Antarctic glaciation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: isotopes, sediments, fossils",
+   "bullets": [
+    {
+     "text": "The Cenozoic Era spans 66 million years ago to the present and comprises the Paleogene, Neogene, and Quaternary periods. Benthic foraminiferal oxygen isotope records from ocean drilling show its stepwise change: Eocene warmth, Oligocene ice growth, Miocene fluctuations, and Pliocene-Pleistocene glacial cycles of increasing amplitude, with temperature and ice-volume effects separated using magnesium-calcium ratios and sea-level records.",
+     "claimIds": [
+      "C10",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: benthic oxygen isotope records"
+      },
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "topic: International Chronostratigraphic Chart, Cenozoic divisions"
+      }
+     ]
+    },
+    {
+     "text": "Antarctic margin sediments record ice-rafted debris and glacial erosion surfaces from the Eocene-Oligocene transition, while fossil leaves show Antarctic vegetation shifting from forest to tundra. Independent terrestrial and marine evidence agree on timing within dating uncertainty, strengthening the glaciation onset age near 34 million years.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Eocene-Oligocene Antarctic glaciation"
+      }
+     ]
+    },
+    {
+     "text": "Grassland expansion and C4 plant spread in late Miocene, recorded by carbon isotopes in paleosols and tooth enamel, indicate drying, seasonality, and low carbon dioxide favouring C4 photosynthesis. Mammal faunas adapted with high-crowned grazing teeth, linking climate, vegetation, and evolution in the fossil record.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: Miocene warmth, grasslands and C4 expansion"
+      }
+     ]
+    },
+    {
+     "text": "Panama closure is dated by marine fossil divergence between Caribbean and Pacific, sediment provenance, and circulation proxies near 3 million years ago, though shoaling began earlier. Resulting Gulf Stream strengthening carried moisture northward, possibly feeding Northern Hemisphere ice growth while salinifying the Atlantic.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Panama gateway closure and Atlantic circulation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative: temperatures, thresholds, rates",
+   "bullets": [
+    {
+     "text": "Benthic isotope values rose about 1.5 per mil at the Eocene-Oligocene transition, partitioned between deep-ocean cooling of several degrees and ice volume equivalent to tens of metres of sea level. Partition uncertainty remains because temperature proxies and sea-level estimates each carry errors of comparable size to the smaller term.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: benthic oxygen isotope records"
+      }
+     ]
+    },
+    {
+     "text": "Carbon dioxide proxy estimates fall from over 1000 parts per million in early Eocene to near 400 by Oligocene and 180 to 280 in Pleistocene glacial cycles, with proxy uncertainty often plus or minus 100 to 200 parts per million. Trends across methods agree better than absolute values at any single horizon. Present-day air, by contrast, exceeded 420 parts per million as of 2025.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+      }
+     ]
+    },
+    {
+     "text": "Paleocene-Eocene Thermal Maximum carbon release estimates range roughly 3000 to 7000 gigatonnes over thousands of years, warming 5 to 8 degrees, implying climate sensitivity consistent with other estimates. Release rate was likely slower than present fossil fuel emissions, a key difference when using it as an analogue.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: Paleocene-Eocene Thermal Maximum proxy records"
+      }
+     ]
+    },
+    {
+     "text": "Northern Hemisphere ice volume in Pleistocene maxima lowered sea level about 120 metres, with glacial cycles shifting from 41,000 year to roughly 100,000 year periodicity near 1 million years ago. Orbital forcing paces cycles, but ice-sheet and carbon feedbacks set amplitude, as later units develop.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Northern Hemisphere glaciation and Pleistocene cycles"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "text": "Relative importance of uplift weathering versus gateway opening versus declining degassing in Cenozoic cooling is still partitioned differently among models. Each mechanism has supporting proxies, and experiments disabling one at a time show none alone reproduces full cooling magnitude and timing.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+      }
+     ]
+    },
+    {
+     "text": "Carbon dioxide threshold for Antarctic glaciation near 750 parts per million comes from ice-sheet models with assumed geography and ocean heat transport. Different boundary conditions shift threshold by hundreds of parts per million, so threshold values must be quoted with model assumptions, not as universal constants.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: carbon dioxide thresholds for glaciation in models"
+      }
+     ]
+    },
+    {
+     "text": "Miocene Antarctic ice dynamics, including possible retreat during warmth near 15 million years ago and sea-level contributions, inform ice-sheet sensitivity but with dating and volume uncertainty. Claims about past collapse rates should state which sector and proxy, since East and West Antarctic behaviour differ.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: Miocene warmth, grasslands and C4 expansion"
+      }
+     ]
+    },
+    {
+     "text": "Cenozoic records calibrate climate sensitivity and carbon-cycle feedbacks, but boundary conditions, geography, vegetation, and rate of forcing differ from present. Analogue reasoning must specify which process transfers and which does not, rather than importing whole past climates as predictions.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Cenozoic temperature and ice volume curve",
+   "kind": "plot",
+   "spec": "Plot x axis age 66 to 0 Ma reversed, y axis benthic oxygen isotope per mil 0 to 5 increasing upward labelled colder and more ice, schematic curve, not plotted data: low in Eocene, step up at 34 Ma, Miocene variation, rise after 2.7 Ma with glacial oscillations. Events PETM 56, Eocene-Oligocene 34, Panama 3 Ma annotated.",
+   "alt": "Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic."
+  },
+  {
+   "id": "d2",
+   "title": "Gateway changes map",
+   "kind": "map",
+   "spec": "World map Mollweide projection, scale bar, north arrow, modern continents faint, arrows showing Drake Passage circumpolar flow, Panama closure blocking Pacific-Caribbean flow, Tethys closure, Himalaya and Andes uplift hatched, Antarctic ice cap white. Labels with approximate ages.",
+   "alt": "Gateways and uplift reorganized circulation and weathering as climate cooled."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Proxy trend analysis of cooling steps",
+  "code": "ages=[60,50,40,34,20,10,3,0]  # Ma\niso=[0.5,0.8,1.2,2.7,2.2,2.8,3.4,3.8]  # per mil illustrative benthic values\nfor i in range(1,len(ages)):\n    rate=(iso[i]-iso[i-1])/(ages[i-1]-ages[i])\n    print(f'{ages[i-1]}-{ages[i]} Ma change {iso[i]-iso[i-1]:+.1f} per mil, {rate:.2f} per Myr')",
+  "explanation": "Computes interval rates from illustrative isotope values to locate abrupt steps."
+ },
+ "practice": {
+  "title": "Identifying the glaciation step",
+  "prompt": "Benthic isotope values: 40 Ma = 1.2 per mil, 34 Ma = 2.7 per mil, 20 Ma = 2.2 per mil, 0 Ma = 3.8 per mil. Which interval shows the largest increase, and what event does it record?",
+  "checker": {
+   "type": "rubric"
+  },
+  "rubric": [
+   "Computes increases: 1.5, -0.5, and 1.6 per mil or rates per Myr.",
+   "Identifies 40 to 34 Ma step as abrupt glaciation onset when rate considered.",
+   "Names Eocene-Oligocene Antarctic glaciation near 34 Ma.",
+   "Notes isotope signal mixes temperature and ice volume."
+  ],
+  "solution": "Increases are 1.5 per mil over 6 Myr (40-34 Ma), -0.5 over 14 Myr, and 1.6 over 20 Myr. Per million years the 40-34 Ma step is by far fastest, recording Eocene-Oligocene Antarctic ice-sheet growth plus deep-ocean cooling; the isotope signal combines both."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "When did Antarctica glaciate?",
+   "back": "Near 34 million years ago at the Eocene-Oligocene transition, rapidly after long cooling.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Eocene-Oligocene Antarctic glaciation"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What was the PETM?",
+   "back": "Paleocene-Eocene Thermal Maximum near 56 Ma, rapid carbon release warming Earth 5 to 8 degrees.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "topic: Paleocene-Eocene Thermal Maximum proxy records"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "How does uplift cool climate?",
+   "back": "Fresh rock and monsoon rain accelerate silicate weathering, consuming carbon dioxide.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Himalayan uplift, weathering and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Drake Passage effect?",
+   "back": "Opened circumpolar flow thermally isolating Antarctica, aiding glaciation with falling CO2.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Drake Passage, Tasman gateway and circumpolar current"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Panama closure timing and effect?",
+   "back": "Near 3 Ma, strengthening Atlantic circulation and northward moisture transport.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Panama gateway closure and Atlantic circulation"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Northern Hemisphere ice sheets age?",
+   "back": "Grew mainly from about 2.7 million years ago into Pleistocene glacial cycles.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Northern Hemisphere glaciation and Pleistocene cycles"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Benthic isotope signal mixes what?",
+   "back": "Deep-ocean temperature and global ice volume, separated with additional proxies.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "topic: benthic oxygen isotope records"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "C4 grassland expansion indicates what?",
+   "back": "Late Miocene drying, seasonality, and low carbon dioxide favouring C4 photosynthesis.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "topic: Miocene warmth, grasslands and C4 expansion"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What drove long-term Cenozoic cooling?",
+   "back": "Declining atmospheric carbon dioxide, aided by uplift-enhanced weathering and changing ocean gateways, crossed glaciation thresholds.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why quote CO2 thresholds with models?",
+   "back": "Threshold depends on geography and ocean heat transport assumptions, shifting by hundreds of ppm.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: carbon dioxide thresholds for glaciation in models"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Antarctic ice-sheet growth near 34 Ma is recorded by which isotope shift?",
+   "options": [
+    "Lead isotopes matching Siberian Traps volcanism",
+    "Sulfur isotopes showing mass-independent fractionation",
+    "Carbon isotopes falling to zero in all oceans",
+    "Benthic oxygen isotopes rising about 1.5 per mil over millions of years"
+   ],
+   "answerIndex": 3,
+   "explanation": "The Eocene-Oligocene step marks cooling and ice growth.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Eocene-Oligocene Antarctic glaciation"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Himalayan uplift contributes to cooling mainly by accelerating which process?",
+   "options": [
+    "Photosynthesis in high-altitude desert ecosystems in the Cenozoic",
+    "Reflection of sunlight from exposed bedrock",
+    "Subduction of carbon dioxide into the core",
+    "Silicate weathering consuming atmospheric carbon dioxide"
+   ],
+   "answerIndex": 3,
+   "explanation": "Weathering is the long-term carbon sink.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Himalayan uplift, weathering and monsoons"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Drake Passage opening affected Antarctica primarily by doing what?",
+   "options": [
+    "Allowing circumpolar current to thermally isolate it",
+    "Blocking all ocean circulation in Southern Ocean in the Cenozoic",
+    "Connecting Antarctica directly to South America by a land bridge",
+    "Raising Antarctic elevation above the snowline"
+   ],
+   "answerIndex": 0,
+   "explanation": "Circumpolar flow reduced poleward heat transport.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Drake Passage, Tasman gateway and circumpolar current"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "The PETM carbon isotope excursion indicates release of what kind of carbon?",
+   "options": [
+    "Isotopically light carbon from methane or organic sources",
+    "Carbon created by nuclear reactions in sediments in that interval",
+    "Heavy carbon from deep mantle degassing only in the Cenozoic",
+    "Carbon with no isotopic signature over millions of years in the Atlantic"
+   ],
+   "answerIndex": 0,
+   "explanation": "Negative excursion fingerprints light carbon input.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "topic: Paleocene-Eocene Thermal Maximum proxy records"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Panama gateway closure near 3 Ma reorganized which ocean circulation?",
+   "options": [
+    "Indian Ocean circulation, reversing monsoon winds",
+    "Atlantic circulation, strengthening Gulf Stream flow",
+    "Arctic circulation, opening Northwest Passage route",
+    "Pacific circulation, stopping Kuroshio Current flow in the Pacific"
+   ],
+   "answerIndex": 1,
+   "explanation": "Closure redirected warm saline water northward.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "locator": "topic: Panama gateway closure and Atlantic circulation"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Benthic oxygen isotopes alone cannot separate which two contributions?",
+   "options": [
+    "Volcanic eruptions and asteroid impact events in that interval",
+    "Deep-ocean cooling and global ice-volume growth",
+    "Plate motion and magnetic field reversals in the Atlantic",
+    "River runoff and groundwater discharge fluxes in the Cenozoic"
+   ],
+   "answerIndex": 1,
+   "explanation": "Both cooling and ice growth raise isotope values.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "topic: benthic oxygen isotope records"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Late Miocene C4 expansion is evidence for which environmental shift?",
+   "options": [
+    "Rising carbon dioxide and ever-wetter climates in the Cenozoic",
+    "Ocean anoxia spreading across continental shelves in warm oceans",
+    "Global glaciation reaching tropical lowlands",
+    "Drying, seasonality, and low carbon dioxide levels"
+   ],
+   "answerIndex": 3,
+   "explanation": "C4 photosynthesis is favoured by low CO2 and seasonality.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "locator": "topic: Miocene warmth, grasslands and C4 expansion"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "The Cenozoic Era spans which interval and periods?",
+   "options": [
+    "34 million years ago to present: Oligocene through Quaternary",
+    "252 to 66 million years ago: Triassic, Jurassic, Cretaceous",
+    "66 million years ago to present: Paleogene, Neogene, Quaternary",
+    "539 to 252 million years ago: Cambrian through Permian"
+   ],
+   "answerIndex": 2,
+   "explanation": "The Cenozoic runs from the end-Cretaceous extinction to the present.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iugs-timescale",
+     "locator": "topic: International Chronostratigraphic Chart, Cenozoic divisions"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "ruddiman-climate-3e",
+   "note": "Cenozoic cooling, gateways, and glaciation"
+  },
+  {
+   "sourceId": "bradley-paleoclimatology-3e",
+   "note": "Proxy records of Cenozoic climate"
+  },
+  {
+   "sourceId": "iugs-timescale",
+   "note": "Cenozoic period and epoch boundary ages"
+  },
+  {
+   "sourceId": "noaa-ncei",
+   "note": "Geomagnetic models and climate records"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "As of 2025, atmospheric carbon dioxide exceeds 420 parts per million, above Pleistocene interglacial values near 280.",
+   "asOf": "2025",
+   "sourceId": "noaa-ncei"
+  }
+ ]
+}

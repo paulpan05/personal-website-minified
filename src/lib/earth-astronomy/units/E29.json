@@ -1,0 +1,767 @@
+{
+ "id": "E29",
+ "slug": "gravity-magnetics-heat-flow-tomography",
+ "title": "Gravity, magnetics, heat flow, tomography",
+ "half": "earth",
+ "sectionId": "earth-c",
+ "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "prereqs": [
+  "E28"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How do gravity, magnetic, heat-flow, and tomographic measurements image structure that seismic waves alone cannot?",
+ "summary": "Potential fields sense density and magnetization contrasts, heat flow senses thermal state, and seismic tomography maps three-dimensional velocity heterogeneity. Each method is non-unique alone; jointly they constrain crustal structure, mantle flow, and thermal evolution.",
+ "entry": {
+  "invitation": "Different instruments feel different properties of the same rock. Weigh it, magnetize it, take its temperature, and time waves through it, and the combined picture sharpens.",
+  "whyItMatters": "Resource exploration, basin analysis, and mantle dynamics all depend on these methods. Knowing their non-uniqueness is what separates a defensible subsurface model from a coloured map with a story attached.",
+  "shortAnswer": "Gravity anomalies measure lateral density contrasts: a buried dense body pulls slightly harder, producing anomalies of milligals against Earth's 980,000 milligal field. Magnetic anomalies measure magnetization, dominated by magnetite in crustal rocks, and map basement structure and oceanic stripe patterns. Heat flow, the product of thermal conductivity and geothermal gradient, averages about 65 milliwatts per square metre over continents and 100 over oceans, tracing cooling lithosphere and radiogenic crust. Seismic tomography inverts millions of travel-time residuals for three-dimensional velocity anomalies of a few percent, imaging slabs, plumes, and cratonic roots. Every one of these inversions is non-unique: many density distributions fit one gravity profile, and tomography smears structure along ray paths. Progress comes from joint interpretation, where a body must simultaneously satisfy gravity, magnetics, seismic velocity, heat flow, and geology. Resolution and uncertainty, stated as anomaly amplitude, wavelength, and depth trade-offs, are part of the result, not an afterthought.",
+  "canSay": [
+   "Gravity senses density contrast, magnetics sense magnetization, heat flow senses thermal state.",
+   "Potential-field inversion is inherently non-unique; depth and density trade off.",
+   "Tomography images velocity heterogeneity of a few percent, with resolution set by ray coverage."
+  ],
+  "shouldNotClaim": [
+   "That a gravity low uniquely identifies a specific rock type at a specific depth.",
+   "That tomographic red and blue colours are direct temperature measurements.",
+   "That heat flow at one borehole represents a whole tectonic province."
+  ],
+  "whereThisLands": "These methods work as a committee: each votes on structure, and only models satisfying all of them survive."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Gravity anomalies reflect lateral density contrasts and are measured in milligals after corrections."
+  },
+  {
+   "id": "C02",
+   "claim": "Free-air, Bouguer, and isostatic anomalies remove different effects and answer different questions."
+  },
+  {
+   "id": "C03",
+   "claim": "Magnetic anomalies reflect magnetization contrasts, chiefly magnetite content and remanence in crustal rocks."
+  },
+  {
+   "id": "C04",
+   "claim": "Oceanic magnetic stripes record seafloor spreading and geomagnetic reversals symmetrically about ridges."
+  },
+  {
+   "id": "C05",
+   "claim": "Heat flow equals conductivity times geothermal gradient and averages higher over oceans than continents."
+  },
+  {
+   "id": "C06",
+   "claim": "Continental heat flow correlates with crustal radiogenic heat production and tectonic age."
+  },
+  {
+   "id": "C07",
+   "claim": "Seismic tomography inverts travel-time residuals for three-dimensional velocity anomalies."
+  },
+  {
+   "id": "C08",
+   "claim": "Tomographic resolution depends on ray coverage, damping, and parameterization, causing smearing."
+  },
+  {
+   "id": "C09",
+   "claim": "Slabs appear as fast anomalies and plumes or hot regions as slow anomalies in tomography."
+  },
+  {
+   "id": "C10",
+   "claim": "Joint interpretation reduces non-uniqueness across gravity, magnetic, seismic, and thermal data."
+  },
+  {
+   "id": "C11",
+   "claim": "Satellite gravity and magnetics provide global coverage at long wavelengths complementing ground surveys."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: what each field senses",
+   "bullets": [
+    {
+     "text": "Gravity surveying measures tiny variations, typically tens of milligals, in a field of about 980,000 milligals. Corrections for latitude, elevation, terrain, and tides isolate anomalies caused by subsurface density contrasts, such as a sedimentary basin at 2400 kilograms per cubic metre against basement at 2700.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: gravity anomalies and density contrasts"
+      }
+     ]
+    },
+    {
+     "text": "Magnetic anomalies arise where rocks are magnetized, chiefly by magnetite, either induced by the present field or remanent from when they cooled or deposited. Anomalies of hundreds of nanoteslas over basement structures contrast with the main field of about 50,000 nanoteslas, and their shape depends on field inclination at the survey latitude.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: magnetic anomalies and magnetite"
+      }
+     ]
+    },
+    {
+     "text": "Heat flow is measured by combining borehole temperature gradients, commonly 20 to 30 degrees per kilometre in continents, with laboratory thermal conductivity near 2.5 watts per metre-kelvin. The product gives surface heat flow; correcting for groundwater flow, topography, and recent climate change is essential before interpreting deep thermal state.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: heat flow and geothermal gradient"
+      }
+     ]
+    },
+    {
+     "text": "Seismic tomography uses travel-time residuals: waves arriving early traversed fast material, late arrivals slow material. Inverting millions of residuals on a three-dimensional grid yields velocity perturbations, typically plus or minus 1 to 3 percent in the mantle, relative to a reference model such as PREM.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: seismic tomography data and residuals"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: anomalies and images",
+   "bullets": [
+    {
+     "text": "Bouguer anomaly maps show sedimentary basins as gravity lows and dense mafic intrusions as highs, guiding basin and mineral exploration. Isostatic residual anomalies, after removing a compensation model, highlight uncompensated loads such as young volcanic edifices or actively supported topography that flexural models must explain.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: free-air, Bouguer and isostatic anomalies"
+      }
+     ]
+    },
+    {
+     "text": "Oceanic magnetic stripes, symmetric about ridges and alternating in polarity, were decisive evidence for seafloor spreading. Their widths, combined with the reversal timescale, give spreading rates from about 1 to 10 centimetres per year half-rate, varying between oceans and through time in ways plate models must match.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: marine magnetic stripes and spreading rates"
+      }
+     ]
+    },
+    {
+     "text": "Heat flow declines with oceanic lithosphere age roughly as inverse square root of age, as cooling half-space models predict, from over 200 milliwatts per square metre near ridges to about 50 on old seafloor. Deviations at young ages reflect hydrothermal circulation removing heat that conductive probes miss.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: heat flow and geothermal gradient"
+      }
+     ]
+    },
+    {
+     "text": "Tomographic images show subducting slabs as fast, dipping sheets extending into the lower mantle in some regions and stagnating near 660 kilometres in others. Slow anomalies beneath hotspots such as Iceland and Hawaii extend deep in many models, though their continuity to the core-mantle boundary is debated.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: tomographic images of slabs and hotspots"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative: amplitudes, wavelengths, resolution",
+   "bullets": [
+    {
+     "text": "A spherical dense body of radius 1 kilometre with density contrast 300 kilograms per cubic metre, buried with centre 2 kilometres deep, produces a peak gravity anomaly near 2 milligals. Halving the contrast and enlarging the body can fit the same profile, the classic depth-density non-uniqueness of potential fields.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: gravity anomalies and density contrasts"
+      }
+     ]
+    },
+    {
+     "text": "Magnetic depth estimation uses anomaly wavelength: shallow sources give short-wavelength, high-amplitude anomalies, deep sources broad gentle ones. Curie depth, where temperature reaches about 580 degrees Celsius for magnetite, limits magnetic sources to the upper crust, typically 15 to 30 kilometres in continents.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: magnetic anomalies and magnetite"
+      }
+     ]
+    },
+    {
+     "text": "Tomographic damping choices trade anomaly amplitude against smoothness: strongly damped models underestimate slab velocity contrasts by factors of two or more. Checkerboard and spike resolution tests, recovering known synthetic patterns through the same inversion, are the standard way to state what a tomogram can and cannot show.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: tomographic resolution and damping tests"
+      }
+     ]
+    },
+    {
+     "text": "Global heat loss is about 47 terawatts, roughly half from radiogenic decay in crust and mantle and half from secular cooling, with wide uncertainty. Partitioning between mantle and core heat flow, the latter estimated at 5 to 15 terawatts, constrains dynamo power and mantle convection vigour.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: continental heat flow and radiogenic heat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "text": "Joint inversion is powerful but can import errors: forcing density to follow velocity through an assumed scaling will produce a consistent model even if the scaling is wrong for that lithology. Independent data should first be modelled separately, then compared, before any coupled inversion is trusted.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: non-uniqueness and joint interpretation"
+      }
+     ]
+    },
+    {
+     "text": "Satellite missions measure gravity at wavelengths longer than about 200 kilometres and magnetics from crustal sources after main-field removal. They excel at global patterns, ice-mass change, and ocean circulation, but cannot replace ground surveys for kilometre-scale exploration targets, a resolution limit set by orbital altitude.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "topic: satellite gravity and ice-mass products"
+      }
+     ]
+    },
+    {
+     "text": "Whether slow tomographic anomalies beneath hotspots are narrow plumes from the core-mantle boundary or broader, shallower features remains debated because vertical smearing mimics continuity. Resolution tests with synthetic plumes, and independent evidence from geochemistry and uplift history, are needed before claiming a deep origin.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earthscope-iris",
+       "locator": "topic: tomographic images of slabs and hotspots"
+      }
+     ]
+    },
+    {
+     "text": "Heat-flow data are sparse in oceans and biased toward accessible continental sites, so global means carry sampling uncertainty beyond instrument error. New measurements should target gaps and report corrections transparently, because a single uncorrected borehole value can mislead province-scale thermal models.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "topic: heat flow and geothermal gradient"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Gravity anomaly over a buried sphere",
+   "kind": "plot",
+   "spec": "Line plot: x axis horizontal distance -6 to +6 km, y axis gravity anomaly 0 to 2.5 mGal. Curves for sphere radius 1 km, contrast 300 kg/m3, centre depth 2 km peaking near 2.1 mGal, and a larger weaker body fitting nearly the same curve, dashed. Legend distinguishes models.",
+   "alt": "Different buried bodies can fit the same gravity profile; potential-field models are non-unique."
+  },
+  {
+   "id": "d2",
+   "title": "Tomographic section through a subduction zone",
+   "kind": "cross-section",
+   "spec": "Cross-section horizontal distance 0 to 2000 km, depth 0 to 1000 km. Colour scale velocity perturbation -3 to +3 percent, blue fast slab dipping to 660 km, red slow wedge and back-arc, grey where ray coverage poor masked. Depth lines at 410 and 660 km labelled.",
+   "alt": "Fast slabs and slow hot regions appear as percent-level velocity anomalies, masked where data cannot resolve structure."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Gravity anomaly of a buried sphere",
+  "code": "import math\nG=6.674e-11; R=1000.0; drho=300.0; z=2000.0\nmass=4/3*math.pi*R**3*drho\nfor x_km in (0,1,2,4):\n    x=x_km*1000.0\n    gz=G*mass*z/(x*x+z*z)**1.5  # m/s^2\n    print(x_km, f'{gz*1e5:.2f} mGal')",
+  "explanation": "Forward-models the peak and falloff of a sphere anomaly in milligals."
+ },
+ "practice": {
+  "title": "Heat flow from gradient and conductivity",
+  "prompt": "A borehole shows a geothermal gradient of 28 degrees Celsius per kilometre in rock of thermal conductivity 2.5 watts per metre-kelvin. Compute surface heat flow in milliwatts per square metre.",
+  "checker": {
+   "type": "numeric",
+   "expected": 70,
+   "tolerance": 2,
+   "unit": "mW/m2"
+  },
+  "rubric": [
+   "Uses heat flow equals conductivity times gradient.",
+   "Converts gradient to per metre correctly.",
+   "Reports about 70 milliwatts per square metre.",
+   "Notes corrections for groundwater or topography may apply."
+  ],
+  "solution": "Gradient 28 C/km = 0.028 K/m. Heat flow = 2.5 x 0.028 = 0.070 W/m2 = 70 mW/m2, before corrections for groundwater flow, topography, or surface temperature history."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What does a gravity anomaly measure?",
+   "back": "Lateral density contrasts, in milligals, after corrections for latitude, elevation, terrain, and tides.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: gravity anomalies and density contrasts"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Bouguer versus free-air anomaly?",
+   "back": "Bouguer removes topographic mass effect; free-air does not. Their difference reveals compensation by roots.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: free-air, Bouguer and isostatic anomalies"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What limits magnetic source depth?",
+   "back": "The Curie temperature near 580 C for magnetite; below it rocks lose magnetization, typically at 15 to 30 km.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: magnetic anomalies and magnetite"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Oceanic heat flow versus age?",
+   "back": "Declines roughly as inverse square root of age, from over 200 near ridges to about 50 mW/m2 on old seafloor.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: heat flow and geothermal gradient"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What does seismic tomography invert?",
+   "back": "Travel-time residuals from many paths, yielding three-dimensional velocity perturbations of a few percent.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: seismic tomography data and residuals"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why are potential-field models non-unique?",
+   "back": "Depth, size, and density or magnetization trade off to fit the same surface anomaly profile.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: non-uniqueness and joint interpretation"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "How is tomographic resolution tested?",
+   "back": "Checkerboard or spike tests: recover known synthetic patterns through the same inversion and compare.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: tomographic resolution and damping tests"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How does continental heat flow vary?",
+   "back": "It correlates with crustal radiogenic heat production and tectonic age: young, heat-producing crust has higher heat flow than old cratons.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: continental heat flow and radiogenic heat"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What do magnetic stripes record?",
+   "back": "Geomagnetic reversals frozen into spreading oceanic crust, symmetric about ridges, giving spreading rates.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: marine magnetic stripes and spreading rates"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why model datasets separately before joint inversion?",
+   "back": "Assumed scalings between properties can force consistency even when wrong; independent models reveal real disagreement.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: non-uniqueness and joint interpretation"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A gravity low over a sedimentary basin mainly reflects what property contrast?",
+   "options": [
+    "Basin fill more magnetic than surrounding basement at depth",
+    "Basin fill younger than surrounding basement rock",
+    "Basin fill less dense than surrounding basement rock",
+    "Basin fill hotter than surrounding basement rock"
+   ],
+   "answerIndex": 2,
+   "explanation": "Low-density sediment produces a negative anomaly.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: gravity anomalies and density contrasts"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Magnetic anomalies in crustal surveys are dominated by which mineral?",
+   "options": [
+    "Calcite, carrying induced magnetization in sediments at depth",
+    "Feldspar, carrying remanent magnetization in granite in the mantle",
+    "Quartz, carrying strong permanent magnetization",
+    "Magnetite, carrying induced and remanent magnetization"
+   ],
+   "answerIndex": 3,
+   "explanation": "Magnetite is the main magnetic carrier in most crustal rocks.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: magnetic anomalies and magnetite"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Heat flow is computed as the product of which two measured quantities?",
+   "options": [
+    "Rock density and seismic wave velocity together in the mantle",
+    "Thermal conductivity and geothermal temperature gradient",
+    "Porosity and groundwater flow velocity together at the surface",
+    "Magnetic susceptibility and field inclination together at depth"
+   ],
+   "answerIndex": 1,
+   "explanation": "Fourier conduction: q equals k times gradient.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: heat flow and geothermal gradient"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Tomographic damping that is too strong has which effect on slab anomalies?",
+   "options": [
+    "Improves resolution beyond ray coverage limits at depth",
+    "Underestimates their velocity contrast amplitude",
+    "Reverses fast anomalies into slow anomalies",
+    "Creates slabs where no data paths exist"
+   ],
+   "answerIndex": 1,
+   "explanation": "Damping smooths and shrinks recovered amplitudes.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: tomographic resolution and damping tests"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Oceanic magnetic stripe widths combined with reversal ages give what?",
+   "options": [
+    "Seafloor spreading rates away from the ridge",
+    "Age of the oldest continental crust on Earth at depth",
+    "Temperature of mantle beneath the spreading ridge",
+    "Depth of the oceanic crust beneath sediment in the mantle"
+   ],
+   "answerIndex": 0,
+   "explanation": "Distance divided by time gives spreading rate.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: marine magnetic stripes and spreading rates"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "In tomography, subducting slabs and hot upwellings appear respectively as what?",
+   "options": [
+    "Fast anomalies and slow anomalies in velocity",
+    "Slow anomalies and fast anomalies in velocity at depth",
+    "Magnetic highs and magnetic lows in field in the mantle",
+    "Gravity lows and gravity highs in density"
+   ],
+   "answerIndex": 0,
+   "explanation": "Cold slabs transmit waves faster; hot plume material is slower, by a few percent.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earthscope-iris",
+     "locator": "topic: tomographic images of slabs and hotspots"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Satellite gravity cannot replace ground surveys for small targets because of what?",
+   "options": [
+    "Ground surveys measure a different physical field",
+    "Small targets produce no gravity anomaly anywhere",
+    "Satellites cannot measure gravity directly",
+    "Orbital altitude limits shortest recoverable wavelength"
+   ],
+   "answerIndex": 3,
+   "explanation": "Signal from small shallow bodies attenuates with altitude.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-earthdata",
+     "locator": "topic: satellite gravity and ice-mass products"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Joint inversion risk arises mainly when which assumption is wrong?",
+   "options": [
+    "The units chosen for reporting anomaly values",
+    "The spherical shape used for Earth models",
+    "The scaling linking density to seismic velocity",
+    "The existence of gravity as a physical force"
+   ],
+   "answerIndex": 2,
+   "explanation": "Wrong property scaling forces a consistent but false model.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "topic: non-uniqueness and joint interpretation"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k6",
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "turcotte-schubert-3e",
+   "note": "Gravity, heat flow, and lithospheric thermal models"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Geophysical exploration of the interior"
+  },
+  {
+   "sourceId": "earthscope-iris",
+   "note": "Seismic data for tomography"
+  },
+  {
+   "sourceId": "kearey-global-tectonics-3e",
+   "note": "Magnetic stripes and oceanic structure"
+  },
+  {
+   "sourceId": "nasa-earthdata",
+   "note": "Satellite gravity (GRACE) and Earth-observation products"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "As of 2025, GRACE and GRACE-FO satellite gravity track ice-mass and water-storage change at long wavelengths.",
+   "asOf": "2025",
+   "sourceId": "nasa-earthdata"
+  }
+ ]
+}

@@ -1,0 +1,755 @@
+{
+ "id": "E42",
+ "slug": "rivers-channel-processes-sediment-transport",
+ "title": "Rivers: channel processes, sediment transport",
+ "half": "earth",
+ "sectionId": "earth-e",
+ "sectionTitle": "E. Surface processes and geomorphology",
+ "prereqs": [
+  "E15"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How does flowing water decide what sediment to move, what channel shape to build, and when to erode or deposit?",
+ "summary": "Rivers transport water and sediment under gravity, with discharge, slope, and grain size setting boundary shear stress and stream power. Channels adjust width, depth, slope, and pattern toward a balance between sediment supply and transport capacity. Rating curves, Manning resistance, and Shields threshold make that balance quantitative and testable at gauges.",
+ "entry": {
+  "invitation": "The same river that barely moves sand at low flow can roll boulders in a flood, because stress rises with depth and slope.",
+  "whyItMatters": "Rivers supply water, move most continental sediment to oceans, build floodplains, and create flood hazard. Channel response to dams, land use, and climate is predictable only through the transport mechanics, not from discharge alone.",
+  "shortAnswer": "Discharge, the volume of water passing a section per second, equals cross-sectional area times mean velocity. Velocity is resisted by bed and bank friction, summarized by the Manning equation relating velocity to hydraulic radius, slope, and roughness. The force water exerts on the bed is boundary shear stress, density times gravity times depth times slope; grains move when the dimensionless Shields stress exceeds a threshold near 0.03 to 0.06 for gravel. Fine sediment travels in suspension, sand and gravel as bedload rolling and saltating, and dissolved load moves invisibly. Transport capacity rises steeply with discharge, so rare floods do disproportionate geomorphic work. A channel tends toward equilibrium where capacity matches sediment supplied from upstream: excess supply causes aggradation and braiding, deficit causes incision and armoring. Meandering, braided, and straight patterns reflect slope, sediment calibre, bank strength, and vegetation. Gauges measure stage continuously and convert to discharge through a rating curve that shifts when the bed scours or fills.",
+  "canSay": [
+   "Compute discharge, Manning velocity, and boundary shear stress with units.",
+   "Use Shields threshold to judge whether grains of a size move.",
+   "Predict aggradation or incision from supply versus capacity."
+  ],
+  "shouldNotClaim": [
+   "Judge erosive power from discharge without slope and depth.",
+   "Treat a rating curve as permanent when the bed changes.",
+   "Assume the largest flood always does the most total work."
+  ],
+  "whereThisLands": "A river is a conveyor whose capacity is set by stress and power; channel form records the long-run balance between that capacity and sediment supply."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Discharge equals cross-sectional area times mean velocity and varies strongly with season and storms."
+  },
+  {
+   "id": "C02",
+   "claim": "Manning velocity increases with hydraulic radius and slope and decreases with roughness."
+  },
+  {
+   "id": "C03",
+   "claim": "Boundary shear stress equals fluid density times gravity times depth times slope."
+  },
+  {
+   "id": "C04",
+   "claim": "Grains move when Shields stress exceeds a threshold of roughly 0.03 to 0.06 for gravel beds."
+  },
+  {
+   "id": "C05",
+   "claim": "Sediment travels as dissolved load, suspended load, and bedload with different controls."
+  },
+  {
+   "id": "C06",
+   "claim": "Transport capacity rises nonlinearly with discharge, so floods do disproportionate work."
+  },
+  {
+   "id": "C07",
+   "claim": "Channels aggrade when supply exceeds capacity and incise when capacity exceeds supply."
+  },
+  {
+   "id": "C08",
+   "claim": "Meandering versus braided pattern reflects slope, sediment supply, calibre, and bank strength."
+  },
+  {
+   "id": "C09",
+   "claim": "Rating curves convert stage to discharge and shift with scour, fill, and vegetation."
+  },
+  {
+   "id": "C10",
+   "claim": "Stream power per unit width, density times gravity times discharge times slope over width, indexes erosive capacity."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanisms: flow, stress, and entrainment",
+   "bullets": [
+    {
+     "text": "Discharge Q equals cross-sectional area times mean velocity, in cubic metres per second. A modest river at 10 cubic metres per second and a great river at 10,000 differ not only in size but in the sediment calibre and floodplain width they can maintain.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "streamflow measurement"
+      }
+     ]
+    },
+    {
+     "text": "Flow resistance comes from grain roughness, bedforms, banks, vegetation, and bends. The Manning equation writes velocity as one over roughness coefficient times hydraulic radius to the two-thirds times slope to the one-half, in metric units, an empirical relation with stated limits.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "open-channel flow and Manning resistance"
+      }
+     ]
+    },
+    {
+     "text": "Boundary shear stress, the drag per unit bed area, equals water density times gravity times flow depth times energy slope. Two metres deep on a slope of 0.001 gives about 20 pascals, enough to move sand and fine gravel but not large cobbles.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "streamflow and sediment transport"
+      }
+     ]
+    },
+    {
+     "text": "Entrainment compares fluid stress with grain weight through the Shields number: shear stress divided by submerged grain weight per area. Motion begins near a Shields value of 0.03 to 0.06 for gravel, though hiding of small grains among large ones shifts individual thresholds.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "sediment transport and entrainment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: gauges, patterns, and deposits",
+   "bullets": [
+    {
+     "text": "Suspended load of silt and clay stays aloft by turbulence and can dominate total sediment mass, while bedload sand and gravel rolls, slides, and saltates near the bed. Dissolved load from weathering often rivals suspended load in low-relief, humid basins.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "streams and sediment load"
+      }
+     ]
+    },
+    {
+     "text": "Bedload transport formulas rise as excess Shields stress to roughly the three-halves power. Because stress rises with depth, doubling discharge can multiply transport many times, so channel form is shaped disproportionately by bankfull and larger floods.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "sediment transport and floods"
+      }
+     ]
+    },
+    {
+     "text": "Bankfull discharge, filling the channel to floodplain level, recurs roughly every one to two years in many alluvial rivers and does much of the shaping work. The very largest floods are powerful but rare, so total work peaks at moderate, frequent events.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "sediment transport and floods"
+      }
+     ]
+    },
+    {
+     "text": "Lane's balance states the equilibrium qualitatively: sediment load and grain size on one side, discharge and slope on the other. Raise supply and the channel aggrades or steepens; cut supply below a dam and clear water incises and armors the bed downstream.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "rivers and landscapes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reasoning: Manning, Shields, power",
+   "bullets": [
+    {
+     "text": "Meandering channels migrate by outer-bank erosion and inner-bank point-bar deposition, building scroll ridges and oxbow lakes. Cohesive, vegetated banks and moderate slope favour single-thread meanders that lengthen the path and reduce energy slope.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "river channel patterns"
+      }
+     ]
+    },
+    {
+     "text": "Braided channels split around unstable bars where sediment supply is high, banks are weak, and discharge varies strongly, as below glaciers and in arid flashy regimes. Anastomosing channels instead split around stable vegetated islands at low slope.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "river channel patterns"
+      }
+     ]
+    },
+    {
+     "text": "Stream gauges record stage, water-surface elevation, every few minutes, and a rating curve converts stage to discharge from direct current-meter or acoustic measurements. Scour during floods and fill afterward shift the curve, so discharge records carry documented uncertainty.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "NWIS stream gauge records"
+      }
+     ]
+    },
+    {
+     "text": "Velocity-area measurement divides a section into panels, measures depth and velocity in each, and sums panel discharges. Acoustic Doppler profilers now sample whole sections quickly, but moving beds and flood conditions still challenge accuracy at the highest flows.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "NWIS stream gauge records"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: equilibrium, floods, and human change",
+   "bullets": [
+    {
+     "text": "Unit stream power, density times gravity times discharge times slope divided by width, in watts per square metre, indexes capacity to erode and transport. Values below roughly 10 watts per square metre favour deposition, while hundreds can mobilize coarse gravel.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "stream power and sediment transport"
+      }
+     ]
+    },
+    {
+     "text": "Grain size downstream generally fines as slope declines and abrasion and selective transport remove coarse fractions, though tributary inputs and bedrock reaches interrupt the trend. The largest clasts in a deposit therefore estimate past competence, the maximum size moved.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "sediment transport and entrainment"
+      }
+     ]
+    },
+    {
+     "text": "Dams trap sediment and release clearer water, causing downstream incision, bank erosion, and delta starvation, while upstream deltas grow into reservoirs. Land-use change that raises runoff peaks or sediment supply pushes channels the opposite way, toward widening and aggradation.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "rivers and landscapes"
+      }
+     ]
+    },
+    {
+     "text": "Equilibrium is a tendency, not a fixed state. Channels store and release sediment in bars and floodplains over years to millennia, so a reach can aggrade during a sediment pulse from upstream landslides and incise later without any climate change.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "rivers and landscapes"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Rating curve and bankfull",
+   "kind": "plot",
+   "spec": "X stage h 0-5 m, y discharge Q 0-300 m3/s, log scale declared for y. Curve Q=18*(h-0.4)^1.8 for h>0.4. Pinned pairs (h,Q): (1.0,7.2), (2.0,41.9), (3.2,114.9), (4.0,180.6), (5.0,280.7). Mark bankfull stage 3.2 m, Q about 115 m3/s; shaded uncertainty band widening above highest measured point at h=4.0 m.",
+   "alt": "Stage converts to discharge through a fitted curve whose extrapolation is uncertain."
+  },
+  {
+   "id": "d2",
+   "title": "Channel pattern and Lane balance",
+   "kind": "cross-section",
+   "spec": "Three schematic channel cross-sections, common scale width 0-60 m, depth 0-6 m: meandering single thread 30 m wide, 4 m deep with point bar; braided threads 5-12 m wide, 1-2 m deep around bars across 60 m; incised armored channel 20 m wide, 6 m deep. Annotate supply versus capacity arrows and bank strength. Label schematic dimensions.",
+   "alt": "Schematic sections: pattern records supply, capacity, and bank resistance, not discharge alone."
+  }
+ ],
+ "practice": {
+  "title": "Will the gravel move?",
+  "prompt": "Flow depth is 2.0 m on slope 0.001. Compute boundary shear stress, then Shields number for 50 mm gravel (sediment density 2650 kg/m^3, water 1000). Compare with threshold 0.045 and decide if grains move.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.024,
+   "tolerance": 0.005,
+   "unit": "dimensionless Shields number"
+  },
+  "rubric": [
+   "Computes shear stress near 19.6 Pa",
+   "Uses submerged density difference 1650 kg/m3",
+   "Reports Shields number near 0.024",
+   "Concludes below threshold, grains generally immobile"
+  ],
+  "solution": "Tau = 1000 x 9.81 x 2.0 x 0.001 = 19.6 Pa. Shields = 19.6 / (1650 x 9.81 x 0.05) = 0.024, below about 0.045, so 50 mm gravel is generally not entrained at this flow."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Define discharge and its units.",
+   "back": "Volume per time, cubic metres per second, equal to cross-sectional area times mean velocity.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "streamflow measurement"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What does the Manning equation relate?",
+   "back": "Velocity to hydraulic radius, slope, and roughness coefficient n.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "open-channel flow and Manning resistance"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Formula for boundary shear stress?",
+   "back": "Density x gravity x depth x slope, in pascals.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "streamflow and sediment transport"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What is the Shields threshold for gravel?",
+   "back": "Dimensionless stress near 0.03-0.06 at incipient motion.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "sediment transport and entrainment"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Name the three sediment load types.",
+   "back": "Dissolved load, suspended load, and bedload.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "streams and sediment load"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why do floods do disproportionate work?",
+   "back": "Transport rises nonlinearly with excess stress as depth and discharge grow.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "sediment transport and floods"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Supply exceeds capacity: channel response?",
+   "back": "Aggradation, bar growth, possibly braiding and widening.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "rivers and landscapes"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What favours meandering over braiding?",
+   "back": "Cohesive vegetated banks, moderate slope, and lower sediment supply.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "river channel patterns"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why do rating curves shift?",
+   "back": "Bed scour and fill, vegetation, and channel change alter stage for a given discharge.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "NWIS stream gauge records"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Define unit stream power.",
+   "back": "Density x gravity x discharge x slope / width, watts per square metre.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "stream power and sediment transport"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Boundary shear stress for 2 m depth on slope 0.001 is about:",
+   "options": [
+    "20 pascals from density, gravity, depth, slope",
+    "2 pascals from depth divided by slope alone",
+    "200 pascals from velocity squared times width",
+    "0.2 pascals from roughness divided by discharge"
+   ],
+   "answerIndex": 0,
+   "explanation": "1000 x 9.81 x 2 x 0.001 is about 19.6 Pa.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "streamflow and sediment transport"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Grains begin moving when Shields stress exceeds roughly:",
+   "options": [
+    "3 to 6 for typical gravel beds always",
+    "0.0003 in every river regardless of size",
+    "Exactly 1.0 for sand, gravel, and boulders",
+    "0.03 to 0.06 for typical gravel beds"
+   ],
+   "answerIndex": 3,
+   "explanation": "Threshold Shields values are a few hundredths.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "sediment transport and entrainment"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "In the Manning equation, velocity increases with:",
+   "options": [
+    "Roughness and width, decreases with slope always",
+    "Sediment size alone, independent of depth",
+    "Hydraulic radius and slope; less roughness, faster",
+    "Water temperature alone, independent of gradient"
+   ],
+   "answerIndex": 2,
+   "explanation": "Smoother, deeper, steeper flow runs faster.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "open-channel flow and Manning resistance"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A dam releasing sediment-free water downstream typically causes:",
+   "options": [
+    "Rapid aggradation and delta growth downstream",
+    "Incision and bed armoring below the dam",
+    "Braiding from excess sediment supply there",
+    "Floodplain building from trapped sediment load"
+   ],
+   "answerIndex": 1,
+   "explanation": "Clear water has capacity exceeding supply.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "rivers and landscapes"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Bankfull discharge is geomorphically important because it:",
+   "options": [
+    "Occurs once in ten thousand years at most sites",
+    "Carries no sediment despite filling the channel",
+    "Is defined by the lowest flow of each year",
+    "Recurs often and fills the channel to floodplain"
+   ],
+   "answerIndex": 3,
+   "explanation": "Frequent near-bankfull flows shape channels.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "sediment transport and floods"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Braided channels are favoured by:",
+   "options": [
+    "High supply, weak banks, variable discharge",
+    "Cohesive vegetated banks and steady low supply",
+    "Very low slope with stable vegetated islands",
+    "Bedrock walls confining a single deep thread"
+   ],
+   "answerIndex": 0,
+   "explanation": "Supply and weak banks split the flow.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "river channel patterns"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "A rating curve converts measured stage into:",
+   "options": [
+    "Sediment grain size using bed samples only",
+    "Slope using surveyed water-surface profiles",
+    "Discharge using calibrated stage-discharge pairs",
+    "Roughness using vegetation height surveys"
+   ],
+   "answerIndex": 2,
+   "explanation": "Stage is the continuous record; Q is derived.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "NWIS stream gauge records"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Suspended load differs from bedload because it:",
+   "options": [
+    "Rolls and saltates only along the bed surface",
+    "Consists solely of dissolved weathering ions",
+    "Travels aloft supported by turbulence in flow",
+    "Moves only during the lowest annual flows"
+   ],
+   "answerIndex": 2,
+   "explanation": "Fine sediment stays suspended in turbulent water.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "streams and sediment load"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "dingman-hydrology-3e",
+   "note": "Quantitative hydrology"
+  },
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open mechanism treatment"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Landscape context"
+  },
+  {
+   "sourceId": "usgs",
+   "note": "Gauge data provenance"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Bankfull discharge recurs roughly every one to two years in many alluvial rivers",
+   "asOf": "2013 (Dingman 3rd ed.)",
+   "sourceId": "dingman-hydrology-3e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Manning velocity and Shields stress",
+  "code": "import math\nn=0.035; R=2.0; S=0.001\nv=(1/n)*R**(2/3)*S**0.5\ntau=1000*9.81*2.0*S\nfor d_mm in [1,10,50,100]:\n    d=d_mm/1000\n    shields=tau/((2650-1000)*9.81*d)\n    print(d_mm, round(shields,4))\nprint('velocity m/s', round(v,2), 'tau Pa', round(tau,1))",
+  "explanation": "Computes Manning velocity, bed shear stress, and Shields number across grain sizes."
+ }
+}
