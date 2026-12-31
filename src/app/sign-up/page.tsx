@@ -37,7 +37,9 @@ export default async function Page({
         <p>
           {cooking
             ? 'Recipes are free to browse signed out, and recipe editing is owner-only — an account does not enable editing. The same account also saves study progress on Study Hub.'
-            : 'An account saves and syncs progress across devices. Content stays free to browse signed out.'}
+            : surface === 'etch'
+              ? 'Progress already saves in this browser signed out. An account syncs it across devices and hosts. Lessons stay free to browse signed out.'
+              : 'An account saves and syncs progress across devices. Content stays free to browse signed out.'}
         </p>
       }
       backHref={

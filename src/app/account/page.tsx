@@ -28,7 +28,9 @@ export default async function Page() {
         <p>
           {cooking
             ? 'Your account is shared with Study Hub; on Cooking it only enables recipe editing for the owner.'
-            : 'Your account only saves and syncs progress.'}
+            : surface === 'etch'
+              ? 'Your account syncs Etch progress across devices and hosts; signed-out progress saves in this browser.'
+              : 'Your account only saves and syncs progress.'}
         </p>
       }
       backHref={

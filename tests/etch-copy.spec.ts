@@ -67,8 +67,11 @@ test("etch privacy is Etch-titled, Etch-scoped, and discloses analytics", async 
 		expect(html, host).not.toContain("clearing site data for the Study Hub");
 		// Per-host signed-out storage note.
 		expect(html, host).toContain("Browser storage is per host");
-		// F6: Cloudflare Web Analytics disclosed; no false denial.
-		expect(html, host).toContain("Cloudflare Web Analytics");
+		// F6 + re-audit: Web Analytics disclosed as zone-dependent
+		// (no beacon marker in live HTML Dec 30, 2026), network
+		// error reporting disclosed; no false denial either way.
+		expect(html, host).toContain("if enabled for the zone, its Web Analytics beacon");
+		expect(html, host).toContain("network-error-reporting headers");
 		expect(html, host).not.toContain("third-party analytics");
 	}
 });

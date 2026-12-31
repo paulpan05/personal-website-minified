@@ -168,9 +168,10 @@ export default async function Page() {
           ) : surface === 'etch' ? (
             <p>
               Etch is a visual microlearning site. You can browse lessons
-              without an account. An account (shared with Study Hub) is
-              only needed to save and sync lesson progress, resume
-              position, and daily-quiz attempts.
+              without an account, and lesson progress, resume position,
+              and quiz attempts save in this browser signed out. An
+              account (shared with Study Hub) is only needed to sync
+              that progress across devices and hosts.
             </p>
           ) : surface === 'apologetics' ? (
             <p>
@@ -200,22 +201,24 @@ export default async function Page() {
           )}
           <p>
             {cooking ? 'Cooking' : app} does not run advertising and
-{cooking ? (
+{(cooking || etch) ? (
             <>
-does not sell personal data, and the site itself adds no
+            does not sell personal data, and the site itself adds no
             analytics or advertising scripts. Cloudflare, which hosts
             and protects the site, may inject its own scripts at the
             edge — for example a bot-check/challenge script, and, if
             enabled for the zone, its Web Analytics beacon, which
             Cloudflare describes as privacy-focused performance
             measurement that does not use cookies or other
-            client-side storage for analytics — and may process
+            client-side storage for analytics — sends
+            network-error-reporting headers that direct browsers to
+            report network errors to Cloudflare, and may process
             network signals as described under “Email and service
             providers” below.
             </>
           ) : (
             <>
-does not sell personal data. Cloudflare, which hosts and
+            does not sell personal data. Cloudflare, which hosts and
             protects the site, injects its Web Analytics beacon into
             pages at the edge (see <a href="#analytics">Analytics</a>). Cloudflare describes it as
             privacy-focused performance measurement that does not use
@@ -329,7 +332,7 @@ does not sell personal data. Cloudflare, which hosts and
         <section id="analytics">
           <h2>Analytics</h2>
           <p>
-            {cooking
+            {(cooking || etch)
               ? 'Cloudflare may add its Web Analytics beacon to pages (a script from '
               : 'Pages load the Cloudflare Web Analytics beacon (a script from '}{' '}
             <code>static.cloudflareinsights.com</code>, added by Cloudflare

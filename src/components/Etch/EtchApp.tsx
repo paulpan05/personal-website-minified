@@ -17,6 +17,13 @@ import type { SectionContext, SectionState } from '@/components/Study/StudySecti
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import { dailyQuizItems } from '@/lib/big-ideas/content'
 import {
+  entryKey,
+  parseStoredQuizRun,
+  resolveQuizRun,
+  type QuizEntry,
+  type SavedQuizRun,
+} from '@/lib/big-ideas/quiz-run'
+import {
   BIG_IDEAS_LESSONS,
   BIG_IDEAS_TRACKS,
   lessonPath,
@@ -133,15 +140,6 @@ export function etchStreakDays(
   return [...days]
 }
 
-/** Skip link + main landmark id, on every Etch surface (F11). */
-function SkipLink() {
-  return (
-    <a className="etch-skip" href="#etch-main">
-      Skip to content
-    </a>
-  )
-}
-
 /**
  * Progress state with signed-out local fallback. Mirrors
  * useSectionState's contract, except a 503 (no database binding,
@@ -240,21 +238,34 @@ export function EtchHome() {
   const quizToday = ctx?.state.quizAttempts.filter(
     (a) => a.scope === 'daily' && a.created_at.slice(0, 10) === todayKey(),
   )
+  // The primary start action sits above the fold on phone and
+  // desktop (re-audit: explicit Start buttons were at y987/y944
+  // behind a locked daily quiz). Next = in-progress lesson first,
+  // else first unfinished, else review from the top.
+  const resumeOf = (lesson: VisualLesson) =>
+    Number(ctx?.state.settings[`big-ideas.resume.${lesson.id}`] ?? 0)
+  const nextLesson =
+    lessons.find(
+      (l) => !done.has(l.id) && resumeOf(l) > 0 && resumeOf(l) < l.cards.length,
+    ) ??
+    lessons.find((l) => !done.has(l.id)) ??
+    lessons[0]
 
   return (
-    <main className="etch-page" id="etch-main" tabIndex={-1}>
-      <SkipLink />
-      <header className="etch-header">
+    <main className="etch-page" id="main-content" tabIndex={-1}>
+      <header className="etch-header etch-header-compact">
         <p className="etch-eyebrow">Visual microlearning</p>
         <h1>Etch</h1>
         <p>
           Two-minute lessons where the diagram carries the explanation.
-          Every card cites a vetted source or is labeled synthesis. Browse freely — sign in only
-          to save and sync progress.
+          Every card cites a vetted source or is labeled synthesis.
+          Progress saves in this browser as you go — sign in only to
+          sync it across devices and hosts.
         </p>
         {streak !== null && streak > 0 && (
           <p className="etch-meta" role="status">
-            {streak}-day streak
+            {streak}-day streak — counts days you finish a lesson or a
+            quiz; merely opening a lesson does not count.
           </p>
         )}
         {error && (
@@ -265,6 +276,23 @@ export function EtchHome() {
         )}
       </header>
       <LocalMergePrompt />
+
+      {nextLesson && (
+        <section aria-label="Start here">
+          <h2 className="etch-topic etch-start-heading">
+            {done.has(nextLesson.id)
+              ? 'Review a lesson'
+              : resumeOf(nextLesson) > 0
+                ? 'Continue where you left off'
+                : 'Start here'}
+          </h2>
+          <LessonCard
+            lesson={nextLesson}
+            done={done.has(nextLesson.id)}
+            resume={resumeOf(nextLesson)}
+          />
+        </section>
+      )}
 
       <section className="etch-card etch-quiz-entry" aria-label="Daily quiz">
         <h2>{ctx && done.size === 0 ? 'Daily quiz — locked' : 'Daily quiz'}</h2>
@@ -307,9 +335,7 @@ export function EtchHome() {
                   key={lesson.id}
                   lesson={lesson}
                   done={done.has(lesson.id)}
-                  resume={Number(
-                    ctx?.state.settings[`big-ideas.resume.${lesson.id}`] ?? 0,
-                  )}
+                  resume={resumeOf(lesson)}
                 />
               ))}
             </div>
@@ -379,8 +405,7 @@ export function EtchTrack({
   const done = completedIds(ctx?.state.topics)
   const trackDone = track.lessons.filter((l) => done.has(l.id)).length
   return (
-    <main className="etch-page" id="etch-main" tabIndex={-1}>
-      <SkipLink />
+    <main className="etch-page" id="main-content" tabIndex={-1}>
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
@@ -401,6 +426,7 @@ export function EtchTrack({
           </p>
         )}
       </header>
+      <h2 className="etch-topic">Lessons</h2>
       <div className="etch-lesson-grid">
         {track.lessons.map((lesson) => (
           <LessonCard
@@ -541,8 +567,7 @@ export function EtchLesson({
 
   if (index === null) {
     return (
-      <main className="etch-page" id="etch-main" tabIndex={-1}>
-        <SkipLink />
+      <main className="etch-page" id="main-content" tabIndex={-1}>
         <p className="etch-meta" role="status">
           Loading lesson…
         </p>
@@ -565,8 +590,7 @@ export function EtchLesson({
   }
 
   return (
-    <main className="etch-page etch-lesson" id="etch-main" tabIndex={-1}>
-      <SkipLink />
+    <main className="etch-page etch-lesson" id="main-content" tabIndex={-1}>
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
@@ -680,53 +704,28 @@ export function EtchLesson({
 /* ------------------------------ Quiz ------------------------------- */
 
 /**
- * In-progress quiz persistence (audit F1). Position, picks, score
- * and the recorded flag live in localStorage under an Etch-local
- * key (not the shared section state: this is device-local session
- * state, and signed-in attempts still record through /api/state).
- * A saved run restores only for the same scope, same day (daily),
- * and same item set; a finished run restores its result with
- * recorded=true so refreshing the result never re-records.
- * Completed retakes do record a fresh attempt each time — home
- * shows the latest — but only via the explicit Retake reset.
+ * In-progress quiz persistence (audit F1; re-audit Dec 30, 2026).
+ * Position, picks, score and the recorded flag live in
+ * localStorage under an Etch-local key (not the shared section
+ * state: this is device-local session state, and signed-in
+ * attempts still record through /api/state). The run snapshots
+ * its questions by namespaced identity (lessonId:questionId —
+ * bare ids repeat across lessons) at start; for the daily quiz
+ * that same-day snapshot is authoritative, so completing another
+ * lesson (changing the draw pool) never erases or replaces an
+ * in-progress or completed attempt. Resolution/migration rules
+ * live in lib/big-ideas/quiz-run.ts. A finished run restores its
+ * result with recorded=true so refreshing never re-records;
+ * explicit Retake replays the same snapshot questions and
+ * records a fresh attempt.
  */
-interface SavedQuizRun {
-  day: string | null
-  itemIds: string[]
-  position: number
-  picks: Array<number | null>
-  score: number
-  recorded: boolean
-}
-
 function quizRunKey(scope: string): string {
   return `etch:quiz-run:v1:${scope}`
 }
 
-function loadQuizRun(scope: string): SavedQuizRun | null {
+function loadQuizRun(scope: string) {
   try {
-    const raw = window.localStorage.getItem(quizRunKey(scope))
-    if (!raw) return null
-    const parsed = JSON.parse(raw) as Partial<SavedQuizRun>
-    if (
-      !Array.isArray(parsed.itemIds) ||
-      !Array.isArray(parsed.picks) ||
-      typeof parsed.position !== 'number'
-    ) {
-      return null
-    }
-    return {
-      day: typeof parsed.day === 'string' ? parsed.day : null,
-      itemIds: parsed.itemIds.filter(
-        (id): id is string => typeof id === 'string',
-      ),
-      position: parsed.position,
-      picks: parsed.picks.map((pick) =>
-        typeof pick === 'number' ? pick : null,
-      ),
-      score: typeof parsed.score === 'number' ? parsed.score : 0,
-      recorded: parsed.recorded === true,
-    }
+    return parseStoredQuizRun(window.localStorage.getItem(quizRunKey(scope)))
   } catch {
     return null
   }
@@ -749,13 +748,22 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
     : undefined
   const scope = lesson ? `lesson:${lesson.id}` : 'daily'
   const done = useMemo(() => completedIds(ctx?.state.topics), [ctx])
-  const items = useMemo(
+  const draw = useMemo(
     () =>
       lesson
         ? lesson.quiz.map((item) => ({ lesson, item }))
         : dailyQuizItems(BIG_IDEAS_LESSONS, done, todayKey()),
     [done, lesson],
   )
+  // Snapshot adopted at restore (or the draw, snapshotted then):
+  // once a run starts, its questions are fixed for the scope, so
+  // a changed completed-lesson pool cannot swap them mid-run.
+  const [snapshot, setSnapshot] = useState<{
+    scope: string
+    items: QuizEntry[]
+  } | null>(null)
+  const items =
+    snapshot && snapshot.scope === scope ? snapshot.items : draw
   const [position, setPosition] = useState(0)
   const [picks, setPicks] = useState<Array<number | null>>([])
   const [recorded, setRecorded] = useState(false)
@@ -773,33 +781,28 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
   const finished = ready && items.length > 0 && position >= items.length
   const picked = picks[position] ?? null
 
-  // Restore a saved run once the item set is known (daily needs the
-  // completed-lesson set from ctx). Same scope + day + item ids or
-  // it starts fresh.
+  // Restore once ctx is known (daily draw needs the completed
+  // set). resolveQuizRun adopts the same-day snapshot over a
+  // recomputed draw; a fresh run snapshots today's draw now.
   useEffect(() => {
     if (ready || !ctx) return
-    const saved = loadQuizRun(scope)
-    const itemIds = items.map((entry) => entry.item.id)
-    const restorable =
-      saved !== null &&
-      items.length > 0 &&
-      (scope !== 'daily' || saved.day === todayKey()) &&
-      saved.itemIds.length === itemIds.length &&
-      saved.itemIds.every((id, i) => id === itemIds[i])
+    const resolved = resolveQuizRun({
+      scope,
+      lesson,
+      draw,
+      saved: loadQuizRun(scope),
+      today: todayKey(),
+      registry: BIG_IDEAS_LESSONS,
+    })
     const frame = requestAnimationFrame(() => {
-      if (restorable) {
-        setPosition(Math.min(Math.max(saved.position, 0), items.length))
-        setPicks(itemIds.map((_, i) => saved.picks[i] ?? null))
-        setRecorded(saved.recorded)
-      } else {
-        setPosition(0)
-        setPicks(itemIds.map(() => null))
-        setRecorded(false)
-      }
+      setSnapshot({ scope, items: resolved.items })
+      setPosition(resolved.position)
+      setPicks(resolved.picks)
+      setRecorded(resolved.recorded)
       setReadyScope(scope)
     })
     return () => cancelAnimationFrame(frame)
-  }, [ready, ctx, scope, items])
+  }, [ready, ctx, scope, lesson, draw])
 
   // Persist every change after restore, so refresh/leave resumes
   // mid-quiz and a finished result reloads as the result (F1).
@@ -807,7 +810,7 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
     if (!ready || items.length === 0) return
     saveQuizRun(scope, {
       day: scope === 'daily' ? todayKey() : null,
-      itemIds: items.map((entry) => entry.item.id),
+      itemKeys: items.map(entryKey),
       position,
       picks,
       score,
@@ -824,14 +827,14 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
     // Synchronous in-flight guard: ctx identity can change (state
     // reload) before the recorded state lands, re-running this
     // effect and double-posting the attempt.
-    const runKey = `${scope}:${items.map((e) => e.item.id).join(',')}:${score}`
+    const runKey = `${scope}:${items.map(entryKey).join(',')}:${score}`
     if (recordingRef.current === runKey) return
     recordingRef.current = runKey
     // Persist the flag synchronously, before the post, closing the
     // refresh-in-between double-record window.
     saveQuizRun(scope, {
       day: scope === 'daily' ? todayKey() : null,
-      itemIds: items.map((entry) => entry.item.id),
+      itemKeys: items.map(entryKey),
       position,
       picks,
       score,
@@ -847,7 +850,16 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
         if (!ok) {
           recordingRef.current = null
           const saved = loadQuizRun(scope)
-          if (saved) saveQuizRun(scope, { ...saved, recorded: false })
+          if (saved?.itemKeys) {
+            saveQuizRun(scope, {
+              day: saved.day,
+              itemKeys: saved.itemKeys,
+              position: saved.position,
+              picks: saved.picks,
+              score: saved.score,
+              recorded: false,
+            })
+          }
         }
       })
     return () => cancelAnimationFrame(frame)
@@ -862,8 +874,7 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
 
   if (!ctx && !error) {
     return (
-      <main className="etch-page" id="etch-main" tabIndex={-1}>
-        <SkipLink />
+      <main className="etch-page" id="main-content" tabIndex={-1}>
         <p className="etch-meta" role="status">
           Loading quiz…
         </p>
@@ -876,8 +887,7 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
   const completeLabel = lesson ? 'Lesson quiz complete' : 'Daily quiz complete'
 
   return (
-    <main className="etch-page etch-quiz" id="etch-main" tabIndex={-1}>
-      <SkipLink />
+    <main className="etch-page etch-quiz" id="main-content" tabIndex={-1}>
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
@@ -956,7 +966,7 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
           </p>
         </article>
       ) : (
-        <article className="etch-card" data-quiz-id={items[position].item.id}>
+        <article className="etch-card" data-quiz-id={entryKey(items[position])}>
           <p className="etch-meta">
             Question {position + 1} of {items.length} ·{' '}
             {items[position].lesson.title}

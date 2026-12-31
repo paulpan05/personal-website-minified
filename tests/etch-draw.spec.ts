@@ -29,8 +29,13 @@ function completedForPoolAtLeast(minPool: number): Set<string> {
 
 function overlapStats(done: Set<string>) {
 	const days = dayKeys(2027);
+	// Namespaced identity: bare ids repeat across lessons, so
+	// overlap measured on bare ids would count different
+	// questions as repeats (re-audit R9).
 	const draws = days.map((day) =>
-		dailyQuizItems(BIG_IDEAS_LESSONS, done, day).map((e) => e.item.id),
+		dailyQuizItems(BIG_IDEAS_LESSONS, done, day).map(
+			(e) => `${e.lesson.id}:${e.item.id}`,
+		),
 	);
 	let sharedTotal = 0;
 	let pairsSharing3Plus = 0;

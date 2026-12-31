@@ -357,7 +357,7 @@ export function SignInForm({
         {surface === 'cooking'
           ? 'No account needed to browse recipes — signing in only enables recipe editing for the owner.'
           : surface === 'etch'
-            ? 'No account needed for Etch lessons — signing in only saves and syncs your progress.'
+            ? 'No account needed for Etch lessons — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
             : surface === 'apologetics'
               ? 'No account needed to study apologetics — signing in only saves and syncs your progress.'
             : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
