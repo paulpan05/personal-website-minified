@@ -171,8 +171,13 @@ export async function generateMetadata(): Promise<Metadata> {
           entry.label.toLowerCase(),
         ).join(', ')}.`,
         type: 'website',
+        images: [SITE_OG_IMAGE],
       },
-      twitter: { card: 'summary', title: 'Study Hub' },
+      twitter: {
+        card: 'summary',
+        title: 'Study Hub',
+        images: [SITE_OG_IMAGE.url],
+      },
     }
   }
   return PERSONAL_METADATA

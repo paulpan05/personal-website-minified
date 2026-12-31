@@ -51,8 +51,6 @@ export function SurfaceNotFound({ host }: { host: string }) {
   return (
     <main
       className={cooking ? 'cooking-page' : writing ? 'writing-page' : 'content'}
-      id="main-content"
-      tabIndex={-1}
     >
       <header
         className={cooking ? 'cooking-header' : writing ? 'writing-header' : undefined}

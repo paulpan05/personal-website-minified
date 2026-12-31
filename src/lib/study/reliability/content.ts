@@ -171,7 +171,7 @@ export const PRACTICE: PracticePrompt[] = [
       RELIABILITY_SOURCES.ddia,
       RELIABILITY_SOURCES.awsReliability,
     ],
-    ...synth('Original quantitative capacity-model exercise synthesis for capacity-planning: hypothetical fleet figures; method per Art of Capacity Planning and DDIA Ch. 1.'),
+    ...synth('Original quantitative capacity-model exercise synthesis for capacity-planning: hypothetical fleet figures; method per Art of Capacity Planning and DDIA 2e Ch. 2.'),
   },
   {
     id: 'reliability-load-test-overload',

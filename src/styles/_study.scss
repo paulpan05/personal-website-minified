@@ -1861,9 +1861,21 @@ button.study-auth-inline {
 
 .study-study {
   // Opened-unit heading clears the sticky nav when scrolled to
-  // programmatically (F-05/F-06).
-  .study-unit-detail h3[id^='study-unit-heading-'] {
+  // programmatically (F-05/F-06). The heading is a sibling of
+  // .study-unit-detail, not inside it. Other focus/scroll targets
+  // on these pages get the same clearance.
+  .study-unit > h3[id^='study-unit-heading-'],
+  .study-practice-detail,
+  .study-verdict {
     scroll-margin-top: 5.5rem;
+  }
+
+  // Reference prose and source lists hold long unbroken API names
+  // (popcount/countl_zero/…) that must wrap on phones.
+  .study-lib-detail,
+  .study-lib-reference {
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   // Unbreakable citations/labels/tokens wrap instead of widening
@@ -1895,10 +1907,30 @@ button.study-auth-inline {
     }
   }
 
+  // Plan bar controls shrink and wrap on phones; label words are
+  // never split ("Pla/n") to make room for the long option text.
+  .study-plan label {
+    min-width: 0;
+    max-width: 100%;
+    flex-wrap: wrap;
+    overflow-wrap: normal;
+  }
+
   .study-plan select,
   .study-plan input {
     min-width: 0;
     max-width: 100%;
+  }
+
+  @media (max-width: 640px) {
+    .study-plan label {
+      width: 100%;
+    }
+
+    .study-plan select {
+      flex: 1 1 12rem;
+      width: 100%;
+    }
   }
 
   .study-plan-confirm {

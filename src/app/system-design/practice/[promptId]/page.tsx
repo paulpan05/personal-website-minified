@@ -4,6 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SystemDesignProblem } from '@/components/Study/SystemDesignSection'
 import { PRACTICE } from '@/lib/study/system-design/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -14,14 +15,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { promptId } = await params
   const prompt = PRACTICE.find((p) => p.id === promptId)
-  return {
+  return studyMetadata({
     title: prompt
       ? `${prompt.title} — System Design Practice — Study Hub`
       : `System Design Practice — Study Hub`,
     description: 'System design prompt, self-judged against a rubric.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: './' },
-  }
+    path: './',
+  })
 }
 
 export default async function SystemDesignProblemPage({

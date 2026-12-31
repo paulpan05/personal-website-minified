@@ -1,11 +1,12 @@
 'use client'
 
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
-import { useEffect, useRef, useState } from 'react'
+import { usePathname, useSearchParams } from 'next/navigation'
+import { Suspense, useEffect, useRef, useState } from 'react'
 import SiteNav from '@/components/SiteNav/SiteNav'
 import SiteFooter from '@/components/SiteFooter/SiteFooter'
 import { WRITING_PIECES } from '@/lib/writing/series'
+import { safeNextPath } from '@/lib/study/next-path'
 import type { MainSite, ParentSite } from '@/lib/study/hosts'
 import {
   NAV_ENTRIES,
@@ -105,14 +106,29 @@ function isActive(pathname: string, entry: NavEntry): boolean {
   return activeNavEntry(pathname)?.route === entry.route
 }
 
-function AccountLink() {
+/** Sign-in link carrying the full current path + query as `next`.
+ * On an auth page it never nests itself: the page's own `next` is
+ * reused, else plain /sign-in. */
+function SignInLink() {
   const pathname = usePathname()
+  const searchParams = useSearchParams()
+  const query = searchParams.toString()
+  const next = AUTH_ROUTES.includes(pathname)
+    ? safeNextPath(searchParams.get('next'))
+    : query
+      ? `${pathname}?${query}`
+      : pathname
+  return (
+    <Link
+      href={next ? `/sign-in?next=${encodeURIComponent(next)}` : '/sign-in'}
+    >
+      Sign in
+    </Link>
+  )
+}
+
+function AccountLink() {
   const [signedIn, setSignedIn] = useState<boolean | null>(null)
-  const [next, setNext] = useState(pathname)
-  useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
-    setNext(`${window.location.pathname}${window.location.search}`)
-  }, [pathname])
   useEffect(() => {
     void (async () => {
       try {
@@ -133,7 +149,9 @@ function AccountLink() {
   return signedIn ? (
     <Link href="/account">Account</Link>
   ) : (
-    <Link href={`/sign-in?next=${encodeURIComponent(next)}`}>Sign in</Link>
+    <Suspense fallback={<Link href="/sign-in">Sign in</Link>}>
+      <SignInLink />
+    </Suspense>
   )
 }
 

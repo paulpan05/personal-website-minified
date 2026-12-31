@@ -41,6 +41,7 @@ const RESUME_MIN_SEC = 10
 export function LecturePlayer({
   section,
   unitId,
+  title,
   lectures,
   fileUrl,
   progressItemId,
@@ -48,6 +49,8 @@ export function LecturePlayer({
 }: {
   section: StudySection
   unitId: string
+  /** Proper unit/track name, for the video's accessible label. */
+  title: string
   lectures: UnitLectures
   /** Override file URL builder (language library); defaults to lecture API. */
   fileUrl?: (file: string) => string
@@ -273,6 +276,7 @@ export function LecturePlayer({
         key={`${progressId}:${tier}:${scope}:${mediaToken ?? 'pending'}`}
         ref={videoRef}
         className="study-lecture-video"
+        aria-label={`${title} — ${tier === 'short' ? 'Short' : 'Deep-dive'} lecture video`}
         controls
         controlsList="nodownload"
         disablePictureInPicture

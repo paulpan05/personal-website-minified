@@ -13,6 +13,7 @@ import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { diffTokens, sourceHash } from '@/lib/study/judge-diff'
 import { codeDraftKind, draftStorageKey } from '@/lib/study/draft-logic'
 import { practiceRoute, type StudySection } from '@/lib/study/sections'
+import { recordVisit } from '@/lib/study/last-visit'
 import { onTabListKeyDown } from '@/components/Study/tablist'
 import {
   isJudgeLanguage,
@@ -267,6 +268,11 @@ export function CodeProblemPage({
 }) {
   const { ctx, error } = useSectionState(section)
   const exercise = exercises.find((e) => e.id === exerciseId)
+  const visitTitle = exercise?.title
+  useEffect(() => {
+    if (visitTitle)
+      recordVisit({ section, tab: 'practice', item: exerciseId, title: visitTitle })
+  }, [section, exerciseId, visitTitle])
   if (!exercise) return null
   const at = exercises.indexOf(exercise)
   const prev = exercises[at - 1]
@@ -293,6 +299,15 @@ export function CodeProblemPage({
       )}
     </div>
   )
+}
+
+/** A `?language=` deep link must not override a later switch on
+ * refresh: keep the URL aligned with the selection. */
+function alignLanguageParam(language: JudgeLanguage) {
+  const url = new URL(window.location.href)
+  if (!url.searchParams.has('language')) return
+  url.searchParams.set('language', language)
+  window.history.replaceState(null, '', url)
 }
 
 interface CodeDraft {
@@ -510,6 +525,7 @@ function ExerciseDetail({
 
   const revealReference = async () => {
     setConfirmReference(false)
+    if (language === 'cpp') setReferenceTab('cpp')
     const res = await fetch(
       `/api/judge?section=${section}&exerciseId=${encodeURIComponent(exercise.id)}`,
     )
@@ -617,6 +633,7 @@ function ExerciseDetail({
     // hydration when signed in, and never POSTs signed out (F-13).
     setLanguage(detailLanguage)
     window.localStorage.setItem(`study:${section}-language`, detailLanguage)
+    alignLanguageParam(detailLanguage)
   }
 
   const copyDetail = async () => {
@@ -656,7 +673,11 @@ function ExerciseDetail({
           You are signed out — Run, Check, and Submit all work, and
           verdicts are kept in this browser only.{' '}
           <Link
-            href={`/sign-in?next=${encodeURIComponent(practiceRoute(section, exercise.id))}`}
+            href={`/sign-in?next=${encodeURIComponent(
+              typeof window === 'undefined'
+                ? practiceRoute(section, exercise.id)
+                : `${practiceRoute(section, exercise.id)}${window.location.search}`,
+            )}`}
           >
             Sign in
           </Link>{' '}
@@ -703,6 +724,7 @@ function ExerciseDetail({
                 // language's draft (or its starter), never carries code.
                 setLanguage(next)
                 window.localStorage.setItem(`study:${section}-language`, next)
+                alignLanguageParam(next)
                 void ctx.post({
                   type: 'setSetting',
                   key: `${section}.language`,
@@ -781,7 +803,7 @@ function ExerciseDetail({
             <>
               {' '}
               <button type="button" onClick={() => setConfirmReference(true)}>
-                Reveal reference solution
+                Reveal reference solution (Python / C++ only)
               </button>
             </>
           )}
@@ -789,7 +811,12 @@ function ExerciseDetail({
         {confirmReference && (
           <p className="study-callout" role="alertdialog" aria-label="Confirm reference reveal">
             Reveal the reference solution? Try hints and another attempt
-            first if you want the practice value.{' '}
+            first if you want the practice value. References exist in
+            Python and C++ only
+            {language === 'python' || language === 'cpp'
+              ? ''
+              : ' — there is none for your selected language'}
+            .{' '}
             <button type="button" onClick={() => void revealReference()}>
               Yes, reveal
             </button>{' '}
@@ -835,6 +862,9 @@ function ExerciseDetail({
       {reference && (
         <div className="study-reference-solution">
           <h2>Reference solution</h2>
+          <p className="study-unit-meta">
+            Available in Python and C++ only.
+          </p>
           {reference.note && <p>{reference.note}</p>}
           <div className="study-unit-controls" role="tablist" aria-label="Reference language" onKeyDown={onTabListKeyDown}>
             {(['python', 'cpp'] as const).map((tab) => (
@@ -993,9 +1023,14 @@ function JudgeResultView({
   if (result.error) {
     return (
       <div role="status" className="study-verdict study-verdict-failed">
-        <p><strong>✗ {result.code ?? 'judge-error'}</strong> — {snapshot}</p>
+        <p>
+          <strong>
+            ✗ {result.code === 'empty-source' ? 'Empty source' : (result.code ?? 'judge-error')}
+          </strong>{' '}
+          — {snapshot}
+        </p>
         <p>{result.error}</p>
-        {onRetry && result.code !== 'cancelled' && (
+        {onRetry && result.code !== 'cancelled' && result.code !== 'empty-source' && (
           <button type="button" onClick={onRetry}>Retry</button>
         )}
       </div>

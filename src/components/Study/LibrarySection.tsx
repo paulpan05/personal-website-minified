@@ -2,6 +2,8 @@
 
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
+import { useEffect } from 'react'
+import { recordVisit } from '@/lib/study/last-visit'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import { formatLectureTime, libraryLecturesFor } from '@/lib/study/lectures'
 import { useVideoMetadataState } from '@/lib/study/use-video-metadata'
@@ -20,6 +22,7 @@ import {
 import { LIBRARY_TABLES } from '@/lib/study/library-tables'
 import { DSA_UNITS } from '@/lib/dsa/content'
 import LibraryAssessment from '@/components/Study/LibraryAssessment'
+import ReferenceSources from '@/components/Study/ReferenceSources'
 
 function unitTitle(unitId: string): string {
   return DSA_UNITS.find((u) => u.id === unitId)?.title ?? unitId
@@ -110,12 +113,7 @@ function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
       </ul>
       <h4>Idiom</h4>
       <p>{entry.idiom}</p>
-      <h4>Sources</h4>
-      <ul>
-        {entry.sources.map((s) => (
-          <li key={s}>{s}</li>
-        ))}
-      </ul>
+      <ReferenceSources sources={entry.sources} />
       <p className="study-unit-meta">
         Guarantee labels:{' '}
         {Object.entries(table.guaranteeLegend)
@@ -151,6 +149,20 @@ export default function LibrarySection() {
         ? (languages.find((l) => libraryLecturesFor(videoMetadata, family.id, l)) ??
           languages[0])
         : null
+
+  const visitLanguage = isLibraryLanguage(languageParam) ? languageParam : undefined
+  useEffect(() => {
+    recordVisit({
+      section: 'library',
+      family: family?.id,
+      language: visitLanguage,
+      title: family
+        ? visitLanguage
+          ? `${family.title} · ${LIBRARY_LANGUAGE_LABELS[visitLanguage]}`
+          : family.title
+        : undefined,
+    })
+  }, [family, visitLanguage])
 
   if (family && detailLanguage) {
     const lectures = libraryLecturesFor(videoMetadata, family.id, detailLanguage)
@@ -200,6 +212,7 @@ export default function LibrarySection() {
               <LecturePlayer
                 section="dsa"
                 unitId={family.id}
+                title={`${family.title}, ${LIBRARY_LANGUAGE_LABELS[detailLanguage]}`}
                 lectures={lectures}
                 fileUrl={(file) =>
                   libraryFileUrl(family.id, detailLanguage, file)

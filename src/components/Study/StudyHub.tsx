@@ -10,17 +10,26 @@ import {
   newCardAllowance,
 } from '@/lib/study/polish-logic'
 import { loadLocalState } from '@/lib/study/local-state'
+import { signedInProbe } from '@/lib/study/session-probe'
 import {
   GPU_PLATFORMS_DEF,
   LIBRARY_DEF,
   SECTION_REGISTRY,
-  isStudySection,
   practiceRoute,
   sectionDef,
   settingsPrefix,
   type StudySection,
 } from '@/lib/study/sections'
 import { parsePracticeDraftKind } from '@/lib/study/draft-logic'
+import {
+  destinationDetail,
+  destinationHref,
+  isVisitSection,
+  readDestination,
+  visitSectionDef,
+  type LastDestination,
+  type VisitSection,
+} from '@/lib/study/last-visit'
 import type { HubSectionData } from '@/components/Study/hub-sections'
 import {
   fetchVideoMetadataResult,
@@ -86,12 +95,15 @@ async function fetchSummary(
   content: HubSectionData,
 ): Promise<SectionResult> {
   try {
-    const res = await fetch(`/api/state?section=${section}`)
-    if (!res.ok && res.status !== 401 && res.status !== 403) {
+    // Signed out: summarize local progress without a 401 request.
+    const res =
+      (await signedInProbe()) === false
+        ? null
+        : await fetch(`/api/state?section=${section}`)
+    if (res && !res.ok && res.status !== 401 && res.status !== 403) {
       return { summary: null, error: 'server' }
     }
-    // Signed out: summarize local progress; content is public.
-    const body = (res.ok
+    const body = (res?.ok
       ? await res.json()
       : loadLocalState(section)) as Record<string, unknown> & {
       topics?: Array<{ status: string }>
@@ -196,7 +208,9 @@ export default function StudyHub({
     Partial<Record<StudySection, SectionResult>>
   >({})
   const [loaded, setLoaded] = useState(false)
-  const [lastTab, setLastTab] = useState<Record<string, string>>({})
+  const [destinations, setDestinations] = useState<
+    Partial<Record<VisitSection, LastDestination>>
+  >({})
   const [continueTarget, setContinueTarget] = useState<ContinueTarget | null>(
     null,
   )
@@ -221,20 +235,25 @@ export default function StudyHub({
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
-      const tabs: Record<string, string> = {}
-      for (const section of SECTION_REGISTRY) {
-        tabs[section.id] =
-          window.localStorage.getItem(`study:last-tab:${section.id}`) ?? ''
+      const found: Partial<Record<VisitSection, LastDestination>> = {}
+      const ids: VisitSection[] = [
+        ...SECTION_REGISTRY.map((s) => s.id),
+        GPU_PLATFORMS_DEF.id,
+        LIBRARY_DEF.id,
+      ]
+      for (const id of ids) {
+        const dest = readDestination(id)
+        if (dest) found[id] = dest
       }
-      setLastTab(tabs)
+      setDestinations(found)
 
       const draft = mostRecentDraft(data)
       const stored = window.localStorage.getItem('study:last-section')
-      const tabbed = SECTION_REGISTRY.map((s) => s.id).filter((s) => tabs[s])
-      const lastSection: StudySection | null = isStudySection(stored)
+      const visited = ids.filter((id) => found[id])
+      const lastSection: VisitSection | null = isVisitSection(stored)
         ? stored
-        : tabbed.length === 1
-          ? tabbed[0]
+        : visited.length === 1
+          ? visited[0]
           : null
       const lastVisitMs = lastSection
         ? Number(window.localStorage.getItem(`study:last-visit:${lastSection}`) ?? 0) || 0
@@ -246,13 +265,11 @@ export default function StudyHub({
         return
       }
       if (lastSection) {
-        const tab = tabs[lastSection]
+        const dest = found[lastSection]
         setContinueTarget({
-          href: `${sectionDef(lastSection).route}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`,
-          label: sectionDef(lastSection).label,
-          detail: tab
-            ? `Last visited · ${tab} tab`
-            : 'Last visited section',
+          href: dest ? destinationHref(dest) : visitSectionDef(lastSection).route,
+          label: visitSectionDef(lastSection).label,
+          detail: dest ? destinationDetail(dest) : 'Last visited section',
         })
       } else if (draft) {
         setContinueTarget(draft)
@@ -261,9 +278,9 @@ export default function StudyHub({
     return () => cancelAnimationFrame(frame)
   }, [data])
 
-  const sectionHref = (section: StudySection) => {
-    const tab = lastTab[section]
-    return `${sectionDef(section).route}${tab && tab !== 'today' ? `?tab=${tab}` : ''}`
+  const sectionHref = (section: VisitSection) => {
+    const dest = destinations[section]
+    return dest ? destinationHref(dest) : visitSectionDef(section).route
   }
 
   useEffect(() => {
@@ -402,7 +419,7 @@ export default function StudyHub({
         )}
         <article className="study-hub-card">
           <h2>
-            <Link href={GPU_PLATFORMS_DEF.route}>{GPU_PLATFORMS_DEF.label}</Link>
+            <Link href={sectionHref(GPU_PLATFORMS_DEF.id)}>{GPU_PLATFORMS_DEF.label}</Link>
           </h2>
           <p>{GPU_PLATFORMS_DEF.blurb}</p>
           {lectureCountsLine(
@@ -417,14 +434,14 @@ export default function StudyHub({
             </p>
           )}
           <p>
-            <Link href={GPU_PLATFORMS_DEF.route} className="study-hub-open">
+            <Link href={sectionHref(GPU_PLATFORMS_DEF.id)} className="study-hub-open">
               Open {GPU_PLATFORMS_DEF.label} →
             </Link>
           </p>
         </article>
         <article className="study-hub-card">
           <h2>
-            <Link href={LIBRARY_DEF.route}>{LIBRARY_DEF.label}</Link>
+            <Link href={sectionHref(LIBRARY_DEF.id)}>{LIBRARY_DEF.label}</Link>
           </h2>
           <p>{LIBRARY_DEF.blurb}</p>
           {lectureCountsLine(
@@ -437,7 +454,7 @@ export default function StudyHub({
             </p>
           )}
           <p>
-            <Link href={LIBRARY_DEF.route} className="study-hub-open">
+            <Link href={sectionHref(LIBRARY_DEF.id)} className="study-hub-open">
               Open {LIBRARY_DEF.label} →
             </Link>
           </p>

@@ -152,7 +152,7 @@ export const AI_SOURCES = {
   ),
   sculley: src(
     'Sculley et al., “Hidden Technical Debt in Machine Learning Systems,” NeurIPS 2015',
-    'https://proceedings.neurips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a155a3e6-Abstract.html',
+    'https://proceedings.neurips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html',
     'peer-reviewed paper',
   ),
   dataCompLm: src(

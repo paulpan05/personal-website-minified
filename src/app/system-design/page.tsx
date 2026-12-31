@@ -4,7 +4,8 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import SystemDesignSection from '@/components/Study/SystemDesignSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
-import { sectionPageTitle } from '@/lib/study/learner-text'
+import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
+import { UNITS } from '@/lib/study/system-design/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,12 +14,11 @@ export async function generateMetadata({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }): Promise<Metadata> {
-  return {
-    title: sectionPageTitle('System Design', await searchParams),
+  return studyMetadata({
+    title: sectionPageTitle('System Design', await searchParams, UNITS),
     description: 'System design study plan: storage, caching, queues, and consistency trade-offs, from named sources with citations.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: '/system-design' },
-  }
+    path: '/system-design',
+  })
 }
 
 export default async function SystemDesignStudyPage() {

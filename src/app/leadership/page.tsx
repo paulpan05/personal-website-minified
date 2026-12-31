@@ -4,7 +4,8 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import LeadershipSection from '@/components/Study/LeadershipSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
-import { sectionPageTitle } from '@/lib/study/learner-text'
+import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
+import { UNITS } from '@/lib/study/leadership/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,12 +14,11 @@ export async function generateMetadata({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }): Promise<Metadata> {
-  return {
-    title: sectionPageTitle('Leadership', await searchParams),
+  return studyMetadata({
+    title: sectionPageTitle('Leadership', await searchParams, UNITS),
     description: 'Senior scope and project leadership study plan from practitioner sources.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: '/leadership' },
-  }
+    path: '/leadership',
+  })
 }
 
 export default async function LeadershipStudyPage() {

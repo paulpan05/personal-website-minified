@@ -359,7 +359,7 @@ test("audit gates: cooking metadata, robots, sitemap, manifest, privacy, 404", a
 		expect(privacy, host).not.toContain("browsing recipes stores nothing");
 		// Skip link present; 404 has main + surface title + way back.
 		const hub = await (await request.get(`${ORIGIN}/`, { headers })).text();
-		expect(hub, host).toContain("Skip to content");
+		expect(hub, host).toContain("Skip to main content");
 		expect(hub, host).toContain('id="main-content"');
 		const missing = await request.get(`${ORIGIN}/nope-not-a-page`, {
 			headers,
@@ -373,7 +373,9 @@ test("audit gates: cooking metadata, robots, sitemap, manifest, privacy, 404", a
 		// cannot override Host, so render-check on localhost and
 		// title/status-check per cooking host above).
 		await page.goto(`${ORIGIN}/nope-not-a-page`);
-		await expect(page.locator("main#main-content")).toBeVisible();
+		await expect(page.locator("main")).toBeVisible();
+		// One skip-link target (it was duplicated on 404s).
+		await expect(page.locator("#main-content")).toHaveCount(1);
 		await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
 	}
 });
@@ -445,11 +447,11 @@ test("reaudit gates: Add demoted signed out, sign-in owner copy, privacy order, 
 			await request.get(`${ORIGIN}/privacy`, { headers })
 		).text();
 		expect(privacy.indexOf("Recipe data"), host).toBeGreaterThan(-1);
-		expect(privacy.indexOf("Recipe data"), host).toBeLessThan(
-			privacy.indexOf("Study data"),
+		expect(privacy.indexOf("<h2>Recipe data</h2>"), host).toBeLessThan(
+			privacy.indexOf("<h2>Study data</h2>"),
 		);
-		expect(privacy.indexOf("Signed-out and browser-local data"), host).toBeLessThan(
-			privacy.indexOf("Data stored for an account"),
+		expect(privacy.indexOf("<h2>Signed-out and browser-local data</h2>"), host).toBeLessThan(
+			privacy.indexOf("<h2>Data stored for an account</h2>"),
 		);
 		// Beacon wording claims neither presence nor absence.
 		expect(privacy, host).not.toContain(

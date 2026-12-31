@@ -4,6 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { AiProblem } from '@/components/Study/AiEngineeringSection'
 import { AI_EXERCISES, PRACTICE, UNITS } from '@/lib/study/ai-engineering/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -22,17 +23,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { itemId } = await params
   const item = findItem(itemId)
-  return {
+  return studyMetadata({
     title: item
       ? `${item.title} — AI Engineering Practice — Study Hub`
       : `AI Engineering Practice — Study Hub`,
-    description:
-      item?.kind === 'prompt'
+    description: item?.kind === 'prompt'
         ? 'AI engineering design/diagnosis prompt, self-judged against a rubric.'
         : 'AI engineering exercise, judged automatically; simulates the arithmetic on a CPU (no GPU/TPU in the judge).',
-    robots: { index: false, follow: false },
-    alternates: { canonical: './' },
-  }
+    path: './',
+  })
 }
 
 export default async function AiProblemPage({

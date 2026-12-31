@@ -8,6 +8,7 @@ import {
   type DraftKind,
   type DraftRecord,
 } from '@/lib/study/draft-logic'
+import { signedInProbe } from '@/lib/study/session-probe'
 
 export type DraftStatus =
   | 'loading'
@@ -143,6 +144,10 @@ export function useDraft<T>(options: {
       let remoteOk = false
       let signedOut = false
       try {
+        if ((await signedInProbe()) === false) {
+          signedOut = true
+          throw new Error('signed out')
+        }
         const params = new URLSearchParams({ kind, itemId, language })
         const res = await fetch(`/api/drafts?${params}`)
         if (res.status === 401) {

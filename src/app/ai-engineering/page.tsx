@@ -4,7 +4,8 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import AiEngineeringSection from '@/components/Study/AiEngineeringSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
-import { sectionPageTitle } from '@/lib/study/learner-text'
+import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
+import { UNITS } from '@/lib/study/ai-engineering/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,12 +14,11 @@ export async function generateMetadata({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }): Promise<Metadata> {
-  return {
-    title: sectionPageTitle('AI Engineering', await searchParams),
+  return studyMetadata({
+    title: sectionPageTitle('AI Engineering', await searchParams, UNITS),
     description: 'AI/ML systems study plan from published papers: training parallelism, serving, retrieval, evaluation, agents, and data pipelines.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: '/ai-engineering' },
-  }
+    path: '/ai-engineering',
+  })
 }
 
 export default async function AiEngineeringStudyPage() {

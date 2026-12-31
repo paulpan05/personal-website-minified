@@ -5,6 +5,10 @@ import { useRouter, useSearchParams } from 'next/navigation'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { hasLocalProgress, mergeLocalProgress } from '@/lib/study/local-state'
 import { safeNextPath } from '@/lib/study/next-path'
+import {
+  signInErrorCallback,
+  signInErrorMessage,
+} from '@/lib/study/auth-errors'
 
 /** One-shot message carried across the post-auth navigation (F-18). */
 export function setAuthFlash(message: string) {
@@ -160,7 +164,13 @@ function GoogleButton({ next = '/' }: { next?: string }) {
       const res = await fetch('/api/auth/sign-in/social', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ provider: 'google', callbackURL: safeNextPath(next) ?? '/' }),
+        body: JSON.stringify({
+          provider: 'google',
+          callbackURL: safeNextPath(next) ?? '/',
+          // Cancel/failure returns to sign-in with `next` kept,
+          // never silently to the home page.
+          errorCallbackURL: signInErrorCallback(safeNextPath(next) ?? '/'),
+        }),
       })
       const data = (await res.json().catch(() => ({}))) as {
         url?: string
@@ -238,11 +248,7 @@ export function SignInForm({
   const [email, setEmail] = useRememberedEmail()
   const [password, setPassword] = useState('')
   const verifyError = searchParams.get('error')
-  const [error, setError] = useState(
-    verifyError
-      ? 'Email verification failed — that link is invalid or expired. Resend a verification email below, then use the newest link.'
-      : '',
-  )
+  const [error, setError] = useState(signInErrorMessage(verifyError))
   const [notice, setNotice] = useState('')
   const [localProgress, setLocalProgress] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -409,7 +415,7 @@ export function SignUpForm({
         <p className="study-callout" role="status">
           Check your inbox to verify your email, then sign in.
           {surface !== 'cooking'
-            ? ' Progress you made signed out merges into your account at sign-in.'
+            ? ' After you sign in you will be asked before progress you made signed out merges into your account.'
             : ''}
         </p>
         <p className="study-unit-meta">

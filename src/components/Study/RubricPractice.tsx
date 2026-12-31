@@ -8,7 +8,8 @@ import {
   useSectionState,
   type SectionContext,
 } from '@/components/Study/StudySection'
-import { practiceRoute } from '@/lib/study/sections'
+import { isStudySection, practiceRoute } from '@/lib/study/sections'
+import { recordVisit } from '@/lib/study/last-visit'
 import { rubricGateStatus } from '@/lib/study/rubric-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import { rubricDraftKind } from '@/lib/study/draft-logic'
@@ -692,6 +693,11 @@ export function RubricProblemPage({
 }) {
   const { ctx, error } = useSectionState(section)
   const prompt = prompts.find((p) => p.id === promptId)
+  const visitTitle = prompt?.title
+  useEffect(() => {
+    if (visitTitle && isStudySection(section))
+      recordVisit({ section, tab: 'practice', item: promptId, title: visitTitle })
+  }, [section, promptId, visitTitle])
   if (!prompt) return null
   const at = prompts.indexOf(prompt)
   const prev = prompts[at - 1]

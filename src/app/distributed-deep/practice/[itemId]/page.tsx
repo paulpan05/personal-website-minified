@@ -4,6 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { DistributedDeepProblem } from '@/components/Study/DistributedDeepSection'
 import { DISTRIBUTED_EXERCISES, PRACTICE, UNITS } from '@/lib/study/distributed-deep/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -22,17 +23,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { itemId } = await params
   const item = findItem(itemId)
-  return {
+  return studyMetadata({
     title: item
       ? `${item.title} — Distributed Deep Practice — Study Hub`
       : `Distributed Deep Practice — Study Hub`,
-    description:
-      item?.kind === 'prompt'
+    description: item?.kind === 'prompt'
         ? 'Distributed systems comparison/design prompt, self-judged against a rubric.'
         : 'Judged deterministic distributed-systems simulation/checker exercise.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: './' },
-  }
+    path: './',
+  })
 }
 
 export default async function DistributedDeepProblemPage({

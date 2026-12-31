@@ -1,3 +1,4 @@
+import { socialMetadata, surfaceManifest } from '@/lib/study/page-meta'
 import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
@@ -32,7 +33,12 @@ export async function generateMetadata(): Promise<Metadata> {
       surface === 'cooking'
         ? { index: false, follow: false }
         : { index: true, follow: true },
-    openGraph: { title: `Privacy Policy · ${app}`, description },
+    ...socialMetadata({
+      title: `Privacy Policy · ${app}`,
+      description,
+      path: '/privacy',
+      manifest: surfaceManifest(surface),
+    }),
   }
 }
 

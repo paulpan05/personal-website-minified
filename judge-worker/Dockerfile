@@ -20,6 +20,12 @@ RUN apt-get update \
       ca-certificates \
  && rm -rf /var/lib/apt/lists/*
 
+# Prebuild the Go stdlib (as root, so the judge user cannot modify it)
+# with the same flags and env server.js compiles with.
+RUN CGO_ENABLED=0 GO111MODULE=off GOTOOLCHAIN=local GOCACHE=/opt/gocache \
+      go build -trimpath std \
+ && chmod -R a-w,a+rX /opt/gocache
+
 RUN useradd --create-home --uid 10001 judge
 WORKDIR /app
 COPY server.js /app/server.js

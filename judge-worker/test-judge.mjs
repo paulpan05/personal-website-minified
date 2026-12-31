@@ -1,6 +1,6 @@
 // Local verification: boots server.js on a scratch port, submits cases,
 // asserts verdicts. Run: node test-judge.mjs   (needs g++, python3, node)
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -137,6 +137,13 @@ try {
     r.json.firstFailure.stdin.length === 4000 && r.json.firstFailure.stdinTruncated === true &&
     r.json.firstFailure.expectedStdout.length === 4000 && r.json.firstFailure.expectedTruncated === true,
     { len: r.json.firstFailure?.stdin.length });
+
+  // Go compiles with -trimpath against the (optional) seeded cache.
+  if (spawnSync("go", ["version"]).status === 0) {
+    r = await judge({ mode: "run", language: "go",
+      source: 'package main\nimport "fmt"\nfunc main() { fmt.Println(7) }\n', stdin: "" });
+    check("go run ok", r.json.status === "ok" && r.json.stdout.trim() === "7", r.json);
+  }
 } finally {
   server.kill("SIGTERM");
 }

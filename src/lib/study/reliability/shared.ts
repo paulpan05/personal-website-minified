@@ -12,7 +12,7 @@ import type {
  * (eds.), Site Reliability Engineering (O'Reilly, 2016) and The
  * Site Reliability Workbook (O'Reilly, 2018) — both already in the
  * source registry; Kejariwal & Allspaw, The Art of Capacity
- * Planning, 2nd ed. (O'Reilly, 2017); Kleppmann, DDIA Ch. 1;
+ * Planning, 2nd ed. (O'Reilly, 2017); Kleppmann, DDIA 2e Ch. 2;
  * Gregg, Systems Performance, 2nd ed. (Pearson, 2020); Nygard,
  * Release It!, 2nd ed. (Pragmatic Bookshelf, 2018); Basiri et al.,
  * "Chaos Engineering," IEEE Software 33(3), 2016; Storment &
@@ -61,7 +61,7 @@ export const RELIABILITY_SOURCES = {
     'practitioner book (assigned)',
   ),
   ddia: src(
-    'Designing Data-Intensive Applications, 2nd edition (Kleppmann & Riccomini, O’Reilly) — Ch. 1 assigned',
+    'Designing Data-Intensive Applications, 2nd edition (Kleppmann & Riccomini, O’Reilly) — Ch. 2 assigned',
     'https://www.oreilly.com/library/view/designing-data-intensive/9781098119058/',
     'canonical textbook (assigned)',
   ),
