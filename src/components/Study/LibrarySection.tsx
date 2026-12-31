@@ -39,7 +39,7 @@ function TableRows({ title, rows }: { title: string; rows: LibraryTableRow[] }) 
   return (
     <>
       <h4>{title}</h4>
-      <p className="study-table-hint">Table: all columns fit — scroll sideways if text is enlarged.</p>
+      <p className="study-table-hint">Table: scroll sideways to see all columns.</p>
       <div className="study-lib-table-wrap">
         <table className="study-lib-table">
           <thead>

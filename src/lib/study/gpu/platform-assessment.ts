@@ -166,16 +166,30 @@ function build(): { cards: Flashcard[]; quiz: QuizQuestion[] } {
       // short failure-mode text among idiom/order/facility prose.
       const pitfall = table.entry.pitfalls[0]
       if (pitfall) {
+        // Punctuation-only variants of the key (e.g. hyphenated vs
+        // spaced) are the same answer; never offer both.
+        const norm = (s: string) =>
+          s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
         const others = GPU_PLATFORMS.filter((p) => p !== platform)
           .map((p) => GPU_PLATFORM_TABLES[family.id]?.[p]?.entry.pitfalls[0])
-          .filter((p): p is string => Boolean(p) && p !== pitfall)
+          .filter(
+            (p): p is string => Boolean(p) && norm(p) !== norm(pitfall),
+          )
           .sort(
             (a, b) =>
               Math.abs(a.length - pitfall.length) -
                 Math.abs(b.length - pitfall.length) ||
               a.localeCompare(b),
           )
-        const distractors = [...new Set(others)].slice(0, 3)
+        const seen = new Set<string>()
+        const distractors = others
+          .filter((o) => {
+            const n = norm(o)
+            if (seen.has(n)) return false
+            seen.add(n)
+            return true
+          })
+          .slice(0, 3)
         const correctIdx = (family.id.length * 2 + platform.length) % 4
         const options = [...distractors]
         options.splice(correctIdx, 0, pitfall)

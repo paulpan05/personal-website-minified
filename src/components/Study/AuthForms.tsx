@@ -355,9 +355,17 @@ export function SignInForm({
         </p>
       )}
       <p className="study-unit-meta">
-        <Link href="/forgot-password">Forgot password?</Link> ·{' '}
-        <Link href="/verify-email">Resend verification email</Link> ·{' '}
-        New here? <Link href="/sign-up">Create an account</Link>
+        <Link href={`/forgot-password?next=${encodeURIComponent(next)}`}>
+          Forgot password?
+        </Link>{' '}
+        ·{' '}
+        <Link href={`/verify-email?next=${encodeURIComponent(next)}`}>
+          Resend verification email
+        </Link>{' '}
+        · New here?{' '}
+        <Link href={`/sign-up?next=${encodeURIComponent(next)}`}>
+          Create an account
+        </Link>
       </p>
       <p className="study-unit-meta">
         {surface === 'cooking'

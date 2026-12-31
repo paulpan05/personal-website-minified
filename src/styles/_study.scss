@@ -1990,10 +1990,11 @@ button.study-auth-inline {
       width: 100%;
     }
 
-    // Reference tables fit the phone width: narrower columns and
-    // wrapping badges instead of a 640px pan (F-29).
+    // Reference tables keep readable columns on phones and pan
+    // sideways in their wrap; crushing to viewport width wraps
+    // guarantee pills mid-word (external audit 2026-12-31).
     .study-lib-table {
-      min-width: 0;
+      min-width: 560px;
       font-size: 0.8125rem;
 
       th,
@@ -2003,7 +2004,7 @@ button.study-auth-inline {
     }
 
     .study-lib-guarantee {
-      white-space: normal;
+      white-space: nowrap;
     }
 
     .study-table-hint {

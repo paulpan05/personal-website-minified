@@ -384,3 +384,22 @@ test("hub copy is auth-aware in both session states", async ({ page }) => {
 		page.getByRole("link", { name: /^sign in$/i }).first(),
 	).toBeVisible();
 });
+
+test("gpu platform quiz options are never punctuation duplicates", async () => {
+	const { GPU_PLATFORM_QUIZ } = await import(
+		"../src/lib/study/gpu/platform-assessment"
+	);
+	const norm = (s: string) =>
+		s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+	for (const q of GPU_PLATFORM_QUIZ) {
+		const seen = q.options.map(norm);
+		expect(new Set(seen).size, q.id).toBe(seen.length);
+	}
+});
+
+test("sign-up link keeps the destination", async ({ page }) => {
+	await page.goto(`${ORIGIN}/sign-in?next=%2Fdsa%3Ftab%3Dlearn`);
+	await expect(
+		page.getByRole("link", { name: "Create an account" }),
+	).toHaveAttribute("href", "/sign-up?next=%2Fdsa%3Ftab%3Dlearn");
+});

@@ -490,7 +490,15 @@ export default function StudySection(props: StudySectionProps) {
           >
             Sign in
           </Link>{' '}
-          or <Link href="/sign-up">create an account</Link> to save and
+          or{' '}
+          <Link
+            href={`/sign-up?next=${encodeURIComponent(
+              searchParams.toString() ? `${pathname}?${searchParams.toString()}` : pathname,
+            )}`}
+          >
+            create an account
+          </Link>{' '}
+          to save and
           sync it; after signing in you will be asked before anything
           merges into your account.
         </p>
