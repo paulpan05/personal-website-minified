@@ -200,7 +200,7 @@ export default async function Page() {
             </>
           )}
           <p>
-            {cooking ? 'Cooking' : app} does not run advertising and
+            {cooking ? 'Cooking' : app} does not run advertising and{' '}
 {(cooking || etch) ? (
             <>
             does not sell personal data, and the site itself adds no

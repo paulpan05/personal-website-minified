@@ -31,7 +31,7 @@ export default function StudyGate({
     </Link>
   ) : null
   return (
-    <main className="study-page" id="main-content" tabIndex={-1}>
+    <main className="study-page">
       <header className="study-header">
         {back}
         <h1>{title}</h1>

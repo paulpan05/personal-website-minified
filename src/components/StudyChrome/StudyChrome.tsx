@@ -864,23 +864,13 @@ export default function SiteChrome({
       {travel ? (
         <TravelNav parentSite={parentSite} />
       ) : cooking ? (
-        <>
-          <a className="cooking-skip-link" href="#main-content">
-            Skip to content
-          </a>
-          <CookingNav parentSite={parentSite} />
-        </>
+        <CookingNav parentSite={parentSite} />
       ) : writing ? (
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
       ) : apologetics ? (
         <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
       ) : etch ? (
-        <>
-          <a className="etch-skip" href="#main-content">
-            Skip to content
-          </a>
-          <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
-        </>
+        <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
         <StudyNav parentSite={parentSite} />
       ) : (

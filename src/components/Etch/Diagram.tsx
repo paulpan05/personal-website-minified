@@ -73,6 +73,9 @@ export function diagramAccessibleLabel(spec: DiagramSpec): string {
       )
     }
   } else if (spec.kind === 'timeline') {
+    shown.push(
+      `scale ticks yr 0, yr ${spec.xMax / 2}, yr ${spec.xMax} (${spec.xLabel})`,
+    )
     for (const row of spec.rows) {
       const spans = row.spans.map((span) => span.label).join(', ')
       shown.push(`${row.label}: ${spans} — ${row.outcome}`)

@@ -252,7 +252,7 @@ export function EtchHome() {
     lessons[0]
 
   return (
-    <main className="etch-page" id="main-content" tabIndex={-1}>
+    <main className="etch-page">
       <header className="etch-header etch-header-compact">
         <p className="etch-eyebrow">Visual microlearning</p>
         <h1>Etch</h1>
@@ -405,7 +405,7 @@ export function EtchTrack({
   const done = completedIds(ctx?.state.topics)
   const trackDone = track.lessons.filter((l) => done.has(l.id)).length
   return (
-    <main className="etch-page" id="main-content" tabIndex={-1}>
+    <main className="etch-page">
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
@@ -567,7 +567,7 @@ export function EtchLesson({
 
   if (index === null) {
     return (
-      <main className="etch-page" id="main-content" tabIndex={-1}>
+      <main className="etch-page">
         <p className="etch-meta" role="status">
           Loading lesson…
         </p>
@@ -874,7 +874,7 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
 
   if (!ctx && !error) {
     return (
-      <main className="etch-page" id="main-content" tabIndex={-1}>
+      <main className="etch-page">
         <p className="etch-meta" role="status">
           Loading quiz…
         </p>
