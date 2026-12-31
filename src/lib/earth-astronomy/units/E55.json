@@ -1,0 +1,772 @@
+{
+ "id": "E55",
+ "slug": "snowpack-melt-timing-mountain-hydrology",
+ "title": "Snowpack, melt timing, mountain hydrology",
+ "half": "earth",
+ "sectionId": "earth-f",
+ "sectionTitle": "F. Hydrology, groundwater, cryosphere",
+ "prereqs": [
+  "E49"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "How does a mountain snowpack store winter precipitation and release it in spring?",
+ "summary": "Snowpack accumulates as snow water equivalent, ripens as it warms to zero degrees, and melts under an energy balance dominated by radiation and turbulent fluxes. Melt timing, rain-on-snow, and elevation bands control spring runoff and water supply.",
+ "entry": {
+  "invitation": "Winter storms bank water on mountains as snow, and spring spends it. The timing of that spending, early or late, gradual or in a flood, shapes rivers far downstream.",
+  "whyItMatters": "Snowmelt timing governs reservoir refill, irrigation supply, hydropower, and spring flood risk across western North America, the Alps, and High Mountain Asia. Warming shifts precipitation from snow to rain and melt earlier, compressing the runoff season.",
+  "shortAnswer": "Snowpack is measured as snow water equivalent, the depth of water obtained by melting it, because density varies from under 100 kilograms per cubic metre for fresh snow to over 400 for ripe spring pack. Accumulation through winter stores precipitation that would otherwise run off immediately. In spring the pack first ripens: energy warms it to zero degrees throughout and fills its liquid-water holding capacity, after which additional energy produces meltwater that drains to streams. Melt energy comes mainly from net solar and longwave radiation, with sensible and latent heat fluxes dominating during warm storms, when rain-on-snow can release stored water plus rainfall in major floods. Elevation organizes everything: temperature falls about 6.5 degrees per kilometre, so melt begins low and migrates upslope over weeks, stretching the runoff season. Aspect, canopy shading, and dust or soot darkening the surface modify local melt rates severalfold. The date when half the annual runoff volume has passed, the centre timing, has shifted earlier by days to weeks in many snow-dominated basins under warming, by one to four weeks in parts of western North America, with direct consequences for summer water availability.",
+  "canSay": [
+   "Snow water equivalent, not snow depth, measures stored water.",
+   "A ripe, isothermal pack must form before meltwater drains freely.",
+   "Radiation dominates clear-sky melt; turbulent fluxes dominate warm storms.",
+   "Elevation and aspect spread melt timing across weeks within one basin."
+  ],
+  "shouldNotClaim": [
+   "That snow depth alone predicts runoff volume.",
+   "That melt rate depends only on air temperature in all conditions.",
+   "That earlier melt automatically means more total annual runoff."
+  ],
+  "whereThisLands": "Snowpack is a seasonal reservoir whose filling, ripening, and energy-driven emptying set the calendar of mountain rivers."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Snow water equivalent equals snow depth times density relative to water."
+  },
+  {
+   "id": "C02",
+   "claim": "Snow density increases through the season by compaction, metamorphism, and liquid water retention."
+  },
+  {
+   "id": "C03",
+   "claim": "Cold content must be removed and liquid holding capacity filled before melt drains."
+  },
+  {
+   "id": "C04",
+   "claim": "Energy balance melt sums net radiation, sensible and latent heat, ground heat, and rain heat."
+  },
+  {
+   "id": "C05",
+   "claim": "Albedo declines as snow ages and dust accumulates, accelerating solar melt."
+  },
+  {
+   "id": "C06",
+   "claim": "Degree-day models approximate melt from positive air temperature with a calibrated factor."
+  },
+  {
+   "id": "C07",
+   "claim": "Rain-on-snow floods combine rainfall, melt, and release of stored liquid water."
+  },
+  {
+   "id": "C08",
+   "claim": "Elevation lapse rates stagger melt onset and peak across a basin."
+  },
+  {
+   "id": "C09",
+   "claim": "Canopy intercepts snow and shades the pack, altering accumulation and melt locally."
+  },
+  {
+   "id": "C10",
+   "claim": "Centre timing of runoff shifts earlier as warming converts snow to rain and advances melt."
+  },
+  {
+   "id": "C11",
+   "claim": "Snow pillows, courses, lidar, and satellites measure snow water equivalent with different biases."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: storage, ripening, and energy balance",
+   "bullets": [
+    {
+     "text": "Snow water equivalent converts the pack to the water depth it will yield: one metre of snow at density 300 kilograms per cubic metre stores 300 millimetres of water. Fresh snow near 100 kilograms per cubic metre and ripe pack above 400 mean equal depths can differ fourfold in water. Runoff forecasting therefore tracks water equivalent, with depth as supporting information only.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "ch. on snow accumulation and melt"
+      }
+     ]
+    },
+    {
+     "text": "Density grows through the season as overburden compacts lower layers, grains round and bond, and meltwater refreezes or is retained. Temperature-gradient metamorphism in shallow cold packs grows faceted depth hoar, a weak layer important for avalanches and a poor water store. The evolving stratigraphy controls both strength and how meltwater percolates, sometimes ponding on ice layers and releasing suddenly.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on snow properties and metamorphism"
+      }
+     ]
+    },
+    {
+     "text": "A cold pack must first warm to zero degrees throughout, removing its cold content, and then retain liquid water up to a few percent by volume before melt drains to the base. This ripening delays runoff after warm weather begins and explains why early spring warm spells raise streamflow little. Once ripe and isothermal, additional energy converts almost directly to meltwater output.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "ch. on snowpack ripening"
+      }
+     ]
+    },
+    {
+     "text": "Melt is an energy-balance process: net shortwave and longwave radiation, sensible heat from warm air, latent heat from condensation or evaporation, ground heat, and heat carried by rain sum to the energy available, divided by the latent heat of fusion. Clear spring days are radiation-dominated; warm cloudy storms shift control to turbulent fluxes and longwave radiation from clouds.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "ch. on snowmelt energy balance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: albedo, aspects, and measurement",
+   "bullets": [
+    {
+     "text": "Fresh snow reflects eighty to ninety percent of solar radiation, but albedo falls as grains grow, impurities concentrate at the surface, and dust or soot deposits darken the pack. Dust-on-snow events in the western United States advance melt by weeks in affected years by absorbing solar energy a clean pack would reflect. Albedo feedback makes melt accelerate once the surface begins to age and dirty.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nsidc",
+       "locator": "snow albedo and dust-on-snow records, topic: albedo decay"
+      }
+     ]
+    },
+    {
+     "text": "Degree-day models estimate melt as a factor, typically two to six millimetres per degree-day, times positive air temperature, calibrated per basin and season. They work because temperature correlates with radiation and turbulent fluxes, not because temperature alone melts snow. The factor varies with aspect, canopy, and dust, and transferring it between basins without recalibration invites systematic error.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "ch. on degree-day melt models"
+      }
+     ]
+    },
+    {
+     "text": "Rain-on-snow floods occur when warm storms deliver rain onto a ripe pack: rainfall adds water, condensation and sensible heat melt snow rapidly, and stored liquid water drains at once. Some of the largest floods in the Pacific Northwest and Alps are rain-on-snow events. Frozen or shallow packs behave differently, and the elevation band where rain replaces snow during the storm sets the contributing area.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "rain-on-snow flood studies, topic: event mechanisms"
+      }
+     ]
+    },
+    {
+     "text": "Temperature falls with elevation at roughly 6.5 degrees Celsius per kilometre in free air, though inversions complicate winter valleys. Melt therefore starts at low elevation and the snowline retreats upslope over weeks, so basin runoff integrates many local melt seasons. South-facing slopes in the northern hemisphere receive more solar energy and melt earlier than shaded north aspects at the same elevation.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "ch. on elevation and aspect effects"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reasoning",
+   "bullets": [
+    {
+     "text": "Forest canopy intercepts snowfall, some of which sublimates or unloads in clumps, reducing ground accumulation, while shading and longwave emission from trees modify melt energy beneath. Clearings accumulate more snow and melt at rates set by their size and shading geometry. Forest management and wildfire therefore change both snow storage and melt timing, with sign depending on climate and canopy density.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "ch. on forest snow processes"
+      }
+     ]
+    },
+    {
+     "text": "Centre timing, the date by which half the water-year runoff volume passes a gauge, integrates accumulation and melt shifts into one comparable statistic. Observations and IPCC assessments show earlier centre timing by days to weeks in many snow-dominated regions as warming raises the rain-snow transition elevation. Earlier runoff with unchanged annual volume still stresses summer supply because reservoirs must hold water longer.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. 9, cryosphere, snow and runoff timing"
+      }
+     ]
+    },
+    {
+     "text": "Snow pillows weigh the pack through pressure transducers, snow courses sample density along transects, airborne lidar maps depth over whole basins, and passive microwave satellites estimate water equivalent at coarse resolution with forest and wet-snow biases. Each method samples a different footprint, so blending them with a model, rather than trusting one, gives basin-scale storage estimates with stated uncertainty.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nsidc",
+       "locator": "snow measurement methods, topic: pillows, courses, remote sensing"
+      }
+     ]
+    },
+    {
+     "text": "Sublimation returns snow directly to vapour, significant in windy, dry, high-elevation environments and from canopy-intercepted snow, removing water without runoff. Estimates range from a few percent to over a third of accumulation in exposed continental ranges. Budgets that ignore sublimation overpredict runoff from measured accumulation in such settings.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dingman-hydrology-3e",
+       "locator": "ch. on sublimation losses"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "text": "Precipitation phase partitioning near zero degrees is a leading uncertainty: a degree of warming converts snow to rain across the elevation band where storms hover near freezing. Rain runs off immediately and also melts existing pack, compounding timing shifts. Models sensitive to the chosen rain-snow threshold temperature diverge most exactly where populations and reservoirs depend on snow.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. 9, cryosphere, snow and runoff timing"
+      }
+     ]
+    },
+    {
+     "text": "Avalanches, wind redistribution, and cornice collapse move snow from ridges to lee slopes and gullies, creating deep drifts that melt weeks after surrounding slopes bare. Basin-average accumulation from point measurements misses this redistribution unless surveys sample drifts. The late-lying drift water sustains headwater streams into summer in many ranges.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on wind redistribution of snow"
+      }
+     ]
+    },
+    {
+     "text": "Glacierized headwaters add ice melt after seasonal snow disappears, buffering late-summer flow in dry years; losing that buffer as glaciers shrink is the peak-water problem treated with ice sheets later. Snow and ice contributions must be separated by tracers or modelling before attributing runoff trends. In many basins the snow signal dominates volume while ice dominates late-season reliability.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "ch. on glacier mass balance and runoff contribution"
+      }
+     ]
+    },
+    {
+     "text": "Forecast skill for seasonal runoff volume comes mainly from measured accumulation, while timing forecasts depend on spring weather that is predictable only weeks ahead. Warm springs with dust events or rain-on-snow can invalidate volume-based expectations of a gentle melt. Communicating both volume and timing uncertainty is the operational challenge water managers face.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "snowmelt runoff forecasting, topic: forecast uncertainty"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Snowpack ripening and melt",
+   "kind": "profile",
+   "spec": "Vertical profile, depth 0-2 m, temperature -6 to 0 C and density 100-500 kg/m3 dual axes: early winter cold low-density layers, spring isothermal 0 C ripe pack at 400 kg/m3, liquid water content shading; annotate cold content removal before drainage.",
+   "alt": "Ripening to an isothermal, water-holding pack precedes free meltwater drainage."
+  },
+  {
+   "id": "d2",
+   "title": "Elevation-banded melt season",
+   "kind": "plot",
+   "spec": "Day of year 60-220 x-axis, melt rate mm/day y-axis: schematic Gaussian melt curves for elevation bands 1500, 2000, 2500, 3000 m, melt = A×exp(−(day−peak)²/(2×25²)) with peaks at days 100, 127, 153, 180 and amplitudes 18, 16, 14, 12 mm/day; cumulative runoff curve (secondary axis, normalised) reaching half volume at centre timing. Schematic timing, not a named basin.",
+   "alt": "Melt migrates upslope, stretching basin runoff over weeks."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Degree-day melt over elevation bands",
+  "code": "bands=[(1500,8),(2000,5),(2500,2),(3000,-1)]  # elevation m, mean temp C\nfactor=4.0  # mm per degree-day\nfor elev,temp in bands:\n    melt=factor*max(temp,0)\n    print(f'{elev} m: melt {melt:.0f} mm/day')",
+  "explanation": "Applies a degree-day factor across elevation bands to show staggered melt rates."
+ },
+ "practice": {
+  "title": "Degree-day melt estimate",
+  "prompt": "A ripe snowpack has snow water equivalent 420 mm. Mean air temperature is forecast at +6 °C for 10 days and the calibrated degree-day factor is 4.5 mm per degree-day. Assuming temperature stays positive and no new snow, compute melt in mm over the 10 days and the remaining snow water equivalent.",
+  "checker": {
+   "type": "numeric",
+   "expected": 270.0,
+   "tolerance": 5,
+   "unit": "mm melt"
+  },
+  "rubric": [
+   "Multiplies factor by positive degrees and days",
+   "Reports melt of 270 mm",
+   "Subtracts from 420 mm to leave 150 mm",
+   "Notes ripe-pack and no-new-snow assumptions"
+  ],
+  "solution": "Melt = 4.5 mm/(°C·day) × 6 °C × 10 days = 270 mm. Remaining snow water equivalent = 420 − 270 = 150 mm. The estimate assumes a ripe pack so energy goes to melt, and a factor calibrated for this basin and season."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Define snow water equivalent.",
+   "back": "Depth of water from melting the pack: snow depth times density relative to water.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on snow accumulation and melt"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "How does snow density evolve seasonally?",
+   "back": "From under 100 kg/m³ fresh to over 400 ripe, by compaction, metamorphism, and liquid retention.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "ch. on snow properties and metamorphism"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What is ripening and why does it delay runoff?",
+   "back": "Warming the pack to 0 °C and filling liquid holding capacity; energy goes to warming before melt drains.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on snowpack ripening"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "List snowmelt energy-balance terms.",
+   "back": "Net shortwave and longwave radiation, sensible and latent heat, ground heat, and rain heat, over latent heat of fusion.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on snowmelt energy balance"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why does albedo decline matter?",
+   "back": "Aged, dusty snow absorbs more solar energy, accelerating melt and advancing timing by weeks in dust years.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nsidc",
+     "locator": "snow albedo and dust-on-snow records, topic: albedo decay"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What is a degree-day factor and its typical range?",
+   "back": "Empirical melt per positive degree-day, about 2-6 mm/(°C·day), calibrated per basin.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on degree-day melt models"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What makes rain-on-snow floods severe?",
+   "back": "Rain plus condensation melt plus release of stored liquid water from a ripe pack, over the rain-elevation band.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "rain-on-snow flood studies, topic: event mechanisms"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How do elevation, aspect, and canopy stagger melt?",
+   "back": "Lapse-rate cooling delays high-elevation melt; sun-facing aspects melt earlier than shaded ones; canopy intercepts snow and shades the pack, altering both accumulation and melt locally.",
+   "claimIds": [
+    "C08",
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on elevation, aspect, and forest snow processes"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What is centre timing and how is it shifting?",
+   "back": "Date of half annual runoff volume; shifting earlier by days to weeks in many snow basins under warming.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 ch. 9, cryosphere and runoff timing"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Name three ways snow water equivalent is measured.",
+   "back": "Snow pillows, snow courses, airborne lidar, passive microwave satellites, each with distinct biases.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nsidc",
+     "locator": "snow measurement methods, topic: pillows, courses, remote sensing"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "One metre of snow at density 300 kg/m³ stores water equivalent of:",
+   "options": [
+    "30 millimetres of water",
+    "300 millimetres of water",
+    "100 millimetres of water",
+    "1000 millimetres of water"
+   ],
+   "answerIndex": 1,
+   "explanation": "Depth times density ratio gives 0.3 m of water.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on snow accumulation and melt"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Before meltwater drains freely, a cold snowpack must first:",
+   "options": [
+    "Refreeze at the surface layer",
+    "Warm to zero and retain liquid",
+    "Lose its surface albedo fully",
+    "Compact to glacier ice density"
+   ],
+   "answerIndex": 1,
+   "explanation": "Ripening removes cold content and fills holding capacity.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on snowpack ripening"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "On clear spring days, snowmelt energy comes mainly from:",
+   "options": [
+    "Heat carried by rainfall",
+    "Ground heat from below",
+    "Net solar radiation input",
+    "Friction of percolating water"
+   ],
+   "answerIndex": 2,
+   "explanation": "Radiation dominates clear-sky melt.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on snowmelt energy balance"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Dust deposited on snow advances melt mainly by:",
+   "options": [
+    "Insulating the pack surface",
+    "Raising snow density sharply",
+    "Blocking percolating meltwater",
+    "Lowering surface albedo"
+   ],
+   "answerIndex": 3,
+   "explanation": "Dark dust absorbs solar energy clean snow reflects.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nsidc",
+     "locator": "snow albedo and dust-on-snow records, topic: albedo decay"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "A degree-day model estimates melt from positive temperature using:",
+   "options": [
+    "A universal physical constant",
+    "Snow depth measurements only",
+    "Wind speed and humidity",
+    "A locally calibrated factor"
+   ],
+   "answerIndex": 3,
+   "explanation": "The factor is empirical and basin-specific.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on degree-day melt models"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Rain-on-snow floods are largest when the existing pack is:",
+   "options": [
+    "Cold, shallow, and dry throughout",
+    "Fresh, light, and powdery at surface",
+    "Ripe, deep, and isothermal",
+    "Absent from the basin that year"
+   ],
+   "answerIndex": 2,
+   "explanation": "Stored liquid plus rain plus rapid melt combine.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "rain-on-snow flood studies, topic: event mechanisms"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Melt begins at low elevation and migrates upslope because temperature:",
+   "options": [
+    "Falls with elevation generally",
+    "Rises with elevation generally",
+    "Is uniform across a basin",
+    "Depends only on aspect"
+   ],
+   "answerIndex": 0,
+   "explanation": "The lapse rate staggers melt onset by elevation.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dingman-hydrology-3e",
+     "locator": "ch. on elevation and aspect effects"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Earlier centre timing with unchanged annual runoff still stresses supply because:",
+   "options": [
+    "Annual runoff volume has increased",
+    "Snow pillows read too high in spring",
+    "Flood peaks always decrease in size",
+    "Reservoirs must store water longer"
+   ],
+   "answerIndex": 3,
+   "explanation": "Water arrives before demand season, requiring longer storage.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 ch. 9, cryosphere and runoff timing"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "dingman-hydrology-3e",
+   "note": "Snow accumulation, energy balance, degree-day models"
+  },
+  {
+   "sourceId": "cuffey-paterson-glaciers-4e",
+   "note": "Snow properties and metamorphism"
+  },
+  {
+   "sourceId": "nsidc",
+   "note": "Snow measurement and albedo records"
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Runoff timing and phase-change assessment"
+  },
+  {
+   "sourceId": "usgs",
+   "note": "Rain-on-snow floods and forecast practice"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Centre timing of runoff has shifted earlier by days to weeks in many snow-dominated regions, and by one to four weeks in parts of western North America",
+   "asOf": "assessed in IPCC AR6 WG1 (2021), ch. 9",
+   "sourceId": "ipcc-ar6"
+  }
+ ]
+}
