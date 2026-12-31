@@ -315,6 +315,26 @@ Workers via OpenNext. Canonical origin:
   verdict wording). No standalone audio-only narration (owner
   decision Dec 25, 2026 — storage). Full detail:
   `docs/apologetics.md`.
+## Physics
+
+- Physics at physics.paulpan.net + physics.panpaul.com root
+  (home `/`, sections/units `/physics/<section>[/<unit>]` with
+  cards/quiz/practice, reference `/physics/constants` +
+  `/physics/sources`; `/physics` home on dev/preview hosts only);
+  other hosts 404 those paths, physics hosts 404 other apps'
+  paths. Public signed-out, noindex, sign-in only for progress
+  (assessment section key `physics` — never in Study nav/hub/
+  registry); Sites Hub + footer listing domain-paired, not main
+  nav. Corpus `src/lib/physics/content/` via registry; counts/
+  hours derived, never hard-coded. KaTeX server-rendered
+  htmlAndMathml strict; diagrams computed SVG from spec,
+  labelled schematic. Practice/code self-judged (no judge).
+  Lectures R2 `physics/<section>/<unit>/` sidecars via
+  `/api/physics-lecture/...` + media token; missing sidecar =
+  graceful empty state. Google SSO own project
+  (`PHYSICS_GOOGLE_*`, inert until set; never add physics URIs
+  to another surface's client). Gates: `npm run physics:gates`
+  (+ `--self-test`). Detail: `docs/physics.md`.
 ## Travel (owner-only destination prep)
 
 - Travel at travel.paulpan.net + travel.panpaul.com root

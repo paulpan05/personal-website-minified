@@ -12,6 +12,8 @@ import {
 	isCookingServingHost,
 	isEtchHost,
 	isEtchServingHost,
+	isPhysicsHost,
+	isPhysicsServingHost,
 	isStudyHost,
 	isWritingHost,
 	isWritingServingHost,
@@ -19,6 +21,8 @@ import {
 	isStudyServingHost,
 	parentSiteForHost,
 	parentSiteForStudyHost,
+	physicsHomeHref,
+	physicsHostForMainHost,
 	studyHostForMainHost,
 	writingArticleHref,
 	writingHomeHref,
@@ -58,6 +62,7 @@ test("host mapping", () => {
 		etchHref: "https://etch.paulpan.net",
 		writingHref: "https://writing.paulpan.net",
 		apologeticsHref: "https://apologetics.paulpan.net",
+		physicsHref: "https://physics.paulpan.net",
 		sitesHubHref: "https://paulpan.net/sites",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
@@ -67,6 +72,7 @@ test("host mapping", () => {
 		etchHref: "https://etch.panpaul.com",
 		writingHref: "https://writing.panpaul.com",
 		apologeticsHref: "https://apologetics.panpaul.com",
+		physicsHref: "https://physics.panpaul.com",
 		sitesHubHref: "https://panpaul.com/sites",
 	});
 	// Etch host pairing mirrors cooking.
@@ -188,7 +194,24 @@ test("host mapping", () => {
 	// Writing home/article links: root + /<slug> on writing hosts,
 	// /writing + /writing/<slug> on dev/preview hosts.
 	expect(writingHomeHref("writing.paulpan.net")).toBe("/");
-	expect(writingHomeHref("writing.panpaul.com")).toBe("/");
+
+	// Physics host pairing mirrors apologetics.
+	expect(physicsHostForMainHost("paulpan.net")).toBe("physics.paulpan.net");
+	expect(physicsHostForMainHost("panpaul.com")).toBe("physics.panpaul.com");
+	expect(physicsHostForMainHost("example.com")).toBeNull();
+	expect(isPhysicsHost("physics.paulpan.net")).toBe(true);
+	expect(isPhysicsHost("physics.panpaul.com")).toBe(true);
+	expect(isPhysicsHost("study.paulpan.net")).toBe(false);
+	expect(isPhysicsServingHost("physics.paulpan.net")).toBe(true);
+	expect(isPhysicsServingHost("study.paulpan.net")).toBe(false);
+	expect(isPhysicsServingHost("apologetics.paulpan.net")).toBe(false);
+	expect(isPhysicsServingHost("paulpan.net")).toBe(false);
+	expect(isPhysicsServingHost("localhost:3100")).toBe(true);
+	expect(isAuthServingHost("physics.panpaul.com")).toBe(true);
+	expect(mainSiteForHost("physics.panpaul.com").domain).toBe("panpaul.com");
+	expect(physicsHomeHref("physics.paulpan.net")).toBe("/");
+	expect(physicsHomeHref("physics.panpaul.com")).toBe("/");
+	expect(physicsHomeHref("localhost:3100")).toBe("/physics");	expect(writingHomeHref("writing.panpaul.com")).toBe("/");
 	expect(writingHomeHref("localhost:3100")).toBe("/writing");
 	expect(writingHomeHref("127.0.0.1:3100")).toBe("/writing");
 	expect(

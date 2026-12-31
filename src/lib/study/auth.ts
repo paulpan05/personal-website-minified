@@ -36,7 +36,8 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  * - Optional per-surface Google SSO. Each surface has its OWN
  *   Google Cloud project (owner decision Dec 24, 2026) so the
  *   consent screen shows that surface's name — Study Hub, Cooking,
- *   Etch, Apologetics — instead of one shared project. Naming must match scope:
+ *   Etch, Apologetics, Physics — instead of one shared project.
+ *   Naming must match scope:
  *   each project, consent screen, and OAuth client is named for
  *   its surface only and serves only that surface's hosts (the
  *   Cooking project is cooking hosts only — never add another
@@ -50,6 +51,8 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *     etch hosts    ETCH_GOOGLE_CLIENT_ID + ETCH_GOOGLE_CLIENT_SECRET
  *     apologetics   APOLOGETICS_GOOGLE_CLIENT_ID +
  *                   APOLOGETICS_GOOGLE_CLIENT_SECRET
+ *     physics       PHYSICS_GOOGLE_CLIENT_ID +
+ *                   PHYSICS_GOOGLE_CLIENT_SECRET
  *   (dev-serving hosts — localhost, Workers previews — use the
  *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
  *   secrets are set, that surface's provider and button stay off
@@ -81,6 +84,12 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *   https://etch.paulpan.net/api/auth/callback/google, and
  *   https://etch.panpaul.com/api/auth/callback/google are added
  *   in Google Cloud Console and the host gate below is removed.
+ *   Physics hosts likewise get NO Google provider until
+ *   https://physics.paulpan.net/api/auth/callback/google and
+ *   https://physics.panpaul.com/api/auth/callback/google are
+ *   registered in Physics' own Google Cloud project (never the
+ *   Study client, never another surface's project). Inert until
+ *   that console setup exists; email/password works meanwhile.
  *   Apologetics hosts likewise get NO Google provider until
  *   https://apologetics.paulpan.net/api/auth/callback/google and
  *   https://apologetics.panpaul.com/api/auth/callback/google are
@@ -140,6 +149,10 @@ export function getAuthEnv(): AuthEnv {
     APOLOGETICS_GOOGLE_CLIENT_SECRET: clean(
       process.env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
     ),
+    PHYSICS_GOOGLE_CLIENT_ID: clean(process.env.PHYSICS_GOOGLE_CLIENT_ID),
+    PHYSICS_GOOGLE_CLIENT_SECRET: clean(
+      process.env.PHYSICS_GOOGLE_CLIENT_SECRET,
+    ),
   }
   try {
     const { env } = getCloudflareContext()
@@ -171,6 +184,12 @@ export function getAuthEnv(): AuthEnv {
       APOLOGETICS_GOOGLE_CLIENT_SECRET:
         clean(cf.APOLOGETICS_GOOGLE_CLIENT_SECRET) ??
         fromProcess.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+      PHYSICS_GOOGLE_CLIENT_ID:
+        clean(cf.PHYSICS_GOOGLE_CLIENT_ID) ??
+        fromProcess.PHYSICS_GOOGLE_CLIENT_ID,
+      PHYSICS_GOOGLE_CLIENT_SECRET:
+        clean(cf.PHYSICS_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.PHYSICS_GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -185,7 +204,9 @@ function appNameForHost(host: string): string {
       ? 'Etch'
       : surface === 'apologetics'
         ? 'Apologetics'
-        : 'Study Hub'
+        : surface === 'physics'
+          ? 'Physics'
+          : 'Study Hub'
 }
 
 function originForHost(host: string): string {
@@ -198,7 +219,9 @@ function originForHost(host: string): string {
     h === 'etch.paulpan.net' ||
     h === 'etch.panpaul.com' ||
     h === 'apologetics.paulpan.net' ||
-    h === 'apologetics.panpaul.com'
+    h === 'apologetics.panpaul.com' ||
+    h === 'physics.paulpan.net' ||
+    h === 'physics.panpaul.com'
   ) {
     return `https://${h}`
   }
@@ -294,6 +317,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://etch.panpaul.com',
       'https://apologetics.paulpan.net',
       'https://apologetics.panpaul.com',
+      'https://physics.paulpan.net',
+      'https://physics.panpaul.com',
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },

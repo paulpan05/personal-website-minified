@@ -8,7 +8,7 @@ import { authAppName, authSurface, safeNextPath } from '@/lib/study/auth-surface
 import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import { socialMetadata, surfaceManifest } from '@/lib/study/page-meta'
-import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
+import { apologeticsHomeHref, etchHomeHref, physicsHomeHref } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -54,6 +54,8 @@ export default async function Page({
               ? 'Etch progress already saves in this browser signed out. Sign in to sync it across devices and hosts; you will be asked before this browser\'s progress is merged into your account. Lessons themselves need no account.'
               : surface === 'apologetics'
                 ? 'Sign in to save and sync your apologetics progress. Units themselves need no account.'
+                : surface === 'physics'
+                  ? 'Physics progress already saves in this browser signed out. Sign in to sync it across devices and hosts; you will be asked before this browser\'s progress is merged into your account. Units themselves need no account.'
               : 'Sign in to save and sync your progress. Studying itself needs no account.'}
         </p>
       }
@@ -62,7 +64,9 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : '/'
+            : surface === 'physics'
+              ? physicsHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -71,7 +75,9 @@ export default async function Page({
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : 'Study'
+              : surface === 'physics'
+                ? 'Physics'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -84,7 +90,12 @@ export default async function Page({
                   env.APOLOGETICS_GOOGLE_CLIENT_ID &&
                     env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
                 )
-              : googleCredentialsForHost(host, env) !== null
+              : surface === 'physics'
+                ? Boolean(
+                    env.PHYSICS_GOOGLE_CLIENT_ID &&
+                      env.PHYSICS_GOOGLE_CLIENT_SECRET,
+                  )
+                : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

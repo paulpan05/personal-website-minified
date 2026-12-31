@@ -275,6 +275,28 @@ export const APOLOGETICS_DEF = {
     'Apologetics training for Christians: argument-shaped units with steelmanned objections, cited evidence, honest limits, flashcards, quiz, and conversation practice judged on accuracy and tone.',
 } as const
 
+/**
+ * Physics: college physics curriculum on physics.* hosts with
+ * Study format (entry + study layers, diagrams, cards, quiz,
+ * practice, lectures, Normal/Accelerated plans), NOT a Study-hub
+ * section — so, like Etch/Apologetics, it is not a StudySection
+ * and is deliberately absent from NAV_ENTRIES and the hub.
+ * Assessment membership below is what lets it reuse /api/state
+ * topics/cards/quiz/rubric attempts, settings, activity, and
+ * local merge under the stable key `physics`.
+ */
+export const PHYSICS_DEF = {
+  id: 'physics',
+  label: 'Physics',
+  navLabel: 'Physics',
+  // Physics home is the physics.* root; section/unit routes live
+  // under /physics/* on serving hosts. No study-host route.
+  route: '/',
+  navGroup: 'Physics',
+  blurb:
+    'College physics from foundations to advanced theory: plain-English entry, derivations with regimes of validity, computed diagrams, flashcards, quiz, practice, and lectures.',
+} as const
+
 /** Sections with card/quiz progress in /api/state (library has no units/plans). */
 export type AssessmentSection =
   | StudySection
@@ -282,6 +304,7 @@ export type AssessmentSection =
   | typeof GPU_PLATFORMS_DEF.id
   | typeof BIG_IDEAS_DEF.id
   | typeof APOLOGETICS_DEF.id
+  | typeof PHYSICS_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
@@ -289,6 +312,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   GPU_PLATFORMS_DEF.id,
   BIG_IDEAS_DEF.id,
   APOLOGETICS_DEF.id,
+  PHYSICS_DEF.id,
 ]
 
 export function isAssessmentSection(
@@ -299,7 +323,8 @@ export function isAssessmentSection(
     value === LIBRARY_DEF.id ||
     value === GPU_PLATFORMS_DEF.id ||
     value === BIG_IDEAS_DEF.id ||
-    value === APOLOGETICS_DEF.id
+    value === APOLOGETICS_DEF.id ||
+    value === PHYSICS_DEF.id
   )
 }
 

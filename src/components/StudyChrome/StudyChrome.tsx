@@ -44,6 +44,7 @@ function isEtchRoute(pathname: string): boolean {
     'recipes',
     'writing',
     'apologetics',
+    'physics',
     'destinations',
     'knowledge',
     'source-packs',
@@ -63,6 +64,11 @@ function isWritingRoute(pathname: string): boolean {
 /** Routes that only exist on apologetics-serving hosts. */
 function isApologeticsRoute(pathname: string): boolean {
   return pathname === '/apologetics' || pathname.startsWith('/apologetics/')
+}
+
+/** Routes that only exist on physics-serving hosts. */
+function isPhysicsRoute(pathname: string): boolean {
+  return pathname === '/physics' || pathname.startsWith('/physics/')
 }
 
 /** Routes that only exist on travel hosts (+ localhost dev). */
@@ -734,6 +740,7 @@ function ApologeticsFooter({
         <a href={mainSite.studyHref}>Study</a>
         <a href={mainSite.etchHref}>Etch</a>
         <a href={mainSite.cookingHref}>Cooking</a>
+        <a href={mainSite.physicsHref}>Physics</a>
         <a href={parentSite.href}>
           {parentSite.hubLabel} <span aria-hidden="true">↗</span>
         </a>
@@ -753,6 +760,122 @@ function ApologeticsFooter({
  * chrome on localhost, where the host cannot tell them apart).
  */
 
+
+function PhysicsNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  const sectionsActive =
+    homeActive || /^\/physics\/[^/]+/.test(pathname)
+  const constantsActive = pathname === '/physics/constants'
+  const sourcesActive = pathname === '/physics/sources'
+  return (
+    <nav
+      className="site-nav study-nav physics-nav"
+      aria-label="Physics"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Physics
+      </Link>
+      <span
+        id="physics-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={sectionsActive ? 'page' : undefined}
+          className={[sectionsActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Sections
+        </Link>
+        <Link
+          href="/physics/constants"
+          aria-current={constantsActive ? 'page' : undefined}
+          className={[constantsActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Constants
+        </Link>
+        <Link
+          href="/physics/sources"
+          aria-current={sourcesActive ? 'page' : undefined}
+          className={[sourcesActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Sources
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="physics-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function PhysicsFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer physics-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Physics home">
+        Physics
+      </Link>
+      <nav className="site-links" aria-label="Physics footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/physics/constants">Constants</Link>
+        <Link href="/physics/sources">Sources</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.etchHref}>Etch</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
 
 function TravelNav({ parentSite }: { parentSite: ParentSite }) {
   const pathname = usePathname()
@@ -841,6 +964,8 @@ export default function SiteChrome({
   writingHomeHref,
   apologeticsHost,
   apologeticsHomeHref,
+  physicsHost,
+  physicsHomeHref,
   travelHost,
   parentSite,
   mainSite,
@@ -857,6 +982,9 @@ export default function SiteChrome({
   apologeticsHost: boolean
   /** Apologetics home: `/` on its hosts, `/apologetics` on previews. */
   apologeticsHomeHref: string
+  physicsHost: boolean
+  /** Physics home: `/` on its hosts, `/physics` on previews. */
+  physicsHomeHref: string
   /** Travel portal host: private chrome, no main-site listing. */
   travelHost: boolean
   parentSite: ParentSite
@@ -869,12 +997,22 @@ export default function SiteChrome({
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
   const apologetics =
     !cooking && !writing && (apologeticsHost || isApologeticsRoute(pathname))
+  const physics =
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    (physicsHost || isPhysicsRoute(pathname))
   const etch =
-    !cooking && !writing && !apologetics && (etchHost || isEtchRoute(pathname))
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    !physics &&
+    (etchHost || isEtchRoute(pathname))
   const study =
     !cooking &&
     !writing &&
     !apologetics &&
+    !physics &&
     !etch &&
     (studyHost || isStudyRoute(pathname))
   return (
@@ -887,6 +1025,8 @@ export default function SiteChrome({
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
       ) : apologetics ? (
         <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
+      ) : physics ? (
+        <PhysicsNav parentSite={parentSite} homeHref={physicsHomeHref} />
       ) : etch ? (
         <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -907,6 +1047,12 @@ export default function SiteChrome({
           homeHref={apologeticsHomeHref}
           mainSite={mainSite}
         />
+      ) : physics ? (
+        <PhysicsFooter
+          parentSite={parentSite}
+          homeHref={physicsHomeHref}
+          mainSite={mainSite}
+        />
       ) : etch ? (
         <EtchFooter parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -918,6 +1064,7 @@ export default function SiteChrome({
           etchHref={mainSite.etchHref}
           writingHref={mainSite.writingHref}
           apologeticsHref={mainSite.apologeticsHref}
+          physicsHref={mainSite.physicsHref}
         />
       )}
     </>

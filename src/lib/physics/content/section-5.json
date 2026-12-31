@@ -1,0 +1,3604 @@
+{
+ "sectionIndex": 5,
+ "units": [
+  {
+   "id": "calculus-of-variations-the-action-principle",
+   "title": "Calculus of variations & the action principle",
+   "entry": "Ordinary calculus finds the best value of a number; the calculus of variations finds the best whole curve. Physics uses this idea constantly: among all paths a system could take between two configurations in a given time, the real path makes a quantity called the action stationary. This unit builds the machinery — functionals, variations and the Euler–Lagrange equation — that turns that statement into equations of motion and into tools for optics, strings and fields.",
+   "study": [
+    {
+     "heading": "Functionals and variations",
+     "body": "A functional assigns a number to an entire function, as the length of a curve or the travel time along it does. To test whether a candidate curve $y(x)$ is extremal, deform it slightly to $y+\\epsilon\\eta$, where the deformation $\\eta$ vanishes at the endpoints so the boundary conditions stay fixed. The functional becomes an ordinary function of the small parameter $\\epsilon$, and extremality means its derivative at $\\epsilon=0$ vanishes for every allowed $\\eta$. This is the direct analogue of setting a derivative to zero, lifted from points to paths. The word stationary is deliberate: the extremum may be a minimum, a maximum or a saddle, and physics needs only the vanishing first variation, not a global minimum. A concrete mental picture helps: the functional is a landscape over an infinite-dimensional space of curves, and the variation probes its slope in one chosen direction at a time, exactly as a directional derivative probes a hillside.",
+     "equations": [
+      "J[y]=\\int_{x_1}^{x_2}F(x,y,y')\\,dx",
+      "\\delta J=\\left.\\frac{d}{d\\epsilon}J[y+\\epsilon\\eta]\\right|_{\\epsilon=0}=0"
+     ]
+    },
+    {
+     "heading": "The Euler–Lagrange equation",
+     "body": "Expanding the first variation and integrating the term containing $\\eta'$ by parts moves the derivative onto $\\partial F/\\partial y'$. The boundary term vanishes because $\\eta$ is zero at the ends, leaving an integral of $\\eta$ times a bracket. Since $\\eta$ is arbitrary inside the interval, the bracket itself must vanish everywhere; this is the fundamental lemma of the calculus of variations. The result is a second-order differential equation for the extremal curve. Every variational problem in this section reduces to writing down the right $F$ and applying this equation, so fluency here pays off repeatedly. Notice that the derivation never assumed the extremal was a minimum; the same equation governs maxima and saddles, and distinguishing them requires examining the second variation, a refinement that matters for stability questions and for the action over long time intervals.",
+     "equations": [
+      "\\delta J=\\int_{x_1}^{x_2}\\left(\\frac{\\partial F}{\\partial y}-\\frac{d}{dx}\\frac{\\partial F}{\\partial y'}\\right)\\eta\\,dx",
+      "\\frac{\\partial F}{\\partial y}-\\frac{d}{dx}\\frac{\\partial F}{\\partial y'}=0"
+     ]
+    },
+    {
+     "heading": "First integrals when variables are absent",
+     "body": "If $F$ does not depend explicitly on $y$, the Euler–Lagrange equation says $\\partial F/\\partial y'$ is constant along the extremal, immediately reducing the order. If $F$ has no explicit $x$ dependence, the Beltrami identity gives another conserved combination, $F-y'\\partial F/\\partial y'$. These are not accidents: each missing variable is a symmetry of the problem, and a preview of Noether's theorem later in this section. Recognising an absent variable before expanding derivatives often turns a messy equation into a quadrature. The brachistochrone — the fastest slide between two points — is solved exactly this way, giving a cycloid rather than the straight line intuition suggests. The same first-integral trick solves geodesic problems on surfaces of revolution, where the absent angle gives a conserved quantity related to Clairaut's relation, showing how symmetry, coordinates and conservation are already intertwined at this elementary level.",
+     "equations": [
+      "\\frac{\\partial F}{\\partial y}=0\\ \\Rightarrow\\ \\frac{\\partial F}{\\partial y'}=\\text{const}",
+      "\\frac{\\partial F}{\\partial x}=0\\ \\Rightarrow\\ F-y'\\frac{\\partial F}{\\partial y'}=\\text{const}"
+     ]
+    },
+    {
+     "heading": "Hamilton's principle and the action",
+     "body": "For a mechanical system the functional is the action, the time integral of the Lagrangian $L=T-V$, kinetic minus potential energy. Hamilton's principle states that the actual trajectory between fixed configurations at fixed times makes the action stationary. Applying the Euler–Lagrange equation with time as the independent variable gives the equations of motion for each coordinate. The principle is equivalent to Newton's laws for conservative systems, but it packages dynamics in a single scalar, so coordinate changes, constraints and symmetries become far easier to handle. It also generalises: relativistic particles, electromagnetic fields and quantum amplitudes all start from an action. Historically this principle unified mechanics, optics through Fermat's principle of stationary time, and later field theory, because in each case nature's law can be phrased as stationarity of one scalar quantity rather than as a list of force components.",
+     "equations": [
+      "S=\\int_{t_1}^{t_2}L(q,\\dot q,t)\\,dt,\\qquad L=T-V",
+      "\\frac{d}{dt}\\frac{\\partial L}{\\partial\\dot q}-\\frac{\\partial L}{\\partial q}=0"
+     ]
+    },
+    {
+     "heading": "Constraints, multipliers and boundary terms",
+     "body": "Variational problems often carry side conditions, such as a fixed length of chain hanging between posts. A Lagrange multiplier adds the constraint integral to the functional, and extremising the sum yields both the curve and the multiplier, which acquires a physical meaning such as tension. Boundary conditions matter just as much: fixing endpoints, fixing slopes, or leaving an endpoint free each change the boundary term in the variation and hence the conditions the solution must satisfy. A free endpoint gives a natural boundary condition, $\\partial F/\\partial y'=0$ there. Checking which quantities are held fixed is therefore part of stating the problem, not a technical afterthought. In practice, always list the constraints and endpoint conditions before writing the functional; most variational errors are modelling errors at that stage, not algebra errors later, and a clear statement makes the multiplier's physical meaning transparent.",
+     "equations": [
+      "J\\rightarrow J+\\lambda\\int G(x,y,y')\\,dx",
+      "\\text{free end:}\\quad \\left.\\frac{\\partial F}{\\partial y'}\\right|_{\\text{end}}=0"
+     ]
+    }
+   ],
+   "regime": "Stationarity gives necessary conditions for smooth extremals with the stated endpoint conditions. It fails or needs extension for non-smooth paths, inequality constraints, dissipation, or when the true extremum is not attained; second-variation tests decide minimum versus saddle, and conjugate points limit how long a stationary path stays minimising.",
+   "workedExample": {
+    "prompt": "Find the extremal of $J=\\int_0^1 (y'^2+2y)\\,dx$ with $y(0)=0$, $y(1)=1$, and evaluate $J$ on it.",
+    "solution": "Here $F=y'^2+2y$, so $\\partial F/\\partial y=2$ and $\\partial F/\\partial y'=2y'$. Euler–Lagrange: $2-2y''=0$, so $y''=1$ and $y=x^2/2+Cx+D$. The endpoints give $D=0$ and $1/2+C=1$, so $C=1/2$. Then $y'=x+1/2$ and $J=\\int_0^1[(x+1/2)^2+2(x^2/2+x/2)]dx=13/12+5/6=23/12\\approx1.92$ (dimensionless, since $x$ and $y$ are taken dimensionless here).",
+    "answer": "$y=x^2/2+x/2$, $J=23/12\\approx1.92$"
+   },
+   "commonErrors": [
+    "Claiming the action is always a minimum; it is stationary, and for long times the physical path is typically a saddle.",
+    "Forgetting that the variation must respect the boundary conditions, which changes the boundary term.",
+    "Differentiating $\\partial F/\\partial y'$ as if $y'$ were independent of $x$ along the curve, dropping the total derivative."
+   ],
+   "cards": [
+    {
+     "q": "What is a functional?",
+     "a": "A rule assigning a number to a whole function or curve, such as arc length or action.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "State the Euler–Lagrange equation.",
+     "a": "$\\partial F/\\partial y-(d/dx)(\\partial F/\\partial y')=0$ along an extremal of $\\int F(x,y,y')dx$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Why must the variation vanish at fixed endpoints?",
+     "a": "So the deformed curves satisfy the same boundary conditions and the boundary term drops out.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What does Hamilton's principle assert?",
+     "a": "The physical path makes the action $S=\\int(T-V)dt$ stationary for fixed endpoint configurations and times.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "If $F$ is independent of $y$, what is conserved?",
+     "a": "$\\partial F/\\partial y'$ is constant along the extremal.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What curve solves the brachistochrone problem?",
+     "a": "A cycloid, the path of fastest descent under gravity between two points.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What is a natural boundary condition?",
+     "a": "The condition $\\partial F/\\partial y'=0$ at an endpoint left free to vary.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Does stationary mean minimum?",
+     "a": "No: it can be a minimum, maximum or saddle; only the first variation must vanish.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $J=\\int F(y')dx$ with fixed endpoints, extremals satisfy which condition?",
+     "options": [
+      "$F$ itself is zero",
+      "$\\partial F/\\partial y'$ is constant",
+      "$y'$ grows linearly with $x$ throughout",
+      "$y''=F$ everywhere"
+     ],
+     "answerIndex": 1,
+     "explanation": "With no $y$ dependence, Euler–Lagrange integrates once to $\\partial F/\\partial y'=\\text{const}$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "The action for a particle in a potential is the time integral of:",
+     "options": [
+      "$T\\times V$ over the path",
+      "$T-V$ over the path",
+      "$T+V$ over the path",
+      "$V-T$ over the path"
+     ],
+     "answerIndex": 1,
+     "explanation": "The Lagrangian is $L=T-V$ and $S=\\int L\\,dt$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "A variation $\\eta$ in a fixed-endpoint problem must satisfy:",
+     "options": [
+      "$\\eta=1$ at both ends",
+      "$\\eta$ is a constant",
+      "$\\eta=0$ at both ends",
+      "$\\eta'=0$ at both ends"
+     ],
+     "answerIndex": 2,
+     "explanation": "Fixed endpoints require the deformation to vanish there.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Which statement about the physical path is correct?",
+     "options": [
+      "It always maximises $S$",
+      "It makes $S$ exactly zero",
+      "It always minimises $S$",
+      "It makes $S$ stationary"
+     ],
+     "answerIndex": 3,
+     "explanation": "Hamilton's principle is stationarity, not necessarily a minimum.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "For $F=y'^2$, $y(0)=0$, $y(2)=4$, the extremal is:",
+     "options": [
+      "$y=2x$",
+      "$y=4x-4$",
+      "$y=x^2$",
+      "$y=x^3/2$"
+     ],
+     "answerIndex": 0,
+     "explanation": "$y''=0$ gives a straight line through the endpoints: $y=2x$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "A Lagrange multiplier in a constrained variational problem typically represents:",
+     "options": [
+      "a physical force or tension",
+      "an arbitrary integration constant",
+      "the value of the functional",
+      "a numerical error term"
+     ],
+     "answerIndex": 0,
+     "explanation": "The multiplier enforces the constraint and often equals a tension or constraint force.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Geodesic on a plane",
+     "prompt": "Use the arc-length functional to show the shortest path between two points in a plane is a straight line, stating the endpoint conditions.",
+     "solution": "$F=\\sqrt{1+y'^2}$ is independent of $y$, so $y'/\\sqrt{1+y'^2}=\\text{const}$, hence $y'=\\text{const}$: a straight line. Endpoints fixed.",
+     "rubric": "Correct functional, first integral identified, conclusion drawn; endpoint conditions stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Beltrami identity",
+     "prompt": "Derive $F-y'F_{y'}=\\text{const}$ when $F$ has no explicit $x$ dependence, starting from the Euler–Lagrange equation.",
+     "solution": "Differentiate $F-y'F_{y'}$ along the curve: $F_y y'+F_{y'}y''-y''F_{y'}-y'(d/dx)F_{y'}=y'[F_y-(d/dx)F_{y'}]=0$ by Euler–Lagrange.",
+     "rubric": "Total derivative handled correctly and Euler–Lagrange invoked at the right step.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Hanging chain setup",
+     "prompt": "Set up, but do not fully solve, the catenary problem: minimise gravitational potential energy of a uniform chain of fixed length between two posts. Identify the multiplier's meaning.",
+     "solution": "Minimise $\\int y\\sqrt{1+y'^2}dx$ subject to $\\int\\sqrt{1+y'^2}dx=\\ell$; augmented integrand $(y+\\lambda)\\sqrt{1+y'^2}$; $\\lambda$ shifts the effective height and relates to horizontal tension per unit weight.",
+     "rubric": "Functional, constraint and multiplier all present with correct physical interpretation.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Varied paths between fixed endpoints",
+    "description": "Several trial curves between two fixed endpoints with the stationary curve highlighted; action values compared.",
+    "spec": "Axes x, y; curves y(x)+epsilon eta(x), eta vanishing at endpoints"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "taylor-classical-mechanics",
+     "locator": "chs. 6-7, 13"
+    }
+   ]
+  },
+  {
+   "id": "lagrangian-mechanics-generalized-coordinates-constraints-equatio",
+   "title": "Lagrangian mechanics: generalized coordinates, constraints, equations of motion",
+   "entry": "Newton's laws force you to track every constraint force, even ones you do not care about. Lagrangian mechanics instead describes a system with the smallest set of coordinates that respect its constraints, writes down kinetic minus potential energy, and lets one equation per coordinate produce the motion. This unit shows how to choose generalized coordinates, classify constraints, and extract equations of motion for pendulums, rolling bodies and coupled systems without free-body diagrams.",
+   "study": [
+    {
+     "heading": "Generalized coordinates and degrees of freedom",
+     "body": "A system's configuration is fixed by its degrees of freedom: three coordinates per particle, minus one for each independent holonomic constraint, meaning a constraint expressible as an equation among coordinates and possibly time. Generalized coordinates $q_i$ are any independent parameters labelling allowed configurations — an angle for a pendulum, arc length along a wire, two angles for a double pendulum. Positions are then functions $\\mathbf r_a(q,t)$, and velocities follow by the chain rule, so kinetic energy becomes a quadratic form in the $\\dot q_i$ with coefficients that may depend on $q$. Choosing coordinates that match the constraint geometry is the main skill; the algebra after that is systematic. Good coordinates also respect symmetry: choosing the centre-of-mass position and relative separation for two interacting particles turns six coordinates into a trivial free motion plus a one-body problem, the reduction behind all two-body physics.",
+     "equations": [
+      "f=3N-\\text{(independent holonomic constraints)}",
+      "T=\\tfrac12\\sum_{ij}a_{ij}(q)\\dot q_i\\dot q_j+\\sum_i b_i(q)\\dot q_i+c(q)"
+     ]
+    },
+    {
+     "heading": "Holonomic, nonholonomic and rheonomic constraints",
+     "body": "Constraints come in kinds that decide whether the Lagrangian machinery applies directly. Holonomic constraints restrict positions and can be built into the coordinates. Nonholonomic constraints restrict velocities without restricting positions — a rolling coin or a knife edge cannot slide sideways yet can reach any position and heading — and need multipliers or a more careful treatment. Constraints depending explicitly on time, such as a bead on a rotating wire, are rheonomic and can do work on the system, so energy need not be conserved. Misclassifying a constraint is a common source of wrong equations: rolling without slipping for a disc in a plane is holonomic, but for a sphere or coin it is not. A useful test is integrability of the constraint equation: if the velocity restriction can be integrated to a relation among positions alone, it was holonomic in disguise, as with a disc rolling in a straight line rather than freely on a plane.",
+     "equations": [
+      "\\text{holonomic: }g(q,t)=0",
+      "\\text{nonholonomic: }\\sum_i a_i(q)\\dot q_i=0\\ \\text{(not integrable)}"
+     ]
+    },
+    {
+     "heading": "Lagrange's equations",
+     "body": "With $L=T-V$ expressed in generalized coordinates, each coordinate obeys $d/dt(\\partial L/\\partial\\dot q_i)-\\partial L/\\partial q_i=Q_i$, where $Q_i$ collects non-conservative generalized forces such as friction or driving. The quantity $p_i=\\partial L/\\partial\\dot q_i$ is the conjugate momentum, which need not look like mass times velocity: for an angle it is an angular momentum. Constraint forces that do no virtual work never appear, which is the method's great economy. If a coordinate is cyclic — absent from $L$ — its conjugate momentum is conserved, linking coordinates, symmetry and conservation laws in one glance. Dimensions provide a check at this stage: each term in Lagrange's equation for a given coordinate must share units, and for an angular coordinate those units are torque, a quick way to catch a missing factor of length.",
+     "equations": [
+      "\\frac{d}{dt}\\frac{\\partial L}{\\partial\\dot q_i}-\\frac{\\partial L}{\\partial q_i}=Q_i",
+      "p_i=\\frac{\\partial L}{\\partial\\dot q_i}"
+     ]
+    },
+    {
+     "heading": "Worked patterns: pendulum and central force",
+     "body": "For a simple pendulum of length $\\ell$, $T=\\tfrac12 m\\ell^2\\dot\\theta^2$ and $V=-mg\\ell\\cos\\theta$, giving $\\ddot\\theta+(g/\\ell)\\sin\\theta=0$ in two lines. For a particle in a central potential, polar coordinates give $L=\\tfrac12 m(\\dot r^2+r^2\\dot\\phi^2)-V(r)$; $\\phi$ is cyclic, so $p_\\phi=mr^2\\dot\\phi$, the angular momentum, is conserved, and the radial equation contains the centrifugal term. These two patterns — one coordinate with a restoring potential, one cyclic coordinate producing a conserved momentum — recur throughout mechanics, from orbits to rigid bodies. Writing $T$ carefully in the chosen coordinates is where most errors enter, so check dimensions and limiting cases. Comparing with Newton's approach shows the economy: tension in the pendulum rod never appears, because the angle coordinate already enforces that constraint; central-force motion has no constraint (and no normal force) to eliminate — polar coordinates instead expose the conserved angular momentum and the centrifugal term in the radial equation.",
+     "equations": [
+      "L_{\\text{pend}}=\\tfrac12 m\\ell^2\\dot\\theta^2+mg\\ell\\cos\\theta",
+      "p_\\phi=mr^2\\dot\\phi=\\text{const}"
+     ]
+    },
+    {
+     "heading": "Multipliers, virtual work and recovering constraint forces",
+     "body": "When coordinates cannot eliminate a constraint, or when the constraint force itself is wanted — the tension in a string, the normal force from a surface — Lagrange multipliers reintroduce it in a controlled way. Adding $\\lambda g(q,t)$ to the Lagrangian gives equations with $\\lambda\\,\\partial g/\\partial q_i$ as the generalized constraint force. Virtual work explains why ideal constraints drop out: allowed virtual displacements are perpendicular to the constraint force, so it does no work in them. Dissipation can be included through a Rayleigh function quadratic in velocities, or simply through $Q_i$ on the right-hand side. Knowing which extension a problem needs is part of modelling, not just calculation. When the constraint force is the quantity of engineering interest, multipliers deliver it without returning to free-body diagrams, and the sign of the multiplier tells whether the constraint pushes or pulls on the system.",
+     "equations": [
+      "\\frac{d}{dt}\\frac{\\partial L}{\\partial\\dot q_i}-\\frac{\\partial L}{\\partial q_i}=\\lambda\\frac{\\partial g}{\\partial q_i}",
+      "Q_i=\\sum_a\\mathbf F_a\\cdot\\frac{\\partial\\mathbf r_a}{\\partial q_i}"
+     ]
+    }
+   ],
+   "regime": "The standard form assumes holonomic constraints and potentials depending on position (velocity-dependent potentials, as in electromagnetism, need the generalized form). Friction and other dissipation enter through generalized forces, not $V$. Nonholonomic systems, impacts and dry friction need multipliers or inequality methods beyond the basic equations.",
+   "workedExample": {
+    "prompt": "A pendulum of length $\\ell=0.50\\ \\mathrm{m}$ swings with small amplitude. Derive its equation from $L$ and find the period, taking $g=9.81\\ \\mathrm{m\\,s^{-2}}$.",
+    "solution": "$L=\\tfrac12 m\\ell^2\\dot\\theta^2+mg\\ell\\cos\\theta$. Then $\\partial L/\\partial\\dot\\theta=m\\ell^2\\dot\\theta$ and $\\partial L/\\partial\\theta=-mg\\ell\\sin\\theta$, so $m\\ell^2\\ddot\\theta+mg\\ell\\sin\\theta=0$. For small $\\theta$, $\\sin\\theta\\approx\\theta$, giving $\\omega=\\sqrt{g/\\ell}=\\sqrt{9.81/0.50}=4.43\\ \\mathrm{rad\\,s^{-1}}$ and $T=2\\pi/\\omega=1.42\\ \\mathrm{s}$.",
+    "answer": "$\\ddot\\theta+(g/\\ell)\\sin\\theta=0$; $T\\approx1.42\\ \\mathrm{s}$"
+   },
+   "commonErrors": [
+    "Writing $T$ in Cartesian components but $V$ in generalized coordinates, mixing coordinate systems.",
+    "Assuming a cyclic coordinate means its velocity is constant; it is the conjugate momentum that is conserved.",
+    "Treating rolling without slipping as always holonomic; for a coin or sphere it is nonholonomic."
+   ],
+   "cards": [
+    {
+     "q": "What is a generalized coordinate?",
+     "a": "An independent parameter labelling allowed configurations, chosen to respect the constraints.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "How many degrees of freedom has a double pendulum in a plane?",
+     "a": "Two: the two rod angles, since each rod length is a holonomic constraint.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Define conjugate momentum.",
+     "a": "$p_i=\\partial L/\\partial\\dot q_i$; for an angle it is an angular momentum.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What is a cyclic coordinate?",
+     "a": "A coordinate absent from $L$; its conjugate momentum is conserved.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Give a nonholonomic constraint example.",
+     "a": "A rolling coin: no sideways slip restricts velocity but not reachable positions.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What does a Lagrange multiplier give you?",
+     "a": "The generalized constraint force, e.g. tension or normal force, via $\\lambda\\,\\partial g/\\partial q_i$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Why do ideal constraint forces drop out?",
+     "a": "They do no virtual work for displacements allowed by the constraints.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "How is friction included in Lagrange's equations?",
+     "a": "As a generalized force $Q_i$ on the right-hand side, or via a Rayleigh dissipation function.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A particle constrained to a sphere's surface has how many degrees of freedom?",
+     "options": [
+      "Four",
+      "Two",
+      "Three",
+      "One"
+     ],
+     "answerIndex": 1,
+     "explanation": "Three coordinates minus one holonomic constraint $r=R$ leaves two.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "For $L=\\tfrac12 m(\\dot r^2+r^2\\dot\\phi^2)-V(r)$, the conserved quantity is:",
+     "options": [
+      "$m\\dot r$ (radial)",
+      "$mr\\dot\\phi$",
+      "$mr^2\\dot\\phi$",
+      "$mr^2\\dot r$"
+     ],
+     "answerIndex": 2,
+     "explanation": "$\\phi$ is cyclic, so $p_\\phi=mr^2\\dot\\phi$ is conserved.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "A bead on a wire rotating at fixed rate is an example of a constraint that is:",
+     "options": [
+      "rheonomic (time-dependent)",
+      "unconstrained",
+      "holonomic and scleronomic (time-free)",
+      "nonholonomic only"
+     ],
+     "answerIndex": 0,
+     "explanation": "The constraint equation contains time explicitly through the wire's angle.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "The conjugate momentum to an angle $\\theta$ has units of:",
+     "options": [
+      "$\\mathrm{kg\\,s^{-1}}$",
+      "$\\mathrm{kg\\,m^2\\,s^{-2}}$",
+      "$\\mathrm{kg\\,m\\,s^{-1}}$",
+      "$\\mathrm{kg\\,m^2\\,s^{-1}}$"
+     ],
+     "answerIndex": 3,
+     "explanation": "It is an angular momentum: $\\mathrm{kg\\,m^2\\,s^{-1}}$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Small oscillations of a pendulum, $\\ell=1.00\\ \\mathrm{m}$, $g=9.81\\ \\mathrm{m\\,s^{-2}}$, have period about:",
+     "options": [
+      "$3.14\\ \\mathrm{s}$",
+      "$6.28\\ \\mathrm{s}$",
+      "$2.01\\ \\mathrm{s}$",
+      "$1.00\\ \\mathrm{s}$"
+     ],
+     "answerIndex": 2,
+     "explanation": "$T=2\\pi\\sqrt{\\ell/g}=2\\pi\\sqrt{1/9.81}\\approx2.01\\ \\mathrm{s}$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Lagrange multipliers are needed when you want:",
+     "options": [
+      "a cyclic coordinate of the system",
+      "the kinetic energy",
+      "the action's value",
+      "the constraint force itself"
+     ],
+     "answerIndex": 3,
+     "explanation": "Multipliers reintroduce constraint forces such as tension in controlled form.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Atwood machine by Lagrangian",
+     "prompt": "Two masses $m_1,m_2$ hang over a massless pulley. Choose one coordinate, write $L$, and find the acceleration.",
+     "solution": "With $x$ the descent of $m_1$: $T=\\tfrac12(m_1+m_2)\\dot x^2$, $V=-(m_1-m_2)gx$, so $(m_1+m_2)\\ddot x=(m_1-m_2)g$.",
+     "rubric": "Single coordinate, correct $T$ and $V$, acceleration $(m_1-m_2)g/(m_1+m_2)$.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Bead on rotating hoop",
+     "prompt": "A bead slides frictionlessly on a hoop of radius $R$ rotating about a vertical diameter at fixed $\\omega$. Write $L$ in the angle from the bottom and find equilibria.",
+     "solution": "$L=\\tfrac12 mR^2\\dot\\theta^2+\\tfrac12 m\\omega^2R^2\\sin^2\\theta+mgR\\cos\\theta$ (signs per convention); equilibria from $dV_{\\rm eff}/d\\theta=0$: $\\theta=0$ or $\\cos\\theta=g/(\\omega^2R)$ when $\\omega^2>g/R$.",
+     "rubric": "Rotational kinetic term present; bifurcation condition $\\omega^2=g/R$ identified.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Generalized force",
+     "prompt": "Derive $Q_i=\\sum_a\\mathbf F_a\\cdot\\partial\\mathbf r_a/\\partial q_i$ from virtual work.",
+     "solution": "$\\delta W=\\sum_a\\mathbf F_a\\cdot\\delta\\mathbf r_a=\\sum_i[\\sum_a\\mathbf F_a\\cdot\\partial\\mathbf r_a/\\partial q_i]\\delta q_i$, and $\\delta W=\\sum_i Q_i\\delta q_i$ by definition.",
+     "rubric": "Chain rule for $\\delta\\mathbf r_a$ and matching coefficients of independent $\\delta q_i$.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Generalized coordinates for constrained systems",
+    "description": "Pendulum angle and polar coordinates for central-force motion, showing coordinates matched to constraints.",
+    "spec": "Diagrams: angle theta from vertical; polar r, phi with angular momentum vector"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "taylor-classical-mechanics",
+     "locator": "chs. 6-7, 13"
+    }
+   ]
+  },
+  {
+   "id": "symmetries-noether-s-theorem-conservation-laws-from-invariance",
+   "title": "Symmetries & Noether's theorem, conservation laws from invariance",
+   "entry": "Energy, momentum and angular momentum are conserved for deep reasons, not by accident. Noether's theorem says each continuous symmetry of the action produces a conserved quantity: time translation gives energy, space translation gives momentum, rotation gives angular momentum. This unit states the theorem precisely, derives the conserved charges, and shows how to read conservation laws off a Lagrangian before solving any equations — a habit that simplifies problems and checks solutions.",
+   "study": [
+    {
+     "heading": "Continuous symmetries of the action",
+     "body": "A symmetry is a transformation of coordinates (and possibly time) that leaves the action unchanged, up to at most a boundary term. The transformations of interest are continuous families parametrised by a small number $\\epsilon$: shifting every position by $\\epsilon\\mathbf a$, rotating by a small angle, advancing time. Because only infinitesimal transformations matter, symmetry becomes a condition on derivatives of $L$. Discrete symmetries such as parity or time reversal are important in quantum physics but yield no Noether charge. The action, not just the equations, is the right object: two Lagrangians differing by a total time derivative give the same motion and the same physics, with charges adjusted accordingly. The theorem's power is that it needs no solution of the equations: symmetry of the action alone, checked by inspection of the Lagrangian, is enough to guarantee a constant of the motion for every trajectory, whatever its details.",
+     "equations": [
+      "q_i\\rightarrow q_i+\\epsilon\\,\\delta q_i,\\qquad \\delta S=0\\ \\text{(up to boundary term)}"
+     ]
+    },
+    {
+     "heading": "Deriving the conserved charge",
+     "body": "Vary the action under the symmetry and integrate by parts. The bulk term vanishes by the equations of motion, so invariance forces the boundary term to be constant in time. That boundary term is the Noether charge, built from conjugate momenta times the coordinate shifts, minus a correction if $L$ changes by a total derivative $dF/dt$. The derivation is short and completely general: it works for particles, rigid bodies and fields, with sums becoming integrals. It also shows why conservation is exact only when the symmetry is exact; approximate symmetries give approximately conserved charges, a quantitative tool in perturbation theory. Boundary terms deserve care: if the Lagrangian changes by a total derivative under the symmetry, the charge is corrected by that function, as happens for Galilean boosts, whose conserved quantity involves explicit time dependence.",
+     "equations": [
+      "Q=\\sum_i p_i\\,\\delta q_i-F,\\qquad \\frac{dQ}{dt}=0\\ \\text{on solutions}",
+      "\\delta L=\\frac{dF}{dt}"
+     ]
+    },
+    {
+     "heading": "The three classic charges",
+     "body": "Invariance under time translation, $L$ having no explicit time dependence, gives the energy function $h=\\sum p_i\\dot q_i-L$, which equals $T+V$ when $T$ is quadratic in velocities and constraints are time-independent. Translation invariance in a direction gives the total momentum component along it; rotational invariance about an axis gives angular momentum about that axis. A central potential is rotationally symmetric but not translationally, so angular momentum is conserved while momentum is not — exactly the pattern used in orbit problems. Reading symmetries first tells you which quantities to trust as constants while integrating. These three charges also organise scattering and orbit problems: energy fixes the accessible region, angular momentum fixes the orbital plane and effective potential, and momentum conservation fixes the centre-of-mass motion independently.",
+     "equations": [
+      "h=\\sum_i p_i\\dot q_i-L",
+      "\\mathbf P=\\sum_a m_a\\dot{\\mathbf r}_a,\\qquad \\mathbf L=\\sum_a\\mathbf r_a\\times m_a\\dot{\\mathbf r}_a"
+     ]
+    },
+    {
+     "heading": "Cyclic coordinates as the simplest case",
+     "body": "A cyclic coordinate is a symmetry in disguise: shifting $q_i$ alone leaves $L$ unchanged, so Noether's charge is just $p_i$. Choosing coordinates adapted to a symmetry — polar coordinates for rotation, centre-of-mass coordinates for translation — converts a hidden conservation law into a cyclic coordinate. This is why coordinate choice is strategic, not cosmetic. Conversely, if a momentum-like quantity is conserved, some coordinate choice makes its origin obvious. Gauge symmetries in electromagnetism and internal symmetries in particle physics extend the same logic far beyond mechanics, with charges such as electric charge arising from phase invariance of fields. Internal symmetries extend the pattern beyond spacetime: invariance under rotating the components of a field among themselves yields charges with no mechanical picture, the origin of isospin and colour-type quantum numbers in particle physics.",
+     "equations": [
+      "q_i\\ \\text{cyclic}\\ \\Rightarrow\\ p_i=\\text{const}"
+     ]
+    },
+    {
+     "heading": "Broken and approximate symmetries",
+     "body": "Real systems rarely have exact symmetries: a pendulum's pivot breaks translation invariance, friction breaks time-translation invariance of the action, and a slightly elliptical potential breaks rotational symmetry. The corresponding charge then drifts at a rate set by the symmetry-breaking term, which Noether's derivation quantifies: $dQ/dt$ equals the explicit variation of $L$ under the would-be symmetry. This turns conservation laws into balance equations, useful for estimating decay of angular momentum under weak torques or energy loss under weak damping. It also warns against invoking a conservation law without checking that the symmetry survives the constraints and external fields actually present. Quantitatively, the drift rate of a nearly conserved charge is often the fastest route to estimating lifetimes of metastable states, because it avoids solving the full perturbed dynamics while capturing the leading symmetry-breaking effect.",
+     "equations": [
+      "\\frac{dQ}{dt}=\\left.\\frac{\\delta L}{\\epsilon}\\right|_{\\text{breaking part}}"
+     ]
+    }
+   ],
+   "regime": "Noether's theorem in this form covers continuous global symmetries of an action principle. It does not directly cover discrete symmetries, dissipative systems without an action, or gauge symmetries, whose charges need the second theorem and constraints. Approximate symmetries give drifting charges, not exact constants.",
+   "workedExample": {
+    "prompt": "A particle moves with $L=\\tfrac12 m(\\dot x^2+\\dot y^2)-\\tfrac12 k(x-y)^2$. Find the symmetry and conserved quantity, and evaluate it for $m=2.0\\ \\mathrm{kg}$, $\\dot x=3.0\\ \\mathrm{m\\,s^{-1}}$, $\\dot y=-1.0\\ \\mathrm{m\\,s^{-1}}$.",
+    "solution": "$L$ depends on $x$ and $y$ only through $x-y$, so shifting both by the same $\\epsilon$ leaves $L$ unchanged: $\\delta x=\\delta y=1$. The Noether charge is $Q=p_x+p_y=m(\\dot x+\\dot y)$. Numerically $Q=2.0\\times(3.0-1.0)=4.0\\ \\mathrm{kg\\,m\\,s^{-1}}$, constant in time even though each momentum separately oscillates.",
+    "answer": "$Q=p_x+p_y=4.0\\ \\mathrm{kg\\,m\\,s^{-1}}$"
+   },
+   "commonErrors": [
+    "Claiming energy is conserved whenever $L$ has no explicit time dependence, even with rheonomic constraints where $h\\ne T+V$ or constraints do work.",
+    "Applying Noether's theorem to discrete symmetries such as parity, which give no conserved charge.",
+    "Assuming a conserved momentum component exists without checking the potential and constraints share the symmetry."
+   ],
+   "cards": [
+    {
+     "q": "State Noether's theorem in one sentence.",
+     "a": "Each continuous symmetry of the action yields a quantity conserved along solutions of the equations of motion.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Which symmetry gives energy conservation?",
+     "a": "Invariance under time translation: $L$ with no explicit time dependence.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Which symmetry gives angular momentum about $z$?",
+     "a": "Invariance under rotations about the $z$ axis.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is the Noether charge for a cyclic coordinate?",
+     "a": "Its conjugate momentum $p_i$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Why does a central potential conserve angular momentum but not linear momentum?",
+     "a": "It is rotationally symmetric about the centre but not translationally symmetric.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What happens to a Noether charge when the symmetry is weakly broken?",
+     "a": "It drifts at a rate set by the symmetry-breaking term in $L$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Do discrete symmetries give Noether charges?",
+     "a": "No; the theorem needs a continuous family of transformations.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is the energy function $h$?",
+     "a": "$h=\\sum p_i\\dot q_i-L$, conserved when $L$ has no explicit time dependence.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Invariance under spatial translation in $x$ conserves:",
+     "options": [
+      "energy",
+      "the action itself",
+      "angular momentum $L_x$",
+      "$p_x$ total"
+     ],
+     "answerIndex": 3,
+     "explanation": "Translation symmetry gives the corresponding total momentum component.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "A Lagrangian independent of time implies conservation of:",
+     "options": [
+      "the kinetic energy alone",
+      "each $p_i$ separately",
+      "the potential energy alone",
+      "$h=\\sum p_i\\dot q_i-L$"
+     ],
+     "answerIndex": 3,
+     "explanation": "Time-translation symmetry conserves the energy function $h$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "For $L=\\tfrac12 m\\dot x^2-\\tfrac12 kx^2$, which quantity is conserved?",
+     "options": [
+      "$p_x$",
+      "total energy $T+V$",
+      "$x$",
+      "the velocity $\\dot x$ alone"
+     ],
+     "answerIndex": 1,
+     "explanation": "The spring breaks translation symmetry but $L$ is time-independent, so energy is conserved.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Parity symmetry $x\\rightarrow-x$ yields a Noether charge that is:",
+     "options": [
+      "momentum",
+      "angular momentum about the origin",
+      "none; it is discrete",
+      "energy"
+     ],
+     "answerIndex": 2,
+     "explanation": "Noether's theorem requires continuous symmetries.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "If $L$ depends on $x,y$ only through $x+y$, the conserved charge is:",
+     "options": [
+      "$p_x+p_y$",
+      "$x+y$ itself",
+      "$p_x-p_y$",
+      "$p_x p_y$"
+     ],
+     "answerIndex": 2,
+     "explanation": "Shifting $x$ by $+\\epsilon$ and $y$ by $-\\epsilon$ leaves $x+y$ unchanged, so $Q=p_x-p_y$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Rotational symmetry about every axis implies conservation of:",
+     "options": [
+      "the full angular momentum vector",
+      "linear momentum",
+      "energy only",
+      "only its magnitude, not direction"
+     ],
+     "answerIndex": 0,
+     "explanation": "Each axis gives one component, together the full vector.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Charge from a rotation",
+     "prompt": "For a particle in a central potential, compute the Noether charge for an infinitesimal rotation about $z$ and identify it.",
+     "solution": "$\\delta x=-y$, $\\delta y=x$, so $Q=-yp_x+xp_y=L_z$, the $z$ component of angular momentum.",
+     "rubric": "Correct infinitesimal shifts and identification with $L_z$.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Energy from time translation",
+     "prompt": "Derive $dh/dt=-\\partial L/\\partial t$ for $h=\\sum p_i\\dot q_i-L$ using Lagrange's equations.",
+     "solution": "Differentiate $h$, substitute $\\dot p_i=\\partial L/\\partial q_i$, cancel terms to leave $-\\partial L/\\partial t$.",
+     "rubric": "Cancellation shown explicitly; conclusion stated for explicit time dependence.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Approximate symmetry estimate",
+     "prompt": "A nearly central potential $V(r)+\\epsilon\\,x$ with small $\\epsilon$ (units of force) acts on a particle. Estimate the rate of change of $L_z$ in terms of $\\epsilon$ and position.",
+     "solution": "Torque about $z$: $\\dot L_z=-\\epsilon\\,\\partial x/\\partial\\phi\\cdot$... precisely $\\dot L_z=-(\\partial V/\\partial\\phi)=\\epsilon y$ with sign per $V$ gradient: force $-\\epsilon\\hat x$ gives torque $z$-component $y\\epsilon$.",
+     "rubric": "Torque computed from the breaking term; magnitude $\\sim\\epsilon|y|$ with units of torque.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram for this unit",
+    "description": "Symmetry-to-charge correspondence is presented in text and equations.",
+    "spec": "none"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "goldstein-classical-mechanics",
+     "locator": "chs. 2, 6-10"
+    }
+   ]
+  },
+  {
+   "id": "hamiltonian-mechanics-phase-space-hamilton-s-equations-liouville",
+   "title": "Hamiltonian mechanics: phase space, Hamilton's equations, Liouville's theorem",
+   "entry": "Lagrangian mechanics tracks positions and velocities; Hamiltonian mechanics tracks positions and momenta, and in that doubled space the motion becomes a flow with beautiful geometry. Trajectories are curves in phase space, energy surfaces confine them, and Liouville's theorem says the flow preserves volume — the seed of statistical mechanics. This unit builds the Legendre transform, Hamilton's equations, and the phase-space picture used from accelerators to thermodynamics.",
+   "study": [
+    {
+     "heading": "The Legendre transform",
+     "body": "The Hamiltonian is obtained from the Lagrangian by trading velocities for conjugate momenta: $H=\\sum p_i\\dot q_i-L$, with velocities eliminated using $p_i=\\partial L/\\partial\\dot q_i$. This is a Legendre transform, the same construction that turns internal energy into enthalpy in thermodynamics. For a standard particle, $H=p^2/2m+V(q)$, recognisably the total energy. But $H$ is fundamentally a function on phase space $(q,p)$, and its partial derivatives, not its value alone, drive the dynamics. When constraints depend on time or potentials depend on velocity, $H$ may differ from $T+V$ while remaining the correct generator of motion. The transform requires the relation between momenta and velocities to be invertible; when it is not, as in gauge theories, constraints appear among the momenta and the Hamiltonian treatment needs Dirac's extension of the formalism.",
+     "equations": [
+      "H(q,p,t)=\\sum_i p_i\\dot q_i-L(q,\\dot q,t)",
+      "p_i=\\frac{\\partial L}{\\partial\\dot q_i}"
+     ]
+    },
+    {
+     "heading": "Hamilton's equations",
+     "body": "Dynamics becomes $2f$ first-order equations: $\\dot q_i=\\partial H/\\partial p_i$ and $\\dot p_i=-\\partial H/\\partial q_i$. The symmetric structure is the point: coordinates and momenta enter on equal footing, foreshadowing canonical transformations and quantum commutators. A cyclic coordinate now appears as $\\partial H/\\partial q_i=0$, hence $\\dot p_i=0$ at a glance. If $H$ has no explicit time dependence, $dH/dt=0$ along trajectories, recovering energy conservation. First-order form also suits numerical integration and stability analysis, where the state is a single point in phase space and the equations give its velocity field. Symplectic geometry is the mathematics behind this symmetry between coordinates and momenta, and it explains why phase-space area, rather than length or volume in configuration space alone, is the conserved currency of Hamiltonian dynamics.",
+     "equations": [
+      "\\dot q_i=\\frac{\\partial H}{\\partial p_i},\\qquad \\dot p_i=-\\frac{\\partial H}{\\partial q_i}",
+      "\\frac{dH}{dt}=\\frac{\\partial H}{\\partial t}"
+     ]
+    },
+    {
+     "heading": "Phase space and energy surfaces",
+     "body": "Phase space has one axis per coordinate and momentum; a state is a point, an evolution is a curve, and distinct trajectories never cross, because the equations determine the future uniquely. For one degree of freedom, constant-energy curves in the $(q,p)$ plane can be drawn exactly: ellipses for a harmonic oscillator, open curves for unbound motion, and a separatrix dividing libration from rotation for a pendulum. Reading these portraits gives periods, turning points and stability without solving differential equations. In higher dimensions trajectories lie on constant-energy hypersurfaces, and the geometry of those surfaces — tori, chaotic seas — organises the later units on integrability and chaos. Turning points, where momentum vanishes, and separatrices, where the period diverges, can be read directly from these portraits, making them the fastest qualitative tool for one-degree-of-freedom problems before any integration is attempted.",
+     "equations": [
+      "H(q,p)=E\\ \\text{(energy surface)}",
+      "\\text{pendulum: }\\frac{p_\\theta^2}{2m\\ell^2}-mg\\ell\\cos\\theta=E"
+     ]
+    },
+    {
+     "heading": "Liouville's theorem",
+     "body": "Consider a cloud of phase-space points representing an ensemble of systems with slightly different initial conditions. Liouville's theorem states that the cloud's volume is exactly preserved by Hamiltonian flow, however much it stretches and folds. The proof is one line: the divergence of the phase-space velocity $(\\dot q,\\dot p)$ vanishes by equality of mixed partial derivatives of $H$. Volume preservation forbids attractors in Hamiltonian systems — trajectories cannot all spiral into a point — and it underwrites the microcanonical ensemble of statistical mechanics, where equal phase-space volumes carry equal probability. Dissipative systems violate it, contracting volume at a rate set by the damping. An important corollary is that Hamiltonian systems cannot have asymptotically stable equilibria attracting a whole neighbourhood, however stable they may look over finite times; apparent settling always signals dissipation or coarse-graining.",
+     "equations": [
+      "\\sum_i\\left(\\frac{\\partial\\dot q_i}{\\partial q_i}+\\frac{\\partial\\dot p_i}{\\partial p_i}\\right)=0",
+      "\\frac{d}{dt}(\\text{phase-space volume})=0"
+     ]
+    },
+    {
+     "heading": "Why the Hamiltonian picture wins",
+     "body": "Three payoffs recur. First, perturbation theory: split $H=H_0+\\epsilon H_1$ and correct the motion of a solvable system systematically, the method behind celestial mechanics and atomic physics. Second, symplectic numerical integrators exploit the geometry to keep energy errors bounded over millions of orbits, where naive schemes drift. Third, the bridge to quantum mechanics: Poisson brackets become commutators, phase-space volume becomes state counting in units of Planck's constant, and $H$ becomes the energy operator. Learning to think in phase space is therefore not a reformulation for its own sake but the native language of advanced dynamics. These advantages compound in research practice: perturbation theory, geometric integration and quantisation all start from the Hamiltonian, which is why it, rather than the Lagrangian, is the usual starting point beyond undergraduate mechanics.",
+     "equations": [
+      "H=H_0+\\epsilon H_1,\\qquad \\epsilon\\ll1"
+     ]
+    }
+   ],
+   "regime": "Hamiltonian form assumes a non-degenerate Legendre transform (velocities solvable from momenta) and no dissipation; friction contracts phase volume and needs extra terms. Singular Lagrangians, as in gauge theories, require constraint analysis. Phase portraits are exact only for one degree of freedom; higher dimensions need sections.",
+   "workedExample": {
+    "prompt": "A harmonic oscillator has $m=0.20\\ \\mathrm{kg}$, $k=20\\ \\mathrm{N\\,m^{-1}}$ and energy $E=0.10\\ \\mathrm{J}$. Find the phase-space ellipse semi-axes and enclosed area.",
+    "solution": "$H=p^2/(2m)+\\tfrac12 kq^2=E$. Maximum displacement: $q_{\\max}=\\sqrt{2E/k}=\\sqrt{0.20/20}=0.10\\ \\mathrm{m}$. Maximum momentum: $p_{\\max}=\\sqrt{2mE}=\\sqrt{0.040}=0.20\\ \\mathrm{kg\\,m\\,s^{-1}}$. The ellipse area is $\\pi q_{\\max}p_{\\max}=\\pi(0.10)(0.20)=0.063\\ \\mathrm{kg\\,m^2\\,s^{-1}}$, equal to $2\\pi E/\\omega$ with $\\omega=\\sqrt{k/m}=10\\ \\mathrm{rad\\,s^{-1}}$.",
+    "answer": "$q_{\\max}=0.10\\ \\mathrm{m}$, $p_{\\max}=0.20\\ \\mathrm{kg\\,m\\,s^{-1}}$, area $\\approx0.063\\ \\mathrm{J\\,s}$"
+   },
+   "commonErrors": [
+    "Assuming $H=T+V$ always; with time-dependent constraints or velocity-dependent potentials it need not equal the energy.",
+    "Drawing phase trajectories that cross, which would violate uniqueness of solutions.",
+    "Applying Liouville volume preservation to damped systems, whose phase volume contracts."
+   ],
+   "cards": [
+    {
+     "q": "Define the Hamiltonian.",
+     "a": "$H=\\sum p_i\\dot q_i-L$ with velocities eliminated in favour of momenta: the Legendre transform of $L$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "State Hamilton's equations.",
+     "a": "$\\dot q_i=\\partial H/\\partial p_i$ and $\\dot p_i=-\\partial H/\\partial q_i$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is phase space?",
+     "a": "The space of all $(q,p)$ pairs; a state is a point and evolution is a curve through it.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "State Liouville's theorem.",
+     "a": "Hamiltonian flow preserves phase-space volume exactly.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Why can Hamiltonian trajectories not cross?",
+     "a": "The equations give a unique velocity at each point, so crossing would mean two futures from one state.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "When is $H$ conserved?",
+     "a": "When $H$ has no explicit time dependence, since $dH/dt=\\partial H/\\partial t$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is a separatrix?",
+     "a": "The energy curve dividing qualitatively different motions, e.g. pendulum libration from rotation.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Why does Liouville forbid attractors?",
+     "a": "An attractor would require phase volume to shrink to zero, contradicting volume preservation.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $H=p^2/2m+V(q)$, Hamilton's equation for $\\dot p$ is:",
+     "options": [
+      "$\\dot p=p/m$",
+      "$\\dot p=-dV/dq$",
+      "$\\dot p=0$ always",
+      "$\\dot p=+dV/dq$"
+     ],
+     "answerIndex": 1,
+     "explanation": "$\\dot p=-\\partial H/\\partial q=-dV/dq$, Newton's second law.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Phase-space volume under Hamiltonian flow:",
+     "options": [
+      "is exactly preserved",
+      "oscillates in sign",
+      "grows exponentially",
+      "shrinks to attractors"
+     ],
+     "answerIndex": 0,
+     "explanation": "Liouville's theorem: divergence of the phase flow vanishes.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "A harmonic oscillator's phase portrait consists of:",
+     "options": [
+      "straight lines",
+      "spirals inward",
+      "parabolas",
+      "ellipses"
+     ],
+     "answerIndex": 3,
+     "explanation": "Constant $p^2/2m+\\tfrac12kq^2$ gives ellipses in the $(q,p)$ plane.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "If $H$ depends explicitly on time, then along a trajectory:",
+     "options": [
+      "$H$ must always decrease",
+      "$q$ and $p$ both freeze",
+      "$dH/dt=\\partial H/\\partial t$",
+      "$H$ is still exactly constant"
+     ],
+     "answerIndex": 2,
+     "explanation": "The total derivative reduces to the explicit partial derivative.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Doubling an oscillator's energy multiplies its phase-ellipse area by:",
+     "options": [
+      "$4$",
+      "$2$",
+      "$1$ (unchanged)",
+      "$\\sqrt2$"
+     ],
+     "answerIndex": 1,
+     "explanation": "Area $=2\\pi E/\\omega$ is proportional to $E$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "The Legendre transform trades which variables?",
+     "options": [
+      "$\\dot q$ for $p$",
+      "$q$ exchanged for $t$",
+      "$p$ exchanged for $E$",
+      "$q$ exchanged for $p$"
+     ],
+     "answerIndex": 0,
+     "explanation": "Velocities are replaced by conjugate momenta as independent variables.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Charged particle Hamiltonian",
+     "prompt": "A particle of charge $e$ in potentials $(\\phi,\\mathbf A)$ has $L=\\tfrac12 mv^2+e\\mathbf v\\cdot\\mathbf A-e\\phi$. Find $\\mathbf p$ and $H$.",
+     "solution": "$\\mathbf p=m\\mathbf v+e\\mathbf A$, so $\\mathbf v=(\\mathbf p-e\\mathbf A)/m$ and $H=(\\mathbf p-e\\mathbf A)^2/2m+e\\phi$.",
+     "rubric": "Canonical momentum distinguished from kinetic momentum; $H$ expressed in $(\\mathbf r,\\mathbf p)$.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Liouville from divergence",
+     "prompt": "Prove phase volume is preserved by computing the divergence of $(\\dot q,\\dot p)$ for one degree of freedom.",
+     "solution": "$\\partial\\dot q/\\partial q+\\partial\\dot p/\\partial p=H_{pq}-H_{qp}=0$ by equality of mixed partials.",
+     "rubric": "Hamilton's equations substituted; mixed partials cancel.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Pendulum separatrix",
+     "prompt": "For a pendulum, find the separatrix energy and the maximum angular speed on it, in terms of $m,g,\\ell$.",
+     "solution": "Separatrix passes through the inverted position at rest: $E=mg\\ell$. At the bottom $\\tfrac12 m\\ell^2\\dot\\theta^2-mg\\ell=mg\\ell$, so $|\\dot\\theta|_{\\max}=2\\sqrt{g/\\ell}$.",
+     "rubric": "Energy reference consistent; result $2\\sqrt{g/\\ell}$ with correct units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Phase portrait of pendulum and oscillator",
+    "description": "Energy curves in the (q,p) plane: ellipses for the oscillator; libration, separatrix and rotation for the pendulum.",
+    "spec": "Axes q (or theta), p; contours H(q,p)=E for several E"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "goldstein-classical-mechanics",
+     "locator": "chs. 2, 6-10"
+    }
+   ]
+  },
+  {
+   "id": "canonical-transformations-poisson-brackets-generating-functions",
+   "title": "Canonical transformations, Poisson brackets, generating functions",
+   "entry": "Changing coordinates in Lagrangian mechanics is easy; changing both coordinates and momenta while preserving Hamilton's equations is the deeper move. Such canonical transformations let you choose variables in which a problem becomes trivial — action-angle variables being the prize example. Poisson brackets give the algebra of observables in phase space and are the classical ancestor of quantum commutators. This unit defines both, with generating functions as the practical construction kit.",
+   "study": [
+    {
+     "heading": "What makes a transformation canonical",
+     "body": "A transformation $(q,p)\\rightarrow(Q,P)$ is canonical if Hamilton's equations keep their form in the new variables, with some new Hamiltonian $K(Q,P,t)$. Equivalent tests are often easier: the fundamental Poisson brackets must be preserved, or the symplectic form $\\sum dq_i\\wedge dp_i$ must be invariant, which also implies phase-volume preservation. Arbitrary changes of variables fail these tests and destroy the structure that makes Hamiltonian mechanics powerful. Canonical transformations include point transformations of coordinates, rotations of phase space, and exchanges of coordinate and momentum roles, all on an equal footing. Preservation of the symplectic form is the invariant statement behind these bracket conditions, and it is what symplectic integrators are designed to respect exactly at each numerical step, giving their excellent long-term energy behaviour. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\{Q_i,P_j\\}=\\delta_{ij},\\quad \\{Q_i,Q_j\\}=\\{P_i,P_j\\}=0"
+     ]
+    },
+    {
+     "heading": "Poisson brackets",
+     "body": "The Poisson bracket of two functions on phase space, $\\{A,B\\}=\\sum(\\partial A/\\partial q\\,\\partial B/\\partial p-\\partial A/\\partial p\\,\\partial B/\\partial q)$, measures how $A$ changes along the flow generated by $B$. In particular $dA/dt=\\{A,H\\}+\\partial A/\\partial t$, so $A$ is conserved exactly when it brackets to zero with $H$ (and has no explicit time dependence). Brackets obey antisymmetry, the Leibniz rule and the Jacobi identity, making observables a Lie algebra. Angular momentum components satisfy $\\{L_i,L_j\\}=\\epsilon_{ijk}L_k$, the same algebra that quantum angular momentum inherits with commutators. The Jacobi identity is the consistency condition ensuring that successive transformations generated by different functions compose correctly; without it, the algebra of observables would not close and symmetry generators would be ambiguous. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\{A,B\\}=\\sum_i\\left(\\frac{\\partial A}{\\partial q_i}\\frac{\\partial B}{\\partial p_i}-\\frac{\\partial A}{\\partial p_i}\\frac{\\partial B}{\\partial q_i}\\right)",
+      "\\frac{dA}{dt}=\\{A,H\\}+\\frac{\\partial A}{\\partial t}"
+     ]
+    },
+    {
+     "heading": "Generating functions",
+     "body": "Canonical transformations are constructed from a generating function of mixed old and new variables. With $F_2(q,P,t)$, the relations are $p=\\partial F_2/\\partial q$, $Q=\\partial F_2/\\partial P$, and $K=H+\\partial F_2/\\partial t$. Four standard types cover different choices of independent variables; the identity transformation is $F_2=qP$. To solve a problem, choose $F$ so the new Hamiltonian depends on as few variables as possible — ideally only on new momenta, making them constants and the new coordinates linear in time. Hamilton–Jacobi theory, next unit, is the limiting case where $K=0$ entirely. Generating functions also make approximation systematic: choosing one close to the identity and truncating generates the canonical perturbation theory used for planetary motion, accelerator lattices and molecular spectroscopy alike. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "p=\\frac{\\partial F_2}{\\partial q},\\qquad Q=\\frac{\\partial F_2}{\\partial P},\\qquad K=H+\\frac{\\partial F_2}{\\partial t}"
+     ]
+    },
+    {
+     "heading": "Infinitesimal transformations and symmetries",
+     "body": "A function $G(q,p)$ generates an infinitesimal canonical transformation $\\delta A=\\epsilon\\{A,G\\}$ for every observable $A$. Momentum $p$ generates translations in $q$; angular momentum generates rotations; $H$ itself generates time evolution. This unifies symmetry and dynamics: a conserved quantity generates a symmetry of $H$, and a symmetry's generator is conserved — Noether's theorem in Hamiltonian language. It also gives a computational tool: brackets with $G$ tell you how any quantity transforms, without finite transformation formulas. Quantum mechanics promotes exactly this structure, replacing brackets by commutators divided by $i\\hbar$. This generator viewpoint is the cleanest statement of the symmetry-conservation link: functions that bracket to zero with the Hamiltonian generate transformations leaving the dynamics invariant, and conversely every such symmetry has a generator. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\delta A=\\epsilon\\{A,G\\},\\qquad \\{q,p\\}=1"
+     ]
+    },
+    {
+     "heading": "Canonical does not mean physical",
+     "body": "New coordinates need not be positions of anything; action variables, normal-mode amplitudes and Fourier components are canonical variables with no direct spatial meaning. Units can be redistributed between $Q$ and $P$ as long as their product keeps units of action. What must be preserved is the bracket structure, not intuition. Conversely, a transformation that looks harmless, such as scaling $q$ alone, is not canonical unless $p$ scales inversely. Checking fundamental brackets is the reliable test, and it takes seconds — do it before trusting any proposed change of variables in an exam or a simulation. A practical check is dimensional: each product $Q_iP_i$ must carry units of action, joule-seconds, so any proposed transformation violating that bookkeeping cannot be canonical, whatever its algebraic appearance.",
+     "equations": [
+      "Q=\\lambda q,\\quad P=p/\\lambda\\ \\Rightarrow\\ \\{Q,P\\}=1"
+     ]
+    }
+   ],
+   "regime": "Canonical machinery assumes smooth transformations and a standard symplectic structure; constraints, dissipation and non-smooth changes need extensions. Generating functions of a given type may fail where the mixed variables are not independent, requiring a different type or local patches. Check these conditions before applying the results quantitatively to any concrete system.",
+   "workedExample": {
+    "prompt": "Show that $Q=2q$, $P=p/2$ is canonical, and find the new Hamiltonian for $H=p^2/2m+\\tfrac12 kq^2$.",
+    "solution": "$\\{Q,P\\}=(\\partial Q/\\partial q)(\\partial P/\\partial p)-(\\partial Q/\\partial p)(\\partial P/\\partial q)=2\\times\\tfrac12-0=1$, and $\\{Q,Q\\}=\\{P,P\\}=0$, so the transformation is canonical. Inverting, $q=Q/2$, $p=2P$, so $K=H=2P^2/m+kQ^2/8$. Hamilton's equations in $(Q,P)$ reproduce the same oscillator frequency $\\omega=\\sqrt{k/m}$, as they must.",
+    "answer": "Canonical, since $\\{Q,P\\}=1$; $K=2P^2/m+kQ^2/8$"
+   },
+   "commonErrors": [
+    "Scaling $q$ without inversely scaling $p$ and still calling the transformation canonical.",
+    "Forgetting $K=H+\\partial F/\\partial t$ when the generating function depends explicitly on time.",
+    "Treating Poisson brackets as ordinary products; order matters, $\\{A,B\\}=-\\{B,A\\}$."
+   ],
+   "cards": [
+    {
+     "q": "Define a canonical transformation.",
+     "a": "A change $(q,p)\\rightarrow(Q,P)$ preserving Hamilton's equations' form, equivalently the fundamental Poisson brackets.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "State the fundamental Poisson brackets.",
+     "a": "$\\{q_i,p_j\\}=\\delta_{ij}$, $\\{q_i,q_j\\}=\\{p_i,p_j\\}=0$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "How does an observable evolve in bracket language?",
+     "a": "$dA/dt=\\{A,H\\}+\\partial A/\\partial t$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What generates translations in $q$?",
+     "a": "The conjugate momentum $p$, via $\\delta A=\\epsilon\\{A,p\\}$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Give the $F_2(q,P)$ generating relations.",
+     "a": "$p=\\partial F_2/\\partial q$, $Q=\\partial F_2/\\partial P$, $K=H+\\partial F_2/\\partial t$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What algebra do angular momentum brackets obey?",
+     "a": "$\\{L_i,L_j\\}=\\epsilon_{ijk}L_k$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Is $Q=q$, $P=2p$ canonical?",
+     "a": "No: $\\{Q,P\\}=2\\ne1$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is the quantum analogue of a Poisson bracket?",
+     "a": "The commutator divided by $i\\hbar$: $\\{A,B\\}\\rightarrow[A,B]/(i\\hbar)$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The bracket $\\{q,p\\}$ equals:",
+     "options": [
+      "$-1$",
+      "$qp$",
+      "$0$",
+      "$1$"
+     ],
+     "answerIndex": 3,
+     "explanation": "This is the fundamental bracket defining canonical variables.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "If $\\{A,H\\}=0$ and $A$ has no explicit time dependence, then $A$ is:",
+     "options": [
+      "zero",
+      "conserved",
+      "a coordinate",
+      "equal to $H$"
+     ],
+     "answerIndex": 1,
+     "explanation": "$dA/dt=\\{A,H\\}=0$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Which transformation is canonical?",
+     "options": [
+      "$Q=q^2,\\ P=p$",
+      "$Q=q+p,\\ P=2p$",
+      "$Q=2q,\\ P=2p$",
+      "$Q=2q,\\ P=p/2$"
+     ],
+     "answerIndex": 3,
+     "explanation": "Inverse scaling gives $\\{Q,P\\}=2\\cdot\\tfrac12=1$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "The generator of time evolution is:",
+     "options": [
+      "the Hamiltonian $H$",
+      "angular momentum $L$",
+      "the action $S$",
+      "momentum $p$"
+     ],
+     "answerIndex": 0,
+     "explanation": "$dA/dt=\\{A,H\\}$ for time-independent $A$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "For $F_2=qP$, the transformation is:",
+     "options": [
+      "the identity",
+      "not canonical",
+      "an exchange $Q=p$",
+      "a scaling by two"
+     ],
+     "answerIndex": 0,
+     "explanation": "$p=\\partial F_2/\\partial q=P$ and $Q=\\partial F_2/\\partial P=q$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "$\\{L_z,p_x\\}$ equals:",
+     "options": [
+      "$p_x$",
+      "$-p_y$",
+      "$p_y$",
+      "$0$"
+     ],
+     "answerIndex": 2,
+     "explanation": "Angular momentum generates rotations: $\\{L_z,p_x\\}=p_y$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "Jacobi identity check",
+     "prompt": "Verify the Jacobi identity for $A=q$, $B=p$, $C=q^2p$ by direct computation.",
+     "solution": "$\\{q,p\\}=1$, $\\{p,q^2p\\}=-2qp$, $\\{q^2p,q\\}=-q^2$; cyclic sum of double brackets: $\\{q,-2qp\\}+\\{p,-q^2\\}+\\{q^2p,1\\}=-2q+2q+0=0$.",
+     "rubric": "All three brackets computed with correct signs; sum zero.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Exchange transformation",
+     "prompt": "Show $Q=p$, $P=-q$ is canonical and find a generating function.",
+     "solution": "$\\{Q,P\\}=\\{p,-q\\}=1$. $F_1(q,Q)=qQ$ gives $p=\\partial F_1/\\partial q=Q$ and $P=-\\partial F_1/\\partial Q=-q$.",
+     "rubric": "Bracket check plus correct $F_1$ relations with signs.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Conserved quantity hunt",
+     "prompt": "For $H=p^2/2m+V(r)$ in three dimensions, show each $L_i$ is conserved using brackets or symmetry.",
+     "solution": "$H$ is rotationally invariant, so $\\{L_i,H\\}=0$; explicitly $\\{L_z,p^2\\}=0$ and $\\{L_z,V(r)\\}=0$ since $V$ depends only on $r$.",
+     "rubric": "Invariance argument or explicit bracket, concluding $dL_i/dt=0$.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram for this unit",
+    "description": "Bracket algebra and generating functions are presented in text and equations.",
+    "spec": "none"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "goldstein-classical-mechanics",
+     "locator": "chs. 2, 6-10"
+    }
+   ]
+  },
+  {
+   "id": "hamiltonjacobi-theory-actionangle-variables-adiabatic-invariants",
+   "title": "Hamilton–Jacobi theory, action–angle variables, adiabatic invariants",
+   "entry": "Hamilton–Jacobi theory turns dynamics into a single partial differential equation whose solution, Hamilton's principal function, generates the motion and bridges classical mechanics to wave optics and quantum theory. For periodic systems its natural variables are actions and angles: actions stay constant, angles advance uniformly. When parameters change slowly, actions are adiabatic invariants — a principle behind magnetic mirrors, pendulum clocks and early quantum theory.",
+   "study": [
+    {
+     "heading": "Hamilton's principal function",
+     "body": "Seek a canonical transformation to new variables that are all constant, so the new Hamiltonian vanishes. The generating function $S(q,\\alpha,t)$, Hamilton's principal function, then satisfies the Hamilton–Jacobi equation $H(q,\\partial S/\\partial q,t)+\\partial S/\\partial t=0$, with momenta given by $p=\\partial S/\\partial q$. The constants $\\alpha$ are the new momenta and $\\beta=\\partial S/\\partial\\alpha$ the new coordinates; inverting gives $q(t)$. Solving one PDE replaces solving coupled ODEs, and separation of variables often makes the PDE tractable. The same $S$ reappears as the phase in the semiclassical wavefunction $\\sim e^{iS/\\hbar}$. The equation is first-order but nonlinear, and its characteristics are precisely the trajectories of the system, so solving it by characteristics returns the original dynamics; the gain lies in separation of variables and in the wave analogy.",
+     "equations": [
+      "H\\left(q,\\frac{\\partial S}{\\partial q},t\\right)+\\frac{\\partial S}{\\partial t}=0",
+      "p_i=\\frac{\\partial S}{\\partial q_i},\\qquad \\beta_i=\\frac{\\partial S}{\\partial\\alpha_i}"
+     ]
+    },
+    {
+     "heading": "Separation and cyclic coordinates",
+     "body": "If $H$ is time-independent, try $S=W(q)-Et$; the Hamilton–Jacobi equation becomes $H(q,W')=E$, and $W$, the abbreviated action, is an integral over the orbit. Cyclic coordinates separate immediately: $S$ is linear in them with constant coefficients equal to the conserved momenta. Central-force motion separates in spherical coordinates, yielding radial motion in an effective potential. Each separation constant is a conserved quantity, so integrability and separability are two faces of one property. Choosing coordinates in which the equation separates is the practical art, guided by the symmetries of $H$. Separability depends on coordinate choice in a way classified by Stäckel's theorem, and the same coordinate systems that separate Hamilton–Jacobi also separate the Schrödinger equation, another classical-quantum parallel worth remembering. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "S=W(q)-Et,\\qquad H\\left(q,\\frac{dW}{dq}\\right)=E"
+     ]
+    },
+    {
+     "heading": "Action variables",
+     "body": "For bound periodic motion in one degree of freedom, define the action $J=(1/2\\pi)\\oint p\\,dq$, the phase-space area enclosed by the orbit divided by $2\\pi$. For the harmonic oscillator $J=E/\\omega$. In several degrees of freedom, each independent cycle of an invariant torus gives an action $J_i$, and $H$ becomes a function of the actions alone, $H=H(J)$. Actions have units of angular momentum (joule-seconds) and measure the size of the motion in a coordinate-independent way. They are the quantities early quantum theory quantised in units of $\\hbar$, foreshadowing exact results for integrable systems. Because actions measure enclosed phase area, they are adiabatic invariants and quantisation variables at once, which is why old quantum theory, for all its flaws, got hydrogen and oscillator spectra essentially right.",
+     "equations": [
+      "J=\\frac{1}{2\\pi}\\oint p\\,dq,\\qquad J_{\\text{osc}}=\\frac{E}{\\omega}"
+     ]
+    },
+    {
+     "heading": "Angle variables and frequencies",
+     "body": "The conjugate angles $\\theta_i$ advance at constant rates $\\dot\\theta_i=\\partial H/\\partial J_i=\\omega_i(J)$, so motion on each torus is uniform winding. If frequency ratios are rational, trajectories close; if irrational, they densely cover the torus — quasiperiodic motion. This torus picture is the reference state for perturbation theory: KAM theory, later in this section, asks which tori survive small perturbations. Frequencies depending on actions (nonlinearity) is what makes resonances and chaos possible; for the harmonic oscillator alone, frequency is action-independent and everything is degenerate. Frequency maps, plotting frequencies against actions, are a standard diagnostic in accelerator and celestial dynamics, revealing resonances as plateaus or distortions where the smooth dependence breaks down. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\dot\\theta_i=\\frac{\\partial H}{\\partial J_i}=\\omega_i(J),\\qquad \\dot J_i=0"
+     ]
+    },
+    {
+     "heading": "Adiabatic invariants",
+     "body": "If a parameter of the system — pendulum length, spring constant, magnetic field strength — changes slowly compared with the oscillation period, the action $J$ remains nearly constant even though energy and amplitude change. For a pendulum whose length slowly doubles, $E=J\\omega$ falls by $1/\\sqrt2$ while $J$ is fixed. Adiabatic invariance explains magnetic-mirror confinement, where a charged particle's magnetic moment $\\mu$ is the invariant, and it underlies adiabatic quantum computing. The invariance is not exact: corrections are exponentially small in the ratio of timescales for smooth changes, but resonant or sudden changes break it. Exponentially small corrections mean adiabatic invariance is often far better than a naive power-series estimate suggests, a subtlety with consequences from plasma confinement to the theory of adiabatic quantum algorithms.",
+     "equations": [
+      "J\\approx\\text{const}\\quad\\text{for slow parameter change}",
+      "\\mu=\\frac{mv_\\perp^2}{2B}\\ \\text{(magnetic moment invariant)}"
+     ]
+    }
+   ],
+   "regime": "Action-angle variables exist globally only for integrable systems with bound motion; separatrices, resonances and chaos obstruct them. Adiabatic invariance needs a clear separation of timescales and fails near separatrices or resonances, where small changes cause jumps in $J$. Check these conditions before applying the results quantitatively to any concrete system.",
+   "workedExample": {
+    "prompt": "A pendulum's length is slowly increased from $\\ell$ to $2\\ell$ while it swings with small amplitude and initial energy $E_0=0.20\\ \\mathrm{J}$. Find the final energy and how the angular amplitude changes.",
+    "solution": "For small oscillations $J=E/\\omega$ with $\\omega=\\sqrt{g/\\ell}$, and $J$ is adiabatically invariant. Doubling $\\ell$ divides $\\omega$ by $\\sqrt2$, so $E$ falls to $E_0/\\sqrt2=0.14\\ \\mathrm{J}$. With $E=\\tfrac12 mg\\ell\\theta_{\\max}^2$, $\\theta_{\\max}^2\\propto E/\\ell$ falls by $2\\sqrt2$, so $\\theta_{\\max}$ shrinks by $2^{3/4}\\approx1.68$.",
+    "answer": "$E_f\\approx0.14\\ \\mathrm{J}$; amplitude divided by about $1.68$"
+   },
+   "commonErrors": [
+    "Treating adiabatic invariance as exact energy conservation; energy changes precisely because $\\omega$ changes at fixed $J$.",
+    "Applying action-angle variables across a separatrix, where the topology of motion changes.",
+    "Confusing Hamilton's principal function $S$ with the action variable $J$; they are related but distinct."
+   ],
+   "cards": [
+    {
+     "q": "State the Hamilton–Jacobi equation.",
+     "a": "$H(q,\\partial S/\\partial q,t)+\\partial S/\\partial t=0$ for Hamilton's principal function $S$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Define the action variable for 1D bound motion.",
+     "a": "$J=(1/2\\pi)\\oint p\\,dq$, enclosed phase area over $2\\pi$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is $J$ for a harmonic oscillator?",
+     "a": "$J=E/\\omega$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "How do angle variables evolve?",
+     "a": "Uniformly: $\\dot\\theta_i=\\omega_i(J)$, constant on each torus.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is an adiabatic invariant?",
+     "a": "A quantity, typically $J$, nearly constant when parameters change slowly versus the period.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What happens on a torus with irrational frequency ratio?",
+     "a": "The trajectory never closes and densely covers the torus (quasiperiodic motion).",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Give a physical adiabatic invariant besides $J$.",
+     "a": "The magnetic moment $\\mu=mv_\\perp^2/(2B)$ of a gyrating charged particle.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "How does $S$ enter semiclassical quantum mechanics?",
+     "a": "As the phase: wavefunction $\\sim e^{iS/\\hbar}$ in the WKB approximation.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For a harmonic oscillator, doubling $E$ at fixed $\\omega$ multiplies $J$ by:",
+     "options": [
+      "$4$",
+      "$\\sqrt2$",
+      "$1$",
+      "$2$"
+     ],
+     "answerIndex": 3,
+     "explanation": "$J=E/\\omega$ is proportional to $E$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Slowly doubling a pendulum's length changes its small-oscillation energy by factor:",
+     "options": [
+      "$1.414$",
+      "$0.500$",
+      "$0.707$",
+      "$2.000$"
+     ],
+     "answerIndex": 2,
+     "explanation": "$J=E/\\omega$ fixed and $\\omega\\propto\\ell^{-1/2}$ give $E\\propto1/\\sqrt\\ell$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "In action-angle variables, $H$ depends on:",
+     "options": [
+      "actions only",
+      "angles only",
+      "both equally",
+      "neither"
+     ],
+     "answerIndex": 0,
+     "explanation": "By construction $H=H(J)$, so actions are constant and angles advance uniformly.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Hamilton's principal function generates a transformation to variables that are:",
+     "options": [
+      "rapidly oscillating",
+      "all constant",
+      "purely imaginary",
+      "equal to $q,p$"
+     ],
+     "answerIndex": 1,
+     "explanation": "The goal is $K=0$, so new coordinates and momenta are constants.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Adiabatic invariance requires parameter change that is:",
+     "options": [
+      "sudden",
+      "slow versus the period",
+      "periodic at the natural frequency $\\omega$",
+      "resonant"
+     ],
+     "answerIndex": 1,
+     "explanation": "Timescale separation is the essential condition.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Units of the action variable $J$ are:",
+     "options": [
+      "$\\mathrm{kg\\,m\\,s^{-1}}$",
+      "$\\mathrm{J}$",
+      "$\\mathrm{J\\,s}$",
+      "dimensionless"
+     ],
+     "answerIndex": 2,
+     "explanation": "$J$ is phase area over $2\\pi$: energy times time.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "Oscillator action",
+     "prompt": "Compute $J=(1/2\\pi)\\oint p\\,dq$ for a harmonic oscillator and confirm $J=E/\\omega$.",
+     "solution": "The orbit is an ellipse with semi-axes $\\sqrt{2E/k}$ and $\\sqrt{2mE}$; area $=2\\pi E/\\omega$, so $J=E/\\omega$.",
+     "rubric": "Ellipse area computed and divided by $2\\pi$.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Free particle Hamilton–Jacobi",
+     "prompt": "Solve the Hamilton–Jacobi equation for a free particle and recover uniform motion.",
+     "solution": "$S=\\alpha q-\\alpha^2 t/2m$; $p=\\alpha$, $\\beta=\\partial S/\\partial\\alpha=q-\\alpha t/m$, so $q=\\beta+pt/m$.",
+     "rubric": "Separated solution, constants identified, trajectory recovered.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Magnetic mirror estimate",
+     "prompt": "A particle with pitch angle $60^\\circ$ at field $B_0$ moves into stronger field. Using $\\mu$ invariance and energy conservation, find the mirror field ratio $B_m/B_0$ where it reflects.",
+     "solution": "$v_\\perp^2/B$ const and $v^2$ const: reflection when $v_\\perp=v$, so $B_m/B_0=1/\\sin^2 60^\\circ=4/3\\approx1.33$.",
+     "rubric": "Both invariants used; ratio $1.33$ dimensionless.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Invariant tori and action variables",
+    "description": "Nested tori in phase space with angle winding; action as enclosed area for one degree of freedom.",
+    "spec": "Phase plane contours H=E with area 2 pi J shaded; torus schematic"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "goldstein-classical-mechanics",
+     "locator": "chs. 2, 6-10"
+    }
+   ]
+  },
+  {
+   "id": "small-oscillations-matrix-method-normal-modes-of-many-body-syste",
+   "title": "Small oscillations matrix method, normal modes of many-body systems",
+   "entry": "Near a stable equilibrium, almost any system behaves like a set of independent harmonic oscillators — its normal modes. The matrix method finds them for many coupled coordinates at once: expand kinetic and potential energies to quadratic order, solve a generalized eigenvalue problem, and diagonalise. This unit develops that machinery, which underlies molecular vibrations, lattice phonons, structural engineering and the coupled-oscillator physics met earlier.",
+   "study": [
+    {
+     "heading": "Expanding about equilibrium",
+     "body": "Let $q_i$ measure displacements from a stable equilibrium. The potential expands as $V=V_0+\\tfrac12\\sum V_{ij}q_iq_j+\\cdots$ with no linear term, because equilibrium means vanishing gradient, and the kinetic energy is $T=\\tfrac12\\sum T_{ij}\\dot q_i\\dot q_j$ with coefficients evaluated at equilibrium. Both matrices are symmetric; $T$ is positive definite and $V$ (the Hessian) is positive definite at a stable minimum. Keeping only quadratic terms is the small-oscillation approximation: the equations become linear, so superposition holds and modes are exact solutions of the approximate system. Anharmonic corrections enter as perturbations when amplitudes grow. The matrices can be read off directly: diagonal entries of the potential matrix are restoring coefficients for single-coordinate displacements, while off-diagonal entries encode coupling, so sign patterns already reveal much of the mode structure.",
+     "equations": [
+      "T=\\tfrac12\\dot{\\mathbf q}^{T}\\mathbf T\\dot{\\mathbf q},\\qquad V=\\tfrac12{\\mathbf q}^{T}\\mathbf V\\mathbf q",
+      "\\mathbf T\\ddot{\\mathbf q}+\\mathbf V{\\mathbf q}=0"
+     ]
+    },
+    {
+     "heading": "The generalized eigenvalue problem",
+     "body": "Seek solutions where every coordinate oscillates at one frequency, $\\mathbf q=\\mathbf a\\cos(\\omega t+\\phi)$. Substitution gives $(\\mathbf V-\\omega^2\\mathbf T)\\mathbf a=0$, which has nonzero solutions only when $\\det(\\mathbf V-\\omega^2\\mathbf T)=0$. That secular equation yields $f$ values of $\\omega^2$, one per degree of freedom, each with an eigenvector $\\mathbf a$ giving the mode shape: the relative amplitudes and phases of the coordinates. Frequencies are real and non-negative for stable equilibria; a negative $\\omega^2$ signals instability, and zero modes signal a symmetry such as free translation or rotation. Numerically, the generalized problem is reduced to an ordinary symmetric eigenproblem by a Cholesky factorisation of the kinetic matrix, preserving the reality and orthogonality guarantees that the physics requires. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\det(\\mathbf V-\\omega^2\\mathbf T)=0",
+      "\\mathbf V\\mathbf a=\\omega^2\\mathbf T\\mathbf a"
+     ]
+    },
+    {
+     "heading": "Orthogonality and normal coordinates",
+     "body": "Eigenvectors belonging to distinct frequencies are orthogonal with respect to both matrices: $\\mathbf a_r^T\\mathbf T\\mathbf a_s=0$ for $r\\ne s$. Expanding a general motion in eigenvectors defines normal coordinates $Q_r$, in terms of which both energies diagonalise simultaneously: $T=\\tfrac12\\sum\\dot Q_r^2$, $V=\\tfrac12\\sum\\omega_r^2Q_r^2$ with suitable normalisation. Each normal coordinate then obeys its own oscillator equation, so the coupled problem separates completely. Energy placed in one mode stays there (within the quadratic approximation), and arbitrary initial conditions are handled by projecting onto modes — the same mathematics as Fourier decomposition, with eigenvectors as the basis. Initial-value problems are then solved by projection: expand initial displacements and velocities in eigenvectors, evolve each normal coordinate as an independent oscillator, and reassemble, exactly as with Fourier series on a string.",
+     "equations": [
+      "T=\\tfrac12\\sum_r\\dot Q_r^2,\\qquad V=\\tfrac12\\sum_r\\omega_r^2Q_r^2",
+      "\\ddot Q_r+\\omega_r^2Q_r=0"
+     ]
+    },
+    {
+     "heading": "Symmetry and degenerate modes",
+     "body": "Symmetry predicts mode structure before any algebra. Two identical masses coupled symmetrically have an in-phase mode where the coupling spring never stretches and an out-of-phase mode where it stretches double, with frequencies $\\sqrt{k/m}$ and $\\sqrt{3k/m}$ for the standard wall–spring–mass–spring–mass–spring arrangement. Degenerate frequencies arise from symmetry, as in a square membrane or a molecule with a threefold axis, and any combination of degenerate eigenvectors is also a mode. Using symmetry-adapted coordinates block-diagonalises the matrices, which is how chemists classify molecular vibrations and how engineers avoid solving one huge eigenvalue problem. Selection rules follow from symmetry: modes of certain symmetry cannot be excited by forces of another symmetry, which is why some molecular vibrations are infrared-inactive and why symmetric loading does not excite antisymmetric bridge modes.",
+     "equations": [
+      "\\omega_{\\text{in}}=\\sqrt{k/m},\\qquad \\omega_{\\text{out}}=\\sqrt{3k/m}"
+     ]
+    },
+    {
+     "heading": "From molecules to lattices",
+     "body": "A molecule with $N$ atoms has $3N$ coordinates, minus translations and rotations, leaving $3N-6$ vibrational modes whose frequencies appear in infrared and Raman spectra. In a crystal, the same analysis with periodic boundary conditions gives phonon branches $\\omega(\\mathbf k)$, the quantised lattice vibrations carrying heat and sound. Structural engineers compute building and bridge modes to avoid resonance with wind or footsteps. In every case the workflow is identical: build $\\mathbf T$ and $\\mathbf V$, solve the generalized eigenproblem numerically, and interpret eigenvectors. Modern computation makes the linear algebra trivial; the physics is in setting up the matrices and reading the modes. The continuum limit of the same analysis, with matrices becoming differential operators, yields the vibrating string and membrane modes of earlier units, unifying discrete and continuous oscillation theory in one framework.",
+     "equations": [
+      "\\text{vibrational modes}=3N-6\\ \\text{(nonlinear molecule)}"
+     ]
+    }
+   ],
+   "regime": "Quadratic expansion requires small displacements about a stable equilibrium. Large amplitudes bring anharmonicity, mode coupling and energy transfer between modes; unstable equilibria give imaginary frequencies. Damping and driving need extra terms, and continuous systems replace matrices by differential operators. Check these conditions before applying the results quantitatively to any concrete system.",
+   "workedExample": {
+    "prompt": "Two masses $m=0.50\\ \\mathrm{kg}$ are coupled as wall–spring($k$)–mass–spring($k$)–mass–spring($k$)–wall with $k=50\\ \\mathrm{N\\,m^{-1}}$. Find the normal-mode frequencies in hertz.",
+    "solution": "$\\mathbf T=m\\mathbf I$ and $\\mathbf V=[[2k,-k],[-k,2k]]$. Eigenvalues of $\\mathbf V$ are $k$ (in-phase, eigenvector $(1,1)$) and $3k$ (out-of-phase, $(1,-1)$). Thus $\\omega_1=\\sqrt{k/m}=\\sqrt{100}=10\\ \\mathrm{rad\\,s^{-1}}$, $f_1=1.59\\ \\mathrm{Hz}$; $\\omega_2=\\sqrt{3k/m}=17.3\\ \\mathrm{rad\\,s^{-1}}$, $f_2=2.76\\ \\mathrm{Hz}$.",
+    "answer": "$f_1\\approx1.59\\ \\mathrm{Hz}$ (in-phase), $f_2\\approx2.76\\ \\mathrm{Hz}$ (out-of-phase)"
+   },
+   "commonErrors": [
+    "Forgetting the coupling spring contributes to diagonal entries of $\\mathbf V$ as well as off-diagonal ones.",
+    "Reporting $\\omega$ in hertz; $f=\\omega/2\\pi$ conversion is required.",
+    "Assuming eigenvectors are orthogonal in the ordinary sense when $\\mathbf T$ is not proportional to the identity."
+   ],
+   "cards": [
+    {
+     "q": "What are the matrices $\\mathbf T$ and $\\mathbf V$?",
+     "a": "Quadratic-form matrices of kinetic and potential energy in displacements from equilibrium.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "State the secular equation.",
+     "a": "$\\det(\\mathbf V-\\omega^2\\mathbf T)=0$, giving the squared normal-mode frequencies.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What does an eigenvector tell you?",
+     "a": "The mode shape: relative amplitudes and phases of all coordinates in that mode.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What is a normal coordinate?",
+     "a": "A combination of coordinates in which $T$ and $V$ diagonalise, obeying its own oscillator equation.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What does a zero frequency mode mean?",
+     "a": "A symmetry direction such as free translation or rotation, with no restoring force.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What does negative $\\omega^2$ indicate?",
+     "a": "An unstable equilibrium; displacements grow exponentially instead of oscillating.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "How many vibrational modes has a nonlinear molecule of $N$ atoms?",
+     "a": "$3N-6$, after removing three translations and three rotations.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "What are phonons in this language?",
+     "a": "Normal modes of a crystal lattice, labelled by wavevector, with branches $\\omega(\\mathbf k)$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For two identical coupled masses, the in-phase mode has the coupling spring:",
+     "options": [
+      "never stretched",
+      "stretched double",
+      "detached",
+      "always compressed"
+     ],
+     "answerIndex": 0,
+     "explanation": "Equal displacements keep the coupling spring at natural length.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "A system with 5 degrees of freedom has how many normal modes (counting degeneracy)?",
+     "options": [
+      "3",
+      "10",
+      "5",
+      "1"
+     ],
+     "answerIndex": 2,
+     "explanation": "One mode per degree of freedom.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Normal coordinates are useful because in them the equations:",
+     "options": [
+      "couple together more strongly than before",
+      "decouple into oscillators",
+      "lose energy",
+      "become nonlinear"
+     ],
+     "answerIndex": 1,
+     "explanation": "Both quadratic forms diagonalise simultaneously.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "If $\\omega=20\\ \\mathrm{rad\\,s^{-1}}$, the frequency $f$ is about:",
+     "options": [
+      "$20.0\\ \\mathrm{Hz}$",
+      "$126\\ \\mathrm{Hz}$",
+      "$62.8\\ \\mathrm{Hz}$",
+      "$3.18\\ \\mathrm{Hz}$"
+     ],
+     "answerIndex": 3,
+     "explanation": "$f=\\omega/2\\pi=20/6.283\\approx3.18\\ \\mathrm{Hz}$.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "Degenerate mode frequencies usually arise from:",
+     "options": [
+      "large oscillation amplitudes of the system",
+      "symmetry of the system",
+      "damping",
+      "numerical error"
+     ],
+     "answerIndex": 1,
+     "explanation": "Symmetry forces equal frequencies for related mode shapes.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "q": "The Hessian matrix $\\mathbf V$ at a stable equilibrium is:",
+     "options": [
+      "antisymmetric",
+      "negative definite",
+      "positive definite",
+      "always diagonal"
+     ],
+     "answerIndex": 2,
+     "explanation": "A potential minimum has positive-definite Hessian.",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Modes of a three-mass chain",
+     "prompt": "Numerically find mode frequencies for three equal masses $m$ with springs $k$ to walls and neighbours. Report $\\omega/\\sqrt{k/m}$ for each mode.",
+     "solution": "Eigenvalues of $[[2,-1,0],[-1,2,-1],[0,-1,2]]$ are $2-\\sqrt2$, $2$, $2+\\sqrt2$, so $\\omega/\\sqrt{k/m}=0.765$, $1.414$, $1.848$.",
+     "rubric": "Code builds matrices, solves generalized eigenproblem, prints three ratios matching analytic values.",
+     "code": "import numpy as np\nV=np.array([[2.,-1,0],[-1,2,-1],[0,-1,2]])\nprint(np.sqrt(np.linalg.eigvalsh(V)))",
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "CO2 mode count",
+     "prompt": "Carbon dioxide is linear with $N=3$ atoms. How many vibrational modes does it have, and why not $3N-6$?",
+     "solution": "Linear molecules have only two rotational degrees of freedom, so modes $=3N-5=4$: symmetric stretch, antisymmetric stretch, and a doubly degenerate bend.",
+     "rubric": "Correct formula for linear geometry and degeneracy noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Orthogonality of modes",
+     "prompt": "Prove eigenvectors with distinct frequencies satisfy $\\mathbf a_r^T\\mathbf T\\mathbf a_s=0$.",
+     "solution": "From $\\mathbf V\\mathbf a_r=\\omega_r^2\\mathbf T\\mathbf a_r$, left-multiply by $\\mathbf a_s^T$, use symmetry of both matrices and subtract the swapped version: $(\\omega_r^2-\\omega_s^2)\\mathbf a_s^T\\mathbf T\\mathbf a_r=0$.",
+     "rubric": "Symmetry of matrices used; distinctness of frequencies invoked.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-classical-mechanics",
+       "locator": "chs. 6-7, 13"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Normal-mode shapes of coupled masses",
+    "description": "Mode shapes (displacement patterns) for a chain of coupled masses at each normal frequency.",
+    "spec": "Horizontal axis mass index, vertical displacement; one curve per mode"
+   },
+   "codeExercise": {
+    "title": "Normal modes by matrix diagonalisation",
+    "prompt": "Complete the code to compute normal-mode angular frequencies for two masses m=0.50 kg coupled as in the worked example (k=50 N/m), printing frequencies in Hz sorted ascending, rounded to 3 decimals.",
+    "starter": "import numpy as np\nm, k = 0.50, 50.0\nT = m*np.eye(2)\nV = np.array([[2*k, -k],[-k, 2*k]])\n# solve generalized eigenproblem V a = w^2 T a\n# print frequencies in Hz",
+    "expected": "Prints [1.592 2.756] (Hz, ascending)."
+   },
+   "sources": [
+    {
+     "id": "taylor-classical-mechanics",
+     "locator": "chs. 6-7, 13"
+    }
+   ]
+  },
+  {
+   "id": "chaos-sensitive-dependence-lyapunov-exponents-strange-attractors",
+   "title": "Chaos: sensitive dependence, Lyapunov exponents, strange attractors",
+   "entry": "Deterministic equations can produce motion that is practically unpredictable: nearby initial conditions separate exponentially, so tiny measurement errors grow until forecasts fail. This is chaos, and it appears in pendulums, weather models, circuits and celestial mechanics. This unit defines sensitive dependence quantitatively through Lyapunov exponents, pictures strange attractors, and separates chaos from mere randomness or complexity. The goal is a precise vocabulary for unpredictability, not a synonym for disorder.",
+   "study": [
+    {
+     "heading": "Sensitive dependence on initial conditions",
+     "body": "In a chaotic system, two trajectories starting a distance $\\delta_0$ apart separate on average like $\\delta(t)\\approx\\delta_0 e^{\\lambda t}$ while the separation remains small. The Lyapunov exponent $\\lambda$ sets a predictability horizon: to forecast twice as far ahead (from horizon $T$ to $2T$), initial conditions must be known $e^{\\lambda T}$ times more precisely, an exponential price that quickly becomes impossible. Chaos is not randomness — the equations are deterministic and trajectories are exact — nor is it mere complication; a quasiperiodic torus motion is complicated but has $\\lambda=0$ and stays predictable. Stretching must be paired with folding, since bounded systems cannot separate forever; the combination generates fractal structure. The stretching-and-folding picture, like a baker kneading dough, explains both unpredictability and the fractal layering of attractors, since each fold lays stretched filaments alongside one another at ever finer scales.",
+     "equations": [
+      "\\delta(t)\\approx\\delta_0 e^{\\lambda t},\\qquad \\lambda>0\\ \\text{for chaos}"
+     ]
+    },
+    {
+     "heading": "Lyapunov exponents",
+     "body": "A flow in an $n$-dimensional phase space has $n$ Lyapunov exponents ($2f$ for a Hamiltonian system with $f$ degrees of freedom), one per phase-space direction, ordered from most expanding to most contracting. For a dissipative chaotic attractor at least one exponent is positive, one is zero along the flow direction (for a flow, not a map), and the exponents sum to a negative value so phase volume contracts overall; the remaining exponents need not all be negative, and more than one positive exponent means hyperchaos. In Hamiltonian systems the symplectic structure pairs exponents as $\\pm\\lambda$, so they sum to zero; volume preservation alone would give only that zero sum, not the pairing. Exponents are computed by evolving tangent vectors with renormalisation to avoid overflow, averaging logarithmic growth rates over long trajectories. They are properties of the attractor, not of a single trajectory, and their sum equals $\\langle\\nabla\\cdot\\mathbf f\\rangle$, negative for a dissipative attractor (net phase-volume contraction). Finite-time Lyapunov exponents, computed over the forecast window of interest, often matter more in practice than the asymptotic value, because local instability varies strongly across an attractor and with the weather regime.",
+     "equations": [
+      "\\lambda=\\lim_{t\\to\\infty}\\frac{1}{t}\\ln\\frac{|\\delta(t)|}{|\\delta_0|}",
+      "\\sum_i\\lambda_i=\\langle\\nabla\\cdot\\mathbf f\\rangle"
+     ]
+    },
+    {
+     "heading": "Strange attractors",
+     "body": "Dissipative chaotic systems settle onto attractors that are neither points, cycles nor tori but fractal sets of non-integer dimension: strange attractors. The Lorenz system, a three-variable truncation of convection equations, has the famous butterfly attractor with dimension about $2.06$. Trajectories wind around two lobes, switching irregularly, never repeating, yet staying on the attractor forever. Fractal dimension quantifies how detail accumulates at small scales and can be estimated by box-counting or correlation dimension from data. Strange attractors reconcile determinism with unpredictability: the long-term statistics are stable even though individual trajectories are not forecastable. Dimension estimates from data use the scaling of point-pair counts with distance, and agreement between dimension, exponent and spectrum diagnostics is what makes a chaos claim credible rather than suggestive.",
+     "equations": [
+      "\\text{Lorenz: }\\dot x=\\sigma(y-x),\\ \\dot y=x(\\rho-z)-y,\\ \\dot z=xy-\\beta z"
+     ]
+    },
+    {
+     "heading": "Routes and signatures of chaos",
+     "body": "Systems become chaotic by identifiable routes: period-doubling cascades, intermittency, and torus breakdown, each with universal scaling. Experimental signatures include broadband power spectra (versus sharp lines for periodic motion), positive estimated Lyapunov exponents, and fractal structure in reconstructed attractors from time series via delay embedding. Distinguishing low-dimensional chaos from noise or high-dimensional turbulence is genuinely hard with finite noisy data, and claims require surrogate-data tests. In Hamiltonian systems chaos appears as a chaotic sea around surviving KAM tori, with transport between regions governed by resonance overlap rather than attractors. Intermittency, where long laminar episodes are interrupted by chaotic bursts, is another common route, seen in fluid flows and electronic circuits, and its statistics differ measurably from period-doubling onset. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\text{periodic: line spectrum}\\qquad\\text{chaotic: broadband spectrum}"
+     ]
+    },
+    {
+     "heading": "Prediction, control and ensembles",
+     "body": "Chaos does not end prediction; it changes its form. Weather forecasting runs ensembles of trajectories from perturbed initial conditions and reports probabilities, exploiting the fact that the attractor's statistics are stable. Shadowing says a computed chaotic trajectory stays near some exact trajectory, so simulations remain meaningful statistically. Chaos control uses tiny, well-timed perturbations to stabilise unstable periodic orbits embedded in the attractor — the same sensitivity that defeats forecasting makes control cheap. The honest summary: exact long-term states are unforecastable, distributions and short-term forecasts are not, and the Lyapunov time quantifies the boundary. Shadowing and ensemble methods together justify operational weather prediction: individual trajectories diverge, but the distribution over the attractor is reproducible, so probabilistic forecasts can be verified and improved systematically.",
+     "equations": [
+      "T_{\\text{predict}}\\sim\\frac{1}{\\lambda}\\ln\\frac{\\Delta}{\\delta_0}"
+     ]
+    }
+   ],
+   "regime": "Chaos requires nonlinearity and, for autonomous flows, at least three dimensions (Poincaré–Bendixson forbids it in planar flows). Lyapunov estimates from short noisy data are unreliable. Hamiltonian chaos has no attractors; dissipative chaos needs volume contraction. Positive exponent alone, without boundedness and folding, is instability, not chaos.",
+   "workedExample": {
+    "prompt": "The logistic map at $r=4$ has Lyapunov exponent $\\lambda=\\ln 2$ per iterate. An initial uncertainty of $10^{-6}$ grows to order $0.1$ after about how many iterates?",
+    "solution": "Separation grows as $\\delta_n\\approx\\delta_0 e^{\\lambda n}=10^{-6}\\times2^{n}$. Setting this to $0.1$ gives $2^n=10^{5}$, so $n=\\log_2 10^5\\approx16.6$, about $17$ iterates. Each iterate costs one binary digit of initial precision, which is why $\\lambda=\\ln2$ is the maximum for this map.",
+    "answer": "About $17$ iterates"
+   },
+   "commonErrors": [
+    "Calling any irregular or complicated motion chaotic without checking sensitive dependence.",
+    "Expecting chaos in a two-dimensional autonomous flow, forbidden by Poincaré–Bendixson.",
+    "Confusing a positive Lyapunov exponent from simple instability (unbounded growth) with chaos on a bounded attractor."
+   ],
+   "cards": [
+    {
+     "q": "Define sensitive dependence.",
+     "a": "Nearby trajectories separate exponentially, $\\delta(t)\\approx\\delta_0e^{\\lambda t}$ with $\\lambda>0$.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "What does the largest Lyapunov exponent measure?",
+     "a": "The average exponential rate of separation of nearby trajectories.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "What is a strange attractor?",
+     "a": "A fractal attracting set of non-integer dimension on which chaotic trajectories live.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "Why must stretching be paired with folding?",
+     "a": "Boundedness: trajectories cannot separate forever in a finite region, so stretching folds back, creating fractal structure.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "How many dimensions does an autonomous chaotic flow need at minimum?",
+     "a": "Three; planar flows cannot be chaotic by Poincaré–Bendixson.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "What is the predictability horizon scaling?",
+     "a": "$T\\sim(1/\\lambda)\\ln(\\Delta/\\delta_0)$: only logarithmic in initial precision.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "Sum of Lyapunov exponents equals what?",
+     "a": "The average phase-volume contraction rate $\\langle\\nabla\\cdot\\mathbf f\\rangle$.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "How does ensemble forecasting respond to chaos?",
+     "a": "It forecasts probability distributions from many perturbed initial conditions instead of one trajectory.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A positive largest Lyapunov exponent on a bounded attractor indicates:",
+     "options": [
+      "a fixed point",
+      "conservative motion",
+      "periodic motion",
+      "chaos"
+     ],
+     "answerIndex": 3,
+     "explanation": "Exponential separation plus boundedness is the signature of chaos.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "With $\\lambda=0.50\\ \\mathrm{day^{-1}}$, errors grow by factor $e$ in about:",
+     "options": [
+      "$2.0$ days",
+      "$0.50$ day",
+      "$1.0$ day",
+      "$5.0$ days"
+     ],
+     "answerIndex": 0,
+     "explanation": "The e-folding time is $1/\\lambda=2.0$ days.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "The Lorenz attractor's fractal dimension is approximately:",
+     "options": [
+      "$2.06$",
+      "$4.50$",
+      "$1.00$",
+      "$3.00$"
+     ],
+     "answerIndex": 0,
+     "explanation": "It is slightly above 2, a fractal set in three dimensions.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "Chaotic motion is best described as:",
+     "options": [
+      "random and non-deterministic",
+      "independent of the initial conditions chosen",
+      "deterministic but unpredictable long-term",
+      "periodic with long period"
+     ],
+     "answerIndex": 2,
+     "explanation": "Equations are deterministic; sensitivity defeats long-term forecasting.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "In a Hamiltonian system, Lyapunov exponents come in:",
+     "options": [
+      "all zero sets",
+      "$\\pm$ pairs",
+      "all positive sets",
+      "imaginary pairs"
+     ],
+     "answerIndex": 1,
+     "explanation": "The symplectic structure pairs expanding and contracting directions as $\\pm\\lambda$; volume preservation alone would give only a zero sum.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "A broadband power spectrum, versus sharp lines, suggests:",
+     "options": [
+      "linear resonance",
+      "purely periodic motion with sharp harmonics",
+      "a fixed point",
+      "chaotic or noisy motion"
+     ],
+     "answerIndex": 3,
+     "explanation": "Chaos spreads power across frequencies instead of discrete lines.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Lyapunov exponent of the logistic map",
+     "prompt": "Estimate $\\lambda$ for the logistic map at $r=4$ by averaging $\\ln|r(1-2x_n)|$ over a long orbit, and compare with $\\ln2$.",
+     "solution": "The average converges to about $0.693=\\ln2$ per iterate.",
+     "rubric": "Long orbit, transient discarded, average near 0.693 reported.",
+     "code": "import numpy as np\nr=4.0; x=0.3; s=0.0; N=200000\nfor i in range(N):\n    x=r*x*(1-x)\n    if i>1000: s+=np.log(abs(r*(1-2*x)))\nprint(s/(N-1000))",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Predictability budget",
+     "prompt": "A system has $\\lambda=0.30\\ \\mathrm{day^{-1}}$. How much must initial error shrink to extend useful forecasts by 10 days?",
+     "solution": "By $e^{\\lambda T}=e^{3}\\approx20$: initial errors must be about twenty times smaller.",
+     "rubric": "Exponential factor computed, conclusion stated as a ratio.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Chaos or noise?",
+     "prompt": "Given a short noisy time series with broadband spectrum, outline tests before claiming low-dimensional chaos.",
+     "solution": "Delay-embed, estimate dimension and largest exponent, and compare against surrogate data with same spectrum; claim chaos only if statistics differ significantly and converge with embedding dimension.",
+     "rubric": "Surrogate testing and convergence checks both mentioned; no claim from spectrum alone.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Lorenz strange attractor",
+    "description": "Trajectory of the Lorenz system projected onto the x-z plane, showing two lobes and irregular switching.",
+    "spec": "Axes x, z; standard parameters sigma=10, rho=28, beta=8/3"
+   },
+   "codeExercise": {
+    "title": "Sensitive dependence in the logistic map",
+    "prompt": "Complete the code: iterate the logistic map at r=4 from x=0.300000 and x=0.300001 for 30 steps and print the first step where |difference| exceeds 0.1.",
+    "starter": "r=4.0\na,b=0.300000,0.300001\nfor n in range(1,31):\n    a=r*a*(1-a); b=r*b*(1-b)\n    # check separation",
+    "expected": "Prints a step number in the high teens (about 17-20), showing exponential separation from a 1e-6 difference."
+   },
+   "sources": [
+    {
+     "id": "strogatz-nonlinear-dynamics-chaos",
+     "locator": "chs. 3, 8-12"
+    }
+   ]
+  },
+  {
+   "id": "bifurcations-logistic-map-period-doubling-universality",
+   "title": "Bifurcations, logistic map, period doubling & universality",
+   "entry": "As a parameter varies, a system's qualitative behaviour can change abruptly: a fixed point splits, a cycle doubles its period, order gives way to chaos. Bifurcation theory classifies these transitions, and the logistic map displays the most famous route — period doubling with universal scaling ratios shared by fluids, circuits and lasers. This unit builds bifurcation diagrams, stability analysis for maps, and the Feigenbaum universality that made chaos quantitative.",
+   "study": [
+    {
+     "heading": "Bifurcations in one dimension",
+     "body": "For flows $\\dot x=f(x,r)$, fixed points satisfy $f=0$ and change stability when $\\partial f/\\partial x$ crosses zero. The generic local bifurcations are saddle-node (two fixed points collide and vanish), transcritical (two exchange stability) and pitchfork (a symmetric fixed point spawns two new ones, super- or subcritical). Normal forms — the simplest equations exhibiting each — let you classify a system by expansion near the bifurcation point. Bifurcation diagrams plot stable and unstable states against the parameter, making thresholds, hysteresis and bistability visible at a glance. Subcritical bifurcations with hysteresis are the dangerous ones in engineering: the system jumps far and does not return when the parameter is restored. Normal forms also predict scaling near onset, such as amplitude growing as the square root of distance past a supercritical pitchfork or Hopf point, giving experimentalists a quantitative signature to fit rather than a mere threshold.",
+     "equations": [
+      "\\dot x=r-x^2\\ \\text{(saddle-node)},\\qquad \\dot x=rx-x^3\\ \\text{(supercritical pitchfork)}"
+     ]
+    },
+    {
+     "heading": "Maps and stability multipliers",
+     "body": "Discrete-time systems $x_{n+1}=f(x_n)$ arise from stroboscopic sampling, Poincaré sections and population models. A fixed point $x^*=f(x^*)$ is stable when the multiplier $|f'(x^*)|<1$; stability is lost when the multiplier crosses $+1$ (saddle-node or pitchfork type) or $-1$ (flip, or period-doubling, bifurcation). Period-$k$ cycles are fixed points of $f^k$, with multiplier the product of derivatives around the cycle. This multiplier language unifies maps and flows, since a flow's Poincaré map has multipliers related to Floquet exponents. Computing multipliers is the routine stability test for any periodic behaviour. For flows, the same multiplier idea applied to a Poincaré map governs stability of limit cycles, so flip and fold bifurcations of cycles are analysed with exactly the tools developed here for maps. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "|f'(x^*)|<1\\ \\text{stable};\\qquad f'(x^*)=-1\\ \\text{flip bifurcation}"
+     ]
+    },
+    {
+     "heading": "The logistic map",
+     "body": "The logistic map $x_{n+1}=rx_n(1-x_n)$ models a population with growth and crowding. For $r<1$ the population dies; for $1<r<3$ it settles to $x^*=1-1/r$; at $r=3$ the fixed point flips to a two-cycle; further increases double the period repeatedly — 2, 4, 8, 16 — accumulating at $r_\\infty\\approx3.57$, beyond which chaotic bands appear, interleaved with periodic windows such as the period-3 window near $r\\approx3.83$. One quadratic map thus contains fixed points, cycles, chaos and windows: the canonical demonstration that simple deterministic rules generate the full repertoire of dynamics. The bifurcation diagram of this one map is worth memorising as a reference picture: cascade, accumulation, chaotic bands merging, and periodic windows are features to recognise in experimental parameter sweeps of any nonlinear system. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "x_{n+1}=rx_n(1-x_n),\\qquad x^*=1-\\frac1r\\ (1<r<3)"
+     ]
+    },
+    {
+     "heading": "Feigenbaum universality",
+     "body": "The period-doubling thresholds $r_k$ accumulate geometrically: $(r_k-r_{k-1})/(r_{k+1}-r_k)\\rightarrow\\delta\\approx4.669$, the Feigenbaum constant, and the fork widths shrink by $\\alpha\\approx2.503$. Remarkably, $\\delta$ and $\\alpha$ are the same for every unimodal map with a quadratic maximum — and were measured in fluid convection, electronic oscillators and lasers. Universality arises from renormalisation: zooming into the bifurcation diagram near accumulation, the map looks like itself rescaled, so details wash out and only the quadratic-maximum class matters. This was a landmark: quantitative, parameter-free predictions for the onset of chaos in real experiments. Renormalisation explains the universality quantitatively: the rescaled second iterate near the accumulation point converges to a universal function satisfying a functional equation, from which the constants can be computed to high precision. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\delta=\\lim_{k\\to\\infty}\\frac{r_k-r_{k-1}}{r_{k+1}-r_k}\\approx4.669"
+     ]
+    },
+    {
+     "heading": "Bifurcations beyond one dimension",
+     "body": "In higher dimensions, Hopf bifurcation creates a limit cycle when a pair of complex eigenvalues crosses the imaginary axis — the onset of oscillation in chemistry, biology and aeroelastic flutter. Global bifurcations involve whole invariant sets: homoclinic tangencies, crises where a chaotic attractor suddenly expands or vanishes, and boundary crises ending chaotic transients. Bifurcation diagrams computed by numerical continuation track stable and unstable branches through parameter space and are standard tools in applied dynamics. The practical lesson is to ask, for any model, which bifurcations lie near the operating point and how much parameter margin separates normal behaviour from a qualitative jump. Continuation software tracks branches through folds where naive parameter stepping fails, and is the standard way bifurcation diagrams for realistic models — lasers, neurons, power grids — are produced and checked.",
+     "equations": [
+      "\\text{Hopf: eigenvalues }\\pm i\\omega\\ \\text{cross imaginary axis}"
+     ]
+    }
+   ],
+   "regime": "Normal-form classification is local: it describes behaviour near the bifurcation, not globally. Feigenbaum universality requires a unimodal map with quadratic maximum and low noise; strong noise smears fine period doublings. Real systems may follow other routes to chaos, so the route must be identified, not assumed.",
+   "workedExample": {
+    "prompt": "For the logistic map at $r=3.2$, find the two-cycle values and confirm the fixed point is unstable.",
+    "solution": "The fixed point is $x^*=1-1/3.2=0.6875$ with multiplier $f'(x^*)=2-r=-1.2$, whose magnitude exceeds 1, so it is unstable. The two-cycle solves $f(f(x))=x$ excluding $x^*$, giving $x=[(r+1)\\pm\\sqrt{(r-3)(r+1)}]/(2r)=[4.2\\pm\\sqrt{0.84}]/6.4$, i.e. $x\\approx0.799$ and $x\\approx0.513$, which map into each other.",
+    "answer": "Two-cycle $\\{0.513,\\,0.799\\}$; fixed point unstable since $|2-r|=1.2>1$"
+   },
+   "commonErrors": [
+    "Calling the accumulation point $r_\\infty$ the start of fully developed chaos; periodic windows persist beyond it.",
+    "Testing map stability with $f'(x^*)<1$ instead of $|f'(x^*)|<1$, missing flip instability.",
+    "Assuming Feigenbaum constants apply to any system, regardless of maximum shape or noise level."
+   ],
+   "cards": [
+    {
+     "q": "What is a bifurcation?",
+     "a": "A qualitative change in dynamics as a parameter crosses a critical value.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "State the stability condition for a map fixed point.",
+     "a": "$|f'(x^*)|<1$; loss at multiplier $\\pm1$.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "What happens at a flip bifurcation?",
+     "a": "The multiplier crosses $-1$ and a cycle of double period is born.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "Logistic map fixed point for $1<r<3$?",
+     "a": "$x^*=1-1/r$, stable until $r=3$.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "What is the Feigenbaum constant $\\delta$?",
+     "a": "About $4.669$, the universal ratio of successive period-doubling parameter intervals.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "Why is universality surprising?",
+     "a": "The same constants appear in all unimodal maps with quadratic maxima and in physical experiments.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "What is a Hopf bifurcation?",
+     "a": "A fixed point loses stability to a limit cycle as complex eigenvalues cross the imaginary axis.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "What is hysteresis in bifurcation terms?",
+     "a": "Different jump thresholds on increasing versus decreasing parameter, typical of subcritical bifurcations.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The logistic map first period-doubles at $r$ equal to:",
+     "options": [
+      "$2.00$",
+      "$4.00$",
+      "$3.00$",
+      "$1.00$"
+     ],
+     "answerIndex": 2,
+     "explanation": "Multiplier $2-r$ reaches $-1$ at $r=3$.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "A map fixed point with multiplier $-0.50$ is:",
+     "options": [
+      "chaotic",
+      "a two-cycle",
+      "unstable",
+      "stable"
+     ],
+     "answerIndex": 3,
+     "explanation": "$|{-0.50}|<1$, so perturbations decay with alternating sign.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "Period-doubling thresholds accumulate near $r_\\infty$ about:",
+     "options": [
+      "$4.00$",
+      "$3.00$",
+      "$3.57$",
+      "$3.83$"
+     ],
+     "answerIndex": 2,
+     "explanation": "$r_\\infty\\approx3.5699$ for the logistic map.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "Feigenbaum's $\\delta$ is approximately:",
+     "options": [
+      "$2.50$",
+      "$9.87$",
+      "$3.14$",
+      "$4.67$"
+     ],
+     "answerIndex": 3,
+     "explanation": "$\\delta\\approx4.669$; $2.503$ is the spatial scaling $\\alpha$.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "A saddle-node bifurcation involves:",
+     "options": [
+      "a limit cycle shrinking steadily to a point",
+      "two fixed points colliding and vanishing",
+      "period doubling",
+      "a torus forming"
+     ],
+     "answerIndex": 1,
+     "explanation": "That collision-and-annihilation is the saddle-node (fold) picture.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "q": "The period-3 window of the logistic map lies near $r$ about:",
+     "options": [
+      "$3.83$",
+      "$3.20$",
+      "$3.57$",
+      "$4.20$"
+     ],
+     "answerIndex": 0,
+     "explanation": "A stable period-3 cycle appears near $r\\approx3.83$ inside the chaotic regime.",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Bifurcation diagram data",
+     "prompt": "Generate bifurcation data for the logistic map: for $r$ in a grid from 2.8 to 4.0, iterate, discard transients, and record the last 50 points. Identify $r$ values of first two period doublings from the data.",
+     "solution": "Period doubling at $r=3$ and $r\\approx3.449$; diagram shows 1, 2, 4 branches then chaos with windows.",
+     "rubric": "Transients discarded; thresholds identified within grid resolution.",
+     "code": "import numpy as np\nfor r in np.linspace(2.8,4.0,1201):\n    x=0.5\n    for _ in range(500): x=r*x*(1-x)\n    pts=[x:=r*x*(1-x) for _ in range(50)]\n    # store (r, pts) for plotting",
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Pitchfork normal form",
+     "prompt": "Analyse $\\dot x=rx-x^3$: fixed points, stability, bifurcation type.",
+     "solution": "Fixed points $x=0$ and $x=\\pm\\sqrt r$ for $r>0$. $f'(0)=r$, so origin stable for $r<0$, unstable after; new branches have $f'=-2r<0$, stable: supercritical pitchfork at $r=0$.",
+     "rubric": "Branches and stability correct; type named.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Multiplier of a two-cycle",
+     "prompt": "Show the logistic two-cycle born at $r=3$ is initially stable by computing its multiplier just above $r=3$.",
+     "solution": "Multiplier $=f'(x_1)f'(x_2)$; at birth both points equal $x^*=2/3$ with $f'=-1$, product $=+1$ decreasing below 1 in magnitude as $r$ grows past 3 (explicitly multiplier $=-r^2+2r+4$, e.g. $0.16$ at $r=3.2$).",
+     "rubric": "Product rule used; numeric check at a sample $r$ given.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "strogatz-nonlinear-dynamics-chaos",
+       "locator": "chs. 3, 8-12"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Logistic map bifurcation diagram",
+    "description": "Long-term values of the logistic map versus r, showing period-doubling cascade into chaos and periodic windows.",
+    "spec": "Horizontal axis r from 2.8 to 4.0, vertical axis x in [0,1]"
+   },
+   "codeExercise": {
+    "title": "Period-doubling thresholds",
+    "prompt": "Complete the code to print the logistic map's long-term cycle values at r=3.2 (after discarding 500 transients, collect 4 iterates, round to 3 decimals).",
+    "starter": "r=3.2; x=0.5\nfor _ in range(500): x=r*x*(1-x)\nvals=[]\nfor _ in range(4):\n    x=r*x*(1-x); vals.append(round(x,3))\nprint(vals)",
+    "expected": "Alternating values near 0.513 and 0.799, the stable two-cycle."
+   },
+   "sources": [
+    {
+     "id": "strogatz-nonlinear-dynamics-chaos",
+     "locator": "chs. 3, 8-12"
+    }
+   ]
+  },
+  {
+   "id": "integrability-kam-tori-poincare-sections",
+   "title": "Integrability, KAM tori, Poincaré sections",
+   "entry": "Some Hamiltonian systems are solvable forever, others dissolve into chaos under the slightest perturbation. Integrability is the dividing concept, KAM theory says most orderly tori survive small perturbations, and Poincaré sections are the microscope that reveals the mixture of order and chaos in one picture. This unit ties together action-angle variables, resonances and the long-term stability of systems from atoms to the Solar System.",
+   "study": [
+    {
+     "heading": "What integrability means",
+     "body": "A Hamiltonian system with $f$ degrees of freedom is integrable when it possesses $f$ independent conserved quantities in involution — pairwise Poisson-bracketing to zero. Then action-angle variables exist, motion winds on invariant tori, and the future is quasiperiodic and predictable. Kepler motion, the harmonic oscillator and the free rigid body are integrable; most systems are not, and proving non-integrability is generally hard. Integrability is fragile in principle — a generic perturbation destroys the extra constants — yet KAM theory shows the motion remains mostly orderly in practice. Counting conserved quantities before attempting solutions is therefore a strategic first step. The involution condition is essential: conserved quantities that do not Poisson-commute, such as the three angular-momentum components, do not by themselves provide action-angle variables, though a commuting subset can usually be selected.",
+     "equations": [
+      "\\{F_i,F_j\\}=0,\\qquad \\{F_i,H\\}=0,\\qquad i,j=1,\\ldots,f"
+     ]
+    },
+    {
+     "heading": "Poincaré sections",
+     "body": "A Poincaré section slices phase space with a surface and records each crossing of a trajectory, reducing a flow to a map. For two degrees of freedom at fixed energy, the section is two-dimensional and can be plotted: invariant tori appear as closed curves, periodic orbits as finite point sets, and chaotic trajectories as scattered point clouds filling areas. One plot thus displays the full anatomy — islands of order around stable periodic orbits, chains of smaller islands, and the chaotic sea. Sections also underlie rigorous results, since area preservation of the return map encodes Hamiltonian structure in a form where fixed-point theorems apply. Choosing the section surface matters: it must be crossed transversally by the trajectories of interest, and tangencies produce artefacts that mimic structure, so section plots deserve the same scepticism as any experimental image.",
+     "equations": [
+      "\\text{section: record }(q_2,p_2)\\text{ whenever }q_1=0,\\ \\dot q_1>0"
+     ]
+    },
+    {
+     "heading": "Resonances and island chains",
+     "body": "Where frequency ratios are rational, $m\\omega_1=n\\omega_2$, a perturbation resonates: instead of averaging away, it accumulates, destroying that torus and replacing it with alternating stable and unstable periodic orbits surrounded by island chains. The width of a resonance grows with perturbation strength, roughly as its square root. Between resonances, tori with sufficiently irrational frequency ratios — badly approximable by rationals, with the golden ratio the most robust — survive. This arithmetic of frequencies explains why some orbits in the asteroid belt are cleared at Kirkwood gaps (resonances with Jupiter) while neighbouring orbits persist for billions of years. Island chains have their own internal structure — smaller islands around secondary periodic orbits, chaotic layers at separatrices — a self-similar hierarchy visible under magnification of any computed section.",
+     "equations": [
+      "m\\omega_1-n\\omega_2=0\\ \\text{(resonance)}"
+     ]
+    },
+    {
+     "heading": "The KAM theorem",
+     "body": "Kolmogorov, Arnold and Moser proved that for a sufficiently small smooth perturbation of an integrable system with non-degenerate frequency map, most invariant tori — those with Diophantine frequency ratios — persist, slightly deformed, and the measure of destroyed tori vanishes with the perturbation. Motion starting on a surviving torus stays quasiperiodic forever, confining nearby trajectories in two degrees of freedom. KAM theory explains the long-term stability of much of the Solar System and of particle beams in accelerators, and it sets the design goal for storage rings: keep tunes away from dangerous resonances. It is a theorem about most initial conditions, not all — chaotic layers always exist near separatrices. The theorem also has a converse flavour: tori destroyed by perturbation leave remnants, cantori with small gaps, that still impede transport measurably, so partial barriers matter in plasma and celestial dynamics alike.",
+     "equations": [
+      "|\\mathbf m\\cdot\\boldsymbol\\omega|\\ge\\frac{\\gamma}{|\\mathbf m|^\\tau}\\ \\text{(Diophantine condition)}"
+     ]
+    },
+    {
+     "heading": "Chaotic transport and Arnold diffusion",
+     "body": "In three or more degrees of freedom, surviving tori no longer partition the energy surface, so chaotic trajectories can wander slowly along the web of resonances — Arnold diffusion — drifting far over very long times even under tiny perturbations. Rates are typically exponentially slow, which is why planetary orbits are stable over the age of the Solar System yet not provably eternal. Resonance overlap, the Chirikov criterion, estimates when neighbouring resonances merge into large-scale chaos. Numerically, sections, frequency analysis and Lyapunov exponents together map the order-chaos boundary for a given system, guiding choices from spacecraft trajectories to fusion-device design. Estimating diffusion rates along the resonance web is an active research area, because exponentially small quantities are hard to compute yet decide the fate of systems over astronomical timescales.",
+     "equations": [
+      "\\text{resonance overlap }\\Rightarrow\\text{ large-scale chaos (Chirikov)}"
+     ]
+    }
+   ],
+   "regime": "KAM persistence needs small, smooth perturbations and non-degenerate frequencies; strong perturbations destroy most tori. Sections are practical mainly for two degrees of freedom. Arnold diffusion times can exceed any observation window, so effective stability and mathematical eternity must be distinguished.",
+   "workedExample": {
+    "prompt": "An integrable two-degree-of-freedom system has frequencies $\\omega_1=1.0\\ \\mathrm{rad\\,s^{-1}}$ and $\\omega_2=\\sqrt2\\ \\mathrm{rad\\,s^{-1}}$. A Poincaré section records crossings every $2\\pi/\\omega_1$. By what angle does the section point advance each crossing, and does the trajectory close?",
+    "solution": "The angle variable $\\theta_2$ advances by $\\Delta\\theta_2=\\omega_2\\times(2\\pi/\\omega_1)=2\\pi\\sqrt2\\approx8.89\\ \\mathrm{rad}$, i.e. $2\\pi(\\sqrt2-1)\\approx2.60\\ \\mathrm{rad}$ modulo $2\\pi$. Since $\\sqrt2$ is irrational, the points never repeat and densely fill the invariant curve on the section: quasiperiodic motion on a torus.",
+    "answer": "$\\Delta\\theta_2\\approx2.60\\ \\mathrm{rad}$ per crossing (mod $2\\pi$); never closes, fills the curve densely"
+   },
+   "commonErrors": [
+    "Claiming KAM tori survive any perturbation; the theorem needs sufficiently small, smooth perturbations.",
+    "Reading scattered section points as numerical error rather than a chaotic trajectory.",
+    "Assuming surviving tori confine motion in three or more degrees of freedom, where Arnold diffusion can bypass them."
+   ],
+   "cards": [
+    {
+     "q": "Define an integrable Hamiltonian system.",
+     "a": "$f$ degrees of freedom with $f$ independent conserved quantities in involution, giving action-angle variables and torus motion.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is a Poincaré section?",
+     "a": "A slice of phase space recording successive crossings, reducing a flow to a return map.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "How do tori, periodic orbits and chaos appear on a section?",
+     "a": "Closed curves, finite point sets, and scattered area-filling points respectively.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is a resonance?",
+     "a": "A rational frequency relation $m\\omega_1=n\\omega_2$ where perturbations accumulate instead of averaging out.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "State the KAM conclusion.",
+     "a": "Most Diophantine tori persist under sufficiently small smooth perturbations; destroyed measure vanishes with perturbation size.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Which frequency ratios are most robust?",
+     "a": "Badly approximable irrationals, the golden ratio being the most robust.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is Arnold diffusion?",
+     "a": "Slow chaotic drift along the resonance web in three or more degrees of freedom, bypassing surviving tori.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Give an astrophysical resonance example.",
+     "a": "Kirkwood gaps in the asteroid belt at resonances with Jupiter.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "On a Poincaré section, a chaotic trajectory appears as:",
+     "options": [
+      "a closed curve",
+      "a single straight line across the section",
+      "a single point",
+      "scattered points filling an area"
+     ],
+     "answerIndex": 3,
+     "explanation": "Chaotic crossings explore a two-dimensional region of the section.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "KAM theory requires the perturbation to be:",
+     "options": [
+      "small and smooth",
+      "large and rough",
+      "time-periodic only",
+      "exactly zero"
+     ],
+     "answerIndex": 0,
+     "explanation": "Smallness and smoothness are essential hypotheses.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "A resonance occurs when frequency ratios are:",
+     "options": [
+      "irrational",
+      "imaginary",
+      "rational",
+      "equal to $\\pi$"
+     ],
+     "answerIndex": 2,
+     "explanation": "$m\\omega_1=n\\omega_2$ with integers $m,n$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "In two degrees of freedom, surviving KAM tori:",
+     "options": [
+      "confine nearby trajectories",
+      "are always destroyed",
+      "have zero measure",
+      "cause Arnold diffusion across the energy surface"
+     ],
+     "answerIndex": 0,
+     "explanation": "Tori partition the three-dimensional energy surface, blocking transport.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "An integrable system with $f$ degrees of freedom needs how many independent integrals in involution?",
+     "options": [
+      "infinitely many",
+      "$f$",
+      "$2f$",
+      "$1$"
+     ],
+     "answerIndex": 1,
+     "explanation": "One per degree of freedom, including $H$ itself.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "The Chirikov criterion estimates chaos onset by:",
+     "options": [
+      "Lyapunov exponents only",
+      "resonance overlap",
+      "fractal dimension",
+      "energy loss"
+     ],
+     "answerIndex": 1,
+     "explanation": "Neighbouring resonances merging signals large-scale chaos.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Section of the Hénon–Heiles system",
+     "prompt": "Numerically integrate the Hénon–Heiles system at an energy with mixed phase space and plot a Poincaré section, identifying islands and chaotic sea.",
+     "solution": "Section shows closed curves around stable periodic orbits plus scattered points from chaotic trajectories at the same energy.",
+     "rubric": "Energy conserved by integrator to tolerance; section crossings interpolated; features identified.",
+     "code": "import numpy as np\n# H = (px^2+py^2+x^2+y^2)/2 + x^2*y - y^3/3\n# integrate with RK4, record crossings of x=0 with px>0",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Resonance width scaling",
+     "prompt": "Explain why a resonance island width scales roughly as the square root of perturbation strength.",
+     "solution": "Near resonance the dynamics reduce to a pendulum-like Hamiltonian $\\tfrac12 G(\\Delta J)^2+\\epsilon F\\cos\\phi$; separatrix half-width $\\Delta J\\sim2\\sqrt{\\epsilon F/G}$, hence $\\sqrt\\epsilon$ scaling.",
+     "rubric": "Pendulum reduction stated; square-root scaling derived from separatrix energy.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Counting integrals",
+     "prompt": "A particle in a central potential in 3D: list conserved quantities and assess integrability.",
+     "solution": "Energy and three angular-momentum components, but they are not all in involution ($\\{L_i,L_j\\}\\ne0$); use $H$, $L^2$, $L_z$: three commuting integrals for $f=3$, so integrable.",
+     "rubric": "Involution checked, correct commuting set chosen.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Poincaré section with islands and chaotic sea",
+    "description": "Section points showing invariant curves, island chains around periodic orbits, and a chaotic sea.",
+    "spec": "Axes q2, p2 at fixed energy; crossings of q1=0 with positive velocity"
+   },
+   "codeExercise": {
+    "title": "Rotation number on a section",
+    "prompt": "Complete the code: print the section advance angle modulo 2pi (radians, 3 decimals) for frequency ratio sqrt(2), i.e. (2*pi*sqrt(2)) mod (2*pi).",
+    "starter": "import numpy as np\nadvance = (2*np.pi*np.sqrt(2)) % (2*np.pi)\nprint(round(advance,3))",
+    "expected": "Prints 2.603, the irrational rotation step that densely fills the invariant curve."
+   },
+   "sources": [
+    {
+     "id": "goldstein-classical-mechanics",
+     "locator": "chs. 2, 6-10"
+    }
+   ]
+  },
+  {
+   "id": "geometric-phase-in-classical-mechanics-hannay-angle-preview",
+   "title": "Geometric phase in classical mechanics, Hannay angle preview",
+   "entry": "When a system's parameters are carried slowly around a closed loop and returned to their start, the system may not return to its original state: it can acquire a phase shift that depends only on the loop's geometry. In classical mechanics this is the Hannay angle, the counterpart of the quantum Berry phase. This preview unit explains the effect through the Foucault pendulum and slowly varying oscillators, and why geometry, not just dynamics, shapes motion.",
+   "study": [
+    {
+     "heading": "Dynamical versus geometric phase",
+     "body": "An oscillator's phase advances for two distinct reasons. The dynamical phase is the familiar accumulation $\\int\\omega\\,dt$ from elapsed time. The geometric phase is an extra shift acquired when the system's parameters — a pendulum's support orientation, a field direction, an oscillator's anisotropy axes — are transported around a closed loop in parameter space, even when the transport is arbitrarily slow. Because it survives the adiabatic limit, it cannot be attributed to speed or duration; it depends on the path, typically through a solid angle or enclosed area. Separating the two contributions is the conceptual core of the subject. Reversing the parameter loop reverses the geometric contribution while leaving a suitably matched dynamical contribution unchanged, which is the experimental handle used to isolate geometric phases in laboratory demonstrations.",
+     "equations": [
+      "\\Delta\\theta=\\Delta\\theta_{\\text{dyn}}+\\Delta\\theta_{\\text{geom}}"
+     ]
+    },
+    {
+     "heading": "The Foucault pendulum as geometry",
+     "body": "A Foucault pendulum's swing plane rotates relative to the ground over a day. The geometric reading: the local vertical is transported around a cone as Earth rotates, and parallel transport of the swing direction around that cone produces a holonomy — a net rotation equal to the solid angle swept, $-2\\pi\\sin\\lambda$ per sidereal day at latitude $\\lambda$. At the pole the plane appears fixed in inertial space while Earth turns beneath it; at the equator there is no rotation. The effect is a classical geometric phase, measurable with a pendulum and a protractor, and it introduced generations of physicists to holonomy long before the quantum version. Support imperfections and elliptical swing are the practical enemies of Foucault demonstrations, adding precession unrelated to latitude, which is why museum pendulums use careful launches and symmetric suspensions to suppress them.",
+     "equations": [
+      "\\Delta\\theta_{\\text{Foucault}}=-2\\pi\\sin\\lambda\\ \\text{per sidereal day}"
+     ]
+    },
+    {
+     "heading": "Hannay's angle for action-angle systems",
+     "body": "Hannay showed that for an integrable system whose parameters vary slowly around a loop, the angle variable acquires, besides its dynamical advance, a geometric shift: the Hannay angle. It is related to the Berry phase of the corresponding quantum system by a derivative with respect to quantum number, $\\theta_H=-\\partial\\gamma_{\\text{Berry}}/\\partial n$ in the semiclassical limit, tying classical and quantum geometry together. The Hannay angle can be computed from a connection on parameter space, in direct analogy with gauge theory: parameters are the base space, angle shifts are the holonomy, and curvature of the connection gives the shift for small loops as flux through the enclosed area. The connection-and-curvature language is not mere analogy: the same mathematics describes gauge fields, so geometric phase is a meeting point of mechanics, optics and fundamental field theory.",
+     "equations": [
+      "\\theta_H=-\\frac{\\partial\\gamma_{\\text{Berry}}}{\\partial n}\\ \\text{(semiclassical)}"
+     ]
+    },
+    {
+     "heading": "A concrete oscillator example",
+     "body": "Consider a two-dimensional anisotropic oscillator whose principal axes are slowly rotated, or a pendulum whose support moves slowly around a horizontal circle. After one loop the oscillation direction or phase is shifted by an amount set by the loop geometry, independent of how slowly the loop is traversed (provided it is slow versus the period). Experiments with pendulums, optical fibres and spin systems confirm such shifts; in optics the analogous effect rotates polarisation. The practical warning is that adiabatic does not mean unchanged: slow cyclic changes can leave permanent, geometric fingerprints that a purely dynamical calculation misses. Optical fibre experiments, where polarisation rotates after light traverses a helically wound fibre, provide a clean analogue in which the loop geometry is controlled precisely and the shift measured interferometrically.",
+     "equations": [
+      "\\text{adiabatic loop}\\ \\Rightarrow\\ \\text{phase shift from loop geometry alone}"
+     ]
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Geometric phases are now tools, not curiosities. Berry-phase physics underlies topological insulators and the quantised Hall effect; Hannay angles appear in molecular rotation-vibration coupling, where electronic motion drags nuclear rotation; geometric phases in interferometry must be modelled to interpret precision measurements. The classical preview matters because it shows the effect is geometry, not quantum mystery: parallel transport on curved parameter spaces has holonomy, in mechanics as in general relativity. Recognising when a problem has a parameter loop is the first step to predicting the extra phase. Precision metrology increasingly budgets geometric phases alongside dynamical ones, because at modern sensitivities a neglected holonomy is a systematic error, not a philosophical subtlety. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\text{holonomy}=\\text{curvature flux through parameter loop}"
+     ]
+    }
+   ],
+   "regime": "Hannay-angle results assume adiabatic parameter variation in an integrable system, away from resonances and separatrices. The Foucault formula assumes ideal pendulum behaviour and neglects ellipticity and support imperfections, which add spurious precession. Berry-phase relations are semiclassical unless derived quantum mechanically.",
+   "workedExample": {
+    "prompt": "A Foucault pendulum at latitude $\\lambda=40^\\circ$ runs for one sidereal day. Through what angle does its swing plane rotate relative to the ground, and in which sense in the northern hemisphere?",
+    "solution": "$\\Delta\\theta=-2\\pi\\sin\\lambda=-2\\pi\\sin40^\\circ=-2\\pi(0.643)=-4.04\\ \\mathrm{rad}$, i.e. about $-231^\\circ$ per sidereal day. The negative sign denotes clockwise rotation viewed from above in the northern hemisphere, at rate $15^\\circ\\sin\\lambda\\approx9.6^\\circ$ per hour.",
+    "answer": "$\\approx-231^\\circ$ per sidereal day (clockwise from above)"
+   },
+   "commonErrors": [
+    "Attributing the Foucault rotation to a torque twisting the pendulum; geometrically it is parallel-transport holonomy.",
+    "Assuming adiabatic cyclic change returns a system exactly to its initial phase.",
+    "Confusing Hannay angle (classical) with Berry phase (quantum), though they are semiclassically related."
+   ],
+   "cards": [
+    {
+     "q": "What is a geometric phase?",
+     "a": "A phase shift from transporting parameters around a closed loop, depending on loop geometry, surviving the adiabatic limit.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Dynamical versus geometric phase?",
+     "a": "Dynamical accumulates with elapsed time, $\\int\\omega dt$; geometric depends on the parameter path.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Foucault precession per sidereal day at latitude $\\lambda$?",
+     "a": "$-2\\pi\\sin\\lambda$, clockwise from above in the northern hemisphere.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What is the Hannay angle?",
+     "a": "The classical geometric shift of an angle variable after slow cyclic parameter variation.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "How are Hannay and Berry phases related?",
+     "a": "Semiclassically $\\theta_H=-\\partial\\gamma_{\\text{Berry}}/\\partial n$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What mathematical idea underlies geometric phase?",
+     "a": "Holonomy of parallel transport; curvature flux through the parameter loop.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "At which latitude does a Foucault pendulum not precess?",
+     "a": "The equator, where $\\sin\\lambda=0$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Name an application area of geometric phases.",
+     "a": "Topological insulators, quantum Hall effect, molecular rotation-vibration coupling, interferometry.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A Foucault pendulum at the north pole rotates relative to the ground by, per sidereal day:",
+     "options": [
+      "$180^\\circ$",
+      "$90^\\circ$",
+      "$0^\\circ$",
+      "$360^\\circ$"
+     ],
+     "answerIndex": 3,
+     "explanation": "$2\\pi\\sin90^\\circ=2\\pi$, a full turn as Earth rotates beneath the fixed plane.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Geometric phase in the adiabatic limit depends on:",
+     "options": [
+      "loop duration",
+      "loop geometry",
+      "damping rate",
+      "oscillation amplitude only"
+     ],
+     "answerIndex": 1,
+     "explanation": "It survives arbitrarily slow transport and is set by the path.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "The Hannay angle is the classical counterpart of:",
+     "options": [
+      "the Berry phase",
+      "the Aharonov–Bohm effect only",
+      "tunnelling",
+      "decoherence"
+     ],
+     "answerIndex": 0,
+     "explanation": "Hannay's angle parallels Berry's quantum geometric phase.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "At latitude $30^\\circ$, Foucault precession rate is about:",
+     "options": [
+      "$7.5^\\circ$ per hour",
+      "$30^\\circ$ per hour",
+      "$3.8^\\circ$ per hour",
+      "$15^\\circ$ per hour"
+     ],
+     "answerIndex": 0,
+     "explanation": "$15^\\circ\\sin30^\\circ=7.5^\\circ$ per hour.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Holonomy means that parallel transport around a loop:",
+     "options": [
+      "always returns transported vectors unchanged",
+      "requires friction",
+      "can rotate vectors by a net angle",
+      "violates energy conservation"
+     ],
+     "answerIndex": 2,
+     "explanation": "Curvature makes transported directions return rotated.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Adiabatic cyclic parameter change guarantees the system:",
+     "options": [
+      "becomes chaotic",
+      "loses all energy",
+      "may acquire a geometric phase shift",
+      "returns to exactly its initial phase"
+     ],
+     "answerIndex": 2,
+     "explanation": "Action is preserved but angle can shift geometrically.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Foucault at two latitudes",
+     "prompt": "Compute precession rates in degrees per hour at latitudes $0^\\circ$ and $60^\\circ$.",
+     "solution": "Rate $=15^\\circ\\sin\\lambda$ per hour: $0$ at the equator and $15\\times0.866\\approx13.0^\\circ$ per hour at $60^\\circ$.",
+     "rubric": "Formula applied; both values with units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Solid angle argument",
+     "prompt": "Explain, using parallel transport on a sphere, why Foucault precession equals the solid angle swept by the local vertical.",
+     "solution": "The vertical traces a cone of half-angle $90^\\circ-\\lambda$; holonomy around the loop equals enclosed solid angle $2\\pi(1-\\cos(90^\\circ-\\lambda))=2\\pi(1-\\sin\\lambda)$, equivalent modulo $2\\pi$ to $-2\\pi\\sin\\lambda$.",
+     "rubric": "Cone geometry and modulo-$2\\pi$ equivalence handled.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Design a geometric-phase demo",
+     "prompt": "Outline a tabletop demonstration distinguishing geometric from dynamical phase in a slowly transported pendulum or oscillator.",
+     "solution": "Transport support around loops of different enclosed area at same duration and speed profile; show phase shift tracks area, not duration; reverse loop to flip sign.",
+     "rubric": "Area versus duration controlled; sign reversal test included.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Foucault pendulum and parallel transport",
+    "description": "Local vertical sweeping a cone as Earth rotates; swing plane holonomy after one day.",
+    "spec": "Sphere with latitude circle, cone of verticals, swing-plane arrows"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "goldstein-classical-mechanics",
+     "locator": "chs. 2, 6-10"
+    }
+   ]
+  },
+  {
+   "id": "lagrangian-field-theory-introduction-continuous-systems-field-eq",
+   "title": "Lagrangian field theory introduction: continuous systems, field equations",
+   "entry": "Particles have finitely many coordinates; strings, membranes and electromagnetic fields have infinitely many — one at every point of space. Lagrangian field theory extends the action principle to such continuous systems using a Lagrangian density, and one variational calculation yields wave equations, conservation laws and the framework behind every modern field theory. This unit builds that extension from a chain of coupled masses to fields.",
+   "study": [
+    {
+     "heading": "From coupled masses to a continuum",
+     "body": "Take masses on a line joined by springs and let spacing $a\\rightarrow0$ with mass per length $\\mu$ and tension fixed. Displacements $q_i(t)$ become a field $\\phi(x,t)$, sums become integrals, and the Lagrangian becomes $L=\\int\\mathcal L\\,dx$ with density $\\mathcal L$ depending on $\\phi$ and its derivatives. For a stretched string, $\\mathcal L=\\tfrac12\\mu(\\partial_t\\phi)^2-\\tfrac12 T(\\partial_x\\phi)^2$: kinetic density minus elastic potential density. Every field theory, classical or quantum, starts by writing such a density encoding the system's symmetries and interactions; the rest is variational machinery. The continuum limit also clarifies what a field is: not a substance, but a degree of freedom at each spatial point, with the density encoding how neighbouring points influence one another through derivative terms. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "L=\\int\\mathcal L(\\phi,\\partial_t\\phi,\\partial_x\\phi)\\,dx",
+      "\\mathcal L_{\\text{string}}=\\tfrac12\\mu\\phi_t^2-\\tfrac12 T\\phi_x^2"
+     ]
+    },
+    {
+     "heading": "Field Euler–Lagrange equations",
+     "body": "Varying the action $S=\\int\\mathcal L\\,dx\\,dt$ with respect to the field, integrating by parts in space and time, and discarding boundary terms gives the field equation: $\\partial_t(\\partial\\mathcal L/\\partial\\phi_t)+\\partial_x(\\partial\\mathcal L/\\partial\\phi_x)-\\partial\\mathcal L/\\partial\\phi=0$, with sums over spatial dimensions in general. Applied to the string it yields the wave equation $\\mu\\phi_{tt}=T\\phi_{xx}$ with wave speed $\\sqrt{T/\\mu}$. Boundary conditions — fixed ends, free ends, radiation at infinity — complete the specification, exactly as endpoint conditions did for particles. One formula thus generates equations for strings, sound, electromagnetism and relativistic fields. Variational principles for fields also handle interfaces and free boundaries through the same boundary terms, which is how surface-tension and membrane-shape equations are derived systematically rather than guessed. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\sum_\\mu\\partial_\\mu\\frac{\\partial\\mathcal L}{\\partial(\\partial_\\mu\\phi)}-\\frac{\\partial\\mathcal L}{\\partial\\phi}=0",
+      "\\phi_{tt}=\\frac{T}{\\mu}\\phi_{xx}"
+     ]
+    },
+    {
+     "heading": "Canonical momentum and Hamiltonian density",
+     "body": "The momentum density conjugate to the field is $\\pi=\\partial\\mathcal L/\\partial\\phi_t$, and the Hamiltonian density $\\mathcal H=\\pi\\phi_t-\\mathcal L$ integrates to total energy. For the string, $\\mathcal H=\\tfrac12\\mu\\phi_t^2+\\tfrac12 T\\phi_x^2$, kinetic plus potential density, manifestly positive. Poisson brackets become functional brackets with delta functions, $\\{\\phi(x),\\pi(y)\\}=\\delta(x-y)$, the direct ancestor of canonical quantisation of fields. Energy flux follows from a continuity equation $\\partial_t\\mathcal H+\\partial_x S=0$ with $S$ the energy current, generalising Poynting's theorem. Canonical quantisation promotes the bracket to a commutator with a delta function, turning each field mode into an oscillator; particles then appear as quanta of those modes, completing the arc from coupled masses to quantum fields. Working through one concrete example with explicit numbers, and checking units and limiting cases, is the reliable way to confirm that the formalism has been applied correctly rather than merely transcribed.",
+     "equations": [
+      "\\pi=\\frac{\\partial\\mathcal L}{\\partial\\phi_t},\\qquad \\mathcal H=\\pi\\phi_t-\\mathcal L",
+      "\\{\\phi(x),\\pi(y)\\}=\\delta(x-y)"
+     ]
+    },
+    {
+     "heading": "Symmetries and conserved currents",
+     "body": "Noether's theorem generalises: each continuous symmetry of $\\mathcal L$ gives a conserved current $j^\\mu$ with $\\partial_\\mu j^\\mu=0$, whose spatial integral is the conserved charge. Time translation gives energy conservation, space translation momentum, and phase rotation of a complex field gives a conserved charge density — electric charge in electrodynamics. Writing symmetries into $\\mathcal L$ is therefore constructive: demand Lorentz invariance and gauge invariance and the structure of electrodynamics is nearly forced. Conversely, a symmetry broken by a term in $\\mathcal L$ shows up as a source in the continuity equation, quantifying non-conservation. Gauge invariance is the outstanding example: demanding that physics be unchanged by local phase rotations forces the introduction of the electromagnetic field and fixes its coupling, a construction principle for all fundamental interactions.",
+     "equations": [
+      "\\partial_\\mu j^\\mu=0,\\qquad Q=\\int j^0\\,d^3x=\\text{const}"
+     ]
+    },
+    {
+     "heading": "Examples: Klein–Gordon and electromagnetism",
+     "body": "A relativistic scalar field has $\\mathcal L=\\tfrac12(\\partial_\\mu\\phi)(\\partial^\\mu\\phi)-\\tfrac12(m c/\\hbar)^2\\phi^2$ in units with the metric signature stated, giving the Klein–Gordon equation — the wave equation with a mass term and dispersion $\\omega^2=c^2k^2+(mc^2/\\hbar)^2$. Electromagnetism follows from $\\mathcal L=-F_{\\mu\\nu}F^{\\mu\\nu}/(4\\mu_0)-J^\\mu A_\\mu$, whose field equations are Maxwell's equations in potential form. These examples show the pattern: choose fields, impose symmetries, write the simplest density, vary. Nonlinear densities, such as $\\phi^4$ interactions, then model self-interacting waves and phase transitions within the same framework. Nonlinear field equations support solitons and topological defects whose stability is protected by boundary conditions and conserved topological charges, phenomena with no particle-mechanics analogue and wide application in condensed matter. This point is worth stating explicitly because it is exactly where otherwise correct calculations most often go wrong in practice.",
+     "equations": [
+      "\\mathcal L_{\\text{EM}}=-\\frac{1}{4\\mu_0}F_{\\mu\\nu}F^{\\mu\\nu}-J^\\mu A_\\mu",
+      "\\omega^2=c^2k^2+\\left(\\frac{mc^2}{\\hbar}\\right)^2"
+     ]
+    }
+   ],
+   "regime": "Classical field theory as presented assumes smooth fields and local densities depending on first derivatives. Shocks, solitons and topological defects need care with boundary and regularity conditions; quantisation, renormalisation and gauge constraints lie beyond this introduction. Metric-signature conventions must be stated before signs are trusted.",
+   "workedExample": {
+    "prompt": "A string has tension $T=100\\ \\mathrm{N}$ and linear density $\\mu=0.010\\ \\mathrm{kg\\,m^{-1}}$, length $0.50\\ \\mathrm{m}$, fixed at both ends. Find the wave speed and fundamental frequency from the field equation.",
+    "solution": "The density $\\mathcal L=\\tfrac12\\mu\\phi_t^2-\\tfrac12 T\\phi_x^2$ gives $\\mu\\phi_{tt}=T\\phi_{xx}$, so $v=\\sqrt{T/\\mu}=\\sqrt{100/0.010}=100\\ \\mathrm{m\\,s^{-1}}$. Fixed ends allow wavelengths $\\lambda_n=2L/n$; the fundamental has $\\lambda_1=1.0\\ \\mathrm{m}$ and $f_1=v/\\lambda_1=100\\ \\mathrm{Hz}$.",
+    "answer": "$v=100\\ \\mathrm{m\\,s^{-1}}$, $f_1=100\\ \\mathrm{Hz}$"
+   },
+   "commonErrors": [
+    "Varying the field but forgetting boundary terms, which encode fixed versus free end conditions.",
+    "Writing $\\mathcal L$ with a sign error in the gradient term, producing an unstable equation instead of waves.",
+    "Confusing momentum density $\\pi(x)$ with a single particle momentum; it is a field, one value per point."
+   ],
+   "cards": [
+    {
+     "q": "What is a Lagrangian density?",
+     "a": "$\\mathcal L$ such that $L=\\int\\mathcal L\\,d^3x$; action is its spacetime integral.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "State the field Euler–Lagrange equation.",
+     "a": "$\\sum_\\mu\\partial_\\mu(\\partial\\mathcal L/\\partial(\\partial_\\mu\\phi))-\\partial\\mathcal L/\\partial\\phi=0$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Wave speed on a string from $\\mathcal L$?",
+     "a": "$v=\\sqrt{T/\\mu}$ from $\\mu\\phi_{tt}=T\\phi_{xx}$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Define conjugate momentum density.",
+     "a": "$\\pi=\\partial\\mathcal L/\\partial\\phi_t$, a field with one value at each point.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "What does Noether's theorem give for fields?",
+     "a": "A conserved current $\\partial_\\mu j^\\mu=0$ per continuous symmetry; its integral is the charge.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Klein–Gordon dispersion relation?",
+     "a": "$\\omega^2=c^2k^2+(mc^2/\\hbar)^2$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Electromagnetic Lagrangian density (free part)?",
+     "a": "$-F_{\\mu\\nu}F^{\\mu\\nu}/(4\\mu_0)$, plus interaction $-J^\\mu A_\\mu$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Field Poisson bracket $\\{\\phi(x),\\pi(y)\\}$ equals?",
+     "a": "$\\delta(x-y)$, the continuum analogue of $\\{q,p\\}=1$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Doubling string tension at fixed density multiplies wave speed by:",
+     "options": [
+      "$1.000$",
+      "$1.414$",
+      "$4.000$",
+      "$2.000$"
+     ],
+     "answerIndex": 1,
+     "explanation": "$v=\\sqrt{T/\\mu}$ scales as $\\sqrt T$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "The field equation from $\\mathcal L=\\tfrac12\\phi_t^2-\\tfrac12 c^2\\phi_x^2$ is:",
+     "options": [
+      "$\\phi=0$",
+      "$\\phi_t=c\\phi_x$",
+      "$\\phi_{tt}=c^2\\phi_{xx}$",
+      "$\\phi_{tt}=-c^2\\phi_{xx}$"
+     ],
+     "answerIndex": 2,
+     "explanation": "Euler–Lagrange gives the wave equation with speed $c$.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "A conserved current satisfies:",
+     "options": [
+      "$Q$ grows linearly in time",
+      "$\\partial_t j^0=1$",
+      "$j^\\mu=0$ at every spacetime point",
+      "$\\partial_\\mu j^\\mu=0$"
+     ],
+     "answerIndex": 3,
+     "explanation": "Vanishing divergence is local conservation; integrated charge is constant.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Hamiltonian density for the string is:",
+     "options": [
+      "zero identically",
+      "$\\tfrac12\\mu\\phi_t^2+\\tfrac12 T\\phi_x^2$",
+      "$\\tfrac12\\mu\\phi_t^2-\\tfrac12 T\\phi_x^2$",
+      "$\\mu\\phi_t+T\\phi_x$"
+     ],
+     "answerIndex": 1,
+     "explanation": "$\\mathcal H=\\pi\\phi_t-\\mathcal L$ flips the potential sign to plus.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Phase symmetry of a complex field conserves a quantity interpreted in electrodynamics as:",
+     "options": [
+      "electric charge",
+      "energy",
+      "angular momentum",
+      "mass"
+     ],
+     "answerIndex": 0,
+     "explanation": "Global phase invariance gives charge conservation via Noether.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "q": "Boundary conditions for a field on a finite string play the role of:",
+     "options": [
+      "the initial momenta at the starting instant",
+      "source terms",
+      "gauge choices",
+      "endpoint conditions for particles"
+     ],
+     "answerIndex": 3,
+     "explanation": "They complete the variational problem, as fixed endpoints did for trajectories.",
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "Wave equation from density",
+     "prompt": "Derive $\\mu\\phi_{tt}=T\\phi_{xx}$ from $\\mathcal L=\\tfrac12\\mu\\phi_t^2-\\tfrac12 T\\phi_x^2$, stating boundary assumptions.",
+     "solution": "$\\partial\\mathcal L/\\partial\\phi_t=\\mu\\phi_t$, $\\partial\\mathcal L/\\partial\\phi_x=-T\\phi_x$, $\\partial\\mathcal L/\\partial\\phi=0$; field equation gives $\\mu\\phi_{tt}-T\\phi_{xx}=0$ with variations vanishing at boundaries.",
+     "rubric": "All three derivatives correct; boundary terms addressed.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Energy flux on a string",
+     "prompt": "Show energy density $\\mathcal H=\\tfrac12\\mu\\phi_t^2+\\tfrac12 T\\phi_x^2$ obeys a continuity equation and identify the flux.",
+     "solution": "$\\partial_t\\mathcal H=\\phi_t(\\mu\\phi_{tt})+T\\phi_x\\phi_{xt}=T\\partial_x(\\phi_t\\phi_x)$ using the wave equation, so flux $S=-T\\phi_t\\phi_x$ with $\\partial_t\\mathcal H+\\partial_xS=0$.",
+     "rubric": "Wave equation used; flux sign correct.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Mass term and dispersion",
+     "prompt": "For $\\mathcal L=\\tfrac12\\phi_t^2-\\tfrac12 c^2\\phi_x^2-\\tfrac12\\omega_0^2\\phi^2$, find the field equation and dispersion relation.",
+     "solution": "$\\phi_{tt}=c^2\\phi_{xx}-\\omega_0^2\\phi$; plane waves give $\\omega^2=c^2k^2+\\omega_0^2$, with a frequency gap $\\omega_0$ at $k=0$.",
+     "rubric": "Equation and dispersion consistent; gap identified.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "goldstein-classical-mechanics",
+       "locator": "chs. 2, 6-10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "field",
+    "title": "Field configuration on a string",
+    "description": "Displacement field phi(x,t) snapshots showing standing-wave modes from the Lagrangian density.",
+    "spec": "Axes x along string, phi displacement; modes sin(n pi x/L)"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "goldstein-classical-mechanics",
+     "locator": "chs. 2, 6-10"
+    }
+   ]
+  }
+ ]
+}

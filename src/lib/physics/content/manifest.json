@@ -1,0 +1,2319 @@
+{
+ "sections": [
+  {
+   "index": 1,
+   "title": "Foundations & mathematical methods for physics",
+   "declared": 12,
+   "id": "foundations-mathematical-methods-for-physics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Measurement, SI units, dimensional analysis, estimation & scaling",
+     "id": "measurement-si-units-dimensional-analysis-estimation-scaling",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Uncertainty, error propagation, significant figures, systematic vs statistical error",
+     "id": "uncertainty-error-propagation-significant-figures-systematic-vs",
+     "accelerated": true,
+     "diagram": false,
+     "code": true,
+     "tags": "A\u00b7C"
+    },
+    {
+     "n": 3,
+     "title": "Vectors, coordinates, reference frames, rotation matrices",
+     "id": "vectors-coordinates-reference-frames-rotation-matrices",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 4,
+     "title": "Calculus of motion: derivatives, integrals, Taylor expansions in physics",
+     "id": "calculus-of-motion-derivatives-integrals-taylor-expansions-in-ph",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 5,
+     "title": "Scalar/vector fields: gradient, divergence, curl, Laplacian",
+     "id": "scalar-vector-fields-gradient-divergence-curl-laplacian",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 6,
+     "title": "Line, surface & volume integrals; flux, circulation, divergence/Stokes theorems in use",
+     "id": "line-surface-volume-integrals-flux-circulation-divergence-stokes",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 7,
+     "title": "Ordinary differential equations for physics: first/second order, resonance form",
+     "id": "ordinary-differential-equations-for-physics-first-second-order-r",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 8,
+     "title": "Linear algebra for physics: eigenproblems, diagonalization, normal modes form",
+     "id": "linear-algebra-for-physics-eigenproblems-diagonalization-normal",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    },
+    {
+     "n": 9,
+     "title": "Complex numbers, phasors, Fourier series & transforms, convolution, Dirac delta",
+     "id": "complex-numbers-phasors-fourier-series-transforms-convolution-di",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 10,
+     "title": "Partial differential equations: separation of variables, boundary conditions, special functions",
+     "id": "partial-differential-equations-separation-of-variables-boundary",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 11,
+     "title": "Curvilinear coordinates & tensors preview: metric, Christoffel idea, index notation",
+     "id": "curvilinear-coordinates-tensors-preview-metric-christoffel-idea",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Probability for physics: distributions, expectation, Gaussian/error statistics",
+     "id": "probability-for-physics-distributions-expectation-gaussian-error",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    }
+   ],
+   "wave": "A"
+  },
+  {
+   "index": 2,
+   "title": "Newtonian mechanics",
+   "declared": 12,
+   "id": "newtonian-mechanics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Kinematics in 1D: position/velocity/acceleration graphs",
+     "id": "kinematics-in-1d-position-velocity-acceleration-graphs",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Kinematics in 2D/3D: projectile motion, relative motion",
+     "id": "kinematics-in-2d-3d-projectile-motion-relative-motion",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Newton's laws, free-body diagrams, constraint forces",
+     "id": "newton-s-laws-free-body-diagrams-constraint-forces",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 4,
+     "title": "Friction, drag, terminal velocity, numerical trajectory integration",
+     "id": "friction-drag-terminal-velocity-numerical-trajectory-integration",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 5,
+     "title": "Circular motion, centripetal acceleration, banked curves & orbits preview",
+     "id": "circular-motion-centripetal-acceleration-banked-curves-orbits-pr",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 6,
+     "title": "Work, kinetic energy, potential energy, power",
+     "id": "work-kinetic-energy-potential-energy-power",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 7,
+     "title": "Momentum, impulse, elastic/inelastic collisions",
+     "id": "momentum-impulse-elastic-inelastic-collisions",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 8,
+     "title": "Centre of mass, systems of particles, variable-mass motion",
+     "id": "centre-of-mass-systems-of-particles-variable-mass-motion",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Rotational kinematics, torque, moment of inertia, rolling without slipping",
+     "id": "rotational-kinematics-torque-moment-of-inertia-rolling-without-s",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 10,
+     "title": "Angular momentum, torque\u2013angular-momentum theorem, gyroscopic preview",
+     "id": "angular-momentum-torqueangular-momentum-theorem-gyroscopic-previ",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 11,
+     "title": "Static equilibrium, stress/strain preview, simple structures",
+     "id": "static-equilibrium-stress-strain-preview-simple-structures",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Non-inertial frames: fictitious forces, rotating Earth, Coriolis effect",
+     "id": "non-inertial-frames-fictitious-forces-rotating-earth-coriolis-ef",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "A"
+  },
+  {
+   "index": 3,
+   "title": "Gravitation, rigid bodies & celestial mechanics",
+   "declared": 12,
+   "id": "gravitation-rigid-bodies-celestial-mechanics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Conservative forces, potential-energy landscapes, stability of equilibria",
+     "id": "conservative-forces-potential-energy-landscapes-stability-of-equ",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Newtonian gravitation: field, potential, shell theorem, Gauss's law for gravity",
+     "id": "newtonian-gravitation-field-potential-shell-theorem-gauss-s-law",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Two-body problem, reduced mass, central-force orbits, Kepler's laws",
+     "id": "two-body-problem-reduced-mass-central-force-orbits-kepler-s-laws",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 4,
+     "title": "Orbital mechanics: energy/angular momentum, transfers, Hohmann manoeuvres",
+     "id": "orbital-mechanics-energy-angular-momentum-transfers-hohmann-mano",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 5,
+     "title": "Tides, tidal locking, Roche limit, perturbation intuition",
+     "id": "tides-tidal-locking-roche-limit-perturbation-intuition",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 6,
+     "title": "Rigid-body dynamics I: inertia tensor, principal axes, Euler equations",
+     "id": "rigid-body-dynamics-i-inertia-tensor-principal-axes-euler-equati",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 7,
+     "title": "Rigid-body dynamics II: torque-free precession, stability of rotation",
+     "id": "rigid-body-dynamics-ii-torque-free-precession-stability-of-rotat",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 8,
+     "title": "Gyroscopes, spinning tops, precession & nutation",
+     "id": "gyroscopes-spinning-tops-precession-nutation",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Classical scattering: impact parameter, differential cross section, Rutherford form",
+     "id": "classical-scattering-impact-parameter-differential-cross-section",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 10,
+     "title": "Virial theorem & scaling in bound systems",
+     "id": "virial-theorem-scaling-in-bound-systems",
+     "accelerated": false,
+     "diagram": false,
+     "code": false,
+     "tags": "\u2014"
+    },
+    {
+     "n": 11,
+     "title": "N-body gravitation: clusters, relaxation, simulation methods",
+     "id": "n-body-gravitation-clusters-relaxation-simulation-methods",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    },
+    {
+     "n": 12,
+     "title": "Celestial mechanics: resonances, three-body problem, Lagrange points",
+     "id": "celestial-mechanics-resonances-three-body-problem-lagrange-point",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "B"
+  },
+  {
+   "index": 4,
+   "title": "Oscillations, waves & sound",
+   "declared": 12,
+   "id": "oscillations-waves-sound",
+   "units": [
+    {
+     "n": 1,
+     "title": "Simple harmonic motion: energy, phase space, pendulum approximations",
+     "id": "simple-harmonic-motion-energy-phase-space-pendulum-approximation",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 2,
+     "title": "Damped oscillations, quality factor Q, logarithmic decrement",
+     "id": "damped-oscillations-quality-factor-q-logarithmic-decrement",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Driven oscillations, resonance, transients, impedance analogy",
+     "id": "driven-oscillations-resonance-transients-impedance-analogy",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 4,
+     "title": "Coupled oscillators, normal modes, mode splitting",
+     "id": "coupled-oscillators-normal-modes-mode-splitting",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 5,
+     "title": "Waves on strings & membranes: wave equation, boundary conditions",
+     "id": "waves-on-strings-membranes-wave-equation-boundary-conditions",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 6,
+     "title": "Sound waves: intensity, decibels, acoustic impedance",
+     "id": "sound-waves-intensity-decibels-acoustic-impedance",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Standing waves, harmonics, musical acoustics physics",
+     "id": "standing-waves-harmonics-musical-acoustics-physics",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Superposition, beats, interference of waves",
+     "id": "superposition-beats-interference-of-waves",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Dispersion, phase/group velocity, wave packets, uncertainty preview",
+     "id": "dispersion-phase-group-velocity-wave-packets-uncertainty-preview",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 10,
+     "title": "Reflection, transmission, impedance matching at boundaries",
+     "id": "reflection-transmission-impedance-matching-at-boundaries",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 11,
+     "title": "Doppler effect, Mach number, shock waves introduction",
+     "id": "doppler-effect-mach-number-shock-waves-introduction",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Nonlinear waves & solitons introduction",
+     "id": "nonlinear-waves-solitons-introduction",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "A"
+  },
+  {
+   "index": 5,
+   "title": "Analytical mechanics & nonlinear dynamics",
+   "declared": 12,
+   "id": "analytical-mechanics-nonlinear-dynamics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Calculus of variations & the action principle",
+     "id": "calculus-of-variations-the-action-principle",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Lagrangian mechanics: generalized coordinates, constraints, equations of motion",
+     "id": "lagrangian-mechanics-generalized-coordinates-constraints-equatio",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Symmetries & Noether's theorem, conservation laws from invariance",
+     "id": "symmetries-noether-s-theorem-conservation-laws-from-invariance",
+     "accelerated": true,
+     "diagram": false,
+     "code": false,
+     "tags": "A\u00b7\u2014"
+    },
+    {
+     "n": 4,
+     "title": "Hamiltonian mechanics: phase space, Hamilton's equations, Liouville's theorem",
+     "id": "hamiltonian-mechanics-phase-space-hamilton-s-equations-liouville",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 5,
+     "title": "Canonical transformations, Poisson brackets, generating functions",
+     "id": "canonical-transformations-poisson-brackets-generating-functions",
+     "accelerated": false,
+     "diagram": false,
+     "code": false,
+     "tags": "\u2014"
+    },
+    {
+     "n": 6,
+     "title": "Hamilton\u2013Jacobi theory, action\u2013angle variables, adiabatic invariants",
+     "id": "hamiltonjacobi-theory-actionangle-variables-adiabatic-invariants",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Small oscillations matrix method, normal modes of many-body systems",
+     "id": "small-oscillations-matrix-method-normal-modes-of-many-body-syste",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 8,
+     "title": "Chaos: sensitive dependence, Lyapunov exponents, strange attractors",
+     "id": "chaos-sensitive-dependence-lyapunov-exponents-strange-attractors",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 9,
+     "title": "Bifurcations, logistic map, period doubling & universality",
+     "id": "bifurcations-logistic-map-period-doubling-universality",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 10,
+     "title": "Integrability, KAM tori, Poincar\u00e9 sections",
+     "id": "integrability-kam-tori-poincare-sections",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 11,
+     "title": "Geometric phase in classical mechanics, Hannay angle preview",
+     "id": "geometric-phase-in-classical-mechanics-hannay-angle-preview",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Lagrangian field theory introduction: continuous systems, field equations",
+     "id": "lagrangian-field-theory-introduction-continuous-systems-field-eq",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    }
+   ],
+   "wave": "B"
+  },
+  {
+   "index": 6,
+   "title": "Fluids, elasticity & continuum physics",
+   "declared": 10,
+   "id": "fluids-elasticity-continuum-physics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Pressure, hydrostatics, buoyancy, manometry",
+     "id": "pressure-hydrostatics-buoyancy-manometry",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Continuity, streamlines, Bernoulli equation & its limits",
+     "id": "continuity-streamlines-bernoulli-equation-its-limits",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Euler & Navier\u2013Stokes equations, momentum transport",
+     "id": "euler-navierstokes-equations-momentum-transport",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 4,
+     "title": "Viscosity, Poiseuille flow, drag regimes, Reynolds number",
+     "id": "viscosity-poiseuille-flow-drag-regimes-reynolds-number",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 5,
+     "title": "Boundary layers, separation, lift & circulation",
+     "id": "boundary-layers-separation-lift-circulation",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 6,
+     "title": "Turbulence: energy cascade, spectra, scaling laws",
+     "id": "turbulence-energy-cascade-spectra-scaling-laws",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 7,
+     "title": "Surface tension, capillarity, wetting, contact angles",
+     "id": "surface-tension-capillarity-wetting-contact-angles",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Compressible flow, sound in fluids, shock structure",
+     "id": "compressible-flow-sound-in-fluids-shock-structure",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Elasticity: stress, strain, Hooke's law, elastic waves in solids",
+     "id": "elasticity-stress-strain-hooke-s-law-elastic-waves-in-solids",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Rheology & soft matter introduction: viscoelasticity, polymers preview",
+     "id": "rheology-soft-matter-introduction-viscoelasticity-polymers-previ",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "B"
+  },
+  {
+   "index": 7,
+   "title": "Thermodynamics",
+   "declared": 12,
+   "id": "thermodynamics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Temperature, zeroth law, thermal expansion, thermometry",
+     "id": "temperature-zeroth-law-thermal-expansion-thermometry",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Heat, work, first law, calorimetry, heat capacities",
+     "id": "heat-work-first-law-calorimetry-heat-capacities",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Ideal gas, kinetic preview, thermodynamic processes & PV diagrams",
+     "id": "ideal-gas-kinetic-preview-thermodynamic-processes-pv-diagrams",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 4,
+     "title": "Second law, entropy, Clausius inequality, irreversibility",
+     "id": "second-law-entropy-clausius-inequality-irreversibility",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 5,
+     "title": "Heat engines, refrigerators, Carnot cycle, efficiency limits",
+     "id": "heat-engines-refrigerators-carnot-cycle-efficiency-limits",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 6,
+     "title": "Thermodynamic potentials, Maxwell relations, Jacobians",
+     "id": "thermodynamic-potentials-maxwell-relations-jacobians",
+     "accelerated": false,
+     "diagram": false,
+     "code": false,
+     "tags": "\u2014"
+    },
+    {
+     "n": 7,
+     "title": "Chemical potential, Gibbs free energy, phase rule",
+     "id": "chemical-potential-gibbs-free-energy-phase-rule",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Phase equilibria, latent heat, Clausius\u2013Clapeyron equation",
+     "id": "phase-equilibria-latent-heat-clausiusclapeyron-equation",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Real gases, van der Waals equation, critical point",
+     "id": "real-gases-van-der-waals-equation-critical-point",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 10,
+     "title": "Radiation thermodynamics: blackbody preview, Stefan\u2013Boltzmann from thermodynamics",
+     "id": "radiation-thermodynamics-blackbody-preview-stefanboltzmann-from",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 11,
+     "title": "Transport thermodynamics: Onsager relations, thermoelectric effects",
+     "id": "transport-thermodynamics-onsager-relations-thermoelectric-effect",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Information & thermodynamics: Maxwell's demon, Landauer principle",
+     "id": "information-thermodynamics-maxwell-s-demon-landauer-principle",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    }
+   ],
+   "wave": "A"
+  },
+  {
+   "index": 8,
+   "title": "Kinetic theory & statistical mechanics",
+   "declared": 12,
+   "id": "kinetic-theory-statistical-mechanics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Microstates, ensembles, probability in statistical physics",
+     "id": "microstates-ensembles-probability-in-statistical-physics",
+     "accelerated": true,
+     "diagram": false,
+     "code": true,
+     "tags": "A\u00b7C"
+    },
+    {
+     "n": 2,
+     "title": "Maxwell\u2013Boltzmann distribution, equipartition preview",
+     "id": "maxwellboltzmann-distribution-equipartition-preview",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 3,
+     "title": "Mean free path, diffusion, thermal conduction, viscosity from kinetic theory",
+     "id": "mean-free-path-diffusion-thermal-conduction-viscosity-from-kinet",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 4,
+     "title": "Microcanonical ensemble: entropy, temperature, ideal gas derivation",
+     "id": "microcanonical-ensemble-entropy-temperature-ideal-gas-derivation",
+     "accelerated": true,
+     "diagram": false,
+     "code": false,
+     "tags": "A\u00b7\u2014"
+    },
+    {
+     "n": 5,
+     "title": "Canonical ensemble: partition function, free energy, fluctuations",
+     "id": "canonical-ensemble-partition-function-free-energy-fluctuations",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 6,
+     "title": "Grand canonical ensemble: chemical potential, occupancy fluctuations",
+     "id": "grand-canonical-ensemble-chemical-potential-occupancy-fluctuatio",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Equipartition & heat capacities: classical success and quantum failure",
+     "id": "equipartition-heat-capacities-classical-success-and-quantum-fail",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 8,
+     "title": "Quantum statistics: Bose\u2013Einstein & Fermi\u2013Dirac distributions, Bose condensation preview",
+     "id": "quantum-statistics-boseeinstein-fermidirac-distributions-bose-co",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Blackbody radiation: Planck law, Wien/Stefan\u2013Boltzmann derivations",
+     "id": "blackbody-radiation-planck-law-wien-stefanboltzmann-derivations",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Phonons & Debye model, lattice heat capacity",
+     "id": "phonons-debye-model-lattice-heat-capacity",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 11,
+     "title": "Electron gas: Fermi energy, electronic heat capacity, Pauli paramagnetism preview",
+     "id": "electron-gas-fermi-energy-electronic-heat-capacity-pauli-paramag",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Phase transitions & critical phenomena: order parameters, mean field, Ising Monte Carlo",
+     "id": "phase-transitions-critical-phenomena-order-parameters-mean-field",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "B"
+  },
+  {
+   "index": 9,
+   "title": "Electrostatics, magnetostatics & circuits",
+   "declared": 12,
+   "id": "electrostatics-magnetostatics-circuits",
+   "units": [
+    {
+     "n": 1,
+     "title": "Electric charge, Coulomb's law, electric field",
+     "id": "electric-charge-coulomb-s-law-electric-field",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Gauss's law, flux, symmetry applications",
+     "id": "gauss-s-law-flux-symmetry-applications",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Electric potential, potential energy, capacitance",
+     "id": "electric-potential-potential-energy-capacitance",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 4,
+     "title": "Conductors, dielectrics, polarization, boundary conditions",
+     "id": "conductors-dielectrics-polarization-boundary-conditions",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 5,
+     "title": "Poisson/Laplace equations, method of images, numerical boundary-value problems",
+     "id": "poisson-laplace-equations-method-of-images-numerical-boundary-va",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 6,
+     "title": "Multipole expansion: dipole, quadrupole, fields at large distance",
+     "id": "multipole-expansion-dipole-quadrupole-fields-at-large-distance",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Current, resistance, DC circuits, Kirchhoff's laws",
+     "id": "current-resistance-dc-circuits-kirchhoff-s-laws",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 8,
+     "title": "RC/RL/RLC transients, time constants, energy in circuits",
+     "id": "rc-rl-rlc-transients-time-constants-energy-in-circuits",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 9,
+     "title": "Magnetic field, Lorentz force, charged-particle motion",
+     "id": "magnetic-field-lorentz-force-charged-particle-motion",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 10,
+     "title": "Biot\u2013Savart law, Amp\u00e8re's law, magnetic materials preview",
+     "id": "biotsavart-law-ampere-s-law-magnetic-materials-preview",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 11,
+     "title": "Faraday's law, Lenz's law, inductance, motors & generators",
+     "id": "faraday-s-law-lenz-s-law-inductance-motors-generators",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 12,
+     "title": "AC circuits: phasors, impedance, resonance, power",
+     "id": "ac-circuits-phasors-impedance-resonance-power",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "A"
+  },
+  {
+   "index": 10,
+   "title": "Electrodynamics",
+   "declared": 12,
+   "id": "electrodynamics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Maxwell's equations, displacement current, conservation laws",
+     "id": "maxwell-s-equations-displacement-current-conservation-laws",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Electromagnetic waves in vacuum: polarization, energy, momentum",
+     "id": "electromagnetic-waves-in-vacuum-polarization-energy-momentum",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Poynting vector, radiation pressure, EM energy/momentum balance",
+     "id": "poynting-vector-radiation-pressure-em-energy-momentum-balance",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 4,
+     "title": "EM waves in matter: dispersion, absorption, plasma frequency preview",
+     "id": "em-waves-in-matter-dispersion-absorption-plasma-frequency-previe",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 5,
+     "title": "Reflection & refraction: Fresnel equations, Brewster angle, total internal reflection",
+     "id": "reflection-refraction-fresnel-equations-brewster-angle-total-int",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 6,
+     "title": "Waveguides, cavities, transmission lines",
+     "id": "waveguides-cavities-transmission-lines",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 7,
+     "title": "Retarded potentials, Li\u00e9nard\u2013Wiechert fields, radiation reaction preview",
+     "id": "retarded-potentials-lienardwiechert-fields-radiation-reaction-pr",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Radiation: dipole antennas, antenna patterns, scattering (Thomson/Rayleigh)",
+     "id": "radiation-dipole-antennas-antenna-patterns-scattering-thomson-ra",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 9,
+     "title": "Relativistic electrodynamics: field tensor, covariant Lorentz force",
+     "id": "relativistic-electrodynamics-field-tensor-covariant-lorentz-forc",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Lagrangian for the EM field, gauge invariance, potentials as fields",
+     "id": "lagrangian-for-the-em-field-gauge-invariance-potentials-as-field",
+     "accelerated": false,
+     "diagram": false,
+     "code": false,
+     "tags": "\u2014"
+    },
+    {
+     "n": 11,
+     "title": "Green's functions for EM boundary-value problems",
+     "id": "green-s-functions-for-em-boundary-value-problems",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 12,
+     "title": "Computational electrodynamics: FDTD/FEM methods & validation",
+     "id": "computational-electrodynamics-fdtd-fem-methods-validation",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    }
+   ],
+   "wave": "B"
+  },
+  {
+   "index": 11,
+   "title": "Optics & photonics",
+   "declared": 12,
+   "id": "optics-photonics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Geometrical optics: rays, lenses, mirrors, imaging equations",
+     "id": "geometrical-optics-rays-lenses-mirrors-imaging-equations",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Aberrations, apertures, stops, optical system design basics",
+     "id": "aberrations-apertures-stops-optical-system-design-basics",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 3,
+     "title": "Interference: thin films, Michelson/Mach\u2013Zehnder interferometers",
+     "id": "interference-thin-films-michelson-machzehnder-interferometers",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 4,
+     "title": "Diffraction: single slit, gratings, resolution, Rayleigh criterion",
+     "id": "diffraction-single-slit-gratings-resolution-rayleigh-criterion",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 5,
+     "title": "Fourier optics, spatial filtering, image formation",
+     "id": "fourier-optics-spatial-filtering-image-formation",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 6,
+     "title": "Polarization: birefringence, wave plates, polarizers, optical activity",
+     "id": "polarization-birefringence-wave-plates-polarizers-optical-activi",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 7,
+     "title": "Coherence: temporal/spatial, interferometry applications",
+     "id": "coherence-temporal-spatial-interferometry-applications",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Lasers: gain, cavity modes, threshold, beam properties (laser safety framing)",
+     "id": "lasers-gain-cavity-modes-threshold-beam-properties-laser-safety",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Fiber optics: modes, dispersion, attenuation, communications basics",
+     "id": "fiber-optics-modes-dispersion-attenuation-communications-basics",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 10,
+     "title": "Nonlinear optics: harmonic generation, Kerr effect, phase matching",
+     "id": "nonlinear-optics-harmonic-generation-kerr-effect-phase-matching",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 11,
+     "title": "Quantum optics preview: photons, antibunching, squeezing concepts",
+     "id": "quantum-optics-preview-photons-antibunching-squeezing-concepts",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Optical instruments: microscopy, telescopes, spectroscopy (physics of)",
+     "id": "optical-instruments-microscopy-telescopes-spectroscopy-physics-o",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    }
+   ],
+   "wave": "B"
+  },
+  {
+   "index": 12,
+   "title": "Special relativity",
+   "declared": 8,
+   "id": "special-relativity",
+   "units": [
+    {
+     "n": 1,
+     "title": "Galilean relativity, Michelson\u2013Morley, Einstein's postulates",
+     "id": "galilean-relativity-michelsonmorley-einstein-s-postulates",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Lorentz transformations, relativity of simultaneity",
+     "id": "lorentz-transformations-relativity-of-simultaneity",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Time dilation, length contraction, twin paradox resolution",
+     "id": "time-dilation-length-contraction-twin-paradox-resolution",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 4,
+     "title": "Spacetime intervals, light cones, Minkowski diagrams",
+     "id": "spacetime-intervals-light-cones-minkowski-diagrams",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 5,
+     "title": "Four-vectors: velocity, momentum, energy, invariants",
+     "id": "four-vectors-velocity-momentum-energy-invariants",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 6,
+     "title": "Relativistic collisions, decays, threshold energies",
+     "id": "relativistic-collisions-decays-threshold-energies",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Relativistic Doppler effect, aberration, beaming",
+     "id": "relativistic-doppler-effect-aberration-beaming",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Covariant mechanics & action, bridge to field theory and GR",
+     "id": "covariant-mechanics-action-bridge-to-field-theory-and-gr",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    }
+   ],
+   "wave": "A"
+  },
+  {
+   "index": 13,
+   "title": "Quantum mechanics I: wave mechanics & formalism",
+   "declared": 12,
+   "id": "quantum-mechanics-i-wave-mechanics-formalism",
+   "units": [
+    {
+     "n": 1,
+     "title": "Quantum origins: blackbody, photoelectric effect, Compton scattering",
+     "id": "quantum-origins-blackbody-photoelectric-effect-compton-scatterin",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Matter waves, de Broglie relation, Heisenberg uncertainty",
+     "id": "matter-waves-de-broglie-relation-heisenberg-uncertainty",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 3,
+     "title": "Schr\u00f6dinger equation, probability current, expectation values",
+     "id": "schrodinger-equation-probability-current-expectation-values",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 4,
+     "title": "Bound states I: infinite/finite wells, quantization",
+     "id": "bound-states-i-infinite-finite-wells-quantization",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 5,
+     "title": "Harmonic oscillator: operator method, zero-point energy",
+     "id": "harmonic-oscillator-operator-method-zero-point-energy",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 6,
+     "title": "Tunneling, barriers, resonances, scanning tunneling microscopy",
+     "id": "tunneling-barriers-resonances-scanning-tunneling-microscopy",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 7,
+     "title": "Hilbert space, Dirac notation, operators, Hermitian observables",
+     "id": "hilbert-space-dirac-notation-operators-hermitian-observables",
+     "accelerated": true,
+     "diagram": false,
+     "code": false,
+     "tags": "A\u00b7\u2014"
+    },
+    {
+     "n": 8,
+     "title": "Measurement, eigenstates, commutation relations, Ehrenfest theorem",
+     "id": "measurement-eigenstates-commutation-relations-ehrenfest-theorem",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Angular momentum, spherical harmonics, orbital quantization",
+     "id": "angular-momentum-spherical-harmonics-orbital-quantization",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Hydrogen atom: spectrum, orbitals, degeneracy",
+     "id": "hydrogen-atom-spectrum-orbitals-degeneracy",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 11,
+     "title": "Spin, Stern\u2013Gerlach, Pauli matrices, addition of angular momentum",
+     "id": "spin-sterngerlach-pauli-matrices-addition-of-angular-momentum",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Identical particles, symmetrization, density matrices & mixed states",
+     "id": "identical-particles-symmetrization-density-matrices-mixed-states",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "A"
+  },
+  {
+   "index": 14,
+   "title": "Quantum mechanics II: approximations, scattering & entanglement",
+   "declared": 12,
+   "id": "quantum-mechanics-ii-approximations-scattering-entanglement",
+   "units": [
+    {
+     "n": 1,
+     "title": "Time-independent perturbation theory (non-degenerate)",
+     "id": "time-independent-perturbation-theory-non-degenerate",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Degenerate perturbation theory, Stark & Zeeman effects",
+     "id": "degenerate-perturbation-theory-stark-zeeman-effects",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 3,
+     "title": "Variational method, helium ground state, bounds",
+     "id": "variational-method-helium-ground-state-bounds",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    },
+    {
+     "n": 4,
+     "title": "WKB approximation, tunneling rates, alpha-decay form",
+     "id": "wkb-approximation-tunneling-rates-alpha-decay-form",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 5,
+     "title": "Time-dependent perturbation theory, Fermi's golden rule, selection rules",
+     "id": "time-dependent-perturbation-theory-fermi-s-golden-rule-selection",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 6,
+     "title": "Scattering theory: partial waves, Born approximation, resonances",
+     "id": "scattering-theory-partial-waves-born-approximation-resonances",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 7,
+     "title": "Entanglement, EPR, Bell inequalities, nonlocality tests",
+     "id": "entanglement-epr-bell-inequalities-nonlocality-tests",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 8,
+     "title": "Quantum information introduction: qubits, gates, error-correction concepts",
+     "id": "quantum-information-introduction-qubits-gates-error-correction-c",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 9,
+     "title": "Path integrals & propagators, classical limit",
+     "id": "path-integrals-propagators-classical-limit",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Relativistic quantum mechanics: Klein\u2013Gordon & Dirac equations, antiparticles",
+     "id": "relativistic-quantum-mechanics-kleingordon-dirac-equations-antip",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 11,
+     "title": "Second quantization introduction: Fock space, creation/annihilation operators",
+     "id": "second-quantization-introduction-fock-space-creation-annihilatio",
+     "accelerated": false,
+     "diagram": false,
+     "code": false,
+     "tags": "\u2014"
+    },
+    {
+     "n": 12,
+     "title": "Open quantum systems: decoherence, Lindblad equation, measurement models",
+     "id": "open-quantum-systems-decoherence-lindblad-equation-measurement-m",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "B"
+  },
+  {
+   "index": 15,
+   "title": "Atomic, molecular & optical physics",
+   "declared": 10,
+   "id": "atomic-molecular-optical-physics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Hydrogen fine structure, Lamb shift, relativistic corrections",
+     "id": "hydrogen-fine-structure-lamb-shift-relativistic-corrections",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 2,
+     "title": "Multi-electron atoms: screening, central-field model, periodic trends (physics side)",
+     "id": "multi-electron-atoms-screening-central-field-model-periodic-tren",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 3,
+     "title": "Alkali spectra, spin\u2013orbit coupling, hyperfine structure",
+     "id": "alkali-spectra-spinorbit-coupling-hyperfine-structure",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 4,
+     "title": "Atoms in external fields: Zeeman, Stark, Paschen\u2013Back regimes",
+     "id": "atoms-in-external-fields-zeeman-stark-paschenback-regimes",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 5,
+     "title": "Molecular bonding physics: LCAO/molecular orbitals, Born\u2013Oppenheimer approximation",
+     "id": "molecular-bonding-physics-lcao-molecular-orbitals-bornoppenheime",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 6,
+     "title": "Molecular rotation & vibration spectra, selection rules",
+     "id": "molecular-rotation-vibration-spectra-selection-rules",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Laser cooling & trapping, optical lattices (laser safety framing)",
+     "id": "laser-cooling-trapping-optical-lattices-laser-safety-framing",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Precision spectroscopy, atomic clocks, frequency combs",
+     "id": "precision-spectroscopy-atomic-clocks-frequency-combs",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Rydberg atoms & ultracold gases introduction",
+     "id": "rydberg-atoms-ultracold-gases-introduction",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Cavity QED & single-photon physics introduction",
+     "id": "cavity-qed-single-photon-physics-introduction",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "C"
+  },
+  {
+   "index": 16,
+   "title": "Condensed matter & materials physics",
+   "declared": 14,
+   "id": "condensed-matter-materials-physics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Crystal lattices: Bravais lattices, unit cells, Miller indices",
+     "id": "crystal-lattices-bravais-lattices-unit-cells-miller-indices",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 2,
+     "title": "Reciprocal lattice, Bragg diffraction, structure factors",
+     "id": "reciprocal-lattice-bragg-diffraction-structure-factors",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 3,
+     "title": "Phonons: lattice vibrations, acoustic/optical branches, dispersion",
+     "id": "phonons-lattice-vibrations-acoustic-optical-branches-dispersion",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 4,
+     "title": "Free-electron model, Fermi surface, density of states",
+     "id": "free-electron-model-fermi-surface-density-of-states",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 5,
+     "title": "Band theory: Bloch's theorem, Kronig\u2013Penney model, band gaps",
+     "id": "band-theory-bloch-s-theorem-kronigpenney-model-band-gaps",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 6,
+     "title": "Semiconductors: doping, p\u2013n junctions, diodes & transistors (physics of)",
+     "id": "semiconductors-doping-pn-junctions-diodes-transistors-physics-of",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 7,
+     "title": "Charge transport: conductivity, Hall effect, mobility, magnetoresistance",
+     "id": "charge-transport-conductivity-hall-effect-mobility-magnetoresist",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Magnetism: dia/para/ferromagnetism, exchange, domains, hysteresis",
+     "id": "magnetism-dia-para-ferromagnetism-exchange-domains-hysteresis",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Superconductivity: Meissner effect, Cooper pairs, BCS survey, Josephson effects",
+     "id": "superconductivity-meissner-effect-cooper-pairs-bcs-survey-joseph",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Superfluidity: helium, quantized vortices, two-fluid model",
+     "id": "superfluidity-helium-quantized-vortices-two-fluid-model",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 11,
+     "title": "Topological phases survey: Chern numbers, edge states, topological insulators",
+     "id": "topological-phases-survey-chern-numbers-edge-states-topological",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 12,
+     "title": "Disordered systems: Anderson localization, glasses, percolation preview",
+     "id": "disordered-systems-anderson-localization-glasses-percolation-pre",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 13,
+     "title": "Nanoscale & mesoscopic physics: quantum dots, conductance quantization",
+     "id": "nanoscale-mesoscopic-physics-quantum-dots-conductance-quantizati",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 14,
+     "title": "Materials characterization: X-ray/neutron diffraction, STM, spectroscopy methods",
+     "id": "materials-characterization-x-ray-neutron-diffraction-stm-spectro",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "C"
+  },
+  {
+   "index": 17,
+   "title": "Plasma physics",
+   "declared": 8,
+   "id": "plasma-physics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Plasma parameters: Debye shielding, quasineutrality, plasma frequency",
+     "id": "plasma-parameters-debye-shielding-quasineutrality-plasma-frequen",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 2,
+     "title": "Single-particle motion: drifts, magnetic mirrors, adiabatic invariants in plasmas",
+     "id": "single-particle-motion-drifts-magnetic-mirrors-adiabatic-invaria",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 3,
+     "title": "Plasma waves: Langmuir, ion-acoustic, electromagnetic modes",
+     "id": "plasma-waves-langmuir-ion-acoustic-electromagnetic-modes",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 4,
+     "title": "Magnetohydrodynamics: frozen-in flux, Alfv\u00e9n waves, magnetic pressure",
+     "id": "magnetohydrodynamics-frozen-in-flux-alfven-waves-magnetic-pressu",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 5,
+     "title": "Plasma instabilities & Landau damping",
+     "id": "plasma-instabilities-landau-damping",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 6,
+     "title": "Fusion plasmas: confinement principles, tokamaks & stellarators (principles only, \u00a71.7)",
+     "id": "fusion-plasmas-confinement-principles-tokamaks-stellarators-prin",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Space plasmas: solar wind, magnetospheres, aurora physics",
+     "id": "space-plasmas-solar-wind-magnetospheres-aurora-physics",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Plasma diagnostics: probes, spectroscopy, interferometry",
+     "id": "plasma-diagnostics-probes-spectroscopy-interferometry",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    }
+   ],
+   "wave": "C"
+  },
+  {
+   "index": 18,
+   "title": "Nuclear & particle physics",
+   "declared": 12,
+   "id": "nuclear-particle-physics",
+   "units": [
+    {
+     "n": 1,
+     "title": "Nuclear structure I: size, binding energy, semi-empirical mass formula",
+     "id": "nuclear-structure-i-size-binding-energy-semi-empirical-mass-form",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 2,
+     "title": "Radioactive decay: half-life, decay chains, dating methods",
+     "id": "radioactive-decay-half-life-decay-chains-dating-methods",
+     "accelerated": true,
+     "diagram": true,
+     "code": true,
+     "tags": "A\u00b7D+C"
+    },
+    {
+     "n": 3,
+     "title": "Alpha, beta & gamma decay mechanisms, selection rules",
+     "id": "alpha-beta-gamma-decay-mechanisms-selection-rules",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 4,
+     "title": "Nuclear models: liquid-drop, shell model, collective excitations",
+     "id": "nuclear-models-liquid-drop-shell-model-collective-excitations",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 5,
+     "title": "Fission & fusion energetics at principles level (no design detail, \u00a71.7)",
+     "id": "fission-fusion-energetics-at-principles-level-no-design-detail-1",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 6,
+     "title": "Radiation interaction with matter, detectors, dosimetry & radiation safety",
+     "id": "radiation-interaction-with-matter-detectors-dosimetry-radiation",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Particle classification: symmetries, conservation laws, quark model",
+     "id": "particle-classification-symmetries-conservation-laws-quark-model",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 8,
+     "title": "Hadrons & QCD: confinement, asymptotic freedom, jets",
+     "id": "hadrons-qcd-confinement-asymptotic-freedom-jets",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Weak interactions: parity violation, neutrinos & oscillations",
+     "id": "weak-interactions-parity-violation-neutrinos-oscillations",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Electroweak theory & the Standard Model, Higgs boson",
+     "id": "electroweak-theory-the-standard-model-higgs-boson",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 11,
+     "title": "Beyond the Standard Model: searches, dark-matter particle candidates, open problems",
+     "id": "beyond-the-standard-model-searches-dark-matter-particle-candidat",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Accelerators, colliders, detectors & particle-data analysis",
+     "id": "accelerators-colliders-detectors-particle-data-analysis",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    }
+   ],
+   "wave": "C"
+  },
+  {
+   "index": 19,
+   "title": "General relativity, gravitation & cosmology interface",
+   "declared": 10,
+   "id": "general-relativity-gravitation-cosmology-interface",
+   "units": [
+    {
+     "n": 1,
+     "title": "Equivalence principle, tidal gravity, gravitational redshift",
+     "id": "equivalence-principle-tidal-gravity-gravitational-redshift",
+     "accelerated": true,
+     "diagram": true,
+     "code": false,
+     "tags": "A\u00b7D"
+    },
+    {
+     "n": 2,
+     "title": "Manifolds, metrics, tensors & geodesics for GR",
+     "id": "manifolds-metrics-tensors-geodesics-for-gr",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 3,
+     "title": "Einstein field equations: curvature, stress\u2013energy, Newtonian limit",
+     "id": "einstein-field-equations-curvature-stressenergy-newtonian-limit",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 4,
+     "title": "Schwarzschild solution: black holes, horizons, geodesic motion",
+     "id": "schwarzschild-solution-black-holes-horizons-geodesic-motion",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 5,
+     "title": "Classical tests: perihelion precession, light bending, Shapiro delay, lensing",
+     "id": "classical-tests-perihelion-precession-light-bending-shapiro-dela",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 6,
+     "title": "Gravitational waves: sources, waveforms, detectors, data basics",
+     "id": "gravitational-waves-sources-waveforms-detectors-data-basics",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 7,
+     "title": "Rotating black holes, Kerr geometry, accretion physics preview",
+     "id": "rotating-black-holes-kerr-geometry-accretion-physics-preview",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 8,
+     "title": "FLRW cosmology: Friedmann equations, expansion history interface",
+     "id": "flrw-cosmology-friedmann-equations-expansion-history-interface",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Early-universe physics interface: CMB, Big Bang nucleosynthesis, inflation concepts",
+     "id": "early-universe-physics-interface-cmb-big-bang-nucleosynthesis-in",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Hawking radiation & quantum-gravity open problems survey",
+     "id": "hawking-radiation-quantum-gravity-open-problems-survey",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    }
+   ],
+   "wave": "C"
+  },
+  {
+   "index": 20,
+   "title": "Quantum field theory & advanced theory survey",
+   "declared": 8,
+   "id": "quantum-field-theory-advanced-theory-survey",
+   "units": [
+    {
+     "n": 1,
+     "title": "Classical fields, Noether currents, canonical quantization",
+     "id": "classical-fields-noether-currents-canonical-quantization",
+     "accelerated": false,
+     "diagram": false,
+     "code": false,
+     "tags": "\u2014"
+    },
+    {
+     "n": 2,
+     "title": "Klein\u2013Gordon field: particles, antiparticles, propagators",
+     "id": "kleingordon-field-particles-antiparticles-propagators",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 3,
+     "title": "Dirac field & QED Lagrangian, gauge coupling",
+     "id": "dirac-field-qed-lagrangian-gauge-coupling",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 4,
+     "title": "Feynman diagrams, perturbation theory, S-matrix, cross sections",
+     "id": "feynman-diagrams-perturbation-theory-s-matrix-cross-sections",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 5,
+     "title": "Renormalization concepts, running couplings, beta functions",
+     "id": "renormalization-concepts-running-couplings-beta-functions",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 6,
+     "title": "Gauge theories: Yang\u2013Mills, QCD & electroweak structure",
+     "id": "gauge-theories-yangmills-qcd-electroweak-structure",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 7,
+     "title": "Spontaneous symmetry breaking, Goldstone modes, Higgs mechanism",
+     "id": "spontaneous-symmetry-breaking-goldstone-modes-higgs-mechanism",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 8,
+     "title": "Effective field theory & anomalies survey, limits of the Standard Model",
+     "id": "effective-field-theory-anomalies-survey-limits-of-the-standard-m",
+     "accelerated": false,
+     "diagram": false,
+     "code": false,
+     "tags": "\u2014"
+    }
+   ],
+   "wave": "C"
+  },
+  {
+   "index": 21,
+   "title": "Computational physics, experiment & instrumentation",
+   "declared": 12,
+   "id": "computational-physics-experiment-instrumentation",
+   "units": [
+    {
+     "n": 1,
+     "title": "Numerical integration of ODEs: Euler/Runge\u2013Kutta, stability, error control",
+     "id": "numerical-integration-of-odes-euler-rungekutta-stability-error-c",
+     "accelerated": true,
+     "diagram": false,
+     "code": true,
+     "tags": "A\u00b7C"
+    },
+    {
+     "n": 2,
+     "title": "Root-finding, optimization, least-squares fitting & parameter uncertainties",
+     "id": "root-finding-optimization-least-squares-fitting-parameter-uncert",
+     "accelerated": true,
+     "diagram": false,
+     "code": true,
+     "tags": "A\u00b7C"
+    },
+    {
+     "n": 3,
+     "title": "Monte Carlo methods: random numbers, importance sampling, error scaling",
+     "id": "monte-carlo-methods-random-numbers-importance-sampling-error-sca",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    },
+    {
+     "n": 4,
+     "title": "PDE numerics: finite-difference & spectral methods, stability criteria",
+     "id": "pde-numerics-finite-difference-spectral-methods-stability-criter",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    },
+    {
+     "n": 5,
+     "title": "Many-body simulation: molecular dynamics, boundary conditions, equilibration",
+     "id": "many-body-simulation-molecular-dynamics-boundary-conditions-equi",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    },
+    {
+     "n": 6,
+     "title": "Data analysis for physics: hypothesis tests, likelihood, model comparison",
+     "id": "data-analysis-for-physics-hypothesis-tests-likelihood-model-comp",
+     "accelerated": true,
+     "diagram": false,
+     "code": true,
+     "tags": "A\u00b7C"
+    },
+    {
+     "n": 7,
+     "title": "Signals & noise: Fourier filtering, lock-in detection, noise spectra",
+     "id": "signals-noise-fourier-filtering-lock-in-detection-noise-spectra",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 8,
+     "title": "Sensors, transducers, calibration & systematic-error budgets",
+     "id": "sensors-transducers-calibration-systematic-error-budgets",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 9,
+     "title": "Laboratory techniques: vacuum, cryogenics, magnets \u2014 principles & safety",
+     "id": "laboratory-techniques-vacuum-cryogenics-magnets-principles-safet",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 10,
+     "title": "Electronics for physics: op-amps, ADC/DAC, grounding & shielding",
+     "id": "electronics-for-physics-op-amps-adc-dac-grounding-shielding",
+     "accelerated": false,
+     "diagram": true,
+     "code": true,
+     "tags": "D+C"
+    },
+    {
+     "n": 11,
+     "title": "Designing an experiment: controls, blinding, reproducibility, pre-registration idea",
+     "id": "designing-an-experiment-controls-blinding-reproducibility-pre-re",
+     "accelerated": false,
+     "diagram": true,
+     "code": false,
+     "tags": "D"
+    },
+    {
+     "n": 12,
+     "title": "Capstone: modelling/data project portfolio with uncertainty budget",
+     "id": "capstone-modelling-data-project-portfolio-with-uncertainty-budge",
+     "accelerated": false,
+     "diagram": false,
+     "code": true,
+     "tags": "C"
+    }
+   ],
+   "wave": "B"
+  }
+ ],
+ "total": 236,
+ "accelerated": 74
+}

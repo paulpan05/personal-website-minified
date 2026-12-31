@@ -47,7 +47,9 @@ export function LecturePlayer({
   progressItemId,
   mediaScope,
 }: {
-  section: StudySection
+  /** Study section id, or another surface's key (e.g. 'physics')
+   * when fileUrl/mediaScope/progressItemId overrides are given. */
+  section: StudySection | 'physics'
   unitId: string
   /** Proper unit/track name, for the video's accessible label. */
   title: string

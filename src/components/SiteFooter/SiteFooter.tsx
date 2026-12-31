@@ -4,13 +4,14 @@ import { repoLink } from '@/data/paragraphs'
 import { ProfileIconLinks, NewEmail } from '@/data/infos'
 
 // Relative anchors stay on the served main domain; Study/Cooking/Etch/
-// Writing/Apologetics are host-derived.
+// Writing/Apologetics/Physics are host-derived (listed via Sites Hub).
 function sectionLinks(
   studyHref: string,
   cookingHref: string,
   etchHref: string,
   writingHref: string,
   apologeticsHref: string,
+  physicsHref: string,
 ) {
   return [
     { label: 'About', href: '/#about' },
@@ -27,12 +28,14 @@ export default function SiteFooter({
   etchHref,
   writingHref,
   apologeticsHref,
+  physicsHref,
 }: {
   studyHref: string
   cookingHref: string
   etchHref: string
   writingHref: string
   apologeticsHref: string
+  physicsHref: string
 }) {
   return (
     <footer className="site-footer">
@@ -40,7 +43,7 @@ export default function SiteFooter({
         ~/paulpan
       </Link>
       <nav className="site-links" aria-label="Footer">
-        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref).map((link) => (
+        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref, physicsHref).map((link) => (
           <Link key={link.href} href={link.href}>
             {link.label}
           </Link>

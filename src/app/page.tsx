@@ -20,6 +20,7 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -79,6 +80,22 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Etch' },
     }
   }
+  if (isPhysicsHost(host)) {
+    return {
+      title: 'Physics',
+      description:
+        'College physics from foundations to advanced theory: plain-English entry, derivations, computed diagrams, flashcards, quiz, practice, and lectures.',
+      robots: { index: false, follow: false },
+      alternates: { canonical: '/' },
+      openGraph: {
+        title: 'Physics',
+        description:
+          'College physics from foundations to advanced theory: plain-English entry, derivations, computed diagrams, flashcards, quiz, practice, and lectures.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Physics' },
+    }
+  }
   if (isStudyHost(host)) {
     return studyMetadata({
       title: 'Study Hub',
@@ -92,11 +109,11 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * One root route, six hosts: writing subdomains serve the Writing
- * series index, apologetics subdomains the apologetics home,
- * cooking subdomains the cooking hub, etch
- * subdomains the Etch home, study subdomains the study hub, main
- * hosts the homepage.
+ * One root route, every host: writing subdomains serve the
+ * Writing series index, apologetics subdomains the apologetics
+ * home, physics subdomains the Physics home, cooking subdomains
+ * the cooking hub, etch subdomains the Etch home, study
+ * subdomains the study hub, main hosts the homepage.
  */
 export default async function Home() {
   const requestHeaders = await headers()
@@ -118,6 +135,10 @@ export default async function Home() {
     const { ApologeticsHome } =
       await import('@/components/Apologetics/ApologeticsApp')
     return <ApologeticsHome homeHref="/" />
+  }
+  if (isPhysicsHost(host)) {
+    const { PhysicsHome } = await import('@/components/Physics/PhysicsHome')
+    return <PhysicsHome homeHref="/" />
   }
   if (isEtchHost(host)) {
     const { EtchHome } = await import('@/components/Etch/EtchApp')

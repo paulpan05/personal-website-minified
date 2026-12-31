@@ -1,0 +1,3652 @@
+{
+ "sectionIndex": 1,
+ "units": [
+  {
+   "id": "measurement-si-units-dimensional-analysis-estimation-scaling",
+   "title": "Measurement, SI units, dimensional analysis, estimation & scaling",
+   "entry": "Physics begins by turning observations into numbers that other people can reproduce. This unit explains the shared language for doing that: the SI system of units, checks that an equation compares like with like, and rough estimates that tell you whether a detailed answer is plausible. You will use these tools in every later topic, from checking a pendulum period to judging whether a claimed power output could possibly be right before trusting any calculation.",
+   "study": [
+    {
+     "heading": "The SI system and defining constants",
+     "body": "The International System of Units builds every unit from seven base units: metre, kilogram, second, ampere, kelvin, mole and candela. Since 2019 these are defined by fixing exact values of constants of nature, such as the speed of light in vacuum, the Planck constant and the elementary charge, rather than by reference to particular objects. Derived units are products of base units: a newton is a kilogram metre per second squared, and a joule adds another metre. Prefixes scale by powers of ten, so a millimetre is $10^{-3}$ m and a megajoule is $10^{6}$ J. Writing the unit with every number is not decoration; it records what was measured and lets errors be caught mechanically. A useful habit is to name the base-unit expansion whenever a derived unit first appears, because later formulas then reveal their structure instead of hiding it behind a special name.",
+     "equations": [
+      "c=299\\,792\\,458\\ \\mathrm{m\\,s^{-1}}\\ \\text{(exact)}",
+      "1\\ \\mathrm{N}=1\\ \\mathrm{kg\\,m\\,s^{-2}},\\quad 1\\ \\mathrm{J}=1\\ \\mathrm{kg\\,m^{2}\\,s^{-2}}"
+     ]
+    },
+    {
+     "heading": "Dimensions as a grammar for equations",
+     "body": "A dimension records the kind of quantity, written with symbols such as M for mass, L for length and T for time. Velocity is L T$^{-1}$ and energy is M L$^{2}$ T$^{-2}$. In any valid equation both sides, and every term added together, must share the same dimensions. This immediately rejects formulas such as distance equals speed plus time. Arguments of exponentials, logarithms and trigonometric functions must be dimensionless, because their series expansions add different powers of the argument. Dimensional checks cannot detect a wrong pure number such as a missing factor of two or $2\\pi$, and they cannot distinguish quantities that share dimensions, such as torque and energy, so they are necessary but never sufficient. Try the check on an unfamiliar formula before trusting it: assign dimensions to every symbol, simplify both sides, and only then ask whether the physics and the numerical factor are also right.",
+     "equations": [
+      "[v]=LT^{-1},\\quad [E]=ML^{2}T^{-2},\\quad [p]=MLT^{-1}"
+     ]
+    },
+    {
+     "heading": "Dimensional analysis and scaling laws",
+     "body": "When a quantity depends on a few others, requiring dimensional consistency often fixes the powers in a scaling law up to a dimensionless constant. A pendulum period can depend on length, mass and gravitational acceleration; only length and gravity can combine to give a time, so the period scales as the square root of length over gravity and cannot depend on mass. The same method gives the energy of a blast wave, the drag on a sphere in slow flow, or how a structure's strength grows with size. Scaling explains why doubling every length multiplies volume and mass by eight but surface area only by four, a constraint that shapes animals, buildings and cooling systems alike. The same reasoning predicts that a model animal or building cannot simply be scaled up unchanged, because supporting cross-section grows more slowly than the weight it must carry.",
+     "equations": [
+      "T=C\\sqrt{\\frac{L}{g}}",
+      "A\\propto L^{2},\\quad V\\propto L^{3},\\quad \\frac{A}{V}\\propto\\frac{1}{L}"
+     ]
+    },
+    {
+     "heading": "Estimation: Fermi reasoning",
+     "body": "An estimate breaks an unknown into factors you can bound, multiplies them, and keeps only about one significant figure. To estimate heartbeats in a lifetime, take roughly one per second, $3\\times10^{7}$ seconds per year and eighty years, giving about $2\\times10^{9}$ beats. Errors in individual factors partly cancel, and the goal is the right order of magnitude, meaning the correct power of ten. Estimates are a safety net: if a simulation of a kettle's heating time returns microseconds or days, the estimate, not the code, is probably right. State assumptions explicitly so a reader can see which factor dominates the uncertainty and improve that one first. When two estimates disagree, compare their factor lists rather than their final numbers; usually one assumption, such as a rate or a population, differs by far more than the rest.",
+     "equations": [
+      "N\\sim (1\\ \\mathrm{s^{-1}})(3\\times10^{7}\\ \\mathrm{s\\,yr^{-1}})(80\\ \\mathrm{yr})\\sim2\\times10^{9}"
+     ]
+    },
+    {
+     "heading": "Unit conversion without mistakes",
+     "body": "Convert by multiplying by fractions equal to one, arranged so unwanted units cancel. A speed of 90 km per hour becomes 90 times 1000 metres divided by 3600 seconds, or 25 metres per second. Powers need care: a square kilometre is $(1000\\ \\mathrm{m})^{2}=10^{6}$ square metres, not 1000. Angles in formulas for arc length and rotation must be in radians, the dimensionless ratio of arc to radius, even though degrees are convenient for reporting. Temperature differences have the same size in kelvin and degrees Celsius, but absolute temperatures differ by an offset, so ratios and radiation laws require kelvin. Keeping units symbolic until the final line makes each of these traps visible. A final sanity check is magnitude: everyday speeds are metres per second, room lengths are metres, and human masses are tens of kilograms, so answers far outside those ranges deserve scrutiny.",
+     "equations": [
+      "90\\ \\frac{\\mathrm{km}}{\\mathrm{h}}\\times\\frac{1000\\ \\mathrm{m}}{1\\ \\mathrm{km}}\\times\\frac{1\\ \\mathrm{h}}{3600\\ \\mathrm{s}}=25\\ \\mathrm{m\\,s^{-1}}"
+     ]
+    }
+   ],
+   "regime": "Dimensional analysis assumes the list of relevant variables is complete and that no hidden dimensionless ratio matters; a missing variable, such as viscosity in a drag problem, gives a confidently wrong scaling. Estimates are reliable only to an order of magnitude and fail when a threshold, resonance or exponential sensitivity controls the outcome.",
+   "workedExample": {
+    "prompt": "A pendulum of length 0.250 m swings with small amplitude where g = 9.81 m/s². Estimate its period, checking dimensions first.",
+    "solution": "Dimensions: L/g has units m/(m/s²) = s², so its square root is a time. For small oscillations the dimensionless constant is 2π. T = 2π√(0.250/9.81) s = 2π√(0.02548) s = 2π(0.1596 s) = 1.00 s.",
+    "answer": "T ≈ 1.00 s"
+   },
+   "commonErrors": [
+    "Adding quantities with different dimensions, or giving a bare number with no unit.",
+    "Converting squared or cubed units with the linear factor instead of its square or cube.",
+    "Treating a dimensionally correct formula as proven, ignoring missing dimensionless factors."
+   ],
+   "cards": [
+    {
+     "q": "What are the seven SI base units?",
+     "a": "Metre, kilogram, second, ampere, kelvin, mole and candela.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What is the dimension of force?",
+     "a": "M L T⁻², since force is mass times acceleration.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Why must the argument of exp(x) be dimensionless?",
+     "a": "Its series adds x, x²/2, …; added terms must share dimensions, possible only if x is dimensionless.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "How does surface area scale if all lengths double?",
+     "a": "By 2² = 4, while volume scales by 2³ = 8.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Convert 36 km/h to m/s.",
+     "a": "36 × 1000/3600 = 10 m/s.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Can a pendulum period depend on bob mass, by dimensions alone?",
+     "a": "No combination of mass with length and g gives a time without extra constants, so mass cannot enter.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What does 'order of magnitude' mean?",
+     "a": "The power of ten nearest the value; agreement within roughly a factor of ten.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Why use radians in s = rθ?",
+     "a": "θ is defined as arc divided by radius, a dimensionless ratio; degrees would need a conversion factor.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which quantity has dimension M L² T⁻²?",
+     "options": [
+      "Force",
+      "Momentum",
+      "Energy",
+      "Power"
+     ],
+     "answerIndex": 2,
+     "explanation": "Energy is ½mv², giving M(L/T)² = M L² T⁻².",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "3.60 km/h expressed in m/s is",
+     "options": [
+      "0.100 m/s",
+      "3.60 m/s",
+      "10.0 m/s",
+      "1.00 m/s"
+     ],
+     "answerIndex": 3,
+     "explanation": "3.60 × 1000/3600 = 1.00 m/s.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "A cube's side triples. Its volume grows by a factor of",
+     "options": [
+      "3.00",
+      "27.0",
+      "9.00",
+      "81.0"
+     ],
+     "answerIndex": 1,
+     "explanation": "Volume scales as L³, so 3³ = 27.0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Which expression could be a length, given speed v and time t?",
+     "options": [
+      "v t²",
+      "v/t",
+      "v t",
+      "t/v"
+     ],
+     "answerIndex": 2,
+     "explanation": "Speed times time has dimension (L/T)·T = L.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "An area of 2.50 km² equals",
+     "options": [
+      "2.50×10⁶ m²",
+      "2.50×10³ m²",
+      "2.50×10² m²",
+      "2.50×10⁹ m²"
+     ],
+     "answerIndex": 0,
+     "explanation": "1 km² = (10³ m)² = 10⁶ m², so the area is 2.50×10⁶ m².",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Which pair shares the same dimensions?",
+     "options": [
+      "Momentum and energy",
+      "Power and force",
+      "Force and energy",
+      "Torque and energy"
+     ],
+     "answerIndex": 3,
+     "explanation": "Both torque (r×F) and energy have dimension M L² T⁻², though they are different quantities.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Drag scaling",
+     "prompt": "A sphere of radius R moves at speed v through fluid of density ρ and viscosity η. Find combinations giving force in the slow (viscous) and fast (inertial) limits, and state which variables each uses.",
+     "solution": "Viscous: F ∝ ηRv (η has M L⁻¹ T⁻¹, so ηRv is M L T⁻²). Inertial: F ∝ ρR²v² (ρR²v² is M L⁻³·L²·L²T⁻² = M L T⁻²). Dimensionless constants depend on shape and flow regime.",
+     "rubric": "Correct dimensions shown for both; identifies η for slow flow and ρ for fast flow; notes unknown constants.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Estimate a city's water use",
+     "prompt": "Estimate the daily drinking-water volume for a city of one million people, stating assumptions.",
+     "solution": "About 2 L per person per day for drinking gives 2×10⁶ L = 2×10³ m³ per day. Including all domestic use, roughly 100 L per person per day, gives about 10⁵ m³ per day. Either is acceptable if assumptions are stated.",
+     "rubric": "Breaks into per-person factor and population; converts litres to m³ correctly; one significant figure.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Wave speed on a string",
+     "prompt": "A wave speed depends on tension F (force) and mass per unit length μ. Derive the scaling.",
+     "solution": "Assume v ∝ Fᵃμᵇ. Dimensions: L T⁻¹ = (M L T⁻²)ᵃ(M L⁻¹)ᵇ. Mass: a+b=0; time: −2a=−1 so a=½, b=−½. Hence v ∝ √(F/μ), and in fact the constant is 1.",
+     "rubric": "Sets up exponents, solves both equations, states result with dimensions checked.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Scaling of area and volume",
+    "description": "Log–log plot showing area ∝ L² and volume ∝ L³ against length, with slopes 2 and 3.",
+    "spec": "x: L (m, log), y: A (m²) and V (m³, log); lines A=L², V=L³"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "bipm-si",
+     "locator": "SI Brochure, 9th ed."
+    },
+    {
+     "id": "boas-math-methods",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "uncertainty-error-propagation-significant-figures-systematic-vs",
+   "title": "Uncertainty, error propagation, significant figures, systematic vs statistical error",
+   "entry": "No measurement is exact, so a result without an uncertainty is only half a result. This unit shows how to describe the spread of repeated readings, how uncertainties grow when quantities are combined in a calculation, and how to tell random scatter, which averaging reduces, from a systematic offset, which it does not. These ideas decide whether two results genuinely disagree and whether an experiment can answer the question it was built for.",
+   "study": [
+    {
+     "heading": "Statistical uncertainty and the standard deviation",
+     "body": "Repeated measurements scatter because of many small uncontrolled influences. Their mean estimates the value, and the standard deviation σ measures the typical scatter of a single reading. The uncertainty of the mean itself is smaller, σ divided by the square root of the number of readings, because independent fluctuations partly cancel. That square root is unforgiving: quadrupling the data only halves the statistical uncertainty. Report a result as value plus or minus uncertainty, with the uncertainty usually given to one or two significant figures and the value rounded to the same decimal place. An uncertainty is a statement about a distribution, not a guarantee that the true value lies inside the interval. Plotting readings in the order taken often reveals drift, warm-up effects or occasional outliers that a single mean and standard deviation would completely hide from view.",
+     "equations": [
+      "\\bar{x}=\\frac{1}{N}\\sum_{i=1}^{N}x_i,\\qquad \\sigma_{\\bar{x}}=\\frac{\\sigma}{\\sqrt{N}}"
+     ]
+    },
+    {
+     "heading": "Systematic versus statistical error",
+     "body": "Statistical errors fluctuate from reading to reading and shrink with more data. Systematic errors shift every reading the same way: a miscalibrated ruler, a thermometer offset, or friction ignored in a model. Averaging a million readings from a biased instrument gives a very precise wrong answer. Systematics are hunted by changing the method, swapping instruments, measuring a known standard, or looking for trends with an unrelated variable. A discrepancy between two experiments is judged against their combined uncertainties, systematics included; many historical 'discoveries' were underestimated systematics. Quote statistical and systematic uncertainties separately when they behave differently, so readers can see what more data would and would not fix. A practical test is to measure the same quantity by two physically different methods; agreement within uncertainties is far stronger evidence than repetition with one instrument.",
+     "equations": [
+      "\\sigma_{\\mathrm{total}}^{2}=\\sigma_{\\mathrm{stat}}^{2}+\\sigma_{\\mathrm{syst}}^{2}\\quad\\text{(if independent)}"
+     ]
+    },
+    {
+     "heading": "Propagation through calculations",
+     "body": "When a result depends on measured inputs, each input uncertainty contributes in proportion to how strongly the result responds to it, the partial derivative. For independent inputs the contributions add in quadrature: square them, sum, and take the square root, because independent errors rarely peak together. For a product or quotient this becomes a simple rule: relative uncertainties add in quadrature. For a power, multiply the relative uncertainty by the exponent, so squaring a length doubles its relative error. Correlated inputs, such as two lengths from the same miscalibrated ruler, need covariance terms; ignoring correlation can badly understate or overstate the final uncertainty. Before collecting data, run this propagation backwards to find which input uncertainty dominates, then spend effort improving that measurement rather than polishing ones that barely matter.",
+     "equations": [
+      "\\sigma_f^{2}=\\sum_i\\left(\\frac{\\partial f}{\\partial x_i}\\right)^{2}\\sigma_{x_i}^{2}",
+      "f=xy:\\quad \\left(\\frac{\\sigma_f}{f}\\right)^{2}=\\left(\\frac{\\sigma_x}{x}\\right)^{2}+\\left(\\frac{\\sigma_y}{y}\\right)^{2}"
+     ]
+    },
+    {
+     "heading": "Significant figures as shorthand",
+     "body": "Significant figures are a compact way of implying uncertainty when none is stated: 2.40 m suggests uncertainty near 0.01 m, while 2.4 m suggests near 0.1 m. In multiplication and division the result keeps the fewest significant figures among the inputs; in addition and subtraction it keeps the fewest decimal places. Exact counts and defined constants have unlimited figures and never limit a result. Rounding should happen once, at the end, keeping extra digits through intermediate steps to avoid rounding drift. Significant figures are only shorthand, though: whenever a conclusion depends on the uncertainty, state it explicitly rather than hiding it in digit counts. Calculators display many digits because arithmetic is exact, not because the measurement is; the reported digits must reflect the instrument and method, not the display.",
+     "equations": [
+      "2.40\\ \\mathrm{m}\\times1.5\\ \\mathrm{m}=3.6\\ \\mathrm{m^{2}}\\quad\\text{(two significant figures)}"
+     ]
+    },
+    {
+     "heading": "Comparing results and fitting",
+     "body": "Two values agree if their difference is comparable to the combined uncertainty; a difference of many standard deviations signals a real effect or an unrecognised systematic. When fitting a straight line to data, least squares weights each point by its uncertainty, so precise points pull the line more strongly. The chi-squared statistic compares residuals with stated uncertainties: a value near the number of degrees of freedom means the model and uncertainties are consistent, much larger means the model fails or uncertainties are understated, and much smaller suggests uncertainties were overstated. Error bars on a graph should show the uncertainty relevant to the comparison being made, and say what they represent. Always state whether error bars show standard deviation, standard error of the mean, or a confidence interval, because the same data support very different visual conclusions under each choice.",
+     "equations": [
+      "\\chi^{2}=\\sum_i\\left(\\frac{y_i-f(x_i)}{\\sigma_i}\\right)^{2}"
+     ]
+    }
+   ],
+   "regime": "Quadrature propagation assumes small, independent, roughly Gaussian uncertainties; for large relative errors or strongly nonlinear functions the output distribution skews and Monte Carlo sampling is safer. Systematic uncertainties are often estimates rather than measured spreads, so combining them in quadrature is a convention, not a theorem.",
+   "workedExample": {
+    "prompt": "A rectangle measures L = 2.40 ± 0.02 m and W = 1.50 ± 0.01 m, independently. Find its area and uncertainty.",
+    "solution": "A = LW = 3.60 m². Relative uncertainties: 0.02/2.40 = 0.833% and 0.01/1.50 = 0.667%. In quadrature: √(0.833² + 0.667²)% = 1.07%. So σ_A = 0.0107 × 3.60 m² = 0.038 m² ≈ 0.04 m².",
+    "answer": "A = 3.60 ± 0.04 m²"
+   },
+   "commonErrors": [
+    "Averaging many readings and claiming the systematic offset also shrank.",
+    "Adding independent uncertainties linearly instead of in quadrature, overstating the total.",
+    "Reporting many decimal places from a calculator when inputs justify only two or three figures."
+   ],
+   "cards": [
+    {
+     "q": "What does σ/√N represent?",
+     "a": "The standard uncertainty of the mean of N independent readings with single-reading spread σ.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Give an example of a systematic error.",
+     "a": "A balance that reads 0.5 g high for every object because it was not zeroed.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Relative uncertainty of x² if x has 3% relative uncertainty?",
+     "a": "About 6%: multiply by the exponent 2.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "How many significant figures in 0.00420 m?",
+     "a": "Three: 4, 2 and the trailing 0.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Why add independent errors in quadrature?",
+     "a": "Independent fluctuations partly cancel; variances add, so standard deviations combine as a square root of squares.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "What does χ² per degree of freedom near 1 indicate?",
+     "a": "Residuals match the stated uncertainties; model and error estimates are consistent.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "A result is 9.812 ± 0.004. How should it be rounded if uncertainty has one figure?",
+     "a": "9.812 ± 0.004 already matches: value rounded to the uncertainty's decimal place (thousandths).",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Does more data always improve accuracy?",
+     "a": "No: it reduces statistical uncertainty but leaves systematic bias untouched.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The mean of 100 readings has σ_mean = 0.20 units. The single-reading σ is about",
+     "options": [
+      "20.0 units",
+      "0.020 units",
+      "2.00 units",
+      "0.200 units"
+     ],
+     "answerIndex": 2,
+     "explanation": "σ = σ_mean√N = 0.20 × 10 = 2.00 units.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "x = 5.0 ± 0.1 and y = 2.0 ± 0.1, independent. σ for x + y is about",
+     "options": [
+      "0.10",
+      "0.20",
+      "0.02",
+      "0.14"
+     ],
+     "answerIndex": 3,
+     "explanation": "√(0.1² + 0.1²) = 0.14.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Which error is systematic?",
+     "options": [
+      "A miscalibrated scale",
+      "Counting fluctuations",
+      "Random jitter in readings",
+      "Thermal noise in a sensor"
+     ],
+     "answerIndex": 0,
+     "explanation": "A miscalibration shifts all readings the same way.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "A length has 2.0% relative uncertainty. Its cube has about",
+     "options": [
+      "6.0%",
+      "8.0%",
+      "4.0%",
+      "2.0%"
+     ],
+     "answerIndex": 0,
+     "explanation": "Multiply by the exponent: 3 × 2.0% = 6.0%.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "4.56 × 1.4, to correct significant figures, is",
+     "options": [
+      "6",
+      "6.4",
+      "6.384",
+      "6.38"
+     ],
+     "answerIndex": 1,
+     "explanation": "1.4 has two significant figures, so the product keeps two: 6.4.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Two results differ by 5 combined standard deviations. Best conclusion?",
+     "options": [
+      "More digits are needed in all circumstances whatsoever",
+      "A real difference or hidden systematic is likely",
+      "Uncertainties must be zero",
+      "They agree well within errors"
+     ],
+     "answerIndex": 1,
+     "explanation": "A 5σ discrepancy is very unlikely from the stated random errors alone.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Pendulum g uncertainty",
+     "prompt": "Period T = 2.00 ± 0.01 s and length L = 1.000 ± 0.002 m give g = 4π²L/T². Find g and its uncertainty.",
+     "solution": "g = 4π²(1.000)/(2.00)² = 9.87 m/s². Relative: L contributes 0.200%, T contributes 2 × 0.500% = 1.00%. Quadrature: √(0.200² + 1.00²)% = 1.02%, so σ_g ≈ 0.10 m/s². g = 9.87 ± 0.10 m/s².",
+     "rubric": "Uses exponent rule for T², quadrature, correct rounding of value to uncertainty.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Spot the systematic",
+     "prompt": "A student measures a rod with two rulers: ruler A gives 30.02, 30.04, 30.03 cm; ruler B gives 29.82, 29.84, 29.83 cm. Interpret.",
+     "solution": "Each ruler is internally precise (spread ~0.01 cm) but they differ by 0.20 cm, far beyond scatter: at least one has a systematic offset. Averaging all six would hide this; calibrate against a standard.",
+     "rubric": "Distinguishes precision from accuracy; identifies inter-instrument offset as systematic.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Monte Carlo propagation",
+     "prompt": "Sample x ~ Normal(10, 0.5) and y ~ Normal(4, 0.2) many times, compute f = x/y, and compare the spread with the quadrature formula.",
+     "solution": "Quadrature: relative σ = √((0.5/10)² + (0.2/4)²) = √(0.0025+0.0025) = 7.07%, so σ_f ≈ 0.177 on f = 2.50. A seeded simulation with 200000 samples gives mean ≈ 2.50 and standard deviation ≈ 0.18, matching.",
+     "rubric": "Simulation mean/spread within a few percent of analytic values; seed fixed for reproducibility.",
+     "code": "import random, statistics\nrandom.seed(7)\nvals=[random.gauss(10,0.5)/random.gauss(4,0.2) for _ in range(200000)]\nprint(round(statistics.mean(vals),3), round(statistics.pstdev(vals),3))",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "chs. 2-3"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram",
+    "description": "Uncertainty concepts are treated numerically in this unit.",
+    "spec": "none"
+   },
+   "codeExercise": {
+    "title": "Monte Carlo error propagation",
+    "prompt": "Sample L ~ Normal(2.40, 0.02) and W ~ Normal(1.50, 0.01) 200000 times with seed 3, print mean and standard deviation of the area, rounded to 3 decimals.",
+    "starter": "import random, statistics\nrandom.seed(3)\n# TODO: sample areas and print mean, pstdev",
+    "expected": "Mean ≈ 3.600 and standard deviation ≈ 0.038, matching quadrature propagation."
+   },
+   "sources": [
+    {
+     "id": "taylor-error-analysis",
+     "locator": "chs. 2-3"
+    },
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "vectors-coordinates-reference-frames-rotation-matrices",
+   "title": "Vectors, coordinates, reference frames, rotation matrices",
+   "entry": "Many physical quantities have direction as well as size: displacement, velocity, force and field. Vectors are the language for them, and coordinates are just a way of writing a vector down once axes are chosen. This unit builds vector arithmetic, shows how components change when axes rotate while the vector itself stays the same, and introduces rotation matrices, the tool behind everything from rigid-body motion to quantum spin.",
+   "study": [
+    {
+     "heading": "Vectors, components and magnitude",
+     "body": "A vector is specified by magnitude and direction, drawn as an arrow; moving the arrow without turning it gives the same vector. Choosing axes lets us write components, the projections onto each axis, so a displacement might be (3, 4, 0) metres. The magnitude follows from Pythagoras, here 5 metres, and a unit vector is the vector divided by its magnitude, keeping direction only. Adding vectors component by component corresponds to placing arrows tip to tail. Scalars, such as mass or temperature, have no direction and must never be added to vectors. Components depend on the axes chosen; the vector and its magnitude do not, a distinction that resolves many apparent paradoxes. Drawing the vectors to scale before calculating is worthwhile: the sketch predicts approximate magnitude and direction, so an algebraic result pointing elsewhere is immediately suspicious.",
+     "equations": [
+      "\\mathbf{A}=(A_x,A_y,A_z),\\qquad |\\mathbf{A}|=\\sqrt{A_x^{2}+A_y^{2}+A_z^{2}},\\qquad \\hat{\\mathbf{A}}=\\frac{\\mathbf{A}}{|\\mathbf{A}|}"
+     ]
+    },
+    {
+     "heading": "Dot and cross products",
+     "body": "The dot product multiplies magnitudes by the cosine of the angle between vectors, and in components it is the sum of pairwise products. It measures projection: work is force dotted with displacement, counting only the force along the motion. Perpendicular vectors have zero dot product, a quick test used constantly. The cross product gives a vector perpendicular to both inputs, with magnitude given by the sine of the angle and direction from the right-hand rule; torque and angular momentum are cross products. Order matters: swapping the inputs flips the sign. The cross product exists in this simple form only in three dimensions, where it encodes oriented area. The scalar triple product extends these ideas to volume, and its vanishing tests whether three vectors lie in one plane, a condition appearing in crystal lattices and rigid-body geometry.",
+     "equations": [
+      "\\mathbf{A}\\cdot\\mathbf{B}=|\\mathbf{A}||\\mathbf{B}|\\cos\\theta=A_xB_x+A_yB_y+A_zB_z",
+      "|\\mathbf{A}\\times\\mathbf{B}|=|\\mathbf{A}||\\mathbf{B}|\\sin\\theta"
+     ]
+    },
+    {
+     "heading": "Coordinates and reference frames",
+     "body": "A reference frame is an origin plus axes, possibly moving. The same event or vector gets different components in different frames, and physics must be written so its predictions do not depend on the bookkeeping. Position depends on the origin, but displacement between two points does not. In a frame moving at constant velocity, positions shift by velocity times time while accelerations stay the same, which is why Newton's laws work in any inertial frame. Choosing axes along a slope, along a symmetry direction, or along the motion itself often turns a hard problem into three easy one-dimensional ones; this choice is the main practical skill of vector mechanics. Changing origin shifts position vectors but not displacements or velocities, which is why laws written with displacements and derivatives are safer than those depending on absolute position.",
+     "equations": [
+      "\\mathbf{r}'=\\mathbf{r}-\\mathbf{V}t,\\qquad \\mathbf{v}'=\\mathbf{v}-\\mathbf{V},\\qquad \\mathbf{a}'=\\mathbf{a}"
+     ]
+    },
+    {
+     "heading": "Rotation matrices",
+     "body": "Rotating axes, or rotating a vector, mixes components linearly, so a matrix describes it. A rotation about the z-axis by angle θ sends x to x cos θ minus y sin θ and y to x sin θ plus y cos θ, leaving z unchanged. Rotation matrices are orthogonal: their transpose is their inverse, columns are mutually perpendicular unit vectors, and the determinant is plus one, distinguishing rotations from reflections. Successive rotations multiply matrices, and order matters: rotating about x then y generally differs from y then x, as turning a book in your hands shows. Small rotations, by contrast, almost commute and behave like vectors along their axes. Euler angles describe orientation with three rotations, but their order and convention must be stated, since different conventions give different matrices for the same physical orientation.",
+     "equations": [
+      "R_z(\\theta)=\\begin{pmatrix}\\cos\\theta&-\\sin\\theta&0\\\\\\sin\\theta&\\cos\\theta&0\\\\0&0&1\\end{pmatrix},\\qquad R^{T}R=I,\\ \\det R=1"
+     ]
+    },
+    {
+     "heading": "Active versus passive rotations",
+     "body": "Two viewpoints cause much confusion. An active rotation moves the vector while axes stay fixed; a passive rotation keeps the vector and rotates the axes, so components transform by the inverse matrix. Both use the same mathematics with opposite angle sign. Keeping track matters when combining sensor data, transforming fields between laboratory and body frames, or reading conventions in software libraries. A reliable check is a simple case: rotate the x-axis unit vector by ninety degrees about z; actively it should point along positive y. If your matrix gives negative y, you are using the passive convention or the transpose, and every subsequent component will be mirrored. Software libraries differ in row-vector versus column-vector convention, so test any imported rotation routine on a known basis vector before using it on real data.",
+     "equations": [
+      "\\mathbf{A}'_{\\text{active}}=R(\\theta)\\mathbf{A},\\qquad \\mathbf{A}'_{\\text{passive}}=R(-\\theta)\\mathbf{A}=R^{T}\\mathbf{A}"
+     ]
+    }
+   ],
+   "regime": "These tools assume flat Euclidean space and, for frame changes, speeds far below light speed; at relativistic speeds Lorentz transformations replace Galilean ones and mix time with space. Rotation matrices describe rigid orientation exactly, but interpolating angles naively fails near coordinate singularities such as gimbal lock.",
+   "workedExample": {
+    "prompt": "Rotate the vector (2.00, 0) actively by 30.0° about the z-axis and give the new components.",
+    "solution": "x' = 2.00 cos 30.0° − 0 = 1.73; y' = 2.00 sin 30.0° + 0 = 1.00. The magnitude stays √(1.73² + 1.00²) = 2.00, as a rotation must preserve length.",
+    "answer": "(1.73, 1.00), same magnitude 2.00"
+   },
+   "commonErrors": [
+    "Adding magnitudes of vectors pointing in different directions instead of components.",
+    "Using degrees where a formula or code library expects radians for the rotation angle.",
+    "Confusing active and passive rotations, which transposes the matrix and flips the angle sign."
+   ],
+   "cards": [
+    {
+     "q": "Magnitude of vector (6, 8)?",
+     "a": "10, by √(36+64).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "When is A·B = 0 for nonzero vectors?",
+     "a": "When A and B are perpendicular.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Direction of A×B?",
+     "a": "Perpendicular to both, given by the right-hand rule; reversing order flips it.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "What is det R for a proper rotation?",
+     "a": "+1; −1 would indicate a reflection.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Do rotations about different axes commute?",
+     "a": "Generally no; order matters except for small angles.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Unit vector along (0, 3, 4)?",
+     "a": "(0, 3/5, 4/5).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "In a frame moving at constant V, how does acceleration transform (non-relativistic)?",
+     "a": "It is unchanged: a' = a.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Passive rotation of axes by θ transforms components by which matrix?",
+     "a": "R(−θ) = Rᵀ, the inverse of the active rotation.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vector (3.00, 4.00) has magnitude",
+     "options": [
+      "7.00",
+      "5.00",
+      "1.00",
+      "12.0"
+     ],
+     "answerIndex": 1,
+     "explanation": "√(3²+4²) = 5.00.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "A = (1, 0, 0), B = (0, 1, 0). A×B equals",
+     "options": [
+      "(1, 1, 0)",
+      "(0, 0, 1)",
+      "(0, 0, −1)",
+      "(0, 0, 0)"
+     ],
+     "answerIndex": 1,
+     "explanation": "x̂ × ŷ = ẑ by the right-hand rule.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Which is a scalar?",
+     "options": [
+      "Velocity",
+      "Displacement",
+      "Temperature",
+      "Force"
+     ],
+     "answerIndex": 2,
+     "explanation": "Temperature has magnitude only, no direction.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Rotating (0, 2.00) actively by 90.0° about z gives",
+     "options": [
+      "(2.00, 0)",
+      "(0, −2.00)",
+      "(−2.00, 0)",
+      "(0, 2.00)"
+     ],
+     "answerIndex": 2,
+     "explanation": "x' = −2.00 sin90° = −2.00, y' = 2.00 cos90° = 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "A·B for A = (2, 3), B = (4, −1) is",
+     "options": [
+      "−3",
+      "8",
+      "11",
+      "5"
+     ],
+     "answerIndex": 3,
+     "explanation": "2·4 + 3·(−1) = 8 − 3 = 5.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Which property must a rotation matrix satisfy?",
+     "options": [
+      "RᵀR = I",
+      "det R = 0",
+      "R² = I always",
+      "R is symmetric"
+     ],
+     "answerIndex": 0,
+     "explanation": "Orthogonality RᵀR = I preserves lengths and angles.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Resultant force",
+     "prompt": "Forces (30, 40) N and (−10, 20) N act on a body. Find the resultant magnitude and direction.",
+     "solution": "Sum = (20, 60) N. Magnitude = √(400+3600) = √4000 ≈ 63.2 N. Direction θ = arctan(60/20) = 71.6° from the x-axis.",
+     "rubric": "Component addition, Pythagoras, arctan with correct quadrant.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Length preservation",
+     "prompt": "Show a z-rotation preserves |A|².",
+     "solution": "x'²+y'² = (x cosθ − y sinθ)² + (x sinθ + y cosθ)² = x²(cos²+sin²) + y²(sin²+cos²) + cross terms cancelling = x²+y². z is unchanged, so total length is preserved.",
+     "rubric": "Expands squares, uses sin²+cos²=1, shows cross-term cancellation.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Relative velocity",
+     "prompt": "A boat moves at 5.0 m/s east relative to water flowing 3.0 m/s north. Find velocity relative to ground.",
+     "solution": "Components (5.0, 3.0) m/s; magnitude √(25+9)=5.83 m/s at arctan(3/5)=31° north of east.",
+     "rubric": "Vector addition of boat-water and water-ground velocities; magnitude and angle.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Vector addition and rotation",
+    "description": "Arrows for two vectors, their resultant by tip-to-tail addition, and one vector rotated about z.",
+    "spec": "x-y plane (m); A=(3,4), B=(−1,2), A+B=(2,6); rotation angle marked"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 2"
+    },
+    {
+     "id": "boas-math-methods",
+     "locator": "ch. 3"
+    }
+   ]
+  },
+  {
+   "id": "calculus-of-motion-derivatives-integrals-taylor-expansions-in-ph",
+   "title": "Calculus of motion: derivatives, integrals, Taylor expansions in physics",
+   "entry": "Motion is change, and calculus is the mathematics of change. Derivatives turn position into velocity and acceleration; integrals run the process backwards, recovering displacement from velocity or work from force. Taylor expansions complete the toolkit by approximating complicated functions with simple polynomials near a point, which is how pendulums become harmonic oscillators and how most of physics is made solvable. This unit connects the three ideas through physical examples.",
+   "study": [
+    {
+     "heading": "Derivatives as rates of change",
+     "body": "Velocity is the rate of change of position, the limit of displacement over a shrinking time interval, and geometrically the slope of a position–time graph. Acceleration is the derivative of velocity, the curvature of that graph. The chain rule handles quantities depending on time through other variables: if a radius grows, area changes at a rate proportional to circumference times radial speed. Partial derivatives, needed later for fields, vary one variable while holding others fixed, and confusing total with partial derivatives is a standard source of sign and factor errors. Units check every derivative: differentiating metres by seconds must give metres per second. Signs carry meaning here: negative velocity means motion opposite the chosen axis, while negative acceleration may mean speeding up in the negative direction rather than slowing down.",
+     "equations": [
+      "v=\\frac{dx}{dt},\\qquad a=\\frac{dv}{dt}=\\frac{d^{2}x}{dt^{2}},\\qquad \\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}"
+     ]
+    },
+    {
+     "heading": "Integrals as accumulation",
+     "body": "Integration reverses differentiation and accumulates a rate: displacement is the area under a velocity–time graph, work is the area under force versus position, and impulse is the area under force versus time. The fundamental theorem links the two: the integral of a derivative over an interval equals the net change of the original quantity. Indefinite integrals carry a constant fixed by initial conditions, which is where the physics of a specific situation enters. Many physics integrals are done by recognising a derivative in disguise, substituting variables, or using symmetry to argue that contributions cancel before any calculation begins. Graphical integration also estimates quantities with no formula, such as distance from a recorded speed trace, by counting squares under the curve between chosen times.",
+     "equations": [
+      "\\Delta x=\\int_{t_1}^{t_2}v\\,dt,\\qquad W=\\int \\mathbf{F}\\cdot d\\mathbf{r},\\qquad \\int_{a}^{b}f'(x)\\,dx=f(b)-f(a)"
+     ]
+    },
+    {
+     "heading": "Taylor series: local polynomial approximation",
+     "body": "Near a point, a smooth function is approximated by its value plus slope times displacement plus half the curvature times displacement squared, and so on. Keeping one term gives a constant, two terms a line, three a parabola. The approximation is good when the displacement is small compared with the scale over which the function changes. Physics lives on this: sin θ ≈ θ for small angles makes the pendulum harmonic; expanding a potential near its minimum gives a quadratic, hence oscillation; expanding 1/(1+x) simplifies relativistic and gravitational corrections. Always estimate the first neglected term to know the error you accepted. The radius of convergence matters as well: expansions about a point can fail beyond a singularity even when the function itself remains perfectly well defined there.",
+     "equations": [
+      "f(x_0+h)=f(x_0)+f'(x_0)h+\\frac{f''(x_0)}{2}h^{2}+\\cdots",
+      "\\sin\\theta\\approx\\theta-\\frac{\\theta^{3}}{6},\\qquad \\frac{1}{1+x}\\approx1-x+x^{2}\\ (|x|<1)"
+     ]
+    },
+    {
+     "heading": "Extrema, stability and small oscillations",
+     "body": "Where a derivative vanishes, a function has a stationary point; the second derivative distinguishes minimum, maximum and inflection. For potential energy U(x), equilibria sit at U' = 0, stable if U'' > 0 because displacement then produces a restoring force −U'. Expanding U to quadratic order near a stable minimum gives simple harmonic motion with angular frequency √(U''/m), a result used for molecules, circuits and fields alike. This is why so many systems oscillate sinusoidally when disturbed slightly, whatever their detailed construction: near any smooth minimum, every potential looks like a parabola. If the second derivative vanishes at equilibrium, higher terms decide stability, and oscillation frequency then depends on amplitude, unlike the simple harmonic case. This quadratic picture is the local reason harmonic motion is so universal in nature.",
+     "equations": [
+      "F=-\\frac{dU}{dx},\\qquad \\omega=\\sqrt{\\frac{U''(x_0)}{m}}\\ \\text{at a stable minimum}"
+     ]
+    },
+    {
+     "heading": "Numerical differentiation and integration",
+     "body": "Measured or simulated data rarely come as formulas, so derivatives and integrals are estimated numerically. A centred difference, using points either side, is more accurate than a one-sided difference because leading errors cancel. Integrals by the trapezoidal or Simpson rules improve as the step shrinks, but noise in data is amplified by differentiation and smoothed by integration, an asymmetry every experimentalist learns. Choosing a step balances truncation error, from the approximation, against roundoff or noise; smaller is not always better. Checking a numerical result against a known analytic case, and halving the step to see convergence, are the basic quality controls. Comparing results at two step sizes gives an empirical error estimate, and extrapolation from those results can improve accuracy without simply shrinking the step further.",
+     "equations": [
+      "f'(x)\\approx\\frac{f(x+h)-f(x-h)}{2h},\\qquad \\int_a^b f\\,dx\\approx\\sum_i f(x_i)\\,\\Delta x"
+     ]
+    }
+   ],
+   "regime": "Taylor approximations hold only near the expansion point and within the radius of convergence; sin θ ≈ θ already errs by about 0.5% at 10 degrees and fails completely for large swings. Numerical derivatives degrade with noisy data, and non-smooth motion such as impacts needs impulse methods rather than ordinary derivatives.",
+   "workedExample": {
+    "prompt": "Position is x(t) = 2t³ − 3t² + 4t (metres, t in seconds). Find velocity and acceleration at t = 2.00 s.",
+    "solution": "v = dx/dt = 6t² − 6t + 4; at t = 2.00 s, v = 24 − 12 + 4 = 16.0 m/s. a = dv/dt = 12t − 6; at t = 2.00 s, a = 18.0 m/s².",
+    "answer": "v = 16.0 m/s, a = 18.0 m/s²"
+   },
+   "commonErrors": [
+    "Using average velocity over an interval when instantaneous velocity is asked.",
+    "Dropping the integration constant instead of fixing it from initial conditions.",
+    "Applying sin θ ≈ θ with θ in degrees, or far from zero, without checking the error."
+   ],
+   "cards": [
+    {
+     "q": "Velocity is the derivative of what, with respect to what?",
+     "a": "Position with respect to time.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Area under an acceleration–time graph gives what?",
+     "a": "The change in velocity over that interval.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "First two terms of cos θ for small θ?",
+     "a": "1 − θ²/2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Condition for a stable equilibrium of U(x)?",
+     "a": "U'(x₀)=0 and U''(x₀)>0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Why is a centred difference more accurate?",
+     "a": "Leading error terms from the two sides cancel, leaving error of order h².",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Integral of force over time is called what?",
+     "a": "Impulse, equal to the change in momentum.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Expand √(1+x) to first order for small x.",
+     "a": "Approximately 1 + x/2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "What fixes the constant in an indefinite integral in a motion problem?",
+     "a": "An initial condition such as position at t = 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If x = 5t² (SI), velocity at t = 3.00 s is",
+     "options": [
+      "30.0 m/s",
+      "10.0 m/s",
+      "15.0 m/s",
+      "45.0 m/s"
+     ],
+     "answerIndex": 0,
+     "explanation": "v = 10t, so at 3.00 s v = 30.0 m/s.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "sin θ ≈ θ is accurate to about 1% up to roughly",
+     "options": [
+      "0.01 rad",
+      "1.0 rad",
+      "0.25 rad",
+      "3.0 rad"
+     ],
+     "answerIndex": 2,
+     "explanation": "Error ≈ θ³/6 relative to θ is θ²/6; setting this to 0.01 gives θ ≈ 0.25 rad.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "∫₀² 3t² dt equals",
+     "options": [
+      "4.00",
+      "6.00",
+      "12.0",
+      "8.00"
+     ],
+     "answerIndex": 3,
+     "explanation": "Integral is t³ evaluated 0 to 2, giving 8.00.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "A potential minimum has U'' > 0. A small displacement produces force that",
+     "options": [
+      "pushes further away in all circumstances whatsoever",
+      "restores toward equilibrium",
+      "Is always exactly zero",
+      "depends only on mass"
+     ],
+     "answerIndex": 1,
+     "explanation": "F = −U'; near a minimum U' has the sign of displacement, so F opposes it.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "d/dt of sin(ωt) is",
+     "options": [
+      "ω cos(ωt)",
+      "ω sin(ωt)",
+      "−ω cos(ωt)",
+      "cos(ωt)"
+     ],
+     "answerIndex": 0,
+     "explanation": "Chain rule brings down ω: ω cos(ωt).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Which operation smooths noisy data?",
+     "options": [
+      "Subtracting neighbours",
+      "Differentiation",
+      "Taking ratios",
+      "Integration"
+     ],
+     "answerIndex": 3,
+     "explanation": "Integration averages fluctuations; differentiation amplifies them.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Stopping distance from a graph",
+     "prompt": "A car's velocity falls linearly from 20 m/s to 0 in 5.0 s. Find distance travelled and acceleration.",
+     "solution": "Distance is area under v–t graph: ½ × 20 × 5.0 = 50 m. Acceleration is slope: (0−20)/5.0 = −4.0 m/s².",
+     "rubric": "Uses area for displacement and slope for acceleration with units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Small-angle pendulum",
+     "prompt": "Using sin θ ≈ θ, show a pendulum of length L obeys θ'' + (g/L)θ = 0 and give the period.",
+     "solution": "Tangential equation: θ'' = −(g/L) sin θ ≈ −(g/L)θ. This is harmonic motion with ω = √(g/L), period T = 2π√(L/g).",
+     "rubric": "States approximation, identifies ω, derives period.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Taylor error estimate",
+     "prompt": "Approximate √(1.04) using 1 + x/2 with x = 0.04, and estimate the error from the next term.",
+     "solution": "1 + 0.02 = 1.020. Next term −x²/8 = −0.0002, so true value ≈ 1.0198; error about 2×10⁻⁴, or 0.02%.",
+     "rubric": "Correct expansion, next-term error estimate, comparison with size of result.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up1",
+       "locator": "ch. 3"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Position, velocity, acceleration",
+    "description": "Three stacked graphs of x(t), v(t), a(t) for a cubic position function, showing slope and curvature relations.",
+    "spec": "x: t (s); y: x (m), v (m/s), a (m/s²); x=2t³−3t²+4t and derivatives"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 3"
+    },
+    {
+     "id": "boas-math-methods",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "scalar-vector-fields-gradient-divergence-curl-laplacian",
+   "title": "Scalar/vector fields: gradient, divergence, curl, Laplacian",
+   "entry": "A field assigns a value to every point in space: temperature is a scalar field, wind velocity and electric field are vector fields. Four operations extract their local behaviour. The gradient finds the steepest uphill direction of a scalar, divergence measures net outflow from a point, curl measures local rotation, and the Laplacian measures how a value compares with its neighbourhood average. Together they write the laws of fluids, heat and electromagnetism in compact form.",
+   "study": [
+    {
+     "heading": "Gradient: steepest ascent",
+     "body": "The gradient of a scalar field φ is the vector of its partial derivatives. It points in the direction of fastest increase, its magnitude is that rate of increase per metre, and it is perpendicular to surfaces of constant φ. Moving a small displacement d𝐫 changes φ by the dot product of gradient with displacement, so moving along a contour changes nothing. Physics usually wants the downhill direction: force is minus the gradient of potential energy, and heat flows down the temperature gradient. On a weather map, closely spaced isobars mean a large pressure gradient and strong winds, exactly the contour-spacing intuition the gradient formalises. Level surfaces of a potential are equipotentials, and field lines cross them at right angles, a picture that makes capacitor and gravitational field geometry easy to sketch.",
+     "equations": [
+      "\\nabla\\phi=\\left(\\frac{\\partial\\phi}{\\partial x},\\frac{\\partial\\phi}{\\partial y},\\frac{\\partial\\phi}{\\partial z}\\right),\\qquad d\\phi=\\nabla\\phi\\cdot d\\mathbf{r}"
+     ]
+    },
+    {
+     "heading": "Divergence: sources and sinks",
+     "body": "Divergence of a vector field 𝐅 is the sum of partial derivatives of each component along its own axis. It measures net outflow per unit volume from an infinitesimal box: positive where field lines spread from a source, negative at a sink, zero where flow is incompressible or field lines merely pass through. For electric field, divergence is proportional to charge density, the local form of Gauss's law. For fluid velocity, zero divergence expresses incompressibility, volume preserved as fluid moves. Divergence is a scalar, a single number at each point, even though it is computed from a vector field. In fluid mechanics the same quantity for mass flux gives the continuity equation, linking density change in a region to net flow through its boundary.",
+     "equations": [
+      "\\nabla\\cdot\\mathbf{F}=\\frac{\\partial F_x}{\\partial x}+\\frac{\\partial F_y}{\\partial y}+\\frac{\\partial F_z}{\\partial z},\\qquad \\nabla\\cdot\\mathbf{E}=\\frac{\\rho}{\\varepsilon_0}"
+     ]
+    },
+    {
+     "heading": "Curl: local rotation",
+     "body": "Curl measures circulation per unit area around a tiny loop, as a vector whose direction is the rotation axis by the right-hand rule. A paddle wheel placed in a flowing field spins if curl is nonzero there, even if streamlines look straight, as in shear flow where speed varies across the stream. Conversely a whirlpool-like field can have zero curl away from its centre. In electromagnetism, curl of electric field relates to changing magnetic field, and curl of magnetic field to currents and changing electric field. A field with zero curl everywhere in a simply connected region is a gradient of some potential, which is why conservative forces have potential energies. The dot product of velocity with its curl, v . (curl v), is the helicity density, a local measure of vortex-line linkage; helicity itself is its volume integral, H = integral of v . (curl v) dV, and it is that integral, not the density pointwise, which is conserved in ideal barotropic flow under conservative forces with suitable boundary conditions, connecting local rotation to global topology.",
+     "equations": [
+      "\\nabla\\times\\mathbf{F}=\\begin{vmatrix}\\hat{\\mathbf{x}}&\\hat{\\mathbf{y}}&\\hat{\\mathbf{z}}\\\\\\partial_x&\\partial_y&\\partial_z\\\\F_x&F_y&F_z\\end{vmatrix}"
+     ]
+    },
+    {
+     "heading": "Laplacian: curvature and diffusion",
+     "body": "The Laplacian is divergence of the gradient, the sum of second partial derivatives. It compares a point's value with the average over a small surrounding sphere: positive where the field is bowl-shaped and below its neighbourhood average, negative at a peak. Heat equation says temperature changes at a rate proportional to its Laplacian, so peaks flatten and troughs fill. Laplace's equation, Laplacian zero, governs electrostatic potential in charge-free regions and steady temperature distributions; its solutions have no interior maxima, a fact with deep consequences for fields and equilibrium. With a source term it becomes Poisson's equation. Because Laplacian solutions average their surroundings, numerical relaxation methods work by repeatedly replacing each grid value with the average of its neighbours until convergence.",
+     "equations": [
+      "\\nabla^{2}\\phi=\\frac{\\partial^{2}\\phi}{\\partial x^{2}}+\\frac{\\partial^{2}\\phi}{\\partial y^{2}}+\\frac{\\partial^{2}\\phi}{\\partial z^{2}},\\qquad \\frac{\\partial T}{\\partial t}=\\alpha\\nabla^{2}T"
+     ]
+    },
+    {
+     "heading": "Identities that structure physics",
+     "body": "Two identities hold for any smooth fields: curl of a gradient is zero, and divergence of a curl is zero. They explain why potentials work: writing magnetic field as curl of a vector potential automatically satisfies zero divergence, and writing a curl-free electric field as minus gradient of a scalar potential is always possible locally. The vector Laplacian identity splits a field's variation into gradient-of-divergence and curl-of-curl parts, the step that turns Maxwell's equations into wave equations. These are not algebraic curiosities; they encode which field configurations nature allows and which are mathematically impossible. Decomposing a field into gradient and curl parts is the Helmholtz decomposition, widely used to separate compressible and rotational motion in fluids and plasmas. These identities are checked component by component using equality of mixed partial derivatives.",
+     "equations": [
+      "\\nabla\\times(\\nabla\\phi)=0,\\qquad \\nabla\\cdot(\\nabla\\times\\mathbf{F})=0",
+      "\\nabla\\times(\\nabla\\times\\mathbf{F})=\\nabla(\\nabla\\cdot\\mathbf{F})-\\nabla^{2}\\mathbf{F}"
+     ]
+    }
+   ],
+   "regime": "These local operations assume smooth, differentiable fields; at point charges, current sheets or shocks the derivatives become distributions and integral forms of the laws are safer. Gradient, divergence and curl formulas given here are Cartesian; curvilinear coordinates add scale factors.",
+   "workedExample": {
+    "prompt": "For φ = x²y + z², find ∇φ at (1, 2, 3), and for 𝐅 = (xy, y², z) find ∇·𝐅 and ∇×𝐅.",
+    "solution": "∇φ = (2xy, x², 2z) = (4, 1, 6) at the point. ∇·𝐅 = y + 2y + 1 = 3y + 1. ∇×𝐅 = (0−0, 0−0, 0−x) = (0, 0, −x).",
+    "answer": "∇φ = (4, 1, 6); ∇·𝐅 = 3y+1; ∇×𝐅 = (0,0,−x)"
+   },
+   "commonErrors": [
+    "Thinking gradient points downhill; force is minus the gradient of potential energy.",
+    "Calling a field rotational because streamlines curve, without checking curl.",
+    "Using Cartesian formulas unchanged in spherical or cylindrical coordinates."
+   ],
+   "cards": [
+    {
+     "q": "Gradient direction relative to contour surfaces?",
+     "a": "Perpendicular, pointing toward increasing φ.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Divergence of an incompressible velocity field?",
+     "a": "Zero everywhere.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Curl of a gradient field?",
+     "a": "Identically zero for smooth φ.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Laplacian sign at a temperature peak?",
+     "a": "Negative, so the peak cools by diffusion.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "What does ∇·𝐄 = ρ/ε₀ say physically?",
+     "a": "Charge density is the source of electric field divergence.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Force from potential energy U?",
+     "a": "𝐅 = −∇U.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Paddle wheel test measures which operation?",
+     "a": "Curl: it spins where curl is nonzero.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Laplace's equation is which statement?",
+     "a": "∇²φ = 0, no sources in the region.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "∇φ for φ = 3x + 4y is",
+     "options": [
+      "(3x, 4y)",
+      "(4, 3)",
+      "7",
+      "(3, 4)"
+     ],
+     "answerIndex": 3,
+     "explanation": "Partial derivatives are 3 and 4, constant everywhere.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Divergence of 𝐅 = (x, y, z) is",
+     "options": [
+      "3",
+      "x+y+z",
+      "1",
+      "0"
+     ],
+     "answerIndex": 0,
+     "explanation": "Each partial derivative is 1, summing to 3.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Curl of 𝐅 = (−y, x, 0) is",
+     "options": [
+      "(0,0,0)",
+      "(0,0,2)",
+      "(2,0,0)",
+      "(0,0,1)"
+     ],
+     "answerIndex": 1,
+     "explanation": "∂x(F_y) − ∂y(F_x) = 1 − (−1) = 2 in the z-component.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Which field is a gradient field?",
+     "options": [
+      "(−y, x, 0)",
+      "(y, 0, 0)",
+      "(0, x, 0)",
+      "(x, y, 0)"
+     ],
+     "answerIndex": 3,
+     "explanation": "(x, y, 0) = ∇(½(x²+y²)) and has zero curl.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Laplacian of φ = x² + y² + z² is",
+     "options": [
+      "2(x+y+z)",
+      "0",
+      "6",
+      "2"
+     ],
+     "answerIndex": 2,
+     "explanation": "Each second derivative is 2; three axes give 6.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Heat flows in which direction relative to ∇T?",
+     "options": [
+      "Opposite to ∇T",
+      "Perpendicular to ∇T",
+      "Along +∇T",
+      "Along contours of T"
+     ],
+     "answerIndex": 0,
+     "explanation": "Heat flows from hot to cold, down the temperature gradient.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Steepest ascent",
+     "prompt": "A hill height is h = 100 − x² − 4y² metres. At (1, 1), find the steepest-ascent direction and slope.",
+     "solution": "∇h = (−2x, −8y) = (−2, −8) at (1,1). Steepest ascent is along (−2, −8), slope magnitude √68 ≈ 8.25 m per metre horizontal.",
+     "rubric": "Partial derivatives, direction as vector, magnitude as slope.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Curl of gradient vanishes",
+     "prompt": "Show (∇×∇φ)_z = 0 assuming mixed partials are equal.",
+     "solution": "(∇×∇φ)_z = ∂x(∂yφ) − ∂y(∂xφ) = φ_yx − φ_xy = 0 by equality of mixed partial derivatives for smooth φ.",
+     "rubric": "Correct component formula and use of Clairaut's theorem.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Source or sink",
+     "prompt": "Velocity field 𝐯 = (−x, −y, 2z). Is the flow incompressible? Where does fluid go?",
+     "solution": "∇·𝐯 = −1 −1 + 2 = 0, so incompressible. Fluid flows inward in x and y and stretches out along z, preserving volume.",
+     "rubric": "Divergence computed; physical interpretation of components.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "field",
+    "title": "Gradient and curl fields",
+    "description": "Arrows for a radial gradient field and a rotational field, with contour lines of the scalar potential.",
+    "spec": "x-y plane; φ=½(x²+y²) contours; arrows ∇φ=(x,y) and (−y,x)"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "boas-math-methods",
+     "locator": "ch. 6"
+    },
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 2"
+    }
+   ]
+  },
+  {
+   "id": "line-surface-volume-integrals-flux-circulation-divergence-stokes",
+   "title": "Line, surface & volume integrals; flux, circulation, divergence/Stokes theorems in use",
+   "entry": "Fields become measurable through integrals: work along a path, flux through a surface, charge inside a volume. This unit defines those integrals and the two great theorems connecting them. The divergence theorem turns surface flux into a volume integral of sources; Stokes' theorem turns circulation around a loop into flux of curl through any surface spanning it. These are the working tools behind Gauss's law, Faraday's law and fluid conservation.",
+   "study": [
+    {
+     "heading": "Line integrals and circulation",
+     "body": "A line integral adds the component of a vector field along a path, step by step: work is force dotted with each small displacement. If the field is a gradient, the result depends only on endpoints, and around any closed loop it vanishes. In general the closed-loop integral, called circulation, measures how much the field drives motion around the loop, as with a vortex or an induced electric field. Parameterising the path, expressing position as a function of one variable, turns the line integral into an ordinary integral. Direction matters: reversing the path flips the sign. Path independence can be tested by checking whether the field is a gradient, equivalently whether its curl vanishes in a simply connected region. Units of the integral follow from field units multiplied by path length.",
+     "equations": [
+      "W=\\int_C \\mathbf{F}\\cdot d\\mathbf{r},\\qquad \\Gamma=\\oint_C \\mathbf{v}\\cdot d\\mathbf{r}"
+     ]
+    },
+    {
+     "heading": "Surface integrals and flux",
+     "body": "Flux measures how much of a field passes through a surface: at each patch, take the component perpendicular to the surface times its area, then sum. Only the normal component counts; field sliding along the surface contributes nothing. For a closed surface the outward normal is conventional, so positive flux means net outflow. Flux of velocity through a surface is volume flow rate; flux of electric field through a closed surface is enclosed charge over ε₀. Choosing surfaces aligned with symmetry, such as spheres around point charges or cylinders around wires, makes flux integrals trivial where direct integration would be painful. Flux through an open surface depends on the chosen surface when divergence is nonzero between alternatives, unlike the closed-surface case governed by total sources inside.",
+     "equations": [
+      "\\Phi=\\int_S \\mathbf{F}\\cdot\\hat{\\mathbf{n}}\\,dA,\\qquad \\oint \\mathbf{E}\\cdot d\\mathbf{A}=\\frac{Q_{\\mathrm{enc}}}{\\varepsilon_0}"
+     ]
+    },
+    {
+     "heading": "Volume integrals",
+     "body": "A volume integral sums a density over a region: mass from density, charge from charge density, energy from energy density. In coordinates it becomes a triple integral, with volume element dx dy dz in Cartesian form and extra scale factors, such as r² sin θ, in spherical coordinates. Forgetting those factors is the most common error in such calculations. Volume integrals also appear as the right-hand side of the divergence theorem, where the integrand is a source density. Symmetry again simplifies: for spherically symmetric densities only the radial integral is nontrivial, the angular parts giving 4π. Monte Carlo integration estimates volume integrals by random sampling, becoming competitive in high dimensions where grid methods need impossibly many points. Checking total volume or mass against a known case validates the element choice.",
+     "equations": [
+      "M=\\int_V \\rho\\,dV,\\qquad dV=r^{2}\\sin\\theta\\,dr\\,d\\theta\\,d\\phi\\ \\text{(spherical)}"
+     ]
+    },
+    {
+     "heading": "Divergence theorem",
+     "body": "The divergence theorem states that flux out of a closed surface equals the volume integral of divergence inside. Intuitively, internal flows between neighbouring volume elements cancel, leaving only what crosses the boundary, and each element contributes its net source strength. This converts Gauss's law between integral and differential forms and expresses conservation laws: if a quantity's density changes only by flowing, its rate of change in a volume equals minus the flux through the surface. It also lets us compute hard surface integrals from easy volume ones, or the reverse, whichever side is simpler. The theorem also proves that a divergence-free field has equal flux through any two surfaces sharing the same boundary, a fact used constantly in fluid and field theory.",
+     "equations": [
+      "\\oint_S \\mathbf{F}\\cdot d\\mathbf{A}=\\int_V (\\nabla\\cdot\\mathbf{F})\\,dV"
+     ]
+    },
+    {
+     "heading": "Stokes' theorem",
+     "body": "Stokes' theorem states that circulation around a closed loop equals flux of curl through any surface bounded by that loop. Internal edges of small surface patches cancel, leaving the boundary. The freedom to choose the spanning surface is powerful: pick the flattest or most symmetric one. It converts Faraday's law between forms: circulation of electric field around a loop equals minus the rate of change of magnetic flux through it. Orientation conventions link loop direction and surface normal by the right-hand rule; getting that sign right is essential, since it encodes Lenz's law and the direction of induced effects. Choosing a spanning surface that avoids singularities, or excising them explicitly, is essential; otherwise Stokes' theorem appears to fail when its hypotheses were violated.",
+     "equations": [
+      "\\oint_C \\mathbf{F}\\cdot d\\mathbf{r}=\\int_S (\\nabla\\times\\mathbf{F})\\cdot d\\mathbf{A}"
+     ]
+    }
+   ],
+   "regime": "Both theorems require smooth fields on and inside the region; singularities such as point charges inside must be excised or handled with delta functions, and surfaces must be orientable with consistent normals. Stokes' theorem needs the loop to bound a surface lying in the region where the field is smooth.",
+   "workedExample": {
+    "prompt": "Compute the flux of 𝐅 = (x, y, z) outward through a sphere of radius 2.00 m, using the divergence theorem.",
+    "solution": "∇·𝐅 = 3 everywhere. Flux = 3 × volume = 3 × (4/3)π(2.00)³ = 3 × 33.5 = 100.5 in flux units. Direct check: on the sphere 𝐅·n̂ = R = 2.00, times area 4πR² = 50.3, giving 100.5. Consistent.",
+    "answer": "Flux ≈ 101 (units of F·m²)"
+   },
+   "commonErrors": [
+    "Counting the tangential field component in flux; only the normal component passes through.",
+    "Forgetting scale factors such as r² sin θ in curvilinear volume elements.",
+    "Sign errors from inconsistent loop direction and surface normal in Stokes' theorem."
+   ],
+   "cards": [
+    {
+     "q": "Work as a line integral?",
+     "a": "W = ∫ 𝐅·d𝐫 along the path.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Flux uses which component of the field?",
+     "a": "The component normal to the surface.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Divergence theorem in words?",
+     "a": "Outward flux through a closed surface equals total divergence inside.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Stokes' theorem in words?",
+     "a": "Circulation around a loop equals flux of curl through a spanning surface.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Circulation of a gradient field around a closed loop?",
+     "a": "Zero.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Spherical volume element?",
+     "a": "r² sin θ dr dθ dφ.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Gauss's law integral form?",
+     "a": "∮𝐄·d𝐀 = Q_enc/ε₀.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Why can the spanning surface in Stokes' theorem be chosen freely?",
+     "a": "Any two share the same boundary; their difference is a closed surface whose curl flux vanishes since ∇·(∇×𝐅)=0.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Flux of uniform field (3, 0, 0) through a flat area 2.0 m² facing +x is",
+     "options": [
+      "3.0",
+      "1.5",
+      "6.0",
+      "0.0"
+     ],
+     "answerIndex": 2,
+     "explanation": "Flux = F·n̂ × A = 3 × 2.0 = 6.0.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "If ∇·𝐅 = 0 everywhere inside a closed surface, total outward flux is",
+     "options": [
+      "positive",
+      "negative",
+      "zero",
+      "infinite"
+     ],
+     "answerIndex": 2,
+     "explanation": "By the divergence theorem it equals the volume integral of zero.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Circulation around a loop bounding area A in a field with uniform curl (0,0,5) (SI) with A = 2.0 m² is",
+     "options": [
+      "0",
+      "10",
+      "5.0",
+      "2.5"
+     ],
+     "answerIndex": 1,
+     "explanation": "Stokes: circulation = curl flux = 5 × 2.0 = 10.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Line integral of a gradient field between two points depends on",
+     "options": [
+      "path length",
+      "Path shape and length",
+      "loop area",
+      "endpoints only"
+     ],
+     "answerIndex": 3,
+     "explanation": "Gradient fields are conservative; only endpoints matter.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Reversing a path's direction does what to a line integral?",
+     "options": [
+      "Flips its sign",
+      "Doubles it in magnitude",
+      "Nothing",
+      "Makes it zero"
+     ],
+     "answerIndex": 0,
+     "explanation": "Each d𝐫 reverses, so the integral changes sign.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Volume of a sphere from ∫dV in spherical coordinates needs which factor?",
+     "options": [
+      "r dr only, no angles",
+      "r² sin θ",
+      "1/r²",
+      "sin²θ"
+     ],
+     "answerIndex": 1,
+     "explanation": "The Jacobian is r² sin θ.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Flux through a cube",
+     "prompt": "𝐅 = (2x, 0, 0). Find flux out of the unit cube 0≤x,y,z≤1.",
+     "solution": "∇·𝐅 = 2, volume 1, so flux = 2. Directly: only x=1 face contributes, F·n̂=2 over area 1, giving 2; x=0 face gives 0.",
+     "rubric": "Either theorem or face-by-face, agreeing result.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Circulation by Stokes",
+     "prompt": "𝐅 = (−y, x, 0). Find circulation around a circle radius R in the xy-plane.",
+     "solution": "∇×𝐅 = (0,0,2). Flux through disc = 2πR², so circulation = 2πR², counterclockwise positive.",
+     "rubric": "Curl computed, area πR², orientation stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Conservation form",
+     "prompt": "A density ρ obeys ∂ρ/∂t + ∇·𝐉 = 0. Show total amount in a fixed volume changes only by flux through its surface.",
+     "solution": "d/dt ∫ρ dV = ∫∂ρ/∂t dV = −∫∇·𝐉 dV = −∮𝐉·d𝐀 by divergence theorem. So decrease equals outward flux.",
+     "rubric": "Moves derivative inside, uses continuity equation and theorem, sign interpreted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Flux and circulation geometry",
+    "description": "Closed surface with outward normals and a loop with spanning surface, illustrating both theorems.",
+    "spec": "Sphere with normal arrows; loop C, surface S, normal by right-hand rule"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "boas-math-methods",
+     "locator": "ch. 6"
+    },
+    {
+     "id": "griffiths-electrodynamics",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "ordinary-differential-equations-for-physics-first-second-order-r",
+   "title": "Ordinary differential equations for physics: first/second order, resonance form",
+   "entry": "Physical laws usually state how things change, not where they end up: acceleration from force, cooling rate from temperature difference, current growth from voltage. Differential equations are those statements, and solving them predicts behaviour. This unit covers the first and second order linear equations that recur throughout physics, ending with resonance, where a periodic drive pumps a system into large oscillation.",
+   "study": [
+    {
+     "heading": "First-order equations: growth and decay",
+     "body": "The simplest equation says a quantity changes at a rate proportional to itself, giving exponential growth or decay with a time constant τ. Radioactive decay, capacitor discharge, cooling toward ambient temperature and drag-limited motion all share this form, differing only in what sets τ and the equilibrium value. Adding a constant driving term shifts the equilibrium; the solution is equilibrium plus a decaying transient fixed by the initial condition. Half-life and time constant are related by ln 2. Recognising this pattern lets you write the solution immediately and spend effort on identifying τ and equilibrium correctly from the physics. The same mathematics describes approach to terminal velocity, where drag grows with speed until it balances weight and acceleration falls to zero.",
+     "equations": [
+      "\\frac{dy}{dt}=-\\frac{y-y_{\\mathrm{eq}}}{\\tau},\\qquad y=y_{\\mathrm{eq}}+(y_0-y_{\\mathrm{eq}})e^{-t/\\tau}",
+      "t_{1/2}=\\tau\\ln 2"
+     ]
+    },
+    {
+     "heading": "Second-order equations and oscillation",
+     "body": "Newton's law for a spring gives acceleration proportional to minus displacement, whose solutions are sines and cosines at natural frequency ω₀ = √(k/m). The general method assumes exponential solutions e^{rt}, turning the differential equation into a quadratic characteristic equation for r. Real roots give decaying exponentials, imaginary roots give oscillation, complex roots give decaying oscillation. Two initial conditions, position and velocity, fix the two constants. This single template covers pendulums, LC circuits, molecular vibrations and countless other systems, with ω₀ set by restoring strength over inertia in each case. Phase portraits, plotting velocity against position, show oscillation as closed curves and damping as spirals inward, giving qualitative behaviour without explicit solutions. Initial displacement and velocity select amplitude and phase uniquely for each such system.",
+     "equations": [
+      "\\ddot{x}+\\omega_0^{2}x=0,\\qquad x=A\\cos(\\omega_0 t)+B\\sin(\\omega_0 t),\\qquad \\omega_0=\\sqrt{\\frac{k}{m}}"
+     ]
+    },
+    {
+     "heading": "Damping: under, critical and over",
+     "body": "Adding a friction term proportional to velocity introduces damping ratio. Light damping gives oscillation inside a decaying exponential envelope, with slightly reduced frequency. Critical damping returns to equilibrium fastest without overshoot, the design target for instruments and door closers. Heavy damping creeps back slowly, dominated by the slower of two exponentials. The quality factor Q measures stored energy over energy lost per cycle; high Q means many oscillations before decay and a sharp resonance. Which regime a system is in is decided by comparing damping coefficient with 2√(km), a comparison worth making before solving anything. Vehicle suspensions aim near critical damping for the body mode, balancing comfort against keeping tyres in contact with the road over bumps. Measuring decay envelope and period together determines both damping and natural frequency experimentally.",
+     "equations": [
+      "\\ddot{x}+2\\beta\\dot{x}+\\omega_0^{2}x=0,\\qquad Q=\\frac{\\omega_0}{2\\beta}"
+     ]
+    },
+    {
+     "heading": "Driven oscillation and resonance",
+     "body": "A sinusoidal driving force produces a steady response at the drive frequency, with amplitude and phase depending on how close the drive is to natural frequency. Near resonance, amplitude peaks, limited only by damping, and response lags the drive by ninety degrees, so force and velocity are in phase and power transfer is maximal. Far below resonance the system follows the force stiffly; far above, inertia dominates and response is small and opposite in phase. The full solution adds a decaying transient at natural frequency to the steady state, explaining beats when drive starts near resonance. Resonance is both a tool, in radios and sensors, and a hazard, in bridges and machinery. Musical instruments exploit resonance selectively: bodies amplify some harmonics and not others, shaping timbre, while unwanted resonances cause buzzes and dead notes.",
+     "equations": [
+      "\\ddot{x}+2\\beta\\dot{x}+\\omega_0^{2}x=f_0\\cos(\\omega t)",
+      "A(\\omega)=\\frac{f_0}{\\sqrt{(\\omega_0^{2}-\\omega^{2})^{2}+(2\\beta\\omega)^{2}}}"
+     ]
+    },
+    {
+     "heading": "Methods and checks",
+     "body": "Linear equations with constant coefficients are solved by characteristic roots plus a particular solution guessed from the driving form: polynomial, exponential or sinusoid, multiplied by t if the guess duplicates a homogeneous solution. Superposition holds because the equation is linear: sum of solutions for separate drives solves the combined drive. Nonlinear equations, such as the large-angle pendulum, generally need numerical integration or approximation. Always check a solution by substitution, verify initial conditions, and test limiting cases: zero damping should recover pure oscillation, zero drive should recover decay. Dimensions of every term must match, a quick guard against algebra slips. Numerical integrators such as Runge–Kutta methods handle nonlinear or time-varying cases, but step-size checks against conserved quantities remain necessary for trustworthy results.",
+     "equations": [
+      "x=x_{\\mathrm{homogeneous}}+x_{\\mathrm{particular}}"
+     ]
+    }
+   ],
+   "regime": "Linear constant-coefficient theory assumes restoring and damping forces proportional to displacement and velocity; large amplitudes bring nonlinearity, shifting frequency and generating harmonics. Resonance amplitude formulas assume steady state after transients decay and a purely sinusoidal drive. Strong driving can also excite harmonics and parametric instabilities absent from the linear model.",
+   "workedExample": {
+    "prompt": "Solve x'' + 4x' + 13x = 0 with x(0) = 1, x'(0) = 0.",
+    "solution": "Characteristic r² + 4r + 13 = 0 gives r = −2 ± 3i, so x = e^{−2t}(A cos 3t + B sin 3t). x(0)=A=1. x' = e^{−2t}[(−2A+3B)cos3t + (−2B−3A)sin3t]; x'(0)=−2+3B=0 gives B=2/3.",
+    "answer": "x(t) = e^{−2t}(cos 3t + (2/3) sin 3t)"
+   },
+   "commonErrors": [
+    "Forgetting the transient and reporting only the steady-state driven response.",
+    "Using frequency f in hertz where angular frequency ω = 2πf belongs.",
+    "Guessing a particular solution that duplicates a homogeneous solution without multiplying by t."
+   ],
+   "cards": [
+    {
+     "q": "Solution of dy/dt = −y/τ?",
+     "a": "y = y₀ e^{−t/τ}.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Natural frequency of mass m on spring k?",
+     "a": "ω₀ = √(k/m).",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Critical damping condition in x''+2βx'+ω₀²x=0?",
+     "a": "β = ω₀.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Phase lag at resonance?",
+     "a": "90 degrees: displacement lags drive by π/2.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "What limits resonance amplitude?",
+     "a": "Damping; smaller β gives larger peak, roughly f₀/(2βω₀).",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "How many initial conditions does a second-order equation need?",
+     "a": "Two, typically position and velocity.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Half-life in terms of τ?",
+     "a": "t½ = τ ln 2 ≈ 0.693τ.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "High Q means what behaviour?",
+     "a": "Weak damping, many oscillations, sharp resonance peak.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "y' = −0.50 y (t in seconds) has time constant",
+     "options": [
+      "4.0 s",
+      "1.0 s",
+      "2.0 s",
+      "0.50 s"
+     ],
+     "answerIndex": 2,
+     "explanation": "τ = 1/0.50 = 2.0 s.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "m = 0.250 kg, k = 100 N/m. ω₀ is",
+     "options": [
+      "5.00 rad/s",
+      "40.0 rad/s",
+      "10.0 rad/s",
+      "20.0 rad/s"
+     ],
+     "answerIndex": 3,
+     "explanation": "√(100/0.250) = √400 = 20.0 rad/s.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "x'' + 6x' + 9x = 0 is",
+     "options": [
+      "overdamped",
+      "critically damped",
+      "undamped",
+      "Underdamped oscillation"
+     ],
+     "answerIndex": 1,
+     "explanation": "β=3, ω₀=3, so β=ω₀: critical damping.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "At resonance, average power transfer is",
+     "options": [
+      "minimal but nonzero",
+      "zero",
+      "independent of damping",
+      "maximal"
+     ],
+     "answerIndex": 3,
+     "explanation": "Force and velocity are in phase at resonance, maximising power input.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "General solution of x'' + 9x = 0 is",
+     "options": [
+      "A cos 3t + B sin 3t",
+      "A cos 9t + B sin 9t",
+      "(A+Bt)e^{−3t}",
+      "A e^{3t}+B e^{−3t}"
+     ],
+     "answerIndex": 0,
+     "explanation": "ω₀ = √9 = 3, giving cos 3t and sin 3t.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Doubling Q roughly does what to resonance peak width?",
+     "options": [
+      "Halves it",
+      "Leaves it unchanged",
+      "Doubles it",
+      "Quadruples it"
+     ],
+     "answerIndex": 0,
+     "explanation": "Bandwidth ≈ ω₀/Q, so doubling Q halves the width.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Capacitor discharge",
+     "prompt": "A capacitor discharges with τ = 2.0 s from 10 V. Voltage after 3.0 s?",
+     "solution": "V = 10 e^{−3.0/2.0} = 10 e^{−1.5} = 2.2 V.",
+     "rubric": "Exponential form with correct exponent and units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Resonance curve",
+     "prompt": "Numerically integrate x'' + 0.2x' + x = cos(ωt) for ω = 0.5, 1.0, 1.5 long enough to reach steady state, and compare amplitudes with the formula.",
+     "solution": "Formula A = 1/√((1−ω²)²+(0.2ω)²): ω=0.5 gives 1.32; ω=1.0 gives 5.00; ω=1.5 gives 0.778. Simulation steady amplitudes should match within a few percent.",
+     "rubric": "Integrates past transient, measures steady amplitude, compares all three with formula.",
+     "code": "import math\ndef amp(w,dt=0.005,T=300):\n    x=v=0.0; peak=0.0\n    for i in range(int(T/dt)):\n        t=i*dt; a=math.cos(w*t)-0.2*v-x; v+=a*dt; x+=v*dt\n        if t>T-20: peak=max(peak,abs(x))\n    return round(peak,3)\nprint([amp(w) for w in (0.5,1.0,1.5)])",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Energy decay",
+     "prompt": "For x''+2βx'+ω₀²x=0, show mechanical energy decays as e^{−2βt} on average for light damping.",
+     "solution": "Amplitude envelope decays as e^{−βt}; energy is proportional to amplitude squared, so cycle-averaged energy decays as e^{−2βt}, at rate 2β = ω₀/Q.",
+     "rubric": "Links amplitude envelope to energy via square; states correct exponent 2β.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Damped and driven response",
+    "description": "Decaying oscillation envelope and resonance amplitude versus drive frequency for two damping values.",
+    "spec": "Left: x vs t, e^{−βt} envelope; right: A(ω) vs ω, peaks near ω₀"
+   },
+   "codeExercise": {
+    "title": "Integrate a damped oscillator",
+    "prompt": "Use small-step Euler or better to integrate x''+0.4x'+4x=0, x(0)=1, x'(0)=0 to t=10 and print x(10) rounded to 4 decimals.",
+    "starter": "x, v, dt = 1.0, 0.0, 0.001\n# TODO: integrate to t=10, print round(x,4)",
+    "expected": "x(10) ≈ 0.0787 (envelope e^{−2}≈0.135 times the oscillatory factor); accept within 0.002 for a correct integrator."
+   },
+   "sources": [
+    {
+     "id": "boas-math-methods",
+     "locator": "ch. 8"
+    },
+    {
+     "id": "openstax-up1",
+     "locator": "ch. 15"
+    }
+   ]
+  },
+  {
+   "id": "linear-algebra-for-physics-eigenproblems-diagonalization-normal",
+   "title": "Linear algebra for physics: eigenproblems, diagonalization, normal modes form",
+   "entry": "Coupled systems, from masses on springs to quantum states, are governed by matrices. Eigenvalues and eigenvectors find the special directions in which a matrix acts as simple scaling, and those directions are the natural modes of the system. This unit builds that machinery: solving linear systems, diagonalising symmetric matrices, and reading normal modes as the physical payoff. The payoff is practical: coupled problems that look inseparable become independent modes once the right basis is found.",
+   "study": [
+    {
+     "heading": "Matrices as linear maps",
+     "body": "A matrix transforms vectors linearly: doubling the input doubles the output, and sums map to sums. Columns of the matrix are images of the basis vectors, a viewpoint that makes rotations, projections and stretches easy to construct. Matrix multiplication composes transformations, and order matters because doing one transformation then another generally differs from the reverse. The determinant measures volume scaling and vanishes exactly when the map collapses a dimension, making it non-invertible. Linear equations Ax = b ask which input produces a given output; a unique solution exists precisely when the determinant is nonzero. Sparse matrices, mostly zeros, arise from local couplings in lattices and grids, and specialised algorithms exploit that structure to handle millions of unknowns. Composition order must match the physical sequence in which transformations are actually applied.",
+     "equations": [
+      "(AB)\\mathbf{x}=A(B\\mathbf{x}),\\qquad \\det A=0\\iff A\\ \\text{not invertible}"
+     ]
+    },
+    {
+     "heading": "Eigenvalues and eigenvectors",
+     "body": "An eigenvector is a direction a matrix merely stretches, by its eigenvalue, without rotating. Finding them means solving det(A − λI) = 0, a polynomial whose degree equals the matrix size, then finding the direction for each root. Eigenvalues can be complex for general matrices, signalling rotation combined with scaling. In physics they are the measurable quantities: normal-mode frequencies squared, principal moments of inertia, quantum energy levels. Eigenvectors for distinct eigenvalues are linearly independent, giving a basis adapted to the problem, in which the matrix acts diagonally and coupled equations separate into independent ones. Degenerate eigenvalues correspond to symmetries, such as rotational symmetry giving equal moments or energy levels, and any basis within the degenerate subspace is acceptable. Eigenvectors are defined only up to an overall scale, so normalisation is a convention.",
+     "equations": [
+      "A\\mathbf{v}=\\lambda\\mathbf{v},\\qquad \\det(A-\\lambda I)=0"
+     ]
+    },
+    {
+     "heading": "Diagonalisation",
+     "body": "If a matrix has a full set of independent eigenvectors, assembling them as columns of P diagonalises it: P⁻¹AP is diagonal with eigenvalues on the diagonal. Powers and exponentials of the matrix then become easy, since diagonal matrices exponentiate entry by entry, which solves coupled linear differential equations and discrete-time dynamics. Not every matrix is diagonalisable; defective matrices lack enough eigenvectors and need Jordan form. Symmetric matrices, the kind physics produces from energy quadratic forms, are always diagonalisable by an orthogonal transformation, with real eigenvalues and perpendicular eigenvectors. That guarantee underlies principal axes, normal modes and the spectral theorem of quantum mechanics. Matrix exponentials describe continuous evolution, from coupled decay chains to quantum time evolution, with eigenvalues setting decay rates or oscillation frequencies.",
+     "equations": [
+      "P^{-1}AP=D=\\mathrm{diag}(\\lambda_1,\\ldots,\\lambda_n),\\qquad A^{k}=PD^{k}P^{-1}"
+     ]
+    },
+    {
+     "heading": "Normal modes form",
+     "body": "Two masses coupled by springs obey coupled equations, but combinations such as sum and difference of displacements each oscillate at a single frequency: these are normal modes. In matrix form, mode frequencies come from eigenvalues of the stiffness-over-mass matrix, and mode shapes from eigenvectors. General motion is a superposition of modes, each evolving independently, so the coupled problem separates completely. The same structure governs molecular vibrations, coupled circuits, waves in crystals and small oscillations about any equilibrium. Finding modes is therefore not a mathematical exercise but the standard first step in analysing any coupled oscillatory system. Exciting a system at one mode frequency with the right spatial pattern isolates that mode, the principle behind resonant sensors and selective spectroscopy. Real systems show these modes as resonances when driven at the corresponding frequencies.",
+     "equations": [
+      "M\\ddot{\\mathbf{x}}=-K\\mathbf{x},\\qquad K\\mathbf{v}=\\omega^{2}M\\mathbf{v}"
+     ]
+    },
+    {
+     "heading": "Quadratic forms and principal axes",
+     "body": "Energy often appears as a quadratic form, xᵀAx with symmetric A: kinetic energy, potential energy near equilibrium, rotational energy with the inertia tensor. Diagonalising A finds principal axes along which the form is a sum of independent squares, revealing stability: all positive eigenvalues mean a true minimum, a negative one means instability in that direction. The Rayleigh quotient estimates the largest eigenvalue from any trial vector and bounds it, the basis of variational methods. Condition number, ratio of largest to smallest eigenvalue magnitude, warns when solving linear systems will amplify numerical errors, a practical concern in simulation. Positive-definiteness tests are built into stability analysis of structures and optimisation algorithms, where a negative eigenvalue signals a direction of decrease or collapse.",
+     "equations": [
+      "E=\\tfrac{1}{2}\\mathbf{x}^{T}A\\mathbf{x},\\qquad R(\\mathbf{x})=\\frac{\\mathbf{x}^{T}A\\mathbf{x}}{\\mathbf{x}^{T}\\mathbf{x}}"
+     ]
+    }
+   ],
+   "regime": "Diagonalisation assumes enough independent eigenvectors; defective or highly non-normal matrices behave worse, with transient growth eigenvalues alone do not predict. Normal-mode analysis linearises about equilibrium, so large amplitudes couple modes through nonlinear terms. Near-degenerate eigenvalues make eigenvectors sensitive to small perturbations, so mode shapes then need cautious interpretation.",
+   "workedExample": {
+    "prompt": "Find eigenvalues and eigenvectors of A = [[2,1],[1,2]] and diagonalise it.",
+    "solution": "det(A−λI) = (2−λ)²−1 = 0 gives λ = 3 or 1. For λ=3: −x+y=0, eigenvector (1,1). For λ=1: x+y=0, eigenvector (1,−1). With P = [[1,1],[1,−1]], P⁻¹AP = diag(3,1). The modes are symmetric and antisymmetric combinations.",
+    "answer": "λ = 3, v=(1,1); λ = 1, v=(1,−1)"
+   },
+   "commonErrors": [
+    "Assuming every matrix is diagonalisable, or eigenvectors are automatically orthogonal for non-symmetric matrices.",
+    "Reading eigenvalues as frequencies when the eigenproblem gives ω², forgetting the square root.",
+    "Multiplying matrices in the wrong order when composing transformations."
+   ],
+   "cards": [
+    {
+     "q": "Eigenvector definition?",
+     "a": "A nonzero vector v with Av = λv: direction preserved, scaled by λ.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "How are eigenvalues found?",
+     "a": "Solve det(A − λI) = 0.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Symmetric matrix eigenvalues are always what?",
+     "a": "Real, with orthogonal eigenvectors for distinct eigenvalues.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Determinant zero means what for Ax=b?",
+     "a": "No unique solution; A collapses a dimension.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Normal mode meaning?",
+     "a": "A collective motion where all parts oscillate at one frequency with fixed relative amplitudes.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Diagonalisation formula?",
+     "a": "P⁻¹AP = D, columns of P are eigenvectors.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Rayleigh quotient bounds which eigenvalue?",
+     "a": "It lies between smallest and largest eigenvalues of a symmetric matrix.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Condition number warns about what?",
+     "a": "Error amplification when solving linear systems numerically.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Eigenvalues of diag(4, −2) are",
+     "options": [
+      "0 and 0",
+      "4 and −2",
+      "6 and −8",
+      "2 and −1"
+     ],
+     "answerIndex": 1,
+     "explanation": "Diagonal entries are the eigenvalues.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "A = [[0,1],[1,0]] has eigenvalues",
+     "options": [
+      "1, −1",
+      "i, −i",
+      "0, 0",
+      "1, 1"
+     ],
+     "answerIndex": 0,
+     "explanation": "det(−λ,1;1,−λ)=λ²−1=0, so λ=±1.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "If Av = 5v, then A²v equals",
+     "options": [
+      "5v",
+      "v",
+      "10v",
+      "25v"
+     ],
+     "answerIndex": 3,
+     "explanation": "Apply A twice: A(5v)=25v.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Trace of a matrix equals what in terms of eigenvalues?",
+     "options": [
+      "Smallest",
+      "Sum",
+      "Largest",
+      "Product"
+     ],
+     "answerIndex": 1,
+     "explanation": "Trace equals sum of eigenvalues; determinant equals product.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Mode eigenvalue ω² = 36 (SI) means angular frequency",
+     "options": [
+      "3.0 rad/s",
+      "18 rad/s",
+      "6.0 rad/s",
+      "36 rad/s"
+     ],
+     "answerIndex": 2,
+     "explanation": "ω = √36 = 6.0 rad/s.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Which matrix is guaranteed diagonalisable by orthogonal transformation?",
+     "options": [
+      "Triangular matrix",
+      "Any square matrix",
+      "Symmetric matrix",
+      "Singular matrix"
+     ],
+     "answerIndex": 2,
+     "explanation": "Real symmetric matrices have the spectral decomposition.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Coupled masses modes",
+     "prompt": "Two unit masses with equations x₁'' = −2x₁ + x₂, x₂'' = x₁ − 2x₂. Find mode frequencies and shapes.",
+     "solution": "Matrix [[2,−1],[−1,2]] (for −x'') has eigenvalues 1 and 3, so ω = 1 and √3 rad/s. Eigenvectors (1,1) in-phase and (1,−1) out-of-phase.",
+     "rubric": "Sets up eigenproblem, square roots for frequencies, interprets shapes.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Symmetric eigenvalues real",
+     "prompt": "Show eigenvalues of a real symmetric matrix are real using v†Av.",
+     "solution": "For eigenvector v (possibly complex), λ v†v = v†Av. Taking conjugate transpose, λ* v†v = v†Aᵀv = v†Av since A symmetric real. Hence λ*=λ, real.",
+     "rubric": "Uses conjugate transpose correctly and symmetry.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Power iteration",
+     "prompt": "Apply power iteration to A=[[2,1],[1,2]] starting from (1,0) and show convergence to the dominant eigenvector.",
+     "solution": "Iterates align with (1,1)/√2 and Rayleigh quotient tends to 3, the largest eigenvalue, since |3|>|1|.",
+     "rubric": "Normalises each step, reports quotient approaching 3.",
+     "code": "import math\nx,y=1.0,0.0\nfor _ in range(50):\n    x,y=2*x+y,x+2*y\n    n=math.hypot(x,y); x,y=x/n,y/n\nprint(round(x,4),round(y,4))",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "ch. 3"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram",
+    "description": "Eigenstructure is treated algebraically and numerically in this unit.",
+    "spec": "none"
+   },
+   "codeExercise": {
+    "title": "Eigenvalues by power iteration",
+    "prompt": "Implement power iteration for A=[[3,1],[1,3]] from (1,0), 100 iterations, print dominant eigenvalue estimate rounded to 4 decimals.",
+    "starter": "x, y = 1.0, 0.0\n# TODO: iterate, normalise, estimate eigenvalue",
+    "expected": "Estimate ≈ 4.0000, the dominant eigenvalue (eigenvector along (1,1))."
+   },
+   "sources": [
+    {
+     "id": "boas-math-methods",
+     "locator": "ch. 3"
+    },
+    {
+     "id": "arfken-math-methods",
+     "locator": "ch. 3"
+    }
+   ]
+  },
+  {
+   "id": "complex-numbers-phasors-fourier-series-transforms-convolution-di",
+   "title": "Complex numbers, phasors, Fourier series & transforms, convolution, Dirac delta",
+   "entry": "Oscillation and waves are easier in a language built for them. Complex numbers turn phase shifts into multiplication, phasors compress a sinusoid into one complex amplitude, and Fourier analysis breaks any signal into sinusoids whose behaviour is simple. Convolution and the Dirac delta complete the picture, describing how systems respond to arbitrary inputs. This machinery runs through circuits, optics, quantum mechanics and signal processing.",
+   "study": [
+    {
+     "heading": "Complex numbers and Euler's formula",
+     "body": "A complex number z = x + iy combines real and imaginary parts, plotted as a point in the plane with magnitude |z| and phase angle. Multiplication adds phases and multiplies magnitudes, so multiplying by i rotates by ninety degrees. Euler's formula, e^{iθ} = cos θ + i sin θ, unifies exponentials with oscillation: differentiating e^{iωt} merely multiplies by iω. The complex conjugate flips the phase sign, and z times its conjugate gives |z|², the quantity behind intensities and probabilities. Roots and powers become simple in polar form, which is why alternating-current and wave problems are set up there. Complex amplitudes also describe wave interference, where relative phase decides constructive or destructive addition far more simply than trigonometric identities do.",
+     "equations": [
+      "e^{i\\theta}=\\cos\\theta+i\\sin\\theta,\\qquad z=|z|e^{i\\theta},\\qquad zz^{*}=|z|^{2}"
+     ]
+    },
+    {
+     "heading": "Phasors for sinusoidal steady state",
+     "body": "A sinusoid A cos(ωt + φ) is represented by a phasor, the complex amplitude A e^{iφ}, with the understanding that the physical signal is the real part of phasor times e^{iωt}. Differentiation becomes multiplication by iω, integration division by iω, so differential equations for circuits become algebra: impedance of an inductor is iωL, of a capacitor 1/(iωC). Adding sinusoids of the same frequency is adding phasors as vectors, giving interference results instantly. Phasors work only for a single frequency in steady state; transients and mixed frequencies need the full time-domain or Fourier treatment. Average power in AC circuits uses the real part of voltage phasor times conjugate current phasor, halved for amplitude phasors, giving power factor naturally. Impedance magnitude and phase together determine current amplitude and timing in the circuit.",
+     "equations": [
+      "V(t)=\\mathrm{Re}\\left[\\tilde{V}e^{i\\omega t}\\right],\\qquad Z_L=i\\omega L,\\quad Z_C=\\frac{1}{i\\omega C}"
+     ]
+    },
+    {
+     "heading": "Fourier series: periodic signals",
+     "body": "Any reasonable periodic function is a sum of sinusoids at integer multiples of the fundamental frequency, with coefficients found by projecting onto each harmonic using orthogonality. A square wave needs only odd harmonics falling as 1/n, which is why sharp edges demand high frequencies and why bandwidth limits rise time. Parseval's theorem equates total power in time and frequency descriptions, so energy bookkeeping can be done on whichever side is easier. Gibbs phenomenon, overshoot near discontinuities that does not vanish as terms are added, warns that truncated series ring near sharp features, in signals and images alike. Windowing a finite record before spectral analysis reduces leakage from strong components into neighbouring frequencies, at the cost of broadening each spectral peak.",
+     "equations": [
+      "f(t)=\\frac{a_0}{2}+\\sum_{n=1}^{\\infty}\\left[a_n\\cos(n\\omega_0 t)+b_n\\sin(n\\omega_0 t)\\right]"
+     ]
+    },
+    {
+     "heading": "Fourier transform: aperiodic signals",
+     "body": "Letting the period grow to infinity turns the series into an integral over continuous frequencies: the Fourier transform. Conventions differ by factors of 2π and signs, so state yours and check pairs against known cases. Key properties do the work: differentiation becomes multiplication by iω, shifting in time adds a phase factor, and scaling time inversely scales frequency, expressing the uncertainty trade-off between duration and bandwidth. A short pulse has a broad spectrum; a pure tone is a spike. Gaussian pulses transform to Gaussians, the minimum-uncertainty case behind wave packets in quantum mechanics. Analytic signals, built by discarding negative frequencies, give instantaneous amplitude and phase for narrowband signals in optics and communications. Sampling in time also imposes the Nyquist limit on recoverable frequencies in practice.",
+     "equations": [
+      "F(\\omega)=\\int_{-\\infty}^{\\infty}f(t)e^{-i\\omega t}\\,dt,\\qquad f(t)=\\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty}F(\\omega)e^{i\\omega t}\\,d\\omega"
+     ]
+    },
+    {
+     "heading": "Convolution and the Dirac delta",
+     "body": "The Dirac delta δ(t) is an idealised unit impulse: zero except at one instant, with integral one, and the sifting property that integrating f against a shifted delta picks out f at that point. A linear time-invariant system's impulse response h(t) then determines its response to any input by convolution, summing delayed, scaled copies of h; linearity alone is not enough, because if the system changes with time the response to an impulse depends on when it arrives and no single h(t) suffices. In frequency space convolution becomes multiplication, which is why filters are designed there. Delta functions also model point charges and masses, where density is concentrated at a point yet total charge or mass is finite. Derivatives and scaling of delta obey specific rules, notably δ(at) = δ(t)/|a|. Impulse response measurement is practical: strike a structure or pulse a circuit, record the response, and convolution then predicts behaviour for arbitrary inputs, provided the system is linear and does not change over time.",
+     "equations": [
+      "\\int f(t)\\,\\delta(t-t_0)\\,dt=f(t_0),\\qquad y(t)=\\int h(\\tau)x(t-\\tau)\\,d\\tau"
+     ]
+    }
+   ],
+   "regime": "Phasor algebra assumes linear systems in sinusoidal steady state at one frequency; nonlinear elements generate harmonics it cannot represent. Fourier methods assume signals are sufficiently well behaved, and delta functions are distributions, meaningful inside integrals rather than as ordinary functions.",
+   "workedExample": {
+    "prompt": "A series circuit has R = 30 Ω and inductive reactance ωL = 40 Ω driven by phasor voltage 100 V (amplitude). Find current amplitude and phase.",
+    "solution": "Impedance Z = 30 + 40i Ω, magnitude 50 Ω, phase arctan(40/30) = 53.1°. Current phasor = 100/Z, amplitude 100/50 = 2.00 A, lagging voltage by 53.1°.",
+    "answer": "I = 2.00 A amplitude, lagging by 53.1°"
+   },
+   "commonErrors": [
+    "Taking the imaginary part of a phasor result as physical, instead of the real part by convention.",
+    "Mixing Fourier conventions with different 2π placements mid-calculation.",
+    "Treating δ(t) as a function with a finite value at zero rather than a distribution defined by integrals."
+   ],
+   "cards": [
+    {
+     "q": "Euler's formula?",
+     "a": "e^{iθ} = cos θ + i sin θ.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Multiplying by i does what geometrically?",
+     "a": "Rotates by +90 degrees in the complex plane.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Impedance of a capacitor at angular frequency ω?",
+     "a": "1/(iωC) = −i/(ωC).",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Square wave harmonics present?",
+     "a": "Odd harmonics only, amplitudes falling as 1/n.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Sifting property of delta?",
+     "a": "∫f(t)δ(t−t₀)dt = f(t₀).",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Convolution in time becomes what in frequency?",
+     "a": "Multiplication of transforms.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Short pulse in time implies what spectrum?",
+     "a": "Broad in frequency; duration and bandwidth trade off.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Parseval's theorem equates what?",
+     "a": "Total power computed in time domain and in frequency domain.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "|3 + 4i| equals",
+     "options": [
+      "5",
+      "7",
+      "1",
+      "25"
+     ],
+     "answerIndex": 0,
+     "explanation": "√(3²+4²) = 5.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "e^{iπ} equals",
+     "options": [
+      "i",
+      "−1",
+      "0",
+      "Exactly one"
+     ],
+     "answerIndex": 1,
+     "explanation": "cos π + i sin π = −1.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Phasor for 5 cos(ωt − 30°) has magnitude and phase",
+     "options": [
+      "5, −30°",
+      "−5, 30°",
+      "30, −5°",
+      "5, +30°"
+     ],
+     "answerIndex": 0,
+     "explanation": "Amplitude 5, phase −30 degrees by definition.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "Derivative of e^{iωt} with respect to t is",
+     "options": [
+      "e^{iωt}",
+      "ω e^{iωt}",
+      "iω e^{iωt}",
+      "−iω e^{iωt}"
+     ],
+     "answerIndex": 2,
+     "explanation": "Chain rule multiplies by iω.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "∫δ(2t) dt over all t equals",
+     "options": [
+      "0",
+      "Exactly two",
+      "1",
+      "1/2"
+     ],
+     "answerIndex": 3,
+     "explanation": "δ(at) = δ(t)/|a|, so integral is 1/2.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "q": "A signal contains frequencies up to 5.0 kHz. Minimum sampling rate to avoid aliasing is about",
+     "options": [
+      "5.00 kHz",
+      "50.0 kHz",
+      "10.0 kHz",
+      "2.50 kHz"
+     ],
+     "answerIndex": 2,
+     "explanation": "Nyquist: sample above twice the highest frequency, 10 kHz.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Add two sinusoids",
+     "prompt": "Add 3 cos ωt and 4 cos(ωt + 90°) using phasors; give amplitude and phase.",
+     "solution": "Phasors 3 and 4i sum to 3+4i, magnitude 5, phase arctan(4/3)=53.1°. Result 5 cos(ωt + 53.1°).",
+     "rubric": "Phasor addition, magnitude and phase, back to time domain.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Fourier series of square wave",
+     "prompt": "For a square wave equal to 1 on 0 < x < pi and -1 on -pi < x < 0, sum odd harmonics 4/(pi n) sin(n x) to n=19. Report the maximum near the discontinuity at x=0 and the value at x=pi/2, where the ideal value is 1.",
+     "solution": "The partial sum peaks at about 1.18 near x = 0.16, an overshoot of 0.18 above the plateau value 1: that is about 9% of the jump of 2 across the discontinuity (18% above the plateau), the Gibbs phenomenon, and adding terms moves the peak closer to the jump without reducing its height. At x = pi/2, away from the edge, the sum is about 0.968, still a few percent below 1 with only ten harmonics.",
+     "rubric": "Uses odd harmonics 4/(pi n), samples near the jump for the peak, states overshoot as about 9% of the jump (peak about 1.18), and reports the pi/2 value about 0.968.",
+     "code": "import math\ndef s(x):\n    return sum(4/(math.pi*n)*math.sin(n*x) for n in range(1,20,2))\nxs=[0.001*i for i in range(1,1000)]\npeak=max(s(x) for x in xs)\nprint(round(peak,3), round(s(math.pi/2),3))  # expect about 1.18 and 0.968",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Delta scaling",
+     "prompt": "Show δ(at) = δ(t)/|a| by substitution in an integral.",
+     "solution": "∫f(t)δ(at)dt, substitute u=at, dt=du/|a| handling sign, gives (1/|a|)∫f(u/a)δ(u)du = f(0)/|a|. Hence δ(at)=δ(t)/|a| as distributions.",
+     "rubric": "Substitution with absolute value, sifting applied.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 2, 7"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Signal and spectrum",
+    "description": "A short pulse and its broad Fourier transform beside a long tone and its narrow spectrum.",
+    "spec": "Top: f(t) vs t; bottom: |F(ω)| vs ω; inverse width relation marked"
+   },
+   "codeExercise": {
+    "title": "FFT of a two-tone signal",
+    "prompt": "Use numpy FFT on sin(2π·5t)+0.5 sin(2π·12t) sampled at 200 Hz for 1 s; print frequencies of the two largest peaks.",
+    "starter": "import numpy as np\n# TODO: build signal, FFT, find peak frequencies",
+    "expected": "Peaks at 5 Hz and 12 Hz (largest at 5 Hz)."
+   },
+   "sources": [
+    {
+     "id": "boas-math-methods",
+     "locator": "chs. 2, 7"
+    },
+    {
+     "id": "arfken-math-methods",
+     "locator": "ch. 20"
+    }
+   ]
+  },
+  {
+   "id": "partial-differential-equations-separation-of-variables-boundary",
+   "title": "Partial differential equations: separation of variables, boundary conditions, special functions",
+   "entry": "Real systems vary in space and time together: temperature in a rod, vibration of a string, potential in a region. Partial differential equations govern them, and boundary conditions, what happens at the edges, select the physical solutions. Separation of variables turns one hard equation into ordinary ones whose solutions, sines, exponentials and special functions, build the answer mode by mode.",
+   "study": [
+    {
+     "heading": "The classical equations and their character",
+     "body": "Three equations dominate: Laplace's equation for steady potentials, the heat (diffusion) equation where time derivative balances Laplacian, and the wave equation where second time derivative balances Laplacian times speed squared. Their character differs fundamentally. Diffusion smooths and is irreversible, needing one initial condition. Waves propagate disturbances at finite speed, needing initial displacement and velocity, and preserve sharp features. Laplace solutions are smooth averages of boundary values with no interior extremes. Recognising which type a problem is predicts behaviour before solving: smoothing, propagating, or equilibrating. Elliptic, parabolic and hyperbolic equations also differ in how boundary data influence the interior: instantly everywhere, diffusively, or along characteristic cones respectively. Initial data propagate differently in each case, which guides both analysis and numerical method choice throughout.",
+     "equations": [
+      "\\nabla^{2}\\phi=0,\\qquad \\frac{\\partial T}{\\partial t}=\\alpha\\nabla^{2}T,\\qquad \\frac{\\partial^{2}u}{\\partial t^{2}}=c^{2}\\nabla^{2}u"
+     ]
+    },
+    {
+     "heading": "Boundary and initial conditions",
+     "body": "A PDE solution is not determined until conditions are supplied. Dirichlet conditions fix the value at a boundary, Neumann conditions fix its normal derivative, such as insulated ends with zero heat flux, and Robin conditions mix them, as in surface cooling. Initial conditions give the state at time zero. Well-posed problems need the right number and type: heat equation wants initial temperature everywhere plus boundary conditions for later times; wave equation also wants initial velocity. Over-specifying, such as fixing both value and derivative on a Laplace boundary, generally has no solution. Physical reasoning chooses conditions: a clamped string end is Dirichlet, a free end Neumann. Compatibility at corners, where initial and boundary conditions meet, affects smoothness; mismatched data produce transients or singularities that mode series represent only slowly.",
+     "equations": [
+      "u|_{\\partial\\Omega}=f\\ \\text{(Dirichlet)},\\qquad \\frac{\\partial u}{\\partial n}\\bigg|_{\\partial\\Omega}=g\\ \\text{(Neumann)}"
+     ]
+    },
+    {
+     "heading": "Separation of variables",
+     "body": "Assume a product solution, spatial part times time part, and substitute: each side depends on one variable only, so both equal a constant, the separation constant. Boundary conditions quantise that constant into discrete eigenvalues, giving modes: sine modes for a string fixed at both ends, each with its frequency. The general solution superposes modes with coefficients from initial conditions via orthogonality, exactly a Fourier series. This is the same normal-mode idea as coupled oscillators, now with infinitely many modes. Separation works when geometry and boundary align with a coordinate system, rectangles, cylinders and spheres being the standard cases. Orthogonality integrals that extract mode coefficients are the same projection idea as Fourier coefficients, generalised to each geometry's eigenfunctions. Each mode then evolves independently, exactly as in finite coupled oscillator systems.",
+     "equations": [
+      "u(x,t)=X(x)T(t),\\qquad \\frac{T'}{\\alpha T}=\\frac{X''}{X}=-\\lambda"
+     ]
+    },
+    {
+     "heading": "Special functions from geometry",
+     "body": "In cylindrical and spherical coordinates separation produces equations whose solutions are named special functions: Bessel functions for circular membranes and fibres, Legendre polynomials for angular dependence on spheres, spherical harmonics combining them. They are not exotic decoration; each is the analogue of sine for that geometry, with orthogonality relations for expanding arbitrary boundary data. Their zeros set mode frequencies, such as drum overtones being inharmonic because Bessel zeros are not evenly spaced. Tables and software evaluate them; the physicist's job is recognising which family a geometry demands and how boundary conditions select orders and roots. Asymptotic forms of special functions for large argument recover oscillatory or decaying behaviour, connecting exact solutions to ray and WKB approximations. Boundary conditions select which orders and radial roots actually appear in a given problem.",
+     "equations": [
+      "x^{2}y''+xy'+(x^{2}-\\nu^{2})y=0\\ \\text{(Bessel)},\\qquad (1-x^{2})y''-2xy'+\\ell(\\ell+1)y=0\\ \\text{(Legendre)}"
+     ]
+    },
+    {
+     "heading": "Green's functions and superposition",
+     "body": "Because the classical equations are linear, response to a distributed source is a sum over responses to point sources. The Green's function is the response to a delta-function source with the given boundary conditions; convolving it with the actual source gives the solution. This unifies method of images, Poisson equation solutions and wave propagation from point emitters. Numerically, finite-difference and finite-element methods discretise the domain when geometry is irregular, with stability limits such as the Courant condition tying time step to grid spacing and wave speed. Analytic modes remain the benchmark that validates numerical schemes. Finite-element methods handle irregular geometry by meshing it into simple elements, while spectral methods keep mode expansions for smooth problems needing high accuracy. Superposition fails once equations become nonlinear, however convenient that assumption would be.",
+     "equations": [
+      "u(\\mathbf{r})=\\int G(\\mathbf{r},\\mathbf{r}')\\,s(\\mathbf{r}')\\,dV'"
+     ]
+    }
+   ],
+   "regime": "Separation requires linear equations, separable geometry and homogeneous boundary conditions (or a shift to make them so); nonlinear PDEs and irregular domains need numerical methods. Mode series converge slowly near discontinuities and boundaries with incompatible initial data. Shocks and other discontinuities require weak solutions and conservation form rather than classical derivatives.",
+   "workedExample": {
+    "prompt": "A string of length 1.00 m, fixed at both ends, has wave speed 100 m/s. Give the first three mode frequencies and shapes.",
+    "solution": "Modes sin(nπx/L) with f_n = nc/(2L) = n × 100/(2.00) = 50.0n Hz. So f₁=50.0 Hz (one hump), f₂=100 Hz (two humps, node at centre), f₃=150 Hz (three humps).",
+    "answer": "50.0 Hz, 100 Hz, 150 Hz; shapes sin(nπx/L)"
+   },
+   "commonErrors": [
+    "Forgetting initial velocity for the wave equation, which needs two initial conditions.",
+    "Applying separation with non-homogeneous boundary conditions without first subtracting a steady solution.",
+    "Assuming drum overtones are harmonic like a string; Bessel zeros are not equally spaced."
+   ],
+   "cards": [
+    {
+     "q": "Heat equation needs how many initial conditions?",
+     "a": "One: temperature everywhere at t=0.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Dirichlet versus Neumann condition?",
+     "a": "Dirichlet fixes value; Neumann fixes normal derivative.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Separation constant becomes discrete because of what?",
+     "a": "Boundary conditions quantise allowed spatial modes.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Modes of a fixed–fixed string?",
+     "a": "sin(nπx/L), n = 1, 2, 3, …",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Bessel functions arise in which geometry?",
+     "a": "Cylindrical/circular geometry, e.g. drum membranes.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Legendre polynomials describe what dependence?",
+     "a": "Angular (polar) dependence in spherical geometry.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Green's function is response to what?",
+     "a": "A point (delta-function) source with the boundary conditions.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Laplace solution interior maxima?",
+     "a": "None unless constant; extremes occur on the boundary.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "String L=0.500 m, c=200 m/s. Fundamental frequency is",
+     "options": [
+      "200 Hz",
+      "400 Hz",
+      "50.0 Hz",
+      "100 Hz"
+     ],
+     "answerIndex": 0,
+     "explanation": "f₁ = c/(2L) = 200/1.00 = 200 Hz.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Which equation describes diffusion?",
+     "options": [
+      "∇²u = 0",
+      "u_t = α∇²u",
+      "u_t = c u_x",
+      "u_tt = c²∇²u"
+     ],
+     "answerIndex": 1,
+     "explanation": "First time derivative balancing Laplacian is diffusion/heat.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Insulated rod end corresponds to",
+     "options": [
+      "No condition needed",
+      "Dirichlet u=0",
+      "Robin condition",
+      "Neumann ∂u/∂x=0"
+     ],
+     "answerIndex": 3,
+     "explanation": "Zero heat flux means zero temperature gradient: Neumann.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Mode n=2 of fixed–fixed string has how many interior nodes?",
+     "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+     ],
+     "answerIndex": 2,
+     "explanation": "sin(2πx/L) vanishes at centre: one interior node.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Separation of variables requires the PDE to be",
+     "options": [
+      "nonlinear",
+      "linear",
+      "time independent",
+      "first order only"
+     ],
+     "answerIndex": 1,
+     "explanation": "Superposition of modes relies on linearity.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "q": "Courant condition limits what in wave simulations?",
+     "options": [
+      "Boundary values",
+      "Number of modes in all circumstances whatsoever",
+      "Spatial grid spacing only",
+      "Time step versus grid and wave speed"
+     ],
+     "answerIndex": 3,
+     "explanation": "Stability needs cΔt/Δx not too large.",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Heat rod modes",
+     "prompt": "Rod length L, ends at 0°C, initial temperature T₀ sin(πx/L). Give T(x,t) and decay time in terms of α.",
+     "solution": "Single mode: T = T₀ sin(πx/L) e^{−α(π/L)²t}. Decay time τ = L²/(απ²).",
+     "rubric": "Recognises eigenmode, eigenvalue (π/L)², exponential decay.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Finite-difference heat equation",
+     "prompt": "Simulate a rod of 51 points, ends fixed at 0, initial peak in middle, stable explicit scheme; report centre temperature after chosen steps versus mode decay.",
+     "solution": "Centre temperature decays smoothly toward 0; after time t the fundamental mode dominates with factor e^{−α(π/L)²t}; simulation should track this within discretisation error if αΔt/Δx² ≤ 0.5.",
+     "rubric": "Stable step chosen, boundaries enforced, decay compared with analytic mode.",
+     "code": "import math\nN=51; u=[0.0]*N; u[N//2]=1.0; r=0.4\nfor _ in range(2000):\n    u=[0.0]+[u[i]+r*(u[i-1]-2*u[i]+u[i+1]) for i in range(1,N-1)]+[0.0]\nprint(round(u[N//2],4))",
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Laplace in a rectangle",
+     "prompt": "Potential zero on three sides of a rectangle, V₀ sin(πx/a) on the top side y=b. Sketch solution form.",
+     "solution": "Separation gives φ = V₀ sin(πx/a) sinh(πy/a)/sinh(πb/a): sine in x satisfying side conditions, hyperbolic in y growing toward top, zero at y=0.",
+     "rubric": "Correct separated form satisfying all four boundary conditions.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "boas-math-methods",
+       "locator": "chs. 12-13"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "String and heat modes",
+    "description": "First three string mode shapes and decaying temperature profiles at successive times.",
+    "spec": "Left: sin(nπx/L) vs x; right: T(x) vs x at increasing t"
+   },
+   "codeExercise": {
+    "title": "Solve heat equation numerically",
+    "prompt": "Explicit finite differences, 101 points, α=1, L=1, ends 0, initial sin(πx); choose stable dt, run to t=0.05, print centre value rounded to 4 decimals.",
+    "starter": "import math\n# TODO: implement stable explicit scheme",
+    "expected": "Centre ≈ e^{−π²·0.05} = e^{−0.493} ≈ 0.6105, within discretisation error."
+   },
+   "sources": [
+    {
+     "id": "boas-math-methods",
+     "locator": "chs. 12-13"
+    },
+    {
+     "id": "arfken-math-methods",
+     "locator": "chs. 9, 14"
+    }
+   ]
+  },
+  {
+   "id": "curvilinear-coordinates-tensors-preview-metric-christoffel-idea",
+   "title": "Curvilinear coordinates & tensors preview: metric, Christoffel idea, index notation",
+   "entry": "Cartesian coordinates are convenient but not always natural: spheres, cylinders and curved spacetime demand coordinates that follow the geometry. This unit introduces the metric, which measures distances in any coordinates, index notation for compact tensor equations, and the Christoffel symbols that correct derivatives when basis vectors themselves change from place to place. It is the on-ramp to continuum mechanics and general relativity.",
+   "study": [
+    {
+     "heading": "Why curvilinear coordinates",
+     "body": "Problems with symmetry are simplest in coordinates matching it: cylindrical for wires and pipes, spherical for point charges and planets. Coordinates (r, θ, φ) label points, but basis vectors point in directions that vary with position, unlike fixed Cartesian axes. Scale factors convert coordinate changes to physical distances: moving dθ at radius r travels r dθ, and moving dφ travels r sin θ dφ. Forgetting scale factors corrupts gradients, divergences and volume elements. Singularities appear where coordinates degenerate, such as θ undefined at the origin or poles; these are coordinate artefacts, not physical blow-ups, and recognising them prevents false conclusions. Scale factors also enter gradient and divergence formulas, which is why those operators look different in spherical coordinates despite describing identical physics.",
+     "equations": [
+      "ds^{2}=dr^{2}+r^{2}d\\theta^{2}+r^{2}\\sin^{2}\\theta\\,d\\phi^{2}\\ \\text{(spherical)}"
+     ]
+    },
+    {
+     "heading": "The metric tensor",
+     "body": "The metric g_ij encodes all distance information: squared interval ds² is the sum over g_ij dx^i dx^j. In Cartesian coordinates it is the identity; in spherical coordinates it is diagonal with entries 1, r² and r² sin²θ. The metric raises and lowers indices, converting between vector and covector (gradient-like) components, and its determinant gives volume elements. In relativity the metric becomes dynamical, describing spacetime geometry itself, with signature distinguishing time from space. Even in flat space, writing physics with a general metric guarantees equations valid in any coordinates, the key step toward coordinate-free laws. Raising and lowering indices changes components but not the underlying object, much as changing coordinates changes components while the vector itself stays fixed. Its inverse metric performs the opposite conversion between component types when needed.",
+     "equations": [
+      "ds^{2}=g_{ij}\\,dx^{i}dx^{j},\\qquad V_i=g_{ij}V^{j},\\qquad dV=\\sqrt{\\det g}\\;d^{3}x"
+     ]
+    },
+    {
+     "heading": "Index notation and tensors",
+     "body": "Einstein summation convention sums over any repeated index, compressing equations enormously: a_i b^i is a dot product, and matrix multiplication is (AB)^i_k = A^i_j B^j_k. A tensor is an object whose components transform in a definite way under coordinate changes, so equations written with tensors hold in all coordinates. Vectors have one index, the metric two, stress and inertia tensors two. Upper and lower indices transform oppositely and are related by the metric. Checking that free indices match on both sides of an equation catches errors the way dimensional analysis does, and dummy summed indices must appear exactly twice. Contraction over a pair of indices reduces tensor rank by two, turning the stress tensor's trace into a scalar related to pressure.",
+     "equations": [
+      "\\mathbf{a}\\cdot\\mathbf{b}=a_i b^{i},\\qquad T'^{i}{}_{j}=\\frac{\\partial x'^{i}}{\\partial x^{k}}\\frac{\\partial x^{l}}{\\partial x'^{j}}T^{k}{}_{l}"
+     ]
+    },
+    {
+     "heading": "Covariant derivative and Christoffel symbols",
+     "body": "Differentiating a vector field needs care when basis vectors rotate with position: even a constant vector has changing components in polar coordinates. The covariant derivative adds correction terms built from Christoffel symbols Γ, which are computed from derivatives of the metric and describe how basis vectors change. With it, divergence, gradient and equations of motion take coordinate-independent forms. Christoffel symbols are not tensors; they can vanish in one coordinate system, Cartesian, while being nonzero in another, polar, for the same flat space. Their combinations, however, build the curvature tensor, which is a true tensor and vanishes exactly for flat space. In rotating frames the same correction terms appear as Coriolis and centrifugal accelerations, showing that fictitious forces are geometry of the chosen coordinates.",
+     "equations": [
+      "\\nabla_j V^{i}=\\partial_j V^{i}+\\Gamma^{i}_{jk}V^{k}",
+      "\\Gamma^{i}_{jk}=\\tfrac{1}{2}g^{il}\\left(\\partial_j g_{lk}+\\partial_k g_{lj}-\\partial_l g_{jk}\\right)"
+     ]
+    },
+    {
+     "heading": "Geodesics and physical payoff",
+     "body": "Free particles follow geodesics, straightest possible paths, obeying an equation with Christoffel terms that look like fictitious forces in curvilinear coordinates: centrifugal and Coriolis terms in polar coordinates are exactly these corrections. On a sphere geodesics are great circles. In general relativity the same equation with spacetime metric describes gravitational motion, and curvature replaces force. In continuum mechanics, strain and stress tensors with covariant derivatives handle curvilinear domains. The preview lesson is unity: one formalism covers rotating frames, elastic bodies and gravitation, differing only in metric and sources. Light rays follow null geodesics, intervals of zero length, and their bending near massive bodies is a direct, measured consequence of spacetime curvature. The same geometric language therefore unifies several apparently separate areas of physics.",
+     "equations": [
+      "\\frac{d^{2}x^{i}}{d\\tau^{2}}+\\Gamma^{i}_{jk}\\frac{dx^{j}}{d\\tau}\\frac{dx^{k}}{d\\tau}=0"
+     ]
+    }
+   ],
+   "regime": "Coordinate singularities at origins and poles require care but are not physical; true curvature singularities cannot be removed by coordinates. This preview treats the metric as given; general relativity additionally determines it from matter via Einstein's equations. Strong curvature also makes parallel transport path-dependent, so distant vector comparison needs a specified path.",
+   "workedExample": {
+    "prompt": "For spherical coordinates, write the metric components and compute the physical distance for a small change dθ = 0.0100 rad at r = 2.00 m, other coordinates fixed.",
+    "solution": "g_rr = 1, g_θθ = r², g_φφ = r² sin²θ, off-diagonal zero. ds = r dθ = 2.00 × 0.0100 = 0.0200 m.",
+    "answer": "g = diag(1, r², r²sin²θ); ds = 0.0200 m"
+   },
+   "commonErrors": [
+    "Treating dθ or dφ as lengths without scale factors r and r sin θ.",
+    "Calling Christoffel symbols tensors; they are coordinate-dependent corrections.",
+    "Mistaking coordinate singularities at poles for physical singularities."
+   ],
+   "cards": [
+    {
+     "q": "Spherical line element?",
+     "a": "ds² = dr² + r²dθ² + r²sin²θ dφ².",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Metric does what to indices?",
+     "a": "Raises and lowers them: V_i = g_ij Vʲ.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Einstein summation convention?",
+     "a": "Repeated index in a term is summed over.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Christoffel symbols are tensors: true or false?",
+     "a": "False; they can vanish in Cartesian coordinates but not polar, same flat space.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Geodesic on a sphere?",
+     "a": "A great circle.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Volume element from metric?",
+     "a": "√(det g) d³x.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Covariant derivative corrects for what?",
+     "a": "Change of basis vectors with position.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Centrifugal term in polar coordinates is an example of what?",
+     "a": "A Christoffel correction in the geodesic/equation of motion.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "At r = 3.00 m, a change dφ = 0.100 rad at θ = 90° is a physical distance of",
+     "options": [
+      "3.00 m",
+      "0.100 m",
+      "0.0333 m",
+      "0.300 m"
+     ],
+     "answerIndex": 3,
+     "explanation": "ds = r sinθ dφ = 3.00 × 1 × 0.100 = 0.300 m.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "g_φφ in spherical coordinates is",
+     "options": [
+      "sin²θ",
+      "r² sin²θ",
+      "r²",
+      "Exactly one"
+     ],
+     "answerIndex": 1,
+     "explanation": "From ds² coefficient of dφ².",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "a_i b^i with a=(1,2), b=(3,4) (Cartesian) equals",
+     "options": [
+      "5",
+      "25",
+      "7",
+      "11"
+     ],
+     "answerIndex": 3,
+     "explanation": "1·3 + 2·4 = 11.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Which quantity is a true tensor?",
+     "options": [
+      "Curvature tensor",
+      "Partial derivative of a vector",
+      "Christoffel symbols",
+      "Coordinate basis alone"
+     ],
+     "answerIndex": 0,
+     "explanation": "Curvature transforms tensorially; Christoffel symbols do not.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Flat space in polar coordinates has curvature",
+     "options": [
+      "infinite at origin physically",
+      "equal to 1/r",
+      "zero",
+      "nonzero"
+     ],
+     "answerIndex": 2,
+     "explanation": "Coordinates are curved, space is flat; curvature tensor vanishes.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Free indices must satisfy what in a tensor equation?",
+     "options": [
+      "Never repeat",
+      "Match on both sides",
+      "Appear once, summed",
+      "Always be upper"
+     ],
+     "answerIndex": 1,
+     "explanation": "Free (unsummed) indices must be identical on both sides.",
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Polar Christoffel symbols",
+     "prompt": "Metric ds² = dr² + r²dθ². Compute Γʳ_θθ and Γ^θ_rθ.",
+     "solution": "Γʳ_θθ = −½ ∂_r g_θθ = −r. Γ^θ_rθ = (1/(2r²))∂_r g_θθ = 1/r. These give centrifugal and Coriolis-type terms.",
+     "rubric": "Uses metric formula, correct signs and factors.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Dot product invariance",
+     "prompt": "Show a_i b^i is coordinate independent given transformation rules.",
+     "solution": "a'_i = (∂xʲ/∂x'ⁱ)a_j and b'ⁱ = (∂x'ⁱ/∂xᵏ)bᵏ; product sums give δʲ_k a_j bᵏ = a_j bʲ using chain rule.",
+     "rubric": "Applies inverse Jacobian identity correctly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Distance on a sphere",
+     "prompt": "Two points at same θ=60°, φ differing by 0.200 rad, on sphere radius 1.00 m. Small-separation distance along φ?",
+     "solution": "ds ≈ R sinθ Δφ = 1.00 × 0.866 × 0.200 = 0.173 m. (Great-circle distance differs slightly for larger separations.)",
+     "rubric": "Scale factor applied, approximation noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "arfken-math-methods",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Spherical coordinates",
+    "description": "Sphere with r, θ, φ marked and local basis vectors, showing scale factors.",
+    "spec": "Sphere radius r; angles θ from z-axis, φ in xy-plane; basis e_r, e_θ, e_φ"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "arfken-math-methods",
+     "locator": "ch. 2"
+    },
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "ch. 2"
+    }
+   ]
+  },
+  {
+   "id": "probability-for-physics-distributions-expectation-gaussian-error",
+   "title": "Probability for physics: distributions, expectation, Gaussian/error statistics",
+   "entry": "Physics constantly deals with randomness: measurement noise, thermal motion, radioactive decay, quantum outcomes. Probability theory gives the rules: distributions describe outcomes, expectation and variance summarise them, and the Gaussian emerges whenever many small independent effects add. This unit builds those tools and connects them to error analysis and statistical mechanics. Mastering means, spreads and counting statistics here makes later laboratory and thermal physics far easier to interpret correctly.",
+   "study": [
+    {
+     "heading": "Distributions, expectation and variance",
+     "body": "A probability distribution assigns probabilities to outcomes, summing or integrating to one. Expectation value is the probability-weighted average, variance the mean squared deviation from it, and standard deviation its square root, in the same units as the quantity. For functions of a random variable, expectation averages the function over the distribution, and in general the average of a square exceeds the square of the average by exactly the variance. Independent variables have factorising joint distributions, zero covariance, and variances that add for sums. These definitions underlie everything from error bars to thermal averages, where expectation over microstates gives measurable macroscopic values. Covariance generalises variance to pairs of variables, and correlation normalises it, but correlation alone never establishes that one variable causes another.",
+     "equations": [
+      "\\langle f(x)\\rangle=\\int f(x)P(x)\\,dx,\\qquad \\sigma^{2}=\\langle x^{2}\\rangle-\\langle x\\rangle^{2}"
+     ]
+    },
+    {
+     "heading": "Discrete distributions: binomial and Poisson",
+     "body": "Counting successes in N independent trials with probability p each gives the binomial distribution, mean Np and variance Np(1−p). When events are rare and numerous with fixed mean rate, it becomes the Poisson distribution, mean and variance both equal to λ, describing radioactive decays in an interval, photon counts and shot noise. Poisson statistics set a floor on counting experiments: counting N events gives relative uncertainty 1/√N, so precision improves only as square root of counts. Detecting a small signal on a large background is limited by background fluctuation √B, a rule shaping experimental design across physics. Dead time in detectors distorts Poisson counting at high rates, because events arriving during processing are missed and the recorded distribution is no longer Poisson.",
+     "equations": [
+      "P(k)=\\frac{\\lambda^{k}e^{-\\lambda}}{k!},\\qquad \\langle k\\rangle=\\sigma^{2}=\\lambda,\\qquad \\frac{\\sigma_N}{N}=\\frac{1}{\\sqrt{N}}"
+     ]
+    },
+    {
+     "heading": "Gaussian distribution and central limit theorem",
+     "body": "The Gaussian, or normal, distribution is the bell curve fixed by mean and standard deviation, with about 68% of probability within one σ, 95% within two, 99.7% within three. The central limit theorem explains its ubiquity: sums of many independent contributions with finite variance approach Gaussian regardless of individual distributions, which is why measurement noise and thermal fluctuations are so often Gaussian. It also justifies σ/√N for means. Tails matter: a 5σ Gaussian fluctuation has probability around 3×10⁻⁷, the particle-physics discovery threshold, but real distributions often have heavier tails from systematics, making naive σ-counting overconfident. Confidence intervals from Gaussian assumptions should be checked against the actual residual distribution, especially in tails where discoveries are claimed. Sample means inherit this Gaussian shape, justifying standard error estimates in experiments.",
+     "equations": [
+      "P(x)=\\frac{1}{\\sqrt{2\\pi}\\sigma}\\exp\\left[-\\frac{(x-\\mu)^{2}}{2\\sigma^{2}}\\right]"
+     ]
+    },
+    {
+     "heading": "Continuous distributions in physics",
+     "body": "Maxwell–Boltzmann speeds, exponential decay times and Lorentzian spectral lines are continuous distributions with distinct shapes and tails. The exponential distribution is memoryless: a nucleus that has survived has the same decay probability in the next interval, giving constant half-life. Lorentzian tails fall as inverse square, so variance diverges and width is quoted as full width at half maximum instead. Uniform distributions model rounding and phase. Choosing the right family matters for fitting: assuming Gaussian errors for Poisson counts at low numbers biases results, and likelihood methods using the correct distribution are then required. Entropy in statistical mechanics is built from the probability distribution over microstates, so these definitions reappear as the foundation of thermodynamics. Width measures must match the distribution family being fitted to the data.",
+     "equations": [
+      "P(t)=\\frac{1}{\\tau}e^{-t/\\tau}\\ (t\\geq0),\\qquad \\langle t\\rangle=\\tau"
+     ]
+    },
+    {
+     "heading": "Inference: likelihood and Bayes preview",
+     "body": "Given data, likelihood is probability of the data as a function of parameters; maximum likelihood chooses parameters making observed data most probable, and for Gaussian errors this reproduces least squares. Bayesian inference multiplies likelihood by a prior and normalises, giving posterior probabilities for parameters, with credible intervals that answer the question experimenters usually ask. Priors must be stated and justified, especially where data are weak. Either framework demands the same care with systematics: no statistical machinery rescues a biased measurement, and quoting only statistical uncertainty when systematics dominate misleads however sophisticated the inference. Reporting a full posterior or likelihood curve, rather than only a point estimate, preserves information about asymmetry and parameter correlations for later combination. Transparent reporting of assumptions lets other researchers combine results with their own.",
+     "equations": [
+      "P(\\theta\\mid\\mathrm{data})\\propto P(\\mathrm{data}\\mid\\theta)\\,P(\\theta)"
+     ]
+    }
+   ],
+   "regime": "Gaussian and central-limit reasoning assume independent contributions with finite variance; correlated noise, heavy tails or rare-event dominance break them. Probability statements about parameters depend on inference framework and priors, which must be declared. Small samples need exact distributions rather than Gaussian approximations for reliable tail probabilities.",
+   "workedExample": {
+    "prompt": "A counter records 10000 decay events. Estimate the counting uncertainty and relative precision, and counts needed for 0.100% precision.",
+    "solution": "Poisson σ = √10000 = 100 counts, relative 100/10000 = 1.00%. For 0.100% need 1/√N = 0.00100, so N = 10⁶ counts.",
+    "answer": "σ = 100 counts (1.00%); need 1.00×10⁶ counts for 0.100%"
+   },
+   "commonErrors": [
+    "Using σ = √N for a quantity that is not a Poisson count, such as a weighted sum.",
+    "Quoting Gaussian tail probabilities when systematics give heavier tails.",
+    "Confusing standard deviation of data with standard error of the mean, σ/√N."
+   ],
+   "cards": [
+    {
+     "q": "Variance definition in expectation form?",
+     "a": "σ² = ⟨x²⟩ − ⟨x⟩².",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Poisson mean and variance relation?",
+     "a": "Both equal λ.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Fraction of Gaussian probability within ±1σ?",
+     "a": "About 68%.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Central limit theorem statement?",
+     "a": "Sums of many independent finite-variance variables approach Gaussian.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Relative counting uncertainty for N events?",
+     "a": "1/√N.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Memoryless distribution for decay times?",
+     "a": "Exponential distribution.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Maximum likelihood for Gaussian errors equals what?",
+     "a": "Least squares fitting.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Binomial variance for N trials, probability p?",
+     "a": "Np(1−p).",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Poisson mean λ = 25. Standard deviation is",
+     "options": [
+      "5.0",
+      "625",
+      "2.5",
+      "25"
+     ],
+     "answerIndex": 0,
+     "explanation": "σ = √λ = 5.0.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Gaussian μ=10, σ=2. Probability within 8 to 12 is about",
+     "options": [
+      "68%",
+      "95%",
+      "99.7%",
+      "50%"
+     ],
+     "answerIndex": 0,
+     "explanation": "That is μ ± 1σ, about 68%.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Mean of exponential distribution with τ = 3.0 s is",
+     "options": [
+      "6.0 s",
+      "3.0 s",
+      "1.5 s",
+      "0.33 s"
+     ],
+     "answerIndex": 1,
+     "explanation": "Mean equals τ for exponential decay times.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Independent X, Y each variance 4. Variance of X+Y is",
+     "options": [
+      "16",
+      "4",
+      "8",
+      "2"
+     ],
+     "answerIndex": 2,
+     "explanation": "Variances of independent variables add: 4+4=8.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Binomial N=100, p=0.50. Standard deviation of successes is",
+     "options": [
+      "50 successes exactly",
+      "10",
+      "5.0",
+      "25"
+     ],
+     "answerIndex": 2,
+     "explanation": "√(Np(1−p)) = √25 = 5.0.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Counting 400 events gives relative uncertainty",
+     "options": [
+      "20%",
+      "0.25%",
+      "2.5%",
+      "5.0%"
+     ],
+     "answerIndex": 3,
+     "explanation": "1/√400 = 1/20 = 5.0%.",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Signal on background",
+     "prompt": "Signal 100 counts on background 10000 counts (background known exactly). Significance?",
+     "solution": "Fluctuation of total ≈ √10100 ≈ 100.5, so signal is about 1σ: not significant. More counting time or background reduction needed.",
+     "rubric": "Uses √B fluctuation, compares signal with it, conclusion stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Central limit theorem",
+     "prompt": "Average 12 uniform(0,1) variables many times; check mean and standard deviation against theory.",
+     "solution": "Single uniform mean 0.5, variance 1/12. Mean of 12: mean 0.5, variance (1/12)/12=1/144, σ=0.0833, distribution near Gaussian. Simulation should match within sampling error.",
+     "rubric": "Seeded simulation, moments compared with theory.",
+     "code": "import random, statistics\nrandom.seed(11)\nvals=[sum(random.random() for _ in range(12))/12 for _ in range(100000)]\nprint(round(statistics.mean(vals),4), round(statistics.pstdev(vals),4))",
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Variance of a sum",
+     "prompt": "Show Var(X+Y)=Var(X)+Var(Y) for independent X, Y.",
+     "solution": "Var(X+Y)=⟨[(X−⟨X⟩)+(Y−⟨Y⟩)]²⟩ = Var(X)+Var(Y)+2⟨(X−⟨X⟩)(Y−⟨Y⟩)⟩. Independence makes cross term factor into zero means, so it vanishes.",
+     "rubric": "Expands square, uses independence for cross term.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-error-analysis",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram",
+    "description": "Distributions are treated analytically and by simulation in this unit.",
+    "spec": "none"
+   },
+   "codeExercise": {
+    "title": "Simulate Poisson counting",
+    "prompt": "With seed 5, simulate 100000 Poisson counts with mean 25 using a normal-free method or numpy if available; print mean and variance rounded to 2 decimals.",
+    "starter": "import random, math\nrandom.seed(5)\n# TODO: generate Poisson(25) samples, print mean and variance",
+    "expected": "Mean ≈ 25.00 and variance ≈ 25.00, within sampling fluctuation (about ±0.1)."
+   },
+   "sources": [
+    {
+     "id": "taylor-error-analysis",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "boas-math-methods",
+     "locator": "ch. 15"
+    }
+   ]
+  }
+ ]
+}

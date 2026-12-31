@@ -1,0 +1,182 @@
+{
+  "c": {
+    "name": "speed of light in vacuum",
+    "symbol": "c",
+    "value": 299792458,
+    "uncertainty": 0,
+    "unit": "m s^-1",
+    "exact": true,
+    "source": "SI defining constant, exact (BIPM SI Brochure 9th ed. 2019; NIST CODATA 2022)"
+  },
+  "h": {
+    "name": "Planck constant",
+    "symbol": "h",
+    "value": 6.62607015e-34,
+    "uncertainty": 0,
+    "unit": "J Hz^-1",
+    "exact": true,
+    "source": "SI defining constant, exact (BIPM SI Brochure 9th ed. 2019; NIST CODATA 2022)"
+  },
+  "hbar": {
+    "name": "reduced Planck constant",
+    "symbol": "\\hbar = h/(2\\pi)",
+    "value": 1.0545718176461565e-34,
+    "uncertainty": 0,
+    "unit": "J s",
+    "exact": true,
+    "source": "Exact derived value from SI defining constants (NIST CODATA 2022)"
+  },
+  "e": {
+    "name": "elementary charge",
+    "symbol": "e",
+    "value": 1.602176634e-19,
+    "uncertainty": 0,
+    "unit": "C",
+    "exact": true,
+    "source": "SI defining constant, exact (BIPM SI Brochure 9th ed. 2019; NIST CODATA 2022)"
+  },
+  "kB": {
+    "name": "Boltzmann constant",
+    "symbol": "k_B",
+    "value": 1.380649e-23,
+    "uncertainty": 0,
+    "unit": "J K^-1",
+    "exact": true,
+    "source": "SI defining constant, exact (BIPM SI Brochure 9th ed. 2019; NIST CODATA 2022)"
+  },
+  "NA": {
+    "name": "Avogadro constant",
+    "symbol": "N_A",
+    "value": 6.02214076e+23,
+    "uncertainty": 0,
+    "unit": "mol^-1",
+    "exact": true,
+    "source": "SI defining constant, exact (BIPM SI Brochure 9th ed. 2019; NIST CODATA 2022)"
+  },
+  "R": {
+    "name": "molar gas constant",
+    "symbol": "R = N_A k_B",
+    "value": 8.31446261815324,
+    "uncertainty": 0,
+    "unit": "J mol^-1 K^-1",
+    "exact": true,
+    "source": "Exact derived value from SI defining constants (NIST CODATA 2022)"
+  },
+  "G": {
+    "name": "Newtonian constant of gravitation",
+    "symbol": "G",
+    "value": 6.6743e-11,
+    "uncertainty": 1.5e-15,
+    "unit": "m^3 kg^-1 s^-2",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "me": {
+    "name": "electron mass",
+    "symbol": "m_e",
+    "value": 9.1093837139e-31,
+    "uncertainty": 2.8e-40,
+    "unit": "kg",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "mp": {
+    "name": "proton mass",
+    "symbol": "m_p",
+    "value": 1.67262192595e-27,
+    "uncertainty": 5.2e-37,
+    "unit": "kg",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "mn": {
+    "name": "neutron mass",
+    "symbol": "m_n",
+    "value": 1.67492750056e-27,
+    "uncertainty": 8.5e-37,
+    "unit": "kg",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "epsilon0": {
+    "name": "vacuum electric permittivity",
+    "symbol": "ε_0",
+    "value": 8.8541878188e-12,
+    "uncertainty": 1.4e-21,
+    "unit": "F m^-1",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "mu0": {
+    "name": "vacuum magnetic permeability",
+    "symbol": "μ_0",
+    "value": 1.25663706127e-06,
+    "uncertainty": 2e-16,
+    "unit": "N A^-2",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "alpha": {
+    "name": "fine-structure constant",
+    "symbol": "α",
+    "value": 0.0072973525643,
+    "uncertainty": 1.1e-12,
+    "unit": "1",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "alphaInverse": {
+    "name": "inverse fine-structure constant",
+    "symbol": "α^-1",
+    "value": 137.035999177,
+    "uncertainty": 2.1e-08,
+    "unit": "1",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "RydbergConstant": {
+    "name": "Rydberg constant",
+    "symbol": "R_∞",
+    "value": 10973731.568157,
+    "uncertainty": 1.2e-05,
+    "unit": "m^-1",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "sigma": {
+    "name": "Stefan-Boltzmann constant",
+    "symbol": "\\sigma = \\pi^2 k_B^4/(60 \\hbar^3 c^2)",
+    "value": 5.6703744191844294e-08,
+    "uncertainty": 0,
+    "unit": "W m^-2 K^-4",
+    "exact": true,
+    "source": "Exact derived value from SI defining constants (NIST CODATA 2022)"
+  },
+  "a0": {
+    "name": "Bohr radius",
+    "symbol": "a_0",
+    "value": 5.29177210544e-11,
+    "uncertainty": 8.2e-21,
+    "unit": "m",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "muB": {
+    "name": "Bohr magneton",
+    "symbol": "μ_B",
+    "value": 9.2740100657e-24,
+    "uncertainty": 2.9e-33,
+    "unit": "J T^-1",
+    "exact": false,
+    "source": "NIST CODATA 2022 recommended value (physics.nist.gov/constants)"
+  },
+  "electronVolt": {
+    "name": "electron volt (energy conversion)",
+    "symbol": "1 eV",
+    "value": 1.602176634e-19,
+    "uncertainty": 0,
+    "unit": "J",
+    "exact": true,
+    "source": "Exact derived value from SI defining constants (NIST CODATA 2022) — 1 eV = e × 1 V exactly"
+  }
+}

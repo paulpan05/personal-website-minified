@@ -16,11 +16,13 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
   mainSiteForHost,
   parentSiteForHost,
+  physicsHomeHref,
   writingHomeHref,
 } from '@/lib/study/hosts'
 import { SERIES_DEK, SERIES_TITLE } from '@/lib/writing/series'
@@ -157,6 +159,27 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Apologetics' },
     }
   }
+  if (isPhysicsHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Physics',
+      description:
+        'College physics from foundations to advanced theory: plain-English entry, derivations, computed diagrams, flashcards, quiz, practice, and lectures.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Physics',
+        description:
+          'College physics from foundations to advanced theory: plain-English entry, derivations, computed diagrams, flashcards, quiz, practice, and lectures.',
+        type: 'website',
+        images: [SITE_OG_IMAGE],
+      },
+      twitter: { card: 'summary', title: 'Physics' },
+    }
+  }
   if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
@@ -224,6 +247,8 @@ export default async function RootLayout({
           writingHomeHref={writingHomeHref(host)}
           apologeticsHost={isApologeticsHost(host)}
           apologeticsHomeHref={apologeticsHomeHref(host)}
+          physicsHost={isPhysicsHost(host)}
+          physicsHomeHref={physicsHomeHref(host)}
           travelHost={isTravelHost(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}

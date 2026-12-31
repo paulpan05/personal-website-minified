@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref, isWritingHost } from '@/lib/study/hosts'
+import { apologeticsHomeHref, etchHomeHref, isWritingHost, physicsHomeHref } from '@/lib/study/hosts'
 import { WritingPrivacy } from '@/components/Writing/WritingApp'
 import { writingPrivacyMetadata } from '@/lib/writing/metadata'
 import { NAV_ENTRIES } from '@/lib/study/sections'
@@ -58,10 +58,11 @@ export default async function Page() {
   const host = (await headers()).get('host') ?? ''
   const cooking = surface === 'cooking'
   const etch = surface === 'etch'
+  const physics = surface === 'physics'
   // Generic sections name the serving surface on Etch hosts; other
   // surfaces keep their existing "Study Hub" wording verbatim (the
   // account itself is shared and named Study Hub in the overview).
-  const app = etch ? 'Etch' : cooking ? 'Cooking' : 'Study Hub'
+  const app = etch ? 'Etch' : cooking ? 'Cooking' : physics ? 'Physics' : 'Study Hub'
   // Cooking hosts: recipe/local-storage sections first (the
   // cooking-relevant content), Study Hub account detour after.
   const recipeDataSection = (
@@ -107,6 +108,15 @@ export default async function Page() {
               and choosing to merge syncs progress across hosts and devices.
             </p>
           )}
+          {physics && (
+            <p>
+              Browser storage is per host: signed-out Physics progress
+              saved on this Physics host does not carry over to the
+              Physics host on the other domain, or to Study Hub.
+              Signing in and choosing to merge syncs progress across
+              hosts and devices.
+            </p>
+          )}
           <p>
             {cooking ? 'Cooking' : app} uses cookies needed for
             sign-in sessions and the Google sign-in flow. It does not
@@ -128,7 +138,9 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : '/'
+            : surface === 'physics'
+              ? physicsHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -137,7 +149,9 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : 'Study'
+              : surface === 'physics'
+                ? 'Physics'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -148,8 +162,8 @@ export default async function Page() {
             ['overview', 'Overview'],
             ['account-data', 'Account data'],
             ['google-sign-in', 'Google sign-in'],
-            ['study-data', etch ? 'Lesson progress data' : 'Study data'],
-            ...(etch ? [] : [['recipe-data', 'Recipe data']]),
+            ['study-data', etch ? 'Lesson progress data' : physics ? 'Physics progress data' : 'Study data'],
+            ...(etch || physics ? [] : [['recipe-data', 'Recipe data']]),
             ['browser-local', 'Browser-local data'],
             ['analytics', 'Analytics'],
             ['providers', 'Service providers'],
@@ -189,6 +203,16 @@ export default async function Page() {
               and sync unit progress, flashcard state, quiz attempts,
               and practice answers and rubric attempts.
             </p>
+          ) : surface === 'physics' ? (
+            <p>
+              Physics is a college physics study site. You can browse
+              units without an account, and progress saves in this
+              browser signed out. An account (shared with Study Hub)
+              is only needed to save and sync unit progress,
+              flashcard state, quiz attempts, practice answers and
+              rubric attempts, and lecture viewing progress across
+              devices and hosts.
+            </p>
           ) : (
             <>
             <p>
@@ -199,17 +223,18 @@ export default async function Page() {
               needed to save and sync progress across devices.
             </p>
             <p>
-              The same account also works on three sibling sites run by
+              The same account also works on four sibling sites run by
               the same owner: Cooking (recipes), Etch (visual
-              microlearning lessons), and Apologetics (apologetics
-              training). This policy covers all four; sections below say
-              which site they apply to.
+              microlearning lessons), Apologetics (apologetics
+              training), and Physics (college physics). This policy
+              covers all five; sections below say which site they
+              apply to.
             </p>
             </>
           )}
           <p>
             {cooking ? 'Cooking' : app} does not run advertising and{' '}
-{(cooking || etch) ? (
+{(cooking || etch || physics) ? (
             <>
             does not sell personal data, and the site itself adds no
             analytics or advertising scripts. Cloudflare, which hosts
@@ -275,7 +300,7 @@ export default async function Page() {
               Verification and password-reset records while those flows
               are active, and rate-limit counters used to limit abuse of
               sign-in, sign-up, and email endpoints
-            {etch ? '' : ', and code-judging endpoints'}.
+            {etch || physics ? '' : ', and code-judging endpoints'}.
             </li>
           </ul>
         </section>
@@ -289,7 +314,7 @@ export default async function Page() {
             <code>profile</code> scopes: typically your name, email
             address, email-verification status, and profile image. {app}{' '}
             uses this only to create or sign in to your{' '}
-            {etch ? 'Etch (shared Study Hub)' : 'Study Hub'} account and to link it to an existing account with the same
+            {etch ? 'Etch (shared Study Hub)' : physics ? 'Physics (shared Study Hub)' : 'Study Hub'} account and to link it to an existing account with the same
             verified email address. {app} does not request access to
             your Gmail, Drive, Calendar, or other Google data.
           </p>
@@ -300,7 +325,7 @@ export default async function Page() {
         </section>
 
         <section id="study-data">
-          <h2>{etch ? 'Lesson progress data' : 'Study data'}</h2>
+          <h2>{etch ? 'Lesson progress data' : physics ? 'Physics progress data' : 'Study data'}</h2>
           {etch ? (
             <p>
               When signed in, Etch stores the data needed to sync your
@@ -308,6 +333,19 @@ export default async function Page() {
               lesson resume position, daily-quiz attempts, and activity
               dates. The same shared account can also hold Study Hub
               study data if you use that site.
+            </p>
+          ) : physics ? (
+            <p>
+              When signed in, Physics stores the data needed to sync
+              your progress in a Cloudflare D1 database: unit
+              progress, flashcard state, quiz attempts, practice
+              answers and rubric attempts, saved drafts (including
+              code-exercise drafts), plan and other settings,
+              activity dates, and lecture viewing progress. Code you
+              write in code exercises is judged by you against the
+              stated expected output; it is not sent to a judging
+              service. The same shared account can also hold Study
+              Hub study data if you use that site.
             </p>
           ) : (
             <>
@@ -334,13 +372,13 @@ export default async function Page() {
           )}
         </section>
 
-        {!cooking && !etch ? recipeDataSection : null}
+        {!cooking && !etch && !physics ? recipeDataSection : null}
         {cooking ? null : localDataSection}
 
         <section id="analytics">
           <h2>Analytics</h2>
           <p>
-            {(cooking || etch)
+            {(cooking || etch || physics)
               ? 'Cloudflare may add its Web Analytics beacon to pages (a script from '
               : 'Pages load the Cloudflare Web Analytics beacon (a script from '}{' '}
             <code>static.cloudflareinsights.com</code>, added by Cloudflare
@@ -395,7 +433,7 @@ export default async function Page() {
             </a>{' '}
             from the email address on the account. Browser-local data can
             be deleted at any time by clearing site data for{' '}
-            {etch ? 'this Etch host' : 'the Study Hub domain'} in your
+            {etch ? 'this Etch host' : physics ? 'this Physics host' : 'the Study Hub domain'} in your
             browser.
           </p>
         </section>

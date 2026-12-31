@@ -1,0 +1,477 @@
+@use 'tokens' as *;
+
+// Physics surface: flat bordered cards, pill controls, blueprint
+// header. Equations scroll inside their own wrapper so a wide
+// display equation never widens the page at 390px.
+
+.physics-page {
+  max-width: $column;
+  margin: 0 auto;
+  padding: $gutter;
+  box-sizing: border-box;
+
+  section {
+    margin-block: $section-gap;
+  }
+
+  h2 {
+    margin-block: 0.75rem;
+  }
+
+  button {
+    font: inherit;
+    min-height: 2.75rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid $border;
+    border-radius: $pill;
+    background: $surface;
+    color: $text;
+    cursor: pointer;
+
+    &.active {
+      background: $accent;
+      color: $on-accent;
+      border-color: $accent;
+    }
+
+    &:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+  }
+}
+
+.physics-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-block: $section-gap;
+}
+
+.physics-eyebrow {
+  font-family: $font-meta;
+  color: $dim;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+}
+
+.physics-intro,
+.physics-prose {
+  max-width: 65ch;
+}
+
+.physics-meta {
+  font-family: $font-meta;
+  color: $dim;
+  font-size: 0.9rem;
+}
+
+.physics-badge {
+  display: inline-block;
+  margin-inline-start: 0.5rem;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background: $surface2;
+  color: $dim;
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  vertical-align: middle;
+}
+
+.physics-badge-done {
+  background: $teal-bg;
+  color: $teal;
+}
+
+.physics-badge-progress {
+  background: $amber-bg;
+  color: $amber;
+}
+
+.physics-plan-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: $gutter;
+  margin-block: $gutter;
+}
+
+.physics-plan-card,
+.physics-section-card,
+.physics-unit-card,
+.physics-practice-card,
+.physics-source {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  padding: $card-pad;
+}
+
+.physics-plan-toggle,
+.physics-grade-row,
+.physics-unit-progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-block: $gutter;
+}
+
+.physics-progress-line {
+  font-family: $font-meta;
+}
+
+.physics-continue {
+  font-weight: 700;
+}
+
+.physics-section-list,
+.physics-unit-cards,
+.physics-practice-list,
+.physics-source-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: $gutter;
+}
+
+.physics-unit-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.physics-breadcrumb {
+  font-family: $font-meta;
+  color: $dim;
+  margin-block: $gutter;
+  overflow-wrap: anywhere;
+}
+
+.physics-equation {
+  overflow-x: auto;
+  max-width: 100%;
+  padding: 0.5rem 0.25rem;
+  margin-block: 0.5rem;
+
+  .katex-display {
+    margin: 0;
+    padding: 0.25rem 0;
+  }
+}
+
+.physics-regime {
+  border: 1px solid $border;
+  border-inline-start: 4px solid $amber;
+  border-radius: $radius-sm;
+  background: $surface;
+  padding: $card-pad;
+}
+
+.physics-answer-line {
+  border: 1px solid $border;
+  border-inline-start: 4px solid $teal;
+  border-radius: $radius-sm;
+  background: $surface;
+  padding: 0.75rem $card-pad;
+  overflow-x: auto;
+}
+
+.physics-errors li {
+  margin-block: 0.35rem;
+  max-width: 65ch;
+}
+
+.physics-citations {
+  color: $dim;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.physics-check-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $gutter;
+  list-style: none;
+  padding: 0;
+}
+
+.physics-prev-next {
+  display: flex;
+  justify-content: space-between;
+  gap: $gutter;
+  margin-block: $section-gap;
+  flex-wrap: wrap;
+}
+
+.physics-lecture video {
+  max-width: 100%;
+  width: 100%;
+  border-radius: $radius-sm;
+  background: $surface2;
+}
+
+// Diagram (computed SVG; classes emitted by Diagram.tsx)
+.physics-diagram {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  padding: $card-pad;
+  margin-block: $section-gap;
+  color: $text;
+
+  figcaption {
+    color: $dim;
+    margin-top: 0.75rem;
+  }
+}
+
+.physics-diagram-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 640px;
+  margin-inline: auto;
+  color: $text;
+}
+
+.physics-diagram-axes,
+.physics-diagram-axis-line {
+  stroke: $dim;
+  stroke-width: 1.5;
+  fill: none;
+}
+
+.physics-diagram-curve {
+  stroke: $accent;
+  stroke-width: 2.5;
+  fill: none;
+}
+
+.physics-diagram-curve-alt {
+  stroke: $teal;
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 6 4;
+}
+
+.physics-diagram-arrow {
+  stroke: $accent;
+  stroke-width: 2;
+  fill: $accent;
+}
+
+.physics-diagram-arrow-alt {
+  stroke: $amber;
+  stroke-width: 2;
+  fill: $amber;
+}
+
+.physics-diagram-shape {
+  stroke: $accent;
+  stroke-width: 2;
+  fill: $surface2;
+}
+
+.physics-diagram-dot {
+  fill: $accent;
+}
+
+.physics-diagram-dot-alt {
+  fill: $amber;
+}
+
+.physics-diagram-sign,
+.physics-diagram-box-text,
+.physics-diagram-note {
+  fill: $text;
+  font-family: $font-meta;
+}
+
+.physics-diagram-spec {
+  margin-top: 0.5rem;
+  color: $dim;
+
+  summary {
+    cursor: pointer;
+    font-family: $font-meta;
+    font-size: 0.85rem;
+  }
+}
+
+// Cards / quiz / practice
+.physics-card-question,
+.physics-card-answer,
+.physics-quiz-question,
+.physics-practice-prompt,
+.physics-practice-solution {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background: $surface;
+  padding: $card-pad;
+  margin-block: $gutter;
+  overflow-x: auto;
+  overflow-wrap: anywhere;
+}
+
+.physics-card-answer {
+  border-inline-start: 4px solid $teal;
+}
+
+.physics-quiz-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: $section-gap;
+}
+
+.physics-quiz-options {
+  display: grid;
+  gap: 0.5rem;
+  margin-block: $gutter;
+
+  button {
+    text-align: start;
+    border-radius: $radius-sm;
+    overflow-x: auto;
+
+    &.chosen {
+      border-color: $accent;
+      background: $surface2;
+    }
+
+    &.correct {
+      border-color: $teal;
+      background: $teal-bg;
+    }
+
+    &.wrong {
+      border-color: $red;
+      background: $red-bg;
+    }
+  }
+}
+
+.physics-quiz-feedback {
+  border-inline-start: 4px solid $teal;
+  padding-inline-start: $card-pad;
+  overflow-x: auto;
+}
+
+.physics-answer-label {
+  display: block;
+  font-weight: 700;
+  margin-block: $gutter 0.35rem;
+}
+
+.physics-answer,
+.physics-code {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $surface;
+  color: $text;
+  padding: 0.75rem;
+  font: inherit;
+}
+
+.physics-code,
+.physics-code-block {
+  font-family: $font-meta;
+  overflow-x: auto;
+}
+
+.physics-code-block {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $surface2;
+  padding: $card-pad;
+}
+
+.physics-rubric {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+
+  label {
+    display: block;
+    border: 1px solid $border;
+    border-radius: $radius-sm;
+    background: $surface;
+    padding: 0.65rem 0.85rem;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+  }
+
+  input {
+    margin-inline-end: 0.5rem;
+    min-width: 1.1rem;
+    min-height: 1.1rem;
+  }
+}
+
+.physics-self-check {
+  display: block;
+  margin-block: $gutter;
+  cursor: pointer;
+
+  input {
+    margin-inline-end: 0.5rem;
+    min-width: 1.1rem;
+    min-height: 1.1rem;
+  }
+}
+
+.physics-code-expected {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $surface;
+  padding: $card-pad;
+  overflow-x: auto;
+  overflow-wrap: anywhere;
+}
+
+// Reference tables
+.physics-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  border: 1px solid $border;
+  border-radius: $radius;
+}
+
+.physics-table {
+  border-collapse: collapse;
+  width: 100%;
+  background: $surface;
+
+  th,
+  td {
+    text-align: start;
+    padding: 0.6rem 0.85rem;
+    border-bottom: 1px solid $border;
+    vertical-align: top;
+  }
+
+  th {
+    font-family: $font-meta;
+    color: $dim;
+    background: $surface2;
+  }
+}
+
+.physics-numeric {
+  font-family: $font-meta;
+  white-space: nowrap;
+}
+
+.physics-nav,
+.physics-footer {
+  .site-wordmark {
+    font-weight: 800;
+  }
+}

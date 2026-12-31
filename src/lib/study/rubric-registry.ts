@@ -10,18 +10,21 @@ import { DISTRIBUTED_RUBRICS } from '@/lib/study/distributed-deep/rubrics'
 import { AGENTIC_RUBRICS } from '@/lib/study/agentic-engineering/content'
 import { PLATFORM_RUBRICS } from '@/lib/study/agentic-platforms/content'
 import { APOLOGETICS_RUBRICS } from '@/lib/apologetics/content'
+import { PHYSICS_RUBRICS } from '@/lib/physics/rubrics'
 
 /**
  * Rubrics per section, client-safe (the practice UI renders criteria
  * and model answers; scoring is recomputed server-side from the
  * same data). Record<StudySection, …> so adding a registry section
  * fails compilation until its rubrics (possibly none) are wired.
- * Apologetics is an assessment section, not a StudySection (own
- * hosts, absent from Study nav/hub), but its conversation practice
- * uses the same rubric engine, so it is wired here too.
+ * Apologetics and Physics are assessment sections, not
+ * StudySections (own hosts, absent from Study nav/hub), but their
+ * practice uses the same rubric engine, so they are wired here
+ * too.
  */
 export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
   apologetics: PromptRubric[]
+  physics: PromptRubric[]
 } = {
   'system-design': SYSTEM_DESIGN_RUBRICS,
   dsa: [],
@@ -34,9 +37,10 @@ export const RUBRICS_BY_SECTION: Record<StudySection, PromptRubric[]> & {
   'agentic-engineering': AGENTIC_RUBRICS,
   'agentic-platforms': PLATFORM_RUBRICS,
   apologetics: APOLOGETICS_RUBRICS,
+  physics: PHYSICS_RUBRICS,
 }
 
-/** Sections whose practice is rubric-judged (Study + apologetics). */
+/** Sections whose practice is rubric-judged (Study + apologetics + physics). */
 export function sectionHasRubrics(section: string): boolean {
   return (RUBRICS_BY_SECTION[section as keyof typeof RUBRICS_BY_SECTION]?.length ?? 0) > 0
 }

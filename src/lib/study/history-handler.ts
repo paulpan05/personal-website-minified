@@ -39,21 +39,26 @@ export async function handleHistoryGet(request: Request): Promise<Response> {
     const type = params.get('type')
     const id = parseHistoryId(params.get('id'))
     const sectionParam = params.get('section')
-    // Apologetics rubric attempts share this history surface.
+    // Apologetics and Physics rubric attempts share this history
+    // surface (neither has judge submissions).
     const validSection =
       sectionParam === null ||
       isStudySection(sectionParam) ||
-      sectionParam === 'apologetics'
+      sectionParam === 'apologetics' ||
+      sectionParam === 'physics'
     if (
       (type !== 'submission' && type !== 'rubric') ||
       id === null ||
       !validSection ||
-      (type === 'submission' && sectionParam === 'apologetics')
+      (type === 'submission' &&
+        (sectionParam === 'apologetics' || sectionParam === 'physics'))
     ) {
       return Response.json({ error: 'unknown history item' }, { status: 400 })
     }
-    const section: StudySection | 'apologetics' | null =
-      isStudySection(sectionParam) || sectionParam === 'apologetics'
+    const section: StudySection | 'apologetics' | 'physics' | null =
+      isStudySection(sectionParam) ||
+      sectionParam === 'apologetics' ||
+      sectionParam === 'physics'
         ? sectionParam
         : null
     if (type === 'submission') {

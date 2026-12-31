@@ -1,0 +1,4603 @@
+{
+ "sectionIndex": 7,
+ "units": [
+  {
+   "id": "temperature-zeroth-law-thermal-expansion-thermometry",
+   "title": "Temperature, zeroth law, thermal expansion, thermometry",
+   "entry": "Temperature tells us which way energy will flow as heat when two objects touch, and when that flow stops. This unit explains how thermometers actually measure anything, why an absolute temperature scale is needed, and why bridges, rails, and precision instruments change size when warmed. The ideas sound elementary, but they set the language for all of thermodynamics: equilibrium, state variables, and careful distinction between a property of a system and energy in transit between systems.",
+   "study": [
+    {
+     "heading": "Thermal equilibrium and the zeroth law",
+     "body": "Two systems in thermal contact exchange energy until their macroscopic properties stop changing; they are then in thermal equilibrium. The zeroth law states that if system A is in equilibrium with B, and B with C, then A is in equilibrium with C. This transitivity is what makes temperature well defined: equilibrium classes can be labelled by a single number, and a thermometer is a small system whose readable property, such as resistance or gas pressure, settles into the class of the object it touches. Without the zeroth law, comparing temperatures measured at different times and places would have no logical foundation. Note that equilibrium here is thermal only; mechanical or chemical equilibrium are separate conditions that may or may not hold simultaneously. In practice, waiting for a thermometer reading to stabilise is waiting for exactly this equilibrium, and rushing it is a systematic error, not merely imprecision in reading the scale.",
+     "equations": [
+      "A\\sim B,\\ B\\sim C\\ \\Rightarrow\\ A\\sim C"
+     ]
+    },
+    {
+     "heading": "Absolute temperature and the kelvin",
+     "body": "Celsius and Fahrenheit scales are anchored to particular substances and events, whereas thermodynamics needs a scale whose zero is physical. The kelvin is defined in the SI by fixing the Boltzmann constant k exactly, so one kelvin corresponds to a definite increment of thermal energy kT. Absolute zero, T = 0, is the limit in which a classical system would have no thermal motion; real systems approach it only asymptotically, and quantum zero-point energy remains. Ratios of temperatures, efficiencies, and gas-law calculations require kelvin: doubling a Celsius reading does not double thermal energy, but doubling T in kelvin does double kT. Temperature differences, by contrast, are numerically equal in kelvin and degrees Celsius. Negative temperatures occur in special bounded-energy systems such as inverted spin populations, where they are hotter than any positive temperature; they do not mean colder than absolute zero.",
+     "equations": [
+      "T/\\mathrm{K}=t/^{\\circ}\\mathrm{C}+273.15",
+      "k=1.380649\\times10^{-23}\\ \\mathrm{J\\,K^{-1}}\\ \\text{(exact)}"
+     ]
+    },
+    {
+     "heading": "Thermometers and their ranges",
+     "body": "Every thermometer exploits a property that varies monotonically and reproducibly with temperature: liquid expansion, electrical resistance, thermoelectric voltage, gas pressure at fixed volume, or emitted radiation. A constant-volume gas thermometer is the conceptual standard at moderate temperatures because, extrapolated to zero density, different gases agree on one scale. Platinum resistance thermometers give precise, stable readings over wide ranges; thermocouples are rugged and fast but need a reference junction; radiation pyrometers work without contact for very hot or distant objects. Calibration against fixed points, such as the triple point of water, ties each instrument to the kelvin. Choosing a thermometer means matching range, resolution, response time, and disturbance of the sample. Self-heating is a subtle trap: measuring current through a resistance thermometer warms it, so precision work extrapolates readings to zero measuring power or uses very small currents.",
+     "equations": [
+      "pV=nRT\\quad (V\\ \\text{fixed}\\Rightarrow p\\propto T)"
+     ]
+    },
+    {
+     "heading": "Linear and volume thermal expansion",
+     "body": "Most solids expand when heated because atomic vibrations are anharmonic: atoms sit in asymmetric potential wells, so larger oscillation amplitude shifts the mean separation outward. For small changes the fractional length change is proportional to the temperature change, with coefficient alpha. An isotropic solid then has volume coefficient beta approximately 3 alpha, since each of three perpendicular dimensions grows by the same fraction. Liquids usually expand more than solids, which is why liquid-in-glass thermometers work, and gases at constant pressure expand most of all. Expansion is a materials property, not a universal law: it varies with temperature, crystal direction, and phase, and a few materials contract over some ranges. Invar and similar alloys exploit compensating magnetic effects to achieve near-zero expansion, while fused silica and silicon carbide serve where dimensional stability must survive large temperature swings.",
+     "equations": [
+      "\\Delta L=\\alpha L_0\\Delta T",
+      "\\beta\\approx3\\alpha\\ \\text{(isotropic solid)}"
+     ]
+    },
+    {
+     "heading": "Thermal stress and engineering consequences",
+     "body": "If expansion is prevented, the would-be strain becomes stress. A rod clamped at both ends and heated develops compressive stress of order E alpha Delta T, where E is Young's modulus; for steel this can reach hundreds of megapascals over a 100 K rise, enough to buckle rails or crack concrete. Engineers therefore leave expansion joints in bridges and pipelines, use bimetallic strips that bend predictably for thermostats, and match expansion coefficients when bonding materials, as in glass-to-metal seals. In precision metrology, even a 1 K drift moves a metre of steel by about ten micrometres, so temperature control or low-expansion alloys are essential. Expansion is small per kelvin but relentless. Differential expansion also drives unwanted bending in layered structures, from bimetallic thermostats used deliberately to warped circuit boards and delaminating coatings when coefficients are badly matched.",
+     "equations": [
+      "\\sigma\\approx E\\alpha\\Delta T\\ \\text{(fully constrained)}"
+     ]
+    }
+   ],
+   "regime": "Linear expansion with constant alpha is valid for small temperature changes away from phase transitions; alpha itself drifts with temperature, so wide ranges need alpha(T) integrated. Near absolute zero alpha tends to zero. Anomalous cases such as water below 4 degrees Celsius, rubber, and negative-expansion materials break the simple picture and must be treated with measured data.",
+   "workedExample": {
+    "prompt": "A steel rail segment is 2.00 m long at 20 degrees Celsius. Taking alpha = 12 x 10^-6 per K for steel, how much longer is it at 70 degrees Celsius?",
+    "solution": "Delta T = 50 K. Delta L = alpha L0 Delta T = (12 x 10^-6 K^-1)(2.00 m)(50 K) = 1.20 x 10^-3 m. The fractional change is only 6.0 x 10^-4, yet over a kilometre of rail this scales to 0.60 m, hence expansion gaps.",
+    "answer": "1.20 mm longer"
+   },
+   "commonErrors": [
+    "Using Celsius values in ratios or gas-law formulas instead of kelvin.",
+    "Saying an object 'contains heat' — heat is energy transferred, temperature is a state property.",
+    "Applying beta = 3 alpha to anisotropic crystals or to liquids and gases without justification."
+   ],
+   "cards": [
+    {
+     "q": "State the zeroth law.",
+     "a": "If A and B are each in thermal equilibrium with C, then A and B are in thermal equilibrium with each other; this makes temperature well defined.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "Why must thermodynamic formulas use kelvin?",
+     "a": "Because they involve ratios or absolute thermal energy kT; only the kelvin has a physical zero. Differences are the same in K and degrees Celsius.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "How is the kelvin defined in the SI?",
+     "a": "By fixing the Boltzmann constant k = 1.380649 x 10^-23 J/K exactly.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "What property does a constant-volume gas thermometer use?",
+     "a": "Pressure, which is proportional to T at fixed volume and amount; extrapolated to zero density all gases agree.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "Write the linear expansion law.",
+     "a": "Delta L = alpha L0 Delta T, with alpha the linear expansion coefficient.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "Why do solids expand on heating?",
+     "a": "Anharmonic atomic potentials: larger vibrational amplitude shifts mean atomic separation outward.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "Relation between volume and linear coefficients for an isotropic solid?",
+     "a": "beta is approximately 3 alpha.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "Estimate thermal stress in a fully constrained rod.",
+     "a": "sigma approximately E alpha Delta T, which for steel over 100 K is of order 10^8 Pa.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A temperature rises from 20 to 40 degrees Celsius. By what factor does kT increase?",
+     "options": [
+      "4.00",
+      "1.50",
+      "2.00",
+      "1.07"
+     ],
+     "answerIndex": 3,
+     "explanation": "T goes 293 K to 313 K, ratio 313/293 = 1.07, not 2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "A 1.00 m aluminium bar (alpha = 24 x 10^-6/K) warms by 25 K. Its length increase is",
+     "options": [
+      "0.60 mm",
+      "1.20 mm",
+      "0.30 mm",
+      "2.40 mm"
+     ],
+     "answerIndex": 0,
+     "explanation": "Delta L = 24e-6 x 1.00 x 25 = 0.60 mm.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "The zeroth law is needed in order to",
+     "options": [
+      "define heat flow between bodies",
+      "define temperature",
+      "conserve energy",
+      "define entropy"
+     ],
+     "answerIndex": 1,
+     "explanation": "Transitivity of thermal equilibrium lets equilibrium classes be labelled by one number, temperature.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "Which thermometer suits a distant molten-metal surface?",
+     "options": [
+      "Radiation pyrometer",
+      "Platinum resistance",
+      "Constant-volume gas",
+      "Mercury-in-glass"
+     ],
+     "answerIndex": 0,
+     "explanation": "Only radiation pyrometry works without contact at such temperatures.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "An isotropic solid has alpha = 10 x 10^-6/K. Its volume coefficient beta is about",
+     "options": [
+      "40 x 10^-6/K",
+      "30 x 10^-6/K",
+      "10 x 10^-6/K",
+      "20 x 10^-6/K"
+     ],
+     "answerIndex": 1,
+     "explanation": "beta approximately 3 alpha for an isotropic solid.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "q": "Water at 2 degrees Celsius is warmed to 4 degrees Celsius at constant pressure. It",
+     "options": [
+      "freezes partly",
+      "expands steadily upward",
+      "contracts slightly",
+      "boils at once"
+     ],
+     "answerIndex": 2,
+     "explanation": "Water has maximum density near 4 degrees Celsius, an anomalous contraction on warming below it.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Expansion gap design",
+     "prompt": "A 30.0 m concrete bridge deck (alpha = 12 x 10^-6/K) must tolerate -20 to 40 degrees Celsius. What total gap movement must the joints absorb?",
+     "solution": "Delta T = 60 K; Delta L = 12e-6 x 30.0 x 60 = 0.0216 m = 21.6 mm total movement.",
+     "rubric": "Correct law, kelvin-equivalent difference, units and a sensible engineering comment.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Volume coefficient",
+     "prompt": "Derive beta = 3 alpha for an isotropic cube, keeping only first order in alpha Delta T.",
+     "solution": "V = L^3(1+alpha Delta T)^3 approximately V0(1+3 alpha Delta T), so beta = 3 alpha; neglected terms are order (alpha Delta T)^2.",
+     "rubric": "Binomial expansion shown; approximation order stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Thermometer choice",
+     "prompt": "A lab must measure a stirred bath near 80 degrees Celsius to 0.01 K, and a furnace near 1500 K to 5 K. Choose instruments and justify.",
+     "solution": "Platinum resistance thermometer for the bath (precise, stable, immersible); radiation pyrometer for the furnace (non-contact, survives). Thermocouple acceptable for furnace with reference junction.",
+     "rubric": "Choices matched to range/precision/contact constraints with reasons.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., kelvin definition"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Length versus temperature",
+    "description": "Plot fractional length change for steel, aluminium and a low-expansion alloy over -50 to 150 degrees Celsius.",
+    "spec": "x: T (deg C); y: Delta L/L0; lines slope alpha = 12, 24, 1.5 x 10^-6/K"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "bipm-si",
+     "locator": "9th ed., kelvin definition"
+    }
+   ]
+  },
+  {
+   "id": "heat-work-first-law-calorimetry-heat-capacities",
+   "title": "Heat, work, first law, calorimetry, heat capacities",
+   "entry": "Energy accounting is the backbone of thermodynamics. This unit separates two ways energy crosses a system's boundary, heat and work, from the energy stored inside, and states the first law that ties them together. You will learn to measure heat flows with calorimeters, to use heat capacities that depend on the path taken, and to keep sign conventions straight, because most errors in thermal physics are bookkeeping errors rather than deep misunderstandings.",
+   "study": [
+    {
+     "heading": "Systems, surroundings, and state functions",
+     "body": "Thermodynamics begins by drawing a boundary. The system is what we study; everything else is the surroundings. State variables such as pressure, volume, temperature, and internal energy U describe the system at an instant and depend only on its state, not on how it got there: they are state functions. Heat Q and work W are different in kind: they describe energy in transit across the boundary during a process, so their values depend on the path. A system does not contain heat or work, just as a bank account does not contain deposits; it contains a balance, here U. Keeping this distinction explicit prevents most sign and concept errors. Choosing the system boundary is a modelling decision with consequences: include the calorimeter cup in the system and its heat capacity is internal, exclude it and it is a correction term.",
+     "equations": [
+      "U=U(\\text{state}),\\qquad Q,W\\ \\text{path-dependent}"
+     ]
+    },
+    {
+     "heading": "The first law and sign conventions",
+     "body": "The first law is energy conservation for thermal systems: the change in internal energy equals heat added to the system minus work done by the system. Physics texts usually write Delta U = Q - W with W the work done by the system; chemistry often writes Delta U = Q + W with W done on the system. Both are correct once declared, and mixing them mid-problem is the classic error. For a gas expanding against a piston, work done by the system is the integral of p dV, the area under the p-V curve. In a cyclic process the system returns to its start, Delta U = 0, and net heat in equals net work out, the basis of every engine. The same accounting underlies chemical energy balances, where reaction enthalpy at constant pressure and internal-energy change at constant volume differ by the p Delta V term for gases produced or consumed.",
+     "equations": [
+      "\\Delta U=Q-W_{\\text{by}}",
+      "W_{\\text{by}}=\\int p\\,dV"
+     ]
+    },
+    {
+     "heading": "Heat transfer mechanisms",
+     "body": "Heat flows by conduction through matter, convection carried by moving fluid, and radiation as electromagnetic waves. Conduction follows Fourier's law: heat current proportional to area and temperature gradient, with thermal conductivity a material property. Convection depends on fluid motion and geometry and is usually summarised by an empirical heat-transfer coefficient. Radiation needs no medium; every surface emits according to its temperature and emissivity, treated fully in the radiation unit. Real problems often combine mechanisms, and insulation design is about adding thermal resistances in series. In calorimetry the goal is the opposite: suppress all three so measured temperature changes reflect only the intended exchange. Thermal resistance networks, conduction through walls in series with convection films, let building and electronics engineers estimate heat leaks with the same algebra as electrical resistor networks.",
+     "equations": [
+      "\\frac{dQ}{dt}=-\\kappa A\\frac{dT}{dx}"
+     ]
+    },
+    {
+     "heading": "Calorimetry",
+     "body": "A calorimeter measures heat by letting it change the temperature of a known thermal mass. In a coffee-cup calorimeter at constant pressure, heat released by a reaction warms solution and cup; in a bomb calorimeter at constant volume, no expansion work is done, so the heat measured equals Delta U directly. Good calorimetry accounts for the heat capacity of the vessel itself, stirring work, and losses to the room, often by extrapolating temperature-time curves back to the mixing instant. Phase changes are measured the same way: energy goes into latent heat at fixed temperature rather than raising it. Calorimetry is how heat capacities, reaction energies, and latent heats in tables were originally obtained. Differential scanning calorimetry extends the idea, measuring heat flow needed to ramp sample and reference together, revealing glass transitions, melting, and reaction enthalpies from peak areas.",
+     "equations": [
+      "Q_{\\text{lost}}+Q_{\\text{gained}}=0\\ \\text{(adiabatic)}",
+      "Q_V=\\Delta U,\\qquad Q_p=\\Delta H"
+     ]
+    },
+    {
+     "heading": "Heat capacities and latent heat",
+     "body": "Heat capacity C = dQ/dT depends on the path: at constant volume all heat raises U, while at constant pressure some heat does expansion work, so Cp exceeds Cv for gases. Specific heat is per unit mass, molar heat capacity per mole. For solids near room temperature the Dulong-Petit value near 3R per mole of atoms is a useful benchmark; water's unusually large specific heat, about 4186 J per kg per K, moderates climates and makes it a good coolant. During a phase change temperature stays fixed while latent heat L per unit mass or mole is absorbed or released, so effective heat capacity is formally infinite there. Heat capacity anomalies near phase transitions, such as lambda peaks, are themselves data: their shape encodes critical exponents and distinguishes transition types beyond simple latent-heat jumps.",
+     "equations": [
+      "C_V=\\left(\\frac{\\partial U}{\\partial T}\\right)_V,\\qquad C_p-C_V=R\\ \\text{(ideal gas, per mole)}",
+      "Q=mL\\ \\text{(phase change)}"
+     ]
+    }
+   ],
+   "regime": "The first law itself is exact; approximations enter through idealised boundaries. Perfect insulation, reversible p dV work, and temperature-independent heat capacities are modelling choices. Fast processes may have no well-defined uniform temperature or pressure, so state variables and p-V areas lose meaning until equilibrium is restored; shock and turbulence need fuller descriptions.",
+   "workedExample": {
+    "prompt": "A gas absorbs 500 J of heat and does 200 J of work pushing a piston. What is Delta U? Then it is compressed back to its original state with 150 J of work done on it; how much heat flows, and which way?",
+    "solution": "Delta U = Q - W_by = 500 - 200 = +300 J. Returning to the original state needs Delta U = -300 J. With W_by = -150 J, Q = Delta U + W_by = -450 J, so 450 J of heat leaves the gas. Over the cycle net heat in is 50 J and net work out is 50 J, as required.",
+    "answer": "Delta U = +300 J; then 450 J of heat is expelled"
+   },
+   "commonErrors": [
+    "Mixing the physics (W by system) and chemistry (W on system) sign conventions in one problem.",
+    "Treating Q or W as state functions that a system contains.",
+    "Using Cp where the process is at constant volume, or forgetting the calorimeter's own heat capacity."
+   ],
+   "cards": [
+    {
+     "q": "State the first law (physics convention).",
+     "a": "Delta U = Q - W_by: internal energy change equals heat in minus work done by the system.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Why are Q and W not state functions?",
+     "a": "They describe energy crossing the boundary during a process and depend on the path, unlike U, p, V, T.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Work done by a gas in a quasi-static change?",
+     "a": "W = integral of p dV, the area under the p-V curve.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What does a bomb calorimeter measure directly?",
+     "a": "Heat at constant volume, which equals Delta U since no expansion work is done.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Why is Cp greater than Cv for a gas?",
+     "a": "At constant pressure some heat does expansion work, so more heat is needed per kelvin.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Cp - Cv for one mole of ideal gas?",
+     "a": "R, the gas constant.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Define latent heat.",
+     "a": "Energy per unit mass (or mole) absorbed or released in a phase change at constant temperature, Q = mL.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "In a cyclic process, net heat and net work satisfy what?",
+     "a": "They are equal, since Delta U = 0 over a cycle.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A system absorbs 800 J of heat while 300 J of work is done on it. Delta U is",
+     "options": [
+      "-0.500 kJ",
+      "+0.800 kJ",
+      "+1.100 kJ",
+      "+0.500 kJ"
+     ],
+     "answerIndex": 2,
+     "explanation": "Delta U = Q - W_by = 800 - (-300) = +1100 J.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Which quantity is a state function?",
+     "options": [
+      "Heat current",
+      "Heat transferred Q",
+      "Work W",
+      "Internal energy U"
+     ],
+     "answerIndex": 3,
+     "explanation": "U depends only on the state; Q and W are path-dependent transfers.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "0.500 kg of water (c = 4186 J/kg/K) warms by 10.0 K. Heat absorbed is about",
+     "options": [
+      "2.09 kJ",
+      "4.19 kJ",
+      "20.9 kJ",
+      "41.9 kJ"
+     ],
+     "answerIndex": 2,
+     "explanation": "Q = mc Delta T = 0.500 x 4186 x 10.0 = 20.9 kJ.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "A gas expands at constant pressure 2.00 x 10^5 Pa from 1.00 to 3.00 litres. Work done by the gas is",
+     "options": [
+      "0.600 kJ",
+      "0.400 kJ",
+      "0.100 kJ",
+      "0.200 kJ"
+     ],
+     "answerIndex": 1,
+     "explanation": "W = p Delta V = 2.00e5 x 2.00e-3 = 400 J.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Melting ice at 0 degrees Celsius while heat flows in, its temperature",
+     "options": [
+      "rises slowly",
+      "falls slightly",
+      "oscillates",
+      "stays fixed"
+     ],
+     "answerIndex": 3,
+     "explanation": "Energy goes into latent heat of fusion at constant temperature.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "For an ideal gas, Cp exceeds Cv per mole by",
+     "options": [
+      "R",
+      "3R/2",
+      "2R",
+      "R/2"
+     ],
+     "answerIndex": 0,
+     "explanation": "Cp - Cv = R per mole for an ideal gas.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Mixing calorimetry",
+     "prompt": "0.200 kg of metal at 100 degrees Celsius is dropped into 0.500 kg of water at 20.0 degrees Celsius in an insulated cup of negligible heat capacity; equilibrium is 23.0 degrees Celsius. Find the metal's specific heat (water c = 4186 J/kg/K).",
+     "solution": "Heat gained by water = 0.500 x 4186 x 3.0 = 6279 J. Metal loses m c (77 K): c = 6279/(0.200 x 77) = 408 J/kg/K.",
+     "rubric": "Energy balance set up with signs, vessel assumption stated, units carried.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Cycle bookkeeping",
+     "prompt": "A cycle has three legs with (Q, W_by) = (600, 200), (-100, 0), (-300, -400) joules. Verify the first law over the cycle and find net work.",
+     "solution": "Delta U legs: 400, -100, 100 J; sum 400 J, not zero, so data are inconsistent for a true cycle unless a leg is missing; net W_by = -200 J, net Q = 200 J.",
+     "rubric": "Recognises Delta U must vanish over a cycle and flags inconsistency rather than forcing numbers.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Cp - Cv = R",
+     "prompt": "Derive Cp - Cv = R per mole for an ideal gas from the first law and pV = RT.",
+     "solution": "At constant p, dQ = dU + p dV; U depends only on T so dU = Cv dT; p dV = R dT per mole; hence Cp = Cv + R.",
+     "rubric": "Uses U(T) only for ideal gas and states per-mole basis.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "process",
+    "title": "Energy flow across a boundary",
+    "description": "Diagram of system boundary with heat in, work out, and internal energy change labelled for a piston-cylinder.",
+    "spec": "Boxes/arrows: Q into system, W_by out, Delta U = Q - W_by"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 3"
+    },
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "ideal-gas-kinetic-preview-thermodynamic-processes-pv-diagrams",
+   "title": "Ideal gas, kinetic preview, thermodynamic processes & PV diagrams",
+   "entry": "A dilute gas is the simplest substance in thermodynamics and the testing ground for every general idea. This unit builds the ideal-gas law, peeks at the molecular motion behind pressure and temperature, and classifies the standard processes drawn on pressure-volume diagrams. Mastering these curves, isothermal, adiabatic, isobaric, isochoric, gives you the vocabulary in which engines, refrigerators, and atmospheric physics are all described.",
+   "study": [
+    {
+     "heading": "The ideal-gas law and its limits",
+     "body": "An ideal gas obeys pV = nRT, combining Boyle's, Charles's, and Avogadro's empirical laws. Here n is amount in moles, R the gas constant, and T absolute temperature. Equivalently pV = NkT with N molecules. The model assumes point particles with no interactions except elastic collisions, an excellent approximation for dilute gases far from condensation. Deviations grow at high pressure and low temperature, where molecular volume and attractions matter; the van der Waals unit quantifies this. Amount, pressure, volume, and temperature are not independent: fixing any two of p, V, T for given n fixes the third, so a gas state is a point on a p-V diagram. Partial pressures add for ideal-gas mixtures, Dalton's law, because each species contributes impacts independently; this underlies humidity, diving gas, and atmospheric calculations throughout applied physics.",
+     "equations": [
+      "pV=nRT=NkT",
+      "R=8.314462618\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}"
+     ]
+    },
+    {
+     "heading": "Kinetic preview: pressure and temperature",
+     "body": "Kinetic theory derives pressure from molecular impacts on walls: p equals one third of mass density times mean square speed. Comparing with pV = NkT shows average translational kinetic energy per molecule is (3/2)kT, so temperature measures mean molecular kinetic energy. Speeds follow a Maxwell-Boltzmann distribution, developed later; root-mean-square speed scales as sqrt(T/m), so light gases move faster at the same temperature. This microscopic picture explains why U of an ideal gas depends only on T: with no intermolecular potential energy, internal energy is just summed molecular kinetic (and internal rotational/vibrational) energy. It also predicts effusion rates and, with collisions included, diffusion and viscosity. Effusion through a small hole separates isotopes slightly because lighter molecules escape faster at equal temperature, a principle once used at industrial scale for uranium enrichment.",
+     "equations": [
+      "p=\\tfrac{1}{3}\\rho\\langle v^2\\rangle",
+      "\\left\\langle\\tfrac{1}{2}mv^2\\right\\rangle=\\tfrac{3}{2}kT",
+      "v_{\\mathrm{rms}}=\\sqrt{3RT/M}"
+     ]
+    },
+    {
+     "heading": "Isothermal and isochoric processes",
+     "body": "In an isothermal process T is constant, so for an ideal gas Delta U = 0 and heat in exactly balances work out. The p-V curve is a hyperbola p = nRT/V, and work is nRT ln(V2/V1), positive in expansion. Slow expansion in contact with a reservoir approximates this. In an isochoric process volume is fixed, no boundary work is done, and heat equals Delta U = n Cv Delta T; the p-V path is vertical. Constant-volume heating is what a bomb calorimeter imposes. Comparing the two shows why path matters: reaching the same temperature change can involve very different heat and work depending on constraints. Free expansion into vacuum is the limiting non-quasi-static case: no work, no heat in insulation, yet entropy rises, previewing why path and reversibility must be tracked separately.",
+     "equations": [
+      "W_{\\text{iso}}=nRT\\ln\\frac{V_2}{V_1}",
+      "Q_V=nC_V\\Delta T"
+     ]
+    },
+    {
+     "heading": "Isobaric and adiabatic processes",
+     "body": "At constant pressure the p-V path is horizontal, work is p Delta V, and heat is n Cp Delta T, part raising U and part doing work. In an adiabatic process no heat flows, Q = 0, so work is paid from internal energy and expansion cools the gas. For a reversible adiabatic change of an ideal gas, pV^gamma is constant and T V^(gamma-1) is constant, with gamma = Cp/Cv, about 5/3 for monatomic and 7/5 for diatomic gases near room temperature. Adiabatic curves are steeper than isotherms on a p-V diagram. Rapid compressions, sound waves, and rising air parcels are approximately adiabatic. Diesel ignition exploits adiabatic compression heating: air compressed roughly twentyfold reaches temperatures where injected fuel ignites without a spark, illustrating the same T-V relation quantitatively.",
+     "equations": [
+      "pV^{\\gamma}=\\text{const}\\quad(\\text{reversible adiabatic})",
+      "TV^{\\gamma-1}=\\text{const}",
+      "\\gamma=C_p/C_V"
+     ]
+    },
+    {
+     "heading": "Reading p-V diagrams",
+     "body": "A p-V diagram turns processes into geometry: area under a curve is work done by the gas, enclosed area of a cycle is net work, clockwise cycles are engines and anticlockwise cycles are refrigerators or heat pumps. Steeper curves through a point are adiabats, shallower ones isotherms. Combining legs, one can compute Q, W, and Delta U for each leg using the special-process formulas and check that Delta U sums to zero around a cycle. Real engines approximate idealised cycles of these legs; the diagram is where efficiency claims become visible and where impossible cycles, violating the second law, can be spotted before any algebra. Always check which quantity is held fixed before choosing a formula; most p-V errors come from applying an isothermal result to an adiabatic leg or confusing enclosed area sign.",
+     "equations": [
+      "W_{\\text{net}}=\\oint p\\,dV=\\text{enclosed area}"
+     ]
+    }
+   ],
+   "regime": "Ideal-gas results require dilute gas, far from liquefaction, and quasi-static changes so p and T are uniform. Adiabatic relations pV^gamma = const additionally require reversibility; free expansion is adiabatic but not reversible and does not follow them. Heat capacities vary with temperature when rotational or vibrational modes freeze out or activate.",
+   "workedExample": {
+    "prompt": "0.500 mol of ideal gas at 300 K occupies 0.0100 m^3. Find its pressure, then the work it does expanding isothermally to twice the volume.",
+    "solution": "p = nRT/V = (0.500)(8.314)(300)/0.0100 = 1.25 x 10^5 Pa. Isothermal work W = nRT ln 2 = (0.500)(8.314)(300)(0.693) = 864 J. Delta U = 0, so 864 J of heat must flow in during the expansion.",
+    "answer": "p = 125 kPa; W = 864 J"
+   },
+   "commonErrors": [
+    "Using Celsius in pV = nRT or in adiabatic temperature ratios.",
+    "Applying pV^gamma = const to free expansion or other irreversible adiabatic changes.",
+    "Forgetting that isothermal Delta U = 0 holds for an ideal gas, not for every substance."
+   ],
+   "cards": [
+    {
+     "q": "Write the ideal-gas law in both forms.",
+     "a": "pV = nRT = NkT.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Mean translational kinetic energy per molecule?",
+     "a": "(3/2)kT, so temperature measures mean molecular kinetic energy.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Work in isothermal expansion of an ideal gas?",
+     "a": "W = nRT ln(V2/V1); Delta U = 0 so Q = W.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Reversible adiabatic relations?",
+     "a": "pV^gamma = const and T V^(gamma-1) = const, gamma = Cp/Cv.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Gamma for monatomic and diatomic ideal gases near room temperature?",
+     "a": "About 5/3 and 7/5 respectively.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What does enclosed p-V area represent?",
+     "a": "Net work per cycle; clockwise is an engine, anticlockwise a refrigerator.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Why does ideal-gas U depend only on T?",
+     "a": "No intermolecular potential energy; U is summed molecular kinetic/internal energy set by T.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Root-mean-square molecular speed?",
+     "a": "v_rms = sqrt(3RT/M) with M molar mass.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "1.00 mol of ideal gas at 300 K in 0.0249 m^3 has pressure about",
+     "options": [
+      "0.200 MPa",
+      "0.0500 MPa",
+      "0.100 MPa",
+      "0.150 MPa"
+     ],
+     "answerIndex": 2,
+     "explanation": "p = RT/V = 8.314 x 300/0.0249 approx 100 kPa.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "In isothermal expansion of an ideal gas, Delta U is",
+     "options": [
+      "path-set",
+      "zero",
+      "positive",
+      "negative"
+     ],
+     "answerIndex": 1,
+     "explanation": "U depends only on T, which is constant.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "An ideal gas expands adiabatically and reversibly. Its temperature",
+     "options": [
+      "doubles",
+      "rises",
+      "is fixed",
+      "falls"
+     ],
+     "answerIndex": 3,
+     "explanation": "Work is paid from internal energy, so T falls.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Which p-V curve is steeper through a given point?",
+     "options": [
+      "Isotherm",
+      "Adiabat",
+      "Isobar",
+      "Isochore"
+     ],
+     "answerIndex": 1,
+     "explanation": "Adiabats have slope -gamma p/V versus -p/V for isotherms, gamma > 1.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Doubling T at constant volume for an ideal gas doubles",
+     "options": [
+      "density",
+      "volume occupied",
+      "pressure",
+      "amount"
+     ],
+     "answerIndex": 2,
+     "explanation": "p proportional to T at fixed V and n.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "A clockwise p-V cycle represents",
+     "options": [
+      "an engine",
+      "a refrigerator",
+      "a heat pump",
+      "free expansion"
+     ],
+     "answerIndex": 0,
+     "explanation": "Net work is done by the system: an engine.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Adiabatic compression",
+     "prompt": "Air (gamma = 1.40) at 300 K is compressed reversibly and adiabatically to half its volume. Find final temperature.",
+     "solution": "T2 = T1 (V1/V2)^(gamma-1) = 300 x 2^0.40 = 396 K.",
+     "rubric": "Correct relation and exponent; notes reversibility assumption.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Four-leg cycle",
+     "prompt": "Sketch and compute net work for a rectangular cycle between p = 100 and 300 kPa and V = 1.00 and 3.00 litres, clockwise.",
+     "solution": "Enclosed area = (200 kPa)(2.00 L) = 2.00e5 x 2.00e-3 = 400 J net work out.",
+     "rubric": "Area interpretation with unit conversion litres to m^3.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Kinetic pressure",
+     "prompt": "Outline the kinetic derivation of p = (1/3) rho <v^2> and connect to temperature.",
+     "solution": "Wall collisions transfer 2m v_x each; summing gives p = (N/V) m <v_x^2> = (1/3)(N/V)m<v^2>; with pV = NkT, mean KE = (3/2)kT.",
+     "rubric": "Isotropy step <v_x^2> = <v^2>/3 explicit.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "p-V process curves",
+    "description": "Plot isotherm and adiabat through a common point plus isobaric/isochoric legs, shading work area.",
+    "spec": "x: V (L); y: p (kPa); p=nRT/V and pV^gamma=const, gamma=1.40"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 2"
+    },
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "second-law-entropy-clausius-inequality-irreversibility",
+   "title": "Second law, entropy, Clausius inequality, irreversibility",
+   "entry": "Energy conservation alone would allow heat to flow from cold to hot or a gas to gather itself into one corner; experience says otherwise. This unit introduces entropy, the quantity that never decreases for an isolated system, and shows how to compute its changes along convenient reversible paths even when the real process is irreversible. Entropy is the deepest idea in thermodynamics: it limits engines, drives chemistry, and connects macroscopic irreversibility to microscopic counting.",
+   "study": [
+    {
+     "heading": "Statements of the second law",
+     "body": "The Kelvin-Planck statement says no cyclic device can convert heat from a single reservoir entirely into work; some heat must be rejected. The Clausius statement says heat never flows spontaneously from cold to hot without work input. These sound different but are logically equivalent: violating either lets you build a device violating the other. Together they forbid perpetual-motion machines of the second kind, which would obey energy conservation yet still be impossible. The second law is statistical at root, emerging from the overwhelming probability of high-multiplicity macrostates, but for macroscopic systems its predictions are effectively certain. Every real process, friction, mixing, unrestrained expansion, conduction across finite temperature differences, is irreversible and generates entropy. Entropy generation can be priced: multiplying by environmental temperature gives lost work potential, exergy destroyed, which is how engineers compare insulation, throttling, and heat-exchanger designs on one scale.",
+     "equations": [
+      "\\text{No cycle: } Q_h\\to W\\ \\text{with no }Q_c"
+     ]
+    },
+    {
+     "heading": "Entropy as a state function",
+     "body": "Entropy change between two equilibrium states is defined by integrating dQ_rev/T along any reversible path between them. That the integral is path-independent follows from the Clausius theorem, integral of dQ_rev/T around a reversible cycle equals zero. Entropy therefore joins U, p, V, T as a state function, with units J/K. For a reversible isothermal step, Delta S = Q_rev/T; for heating at constant volume, Delta S = integral Cv dT/T. Because S is a state function, we may compute its change for an irreversible process by inventing a reversible path between the same endpoints, even though the actual heat flow differs. This manoeuvre is the standard technique and must be understood, not merely memorised. Absolute entropy values come from integrating heat capacity from near zero using the third law, tabulated for chemical calculations; differences alone suffice for most physics problems.",
+     "equations": [
+      "\\Delta S=\\int\\frac{dQ_{\\text{rev}}}{T}",
+      "\\oint\\frac{dQ_{\\text{rev}}}{T}=0"
+     ]
+    },
+    {
+     "heading": "Clausius inequality and entropy generation",
+     "body": "For any cycle, reversible or not, the integral of dQ/T_boundary is less than or equal to zero, with equality only if reversible. Rearranged, Delta S_system is at least the integral of dQ/T for the actual process; the excess is entropy generated by irreversibility inside. For an isolated system dQ = 0, so Delta S >= 0: entropy never decreases, and equilibrium is the state of maximum entropy under the constraints. Entropy can decrease locally, in a refrigerator or a growing crystal, only by exporting at least as much entropy to the surroundings. Auditing entropy generation locates where a design wastes potential work: throttling valves, finite-difference heat exchangers, and friction are usual culprits. Clausius inequality also bounds separation processes: desalinating seawater or capturing carbon dioxide requires minimum work set by entropy of mixing, however clever the membrane or solvent.",
+     "equations": [
+      "\\oint\\frac{dQ}{T}\\le0",
+      "\\Delta S\\ge\\int\\frac{dQ}{T},\\qquad S_{\\text{gen}}\\ge0"
+     ]
+    },
+    {
+     "heading": "Free expansion and mixing",
+     "body": "In free expansion, gas rushes into vacuum inside a rigid insulated container: Q = 0, W = 0, Delta U = 0, so ideal-gas temperature is unchanged, yet the process is plainly irreversible. Entropy change computed via a reversible isothermal path is nR ln(V2/V1), positive. Similarly, mixing two different ideal gases at same T and p increases entropy by the sum of such terms, while mixing identical gases gives no change, resolving Gibbs' paradox once indistinguishability is handled in counting. These examples show entropy is not about heat flow per se but about the number of accessible microscopic arrangements, a theme statistical mechanics makes precise with S = k ln Omega. Gibbs' paradox resolution, identical gases give no mixing entropy, foreshadows quantum indistinguishability and correct Boltzmann counting in statistical mechanics, where particle identity truly matters.",
+     "equations": [
+      "\\Delta S_{\\text{free}}=nR\\ln\\frac{V_2}{V_1}",
+      "S=k\\ln\\Omega"
+     ]
+    },
+    {
+     "heading": "Reversibility as an ideal limit",
+     "body": "A reversible process proceeds through equilibrium states, driven by infinitesimal imbalances, with no friction or finite gradients; reversing the driving reverses the process, restoring system and surroundings exactly. Real processes approach reversibility as they are made slower and gentler, at the cost of time and size. Reversible models therefore give bounds: maximum work from given heat, minimum work for refrigeration or separation, maximum efficiency. The gap between a real device and its reversible bound measures irreversibility and guides improvement. Entropy balance, like energy balance, should be written for every serious thermal design, with generation terms assigned to components so losses are attributed rather than hidden. Reversible bounds are asymptotes, not targets: finite power, size, and cost force trade-offs, and good design chooses where irreversibility is cheapest rather than pretending it away.",
+     "equations": [
+      "W_{\\text{lost}}=T_0 S_{\\text{gen}}\\ \\text{(Gouy-Stodola)}"
+     ]
+    }
+   ],
+   "regime": "Entropy statements apply to macroscopic systems in or between equilibrium states; fluctuations in tiny systems can transiently decrease entropy, quantified by fluctuation theorems. Temperatures in dQ/T must be boundary/reservoir absolute temperatures. The third law bounds behaviour near T = 0, where heat capacities vanish and entropy approaches a constant.",
+   "workedExample": {
+    "prompt": "1.00 mol of ideal gas free-expands isothermally in effect from 10.0 L to 20.0 L inside insulation. Find Delta S of the gas and of the universe.",
+    "solution": "Q = W = Delta U = 0, but S is a state function: use a reversible isothermal path, Delta S = nR ln(V2/V1) = (1.00)(8.314) ln 2 = 5.76 J/K. Surroundings exchange nothing, so Delta S_universe = +5.76 J/K, generated by irreversibility.",
+    "answer": "Delta S = +5.76 J/K for gas and universe"
+   },
+   "commonErrors": [
+    "Computing Delta S as Q_actual/T for an irreversible process instead of using a reversible path.",
+    "Claiming entropy of a system can never decrease — it can, if surroundings gain at least as much.",
+    "Using Celsius temperatures in Delta S = Q_rev/T."
+   ],
+   "cards": [
+    {
+     "q": "Kelvin-Planck statement?",
+     "a": "No cyclic device converts heat from a single reservoir entirely into work; some heat must be rejected.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Clausius statement?",
+     "a": "Heat does not flow spontaneously from cold to hot without work input.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Define entropy change.",
+     "a": "Delta S = integral dQ_rev/T along any reversible path between the states.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Clausius inequality?",
+     "a": "Cyclic integral of dQ/T <= 0, equality only if reversible.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Entropy change in free expansion of ideal gas?",
+     "a": "Delta S = nR ln(V2/V1) > 0 despite Q = W = 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Microscopic entropy formula?",
+     "a": "S = k ln Omega, Omega the number of accessible microstates.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Can a system's entropy decrease?",
+     "a": "Yes, if it exports at least as much entropy to surroundings; total never decreases.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "What characterises equilibrium of an isolated system?",
+     "a": "Maximum entropy under its constraints.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "600 J of heat is absorbed reversibly at 300 K. Delta S is",
+     "options": [
+      "2.00 J/K",
+      "4.00 J/K",
+      "0.500 J/K",
+      "1.00 J/K"
+     ],
+     "answerIndex": 0,
+     "explanation": "Delta S = Q_rev/T = 600/300 = 2.00 J/K.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "In free expansion of an ideal gas, which is zero?",
+     "options": [
+      "Delta U",
+      "Irreversibility",
+      "Delta S",
+      "Entropy generated"
+     ],
+     "answerIndex": 0,
+     "explanation": "Q = W = 0 so Delta U = 0, but Delta S > 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Entropy of an isolated system in a real process",
+     "options": [
+      "oscillates",
+      "increases",
+      "is constant",
+      "decreases"
+     ],
+     "answerIndex": 1,
+     "explanation": "Delta S >= 0, strictly positive if irreversible.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Mixing two different ideal gases at fixed T and p",
+     "options": [
+      "needs work",
+      "lowers entropy",
+      "keeps entropy",
+      "raises entropy"
+     ],
+     "answerIndex": 3,
+     "explanation": "Each gas effectively expands into the full volume; Delta S > 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "A reversible process requires",
+     "options": [
+      "finite temperature gradients",
+      "rapid change",
+      "infinitesimal imbalance",
+      "friction present"
+     ],
+     "answerIndex": 2,
+     "explanation": "Reversibility is the quasi-static, dissipation-free limit.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Units of entropy are",
+     "options": [
+      "J",
+      "K/J",
+      "W/K",
+      "J/K"
+     ],
+     "answerIndex": 3,
+     "explanation": "Entropy is energy per temperature, J/K.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Conduction entropy",
+     "prompt": "1000 J of heat conducts from a 400 K reservoir to a 300 K reservoir. Find total entropy change.",
+     "solution": "Hot: -1000/400 = -2.50 J/K; cold: +1000/300 = +3.33 J/K; total +0.83 J/K generated.",
+     "rubric": "Separate reservoir terms with signs; total positive.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Clausius to entropy",
+     "prompt": "Explain why integral dQ_rev/T defines a state function.",
+     "solution": "Clausius theorem gives zero around any reversible cycle, so integral between two states is path-independent, defining S up to a constant.",
+     "rubric": "Cycle argument stated, not just asserted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Heating entropy",
+     "prompt": "0.500 kg water (c = 4186 J/kg/K) warms from 20 to 40 degrees Celsius. Estimate Delta S.",
+     "solution": "Delta S = mc ln(T2/T1) = 0.500 x 4186 x ln(313/293) = 138 J/K.",
+     "rubric": "Kelvin inside logarithm; constant-c assumption noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 2-3"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "process",
+    "title": "Free expansion",
+    "description": "Diagram of insulated rigid vessel with partition removed, gas occupying double volume, entropy increase annotated.",
+    "spec": "Two panels V and 2V; Delta S = nR ln 2"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 4"
+    },
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 2-3"
+    }
+   ]
+  },
+  {
+   "id": "heat-engines-refrigerators-carnot-cycle-efficiency-limits",
+   "title": "Heat engines, refrigerators, Carnot cycle, efficiency limits",
+   "entry": "Engines turn heat into work and refrigerators spend work to move heat uphill; both are bounded by the second law. This unit defines efficiency and coefficient of performance, builds the Carnot cycle as the reversible benchmark, and proves no engine between two reservoirs can beat it. These limits govern power stations, car engines, heat pumps, and cryogenics alike, and they explain why waste heat is not an engineering oversight but a thermodynamic necessity.",
+   "study": [
+    {
+     "heading": "Engines, refrigerators, heat pumps",
+     "body": "A heat engine absorbs Qh from a hot reservoir, rejects Qc to a cold reservoir, and delivers net work W = Qh - Qc per cycle. Efficiency eta = W/Qh = 1 - Qc/Qh measures the fraction converted. A refrigerator reverses the flows: work input extracts Qc from the cold space and rejects Qh = Qc + W; its coefficient of performance is COP_R = Qc/W. A heat pump is judged by heat delivered, COP_HP = Qh/W = COP_R + 1, and can exceed one because it moves heat rather than creating it. Reservoirs are idealised bodies large enough that exchanging finite heat barely changes their temperature. Reservoir idealisation fails for small thermal masses: a finite hot body cools as engine runs, efficiency falls during operation, and total work needs integrating over changing temperatures.",
+     "equations": [
+      "\\eta=\\frac{W}{Q_h}=1-\\frac{Q_c}{Q_h}",
+      "\\mathrm{COP}_R=\\frac{Q_c}{W},\\qquad \\mathrm{COP}_{HP}=\\frac{Q_h}{W}"
+     ]
+    },
+    {
+     "heading": "The Carnot cycle",
+     "body": "The Carnot cycle is the reversible cycle between two reservoirs: isothermal expansion at Th absorbing Qh, adiabatic expansion cooling to Tc, isothermal compression at Tc rejecting Qc, and adiabatic compression back to Th. On a p-V diagram it is a slender loop bounded by two isotherms and two adiabats; on a T-S diagram it is a rectangle, making heat and work areas transparent. Because every step is reversible, entropy absorbed Qh/Th equals entropy rejected Qc/Tc. Hence Qc/Qh = Tc/Th and efficiency depends only on reservoir temperatures. Carnot's insight was that this bound is universal, independent of working substance or design ingenuity. Temperature-entropy diagrams make regeneration visible: Stirling and Ericsson cycles recover heat between legs, approaching Carnot efficiency in principle while operating with practical pressure swings.",
+     "equations": [
+      "\\frac{Q_c}{Q_h}=\\frac{T_c}{T_h}",
+      "\\eta_{\\text{Carnot}}=1-\\frac{T_c}{T_h}"
+     ]
+    },
+    {
+     "heading": "Carnot's theorem and its proof idea",
+     "body": "Carnot's theorem states no engine between given reservoirs exceeds Carnot efficiency, and all reversible engines share it. The proof couples a supposedly better engine to a reversed Carnot refrigerator, arranging net work zero; the combined device would move heat from cold to hot unaided, violating Clausius. Therefore the supposition is false. The same argument bounds refrigerator and heat-pump COPs: COP_R,max = Tc/(Th - Tc) and COP_HP,max = Th/(Th - Tc). Real devices fall short through friction, finite-rate heat transfer, and throttling. Raising Th or lowering Tc raises the bound, which is why power plants chase high steam temperatures and why winter heat pumps work harder in colder weather. The proof generalises to any number of reservoirs through Clausius inequality, which is why entropy, not engine design, is the fundamental limiting quantity in thermal conversion.",
+     "equations": [
+      "\\mathrm{COP}_{R,\\max}=\\frac{T_c}{T_h-T_c}",
+      "\\mathrm{COP}_{HP,\\max}=\\frac{T_h}{T_h-T_c}"
+     ]
+    },
+    {
+     "heading": "Real cycles in outline",
+     "body": "Practical cycles approximate reversible ideals with feasible machinery. Otto and Diesel cycles model spark- and compression-ignition engines with adiabatic compression/expansion and constant-volume or constant-pressure heat addition; efficiency rises with compression ratio, limited by knock and materials. The Rankine cycle, boiler, turbine, condenser, pump, runs steam power plants; superheat and reheat raise average heat-addition temperature. Brayton cycles serve gas turbines and jet engines. Vapour-compression refrigeration uses throttling, an irreversible step accepted for simplicity. In each case comparing with Carnot between extreme temperatures overstates the achievable bound, because heat is added and rejected over temperature ranges; mean thermodynamic temperatures give fairer comparisons. Combined-cycle plants pair Brayton gas turbine with Rankine steam bottoming cycle, cascading heat through temperature ranges to approach bounds neither cycle reaches alone efficiently.",
+     "equations": [
+      "\\eta_{\\text{Otto}}=1-r^{1-\\gamma}\\ \\text{(ideal, compression ratio }r)"
+     ]
+    },
+    {
+     "heading": "Second-law efficiency and waste heat",
+     "body": "First-law efficiency alone can mislead: a furnace delivering heat at low temperature scores high yet destroys much work potential. Second-law efficiency compares actual performance with the reversible limit for the same task, exposing where irreversibility bites. Waste heat rejection is mandatory: even a perfect engine between 600 K and 300 K rejects half its heat. Cogeneration exploits this by using rejected heat for buildings or processes, raising total fuel utilisation without violating any limit. Similarly, heat pumps deliver several units of heat per unit work by harvesting environmental heat. Good thermal design starts from these bounds, then budgets irreversibilities component by component. Heat-pump seasonal performance depends on source temperature distribution, defrost cycles, and auxiliary heating; nameplate COP at one rating point should not be extrapolated uncritically to winter.",
+     "equations": [
+      "\\eta_{II}=\\frac{\\eta_{\\text{actual}}}{\\eta_{\\text{rev}}}\\ \\text{(same task)}"
+     ]
+    }
+   ],
+   "regime": "Carnot bounds assume two reservoirs at fixed absolute temperatures and cyclic operation. Finite heat-transfer rates require temperature differences that generate entropy, so maximum power occurs below Carnot efficiency. Working-fluid phase change, material temperature limits, and part-load operation further separate real machines from the reversible ideal.",
+   "workedExample": {
+    "prompt": "An engine operates between 600 K and 300 K, absorbing 400 J per cycle. What are maximum work and minimum rejected heat? A refrigerator between 270 K and 300 K: maximum COP?",
+    "solution": "eta_Carnot = 1 - 300/600 = 0.500, so W_max = 200 J and Qc_min = 200 J. COP_R,max = Tc/(Th-Tc) = 270/30 = 9.00, so ideally 1 J of work removes 9 J from the cold space.",
+    "answer": "W_max = 200 J, Qc_min = 200 J; COP_R,max = 9.00"
+   },
+   "commonErrors": [
+    "Computing Carnot efficiency with Celsius temperatures.",
+    "Thinking COP above one violates energy conservation — heat pumps move heat, they do not create it.",
+    "Comparing a real cycle with Carnot between extreme temperatures without noting heat transfer over ranges."
+   ],
+   "cards": [
+    {
+     "q": "Define engine efficiency.",
+     "a": "eta = W_net/Qh = 1 - Qc/Qh.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Carnot efficiency formula?",
+     "a": "eta = 1 - Tc/Th with absolute temperatures.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Why is Carnot efficiency substance-independent?",
+     "a": "Reversibility gives Qc/Qh = Tc/Th for any working substance; Carnot's theorem extends the bound to all engines.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Maximum refrigerator COP?",
+     "a": "COP_R,max = Tc/(Th - Tc).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Relation between heat-pump and refrigerator COP?",
+     "a": "COP_HP = COP_R + 1 for the same device and reservoirs.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Four Carnot steps?",
+     "a": "Isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Why must engines reject heat?",
+     "a": "Entropy absorbed Qh/Th must be exported; rejecting Qc at Tc carries it out.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "What raises the Carnot bound?",
+     "a": "Higher Th or lower Tc.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Carnot engine between 500 K and 300 K has efficiency",
+     "options": [
+      "0.200",
+      "0.800",
+      "0.600",
+      "0.400"
+     ],
+     "answerIndex": 3,
+     "explanation": "eta = 1 - 300/500 = 0.400.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "An engine absorbs 1000 J, rejects 600 J. Its efficiency is",
+     "options": [
+      "0.400",
+      "0.300",
+      "0.600",
+      "0.900"
+     ],
+     "answerIndex": 0,
+     "explanation": "W = 400 J, eta = 400/1000 = 0.400.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "Maximum COP of a refrigerator between 260 K and 300 K is",
+     "options": [
+      "5.50",
+      "7.50",
+      "6.50",
+      "8.50"
+     ],
+     "answerIndex": 2,
+     "explanation": "COP = 260/(300-260) = 6.50.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "A heat pump with COP_HP = 4.00 delivers 4000 J of heat using work",
+     "options": [
+      "0.500 kJ",
+      "1.00 kJ",
+      "4.00 kJ",
+      "2.00 kJ"
+     ],
+     "answerIndex": 1,
+     "explanation": "W = Qh/COP = 4000/4 = 1000 J; rest is moved from outside.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "No engine between two reservoirs can exceed Carnot because that would",
+     "options": [
+      "need infinite size",
+      "violate the second law",
+      "break the energy balance",
+      "require vacuum"
+     ],
+     "answerIndex": 1,
+     "explanation": "Coupling to a reversed Carnot device would violate Clausius statement.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "On a T-S diagram, a Carnot cycle is",
+     "options": [
+      "a rectangle",
+      "a hyperbola",
+      "a circle",
+      "a triangle"
+     ],
+     "answerIndex": 0,
+     "explanation": "Isotherms are horizontal, adiabats (constant S) vertical: a rectangle.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Power plant bound",
+     "prompt": "A plant takes steam at 800 K, rejects at 300 K, and achieves 40.0% efficiency. Compare with Carnot and find second-law efficiency.",
+     "solution": "eta_Carnot = 1 - 300/800 = 62.5%; eta_II = 40.0/62.5 = 64.0%.",
+     "rubric": "Kelvin used; interpretation of gap as irreversibility.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Carnot theorem sketch",
+     "prompt": "Prove no engine beats Carnot by coupling to a reversed Carnot refrigerator.",
+     "solution": "Assume eta > eta_Carnot; drive reversed Carnot with engine work, net work zero, net heat flows cold to hot, violating Clausius; contradiction.",
+     "rubric": "Coupling bookkeeping explicit.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Heat pump sizing",
+     "prompt": "A house needs 10.0 kW of heat with inside 295 K, outside 270 K. Minimum electrical power?",
+     "solution": "COP_HP,max = 295/25 = 11.8; W_min = 10.0/11.8 = 0.847 kW. Real units need several times more.",
+     "rubric": "Bound labelled as minimum, real performance caveated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Carnot cycle on p-V and T-S",
+    "description": "Side-by-side Carnot loop: isotherms/adiabats on p-V, rectangle on T-S with areas labelled Qh, Qc, W.",
+    "spec": "p-V: p=nRT/V, pV^gamma=const; T-S rectangle Th,Tc,S1,S2"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 4"
+    },
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 4"
+    }
+   ]
+  },
+  {
+   "id": "thermodynamic-potentials-maxwell-relations-jacobians",
+   "title": "Thermodynamic potentials, Maxwell relations, Jacobians",
+   "entry": "Internal energy is natural when volume and entropy are controlled, but laboratories control temperature and pressure. This unit introduces the Legendre transforms, enthalpy, Helmholtz and Gibbs free energies, that swap in convenient variables, and the Maxwell relations that let unmeasurable entropy derivatives be replaced by measurable ones. It is the formal engine room of thermodynamics: once mastered, deriving properties of real substances from equations of state becomes systematic rather than inspired guesswork.",
+   "study": [
+    {
+     "heading": "Fundamental relation and Legendre transforms",
+     "body": "For a simple compressible system the fundamental relation U(S,V,N) contains complete equilibrium information; its differential dU = T dS - p dV + mu dN defines temperature, pressure, and chemical potential as partial derivatives. A Legendre transform trades a variable for its conjugate derivative: H = U + pV trades V for p, F = U - TS trades S for T, and G = U - TS + pV trades both. Each potential is minimised at equilibrium under its natural constraints, which is why Gibbs energy governs chemistry at constant T and p. Choosing the potential matching experimental controls turns equilibrium conditions into simple extremum principles. Euler's homogeneous-function theorem gives G = sum mu_i N_i, so chemical potentials are not independent: Gibbs-Duhem relation constrains how they can vary with T and p together.",
+     "equations": [
+      "dU=T\\,dS-p\\,dV+\\mu\\,dN",
+      "H=U+pV,\\quad F=U-TS,\\quad G=U-TS+pV"
+     ]
+    },
+    {
+     "heading": "Differentials of the potentials",
+     "body": "Differentiating the definitions gives dH = T dS + V dp + mu dN, dF = -S dT - p dV + mu dN, and dG = -S dT + V dp + mu dN. Coefficients are read off as partial derivatives: for example S = -(partial G/partial T)_p,N and V = (partial G/partial p)_T,N. These are not new physics but organised bookkeeping that guarantees consistency between thermal, mechanical, and chemical responses. Enthalpy change equals heat at constant pressure, and Helmholtz change bounds work at constant temperature, connecting potentials to measurable quantities. Keeping natural variables attached to each derivative prevents the most common algebraic errors in this subject. Availability or exergy combines potentials with environmental reference state, measuring maximum useful work obtainable as system equilibrates with surroundings, bridging thermodynamics and engineering economics.",
+     "equations": [
+      "dG=-S\\,dT+V\\,dp+\\mu\\,dN",
+      "S=-\\left(\\frac{\\partial G}{\\partial T}\\right)_{p,N},\\quad V=\\left(\\frac{\\partial G}{\\partial p}\\right)_{T,N}"
+     ]
+    },
+    {
+     "heading": "Maxwell relations",
+     "body": "Equality of mixed second derivatives of a potential yields Maxwell relations. From dF, (partial S/partial V)_T = (partial p/partial T)_V; from dG, (partial S/partial p)_T = -(partial V/partial T)_p. Their power is substitution: entropy changes with volume or pressure, hard to measure directly, equal derivatives of the equation of state, which are measurable. For an ideal gas the first gives (partial S/partial V)_T = nR/V, integrating to the familiar nR ln V dependence. There are four basic relations for simple systems, one per potential, and remembering the generating differential lets you reconstruct signs reliably instead of memorising a table. Maxwell relations also yield magnetocaloric and electrocaloric effects when magnetic or electric work terms join the fundamental relation, guiding solid-state cooling research beyond vapour compression.",
+     "equations": [
+      "\\left(\\frac{\\partial S}{\\partial V}\\right)_T=\\left(\\frac{\\partial p}{\\partial T}\\right)_V",
+      "\\left(\\frac{\\partial S}{\\partial p}\\right)_T=-\\left(\\frac{\\partial V}{\\partial T}\\right)_p"
+     ]
+    },
+    {
+     "heading": "Energy equations and heat-capacity differences",
+     "body": "Combining potentials with Maxwell relations gives thermodynamic equations of state, notably (partial U/partial V)_T = T(partial p/partial T)_V - p. For an ideal gas the right side vanishes, proving U depends only on T; for a van der Waals gas it gives a/V^2 per mole, quantifying attraction energy. Similarly Cp - Cv = -T (partial p/partial T)_V^2/(partial p/partial V)_T, which reduces to R for ideal gas and shows Cp >= Cv generally since mechanical stability requires (partial p/partial V)_T < 0. These identities let caloric properties be derived from p-V-T data plus one heat-capacity measurement, the practical route for real-fluid tables. Stability conditions, positive heat capacities and compressibilities, follow from entropy maximum or energy minimum principles, and their violation signals phase separation or other instability onset.",
+     "equations": [
+      "\\left(\\frac{\\partial U}{\\partial V}\\right)_T=T\\left(\\frac{\\partial p}{\\partial T}\\right)_V-p",
+      "C_p-C_V=-T\\frac{(\\partial p/\\partial T)_V^2}{(\\partial p/\\partial V)_T}"
+     ]
+    },
+    {
+     "heading": "Jacobians as a calculus machine",
+     "body": "Jacobian determinants systematise changing variables in partial derivatives: (partial x/partial y)_z equals Jacobian of (x,z) over (y,z), with chain, inverse, and cyclic rules. Any derivative can be reduced to measurable quantities such as heat capacities, expansivity alpha, and isothermal compressibility kappa_T. For example, (partial p/partial T)_V = alpha/kappa_T. Jacobians prevent sign errors in cyclic permutations, where the famous minus sign in (partial x/partial y)_z (partial y/partial z)_x (partial z/partial x)_y = -1 surprises newcomers. In research and engineering thermodynamics, Jacobian reduction plus Maxwell relations is the reliable path from a measured equation of state to every derived property. Software property libraries implement these reductions numerically from Helmholtz-energy models, differentiating fitted functions to obtain every property consistently rather than fitting each property separately.",
+     "equations": [
+      "\\left(\\frac{\\partial x}{\\partial y}\\right)_z=\\frac{\\partial(x,z)}{\\partial(y,z)}",
+      "\\left(\\frac{\\partial p}{\\partial T}\\right)_V=\\frac{\\alpha}{\\kappa_T}"
+     ]
+    }
+   ],
+   "regime": "Potentials and Maxwell relations assume equilibrium states of simple systems with specified work modes; extra work terms (electrical, magnetic, surface) add conjugate pairs. Derivatives may diverge or jump at phase transitions, so relations hold within a single phase and need care across coexistence. Jacobian methods require smooth, invertible variable changes.",
+   "workedExample": {
+    "prompt": "Using (partial U/partial V)_T = T(partial p/partial T)_V - p, evaluate it for one mole of ideal gas and for one mole of van der Waals gas p = RT/(V-b) - a/V^2.",
+    "solution": "Ideal gas: (partial p/partial T)_V = R/V, so T(R/V) - p = p - p = 0; U depends only on T. Van der Waals: (partial p/partial T)_V = R/(V-b), so expression = RT/(V-b) - [RT/(V-b) - a/V^2] = a/V^2. Expanding against attractions raises U at fixed T.",
+    "answer": "0 for ideal gas; a/V^2 per mole for van der Waals gas"
+   },
+   "commonErrors": [
+    "Dropping the held-constant subscripts on partial derivatives, which changes their meaning.",
+    "Sign errors in Maxwell relations from memorising instead of deriving from the differential.",
+    "Using G minimisation at constant T,V instead of F, mismatching constraints and potential."
+   ],
+   "cards": [
+    {
+     "q": "Natural variables of U, H, F, G?",
+     "a": "U(S,V,N), H(S,p,N), F(T,V,N), G(T,p,N).",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Write dG.",
+     "a": "dG = -S dT + V dp + mu dN.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Maxwell relation from F?",
+     "a": "(partial S/partial V)_T = (partial p/partial T)_V.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Maxwell relation from G?",
+     "a": "(partial S/partial p)_T = -(partial V/partial T)_p.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Which potential is minimised at constant T,p?",
+     "a": "Gibbs free energy G.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Which potential is minimised at constant T,V?",
+     "a": "Helmholtz free energy F.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Thermodynamic equation of state for U?",
+     "a": "(partial U/partial V)_T = T(partial p/partial T)_V - p.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Cyclic derivative product sign?",
+     "a": "(partial x/partial y)_z (partial y/partial z)_x (partial z/partial x)_y = -1.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "At constant T and p, equilibrium minimises",
+     "options": [
+      "U",
+      "F",
+      "G",
+      "H"
+     ],
+     "answerIndex": 2,
+     "explanation": "Gibbs energy G(T,p,N) is the potential for constant T,p.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "(partial S/partial V)_T equals",
+     "options": [
+      "(partial V/partial T)_p",
+      "-(partial p/partial T)_V",
+      "(partial p/partial T)_V",
+      "(partial T/partial p)_V"
+     ],
+     "answerIndex": 2,
+     "explanation": "Maxwell relation from dF = -S dT - p dV.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "For an ideal gas, (partial U/partial V)_T is",
+     "options": [
+      "a/V^2",
+      "R",
+      "p",
+      "zero"
+     ],
+     "answerIndex": 3,
+     "explanation": "T(R/V) - p = 0; U depends only on T.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Cp - Cv for a stable phase is generally",
+     "options": [
+      "infinite",
+      "non-negative",
+      "negative",
+      "zero in all cases"
+     ],
+     "answerIndex": 1,
+     "explanation": "Stability (partial p/partial V)_T < 0 makes Cp - Cv >= 0.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "S equals which derivative of G?",
+     "options": [
+      "(partial G/partial p)_T",
+      "(partial G/partial T)_p",
+      "-(partial G/partial p)_T",
+      "-(partial G/partial T)_p"
+     ],
+     "answerIndex": 3,
+     "explanation": "dG = -S dT + V dp + mu dN.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "q": "Legendre transform F = U - TS trades which variable?",
+     "options": [
+      "S for T",
+      "p for V",
+      "N for mu",
+      "V for p"
+     ],
+     "answerIndex": 0,
+     "explanation": "F has natural variables T,V,N.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "Maxwell from dG",
+     "prompt": "Derive (partial S/partial p)_T = -(partial V/partial T)_p from dG.",
+     "solution": "S = -(partial G/partial T)_p, V = (partial G/partial p)_T; mixed derivatives equal: -(partial S/partial p)_T = (partial V/partial T)_p.",
+     "rubric": "Subscripts kept; equality of mixed partials invoked.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Entropy of ideal gas",
+     "prompt": "Using a Maxwell relation, find Delta S for isothermal expansion of n moles ideal gas from V1 to V2.",
+     "solution": "(partial S/partial V)_T = (partial p/partial T)_V = nR/V; integrate: Delta S = nR ln(V2/V1).",
+     "rubric": "Matches free-expansion result; path independence noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Jacobian identity",
+     "prompt": "Show (partial p/partial T)_V = alpha/kappa_T using cyclic rule, defining alpha and kappa_T.",
+     "solution": "Cyclic: (partial p/partial T)_V (partial T/partial V)_p (partial V/partial p)_T = -1; alpha = (1/V)(partial V/partial T)_p, kappa_T = -(1/V)(partial V/partial p)_T; combining gives alpha/kappa_T.",
+     "rubric": "Definitions and minus sign handled correctly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 3-4"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram",
+    "description": "Formal unit; potentials and derivatives are presented algebraically.",
+    "spec": "none"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "kittel-kroemer-thermal-physics",
+     "locator": "ch. 3-4"
+    }
+   ]
+  },
+  {
+   "id": "chemical-potential-gibbs-free-energy-phase-rule",
+   "title": "Chemical potential, Gibbs free energy, phase rule",
+   "entry": "Why does ice melt, salt dissolve, or a reaction run one way rather than the other? At constant temperature and pressure the answer is Gibbs free energy, and its slope with amount of substance, the chemical potential, decides where matter flows. This unit connects mu to phase equilibrium, mixing, and reaction direction, and introduces the Gibbs phase rule that counts how many variables a multiphase system lets you choose freely.",
+   "study": [
+    {
+     "heading": "Chemical potential as partial molar Gibbs energy",
+     "body": "Adding particles is another way to change a system's energy, alongside heating and compression. Chemical potential mu_i is the change in Gibbs energy per mole of species i added at constant T, p, and other amounts; equivalently it appears in dU = T dS - p dV + sum mu_i dN_i. Matter flows from high mu to low mu, just as heat flows from high T to low T, and equilibrium requires equal mu for a species everywhere it can move. For an ideal gas mu = mu0(T) + RT ln(p/p0): compressing raises mu logarithmically, which is why gas expands into vacuum and why pressure drives reactions and phase changes. Standard states are conventions, not physical requirements, but Delta G values and equilibrium constants change with convention, so reporting conditions alongside numbers is essential scientific practice.",
+     "equations": [
+      "\\mu_i=\\left(\\frac{\\partial G}{\\partial N_i}\\right)_{T,p,N_{j\\ne i}}",
+      "\\mu(T,p)=\\mu^{\\circ}(T)+RT\\ln\\frac{p}{p^{\\circ}}\\ \\text{(ideal gas)}"
+     ]
+    },
+    {
+     "heading": "Gibbs energy and spontaneity",
+     "body": "At constant T and p, processes run toward lower G; equilibrium is the minimum, and Delta G = Delta H - T Delta S balances enthalpy against entropy. Exothermic, entropy-increasing processes are spontaneous at all temperatures; endothermic, entropy-decreasing ones at none; mixed cases switch at T = Delta H/Delta S. The maximum non-expansion work obtainable equals -Delta G, the principle behind batteries and fuel cells, whose voltage measures Delta G per charge transferred. Delta G negative says a process is thermodynamically allowed, not that it is fast: kinetics and activation barriers decide rates, as diamond's persistence despite graphite being favoured shows. Coupling reactions, pairing an unfavourable step with ATP hydrolysis in biochemistry, works because total Delta G sums; enzymes provide pathways, thermodynamics decides overall direction.",
+     "equations": [
+      "\\Delta G=\\Delta H-T\\Delta S\\quad(T,p\\ \\text{const})",
+      "W_{\\text{non-exp,max}}=-\\Delta G"
+     ]
+    },
+    {
+     "heading": "Phase equilibrium and equality of mu",
+     "body": "Two phases of one substance coexist when their molar Gibbs energies, that is chemical potentials, are equal: mu_liquid(T,p) = mu_vapour(T,p). Moving along the coexistence curve keeps equality, which yields the Clausius-Clapeyron slope treated next unit. If mu differs, matter converts toward the lower-mu phase until equality or exhaustion. This single criterion explains melting points shifting with pressure, boiling when vapour pressure reaches ambient pressure, and osmosis, where solvent flows to equalise its mu across a membrane. Fugacity and activity generalise mu to real gases and solutions: mu = mu0 + RT ln a, with activity a replacing pressure or concentration ratio. Vapour-pressure lowering over solutions is the same mu equality with solute lowering liquid mu, quantitatively linking colligative properties to solvent activity measurements.",
+     "equations": [
+      "\\mu_{\\alpha}(T,p)=\\mu_{\\beta}(T,p)\\ \\text{(coexistence)}",
+      "\\mu_i=\\mu_i^{\\circ}+RT\\ln a_i"
+     ]
+    },
+    {
+     "heading": "Mixing and solutions",
+     "body": "Mixing ideal gases or forming ideal solutions increases entropy, lowering G by RT sum x_i ln x_i per mole of mixture, so mixing is spontaneous and unmixing needs work, the basis of separation costs. Chemical potentials in solution, mu_i = mu_i* + RT ln x_i, explain vapour-pressure lowering, boiling-point elevation, freezing-point depression, and osmotic pressure Pi = cRT for dilute solutions. These colligative properties count particles rather than their identity. Real solutions deviate through interactions, captured by activity coefficients; electrolytes need care because ions interact strongly even when dilute, and dissociation multiplies particle counts. Reverse osmosis applies pressure exceeding osmotic pressure to drive solvent backward, desalinating water at energy cost approaching the thermodynamic minimum set by mixing entropy. Activity coefficients are measured, not guessed, in careful solution thermodynamics work.",
+     "equations": [
+      "\\Delta G_{\\text{mix}}=RT\\sum_i n_i\\ln x_i",
+      "\\Pi V=nRT\\ \\text{(dilute osmotic pressure)}"
+     ]
+    },
+    {
+     "heading": "Gibbs phase rule",
+     "body": "The phase rule counts intensive degrees of freedom F = C - P + 2 for C independent components and P phases in equilibrium, the 2 being temperature and pressure. Pure water with liquid and vapour: C = 1, P = 2, F = 1, so choosing T fixes coexistence pressure, a curve on the phase diagram. At the triple point P = 3, F = 0: T and p are fixed by nature. Two-component liquid-vapour systems have F = 2, underpinning distillation design. Reactions reduce independent components; extra fields or constraints modify the count. The rule is pure bookkeeping of equality-of-mu conditions against variables, yet it organises all of phase-diagram reading. Phase diagrams for alloys extend the rule with composition axes; tie lines and lever rule then give phase fractions, central tools in metallurgy and materials design.",
+     "equations": [
+      "F=C-P+2"
+     ]
+    }
+   ],
+   "regime": "Ideal mixing and activity formulas assume dilute or ideal behaviour; concentrated solutions, strong electrolytes, and near-critical fluids need activity models. Delta G criteria assume constant T,p and only expansion work unless non-expansion work is accounted. Phase rule assumes equilibrium and no extra fields, surfaces, or size effects, which matter for nanoparticles.",
+   "workedExample": {
+    "prompt": "A reaction has Delta H = -100 kJ/mol and Delta S = -200 J/mol/K, roughly temperature-independent. Find Delta G at 300 K and the temperature above which it becomes non-spontaneous at constant T,p.",
+    "solution": "Delta G = Delta H - T Delta S = -100 kJ/mol - (300 K)(-0.200 kJ/mol/K) = -100 + 60 = -40 kJ/mol, spontaneous. Delta G = 0 at T = Delta H/Delta S = 100/0.200 = 500 K; above this the entropy penalty dominates.",
+    "answer": "Delta G(300 K) = -40 kJ/mol; crossover at 500 K"
+   },
+   "commonErrors": [
+    "Confusing Delta G negative (allowed) with fast — kinetics is separate.",
+    "Forgetting standard states when using mu = mu0 + RT ln a or Delta G0 = -RT ln K.",
+    "Counting components C as species when reactions link them, overcounting degrees of freedom."
+   ],
+   "cards": [
+    {
+     "q": "Define chemical potential.",
+     "a": "mu_i = (partial G/partial N_i) at constant T,p and other amounts; matter flows from high to low mu.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Spontaneity criterion at constant T,p?",
+     "a": "Delta G < 0 spontaneous, = 0 equilibrium, > 0 non-spontaneous (reverse spontaneous).",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Maximum non-expansion work?",
+     "a": "W_max = -Delta G at constant T,p.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Coexistence condition for two phases?",
+     "a": "Equal chemical potentials, mu_alpha(T,p) = mu_beta(T,p).",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Ideal-gas mu versus pressure?",
+     "a": "mu = mu0(T) + RT ln(p/p0).",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Gibbs phase rule?",
+     "a": "F = C - P + 2.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Degrees of freedom at water triple point?",
+     "a": "F = 1 - 3 + 2 = 0; T and p fixed.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Osmotic pressure of dilute solution?",
+     "a": "Pi = cRT, van't Hoff relation.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Delta H = -50.0 kJ/mol, Delta S = -100 J/mol/K. Delta G at 300 K is",
+     "options": [
+      "-20.0 kJ/mol",
+      "-80.0 kJ/mol",
+      "+20.0 kJ/mol",
+      "-50.0 kJ/mol"
+     ],
+     "answerIndex": 0,
+     "explanation": "Delta G = -50.0 - 300(-0.100) = -20.0 kJ/mol.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Matter spontaneously flows toward",
+     "options": [
+      "lower mu",
+      "higher mu",
+      "lower T always",
+      "higher p always"
+     ],
+     "answerIndex": 0,
+     "explanation": "Equilibrium requires equal mu; flow is down the mu gradient.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "For C = 2 components and P = 2 phases, F equals",
+     "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+     ],
+     "answerIndex": 1,
+     "explanation": "F = C - P + 2 = 2.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Mixing ideal gases at constant T,p has Delta G",
+     "options": [
+      "infinite",
+      "positive",
+      "negative",
+      "zero"
+     ],
+     "answerIndex": 2,
+     "explanation": "Entropy of mixing lowers G: Delta G_mix = RT sum n_i ln x_i < 0.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "A battery's maximum electrical work per reaction equals",
+     "options": [
+      "Delta U",
+      "Delta H",
+      "T Delta S",
+      "-Delta G"
+     ],
+     "answerIndex": 3,
+     "explanation": "Non-expansion work bound is -Delta G at constant T,p.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "q": "Boiling occurs when vapour pressure",
+     "options": [
+      "equals zero",
+      "equals triple pressure",
+      "equals ambient pressure",
+      "exceeds critical pressure"
+     ],
+     "answerIndex": 2,
+     "explanation": "Bubbles can form when saturated vapour pressure reaches ambient pressure.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Phase rule cases",
+     "prompt": "Compute F for: (a) pure liquid alone; (b) salt-water liquid+vapour; (c) pure solid+liquid+vapour.",
+     "solution": "(a) C1 P1 F=2 (T,p free). (b) C2 P2 F=2. (c) C1 P3 F=0 triple point.",
+     "rubric": "Component/phase counting justified each case.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Osmotic pressure",
+     "prompt": "Estimate Pi for 0.100 mol/L glucose solution at 300 K.",
+     "solution": "Pi = cRT = (100 mol/m^3)(8.314)(300) = 2.49e5 Pa, about 2.46 atm.",
+     "rubric": "Concentration converted to SI; dilute assumption noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Mu equality to coexistence",
+     "prompt": "Explain why mu_alpha = mu_beta at coexistence using dG at constant T,p.",
+     "solution": "Transfer dn from alpha to beta: dG = (mu_beta - mu_alpha) dn; equilibrium dG = 0 for either sign of dn requires equality.",
+     "rubric": "Virtual transfer argument clear.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 7-8"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Gibbs energy and phase diagram",
+    "description": "Plot molar G of solid/liquid/vapour versus T crossing at melting/boiling, plus schematic p-T phase diagram with triple point.",
+    "spec": "x: T; y: molar G, slopes -S; p-T curves meeting at triple point"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "kittel-kroemer-thermal-physics",
+     "locator": "ch. 7-8"
+    }
+   ]
+  },
+  {
+   "id": "phase-equilibria-latent-heat-clausiusclapeyron-equation",
+   "title": "Phase equilibria, latent heat, Clausius–Clapeyron equation",
+   "entry": "Phase diagrams summarise where solid, liquid, and gas each win, and the boundaries between them are governed by latent heat. This unit derives the Clapeyron and Clausius-Clapeyron equations that give coexistence-curve slopes, explains vapour pressure's exponential rise with temperature, and reads melting, boiling, sublimation, and the critical point off one diagram. Applications range from pressure cookers and freeze-drying to cloud formation and why ice skating is subtler than textbooks once claimed.",
+   "study": [
+    {
+     "heading": "Coexistence curves and latent heat",
+     "body": "On a p-T diagram, regions mark single phases and curves mark two-phase coexistence, meeting at the triple point and ending, for liquid-gas, at the critical point beyond which fluid is supercritical. Crossing a boundary at constant T and p absorbs or releases latent heat L = T Delta S per mole, with discontinuous volume and entropy: a first-order transition. Melting and vaporisation latent heats differ greatly because vaporisation separates molecules almost completely while melting only disorders them. Water's fusion curve slopes backward, pressure lowers melting point, because ice is less dense than liquid water; most substances slope forward. Phase diagrams are maps of mu equality from the previous unit. Sublimation curves below triple point matter for frost, freeze-drying, and planetary ices; carbon dioxide's triple point above atmospheric pressure is why dry ice sublimes rather than melts.",
+     "equations": [
+      "L=T\\Delta S\\ \\text{(per mole, first-order)}"
+     ]
+    },
+    {
+     "heading": "Clapeyron equation",
+     "body": "Differentiating mu_alpha(T,p) = mu_beta(T,p) along coexistence, using dmu = -s dT + v dp per mole, gives dp/dT = Delta s/Delta v = L/(T Delta v), the Clapeyron equation, exact for first-order boundaries. Sign follows Delta v: vaporisation Delta v positive and large, slope positive; ice melting Delta v negative, slope negative. Magnitude explains why melting curves are steep, Delta v tiny for condensed phases, while vapour-pressure curves are shallow. The equation links three measurable quantities, slope, latent heat, and volume change, so any two predict the third, a classic consistency check on phase data and the route to latent heats from vapour-pressure measurements. Latent heat decreases toward critical point and vanishes there, so extrapolating constant-L Clausius-Clapeyron far upward systematically misestimates vapour pressure near critical conditions.",
+     "equations": [
+      "\\frac{dp}{dT}=\\frac{L}{T\\Delta v}"
+     ]
+    },
+    {
+     "heading": "Clausius-Clapeyron approximation",
+     "body": "For liquid-vapour or solid-vapour equilibrium, approximate vapour as ideal gas, neglect condensed volume beside vapour volume, and take L constant over a modest range. Clapeyron becomes d ln p/dT = L/(R T^2), integrating to ln(p2/p1) = -(L/R)(1/T2 - 1/T1). Vapour pressure thus rises roughly exponentially with T, the reason boiling point is sensitive to altitude and pressure cookers raise cooking temperature. The same form governs sublimation, with larger L, used in freeze-drying below the triple point. Plotting ln p against 1/T gives a straight line whose slope measures L, standard laboratory practice, provided assumptions hold over the fitted range. Humidity calculations use saturation vapour pressure from this relation: relative humidity, dew point, and cloud base all follow from exponential temperature dependence of saturation pressure.",
+     "equations": [
+      "\\frac{d\\ln p}{dT}=\\frac{L}{RT^2}",
+      "\\ln\\frac{p_2}{p_1}=-\\frac{L}{R}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right)"
+     ]
+    },
+    {
+     "heading": "Critical point and continuity",
+     "body": "Liquid-gas coexistence ends at the critical point, where densities merge, latent heat vanishes, and meniscus disappears. Above Tc no pressure liquefies the gas; the supercritical fluid has liquid-like density with gas-like viscosity, exploited in extraction and power cycles. Near criticality, compressibility and heat capacity diverge, fluctuations scatter light as critical opalescence, and mean-field theories fail quantitatively, requiring scaling theory. Solid-liquid boundaries have no known critical endpoint because crystal symmetry differs from liquid. The critical point anchors corresponding-states correlations and the van der Waals constants of the next unit. Supercritical carbon dioxide extracts caffeine and hops industrially, and supercritical water oxidises waste, exploiting tunable solvent power near critical point with pressure alone. Reduced variables organise data across substances near this singular point remarkably well indeed.",
+     "equations": [
+      "T>T_c:\\ \\text{no liquid-gas distinction}"
+     ]
+    },
+    {
+     "heading": "Metastability, nucleation, and hysteresis",
+     "body": "Equilibrium diagrams say which phase wins, not how fast it forms. Supercooled liquids and supersaturated vapours persist because nucleating a new phase costs surface energy before bulk free-energy gain dominates; dust, seed crystals, or container walls lower the barrier heterogeneously. Cloud droplets need condensation nuclei, and boiling chips prevent superheating. Hysteresis in first-order transitions reflects these barriers. Safety framing: superheated liquids and pressurised vessels can flash violently when nucleation finally occurs, so pressure equipment is rated, relieved, and never heated sealed without design for it. Kinetics and equilibrium must both be checked in phase-change engineering. Seeding clouds, boiling chips, and scratching flask walls all supply nucleation sites; conversely, ultra-clean smooth systems superheat or supercool far enough to become hazards. Nucleation rates depend exponentially on barrier height, hence their extreme sensitivity.",
+     "equations": [
+      "\\Delta G(r)=4\\pi r^2\\gamma-\\tfrac{4}{3}\\pi r^3\\Delta g_v"
+     ]
+    }
+   ],
+   "regime": "Clapeyron equation is exact for first-order coexistence; Clausius-Clapeyron adds ideal-vapour, negligible condensed volume, and constant-L approximations, failing near the critical point and over wide temperature ranges. Nucleation barriers mean observed transition temperatures can depart from equilibrium values in clean, small, or rapidly changed systems.",
+   "workedExample": {
+    "prompt": "Water boils at 373 K with molar latent heat L = 40.7 kJ/mol and vapour molar volume about 0.0300 m^3/mol, liquid volume negligible. Estimate dp/dT of the vapour-pressure curve there.",
+    "solution": "Clapeyron: dp/dT = L/(T Delta v) = 40700/(373 x 0.0300) = 3.64 x 10^3 Pa/K = 3.64 kPa/K. So raising pressure by about 36 kPa raises boiling point roughly 10 K, the pressure-cooker effect; conversely lower pressure at altitude lowers boiling point.",
+    "answer": "dp/dT approx 3.64 kPa/K"
+   },
+   "commonErrors": [
+    "Using Clausius-Clapeyron with Celsius temperatures or with L varying strongly over the range.",
+    "Assuming pressure always raises melting point — ice-water is the famous exception.",
+    "Treating the critical point as just a high boiling point rather than the end of coexistence."
+   ],
+   "cards": [
+    {
+     "q": "Clapeyron equation?",
+     "a": "dp/dT = L/(T Delta v) along a first-order coexistence curve.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Clausius-Clapeyron integrated form?",
+     "a": "ln(p2/p1) = -(L/R)(1/T2 - 1/T1), under ideal-vapour and constant-L approximations.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Why is water's melting curve negatively sloped?",
+     "a": "Ice is less dense than liquid water, so Delta v on melting is negative while L > 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What happens at the critical point?",
+     "a": "Liquid and gas densities merge, latent heat vanishes, coexistence curve ends.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Latent heat in terms of entropy?",
+     "a": "L = T Delta S per mole at coexistence.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Why do pressure cookers cook faster?",
+     "a": "Higher pressure raises boiling temperature via positive dp/dT, so food sits hotter.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What is supercooling?",
+     "a": "Metastable liquid below melting point, persisting due to nucleation barrier.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Triple point significance?",
+     "a": "Unique T,p where solid, liquid, vapour coexist; F = 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vapour pressure rises with T mainly because",
+     "options": [
+      "the vapour is an ideal gas here",
+      "dp/dT = L/(T Delta v) > 0",
+      "latent heat is negative",
+      "volume shrinks"
+     ],
+     "answerIndex": 1,
+     "explanation": "L and Delta v positive for vaporisation give positive slope, near-exponential via Clausius-Clapeyron.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "L = 30.0 kJ/mol, T = 350 K, Delta v = 0.0250 m^3/mol. dp/dT is about",
+     "options": [
+      "1.7 kPa/K",
+      "3.4 kPa/K",
+      "6.9 kPa/K",
+      "0.86 kPa/K"
+     ],
+     "answerIndex": 1,
+     "explanation": "30000/(350 x 0.0250) = 3.43 kPa/K.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Above the critical temperature, a fluid",
+     "options": [
+      "has zero density",
+      "boils at fixed T",
+      "cannot be liquefied by pressure",
+      "must become a solid or liquid phase"
+     ],
+     "answerIndex": 2,
+     "explanation": "No liquid-gas distinction exists above Tc.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Freeze-drying works by sublimation, requiring pressure",
+     "options": [
+      "below triple-point pressure",
+      "infinite",
+      "above critical pressure",
+      "exactly one standard atmosphere"
+     ],
+     "answerIndex": 0,
+     "explanation": "Below triple-point pressure ice passes directly to vapour.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Melting curves are steep because Delta v for condensed phases is",
+     "options": [
+      "negative always",
+      "zero exactly",
+      "large",
+      "small"
+     ],
+     "answerIndex": 3,
+     "explanation": "Small Delta v in dp/dT = L/(T Delta v) gives large slope magnitude.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "A plot of ln p versus 1/T for vapour pressure has slope",
+     "options": [
+      "L/R",
+      "-R/L",
+      "R/L",
+      "-L/R"
+     ],
+     "answerIndex": 3,
+     "explanation": "ln p = -L/(RT) + const under Clausius-Clapeyron approximations.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Boiling at altitude",
+     "prompt": "Water boils at 373 K at 101 kPa. With L = 40.7 kJ/mol, estimate boiling temperature at 70.0 kPa.",
+     "solution": "ln(70/101) = -(40700/8.314)(1/T2 - 1/373); solve 1/T2 = 1/373 + 0.368/4895 = 0.002756, T2 = 363 K (90 degrees Celsius).",
+     "rubric": "Integrated form used with kelvin; constant-L assumption stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Clapeyron derivation",
+     "prompt": "Derive dp/dT = L/(T Delta v) from mu equality along coexistence.",
+     "solution": "dmu_alpha = dmu_beta; -s_alpha dT + v_alpha dp = -s_beta dT + v_beta dp; rearrange dp/dT = Delta s/Delta v = L/(T Delta v).",
+     "rubric": "Molar quantities and sign conventions consistent.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Latent heat from vapour pressure",
+     "prompt": "Given vapour pressures at two temperatures, describe extracting L and two checks on validity.",
+     "solution": "Slope of ln p vs 1/T is -L/R; check linearity over range and that T is well below Tc / vapour near-ideal.",
+     "rubric": "Method plus assumption checks, not just formula.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "p-T phase diagram",
+    "description": "Schematic p-T diagram with solid/liquid/gas regions, triple point, critical point, and backward-sloping fusion curve for water.",
+    "spec": "x: T; y: p (log); coexistence curves dp/dT=L/(T Delta v)"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 5"
+    }
+   ]
+  },
+  {
+   "id": "real-gases-van-der-waals-equation-critical-point",
+   "title": "Real gases, van der Waals equation, critical point",
+   "entry": "Real gases liquefy, deviate from pV = nRT at high pressure, and have a critical point; the ideal gas does none of these. Van der Waals' equation adds two physical corrections, molecular volume and attraction, and with them predicts condensation and critical behaviour qualitatively. This unit develops the equation, its isotherms and Maxwell construction, reduced variables and corresponding states, and where modern equations of state take over for quantitative engineering.",
+   "study": [
+    {
+     "heading": "Deviations and compressibility factor",
+     "body": "The compressibility factor Z = pV/(nRT) equals one for ideal gas and measures deviation. At moderate pressure attractions dominate, Z < 1, gas is more compressible; at high pressure finite molecular volume dominates, Z > 1. Deviations grow near condensation and vanish as p tends to zero, where all gases become ideal. Boyle temperature is where initial slope of Z versus p vanishes, attractions and volume cancelling to first order. Virial expansion Z = 1 + B(T)/Vm + C(T)/Vm^2 + ... organises deviations systematically, with B(T) calculable from intermolecular potentials and measurable precisely, linking macroscopic data to molecular forces. Second virial coefficient sign change at Boyle temperature is a clean molecular diagnostic: below it attractions win, above it excluded volume wins, in initial deviation from ideality.",
+     "equations": [
+      "Z=\\frac{pV}{nRT}",
+      "Z=1+\\frac{B(T)}{V_m}+\\frac{C(T)}{V_m^2}+\\cdots"
+     ]
+    },
+    {
+     "heading": "Van der Waals equation",
+     "body": "Van der Waals corrected ideal gas in two ways: available volume reduces by excluded volume nb, and attractions reduce pressure by a n^2/V^2, since molecules near the wall are pulled back by neighbours, an effect proportional to density squared. The equation (p + a n^2/V^2)(V - nb) = nRT captures liquefaction with substance-specific constants a and b fitted to critical data. It is mean-field: attractions are treated as uniform background, ignoring correlations and fluctuations. Despite quantitative shortcomings, it remains the clearest bridge from molecular picture to phase behaviour, and its structure echoes in modern cubic equations of state used in process engineering. Cubic equations retain van der Waals structure because it extrapolates sensibly into liquid region, unlike virial series which converge only at modest densities.",
+     "equations": [
+      "\\left(p+a\\frac{n^2}{V^2}\\right)(V-nb)=nRT"
+     ]
+    },
+    {
+     "heading": "Isotherms, instability, and Maxwell construction",
+     "body": "Below Tc, van der Waals isotherms develop an S-shaped loop with a region where (partial p/partial V)_T > 0, mechanically unstable: compressing would lower pressure, so homogeneous fluid cannot exist there. Real system phase-separates into liquid and vapour at constant pressure given by Maxwell equal-area construction, replacing the loop with a horizontal tie line where mu_liquid = mu_vapour. Metastable branches near the loop ends correspond to superheated liquid and supersaturated vapour. At Tc the loop shrinks to an inflection point with horizontal tangent, defining critical constants in terms of a and b. Above Tc isotherms are monotonic: no condensation. Spinodal decomposition, quenching into unstable region, produces interconnected phase patterns unlike nucleation droplets, important in alloys, glasses, and polymer blends processing.",
+     "equations": [
+      "\\left(\\frac{\\partial p}{\\partial V}\\right)_{T_c}=0,\\qquad \\left(\\frac{\\partial^2 p}{\\partial V^2}\\right)_{T_c}=0"
+     ]
+    },
+    {
+     "heading": "Critical constants and corresponding states",
+     "body": "Critical conditions give Vc = 3nb, pc = a/(27 b^2), and Tc = 8a/(27 Rb) per mole basis, so a and b can be obtained from measured Tc, pc. Predicted critical compressibility Zc = pc Vc/(R Tc) = 3/8 = 0.375 for all substances, while real values cluster near 0.27, a quantitative failure showing mean-field limits. In reduced variables pr = p/pc, Tr = T/Tc, Vr = V/Vc, the equation becomes substance-independent: law of corresponding states. Real fluids obey it approximately, better with acentric-factor corrections. Corresponding states lets properties of one fluid estimate another's, valuable when data are scarce. Critical opalescence and diverging correlation length mean density fluctuations span optical wavelengths; mean-field equations cannot capture exponents, motivating renormalisation-group theory of critical phenomena.",
+     "equations": [
+      "V_c=3nb,\\quad p_c=\\frac{a}{27b^2},\\quad T_c=\\frac{8a}{27Rb}",
+      "\\left(p_r+\\frac{3}{V_r^2}\\right)\\left(V_r-\\tfrac{1}{3}\\right)=\\frac{8}{3}T_r"
+     ]
+    },
+    {
+     "heading": "Beyond van der Waals",
+     "body": "Quantitative work uses virial equations at low density, cubic equations (Peng-Robinson, Soave-Redlich-Kwong) with temperature-dependent attraction for process design, and multiparameter Helmholtz models for reference-quality properties of water, refrigerants, and gases. Statistical mechanics connects these to intermolecular potentials via partition functions and simulation. Near critical points all analytic equations fail on exponents: real critical exponents are universal but non-mean-field, described by scaling and renormalisation. The van der Waals picture should therefore be used for mechanism and estimates, not custody-transfer numbers. Safety framing: high-pressure gas storage and supercritical fluids demand rated vessels and relief, since stored energy is large. Reference equations of state, such as IAPWS for water, are Helmholtz-energy surfaces fitted to decades of data, delivering custody-grade properties where cubic models suffice only for screening.",
+     "equations": [
+      "Z_c^{\\text{vdW}}=\\frac{3}{8}=0.375\\quad\\text{vs real}\\approx0.27"
+     ]
+    }
+   ],
+   "regime": "Van der Waals is qualitative to semi-quantitative: Zc, liquid densities, and critical exponents are off, and a, b are effectively temperature-dependent. It fails for strongly polar, associating, or quantum gases without modification. Use virial, cubic, or reference equations matched to density range for engineering accuracy.",
+   "workedExample": {
+    "prompt": "For carbon dioxide take a = 0.364 Pa m^6/mol^2, b = 4.27 x 10^-5 m^3/mol. Compute pressure of 1.00 mol in 1.00 L at 300 K by van der Waals and ideal gas, and Tc from a,b.",
+    "solution": "p = RT/(V-b) - a/V^2 = 2494/(1.000e-3 - 4.27e-5) - 0.364/1.00e-6 = 2.605e6 - 0.364e6 = 2.24 MPa. Ideal: RT/V = 2.49 MPa. Attractions dominate here. Tc = 8a/(27Rb) = 8(0.364)/(27 x 8.314 x 4.27e-5) = 304 K, near the observed critical temperature.",
+    "answer": "p_vdW = 2.24 MPa vs ideal 2.49 MPa; Tc = 304 K"
+   },
+   "commonErrors": [
+    "Using a,b with mismatched units (litres/bar versus SI) without conversion.",
+    "Reading the unstable loop region as physical homogeneous states instead of applying Maxwell construction.",
+    "Expecting van der Waals Zc = 0.375 or liquid densities to be quantitatively accurate."
+   ],
+   "cards": [
+    {
+     "q": "Define compressibility factor Z.",
+     "a": "Z = pV/(nRT); 1 for ideal gas.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Physical meaning of a and b?",
+     "a": "a measures intermolecular attraction; b excluded volume per mole.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Write van der Waals equation.",
+     "a": "(p + a n^2/V^2)(V - nb) = nRT.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Critical constants from a,b (per mole)?",
+     "a": "Vc = 3b, pc = a/(27b^2), Tc = 8a/(27Rb).",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "What replaces the unstable loop?",
+     "a": "Horizontal coexistence tie line from Maxwell equal-area construction, mu equal in both phases.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Law of corresponding states?",
+     "a": "In reduced variables p/pc, T/Tc, V/Vc, fluids share approximately one equation of state.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Virial expansion form?",
+     "a": "Z = 1 + B(T)/Vm + C(T)/Vm^2 + ...",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Why Z < 1 at moderate pressure typically?",
+     "a": "Attractions pull molecules together, reducing p below ideal at given V,T.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Z = 0.900 means the gas is",
+     "options": [
+      "supercritical",
+      "less compressible than ideal",
+      "exactly ideal",
+      "more compressible than ideal"
+     ],
+     "answerIndex": 3,
+     "explanation": "pV below ideal value; attractions dominate.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Increasing a at fixed b, V, T does what to p?",
+     "options": [
+      "Lowers p",
+      "No effect",
+      "Doubles p",
+      "Raises p"
+     ],
+     "answerIndex": 0,
+     "explanation": "Attraction term subtracts a n^2/V^2 from pressure.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Tc from a = 0.364, b = 4.27e-5 (SI) is about",
+     "options": [
+      "354 K",
+      "254 K",
+      "304 K",
+      "204 K"
+     ],
+     "answerIndex": 2,
+     "explanation": "Tc = 8a/(27Rb) = 304 K.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "The region (partial p/partial V)_T > 0 is",
+     "options": [
+      "stable gas",
+      "mechanically unstable",
+      "a stable homogeneous liquid phase",
+      "critical point"
+     ],
+     "answerIndex": 1,
+     "explanation": "Homogeneous fluid cannot exist there; phase separation occurs.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Van der Waals predicts Zc equal to",
+     "options": [
+      "1.000",
+      "0.500",
+      "0.375",
+      "0.250"
+     ],
+     "answerIndex": 2,
+     "explanation": "Zc = 3/8 = 0.375, above typical real values near 0.27.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "At very low pressure all gases approach",
+     "options": [
+      "Z = 1",
+      "Z = 3/8",
+      "Z = 0",
+      "condensation"
+     ],
+     "answerIndex": 0,
+     "explanation": "Ideal-gas limit as p tends to zero.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Isotherms and Maxwell line",
+     "prompt": "Numerically plot van der Waals isotherms for CO2 constants at 280, 304, 340 K and locate the unstable region at 280 K.",
+     "solution": "p(V) = RT/(V-b) - a/V^2; at 280 K slope positive between spinodal volumes; Maxwell pressure replaces loop with horizontal line of equal area.",
+     "rubric": "Code or careful plot; spinodal condition (partial p/partial V)_T = 0 identified.",
+     "code": "import numpy as np\nR,a,b=8.314,0.364,4.27e-5\nV=np.linspace(6e-5,2e-3,2000)\nfor T in (280,304,340):\n    p=R*T/(V-b)-a/V**2\n    print(T, p.min()/1e6, p.max()/1e6)",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Boyle temperature estimate",
+     "prompt": "For van der Waals gas show B(T) = b - a/(RT) and find Boyle temperature; evaluate for CO2 constants.",
+     "solution": "Expand Z: pV/(RT) approx 1 + (b - a/(RT))/V; B=0 at T_B = a/(Rb) = 0.364/(8.314 x 4.27e-5) = 1025 K.",
+     "rubric": "Expansion to first order in 1/V shown.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Corresponding states",
+     "prompt": "A fluid at Tr = 1.20, pr = 1.00: estimate Vr from reduced van der Waals equation by solving numerically or graphically.",
+     "solution": "Solve (1 + 3/Vr^2)(Vr - 1/3) = (8/3)(1.20) = 3.20; root Vr approx 2.5 (check: (1+0.48)(2.167)=3.21).",
+     "rubric": "Root verified by substitution; approximation acknowledged.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 5"
+      },
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Van der Waals isotherms",
+    "description": "Plot p versus molar volume at T below, at, above Tc with Maxwell tie line and critical point marked.",
+    "spec": "x: Vm; y: p; p=RT/(Vm-b)-a/Vm^2, CO2 a,b"
+   },
+   "codeExercise": {
+    "title": "Van der Waals pressure and critical constants",
+    "prompt": "Write Python to compute, for CO2 constants a=0.364 Pa m^6/mol^2 and b=4.27e-5 m^3/mol, the van der Waals and ideal pressures of 1 mol in 1.00 L at 300 K, plus Tc, pc, Vc. Print each with units in MPa/K/cm^3.",
+    "starter": "R=8.314462618\na=0.364\nb=4.27e-5\nn=1.0\nV=1.00e-3\nT=300.0\n# compute p_vdw, p_ideal, Tc, pc, Vc and print",
+    "expected": "p_vdw approx 2.24 MPa, p_ideal approx 2.49 MPa, Tc approx 304 K, pc approx 7.39 MPa, Vc = 128 cm^3/mol"
+   },
+   "sources": [
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 2"
+    }
+   ]
+  },
+  {
+   "id": "radiation-thermodynamics-blackbody-preview-stefanboltzmann-from",
+   "title": "Radiation thermodynamics: blackbody preview, Stefan–Boltzmann from thermodynamics",
+   "entry": "Hot objects glow, and the radiation filling a cavity behaves like a gas with pressure, energy, and entropy. Remarkably, thermodynamics alone, without quantum theory, forces energy density to scale as T^4 and gives radiation pressure as one third of energy density. This unit derives those results, states the Stefan-Boltzmann law, and previews the Planck spectrum that later resolves the ultraviolet catastrophe and founded quantum physics.",
+   "study": [
+    {
+     "heading": "Cavity radiation as a thermodynamic system",
+     "body": "An isothermal cavity with small hole emits radiation whose spectrum depends only on T, blackbody radiation, regardless of wall material. Inside, photon gas fills volume V with energy U = u(T) V, where u is energy density. Electromagnetic theory gives radiation pressure p = u/3 for isotropic radiation, since photons carry momentum E/c and average over directions. Photons are continually absorbed and emitted by walls, so photon number is not conserved and chemical potential mu = 0. Treating this as a working substance in thermodynamic cycles is legitimate and powerful: general identities plus p = u/3 determine u(T) completely up to one constant that thermodynamics cannot fix. Cosmic microwave background is cavity radiation at 2.725 K, its spectrum the most precise blackbody known, anchoring cosmology and illustrating photon-gas thermodynamics on universal scale.",
+     "equations": [
+      "U=u(T)V,\\qquad p=\\frac{u}{3},\\qquad \\mu=0"
+     ]
+    },
+    {
+     "heading": "Deriving u proportional to T^4",
+     "body": "Apply the thermodynamic equation of state (partial U/partial V)_T = T(partial p/partial T)_V - p. Left side is u(T); right side is T u'(T)/3 - u/3. Thus u = (T u' - u)/3, giving T du/dT = 4u, so u = a_rad T^4. No microscopic model entered beyond p = u/3. Entropy follows: S = (4/3) a_rad T^3 V, and adiabatic expansion obeys T V^(1/3) = const, analogous to ideal gas with gamma = 4/3. Heat capacity at constant volume is 4 a_rad T^3 V. These scalings govern radiation-dominated stars and the early universe, where photon gas thermodynamics is not a curiosity but the main physics. Radiation-dominated era of early universe expanded with photon-gas equation of state, pressure one third energy density, shaping expansion rate before matter came to dominate.",
+     "equations": [
+      "u=a_{\\mathrm{rad}}T^4",
+      "S=\\frac{4}{3}a_{\\mathrm{rad}}T^3V,\\qquad TV^{1/3}=\\text{const (adiabatic)}"
+     ]
+    },
+    {
+     "heading": "Stefan-Boltzmann law and emissivity",
+     "body": "Energy flux escaping through a small hole, or emitted by a black surface, is F = sigma T^4, with sigma = c a_rad/4. The T^4 dependence is thermodynamic; sigma's value needs electromagnetic/quantum theory or measurement, now fixed through exact SI constants. Real surfaces emit epsilon sigma T^4 with emissivity epsilon between 0 and 1, and absorb the same fraction of incident radiation at same wavelength and direction, Kirchhoff's law: good absorbers are good emitters. Net radiative exchange between surface and surroundings is epsilon sigma (T^4 - T_env^4) per area. This governs cooling of electronics, building heat loss, planetary energy balance, and why insulation uses low-emissivity reflective layers. Selective surfaces for solar collectors maximise absorptivity in visible while minimising infrared emissivity, exploiting Kirchhoff's law spectrally rather than violating it, a key design subtlety.",
+     "equations": [
+      "F=\\sigma T^4,\\qquad \\sigma=5.670374419\\times10^{-8}\\ \\mathrm{W\\,m^{-2}\\,K^{-4}}",
+      "F_{\\text{net}}=\\varepsilon\\sigma\\left(T^4-T_{\\text{env}}^4\\right)"
+     ]
+    },
+    {
+     "heading": "Spectrum preview: Wien and Planck",
+     "body": "Thermodynamics fixes total energy but not its distribution over wavelength. Wien's displacement law, peak wavelength times T constant, follows from scaling arguments; hotter bodies peak bluer. Classical equipartition applied to cavity modes gives Rayleigh-Jeans spectrum diverging at short wavelength, ultraviolet catastrophe, signalling missing physics. Planck's law, derived by quantising mode energies in units h nu, matches experiment, integrates to sigma T^4, and reduces to Rayleigh-Jeans at long wavelength. Full derivation belongs to statistical mechanics; here note the pattern: thermodynamics constrains, microscopic theory completes. Pyrometry and stellar temperature estimates use these laws, with emissivity and atmospheric absorption as practical corrections. Planck's constant entered physics here; photoelectric effect and atomic spectra later confirmed quantisation, but blackbody spectrum alone already forced departure from classical equipartition.",
+     "equations": [
+      "\\lambda_{\\max}T=b_{\\text{Wien}}\\approx2.898\\times10^{-3}\\ \\mathrm{m\\,K}"
+     ]
+    },
+    {
+     "heading": "Radiation pressure and applications",
+     "body": "Radiation pressure p = u/3 = a_rad T^4/3 is tiny at room temperature, about 10^-6 Pa order, but dominates inside stars and drives stellar winds, comet tails, solar sails, and laser cooling forces. At Earth's distance solar flux near 1360 W/m^2 gives pressure of order 10^-6 Pa, small yet exploitable over large sail areas and long times. In inertial-confinement and high-energy-density physics radiation transport couples matter and photons. Safety framing: intense radiation sources, lasers, arcs, and hot furnaces damage eyes and skin; shielding, interlocks, and rated eyewear are part of the physics laboratory, not optional extras. Thermal imaging cameras infer temperature from infrared flux, requiring emissivity settings: shiny metal reflects surroundings and reads falsely cold unless surface properties are accounted for.",
+     "equations": [
+      "p_{\\text{rad}}=\\frac{a_{\\text{rad}}T^4}{3}=\\frac{4\\sigma T^4}{3c}"
+     ]
+    }
+   ],
+   "regime": "Blackbody formulas assume thermal equilibrium and opaque, isothermal emitters; real emissivity depends on wavelength, angle, and surface condition. Stefan-Boltzmann net exchange assumes large surroundings and diffuse surfaces. Radiation thermodynamics with mu = 0 requires walls that absorb/emit photons; a perfectly reflecting cavity of fixed photon number is a different system.",
+   "workedExample": {
+    "prompt": "A black surface at 1000 K radiates into cold surroundings. Find emitted flux, and peak wavelength. What flux at 2000 K?",
+    "solution": "F = sigma T^4 = 5.670e-8 x (1000)^4 = 5.67 x 10^4 W/m^2 = 56.7 kW/m^2. Wien: lambda_max = 2.898e-3/1000 = 2.90 micrometres, infrared. At 2000 K flux scales by 2^4 = 16, giving 907 kW/m^2, and peak shifts to 1.45 micrometres.",
+    "answer": "56.7 kW/m^2, peak 2.90 um; at 2000 K, 907 kW/m^2"
+   },
+   "commonErrors": [
+    "Using Celsius in sigma T^4, badly underestimating flux.",
+    "Confusing energy density u (J/m^3) with flux F (W/m^2); factor c/4 connects them.",
+    "Treating emissivity as universal constant rather than wavelength/surface dependent."
+   ],
+   "cards": [
+    {
+     "q": "Radiation pressure versus energy density?",
+     "a": "p = u/3 for isotropic cavity radiation.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Thermodynamic derivation result for u(T)?",
+     "a": "u = a_rad T^4, from (partial U/partial V)_T identity with p = u/3.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Stefan-Boltzmann law?",
+     "a": "F = sigma T^4 for black surface; epsilon sigma T^4 for real surface.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Why is photon chemical potential zero?",
+     "a": "Photon number is not conserved; walls absorb and emit freely, equilibrium minimises F at mu = 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Wien displacement law?",
+     "a": "lambda_max T = 2.898 x 10^-3 m K.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Kirchhoff's law statement?",
+     "a": "At given wavelength/direction, emissivity equals absorptivity in thermal equilibrium.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Adiabatic relation for photon gas?",
+     "a": "T V^(1/3) = const, gamma = 4/3 analogue.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Net radiative flux to surroundings?",
+     "a": "epsilon sigma (T^4 - T_env^4) per unit area.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Black surface at 500 K emits flux about",
+     "options": [
+      "35.4 kW/m^2",
+      "354 kW/m^2",
+      "0.354 kW/m^2",
+      "3.54 kW/m^2"
+     ],
+     "answerIndex": 3,
+     "explanation": "sigma T^4 = 5.67e-8 x 6.25e10 = 3.54 kW/m^2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Doubling blackbody temperature multiplies flux by",
+     "options": [
+      "16.0",
+      "2.00",
+      "8.00",
+      "4.00"
+     ],
+     "answerIndex": 0,
+     "explanation": "F proportional to T^4; 2^4 = 16.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Peak wavelength for T = 5800 K is about",
+     "options": [
+      "1.00 um",
+      "0.500 um",
+      "2.00 um",
+      "0.250 um"
+     ],
+     "answerIndex": 1,
+     "explanation": "lambda_max = 2.898e-3/5800 = 0.500 um, visible.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Radiation pressure in cavity with u = 0.300 J/m^3 is",
+     "options": [
+      "3.00 Pa",
+      "0.100 Pa",
+      "0.300 Pa",
+      "0.900 Pa"
+     ],
+     "answerIndex": 1,
+     "explanation": "p = u/3 = 0.100 Pa.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "A polished metal has low emissivity, so at given T it",
+     "options": [
+      "absorbs strongly",
+      "emits strongly",
+      "emits weakly",
+      "violates Kirchhoff"
+     ],
+     "answerIndex": 2,
+     "explanation": "Low epsilon means weak emission and weak absorption.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Ultraviolet catastrophe refers to classical prediction of",
+     "options": [
+      "zero total emission",
+      "no peak",
+      "negative radiation pressure values",
+      "infinite short-wavelength energy"
+     ],
+     "answerIndex": 3,
+     "explanation": "Rayleigh-Jeans spectrum diverges at short wavelength.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Planetary balance estimate",
+     "prompt": "A planet absorbs solar flux averaged 240 W/m^2 over its surface and reradiates as blackbody. Estimate equilibrium temperature.",
+     "solution": "sigma T^4 = 240 gives T = (240/5.670e-8)^(1/4) = 255 K.",
+     "rubric": "Fourth root handled; greenhouse caveat noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "T^4 from thermodynamics",
+     "prompt": "Derive u proportional to T^4 from p = u/3 and the energy equation.",
+     "solution": "(partial U/partial V)_T = u; RHS T u'/3 - u/3; equate, T du/dT = 4u, integrate u = a T^4.",
+     "rubric": "Each step justified; constant left undetermined by thermodynamics.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Radiative cooling",
+     "prompt": "A 0.0100 m^2 black plate at 600 K faces 300 K surroundings. Net radiative power loss?",
+     "solution": "P = A sigma (600^4 - 300^4) = 0.0100 x 5.670e-8 x 1.215e11 = 68.9 W.",
+     "rubric": "Net exchange formula, kelvin, area included.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up2",
+       "locator": "ch. 1"
+      },
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 7"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Blackbody spectra",
+    "description": "Plot Planck spectral radiance curves at 3000, 4500, 6000 K showing peak shift and area growth as T^4.",
+    "spec": "x: wavelength (um); y: spectral radiance; Wien peaks marked"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up2",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 7"
+    },
+    {
+     "id": "nist-codata",
+     "locator": "recommended values"
+    }
+   ]
+  },
+  {
+   "id": "transport-thermodynamics-onsager-relations-thermoelectric-effect",
+   "title": "Transport thermodynamics: Onsager relations, thermoelectric effects",
+   "entry": "Equilibrium thermodynamics says where systems end up; transport theory describes currents on the way there, heat, charge, and matter flowing under gradients. This unit introduces linear flux-force relations, Onsager reciprocity from microscopic reversibility, entropy production as the organising principle, and thermoelectric effects where heat and charge currents couple. The payoff is practical: thermocouples, Peltier coolers, thermoelectric generators, and a framework unifying diffusion, conduction, and coupled transport.",
+   "study": [
+    {
+     "heading": "Fluxes, forces, and entropy production",
+     "body": "Near equilibrium, currents are linear in driving forces: heat current proportional to temperature gradient (Fourier), charge current to electric field (Ohm), mass current to chemical-potential gradient (Fick diffusion). Irreversible thermodynamics chooses fluxes J_i and conjugate forces X_i so entropy production rate per volume is sum J_i X_i, and must be non-negative by the second law. Correct conjugate pairing matters: for heat flow the force is gradient of 1/T, not simply gradient of T, though near uniform T they are proportional. This structure constrains coupling coefficients and guarantees dissipation has the right sign, turning transport modelling from curve-fitting into constrained theory. Local equilibrium assumption lets temperature and chemical potential be defined in small volume elements despite gradients, foundation of continuum transport theory across physics and engineering.",
+     "equations": [
+      "\\dot{s}_{\\text{gen}}=\\sum_i J_i X_i\\ge0",
+      "\\mathbf{J}_q=-\\kappa\\nabla T,\\qquad \\mathbf{J}_e=\\sigma\\mathbf{E}"
+     ]
+    },
+    {
+     "heading": "Onsager reciprocal relations",
+     "body": "When several fluxes couple, J_i = sum_j L_ij X_j, Onsager showed L_ij = L_ji (with sign changes for variables odd under time reversal, and magnetic field reversal in Casimir form). The symmetry comes from microscopic reversibility and fluctuation regression, deep results with elementary consequences: cross-effects come in reciprocal pairs with equal coefficients. Thermoelectric Seebeck and Peltier coefficients are thus linked, as are electro-osmosis and streaming potential. Measuring one cross-effect predicts the other. Onsager relations hold in linear regime near equilibrium; far from equilibrium, nonlinear transport needs kinetic theory or simulation, and reciprocity in simple form need not survive. Reciprocity tests are experimental checks on transport measurements: independently measured cross-coefficients agreeing confirms linear regime and correct conjugate variable identification. Onsager received the Nobel Prize for establishing this reciprocity structure in irreversible thermodynamics.",
+     "equations": [
+      "J_i=\\sum_j L_{ij}X_j,\\qquad L_{ij}=L_{ji}"
+     ]
+    },
+    {
+     "heading": "Thermoelectric effects: Seebeck, Peltier, Thomson",
+     "body": "A temperature gradient in a conductor drives charge current; open-circuit, a voltage appears, Seebeck effect, with coefficient S = -Delta V/Delta T depending on material and temperature. Junctions of dissimilar materials make thermocouples for thermometry. Conversely, current across a junction absorbs or releases heat beyond Joule heating, Peltier effect, with coefficient Pi = S T by Onsager/Kelvin relation. Thomson effect is reversible heat absorption along a current-carrying conductor in a temperature gradient. Signs depend on carrier type; semiconductors achieve large |S| and are used in Peltier coolers and radioisotope generators where reliability outweighs modest efficiency. Thermocouple tables are integrals of S(T) over temperature, since Seebeck coefficient itself varies; assuming constant S over hundreds of kelvin introduces systematic errors. Reversing current reverses Peltier heating into cooling at a given junction.",
+     "equations": [
+      "\\Delta V=-S\\Delta T,\\qquad \\Pi=ST"
+     ]
+    },
+    {
+     "heading": "Figure of merit and device limits",
+     "body": "Thermoelectric material quality is summarised by zT = S^2 sigma T/kappa, combining power factor S^2 sigma with low thermal conductivity kappa. Good materials need high S, high electrical conductivity, and low thermal conductivity simultaneously, conflicting demands met partially in heavily doped semiconductors, alloys, and nanostructured materials that scatter phonons more than electrons. Device efficiency is bounded by Carnot factor times a zT-dependent factor; zT near 1 gives useful cooling and niche generation, higher values remain research frontier. Contact resistance, thermal interfaces, and temperature dependence of properties often dominate real devices. Thermodynamics sets the bound; materials physics decides approach to it. Peltier coolers suit small, precise temperature control, laser diodes and detectors, where solid-state reliability outweighs efficiency inferior to vapour-compression refrigeration at large scale.",
+     "equations": [
+      "zT=\\frac{S^2\\sigma T}{\\kappa}"
+     ]
+    },
+    {
+     "heading": "Coupled transport beyond thermoelectrics",
+     "body": "Same framework covers thermal diffusion (Soret effect, mass flow from temperature gradient) and its reciprocal Dufour effect, electrokinetic phenomena in membranes and soils, and coupled heat-mass transfer in drying and fuel cells. Choosing fluxes/forces with entropy production as guide prevents sign and coupling errors. In anisotropic crystals L_ij are tensors constrained by crystal symmetry, giving directional Seebeck and Hall-type transverse effects. Magnetic fields add antisymmetric parts, Nernst and Ettingshausen effects, with Onsager-Casimir symmetry L_ij(B) = L_ji(-B). Transport thermodynamics thus unifies a catalogue of named effects into one reciprocal structure. Membrane transport in cells couples ion fluxes to voltage and concentration gradients through same flux-force structure, with active pumps adding chemical driving forces. Named effects multiply, but entropy production keeps the accounting unified and constrained.",
+     "equations": [
+      "L_{ij}(\\mathbf{B})=L_{ji}(-\\mathbf{B})\\quad\\text{(Onsager-Casimir)}"
+     ]
+    }
+   ],
+   "regime": "Linear flux-force laws and Onsager symmetry require near-equilibrium, small gradients, and local equilibrium so T and mu are defined locally. Large currents bring Joule heating, nonlinear I-V, and breakdown. Thermoelectric coefficients vary with temperature and doping; constant-S estimates are local approximations, and device models must integrate over the temperature span.",
+   "workedExample": {
+    "prompt": "A thermocouple pair has relative Seebeck coefficient 40.0 microV/K. Junctions differ by 100 K; find voltage. A Peltier junction with S = 200 microV/K at 300 K carries 2.00 A; estimate Peltier heat rate.",
+    "solution": "Delta V magnitude = S Delta T = 40.0e-6 x 100 = 4.00 mV. Peltier coefficient Pi = S T = 200e-6 x 300 = 0.0600 V; heat rate = Pi I = 0.0600 x 2.00 = 0.120 W absorbed or released depending on current direction, in addition to Joule heating.",
+    "answer": "4.00 mV; Peltier rate 0.120 W"
+   },
+   "commonErrors": [
+    "Confusing Seebeck voltage sign conventions; state which junction and lead arrangement.",
+    "Forgetting Joule heating I^2R alongside reversible Peltier heat, which scales as I.",
+    "Applying Onsager symmetry far from equilibrium or ignoring magnetic-field sign reversal."
+   ],
+   "cards": [
+    {
+     "q": "Entropy production in flux-force form?",
+     "a": "Rate per volume = sum J_i X_i >= 0 for conjugate pairs.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Onsager reciprocal relations?",
+     "a": "L_ij = L_ji in linear near-equilibrium transport (Casimir sign/field variants aside).",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Seebeck effect?",
+     "a": "Temperature gradient produces voltage, Delta V = -S Delta T open-circuit.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Peltier effect and Kelvin relation?",
+     "a": "Current across junction absorbs/releases heat Pi I, with Pi = S T.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Thermoelectric figure of merit?",
+     "a": "zT = S^2 sigma T/kappa.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why are semiconductors used thermoelectrically?",
+     "a": "Large Seebeck coefficient with adequate conductivity; doping optimises zT.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Force conjugate to heat flux?",
+     "a": "Gradient of 1/T (proportional to -grad T/T^2).",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Thomson effect?",
+     "a": "Reversible heat absorption/release along current-carrying conductor in temperature gradient.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "S = 50.0 microV/K, Delta T = 80.0 K. Seebeck voltage magnitude is",
+     "options": [
+      "2.00 mV",
+      "8.00 mV",
+      "6.00 mV",
+      "4.00 mV"
+     ],
+     "answerIndex": 3,
+     "explanation": "V = S Delta T = 50.0e-6 x 80.0 = 4.00 mV.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Pi = S T with S = 100 microV/K at 300 K gives Pi =",
+     "options": [
+      "0.0300 V",
+      "0.100 V",
+      "0.0100 V",
+      "0.300 V"
+     ],
+     "answerIndex": 0,
+     "explanation": "Pi = 100e-6 x 300 = 0.0300 V.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Onsager symmetry L_ij = L_ji rests on",
+     "options": [
+      "Carnot cycle",
+      "microscopic reversibility",
+      "ideal gas law",
+      "energy conservation alone"
+     ],
+     "answerIndex": 1,
+     "explanation": "Fluctuation regression and time-reversal symmetry give reciprocity.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Increasing kappa at fixed S, sigma, T does what to zT?",
+     "options": [
+      "No change",
+      "Lowers zT",
+      "Makes zT negative",
+      "Raises zT"
+     ],
+     "answerIndex": 1,
+     "explanation": "zT = S^2 sigma T/kappa, inversely proportional to kappa.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Entropy production rate must be",
+     "options": [
+      "zero in all cases",
+      "infinite",
+      "non-negative",
+      "negative"
+     ],
+     "answerIndex": 2,
+     "explanation": "Second law: sum J_i X_i >= 0.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "q": "Peltier heat scales with current as",
+     "options": [
+      "I^2",
+      "1/I",
+      "I",
+      "sqrt(I)"
+     ],
+     "answerIndex": 2,
+     "explanation": "Reversible Peltier rate Pi I is linear, unlike Joule I^2R.",
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "zT estimate",
+     "prompt": "Material: S = 200 microV/K, sigma = 1.00e5 S/m, kappa = 1.50 W/m/K at T = 300 K. Compute zT.",
+     "solution": "zT = (200e-6)^2 (1.00e5)(300)/1.50 = (4.00e-8)(3.00e7)/1.50 = 0.800.",
+     "rubric": "Units combined correctly; value near useful range commented.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Kelvin relation idea",
+     "prompt": "Explain how Onsager reciprocity links Seebeck and Peltier coefficients to Pi = S T.",
+     "solution": "Coupled heat/charge flux matrix symmetry equates cross-coefficients; identifying S from open-circuit condition and Pi from isothermal current gives Pi = S T.",
+     "rubric": "Conjugate flux-force choice mentioned; result not merely quoted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Thermocouple error sources",
+     "prompt": "List three error sources in thermocouple thermometry and mitigations.",
+     "solution": "Reference-junction drift (measure/compensate), lead inhomogeneity and ageing (calibrate, replace), thermal shunting/radiation (immersion depth, shielding).",
+     "rubric": "Each source paired with practical mitigation.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 9"
+      },
+      {
+       "id": "pathria-beale-statistical-mechanics",
+       "locator": "transport chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "process",
+    "title": "Thermoelectric couple",
+    "description": "Diagram of two dissimilar legs between hot/cold junctions showing Seebeck voltage and Peltier heat flow directions.",
+    "spec": "Junctions Th,Tc; V=S Delta T; heat Pi I at junction"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "kittel-kroemer-thermal-physics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "pathria-beale-statistical-mechanics",
+     "locator": "transport chapters"
+    }
+   ]
+  },
+  {
+   "id": "information-thermodynamics-maxwell-s-demon-landauer-principle",
+   "title": "Information & thermodynamics: Maxwell's demon, Landauer principle",
+   "entry": "Maxwell imagined a demon sorting fast and slow molecules, apparently defeating the second law. Resolving the paradox took a century and revealed that information is physical: acquiring, storing, and erasing bits have thermodynamic costs. This unit follows the argument from demon to Szilard engine to Landauer's erasure principle, with consequences for computation, measurement, and the foundations of statistical mechanics. It also clarifies what computation fundamentally costs.",
+   "study": [
+    {
+     "heading": "Maxwell's demon and the apparent paradox",
+     "body": "Maxwell's 1867 demon watches molecules approaching a trapdoor between two gas chambers, opening it for fast molecules one way and slow the other, creating a temperature difference without work. That difference could drive an engine, violating Kelvin-Planck. Early responses invoked measurement disturbance, but modern analysis shows measurement can in principle be done reversibly; the unavoidable cost lies elsewhere. The demon must record outcomes to act, and its memory fills. A finite demon in a cyclic process must erase records to continue, and erasure, Landauer showed, dissipates heat. Information processing closes the thermodynamic loop and saves the second law. Demon variants, ratchets and pawls, Feynman-Smoluchowski, fail at uniform temperature because thermal fluctuations of the mechanism itself restore detailed balance, another route to same conclusion.",
+     "equations": [
+      "\\text{Sorting gain} \\le \\text{erasure cost}"
+     ]
+    },
+    {
+     "heading": "Szilard engine: one molecule, one bit",
+     "body": "Szilard's 1929 model strips the demon to essentials: one molecule in a box, a partition inserted at the middle, measurement of which side the molecule is on, then isothermal expansion pushing a piston to extract kT ln 2 of work. Knowing one bit, left or right, converts heat from a reservoir into work with perfect efficiency in that step. But the memory holding the bit must be reset for the next cycle. Erasing one bit costs at least kT ln 2 dissipated as heat, exactly cancelling the gain. The model makes quantitative the slogan that information is a thermodynamic resource, convertible to work at rate kT ln 2 per bit. Szilard engine variants have been realised with colloidal particles and feedback, measuring work extraction and erasure costs in agreement with information-thermodynamic bounds.",
+     "equations": [
+      "W_{\\text{extracted}}=kT\\ln2\\ \\text{per bit}"
+     ]
+    },
+    {
+     "heading": "Landauer principle and erasure cost",
+     "body": "Landauer's principle states erasing one bit of information, resetting a memory element from unknown 0/1 to standard state, reduces its entropy by k ln 2 and must export at least that entropy to surroundings, dissipating heat Q >= kT ln 2. At 300 K this is about 2.87 x 10^-21 J per bit, far below current computer switching energies, so it is a fundamental floor, not a present engineering limit. Experiments with colloidal particles and single-electron devices have verified Landauer bound within factors of order unity. Logically irreversible operations, erasure, AND gates discarding inputs, carry this cost; logically reversible computation can in principle avoid it, at price of keeping records. Landauer bound also limits sensing and control: resetting a sensor each cycle costs erasure energy, relevant to ultra-low-power and molecular-scale devices design.",
+     "equations": [
+      "Q_{\\text{erase}}\\ge kT\\ln2\\ \\text{per bit}"
+     ]
+    },
+    {
+     "heading": "Entropy, information, and measurement",
+     "body": "Shannon entropy H = -sum p_i log2 p_i measures information in bits; Gibbs entropy S = -k sum p_i ln p_i is the same functional in thermodynamic units, S = k ln 2 x H for corresponding distributions. Measurement creates correlation between system and memory, mutual information, reducing joint entropy accounting in ways that resolve demon paradoxes without invoking disturbance. Feedback control, Maxwell-demon experiments with feedback traps, extract work bounded by mutual information: W <= kT ln 2 x I_bits. Fluctuation theorems generalise second law to small systems, with information terms included. Foundations and applications meet: sensors, engines, and computers obey one accounting. Mutual information formulation unifies demon, feedback trap, and measurement-based engine analyses, replacing paradox talk with measurable correlations and explicit memory states.",
+     "equations": [
+      "S=-k\\sum_i p_i\\ln p_i=k\\ln2\\cdot H_{\\text{bits}}",
+      "W\\le kT\\ln2\\cdot I\\ \\text{(feedback)}"
+     ]
+    },
+    {
+     "heading": "Implications and limits",
+     "body": "Landauer bound sets minimum energy for irreversible logic and motivates reversible/adiabatic computing research, though practical overheads dominate today. In biology, molecular machines process information with energy budgets near these scales, and proofreading accuracy costs free energy in ways information thermodynamics quantifies. Philosophically, the resolution shows second law is about total entropy including information-bearing degrees of freedom; a demon is a physical system, not an external intelligence exempt from physics. Care is needed: Landauer cost applies to erasure/reset, not to every computation step, and claims of information-energy conversion must specify memory, reservoir, and cycle closure to be meaningful. Quantum information adds entanglement and coherence resources with their own thermodynamic accounting, active research extending Landauer ideas to quantum memories and error correction.",
+     "equations": [
+      "E_{\\min}=kT\\ln2\\approx2.87\\times10^{-21}\\ \\mathrm{J/bit}\\ (300\\ \\mathrm{K})"
+     ]
+    }
+   ],
+   "regime": "Landauer and Szilard results assume a thermal reservoir at T, a memory with two distinguishable states, and cyclic operation including reset. Non-equilibrium initial distributions change costs by their entropy difference. Real devices dissipate far more through resistance, leakage, and control overhead; the bound is a floor, not a design prediction.",
+   "workedExample": {
+    "prompt": "Compute minimum erasure heat per bit at 300 K, and for erasing 1.00 x 10^12 bits. Compare with 1.00 J.",
+    "solution": "kT ln 2 = (1.380649e-23)(300)(0.693) = 2.87 x 10^-21 J/bit. For 1.00e12 bits, minimum heat = 2.87 x 10^-9 J, about 2.87 nJ, utterly negligible beside 1.00 J; real electronics dissipate many orders more per operation.",
+    "answer": "2.87 x 10^-21 J/bit; 2.87 nJ for 10^12 bits"
+   },
+   "commonErrors": [
+    "Charging Landauer cost to measurement itself rather than erasure/reset in cyclic operation.",
+    "Forgetting memory must be reset for a cyclic demon, leaving the books unbalanced.",
+    "Treating Landauer bound as current computer energy per operation rather than a distant floor."
+   ],
+   "cards": [
+    {
+     "q": "What does Maxwell's demon apparently violate?",
+     "a": "Second law: creating temperature difference/work from single reservoir by sorting molecules.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Szilard engine work per bit?",
+     "a": "kT ln 2 extracted using one bit of which-side information.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Landauer principle?",
+     "a": "Erasing one bit dissipates at least kT ln 2 heat to surroundings.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Relation Shannon H and Gibbs S?",
+     "a": "S = k ln 2 x H_bits for corresponding probability distributions.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Why can measurement be reversible in principle?",
+     "a": "Correlation can be created without entropy export; cost appears at erasure/reset for cyclic operation.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Feedback work bound with mutual information I bits?",
+     "a": "W <= kT ln 2 x I.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Landauer energy at 300 K per bit?",
+     "a": "About 2.87 x 10^-21 J.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Logically irreversible operation example?",
+     "a": "Erasure/reset, or AND gate discarding input information.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Minimum erasure heat per bit at 300 K is about",
+     "options": [
+      "2.87e-19 J",
+      "2.87e-21 J",
+      "2.87e-23 J",
+      "2.87e-17 J"
+     ],
+     "answerIndex": 1,
+     "explanation": "kT ln2 = 1.380649e-23 x 300 x 0.693 = 2.87e-21 J.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Szilard engine extracts work using",
+     "options": [
+      "no information",
+      "two bits",
+      "infinite memory",
+      "one bit"
+     ],
+     "answerIndex": 3,
+     "explanation": "Which-side measurement is one bit, yielding kT ln 2.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "The demon's unavoidable cost is mainly in",
+     "options": [
+      "erasing memory",
+      "watching molecules",
+      "opening door",
+      "building box"
+     ],
+     "answerIndex": 0,
+     "explanation": "Cyclic operation requires resetting finite memory, Landauer cost.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Doubling T doubles Landauer cost per bit because it is proportional to",
+     "options": [
+      "T",
+      "T^2",
+      "1/T",
+      "ln T"
+     ],
+     "answerIndex": 0,
+     "explanation": "Q_min = kT ln 2, linear in T.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Shannon entropy is measured in",
+     "options": [
+      "kelvin",
+      "joules",
+      "pascals",
+      "bits"
+     ],
+     "answerIndex": 3,
+     "explanation": "H = -sum p log2 p is in bits.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "q": "Reversible computation aims to avoid",
+     "options": [
+      "all energy use",
+      "memory",
+      "erasure cost",
+      "time"
+     ],
+     "answerIndex": 2,
+     "explanation": "Keeping records avoids logically irreversible erasure, in principle.",
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Erasure at low temperature",
+     "prompt": "Compare Landauer cost per bit at 300 K and 3.00 K; comment on cryogenic computing.",
+     "solution": "Costs 2.87e-21 J and 2.87e-23 J, factor 100 lower; but refrigeration to maintain 3 K costs far more work than saved for ordinary loads.",
+     "rubric": "Scaling plus system-level caveat.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Szilard cycle accounting",
+     "prompt": "Trace entropy/energy through Szilard cycle including memory reset, showing net second-law compliance.",
+     "solution": "Expansion extracts kT ln2, reservoir entropy falls k ln2; erasure exports at least k ln2 entropy as heat; net >= 0.",
+     "rubric": "Memory included as physical system.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Information to work",
+     "prompt": "A feedback trap gains I = 2.50 bits mutual information at 300 K. Maximum work extractable?",
+     "solution": "W_max = kT ln2 x I = 2.87e-21 x 2.50 = 7.18e-21 J.",
+     "rubric": "Bound labelled maximum; ideal feedback assumed.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "schroeder-thermal-physics",
+       "locator": "ch. 3"
+      },
+      {
+       "id": "kittel-kroemer-thermal-physics",
+       "locator": "ch. 4"
+      },
+      {
+       "id": "nist-codata",
+       "locator": "recommended values"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "process",
+    "title": "Szilard engine cycle",
+    "description": "Four-panel cycle: partition insertion, measurement bit, isothermal expansion, memory erasure with heat dump.",
+    "spec": "Panels with molecule, piston, memory state, Q >= kT ln 2"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "schroeder-thermal-physics",
+     "locator": "ch. 3"
+    },
+    {
+     "id": "kittel-kroemer-thermal-physics",
+     "locator": "ch. 4"
+    },
+    {
+     "id": "nist-codata",
+     "locator": "recommended values"
+    }
+   ]
+  }
+ ]
+}

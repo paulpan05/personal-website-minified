@@ -1,6 +1,8 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
+import { parsePhysicsLectureKey } from '@/lib/physics/lecture-server'
 import {
   apologeticsApiHostBlock,
+  physicsApiHostBlock,
   studyApiHostBlock,
 } from '@/lib/study/host-guard'
 import {
@@ -18,6 +20,7 @@ export const dynamic = 'force-dynamic'
  * GET /api/media-token?scope=library:<family>:<language>
  * GET /api/media-token?scope=gpu-platform:<family>:<platform>
  * GET /api/media-token?scope=apologetics:<unit>  (apologetics hosts)
+ * GET /api/media-token?scope=physics:<section>:<unit>  (physics hosts)
  *
  * Not auth-gated: signed-out users consume content; the token only
  * stops permanent hotlinking of direct media URLs. Cheap per-IP
@@ -54,6 +57,12 @@ function scopeDir(scope: string): string | null {
   }
   if (parts.length !== 3) return null
   const [kind, a, b] = parts
+  if (kind === 'physics') {
+    const parsed = parsePhysicsLectureKey(a, b, 'metadata.json')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
   const parsed =
     kind === 'lecture'
       ? parseLectureKey(a, b, 'short.mp4')
@@ -68,11 +77,14 @@ function scopeDir(scope: string): string | null {
 
 export async function GET(request: Request): Promise<Response> {
   const scope = new URL(request.url).searchParams.get('scope') ?? ''
-  // Apologetics lecture tokens issue only on apologetics hosts;
-  // study media tokens only on study hosts. Dev/preview serves both.
+  // Apologetics lecture tokens issue only on apologetics hosts,
+  // physics lecture tokens only on physics hosts; study media
+  // tokens only on study hosts. Dev/preview serves all.
   const block = scope.startsWith('apologetics:')
     ? apologeticsApiHostBlock(request)
-    : studyApiHostBlock(request)
+    : scope.startsWith('physics:')
+      ? physicsApiHostBlock(request)
+      : studyApiHostBlock(request)
   if (block) return block
   if (rateLimited(request)) {
     return Response.json({ error: 'rate limited' }, { status: 429 })

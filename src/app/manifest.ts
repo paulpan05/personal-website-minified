@@ -4,6 +4,7 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -25,7 +26,9 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
         ? 'Etch'
         : isApologeticsHost(host)
           ? 'Apologetics'
-          : isStudyHost(host)
+          : isPhysicsHost(host)
+            ? 'Physics'
+            : isStudyHost(host)
             ? 'Study Hub'
             : isTravelHost(host)
               ? 'Travel'

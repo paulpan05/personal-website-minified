@@ -4,6 +4,7 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -15,6 +16,7 @@ export function surfaceNameForHost(host: string): string | null {
   if (isEtchHost(host)) return 'Etch'
   if (isWritingHost(host)) return 'Writing'
   if (isApologeticsHost(host)) return 'Apologetics'
+  if (isPhysicsHost(host)) return 'Physics'
   if (isTravelHost(host)) return 'Travel'
   if (isStudyHost(host)) return 'Study Hub'
   return null

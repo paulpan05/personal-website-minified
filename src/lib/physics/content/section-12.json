@@ -1,0 +1,2418 @@
+{
+ "sectionIndex": 12,
+ "units": [
+  {
+   "id": "galilean-relativity-michelsonmorley-einstein-s-postulates",
+   "title": "Galilean relativity, Michelson–Morley, Einstein's postulates",
+   "entry": "Newtonian mechanics works the same in any laboratory moving at constant velocity, so no experiment inside a smoothly moving train reveals its speed. Nineteenth-century electromagnetism seemed to break that rule, because light waves were expected to need a medium, the ether, whose motion should be detectable. Careful optical experiments found no such motion. Einstein resolved the tension by keeping the relativity principle and declaring the vacuum speed of light the same for every inertial observer, forcing space and time measurements to change instead.",
+   "study": [
+    {
+     "heading": "Galilean relativity and inertial frames",
+     "body": "An inertial frame is one in which a free particle moves in a straight line at constant speed. Newtonian mechanics is unchanged by a Galilean transformation between inertial frames: positions shift by the relative velocity times time, velocities add or subtract, accelerations and forces stay the same, and time is universal. That is why mechanics inside a uniformly moving ship cannot reveal the ship's velocity relative to the shore. The transformation assumes that lengths and time intervals are absolute, shared by all observers. At everyday speeds this is an excellent approximation, but it is an assumption, not a logical necessity, and electromagnetism put it under pressure because Maxwell's equations predict a definite wave speed built from electric and magnetic constants. Checking the low-speed and high-speed limits of each result is a reliable habit, because correct relativistic formulas must reduce smoothly to familiar Newtonian behaviour when beta is small.",
+     "equations": [
+      "x'=x-vt,\\quad t'=t",
+      "u'=u-v"
+     ]
+    },
+    {
+     "heading": "The ether expectation",
+     "body": "If light is a wave in a stationary ether, an observer moving through the ether should measure light speed shifted by their velocity, just as sound speed relative to a moving listener is shifted by motion through air. Earth orbits the Sun at about thirty kilometres per second, roughly one ten-thousandth of the speed of light, so the expected fractional effect is tiny but interferometry can detect very small phase differences. A Michelson interferometer splits light into two perpendicular arms, reflects it back, and recombines it. Rotating the apparatus should swap which arm lies along the ether wind and shift the interference fringes by a calculable amount. The predicted shift was small, yet well within the sensitivity achieved in the classic experiments. Keeping track of which frame defines every measured quantity prevents most sign errors, since the same event or particle legitimately carries different coordinates in different inertial frames.",
+     "equations": [
+      "\\beta=v/c\\approx10^{-4}",
+      "\\Delta N\\sim\\frac{2L}{\\lambda}\\beta^{2}"
+     ]
+    },
+    {
+     "heading": "What Michelson and Morley found",
+     "body": "Michelson and Morley compared light travel times along perpendicular arms and found no fringe shift of the expected size when the apparatus was rotated. Later repetitions with greater sensitivity also found no ether wind. The null result does not by itself prove every part of special relativity, and historically several explanations were tried, including length contraction of the arm along the motion. Its force is that a simple stationary-ether picture with Galilean velocity addition fails. Any successful theory must explain why round-trip light propagation in a laboratory shows no dependence on the laboratory's uniform motion, while still recovering Newtonian mechanics at low speeds and Maxwell's equations in each inertial frame. A useful test is to ask what an observer travelling with the system would measure, then transform that simple description back to the laboratory frame rather than guessing.",
+     "equations": [
+      "t_{\\parallel}\\approx\\frac{2L}{c}(1+\\beta^{2})",
+      "t_{\\perp}\\approx\\frac{2L}{c}(1+\\beta^{2}/2)"
+     ]
+    },
+    {
+     "heading": "Einstein's two postulates",
+     "body": "Einstein's special relativity rests on two postulates. First, the laws of physics take the same form in every inertial frame; no inertial frame is privileged. Second, light in vacuum travels at speed c in every inertial frame, independent of the motion of source or observer. Here c is an exact defining constant of the SI, 299792458 metres per second. Together the postulates are incompatible with Galilean velocity addition at speeds near c, so simultaneity, time intervals, and lengths must be frame-dependent. The postulates are not derived from the Michelson-Morley result alone; they are a compact theory whose many consequences, from particle lifetimes to energy-momentum relations, have been tested extensively. Numerical estimates with beta and gamma, rather than speeds in metres per second alone, quickly reveal whether an effect is negligible, measurable, or dominant in a given situation.",
+     "equations": [
+      "c=299792458\\ \\mathrm{m\\,s^{-1}}\\ \\text{(exact)}",
+      "\\gamma=\\frac{1}{\\sqrt{1-v^{2}/c^{2}}}"
+     ]
+    }
+   ],
+   "regime": "Special relativity applies in flat spacetime for inertial frames, or locally for accelerated observers treated instant by instant. It neglects gravity: near massive bodies or over cosmological distances, general relativity replaces it, with gravitational redshift and spacetime curvature as the first corrections. At speeds far below c, Galilean physics is recovered with corrections of order v squared over c squared.",
+   "workedExample": {
+    "prompt": "An interferometer arm has length L = 10.0 m and uses light of wavelength 500 nm. Estimate the fringe shift expected in a stationary-ether model for Earth speed 30.0 km/s, using delta N about (2L/lambda) beta squared.",
+    "solution": "beta = 3.00e4 / 3.00e8 = 1.00e-4, so beta squared = 1.00e-8. 2L/lambda = 20.0 / 5.00e-7 = 4.00e7. Product: delta N = 0.400 fringes. A shift of a few tenths of a fringe should have been visible; the observed shift was far smaller.",
+    "answer": "About 0.400 fringes expected; essentially none observed."
+   },
+   "commonErrors": [
+    "Treating the null result as proof that light speed is infinite or that relativity is only about optics.",
+    "Adding velocities Galilean-style for light, giving c plus or minus the source speed in vacuum.",
+    "Assuming an ether frame is still privileged but merely hard to detect, contrary to the first postulate."
+   ],
+   "cards": [
+    {
+     "q": "What is an inertial frame?",
+     "a": "A frame in which free particles move at constant velocity in straight lines.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State the Galilean transformation for motion along x.",
+     "a": "x' = x - vt, t' = t; velocities subtract, time is universal.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What did Michelson-Morley test?",
+     "a": "Whether Earth's motion through a supposed ether changed round-trip light times along perpendicular arms.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What was the result?",
+     "a": "No fringe shift of the expected size; no detectable ether wind.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State Einstein's first postulate.",
+     "a": "The laws of physics have the same form in all inertial frames.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State Einstein's second postulate.",
+     "a": "Vacuum light speed c is the same in all inertial frames, independent of source or observer motion.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What is beta?",
+     "a": "beta = v/c, the speed as a fraction of light speed.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Why must simultaneity change?",
+     "a": "Keeping c fixed while frames move forces distant clock synchronisation, hence simultaneity, to be frame-dependent.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In a Galilean transformation, which quantity is assumed identical in all frames?",
+     "options": [
+      "Light speed in vacuum",
+      "Momentum component",
+      "Kinetic energy value",
+      "Time interval"
+     ],
+     "answerIndex": 3,
+     "explanation": "Galilean physics takes t' = t; absolute time is the assumption relativity abandons.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Earth's orbital beta is about 1.00e-4. Beta squared is:",
+     "options": [
+      "1.00e-2",
+      "1.00e-4",
+      "1.00e-8",
+      "1.00e-12"
+     ],
+     "answerIndex": 2,
+     "explanation": "(1.00e-4)^2 = 1.00e-8, which is why ether effects were second order and small.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "A source moves toward you at 0.500c and emits light in vacuum. You measure its speed as:",
+     "options": [
+      "1.50c",
+      "2.00c",
+      "0.500c",
+      "1.00c"
+     ],
+     "answerIndex": 3,
+     "explanation": "The second postulate: vacuum light speed is c regardless of source motion.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "The Michelson-Morley null result most directly rules out:",
+     "options": [
+      "Stationary ether plus Galilean addition",
+      "All wave theories of light propagation in vacuum",
+      "Interference of light in an interferometer",
+      "Any motion of Earth"
+     ],
+     "answerIndex": 0,
+     "explanation": "It excludes the expected ether-wind shift, not interference or Earth's motion.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Which frame is privileged in special relativity?",
+     "options": [
+      "Earth's frame",
+      "No inertial frame is privileged",
+      "The stationary ether rest frame",
+      "The source frame"
+     ],
+     "answerIndex": 1,
+     "explanation": "The first postulate denies any privileged inertial frame.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "At v = 0.0100c, gamma is approximately:",
+     "options": [
+      "1.00100",
+      "1.00005",
+      "1.01000",
+      "1.10000"
+     ],
+     "answerIndex": 1,
+     "explanation": "gamma approx 1 + beta^2/2 = 1.00005.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Fringe estimate at another wavelength",
+     "prompt": "Repeat the worked estimate with L = 5.00 m, wavelength 600 nm, and Earth speed 30.0 km/s.",
+     "solution": "beta = 1.00e-4, beta^2 = 1.00e-8. 2L/lambda = 10.0/6.00e-7 = 1.67e7. delta N = 0.167 fringes.",
+     "rubric": "Correct beta, ratio, and order of magnitude; states expected shift is detectable in principle.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., defining constants"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Low-speed limit",
+     "prompt": "Show gamma approaches 1 + v^2/(2c^2) for v much less than c, and explain why Newtonian physics survives.",
+     "solution": "Binomial expansion of (1-beta^2)^(-1/2) gives 1 + beta^2/2 + ...; corrections are second order in beta, negligible at everyday speeds.",
+     "rubric": "Uses binomial series, identifies small parameter, connects to Newtonian limit.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., defining constants"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Sound versus light",
+     "prompt": "A listener moves at 34.0 m/s toward a stationary siren; sound speed is 340 m/s. Contrast the measured sound speed with light from a moving source.",
+     "solution": "Sound speed relative to listener is 340 + 34.0 = 374 m/s in the medium picture. Light in vacuum remains c for any inertial observer.",
+     "rubric": "Distinguishes medium waves from vacuum light; correct arithmetic with units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "bipm-si",
+       "locator": "9th ed., defining constants"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Interferometer arms and ether wind",
+    "description": "Two perpendicular arms with round-trip light paths; rotating the apparatus swaps arms relative to a hypothetical ether wind.",
+    "spec": "Arms length L along x and y; wind velocity v along x; annotate t_parallel and t_perp formulas."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "taylor-wheeler-spacetime-physics",
+     "locator": "ch. 1-5"
+    },
+    {
+     "id": "bipm-si",
+     "locator": "9th ed., defining constants"
+    }
+   ]
+  },
+  {
+   "id": "lorentz-transformations-relativity-of-simultaneity",
+   "title": "Lorentz transformations, relativity of simultaneity",
+   "entry": "Once light speed is fixed for every inertial observer, observers moving relative to each other cannot agree on which distant events happen at the same time. The Lorentz transformations are the precise dictionary between their space and time coordinates. They replace the Galilean rules, reduce to them at low speed, and keep the speed of light and a spacetime interval unchanged. Learning to apply them carefully, with events rather than objects as the starting point, prevents most errors in special relativity and makes simultaneity, time dilation, and length contraction consequences of one consistent scheme.",
+   "study": [
+    {
+     "heading": "Events and coordinates",
+     "body": "Relativity begins with events: things happening at a place and time, such as a flash emitted or a clock ticking. Each inertial frame assigns coordinates to the same event using its own rulers and synchronised clocks. Synchronisation itself uses light signals: clocks at equal distances from a midpoint are set so a flash from the midpoint reaches them at the same reading. Because moving observers synchronise differently, their surfaces of constant time tilt relative to each other. Two events simultaneous in one frame, at different places, are generally not simultaneous in another. Simultaneity is therefore not an absolute property of a pair of distant events, although cause and effect order for events that can influence each other remains protected. Keeping track of which frame defines every measured quantity prevents most sign errors, since the same event or particle legitimately carries different coordinates in different inertial frames.",
+     "equations": [
+      "(ct,x,y,z)",
+      "\\Delta t'=\\gamma(\\Delta t-v\\Delta x/c^{2})"
+     ]
+    },
+    {
+     "heading": "The Lorentz transformation",
+     "body": "For frame S prime moving at velocity v along the x axis of S, with origins coinciding at t equals t prime equals zero, coordinates transform as shown. The factor gamma is at least one and grows without bound as v approaches c. Transverse coordinates y and z are unchanged for this standard configuration. The inverse transformation is obtained by replacing v with minus v. The transformation is linear, so differences between events transform the same way as coordinates. It preserves the speed of light: a ray x equals c t maps to x prime equals c t prime. At low speed gamma approaches one and the term v x over c squared becomes negligible, recovering Galilean rules. A useful test is to ask what an observer travelling with the system would measure, then transform that simple description back to the laboratory frame rather than guessing.",
+     "equations": [
+      "x'=\\gamma(x-vt)",
+      "t'=\\gamma(t-vx/c^{2})",
+      "y'=y,\\quad z'=z"
+     ]
+    },
+    {
+     "heading": "Relativity of simultaneity in practice",
+     "body": "Suppose two flashes occur simultaneously in S at positions separated by a large distance along x. In S prime the time difference includes minus gamma v delta x over c squared, so the flash at larger x happens earlier in S prime if v is positive. Intuitively, the moving observer's synchronised clocks are offset along the direction of motion. This is not an optical illusion caused by light travel time to an eye; coordinates already correct for signal travel using each frame's synchronised clocks. The effect is essential for length measurement too, because measuring a moving rod requires recording both ends at the same time in the measurer's frame, and that simultaneity differs from the rod's rest frame. Numerical estimates with beta and gamma, rather than speeds in metres per second alone, quickly reveal whether an effect is negligible, measurable, or dominant in a given situation.",
+     "equations": [
+      "\\Delta t=0\\Rightarrow\\Delta t'=-\\gamma v\\Delta x/c^{2}",
+      "\\Delta x'=\\gamma(\\Delta x-v\\Delta t)"
+     ]
+    },
+    {
+     "heading": "Velocity transformation",
+     "body": "Dividing transformed position differences by transformed time differences gives the relativistic velocity-addition rule. A particle moving at u along x in S has speed u prime in S prime given below. If u equals c, then u prime equals c, as required. If both speeds are far below c, the denominator approaches one and Galilean subtraction returns. No combination of subluminal velocities yields a speed reaching c: two objects approaching each other can have a closing speed near 2c in a third frame, but each object's speed in the other's rest frame remains below c. Distinguishing closing speed from relative speed avoids a common apparent paradox. Invariants and proper quantities deserve special attention, because they are the statements all inertial observers can agree on even while their coordinate descriptions differ in detail.",
+     "equations": [
+      "u'=\\frac{u-v}{1-uv/c^{2}}",
+      "u=c\\Rightarrow u'=c"
+     ]
+    }
+   ],
+   "regime": "Lorentz transformations connect inertial frames in flat spacetime with standard configuration; general orientations need rotations as well. Accelerated frames require instantaneously comoving inertial frames or general relativity when gravity matters. The first correction at low speed is of order beta squared in gamma and beta in simultaneity offsets over large distances.",
+   "workedExample": {
+    "prompt": "Two flashes are simultaneous in S, separated by delta x = 300 m along x. Frame S' moves at v = 0.600c along +x. Find delta t' between flashes.",
+    "solution": "gamma = 1/sqrt(1-0.360) = 1.25. delta t' = -1.25 x 0.600 x 300 / 3.00e8 s = -7.50e-7 s. The flash at larger x occurs 0.750 microseconds earlier in S'.",
+    "answer": "delta t' = -0.750 microseconds; larger-x flash first in S'."
+   },
+   "commonErrors": [
+    "Applying Lorentz formulas to lengths or durations without specifying the two events involved.",
+    "Forgetting the minus sign or the v delta x over c squared term, which encodes simultaneity.",
+    "Confusing closing speed in one frame with the speed of one object in the other's rest frame."
+   ],
+   "cards": [
+    {
+     "q": "What is an event?",
+     "a": "A happening at a definite place and time, assigned coordinates by each frame.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Write x' and t' for standard configuration.",
+     "a": "x' = gamma(x - vt); t' = gamma(t - vx/c^2).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "How is the inverse transformation obtained?",
+     "a": "Replace v by -v and swap primed and unprimed coordinates.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What happens to y and z in a boost along x?",
+     "a": "They are unchanged: y' = y, z' = z.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Why is simultaneity relative?",
+     "a": "Moving frames synchronise distant clocks differently, so constant-time surfaces tilt.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State velocity addition along x.",
+     "a": "u' = (u - v)/(1 - uv/c^2).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What is gamma at v = 0.600c?",
+     "a": "gamma = 1.25.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Does light speed change under a boost?",
+     "a": "No; x = ct maps to x' = ct'.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "At v = 0.800c, gamma equals:",
+     "options": [
+      "2.50",
+      "5.00",
+      "1.67",
+      "1.25"
+     ],
+     "answerIndex": 2,
+     "explanation": "gamma = 1/sqrt(1-0.640) = 1.67.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Two events simultaneous in S at different x are in S':",
+     "options": [
+      "Generally not simultaneous",
+      "Never at same place",
+      "Always simultaneous",
+      "Simultaneous only if bright"
+     ],
+     "answerIndex": 0,
+     "explanation": "The vx/c^2 term makes delta t' nonzero when delta x is nonzero.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "A particle moves at 0.500c in S; S' moves at 0.500c same direction. Its speed in S' is:",
+     "options": [
+      "0.000c",
+      "0.800c",
+      "1.000c",
+      "0.500c"
+     ],
+     "answerIndex": 0,
+     "explanation": "u' = (0.500c-0.500c)/(1-0.250) = 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Which term encodes relativity of simultaneity?",
+     "options": [
+      "gamma alone",
+      "y' = y",
+      "Origin choice",
+      "vx/c^2 in t'"
+     ],
+     "answerIndex": 3,
+     "explanation": "The position-dependent term in t' tilts simultaneity surfaces.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "If u = c and v = 0.900c, u' equals:",
+     "options": [
+      "0.100c",
+      "1.000c",
+      "0.526c",
+      "0.900c"
+     ],
+     "answerIndex": 1,
+     "explanation": "Velocity addition preserves c exactly.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Transverse coordinates under an x-boost:",
+     "options": [
+      "Expand by gamma",
+      "Become imaginary",
+      "Stay unchanged",
+      "Contract by gamma"
+     ],
+     "answerIndex": 2,
+     "explanation": "y' = y and z' = z in standard configuration.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Transform an event",
+     "prompt": "An event has x = 600 m, t = 2.00 microseconds in S. S' moves at 0.600c. Find x' and t'.",
+     "solution": "gamma=1.25. x'=1.25(600-360)=300 m. t'=1.25(2.00e-6-1.20e-6)=1.00 microsecond.",
+     "rubric": "Correct gamma, substitution, units, and interpretation as same event.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Preserving light speed",
+     "prompt": "Starting from Lorentz transformation, show x = ct implies x' = ct'.",
+     "solution": "x'=gamma t(c-v); t'=gamma t(1-v/c); ratio x'/t'=c.",
+     "rubric": "Algebra clear; conclusion stated for any v below c.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Approaching ships",
+     "prompt": "Two ships approach Earth frame at +0.800c and -0.800c. Find speed of one in the other's rest frame.",
+     "solution": "u'=(0.800+0.800)c/(1+0.640)=1.600c/1.640=0.976c, below c despite closing speed 1.600c in Earth frame.",
+     "rubric": "Distinguishes closing speed from relative speed; correct denominator sign.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Tilted simultaneity surfaces",
+    "description": "Minkowski diagram with S axes and tilted S' axes; lines of constant t' slope relative to lines of constant t.",
+    "spec": "Axes ct vertical, x horizontal; S' axes rotated toward light line x=ct, tan of tilt = beta."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "taylor-wheeler-spacetime-physics",
+     "locator": "ch. 1-5"
+    },
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "time-dilation-length-contraction-twin-paradox-resolution",
+   "title": "Time dilation, length contraction, twin paradox resolution",
+   "entry": "A moving clock ticks more slowly as measured in a frame where it moves, and a moving rod is shorter along its direction of motion. These are not mechanical effects on clocks or rods; they follow from how frames synchronise clocks and measure lengths. The twin paradox asks how each twin can see the other age slowly yet reunite with different ages. The resolution is that the travelling twin changes inertial frames, so the two worldlines between departure and reunion have different proper times, and proper time is what a clock actually records.",
+   "study": [
+    {
+     "heading": "Proper time and time dilation",
+     "body": "Proper time is the time between two events measured by a clock present at both, moving with it. If a clock moves at speed v through frame S, events on its worldline separated by proper time delta tau are separated in S by gamma delta tau. This is time dilation: the moving clock's ticks are spaced farther apart in S coordinates. The effect is reciprocal for inertial observers: each measures the other's clock running slow, because each compares one moving clock against two synchronised clocks in their own frame. There is no contradiction, since the comparisons involve different pairs of events and different simultaneity conventions. Particle lifetimes, such as muons reaching Earth's surface, display the effect directly. A useful test is to ask what an observer travelling with the system would measure, then transform that simple description back to the laboratory frame rather than guessing.",
+     "equations": [
+      "\\Delta t=\\gamma\\Delta\\tau",
+      "c^{2}\\Delta\\tau^{2}=c^{2}\\Delta t^{2}-\\Delta x^{2}"
+     ]
+    },
+    {
+     "heading": "Length contraction",
+     "body": "The length of a rod in a frame is the distance between its ends recorded simultaneously in that frame. A rod of proper length L0, its length in its rest frame, measured in a frame where it moves at speed v along its length, has length L0 divided by gamma. Contraction occurs only along the motion; transverse dimensions are unchanged. It is reciprocal in the same sense as time dilation and follows from relativity of simultaneity: the measurer's simultaneous end positions correspond to different times in the rod's rest frame. A photograph of a fast object is a different question, because light from different parts arrives at the camera at different emission times, producing apparent rotation rather than a simple contracted snapshot. Numerical estimates with beta and gamma, rather than speeds in metres per second alone, quickly reveal whether an effect is negligible, measurable, or dominant in a given situation.",
+     "equations": [
+      "L=L_{0}/\\gamma=L_{0}\\sqrt{1-\\beta^{2}}",
+      "L_{\\perp}=L_{0,\\perp}"
+     ]
+    },
+    {
+     "heading": "Muon and clock evidence",
+     "body": "Cosmic-ray muons created high in the atmosphere have a short proper lifetime, yet many reach the ground. In Earth's frame their internal clocks are dilated, extending the laboratory lifetime by gamma. In the muon's rest frame the atmosphere is length-contracted, so the ground arrives sooner. Both descriptions agree on the observable: the fraction surviving to the ground. Similarly, precision clocks flown or orbited and compared with ground clocks show relativistic shifts, with special-relativistic motion and general-relativistic gravity both contributing in real satellite systems. These tests confirm that proper time depends on path through spacetime, not merely on endpoints, a fact central to the twin scenario. Invariants and proper quantities deserve special attention, because they are the statements all inertial observers can agree on even while their coordinate descriptions differ in detail.",
+     "equations": [
+      "\\tau_{\\mathrm{lab}}=\\gamma\\tau_{0}",
+      "N=N_{0}e^{-t/(\\gamma\\tau_{0})}"
+     ]
+    },
+    {
+     "heading": "Twin paradox resolution",
+     "body": "One twin stays inertial while the other travels out and back. During each inertial leg, each twin measures the other's clock running slow. The asymmetry is that the traveller occupies two different inertial frames, outbound and inbound, and must accelerate to turn around, whereas the stay-at-home twin remains in one frame throughout, in the idealised version. At reunion the traveller has accumulated less proper time. Computing proper time along each worldline gives the same result in any frame. Acceleration itself does not directly cause the age difference as a local mechanism; rather, the different spacetime paths between the same departure and reunion events have different proper-time lengths, with the inertial path longest. Diagrams, limiting cases, and dimensional checks complement the algebra here; if those three views disagree, a frame definition or sign convention has usually been mishandled somewhere.",
+     "equations": [
+      "\\Delta\\tau=\\int\\sqrt{1-v(t)^{2}/c^{2}}\\,dt",
+      "\\Delta\\tau_{\\mathrm{traveller}}<\\Delta\\tau_{\\mathrm{inertial}}"
+     ]
+    }
+   ],
+   "regime": "Time dilation and length contraction formulas assume inertial frames and, for length, simultaneous end measurement in the measuring frame. For accelerated clocks, integrate proper time along the worldline; in gravitational fields add general-relativistic effects. At low speeds corrections are of order beta squared and usually negligible outside precision timing.",
+   "workedExample": {
+    "prompt": "A clock moves at 0.800c through the laboratory. It ticks every 1.00 s of its own proper time. What tick spacing does the laboratory measure, and what length does a 10.0 m proper-length rod along the motion have in the laboratory?",
+    "solution": "gamma = 1.67. Laboratory tick spacing = 1.67 x 1.00 s = 1.67 s. Rod length = 10.0/1.67 = 6.00 m.",
+    "answer": "1.67 s between ticks; rod length 6.00 m."
+   },
+   "commonErrors": [
+    "Saying a moving clock is mechanically slowed in its own frame; in its rest frame it ticks normally.",
+    "Applying length contraction to transverse dimensions or to a photograph without light-travel-time analysis.",
+    "Claiming twin symmetry persists despite the traveller changing inertial frames."
+   ],
+   "cards": [
+    {
+     "q": "Define proper time.",
+     "a": "Time between events measured by a clock present at both events.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State time dilation.",
+     "a": "Delta t = gamma Delta tau for a clock moving at v in the measuring frame.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Define proper length.",
+     "a": "Length of an object in its own rest frame.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State length contraction.",
+     "a": "L = L0/gamma along the direction of motion only.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Why is time dilation reciprocal?",
+     "a": "Each inertial observer compares one moving clock with two synchronised clocks in their own frame.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "How do muons illustrate relativity?",
+     "a": "Earth frame: lifetime dilated. Muon frame: atmosphere contracted. Both predict survival.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What breaks twin symmetry?",
+     "a": "The traveller changes inertial frames and follows a different worldline; proper times differ.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Which path maximises proper time between two events?",
+     "a": "The inertial, straight worldline in flat spacetime.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "At v = 0.600c, a 5.00 s proper interval is measured in the lab as:",
+     "options": [
+      "4.00 s",
+      "8.33 s",
+      "3.00 s",
+      "6.25 s"
+     ],
+     "answerIndex": 3,
+     "explanation": "gamma=1.25, so 5.00x1.25=6.25 s.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "A rod of proper length 12.0 m moves at 0.800c along its length. Lab length is:",
+     "options": [
+      "20.0 m",
+      "9.60 m",
+      "7.20 m",
+      "12.0 m"
+     ],
+     "answerIndex": 2,
+     "explanation": "gamma=1.67; 12.0/1.67=7.20 m.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Length contraction affects which dimension?",
+     "options": [
+      "Only vertical",
+      "Only along motion",
+      "Only transverse",
+      "All dimensions equally"
+     ],
+     "answerIndex": 1,
+     "explanation": "Transverse lengths are unchanged in a boost.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "In its own rest frame, a moving clock:",
+     "options": [
+      "Ticks faster",
+      "Ticks normally in that frame",
+      "Stops ticking",
+      "Ticks slowly in that frame too"
+     ],
+     "answerIndex": 1,
+     "explanation": "Dilation is a relation between frames, not a local malfunction.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "The travelling twin returns younger mainly because:",
+     "options": [
+      "Different worldline proper-time length",
+      "Light speed changes",
+      "Earth gravity only",
+      "Acceleration directly damages both clocks"
+     ],
+     "answerIndex": 0,
+     "explanation": "Proper time is path-dependent; the inertial path is longest.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Gamma for v = 0.000c is:",
+     "options": [
+      "1.000",
+      "Infinite",
+      "0.500",
+      "0.000"
+     ],
+     "answerIndex": 0,
+     "explanation": "gamma=1 at rest, recovering Newtonian timing.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Spaceship clock",
+     "prompt": "A ship travels at 0.960c for 7.00 years of ship proper time on an outbound leg. How much Earth-frame time passes?",
+     "solution": "gamma=3.57. Earth time=3.57x7.00=25.0 years.",
+     "rubric": "Correct gamma and multiplication; identifies proper versus coordinate time.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Contracted tunnel",
+     "prompt": "A train of proper length 100 m moves at 0.600c. What is its length in the tunnel frame, and can simultaneity matter for fitting claims?",
+     "solution": "Length=100/1.25=80.0 m in tunnel frame. Fitting statements depend on simultaneous positions in a specified frame.",
+     "rubric": "Computes contraction and notes frame-dependent simultaneity.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Proper time integral",
+     "prompt": "Explain how to compute elapsed time for a clock with varying speed v(t) in one inertial frame.",
+     "solution": "Delta tau = integral sqrt(1-v(t)^2/c^2) dt, summing instantaneously comoving inertial contributions.",
+     "rubric": "States integral, limits, and flat-spacetime assumption.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Twin worldlines",
+    "description": "Minkowski diagram: vertical inertial worldline and bent traveller worldline between departure and reunion, with proper-time comparison.",
+    "spec": "Axes ct and x; departure at origin, reunion on ct axis; traveller kink at turnaround event."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "taylor-wheeler-spacetime-physics",
+     "locator": "ch. 1-5"
+    },
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "spacetime-intervals-light-cones-minkowski-diagrams",
+   "title": "Spacetime intervals, light cones, Minkowski diagrams",
+   "entry": "Different inertial observers disagree about distances and durations separately, but they agree on a combined quantity, the spacetime interval. That invariant sorts event pairs into timelike, lightlike, and spacelike, and determines whether one event can influence another. Light cones drawn on Minkowski diagrams make causal structure visible: the future cone contains events reachable without exceeding light speed, the past cone contains events that could have influenced the present event, and everything outside is causally disconnected. This geometry replaces the Newtonian picture of universal time slices with a four-dimensional structure where c sets the conversion between space and time.",
+   "study": [
+    {
+     "heading": "The interval invariant",
+     "body": "With signature convention used here, the interval squared between events is c squared delta t squared minus delta x squared minus delta y squared minus delta z squared. Every inertial frame computes the same value, although delta t and spatial separation individually differ. This is analogous to rotation invariance of distance in Euclidean geometry, but with a crucial minus sign. For a clock travelling between timelike-separated events, the interval gives its proper time. For spacelike separation, the interval magnitude gives proper distance, the separation in a frame where the events are simultaneous. Sign conventions vary across texts, so stating the convention matters; physical conclusions about causal order do not depend on it. Numerical estimates with beta and gamma, rather than speeds in metres per second alone, quickly reveal whether an effect is negligible, measurable, or dominant in a given situation.",
+     "equations": [
+      "\\Delta s^{2}=c^{2}\\Delta t^{2}-\\Delta x^{2}-\\Delta y^{2}-\\Delta z^{2}",
+      "\\Delta s^{2}=c^{2}\\Delta\\tau^{2}\\ \\text{(timelike)}"
+     ]
+    },
+    {
+     "heading": "Timelike, lightlike, spacelike",
+     "body": "If delta s squared is positive, separation is timelike: a subluminal traveller can be present at both events, and all frames agree on their time order. If zero, separation is lightlike or null: only light in vacuum connects them. If negative, separation is spacelike: no signal at or below c connects them, and frames can disagree on time order, with some frame making them simultaneous. This protects causality, because events that could be cause and effect are timelike or lightlike separated and their order is invariant. Apparent order reversal is possible only where no causal influence can pass, so no paradox arises from that reversal alone. Invariants and proper quantities deserve special attention, because they are the statements all inertial observers can agree on even while their coordinate descriptions differ in detail.",
+     "equations": [
+      "\\Delta s^{2}>0\\ \\text{timelike}",
+      "\\Delta s^{2}=0\\ \\text{lightlike}",
+      "\\Delta s^{2}<0\\ \\text{spacelike}"
+     ]
+    },
+    {
+     "heading": "Light cones and causality",
+     "body": "At any event, the future light cone is the set of events reachable by light signals emitted there; its interior is reachable by slower travellers. The past light cone contains events from which light could have arrived. Together they divide spacetime relative to that event. A massive particle's worldline always stays inside the local light cones, tangent direction timelike, approaching but never reaching the cone surface as speed approaches c. In flat spacetime cones have the same orientation everywhere. In general relativity they tilt and distort with curvature, which is how gravity affects causal structure, but the local rule that nothing outruns light remains. Diagrams, limiting cases, and dimensional checks complement the algebra here; if those three views disagree, a frame definition or sign convention has usually been mishandled somewhere.",
+     "equations": [
+      "c^{2}\\Delta t^{2}=|\\Delta\\mathbf{x}|^{2}\\ \\text{on cone}",
+      "|\\Delta\\mathbf{x}|<c|\\Delta t|\\ \\text{inside cone}"
+     ]
+    },
+    {
+     "heading": "Reading Minkowski diagrams",
+     "body": "A Minkowski diagram plots ct vertically and one space dimension horizontally, so light rays are diagonal lines at forty-five degrees when scales match. A stationary observer's worldline is vertical; a moving observer's worldline tilts toward the light line, and their axis of simultaneity tilts by the same angle toward it from the horizontal. Calibrating tick marks requires hyperbola of constant interval, because Euclidean distance on the page is not spacetime interval. Diagrams are powerful for simultaneity, twin paths, and causal relations, provided one remembers that page geometry is a representation, not the metric itself. Events outside each other's cones cannot influence one another, however close they look on paper. Experimental practice follows the same logic: define the events, specify the clocks and rulers, state the frame, and only then compare a measured number with a theoretical prediction.",
+     "equations": [
+      "\\tan\\alpha=\\beta\\ \\text{(axis tilt)}",
+      "c^{2}t^{2}-x^{2}=\\text{constant}"
+     ]
+    }
+   ],
+   "regime": "Minkowski geometry assumes flat spacetime and inertial coordinates; strong gravity curves spacetime and light cones vary from place to place. Diagrams suppress two space dimensions. The invariant interval and causal classification remain locally valid in general relativity, with the metric replacing the flat expression. Stating these limits explicitly is part of using the formulas correctly in practice.",
+   "workedExample": {
+    "prompt": "Event B occurs delta t = 5.00 microseconds after event A, displaced delta x = 900 m. Classify the separation and find proper time if timelike. Use c = 3.00e8 m/s.",
+    "solution": "c delta t = 1500 m. Delta s^2 = 1500^2 - 900^2 = 1.44e6 m^2, positive, so timelike. c delta tau = 1200 m, delta tau = 4.00 microseconds.",
+    "answer": "Timelike; proper time 4.00 microseconds."
+   },
+   "commonErrors": [
+    "Using Euclidean distance on a Minkowski diagram as if it were the interval.",
+    "Claiming spacelike order reversal allows causal paradoxes; no signal connects spacelike events.",
+    "Mixing metric sign conventions mid-calculation without restating the convention."
+   ],
+   "cards": [
+    {
+     "q": "Write the interval with (+---) signature.",
+     "a": "Delta s^2 = c^2 Delta t^2 - Delta x^2 - Delta y^2 - Delta z^2.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What does timelike mean?",
+     "a": "Delta s^2 > 0; a subluminal traveller can attend both events; order is invariant.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What does lightlike mean?",
+     "a": "Delta s^2 = 0; connected by vacuum light propagation.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What does spacelike mean?",
+     "a": "Delta s^2 < 0; no causal signal connects them; time order is frame-dependent.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What is proper time from interval?",
+     "a": "For timelike separation, Delta s^2 = c^2 Delta tau^2.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What is inside the future light cone?",
+     "a": "Events reachable from the apex event without exceeding c.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Why are light rays at 45 degrees?",
+     "a": "With ct vertical and equal scales, x = +/- ct gives diagonal lines.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "How are axes calibrated on Minkowski diagrams?",
+     "a": "By hyperbolae of constant interval, not Euclidean page distance.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If c delta t = 500 m and delta x = 500 m, separation is:",
+     "options": [
+      "Imaginary",
+      "Timelike",
+      "Spacelike",
+      "Lightlike"
+     ],
+     "answerIndex": 3,
+     "explanation": "Delta s^2 = 0, lightlike.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "If c delta t = 300 m and delta x = 500 m, separation is:",
+     "options": [
+      "Spacelike",
+      "Lightlike",
+      "Timelike",
+      "Proper time"
+     ],
+     "answerIndex": 0,
+     "explanation": "Delta s^2 is negative, so spacelike.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "For c delta t = 1000 m, delta x = 600 m, c delta tau equals:",
+     "options": [
+      "400 m",
+      "800 m",
+      "600 m",
+      "1000 m"
+     ],
+     "answerIndex": 1,
+     "explanation": "sqrt(1000^2-600^2)=800 m.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Time order can reverse between frames only for:",
+     "options": [
+      "Lightlike pairs",
+      "Timelike pairs",
+      "All event pairs",
+      "Spacelike pairs"
+     ],
+     "answerIndex": 3,
+     "explanation": "Only spacelike order is frame-dependent.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "A massive particle worldline must lie:",
+     "options": [
+      "Outside light cones",
+      "Horizontal always",
+      "Inside light cones",
+      "On light cone always"
+     ],
+     "answerIndex": 2,
+     "explanation": "Massive particles move slower than c, so worldlines are timelike.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "The interval is best described as:",
+     "options": [
+      "Frame-dependent coordinate quantity",
+      "Purely spatial",
+      "Invariant across inertial frames",
+      "Purely temporal"
+     ],
+     "answerIndex": 2,
+     "explanation": "All inertial frames compute the same Delta s^2.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Classify three pairs",
+     "prompt": "Classify pairs with (c delta t, delta x) = (1000 m, 0 m), (1000 m, 1000 m), (1000 m, 2000 m).",
+     "solution": "Timelike (positive), lightlike (zero), spacelike (negative) respectively.",
+     "rubric": "Correct sign computation and causal interpretation for each.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "kind": "geometry",
+     "title": "Draw cones",
+     "prompt": "Sketch light cone at an event and mark one reachable, one influencing, and one disconnected event; justify each.",
+     "solution": "Reachable inside future cone, influencing inside past cone, disconnected outside both; justification by interval sign.",
+     "rubric": "Diagram labelled; regions identified by causal reachability, not page distance.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Interval invariance",
+     "prompt": "Verify interval invariance for a boost along x by substituting Lorentz transformations.",
+     "solution": "Substitution cancels cross terms using gamma^2(1-beta^2)=1, leaving c^2t^2-x^2 unchanged.",
+     "rubric": "Algebra shown; identity for gamma used explicitly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Light cone and interval regions",
+    "description": "Minkowski diagram with future/past cones, timelike interior, spacelike exterior, and hyperbola of constant interval.",
+    "spec": "Axes ct and x; cone lines x=+/-ct; hyperbola c^2t^2-x^2=constant."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "taylor-wheeler-spacetime-physics",
+     "locator": "ch. 1-5"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 5"
+    }
+   ]
+  },
+  {
+   "id": "four-vectors-velocity-momentum-energy-invariants",
+   "title": "Four-vectors: velocity, momentum, energy, invariants",
+   "entry": "Relativistic mechanics becomes clean when energy and momentum are treated as parts of one four-vector, just as time and space form one spacetime. A particle's four-momentum transforms under boosts exactly as its coordinates do, and its invariant length gives rest mass. From that single structure follow E equals gamma m c squared, p equals gamma m v, and the famous relation between energy, momentum, and mass. Photons fit the same framework with zero rest mass and energy equal to p c. Invariants built from four-momenta then solve collision and decay problems without choosing a convenient frame first.",
+   "study": [
+    {
+     "heading": "Four-position and four-velocity",
+     "body": "Four-position combines ct with spatial position. Differentiating with respect to proper time, an invariant, gives four-velocity, whose time component is gamma c and spatial part gamma times ordinary velocity. Its invariant square is c squared with the signature used here. Ordinary velocity is bounded by c, but gamma grows without bound, so spatial four-velocity can be arbitrarily large. Four-velocity is tangent to the worldline and always timelike for massive particles. For photons proper time does not advance and four-velocity in this form is not defined; null vectors describe light propagation instead. The construction shows why proper time is the natural parameter for a massive particle's history. Invariants and proper quantities deserve special attention, because they are the statements all inertial observers can agree on even while their coordinate descriptions differ in detail.",
+     "equations": [
+      "x^{\\mu}=(ct,x,y,z)",
+      "u^{\\mu}=dx^{\\mu}/d\\tau=\\gamma(c,\\mathbf{v})",
+      "u^{\\mu}u_{\\mu}=c^{2}"
+     ]
+    },
+    {
+     "heading": "Four-momentum and energy",
+     "body": "Multiplying four-velocity by rest mass m gives four-momentum: time component E over c and spatial part relativistic momentum p. Thus E equals gamma m c squared and p equals gamma m v. At rest, E equals m c squared, the rest energy. Kinetic energy is total energy minus rest energy, reducing to one half m v squared at low speed. As v approaches c, gamma and hence energy and momentum diverge for any nonzero mass, so reaching c would require infinite energy. Momentum conservation and energy conservation unify into conservation of total four-momentum in isolated systems, valid in every inertial frame if it holds in one. Diagrams, limiting cases, and dimensional checks complement the algebra here; if those three views disagree, a frame definition or sign convention has usually been mishandled somewhere.",
+     "equations": [
+      "p^{\\mu}=mu^{\\mu}=(E/c,\\mathbf{p})",
+      "E=\\gamma mc^{2},\\quad\\mathbf{p}=\\gamma m\\mathbf{v}"
+     ]
+    },
+    {
+     "heading": "The energy-momentum invariant",
+     "body": "The invariant square of four-momentum gives E squared minus p squared c squared equals m squared c to the fourth. This relation holds in every frame and defines rest mass invariantly; older language about relativistic mass is unnecessary and often confusing. For a photon, m equals zero, so E equals p c, consistent with quantum relation E equals h nu and p equals h over lambda, though those quantum formulas are separate input. For a system of particles, total four-momentum invariant defines invariant mass of the system, which generally exceeds sum of rest masses when particles move relative to each other or interact. That distinction is crucial in collisions. Experimental practice follows the same logic: define the events, specify the clocks and rulers, state the frame, and only then compare a measured number with a theoretical prediction.",
+     "equations": [
+      "E^{2}-p^{2}c^{2}=m^{2}c^{4}",
+      "E=pc\\ \\text{(photon)}",
+      "K=(\\gamma-1)mc^{2}"
+     ]
+    },
+    {
+     "heading": "Boosting energy and momentum",
+     "body": "Under a boost along x, E over c and p x transform like ct and x, while transverse momentum components are unchanged. This mixing explains why a photon's energy shifts under motion, the Doppler effect, and why momentum can be nonzero in a frame where a particle moves even if it was at rest in another. Invariants let one compute quantities in whichever frame is easiest and trust the result elsewhere. In practice, particle physics uses units where c equals one and energies in electronvolts, but SI form keeps dimensions explicit for learning. Careful unit tracking prevents mixing E, p c, and m c squared, all of which have energy units. These ideas are not isolated curiosities, because later topics from particle physics to gravitation reuse the same frame discipline, invariant quantities, and causal reasoning developed in this section.",
+     "equations": [
+      "E'/c=\\gamma(E/c-\\beta p_{x})",
+      "p_{x}'=\\gamma(p_{x}-\\beta E/c)"
+     ]
+    }
+   ],
+   "regime": "Four-vector mechanics assumes flat spacetime and free or effectively pointlike particles; bound systems need total four-momentum including field energy. Rest mass is invariant, while energy and momentum are frame-dependent components. In strong gravity, global energy-momentum conservation requires general-relativistic care. Stating these limits explicitly is part of using the formulas correctly in practice.",
+   "workedExample": {
+    "prompt": "An electron has rest energy 0.511 MeV and moves at 0.800c. Find total energy, kinetic energy, and p c.",
+    "solution": "gamma=1.67. E=0.852 MeV. K=0.341 MeV. pc=gamma beta mc^2=0.681 MeV. Check sqrt(E^2-(pc)^2)=0.511 MeV.",
+    "answer": "E = 0.852 MeV, K = 0.341 MeV, pc = 0.681 MeV."
+   },
+   "commonErrors": [
+    "Using relativistic mass as if it were invariant, or adding rest masses for a moving system's invariant mass.",
+    "Forgetting rest energy in total energy, or equating kinetic energy with gamma m c squared.",
+    "Treating photon momentum as zero because rest mass is zero; p = E/c."
+   ],
+   "cards": [
+    {
+     "q": "Define four-velocity.",
+     "a": "u^mu = dx^mu/d tau = gamma(c, v) for a massive particle.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Define four-momentum.",
+     "a": "p^mu = m u^mu = (E/c, p).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State E and p in terms of gamma.",
+     "a": "E = gamma m c^2; p = gamma m v.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State energy-momentum invariant.",
+     "a": "E^2 - p^2 c^2 = m^2 c^4.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Photon energy-momentum relation?",
+     "a": "E = p c, since m = 0.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Kinetic energy formula?",
+     "a": "K = (gamma - 1) m c^2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What is invariant mass of a system?",
+     "a": "From total four-momentum: M^2 c^4 = E_total^2 - p_total^2 c^2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Transverse momentum under x-boost?",
+     "a": "Unchanged: p_y' = p_y, p_z' = p_z.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A particle at rest has E equal to:",
+     "options": [
+      "Zero always",
+      "gamma zero",
+      "p c only",
+      "m c^2"
+     ],
+     "answerIndex": 3,
+     "explanation": "At rest gamma=1, so E=m c^2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "If E = 5.00 units and pc = 3.00 units, mc^2 equals:",
+     "options": [
+      "5.83 units",
+      "8.00 units",
+      "2.00 units",
+      "4.00 units"
+     ],
+     "answerIndex": 3,
+     "explanation": "sqrt(25.0-9.00)=4.00 units.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "At v = 0.600c, gamma = 1.25. Kinetic energy is:",
+     "options": [
+      "0.250 m c^2",
+      "1.000 m c^2",
+      "0.600 m c^2",
+      "1.250 m c^2"
+     ],
+     "answerIndex": 0,
+     "explanation": "K=(gamma-1)mc^2=0.250 mc^2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "For a photon, momentum magnitude is:",
+     "options": [
+      "m v",
+      "E/c",
+      "E c",
+      "Zero"
+     ],
+     "answerIndex": 1,
+     "explanation": "E=pc gives p=E/c.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Which quantity is frame-invariant for one particle?",
+     "options": [
+      "Energy E",
+      "Rest mass m",
+      "Momentum p",
+      "Kinetic energy"
+     ],
+     "answerIndex": 1,
+     "explanation": "Rest mass from invariant; E and p are components.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "As v approaches c for m > 0, E:",
+     "options": [
+      "Equals p only",
+      "Approaches rest energy m c^2 value",
+      "Grows without bound as gamma rises",
+      "Approaches zero"
+     ],
+     "answerIndex": 2,
+     "explanation": "gamma diverges, so E diverges.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Proton energy",
+     "prompt": "A proton rest energy is 938 MeV. It moves at 0.600c. Find E, K, pc.",
+     "solution": "gamma=1.25. E=1.17 GeV, K=235 MeV, pc=704 MeV.",
+     "rubric": "Correct gamma, invariant check, units in MeV.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Low-speed kinetic energy",
+     "prompt": "Expand K=(gamma-1)mc^2 for small beta and recover Newtonian kinetic energy plus first correction.",
+     "solution": "gamma approx 1+beta^2/2+3beta^4/8, so K approx (1/2)mv^2 + (3/8) m v^4/c^2.",
+     "rubric": "Binomial expansion and identification of Newtonian term.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Photon momentum",
+     "prompt": "A photon has energy 2.00 eV. Find pc and momentum in SI using E = pc. (1 eV = 1.602e-19 J.)",
+     "solution": "pc=2.00 eV. E=3.20e-19 J. p=E/c=1.07e-27 kg m/s.",
+     "rubric": "Correct conversion and p=E/c with units.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Energy and momentum versus speed",
+    "description": "Plot gamma, E/(mc^2), and pc/(mc^2) versus beta, diverging as beta approaches 1.",
+    "spec": "x-axis beta 0 to 0.99; curves gamma and gamma beta; asymptote at beta=1."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "pdg-review-of-particle-physics",
+     "locator": "kinematics review"
+    }
+   ]
+  },
+  {
+   "id": "relativistic-collisions-decays-threshold-energies",
+   "title": "Relativistic collisions, decays, threshold energies",
+   "entry": "Particle collisions and decays obey conservation of total four-momentum, and invariants turn that law into practical calculations. A decaying particle at rest shares its rest energy among products in fixed ways; a moving particle's decay products are boosted forward. Creating new particles requires enough invariant mass, not merely enough laboratory kinetic energy, which is why colliding beams are so effective compared with fixed targets. Threshold calculations using invariant mass explain accelerator design and cosmic-ray interactions alike. The method is always the same: write total four-momentum, square it invariantly, and evaluate in the frame where the physics is simplest.",
+   "study": [
+    {
+     "heading": "Conservation of four-momentum",
+     "body": "In an isolated collision or decay, total four-momentum before equals total four-momentum after. That single vector equation contains energy conservation and three momentum components. Individual rest masses need not be conserved: kinetic energy can become rest energy of new particles, and rest energy can become kinetic energy in decay. Charge, baryon number, lepton number, and other quantum numbers impose additional selection rules beyond kinematics, but kinematics alone often forbids a proposed process. Working with invariants avoids solving many component equations. The centre-of-momentum frame, where total spatial momentum vanishes, is especially useful because available energy for particle creation is transparent there. Diagrams, limiting cases, and dimensional checks complement the algebra here; if those three views disagree, a frame definition or sign convention has usually been mishandled somewhere.",
+     "equations": [
+      "\\sum p^{\\mu}_{\\mathrm{initial}}=\\sum p^{\\mu}_{\\mathrm{final}}",
+      "M_{\\mathrm{inv}}^{2}c^{4}=E_{\\mathrm{tot}}^{2}-p_{\\mathrm{tot}}^{2}c^{2}"
+     ]
+    },
+    {
+     "heading": "Two-body decay at rest",
+     "body": "A particle of mass M at rest decaying to masses m1 and m2 gives each product a fixed energy determined by conservation laws. If products have equal mass, each gets half the parent rest energy. In general the energies are fixed, only direction is free, assuming no other products. If parent rest energy is less than sum of product rest energies, decay is kinematically forbidden. Three-body decays differ: energy is shared continuously among products, producing spectra, as in beta decay where a neutrino carries variable energy. Recognising fixed versus continuous spectra is a diagnostic of decay multiplicity in experiments, before any detailed interaction theory is invoked. Experimental practice follows the same logic: define the events, specify the clocks and rulers, state the frame, and only then compare a measured number with a theoretical prediction.",
+     "equations": [
+      "E_{1}=(M^{2}+m_{1}^{2}-m_{2}^{2})c^{2}/(2M)",
+      "Mc^{2}\\ge(m_{1}+m_{2})c^{2}"
+     ]
+    },
+    {
+     "heading": "Threshold for particle production",
+     "body": "Threshold is the minimum incident energy for a reaction to occur, reached when final particles are at rest relative to each other in centre-of-momentum frame. Equating invariant mass squared before and at threshold gives the required laboratory energy for a fixed target, where m_1 is the projectile mass, m_2 the stationary target mass, and sum m_f the total final rest mass. Care is needed with names: the E_thr in the formula is the projectile total energy, rest energy included, for a target at rest, even though it is often loosely called the incident energy; the threshold kinetic energy a beam must supply is K_thr = E_thr - m_1 c^2. Much incident kinetic energy remains as motion of the centre of momentum and cannot create mass, so fixed-target thresholds are higher than naive rest-energy differences suggest. In colliding beams with equal opposite momenta, centre of momentum is stationary in laboratory, so nearly all energy is available for creation. That advantage grows at high energy and motivates collider design, despite lower target density than fixed targets. These ideas are not isolated curiosities, because later topics from particle physics to gravitation reuse the same frame discipline, invariant quantities, and causal reasoning developed in this section.",
+     "equations": [
+      "s=(p_{1}+p_{2})^{2}c^{2}",
+      "E_{\\mathrm{thr}}=[(\\sum m_{f})^{2}-m_{1}^{2}-m_{2}^{2}]c^{2}/(2m_{2})"
+     ]
+    },
+    {
+     "heading": "Elastic and inelastic scattering",
+     "body": "In elastic scattering, particle identities and rest masses are unchanged, kinetic energy redistributes among them. In inelastic scattering, internal excitation or new particles appear, converting kinetic energy into rest or internal energy. Relativistic kinematics sets allowed angles and energies; dynamics, through interaction cross sections, sets probabilities. Invariant variables such as s, the squared centre-of-momentum energy, organise scattering data independently of frame. At high energy, products are beamed forward in laboratory even when emitted isotropically in centre-of-momentum frame, a boost effect treated more fully in the Doppler and beaming unit. Separating kinematic necessity from dynamical probability is essential when reading particle-physics results. Checking the low-speed and high-speed limits of each result is a reliable habit, because correct relativistic formulas must reduce smoothly to familiar Newtonian behaviour when beta is small.",
+     "equations": [
+      "s=E_{\\mathrm{cm}}^{2}",
+      "\\sqrt{s}=\\text{centre-of-momentum energy}"
+     ]
+    }
+   ],
+   "regime": "Kinematics assumes isolated systems in flat spacetime and on-shell particles with definite rest masses; resonances have width and lifetime, so thresholds smear. Conservation laws beyond four-momentum may forbid kinematically allowed processes. Cross sections require interaction dynamics, not kinematics alone. Stating these limits explicitly is part of using the formulas correctly in practice.",
+   "workedExample": {
+    "prompt": "A particle of rest energy 1000 MeV at rest decays to two equal-mass particles each rest energy 400 MeV. Find each product total and kinetic energy.",
+    "solution": "Equal masses share parent energy equally: E each = 500 MeV. Kinetic each = 100 MeV. pc = sqrt(500^2-400^2)=300 MeV, opposite directions.",
+    "answer": "Each E = 500 MeV, K = 100 MeV, pc = 300 MeV."
+   },
+   "commonErrors": [
+    "Equating threshold kinetic energy with rest-energy difference for a fixed target, ignoring centre-of-momentum motion.",
+    "Assuming rest mass is conserved in decays or particle creation.",
+    "Using laboratory energy alone instead of invariant mass to judge whether creation is possible."
+   ],
+   "cards": [
+    {
+     "q": "What is conserved in isolated collisions?",
+     "a": "Total four-momentum: energy and each momentum component.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "Define invariant mass of a system.",
+     "a": "M_inv^2 c^4 = E_tot^2 - p_tot^2 c^2.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "Two-body decay at rest: product energies?",
+     "a": "Fixed by masses; only emission direction varies.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "When is decay kinematically forbidden?",
+     "a": "Parent rest energy below sum of product rest energies.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "What is threshold configuration?",
+     "a": "Final particles at rest relative to each other in centre-of-momentum frame.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "Why are colliders efficient?",
+     "a": "Centre of momentum can be stationary in lab, so energy goes to creation not bulk motion.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "Elastic versus inelastic?",
+     "a": "Elastic: same masses/identities. Inelastic: excitation or new particles.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "What is sqrt(s)?",
+     "a": "Centre-of-momentum total energy, frame-invariant.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Parent rest energy 1000 MeV decays at rest to two 300 MeV rest-energy particles. Each kinetic energy is:",
+     "options": [
+      "100 MeV",
+      "500 MeV",
+      "350 MeV",
+      "200 MeV"
+     ],
+     "answerIndex": 3,
+     "explanation": "Each E=500 MeV, K=200 MeV.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "Which is not generally conserved in a decay?",
+     "options": [
+      "Total rest mass",
+      "Electric charge",
+      "Momentum",
+      "Energy"
+     ],
+     "answerIndex": 0,
+     "explanation": "Rest mass converts to kinetic energy and vice versa.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "Fixed-target threshold exceeds naive mass difference because:",
+     "options": [
+      "Charge is lost",
+      "Centre of momentum must keep moving",
+      "Light speed varies",
+      "Gravity absorbs a fixed share of the incident energy"
+     ],
+     "answerIndex": 1,
+     "explanation": "Momentum conservation forces bulk motion, wasting kinetic energy for creation.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "In centre-of-momentum frame, total spatial momentum is:",
+     "options": [
+      "Zero",
+      "Equal to E/c",
+      "Imaginary",
+      "Maximum"
+     ],
+     "answerIndex": 0,
+     "explanation": "Definition of centre-of-momentum frame.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "A decay with parent rest energy below product rest sum is:",
+     "options": [
+      "Slow but allowed over sufficiently long timescales",
+      "Elastic",
+      "Forbidden by energy and momentum conservation",
+      "Boosted"
+     ],
+     "answerIndex": 2,
+     "explanation": "Energy conservation forbids it invariantly.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    },
+    {
+     "q": "Three-body decay product energies are typically:",
+     "options": [
+      "All zero",
+      "Equal always",
+      "Continuous energy-sharing spectra",
+      "All fixed exactly by the participating particle masses"
+     ],
+     "answerIndex": 2,
+     "explanation": "Energy sharing among three products varies continuously.",
+     "sourceRefs": [
+      {
+       "id": "pdg-review-of-particle-physics",
+       "locator": "kinematics review"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Unequal two-body decay",
+     "prompt": "Parent M c^2=1200 MeV at rest decays to m1 c^2=800 MeV and a photon. Find photon energy.",
+     "solution": "E_photon=(1200^2-800^2)/2400=333 MeV.",
+     "rubric": "Uses two-body formula; checks photon pc equals E.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Collider versus fixed target",
+     "prompt": "Explain why two protons colliding head-on differ from one proton hitting a stationary proton with same total lab kinetic energy, in available creation energy.",
+     "solution": "Head-on total momentum zero, all kinetic energy available in CM. Fixed target CM moves, part of kinetic remains bulk motion, invariant mass smaller.",
+     "rubric": "Invokes invariant mass and CM motion, not just total lab energy.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Threshold invariant",
+     "prompt": "Derive fixed-target threshold condition by equating s before reaction and at threshold.",
+     "solution": "s=m1^2+m2^2+2m2E1 (c=1 units) set equal to (sum mf)^2; solve E1.",
+     "rubric": "States units convention, threshold configuration, algebra.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Decay and collision kinematics",
+    "description": "Centre-of-momentum frame diagram: parent at rest decaying back-to-back; fixed-target collision with moving centre of momentum.",
+    "spec": "Momentum arrows equal/opposite in CM frame; annotate invariant mass and threshold condition."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "pdg-review-of-particle-physics",
+     "locator": "kinematics review"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "ch. 1"
+    }
+   ]
+  },
+  {
+   "id": "relativistic-doppler-effect-aberration-beaming",
+   "title": "Relativistic Doppler effect, aberration, beaming",
+   "entry": "Motion changes the frequency and direction of light as measured by different inertial observers. The relativistic Doppler effect includes time dilation, so even transverse motion shifts frequency, unlike the classical sound formula. Aberration tilts apparent directions toward the direction of motion, and for fast sources radiation is beamed into a narrow forward cone. These effects govern astronomical redshift measurements, particle-decay photon distributions, and synchrotron emission. Careful sign conventions matter: approaching sources are blueshifted, receding sources redshifted, and cosmological redshift is a separate general-relativistic phenomenon that should not be conflated with ordinary Doppler shift in flat spacetime.",
+   "study": [
+    {
+     "heading": "Longitudinal Doppler effect",
+     "body": "For a source receding directly from observer at speed v, observed frequency is reduced by factor square root of (1 minus beta) over (1 plus beta). Approaching source gives reciprocal blueshift. Derivation combines time dilation of source clock with changing light travel distance between crests, or equivalently boosts photon four-momentum. Unlike sound, no medium distinguishes source motion from observer motion; only relative velocity matters. At low speed fractional shift approaches v over c, matching classical intuition, with second-order corrections from time dilation. Wavelength transforms inversely to frequency. Defining beta positive for recession prevents sign errors; many texts define approach positive, so state convention before substituting numbers. Experimental practice follows the same logic: define the events, specify the clocks and rulers, state the frame, and only then compare a measured number with a theoretical prediction.",
+     "equations": [
+      "f_{\\mathrm{obs}}=f_{\\mathrm{emit}}\\sqrt{(1-\\beta)/(1+\\beta)}\\ \\text{(receding)}",
+      "\\lambda_{\\mathrm{obs}}=\\lambda_{\\mathrm{emit}}\\sqrt{(1+\\beta)/(1-\\beta)}"
+     ]
+    },
+    {
+     "heading": "Transverse Doppler effect",
+     "body": "Even when source motion is perpendicular to line of sight at emission, observed frequency shifts because moving clocks run slow. In the simplest geometry, transverse redshift factor is one over gamma. There is no classical analogue for light in vacuum, making it a direct test of time dilation, observed in precision spectroscopy and particle experiments. Geometry definitions require care: angle specified in source frame versus observer frame gives different formulas related by aberration. Stating which frame defines the angle is as important as the formula itself. Longitudinal and transverse effects are unified by boosting photon energy-momentum and transforming direction consistently. These ideas are not isolated curiosities, because later topics from particle physics to gravitation reuse the same frame discipline, invariant quantities, and causal reasoning developed in this section.",
+     "equations": [
+      "f_{\\mathrm{obs}}=f_{\\mathrm{emit}}/\\gamma\\ \\text{(transverse, stated geometry)}",
+      "E'=\\gamma E(1-\\beta\\cos\\theta)"
+     ]
+    },
+    {
+     "heading": "Relativistic aberration",
+     "body": "Direction of light transforms under boost: rays appear tilted toward direction of observer motion. A star overhead in one frame appears displaced forward for a moving observer, the relativistic version of stellar aberration that historically supported Earth's orbital motion. Formula for angle theta from boost direction transforms with cosine relation below. For photons emitted isotropically in a fast source rest frame, aberration concentrates them forward in laboratory frame. Aberration is not a physical bending of a ray in one frame; it is disagreement between frames about direction of same ray, analogous to simultaneity disagreement. Telescope pointing must account for observer velocity when precision demands it. Checking the low-speed and high-speed limits of each result is a reliable habit, because correct relativistic formulas must reduce smoothly to familiar Newtonian behaviour when beta is small.",
+     "equations": [
+      "\\cos\\theta'=(\\cos\\theta-\\beta)/(1-\\beta\\cos\\theta)",
+      "\\tan\\theta'=\\sin\\theta/[\\gamma(\\cos\\theta-\\beta)]"
+     ]
+    },
+    {
+     "heading": "Beaming and headlight effect",
+     "body": "Radiation from a relativistic source is concentrated into forward cone of opening angle about one over gamma radians. Photons emitted at ninety degrees in source rest frame emerge at angle about one over gamma in laboratory. Energy also blueshifted forward and redshifted backward, intensifying forward beam: the headlight effect. Synchrotron radiation from relativistic electrons, jets from active galactic nuclei, and decay photons from fast neutral pions all show beaming. Apparent superluminal motion in jets combines beaming geometry with light travel time; material speed remains below c. Recognising beaming prevents misreading bright forward emission as isotropic power far larger than actually emitted. Keeping track of which frame defines every measured quantity prevents most sign errors, since the same event or particle legitimately carries different coordinates in different inertial frames.",
+     "equations": [
+      "\\theta_{\\mathrm{beam}}\\sim1/\\gamma",
+      "\\cos\\theta_{\\mathrm{lab}}=\\beta\\ \\text{for }\\theta_{\\mathrm{rest}}=90^{\\circ}"
+     ]
+    }
+   ],
+   "regime": "Doppler and aberration formulas here assume inertial motion in flat spacetime and vacuum propagation. Cosmological redshift from expanding spacetime, gravitational redshift, and medium dispersion require separate treatment. Angles must specify frame; low-speed limit recovers classical aberration and first-order Doppler shift. Stating these limits explicitly is part of using the formulas correctly in practice.",
+   "workedExample": {
+    "prompt": "A source recedes at 0.600c emitting light of frequency 5.00e14 Hz in its rest frame. Find observed frequency and wavelength ratio.",
+    "solution": "Factor sqrt(0.400/1.600)=0.500. Observed f=2.50e14 Hz. Wavelength doubles: ratio 2.00.",
+    "answer": "f_obs = 2.50e14 Hz; wavelength ratio 2.00."
+   },
+   "commonErrors": [
+    "Applying classical sound Doppler with separate source/observer medium corrections to light in vacuum.",
+    "Forgetting transverse Doppler shift from time dilation.",
+    "Confusing cosmological redshift with local relativistic Doppler shift, or apparent superluminal jet motion with material speed above c."
+   ],
+   "cards": [
+    {
+     "q": "Longitudinal Doppler factor for receding source?",
+     "a": "f_obs = f_emit sqrt((1-beta)/(1+beta)).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Approaching source shift?",
+     "a": "Blueshift by reciprocal factor sqrt((1+beta)/(1-beta)).",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Transverse Doppler cause?",
+     "a": "Time dilation of moving source clock; factor 1/gamma in stated geometry.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What is aberration?",
+     "a": "Frame-dependent direction of light, tilted toward observer motion.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Beaming angle scale?",
+     "a": "About 1/gamma radians for relativistic source emission.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Photon emitted at 90 degrees in source frame emerges where in lab?",
+     "a": "Forward angle with cos theta_lab = beta, about 1/gamma for large gamma.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Low-speed Doppler limit?",
+     "a": "Fractional frequency shift approx v/c, sign by approach or recession.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Apparent superluminal motion means?",
+     "a": "Geometry plus light-travel-time illusion; material speed stays below c.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Receding at beta = 0.600, frequency factor is:",
+     "options": [
+      "0.250",
+      "2.000",
+      "0.500",
+      "1.000"
+     ],
+     "answerIndex": 2,
+     "explanation": "sqrt(0.400/1.600)=0.500.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Approaching source light is:",
+     "options": [
+      "Absorbed",
+      "Unshifted always",
+      "Blueshifted",
+      "Redshifted"
+     ],
+     "answerIndex": 2,
+     "explanation": "Approach raises observed frequency.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Transverse Doppler shift arises from:",
+     "options": [
+      "Time dilation of the moving source clock",
+      "Gravity only",
+      "Dispersion",
+      "Medium wind along the line of sight direction"
+     ],
+     "answerIndex": 0,
+     "explanation": "Moving clock dilation shifts frequency even transversely.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "For gamma = 10.0, beaming angle is about:",
+     "options": [
+      "1.00 rad",
+      "0.100 rad",
+      "3.14 rad",
+      "10.0 rad"
+     ],
+     "answerIndex": 1,
+     "explanation": "theta ~ 1/gamma = 0.100 rad.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Aberration tilts apparent star position:",
+     "options": [
+      "Randomly",
+      "Backward, away from the observer's motion",
+      "Downward only",
+      "Toward observer motion"
+     ],
+     "answerIndex": 3,
+     "explanation": "Rays appear tilted forward for moving observer.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "At beta = 0.800 receding, wavelength ratio is:",
+     "options": [
+      "3.000",
+      "0.333",
+      "1.000",
+      "9.000"
+     ],
+     "answerIndex": 0,
+     "explanation": "sqrt(1.800/0.200)=3.00.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Blueshift approach",
+     "prompt": "Source approaches at 0.800c emitting 400 nm light in its frame. Find observed wavelength.",
+     "solution": "Wavelength factor sqrt(0.200/1.800)=0.333. lambda_obs=133 nm.",
+     "rubric": "Correct reciprocal use and sign convention stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-wheeler-spacetime-physics",
+       "locator": "ch. 1-5"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Transverse shift",
+     "prompt": "Source moves transversely at 0.600c, gamma=1.25, emitting 5.00e14 Hz. Estimate observed frequency in stated geometry.",
+     "solution": "f_obs=f/gamma=4.00e14 Hz, redshift from time dilation.",
+     "rubric": "Identifies geometry assumption and gamma.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-wheeler-spacetime-physics",
+       "locator": "ch. 1-5"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Beaming angle",
+     "prompt": "Show photon emitted at 90 degrees in source rest frame has cos theta_lab = beta, and approximate theta for large gamma.",
+     "solution": "Aberration inverse with cos theta_rest=0 gives cos theta_lab=beta; sin theta=1/gamma so theta approx 1/gamma.",
+     "rubric": "Uses aberration formula correctly and small-angle approximation.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-wheeler-spacetime-physics",
+       "locator": "ch. 1-5"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Doppler factor and beaming cone",
+    "description": "Plot longitudinal Doppler factor versus beta and sketch forward beaming cone of angle 1/gamma.",
+    "spec": "x-axis beta -0.99 to 0.99; f_obs/f_emit curve; cone annotation theta~1/gamma."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "taylor-wheeler-spacetime-physics",
+     "locator": "ch. 1-5"
+    }
+   ]
+  },
+  {
+   "id": "covariant-mechanics-action-bridge-to-field-theory-and-gr",
+   "title": "Covariant mechanics & action, bridge to field theory and GR",
+   "entry": "Covariant mechanics writes particle dynamics in four-vector form so Lorentz invariance is manifest. Force becomes rate of change of four-momentum with proper time, and the action is proportional to proper time along the worldline, so free particles extremise proper time. Extending action principles to fields gives Lagrangian field theory, where electromagnetism and quantum fields live. Allowing spacetime metric to become dynamical gives general relativity. This unit is a bridge: it shows how special relativity's geometry and variational structure generalise, without pretending flat-spacetime formulas survive unchanged when gravity and curvature enter.",
+   "study": [
+    {
+     "heading": "Four-force and equations of motion",
+     "body": "Four-force is derivative of four-momentum with respect to proper time. Its spatial part relates to ordinary force, and time component to power, with gamma factors depending on frame. Equation four-force equals mass times four-acceleration generalises Newton's second law covariantly. Four-velocity and four-acceleration are orthogonal, reflecting constant invariant mass for a particle with fixed rest mass. Constant proper acceleration produces hyperbolic motion, approaching light speed asymptotically in inertial frame while proper acceleration stays finite. Covariant form makes clear which quantities are frame components and which are invariants, and it incorporates electromagnetic Lorentz force elegantly when fields are expressed as tensors. These ideas are not isolated curiosities, because later topics from particle physics to gravitation reuse the same frame discipline, invariant quantities, and causal reasoning developed in this section.",
+     "equations": [
+      "f^{\\mu}=dp^{\\mu}/d\\tau",
+      "u^{\\mu}a_{\\mu}=0",
+      "f^{\\mu}=(\\gamma\\mathbf{F}\\cdot\\mathbf{v}/c,\\gamma\\mathbf{F})"
+     ]
+    },
+    {
+     "heading": "Action as proper time",
+     "body": "Free-particle action is minus m c squared times proper time integral along worldline, equivalently minus m c times integral of interval element. Stationary action gives straight worldline in flat spacetime, the path of maximum proper time between timelike events. Adding interaction term for electromagnetic potential yields Lorentz force law. Variational formulation unifies mechanics, optics analogies, and field theory, and reveals conservation laws through symmetries via Noether's theorem. Sign and factor conventions vary, but equations of motion and proper-time extremum are physical content. For photons, action form needs care because proper time vanishes along null paths; field action handles radiation better. Checking the low-speed and high-speed limits of each result is a reliable habit, because correct relativistic formulas must reduce smoothly to familiar Newtonian behaviour when beta is small.",
+     "equations": [
+      "S=-mc^{2}\\int d\\tau",
+      "S=-mc\\int\\sqrt{c^{2}dt^{2}-d\\mathbf{x}^{2}}"
+     ]
+    },
+    {
+     "heading": "From particles to fields",
+     "body": "Field theory replaces particle coordinates with fields defined at every spacetime point, such as electromagnetic potential or scalar field. Lagrangian density depends on field and derivatives; action integrates it over spacetime volume. Euler-Lagrange equations become field equations, Maxwell equations for electromagnetism. Lorentz invariance requires Lagrangian density be scalar under boosts. Symmetries yield conserved currents: spacetime translation gives energy-momentum tensor, gauge symmetry gives charge conservation. Quantising fields leads to quantum field theory, where particles are excitations and antiparticles appear naturally. Special relativity thus constrains every fundamental interaction theory: locality, causality, and Lorentz covariance shape allowed Lagrangians. Keeping track of which frame defines every measured quantity prevents most sign errors, since the same event or particle legitimately carries different coordinates in different inertial frames.",
+     "equations": [
+      "S=\\int\\mathcal{L}(\\phi,\\partial_{\\mu}\\phi)\\,d^{4}x",
+      "\\partial_{\\mu}(\\partial\\mathcal{L}/\\partial(\\partial_{\\mu}\\phi))-\\partial\\mathcal{L}/\\partial\\phi=0"
+     ]
+    },
+    {
+     "heading": "Bridge to general relativity",
+     "body": "General relativity promotes metric from fixed Minkowski background to dynamical field determined by energy-momentum. Locally, in sufficiently small freely falling laboratory, special relativity holds: light cones, proper time, and Lorentz invariance are local facts. Globally, curvature causes tidal effects, gravitational redshift, and deviation from flat interval formula, replaced by line element with metric components. Free particles follow geodesics extremising proper time in curved spacetime. Einstein field equations relate curvature to stress-energy tensor, the field-theoretic conserved quantity generalised. Understanding special relativity as flat, local limit prevents applying global inertial-frame formulas where gravity matters, while preserving its core causal structure. A useful test is to ask what an observer travelling with the system would measure, then transform that simple description back to the laboratory frame rather than guessing.",
+     "equations": [
+      "ds^{2}=g_{\\mu\\nu}dx^{\\mu}dx^{\\nu}",
+      "G_{\\mu\\nu}=(8\\pi G/c^{4})T_{\\mu\\nu}"
+     ]
+    }
+   ],
+   "regime": "Covariant particle mechanics assumes flat spacetime or local inertial frames; global formulas fail in curved spacetime. Action sign conventions vary. Field-theory and general-relativity statements here are structural bridges, with full derivations in later sections; first corrections are curvature and tidal effects. Stating these limits explicitly is part of using the formulas correctly in practice.",
+   "workedExample": {
+    "prompt": "A particle undergoes constant proper acceleration g = 9.81 m/s^2. After proper time 1.00 year, estimate gamma using gamma = cosh(g tau / c). Take c = 3.00e8 m/s, year = 3.16e7 s.",
+    "solution": "g tau/c = 1.03. cosh(1.03)=1.58. beta = sqrt(1-1/1.58^2)=0.774. Inertial-frame time elapsed is longer than proper time.",
+    "answer": "gamma approx 1.58, beta approx 0.774 after 1.00 year proper time."
+   },
+   "commonErrors": [
+    "Treating four-force spatial part as ordinary force without gamma factors.",
+    "Applying global Minkowski interval formulas in strong gravity instead of metric line element.",
+    "Claiming action minimises proper time; free timelike path maximises proper time in flat spacetime."
+   ],
+   "cards": [
+    {
+     "q": "Define four-force.",
+     "a": "f^mu = dp^mu/d tau, derivative of four-momentum w.r.t. proper time.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Relation of four-velocity and four-acceleration?",
+     "a": "Orthogonal: u^mu a_mu = 0 for fixed rest mass.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Free-particle action?",
+     "a": "S = -m c^2 integral d tau along worldline.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Free particle path extremises what?",
+     "a": "Proper time, maximal between timelike events in flat spacetime.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "What replaces coordinates in field theory?",
+     "a": "Fields defined at each spacetime point; action integrates Lagrangian density.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Noether link example?",
+     "a": "Spacetime translation symmetry gives energy-momentum conservation.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Local status of special relativity in GR?",
+     "a": "Holds in small freely falling laboratories; curvature appears tidally/globally.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Line element in GR?",
+     "a": "ds^2 = g_mu nu dx^mu dx^nu with dynamical metric.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Four-force is derivative of four-momentum with respect to:",
+     "options": [
+      "Proper time",
+      "Coordinate time only",
+      "Position only",
+      "Energy"
+     ],
+     "answerIndex": 0,
+     "explanation": "f^mu = dp^mu/d tau by definition.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Free timelike worldline between events gives:",
+     "options": [
+      "Infinite proper time",
+      "Minimum proper time",
+      "Maximum proper time",
+      "Zero proper time"
+     ],
+     "answerIndex": 2,
+     "explanation": "Inertial path maximises proper time in flat spacetime.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Field action integrates Lagrangian density over:",
+     "options": [
+      "Time only",
+      "Full spacetime volume element",
+      "Space only",
+      "Particle rest mass and charge"
+     ],
+     "answerIndex": 1,
+     "explanation": "S = integral L d^4x.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "In general relativity, metric is:",
+     "options": [
+      "Fixed flat always",
+      "Purely spatial",
+      "Irrelevant",
+      "Dynamical field"
+     ],
+     "answerIndex": 3,
+     "explanation": "Metric responds to stress-energy via Einstein equations.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "u^mu a_mu equals:",
+     "options": [
+      "1.00",
+      "0.00",
+      "gamma",
+      "c^2"
+     ],
+     "answerIndex": 1,
+     "explanation": "Four-velocity and four-acceleration are orthogonal.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    },
+    {
+     "q": "Constant proper acceleration motion is called:",
+     "options": [
+      "Circular motion at constant speed",
+      "Uniform velocity",
+      "Free fall only",
+      "Hyperbolic motion in spacetime"
+     ],
+     "answerIndex": 3,
+     "explanation": "Worldline is hyperbola in Minkowski diagram.",
+     "sourceRefs": [
+      {
+       "id": "carroll-spacetime-and-geometry",
+       "locator": "ch. 1"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "Orthogonality",
+     "prompt": "Derive u^mu a_mu = 0 from u^mu u_mu = c^2.",
+     "solution": "Differentiate constant invariant w.r.t. tau: 2 u^mu a_mu = 0, hence orthogonal.",
+     "rubric": "Uses invariant constancy and product rule.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-wheeler-spacetime-physics",
+       "locator": "ch. 1-5"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Proper acceleration estimate",
+     "prompt": "Estimate g tau/c and gamma for g=9.81 m/s^2, tau=2.00 years, using cosh. c=3.00e8 m/s, year=3.16e7 s.",
+     "solution": "g tau/c=2.07. cosh(2.07)=4.01. gamma approx 4.01, beta approx 0.969.",
+     "rubric": "Correct dimensionless ratio and hyperbolic function.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-wheeler-spacetime-physics",
+       "locator": "ch. 1-5"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Local versus global",
+     "prompt": "Explain why special-relativistic formulas work in a small freely falling lab near Earth but not globally for satellite timing without corrections.",
+     "solution": "Locally metric approx Minkowski, tidal curvature small. Globally gravitational redshift and orbital motion affect clock rates; satellite timing needs GR plus SR corrections.",
+     "rubric": "Distinguishes local inertial frame from global curved spacetime.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "taylor-wheeler-spacetime-physics",
+       "locator": "ch. 1-5"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Hyperbolic motion and curved-spacetime bridge",
+    "description": "Minkowski diagram with hyperbolic worldline approaching light cone; inset contrasting flat cones with tilted cones in curved spacetime.",
+    "spec": "Axes ct and x; hyperbola c^2t^2-x^2=constant; asymptote x=ct; annotate proper time."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "carroll-spacetime-and-geometry",
+     "locator": "ch. 1"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "taylor-wheeler-spacetime-physics",
+     "locator": "ch. 1-5"
+    }
+   ]
+  }
+ ]
+}

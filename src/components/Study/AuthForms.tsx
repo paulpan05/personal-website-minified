@@ -239,7 +239,7 @@ export function SignInForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'physics'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -374,6 +374,8 @@ export function SignInForm({
             ? 'No account needed for Etch lessons — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
             : surface === 'apologetics'
               ? 'No account needed to study apologetics — signing in only saves and syncs your progress.'
+              : surface === 'physics'
+                ? 'No account needed to study physics — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
             : 'No account needed to study — signing in only saves and syncs your progress.'}{' '}
         <Link href="/privacy">Privacy Policy</Link>
       </p>
@@ -389,7 +391,7 @@ export function SignUpForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'physics'
   next?: string
 }) {
   const [name, setName] = useState('')
@@ -435,6 +437,8 @@ export function SignUpForm({
                 ? 'Keep learning signed out'
                 : surface === 'apologetics'
                   ? 'Keep studying signed out'
+                  : surface === 'physics'
+                    ? 'Keep studying physics signed out'
                 : 'Keep studying signed out'}
           </Link>
         </p>
@@ -679,7 +683,7 @@ interface SessionUser {
 export function AccountPanel({
   surface = 'study',
 }: {
-  surface?: 'study' | 'cooking' | 'etch' | 'apologetics'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'physics'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)
@@ -714,6 +718,8 @@ export function AccountPanel({
               ? 'You are signed out. Etch lessons work without an account; progress is kept in this browser until you sign in.'
               : surface === 'apologetics'
                 ? 'You are signed out. Apologetics units work without an account; progress is kept in this browser until you sign in.'
+                : surface === 'physics'
+                  ? 'You are signed out. Physics units work without an account; progress is kept in this browser until you sign in.'
               : 'You are signed out. Studying works without an account; progress is kept in this browser until you sign in.'}
         </p>
         <p className="study-unit-meta">

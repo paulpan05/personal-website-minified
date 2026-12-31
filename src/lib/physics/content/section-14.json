@@ -1,0 +1,3588 @@
+{
+ "sectionIndex": 14,
+ "units": [
+  {
+   "id": "time-independent-perturbation-theory-non-degenerate",
+   "title": "Time-independent perturbation theory (non-degenerate)",
+   "entry": "Most real quantum systems cannot be solved exactly, but many are close to a system that can. A weak extra potential, a small anharmonic term, or a gentle external field shifts known energy levels by a little. Perturbation theory turns that closeness into a systematic expansion: compute the first shift from the unperturbed state, then corrections involving other states, and check at each stage that the correction really is small compared with the spacing to neighbouring levels.",
+   "study": [
+    {
+     "heading": "Splitting the Hamiltonian",
+     "body": "Write the full Hamiltonian as a solvable part plus a small remainder, $H=H_0+\\lambda H'$, where $\\lambda$ is a bookkeeping parameter set to one at the end. Expand both the energy and the state in powers of $\\lambda$ and equate coefficients order by order. At zeroth order one recovers the known eigenproblem of $H_0$. At first order, projecting the equation onto the unperturbed state gives the energy shift as simply the expectation value of $H'$ in that state, because the unperturbed bra annihilates the correction terms by hermiticity. Projecting onto other states instead determines how much of each other level is mixed into the corrected wavefunction. The method is therefore not an ad hoc recipe: it is Taylor expansion of an eigenproblem, and its accuracy is controlled by ratios of matrix elements to energy denominators, not by the absolute size of $H'$ alone.",
+     "equations": [
+      "H=H_0+\\lambda H',\\qquad H_0|n^{(0)}\\rangle=E_n^{(0)}|n^{(0)}\\rangle",
+      "E_n^{(1)}=\\langle n^{(0)}|H'|n^{(0)}\\rangle"
+     ]
+    },
+    {
+     "heading": "Second order and level repulsion",
+     "body": "Carrying the expansion one step further gives a second-order energy shift that sums over all other unperturbed states: each contributes the squared magnitude of the coupling matrix element divided by the unperturbed energy difference. For the ground state every denominator is negative, so the second-order shift is always downward or zero, a useful sign check. Excited levels are pushed away from the levels they couple to, a phenomenon called level repulsion: a level below pushes the target up, a level above pushes it down. The first-order state correction has the same denominator structure, so states close in energy mix most strongly. This explains why perturbation theory fails near degeneracies even for tiny perturbations, and why symmetry matters: if a matrix element vanishes by parity or angular-momentum selection rules, that channel contributes nothing at this order.",
+     "equations": [
+      "E_n^{(2)}=\\sum_{m\\ne n}\\frac{|\\langle m^{(0)}|H'|n^{(0)}\\rangle|^2}{E_n^{(0)}-E_m^{(0)}}",
+      "|n^{(1)}\\rangle=\\sum_{m\\ne n}\\frac{\\langle m^{(0)}|H'|n^{(0)}\\rangle}{E_n^{(0)}-E_m^{(0)}}|m^{(0)}\\rangle"
+     ]
+    },
+    {
+     "heading": "A worked pattern: the anharmonic oscillator",
+     "body": "Consider a harmonic oscillator with a small quartic term $\\lambda x^4$. The unperturbed ground state is a Gaussian, and its fourth moment is known exactly, so the first-order shift follows immediately. Because $x^4$ is even, it couples the ground state only to even excited states, and the dominant second-order contribution comes from the second excited state. Two lessons generalise. First, ladder operators usually make matrix elements of polynomials in position and momentum far easier than integrals. Second, the series is typically asymptotic rather than convergent for such problems: adding terms improves the answer up to an optimal order, after which terms grow again, because the perturbed problem has different analytic structure from the unperturbed one. In practice one estimates the first neglected term and reports the result with that uncertainty.",
+     "equations": [
+      "H'=\\lambda x^4,\\qquad E_0^{(1)}=\\lambda\\langle x^4\\rangle_0=3\\lambda\\left(\\frac{\\hbar}{2m\\omega}\\right)^2",
+      "x=\\sqrt{\\frac{\\hbar}{2m\\omega}}\\,(a+a^\\dagger)"
+     ]
+    },
+    {
+     "heading": "When to trust the expansion",
+     "body": "The practical criterion is that every important ratio $|\\langle m|H'|n\\rangle/(E_n-E_m)|$ be much smaller than one. If some ratio is not small, that pair of states must be treated together, which leads to degenerate or quasi-degenerate perturbation theory. One should also compare successive orders: if the second-order shift rivals the first, the expansion is not under control, whatever the formal smallness of $\\lambda$. Choosing a good $H_0$ is half the art; absorbing the average effect of the perturbation into $H_0$, for example by using an effective charge or frequency, can make the remainder genuinely small. Perturbation theory also underlies much of atomic, molecular and solid-state physics, where electron repulsion, spin-orbit coupling and external fields are treated as corrections to a soluble central-field or band problem.",
+     "equations": [
+      "\\left|\\frac{\\langle m^{(0)}|H'|n^{(0)}\\rangle}{E_n^{(0)}-E_m^{(0)}}\\right|\\ll 1\\quad\\text{for all coupled }m"
+     ]
+    }
+   ],
+   "regime": "Valid when coupling matrix elements are small compared with the relevant unperturbed level spacings and no coupled level is degenerate or near-degenerate with the target. The first breakdown is a small denominator: mixing becomes order one, levels repel strongly, and one must diagonalise within the near-degenerate subspace before expanding in the remainder.",
+   "workedExample": {
+    "prompt": "A level at energy $0$ couples with matrix element $0.20\\ \\mathrm{eV}$ to one level $2.0\\ \\mathrm{eV}$ above it, and the diagonal element of $H'$ vanishes. Find the energy shift through second order.",
+    "solution": "First order is the diagonal element, $E^{(1)}=0$. Second order: $E^{(2)}=|0.20\\ \\mathrm{eV}|^2/(0-2.0\\ \\mathrm{eV})=-0.020\\ \\mathrm{eV}$. The mixing amplitude is $0.20/(-2.0)=-0.10$, small, so the expansion is self-consistent.",
+    "answer": "$E\\approx -0.020\\ \\mathrm{eV}$ (shifted down, away from the level above)."
+   },
+   "commonErrors": [
+    "Using the size of $H'$ alone, rather than matrix element over level spacing, to judge validity.",
+    "Forgetting that the ground-state second-order shift cannot be positive.",
+    "Including the target state itself in the second-order sum, or dropping complex conjugation in matrix elements."
+   ],
+   "cards": [
+    {
+     "q": "First-order energy shift formula?",
+     "a": "$E_n^{(1)}=\\langle n^{(0)}|H'|n^{(0)}\\rangle$, the expectation of the perturbation in the unperturbed state.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why is the ground-state second-order shift never positive?",
+     "a": "Every denominator $E_0-E_m$ is negative while numerators are squared magnitudes.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "What quantity controls validity?",
+     "a": "Ratios $|\\langle m|H'|n\\rangle/(E_n-E_m)|$ for coupled states; all must be much less than one.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "What is level repulsion?",
+     "a": "Coupled levels push each other apart: the lower moves down, the upper moves up, at second order.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "First-order state correction: which states mix most?",
+     "a": "Those close in energy with large coupling matrix elements; symmetry-forbidden channels do not mix.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why can the series be asymptotic?",
+     "a": "The perturbed problem may differ qualitatively (e.g. tunnelling) so terms eventually grow; truncate near the smallest term.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "How does parity simplify $\\lambda x^4$ for an oscillator?",
+     "a": "An even perturbation couples only states of the same parity, halving the sum.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "What if a denominator is tiny?",
+     "a": "Treat the near-degenerate states together by diagonalising $H'$ in that subspace first.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The first-order shift of a non-degenerate level equals what?",
+     "options": [
+      "The largest eigenvalue of $H'$ in that subspace",
+      "The sum of all off-diagonal elements of $H'$",
+      "The expectation of $H'$ in the unperturbed state",
+      "The expectation of $H_0$ in the perturbed state in the stated regime"
+     ],
+     "answerIndex": 2,
+     "explanation": "Projecting the first-order equation onto the unperturbed bra gives the expectation value.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "A ground state couples only to higher levels. Its second-order shift is:",
+     "options": [
+      "Negative or zero in all such cases",
+      "Exactly zero by normalisation",
+      "Positive or zero in all such cases",
+      "Equal to the first-order shift squared"
+     ],
+     "answerIndex": 0,
+     "explanation": "All denominators are negative and numerators are non-negative.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "A matrix element is $0.30\\ \\mathrm{eV}$ and the spacing is $3.0\\ \\mathrm{eV}$. The mixing amplitude magnitude is:",
+     "options": [
+      "$0.010$, dimensionless and small",
+      "$10$, dimensionless and large",
+      "$0.90$, dimensionless and large",
+      "$0.10$, dimensionless and small"
+     ],
+     "answerIndex": 3,
+     "explanation": "Amplitude is matrix element divided by energy difference: 0.30/3.0 = 0.10.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Perturbation theory is most likely to fail when:",
+     "options": [
+      "The perturbation has zero diagonal element",
+      "A coupled level lies very close in energy",
+      "The perturbation is Hermitian and bounded",
+      "The unperturbed states are orthonormal"
+     ],
+     "answerIndex": 1,
+     "explanation": "Small denominators make mixing order one regardless of coupling size.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "For $H'=\\lambda x^4$ on a harmonic oscillator ground state, $E_0^{(1)}$ is proportional to:",
+     "options": [
+      "$\\lambda(m\\omega/2\\hbar)^2$ with factor $3$",
+      "$\\lambda(\\hbar/2m\\omega)$ with factor $3$",
+      "$\\lambda(\\hbar/2m\\omega)^2$ with factor $3$",
+      "$\\lambda^2(\\hbar/2m\\omega)^2$ times $3$"
+     ],
+     "answerIndex": 2,
+     "explanation": "$\\langle x^4\\rangle_0=3(\\hbar/2m\\omega)^2$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Choosing a better $H_0$ typically means:",
+     "options": [
+      "Dropping all off-diagonal matrix elements",
+      "Setting the bookkeeping parameter to zero",
+      "Making $H_0$ as complicated as the full $H$ under these conditions",
+      "Absorbing the average perturbation into $H_0$"
+     ],
+     "answerIndex": 3,
+     "explanation": "A good split leaves a genuinely small remainder.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Two-level check",
+     "prompt": "For $H_0$ with levels $\\mp\\Delta/2$ and $H'$ off-diagonal $V$, compute the exact eigenvalues, expand for $|V|\\ll\\Delta$, and compare with second-order perturbation theory.",
+     "solution": "Exact: $\\pm\\tfrac12\\sqrt{\\Delta^2+4V^2}\\approx\\pm(\\Delta/2+V^2/\\Delta)$. Perturbation theory gives lower shift $-V^2/\\Delta$ and upper $+V^2/\\Delta$, matching.",
+     "rubric": "Exact result, expansion, sign of each shift, and validity condition stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Normalisation at first order",
+     "prompt": "Show the first-order state correction is orthogonal to the unperturbed state and explain the phase convention this fixes.",
+     "solution": "The sum excludes $m=n$, so $\\langle n^{(0)}|n^{(1)}\\rangle=0$; intermediate normalisation keeps the component along $|n^{(0)}\\rangle$ equal to one to this order.",
+     "rubric": "Orthogonality shown; convention named and its effect explained.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Infinite-well tilt",
+     "prompt": "A particle in a well $0<x<L$ feels $H'=V_0(x/L-1/2)$. Find the first-order shift of every level and explain by symmetry.",
+     "solution": "Each unperturbed density is symmetric about $L/2$ while $H'$ is antisymmetric about $L/2$, so every expectation value vanishes; shifts begin at second order.",
+     "rubric": "Symmetry argument explicit; conclusion for all levels.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Level repulsion versus coupling",
+    "description": "Exact two-level energies and second-order perturbative energies as coupling grows",
+    "spec": "x: V/Delta from 0 to 1; y: E/Delta; curves exact +/-0.5*sqrt(1+4(V/Delta)^2) and perturbative +/-(0.5+(V/Delta)^2)"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    },
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    }
+   ]
+  },
+  {
+   "id": "degenerate-perturbation-theory-stark-zeeman-effects",
+   "title": "Degenerate perturbation theory, Stark & Zeeman effects",
+   "entry": "When several unperturbed states share the same energy, even a tiny perturbation can mix them completely, so the first task is to find the right combinations before computing shifts. This unit develops that diagonalisation step and applies it to hydrogen in electric and magnetic fields. The Stark and Zeeman effects show how external fields lift degeneracy, split spectral lines, and reveal angular momentum and spin through the pattern and size of the splitting.",
+   "study": [
+    {
+     "heading": "Diagonalise first, expand second",
+     "body": "Suppose $H_0$ has a degenerate subspace of dimension $d$ at energy $E^{(0)}$. Within that subspace the perturbation generally has off-diagonal elements, and the non-degenerate formulas diverge. The remedy is to restrict $H'$ to the subspace and diagonalise that finite matrix. Its eigenvectors are the correct zeroth-order states, the combinations that the perturbation itself selects, and its eigenvalues are the first-order shifts. Only after this rotation may one apply non-degenerate formulas for coupling to states outside the subspace, using the rotated basis. If the restricted matrix is proportional to the identity, degeneracy survives at first order and one must go to second order, building an effective matrix from virtual excursions outside the subspace. Symmetry often predicts the outcome in advance: a perturbation respecting a symmetry cannot split states related by that symmetry.",
+     "equations": [
+      "\\sum_b \\langle a|H'|b\\rangle c_b=E^{(1)}c_a,\\qquad a,b\\in\\text{degenerate subspace}"
+     ]
+    },
+    {
+     "heading": "The linear Stark effect in hydrogen",
+     "body": "Hydrogen's $n=2$ level is degenerate between $2s$ and $2p$ states in the non-relativistic Coulomb problem, ignoring fine structure. A uniform electric field adds $H'=e\\mathcal{E}z$ for the electron, with sign conventions stated carefully. Parity forbids diagonal elements, but $z$ couples $2s$ to $2p$ with $m=0$, with a matrix element of magnitude $3ea_0\\mathcal{E}$. Diagonalising the resulting two-by-two block gives shifts $\\pm3ea_0\\mathcal{E}$: a splitting linear in the field, with eigenstates that are equal mixtures of $s$ and $p$ character and hence carry a permanent electric dipole moment. States with $m=\\pm1$ are unshifted at first order. In atoms without such degeneracy, for example the hydrogen ground state, the Stark shift is instead quadratic in the field, arising at second order through virtual mixing with excited states of opposite parity.",
+     "equations": [
+      "H'=e\\mathcal{E}z,\\qquad \\Delta E=\\pm 3ea_0\\mathcal{E}\\quad (n=2,\\ m=0\\ \\text{block})",
+      "\\Delta E_{\\text{ground}}\\propto -\\tfrac12\\alpha\\mathcal{E}^2"
+     ]
+    },
+    {
+     "heading": "The Zeeman effect: normal and anomalous",
+     "body": "A magnetic field couples to orbital and spin magnetic moments. For a state with orbital angular momentum, the perturbation is proportional to $L_z+2S_z$ along the field, with the Bohr magneton setting the scale. If spin is ignored or total spin is zero, levels split by $\\mu_B B m_l$ with $m_l$ integer: the normal Zeeman effect, giving the classic three-line pattern for suitable transitions. With spin and spin-orbit coupling, the weak-field splitting is governed by the Landé $g$-factor, which depends on $L$, $S$ and $J$, producing the anomalous patterns that historically revealed spin. In strong fields the Paschen-Back regime takes over: the field decouples $L$ and $S$, and $m_l$, $m_s$ again become the useful labels. Which description applies depends on comparing $\\mu_B B$ with the fine-structure splitting of the level in question.",
+     "equations": [
+      "H'=-\\boldsymbol{\\mu}\\cdot\\mathbf{B}=\\frac{\\mu_B B}{\\hbar}(L_z+2S_z)",
+      "\\Delta E=g_J\\mu_B B m_J,\\qquad g_J=1+\\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}"
+     ]
+    },
+    {
+     "heading": "Fine structure and the order of corrections",
+     "body": "Real hydrogen is not exactly degenerate: relativistic kinetic corrections, spin-orbit coupling and the Darwin term split $n=2$ levels by roughly $10^{-4}$ eV, and the Lamb shift splits $2s$ from $2p_{1/2}$ further. Consequently the linear Stark effect appears only when $3ea_0\\mathcal{E}$ exceeds those splittings; in weaker fields the response crosses over to quadratic behaviour in the true eigenbasis. The general lesson is hierarchical: identify the largest splitting first, choose the basis that diagonalises it, then treat smaller effects as perturbations, re-diagonalising whenever two scales become comparable. The same hierarchy governs atoms in combined fields, molecules with near-degenerate orbitals, and solids where crystal fields compete with spin-orbit coupling. Getting the order wrong is the most common source of qualitatively wrong splittings in atomic physics.",
+     "equations": [
+      "3ea_0\\mathcal{E}\\ \\text{vs.}\\ \\Delta E_{\\text{fine}}\\ \\text{decides linear vs. quadratic Stark regime}"
+     ]
+    }
+   ],
+   "regime": "Degenerate perturbation theory requires the perturbation to be small compared with the gap to states outside the degenerate (or near-degenerate) subspace, while acting arbitrarily within it. It breaks down when external-field splittings rival fine-structure or other internal splittings, so the hierarchy of terms must be reordered and the combined matrix diagonalised.",
+   "workedExample": {
+    "prompt": "Estimate the linear Stark shift magnitude for hydrogen $n=2$ in a field $\\mathcal{E}=1.0\\times10^5\\ \\mathrm{V\\,m^{-1}}$, using $a_0=5.29\\times10^{-11}\\ \\mathrm{m}$.",
+    "solution": "$|\\Delta E|=3ea_0\\mathcal{E}$; in electronvolts divide by $e$: $3(5.29\\times10^{-11}\\ \\mathrm{m})(1.0\\times10^5\\ \\mathrm{V\\,m^{-1}})=1.6\\times10^{-5}\\ \\mathrm{eV}$. The two mixed states lie at $\\pm$ this value, a total separation of $3.2\\times10^{-5}\\ \\mathrm{eV}$.",
+    "answer": "$\\pm1.6\\times10^{-5}\\ \\mathrm{eV}$ about the unperturbed level."
+   },
+   "commonErrors": [
+    "Applying non-degenerate formulas inside a degenerate subspace, where denominators vanish.",
+    "Claiming a linear Stark effect for the hydrogen ground state, which is non-degenerate and shifts quadratically.",
+    "Using $m_l$ Zeeman splitting when spin-orbit coupling makes $m_J$ and $g_J$ the right description."
+   ],
+   "cards": [
+    {
+     "q": "First step in degenerate perturbation theory?",
+     "a": "Diagonalise $H'$ restricted to the degenerate subspace; eigenvectors are correct zeroth-order states, eigenvalues first-order shifts.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why is hydrogen $n=2$ Stark splitting linear in field?",
+     "a": "$2s$ and $2p,m=0$ are degenerate and coupled by $z$, giving shifts $\\pm3ea_0\\mathcal{E}$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why is ground-state Stark shift quadratic?",
+     "a": "No degeneracy and parity forbids a diagonal element, so the shift arises at second order, $\\propto\\mathcal{E}^2$.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Normal Zeeman splitting formula?",
+     "a": "$\\Delta E=\\mu_B B m_l$ when spin plays no role.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "What does the Landé $g$-factor encode?",
+     "a": "How orbital and spin moments combine for given $L,S,J$ in weak-field splitting $g_J\\mu_B B m_J$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Paschen-Back regime condition?",
+     "a": "$\\mu_B B$ large compared with spin-orbit splitting, so $L$ and $S$ decouple.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "If $H'$ in the subspace is proportional to identity?",
+     "a": "Degeneracy is not lifted at first order; build the second-order effective matrix.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "What limits linear Stark behaviour in real hydrogen?",
+     "a": "Fine structure and Lamb shift remove exact degeneracy; weak fields give quadratic response.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In degenerate perturbation theory, first-order shifts are:",
+     "options": [
+      "Eigenvalues of $H'$ within the subspace",
+      "Sums over states outside the subspace",
+      "Expectations of $H_0$ in mixed states",
+      "Diagonal elements of $H'$ in any basis for the system described"
+     ],
+     "answerIndex": 0,
+     "explanation": "Diagonalising the restricted matrix gives shifts and correct zeroth-order states.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "The hydrogen ground-state Stark shift scales as:",
+     "options": [
+      "$\\mathcal{E}^3$ at leading order",
+      "$\\mathcal{E}^2$ at leading order",
+      "$\\sqrt{\\mathcal{E}}$ at leading order",
+      "$\\mathcal{E}$ at leading order"
+     ],
+     "answerIndex": 1,
+     "explanation": "Non-degenerate plus parity: first order vanishes.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "For $\\mathcal{E}=2.0\\times10^5\\ \\mathrm{V\\,m^{-1}}$, $3ea_0\\mathcal{E}$ in eV is about:",
+     "options": [
+      "$3.2\\times10^{-4}\\ \\mathrm{eV}$",
+      "$3.2\\times10^{-5}\\ \\mathrm{eV}$",
+      "$6.4\\times10^{-5}\\ \\mathrm{eV}$",
+      "$1.6\\times10^{-5}\\ \\mathrm{eV}$"
+     ],
+     "answerIndex": 1,
+     "explanation": "Double the worked-example field doubles the shift.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Weak-field Zeeman splitting with spin-orbit coupling uses:",
+     "options": [
+      "$g_J\\mu_B B m_J$ with Landé $g_J$",
+      "$g_J\\mu_B B m_l$ with Landé $g_J$",
+      "$\\mu_B B m_l$ with no spin factor",
+      "$2\\mu_B B m_l$ for every state"
+     ],
+     "answerIndex": 0,
+     "explanation": "Total angular momentum $J$ is the good quantum number in weak fields.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "A perturbation respecting a symmetry cannot:",
+     "options": [
+      "Have vanishing diagonal elements",
+      "Mix states of different symmetry labels",
+      "Split states related by that symmetry",
+      "Shift all degenerate states equally"
+     ],
+     "answerIndex": 2,
+     "explanation": "Symmetry-related states remain degenerate under a symmetric perturbation.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "The Paschen-Back regime occurs when:",
+     "options": [
+      "$B$ exactly cancels the nuclear field in this approximation",
+      "$\\mu_B B$ is far below fine splitting",
+      "$L$ and $S$ are both exactly zero",
+      "$\\mu_B B$ exceeds spin-orbit splitting"
+     ],
+     "answerIndex": 3,
+     "explanation": "Strong fields decouple $L$ and $S$.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Two-state Stark block",
+     "prompt": "Diagonalise the matrix with zeros on the diagonal and $V=3ea_0\\mathcal{E}$ off-diagonal, and describe the dipole character of the eigenstates.",
+     "solution": "Eigenvalues $\\pm V$, eigenvectors $(|2s\\rangle\\pm|2p\\rangle)/\\sqrt2$ up to sign convention; mixed parity gives nonzero $\\langle z\\rangle$, a permanent dipole.",
+     "rubric": "Eigenvalues, normalised eigenvectors, and dipole explanation.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Zeeman pattern",
+     "prompt": "A singlet state ($S=0$) has $L=1$. List weak-field Zeeman shifts and allowed $\\Delta m_l$ for electric-dipole transitions to an $L=0$ state.",
+     "solution": "Shifts $-\\mu_B B,0,+\\mu_B B$ for $m_l=-1,0,1$; dipole selection $\\Delta m_l=0,\\pm1$ gives three lines (normal triplet).",
+     "rubric": "All shifts listed; selection rule applied correctly.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Quadratic Stark estimate",
+     "prompt": "Estimate ground-state polarisability order of magnitude by second-order perturbation theory using one effective excited level at gap $\\Delta$ and dipole matrix element $ea_0$.",
+     "solution": "$\\Delta E\\sim-|ea_0\\mathcal{E}|^2/\\Delta=-\\tfrac12\\alpha\\mathcal{E}^2$, so $\\alpha\\sim2e^2a_0^2/\\Delta$.",
+     "rubric": "Scaling and sign correct; stated as an estimate.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Stark splitting of hydrogen n=2",
+    "description": "Energies of the mixed 2s/2p states versus electric field strength",
+    "spec": "x: field in units where 3 e a0 E = 1; y: Delta E in same unit; lines y=+x, y=-x, y=0 (m=+/-1)"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    },
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    },
+    {
+     "id": "townsend",
+     "locator": "spin, entanglement and approximation chapters"
+    }
+   ]
+  },
+  {
+   "id": "variational-method-helium-ground-state-bounds",
+   "title": "Variational method, helium ground state, bounds",
+   "entry": "Perturbation theory needs a small parameter; the variational method needs only a good guess. Any trial wavefunction gives an energy expectation that cannot lie below the true ground-state energy, so minimising over a family of guesses yields a rigorous upper bound and often a surprisingly accurate state. Helium, where electron repulsion defeats exact solution, is the classic demonstration: one screening parameter already captures most of the physics.",
+   "study": [
+    {
+     "heading": "The variational principle",
+     "body": "Expand an arbitrary normalised trial state in exact eigenstates of the Hamiltonian. Its energy expectation is a weighted average of exact eigenvalues with weights given by squared expansion coefficients, so it cannot be less than the lowest eigenvalue. Equality holds only for the ground state itself. This simple theorem converts approximation into optimisation: choose a parametrised family of trial functions with the right symmetry, nodes and asymptotic decay, compute the expectation value, and minimise over the parameters. The resulting energy is a certified upper bound, and the optimised function approximates the ground state, though other observables computed from it carry no bound and are typically less accurate than the energy, because energy errors are second order in wavefunction errors near the optimum. Excited states can be bounded similarly if the trial function is kept orthogonal to lower states, exactly or by symmetry.",
+     "equations": [
+      "E[\\psi]=\\frac{\\langle\\psi|H|\\psi\\rangle}{\\langle\\psi|\\psi\\rangle}\\ge E_0"
+     ]
+    },
+    {
+     "heading": "Helium with a screened charge",
+     "body": "For helium, take a product of hydrogenic $1s$ orbitals with an effective nuclear charge $Z^*$ smaller than $Z=2$, representing screening of the nucleus by the other electron. The kinetic and nuclear-attraction terms are hydrogenic, while the electron-electron repulsion integral for this product state evaluates to $(5/8)Z^*$ in Hartree atomic units. Assembling the expectation value and minimising over $Z^*$ gives $Z^*=Z-5/16=27/16$, and an energy of about $-2.848$ Hartree, compared with the exact non-relativistic value near $-2.904$ Hartree. The missing few percent is electron correlation: the true wavefunction keeps electrons apart more cleverly than a product state can. Adding explicit dependence on the interelectronic distance, as in Hylleraas-type functions, systematically recovers correlation energy and reaches very high accuracy for helium-like systems. Screening is therefore variational, not fitted.",
+     "equations": [
+      "E(Z^*)=Z^{*2}-2ZZ^*+\\tfrac58 Z^*\\ \\text{(Hartree)},\\qquad Z^*_{\\min}=Z-\\tfrac{5}{16}",
+      "E_{\\min}=-\\left(Z-\\tfrac{5}{16}\\right)^2\\ \\text{Hartree}"
+     ]
+    },
+    {
+     "heading": "Choosing trial functions well",
+     "body": "Good trial families encode known physics: correct cusp behaviour at the nucleus, exponential decay set by the ionisation energy, correct parity and angular momentum, and nodes where required. A Gaussian trial function for the harmonic oscillator, with width as the parameter, recovers the exact ground state because the true state is Gaussian; for a quartic oscillator the same family gives a bound within a few percent. Linear variational methods expand in a basis and solve a generalised eigenvalue problem, the Ritz method; enlarging the basis can only lower the bound, which is the working principle of quantum-chemistry basis-set calculations. One must watch for variational collapse in excited-state or relativistic problems, where an unconstrained minimisation slides down to a lower state of the same symmetry, and for basis sets that are nearly linearly dependent, which make the overlap matrix ill-conditioned and the numerics unreliable.",
+     "equations": [
+      "\\sum_j (H_{ij}-E S_{ij})c_j=0,\\qquad H_{ij}=\\langle i|H|j\\rangle,\\ S_{ij}=\\langle i|j\\rangle"
+     ]
+    },
+    {
+     "heading": "Bounds, errors and what is not guaranteed",
+     "body": "The bound applies to the energy of the Hamiltonian actually used. If that Hamiltonian omits relativity, finite nuclear mass or quantum-electrodynamic corrections, the variational energy bounds the model, not nature; helium's remaining discrepancy after correlation is precisely those effects. Expectation values of other operators, such as $\\langle r\\rangle$ or transition moments, are not bounded and converge more slowly, so quoting them needs separate convergence checks as the trial family grows. The variance of the Hamiltonian is a useful quality measure: it vanishes for an exact eigenstate and estimates how much excited-state contamination remains in the trial state. Together, bound plus variance plus basis enlargement give an honest error story, which is why variational methods dominate ground-state calculations from atoms to molecules and materials.",
+     "equations": [
+      "\\sigma_H^2=\\langle H^2\\rangle-\\langle H\\rangle^2\\ge 0,\\qquad \\sigma_H=0\\ \\text{iff eigenstate}"
+     ]
+    }
+   ],
+   "regime": "Valid for ground states, and symmetry- or orthogonality-protected excited states, of a specified Hamiltonian, with normalisable trial functions in its domain. The bound degrades if the trial family lacks the right symmetry, nodes or asymptotics, and it says nothing directly about other observables or about physics omitted from the Hamiltonian.",
+   "workedExample": {
+    "prompt": "Using $E(Z^*)=Z^{*2}-2ZZ^*+(5/8)Z^*$ Hartree for helium ($Z=2$), find the optimal $Z^*$ and energy, converting with $1\\ \\mathrm{Hartree}=27.21\\ \\mathrm{eV}$.",
+    "solution": "$dE/dZ^*=2Z^*-4+5/8=0$ gives $Z^*=27/16=1.6875$. Then $E=-(27/16)^2=-2.848\\ \\mathrm{Hartree}=-77.5\\ \\mathrm{eV}$, above the exact $-79.0\\ \\mathrm{eV}$ as the bound requires.",
+    "answer": "$Z^*=1.6875$, $E\\approx-77.5\\ \\mathrm{eV}$ (upper bound)."
+   },
+   "commonErrors": [
+    "Reporting a variational energy below the exact ground energy, which signals an arithmetic or normalisation error.",
+    "Assuming other observables inherit the energy bound or its accuracy.",
+    "Calling the product-state remainder numerical error rather than electron correlation."
+   ],
+   "cards": [
+    {
+     "q": "Variational principle statement?",
+     "a": "$E[\\psi]=\\langle\\psi|H|\\psi\\rangle/\\langle\\psi|\\psi\\rangle\\ge E_0$ for any normalisable trial state.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why is the bound true?",
+     "a": "The expectation is a weighted average of exact eigenvalues, so it cannot be below the smallest.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Optimal screened charge for helium?",
+     "a": "$Z^*=27/16=1.6875$; screening reduces $Z=2$ by $5/16$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "What physics does the product state miss?",
+     "a": "Electron correlation: explicit dependence on interelectronic separation beyond mean screening.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Ritz method in one line?",
+     "a": "Expand in a basis and solve $(H-ES)c=0$; enlarging the basis can only lower the bound.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why is energy more accurate than the wavefunction?",
+     "a": "Near the optimum, energy error is second order in wavefunction error.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "What does $\\sigma_H^2$ measure?",
+     "a": "Energy variance; zero only for an exact eigenstate, so it gauges contamination.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Variational collapse means what?",
+     "a": "Unconstrained minimisation slides to a lower state of the same symmetry instead of the target excited state.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A variational ground-state energy must be:",
+     "options": [
+      "At or above the exact ground energy",
+      "Exactly equal if normalised well",
+      "At or below the exact ground energy",
+      "Below exact by the correlation energy"
+     ],
+     "answerIndex": 0,
+     "explanation": "The expectation is an average of eigenvalues, bounded below by $E_0$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "For helium the optimal $Z^*$ is less than 2 because:",
+     "options": [
+      "Each electron screens the nucleus for the other",
+      "The trial function is not normalised",
+      "Relativity reduces the effective charge",
+      "The nucleus has charge less than two protons as formulated here"
+     ],
+     "answerIndex": 0,
+     "explanation": "Screening is the physical content of $Z^*=27/16$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "The variational helium energy $-77.5\\ \\mathrm{eV}$ versus exact $-79.0\\ \\mathrm{eV}$ shows:",
+     "options": [
+      "That relativity contributes $1.5$ eV here",
+      "A bound violated by $1.5$ eV in total",
+      "A bound satisfied, correlation missing",
+      "Exact agreement within rounding error"
+     ],
+     "answerIndex": 2,
+     "explanation": "$-77.5$ lies above $-79.0$, as required; the gap is mostly correlation.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Enlarging a Ritz basis (same symmetry) will:",
+     "options": [
+      "Destroy the bound entirely",
+      "Leave the bound exactly unchanged",
+      "Raise or keep the energy bound",
+      "Lower or keep the energy bound"
+     ],
+     "answerIndex": 3,
+     "explanation": "More variational freedom cannot worsen the minimum.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "A Gaussian trial function is exact for which system?",
+     "options": [
+      "Hydrogen atom ground state",
+      "Harmonic oscillator ground state",
+      "Quartic oscillator ground state within this model",
+      "Infinite well ground state"
+     ],
+     "answerIndex": 1,
+     "explanation": "The oscillator ground state is itself Gaussian.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Which quantity is not bounded by the principle?",
+     "options": [
+      "Energy with orthogonality enforced in the stated regime",
+      "$\\langle r\\rangle$ in the trial state",
+      "Ritz eigenvalue in a larger basis",
+      "Ground-state energy expectation"
+     ],
+     "answerIndex": 1,
+     "explanation": "Only the energy, with stated conditions, carries the bound.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Optimise the screening parameter",
+     "prompt": "Numerically minimise $E(Z^*)$ for helium and for a hypothetical $Z=3$ two-electron ion; compare $Z^*-Z$ in both cases.",
+     "solution": "Minimum at $Z^*=Z-5/16$ in both cases ($1.6875$ and $2.6875$); screening shift is $Z$-independent in this model, energies $-(Z-5/16)^2$ Hartree.",
+     "rubric": "Numerical minima match analytic values; constant screening interpreted.",
+     "code": "import numpy as np\nfor Z in (2,3):\n    z=np.linspace(0.5,4,35001)\n    E=z**2-2*Z*z+0.625*z\n    i=E.argmin(); print(Z, round(float(z[i]),4), round(float(E[i]),4))",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Gaussian trial for quartic oscillator",
+     "prompt": "For $H=p^2/2m+\\lambda x^4$ with a Gaussian width parameter, derive the scaling of the optimal energy with $\\lambda$, $m$ and $\\hbar$.",
+     "solution": "Balancing kinetic $\\sim\\hbar^2/(ma^2)$ against potential $\\sim\\lambda a^4$ gives $a^6\\sim\\hbar^2/(m\\lambda)$ and $E\\sim(\\hbar^4\\lambda/m^2)^{1/3}$ up to a numerical factor.",
+     "rubric": "Scaling exponents correct; bound nature noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Excited-state bound",
+     "prompt": "Prove the variational bound for the first excited state when the trial function is orthogonal to the exact ground state, and note the practical difficulty.",
+     "solution": "Expansion then contains only eigenvalues $\\ge E_1$, so the average is $\\ge E_1$. In practice the exact ground state is unknown, so symmetry or Ritz orthogonality is used instead.",
+     "rubric": "Proof via expansion; practical caveat explicit.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram",
+    "description": "Variational optimisation is conveyed by the numeric code exercise",
+    "spec": "none"
+   },
+   "codeExercise": {
+    "title": "Scan the helium variational energy",
+    "prompt": "Write Python to scan $Z^*$ from 0.5 to 3.0, find the minimum of $E(Z^*)=Z^{*2}-4Z^*+(5/8)Z^*$ Hartree, and print $Z^*$ and $E$ in Hartree and eV.",
+    "starter": "import numpy as np\nz = np.linspace(0.5, 3.0, 25001)\n# compute E(z), locate minimum, print results\n",
+    "expected": "Z* approximately 1.6875, E approximately -2.8477 Hartree, approximately -77.5 eV"
+   },
+   "sources": [
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    },
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    }
+   ]
+  },
+  {
+   "id": "wkb-approximation-tunneling-rates-alpha-decay-form",
+   "title": "WKB approximation, tunneling rates, alpha-decay form",
+   "entry": "When a potential varies slowly over one wavelength, a quantum particle behaves almost like a classical one, except where classically it cannot go at all. The WKB approximation captures both regimes: oscillating waves with slowly varying amplitude where motion is allowed, exponential decay where it is forbidden, and tunnelling through barriers. It explains alpha-decay lifetimes spanning many orders of magnitude from a single exponential formula.",
+   "study": [
+    {
+     "heading": "Slowly varying potentials and the WKB wavefunction",
+     "body": "Seek solutions of the one-dimensional Schrödinger equation as a phase factor with slowly varying amplitude and phase. To leading order the local momentum is the classical $p(x)=\\sqrt{2m(E-V(x))}$ in allowed regions, and the amplitude scales as $1/\\sqrt{p(x)}$, exactly as probability-current conservation requires: the particle spends more time where it moves slowly. In forbidden regions $p$ becomes imaginary and the solutions grow or decay exponentially with local decay constant $\\kappa(x)=\\sqrt{2m(V-E)}/\\hbar$. The approximation is good when the de Broglie wavelength changes little over one wavelength, equivalently when $|d\\lambda/dx|\\ll1$. It fails at classical turning points, where $p\\to0$ and the amplitude diverges; there the exact solution is an Airy function, and matching through it produces the connection formulas with their characteristic phase shifts of $\\pi/4$.",
+     "equations": [
+      "\\psi(x)\\approx\\frac{C}{\\sqrt{p(x)}}\\exp\\left(\\pm\\frac{i}{\\hbar}\\int^x p(x')\\,dx'\\right)",
+      "\\left|\\frac{d\\lambda}{dx}\\right|\\ll1,\\qquad \\lambda=\\frac{h}{p(x)}"
+     ]
+    },
+    {
+     "heading": "Quantisation and tunnelling",
+     "body": "Matching WKB waves at two turning points of a bound well gives a quantisation condition: the classical action integral over one period equals $(n+\\tfrac12)h$, the half arising from the two $\\pi/4$ connection phases. For a harmonic oscillator this reproduces the exact spectrum, a fortunate special case. For a barrier between two allowed regions, the decaying solution under the barrier suppresses transmission by the Gamow factor, the exponential of minus twice the integral of $\\kappa$ across the forbidden region. Because the exponent is typically large, transmission is exquisitely sensitive to barrier height, width and particle mass: a factor of two in width can change rates by many orders of magnitude. Prefactors matter for precision but rarely for the order of magnitude, which the exponent controls.",
+     "equations": [
+      "\\int_{x_1}^{x_2}p(x)\\,dx=\\left(n+\\tfrac12\\right)\\pi\\hbar",
+      "T\\approx\\exp\\left(-2\\int_{x_1}^{x_2}\\kappa(x)\\,dx\\right),\\qquad \\kappa=\\frac{\\sqrt{2m(V-E)}}{\\hbar}"
+     ]
+    },
+    {
+     "heading": "Alpha decay and the Geiger-Nuttall law",
+     "body": "In alpha decay, an alpha particle is bound inside the nucleus by the strong force but faces a Coulomb barrier outside it. It assaults the barrier at a nuclear frequency and tunnels with WKB probability per assault. Evaluating the Coulomb-barrier integral gives an exponent proportional to $Z/\\sqrt{E_\\alpha}$, where $Z$ is the daughter charge and $E_\\alpha$ the decay energy. Hence the logarithm of the half-life is roughly linear in $Z/\\sqrt{E_\\alpha}$, the empirical Geiger-Nuttall law: modest changes in decay energy produce enormous changes in lifetime, from microseconds to billions of years. The same tunnelling physics governs scanning tunnelling microscopy, where current depends exponentially on tip-sample separation, field emission from metals, and fusion rates in stars, where thermal particles tunnel through Coulomb repulsion far below the classical barrier height.",
+     "equations": [
+      "\\log_{10} t_{1/2}\\approx a+b\\,\\frac{Z}{\\sqrt{E_\\alpha}}",
+      "\\Gamma\\approx f_{\\text{assault}}\\,e^{-2\\gamma},\\qquad \\gamma=\\int\\kappa\\,dx"
+     ]
+    },
+    {
+     "heading": "Corrections and limits",
+     "body": "WKB is the leading term of an expansion in $\\hbar$; higher terms involve derivatives of the potential and matter near turning points, for low quantum numbers, and when two turning points approach each other, as near a barrier top. There, uniform approximations based on parabolic-cylinder functions replace the simple exponential, and transmission passes smoothly through one half at the barrier energy rather than jumping. Resonant tunnelling, where a quasi-bound state inside a double barrier aligns with the incident energy, can give transmission near unity despite thick barriers, which the single-barrier formula misses entirely. In several dimensions, tunnelling paths must be found by minimising an action, and interference between paths can suppress or enhance rates. Despite these limits, WKB remains the fastest reliable estimator of tunnelling exponents in nuclear, atomic and condensed-matter physics.",
+     "equations": [
+      "T(E\\to V_{\\max})\\to \\tfrac12\\ \\text{(parabolic barrier, uniform approximation)}"
+     ]
+    }
+   ],
+   "regime": "Valid when the potential varies slowly over a local wavelength and the action integral is large compared with $\\hbar$, away from turning points. It breaks down near barrier tops, for low-lying states in shallow wells, and with resonant structure; uniform approximations or exact numerical solutions are then required, though the tunnelling exponent often remains a good guide.",
+   "workedExample": {
+    "prompt": "An electron tunnels through a rectangular barrier of height above its energy $1.0\\ \\mathrm{eV}$ and width $0.50\\ \\mathrm{nm}$. Estimate the transmission using $\\kappa=\\sqrt{2m_e(1.0\\ \\mathrm{eV})}/\\hbar=5.1\\times10^9\\ \\mathrm{m^{-1}}$.",
+    "solution": "$\\gamma=\\kappa L=(5.1\\times10^9\\ \\mathrm{m^{-1}})(0.50\\times10^{-9}\\ \\mathrm{m})=2.6$. Then $T\\approx e^{-2\\gamma}=e^{-5.1}\\approx6.0\\times10^{-3}$. Doubling the width would square this to about $3.6\\times10^{-5}$.",
+    "answer": "$T\\approx6\\times10^{-3}$, falling exponentially with width."
+   },
+   "commonErrors": [
+    "Applying WKB at a turning point, where the amplitude diverges and connection formulas are needed.",
+    "Forgetting the factor of two in the tunnelling exponent, $T\\approx e^{-2\\gamma}$, not $e^{-\\gamma}$.",
+    "Expecting alpha-decay lifetimes to depend mildly on energy, when the exponent makes them vary by orders of magnitude."
+   ],
+   "cards": [
+    {
+     "q": "WKB validity condition?",
+     "a": "Potential varies slowly over a wavelength: $|d\\lambda/dx|\\ll1$, with large action compared with $\\hbar$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why does amplitude scale as $1/\\sqrt{p}$?",
+     "a": "Probability-current conservation: slower motion means higher probability density.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "WKB quantisation condition?",
+     "a": "$\\int p\\,dx=(n+\\tfrac12)\\pi\\hbar$ between turning points; the half comes from connection phases.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Tunnelling transmission estimate?",
+     "a": "$T\\approx\\exp(-2\\int\\kappa\\,dx)$ with $\\kappa=\\sqrt{2m(V-E)}/\\hbar$ under the barrier.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Geiger-Nuttall law content?",
+     "a": "$\\log t_{1/2}$ roughly linear in $Z/\\sqrt{E_\\alpha}$ for alpha decay.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "What happens at a turning point?",
+     "a": "WKB diverges; Airy-function matching gives connection formulas with $\\pi/4$ phase shifts.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why is STM current so distance-sensitive?",
+     "a": "Tunnelling exponent is proportional to tip-sample separation, so current varies exponentially.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "When does single-barrier WKB fail qualitatively?",
+     "a": "Resonant tunnelling through a quasi-bound state can give transmission near one.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The WKB amplitude in an allowed region scales as:",
+     "options": [
+      "$p(x)^{+1/2}$ with local momentum $p$",
+      "$p(x)^{-1}$ with local momentum $p$",
+      "$p(x)^{-1/2}$ with local momentum $p$",
+      "$p(x)^{+1}$ with local momentum $p$"
+     ],
+     "answerIndex": 2,
+     "explanation": "Current conservation gives amplitude proportional to $1/\\sqrt{p}$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Doubling a rectangular barrier width (same height) roughly:",
+     "options": [
+      "Doubles the transmission probability",
+      "Halves the transmission probability",
+      "Squares the transmission probability",
+      "Leaves transmission unchanged"
+     ],
+     "answerIndex": 2,
+     "explanation": "The exponent doubles, so $T$ is squared.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "With $\\gamma=3.0$, $T\\approx e^{-2\\gamma}$ is about:",
+     "options": [
+      "$5.0\\times10^{-2}$, dimensionless",
+      "$2.5\\times10^{-1}$, dimensionless",
+      "$1.2\\times10^{-1}$, dimensionless",
+      "$2.5\\times10^{-3}$, dimensionless"
+     ],
+     "answerIndex": 3,
+     "explanation": "$e^{-6}\\approx0.0025$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Alpha-decay half-lives vary enormously mainly because:",
+     "options": [
+      "The tunnelling exponent depends strongly on energy",
+      "Alpha particles have variable charge states under these conditions",
+      "The assault frequency varies by many orders",
+      "The nuclear radius changes between isotopes"
+     ],
+     "answerIndex": 0,
+     "explanation": "The Gamow exponent $\\propto Z/\\sqrt{E_\\alpha}$ controls the rate.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "WKB quantisation for a harmonic oscillator gives:",
+     "options": [
+      "Energies too high by $\\hbar\\omega/2$ each for the system described",
+      "The exact spectrum including zero-point energy",
+      "Only even quantum numbers correctly",
+      "Energies too low by $\\hbar\\omega/2$ each"
+     ],
+     "answerIndex": 1,
+     "explanation": "The $(n+1/2)$ condition is exact for the oscillator.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Near a parabolic barrier top, transmission tends to:",
+     "options": [
+      "One exactly at barrier energy in this approximation",
+      "Zero at the barrier energy",
+      "An exponentially small value",
+      "One half at the barrier energy"
+     ],
+     "answerIndex": 3,
+     "explanation": "Uniform approximation smooths the classical step to $T=1/2$ at the top.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Coulomb-barrier exponent",
+     "prompt": "Numerically integrate $\\kappa(x)$ for an alpha particle ($Z=82$ daughter, $E=5$ MeV, nuclear radius $9$ fm) through the Coulomb barrier and estimate the Gamow factor.",
+     "solution": "Outer turning point $b=2Ze^2/(4\\pi\\varepsilon_0E)\\approx47$ fm; integral gives $\\gamma$ of order $30$, so $T\\sim e^{-60}$, explaining long lifetimes despite fast assault frequency.",
+     "rubric": "Turning points found, integral computed in SI or atomic units consistently, exponent interpreted.",
+     "code": "import mpmath as mp\n# units: MeV, fm; e^2/(4 pi eps0)=1.44 MeV fm, hbar c=197.3 MeV fm, m_alpha c^2=3727 MeV\nZ,E,R=82,5.0,9.0\nb=2*Z*1.44/E\nf=lambda x: mp.sqrt(2*3727*(2*Z*1.44/x-E))/197.3\ngamma=mp.quad(f,[R,b])\nprint('b/fm',b,'gamma',gamma,'log10 T',-2*gamma/mp.log(10))",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Rectangular barrier sensitivity",
+     "prompt": "An electron barrier has $\\kappa=5.1\\times10^9\\ \\mathrm{m^{-1}}$. How much extra width reduces $T$ by a factor of $10$?",
+     "solution": "$e^{-2\\kappa\\Delta L}=0.1$ gives $\\Delta L=\\ln10/(2\\kappa)=2.3\\times10^{-10}\\ \\mathrm{m}=0.23\\ \\mathrm{nm}$.",
+     "rubric": "Logarithm handled correctly; result in metres or nanometres.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Connection phase origin",
+     "prompt": "Explain qualitatively why each smooth turning point contributes a $\\pi/4$ phase and hence the $1/2$ in WKB quantisation.",
+     "solution": "Airy-function asymptotics on the allowed side are cosine-like with a $\\pi/4$ shift relative to the naive phase integral; two turning points give total shift $\\pi/2$, i.e. half a quantum.",
+     "rubric": "Airy matching invoked; total phase accounted for.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Barrier and decaying wavefunction",
+    "description": "Potential barrier with oscillatory wavefunction outside and exponential decay under the barrier",
+    "spec": "x: position; y: V(x) and |psi|^2 schematic; rectangular barrier, T approx exp(-2 kappa L)"
+   },
+   "codeExercise": {
+    "title": "Integrate a tunnelling exponent",
+    "prompt": "Write Python to compute $\\gamma=\\int\\kappa\\,dx$ for an electron facing a triangular barrier $V-E=(1.0\\ \\mathrm{eV})(1-x/L)$, $L=1.0\\ \\mathrm{nm}$, and print $T\\approx e^{-2\\gamma}$.",
+    "starter": "import numpy as np\n# define kappa(x) in SI, integrate numerically\n",
+    "expected": "gamma approximately 3.4, T approximately 1.1e-3 (order of magnitude; check by analytic integral (2/3) kappa0 L)"
+   },
+   "sources": [
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    },
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    }
+   ]
+  },
+  {
+   "id": "time-dependent-perturbation-theory-fermi-s-golden-rule-selection",
+   "title": "Time-dependent perturbation theory, Fermi's golden rule, selection rules",
+   "entry": "A constant perturbation shifts levels; a time-dependent one moves population between them. This unit derives transition probabilities from the interaction picture, shows how a near-resonant drive produces oscillations while a weak drive into a continuum produces a steady rate, and connects that rate to Fermi's golden rule. Selection rules then explain which transitions light can actually cause in atoms. carefully.",
+   "study": [
+    {
+     "heading": "Interaction picture and first-order amplitudes",
+     "body": "Split the Hamiltonian into a solvable part and a time-dependent perturbation. In the interaction picture, states evolve only because of the perturbation, and expanding in its strength gives transition amplitudes as time integrals of matrix elements dressed by phase factors $e^{i\\omega_{fi}t}$, where $\\omega_{fi}$ is the Bohr frequency between final and initial states. For a perturbation switched on suddenly and held constant, the first-order probability to reach a discrete final state oscillates as $\\sin^2(\\Delta E\\,t/2\\hbar)$ divided by $(\\Delta E/2)^2$: appreciable transfer requires energy matching within about $\\hbar/t$, the energy-time uncertainty relation in action. Exactly on resonance the probability grows quadratically at short times, signalling that first-order theory must eventually give way to Rabi oscillations when the drive is strong or acts for long.",
+     "equations": [
+      "c_f^{(1)}(t)=\\frac{1}{i\\hbar}\\int_0^t \\langle f|H'(t')|i\\rangle e^{i\\omega_{fi}t'}dt'",
+      "P_{i\\to f}\\propto \\frac{\\sin^2(\\Delta E\\,t/2\\hbar)}{(\\Delta E/2)^2}"
+     ]
+    },
+    {
+     "heading": "From probabilities to rates: the golden rule",
+     "body": "If final states form a continuum, or a dense set broadened by their own decay, one sums the oscillating probability over final energies. The sharply peaked factor acts, at long times, like a delta function enforcing energy conservation, and total probability grows linearly with time. The constant of proportionality is Fermi's golden rule: rate equals $2\\pi/\\hbar$ times the squared matrix element times the density of final states at the conserved energy. Despite its name it is first-order perturbation theory, valid when the rate is small enough that the initial state is not appreciably depleted over the times considered, yet long enough for the delta-function limit to form. It underlies radioactive decay, scattering cross sections, optical absorption and emission, and transport scattering rates, with the density of states supplying the crucial phase-space factor.",
+     "equations": [
+      "\\Gamma_{i\\to f}=\\frac{2\\pi}{\\hbar}\\,|\\langle f|H'|i\\rangle|^2\\,\\rho(E_f)\\Big|_{E_f=E_i}"
+     ]
+    },
+    {
+     "heading": "Harmonic perturbations, absorption and emission",
+     "body": "A monochromatic drive, such as an electromagnetic wave, contains terms oscillating at $\\pm\\omega$. One term is resonant for absorption, raising the system by $\\hbar\\omega$; the other for stimulated emission, lowering it by $\\hbar\\omega$. Off-resonant terms average away over many cycles in the rotating-wave approximation, valid when the coupling is weak compared with $\\hbar\\omega$. Spontaneous emission is not in this classical-drive picture: it requires quantising the electromagnetic field, after which the golden rule with photon density of states gives the Einstein $A$ coefficient, scaling as $\\omega^3$ times the squared dipole matrix element. That cubic frequency dependence is why optical transitions are fast and radio-frequency magnetic transitions are slow, and why metastable states with forbidden dipole decay can live for seconds or longer.",
+     "equations": [
+      "H'(t)=F e^{-i\\omega t}+F^\\dagger e^{i\\omega t},\\qquad E_f=E_i\\pm\\hbar\\omega",
+      "A\\propto \\omega^3\\,|\\langle f|e\\mathbf{r}|i\\rangle|^2"
+     ]
+    },
+    {
+     "heading": "Selection rules",
+     "body": "Matrix elements vanish unless symmetries allow them. For electric-dipole transitions, the operator $e\\mathbf{r}$ is odd under parity and carries one unit of angular momentum, so parity must change, $\\Delta l=\\pm1$ for a single electron, and $\\Delta m=0,\\pm1$ depending on polarisation, while spin is unchanged in the non-relativistic dipole approximation. Transitions violating these rules proceed only through weaker magnetic-dipole or electric-quadrupole channels, or through mixing with other configurations, hence their long lifetimes. Selection rules are therefore not bookkeeping: they determine spectra, laser gain media, clock transitions and forbidden lines in astrophysics. When a rule appears violated, the explanation is usually that the states are not pure, or that a different multipole or interaction is at work, not that quantum mechanics has failed.",
+     "equations": [
+      "\\text{E1: parity changes},\\quad \\Delta l=\\pm1,\\quad \\Delta m=0,\\pm1,\\quad \\Delta S=0"
+     ]
+    }
+   ],
+   "regime": "First-order time-dependent perturbation theory requires transition probabilities small over the interval considered, or a continuum justifying a constant rate with slow depletion. It breaks down for strong resonant drives, where Rabi oscillation and saturation occur, and at very short times before the energy-conserving delta function forms.",
+   "workedExample": {
+    "prompt": "A perturbation couples an initial state to a continuum with matrix element magnitude $0.010\\ \\mathrm{eV}$ and density of final states $10\\ \\mathrm{eV^{-1}}$ at the conserved energy. Estimate the golden-rule rate using $\\hbar=6.58\\times10^{-16}\\ \\mathrm{eV\\,s}$.",
+    "solution": "$\\Gamma=(2\\pi/\\hbar)|M|^2\\rho=(2\\pi/6.58\\times10^{-16}\\ \\mathrm{eV\\,s})(1.0\\times10^{-4}\\ \\mathrm{eV^2})(10\\ \\mathrm{eV^{-1}})\\approx9.5\\times10^{12}\\ \\mathrm{s^{-1}}$, a lifetime near $0.11\\ \\mathrm{ps}$.",
+    "answer": "$\\Gamma\\approx9.5\\times10^{12}\\ \\mathrm{s^{-1}}$."
+   },
+   "commonErrors": [
+    "Applying the golden rule to a single discrete final state, where probability oscillates instead of growing linearly.",
+    "Forgetting the density of final states, or evaluating it away from the conserved energy.",
+    "Calling a transition absolutely forbidden when only the electric-dipole channel is forbidden."
+   ],
+   "cards": [
+    {
+     "q": "First-order amplitude structure?",
+     "a": "Time integral of the interaction-picture matrix element with phase $e^{i\\omega_{fi}t}$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Fermi's golden rule formula?",
+     "a": "$\\Gamma=(2\\pi/\\hbar)|\\langle f|H'|i\\rangle|^2\\rho(E_f)$ at energy conservation.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why does probability grow linearly in time for a continuum?",
+     "a": "Summing the peaked $\\sin^2$ factor over final energies gives a delta function and a factor of $t$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Absorption resonance condition?",
+     "a": "$E_f=E_i+\\hbar\\omega$ for the resonant term of a harmonic drive.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Rotating-wave approximation means what?",
+     "a": "Dropping rapidly oscillating off-resonant terms when coupling is weak compared with $\\hbar\\omega$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Electric-dipole selection rules?",
+     "a": "Parity changes, $\\Delta l=\\pm1$, $\\Delta m=0,\\pm1$, spin unchanged (non-relativistic).",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why does spontaneous emission need field quantisation?",
+     "a": "A classical drive has no vacuum fluctuations to stimulate emission into empty modes.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Einstein $A$ scaling with frequency?",
+     "a": "$A\\propto\\omega^3|\\text{dipole matrix element}|^2$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Fermi's golden rule rate is proportional to:",
+     "options": [
+      "Squared matrix element divided by density of states as formulated here",
+      "Squared matrix element times final density of states",
+      "Density of states alone, independent of coupling",
+      "Matrix element times final density of states"
+     ],
+     "answerIndex": 1,
+     "explanation": "Rate $=(2\\pi/\\hbar)|M|^2\\rho(E_f)$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "For a discrete final state far off resonance, first-order probability:",
+     "options": [
+      "Oscillates and remains small in magnitude",
+      "Is exactly zero at all later times",
+      "Grows linearly without any upper bound",
+      "Grows quadratically without any upper bound"
+     ],
+     "answerIndex": 0,
+     "explanation": "The $\\sin^2(\\Delta E t/2\\hbar)$ factor oscillates.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Electric-dipole transitions require parity to:",
+     "options": [
+      "Stay the same in both states",
+      "Be undefined for both states",
+      "Change between initial and final states",
+      "Change only for $\\Delta m=0$ cases within this model"
+     ],
+     "answerIndex": 2,
+     "explanation": "The dipole operator is odd under parity.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Doubling the matrix element (same density of states) multiplies the rate by:",
+     "options": [
+      "$1$, since rate is coupling independent",
+      "$8$, since rate depends on $|M|^3$",
+      "$2$, since rate depends on $|M|$",
+      "$4$, since rate depends on $|M|^2$"
+     ],
+     "answerIndex": 3,
+     "explanation": "Golden rule is quadratic in the coupling.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Strong resonant driving of a two-level system produces:",
+     "options": [
+      "No transitions by selection rules",
+      "Rabi oscillations between the two levels",
+      "Immediate ionisation in all cases",
+      "A constant golden-rule rate forever in the stated regime"
+     ],
+     "answerIndex": 1,
+     "explanation": "First-order theory fails; population oscillates coherently.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Spontaneous emission rate scales with frequency as:",
+     "options": [
+      "$\\omega^3$ for electric-dipole decay",
+      "$\\omega^2$ for electric-dipole decay",
+      "$\\omega^5$ for electric-dipole decay",
+      "$\\omega^1$ for electric-dipole decay"
+     ],
+     "answerIndex": 0,
+     "explanation": "Photon density of states and coupling give $\\omega^3$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Resonant short-time growth",
+     "prompt": "Show that on exact resonance the first-order probability grows as $|M|^2t^2/\\hbar^2$ and estimate when perturbation theory fails.",
+     "solution": "On resonance the integral gives $c_f=-iMt/\\hbar$, so $P=|M|^2t^2/\\hbar^2$; failure when $P\\sim1$, i.e. $t\\sim\\hbar/|M|$, the Rabi timescale.",
+     "rubric": "Short-time law and breakdown time both given.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Forbidden line lifetime",
+     "prompt": "Explain why a transition with $\\Delta l=0$ and no parity change can still occur, and why it is usually slow.",
+     "solution": "Electric-dipole matrix element vanishes, but magnetic-dipole/electric-quadrupole channels or state mixing allow it with much smaller matrix elements, hence small golden-rule rate.",
+     "rubric": "Alternative channels named; rate argument via matrix element size.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Delta-function limit",
+     "prompt": "Show qualitatively how $\\sin^2(\\Delta E t/2\\hbar)/(\\Delta E/2)^2$ summed over a continuum yields a rate linear in $t$.",
+     "solution": "Peak height grows as $t^2$, width shrinks as $\\hbar/t$; area grows as $t$, and the normalised limit is proportional to $t\\,\\delta(\\Delta E)$.",
+     "rubric": "Height, width and area scalings all identified.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Transition probability versus detuning",
+    "description": "First-order probability as a function of energy mismatch at fixed time, sharpening with time",
+    "spec": "x: Delta E * t / hbar; y: P normalised; curve sin^2(x/2)/(x/2)^2"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    },
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    }
+   ]
+  },
+  {
+   "id": "scattering-theory-partial-waves-born-approximation-resonances",
+   "title": "Scattering theory: partial waves, Born approximation, resonances",
+   "entry": "Scattering experiments fire particles at a target and count how many emerge in each direction. Quantum theory predicts that angular pattern from a scattering amplitude, whose squared magnitude is the differential cross section. This unit develops the two main calculational tools, partial waves for spherically symmetric potentials and the Born approximation for weak ones, and shows how resonances and the optical theorem tie the pattern together.",
+   "study": [
+    {
+     "heading": "Amplitude and cross section",
+     "body": "Far from a localised potential, the stationary wavefunction is an incident plane wave plus an outgoing spherical wave whose angular coefficient is the scattering amplitude $f(\\theta,\\phi)$. The probability current in the scattered wave, divided by the incident flux, gives the differential cross section $d\\sigma/d\\Omega=|f|^2$, an effective area per unit solid angle. Integrating over angles gives the total cross section. The amplitude is complex: its phase matters whenever two scattering paths interfere, as in identical-particle scattering or when a potential amplitude interferes with a known reference. Formally, $f$ is determined by the Lippmann-Schwinger integral equation, which expresses the full wavefunction as incident plus waves scattered from every point of the potential, using the outgoing Green's function. Approximations amount to solving that equation in controlled limits.",
+     "equations": [
+      "\\psi(\\mathbf{r})\\to e^{ikz}+f(\\theta,\\phi)\\frac{e^{ikr}}{r},\\qquad \\frac{d\\sigma}{d\\Omega}=|f(\\theta,\\phi)|^2"
+     ]
+    },
+    {
+     "heading": "Partial waves and phase shifts",
+     "body": "For a spherically symmetric potential, expand in angular momentum $l$. Outside the range of the potential each radial wave is a combination of incoming and outgoing spherical waves; elastic scattering can only change their relative phase, by $2\\delta_l$, where $\\delta_l$ is the phase shift. The amplitude is then a sum over $l$ of $(2l+1)e^{i\\delta_l}\\sin\\delta_l P_l(\\cos\\theta)/k$, and the total cross section sums $(2l+1)\\sin^2\\delta_l$ with prefactor $4\\pi/k^2$. Each partial wave contributes at most $4\\pi(2l+1)/k^2$, the unitarity limit, reached when $\\delta_l=\\pi/2$. At low energy only $s$-waves matter, because centrifugal barriers keep higher $l$ away from the potential; the $s$-wave phase shift defines the scattering length, which controls cold-atom collisions and neutron scattering. A phase shift passing rapidly through $\\pi/2$ signals a resonance. Phase shifts are measurable quantities.",
+     "equations": [
+      "f(\\theta)=\\frac1k\\sum_l (2l+1)e^{i\\delta_l}\\sin\\delta_l\\,P_l(\\cos\\theta)",
+      "\\sigma=\\frac{4\\pi}{k^2}\\sum_l(2l+1)\\sin^2\\delta_l"
+     ]
+    },
+    {
+     "heading": "Born approximation",
+     "body": "When the potential is weak, or the incident energy high, the wavefunction inside the scattering region is barely distorted from a plane wave. Replacing it by the incident wave in the integral equation gives the first Born approximation: the amplitude is essentially the Fourier transform of the potential at momentum transfer $\\mathbf{q}$, the difference between final and incident wavevectors. For a Yukawa potential this yields a Lorentzian-like angular dependence; for Coulomb scattering it reproduces the Rutherford formula, a famous accident in which the first Born result equals the exact cross section. Validity requires the scattered wave inside the potential to be small compared with the incident wave, a condition easier to satisfy at high energy and for weak, smooth potentials. The Born series systematically adds multiple-scattering corrections.",
+     "equations": [
+      "f^{(B)}(\\mathbf{q})=-\\frac{2m}{\\hbar^2 q}\\int_0^\\infty V(r)\\sin(qr)\\,r\\,dr\\quad\\text{(spherical }V)",
+      "\\hbar q=2\\hbar k\\sin(\\theta/2)"
+     ]
+    },
+    {
+     "heading": "Resonances and the optical theorem",
+     "body": "A quasi-bound state trapped behind a centrifugal or potential barrier appears in scattering as a resonance: the relevant phase shift rises rapidly by $\\pi$ through $\\pi/2$ at the resonance energy, and the cross section follows a Breit-Wigner form with width $\\Gamma$ inversely related to the state's lifetime. Measuring peak position and width therefore measures a state that cannot be prepared directly. Probability conservation imposes the optical theorem: the imaginary part of the forward amplitude equals $k\\sigma/4\\pi$, because the total flux removed from the beam by scattering in all directions must be accounted for by interference in the forward direction. It is a powerful consistency check on any approximate amplitude, and its generalisations underlie dispersion relations connecting real and imaginary parts of amplitudes across energies.",
+     "equations": [
+      "\\sigma(E)\\propto\\frac{(\\Gamma/2)^2}{(E-E_r)^2+(\\Gamma/2)^2},\\qquad \\mathrm{Im}\\,f(0)=\\frac{k\\sigma}{4\\pi}"
+     ]
+    }
+   ],
+   "regime": "Partial-wave analysis assumes elastic scattering from a spherically symmetric, finite-range potential; inelastic channels make phase shifts complex. The Born approximation requires weak potentials or high energies. Resonances need a Breit-Wigner (or coupled-channel) treatment when widths are large or channels overlap, and Coulomb potentials need special long-range handling.",
+   "workedExample": {
+    "prompt": "Pure $s$-wave scattering with $k=1.0\\times10^{10}\\ \\mathrm{m^{-1}}$ and phase shift $\\delta_0=\\pi/6$. Find the total cross section.",
+    "solution": "$\\sigma=(4\\pi/k^2)\\sin^2\\delta_0=(4\\pi/10^{20}\\ \\mathrm{m^{-2}})(1/4)=3.1\\times10^{-20}\\ \\mathrm{m^2}$. The unitarity maximum at $\\delta_0=\\pi/2$ would be four times larger, $1.3\\times10^{-19}\\ \\mathrm{m^2}$.",
+    "answer": "$\\sigma\\approx3.1\\times10^{-20}\\ \\mathrm{m^2}$ (isotropic)."
+   },
+   "commonErrors": [
+    "Confusing differential cross section $|f|^2$ with total cross section, or dropping the $4\\pi/k^2$ prefactor.",
+    "Using the Born approximation for strong low-energy potentials where the wavefunction is strongly distorted.",
+    "Treating a resonance width as an energy uncertainty of measurement rather than inverse lifetime."
+   ],
+   "cards": [
+    {
+     "q": "Differential cross section in terms of amplitude?",
+     "a": "$d\\sigma/d\\Omega=|f(\\theta,\\phi)|^2$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "What is a phase shift $\\delta_l$?",
+     "a": "Half the phase change imposed by elastic scattering on the $l$-th partial wave relative to free motion.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Total cross section from phase shifts?",
+     "a": "$\\sigma=(4\\pi/k^2)\\sum_l(2l+1)\\sin^2\\delta_l$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Unitarity limit for one partial wave?",
+     "a": "$\\sigma_l^{\\max}=4\\pi(2l+1)/k^2$, reached at $\\delta_l=\\pi/2$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Born approximation idea?",
+     "a": "Replace the wavefunction in the scattering integral by the incident plane wave; amplitude is a Fourier transform of $V$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Momentum transfer magnitude?",
+     "a": "$\\hbar q=2\\hbar k\\sin(\\theta/2)$ for elastic scattering.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Breit-Wigner width meaning?",
+     "a": "$\\Gamma$ is related to resonance lifetime by $\\tau\\sim\\hbar/\\Gamma$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Optical theorem statement?",
+     "a": "$\\mathrm{Im}\\,f(0)=k\\sigma/4\\pi$: forward interference accounts for total scattered flux.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The differential cross section equals:",
+     "options": [
+      "$\\mathrm{Re}\\,f(\\theta,\\phi)$ per solid angle",
+      "$|f(\\theta,\\phi)|$, area per solid angle",
+      "$k|f(\\theta,\\phi)|^2$ per solid angle",
+      "$|f(\\theta,\\phi)|^2$, area per solid angle"
+     ],
+     "answerIndex": 3,
+     "explanation": "Scattered current over incident flux gives $|f|^2$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "At very low energy, scattering is dominated by:",
+     "options": [
+      "High $l$ waves from centrifugal effects under these conditions",
+      "$s$-waves, giving near-isotropic scattering",
+      "All $l$ equally, by completeness",
+      "Only $p$-waves by parity conservation"
+     ],
+     "answerIndex": 1,
+     "explanation": "Centrifugal barriers suppress $l\\ge1$ at low $k$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Pure $s$-wave with $\\delta_0=\\pi/2$ gives total cross section:",
+     "options": [
+      "$\\pi/k^2$, a quarter of maximum",
+      "$2\\pi/k^2$, half the maximum value",
+      "$4\\pi/k^2$, the unitarity maximum",
+      "$8\\pi/k^2$, above the unitarity limit"
+     ],
+     "answerIndex": 2,
+     "explanation": "$\\sin^2(\\pi/2)=1$ in $\\sigma=(4\\pi/k^2)\\sin^2\\delta_0$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "The Born approximation is best when:",
+     "options": [
+      "Scattering is purely resonant in character",
+      "The target is a hard sphere of large radius for the system described",
+      "Potential is weak or incident energy is high",
+      "Potential is strong and energy is very low"
+     ],
+     "answerIndex": 2,
+     "explanation": "The incident wave must be little distorted inside the potential.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "A resonance is signalled in partial waves by:",
+     "options": [
+      "$\\delta_l$ staying exactly at zero",
+      "All phase shifts becoming equal",
+      "$\\delta_l$ decreasing slowly to $-\\pi$ in this approximation",
+      "$\\delta_l$ rising rapidly through $\\pi/2$"
+     ],
+     "answerIndex": 3,
+     "explanation": "Rapid $\\pi$ rise through $\\pi/2$ gives a Breit-Wigner peak.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "The optical theorem relates total cross section to:",
+     "options": [
+      "Imaginary part of the forward amplitude",
+      "Born amplitude at ninety degrees",
+      "Real part of the backward amplitude",
+      "Phase shift of the highest partial wave"
+     ],
+     "answerIndex": 0,
+     "explanation": "$\\mathrm{Im}\\,f(0)=k\\sigma/4\\pi$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Phase-shift cross section",
+     "prompt": "Plot $\\sigma_l$ versus $\\delta_l$ for $l=0,1,2$ at fixed $k$ and verify the unitarity maxima.",
+     "solution": "Curves are $(4\\pi/k^2)(2l+1)\\sin^2\\delta_l$, maxima in ratio $1:3:5$ at $\\delta_l=\\pi/2$.",
+     "rubric": "Maxima and periodicity correct; units of area.",
+     "code": "import numpy as np\nd=np.linspace(0,np.pi,9)\nfor l in range(3):\n    print(l, np.round((2*l+1)*np.sin(d)**2,3))  # in units of 4 pi/k^2",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Born amplitude for Yukawa potential",
+     "prompt": "State the Born amplitude for $V(r)=V_0 e^{-\\mu r}/r$ up to constants and describe its angular dependence.",
+     "solution": "Fourier transform gives $f\\propto 1/(q^2+\\mu^2)$ with $q=2k\\sin(\\theta/2)$: forward-peaked, width set by range $1/\\mu$ and by $k$.",
+     "rubric": "Lorentzian in $q$; forward peaking explained.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Scattering length",
+     "prompt": "Define the $s$-wave scattering length $a$ from low-energy phase shift and give the zero-energy cross section.",
+     "solution": "$k\\cot\\delta_0\\to-1/a$ as $k\\to0$; $\\sigma\\to4\\pi a^2$. Sign of $a$ indicates bound versus virtual state tendency.",
+     "rubric": "Definition and $4\\pi a^2$ limit stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Resonance cross section",
+    "description": "Breit-Wigner peak in total cross section versus energy",
+    "spec": "x: (E-Er)/(Gamma/2); y: sigma/sigma_max = 1/(x^2+1)"
+   },
+   "codeExercise": {
+    "title": "Sum partial waves",
+    "prompt": "Write Python to compute $\\sigma=(4\\pi/k^2)\\sum_l(2l+1)\\sin^2\\delta_l$ for $k=1.0\\times10^{10}\\ \\mathrm{m^{-1}}$ and phase shifts $[0.5,0.2,0.05]$ rad, printing $\\sigma$ in $\\mathrm{m^2}$.",
+    "starter": "import numpy as np\nk=1.0e10\ndeltas=np.array([0.5,0.2,0.05])\n# sum partial waves\n",
+    "expected": "sigma approximately 4.5e-20 m^2"
+   },
+   "sources": [
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    },
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    }
+   ]
+  },
+  {
+   "id": "entanglement-epr-bell-inequalities-nonlocality-tests",
+   "title": "Entanglement, EPR, Bell inequalities, nonlocality tests",
+   "entry": "Two particles prepared together can share a quantum state that neither possesses individually. Measuring one instantly constrains predictions for the other, however far apart they are. Einstein, Podolsky and Rosen argued this showed quantum mechanics incomplete; Bell showed the question could be settled experimentally. This unit derives the relevant inequalities, states what their violation does and does not imply, and explains why no usable signal travels faster than light.",
+   "study": [
+    {
+     "heading": "Entangled states and correlations",
+     "body": "The singlet state of two spin-half particles is a superposition of opposite spins along any axis: rotationally invariant, with total spin zero. Neither particle has a definite spin component before measurement, yet outcomes along the same axis are always opposite, and along axes at relative angle $\\theta$ the correlation of outcomes (each $\\pm1$) is $-\\cos\\theta$. This is stronger than any classical shared randomness can reproduce once several axis choices are compared, which is the content of Bell's theorem. Entanglement is not mere correlation: a classical mixture of definite opposite spins also anticorrelates along one axis, but it is a separable state, writable as a mixture of product states, and it fails to match the singlet correlations at all angles simultaneously. Quantitatively, entanglement of a pure bipartite state is measured by the entropy of either reduced density matrix.",
+     "equations": [
+      "|\\psi^-\\rangle=\\frac{|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle}{\\sqrt2},\\qquad E(\\mathbf{a},\\mathbf{b})=-\\mathbf{a}\\cdot\\mathbf{b}"
+     ]
+    },
+    {
+     "heading": "EPR argument and local hidden variables",
+     "body": "EPR reasoned that if measuring particle one lets one predict particle two's spin with certainty, without disturbing it, then that spin must be an element of reality carried by particle two. Repeating for different axes, each particle would need predetermined answers for every possible measurement: hidden variables. Bell formalised the assumptions: outcomes determined (or probabilistically governed) by variables $\\lambda$ shared from the source, with each side's outcome depending only on its local setting and $\\lambda$, and settings chosen independently of $\\lambda$. From these locality and realism assumptions alone, without any quantum mechanics, he derived bounds on correlations. The derivation is elementary algebra plus averaging over $\\lambda$, which is what makes the conclusion so forceful: any theory of that local-realist form, however ingenious, obeys the bound.",
+     "equations": [
+      "E(\\mathbf{a},\\mathbf{b})=\\int d\\lambda\\,\\rho(\\lambda)\\,A(\\mathbf{a},\\lambda)B(\\mathbf{b},\\lambda),\\quad A,B=\\pm1"
+     ]
+    },
+    {
+     "heading": "CHSH inequality and quantum violation",
+     "body": "The experimentally convenient form is the CHSH inequality: for two settings on each side, a particular combination $S$ of four correlations satisfies $|S|\\le2$ in any local hidden-variable theory. Quantum mechanics, with singlet correlations $-\\mathbf{a}\\cdot\\mathbf{b}$ and settings at $45^\\circ$ increments, reaches $|S|=2\\sqrt2$, the Tsirelson bound, which quantum theory itself cannot exceed. Experiments with photons, atoms and solid-state qubits, progressively closing detection and locality loopholes, find violations consistent with quantum predictions and inconsistent with local realism. A violation therefore rules out the conjunction of assumptions, not each separately: one may keep realism by abandoning locality, as in Bohmian mechanics, or keep a form of locality by abandoning predetermined outcomes, as in orthodox quantum mechanics. What is excluded is the comfortable classical picture of locally carried instructions.",
+     "equations": [
+      "S=E(a,b)-E(a,b')+E(a',b)+E(a',b'),\\qquad |S|\\le2\\ \\text{(local realism)},\\quad |S|_{\\mathrm{QM}}\\le2\\sqrt2"
+     ]
+    },
+    {
+     "heading": "No signalling and what entanglement is for",
+     "body": "Despite the correlations, entanglement cannot send messages faster than light. The statistics of measurements on one side alone, described by its reduced density matrix, are completely independent of what is measured, or whether anything is measured, on the other side. Only when results are later compared through ordinary communication does the correlation appear. This no-signalling property is what makes entanglement compatible with relativity at the operational level, whatever one's interpretation. Far from being only a philosophical puzzle, entanglement is now a resource: it powers quantum key distribution with security certified by Bell violation, teleportation of unknown states using shared entanglement plus classical communication, superdense coding, and the speedups of quantum computation. Decoherence, treated later in this section, is the practical enemy that destroys entanglement by leaking phase information to the environment.",
+     "equations": [
+      "\\rho_A=\\mathrm{Tr}_B\\,|\\psi^-\\rangle\\langle\\psi^-|=\\tfrac12 I,\\quad\\text{independent of distant setting}"
+     ]
+    }
+   ],
+   "regime": "Bell inequalities assume local causality, measurement independence and definite single outcomes; violation excludes theories satisfying all three together. The analysis applies to spacelike-separated measurements with settings chosen independently of the source. It does not by itself select an interpretation of quantum mechanics, nor permit superluminal signalling.",
+   "workedExample": {
+    "prompt": "For a singlet, compute the correlation $E(\\mathbf{a},\\mathbf{b})$ when the axes are $45^\\circ$ apart, and state the CHSH value for optimal settings.",
+    "solution": "$E=-\\cos45^\\circ=-0.707$. With the standard four settings at $45^\\circ$ increments the CHSH combination reaches $|S|=2\\sqrt2\\approx2.83$, exceeding the local-realist bound $2$.",
+    "answer": "$E=-0.707$; $|S|=2.83>2$, violating local realism."
+   },
+   "commonErrors": [
+    "Claiming Bell violation allows faster-than-light messaging; marginal statistics never depend on distant settings.",
+    "Treating a classical mixture of opposite spins as entangled; it is separable and obeys Bell bounds.",
+    "Saying violation disproves realism alone or locality alone, rather than their conjunction with measurement independence."
+   ],
+   "cards": [
+    {
+     "q": "Singlet state form?",
+     "a": "$(|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle)/\\sqrt2$, total spin zero, rotationally invariant.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Singlet correlation function?",
+     "a": "$E(\\mathbf{a},\\mathbf{b})=-\\mathbf{a}\\cdot\\mathbf{b}=-\\cos\\theta$.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "EPR inference in one line?",
+     "a": "Certain prediction without disturbance was taken to imply a pre-existing element of reality.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "CHSH bound for local realism?",
+     "a": "$|S|\\le2$ for the four-correlation combination.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Quantum maximum (Tsirelson bound)?",
+     "a": "$|S|\\le2\\sqrt2\\approx2.83$, achieved by singlet with $45^\\circ$ settings.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Why no faster-than-light signalling?",
+     "a": "Each side's reduced density matrix, hence its local statistics, is independent of distant settings.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Separable versus entangled?",
+     "a": "Separable states are mixtures of product states; entangled states cannot be written that way.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Two loopholes in Bell tests?",
+     "a": "Detection loophole (unfair sampling) and locality loophole (settings not spacelike separated in time).",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The singlet correlation at relative angle $\\theta$ is:",
+     "options": [
+      "$-\\cos^2\\theta$ for outcomes $\\pm1$",
+      "$+\\cos\\theta$ for outcomes $\\pm1$",
+      "$-\\cos\\theta$ for outcomes $\\pm1$",
+      "$-(2\\theta/\\pi-1)$ for outcomes $\\pm1$"
+     ],
+     "answerIndex": 2,
+     "explanation": "Quantum prediction is $-\\mathbf{a}\\cdot\\mathbf{b}$; the linear form is a local-model example.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "CHSH local-realist bound and quantum maximum are:",
+     "options": [
+      "$1$ and $2$ respectively in value",
+      "$2$ and $4$ respectively in value",
+      "$2\\sqrt2$ and $2$ respectively",
+      "$2$ and $2\\sqrt2$ respectively"
+     ],
+     "answerIndex": 3,
+     "explanation": "Violation means $2<|S|\\le2\\sqrt2$ in quantum theory.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Bell violation rules out:",
+     "options": [
+      "Locality in every possible formulation",
+      "Local realism with measurement independence",
+      "Quantum mechanics as a predictive theory as formulated here",
+      "Realism in every possible formulation"
+     ],
+     "answerIndex": 1,
+     "explanation": "Only the conjunction of assumptions is excluded.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Measuring one singlet particle lets the distant observer:",
+     "options": [
+      "Predict correlations, but receive no signal",
+      "Clone the distant particle state exactly",
+      "Determine the distant setting from local data",
+      "Receive a chosen bit instantly at distance"
+     ],
+     "answerIndex": 0,
+     "explanation": "Local marginals are maximally mixed regardless of distant choices.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "A classical mixture of $|\\uparrow\\downarrow\\rangle$ and $|\\downarrow\\uparrow\\rangle$ is:",
+     "options": [
+      "Separable and obeys Bell inequalities",
+      "A pure state with total spin zero",
+      "Equivalent to the singlet in all tests",
+      "Entangled and violates Bell inequalities"
+     ],
+     "answerIndex": 0,
+     "explanation": "It lacks the coherent superposition of the singlet.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Entanglement of a pure bipartite state is quantified by:",
+     "options": [
+      "Sum of the two local spin values",
+      "Overlap with a product basis state within this model",
+      "Entropy of either reduced density matrix",
+      "Product of the two local energies"
+     ],
+     "answerIndex": 2,
+     "explanation": "Reduced-state entropy is zero iff the state is a product.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "CHSH bound",
+     "prompt": "Prove $|S|\\le2$ for deterministic local outcomes $A,A',B,B'=\\pm1$ at fixed $\\lambda$, then extend by averaging.",
+     "solution": "For fixed $\\lambda$, $S=A(B-B')+A'(B+B')$; one bracket vanishes and the other is $\\pm2$, so $|S|=2$; averaging over $\\lambda$ cannot exceed $2$.",
+     "rubric": "Algebra at fixed $\\lambda$ plus averaging step.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Optimal settings",
+     "prompt": "Verify $|S|=2\\sqrt2$ for singlet correlations with settings at angles $0^\\circ,90^\\circ$ on one side and $45^\\circ,-45^\\circ$ on the other, with signs chosen consistently.",
+     "solution": "Each correlation has magnitude $\\cos45^\\circ=\\sqrt2/2$ and signs align in $S$ to give $4(\\sqrt2/2)=2\\sqrt2$.",
+     "rubric": "Four correlations computed; sign convention stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "No signalling check",
+     "prompt": "Show the reduced density matrix of one singlet particle is $I/2$ and explain the consequence for local statistics.",
+     "solution": "Tracing out the partner kills off-diagonal terms, leaving $(|\\uparrow\\rangle\\langle\\uparrow|+|\\downarrow\\rangle\\langle\\downarrow|)/2$; all local outcome probabilities are $1/2$ regardless of distant measurement.",
+     "rubric": "Partial trace computed; operational conclusion drawn.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Singlet correlation versus angle",
+    "description": "Quantum correlation -cos(theta) compared with a local hidden-variable linear correlation",
+    "spec": "x: relative angle theta 0 to pi; y: E; curves -cos(theta) and -(1-2 theta/pi)"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "townsend",
+     "locator": "spin, entanglement and approximation chapters"
+    },
+    {
+     "id": "nielsen-chuang",
+     "locator": "ch. 1-4 and ch. 10"
+    },
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    }
+   ]
+  },
+  {
+   "id": "quantum-information-introduction-qubits-gates-error-correction-c",
+   "title": "Quantum information introduction: qubits, gates, error-correction concepts",
+   "entry": "A qubit is a two-level quantum system used as a unit of information. Superposition and entanglement let many qubits represent a state space growing exponentially with their number, and carefully chosen unitary gates can exploit interference to solve some problems faster than classical methods. This unit introduces the circuit model, canonical gates and algorithms at concept level, and the error-correction ideas that make fault-tolerant quantum computation possible in principle.",
+   "study": [
+    {
+     "heading": "Qubits, Bloch sphere and measurement",
+     "body": "A qubit state is a normalised superposition $\\alpha|0\\rangle+\\beta|1\\rangle$, represented geometrically as a point on the Bloch sphere, with global phase unobservable. Measurement in the computational basis returns $0$ or $1$ with probabilities $|\\alpha|^2$ and $|\\beta|^2$ and disturbs the state accordingly; measuring in another basis corresponds to rotating first. Two qubits live in a four-dimensional space, $n$ qubits in $2^n$ dimensions, and generic states are entangled, not describable qubit by qubit. The no-cloning theorem forbids copying an unknown state, a direct consequence of linearity, and underlies quantum cryptography. Mixed states, arising from entanglement with an environment or classical ignorance, are described by density matrices and lie inside the Bloch sphere; purity distinguishes them from pure states on its surface. Global phase itself has no observable consequence.",
+     "equations": [
+      "|\\psi\\rangle=\\alpha|0\\rangle+\\beta|1\\rangle,\\qquad |\\alpha|^2+|\\beta|^2=1",
+      "|\\psi\\rangle=\\cos\\tfrac{\\theta}{2}|0\\rangle+e^{i\\phi}\\sin\\tfrac{\\theta}{2}|1\\rangle"
+     ]
+    },
+    {
+     "heading": "Gates and circuits",
+     "body": "Closed-system evolution is unitary, so gates are unitary matrices. Single-qubit gates include Pauli $X,Y,Z$, the Hadamard gate creating superposition, and phase gates; the two-qubit controlled-NOT entangles. A theorem of the field states that arbitrary single-qubit gates plus any entangling two-qubit gate suffice for universal quantum computation, approximating any unitary to desired accuracy with efficient overhead. Circuits are read left to right, with measurement usually deferred to the end. Teleportation illustrates the resource accounting: a shared entangled pair plus two classical bits transfers an unknown qubit state, destroying the original, consistent with no-cloning. Superdense coding reverses the accounting, sending two classical bits with one transmitted qubit plus prior entanglement. Neither protocol signals faster than light, because the classical communication or transmitted qubit is essential.",
+     "equations": [
+      "H=\\frac{1}{\\sqrt2}\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix},\\qquad \\mathrm{CNOT}:|a,b\\rangle\\mapsto|a,a\\oplus b\\rangle"
+     ]
+    },
+    {
+     "heading": "Algorithms at concept level",
+     "body": "Quantum algorithms arrange interference so wrong answers cancel and right answers reinforce. Deutsch-Jozsa and Bernstein-Vazirani show clean separations for promise problems; Grover's search finds a marked item among $N$ with about $\\sqrt N$ oracle queries, provably optimal in that model; Shor's algorithm factors integers in polynomial time by reducing factoring to period finding, performed with the quantum Fourier transform and phase estimation. Phase estimation is itself a central subroutine, extracting eigenvalues of unitaries and underpinning quantum simulation of chemistry and materials, arguably the most natural application since nature is quantum mechanical. Speedups are problem-specific, not generic: unstructured search gains only quadratically, and many problems have no known quantum advantage. Input loading and output readout can also erase theoretical gains if not accounted for honestly.",
+     "equations": [
+      "\\text{Grover queries}\\sim\\frac{\\pi}{4}\\sqrt{N},\\qquad \\text{Shor: factoring in }\\mathrm{poly}(\\log N)\\text{ time}"
+     ]
+    },
+    {
+     "heading": "Quantum error correction concepts",
+     "body": "Qubits decohere and gates err, yet information can be protected by encoding one logical qubit into an entangled state of many physical qubits. The three-qubit bit-flip code corrects a single $X$ error by measuring syndrome parities without learning the encoded data; phase-flip and Shor's nine-qubit code extend this to arbitrary single-qubit errors, because any error expands in Pauli operators and syndrome measurement projects it onto a correctable case. Stabiliser codes generalise the construction, with surface codes a leading practical family. The threshold theorem states that if physical error rates lie below a constant threshold and errors are sufficiently local and weak, arbitrarily long computations are possible with overhead polynomial in problem size. Reaching that regime in hardware is an engineering challenge of scale, control and decoding, not a matter of principle.",
+     "equations": [
+      "|0_L\\rangle=|000\\rangle,\\quad |1_L\\rangle=|111\\rangle\\ \\text{(bit-flip code, corrects one }X)"
+     ]
+    }
+   ],
+   "regime": "The circuit model assumes well-isolated qubits, accurate unitary control and measurement, with errors local and below threshold for fault tolerance. It breaks down as a description when decoherence during gates is strong, leakage leaves the qubit subspace, or correlated errors violate threshold assumptions; hardware claims require device-level benchmarking, not circuit counting alone.",
+   "workedExample": {
+    "prompt": "Starting from $|00\\rangle$, apply Hadamard to the first qubit then CNOT with first as control. Give the final state and measurement probabilities.",
+    "solution": "After Hadamard: $(|0\\rangle+|1\\rangle)|0\\rangle/\\sqrt2$. CNOT flips the second qubit only in the $|1\\rangle$ branch, giving $(|00\\rangle+|11\\rangle)/\\sqrt2$, a Bell state. Computational-basis outcomes $00$ and $11$ each occur with probability $1/2$; $01$ and $10$ never occur.",
+    "answer": "$(|00\\rangle+|11\\rangle)/\\sqrt2$; $P(00)=P(11)=1/2$."
+   },
+   "commonErrors": [
+    "Assuming $n$ qubits can be read out to reveal $2^n$ classical numbers; measurement yields at most $n$ bits per shot.",
+    "Treating no-cloning as a technological limitation rather than a consequence of linearity.",
+    "Claiming quantum computers speed up all problems; advantages are specific and model-dependent."
+   ],
+   "cards": [
+    {
+     "q": "Qubit state and normalisation?",
+     "a": "$|\\psi\\rangle=\\alpha|0\\rangle+\\beta|1\\rangle$ with $|\\alpha|^2+|\\beta|^2=1$.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Hadamard action on $|0\\rangle$?",
+     "a": "$H|0\\rangle=(|0\\rangle+|1\\rangle)/\\sqrt2$.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "CNOT action?",
+     "a": "$|a,b\\rangle\\mapsto|a,a\\oplus b\\rangle$: flips target if control is $1$.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "No-cloning theorem content?",
+     "a": "No unitary copies an arbitrary unknown state; linearity forbids it.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Universal gate set example?",
+     "a": "Arbitrary single-qubit gates plus CNOT (any entangling two-qubit gate).",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Grover scaling?",
+     "a": "About $(\\pi/4)\\sqrt N$ oracle queries to find a marked item among $N$.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "How does the bit-flip code correct errors?",
+     "a": "Encode in $|000\\rangle,|111\\rangle$; measure parity syndromes to locate a single $X$ error without reading data.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Threshold theorem in one line?",
+     "a": "Below a constant physical error rate, fault-tolerant computation of arbitrary length is possible with polynomial overhead.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Applying $H$ then CNOT to $|00\\rangle$ produces:",
+     "options": [
+      "$(|00\\rangle+|10\\rangle)/\\sqrt2$ product",
+      "$(|01\\rangle+|10\\rangle)/\\sqrt2$ entangled",
+      "$(|00\\rangle+|11\\rangle)/\\sqrt2$ entangled",
+      "$(|00\\rangle-|11\\rangle)/\\sqrt2$ entangled"
+     ],
+     "answerIndex": 2,
+     "explanation": "Hadamard superposes the control; CNOT correlates the target.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Measurement of $\\alpha|0\\rangle+\\beta|1\\rangle$ in the computational basis gives $1$ with probability:",
+     "options": [
+      "$|\\beta|^2$, with state disturbed",
+      "$|\\alpha|^2$, with state disturbed",
+      "$|\\beta|$, with state unchanged",
+      "$1/2$ always, by superposition"
+     ],
+     "answerIndex": 0,
+     "explanation": "Born rule: probabilities are squared amplitudes.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "No-cloning follows from:",
+     "options": [
+      "Energy conservation in all gates",
+      "Linearity of quantum evolution",
+      "Finite speed of light in vacuum",
+      "Heisenberg uncertainty alone in form"
+     ],
+     "answerIndex": 1,
+     "explanation": "A copier for two non-orthogonal states contradicts linearity/unitarity.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Grover search among $N=10^6$ items needs about:",
+     "options": [
+      "$20$ oracle queries in total",
+      "$10^{12}$ oracle queries in total",
+      "$10^6$ oracle queries in total",
+      "$10^3$ oracle queries in total"
+     ],
+     "answerIndex": 3,
+     "explanation": "$\\sqrt{10^6}=10^3$, up to the $\\pi/4$ factor.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Syndrome measurement in error correction must:",
+     "options": [
+      "Measure the logical qubit value directly",
+      "Reveal the error without revealing encoded data",
+      "Collapse the code space to a product state",
+      "Use no ancilla qubits in any scheme"
+     ],
+     "answerIndex": 1,
+     "explanation": "Learning the data would destroy superposition; syndromes learn only error information.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Teleportation transfers an unknown state using:",
+     "options": [
+      "Cloning followed by classical transmission",
+      "Entanglement alone with no communication",
+      "Two classical bits with no entanglement",
+      "Shared entanglement plus two classical bits"
+     ],
+     "answerIndex": 3,
+     "explanation": "Both resources are necessary; original is destroyed.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Statevector circuit",
+     "prompt": "Simulate $H$ on qubit 0 then CNOT in Python with explicit $4\\times4$ matrices and print final amplitudes and probabilities.",
+     "solution": "Amplitudes $(1/\\sqrt2,0,0,1/\\sqrt2)$; probabilities $(0.5,0,0,0.5)$.",
+     "rubric": "Matrix order and qubit ordering stated; probabilities sum to one.",
+     "code": "import numpy as np\nH=np.array([[1,1],[1,-1]])/np.sqrt(2)\nCNOT=np.array([[1,0,0,0],[0,1,0,0],[0,0,0,1],[0,0,1,0]],float)\npsi=CNOT@np.kron(H,np.eye(2))@np.array([1.,0,0,0])\nprint(np.round(psi,4), np.round(np.abs(psi)**2,4))",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Bit-flip syndrome",
+     "prompt": "For the three-qubit bit-flip code, tabulate syndromes (parities $Z_1Z_2$, $Z_2Z_3$) for no error and each single $X$ error.",
+     "solution": "No error $(+,+)$; $X_1$ $(-,+)$; $X_2$ $(-,-)$; $X_3$ $(+,-)$; each syndrome uniquely identifies the correction.",
+     "rubric": "All four syndromes distinct and correctly assigned.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Resource accounting",
+     "prompt": "Explain why teleportation and superdense coding do not violate no-signalling or no-cloning.",
+     "solution": "Teleportation needs two classical bits sent at light speed and destroys the original; superdense coding needs a transmitted qubit. Neither gives instant or copied information.",
+     "rubric": "Both protocols addressed with the limiting resource named.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Bloch sphere",
+    "description": "Qubit state as a point on the Bloch sphere with polar and azimuthal angles",
+    "spec": "sphere radius 1; axes x,y,z; state cos(theta/2)|0>+exp(i phi) sin(theta/2)|1>"
+   },
+   "codeExercise": {
+    "title": "Simulate a Bell-state circuit",
+    "prompt": "Write Python using NumPy matrices to apply Hadamard to the first qubit of $|00\\rangle$, then CNOT, and print amplitudes and probabilities.",
+    "starter": "import numpy as np\nH = np.array([[1,1],[1,-1]])/np.sqrt(2)\n# build CNOT, apply, print\n",
+    "expected": "amplitudes [0.7071, 0, 0, 0.7071], probabilities [0.5, 0, 0, 0.5]"
+   },
+   "sources": [
+    {
+     "id": "nielsen-chuang",
+     "locator": "ch. 1-4 and ch. 10"
+    },
+    {
+     "id": "townsend",
+     "locator": "spin, entanglement and approximation chapters"
+    }
+   ]
+  },
+  {
+   "id": "path-integrals-propagators-classical-limit",
+   "title": "Path integrals & propagators, classical limit",
+   "entry": "Instead of following one trajectory, quantum mechanics can be formulated as a sum over all paths, each weighted by a phase determined by its classical action. Paths near the classical trajectory have similar phases and reinforce; others cancel. This unit defines the propagator, evaluates it for the free particle, and shows how the classical limit, tunnelling estimates and quantum field theory all grow from the same idea.",
+   "study": [
+    {
+     "heading": "Propagators: amplitude to go from A to B",
+     "body": "The propagator $K(x_f,t_f;x_i,t_i)$ is the amplitude for a particle prepared at $x_i$ to be found at $x_f$ later; the wavefunction evolves by integrating the propagator against the initial wavefunction. It obeys a composition law: going from $A$ to $C$ sums over all intermediate positions $B$, which is the seed of the path integral. Slicing the time interval into many short steps, inserting position completeness at each slice, and evaluating short-time propagators for a standard kinetic-plus-potential Hamiltonian gives Feynman's sum over paths: each path contributes $\\exp(iS[\\text{path}]/\\hbar)$, where $S$ is the classical action along that path, with a normalisation fixed by unitarity. The formulation is equivalent to Schrödinger quantum mechanics, not an alternative theory, but it makes symmetries, semiclassical limits and field-theory generalisation far more transparent.",
+     "equations": [
+      "\\psi(x_f,t_f)=\\int K(x_f,t_f;x_i,t_i)\\psi(x_i,t_i)\\,dx_i",
+      "K=\\int\\mathcal{D}x(t)\\,\\exp\\left(\\frac{i}{\\hbar}S[x(t)]\\right),\\qquad S=\\int\\left(\\tfrac12 m\\dot x^2-V(x)\\right)dt"
+     ]
+    },
+    {
+     "heading": "Free particle and harmonic oscillator",
+     "body": "For a free particle the path integral is Gaussian and can be done exactly: the propagator is a prefactor depending on elapsed time times $\\exp(im(x_f-x_i)^2/2\\hbar\\Delta t)$, the phase being the classical action of the straight-line path. Its modulus is independent of distance, reflecting that a precisely localised particle spreads immediately, while interference between paths encodes momentum. The harmonic oscillator propagator is likewise exact, with a prefactor involving $\\sin\\omega\\Delta t$ that diverges at half-periods, where all paths refocus. In general, for quadratic actions the path integral reduces to the classical action evaluated on the stationary path times a fluctuation determinant, a structure that recurs throughout semiclassical physics and quantum field theory. Checking propagators against the Schrödinger equation and the short-time delta-function limit is the standard consistency test.",
+     "equations": [
+      "K_{\\text{free}}=\\sqrt{\\frac{m}{2\\pi i\\hbar\\Delta t}}\\exp\\left(\\frac{im(x_f-x_i)^2}{2\\hbar\\Delta t}\\right)"
+     ]
+    },
+    {
+     "heading": "Stationary phase and the classical limit",
+     "body": "When typical actions are huge compared with $\\hbar$, the phase $S/\\hbar$ varies rapidly between neighbouring paths and contributions cancel, except near paths where the action is stationary under variations. Stationarity of the action is precisely the classical equation of motion, so the classical trajectory emerges as the path of constructive interference, with quantum fluctuations around it suppressed by powers of $\\hbar$. This explains the correspondence principle mechanistically: classical mechanics is not imposed but selected by interference. The same stationary-phase logic, applied to forbidden regions after rotating to imaginary time, gives tunnelling exponents: the dominant Euclidean path, or instanton, has action whose exponential suppresses the transition, connecting path integrals to the WKB Gamow factor. Double-slit interference is the discrete version: two path families with phase difference $\\Delta S/\\hbar$ produce fringes where that difference is a multiple of $2\\pi$.",
+     "equations": [
+      "\\delta S=0\\ \\Longleftrightarrow\\ \\text{classical equation of motion},\\qquad \\Delta\\phi=\\Delta S/\\hbar"
+     ]
+    },
+    {
+     "heading": "Euclidean path integrals and field theory preview",
+     "body": "Rotating time to imaginary values, $t\\to-i\\tau$, turns oscillatory weights $\\exp(iS/\\hbar)$ into decaying weights $\\exp(-S_E/\\hbar)$, formally like a Boltzmann factor. Ground-state properties can be extracted from long Euclidean evolution, and the resulting statistical-mechanical analogy underlies lattice computations in quantum chromodynamics and condensed matter. Replacing particle paths $x(t)$ by field configurations $\\phi(\\mathbf{x},t)$ gives the path-integral formulation of quantum field theory, where correlation functions are weighted averages over fields and perturbation theory expands in interaction terms, generating Feynman diagrams. Difficulties are real: the measure over paths needs definition through time slicing or lattice regularisation, gauge theories need gauge fixing, and real-time oscillatory integrals are numerically hard. None of this undermines the formulation's power as the common language of modern theoretical physics. These caveats guide practical calculation choices.",
+     "equations": [
+      "t\\to-i\\tau:\\quad e^{iS/\\hbar}\\to e^{-S_E/\\hbar},\\qquad \\langle\\mathcal{O}\\rangle=\\frac{\\int\\mathcal{D}\\phi\\,\\mathcal{O}\\,e^{iS[\\phi]/\\hbar}}{\\int\\mathcal{D}\\phi\\,e^{iS[\\phi]/\\hbar}}"
+     ]
+    }
+   ],
+   "regime": "Path integrals are exact when defined by time slicing or lattice limits for standard Hamiltonians; semiclassical stationary-phase evaluation requires actions large compared with $\\hbar$ and isolated stationary paths. It degrades with caustics, multiple interfering stationary paths of comparable weight, and strongly non-quadratic fluctuations, where higher-order or numerical methods are needed.",
+   "workedExample": {
+    "prompt": "An electron with kinetic energy $1.0\\ \\mathrm{eV}$ has momentum magnitude $5.4\\times10^{-25}\\ \\mathrm{kg\\,m\\,s^{-1}}$. Estimate the phase scale $p\\Delta x/\\hbar$ for path separations $\\Delta x=1.0\\ \\mu\\mathrm{m}$, using $\\hbar=1.05\\times10^{-34}\\ \\mathrm{J\\,s}$.",
+    "solution": "$p\\Delta x/\\hbar=(5.4\\times10^{-25})(1.0\\times10^{-6})/(1.05\\times10^{-34})\\approx5.1\\times10^3$ radians. Phases vary enormously between macroscopically distinct paths, so only near-stationary paths survive interference.",
+    "answer": "Phase scale $\\approx5\\times10^3\\ \\mathrm{rad}\\gg1$: semiclassical regime."
+   },
+   "commonErrors": [
+    "Saying the particle literally travels all paths as a classical object; amplitudes, not trajectories, are summed.",
+    "Dropping the propagator prefactor, which carries unitarity and spreading information.",
+    "Applying stationary phase when actions are comparable to $\\hbar$, where fluctuations are the physics."
+   ],
+   "cards": [
+    {
+     "q": "Propagator definition?",
+     "a": "Amplitude $K(x_f,t_f;x_i,t_i)$ to go from initial to final position; wavefunctions evolve by integrating against it.",
+     "sourceRefs": [
+      {
+       "id": "shankar",
+       "locator": "perturbation theory and path-integral chapters"
+      }
+     ]
+    },
+    {
+     "q": "Path-integral weight for one path?",
+     "a": "$\\exp(iS[\\text{path}]/\\hbar)$ with $S$ the classical action.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Free-particle propagator form?",
+     "a": "$\\sqrt{m/(2\\pi i\\hbar\\Delta t)}\\exp(im(\\Delta x)^2/2\\hbar\\Delta t)$.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Why does the classical path dominate for large $S/\\hbar$?",
+     "a": "Stationary phase: neighbouring paths cancel except where $\\delta S=0$, the classical equation of motion.",
+     "sourceRefs": [
+      {
+       "id": "shankar",
+       "locator": "perturbation theory and path-integral chapters"
+      }
+     ]
+    },
+    {
+     "q": "Composition law meaning?",
+     "a": "Amplitude $A\\to C$ sums over all intermediate positions $B$: $K_{AC}=\\int K_{CB}K_{BA}\\,dx_B$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Euclidean rotation effect?",
+     "a": "$t\\to-i\\tau$ converts $e^{iS/\\hbar}$ to decaying $e^{-S_E/\\hbar}$, a statistical weight.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Instanton role?",
+     "a": "Dominant Euclidean path whose action gives the tunnelling suppression exponent.",
+     "sourceRefs": [
+      {
+       "id": "shankar",
+       "locator": "perturbation theory and path-integral chapters"
+      }
+     ]
+    },
+    {
+     "q": "Field-theory generalisation?",
+     "a": "Sum over field configurations $\\phi(\\mathbf{x},t)$ weighted by $\\exp(iS[\\phi]/\\hbar)$; expansion gives Feynman diagrams.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Each path in Feynman's sum contributes phase:",
+     "options": [
+      "$p[\\text{path}]/\\hbar$ from its momentum",
+      "$E[\\text{path}]/\\hbar$ from its energy",
+      "$T[\\text{path}]/\\hbar$ from its duration",
+      "$S[\\text{path}]/\\hbar$ from its action"
+     ],
+     "answerIndex": 3,
+     "explanation": "Weight is $\\exp(iS/\\hbar)$.",
+     "sourceRefs": [
+      {
+       "id": "shankar",
+       "locator": "perturbation theory and path-integral chapters"
+      }
+     ]
+    },
+    {
+     "q": "Stationary action $\\delta S=0$ is equivalent to:",
+     "options": [
+      "The uncertainty principle exactly",
+      "The classical equation of motion",
+      "Normalisation of the wavefunction",
+      "Energy conservation in all frames"
+     ],
+     "answerIndex": 1,
+     "explanation": "Hamilton's principle: stationarity gives Euler-Lagrange equations.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "The free-particle propagator modulus as function of distance is:",
+     "options": [
+      "Zero beyond the classical range",
+      "Gaussian decaying with distance squared",
+      "Constant, with phase carrying the physics",
+      "Exponentially decaying with distance"
+     ],
+     "answerIndex": 2,
+     "explanation": "Prefactor depends only on $\\Delta t$; distance enters the phase.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Semiclassical approximation requires typical actions:",
+     "options": [
+      "Exactly equal to $\\hbar$ in magnitude",
+      "Much smaller than $\\hbar$ in magnitude",
+      "Independent of $\\hbar$ in magnitude",
+      "Much larger than $\\hbar$ in magnitude"
+     ],
+     "answerIndex": 3,
+     "explanation": "Rapid phase variation enables stationary-phase cancellation.",
+     "sourceRefs": [
+      {
+       "id": "shankar",
+       "locator": "perturbation theory and path-integral chapters"
+      }
+     ]
+    },
+    {
+     "q": "Double-slit fringes occur where path phase difference is:",
+     "options": [
+      "Infinite for both path families",
+      "A multiple of $2\\pi$ radians",
+      "A multiple of $\\pi/2$ radians",
+      "Exactly one radian in value"
+     ],
+     "answerIndex": 1,
+     "explanation": "Constructive interference needs $\\Delta S/\\hbar=2\\pi n$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Euclidean path integrals are useful because weights:",
+     "options": [
+      "Decay, enabling statistical-mechanical methods",
+      "Become purely real probabilities always",
+      "Remove the need for regularisation",
+      "Oscillate faster, sharpening fringes"
+     ],
+     "answerIndex": 0,
+     "explanation": "Decaying weights suit lattice and ground-state extraction.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "derivation",
+     "title": "Short-time limit",
+     "prompt": "Verify qualitatively that the free propagator tends to a delta function as $\\Delta t\\to0$ and satisfies free Schrödinger evolution for $\\Delta t>0$.",
+     "solution": "Prefactor diverges as $\\Delta t^{-1/2}$ while phase oscillates rapidly except at $x_f=x_i$, giving delta behaviour; direct differentiation confirms $i\\hbar\\partial_tK=-(\\hbar^2/2m)\\partial_x^2K$.",
+     "rubric": "Both checks addressed; prefactor role noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "shankar",
+       "locator": "perturbation theory and path-integral chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Two-path interference",
+     "prompt": "Two paths differ in action by $\\Delta S=10\\pi\\hbar$. Are they constructive or destructive, and what changes if $\\Delta S$ increases by $\\pi\\hbar$?",
+     "solution": "Phase difference $10\\pi$ is a multiple of $2\\pi$: constructive. Adding $\\pi\\hbar$ makes it odd multiple of $\\pi$: destructive.",
+     "rubric": "Phase arithmetic correct in units of $\\pi$.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Caustic caution",
+     "prompt": "Explain why the harmonic-oscillator propagator prefactor diverging at half-periods is physical refocusing, not a failure of quantum mechanics.",
+     "solution": "At $\\Delta t=\\pi/\\omega$ all classical paths from a point refocus to the opposite point, so amplitude concentrates; wavepacket evolution remains finite and unitary.",
+     "rubric": "Refocusing identified; unitarity preserved.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "process",
+    "title": "Sum over paths",
+    "description": "Several paths from initial to final point, classical path highlighted, phases reinforcing near it",
+    "spec": "axes x horizontal, t vertical; endpoints fixed; multiple curves, stationary-action curve emphasised"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "shankar",
+     "locator": "perturbation theory and path-integral chapters"
+    },
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    },
+    {
+     "id": "peskin-schroeder-qft",
+     "locator": "ch. 2-3"
+    }
+   ]
+  },
+  {
+   "id": "relativistic-quantum-mechanics-kleingordon-dirac-equations-antip",
+   "title": "Relativistic quantum mechanics: Klein–Gordon & Dirac equations, antiparticles",
+   "entry": "Combining quantum mechanics with special relativity forces a revision of what a particle is. The Klein-Gordon equation describes spin-zero particles but admits negative-energy solutions; Dirac's equation builds in spin and predicts antimatter. This unit derives both equations' key features, explains why single-particle relativistic quantum mechanics ultimately gives way to quantum field theory, and identifies the observable consequences that survived that transition.",
+   "study": [
+    {
+     "heading": "Klein-Gordon equation and its difficulties",
+     "body": "Starting from the relativistic dispersion relation $E^2=p^2c^2+m^2c^4$ and promoting energy and momentum to operators gives the Klein-Gordon equation, second order in time. It correctly describes spin-zero particles such as pions in suitable regimes, but as a single-particle wavefunction theory it has two problems. The conserved density derived from it can be negative, so it cannot be a probability density; and energies come in positive and negative branches, suggesting states unbounded below. Both problems resolve when the equation is reinterpreted as a field equation: the density becomes charge density, which can have either sign, and negative-energy modes correspond to antiparticles of opposite charge. This reinterpretation, second quantisation, is the subject of the next unit; the equation itself remains correct as the free field equation for spin zero.",
+     "equations": [
+      "\\left(\\Box+\\frac{m^2c^2}{\\hbar^2}\\right)\\phi=0,\\qquad E^2=p^2c^2+m^2c^4"
+     ]
+    },
+    {
+     "heading": "Dirac equation: spin from relativity",
+     "body": "Dirac sought an equation first order in time, like Schrödinger's, but Lorentz covariant, which forced it to be first order in space as well, with matrix coefficients. Consistency requires those matrices to anticommute and square to the identity, impossible with ordinary numbers; the smallest representation uses four-by-four matrices, so the wavefunction is a four-component spinor. Spin-half angular momentum then emerges automatically: total angular momentum including a spin term $\\hbar\\boldsymbol{\\Sigma}/2$ is conserved, not orbital angular momentum alone. The non-relativistic reduction gives the Pauli equation with the correct electron $g$-factor of two at tree level, plus spin-orbit and Darwin corrections that account for hydrogen fine structure. Few equations in physics have predicted so much from so little: spin, $g=2$, fine structure and, as next, antimatter.",
+     "equations": [
+      "(i\\hbar\\gamma^\\mu\\partial_\\mu-mc)\\psi=0,\\qquad \\{\\gamma^\\mu,\\gamma^\\nu\\}=2\\eta^{\\mu\\nu}",
+      "\\mathbf{J}=\\mathbf{L}+\\frac{\\hbar}{2}\\boldsymbol{\\Sigma}\\ \\text{conserved}"
+     ]
+    },
+    {
+     "heading": "Negative energies, antiparticles and pair creation",
+     "body": "Dirac's equation also has negative-energy solutions. Dirac's hole theory pictured them as a filled sea, with holes behaving as positively charged particles of electron mass: the positron, discovered soon after. Modern field theory keeps the prediction without the literal sea: every particle has an antiparticle with opposite charges and equal mass, and energy-momentum conservation permits pair creation when at least $2mc^2$ is available, for example a photon converting near a nucleus, and annihilation back into photons. For the electron the threshold is $1.022$ MeV. Attempting to localise a relativistic particle within its Compton wavelength $\\hbar/mc$ requires energies enough to create pairs, so single-particle position loses meaning at that scale. This is the deep reason relativistic quantum theory must be a field theory with variable particle number.",
+     "equations": [
+      "E_{\\text{threshold}}=2m_ec^2=1.022\\ \\mathrm{MeV},\\qquad \\lambda_C=\\frac{\\hbar}{m_ec}"
+     ]
+    },
+    {
+     "heading": "Limits and legacy",
+     "body": "In the non-relativistic limit both equations reduce appropriately: Klein-Gordon to Schrödinger for spin zero, Dirac to Pauli then Schrödinger with spin corrections ordered by powers of $v/c$ and the fine-structure constant. Relativistic quantum mechanics as a single-particle theory remains useful for bound-state fine structure and scattering kinematics, but interactions that change particle number, radiative corrections such as the Lamb shift and anomalous magnetic moment beyond $g=2$, and precision antimatter physics require quantum electrodynamics. The conceptual legacy is permanent: antiparticles are universal, spin is tied to Lorentz symmetry, and the classification of particles by mass and spin follows from representations of the Poincaré group. Any future theory must reproduce these structures in the regimes where they have been tested, which is now essentially all of particle physics.",
+     "equations": [
+      "g_e=2\\ \\text{(Dirac, tree level)},\\qquad g_e-2\\approx 0.00232\\ \\text{(radiative corrections)}"
+     ]
+    }
+   ],
+   "regime": "Single-particle Klein-Gordon and Dirac theory is valid for weak external fields and energies below pair-creation threshold, where particle number is effectively fixed. It breaks down for strong fields, localisation near the Compton wavelength, and radiative processes; quantum field theory with antiparticles and variable particle number is then required.",
+   "workedExample": {
+    "prompt": "An electron has momentum with $pc=0.511\\ \\mathrm{MeV}$, equal to its rest energy $m_ec^2$. Find its total energy and kinetic energy.",
+    "solution": "$E=\\sqrt{(pc)^2+(m_ec^2)^2}=\\sqrt2(0.511\\ \\mathrm{MeV})=0.723\\ \\mathrm{MeV}$. Kinetic energy is $E-m_ec^2=0.212\\ \\mathrm{MeV}$, below the non-relativistic estimate $p^2/2m=0.256\\ \\mathrm{MeV}$, which is inaccurate at this speed.",
+    "answer": "$E=0.723\\ \\mathrm{MeV}$, $K=0.212\\ \\mathrm{MeV}$."
+   },
+   "commonErrors": [
+    "Interpreting Klein-Gordon conserved density as probability density despite its indefinite sign.",
+    "Treating the Dirac sea as literal modern theory rather than a historical route to antiparticles.",
+    "Forgetting pair-creation threshold $2mc^2$ when assessing whether particle number can change."
+   ],
+   "cards": [
+    {
+     "q": "Klein-Gordon equation origin?",
+     "a": "Operator promotion of $E^2=p^2c^2+m^2c^4$; second order in time, spin zero.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Why is KG density not probability?",
+     "a": "It can be negative; correctly interpreted it is charge density of a field.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Why four components in Dirac spinor?",
+     "a": "Anticommuting gamma matrices need at least $4\\times4$ representation in $3+1$ dimensions.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "How does spin appear in Dirac theory?",
+     "a": "Conservation requires total $\\mathbf{J}=\\mathbf{L}+\\hbar\\boldsymbol{\\Sigma}/2$; spin-half is automatic.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Dirac prediction for electron $g$-factor?",
+     "a": "$g=2$ at tree level; small excess comes from radiative corrections.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Pair-creation threshold for electron-positron?",
+     "a": "$2m_ec^2=1.022$ MeV of available energy, with momentum conservation satisfied.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Compton wavelength significance?",
+     "a": "Localisation below $\\hbar/mc$ needs pair-creating energies; single-particle position fails.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Antiparticle properties?",
+     "a": "Equal mass, opposite charges, annihilates with particle into radiation or other particles.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The Klein-Gordon equation describes free particles of spin:",
+     "options": [
+      "$1/2$, with probability density positive",
+      "$2$, with gravitational coupling built in",
+      "$1$, with three polarisation states only",
+      "$0$, with charge density indefinite in sign"
+     ],
+     "answerIndex": 3,
+     "explanation": "Second-order scalar equation for spin-zero fields.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Dirac's equation predicted spin-half and:",
+     "options": [
+      "$g=2$ plus antiparticles such as the positron",
+      "$g=0$ plus magnetic monopoles in vacuum",
+      "$g=1$ plus a filled sea of protons",
+      "$g=4$ plus faster-than-light solutions"
+     ],
+     "answerIndex": 0,
+     "explanation": "Spin, $g=2$, fine structure and antimatter all followed.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Pair creation of electron-positron requires at least:",
+     "options": [
+      "$1.022\\ \\mathrm{MeV}$ available energy",
+      "$2.044\\ \\mathrm{MeV}$ available energy",
+      "$0.256\\ \\mathrm{MeV}$ available energy",
+      "$0.511\\ \\mathrm{MeV}$ available energy"
+     ],
+     "answerIndex": 0,
+     "explanation": "Threshold is $2m_ec^2$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Negative-energy solutions are understood today as:",
+     "options": [
+      "Mathematical artefacts with no physics",
+      "States excluded by the Pauli principle",
+      "Antiparticles in quantum field theory",
+      "Particles falling forever to lower energy"
+     ],
+     "answerIndex": 2,
+     "explanation": "Field reinterpretation turns them into antiparticle modes.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Localising an electron well below its Compton wavelength:",
+     "options": [
+      "Violates only the uncertainty principle",
+      "Is routine with sufficiently sharp probes",
+      "Requires energies that create pairs",
+      "Needs no energy if done adiabatically"
+     ],
+     "answerIndex": 2,
+     "explanation": "Energy-time and momentum requirements reach pair threshold.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "The non-relativistic limit of the Dirac equation gives:",
+     "options": [
+      "Classical Hamilton-Jacobi equation only",
+      "Pauli equation with spin and $g=2$",
+      "Maxwell equations in vacuum form",
+      "Klein-Gordon equation for spin zero"
+     ],
+     "answerIndex": 1,
+     "explanation": "Reduction yields Pauli theory plus fine-structure corrections.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Relativistic kinematics",
+     "prompt": "A particle has $K=3mc^2$. Find $E$, $pc$ and $v/c$ in units of $mc^2$ and $c$.",
+     "solution": "$E=4mc^2$; $pc=\\sqrt{E^2-m^2c^4}=\\sqrt{15}\\,mc^2\\approx3.87mc^2$; $v/c=pc/E=\\sqrt{15}/4\\approx0.968$.",
+     "rubric": "All three quantities with relativistic relations used.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Gamma-matrix necessity",
+     "prompt": "Show ordinary numbers cannot satisfy $\\{\\gamma^\\mu,\\gamma^\\nu\\}=2\\eta^{\\mu\\nu}$ for $\\mu\\ne\\nu$ with each squaring to $\\pm1$, motivating matrices.",
+     "solution": "Numbers commute, so anticommutator is $2\\gamma^\\mu\\gamma^\\nu\\ne0$ if each is nonzero; matrices can anticommute. Minimal dimension is four.",
+     "rubric": "Commutativity obstruction identified; matrix conclusion drawn.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Annihilation photons",
+     "prompt": "An electron and positron annihilate at rest. Explain why two photons are produced and give each photon energy.",
+     "solution": "One photon cannot conserve both energy and momentum from zero total momentum; two back-to-back photons each carry $m_ec^2=0.511$ MeV.",
+     "rubric": "Conservation argument plus photon energy.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Relativistic dispersion branches",
+    "description": "Positive and negative energy branches E versus p with gap 2mc^2",
+    "spec": "x: pc/(mc^2); y: E/(mc^2); curves +/-sqrt(x^2+1)"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    },
+    {
+     "id": "peskin-schroeder-qft",
+     "locator": "ch. 2-3"
+    },
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    }
+   ]
+  },
+  {
+   "id": "second-quantization-introduction-fock-space-creation-annihilatio",
+   "title": "Second quantization introduction: Fock space, creation/annihilation operators",
+   "entry": "Relativity and many-body physics both demand theories where particle number can change. Second quantisation rebuilds quantum mechanics around occupation numbers: states specify how many particles occupy each mode, and creation and annihilation operators add or remove them. This unit introduces Fock space for bosons and fermions, field operators, and the vacuum, laying the foundation for quantum field theory and condensed-matter many-body methods.",
+   "study": [
+    {
+     "heading": "From wavefunctions to occupation numbers",
+     "body": "For identical particles, symmetrised or antisymmetrised many-body wavefunctions become unwieldy. Instead choose a complete set of single-particle modes and describe a state by occupation numbers: how many particles in mode one, mode two, and so on. The Fock space is the direct sum of sectors with zero, one, two, or more particles, allowing superpositions across particle number, as pair creation requires. The vacuum $|0\\rangle$ has all occupations zero; it is not nothing, but the state of lowest energy for the free field, with fluctuations that have measurable consequences. A one-particle state is created by acting with a creation operator on the vacuum, and general states by products of creation operators. Basis changes between mode sets are unitary transformations of these operators, underlying Bogoliubov transformations in superconductivity and cosmology.",
+     "equations": [
+      "\\mathcal{F}=\\mathcal{H}_0\\oplus\\mathcal{H}_1\\oplus\\mathcal{H}_2\\oplus\\cdots,\\qquad |n_1,n_2,\\ldots\\rangle"
+     ]
+    },
+    {
+     "heading": "Bosons: commutation relations",
+     "body": "For bosons, creation and annihilation operators for each mode obey commutation relations mirroring the harmonic oscillator: annihilating then creating differs from the reverse by one. The number operator $a^\\dagger a$ counts occupation, ladder actions carry square-root factors, and multiple occupancy is unrestricted, encoding Bose symmetry automatically. A free bosonic field, such as the electromagnetic field, decomposes into independent oscillator modes, one per wavevector and polarisation; photons are occupation quanta of those modes, and coherent states, eigenstates of annihilation operators, approximate classical waves. Interactions couple modes, scattering particles between them. The formalism turns the harmonic oscillator algebra met in first quantisation into the engine of field theory: every bosonic field is, mode by mode, a set of oscillators whose excitations are particles.",
+     "equations": [
+      "[a_i,a_j^\\dagger]=\\delta_{ij},\\qquad [a_i,a_j]=0,\\qquad \\hat n_i=a_i^\\dagger a_i",
+      "a^\\dagger|n\\rangle=\\sqrt{n+1}\\,|n+1\\rangle,\\qquad a|n\\rangle=\\sqrt{n}\\,|n-1\\rangle"
+     ]
+    },
+    {
+     "heading": "Fermions: anticommutation and Pauli exclusion",
+     "body": "For fermions, operators anticommute instead. In particular creating twice in the same mode gives zero, which is the Pauli exclusion principle built into the algebra: occupation numbers are only zero or one. Signs from anticommutation automatically produce antisymmetric many-body states and Slater determinants, without writing them out. Electron fields in solids, described this way, lead naturally to band filling, Fermi surfaces, and, with interactions, to superconductivity via paired states. The spin-statistics connection, proved in relativistic field theory from Lorentz invariance, locality and positive energy, dictates that integer-spin particles are bosons and half-integer-spin particles fermions; second quantisation assumes the appropriate algebra, field theory explains why no other choice is consistent. Care with operator ordering signs is the main practical discipline in fermionic calculations.",
+     "equations": [
+      "\\{c_i,c_j^\\dagger\\}=\\delta_{ij},\\qquad \\{c_i,c_j\\}=0,\\qquad (c_i^\\dagger)^2=0"
+     ]
+    },
+    {
+     "heading": "Field operators and Hamiltonians",
+     "body": "Combining mode operators with mode functions gives field operators: a bosonic field $\\phi(\\mathbf{x})$ annihilates a particle at position $\\mathbf{x}$ in the appropriate sense, and its adjoint creates one. Hamiltonians become sums of number operators for free fields, plus interaction terms built from products of fields, such as density-density interactions for electrons or $\\phi^4$ self-interaction for a scalar. Normal ordering, moving creation operators left of annihilation operators, subtracts vacuum expectation values and defines particle energies relative to the vacuum. Expectation values in Fock states give densities, currents and correlations. This language unifies quantum optics, condensed matter and particle physics: the systems differ in modes, interactions and symmetries, but the operator algebra and Fock-space logic are shared, which is why methods transfer so powerfully between fields.",
+     "equations": [
+      "\\phi(\\mathbf{x})=\\sum_i\\left(a_i u_i(\\mathbf{x})+a_i^\\dagger u_i^*(\\mathbf{x})\\right),\\qquad H_{\\text{free}}=\\sum_i\\hbar\\omega_i\\left(a_i^\\dagger a_i+\\tfrac12\\right)"
+     ]
+    }
+   ],
+   "regime": "Second quantisation with a chosen mode basis is exact for non-relativistic many-body systems and free fields; approximations enter through truncated bases, neglected interactions, or mean-field replacements. Relativistic interacting fields need renormalisation, and strongly correlated systems may need non-perturbative methods even though the Fock formalism itself remains valid.",
+   "workedExample": {
+    "prompt": "A bosonic mode is in occupation state $|3\\rangle$. Compute $a|3\\rangle$, $a^\\dagger|3\\rangle$ and $\\langle\\hat n\\rangle$.",
+    "solution": "$a|3\\rangle=\\sqrt3\\,|2\\rangle$ and $a^\\dagger|3\\rangle=\\sqrt4\\,|4\\rangle=2|4\\rangle$. The number operator gives $\\hat n|3\\rangle=3|3\\rangle$, so $\\langle\\hat n\\rangle=3$ with no uncertainty in occupation.",
+    "answer": "$a|3\\rangle=\\sqrt3|2\\rangle$, $a^\\dagger|3\\rangle=2|4\\rangle$, $\\langle n\\rangle=3$."
+   },
+   "commonErrors": [
+    "Confusing second quantisation with quantising twice; it is a reformulation handling variable particle number and identical particles.",
+    "Applying bosonic commutation relations to fermions, losing Pauli exclusion and sign factors.",
+    "Treating the vacuum as empty nothing rather than the free-field ground state with fluctuations."
+   ],
+   "cards": [
+    {
+     "q": "Fock space definition?",
+     "a": "Direct sum of zero-, one-, two-, ... particle sectors; states specified by mode occupation numbers.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Bosonic commutation relation?",
+     "a": "$[a_i,a_j^\\dagger]=\\delta_{ij}$, other commutators zero.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Fermionic anticommutation relation?",
+     "a": "$\\{c_i,c_j^\\dagger\\}=\\delta_{ij}$, $\\{c_i,c_j\\}=0$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "How is Pauli exclusion encoded?",
+     "a": "$(c^\\dagger)^2=0$, so a fermionic mode has occupation only $0$ or $1$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Number operator and ladder factors (bosons)?",
+     "a": "$\\hat n=a^\\dagger a$; $a^\\dagger|n\\rangle=\\sqrt{n+1}|n+1\\rangle$, $a|n\\rangle=\\sqrt n|n-1\\rangle$.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "What is the vacuum?",
+     "a": "$|0\\rangle$ with all occupations zero; free-field ground state, not literal nothing.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Field operator construction?",
+     "a": "Sum over modes of annihilation operator times mode function plus creation term with conjugate function.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Normal ordering purpose?",
+     "a": "Move creation operators left, subtracting vacuum contributions so energies are measured from the vacuum.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Fock space allows superpositions of:",
+     "options": [
+      "Classical field configurations only",
+      "Different total particle numbers",
+      "Only states with exactly one particle",
+      "Only states with zero particles"
+     ],
+     "answerIndex": 1,
+     "explanation": "Direct sum over particle-number sectors permits such superpositions.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "For fermions, $(c^\\dagger)^2$ equals:",
+     "options": [
+      "$2c^\\dagger$, with bosonic factors",
+      "$1$, allowing double occupancy",
+      "$0$, enforcing Pauli exclusion",
+      "$c^\\dagger$, a projection operator"
+     ],
+     "answerIndex": 2,
+     "explanation": "Anticommutation gives $(c^\\dagger)^2=0$.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "For bosons, $a^\\dagger|2\\rangle$ equals:",
+     "options": [
+      "$|3\\rangle$ with no ladder factor",
+      "$2\\,|3\\rangle$ with ladder factor",
+      "$\\sqrt2\\,|3\\rangle$ with ladder factor",
+      "$\\sqrt3\\,|3\\rangle$ with ladder factor"
+     ],
+     "answerIndex": 3,
+     "explanation": "Factor is $\\sqrt{n+1}=\\sqrt3$.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    },
+    {
+     "q": "Photons are occupation quanta of:",
+     "options": [
+      "Electron field modes in a solid",
+      "Electromagnetic field oscillator modes",
+      "Gravitational wave modes in vacuum",
+      "Acoustic phonon modes in a crystal"
+     ],
+     "answerIndex": 1,
+     "explanation": "Each field mode is a harmonic oscillator; excitations are photons.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Spin-statistics connection states:",
+     "options": [
+      "All particles may choose either algebra",
+      "Integer spin fermions, half-integer bosons",
+      "Integer spin bosons, half-integer fermions",
+      "Statistics depends only on interactions"
+     ],
+     "answerIndex": 2,
+     "explanation": "Relativistic field theory proves this from locality and Lorentz invariance.",
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "q": "Normal ordering a free-field Hamiltonian removes:",
+     "options": [
+      "The vacuum zero-point energy contribution",
+      "Creation operators from the theory",
+      "All interaction terms between modes",
+      "The number operators for each mode"
+     ],
+     "answerIndex": 0,
+     "explanation": "Energies are then measured relative to the vacuum.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Two-mode boson state",
+     "prompt": "Normalise $a_1^\\dagger a_2^\\dagger|0\\rangle$ and $(a_1^\\dagger)^2|0\\rangle$, explaining the difference.",
+     "solution": "First is already normalised (distinct modes). Second: $a^\\dagger|0\\rangle=|1\\rangle$, $a^\\dagger|1\\rangle=\\sqrt2|2\\rangle$, so normalised state is $(a_1^\\dagger)^2|0\\rangle/\\sqrt2$.",
+     "rubric": "Square-root factors handled; distinct versus same mode contrasted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Exclusion from anticommutation",
+     "prompt": "Derive $(c^\\dagger)^2=0$ and $\\hat n^2=\\hat n$ for a fermionic mode from anticommutation relations.",
+     "solution": "$\\{c^\\dagger,c^\\dagger\\}=2(c^\\dagger)^2=0$. Also $\\hat n^2=c^\\dagger c c^\\dagger c=c^\\dagger(1-c^\\dagger c)c=\\hat n$, so eigenvalues satisfy $n^2=n$: $0$ or $1$.",
+     "rubric": "Both results derived algebraically.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "peskin-schroeder-qft",
+       "locator": "ch. 2-3"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Coherent-state idea",
+     "prompt": "Show an eigenstate of bosonic $a$ with eigenvalue $\\alpha$ has mean occupation $|\\alpha|^2$, and state its physical use.",
+     "solution": "$\\langle\\hat n\\rangle=\\langle a^\\dagger a\\rangle=|\\alpha|^2$. Coherent states model classical-like light with Poisson photon statistics.",
+     "rubric": "Expectation computed; application named.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "approximation methods and scattering chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "none",
+    "title": "No diagram",
+    "description": "Occupation-number formalism is algebraic; no diagram flagged for this unit",
+    "spec": "none"
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    },
+    {
+     "id": "peskin-schroeder-qft",
+     "locator": "ch. 2-3"
+    },
+    {
+     "id": "griffiths-qm",
+     "locator": "approximation methods and scattering chapters"
+    }
+   ]
+  },
+  {
+   "id": "open-quantum-systems-decoherence-lindblad-equation-measurement-m",
+   "title": "Open quantum systems: decoherence, Lindblad equation, measurement models",
+   "entry": "Real quantum systems are never perfectly isolated. Interaction with an environment entangles system and surroundings, suppressing interference and selecting preferred states, a process called decoherence. This unit introduces density matrices for open systems, derives the Lindblad master equation at concept level, and explains how measurement-like behaviour emerges without adding collapse as a separate physical process, while being clear about what decoherence does not solve.",
+   "study": [
+    {
+     "heading": "Density matrices and reduced states",
+     "body": "A pure state is described by a state vector; a system entangled with an environment, or prepared with classical uncertainty, needs a density matrix $\\rho$, positive with unit trace. Expectation values are traces, $\\langle A\\rangle=\\mathrm{Tr}(\\rho A)$, and purity $\\mathrm{Tr}\\rho^2$ equals one for pure states and less for mixed states. The reduced density matrix of a subsystem is obtained by tracing over the environment; it contains all predictions for local measurements. When system-environment entanglement grows, off-diagonal elements of $\\rho$ in the basis selected by the interaction decay: superpositions become indistinguishable, locally, from classical mixtures. That basis, the pointer basis, is the one monitored by the environment, typically position for macroscopic objects scattering photons or air molecules, which is why macroscopic superpositions of position are never observed directly.",
+     "equations": [
+      "\\rho\\ge0,\\quad \\mathrm{Tr}\\rho=1,\\qquad \\langle A\\rangle=\\mathrm{Tr}(\\rho A),\\qquad \\mathrm{Tr}\\rho^2\\le1",
+      "\\rho_S=\\mathrm{Tr}_E\\,|\\Psi_{SE}\\rangle\\langle\\Psi_{SE}|"
+     ]
+    },
+    {
+     "heading": "Lindblad master equation",
+     "body": "Under assumptions of weak coupling, short environmental memory (Markovianity) and factorised initial conditions, reduced dynamics takes Lindblad form: unitary evolution from an effective Hamiltonian plus dissipative terms built from jump operators $L_k$, each representing an environmental channel such as photon emission or dephasing. The form guarantees complete positivity, so probabilities remain sensible even for entangled inputs, which phenomenological damping terms added by hand may violate. Amplitude damping describes energy relaxation with timescale $T_1$; pure dephasing destroys phase coherence with timescale $T_2$ without energy loss, and generally $T_2\\le2T_1$. Fitting measured $T_1$ and $T_2$ to Lindblad models is daily practice in quantum hardware, and deviations diagnose non-Markovian memory or extra noise channels. Strong coupling or structured environments require more general methods, such as influence functionals or hierarchical equations.",
+     "equations": [
+      "\\dot\\rho=-\\frac{i}{\\hbar}[H,\\rho]+\\sum_k\\left(L_k\\rho L_k^\\dagger-\\tfrac12\\{L_k^\\dagger L_k,\\rho\\}\\right)"
+     ]
+    },
+    {
+     "heading": "Decoherence timescales and pointer states",
+     "body": "Decoherence rates grow with system size and environmental monitoring strength. A dust grain in air decoheres in position almost instantly on any human timescale; a well-isolated superconducting qubit or trapped ion can preserve coherence for milliseconds to seconds, the central engineering metric of quantum technology. Pointer states are those least disturbed by monitoring: coherent states for a harmonic oscillator coupled through position, energy eigenstates for pure dephasing in that basis, localised wavepackets for macroscopic bodies. Einselection, environment-induced superselection, explains the emergence of classical alternatives and stable records. It does not, by itself, select which single outcome occurs in an individual run; interpretations differ on that point, from collapse models adding new dynamics, to many-worlds branching, to QBist or relational accounts. Decoherence explains why interference between outcomes is unobservable, not why one outcome is experienced.",
+     "equations": [
+      "\\rho_{01}(t)=\\rho_{01}(0)e^{-\\Gamma t}\\quad\\text{(pure dephasing)},\\qquad T_2=1/\\Gamma"
+     ]
+    },
+    {
+     "heading": "Measurement models",
+     "body": "An ideal measurement interaction entangles system eigenstates with distinct apparatus pointer states; including the wider environment decoheres the apparatus superposition, leaving an effective mixture of outcome branches with Born-rule weights, each branch containing consistent records. Weak measurements, continuous monitoring and quantum trajectories refine this picture: conditioned on a measurement record, the state evolves stochastically, while averaging over records recovers Lindblad dynamics. These tools underpin feedback control, error correction syndrome extraction, and tests of collapse models. Safety and practicality matter in laboratory realisations: cryogenics, lasers and radiation sources used in quantum-optics and qubit experiments require standard laboratory controls, and reported coherence times must state conditions. The open-system framework thus connects foundational questions to engineering: controlling decoherence is what makes quantum devices possible at all.",
+     "equations": [
+      "|\\psi\\rangle|a_0\\rangle\\to\\sum_i c_i|i\\rangle|a_i\\rangle,\\qquad p_i=|c_i|^2"
+     ]
+    }
+   ],
+   "regime": "Lindblad dynamics assumes weak coupling, Markovian environment with short memory, and initially factorised system-environment state. It breaks down for strong coupling, structured reservoirs with long memory, or initial correlations; non-Markovian methods are then needed. Decoherence explains suppression of interference, not single-outcome selection.",
+   "workedExample": {
+    "prompt": "A qubit undergoes pure dephasing at rate $\\Gamma=1.0\\times10^6\\ \\mathrm{s^{-1}}$, starting in $(|0\\rangle+|1\\rangle)/\\sqrt2$. Find $\\rho_{01}$ and purity after $t=1.0\\ \\mu\\mathrm{s}$.",
+    "solution": "Initially $\\rho_{01}=1/2$. After $\\Gamma t=1$, $\\rho_{01}=0.5e^{-1}=0.184$. Diagonal elements remain $1/2$, so purity $\\mathrm{Tr}\\rho^2=1/2+2|\\rho_{01}|^2=0.5+0.068=0.568$, down from $1$ toward the maximally mixed value $1/2$.",
+    "answer": "$\\rho_{01}\\approx0.184$, purity $\\approx0.568$."
+   },
+   "commonErrors": [
+    "Claiming decoherence alone explains why one outcome occurs; it explains unobservable interference between outcomes.",
+    "Adding damping terms that violate complete positivity, giving negative probabilities for entangled inputs.",
+    "Confusing $T_1$ energy relaxation with $T_2$ dephasing, or ignoring the bound $T_2\\le2T_1$."
+   ],
+   "cards": [
+    {
+     "q": "Density matrix conditions?",
+     "a": "$\\rho\\ge0$, $\\mathrm{Tr}\\rho=1$; expectations $\\langle A\\rangle=\\mathrm{Tr}(\\rho A)$.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Purity meaning?",
+     "a": "$\\mathrm{Tr}\\rho^2=1$ for pure states, less for mixed; minimum $1/d$ in dimension $d$.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Reduced density matrix obtained how?",
+     "a": "Trace over environment degrees of freedom; contains all local measurement predictions.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Lindblad equation structure?",
+     "a": "Hamiltonian commutator plus jump-operator dissipators $L\\rho L^\\dagger-\\tfrac12\\{L^\\dagger L,\\rho\\}$.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Why Lindblad form matters?",
+     "a": "It guarantees complete positivity under Markovian weak-coupling assumptions.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "$T_1$ versus $T_2$?",
+     "a": "$T_1$: energy relaxation time. $T_2$: phase-coherence (dephasing) time, with $T_2\\le2T_1$.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Pointer states are what?",
+     "a": "States least disturbed by environmental monitoring; classical-like alternatives selected by einselection.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "What decoherence does not solve?",
+     "a": "Selection of a single outcome in an individual run; interpretations or collapse models address that separately.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pure dephasing of a qubit leaves unchanged:",
+     "options": [
+      "Off-diagonal elements of the matrix",
+      "Phase coherence between basis states",
+      "Diagonal elements of the density matrix",
+      "Purity of the quantum state itself"
+     ],
+     "answerIndex": 2,
+     "explanation": "Dephasing decays $\\rho_{01}$ while populations stay fixed.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Lindblad form guarantees dynamics is:",
+     "options": [
+      "Valid for arbitrarily strong coupling",
+      "Independent of the environment entirely",
+      "Unitary for the reduced system alone",
+      "Completely positive and trace preserving"
+     ],
+     "answerIndex": 3,
+     "explanation": "Complete positivity is the key structural guarantee.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Starting pure, purity $\\mathrm{Tr}\\rho^2$ under decoherence:",
+     "options": [
+      "Decreases from one toward mixed values",
+      "Stays exactly one for open systems",
+      "Becomes negative at long times",
+      "Increases above one as coherence decays"
+     ],
+     "answerIndex": 0,
+     "explanation": "Mixing reduces purity; it cannot exceed one.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    },
+    {
+     "q": "Pointer basis is selected by:",
+     "options": [
+      "Classical mechanics in the large-mass limit",
+      "The system-environment interaction form",
+      "The system's energy spectrum alone always",
+      "The observer's preferred measurement choice"
+     ],
+     "answerIndex": 1,
+     "explanation": "Monitoring interaction determines which states are stable.",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Markovian approximation assumes environment memory is:",
+     "options": [
+      "Short compared with system evolution times",
+      "Absent because coupling is exactly zero",
+      "Equal to the system coherence time",
+      "Infinite, storing all past information"
+     ],
+     "answerIndex": 0,
+     "explanation": "Short bath correlation time justifies time-local Lindblad dynamics.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "q": "Decoherence explains suppression of interference but not:",
+     "options": [
+      "Why macroscopic superpositions are unseen",
+      "Why off-diagonal density elements decay",
+      "Why records appear stable and classical",
+      "Why one single outcome is experienced"
+     ],
+     "answerIndex": 3,
+     "explanation": "Outcome selection remains interpretation-dependent.",
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "simulation",
+     "title": "Dephasing dynamics",
+     "prompt": "Numerically evolve a qubit density matrix under pure dephasing and print purity versus time, verifying the analytic result.",
+     "solution": "$\\rho_{01}(t)=0.5e^{-\\Gamma t}$, purity $0.5+0.5e^{-2\\Gamma t}$, decaying from $1$ to $0.5$.",
+     "rubric": "Numerical curve matches analytic purity; limits correct.",
+     "code": "import numpy as np\nGamma=1.0\nfor t in [0,0.5,1,2,5]:\n    r01=0.5*np.exp(-Gamma*t)\n    print(t, round(float(r01),4), round(float(0.5+2*r01**2),4))",
+     "sourceRefs": [
+      {
+       "id": "nielsen-chuang",
+       "locator": "ch. 1-4 and ch. 10"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Amplitude damping",
+     "prompt": "Write jump operator for qubit energy relaxation and state how populations evolve.",
+     "solution": "$L=\\sqrt{\\gamma}\\,|0\\rangle\\langle1|$; excited population decays as $e^{-\\gamma t}$, ground population grows correspondingly, coherence decays as $e^{-\\gamma t/2}$.",
+     "rubric": "Jump operator, population and coherence rates all correct.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "approximation methods, scattering and relativistic chapters"
+      }
+     ]
+    },
+    {
+     "kind": "problem",
+     "title": "Measurement model",
+     "prompt": "Describe measurement as entanglement plus decoherence for a two-outcome system, identifying where Born weights appear.",
+     "solution": "Interaction maps $\\sum c_i|i\\rangle|a_0\\rangle$ to $\\sum c_i|i\\rangle|a_i\\rangle$; environmental decoherence suppresses branch interference, leaving effective mixture with weights $|c_i|^2$.",
+     "rubric": "Entanglement step, decoherence step and Born weights distinguished.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "townsend",
+       "locator": "spin, entanglement and approximation chapters"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Decoherence of a qubit",
+    "description": "Off-diagonal density-matrix element and purity decaying with time under pure dephasing",
+    "spec": "x: Gamma t; y: rho01/(1/2)=exp(-x) and purity=0.5+0.5 exp(-2x)"
+   },
+   "codeExercise": {
+    "title": "Simulate pure dephasing",
+    "prompt": "Write Python to compute $\\rho_{01}(t)=0.5e^{-\\Gamma t}$ and purity $0.5+2\\rho_{01}^2$ for $\\Gamma t=0,0.5,1,2,5$, printing both.",
+    "starter": "import numpy as np\nfor gt in [0,0.5,1,2,5]:\n    # compute rho01 and purity\n    pass\n",
+    "expected": "rho01: 0.5, 0.3033, 0.1839, 0.0677, 0.0034; purity: 1.0, 0.6839, 0.5677, 0.5092, 0.5000"
+   },
+   "sources": [
+    {
+     "id": "nielsen-chuang",
+     "locator": "ch. 1-4 and ch. 10"
+    },
+    {
+     "id": "sakurai-napolitano",
+     "locator": "approximation methods, scattering and relativistic chapters"
+    },
+    {
+     "id": "townsend",
+     "locator": "spin, entanglement and approximation chapters"
+    }
+   ]
+  }
+ ]
+}

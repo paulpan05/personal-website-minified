@@ -4,6 +4,7 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -26,7 +27,9 @@ export async function GET(): Promise<Response> {
         ? 'Writing'
         : isApologeticsHost(host)
           ? 'Apologetics'
-          : isTravelHost(host)
+          : isPhysicsHost(host)
+            ? 'Physics'
+            : isTravelHost(host)
             ? 'Travel'
             : isStudyHost(host)
               ? 'Study Hub'
