@@ -85,6 +85,22 @@ test("entry-lands narration speaks caution headings; manifest is new-format", ()
 		const titles = entry.chapters.map((c) => c.title);
 		expect(titles, entry.unitId).toContain("What your friend might say");
 		expect(titles, entry.unitId).toContain("Where this lands");
+		// Argument diagram: every lecture carries its connections
+		// table slide (connection / relation / alternative) and
+		// objection compare chapters (slides inventory Dec 31).
+		expect(
+			titles.some((t) => t.startsWith("Connections and alternatives")),
+			entry.unitId,
+		).toBe(true);
+		expect(
+			titles.filter((t) => t.startsWith("Objection:")).length,
+			entry.unitId,
+		).toBeGreaterThanOrEqual(3);
+		for (const chapter of entry.chapters) {
+			expect(chapter.title, entry.unitId).not.toMatch(
+				/AI-drafted|AI-generated|owner-reviewed/i,
+			);
+		}
 	}
 	// No claim-status label suffixes in chapter titles (label
 	// system removed Dec 30, 2026): no badge text may ride along
@@ -101,11 +117,12 @@ test("entry-lands narration speaks caution headings; manifest is new-format", ()
 	}
 });
 
-test("lecture generator: disclosure, positive case first, spoken connections/bibliography", () => {
+test("lecture generator: no disclaimer, positive case first, spoken connections/bibliography", () => {
 	// The generator is a script, not an importable module; pin
 	// its audit-fix contract in source (generated-output counts
-	// are verified by running it for all units). Disclosure on
-	// the title slide and as closing narration, biblical case
+	// are verified by running it for all units). No AI-drafted
+	// disclaimer anywhere (owner correction Dec 31, 2026),
+	// biblical case
 	// and evidence before objections, no universal boilerplate
 	// roadmap, connections as complete sentences, bibliography
 	// metadata kept on the slide instead of spoken.
@@ -113,9 +130,8 @@ test("lecture generator: disclosure, positive case first, spoken connections/bib
 		"scripts/apologetics-lecture-scripts.mjs",
 		"utf8",
 	);
-	expect(src).toContain(
-		"This lecture was AI-drafted under stated criteria.",
-	);
+	expect(src).not.toMatch(/AI-drafted|AI-generated/i);
+	expect(src).not.toContain("LECTURE_DISCLOSURE");
 	expect(src).not.toContain("owner-reviewed");
 	expect(src).not.toContain("Here is the short version first");
 	const order = src.slice(src.indexOf("LECTURE_SECTION_ORDER"));
@@ -438,4 +454,62 @@ test("lecture player: video, captions, transcript, no audio-only", async ({
 	expect(overflow.doc).toBeLessThanOrEqual(1);
 	expect(overflow.right).toBeLessThanOrEqual(1);
 	expect(overflow.left).toBeLessThanOrEqual(1);
+});
+
+test("lecture player timing: duration, speed, chapter seek, resume, progress", async ({
+	page,
+}) => {
+	// Mirror of the Study lecture player's timing form (owner
+	// Dec 31, 2026): exact duration, speed control, chapter
+	// seek writing ?chapter=, resume offer from saved progress,
+	// and progress/watched state.
+	const src = readFileSync(
+		"src/components/Apologetics/LecturePlayer.tsx",
+		"utf8",
+	);
+	expect(src).toContain("lecture-progress");
+	expect(src).toContain("Resume at");
+	expect(src).toContain("playbackRate");
+	expect(src).toContain("chapter");
+	expect(src).not.toMatch(/AI-drafted|AI-generated/i);
+
+	await page.setViewportSize({ width: 390, height: 844 });
+	// Seed saved progress (120s, 1.5x) before load.
+	await page.addInitScript((unitId) => {
+		window.localStorage.setItem(
+			`study-draft:lecture-progress:apologetics:${unitId}:`,
+			JSON.stringify({
+				payload: { positionSec: 120, completed: false, speed: 1.5 },
+				updatedAt: new Date().toISOString(),
+			}),
+		);
+	}, PILOT.unitId);
+	await page.goto(`/apologetics/${PILOT.unitId}`);
+	// Exact duration (m:ss), not "About N minutes".
+	const mins = Math.floor(PILOT.durationSec / 60);
+	const secs = String(PILOT.durationSec % 60).padStart(2, "0");
+	await expect(
+		page.getByText(`${mins}:${secs}`, { exact: false }).first(),
+	).toBeVisible();
+	await expect(page.getByText(/About \d+ minutes/)).toHaveCount(0);
+	// Speed control restored to saved 1.5x.
+	const speed = page.getByLabel(/Speed/);
+	await expect(speed).toBeVisible();
+	await expect(speed).toHaveValue("1.5");
+	// Resume offer + progress line from saved position.
+	await expect(
+		page.getByRole("button", { name: /Resume at 2:00/ }),
+	).toBeVisible();
+	await expect(page.getByText(/Progress 2:00 \//)).toBeVisible();
+	await expect(page.getByText(/AI-drafted|AI-generated/i)).toHaveCount(0);
+	// Chapter seek writes ?chapter= for share/refresh restore.
+	await page.getByText("Jump to a part").click();
+	const chapter = PILOT.chapters[2];
+	await page
+		.getByRole("button", { name: new RegExp(chapter.title.slice(0, 24)) })
+		.first()
+		.click();
+	await expect
+		.poll(() => new URL(page.url()).searchParams.get("chapter"))
+		.toBe(String(Math.floor(chapter.startSec)));
 });

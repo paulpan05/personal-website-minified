@@ -95,6 +95,43 @@
   }
 }
 
+// Lecture timing controls, mirroring the Study lecture player.
+.apologetics-lecture-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.apologetics-lecture-speed {
+  font-family: $font-meta;
+  font-size: 0.85rem;
+  color: $dim;
+
+  select {
+    min-height: 44px;
+    font-family: $font-meta;
+  }
+}
+
+.apologetics-lecture-resume {
+  margin: 0 0 0.75rem;
+
+  button {
+    font-family: $font-meta;
+    font-size: 0.85rem;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    border: 1px solid $teal;
+    border-radius: $pill;
+    background-color: $teal-bg;
+    color: $text;
+    cursor: pointer;
+  }
+}
+
 .apologetics-video {
   width: 100%;
   max-width: 100%;

@@ -15,9 +15,7 @@
  *
  * Slides are derived ONLY from unit content — no new claims:
  *   title slide (question as subtitle, summary/sections/reading
- *   cards, AI-drafted disclosure in the summary card and as the
- *   closing narration sentence so standalone audio/video carries
- *   it), entry short-answer/friend opening (positive
+ *   cards), entry short-answer/friend opening (positive
  *   case first), then section slides
  *   in lecture order — biblical case and evidence (the positive
  *   case) before the extended objections, then traditions,
@@ -297,14 +295,6 @@ function asSentence(text) {
   return /[.!?…]["”’)]?$/.test(s) ? s : `${s}.`
 }
 
-/**
- * AI-drafted disclosure carried by every lecture itself: on the
- * title slide (summary card) and as the closing narration
- * sentence, so a standalone audio/video file is not separated
- * from the disclosure the unit page shows.
- */
-const LECTURE_DISCLOSURE =
-  'This lecture was AI-drafted under stated criteria.'
 
 /**
  * Lecture section order: the positive case (what the Bible says,
@@ -655,7 +645,7 @@ function buildLectureSpec(unit) {
     items: [
       [
         'SUMMARY',
-        `${condense(unit.summary, 210)} ${LECTURE_DISCLOSURE}`,
+        condense(unit.summary, 210),
       ],
       [
         'SECTIONS',
@@ -689,8 +679,11 @@ function buildLectureSpec(unit) {
         orientationNarration(unit),
       ]
       // Short summaries can leave title narration under the
-      // gate's 40-word floor; speak the disclosure then too.
-      if (parts.join(' ').split(/\s+/).length < 45) parts.push(LECTURE_DISCLOSURE)
+      // gate's 40-word floor; add the orientation then too.
+      if (parts.join(' ').split(/\s+/).length < 45)
+        parts.push(
+          'We will make the positive case first, then answer the strongest objections honestly and with gentleness.',
+        )
       return parts.join(' ')
     })(),
   })
@@ -907,9 +900,10 @@ function buildLectureSpec(unit) {
       asSentence(spokenBibliography(s.note)),
     ].join(' '),
   )
-  const sourceWords =
-    sourceNarration.reduce((a, t) => a + wordCount(t), 0) +
-    wordCount(LECTURE_DISCLOSURE)
+  const sourceWords = sourceNarration.reduce(
+    (a, t) => a + wordCount(t),
+    0,
+  )
   const pages = Math.max(
     1,
     Math.ceil(unit.sources.length / 8),
@@ -935,11 +929,6 @@ function buildLectureSpec(unit) {
     if (wordCount(narration) < 40) {
       // Short reading notes: add derived unit context, no new claims.
       narration += ` These are the sources behind this unit, ${clean(unit.title)}. Read them slowly, check the passages in context, and bring your questions to a fellow Christian you trust.`
-    }
-    if (p === pages - 1) {
-      // Closing narration sentence: the disclosure travels with
-      // the standalone audio/video, not only the unit page.
-      narration += ` ${LECTURE_DISCLOSURE}`
     }
     sourceAt += pageSizes[p]
     if (wordCount(narration) > 250 || wordCount(narration) < 40) {

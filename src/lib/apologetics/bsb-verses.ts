@@ -18,9 +18,9 @@ export const BSB_META = {
   retrieved: "2026-12-31",
   sourceSha256: "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
   attribution: "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.",
-  citedRefs: 1689,
-  uniqueLocators: 474,
-  uniqueVerses: 1597,
+  citedRefs: 1702,
+  uniqueLocators: 480,
+  uniqueVerses: 1610,
   omittedVerses: 2,
 } as const
 
@@ -193,6 +193,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Joshua 11:23": "So Joshua took the entire land, in keeping with all that the LORD had spoken to Moses. And Joshua gave it as an inheritance to Israel according to the allotments to their tribes. Then the land had rest from war.",
  "Joshua 13:1": "Now Joshua was old and well along in years, and the LORD said to him, “You are old and well along in years, but very much of the land remains to be possessed.",
  "Joshua 13:2": "This is the land that remains: All the territory of the Philistines and the Geshurites,",
+ "Joshua 13:3": "from the Shihor east of Egypt to the territory of Ekron on the north (considered to be Canaanite territory)—that of the five Philistine rulers of Gaza, Ashdod, Ashkelon, Gath, and Ekron, as well as that of the Avvites;",
  "Joshua 24:14": "Now, therefore, fear the LORD and serve Him in sincerity and truth; cast aside the gods your fathers served beyond the Euphrates and in Egypt, and serve the LORD.",
  "Joshua 24:15": "But if it is unpleasing in your sight to serve the LORD, then choose for yourselves this day whom you will serve, whether the gods your fathers served beyond the Euphrates, or the gods of the Amorites in whose land you are living. As for me and my house, we will serve the LORD!”",
  "Judges 1:27": "At that time Manasseh failed to drive out the inhabitants of Beth-shean, Taanach, Dor, Ibleam, Megiddo, and their villages; for the Canaanites were determined to dwell in that land.",
@@ -386,7 +387,13 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Isaiah 2:2": "In the last days the mountain of the house of the LORD will be established as the chief of the mountains; it will be raised above the hills, and all nations will stream to it.",
  "Isaiah 2:3": "And many peoples will come and say: “Come, let us go up to the mountain of the LORD, to the house of the God of Jacob. He will teach us His ways so that we may walk in His paths.” For the law will go forth from Zion, and the word of the LORD from Jerusalem.",
  "Isaiah 2:4": "Then He will judge between the nations and arbitrate for many peoples. They will beat their swords into plowshares and their spears into pruning hooks. Nation will no longer take up the sword against nation, nor train anymore for war.",
+ "Isaiah 7:10": "Again the LORD spoke to Ahaz, saying,",
+ "Isaiah 7:11": "“Ask for a sign from the LORD your God, whether from the depths of Sheol or the heights of heaven.”",
+ "Isaiah 7:12": "But Ahaz replied, “I will not ask; I will not test the LORD.”",
+ "Isaiah 7:13": "Then Isaiah said, “Hear now, O house of David! Is it not enough to try the patience of men? Will you try the patience of my God as well?",
  "Isaiah 7:14": "Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel.",
+ "Isaiah 7:15": "By the time He knows enough to reject evil and choose good, He will be eating curds and honey.",
+ "Isaiah 7:16": "For before the boy knows enough to reject evil and choose good, the land of the two kings you dread will be laid waste.",
  "Isaiah 11:6": "The wolf will live with the lamb, and the leopard will lie down with the goat; the calf and young lion and fatling will be together, and a little child will lead them.",
  "Isaiah 11:7": "The cow will graze with the bear, their young will lie down together, and the lion will eat straw like the ox.",
  "Isaiah 11:8": "The infant will play by the cobra’s den, and the toddler will reach into the viper’s nest.",
@@ -419,6 +426,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Isaiah 45:15": "Truly You are a God who hides Himself, O God of Israel, the Savior.",
  "Isaiah 45:23": "By Myself I have sworn; truth has gone out from My mouth, a word that will not be revoked: Every knee will bow before Me, every tongue will swear allegiance.",
  "Isaiah 46:9": "Remember what happened long ago, for I am God, and there is no other; I am God, and there is none like Me.",
+ "Isaiah 49:3": "He said to Me, “You are My Servant, Israel, in whom I will display My glory.”",
  "Isaiah 52:13": "Behold, My Servant will prosper; He will be raised and lifted up and highly exalted.",
  "Isaiah 52:14": "Just as many were appalled at Him—His appearance was disfigured beyond that of any man, and His form was marred beyond human likeness—",
  "Isaiah 52:15": "so He will sprinkle many nations. Kings will shut their mouths because of Him. For they will see what they have not been told, and they will understand what they have not heard.",
@@ -458,6 +466,7 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Ezekiel 36:27": "And I will put My Spirit within you and cause you to walk in My statutes and to carefully observe My ordinances.",
  "Daniel 7:13": "In my vision in the night I continued to watch, and I saw One like the Son of Man coming with the clouds of heaven. He approached the Ancient of Days and was led into His presence.",
  "Daniel 7:14": "And He was given dominion, glory, and kingship, that the people of every nation and language should serve Him. His dominion is an everlasting dominion that will not pass away, and His kingdom is one that will never be destroyed.",
+ "Daniel 7:27": "Then the sovereignty, dominion, and greatness of the kingdoms under all of heaven will be given to the people, the saints of the Most High. His kingdom will be an everlasting kingdom, and all rulers will serve and obey Him.’",
  "Hosea 11:1": "When Israel was a child, I loved him, and out of Egypt I called My son.",
  "Jonah 4:11": "So should I not care about the great city of Nineveh, which has more than 120,000 people who cannot tell their right hand from their left, and many cattle as well?”",
  "Micah 5:2": "But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel—One whose origins are of old, from the days of eternity.",
@@ -622,6 +631,10 @@ export const BSB_VERSES: Record<string, string | null> = {
  "Matthew 27:48": "One of them quickly ran and brought a sponge. He filled it with sour wine, put it on a reed, and held it up for Jesus to drink.",
  "Matthew 27:49": "But the others said, “Leave Him alone. Let us see if Elijah comes to save Him.”",
  "Matthew 27:50": "When Jesus had cried out again in a loud voice, He yielded up His spirit.",
+ "Matthew 27:57": "When it was evening, there came a rich man from Arimathea named Joseph, who himself was a disciple of Jesus.",
+ "Matthew 27:58": "He went to Pilate to ask for the body of Jesus, and Pilate ordered that it be given to him.",
+ "Matthew 27:59": "So Joseph took the body, wrapped it in a clean linen cloth,",
+ "Matthew 27:60": "and placed it in his own new tomb that he had cut into the rock. Then he rolled a great stone across the entrance to the tomb and went away.",
  "Matthew 28:2": "Suddenly there was a great earthquake, for an angel of the Lord descended from heaven, rolled away the stone, and sat on it.",
  "Matthew 28:3": "His appearance was like lightning, and his clothes were white as snow.",
  "Matthew 28:4": "The guards trembled in fear of him and became like dead men.",
@@ -2269,6 +2282,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Daniel 7:13",
   "Daniel 7:14"
  ],
+ "Daniel 7:27": [
+  "Daniel 7:27"
+ ],
  "Deuteronomy 10:12-13": [
   "Deuteronomy 10:12",
   "Deuteronomy 10:13"
@@ -2928,6 +2944,9 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Isaiah 46:9": [
   "Isaiah 46:9"
  ],
+ "Isaiah 49:3": [
+  "Isaiah 49:3"
+ ],
  "Isaiah 52:13-53:12": [
   "Isaiah 52:13",
   "Isaiah 52:14",
@@ -2959,6 +2978,22 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Isaiah 53:7",
   "Isaiah 53:8",
   "Isaiah 53:9"
+ ],
+ "Isaiah 53:8-12": [
+  "Isaiah 53:8",
+  "Isaiah 53:9",
+  "Isaiah 53:10",
+  "Isaiah 53:11",
+  "Isaiah 53:12"
+ ],
+ "Isaiah 7:10-16": [
+  "Isaiah 7:10",
+  "Isaiah 7:11",
+  "Isaiah 7:12",
+  "Isaiah 7:13",
+  "Isaiah 7:14",
+  "Isaiah 7:15",
+  "Isaiah 7:16"
  ],
  "Isaiah 7:14": [
   "Isaiah 7:14"
@@ -3459,6 +3494,11 @@ export const BSB_LOCATORS: Record<string, string[]> = {
  "Joshua 13:1-2": [
   "Joshua 13:1",
   "Joshua 13:2"
+ ],
+ "Joshua 13:1-3": [
+  "Joshua 13:1",
+  "Joshua 13:2",
+  "Joshua 13:3"
  ],
  "Joshua 24:14-15": [
   "Joshua 24:14",
@@ -4108,6 +4148,12 @@ export const BSB_LOCATORS: Record<string, string[]> = {
   "Matthew 27:48",
   "Matthew 27:49",
   "Matthew 27:50"
+ ],
+ "Matthew 27:57-60": [
+  "Matthew 27:57",
+  "Matthew 27:58",
+  "Matthew 27:59",
+  "Matthew 27:60"
  ],
  "Matthew 28:11-15": [
   "Matthew 28:11",
