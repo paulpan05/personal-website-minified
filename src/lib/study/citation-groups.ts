@@ -50,6 +50,12 @@ import {
   QUIZ as DISTRIBUTED_QUIZ,
   UNITS as DISTRIBUTED_UNITS,
 } from '@/lib/study/distributed-deep/content'
+import {
+  CARDS as AGENTIC_CARDS,
+  PRACTICE as AGENTIC_PRACTICE,
+  QUIZ as AGENTIC_QUIZ,
+  UNITS as AGENTIC_UNITS,
+} from '@/lib/study/agentic-engineering/content'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/tracks'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
@@ -125,6 +131,10 @@ export function citationGroups(): CitationGroup[] {
     { name: 'distributed-deep quiz', items: items('distributed-deep', 'quiz', DISTRIBUTED_QUIZ) },
     { name: 'distributed-deep exercises', items: items('distributed-deep', 'exercise', DISTRIBUTED_EXERCISES) },
     { name: 'distributed-deep prompts', items: items('distributed-deep', 'prompt', DISTRIBUTED_PRACTICE) },
+    { name: 'agentic-engineering bullets', items: bullets('agentic-engineering', AGENTIC_UNITS) },
+    { name: 'agentic-engineering cards', items: items('agentic-engineering', 'card', AGENTIC_CARDS) },
+    { name: 'agentic-engineering quiz', items: items('agentic-engineering', 'quiz', AGENTIC_QUIZ) },
+    { name: 'agentic-engineering prompts', items: items('agentic-engineering', 'prompt', AGENTIC_PRACTICE) },
     { name: 'gpu-platform cards', items: items('gpu-platform', 'card', GPU_PLATFORM_CARDS) },
     { name: 'gpu-platform quiz', items: items('gpu-platform', 'quiz', GPU_PLATFORM_QUIZ) },
     { name: 'library cards', items: items('library', 'card', LIBRARY_CARDS) },

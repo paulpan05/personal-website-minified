@@ -138,6 +138,18 @@ export const SECTION_REGISTRY = [
       'Production reliability and cost engineering: SLOs (service-level objectives) and error budgets, observability, capacity, overload, incidents, and cloud cost. Based on Google\'s SRE books and other named sources, with vendor-adjacent sources labeled as such. Normal and Accelerated plans, flashcards, quiz, and practice you judge yourself against a scoring rubric.',
   },
   {
+    id: 'agentic-engineering',
+    label: 'Agentic Engineering',
+    navLabel: 'Agentic Engineering',
+    route: '/agentic-engineering',
+    practiceKinds: ['rubric'],
+    lectureSectionId: 'agentic-engineering',
+    navGroup: 'Engineering',
+    unitCodePrefix: 'AE',
+    blurb:
+      'How human work changes when AI agents do a large share of execution — harness design, context, delegation, parallel agents, automation, verification, security, and economics, across research, writing, operations, and ministry/community work, not only software. Evidence-strength labels on every quantitative claim; vendor-authored studies labelled, never neutral proof. Normal and Accelerated plans, flashcards, quiz, lecture videos in Short and Deep-dive tiers, and practice you judge yourself against a scoring rubric.',
+  },
+  {
     id: 'distributed-deep',
     label: 'Distributed Deep',
     navLabel: 'Distributed Deep',

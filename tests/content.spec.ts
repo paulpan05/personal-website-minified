@@ -67,6 +67,13 @@ import {
 } from "../src/lib/study/reliability/content";
 import { RELIABILITY_RUBRICS } from "../src/lib/study/reliability/rubrics";
 import {
+	AGENTIC_RUBRICS,
+	CARDS as AGENTIC_CARDS,
+	PRACTICE as AGENTIC_PRACTICE,
+	QUIZ as AGENTIC_QUIZ,
+	UNITS as AGENTIC_UNITS,
+} from "../src/lib/study/agentic-engineering/content";
+import {
 	CARDS as DISTRIBUTED_CARDS,
 	DISTRIBUTED_EXERCISES,
 	PRACTICE as DISTRIBUTED_PRACTICE,
@@ -210,6 +217,7 @@ test("source lists dedupe without duplicate keys in every section", () => {
 		["mobile", MOBILE_UNITS],
 		["reliability", RELIABILITY_UNITS],
 		["distributed-deep", DISTRIBUTED_UNITS],
+		["agentic-engineering", AGENTIC_UNITS],
 	];
 	for (const [name, units] of sections) {
 		const deduped = dedupeSources(units.flatMap((u) => u.sources));
@@ -989,6 +997,39 @@ test("distributed-deep content integrity: units, plans, mixed practice, caveats"
 	).toBe("/distributed-deep/practice/distributed-ex-paxos-simulation");
 });
 
+test("agentic engineering content integrity: 18 units, plans, evidence labels, absence gates", () => {
+	unique(AGENTIC_UNITS.map((u) => u.id), "agentic units");
+	unique(AGENTIC_CARDS.map((c) => c.id), "agentic cards");
+	unique(AGENTIC_QUIZ.map((q) => q.id), "agentic quiz");
+	unique(AGENTIC_PRACTICE.map((p) => p.id), "agentic prompts");
+	expect(AGENTIC_UNITS).toHaveLength(18);
+	const normalHours = AGENTIC_UNITS.reduce((s, u) => s + u.hours, 0);
+	const accelHours = AGENTIC_UNITS.filter((u) => u.accelerated).reduce((s, u) => s + u.hours, 0);
+	expect(normalHours).toBeGreaterThanOrEqual(60);
+	expect(normalHours).toBeLessThanOrEqual(75);
+	expect(accelHours).toBeGreaterThanOrEqual(32);
+	expect(accelHours).toBeLessThanOrEqual(40);
+	const unitIds = new Set(AGENTIC_UNITS.map((u) => u.id));
+	for (const item of [...AGENTIC_CARDS, ...AGENTIC_QUIZ]) expect(unitIds.has(item.unitId), item.id).toBe(true);
+	for (const prompt of AGENTIC_PRACTICE) {
+		expect(unitIds.has(prompt.unitId ?? ""), prompt.id).toBe(true);
+		const rubric = AGENTIC_RUBRICS.find((r) => r.promptId === prompt.id);
+		expect(rubric, prompt.id).toBeTruthy();
+		expect(rubric!.criteria.reduce((s, c) => s + c.points, 0)).toBe(100);
+		const sections = new Set((prompt.answerSections ?? []).map((s) => s.id));
+		for (const c of rubric!.criteria) expect(sections.has(c.section), `${prompt.id}/${c.id}`).toBe(true);
+		for (const s of sections) expect(rubric!.modelAnswer[s], `${prompt.id}/${s}`).toBeTruthy();
+	}
+	// Evidence labels present; ministry no-evidence stated; absence
+	// gates: no owner case-study claims, no named-model price claims.
+	const allText = JSON.stringify([AGENTIC_UNITS, AGENTIC_CARDS, AGENTIC_QUIZ]);
+	for (const label of ["[RCT]", "[Field]", "[Survey]", "[Taxonomy]", "[Spec]", "[Benchmark]", "[Synthesis]"])
+		expect(allText, label).toContain(label);
+	const ministry = AGENTIC_UNITS.find((u) => u.id === "domain-operations-ministry")!;
+	expect(JSON.stringify(ministry)).toMatch(/no vetted/i);
+	expect(allText).not.toMatch(/owner'?s (own )?(setup|practice|experience)/i);
+});
+
 test("quiz banks carry no length/wording answer cue (F-38/F-39)", () => {
 	// Dec 30, 2026 external audits: correct option uniquely longest
 	// in 713/876 items whole-set. Every bank must stay under the
@@ -1003,6 +1044,7 @@ test("quiz banks carry no length/wording answer cue (F-38/F-39)", () => {
 		mobile: MOBILE_QUIZ,
 		reliability: RELIABILITY_QUIZ,
 		distributed: DISTRIBUTED_QUIZ,
+		"agentic-engineering": AGENTIC_QUIZ,
 		library: LIBRARY_QUIZ,
 		"gpu-platforms": GPU_PLATFORM_QUIZ,
 	};
