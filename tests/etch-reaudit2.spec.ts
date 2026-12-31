@@ -648,7 +648,19 @@ test("R8: code-side robots identical on both Etch hosts (asymmetry is dashboard-
 
 test("R11: one skip link + one main-content id; timeline ticks labelled; privacy spacing", async ({
 	request,
+	page,
 }) => {
+	// Client-rendered lesson/quiz mains carried duplicate ids the
+	// SSR count missed (Codex re-audit4): check after hydration.
+	for (const path of ["/etch", "/history/printing-press", "/quiz"]) {
+		await page.goto(path);
+		await page.waitForLoadState("networkidle").catch(() => {});
+		const counts = await page.evaluate(() => ({
+			links: document.querySelectorAll('a[href="#main-content"]').length,
+			ids: document.querySelectorAll("#main-content").length,
+		}));
+		expect(counts, `rendered ${path}`).toEqual({ links: 1, ids: 1 });
+	}
 	for (const host of ETCH_HOSTS) {
 		for (const path of ["/", "/privacy", "/sign-in", "/finance", "/history/printing-press"]) {
 			const res = await request.get(`${ORIGIN}${path}`, { headers: { host } });

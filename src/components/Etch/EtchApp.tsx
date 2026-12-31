@@ -590,7 +590,7 @@ export function EtchLesson({
   }
 
   return (
-    <main className="etch-page etch-lesson" id="main-content" tabIndex={-1}>
+    <main className="etch-page etch-lesson">
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
@@ -887,7 +887,7 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
   const completeLabel = lesson ? 'Lesson quiz complete' : 'Daily quiz complete'
 
   return (
-    <main className="etch-page etch-quiz" id="main-content" tabIndex={-1}>
+    <main className="etch-page etch-quiz">
       <p>
         <Link href={homeHref} className="etch-back">
           ← Etch
