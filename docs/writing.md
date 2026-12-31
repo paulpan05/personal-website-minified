@@ -49,8 +49,9 @@ single source of truth, guards in `src/lib/study/host-guard.ts`.
   Google Cloud project needed. `/privacy` does serve on writing
   hosts (added Dec 30, 2026 audit fixes): a Writing-specific
   page — no account/data collection, no site-added analytics,
-  but Cloudflare edge bot-detection script + network-error
-  logging disclosed as verified in live HTML. Previews serve
+  but Cloudflare edge bot-detection script, network-error
+  logging, and Web Analytics beacon (cloudflareinsights,
+  browser-Accept requests only) disclosed as verified live. Previews serve
   the same page at `/writing/privacy` (preview `/privacy` is
   the shared auth-surface page).
 - **Noindex retained after publication** (indexing is still the

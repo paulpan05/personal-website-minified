@@ -57,7 +57,7 @@ export const SERIES_PUBLISHED_LABEL = "December 30, 2026";
  * free-access/dogfooder status stated plainly.
  */
 export const AGENT_DISCLOSURE =
-	"Disclosure: AI drafted this series on December 30, 2026, from my outlines and notes, at my direction, and I approved publishing it. Muse is the personal agent discussed here. I have free access to Muse as a dogfooder, which affects how much work I commission.";
+	"Disclosure: AI drafted this series on December 30, 2026, from my outlines and notes, at my direction, and I approved publishing it. Muse is the personal agent discussed here. I have free access to Muse as a dogfooder — I use it while it is still being developed — which affects how much work I commission.";
 
 export const WRITING_PIECES: WritingPiece[] = [
 
@@ -110,7 +110,7 @@ export const WRITING_PIECES: WritingPiece[] = [
 			{
 				heading: "The failures",
 				paragraphs: [
-					["Each failure below has its own piece, so I will only name it here. The ", { pieceSlug: "guardrails-experiment" }, " ran from December 23 to December 24; a log created on December 24 and seeded with three misses from that day, while the guards were active, recorded no catches. ", { pieceSlug: "deletion-on-inference" }, " is the deletion described at the start of this piece. ", { pieceSlug: "verification-gates" }, " covers automated checks that sampled too little, a citation check that proves a citation is present with a locator but not that the source supports the claim, and defects I caught myself. ", { pieceSlug: "orchestrating-other-agents" }, " covers repeated claims on December 24 that tools were unavailable when a wider search would have found them. ", { pieceSlug: "commissioning-vs-prompting" }, " covers the boundary mistakes: building that began from a brainstorming remark, and the pause that should not have happened."],
+					["Each failure below has its own piece, so I will only name it here. ", { pieceSlug: "guardrails-experiment" }, " ran from December 23 to December 24; a log created on December 24 and seeded with three misses from that day, while the guards were active, recorded no catches. ", { pieceSlug: "deletion-on-inference" }, " is the deletion described at the start of this piece. ", { pieceSlug: "verification-gates" }, " covers automated checks that sampled too little, a citation check that proves a citation is present with a locator but not that the source supports the claim, and defects I caught myself. ", { pieceSlug: "orchestrating-other-agents" }, " covers repeated claims on December 24 that tools were unavailable when a wider search would have found them. ", { pieceSlug: "commissioning-vs-prompting" }, " covers the boundary mistakes: building that began from a brainstorming remark, and the pause that should not have happened."],
 				],
 			},
 			{
