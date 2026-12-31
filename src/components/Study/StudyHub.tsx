@@ -210,6 +210,7 @@ export function StudyHubIntro() {
       cancelled = true
     }
   }, [])
+  if (signedIn === null) return null
   if (signedIn) {
     return (
       <p>
@@ -427,9 +428,11 @@ export default function StudyHub({
           <p className="study-unit-meta">
             Open a section, read today&apos;s first unit, then do its
             cards and practice.{' '}
-            {signedIn
-              ? 'Your progress syncs to your account.'
-              : 'Everything works signed out; progress is kept in this browser until you sign in.'}
+            {signedIn === null
+              ? 'Everything is open to browse and study.'
+              : signedIn
+                ? 'Your progress syncs to your account.'
+                : 'Everything works signed out; progress is kept in this browser until you sign in.'}
           </p>
         </article>
       )}
@@ -506,7 +509,7 @@ export default function StudyHub({
         </article>
       </div>
       <p className="study-callout">
-        {signedIn ? (
+        {signedIn === null ? null : signedIn ? (
           <>
             Signed in — progress syncs to your account across devices
             and domains.

@@ -350,15 +350,19 @@ test("hub copy is auth-aware in both session states", async ({ page }) => {
 		});
 		await route.fulfill({ response });
 	});
-	// Signed in: no sign-in prompt anywhere on the hub.
-	await page.route("**/api/auth/get-session", (route) =>
-		route.fulfill({
+	// Signed in, session check delayed: no signed-out prompt may
+	// flash while the session state is still unknown.
+	await page.route("**/api/auth/get-session", async (route) => {
+		await new Promise((r) => setTimeout(r, 1500));
+		await route.fulfill({
 			status: 200,
 			contentType: "application/json",
 			body: JSON.stringify({ user: { id: "u1" }, session: { id: "s1" } }),
-		}),
-	);
+		});
+	});
 	await page.goto(`${ORIGIN}/`);
+	await expect(page.getByText(/Signed out, your progress/)).toHaveCount(0);
+	await expect(page.getByText(/Signed out, progress stays/)).toHaveCount(0);
 	await expect(
 		page.getByText(/Signed in — your progress is saved to your account/),
 	).toBeVisible();
