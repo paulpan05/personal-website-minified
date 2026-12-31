@@ -1,0 +1,756 @@
+{
+ "id": "AS20",
+ "slug": "ice-giants-and-exoplanet-era-reclassification",
+ "title": "Ice giants and exoplanet-era reclassification",
+ "half": "astronomy",
+ "sectionId": "astronomy-b",
+ "sectionTitle": "Solar system and planetary",
+ "prereqs": [
+  "AS19"
+ ],
+ "accelerated": false,
+ "hours": 3.0,
+ "question": "Why are Uranus and Neptune a different class from Jupiter and Saturn, and why does that class matter so much for exoplanets?",
+ "summary": "Uranus and Neptune are ice giants: mostly water, ammonia, and methane compounds with modest hydrogen envelopes, tilted multipolar magnetic fields, and divergent heat flow. Their mass range is the most common exoplanet outcome, making them key templates.",
+ "entry": {
+  "invitation": "Uranus and Neptune look like smaller, bluer cousins of Jupiter, but inside they are built differently.",
+  "whyItMatters": "Instead of mostly hydrogen, they are mostly heavy compounds astronomers call ices. Planets of this size turn out to be the most common kind around other stars.",
+  "shortAnswer": "Uranus (14.5 Earth masses) and Neptune (17 Earth masses) contain only a few Earth masses of hydrogen-helium; the bulk is water, ammonia, and methane in hot, compressed fluid states, sometimes called ices by composition rather than temperature. Their magnetic fields are strongly tilted and offset, multipolar rather than dipolar, suggesting dynamos in a thin conducting shell of ionic water. Heat flow diverges: Neptune emits about 2.6 times absorbed sunlight, while Uranus emits barely more than it absorbs, possibly because its extreme 98-degree axial tilt records a giant impact that also stratified its interior and bottled up heat. Exoplanet surveys find Neptune-sized planets are abundant, so ice giants, long the least visited class, are now central templates for interpreting exoplanet mass, radius, and atmospheres. Because sub-Neptunes are among the most common inferred exoplanet outcomes, ice-giant physics scaled to warmer, closer orbits is now a population tool, and sending an orbiter to Uranus or Neptune would calibrate models used for thousands of exoplanets at once.",
+  "canSay": [
+   "Ice giants are mostly heavy compounds, not hydrogen and helium.",
+   "Tilted multipolar fields suggest shell dynamos in ionic water.",
+   "Neptune radiates internal heat strongly; Uranus barely does.",
+   "Neptune-sized planets are among the most common exoplanets."
+  ],
+  "shouldNotClaim": [
+   "That ice giants contain solid ice like frozen water on Earth.",
+   "That Uranus and Neptune are simply scaled-down Jupiters.",
+   "That exoplanet Neptune analogues share Uranus's exact composition."
+  ],
+  "whereThisLands": "The least-explored planet class in our system is the most common outcome elsewhere, which is why it now matters most."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Uranus and Neptune are dominated by water, ammonia, and methane compounds with minor H/He envelopes."
+  },
+  {
+   "id": "C02",
+   "claim": "Interior water at high pressure becomes ionic and possibly superionic, conducting electricity for dynamos."
+  },
+  {
+   "id": "C03",
+   "claim": "Tilted, offset, multipolar magnetic fields indicate dynamos in a relatively thin conducting shell."
+  },
+  {
+   "id": "C04",
+   "claim": "Neptune emits about 2.6 times absorbed solar power; Uranus emits close to absorbed power."
+  },
+  {
+   "id": "C05",
+   "claim": "Uranus's 98-degree axial tilt and ring/moon system record at least one giant impact."
+  },
+  {
+   "id": "C06",
+   "claim": "Mass-radius relations for ice giants are degenerate among rock, ice, and H/He mixtures."
+  },
+  {
+   "id": "C07",
+   "claim": "Neptune-sized exoplanets are abundant, making ice giants central population templates."
+  },
+  {
+   "id": "C08",
+   "claim": "Atmospheric methane absorption gives both planets blue-green colours; Neptune is more dynamic."
+  },
+  {
+   "id": "C09",
+   "claim": "Only Voyager 2 flybys in 1986 and 1989 had visited the ice giants as of the early 2020s."
+  },
+  {
+   "id": "C10",
+   "claim": "Internal heat differences may reflect composition gradients suppressing convection in Uranus."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "A different recipe: ices over gas",
+   "bullets": [
+    {
+     "text": "Formation models place Uranus and Neptune beyond the snow lines of water and other volatiles, where cores grew from ice-rich solids but reached critical mass too late, or in too depleted a disk, to capture massive hydrogen envelopes. The result is planets of 14.5 and 17 Earth masses with hydrogen-helium perhaps 10 to 20 percent by mass, versus over 90 percent for Jupiter.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on ice-giant composition"
+      }
+     ]
+    },
+    {
+     "text": "Inside, pressures reach hundreds of gigapascals and temperatures thousands of kelvin, so water, ammonia, and methane exist as hot dense fluids, not familiar ice. Laboratory and theoretical work indicates water becomes ionic, with mobile protons, and possibly superionic, where oxygen forms a lattice and hydrogen flows; both states conduct electricity.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on ionic and superionic water"
+      }
+     ]
+    },
+    {
+     "text": "Mean densities near 1.27 grams per cubic centimetre for Uranus and 1.64 for Neptune require substantial heavy material; Neptune's higher density implies a larger rock fraction or less hydrogen. Interior models trade rock, ice, and gas proportions against each other, and gravity data from single flybys leave wide degeneracies that an orbiter would narrow greatly.",
+     "claimIds": [
+      "C01",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on ice-giant composition"
+      }
+     ]
+    },
+    {
+     "text": "Methane in the upper atmosphere absorbs red light, giving both planets blue-green hues. Neptune shows dynamic dark spots and the fastest winds measured in the Solar System, up to about 600 metres per second, while Uranus appeared bland to Voyager 2 in 1986 near solstice, though later Hubble imaging shows evolving storms and seasonal change.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on ice-giant atmospheres and methane"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Magnetic fields and heat flow",
+   "bullets": [
+    {
+     "text": "Voyager 2 found magnetic fields tilted about 59 degrees at Uranus and 47 degrees at Neptune from spin axes, offset from planet centres by large fractions of a radius, with strong quadrupole components. Such geometry fits a dynamo operating in a thin shell of conducting ionic fluid rather than a deep central region like Jupiter's.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on ice-giant magnetic fields"
+      }
+     ]
+    },
+    {
+     "text": "Heat flow splits the pair: Neptune radiates about 2.6 times the solar power it absorbs, an internal flux near 0.43 watts per square metre, while Uranus emits only about 1.06 times absorbed, near the measurement floor. Two similar planets with very different cooling demands explanation, likely composition gradients or impact history suppressing convection in Uranus.",
+     "claimIds": [
+      "C04",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on ice-giant heat flow"
+      }
+     ]
+    },
+    {
+     "text": "Uranus rotates on its side, axial tilt 98 degrees, so each pole faces the Sun in turn over its 84-year orbit, and its rings and regular moons orbit in the tilted equatorial plane. A giant impact, or multiple impacts, is the standard explanation, which may also have created a composition gradient that traps internal heat.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Uranus axial tilt"
+      }
+     ]
+    },
+    {
+     "text": "Neptune's tilt is an unremarkable 28 degrees, its moon Triton orbits retrograde as a captured Kuiper belt object, and its weather is vigorous. The contrast warns against treating ice giants as twins: shared composition class, divergent histories, exactly the spread exoplanet populations should show.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on ice-giant heat flow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Mass-radius degeneracy, worked",
+   "bullets": [
+    {
+     "text": "Mass and radius alone cannot fix composition: a 17-Earth-mass planet with Neptune's radius can be modelled as rock-rich with a thick hydrogen envelope, ice-rich with little gas, or intermediate mixtures. Each option predicts different atmospheric metallicity and thermal evolution, so spectra and age are needed to break the degeneracy.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on mass-radius degeneracy"
+      }
+     ]
+    },
+    {
+     "text": "Exoplanet demographics elevate this class: radial-velocity and transit surveys find Neptune-mass and sub-Neptune planets are among the most common outcomes, far more abundant than Jupiter analogues. The radius valley near 1.5 to 2 Earth radii and the abundance of 2 to 4 Earth-radius planets mean ice-giant physics, scaled down, governs much of the exoplanet population.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Neptune-sized exoplanets"
+      }
+     ]
+    },
+    {
+     "text": "Atmospheric escape sculpts these planets: a Neptune-mass planet close to its star can lose hydrogen envelope over gigayears, shrinking radius and enriching remaining atmosphere in heavy elements. Present radius therefore records formation composition minus escape history, another degeneracy population models must fold in.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on mass-radius degeneracy"
+      }
+     ]
+    },
+    {
+     "text": "Uranus and Neptune as templates carry a warning: both are cold, distant, and weakly irradiated, while most detected exo-Neptunes are warmer and closer to their stars. Applying ice-giant interiors to exoplanets requires scaling irradiation, escape, and composition, not copying Solar System values directly.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Neptune-sized exoplanets"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "The least-visited class",
+   "bullets": [
+    {
+     "text": "As of the early 2020s, knowledge of both planets rests on Voyager 2 flybys in 1986 and 1989 plus telescopic monitoring; no orbiter had visited either. Rotation periods, interior structure, magnetic field evolution, and seasonal weather all carry uncertainties that a single orbiter mission would transform, which is why an ice-giant orbiter ranks high in planetary science priorities.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on Voyager 2 ice-giant flybys"
+      }
+     ]
+    },
+    {
+     "text": "Superionic water and methane dissociation into diamond rain, proposed for Neptune's interior, rest on laboratory experiments at extreme conditions and simulations; diamond formation could release gravitational energy and affect heat flow, but direct evidence inside a planet is unavailable and claims should carry that caveat.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on ionic and superionic water"
+      }
+     ]
+    },
+    {
+     "text": "Formation location is unsettled: Uranus and Neptune may have formed closer to the Sun and migrated outward during instability, or formed near current distances slowly. Their compositions, especially noble-gas and isotope ratios an entry probe could measure, would discriminate between those histories.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on ice-giant composition"
+      }
+     ]
+    },
+    {
+     "text": "Reclassification cuts both ways: calling them ice giants clarified Solar System taxonomy, but exoplanet usage stretches the term across wide mass and temperature ranges. Keeping definitions tied to composition, heavy-element dominance over hydrogen-helium, prevents the label from becoming a size bin with no physical content.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Neptune-sized exoplanets"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Gas giants versus ice giants composition",
+   "kind": "budget",
+   "spec": "Stacked bars of mass fraction: Jupiter, Saturn, Uranus, Neptune split into H/He, ices (water/ammonia/methane compounds), rock, with ranges shown as error whiskers; annotate total mass in Earth masses (318, 95, 14.5, 17).",
+   "alt": "Ice giants invert the recipe: heavy compounds dominate, hydrogen is the minority."
+  },
+  {
+   "id": "d2",
+   "title": "Mass-radius degeneracy at Neptune mass",
+   "kind": "plot",
+   "spec": "Plot: x mass 5-30 Earth masses, y radius 2-6 Earth radii. Curves for pure rock, pure water ice, and 50/50 rock-ice with 5, 10, 20 percent H/He envelopes; mark Uranus and Neptune with error bars; shade region matching Neptune radius at 17 Earth masses across compositions.",
+   "alt": "One mass-radius point matches many interiors; spectra and age must break the degeneracy."
+  }
+ ],
+ "practice": {
+  "title": "One radius, many interiors",
+  "prompt": "Given: a planet has mass 17 Earth masses and radius 3.9 Earth radii (Neptune-like). Mean density scales as mass over radius cubed; Earth density 5.5 g/cm^3. Model A: ice-rich, no H/He, predicted radius 3.9 Earth radii. Model B: rock-rich core with 15 percent H/He by mass, predicted radius 3.9 Earth radii. Model C: pure rock, predicted radius 2.6 Earth radii. (a) Compute mean density. (b) Which models match, and what does that prove about composition inference? (c) Name two additional observations that could distinguish A from B, with expected direction of difference.",
+  "checker": {
+   "type": "numeric",
+   "expected": 1.58,
+   "tolerance": 0.15,
+   "unit": "g/cm^3 mean density"
+  },
+  "rubric": [
+   "Mean density computed from mass-radius scaling",
+   "Matching models identified and degeneracy stated",
+   "Pure-rock model excluded with reasoning",
+   "Two discriminating observations named with expected differences"
+  ],
+  "solution": "(a) Density = 5.5 × 17 / 3.9^3 = 5.5 × 17 / 59.3 ≈ 1.58 g/cm^3, close to Neptune's 1.64. (b) Models A and B both match mass and radius, proving composition is degenerate: ice-rich without gas and rock-rich with a hydrogen envelope give the same bulk density. Model C is excluded because pure rock would be far denser and smaller. (c) Atmospheric spectra: model B shows hydrogen-dominated, lower mean molecular weight atmosphere with larger scale height; model A shows enriched water/methane features. Thermal evolution or measured heat flux also differs, since a thick H/He envelope insulates and cools differently from an ice-dominated interior."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What makes Uranus and Neptune ice giants?",
+   "back": "Heavy compounds, water, ammonia, methane, dominate their mass; hydrogen-helium is only about 10-20 percent.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on ice-giant composition"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What are superionic and ionic water?",
+   "back": "High-pressure water states where protons move freely, conducting electricity; superionic water has an oxygen lattice with flowing hydrogen.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on ionic and superionic water"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Why are their magnetic fields tilted and multipolar?",
+   "back": "Dynamos likely operate in a thin conducting shell of ionic fluid rather than a deep central region.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on ice-giant magnetic fields"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "How do Uranus and Neptune heat flows differ?",
+   "back": "Neptune emits about 2.6 times absorbed sunlight; Uranus about 1.06 times, barely above absorbed.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on ice-giant heat flow"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What explains Uranus's 98-degree tilt?",
+   "back": "At least one giant impact, which also tilted its rings and regular moons into the equatorial plane.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on Uranus axial tilt"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why is mass-radius composition inference degenerate?",
+   "back": "Rock, ice, and H/He mixtures trade against each other to give identical bulk density.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on mass-radius degeneracy"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why do ice giants matter for exoplanets?",
+   "back": "Neptune-mass and sub-Neptune planets are among the most common exoplanet outcomes.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Neptune-sized exoplanets"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What gives both planets their blue-green colour?",
+   "back": "Methane absorption of red light in their upper atmospheres.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on ice-giant atmospheres and methane"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "When were the ice giants visited, and by what?",
+   "back": "Voyager 2 flybys only: Uranus in 1986, Neptune in 1989, with no orbiter as of the early 2020s.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on Voyager 2 ice-giant flybys"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What is diamond rain and its evidence status?",
+   "back": "Proposed methane dissociation forming sinking diamond in Neptune's interior; based on lab experiments and simulations, not direct planetary evidence.",
+   "claimIds": [
+    "C02",
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on ionic and superionic water"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Uranus and Neptune differ from Jupiter chiefly in that they:",
+   "options": [
+    "Contain no hydrogen at all",
+    "Are dominated by heavy compounds over H/He",
+    "Have solid surfaces of water ice",
+    "Lack magnetic fields entirely"
+   ],
+   "answerIndex": 1,
+   "explanation": "Ices dominate; hydrogen-helium is a minority envelope.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on ice-giant composition"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Their tilted, offset magnetic fields suggest dynamos in:",
+   "options": [
+    "A deep metallic hydrogen core like Jupiter's",
+    "The ring system",
+    "A solid iron core like Earth's",
+    "A thin shell of conducting ionic fluid"
+   ],
+   "answerIndex": 3,
+   "explanation": "Shell dynamos produce multipolar, tilted geometry.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on ice-giant magnetic fields"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Neptune emitting 2.6 times absorbed sunlight while Uranus emits about 1.06 times shows:",
+   "options": [
+    "Internal heat flow differs greatly between them",
+    "Neptune receives more sunlight than Uranus",
+    "Uranus has no internal heat source at all",
+    "Voyager measurements were both wrong"
+   ],
+   "answerIndex": 0,
+   "explanation": "Similar planets, divergent cooling, likely from interior structure and history.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on ice-giant heat flow"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A 17-Earth-mass planet with Neptune's radius could be:",
+   "options": [
+    "Only pure rock with no volatiles",
+    "Only pure hydrogen gas",
+    "Ice-rich, or rock-rich with H/He envelope",
+    "Compositionally unique from mass-radius alone"
+   ],
+   "answerIndex": 2,
+   "explanation": "Mass-radius degeneracy permits multiple mixtures.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on mass-radius degeneracy"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Uranus's axial tilt of 98 degrees is attributed to:",
+   "options": [
+    "Tidal locking to Neptune",
+    "Magnetic torque from the Sun",
+    "Formation in a tilted disk alone",
+    "A giant impact"
+   ],
+   "answerIndex": 3,
+   "explanation": "Impact best explains tilt plus equatorial rings and moons.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on Uranus axial tilt"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Neptune-sized planets matter for exoplanet science because they are:",
+   "options": [
+    "Rare and therefore easy to characterise individually",
+    "Among the most common exoplanet outcomes",
+    "Always in habitable zones",
+    "Identical in composition to Neptune"
+   ],
+   "answerIndex": 1,
+   "explanation": "Surveys find Neptune and sub-Neptune planets abundant.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Neptune-sized exoplanets"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Methane in ice-giant atmospheres mainly affects their:",
+   "options": [
+    "Magnetic field tilt and offset from the centre",
+    "Rotation period",
+    "Blue-green colour via red absorption",
+    "Ring particle size"
+   ],
+   "answerIndex": 2,
+   "explanation": "Methane absorbs red light, leaving blue-green hues.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on ice-giant atmospheres and methane"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Knowledge of Uranus and Neptune interiors is limited chiefly because:",
+   "options": [
+    "Only Voyager 2 flybys have visited them",
+    "They are too bright to observe",
+    "Their atmospheres are completely opaque to radio",
+    "No telescopes can resolve them"
+   ],
+   "answerIndex": 0,
+   "explanation": "No orbiter had visited either planet as of the early 2020s.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on Voyager 2 ice-giant flybys"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2",
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Planetary interiors, surfaces, and small-body background"
+  },
+  {
+   "sourceId": "lissauer-depater-2019",
+   "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Introductory Solar System background and basic quantities"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "General astrophysics background for definitions and order-of-magnitude checks"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Only Voyager 2 flybys, Uranus in 1986 and Neptune in 1989, had visited the ice giants; no orbiter had visited either",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Registry marks AS20 diagram-only (D); the practice is a hand mass-radius degeneracy exercise with worked-calculation layout in place of runnable code."
+}

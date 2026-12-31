@@ -1,0 +1,774 @@
+{
+ "id": "AS33",
+ "slug": "habitable-zone-biosignature-logic",
+ "title": "Habitable zone, biosignature logic, failure modes",
+ "half": "astronomy",
+ "sectionId": "astronomy-c",
+ "sectionTitle": "Exoplanets",
+ "prereqs": [
+  "AS17",
+  "AS31"
+ ],
+ "accelerated": true,
+ "hours": 3.0,
+ "question": "What does the habitable zone actually calculate, and what chain of evidence would a biosignature claim have to survive?",
+ "summary": "The habitable zone is an insolation range where surface liquid water is climatically possible for an assumed Earth-like planet, not a detection of habitability. Biosignature logic requires context, false-positive exclusion, and quantified significance.",
+ "entry": {
+  "invitation": "A planet in the habitable zone receives about the right amount of starlight for liquid water, which is the beginning of the question, not the answer.",
+  "whyItMatters": "Habitability and life claims attract the strongest headlines and the weakest inference if context is skipped. Separating insolation, climate, atmosphere retention, and biosignature false positives keeps each claim at its earned strength.",
+  "shortAnswer": "Equilibrium temperature follows from balancing absorbed starlight against thermal emission, depending on orbital distance, stellar luminosity, albedo, and heat redistribution. The classical habitable zone refines that into insolation limits where climate models with Earth-like carbon dioxide feedback keep surface water liquid: too close, water vapour feedback runs away; too far, carbon dioxide condensation and scattering freeze the surface despite greenhouse warming. Those limits assume a rocky planet with water inventory, atmosphere, and geological cycling, none of which insolation measures. A planet can sit in the zone and be airless, desiccated, or Venus-like, and life could in principle persist outside it in subsurface oceans. Biosignature logic therefore starts from planetary context: mass, radius, orbit, stellar activity, atmosphere presence, and chemical environment. Candidate gases such as oxygen, ozone, methane, or nitrous oxide must then survive abiotic production routes, photochemistry, escape, and instrumental systematics, ideally with multiple gases in disequilibrium and seasonal or spatial patterns. A single spectral feature at low significance is a prompt for follow-up, not a detection of life.",
+  "canSay": [
+   "Habitable zone is an insolation and climate-model range, not measured habitability.",
+   "Equilibrium temperature depends on albedo and redistribution assumptions stated with it.",
+   "Biosignature assessment requires planetary context and abiotic false-positive exclusion.",
+   "Chemical disequilibrium, such as oxygen plus methane, is stronger than one gas alone."
+  ],
+  "shouldNotClaim": [
+   "That habitable-zone membership means liquid water or life is present.",
+   "That oxygen alone proves photosynthesis without abiotic routes excluded.",
+   "That outside the zone means uninhabitable in every subsurface or exotic sense."
+  ],
+  "whereThisLands": "Claim strength must match chain completeness: insolation, then atmosphere, then climate context, then biosignature false-positive survival."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Equilibrium temperature balances absorbed stellar flux against thermal emission with albedo and redistribution assumptions."
+  },
+  {
+   "id": "C02",
+   "claim": "Classical habitable-zone limits come from climate models with carbon dioxide feedback for Earth-like planets."
+  },
+  {
+   "id": "C03",
+   "claim": "Inner edge is set by water-vapour feedback and runaway or moist greenhouse water loss."
+  },
+  {
+   "id": "C04",
+   "claim": "Outer edge is set by maximum carbon dioxide greenhouse before condensation and scattering limit warming."
+  },
+  {
+   "id": "C05",
+   "claim": "Habitable-zone membership does not measure atmosphere, water inventory, or surface conditions."
+  },
+  {
+   "id": "C06",
+   "claim": "Stellar activity and early luminous evolution affect atmosphere retention for close-in planets, especially around M dwarfs."
+  },
+  {
+   "id": "C07",
+   "claim": "Tidal locking does not by itself preclude habitability if atmosphere or ocean redistributes heat."
+  },
+  {
+   "id": "C08",
+   "claim": "Oxygen and ozone have abiotic production routes including water photolysis and carbon dioxide photolysis."
+  },
+  {
+   "id": "C09",
+   "claim": "Methane has abiotic sources including serpentinisation and primordial outgassing."
+  },
+  {
+   "id": "C10",
+   "claim": "Coexisting oxidant and reductant gases in disequilibrium strengthen biosignature cases beyond single gases."
+  },
+  {
+   "id": "C11",
+   "claim": "Biosignature claims require quantified significance, systematics control, and false-positive model comparison."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Insolation, equilibrium temperature, climate limits",
+   "bullets": [
+    {
+     "text": "Stellar flux at orbital distance a falls as luminosity over four pi a squared. Balancing absorbed flux, one minus albedo, against thermal emission gives equilibrium temperature near 255 kelvin for Earth with albedo 0.3, below surface 288 kelvin because greenhouse gases add about 33 kelvin of warming.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "topic: habitability and planetary climates"
+      }
+     ]
+    },
+    {
+     "text": "Inner habitable-zone edge: warming evaporates oceans, water vapour itself is a greenhouse gas, and feedback can run away until water reaches the stratosphere and hydrogen escapes to space. The moist-greenhouse edge lies farther from the star, at lower insolation, than the full runaway-greenhouse edge, and cloud feedback assumptions move either edge by tens of percent in flux.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: habitable zone and climate limits"
+      }
+     ]
+    },
+    {
+     "text": "Outer edge: cooling slows silicate weathering, so volcanic carbon dioxide accumulates and greenhouse warming grows, until carbon dioxide itself condenses into scattering clouds that cap further warming. Maximum-greenhouse insolation near a third of Earth's flux for Sun-like stars defines the classical outer boundary for Earth-like assumptions.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "topic: habitable zone outer edge"
+      }
+     ]
+    },
+    {
+     "text": "Zone boundaries shift with stellar spectrum because ice, water vapour, and carbon dioxide absorb differently in redder light, and with planet mass, rotation, and cloud assumptions. Quoting zone edges without the climate model and stellar type hides model spread comparable to the zone width itself for some stars.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: habitable zone definitions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Context: atmosphere retention and stellar history",
+   "bullets": [
+    {
+     "text": "A rocky planet in the zone may have lost its atmosphere to early stellar high-energy radiation and wind, especially around M dwarfs whose pre-main-sequence luminous phase lasts hundreds of millions of years. Present insolation then says nothing about surface water; atmosphere detection must precede habitability discussion.",
+     "claimIds": [
+      "C05",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: atmosphere escape and habitability"
+      }
+     ]
+    },
+    {
+     "text": "Tidal locking concentrates heating on one hemisphere, but atmospheres or oceans thicker than roughly a tenth of a bar transport heat efficiently in models, preventing nightside atmospheric collapse for many compositions. Locking changes climate pattern and observable phase curves; it is not a habitability veto by itself.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "topic: tidally locked planet climates"
+      }
+     ]
+    },
+    {
+     "text": "Mass and radius establish whether a zone planet is rocky, water-rich, or gas-enveloped; a sub-Neptune in the zone is not an Earth analogue however temperate its equilibrium temperature. Composition context gates biosignature interpretation because gas envelopes hide surfaces and alter photochemistry completely.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: habitable planet characterisation"
+      }
+     ]
+    },
+    {
+     "text": "Geological context, plate tectonics or stagnant-lid cycling, volatile delivery, and magnetic environment, is largely unobservable for exoplanets. Carbonate-silicate feedback that stabilises Earth climate is assumed in zone models, not measured, so long-term habitability inference carries irreducible model dependence that must be stated.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "topic: planetary habitability and evolution"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Biosignature gases and false positives",
+   "bullets": [
+    {
+     "text": "Oxygen can accumulate abiotically when water photolysis and hydrogen escape leave oxygen behind, especially on desiccated planets around active stars, or when carbon dioxide photolysis produces oxygen and carbon monoxide. Detecting carbon monoxide alongside oxygen, and dryness, points toward abiotic routes; wet context weakens them.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: biosignature gases and false-positive routes"
+      }
+     ]
+    },
+    {
+     "text": "Methane alone is weak evidence: serpentinisation of ultramafic rock, volcanic outgassing, and primordial inventory supply abiotic methane, while photochemistry destroys it on timescales requiring replenishment flux estimates. A biosignature case must show required surface flux exceeds plausible abiotic supply for that planet's context.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: biosignature gases"
+      }
+     ]
+    },
+    {
+     "text": "Oxygen or ozone together with methane is stronger because oxidant and reductant destroy each other rapidly; maintaining both needs large continuous fluxes, as on Earth. Even then, abiotic combinations and retrieval errors must be modelled, and abundances, not mere presence, decide disequilibrium strength.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: biosignature gases and false-positive routes"
+      }
+     ]
+    },
+    {
+     "text": "Surface and temporal biosignatures, vegetation-like spectral edges, seasonal gas variation, or ocean glint, each carry abiotic mimics: minerals produce edges, photochemistry produces seasonality, clouds produce glint-like phase behaviour. Multi-epoch, multi-wavelength consistency across independent instruments raises claim strength substantially; single-epoch anomalies at low significance do not.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: biosignature detection strategies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Claim audit and decision rules",
+   "bullets": [
+    {
+     "text": "A defensible biosignature claim reports detection significance after systematics, abundance posteriors, stellar contamination treatment, abiotic model comparison with evidence ratios, and independent confirmation. Missing any element caps claim strength at candidate or intriguing, regardless of how suggestive the gas combination appears. A marginal single feature on an envelope planet whose surface is hidden, with abiotic or instrumental alternatives left open, cannot carry a life claim.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: biosignature gases and false-positive routes"
+      }
+     ]
+    },
+    {
+     "text": "Non-detection of atmosphere or biosignature gases constrains models only within sensitivity: clouds, low abundance, wrong wavelength, or stripped atmosphere all yield nulls. Null results should publish excluded abundance and cloud combinations so later observations with better sensitivity can build on those limits quantitatively rather than starting again.",
+     "claimIds": [
+      "C11",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: atmosphere characterisation limits"
+      }
+     ]
+    },
+    {
+     "text": "Subsurface ocean worlds outside the classical zone, heated tidally or radiogenically, may be habitable without surface liquid water, but their biosignatures are far harder to detect remotely. Zone membership is thus neither necessary for all habitability nor sufficient for surface habitability.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "topic: ocean worlds and habitability"
+      }
+     ]
+    },
+    {
+     "text": "Ethical and communication discipline matters because life claims propagate faster than corrections. Pre-registered analysis choices, blinded checks where feasible, and plain-language statement of alternative explanations are part of the scientific method itself for extraordinary claims, not optional public-relations additions after the announcement.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "topic: life beyond Earth and evidence"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Habitable zone insolation limits by stellar type",
+   "kind": "plot",
+   "spec": "Axes: x stellar effective temperature 3000 to 7000 kelvin; y insolation relative to Earth, log scale. Schematic curves through stated anchor points (stellar effective temperature, inner moist-greenhouse insolation, outer maximum-greenhouse insolation, relative to Earth): (3000 K, 0.95, 0.28), (4000 K, 1.00, 0.32), (5800 K, 1.02, 0.35), (7000 K, 1.05, 0.38), log-linear interpolation between anchors; illustrative model spread, not a named climate-model table. Equilibrium-temperature contours T_eq = 255 S^(1/4) kelvin for albedo 0.3 and 278 S^(1/4) for albedo 0. Shade zone band and mark Earth (S = 1), Venus (1.9), Mars (0.43) insolation.",
+   "alt": "Zone is a model insolation band whose edges move with stellar spectrum and assumptions."
+  },
+  {
+   "id": "d2",
+   "title": "Biosignature evidence chain",
+   "kind": "feedback",
+   "spec": "Flow diagram boxes in order: insolation in zone, rocky mass-radius, atmosphere detected, water and climate context, candidate gas abundance, abiotic routes excluded, disequilibrium or pattern, independent confirmation. Annotate failure modes in order: airless or Venus-like despite insolation; sub-Neptune envelope hides surface; flat spectrum from clouds or no air; dry or carbon-monoxide-rich context favours abiotic oxygen; abundance posterior too wide to need replenishment flux; serpentinisation or photolysis supplies the gas; single gas without disequilibrium partner; systematics or stellar contamination not reproduced by a second instrument.",
+   "alt": "Claim strength is capped by the weakest completed link in the evidence chain."
+  }
+ ],
+ "code": null,
+ "codeNaReason": "The equilibrium-temperature calculation is carried in practice with stated inputs; the diagrams carry the zone band and evidence chain.",
+ "practice": {
+  "title": "Equilibrium temperature and claim audit",
+  "prompt": "Given: stellar luminosity 0.04 solar, semimajor axis 0.20 astronomical units, albedo 0.30, full redistribution, Earth equilibrium temperature anchor 255 K at 1 AU around Sun with same albedo. Compute equilibrium temperature in kelvin, then audit a claim of life from one methane feature.",
+  "checker": {
+   "type": "numeric",
+   "expected": 255,
+   "tolerance": 8,
+   "unit": "kelvin"
+  },
+  "rubric": [
+   "Flux ratio computed as luminosity over distance squared relative to Earth",
+   "Temperature scales as flux to one quarter, giving near 255 kelvin",
+   "States zone membership does not establish atmosphere, water, or life",
+   "Methane audit demands abundance, abiotic flux comparison, significance, and confirmation"
+  ],
+  "solution": "Flux relative to Earth = 0.04/0.20² = 1.0, so equilibrium temperature equals the Earth anchor, about 255 K for albedo 0.3 and full redistribution; surface temperature would exceed this only with greenhouse warming and an atmosphere. One methane feature does not establish life: need abundance posterior, significance after systematics and stellar contamination, required replenishment flux versus serpentinisation and outgassing, oxidant context, and independent confirmation."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What does equilibrium temperature assume?",
+   "back": "Albedo and heat redistribution; it balances absorbed starlight against thermal emission.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "topic: equilibrium temperature"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Where do classical zone limits come from?",
+   "back": "Climate models with carbon dioxide feedback for assumed Earth-like rocky planets.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: habitable-zone climate models"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What sets the inner habitable-zone edge?",
+   "back": "Water-vapour feedback, moist or runaway greenhouse, and hydrogen escape to space.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: inner edge, moist and runaway greenhouse"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What sets the outer habitable-zone edge?",
+   "back": "Maximum carbon dioxide greenhouse before condensation and scattering cap further warming.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "topic: outer edge and maximum greenhouse"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why is zone membership not habitability?",
+   "back": "Atmosphere, water inventory, composition, and geology are unmeasured by insolation alone.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "topic: zone membership versus habitability"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why are M-dwarf zone planets at escape risk?",
+   "back": "Long luminous pre-main-sequence phase and activity can strip atmospheres early.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: stellar activity and atmosphere retention"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Does tidal locking preclude habitability?",
+   "back": "No; sufficient atmosphere or ocean redistributes heat and prevents nightside collapse.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: tidal locking and heat redistribution"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How can oxygen accumulate abiotically?",
+   "back": "Water photolysis with hydrogen escape, or carbon dioxide photolysis, leaves oxygen behind.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "topic: abiotic oxygen routes"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why is methane alone weak biosignature evidence?",
+   "back": "Serpentinisation, outgassing, and primordial sources supply abiotic methane.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "topic: abiotic methane sources"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why is oxygen plus methane stronger?",
+   "back": "Oxidant and reductant destroy each other; maintaining both needs large continuous fluxes.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: oxidant-reductant disequilibrium"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Equilibrium temperature 255 K for Earth versus surface 288 K difference is mainly:",
+   "options": [
+    "greenhouse warming by the atmosphere",
+    "albedo of Earth's polar ice caps alone",
+    "tidal heating from the Moon over time",
+    "internal radioactive heat flow from rocks"
+   ],
+   "answerIndex": 0,
+   "explanation": "Greenhouse gases add about 33 K above equilibrium temperature.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "topic: equilibrium temperature"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Inner habitable-zone edge is governed by:",
+   "options": [
+    "absence of plate tectonics",
+    "water-vapour feedback and water loss to space",
+    "carbon dioxide condensation clouds forming aloft",
+    "stellar wind removing all surface oceans directly"
+   ],
+   "answerIndex": 1,
+   "explanation": "Moist and runaway greenhouse feedback drive water loss near inner edge.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: inner edge, moist and runaway greenhouse"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "A sub-Neptune in the habitable zone is not an Earth analogue because:",
+   "options": [
+    "its orbit must be highly eccentric",
+    "its equilibrium temperature is exactly zero kelvin",
+    "gas envelope hides any surface from view",
+    "it cannot receive any stellar flux"
+   ],
+   "answerIndex": 2,
+   "explanation": "Composition context gates habitability; envelope planets lack exposed rocky surface.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: zone membership versus habitability"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Oxygen with abundant carbon monoxide and dry atmosphere suggests:",
+   "options": [
+    "abiotic carbon dioxide photolysis route",
+    "ocean-covered surface with widespread forests",
+    "instrument failure in every such case observed",
+    "certain photosynthetic life present on surface"
+   ],
+   "answerIndex": 0,
+   "explanation": "CO plus O2 and dryness point to photolytic abiotic oxygen.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "topic: abiotic oxygen routes"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Methane biosignature case must show required flux exceeds:",
+   "options": [
+    "oxygen production by photosynthesis on Earth",
+    "escape velocity of the planet itself",
+    "stellar ultraviolet flux arriving at the planet",
+    "plausible abiotic supply for that context"
+   ],
+   "answerIndex": 3,
+   "explanation": "Replenishment flux comparison against serpentinisation and outgassing is decisive.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "topic: abiotic methane sources"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Oxygen plus methane together is stronger because they:",
+   "options": [
+    "never react with each other chemically",
+    "destroy each other without continuous fluxes",
+    "are both produced only by surface rocks",
+    "absorb at identical wavelengths in spectra"
+   ],
+   "answerIndex": 1,
+   "explanation": "Disequilibrium maintenance requires large ongoing sources.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: oxidant-reductant disequilibrium"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Tidal locking alone does not veto habitability because:",
+   "options": [
+    "atmosphere or ocean redistributes heat",
+    "stellar flux doubles on the dayside hemisphere",
+    "greenhouse gases vanish entirely when tidally locked",
+    "locked planets have no permanent nightside hemisphere"
+   ],
+   "answerIndex": 0,
+   "explanation": "Sufficient fluid envelope transports heat to nightside.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: tidal locking and heat redistribution"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "A single low-significance spectral feature should be reported as:",
+   "options": [
+    "evidence that any atmosphere is absent",
+    "detection of life on the planet",
+    "candidate prompting further follow-up observation",
+    "proof of purely abiotic chemistry instead"
+   ],
+   "answerIndex": 2,
+   "explanation": "Claim strength caps at candidate until significance and false positives survive.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "topic: biosignature claim standards and false positives"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "lissauer-depater-2019",
+   "note": "Habitability, climate limits, locked planets"
+  },
+  {
+   "sourceId": "heng-exoplanet-atmospheres",
+   "note": "Zone, escape, biosignature false positives"
+  },
+  {
+   "sourceId": "seager-exoplanets",
+   "note": "Characterisation and biosignature strategies"
+  },
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Ocean worlds and planetary evolution context"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry overview and post-2017 population context"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Classical habitable-zone outer maximum-greenhouse insolation near a third of Earth's flux for Sun-like stars under Earth-like assumptions",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "Single-feature biosignature claims remain below life-detection claim strength without abiotic exclusion and independent confirmation",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
+  }
+ ]
+}

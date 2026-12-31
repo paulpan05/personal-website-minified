@@ -1,0 +1,782 @@
+{
+ "id": "AS31",
+ "slug": "exoplanet-atmospheres-transmission-emission",
+ "title": "Exoplanet atmospheres I: transmission/emission spectroscopy",
+ "half": "astronomy",
+ "sectionId": "astronomy-c",
+ "sectionTitle": "Exoplanets",
+ "prereqs": [
+  "AS05",
+  "AS27"
+ ],
+ "accelerated": false,
+ "hours": 4.0,
+ "question": "How does starlight filtering through, or disappearing behind, a planet reveal atmospheric composition and temperature?",
+ "summary": "Transmission spectroscopy measures wavelength-dependent transit radius through the terminator atmosphere; emission spectroscopy measures dayside thermal light in secondary eclipse. Scale height, clouds, stellar contamination, and retrieval degeneracy set what can be claimed.",
+ "entry": {
+  "invitation": "During transit a sliver of starlight grazes the planet's atmosphere, and molecules leave fingerprints in how much light disappears at each wavelength.",
+  "whyItMatters": "Atmosphere spectra are the only direct composition measurements for most exoplanets and the path to any biosignature discussion. Their signals are parts per million to hundreds of parts per million, so mechanism and systematics must be understood together.",
+  "shortAnswer": "In transmission, the planet blocks starlight plus an annulus of atmosphere whose effective height depends on opacity at each wavelength. Where molecules absorb strongly, the planet looks larger; where the atmosphere is transparent, it looks smaller. The signal size scales with atmospheric scale height, temperature over mean molecular weight and gravity, times planet radius over stellar radius squared. Hot Jupiters with hydrogen atmospheres and scale heights of hundreds of kilometres give features of hundreds of parts per million, while temperate rocky planets give parts per million or less. Clouds and hazes truncate features by hiding deeper layers, and unocculted starspots imprint false slopes. In emission, secondary eclipse removes the planet's own thermal glow; the eclipse depth versus wavelength gives dayside brightness temperature and molecular bands in emission or absorption depending on the temperature profile. Retrievals fit composition and temperature structure to these spectra, but degeneracies between abundance, clouds, and reference pressure mean posteriors, not single values, are the honest output.",
+  "canSay": [
+   "Transmission feature size scales with scale height and radius ratio geometry.",
+   "Clouds and hazes mute transmission features by raising the opaque level.",
+   "Secondary eclipse depth measures dayside emission against stellar light.",
+   "Retrievals return degenerate posteriors over abundance, clouds, and temperature."
+  ],
+  "shouldNotClaim": [
+   "That one absorption feature uniquely identifies a molecule without context and significance.",
+   "That a flat spectrum proves no atmosphere rather than clouds or high mean molecular weight.",
+   "That retrieved abundance is direct measurement independent of model assumptions."
+  ],
+  "whereThisLands": "Atmosphere claims stand on signal size versus systematics, multi-wavelength consistency, and retrieval posteriors that show degeneracy."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Transmission radius varies with wavelength because atmospheric opacity sets effective height of the annulus."
+  },
+  {
+   "id": "C02",
+   "claim": "Feature amplitude scales with scale height, planet radius, and inverse stellar radius squared."
+  },
+  {
+   "id": "C03",
+   "claim": "Scale height equals Boltzmann constant times temperature over mean molecular weight and gravity."
+  },
+  {
+   "id": "C04",
+   "claim": "Hot hydrogen-rich giants give transmission features of hundreds of parts per million."
+  },
+  {
+   "id": "C05",
+   "claim": "Clouds and hazes truncate transmission features and can produce flat spectra."
+  },
+  {
+   "id": "C06",
+   "claim": "Unocculted starspots and faculae contaminate transmission spectra with false slopes and features."
+  },
+  {
+   "id": "C07",
+   "claim": "Secondary eclipse depth measures planet-to-star flux ratio, yielding dayside brightness temperature."
+  },
+  {
+   "id": "C08",
+   "claim": "Emission bands appear in absorption or emission depending on atmospheric temperature gradient."
+  },
+  {
+   "id": "C09",
+   "claim": "Retrievals degenerate abundance with cloud-top pressure, reference radius, and temperature profile."
+  },
+  {
+   "id": "C10",
+   "claim": "High-resolution spectroscopy resolves individual lines and uses planet velocity motion to separate signals."
+  },
+  {
+   "id": "C11",
+   "claim": "Temperate rocky-planet atmosphere signals are parts per million, demanding many transits and systematics control."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Transmission geometry and scale height",
+   "bullets": [
+    {
+     "text": "Starlight passing through the terminator annulus is attenuated by slant optical depth, much larger than vertical depth. Effective transit radius at each wavelength sits near optical depth unity along the slant path, so strong molecular bands probe higher, more tenuous layers and yield larger apparent radius.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: transmission spectroscopy theory"
+      }
+     ]
+    },
+    {
+     "text": "Feature amplitude is approximately twice scale height times planet radius over stellar radius squared. For a hot Jupiter with scale height 200 to 500 kilometres and radius ratio 0.1, one scale height of feature contrast is roughly 60 to 140 parts per million, and strong bands spanning several scale heights reach several hundred; for an Earth analogue with scale height 8 kilometres, one scale height is about 0.2 parts per million.",
+     "claimIds": [
+      "C02",
+      "C11",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: exoplanet atmosphere observations"
+      }
+     ]
+    },
+    {
+     "text": "Scale height H equals kT over mu m_H g: hot, hydrogen-rich, low-gravity atmospheres are puffy and spectroscopically loud, while cold, water- or carbon-dioxide-dominated, high-gravity atmospheres are compact and quiet. Mean molecular weight is therefore both a signal suppressor and a composition diagnostic when features are measured.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: atmospheric structure and scale height"
+      }
+     ]
+    },
+    {
+     "text": "Transmission probes the terminator ring, averaging morning and evening limbs that may differ in temperature, clouds, and chemistry. One-dimensional retrievals fit an average profile; limb asymmetry, when detectable, appears as ingress-egress differences and warns against over-interpreting a single terminator composition.",
+     "claimIds": [
+      "C01",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: terminator geometry and retrievals"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Emission, phase curves, high resolution",
+   "bullets": [
+    {
+     "text": "At secondary eclipse the planet disappears behind the star, dropping total light by planet-to-star flux ratio, roughly radius ratio squared times Planck-function ratio. For hot Jupiters in infrared this reaches hundreds to thousands of parts per million, giving dayside brightness temperature per wavelength band.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: secondary eclipse and emission spectroscopy"
+      }
+     ]
+    },
+    {
+     "text": "If temperature falls with height, molecular bands appear in absorption against deeper continuum; if a thermal inversion heats upper layers, bands flip into emission. Emission spectra therefore diagnose temperature profile shape and absorbers such as water, carbon monoxide, and carbon dioxide jointly, not abundance alone.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: emission spectra and temperature profiles"
+      }
+     ]
+    },
+    {
+     "text": "High-resolution spectrographs resolve thousands of individual lines; cross-correlating with molecular templates while the planet's radial velocity swings by tens to hundreds of kilometres per second separates planet signal from stationary stellar and telluric lines. Detections are statistical stacks, sensitive to template and detrending choices.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: high-resolution exoplanet spectroscopy"
+      }
+     ]
+    },
+    {
+     "text": "Phase curves track planet brightness around the orbit, separating reflected light, thermal emission, and heat redistribution. Eclipse depth anchors dayside flux; nightside flux and phase offset of maximum brightness constrain winds and radiative timescales, developed further in the circulation unit that follows.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: phase curves and energy budget"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Clouds, contamination, retrieval degeneracy",
+   "bullets": [
+    {
+     "text": "An opaque cloud deck at millibar pressures caps transmission probing depth: features form only above clouds and shrink toward flat. Grey clouds mute all bands; small-particle hazes add blueward scattering slopes. Flat spectra thus permit cloudy hydrogen atmospheres, compact high-mean-weight atmospheres, or no atmosphere, a three-way degeneracy.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: clouds and hazes in transmission"
+      }
+     ]
+    },
+    {
+     "text": "Unocculted spots make the stellar disc dimmer and redder than the transit chord, imprinting wavelength-dependent depth errors that mimic atmospheric slopes, especially for active M dwarfs. Faculae do the opposite. Simultaneous stellar monitoring and contamination-aware retrieval are required before claiming small-planet features.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: stellar contamination"
+      }
+     ]
+    },
+    {
+     "text": "Retrieval degeneracy is structural: raising molecular abundance, lowering cloud top, and shifting reference pressure trade against each other at fixed spectrum. Honest outputs are posterior distributions with priors stated; a best-fit abundance without credible interval and model-comparison evidence overstates what photons measured.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: atmospheric retrieval methods"
+      }
+     ]
+    },
+    {
+     "text": "Signal-to-noise planning must include systematics floor: detector ramps, pointing jitter, stellar variability, and telluric absorption for ground work. Stacking transits beats photon noise as square root of number only until systematics dominate, which sets target selection toward bright stars and large scale heights.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "topic: exoplanet atmosphere observations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Claim discipline for molecules",
+   "bullets": [
+    {
+     "text": "Single-feature molecule claims are fragile: band overlap, noise, and systematics can mimic water or methane signatures at low significance. Robust claims show multiple bands, consistent abundance across instruments or epochs, and model comparison favouring the molecule over cloud and contamination alternatives.",
+     "claimIds": [
+      "C09",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: interpreting transmission spectra"
+      }
+     ]
+    },
+    {
+     "text": "Non-detection is information with conditions: flat spectra of small planets constrain combinations of clouds, mean molecular weight, and atmosphere presence, not existence alone. Reporting upper limits as excluded model families, with stellar contamination treatment stated, keeps null results scientifically usable.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "seager-exoplanets",
+       "locator": "topic: atmosphere non-detections and limits"
+      }
+     ]
+    },
+    {
+     "text": "Rocky-planet atmospheres around M dwarfs are a leading frontier in surveys summarised through 2022 because small stars enlarge radius ratio and transit frequency, but stellar activity and contamination grow too. Escape history matters: a planet stripped of atmosphere by early stellar activity will show flat spectra however good the telescope.",
+     "claimIds": [
+      "C11",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "topic: exoplanet atmospheres and habitability"
+      }
+     ]
+    },
+    {
+     "text": "Laboratory and theoretical opacities at exoplanet temperatures, pressures, and compositions carry their own uncertainties, especially for hazes, disequilibrium chemistry, and high-temperature line lists. Retrieval error budgets that ignore opacity uncertainty understate abundance errors, particularly for exotic species claims made at low spectral resolution and modest signal to noise.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "topic: opacities and disequilibrium chemistry"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Transmission spectrum, clear versus cloudy",
+   "kind": "spectrum",
+   "spec": "Axes: x wavelength 0.6 to 5 micrometres, log scale; y transit depth offset in parts per million relative to continuum. Schematic Gaussian bands in log wavelength, offset = sum over bands of A exp[-(ln(lambda/lambda0))^2/(2×0.08^2)] with lambda0 = 1.4, 1.9, 2.7 micrometres (water), A = 250 ppm clear and A = 60 ppm with a cloud deck at 1 millibar; flat line at 0 for high mean molecular weight. Error bars 30 ppm per bin. Band positions and amplitudes are schematic, not a retrieved spectrum.",
+   "alt": "Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air."
+  },
+  {
+   "id": "d2",
+   "title": "Signal size versus scale height",
+   "kind": "plot",
+   "spec": "Axes: x scale height 5 to 1000 kilometres, log scale; y transmission feature amplitude parts per million, log scale. Computed lines amplitude per scale height = 2 (H/R_p) (R_p/R_star)^2 in ppm: Earth-Sun (R_p = 6371 km, ratio 0.0092, slope 0.027 ppm per km of H), sub-Neptune around K dwarf (R_p = 16000 km, ratio 0.04, slope 0.20), hot Jupiter around Sun (R_p = 70000 km, ratio 0.1, slope 0.29). Mark systematics floors at 10 and 50 ppm.",
+   "alt": "Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Scale height and transmission signal",
+  "code": "def signal(T, mu, g, rp_rs, rp_km):\n    k=1.38e-23; mh=1.67e-27\n    H=k*T/(mu*mh*g)/1000  # km\n    amp=2*H/rp_km*rp_rs**2*1e6  # ppm approx\n    return H, amp\nfor name,args in [('hot Jupiter',(1500,2.3,25,0.1,70000)),('sub-Neptune',(600,5,12,0.04,16000)),('Earth analogue',(288,29,9.8,0.0092,6371))]:\n    H,a=signal(*args); print(name,f'H={H:.0f} km feature~{a:.1f} ppm')\n",
+  "explanation": "Computes scale height from temperature, mean molecular weight, and gravity, then approximate transmission feature amplitude."
+ },
+ "practice": {
+  "title": "Scale-height signal for a warm sub-Neptune",
+  "prompt": "Given: temperature 700 K, mean molecular weight 4, gravity 11 m/s², planet radius 17000 km, radius ratio 0.045, Boltzmann constant 1.38×10⁻²³ J/K, hydrogen mass 1.67×10⁻²⁷ kg. Compute scale height in kilometres, then feature amplitude using 2 H R_p/R_star² expressed as 2(H/R_p)(R_p/R_star)² in parts per million; report scale height.",
+  "checker": {
+   "type": "numeric",
+   "expected": 131,
+   "tolerance": 12,
+   "unit": "km"
+  },
+  "rubric": [
+   "Scale height formula kT over mu m_H g with SI units",
+   "Result near 130 kilometres",
+   "Feature amplitude near 30 parts per million from stated geometry",
+   "Notes clouds or higher mean molecular weight would mute the signal"
+  ],
+  "solution": "H = 1.38×10⁻²³×700/(4×1.67×10⁻²⁷×11) = 1.31×10⁵ m ≈ 131 km. Amplitude ≈ 2×(131/17000)×0.045² = 3.1×10⁻⁵, about 31 parts per million per scale height of feature contrast. A cloud deck or larger mean molecular weight reduces this, so detection needs photometry stable well below that level across many transits."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Why does transit radius vary with wavelength?",
+   "back": "Opacity sets slant optical-depth unity height; strong bands probe higher layers, enlarging apparent radius.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: transmission spectroscopy and opacity"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What sets transmission feature amplitude?",
+   "back": "Twice scale height times planet radius over stellar radius squared, approximately.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: transmission feature amplitude"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Define atmospheric scale height.",
+   "back": "kT over mean molecular weight, hydrogen mass, and gravity; hot light gas puffs up.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: scale height"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "How large are hot-Jupiter transmission features?",
+   "back": "Hundreds of parts per million, versus parts per million or less for temperate rocky planets.",
+   "claimIds": [
+    "C04",
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "topic: hot-Jupiter feature size"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why can a cloudy atmosphere give a flat spectrum?",
+   "back": "Opaque clouds cap probing depth; features form only above the deck and shrink.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: clouds, hazes and flat spectra"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "How do unocculted spots contaminate spectra?",
+   "back": "They dim and redden the disc relative to transit chord, imprinting false slopes.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: stellar contamination of spectra"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What does secondary eclipse depth measure?",
+   "back": "Planet-to-star flux ratio, giving dayside brightness temperature per wavelength band.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: secondary eclipse and brightness temperature"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "When do emission bands flip to emission features?",
+   "back": "When a thermal inversion makes upper layers hotter than deeper continuum layers.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "topic: emission bands and temperature profile"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why are retrievals reported as posteriors?",
+   "back": "Abundance trades against cloud top, reference pressure, and temperature profile at fixed spectrum.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: retrieval degeneracy"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "How does high-resolution spectroscopy isolate planet lines?",
+   "back": "Planet radial velocity swings separate its lines from stationary stellar and telluric lines.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: high-resolution spectroscopy"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Transmission feature amplitude grows with:",
+   "options": [
+    "larger scale height of atmosphere",
+    "higher mean molecular weight gas",
+    "smaller scale height of atmosphere",
+    "larger stellar radius at fixed planet"
+   ],
+   "answerIndex": 0,
+   "explanation": "Amplitude scales with scale height, which falls as mean molecular weight rises.",
+   "claimIds": [
+    "C02",
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: transmission feature amplitude"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "A flat transmission spectrum can mean:",
+   "options": [
+    "certainly no atmosphere of any kind",
+    "clouds, compact air, or no atmosphere",
+    "a thick clear hydrogen atmosphere",
+    "the planet is larger than the star"
+   ],
+   "answerIndex": 1,
+   "explanation": "Cloud truncation and high mean molecular weight also flatten spectra.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: clouds, hazes and flat spectra"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Secondary eclipse depth in infrared mainly gives:",
+   "options": [
+    "dayside brightness temperature by band",
+    "planet mass from orbital dynamics",
+    "stellar rotation period of the host",
+    "terminator composition of the planet"
+   ],
+   "answerIndex": 0,
+   "explanation": "Eclipse removes planet thermal emission; depth versus wavelength gives brightness temperature.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: secondary eclipse and brightness temperature"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Emission bands appear as emission features when:",
+   "options": [
+    "the planet has no atmosphere at all",
+    "temperature falls steeply with height",
+    "upper layers are hotter than deeper layers",
+    "clouds cover the entire dayside"
+   ],
+   "answerIndex": 2,
+   "explanation": "A thermal inversion flips band contrast from absorption to emission.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "topic: emission bands and temperature profile"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Unocculted starspots bias transmission spectra by:",
+   "options": [
+    "shifting the orbital period measurably",
+    "making depths wavelength-dependent falsely",
+    "removing all molecular absorption bands",
+    "increasing planet gravity during transit"
+   ],
+   "answerIndex": 1,
+   "explanation": "Spot-dimmed disc versus transit chord imprints spurious slopes and features.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "topic: stellar contamination of spectra"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Retrieval abundance without credible interval is misleading because:",
+   "options": [
+    "spectra contain no composition information",
+    "priors never affect retrieval outcomes",
+    "photons measure abundance directly and uniquely",
+    "abundance degenerates with clouds and pressure"
+   ],
+   "answerIndex": 3,
+   "explanation": "Structural degeneracy requires posteriors and stated priors.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "topic: retrieval degeneracy"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "High-resolution cross-correlation separates planet signal using:",
+   "options": [
+    "telluric line strength variations",
+    "coronagraph mask rotation speed",
+    "planet velocity swing over orbit",
+    "stellar granulation pattern matching"
+   ],
+   "answerIndex": 2,
+   "explanation": "Moving planet lines shift against stationary stellar and telluric lines.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "topic: high-resolution spectroscopy"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Temperate rocky-planet features are hard chiefly because they are:",
+   "options": [
+    "parts per million or smaller",
+    "only visible at radio wavelengths",
+    "independent of stellar brightness",
+    "larger than the stellar disc"
+   ],
+   "answerIndex": 0,
+   "explanation": "Small scale height and radius ratio shrink features below systematics floors.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "topic: rocky-planet atmosphere signal size"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "heng-exoplanet-atmospheres",
+   "note": "Transmission/emission theory, clouds, retrievals, opacities"
+  },
+  {
+   "sourceId": "seager-exoplanets",
+   "note": "Atmosphere observations, contamination, high resolution"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Exoplanet atmosphere observation overview"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry atmospheres and habitability context"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Rocky-planet atmospheres around M dwarfs identified as a leading frontier, with stellar contamination a limiting systematic",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
+  },
+  {
+   "fact": "Hot-Jupiter transmission features of hundreds of parts per million in strong bands versus parts per million or less for temperate rocky planets",
+   "asOf": "2017",
+   "sourceId": "heng-exoplanet-atmospheres"
+  }
+ ]
+}

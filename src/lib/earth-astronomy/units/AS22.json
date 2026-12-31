@@ -1,0 +1,765 @@
+{
+ "id": "AS22",
+ "slug": "icy-moons-tidal-heating-and-subsurface-oceans",
+ "title": "Icy moons: tidal heating and subsurface oceans",
+ "half": "astronomy",
+ "sectionId": "astronomy-b",
+ "sectionTitle": "Solar system and planetary",
+ "prereqs": [
+  "AS03",
+  "AS19"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How can small icy moons far from the Sun harbour liquid-water oceans, and how do we detect oceans we cannot see?",
+ "summary": "Tidal flexing in eccentric orbits, sustained by resonances, heats icy moons from within and can maintain subsurface oceans. Magnetic induction, gravity, libration, and plumes reveal those hidden oceans.",
+ "entry": {
+  "invitation": "Europa, Enceladus, and their kin sit in deep cold, yet evidence points to oceans of liquid water beneath their ice.",
+  "whyItMatters": "The heat source is gravity itself: giant planets flex these moons as they orbit, and friction from that flexing melts ice from below.",
+  "shortAnswer": "A moon in an eccentric orbit is stretched by its planet's tides by varying amounts around each orbit; the flexing dissipates energy as internal heat. Io shows the extreme, resurfaced by silicate volcanism, while icy moons dissipate enough heat to maintain subsurface oceans beneath ice shells kilometres to tens of kilometres thick. Eccentricity would damp away without forcing, so resonances sustain it: Europa, Io, and Ganymede are locked in a 4:2:1 Laplace resonance, and Enceladus is forced by Dione. Oceans are detected indirectly: Jupiter's varying magnetic field induces currents in Europa's conductive salty ocean, detected by Galileo; Cassini found Enceladus spraying ocean water through south-polar fractures; gravity and libration measurements constrain ice-shell thickness. These oceans, with water, chemistry, and energy, are prime places to search for habitable conditions beyond Earth. Ocean moons are now leading targets in the search for habitable environments, precisely because tidal heating can sustain liquid water far outside the Sun's habitable zone, provided chemistry and energy gradients cooperate.",
+  "canSay": [
+   "Tidal flexing in eccentric orbits heats icy moons from within.",
+   "Resonances sustain the eccentricities that tidal heating requires.",
+   "Magnetic induction reveals conductive subsurface oceans.",
+   "Enceladus plumes sample ocean water directly."
+  ],
+  "shouldNotClaim": [
+   "That every icy moon certainly has a global ocean today.",
+   "That tidal heating rates are known precisely for each moon.",
+   "That subsurface oceans imply life exists within them."
+  ],
+  "whereThisLands": "Tides turn gravity into heat, and resonances keep the furnace lit; oceans hide beneath ice but betray themselves magnetically."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Tidal heating scales steeply with eccentricity, moon radius, and inverse orbital distance."
+  },
+  {
+   "id": "C02",
+   "claim": "Resonances such as the Io-Europa-Ganymede Laplace chain sustain orbital eccentricities against damping."
+  },
+  {
+   "id": "C03",
+   "claim": "Magnetic induction by a varying planetary field detects conductive salty oceans beneath ice."
+  },
+  {
+   "id": "C04",
+   "claim": "Enceladus's south-polar plumes vent ocean material, sampled directly by Cassini."
+  },
+  {
+   "id": "C05",
+   "claim": "Europa's ice shell thickness estimates span kilometres to tens of kilometres with large uncertainty."
+  },
+  {
+   "id": "C06",
+   "claim": "Ganymede, Callisto, Titan, and Triton have varying evidence for subsurface oceans or layers."
+  },
+  {
+   "id": "C07",
+   "claim": "Ice-shell thickness balances tidal and radiogenic heating against conductive and convective loss."
+  },
+  {
+   "id": "C08",
+   "claim": "Libration and gravity measurements constrain whether ice shells are decoupled by liquid layers."
+  },
+  {
+   "id": "C09",
+   "claim": "Ocean chemistry, including salts and organics, is inferred from plume and surface composition."
+  },
+  {
+   "id": "C10",
+   "claim": "Habitable conditions require water, energy, and chemistry; oceans alone do not establish life."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Tidal heating: gravity as furnace",
+   "bullets": [
+    {
+     "text": "Tidal heating arises because a moon on an eccentric orbit experiences varying tidal stretch: closer to the planet it is pulled into a more elongated shape, farther away it relaxes. If the interior is not perfectly elastic, flexing lags the forcing and mechanical energy converts to heat, at a rate scaling with eccentricity squared, radius to the fifth power, and inverse sixth power of orbital distance for a simple model.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on tidal heating"
+      }
+     ]
+    },
+    {
+     "text": "Eccentricity is self-damping: tidal dissipation inside the moon circularises its orbit, switching off the heating. Sustained heating therefore needs eccentricity forcing, supplied by resonances with sibling moons. Io, Europa, and Ganymede occupy the Laplace resonance with orbital periods in 1:2:4 ratio, continually pumping eccentricities; Enceladus is forced by a 2:1 resonance with Dione.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on resonances and eccentricity forcing"
+      }
+     ]
+    },
+    {
+     "text": "Io is the calibration extreme: tidal heating near 2 watts per square metre resurfaces it with silicate volcanism, erasing craters. Europa's heating is far weaker but sufficient, with radiogenic heat, to keep an ocean liquid beneath ice if the shell insulates adequately; Enceladus's south polar terrain emits roughly 10 to 15 gigawatts, concentrated at tiger-stripe fractures.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on tidal heating"
+      }
+     ]
+    },
+    {
+     "text": "Where heat is deposited matters: dissipation in the ice shell thins it locally and drives convection, while dissipation in the rocky core heats the ocean from below and may drive hydrothermal circulation. Models disagree on the partition for Europa, with consequences for ice thickness, ocean chemistry, and how easily surface and ocean exchange material.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on ice-shell heat balance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Detecting hidden oceans",
+   "bullets": [
+    {
+     "text": "Magnetic induction is the cleanest ocean detector: Jupiter's field at Europa varies as the planet rotates, and a conductive salty ocean generates induced currents whose field Galileo measured, matching ocean models and not a solid interior. Ganymede adds its own intrinsic dynamo field, complicating but not preventing induction analysis.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on magnetic induction ocean detection"
+      }
+     ]
+    },
+    {
+     "text": "Enceladus provides ground truth: Cassini flew through plumes erupting from south-polar tiger stripes, sampling water vapour, ice grains, salts, and organic compounds, proving an ocean reservoir feeds the plumes. Libration measurements show the ice shell wobbles as if decoupled from the core by a global ocean, with shell thickness estimates near 20 to 40 kilometres, thinner at the south pole.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Enceladus plumes"
+      }
+     ]
+    },
+    {
+     "text": "Europa's surface shows chaos terrain, ridges, and lineae consistent with a mobile ice shell over liquid, plus possible plume activity reported from Hubble observations, though plume detections remain less secure than Enceladus's. Gravity data from Galileo flybys fit a water layer of order 100 kilometres deep in total, ocean plus ice, over a rocky interior.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on Europa ice shell"
+      }
+     ]
+    },
+    {
+     "text": "Libration and gravity test for hidden liquid: a shell decoupled from the core by an ocean librates with larger forced amplitude than a solid-coupled shell, as Enceladus does, and gravity harmonics and tidal response constrain how mass and rigidity are layered. Titan's gravity and rotation indicate an ocean beneath ice tens of kilometres thick; Callisto's induction signal suggests a possible ocean despite its ancient cratered surface.",
+     "claimIds": [
+      "C06",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on ocean evidence at other icy moons"
+      },
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on libration and gravity constraints"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Heat budgets and shell thickness",
+   "bullets": [
+    {
+     "text": "An ice shell in steady state conducts heat outward at a rate set by thermal conductivity, temperature contrast, and thickness: for Europa, surface near 100 kelvin and base at melting near 270 kelvin, a 20-kilometre shell conducts roughly 0.02 watts per square metre. Tidal plus radiogenic heating must match that loss, linking measured heat flow to shell thickness with factor-level uncertainty.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on ice-shell heat balance"
+      }
+     ]
+    },
+    {
+     "text": "Enceladus's measured south-polar emission near 10 to 15 gigawatts exceeds simple steady-state tidal models in some calculations, suggesting heating varies over time or concentrates regionally. Episodic heating, with oceans freezing and remelting over orbital evolution, may be normal for small moons rather than exceptional.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on tidal heating"
+      }
+     ]
+    },
+    {
+     "text": "Ocean depth and salinity trade against each other in induction data: a thinner, saltier ocean can mimic a thicker, fresher one. Gravity constrains total water-layer thickness, while induction constrains conductivity-thickness product, so combining both narrows but does not uniquely fix ocean properties without landed or radar measurements.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on magnetic induction ocean detection"
+      }
+     ]
+    },
+    {
+     "text": "Radiogenic heating in rocky cores scales with moon mass and composition; for Europa it contributes of order 10^11 watts, comparable to tidal estimates. Small moons such as Enceladus have little radiogenic heat, making their activity almost purely tidal and therefore sensitive to resonance history.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on ice-shell heat balance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Uncertainties and habitability logic",
+   "bullets": [
+    {
+     "text": "Tidal dissipation depends on interior rheology, temperature, and melt fraction, parametrised by quantities measured poorly for icy materials at relevant conditions. Heating rates for a given moon can vary by orders of magnitude between plausible interiors, so ocean survival predictions are ranges conditioned on assumptions.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on tidal heating"
+      }
+     ]
+    },
+    {
+     "text": "Whether Europa's ocean exchanges material with the surface, delivering oxidants produced by radiation chemistry down to the ocean, is unresolved and central to habitability: an isolated ocean may lack chemical energy gradients even with abundant water. Chaos terrain and possible plumes suggest exchange, but rates are unknown.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "ch. on habitability requirements"
+      }
+     ]
+    },
+    {
+     "text": "Plume and surface composition show salts and organics, and Enceladus plume grains indicate a salty, alkaline ocean with hydrothermal input inferred from silica nanoparticles. Such chemistry is encouraging for habitability, but no measurement to date detects life or requires biological explanation.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on ocean chemistry from plumes"
+      }
+     ]
+    },
+    {
+     "text": "Ocean claims should therefore state which evidence, induction, libration, plume, or gravity, supports each body, and how strongly. Ganymede, Callisto, Titan, and Triton illustrate the grading problem: induction, gravity, and geology point to oceans or liquid layers with very different confidence, and radar sounding, magnetometry, and precision gravity from future orbiters are the measurements that would shrink those uncertainties.",
+     "claimIds": [
+      "C06",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "lissauer-depater-2019",
+       "locator": "ch. on ocean evidence at other icy moons"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Tidal heating scaling across moons",
+   "kind": "plot",
+   "spec": "Log-log plot: x orbital distance in planetary radii 4-30, y tidal heat flux W/m^2 (log 10^-4 to 10). Points Io about 2, Europa about 0.05 (range bar), Enceladus south polar terrain about 0.2 local average, Ganymede and Titan lower with uncertainty bars; annotate eccentricity values.",
+   "alt": "Heating falls steeply with distance; resonances keep eccentricities, and oceans, alive."
+  },
+  {
+   "id": "d2",
+   "title": "Ice shell and ocean cross-sections",
+   "kind": "cross-section",
+   "spec": "Cross-sections of Europa and Enceladus to scale: ice shell thickness ranges, ocean depth, rocky core, plume at Enceladus south pole, induced magnetic field lines at Europa; annotate shell thickness uncertainty ranges in km.",
+   "alt": "Oceans hide under ice shells whose thickness balances heating against conduction."
+  }
+ ],
+ "practice": {
+  "title": "Scaling tidal heating between moons",
+  "prompt": "Given: tidal heat flux scales as F ∝ e^2 R^3 / a^6 in this simplified exercise (per unit area, same interior properties), with e eccentricity, R moon radius, a orbital distance. Moon A: e=0.010, R=1,560 km, a=671,000 km, measured F=0.05 W/m^2. Moon B: e=0.005, R=2,630 km, a=1,070,000 km. (a) Compute F for Moon B. (b) Which factor dominates the difference? (c) State two reasons real moons deviate from this scaling.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.0036,
+   "tolerance": 0.0008,
+   "unit": "W/m^2 tidal heat flux of Moon B"
+  },
+  "rubric": [
+   "Scaling ratio computed factor by factor",
+   "Dominant factor identified from exponents",
+   "Result stated with units and comparison to Moon A",
+   "Real-world deviations tied to rheology or resonance history"
+  ],
+  "solution": "(a) Ratio F_B/F_A = (0.005/0.010)^2 × (2630/1560)^3 × (671/1070)^6 = 0.25 × 4.80 × 0.061 ≈ 0.073. So F_B ≈ 0.05 × 0.073 ≈ 0.0037 W/m^2, about 0.0036 W/m^2. (b) The distance factor, a^-6, dominates, overwhelming Moon B's larger radius. (c) Real interiors differ in rheology and melt fraction, changing dissipation efficiency by orders of magnitude; heating location, ice shell versus rocky core, and time-variable eccentricity from resonance evolution also break the simple scaling."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What powers tidal heating?",
+   "back": "Varying tidal flexing on an eccentric orbit; imperfect elasticity converts mechanical energy to internal heat.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on tidal heating"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Why do resonances matter for ocean moons?",
+   "back": "They sustain orbital eccentricity against tidal damping, keeping tidal heating switched on.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on resonances and eccentricity forcing"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What is the Laplace resonance?",
+   "back": "Io, Europa, and Ganymede locked with orbital periods in 1:2:4 ratio, pumping each other's eccentricities.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on resonances and eccentricity forcing"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "How does magnetic induction detect an ocean?",
+   "back": "A varying planetary field drives currents in conductive salty water; the induced field is measured by spacecraft magnetometers.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on magnetic induction ocean detection"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What did Cassini sample at Enceladus?",
+   "back": "Plume water vapour, ice grains, salts, and organics erupting from south-polar tiger stripes, proving an ocean source.",
+   "claimIds": [
+    "C04",
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Enceladus plumes"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "How thick is Europa's ice shell?",
+   "back": "Estimates span kilometres to tens of kilometres; total water layer is of order 100 km from gravity data.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Europa ice shell"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What sets steady-state ice-shell thickness?",
+   "back": "Balance between internal heating and conductive heat loss through the shell.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on ice-shell heat balance"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why do induction data not fix ocean depth uniquely?",
+   "back": "Thinner saltier oceans mimic thicker fresher ones; induction constrains conductivity times thickness.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on magnetic induction ocean detection"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What does Enceladus libration imply?",
+   "back": "The ice shell wobbles as if decoupled from the core by a global ocean.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on libration and gravity constraints"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Does an ocean imply life?",
+   "back": "No. Habitability also needs energy gradients and chemistry; no measurement yet requires biology.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on habitability requirements"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Tidal heating in a moon requires primarily:",
+   "options": [
+    "Eccentric orbit with varying tidal flexing",
+    "A circular orbit very close to the host planet",
+    "A thick atmosphere trapping sunlight",
+    "Radioactive decay in the ice shell"
+   ],
+   "answerIndex": 0,
+   "explanation": "Varying stretch on an eccentric orbit dissipates energy as heat.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on tidal heating"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Eccentricities of Io, Europa, and Ganymede are sustained by:",
+   "options": [
+    "Solar wind pressure",
+    "Jupiter's magnetic field torque",
+    "Laplace resonance",
+    "Collisions with ring particles around Jupiter"
+   ],
+   "answerIndex": 2,
+   "explanation": "1:2:4 period resonance pumps eccentricities against damping.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on resonances and eccentricity forcing"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Galileo's magnetic measurements at Europa indicated an ocean because:",
+   "options": [
+    "Europa has a strong intrinsic dynamo field",
+    "The field vanished near Europa entirely",
+    "Ice alone generates a reversing field",
+    "Induced currents in conductive water matched ocean models"
+   ],
+   "answerIndex": 3,
+   "explanation": "Induction signature requires a conductive subsurface layer.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on magnetic induction ocean detection"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Enceladus plumes are decisive evidence because Cassini:",
+   "options": [
+    "Photographed liquid lakes on the surface",
+    "Flew through and sampled ocean-derived material",
+    "Measured a global magnetic dynamo",
+    "Landed on the south polar terrain"
+   ],
+   "answerIndex": 1,
+   "explanation": "Plume composition directly samples the reservoir.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on Enceladus plumes"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "In the scaling F ∝ e^2 R^3 / a^6, doubling orbital distance changes heating by:",
+   "options": [
+    "A factor of 2",
+    "A factor of 8",
+    "A factor of 64 downward",
+    "No change if eccentricity is fixed"
+   ],
+   "answerIndex": 2,
+   "explanation": "a^-6 gives 2^-6 = 1/64.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on tidal heating"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "A thinner, saltier ocean can mimic a thicker, fresher one in:",
+   "options": [
+    "Magnetic induction measurements",
+    "Crater counting",
+    "Surface colour imaging",
+    "Rotation period measurement from surface features"
+   ],
+   "answerIndex": 0,
+   "explanation": "Induction senses conductivity-thickness product.",
+   "claimIds": [
+    "C03",
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "lissauer-depater-2019",
+     "locator": "ch. on magnetic induction ocean detection"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Io's extreme volcanism calibrates tidal heating because its heat flux is about:",
+   "options": [
+    "0.001 watts per square metre",
+    "2 watts per square metre",
+    "100 watts per square metre",
+    "Equal to sunlight at Jupiter"
+   ],
+   "answerIndex": 1,
+   "explanation": "Io dissipates roughly 2 W/m^2, resurfacing it with silicate lava.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on tidal heating"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Europa ocean habitability depends critically on whether:",
+   "options": [
+    "The ocean is exactly 100 km deep everywhere",
+    "Europa has a thick atmosphere",
+    "Jupiter's field reverses periodically",
+    "Surface oxidants exchange with ocean water"
+   ],
+   "answerIndex": 3,
+   "explanation": "Chemical energy gradients require material exchange.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on habitability requirements"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1",
+    "q5",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2",
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k4",
+    "k8"
+   ],
+   "quizIds": [
+    "q3",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Planetary interiors, surfaces, and small-body background"
+  },
+  {
+   "sourceId": "lissauer-depater-2019",
+   "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Introductory Solar System background and basic quantities"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "General astrophysics background for definitions and order-of-magnitude checks"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Cassini sampled Enceladus plume material and measured south-polar emission near 10-15 gigawatts",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "Galileo magnetometer data at Europa show an induction signature matching a conductive subsurface ocean",
+   "asOf": "2015",
+   "sourceId": "depater-lissauer-2e"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Registry marks AS22 diagram-only (D); the practice is a hand tidal-heating scaling calculation with worked-calculation layout in place of runnable code."
+}
