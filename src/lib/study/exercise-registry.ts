@@ -22,6 +22,7 @@ export const EXERCISES_BY_SECTION: Record<StudySection, ExerciseServer[]> = {
   mobile: MOBILE_EXERCISES_SERVER,
   reliability: [],
   'distributed-deep': DISTRIBUTED_EXERCISES_SERVER,
+  'agentic-engineering': [],
 }
 
 export interface ResolvedExercise {

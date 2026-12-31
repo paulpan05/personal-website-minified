@@ -213,6 +213,7 @@ test("study subdomains serve the hub natively at the root", async ({
 			["/gpu", "GPU Systems"],
 			["/mobile", "Mobile"],
 			["/reliability", "Reliability &amp; Cost"],
+			["/agentic-engineering", "Agentic Engineering"],
 			["/distributed-deep", "Distributed Deep"],
 			["/gpu/platforms", "GPU Platforms"],
 		] as const) {

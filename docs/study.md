@@ -97,6 +97,24 @@ only needed to save/sync progress:
   Lecture tiers are metadata-derived (see "Lecture hosting");
   units without an uploaded lecture render the explicit empty
   state.
+- **Agentic Engineering** (`/agentic-engineering`): how human work
+  changes when AI agents do a large share of execution, broader than
+  software engineering (research, writing, operations,
+  ministry/community, personal work). AE1–AE18, Normal ~62 h,
+  Accelerated = AE1–AE6, AE8, AE9, AE11–AE13, AE15 (~37 h).
+  Groupings: Foundations & evidence, Harness, Context & delegation,
+  Orchestration & automation, Verification/security/economics,
+  Practice & domains. Evidence-strength labels
+  ([RCT]/[Field]/[Survey]/[Taxonomy]/[Spec]/[Benchmark]/[Synthesis])
+  on quantitative claims; vendor-authored studies labelled with
+  conflicts, never neutral productivity evidence; ministry unit
+  states no vetted productivity evidence was found. Owner practice
+  not included in v1. Rubric-only practice; Reference tab:
+  evidence-label key, cost-per-solved-task calculator, dated
+  fast-staling register (quarterly review proposed). Content in
+  `src/lib/study/agentic-engineering/`. Lecture tiers are
+  metadata-derived (see "Lecture hosting"); units without an
+  uploaded lecture render the explicit empty state.
 - **Distributed Deep** (`/distributed-deep`): advanced distributed
   systems deep-dive, optional/last; assumes System Design complete
   and does not re-teach CAP slogans, quorum basics, Raft, Dynamo
