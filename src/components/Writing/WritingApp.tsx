@@ -176,7 +176,6 @@ export function WritingIndex({ host }: { host: string }) {
 					<h2 id="writing-terms-heading">Terms used in this series</h2>
 					<WritingTerms host={host} />
 				</section>
-				<Disclosure />
 			</main>
 		</>
 	);
@@ -260,7 +259,6 @@ export function WritingArticle({
 					<summary>Terms used in this series</summary>
 					<WritingTerms host={host} />
 				</details>
-				<Disclosure />
 				<nav className="writing-piece-nav" aria-label="More in this series">
 					{piece.kind !== "anchor" && anchor ? (
 						<p>
@@ -387,7 +385,9 @@ export function WritingPrivacy({ host }: { host: string }) {
 					</p>
 					<p>
 						The site itself adds no advertising and no analytics
-						scripts, and does not sell personal data.
+						scripts of its own, and does not sell personal data.
+						Cloudflare&apos;s edge adds the scripts described below,
+						including a web-analytics beacon.
 					</p>
 				</section>
 				<section className="writing-section">
@@ -395,12 +395,16 @@ export function WritingPrivacy({ host }: { host: string }) {
 					<p>
 						The site is hosted on Cloudflare. Like most Cloudflare
 						sites, responses pass through Cloudflare&apos;s edge, which
-						injects a bot-detection script into pages and sends
-						network-error-logging headers. That processing can involve
-						your IP address and browser signals, handled by Cloudflare
-						to deliver and protect the site; the bot-detection script
-						may set cookies in a real browser visit. Server logs at the
-						edge likewise record requests as part of normal hosting.
+						injects a bot-detection script into pages, sends
+						network-error-logging headers, and adds a Cloudflare Web
+						Analytics beacon script (served from
+						static.cloudflareinsights.com) that reports page-view and
+						performance data to Cloudflare. That processing can
+						involve your IP address and browser signals, handled by
+						Cloudflare to deliver, protect, and measure the site; the
+						bot-detection script may set cookies in a real browser
+						visit. Server logs at the edge likewise record requests
+						as part of normal hosting.
 					</p>
 					<p>
 						Links from these pages to other surfaces (Study, Etch) or

@@ -176,7 +176,8 @@ test("every published piece renders disclosure, prose, and all sections", async 
 		await page.goto(`/writing/${piece.slug}`);
 		await expect(page.getByRole("heading", { name: piece.title })).toBeVisible();
 		await expect(page.locator(".writing-banner")).toHaveCount(0);
-		// One identical disclosure format on every piece.
+		// One identical disclosure format on every piece, once per page.
+		await expect(page.locator(".writing-disclosure")).toHaveCount(1);
 		for (const block of await page.locator(".writing-disclosure").all()) {
 			await expect(block).toHaveText(AGENT_DISCLOSURE);
 		}
@@ -380,6 +381,8 @@ test("per-article metadata, privacy page, and 404 suggestions", async ({
 	await expect(page.getByText(/no sign-in/)).toBeVisible();
 	await expect(page.getByText(/bot-detection script/)).toBeVisible();
 	await expect(page.getByText(/network-error-logging/)).toBeVisible();
+	await expect(page.getByText(/Web Analytics beacon/)).toBeVisible();
+	await expect(page.getByText(/cloudflareinsights/)).toBeVisible();
 
 	const missing = await page.goto("/writing/no-such-piece");
 	expect(missing?.status()).toBe(404);
