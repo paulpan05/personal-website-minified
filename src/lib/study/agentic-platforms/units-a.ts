@@ -290,10 +290,10 @@ export const QUIZ_A: QuizQuestion[] = [
     'Spot-check citations against claims before sharing the report',
   ], 2, 'The guard that matches the mechanism is: move the rule into a deny rule or hook so the harness enforces it. The other options guard different platforms\' failure modes (Cline, OpenCode, ChatGPT Deep Research) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('claude-code', 'q-economics', 'You need Claude Code\'s current quota or price for a budget. What does this section require?', [
-    'Use the quota quoted in a comparison blog from last year',
-    'Assume the free tier limits apply to every paid workspace',
-    'Copy the price from the vendor launch announcement post',
-    'Check the in-product usage view and the dated appendix entry',
+    'Use the quota quoted in a comparison blog from last year as the current one',
+    'Assume the free tier limits apply to every paid workspace tier',
+    'Copy the price from the vendor launch announcement',
+    'Check the in-product usage view and dated appendix',
   ], 3, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('codex', 'q-config', 'Which configuration/context system does Codex use?', [
     'Chrome profile state, sign-ins and password-manager permission',
@@ -338,10 +338,10 @@ export const QUIZ_A: QuizQuestion[] = [
     'Refuse trust until the project config and hooks are reviewed',
   ], 3, 'The guard that matches the mechanism is: refuse trust until the project config and hooks are reviewed. The other options guard different platforms\' failure modes (Cursor → Grok Build, Muse, LangGraph) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('codex', 'q-economics', 'You need Codex\'s current quota or price for a budget. What does this section require?', [
-    'Read current plan terms in product; this section states no quota',
-    'Assume the free tier limits apply to every paid workspace',
-    'Copy the price from the vendor launch announcement post',
-    'Estimate from a sibling platform with a similar name',
+    'Read current plan terms in product; no quota stated here',
+    'Assume the free tier limits apply to every paid workspace tier',
+    'Copy the price from the vendor launch announcement',
+    'Estimate it from a sibling platform with a similar name',
   ], 0, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('opencode', 'q-config', 'Which configuration/context system does OpenCode use?', [
     'CLAUDE.md plus .claude/rules, skills and layered settings JSON scopes',
@@ -386,10 +386,10 @@ export const QUIZ_A: QuizQuestion[] = [
     'Gate terminal commands separately; checkpoints only restore files',
   ], 0, 'The guard that matches the mechanism is: reorder rules so the narrow deny is the last match for that tool. The other options guard different platforms\' failure modes (Gemini CLI → Antigravity, Claude Cowork, Cline) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('opencode', 'q-economics', 'You need OpenCode\'s current quota or price for a budget. What does this section require?', [
-    'Copy the price from the vendor launch announcement post',
-    'Verify against the official account surface as of the stated date',
-    'Estimate from a sibling platform with a similar name',
-    'Trust the figure the agent itself reports from memory',
+    'Copy the price from the vendor launch announcement',
+    'Verify against the official account surface on the stated date',
+    'Estimate it from a sibling platform with a similar name',
+    'Trust the figure the agent itself reports from memory unchecked',
   ], 1, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('gemini-cli-antigravity', 'q-config', 'Which configuration/context system does Gemini CLI → Antigravity use?', [
     'Endorsed tables, metric definitions and workspace context rules',
@@ -434,10 +434,10 @@ export const QUIZ_A: QuizQuestion[] = [
     'Refuse trust until the project config and hooks are reviewed',
   ], 1, 'The guard that matches the mechanism is: re-verify each migrated hook and skill loads under the new binary. The other options guard different platforms\' failure modes (Gemini Deep Research, Muse, Codex) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('gemini-cli-antigravity', 'q-economics', 'You need Gemini CLI → Antigravity\'s current quota or price for a budget. What does this section require?', [
-    'Estimate from a sibling platform with a similar name',
-    'Trust the figure the agent itself reports from memory',
-    'Treat any remembered figure as stale until re-verified officially',
-    'Use the limit printed in an old team runbook',
+    'Estimate it from a sibling platform with a similar name',
+    'Trust the figure the agent itself reports from memory unchecked',
+    'Treat any remembered figure as stale until you re-verify it officially',
+    'Use the limit printed in an old team runbook from onboarding',
   ], 2, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
 ]
 
