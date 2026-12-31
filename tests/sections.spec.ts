@@ -62,6 +62,9 @@ test("registry drives section identity", () => {
 	expect(isStudySection("reliability")).toBe(true);
 	expect(isStudySection("agentic-engineering")).toBe(true);
 	expect(sectionDef("agentic-engineering").practiceKinds).toEqual(["rubric"]);
+	expect(isStudySection("agentic-platforms")).toBe(true);
+	expect(sectionDef("agentic-platforms").practiceKinds).toEqual(["rubric"]);
+	expect(sectionDef("agentic-platforms").route).toBe("/agentic-platforms");
 	expect(isStudySection("distributed-deep")).toBe(true);
 	expect(sectionDef("distributed-deep").practiceKinds).toEqual(["code", "rubric"]);
 	expect(sectionDef("reliability").practiceKinds).toEqual(["rubric"]);

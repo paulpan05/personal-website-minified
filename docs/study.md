@@ -115,6 +115,29 @@ only needed to save/sync progress:
   `src/lib/study/agentic-engineering/`. Lecture tiers are
   metadata-derived (see "Lecture hosting"); units without an
   uploaded lecture render the explicit empty state.
+- **Agentic Platforms** (`/agentic-platforms`): per-platform fluency
+  across real agent systems (coding, research, knowledge work, data,
+  browser/computer use, personal/general, ops/support/workflow,
+  frameworks/SDKs), companion to Agentic Engineering's vendor-neutral
+  concepts. AP1–AP34, Normal 93.5 h, Accelerated = one platform per
+  family plus frameworks core (Claude Code, ChatGPT Deep Research,
+  Claude Cowork, Data Agents, Claude in Chrome, OpenClaw, n8n,
+  LangGraph, OpenAI Agents SDK, Claude Agent SDK, Microsoft Agent
+  Framework; 31.5 h). Deep-unit template per platform: identity,
+  access, config/context, permissions, tools/connectors, delegation,
+  automation, dated economics, failure modes, migration. Vendor
+  documentation is specification for its own system only, never
+  superiority evidence; no quota or price stated in core units;
+  Muse unit self-referential and disclosed. Rubric-only practice
+  (config/permission designs and simulations, no paid account
+  required); Reference tab: vendor-doc reading rules, dated
+  rename/status appendix (as of 2026-12-31), unverified-items
+  register, quarterly refresh rule. Content in
+  `src/lib/study/agentic-platforms/`. Lecture tiers are
+  metadata-derived via the generic registry wiring
+  (`lectures/agentic-platforms/<unit-id>/metadata.json`); units
+  without an uploaded lecture render the explicit empty state —
+  lectures are produced separately, no durations are fabricated.
 - **Distributed Deep** (`/distributed-deep`): advanced distributed
   systems deep-dive, optional/last; assumes System Design complete
   and does not re-teach CAP slogans, quorum basics, Raft, Dynamo

@@ -2031,3 +2031,47 @@ button.study-auth-inline {
     margin-top: 1rem;
   }
 }
+
+// Phone filter layout (owner screenshot Dec 31 2026): filter labels
+// are inline-flex, so the label text node could shrink to one
+// character per line while the select kept its longest-option
+// intrinsic width and pushed past the right edge (Agentic Module
+// filter). Keep label text on one line and let the control shrink
+// instead. Covers every Study section's Learn filters plus the
+// same label+select pattern in the plan bar, unit controls, quiz
+// scope search, and code-practice filters.
+.study-page .study-filters label,
+.study-page .study-plan label,
+.study-page .study-unit-controls label,
+.study-practice-filters label {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.study-page .study-filters select,
+.study-page .study-filters input:not([type='checkbox']),
+.study-page .study-plan select,
+.study-page .study-unit-controls select,
+.study-practice-filters select,
+.study-practice-filters input {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.study-page .study-filters .study-search {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.study-page .study-search {
+  max-width: 100%;
+  white-space: nowrap;
+
+  select,
+  input {
+    min-width: 0;
+  }
+}

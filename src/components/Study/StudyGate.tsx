@@ -41,9 +41,9 @@ export default function StudyGate({
       {mergePrompt ? <LocalMergePrompt /> : null}
       <noscript>
         <p className="study-callout">
-          JavaScript is off: reading and navigation links still work,
-          but progress, quizzes, flashcards, and sign-in need
-          JavaScript enabled.
+          JavaScript is off: navigation links and section unit
+          lists still work, but unit notes, progress, quizzes,
+          flashcards, and sign-in need JavaScript enabled.
         </p>
       </noscript>
       {children}

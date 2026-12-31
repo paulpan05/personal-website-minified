@@ -39,6 +39,11 @@ import {
   PRACTICE as AGENTIC_PRACTICE,
   UNITS as AGENTIC_UNITS,
 } from '@/lib/study/agentic-engineering/content'
+import {
+  CARDS as PLATFORM_CARDS,
+  PRACTICE as PLATFORM_PRACTICE,
+  UNITS as PLATFORM_UNITS,
+} from '@/lib/study/agentic-platforms/content'
 import type { StudySection } from '@/lib/study/sections'
 
 /**
@@ -207,6 +212,21 @@ export const HUB_SECTIONS: Record<StudySection, HubSectionContent> = {
       rubric: (id) => AGENTIC_PRACTICE.find((p) => p.id === id)?.title,
     },
   },
+  'agentic-platforms': {
+    unitCount: PLATFORM_UNITS.length,
+    cardCount: PLATFORM_CARDS.length,
+    exerciseCount: 0,
+    hasRubric: true,
+    detail: (body) => {
+      const attempts = (body.rubricAttempts as unknown[]) ?? []
+      return attempts.length
+        ? `${attempts.length} self-judged rubric attempt${attempts.length === 1 ? '' : 's'}`
+        : 'No rubric attempts yet'
+    },
+    practiceTitle: {
+      rubric: (id) => PLATFORM_PRACTICE.find((p) => p.id === id)?.title,
+    },
+  },
   'distributed-deep': {
     unitCount: DISTRIBUTED_UNITS.length,
     cardCount: DISTRIBUTED_CARDS.length,
@@ -266,6 +286,7 @@ export function hubSectionData(): Record<StudySection, HubSectionData> {
     reliability: { rubric: RELIABILITY_PRACTICE, code: [] },
     'distributed-deep': { rubric: DISTRIBUTED_PRACTICE, code: DISTRIBUTED_EXERCISES },
     'agentic-engineering': { rubric: AGENTIC_PRACTICE, code: [] },
+    'agentic-platforms': { rubric: PLATFORM_PRACTICE, code: [] },
   }
   return Object.fromEntries(
     (Object.keys(HUB_SECTIONS) as StudySection[]).map((section) => {

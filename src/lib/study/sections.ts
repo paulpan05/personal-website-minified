@@ -150,6 +150,18 @@ export const SECTION_REGISTRY = [
       'How human work changes when AI agents do a large share of execution — harness design, context, delegation, parallel agents, automation, verification, security, and economics, across research, writing, operations, and ministry/community work, not only software. Evidence-strength labels on every quantitative claim; vendor-authored studies labelled, never neutral proof. Normal and Accelerated plans, flashcards, quiz, lecture videos in Short and Deep-dive tiers, and practice you judge yourself against a scoring rubric.',
   },
   {
+    id: 'agentic-platforms',
+    label: 'Agentic Platforms',
+    navLabel: 'Agentic Platforms',
+    route: '/agentic-platforms',
+    practiceKinds: ['rubric'],
+    lectureSectionId: 'agentic-platforms',
+    navGroup: 'Engineering',
+    unitCodePrefix: 'AP',
+    blurb:
+      'Per-platform fluency across real agent systems — coding, research, knowledge work, data, browser and computer use, personal agents, operations and workflow, and frameworks/SDKs: configuration and context, permissions and approvals, tools and connectors, delegation, automation, dated economics, failure modes and migration. Based on official vendor documentation, which is specification for each vendor\'s own system only, never superiority evidence; renames and status are dated in a Reference appendix refreshed quarterly, and the Muse unit is self-referential and disclosed. Normal and Accelerated plans, flashcards, quiz, and practice you judge yourself against a scoring rubric.',
+  },
+  {
     id: 'distributed-deep',
     label: 'Distributed Deep',
     navLabel: 'Distributed Deep',

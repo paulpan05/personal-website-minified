@@ -23,6 +23,7 @@ export const EXERCISES_BY_SECTION: Record<StudySection, ExerciseServer[]> = {
   reliability: [],
   'distributed-deep': DISTRIBUTED_EXERCISES_SERVER,
   'agentic-engineering': [],
+  'agentic-platforms': [],
 }
 
 export interface ResolvedExercise {
