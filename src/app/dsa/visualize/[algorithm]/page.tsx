@@ -5,6 +5,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import Visualizer from '@/components/Study/Visualizer'
 import { VISUALIZER_BY_ID, type VisualizerId } from '@/lib/dsa/visualizer/traces'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -15,13 +16,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { algorithm } = await params
   const meta = VISUALIZER_BY_ID.get(algorithm as VisualizerId)
-  return {
+  return studyMetadata({
     title: meta
       ? `${meta.title} visualizer — DSA — Study Hub`
       : 'Algorithm visualizer — DSA — Study Hub',
     description: 'Step-by-step algorithm trace and WebGPU parallel lab.',
-    robots: { index: false, follow: false },
-  }
+    path: './',
+  })
 }
 
 export default async function DsaVisualizePage({

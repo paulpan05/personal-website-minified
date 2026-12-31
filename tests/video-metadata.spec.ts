@@ -227,7 +227,7 @@ test("library + unit player render from fetched metadata", async ({ page }) => {
 	await page.goto(`${ORIGIN}/library`);
 	// Heaps/C++ durations come from the aggregate; absent units
 	// render the generating state.
-	await expect(page.getByText("short 8:22 · deep 14:24")).toBeVisible({ timeout: 15_000 });
+	await expect(page.getByText("Short 8:22 · Deep-dive 14:24")).toBeVisible({ timeout: 15_000 });
 	await expect(page.getByText("generating").first()).toBeVisible({ timeout: 15_000 });
 
 	await page.goto(
@@ -248,7 +248,7 @@ test("absent metadata renders graceful empty states", async ({ page }) => {
 	await page.goto(`${ORIGIN}/library?family=heaps-priority-queues&language=cpp`);
 	await expect(page.getByText(/still generating/)).toBeVisible({ timeout: 15_000 });
 	await page.goto(`${ORIGIN}/dsa?tab=learn&unit=complexity-amortized`);
-	await expect(page.getByText(/not uploaded yet/)).toBeVisible({ timeout: 15_000 });
+	await expect(page.getByText(/not available yet/)).toBeVisible({ timeout: 15_000 });
 });
 
 test("metadata API: public on study hosts, 404 on main hosts", async ({

@@ -2,6 +2,8 @@
 
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
+import { useEffect } from 'react'
+import { recordVisit } from '@/lib/study/last-visit'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import {
   formatLectureTime,
@@ -28,6 +30,7 @@ import {
 } from '@/lib/study/gpu/platform-assessment'
 import { UNITS as GPU_UNITS } from '@/lib/study/gpu/content'
 import LibraryAssessment from '@/components/Study/LibraryAssessment'
+import ReferenceSources from '@/components/Study/ReferenceSources'
 
 function unitTitle(unitId: string): string {
   return GPU_UNITS.find((u) => u.id === unitId)?.title ?? unitId
@@ -102,12 +105,7 @@ function ReferenceTable({ table }: { table: GpuPlatformReferenceTable }) {
       </ul>
       <h4>Idiom</h4>
       <p>{entry.idiom}</p>
-      <h4>Sources</h4>
-      <ul>
-        {entry.sources.map((s) => (
-          <li key={s}>{s}</li>
-        ))}
-      </ul>
+      <ReferenceSources sources={entry.sources} />
       <p className="study-unit-meta">
         Guarantee labels:{' '}
         {Object.entries(table.guaranteeLegend)
@@ -147,6 +145,20 @@ export default function GpuPlatformsSection() {
             gpuPlatformLecturesFor(videoMetadata, family.id, p),
           ) ?? platforms[0])
         : null
+
+  const visitPlatform = isGpuPlatform(platformParam) ? platformParam : undefined
+  useEffect(() => {
+    recordVisit({
+      section: 'gpu-platforms',
+      family: family?.id,
+      platform: visitPlatform,
+      title: family
+        ? visitPlatform
+          ? `${family.title} · ${GPU_PLATFORM_LABELS[visitPlatform]}`
+          : family.title
+        : undefined,
+    })
+  }, [family, visitPlatform])
 
   if (family && detailPlatform) {
     const lectures = gpuPlatformLecturesFor(
@@ -211,6 +223,7 @@ export default function GpuPlatformsSection() {
               <LecturePlayer
                 section="gpu"
                 unitId={family.id}
+                title={`${family.title}, ${GPU_PLATFORM_LABELS[detailPlatform]}`}
                 lectures={lectures}
                 fileUrl={(file) =>
                   gpuPlatformFileUrl(family.id, detailPlatform, file)

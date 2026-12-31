@@ -208,7 +208,11 @@ export async function POST(request: Request): Promise<Response> {
   const language = body.language
   const source = typeof body.source === 'string' ? body.source : ''
   if (!source.trim()) {
-    return Response.json({ error: 'empty source' }, { status: 400 })
+    // A user mistake, not a judge failure: its own code.
+    return Response.json(
+      { error: 'Empty source — write some code first.', code: 'empty-source' },
+      { status: 400 },
+    )
   }
   if (new TextEncoder().encode(source).length > MAX_SOURCE_BYTES) {
     return Response.json({ error: 'source too large' }, { status: 413 })

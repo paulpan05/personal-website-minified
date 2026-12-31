@@ -4,6 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { DsaProblem } from '@/components/Study/DsaSection'
 import { DSA_EXERCISES, DSA_UNITS } from '@/lib/dsa/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -14,14 +15,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { exerciseId } = await params
   const exercise = DSA_EXERCISES.find((e) => e.id === exerciseId)
-  return {
+  return studyMetadata({
     title: exercise
       ? `${exercise.title} — DSA Practice — Study Hub`
       : `DSA Practice — Study Hub`,
     description: 'Judged coding exercise.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: './' },
-  }
+    path: './',
+  })
 }
 
 export default async function DsaProblemPage({

@@ -1,8 +1,8 @@
 import { expect, test } from "@playwright/test";
 import {
 	learnerSynthesisText,
-	sectionPageTitle,
 } from "../src/lib/study/learner-text";
+import { sectionPageTitle } from "../src/lib/study/page-meta";
 import {
 	GPU_PLATFORMS_DEF,
 	LIBRARY_DEF,
@@ -70,7 +70,7 @@ test("section titles vary by tab/unit (F-66)", () => {
 			family: "device-queue-setup",
 			platform: "webgpu",
 		}),
-	).toContain("Webgpu");
+	).toContain("WebGPU");
 });
 
 test("privacy discloses analytics and all sections (F-62/F-63)", async ({

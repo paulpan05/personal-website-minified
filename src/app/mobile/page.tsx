@@ -4,7 +4,8 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import MobileSection from '@/components/Study/MobileSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
-import { sectionPageTitle } from '@/lib/study/learner-text'
+import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
+import { UNITS } from '@/lib/study/mobile/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,12 +14,11 @@ export async function generateMetadata({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }): Promise<Metadata> {
-  return {
-    title: sectionPageTitle('Mobile', await searchParams),
+  return studyMetadata({
+    title: sectionPageTitle('Mobile', await searchParams, UNITS),
     description: 'Mobile development study plan, basics to advanced, both iOS and Android: lifecycle, UI, state and navigation, networking, persistence, offline sync, concurrency, performance, testing, release, and the cross-platform decision.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: '/mobile' },
-  }
+    path: '/mobile',
+  })
 }
 
 export default async function MobileStudyPage() {

@@ -4,6 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { ReliabilityProblem } from '@/components/Study/ReliabilitySection'
 import { PRACTICE, UNITS } from '@/lib/study/reliability/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -14,15 +15,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { itemId } = await params
   const prompt = PRACTICE.find((p) => p.id === itemId)
-  return {
+  return studyMetadata({
     title: prompt
       ? `${prompt.title} — Reliability Practice — Study Hub`
       : `Reliability Practice — Study Hub`,
-    description:
-      'Reliability/cost artifact or scenario prompt, self-judged against a rubric.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: './' },
-  }
+    description: 'Reliability/cost artifact or scenario prompt, self-judged against a rubric.',
+    path: './',
+  })
 }
 
 export default async function ReliabilityProblemPage({

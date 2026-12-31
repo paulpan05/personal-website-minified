@@ -38,7 +38,9 @@ docker build -t judge .   # image used by Cloudflare Containers
 - `check`: compile only; returns `{ok, compileOutput}`.
 - Old (v1) site clients send no `mode` and keep working unchanged.
 - `timeLimitMs` clamped to 100–10000 (default 2000), `memoryLimitMb` to
-  16–1024 (default 256). Limits are per test; compilation has its own 20 s cap.
+  16–1024 (default 256). Limits are per test; compilation has its own 20 s cap (Go: 40 s).
+  The image prebuilds the Go stdlib into a read-only cache that each
+  submission symlinks into its private `GOCACHE`.
 - Java source must define class `Main`. Go is single-file, stdlib only.
 - Output comparison is whitespace-insensitive token equality:
   `"1  2\n3"` matches `"1 2 3"`, but `"1.0"` does not match `"1"`.

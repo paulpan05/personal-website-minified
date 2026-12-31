@@ -7,6 +7,7 @@ import { getAuthEnv } from '@/lib/study/auth'
 import { authAppName, authSurface, safeNextPath } from '@/lib/study/auth-surface'
 import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
+import { socialMetadata, surfaceManifest } from '@/lib/study/page-meta'
 import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
@@ -17,10 +18,17 @@ export async function generateMetadata({
   searchParams: Promise<{ next?: string }>
 }): Promise<Metadata> {
   const surface = await authSurface(safeNextPath((await searchParams).next))
+  const title = `Sign in · ${authAppName(surface)}`
   return {
-    title: `Sign in · ${authAppName(surface)}`,
+    title,
     alternates: { canonical: '/sign-in' },
     robots: { index: false, follow: false },
+    ...socialMetadata({
+      title,
+      description: `Sign in to ${authAppName(surface)} to save and sync progress.`,
+      path: '/sign-in',
+      manifest: surfaceManifest(surface),
+    }),
   }
 }
 

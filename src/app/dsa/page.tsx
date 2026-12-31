@@ -4,7 +4,8 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import DsaSection from '@/components/Study/DsaSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
-import { sectionPageTitle } from '@/lib/study/learner-text'
+import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
+import { DSA_UNITS } from '@/lib/dsa/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,12 +14,11 @@ export async function generateMetadata({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }): Promise<Metadata> {
-  return {
-    title: sectionPageTitle('Data Structures & Algorithms', await searchParams),
+  return studyMetadata({
+    title: sectionPageTitle('Data Structures & Algorithms', await searchParams, DSA_UNITS),
     description: 'Data structures and algorithms study plan with automatically judged coding practice.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: '/dsa' },
-  }
+    path: '/dsa',
+  })
 }
 
 export default async function DsaStudyPage() {

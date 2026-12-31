@@ -4,7 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import GpuPlatformsSection from '@/components/Study/GpuPlatformsSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
-import { sectionPageTitle } from '@/lib/study/learner-text'
+import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,13 +13,11 @@ export async function generateMetadata({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }): Promise<Metadata> {
-  return {
+  return studyMetadata({
     title: sectionPageTitle('GPU Platforms', await searchParams),
-    description:
-      'One track per GPU programming platform — CUDA, Metal, WebGPU, HIP, Vulkan, Direct3D (Windows-only), Triton, SYCL — with reference tables from official documentation.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: '/gpu/platforms' },
-  }
+    description: 'One track per GPU programming platform — CUDA, Metal, WebGPU, HIP, Vulkan, Direct3D (Windows-only), Triton, SYCL — with reference tables from official documentation.',
+    path: '/gpu/platforms',
+  })
 }
 
 export default async function GpuPlatformsStudyPage() {

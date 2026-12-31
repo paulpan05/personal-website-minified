@@ -24,6 +24,11 @@ const PREVIEW_CHARS = 2000;
 const COMPILE_OUTPUT_CHARS = 8000;
 const DETAIL_CHARS = 4000; // first-failure / run output disclosure cap
 const COMPILE_TIMEOUT_MS = 20000;
+// Go links the stdlib on every submission; on a fractional-vCPU
+// container it gets more headroom than the other compilers.
+const GO_COMPILE_TIMEOUT_MS = 40000;
+// Stdlib build cache baked into the image (root-owned, read-only).
+const GOCACHE_SEED = process.env.JUDGE_GOCACHE_SEED || "/opt/gocache";
 const MAX_CONCURRENT = Math.max(1, Number(process.env.JUDGE_MAX_CONCURRENT || 2));
 const MAX_QUEUE = 8;
 const HAS_PRLIMIT = fs.existsSync("/usr/bin/prlimit") || fs.existsSync("/bin/prlimit");
@@ -128,6 +133,38 @@ function childEnv(dir) {
   };
 }
 
+// ---- Go build cache ----------------------------------------------------------
+// Without a warm cache every submission compiles the stdlib (17-21 s on
+// the deployed instance, sometimes past the compile timeout). A shared
+// writable cache would let one submission poison another's binary, so
+// each submission gets its own GOCACHE whose entries are symlinks into
+// the read-only seed: reads hit the prebuilt stdlib, writes stay private.
+let seedListing;
+function listSeed() {
+  seedListing ??= (async () => {
+    const out = [];
+    const top = await fsp.readdir(GOCACHE_SEED).catch(() => []);
+    for (const sub of top.filter((name) => /^[0-9a-f]{2}$/.test(name))) {
+      out.push([sub, await fsp.readdir(path.join(GOCACHE_SEED, sub))]);
+    }
+    return out;
+  })();
+  return seedListing;
+}
+
+async function seedGoCache(cacheDir) {
+  const listing = await listSeed();
+  if (listing.length === 0) return;
+  await fsp.mkdir(cacheDir, { recursive: true });
+  await Promise.all(listing.map(async ([sub, files]) => {
+    await fsp.mkdir(path.join(cacheDir, sub), { recursive: true });
+    await Promise.all(files.map((file) =>
+      fsp.symlink(path.join(GOCACHE_SEED, sub, file), path.join(cacheDir, sub, file))));
+  }));
+  // A fresh trim stamp: never try to trim the seeded entries.
+  await fsp.writeFile(path.join(cacheDir, "trim.txt"), String(Math.floor(Date.now() / 1000)));
+}
+
 // ---- language definitions ---------------------------------------------------
 // Java: source must define class `Main` (public or not) in Main.java.
 // Go: single-file program, stdlib only (modules off, proxy off).
@@ -150,7 +187,11 @@ function languageSpec(language, memoryLimitMb) {
     };
     case "go": return {
       file: "main.go",
-      compile: ["go", "build", "-o", "prog", "main.go"],
+      // -trimpath must match the Dockerfile's stdlib prebuild, or
+      // every cache entry misses.
+      compile: ["go", "build", "-trimpath", "-buildvcs=false", "-o", "prog", "main.go"],
+      compileTimeoutMs: GO_COMPILE_TIMEOUT_MS,
+      prepare: (env) => seedGoCache(env.GOCACHE),
       run: ["./prog"],
       runEnv: { GOMEMLIMIT: `${memoryLimitMb}MiB` },
     };
@@ -187,8 +228,9 @@ async function withCompiled(input, fn) {
   try {
     await fsp.writeFile(path.join(dir, spec.file), source, "utf8");
     const env = { ...childEnv(dir), ...(spec.runEnv || {}) };
+    await spec.prepare?.(env);
     const comp = await runProcess(spec.compile, {
-      cwd: dir, timeoutMs: COMPILE_TIMEOUT_MS, env, rlimits: null,
+      cwd: dir, timeoutMs: spec.compileTimeoutMs ?? COMPILE_TIMEOUT_MS, env, rlimits: null,
     });
     const compileOutput = preview(
       (comp.stderr || comp.stdout || comp.spawnError || "").slice(0, COMPILE_OUTPUT_CHARS),

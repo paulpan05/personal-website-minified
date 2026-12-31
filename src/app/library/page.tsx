@@ -4,7 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import LibrarySection from '@/components/Study/LibrarySection'
 import { assertStudyHost } from '@/lib/study/host-guard'
-import { sectionPageTitle } from '@/lib/study/learner-text'
+import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,12 +13,11 @@ export async function generateMetadata({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }): Promise<Metadata> {
-  return {
+  return studyMetadata({
     title: sectionPageTitle('Language Library', await searchParams),
     description: 'Standard-library study per programming language: imports, constructions, calls, and internals, with reference tables.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: '/library' },
-  }
+    path: '/library',
+  })
 }
 
 export default async function LibraryStudyPage() {

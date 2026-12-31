@@ -25,6 +25,7 @@ import {
   isWritingHost,
 } from '@/lib/study/hosts'
 import { NAV_ENTRIES } from '@/lib/study/sections'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -79,14 +80,13 @@ export async function generateMetadata(): Promise<Metadata> {
     }
   }
   if (isStudyHost(host)) {
-    return {
+    return studyMetadata({
       title: 'Study Hub',
       description: `Study Hub: ${NAV_ENTRIES.map((entry) =>
         entry.label.toLowerCase(),
-      ).join(', ')}.`, 
-      robots: { index: false, follow: false },
-      alternates: { canonical: '/' },
-    }
+      ).join(', ')}.`,
+      path: '/',
+    })
   }
   return {}
 }
@@ -148,8 +148,8 @@ export default async function Home() {
               this domain only — progress saved here will not appear
               on the mirror domain, or on another device.{' '}
               <Link href="/sign-in">Sign in</Link> to save it to your account
-              and sync it across devices and domains; browser-local
-              progress merges into your account when you sign in.
+              and sync it across devices and domains; you are asked before
+              this browser&apos;s progress merges into your account.
             </p>
           </>
         }

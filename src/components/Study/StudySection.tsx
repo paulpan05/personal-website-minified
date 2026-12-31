@@ -30,6 +30,10 @@ import {
   applyLocalAction,
   loadLocalState,
 } from '@/lib/study/local-state'
+import { recordVisit } from '@/lib/study/last-visit'
+import { latestAttempt } from '@/lib/study/quiz-history'
+import { clearSectionSessions } from '@/lib/study/quiz-sessions'
+import { signedInProbe } from '@/lib/study/session-probe'
 import {
   settingsPrefix as settingsPrefixFor,
   unitCode,
@@ -200,10 +204,9 @@ export default function StudySection(props: StudySectionProps) {
   )
   const setTab = useCallback(
     (next: string) => {
-      window.localStorage.setItem(`study:last-tab:${section}`, next)
       setParams({ tab: next === 'today' ? null : next, unit: null })
     },
-    [section, setParams],
+    [setParams],
   )
   const setOpenUnitId = useCallback(
     (unitId: string | null) => {
@@ -223,16 +226,31 @@ export default function StudySection(props: StudySectionProps) {
   const [signedOut, setSignedOut] = useState(false)
   const [error, setError] = useState('')
   const [now, setNow] = useState(() => Date.now())
+  const [resetEpoch, setResetEpoch] = useState(0)
 
-  // Remember section/tab for hub "continue" links.
+  // Remember the exact place for hub "continue" links.
+  const visitUnitTitle = units.find(
+    (u) => u.id === (tab === 'quiz' ? quizScopeParam : openUnitId),
+  )?.title
   useEffect(() => {
-    window.localStorage.setItem(`study:last-tab:${section}`, tab)
-    window.localStorage.setItem('study:last-section', section)
-    window.localStorage.setItem(`study:last-visit:${section}`, String(Date.now()))
-  }, [section, tab])
+    recordVisit({
+      section,
+      tab,
+      unit: openUnitId ?? undefined,
+      scope: tab === 'quiz' && visitUnitTitle ? quizScopeParam : undefined,
+      title: tab === 'learn' || tab === 'quiz' ? visitUnitTitle : undefined,
+    })
+  }, [section, tab, openUnitId, quizScopeParam, visitUnitTitle])
 
   const load = useCallback(async () => {
     try {
+      if ((await signedInProbe()) === false) {
+        setSignedOut(true)
+        setState(loadLocalState(section))
+        setNow(Date.now())
+        setError('')
+        return
+      }
       const res = await fetch(`/api/state?section=${section}`)
       if (res.status === 401) {
         // Signed out: content is public, progress stays local.
@@ -465,7 +483,11 @@ export default function StudySection(props: StudySectionProps) {
         <p className="study-callout">
           You are browsing signed out — everything works, and progress is
           kept in this browser on this domain only.{' '}
-          <Link href={`/sign-in?next=${encodeURIComponent(pathname)}`}>
+          <Link
+            href={`/sign-in?next=${encodeURIComponent(
+              searchParams.toString() ? `${pathname}?${searchParams.toString()}` : pathname,
+            )}`}
+          >
             Sign in
           </Link>{' '}
           or <Link href="/sign-up">create an account</Link> to save and
@@ -711,6 +733,7 @@ export default function StudySection(props: StudySectionProps) {
       {tab === 'cards' && (
         <div className="study-tab-panel" role="tabpanel" id="study-panel-cards" aria-labelledby="study-tab-cards">
           <Cards
+            key={resetEpoch}
             section={section}
             cards={cards}
             queue={cardQueue}
@@ -731,6 +754,7 @@ export default function StudySection(props: StudySectionProps) {
       {tab === 'quiz' && (
         <div className="study-tab-panel" role="tabpanel" id="study-panel-quiz" aria-labelledby="study-tab-quiz">
           <Quiz
+            key={resetEpoch}
             section={section}
             units={units}
             quiz={quiz}
@@ -770,7 +794,14 @@ export default function StudySection(props: StudySectionProps) {
           className="study-danger"
           onClick={() => {
             if (window.confirm('Delete this section progress, notes, card state, quiz attempts, practice history, and drafts? Settings, streak/activity, and other sections survive. Export first if you want a backup.')) {
-              void post({ type: 'resetProgress' })
+              void post({ type: 'resetProgress' }).then((ok) => {
+                if (!ok) return
+                try {
+                  clearSectionSessions(window.localStorage, section)
+                } catch { /* storage unavailable */ }
+                // Remount Cards/Quiz so mounted state cannot re-save.
+                setResetEpoch((n) => n + 1)
+              })
             }
           }}
         >
@@ -1017,7 +1048,12 @@ function UnitDetail({
             : ''}
         </h4>
         {lectures ? (
-          <LecturePlayer section={section} unitId={unit.id} lectures={lectures} />
+          <LecturePlayer
+            section={section}
+            unitId={unit.id}
+            title={unit.title}
+            lectures={lectures}
+          />
         ) : metadataError ? (
           <p className="study-video-empty" role="alert">
             Lecture list failed to load — the videos may exist; this is
@@ -1546,7 +1582,8 @@ function Quiz({
       onScopeChange(nextScope)
     }
   }
-  const lastForScope = attempts.find((a) => a.scope === scope)
+  const lastForScope = latestAttempt(attempts.filter((a) => a.scope === scope))
+  const lastOverall = latestAttempt(attempts)
   const scopeLabel =
     scope === 'all'
       ? 'All units'
@@ -1574,8 +1611,8 @@ function Quiz({
             Score {score}/{questions.length} ({scopeLabel}).{' '}
             {lastForScope
               ? `Last recorded for this scope: ${lastForScope.score}/${lastForScope.total}.`
-              : attempts[0]
-                ? `No recorded attempt for this scope yet (latest overall: ${attempts[0].score}/${attempts[0].total}, scope ${attempts[0].scope}).`
+              : lastOverall
+                ? `No recorded attempt for this scope yet (latest overall: ${lastOverall.score}/${lastOverall.total}, scope ${lastOverall.scope}).`
                 : 'No recorded attempts yet.'}
           </p>
           {missed.length > 0 ? (
@@ -1678,6 +1715,12 @@ export function useSectionState(section: AssessmentSection): {
   const [error, setError] = useState('')
   const load = useCallback(async () => {
     try {
+      if ((await signedInProbe()) === false) {
+        setSignedOut(true)
+        setState(loadLocalState(section))
+        setError('')
+        return
+      }
       const res = await fetch(`/api/state?section=${section}`)
       if (res.status === 401) {
         setSignedOut(true)

@@ -4,7 +4,8 @@ import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import GpuSection from '@/components/Study/GpuSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
-import { sectionPageTitle } from '@/lib/study/learner-text'
+import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
+import { UNITS } from '@/lib/study/gpu/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -13,12 +14,11 @@ export async function generateMetadata({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }): Promise<Metadata> {
-  return {
-    title: sectionPageTitle('GPU Systems', await searchParams),
+  return studyMetadata({
+    title: sectionPageTitle('GPU Systems', await searchParams, UNITS),
     description: 'Vendor-neutral GPU concepts study plan. Platform APIs are in the separate GPU Platforms section.',
-    robots: { index: false, follow: false },
-    alternates: { canonical: '/gpu' },
-  }
+    path: '/gpu',
+  })
 }
 
 export default async function GpuStudyPage() {

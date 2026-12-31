@@ -9,6 +9,7 @@ import {
   loadLocalState,
 } from '@/lib/study/local-state'
 import { gradeCardSm2 } from '@/lib/study/polish-logic'
+import { signedInProbe } from '@/lib/study/session-probe'
 import type { SectionState } from '@/components/Study/StudySection'
 import { CitationLine } from '@/components/Study/CitationLine'
 
@@ -69,6 +70,11 @@ export default function LibraryAssessment({
 
   const loadState = useCallback(async () => {
     try {
+      if ((await signedInProbe()) === false) {
+        setSignedOut(true)
+        setState(loadLocalState(section))
+        return
+      }
       const res = await fetch(`/api/state?section=${section}`)
       if (res.status === 401) {
         setSignedOut(true)

@@ -4,6 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { MobileProblem } from '@/components/Study/MobileSection'
 import { MOBILE_EXERCISES, PRACTICE, UNITS } from '@/lib/study/mobile/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -22,17 +23,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { itemId } = await params
   const item = findItem(itemId)
-  return {
+  return studyMetadata({
     title: item
       ? `${item.title} — Mobile Practice — Study Hub`
       : `Mobile Practice — Study Hub`,
-    description:
-      item?.kind === 'prompt'
+    description: item?.kind === 'prompt'
         ? 'Mobile trace/design/diagnosis prompt, self-judged against a rubric.'
         : 'Mobile logic exercise, judged automatically (no Swift/Kotlin judging).',
-    robots: { index: false, follow: false },
-    alternates: { canonical: './' },
-  }
+    path: './',
+  })
 }
 
 export default async function MobileProblemPage({

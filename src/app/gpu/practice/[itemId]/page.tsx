@@ -4,6 +4,7 @@ import StudyGate from '@/components/Study/StudyGate'
 import { GpuProblem } from '@/components/Study/GpuSection'
 import { GPU_EXERCISES, PRACTICE, UNITS } from '@/lib/study/gpu/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
+import { studyMetadata } from '@/lib/study/page-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -22,17 +23,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { itemId } = await params
   const item = findItem(itemId)
-  return {
+  return studyMetadata({
     title: item
       ? `${item.title} — GPU Practice — Study Hub`
       : `GPU Practice — Study Hub`,
-    description:
-      item?.kind === 'prompt'
+    description: item?.kind === 'prompt'
         ? 'GPU design/diagnosis prompt, self-judged against a rubric.'
         : 'GPU exercise, judged automatically; simulates GPU arithmetic on a CPU (no GPU in the judge).',
-    robots: { index: false, follow: false },
-    alternates: { canonical: './' },
-  }
+    path: './',
+  })
 }
 
 export default async function GpuProblemPage({
