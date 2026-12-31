@@ -80,6 +80,9 @@ test("registry drives section identity", () => {
 		"big-ideas",
 		// Apologetics progress key: same assessment-only pattern.
 		"apologetics",
+		// Math progress key: same assessment-only pattern (MATH_DEF,
+		// added with Math Wave A; spec list not updated then).
+		"math",
 	]);
 	expect(isStudySection("big-ideas")).toBe(false);
 	expect(isAssessmentSection("big-ideas")).toBe(true);
