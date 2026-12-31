@@ -1,0 +1,746 @@
+{
+ "id": "AS47",
+ "slug": "agb-stars-planetary-nebulae-mass-loss",
+ "title": "AGB stars, planetary nebulae, mass loss",
+ "half": "astronomy",
+ "sectionId": "astronomy-d",
+ "sectionTitle": "Stars & stellar evolution",
+ "prereqs": [
+  "AS46"
+ ],
+ "accelerated": false,
+ "hours": 3.0,
+ "question": "How do dying low-mass stars shed their envelopes, enrich the interstellar medium, and leave white dwarfs behind?",
+ "summary": "Asymptotic-giant-branch stars burn hydrogen and helium in alternating shells, pulse thermally, dredge up carbon and s-process elements, and drive dusty winds that eject the envelope. The exposed hot core ionises the ejecta as a planetary nebula before cooling as a white dwarf.",
+ "entry": {
+  "invitation": "A dying Sun-like star does not fade quietly: it pulses, manufactures carbon, blows its envelope into space, and briefly lights the wreckage as a glowing nebula.",
+  "whyItMatters": "This phase returns enriched material to the interstellar medium, sets white-dwarf masses, and produces planetary nebulae whose physics, photoionisation, is a laboratory for nebular astrophysics.",
+  "shortAnswer": "After core helium exhaustion, a low- or intermediate-mass star has a carbon-oxygen core, a helium-burning shell, a hydrogen-burning shell, and a huge cool envelope: the asymptotic giant branch, named for its approach to the red-giant branch in the HR diagram. The helium shell is thermally unstable, igniting in thermal pulses every ten thousand to a hundred thousand years, each briefly raising shell luminosity by orders of magnitude and driving convection that dredges carbon and slow neutron-capture elements to the surface. Cool, luminous and pulsating, these stars drive dusty winds at ten to thirty kilometres per second, losing up to a hundred-thousandth of a solar mass per year in the final superwind (the last, fastest mass-loss phase), until the envelope is gone. The exposed core, heating through tens of thousands of kelvin at roughly constant luminosity, ionises the ejected shell: a planetary nebula, glowing by recombination (electrons recaptured by ions) and forbidden lines (slow atomic transitions possible only in thin gas) for tens of thousands of years while expanding. The core then fades down the white-dwarf cooling track. Initial-to-final mass relations connect progenitor mass to remnant mass through this mass-loss history.",
+  "canSay": [
+   "AGB: carbon-oxygen core, double shell burning, thermal pulses, dredge-up.",
+   "Dusty pulsation-driven winds eject the envelope in a final superwind.",
+   "The hot exposed core ionises ejecta: a planetary nebula for ~10⁴ years.",
+   "Remnant white-dwarf mass records integrated mass loss."
+  ],
+  "shouldNotClaim": [
+   "That planetary nebulae involve planets; the name is historical, from telescopic appearance.",
+   "That thermal pulses are surface explosions visible as novae; they are internal shell events.",
+   "That mass-loss rates are precisely known; dust-based estimates carry factor uncertainties."
+  ],
+  "whereThisLands": "Shell instabilities, dredge-up and dusty winds strip the star; photoionised ejecta and a cooling white dwarf are the visible aftermath."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "AGB stars have carbon-oxygen cores with hydrogen and helium shell burning beneath extended cool envelopes."
+  },
+  {
+   "id": "C02",
+   "claim": "Helium-shell thermal pulses recur every 10⁴–10⁵ years, briefly raising shell luminosity by orders of magnitude."
+  },
+  {
+   "id": "C03",
+   "claim": "Third dredge-up brings carbon and s-process elements to the surface, making carbon stars when C/O exceeds one."
+  },
+  {
+   "id": "C04",
+   "claim": "Pulsation and radiation pressure on dust drive AGB winds at 10–30 km/s, reaching superwind rates near 10⁻⁵ M☉/yr."
+  },
+  {
+   "id": "C05",
+   "claim": "Planetary nebulae are photoionised ejected envelopes, expanding at tens of km/s and visible for roughly 10⁴ years."
+  },
+  {
+   "id": "C06",
+   "claim": "Central stars heat at roughly constant luminosity to 10⁵ K before fading as white dwarfs."
+  },
+  {
+   "id": "C07",
+   "claim": "Forbidden lines such as [O III] 500.7 nm dominate nebular cooling and diagnose temperature and density."
+  },
+  {
+   "id": "C08",
+   "claim": "Initial–final mass relation maps progenitor mass to white-dwarf mass, roughly 0.55 M☉ remnant from a solar progenitor."
+  },
+  {
+   "id": "C09",
+   "claim": "AGB winds are a major source of carbon, s-process elements and interstellar dust."
+  },
+  {
+   "id": "C10",
+   "claim": "Nebular morphology, round, elliptical or bipolar, records binary interaction and wind shaping, not spherical ejection alone."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Double shell burning and thermal pulses",
+   "bullets": [
+    {
+     "text": "On the asymptotic giant branch, hydrogen and helium shells burn alternately around a degenerate carbon-oxygen core growing toward about 0.55 to 0.6 solar masses for a solar progenitor. Luminosities reach thousands of solar, radii hundreds of solar radii, and surface temperatures fall near 3,000 kelvin, favouring molecule and dust formation.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on asymptotic-giant-branch structure"
+      }
+     ]
+    },
+    {
+     "text": "The helium shell is thin and thermally unstable: ignition raises temperature, which raises burning, which heats further until expansion and the hydrogen shell's temporary extinction restore balance. These thermal pulses recur every ten thousand to a hundred thousand years, shorter intervals for more massive cores, each lasting centuries in its bright phase.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on helium-shell thermal pulses"
+      }
+     ]
+    },
+    {
+     "text": "After a pulse, envelope convection deepens into the intershell region, third dredge-up, carrying carbon-12 and slow neutron-capture, s-process, elements to the surface. Repeated dredge-up can push carbon-to-oxygen ratio above one, producing carbon stars whose spectra and dust chemistry switch from oxide to carbide species.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on third dredge-up, carbon stars and s-process"
+      }
+     ]
+    },
+    {
+     "text": "Neutrons for the s-process come mainly from carbon-13 plus alpha particles in a radiative pocket between pulses, with neon-22 contributing in more massive AGB stars. The resulting abundance patterns, observed in AGB spectra and presolar grains in meteorites, test neutron exposure and mixing prescriptions quantitatively.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on third dredge-up, carbon stars and s-process"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Mass loss: pulsation, dust and superwind",
+   "bullets": [
+    {
+     "text": "AGB stars pulsate as Mira and semi-regular variables with periods of hundreds of days and large amplitudes, levitating gas to radii where temperatures fall below about 1,500 kelvin and dust condenses. Radiation pressure on dust then drags gas outward, a two-stage wind mechanism supported by infrared excesses and molecular-line profiles.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on AGB pulsation, dust and mass loss"
+      }
+     ]
+    },
+    {
+     "text": "Wind speeds of ten to thirty kilometres per second and mass-loss rates from 10⁻⁷ up to 10⁻⁵ solar masses per year in the superwind phase remove the envelope within roughly a hundred thousand years at peak rates. Rates inferred from CO lines and dust emission carry factor-of-two systematics from distances and assumed gas-to-dust ratios.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on AGB pulsation, dust and mass loss"
+      }
+     ]
+    },
+    {
+     "text": "Mass loss terminates AGB evolution: once envelope mass falls below a critical value, the star contracts and heats at roughly constant luminosity, leaving the giant branch. The core mass at that moment, set by the race between core growth and envelope removal, becomes the white-dwarf mass.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on initial–final mass relation"
+      }
+     ]
+    },
+    {
+     "text": "These winds enrich the interstellar medium with carbon, nitrogen, s-process elements and dust grains, complementing supernova yields. Presolar silicon-carbide grains in meteorites, with isotopic ratios matching AGB models, are direct samples of this material condensed around dying stars before the Sun formed.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "ch. on AGB enrichment and presolar grains"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Planetary nebulae: photoionised ejecta",
+   "bullets": [
+    {
+     "text": "As the exposed core heats past about 30,000 kelvin, its ultraviolet photons ionise the previously ejected envelope, which glows as a planetary nebula. Expansion at twenty to forty kilometres per second over ten thousand years gives sizes of a few tenths of a parsec, matching observed nebulae before they disperse into the interstellar medium.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on planetary-nebula expansion and lifetimes"
+      }
+     ]
+    },
+    {
+     "text": "Nebular spectra are dominated by recombination lines of hydrogen and helium and collisionally excited forbidden lines, notably doubly ionised oxygen at 500.7 nanometres, which can outshine hydrogen-beta. Line ratios diagnose electron temperature near ten thousand kelvin and densities from hundreds to tens of thousands per cubic centimetre.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on nebular forbidden lines and diagnostics"
+      }
+     ]
+    },
+    {
+     "text": "Central stars cross the HR diagram at roughly constant luminosity, heating to near a hundred thousand kelvin, then fade down white-dwarf cooling tracks as nuclear burning dies. The race between central-star heating and nebular expansion decides whether a bright nebula forms at all, especially for low-mass progenitors.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on planetary-nebula central stars"
+      }
+     ]
+    },
+    {
+     "text": "Morphologies are rarely spherical: elliptical and bipolar nebulae dominate catalogues, with jets, knots and haloes recording earlier AGB mass-loss geometry. Binary companions, common among central stars, shape ejecta through common-envelope interaction, though the fraction requiring binaries remains debated from survey completeness.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on planetary-nebula morphology and binary shaping"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Remnants and limits",
+   "bullets": [
+    {
+     "text": "The initial–final mass relation, from white dwarfs in clusters of known age and progenitor mass, rises from about 0.55 solar masses remnant for a solar progenitor to near a solar mass for progenitors of several solar masses. Its scatter records metallicity, binary interaction and mass-loss variation between stars.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on initial–final mass relation"
+      }
+     ]
+    },
+    {
+     "text": "White dwarfs born from AGB cores are carbon-oxygen, or oxygen-neon for progenitors above roughly eight solar masses that ignited carbon. Their masses, measured by spectroscopy, gravitational redshift and binaries, close the loop on AGB mass-loss prescriptions used in population synthesis.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on initial–final mass relation"
+      }
+     ]
+    },
+    {
+     "text": "Distances to planetary nebulae remain a weak link: expansion parallaxes, central-star modelling and statistical scales disagree at tens of percent for individual objects. Nebular masses and central-star luminosities inherit those errors, qualifying claims about progenitor masses from nebular samples alone.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on planetary-nebula expansion and lifetimes"
+      }
+     ]
+    },
+    {
+     "text": "Hot-bottom burning in more massive AGB stars, above about four solar masses, processes dredged carbon into nitrogen at the envelope base, preventing carbon-star formation and altering yields. The mass threshold depends on convection treatment, a model uncertainty propagating into chemical-evolution predictions for nitrogen.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on third dredge-up, carbon stars and s-process"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "AGB to planetary nebula to white dwarf track",
+   "kind": "hr",
+   "spec": "Computed schematic HR diagram: x-axis effective temperature 2,500–150,000 K decreasing rightward logarithmic; y-axis luminosity 10⁻²–10⁴·⁵ L☉ logarithmic. Series: AGB ascent to ~10⁴ L☉ at 3,000 K with thermal-pulse loops schematic; constant-luminosity heating track to 100,000 K; white-dwarf cooling descent. Mark planetary-nebula visibility window where T>30,000 K and envelope still dense, declared schematic.",
+   "alt": "Envelope loss ends the AGB; the core heats, ionises ejecta, then cools as a white dwarf."
+  },
+  {
+   "id": "d2",
+   "title": "Nebular expansion age and size",
+   "kind": "plot",
+   "spec": "Computed plot: x-axis expansion velocity 10–50 km/s; y-axis age in years logarithmic 10³–10⁵. Series: age = r/v for nebular radii r=0.1, 0.3, 1.0 pc. Mark typical point 0.3 pc at 20 km/s ≈ 14,700 yr. Annotate visibility window roughly 10⁴ yr before dispersal and central-star fading.",
+   "alt": "Expansion ages of order ten thousand years match nebular visibility lifetimes."
+  }
+ ],
+ "practice": {
+  "title": "Planetary-nebula expansion age",
+  "prompt": "A planetary nebula has radius r = 0.30 pc and expansion velocity v = 20 km/s (1 pc = 3.0857×10¹⁶ m). Compute its expansion age in years assuming constant velocity. In your solution, note why this is an estimate rather than an exact age.",
+  "checker": {
+   "type": "numeric",
+   "expected": 14700,
+   "tolerance": 700,
+   "unit": "years"
+  },
+  "rubric": [
+   "Radius converted to metres or km consistently",
+   "Age = r/v computed, near 1.47×10⁴ years",
+   "Constant-velocity assumption stated",
+   "Caveat: acceleration, geometry or pattern versus material speed"
+  ],
+  "solution": "r = 0.30 × 3.0857×10¹⁶ m = 9.26×10¹⁵ m. Age = r/v = 9.26×10¹⁵ / 2.0×10⁴ s = 4.63×10¹¹ s ≈ 1.47×10⁴ years. This assumes constant expansion from a point; real nebulae accelerate as ionisation and fast winds act, radii depend on which shell is measured, and spectroscopic velocity samples line-of-sight motion, so expansion ages are good to tens of percent, not exact chronology."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "AGB structure in one line?",
+   "back": "Carbon-oxygen core, H and He shells, huge cool envelope.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on asymptotic-giant-branch structure"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Thermal pulses: cause and cadence?",
+   "back": "Helium-shell thermal instability, every 10⁴–10⁵ years.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on helium-shell thermal pulses"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Third dredge-up brings up what?",
+   "back": "Carbon and s-process elements; C/O > 1 makes a carbon star.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on third dredge-up, carbon stars and s-process"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "How are AGB winds driven?",
+   "back": "Pulsation levitates gas; dust condenses; radiation pressure on dust drags gas out.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on AGB pulsation, dust and mass loss"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Superwind rates and speeds?",
+   "back": "Up to ~10⁻⁵ M☉/yr at 10–30 km/s, removing the envelope.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on AGB pulsation, dust and mass loss"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What is a planetary nebula physically?",
+   "back": "Photoionised ejected envelope around a hot exposed core, visible ~10⁴ years.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on planetary-nebula expansion and lifetimes"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Dominant nebular coolant line?",
+   "back": "[O III] 500.7 nm forbidden line, often outshining Hβ.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on nebular forbidden lines and diagnostics"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Central-star HR path?",
+   "back": "Heats at roughly constant L to ~10⁵ K, then fades as a white dwarf.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on planetary-nebula central stars"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Initial–final mass relation example?",
+   "back": "Solar progenitor leaves roughly a 0.55 M☉ white dwarf.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on initial–final mass relation"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why are nebulae rarely spherical?",
+   "back": "Binary shaping and wind geometry produce elliptical/bipolar morphologies.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on planetary-nebula morphology and binary shaping"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Thermal pulses on the AGB originate in:",
+   "options": [
+    "Hydrogen fusion reigniting in the core",
+    "Envelope pulsation shocking the surface",
+    "Helium-shell thermal instability cycles",
+    "Companion stars striking the envelope"
+   ],
+   "answerIndex": 2,
+   "explanation": "The thin helium shell ignites unstably every 10⁴–10⁵ years.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on helium-shell thermal pulses"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Carbon stars form when third dredge-up pushes:",
+   "options": [
+    "Oxygen above carbon in the envelope",
+    "Iron abundance above solar values",
+    "Helium above hydrogen in the core",
+    "Carbon-to-oxygen ratio above one"
+   ],
+   "answerIndex": 3,
+   "explanation": "C/O > 1 switches chemistry from oxides to carbides.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on third dredge-up, carbon stars and s-process"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "AGB wind driving requires dust because:",
+   "options": [
+    "Dust supplies the nuclear fuel burned",
+    "Gas alone couples weakly to radiation",
+    "Pulsation stops without dust grains",
+    "Magnetic fields anchor to dust only"
+   ],
+   "answerIndex": 1,
+   "explanation": "Radiation pressure acts on dust; collisions drag the gas.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on AGB pulsation, dust and mass loss"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Planetary nebulae shine mainly by:",
+   "options": [
+    "Reflected starlight from dust grains",
+    "Synchrotron emission from fast electrons",
+    "Photoionised gas recombining and cooling",
+    "Thermal emission from a hot surface"
+   ],
+   "answerIndex": 2,
+   "explanation": "UV from the central star ionises ejecta; recombination and forbidden lines glow.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on planetary-nebula expansion and lifetimes"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "The [O III] 500.7 nm line is called forbidden because:",
+   "options": [
+    "Its transition is slow, needing low density",
+    "It is absorbed by Earth's atmosphere",
+    "Oxygen cannot emit in visible light",
+    "It violates energy conservation in the nebula"
+   ],
+   "answerIndex": 0,
+   "explanation": "Metastable transition radiates only where collisions are rare.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on nebular forbidden lines and diagnostics"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "A solar-mass progenitor typically leaves a white dwarf near:",
+   "options": [
+    "0.25 solar masses after mass loss",
+    "0.55 solar masses after mass loss",
+    "1.0 solar masses, losing nothing",
+    "1.4 solar masses, gaining mass"
+   ],
+   "answerIndex": 1,
+   "explanation": "Initial–final mass relation gives roughly 0.55 M☉.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on initial–final mass relation"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Nebular expansion age r/v is approximate chiefly because:",
+   "options": [
+    "Radius cannot be measured at all",
+    "Light travel time dominates the estimate",
+    "Nebulae expand at relativistic speeds",
+    "Expansion speed changes and geometry varies"
+   ],
+   "answerIndex": 3,
+   "explanation": "Acceleration, shell choice and projection limit precision.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on planetary-nebula expansion and lifetimes"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Presolar grains in meteorites matter here because they:",
+   "options": [
+    "Sample AGB wind material isotopically",
+    "Formed in planetary nebulae around the Sun",
+    "Prove the IMF varies with environment",
+    "Date the oldest globular clusters"
+   ],
+   "answerIndex": 0,
+   "explanation": "Isotopic ratios match AGB dredge-up predictions.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on AGB enrichment and presolar grains"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4",
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "kippenhahn-stellar-2e",
+   "note": "Deep-tier treatment of interiors, energy generation and evolution."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate depth and structure reference for stellar physics."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry readability floor and basic observational context."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Initial–final mass relation giving roughly 0.55 solar masses remnant for a solar progenitor, as summarised in Kippenhahn et al. 2e",
+   "asOf": "2012",
+   "sourceId": "kippenhahn-stellar-2e"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Diagram-only unit: practice is a nebular expansion-age calculation; computed diagrams carry the track and age relation, and no runnable-code requirement applies."
+}

@@ -1,0 +1,753 @@
+{
+ "id": "AS62",
+ "slug": "feedback-winds-supernovae-superbubbles-turbulence",
+ "title": "Feedback: winds, supernovae, superbubbles, turbulence",
+ "half": "astronomy",
+ "sectionId": "astronomy-f",
+ "sectionTitle": "F ISM & Milky Way",
+ "prereqs": [
+  "AS54",
+  "AS59"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "How does energy from massive stars reshape the gas that made them, and what limits star formation's efficiency?",
+ "summary": "Winds and supernovae inject energy and momentum that inflate superbubbles, drive turbulence and expel gas, regulating star formation to low efficiency per free-fall time. Whether feedback acts mainly through energy or momentum, and how much escapes the disk, decides galaxy-scale outcomes.",
+ "entry": {
+  "invitation": "Massive stars are violent neighbours: they blow winds, explode, and stir the gas around them for millions of years.",
+  "whyItMatters": "Without this feedback, cold gas would collapse into stars far faster than observed. The observed few-percent efficiency per free-fall time, the thickness of galactic disks, and the escape of enriched gas all trace back to how stellar energy couples to the interstellar medium.",
+  "shortAnswer": "A massive star returns energy through radiation, a fast wind carrying roughly 10\u00b3\u2076 to 10\u00b3\u2077 erg per second, and finally a supernova releasing about 10\u2075\u00b9 erg of kinetic energy. In a clustered association, dozens of supernovae over tens of millions of years inflate a superbubble hundreds of parsecs across, sweeping gas into a shell that can trigger or suppress further collapse. Much of the hot interior energy is radiated away where the shell cools, so momentum, roughly a few times 10\u2075 solar masses times kilometres per second per supernova, is often the more robust currency. The same motions drive interstellar turbulence with a linewidth-size relation near sigma proportional to size to the one-half power, providing support against gravity. Feedback therefore self-regulates: star formation raises pressure and turbulence until gas is dispersed or expelled, keeping the efficiency per free-fall time near one percent in typical disks and higher only in dense starbursts.",
+  "canSay": [
+   "Supernovae supply about 10\u2075\u00b9 erg each, but radiative losses make momentum the sturdier budget.",
+   "Clustered supernovae inflate superbubbles hundreds of parsecs wide over tens of millions of years.",
+   "Feedback keeps star-formation efficiency near one percent per free-fall time in normal disks.",
+   "Turbulence driven by feedback helps support gas against gravitational collapse."
+  ],
+  "shouldNotClaim": [
+   "That all supernova energy stays in the gas as useful work; shells radiate much of it.",
+   "That feedback only destroys clouds; shells also compress gas and can trigger collapse.",
+   "That a single efficiency number applies from molecular clouds to starburst galaxies."
+  ],
+  "whereThisLands": "Stellar feedback is a regulator with losses: energy is plentiful, coupling is partial, and momentum plus geometry decide what the gas actually does."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "A core-collapse supernova releases ~10\u2075\u00b9 erg kinetic energy; winds and radiation act before it explodes."
+  },
+  {
+   "id": "C02",
+   "claim": "Radiative cooling in dense shells removes much thermal energy, so terminal momentum per supernova (~2-4\u00d710\u2075 M\u2609 km/s) is comparatively robust."
+  },
+  {
+   "id": "C03",
+   "claim": "Clustered supernovae inflate superbubbles; Weaver-type solutions give R \u221d (L/n)^(1/5) t^(3/5)."
+  },
+  {
+   "id": "C04",
+   "claim": "Superbubble shells can both disperse clouds and compress gas into new collapsing layers."
+  },
+  {
+   "id": "C05",
+   "claim": "Feedback drives ISM turbulence with linewidth increasing with scale, roughly \u03c3 \u221d L^0.5."
+  },
+  {
+   "id": "C06",
+   "claim": "Turbulent and thermal pressure support disks; midplane pressure correlates with star-formation rate surface density."
+  },
+  {
+   "id": "C07",
+   "claim": "Star-formation efficiency per free-fall time is ~1% in typical molecular gas, higher in dense starbursts."
+  },
+  {
+   "id": "C08",
+   "claim": "Hot gas vents through chimneys and fountains; some enriched material escapes, much rains back."
+  },
+  {
+   "id": "C09",
+   "claim": "Radiation pressure and photoionization dominate feedback at the earliest, densest stages before supernovae."
+  },
+  {
+   "id": "C10",
+   "claim": "Feedback strength relative to gravity sets disk thickness, outflow mass loading, and quenching in shallow potentials."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Energy and momentum injection",
+   "bullets": [
+    {
+     "text": "Before exploding, a massive star pushes on its surroundings three ways: radiation pressure on dust, photoionization heating gas to 10,000 kelvin, and a wind at 1,000 to 3,000 kilometres per second losing up to 10\u207b\u2075 solar masses per year. At mechanical luminosities of 10\u00b3\u2076 to 10\u00b3\u2077 erg per second sustained for a few million years, the wind alone delivers roughly 10\u2075\u2070 to 10\u2075\u00b9 erg, comparable to the supernova that follows, but spread over time enough to carve a cavity first.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on stellar feedback"
+      }
+     ]
+    },
+    {
+     "text": "The supernova itself deposits about 10\u2075\u00b9 erg as kinetic energy of ejecta moving near 10,000 kilometres per second. The blast wave sweeps up interstellar gas, and once the shocked shell cools below about a million kelvin it radiates efficiently, collapsing to a thin dense shell. From then on the bubble expands mainly by momentum conservation, and the surviving momentum, a few 10\u2075 solar masses kilometres per second, varies only weakly with ambient density.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on supernova remnants and feedback"
+      }
+     ]
+    },
+    {
+     "text": "Massive stars form in clusters, so supernovae arrive in sequence over 10 to 40 million years inside the cavity earlier explosions cleared. With mechanical luminosity L sustained in gas of density n, the classic Weaver solution gives bubble radius growing as (L/n) to the one-fifth times t to the three-fifths; a luminosity of 10\u00b3\u2078 erg per second in unit-density gas reaches about 100 parsecs in 10 million years.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on superbubbles and the interstellar medium"
+      }
+     ]
+    },
+    {
+     "text": "The swept-up shell is where feedback turns ambiguous: expanding at 10 to 30 kilometres per second it can shred a neighbouring cloud, yet the same compression raises density in the shell until parts become gravitationally unstable and collapse. Triggered star formation along bubble rims is observed, so feedback redistributes where stars form even while limiting how much gas converts overall.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on feedback and star formation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Turbulence and pressure support",
+   "bullets": [
+    {
+     "text": "Molecular clouds show linewidths far above thermal: a 10 parsec cloud typically disperses at 2 to 3 kilometres per second, while 15 kelvin gas has a sound speed near 0.2 kilometres per second. Linewidth grows with size roughly as the square root, the signature of a turbulent cascade fed at large scales by feedback and gravity and dissipated in shocks at small scales.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on interstellar turbulence"
+      }
+     ]
+    },
+    {
+     "text": "That turbulence is not decoration; together with thermal, magnetic and cosmic-ray pressure it supports the gas disk against its own weight. In the Milky Way the midplane pressure is of order 10\u2074 kelvin per cubic centimetre in Boltzmann units, and galaxies with higher star-formation surface density show proportionally higher pressure, as expected if feedback supplies the support that gravity demands.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "binney-tremaine-2e",
+       "locator": "ch. on disk dynamics and pressure"
+      }
+     ]
+    },
+    {
+     "text": "Counting young stars against available molecular gas gives the efficiency per free-fall time: typically about one percent, meaning a cloud converts only a small fraction of its mass before dispersal over a few free-fall times. Dense starburst gas reaches ten percent or more, showing the regulation is environmental, set by density, pressure and potential depth rather than a universal constant of nature.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on star formation efficiency"
+      }
+     ]
+    },
+    {
+     "text": "Hot gas at millions of kelvin fills superbubble interiors and, where bubbles break out of the disk, vents into the halo through chimneys. X-ray and ultraviolet absorption studies trace this fountain flow: much of the lifted, enriched gas cools and rains back over tens of millions of years, while in shallow dwarf-galaxy potentials a larger share escapes entirely, carrying metals with it.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on galactic fountains and outflows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Budgets that decide outcomes",
+   "bullets": [
+    {
+     "text": "A useful sanity check compares momentum supply with disk weight: each supernova delivers roughly 3\u00d710\u2075 solar masses kilometres per second, and one supernova per hundred solar masses of stars formed gives about 3,000 kilometres per second of momentum per unit stellar mass. Maintaining turbulence at 10 kilometres per second in gas that dissipates in a crossing time requires a comparable supply, which is why the numbers close without fine tuning.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on momentum-driven feedback"
+      }
+     ]
+    },
+    {
+     "text": "Energy budgets close less cleanly because cooling losses depend on density structure: a supernova in uniform gas of one particle per cubic centimetre retains more hot interior than one exploding beside a dense cloud wall, where radiation drains the bubble. Simulations therefore track momentum injection or resolve the cooling radius, and unresolved energy injection is a known failure mode that overdrives outflows in galaxy models.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on feedback implementation"
+      }
+     ]
+    },
+    {
+     "text": "Radiation pressure matters most early, when the cluster is still embedded: a luminous cluster of 10\u2076 solar luminosities exerts force L/c, about 10\u00b2\u2079 dynes, and on dusty gas the effective opacity boosts coupling well above electron scattering. Whether radiation expels the natal cloud before supernovae begin depends on cluster mass and gas surface density, a threshold that separates gentle dispersal from bound cluster survival.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on massive star formation and feedback"
+      }
+     ]
+    },
+    {
+     "text": "Outflow strength is quoted as mass loading, the ratio of outflow rate to star-formation rate: values near or below one are typical for massive disks, while dwarfs can exceed ten. The trend follows escape velocity, since feedback energy per unit stellar mass is roughly fixed while the binding energy per unit gas mass scales with circular velocity squared, so shallow potentials lose gas far more easily.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on galactic outflows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Open edges of the feedback picture",
+   "bullets": [
+    {
+     "text": "Cosmic rays accelerated in supernova shocks add a pressure component that diffuses far from its sources and may drive winds in a smoother, less lossy way than hot gas. Their energy density near the Sun rivals thermal and magnetic pressures, each around 1 electron volt per cubic centimetre, but how that partitions in other galaxies, and how streaming losses limit it, remains actively modelled rather than settled.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on cosmic rays in the ISM"
+      }
+     ]
+    },
+    {
+     "text": "Magnetic fields channel feedback: field lines draped around bubbles resist expansion across them, and tension can confine hot gas or guide venting along vertical field. Observed field strengths of a few microgauss give pressures comparable to turbulence, so purely hydrodynamic feedback estimates carry systematic error wherever field geometry is ordered rather than tangled.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on magnetic fields and turbulence"
+      }
+     ]
+    },
+    {
+     "text": "The timing problem is real: most star formation in a cloud may finish before the first supernova, since massive stars live 3 to 10 million years while clouds disperse in a similar span. Pre-supernova feedback \u2014 ionization, winds, radiation \u2014 must therefore do much of the regulating, and models that only inject supernova energy systematically form stars too efficiently in dense gas.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on pre-supernova feedback"
+      }
+     ]
+    },
+    {
+     "text": "At galaxy scale, feedback prescriptions remain subgrid in simulations that cannot resolve parsec-scale cooling, so predictions for outflow loading and quenching carry model dependence that observations only partly constrain. The robust statements are the budgets and scalings; the uncertain ones are coupling efficiencies in specific environments, which is why this unit quotes ranges with conditions rather than single numbers.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "mo-galaxy-formation",
+       "locator": "ch. on galaxy formation modelling"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Superbubble growth",
+   "kind": "plot",
+   "spec": "x-axis time 0-30 Myr, y-axis radius pc; Weaver curves R=27(L38/n0)^(1/5) t6^(3/5) pc for L38=0.3,1,3 at n0=1/cm3; mark 107 pc at 10 Myr for L38=1; linear axes.",
+   "alt": "Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years."
+  },
+  {
+   "id": "d2",
+   "title": "Linewidth-size relation",
+   "kind": "plot",
+   "spec": "log-log: x-axis cloud size 0.1-100 pc, y-axis velocity dispersion 0.1-10 km/s; line sigma=0.7 L^0.5 km/s with L in pc; horizontal line at thermal 0.2 km/s for 15 K; shaded scatter factor 2.",
+   "alt": "Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Superbubble radius",
+  "prompt": "An association supplies mechanical luminosity L = 1.0\u00d710\u00b3\u2078 erg/s into gas of density n\u2080 = 1 cm\u207b\u00b3 for t = 10 Myr. Using R = 27 (L\u2083\u2088/n\u2080)^(1/5) t\u2086^(3/5) pc, where L\u2083\u2088 is L in 10\u00b3\u2078 erg/s and t\u2086 is t in Myr, compute R in parsecs.",
+  "checker": {
+   "type": "numeric",
+   "expected": 107.5,
+   "tolerance": 5,
+   "unit": "pc"
+  },
+  "rubric": [
+   "Correct Weaver scaling applied",
+   "Exponents 1/5 and 3/5 used",
+   "Units stated as parsecs",
+   "Result near 107 pc"
+  ],
+  "solution": "R = 27 \u00d7 1^(1/5) \u00d7 10^(3/5) = 27 \u00d7 3.98 \u2248 107 pc."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Kinetic energy of a core-collapse supernova?",
+   "back": "About 10\u2075\u00b9 erg, initially in ejecta near 10,000 km/s.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on stellar feedback"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Why is momentum the robust feedback currency?",
+   "back": "Shells radiate much thermal energy, but terminal momentum ~2-4\u00d710\u2075 M\u2609 km/s per supernova varies weakly with density.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on supernova remnants and feedback"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Superbubble radius scaling?",
+   "back": "R \u221d (L/n)^(1/5) t^(3/5); L=10\u00b3\u2078 erg/s, n=1/cm\u00b3 gives ~107 pc at 10 Myr.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on superbubbles and the interstellar medium"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Can feedback trigger star formation?",
+   "back": "Yes: expanding shells compress gas until parts collapse, even while dispersing other clouds.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on feedback and star formation"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Linewidth-size relation form?",
+   "back": "\u03c3 grows roughly as L^0.5, e.g. 2-3 km/s at 10 pc versus 0.2 km/s thermal at 15 K.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on interstellar turbulence"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What supports the gas disk vertically?",
+   "back": "Thermal, turbulent, magnetic and cosmic-ray pressure balancing disk weight; pressure rises with star-formation surface density.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on disk dynamics and pressure"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Typical efficiency per free-fall time?",
+   "back": "About 1% in normal molecular gas, ten percent or more in dense starbursts.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on star formation efficiency"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Galactic fountain: what happens?",
+   "back": "Hot enriched gas vents to the halo, cools and largely rains back; dwarfs lose more to escape.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on galactic fountains and outflows"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Which feedback acts first in a natal cloud?",
+   "back": "Radiation pressure, photoionization and winds, before any supernova at 3-10 Myr.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on massive star formation and feedback"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Mass loading trend with galaxy mass?",
+   "back": "Outflow/star-formation ratio near \u22641 in massive disks, can exceed 10 in dwarfs with shallow potentials.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on galactic outflows"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A supernova's kinetic energy is closest to:",
+   "options": [
+    "10\u2075\u2075 erg in total",
+    "10\u2075\u00b9 erg in total",
+    "10\u2074\u00b3 erg in total",
+    "10\u2074\u2077 erg in total"
+   ],
+   "answerIndex": 1,
+   "explanation": "Core-collapse events release about 10\u2075\u00b9 erg kinetically.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on stellar feedback"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "After shell cooling, bubble expansion is mainly:",
+   "options": [
+    "Momentum-conserving",
+    "Dominated by gravity",
+    "Halted completely",
+    "Driven by radiation"
+   ],
+   "answerIndex": 0,
+   "explanation": "Radiative losses remove thermal drive; momentum persists.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on supernova remnants and feedback"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Doubling bubble age at fixed luminosity grows R by:",
+   "options": [
+    "Factor 1.15 roughly",
+    "Factor 2.00 exactly",
+    "Factor 1.52 roughly",
+    "Factor 4.00 roughly"
+   ],
+   "answerIndex": 2,
+   "explanation": "R \u221d t^(3/5); 2^0.6 = 1.52.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on superbubbles and the interstellar medium"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Shell-triggered collapse requires the shell to:",
+   "options": [
+    "Expand without sweeping up ambient gas",
+    "Lose their magnetic field and dust",
+    "Become gravitationally unstable",
+    "Heat above a million kelvin throughout"
+   ],
+   "answerIndex": 2,
+   "explanation": "Compression raises density until self-gravity wins locally.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on feedback and star formation"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "A 10 pc cloud linewidth of 2.5 km/s versus 0.2 thermal implies:",
+   "options": [
+    "Relativistic bulk gas flows",
+    "Supersonic turbulence",
+    "Purely thermal support",
+    "No internal gas motion"
+   ],
+   "answerIndex": 1,
+   "explanation": "Linewidth far exceeds sound speed: turbulent support dominates.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. on interstellar turbulence"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Higher star-formation surface density galaxies show:",
+   "options": [
+    "Pressure independent of it",
+    "Lower midplane pressure",
+    "Zero gas pressure",
+    "Higher midplane pressure"
+   ],
+   "answerIndex": 3,
+   "explanation": "Feedback pressure balances greater disk weight.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "binney-tremaine-2e",
+     "locator": "ch. on disk dynamics and pressure"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Efficiency per free-fall time near 1% means clouds:",
+   "options": [
+    "Convert only a little gas",
+    "Convert fully in one collapse",
+    "Convert all gas to metals",
+    "Never form any stars"
+   ],
+   "answerIndex": 0,
+   "explanation": "Only a small fraction becomes stars before feedback disperses gas.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on star formation efficiency"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Dwarf galaxies lose enriched gas more easily because:",
+   "options": [
+    "Escape velocity is higher",
+    "Their gas is fully ionized",
+    "They have no supernovae",
+    "Their potentials are shallow"
+   ],
+   "answerIndex": 3,
+   "explanation": "Fixed feedback per stellar mass versus binding \u221d v_circ\u00b2.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "mo-galaxy-formation",
+     "locator": "ch. on galactic outflows"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "draine-ism",
+   "note": "Feedback, turbulence, fountains"
+  },
+  {
+   "sourceId": "mo-galaxy-formation",
+   "note": "Galaxy-scale feedback and efficiencies"
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Superbubbles and massive stars"
+  },
+  {
+   "sourceId": "binney-tremaine-2e",
+   "note": "Disk pressure support"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Star-formation efficiency per free-fall time ~1% in normal molecular gas, as assessed in Mo et al. (2010); refresh against later surveys",
+   "asOf": "2010",
+   "sourceId": "mo-galaxy-formation"
+  }
+ ],
+ "codeNaReason": "Registry marks AS62 diagram-only (D); the practice is a worked superbubble budget calculation rather than a simulation."
+}

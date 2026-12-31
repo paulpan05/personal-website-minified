@@ -1,0 +1,784 @@
+{
+ "id": "AS52",
+ "slug": "type-ia-supernovae-progenitors-light-curves-cosmology-link",
+ "title": "Type Ia supernovae: progenitors, light curves, cosmology link",
+ "half": "astronomy",
+ "sectionId": "astro-e",
+ "sectionTitle": "E Compact objects & high-energy",
+ "prereqs": [
+  "AS51"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "Why do exploding white dwarfs make standardisable candles, and what still limits their cosmological use?",
+ "summary": "Type Ia supernovae are thermonuclear explosions of carbon-oxygen white dwarfs whose peak luminosity correlates with light-curve width. Standardising that correlation yields distances to high redshift, while progenitor identity and population drift remain the open systematics.",
+ "entry": {
+  "invitation": "A white dwarf ignited in its degenerate core does not collapse quietly: it ignites carbon fusion throughout its core and blows itself apart, briefly outshining its galaxy.",
+  "whyItMatters": "These explosions are visible across the universe and, once standardised, revealed cosmic acceleration. Understanding what explodes, and whether explosions change over cosmic time, decides how far that conclusion can be pushed.",
+  "shortAnswer": "A Type Ia supernova is the thermonuclear disruption of a carbon-oxygen white dwarf, leaving no compact remnant in normal events; peculiar Type Iax events may leave a bound remnant. Because the exploding mass and fuel are similar from event to event, peak luminosities cluster near absolute magnitude minus 19.3, about 5 billion solar luminosities. They are not identical: brighter events decline more slowly, a width-luminosity relation that lets observers standardise each event to roughly 0.1 magnitude precision using light-curve shape and colour. Radioactive nickel-56 decay powers the light curve, so peak brightness tracks nickel mass. Two progenitor channels compete: accretion from a non-degenerate companion, and merger of two white dwarfs. Both channels appear to contribute, in proportions still argued over. Standardised Type Ia distances, compared with redshift, showed distant supernovae fainter than a decelerating universe predicts, evidence for accelerated expansion now cross-checked by other probes. Peculiar subtypes, overluminous and subluminous, are excluded or modelled separately so they do not bias the standardised sample used for cosmology in practice.",
+  "canSay": [
+   "Type Ia events are thermonuclear white dwarf explosions with no compact remnant.",
+   "Peak luminosity correlates with light-curve width, enabling standardisation to about 0.1 mag.",
+   "Nickel-56 decay powers the light curve; peak brightness tracks nickel yield.",
+   "Both single-degenerate and double-degenerate progenitor channels likely contribute."
+  ],
+  "shouldNotClaim": [
+   "Do not call Type Ia supernovae identical standard candles; they are standardisable, with corrections.",
+   "Do not claim the progenitor channel is settled for the population as a whole.",
+   "Do not use a Type Ia distance without colour and host-galaxy corrections and their systematics."
+  ],
+  "whereThisLands": "A standardisable explosion, not a perfect candle: width and colour corrections turn white dwarf detonations into the distance tool that exposed cosmic acceleration."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Type Ia supernovae are thermonuclear explosions of carbon-oxygen white dwarfs leaving no compact remnant in normal events; peculiar Type Iax events may leave a bound remnant."
+  },
+  {
+   "id": "C02",
+   "claim": "Peak absolute magnitude clusters near minus 19.3 with raw scatter of a few tenths of a magnitude."
+  },
+  {
+   "id": "C03",
+   "claim": "Brighter Type Ia events have broader light curves; shape standardisation reaches about 0.1 mag scatter."
+  },
+  {
+   "id": "C04",
+   "claim": "Nickel-56 decay through cobalt-56 to iron-56 powers the light curve at and after peak."
+  },
+  {
+   "id": "C05",
+   "claim": "Spectra show silicon and iron-group elements with no hydrogen, distinguishing Type Ia from core-collapse events."
+  },
+  {
+   "id": "C06",
+   "claim": "Single-degenerate accretion and double-degenerate merger channels both remain viable and probably both occur."
+  },
+  {
+   "id": "C07",
+   "claim": "Sub-Chandrasekhar double detonations can reproduce many normal Type Ia properties."
+  },
+  {
+   "id": "C08",
+   "claim": "Colour corrections mix intrinsic variation with dust extinction, a leading systematic."
+  },
+  {
+   "id": "C09",
+   "claim": "Host-galaxy properties correlate with standardised brightness at the few-hundredths-of-a-magnitude level."
+  },
+  {
+   "id": "C10",
+   "claim": "Standardised Type Ia distances versus redshift provided the original evidence for cosmic acceleration."
+  },
+  {
+   "id": "C11",
+   "claim": "Population drift with redshift could mimic or mask cosmological signals if progenitors evolve."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism",
+   "bullets": [
+    {
+     "text": "In a degenerate core, heating does not cause expansion, so it does not cause cooling. Ignite carbon fusion in a white dwarf near the Chandrasekhar mass and temperature runs away in seconds: the whole star burns to iron-group and intermediate-mass elements, releasing about 10^51 erg and unbinding itself completely.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on degenerate cores and thermonuclear runaway"
+      }
+     ]
+    },
+    {
+     "text": "That runaway is why no compact remnant survives in a normal event; peculiar Type Iax events are the exception and may leave a bound white-dwarf remnant. Ejecta expand at 10,000 kilometres per second or more, and spectra near maximum light show silicon, sulfur, and calcium lines with no hydrogen. The absence of hydrogen and presence of strong silicon II define the Type Ia class observationally.",
+     "claimIds": [
+      "C01",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    },
+    {
+     "text": "Peak luminosity is set by radioactive nickel. Burning produces roughly 0.6 solar masses of nickel-56 in a normal event; its decay to cobalt and iron releases gamma rays that thermalise in the ejecta. More nickel means a brighter peak, near absolute magnitude minus 19.3, about 5 x 10^9 solar luminosities.",
+     "claimIds": [
+      "C02",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on supernovae and compact objects"
+      }
+     ]
+    },
+    {
+     "text": "The width-luminosity relation makes standardisation possible. Brighter events stay bright longer because more nickel keeps ejecta hotter and more opaque, slowing photon escape. Measuring decline rate or stretch and applying an empirical correction shrinks scatter from about 0.4 magnitudes to near 0.1, a 5 percent distance per event.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence",
+   "bullets": [
+    {
+     "text": "Colour carries a second correction and a degeneracy. Intrinsically redder events are fainter, but dust in the host galaxy also reddens and dims, with a different ratio. Fitting one colour coefficient mixes the two; near-infrared observations, where dust matters less, test whether the correction is being applied honestly.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    },
+    {
+     "text": "How the white dwarf reaches ignition is unsettled. In the single-degenerate channel it accretes from a normal companion; predicted signatures include surviving companions, stripped hydrogen, and pre-explosion supersoft X-ray sources, none found in the numbers simple versions predict. Absence here is evidence, but with selection caveats.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    },
+    {
+     "text": "In the double-degenerate channel two white dwarfs merge after gravitational-wave inspiral. Observed double white dwarf populations and delay-time distributions, roughly proportional to inverse time since star formation, fit this channel well. Mergers also naturally explain the lack of hydrogen and surviving companions in most remnants.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    },
+    {
+     "text": "Sub-Chandrasekhar models add a third route: a helium shell detonation triggers core detonation in a dwarf below the limit. These reproduce normal light curves with less total mass, which would mean peak brightness tracks nickel fraction more than total mass. Early light-curve behaviour in the first days, where a helium-shell signature might appear, is one observational test of shell involvement.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative-reading",
+   "title": "Quantitative reading",
+   "bullets": [
+    {
+     "text": "Delay times connect explosions to stellar populations. Type Ia rates follow star formation with delays from tens of millions to billions of years, so they occur in elliptical galaxies with no young stars as well as spirals. Any progenitor model must reproduce that broad delay distribution, not just individual events.",
+     "claimIds": [
+      "C06",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    },
+    {
+     "text": "Host-galaxy correlations are a small but stubborn systematic. After shape and colour correction, events in massive, metal-rich hosts are brighter by a few hundredths of a magnitude. Whether this is progenitor age, metallicity, or dust law variation matters when high-redshift hosts differ systematically from nearby calibrators.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on Type Ia supernovae and dark energy"
+      }
+     ]
+    },
+    {
+     "text": "Cosmologically, standardised magnitudes versus redshift trace the expansion history. At redshift 0.5, events are about 0.40 magnitudes fainter than a flat matter-only decelerating model (matter density parameter equal to one) predicts, and about 0.22 magnitudes fainter than an open matter-only model with matter density parameter 0.3, the signature of acceleration; the comparison model must always be named. The inference survived two decades of scrutiny and agrees with microwave-background and baryon-acoustic-oscillation probes.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "ch. on supernova distances and acceleration"
+      }
+     ]
+    },
+    {
+     "text": "Evolution is the systematic that cannot be calibrated away locally. If progenitor age or metallicity shifts standardised brightness with redshift, part of the acceleration signal could be astrophysics. Spectral comparisons across redshift and host-matched subsamples constrain drift to well below the signal, but the argument must be remade for each survey.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "ch. on supernova distances and acceleration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits-and-frontier",
+   "title": "Limits and frontier",
+   "bullets": [
+    {
+     "text": "Rates and demographics sharpen the test. Volumetric Type Ia rates, the fraction of peculiar subtypes such as overluminous 1991T-like and subluminous 1991bg-like events, and their host preferences all shift with redshift in ways progenitor models must match. A channel that fits light curves but not rates is incomplete.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    },
+    {
+     "text": "Remnants and survivors give forensic evidence. Searches for surviving companions in young remnants mostly find none, favouring mergers for those events, while a few systems show interaction signatures. The population is probably mixed, and quoting one channel for all Type Ia events overstates what is known.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      }
+     ]
+    },
+    {
+     "text": "Precision cosmology now demands error budgets at the hundredth-of-a-magnitude level: photometric calibration, selection effects, dust laws, and standardisation training sets. Each term is small; their covariance is the real challenge, handled by hierarchical models rather than by adding errors in quadrature and hoping.",
+     "claimIds": [
+      "C08",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on supernovae and white dwarf explosions"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on Type Ia supernovae and dark energy"
+      }
+     ]
+    },
+    {
+     "text": "Wide surveys can find far larger Type Ia samples, including strongly lensed events whose time delays would measure expansion independently. The bottleneck shifts from discovery to classification purity and systematics control: a standardisable candle is only as good as the corrections nobody has thought of yet.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "ch. on supernova distances and acceleration"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Width-luminosity standardisation",
+   "kind": "plot",
+   "spec": "Plot: x = decline rate delta-m15 from 0.8 to 1.9 mag, y = peak absolute magnitude -20 to -17.5 (inverted). Points along a relation brightening toward low decline rate with 0.4 mag raw scatter band; inset annotation showing residual scatter 0.1 mag after correction; mark normal, 1991T-like, 1991bg-like regions.",
+   "alt": "Brighter Type Ia events decline more slowly; correcting for width turns them into distance indicators."
+  },
+  {
+   "id": "d2",
+   "title": "Hubble diagram schematic",
+   "kind": "plot",
+   "spec": "Plot: x = redshift 0.01 to 1.5 (log scale), y = distance modulus 33 to 45 mag. Curves for a flat matter-only decelerating model (matter density parameter 1), an open matter-only model (0.3), and a flat accelerating model with dark energy (matter 0.3, dark energy 0.7); the accelerating curve lies about 0.40 mag above the flat matter-only curve and about 0.22 mag above the open curve at z = 0.5; synthetic standardised points with 0.15 mag error bars following the accelerating curve.",
+   "alt": "Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature."
+  }
+ ],
+ "practice": {
+  "title": "Type Ia distance from standardised magnitude",
+  "prompt": "A Type Ia supernova has apparent peak magnitude m = 18.00 and standardised absolute magnitude M = -19.44 after shape and colour corrections. Compute its luminosity distance in megaparsecs, neglecting extinction.",
+  "checker": {
+   "type": "numeric",
+   "expected": 308,
+   "tolerance": 15,
+   "unit": "Mpc"
+  },
+  "rubric": [
+   "Forms modulus mu = 37.44 mag",
+   "Applies distance = 10^((mu+5)/5) pc",
+   "Obtains about 308 Mpc",
+   "Notes extinction and corrections would shift the result"
+  ],
+  "solution": "mu = m - M = 18.00 + 19.44 = 37.44 mag. Distance = 10^((37.44+5)/5) pc = 10^8.488 pc, about 308 Mpc. Uncorrected extinction would make the true distance smaller."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What explodes in a Type Ia supernova?",
+   "back": "A carbon-oxygen white dwarf undergoing thermonuclear runaway, leaving no compact remnant in normal events.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Why does degenerate ignition run away?",
+   "back": "Heating causes no expansion cooling in degenerate matter, so fusion accelerates unchecked.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and thermonuclear runaway"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Peak absolute magnitude of a normal Type Ia?",
+   "back": "Near minus 19.3, about 5 billion solar luminosities.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What powers the light curve at and after peak?",
+   "back": "Radioactive decay of nickel-56 through cobalt-56 to iron-56.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on supernovae and compact objects"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Width-luminosity relation in one line?",
+   "back": "Brighter events decline more slowly; correcting shape standardises brightness.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Single- versus double-degenerate channels?",
+   "back": "Accretion from a normal companion versus merger of two white dwarfs.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Spectral fingerprint of Type Ia?",
+   "back": "Strong silicon, no hydrogen, iron-group features near maximum.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Scatter after standardisation?",
+   "back": "About 0.1 mag, roughly 5 percent in distance per event.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What did Type Ia distances reveal?",
+   "back": "Distant events fainter than deceleration predicts: accelerated expansion.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "ch. on supernova distances and acceleration"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Leading systematics for cosmology use?",
+   "back": "Dust-colour degeneracy, host correlations, and possible population drift.",
+   "claimIds": [
+    "C08",
+    "C09",
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A Type Ia supernova leaves behind:",
+   "options": [
+    "a neutron star spinning very rapidly",
+    "a black hole of a few solar masses",
+    "no compact remnant at all",
+    "a white dwarf slightly less massive"
+   ],
+   "answerIndex": 2,
+   "explanation": "Thermonuclear disruption unbinds the entire white dwarf in a normal event, leaving no compact remnant.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Brighter Type Ia events are standardised by noting they:",
+   "options": [
+    "show strong hydrogen in spectra",
+    "decline faster after maximum light",
+    "decline more slowly after maximum",
+    "occur only in elliptical galaxies"
+   ],
+   "answerIndex": 2,
+   "explanation": "The width-luminosity relation links brightness to decline rate.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Peak brightness mainly tracks the mass of:",
+   "options": [
+    "hydrogen stripped from the companion",
+    "unburned carbon in the outer layers",
+    "dust formed in the expanding ejecta",
+    "radioactive nickel-56 synthesised"
+   ],
+   "answerIndex": 3,
+   "explanation": "Nickel decay powers the light curve.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on supernovae and compact objects"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Evidence against simple single-degenerate models includes:",
+   "options": [
+    "too many surviving companions in remnants",
+    "missing survivors and stripped hydrogen signatures",
+    "excess hydrogen in every Type Ia spectrum",
+    "rates that follow star formation exactly"
+   ],
+   "answerIndex": 1,
+   "explanation": "Predicted companions and hydrogen are largely absent.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Colour correction is difficult because intrinsic colour and dust:",
+   "options": [
+    "have identical effects on every band",
+    "both redden and dim, with different ratios",
+    "never occur in the same host galaxy",
+    "cancel exactly in near-infrared bands"
+   ],
+   "answerIndex": 1,
+   "explanation": "One coefficient must separate two physical causes.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "At redshift 0.5, acceleration makes Type Ia events appear:",
+   "options": [
+    "brighter than a decelerating model predicts",
+    "exactly as a static universe predicts",
+    "at the same distance as nearby events",
+    "fainter than a decelerating model predicts"
+   ],
+   "answerIndex": 3,
+   "explanation": "Acceleration increases luminosity distance at fixed redshift relative to a named matter-only model, by about 0.40 mag at z = 0.5 against flat matter-only.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "ch. on supernova distances and acceleration"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Delay-time distributions of Type Ia events roughly follow:",
+   "options": [
+    "inverse time since the star formation",
+    "a single burst exactly one gigayear later",
+    "only the youngest stellar populations",
+    "the orbital period of the progenitor"
+   ],
+   "answerIndex": 0,
+   "explanation": "Rates decline roughly as 1/t after star formation.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Sub-Chandrasekhar double detonation means ignition begins in:",
+   "options": [
+    "the companion star's outer envelope",
+    "a neutron star accreting carbon-rich gas",
+    "a helium shell that triggers the core",
+    "the interstellar medium around the dwarf"
+   ],
+   "answerIndex": 2,
+   "explanation": "A helium shell detonation can ignite a below-limit core.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on supernovae and white dwarf explosions"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1",
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k5",
+    "k8"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate treatment of Type Ia properties and distances."
+  },
+  {
+   "sourceId": "longair-high-energy-3e",
+   "note": "Explosion energetics and radioactive powering."
+  },
+  {
+   "sourceId": "kippenhahn-stellar-2e",
+   "note": "Why degenerate ignition runs away instead of self-regulating."
+  },
+  {
+   "sourceId": "ryden-cosmology-2e",
+   "note": "Cosmology link and distance-redshift reading."
+  },
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Modern Type Ia systematics, host-galaxy correction and dark-energy reading beyond the 2017 undergraduate text."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Type Ia acceleration evidence reported in 1998",
+   "asOf": "1998",
+   "sourceId": "ryden-cosmology-2e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Standardising a synthetic Type Ia sample",
+  "code": "import numpy as np\nrng=np.random.default_rng(11)\nN=300\nstretch=rng.normal(0,2.5,N)  # synthetic, exaggerated shape spread                 # light-curve shape parameter x1\nM=-19.30-0.14*stretch+rng.normal(0,0.10,N) # width-luminosity relation + scatter\nprint(f'raw scatter in M: {M.std():.3f} mag')\nM_corr=M+0.14*stretch\nprint(f'corrected scatter: {M_corr.std():.3f} mag')\nprint(f'distance precision per event: {100*(10**(M_corr.std()/5)-1):.1f}%')",
+  "explanation": "With seed 11 the printed raw scatter is about 0.33 mag, a sample fluctuation below the population expectation sqrt((0.14 x 2.5)^2 + 0.10^2), about 0.36 mag; shape correction shrinks it to the roughly 0.1 mag level achieved in practice."
+ }
+}

@@ -1,0 +1,754 @@
+{
+ "id": "AS44",
+ "slug": "star-formation-collapse-protostars-disks-jets-imf",
+ "title": "Star formation II: collapse, protostars, disks, jets, IMF",
+ "half": "astronomy",
+ "sectionId": "astronomy-d",
+ "sectionTitle": "Stars & stellar evolution",
+ "prereqs": [
+  "AS13",
+  "AS43"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How does a collapsing core become a star with a disk and jets, and why are low-mass stars so much more numerous than high-mass ones?",
+ "summary": "Collapse conserves angular momentum by forming a disk, sheds it through jets and outflows, and builds the protostar by accretion whose luminosity can rival the star itself. The initial mass function, roughly a power law above one solar mass, records the outcome of fragmentation and accretion across a population.",
+ "entry": {
+  "invitation": "A collapsing core cannot fall straight into a star: it spins up, flattens into a disk, and fires jets from its poles while matter spirals inward.",
+  "whyItMatters": "Disks are where planets form, jets regulate how much mass the star keeps, and the mass distribution of newborn stars governs galaxy evolution. This unit connects core collapse to all three.",
+  "shortAnswer": "As a core collapses, rotation amplifies by angular-momentum conservation, centrifugal support halts infall in the equatorial plane, and a circumstellar disk forms, typically tens to hundreds of astronomical units (Earth–Sun distances) across. Matter accretes through the disk, releasing gravitational energy: accretion luminosity G M Ṁ over R, where Ṁ (M-dot) is the accretion rate in mass per year, can reach several solar luminosities for typical protostellar rates near ten to the minus six solar masses per year. Magnetic fields threading the disk and star launch bipolar jets and slower molecular outflows, carrying away angular momentum and a fraction of the accreting mass, without which accretion would stall. The protostar grows inside an infalling envelope, observable mainly in infrared and submillimetre light (longer wavelengths than visible) as envelope and disk reprocess its light. Across a population, newborn masses follow the initial mass function: rising toward low masses, peaking near a few tenths of a solar mass, then falling as roughly mass to the minus 2.35 above one solar mass, so massive stars are rare but dominate light, feedback and chemical enrichment.",
+  "canSay": [
+   "Angular momentum forces disk formation; jets and outflows remove it.",
+   "Accretion luminosity G M Ṁ/R can rival or exceed stellar luminosity.",
+   "Protostars hide in envelopes; infrared and submillimetre reveal them.",
+   "IMF peaks near 0.2–0.3 M☉ and falls as about M⁻²·³⁵ above 1 M☉."
+  ],
+  "shouldNotClaim": [
+   "That collapse is spherical and direct; disks and outflows are essential, not decorative.",
+   "That the IMF is a universal constant of nature rather than an empirical, possibly varying distribution.",
+   "That protostellar mass is set at core collapse; accretion and environment continue to shape it."
+  ],
+  "whereThisLands": "Collapse plus rotation plus magnetic fields makes star, disk and jet together; the IMF is the population-level receipt of that process."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Angular-momentum conservation in collapse produces a rotationally supported disk of tens to hundreds of AU."
+  },
+  {
+   "id": "C02",
+   "claim": "Accretion luminosity L_acc = GMṀ/R reaches several L☉ at Ṁ ~ 10⁻⁶ M☉/yr onto a young low-mass star."
+  },
+  {
+   "id": "C03",
+   "claim": "Magnetically launched jets and molecular outflows remove angular momentum and a fraction of accreting mass."
+  },
+  {
+   "id": "C04",
+   "claim": "Protostellar envelopes reprocess light to infrared/submillimetre; classification uses spectral energy distribution shape."
+  },
+  {
+   "id": "C05",
+   "claim": "The IMF peaks near 0.2–0.3 M☉ and declines roughly as dN/dM ∝ M⁻²·³⁵ above about 1 M☉ (Salpeter slope)."
+  },
+  {
+   "id": "C06",
+   "claim": "Massive stars are numerically rare but dominate luminosity, ionising flux, feedback and enrichment."
+  },
+  {
+   "id": "C07",
+   "claim": "Episodic accretion bursts (FU Orionis type) may deliver much of a star's mass in short events."
+  },
+  {
+   "id": "C08",
+   "claim": "Disk lifetimes of a few Myr, set by accretion, winds and photoevaporation, bound planet-formation time."
+  },
+  {
+   "id": "C09",
+   "claim": "Competitive accretion and core-fed models make different predictions for mass segregation and IMF origin."
+  },
+  {
+   "id": "C10",
+   "claim": "Magnetic braking can shrink or suppress disks if field–gas coupling is too efficient, the magnetic braking problem."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Collapse with rotation and fields",
+   "bullets": [
+    {
+     "text": "Cores rotate slowly, but shrinking by factors of thousands spins material up until centrifugal acceleration balances gravity in the equatorial plane. Infall continues along the poles while a disk assembles at the centrifugal radius, tens to hundreds of astronomical units for typical core angular momenta, the reservoir for planets.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on collapse, angular momentum and disk formation"
+      }
+     ]
+    },
+    {
+     "text": "Magnetic fields threaded through collapsing gas are dragged inward and twisted by rotation. If coupling is too efficient, magnetic braking extracts angular momentum so effectively that disks struggle to form, a tension simulations ease with non-ideal magnetohydrodynamic effects, misalignment and turbulence in realistic cores.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "draine-ism",
+       "locator": "ch. on magnetic braking in protostellar collapse"
+      }
+     ]
+    },
+    {
+     "text": "The first hydrostatic core forms when gas becomes opaque near densities of 10¹⁰ molecules per cubic centimetre, a transient object of a few astronomical units. Molecular hydrogen dissociation then triggers second collapse to stellar densities, leaving the protostar proper, a few solar radii across, still gaining most of its mass.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on protostellar envelopes and spectral energy distributions"
+      }
+     ]
+    },
+    {
+     "text": "Envelope infall rates near the sound-speed-cubed over G scale, about 10⁻⁶ solar masses per year for 10-kelvin gas, set characteristic accretion rates. Observed rates scatter widely around this, varying with time, mass and environment, so single-epoch accretion measurements poorly represent a star's history.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on protostellar accretion and accretion luminosity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Accretion, jets and outflows",
+   "bullets": [
+    {
+     "text": "Accretion luminosity, G M Ṁ over R with Ṁ the accretion rate, for half a solar mass accreting at 10⁻⁶ solar masses per year onto two solar radii is about eight solar luminosities, exceeding the young star's photospheric output. Much protostellar light is therefore gravitational, reprocessed by disk and envelope into the infrared.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on protostellar accretion and accretion luminosity"
+      }
+     ]
+    },
+    {
+     "text": "Collimated jets emerge along rotation axes at hundreds of kilometres per second, shocked into Herbig–Haro knots where they strike ambient gas. Slower, wider molecular outflows, entrained by the jet or a disk wind, carry comparable momentum and excavate cavities in the envelope through which radiation escapes.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "ch. on jets and molecular outflows"
+      }
+     ]
+    },
+    {
+     "text": "Outflows solve two budgets at once: they remove angular momentum that would halt accretion, and they eject a fraction, often estimated near ten to thirty percent, of the infalling mass. Final stellar mass is thus a fraction of core mass, one root of the core-to-star efficiency near thirty percent in many estimates.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on jets and molecular outflows"
+      }
+     ]
+    },
+    {
+     "text": "Accretion is episodic in at least some systems: FU Orionis outbursts brighten by magnitudes for decades, implying rates near 10⁻⁴ solar masses per year. If typical, most mass arrives in bursts, with consequences for disk chemistry, snowline positions and the luminosity problem of protostars appearing fainter than steady models predict.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on episodic accretion and FU Orionis outbursts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "The initial mass function",
+   "bullets": [
+    {
+     "text": "Counting young stars by mass gives the initial mass function: number per logarithmic mass interval rises to a peak near 0.2 to 0.3 solar masses, then falls. Above about one solar mass the decline follows Salpeter's power law, dN over dM proportional to M to the minus 2.35, measured first in the solar neighbourhood.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on initial mass function and Salpeter slope"
+      }
+     ]
+    },
+    {
+     "text": "The arithmetic is stark: for every star above ten solar masses, this IMF contains well over a hundred stars below one solar mass (about 150 in the continuous model sampled in the code). Yet the rare massive stars supply most ultraviolet light, ionisation, supernovae and heavy-element yields, so number-weighted and impact-weighted views of a population differ radically.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "ch. on massive stars, feedback and enrichment"
+      }
+     ]
+    },
+    {
+     "text": "Whether the IMF is universal remains an empirical question: measurements in extreme environments, dense clusters and starburst galaxies, hint at variations, but completeness, unresolved binaries and mass-segregation corrections are severe. Claiming variation or universality beyond stated environments and corrections overreaches the evidence.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on initial mass function and Salpeter slope"
+      }
+     ]
+    },
+    {
+     "text": "Two broad origins compete: core fragmentation imprinting a core mass function resembling the IMF scaled by efficiency, versus competitive accretion where protostars in a cluster potential gather mass unequally. Each explains some correlations; simulations increasingly blend turbulent fragmentation with subsequent accretion and dynamical processing.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on core-fed and competitive-accretion models"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Disks, dispersal and limits",
+   "bullets": [
+    {
+     "text": "Disks survive a few million years: infrared excess fractions in clusters fall from most stars at one million years to about ten percent by ten million years. Accretion drains disks inward, winds and photoevaporation remove them outward, and planet formation must substantially complete within that window.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on protoplanetary-disk lifetimes and masses"
+      }
+     ]
+    },
+    {
+     "text": "Disk masses, from dust continuum with assumed dust-to-gas ratios and opacities, are typically thousandths to hundredths of a solar mass, with large systematic uncertainties. Apparent shortfalls against planet masses motivate early planet formation or revised opacity and drift corrections, an active quantitative debate.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on protoplanetary-disk lifetimes and masses"
+      }
+     ]
+    },
+    {
+     "text": "Massive-star formation stretches the same physics: radiation pressure on dust opposes infall above about ten solar masses, yet massive stars exist, aided by disk accretion geometry, outflows clearing cavities, and possibly mergers in dense clusters. Which channel dominates at the highest masses is still argued from observations.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on massive stars, feedback and enrichment"
+      }
+     ]
+    },
+    {
+     "text": "Final stellar mass is not read off the initial core: accretion history, outflow losses, dynamical ejection from multiples and environment all intervene. The IMF is therefore an outcome distribution to be explained, not a boundary condition, and connecting it to core properties requires following populations, not single objects.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on core-fed and competitive-accretion models"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Protostar, disk, envelope and jet schematic scales",
+   "kind": "cross-section",
+   "spec": "Computed cross-section schematic with scale bar: central protostar radius ~2 R☉ (not to scale, declared), disk radius 100 AU, thickness flaring h/r≈0.1, envelope radius 5,000 AU with density falling as r⁻¹·⁵, bipolar jet cones half-angle ~10° extending 0.1–1 pc at 200 km/s, outflow cavity walls. Axes in AU, logarithmic radial annotation; label accretion flow arrows in disk, infall arrows in envelope.",
+   "alt": "Star, disk, envelope and jet form together; geometry channels accretion and escape of radiation."
+  },
+  {
+   "id": "d2",
+   "title": "Initial mass function",
+   "kind": "plot",
+   "spec": "Computed plot: x-axis mass 0.01–100 M☉ logarithmic; y-axis dN/dlogM normalised to peak =1, logarithmic. Series: lognormal peak at 0.25 M☉ width 0.55 dex below 1 M☉ joined to power law dN/dM∝M⁻²·³⁵ (dN/dlogM∝M⁻¹·³⁵) above 1 M☉, continuous at 1 M☉. Mark brown-dwarf regime below 0.08 M☉ and massive-star regime above 10 M☉; annotate relative numbers.",
+   "alt": "Low-mass stars dominate by number; the Salpeter tail makes massive stars rare."
+  }
+ ],
+ "practice": {
+  "title": "Accretion luminosity",
+  "prompt": "A protostar of M = 0.50 M☉ and R = 2.0 R☉ accretes at Ṁ = 1.0×10⁻⁶ M☉/yr. With G = 6.674×10⁻¹¹ SI, M☉ = 1.9885×10³⁰ kg, R☉ = 6.957×10⁸ m, L☉ = 3.828×10²⁶ W, compute L_acc = GMṀ/R in solar luminosities. State the accretion rate in kg/s in your solution.",
+  "checker": {
+   "type": "numeric",
+   "expected": 7.85,
+   "tolerance": 0.4,
+   "unit": "solar luminosities"
+  },
+  "rubric": [
+   "Accretion rate converted to kg/s, about 6.3×10¹⁶ kg/s",
+   "Formula GMṀ/R applied in SI units",
+   "Result near 7.9 solar luminosities",
+   "Comparison with photospheric luminosity noted"
+  ],
+  "solution": "Ṁ = 10⁻⁶ × 1.9885×10³⁰ kg / 3.156×10⁷ s ≈ 6.30×10¹⁶ kg/s. L_acc = 6.674×10⁻¹¹ × 0.50×1.9885×10³⁰ × 6.30×10¹⁶ / (2.0×6.957×10⁸) ≈ 3.0×10²⁷ W ≈ 7.9 L☉. That exceeds the photospheric luminosity of a young half-solar-mass star, so accretion power, reprocessed by disk and envelope, can dominate the observed infrared output; episodic rate changes therefore produce large luminosity swings."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Why does collapse produce a disk?",
+   "back": "Angular-momentum conservation spins infalling gas up to centrifugal support in the equatorial plane.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on collapse, angular momentum and disk formation"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Accretion luminosity formula and typical size?",
+   "back": "L = GMṀ/R; several L☉ at Ṁ ~ 10⁻⁶ M☉/yr onto a young low-mass star.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on protostellar accretion and accretion luminosity"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What do jets and outflows accomplish?",
+   "back": "Remove angular momentum and a fraction of accreting mass, enabling continued accretion.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on jets and molecular outflows"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Why are protostars infrared sources?",
+   "back": "Envelopes and disks absorb short-wavelength light and reradiate in infrared/submillimetre.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on protostellar envelopes and spectral energy distributions"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "IMF peak and high-mass slope?",
+   "back": "Peak near 0.2–0.3 M☉; dN/dM ∝ M⁻²·³⁵ above about 1 M☉.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on initial mass function and Salpeter slope"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why do rare massive stars matter disproportionately?",
+   "back": "They dominate UV light, ionisation, feedback, supernovae and enrichment.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on massive stars, feedback and enrichment"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What are FU Orionis outbursts?",
+   "back": "Decades-long accretion bursts near 10⁻⁴ M☉/yr, brightening by magnitudes.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on episodic accretion and FU Orionis outbursts"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Typical disk lifetime and implication?",
+   "back": "A few Myr; planet formation must largely complete within that window.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on protoplanetary-disk lifetimes and masses"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Core-fed versus competitive accretion?",
+   "back": "Mass set by core fragmentation versus unequal gathering in cluster potential; evidence blends both.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on core-fed and competitive-accretion models"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "The magnetic braking problem?",
+   "back": "Efficient field coupling removes too much angular momentum, suppressing disk formation in idealised models.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on magnetic braking in protostellar collapse"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Disks form during collapse primarily because of:",
+   "options": [
+    "Magnetic fields flattening the envelope",
+    "Angular-momentum conservation spinning gas up",
+    "Radiation pressure pushing gas equatorward",
+    "Turbulence aligning all core rotation axes"
+   ],
+   "answerIndex": 1,
+   "explanation": "Shrinking radius at conserved angular momentum raises rotation to centrifugal support.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on collapse, angular momentum and disk formation"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Accretion luminosity scales with accretion rate as:",
+   "options": [
+    "Square root of the protostellar accretion rate",
+    "Independent of accretion rate",
+    "Inverse of the accretion rate",
+    "Directly proportional to accretion rate"
+   ],
+   "answerIndex": 3,
+   "explanation": "L_acc = GMṀ/R is linear in Ṁ.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on protostellar accretion and accretion luminosity"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Jets are essential to accretion chiefly because they:",
+   "options": [
+    "Carry away excess angular momentum",
+    "Heat the disk to fusion temperatures",
+    "Shield the protostar from radiation",
+    "Supply fresh hydrogen to the core"
+   ],
+   "answerIndex": 0,
+   "explanation": "Without angular-momentum removal, disk material cannot move inward.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on jets and molecular outflows"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Above 1 M☉ the IMF declines approximately as:",
+   "options": [
+    "dN/dM constant across all masses",
+    "dN/dM proportional to M to minus 0.35",
+    "dN/dM proportional to M to minus 2.35",
+    "dN/dM rising toward higher masses"
+   ],
+   "answerIndex": 2,
+   "explanation": "The Salpeter slope is −2.35 in dN/dM.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on initial mass function and Salpeter slope"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Most stars by number in a newborn population are:",
+   "options": [
+    "Massive O and B type stars",
+    "Brown dwarfs above the fusion limit",
+    "Exactly solar-mass stars, by selection",
+    "Low-mass dwarfs below one solar mass"
+   ],
+   "answerIndex": 3,
+   "explanation": "The IMF peaks near 0.25 M☉; massive stars are rare.",
+   "claimIds": [
+    "C05",
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on initial mass function and Salpeter slope"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Disk fractions in clusters imply typical disk lifetimes of:",
+   "options": [
+    "A few hundred thousand years only",
+    "A few million years, roughly",
+    "A few hundred million years",
+    "Several billion years, like stars"
+   ],
+   "answerIndex": 1,
+   "explanation": "Infrared excess largely disappears by about 10 Myr.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on protoplanetary-disk lifetimes and masses"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "FU Orionis outbursts suggest accretion is often:",
+   "options": [
+    "Perfectly steady over stellar lifetimes",
+    "Absent once a disk has formed",
+    "Episodic, with bursts delivering much mass",
+    "Driven by companion stars in all cases"
+   ],
+   "answerIndex": 2,
+   "explanation": "Magnitude-scale brightenings imply burst rates near 10⁻⁴ M☉/yr.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on episodic accretion and FU Orionis outbursts"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Claiming IMF variation in an extreme environment requires controlling:",
+   "options": [
+    "Completeness, binaries and mass segregation",
+    "Only the total number of stars counted",
+    "The cluster's distance modulus alone",
+    "Stellar rotation rates of bright members"
+   ],
+   "answerIndex": 0,
+   "explanation": "Selection and dynamical corrections can mimic IMF changes.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on initial mass function and Salpeter slope"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4",
+    "q5",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate depth and structure reference for stellar physics."
+  },
+  {
+   "sourceId": "draine-ism",
+   "note": "Deep-tier ISM physics behind star-forming clouds."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry readability floor and basic observational context."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "IMF peak near 0.2–0.3 solar masses and Salpeter slope above one solar mass, as summarised in Carroll & Ostlie 2e; claimed environmental variation requires completeness and binary corrections",
+   "asOf": "2017",
+   "sourceId": "carroll-ostlie-2e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Sampling the IMF and counting massive stars",
+  "code": "import math, random\nrandom.seed(42)\n# Continuous toy IMF in dN/dlogM: lognormal peak 0.25 Msun, width 0.55 dex,\n# joined at 1 Msun to Salpeter dN/dM ~ M^-2.35 (dN/dlogM ~ M^-1.35).\n# Continuity fixes the tail fraction; it is computed, not chosen.\nx0, sigma = math.log10(0.25), 0.55          # x = log10(M/Msun)\ndef phi(z): return 0.5*(1.0+math.erf(z/math.sqrt(2.0)))\nbody = sigma*math.sqrt(2*math.pi)*(phi((0-x0)/sigma)-phi((-2-x0)/sigma))  # 0.01-1 Msun\namp1 = math.exp(-(0-x0)**2/(2*sigma**2))    # dN/dlogM at 1 Msun, peak = 1\ntail = amp1*(1.0-10**-2.7)/(1.35*math.log(10.0))  # integral 1-100 Msun\nf_tail = tail/(body+tail)\nprint(f'continuity at 1 Msun: tail fraction above 1 Msun = {100*f_tail:.1f}%')\ndef sample():\n    if random.random() >= f_tail:           # lognormal body, 0.01-1 Msun\n        while True:\n            m = 10**random.gauss(x0, sigma)\n            if 0.01 <= m < 1.0:\n                return m\n    # Salpeter tail 1-100 Msun by inverse CDF of dN/dM ~ M^-2.35, truncated\n    u = random.random()\n    return (1.0-u*(1.0-100**-1.35))**(-1.0/1.35)\nN=200000\nmasses=[sample() for _ in range(N)]\nfor lo,hi in [(0.01,0.08),(0.08,0.5),(0.5,1),(1,10),(10,100)]:\n    frac=sum(lo<=m<hi for m in masses)/N\n    print(f'{lo:5.2f}-{hi:6.2f} Msun: {100*frac:6.2f}% of stars')\nprint(f'mean mass {sum(masses)/N:.3f} Msun; median {sorted(masses)[N//2]:.3f} Msun')\nbelow1=sum(m<1 for m in masses); above10=sum(m>=10 for m in masses)\nprint(f'stars below 1 Msun per star above 10 Msun: {below1/above10:.0f}')",
+  "explanation": "A seeded Monte Carlo draw from a toy IMF that is continuous at one solar mass: a lognormal body in number per logarithmic mass interval joined to the Salpeter power law, with the tail fraction (about 13 percent above one solar mass) computed from that continuity rather than chosen. Most stars are low-mass, massive stars are a small fraction, and mean mass exceeds median because the tail, though rare, carries weight. The sampled range is truncated to 0.01–100 solar masses, as plotted in the diagram."
+ }
+}

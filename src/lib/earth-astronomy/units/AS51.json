@@ -1,0 +1,768 @@
+{
+ "id": "AS51",
+ "slug": "white-dwarfs-degeneracy-chandrasekhar-limit-cooling",
+ "title": "White dwarfs: degeneracy, Chandrasekhar limit, cooling",
+ "half": "astronomy",
+ "sectionId": "astro-e",
+ "sectionTitle": "E Compact objects & high-energy",
+ "prereqs": [
+  "AS47"
+ ],
+ "accelerated": true,
+ "hours": 3.5,
+ "question": "How can a dead star the size of Earth support a solar mass, and why is there a maximum mass?",
+ "summary": "White dwarfs are supported by electron degeneracy pressure, a quantum-mechanical result stated here. That support stiffens then softens with density, producing a mass-radius relation that shrinks with mass and a limiting mass near 1.44 solar masses.",
+ "entry": {
+  "invitation": "A white dwarf packs roughly the Sun's mass into a ball the size of Earth, and adding more mass makes it smaller, not bigger.",
+  "whyItMatters": "White dwarfs are the fate of most stars, including the Sun, and their cooling clocks date old populations. Their limiting mass also sets the stage for Type Ia supernovae, the next unit's distance indicators.",
+  "shortAnswer": "A white dwarf is the exposed carbon-oxygen or helium core left after a low- or intermediate-mass star sheds its envelope. No fusion sustains it; instead electrons resist being squeezed into the same quantum states, producing degeneracy pressure. This quantum result is stated here without derivation: the minimum statement is that pressure depends mainly on density, not temperature, so the star can cool for billions of years without collapsing. For non-relativistic electrons pressure scales as density to the 5/3 power, giving a mass-radius relation where radius falls as mass to the minus 1/3. At high density electrons become relativistic, pressure softens to density to the 4/3, and support fails above the Chandrasekhar mass, about 1.44 solar masses for carbon-oxygen composition. The dwarf then radiates stored heat, cooling from tens of thousands of kelvin toward invisibility over longer than the current age of the universe. Its surface gravity is about a hundred thousand times Earth's, broadening spectral lines into wide, shallow troughs that reveal temperature and mass.",
+  "canSay": [
+   "Degeneracy pressure depends on density, not temperature, so white dwarfs cool without collapsing.",
+   "More massive white dwarfs are smaller: radius scales near mass to the minus 1/3.",
+   "The Chandrasekhar mass near 1.44 solar masses follows from electrons turning relativistic.",
+   "Cooling ages date stellar populations independently of main-sequence turnoff fitting."
+  ],
+  "shouldNotClaim": [
+   "Do not describe degeneracy pressure as electrons repelling each other electrically; it is a quantum state-counting effect.",
+   "Do not claim any white dwarf has cooled to a black dwarf; the universe is too young.",
+   "Do not apply the 1.44 solar-mass limit to rotating or strongly magnetic dwarfs without qualification."
+  ],
+  "whereThisLands": "Degeneracy, a quantum-mechanical effect, explains both the Earth-sized remnant and its hard mass ceiling; cooling then turns each white dwarf into a clock."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Electron degeneracy pressure supports white dwarfs and depends mainly on density rather than temperature (quantum result stated here)."
+  },
+  {
+   "id": "C02",
+   "claim": "Non-relativistic degeneracy gives radius proportional to mass to the minus 1/3 for a white dwarf."
+  },
+  {
+   "id": "C03",
+   "claim": "Relativistic softening of the equation of state produces the Chandrasekhar limiting mass near 1.44 solar masses for mu_e = 2."
+  },
+  {
+   "id": "C04",
+   "claim": "Typical white dwarfs have masses near 0.6 solar masses, radii near 0.01 solar radii, and mean densities near 10^6 grams per cubic centimetre."
+  },
+  {
+   "id": "C05",
+   "claim": "Most white dwarfs have carbon-oxygen cores; helium cores come from stripped low-mass progenitors and oxygen-neon cores from heavier ones."
+  },
+  {
+   "id": "C06",
+   "claim": "Hydrogen or helium surface layers determine spectral type and cooling rate through atmospheric opacity."
+  },
+  {
+   "id": "C07",
+   "claim": "Cooling proceeds by radiating stored ion thermal energy through a degenerate, highly conductive interior."
+  },
+  {
+   "id": "C08",
+   "claim": "Crystallisation of the core releases latent heat and slows cooling at late times."
+  },
+  {
+   "id": "C09",
+   "claim": "Surface gravity near log g = 8 broadens spectral lines through pressure effects, enabling spectroscopic mass estimates."
+  },
+  {
+   "id": "C10",
+   "claim": "Accreting white dwarfs can grow toward the limiting mass, linking to novae and Type Ia supernovae."
+  },
+  {
+   "id": "C11",
+   "claim": "Gravitational redshift of spectral lines measures mass over radius directly in favourable systems."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism",
+   "bullets": [
+    {
+     "text": "When a star under about 8 solar masses dies, it leaves its core behind. The envelope drifts away as a planetary nebula and the carbon-oxygen core, typically 0.6 solar masses, remains as a white dwarf: no fusion, no contraction-powered luminosity worth mentioning, just stored heat leaking away.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on white dwarfs and degenerate matter"
+      }
+     ]
+    },
+    {
+     "text": "Support comes from electrons. The quantum result stated here is the Pauli exclusion principle: no two electrons occupy the same state, so compressing them forces electrons into higher-momentum states and creates pressure even at zero temperature. The derivation belongs to the physics sibling; here we use its equation of state.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on degenerate cores and white dwarf cooling"
+      }
+     ]
+    },
+    {
+     "text": "That pressure depends on density, not temperature, which changes everything. A normal gas star that cools contracts and reheats; a white dwarf that cools simply gets dimmer at nearly fixed radius. Its structure and its thermal evolution decouple, which is why cooling ages are calculable at all.",
+     "claimIds": [
+      "C01",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on degenerate cores and white dwarf cooling"
+      }
+     ]
+    },
+    {
+     "text": "For non-relativistic degenerate electrons, pressure scales as density to the 5/3 power. Balancing that against gravity gives radius proportional to mass to the minus 1/3: double the mass and the dwarf shrinks to about 0.8 of its radius. Typical values are 0.01 solar radii, near Earth's size.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on degenerate cores and white dwarf cooling"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence",
+   "bullets": [
+    {
+     "text": "Mean density follows: 0.6 solar masses in an Earth-sized volume is about 10^6 grams per cubic centimetre, a tonne per cubic centimetre. Central densities reach 10^7 or more. Matter there is fully ionised; nuclei sit in a sea of degenerate electrons that carries both pressure and heat.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on white dwarfs and degenerate matter"
+      }
+     ]
+    },
+    {
+     "text": "As mass rises, central density rises and electrons approach light speed. Relativistic degeneracy pressure scales only as density to the 4/3, exactly the exponent where gravity wins at a fixed mass. That mass, the Chandrasekhar limit, is about 1.44 solar masses for composition with two nucleons per electron.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on degenerate cores and white dwarf cooling"
+      }
+     ]
+    },
+    {
+     "text": "The limit scales as the inverse square of mean molecular weight per electron. Carbon-oxygen and helium cores share mu_e near 2, so they share the limit; iron, with mu_e near 2.15, would limit near 1.25 solar masses. Composition enters the ceiling even though it barely affects the radius.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on degenerate cores and white dwarf cooling"
+      }
+     ]
+    },
+    {
+     "text": "Core composition records progenitor mass. Helium-core dwarfs under about 0.45 solar masses cannot form by single-star evolution in a Hubble time, so they imply binary stripping. Carbon-oxygen cores dominate near 0.6 solar masses; oxygen-neon cores, from progenitors near 8 solar masses, appear above about 1.05 solar masses.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on white dwarfs and degenerate matter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative-reading",
+   "title": "Quantitative reading",
+   "bullets": [
+    {
+     "text": "The visible surface is a thin skin of hydrogen or helium floated by gravity, since heavy elements sink in the intense field. Spectral type DA means hydrogen lines, DB helium; the skin's opacity throttles cooling, so two dwarfs of equal mass and age can differ in temperature by atmospheric composition.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on white dwarfs and degenerate matter"
+      }
+     ]
+    },
+    {
+     "text": "Surface gravity is extreme, log g near 8 in centimetre-gram-second units, about 100,000 times Earth's. Pressure broadening smears spectral lines into wide shallow troughs whose shapes measure temperature and gravity, and with a model mass-radius relation give spectroscopic masses good to several percent.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on white dwarfs and degenerate matter"
+      }
+     ]
+    },
+    {
+     "text": "Cooling is a leaking-heat problem. The degenerate interior conducts heat efficiently and stays nearly isothermal; the thin non-degenerate envelope insulates. Luminosity falls roughly as age to the minus 7/5 in simple Mestel cooling, so a dwarf fades from 10,000 kelvin to 5,000 over billions of years.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on degenerate cores and white dwarf cooling"
+      }
+     ]
+    },
+    {
+     "text": "At late times the carbon-oxygen core crystallises from the centre outward, releasing latent heat and slowing cooling for up to about a billion years. Phase separation, with heavier elements sinking, adds gravitational energy. These effects matter when white dwarf ages are used to date the Galactic disk.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. on degenerate cores and white dwarf cooling"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits-and-frontier",
+   "title": "Limits and frontier",
+   "bullets": [
+    {
+     "text": "Accretion complicates the quiet picture. A white dwarf pulling hydrogen from a companion can ignite surface fusion in a nova, expelling the layer; steady burning can instead grow the dwarf. Whether growth reaches the Chandrasekhar mass is the central question behind Type Ia supernova progenitors.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on compact objects and accretion"
+      }
+     ]
+    },
+    {
+     "text": "Gravitational redshift offers a direct check: light climbing out of the dwarf's potential well shifts redward by an amount set by mass over radius, typically tens of kilometres per second. Measured in wide binaries with known companion motion, it tests the mass-radius relation without atmosphere models.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on white dwarfs and degenerate matter"
+      }
+     ]
+    },
+    {
+     "text": "Rotation and magnetic fields bend the rules at the margins. Rapid rotation can support masses above the non-rotating limit, and fields up to 10^9 gauss alter the equation of state. Near-limit dwarfs around 1.3 solar masses test exactly where the simple limit stops applying.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on white dwarfs and degenerate matter"
+      }
+     ]
+    },
+    {
+     "text": "No black dwarfs exist yet. Cooling to near invisibility takes far longer than 13.8 billion years, so the faintest observed dwarfs are the oldest clocks available rather than endpoints. Their luminosity-function cutoff constrains the disk's star-formation onset, with model-dependent systematics.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia DR3 release documentation, astrometry"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "White dwarf mass-radius relation",
+   "kind": "plot",
+   "spec": "Plot: x = mass 0.2 to 1.45 solar masses, y = radius 0 to 0.025 solar radii. Curve from R proportional to M^-1/3 normalised to 0.0125 solar radii at 0.6 solar masses, steepening to zero radius at 1.44 solar masses; mark Earth radius 0.0092 solar radii as horizontal line and a typical 0.6 solar-mass dwarf.",
+   "alt": "Adding mass shrinks a white dwarf until support fails entirely at the Chandrasekhar mass."
+  },
+  {
+   "id": "d2",
+   "title": "Cooling track",
+   "kind": "plot",
+   "spec": "Plot: x = cooling age 0.01 to 15 Gyr (log scale), y = effective temperature 3000 to 30000 K (log scale). Mestel-like track T proportional to t^-0.35 normalised to 10000 K at 1 Gyr for a 0.6 solar-mass DA dwarf; shade crystallisation slowdown near 6000 K; mark age of universe 13.8 Gyr vertical line.",
+   "alt": "White dwarfs cool for longer than the universe has existed, making the faintest ones population clocks."
+  }
+ ],
+ "practice": {
+  "title": "Chandrasekhar limit for iron composition",
+  "prompt": "The Chandrasekhar mass scales as M_Ch = 1.44 Msun x (2/mu_e)^2. Compute M_Ch in solar masses for an iron core with mu_e = 2.15.",
+  "checker": {
+   "type": "numeric",
+   "expected": 1.25,
+   "tolerance": 0.03,
+   "unit": "Msun"
+  },
+  "rubric": [
+   "States the inverse-square dependence on mu_e",
+   "Evaluates (2/2.15)^2 near 0.865",
+   "Obtains about 1.25 solar masses",
+   "Explains why carbon-oxygen cores share mu_e near 2"
+  ],
+  "solution": "M_Ch = 1.44 x (2/2.15)^2 = 1.44 x 0.865 = 1.25 solar masses. Carbon and oxygen both have two nucleons per electron, so their limit stays near 1.44; iron carries extra neutrons per electron and limits lower."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What supports a white dwarf?",
+   "back": "Electron degeneracy pressure, a quantum result stated here depending on density, not temperature.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on white dwarfs and degenerate matter"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Mass-radius relation sign?",
+   "back": "Radius falls as mass to the minus 1/3; heavier dwarfs are smaller.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and white dwarf cooling"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Chandrasekhar mass for carbon-oxygen?",
+   "back": "About 1.44 solar masses, set by electrons turning relativistic.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and white dwarf cooling"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Typical white dwarf mass and radius?",
+   "back": "Near 0.6 solar masses and 0.01 solar radii, about Earth's size.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on white dwarfs"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why do helium-core dwarfs imply binaries?",
+   "back": "Single low-mass stars cannot evolve off the main sequence within a Hubble time.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on white dwarfs and degenerate matter"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "DA versus DB spectral types?",
+   "back": "DA shows hydrogen lines, DB helium; the floated surface skin sets the type.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on white dwarfs and degenerate matter"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What slows late-time cooling?",
+   "back": "Core crystallisation releasing latent heat, plus phase separation energy.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and white dwarf cooling"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Surface gravity of a white dwarf?",
+   "back": "log g near 8, roughly 100,000 times Earth's gravity.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on white dwarfs and degenerate matter"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What does gravitational redshift measure?",
+   "back": "Mass over radius, from the redward shift of lines leaving the potential well.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on white dwarfs and degenerate matter"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What can accreting white dwarfs do?",
+   "back": "Ignite surface hydrogen in novae, or grow steadily toward the limiting mass, linking to Type Ia progenitors.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "ch. on white dwarfs"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Doubling a white dwarf's mass (below the limit) makes its radius:",
+   "options": [
+    "double, like an ordinary gas ball would",
+    "shrink to about 0.8 of its former value",
+    "stay exactly the same at all masses",
+    "grow until it reaches the Sun's radius"
+   ],
+   "answerIndex": 1,
+   "explanation": "R scales as M^-1/3, and 2^-1/3 is about 0.79.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and white dwarf cooling"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Degeneracy pressure is best described as arising from:",
+   "options": [
+    "electrical repulsion between crowded electrons",
+    "nuclear fusion heating the core plasma",
+    "magnetic fields frozen into the interior",
+    "quantum limits on electrons sharing states"
+   ],
+   "answerIndex": 3,
+   "explanation": "The Pauli exclusion principle forces electrons into higher-momentum states.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and white dwarf cooling"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "The Chandrasekhar limit exists because relativistic electrons give pressure scaling as:",
+   "options": [
+    "density to the 5/3, stiffer than gravity",
+    "density squared, overwhelming gravity always",
+    "density to the 4/3, exactly marginal support",
+    "temperature alone, independent of density"
+   ],
+   "answerIndex": 2,
+   "explanation": "The 4/3 exponent is the marginal case where a limiting mass appears.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and white dwarf cooling"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A white dwarf cools at nearly constant radius because:",
+   "options": [
+    "its pressure barely depends on temperature",
+    "fusion replaces the heat it radiates away",
+    "accretion keeps reheating its thin envelope",
+    "gravity weakens as the dwarf gets colder"
+   ],
+   "answerIndex": 0,
+   "explanation": "Degenerate pressure is set by density, decoupling structure from temperature.",
+   "claimIds": [
+    "C01",
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and white dwarf cooling"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "An oxygen-neon white dwarf most likely came from a progenitor of:",
+   "options": [
+    "roughly 8 solar masses, near the supernova edge",
+    "about one solar mass, like the Sun today",
+    "over 25 solar masses, a very massive star",
+    "a brown dwarf that never ignited hydrogen"
+   ],
+   "answerIndex": 0,
+   "explanation": "Super-asymptotic-giant progenitors leave oxygen-neon cores.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on white dwarfs and degenerate matter"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Crystallisation affects white dwarf age dating by:",
+   "options": [
+    "speeding cooling so ages are overestimated",
+    "stopping cooling entirely once it begins",
+    "releasing latent heat and slowing cooling",
+    "changing the dwarf's mass measurably"
+   ],
+   "answerIndex": 2,
+   "explanation": "Latent heat delays cooling by up to about a billion years.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "locator": "ch. on degenerate cores and white dwarf cooling"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Spectroscopic white dwarf masses come mainly from:",
+   "options": [
+    "parallax distances to each individual dwarf",
+    "the colour of the dwarf's companion star",
+    "orbital periods of planets around the dwarf",
+    "pressure-broadened line shapes giving log g"
+   ],
+   "answerIndex": 3,
+   "explanation": "Line profiles measure temperature and surface gravity.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on white dwarfs and degenerate matter"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "A white dwarf near 1.35 solar masses is interesting because it:",
+   "options": [
+    "violates quantum mechanics outright",
+    "tests rotation and field effects near the limit",
+    "must be made mostly of iron-group elements",
+    "cannot exist under any physical conditions"
+   ],
+   "answerIndex": 1,
+   "explanation": "Near-limit dwarfs probe where the simple non-rotating limit bends.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on white dwarfs and degenerate matter"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q2",
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Undergraduate derivation-level treatment of degeneracy support."
+  },
+  {
+   "sourceId": "kippenhahn-stellar-2e",
+   "note": "Deep-tier equation of state and cooling physics."
+  },
+  {
+   "sourceId": "longair-high-energy-3e",
+   "note": "Context for accreting white dwarfs and limiting mass."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "Plain-entry description of Earth-sized remnants."
+  },
+  {
+   "sourceId": "esa-gaia-dr3",
+   "note": "Gaia DR3 white dwarf census and luminosity function."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Gaia DR3 white dwarf census used for luminosity-function context",
+   "asOf": "2026-12-31",
+   "sourceId": "esa-gaia-dr3"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Diagram-only unit in the registry (D): degeneracy scaling and cooling estimates are worked calculations; no runnable code is required for this tier."
+}
