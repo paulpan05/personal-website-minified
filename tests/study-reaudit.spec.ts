@@ -342,3 +342,41 @@ test("signed-out load makes no 401 state/draft requests", async ({ page }) => {
 	await expect(page.locator(".study-loading")).toHaveCount(0);
 	expect(bad).toEqual([]);
 });
+
+test("hub copy is auth-aware in both session states", async ({ page }) => {
+	await page.route(`${ORIGIN}/`, async (route) => {
+		const response = await route.fetch({
+			headers: { ...route.request().headers(), host: "study.panpaul.com" },
+		});
+		await route.fulfill({ response });
+	});
+	// Signed in: no sign-in prompt anywhere on the hub.
+	await page.route("**/api/auth/get-session", (route) =>
+		route.fulfill({
+			status: 200,
+			contentType: "application/json",
+			body: JSON.stringify({ user: { id: "u1" }, session: { id: "s1" } }),
+		}),
+	);
+	await page.goto(`${ORIGIN}/`);
+	await expect(
+		page.getByText(/Signed in — your progress is saved to your account/),
+	).toBeVisible();
+	await expect(
+		page.getByText(/Signed in — progress syncs to your account/),
+	).toBeVisible();
+	await expect(page.getByRole("link", { name: /^sign in$/i })).toHaveCount(0);
+	await expect(page.getByText(/Signed out, your progress/)).toHaveCount(0);
+	await expect(page.getByText(/Signed out, progress stays/)).toHaveCount(0);
+
+	// Signed out: the prompt and its sign-in link return.
+	await page.unroute("**/api/auth/get-session");
+	await page.route("**/api/auth/get-session", (route) =>
+		route.fulfill({ status: 200, contentType: "application/json", body: "null" }),
+	);
+	await page.reload();
+	await expect(page.getByText(/Signed out, your progress/)).toBeVisible();
+	await expect(
+		page.getByRole("link", { name: /^sign in$/i }).first(),
+	).toBeVisible();
+});

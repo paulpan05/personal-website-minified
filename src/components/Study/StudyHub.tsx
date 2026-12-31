@@ -199,6 +199,37 @@ function mostRecentDraft(
   return best?.target ?? null
 }
 
+export function StudyHubIntro() {
+  const [signedIn, setSignedIn] = useState<boolean | null>(null)
+  useEffect(() => {
+    let cancelled = false
+    void signedInProbe().then((v) => {
+      if (!cancelled) setSignedIn(v)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [])
+  if (signedIn) {
+    return (
+      <p>
+        Signed in — your progress is saved to your account and syncs
+        across devices and domains.
+      </p>
+    )
+  }
+  return (
+    <p>
+      Signed out, your progress is saved in this browser, on this
+      domain only — progress saved here will not appear on the mirror
+      domain, or on another device. <Link href="/sign-in">Sign in</Link>{' '}
+      to save it to your account and sync it across devices and
+      domains; you are asked before this browser&apos;s progress merges
+      into your account.
+    </p>
+  )
+}
+
 export default function StudyHub({
   data,
 }: {
@@ -218,6 +249,18 @@ export default function StudyHub({
     null,
   )
   const [metadataError, setMetadataError] = useState(false)
+  // null = session not yet known; copy must not prompt a signed-in
+  // learner to sign in (owner screenshot 2026-12-30).
+  const [signedIn, setSignedIn] = useState<boolean | null>(null)
+  useEffect(() => {
+    let cancelled = false
+    void signedInProbe().then((v) => {
+      if (!cancelled) setSignedIn(v)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [])
   const [metadataAttempt, setMetadataAttempt] = useState(0)
 
   useEffect(() => {
@@ -383,8 +426,10 @@ export default function StudyHub({
           </h2>
           <p className="study-unit-meta">
             Open a section, read today&apos;s first unit, then do its
-            cards and practice. Everything works signed out; progress
-            is kept in this browser until you sign in.
+            cards and practice.{' '}
+            {signedIn
+              ? 'Your progress syncs to your account.'
+              : 'Everything works signed out; progress is kept in this browser until you sign in.'}
           </p>
         </article>
       )}
@@ -461,9 +506,19 @@ export default function StudyHub({
         </article>
       </div>
       <p className="study-callout">
-        Signed out, progress stays in this browser on this domain only;{' '}
-        <Link href="/sign-in?next=/">sign in</Link> to sync it to your
-        account across devices and domains (you will be asked before local progress merges).
+        {signedIn ? (
+          <>
+            Signed in — progress syncs to your account across devices
+            and domains.
+          </>
+        ) : (
+          <>
+            Signed out, progress stays in this browser on this domain
+            only; <Link href="/sign-in?next=/">sign in</Link> to sync
+            it to your account across devices and domains (you will be
+            asked before local progress merges).
+          </>
+        )}
         {metadataError ? (
           <>
             {' '}
