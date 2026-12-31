@@ -1,6 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
 import {
-	AGENT_DISCLOSURE,
 	WRITING_PIECES,
 	findWritingPiece,
 	writingCrossRefSlugs,
@@ -96,7 +95,7 @@ test("clipping gate fails on known-bad mutations (break-the-fix)", async ({
 	await expect(page.locator(".writing-page")).toBeVisible();
 	await page.evaluate(() => {
 		const block = document.querySelector(
-			".writing-disclosure",
+			".writing-meta",
 		) as HTMLElement;
 		if (block) block.style.width = "900px";
 	});
@@ -113,12 +112,10 @@ test("real-use walk: index -> anchor -> back, published prose, no sign-in", asyn
 			name: "How I Work With a Personal AI Agent",
 		}),
 	).toBeVisible();
-	// No draft banner; identical disclosure + derived counts +
+	// No draft banner/disclosure; derived counts +
 	// every piece linked, no auth.
 	await expect(page.locator(".writing-banner")).toHaveCount(0);
-	await expect(page.locator(".writing-disclosure").first()).toHaveText(
-		AGENT_DISCLOSURE,
-	);
+	await expect(page.locator(".writing-disclosure")).toHaveCount(0);
 	await expect(page.locator(".writing-meta").first()).toContainText(
 		`${PUBLISHED_PIECES.length} pieces`,
 	);
@@ -154,9 +151,7 @@ test("real-use walk: index -> anchor -> back, published prose, no sign-in", asyn
 		.join(" ")
 		.split(/\s+/).length;
 	expect(anchorWords).toBeGreaterThan(800);
-	await expect(page.locator(".writing-disclosure").first()).toHaveText(
-		AGENT_DISCLOSURE,
-	);
+	await expect(page.locator(".writing-disclosure")).toHaveCount(0);
 
 	// Back to the index via the article back link (host-derived:
 	// /writing on previews, never the personal homepage root).
@@ -169,18 +164,14 @@ test("real-use walk: index -> anchor -> back, published prose, no sign-in", asyn
 	).toBeVisible();
 });
 
-test("every published piece renders disclosure, prose, and all sections", async ({
+test("every published piece renders prose and all sections, no disclosure", async ({
 	page,
 }) => {
 	for (const piece of PUBLISHED_PIECES) {
 		await page.goto(`/writing/${piece.slug}`);
 		await expect(page.getByRole("heading", { name: piece.title })).toBeVisible();
 		await expect(page.locator(".writing-banner")).toHaveCount(0);
-		// One identical disclosure format on every piece, once per page.
-		await expect(page.locator(".writing-disclosure")).toHaveCount(1);
-		for (const block of await page.locator(".writing-disclosure").all()) {
-			await expect(block).toHaveText(AGENT_DISCLOSURE);
-		}
+		await expect(page.locator(".writing-disclosure")).toHaveCount(0);
 		expect(piece.sections.length).toBeGreaterThan(0);
 		for (const section of piece.sections) {
 			if (!section.heading) continue;
@@ -253,15 +244,13 @@ test("in-article cross-references are links to the deep-dive pages", async ({
 	await expect(page).toHaveURL(new RegExp(`/writing/${anchor.slug}$`));
 });
 
-test("disclosure is accurate and no draft/editorial residue is reader-visible", async ({
+test("no AI disclosure and no draft/editorial residue is reader-visible", async ({
 	page,
 }) => {
 	for (const route of SURFACES.slice(0, 1 + PUBLISHED_PIECES.length)) {
 		await page.goto(route);
 		const text = await page.locator("body").innerText();
-		// Honest published disclosure, identical everywhere.
-		expect(text, route).toContain(AGENT_DISCLOSURE);
-		expect(text, route).toContain("free access to Muse as a dogfooder");
+		expect(text, route).not.toMatch(/AI[- ]drafted|AI[- ]generated|not (yet )?(owner|human)[- ]reviewed|needs review/i);
 		// No draft banner, flags, or editorial notes; no claim the
 		// owner hand-wrote the prose.
 		expect(text, route).not.toContain("Draft — owner rewrite pending");

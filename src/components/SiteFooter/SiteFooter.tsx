@@ -17,11 +17,6 @@ function sectionLinks(
     { label: 'Experience', href: '/#experience' },
     { label: 'Projects', href: '/#projects' },
     { label: 'Sites Hub', href: '/sites' },
-    { label: 'Study', href: studyHref },
-    { label: 'Cooking', href: cookingHref },
-    { label: 'Etch', href: etchHref },
-    { label: 'Writing', href: writingHref },
-    { label: 'Apologetics', href: apologeticsHref },
     { label: 'Contact', href: '/#contact' },
   ]
 }

@@ -86,7 +86,7 @@ export default function CookingHub({ initial }: { initial: ListResult }) {
   }, [recipes, query, activeTag])
 
   return (
-    <main className="cooking-page" id="main-content" tabIndex={-1}>
+    <main className="cooking-page">
       <header className="cooking-header">
         <p className="cooking-eyebrow">Recipes</p>
         <h1>Cooking</h1>

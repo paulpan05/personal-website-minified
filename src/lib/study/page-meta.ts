@@ -79,7 +79,7 @@ export function studyMetadata({
   return {
     title,
     description,
-    manifest: '/manifest-study.json',
+    manifest: '/manifest.webmanifest',
     robots: { index: false, follow: false },
     alternates: { canonical: path },
     ...socialMetadata({ title, description, path }),
@@ -117,5 +117,5 @@ export function socialMetadata({
 
 /** PWA manifest for a shared auth/privacy surface. */
 export function surfaceManifest(surface: string): string {
-  return `/manifest-${surface}.json`
+  return '/manifest.webmanifest'
 }

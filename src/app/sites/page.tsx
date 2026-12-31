@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { publicSurfacesForHost } from '@/lib/surfaces'
+import { SITE_OG_IMAGE } from '@/lib/site'
 import {
   isApologeticsHost,
   isCookingHost,
@@ -28,6 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
         'Every public site here in one place: Study, Cooking, Etch, Writing, and Apologetics.',
       type: 'website',
       url: `https://${domain}/sites`,
+      images: [SITE_OG_IMAGE],
     },
     twitter: { card: 'summary', title: 'Sites Hub' },
   }

@@ -359,7 +359,7 @@ export default function RecipeEditor({
 
   if (session === null || !loaded) {
     return (
-      <main className="cooking-page" id="main-content" tabIndex={-1}>
+      <main className="cooking-page">
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -373,7 +373,7 @@ export default function RecipeEditor({
 
   if (!session.available) {
     return (
-      <main className="cooking-page" id="main-content" tabIndex={-1}>
+      <main className="cooking-page">
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -391,7 +391,7 @@ export default function RecipeEditor({
 
   if (!session.signedIn) {
     return (
-      <main className="cooking-page" id="main-content" tabIndex={-1}>
+      <main className="cooking-page">
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -420,7 +420,7 @@ export default function RecipeEditor({
 
   if (!session.isOwner) {
     return (
-      <main className="cooking-page" id="main-content" tabIndex={-1}>
+      <main className="cooking-page">
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -446,7 +446,7 @@ export default function RecipeEditor({
 
   if (loadError) {
     return (
-      <main className="cooking-page" id="main-content" tabIndex={-1}>
+      <main className="cooking-page">
         <header className="cooking-header">
           <Link className="cooking-back" href="/">
             ← Recipes
@@ -461,7 +461,7 @@ export default function RecipeEditor({
   }
 
   return (
-    <main className="cooking-page" id="main-content" tabIndex={-1}>
+    <main className="cooking-page">
       <header className="cooking-header">
         <Link className="cooking-back" href={mode === 'edit' ? `/recipes/${slug}` : '/'}>
           ← {mode === 'edit' ? 'Recipe' : 'Recipes'}

@@ -173,7 +173,7 @@ export default function RecipeDetail({ recipe }: { recipe: Recipe }) {
   }
 
   return (
-    <main className="cooking-page" id="main-content" tabIndex={-1}>
+    <main className="cooking-page">
       <header className="cooking-header">
         <Link className="cooking-back" href="/">
           ← Recipes

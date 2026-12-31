@@ -67,7 +67,7 @@ export async function generateMetadata(): Promise<Metadata> {
     return {
       metadataBase: new URL(`https://${bare}`),
       alternates: { canonical: './' },
-      manifest: '/manifest-travel.json',
+      manifest: '/manifest.webmanifest',
       title: 'Travel',
       description: 'Private travel portal.',
       robots: { index: false, follow: false },
@@ -84,7 +84,7 @@ export async function generateMetadata(): Promise<Metadata> {
       // No layout-level canonical: each cooking page names its own
       // (hub, recipe, editor, auth), never the home page (Dec 30 audit).
       alternates: {},
-      manifest: '/manifest-cooking.json',
+      manifest: '/manifest.webmanifest',
       title: 'Cooking',
       description: 'Recipes, cooked step by step.',
       robots: { index: false, follow: false },
@@ -92,6 +92,7 @@ export async function generateMetadata(): Promise<Metadata> {
         title: 'Cooking',
         description: 'Recipes, cooked step by step.',
         type: 'website',
+        images: [SITE_OG_IMAGE],
       },
       twitter: { card: 'summary', title: 'Cooking' },
     }
@@ -102,7 +103,7 @@ export async function generateMetadata(): Promise<Metadata> {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${bare}`),
       alternates: { canonical: './' },
-      manifest: '/manifest-writing.json',
+      manifest: '/manifest.webmanifest',
       title: `Writing · ${SERIES_TITLE}`,
       description: SERIES_DEK,
       // No robots at layout level for Writing: every Writing page
@@ -112,6 +113,7 @@ export async function generateMetadata(): Promise<Metadata> {
         title: `Writing · ${SERIES_TITLE}`,
         description: SERIES_DEK,
         type: 'website',
+        images: [SITE_OG_IMAGE],
       },
       twitter: { card: 'summary', title: `Writing · ${SERIES_TITLE}` },
     }
@@ -122,7 +124,7 @@ export async function generateMetadata(): Promise<Metadata> {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${bare}`),
       alternates: { canonical: './' },
-      manifest: '/manifest-etch.json',
+      manifest: '/manifest.webmanifest',
       title: 'Etch',
       description: 'Visual microlearning: two-minute diagram-first lessons.',
       robots: { index: false, follow: false },
@@ -130,6 +132,7 @@ export async function generateMetadata(): Promise<Metadata> {
         title: 'Etch',
         description: 'Visual microlearning: two-minute diagram-first lessons.',
         type: 'website',
+        images: [SITE_OG_IMAGE],
       },
       twitter: { card: 'summary', title: 'Etch' },
     }
@@ -140,7 +143,7 @@ export async function generateMetadata(): Promise<Metadata> {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${bare}`),
       alternates: { canonical: './' },
-      manifest: '/manifest-apologetics.json',
+      manifest: '/manifest.webmanifest',
       title: 'Apologetics',
       description:
         'Apologetics training for Christians: steelmanned objections, cited evidence, honest limits, and conversation practice.',
@@ -159,7 +162,7 @@ export async function generateMetadata(): Promise<Metadata> {
       ...PERSONAL_METADATA,
       metadataBase: new URL(`https://${host.split(':')[0]}`),
       alternates: { canonical: './' },
-      manifest: '/manifest-study.json',
+      manifest: '/manifest.webmanifest',
       title: 'Study Hub',
       description: `Study Hub: ${NAV_ENTRIES.map((entry) =>
         entry.label.toLowerCase(),

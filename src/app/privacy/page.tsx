@@ -14,6 +14,8 @@ export const dynamic = 'force-dynamic'
 export async function generateMetadata(): Promise<Metadata> {
   const host = (await headers()).get('host') ?? ''
   if (isWritingHost(host)) return writingPrivacyMetadata(host)
+  const { surfaceForHost, isDevServingHost } = await import('@/lib/study/hosts')
+  if (!surfaceForHost(host) && !isDevServingHost(host)) return { title: 'Page not found', robots: { index: false, follow: false } }
   const surface = await authSurface()
   const app = authAppName(surface)
   const description =
@@ -59,7 +61,7 @@ export default async function Page() {
   // Generic sections name the serving surface on Etch hosts; other
   // surfaces keep their existing "Study Hub" wording verbatim (the
   // account itself is shared and named Study Hub in the overview).
-  const app = etch ? 'Etch' : 'Study Hub'
+  const app = etch ? 'Etch' : cooking ? 'Cooking' : 'Study Hub'
   // Cooking hosts: recipe/local-storage sections first (the
   // cooking-relevant content), Study Hub account detour after.
   const recipeDataSection = (
@@ -402,7 +404,7 @@ export default async function Page() {
           <h2>Security</h2>
           <p>
             {app} is served over HTTPS. Passwords are hashed, account
-            sessions use cookies, media links are signed and expire, and
+            sessions use cookies{etch || cooking ? '' : ', media links are signed and expire'}, and
             persistence APIs require a signed-in account. No online service
             can guarantee absolute security.
           </p>

@@ -3,6 +3,7 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { EtchHome } from '@/components/Etch/EtchApp'
 import { isDevServingHost } from '@/lib/study/hosts'
+import { SITE_OG_IMAGE } from '@/lib/site'
 
 export const dynamic = 'force-dynamic'
 
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     title: 'Etch',
     description: 'Visual microlearning: two-minute diagram-first lessons.',
     type: 'website',
+    images: [SITE_OG_IMAGE],
   },
   twitter: { card: 'summary', title: 'Etch' },
 }

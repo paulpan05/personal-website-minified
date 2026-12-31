@@ -213,7 +213,7 @@ test("no review-pending disclosure in Etch content, UI, or docs", async () => {
 	const { readdirSync, readFileSync, statSync } = await import("node:fs");
 	const { join } = await import("node:path");
 	const REVIEW_PENDING =
-		/not yet (owner-)?reviewed|awaiting (owner )?review|needs review|review pending|pending review|unreviewed|not reviewed|review-pending/i;
+		/AI[- ]drafted|AI[- ]generated|not human-reviewed|not yet (owner-)?reviewed|awaiting (owner )?review|needs review|review pending|pending review|unreviewed|not reviewed|review-pending/i;
 	// Mutation: the gate pattern must catch known-bad phrasing.
 	for (const bad of [
 		"AI-drafted, not yet owner-reviewed.",
@@ -221,6 +221,8 @@ test("no review-pending disclosure in Etch content, UI, or docs", async () => {
 		"needs review before publication",
 		"review pending",
 		"unreviewed draft",
+		"AI-generated content",
+		"not human-reviewed",
 	]) {
 		expect(bad).toMatch(REVIEW_PENDING);
 	}
@@ -229,6 +231,8 @@ test("no review-pending disclosure in Etch content, UI, or docs", async () => {
 		"src/components/Etch",
 		"src/app/etch",
 		"docs/etch.md",
+		"src/lib/surfaces.ts",
+		"src/app/privacy/page.tsx",
 	];
 	const files: string[] = [];
 	const walk = (p: string) => {
