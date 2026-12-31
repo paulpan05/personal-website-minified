@@ -129,7 +129,7 @@ export default async function Home() {
     return <CookingHub initial={await listRecipeSummaries()} />
   }
   if (isStudyHost(host)) {
-    const { default: StudyHub } =
+    const { default: StudyHub, StudyHubIntro } =
       await import('@/components/Study/StudyHub')
     return (
       <StudyGate
@@ -143,14 +143,7 @@ export default async function Home() {
               citations on the claims. Everything is open to browse
               and study without an account.
             </p>
-            <p>
-              Signed out, your progress is saved in this browser, on
-              this domain only — progress saved here will not appear
-              on the mirror domain, or on another device.{' '}
-              <Link href="/sign-in">Sign in</Link> to save it to your account
-              and sync it across devices and domains; you are asked before
-              this browser&apos;s progress merges into your account.
-            </p>
+            <StudyHubIntro />
           </>
         }
       >
