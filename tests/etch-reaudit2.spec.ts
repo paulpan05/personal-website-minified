@@ -114,9 +114,10 @@ test("R1/R9: daily snapshot survives a changed pool; bare-id collision cannot in
 		today: TODAY,
 		registry: BIG_IDEAS_LESSONS,
 	});
-	// Sequence genuinely is identical bare ids, so exact-match
-	// migration adopts — but only because it matches today's draw
-	// exactly. Change one position and it must be ignored:
+	// Reused bare ids prove nothing about origin: even an exact
+	// sequence match against a different lesson's draw must be
+	// rejected, picks not inherited (Codex re-audit Dec 31, 2026
+	// reproduced misgrading through this fallback).
 	const changedLegacy = resolveQuizRun({
 		scope: "daily",
 		lesson: undefined,
@@ -127,7 +128,9 @@ test("R1/R9: daily snapshot survives a changed pool; bare-id collision cannot in
 	});
 	expect(changedLegacy.restored).toBe(false);
 	expect(changedLegacy.picks.every((p) => p === null)).toBe(true);
-	expect(migrated.items.map(entryKey)).toEqual(computingDraw.map(entryKey));
+	expect(migrated.restored).toBe(false);
+	expect(migrated.picks.every((p) => p === null)).toBe(true);
+	expect(migrated.position).toBe(0);
 
 	// A v2 snapshot naming the science q1 resolves to science,
 	// never to the computing q1.
@@ -450,8 +453,8 @@ function headingSkipFailures(html: string): string[] {
 
 function skipLinkFailures(html: string): string[] {
 	const failures: string[] = [];
-	const skipIndex = html.indexOf('class="etch-skip"');
-	if (skipIndex === -1) return ["no etch skip link"];
+	const skipIndex = html.indexOf('class="skip-link"');
+	if (skipIndex === -1) return ["no skip link"];
 	const navIndex = html.indexOf("<nav");
 	if (navIndex !== -1 && skipIndex > navIndex) {
 		failures.push("skip link after header nav");
@@ -462,8 +465,11 @@ function skipLinkFailures(html: string): string[] {
 	if (!html.includes('id="main-content"')) {
 		failures.push("no #main-content target");
 	}
-	if ((html.match(/class="etch-skip"/g) ?? []).length !== 1) {
+	if ((html.match(/href="#main-content"/g) ?? []).length !== 1) {
 		failures.push("skip link count != 1");
+	}
+	if ((html.match(/id="main-content"/g) ?? []).length !== 1) {
+		failures.push("main-content id count != 1");
 	}
 	return failures;
 }
@@ -497,7 +503,7 @@ test("R5: skip link first + heading order across the Etch route inventory", asyn
 	// Mutations: skip link inside main after nav, and H1->H3.
 	expect(
 		skipLinkFailures(
-			'<nav></nav><main id="main-content"><a class="etch-skip" href="#main-content">Skip</a></main>',
+			'<nav></nav><main id="main-content"><a class="skip-link" href="#main-content">Skip</a></main>',
 		).length,
 	).toBeGreaterThan(0);
 	expect(skipLinkFailures("<main id=\"main-content\"></main>").length).toBeGreaterThan(0);
@@ -558,6 +564,8 @@ test("R7: accessible labels include displayed numbers; flagged jargon glossed", 
 			const spec = card.visual;
 			const displayed: string[] = [];
 			if (spec.kind === "timeline") {
+				// Axis ticks are displayed numbers too (re-audit3).
+				displayed.push("0", String(spec.xMax / 2), String(spec.xMax));
 				for (const row of spec.rows) {
 					displayed.push(row.outcome);
 					for (const span of row.spans) displayed.push(span.label);
@@ -636,4 +644,29 @@ test("R8: code-side robots identical on both Etch hosts (asymmetry is dashboard-
 		expect(robots, host).not.toContain("Sitemap:");
 	}
 	expect(bodies[0]).toBe(bodies[1]);
+});
+
+test("R11: one skip link + one main-content id; timeline ticks labelled; privacy spacing", async ({
+	request,
+}) => {
+	for (const host of ETCH_HOSTS) {
+		for (const path of ["/", "/privacy", "/sign-in", "/finance", "/history/printing-press"]) {
+			const res = await request.get(`${ORIGIN}${path}`, { headers: { host } });
+			expect(res.status(), `${host}${path}`).toBe(200);
+			const html = await res.text();
+			expect(
+				(html.match(/href="#main-content"/g) ?? []).length,
+				`${host}${path} skip links`,
+			).toBe(1);
+			expect(
+				(html.match(/id="main-content"/g) ?? []).length,
+				`${host}${path} main-content ids`,
+			).toBe(1);
+			expect(html, `${host}${path} anddoes`).not.toContain("anddoes");
+		}
+	}
+	// Mutation fixture: the pre-fix duplicate markup fails the count.
+	const dup = '<a href="#main-content">a</a><a href="#main-content">b</a><div id="main-content"></div><main id="main-content"></main>';
+	expect((dup.match(/href="#main-content"/g) ?? []).length).not.toBe(1);
+	expect((dup.match(/id="main-content"/g) ?? []).length).not.toBe(1);
 });

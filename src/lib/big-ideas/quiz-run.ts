@@ -182,13 +182,23 @@ export function resolveQuizRun(args: {
     return adoptedRun(snapshot, saved)
   }
 
-  // Legacy bare-id daily run: adopt only when it is exactly
-  // today's draw; a changed pool makes bare ids ambiguous.
+  // Legacy bare-id daily run: adopt only when every bare id is
+  // unique across the whole registry (identity proven) and the
+  // sequence is exactly today's draw. Reused ids (q1-q5 across
+  // Science/Computing) can match a different lesson's draw after
+  // the pool changes and would inherit picks (Codex re-audit
+  // Dec 31, 2026) — reject those rather than misgrade.
   const bare = draw.map((entry) => entry.item.id)
+  const idCounts = new Map<string, number>()
+  for (const registryLesson of registry) {
+    for (const item of registryLesson.quiz) {
+      idCounts.set(item.id, (idCounts.get(item.id) ?? 0) + 1)
+    }
+  }
   if (
     saved.itemIds &&
     saved.itemIds.length === bare.length &&
-    saved.itemIds.every((id, i) => id === bare[i])
+    saved.itemIds.every((id, i) => id === bare[i] && idCounts.get(id) === 1)
   ) {
     return adoptedRun(draw, saved)
   }
