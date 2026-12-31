@@ -5,7 +5,7 @@ import { EtchLesson } from '@/components/Etch/EtchApp'
 import { findLesson } from '@/lib/big-ideas/tracks'
 import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
-import { etchHomeHref, isEtchServingHost } from '@/lib/study/hosts'
+import { etchHomeHref, isEtchServingHost, isMathHost } from '@/lib/study/hosts'
 import { surfaceNotFoundMetadata } from '@/components/NotFound/SurfaceNotFound'
 
 export const dynamic = 'force-dynamic'
@@ -23,6 +23,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { topic, lesson: lessonId } = await params
   const host = (await headers()).get('host') ?? ''
+  if (isMathHost(host)) {
+    const { findMathUnit } = await import('@/lib/math/registry')
+    const { mathUnitMetadata } = await import('@/lib/math/page-meta')
+    const loc = findMathUnit(topic, lessonId)
+    return loc
+      ? mathUnitMetadata(loc.section, loc.unit)
+      : surfaceNotFoundMetadata(host)
+  }
   if (!isEtchServingHost(host)) return surfaceNotFoundMetadata(host)
   const lesson = findLesson(topic, lessonId)
   const title = lesson ? `${lesson.title} · Etch` : 'Etch'
@@ -41,8 +49,18 @@ export default async function Page({
 }: {
   params: Promise<{ topic: string; lesson: string }>
 }) {
-  await assertEtchHost()
   const { topic, lesson: lessonId } = await params
+  const host = (await headers()).get('host') ?? ''
+  if (isMathHost(host)) {
+    const { findMathUnit } = await import('@/lib/math/registry')
+    const { MathUnitPage } = await import('@/components/Math/MathApp')
+    const loc = findMathUnit(topic, lessonId)
+    if (!loc) notFound()
+    return (
+      <MathUnitPage section={loc.section} unit={loc.unit} basePath="" />
+    )
+  }
+  await assertEtchHost()
   const lesson = findLesson(topic, lessonId)
   if (!lesson) notFound()
   return (

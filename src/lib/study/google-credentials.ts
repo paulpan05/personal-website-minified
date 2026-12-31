@@ -3,6 +3,7 @@ import {
   isCookingHost,
   isDevServingHost,
   isEtchHost,
+  isMathHost,
   isStudyHost,
 } from './hosts'
 
@@ -28,6 +29,9 @@ export interface GoogleCredentialsEnv {
   /** Apologetics project. */
   APOLOGETICS_GOOGLE_CLIENT_ID?: string
   APOLOGETICS_GOOGLE_CLIENT_SECRET?: string
+  /** Math project. */
+  MATH_GOOGLE_CLIENT_ID?: string
+  MATH_GOOGLE_CLIENT_SECRET?: string
 }
 
 export interface GoogleCredentials {
@@ -65,6 +69,9 @@ export function googleCredentialsForHost(
       env.APOLOGETICS_GOOGLE_CLIENT_ID,
       env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
     )
+  }
+  if (isMathHost(host)) {
+    return pair(env.MATH_GOOGLE_CLIENT_ID, env.MATH_GOOGLE_CLIENT_SECRET)
   }
   if (isStudyHost(host) || isDevServingHost(host)) {
     return pair(env.GOOGLE_CLIENT_ID, env.GOOGLE_CLIENT_SECRET)

@@ -20,6 +20,7 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isMathHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -79,6 +80,10 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Etch' },
     }
   }
+  if (isMathHost(host)) {
+    const { mathHubMetadata } = await import('@/lib/math/page-meta')
+    return mathHubMetadata()
+  }
   if (isStudyHost(host)) {
     return studyMetadata({
       title: 'Study Hub',
@@ -127,6 +132,10 @@ export default async function Home() {
     const { default: CookingHub } =
       await import('@/components/Cooking/CookingHub')
     return <CookingHub initial={await listRecipeSummaries()} />
+  }
+  if (isMathHost(host)) {
+    const { MathHub } = await import('@/components/Math/MathApp')
+    return <MathHub basePath="" />
   }
   if (isStudyHost(host)) {
     const { default: StudyHub, StudyHubIntro } =

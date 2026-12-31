@@ -1,6 +1,7 @@
 import { handleDraftGet, handleDraftPost } from '@/lib/study/drafts-handler'
 import {
   isApologeticsServingHost,
+  isMathServingHost,
   isStudyServingHost,
 } from '@/lib/study/hosts'
 
@@ -13,7 +14,11 @@ export const dynamic = 'force-dynamic'
  */
 function hostBlock(request: Request): Response | null {
   const host = request.headers.get('host') ?? new URL(request.url).hostname
-  return isStudyServingHost(host) || isApologeticsServingHost(host)
+  return (
+    isStudyServingHost(host) ||
+    isApologeticsServingHost(host) ||
+    isMathServingHost(host)
+  )
     ? null
     : Response.json({ error: 'not found' }, { status: 404 })
 }

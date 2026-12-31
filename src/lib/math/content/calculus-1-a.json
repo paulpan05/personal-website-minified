@@ -1,0 +1,3379 @@
+{
+ "section": {
+  "id": "calculus-1",
+  "number": 3,
+  "title": "Calculus I — Single Variable",
+  "tagline": "Limits, derivatives, and integrals of functions of one variable, from first principles through series, polar curves, and numerical methods.",
+  "overview": "This section develops single-variable calculus from the limit concept through differentiation rules and applications, the mean value theorem, optimization, and the Riemann integral, reaching the fundamental theorem, which identifies integration and differentiation as inverse operations. It then continues with integration techniques, improper integrals, sequences and series, power series and Taylor approximation, parametric and polar curves, a preview of differential equations, and numerical integration with error bounds.",
+  "normalWeeks": 7,
+  "acceleratedWeeks": 4
+ },
+ "sources": [
+  {
+   "id": "openstax-calculus-vol-1",
+   "title": "Calculus Volume 1",
+   "author": "Gilbert Strang and Edwin Herman (OpenStax)",
+   "kind": "open-textbook",
+   "publisher": "OpenStax, Rice University"
+  },
+  {
+   "id": "active-calculus",
+   "title": "Active Calculus",
+   "author": "Matthew Boelkins, David Austin, and Steven Schlicker",
+   "kind": "open-textbook",
+   "publisher": "Grand Valley State University (open edition)"
+  },
+  {
+   "id": "spivak-calculus",
+   "title": "Calculus",
+   "author": "Michael Spivak",
+   "kind": "textbook",
+   "publisher": "Publish or Perish"
+  },
+  {
+   "id": "mit-18-01sc",
+   "title": "Single Variable Calculus (18.01SC)",
+   "author": "Massachusetts Institute of Technology",
+   "kind": "university-course",
+   "publisher": "MIT OpenCourseWare"
+  }
+ ],
+ "units": [
+  {
+   "id": "limits-and-continuity",
+   "title": "Limits & continuity",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [],
+   "entry": "A limit describes what value a function approaches as its input gets close to a point, even if the function is undefined or behaves differently exactly at that point. Continuity means there is no break, jump, or hole: nearby inputs give nearby outputs, and the approached value equals the actual value. These ideas matter because rates of change and accumulated area are both built from approximations that become exact in a limit. For example, average speeds over shorter and shorter time intervals approach an instantaneous speed. Learning to separate approached value from actual value prevents many later errors in calculus.",
+   "objectives": [
+    "Evaluate limits using algebra, limit laws, and one-sided limits",
+    "Determine continuity at a point and on an interval from the definition",
+    "Classify removable, jump, and infinite discontinuities",
+    "Apply the squeeze theorem and the intermediate value theorem with hypotheses checked"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Approaching a value"
+    },
+    {
+     "type": "para",
+     "text": "The statement $\\lim_{x\\to a} f(x)=L$ means $f(x)$ can be made arbitrarily close to $L$ by taking $x$ sufficiently close to $a$, with $x\\ne a$. The value $f(a)$, if it exists, is irrelevant to the limit. Left-hand and right-hand limits restrict to $x<a$ and $x>a$ respectively; a two-sided limit exists exactly when both one-sided limits exist and agree. Two further usages need definitions. We write $\\lim_{x\\to a}f(x)=+\\infty$ if $f(x)$ exceeds every given bound for all $x$ sufficiently close to $a$ with $x\\ne a$ (and similarly for $-\\infty$, and for one-sided versions such as $x\\to a^+$); this describes unbounded growth, not a finite limit. We write $\\lim_{x\\to\\infty}f(x)=L$ if $f(x)$ can be made arbitrarily close to $L$ by taking $x$ sufficiently large, and similarly as $x\\to-\\infty$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.2"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.2"
+      },
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Precise limit definition",
+     "text": "$\\lim_{x\\to a}f(x)=L$ if for every $\\varepsilon>0$ there exists $\\delta>0$ such that $0<|x-a|<\\delta$ implies $|f(x)-L|<\\varepsilon$. The condition $0<|x-a|$ excludes the point $a$ itself.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.5"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Limit laws",
+     "text": "If $\\lim_{x\\to a}f(x)=L$ and $\\lim_{x\\to a}g(x)=M$ are finite, then limits of $f+g$, $f-g$, and $fg$ are $L+M$, $L-M$, and $LM$. If $M\\ne 0$, the limit of $f/g$ is $L/M$. Constant multiples and nonnegative integer powers follow the same pattern; for a negative integer power $f^n$ the limit is $L^n$ only when $L\\ne 0$, since otherwise the expression blows up or is undefined near $a$.",
+     "proof": "Each law is proved from the precise definition by controlling the errors in $f$ and $g$ separately; for a product one writes $fg-LM=f(g-M)+M(f-L)$ and bounds each term. The quotient law additionally needs $g$ to stay away from zero near $a$, which follows from $M\\ne 0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Cancelling a removable factor",
+     "text": "Evaluate $\\lim_{x\\to 2}\\frac{x^2-4}{x-2}$. Direct substitution gives the indeterminate form $0/0$, which is not an answer. For $x\\ne 2$, $\\frac{x^2-4}{x-2}=\\frac{(x-2)(x+2)}{x-2}=x+2$, and cancelling is legal because the limit never uses $x=2$. Hence the limit is $2+2=4$, although the original function is undefined at $x=2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A standard trigonometric limit",
+     "text": "Evaluate $\\lim_{x\\to 0}\\frac{\\sin(3x)}{x}$. Write $\\frac{\\sin(3x)}{x}=3\\cdot\\frac{\\sin(3x)}{3x}$. As $x\\to 0$, also $3x\\to 0$, and $\\lim_{u\\to 0}\\frac{\\sin u}{u}=1$, so the limit is $3\\cdot 1=3$. The standard limit itself is proved by squeezing $\\sin u/u$ between $\\cos u$ and $1$ for small positive $u$, with angles in radians. This uses the squeeze theorem: if $g(x)\\le f(x)\\le h(x)$ for $x$ near $a$ (except possibly at $a$) and $g$ and $h$ both approach $L$, then $f$ approaches $L$ too. For example, $-x^2\\le x^2\\sin(1/x)\\le x^2$ for $x\\ne0$, and both bounds approach $0$, so $\\lim_{x\\to0}x^2\\sin(1/x)=0$ even though $\\sin(1/x)$ itself oscillates.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "mit-18-01sc",
+       "locator": "Unit 1, limits and continuity"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Values of (x^2-4)/(x-2) approaching x=2 from both sides; the approached value is 4.",
+     "data": {
+      "headers": [
+       "x",
+       "1.9",
+       "1.99",
+       "2.01",
+       "2.1"
+      ],
+      "rows": [
+       [
+        "f(x)",
+        "3.9",
+        "3.99",
+        "4.01",
+        "4.1"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "definition",
+     "title": "Continuity at a point",
+     "text": "A function $f$ is continuous at $a$ if $f(a)$ is defined, $\\lim_{x\\to a}f(x)$ exists, and $\\lim_{x\\to a}f(x)=f(a)$. It is continuous on an interval if it is continuous at every interior point and has the appropriate one-sided continuity at included endpoints.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Intermediate value theorem",
+     "text": "If $f$ is continuous on the closed interval $[a,b]$ and $N$ lies between $f(a)$ and $f(b)$, then there is a point $c$ in $[a,b]$ with $f(c)=N$. In particular, a sign change on $[a,b]$ guarantees a root inside.",
+     "proof": "Proof sketch: let $c$ be the least upper bound of the set of points where $f$ has not yet crossed $N$. Continuity at $c$ forces $f(c)=N$; otherwise values just beyond or just before $c$ would contradict the choice of $c$. The argument uses completeness of the real numbers.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Rationalizing, limits at infinity, and the intermediate value theorem",
+     "text": "Rationalizing handles a root in a $0/0$ form: for $x\\ne0$, $\\frac{\\sqrt{x+9}-3}{x}=\\frac{(x+9)-9}{x(\\sqrt{x+9}+3)}=\\frac{1}{\\sqrt{x+9}+3}$, which approaches $1/6$ as $x\\to0$. For a limit at infinity, divide by the highest power: $\\lim_{x\\to\\infty}\\frac{3x^2+1}{x^2-5}=\\lim_{x\\to\\infty}\\frac{3+1/x^2}{1-5/x^2}=3$, since $1/x^2\\to0$. The intermediate value theorem locates roots without solving: $f(x)=x^3+x-1$ is continuous, $f(0)=-1<0$ and $f(1)=1>0$, so some $c$ in $(0,1)$ has $f(c)=0$. One-sided and infinite limits: for $f(x)=1/x$, $\\lim_{x\\to0^+}1/x=+\\infty$ because $1/x$ exceeds any bound once $0<x$ is small enough, while $\\lim_{x\\to0^-}1/x=-\\infty$; the two-sided limit does not exist, even as an infinite limit, and $x=0$ is an infinite discontinuity. By contrast $\\lim_{x\\to0}1/x^2=+\\infty$ from both sides.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.6"
+      },
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "A limit can exist without continuity",
+     "text": "The function $f(x)=\\frac{x^2-4}{x-2}$ for $x\\ne 2$, with $f(2)=7$, has limit $4$ at $x=2$ but is not continuous there because $4\\ne 7$. Redefining the single value to $f(2)=4$ removes the discontinuity, which is why it is called removable. A jump discontinuity, where one-sided limits differ, cannot be repaired by changing one value.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Treating $0/0$ or $\\infty-\\infty$ as a numerical answer. These are indeterminate forms: they say the limit laws do not apply directly and more work, such as factoring, rationalizing, or squeezing, is required."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Removable discontinuity: the limit exists but differs from, or lacks, the function value.",
+      "Jump discontinuity: both one-sided limits exist finitely but are unequal.",
+      "Infinite discontinuity: at least one one-sided limit is $+\\infty$ or $-\\infty$.",
+      "Oscillatory behavior such as $\\sin(1/x)$ near $0$ can prevent a limit without blowing up."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What does $\\lim_{x\\to a}f(x)=L$ assert about $f(a)$?",
+     "back": "Nothing directly. It describes values for $x$ near but not equal to $a$; $f(a)$ may be different or undefined.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.2"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "front": "State the three conditions for continuity at $a$.",
+     "back": "$f(a)$ is defined, $\\lim_{x\\to a}f(x)$ exists, and the limit equals $f(a)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "front": "When does a two-sided limit exist?",
+     "back": "Exactly when both one-sided limits exist and are equal.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.2"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "front": "What is $\\lim_{u\\to 0}\\frac{\\sin u}{u}$, and in what angle unit?",
+     "back": "It equals $1$, with $u$ measured in radians.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      }
+     ]
+    },
+    {
+     "front": "What does an indeterminate form such as $0/0$ tell you?",
+     "back": "Only that direct substitution and the basic limit laws are inconclusive; the limit may be any value or may not exist.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "front": "State the squeeze theorem.",
+     "back": "If $g(x)\\le f(x)\\le h(x)$ near $a$ (except possibly at $a$) and $g$ and $h$ both approach $L$, then $f$ also approaches $L$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "front": "What does the intermediate value theorem guarantee, and what hypothesis is essential?",
+     "back": "A continuous function on $[a,b]$ attains every value between $f(a)$ and $f(b)$; continuity on the whole closed interval is essential.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 7"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$\\lim_{x\\to 3}\\frac{x^2-9}{x-3}$ equals:",
+     "options": [
+      "$6$",
+      "$3$",
+      "$0$",
+      "undefined, so no limit"
+     ],
+     "answer": 0,
+     "explanation": "For $x\\ne3$ the expression equals $x+3$, which approaches $6$. Being undefined at $x=3$ does not prevent a limit.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "q": "$\\lim_{x\\to 0}\\frac{\\sin(5x)}{x}$ equals:",
+     "options": [
+      "$1$",
+      "$0$",
+      "$5$",
+      "$1/5$"
+     ],
+     "answer": 2,
+     "explanation": "Rewrite as $5\\sin(5x)/(5x)$ and use $\\sin u/u\\to1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      }
+     ]
+    },
+    {
+     "q": "A function has left limit $2$, right limit $5$, and value $2$ at $a$. At $a$ it is:",
+     "options": [
+      "discontinuous, but removable",
+      "discontinuous, with a jump",
+      "continuous from both sides",
+      "continuous at the point $a$"
+     ],
+     "answer": 1,
+     "explanation": "The one-sided limits differ, so the two-sided limit does not exist; that is a jump discontinuity.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "q": "$\\lim_{x\\to 0}\\frac{\\sqrt{x+16}-4}{x}$ equals:",
+     "options": [
+      "$0$",
+      "$1/4$",
+      "$4$",
+      "$1/8$"
+     ],
+     "answer": 3,
+     "explanation": "Rationalize: the expression equals $1/(\\sqrt{x+16}+4)$ for $x\\ne0$, which approaches $1/8$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "q": "Which hypothesis does the intermediate value theorem require?",
+     "options": [
+      "Monotonicity on the whole closed interval",
+      "A nonzero derivative at each endpoint",
+      "Continuity on the whole closed interval",
+      "Differentiability on the open interval"
+     ],
+     "answer": 2,
+     "explanation": "Continuity on $[a,b]$ is the hypothesis; differentiability and monotonicity are stronger than needed.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "If $f$ is continuous at $a$ and $f(a)=5$, then $\\lim_{x\\to a}f(x)$ is:",
+     "options": [
+      "$0$",
+      "equal to $f$ near $a$ only",
+      "$5$",
+      "not determined by this data"
+     ],
+     "answer": 2,
+     "explanation": "Continuity at $a$ means exactly that the limit equals the value $f(a)=5$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.4"
+      }
+     ]
+    },
+    {
+     "q": "$\\lim_{x\\to\\infty}\\frac{5x^2+1}{x^2-5}$ equals:",
+     "options": [
+      "$-1/5$",
+      "$\\infty$",
+      "$1$",
+      "$5$"
+     ],
+     "answer": 3,
+     "explanation": "Divide numerator and denominator by $x^2$; the lower terms vanish, leaving $5/1=5$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.6"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 2, §2.8"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Evaluate $\\lim_{x\\to 3}\\frac{x^2-9}{x-3}$ and state whether defining the function value at $3$ can make it continuous there.",
+     "rubric": [
+      "Factors the numerator and cancels only for x not equal to 3",
+      "Obtains the limit 6",
+      "States that setting the value at 3 to 6 removes the discontinuity"
+     ],
+     "solution": "For $x\\ne3$, $(x^2-9)/(x-3)=x+3$, so the limit is $6$. The discontinuity is removable: defining the value at $3$ to be $6$ makes the function continuous there.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.2"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Use the precise definition to prove $\\lim_{x\\to 2}(3x-1)=5$.",
+     "rubric": [
+      "Starts from an arbitrary positive epsilon",
+      "Chooses delta equal to epsilon divided by 3, or smaller",
+      "Shows the implication in the correct direction"
+     ],
+     "solution": "Let $\\varepsilon>0$ and choose $\\delta=\\varepsilon/3$. If $0<|x-2|<\\delta$, then $|(3x-1)-5|=|3x-6|=3|x-2|<3\\delta=\\varepsilon$. This is exactly the definition with $a=2$ and $L=5$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.5"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python that tabulates $(x^2-4)/(x-2)$ at $x=2\\pm10^{-k}$ for $k=1,2,3,4$ and prints the values, then state the suggested limit.",
+     "rubric": [
+      "Evaluates on both sides of 2",
+      "Uses decreasing distances 10^-k",
+      "Concludes the values approach 4 from below and above"
+     ],
+     "solution": "Code: for k in range(1,5): h=pow(10,-k); print(k, (pow(2-h,2)-4)/(-h), (pow(2+h,2)-4)/h). The outputs approach $4$ from below on the left and from above on the right, suggesting the limit $4$, which algebra confirms exactly.",
+     "sourceRefs": [
+      {
+       "synthesis": "Numerical exploration of a limit stated in the unit; the exact value is verified algebraically in the worked example."
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Use the squeeze theorem to evaluate $\\lim_{x\\to0}x^4\\cos(2/x)$, justifying the bounds you use.",
+     "rubric": [
+      "Bounds cos(2/x) between -1 and 1 for x nonzero",
+      "Multiplies by x^4, which is nonnegative, to get -x^4 <= x^4 cos(2/x) <= x^4",
+      "Notes both bounds tend to 0 and concludes the limit is 0"
+     ],
+     "solution": "For $x\\ne0$, $-1\\le\\cos(2/x)\\le1$, and $x^4\\ge0$, so $-x^4\\le x^4\\cos(2/x)\\le x^4$. Both $-x^4$ and $x^4$ tend to $0$ as $x\\to0$, so by the squeeze theorem $\\lim_{x\\to0}x^4\\cos(2/x)=0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 2, §2.3"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: tabulate a function near a point from both sides to build limit intuition before proving the value algebraically.",
+   "lecture": {
+    "shortOutline": [
+     "Approaching versus arriving",
+     "One-sided limits",
+     "Limit laws and algebra",
+     "Continuity at a point",
+     "Types of discontinuity",
+     "Intermediate value theorem"
+    ],
+    "deepOutline": [
+     "Why limits are needed",
+     "The precise epsilon-delta definition",
+     "One-sided and infinite limits",
+     "Limit laws with hypotheses",
+     "Standard trigonometric limit",
+     "Squeeze theorem",
+     "Continuity and its three conditions",
+     "Removable, jump, and infinite discontinuities",
+     "Intermediate value theorem",
+     "Locating roots by sign change",
+     "Common indeterminate-form errors"
+    ]
+   }
+  },
+  {
+   "id": "derivatives-and-rules",
+   "title": "Derivatives & rules",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "limits-and-continuity"
+   ],
+   "entry": "A derivative measures how fast a quantity is changing at a single instant. If a car travels along a road, its average speed over an hour is easy to compute, but its speedometer reading at one moment needs a limit of average speeds over shrinking intervals. That limit is the derivative, and geometrically it is the slope of the tangent line to a graph. Differentiation rules turn this limit definition into fast, reliable computation for polynomials, products, quotients, and compositions. Mastering the rules, and knowing when each applies, is the engine for almost every application that follows in calculus.",
+   "objectives": [
+    "Compute derivatives from the limit definition and interpret them as rates and slopes",
+    "Apply power, product, quotient, and chain rules correctly",
+    "Differentiate trigonometric, exponential, and logarithmic functions",
+    "Use implicit differentiation and recognize when a derivative fails to exist"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Instantaneous rate of change"
+    },
+    {
+     "type": "definition",
+     "title": "Derivative at a point",
+     "text": "The derivative of $f$ at $a$ is $f'(a)=\\lim_{h\\to 0}\\frac{f(a+h)-f(a)}{h}$, provided this limit exists. The quotient is the slope of a secant line; the limit is the slope of the tangent line and the instantaneous rate of change of $f$ at $a$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.3"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Derivative from the definition",
+     "text": "For $f(x)=x^3-3x$, $f'(x)=\\lim_{h\\to0}\\frac{(x+h)^3-3(x+h)-(x^3-3x)}{h}=\\lim_{h\\to0}(3x^2+3xh+h^2-3)=3x^2-3$. At $x=2$ the slope is $3\\cdot4-3=9$, so the tangent line there rises nine units per unit of horizontal run.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.2"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.4"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Basic differentiation rules",
+     "text": "If $f$ and $g$ are differentiable at $x$, then $(f+g)'=f'+g'$, $(cf)'=cf'$ for constant $c$, $(fg)'=f'g+fg'$, and, where $g(x)\\ne0$, $(f/g)'=(f'g-fg')/g^2$. Also $(x^n)'=nx^{n-1}$ for integer $n\\ge1$ at every $x$, and for negative integer $n$ at every $x\\ne0$; the case $n=0$ is the constant function $1$, whose derivative is $0$ by the constant rule, not by substituting into $nx^{n-1}$. For a real exponent $r$ the formula $(x^r)'=rx^{r-1}$ holds for $x>0$; it need not hold where the power is merely defined, as $\\sqrt{x}$ at $x=0$ shows: the function is defined there but has no finite derivative.",
+     "proof": "Each rule follows by writing the difference quotient and applying limit laws. For the product, add and subtract $f(x+h)g(x)$ in the numerator to split the quotient into two pieces, each converging by differentiability of one factor and continuity of the other.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.3"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Chain rule",
+     "text": "If $g$ is differentiable at $x$ and $f$ is differentiable at $g(x)$, then $(f\\circ g)'(x)=f'(g(x))\\,g'(x)$. In words: differentiate the outer function at the inner value, then multiply by the derivative of the inner function.",
+     "proof": "Proof sketch: write the increment of $f$ at $g(x)$ as $f'(g(x))$ times the increment of $g$, plus an error that is small relative to that increment; dividing by the increment in $x$ and taking limits gives the product. A careful proof handles the case where $g(x+h)=g(x)$ for a sequence of $h$ values.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.6"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 2, §2.5"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Product and chain rules together",
+     "text": "Differentiate $f(x)=x^2\\sin x$. By the product rule, $f'(x)=2x\\sin x+x^2\\cos x$; at $x=\\pi$ this is $0+\\pi^2(-1)=-\\pi^2$. Separately, $\\frac{d}{dx}(3x+1)^5=5(3x+1)^4\\cdot3=15(3x+1)^4$ by the chain rule, which at $x=0$ equals $15$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.5"
+      },
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "The parabola y=x^2 with tangent slope 6 at x=3, where the point is (3,9).",
+     "data": {
+      "fn": "x^2",
+      "xMin": -1,
+      "xMax": 4,
+      "points": [
+       [
+        3,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "Standard derivatives include $(\\sin x)'=\\cos x$, $(\\cos x)'=-\\sin x$, $(e^x)'=e^x$, and $(\\ln x)'=1/x$ for $x>0$, all with angles in radians. The exponential $e^x$ is distinguished by being its own derivative, which is why it models growth proportional to current size.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.5"
+      },
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.9"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Implicit differentiation",
+     "text": "On the circle $x^2+y^2=25$, differentiate both sides with respect to $x$, treating $y$ as a function of $x$: $2x+2y\\,y'=0$, so $y'=-x/y$ where $y\\ne0$. At $(3,4)$ the tangent slope is $-3/4$. At $(5,0)$ the formula breaks down because the tangent is vertical.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.8"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 2, §2.7"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Continuous but not differentiable",
+     "text": "The function $f(x)=|x|$ is continuous at $0$, but its difference quotient there is $-1$ from the left and $1$ from the right, so $f'(0)$ does not exist. Differentiability implies continuity, but continuity does not imply differentiability; corners, cusps, and vertical tangents are the typical obstructions.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Writing $(fg)'=f'g'$ or forgetting the inner derivative in the chain rule. Both errors come from treating differentiation as if it distributed over every operation; it distributes over addition, not over multiplication or composition."
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "def deriv(f, x, h=1e-6):\n    return (f(x + h) - f(x - h)) / (2 * h)\nprint(deriv(lambda x: pow(x,3) - 3*x, 2.0))  # near 9",
+     "caption": "Central difference approximation to f'(2)=9 for f(x)=x^3-3x; expected output is approximately 9.0."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define $f'(a)$ as a limit.",
+     "back": "$f'(a)=\\lim_{h\\to0}(f(a+h)-f(a))/h$, when the limit exists.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.3"
+      }
+     ]
+    },
+    {
+     "front": "State the product rule.",
+     "back": "$(fg)'=f'g+fg'$ where both factors are differentiable.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "front": "State the chain rule.",
+     "back": "$(f\\circ g)'(x)=f'(g(x))g'(x)$, under differentiability of $g$ at $x$ and $f$ at $g(x)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "front": "What are the derivatives of $e^x$ and $\\ln x$?",
+     "back": "$(e^x)'=e^x$ for all real $x$; $(\\ln x)'=1/x$ for $x>0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.9"
+      }
+     ]
+    },
+    {
+     "front": "Does differentiability at a point imply continuity there?",
+     "back": "Yes. The converse is false, as $|x|$ at $0$ shows.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.2"
+      }
+     ]
+    },
+    {
+     "front": "What is the derivative of $\\sqrt{x}$ at $x=4$?",
+     "back": "$(1/(2\\sqrt{x}))$ evaluated at $4$ gives $1/4$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "front": "In implicit differentiation, what is $\\frac{d}{dx}(y^2)$ when $y$ depends on $x$?",
+     "back": "$2y\\,y'$ by the chain rule.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.8"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If $f(x)=x^3-3x$, then $f'(2)$ equals:",
+     "options": [
+      "$9$",
+      "$6$",
+      "$12$",
+      "$2$"
+     ],
+     "answer": 0,
+     "explanation": "$f'(x)=3x^2-3$, so $f'(2)=12-3=9$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "q": "The derivative of $(3x+1)^5$ is:",
+     "options": [
+      "$5(3x+1)^4$",
+      "$5(3x)^4$",
+      "$15(3x+1)^4$",
+      "$15(3x+1)^5$"
+     ],
+     "answer": 2,
+     "explanation": "Chain rule: $5(3x+1)^4$ times the inner derivative $3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.6"
+      }
+     ]
+    },
+    {
+     "q": "The derivative of $x^2\\sin x$ is:",
+     "options": [
+      "$2x\\sin x+x^2\\cos x$",
+      "$x^2\\cos x$",
+      "$2x\\sin x-x^2\\cos x$",
+      "$2x\\cos x$"
+     ],
+     "answer": 0,
+     "explanation": "Product rule: derivative of $x^2$ times $\\sin x$, plus $x^2$ times derivative of $\\sin x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "q": "On $x^2+y^2=25$, the tangent slope at $(3,4)$ is:",
+     "options": [
+      "$-4/3$",
+      "$-3/4$",
+      "$3/4$",
+      "$4/3$"
+     ],
+     "answer": 1,
+     "explanation": "Implicit differentiation gives $y'=-x/y=-3/4$ at that point.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.8"
+      }
+     ]
+    },
+    {
+     "q": "Which function is continuous at $0$ but not differentiable there?",
+     "options": [
+      "$x^2$",
+      "$\\sin x$",
+      "$|x|$",
+      "$e^x$"
+     ],
+     "answer": 2,
+     "explanation": "The left and right difference quotients of $|x|$ at $0$ are $-1$ and $1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.2"
+      }
+     ]
+    },
+    {
+     "q": "The derivative of $\\ln(5x)$ for $x>0$ is:",
+     "options": [
+      "$5/x$",
+      "$5\\ln x$",
+      "$1/(5x)$",
+      "$1/x$"
+     ],
+     "answer": 3,
+     "explanation": "Chain rule gives $(1/(5x))\\cdot5=1/x$; equivalently $\\ln(5x)=\\ln5+\\ln x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.9"
+      }
+     ]
+    },
+    {
+     "q": "If $f'(a)$ exists, then at $a$ the function must be:",
+     "options": [
+      "positive",
+      "twice differentiable",
+      "continuous",
+      "increasing"
+     ],
+     "answer": 2,
+     "explanation": "Differentiability implies continuity; it implies neither monotonicity nor a second derivative.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 9"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Differentiate $f(x)=\\frac{x^2+1}{x-2}$ and evaluate $f'(3)$.",
+     "rubric": [
+      "Applies the quotient rule in the correct order",
+      "Simplifies the derivative",
+      "Evaluates f'(3) as -4"
+     ],
+     "solution": "$f'(x)=\\frac{2x(x-2)-(x^2+1)}{(x-2)^2}=\\frac{x^2-4x-1}{(x-2)^2}$, since $2x(x-2)-(x^2+1)=2x^2-4x-x^2-1=x^2-4x-1$. At $x=3$ this is $(9-12-1)/1=-4$, so $f'(3)=-4$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $f$ is differentiable at $a$, then $f$ is continuous at $a$.",
+     "rubric": [
+      "Writes f(a+h)-f(a) as h times the difference quotient",
+      "Uses limit laws as h tends to 0",
+      "Concludes the limit of f at a equals f(a)"
+     ],
+     "solution": "For $h\\ne0$, $f(a+h)-f(a)=h\\cdot\\frac{f(a+h)-f(a)}{h}$. As $h\\to0$, the first factor tends to $0$ and the quotient tends to $f'(a)$, so the product tends to $0$. Hence $\\lim_{h\\to0}f(a+h)=f(a)$, which is continuity at $a$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python using a central difference with $h=10^{-6}$ to approximate the derivative of $\\sqrt{x}$ at $x=4$, and compare with the exact value.",
+     "rubric": [
+      "Uses (f(x+h)-f(x-h))/(2h)",
+      "Reports a value near 0.25",
+      "States the exact derivative is 1/4"
+     ],
+     "solution": "Code: h=1e-6; print((pow(4+h,0.5)-pow(4-h,0.5))/(2*h)). The output is approximately $0.25$, matching the exact derivative $1/(2\\sqrt{4})=1/4$ to many decimal places.",
+     "sourceRefs": [
+      {
+       "synthesis": "Numerical differentiation check of an exact derivative computed in the unit."
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: approximate a derivative by central differences and compare against the exact rule-based value.",
+   "lecture": {
+    "shortOutline": [
+     "Secant slopes and the derivative",
+     "Power and sum rules",
+     "Product and quotient rules",
+     "Chain rule",
+     "Trigonometric and exponential derivatives",
+     "Implicit differentiation"
+    ],
+    "deepOutline": [
+     "Average versus instantaneous rate",
+     "Limit definition of the derivative",
+     "Derivative as a function",
+     "Power, sum, and constant multiple rules",
+     "Product rule and why it has two terms",
+     "Quotient rule",
+     "Chain rule with hypotheses",
+     "Sine, cosine, exponential, logarithm",
+     "Implicit differentiation",
+     "Corners and vertical tangents",
+     "Numerical differentiation check"
+    ]
+   }
+  },
+  {
+   "id": "differentiation-applications",
+   "title": "Differentiation applications",
+   "minutes": 150,
+   "accelerated": false,
+   "prereqs": [
+    "derivatives-and-rules"
+   ],
+   "entry": "Knowing how to differentiate is only half the skill; the other half is using a derivative to answer questions about the world. When two quantities are linked by an equation and one changes with time, related rates finds how fast the other changes. When a function is hard to evaluate but easy near a known point, linear approximation uses the tangent line as a local stand-in. Derivatives also describe motion, growth, and the shape of a graph through increasing and decreasing behavior. Each application follows the same pattern: build an equation, differentiate, and interpret the resulting rate with its units.",
+   "objectives": [
+    "Solve related-rates problems by differentiating a constraint equation with respect to time",
+    "Use linear approximation and differentials to estimate values and errors",
+    "Interpret first and second derivatives for motion and graph shape",
+    "Apply L'Hopital's rule only to indeterminate quotients with hypotheses checked",
+    "Apply Newton's method to approximate a root and state when it can fail"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Using the derivative"
+    },
+    {
+     "type": "para",
+     "text": "In a related-rates problem, variables are functions of time $t$ linked by a constraint. Differentiating the constraint with respect to $t$ links their rates. Substitute known values only after differentiating, because a quantity whose value is known at one instant may still be changing, and substituting that value before differentiating would wrongly treat it as constant.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Ladder sliding down a wall",
+     "text": "A ladder of length $5$ m leans against a wall. Let $x$ be the distance of its foot from the wall and $y$ the height of its top, so $x^2+y^2=25$. Differentiating in time: $2x\\,x'+2y\\,y'=0$. When $x=3$ and $y=4$, if the foot moves out at $x'=2$ m/s, then $y'=-(x/y)x'=-(3/4)(2)=-1.5$ m/s. The negative sign means the top is sliding down at $1.5$ m/s.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Expanding circle",
+     "text": "If a circle's radius grows at $0.2$ cm/s, its area $A=\\pi r^2$ satisfies $A'=2\\pi r r'$. At $r=5$ cm, $A'=2\\pi(5)(0.2)=2\\pi$ cm$^2$/s, about $6.28$ cm$^2$/s. The rate grows with $r$ even though $r'$ is constant, because a larger circle has more boundary to expand.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Linear approximation",
+     "text": "Near $x=a$, the tangent line $L(x)=f(a)+f'(a)(x-a)$ approximates $f(x)$. The differential $dy=f'(a)\\,dx$ estimates the change in $f$ when $x$ changes by $dx$. The approximation is good when $x$ is close to $a$ and $f'$ does not change much in between.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.2"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.8"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Estimating a square root",
+     "text": "Estimate $\\sqrt{4.1}$ using $f(x)=\\sqrt{x}$ at $a=4$: $f(4)=2$ and $f'(4)=1/4$, so $L(4.1)=2+(1/4)(0.1)=2.025$. The true value is about $2.02485$, so the estimate is high by roughly $0.00015$, as expected since the square-root graph bends downward and its tangent lies above it. Differentials estimate measurement error the same way: a cube of side $s=10$ cm measured to within $ds=0.1$ cm has volume $V=s^3$, so $dV=3s^2\\,ds=3(100)(0.1)=30$ cm$^3$ estimates the volume error, about $3\\%$ of the $1000$ cm$^3$ volume from a $1\\%$ length error.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "Graph of y=x^3-3x, increasing where the derivative 3x^2-3 is positive and decreasing between x=-1 and x=1.",
+     "data": {
+      "fn": "x^3-3*x",
+      "xMin": -2.2,
+      "xMax": 2.2,
+      "points": [
+       [
+        -1,
+        2
+       ],
+       [
+        1,
+        -2
+       ]
+      ]
+     }
+    },
+    {
+     "type": "theorem",
+     "title": "Sign of the derivative and monotonicity",
+     "text": "If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $f'(x)>0$ throughout $(a,b)$, then $f$ is strictly increasing on $[a,b]$. If $f'(x)<0$ throughout, $f$ is strictly decreasing. The second derivative's sign similarly describes concavity where it exists. For motion $s(t)$, velocity $s'$ gives direction, and speeding up or slowing down is decided by the signs of $s'$ and $s''$ together: the speed $|s'|$ increases when $s'$ and $s''$ have the same sign and decreases when they have opposite signs (where both are nonzero). For example, for $s(t)=t^3-3t$, $s'(t)=3t^2-3$ and $s''(t)=6t$, so at $t=2$ the velocity is $9$ and the acceleration is $12$, moving in the positive direction and speeding up. Concavity is the sign of $f''$: where $f''>0$ the graph bends upward and lies above its tangents, where $f''<0$ it bends downward; for $f(x)=x^3-3x$, $f''(x)=6x$, so the graph is concave down for $x<0$, concave up for $x>0$, with an inflection point at $x=0$.",
+     "proof": "This follows from the mean value theorem: for $u<v$ in $[a,b]$, $f(v)-f(u)=f'(c)(v-u)$ for some $c$ between them, so the sign of $f'$ determines the sign of the change. The next unit proves that theorem.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "L'Hopital's rule",
+     "text": "Suppose $f$ and $g$ are differentiable near $a$ (except possibly at $a$), $g'$ is nonzero there, and $f(x)/g(x)$ has the indeterminate form $0/0$ or $\\pm\\infty/\\infty$ as $x\\to a$. If $\\lim f'(x)/g'(x)$ exists or is infinite, then $\\lim f(x)/g(x)$ equals that same value.",
+     "proof": "Proof sketch: the Cauchy mean value theorem relates $f(x)/g(x)$ to $f'(c)/g'(c)$ for some $c$ between $x$ and $a$ in the $0/0$ case; letting $x\\to a$ forces $c\\to a$. The infinite case needs an additional limiting argument.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.8"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "An exponential limit",
+     "text": "$\\lim_{x\\to0}\\frac{e^x-1}{x}$ has form $0/0$. Differentiating numerator and denominator gives $\\lim_{x\\to0}\\frac{e^x}{1}=1$. This agrees with the definition of the derivative of $e^x$ at $0$, which is $e^0=1$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Applying L'Hopital's rule to a quotient that is not indeterminate, or substituting instantaneous values into a related-rates constraint before differentiating. Both mistakes destroy the relationship the derivative is supposed to capture."
+    },
+    {
+     "type": "example",
+     "title": "Newton's method",
+     "text": "To solve $f(x)=0$, replace the graph by its tangent line at a guess $x_n$ and take the tangent's root as the next guess: $x_{n+1}=x_n-f(x_n)/f'(x_n)$, provided $f'(x_n)\\ne0$. For $x^2-2=0$ from $x_0=1.5$, one step gives $1.5-(2.25-2)/3\\approx1.4167$, and further steps give $1.41422$ and $1.41421$, converging to $\\sqrt{2}$. Convergence is fast near a simple root but not guaranteed from a poor start: a near-horizontal tangent can throw the next guess far away, and iterates can cycle or diverge.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.9"
+      }
+     ]
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "x = 1.5\nfor _ in range(3):\n    x = x - (x*x - 2) / (2*x)\n    print(x)  # approaches sqrt(2)",
+     "caption": "Newton iteration for sqrt(2) starting at 1.5: outputs about 1.41667, 1.41422, 1.41421."
+    }
+   ],
+   "cards": [
+    {
+     "front": "In related rates, when should instantaneous values be substituted?",
+     "back": "After differentiating the constraint with respect to time, not before.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "front": "State the linear approximation to $f$ at $a$.",
+     "back": "$L(x)=f(a)+f'(a)(x-a)$, the tangent line at $a$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "front": "If $f'>0$ on an interval, what can be concluded?",
+     "back": "$f$ is strictly increasing there, under continuity on the closed interval and differentiability inside.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "front": "For which forms may L'Hopital's rule be applied?",
+     "back": "Only indeterminate quotients $0/0$ or $\\pm\\infty/\\infty$, with differentiability and nonzero denominator derivative near the point.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "front": "A circle has $r=5$ and $r'=0.2$. What is $A'$?",
+     "back": "$A'=2\\pi r r'=2\\pi$ square units per unit time.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "front": "What does a negative velocity and positive acceleration mean for motion on a line?",
+     "back": "The object moves in the negative direction but is slowing down, since velocity and acceleration have opposite signs.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 3, §3.4"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.6"
+      }
+     ]
+    },
+    {
+     "front": "State Newton's iteration for solving $f(x)=0$.",
+     "back": "$x_{n+1}=x_n-f(x_n)/f'(x_n)$, provided $f'(x_n)\\ne0$ and the starting guess is close enough for convergence.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.9"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A $5$ m ladder leans on a wall; its foot is $x$ m from the wall and its top is $y$ m high. When $x=3$, $y=4$, and the foot moves out at $x'=2$ m/s, then $y'$ is:",
+     "options": [
+      "$0.75$ m/s",
+      "$-1.5$ m/s",
+      "$-2$ m/s",
+      "$1.5$ m/s"
+     ],
+     "answer": 1,
+     "explanation": "From $2xx'+2yy'=0$, $y'=-(3/4)(2)=-1.5$ m/s.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "q": "Linear approximation of $\\sqrt{4.1}$ from $x=4$ gives:",
+     "options": [
+      "$2.0025$",
+      "$2.05$",
+      "$2.025$",
+      "$2.25$"
+     ],
+     "answer": 2,
+     "explanation": "$2+(1/4)(0.1)=2.025$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "q": "$\\lim_{x\\to0}\\frac{e^x-1}{x}$ equals:",
+     "options": [
+      "$0$",
+      "$1$",
+      "$e$",
+      "does not exist"
+     ],
+     "answer": 1,
+     "explanation": "L'Hopital's rule gives $\\lim e^x/1=1$; it is also the derivative of $e^x$ at $0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "q": "If $f'(x)<0$ throughout an interval, then $f$ is:",
+     "options": [
+      "constant on that interval",
+      "strictly decreasing there",
+      "strictly increasing there",
+      "concave down on that interval"
+     ],
+     "answer": 1,
+     "explanation": "Negative derivative means the function decreases as $x$ increases.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "q": "One Newton step for $x^2-2=0$ from $x=1.5$ gives:",
+     "options": [
+      "exactly $1.4142$",
+      "about $1.75$",
+      "about $1.25$",
+      "about $1.4167$"
+     ],
+     "answer": 3,
+     "explanation": "$1.5-(2.25-2)/(3)=1.5-0.08333$, about $1.4167$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.9"
+      }
+     ]
+    },
+    {
+     "q": "L'Hopital's rule may be applied directly to:",
+     "options": [
+      "$\\lim_{x\\to2}\\frac{x-2}{x+2}$",
+      "$\\lim_{x\\to1}\\frac{x^2}{x+1}$",
+      "$\\lim_{x\\to0}\\frac{\\sin x}{x+1}$",
+      "$\\lim_{x\\to0}\\frac{\\sin x}{x}$"
+     ],
+     "answer": 3,
+     "explanation": "Only $\\lim_{x\\to0}\\frac{\\sin x}{x}$ is an indeterminate $0/0$ quotient; the others are evaluated by substitution.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.8"
+      }
+     ]
+    },
+    {
+     "q": "If position is $s(t)=t^3-3t$, velocity at $t=2$ is:",
+     "options": [
+      "$2$ units per time",
+      "$9$ units per time",
+      "$12$ units per time",
+      "$6$ units per time"
+     ],
+     "answer": 1,
+     "explanation": "Velocity is $s'(t)=3t^2-3$, so $s'(2)=9$.",
+     "sourceRefs": [
+      {
+       "source": "active-calculus",
+       "locator": "ch. 1, §1.5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "A spherical balloon's radius increases at $0.5$ cm/s. How fast is its volume increasing when $r=4$ cm? Use $V=\\frac{4}{3}\\pi r^3$.",
+     "rubric": [
+      "Differentiates volume with respect to time using the chain rule",
+      "Substitutes r=4 and dr/dt=0.5 after differentiating",
+      "Reports 32 pi cubic centimeters per second with units"
+     ],
+     "solution": "$V'=4\\pi r^2 r'$. At $r=4$ with $r'=0.5$: $V'=4\\pi(16)(0.5)=32\\pi$ cm$^3$/s, about $100.5$ cm$^3$/s.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.5"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Use linear approximation at $a=9$ to estimate $\\sqrt{9.2}$, and say whether the estimate is high or low.",
+     "rubric": [
+      "Uses f(9)=3 and f'(9)=1/6",
+      "Computes 3 plus 0.2/6, about 3.0333",
+      "States the tangent lies above the concave-down graph, so the estimate is high"
+     ],
+     "solution": "$L(9.2)=3+\\frac{1}{6}(0.2)=3+\\frac{1}{30}\\approx3.0333$. Since $\\sqrt{x}$ is concave down, its tangent line lies above the graph, so this overestimates $\\sqrt{9.2}\\approx3.03315$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python implementing three Newton steps for $x^2-2=0$ starting at $1.5$, printing each iterate.",
+     "rubric": [
+      "Uses the update x minus (x^2-2)/(2x)",
+      "Starts at 1.5 and iterates three times",
+      "Prints values approaching about 1.41421"
+     ],
+     "solution": "Code: x=1.5; then repeat x=x-(x*x-2)/(2*x) and print x. The iterates are about $1.41667$, $1.41422$, and $1.41421$, converging to $\\sqrt{2}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.9"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: implement Newton iteration and watch quadratic convergence toward a root.",
+   "lecture": {
+    "shortOutline": [
+     "Related rates setup",
+     "Ladder and circle examples",
+     "Linear approximation",
+     "Increasing, decreasing, concavity",
+     "L'Hopital's rule",
+     "Newton's method"
+    ],
+    "deepOutline": [
+     "From rules to applications",
+     "Differentiating a constraint in time",
+     "Ladder problem with sign interpretation",
+     "Area and volume rates",
+     "Tangent line as local model",
+     "Differentials and error estimation",
+     "First derivative and monotonicity",
+     "Second derivative and concavity",
+     "Indeterminate forms",
+     "L'Hopital's rule with hypotheses",
+     "Newton iteration and convergence"
+    ]
+   }
+  },
+  {
+   "id": "mean-value-theorem",
+   "title": "Mean value theorem",
+   "minutes": 120,
+   "accelerated": true,
+   "prereqs": [
+    "derivatives-and-rules",
+    "limits-and-continuity"
+   ],
+   "entry": "Suppose a car travels one hundred kilometers in two hours, so its average speed is fifty kilometers per hour. Must its speedometer have read exactly fifty at some moment? Intuitively yes, unless the speed jumped discontinuously. The mean value theorem makes this precise: for a function that is continuous on a closed interval and differentiable inside it, some interior point has derivative equal to the average rate of change over the whole interval. An antiderivative of a function $f$ is a function $F$ with $F'=f$. This single theorem powers many conclusions, including why a zero derivative everywhere means a constant function and why antiderivatives differ only by a constant.",
+   "objectives": [
+    "State Rolle's theorem and the mean value theorem with complete hypotheses",
+    "Find points guaranteed by the theorems in concrete examples",
+    "Prove constancy and monotonicity corollaries from the mean value theorem",
+    "Recognize counterexamples when continuity or differentiability fails"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Average rate is attained"
+    },
+    {
+     "type": "theorem",
+     "title": "Extreme value theorem (background)",
+     "text": "A continuous function on a closed bounded interval $[a,b]$ attains a maximum and a minimum value on that interval. This uses completeness of the real numbers and is the foundation for the results in this unit.",
+     "proof": "Proof sketch: the image is bounded, and a sequence of points approaching the least upper bound of the values has a convergent subsequence by compactness of $[a,b]$; continuity then shows the bound is attained. The minimum is analogous.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Fermat's theorem on interior extrema",
+     "text": "If $f$ has a local maximum or minimum at an interior point $c$ and $f'(c)$ exists, then $f'(c)=0$.",
+     "proof": "At a local maximum, the difference quotient is nonnegative for small negative $h$ and nonpositive for small positive $h$. Both one-sided limits equal $f'(c)$, so $f'(c)$ must be both nonnegative and nonpositive, hence zero. The minimum case is similar.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Rolle's theorem",
+     "text": "If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $f(a)=f(b)$, then there exists $c$ in $(a,b)$ with $f'(c)=0$.",
+     "proof": "By the extreme value theorem, $f$ attains a maximum and a minimum on $[a,b]$. If both occur at endpoints, $f$ is constant and every interior derivative is zero. Otherwise one extremum is interior, and Fermat's theorem gives derivative zero there.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Mean value theorem",
+     "text": "If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there exists $c$ in $(a,b)$ such that $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Geometrically, some tangent line is parallel to the secant line over the interval.",
+     "proof": "Apply Rolle's theorem to $g(x)=f(x)-f(a)-\\frac{f(b)-f(a)}{b-a}(x-a)$, which subtracts the secant line. Then $g(a)=g(b)=0$, so $g'(c)=0$ for some interior $c$, which rearranges to the stated equality.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Finding the guaranteed point",
+     "text": "For $f(x)=x^2$ on $[1,3]$, the average rate is $(9-1)/(3-1)=4$. Since $f'(x)=2x$, solving $2c=4$ gives $c=2$, which indeed lies in $(1,3)$. The theorem guarantees existence; here algebra also identifies the point.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Rolle's theorem in action",
+     "text": "For $f(x)=x^2-4x+3$ on $[1,3]$, $f(1)=0$ and $f(3)=0$, so Rolle's theorem applies. Since $f'(x)=2x-4$, the guaranteed point satisfies $2c-4=0$, giving $c=2$, the vertex of the parabola.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "Graph of y=x^3 on [0,2]; the secant slope is 4 and the tangent has slope 4 at x=2/sqrt(3), about 1.155.",
+     "data": {
+      "fn": "x^3",
+      "xMin": 0,
+      "xMax": 2,
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "type": "theorem",
+     "title": "Zero derivative implies constant",
+     "text": "If $f$ is continuous on an interval and $f'(x)=0$ at every interior point, then $f$ is constant on that interval. Consequently, two antiderivatives of the same function on an interval — functions $F$ and $G$ with $F'=G'=f$ there — differ by a constant.",
+     "proof": "For any $u<v$ in the interval, the mean value theorem gives $f(v)-f(u)=f'(c)(v-u)=0$, so $f(v)=f(u)$. Applying this to the difference of two antiderivatives, whose derivative is zero, shows the difference is constant.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.10"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Hypotheses cannot be dropped",
+     "text": "The function $f(x)=|x|$ on $[-1,1]$ is continuous and $f(-1)=f(1)=1$, but it is not differentiable at $0$, and indeed $f'(x)$ is $-1$ or $1$ wherever it exists, never $0$. Rolle's conclusion fails without differentiability on the whole open interval. Similarly, a jump discontinuity can defeat the mean value theorem.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Assuming the guaranteed point $c$ is unique, or that it must be the midpoint. The theorem asserts existence only; a function may have several such points, and $c$ depends on the function and interval."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Continuity is required on the closed interval, including endpoints.",
+      "Differentiability is required only on the open interval.",
+      "The conclusion point $c$ is strictly interior.",
+      "Corollaries include monotonicity tests and uniqueness of antiderivatives up to a constant."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "State the mean value theorem.",
+     "back": "If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, some $c$ in $(a,b)$ satisfies $f'(c)=(f(b)-f(a))/(b-a)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "front": "State Rolle's theorem.",
+     "back": "Under the same regularity hypotheses plus $f(a)=f(b)$, some interior $c$ has $f'(c)=0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "front": "How is the mean value theorem proved from Rolle's theorem?",
+     "back": "Subtract the secant line from $f$; the resulting function has equal endpoint values, so Rolle gives a point where its derivative, hence the difference of slopes, is zero.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "front": "What does $f'=0$ everywhere on an interval imply?",
+     "back": "$f$ is constant on that interval.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "front": "Why do two antiderivatives on an interval differ by a constant?",
+     "back": "Their difference has derivative zero everywhere, so by the mean value theorem corollary the difference is constant.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.10"
+      }
+     ]
+    },
+    {
+     "front": "Give a counterexample showing differentiability matters for Rolle's theorem.",
+     "back": "$|x|$ on $[-1,1]$: equal endpoint values and continuity hold, but the derivative is never zero where it exists.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "front": "Must the point $c$ in the mean value theorem be unique?",
+     "back": "No. Existence is guaranteed; uniqueness is not.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $f(x)=x^2$ on $[1,3]$, the mean value theorem point is:",
+     "options": [
+      "$c=2$",
+      "$c=4$",
+      "$c=1$",
+      "$c=3$"
+     ],
+     "answer": 0,
+     "explanation": "Average slope is $4$ and $f'(c)=2c$, so $c=2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Rolle's theorem requires, in addition to regularity, that:",
+     "options": [
+      "$f$ is increasing on $[a,b]$",
+      "$f'(a)=f'(b)$",
+      "$f(a)=0$ and $f(b)=0$ specifically",
+      "$f(a)=f(b)$"
+     ],
+     "answer": 3,
+     "explanation": "Equal endpoint values, not necessarily zero, is the extra hypothesis.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "If $f'(x)=0$ for all $x$ in an interval, then $f$ is:",
+     "options": [
+      "linear with slope one",
+      "constant there",
+      "zero there",
+      "increasing there"
+     ],
+     "answer": 1,
+     "explanation": "The mean value theorem forces any two values to be equal; the constant need not be zero.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "q": "For $f(x)=x^3$ on $[0,2]$, a mean value point $c$ satisfies:",
+     "options": [
+      "$3c^2=4$",
+      "$c^3=4$",
+      "$3c=4$",
+      "$3c^2=8$"
+     ],
+     "answer": 0,
+     "explanation": "The average slope is $8/2=4$ and $f'(c)=3c^2$, so $3c^2=4$ and $c=2/\\sqrt{3}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Which function defeats Rolle's conclusion on $[-1,1]$?",
+     "options": [
+      "$x^2$",
+      "$\\cos x$",
+      "$x^2-1$",
+      "$|x|$"
+     ],
+     "answer": 3,
+     "explanation": "$|x|$ is not differentiable at $0$ and its derivative is never zero where defined.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "The mean value theorem requires differentiability:",
+     "options": [
+      "only at the midpoint of $[a,b]$",
+      "on the open interval $(a,b)$",
+      "at the endpoints $a$ and $b$ as well",
+      "nowhere, continuity is enough"
+     ],
+     "answer": 1,
+     "explanation": "Continuity on $[a,b]$ plus differentiability on $(a,b)$ are the hypotheses.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "If $F$ and $G$ are antiderivatives of $f$ on an interval, then $F-G$ is:",
+     "options": [
+      "equal to $f$ itself",
+      "an increasing function",
+      "a constant function",
+      "the zero function"
+     ],
+     "answer": 2,
+     "explanation": "$(F-G)'=0$ everywhere, so $F-G$ is constant, not necessarily zero.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find all points $c$ guaranteed by the mean value theorem for $f(x)=x^3-3x$ on $[0,2]$.",
+     "rubric": [
+      "Computes the average slope as (2-0)/2=1",
+      "Sets 3c^2-3=1 and solves",
+      "Keeps only c=2/sqrt(3) inside the open interval"
+     ],
+     "solution": "$f(0)=0$ and $f(2)=8-6=2$, so the average slope is $1$. Solving $f'(c)=3c^2-3=1$ gives $c^2=4/3$, so $c=\\pm2/\\sqrt{3}$. Only $c=2/\\sqrt{3}\\approx1.155$ lies in $(0,2)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that if $f'(x)>0$ throughout $(a,b)$ and $f$ is continuous on $[a,b]$, then $f$ is strictly increasing on $[a,b]$.",
+     "rubric": [
+      "Takes arbitrary u<v in the interval",
+      "Applies the mean value theorem on [u,v]",
+      "Uses positivity of f'(c) and v-u to conclude f(v)>f(u)"
+     ],
+     "solution": "Let $u<v$ in $[a,b]$. By the mean value theorem on $[u,v]$, $f(v)-f(u)=f'(c)(v-u)$ for some $c$ in $(u,v)$. Both factors on the right are positive, so $f(v)>f(u)$. Since $u$ and $v$ were arbitrary, $f$ is strictly increasing.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Show that the equation $x^3+x-1=0$ has exactly one real solution.",
+     "rubric": [
+      "Uses continuity and a sign change, or the intermediate value theorem, for existence",
+      "Shows the derivative 3x^2+1 is always positive",
+      "Argues two roots would force a zero derivative by Rolle's theorem, a contradiction"
+     ],
+     "solution": "Let $f(x)=x^3+x-1$. Since $f(0)=-1$ and $f(1)=1$, continuity gives a root in $(0,1)$. If there were two roots, Rolle's theorem would give a point with $f'(c)=3c^2+1=0$, impossible since $3c^2+1\\ge1$. Hence exactly one real solution exists.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.4"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 11"
+      }
+     ]
+    }
+   ],
+   "codeNote": "n/a: pure proof unit — the content is existence theorems and their corollaries; numerical root-finding appears in the applications unit instead.",
+   "lecture": {
+    "shortOutline": [
+     "Average speed intuition",
+     "Extreme value theorem",
+     "Fermat's theorem",
+     "Rolle's theorem",
+     "Mean value theorem",
+     "Constant-function corollary"
+    ],
+    "deepOutline": [
+     "Why average rate should be attained",
+     "Compactness and extreme values",
+     "Interior extrema have zero derivative",
+     "Rolle's theorem proof",
+     "Subtracting the secant line",
+     "Mean value theorem statement and geometry",
+     "Finding guaranteed points",
+     "Zero derivative implies constant",
+     "Antiderivatives differ by a constant",
+     "Monotonicity as a corollary",
+     "Counterexamples when hypotheses fail"
+    ]
+   }
+  },
+  {
+   "id": "optimization-in-one-variable",
+   "title": "Optimization in one variable",
+   "minutes": 150,
+   "accelerated": false,
+   "prereqs": [
+    "differentiation-applications",
+    "mean-value-theorem"
+   ],
+   "entry": "Optimization asks for the best possible choice: the largest area from a fixed length of fence, the cheapest container of a given volume, or the profit-maximizing production level. Calculus solves such problems by turning a verbal goal into a function of one variable, then finding where its derivative vanishes or where the allowed interval ends. The derivative locates candidates, but careful checking decides the winner, because endpoints and constraints matter as much as critical points. This unit builds a reliable routine: model, restrict the domain, differentiate, test candidates, and interpret the answer in the original units.",
+   "objectives": [
+    "Model an optimization problem as a function of one variable with an explicit domain",
+    "Find critical points and evaluate endpoints to locate global extrema",
+    "Use first and second derivative tests appropriately for local extrema",
+    "Interpret the optimizer and optimal value with units and constraints"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Best possible, subject to constraints"
+    },
+    {
+     "type": "definition",
+     "title": "Critical point and extrema",
+     "text": "A critical point of $f$ is an interior point $c$ of its domain where $f'(c)=0$ or $f'(c)$ does not exist. A global maximum on a set is a point whose value is at least as large as every other value there; a local maximum only beats nearby points.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Closed interval method",
+     "text": "If $f$ is continuous on $[a,b]$, its global maximum and minimum occur either at critical points in $(a,b)$ or at the endpoints. Evaluate $f$ at all such candidates and choose the largest and smallest values.",
+     "proof": "The extreme value theorem guarantees global extrema exist. An interior extremum is either a point where the derivative is zero, by Fermat's theorem, or a point where the derivative does not exist; in both cases it is a critical point. The only remaining locations are the endpoints.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Largest rectangle against a wall",
+     "text": "With $40$ m of fence against an existing wall, let $x$ be the depth of a rectangular enclosure and $40-2x$ its length along the wall, where $0\\le x\\le20$. The area is $A(x)=x(40-2x)=40x-2x^2$, so $A'(x)=40-4x$, which vanishes at $x=10$. Then the length is $40-20=20$ m and the area is $10\\cdot20=200$ m$^2$. Endpoints give area $0$, so this is the global maximum.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Profit maximization",
+     "text": "Suppose profit in thousands of dollars is $P(x)=-2x^2+80x-300$ for production $x$ in hundreds of units, $0\\le x\\le50$. Then $P'(x)=-4x+80$, zero at $x=20$. Since $P(20)=-800+1600-300=500$, while $P(0)=-300$ and $P(50)=-5000+4000-300=-1300$, maximum profit is $500$ thousand dollars at $2000$ units.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "Area A(x)=x(40-2x) for the fence problem, peaking at x=10 with area 200.",
+     "data": {
+      "fn": "x*(40-2*x)",
+      "xMin": 0,
+      "xMax": 20,
+      "points": [
+       [
+        10,
+        200
+       ]
+      ]
+     }
+    },
+    {
+     "type": "theorem",
+     "title": "First and second derivative tests",
+     "text": "Suppose $f$ is continuous at a critical point $c$ and differentiable on each side of $c$ near $c$. If $f'$ changes sign from positive to negative at $c$, then $f$ has a local maximum at $c$; from negative to positive, a local minimum. Continuity at $c$ cannot be dropped: $f(x)=-|x|$ for $x\\ne0$ with $f(0)=-5$ has $f'$ changing from positive to negative at $0$, yet $0$ is a local minimum, not a maximum. If $f'(c)=0$ and $f''(c)<0$, then $c$ is a local maximum; if $f''(c)>0$, a local minimum. If $f''(c)=0$, the second derivative test is inconclusive.",
+     "proof": "The sign-change statements follow from monotonicity on each side of $c$, which comes from the mean value theorem, together with continuity at $c$ to compare values at $c$ itself with nearby values. The second derivative version follows because $f''(c)$ is the rate of change of $f'$ at $c$: if $f'(c)=0$ and $f'$ is decreasing through $c$, it changes from positive to negative.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.1"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Zero derivative need not mean extremum",
+     "text": "For $f(x)=x^3$, $f'(0)=0$, but $0$ is neither a local maximum nor a local minimum: the function increases through the origin. The first derivative $3x^2$ does not change sign there. A vanishing derivative marks a candidate, not a conclusion.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Endpoints can win outright",
+     "text": "For $f(x)=x^3-3x$ on $[-2,2]$, critical points are $x=\\pm1$ with $f(-1)=2$ and $f(1)=-2$. Endpoint values are $f(-2)=-8+6=-2$ and $f(2)=8-6=2$. So on $[-2,2]$ the endpoints only tie the interior critical points: the global maximum value $2$ occurs at both $x=-1$ and the endpoint $x=2$, and the global minimum $-2$ at both $x=1$ and $x=-2$. Endpoints can also win outright, with no interior tie: for $f(x)=x^2-4x+7$ on $[0,5]$ the only critical point is $x=2$ with $f(2)=3$, while $f(0)=7$ and $f(5)=12$, so the global maximum $12$ occurs only at the endpoint $x=5$. Checking endpoints is therefore not optional.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Reporting the critical point as the answer without checking endpoints, domain restrictions, or whether the question asks for the optimizer (where) or the optimal value (how much). Units and feasibility are part of the answer."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Draw or describe the situation and name variables with units.",
+      "Write the objective and use the constraint to eliminate extra variables.",
+      "State the domain from physical or mathematical restrictions.",
+      "Differentiate, find critical points, and compare candidate values.",
+      "Answer both where the optimum occurs and what its value is."
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "What is a critical point?",
+     "back": "An interior point of the domain where the derivative is zero or does not exist.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "front": "State the closed interval method.",
+     "back": "For continuous $f$ on $[a,b]$, compare values at interior critical points and at both endpoints; the largest is the global maximum and the smallest the global minimum.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "front": "What does $f'(c)=0$ and $f''(c)<0$ imply?",
+     "back": "$c$ is a local maximum, assuming the derivatives exist as stated.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "front": "Give a function with $f'(0)=0$ but no extremum at $0$.",
+     "back": "$f(x)=x^3$; it increases through the origin.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "front": "In the fence problem with $40$ m against a wall, what dimensions maximize area?",
+     "back": "Depth $10$ m and length $20$ m, giving area $200$ m$^2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "front": "Why must endpoints be checked on a closed interval?",
+     "back": "A global extremum can occur at an endpoint, where Fermat's theorem does not apply.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "front": "What two quantities should an optimization answer report?",
+     "back": "The optimizer, meaning where the best choice occurs, and the optimal value, meaning how good it is, both with units.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $f(x)=x^3-3x$ on $[-2,2]$, the global maximum value is:",
+     "options": [
+      "$-2$",
+      "$0$",
+      "$2$",
+      "$8$"
+     ],
+     "answer": 2,
+     "explanation": "Candidates give $f(-1)=2$, $f(1)=-2$, $f(-2)=-2$, $f(2)=2$; the maximum value is $2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "q": "With $40$ m of fence against a wall, maximum enclosed area is:",
+     "options": [
+      "$160$ m$^2$",
+      "$100$ m$^2$",
+      "$200$ m$^2$",
+      "$400$ m$^2$"
+     ],
+     "answer": 2,
+     "explanation": "Depth $10$ m and length $20$ m give $200$ m$^2$, and endpoints give zero.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "q": "If $f'(c)=0$ and $f''(c)>0$, then $c$ is a:",
+     "options": [
+      "point of inflection",
+      "local minimum",
+      "local maximum",
+      "global maximum"
+     ],
+     "answer": 1,
+     "explanation": "The second derivative test gives a local minimum; global conclusions need more checking.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "q": "Profit $P(x)=-2x^2+80x-300$ is maximized at $x$ equal to:",
+     "options": [
+      "$80$",
+      "$10$",
+      "$40$",
+      "$20$"
+     ],
+     "answer": 3,
+     "explanation": "$P'(x)=-4x+80=0$ gives $x=20$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "q": "A critical point is where the derivative is:",
+     "options": [
+      "zero or does not exist",
+      "positive and increasing",
+      "equal to the function value",
+      "negative and decreasing"
+     ],
+     "answer": 0,
+     "explanation": "Interior points with zero or nonexistent derivative are the candidates for extrema.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "q": "For $f(x)=x^3$, the point $x=0$ is:",
+     "options": [
+      "a local minimum point",
+      "a global maximum point",
+      "a local maximum point",
+      "neither max nor minimum"
+     ],
+     "answer": 3,
+     "explanation": "$f$ increases through $0$ even though $f'(0)=0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.5"
+      }
+     ]
+    },
+    {
+     "q": "On an open interval, a global maximum of a continuous function:",
+     "options": [
+      "always exists somewhere",
+      "may fail to exist",
+      "must occur at an endpoint of the interval",
+      "must occur near an endpoint"
+     ],
+     "answer": 1,
+     "explanation": "Without a closed bounded interval, values may approach a supremum that is never attained; if a global maximum is attained at an interior point, Fermat's theorem makes that point critical.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "A rectangle has perimeter $36$ cm. Find its dimensions of maximum area and the maximum area.",
+     "rubric": [
+      "Expresses one side as 18-x and area as x(18-x)",
+      "Differentiates and solves 18-2x=0",
+      "Reports a 9 cm by 9 cm square with area 81 square centimeters"
+     ],
+     "solution": "Let the sides be $x$ and $18-x$, so $A(x)=18x-x^2$ and $A'(x)=18-2x$. The critical point is $x=9$, giving a $9$ cm by $9$ cm square. Endpoints give area $0$, so the maximum area is $81$ cm$^2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.7"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 3, §3.4"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Find the global maximum and minimum of $f(x)=x^2-4x+7$ on $[0,5]$.",
+     "rubric": [
+      "Completes the square or differentiates to find the vertex at x=2",
+      "Evaluates f(2)=3, f(0)=7, f(5)=12",
+      "Reports minimum 3 at x=2 and maximum 12 at x=5"
+     ],
+     "solution": "$f'(x)=2x-4$ vanishes at $x=2$, where $f(2)=4-8+7=3$. Endpoints give $f(0)=7$ and $f(5)=25-20+7=12$. Hence the global minimum is $3$ at $x=2$ and the global maximum is $12$ at the endpoint $x=5$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python that scans $A(x)=x(40-2x)$ on a grid over $[0,20]$ and reports the grid point with largest area.",
+     "rubric": [
+      "Builds a grid over the stated domain",
+      "Evaluates the objective at each grid point",
+      "Reports a maximizer near x=10 with area near 200"
+     ],
+     "solution": "Code: best=max((x*(40-2*x),x) for x in [i/100 for i in range(2001)]); print(best). It reports area $200.0$ at $x=10.0$, agreeing with the derivative calculation; a grid search suggests but does not prove the optimum.",
+     "sourceRefs": [
+      {
+       "synthesis": "Numerical scan of the fence objective solved exactly in the worked example."
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: grid-search an objective to sanity-check the analytic optimizer, while noting a scan is not a proof.",
+   "lecture": {
+    "shortOutline": [
+     "Modeling with constraints",
+     "Critical points",
+     "Closed interval method",
+     "Fence problem",
+     "Derivative tests",
+     "Endpoints and interpretation"
+    ],
+    "deepOutline": [
+     "What optimization asks",
+     "Objective, constraint, domain",
+     "Critical points as candidates",
+     "Extreme value theorem guarantee",
+     "Closed interval method",
+     "Rectangle against a wall",
+     "Profit maximization",
+     "First derivative test",
+     "Second derivative test and its limits",
+     "When endpoints win",
+     "Reporting optimizer and value"
+    ]
+   }
+  },
+  {
+   "id": "riemann-integral",
+   "title": "Riemann integral",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "limits-and-continuity"
+   ],
+   "entry": "Many quantities accumulate: distance from speed, area under a curve, total cost from a marginal cost rate. The Riemann integral makes accumulation precise by slicing an interval into small pieces, approximating the quantity on each piece by a rectangle, adding the pieces, and taking a limit as the slices get thin. If that limit is the same no matter how sample points are chosen, the function is integrable and the limit is its integral. This construction explains both the geometry of signed area and why numerical approximation improves with more, thinner slices.",
+   "objectives": [
+    "Build Riemann sums with left, right, midpoint, and general sample points",
+    "Define integrability as a limit independent of partitions and sample choices",
+    "Use linearity, additivity, and comparison properties of the integral",
+    "Estimate integrals numerically and bound the error for monotone functions"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Accumulation by slicing"
+    },
+    {
+     "type": "para",
+     "text": "To approximate signed area under $y=f(x)$ on $[a,b]$, partition the interval into subintervals of widths $\\Delta x_i$, choose a sample point $x_i^*$ in each, and form the Riemann sum $\\sum_i f(x_i^*)\\,\\Delta x_i$. Positive values contribute positive area and negative values contribute negative area, so the integral measures net signed area.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Riemann integral",
+     "text": "A bounded function $f$ on $[a,b]$ is Riemann integrable if there is a number $I$ such that Riemann sums approach $I$ as the largest subinterval width tends to zero, regardless of partition and sample choices. That number is $\\int_a^b f(x)\\,dx$. Continuous functions on $[a,b]$ are always integrable, as are bounded functions with finitely many discontinuities.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 13"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Right-endpoint sum",
+     "text": "Approximate $\\int_0^1 x^2\\,dx$ with $n=4$ equal subintervals and right endpoints. The width is $1/4$ and the heights are $(1/4)^2$, $(1/2)^2$, $(3/4)^2$, and $1^2$, so the sum is $\\frac14\\left(\\frac1{16}+\\frac14+\\frac9{16}+1\\right)=\\frac{15}{32}=0.46875$. Since $x^2$ is increasing, right endpoints overestimate; the exact value, found in the next unit, is $1/3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Left and right sums bracket the answer",
+     "text": "For $\\int_0^2 x\\,dx$ with $n=4$, the width is $0.5$. Left endpoints $0,0.5,1,1.5$ give $0.5(0+0.5+1+1.5)=1.5$. Right endpoints $0.5,1,1.5,2$ give $0.5(0.5+1+1.5+2)=2.5$. The exact signed area is the triangle area $\\frac12\\cdot2\\cdot2=2$, which lies between the two estimates, as expected for an increasing function. Midpoint sampling often does better: for $\\int_0^1x^2\\,dx$ with $n=4$, the midpoints $1/8,3/8,5/8,7/8$ give $\\frac14\\left(\\frac{1}{64}+\\frac{9}{64}+\\frac{25}{64}+\\frac{49}{64}\\right)=\\frac{21}{64}=0.328125$, much closer to the exact $1/3$ than the right-endpoint value $15/32=0.46875$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Right-endpoint rectangles for x^2 on [0,1] with four subintervals; contributions sum to 15/32.",
+     "data": {
+      "headers": [
+       "subinterval",
+       "[0,1/4]",
+       "[1/4,1/2]",
+       "[1/2,3/4]",
+       "[3/4,1]"
+      ],
+      "rows": [
+       [
+        "contribution",
+        "1/64",
+        "4/64",
+        "9/64",
+        "16/64"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "theorem",
+     "title": "Properties of the integral",
+     "text": "For integrable $f$ and $g$ and constant $c$: $\\int_a^b (f+g)=\\int_a^b f+\\int_a^b g$, $\\int_a^b cf=c\\int_a^b f$, and $\\int_a^b f+\\int_b^c f=\\int_a^c f$. Also $\\int_a^a f=0$, $\\int_b^a f=-\\int_a^b f$, and if $f\\le g$ on $[a,b]$ with $a<b$, then $\\int_a^b f\\le\\int_a^b g$. For a monotone $f$ with $n$ equal subintervals of width $h=(b-a)/n$, the left and right sums differ by exactly $|f(b)-f(a)|h$, and the integral lies between them, so each of those sums approximates the integral with error at most $|f(b)-f(a)|(b-a)/n$. For $x^2$ on $[0,1]$ with $n=4$ this bound is $1/4$, and the actual right-sum error is $15/32-1/3\\approx0.135$, inside the bound.",
+     "proof": "Each identity holds for every Riemann sum by ordinary algebra or by splitting a partition at the intermediate point, and therefore holds for the limiting values. The comparison property follows because every Riemann sum for $f$ is at most the corresponding sum for $g$ when widths are positive.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 13"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Continuous functions are integrable",
+     "text": "If $f$ is continuous on the closed interval $[a,b]$, then $f$ is Riemann integrable there.",
+     "proof": "Proof sketch: continuity on a closed bounded interval is uniform, so on sufficiently fine partitions $f$ varies by very little on each subinterval. Upper and lower sums then differ by arbitrarily little, forcing all Riemann sums toward a common limit.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 13"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "A bounded function that is not integrable",
+     "text": "The function equal to $1$ at rational points and $0$ at irrational points on $[0,1]$ is bounded, but every subinterval contains both kinds of points. Choosing rational sample points gives every Riemann sum equal to $1$, while irrational sample points give $0$, so no single limit exists and the function is not Riemann integrable. More general integrals, treated later in analysis, can handle it.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 13"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Confusing signed area with total geometric area. Where $f$ is negative, the integral subtracts; total area between graph and axis requires integrating $|f|$, usually by splitting at roots."
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "def right_sum(f, a, b, n):\n    h = (b - a) / n\n    return h * sum(f(a + (i + 1) * h) for i in range(n))\nprint(right_sum(lambda x: x*x, 0, 1, 4))    # 0.46875\nprint(right_sum(lambda x: x*x, 0, 1, 1000)) # near 1/3",
+     "caption": "Right-endpoint sums for x^2 on [0,1]: 0.46875 with four rectangles, approaching 1/3 as n grows."
+    }
+   ],
+   "cards": [
+    {
+     "front": "What is a Riemann sum?",
+     "back": "A sum $\\sum_i f(x_i^*)\\Delta x_i$ over a partition, approximating signed area or accumulation.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "front": "When is $f$ Riemann integrable on $[a,b]$?",
+     "back": "When Riemann sums approach one common limit as the largest subinterval width tends to zero, for all partitions and sample choices.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "Are continuous functions on $[a,b]$ integrable?",
+     "back": "Yes, always.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 13"
+      }
+     ]
+    },
+    {
+     "front": "For an increasing function, do left sums overestimate or underestimate?",
+     "back": "Left endpoints give the smallest height on each subinterval, so left sums underestimate and right sums overestimate (for positive widths).",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "front": "What does $\\int_a^b f$ measure when $f$ takes negative values?",
+     "back": "Net signed area: area above the axis minus area below it.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "State additivity of the integral.",
+     "back": "$\\int_a^b f+\\int_b^c f=\\int_a^c f$ for integrable $f$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "Give a bounded non-integrable function on $[0,1]$.",
+     "back": "The indicator of the rationals: rational sample points give sums of $1$ and irrational sample points give sums of $0$.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 13"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The right-endpoint sum for $x^2$ on $[0,1]$ with $n=4$ is:",
+     "options": [
+      "$15/32$",
+      "$1/2$",
+      "$1/3$",
+      "$7/16$"
+     ],
+     "answer": 0,
+     "explanation": "The contributions are $1/64$, $4/64$, $9/64$, $16/64$, summing to $30/64=15/32$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "q": "For increasing $f$, left-endpoint sums generally:",
+     "options": [
+      "equal the integral exactly",
+      "overestimate the integral",
+      "alternate around the integral",
+      "underestimate the integral"
+     ],
+     "answer": 3,
+     "explanation": "Left endpoints give the minimum height on each subinterval.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "q": "$\\int_0^2 x\\,dx$ equals:",
+     "options": [
+      "$2$",
+      "$2.5$",
+      "$1.5$",
+      "$4$"
+     ],
+     "answer": 0,
+     "explanation": "It is the area of a triangle with base $2$ and height $2$, namely $2$; the left and right sums $1.5$ and $2.5$ bracket it.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    },
+    {
+     "q": "Which function is guaranteed Riemann integrable on $[0,1]$?",
+     "options": [
+      "A continuous function",
+      "Every bounded function whatsoever",
+      "An unbounded function near $0$",
+      "The indicator of the rationals"
+     ],
+     "answer": 0,
+     "explanation": "Continuity on a closed interval guarantees integrability; boundedness alone does not.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "q": "If $f\\le g$ on $[a,b]$ with $a<b$, then:",
+     "options": [
+      "the integrals must be equal",
+      "$\\int_a^b f\\ge\\int_a^b g$",
+      "no comparison is possible",
+      "$\\int_a^b f\\le\\int_a^b g$"
+     ],
+     "answer": 3,
+     "explanation": "Every Riemann sum for $f$ is at most the corresponding sum for $g$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "q": "$\\int_b^a f(x)\\,dx$ equals:",
+     "options": [
+      "$\\int_a^b f(x)\\,dx$",
+      "$-\\int_a^b f(x)\\,dx$",
+      "$0$ for every $f$",
+      "$1/\\int_a^b f(x)\\,dx$"
+     ],
+     "answer": 1,
+     "explanation": "Reversing the direction of integration changes the sign.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "q": "The integral of a negative-valued function over $[a,b]$, $a<b$, is:",
+     "options": [
+      "undefined in this theory",
+      "positive, as total area",
+      "zero by definition here",
+      "negative, as signed area"
+     ],
+     "answer": 3,
+     "explanation": "Negative heights contribute negative terms to every Riemann sum.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Compute left- and right-endpoint sums for $\\int_0^1 x^2\\,dx$ with $n=2$, and state which is larger and why.",
+     "rubric": [
+      "Uses width 1/2 and correct endpoints",
+      "Gets left sum 1/8 and right sum 5/8",
+      "Explains the ordering from x^2 increasing on [0,1]"
+     ],
+     "solution": "The width is $1/2$. Left endpoints $0$ and $1/2$ give $\\frac12(0+\\frac14)=\\frac18$. Right endpoints $1/2$ and $1$ give $\\frac12(\\frac14+1)=\\frac58$. The right sum is larger because $x^2$ is increasing on $[0,1]$, so right endpoints give larger heights.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.1"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.2"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Show that $\\int_a^b c\\,dx=c(b-a)$ for constant $c$ and $a<b$, using Riemann sums.",
+     "rubric": [
+      "Notes every Riemann sum equals c times the sum of widths",
+      "Uses that the widths sum to b-a",
+      "Concludes the limit is c(b-a)"
+     ],
+     "solution": "For any partition, every sample value is $c$, so the Riemann sum is $\\sum_i c\\,\\Delta x_i=c\\sum_i\\Delta x_i=c(b-a)$, since the subinterval widths add to $b-a$. The sum is already constant, so its limit is $c(b-a)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python computing right-endpoint sums for $\\int_0^1 x^2\\,dx$ with $n=10,100,1000$ and describe the trend.",
+     "rubric": [
+      "Implements the right-endpoint sum correctly",
+      "Prints decreasing values approaching 1/3",
+      "Notes right sums overestimate for this increasing function"
+     ],
+     "solution": "Code: define right_sum as in the unit and print it for n in (10,100,1000). Outputs are about $0.385$, $0.33835$, and $0.33383$, decreasing toward $1/3$ from above, consistent with overestimation by right endpoints.",
+     "sourceRefs": [
+      {
+       "synthesis": "Numerical convergence check for the integral approximated in the worked examples."
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: compute Riemann sums at increasing resolutions and observe convergence to the exact value.",
+   "lecture": {
+    "shortOutline": [
+     "Accumulation intuition",
+     "Partitions and Riemann sums",
+     "Left, right, midpoint rules",
+     "Definition of the integral",
+     "Signed area",
+     "Properties of integrals"
+    ],
+    "deepOutline": [
+     "From rates to totals",
+     "Slicing into rectangles",
+     "Sample point choices",
+     "Mesh size and the limit",
+     "Integrability defined",
+     "Continuous functions are integrable",
+     "Linearity and additivity",
+     "Comparison and bounds",
+     "Signed versus total area",
+     "A non-integrable bounded function",
+     "Numerical approximation"
+    ]
+   }
+  },
+  {
+   "id": "fundamental-theorem",
+   "title": "Fundamental theorem",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "riemann-integral",
+    "derivatives-and-rules",
+    "mean-value-theorem"
+   ],
+   "entry": "The fundamental theorem of calculus says differentiation and integration undo each other. If you accumulate a rate from a starting point up to a moving endpoint, the derivative of that accumulated total is the original rate. Conversely, to compute a definite integral, it is enough to find any antiderivative and subtract its endpoint values. This turns hard limit-of-sums calculations into algebra and explains why velocity integrates to displacement and marginal cost integrates to total cost. It is the central bridge of single-variable calculus, connecting the two constructions built in earlier units.",
+   "objectives": [
+    "State both parts of the fundamental theorem with hypotheses",
+    "Evaluate definite integrals using antiderivatives",
+    "Differentiate accumulation functions, including variable limits via the chain rule",
+    "Interpret integrals as net change and compute average value",
+    "Evaluate definite integrals by substitution, changing the limits to the new variable"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Differentiation and integration are inverse operations"
+    },
+    {
+     "type": "theorem",
+     "title": "Fundamental theorem, part 1",
+     "text": "If $f$ is continuous on $[a,b]$ and $F(x)=\\int_a^x f(t)\\,dt$ for $x$ in $[a,b]$, then $F$ is continuous on the whole closed interval $[a,b]$, differentiable on $(a,b)$, and $F'(x)=f(x)$ there. In words, the derivative of accumulated area up to $x$ is the height at $x$.",
+     "proof": "For small $h>0$, $F(x+h)-F(x)=\\int_x^{x+h}f(t)\\,dt$, which lies between $m h$ and $M h$ where $m$ and $M$ are the minimum and maximum of $f$ on $[x,x+h]$. Dividing by $h$ and letting $h\\to0$, continuity forces $m$ and $M$ toward $f(x)$, so the difference quotient tends to $f(x)$. Negative $h$ is similar.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Fundamental theorem, part 2",
+     "text": "If $f$ is continuous on $[a,b]$ and $G$ is any antiderivative of $f$ there, meaning $G$ is continuous on $[a,b]$ and $G'=f$ on $(a,b)$, then $\\int_a^b f(x)\\,dx=G(b)-G(a)$.",
+     "proof": "By part 1, $F(x)=\\int_a^x f$ is continuous on $[a,b]$ with $F'=f$ on $(a,b)$, so $G-F$ is continuous on $[a,b]$, has derivative zero on $(a,b)$, and is therefore constant by the mean value theorem corollary. Evaluating at $x=a$ gives the constant as $G(a)$, since $F(a)=0$; evaluating at $x=b$ and rearranging gives the formula.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Evaluating an integral by antiderivative",
+     "text": "$\\int_0^3 x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_0^3=\\frac{27}{3}-0=9$. Compare the Riemann-sum unit: the same method gives $\\int_0^1 x^2\\,dx=1/3$, matching the limit that the right-endpoint sums approached from above.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Differentiating an accumulation function",
+     "text": "If $F(x)=\\int_1^{x^2}\\cos t\\,dt$, then by part 1 and the chain rule, $F'(x)=\\cos(x^2)\\cdot2x$. The factor $2x$ appears because the upper limit itself moves at rate $2x$ as $x$ changes. Here $\\cos(x^2)$ is the rate of accumulation per unit change in the upper limit $u=x^2$, and $2x$ converts that to a rate per unit change in $x$. Omitting the factor $2x$ would give $\\cos(x^2)$, which is not $F'(x)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Substitution: reversing the chain rule",
+     "text": "Substitution reverses the chain rule. Precisely: if $g'$ is continuous on $[a,b]$ and $f$ is continuous on the range of $g$ there, then with $u=g(x)$, $\\int_a^b f(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)} f(u)\\,du$; the indefinite form $\\int f(g(x))g'(x)\\,dx=\\int f(u)\\,du$ holds on any interval where those continuity hypotheses hold. For example, in $\\int_0^1 2x(x^2+1)^3\\,dx$ take $u=x^2+1$, so $du=2x\\,dx$ and the limits become $u=1$ to $u=2$; the integral is $\\int_1^2u^3\\,du=[u^4/4]_1^2=(16-1)/4=15/4$. The tell-tale sign is an inner function whose derivative also appears as a factor.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.5"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "type": "diagram",
+     "kind": "plot",
+     "caption": "Graph of y=x^2 on [0,3]; the signed area under it is 9 by the fundamental theorem.",
+     "data": {
+      "fn": "x^2",
+      "xMin": 0,
+      "xMax": 3,
+      "points": [
+       [
+        3,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "type": "para",
+     "text": "The net change theorem restates part 2 in applied language: if $F'$ is a rate of change, then $\\int_a^b F'(x)\\,dx=F(b)-F(a)$ is the net change in $F$. Integrating velocity gives displacement, not total distance; total distance requires integrating speed, the absolute value of velocity.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.4"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Net change and average value",
+     "text": "A particle has velocity $v(t)=6t-4$ on $[0,2]$. Its displacement is $\\int_0^2(6t-4)\\,dt=[3t^2-4t]_0^2=12-8=4$ units. Separately, the average value of $x^2$ on $[0,3]$ is $\\frac{1}{3-0}\\int_0^3x^2\\,dx=\\frac{9}{3}=3$, attained at $x=\\sqrt{3}$ inside the interval.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.4"
+      },
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Average value",
+     "text": "The average value of an integrable $f$ on $[a,b]$ is $f_{\\text{avg}}=\\frac{1}{b-a}\\int_a^b f(x)\\,dx$. For continuous $f$, the mean value theorem for integrals guarantees a point $c$ in $[a,b]$ where $f(c)=f_{\\text{avg}}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      },
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Antiderivative formula needs care at singularities",
+     "text": "Writing $\\int_{-1}^{1}\\frac{1}{x^2}\\,dx=\\left[-\\frac1x\\right]_{-1}^{1}=-2$ is wrong: the integrand is positive but the answer is negative, and $1/x^2$ is not continuous, indeed not even defined or bounded, at $0$. Part 2 does not apply across a singularity; improper integrals, treated later, show this integral diverges.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 14"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Forgetting the chain-rule factor when the upper limit is a function of $x$, and confusing displacement with total distance. Both errors come from applying a memorized formula without tracking what is accumulating and how fast its endpoint moves."
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "def simpson(f, a, b, n):\n    h = (b - a) / n\n    s = f(a) + f(b)\n    s += 4 * sum(f(a + i*h) for i in range(1, n, 2))\n    s += 2 * sum(f(a + i*h) for i in range(2, n, 2))\n    return s * h / 3\nprint(simpson(lambda x: x*x, 0, 3, 100))  # near 9",
+     "caption": "Simpson's rule approximates an integral by fitting parabolas over pairs of subintervals, which is why $n$ must be even; the weights are $1,4,2,4,\\ldots,4,1$ times $h/3$ with $h=(b-a)/n$. Here it approximates the integral of $x^2$ from $0$ to $3$; the expected output is $9.0$, matching the exact fundamental-theorem value."
+    }
+   ],
+   "cards": [
+    {
+     "front": "State part 1 of the fundamental theorem.",
+     "back": "If $f$ is continuous and $F(x)=\\int_a^x f(t)\\,dt$, then $F'(x)=f(x)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "front": "State part 2 of the fundamental theorem.",
+     "back": "If $G'=f$ with $f$ continuous on $[a,b]$, then $\\int_a^b f=G(b)-G(a)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "front": "What is $\\frac{d}{dx}\\int_1^{x^2}\\cos t\\,dt$?",
+     "back": "$2x\\cos(x^2)$, by part 1 plus the chain rule.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "front": "What does integrating velocity over $[a,b]$ give?",
+     "back": "Displacement $s(b)-s(a)$, the net change in position, not total distance.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.4"
+      }
+     ]
+    },
+    {
+     "front": "Define the average value of $f$ on $[a,b]$.",
+     "back": "$\\frac{1}{b-a}\\int_a^b f(x)\\,dx$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "front": "Evaluate $\\int_0^{\\pi}\\sin x\\,dx$.",
+     "back": "$[-\\cos x]_0^{\\pi}=1+1=2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "front": "Why is $\\int_{-1}^1 x^{-2}\\,dx=[-1/x]_{-1}^1$ invalid?",
+     "back": "The integrand is undefined and unbounded at $0$, so the continuity hypothesis fails; the improper integral diverges.",
+     "sourceRefs": [
+      {
+       "source": "spivak-calculus",
+       "locator": "ch. 14"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "$\\int_0^2 x^2\\,dx$ equals:",
+     "options": [
+      "$8/3$",
+      "$27/3$",
+      "$8$",
+      "$2$"
+     ],
+     "answer": 0,
+     "explanation": "An antiderivative is $x^3/3$, giving $8/3-0=8/3$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "q": "$\\frac{d}{dx}\\int_0^x \\sin t\\,dt$ equals:",
+     "options": [
+      "$\\sin x$",
+      "$1-\\cos x$",
+      "$\\cos x$",
+      "$-\\cos x$"
+     ],
+     "answer": 0,
+     "explanation": "Part 1 of the fundamental theorem: the derivative of accumulation up to $x$ is the integrand at $x$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "q": "$\\int_0^{\\pi}\\sin x\\,dx$ equals:",
+     "options": [
+      "$2$",
+      "$-2$",
+      "$0$",
+      "$1$"
+     ],
+     "answer": 0,
+     "explanation": "$[-\\cos x]_0^{\\pi}=(-\\cos\\pi)-(-\\cos0)=1+1=2$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "q": "The average value of $x^2$ on $[0,6]$ is:",
+     "options": [
+      "$6$",
+      "$72$",
+      "$12$",
+      "$18$"
+     ],
+     "answer": 2,
+     "explanation": "Average value is the integral $\\int_0^6x^2\\,dx=72$ divided by the interval length $6$, giving $12$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.2"
+      }
+     ]
+    },
+    {
+     "q": "Velocity $v(t)=4t-2$ on $[0,3]$ gives displacement:",
+     "options": [
+      "$18$ units",
+      "$6$ units",
+      "$12$ units",
+      "$0$ units"
+     ],
+     "answer": 2,
+     "explanation": "$\\int_0^3(4t-2)\\,dt=[2t^2-2t]_0^3=18-6=12$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.4"
+      }
+     ]
+    },
+    {
+     "q": "$\\frac{d}{dx}\\int_1^{x^3}\\cos t\\,dt$ equals:",
+     "options": [
+      "$3x^2\\cos(x^3)$",
+      "$\\cos(x^3)$",
+      "$3x^2\\sin(x^3)$",
+      "$\\sin(x^3)$"
+     ],
+     "answer": 0,
+     "explanation": "Part 1 gives $\\cos(x^3)$, and the chain rule multiplies by the derivative $3x^2$ of the upper limit.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 of the fundamental theorem requires the integrand to be:",
+     "options": [
+      "differentiable at every point of $[a,b]$",
+      "continuous on the whole interval $[a,b]$",
+      "positive on the whole interval $[a,b]$",
+      "increasing on the whole interval $[a,b]$"
+     ],
+     "answer": 1,
+     "explanation": "Continuity on $[a,b]$ plus an antiderivative is the hypothesis used here; positivity and monotonicity are irrelevant.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Evaluate $\\int_1^e \\frac{1}{x}\\,dx$ and $\\int_0^1 2x(x^2+1)^3\\,dx$.",
+     "rubric": [
+      "Uses ln x as antiderivative of 1/x and evaluates to 1",
+      "Substitutes u=x^2+1 with du=2x dx and changes limits to 1 and 2",
+      "Obtains 15/4 for the second integral"
+     ],
+     "solution": "First, $\\int_1^e dx/x=[\\ln x]_1^e=1-0=1$. Second, with $u=x^2+1$, $du=2x\\,dx$, the limits become $u=1$ to $u=2$, so the integral is $\\int_1^2 u^3\\,du=[u^4/4]_1^2=(16-1)/4=15/4$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.5"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 5, §5.3"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Using part 1 of the fundamental theorem, prove part 2 for continuous $f$ on $[a,b]$ with antiderivative $G$.",
+     "rubric": [
+      "Defines F(x) as the integral from a to x",
+      "Notes G-F has derivative zero, hence is constant by the mean value theorem corollary",
+      "Evaluates the constant at x=a and concludes at x=b"
+     ],
+     "solution": "Let $F(x)=\\int_a^x f(t)\\,dt$. By part 1, $F$ is continuous on $[a,b]$ with $F'=f$ on $(a,b)$, and $G$ has the same properties, so $G-F$ is continuous on $[a,b]$ with derivative $0$ on $(a,b)$ and is therefore constant by the mean value theorem corollary. At $x=a$, $F(a)=0$, so the constant is $G(a)$. At $x=b$, $G(b)-F(b)=G(a)$, hence $\\int_a^b f=F(b)=G(b)-G(a)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-1",
+       "locator": "ch. 5, §5.3"
+      },
+      {
+       "source": "active-calculus",
+       "locator": "ch. 4, §4.4"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python using Simpson's rule with an even number of subintervals to approximate $\\int_0^{\\pi}\\sin x\\,dx$ and compare with the exact value.",
+     "rubric": [
+      "Implements Simpson weights 1,4,2,...,4,1 with even n",
+      "Reports a value near 2",
+      "States the exact value is 2 by the fundamental theorem"
+     ],
+     "solution": "Code: use the Simpson function from the unit with f=math.sin, a=0, b=math.pi, n=100. It prints a value equal to $2$ to many decimal places, matching $[-\\cos x]_0^{\\pi}=2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "Numerical quadrature check against an exact fundamental-theorem evaluation in the unit."
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python exercise: Simpson's rule as a numerical check on exact antiderivative evaluation.",
+   "lecture": {
+    "shortOutline": [
+     "Accumulation functions",
+     "Fundamental theorem part 1",
+     "Fundamental theorem part 2",
+     "Variable limits and chain rule",
+     "Net change",
+     "Average value",
+     "Substitution: reversing the chain rule"
+    ],
+    "deepOutline": [
+     "Two inverse operations",
+     "Derivative of accumulated area",
+     "Proof of part 1 by squeezing",
+     "Antiderivatives evaluate integrals",
+     "Proof of part 2 from part 1",
+     "Chain rule for moving limits",
+     "Displacement versus distance",
+     "Net change theorem",
+     "Average value and its mean value form",
+     "Singularities break the formula",
+     "Numerical check by Simpson's rule",
+     "Substitution: reversing the chain rule"
+    ]
+   }
+  }
+ ]
+}

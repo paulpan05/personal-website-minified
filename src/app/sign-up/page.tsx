@@ -7,7 +7,11 @@ import { getAuthEnv } from '@/lib/study/auth'
 import { authAppName, authSurface, safeNextPath } from '@/lib/study/auth-surface'
 import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
+import {
+  apologeticsHomeHref,
+  etchHomeHref,
+  mathHomeHref,
+} from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -47,7 +51,9 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : '/'
+            : surface === 'math'
+              ? mathHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -56,7 +62,9 @@ export default async function Page({
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : 'Study'
+              : surface === 'math'
+                ? 'Math'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -69,7 +77,12 @@ export default async function Page({
                   env.APOLOGETICS_GOOGLE_CLIENT_ID &&
                     env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
                 )
-              : googleCredentialsForHost(host, env) !== null
+              : surface === 'math'
+                ? Boolean(
+                    env.MATH_GOOGLE_CLIENT_ID &&
+                      env.MATH_GOOGLE_CLIENT_SECRET,
+                  )
+                : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

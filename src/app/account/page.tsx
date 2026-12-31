@@ -4,7 +4,11 @@ import { AccountPanel } from '@/components/Study/AuthForms'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { headers } from 'next/headers'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref } from '@/lib/study/hosts'
+import {
+  apologeticsHomeHref,
+  etchHomeHref,
+  mathHomeHref,
+} from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -38,7 +42,9 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : '/'
+            : surface === 'math'
+              ? mathHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -47,7 +53,9 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : 'Study'
+              : surface === 'math'
+                ? 'Math'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
