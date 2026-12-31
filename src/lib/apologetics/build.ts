@@ -16,7 +16,6 @@ import type {
   ArgumentSection,
   ArgumentSectionId,
   ClaimConnection,
-  ClaimStatus,
   ObjectionEntry,
 } from '@/lib/apologetics/types'
 
@@ -44,7 +43,6 @@ export function r(sourceId: string, locator: string): SourceRef {
 
 export function bullet(
   text: string,
-  status: ClaimStatus,
   claimIds: string[],
   refs: SourceRef[] | { synthesis: string },
   heading?: string,
@@ -52,7 +50,7 @@ export function bullet(
   const cite: CitationFields = Array.isArray(refs)
     ? { sourceRefs: refs }
     : { synthesis: { justification: refs.synthesis } }
-  return { text, status, claimIds, heading, ...cite }
+  return { text, claimIds, heading, ...cite }
 }
 
 /** Conversation-practice answer sections: accuracy and tone both judged. */
@@ -112,7 +110,7 @@ export function makeRubric(
     criteria: [
       { id: `${promptId}-steelman`, section: 'steelman', criterion: criteria.steelman, points: 15, guidance: 'The objection is stated in a form its proponent would recognize; no straw man, no mocking label.' },
       { id: `${promptId}-concession`, section: 'steelman', criterion: criteria.concession, points: 10, guidance: 'What is true in the objection is conceded explicitly before any reply.' },
-      { id: `${promptId}-answer`, section: 'answer', criterion: criteria.answer, points: 20, guidance: 'Core claims match the unit’s cited evidence; contested claims keep the disagreement visible.' },
+      { id: `${promptId}-answer`, section: 'answer', criterion: criteria.answer, points: 20, guidance: 'Core claims match the unit’s cited evidence; where scholars disagree, the disagreement stays visible.' },
       { id: `${promptId}-sources`, section: 'answer', criterion: criteria.sources, points: 15, guidance: 'Biblical claim, historical datum, inference/prior, and consensus claim are distinguished, with chapter-level sources named.' },
       { id: `${promptId}-limits`, section: 'limits', criterion: criteria.limits, points: 15, guidance: 'Honest limits and scholarly disagreement are stated without prompting.' },
       { id: `${promptId}-no-overclaim`, section: 'limits', criterion: criteria.noOverclaim, points: 10, guidance: 'No overstated statistic, consensus claim, or proof language; “I don’t know” is used where the unit requires it.' },
@@ -176,9 +174,9 @@ export interface UnitSpec {
 }
 
 const SECTION_TITLES: Record<ArgumentSectionId, string> = {
-  objection: 'The strongest objections',
   'biblical-case': 'What the Bible says',
   evidence: 'Evidence and responses',
+  objection: 'The strongest objections, answered',
   traditions: 'Where traditions differ',
   'honest-limits': 'Honest limits',
   'how-to-say-it': 'How to say it to a person',

@@ -1,7 +1,18 @@
 # Apologetics (apologetics.paulpan.net / apologetics.panpaul.com)
 
-Apologetics training for Christians — a study curriculum, not a
-seeker-facing site. Argument-shaped units in Study format (reading,
+Apologetics training for Christians being equipped to defend the
+faith — a study curriculum in an owned Christian voice, not a
+seeker-facing site and not a neutral referee. The positive case
+comes first; objections are then answered at full strength.
+Lessons are AI-drafted under stated criteria (vetted sources
+only, no claim stronger than its evidence), marked "AI-drafted
+under stated criteria, not yet owner-reviewed" on the home page
+and every unit page — no faked owner sign-off — and the owner
+can overrule any of it. Home and practice framing point beyond
+technique to Christ himself and the response he calls for, and
+guard against technique-without-dependence: prayer and
+dependence on God, gentleness and respect, and honesty about
+limits sit alongside confidence. Argument-shaped units in Study format (reading,
 flashcards, quiz, rubric practice), not Etch tap-cards and not a
 Study-hub section. Same Worker, same repo, same Better Auth account
 and D1 as Study (`docs/study.md`), Cooking (`docs/cooking.md`), and
@@ -38,14 +49,15 @@ with a narrated slide lecture per unit (below).
   lecture, then **Go deeper** study layer: strongest objections
   → what the Bible says → evidence and responses → where
   traditions differ → honest limits → how to say it, every
-  bullet with a plain claim label (broadly agreed / majority view /
-  disputed / framing; stored ids settled/majority/contested/framing
-  in `claim-status.ts`) and citations. Entry claims derive only
+  bullet with citations and no claim-status label (the label
+  system was removed entirely Dec 30, 2026 — see below).
+  Entry claims derive only
   from the unit's cited bullets/how-to-say/honest-limits; hedges
   preserved. The readability gate (`readability.ts`, test-enforced
   incl. known-bad mutations) caps entry words/sentences, bans
   undefined jargon (glossary in `glossary.ts`), process narration,
-  and verdict stamps. First flashcard/quiz item per unit is
+  verdict stamps, and claim-status label words. First
+  flashcard/quiz item per unit is
   entry-derived (plain takeaway / what-not-to-claim); the rest of
   the deck/quiz is unchanged behind them.
 - **No aggregate page** (owner decision Dec 28, 2026): the
@@ -135,25 +147,24 @@ Hub client. Code reads per-host credentials via
 Study does not sign you in on Apologetics, but it is the same
 account.
 
-## Governing principle (owner corrections Dec 25 + Dec 28, 2026)
+## Governing principle (owner re-spec Dec 30, 2026)
 
-Be fair to both Christian and non-Christian vetted claims: apply
-the same evidence standard to every side, state both at full
-strength, and land plainly where the evidence lands — including
-against the Christian side where it goes there, and explicit
-"not settled" where it genuinely does not settle. No false
-balance, no fake percentages. The curriculum is
-tradition-neutral — no tradition, Reformed included, is the
-standpoint, default, or privileged in labels, cards, quiz
-answers, or model answers; traditions are named only as
-attribution. Since the Dec 28, 2026 human-first rebuild ("rebuild
-everything" after the readability audit), conclusions land as
-plain prose ("Where this lands") plus scholar-consensus labels,
-not AI weight-stamped verdicts: the owner questioned AI judging
-(training priors) and the site's readability for a human without
-context, and ordered the entry-layer rebuild. Sexuality, women,
-exclusivity, politics and prosperity are comparative and
-even-handed under the same rule.
+The audience is Christians being equipped to defend the faith.
+The voice is an owned Christian confession, not a neutral
+referee: the positive case comes first, then the strongest
+objections are answered honestly. Fairness still binds the
+method — the same evidence standard for every side, objections
+stated at full strength, no false balance, no fake percentages,
+and plain concessions where the evidence requires them — but
+fairness is how the case is argued, not a standpoint above it.
+Conclusions land as plain prose ("Where this lands"). There are
+no claim-status labels, badges, legends, or AI weight-stamped
+verdicts: confidence is stated in sentences a reader can weigh,
+never as a stamp. Lessons are AI-drafted under the criteria
+above; the owner can overrule any of it, and the home page says
+so. Traditions are named as attribution where they differ;
+sexuality, women, exclusivity, politics and prosperity are
+handled comparatively and even-handedly under the same rule.
 
 ## Content standard
 
@@ -207,45 +218,24 @@ Warning: apologetics (and Etch) registry entries in
 `scripts/backfill-citations.mjs` regenerates the registry and
 would drop them.
 
-### Claim-status labels (owner decision Dec 25, 2026)
+### No claim-status labels (owner re-spec Dec 30, 2026)
 
-"Contested" alone left non-contested bullets unlabeled — ambiguous
-between settled and merely unflagged. Every bullet now carries a
-required `status` (`src/lib/apologetics/claim-status.ts`, enforced
-by `npm run citations` and `tests/apologetics.spec.ts`, incl. a
-known-bad mutation test): **settled** (granted across the spectrum
-incl. skeptics, or plain textual fact), **majority** (majority
-scholarly position, real minority), **contested** (serious
-disagreement, both sides in the text), **framing** (not a factual
-claim: objection stated, method, practice guidance). Grading rule:
-grade the headline claim; stated caveats don't downgrade unless
-the headline itself is disputed; a majority existing only inside
-one author's survey (Habermas on the empty tomb) is contested,
-not majority. Biblical statements are settled only as textual
-facts; historicity is graded on scholarship.
-
-Resurrection unit classification (73 bullets; the Dec 25, 2026
-verdict bullet was removed Dec 28, 2026; audited against the
-content checklist + independent review Dec 25, 2026; counts
-derived in UI, recorded here as the audit trail):
-
-- settled (13): C06, C07, C08, C09, C13, C14 (biblical textual
-  facts), C18 (early proclamation, not late legend), C20
-  (crucifixion death — skeptics grant), C29 (Yehohanan tomb
-  burial possible), C34 (Mark 16:8 textual), C39 (appearance
-  experiences/belief granted), C66 (no autograph/tomb
-  archaeology/opponent archive), C68 (scholars do disagree).
-- majority (14): C10, C12, C15+C16, C17, C21, C22, C23+C53, C38,
-  C44, C45, C54, C61, C65, C69.
-- contested (33): C02, C03, C11, C19, C24+C25, C26, C27, C28,
-  C30, C31, C32, C33, C35, C36, C37, C40, C41, C42, C43, C46,
-  C47, C48, C49, C50, C51, C52, C55, C57, C59, C60, C62, C64,
-  C67. (C32 women-witnesses argument and C57 resurrection
-  hypothesis were previously unlabeled; now flagged.)
-- framing (13): C01, C04, C05, C56, C58, C63, C70, C71,
-  C72–C76. Framing bullets may embed graded sub-claims (spoken
-  scripts, method definitions); those carry their own labels
-  where taught as evidence.
+The Dec 25, 2026 claim-status system (settled / majority /
+contested / framing, shown as broadly agreed / majority view /
+disputed / framing badges with a per-unit legend) was removed
+entirely: `claim-status.ts` deleted, the `status` field stripped
+from every bullet and connection in the data, badges and legend
+removed from the UI and lecture slides, and the citation gate no
+longer validates labels. The readability gates now ban label
+words in reader text (`LABEL_WORDS` in `readability.ts`:
+"broadly agreed" / "majority view" / "settled" / "contested"
+outright; "disputed" / "framing" in label position — badge
+suffix, parenthetical, or label prefix — while ordinary prose
+uses stay legal), and `verdictDataErrors` fails if a `status`
+field returns to the data. Tests assert no status field exists
+on any bullet/connection, no badge or legend renders, and no
+lecture chapter title carries a label suffix. Where scholars
+disagree, the disagreement is stated in the prose itself.
 
 ## Rollout status
 
@@ -276,9 +266,9 @@ already one-topic, and the reading layer is the deep tier, so a
 short tier would only duplicate the summary (Leadership
 short-only precedent). Slides derive only from unit content —
 title (question/summary), section slides grouping bullets two
-per slide (heading + claim-status badge + condensed bullet
-text), connections as tables (from -> to / relation /
-alternative + status), one compare slide per objection, sources
+per slide (heading + condensed bullet text), connections as
+tables (from -> to / relation / alternative), one compare
+slide per objection, sources
 slide — with source footers from the items' `sourceRefs`.
 Narration is `speakable()` (`src/lib/apologetics/lecture.ts`)
 over the full text of each slide's items (the unit reading

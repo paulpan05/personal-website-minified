@@ -15,10 +15,15 @@
  *
  * Slides are derived ONLY from unit content — no new claims:
  *   title slide (question as subtitle, summary/sections/reading
- *   cards), section slides grouping bullets two or three per
- *   slide (heading + claim-status badge text + condensed bullet
- *   text), connection slides as tables (from -> to / relation /
- *   alternative + status, the argument map preserved), one
+ *   cards, AI-drafted disclosure in the summary card and as the
+ *   closing narration sentence so standalone audio/video carries
+ *   it), entry friend/short-answer opening, then section slides
+ *   in lecture order — biblical case and evidence (the positive
+ *   case) before the extended objections, then traditions,
+ *   honest limits, how to say it — grouping bullets two or three per
+ *   slide (heading + condensed bullet text), connection slides
+ *   as tables (from -> to / relation / alternative, the argument
+ *   map preserved), one
  *   compare slide per objection (what a person says vs the
  *   unit's response), and sources slides (the reading list,
  *   paginated when long). Display text is condensed by taking
@@ -88,19 +93,13 @@ register(
 const { APOLOGETICS_UNITS } = await import(
   pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
 )
-const { speakable, renderClaimReferences, danglingLectureTextErrors, entryLandsNarration } =
+const { speakable, renderClaimReferences, danglingLectureTextErrors, entryLandsNarration, lectureSourceFingerprint } =
   await import(pathToFileURL(join(ROOT, 'src/lib/apologetics/lecture.ts')).href)
-const PLAIN_STATUS = {
-  settled: 'broadly agreed',
-  majority: 'majority view',
-  contested: 'disputed',
-  framing: 'framing',
-}
 const { SOURCE_BY_ID } = await import(
   pathToFileURL(join(ROOT, 'src/lib/study/sources.ts')).href
 )
 
-/** Display text: strip markdown/claim ids/status markers, keep words. */
+/** Display text: strip markdown/claim ids/kind markers, keep words. */
 function clean(text) {
   // Claim ids render grammatically, same root fix as narration
   // (renderClaimReferences in lecture.ts): blind deletion broke
@@ -113,7 +112,7 @@ function clean(text) {
     .replace(/(\*|_)(.+?)\1/g, '$2')
     .replace(/`([^`]+)`/g, '$1')
     .replace(
-      /\s*\[(?:settled|majority|contested|framing|Reformed distinctive|trade\/popular[^\]]*|university|academic-book|textbook)\]/g,
+      /\s*\[(?:Reformed distinctive|trade\/popular[^\]]*|university|academic-book|textbook)\]/g,
       '',
     )
     .replace(/\s+([,.;:!?])/g, '$1')
@@ -155,8 +154,7 @@ function wordCount(text) {
 
 /**
  * Display-only truncation to maxChars at a word boundary with
- * an ellipsis, preserving a suffix (claim-status badge, "they
- * say") when given. Narration always keeps the full text, so
+ * an ellipsis, preserving a suffix ("they say") when given.
  * this never changes what is claimed — only what fits a head.
  */
 function truncateDisplay(text, maxChars, suffix = '') {
@@ -298,6 +296,152 @@ function asSentence(text) {
   return /[.!?…]["”’)]?$/.test(s) ? s : `${s}.`
 }
 
+/**
+ * AI-drafted disclosure carried by every lecture itself: on the
+ * title slide (summary card) and as the closing narration
+ * sentence, so a standalone audio/video file is not separated
+ * from the disclosure the unit page shows.
+ */
+const LECTURE_DISCLOSURE =
+  'This lecture was AI-drafted under stated criteria and is not yet owner-reviewed.'
+
+/**
+ * Lecture section order: the positive case (what the Bible says,
+ * then evidence) before the extended objections. The entry
+ * friend/short-answer opening still comes first; the reading
+ * layer's stored section order is unchanged.
+ */
+const LECTURE_SECTION_ORDER = [
+  'biblical-case',
+  'evidence',
+  'objection',
+  'traditions',
+  'honest-limits',
+  'how-to-say-it',
+]
+
+function lectureSections(unit) {
+  const rank = (section) => {
+    const at = LECTURE_SECTION_ORDER.indexOf(section.id)
+    return at === -1 ? LECTURE_SECTION_ORDER.length : at
+  }
+  return [...unit.sections].sort((a, b) => rank(a) - rank(b))
+}
+
+/**
+ * Topic-specific orientation replacing the old universal
+ * boilerplate roadmap sentence. The promised order is the
+ * actual lecture order: entry friend/short answer, biblical
+ * case, evidence, strongest objections, traditions, honest
+ * limits, how to say it.
+ */
+function orientationNarration(unit) {
+  // Topic-specific opening from the unit's own question; no
+  // universal roadmap boilerplate.
+  const q = clean(unit.question || unit.title)
+  return asSentence(`Our question is this: ${q.replace(/[?.!]+$/, '')}`)
+}
+
+/** A connection endpoint as a quoted claim, slug expanded. */
+function spokenClaim(text) {
+  let s = clean(text)
+  if (/^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(s)) {
+    s = s.replace(/-/g, ' ').replace(/\bvs\b/g, 'versus')
+  }
+  // Same speakable pass as every other narration string:
+  // Scripture references and numbers in an endpoint ("Ezekiel
+  // 34", "Romans 2:24") must not leak digits into narration.
+  return narrationSpeakable(s).replace(/\.$/, '')
+}
+
+/**
+ * Connections narration as complete spoken sentences. The
+ * diagram endpoints are phrases or full sentences, so joining
+ * them with a bare "to" garbled both shapes ("Christ weeps to
+ * We weep with sufferers", "...ancient books. to Thousands...").
+ * Quote each endpoint as the claim it is, then speak the
+ * relation and the alternative as their own sentences.
+ */
+function connectionNarration(connection) {
+  const parts = [
+    `One connection starts with this claim: “${spokenClaim(connection.from)}” and leads to this claim: “${spokenClaim(connection.to)}”.`,
+  ]
+  parts.push(`The relation is this: ${asSentence(connection.relation)}`)
+  parts.push(
+    `The alternative explanation is this: ${asSentence(connection.alternative)}`,
+  )
+  return parts.join(' ')
+}
+
+/** 1974 -> "nineteen seventy-four"; 2020 -> "twenty twenty". */
+function yearWords(n) {
+  const hi = Math.floor(n / 100)
+  const lo = n % 100
+  if (lo === 0) return `${numberWords(hi)} hundred`
+  if (lo < 10) return `${numberWords(hi)} oh ${ONES[lo]}`
+  return `${numberWords(hi)} ${numberWords(lo)}`
+}
+
+/**
+ * Bibliography as natural spoken prose. Parenthetical
+ * publisher/journal/year metadata, kind labels after an em
+ * dash, page ranges, and chapter locators stay on the sources
+ * slide (display text unchanged); narration speaks the title
+ * and the reading note, with any year that is part of the
+ * title or note read as a year, never "(Lausanne Movement,
+ * one thousand nine hundred seventy-four)".
+ */
+function spokenBibliography(text, isTitle = false) {
+  let s = clean(text)
+  if (isTitle) {
+    const dashAt = s.lastIndexOf(' — ')
+    if (
+      dashAt !== -1 &&
+      /(vetted|steelman|sole support|labell?ed|cite as|primary;|excerpt edition)/i.test(
+        s.slice(dashAt + 3),
+      )
+    ) {
+      s = s.slice(0, dashAt)
+    }
+  }
+  s = s
+    .replace(/\s*\([^)]*\)/g, '')
+    .replace(/,\s*pp\.\s*[\d–-]+.*$/, '')
+    .replace(/:\s*\d+\s*[–-]\s*\d+\s*$/, '')
+    // Trailing journal volume + year outside parentheses
+    // ("..., Logos and Episteme 3, 2012"): slide metadata.
+    .replace(/,\s+[^,]+?\s+\d+,\s+(?:1[1-9]\d\d|20\d\d)$/, '')
+  if (isTitle) {
+    s = s
+      .replace(
+        /,\s*(?:[A-Z]{2,}\s+)?(?:ch\.|chapter|section)\s+[\dIVX]+.*$/i,
+        '',
+      )
+      // Trailing Stephanus/folio locator ("Euthyphro 10a"):
+      // metadata for the slide, and sentence-final "ten a."
+      // in narration once the parenthetical is gone.
+      .replace(/\s+\d+[a-zA-Z](?:\s*[–-]\s*\d+[a-zA-Z])?$/, '')
+      // Inverted encyclopedia title ("Karma and rebirth,
+      // Indian conceptions of (Stanford...)"): the trailing
+      // preposition dangles once the parenthetical is gone.
+      .replace(/(,\s+[^,]*)\s+(?:of|in|on)$/, '$1')
+  }
+  s = s
+    .replace(/\s+—\s+/g, ', ')
+    .replace(/\bet al\./g, 'and others')
+    .replace(
+      /\b(1[1-9]\d\d|20\d\d)\s*[–-]\s*(1[1-9]\d\d|20\d\d)\b/g,
+      (_m, a, b) => `${yearWords(+a)} to ${yearWords(+b)}`,
+    )
+    .replace(/\b(1[1-9]\d\d|20\d\d)\b/g, (_m, y) => yearWords(+y))
+    .replace(/\s+([,.;:!?])/g, '$1')
+    .replace(/,\s*,/g, ',')
+    .replace(/[,;:]\s*$/, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim()
+  return s
+}
+
 /** Footer from items' sourceRefs: short label + locator, capped. */
 function footer(items, fallback) {
   const seen = new Set()
@@ -366,7 +510,7 @@ function chunk(items, size) {
  */
 function bulletEntries(unit) {
   const entries = []
-  for (const section of unit.sections) {
+  for (const section of lectureSections(unit)) {
     section.bullets.forEach((bullet, indexInSection) => {
       entries.push({
         section,
@@ -508,10 +652,18 @@ function buildLectureSpec(unit) {
     title: truncateDisplay(unit.title, 70),
     subtitle: unit.question,
     items: [
-      ['SUMMARY', condense(unit.summary, 210)],
+      [
+        'SUMMARY',
+        `${condense(unit.summary, 210)} ${LECTURE_DISCLOSURE}`,
+      ],
       [
         'SECTIONS',
-        condense(unit.sections.map((s) => s.title).join(' · '), 210),
+        condense(
+          lectureSections(unit)
+            .map((s) => s.title)
+            .join(' · '),
+          210,
+        ),
       ],
       [
         'READING',
@@ -528,12 +680,18 @@ function buildLectureSpec(unit) {
       ),
       unit,
     ),
-    narration: [
-      asSentence(unit.title),
-      asSentence(unit.question),
-      asSentence(unit.summary),
-      'Here is the short version first, then the evidence, the strongest objections, where traditions differ, and how to say it to a person.',
-    ].join(' '),
+    narration: (() => {
+      const parts = [
+        asSentence(unit.title),
+        asSentence(unit.question),
+        asSentence(unit.summary),
+        orientationNarration(unit),
+      ]
+      // Short summaries can leave title narration under the
+      // gate's 40-word floor; speak the disclosure then too.
+      if (parts.join(' ').split(/\s+/).length < 45) parts.push(LECTURE_DISCLOSURE)
+      return parts.join(' ')
+    })(),
   })
 
   // Entry-layer slides (generate-all-new): the plain short
@@ -552,7 +710,7 @@ function buildLectureSpec(unit) {
         ['WHY IT MATTERS', condense(e.whyItMatters, 235)],
       ],
       source: ensureFooter(footer([], unit.title), unit, 'Start here'),
-      narration: [asSentence(e.friendSays), asSentence(e.whyItMatters)].join(' '),
+      narration: ['Here is what a friend might say to you.', asSentence(e.friendSays), 'Why this matters:', asSentence(e.whyItMatters)].join(' '),
     })
     const answerSentences = e.shortAnswer.split(/(?<=[.!?])\s+/).filter(Boolean)
     const answerParts = []
@@ -649,22 +807,9 @@ function buildLectureSpec(unit) {
       title: truncateDisplay(sectionTitles.join(' · '), 70),
       items: group.map((e) => {
         const b = e.bullet
-        // Headings sometimes already end in the status word
-        // ("Priors for God? Contested"); strip it there so the
-        // badge does not duplicate it ("... Contested · contested").
-        const heading = clean(b.heading ?? e.section.title).replace(
-          new RegExp(`[,:]?\\s*${b.status}\\.?$`, 'i'),
-          '',
-        )
-        const head = e.continued
-          ? `${heading} continued`
-          : heading
-        return [
-          head
-            ? truncateDisplay(head, 60, ` · ${PLAIN_STATUS[b.status]}`)
-            : truncateDisplay(clean(b.heading ?? e.section.title), 60),
-          condense(e.text, maxBody),
-        ]
+        const heading = clean(b.heading ?? e.section.title)
+        const head = e.continued ? `${heading} continued` : heading
+        return [truncateDisplay(head, 60), condense(e.text, maxBody)]
       }),
       source: ensureFooter(
         footer(
@@ -688,29 +833,17 @@ function buildLectureSpec(unit) {
       title: 'Connections — and their alternatives',
       head: ['CONNECTION', 'RELATION', 'ALTERNATIVE'],
       rows: group.map((c) => [
-        // Reserve room for the status suffix before condensing:
-        // truncating "from → to · status" as one string cut the
-        // status off the longest connections (church-hurt), and
-        // alternative + status must stay visible per connection
-        // (the argument-map dimension). Display only; narration
-        // below keeps the full text.
-        `${condense(
+        condense(
           `${clean(c.from)} → ${clean(c.to)}`,
-          150 - ` · ${PLAIN_STATUS[c.status]}`.length,
-        )} · ${PLAIN_STATUS[c.status]}`,
+          150,
+        ),
         condense(c.relation, 185),
         condense(c.alternative, 185),
       ]),
       items: [],
       source: ensureFooter(footer(group, unit.title), unit, 'Connections'),
       narration: (() => {
-        let narration = group
-          .flatMap((c) => [
-            asSentence(`${clean(c.from)} to ${clean(c.to)}`),
-            asSentence(c.relation),
-            asSentence(c.alternative),
-          ])
-          .join(' ')
+        let narration = group.map(connectionNarration).join(' ')
         // A short connections group can fall under the narration
         // band; frame it with unit context (existing text, no new
         // claim), mirroring the objection-finder fix below.
@@ -764,12 +897,14 @@ function buildLectureSpec(unit) {
   // 3-8 items, narration <=250): balanced pages, each still
   // a sources slide, last slide still sources.
   const sourceNarration = unit.sources.map((s) =>
-    [asSentence(s.title), asSentence(s.note)].join(' '),
+    [
+      asSentence(spokenBibliography(s.title, true)),
+      asSentence(spokenBibliography(s.note)),
+    ].join(' '),
   )
-  const sourceWords = sourceNarration.reduce(
-    (a, t) => a + wordCount(t),
-    0,
-  )
+  const sourceWords =
+    sourceNarration.reduce((a, t) => a + wordCount(t), 0) +
+    wordCount(LECTURE_DISCLOSURE)
   const pages = Math.max(
     1,
     Math.ceil(unit.sources.length / 8),
@@ -789,9 +924,18 @@ function buildLectureSpec(unit) {
       sourceAt,
       sourceAt + pageSizes[p],
     )
-    const narration = sourceNarration
+    let narration = sourceNarration
       .slice(sourceAt, sourceAt + pageSizes[p])
       .join(' ')
+    if (wordCount(narration) < 40) {
+      // Short reading notes: add derived unit context, no new claims.
+      narration += ` These are the sources behind this unit, ${clean(unit.title)}. Read them slowly, check the passages in context, and bring your questions to a fellow Christian you trust.`
+    }
+    if (p === pages - 1) {
+      // Closing narration sentence: the disclosure travels with
+      // the standalone audio/video, not only the unit page.
+      narration += ` ${LECTURE_DISCLOSURE}`
+    }
     sourceAt += pageSizes[p]
     if (wordCount(narration) > 250 || wordCount(narration) < 40) {
       throw new Error(
@@ -845,6 +989,7 @@ function buildLectureSpec(unit) {
 
   return {
     unit: unit.id,
+    sourceHash: lectureSourceFingerprint(unit),
     title: unit.title,
     sources_md: unit.sources.map(
       (s) => `${clean(s.title)} — ${clean(s.note)} (${s.url})`,

@@ -3,12 +3,6 @@ import {
 	APOLOGETICS_TRACKS,
 	APOLOGETICS_UNITS,
 } from "../src/lib/apologetics/content";
-import {
-	CLAIM_STATUSES,
-	CLAIM_STATUS_PLAIN,
-	claimStatusCounts,
-	claimStatusErrors,
-} from "../src/lib/apologetics/claim-status";
 import { SOURCE_BY_ID } from "../src/lib/study/sources";
 import {
 	BSB_LOCATORS,
@@ -26,6 +20,7 @@ import {
 } from "../src/lib/apologetics/platform";
 import {
 	entryReadabilityErrors,
+	LABEL_WORDS,
 	renderedTextErrors,
 	studyReadabilityErrors,
 	verdictDataErrors,
@@ -97,9 +92,9 @@ test("content integrity: tracks, coverage, rubrics, source kinds", () => {
 	for (const unit of APOLOGETICS_UNITS) {
 		expect(APOLOGETICS_TRACKS.some((t) => t.id === unit.trackId)).toBe(true);
 		expect(unit.sections.map((s) => s.id)).toEqual([
-			"objection",
 			"biblical-case",
 			"evidence",
+			"objection",
 			"traditions",
 			"honest-limits",
 			"how-to-say-it",
@@ -467,68 +462,78 @@ test("desktop: apologetics column children share one left edge", async ({
 	}
 });
 
-test("claim status: every bullet labeled, gate fails on known-bad", async ({
+test("no claim-status labels: no status data, no label words rendered, gate fails on known-bad", async ({
 	page,
 }) => {
-	// Real data passes; distribution is derived, all four labels used.
-	expect(claimStatusErrors(APOLOGETICS_UNITS)).toEqual([]);
-	const counts = claimStatusCounts(UNIT);
-	const bullets = UNIT.sections.reduce((n, s) => n + s.bullets.length, 0);
-	expect(
-		CLAIM_STATUSES.reduce((n, s) => n + counts[s], 0),
-	).toBe(bullets);
-	for (const status of CLAIM_STATUSES) {
-		expect(counts[status], status).toBeGreaterThan(0);
+	// Owner re-spec Dec 30, 2026: the claim-status label system is
+	// removed entirely — no status field on any bullet/connection,
+	// no badges or legend in the UI, and the readability gates ban
+	// label words in reader text. Confidence is plain prose only.
+	for (const unit of APOLOGETICS_UNITS) {
+		for (const section of unit.sections) {
+			for (const bullet of section.bullets) {
+				expect("status" in bullet, `${unit.id}/${section.id}`).toBe(false);
+			}
+		}
+		for (const connection of unit.connections ?? []) {
+			expect("status" in connection, unit.id).toBe(false);
+		}
 	}
-	// Known-bad mutations: unlabeled and invalid-status bullets fail.
-	const unlabeled = [
+	expect(verdictDataErrors(APOLOGETICS_UNITS)).toEqual([]);
+	// Known-bad mutations: a status field returning to the data and
+	// label words in reader text both fail their gates.
+	const withStatus = [
 		{
-			id: "mutant",
-			sections: [{ id: "evidence", bullets: [{ claimIds: ["C99"] }] }],
+			...UNIT,
+			sections: UNIT.sections.map((s, i) =>
+				i === 0
+					? {
+							...s,
+							bullets: s.bullets.map((b, j) =>
+								j === 0 ? { ...b, status: "settled" } : b,
+							),
+						}
+					: s,
+			),
 		},
 	];
-	expect(claimStatusErrors(unlabeled)).toHaveLength(1);
-	const invalid = [
-		{
-			id: "mutant",
-			sections: [
-				{
-					id: "evidence",
-					bullets: [{ claimIds: ["C99"], status: "proven" }],
-				},
-			],
-		},
-	];
-	expect(claimStatusErrors(invalid)).toHaveLength(1);
-
-	// UI: legend explains all four; every bullet shows its badge,
-	// per-label badge counts in the reading match the data.
+	expect(verdictDataErrors(withStatus).length).toBeGreaterThan(0);
+	for (const bad of [
+		"This point is broadly agreed by everyone.",
+		"That is the majority view here.",
+		"The evidence is settled on this.",
+		"Historians find this contested.",
+		"Empty tomb \u00b7 disputed",
+		"Method (framing)",
+	]) {
+		expect(
+			LABEL_WORDS.some((pattern) => pattern.test(bad)),
+			bad,
+		).toBe(true);
+	}
+	// Ordinary prose uses of disputed/framing are not labels.
+	for (const ok of [
+		"Its risk is disputed interpretation of the text.",
+		"That framing removes normal restraints.",
+	]) {
+		expect(
+			LABEL_WORDS.some((pattern) => pattern.test(ok)),
+			ok,
+		).toBe(false);
+	}
+	// UI: no legend, no badges, no label words on the unit page.
 	await page.setViewportSize({ width: 390, height: 844 });
 	await page.goto(UNIT_PATH);
-	await expect(page.locator(".apologetics-legend")).toBeVisible();
-	const connectionCounts = Object.fromEntries(
-		CLAIM_STATUSES.map((status) => [
-			status,
-			(UNIT.connections ?? []).filter((c) => c.status === status).length,
-		]),
-	) as Record<(typeof CLAIM_STATUSES)[number], number>;
-	const renderedBullets = UNIT.sections.reduce(
-		(n, s) => n + s.bullets.length,
-		0,
-	);
-	for (const status of CLAIM_STATUSES) {
-		await expect(
-			page.locator(`.apologetics-legend .apologetics-badge-${status}`),
-		).toHaveText(CLAIM_STATUS_PLAIN[status]);
-		await expect(
-			page.locator(
-				`.apologetics-bullets .apologetics-badge-${status}`,
-			),
-		).toHaveCount(counts[status] + connectionCounts[status]);
+	await expect(page.locator(".apologetics-legend")).toHaveCount(0);
+	await expect(page.locator(".apologetics-badge")).toHaveCount(0);
+	const bodyText = await page.evaluate(() => document.body.innerText);
+	for (const label of [
+		"broadly agreed",
+		"majority view",
+		"How sure are we?",
+	]) {
+		expect(bodyText.toLowerCase()).not.toContain(label.toLowerCase());
 	}
-	await expect(page.locator(".apologetics-bullets .apologetics-badge")).toHaveCount(
-		renderedBullets + (UNIT.connections ?? []).length,
-	);
 });
 
 test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
@@ -603,10 +608,10 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	// Quiz -> practice list -> prompt page renders rubric stages.
 	await page.getByRole("link", { name: "Practise saying it" }).click();
 	await expect(
-		page.getByRole("link", { name: /Dead people stay dead/ }),
+		page.getByRole("link", { name: UNIT.prompts[0].title }),
 	).toBeVisible();
 	await page
-		.getByRole("link", { name: /Dead people stay dead/ })
+		.getByRole("link", { name: UNIT.prompts[0].title })
 		.first()
 		.click();
 	await expect(page.locator("textarea").first()).toBeVisible();
@@ -621,7 +626,7 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	// Back to practice list, then unit, then home.
 	await page.getByRole("link", { name: "← All prompts" }).click();
 	await expect(
-		page.getByRole("heading", { name: "Dead people stay dead" }),
+		page.getByRole("link", { name: UNIT.prompts[0].title }),
 	).toBeVisible();
 	await page.goto("/apologetics");
 	await expect(page.getByText("completed").first()).toBeVisible();
@@ -704,10 +709,8 @@ test("argument map edges: derived from connections, empty without", () => {
 			expect(edge).toEqual({
 				from: c.from,
 				to: c.to,
-				stance: c.stance,
 				relation: c.relation,
 				alternative: c.alternative,
-				status: c.status,
 			});
 		});
 	}
@@ -761,11 +764,9 @@ test("external audit gates: fixed classes stay fixed, known-bad fails", async ()
 	expect(entryOverclaimErrors(APOLOGETICS_UNITS)).toEqual([]);
 	expect(glossarySenseErrors(APOLOGETICS_UNITS)).toEqual([]);
 	expect(objectionAcceptNoErrors(APOLOGETICS_UNITS)).toEqual([]);
-	// Challenged inferences exist and render labelled.
-	const challenged = APOLOGETICS_UNITS.flatMap((u) =>
-		(u.connections ?? []).filter((c) => c.stance === "challenged"),
-	);
-	expect(challenged.length).toBeGreaterThan(0);
+	// No stance/challenged label anywhere.
+	for (const u of APOLOGETICS_UNITS)
+		for (const c of u.connections ?? []) expect("stance" in c).toBe(false);
 	// Timestamp formatter never renders :60.
 	expect(formatLectureTimestamp(59.6)).toBe("1:00");
 	expect(formatLectureTimestamp(659.8)).toBe("11:00");
@@ -777,9 +778,9 @@ test("external audit gates: fixed classes stay fixed, known-bad fails", async ()
 			{
 				from: "Selection explains adaptation",
 				to: "God does not exist",
+				stance: "challenged",
 				relation: "The move needs an added claim.",
 				alternative: "Another account exists.",
-				status: "majority" as const,
 				claimIds: [],
 			},
 		],
@@ -809,6 +810,7 @@ test("external audit gates: fixed classes stay fixed, known-bad fails", async ()
 				bytes: 1,
 				slides: 1,
 				words: 1,
+				sourceHash: "fixture",
 				chapters: [{ title: "Past end", startSec: 61 }],
 			},
 		]).length,
@@ -860,6 +862,7 @@ test("external audit gates: fixed classes stay fixed, known-bad fails", async ()
 	};
 	expect(objectionAcceptNoErrors([badObjection]).length).toBeGreaterThan(0);
 });
+
 
 test("SRS: SM-2 progression preserved, cross-unit queue + daily cap", () => {
 	const now = Date.parse("2026-12-25T12:00:00Z");
@@ -1001,7 +1004,6 @@ test("argument map UI: diagram edges + text table alternative", async ({
 	await expect(rows.first()).toContainText(edges[0].relation);
 	await expect(rows.first()).toContainText(edges[0].to);
 	await expect(rows.first()).toContainText(edges[0].alternative);
-	await expect(rows.first()).toContainText(CLAIM_STATUS_PLAIN[edges[0].status]);
 	expect(await clippingFailures(page)).toEqual([]);
 });
 
@@ -1399,5 +1401,30 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	// verdict headline greets a cold reader.
 	const hero = page.locator(".apologetics-header");
 	await expect(hero.getByText(/verdict/i)).toHaveCount(0);
+	// Disclosure (Dec 30, 2026): AI-drafted, not owner-reviewed —
+	// on home and on every unit page. No faked owner sign-off.
+	await expect(
+		page.getByText(/AI-drafted under stated criteria, not yet/),
+	).toBeVisible();
+	await expect(page.getByText(/point to\s+Christ himself/)).toBeVisible();
+	await expect(
+		page.getByText(/Technique without dependence/),
+	).toBeVisible();
+	// Source copy is narrowed to what is demonstrably true:
+	// references and sources for checking, awaiting owner
+	// review — no "every claim cites a vetted source" promise.
+	await expect(
+		page.getByText(
+			/Teaching sections include Scripture references and sources for further checking/,
+		),
+	).toBeVisible();
+	await expect(page.getByText(/Every claim underneath/)).toHaveCount(0);
+	await expect(page.getByText(/borrowed certainty/)).toHaveCount(0);
+	await page.goto(UNIT_PATH);
+	await expect(
+		page.getByText(
+			/AI-drafted under stated criteria, not yet owner-reviewed/,
+		),
+	).toBeVisible();
 	expect(await clippingFailures(page)).toEqual([]);
 });

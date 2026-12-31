@@ -2,7 +2,6 @@ import type {
   ApologeticsCard,
   ApologeticsUnit,
   ArgumentSectionId,
-  ClaimStatus,
 } from '@/lib/apologetics/types'
 
 /**
@@ -149,15 +148,13 @@ export function filterObjections(
 export interface ArgumentMapEdge {
   from: string
   to: string
-  stance?: 'challenged'
   relation: string
   alternative: string
-  status: ClaimStatus
 }
 
 /**
  * One diagram edge per claim connection, in authored order:
- * from → relation → to, with the graded alternative explanation.
+ * from → relation → to, with the alternative explanation.
  * Derived from `unit.connections`; units without connections get
  * an empty map (rendered as no map, never a fabricated one).
  */
@@ -167,10 +164,8 @@ export function argumentMapEdges(
   return (unit.connections ?? []).map((c) => ({
     from: c.from,
     to: c.to,
-    stance: c.stance,
     relation: c.relation,
     alternative: c.alternative,
-    status: c.status,
   }))
 }
 

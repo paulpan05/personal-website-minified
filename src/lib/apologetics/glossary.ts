@@ -24,544 +24,597 @@ export interface GlossaryTerm {
 export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   {
     term: "abduction",
-    aliases: ["inference to the best explanation"],
-    definition: "Choosing the explanation that best fits the evidence.",
+    definition: "Inference to the best explanation.",
+  },
+  {
+    term: "accompaniment",
+    definition: "Walking with a person patiently over time.",
   },
   {
     term: "ad hominem",
-    definition: "Attacking the person instead of answering the claim.",
-  },
-  {
-    term: "affirming",
-    units: ["sexuality-marriage-gender"],
-    definition: "Holding that faithful same-sex unions can be blessed by the church.",
-  },
-  {
-    term: "agent detection",
-    definition: "Readily sensing beings who act on purpose.",
+    definition: "Attacking the person instead of the claim.",
   },
   {
     term: "ahimsa",
-    definition: "Nonviolence toward living beings, central in Jain life.",
+    definition: "Non-violence toward all living beings.",
   },
   {
-    term: "anatta",
-    aliases: ["no-self"],
-    definition: "Teaching that no permanent, independent self exists.",
+    term: "amillennial",
+    definition: "The view that the thousand years of Revelation 20 describe Christ’s present reign.",
+  },
+  {
+    term: "ancient biography",
+    definition: "Greco-Roman life-writing focused on character and deeds, selective by design.",
+  },
+  {
+    term: "annihilation",
+    definition: "The view that the finally impenitent cease to exist after judgment.",
+  },
+  {
+    term: "anthropic selection",
+    definition: "The point that observers can only observe conditions compatible with observers existing.",
+  },
+  {
+    term: "antisemitism",
+    definition: "Hostility or prejudice against Jewish people.",
   },
   {
     term: "apocalyptic",
-    definition: "Symbolic vision writing about crisis and God's rule.",
+    definition: "Symbolic literature revealing God's rule over history.",
   },
   {
     term: "apologetics",
-    aliases: ["defense of the faith"],
-    definition: "Giving reasons for Christian hope and answering objections honestly.",
+    definition: "The reasoned defense of the Christian faith.",
   },
   {
-    term: "apostasy",
-    definition: "Falling away from true faith or church.",
+    term: "apologia",
+    definition: "Greek for a defense or answer given to a charge or question.",
+  },
+  {
+    term: "apophatic",
+    definition: "Speaking of God by saying what he is not, because he exceeds our categories.",
+  },
+  {
+    term: "apostle",
+    definition: "One of the witnesses Jesus chose and sent to proclaim him; Paul was also called an apostle.",
+  },
+  {
+    term: "apostles",
+    definition: "The witnesses Jesus chose and sent to proclaim him.",
+  },
+  {
+    term: "apostolic",
+    definition: "Coming from Jesus’ apostles, the witnesses he sent; the church’s teaching is apostolic when it faithfully carries theirs.",
   },
   {
     term: "appearance",
-    definition: "An experience disciples took as seeing the risen Jesus.",
+    definition: "An encounter with the risen Jesus reported by his followers.",
   },
   {
-    term: "aseity",
-    aliases: ["self-existence"],
-    definition: "God exists from himself, needing no outside support.",
+    term: "archangel",
+    definition: "Chief angel; Michael in Scripture.",
   },
   {
-    term: "assent",
-    definition: "Agreeing that a claim is true, without yet trusting.",
-  },
-  {
-    term: "atman",
-    definition: "The self or soul in Hindu thought.",
+    term: "Arian",
+    definition: "Teaching that Jesus is a created being, rejected at Nicaea.",
   },
   {
     term: "atonement",
-    aliases: ["reconciling work"],
-    definition: "Christ's work, especially his death, reconciling people to God.",
+    definition: "Christ's death reconciling sinners to God.",
   },
   {
-    term: "autonomy",
-    aliases: ["self-direction"],
-    definition: "A person's freedom to judge, choose, and refuse.",
+    term: "autograph",
+    definition: "The original manuscript from the author's hand.",
   },
   {
-    term: "biogeography",
-    definition: "Study of where species live and why.",
+    term: "beatific vision",
+    definition: "Seeing God face to face in glory, our final fulfilment.",
   },
   {
-    term: "bodhisattva",
-    definition: "One who vows to help all beings reach awakening.",
+    term: "begging the question",
+    definition: "Assuming what the argument must prove.",
   },
   {
-    term: "brahman",
-    definition: "Ultimate reality in many Hindu teachings.",
+    term: "biblical literalism",
+    definition: "Reading biblical statements about nature as modern scientific descriptions in every detail.",
   },
   {
-    term: "brute fact",
-    definition: "Something that simply is so, with no explanation of why.",
+    term: "Big Bang model",
+    definition: "The standard model describing expansion and cooling from a hot, dense early state.",
+  },
+  {
+    term: "bodily resurrection",
+    definition: "Jesus raised in transformed physical life, not merely as spirit or memory.",
+  },
+  {
+    term: "burden of proof",
+    definition: "Responsibility to give reasons for a claim one makes.",
+  },
+  {
+    term: "burden-bearing",
+    definition: "Sharing practical and emotional loads with sufferers, Galatians 6.",
   },
   {
     term: "canon",
-    definition: "The list of books a church receives as Scripture.",
+    definition: "The recognised list of books that belong in the Bible.",
   },
   {
-    term: "capstone",
-    aliases: ["joining exercise"],
-    definition: "A final practice that joins separate skills in one task.",
+    term: "catholic",
+    definition: "Universal, the whole church across place and time.",
   },
   {
-    term: "category error",
-    definition: "Applying standards from one field to a different kind of question.",
-  },
-  {
-    term: "celestial",
-    definition: "Heavenly, belonging to the realm above earth.",
+    term: "celestial Christ",
+    definition: "Carrier's proposed heavenly Jesus later placed on earth.",
   },
   {
     term: "Christian nationalism",
-    definition: "Treating one's nation as God's chosen people and seeking privilege for Christians.",
+    definition: "Ideology fusing Christian identity with national privilege and power.",
   },
   {
-    term: "circular reasoning",
-    aliases: ["begging the question"],
-    definition: "Assuming what the argument claims to prove.",
+    term: "christology",
+    definition: "Teaching about who Jesus Christ is.",
+  },
+  {
+    term: "chronology",
+    definition: "The dating framework for ancient events.",
+  },
+  {
+    term: "church discipline",
+    definition: "A church's truthful process for confronting serious sin, protecting people, and seeking repentance and restoration where possible.",
   },
   {
     term: "classical apologetics",
-    definition: "Starting with arguments for God, then moving to Christian claims.",
+    definition: "Arguing for God first, then for Christ.",
   },
   {
-    term: "cognitive science of religion",
-    definition: "Study of how ordinary mental tools produce religious ideas.",
+    term: "coherence",
+    definition: "Parts of an account fitting together without contradiction.",
   },
   {
-    term: "common descent",
-    definition: "Life sharing ancestors over long time.",
+    term: "common ancestry",
+    definition: "The claim that different species descend, through branching over time, from shared ancestral populations.",
   },
   {
-    term: "compression",
-    definition: "Shortening events or time in retelling.",
+    term: "common grace",
+    definition: "God's kindness giving moral knowledge and good gifts to all people.",
   },
   {
-    term: "concession",
-    definition: "Admitting plainly what is true in an objection.",
+    term: "common ground",
+    definition: "Shared knowledge and image-bearing that make conversation possible.",
   },
   {
-    term: "conclusion",
-    definition: "The claim an argument aims to support.",
+    term: "complementarian",
+    definition: "Holding equal worth with distinct roles for men and women.",
   },
   {
     term: "conditional immortality",
-    aliases: ["annihilationism"],
-    definition: "The view that the finally lost are destroyed, not tormented forever.",
+    definition: "The view that the lost are punished and finally destroyed, not tormented forever.",
   },
   {
-    term: "conquest narratives",
-    definition: "Old Testament accounts of Israel taking the land, especially in Joshua.",
+    term: "conflict model",
+    definition: "The view that science and religion are rivals and one must defeat the other.",
   },
   {
     term: "consciousness",
-    definition: "Felt experience; what things are like from inside.",
-  },
-  {
-    term: "consensus",
-    definition: "Broad agreement among specialists in a field.",
+    definition: "Being awake and aware, with experience from the inside, such as seeing, hearing, feeling pain, or thinking.",
   },
   {
     term: "consent",
-    definition: "Free agreement that can be refused without punishment.",
+    definition: "Freely given permission that can be withdrawn.",
   },
   {
-    term: "constants",
-    aliases: ["physical constants"],
-    definition: "Fixed numbers in physics, like the strength of gravity.",
-  },
-  {
-    term: "constructivism",
-    definition: "Building moral truth from rational agreement or human practice.",
+    term: "contentment",
+    definition: "Peaceful trust in God's provision in plenty and in need.",
   },
   {
     term: "contingent",
-    aliases: ["contingency"],
-    definition: "Able to not exist; depending on conditions beyond itself.",
+    definition: "Able not to exist; dependent on something else for existence.",
+  },
+  {
+    term: "convergence",
+    definition: "Independent lines of evidence pointing the same way.",
+  },
+  {
+    term: "corpus callosum",
+    definition: "The large bundle of fibres connecting the two cerebral hemispheres, sometimes cut to treat severe epilepsy.",
+  },
+  {
+    term: "corroboration",
+    definition: "Independent evidence that supports the same outline.",
   },
   {
     term: "cosmic microwave background",
-    definition: "Faint afterglow radiation from the early hot universe.",
+    definition: "Faint leftover radiation released when atoms first formed and light could travel freely.",
   },
   {
-    term: "counterfactual",
-    definition: "What would have happened if history had gone differently.",
+    term: "cosmological constant",
+    definition: "A term in physics linked to cosmic expansion and vacuum energy.",
   },
   {
-    term: "cover-up",
-    definition: "Hiding wrongdoing to protect people or reputation.",
+    term: "cosmology",
+    definition: "The study of the universe as a whole, including its expansion, contents, and early history.",
+  },
+  {
+    term: "covenant",
+    definition: "A binding promise that creates a lasting relationship, like marriage.",
+  },
+  {
+    term: "creation from nothing",
+    definition: "The Christian confession that God made all things without using pre-existing material.",
+  },
+  {
+    term: "creation out of nothing",
+    definition: "The confession that God made heaven and earth without needing material that existed before his creative act.",
+  },
+  {
+    term: "creed",
+    definition: "A short, memorised confession of faith, like 1 Corinthians 15.",
+  },
+  {
+    term: "Crusades",
+    definition: "Medieval military campaigns, beginning in 1095, when Western Christians fought to take and hold the Holy Land and other territories.",
   },
   {
     term: "cumulative case",
-    definition: "Many lines of support combined, like strands in a cable.",
+    definition: "Many lines of evidence woven into one argument.",
   },
   {
-    term: "Dao",
-    aliases: ["Tao"],
-    definition: "The Way, source and pattern of things in Taoism.",
+    term: "dark night of the soul",
+    definition: "A long season of felt spiritual darkness and dryness, named in Catholic spiritual writing.",
+  },
+  {
+    term: "Dead Sea Scrolls",
+    definition: "Ancient Jewish manuscripts found in caves near Qumran.",
+  },
+  {
+    term: "debrief",
+    definition: "Reviewing practice to learn what to keep and repair.",
+  },
+  {
+    term: "debunking argument",
+    definition: "An argument that a belief's origin shows the belief is not justified or reliable.",
   },
   {
     term: "deconstruction",
-    definition: "Taking apart inherited beliefs piece by piece to test what remains true.",
+    definition: "Dismantling inherited beliefs to examine what is true.",
   },
   {
-    term: "deduction",
-    definition: "Reasoning where the conclusion follows necessarily from premises.",
-  },
-  {
-    term: "defense",
-    units: ["logical-vs-evidential-evil", "free-will-soul-making-skeptical-theism", "natural-evil-animal-suffering-hell"],
-    definition: "A possible reason God might permit evil, not a claimed actual reason.",
+    term: "defence",
+    definition: "Showing God and evil are compatible, without claiming God's actual reasons.",
   },
   {
     term: "deliberate practice",
-    aliases: ["targeted practice"],
-    definition: "Effortful work on a named weakness with feedback and retry.",
+    definition: "Effortful practice on a specific weakness with feedback.",
   },
   {
-    term: "deuterocanonical books",
-    aliases: ["Apocrypha"],
-    definition: "Books in Catholic and Orthodox lists but not Protestant ones.",
+    term: "detraction",
+    definition: "Damaging another's reputation by revealing faults without need.",
   },
   {
-    term: "dictation",
-    definition: "Writers merely transcribing God's exact words.",
+    term: "deuterocanonical",
+    definition: "Additional Old Testament books received by Catholic and Orthodox churches.",
   },
   {
-    term: "disinhibition",
-    aliases: ["loosened restraint"],
-    definition: "Saying or doing online what restraint would stop face to face.",
+    term: "discernment",
+    definition: "Testing claims by Scripture and fruit.",
   },
   {
-    term: "disorientation",
-    definition: "A season when life no longer makes sense before God.",
+    term: "divine command",
+    definition: "The view that moral obligation comes from God's commands.",
   },
   {
-    term: "dualism",
-    definition: "The view that mind and body are distinct kinds of thing.",
+    term: "divine hiddenness",
+    definition: "God not being obvious, or seeming absent or silent, even to people who seek him.",
   },
   {
     term: "dukkha",
-    definition: "Suffering, pain, and deep unsatisfactoriness.",
-  },
-  {
-    term: "Ebionites",
-    definition: "Jewish Christians who kept Torah customs for centuries.",
+    definition: "Suffering or unsatisfactoriness of conditioned life.",
   },
   {
     term: "egalitarian",
-    definition: "Holding that women and men may hold the same church offices.",
+    definition: "Holding that all church office is open to women and men.",
+  },
+  {
+    term: "empty tomb",
+    definition: "Joseph's tomb found vacant on Easter morning, witnessed first by women.",
+  },
+  {
+    term: "enemy love",
+    definition: "Jesus' command to love, pray for, and do good to those who oppose or persecute us, rather than seeking revenge.",
+  },
+  {
+    term: "epistemic distance",
+    definition: "Room between a person and overwhelming certainty, so response is not forced.",
   },
   {
     term: "equivocation",
-    definition: "Shifting a word's meaning during an argument.",
+    definition: "Using one word in shifting senses inside an argument.",
   },
   {
-    term: "eternal conscious torment",
-    definition: "The traditional view that hell is endless conscious suffering.",
+    term: "essentially literal",
+    definition: "Translation keeping close to original wording and structure.",
   },
   {
-    term: "Euthyphro dilemma",
-    definition: "Is an act good because God commands it, or commanded because it is good?",
+    term: "eternal conscious punishment",
+    definition: "The historic teaching that the lost suffer conscious punishment without end.",
+  },
+  {
+    term: "evangelism",
+    definition: "Proclaiming the good news of Jesus Christ.",
   },
   {
     term: "evidential apologetics",
-    definition: "Starting with historical evidence, often about Jesus.",
+    definition: "Arguing directly from historical evidence for Christ.",
+  },
+  {
+    term: "evolution",
+    definition: "Inherited change in a population over generations; in textbook use, descent with modification from shared ancestors.",
   },
   {
     term: "exaltation",
-    definition: "Being raised to a high status.",
+    definition: "Latter-day Saint teaching on becoming like God.",
   },
   {
     term: "exclusivism",
-    definition: "View that one path is uniquely true or saving.",
+    definition: "The confession that salvation is through Christ alone.",
   },
   {
-    term: "eyewitness",
-    definition: "Someone who personally saw the events described.",
+    term: "exclusivity",
+    definition: "The Christian claim that Jesus is the only way to God.",
   },
   {
-    term: "fair restatement",
-    aliases: ["strongest fair form"],
-    definition: "Stating the other person's view in its strongest fair form, in words they would recognise, before answering.",
+    term: "exegesis",
+    definition: "Careful reading of a Bible passage in its context to hear what it actually says.",
+  },
+  {
+    term: "expanse",
+    definition: "The sky or firmament in Genesis 1:6-8, pictured in ancient cosmology as separating waters above from waters below.",
+  },
+  {
+    term: "fallacies",
+    definition: "Mistakes in reasoning, such as attacking a person instead of their argument.",
+  },
+  {
+    term: "fallacy",
+    definition: "Reasoning that fails to support its conclusion.",
   },
   {
     term: "false dilemma",
-    definition: "Forcing two choices when more options exist.",
+    definition: "Forcing two options when alternatives exist.",
   },
   {
     term: "feedback",
-    aliases: ["response for improvement"],
-    definition: "Information about performance that points to a next change.",
+    definition: "Specific correction aimed at a defined weakness.",
   },
   {
     term: "fine-tuning",
-    definition: "Laws and constants sitting in narrow ranges that permit life.",
+    definition: "Life-permitting values occupying a very small range of possible physics.",
   },
   {
-    term: "free will defense",
-    definition: "God permits chosen harm because real freedom is a great good.",
+    term: "firstfruits",
+    definition: "The first part of a harvest, guaranteeing the rest will follow.",
   },
   {
-    term: "fulfillment",
-    definition: "A later event or person completing an earlier pattern.",
+    term: "free-will defence",
+    definition: "God may permit evil because free creatures can misuse real freedom.",
   },
   {
-    term: "fundamentalism",
-    definition: "Rigid faith that resists questions, change, and outside correction.",
+    term: "fulfilment",
+    definition: "God bringing his earlier word to completion.",
   },
   {
-    term: "gender dysphoria",
-    definition: "Deep distress when a person's inner sense of gender and their body do not match.",
-  },
-  {
-    term: "gender identity",
-    definition: "A person's inner sense of their own gender, distinct from distress or treatment.",
+    term: "genetic ancestry",
+    definition: "Ancestry traced through DNA actually inherited from particular ancestors.",
   },
   {
     term: "genetic drift",
-    aliases: ["drift"],
-    definition: "Frequency change by sampling in populations.",
+    definition: "Change in trait or gene frequencies by chance, especially strong in small populations.",
+  },
+  {
+    term: "genetic fallacy",
+    definition: "Judging a claim true or false only because of where the claim or belief came from.",
   },
   {
     term: "genre",
-    definition: "The kind of writing a text is.",
+    definition: "A kind of writing with its own conventions.",
   },
   {
-    term: "Gentile",
-    definition: "A non-Jewish person.",
-  },
-  {
-    term: "Gospels",
-    definition: "The four New Testament books about Jesus: Matthew, Mark, Luke, and John.",
+    term: "gentleness",
+    definition: "Strength under control in speech; refusing contempt while holding truth.",
   },
   {
     term: "gospel",
-    aliases: ["good news"],
-    definition: "Good news of God's reconciliation and renewal through Jesus.",
+    definition: "Good news that Jesus died for sins and rose to reign and rescue.",
+  },
+  {
+    term: "gospels",
+    definition: "The four accounts of Jesus’ life, death, and resurrection: Matthew, Mark, Luke, and John.",
   },
   {
     term: "grace",
-    aliases: ["gift"],
-    definition: "God's favour given as gift, not earned as wages.",
-  },
-  {
-    term: "greater good",
-    definition: "A good important enough that permitting evil for it could be right.",
+    definition: "God's undeserved gift in Christ.",
   },
   {
     term: "grounding",
-    aliases: ["ground"],
     units: ["cosmological-arguments", "moral-argument-euthyphro", "consciousness-and-reason", "secular-naturalism-worldview", "morality-meaning-without-god"],
-    definition: "What makes something real or true at the deepest level.",
-  },
-  {
-    term: "harassment",
-    aliases: ["unwelcome conduct"],
-    definition: "Severe or repeated unwelcome conduct that harms a work setting.",
+    definition: "What makes something true or binding, not merely how we learn it.",
   },
   {
     term: "hard problem",
-    definition: "Why brain activity is accompanied by felt experience at all.",
+    definition: "Why physical processing is accompanied by felt experience.",
   },
   {
     term: "harmonization",
-    definition: "Fitting differing accounts into one combined story.",
+    definition: "Reconciling two accounts into one coherent picture.",
   },
   {
-    term: "hasty generalisation",
-    definition: "Judging a whole group from too few cases.",
+    term: "hell",
+    definition: "God's final judgment on unrepentant evil, taught by Jesus.",
+  },
+  {
+    term: "herem",
+    definition: "Devoting a city to destruction under God's judgment.",
   },
   {
     term: "hiddenness",
-    definition: "God seeming absent or unclear to people who seek.",
+    definition: "The question why God does not make his existence clearer to everyone.",
   },
   {
-    term: "hominin",
-    definition: "Humans and close extinct relatives.",
-  },
-  {
-    term: "household codes",
-    definition: "New Testament instructions for husbands, wives, children, slaves, and masters.",
+    term: "historicisation",
+    definition: "Turning a mythical figure into an earthly historical story.",
   },
   {
     term: "hyperbole",
-    definition: "Deliberate exaggeration for rhetorical effect.",
+    definition: "Deliberate exaggeration recognised by ancient hearers.",
+  },
+  {
+    term: "hypocrisy",
+    definition: "Claiming moral or religious standards while practising the opposite, especially to gain status or avoid accountability.",
   },
   {
     term: "idiom",
-    definition: "A phrase whose sense differs from its literal words.",
+    definition: "A phrase whose meaning is more than its words.",
   },
   {
     term: "idolatry",
-    definition: "Worshipping a made thing as if it were God.",
+    definition: "Worshipping something created, imagined, or desired in place of the living God.",
+  },
+  {
+    term: "illusion",
+    definition: "In Freud's use, a belief held because we wish it were true, not because evidence supports it.",
   },
   {
     term: "image of God",
-    aliases: ["imago Dei"],
-    definition: "Human dignity and calling reflecting God.",
+    definition: "Every person created in God's image, owed honor.",
   },
   {
     term: "immutability",
-    definition: "God does not change in nature or faithfulness.",
+    definition: "God's unchanging character and faithfulness.",
   },
   {
-    term: "impassibility",
-    aliases: ["unaffected"],
-    definition: "God is not involuntarily affected or overwhelmed by the world.",
+    term: "incarnation",
+    definition: "God the Son becoming truly human in Jesus.",
+  },
+  {
+    term: "inclusio",
+    definition: "A literary frame where a work begins and ends with the same witness or theme.",
   },
   {
     term: "inclusivism",
-    definition: "View that one path is fullest, others share real light.",
-  },
-  {
-    term: "induction",
-    definition: "Reasoning from observed cases to a probable pattern.",
+    definition: "The view that some may be saved through Christ without explicit faith in him.",
   },
   {
     term: "inerrancy",
-    definition: "Without error in what Scripture affirms.",
+    definition: "Scripture true in all it affirms, by its own conventions.",
   },
   {
     term: "inflation",
-    definition: "Proposed rapid expansion phase in the early universe.",
+    definition: "A proposed period of extremely rapid expansion in the very early universe.",
   },
   {
-    term: "inscription",
-    definition: "Writing carved or stamped on a hard surface.",
+    term: "Inquisition",
+    definition: "Church tribunals, most famously in Spain, that investigated suspected heresy and could imprison, torture, or hand people over for execution.",
   },
   {
     term: "inspiration",
-    definition: "God giving Scripture through human writers.",
+    definition: "God breathing out Scripture through human authors.",
   },
   {
-    term: "intellectual honesty",
-    definition: "Applying the same truth standards to your own side first.",
-  },
-  {
-    term: "intellectual humility",
-    definition: "Knowing your reasoning can err and reflecting when peers disagree.",
-  },
-  {
-    term: "intersex",
-    definition: "Born with sex traits that do not fit typical male or female patterns neatly.",
+    term: "isotope",
+    definition: "A form of an element with the same number of protons but a different number of neutrons; some isotopes decay over time.",
   },
   {
     term: "jargon",
-    aliases: ["insider words"],
-    definition: "Special words that block understanding when left undefined.",
-  },
-  {
-    term: "Joy",
-    units: ["desire-beauty-meaning-cumulative"],
-    definition: "Lewis's name for piercing longing no earthly good satisfies.",
-  },
-  {
-    term: "judgement",
-    aliases: ["wise choice in context"],
-    definition: "Choosing fitting words and actions when rules alone are not enough.",
-  },
-  {
-    term: "judgment",
-    units: ["natural-evil-animal-suffering-hell", "hinduism-karma-moksha", "hell-judgment-loving-god"],
-    definition: "God's final naming and answering of evil and good.",
-  },
-  {
-    term: "Junia",
-    definition: "A woman named in Romans 16 whose title, apostle or well known to the apostles, is disputed.",
+    definition: "Special words that confuse hearers who do not know them.",
   },
   {
     term: "just war",
-    definition: "Teaching that limits when and how a state may fight.",
+    definition: "A Christian tradition teaching that war may be permitted only for a just cause, by legitimate authority, as a last resort, and with strict limits.",
   },
   {
-    term: "justification",
-    aliases: ["put right with God"],
-    units: ["sharing-the-gospel-itself"],
-    definition: "God putting a person right with himself, forgiven and accepted; traditions explain its relation to renewal differently.",
+    term: "justifier",
+    definition: "God declaring sinners righteous through Christ, as in Romans 3.",
   },
   {
-    term: "Kalam",
-    definition: "The argument from a beginning of the universe to a cause of that beginning.",
+    term: "kalam",
+    definition: "Argument that whatever begins has a cause, applied to the universe.",
   },
   {
     term: "karma",
-    definition: "Action and intention bearing fruit, often across lives.",
-  },
-  {
-    term: "kenotic",
-    definition: "Speaking of the Son voluntarily limiting exercise of divine powers.",
-  },
-  {
-    term: "Lambda-CDM",
-    definition: "Standard cosmology model with dark energy and cold dark matter.",
+    definition: "Action and its returning consequences.",
   },
   {
     term: "lament",
-    definition: "Grief expressed honestly before God and others.",
+    definition: "Bringing grief and protest to God in prayer, as many psalms do.",
   },
   {
-    term: "li",
-    definition: "Ritual propriety ordering relationships in Confucian life.",
+    term: "law of nature",
+    definition: "A description of the regular way the physical world behaves, such as bodies falling under gravity.",
   },
   {
-    term: "Lord's day",
-    definition: "The early Christian name for Sunday assembly day.",
+    term: "Lord's Day",
+    definition: "Sunday, the first day, when Christians gather for the resurrection.",
   },
   {
-    term: "Manifestation",
-    units: ["survey-sikh-jain-bahai-daoist-confucian"],
-    definition: "Baha'i term for God's revealer in an age.",
+    term: "manifestation",
+    units: ["new-age-pluralism"],
+    definition: "Belief thoughts attract desired outcomes.",
   },
   {
     term: "manipulation",
-    definition: "Using pressure, crisis, or hidden conditions to control someone.",
+    definition: "Influencing by cunning or pressure rather than open truth.",
   },
   {
     term: "manuscript",
-    aliases: ["manuscripts"],
-    definition: "A handwritten copy of a text.",
+    definition: "A hand-written copy of a text, made before printing.",
+  },
+  {
+    term: "manuscripts",
+    definition: "Hand-written copies of a text, made before printing.",
+  },
+  {
+    term: "Marcion",
+    definition: "Second-century teacher who rejected the Old Testament and most of the New.",
   },
   {
     term: "Masoretic Text",
-    definition: "The carefully preserved standard Hebrew text.",
+    definition: "The Hebrew text preserved by Jewish scribes with vowel points and notes.",
   },
   {
-    term: "materialist",
-    definition: "Someone who holds that only physical things are real.",
+    term: "materialism",
+    definition: "The view that reality is ultimately physical matter and its processes.",
   },
   {
     term: "maximal greatness",
-    definition: "Perfect power, knowledge, and goodness in every possible world.",
+    definition: "Excellence in every possible world: power, knowledge, and goodness without rival.",
   },
   {
     term: "Messiah",
-    aliases: ["Christ"],
-    definition: "God's anointed deliverer; Christians confess Jesus as this Messiah.",
+    definition: "God's anointed king promised to Israel.",
+  },
+  {
+    term: "metaphysical naturalism",
+    definition: "The philosophical claim that nature is all there is, so no God or supernatural agent exists or acts.",
   },
   {
     term: "methodological naturalism",
-    definition: "Science testing natural causes only, by method.",
+    definition: "The working rule that science tests natural causes; it is a method, not by itself a claim that nature is all that exists.",
   },
   {
     term: "minimal facts",
-    definition: "Data claimed to be granted by nearly all scholars.",
+    definition: "Facts granted by scholars across the spectrum, used as shared starting ground.",
   },
   {
-    term: "modalism",
-    aliases: ["three masks"],
-    definition: "The rejected view that Father, Son, and Spirit are mere modes or masks.",
+    term: "minimalist",
+    definition: "A scholar who treats biblical history as mostly late invention.",
+  },
+  {
+    term: "miracle",
+    definition: "An extraordinary act of God in the world, beyond what natural causes alone would produce, often serving as a sign.",
+  },
+  {
+    term: "miracles",
+    definition: "Acts of God beyond the ordinary course of nature, such as Jesus’ resurrection.",
   },
   {
     term: "moksha",
@@ -569,320 +622,442 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
   },
   {
     term: "monotheism",
-    definition: "Belief that there is one God.",
+    definition: "Belief in one God, central to Judaism and Christianity.",
   },
   {
-    term: "moral evil",
-    definition: "Harm that comes from choices creatures make.",
-  },
-  {
-    term: "moral obligation",
-    definition: "The binding sense that something truly must or must not be done.",
+    term: "moral argument",
+    definition: "The argument that objective right and wrong point to God as their ground.",
   },
   {
     term: "moral realism",
-    aliases: ["realist"],
-    definition: "The view that moral truths are real, not mere preferences.",
+    definition: "The view that some moral claims are objectively true.",
+  },
+  {
+    term: "multiple attestation",
+    definition: "A claim appearing in several independent sources.",
   },
   {
     term: "multiverse",
-    aliases: ["many universes"],
-    definition: "The idea that countless universes exist with differing physics.",
+    definition: "A proposed ensemble of many universes with varied physics.",
+  },
+  {
+    term: "mutation",
+    definition: "A change in DNA sequence that can be inherited by offspring.",
+  },
+  {
+    term: "mythicism",
+    definition: "The claim Jesus never existed and was invented as a myth.",
   },
   {
     term: "natural evil",
-    definition: "Harm from disease, disaster, and other natural causes.",
-  },
-  {
-    term: "natural law",
-    definition: "Moral goods reason can discern in created human nature.",
+    definition: "Suffering from nature, such as disease and disaster, not directly chosen by humans.",
   },
   {
     term: "natural selection",
-    definition: "Helpful traits spreading because they aid reproduction.",
+    definition: "The process by which traits that help organisms survive and reproduce in an environment become more common.",
   },
   {
     term: "natural theology",
-    definition: "Reasoning about God from nature and reason.",
+    definition: "Reasoning about God from features of the created world.",
   },
   {
     term: "naturalism",
     units: ["secular-naturalism-worldview", "consciousness-and-reason"],
-    definition: "View that nature is all, or all explanation needs.",
+    definition: "The view that nature is all that exists.",
+  },
+  {
+    term: "naturalist",
+    definition: "Someone who holds that nature is all there is and nothing supernatural exists.",
   },
   {
     term: "nature",
     units: ["trinity-incarnation-coherence", "moral-argument-euthyphro", "divine-attributes-under-pressure"],
-    definition: "A what, the kind of being something is, divine or human.",
+    definition: "What something is; God is one divine nature.",
+  },
+  {
+    term: "near-death experience",
+    definition: "A reported experience during a life-threatening event, sometimes including light, peace, or seeming to leave the body.",
   },
   {
     term: "necessary being",
-    aliases: ["necessary ground"],
-    definition: "A being that cannot fail to exist and needs no outside support.",
+    definition: "A being who cannot fail to exist.",
   },
   {
-    term: "nihilism",
-    definition: "The view that life has no meaning or value at all.",
+    term: "necessary existence",
+    definition: "Existing in every possible world, unable not to exist.",
+  },
+  {
+    term: "new birth",
+    definition: "God giving a new heart and life by his Spirit.",
   },
   {
     term: "nirvana",
-    definition: "Awakening and release from craving and rebirth.",
+    definition: "Blowing out craving; release from rebirth.",
   },
   {
-    term: "nonreductive physicalism",
-    definition: "Persons are physical, yet mental life is real and not flatly reduced.",
+    term: "no-self",
+    definition: "No permanent self among changing aggregates.",
   },
   {
-    term: "nonresistant nonbelief",
-    definition: "Unbelief without a closed or resisting heart.",
+    term: "non-overlapping magisteria",
+    definition: "Stephen Jay Gould's phrase for separate domains: science for facts, religion for meaning and values.",
   },
   {
-    term: "nonviolence",
-    definition: "Refusing to use violence, as a matter of discipleship.",
+    term: "normativity",
+    definition: "The authority of ought: why a reason should move us to act.",
   },
   {
-    term: "objection",
-    definition: "A reason given against a belief or argument.",
-  },
-  {
-    term: "objective attractiveness",
-    definition: "Wolf's term for worth that does not depend only on feeling.",
+    term: "objective morality",
+    definition: "Right and wrong that hold whether people approve of them or not.",
   },
   {
     term: "obligation",
-    definition: "A real must, not merely a strong preference or feeling.",
-  },
-  {
-    term: "observer selection",
-    definition: "We could only find ourselves where observers are possible.",
+    definition: "Duty we owe, not merely what we prefer.",
   },
   {
     term: "omnipotence",
-    aliases: ["all-powerful"],
-    definition: "Maximal power over all logically possible acts.",
+    definition: "Power to do all logically possible things consistent with God's nature.",
   },
   {
     term: "omniscience",
-    aliases: ["all-knowing"],
-    definition: "Knowing all truths, with future free acts disputed.",
+    definition: "Knowing all truths.",
   },
   {
-    term: "ontological",
-    units: ["ontological-argument"],
-    definition: "About being itself; here, arguing from God's idea to God's existence.",
+    term: "one flesh",
+    definition: "The Genesis picture of husband and wife united as one in marriage.",
   },
   {
-    term: "ontological naturalism",
-    definition: "Claim that nature is all there is.",
+    term: "palliative care",
+    definition: "Care relieving suffering and supporting patients and families.",
   },
   {
-    term: "oscillation",
-    definition: "Grief swinging between facing loss and rebuilding daily life.",
+    term: "past-incomplete",
+    definition: "Unable to be extended endlessly into the past along the paths examined in a model.",
   },
   {
-    term: "panpsychism",
-    definition: "The view that experience runs through nature at a basic level.",
-  },
-  {
-    term: "parallel",
-    definition: "A similar story in another religion, claimed as a source.",
-  },
-  {
-    term: "paraphrase",
-    aliases: ["saying back"],
-    units: ["listening-questions-without-manipulation"],
-    definition: "Restating another person's meaning in your own words for checking.",
-  },
-  {
-    term: "parody",
-    definition: "A parallel argument meant to show the original proves too much.",
-  },
-  {
-    term: "parsimony",
-    definition: "Preferring simpler explanations when they explain equally well.",
-  },
-  {
-    term: "passion account",
-    definition: "The story of Jesus' arrest, trial, and crucifixion.",
+    term: "Pentecost",
+    definition: "The feast when the Holy Spirit fell and the church was born, Acts 2.",
   },
   {
     term: "person",
     units: ["trinity-incarnation-coherence", "latter-day-saints-jehovahs-witnesses"],
-    definition: "A who, a centre of awareness and relation, in this doctrine.",
+    definition: "Who someone is; Father, Son, and Spirit are three Persons.",
   },
   {
     term: "physicalism",
-    aliases: ["materialism"],
-    definition: "The view that reality is fundamentally physical or material.",
-  },
-  {
-    term: "plausibility",
-    definition: "How believable something feels within a given outlook.",
+    definition: "The view that everything real is physical, so mind must finally be explained in physical terms alone.",
   },
   {
     term: "pluralism",
-    definition: "View that religions are equally valid responses to one Reality.",
+    definition: "View that many religions equally respond to ultimate reality.",
   },
   {
     term: "polemic",
-    definition: "Writing that argues fiercely against an opposing view.",
-  },
-  {
-    term: "positive confession",
-    definition: "Speaking desired outcomes aloud as a means of obtaining them by faith.",
+    definition: "Strong, combative writing meant to attack a position and persuade readers.",
   },
   {
     term: "possible world",
-    definition: "A complete way things could be, used to test necessity and possibility.",
+    definition: "A complete way reality could be.",
   },
   {
-    term: "predicate",
-    definition: "A property said of something, like redness or heaviness.",
+    term: "postmillennial",
+    definition: "The view that the gospel gradually transforms society before Jesus returns.",
+  },
+  {
+    term: "premillennial",
+    definition: "The view that Jesus returns before a thousand-year reign on earth.",
   },
   {
     term: "premise",
-    definition: "A reason given in support of a conclusion.",
+    definition: "A reason offered in support of a conclusion.",
   },
   {
     term: "presence",
-    definition: "Staying with a sufferer in person, over time, without fixing.",
+    definition: "Showing up bodily, listening, and staying with a sufferer over time.",
+  },
+  {
+    term: "presuppositional",
+    definition: "An approach to apologetics that starts from the Christian worldview and shows other worldviews cannot account for reason, morality, or meaning on their own terms.",
   },
   {
     term: "presuppositional apologetics",
-    definition: "Starting by examining basic assumptions about reality and knowledge.",
+    definition: "Challenging starting assumptions and arguing the Christian worldview makes reason coherent.",
+  },
+  {
+    term: "presuppositions",
+    definition: "Starting assumptions a person brings before examining evidence.",
   },
   {
     term: "projection",
-    definition: "Putting human qualities onto God and worshipping the result.",
+    definition: "Taking human qualities or desires, enlarging them, and treating them as a god outside us.",
+  },
+  {
+    term: "properly basic",
+    definition: "Rationally held without argument, like belief in other minds.",
+  },
+  {
+    term: "prophecies",
+    definition: "Messages God gave through prophets, pointing ahead to his saving work.",
+  },
+  {
+    term: "prophecy",
+    definition: "God speaking through a prophet, often calling his people back and pointing ahead to his saving work.",
   },
   {
     term: "prophet",
-    definition: "A messenger who speaks God's word to people.",
+    definition: "A messenger who speaks God's word.",
   },
   {
-    term: "proselytism",
-    aliases: ["seeking converts"],
-    definition: "Trying to persuade someone to change religion, well or badly.",
+    term: "prudential",
+    definition: "Matters of wise application where faithful Christians may differ.",
   },
   {
-    term: "prosperity gospel",
-    aliases: ["health and wealth gospel"],
-    definition: "Teaching that believers have a right to health and wealth through confession and seed giving.",
+    term: "qualia",
+    definition: "The felt qualities of experience, like redness of red.",
   },
   {
-    term: "purgatory",
-    definition: "Catholic teaching of cleansing after death for those being saved.",
-  },
-  {
-    term: "Q",
-    definition: "A proposed lost sayings source used by Matthew and Luke.",
-  },
-  {
-    term: "quantum vacuum",
-    definition: "Lowest energy state with fields, laws, and potential.",
+    term: "qumran",
+    definition: "The site near the Dead Sea where the Dead Sea Scrolls were found.",
   },
   {
     term: "Qur'an",
-    aliases: ["Koran"],
-    definition: "Islam's scripture, received by Muslims as God's final revelation.",
+    definition: "Islam's holy book, recited revelation for Muslims.",
   },
   {
-    term: "reactance",
-    aliases: ["pushback"],
-    definition: "Anger or resistance when freedom feels threatened.",
+    term: "radiometric dating",
+    definition: "Measuring the age of rocks or meteorites from the decay of radioactive isotopes at known rates into stable products.",
   },
   {
-    term: "reception",
-    definition: "A community receiving and using a book as authority.",
+    term: "readiness",
+    definition: "Prepared willingness to answer with gentleness and respect.",
   },
   {
-    term: "reconciliation",
-    aliases: ["restored relationship"],
-    definition: "Estranged parties brought back into peace and right relation.",
+    term: "readiness potential",
+    definition: "A slow buildup of scalp electrical activity before a voluntary movement in laboratory tasks.",
   },
   {
-    term: "religious coping",
-    definition: "Ways faith is used to handle major stress, helpful or harmful.",
+    term: "rebirth",
+    definition: "Being born again into another life after death, in Hindu and Buddhist teaching.",
   },
   {
-    term: "religious struggle",
-    definition: "Distress involving God, religious people, morality, doubt, or meaning.",
+    term: "reconstruction",
+    definition: "Rebuilding faith centred on Christ after false assumptions fall.",
   },
   {
-    term: "ren",
-    definition: "Humaneness, the central Confucian virtue.",
+    term: "regeneration",
+    definition: "God giving new spiritual life; being born again.",
   },
   {
     term: "repentance",
-    definition: "Turning from harm and self-rule toward God and neighbour.",
+    definition: "Turning from sin and self-rule to trust and follow Jesus.",
   },
   {
-    term: "responsiveness",
-    aliases: ["answering the person"],
-    definition: "Showing that your reply follows what was actually said.",
-  },
-  {
-    term: "restitution",
-    definition: "Repairing harm, including repayment where possible.",
+    term: "resident aliens",
+    definition: "Christians living as citizens of heaven while serving their earthly city.",
   },
   {
     term: "resurrection",
-    definition: "Being raised bodily from death to new life.",
+    definition: "God raising Jesus bodily from the dead to new, unending life; the centre of Christian hope.",
   },
   {
-    term: "retribution logic",
-    definition: "The idea that suffering proves the sufferer's guilt.",
+    term: "retribution theology",
+    definition: "The false claim that suffering reliably proves the sufferer's sin.",
   },
   {
-    term: "retrieval",
-    aliases: ["recall practice"],
-    definition: "Bringing an answer to mind from memory to strengthen later recall.",
-  },
-  {
-    term: "revelation",
-    definition: "God making himself and his will known.",
-  },
-  {
-    term: "Sabbath",
-    definition: "The seventh day of rest commanded in Jewish Torah.",
-  },
-  {
-    term: "sacred certainty",
-    definition: "Being sure God approves, in a way that removes restraint.",
+    term: "rule of faith",
+    definition: "The early church's summary of apostolic teaching used to test writings.",
   },
   {
     term: "safeguarding",
-    definition: "Practices that protect children and vulnerable people from harm.",
+    definition: "Policies and actions that protect children and vulnerable adults, respond to concerns, and reduce opportunities for abuse.",
   },
   {
     term: "samsara",
-    definition: "The cycle of birth, death, and rebirth.",
+    definition: "Cycle of birth, death, and rebirth.",
+  },
+  {
+    term: "scapegoat",
+    definition: "A person or group blamed for a community's troubles so the community can feel united by expelling or harming them.",
+  },
+  {
+    term: "science",
+    definition: "Careful study of the natural world through observation, measurement, modelling, and testing.",
+  },
+  {
+    term: "scientific materialism",
+    definition: "The claim that matter and natural processes are all that exist.",
   },
   {
     term: "scientism",
-    aliases: ["scientific materialism"],
-    definition: "The claim that science is the only real knowledge.",
+    definition: "The added claim that only science gives real knowledge about reality.",
   },
   {
-    term: "secular age",
-    definition: "A time when belief is one option among many, not society's default.",
+    term: "secularism",
+    definition: "A view or policy that removes religion from public power; in its combative forms it actively suppresses religious communities.",
   },
   {
-    term: "seed giving",
-    aliases: ["sowing seed"],
-    definition: "Donating money in expectation of a multiplied financial or healing return.",
+    term: "sense of God",
+    definition: "Calvin's teaching that God implanted in every person some awareness of himself.",
   },
   {
     term: "Septuagint",
-    definition: "The ancient Greek translation of Hebrew Scripture.",
+    definition: "The ancient Greek translation of the Old Testament.",
+  },
+  {
+    term: "setting",
+    definition: "The place and relationships that shape how speech is heard.",
   },
   {
     term: "seva",
     definition: "Selfless service, central in Sikh life.",
   },
   {
-    term: "signpost",
-    definition: "Something pointing beyond itself, without proving what it points to.",
+    term: "sign",
+    definition: "In Scripture, a mighty act that points beyond itself to who God is and what he is doing.",
+  },
+  {
+    term: "simulation",
+    definition: "A practised conversation with a partner playing a role.",
+  },
+  {
+    term: "soul-making",
+    definition: "God forming mature character through free response to difficulty.",
+  },
+  {
+    term: "soundness",
+    definition: "Valid form with actually true premises.",
+  },
+  {
+    term: "spiritual abuse",
+    definition: "A pattern of coercive, controlling behaviour in a religious setting that harms a person's spiritual, emotional, or psychological wellbeing.",
+  },
+  {
+    term: "stele",
+    definition: "An inscribed stone slab set up as a monument.",
+  },
+  {
+    term: "straw man",
+    definition: "Distorting a view to attack it more easily.",
+  },
+  {
+    term: "summary",
+    definition: "Restating another person's point fairly in brief words.",
+  },
+  {
+    term: "synthesis",
+    definition: "Bringing parts together into a whole picture.",
+  },
+  {
+    term: "Tao",
+    definition: "The Way; ultimate harmony in Taoism.",
+  },
+  {
+    term: "telomere",
+    definition: "A protective repeated DNA sequence normally found at the ends of chromosomes.",
+  },
+  {
+    term: "tension",
+    definition: "An apparent conflict needing careful reading.",
+  },
+  {
+    term: "testimony",
+    definition: "Knowledge carried by witnesses' reports.",
+  },
+  {
+    term: "textual criticism",
+    definition: "Comparing copies to recover the earliest wording.",
+  },
+  {
+    term: "theocracy",
+    definition: "Rule by religious authorities claiming divine mandate.",
+  },
+  {
+    term: "theodicy",
+    definition: "An account of God's likely reasons for permitting evil.",
+  },
+  {
+    term: "theology of nature",
+    definition: "Rethinking Christian doctrine about creation in light of scientific knowledge.",
+  },
+  {
+    term: "theosis",
+    definition: "Orthodox teaching of sharing God's life by grace.",
+  },
+  {
+    term: "thought-for-thought",
+    definition: "Translation prioritising clear sense over exact wording.",
+  },
+  {
+    term: "trauma",
+    definition: "The lasting impact of overwhelming harm on body, mind, relationships, and sense of safety.",
+  },
+  {
+    term: "trilemma",
+    definition: "Lord, liar or lunatic: three options for Jesus' claims, useful within limits.",
+  },
+  {
+    term: "Trinity",
+    definition: "One God in three persons: Father, Son, Spirit.",
+  },
+  {
+    term: "typology",
+    definition: "A pattern in earlier Scripture brought to fullness in Christ.",
+  },
+  {
+    term: "uniform experience",
+    definition: "The consistent pattern of past experience that Hume appealed to against miracle reports.",
+  },
+  {
+    term: "universal restoration",
+    definition: "The hope that God will finally restore all persons.",
+  },
+  {
+    term: "validity",
+    definition: "The conclusion must follow if the premises are true.",
+  },
+  {
+    term: "variant",
+    definition: "A place where manuscripts differ in wording.",
+  },
+  {
+    term: "volitional doubt",
+    definition: "Doubt rooted in desires resisting belief, not only evidence.",
+  },
+  {
+    term: "warrant",
+    definition: "What makes a belief amount to knowledge, in Plantinga's usage.",
+  },
+  {
+    term: "whirlwind speeches",
+    definition: "God's answer to Job from the storm, displaying his wisdom and majesty.",
+  },
+  {
+    term: "witness",
+    units: ["scripture-ot-textual-history", "scripture-manuscripts-textual-criticism"],
+    definition: "A manuscript or translation that testifies to the text.",
+  },
+  {
+    term: "Word of Faith",
+    definition: "Movement emphasising positive confession to obtain health and wealth.",
+  },
+  {
+    term: "worldview",
+    definition: "The deep story through which a person interprets reality.",
+  },
+  {
+    term: "sound",
+    units: ["foundations-logic"],
+    definition: "Valid, with premises that are actually true.",
+  },
+  {
+    term: "defense",
+    units: ["logical-vs-evidential-evil", "free-will-soul-making-skeptical-theism", "natural-evil-animal-suffering-hell"],
+    definition: "A possible reason God might permit evil, not a claimed actual reason.",
+  },
+  {
+    term: "judgment",
+    units: ["natural-evil-animal-suffering-hell", "hinduism-karma-moksha", "hell-judgment-loving-god"],
+    definition: "God's final naming and answering of evil and good.",
   },
   {
     term: "simplicity",
@@ -891,197 +1066,258 @@ export const APOLOGETICS_GLOSSARY: GlossaryTerm[] = [
     definition: "God has no parts and is identical with his attributes.",
   },
   {
-    term: "simulation",
-    aliases: ["rehearsal"],
-    definition: "A practice conversation that imitates real pressure without real harm.",
+    term: "affirming",
+    units: ["sexuality-marriage-gender"],
+    definition: "Holding that faithful same-sex unions can be blessed by the church.",
   },
   {
-    term: "solidarity",
-    definition: "Standing with sufferers in their pain, not above it.",
+    term: "justification",
+    aliases: ["put right with God"],
+    units: ["sharing-the-gospel-itself"],
+    definition: "God putting a person right with himself, forgiven and accepted; traditions explain its relation to renewal differently.",
   },
   {
-    term: "soul making",
-    definition: "The idea that hardship can grow people toward maturity.",
+    term: "paraphrase",
+    aliases: ["saying back"],
+    units: ["listening-questions-without-manipulation"],
+    definition: "Restating another person's meaning in your own words for checking.",
   },
   {
-    term: "sound",
-    units: ["foundations-logic"],
-    definition: "Valid, with premises that are actually true.",
+    term: "ontological",
+    units: ["ontological-argument"],
+    definition: "About being itself; here, arguing from God's idea to God's existence.",
   },
   {
-    term: "spiritual abuse",
-    definition: "Coercive, controlling behavior in a religious context.",
+    term: "abiogenesis",
+    definition: "The proposed origin of living, reproducing systems from non-living chemistry.",
   },
   {
-    term: "spontaneous remission",
-    definition: "Improvement or recovery without clear treatment cause.",
+    term: "agency detection",
+    definition: "Our readiness to sense that a mind or agent is present and acting.",
   },
   {
-    term: "straw man",
-    definition: "Answering a weaker version of the other view.",
+    term: "analogical days",
+    definition: "The reading that the days are God's own workdays, patterned like human workdays without the text specifying their length.",
   },
   {
-    term: "superstition",
-    definition: "The Roman label for a religion they thought excessive and foreign.",
+    term: "celibacy",
+    definition: "Choosing not to marry or have sex, honoured in the New Testament.",
+  },
+  {
+    term: "Christian physicalism",
+    definition: "A Christian view that persons are spirited bodies without an added immaterial soul substance, while still confessing resurrection.",
+  },
+  {
+    term: "classical theism",
+    definition: "Teaching that God is the source of being itself, not a creature inside the universe.",
+  },
+  {
+    term: "codex",
+    definition: "An ancient book with pages, replacing the scroll.",
+  },
+  {
+    term: "cognitive science of religion",
+    definition: "The study of how ordinary mental processes shape religious belief and practice.",
+  },
+  {
+    term: "constructivism",
+    definition: "The view that moral authority is built by rational agency and its principles.",
+  },
+  {
+    term: "counterintuitive",
+    definition: "Breaking a few normal expectations, such as a person who passes through walls yet still thinks and speaks.",
+  },
+  {
+    term: "dialogue model",
+    definition: "The view that distinct inquiries can question and enrich each other.",
+  },
+  {
+    term: "divine simplicity",
+    definition: "God is not composed of parts; his attributes are one in him.",
+  },
+  {
+    term: "emergent dualism",
+    definition: "The view that a self arises from the brain's organisation yet is a real subject not reducible to neurons alone.",
+  },
+  {
+    term: "empirical",
+    definition: "Based on observation or experience, especially measurement and experiment.",
+  },
+  {
+    term: "Euthyphro dilemma",
+    definition: "Whether God commands good because it is good, or it is good because he commands it.",
+  },
+  {
+    term: "evidential argument",
+    definition: "An argument that some evidence makes a claim more or less reasonable to believe.",
+  },
+  {
+    term: "evidential problem of evil",
+    definition: "The claim that suffering we see makes God's existence unlikely.",
+  },
+  {
+    term: "falsifiable",
+    definition: "Able in principle to be shown false by some possible observation or test.",
+  },
+  {
+    term: "framework reading",
+    definition: "The reading that sees the week arranged in two matching sets of three days, forming then filling, as a patterned literary presentation.",
+  },
+  {
+    term: "functional or temple reading",
+    definition: "The reading that Genesis 1 chiefly orders creation as God's dwelling and assigns roles within it, ending in God's rest.",
+  },
+  {
+    term: "genealogical ancestry",
+    definition: "Ancestry traced through family-tree descent, including ancestors who may leave no detectable DNA in a descendant.",
+  },
+  {
+    term: "general revelation",
+    definition: "God making himself known through creation, conscience, and his ordering of the world.",
+  },
+  {
+    term: "God of the gaps",
+    definition: "Treating God merely as a plug for present ignorance rather than Lord of all reality.",
+  },
+  {
+    term: "greater good",
+    definition: "A good God brings from evil without calling evil itself good.",
+  },
+  {
+    term: "hylomorphism",
+    definition: "The view that a living person is matter formed by soul, so body and soul are principles of one nature.",
+  },
+  {
+    term: "hypostatic union",
+    definition: "Union of divine and human natures in one Person, Jesus Christ.",
+  },
+  {
+    term: "incidental mention",
+    definition: "A passing reference made for another purpose, often especially reliable.",
+  },
+  {
+    term: "inclusive counting",
+    definition: "Counting both endpoints, so part of a day counts as a day.",
+  },
+  {
+    term: "independence model",
+    definition: "The view that science and religion ask different questions and should keep apart.",
+  },
+  {
+    term: "infallibility",
+    definition: "Scripture unfailing in its purpose to teach and save.",
+  },
+  {
+    term: "integration model",
+    definition: "The view that science and faith should form one coherent account of reality.",
+  },
+  {
+    term: "Jubilee",
+    definition: "The fiftieth year in Leviticus 25, when Israelite servants went free and land returned.",
+  },
+  {
+    term: "kingdom of God",
+    definition: "God's reign breaking in through Jesus to restore creation.",
+  },
+  {
+    term: "logical problem of evil",
+    definition: "The claim that God and evil cannot both exist.",
+  },
+  {
+    term: "mandatory reporting",
+    definition: "A legal duty for certain people, and in some places everyone, to report suspected abuse to civil authorities.",
+  },
+  {
+    term: "mediated presence",
+    definition: "God making himself known through means such as Scripture, worship, and other people.",
+  },
+  {
+    term: "neural correlate",
+    definition: "Brain activity that reliably accompanies a mental state, without by itself proving the two are identical.",
+  },
+  {
+    term: "nonresistant nonbelief",
+    definition: "Not believing in God while not resisting God or a relationship with him.",
+  },
+  {
+    term: "pacifism",
+    definition: "The conviction that war and killing are always wrong for disciples of Jesus, who calls his followers to nonviolence.",
+  },
+  {
+    term: "polity",
+    definition: "How a church orders its ministry and government.",
+  },
+  {
+    term: "practical identity",
+    definition: "A description of yourself under which you value your life and choices.",
+  },
+  {
+    term: "presupposition",
+    definition: "A basic assumption held before argument begins.",
+  },
+  {
+    term: "progressive revelation",
+    definition: "God revealing his purposes gradually through Scripture, reaching fullness in Christ.",
+  },
+  {
+    term: "proof text",
+    definition: "A verse quoted in isolation to settle a point.",
+  },
+  {
+    term: "prosperity gospel",
+    definition: "Teaching that believers have a right to health and wealth through faith and giving.",
+  },
+  {
+    term: "redemptive movement",
+    definition: "Webb's term for Scripture planting seeds, like brotherhood, that grow beyond its ancient culture.",
+  },
+  {
+    term: "Reformed epistemology",
+    definition: "The view, associated with Plantinga, that belief in God can be properly basic and warranted without argument.",
+  },
+  {
+    term: "restitution",
+    definition: "Practical repair for harm, such as paying costs, restoring what was taken, or funding support.",
+  },
+  {
+    term: "seed faith",
+    definition: "Giving money expecting a guaranteed multiplied return from God.",
+  },
+  {
+    term: "skeptical theism",
+    definition: "Our sight of God's reasons is limited, so unseen reasons may exist.",
+  },
+  {
+    term: "substance dualism",
+    definition: "The view that body and soul are two distinct kinds of substance joined in one person.",
+  },
+  {
+    term: "Synoptic Gospels",
+    definition: "Matthew, Mark and Luke, which share much material and wording.",
   },
   {
     term: "Tanakh",
-    definition: "The Jewish name for the Hebrew Scriptures: Torah, Prophets, and Writings.",
+    definition: "The Hebrew Scriptures: Torah, Prophets, Writings.",
   },
   {
-    term: "teleological",
-    aliases: ["design argument"],
-    definition: "Reasoning from order or purpose in nature to a designer.",
+    term: "Testimonium Flavianum",
+    definition: "The longer Josephus passage about Jesus, partly altered by Christian copyists.",
   },
   {
-    term: "testimony",
-    definition: "Reports from other people used as evidence.",
+    term: "the absurd",
+    definition: "For Camus, the clash between human longing for meaning and a silent universe.",
   },
   {
-    term: "textual criticism",
-    definition: "Comparing copies to rebuild the earliest reachable text.",
+    term: "transcendence",
+    definition: "God's otherness as Creator, beyond and not contained by creation.",
   },
   {
-    term: "theodicy",
-    definition: "An attempt to state God's actual reasons for permitting evil.",
+    term: "universal reconciliation",
+    definition: "The view that all people will finally be saved and reconciled to God.",
   },
   {
-    term: "theology of nature",
-    definition: "Rethinking faith teaching in light of science.",
-  },
-  {
-    term: "Thomistic",
-    aliases: ["Five Ways"],
-    definition: "Aquinas's approach, asking what sustains things in existence now.",
-  },
-  {
-    term: "Torah",
-    definition: "God's teaching for Israel, especially the first five books.",
-  },
-  {
-    term: "tradition",
-    definition: "A handed-down pattern of teaching, worship, and practice.",
-  },
-  {
-    term: "trilemma",
-    definition: "Lewis's three options: liar, lunatic, or Lord.",
-  },
-  {
-    term: "Trinity",
-    definition: "One God in three persons: Father, Son, and Holy Spirit.",
-  },
-  {
-    term: "tritheism",
-    aliases: ["three gods"],
-    definition: "The rejected view that there are three separate gods.",
-  },
-  {
-    term: "uniform experience",
-    definition: "Vast regular experience grounding laws of nature.",
-  },
-  {
-    term: "universal salvation",
-    aliases: ["universalism"],
-    definition: "The view that all people will finally be saved.",
-  },
-  {
-    term: "valid",
-    definition: "The conclusion must follow if the premises are true.",
-  },
-  {
-    term: "variant",
-    definition: "A place where copies differ in wording.",
-  },
-  {
-    term: "vision theory",
-    definition: "The view that appearances were inner experiences, not a body.",
-  },
-  {
-    term: "witness",
-    units: ["scripture-ot-textual-history", "scripture-manuscripts-textual-criticism"],
-    definition: "An ancient copy or translation used as evidence.",
-  },
-  {
-    term: "Word of Faith",
-    definition: "A charismatic movement emphasizing confession, healing, and prosperity teaching.",
-  },
-  {
-    term: "worldview",
-    definition: "A basic picture of reality shaping what seems obvious and good.",
-  },
-  {
-    term: "ad hoc",
-    definition: "Made up on the spot just to save a claim, with no independent reason.",
-  },
-  {
-    term: "apophatic",
-    definition: "Speaking of God by saying what God is not, rather than what God is.",
-  },
-  {
-    term: "synthesis",
-    definition: "A combined account that brings several pieces of evidence together.",
-  },
-  {
-    term: "presuppositional",
-    aliases: ["presuppositions", "presupposition"],
-    definition: "Starting from basic beliefs about God and the world, then showing how they make sense of everything else.",
-  },
-  {
-    term: "fallacy",
-    aliases: ["fallacies"],
-    definition: "A mistake in reasoning that makes an argument weaker than it looks.",
-  },
-  {
-    term: "naturalist",
-    definition: "Someone who thinks nature is all that exists, with no God or supernatural.",
-  },
-  {
-    term: "moral argument",
-    definition: "An argument that right and wrong point to God as their source.",
-  },
-  {
-    term: "rebirth",
-    definition: "The belief that after death a person is born again into a new life.",
-  },
-  {
-    term: "hell",
-    definition: "In Christian teaching, final judgment and separation from God; Christians differ on its exact nature.",
-  },
-  {
-    term: "incarnation",
-    definition: "The Christian belief that God the Son became truly human in Jesus.",
-  },
-  {
-    term: "apostle",
-    aliases: ["apostles"],
-    definition: "One of Jesus' chosen messengers, sent to teach and witness.",
-  },
-  {
-    term: "prophecy",
-    aliases: ["prophecies"],
-    definition: "A message believed to come from God, sometimes about the future.",
-  },
-  {
-    term: "miracle",
-    aliases: ["miracles"],
-    definition: "An event that seems beyond natural explanation, often seen as God's action.",
-  },
-  {
-    term: "deuterocanonical",
-    aliases: ["deuterocanon"],
-    definition: "Describing books in Catholic and Orthodox Bibles that are not in the Protestant Old Testament.",
-  },
-  {
-    term: "exegesis",
-    definition: "Careful explanation of what a text meant in its original setting.",
-  },
-  {
-    term: "exclusivity",
-    definition: "The claim that one faith's account is true where rival accounts disagree.",
-  },
-  {
-    term: "apostolic",
-    definition: "Connected to Jesus' apostles and their teaching.",
+    term: "yom",
+    definition: "The Hebrew word translated day in Genesis 1; elsewhere in Scripture it can mean daylight, an ordinary day, or a longer period, which is why its sense here is argued from context.",
   },
 ]
 

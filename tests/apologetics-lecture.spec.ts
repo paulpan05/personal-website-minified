@@ -7,6 +7,7 @@ import {
 	apologeticsLectureFor,
 	danglingLectureTextErrors,
 	entryLandsNarration,
+	lectureSourceFingerprint,
 	numberToWords,
 	parseApologeticsLectureKey,
 	renderClaimReferences,
@@ -53,6 +54,17 @@ test("lecture manifest covers every unit with measured media", () => {
 	}
 });
 
+test("lecture manifest fingerprint matches current source text (no derivative drift)", () => {
+	for (const unit of APOLOGETICS_UNITS) {
+		const entry = apologeticsLectureFor(unit.id)!;
+		expect(entry.sourceHash, unit.id).toBe(lectureSourceFingerprint(unit));
+	}
+	// Mutation control: one changed word must change the fingerprint.
+	const unit = APOLOGETICS_UNITS[0];
+	const mutated = { ...unit, summary: `${unit.summary} changed` };
+	expect(lectureSourceFingerprint(mutated)).not.toBe(lectureSourceFingerprint(unit));
+});
+
 test("entry-lands narration speaks caution headings; manifest is new-format", () => {
 	for (const unit of APOLOGETICS_UNITS) {
 		const narration = entryLandsNarration(unit.entry!);
@@ -74,6 +86,47 @@ test("entry-lands narration speaks caution headings; manifest is new-format", ()
 		expect(titles, entry.unitId).toContain("What your friend might say");
 		expect(titles, entry.unitId).toContain("Where this lands");
 	}
+	// No claim-status label suffixes in chapter titles (label
+	// system removed Dec 30, 2026): no badge text may ride along
+	// in the manifest.
+	for (const entry of APOLOGETICS_LECTURE_MANIFEST) {
+		for (const chapter of entry.chapters) {
+			expect(chapter.title, entry.unitId).not.toMatch(
+				/[\u00b7\u2014\u2013-]\s*(broadly agreed|majority view|disputed|framing|settled|contested|majority)\s*$/i,
+			);
+			expect(chapter.title, entry.unitId).not.toMatch(
+				/\b(broadly agreed|majority view)\b/i,
+			);
+		}
+	}
+});
+
+test("lecture generator: disclosure, positive case first, spoken connections/bibliography", () => {
+	// The generator is a script, not an importable module; pin
+	// its audit-fix contract in source (generated-output counts
+	// are verified by running it for all units). Disclosure on
+	// the title slide and as closing narration, biblical case
+	// and evidence before objections, no universal boilerplate
+	// roadmap, connections as complete sentences, bibliography
+	// metadata kept on the slide instead of spoken.
+	const src = readFileSync(
+		"scripts/apologetics-lecture-scripts.mjs",
+		"utf8",
+	);
+	expect(src).toContain(
+		"This lecture was AI-drafted under stated criteria and is not yet owner-reviewed.",
+	);
+	expect(src).not.toContain("Here is the short version first");
+	const order = src.slice(src.indexOf("LECTURE_SECTION_ORDER"));
+	expect(order.indexOf("'biblical-case'")).toBeLessThan(
+		order.indexOf("'objection'"),
+	);
+	expect(order.indexOf("'evidence'")).toBeLessThan(
+		order.indexOf("'objection'"),
+	);
+	expect(src).toContain("One connection starts with this claim:");
+	expect(src).toContain("spokenBibliography");
+	expect(src).not.toContain("asSentence(`${clean(c.from)} to");
 });
 
 test("lecture key whitelist: manifest units and lecture files only", () => {
@@ -84,7 +137,7 @@ test("lecture key whitelist: manifest units and lecture files only", () => {
 			"lecture-transcript.md",
 		] as const) {
 			const parsed = parseApologeticsLectureKey(entry.unitId, file);
-			expect(parsed?.key).toBe(`apologetics-v2/${entry.unitId}/${file}`);
+			expect(parsed?.key).toBe(`apologetics-v3/${entry.unitId}/${file}`);
 		}
 		// Standalone audio was removed; it must not resolve.
 		for (const file of ["audio.mp3", "transcript.txt"]) {
