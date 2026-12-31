@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-	AGENT_DISCLOSURE,
 	SERIES_DEK,
 	SERIES_PUBLISHED_LABEL,
 	SERIES_TITLE,
@@ -20,8 +19,7 @@ import {
 } from "@/lib/study/hosts";
 
 // Writing surfaces: series index + published anchor/deep-dive
-// articles (Dec 30, 2026; AI-drafted at the owner's direction,
-// disclosure on every page — see src/lib/writing/series.ts). Links
+// articles (Dec 30, 2026). Links
 // are host-derived: `/` + `/<slug>` on writing hosts,
 // `/writing` + `/writing/<slug>` on dev/preview hosts.
 
@@ -64,15 +62,6 @@ function Paragraph({
 					</Link>
 				);
 			})}
-		</p>
-	);
-}
-
-/** The one identical disclosure, on the index and every piece. */
-function Disclosure() {
-	return (
-		<p className="writing-disclosure" role="note">
-			{AGENT_DISCLOSURE}
 		</p>
 	);
 }
@@ -135,7 +124,6 @@ export function WritingIndex({ host }: { host: string }) {
 						deep-dives) · published {SERIES_PUBLISHED_LABEL}
 					</p>
 				</header>
-				<Disclosure />
 				<section aria-labelledby="writing-anchor-heading">
 					<h2 id="writing-anchor-heading">Start here</h2>
 					<ul className="writing-piece-list">
@@ -223,7 +211,6 @@ export function WritingArticle({
 					<h1>{piece.title}</h1>
 					<p>{piece.oneLiner}</p>
 				</header>
-				<Disclosure />
 				<nav className="writing-toc" aria-label="On this page">
 					<p className="writing-meta">On this page</p>
 					<ul>
@@ -387,7 +374,7 @@ export function WritingPrivacy({ host }: { host: string }) {
 						The site itself adds no advertising and no analytics
 						scripts of its own, and does not sell personal data.
 						Cloudflare&apos;s edge adds the scripts described below,
-						including a web-analytics beacon.
+						which may include a web-analytics beacon.
 					</p>
 				</section>
 				<section className="writing-section">

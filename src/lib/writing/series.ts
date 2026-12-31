@@ -3,9 +3,7 @@
 // Published December 30, 2026. The owner directed the agent to
 // write and publish the series in his voice ("write for me and
 // publish for me in my voice", Dec 30, 2026) and approved
-// publication; the disclosure below states that plainly on every
-// piece and the index. Nothing here claims the owner hand-wrote
-// it. Facts are grounded in the owner's record; unsettled items
+// publication. Facts are grounded in the owner's record; unsettled items
 // (the deleted project's contents/recoverability, the 24 DSA
 // bullets) are hedged in the prose, not asserted.
 //
@@ -51,13 +49,6 @@ export const SERIES_DEK =
 
 export const SERIES_PUBLISHED_LABEL = "December 30, 2026";
 
-/**
- * One identical disclosure on the index and every piece: AI
- * drafted at the owner's direction, published with his approval,
- * free-access/dogfooder status stated plainly.
- */
-export const AGENT_DISCLOSURE =
-	"Disclosure: AI drafted this series on December 30, 2026, from my outlines and notes, at my direction, and I approved publishing it. Muse is the personal agent discussed here. I have free access to Muse as a dogfooder — I use it while it is still being developed — which affects how much work I commission.";
 
 export const WRITING_PIECES: WritingPiece[] = [
 

@@ -33,7 +33,7 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			label: "Etch",
 			href: site.etchHref,
 			blurb:
-				"Visual microlearning: short card lessons and a daily quiz across finance, philosophy, psychology, history, and science.",
+				"Visual microlearning: short card lessons and a daily quiz across finance, philosophy, psychology, history, science, and internet & computing.",
 			audience: "For two-minute daily learning.",
 		},
 		{
