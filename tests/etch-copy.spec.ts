@@ -205,3 +205,44 @@ test("Etch citation labels spell out encyclopedia shorthand", () => {
 		expect(entry!.shortLabel, id).not.toMatch(/^(SEP|IEP)\b/);
 	}
 });
+
+test("no review-pending disclosure in Etch content, UI, or docs", async () => {
+	// Owner approved all needs-review disclosures Dec 31, 2026;
+	// Etch content stands as reviewed. Inventory found zero such
+	// disclosures in Etch scope; this gate keeps it that way.
+	const { readdirSync, readFileSync, statSync } = await import("node:fs");
+	const { join } = await import("node:path");
+	const REVIEW_PENDING =
+		/not yet (owner-)?reviewed|awaiting (owner )?review|needs review|review pending|pending review|unreviewed|not reviewed|review-pending/i;
+	// Mutation: the gate pattern must catch known-bad phrasing.
+	for (const bad of [
+		"AI-drafted, not yet owner-reviewed.",
+		"awaiting owner review",
+		"needs review before publication",
+		"review pending",
+		"unreviewed draft",
+	]) {
+		expect(bad).toMatch(REVIEW_PENDING);
+	}
+	const roots = [
+		"src/lib/big-ideas",
+		"src/components/Etch",
+		"src/app/etch",
+		"docs/etch.md",
+	];
+	const files: string[] = [];
+	const walk = (p: string) => {
+		if (statSync(p).isDirectory()) {
+			for (const e of readdirSync(p)) walk(join(p, e));
+		} else if (/\.(ts|tsx|md)$/.test(p)) files.push(p);
+	};
+	for (const r of roots) walk(r);
+	expect(files.length).toBeGreaterThan(0);
+	for (const f of files) {
+		expect(readFileSync(f, "utf8"), f).not.toMatch(REVIEW_PENDING);
+	}
+	// Rendered registry strings (cards/quiz) carry none either.
+	for (const lesson of BIG_IDEAS_LESSONS) {
+		expect(JSON.stringify(lesson), lesson.id).not.toMatch(REVIEW_PENDING);
+	}
+});
