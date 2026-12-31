@@ -1,0 +1,776 @@
+{
+ "id": "AS86",
+ "slug": "lambdacdm-h0-tension",
+ "title": "LambdaCDM parameters and the H0 tension, both chains",
+ "half": "astronomy",
+ "sectionId": "astronomy-h",
+ "sectionTitle": "Cosmology",
+ "prereqs": [
+  "AS12",
+  "AS81",
+  "AS85"
+ ],
+ "accelerated": false,
+ "hours": 3.5,
+ "question": "Why do early-universe and local measurements of the expansion rate disagree, and what would resolve the disagreement?",
+ "summary": "The microwave background, interpreted inside LambdaCDM, infers H0 near 67 km/s/Mpc, while the local distance ladder measures near 73. Both chains are laid out with their error budgets, and neither is declared the winner.",
+ "entry": {
+  "invitation": "Two careful ways of measuring how fast the universe expands give answers about 8 percent apart, each claiming precision near 1 percent. That mismatch is one of the sharpest open problems in cosmology.",
+  "whyItMatters": "H0 sets the age and size scales of the universe and anchors every extragalactic distance. If the gap is a systematic error, finding it sharpens all of cosmology; if it is new physics, it points to something missing in the standard model.",
+  "shortAnswer": "The two numbers are not measured the same way. The Planck satellite mapped microwave-background fluctuations whose angular scale depends on the sound horizon at recombination and the distance to that epoch; fitting flat LambdaCDM to those maps infers H0 equals 67.4 plus or minus 0.5 kilometres per second per megaparsec. That is a model-dependent inference, not a direct local measurement. The local chain instead calibrates Cepheid variable stars with geometric parallaxes and eclipsing binaries, uses them to fix Type Ia supernova luminosities in nearby galaxies, then reads H0 from supernovae in the smooth Hubble flow; the SH0ES team reported 73.0 plus or minus 1.0 in 2022. The difference is about five times the combined uncertainty if both error budgets are complete and Gaussian. Independent routes such as tip-of-the-red-giant-branch distances, gravitational-wave sirens, and time-delay lenses land in between or scatter; DESI baryon acoustic oscillations with nucleosynthesis calibration land near the early value, while JWST near-infrared Cepheid photometry cross-checks the local crowding corrections without removing the gap, so neither side has yet been adjudicated away. Proposed resolutions range from unrecognised calibration systematics to early dark energy or extra radiation, each of which must also fit the rest of the cosmological data.",
+  "canSay": [
+   "Planck infers 67.4 ± 0.5 km/s/Mpc inside flat ΛCDM; it is not a direct local reading.",
+   "The local Cepheid-supernova ladder reports about 73 ± 1 km/s/Mpc.",
+   "The gap is roughly 5σ if both error budgets are complete."
+  ],
+  "shouldNotClaim": [
+   "Do not present either chain as simply wrong without evidence.",
+   "Do not quote the Planck value without its model dependence.",
+   "Do not average the two values and call the tension resolved."
+  ],
+  "whereThisLands": "Both chains are internally careful and externally checked; the honest position is that something in the assumptions, calibrations, or model is incomplete, and discriminating tests are still accumulating."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Planck 2018 data fitted with flat ΛCDM infer H₀ = 67.4 ± 0.5 km/s/Mpc, a model-dependent inference from the early universe."
+  },
+  {
+   "id": "C02",
+   "claim": "The local distance ladder using Cepheids and Type Ia supernovae reported H₀ ≈ 73.0 ± 1.0 km/s/Mpc (SH0ES, 2022)."
+  },
+  {
+   "id": "C03",
+   "claim": "The two values differ by about 5.6 km/s/Mpc, roughly five times the combined quoted uncertainty."
+  },
+  {
+   "id": "C04",
+   "claim": "The early-universe inference hinges on the sound horizon at recombination, set by pre-recombination physics including the radiation content."
+  },
+  {
+   "id": "C05",
+   "claim": "The local chain rests on geometric anchors, Cepheid period-luminosity calibration, supernova standardisation, and Hubble-flow recession velocities."
+  },
+  {
+   "id": "C06",
+   "claim": "Tip-of-the-red-giant-branch, maser, lensing time-delay, and gravitational-wave siren routes give partly independent H₀ checks."
+  },
+  {
+   "id": "C07",
+   "claim": "Crowding and metallicity in Cepheid photometry and supernova calibration are leading local-chain systematics under scrutiny."
+  },
+  {
+   "id": "C08",
+   "claim": "Early dark energy or extra relativistic species can shrink the sound horizon and raise the inferred early-universe H₀, but face other constraints."
+  },
+  {
+   "id": "C09",
+   "claim": "BAO plus big-bang nucleosynthesis form an inverse distance ladder that constrains H₀ without the local Cepheid calibration."
+  },
+  {
+   "id": "C10",
+   "claim": "No resolution is established; new physics, systematics, or both remain live possibilities as of the mid-2020s."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Two different kinds of measurement",
+   "bullets": [
+    {
+     "text": "The microwave background measures an angle: the acoustic peak scale is the sound horizon at recombination divided by the angular-diameter distance to redshift about 1090. Given the physical matter and baryon densities from peak heights, flat LambdaCDM turns that angle into an expansion rate today, which is why the Planck value is an inference inside a model.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "base-LambdaCDM parameter inference"
+      }
+     ]
+    },
+    {
+     "text": "The sound horizon is how far sound waves in the photon-baryon plasma travelled before recombination, about 147 megaparsecs comoving. It depends on the expansion rate before recombination, hence on radiation density and any early dark energy, and on the baryon-to-photon ratio that sets the sound speed through the epoch.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on recombination and the sound horizon"
+      }
+     ]
+    },
+    {
+     "text": "The local chain is a ladder of calibrations: geometric distances from parallaxes, detached eclipsing binaries, and masers fix Cepheid luminosities; Cepheids in supernova host galaxies fix Type Ia peak luminosities; Hubble-flow supernovae with recession velocities then give H nought directly as velocity over distance, with peculiar velocities corrected.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on the distance ladder"
+      }
+     ]
+    },
+    {
+     "text": "Because the two chains share almost no instruments, calibrators, or assumptions, a persistent disagreement localises the problem to either an unrecognised systematic in one chain or physics missing from the model used to interpret the other. That independence is what makes the tension informative rather than merely embarrassing for the field.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on the Hubble tension"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "The numbers and their budgets",
+   "bullets": [
+    {
+     "text": "Planck 2018 temperature, polarisation, and lensing data under flat LambdaCDM give H nought 67.4 plus or minus 0.5 kilometres per second per megaparsec, under one percent precision. Adding BAO data tightens related parameters but leaves the inferred value near 68, so the early-universe side is not driven by one data subset alone.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "parameter tables, TT,TE,EE+lowE+lensing"
+      }
+     ]
+    },
+    {
+     "text": "The SH0ES programme reported 73.0 plus or minus 1.0 kilometres per second per megaparsec in 2022 from 42 Type Ia supernovae in 37 host galaxies with Cepheid distances. Its error budget is dominated by the supernova Hubble-flow sample and Cepheid calibration terms, each at the one to two percent level, added with covariances between rungs.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on local H0 measurements"
+      }
+     ]
+    },
+    {
+     "text": "Subtracting gives 5.6 kilometres per second per megaparsec against a combined uncertainty near 1.15, about 4.9 standard deviations if errors are Gaussian and complete. That arithmetic is only as trustworthy as the budgets: a single underestimated systematic at the few-percent level in either chain would dissolve the formal significance.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "ch. on measuring H0"
+      }
+     ]
+    },
+    {
+     "text": "Independent local routes scatter around the gap: tip-of-the-red-giant-branch calibrations have tended to give values near 70, megamaser distances near 73 with larger errors, and gravitational-wave standard sirens still carry tens-of-percent uncertainties per event. None yet has the precision and independence to settle which chain is biased.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on H0 determinations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Where the leverage sits",
+   "bullets": [
+    {
+     "text": "The acoustic angle is measured to about 0.03 percent, so raising the early inference from 67.4 to 73 at fixed angle requires shrinking the sound horizon by roughly 8 percent, about 12 megaparsecs. Any early-universe fix must remove that much sound travel without spoiling the peak-height ratios that fix baryon and matter densities.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "acoustic scale and parameter degeneracies"
+      }
+     ]
+    },
+    {
+     "text": "On the local side, an 8 percent H nought shift corresponds to about 0.17 magnitudes in the distance modulus calibration. Cepheid crowding by unresolved stars, metallicity dependence of the period-luminosity relation, and photometric zero-points are all scrutinised at the few-hundredths-of-a-magnitude level because several such terms could add toward that scale.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on Cepheids and distance calibration"
+      }
+     ]
+    },
+    {
+     "text": "The inverse distance ladder combines BAO distances, including DESI measurements released from 2024, with a sound-horizon calibration from big-bang nucleosynthesis baryon density instead of the microwave background. DESI BAO with that calibration gives H nought near 68.5, close to the Planck value, which means the disagreement is between the local ladder and the sound-horizon scale generally, not with one satellite's analysis choices.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on BAO and inverse distance ladder"
+      }
+     ]
+    },
+    {
+     "text": "Time-delay lensing measures H nought from the delay between lensed quasar images, currently near 73 with several-percent uncertainty dominated by lens mass modelling and line-of-sight structure. Its systematics share nothing with Cepheids, so improved lens samples are a genuinely discriminating check rather than another rung of the same ladder.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on strong lensing cosmography"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Candidate resolutions, none established",
+   "bullets": [
+    {
+     "text": "Early dark energy, a component contributing roughly ten percent of the density shortly before recombination then diluting away, shrinks the sound horizon in the right direction. It also perturbs peak heights and polarisation, and fits that ease the tension tend to worsen other data or require tuned potentials, so it remains a hypothesis under test.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on early dark energy"
+      }
+     ]
+    },
+    {
+     "text": "Extra relativistic species, parametrised by the effective number N effective above the standard 3.044, speed early expansion and shrink the sound horizon. Microwave-background damping tails and nucleosynthesis light-element yields constrain that route tightly, allowing only part of the needed shift before conflicting with measured helium and deuterium abundances.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on relativistic species"
+      }
+     ]
+    },
+    {
+     "text": "Systematic explanations face their own burden: the local value has survived instrument changes, blinded analyses, alternative calibrators, and JWST near-infrared Cepheid cross-checks that found no crowding offset large enough to close the gap, while the early value is corroborated by BAO plus nucleosynthesis. A resolution claiming one side is simply mistaken must name the specific bias and show it at the required size.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "ch. on the Hubble tension"
+      }
+     ]
+    },
+    {
+     "text": "As of the mid-2020s the responsible summary is conditional: if both budgets are complete, flat LambdaCDM with standard early physics is in roughly five-sigma trouble; if not, the missing term is at the several-percent level in a precision chain. Either outcome is a measurement result worth having, and neither is yet established.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on the Hubble tension"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "H0 determinations with error bars",
+   "kind": "plot",
+   "spec": "x: H0 (km/s/Mpc) 62 to 78; y: method rows: Planck 2018 LambdaCDM 67.4±0.5, DESI BAO+BBN inverse ladder about 68.5±0.8, TRGB about 70±1.5, time-delay lenses about 73±3, SH0ES 2022 73.0±1.0, GW sirens broad band; horizontal 1-sigma error bars; annotate early vs local groupings; values labelled as of their cited releases.",
+   "alt": "Early-universe inferences cluster near 67-68 and local ladders near 73, with independent routes in between."
+  },
+  {
+   "id": "d2",
+   "title": "Sound-horizon leverage",
+   "kind": "plot",
+   "spec": "x: fractional change in sound horizon r_s from -12% to +2%; y: inferred H0 (km/s/Mpc) 64 to 76 computed as 67.4/(1+delta) at fixed acoustic angle; mark delta=0 (67.4) and delta=-8% (about 73); shade region excluded by peak-height fits qualitatively.",
+   "alt": "Raising the early H0 to the local value requires shrinking the sound horizon by about 8 percent."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Tension arithmetic and sound-horizon leverage",
+  "code": "import numpy as np\n\nearly, early_err = 67.4, 0.5     # Planck 2018, flat LambdaCDM\nlocal, local_err = 73.04, 1.04   # SH0ES 2022 ladder\n\ndiff = local - early\nsigma = diff / np.hypot(early_err, local_err)\nprint(f\"difference = {diff:.2f} km/s/Mpc\")\nprint(f\"formal significance = {sigma:.2f} sigma (if budgets complete)\")\n# At fixed acoustic angle, inferred H0 scales as 1/r_s:\nprint(f\"sound-horizon shrink needed: {100*(1-early/local):.1f} percent\")\nprint(f\"equivalent distance-modulus shift: {5*np.log10(local/early):.3f} mag\")",
+  "explanation": "The same 8 percent gap expressed three ways: formal sigma, required sound-horizon change, and required magnitude-calibration shift. Each framing tells a different community how big its fix must be."
+ },
+ "practice": {
+  "title": "Quantify the tension",
+  "prompt": "Given early inference 67.4 ± 0.5 km/s/Mpc and local measurement 73.04 ± 1.04 km/s/Mpc, assuming independent Gaussian errors, compute the significance of the difference in standard deviations. State the assumption that makes this number meaningful.",
+  "checker": {
+   "type": "numeric",
+   "expected": 4.89,
+   "tolerance": 0.15,
+   "unit": "sigma"
+  },
+  "rubric": [
+   "Difference is 5.64 km/s/Mpc",
+   "Errors combined in quadrature, about 1.15 km/s/Mpc",
+   "Significance near 4.9 sigma",
+   "Notes validity requires complete, Gaussian error budgets"
+  ],
+  "solution": "Difference 73.04-67.4=5.64; combined error sqrt(0.5^2+1.04^2)=1.15; ratio 4.9 sigma. This is meaningful only if both budgets include all systematics and errors are near-Gaussian; an unrecognised few-percent systematic would reduce it."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Planck 2018 H₀ under flat ΛCDM?",
+   "back": "67.4 ± 0.5 km/s/Mpc, a model-dependent early-universe inference.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "planck-2018-vi",
+     "locator": "base-LambdaCDM parameter tables"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "SH0ES 2022 local H₀?",
+   "back": "73.0 ± 1.0 km/s/Mpc from Cepheids calibrating Type Ia supernovae.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on local H0 measurements"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Formal significance of the gap?",
+   "back": "About 4.9σ if both error budgets are complete and Gaussian.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "ch. on measuring H0"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "What sets the sound horizon?",
+   "back": "Sound travel in the photon-baryon plasma before recombination; about 147 Mpc.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on recombination and the sound horizon"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Name the local ladder rungs.",
+   "back": "Geometric anchors → Cepheids → supernova luminosities → Hubble-flow supernovae.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on the distance ladder"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Name two independent H₀ routes.",
+   "back": "TRGB distances, megamasers, time-delay lenses, gravitational-wave sirens.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on H0 determinations"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Leading Cepheid systematics?",
+   "back": "Crowding by unresolved stars, metallicity dependence, photometric zero-points.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on Cepheids and distance calibration"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How does early dark energy help?",
+   "back": "It shrinks the sound horizon, raising inferred H₀ at fixed acoustic angle.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on early dark energy"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What is the inverse distance ladder?",
+   "back": "BAO distances calibrated by BBN baryon density, bypassing Cepheids.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on BAO and inverse distance ladder"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Established resolution as of mid-2020s?",
+   "back": "None; systematics, new physics, or both remain possible.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on the Hubble tension"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "The Planck H₀ value is best described as:",
+   "options": [
+    "a direct local measurement using Cepheid stars",
+    "a laboratory determination of the expansion rate",
+    "an inference inside flat ΛCDM from early data",
+    "a count of galaxies inside a fixed volume"
+   ],
+   "answerIndex": 2,
+   "explanation": "It comes from fitting the model to microwave-background maps.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "planck-2018-vi",
+     "locator": "base-LambdaCDM parameter inference"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "To raise the early inference to 73 at fixed acoustic angle, the sound horizon must:",
+   "options": [
+    "shrink by roughly 8 percent",
+    "stay fixed while matter density doubles",
+    "shrink by roughly 0.08 percent",
+    "grow by roughly 8 percent"
+   ],
+   "answerIndex": 0,
+   "explanation": "Inferred H₀ scales inversely with the sound horizon.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "planck-2018-vi",
+     "locator": "acoustic scale and parameter degeneracies"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "An 8 percent local H₀ error corresponds to a distance-modulus shift of about:",
+   "options": [
+    "1.70 magnitudes",
+    "0.02 magnitudes",
+    "0.80 magnitudes",
+    "0.17 magnitudes"
+   ],
+   "answerIndex": 3,
+   "explanation": "Five times log base ten of 1.08 is about 0.17.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on Cepheids and distance calibration"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "The inverse distance ladder calibrates BAO using:",
+   "options": [
+    "Cepheid period-luminosity relations",
+    "baryon density from nucleosynthesis",
+    "parallaxes of nearby bright stars",
+    "supernova light-curve widths alone"
+   ],
+   "answerIndex": 1,
+   "explanation": "BBN fixes the sound horizon without the local ladder.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on BAO and inverse distance ladder"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Extra relativistic species are constrained independently by:",
+   "options": [
+    "supernova colour corrections at low redshift",
+    "helium and deuterium abundances from BBN",
+    "parallax zero-points in star catalogues",
+    "Cepheid crowding in distant galaxies"
+   ],
+   "answerIndex": 1,
+   "explanation": "Light-element yields limit the early expansion rate.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on relativistic species"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Time-delay lensing H₀ systematics are dominated by:",
+   "options": [
+    "supernova dust extinction law choices",
+    "Cepheid metallicity and crowding corrections",
+    "microwave foreground subtraction residuals",
+    "lens mass and line-of-sight structure"
+   ],
+   "answerIndex": 3,
+   "explanation": "The delay depends on the lens potential along the path.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on strong lensing cosmography"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "The formal 4.9σ significance assumes:",
+   "options": [
+    "both budgets are complete, Gaussian",
+    "the two chains share the same calibrators",
+    "H₀ varies between different sky regions",
+    "supernovae are perfect standard candles"
+   ],
+   "answerIndex": 0,
+   "explanation": "An unrecognised systematic would reduce the significance.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "ch. on measuring H0"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "A credible resolution of the tension must:",
+   "options": [
+    "average the two values into a compromise",
+    "invoke errors larger than any measured term",
+    "fit all cosmological data, not only H₀",
+    "match one chain and ignore the other entirely"
+   ],
+   "answerIndex": 2,
+   "explanation": "Early-dark-energy and systematic proposals alike face other constraints.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on the Hubble tension"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "planck-2018-vi",
+   "note": "Early-universe parameter inference quoted."
+  },
+  {
+   "sourceId": "baumann-cosmology",
+   "note": "Sound horizon, independent routes, and relativistic species."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Distance ladder and Cepheid calibration background."
+  },
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Local ladder, DESI/JWST cross-checks, and candidate resolutions."
+  },
+  {
+   "sourceId": "ryden-cosmology-2e",
+   "note": "Accessible treatment of the tension arithmetic."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Planck 2018 flat-LambdaCDM H0 = 67.4 ± 0.5 km/s/Mpc",
+   "asOf": "2020 (Planck 2018 results VI)",
+   "sourceId": "planck-2018-vi"
+  },
+  {
+   "fact": "SH0ES local ladder H0 = 73.0 ± 1.0 km/s/Mpc",
+   "asOf": "2022",
+   "sourceId": "dodelson-schmidt-3e"
+  },
+  {
+   "fact": "DESI BAO with BBN sound-horizon calibration gives H0 near 68.5 km/s/Mpc, near the early-universe value",
+   "asOf": "2024 (DESI BAO release)",
+   "sourceId": "dodelson-schmidt-3e"
+  },
+  {
+   "fact": "JWST near-infrared Cepheid photometry cross-checks HST crowding corrections without closing the H0 gap",
+   "asOf": "2024",
+   "sourceId": "dodelson-schmidt-3e"
+  }
+ ]
+}

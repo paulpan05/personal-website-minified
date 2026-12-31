@@ -1,0 +1,763 @@
+{
+ "id": "AS94",
+ "slug": "capstone-pinned-archive-investigation",
+ "title": "Capstone: pinned-archive investigation, reproducibility",
+ "half": "astronomy",
+ "sectionId": "astronomy-i",
+ "sectionTitle": "Multi-messenger & data",
+ "prereqs": [
+  "AS93"
+ ],
+ "accelerated": true,
+ "hours": 4.0,
+ "question": "How do you run a small archive investigation whose conclusion a sceptical reader can reproduce and trust?",
+ "summary": "The capstone integrates the site: pose a sharp question, pin archive releases, model selection effects, propagate uncertainties, and package code and provenance so the result can be rerun exactly.",
+ "entry": {
+  "invitation": "Real astronomy now means archives: billions of Gaia stars, thousands of exoplanets, survey catalogues of every kind. This capstone is about asking one sharp question of such data and defending the answer.",
+  "whyItMatters": "Reproducibility is the difference between a result and an anecdote. Pinning data releases, recording queries, and modelling selection effects are what let another scientist check, extend, or refute your conclusion.",
+  "shortAnswer": "A defensible archive investigation starts with a question narrow enough to fail: not explore the exoplanet archive, but whether occurrence of a defined planet class differs between two stellar samples at stated completeness. Data are pinned to named releases, Gaia Data Release 3 of 13 June 2022 or a dated Exoplanet Archive snapshot, because archives change and unpinned numbers cannot be checked. The query itself, with every cut, is recorded as code, not prose. Selection effects are modelled, not lamented: injection-recovery or published completeness maps estimate what fraction of the target population the sample would contain, and conclusions are stated for the corrected population or explicitly limited to the detected sample. Uncertainties propagate from measurement errors, sample variance, and completeness uncertainty, with systematics listed beside statistical errors. Cross-matches between catalogues state match radius and expected false-match rate. The deliverable is a package: pinned inputs or query, versioned code with fixed random seeds, environment specification, figures with error bars and units, and a conclusion scoped to what the data support, including null results stated as limits. That discipline, applied at small scale here, is the same machinery behind every measurement in this site.",
+  "canSay": [
+   "Sharp question first; pinned release and recorded query second.",
+   "Selection/completeness modelling decides what population conclusions cover.",
+   "Reproducible package: code, seeds, versions, provenance, scoped conclusion."
+  ],
+  "shouldNotClaim": [
+   "Do not quote archive counts without release and access date.",
+   "Do not generalise from a detected sample to a population without completeness.",
+   "Do not hide null results or failed cuts."
+  ],
+  "whereThisLands": "The capstone standard is simple: a sceptical reader with your package reaches your numbers, and your conclusion claims exactly what those numbers support."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "A defensible investigation starts with a narrow, falsifiable question and pre-stated sample definitions."
+  },
+  {
+   "id": "C02",
+   "claim": "Archive data must be pinned to named releases or dated snapshots; unpinned counts are not checkable."
+  },
+  {
+   "id": "C03",
+   "claim": "Gaia DR3 (released 2022-06-13) and dated NASA Exoplanet Archive snapshots are examples of pinnable sources."
+  },
+  {
+   "id": "C04",
+   "claim": "Queries and cuts belong in versioned code with provenance, not in prose recollection."
+  },
+  {
+   "id": "C05",
+   "claim": "Completeness from injection-recovery or published maps converts detected samples into population statements."
+  },
+  {
+   "id": "C06",
+   "claim": "Cross-matching requires a stated radius and estimated false-match rate."
+  },
+  {
+   "id": "C07",
+   "claim": "Uncertainties include measurement error, sample variance, completeness uncertainty, and named systematics."
+  },
+  {
+   "id": "C08",
+   "claim": "Fixed random seeds, software versions, and environment records make reruns exact."
+  },
+  {
+   "id": "C09",
+   "claim": "Conclusions must be scoped to the population and selection actually probed; nulls are reported as limits."
+  },
+  {
+   "id": "C10",
+   "claim": "Figures carry units, error bars, and sample definitions sufficient to audit the claim."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Design before data",
+   "bullets": [
+    {
+     "text": "Question design decides everything downstream: define the population, the comparison, and the effect size worth detecting before querying, so cuts cannot drift toward a desired answer. Pre-stating sample definitions and the primary statistic, even informally in a dated notebook, converts exploration into a test whose significance means something.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    },
+    {
+     "text": "Pinning means recording the exact data state: Gaia Data Release 3 released 13 June 2022, or an Exoplanet Archive table downloaded on a stated date with its query. Archives are living databases; counts of confirmed planets or catalogue rows change monthly, and an unpinned number is unverifiable within weeks.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia DR3 release documentation"
+      }
+     ]
+    },
+    {
+     "text": "The NASA Exoplanet Archive composite table mixes parameters from different papers per planet, convenient for plotting and dangerous for inference, because correlated quantities may come from inconsistent fits. Choosing the table, and stating that choice with its caveats, is part of methods, not a detail for a footnote.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-exoplanet-archive",
+       "locator": "archive table documentation"
+      }
+     ]
+    },
+    {
+     "text": "Every cut is a selection function: magnitude limits, quality flags, parallax signal-to-noise thresholds, and host-star criteria each sculpt the sample. Recording cuts as executable code with counts surviving each stage lets readers see where objects were lost and judge whether losses correlate with the quantity under study.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Selection, matching, completeness",
+   "bullets": [
+    {
+     "text": "Completeness is measured, not assumed: inject synthetic sources with known properties into the detection pipeline or catalogue selection and record recovery fraction versus magnitude, period, or radius. Dividing observed counts by completeness, with its uncertainty, is what licenses statements about the underlying population rather than the detected subset.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "text": "Cross-matching catalogues by position needs a radius matched to astrometric errors and source density; too large invites false matches, too small loses real counterparts with proper motion. The expected false-match count, density times match area times sample size, belongs in the methods beside the match rate actually achieved.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia cross-match documentation"
+      }
+     ]
+    },
+    {
+     "text": "Uncertainty budgets separate measurement error on each object, Poisson sample variance on counts, completeness uncertainty from finite injections, and systematics such as calibration or classification error. Adding them in quadrature is a start; stating which dominates tells readers where better data would actually improve the conclusion.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on error analysis"
+      }
+     ]
+    },
+    {
+     "text": "Negative and null results are results: an occurrence upper limit at stated completeness constrains formation models as surely as a detection. Reporting the limit with its selection function, rather than abandoning the analysis, keeps the literature from biasing toward positive claims that later fail to replicate.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "A worked miniature",
+   "bullets": [
+    {
+     "text": "Suppose injection tests recover 850 of 1000 synthetic planets in a defined class, so completeness is 0.85 with binomial uncertainty near one percent. An observed count of 170 such planets then implies a corrected population near 200 in the surveyed sample, and the completeness uncertainty contributes about three objects to that estimate's error budget.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on completeness corrections"
+      }
+     ]
+    },
+    {
+     "text": "False-match arithmetic is equally concrete: matching 10000 targets against a catalogue of density 1000 per square degree with radius two arcseconds gives expected random matches near density times pi r squared times targets, about 0.01, negligible. Raising radius to thirty arcseconds multiplies area 225-fold and false matches become a real contaminant.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia catalogue density and matching"
+      }
+     ]
+    },
+    {
+     "text": "Sample-size planning uses the same square-root scaling as sirens in AS90: distinguishing occurrence rates of ten versus twelve percent at three sigma needs thousands of surveyed stars per sample once completeness and classification errors enter. Computing that requirement before querying prevents underpowered investigations dressed as discoveries.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on statistical power"
+      }
+     ]
+    },
+    {
+     "text": "Figures are quantitative claims: axes with units, error bars defined as one sigma or credible intervals, sample size and cuts in the caption, and completeness limits shaded where corrections explode. A plot a reader cannot audit is decoration, however attractive, and capstone assessment treats it accordingly.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on presenting results"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Reproducibility and scope",
+   "bullets": [
+    {
+     "text": "Reproducibility requires the full chain: pinned inputs or query text, code under version control, fixed random seeds, library versions, and an environment specification. Rerunning should reproduce figures bit-for-bit or within stated Monte Carlo tolerance; if it does not, the package, not the reader, is at fault.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on reproducible inference"
+      }
+     ]
+    },
+    {
+     "text": "Scope discipline closes the investigation: conclusions name the stellar types, period range, and completeness regime actually probed, and extrapolation beyond them is labelled as such. Most archive overclaims are scope errors, applying a bright-star, short-period result to all planets around all stars without the selection arithmetic.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-exoplanet-archive",
+       "locator": "archive usage guidance"
+      }
+     ]
+    },
+    {
+     "text": "Exploratory findings are legitimate but must be labelled exploration, with confirmatory tests on held-out data or new releases before significance is quoted. The same dataset cannot both suggest a hypothesis and test it at face value; that circularity is the archive version of the look-elsewhere effect from AS93.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    },
+    {
+     "text": "The capstone deliverable is judged as a package: question, pinned provenance, selection model, uncertainty budget, reproducible code, auditable figures, scoped conclusion. That is the standard every unit in this site has modelled, from distance ladders to sirens, now applied by the learner end to end.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on scientific method in astronomy"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Investigation pipeline with provenance",
+   "kind": "timeline",
+   "spec": "Horizontal flow boxes: sharp question -> pinned release + recorded query -> cuts with surviving counts -> completeness/selection model -> inference with uncertainty budget -> scoped conclusion + reproducible package; under each box the artefact recorded (dated notebook, release id, code commit, injection results, posterior, archive DOI); annotate failure mode each stage prevents.",
+   "alt": "Each stage records an artefact; skipping one breaks reproducibility or scope."
+  },
+  {
+   "id": "d2",
+   "title": "Completeness correction miniature",
+   "kind": "plot",
+   "spec": "x: planet radius (Earth radii) 1 to 10, log scale declared; y: completeness 0 to 1; curve rising from 0.1 at 1 R_earth to 0.85 at 4 R_earth to 0.95 at 10, computed from a logistic function; shade region below completeness 0.2 labelled corrections unreliable; mark worked example 850/1000 = 0.85.",
+   "alt": "Population statements need measured completeness; where it is low, corrections explode."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Completeness-corrected count with provenance",
+  "code": "import hashlib, json\nimport numpy as np\n\n# Pinned miniature: injection-recovery completeness + observed count\nmanifest = {\"release\": \"pinned-snapshot-example\", \"class\": \"defined planet class\",\n            \"injected\": 1000, \"recovered\": 850, \"observed\": 170, \"seed\": 42}\nprint(\"manifest sha256:\", hashlib.sha256(json.dumps(manifest, sort_keys=True).encode()).hexdigest()[:16])\n\ncomp = manifest[\"recovered\"]/manifest[\"injected\"]\ncomp_err = np.sqrt(comp*(1-comp)/manifest[\"injected\"])\ncorrected = manifest[\"observed\"]/comp\n# error: Poisson count + completeness uncertainty, added in quadrature\nerr = corrected*np.hypot(1/np.sqrt(manifest[\"observed\"]), comp_err/comp)\nprint(f\"completeness = {comp:.3f} +- {comp_err:.3f}\")\nprint(f\"corrected population = {corrected:.0f} +- {err:.0f} (count + completeness)\")",
+  "explanation": "The miniature shows the capstone pattern: a hashed manifest pins inputs, completeness is measured by injection-recovery, and its uncertainty propagates into the corrected count."
+ },
+ "practice": {
+  "title": "Completeness from injections",
+  "prompt": "Injection tests recover 850 of 1000 synthetic sources in your defined class. Compute the completeness as a fraction, and the corrected population if 170 are observed. State one scope limit on the conclusion.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.85,
+   "tolerance": 0.01,
+   "unit": "dimensionless"
+  },
+  "rubric": [
+   "Completeness 850/1000 = 0.85",
+   "Corrected count 170/0.85 = 200",
+   "Includes completeness/count uncertainty discussion",
+   "Scopes conclusion to the class and selection probed"
+  ],
+  "solution": "Completeness = 0.85. Corrected population = 170/0.85 = 200, with uncertainty from Poisson counts and completeness. The conclusion covers only the defined class, stellar sample, and regime where completeness was measured; extrapolation beyond it needs new injections."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "First step of a defensible investigation?",
+   "back": "A narrow falsifiable question with pre-stated sample definitions.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on statistical practice"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Why pin archive releases?",
+   "back": "Archives change; unpinned numbers cannot be checked later.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "esa-gaia-dr3",
+     "locator": "Gaia DR3 release documentation"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Gaia DR3 release date?",
+   "back": "13 June 2022.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "esa-gaia-dr3",
+     "locator": "Gaia DR3 release documentation"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Where do cuts belong?",
+   "back": "In versioned executable code with surviving counts recorded.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on selection effects"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How is completeness measured?",
+   "back": "Injection-recovery of synthetic sources through the selection.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on selection effects"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Cross-match reporting needs?",
+   "back": "Match radius and expected false-match rate.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "esa-gaia-dr3",
+     "locator": "Gaia cross-match documentation"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Uncertainty budget components?",
+   "back": "Measurement, sample variance, completeness, named systematics.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on error analysis"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Exact reruns require?",
+   "back": "Pinned inputs, code version, fixed seeds, environment record.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on reproducible inference"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "How are nulls reported?",
+   "back": "As limits at stated completeness, scoped to the probed population.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on statistical practice"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Auditable figure requirements?",
+   "back": "Units, defined error bars, sample size and cuts in caption.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on presenting results"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "An unpinned archive count is weak evidence because:",
+   "options": [
+    "releases never contain quality flags",
+    "counts are always wrong in archives",
+    "archives change; not recheckable",
+    "queries cannot be recorded as code"
+   ],
+   "answerIndex": 2,
+   "explanation": "Living databases require release/access-date pinning.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on statistical practice"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Completeness 0.85 with 170 observed implies corrected population:",
+   "options": [
+    "about 145 in the surveyed sample",
+    "about 200 in the surveyed sample",
+    "exactly 170, corrections cancel",
+    "about 1000, the injected number"
+   ],
+   "answerIndex": 1,
+   "explanation": "170/0.85 = 200.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on completeness corrections"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "False matches grow with match radius as:",
+   "options": [
+    "radius squared (match area)",
+    "logarithm of radius exactly",
+    "not at all if catalogues are dense",
+    "radius to the first power only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Expected random matches scale with pi r².",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "esa-gaia-dr3",
+     "locator": "Gaia catalogue density and matching"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Using one dataset to suggest and test a hypothesis:",
+   "options": [
+    "guarantees reproducibility of the result",
+    "is valid if the effect looks large",
+    "removes the look-elsewhere effect",
+    "inflates significance; needs hold-out"
+   ],
+   "answerIndex": 3,
+   "explanation": "Exploration and confirmation must be separated.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on statistical practice"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "The Exoplanet Archive composite table caveat is:",
+   "options": [
+    "parameters from inconsistent fits",
+    "it contains no confirmed planets at all",
+    "it cannot be downloaded or queried",
+    "it updates only once per decade"
+   ],
+   "answerIndex": 0,
+   "explanation": "Mixed provenance matters for correlated quantities.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-exoplanet-archive",
+     "locator": "archive table documentation"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "A scope error in archive work is:",
+   "options": [
+    "recording query text with the results",
+    "shading low-completeness regions in figures",
+    "bright-star result applied to all stars",
+    "reporting a null result as a limit"
+   ],
+   "answerIndex": 2,
+   "explanation": "Conclusions must match the selection actually probed.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nasa-exoplanet-archive",
+     "locator": "archive usage guidance"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Reproducible package includes:",
+   "options": [
+    "the largest available catalogue download",
+    "only the final figure and conclusion",
+    "a prose description of cuts from memory",
+    "pinned inputs, code, seeds, versions"
+   ],
+   "answerIndex": 3,
+   "explanation": "Reruns must reproduce numbers exactly or within tolerance.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on reproducible inference"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Pre-stating sample definitions protects against:",
+   "options": [
+    "all systematic errors in the data",
+    "cuts drifting to a desired answer",
+    "completeness being below one",
+    "false matches in cross-matching"
+   ],
+   "answerIndex": 1,
+   "explanation": "Design before data keeps significance meaningful.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on statistical practice"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q4",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Selection, statistical practice, and presentation."
+  },
+  {
+   "sourceId": "esa-gaia-dr3",
+   "note": "Pinned Gaia release and cross-matching."
+  },
+  {
+   "sourceId": "nasa-exoplanet-archive",
+   "note": "Archive tables and caveats."
+  },
+  {
+   "sourceId": "baumann-cosmology",
+   "note": "Completeness and reproducibility."
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Error analysis and statistical power."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Gaia DR3 released 2022-06-13",
+   "asOf": "2022-06-13",
+   "sourceId": "esa-gaia-dr3"
+  },
+  {
+   "fact": "NASA Exoplanet Archive is a living database; composite-table parameters mix inconsistent fits, so snapshots must be dated",
+   "asOf": "mid-2020s archive documentation",
+   "sourceId": "nasa-exoplanet-archive"
+  }
+ ]
+}

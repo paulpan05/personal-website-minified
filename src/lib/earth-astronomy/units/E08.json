@@ -1,0 +1,767 @@
+{
+ "id": "E08",
+ "slug": "earth-history-outline",
+ "title": "Earth history in outline: eons, transitions, evidence map",
+ "half": "earth",
+ "sectionId": "earth-a",
+ "sectionTitle": "A. Foundations, evidence, time",
+ "prereqs": [
+  "E05"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "What are the major chapters of Earth history, and what evidence marks each transition?",
+ "summary": "Four eons — Hadean, Archean, Proterozoic, Phanerozoic — organize 4.54 billion years through transitions in crust, atmosphere, life, and climate. Most boundaries are anchored in dated rocks, isotopes, and fossils; some Precambrian boundaries are agreed numerical ages approximating transitions rather than fossil-defined points.",
+ "entry": {
+  "invitation": "Earth history is a long book whose first chapters are mostly missing and whose last chapter contains all familiar life.",
+  "whyItMatters": "An outline with evidence attached prevents two errors: compressing deep time into a blur, and treating eon names as arbitrary labels. Each transition changed what the planet could do next.",
+  "shortAnswer": "Earth's 4.54-billion-year history divides into the Hadean, Archean, Proterozoic, and Phanerozoic eons (Ga means billion years ago and Ma means million years ago). The Hadean, from formation to about 4.03 Ga, saw accretion, differentiation, magma oceans, and the first crust and oceans, known mainly from zircons and isotopes because almost no rock survives. The Archean, about 4.03 to 2.5 Ga, built stable continental cratons (long-lived continental cores), sustained a carbon-dioxide-rich anoxic (oxygen-free) atmosphere, and hosted the earliest convincing evidence of life, with microbial ecosystems altering surface chemistry. The Proterozoic, 2.5 billion to 539 million years ago, began with the Great Oxidation Event as photosynthetic oxygen overwhelmed sinks, saw eukaryotes (cells with nuclei) and eventually multicellular life, repeated supercontinent cycles, and severe Snowball Earth glaciations. The Phanerozoic, the last 539 million years, records abundant animal fossils, land colonization by plants and then vertebrates during the Paleozoic era, forests, dinosaurs, mass extinctions including the end-Cretaceous impact, and the rise of mammals and eventually humans in its final sliver. Transitions were driven by coupled interior, atmosphere, ocean, and biosphere changes: oxygenation enabled ozone and later animal respiration, land plants accelerated weathering and buried carbon, and plate tectonics rearranged continents and climate throughout.",
+  "canSay": [
+   "Hadean: formation, differentiation, first crust and oceans, zircon evidence.",
+   "Archean: cratons, anoxic atmosphere, earliest life evidence.",
+   "Proterozoic: oxygenation, eukaryotes, supercontinents, Snowball glaciations.",
+   "Phanerozoic: animal fossils, land life, mass extinctions, mammals, humans last."
+  ],
+  "shouldNotClaim": [
+   "Do not treat eon boundaries as instantaneous global catastrophes by default.",
+   "Do not place animals or land plants deep in the Precambrian.",
+   "Do not read the outline as progress toward humans; it is contingent history."
+  ],
+  "whereThisLands": "Four eons, each transition evidenced and consequential, frame every history unit that follows."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "The Hadean covers formation to about 4.03 billion years ago, known from zircons and isotopes."
+  },
+  {
+   "id": "C02",
+   "claim": "Archean cratons stabilized continental crust between about 4.03 and 2.5 billion years ago."
+  },
+  {
+   "id": "C03",
+   "claim": "Earliest life evidence appears in Archean rocks, with microbial ecosystems."
+  },
+  {
+   "id": "C04",
+   "claim": "The Great Oxidation Event near 2.4 billion years ago oxygenated the atmosphere."
+  },
+  {
+   "id": "C05",
+   "claim": "Proterozoic history includes eukaryotes, supercontinents, and Snowball glaciations."
+  },
+  {
+   "id": "C06",
+   "claim": "The Phanerozoic begins 539 million years ago with abundant animal fossils."
+  },
+  {
+   "id": "C07",
+   "claim": "Land plants and vertebrates colonized continents during the Paleozoic."
+  },
+  {
+   "id": "C08",
+   "claim": "Mass extinctions punctuate Phanerozoic history, including the end-Cretaceous impact."
+  },
+  {
+   "id": "C09",
+   "claim": "Humans occupy only the final tiny fraction of Earth history."
+  },
+  {
+   "id": "C10",
+   "claim": "Eon transitions reflect coupled interior, atmosphere, ocean, and biosphere change."
+  },
+  {
+   "id": "C11",
+   "claim": "Precambrian time comprises roughly eighty-eight percent of Earth history."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "The four eons and their drivers",
+   "bullets": [
+    {
+     "text": "Hadean Earth, 4.54 to about 4.03 billion years ago, cooled from magma oceans, grew first crust, condensed oceans, and endured heavy impacts. Because later tectonics recycled nearly all Hadean rock, evidence comes from detrital zircons (zircon grains eroded from their source rock and preserved in younger sediment, the oldest dated to about 4.4 Ga), isotope ratios in younger rocks, and lunar cratering records. The eon is recognized by this process regime and evidence base, not by a fossil boundary.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth history and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Archean continents grew as buoyant crust accumulated into cratons stable enough to survive to the present, including parts of Canada, Australia, and southern Africa. A hotter mantle, faster heat loss, and possibly different tectonic style produced greenstone belts (belts of metamorphosed volcanic and sedimentary rock) and tonalitic crust (silica-rich igneous crust of quartz and plagioclase), while oceans and an anoxic, carbon-dioxide-rich atmosphere hosted microbial life.",
+     "claimIds": [
+      "C02",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth history and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Proterozoic transitions were chemical and biological: oxygenic photosynthesis eventually overwhelmed reduced sinks, oxygenating air and surface ocean near 2.4 billion years ago, collapsing methane greenhouse warming and likely triggering glaciation. Eukaryotic cells with nuclei and mitochondria diversified, supercontinents assembled and broke apart, and late Proterozoic Snowball episodes, about 720 to 635 Ma, iced low latitudes.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth history and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Phanerozoic history is fossil-rich because animals evolved hard parts and ecosystems complexified on land and sea. During the Paleozoic era (539 to 252 Ma), plants colonized land first, followed by arthropods and then vertebrates, with four-limbed tetrapods established on land by the Devonian; forests later spread across continents. Plate tectonics cycled continents through Pangaea and breakup, sea level rose and fell over continental interiors, and climate swung between greenhouse and icehouse states, with mass extinctions resetting ecosystems notably at the end-Permian and end-Cretaceous era boundaries and at several period boundaries.",
+     "claimIds": [
+      "C06",
+      "C07",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth history and geologic time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "How transitions are recognized",
+   "bullets": [
+    {
+     "text": "Boundary definitions anchor the timescale: the Phanerozoic base at 538.8 Ma is defined in a Newfoundland section by trace fossils, then dated by ash-bed radiometry. Precambrian boundaries are instead fixed by agreed numerical ages in the chart of the International Union of Geological Sciences (IUGS): the Archean base at 4,031 Ma, tied to the oldest known intact rocks, and the Proterozoic base at the round number 2,500 Ma. They approximate crustal and atmospheric transitions rather than marking a fossil-defined point in one section.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "International Chronostratigraphic Chart, current version"
+      }
+     ]
+    },
+    {
+     "text": "Oxygenation evidence is geochemical: disappearance of mass-independent sulfur isotope fractionation (a sulfur isotope pattern produced in an oxygen-poor atmosphere), appearance of red beds and oxidized paleosols (ancient soils), and loss of detrital uraninite (grains of the uranium oxide mineral uraninite) and pyrite that cannot survive oxygenated rivers. Multiple independent proxies converging near 2.4 Ga make the Great Oxidation Event one of the best-dated Precambrian transitions.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on planetary evolution and habitable Earth history"
+      }
+     ]
+    },
+    {
+     "text": "Life evidence grades in strength. Carbon isotope ratios and stromatolite-like structures suggest Archean microbial ecosystems by about 3.5 billion years ago, while debated older claims require excluding abiotic mimics. Eukaryote fossils, multicellular algae, and finally Ediacaran macrofossils by about 575 million years ago document Proterozoic biological expansion before animal diversification.",
+     "claimIds": [
+      "C03",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth history and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Extinction horizons carry physical markers: the Cretaceous-Paleogene boundary's global iridium layer, shocked quartz, and tsunami deposits tie mass extinction to impact 66 million years ago, while end-Permian strata record carbon isotope excursions and warming consistent with massive volcanism. Evidence type differs by event, and causes are argued from those markers.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth history and geologic time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Proportions and rates of deep time",
+   "bullets": [
+    {
+     "text": "Proportions discipline intuition: Precambrian time before 539 million years ago is about eighty-eight percent of Earth history, and the Phanerozoic's familiar fossils occupy the last twelve percent. Humans, genus Homo for roughly two to three million years, span under a tenth of one percent; recorded history is a rounding error.",
+     "claimIds": [
+      "C11",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on geologic time and Earth history"
+      }
+     ]
+    },
+    {
+     "text": "Rates varied enormously. Oxygen first rose from trace levels near 2.4 Ga but reached near-modern levels only in steps over roughly two billion years, by the Paleozoic around 0.4 Ga, continents assembled supercontinents on roughly five-hundred-million-year cycles, and the end-Cretaceous extinction removed about three-quarters of species in a geologically instantaneous interval. The outline must state durations, not merely sequence.",
+     "claimIds": [
+      "C04",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on geologic time and Earth history"
+      }
+     ]
+    },
+    {
+     "text": "Climate states frame the transitions: a faint young Sun compensated by greenhouse gases in the Archean, Snowball glaciations in the Proterozoic, warm ice-free Mesozoic oceans, and Cenozoic cooling into present icehouse conditions with polar ice sheets. Each state reflects continental arrangement, weathering, volcanism, and biosphere feedbacks acting together.",
+     "claimIds": [
+      "C10",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on geologic time and Earth history"
+      }
+     ]
+    },
+    {
+     "text": "Dating precision improves toward the present: Hadean events carry uncertainties of tens of millions of years, Proterozoic boundaries millions, and Phanerozoic stage boundaries often under a million years. An evidence map should show those error bars, because apparent synchrony between distant transitions may dissolve within dating uncertainty.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on geologic time and Earth history"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Reading the outline critically",
+   "bullets": [
+    {
+     "text": "The surviving record is biased: oceanic crust older than about two hundred million years has subducted, Hadean rocks are nearly absent, and fossilization favours hard parts in marine settings. Absence of evidence in the outline often means absence of preservation, a caveat that applies most strongly to earliest life and soft-bodied organisms.",
+     "claimIds": [
+      "C01",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on planetary evolution and habitable Earth history"
+      }
+     ]
+    },
+    {
+     "text": "Transitions were rarely single-cause. Oxygenation required photosynthesis, burial of organic carbon, declining reduced volcanic gases, and tectonic change together; Snowball glaciations coupled weathering, continental position, and albedo feedback. Single-driver stories for eon-scale change should be treated as incomplete until the coupled budget is shown.",
+     "claimIds": [
+      "C10",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on planetary evolution and habitable Earth history"
+      }
+     ]
+    },
+    {
+     "text": "Names encode history of science, not pure logic: Paleozoic, Mesozoic, and Cenozoic mean old, middle, and recent life from nineteenth-century fossil impressions. Retaining the framework while revising boundary ages and interpretations is normal science, and the IUGS chart versions those revisions explicitly rather than pretending finality.",
+     "claimIds": [],
+     "sourceRefs": [
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "International Chronostratigraphic Chart, boundary definitions and versions"
+      }
+     ]
+    },
+    {
+     "text": "Textbooks present the four-eon outline as shared scaffolding, with active debate over transition timing, mechanisms, and earliest-life claims. The outline's value is organizational: it tells learners which evidence to demand for each chapter and prevents anachronism, such as invoking land plants to explain Archean weathering or animals to explain Proterozoic sediments.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on planetary evolution and habitable Earth history"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Eon timescale to scale",
+   "kind": "timeline",
+   "spec": "Linear axis 4.54 Ga to present; segments Hadean 4.54-4.03, Archean 4.03-2.5, Proterozoic 2.5-0.539, Phanerozoic 0.539-0 Ga with widths to scale; markers oldest zircons ~4.4 Ga, GOE 2.4 Ga, Snowball episodes 0.72-0.635 Ga, Paleozoic land colonization within 0.539-0.252 Ga, K-Pg 0.066 Ga, humans final sliver enlarged inset.",
+   "alt": "Precambrian dominates Earth history; familiar life is recent."
+  },
+  {
+   "id": "d2",
+   "title": "Transition evidence map",
+   "kind": "timeline",
+   "spec": "Schematic rows for crust, atmosphere, life, climate against time 4.54-0 Ga, with approximate labelled ranges, not precise event dates: craton growth mainly 4.03-2.5 Ga (proxy: surviving cratons and isotope ages); oxygen rise steps from 2.4 Ga to near-modern by about 0.4 Ga (proxy: sulfur isotopes, red beds, paleosols); eukaryotes present by about 1.6 Ga onward (proxy: microfossils); land plants about 0.47 Ga onward (proxy: spores and plant fossils); present icehouse onset about 0.034 Ga onward (proxy: glacial deposits and ocean isotopes). Label all bar ends approximate.",
+   "alt": "Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Place and justify transitions",
+  "prompt": "Place these in order with approximate ages and one evidence type each: Great Oxidation Event, first abundant animal fossils, oldest zircons, end-Cretaceous extinction, Snowball glaciations. State which eon each belongs to, and what share of Earth history is Precambrian.",
+  "checker": {
+   "type": "rubric"
+  },
+  "rubric": [
+   "Orders zircons ~4.4 Ga, oxidation ~2.4 Ga, Snowball ~0.72-0.635 Ga, animals 539 Ma, extinction 66 Ma.",
+   "Assigns correct eons to each event.",
+   "Names a proxy or marker for each, such as sulfur isotopes or iridium.",
+   "Notes Precambrian proportion of total history."
+  ],
+  "solution": "Oldest zircons ~4.4 Ga (Hadean, radiometric ages and oxygen isotopes); Great Oxidation ~2.4 Ga (early Proterozoic, sulfur isotopes and red beds); Snowball glaciations ~720-635 Ma (late Proterozoic, low-latitude glacial deposits); abundant animal fossils from 539 Ma (Phanerozoic base, trace and body fossils); end-Cretaceous extinction 66 Ma (Phanerozoic, iridium layer and crater). Precambrian time, everything before 539 Ma, is about eighty-eight percent of Earth history."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Hadean interval and evidence base?",
+   "back": "4.54 to about 4.03 Ga; zircons, isotopes, and the lunar record, since almost no rock survives.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iugs-timescale",
+     "locator": "International Chronostratigraphic Chart"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What stabilized in the Archean?",
+   "back": "Continental cratons, buoyant crust surviving to the present in Canada, Australia, Africa.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth history"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Earliest life evidence setting?",
+   "back": "Archean microbial ecosystems, carbon isotopes and stromatolite-like structures by ~3.5 Ga.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on geologic time"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Great Oxidation Event timing and cause?",
+   "back": "Near 2.4 Ga; photosynthetic oxygen overwhelmed reduced sinks, oxygenating air and ocean.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on habitable Earth history"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Name three Proterozoic features.",
+   "back": "Eukaryotes, supercontinent cycles, and Snowball Earth glaciations.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth history"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Phanerozoic base age and marker?",
+   "back": "538.8 Ma, defined by trace fossils in a reference section, dated by ash beds.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iugs-timescale",
+     "locator": "International Chronostratigraphic Chart, Cambrian base"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "When were continents colonized?",
+   "back": "Paleozoic: land plants, then arthropods and vertebrates during the Phanerozoic.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on geologic time"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "End-Cretaceous extinction marker?",
+   "back": "Global iridium layer, shocked quartz, and crater at 66 Ma.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on habitable Earth history"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Human share of Earth history?",
+   "back": "Genus Homo roughly 2-3 Myr, under a tenth of one percent of 4.54 Gyr.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on geologic time"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Precambrian proportion of history?",
+   "back": "About eighty-eight percent, everything before 539 Ma.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth history"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "The Great Oxidation Event is dated near 2.4 billion years ago by:",
+   "options": [
+    "Sulfur isotopes, red beds, paleosols",
+    "Animal body fossils in shale",
+    "Iridium layers in limestone",
+    "Tree-ring calibration curves"
+   ],
+   "answerIndex": 0,
+   "explanation": "Geochemical proxies record atmospheric oxygenation.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth history"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Abundant animal fossils first characterize which eon?",
+   "options": [
+    "Hadean eon of first crust",
+    "Phanerozoic, from 539 Ma",
+    "Archean eon of cratons",
+    "Proterozoic eon of eukaryotes"
+   ],
+   "answerIndex": 1,
+   "explanation": "Hard-part animals diversify at the Phanerozoic base.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on geologic time"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Snowball Earth glaciations occurred during the:",
+   "options": [
+    "Early Archean eon, first cratons",
+    "Hadean eon of heavy impacts",
+    "Late Proterozoic eon, pre-animal",
+    "Mesozoic era of the dinosaurs"
+   ],
+   "answerIndex": 2,
+   "explanation": "Low-latitude glacial deposits date to late Proterozoic.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on habitable Earth history"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Precambrian time makes up roughly what share of Earth history?",
+   "options": [
+    "About one quarter of the total",
+    "About one half of the total",
+    "Nearly all but one percent",
+    "About eighty-eight percent"
+   ],
+   "answerIndex": 3,
+   "explanation": "About 4.0 of 4.54 billion years precede the Phanerozoic base at 539 Ma.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iugs-timescale",
+     "locator": "International Chronostratigraphic Chart"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Land plants colonized continents during the:",
+   "options": [
+    "Archean, with first cratons",
+    "Proterozoic, with eukaryotes",
+    "Paleozoic era, Phanerozoic",
+    "Hadean, with first oceans"
+   ],
+   "answerIndex": 2,
+   "explanation": "Terrestrial ecosystems expand in the Paleozoic.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth history"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Hadean evidence comes mainly from zircons because:",
+   "options": [
+    "Almost no Hadean rock survives",
+    "Hadean fossils are microscopic",
+    "Zircons form only in oceans",
+    "Impacts created all the zircons"
+   ],
+   "answerIndex": 0,
+   "explanation": "Tectonic recycling destroyed nearly all Hadean rock.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on geologic time"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "The end-Cretaceous extinction is tied to impact by:",
+   "options": [
+    "Sulfur isotope fractionation loss",
+    "Red beds and oxidized soils",
+    "Stromatolite structures in chert",
+    "Iridium layer and shocked quartz"
+   ],
+   "answerIndex": 3,
+   "explanation": "Global impact markers coincide with the extinction horizon.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on habitable Earth history"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Eon transitions are best explained as:",
+   "options": [
+    "One instantaneous catastrophe each time",
+    "Coupled system-wide change",
+    "Naming choices with no physical change",
+    "Human activity in every eon"
+   ],
+   "answerIndex": 1,
+   "explanation": "Transitions couple tectonics, chemistry, climate, and biosphere.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on habitable Earth history"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "iugs-timescale",
+   "note": "Official eon and boundary framework"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Earth history narrative and evidence"
+  },
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open geologic-time treatment"
+  },
+  {
+   "sourceId": "langmuir-broecker-habitable",
+   "note": "Planetary evolution synthesis"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Boundary ages follow the IUGS/ICS International Chronostratigraphic Chart v2026/06: Archean base 4,031 Ma, Proterozoic base 2,500 Ma, and Phanerozoic (Cambrian) base 538.8 Ma; older texts quote about 4.0 Ga and 541 Ma",
+   "asOf": "IUGS/ICS chart v2026/06",
+   "sourceId": "iugs-timescale"
+  }
+ ],
+ "codeNaReason": "This outline is interpretive: place events in order, compare proportions of deep time, and justify each transition from its evidence."
+}

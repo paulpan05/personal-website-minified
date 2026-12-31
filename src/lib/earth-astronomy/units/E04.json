@@ -1,0 +1,756 @@
+{
+ "id": "E04",
+ "slug": "relative-dating-stratigraphy",
+ "title": "Relative dating and stratigraphic principles",
+ "half": "earth",
+ "sectionId": "earth-a",
+ "sectionTitle": "A. Foundations, evidence, time",
+ "prereqs": [
+  "E01"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "How do geologists order rocks and events in time before any numerical age is known?",
+ "summary": "Superposition, cross-cutting relations, inclusions, and fossil succession order strata and structures relative to one another. Unconformities record missing time, and correlation extends local sequences across regions with stated uncertainty.",
+ "entry": {
+  "invitation": "Rock layers are pages in a book whose page numbers are missing but whose order can still be read.",
+  "whyItMatters": "Relative dating is the logic that turns outcrops into history. It brackets intrusions, faults, and extinctions between dated layers, and it identifies the gaps where erosion erased part of the record.",
+  "shortAnswer": "Relative dating orders events without assigning years. In an undisturbed sedimentary succession, superposition says lower layers were deposited before upper ones, because sediment accumulates on top of what already exists. Original horizontality adds that layers began nearly flat, so tilted or folded strata were deformed after deposition, and lateral continuity lets a layer be traced across a valley where erosion removed its middle. Cross-cutting relations order structures: a fault or igneous dike that cuts a rock must be younger than the rock it cuts, while fragments included in a conglomerate or xenoliths (foreign rock fragments) in an intrusion are older than their host. Fossil succession extends ordering between distant sections, because species appear and disappear in a consistent sequence worldwide, so assemblages correlate strata even where rock type changes. Unconformities are the crucial complication: an erosional surface between older tilted rocks and younger flat ones, an angular unconformity, proves uplift, erosion, and renewed deposition, with an unknown span of missing time. A disconformity hides a similar gap between parallel layers. Relative methods give sequence and brackets, never durations, which is why radiometric ages later attach numbers to this framework.",
+  "canSay": [
+   "Lower is older in an undisturbed sedimentary succession.",
+   "Whatever cuts a rock is younger than the rock it cuts.",
+   "Included fragments are older than the material enclosing them.",
+   "An unconformity proves missing time, not continuous deposition."
+  ],
+  "shouldNotClaim": [
+   "Do not assign numerical ages or durations from relative order alone.",
+   "Do not assume similar rock type means same age in different places.",
+   "Do not treat a fossil's absence as proof the organism was absent."
+  ],
+  "whereThisLands": "Sequence first, numbers second: relative dating builds the framework that radiometric dating calibrates."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Superposition orders undisturbed sedimentary layers oldest at the base."
+  },
+  {
+   "id": "C02",
+   "claim": "Sedimentary layers are deposited nearly horizontally and laterally continuous."
+  },
+  {
+   "id": "C03",
+   "claim": "A cross-cutting fault, dike, or vein is younger than the rock it cuts."
+  },
+  {
+   "id": "C04",
+   "claim": "Inclusions and xenoliths are older than their enclosing host rock."
+  },
+  {
+   "id": "C05",
+   "claim": "Fossil assemblages succeed one another in a consistent global order."
+  },
+  {
+   "id": "C06",
+   "claim": "Angular unconformities record tilting, erosion, and renewed deposition."
+  },
+  {
+   "id": "C07",
+   "claim": "Disconformities and nonconformities hide erosional gaps between parallel layers or above eroded basement."
+  },
+  {
+   "id": "C08",
+   "claim": "Correlation by fossils is more time-reliable than correlation by rock type."
+  },
+  {
+   "id": "C09",
+   "claim": "Facies change means same-age deposits can differ in lithology laterally."
+  },
+  {
+   "id": "C10",
+   "claim": "Relative dating gives sequence and brackets, not numerical durations."
+  },
+  {
+   "id": "C11",
+   "claim": "Baked contacts and chilled margins order intrusions against host rocks."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Principles that order events",
+   "bullets": [
+    {
+     "text": "Superposition follows from deposition itself: sediment settles onto an existing surface, so each new layer buries and postdates the one beneath. The principle holds where strata remain right-way-up, which graded bedding, cross-bedding truncations, and mud cracks confirm. Overturned folds can invert a succession, and way-up indicators are how geologists detect that inversion.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on relative dating and stratigraphy"
+      }
+     ]
+    },
+    {
+     "text": "Original horizontality and lateral continuity, articulated by Steno in the seventeenth century, state that strata form nearly flat and extend until they thin, grade into another facies, or meet a barrier. Tilted beds therefore record later deformation, and matching layers across a canyon are reasonably correlated when composition, fossils, and position agree.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on relative dating and stratigraphy"
+      }
+     ]
+    },
+    {
+     "text": "Cross-cutting relations are pure logic: a dike cannot intrude rock that does not yet exist, and a fault cannot offset a layer not yet deposited. The cutter is younger. Conversely, inclusions obey the opposite order, because a conglomerate's pebbles or an intrusion's xenoliths had to exist before the host enclosed them.",
+     "claimIds": [
+      "C03",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on relative dating and stratigraphy"
+      }
+     ]
+    },
+    {
+     "text": "Contacts carry thermal evidence of order. An intrusion bakes and recrystallizes adjacent host rock while its own margin chills to fine grain size against the cooler wall, proving the host was solid first. A lava flow, by contrast, bakes only the surface beneath it and may be weathered on top before burial.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on relative dating and stratigraphy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Fossils, correlation, and facies",
+   "bullets": [
+    {
+     "text": "Fossil succession, recognized by William Smith from canal excavations, reflects evolution and extinction: species originate, spread, and disappear irreversibly, so assemblages repeat in the same order on different continents. Short-lived, widespread, abundant taxa make the best index fossils because they pinpoint narrow time intervals over large areas.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on stratigraphy, fossils, and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Correlation by rock type alone fails because environments migrate. A shoreline sandstone deposited as seas advance becomes younger in the direction of advance, a diachronous unit, while offshore mud of the same age accumulates simultaneously. Matching sandstone to sandstone across a basin can therefore join rocks differing in age by millions of years.",
+     "claimIds": [
+      "C08",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on stratigraphy, fossils, and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Facies, the sum of a deposit's lithology, fossils, and sedimentary structures, records environment rather than time. Beach sand, lagoonal mud, and reef limestone can all be the same age side by side. Stratigraphic architecture maps how these facies shift through time as sea level and sediment supply change, separating geography from chronology.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on stratigraphy, fossils, and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Biostratigraphic zones are defined by first and last appearances of taxa in measured sections, then correlated globally and later calibrated numerically. Absence is weaker evidence than presence, since non-deposition, dissolution, or unsuitable facies can remove a fossil locally. Careful correlation uses several taxa and states which datums actually constrain each boundary.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on stratigraphy, fossils, and geologic time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Unconformities and missing time",
+   "bullets": [
+    {
+     "text": "An angular unconformity compresses a whole history into one surface: deposition, burial, tilting or folding, uplift, erosion to a near-plain, subsidence, and renewed deposition. Hutton's unconformity at Siccar Point, where near-vertical Silurian strata underlie gently dipping Devonian sandstone, made deep time visible because each step demands durations far beyond human experience.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "geologic mapping and stratigraphic nomenclature resources"
+      }
+     ]
+    },
+    {
+     "text": "Disconformities are subtler: parallel layers separated by an erosional surface, perhaps with a soil horizon, channel scours, or a lag of pebbles. The missing interval can exceed the time represented by the preserved rock above and below. Recognizing the surface, rather than assuming continuity, is often the decisive step in a stratigraphic interpretation.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "geologic mapping and stratigraphic nomenclature resources"
+      }
+     ]
+    },
+    {
+     "text": "Nonconformities place sedimentary rock on eroded igneous or metamorphic basement, recording exhumation of deep crust to the surface before burial resumed. The Great Unconformity, visible across North America where Cambrian sandstone rests on Precambrian basement near one billion years older in places, represents one of the largest gaps in the accessible record.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "geologic mapping and stratigraphic nomenclature resources"
+      }
+     ]
+    },
+    {
+     "text": "Relative order brackets events quantitatively once one layer is dated. A dike cutting 400-million-year-old strata but overlain unconformably by 350-million-year-old beds intruded between those ages. Bracketing, not direct dating of every event, is how most geologic histories are constrained, and narrower brackets come from finding datable layers closer to the event.",
+     "claimIds": [
+      "C10",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "geologic mapping and stratigraphic nomenclature resources"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Where relative logic misleads",
+   "bullets": [
+    {
+     "text": "Reworked fossils violate naive succession: erosion can exhume older shells and redeposit them in younger sediment, making a bed look too old. Abrasion, contrasting preservation, and assemblages mixing taxa that never coexisted flag reworking. The youngest in-place fossil, not the oldest fragment, limits the deposit's maximum age.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on stratigraphic principles and correlation"
+      }
+     ]
+    },
+    {
+     "text": "Faults can repeat or omit section, thrusting older rock over younger and mimicking an inverted succession. Mapping contact geometry, way-up indicators, and fault rocks distinguishes tectonic repetition from depositional order. A single cliff face without structural context is therefore weaker evidence than a mapped pattern of contacts across a region.",
+     "claimIds": [
+      "C01",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on stratigraphic principles and correlation"
+      }
+     ]
+    },
+    {
+     "text": "Correlation across facies boundaries and between marine and terrestrial sections remains genuinely difficult, because index fossils differ by environment. Volcanic ash beds, magnetic polarity reversals, and isotope excursions provide time-parallel markers that cross facies, and modern stratigraphy combines all of them rather than trusting any single correlation tool.",
+     "claimIds": [
+      "C08",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on stratigraphic principles and correlation"
+      }
+     ]
+    },
+    {
+     "text": "Textbook treatments present these principles as established logic, and the remaining arguments concern specific correlations and gap durations, not the principles themselves. Relative dating's limit is inherent: it orders and brackets but cannot measure how long deposition, erosion, or quiescence lasted, which motivates the radiometric methods of the next unit.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on stratigraphic principles and correlation"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Stratigraphic column with unconformity",
+   "kind": "cross-section",
+   "spec": "Column 0-100 m: basement granite, angular unconformity at 30 m over tilted shale/sandstone (dip 60 deg), flat limestone 30-60 m, dike cutting basement to 45 m, fault offsetting limestone; labels for superposition, cross-cutting, inclusions; vertical scale bar, no horizontal exaggeration.",
+   "alt": "Order events by superposition, cross-cutting, and the unconformity gap."
+  },
+  {
+   "id": "d2",
+   "title": "Correlation panel across facies",
+   "kind": "profile",
+   "spec": "Three measured sections 10 km apart, thickness in metres; sandstone tongue younging eastward, shale westward, fossil datums as horizontal time lines crossing lithologic boundaries; ash bed marker at same datum in all sections.",
+   "alt": "Time lines cross rock-type boundaries as environments migrate."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Order the events",
+  "prompt": "A cliff shows, bottom to top: tilted shale, an erosional surface, flat sandstone containing shale pebbles, and flat limestone. A basalt dike cuts the shale and sandstone but not the limestone, and a fault offsets the limestone. List events oldest to youngest and justify each step.",
+  "checker": {
+   "type": "rubric"
+  },
+  "rubric": [
+   "Orders shale deposition and tilting before the erosional surface.",
+   "Places sandstone after erosion, citing shale pebbles as inclusions.",
+   "Places dike after sandstone and before limestone, using cross-cutting and truncation.",
+   "Places faulting last because it offsets the limestone."
+  ],
+  "solution": "Shale deposition, tilting, uplift and erosion forming the angular unconformity, sandstone deposition (its shale pebbles are older inclusions), dike intrusion cutting shale and sandstone, limestone deposition sealing the dike, then faulting offsetting the limestone. Each step follows superposition, inclusion, or cross-cutting logic."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "State superposition with its condition.",
+   "back": "In an undisturbed, right-way-up succession, lower layers are older than layers above them.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on relative dating and stratigraphy"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Original horizontality implies what about tilted beds?",
+   "back": "They were deformed after deposition, since sediment accumulates nearly flat.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on stratigraphy and geologic time"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "A dike cuts sandstone. Which is younger?",
+   "back": "The dike: a cross-cutting feature postdates the rock it cuts.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "geologic mapping resources"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Pebbles in a conglomerate relative to host?",
+   "back": "Older; inclusions must exist before the enclosing deposit forms.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on relative dating and stratigraphy"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What makes a good index fossil?",
+   "back": "Short-lived, geographically widespread, abundant, and easily identified taxa.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on relative dating and stratigraphy"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "What history does an angular unconformity record?",
+   "back": "Deposition, tilting, uplift, erosion, subsidence, and renewed deposition, with missing time.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on stratigraphy and geologic time"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "How is a disconformity recognized?",
+   "back": "Parallel layers separated by an erosional surface, soil, scours, or pebble lag.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "geologic mapping resources"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why is fossil correlation better than lithology?",
+   "back": "Rock types repeat and migrate through time; fossil assemblages succeed irreversibly.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on stratigraphy, fossils, and geologic time"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What is a facies?",
+   "back": "The lithology, fossils, and structures recording a depositional environment, not an age.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on relative dating and stratigraphy"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What can relative dating never give alone?",
+   "back": "Numerical ages or durations; it gives sequence and brackets only.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on stratigraphy and geologic time"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A fault offsets limestone but is sealed by undeformed sandstone above. Faulting occurred:",
+   "options": [
+    "After limestone, before sandstone",
+    "Before the limestone was deposited",
+    "After the sandstone was deposited",
+    "During deposition of the limestone"
+   ],
+   "answerIndex": 0,
+   "explanation": "The fault cuts limestone yet predates the sealing sandstone.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on stratigraphy and geologic time"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Xenoliths of granite inside a basalt intrusion show that:",
+   "options": [
+    "Granite is younger than the basalt",
+    "Granite existed before the basalt",
+    "Both rocks crystallized together",
+    "Basalt was eroded before granite"
+   ],
+   "answerIndex": 1,
+   "explanation": "Inclusions are older than their enclosing host.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "geologic mapping resources"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "A sandstone tongue younging eastward across a basin is described as:",
+   "options": [
+    "An angular unconformity surface",
+    "A baked contact with intrusion",
+    "A diachronous, migrating facies",
+    "A reversed fossil succession"
+   ],
+   "answerIndex": 2,
+   "explanation": "Shoreline deposits migrate, so the unit's age varies laterally.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on stratigraphy, fossils, and geologic time"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Hutton's Siccar Point unconformity was important because it showed:",
+   "options": [
+    "Fossils succeed in a fixed order",
+    "Dikes cut older host rocks",
+    "Layers form nearly horizontal",
+    "A vast span of missing time"
+   ],
+   "answerIndex": 3,
+   "explanation": "Tilted older strata under flat younger ones demand long erosion.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on relative dating and stratigraphy"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Reworked older shells in young sediment are suspected when:",
+   "options": [
+    "All shells share one preservation style",
+    "The bed contains graded bedding",
+    "Taxa that never coexisted are mixed",
+    "Fossils are abundant and widespread"
+   ],
+   "answerIndex": 2,
+   "explanation": "Mixed, abraded assemblages flag exhumed older material.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on stratigraphy and geologic time"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "A chilled margin and baked host rock together indicate:",
+   "options": [
+    "Magma intruded already-solid host",
+    "The host intruded the magma body",
+    "Both were deposited as sediment",
+    "Erosion removed the contact zone"
+   ],
+   "answerIndex": 0,
+   "explanation": "Chilling and baking record hot magma against cooler solid rock.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "geologic mapping resources"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Parallel strata separated by a pebble lag and soil horizon mark:",
+   "options": [
+    "Continuous deposition throughout",
+    "An overturned fold limb section",
+    "A conformable fossil succession",
+    "A disconformity with missing time"
+   ],
+   "answerIndex": 3,
+   "explanation": "Erosional features between parallel layers define a disconformity.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on relative dating and stratigraphy"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Relative dating brackets a dike between 400 and 350 million years by:",
+   "options": [
+    "Measuring its cooling rate directly",
+    "Dated layers it cuts and is sealed by",
+    "Counting its included xenoliths",
+    "Matching its rock type regionally"
+   ],
+   "answerIndex": 1,
+   "explanation": "Cross-cutting plus sealing layers bound the intrusion age.",
+   "claimIds": [
+    "C10",
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on relative dating and stratigraphy"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q1",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q6"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open treatment of stratigraphic principles"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Stratigraphy, fossils, and geologic time"
+  },
+  {
+   "sourceId": "usgs",
+   "note": "Geologic mapping and stratigraphic nomenclature"
+  }
+ ],
+ "datedFacts": [],
+ "codeNaReason": "Interpretation unit: ordering strata and structures from field relations is a logical and mapping exercise; computation enters with radiometric dating in E05."
+}

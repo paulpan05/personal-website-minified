@@ -1,0 +1,771 @@
+{
+ "id": "E06",
+ "slug": "earth-origin-differentiation",
+ "title": "Earth origin interface: accretion, differentiation, early Earth",
+ "half": "earth",
+ "sectionId": "earth-a",
+ "sectionTitle": "A. Foundations, evidence, time",
+ "prereqs": [
+  "E01",
+  "E05"
+ ],
+ "accelerated": true,
+ "hours": 3,
+ "question": "How did accreting dust and planetesimals become a differentiated planet with core, mantle, crust, oceans, and atmosphere?",
+ "summary": "Accretion, giant impacts, and metal-silicate separation built Earth's layered structure within tens of millions of years. Meteorites, isotope chronometers, and oldest zircons constrain conditions on the early planet.",
+ "entry": {
+  "invitation": "Earth began as dust around a young star and sorted itself, heavy metal sinking to the centre, light rock rising outside.",
+  "whyItMatters": "Differentiation explains why Earth has a magnetic core, a convecting mantle, buoyant continents, and an atmosphere at all. It is the initial condition every later Earth process inherits.",
+  "shortAnswer": "Earth accreted from dust, pebbles, and planetesimals in the solar nebula about 4.54 billion years ago, growing through collisions that heated it by impact energy and decay of short-lived radioactive isotopes such as aluminium-26. As the young planet melted extensively, dense iron-nickel metal sank through silicate magma to form the core, while lighter silicate material formed mantle and eventually crust, a separation called differentiation. Hafnium-tungsten isotope chronology indicates core formation was largely complete within a few tens of millions of years, overlapping accretion itself. A late giant impact with a Mars-sized body likely produced the Moon and reset Earth's surface, after which a magma ocean crystallized, outgassing water and carbon dioxide to build early atmosphere and, once the surface cooled enough, oceans. Evidence comes from meteorites preserving nebular materials, isotope ratios in mantle rocks recording core extraction, and detrital zircons as old as 4.4 billion years whose oxygen isotopes suggest liquid water and evolved crust surprisingly early. The early atmosphere was probably dominated by carbon dioxide, nitrogen, and water vapour with little free oxygen, which arrived much later through photosynthesis. Details of magma-ocean depth, impact timing, and first crust remain actively modelled, but the sequence accretion, differentiation, magma ocean, oceans is the shared framework.",
+  "canSay": [
+   "Accretion and impacts supplied the heat that melted early Earth.",
+   "Dense metal sank to form the core; silicates formed mantle and crust.",
+   "Isotope chronometers date core formation to the first tens of millions of years.",
+   "Outgassing and cooling produced early atmosphere and oceans; oxygen came later."
+  ],
+  "shouldNotClaim": [
+   "Do not picture differentiation as slow settling through solid rock.",
+   "Do not give early Earth a modern oxygen-rich atmosphere.",
+   "Do not treat the Moon-forming impact date as known exactly."
+  ],
+  "whereThisLands": "A differentiated, outgassed planet with oceans is the starting point for geology proper."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Earth accreted from nebular solids about 4.54 billion years ago."
+  },
+  {
+   "id": "C02",
+   "claim": "Impact energy and short-lived radioisotopes heated early Earth to melting."
+  },
+  {
+   "id": "C03",
+   "claim": "Metal-silicate separation formed core, mantle, and crust by density."
+  },
+  {
+   "id": "C04",
+   "claim": "Hafnium-tungsten isotopes date core formation to early tens of millions of years."
+  },
+  {
+   "id": "C05",
+   "claim": "A giant impact likely formed the Moon and remelted Earth's surface."
+  },
+  {
+   "id": "C06",
+   "claim": "Magma-ocean crystallization outgassed volatiles forming atmosphere and oceans."
+  },
+  {
+   "id": "C07",
+   "claim": "Early atmosphere lacked significant free oxygen."
+  },
+  {
+   "id": "C08",
+   "claim": "Oldest zircons near 4.4 billion years imply early crust and liquid water."
+  },
+  {
+   "id": "C09",
+   "claim": "Meteorites preserve materials and isotope ratios from planet formation."
+  },
+  {
+   "id": "C10",
+   "claim": "Siderophile element depletion records metal extraction to the core."
+  },
+  {
+   "id": "C11",
+   "claim": "Late accretion added a small veneer after core formation largely ended."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Accretion, heating, and separation",
+   "bullets": [
+    {
+     "text": "Dust grains in the solar nebula stuck, grew to pebbles and kilometre-scale planetesimals, and collided into planetary embryos. Gravitational focusing accelerated growth as embryos became massive, and the final stage involved giant impacts between Mars-sized bodies. Each collision converted kinetic energy to heat, so a growing Earth was repeatedly melted rather than gently assembled cold.",
+     "claimIds": [
+      "C01",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on planet formation and terrestrial interiors"
+      }
+     ]
+    },
+    {
+     "text": "Short-lived aluminium-26, half-life under one million years, heated early planetesimals enough to melt and differentiate them before Earth finished forming. Iron meteorites are fragments of such cores. By the time Earth reached full size, impact heating plus long-lived radioactivity maintained magma oceans in which metal and silicate could separate efficiently by density.",
+     "claimIds": [
+      "C02",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on planet formation and terrestrial interiors"
+      }
+     ]
+    },
+    {
+     "text": "Differentiation is gravitational sorting in a melt: iron-nickel liquid, density near eight grams per cubic centimetre, sinks through silicate magma near three, ponding and descending to the centre, while buoyant silicate melt rises. Elements partition by chemical affinity, siderophiles following metal into the core and lithophiles staying in silicate mantle and crust.",
+     "claimIds": [
+      "C03",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on planet formation and terrestrial interiors"
+      }
+     ]
+    },
+    {
+     "text": "Core formation released enormous gravitational energy, heating the planet further and possibly sustaining a magma ocean hundreds of kilometres deep. As the ocean crystallized from the bottom up, residual melt enriched in incompatible elements formed early crust, and dissolved volatiles exsolved to build a steam and carbon dioxide atmosphere that later condensed into oceans.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "chapters on planet formation and terrestrial interiors"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Chronometers and surviving samples",
+   "bullets": [
+    {
+     "text": "Hafnium-182 decays to tungsten-182 with a half-life near nine million years, and hafnium stays in silicate while tungsten partly follows metal. Mantle tungsten isotope excess therefore timestamps metal separation while hafnium-182 still lived, indicating core formation overlapped accretion and was mostly complete within a few tens of millions of years.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on accretion, core formation, and early Earth"
+      }
+     ]
+    },
+    {
+     "text": "The Moon's composition, Earth-like oxygen isotopes, small iron core, and the Earth-Moon angular momentum jointly support a giant impact between proto-Earth and a Mars-sized body, often called Theia. Simulations reproduce a debris disk that accreted into the Moon, though impact angle, timing near 4.5 billion years ago, and mixing details remain modelled rather than directly observed.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on accretion, core formation, and early Earth"
+      }
+     ]
+    },
+    {
+     "text": "Detrital zircons from Western Australia reach 4.4 billion years, only about 150 million years after Earth formed. Their oxygen isotope ratios exceed mantle values in a way suggesting source rocks had interacted with liquid water at low temperature, implying oceans and evolved, possibly granitic, crust existed remarkably early despite ongoing impacts.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on accretion, core formation, and early Earth"
+      }
+     ]
+    },
+    {
+     "text": "Highly siderophile elements such as platinum and iridium are far more abundant in the mantle than core extraction alone predicts, implying a late veneer of chondritic material, roughly half a percent of Earth's mass, arrived after core formation closed. This late accretion may also have delivered part of Earth's water and carbon inventory.",
+     "claimIds": [
+      "C11",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on accretion, core formation, and early Earth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Energy, settling, and timescales",
+   "bullets": [
+    {
+     "text": "Accretion energy is ample for melting: assembling Earth's mass from infinity releases roughly 2.2 × 10³² joules (about 3/5 GM²/R), roughly 37 million joules per kilogram averaged, far above the roughly one to two million joules per kilogram needed to heat and melt rock. Only a retained fraction was required, the rest radiating to space between impacts.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapters on planetary thermal evolution and differentiation"
+      }
+     ]
+    },
+    {
+     "text": "Stokes settling estimates metal droplet descent through magma: velocity scales with density contrast and droplet radius squared, divided by viscosity. Centimetre-scale iron blobs in low-viscosity magma sink metres per second, while micrometre droplets barely move, so coalescence into larger masses and turbulent mixing governed how completely metal separated before crystallization.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapters on planetary thermal evolution and differentiation"
+      }
+     ]
+    },
+    {
+     "text": "Cooling timescales separate surface from interior. A magma ocean radiating through a steam atmosphere can solidify its surface in millions of years, while the deep interior retains accretion and differentiation heat for billions of years, still escaping today as roughly 47 terawatts of surface heat flow driving mantle convection and plate tectonics.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapters on planetary thermal evolution and differentiation"
+      }
+     ]
+    },
+    {
+     "text": "Chronology compresses events: solar-system solids at 4.567 billion years, Earth accretion and core formation within tens of millions of years, Moon-forming impact near 4.5 billion years, oldest zircons at 4.4 billion years, and oldest preserved rock units near 4.0 billion years. The first half-billion years, the Hadean, is read mainly from zircons and isotopes.",
+     "claimIds": [
+      "C01",
+      "C04",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "chapters on planetary thermal evolution and differentiation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Open questions on the early Earth",
+   "bullets": [
+    {
+     "text": "Magma-ocean depth, whether crystallization proceeded bottom-up or through a mid-depth mush, and how the first crust formed — basaltic, granitic, or both — remain debated among models fitting the same isotope data. The broad sequence is secure; the detailed thermal and chemical path is where specialists legitimately disagree and new samples matter.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth origin and early history"
+      }
+     ]
+    },
+    {
+     "text": "Water's origin mixes sources: hydrogen in nebular gas, water-bearing planetesimals from beyond the snow line, and late veneer delivery all may have contributed, with isotope ratios constraining proportions imperfectly. Oceans by 4.4 billion years are supported by zircons, but ocean volume and continuity through heavy bombardment are less certain.",
+     "claimIds": [
+      "C11",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth origin and early history"
+      }
+     ]
+    },
+    {
+     "text": "The early atmosphere's exact composition — carbon dioxide pressure, methane and hydrogen abundance, surface temperature under a fainter young Sun — is reconstructed from proxies and models rather than samples. What is firm is the absence of significant free oxygen until photosynthetic production overwhelmed sinks more than two billion years later.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth origin and early history"
+      }
+     ]
+    },
+    {
+     "text": "Textbook and planetary-science treatments converge on accretion, differentiation, giant impact, and outgassing as the framework, with uncertainties stated in tens of millions of years and composition ranges. Presenting any single simulation's impact geometry or magma-ocean history as observed fact would overstate what meteorites, isotopes, and zircons actually constrain.",
+     "claimIds": [
+      "C05",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on Earth origin and early history"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Differentiation profile",
+   "kind": "profile",
+   "spec": "Radial cross-section radius 0-6371 km: core 0-3480 km density ~11 g/cm3, mantle 3480-6340 km ~4.5, crust thin shell; arrows metal sinking, silicate rising; annotate siderophile vs lithophile partitioning.",
+   "alt": "Density sorting in a magma ocean built core, mantle, and crust."
+  },
+  {
+   "id": "d2",
+   "title": "Hadean timeline",
+   "kind": "timeline",
+   "spec": "Time axis 4.6 to 3.8 Ga reversed; markers: first solids 4.567 Ga, core formation 4.54-4.50 Ga band, Moon impact ~4.50 Ga with uncertainty bar, oldest zircons 4.40 Ga, oldest rocks ~4.0 Ga; band widths show uncertainty.",
+   "alt": "Differentiation and oceans were established within the first few hundred million years."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Stokes settling of metal droplets",
+  "code": "import numpy as np\n# v = (2/9) * drho * g * r^2 / eta\ndrho, g, eta = 4000.0, 9.8, 0.1  # kg/m3, m/s2, Pa s magma\nfor r_mm in (0.01, 0.1, 1.0, 10.0):\n    r = r_mm / 1000.0\n    v = (2/9) * drho * g * r**2 / eta\n    print(f'r={r_mm} mm: v={v:.2e} m/s = {v*86400:.2f} m/day')",
+  "explanation": "Settling speed grows with droplet radius squared, so coalescence controls metal separation."
+ },
+ "practice": {
+  "title": "Settling estimate",
+  "prompt": "An iron droplet of radius 1 mm sinks through magma with density contrast 4000 kg/m³, viscosity 0.1 Pa·s, g = 9.8 m/s². Using Stokes' law v = (2/9)Δρgr²/η, compute v in m/s and comment on separation efficiency.",
+  "checker": {
+   "type": "numeric",
+   "expected": 0.087,
+   "tolerance": 0.01,
+   "unit": "m/s"
+  },
+  "rubric": [
+   "Converts radius to 0.001 m before squaring.",
+   "Applies Stokes' law with stated values.",
+   "Obtains about 0.087 m/s, roughly 7.5 km/day.",
+   "Notes smaller droplets settle far slower, so coalescence matters."
+  ],
+  "solution": "v = (2/9)(4000)(9.8)(0.001)²/(0.1) ≈ 0.087 m/s, about 7.5 km per day, so millimetre droplets separate efficiently; micrometre droplets settle a million times slower and need coalescence or turbulent transport. Stokes' law is an order-of-magnitude estimate here, since faster droplets leave the low-Reynolds-number regime where it strictly applies."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What heated early Earth to melting?",
+   "back": "Impact kinetic energy plus decay of short-lived aluminium-26 and long-lived radioisotopes.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "chapters on planet formation and interiors"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Define differentiation.",
+   "back": "Gravitational separation by density in a melt: metal sinks to core, silicates form mantle and crust.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on accretion and early Earth"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Which chronometer dates core formation?",
+   "back": "Hafnium-182 to tungsten-182, because hafnium stays in silicate while tungsten follows metal.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on accretion and early Earth"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Evidence for the Moon-forming giant impact?",
+   "back": "Earth-like isotopes, small lunar core, and Earth-Moon angular momentum matching impact simulations.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth origin"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "How did oceans and atmosphere form?",
+   "back": "Magma-ocean crystallization outgassed volatiles; steam condensed to oceans as surface cooled.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "chapters on planet formation and interiors"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Early atmosphere's missing gas?",
+   "back": "Free oxygen, absent significantly until photosynthesis overwhelmed sinks billions of years later.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on accretion and early Earth"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Oldest zircons imply what by 4.4 Ga?",
+   "back": "Evolved crust interacting with liquid water, hence early oceans.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on accretion and early Earth"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why do meteorites matter for Earth origin?",
+   "back": "They preserve nebular materials, differentiated fragments, and isotope ratios from formation.",
+   "claimIds": [
+    "C09",
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth origin"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Siderophile depletion in mantle records what?",
+   "back": "Extraction of metal-loving elements into the core during differentiation.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "chapters on planet formation and interiors"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What is the late veneer?",
+   "back": "About half a percent of Earth's mass added after core formation, restoring siderophiles.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on accretion and early Earth"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Metal-silicate differentiation required early Earth to be largely:",
+   "options": [
+    "Solid and only slowly creeping",
+    "Covered by a deep global ocean",
+    "Molten enough for sorting",
+    "Free of radioactive heating"
+   ],
+   "answerIndex": 2,
+   "explanation": "Liquid metal sinks through silicate magma by density contrast.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on accretion and early Earth"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Hafnium-tungsten dating works for core formation because:",
+   "options": [
+    "Both elements follow metal equally",
+    "Tungsten decays faster than hafnium",
+    "It dates fossil-zone boundaries in strata",
+    "Hafnium stays silicate, tungsten metal"
+   ],
+   "answerIndex": 3,
+   "explanation": "Chemical partitioning plus decay timestamps metal separation.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on accretion and early Earth"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Oxygen isotopes in 4.4-billion-year zircons suggest:",
+   "options": [
+    "Crust interacting with water",
+    "A modern oxygen-rich surface atmosphere",
+    "No oceans until much later",
+    "Core formation still ongoing then"
+   ],
+   "answerIndex": 0,
+   "explanation": "Elevated ratios imply low-temperature water-rock interaction.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth origin"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "The late veneer is inferred from mantle abundances of:",
+   "options": [
+    "Lithophile elements like silicon",
+    "Highly siderophile elements",
+    "Noble gases in the atmosphere",
+    "Carbon in carbonate rocks"
+   ],
+   "answerIndex": 1,
+   "explanation": "Siderophiles exceed core-extraction predictions, implying late addition.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "chapters on planet formation and interiors"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Accretion energy compared with melting rock is:",
+   "options": [
+    "Far more than melting requires",
+    "Far too little to melt much rock",
+    "Exactly equal to ocean heat content",
+    "Supplied only by incoming sunlight"
+   ],
+   "answerIndex": 0,
+   "explanation": "Gravitational assembly releases far more than melting requires.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "chapters on accretion and early Earth"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Stokes settling speed depends most strongly on droplet:",
+   "options": [
+    "Colour and surface texture",
+    "Age since accretion began",
+    "Radius, through its square",
+    "Distance from the core"
+   ],
+   "answerIndex": 2,
+   "explanation": "Velocity scales with radius squared.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "chapters on thermal evolution"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Iron meteorites are interpreted as fragments of:",
+   "options": [
+    "Pieces of Earth's present outer core",
+    "Fragments of planetesimal cores",
+    "Crust of the lunar magma ocean",
+    "Cometary ice and dust grains"
+   ],
+   "answerIndex": 1,
+   "explanation": "Early planetesimals melted and differentiated before Earth formed.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on Earth origin"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Free oxygen became significant in the atmosphere:",
+   "options": [
+    "Right after volcanic outgassing",
+    "During magma-ocean cooling",
+    "Before accretion finished",
+    "Much later, through photosynthesis"
+   ],
+   "answerIndex": 3,
+   "explanation": "Oxygenation awaited biological production exceeding sinks.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "locator": "chapters on planet formation and interiors"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "depater-lissauer-2e",
+   "note": "Planetary formation and terrestrial interiors"
+  },
+  {
+   "sourceId": "langmuir-broecker-habitable",
+   "note": "Accretion, core formation, early Earth synthesis"
+  },
+  {
+   "sourceId": "turcotte-schubert-3e",
+   "note": "Thermal evolution and differentiation physics"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Earth origin overview for general readers"
+  }
+ ],
+ "datedFacts": []
+}
