@@ -44,6 +44,47 @@ export function formatValue(value: number, format: ValueFormat): string {
 const W = 360
 const H = 232
 
+/**
+ * Accessible name for a diagram: the authored summary plus every
+ * displayed label/value derived from the spec (re-audit Dec 30,
+ * 2026: the printing-press timeline displayed +60% that its
+ * accessible label never mentioned). Derived here, never
+ * hand-copied into content, so it cannot drift from the figure.
+ */
+export function diagramAccessibleLabel(spec: DiagramSpec): string {
+  const shown: string[] = []
+  if (spec.kind === 'curve') {
+    for (const series of spec.series) {
+      const last = series.points[series.points.length - 1]
+      shown.push(`${series.label} ${formatValue(last[1], spec.yFormat)}`)
+    }
+  } else if (spec.kind === 'bars') {
+    for (const bar of spec.bars) {
+      shown.push(`${bar.label} ${formatValue(bar.value, spec.valueFormat)}`)
+    }
+  } else if (spec.kind === 'stack') {
+    for (const bar of spec.bars) {
+      const total = bar.segments.reduce((sum, seg) => sum + seg.value, 0)
+      const parts = bar.segments
+        .map((seg) => `${seg.label} ${formatValue(seg.value, spec.valueFormat)}`)
+        .join(', ')
+      shown.push(
+        `${bar.label} ${formatValue(total, spec.valueFormat)} (${parts})`,
+      )
+    }
+  } else if (spec.kind === 'timeline') {
+    for (const row of spec.rows) {
+      const spans = row.spans.map((span) => span.label).join(', ')
+      shown.push(`${row.label}: ${spans} — ${row.outcome}`)
+    }
+  } else {
+    for (const premise of spec.premises) shown.push(premise.label)
+    if (spec.inference) shown.push(spec.inference)
+    shown.push(spec.conclusion.label)
+  }
+  return `${spec.ariaLabel} Displayed: ${shown.join('; ')}.`
+}
+
 function Curve({ spec }: { spec: CurveDiagram }) {
   const padT = 14
   const padB = 30
@@ -67,8 +108,8 @@ function Curve({ spec }: { spec: CurveDiagram }) {
           .length,
     ),
   )
-  const padL = Math.max(44, tickChars * 7.7 + 12)
-  const padR = Math.max(56, endChars * 8.4 + 16)
+  const padL = Math.max(48, tickChars * 8.6 + 12)
+  const padR = Math.max(60, endChars * 9.2 + 16)
   const x = (v: number) => padL + (v / spec.xMax) * (W - padL - padR)
   const y = (v: number) =>
     H - padB - ((v - yMin) / (yMax - yMin)) * (H - padT - padB)
@@ -98,7 +139,7 @@ function Curve({ spec }: { spec: CurveDiagram }) {
     return ys
   })()
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={spec.ariaLabel} className="bi-diagram">
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={diagramAccessibleLabel(spec)} className="bi-diagram">
       {ticks.map((tick) => (
         <g key={tick}>
           <line x1={padL} x2={W - padR} y1={y(tick)} y2={y(tick)} className="bi-grid" />
@@ -140,14 +181,14 @@ function Bars({ spec }: { spec: BarsDiagram }) {
   // Margins sized from actual labels/values so nothing clips.
   const labelW = Math.max(
     64,
-    Math.max(...spec.bars.map((b) => b.label.length)) * 8 + 16,
+    Math.max(...spec.bars.map((b) => b.label.length)) * 8.8 + 16,
   )
   const valueW = Math.max(
     56,
     Math.max(
       ...spec.bars.map((b) => formatValue(b.value, spec.valueFormat).length),
     ) *
-      8.4 +
+      9.2 +
       16,
   )
   const rowH = 40
@@ -161,7 +202,7 @@ function Bars({ spec }: { spec: BarsDiagram }) {
     <svg
       viewBox={`0 0 ${W} ${height}`}
       role="img"
-      aria-label={spec.ariaLabel}
+      aria-label={diagramAccessibleLabel(spec)}
       className="bi-diagram"
     >
       {spec.bars.map((bar, i) => {
@@ -208,12 +249,12 @@ function Stack({ spec }: { spec: StackDiagram }) {
   const totals = spec.bars.map((b) => b.segments.reduce((s, seg) => s + seg.value, 0))
   const labelW = Math.max(
     64,
-    Math.max(...spec.bars.map((b) => b.label.length)) * 8 + 16,
+    Math.max(...spec.bars.map((b) => b.label.length)) * 8.8 + 16,
   )
   const valueW = Math.max(
     56,
     Math.max(...totals.map((t) => formatValue(t, spec.valueFormat).length)) *
-      8.4 +
+      9.2 +
       16,
   )
   const max = Math.max(...totals, 1)
@@ -222,7 +263,7 @@ function Stack({ spec }: { spec: StackDiagram }) {
     <svg
       viewBox={`0 0 ${W} ${height}`}
       role="img"
-      aria-label={spec.ariaLabel}
+      aria-label={diagramAccessibleLabel(spec)}
       className="bi-diagram"
     >
       {spec.bars.map((bar, i) => {
@@ -261,15 +302,14 @@ function Stack({ spec }: { spec: StackDiagram }) {
 
 function Timeline({ spec }: { spec: TimelineDiagram }) {
   const padL = 8
-  const outcomeW = 86
   const rowH = 62
   const height = spec.rows.length * rowH + 26
-  const x = (v: number) => padL + (v / spec.xMax) * (W - padL - outcomeW)
+  const x = (v: number) => padL + (v / spec.xMax) * (W - padL * 2)
   return (
     <svg
       viewBox={`0 0 ${W} ${height}`}
       role="img"
-      aria-label={spec.ariaLabel}
+      aria-label={diagramAccessibleLabel(spec)}
       className="bi-diagram"
     >
       {spec.rows.map((row, i) => {
@@ -279,36 +319,40 @@ function Timeline({ spec }: { spec: TimelineDiagram }) {
             <text x={padL} y={top + 12} className="bi-bar-label">
               {row.label}
             </text>
+            <text x={W - padL} y={top + 12} textAnchor="end" className="bi-end-label">
+              {row.outcome}
+            </text>
             {row.spans.map((span) => (
               <g key={`${span.from}-${span.to}-${span.label}`}>
                 <rect
                   x={x(span.from)}
-                  y={top + 20}
+                  y={top + 19}
                   width={Math.max(3, x(span.to) - x(span.from) - 1.5)}
-                  height={22}
+                  height={24}
                   rx={4}
                   className={`bi-bar bi-tone-${span.tone}`}
                 />
                 <text
                   x={(x(span.from) + x(span.to)) / 2}
-                  y={top + 35}
+                  y={top + 36}
                   textAnchor="middle"
                   className="bi-span-label"
-                  // Shrink to fit the span: mono 12.5px ≈ 8.3
-                  // units/char rendered (bbox-measured, gate-
-                  // verified), keep 5 units padding each side,
-                  // floor 10.25 so labels stay legible at phone
-                  // widths (audit F11).
+                  // Shrink to fit the span: UI-font bold 14px
+                  // measures ~9.8 units/char rendered (bbox gate),
+                  // keep 5 units padding each side, floor 13 so
+                  // labels stay >= ~12px rendered at phone widths
+                  // (re-audit Dec 30, 2026: dense diagram labels
+                  // rendered at ~11px and below).
                   // Inline style, not the fontSize attribute: the
                   // .bi-span-label CSS rule would override the latter.
                   style={{
                     fontSize: Math.min(
-                      12.5,
+                      14,
                       Math.max(
-                        10.25,
+                        13,
                         ((x(span.to) - x(span.from) - 10) /
-                          Math.max(1, span.label.length * 8.3)) *
-                          12.5,
+                          Math.max(1, span.label.length * 9.8)) *
+                          14,
                       ),
                     ),
                   }}
@@ -317,9 +361,6 @@ function Timeline({ spec }: { spec: TimelineDiagram }) {
                 </text>
               </g>
             ))}
-            <text x={W - 4} y={top + 36} textAnchor="end" className="bi-end-label">
-              {row.outcome}
-            </text>
           </g>
         )
       })}
@@ -368,13 +409,14 @@ function wrapLabel(label: string, charsPerLine: number): string[] {
   return lines
 }
 
-// Argument-box text is IBM Plex Mono 12.5px in _etch.scss: advance
-// ≈ 0.6em ≈ 7.5 viewBox units/char. Budget chars from the actual
-// box width with padding, never a fixed per-count guess — the old
-// fixed budgets (26 chars in a 168-wide box ≈ 179 units of text)
-// overflowed every multi-box diagram. 7.9 units/char leaves slack
-// for font fallback; the label-vs-box gate verifies rendered fit.
-const ARG_CHAR_W = 7.9
+// Argument-box text is the UI font at 14px semibold in
+// _etch.scss: measured advance ≈ 0.67em ≈ 9.4 viewBox
+// units/char (bbox gate). Budget chars from the actual box
+// width with padding, never a fixed per-count guess — the old
+// fixed budgets (26 chars in a 168-wide box ≈ 179 units of
+// text) overflowed every multi-box diagram. The label-vs-box
+// gate verifies rendered fit on every card.
+const ARG_CHAR_W = 9.4
 const ARG_PAD_X = 20
 const charsForBox = (boxWidth: number) =>
   Math.floor((boxWidth - ARG_PAD_X) / ARG_CHAR_W)
@@ -422,7 +464,7 @@ function Argument({ spec }: { spec: ArgumentDiagram }) {
     <svg
       viewBox={`0 0 ${W} ${height}`}
       role="img"
-      aria-label={spec.ariaLabel}
+      aria-label={diagramAccessibleLabel(spec)}
       className="bi-diagram"
     >
       {spec.premises.map((premise, i) => {

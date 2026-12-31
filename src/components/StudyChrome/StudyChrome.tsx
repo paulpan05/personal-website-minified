@@ -875,7 +875,12 @@ export default function SiteChrome({
       ) : apologetics ? (
         <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
       ) : etch ? (
-        <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
+        <>
+          <a className="etch-skip" href="#main-content">
+            Skip to content
+          </a>
+          <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
+        </>
       ) : study ? (
         <StudyNav parentSite={parentSite} />
       ) : (

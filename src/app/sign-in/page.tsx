@@ -43,7 +43,7 @@ export default async function Page({
           {cooking
             ? 'Recipe editing is owner-only: sign in with the owner account to add and edit recipes. Browsing recipes needs no account, and an account alone does not grant editing.'
             : surface === 'etch'
-              ? 'Sign in to save and sync your Etch progress. Lessons themselves need no account.'
+              ? 'Etch progress already saves in this browser signed out. Sign in to sync it across devices and hosts. Lessons themselves need no account.'
               : surface === 'apologetics'
                 ? 'Sign in to save and sync your apologetics progress. Units themselves need no account.'
               : 'Sign in to save and sync your progress. Studying itself needs no account.'}

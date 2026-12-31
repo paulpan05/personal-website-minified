@@ -572,7 +572,7 @@ test("F12: streak counts completions/quizzes, not merely opening cards", async (
 	await expect(page.getByText(/-day streak/)).toHaveCount(0);
 	await seedEtchState(page, { topics: [doneTopic("compounding")] });
 	await page.goto("/etch");
-	await expect(page.getByText("1-day streak")).toBeVisible();
+	await expect(page.getByText(/1-day streak — counts days/)).toBeVisible();
 });
 
 test("F11: skip link, 44px Etch links, diagram label size and end-label separation", async ({ page }) => {
@@ -580,7 +580,18 @@ test("F11: skip link, 44px Etch links, diagram label size and end-label separati
 	for (const path of ["/etch", `${LESSON_PATH}?card=1`, "/quiz"]) {
 		await page.goto(path);
 		await expect(page.locator("a.etch-skip")).toHaveCount(1);
-		await expect(page.locator("main#etch-main")).toHaveCount(1);
+		await expect(page.locator("main#main-content")).toHaveCount(1);
+		// Skip link is the first focusable element, before the nav
+		// (re-audit: it previously sat inside main after the header).
+		const skipBeforeNav = await page.evaluate(() => {
+			const skip = document.querySelector("a.etch-skip")!;
+			const nav = document.querySelector("nav")!;
+			return Boolean(
+				skip.compareDocumentPosition(nav) &
+					Node.DOCUMENT_POSITION_FOLLOWING,
+			);
+		});
+		expect(skipBeforeNav, path).toBe(true);
 	}
 	await page.goto(`${LESSON_PATH}?card=1`);
 	const backBox = await page.locator("a.etch-back").boundingBox();
@@ -618,6 +629,7 @@ test("F11: skip link, 44px Etch links, diagram label size and end-label separati
 			expect(overlap, `end labels ${a.text} / ${b.text} overlap`).toBe(false);
 		}
 	}
-	// Axis text was 9.7px rendered at 390px; now >= 10.5px.
-	expect(labelCheck.axisPx).toBeGreaterThanOrEqual(10.5);
+	// Axis text was 9.7px rendered at 390px; diagram labels now
+	// render >= 12px at 390px (re-audit dense-label finding).
+	expect(labelCheck.axisPx).toBeGreaterThanOrEqual(12);
 });

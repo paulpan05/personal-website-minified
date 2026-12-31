@@ -201,7 +201,7 @@ export const PRINTING_PRESS_LESSON: VisualLesson = {
       'Mainz, about 1450 (settled)',
       'The first movable-type press was established in Mainz, Germany, between 1446 and 1450. Within fifty years the technology had diffused across Europe.',
       timeline(
-        'Timeline 1440 to 1600: first press in Mainz about 1450, diffusion across Europe by 1500, city growth measured 1500 to 1600.',
+        'Timeline 1440 to 1600: first press in Mainz about 1450, diffusion across Europe by 1500, and early print cities growing +60% faster, measured 1500 to 1600.',
         160,
         'Years after 1440',
         [

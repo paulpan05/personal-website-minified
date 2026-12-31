@@ -707,7 +707,12 @@ export function dailyQuizItems(
   }
   // Memoized chain per pool: sequential days extend it one shuffle
   // at a time instead of replaying from the epoch on every call.
-  const fingerprint = pool.map((entry) => entry.item.id).join(',')
+  // Namespaced identity: bare question ids repeat across lessons
+  // (q1–q5 in Science/Computing), so pool fingerprint and the
+  // yesterday-exclusion must key on lessonId:questionId.
+  const fingerprint = pool
+    .map((entry) => `${entry.lesson.id}:${entry.item.id}`)
+    .join(',')
   if (!dailyDrawCache || dailyDrawCache.fingerprint !== fingerprint) {
     dailyDrawCache = { fingerprint, draws: [] }
   }
@@ -715,15 +720,24 @@ export function dailyQuizItems(
   while (draws.length <= steps) {
     const step = draws.length
     const previousIds = new Set(
-      (draws[step - 1] ?? []).map((entry) => entry.item.id),
+      (draws[step - 1] ?? []).map(
+        (entry) => `${entry.lesson.id}:${entry.item.id}`,
+      ),
     )
     const key = new Date(epoch + step * dayMs).toISOString().slice(0, 10)
     const shuffled = seededShuffle(pool, `etch-daily:${key}`)
     // Prefer items not drawn yesterday; fall back to yesterday's
     // items only when the pool is too small to fill the quiz.
-    const fresh = shuffled.filter((entry) => !previousIds.has(entry.item.id))
+    const fresh = shuffled.filter(
+      (entry) => !previousIds.has(`${entry.lesson.id}:${entry.item.id}`),
+    )
     draws.push(
-      [...fresh, ...shuffled.filter((e) => previousIds.has(e.item.id))].slice(
+      [
+        ...fresh,
+        ...shuffled.filter((e) =>
+          previousIds.has(`${e.lesson.id}:${e.item.id}`),
+        ),
+      ].slice(
         0,
         size,
       ),
