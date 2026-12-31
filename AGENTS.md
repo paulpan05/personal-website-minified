@@ -372,3 +372,26 @@ Workers via OpenNext. Canonical origin:
   research via cloud browser, owner logs in himself if auth
   blocks; no paid keys, no signups by Muse. Full detail:
   `docs/travel.md`.
+## Literature
+
+- Literature at literature.paulpan.net + literature.panpaul.com
+  root (home `/`, sections `/literature/<section>`, modules
+  `/literature/<section>/<slug>` with Read/Cards/Quiz/Practice/
+  Lecture tabs; preview home `/literature` on dev hosts); other
+  hosts 404 those paths, literature hosts 404 other apps' paths.
+  Public signed-out, noindex, sign-in only for progress. Separate
+  Study-form college site (224 modules, 18 sections, owner-approved
+  plan Dec 31, 2026), NOT a Study section: progress under
+  assessment key `literature`, absent from Study nav/hub; joins
+  Sites Hub listing domain-paired, not main nav. Content typed
+  JSON per section in `src/lib/literature/content/` with per-item
+  citations into each module's source list, excerpt rights budget
+  (PD/open ≤180 words, in-copyright ≤60, translator named),
+  interpretations attributed, no claim-status labels/verdict
+  stamps, no needs-review disclosure wording in any layer
+  (absence-gated in `tests/literature.spec.ts`). Short + deep
+  lectures in private R2 `literature-v1/<slug>/` via
+  `/api/literature-lecture/...`, fingerprint-gated manifest.
+  Google SSO own project (`LITERATURE_GOOGLE_*`, inert until
+  console setup; never add literature URIs to another project).
+  Full detail: `docs/literature.md`.

@@ -16,7 +16,9 @@ import {
   isApologeticsHost,
   isCookingHost,
   isEtchHost,
+  isLiteratureHost,
   isStudyHost,
+  literatureHomeHref,
   isTravelHost,
   isWritingHost,
   mainSiteForHost,
@@ -157,6 +159,26 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Apologetics' },
     }
   }
+  if (isLiteratureHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: {},
+      manifest: '/manifest.webmanifest',
+      title: 'Literature',
+      description:
+        "College-level literature across the world's traditions: close reading, form, theory, and criticism in named editions and translations.",
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Literature',
+        description:
+          "College-level literature across the world's traditions, with plans, flashcards, quiz, practice, and lectures.",
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Literature' },
+    }
+  }
   if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
@@ -224,6 +246,8 @@ export default async function RootLayout({
           writingHomeHref={writingHomeHref(host)}
           apologeticsHost={isApologeticsHost(host)}
           apologeticsHomeHref={apologeticsHomeHref(host)}
+          literatureHost={isLiteratureHost(host)}
+          literatureHomeHref={literatureHomeHref(host)}
           travelHost={isTravelHost(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}

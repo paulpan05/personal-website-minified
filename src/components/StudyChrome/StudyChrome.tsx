@@ -44,6 +44,7 @@ function isEtchRoute(pathname: string): boolean {
     'recipes',
     'writing',
     'apologetics',
+    'literature',
     'destinations',
     'knowledge',
     'source-packs',
@@ -63,6 +64,11 @@ function isWritingRoute(pathname: string): boolean {
 /** Routes that only exist on apologetics-serving hosts. */
 function isApologeticsRoute(pathname: string): boolean {
   return pathname === '/apologetics' || pathname.startsWith('/apologetics/')
+}
+
+/** Routes that only exist on literature-serving hosts. */
+function isLiteratureRoute(pathname: string): boolean {
+  return pathname === '/literature' || pathname.startsWith('/literature/')
 }
 
 /** Routes that only exist on travel hosts (+ localhost dev). */
@@ -754,6 +760,101 @@ function ApologeticsFooter({
  */
 
 
+function LiteratureNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  const unitsActive = pathname.startsWith('/literature/')
+  return (
+    <nav
+      className="site-nav study-nav literature-nav"
+      aria-label="Literature"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Literature
+      </Link>
+      <span
+        id="literature-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}
+        >
+          Sections
+        </Link>
+        <Link
+          href={`${homeHref}#plans`}
+          aria-current={unitsActive ? 'page' : undefined}
+          className={[unitsActive ? 'active' : '', 'collapsible'].join(' ').trim()}
+        >
+          Plans
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="literature-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function LiteratureFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer literature-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Literature home">
+        Literature
+      </Link>
+      <nav className="site-links" aria-label="Literature footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
 function TravelNav({ parentSite }: { parentSite: ParentSite }) {
   const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
@@ -841,6 +942,8 @@ export default function SiteChrome({
   writingHomeHref,
   apologeticsHost,
   apologeticsHomeHref,
+  literatureHost,
+  literatureHomeHref,
   travelHost,
   parentSite,
   mainSite,
@@ -857,6 +960,9 @@ export default function SiteChrome({
   apologeticsHost: boolean
   /** Apologetics home: `/` on its hosts, `/apologetics` on previews. */
   apologeticsHomeHref: string
+  literatureHost: boolean
+  /** Literature home: `/` on its hosts, `/literature` on previews. */
+  literatureHomeHref: string
   /** Travel portal host: private chrome, no main-site listing. */
   travelHost: boolean
   parentSite: ParentSite
@@ -869,12 +975,22 @@ export default function SiteChrome({
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
   const apologetics =
     !cooking && !writing && (apologeticsHost || isApologeticsRoute(pathname))
+  const literature =
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    (literatureHost || isLiteratureRoute(pathname))
   const etch =
-    !cooking && !writing && !apologetics && (etchHost || isEtchRoute(pathname))
+    !cooking &&
+    !writing &&
+    !apologetics &&
+    !literature &&
+    (etchHost || isEtchRoute(pathname))
   const study =
     !cooking &&
     !writing &&
     !apologetics &&
+    !literature &&
     !etch &&
     (studyHost || isStudyRoute(pathname))
   return (
@@ -887,6 +1003,8 @@ export default function SiteChrome({
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
       ) : apologetics ? (
         <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
+      ) : literature ? (
+        <LiteratureNav parentSite={parentSite} homeHref={literatureHomeHref} />
       ) : etch ? (
         <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -905,6 +1023,12 @@ export default function SiteChrome({
         <ApologeticsFooter
           parentSite={parentSite}
           homeHref={apologeticsHomeHref}
+          mainSite={mainSite}
+        />
+      ) : literature ? (
+        <LiteratureFooter
+          parentSite={parentSite}
+          homeHref={literatureHomeHref}
           mainSite={mainSite}
         />
       ) : etch ? (

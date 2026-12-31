@@ -1,6 +1,12 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import { isCookingHost, isEtchHost, isTravelHost, mainSiteForHost } from '@/lib/study/hosts'
+import {
+  isCookingHost,
+  isEtchHost,
+  isLiteratureHost,
+  isTravelHost,
+  mainSiteForHost,
+} from '@/lib/study/hosts'
 
 // Per-host robots. Indexability is per-page metadata, not robots:
 // the subdomain surfaces are intentionally noindex (unlisted), and
@@ -23,7 +29,7 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
   if (isTravelHost(host)) {
     return { rules: { userAgent: '*', disallow: '/' } }
   }
-  if (isEtchHost(host) || isCookingHost(host)) {
+  if (isEtchHost(host) || isCookingHost(host) || isLiteratureHost(host)) {
     // Etch/Cooking are public-but-noindex: crawling allowed so the
     // per-page noindex is seen; no sitemap advertised.
     return { rules: { userAgent: '*', allow: '/' } }

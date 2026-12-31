@@ -44,7 +44,7 @@ export function isDraftKind(value: unknown): value is DraftKind {
 }
 
 export function rubricDraftKind(
-  section: StudySection | 'apologetics',
+  section: StudySection | 'apologetics' | 'literature',
 ): PracticeDraftKind {
   return `${section}-rubric` as PracticeDraftKind
 }

@@ -1,6 +1,8 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
+import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
 import {
   apologeticsApiHostBlock,
+  literatureApiHostBlock,
   studyApiHostBlock,
 } from '@/lib/study/host-guard'
 import {
@@ -45,6 +47,13 @@ function rateLimited(request: Request): boolean {
 
 function scopeDir(scope: string): string | null {
   const parts = scope.split(':')
+  if (parts[0] === 'literature') {
+    if (parts.length !== 2) return null
+    const parsed = parseLiteratureLectureKey(parts[1], 'short.mp4')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
   if (parts[0] === 'apologetics') {
     if (parts.length !== 2) return null
     const parsed = parseApologeticsLectureKey(parts[1], 'lecture.mp4')
@@ -72,7 +81,9 @@ export async function GET(request: Request): Promise<Response> {
   // study media tokens only on study hosts. Dev/preview serves both.
   const block = scope.startsWith('apologetics:')
     ? apologeticsApiHostBlock(request)
-    : studyApiHostBlock(request)
+    : scope.startsWith('literature:')
+      ? literatureApiHostBlock(request)
+      : studyApiHostBlock(request)
   if (block) return block
   if (rateLimited(request)) {
     return Response.json({ error: 'rate limited' }, { status: 429 })

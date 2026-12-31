@@ -3,6 +3,7 @@ import {
   isCookingHost,
   isDevServingHost,
   isEtchHost,
+  isLiteratureHost,
   isStudyHost,
 } from './hosts'
 
@@ -28,6 +29,9 @@ export interface GoogleCredentialsEnv {
   /** Apologetics project. */
   APOLOGETICS_GOOGLE_CLIENT_ID?: string
   APOLOGETICS_GOOGLE_CLIENT_SECRET?: string
+  /** Literature project (own Google Cloud project, inert until set). */
+  LITERATURE_GOOGLE_CLIENT_ID?: string
+  LITERATURE_GOOGLE_CLIENT_SECRET?: string
 }
 
 export interface GoogleCredentials {
@@ -64,6 +68,12 @@ export function googleCredentialsForHost(
     return pair(
       env.APOLOGETICS_GOOGLE_CLIENT_ID,
       env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+    )
+  }
+  if (isLiteratureHost(host)) {
+    return pair(
+      env.LITERATURE_GOOGLE_CLIENT_ID,
+      env.LITERATURE_GOOGLE_CLIENT_SECRET,
     )
   }
   if (isStudyHost(host) || isDevServingHost(host)) {
