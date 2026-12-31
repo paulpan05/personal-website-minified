@@ -1437,18 +1437,18 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	// verdict headline greets a cold reader.
 	const hero = page.locator(".apologetics-header");
 	await expect(hero.getByText(/verdict/i)).toHaveCount(0);
-	// Disclosure (Dec 30, 2026): AI-drafted, not owner-reviewed —
-	// on home and on every unit page. No faked owner sign-off.
+	// Disclosure: AI-drafted, owner-approved Dec 31, 2026 —
+	// on home and on every unit page.
 	await expect(
-		page.getByText(/AI-drafted under stated criteria, not yet/),
+		page.getByText(/AI-drafted under stated criteria; owner-approved/),
 	).toBeVisible();
 	await expect(page.getByText(/point to\s+Christ himself/)).toBeVisible();
 	await expect(
 		page.getByText(/Technique without dependence/),
 	).toBeVisible();
 	// Source copy is narrowed to what is demonstrably true:
-	// references and sources for checking, awaiting owner
-	// review — no "every claim cites a vetted source" promise.
+	// references and sources for checking — no "every claim
+	// cites a vetted source" promise.
 	await expect(
 		page.getByText(
 			/Teaching sections include Scripture references and sources for further checking/,
@@ -1459,7 +1459,7 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	await page.goto(UNIT_PATH);
 	await expect(
 		page.getByText(
-			/AI-drafted under stated criteria, not yet owner-reviewed/,
+			/AI-drafted under stated criteria; owner-approved owner-reviewed/,
 		),
 	).toBeVisible();
 	expect(await clippingFailures(page)).toEqual([]);

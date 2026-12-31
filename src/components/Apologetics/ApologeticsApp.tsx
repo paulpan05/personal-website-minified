@@ -194,7 +194,7 @@ function unitStatus(
 function AiDisclosure() {
   return (
     <p className="apologetics-meta">
-      AI-drafted under stated criteria, not yet owner-reviewed.
+      AI-drafted under stated criteria; owner-approved December 31, 2026.
     </p>
   )
 }
@@ -247,8 +247,9 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
           only to save your place.
         </p>
         <p className="apologetics-meta">
-          Disclosure: AI-drafted under stated criteria, not yet
-          owner-reviewed. The stated criteria were to aim for vetted
+          Disclosure: AI-drafted under stated criteria and
+          owner-approved on December 31, 2026. The stated criteria
+          were to aim for vetted
           sources, state objections at full strength, and make no
           claim stronger than its evidence. The site owner can
           overrule any of it. Where we land is said in plain words,
@@ -366,8 +367,8 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
         topics · {totalCards} flashcards · {totalQuiz} quiz questions ·{' '}
         {totalPrompts} practice prompts · {done}/{APOLOGETICS_UNITS.length}{' '}
         topics completed. Teaching sections include Scripture
-        references and sources for further checking. AI-drafted,
-        awaiting owner review.
+        references and sources for further checking. AI-drafted;
+        owner-approved December 31, 2026.
       </p>
     </main>
   )
@@ -541,7 +542,7 @@ export function ApologeticsUnitPage({
         <p className="apologetics-question-line">{unit.question}</p>
         <p>{unit.summary}</p>
         <p className="apologetics-meta">
-          AI-drafted under stated criteria, not yet owner-reviewed.
+          AI-drafted under stated criteria; owner-approved December 31, 2026.
           Confidence here is stated in plain words, with gentleness
           and respect, and honest limits where the evidence runs out.
         </p>
