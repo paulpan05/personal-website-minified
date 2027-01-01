@@ -58,6 +58,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For readers studying literature in depth.",
 		},
 		{
+			label: "Art",
+			href: site.artHref,
+			blurb:
+				"Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums — with cited study layers, cards, quiz, and lectures.",
+			audience: "For self-learners who want to see, make, and judge art.",
+		},
+		{
 			label: "Apologetics",
 			href: site.apologeticsHref,
 			blurb:

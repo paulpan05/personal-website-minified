@@ -19,6 +19,7 @@ import {
 } from '@/lib/study/attempt-sections'
 import {
   isApologeticsHost,
+  isArtHost,
   isEtchHost,
   isMathHost,
   isLiteratureHost,
@@ -41,8 +42,9 @@ export { getDb }
 
 /**
  * Host-surface scoping: Etch hosts serve only the `big-ideas`
- * progress key, apologetics hosts only `apologetics`, study hosts
- * everything except those two. Localhost and Workers previews
+ * progress key, apologetics hosts only `apologetics`, art hosts
+ * only `art`, study hosts everything except those three.
+ * Localhost and Workers previews
  * serve every app (existing convention), so they are unscoped.
  * Cross-surface section access is a 404, like cross-host routes.
  */
@@ -60,21 +62,25 @@ function surfaceSectionAllowed(
       section !== 'big-ideas' &&
       section !== 'apologetics' &&
       section !== 'math' &&
-      section !== 'literature'
+      section !== 'literature' &&
+      section !== 'art'
     )
   }
+  if (isArtHost(host)) return section === 'art'
   return true
 }
 
 /**
  * Rubric practice sections: Study sections with the rubric engine
- * plus apologetics (assessment section reusing the same engine).
+ * plus apologetics and art (assessment sections reusing it).
  */
 function rubricEnabled(section: AssessmentSection): boolean {
   return (
     (isStudySection(section) &&
       sectionDef(section).practiceKinds.includes('rubric')) ||
-    ((section === 'apologetics' || section === 'literature') &&
+    ((section === 'apologetics' ||
+      section === 'literature' ||
+      section === 'art') &&
       sectionHasRubrics(section))
   )
 }

@@ -1,5 +1,6 @@
 import {
   isApologeticsHost,
+  isArtHost,
   isCookingHost,
   isDevServingHost,
   isEtchHost,
@@ -36,6 +37,9 @@ export interface GoogleCredentialsEnv {
   /** Literature project (own Google Cloud project, inert until set). */
   LITERATURE_GOOGLE_CLIENT_ID?: string
   LITERATURE_GOOGLE_CLIENT_SECRET?: string
+  /** Art project. */
+  ART_GOOGLE_CLIENT_ID?: string
+  ART_GOOGLE_CLIENT_SECRET?: string
 }
 
 export interface GoogleCredentials {
@@ -54,7 +58,8 @@ function pair(
  * The Google credentials for a request host, or null when Google
  * SSO is off there: cooking hosts use only COOKING_GOOGLE_*, etch
  * hosts only ETCH_GOOGLE_*, apologetics hosts only
- * APOLOGETICS_GOOGLE_*, study hosts GOOGLE_*. Dev-serving hosts
+ * APOLOGETICS_GOOGLE_*, art hosts only ART_GOOGLE_*, study hosts
+ * GOOGLE_*. Dev-serving hosts
  * (localhost, Workers previews) keep the historical GOOGLE_*
  * behavior. Anything else (main hosts, unknown hosts) gets none.
  */
@@ -82,6 +87,9 @@ export function googleCredentialsForHost(
       env.LITERATURE_GOOGLE_CLIENT_ID,
       env.LITERATURE_GOOGLE_CLIENT_SECRET,
     )
+  }
+  if (isArtHost(host)) {
+    return pair(env.ART_GOOGLE_CLIENT_ID, env.ART_GOOGLE_CLIENT_SECRET)
   }
   if (isStudyHost(host) || isDevServingHost(host)) {
     return pair(env.GOOGLE_CLIENT_ID, env.GOOGLE_CLIENT_SECRET)
