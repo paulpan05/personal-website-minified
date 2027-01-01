@@ -14,6 +14,7 @@ import {
   apologeticsHomeHref,
   biologyBaseHref,
   etchHomeHref,
+  geographyHomeHref,
   mathHomeHref,
   isApologeticsHost,
   isBiologyHost,
@@ -21,6 +22,7 @@ import {
   isArtHost,
   isCookingHost,
   isEtchHost,
+  isGeographyHost,
   isHistoryHost,
   historyHomeHref,
   isMathHost,
@@ -165,6 +167,26 @@ export async function generateMetadata(): Promise<Metadata> {
         type: 'website',
       },
       twitter: { card: 'summary', title: 'Apologetics' },
+    }
+  }
+  if (isGeographyHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Geography',
+      description:
+        'College geography: physical, human, and regional geography plus GIS, cartography, and methods, with maps, plans, flashcards, quiz, and lectures.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Geography',
+        description:
+          'College geography with maps as core evidence: plans, flashcards, quiz, practice, and lectures.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Geography' },
     }
   }
   if (isHistoryHost(host)) {
@@ -334,6 +356,8 @@ export default async function RootLayout({
           writingHomeHref={writingHomeHref(host)}
           apologeticsHost={isApologeticsHost(host)}
           apologeticsHomeHref={apologeticsHomeHref(host)}
+          geographyHost={isGeographyHost(host)}
+          geographyHomeHref={geographyHomeHref(host)}
           historyHost={isHistoryHost(host)}
           historyHomeHref={historyHomeHref(host)}
           mathHost={isMathHost(host)}
