@@ -1,4 +1,4 @@
-import { FAITHTECH_UNITS } from './content'
+import { FAITHTECH_SUMMARIES } from './content'
 
 /**
  * Faith Tech lecture media: private R2 prefix faithtech/<unitId>/<tier>/,
@@ -21,7 +21,7 @@ export function faithtechLecturesFor(unitId: string): FaithTechLectureEntry[] {
 export function parseFaithtechLectureKey(unit: string, tier: string, file: string) {
   if (tier !== 'short' && tier !== 'deep') return null
   if (!(FAITHTECH_LECTURE_FILES as readonly string[]).includes(file)) return null
-  if (!FAITHTECH_UNITS.some((u) => u.id === unit)) return null
+  if (!FAITHTECH_SUMMARIES.some((u) => u.id === unit)) return null
   const contentType = file.endsWith('.mp4') ? 'video/mp4' : file.endsWith('.vtt') ? 'text/vtt' : 'text/markdown'
   return { key: `faithtech/${unit}/${tier}/${file}`, contentType }
 }
