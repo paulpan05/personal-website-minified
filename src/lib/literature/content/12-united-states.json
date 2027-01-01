@@ -341,7 +341,7 @@
      "options": [
       "Random accidents without providential meaning",
       "Private dreams recorded for the diarist",
-      "Echoes of biblical patterns discerned in present events",
+      "Echoes of biblical patterns in ordinary life",
       "Proof that Scripture had become obsolete"
      ],
      "correct": 2,
@@ -375,7 +375,7 @@
      "id": "US1-Q3",
      "question": "Wheatley's heroic couplets matter critically because they...",
      "options": [
-      "Claiming mastery of the very forms denied to her",
+      "Claim mastery of the very forms denied to her",
       "Reject rhyme and metre for free verse",
       "Address London patrons in prose prefaces",
       "Avoid classical reference and heroic couplets"
@@ -391,7 +391,7 @@
     },
     {
      "id": "US1-Q4",
-     "question": "Edwards's famous thread image works by making doctrine...",
+     "question": "Edwards's famous image works by making doctrine...",
      "options": [
       "Abstract and distant from the listener",
       "A legal argument about church discipline",
@@ -866,7 +866,7 @@
       "Prove that farming at Walden was profitable",
       "Mock philosophy from a farmer's standpoint",
       "Replace the essay with a farm journal",
-      "Price the experiment in concrete accounts"
+      "Put a concrete price on the experiment"
      ],
      "correct": 3,
      "explanation": "The ledgers ground transcendental claims in measurable cost and labour.",
@@ -882,7 +882,7 @@
      "question": "Hawthorne's repeated scaffold scenes chiefly let readers...",
      "options": [
       "Identify the narrator behind the Custom-House",
-      "Measuring change over time",
+      "Measure Hester's change over time",
       "Learn the geography of Puritan Boston",
       "Skip the middle chapters of the romance"
      ],
@@ -1414,7 +1414,7 @@
     },
     {
      "id": "US3-Q5",
-     "question": "Bartleby's 'I would prefer not to' defeats his employer because it...",
+     "question": "Bartleby's 'I would prefer not to' defeats his employer because:",
      "options": [
       "It is openly violent toward his employer",
       "It asks for higher wages and shorter hours",
@@ -1434,7 +1434,7 @@
      "id": "US3-Q6",
      "question": "Ishmael's narration is formally unusual because he...",
      "options": [
-      "Scenes he could not witness",
+      "Narrates scenes he could not witness",
       "Writes the voyage as a sequence of poems",
       "Addresses Ahab directly throughout the chase",
       "Stays outside the scenes he reports"
@@ -1871,7 +1871,7 @@
      "options": [
       "Imitate the pauses of telegraph code",
       "Mark chapters omitted from the manuscript",
-      "Suspending grammar mid-line",
+      "Suspend grammar mid-line",
       "End each thought with firm closure"
      ],
      "correct": 2,
@@ -1888,7 +1888,7 @@
      "question": "Dickinson's lifetime publication history is best described as...",
      "options": [
       "Published in Britain under her own name",
-      "Largely unpublished during her lifetime",
+      "Largely unpublished while she lived",
       "Famous and prolific in print during her life",
       "Published under a male pen name in Boston"
      ],
@@ -1944,7 +1944,7 @@
       "The Petrarchan sonnet tradition in English",
       "Greek epic verse in dactylic hexameter",
       "Ballad opera and its stage songs",
-      "English hymnody and its common metre"
+      "English hymnody, sung to familiar hymn tunes"
      ],
      "correct": 3,
      "explanation": "Alternating four- and three-beat lines echo hymns her readers sang.",
@@ -2090,7 +2090,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Huck's opening warns readers off expecting truth from Tom Sawyer's book, announcing a narrator who will report plainly and judge badly by his society's lights.",
+       "text": "Huck's opening vouches for Tom Sawyer's book — Twain 'told the truth, mainly', with some 'stretchers' — announcing a narrator who reports plainly and judges badly by his society's lights.",
        "sourceRefs": [
         {
          "sourceId": "us5-primary-texts",
@@ -2099,7 +2099,7 @@
        ]
       },
       {
-       "text": "In chapter 31 Huck decides to help Jim and accept hell rather than betray him, inverting his taught conscience in the novel's moral centre.",
+       "text": "In chapter 31 Huck decides to help Jim and accept hell rather than betray him, inverting his taught conscience in a scene many readers take as the novel's moral centre.",
        "sourceRefs": [
         {
          "sourceId": "us5-primary-texts",
@@ -2132,11 +2132,11 @@
        ]
       },
       {
-       "text": "Episodic river structure lets each landing stage a different American institution: family honour, revival religion, lynch mob, confidence trick.",
+       "text": "Episodic river structure lets each landing stage a different American institution: family honour, revival religion, lynch mob (Sherburn facing the mob in chapter 22), confidence trick.",
        "sourceRefs": [
         {
          "sourceId": "us5-primary-texts",
-         "locator": "Adventures of Huckleberry Finn, chapters 17-20 and 31"
+         "locator": "Adventures of Huckleberry Finn, chapters 17-22"
         }
        ]
       },
@@ -2306,7 +2306,7 @@
      "sourceRefs": [
       {
        "sourceId": "us5-primary-texts",
-       "locator": "Adventures of Huckleberry Finn, chapters 1 and 31"
+       "locator": "Adventures of Huckleberry Finn, chapters 15-16"
       }
      ]
     },
@@ -2365,7 +2365,7 @@
     },
     {
      "id": "US5-Q2",
-     "question": "Chapter 31 is the moral centre because Huck...",
+     "question": "In chapter 31, often read as the novel's moral centre, Huck...",
      "options": [
       "Joins the Duke and King's confidence games",
       "Forgives Pap and returns to St Petersburg",
@@ -2409,11 +2409,11 @@
       "One continuous battle along the river"
      ],
      "correct": 1,
-     "explanation": "Each landing tests honour, religion, mobs, and confidence tricks.",
+     "explanation": "Each landing tests honour, religion, mobs (chapter 22), and confidence tricks.",
      "sourceRefs": [
       {
        "sourceId": "us5-primary-texts",
-       "locator": "Adventures of Huckleberry Finn, chapters 17-20 and 31"
+       "locator": "Adventures of Huckleberry Finn, chapters 17-22"
       }
      ]
     },
@@ -2423,7 +2423,7 @@
      "options": [
       "Provide a glossary of Julius's dialect terms",
       "Hide the identity of the tales' author",
-      "Listening as part of the politics",
+      "Make listening itself part of the story's politics",
       "Speed up the plot between Julius's tales"
      ],
      "correct": 2,
@@ -2496,9 +2496,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Dialect dignifies when the speaker narrates and caricatures when only others are spelled oddly, so narration rights, not dialect itself, carry the politics.",
-     "evidence": "Huck narrates in his own speech and judges the respectable world; Chesnutt's Julius in 'The Goophered Grapevine' speaks dialect inside a standard-English frame, so readers watch a white listener decide what the tale means.",
-     "counter": "A rival reading treats all dialect as local-colour comedy; but Huck's chapter 31 and Julius's land deals show dialect speakers out-reasoning their standard-speaking judges."
+     "claim": "Narration rights matter, but they do not by themselves settle the politics of dialect: who narrates, who is spelled phonetically, and who controls the frame can pull in different directions in the same text.",
+     "evidence": "Huck narrates in his own speech and judges the respectable world, yet Jim — denied narration and spelled phonetically — can still be turned toward caricature by the same novel that dignifies Huck; Chesnutt's Julius in 'The Goophered Grapevine' speaks dialect inside a standard-English frame, gaining tactical authority as teller without controlling how the white listener frames or acts on the tale.",
+     "counter": "A rival reading treats all dialect as local-colour comedy; but Huck's chapter 31 shows a vernacular narrator out-reasoning his taught conscience, and Julius's tale — told to talk the Northern narrator out of buying the vineyard Julius profits from, though the narrator buys it anyway and sees the motive — shows a dialect speaker working a standard-speaking listener for advantage. That still leaves Jim's representation as a limit on any simple claim that dialect narration dignifies."
     },
     "sourceRefs": [
      {
@@ -3356,7 +3356,7 @@
      "options": [
       "A bilingual upbringing in two different languages",
       "Two narrators alternating in one novel",
-      "Seeing oneself through white eyes",
+      "The self seen through white eyes",
       "Split publication between two cities"
      ],
      "correct": 2,
@@ -3897,7 +3897,7 @@
      "options": [
       "Dated chapter headings marking each passing year",
       "A family tree printed before the novel",
-      "Sensory association: smell, sound and touch",
+      "Sensory association by smell, sound, and touch",
       "Letters from Caddy explaining the past"
      ],
      "correct": 2,
@@ -4417,7 +4417,7 @@
      "options": [
       "Ignoring racism as a force in Bigger's life",
       "Using first person to narrate Bigger's story",
-      "Reducing Bigger Thomas to a symbol of protest",
+      "Reducing Bigger Thomas to a mere symbol",
       "Writing too little about Chicago's South Side"
      ],
      "correct": 2,
@@ -4950,7 +4950,7 @@
      "id": "US10-Q5",
      "question": "Wirth-Nesher's Call It English argues Jewish American writing...",
      "options": [
-      "Stages English itself as a subject of the writing",
+      "Stages English itself as a subject",
       "Treats English as a transparent translation",
       "Avoids English in favour of Yiddish narration",
       "Rejects American themes for old-country ones"
@@ -4970,7 +4970,7 @@
      "options": [
       "Return to Europe and the old country",
       "Food alone, in a hungry immigrant household",
-      "Food and education, hunger of both kinds",
+      "Both food and education, in equal measure",
       "Political office in the new country"
      ],
      "correct": 2,
@@ -5431,7 +5431,7 @@
      "question": "Ariel's first edition order was arranged by...",
      "options": [
       "Her publisher, without consulting the estate",
-      "Ted Hughes, after her death in 1963",
+      "Ted Hughes, after her death",
       "Robert Lowell, her former teacher",
       "Plath herself, in the order she left"
      ],
@@ -5448,7 +5448,7 @@
      "id": "US11-Q5",
      "question": "Brooks's work chiefly shows that formal virtuosity...",
      "options": [
-      "Can dignify Bronzeville residents in form",
+      "Can dignify ordinary Bronzeville lives",
       "Ended with the war generation of 1945",
       "Belongs in sonnets rather than free verse",
       "Excludes Black life from formal poetry"
@@ -5891,7 +5891,7 @@
      "id": "US12-Q2",
      "question": "Beloved's historical seed was the case of...",
      "options": [
-      "Margaret Garner, who killed her child in 1856",
+      "Margaret Garner, who killed her child",
       "Harriet Tubman, conductor on the Underground Railroad",
       "Sojourner Truth, abolitionist and preacher",
       "Frederick Douglass, author of the Narrative"
@@ -5963,7 +5963,7 @@
      "id": "US12-Q6",
      "question": "The ending's communal exorcism chiefly shows repair as...",
      "options": [
-      "Black women's collective action at 124",
+      "Black women's collective action at the house",
       "Paul D's departure from the haunted house",
       "Sethe's solitary act of self-defence",
       "A legal verdict delivered by the court"
