@@ -3,19 +3,23 @@ import type {
   PhysicsSectionSummary,
   PhysicsUnitSummary,
 } from './types'
-// Require-cast, not a JSON import: a typed JSON import makes tsc
-// infer a literal type for the whole bundle (OOM under load).
-// eslint-disable-next-line @typescript-eslint/no-require-imports
-const meta = require('./meta-data.json') as {
+import metaJson from './meta-data.json'
+
+// Cast through unknown: summaries are generated data, validated by
+// scripts/physics-gates.mjs against the corpus. (A require() cast
+// broke plain-Node ESM consumers — scripts/generate-rubric-
+// scoring.mjs imports the rubrics, which reach this registry.)
+const meta = metaJson as unknown as {
   sections: PhysicsSectionSummary[]
 }
 
 /**
  * Physics metadata registry: section/unit summaries derived by
  * scripts/generate-physics-meta.mjs. Full unit content loads
- * server-side per section (unit-data.ts) — importing the whole
- * corpus here duplicated it across the SSR and server chunks of
- * the single Worker bundle (3.07 MB x2, Dec 31, 2026 dedupe).
+ * server-side per section from public/physics-content/ through
+ * the ASSETS binding (unit-data.ts) — importing the corpus here
+ * (statically or dynamically) bundles it into the single Worker
+ * script and broke the 65,536 KiB upload limit.
  */
 export const PHYSICS_SECTIONS: PhysicsSectionSummary[] = meta.sections
 export const PHYSICS_UNITS: PhysicsUnitSummary[] = PHYSICS_SECTIONS.flatMap(

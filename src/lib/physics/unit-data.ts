@@ -3,35 +3,76 @@ import type { PhysicsUnit, PhysicsUnitContent } from './types'
 
 /**
  * Full Physics unit content, loaded server-side one section at a
- * time. Dynamic imports keep each section's data in its own chunk
- * and out of hub/section/client bundles (bundle dedupe).
- * Never import this from a client component.
+ * time. The section corpus lives in `public/physics-content/` and
+ * is loaded at runtime through the Workers static-assets binding
+ * (filesystem fallback under plain `next start`/tests), NOT
+ * imported: importing ~3.5 MB of JSON — statically or via dynamic
+ * per-section imports — bundles the corpus into the Worker script
+ * and pushed the upload over the 65,536 KiB Workers limit.
+ * Metadata summaries stay synchronous in registry.ts
+ * (meta-data.json). `run_worker_first` in wrangler.jsonc plus the
+ * scoped middleware in src/middleware.ts (and the
+ * /physics-content/[...path] route) keep the raw corpus from
+ * being served publicly; the ASSETS binding fetch still reaches
+ * the files. Never import this from a client component.
  */
-const SECTION_LOADERS: Record<
-  number,
-  () => Promise<{ sectionIndex: number; units: PhysicsUnitContent[] }>
-> = {
-  1: async () => (await import('./content/section-1.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  2: async () => (await import('./content/section-2.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  3: async () => (await import('./content/section-3.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  4: async () => (await import('./content/section-4.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  5: async () => (await import('./content/section-5.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  6: async () => (await import('./content/section-6.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  7: async () => (await import('./content/section-7.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  8: async () => (await import('./content/section-8.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  9: async () => (await import('./content/section-9.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  10: async () => (await import('./content/section-10.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  11: async () => (await import('./content/section-11.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  12: async () => (await import('./content/section-12.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  13: async () => (await import('./content/section-13.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  14: async () => (await import('./content/section-14.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  15: async () => (await import('./content/section-15.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  16: async () => (await import('./content/section-16.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  17: async () => (await import('./content/section-17.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  18: async () => (await import('./content/section-18.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  19: async () => (await import('./content/section-19.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  20: async () => (await import('./content/section-20.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
-  21: async () => (await import('./content/section-21.json', { with: { type: 'json' } })).default as unknown as { sectionIndex: number; units: PhysicsUnitContent[] },
+
+interface PhysicsSectionFile {
+  sectionIndex: number
+  units: PhysicsUnitContent[]
+}
+
+async function fetchSectionFile(
+  sectionIndex: number,
+): Promise<PhysicsSectionFile> {
+  const file = `section-${sectionIndex}.json`
+  // Workers: static-assets binding (files ship with the deploy,
+  // outside the Worker script bundle).
+  try {
+    const { getCloudflareContext } = await import('@opennextjs/cloudflare')
+    const assets = getCloudflareContext().env.ASSETS
+    if (assets) {
+      const res = await assets.fetch(
+        `https://physics-content.local/physics-content/${file}`,
+      )
+      if (!res.ok) {
+        throw new Error(
+          `physics: assets fetch ${file} failed with ${res.status}`,
+        )
+      }
+      return (await res.json()) as PhysicsSectionFile
+    }
+  } catch (err) {
+    // A failed assets fetch is a real deploy defect; only fall
+    // through to the filesystem when there is no Worker context
+    // at all (plain `next start`, tests, gates).
+    if (err instanceof Error && err.message.startsWith('physics:')) throw err
+  }
+  const { readFile } = await import('node:fs/promises')
+  const { join } = await import('node:path')
+  const text = await readFile(
+    join(process.cwd(), 'public', 'physics-content', file),
+    'utf8',
+  )
+  return JSON.parse(text) as PhysicsSectionFile
+}
+
+const sectionCache = new Map<number, Promise<PhysicsSectionFile>>()
+
+/** Section file, loaded once per isolate/process and cached.
+ * A failed load is not cached, so a later request can retry. */
+function loadSectionFile(
+  sectionIndex: number,
+): Promise<PhysicsSectionFile> {
+  let cached = sectionCache.get(sectionIndex)
+  if (!cached) {
+    cached = fetchSectionFile(sectionIndex).catch((err) => {
+      sectionCache.delete(sectionIndex)
+      throw err
+    })
+    sectionCache.set(sectionIndex, cached)
+  }
+  return cached
 }
 
 export async function loadPhysicsUnit(
@@ -41,7 +82,7 @@ export async function loadPhysicsUnit(
   const summary = physicsUnitSummary(sectionId, unitId)
   const section = physicsSection(sectionId)
   if (!summary || !section) return null
-  const { units } = await SECTION_LOADERS[section.index]()
+  const { units } = await loadSectionFile(section.index)
   const content = units.find((u) => u.id === unitId)
   if (!content) return null
   return {
@@ -59,7 +100,7 @@ export async function loadPhysicsUnit(
 export async function loadAllPhysicsUnits(): Promise<PhysicsUnit[]> {
   const perSection = await Promise.all(
     PHYSICS_SECTIONS.map(async (section) => {
-      const { units } = await SECTION_LOADERS[section.index]()
+      const { units } = await loadSectionFile(section.index)
       const byId = new Map(units.map((u) => [u.id, u]))
       return section.units.map((summary) => ({
         ...byId.get(summary.id)!,

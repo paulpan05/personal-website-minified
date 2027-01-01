@@ -1,8 +1,10 @@
 /**
- * Physics surface content types. Content lives as JSON under
- * src/lib/physics/content/ (one file per section plus the manifest
- * that carries section titles, order, waves, and per-unit
- * accelerated/diagram/code flags). Server components and gates read
+ * Physics surface content types. Section content lives as JSON
+ * under public/physics-content/ (one file per section, loaded at
+ * runtime via the static-assets binding so the corpus stays out
+ * of the Worker bundle); the manifest in src/lib/physics/content/
+ * carries section titles, order, waves, and per-unit
+ * accelerated/diagram/code flags. Server components and gates read
  * it through registry.ts; client islands receive only the slice
  * they render, never the whole corpus.
  */

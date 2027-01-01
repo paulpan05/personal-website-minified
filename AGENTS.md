@@ -325,7 +325,9 @@ Workers via OpenNext. Canonical origin:
   paths. Public signed-out, noindex, sign-in only for progress
   (assessment section key `physics` — never in Study nav/hub/
   registry); Sites Hub + footer listing domain-paired, not main
-  nav. Corpus `src/lib/physics/content/` via registry; counts/
+  nav. Corpus `public/physics-content/` loaded at runtime via
+  the ASSETS binding (never imported — bundle limit; manifest +
+  meta summaries only in `src/lib/physics/`); counts/
   hours derived, never hard-coded. KaTeX server-rendered
   htmlAndMathml strict; diagrams computed SVG from spec,
   labelled schematic. Practice/code self-judged (no judge).

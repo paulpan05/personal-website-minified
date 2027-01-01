@@ -24,6 +24,9 @@ import katex from 'katex'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const physicsDir = join(root, 'src/lib/physics')
 const contentDir = join(physicsDir, 'content')
+// Section corpus ships as static assets (runtime-loaded, not
+// bundled into the Worker); only the manifest stays in src.
+const sectionDir = join(root, 'public/physics-content')
 
 const DISCLOSURE_PHRASES = [
   'ai-generated',
@@ -73,7 +76,7 @@ function loadCorpus() {
   const sections = manifest.sections.map((section) => {
     const file = JSON.parse(
       readFileSync(
-        join(contentDir, `section-${section.index}.json`),
+        join(sectionDir, `section-${section.index}.json`),
         'utf8',
       ),
     )
@@ -434,6 +437,7 @@ function validateSourceTree() {
   const failures = []
   const files = [
     ...walk(physicsDir),
+    ...walk(sectionDir),
     ...walk(join(root, 'src/components/Physics')),
     ...walk(join(root, 'src/app/physics')),
     join(root, 'src/styles/_physics.scss'),

@@ -22,7 +22,7 @@ const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
 // app code loads them lazy per section via unit-data.ts).
 const PHYSICS_UNITS: import("../src/lib/physics/types").PhysicsUnit[] = PHYSICS_SECTIONS.flatMap((section) => {
 	const file = JSON.parse(
-		readFileSync(join(process.cwd(), `src/lib/physics/content/section-${section.index}.json`), "utf8"),
+		readFileSync(join(process.cwd(), `public/physics-content/section-${section.index}.json`), "utf8"),
 	);
 	const byId = new Map<string, import("../src/lib/physics/types").PhysicsUnitContent>(file.units.map((u: import("../src/lib/physics/types").PhysicsUnitContent) => [u.id, u]));
 	return section.units.map((summary) => ({
@@ -167,6 +167,7 @@ test("no disclosure wording anywhere in Physics layers", () => {
 	];
 	const roots = [
 		"src/lib/physics",
+		"public/physics-content",
 		"src/components/Physics",
 		"src/app/physics",
 	];
