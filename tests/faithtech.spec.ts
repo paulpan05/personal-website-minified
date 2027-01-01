@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { FAITHTECH_SECTIONS, FAITHTECH_SOURCES, FAITHTECH_SUMMARIES } from "../src/lib/faithtech/content";
+import { FAITHTECH_CONTENT_PIN, FAITHTECH_SECTIONS, FAITHTECH_SOURCES, FAITHTECH_SUMMARIES } from "../src/lib/faithtech/content";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { faithtechGateErrors } from "../src/lib/faithtech/gates";
@@ -23,9 +23,9 @@ test("faithtech hosts pair by domain and guard both ways", () => {
 });
 
 test("faithtech content counts are derived and gates pass with fixtures failing", () => {
-  const FAITHTECH_UNITS = readdirSync(join(process.cwd(), "src/lib/faithtech"))
-    .filter((f) => f.startsWith("units-") && f.endsWith(".json"))
-    .flatMap((f) => JSON.parse(readFileSync(join(process.cwd(), "src/lib/faithtech", f), "utf8")))
+  const FAITHTECH_UNITS = readdirSync(join(process.cwd(), "public/faithtech-content"))
+    .filter((f) => f.endsWith(".json"))
+    .flatMap((f) => JSON.parse(readFileSync(join(process.cwd(), "public/faithtech-content", f), "utf8")))
     .sort((a: { section: number; id: string }, b: { section: number; id: string }) => a.section - b.section || a.id.localeCompare(b.id));
   expect(FAITHTECH_UNITS.length).toBe(FAITHTECH_SUMMARIES.length);
   expect(FAITHTECH_UNITS.filter((u) => u.accelerated).length).toBeGreaterThan(0);
@@ -69,4 +69,14 @@ test("faithtech lecture keys are whitelisted under faithtech/ prefix", () => {
   expect(parseFaithtechLectureKey(unit.id, "short", "lecture.mp4")?.key).toBe(`faithtech/${unit.id}/short/lecture.mp4`);
   expect(parseFaithtechLectureKey(unit.id, "short", "../secret")).toBeNull();
   expect(parseFaithtechLectureKey("nope", "short", "lecture.mp4")).toBeNull();
+});
+
+test("faithtech externalized pin agrees and raw corpus 404s", async ({ request }) => {
+  expect(FAITHTECH_CONTENT_PIN.counts.units).toBe(FAITHTECH_SUMMARIES.length);
+  expect(FAITHTECH_CONTENT_PIN.counts.sections).toBe(FAITHTECH_SECTIONS.length);
+  const origin = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
+  const raw = await request.get(
+    `${origin}/faithtech-content/${FAITHTECH_SECTIONS[0].slug}.json`,
+  );
+  expect(raw.status()).toBe(404);
 });

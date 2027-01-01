@@ -1,3 +1,4 @@
+import type { ContentPin } from '../content-store'
 import type { FaithTechSection, FaithTechSource, FaithTechUnit, UnitSummary } from './types'
 // Require-cast, not a JSON import: a typed JSON import makes tsc
 // infer a literal type for the whole bundle (OOM under load).
@@ -6,6 +7,7 @@ const meta = require('./meta-data.json') as {
   sections: FaithTechSection[]; sources: FaithTechSource[]
   summaries: UnitSummary[]
   glossary: { term: string; def: string; unitId: string }[]
+  pin: ContentPin
 }
 
 /**
@@ -22,6 +24,8 @@ export const FAITHTECH_SECTIONS = meta.sections
 export const FAITHTECH_SOURCES = meta.sources
 export const FAITHTECH_SUMMARIES = meta.summaries
 export const FAITHTECH_GLOSSARY = meta.glossary
+/** Content pin for public/faithtech-content/ (see content-store.ts). */
+export const FAITHTECH_CONTENT_PIN: ContentPin = meta.pin
 
 export const unitSummary = (u: FaithTechUnit): UnitSummary => ({
   id: u.id, slug: u.slug, title: u.title, question: u.question, minutes: u.minutes,

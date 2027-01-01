@@ -1,38 +1,49 @@
+import { loadContentSection } from '../content-store'
+import { FAITHTECH_CONTENT_PIN } from './content'
 import type { FaithTechUnit } from './types'
 
 /**
  * Full Faith Tech unit content, loaded server-side one section at
- * a time. Dynamic imports keep each section's data in its own
- * chunk and out of hub/section/client bundles (bundle dedupe,
- * Dec 31, 2026). Never import this from a client component.
+ * a time from `public/faithtech-content/` through the Workers
+ * static-assets binding (see src/lib/content-store.ts), NOT
+ * imported: importing the corpus — statically or via dynamic
+ * per-section imports — bundles it into the Worker script and
+ * broke the 65,536 KiB upload limit. Metadata stays synchronous
+ * in content.ts; the content pin there is generated with the
+ * section files. `run_worker_first` in wrangler.jsonc plus the
+ * scoped middleware in src/middleware.ts (and the
+ * /faithtech-content/[...path] route) keep the raw corpus from
+ * being served publicly; the ASSETS binding fetch still reaches
+ * the files. A pinned section that fails to load throws
+ * ContentUnavailableError — never render an empty unit. Never
+ * import this from a client component.
  */
-const SECTION_LOADERS: Record<string, () => Promise<FaithTechUnit[]>> = {
-  '1-foundations': async () => (await import('./units-1-foundations.json')).default as FaithTechUnit[],
-  '2-theology-of-technology': async () => (await import('./units-2-theology-of-technology.json')).default as FaithTechUnit[],
-  '3-bible-software-and-digital-scripture': async () => (await import('./units-3-bible-software-and-digital-scripture.json')).default as FaithTechUnit[],
-  '4-ai-ethics-and-the-theology-of-ai': async () => (await import('./units-4-ai-ethics-and-the-theology-of-ai.json')).default as FaithTechUnit[],
-  '5-church-media-and-worship-technology': async () => (await import('./units-5-church-media-and-worship-technology.json')).default as FaithTechUnit[],
-  '6-missions-technology': async () => (await import('./units-6-missions-technology.json')).default as FaithTechUnit[],
-  '7-digital-discipleship-and-formation': async () => (await import('./units-7-digital-discipleship-and-formation.json')).default as FaithTechUnit[],
-  '8-privacy-security-and-safety': async () => (await import('./units-8-privacy-security-and-safety.json')).default as FaithTechUnit[],
-  '9-product-tentmaking-and-ministry-economics': async () => (await import('./units-9-product-tentmaking-and-ministry-economics.json')).default as FaithTechUnit[],
-  '10-capstone': async () => (await import('./units-10-capstone.json')).default as FaithTechUnit[],
+export async function loadFaithtechSection(
+  sectionSlug: string,
+): Promise<FaithTechUnit[] | null> {
+  if (!FAITHTECH_CONTENT_PIN.sections[sectionSlug]) return null
+  return loadContentSection<FaithTechUnit[]>(
+    FAITHTECH_CONTENT_PIN,
+    sectionSlug,
+  )
 }
 
 export async function loadFaithtechUnit(
   sectionSlug: string,
   slug: string,
 ): Promise<FaithTechUnit | null> {
-  const loader = SECTION_LOADERS[sectionSlug]
-  if (!loader) return null
-  const units = await loader()
-  return units.find((u) => u.slug === slug) ?? null
+  const units = await loadFaithtechSection(sectionSlug)
+  return units?.find((u) => u.slug === slug) ?? null
 }
 
 /** All units in registry order — gates/tests only, never a page. */
 export async function loadAllFaithtechUnits(): Promise<FaithTechUnit[]> {
   const perSection = await Promise.all(
-    Object.values(SECTION_LOADERS).map((load) => load()),
+    Object.keys(FAITHTECH_CONTENT_PIN.sections).map((slug) =>
+      loadFaithtechSection(slug),
+    ),
   )
-  return perSection.flat().sort((a, b) => a.section - b.section || a.id.localeCompare(b.id))
+  return perSection
+    .flatMap((units) => units ?? [])
+    .sort((a, b) => a.section - b.section || a.id.localeCompare(b.id))
 }
