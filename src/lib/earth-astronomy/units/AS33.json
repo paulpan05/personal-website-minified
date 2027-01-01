@@ -16,7 +16,7 @@
  "entry": {
   "invitation": "A planet in the habitable zone receives about the right amount of starlight for liquid water, which is the beginning of the question, not the answer.",
   "whyItMatters": "Habitability and life claims attract the strongest headlines and the weakest inference if context is skipped. Separating insolation, climate, atmosphere retention, and biosignature false positives keeps each claim at its earned strength.",
-  "shortAnswer": "Equilibrium temperature follows from balancing absorbed starlight against thermal emission, depending on orbital distance, stellar luminosity, albedo, and heat redistribution. The classical habitable zone refines that into insolation limits where climate models with Earth-like carbon dioxide feedback keep surface water liquid: too close, water vapour feedback runs away; too far, carbon dioxide condensation and scattering freeze the surface despite greenhouse warming. Those limits assume a rocky planet with water inventory, atmosphere, and geological cycling, none of which insolation measures. A planet can sit in the zone and be airless, desiccated, or Venus-like, and life could in principle persist outside it in subsurface oceans. Biosignature logic therefore starts from planetary context: mass, radius, orbit, stellar activity, atmosphere presence, and chemical environment. Candidate gases such as oxygen, ozone, methane, or nitrous oxide must then survive abiotic production routes, photochemistry, escape, and instrumental systematics, ideally with multiple gases in disequilibrium and seasonal or spatial patterns. A single spectral feature at low significance is a prompt for follow-up, not a detection of life.",
+  "shortAnswer": "Equilibrium temperature follows from balancing absorbed starlight against thermal emission, depending on orbital distance, stellar luminosity, albedo (the fraction of incoming light reflected), and heat redistribution. The classical habitable zone refines that into insolation limits (insolation being the stellar flux received at the planet) where climate models with Earth-like carbon dioxide feedback keep surface water liquid: too close, water vapour feedback runs away; too far, carbon dioxide condensation and scattering freeze the surface despite greenhouse warming. Those limits assume a rocky planet with water inventory, atmosphere, and geological cycling, none of which insolation measures. A planet can sit in the zone and be airless, desiccated, or Venus-like, and life could in principle persist outside it in subsurface oceans. Biosignature logic therefore starts from planetary context: mass, radius, orbit, stellar activity, atmosphere presence, and chemical environment. Candidate gases such as oxygen, ozone, methane, or nitrous oxide must then survive abiotic production routes, photochemistry, escape, and instrumental systematics, ideally with multiple gases in disequilibrium and seasonal or spatial patterns. A single spectral feature at low significance is a prompt for follow-up, not a detection of life.",
   "canSay": [
    "Habitable zone is an insolation and climate-model range, not measured habitability.",
    "Equilibrium temperature depends on albedo and redistribution assumptions stated with it.",
@@ -89,7 +89,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "topic: habitability and planetary climates"
+       "locator": "Planets and Life chapter"
       }
      ]
     },
@@ -101,7 +101,7 @@
      "sourceRefs": [
       {
        "sourceId": "heng-exoplanet-atmospheres",
-       "locator": "topic: habitable zone and climate limits"
+       "locator": "Ch. 4, Temperature-Pressure Profiles; Ch. 13, Atmospheric Escape"
       }
      ]
     },
@@ -113,7 +113,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "topic: habitable zone outer edge"
+       "locator": "Planets and Life chapter"
       }
      ]
     },
@@ -125,7 +125,7 @@
      "sourceRefs": [
       {
        "sourceId": "seager-exoplanets",
-       "locator": "topic: habitable zone definitions"
+       "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
       }
      ]
     }
@@ -144,31 +144,31 @@
      "sourceRefs": [
       {
        "sourceId": "heng-exoplanet-atmospheres",
-       "locator": "topic: atmosphere escape and habitability"
+       "locator": "Ch. 4, Temperature-Pressure Profiles; Ch. 13, Atmospheric Escape"
       }
      ]
     },
     {
-     "text": "Tidal locking concentrates heating on one hemisphere, but atmospheres or oceans thicker than roughly a tenth of a bar transport heat efficiently in models, preventing nightside atmospheric collapse for many compositions. Locking changes climate pattern and observable phase curves; it is not a habitability veto by itself.",
+     "text": "Tidal locking concentrates heating on one hemisphere, but an atmosphere thicker than roughly a tenth of a bar transports heat efficiently in models, preventing nightside atmospheric collapse for many compositions; a deep ocean likewise redistributes heat through its circulation and heat capacity, though the relevant quantity there is ocean depth and mixing, not a pressure threshold. Locking changes climate pattern and observable phase curves; it is not a habitability veto by itself.",
      "claimIds": [
       "C07"
      ],
      "sourceRefs": [
       {
-       "sourceId": "lissauer-depater-2019",
-       "locator": "topic: tidally locked planet climates"
+       "sourceId": "seager-exoplanets",
+       "locator": "Showman, Cho & Menou, Atmospheric Circulation of Exoplanets"
       }
      ]
     },
     {
-     "text": "Mass and radius establish whether a zone planet is rocky, water-rich, or gas-enveloped; a sub-Neptune in the zone is not an Earth analogue however temperate its equilibrium temperature. Composition context gates biosignature interpretation because gas envelopes hide surfaces and alter photochemistry completely.",
+     "text": "Mass and radius constrain, but do not by themselves establish, whether a zone planet is rocky, water-rich, or gas-enveloped: composition from mass and radius is degenerate, since for example a water-rich planet and a rocky planet with a thin hydrogen-helium envelope can match the same mass and radius. A sub-Neptune in the zone is not an Earth analogue however temperate its equilibrium temperature. Composition context gates biosignature interpretation because gas envelopes hide surfaces and alter photochemistry completely, and breaking the degeneracy needs atmospheric or other independent evidence.",
      "claimIds": [
       "C05"
      ],
      "sourceRefs": [
       {
        "sourceId": "seager-exoplanets",
-       "locator": "topic: habitable planet characterisation"
+       "locator": "Sotin, Jackson & Seager, Terrestrial Planet Interiors"
       }
      ]
     },
@@ -181,7 +181,7 @@
      "sourceRefs": [
       {
        "sourceId": "depater-lissauer-2e",
-       "locator": "topic: planetary habitability and evolution"
+       "locator": "Ch. 12, Extrasolar Planets"
       }
      ]
     }
@@ -198,20 +198,24 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "heng-exoplanet-atmospheres",
+       "locator": "Ch. 6, Introduction to Atmospheric Chemistry; Ch. 7, A Hierarchy of Atmospheric Chemistries"
+      },
+      {
        "sourceId": "seager-exoplanets",
-       "locator": "topic: biosignature gases and false-positive routes"
+       "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
       }
      ]
     },
     {
-     "text": "Methane alone is weak evidence: serpentinisation of ultramafic rock, volcanic outgassing, and primordial inventory supply abiotic methane, while photochemistry destroys it on timescales requiring replenishment flux estimates. A biosignature case must show required surface flux exceeds plausible abiotic supply for that planet's context.",
+     "text": "Methane alone is weak evidence: serpentinisation (water reacting with ultramafic rock, producing hydrogen that can reduce carbon dioxide to methane), volcanic outgassing, and primordial inventory supply abiotic methane, while photochemistry destroys it on timescales requiring replenishment flux estimates. A biosignature case must show required surface flux exceeds plausible abiotic supply for that planet's context.",
      "claimIds": [
       "C09"
      ],
      "sourceRefs": [
       {
        "sourceId": "seager-exoplanets",
-       "locator": "topic: biosignature gases"
+       "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
       }
      ]
     },
@@ -223,7 +227,7 @@
      "sourceRefs": [
       {
        "sourceId": "seager-exoplanets",
-       "locator": "topic: biosignature gases and false-positive routes"
+       "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
       }
      ]
     },
@@ -235,7 +239,7 @@
      "sourceRefs": [
       {
        "sourceId": "seager-exoplanets",
-       "locator": "topic: biosignature detection strategies"
+       "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
       }
      ]
     }
@@ -253,7 +257,7 @@
      "sourceRefs": [
       {
        "sourceId": "seager-exoplanets",
-       "locator": "topic: biosignature gases and false-positive routes"
+       "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
       }
      ]
     },
@@ -266,7 +270,7 @@
      "sourceRefs": [
       {
        "sourceId": "seager-exoplanets",
-       "locator": "topic: atmosphere characterisation limits"
+       "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
       }
      ]
     },
@@ -278,7 +282,7 @@
      "sourceRefs": [
       {
        "sourceId": "depater-lissauer-2e",
-       "locator": "topic: ocean worlds and habitability"
+       "locator": "Ch. 12, Extrasolar Planets"
       }
      ]
     },
@@ -290,7 +294,7 @@
      "sourceRefs": [
       {
        "sourceId": "openstax-astronomy-2e",
-       "locator": "topic: life beyond Earth and evidence"
+       "locator": "Ch. 30, Life in the Universe (§30.2, Astrobiology)"
       }
      ]
     }
@@ -309,7 +313,7 @@
    "id": "d2",
    "title": "Biosignature evidence chain",
    "kind": "feedback",
-   "spec": "Flow diagram boxes in order: insolation in zone, rocky mass-radius, atmosphere detected, water and climate context, candidate gas abundance, abiotic routes excluded, disequilibrium or pattern, independent confirmation. Annotate failure modes in order: airless or Venus-like despite insolation; sub-Neptune envelope hides surface; flat spectrum from clouds or no air; dry or carbon-monoxide-rich context favours abiotic oxygen; abundance posterior too wide to need replenishment flux; serpentinisation or photolysis supplies the gas; single gas without disequilibrium partner; systematics or stellar contamination not reproduced by a second instrument.",
+   "spec": "Flow diagram boxes in order: insolation in zone, mass-radius composition constrained, atmosphere detected, water and climate context, candidate gas abundance, abiotic routes excluded, disequilibrium or pattern, independent confirmation. Annotate failure modes in order: airless or Venus-like despite insolation; mass-radius degeneracy unresolved, or a sub-Neptune envelope hides the surface; flat spectrum from clouds or no air; dry or carbon-monoxide-rich context favours abiotic oxygen; abundance posterior too wide to need replenishment flux; serpentinisation or photolysis supplies the gas; single gas without disequilibrium partner; systematics or stellar contamination not reproduced by a second instrument.",
    "alt": "Claim strength is capped by the weakest completed link in the evidence chain."
   }
  ],
@@ -317,20 +321,20 @@
  "codeNaReason": "The equilibrium-temperature calculation is carried in practice with stated inputs; the diagrams carry the zone band and evidence chain.",
  "practice": {
   "title": "Equilibrium temperature and claim audit",
-  "prompt": "Given: stellar luminosity 0.04 solar, semimajor axis 0.20 astronomical units, albedo 0.30, full redistribution, Earth equilibrium temperature anchor 255 K at 1 AU around Sun with same albedo. Compute equilibrium temperature in kelvin, then audit a claim of life from one methane feature.",
+  "prompt": "Given: stellar luminosity 0.04 solar, semimajor axis 0.25 astronomical units, albedo 0.30, full redistribution, Earth equilibrium temperature anchor 255 K at 1 AU around Sun with same albedo. Compute equilibrium temperature in kelvin, then audit a claim of life from one methane feature.",
   "checker": {
    "type": "numeric",
-   "expected": 255,
-   "tolerance": 8,
+   "expected": 228,
+   "tolerance": 6,
    "unit": "kelvin"
   },
   "rubric": [
-   "Flux ratio computed as luminosity over distance squared relative to Earth",
-   "Temperature scales as flux to one quarter, giving near 255 kelvin",
+   "Flux ratio computed as luminosity over distance squared relative to Earth, 0.04/0.0625 = 0.64",
+   "Temperature scales as flux to one quarter, 255 x 0.64^(1/4), giving near 228 kelvin",
    "States zone membership does not establish atmosphere, water, or life",
    "Methane audit demands abundance, abiotic flux comparison, significance, and confirmation"
   ],
-  "solution": "Flux relative to Earth = 0.04/0.20² = 1.0, so equilibrium temperature equals the Earth anchor, about 255 K for albedo 0.3 and full redistribution; surface temperature would exceed this only with greenhouse warming and an atmosphere. One methane feature does not establish life: need abundance posterior, significance after systematics and stellar contamination, required replenishment flux versus serpentinisation and outgassing, oxidant context, and independent confirmation."
+  "solution": "Flux relative to Earth = 0.04/0.25^2 = 0.64, so equilibrium temperature = 255 x 0.64^(1/4) = 255 x 0.894, about 228 K for albedo 0.3 and full redistribution; surface temperature would exceed this only with greenhouse warming and an atmosphere. One methane feature does not establish life: need abundance posterior, significance after systematics and stellar contamination, required replenishment flux versus serpentinisation and outgassing, oxidant context, and independent confirmation."
  },
  "cards": [
   {
@@ -343,7 +347,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "topic: equilibrium temperature"
+     "locator": "Planets and Life chapter"
     }
    ]
   },
@@ -357,7 +361,7 @@
    "sourceRefs": [
     {
      "sourceId": "heng-exoplanet-atmospheres",
-     "locator": "topic: habitable-zone climate models"
+     "locator": "Ch. 4, Temperature-Pressure Profiles; Ch. 13, Atmospheric Escape"
     }
    ]
   },
@@ -370,8 +374,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "seager-exoplanets",
-     "locator": "topic: inner edge, moist and runaway greenhouse"
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "Ch. 4, Temperature-Pressure Profiles"
     }
    ]
   },
@@ -384,8 +388,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "depater-lissauer-2e",
-     "locator": "topic: outer edge and maximum greenhouse"
+     "sourceId": "lissauer-depater-2019",
+     "locator": "Planets and Life chapter"
     }
    ]
   },
@@ -399,7 +403,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "topic: zone membership versus habitability"
+     "locator": "Planets and Life chapter"
     }
    ]
   },
@@ -413,7 +417,7 @@
    "sourceRefs": [
     {
      "sourceId": "heng-exoplanet-atmospheres",
-     "locator": "topic: stellar activity and atmosphere retention"
+     "locator": "Ch. 4, Temperature-Pressure Profiles; Ch. 13, Atmospheric Escape"
     }
    ]
   },
@@ -427,7 +431,7 @@
    "sourceRefs": [
     {
      "sourceId": "seager-exoplanets",
-     "locator": "topic: tidal locking and heat redistribution"
+     "locator": "Showman, Cho & Menou, Atmospheric Circulation of Exoplanets"
     }
    ]
   },
@@ -440,8 +444,12 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "depater-lissauer-2e",
-     "locator": "topic: abiotic oxygen routes"
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "Ch. 6, Introduction to Atmospheric Chemistry; Ch. 7, A Hierarchy of Atmospheric Chemistries"
+    },
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
     }
    ]
   },
@@ -455,7 +463,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "topic: abiotic methane sources"
+     "locator": "Planets and Life chapter"
     }
    ]
   },
@@ -469,7 +477,7 @@
    "sourceRefs": [
     {
      "sourceId": "seager-exoplanets",
-     "locator": "topic: oxidant-reductant disequilibrium"
+     "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
     }
    ]
   }
@@ -492,7 +500,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "topic: equilibrium temperature"
+     "locator": "Planets and Life chapter"
     }
    ]
   },
@@ -513,7 +521,7 @@
    "sourceRefs": [
     {
      "sourceId": "heng-exoplanet-atmospheres",
-     "locator": "topic: inner edge, moist and runaway greenhouse"
+     "locator": "Ch. 4, Temperature-Pressure Profiles; Ch. 13, Atmospheric Escape"
     }
    ]
   },
@@ -522,7 +530,7 @@
    "question": "A sub-Neptune in the habitable zone is not an Earth analogue because:",
    "options": [
     "its orbit must be highly eccentric",
-    "its equilibrium temperature is exactly zero kelvin",
+    "its surface gravity is too low to hold any atmosphere",
     "gas envelope hides any surface from view",
     "it cannot receive any stellar flux"
    ],
@@ -534,7 +542,7 @@
    "sourceRefs": [
     {
      "sourceId": "seager-exoplanets",
-     "locator": "topic: zone membership versus habitability"
+     "locator": "Sotin, Jackson & Seager, Terrestrial Planet Interiors"
     }
    ]
   },
@@ -544,7 +552,7 @@
    "options": [
     "abiotic carbon dioxide photolysis route",
     "ocean-covered surface with widespread forests",
-    "instrument failure in every such case observed",
+    "a surface ocean releasing oxygen and carbon monoxide together",
     "certain photosynthetic life present on surface"
    ],
    "answerIndex": 0,
@@ -554,8 +562,12 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "depater-lissauer-2e",
-     "locator": "topic: abiotic oxygen routes"
+     "sourceId": "heng-exoplanet-atmospheres",
+     "locator": "Ch. 6, Introduction to Atmospheric Chemistry; Ch. 7, A Hierarchy of Atmospheric Chemistries"
+    },
+    {
+     "sourceId": "seager-exoplanets",
+     "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
     }
    ]
   },
@@ -576,7 +588,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "topic: abiotic methane sources"
+     "locator": "Planets and Life chapter"
     }
    ]
   },
@@ -585,7 +597,7 @@
    "question": "Oxygen plus methane together is stronger because they:",
    "options": [
     "never react with each other chemically",
-    "destroy each other without continuous fluxes",
+    "destroy each other, so both need continuous replenishment",
     "are both produced only by surface rocks",
     "absorb at identical wavelengths in spectra"
    ],
@@ -597,7 +609,7 @@
    "sourceRefs": [
     {
      "sourceId": "seager-exoplanets",
-     "locator": "topic: oxidant-reductant disequilibrium"
+     "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
     }
    ]
   },
@@ -618,7 +630,7 @@
    "sourceRefs": [
     {
      "sourceId": "seager-exoplanets",
-     "locator": "topic: tidal locking and heat redistribution"
+     "locator": "Showman, Cho & Menou, Atmospheric Circulation of Exoplanets"
     }
    ]
   },
@@ -638,8 +650,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "depater-lissauer-2e",
-     "locator": "topic: biosignature claim standards and false positives"
+     "sourceId": "seager-exoplanets",
+     "locator": "Meadows & Seager, Terrestrial Planet Atmospheres and Biosignatures"
     }
    ]
   }
@@ -756,7 +768,7 @@
   },
   {
    "sourceId": "openstax-astronomy-2e",
-   "note": "Plain-entry overview and post-2017 population context"
+   "note": "Introductory astrobiology overview and observational status to 2022 (Ch. 30)."
   }
  ],
  "datedFacts": [
@@ -766,7 +778,7 @@
    "sourceId": "lissauer-depater-2019"
   },
   {
-   "fact": "Single-feature biosignature claims remain below life-detection claim strength without abiotic exclusion and independent confirmation",
+   "fact": "As of 2022, no exoplanet biosignature had been confirmed; candidate gas detections remained subject to abiotic production routes and required independent confirmation",
    "asOf": "2022",
    "sourceId": "openstax-astronomy-2e"
   }

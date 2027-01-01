@@ -16,7 +16,7 @@
  "entry": {
   "invitation": "Saturn's rings look solid from Earth, but they are a swarm of ice particles, each orbiting Saturn like a tiny moon.",
   "whyItMatters": "They stay flat and thin because collisions damp vertical motion. Moons inside and outside the rings tug gravitationally, carving gaps and keeping edges sharp.",
-  "shortAnswer": "A ring is a disk of particles orbiting inside or near the Roche limit, the distance within which a planet's tides exceed a body's self-gravity and prevent loose material accreting into a single moon. Saturn's main rings span roughly 74,000 to 137,000 kilometres from the planet's centre yet are only about ten metres thick in places, made mostly of water ice particles from centimetres to metres. Collisions between particles dissipate random motion, flattening the disk, while Keplerian shear means inner particles orbit faster, stretching any clump. Moons sculpt the rings: Mimas's 2-to-1 resonance fixes the B ring's outer edge at the Cassini Division's inner boundary, embedded moonlets like Pan and Daphnis open gaps and raise edge waves, and shepherd moons confine narrow rings at Uranus and Neptune. Ring material may be young, recycled from a disrupted moon or comet, and is slowly raining into Saturn. Rings also appear around smaller bodies, including Quaoar's dense ring well outside its Roche limit (reported in 2023), and possibly exoplanets, so the resonance and confinement physics learned at Saturn, Uranus, and Neptune is the general toolkit for any particle disk around a planet.",
+  "shortAnswer": "A ring is a disk of particles orbiting inside or near the Roche limit, the distance within which a planet's tides exceed a body's self-gravity and prevent loose material accreting into a single moon. Saturn's main rings span roughly 74,000 to 137,000 kilometres from the planet's centre yet are only about ten metres thick in places, made mostly of water ice particles from centimetres to metres. Collisions between particles dissipate random motion, flattening the disk, while Keplerian shear means inner particles orbit faster, stretching any clump. Moons sculpt the rings: Mimas's 2-to-1 resonance fixes the B ring's outer edge at the Cassini Division's inner boundary, embedded moonlets like Pan and Daphnis open gaps and raise edge waves, and shepherd moons confine narrow rings at Uranus and Neptune. Ring material may be young, recycled from a disrupted moon or comet, and is slowly raining into Saturn. The other giant planets have their own, much fainter ring systems, and claimed exoplanet ring systems remain unconfirmed, so the resonance and confinement physics learned at Saturn, Uranus, and Neptune is the general toolkit for any particle disk around a planet.",
   "canSay": [
    "Inside the Roche limit, tides prevent particles accreting into a moon.",
    "Collisions flatten rings; Keplerian shear stretches clumps apart.",
@@ -33,7 +33,7 @@
  "claims": [
   {
    "id": "C01",
-   "claim": "The Roche limit marks where planetary tides prevent loose material accreting into a single body, but it is not a necessary condition for rings: Quaoar's dense ring (reported 2023) lies well outside it."
+   "claim": "The Roche limit marks where planetary tides prevent loose material accreting into a single body; narrow rings outside it persist only where confinement, such as shepherd-moon torques, counteracts spreading."
   },
   {
    "id": "C02",
@@ -78,14 +78,14 @@
    "title": "Tides, collisions, and shear",
    "bullets": [
     {
-     "text": "The Roche limit for a fluid body sits near 2.44 planetary radii times the cube root of planet-to-body density ratio; inside it, tidal stretching beats self-gravity, so a rubble pile cannot hold together and particles orbit independently. Saturn's main rings lie inside or near this zone. It is not a necessary condition for rings, though: Quaoar's dense narrow ring, reported in 2023, orbits well outside the classical Roche limit, so confinement there must do work that tides do inside it.",
+     "text": "The Roche limit for a fluid body sits near 2.44 planetary radii times the cube root of planet-to-body density ratio; inside it, tidal stretching beats self-gravity, so a rubble pile cannot hold together and particles orbit independently. Saturn's main rings lie inside or near this zone. The limit applies to loose, self-gravitating material: a solid body with material strength can survive inside it, and a narrow ring can persist outside it if confinement, for example shepherd-moon torques, counteracts viscous spreading. It is a boundary for accretion, not a strict boundary for where ring particles can exist.",
      "claimIds": [
       "C01"
      ],
      "sourceRefs": [
       {
        "sourceId": "depater-lissauer-2e",
-       "locator": "ch. on Roche limit (framework; Quaoar ring reported 2023, after this source)"
+       "locator": "§11.1, Tidal Forces and Roche's Limit"
       }
      ]
     },
@@ -97,19 +97,19 @@
      "sourceRefs": [
       {
        "sourceId": "depater-lissauer-2e",
-       "locator": "ch. on ring thickness and collisional damping"
+       "locator": "§11.2, Flattening and Spreading of Rings"
       }
      ]
     },
     {
-     "text": "Keplerian shear dominates local dynamics: orbital angular speed falls as radius to the minus three halves, so a particle 100 kilometres closer to Saturn, where the fractional angular-speed difference is about 0.15 percent, laps its neighbour in a few hundred orbits, and any radially extended clump is sheared into arcs and streaks within orbits unless self-gravity or resonances maintain it, producing the fine radial structure seen in occultations.",
+     "text": "Keplerian shear dominates local dynamics: orbital angular speed falls as radius to the minus three halves, so a particle 100 kilometres closer to Saturn, where the fractional angular-speed difference is about 0.15 percent, laps its neighbour in roughly 670 orbits (1 divided by 0.0015), and any radially extended clump is sheared into arcs and streaks within orbits unless self-gravity or resonances maintain it, producing the fine radial structure seen in occultations.",
      "claimIds": [
       "C03"
      ],
      "sourceRefs": [
       {
        "sourceId": "depater-lissauer-2e",
-       "locator": "ch. on Keplerian shear in rings"
+       "locator": "§11.2, Flattening and Spreading of Rings"
       }
      ]
     },
@@ -121,7 +121,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on self-gravity wakes"
+       "locator": "Planetary Rings chapter"
       }
      ]
     }
@@ -139,7 +139,7 @@
      "sourceRefs": [
       {
        "sourceId": "depater-lissauer-2e",
-       "locator": "ch. on ring resonances and gaps"
+       "locator": "§11.4.1, Resonances"
       }
      ]
     },
@@ -151,7 +151,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on embedded ring moonlets"
+       "locator": "Planetary Rings chapter"
       }
      ]
     },
@@ -163,7 +163,7 @@
      "sourceRefs": [
       {
        "sourceId": "depater-lissauer-2e",
-       "locator": "ch. on shepherd moons"
+       "locator": "§11.4.3, Shepherding"
       }
      ]
     },
@@ -176,7 +176,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on Saturn ring composition, mass and infall"
+       "locator": "Planetary Rings chapter"
       }
      ]
     }
@@ -194,7 +194,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on Saturn ring composition, mass and infall"
+       "locator": "Planetary Rings chapter"
       }
      ]
     },
@@ -206,7 +206,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on Saturn ring composition, mass and infall"
+       "locator": "Planetary Rings chapter"
       }
      ]
     },
@@ -218,7 +218,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on ring origin and age"
+       "locator": "Planetary Rings chapter"
       }
      ]
     },
@@ -230,7 +230,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on Uranus and Neptune rings"
+       "locator": "Planetary Rings chapter"
       }
      ]
     }
@@ -248,7 +248,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on ring origin and age"
+       "locator": "Planetary Rings chapter"
       }
      ]
     },
@@ -260,7 +260,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on self-gravity wakes"
+       "locator": "Planetary Rings chapter"
       }
      ]
     },
@@ -272,7 +272,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on Uranus and Neptune rings"
+       "locator": "Planetary Rings chapter"
       }
      ]
     },
@@ -284,7 +284,7 @@
      "sourceRefs": [
       {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on ring origin and age"
+       "locator": "Planetary Rings chapter"
       }
      ]
     }
@@ -296,14 +296,14 @@
    "id": "d1",
    "title": "Saturn ring structure and resonances",
    "kind": "orbit",
-   "spec": "Radial profile: x distance from Saturn centre 65,000-145,000 km, y optical depth (log). Mark C, B, A rings, B-ring outer edge / Cassini Division inner boundary at about 117,500 km labelled Mimas 2:1 resonance (edge only, not the full division width), Encke Gap with Pan, Keeler Gap with Daphnis; vertical line at Roche limit estimate.",
+   "spec": "Schematic radial profile (not a measured trace): x distance from Saturn centre 65,000-145,000 km, y optical depth (log). Draw plateau ranges of roughly tau 0.05-0.15 in the C ring, 0.4 to above 2 in the B ring, 0.05-0.15 in the Cassini Division, and 0.4-1 in the A ring, dropping near zero in the Encke Gap (Pan) and Keeler Gap (Daphnis). Mark the B-ring outer edge / Cassini Division inner boundary at about 117,500 km labelled Mimas 2:1 resonance (edge only, not the full division width), and a vertical line at the Roche-limit estimate of about 134,000 km for solid-ice particle density, noting the value depends on assumed particle density.",
    "alt": "Resonances and moonlets carve gaps in an otherwise continuous particle disk."
   },
   {
    "id": "d2",
    "title": "Roche limit and ring confinement",
    "kind": "cross-section",
-   "spec": "Schematic: planet centre, Roche limit circle at 2.44 planetary radii (fluid, equal density), ring particles inside, moons outside; annotate tidal stretching exceeding self-gravity inside, accretion possible outside, and note Quaoar-type dense rings outside the Roche limit as exceptions requiring confinement; inset shepherd moons flanking a narrow ring with torque arrows.",
+   "spec": "Schematic: planet centre, Roche limit circle at 2.44 planetary radii (fluid, equal density), ring particles inside, moons outside; annotate tidal stretching exceeding self-gravity inside, accretion possible outside, and note that narrow rings outside the Roche limit require confinement against spreading; inset shepherd moons flanking a narrow ring with torque arrows.",
    "alt": "Inside the Roche limit material stays as particles; shepherds confine narrow rings at edges."
   }
  ],
@@ -328,14 +328,14 @@
   {
    "id": "k1",
    "front": "What is the Roche limit?",
-   "back": "Distance within which planetary tides exceed a loose body's self-gravity, preventing accretion into a single moon; about 2.44 planetary radii for a fluid body of equal density. Not a necessary condition for rings: Quaoar's dense ring (reported 2023) lies well outside it, so confinement must do the work there.",
+   "back": "Distance within which planetary tides exceed a loose body's self-gravity, preventing accretion into a single moon; about 2.44 planetary radii for a fluid body of equal density. Narrow rings can persist outside it where confinement counteracts spreading.",
    "claimIds": [
     "C01"
    ],
    "sourceRefs": [
     {
      "sourceId": "depater-lissauer-2e",
-     "locator": "ch. on Roche limit (framework; Quaoar ring reported 2023, after this source)"
+     "locator": "§11.1, Tidal Forces and Roche's Limit"
     }
    ]
   },
@@ -349,7 +349,7 @@
    "sourceRefs": [
     {
      "sourceId": "depater-lissauer-2e",
-     "locator": "ch. on ring thickness and collisional damping"
+     "locator": "§11.2, Flattening and Spreading of Rings"
     }
    ]
   },
@@ -363,7 +363,7 @@
    "sourceRefs": [
     {
      "sourceId": "depater-lissauer-2e",
-     "locator": "ch. on Keplerian shear in rings"
+     "locator": "§11.2, Flattening and Spreading of Rings"
     }
    ]
   },
@@ -377,7 +377,7 @@
    "sourceRefs": [
     {
      "sourceId": "depater-lissauer-2e",
-     "locator": "ch. on ring resonances and gaps"
+     "locator": "§11.4.1, Resonances"
     }
    ]
   },
@@ -391,7 +391,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on embedded ring moonlets"
+     "locator": "Planetary Rings chapter"
     }
    ]
   },
@@ -405,7 +405,7 @@
    "sourceRefs": [
     {
      "sourceId": "depater-lissauer-2e",
-     "locator": "ch. on shepherd moons"
+     "locator": "§11.4.3, Shepherding"
     }
    ]
   },
@@ -419,7 +419,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on self-gravity wakes"
+     "locator": "Planetary Rings chapter"
     }
    ]
   },
@@ -433,7 +433,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on Saturn ring composition, mass and infall"
+     "locator": "Planetary Rings chapter"
     }
    ]
   },
@@ -448,11 +448,11 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on Saturn ring composition, mass and infall"
+     "locator": "Planetary Rings chapter"
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on ring origin and age"
+     "locator": "Planetary Rings chapter"
     }
    ]
   },
@@ -466,7 +466,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on Uranus and Neptune rings"
+     "locator": "Planetary Rings chapter"
     }
    ]
   }
@@ -488,8 +488,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on Roche limit"
+     "sourceId": "depater-lissauer-2e",
+     "locator": "§11.1, Tidal Forces and Roche's Limit"
     }
    ]
   },
@@ -503,14 +503,14 @@
     "No resonance; it is a primordial gap"
    ],
    "answerIndex": 1,
-   "explanation": "Kepler scaling places 2:1 near 117,500 km, matching observation.",
+   "explanation": "Kepler scaling from the Mimas orbit places the 2:1 resonance near 116,900 km, within about 0.5 percent of the observed inner edge near 117,500 km.",
    "claimIds": [
     "C04"
    ],
    "sourceRefs": [
     {
-     "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on ring resonances and gaps"
+     "sourceId": "depater-lissauer-2e",
+     "locator": "§11.4.1, Resonances"
     }
    ]
   },
@@ -520,7 +520,7 @@
    "options": [
     "Particles are all exactly the same size",
     "Saturn's magnetic field flattens them",
-    "Collisional damping",
+    "Inelastic collisions damp vertical motion",
     "They formed as a solid sheet recently"
    ],
    "answerIndex": 2,
@@ -530,8 +530,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on ring thickness and collisional damping"
+     "sourceId": "depater-lissauer-2e",
+     "locator": "§11.2, Flattening and Spreading of Rings"
     }
    ]
   },
@@ -552,7 +552,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on embedded ring moonlets"
+     "locator": "Planetary Rings chapter"
     }
    ]
   },
@@ -572,8 +572,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on ring resonances and gaps"
+     "sourceId": "lissauer-depater-2019",
+     "locator": "Planetary Rings chapter"
     }
    ]
   },
@@ -581,10 +581,10 @@
    "id": "q6",
    "question": "Cassini ring-rain measurements imply Saturn's rings are:",
    "options": [
-    "Growing steadily from moon debris",
-    "Completely stable for billions of years unchanged",
+    "Growing steadily as moons shed debris into the ring plane",
+    "Completely stable for billions of years at present infall rates",
     "Draining into Saturn in under roughly 100 Myr at present rates",
-    "Made mostly of rocky material"
+    "Made mostly of rocky material with little water ice mixed in"
    ],
    "answerIndex": 2,
    "explanation": "Combined ring-rain and equatorial infall rates imply a transient ring system if present rates hold.",
@@ -594,7 +594,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on Saturn ring composition, mass and infall"
+     "locator": "Planetary Rings chapter"
     }
    ]
   },
@@ -614,8 +614,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on shepherd moons"
+     "sourceId": "depater-lissauer-2e",
+     "locator": "§11.4.3, Shepherding"
     }
    ]
   },
@@ -636,7 +636,7 @@
    "sourceRefs": [
     {
      "sourceId": "lissauer-depater-2019",
-     "locator": "ch. on self-gravity wakes"
+     "locator": "Planetary Rings chapter"
     }
    ]
   }
@@ -751,6 +751,21 @@
   },
   {
    "fact": "Cassini Grand Finale gravity tracking in 2017 gives Saturn ring mass near 1.5x10^19 kilograms, about 0.4 Mimas masses; density waves give local surface density",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "Published Saturn ring age estimates span roughly 10-100 million years in many models, with recycling and shielding models extending ages toward billions of years; no single age is settled",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "Neptune's Adams ring arcs have shifted and faded since Voyager 2 observed them in 1989, and their long-term stability is not fully explained by resonance confinement alone",
+   "asOf": "2019",
+   "sourceId": "lissauer-depater-2019"
+  },
+  {
+   "fact": "Claimed exoplanet ring systems remain unconfirmed as a population",
    "asOf": "2019",
    "sourceId": "lissauer-depater-2019"
   }

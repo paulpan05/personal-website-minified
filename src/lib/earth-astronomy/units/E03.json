@@ -88,8 +88,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "iau-codata",
+       "locator": "SI units and dimensional conventions"
+      },
+      {
        "sourceId": "marshak-earth-7e",
-       "locator": "chapters on geologic time, rates, and Earth measurement"
+       "locator": "Ch. 17, Streams and Floods (discharge)"
       }
      ]
     },
@@ -101,7 +105,7 @@
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "chapters on geologic time, rates, and Earth measurement"
+       "locator": "Ch. 4, The Way the Earth Works: Plate Tectonics"
       }
      ]
     },
@@ -113,7 +117,7 @@
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "chapters on geologic time, rates, and Earth measurement"
+       "locator": "Ch. 12, Deep Time"
       }
      ]
     },
@@ -124,8 +128,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "marshak-earth-7e",
-       "locator": "chapters on geologic time, rates, and Earth measurement"
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "Appendix A, Symbols and Units; Ch. 1, Plate Tectonics (flux and rate scales)"
       }
      ]
     }
@@ -143,7 +147,11 @@
      "sourceRefs": [
       {
        "sourceId": "usgs",
-       "locator": "stream gauge, survey, and measurement quality documentation"
+       "locator": "NWIS stream-gauge records"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
       }
      ]
     },
@@ -155,31 +163,39 @@
      "sourceRefs": [
       {
        "sourceId": "usgs",
-       "locator": "stream gauge, survey, and measurement quality documentation"
+       "locator": "NWIS stream-gauge records"
+      },
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "tide-gauge and climate records"
       }
      ]
     },
     {
      "text": "Sampling design is an uncertainty source as real as instrument noise. A carbon flux tower samples a wind-dependent footprint commonly extending hundreds of metres upwind, often well over a hectare and varying with stability, a rain gauge one point in a storm, and a borehole one column of aquifer. Extrapolating to regions requires a model of spatial variability, and that model's assumptions belong in the reported error budget.",
      "claimIds": [
-      "C10"
+      "C03"
      ],
      "sourceRefs": [
       {
        "sourceId": "usgs",
-       "locator": "stream gauge, survey, and measurement quality documentation"
+       "locator": "NWIS stream-gauge records"
       }
      ]
     },
     {
-     "text": "Independent methods agreeing within uncertainty is the strongest evidence a quantity is known. Sea-level rise from tide gauges, satellite altimetry, and the sum of ocean mass plus thermal expansion converge near three to four millimetres per year for recent decades, each with different systematic errors. Persistent disagreement instead locates the faulty assumption.",
+     "text": "Independent methods agreeing within uncertainty is the strongest evidence a quantity is known. Sea-level rise from tide gauges, satellite altimetry, and the sum of ocean mass plus thermal expansion converge at a few millimetres per year for recent decades, each with different systematic errors. Comparison should use the difference between estimates divided by its combined uncertainty: overlapping 95 percent intervals can still differ significantly, so interval overlap alone is not a significance test. Persistent disagreement instead locates the faulty assumption.",
      "claimIds": [
       "C10"
      ],
      "sourceRefs": [
       {
-       "sourceId": "noaa-ncei",
-       "locator": "climate records, tide gauges, and uncertainty documentation"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 9, Ocean, Cryosphere and Sea Level Change"
+      },
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "satellite altimetry sea-level products"
       }
      ]
     }
@@ -196,8 +212,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "usgs",
-       "locator": "measurement uncertainty and data-quality documentation"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
       }
      ]
     },
@@ -208,8 +224,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "usgs",
-       "locator": "measurement uncertainty and data-quality documentation"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
       }
      ]
     },
@@ -221,8 +237,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "usgs",
-       "locator": "measurement uncertainty and data-quality documentation"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
       }
      ]
     },
@@ -233,8 +249,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "usgs",
-       "locator": "measurement uncertainty and data-quality documentation"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
       }
      ]
     }
@@ -252,19 +268,24 @@
      "sourceRefs": [
       {
        "sourceId": "noaa-ncei",
-       "locator": "climate records, station data, and uncertainty documentation"
+       "locator": "GHCN station climate records"
       }
      ]
     },
     {
      "text": "Trends fitted to short, noisy records carry wide uncertainty, and autocorrelation — wet years clustering, ocean oscillations persisting — reduces the effective sample size below the count of years. Ignoring autocorrelation makes confidence intervals too narrow and manufactures significant trends. Honest trend analysis states the interval, the period, and how serial correlation was handled.",
      "claimIds": [
+      "C07",
       "C10"
      ],
      "sourceRefs": [
       {
        "sourceId": "noaa-ncei",
-       "locator": "climate records, station data, and uncertainty documentation"
+       "locator": "GHCN station climate records"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 2, Changing State of the Climate System (trend assessment)"
       }
      ]
     },
@@ -276,7 +297,11 @@
      "sourceRefs": [
       {
        "sourceId": "usgs",
-       "locator": "groundwater model and measurement quality documentation"
+       "locator": "NWIS groundwater and stream-gauge records"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
       }
      ]
     },
@@ -288,8 +313,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "noaa-ncei",
-       "locator": "climate records, station data, and uncertainty documentation"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
       }
      ]
     }
@@ -315,25 +340,25 @@
  "code": {
   "language": "python",
   "title": "Monte Carlo error propagation",
-  "code": "import numpy as np\nrng = np.random.default_rng(42)\nmass = rng.normal(100.0, 2.0, 200000)    # kg, 2 percent\nvolume = rng.normal(40.0, 1.2, 200000)   # m3, 3 percent\ndensity = mass / volume\nprint(f'density = {density.mean():.3f} +/- {density.std():.3f} kg/m3')\nprint(f'relative uncertainty = {100*density.std()/density.mean():.2f} percent')",
+  "code": "import numpy as np\nrng = np.random.default_rng(42)\nmass = rng.normal(2700.0, 54.0, 200000)    # kg, 2 percent\nvolume = rng.normal(1.0, 0.03, 200000)     # m3, 3 percent\ndensity = mass / volume\nprint(f'density = {density.mean():.0f} +/- {density.std():.0f} kg/m3')\nprint(f'relative uncertainty = {100*density.std()/density.mean():.2f} percent')",
   "explanation": "Sampling input distributions propagates uncertainty through nonlinear formulas reproducibly."
  },
  "practice": {
   "title": "Combining flux uncertainties",
-  "prompt": "Two independent sediment fluxes are 10 ± 2 Mt/yr and 6 ± 1 Mt/yr (one standard deviation). Compute the total flux and its one-sigma uncertainty, and report the one-sigma uncertainty in Mt/yr as the numeric answer.",
+  "prompt": "Two independent sediment fluxes are 20 ± 6 Mt/yr and 9 ± 3 Mt/yr (one standard deviation). Compute the total flux and its one-sigma uncertainty, and report the one-sigma uncertainty in Mt/yr as the numeric answer.",
   "checker": {
    "type": "numeric",
-   "expected": 2.24,
+   "expected": 6.71,
    "tolerance": 0.05,
    "unit": "Mt/yr uncertainty"
   },
   "rubric": [
-   "Adds central values to get 16 Mt/yr.",
-   "Adds variances: sqrt(2² + 1²).",
-   "Reports uncertainty near 2.2 Mt/yr, not 3.",
+   "Adds central values to get 29 Mt/yr.",
+   "Adds variances: sqrt(6² + 3²).",
+   "Reports uncertainty near 6.7 Mt/yr, not 9.",
    "States independence assumption."
   ],
-  "solution": "Total = 16 Mt/yr. Independent variances add, so sigma = sqrt(4 + 1) = sqrt(5) ≈ 2.24 Mt/yr, giving 16 ± 2.2 Mt/yr."
+  "solution": "Total = 29 Mt/yr. Independent variances add, so sigma = sqrt(36 + 9) = sqrt(45) ≈ 6.71 Mt/yr, giving 29 ± 6.7 Mt/yr."
  },
  "cards": [
   {
@@ -345,8 +370,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "marshak-earth-7e",
-     "locator": "chapters on geologic time and rates"
+     "sourceId": "iau-codata",
+     "locator": "SI units and dimensional conventions"
     }
    ]
   },
@@ -360,7 +385,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "chapters on geologic time and rates"
+     "locator": "Ch. 4, The Way the Earth Works: Plate Tectonics"
     }
    ]
   },
@@ -373,8 +398,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   },
@@ -387,8 +412,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement uncertainty and data-quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   },
@@ -401,8 +426,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement uncertainty and data-quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   },
@@ -415,8 +440,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement uncertainty and data-quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   },
@@ -430,7 +455,7 @@
    "sourceRefs": [
     {
      "sourceId": "noaa-ncei",
-     "locator": "climate records and uncertainty documentation"
+     "locator": "GHCN station climate records"
     }
    ]
   },
@@ -444,7 +469,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "chapters on geologic time, sedimentation, and rates"
+     "locator": "Ch. 12, Deep Time"
     }
    ]
   },
@@ -457,8 +482,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "marshak-earth-7e",
-     "locator": "chapters on geologic time and rates"
+     "sourceId": "iau-codata",
+     "locator": "SI units and dimensional conventions"
     }
    ]
   },
@@ -471,8 +496,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement uncertainty and data-quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   }
@@ -495,7 +520,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "chapters on geologic time and rates"
+     "locator": "Ch. 4, The Way the Earth Works: Plate Tectonics"
     }
    ]
   },
@@ -503,10 +528,10 @@
    "id": "q2",
    "question": "Collecting more identical measurements reduces which error type?",
    "options": [
-    "Random error in repeated readings",
-    "Systematic error from a datum shift",
+    "Scatter among repeated readings",
+    "Offset shared by every reading",
     "Bias from fair-weather sampling",
-    "Error from a miscalibrated sensor"
+    "Offset from a miscalibrated sensor"
    ],
    "answerIndex": 0,
    "explanation": "Random error shrinks with sample size; systematic error does not.",
@@ -515,8 +540,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   },
@@ -536,8 +561,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement uncertainty and data-quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   },
@@ -557,8 +582,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement uncertainty and data-quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   },
@@ -578,8 +603,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "measurement uncertainty and data-quality documentation"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
     }
    ]
   },
@@ -600,7 +625,7 @@
    "sourceRefs": [
     {
      "sourceId": "noaa-ncei",
-     "locator": "climate records and uncertainty documentation"
+     "locator": "GHCN station climate records"
     }
    ]
   },
@@ -608,10 +633,10 @@
    "id": "q7",
    "question": "A decade-long delta sedimentation rate exceeding the million-year rate illustrates:",
    "options": [
-    "Systematic error shared by all the gauges",
-    "Dimensional inconsistency in budgets",
-    "Rates depending on the averaging interval used",
-    "Feedback with a positive sign"
+    "A datum shift offsets every gauge reading",
+    "Units differ between the two budget terms",
+    "Measured rate changes with averaging interval",
+    "Feedback amplifies the sedimentation rate"
    ],
    "answerIndex": 2,
    "explanation": "Longer intervals include hiatuses, erosion, and compaction; subsidence preserves section by creating accommodation.",
@@ -621,7 +646,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "chapters on geologic time, sedimentation, and rates"
+     "locator": "Ch. 12, Deep Time"
     }
    ]
   },
@@ -641,8 +666,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "marshak-earth-7e",
-     "locator": "chapters on geologic time and rates"
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "Appendix A, Symbols and Units"
     }
    ]
   }
@@ -743,26 +768,38 @@
  "sources": [
   {
    "sourceId": "marshak-earth-7e",
-   "note": "Rates, geologic time, and measurement treatment"
+   "note": "Plate rates, deep time, discharge examples"
   },
   {
    "sourceId": "usgs",
-   "note": "Gauge and survey uncertainty documentation"
+   "note": "NWIS gauge records and their limits"
   },
   {
    "sourceId": "noaa-ncei",
-   "note": "Climate record uncertainty and metadata"
+   "note": "Climate and tide-gauge records"
   },
   {
    "sourceId": "nasa-earthdata",
-   "note": "Satellite altimetry sea-level record"
+   "note": "Satellite altimetry sea-level products"
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Uncertainty treatment and assessed sea-level rates"
+  },
+  {
+   "sourceId": "iau-codata",
+   "note": "SI units and dimensional conventions"
+  },
+  {
+   "sourceId": "turcotte-schubert-3e",
+   "note": "Units, symbols, and geodynamic rate scales"
   }
  ],
  "datedFacts": [
   {
-   "fact": "Global mean sea-level rise in the satellite-altimetry era since 1993 averages roughly 3.3-3.4 mm/yr over 1993-2023, with higher rates, near 3.7 mm/yr, in the most recent decade; rates for other intervals differ",
-   "asOf": "1993-2023 record",
-   "sourceId": "nasa-earthdata"
+   "fact": "IPCC AR6 assessed global mean sea-level rise at about 3.7 mm/yr for 2006-2018, faster than earlier assessed intervals; that figure is not a rate for the most recent decade alone",
+   "asOf": "2006-2018 interval, assessed in AR6 (2021)",
+   "sourceId": "ipcc-ar6"
   }
  ]
 }

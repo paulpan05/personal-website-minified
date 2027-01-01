@@ -26,7 +26,7 @@
   "shouldNotClaim": [
    "That the boundary layer has one fixed depth through the day.",
    "That evaporation cools the surface without adding energy to the atmosphere as latent heat.",
-   "That a single weather station flux represents a whole heterogeneous landscape without footprint analysis."
+   "That a single weather station flux represents a whole heterogeneous landscape without footprint analysis (accounting for the upwind area the sensor actually samples, which shifts with wind and stability)."
   ],
   "whereThisLands": "The boundary layer is the coupling joint between surface and atmosphere: energy and water crossing it, and how they are partitioned, shape daily weather and longer climate feedbacks."
  },
@@ -49,7 +49,7 @@
   },
   {
    "id": "C05",
-   "claim": "Turbulent mixing makes potential temperature and humidity nearly uniform in a daytime convective mixed layer."
+   "claim": "Turbulent mixing makes potential temperature (the temperature air would have if brought adiabatically to a standard pressure) and mixing ratio (water vapour mass per unit dry-air mass) nearly uniform in a daytime convective mixed layer."
   },
   {
    "id": "C06",
@@ -90,7 +90,7 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.1, Turbulence; §9.3, Vertical Structure"
       }
      ]
     },
@@ -102,7 +102,7 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.2, The Surface Energy Balance"
       }
      ]
     },
@@ -114,7 +114,7 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.2.2, Surface Energy Balance over Land; §9.2.4, The Global Surface Energy Balance"
       }
      ]
     },
@@ -125,8 +125,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "holton-hakim-5e",
-       "locator": "chapters on boundary-layer turbulence and surface fluxes"
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "§9.2.3, The Bulk Aerodynamic Formulae"
       }
      ]
     }
@@ -137,7 +137,7 @@
    "title": "Evidence: profiles, towers, and satellites",
    "bullets": [
     {
-     "text": "Balloon and aircraft profiles show the signature directly: near-constant potential temperature and mixing ratio through the daytime mixed layer, capped by a sharp inversion, then free-tropospheric air above. At night the profile inverts, with temperature rising with height in the lowest tens to hundreds of metres above cooled ground.",
+     "text": "Balloon and aircraft profiles show the signature directly: near-constant potential temperature (temperature adjusted to a standard pressure, so vertical motion alone does not change it) and mixing ratio (grams of water vapour per kilogram of dry air) through the daytime mixed layer, capped by a sharp inversion, then free-tropospheric air above. At night the profile inverts, with temperature rising with height in the lowest tens to hundreds of metres above cooled ground.",
      "claimIds": [
       "C05",
       "C06"
@@ -145,7 +145,7 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.3.1, Temperature; §9.3.2, Humidity"
       }
      ]
     },
@@ -158,7 +158,7 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.1.4, Turbulent Transport and Fluxes"
       }
      ]
     },
@@ -171,7 +171,7 @@
      "sourceRefs": [
       {
        "sourceId": "ecmwf-era5",
-       "locator": "ERA5 documentation on surface fluxes and boundary-layer fields"
+       "locator": "ERA5 documentation, surface flux and boundary-layer fields"
       }
      ]
     },
@@ -184,7 +184,11 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.2.3, The Bulk Aerodynamic Formulae; §9.4.4, The Marine Boundary Layer"
+      },
+      {
+       "sourceId": "ecmwf-era5",
+       "locator": "ERA5 documentation, surface flux fields"
       }
      ]
     }
@@ -202,8 +206,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "holton-hakim-5e",
-       "locator": "chapters on boundary-layer turbulence and surface fluxes"
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "§9.2.3, The Bulk Aerodynamic Formulae; §9.3.5, Nonlocal Influence of Stratification on Turbulence and Stability"
       }
      ]
     },
@@ -214,8 +218,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "§9.1.6, Turbulence Scales and Similarity Theory"
+      },
+      {
        "sourceId": "holton-hakim-5e",
-       "locator": "chapters on boundary-layer turbulence and surface fluxes"
+       "locator": "ch. 8, The Planetary Boundary Layer"
       }
      ]
     },
@@ -227,7 +235,7 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.4.1, Entrainment; §9.4.2, Boundary-Layer Growth"
       }
      ]
     },
@@ -240,7 +248,7 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.2.3, The Bulk Aerodynamic Formulae"
       }
      ]
     }
@@ -259,20 +267,24 @@
      "sourceRefs": [
       {
        "sourceId": "wallace-hobbs-2e",
-       "locator": "chapters on boundary-layer structure and surface energy exchange"
+       "locator": "§9.2.2, Surface Energy Balance over Land; §9.6, The Boundary Layer in Context"
       }
      ]
     },
     {
-     "text": "Heterogeneous surfaces, such as irrigated fields beside dry land or coastlines, drive mesoscale circulations that simple one-dimensional column models miss. Flux footprints shift with wind and stability, so comparing a tower measurement with a model grid cell of tens of kilometres requires care about what area each represents.",
+     "text": "Heterogeneous surfaces, such as irrigated fields beside dry land or coastlines, drive mesoscale circulations that simple one-dimensional column models miss. Flux footprints — the upwind areas a sensor actually samples — shift with wind and stability, so comparing a tower measurement with a model grid cell of tens of kilometres requires care about what area each represents.",
      "claimIds": [
       "C09",
       "C08"
      ],
      "sourceRefs": [
       {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "§9.5.1, Terrain Effects; §9.5.3, Forest Canopy Effects"
+      },
+      {
        "sourceId": "holton-hakim-5e",
-       "locator": "chapters on boundary-layer turbulence and surface fluxes"
+       "locator": "ch. 8, The Planetary Boundary Layer"
       }
      ]
     },
@@ -284,8 +296,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "§9.3.5, Nonlocal Influence of Stratification on Turbulence and Stability"
+      },
+      {
        "sourceId": "holton-hakim-5e",
-       "locator": "chapters on boundary-layer turbulence and surface fluxes"
+       "locator": "ch. 8, The Planetary Boundary Layer"
       }
      ]
     },
@@ -297,8 +313,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "§9.2.4, The Global Surface Energy Balance"
+      },
+      {
        "sourceId": "nasa-earthdata",
-       "locator": "land and ocean surface flux data products"
+       "locator": "Earthdata surface flux and evaporation data products"
       }
      ]
     }
@@ -308,17 +328,17 @@
  "diagrams": [
   {
    "id": "d1",
-   "title": "Diurnal boundary-layer profiles",
+   "title": "Idealised diurnal boundary-layer profiles",
    "kind": "profile",
-   "spec": "Two panels sharing height axis 0-2.5 km. Potential temperature (K) and mixing ratio (g/kg) profiles computed for: night stable layer (potential temperature surface 285 K rising to 292 K at 0.2 km, then 3 K/km; mixing ratio 6 g/kg at surface falling to 4 g/kg at 0.2 km), midday mixed layer (constant 300 K and 10 g/kg to 1.5 km, jump +4 K and -4 g/kg at cap). Mark layer depths.",
-   "alt": "Daytime mixing makes temperature and humidity uniform to about 1.5 km, while night cooling traps a shallow stable layer near the ground."
+   "spec": "Idealised profiles (values chosen for illustration, not observations from a named day). Two panels sharing height axis 0-2.5 km. Potential temperature (K) and mixing ratio (g/kg) profiles: night stable layer (potential temperature surface 285 K rising to 292 K at 0.2 km, then 3 K/km; mixing ratio 6 g/kg at surface falling to 4 g/kg at 0.2 km), midday mixed layer (constant 300 K and 10 g/kg to 1.5 km, jump +4 K and -4 g/kg at cap). Mark layer depths.",
+   "alt": "Idealised profiles: daytime mixing makes potential temperature and humidity uniform to about 1.5 km, while night cooling traps a shallow stable layer near the ground."
   },
   {
    "id": "d2",
-   "title": "Surface energy partitioning by surface type",
+   "title": "Illustrative surface energy partitioning by surface type",
    "kind": "budget",
-   "spec": "Stacked bars of midday net radiation normalised to 500 W/m2 for ocean, wet forest, dry soil: sensible/latent/storage splits (50/400/50), (150/300/50), (350/50/100) W/m2; annotate Bowen ratios 0.13, 0.5, 7. Linear axes.",
-   "alt": "Wet surfaces spend most net radiation on evaporation; dry surfaces spend it on direct heating, with much higher Bowen ratios."
+   "spec": "Illustrative stacked bars of midday net radiation normalised to 500 W/m2 for ocean, wet forest, dry soil: sensible/latent/storage splits (10/120/370), (150/300/50), (350/50/100) W/m2; annotate Bowen ratios 0.08, 0.5, 7. Note that over ocean most midday net radiation is stored in the upper water column and released later, while evaporation continues through the day. Linear axes.",
+   "alt": "Illustrative partitioning: at midday the ocean stores most net radiation in the water column, wet land spends it mainly on evaporation, and dry land on direct heating, with much higher Bowen ratios."
   }
  ],
  "code": {
@@ -355,7 +375,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.3, Vertical Structure"
     }
    ]
   },
@@ -369,7 +389,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.2, The Surface Energy Balance"
     }
    ]
   },
@@ -383,7 +403,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.2.2, Surface Energy Balance over Land"
     }
    ]
   },
@@ -396,22 +416,22 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "holton-hakim-5e",
-     "locator": "chapters on boundary-layer turbulence and surface fluxes"
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "§9.2.3, The Bulk Aerodynamic Formulae"
     }
    ]
   },
   {
    "id": "k5",
    "front": "Profile signature of a mixed layer?",
-   "back": "Near-constant potential temperature and mixing ratio, capped by a sharp inversion.",
+   "back": "Near-constant potential temperature (temperature adjusted to a standard pressure) and mixing ratio (water vapour per unit dry air), capped by a sharp inversion.",
    "claimIds": [
     "C05"
    ],
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.3.1, Temperature; §9.3.2, Humidity"
     }
    ]
   },
@@ -425,7 +445,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.3.1, Temperature"
     }
    ]
   },
@@ -439,7 +459,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.4.1, Entrainment"
     }
    ]
   },
@@ -452,8 +472,12 @@
    ],
    "sourceRefs": [
     {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "§9.3.5, Nonlocal Influence of Stratification on Turbulence and Stability"
+    },
+    {
      "sourceId": "holton-hakim-5e",
-     "locator": "chapters on boundary-layer turbulence and surface fluxes"
+     "locator": "ch. 8, The Planetary Boundary Layer"
     }
    ]
   },
@@ -467,7 +491,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.1.4, Turbulent Transport and Fluxes"
     }
    ]
   },
@@ -481,7 +505,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.2.2, Surface Energy Balance over Land"
     }
    ]
   }
@@ -491,10 +515,10 @@
    "id": "q1",
    "question": "A sunny afternoon over dry land most likely produces a boundary layer that is:",
    "options": [
-    "shallow, stable, and saturated throughout",
-    "uniform from ground to the tropopause level",
+    "shallow, stable, and saturated throughout the layer",
+    "well mixed through the whole depth of the troposphere",
     "deep, well mixed, and capped by an inversion",
-    "calm, laminar, and free of turbulence"
+    "shallow and dominated by cold-air drainage flow"
    ],
    "answerIndex": 2,
    "explanation": "Surface heating drives convection to 1–2 km, mixing the layer beneath a capping inversion.",
@@ -504,7 +528,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.3, Vertical Structure"
     }
    ]
   },
@@ -525,7 +549,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.2, The Surface Energy Balance"
     }
    ]
   },
@@ -546,7 +570,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.2.2, Surface Energy Balance over Land"
     }
    ]
   },
@@ -566,8 +590,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "holton-hakim-5e",
-     "locator": "chapters on boundary-layer turbulence and surface fluxes"
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "§9.2.3, The Bulk Aerodynamic Formulae"
     }
    ]
   },
@@ -588,7 +612,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.3.1, Temperature"
     }
    ]
   },
@@ -609,7 +633,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.3.1, Temperature"
     }
    ]
   },
@@ -630,7 +654,7 @@
    "sourceRefs": [
     {
      "sourceId": "wallace-hobbs-2e",
-     "locator": "chapters on boundary-layer structure and surface energy exchange"
+     "locator": "§9.4.1, Entrainment"
     }
    ]
   },
@@ -638,7 +662,7 @@
    "id": "q8",
    "question": "Most atmospheric water vapour originates from:",
    "options": [
-    "transpiration from tropical forest canopies only",
+    "transpiration from tropical forest canopies",
     "evaporation from the ocean surface areas",
     "sublimation of polar ice caps in winter",
     "chemical reactions in the upper stratosphere"
@@ -650,8 +674,12 @@
    ],
    "sourceRefs": [
     {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "§9.2.4, The Global Surface Energy Balance"
+    },
+    {
      "sourceId": "nasa-earthdata",
-     "locator": "land and ocean surface flux data products"
+     "locator": "Earthdata surface flux and evaporation data products"
     }
    ]
   }

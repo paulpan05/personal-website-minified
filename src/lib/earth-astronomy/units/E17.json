@@ -16,7 +16,7 @@
  "entry": {
   "invitation": "A schist glittering with garnet was once mud on a sea floor. Its minerals are a thermometer and pressure gauge combined.",
   "whyItMatters": "Metamorphic rocks are the main record of mountain building, subduction and crustal thickening. Reading their pressure-temperature paths reconstructs vanished orogens and the thermal state of deep crust.",
-  "shortAnswer": "When a rock is buried, heated, or infiltrated by fluid, its minerals may no longer be the stable assemblage, so reactions grow new minerals better suited to the new conditions. Which minerals appear depends on bulk composition as well as pressure and temperature: a mudstone (a pelite, meaning a mud-rich rock) grows garnet, staurolite and kyanite as grade, the intensity of metamorphism, rises, while a basalt becomes greenschist, amphibolite, or eclogite. Metamorphic facies group assemblages formed under similar conditions, and index minerals map grade across a region. Thermobarometry uses element partitioning and net-transfer reactions to estimate peak pressure and temperature, often to within about fifty degrees and one kilobar, a pressure unit where one kilobar corresponds to roughly 3.6 kilometres of burial. Zoned garnets, large crystals called porphyroblasts, and their inclusion trails preserve earlier stages, letting geologists reconstruct a pressure-temperature-time path rather than a single point. Fluids catalyse reactions and carry elements, so dry rocks can preserve metastable assemblages far from equilibrium. The path shape, clockwise for collisional burial then exhumation, distinguishes tectonic settings. Combined with radiometric ages on metamorphic minerals, those paths become a timed record of burial, heating and return to the surface.",
+  "shortAnswer": "When a rock is buried, heated, or infiltrated by fluid, its minerals may no longer be the stable assemblage, so reactions grow new minerals better suited to the new conditions. Which minerals appear depends on bulk composition (the rock's overall chemistry) as well as pressure and temperature: a mudstone (a pelite, meaning a mud-rich rock) grows garnet, staurolite and kyanite as grade, the intensity of metamorphism, rises, while a basalt becomes greenschist, amphibolite, or eclogite. Metamorphic facies group assemblages formed under similar conditions, and index minerals map grade across a region. Thermobarometry uses element partitioning (how elements divide between coexisting minerals) and net-transfer reactions (reactions that move material between minerals as pressure or temperature changes) to estimate peak pressure and temperature, often to within about fifty degrees and one kilobar when equilibrium held, a pressure unit where one kilobar corresponds to roughly 3.6 kilometres of burial. Zoned garnets, large crystals called porphyroblasts, and their inclusion trails preserve earlier stages, letting geologists reconstruct a pressure-temperature-time path rather than a single point. Fluids catalyse reactions and carry elements, so dry rocks can preserve metastable assemblages (mineral sets persisting outside their stability field because reaction is too slow) far from equilibrium. The path shape, clockwise for collisional burial then exhumation, distinguishes tectonic settings. Combined with radiometric ages on metamorphic minerals, those paths become a timed record of burial, heating and return to the surface.",
   "canSay": [
    "Mineral assemblages constrain pressure-temperature conditions for a given bulk composition.",
    "Zoned porphyroblasts preserve path history, not only peak conditions.",
@@ -77,6 +77,10 @@
   {
    "id": "C12",
    "claim": "Pseudosections model stable assemblages for a measured bulk composition."
+  },
+  {
+   "id": "C13",
+   "claim": "At the highest grades, partial melting produces migmatites with crystallised melt layers and residual solid."
   }
  ],
  "sections": [
@@ -92,7 +96,7 @@
      "sourceRefs": [
       {
        "sourceId": "earle-physical-geology-2e",
-       "locator": "chapter on metamorphic rocks and grade"
+       "locator": "Ch. 7, Metamorphism and Metamorphic Rocks, §7.4 Regional Metamorphism"
       }
      ]
     },
@@ -104,7 +108,7 @@
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "chapter on metamorphism and facies"
+       "locator": "Ch. 8, Metamorphism: A Process of Change"
       }
      ]
     },
@@ -116,19 +120,19 @@
      "sourceRefs": [
       {
        "sourceId": "earle-physical-geology-2e",
-       "locator": "chapter on metamorphic rock types and protoliths"
+       "locator": "Ch. 7, §7.2 Classification of Metamorphic Rocks"
       }
      ]
     },
     {
-     "text": "Fluids, mainly water and carbon dioxide, catalyse reactions by speeding diffusion and transport along grain boundaries. A dry granulite can preserve high-temperature assemblages during cooling because reactions stall without fluid, while fluid influx triggers retrograde hydration to chlorite and epidote along fractures.",
+     "text": "Fluids, mainly water and carbon dioxide, catalyse reactions by speeding diffusion and transport along grain boundaries. Where fluid adds or removes elements, the rock's composition changes: that is metasomatism, and minerals precipitated from fluid in cracks form veins. A dry granulite can preserve high-temperature assemblages during cooling because reactions stall without fluid, while fluid influx triggers retrograde hydration to chlorite and epidote along fractures.",
      "claimIds": [
       "C09"
      ],
      "sourceRefs": [
       {
-       "sourceId": "marshak-earth-7e",
-       "locator": "chapter on metamorphic fluids and retrogression"
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "Ch. 7, §7.5 Contact Metamorphism and Hydrothermal Processes"
       }
      ]
     }
@@ -139,14 +143,14 @@
    "title": "Facies series and tectonic settings",
    "bullets": [
     {
-     "text": "Barrovian metamorphism in collisional orogens follows a gradient near 20 to 30 degrees Celsius per kilometre, producing chlorite through sillimanite zones as crust thickens. The classic Scottish Highlands sequence, Barrow's index-mineral zones described in 1912, records burial to roughly 25 to 35 kilometres followed by exhumation during erosion and extension.",
+     "text": "Barrovian metamorphism in collisional orogens follows a gradient near 20 to 30 degrees Celsius per kilometre, producing chlorite through sillimanite zones as crust thickens. The classic Scottish Highlands sequence, Barrow's index-mineral zones, first described in 1893 and extended in his 1912 mapping, records burial to roughly 25 to 35 kilometres followed by exhumation during erosion and extension.",
      "claimIds": [
       "C03"
      ],
      "sourceRefs": [
       {
        "sourceId": "earle-physical-geology-2e",
-       "locator": "chapter on regional metamorphism and orogens"
+       "locator": "Ch. 7, §7.4 Regional Metamorphism"
       }
      ]
     },
@@ -157,8 +161,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "Ch. 7, §7.3 Plate Tectonics and Metamorphism"
+      },
+      {
        "sourceId": "marshak-earth-7e",
-       "locator": "chapter on subduction and high-pressure metamorphism"
+       "locator": "Ch. 8, Metamorphism: A Process of Change"
       }
      ]
     },
@@ -170,7 +178,7 @@
      "sourceRefs": [
       {
        "sourceId": "earle-physical-geology-2e",
-       "locator": "chapter on contact metamorphism"
+       "locator": "Ch. 7, §7.5 Contact Metamorphism and Hydrothermal Processes"
       }
      ]
     },
@@ -182,7 +190,7 @@
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "chapter on ultrahigh-pressure metamorphism"
+       "locator": "Ch. 8, Metamorphism: A Process of Change"
       }
      ]
     }
@@ -193,50 +201,58 @@
    "title": "Quantitative pressure-temperature-time paths",
    "bullets": [
     {
-     "text": "Garnet-biotite iron-magnesium exchange thermometry and garnet-plagioclase-aluminosilicate-quartz barometry typically estimate peak conditions within about plus or minus 50 degrees Celsius and 1 kilobar when equilibrium and activity models hold. Reporting smaller uncertainties without testing those assumptions overstates what the minerals actually record.",
+     "text": "Garnet-biotite iron-magnesium exchange thermometry and garnet-plagioclase-aluminosilicate-quartz barometry typically estimate peak conditions within about plus or minus 50 degrees Celsius and 1 kilobar when equilibrium and activity models hold; these are model-dependent uncertainties, not instrument precision. Pressure converts to depth through rock density: 1 kilobar corresponds to roughly 3.6 kilometres of burial in crust of density near 2800 kilograms per cubic metre. Reporting smaller uncertainties without testing those assumptions overstates what the minerals actually record.",
      "claimIds": [
       "C06"
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "chapter on thermobarometry and metamorphic conditions"
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 8, Metamorphism: A Process of Change"
       }
      ]
     },
     {
-     "text": "Garnet grows over millions of years, trapping inclusion assemblages and zoning manganese, calcium and iron as conditions change. Core-to-rim profiles therefore sample the prograde path, and diffusion modelling of relaxed zoning constrains how long the rock stayed hot near peak temperature.",
+     "text": "Garnet grows over millions of years, trapping inclusion assemblages and zoning manganese, calcium and iron as conditions change. Core-to-rim profiles therefore sample the prograde path, and modelling how diffusion has relaxed that zoning constrains how long the rock stayed hot near peak temperature, subject to the assumed diffusion rates.",
      "claimIds": [
       "C07"
      ],
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "chapter on porphyroblasts and zoning"
+       "locator": "Ch. 8, Metamorphism: A Process of Change"
+      },
+      {
+       "sourceId": "fossen-structural-2e",
+       "locator": "Ch. 22, §22.4 Metamorphic Textures and §22.5 Radiometric Dating and P-T-t Paths"
       }
      ]
     },
     {
-     "text": "Clockwise paths, burial to peak pressure before peak temperature then decompression with cooling, typify collisional thickening where thermal relaxation lags burial. Anticlockwise paths, heating before burial, suggest magmatic underplating or arc settings, so path shape discriminates tectonic scenarios that peak conditions alone cannot.",
+     "text": "On a pressure-temperature diagram with pressure increasing upward, clockwise paths (burial to peak pressure before peak temperature, then decompression with cooling) typify collisional thickening where thermal relaxation lags burial. Anticlockwise paths, heating before burial, suggest magmatic underplating (magma added beneath the crust) or arc settings, so path shape discriminates tectonic scenarios that peak conditions alone cannot.",
      "claimIds": [
       "C08"
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "chapter on pressure-temperature-time paths"
+       "sourceId": "fossen-structural-2e",
+       "locator": "Ch. 22, §22.5 Radiometric Dating and P-T-t Paths"
+      },
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 11, Crustal Deformation and Mountain Building"
       }
      ]
     },
     {
-     "text": "Pseudosection modelling computes stable assemblages for one measured bulk composition across pressure-temperature space, predicting mineral proportions and compositions to match against observation. It makes assumptions explicit, including water content and oxidation state, whose uncertainty propagates directly into the inferred pressure and temperature conditions for that rock.",
+     "text": "Pseudosection modelling computes stable assemblages for one measured bulk composition across pressure-temperature space, predicting mineral proportions and compositions to match against observation. It makes assumptions explicit, including water content and oxidation state, whose uncertainty propagates directly into the inferred conditions; results are only as good as the thermodynamic data and the chosen bulk composition.",
      "claimIds": [
       "C12"
      ],
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "chapter on phase equilibria modelling"
+       "locator": "Ch. 8, Metamorphism: A Process of Change"
       }
      ]
     }
@@ -247,14 +263,14 @@
    "title": "Deformation, exhumation and limits",
    "bullets": [
     {
-     "text": "Porphyroblasts relative to foliation date deformation: inclusion trails continuous with external foliation indicate growth during deformation, while undeformed rims overgrowing folded fabric indicate later static growth. Syn-kinematic assemblages thus tie metamorphic reactions to specific structures and shear senses in an orogen.",
+     "text": "Porphyroblasts relative to foliation date deformation, but trail geometry matters. Curved or rotated inclusion trails that pass into the external foliation indicate growth during deformation, whereas straight trails continuous with an undeflected external foliation indicate post-tectonic overgrowth of an existing fabric. Undeformed rims overgrowing folded fabric likewise indicate later static growth. Syn-kinematic assemblages thus tie metamorphic reactions to specific structures and shear senses in an orogen.",
      "claimIds": [
       "C10"
      ],
      "sourceRefs": [
       {
        "sourceId": "fossen-structural-2e",
-       "locator": "chapter on metamorphism and deformation fabrics"
+       "locator": "Ch. 11, Deformation at the Microscale; Ch. 22, §22.4 Metamorphic Textures"
       }
      ]
     },
@@ -266,7 +282,11 @@
      "sourceRefs": [
       {
        "sourceId": "earle-physical-geology-2e",
-       "locator": "chapter on exhumation and mountain belts"
+       "locator": "Ch. 7, §7.4 Regional Metamorphism"
+      },
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 11, Crustal Deformation and Mountain Building"
       }
      ]
     },
@@ -277,20 +297,20 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "marshak-earth-7e",
-       "locator": "chapter on retrograde metamorphism"
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "Ch. 7, §7.1 Controls Over Metamorphic Processes"
       }
      ]
     },
     {
-     "text": "Partial melting begins near 650 to 750 degrees Celsius in wet pelites, producing migmatites with leucosome melt segregations and restite. Melt extraction weakens crust dramatically and feeds granites, linking metamorphic grade to crustal rheology and orogenic collapse at the highest grades.",
+     "text": "Partial melting begins near 650 to 750 degrees Celsius in wet pelites, producing migmatites with leucosome (crystallised melt segregations) and restite (the residual solid left after melt forms or escapes). Melt extraction weakens crust dramatically and feeds granites, linking metamorphic grade to crustal rheology and orogenic collapse at the highest grades.",
      "claimIds": [
-      "C01"
+      "C13"
      ],
      "sourceRefs": [
       {
        "sourceId": "earle-physical-geology-2e",
-       "locator": "chapter on migmatites and anatexis"
+       "locator": "Ch. 7, §7.2 Classification of Metamorphic Rocks (migmatites)"
       }
      ]
     }
@@ -302,14 +322,14 @@
    "id": "d1",
    "title": "Facies in pressure-temperature space",
    "kind": "plot",
-   "spec": "x: temperature 0-1000 C; y: pressure 0-30 kbar (depth twin axis 0-100 km); fields zeolite, greenschist, blueschist, amphibolite, granulite, eclogite; geotherms 5, 15, 30 C/km",
+   "spec": "x: temperature 0-1000 C; y: pressure 0-30 kbar increasing upward (depth twin axis approximately 0-110 km at 3.6 km/kbar); fields zeolite, greenschist, blueschist, amphibolite, granulite, eclogite, plus a low-pressure high-temperature contact/hornfels field; geotherms 5, 15, 30 C/km",
    "alt": "Facies fields plus geotherm gradient distinguish subduction, collision and contact settings."
   },
   {
    "id": "d2",
    "title": "Clockwise P-T-t path",
    "kind": "profile",
-   "spec": "x: temperature 300-800 C; y: pressure 0-15 kbar inverted; loop burial, heating to peak T after peak P, decompression-cooling; time ticks in Ma along path; garnet core/rim points",
+   "spec": "x: temperature 300-800 C; y: pressure 0-15 kbar increasing upward (state this convention on the axis; with this convention the loop runs clockwise); loop burial, heating to peak T after peak P, decompression-cooling; time ticks in Ma along path; garnet core/rim points",
    "alt": "Path shape, not peak point alone, identifies collisional burial and exhumation."
   }
  ],
@@ -328,7 +348,7 @@
    "Identifies subduction refrigeration",
    "Contrasts Barrovian collision gradient"
   ],
-  "solution": "Depth=P/(rho g)=1.2e9/(2800*9.81)=44 km. Gradient=(420-15)/44=9.2 C/km, far below Barrovian 25 C/km, indicating cold subduction rather than thickened-crust equilibration."
+  "solution": "Depth=P/(rho g)=1.2e9/(2800*9.81)=43.7 km. Gradient=(420-15)/43.7=9.3 C/km, far below Barrovian 25 C/km, indicating cold subduction rather than thickened-crust equilibration."
  },
  "cards": [
   {
@@ -342,7 +362,7 @@
    "sourceRefs": [
     {
      "sourceId": "earle-physical-geology-2e",
-     "locator": "section on metamorphic grade and index minerals"
+     "locator": "Ch. 7, §7.4 Regional Metamorphism"
     }
    ]
   },
@@ -356,7 +376,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "section on blueschist, eclogite and subduction metamorphism"
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -371,7 +391,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "section on metamorphic facies"
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -385,7 +405,7 @@
    "sourceRefs": [
     {
      "sourceId": "earle-physical-geology-2e",
-     "locator": "section on contact metamorphism and aureoles"
+     "locator": "Ch. 7, §7.5 Contact Metamorphism and Hydrothermal Processes"
     }
    ]
   },
@@ -398,8 +418,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "section on thermobarometry and its uncertainty"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -413,7 +433,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "section on garnet zoning and inclusion trails"
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -426,22 +446,22 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "section on pressure-temperature-time paths"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
   {
    "id": "k8",
    "front": "Fluid role in metamorphism?",
-   "back": "Catalyses reactions, transports elements, enables retrogression.",
+   "back": "Catalyses reactions, transports elements (metasomatism and veining where composition changes), enables retrogression.",
    "claimIds": [
     "C09"
    ],
    "sourceRefs": [
     {
-     "sourceId": "marshak-earth-7e",
-     "locator": "section on metamorphic fluids and retrogression"
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "Ch. 7, §7.5 Contact Metamorphism and Hydrothermal Processes"
     }
    ]
   },
@@ -456,7 +476,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "section on blueschist, eclogite and subduction metamorphism"
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -470,21 +490,21 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "section on pseudosection phase-equilibrium modelling"
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
   {
    "id": "k11",
    "front": "How do porphyroblasts date deformation?",
-   "back": "Inclusion trails continuous with external foliation indicate growth during deformation; undeformed rims overgrowing folded fabric indicate later static growth.",
+   "back": "Curved or rotated inclusion trails passing into the external foliation indicate growth during deformation; straight trails continuous with an undeflected foliation, or undeformed rims over folded fabric, indicate later static growth.",
    "claimIds": [
     "C10"
    ],
    "sourceRefs": [
     {
      "sourceId": "fossen-structural-2e",
-     "locator": "section on porphyroblasts and deformation fabrics"
+     "locator": "Ch. 11, Deformation at the Microscale"
     }
    ]
   }
@@ -507,7 +527,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "section on blueschist, eclogite and subduction metamorphism"
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -516,9 +536,9 @@
    "question": "Garnet appears in pelites mainly as:",
    "options": [
     "Metamorphic grade rises",
-    "Pressure falls to zero",
-    "Fluids leave the rock",
-    "Deformation stops entirely"
+    "Temperature falls during exhumation",
+    "Fluids leave the rock entirely",
+    "Deformation stops before heating"
    ],
    "answerIndex": 0,
    "explanation": "Index minerals track rising temperature.",
@@ -529,7 +549,7 @@
    "sourceRefs": [
     {
      "sourceId": "earle-physical-geology-2e",
-     "locator": "section on metamorphic grade and index minerals"
+     "locator": "Ch. 7, §7.4 Regional Metamorphism"
     }
    ]
   },
@@ -551,7 +571,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "section on metamorphic facies"
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -559,10 +579,10 @@
    "id": "q4",
    "question": "Peak P and peak T in collision are:",
    "options": [
-    "Always simultaneous events",
-    "Never recorded together",
-    "Identical values",
-    "Often offset in time"
+    "Simultaneous in every collisional orogen",
+    "Separated, with peak temperature first",
+    "Equal in numerical value by definition",
+    "Offset, with peak pressure commonly first"
    ],
    "answerIndex": 3,
    "explanation": "Thermal relaxation lags burial, giving clockwise paths.",
@@ -571,8 +591,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "section on pressure-temperature-time paths"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -580,10 +600,10 @@
    "id": "q5",
    "question": "Dry granulite preserves assemblages because:",
    "options": [
-    "Temperature is low",
+    "Temperature is too low for reaction",
     "Reactions stall kinetically",
-    "Minerals are absent",
-    "Pressure is zero"
+    "Minerals recrystallise to glass",
+    "Pressure suppresses all diffusion"
    ],
    "answerIndex": 1,
    "explanation": "Without fluid, diffusion and reaction rates collapse.",
@@ -592,8 +612,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "marshak-earth-7e",
-     "locator": "section on metamorphic fluids and retrogression"
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "Ch. 7, §7.1 Controls Over Metamorphic Processes"
     }
    ]
   },
@@ -614,18 +634,18 @@
    "sourceRefs": [
     {
      "sourceId": "earle-physical-geology-2e",
-     "locator": "section on contact metamorphism and aureoles"
+     "locator": "Ch. 7, §7.5 Contact Metamorphism and Hydrothermal Processes"
     }
    ]
   },
   {
    "id": "q7",
-   "question": "12 kbar corresponds roughly to depth:",
+   "question": "9 kbar corresponds roughly to depth:",
    "options": [
-    "44 kilometres",
-    "12 kilometres",
-    "120 kilometres",
-    "4 kilometres"
+    "32 kilometres",
+    "9 kilometres",
+    "90 kilometres",
+    "3 kilometres"
    ],
    "answerIndex": 0,
    "explanation": "About 3.6 km per kbar in crust.",
@@ -634,8 +654,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "section on thermobarometry and its uncertainty"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 8, Metamorphism: A Process of Change"
     }
    ]
   },
@@ -651,12 +671,12 @@
    "answerIndex": 2,
    "explanation": "Light layers are crystallized partial melt.",
    "claimIds": [
-    "C01"
+    "C13"
    ],
    "sourceRefs": [
     {
      "sourceId": "earle-physical-geology-2e",
-     "locator": "section on metamorphic grade and index minerals"
+     "locator": "Ch. 7, §7.2 Classification of Metamorphic Rocks (migmatites)"
     }
    ]
   }
@@ -668,8 +688,7 @@
     "k1"
    ],
    "quizIds": [
-    "q2",
-    "q8"
+    "q2"
    ]
   },
   {
@@ -765,6 +784,13 @@
     "k10"
    ],
    "quizIds": []
+  },
+  {
+   "claimId": "C13",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
   }
  ],
  "sources": [
@@ -783,8 +809,8 @@
  ],
  "datedFacts": [
   {
-   "fact": "Barrow's index-mineral zones in the Scottish Highlands were described in 1912 and remain the classic Barrovian sequence",
-   "asOf": "1912",
+   "fact": "Barrow first described the Scottish Highlands index-mineral zones in 1893; his 1912 paper extended the mapping. The sequence remains the classic Barrovian example",
+   "asOf": "1893 first description; 1912 extension",
    "sourceId": "earle-physical-geology-2e"
   }
  ],

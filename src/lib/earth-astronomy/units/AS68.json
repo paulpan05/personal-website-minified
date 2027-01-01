@@ -16,9 +16,9 @@
  "entry": {
   "invitation": "Galaxies are magnetized: a field a hundred thousand times weaker than Earth's surface field threads the interstellar gas.",
   "whyItMatters": "That field, though weak, rivals thermal and turbulent pressure, shapes star formation, confines cosmic rays, and carries energy into halos. Measuring it requires three independent techniques whose systematics differ, a model case of astronomical inference.",
-  "shortAnswer": "The Milky Way's magnetic field near the Sun is a few microgauss, with energy density near one electron volt per cubic centimetre, comparable to thermal gas, turbulence and cosmic rays. Synchrotron emission from relativistic electrons spiralling in the field maps total field strength weighted by electron density, polarized where the field is ordered. Faraday rotation of polarized radio waves, proportional to the line-of-sight integral of electron density times parallel field, measures the ordered component's direction and strength when electron density is modelled. Dust polarization in emission and starlight polarization in absorption trace field orientation in the plane of the sky, weighted by aligned grains. Cosmic rays, mostly protons up to the knee near 3\u00d710\u00b9\u2075 electron volts, largely from Galactic sources, scatter on magnetic irregularities and diffuse, escaping the disk in roughly 15 million years as measured by radioactive secondary nuclei. Their pressure gradient can drive winds, and their streaming excites waves that limit their own transport, coupling cosmic rays, field and gas into one transport problem.",
+  "shortAnswer": "The Milky Way's magnetic field near the Sun is a few microgauss, with energy density near one electron volt per cubic centimetre, comparable to thermal gas, turbulence and cosmic rays. Synchrotron emission from relativistic electrons spiralling in the field maps total field strength weighted by electron density, polarized where the field is ordered. Faraday rotation of polarized radio waves, proportional to the line-of-sight integral of electron density times parallel field, measures the ordered component's direction and strength when electron density is modelled. Dust polarization in emission and starlight polarization in absorption trace field orientation in the plane of the sky, weighted by aligned grains. Cosmic rays, mostly protons up to the knee near 3×10¹⁵ electron volts, largely from Galactic sources, scatter on magnetic irregularities and diffuse, with transport set by rigidity, momentum per unit charge, escaping the disk in roughly 15 million years as measured by radioactive secondary nuclei. Their pressure gradient can drive winds, and their streaming excites waves that limit their own transport, coupling cosmic rays, field and gas into one transport problem.",
   "canSay": [
-   "Local field is a few microgauss, in rough pressure equipartition with gas and cosmic rays.",
+   "Local field is a few microgauss, in rough equipartition (comparable energy densities) with gas and cosmic rays.",
    "Synchrotron, Faraday rotation and dust polarization measure complementary field aspects.",
    "Cosmic rays diffuse and escape in ~15 Myr, timed by radioactive secondaries.",
    "Cosmic-ray pressure can help drive galactic winds."
@@ -33,7 +33,7 @@
  "claims": [
   {
    "id": "C01",
-   "claim": "Local Galactic field ~few \u03bcG; energy density ~1 eV/cm\u00b3, comparable to thermal/turbulent/cosmic-ray pressures."
+   "claim": "Local Galactic field ~few μG; energy density ~1 eV/cm³, comparable to thermal/turbulent/cosmic-ray pressures."
   },
   {
    "id": "C02",
@@ -41,7 +41,7 @@
   },
   {
    "id": "C03",
-   "claim": "Faraday rotation measure RM = 0.81 \u222b n_e B_parallel dl (rad/m\u00b2, cm\u207b\u00b3, \u03bcG, pc)."
+   "claim": "Faraday rotation measure RM = 0.81 ∫ n_e B_parallel dl (rad/m², cm⁻³, μG, pc)."
   },
   {
    "id": "C04",
@@ -53,11 +53,11 @@
   },
   {
    "id": "C06",
-   "claim": "Cosmic rays diffuse with coefficient ~10\u00b2\u2078-10\u00b2\u2079 cm\u00b2/s at GeV energies, rising with rigidity."
+   "claim": "Cosmic rays diffuse with coefficient ~10²⁸-10²⁹ cm²/s at GeV energies, rising with rigidity."
   },
   {
    "id": "C07",
-   "claim": "Radioactive secondary clocks (\u00b9\u2070Be) give cosmic-ray residence time ~15 Myr and halo size few kpc."
+   "claim": "Radioactive secondary clocks (¹⁰Be) give cosmic-ray residence time ~15 Myr and halo size few kpc."
   },
   {
    "id": "C08",
@@ -70,6 +70,18 @@
   {
    "id": "C10",
    "claim": "Field amplification by dynamo action converts turbulent/rotational energy to large-scale field over Gyr."
+  },
+  {
+   "id": "C11",
+   "claim": "Zeeman splitting measures line-of-sight field in dense gas; strength rises with density above ~10^3 cm^-3 and mass-to-flux ratios scatter around critical values."
+  },
+  {
+   "id": "C12",
+   "claim": "Equipartition field estimates can be biased by factors of two or more where cosmic-ray electrons cooled or escaped; inverse-Compton X-rays break the degeneracy."
+  },
+  {
+   "id": "C13",
+   "claim": "Supernova remnants accelerate cosmic rays to at least 10^14 eV; the knee near 3x10^15 eV may mark source limits, a transport change, or new source classes."
   }
  ],
  "sections": [
@@ -78,14 +90,14 @@
    "title": "Three ways to measure a field",
    "bullets": [
     {
-     "text": "Relativistic electrons spiralling around field lines emit synchrotron radiation, with emissivity depending on both electron density and the field component perpendicular to the sightline, roughly as field strength to the power of about 1.8 for typical spectra. Total intensity therefore maps the product, not the field alone, and separating them usually assumes energy equipartition between cosmic rays and field, an assumption to state, not a measurement.",
+     "text": "Relativistic electrons spiralling around field lines emit synchrotron radiation, with emissivity depending on both electron density and the field component perpendicular to the sightline, roughly as field strength to the power of about 1.8 for typical spectra. Total intensity therefore maps the product, not the field alone, and separating them usually assumes energy equipartition, equal energy densities, between cosmic rays and field, an assumption to state, not a measurement.",
      "claimIds": [
       "C02"
      ],
      "sourceRefs": [
       {
        "sourceId": "rybicki-lightman",
-       "locator": "ch. on synchrotron radiation"
+       "locator": "ch. 6, Synchrotron Radiation"
       }
      ]
     },
@@ -97,7 +109,7 @@
      "sourceRefs": [
       {
        "sourceId": "condon-ransom-radio",
-       "locator": "ch. on polarization and Faraday rotation"
+       "locator": "ch. 5, Synchrotron Radiation; §2.3, Polarization"
       }
      ]
     },
@@ -109,7 +121,7 @@
      "sourceRefs": [
       {
        "sourceId": "draine-ism",
-       "locator": "ch. on Faraday rotation"
+       "locator": "§11.3, Faraday Rotation"
       }
      ]
     },
@@ -121,7 +133,7 @@
      "sourceRefs": [
       {
        "sourceId": "draine-ism",
-       "locator": "ch. on dust polarization and grain alignment"
+       "locator": "§21.3, Polarization by Interstellar Dust; §26.3, Alignment of Interstellar Dust"
       }
      ]
     }
@@ -132,14 +144,18 @@
    "title": "Field structure and equipartition",
    "bullets": [
     {
-     "text": "Near the Sun the total field is about 6 microgauss with an ordered component near 2 microgauss, giving magnetic pressure comparable to thermal pressure of warm gas, turbulent pressure and cosmic-ray pressure, each near 10\u207b\u00b9\u00b2 erg per cubic centimetre. This rough equipartition is empirical and local; in starburst nuclei fields reach tens of microgauss, and in galaxy outskirts they fall below one microgauss.",
+     "text": "Near the Sun the total field is about 6 microgauss with an ordered component near 2 microgauss, giving magnetic pressure comparable to thermal pressure of warm gas, turbulent pressure and cosmic-ray pressure, each near 10⁻¹² erg per cubic centimetre. This rough equipartition is empirical and local; in starburst nuclei fields reach tens of microgauss, and in galaxy outskirts they fall below one microgauss.",
      "claimIds": [
       "C01"
      ],
      "sourceRefs": [
       {
        "sourceId": "draine-ism",
-       "locator": "ch. on Galactic magnetic field"
+       "locator": "§1.3, Energy Densities"
+      },
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. 12, Interstellar gas and magnetic fields"
       }
      ]
     },
@@ -150,8 +166,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "binney-tremaine-2e",
-       "locator": "ch. on Galactic field structure"
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. 12, Interstellar gas and magnetic fields"
       }
      ]
     },
@@ -162,20 +178,20 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "mo-galaxy-formation",
-       "locator": "ch. on galactic dynamos"
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. 12, Interstellar gas and magnetic fields"
       }
      ]
     },
     {
-     "text": "In molecular clouds the field's role is contested quantitatively: Zeeman splitting measures line-of-sight field directly in dense gas, finding strengths rising with density roughly as density to the two-thirds power above 10\u00b3 particles per cubic centimetre, consistent with flux freezing during collapse. Whether fields are strong enough to slow collapse globally or only channel it locally depends on mass-to-flux ratios that scatter around critical values.",
+     "text": "In molecular clouds the field's role is contested quantitatively: Zeeman splitting measures line-of-sight field directly in dense gas, finding strengths rising with density roughly as density to the two-thirds power above 10³ particles per cubic centimetre, consistent with flux freezing during collapse. Whether fields are strong enough to slow collapse globally or only channel it locally depends on mass-to-flux ratios that scatter around critical values.",
      "claimIds": [
-      "C01"
+      "C11"
      ],
      "sourceRefs": [
       {
        "sourceId": "draine-ism",
-       "locator": "ch. on Zeeman measurements"
+       "locator": "ch. 8, H I 21-cm Emission and Absorption; §4.7, Zeeman Effect"
       }
      ]
     }
@@ -186,38 +202,38 @@
    "title": "Cosmic-ray transport",
    "bullets": [
     {
-     "text": "Cosmic rays do not stream freely along field lines; they scatter on magnetic irregularities near their gyroradius scale, executing a random walk described by a diffusion coefficient near 3\u00d710\u00b2\u2078 square centimetres per second at gigaelectronvolt energies, rising with rigidity roughly as energy to the one-third to one-half power. That energy dependence explains why higher-energy cosmic rays escape faster and spectra steepen above source injection slopes.",
+     "text": "Cosmic rays do not stream freely along field lines; they scatter on magnetic irregularities near their gyroradius scale, executing a random walk described by a diffusion coefficient near 3×10²⁸ square centimetres per second at gigaelectronvolt energies, rising with rigidity, momentum per unit charge, roughly as energy to the one-third to one-half power. That energy dependence explains why higher-energy cosmic rays escape faster and spectra steepen above source injection slopes.",
      "claimIds": [
       "C06"
      ],
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on cosmic-ray propagation"
+       "locator": "ch. 15, Cosmic rays"
       }
      ]
     },
     {
-     "text": "Residence time is clocked by radioactive secondaries: beryllium-10, made by cosmic-ray spallation, decays with a half-life near 1.4 million years, and its surviving fraction implies cosmic rays spend roughly 15 million years in the Galaxy, mostly in a halo several kiloparsecs thick. Stable secondary-to-primary ratios such as boron to carbon independently measure grammage traversed, about 10 grams per square centimetre at gigaelectronvolt energies.",
+     "text": "Residence time is clocked by radioactive secondaries: beryllium-10, made by cosmic-ray spallation, decays with a half-life near 1.4 million years, and its surviving fraction implies cosmic rays spend roughly 15 million years in the Galaxy, mostly in a halo several kiloparsecs thick. Stable secondary-to-primary ratios such as boron to carbon independently measure grammage, the mass per unit area traversed, about 10 grams per square centimetre at gigaelectronvolt energies.",
      "claimIds": [
       "C07"
      ],
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on cosmic-ray clocks"
+       "locator": "§15.6, The confinement time of cosmic rays in the Galaxy and cosmic ray clocks"
       }
      ]
     },
     {
-     "text": "Transport is self-regulated: cosmic rays streaming faster than the Alfv\u00e9n speed excite resonant waves that scatter them back, the streaming instability, transferring cosmic-ray energy to gas heating. In dense gas wave damping weakens confinement, letting cosmic rays penetrate clouds unevenly, which matters for ionization rates that set chemistry and coupling between gas and field in star-forming cores.",
+     "text": "Transport is self-regulated: cosmic rays streaming faster than the Alfvén speed, the speed of magnetic waves in the plasma, excite resonant waves that scatter them back, the streaming instability, transferring cosmic-ray energy to gas heating. In dense gas wave damping weakens confinement, letting cosmic rays penetrate clouds unevenly, which matters for ionization rates that set chemistry and coupling between gas and field in star-forming cores.",
      "claimIds": [
       "C08"
      ],
      "sourceRefs": [
       {
        "sourceId": "draine-ism",
-       "locator": "ch. on cosmic-ray streaming"
+       "locator": "ch. 40, Cosmic Rays and Gamma Rays"
       }
      ]
     },
@@ -228,8 +244,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. 15, Cosmic rays"
+      },
+      {
        "sourceId": "mo-galaxy-formation",
-       "locator": "ch. on cosmic-ray driven winds"
+       "locator": "§8.6.2, Winds and Wind-Driven Bubbles"
       }
      ]
     }
@@ -240,38 +260,50 @@
    "title": "Degeneracies and frontiers",
    "bullets": [
     {
-     "text": "Every field estimate carries its weighting: synchrotron weights by relativistic electrons, Faraday rotation by thermal electrons, dust polarization by aligned grains, Zeeman by the specific gas phase emitting the line. Agreement between methods in a region is therefore meaningful, and disagreement usually diagnoses structure \u2014 clumping, reversals, alignment failure \u2014 rather than one method simply being wrong.",
+     "text": "Every field estimate carries its weighting: synchrotron weights by relativistic electrons, Faraday rotation by thermal electrons, dust polarization by aligned grains, Zeeman by the specific gas phase emitting the line. Agreement between methods in a region is therefore meaningful, and disagreement usually diagnoses structure — clumping, reversals, alignment failure — rather than one method simply being wrong.",
      "claimIds": [
       "C02"
      ],
      "sourceRefs": [
       {
        "sourceId": "draine-ism",
-       "locator": "ch. on field measurement methods"
+       "locator": "§11.3, Faraday Rotation"
+      },
+      {
+       "sourceId": "draine-ism",
+       "locator": "§21.3, Polarization by Interstellar Dust; §26.3, Alignment of Interstellar Dust"
       }
      ]
     },
     {
      "text": "Equipartition assumptions can bias field strengths by factors of two or more where cosmic-ray electrons have cooled or escaped, as in galaxy halos and aged radio lobes. Independent constraints from inverse-Compton X-ray emission, which measures electron density against known photon fields, break the degeneracy in favourable systems and generally support near-equipartition within factors of a few.",
      "claimIds": [
-      "C01"
+      "C12"
      ],
      "sourceRefs": [
       {
        "sourceId": "rybicki-lightman",
-       "locator": "ch. on equipartition and inverse Compton"
+       "locator": "ch. 6, Synchrotron Radiation"
+      },
+      {
+       "sourceId": "rybicki-lightman",
+       "locator": "§7.2, Inverse Compton Power for Single Scattering"
       }
      ]
     },
     {
-     "text": "Cosmic-ray source identification remains incomplete: supernova remnants accelerate particles to at least 10\u00b9\u2074 electron volts by diffusive shock acceleration, but the knee near 3\u00d710\u00b9\u2075 electron volts, where the spectrum steepens, may mark maximum remnant energy, a change in transport, or new source classes. Gamma-ray and neutrino observations of individual remnants and the Galactic ridge test these options source by source.",
+     "text": "Cosmic-ray source identification remains incomplete: supernova remnants accelerate particles to at least 10¹⁴ electron volts by diffusive shock acceleration, but the knee near 3×10¹⁵ electron volts, where the spectrum steepens, may mark maximum remnant energy, a change in transport, or new source classes. Gamma-ray and neutrino observations of individual remnants and the Galactic ridge test these options source by source.",
      "claimIds": [
-      "C06"
+      "C13"
      ],
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on cosmic-ray origin and the knee"
+       "locator": "ch. 15, Cosmic rays"
+      },
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. 16, The origin of cosmic rays in our Galaxy"
       }
      ]
     },
@@ -283,7 +315,11 @@
      "sourceRefs": [
       {
        "sourceId": "mo-galaxy-formation",
-       "locator": "ch. on galactic winds and halos"
+       "locator": "§8.6.2, Winds and Wind-Driven Bubbles"
+      },
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. 12, Interstellar gas and magnetic fields"
       }
      ]
     }
@@ -309,7 +345,7 @@
  "code": null,
  "practice": {
   "title": "Faraday rotation measure",
-  "prompt": "A sightline crosses n_e = 0.030 cm\u207b\u00b3 with mean parallel field B = 2.0 \u03bcG over L = 1000 pc. Using RM = 0.81 n_e B L, compute RM in rad/m\u00b2.",
+  "prompt": "A sightline crosses n_e = 0.030 cm⁻³ with mean parallel field B = 2.0 μG over L = 1000 pc. Using RM = 0.81 n_e B L, compute RM in rad/m².",
   "checker": {
    "type": "numeric",
    "expected": 48.6,
@@ -319,23 +355,27 @@
   "rubric": [
    "RM formula applied with stated units",
    "Arithmetic correct",
-   "Result near 49 rad/m\u00b2",
+   "Result near 49 rad/m²",
    "Sign/direction meaning noted"
   ],
-  "solution": "RM = 0.81 \u00d7 0.030 \u00d7 2.0 \u00d7 1000 = 48.6 rad/m\u00b2; positive sign indicates mean field toward observer under the usual convention."
+  "solution": "RM = 0.81 × 0.030 × 2.0 × 1000 = 48.6 rad/m²; positive sign indicates mean field toward observer under the usual convention."
  },
  "cards": [
   {
    "id": "k1",
    "front": "Local Galactic field strength and pressure?",
-   "back": "Total ~6 \u03bcG, ordered ~2 \u03bcG; pressure ~10\u207b\u00b9\u00b2 erg/cm\u00b3, comparable to gas/turbulence/cosmic rays.",
+   "back": "Total ~6 μG, ordered ~2 μG; pressure ~10⁻¹² erg/cm³, comparable to gas/turbulence/cosmic rays.",
    "claimIds": [
     "C01"
    ],
    "sourceRefs": [
     {
      "sourceId": "draine-ism",
-     "locator": "ch. on Galactic magnetic field"
+     "locator": "§1.3, Energy Densities"
+    },
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. 12, Interstellar gas and magnetic fields"
     }
    ]
   },
@@ -349,21 +389,21 @@
    "sourceRefs": [
     {
      "sourceId": "rybicki-lightman",
-     "locator": "ch. on synchrotron radiation"
+     "locator": "ch. 6, Synchrotron Radiation"
     }
    ]
   },
   {
    "id": "k3",
    "front": "Faraday RM formula and meaning?",
-   "back": "RM=0.81\u222bn_e B_parallel dl rad/m\u00b2; density-weighted parallel field, sign gives direction.",
+   "back": "RM=0.81∫n_e B_parallel dl rad/m²; density-weighted parallel field, sign gives direction.",
    "claimIds": [
     "C03"
    ],
    "sourceRefs": [
     {
      "sourceId": "draine-ism",
-     "locator": "ch. on Faraday rotation"
+     "locator": "§11.3, Faraday Rotation"
     }
    ]
   },
@@ -377,7 +417,7 @@
    "sourceRefs": [
     {
      "sourceId": "draine-ism",
-     "locator": "ch. on dust polarization and grain alignment"
+     "locator": "§21.3, Polarization by Interstellar Dust; §26.3, Alignment of Interstellar Dust"
     }
    ]
   },
@@ -390,36 +430,36 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "binney-tremaine-2e",
-     "locator": "ch. on Galactic field structure"
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. 12, Interstellar gas and magnetic fields"
     }
    ]
   },
   {
    "id": "k6",
    "front": "Cosmic-ray diffusion coefficient scale?",
-   "back": "~3\u00d710\u00b2\u2078 cm\u00b2/s at GeV, rising with rigidity as roughly E^0.3-0.5.",
+   "back": "~3×10²⁸ cm²/s at GeV, rising with rigidity as roughly E^0.3-0.5.",
    "claimIds": [
     "C06"
    ],
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on cosmic-ray propagation"
+     "locator": "ch. 15, Cosmic rays"
     }
    ]
   },
   {
    "id": "k7",
    "front": "How is residence time measured?",
-   "back": "\u00b9\u2070Be radioactive clock: ~15 Myr residence, halo several kpc; B/C gives grammage ~10 g/cm\u00b2.",
+   "back": "¹⁰Be radioactive clock: ~15 Myr residence, halo several kpc; B/C gives grammage ~10 g/cm².",
    "claimIds": [
     "C07"
    ],
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on cosmic-ray clocks"
+     "locator": "§15.6, cosmic ray clocks"
     }
    ]
   },
@@ -433,7 +473,7 @@
    "sourceRefs": [
     {
      "sourceId": "draine-ism",
-     "locator": "ch. on cosmic-ray streaming"
+     "locator": "ch. 40, Cosmic Rays and Gamma Rays"
     }
    ]
   },
@@ -446,8 +486,12 @@
    ],
    "sourceRefs": [
     {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. 15, Cosmic rays"
+    },
+    {
      "sourceId": "mo-galaxy-formation",
-     "locator": "ch. on cosmic-ray driven winds"
+     "locator": "§8.6.2, Winds and Wind-Driven Bubbles"
     }
    ]
   },
@@ -460,8 +504,50 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "mo-galaxy-formation",
-     "locator": "ch. on galactic dynamos"
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. 12, Interstellar gas and magnetic fields"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "front": "Zeeman field measurements in clouds?",
+   "back": "Line-of-sight field directly; strength rises roughly as density^2/3 above 10^3 cm^-3, mass-to-flux near critical.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "draine-ism",
+     "locator": "ch. 8, H I 21-cm Emission and Absorption; §4.7, Zeeman Effect"
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "front": "When does equipartition bias field estimates?",
+   "back": "Where electrons cooled or escaped, by factors of two or more; inverse-Compton X-rays measure electrons independently.",
+   "claimIds": [
+    "C12"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "rybicki-lightman",
+     "locator": "§7.2, Inverse Compton Power for Single Scattering"
+    }
+   ]
+  },
+  {
+   "id": "k13",
+   "front": "What may the cosmic-ray knee mark?",
+   "back": "Maximum supernova-remnant energy, a transport change, or new source classes near 3x10^15 eV.",
+   "claimIds": [
+    "C13"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. 15, Cosmic rays"
     }
    ]
   }
@@ -484,7 +570,7 @@
    "sourceRefs": [
     {
      "sourceId": "draine-ism",
-     "locator": "ch. on Galactic magnetic field"
+     "locator": "§1.3, Energy Densities"
     }
    ]
   },
@@ -505,28 +591,28 @@
    "sourceRefs": [
     {
      "sourceId": "rybicki-lightman",
-     "locator": "ch. on synchrotron radiation"
+     "locator": "ch. 6, Synchrotron Radiation"
     }
    ]
   },
   {
    "id": "q3",
-   "question": "RM for n_e=0.03, B=2 \u03bcG, L=1000 pc is about:",
+   "question": "RM for n_e=0.02 cm^-3, B=3 μG, L=500 pc is about:",
    "options": [
-    "49 rad per square metre",
-    "490 rad per square metre",
-    "0.49 rad per square metre",
-    "4.9 rad per square metre"
+    "24 rad per square metre",
+    "240 rad per square metre",
+    "2.4 rad per square metre",
+    "0.24 rad per square metre"
    ],
    "answerIndex": 0,
-   "explanation": "0.81\u00d70.03\u00d72\u00d71000 = 48.6.",
+   "explanation": "0.81×0.02×3×500 = 24.3.",
    "claimIds": [
     "C03"
    ],
    "sourceRefs": [
     {
      "sourceId": "draine-ism",
-     "locator": "ch. on Faraday rotation"
+     "locator": "§11.3, Faraday Rotation"
     }
    ]
   },
@@ -547,7 +633,7 @@
    "sourceRefs": [
     {
      "sourceId": "draine-ism",
-     "locator": "ch. on dust polarization and grain alignment"
+     "locator": "§21.3, Polarization by Interstellar Dust; §26.3, Alignment of Interstellar Dust"
     }
    ]
   },
@@ -568,7 +654,7 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on cosmic-ray propagation"
+     "locator": "ch. 15, Cosmic rays"
     }
    ]
   },
@@ -589,7 +675,7 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on cosmic-ray clocks"
+     "locator": "§15.6, cosmic ray clocks"
     }
    ]
   },
@@ -610,7 +696,7 @@
    "sourceRefs": [
     {
      "sourceId": "draine-ism",
-     "locator": "ch. on cosmic-ray streaming"
+     "locator": "ch. 40, Cosmic Rays and Gamma Rays"
     }
    ]
   },
@@ -626,12 +712,12 @@
    "answerIndex": 3,
    "explanation": "Aged electron populations break equipartition.",
    "claimIds": [
-    "C01"
+    "C12"
    ],
    "sourceRefs": [
     {
      "sourceId": "rybicki-lightman",
-     "locator": "ch. on equipartition and inverse Compton"
+     "locator": "§7.2, Inverse Compton Power for Single Scattering"
     }
    ]
   }
@@ -643,8 +729,7 @@
     "k1"
    ],
    "quizIds": [
-    "q1",
-    "q8"
+    "q1"
    ]
   },
   {
@@ -721,40 +806,64 @@
     "k10"
    ],
    "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k11"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [
+    "k12"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C13",
+   "cardIds": [
+    "k13"
+   ],
+   "quizIds": []
   }
  ],
  "sources": [
   {
    "sourceId": "draine-ism",
-   "note": "Fields, Faraday rotation, dust polarization"
+   "note": "§1.3 energy densities, §11.3 Faraday rotation, §21.3/§26.3 dust polarization and alignment, ch. 40 cosmic rays."
   },
   {
    "sourceId": "rybicki-lightman",
-   "note": "Synchrotron and equipartition"
+   "note": "Ch. 6 synchrotron radiation; §7.2 inverse Compton scattering."
   },
   {
    "sourceId": "longair-high-energy-3e",
-   "note": "Cosmic-ray propagation and clocks"
+   "note": "Ch. 12 interstellar gas and magnetic fields; chs. 15-16 cosmic rays and their origin."
   },
   {
    "sourceId": "mo-galaxy-formation",
-   "note": "Dynamos and winds"
-  },
-  {
-   "sourceId": "binney-tremaine-2e",
-   "note": "Cited in unit items."
+   "note": "§8.6.2 winds and wind-driven bubbles in gaseous halos."
   },
   {
    "sourceId": "condon-ransom-radio",
-   "note": "Cited in unit items."
+   "note": "Ch. 5 synchrotron radiation; §2.3 polarization."
   }
  ],
  "datedFacts": [
   {
-   "fact": "Cosmic-ray residence time ~15 Myr from \u00b9\u2070Be clock, as assessed in Longair (2011); refresh against later measurements",
+   "fact": "Cosmic-ray residence time ~15 Myr from the 10Be clock, as assessed in Longair (2011)",
+   "asOf": "2011",
+   "sourceId": "longair-high-energy-3e"
+  },
+  {
+   "fact": "Local total field about 6 microgauss with ordered component near 2 microgauss, as assessed in Longair (2011) and Draine (2011)",
    "asOf": "2011",
    "sourceId": "longair-high-energy-3e"
   }
  ],
- "codeNaReason": "Registry marks AS68 diagram-only (D); practice is a Faraday rotation calculation."
+ "codeNaReason": "The practice item is a Faraday rotation calculation; the diagrams carry field structure and the cosmic-ray spectrum."
 }

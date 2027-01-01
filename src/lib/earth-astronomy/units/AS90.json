@@ -12,14 +12,14 @@
  "accelerated": false,
  "hours": 3.5,
  "question": "What do gravitational-wave populations teach about compact-object formation, and can standard sirens arbitrate the H0 tension?",
- "summary": "Dozens of mergers now form a population whose masses, spins, and rates test formation channels, while their distances plus redshifts offer an independent expansion-rate measurement still limited by statistics and orientation degeneracy.",
+ "summary": "Catalogues of more than ninety mergers through GWTC-3, and over two hundred reported by 2025, form a population whose masses, spins, and rates test formation channels, while their distances plus redshifts offer an independent expansion-rate measurement still limited by statistics and orientation degeneracy.",
  "entry": {
-  "invitation": "One merger is an event; dozens are a population. Their masses and spins record how black holes and neutron stars formed, and their distances can measure the expansion rate without any calibration ladder.",
-  "whyItMatters": "Population inference turns detections into astrophysics, and standard sirens are a genuinely independent route into the H0 disagreement from AS86, provided selection effects and degeneracies are handled honestly.",
-  "shortAnswer": "Each gravitational-wave detection measures masses, spins, and distance with broad, correlated uncertainties, and detectors preferentially find heavy, nearby, face-on systems. Population inference therefore works hierarchically: a model for the underlying mass, spin, and rate distributions is fitted to all events at once, correcting for what the detectors would have missed. The observed black-hole mass spectrum shows structure, including a pile-up near thirty-five solar masses and a dearth above about fifty, plausibly linked to stellar evolution and pair-instability supernovae, while spins are typically modest. Rates of order tens of binary black-hole mergers per cubic gigaparsec per year connect to star-formation history with a delay. For cosmology, a merger's distance from its waveform plus a redshift from an electromagnetic counterpart or host-galaxy statistics gives H0 directly: a standard siren. The single bright siren so far, GW170817, gave a value near seventy with roughly fifteen percent uncertainty. Dark sirens use galaxy catalogues statistically. As of the mid-2020s sirens are consistent with both H0 chains and cannot yet arbitrate; hundreds of events or better inclination constraints are needed.",
+  "invitation": "One merger is an event; hundreds are a population. Their masses and spins record how black holes and neutron stars formed, and their distances can measure the expansion rate without any calibration ladder.",
+  "whyItMatters": "Population inference turns detections into astrophysics, and standard sirens are a genuinely independent route into the disagreement between early-universe and local distance-ladder measurements of H0, provided selection effects and degeneracies are handled honestly.",
+  "shortAnswer": "Each gravitational-wave detection measures masses, spins, and distance with broad, correlated uncertainties, and detectors preferentially find heavy, nearby, face-on systems. Population inference therefore works hierarchically: a model for the underlying mass, spin, and rate distributions is fitted to all events at once, correcting for what the detectors would have missed. The inferred black-hole mass spectrum peaks near ten solar masses and declines, with an excess or pile-up near thirty-five solar masses on that falling slope and a dearth above about fifty; a link to pair-instability mass loss is possible but disputed, and spins are typically modest. Rates of order tens of binary black-hole mergers per cubic gigaparsec per year connect to star-formation history with a delay. For cosmology, a merger's distance from its waveform plus a redshift from an electromagnetic counterpart or host-galaxy statistics gives H0 directly: a standard siren. GW170817 remains the single bright siren with an identified host used for H0, giving a value near seventy with roughly fifteen percent uncertainty. Dark sirens use galaxy catalogues statistically. As of the mid-2020s sirens are consistent with both the early-universe and local-ladder H0 values and cannot yet arbitrate; of order a hundred well-measured events, or fewer with better inclination constraints, are needed for two-percent precision.",
   "canSay": [
    "Populations require hierarchical inference with selection-effect correction.",
-   "Mass spectrum structure near 35 and above ~50 solar masses tests stellar evolution.",
+   "Mass spectrum peaks near 10 solar masses, with an excess near 35 and suppression above ~50, testing stellar evolution.",
    "Sirens measure H0 independently but remain statistics-limited."
   ],
   "shouldNotClaim": [
@@ -40,11 +40,11 @@
   },
   {
    "id": "C03",
-   "claim": "The binary black-hole mass spectrum shows a pile-up near 35 solar masses and suppression above roughly 50 solar masses."
+   "claim": "The binary black-hole primary-mass spectrum peaks near 10 solar masses and declines, with an excess near 35 solar masses on the falling slope and suppression above roughly 50 solar masses."
   },
   {
    "id": "C04",
-   "claim": "Pair-instability supernovae plausibly carve a mass gap whose edges test stellar and nuclear physics."
+   "claim": "Pair-instability supernovae may carve a mass gap whose edges test stellar and nuclear physics, though the link to the 35-solar-mass excess is disputed and some components lie inside the nominal gap."
   },
   {
    "id": "C05",
@@ -69,6 +69,10 @@
   {
    "id": "C10",
    "claim": "Siren precision is limited by event numbers and distance-inclination degeneracy, not by calibration ladders."
+  },
+  {
+   "id": "C11",
+   "claim": "Spectral sirens use known source-frame mass-spectrum features as redshift markers, since detector-frame masses are source masses times (1+z)."
   }
  ],
  "sections": [
@@ -77,26 +81,30 @@
    "title": "From events to populations",
    "bullets": [
     {
-     "text": "Detection probability rises with chirp mass, because heavier systems are louder, and with favourable orientation, because face-on binaries radiate more strongly toward the detector. The detected sample is therefore a biased draw; hierarchical inference models the true population and the selection function together, using simulated injections to map what fraction of each system type is found.",
+     "text": "Detection probability rises with chirp mass, the mass combination governing the inspiral frequency evolution, because heavier systems are louder, and with favourable orientation, because face-on binaries radiate more strongly toward the detector. The detected sample is therefore a biased draw; hierarchical inference models the true population and the selection function together, using simulated injections to map what fraction of each system type is found.",
      "claimIds": [
       "C01"
      ],
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on gravitational-wave populations"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
     {
-     "text": "Hierarchical inference treats each event's posterior as a likelihood over its parameters and fits population hyperparameters, such as mass-spectrum slopes and peak locations, to the ensemble. Uncertainties propagate correctly: an event with broad spin posterior contributes weak spin information rather than a spurious point value in a histogram.",
+     "text": "Hierarchical inference treats each event's posterior, its probability distribution over parameters given the data, as a likelihood and fits population hyperparameters, the parameters describing the underlying mass, spin and rate distributions, to the ensemble. Uncertainties propagate correctly: an event with a broad spin posterior contributes weak spin information rather than a spurious point value in a histogram.",
      "claimIds": [
       "C02"
      ],
      "sourceRefs": [
       {
-       "sourceId": "baumann-cosmology",
-       "locator": "ch. on gravitational-wave data analysis"
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. 14, Analysis and inference"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
@@ -108,7 +116,7 @@
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on compact binary formation"
+       "locator": "ch. 13, Dead stars"
       }
      ]
     },
@@ -120,7 +128,7 @@
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on gravitational-wave populations"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     }
@@ -131,26 +139,26 @@
    "title": "What the population shows",
    "bullets": [
     {
-     "text": "The primary-mass distribution rises toward a peak or pile-up near thirty-five solar masses, then falls, with few systems above about fifty solar masses in current catalogues. A smooth power law alone fits poorly; the structure is the kind of feature stellar-evolution physics, especially pulsational pair-instability mass loss, predicts in roughly this mass range.",
+     "text": "The inferred primary-mass distribution peaks near ten solar masses and declines toward higher masses, with an excess or pile-up near thirty-five solar masses on that falling slope and few systems above about fifty solar masses in current catalogues. A smooth power law alone fits poorly; whether the thirty-five-solar-mass excess reflects pulsational pair-instability mass loss, as stellar-evolution models suggest in roughly this range, is disputed in recent analyses, which also shift the feature with population-model choices.",
      "claimIds": [
       "C03"
      ],
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on gravitational-wave populations"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
     {
-     "text": "Pair-instability supernovae, in which electron-positron pair creation softens the core's pressure support, should leave no black-hole remnant for progenitor cores in a certain mass range, carving a gap roughly between fifty and one hundred twenty solar masses. Its lower edge location depends on nuclear reaction rates, making gravitational-wave masses a nuclear-physics probe.",
+     "text": "Pair-instability supernovae, in which electron-positron pair creation softens the core's pressure support, should leave no black-hole remnant for progenitor cores in a certain mass range, carving a gap roughly between fifty and one hundred twenty solar masses. Its lower edge location depends on nuclear reaction rates, making gravitational-wave masses a nuclear-physics probe. The gap is not clean in practice: GW190521 had a component inside the nominal gap, plausibly built by an earlier merger, so single events above the edge do not by themselves refute pair instability.",
      "claimIds": [
       "C04"
      ],
      "sourceRefs": [
       {
        "sourceId": "kippenhahn-stellar-2e",
-       "locator": "ch. on massive star evolution"
+       "locator": "ch. 35, Later Phases of Core Evolution; ch. 36, Final Explosions and Collapse"
       }
      ]
     },
@@ -162,7 +170,7 @@
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on binary populations"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
@@ -174,7 +182,7 @@
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on gravitational-wave populations"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     }
@@ -192,8 +200,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+      },
+      {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on standard sirens"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
@@ -204,8 +216,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "baumann-cosmology",
-       "locator": "ch. on dark sirens"
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
@@ -216,20 +228,20 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "ryden-cosmology-2e",
-       "locator": "ch. on measuring H0"
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
     {
      "text": "Spectral sirens exploit features in the mass spectrum, such as the pair-instability edge, as a redshift marker: detector-frame masses are source masses times one plus redshift, so a known source-frame feature measures redshift statistically. The method's accuracy is hostage to how sharp and universal that mass feature truly is.",
      "claimIds": [
-      "C09"
+      "C11"
      ],
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on spectral sirens"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     }
@@ -246,8 +258,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "baumann-cosmology",
-       "locator": "ch. on standard sirens"
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
@@ -259,12 +271,12 @@
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on population inference"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
     {
-     "text": "As of the mid-2020s, siren H nought values sit between the early and local chains with uncertainties too large to arbitrate the tension in AS86. Presenting them as a verdict either way overstates the evidence; their value now is independence, showing no gross inconsistency with either chain.",
+     "text": "As of the mid-2020s, siren H nought values sit between the early-universe and local-ladder values with uncertainties too large to arbitrate their disagreement. Presenting them as a verdict either way overstates the evidence; their value now is independence, showing no gross inconsistency with either chain.",
      "claimIds": [
       "C08",
       "C10"
@@ -272,19 +284,19 @@
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on standard sirens"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     },
     {
-     "text": "Future detectors with larger volumes will detect mergers to high redshift, where H nought alone no longer describes distances and dark-energy parameters enter. Siren cosmology then becomes a joint fit over expansion history, degenerate with the same parameters supernovae and BAO measure, but with wholly different systematics.",
+     "text": "Future detectors with larger volumes will detect mergers to high redshift, where H nought alone no longer describes distances and dark-energy parameters enter. Siren cosmology then becomes a joint fit over expansion history, degenerate with the same parameters supernovae and baryon acoustic oscillations (BAO) measure, but with wholly different systematics.",
      "claimIds": [
       "C07"
      ],
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "ch. on gravitational-wave cosmology"
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
       }
      ]
     }
@@ -296,21 +308,21 @@
    "id": "d1",
    "title": "Primary mass spectrum schematic",
    "kind": "plot",
-   "spec": "x: primary black-hole mass 5 to 140 Msun; y: merger rate density (arbitrary units, log scale declared); curve: power-law fall with Gaussian pile-up near 35 Msun and suppression above about 50 Msun into a shaded pair-instability gap 50-120; annotate selection bias toward high mass; label schematic population model, not catalogue data.",
+   "spec": "x: primary black-hole mass 5 to 140 Msun; y: merger rate density (arbitrary units, log scale declared); curve: peak near 10 Msun, power-law fall with Gaussian pile-up near 35 Msun on the falling slope and suppression above about 50 Msun into a shaded pair-instability gap 50-120; annotate selection bias toward high mass; label schematic population model, not catalogue data.",
    "alt": "The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain."
   },
   {
    "id": "d2",
    "title": "Siren H0 precision vs event number",
    "kind": "plot",
-   "spec": "x: number of sirens 1 to 1000, log scale declared; y: fractional H0 uncertainty percent 0.5 to 30, log scale declared; curve 15%/sqrt(N) from GW170817-like events; horizontal lines at 8% (tension gap) and 2%; mark N where curve crosses each.",
-   "alt": "Arbitrating an 8 percent tension needs of order a hundred good sirens at current per-event precision."
+   "spec": "x: number of sirens 1 to 1000, log scale declared; y: fractional H0 uncertainty percent 0.5 to 30, log scale declared; curve 20%/sqrt(N) for well-measured sirens, matching the text; horizontal lines at 8% (size of the early-versus-local gap, not an arbitration threshold: crossing it near N = 6 does not settle the disagreement) and 2% (reached near N = 100); mark both crossings.",
+   "alt": "Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it."
   }
  ],
  "code": {
   "language": "python",
   "title": "Toy siren H0 posterior",
-  "code": "import numpy as np\n\nrng = np.random.default_rng(7)\n# 40 simulated sirens: true H0=70, distances 40-400 Mpc, 20% distance errors\ntrue_h0 = 70.0\nd_true = rng.uniform(40, 400, 40)          # Mpc\nv = true_h0 * d_true                        # km/s, low-z approx\n# observed distance: lognormal scatter, median unbiased\n# (a Gaussian draw truncated at 5 Mpc would bias H0 high)\nd_obs = d_true * np.exp(rng.normal(0, 0.20, 40))\n\nh0_grid = np.linspace(40, 110, 1401)\n# Gaussian likelihood in log-distance (20% fractional error)\nloglike = -0.5*np.sum(((np.log(d_obs)[:,None]-np.log(v[:,None]/h0_grid[None,:]))/0.20)**2, axis=0)\npost = np.exp(loglike - loglike.max())\npost /= np.trapz(post, h0_grid)\nmean = np.trapz(h0_grid*post, h0_grid)\nvar = np.trapz((h0_grid-mean)**2*post, h0_grid)\nprint(f\"40 sirens: H0 = {mean:.1f} +- {np.sqrt(var):.1f} km/s/Mpc (true 70)\")",
+  "code": "import numpy as np\n\nrng = np.random.default_rng(7)\n# 40 simulated sirens: true H0=70, distances 40-400 Mpc, 20% distance errors\ntrue_h0 = 70.0\nd_true = rng.uniform(40, 400, 40)          # Mpc\nv = true_h0 * d_true                        # km/s, low-z approx\n# observed distance: lognormal scatter, median unbiased\n# (a Gaussian draw truncated at 5 Mpc would bias H0 high)\nd_obs = d_true * np.exp(rng.normal(0, 0.20, 40))\n\nh0_grid = np.linspace(40, 110, 1401)\n# Gaussian likelihood in log-distance (20% fractional error)\nloglike = -0.5*np.sum(((np.log(d_obs)[:,None]-np.log(v[:,None]/h0_grid[None,:]))/0.20)**2, axis=0)\npost = np.exp(loglike - loglike.max())\ndef trap(y,x): return np.sum((y[1:]+y[:-1])/2*np.diff(x))\npost /= trap(post, h0_grid)\nmean = trap(h0_grid*post, h0_grid)\nvar = trap((h0_grid-mean)**2*post, h0_grid)\nprint(f\"40 sirens: H0 = {mean:.1f} +- {np.sqrt(var):.1f} km/s/Mpc (true 70)\")",
   "explanation": "Combining forty sirens with twenty-percent distance errors each yields a few-percent H0, illustrating the square-root-of-N scaling and why one event cannot arbitrate the tension."
  },
  "practice": {
@@ -341,7 +353,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave populations"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -354,22 +366,22 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "baumann-cosmology",
-     "locator": "ch. on gravitational-wave data analysis"
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
   {
    "id": "k3",
    "front": "Mass spectrum features?",
-   "back": "Pile-up near 35 Msun; suppression above roughly 50 Msun.",
+   "back": "Peak near 10 Msun, decline with excess near 35 Msun, suppression above roughly 50 Msun.",
    "claimIds": [
     "C03"
    ],
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave populations"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -383,7 +395,7 @@
    "sourceRefs": [
     {
      "sourceId": "kippenhahn-stellar-2e",
-     "locator": "ch. on massive star evolution"
+     "locator": "ch. 36, Final Explosions and Collapse"
     }
    ]
   },
@@ -397,7 +409,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on binary populations"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -411,7 +423,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave populations"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -425,7 +437,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on standard sirens"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -438,8 +450,12 @@
    ],
    "sourceRefs": [
     {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+    },
+    {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on standard sirens"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -452,8 +468,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "baumann-cosmology",
-     "locator": "ch. on dark sirens"
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -466,8 +482,22 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "baumann-cosmology",
-     "locator": "ch. on standard sirens"
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "front": "Spectral siren redshift marker?",
+   "back": "A known source-frame mass feature: detector-frame masses are source masses times (1+z).",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   }
@@ -478,7 +508,7 @@
    "question": "Population inference must model selection because detectors preferentially find:",
    "options": [
     "only neutron-star mergers nearby",
-    "systems with zero spin exactly",
+    "systems with very small spins only",
     "heavy, nearby, face-on binaries",
     "light, distant, edge-on binaries"
    ],
@@ -490,7 +520,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave populations"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -504,14 +534,14 @@
     "pair-instability mass loss"
    ],
    "answerIndex": 3,
-   "explanation": "Stellar evolution predicts structure in that range.",
+   "explanation": "Stellar evolution predicts structure in that range, though the pair-instability link is disputed.",
    "claimIds": [
     "C03"
    ],
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on gravitational-wave populations"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -532,7 +562,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on standard sirens"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -552,8 +582,12 @@
    ],
    "sourceRefs": [
     {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+    },
+    {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on standard sirens"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -573,8 +607,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "baumann-cosmology",
-     "locator": "ch. on dark sirens"
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -583,7 +617,7 @@
    "question": "Reaching 2 percent siren H0 from 20-percent events needs roughly:",
    "options": [
     "of order a hundred good events",
-    "exactly two events combined",
+    "about two events combined",
     "one event with a bright counterpart",
     "a thousand events at minimum"
    ],
@@ -594,8 +628,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "baumann-cosmology",
-     "locator": "ch. on standard sirens"
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -603,10 +637,10 @@
    "id": "q7",
    "question": "Effective spins being modest implies:",
    "options": [
-    "spins are exactly zero for every system",
+    "spin magnitudes are tightly measured",
     "channels constrained, not identified",
-    "isolated evolution is ruled out entirely",
-    "all binaries form in globular clusters"
+    "one channel is uniquely favoured",
+    "spin directions are fully random"
    ],
    "answerIndex": 1,
    "explanation": "Several mixtures fit once uncertainties propagate.",
@@ -616,7 +650,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on binary populations"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   },
@@ -626,18 +660,18 @@
    "options": [
     "set by detector calibration alone",
     "source masses divided by luminosity distance",
-    "source masses multiplied by exactly (1+z)",
+    "source masses multiplied by (1+z)",
     "independent of redshift and distance"
    ],
    "answerIndex": 2,
    "explanation": "A known source-frame feature marks redshift.",
    "claimIds": [
-    "C09"
+    "C11"
    ],
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "ch. on spectral sirens"
+     "locator": "gravitational-wave sections added in the 3rd edition (2025)"
     }
    ]
   }
@@ -715,8 +749,7 @@
     "k9"
    ],
    "quizIds": [
-    "q5",
-    "q8"
+    "q5"
    ]
   },
   {
@@ -727,43 +760,53 @@
    "quizIds": [
     "q6"
    ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k11"
+   ],
+   "quizIds": [
+    "q8"
+   ]
   }
  ],
  "sources": [
   {
    "sourceId": "dodelson-schmidt-3e",
-   "note": "Observed populations and siren cosmology."
+   "note": "Gravitational-wave sections added in the 3rd edition (2025); ch. 14, Analysis and inference."
   },
   {
-   "sourceId": "baumann-cosmology",
-   "note": "Hierarchical, dark-siren, and siren-precision methods."
+   "sourceId": "openstax-astronomy-2e",
+   "note": "§23.7: GW170817, its burst and kilonova."
   },
   {
    "sourceId": "longair-high-energy-3e",
-   "note": "Formation-channel theory."
+   "note": "Ch. 13, Dead stars: compact-object formation theory."
   },
   {
    "sourceId": "kippenhahn-stellar-2e",
-   "note": "Pair-instability physics."
-  },
-  {
-   "sourceId": "ryden-cosmology-2e",
-   "note": "Siren error scaling and H0 context."
+   "note": "Chs. 35-36: late core evolution, final explosions and collapse."
   }
  ],
  "datedFacts": [
   {
-   "fact": "GW170817 siren H0 near 70 km/s/Mpc with ~15% uncertainty",
-   "asOf": "2017 event; analyses from 2017 onward",
+   "fact": "GW170817 siren H0 near 70 km/s/Mpc with ~15% uncertainty; it remains the single bright siren with an identified host used for H0",
+   "asOf": "2017 event; status as of mid-2020s",
    "sourceId": "dodelson-schmidt-3e"
   },
   {
-   "fact": "Siren measurements cannot yet arbitrate the H0 tension",
+   "fact": "Catalogues passed 90 compact-binary mergers with GWTC-3 and exceeded 200 reported events in 2025",
+   "asOf": "2025",
+   "sourceId": "dodelson-schmidt-3e"
+  },
+  {
+   "fact": "Siren measurements cannot yet arbitrate the early-universe versus local-ladder H0 disagreement",
    "asOf": "mid-2020s",
    "sourceId": "dodelson-schmidt-3e"
   },
   {
-   "fact": "Binary black-hole mass spectrum shows pile-up near 35 solar masses, suppression above roughly 50, and local rate of order tens per Gpc3 per year",
+   "fact": "Binary black-hole primary-mass spectrum peaks near 10 solar masses, declines with an excess near 35, suppression above roughly 50, and local rate of order tens per Gpc3 per year",
    "asOf": "mid-2020s catalogues",
    "sourceId": "dodelson-schmidt-3e"
   }

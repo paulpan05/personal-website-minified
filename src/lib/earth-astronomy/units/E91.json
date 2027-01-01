@@ -14,11 +14,11 @@
  "summary": "The capstone integrates the course: frame a testable question, choose primary data with known provenance, quantify uncertainty from measurement through model structure, validate against independent evidence, and report what the result does and does not show. Method, not topic, is the assessed skill.",
  "entry": {
   "invitation": "You now have mechanisms, data sources, and quantitative tools. This capstone asks you to combine them into one investigation whose conclusions a sceptical reader could check.",
-  "whyItMatters": "Earth science advances through investigations that survive scrutiny: stated questions, traceable data, propagated uncertainty, and conclusions matched to evidence. Practising that full chain \u2014 including its failure modes \u2014 is the difference between knowing results and being able to produce them.",
-  "shortAnswer": "Start with a question narrow enough to test, such as whether a tide gauge shows accelerating sea-level rise, and state in advance what evidence would change your mind. Choose primary data \u2014 gauge records, satellite products, reanalysis, catalogues \u2014 and record provenance: product, version, access date, and known biases. Clean data transparently, documenting gaps, datum shifts, and homogenisation rather than silently editing. Analyse with a method matched to the data structure, accounting for autocorrelation, seasonality, and nonstationarity where they occur. Propagate uncertainty from measurement error through sampling and model choice, using resampling or Monte Carlo where analytic formulas fail. Validate against independent data or held-out periods, and test sensitivity to reasonable alternative choices. Report the result with its uncertainty, the choices that matter, and the conclusions the data cannot support. A reproducible pipeline \u2014 scripted from raw download to figure \u2014 lets others verify every step, which is the standard this capstone assesses.",
+  "whyItMatters": "Earth science advances through investigations that survive scrutiny: stated questions, traceable data, propagated uncertainty, and conclusions matched to evidence. Practising that full chain — including its failure modes — is the difference between knowing results and being able to produce them.",
+  "shortAnswer": "Start with a question narrow enough to test, such as whether a tide gauge shows accelerating sea-level rise, and state in advance what evidence would change your mind. Choose primary data — gauge records, satellite products, reanalysis, catalogues — and record provenance: product, version, access date, and known biases. Clean data transparently, documenting gaps, datum shifts, and homogenisation (adjusting a record for station moves and instrument changes so it is comparable over time) rather than silently editing. Analyse with a method matched to the data structure, accounting for autocorrelation, seasonality, and nonstationarity where they occur. Propagate uncertainty from measurement error through sampling and model choice, using resampling or Monte Carlo where analytic formulas fail. Validate against independent data or held-out periods, and test sensitivity to reasonable alternative choices. Report the result with its uncertainty, the choices that matter, and the conclusions the data cannot support. A reproducible pipeline — scripted from raw download to figure — lets others verify every step, which is the standard this capstone assesses.",
   "canSay": [
    "A testable question states in advance what evidence would change the conclusion.",
-   "Data provenance \u2014 product, version, access date, biases \u2014 is part of the result.",
+   "Data provenance — product, version, access date, biases — is part of the result.",
    "Uncertainty includes measurement, sampling, and model-structure components, not just fit error.",
    "Reproducibility means a scripted pipeline from raw data to figure that others can rerun."
   ],
@@ -36,7 +36,7 @@
   },
   {
    "id": "C02",
-   "claim": "Primary data provenance \u2014 product, version, access date, and known biases \u2014 must be recorded for results to be checkable."
+   "claim": "Primary data provenance — product, version, access date, and known biases — must be recorded for results to be checkable."
   },
   {
    "id": "C03",
@@ -48,7 +48,7 @@
   },
   {
    "id": "C05",
-   "claim": "Autocorrelation and seasonality inflate effective sample size illusions and must be accounted for in trend significance."
+   "claim": "Autocorrelation and seasonality reduce the effective sample size, so ignoring them overstates trend significance."
   },
   {
    "id": "C06",
@@ -81,7 +81,7 @@
    "title": "Designing the investigation",
    "bullets": [
     {
-     "text": "A workable question names a measurable quantity, a place and period, and a comparison: not 'is sea level rising' but 'has the rate at this gauge changed between 1950\u20131985 and 1986\u20132020, beyond what internal variability produces'. Stating the decision rule in advance \u2014 what result would count against your expectation \u2014 protects against quietly moving the goalposts after seeing data.",
+     "text": "A workable question names a measurable quantity, a place and period, and a comparison: not 'is sea level rising' but 'has the rate at this gauge changed between 1950–1985 and 1986–2020, beyond what internal variability produces'. Stating the decision rule in advance — what result would count against your expectation — protects against quietly moving the goalposts after seeing data.",
      "claimIds": [
       "C01"
      ],
@@ -93,7 +93,7 @@
      ]
     },
     {
-     "text": "Choose data by fitness for the question, not convenience. Tide gauges measure relative sea level at a coast, including land motion; satellite altimetry measures open-ocean height; GNSS at the gauge separates land from ocean signal. Using the wrong observable answers a different question precisely, which is worse than answering the right one approximately.",
+     "text": "Choose data by fitness for the question, not convenience. Tide gauges measure relative sea level at a coast, including land motion; satellite altimetry measures open-ocean height; Global Navigation Satellite System (GNSS) positioning at the gauge separates land from ocean signal. Using the wrong observable answers a different question precisely, which is worse than answering the right one approximately.",
      "claimIds": [
       "C02"
      ],
@@ -151,19 +151,23 @@
      ]
     },
     {
-     "text": "Earth data are autocorrelated: this year's temperature, discharge, or sea level resembles last year's. Ignoring autocorrelation overstates effective sample size and makes trends look far more significant than they are. Methods include pre-whitening, block bootstrap, and effective-sample-size corrections; the honest standard error is usually the larger one.",
+     "text": "Earth data are autocorrelated: this year's temperature, discharge, or sea level resembles last year's. Ignoring autocorrelation overstates effective sample size and makes trends look far more significant than they are. A least-squares trend line — the line minimising the sum of squared residuals — still gives a usable slope estimate, but its naive standard error is too small. Remedies include pre-whitening (removing the fitted autocorrelation before testing), block bootstrap, and effective-sample-size corrections; the honest standard error is usually the larger one.",
      "claimIds": [
       "C05"
      ],
      "sourceRefs": [
       {
-       "sourceId": "usgs",
-       "locator": "statistical methods for hydrologic and geologic data"
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 2, observed variability and trend estimation"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance"
       }
      ]
     },
     {
-     "text": "Seasonality, diurnal cycles, and known oscillations such as ENSO must be modelled or removed before trend estimation, or they leak into the trend depending on endpoints. Choosing start and end dates at oscillation peaks or troughs can double or halve an apparent trend \u2014 a sensitivity every report should display, not hide.",
+     "text": "Seasonality, diurnal cycles, and known oscillations such as the El Niño–Southern Oscillation (ENSO) must be modelled or removed before trend estimation, or they leak into the trend depending on endpoints. Choosing start and end dates at oscillation peaks or troughs can double or halve an apparent trend — a sensitivity every report should display, not hide.",
      "claimIds": [
       "C05"
      ],
@@ -175,7 +179,7 @@
      ]
     },
     {
-     "text": "Correlation is a starting point, not a mechanism. Two trending series correlate spuriously; a physical claim needs a proposed process, correct timing and sign, and ideally a fingerprint that competing explanations do not share \u2014 the attribution logic of earlier units applied at project scale.",
+     "text": "Correlation is a starting point, not a mechanism. Two trending series correlate spuriously; a physical claim needs a proposed process, correct timing and sign, and ideally a fingerprint that competing explanations do not share — the attribution logic of earlier units applied at project scale.",
      "claimIds": [
       "C01",
       "C05"
@@ -194,7 +198,7 @@
    "title": "Uncertainty, validation, and sensitivity",
    "bullets": [
     {
-     "text": "Total uncertainty combines measurement error, sampling error from finite records, and structural uncertainty from model and method choices. In many Earth investigations structural uncertainty dominates, which is why multi-model and multi-dataset comparisons exist. Reporting only the regression standard error presents the smallest component as if it were the whole.",
+     "text": "Total uncertainty combines measurement error, sampling error from finite records, and structural uncertainty from model and method choices. In many Earth investigations structural uncertainty dominates, which is why multi-model and multi-dataset comparisons exist. Reporting only the regression standard error presents one component as if it were the whole, and fit error is often not the largest term.",
      "claimIds": [
       "C06"
      ],
@@ -212,8 +216,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "usgs",
-       "locator": "statistical methods for hydrologic and geologic data"
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance"
       }
      ]
     },
@@ -225,19 +229,19 @@
      "sourceRefs": [
       {
        "sourceId": "nasa-earthdata",
-       "locator": "satellite product validation documentation"
+       "locator": "Earthdata product user guides, validation sections"
       }
      ]
     },
     {
-     "text": "Sensitivity analysis varies each consequential choice \u2014 dataset version, period, cleaning rule, model form \u2014 across its reasonable range and reports which conclusions flip. Robust findings survive all reasonable choices; fragile ones are reported as conditional. This is the project-scale version of assessed ranges in climate science.",
+     "text": "Sensitivity analysis varies each consequential choice — dataset version, period, cleaning rule, model form — across its reasonable range and reports which conclusions flip. Robust findings survive all reasonable choices; fragile ones are reported as conditional. This is the project-scale version of assessed ranges in climate science.",
      "claimIds": [
       "C09"
      ],
      "sourceRefs": [
       {
        "sourceId": "ipcc-ar6",
-       "locator": "AR6 WG1, assessed ranges and confidence language"
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance and assessed ranges"
       }
      ]
     }
@@ -260,14 +264,14 @@
      ]
     },
     {
-     "text": "Reproducibility requires a scripted pipeline from raw download to final figure, with software versions and random seeds recorded, data files checksummed or version-pinned, and no manual spreadsheet edits in between. If a step cannot be scripted, it is documented as a manual decision with rationale. Auditable beats elegant.",
+     "text": "Reproducibility requires a scripted pipeline from raw download to final figure, with software versions and random seeds recorded, data files checksummed with dataset versions recorded, and no manual spreadsheet edits in between. If a step cannot be scripted, it is documented as a manual decision with rationale. Auditable beats elegant.",
      "claimIds": [
       "C11"
      ],
      "sourceRefs": [
       {
-       "sourceId": "usgs",
-       "locator": "data management and reproducibility guidance"
+       "sourceId": "nasa-earthdata",
+       "locator": "Earthdata product user guides and versioning"
       }
      ]
     },
@@ -285,14 +289,14 @@
      ]
     },
     {
-     "text": "The capstone assessment weights method over topic: question quality, provenance, cleaning documentation, uncertainty propagation, validation, sensitivity, visualisation honesty, and reproducibility. A modest question answered defensibly outranks an ambitious claim resting on untraceable data \u2014 the standard applied throughout this course, now applied to your own work.",
+     "text": "The capstone assessment weights method over topic: question quality, provenance, cleaning documentation, uncertainty propagation, validation, sensitivity, visualisation honesty, and reproducibility. A modest question answered defensibly outranks an ambitious claim resting on untraceable data — the standard applied throughout this course, now applied to your own work.",
      "claimIds": [
       "C11"
      ],
      "sourceRefs": [
       {
-       "sourceId": "usgs",
-       "locator": "data management and reproducibility guidance"
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance and communication"
       }
      ]
     }
@@ -309,21 +313,21 @@
   },
   {
    "id": "d2",
-   "title": "Trend estimate with honest uncertainty",
+   "title": "Synthetic trend estimate with honest uncertainty",
    "kind": "plot",
-   "spec": "Line plot, x-axis year 1970-2020, y-axis sea-level anomaly in mm relative to 1993-2012 mean, range -80 to +120. Synthetic series computed as 3.0 mm/yr trend plus seasonal cycle amplitude 8 mm plus AR(1) noise phi=0.6, sd 12 mm, seed fixed. Overlay fitted trend with 95% confidence band computed with autocorrelation correction, and dashed naive band ignoring autocorrelation, visibly narrower. Annotate both slopes and intervals.",
-   "alt": "Accounting for autocorrelation widens the trend confidence band substantially; the naive band overstates significance."
+   "spec": "Line plot of a synthetic series (invented for illustration, not observations), x-axis year 1970-2020, y-axis sea-level anomaly in mm relative to 1993-2012 mean, range -140 to +100. Annual-mean synthetic series computed as 3.0 mm/yr trend plus AR(1) noise phi=0.6, sd 12 mm, seed fixed. Overlay fitted trend with 95% confidence band computed with autocorrelation correction (about ±11 mm at the ends of the record), and dashed naive band ignoring autocorrelation (about ±6 mm at the ends), visibly narrower. Annotate that the series is synthetic, and both slopes and intervals.",
+   "alt": "Synthetic annual series: accounting for autocorrelation widens the trend confidence band substantially; the naive band overstates significance."
   }
  ],
  "code": {
   "language": "python",
   "title": "End-to-end pipeline: trend with bootstrap uncertainty",
-  "code": "import random, statistics\nrandom.seed(42)\n# Synthetic annual series: trend + autocorrelated noise (pinned)\nyears = list(range(1970, 2021))\nnoise, series = 0.0, []\nfor i in range(len(years)):\n    noise = 0.6 * noise + random.gauss(0, 10)\n    series.append(3.0 * i + noise)          # mm, true trend 3 mm/yr\ndef slope(xs, ys):\n    mx, my = statistics.mean(xs), statistics.mean(ys)\n    num = sum((x - mx) * (v - my) for x, v in zip(xs, ys))\n    den = sum((x - mx) ** 2 for x in xs)\n    return num / den\nfit = slope(years, series)\nprint(f'Fitted trend: {fit:.2f} mm/yr (true 3.00)')\n# Block bootstrap (block = 5 yr) preserves autocorrelation\nresid = [v - fit * i for i, v in enumerate(series)]\nblocks = [resid[i:i + 5] for i in range(0, len(resid) - 4, 5)]\nslopes = []\nfor _ in range(1000):\n    sample = [v for b in random.choices(blocks, k=11) for v in b][:len(years)]\n    synth = [fit * i + s for i, s in enumerate(sample)]\n    slopes.append(slope(years, synth))\nslopes.sort()\nprint(f'95% bootstrap interval: {slopes[25]:.2f} to {slopes[974]:.2f} mm/yr')",
-  "explanation": "The scripted pipeline fits 2.97 mm/yr to a pinned synthetic record whose true trend is 3.00 mm/yr, and the 5-year block bootstrap gives a 95 percent interval of 2.68 to 3.27 mm/yr, which contains the true value. Preserving autocorrelation in the resampling is what makes that interval honest; it is the reproducible pattern expected in the capstone project."
+  "code": "import random, statistics\nrandom.seed(42)\n# Synthetic annual series: trend + autocorrelated noise (seeded, invented data)\nyears = list(range(1970, 2021))\nnoise, series = 0.0, []\nfor i in range(len(years)):\n    noise = 0.6 * noise + random.gauss(0, 10)\n    series.append(3.0 * i + noise)          # mm, true trend 3 mm/yr\ndef slope(xs, ys):\n    mx, my = statistics.mean(xs), statistics.mean(ys)\n    num = sum((x - mx) * (v - my) for x, v in zip(xs, ys))\n    den = sum((x - mx) ** 2 for x in xs)\n    return num / den\nfit = slope(years, series)\nprint(f'Fitted trend: {fit:.2f} mm/yr (true 3.00)')\n# Block bootstrap (block = 5 yr) preserves autocorrelation\nresid = [v - fit * i for i, v in enumerate(series)]\nblocks = [resid[i:i + 5] for i in range(0, len(resid) - 4, 5)]\nslopes = []\nfor _ in range(1000):\n    sample = [v for b in random.choices(blocks, k=11) for v in b][:len(years)]\n    synth = [fit * i + s for i, s in enumerate(sample)]\n    slopes.append(slope(years, synth))\nslopes.sort()\nprint(f'95% bootstrap interval: {slopes[25]:.2f} to {slopes[974]:.2f} mm/yr')",
+  "explanation": "The scripted pipeline fits 2.97 mm/yr to a seeded synthetic record whose true trend is 3.00 mm/yr, and the 5-year block bootstrap gives a 95 percent interval of 2.68 to 3.27 mm/yr, which contains the true value. Preserving autocorrelation in the resampling is what makes that interval honest; it is the reproducible pattern expected in the capstone project."
  },
  "practice": {
   "title": "Capstone investigation proposal and mini-analysis",
-  "prompt": "Design and execute a mini-investigation using these pinned data: annual mean temperature anomalies (\u00b0C) for 2001\u20132020 at one station: 0.42, 0.48, 0.51, 0.47, 0.55, 0.60, 0.58, 0.63, 0.61, 0.66, 0.70, 0.68, 0.72, 0.75, 0.79, 0.85, 0.82, 0.88, 0.90, 0.94. (a) State a testable question and decision rule. (b) Compute the linear trend in \u00b0C per decade by least squares. (c) Estimate uncertainty acknowledging autocorrelation qualitatively or by splitting the record into two halves and comparing means. (d) List provenance items you would record for the real dataset and one validation you would perform. (e) State one conclusion these data cannot support.",
+  "prompt": "Design and execute a mini-investigation using these invented illustrative data (not a real station record): annual mean temperature anomalies (°C) for 2001–2020 at a hypothetical station: 0.42, 0.48, 0.51, 0.47, 0.55, 0.60, 0.58, 0.63, 0.61, 0.66, 0.70, 0.68, 0.72, 0.75, 0.79, 0.85, 0.82, 0.88, 0.90, 0.94. (a) State a testable question and decision rule. (b) Compute the linear trend in °C per decade by least squares. (c) Estimate uncertainty acknowledging autocorrelation qualitatively or by splitting the record into two halves and comparing means. (d) List provenance items you would record for the real dataset and one validation you would perform. (e) State one conclusion these data cannot support.",
   "checker": {
    "type": "numeric",
    "expected": 0.256,
@@ -332,11 +336,11 @@
   },
   "rubric": [
    "Testable question with quantity, period, and decision rule stated in advance",
-   "Trend computed near 0.26 \u00b0C per decade with method shown",
+   "Trend computed near 0.26 °C per decade with method shown",
    "Uncertainty discussion addresses autocorrelation or split-half comparison, not just fit error",
    "Provenance items and an independent validation named; unsupported conclusion identified"
   ],
-  "solution": "(a) Example: has this station warmed between 2001\u20132020 at a rate exceeding 0.1 \u00b0C/decade, judged by the least-squares trend and its autocorrelation-aware interval excluding that threshold. (b) Least-squares slope is about 0.026 \u00b0C/yr, i.e. roughly 0.26 \u00b0C/decade. (c) Split-half means: 2001\u20132010 average about 0.55 \u00b0C, 2011\u20132020 about 0.81 \u00b0C, difference 0.26 \u00b0C over the decade separation, consistent with the trend; autocorrelation means the effective sample size is well below twenty, widening the interval beyond the naive fit error. (d) Record provider, product and version, station history, homogenisation, access date; validate against a neighbouring station or reanalysis grid cell. (e) One station over twenty years cannot by itself attribute warming to a specific forcing or establish a global trend."
+  "solution": "(a) Example: has this station warmed between 2001–2020 at a rate exceeding 0.1 °C/decade, judged by the least-squares trend and its autocorrelation-aware interval excluding that threshold. (b) Least-squares slope is about 0.026 °C/yr, i.e. roughly 0.26 °C/decade. (c) Split-half means: 2001–2010 average about 0.55 °C (0.551), 2011–2020 about 0.80 °C (0.803), difference about 0.25 °C (0.252) over the decade separation, consistent with the trend; autocorrelation means the effective sample size is well below twenty, widening the interval beyond the naive fit error. (d) Record provider, product and version, station history, homogenisation, access date; validate against a neighbouring station or reanalysis grid cell. (e) One station over twenty years cannot by itself attribute warming to a specific forcing or establish a global trend."
  },
  "cards": [
   {
@@ -356,14 +360,14 @@
   {
    "id": "k2",
    "front": "List four provenance items to record for any dataset.",
-   "back": "Provider, product name and version, coverage, access date \u2014 plus known biases such as instrument changes or station moves.",
+   "back": "Provider, product name and version, coverage, access date — plus known biases such as instrument changes or station moves.",
    "claimIds": [
     "C02"
    ],
    "sourceRefs": [
     {
      "sourceId": "nasa-earthdata",
-     "locator": "product guides"
+     "locator": "Earthdata product user guides"
     }
    ]
   },
@@ -404,8 +408,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "statistical methods"
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 2, observed variability and trend estimation"
     }
    ]
   },
@@ -432,22 +436,22 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "statistical methods"
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 1, uncertainty guidance"
     }
    ]
   },
   {
    "id": "k8",
    "front": "What does held-out validation demonstrate?",
-   "back": "That a model generalises beyond its fitting data \u2014 memory of training data alone is not understanding.",
+   "back": "That a model generalises beyond its fitting data — memory of training data alone is not understanding.",
    "claimIds": [
     "C08"
    ],
    "sourceRefs": [
     {
      "sourceId": "nasa-earthdata",
-     "locator": "validation documentation"
+     "locator": "Earthdata product user guides, validation sections"
     }
    ]
   },
@@ -461,21 +465,21 @@
    "sourceRefs": [
     {
      "sourceId": "ipcc-ar6",
-     "locator": "assessed ranges"
+     "locator": "AR6 WG1 ch. 1, uncertainty guidance and assessed ranges"
     }
    ]
   },
   {
    "id": "k10",
    "front": "What makes a pipeline reproducible?",
-   "back": "Scripted steps from raw data to figure, version-pinned inputs, recorded software and seeds, and no undocumented manual edits.",
+   "back": "Scripted steps from raw data to figure, versioned inputs with versions recorded, recorded software and seeds, and no undocumented manual edits.",
    "claimIds": [
     "C11"
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "data management"
+     "sourceId": "nasa-earthdata",
+     "locator": "Earthdata product user guides and versioning"
     }
    ]
   }
@@ -486,11 +490,11 @@
    "question": "A testable capstone question should specify in advance:",
    "options": [
     "The conclusion the investigator prefers",
-    "What evidence would change the conclusion",
     "Which journal will publish the result",
-    "How large the final figure will be"
+    "Which station will show the largest trend",
+    "What evidence would change the conclusion"
    ],
-   "answerIndex": 1,
+   "answerIndex": 3,
    "explanation": "A decision rule stated beforehand prevents goalpost moving.",
    "claimIds": [
     "C01"
@@ -512,14 +516,14 @@
     "It increases the statistical significance of the result"
    ],
    "answerIndex": 2,
-   "explanation": "Without version pinning, others cannot retrieve identical data.",
+   "explanation": "Without a recorded version and access date, others cannot retrieve identical data.",
    "claimIds": [
     "C02"
    ],
    "sourceRefs": [
     {
      "sourceId": "nasa-earthdata",
-     "locator": "versioning"
+     "locator": "Earthdata product user guides and versioning"
     }
    ]
   },
@@ -527,12 +531,12 @@
    "id": "q3",
    "question": "ERA5 reanalysis fields are best described as:",
    "options": [
-    "A model-observation blend with model influence",
     "Pure observations on a complete grid",
+    "A model-observation blend with model influence",
     "Satellite images without any processing",
     "Forecasts issued before the observations were taken"
    ],
-   "answerIndex": 0,
+   "answerIndex": 1,
    "explanation": "Assimilation blends model physics with observations.",
    "claimIds": [
     "C03"
@@ -548,7 +552,7 @@
    "id": "q4",
    "question": "Ignoring autocorrelation in a trend test typically:",
    "options": [
-    "Makes the trend slope exactly zero always",
+    "Biases the fitted slope strongly toward zero",
     "Removes seasonality from the record fully",
     "Doubles the length of the data record",
     "Makes significance look stronger than it is"
@@ -560,22 +564,22 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "statistical methods"
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 2, observed variability and trend estimation"
     }
    ]
   },
   {
    "id": "q5",
-   "question": "Reporting only regression standard error understates uncertainty because it omits:",
+   "question": "Reporting only regression standard error understates uncertainty because it omits which pair of components?",
    "options": [
-    "The units of the measured quantity itself",
-    "The names of the investigators involved",
+    "Units conversion and rounding of the slope",
     "Sampling and structural uncertainty components",
-    "The colour scheme of the final figure"
+    "Baseline choice and axis scaling in figures",
+    "Instrument calibration and station siting errors"
    ],
-   "answerIndex": 2,
-   "explanation": "Structural and sampling terms often dominate total uncertainty.",
+   "answerIndex": 1,
+   "explanation": "Sampling and structural terms often dominate total uncertainty; the regression standard error covers only fit error under its assumptions.",
    "claimIds": [
     "C06"
    ],
@@ -591,9 +595,9 @@
    "question": "Block bootstrap is preferred over single-point resampling when data are:",
    "options": [
     "Autocorrelated in time or space",
-    "Measured in metric units throughout",
-    "Collected by a government agency",
-    "Plotted on a logarithmic axis scale"
+    "Collected at irregular intervals in time",
+    "Shorter than ten observations in total",
+    "Normally distributed around a constant mean"
    ],
    "answerIndex": 0,
    "explanation": "Blocks preserve correlation structure in resamples.",
@@ -602,8 +606,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "usgs",
-     "locator": "statistical methods"
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 1, uncertainty guidance"
     }
    ]
   },
@@ -624,7 +628,7 @@
    "sourceRefs": [
     {
      "sourceId": "nasa-earthdata",
-     "locator": "validation"
+     "locator": "Earthdata product user guides, validation sections"
     }
    ]
   },
@@ -632,12 +636,12 @@
    "id": "q8",
    "question": "Honest visualisation requires, among other things:",
    "options": [
-    "Truncated axes to emphasise the change",
     "Labelled units, baselines, and uncertainty shown",
+    "Truncated axes to emphasise the change",
     "Dual axes to align unrelated series closely",
     "Removing inconvenient outlier points without saying so"
    ],
-   "answerIndex": 1,
+   "answerIndex": 0,
    "explanation": "Figures must not argue harder than the data.",
    "claimIds": [
     "C10"
@@ -666,20 +670,16 @@
   {
    "sourceId": "ecmwf-era5",
    "note": "Reanalysis documentation and limitations."
-  },
-  {
-   "sourceId": "usgs",
-   "note": "Statistical methods and data-management guidance."
   }
  ],
  "datedFacts": [
   {
-   "fact": "ERA5 is the ECMWF/Copernicus reanalysis blending observations with a weather model; its fields must not be treated as raw observations",
-   "asOf": "current ECMWF/Copernicus product documentation",
+   "fact": "ERA5 reanalysis record begins in 1940 and is extended to the present; its fields blend observations with a weather model and are not raw observations",
+   "asOf": "2026, ECMWF/Copernicus ERA5 documentation",
    "sourceId": "ecmwf-era5"
   },
   {
-   "fact": "IPCC AR6 confidence and likelihood language is the assessment framework referenced here for reporting uncertainty and limits",
+   "fact": "IPCC AR6 WG1, whose confidence and likelihood language this unit uses for reporting uncertainty and limits, was published in 2021",
    "asOf": "2021 (IPCC AR6 WG1)",
    "sourceId": "ipcc-ar6"
   }

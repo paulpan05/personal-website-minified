@@ -12,11 +12,11 @@
  "accelerated": true,
  "hours": 3.5,
  "question": "How are future climate projections constructed, and which uncertainties dominate at which time horizons?",
- "summary": "Projections combine emission scenarios, carbon-cycle and climate models, and assessed sensitivity ranges. Near-term change is dominated by internal variability and committed warming; late-century change is dominated by the emissions path chosen. Uncertainty is structured, not a single error bar, and each source has a different time profile.",
+ "summary": "Projections combine emission scenarios, carbon-cycle and climate models, and assessed sensitivity ranges. Near-term projection spread is dominated by internal variability and aerosol changes, while the warming itself is mostly forced; late-century spread is dominated by the emissions path chosen. Uncertainty is structured, not a single error bar, and each source has a different time profile.",
  "entry": {
   "invitation": "A climate projection is not a weather forecast for 2100. It is a conditional statement: if emissions follow a stated path, the physics of forcing and feedbacks implies a range of outcomes.",
   "whyItMatters": "Reading projections well means knowing which parts are physics, which are human choices, and which are irreducible variability. That separation prevents two opposite errors: treating a scenario as a prediction, and treating uncertainty as ignorance about everything.",
-  "shortAnswer": "Projection starts with scenarios \u2014 internally consistent stories about population, energy, land use, and policy that produce emission paths, such as the Shared Socioeconomic Pathways. Emissions feed carbon-cycle models that compute concentrations, then climate models that compute forcing, warming, and regional patterns. The response per unit forcing is set by feedbacks, summarised by equilibrium climate sensitivity, assessed as likely between 2.5 and 4 \u00b0C per doubling of carbon dioxide, best estimate 3 \u00b0C. Because warming is roughly proportional to cumulative carbon dioxide emissions, a remaining carbon budget can be stated for a temperature limit. Uncertainty has structure: over the next decade, internal variability and aerosol changes matter most; by late century, the emissions scenario dominates the spread, with model response second. Models are evaluated against observations, past climates, and process tests, and assessed ranges combine model ensembles with observational constraints rather than trusting any single run. Projections therefore give conditional ranges, not certainties \u2014 and the width of the range is itself information about what is and is not yet determined.",
+  "shortAnswer": "Projection starts with scenarios — internally consistent stories about population, energy, land use, and policy that produce emission paths, such as the Shared Socioeconomic Pathways. Emissions feed carbon-cycle models that compute concentrations, then climate models that compute forcing, warming, and regional patterns. The response per unit forcing is set by feedbacks, summarised by equilibrium climate sensitivity, assessed in the IPCC Sixth Assessment Report (AR6) as likely between 2.5 and 4 °C per doubling of carbon dioxide, best estimate 3 °C. Because warming is roughly proportional to cumulative carbon dioxide emissions, a remaining carbon budget can be stated for a temperature limit. Uncertainty has structure: over the next decade, internal variability and aerosol changes matter most; by late century, the emissions scenario dominates the spread, with model response second. Models are evaluated against observations, past climates, and process tests, and assessed ranges combine model ensembles with observational constraints rather than trusting any single run. Projections therefore give conditional ranges, not certainties — and the width of the range is itself information about what is and is not yet determined.",
   "canSay": [
    "Projections are conditional on emission scenarios; they are not unconditional predictions.",
    "Late-century warming spread is dominated by the emissions path, near-term spread by variability.",
@@ -28,7 +28,7 @@
    "That uncertainty means any outcome is equally likely or that nothing is known.",
    "That regional detail in a coarse model is a local forecast at street scale."
   ],
-  "whereThisLands": "The physical machinery \u2014 scenarios in, forcing and feedbacks through, ranges out \u2014 is well tested. Choosing among scenarios is a human decision, and responding to projected change belongs to the environment and policy domain beyond this unit."
+  "whereThisLands": "The physical machinery — scenarios in, forcing and feedbacks through, ranges out — is well tested. Choosing among scenarios is a human decision, and responding to projected change belongs to the environment and policy domain beyond this unit."
  },
  "claims": [
   {
@@ -37,7 +37,7 @@
   },
   {
    "id": "C02",
-   "claim": "Equilibrium climate sensitivity is assessed as likely 2.5\u20134 \u00b0C per carbon dioxide doubling, best estimate 3 \u00b0C, from multiple evidence lines."
+   "claim": "Equilibrium climate sensitivity is assessed as likely 2.5–4 °C per carbon dioxide doubling, best estimate 3 °C, from multiple evidence lines."
   },
   {
    "id": "C03",
@@ -45,7 +45,7 @@
   },
   {
    "id": "C04",
-   "claim": "Warming is approximately proportional to cumulative carbon dioxide emissions, with a transient climate response to emissions near 0.45 \u00b0C per 1000 gigatonnes."
+   "claim": "Warming is approximately proportional to cumulative carbon dioxide emissions, with a transient climate response to emissions near 0.45 °C per 1000 gigatonnes."
   },
   {
    "id": "C05",
@@ -57,7 +57,7 @@
   },
   {
    "id": "C07",
-   "claim": "CMIP model ensembles sample structural uncertainty but share components and biases, so ensemble spread is not a pure probability distribution."
+   "claim": "Coupled Model Intercomparison Project (CMIP) model ensembles sample structural uncertainty but share components and biases, so ensemble spread is not a pure probability distribution."
   },
   {
    "id": "C08",
@@ -73,7 +73,7 @@
   },
   {
    "id": "C11",
-   "claim": "Assessed warming for 2081\u20132100 relative to 1850\u20131900 spans roughly 1.4 \u00b0C under very low emissions to over 4 \u00b0C under very high emissions, depending on the scenario."
+   "claim": "Assessed warming for 2081–2100 relative to 1850–1900 spans roughly 1.4 °C under very low emissions to over 4 °C under very high emissions, depending on the scenario."
   }
  ],
  "sections": [
@@ -94,7 +94,7 @@
      ]
     },
     {
-     "text": "Emissions drive concentrations through carbon-cycle models in which land and ocean sinks absorb roughly half of current carbon dioxide emissions, with sink strength itself changing as climate warms. Concentrations set radiative forcing, and feedbacks \u2014 water vapour, lapse rate, clouds, surface albedo \u2014 set warming per unit forcing. Each stage adds its own, separately studied uncertainty.",
+     "text": "Emissions drive concentrations through carbon-cycle models in which land and ocean sinks absorb roughly half of current carbon dioxide emissions, with sink strength itself changing as climate warms. Concentrations set radiative forcing, and feedbacks — water vapour, lapse rate, clouds, surface albedo — set warming per unit forcing. Each stage adds its own, separately studied uncertainty.",
      "claimIds": [
       "C04"
      ],
@@ -106,7 +106,7 @@
      ]
     },
     {
-     "text": "Equilibrium climate sensitivity, the eventual warming per carbon dioxide doubling, is assessed as likely 2.5 to 4 \u00b0C with best estimate 3 \u00b0C, combining instrumental records, process understanding, and paleoclimate evidence such as the Last Glacial Maximum. No single line is decisive; convergence of independent lines is what narrowed the range relative to earlier assessments.",
+     "text": "Equilibrium climate sensitivity, the eventual warming per carbon dioxide doubling, is assessed as likely 2.5 to 4 °C with best estimate 3 °C, combining instrumental records, process understanding, and paleoclimate evidence such as the Last Glacial Maximum. No single line is decisive; convergence of independent lines is what narrowed the range relative to earlier assessments.",
      "claimIds": [
       "C02"
      ],
@@ -118,7 +118,7 @@
      ]
     },
     {
-     "text": "Transient climate response \u2014 warming at doubling under one percent per year carbon dioxide growth \u2014 is smaller, near 1.8 \u00b0C, because the deep ocean is still taking up heat. The distinction matters: sensitivity describes the destination, transient response describes the pace, and confusing them overstates or understates near-term warming by roughly a factor of one and a half.",
+     "text": "Transient climate response — warming at doubling under one percent per year carbon dioxide growth — is smaller, near 1.8 °C, because the deep ocean is still taking up heat. The distinction matters: sensitivity describes the destination, transient response describes the pace, and confusing them overstates or understates near-term warming by roughly a factor of five-thirds (3.0/1.8 ≈ 1.67).",
      "claimIds": [
       "C03"
      ],
@@ -136,7 +136,7 @@
    "title": "Carbon budgets and model evaluation",
    "bullets": [
     {
-     "text": "Model experiments show warming is approximately proportional to cumulative carbon dioxide emissions, nearly independent of the emission rate path, because carbon sinks and ocean heat uptake compensate. The transient climate response to cumulative emissions is assessed near 0.45 \u00b0C per 1000 gigatonnes of carbon dioxide, likely range about 0.27 to 0.63. This linearity is the physical basis of carbon budgets.",
+     "text": "Model experiments show warming is approximately proportional to cumulative carbon dioxide emissions, nearly independent of the emission rate path, because carbon sinks and ocean heat uptake compensate. The transient climate response to cumulative emissions (TCRE) is assessed near 0.45 °C per 1000 gigatonnes of carbon dioxide, likely range about 0.27 to 0.63. This linearity is the physical basis of carbon budgets.",
      "claimIds": [
       "C04"
      ],
@@ -148,7 +148,7 @@
      ]
     },
     {
-     "text": "A remaining carbon budget inverts that relation: for a fifty percent chance of limiting warming to 1.5 \u00b0C, AR6 assessed about 500 gigatonnes of carbon dioxide from 2020, after allowing for non-carbon-dioxide warming. Budgets shrink with every year of emissions and carry uncertainty from sensitivity, sinks, and other gases; they are dated quantities that must be re-stated as emissions accumulate.",
+     "text": "A remaining carbon budget inverts that relation: for a fifty percent chance of limiting warming to 1.5 °C, AR6 assessed about 500 gigatonnes of carbon dioxide from 2020, after allowing for non-carbon-dioxide warming. That 500 GtCO₂ is a from-2020 figure, not the budget remaining today: emissions since 2020 — roughly 40 GtCO₂ per year in the early 2020s — must be subtracted before any present-day use, and later updates revise the estimate itself. Budgets also carry uncertainty from sensitivity, sinks, and other gases; they are dated quantities that must be re-stated as emissions accumulate.",
      "claimIds": [
       "C05"
      ],
@@ -160,7 +160,7 @@
      ]
     },
     {
-     "text": "Coupled Model Intercomparison Project ensembles run common experiments across centres, sampling structural choices in clouds, ocean mixing, and land processes. Models share code ancestry and common biases, such as double intertropical convergence zones, so the ensemble is an ensemble of opportunity. Assessed ranges therefore blend model spread with observational constraints rather than reading percentiles as probabilities.",
+     "text": "Coupled Model Intercomparison Project (CMIP) ensembles run common experiments across centres, sampling structural choices in clouds, ocean mixing, and land processes. Models share code ancestry and common biases, such as double intertropical convergence zones, so the ensemble is an ensemble of opportunity. Assessed ranges therefore blend model spread with observational constraints rather than reading percentiles as probabilities.",
      "claimIds": [
       "C07"
      ],
@@ -176,7 +176,7 @@
      ]
     },
     {
-     "text": "Emergent constraints exploit correlations across models between a future response and a presently observable quantity \u2014 for example, seasonal-cycle or variability metrics linked to cloud feedback. Where the mechanism behind the correlation is understood, observations can weight or narrow the range. Where it is merely statistical, constraints have sometimes failed out of sample, so assessments apply them cautiously.",
+     "text": "Emergent constraints exploit correlations across models between a future response and a presently observable quantity — for example, seasonal-cycle or variability metrics linked to cloud feedback. Where the mechanism behind the correlation is understood, observations can weight or narrow the range. Where it is merely statistical, constraints have sometimes failed out of sample, so assessments apply them cautiously.",
      "claimIds": [
       "C08"
      ],
@@ -194,7 +194,7 @@
    "title": "The structure of uncertainty over time",
    "bullets": [
     {
-     "text": "Uncertainty decomposition shows a characteristic handover. In the first one to two decades, internal variability and aerosol forcing changes dominate spread, and scenarios barely separate because emissions paths have not yet diverged. By 2100, scenario choice dominates: assessed warming ranges from about 1.4 \u00b0C under very low emissions to over 4 \u00b0C under very high emissions, relative to 1850\u20131900.",
+     "text": "Uncertainty decomposition shows a characteristic handover. In the first one to two decades, internal variability and aerosol forcing changes dominate spread, and scenarios barely separate because emissions paths have not yet diverged. By 2100, scenario choice dominates: assessed warming ranges from about 1.4 °C under very low emissions to over 4 °C under very high emissions, relative to 1850–1900.",
      "claimIds": [
       "C06",
       "C11"
@@ -207,15 +207,15 @@
      ]
     },
     {
-     "text": "Model response uncertainty \u2014 sensitivity and carbon-cycle feedbacks \u2014 contributes at all horizons and dominates the middle decades for a fixed scenario. Initial-condition ensembles, running one model many times from perturbed starts, isolate internal variability and show that even perfect models and known emissions leave irreducible spread in regional, decade-scale outcomes.",
+     "text": "Model response uncertainty — sensitivity and carbon-cycle feedbacks — contributes at all horizons and dominates the middle decades for a fixed scenario. Initial-condition ensembles, running one model many times from perturbed starts, isolate internal variability and show that even perfect models and known emissions leave irreducible spread in regional, decade-scale outcomes.",
      "claimIds": [
       "C06",
       "C07"
      ],
      "sourceRefs": [
       {
-       "sourceId": "ruddiman-climate-3e",
-       "locator": "chapters on model uncertainty"
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 4, projection uncertainty and internal variability"
       }
      ]
     },
@@ -232,7 +232,7 @@
      ]
     },
     {
-     "text": "Commitment differs by variable. If emissions ceased, global temperature would roughly stabilise for centuries as ocean uptake balances remaining forcing, but sea level would keep rising for centuries to millennia from thermal expansion and ice-sheet response. Projections to 2100 therefore understate long-term sea-level commitment, a point assessments state explicitly rather than extrapolating silently.",
+     "text": "Commitment differs by variable. If carbon dioxide emissions ceased, global temperature would roughly stabilise for centuries: continued carbon uptake by land and ocean slowly lowers atmospheric carbon dioxide, roughly offsetting the warming from declining ocean heat uptake. Sea level, by contrast, would keep rising for centuries to millennia from thermal expansion and ice-sheet response. Projections to 2100 therefore understate long-term sea-level commitment, a point assessments state explicitly rather than extrapolating silently.",
      "claimIds": [
       "C10"
      ],
@@ -250,7 +250,7 @@
    "title": "Limits and proper use",
    "bullets": [
     {
-     "text": "Very high sensitivity models in some CMIP6 ensembles, above 4.5 \u00b0C, were assessed against observational and paleoclimate evidence and down-weighted in AR6 ranges \u2014 an example of assessment improving on raw ensemble spread. The episode also shows why quoting a single model's 2100 warming without its sensitivity and scenario is meaningless.",
+     "text": "Very high sensitivity models in some Coupled Model Intercomparison Project Phase 6 (CMIP6) ensembles, above 4.5 °C, were assessed against observational and paleoclimate evidence and down-weighted in AR6 ranges — an example of assessment improving on raw ensemble spread. The episode also shows why quoting a single model's 2100 warming without its sensitivity and scenario is meaningless.",
      "claimIds": [
       "C02",
       "C07",
@@ -264,7 +264,7 @@
      ]
     },
     {
-     "text": "Tipping elements \u2014 ice-sheet collapse, circulation shifts, permafrost carbon release \u2014 are represented unevenly in models and may add warming or sea-level rise beyond central ranges. Assessments treat them as low-likelihood, high-impact possibilities with stated confidence, not as central projections and not as impossibilities.",
+     "text": "Tipping elements — ice-sheet collapse, circulation shifts, permafrost carbon release — are represented unevenly in models and may add warming or sea-level rise beyond central ranges. Assessments treat them as low-likelihood, high-impact possibilities with stated confidence, not as central projections and not as impossibilities.",
      "claimIds": [
       "C10"
      ],
@@ -288,7 +288,7 @@
      ]
     },
     {
-     "text": "This unit stops at physical projection. Which scenario society follows, and how impacts, adaptation, and mitigation are weighed, are decisions for policy and an environment-focused treatment. The physics constrains the menu \u2014 cumulative emissions set warming within a range \u2014 but does not choose from it.",
+     "text": "This unit stops at physical projection. Which scenario society follows, and how impacts, adaptation, and mitigation are weighed, are decisions for policy and an environment-focused treatment. The physics constrains the menu — cumulative emissions set warming within a range — but does not choose from it.",
      "claimIds": [
       "C01"
      ],
@@ -307,26 +307,26 @@
    "id": "d1",
    "title": "Scenario spread in projected warming",
    "kind": "plot",
-   "spec": "Line plot, x-axis year 1950\u20132100, y-axis global warming \u00b0C relative to 1850\u20131900 from 0 to 5. Historical observed line to ~2020 at 1.1 \u00b0C. Five scenario bands computed from AR6 assessed medians: SSP1-1.9 peaking ~1.5 \u00b0C then declining to 1.4, SSP1-2.6 to 1.8, SSP2-4.5 to 2.7, SSP3-7.0 to 3.6, SSP5-8.5 to 4.4 \u00b0C by 2081\u20132100, each with very likely range shading. Annotate divergence after ~2040.",
+   "spec": "Line plot, x-axis year 1950–2100, y-axis global warming °C relative to 1850–1900 from 0 to 6. Historical observed line to ~2020 at 1.1 °C. Five scenario bands from AR6 assessed best estimates: SSP1-1.9 peaking at about 1.6 °C in 2041–2060 then declining to 1.4, SSP1-2.6 to 1.8, SSP2-4.5 to 2.7, SSP3-7.0 to 3.6, SSP5-8.5 to 4.4 °C by 2081–2100, each with very likely range shading (SSP5-8.5 very likely range 3.3–5.7 °C, fully inside the axis). Annotate divergence after ~2040.",
    "alt": "Scenarios barely separate before 2040, then fan out from about 1.4 to over 4 degrees by 2100 depending on emissions."
   },
   {
    "id": "d2",
    "title": "Uncertainty sources by time horizon",
    "kind": "budget",
-   "spec": "Stacked-area chart, x-axis years ahead 0\u201380, y-axis fraction of total projection variance 0\u20131. Computed schematic fractions: internal variability 0.6 at year 5 falling to 0.05 by year 80; model response ~0.35 throughout; scenario 0.05 at year 5 rising to 0.6 by year 80. Label as schematic decomposition after Hawkins and Sutton style analysis.",
+   "spec": "Stacked-area chart, x-axis years ahead 0–80, y-axis fraction of total projection variance 0–1. Computed schematic fractions: internal variability 0.6 at year 5 falling to 0.05 by year 80; model response ~0.35 throughout; scenario 0.05 at year 5 rising to 0.6 by year 80. Label as schematic decomposition after Hawkins and Sutton style analysis.",
    "alt": "Internal variability dominates early projection spread, scenario choice dominates late, and model response matters throughout."
   }
  ],
  "code": {
   "language": "python",
   "title": "Ensemble spread and carbon-budget arithmetic",
-  "code": "import statistics\n# Pinned illustrative ensemble: 2100 warming (degC) under one scenario\nens = [2.1, 2.4, 2.5, 2.7, 2.7, 2.8, 3.0, 3.1, 3.3, 3.6]\nprint(f'n={len(ens)} mean={statistics.mean(ens):.2f} C '\n      f'sd={statistics.pstdev(ens):.2f} C range={min(ens)}-{max(ens)} C')\n# Carbon budget from TCRE: warming per 1000 GtCO2\ntcre = 0.45  # degC per 1000 GtCO2, assessed central value\nfor budget in (300, 500, 900):\n    print(f'{budget} GtCO2 -> {tcre*budget/1000:.2f} C additional warming')\n# Years of budget at pinned current emissions ~40 GtCO2/yr\nprint(f'500 GtCO2 at 40 GtCO2/yr lasts {500/40:.1f} years')",
-  "explanation": "The illustrative ensemble has mean 2.82 \u00b0C, standard deviation 0.42 \u00b0C, and range 2.1\u20133.6 \u00b0C for one scenario. The TCRE calculation converts cumulative emissions to warming: 300, 500, and 900 GtCO\u2082 give about 0.14, 0.23, and 0.41 \u00b0C of additional warming, and a 500 GtCO\u2082 budget lasts 12.5 years at 40 GtCO\u2082 per year."
+  "code": "import statistics\n# Illustrative ensemble: 2100 warming (degC) under one scenario\nens = [2.1, 2.4, 2.5, 2.7, 2.7, 2.8, 3.0, 3.1, 3.3, 3.6]\nprint(f'n={len(ens)} mean={statistics.mean(ens):.2f} C '\n      f'sd={statistics.pstdev(ens):.2f} C range={min(ens)}-{max(ens)} C')\n# Carbon budget from TCRE (transient climate response to cumulative emissions): warming per 1000 GtCO2\ntcre = 0.45  # degC per 1000 GtCO2, assessed central value\nfor budget in (300, 500, 900):\n    print(f'{budget} GtCO2 -> {tcre*budget/1000:.2f} C additional warming')\n# Years a from-2020 budget of 500 GtCO2 lasts at an assumed 40 GtCO2/yr\nprint(f'500 GtCO2 at 40 GtCO2/yr lasts {500/40:.1f} years')",
+  "explanation": "The illustrative ensemble has mean 2.82 °C, standard deviation 0.42 °C, and range 2.1–3.6 °C for one scenario. The TCRE (transient climate response to cumulative emissions) calculation converts cumulative emissions to warming: 300, 500, and 900 GtCO₂ give about 0.14, 0.23, and 0.41 °C of additional warming, and a 500 GtCO₂ budget lasts 12.5 years at 40 GtCO₂ per year. The 500 GtCO₂ figure is the AR6 budget from 2020, so it is not the amount remaining today."
  },
  "practice": {
-  "title": "Carbon budget from pinned inputs",
-  "prompt": "Use these pinned values: transient climate response to cumulative emissions = 0.45 \u00b0C per 1000 GtCO\u2082; warming already realised = 1.1 \u00b0C; target limit = 1.5 \u00b0C; expected additional warming from non-CO\u2082 forcers = 0.1 \u00b0C; current emissions = 40 GtCO\u2082 per year. (a) Compute the remaining CO\u2082 budget in GtCO\u2082. (b) Compute how many years it lasts at current emissions. (c) State two reasons the real assessed budget differs from this simple calculation.",
+  "title": "Carbon budget from given inputs",
+  "prompt": "Use these given values: transient climate response to cumulative emissions (TCRE) = 0.45 °C per 1000 GtCO₂; warming already realised = 1.1 °C; target limit = 1.5 °C; expected additional warming from non-CO₂ forcers = 0.1 °C; emissions rate given for the calculation = 40 GtCO₂ per year (about the early-2020s global rate). (a) Compute the remaining CO₂ budget in GtCO₂. (b) Compute how many years it lasts at that emissions rate. (c) State two reasons the real assessed budget differs from this simple calculation.",
   "checker": {
    "type": "numeric",
    "expected": 667,
@@ -334,18 +334,18 @@
    "unit": "GtCO2 remaining budget"
   },
   "rubric": [
-   "Allowable CO2 warming computed as 1.5 \u2212 1.1 \u2212 0.1 = 0.3 \u00b0C",
-   "Budget computed as 0.3 / 0.45 \u00d7 1000 \u2248 667 GtCO2 with units",
-   "Duration computed as about 16.7 years at 40 GtCO2 per year",
+   "Allowable CO2 warming computed as 1.5 − 1.1 − 0.1 = 0.3 °C",
+   "Budget computed as 0.3 / 0.45 × 1000 ≈ 667 GtCO2 with units",
+   "Duration computed as about 16.7 years at the given 40 GtCO2 per year",
    "Two caveats named, such as TCRE uncertainty range or probability level chosen"
   ],
-  "solution": "(a) CO\u2082-attributable headroom = 1.5 \u2212 1.1 \u2212 0.1 = 0.3 \u00b0C; budget = 0.3/0.45 \u00d7 1000 \u2248 667 GtCO\u2082. (b) 667/40 \u2248 16.7 years. (c) Real budgets use a probability level (the TCRE range 0.27\u20130.63 \u00b0C per 1000 GtCO\u2082 changes the budget by more than a factor of two), include Earth-system feedbacks such as permafrost, and depend on the non-CO\u2082 pathway assumed."
+  "solution": "(a) CO₂-attributable headroom = 1.5 − 1.1 − 0.1 = 0.3 °C; budget = 0.3/0.45 × 1000 ≈ 667 GtCO₂. (b) 667/40 ≈ 16.7 years. (c) Real budgets use a probability level (the TCRE range 0.27–0.63 °C per 1000 GtCO₂ changes the budget by more than a factor of two), include Earth-system feedbacks such as permafrost, and depend on the non-CO₂ pathway assumed."
  },
  "cards": [
   {
    "id": "k1",
    "front": "Are emission scenarios predictions with probabilities?",
-   "back": "No. Scenarios are conditional pathways \u2014 if emissions follow this path, climate responds thus. The IPCC does not assign them probabilities.",
+   "back": "No. Scenarios are conditional pathways — if emissions follow this path, climate responds thus. The IPCC does not assign them probabilities.",
    "claimIds": [
     "C01"
    ],
@@ -359,7 +359,7 @@
   {
    "id": "k2",
    "front": "Assessed equilibrium climate sensitivity range and best estimate?",
-   "back": "Likely 2.5\u20134 \u00b0C per CO\u2082 doubling, best estimate 3 \u00b0C, from instrumental, process, and paleoclimate evidence combined.",
+   "back": "Likely 2.5–4 °C per CO₂ doubling, best estimate 3 °C, from instrumental, process, and paleoclimate evidence combined.",
    "claimIds": [
     "C02"
    ],
@@ -387,7 +387,7 @@
   {
    "id": "k4",
    "front": "State the cumulative-emissions proportionality and its coefficient.",
-   "back": "Warming is roughly proportional to cumulative CO\u2082 emissions, about 0.45 \u00b0C per 1000 GtCO\u2082 (likely 0.27\u20130.63).",
+   "back": "Warming is roughly proportional to cumulative CO₂ emissions, about 0.45 °C per 1000 GtCO₂ (likely 0.27–0.63).",
    "claimIds": [
     "C04"
    ],
@@ -401,7 +401,7 @@
   {
    "id": "k5",
    "front": "What extra ingredients turn proportionality into a carbon budget?",
-   "back": "A temperature limit, a probability level, allowance for non-CO\u2082 warming, and Earth-system feedbacks such as permafrost carbon.",
+   "back": "A temperature limit, a probability level, allowance for non-CO₂ warming, and Earth-system feedbacks such as permafrost carbon.",
    "claimIds": [
     "C05"
    ],
@@ -471,7 +471,7 @@
   {
    "id": "k10",
    "front": "How does sea-level commitment differ from temperature commitment?",
-   "back": "Temperature roughly stabilises if emissions cease, but sea level keeps rising for centuries to millennia from ocean expansion and ice loss.",
+   "back": "Temperature roughly stabilises if CO₂ emissions cease, but sea level keeps rising for centuries to millennia from ocean expansion and ice loss.",
    "claimIds": [
     "C10"
    ],
@@ -509,13 +509,13 @@
    "id": "q2",
    "question": "Equilibrium climate sensitivity is assessed as likely:",
    "options": [
-    "1.0\u20132.0 \u00b0C per CO\u2082 doubling",
-    "4.5\u20136.0 \u00b0C per CO\u2082 doubling",
-    "2.5\u20134.0 \u00b0C per CO\u2082 doubling",
-    "0.5\u20131.5 \u00b0C per CO\u2082 doubling"
+    "1.0–2.0 °C per CO₂ doubling",
+    "4.5–6.0 °C per CO₂ doubling",
+    "2.5–4.0 °C per CO₂ doubling",
+    "0.5–1.5 °C per CO₂ doubling"
    ],
    "answerIndex": 2,
-   "explanation": "AR6 assesses likely 2.5\u20134 \u00b0C, best estimate 3 \u00b0C.",
+   "explanation": "AR6 assesses likely 2.5–4 °C, best estimate 3 °C.",
    "claimIds": [
     "C02"
    ],
@@ -528,15 +528,15 @@
   },
   {
    "id": "q3",
-   "question": "Warming from cumulative CO\u2082 emissions is approximately:",
+   "question": "Warming from cumulative CO₂ emissions is approximately:",
    "options": [
-    "Proportional, near 0.45 \u00b0C per 1000 Gt",
-    "Logarithmic in total emitted amount",
-    "Independent of the total amount emitted",
-    "Proportional to the final emission rate"
+    "Proportional, near 0.45 °C per 1000 Gt emitted",
+    "Logarithmic, near 0.45 °C per doubling of total",
+    "Independent of total, near 0 °C per 1000 Gt",
+    "Set by final rate, near 0.45 °C per Gt per year"
    ],
    "answerIndex": 0,
-   "explanation": "The TCRE relation is near-linear in cumulative emissions.",
+   "explanation": "The TCRE (transient climate response to cumulative emissions) relation is near-linear in cumulative emissions, about 0.45 °C per 1000 GtCO₂.",
    "claimIds": [
     "C04"
    ],
@@ -570,7 +570,7 @@
   },
   {
    "id": "q5",
-   "question": "By 2100, assessed warming spanning roughly 1.4 \u00b0C to over 4 \u00b0C is spread mainly by:",
+   "question": "By 2100, assessed warming spanning roughly 1.4 °C to over 4 °C is spread mainly by:",
    "options": [
     "Initial-condition internal variability",
     "Ocean heat uptake measurement error",
@@ -634,7 +634,7 @@
   },
   {
    "id": "q8",
-   "question": "If CO\u2082 emissions ceased, sea level would most likely:",
+   "question": "If CO₂ emissions ceased, sea level would most likely:",
    "options": [
     "Fall back to preindustrial level quickly",
     "Keep rising for centuries or longer",
@@ -660,28 +660,29 @@
    "note": "Scenarios, sensitivity, carbon budgets, and assessed projection ranges."
   },
   {
-   "sourceId": "ruddiman-climate-3e",
-   "note": "Textbook treatment of models, carbon cycle, and future climate."
-  },
-  {
    "sourceId": "ecmwf-era5",
    "note": "Reanalysis used to evaluate models against observed variability."
   }
  ],
  "datedFacts": [
   {
-   "fact": "Remaining carbon budget about 500 GtCO2 from 2020 for a 50% chance of limiting warming to 1.5 \u00b0C",
+   "fact": "Remaining carbon budget about 500 GtCO2 from 2020 for a 50% chance of limiting warming to 1.5 °C; this is not the budget remaining today — subtract emissions since 2020 before present-day use",
    "asOf": "2021 (IPCC AR6 WG1)",
    "sourceId": "ipcc-ar6"
   },
   {
-   "fact": "Equilibrium climate sensitivity likely 2.5-4 \u00b0C, best estimate 3 \u00b0C; TCRE about 0.45 \u00b0C per 1000 GtCO2",
+   "fact": "Equilibrium climate sensitivity likely 2.5-4 °C, best estimate 3 °C; TCRE about 0.45 °C per 1000 GtCO2",
    "asOf": "2021 (IPCC AR6 WG1)",
    "sourceId": "ipcc-ar6"
   },
   {
-   "fact": "Assessed 2081-2100 warming medians from about 1.4 \u00b0C (SSP1-1.9) to 4.4 \u00b0C (SSP5-8.5) vs 1850-1900",
+   "fact": "Assessed 2081-2100 warming medians from about 1.4 °C (SSP1-1.9) to 4.4 °C (SSP5-8.5) vs 1850-1900",
    "asOf": "2021 (IPCC AR6 WG1)",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Global carbon dioxide emissions were roughly 40 GtCO2 per year in the early 2020s (about 42 GtCO2 in 2019 including land-use change)",
+   "asOf": "assessed in IPCC AR6 WG1 (2021), ch. 5",
    "sourceId": "ipcc-ar6"
   }
  ],

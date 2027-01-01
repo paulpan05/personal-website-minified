@@ -15,10 +15,10 @@
  "entry": {
   "invitation": "Distant galaxies recede with speed proportional to distance, not because they fly through space but because space itself stretches. Every observer sees the same pattern, so there is no centre to the expansion.",
   "whyItMatters": "The expanding-universe framework underlies all of cosmology: ages, distances, the microwave background, and structure growth are computed from the scale factor history. Confusing distance measures is a classic source of factor-of-several errors.",
-  "shortAnswer": "On large scales the universe is homogeneous and isotropic, so its geometry is described by the Friedmann-Lemaitre-Robertson-Walker metric with a single scale factor a of t stretching all comoving separations. Light emitted when the scale factor was a is observed stretched by 1 plus z equals 1 over a, so redshift directly measures expansion since emission: z of 1 means the universe has doubled in size. The expansion rate H of t obeys the Friedmann equation, H squared proportional to total density plus curvature and a cosmological constant term. Matter density dilutes as a to the minus 3, radiation as a to the minus 4, and a cosmological constant stays constant, so different components dominate different eras. Distances split accordingly: comoving distance removes expansion, luminosity distance includes photon energy loss and arrival-rate dilution, and angular-diameter distance governs apparent size, with luminosity distance equal to 1 plus z squared times angular-diameter distance. For current parameters the age is about 13.8 billion years and the present expansion rate about 67 to 73 kilometres per second per megaparsec depending on measurement chain.",
+  "shortAnswer": "On large scales the universe is homogeneous and isotropic, so its geometry is described by the Friedmann-Lemaitre-Robertson-Walker metric with a single scale factor a of t stretching all comoving separations, coordinates that expand with the universe so unbound objects keep fixed comoving positions. Light emitted when the scale factor was a is observed stretched by 1 plus z equals 1 over a, so redshift directly measures expansion since emission: z of 1 means the universe has doubled in size. The expansion rate H of t obeys the Friedmann equation, H squared proportional to total density plus curvature and a cosmological constant term. Matter density dilutes as a to the minus 3, radiation as a to the minus 4, and a cosmological constant stays constant, so different components dominate different eras. Distances split accordingly: comoving distance removes expansion, luminosity distance includes photon energy loss and arrival-rate dilution, and angular-diameter distance governs apparent size, with luminosity distance equal to 1 plus z squared times angular-diameter distance. For current parameters the age is about 13.8 billion years and the present expansion rate about 67 to 73 kilometres per second per megaparsec depending on measurement chain.",
   "canSay": [
    "Redshift measures scale factor at emission: 1+z = 1/a.",
-   "Matter, radiation, and Lambda dilute as a^-3, a^-4, and constant.",
+   "Matter, radiation, and Lambda (the cosmological constant) dilute as a^-3, a^-4, and constant.",
    "Luminosity and angular-diameter distances differ by (1+z)^2.",
    "Age near 13.8 Gyr follows from integrating the Friedmann equation."
   ],
@@ -77,6 +77,14 @@
   {
    "id": "C12",
    "claim": "Particle horizon limits observable comoving radius to about 14 Gpc."
+  },
+  {
+   "id": "C13",
+   "claim": "Peculiar velocities contaminate redshift distances locally and must be averaged out or modelled in distance-ladder work."
+  },
+  {
+   "id": "C14",
+   "claim": "Local-ladder H0 near 73 and microwave-background-inferred H0 near 67 km/s/Mpc differ by more than quoted errors; the cause is unresolved."
   }
  ],
  "sections": [
@@ -85,14 +93,14 @@
    "title": "FLRW geometry and the Friedmann equation",
    "bullets": [
     {
-     "text": "The cosmological principle, homogeneity and isotropy on scales above a few hundred megaparsecs, restricts spacetime geometry to the FLRW family: a scale factor a(t) multiplying a comoving spatial metric of constant curvature. All large-scale dynamics reduce to how a(t) evolves, governed by Einstein's equations applied to that symmetry, a borrowed derivation.",
+     "text": "The cosmological principle, homogeneity and isotropy on scales above a few hundred megaparsecs, restricts spacetime geometry to the FLRW family: a scale factor a(t) multiplying a comoving spatial metric of constant curvature. All large-scale dynamics reduce to how a(t) evolves, governed by Einstein's equations applied to that symmetry.",
      "claimIds": [
       "C01"
      ],
      "sourceRefs": [
       {
        "sourceId": "ryden-cosmology-2e",
-       "locator": "chapters on FLRW metric and Friedmann equation"
+       "locator": "§2.2, The Universe is Isotropic and Homogeneous; §3.5, The Robertson-Walker Metric"
       }
      ]
     },
@@ -104,7 +112,7 @@
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "chapters on background expansion"
+       "locator": "ch. 2, The expanding universe"
       }
      ]
     },
@@ -116,7 +124,7 @@
      "sourceRefs": [
       {
        "sourceId": "baumann-cosmology",
-       "locator": "chapters on homogeneous cosmology"
+       "locator": "ch. 2, The Expanding Universe, §2.3 Dynamics"
       }
      ]
     },
@@ -128,7 +136,7 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-cosmology-2e",
-       "locator": "chapters on FLRW metric and Friedmann equation"
+       "locator": "§5.1, Evolution of Energy Density"
       }
      ]
     }
@@ -145,20 +153,20 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "dodelson-schmidt-3e",
-       "locator": "chapters on background expansion"
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "§2.3, Redshift is Proportional to Distance"
       }
      ]
     },
     {
-     "text": "Expansion predicts observable effects beyond redshift: supernova light curves stretch by 1+z, the microwave background temperature was higher in the past as T proportional to 1+z, and surface brightness dims as (1+z) to the fourth. Each has been measured, ruling out static tired-light alternatives.",
+     "text": "Expansion predicts observable effects beyond redshift: supernova light curves stretch by 1+z, the microwave background temperature was higher in the past as T proportional to 1+z, and surface brightness dims as (1+z) to the fourth. Each has been measured, ruling out static tired-light alternatives, in which photons would lose energy in a non-expanding universe.",
      "claimIds": [
       "C02"
      ],
      "sourceRefs": [
       {
        "sourceId": "baumann-cosmology",
-       "locator": "chapters on homogeneous cosmology"
+       "locator": "ch. 2, The Expanding Universe, §2.2 Kinematics"
       }
      ]
     },
@@ -169,8 +177,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "planck-2018-vi",
-       "locator": "base LambdaCDM parameter tables"
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "§2.2, The Universe is Isotropic and Homogeneous; §2.5, Cosmic Microwave Background"
       }
      ]
     },
@@ -183,7 +191,11 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-cosmology-2e",
-       "locator": "chapters on FLRW metric and Friedmann equation"
+       "locator": "ch. 5, Model Universes"
+      },
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "base LambdaCDM parameter tables (Omega_m and H0 values)"
       }
      ]
     }
@@ -202,7 +214,7 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-cosmology-2e",
-       "locator": "chapters on FLRW metric and distance measures"
+       "locator": "§3.6, Proper Distance; ch. 6, Measuring Cosmological Parameters"
       }
      ]
     },
@@ -213,8 +225,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "planck-2018-vi",
-       "locator": "base LambdaCDM parameter tables"
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "§6.2, Luminosity Distance"
       }
      ]
     },
@@ -226,7 +238,7 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-cosmology-2e",
-       "locator": "chapters on FLRW metric and Friedmann equation"
+       "locator": "§6.3, Angular-diameter Distance"
       }
      ]
     },
@@ -238,7 +250,7 @@
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "chapters on background expansion"
+       "locator": "ch. 2, The expanding universe"
       }
      ]
     }
@@ -256,19 +268,19 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-cosmology-2e",
-       "locator": "chapters on FLRW metric and Friedmann equation"
+       "locator": "§3.5, The Robertson-Walker Metric; §3.6, Proper Distance"
       }
      ]
     },
     {
-     "text": "Peculiar velocities contaminate redshift distances locally: 300 kilometres per second is 30 percent of Hubble flow at 15 megaparsecs, negligible at 300. Distance-ladder work therefore pushes to the smooth Hubble flow or models local velocity fields explicitly. Different probes with different systematics provide the meaningful confirmation.",
+     "text": "Peculiar velocities contaminate redshift distances locally: 300 kilometres per second is 30 percent of Hubble flow at 15 megaparsecs, negligible at 300. Distance-ladder work therefore pushes to the smooth Hubble flow or models local velocity fields explicitly.",
      "claimIds": [
-      "C07"
+      "C13"
      ],
      "sourceRefs": [
       {
        "sourceId": "ryden-cosmology-2e",
-       "locator": "chapters on FLRW metric and Friedmann equation"
+       "locator": "§2.3, Redshift is Proportional to Distance"
       }
      ]
     },
@@ -280,19 +292,23 @@
      "sourceRefs": [
       {
        "sourceId": "dodelson-schmidt-3e",
-       "locator": "chapters on background expansion"
+       "locator": "ch. 3, The fundamental equations of cosmology"
       }
      ]
     },
     {
      "text": "H0 values from local ladders near 73 and microwave-background inference near 67 kilometres per second per megaparsec differ by more than quoted errors. The discrepancy may be systematics in either chain or new physics; ages and distances quoted here carry that uncertainty explicitly.",
      "claimIds": [
-      "C10"
+      "C14"
      ],
      "sourceRefs": [
       {
-       "sourceId": "baumann-cosmology",
-       "locator": "chapters on homogeneous cosmology"
+       "sourceId": "ryden-cosmology-2e",
+       "locator": "§6.4, Standard Candles and H0"
+      },
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "base LambdaCDM parameter tables (H0 value)"
       }
      ]
     }
@@ -318,17 +334,17 @@
  "code": {
   "language": "python",
   "title": "Friedmann integrator: age and distances",
-  "code": "import numpy as np\ndef trap(y,x): return np.sum((y[1:]+y[:-1])/2*np.diff(x))\nH0=67.4; Om=0.315; Ol=1-Om; c=299792.458  # km/s/Mpc, km/s\ndef E(z): return np.sqrt(Om*(1+z)**3+Ol)\n# age: integral dz/((1+z) H(z)), in Gyr (1/H0 = 977.8/H0 Gyr)\nz=np.linspace(0,50,200000)\nage=trap(1/((1+z)*E(z)),z)*977.8/H0\nprint(f'Age = {age:.2f} Gyr')\nfor zz in [0.5,1,2,10]:\n    zz_grid=np.linspace(0,zz,20000)\n    Dc=trap(1/E(zz_grid),zz_grid)*c/H0/1000  # Gpc\n    print(f'z={zz}: comoving {Dc:.2f} Gpc, luminosity {(1+zz)*Dc:.2f}, angular {Dc/(1+zz):.2f}')",
-  "explanation": "Numerically integrates the flat LambdaCDM Friedmann equation for age and comoving, luminosity, and angular-diameter distances."
+  "code": "import numpy as np\ndef trap(y,x): return np.sum((y[1:]+y[:-1])/2*np.diff(x))\nH0=67.4; Om=0.315; Ol=1-Om; c=299792.458  # km/s/Mpc, km/s\ndef E(z): return np.sqrt(Om*(1+z)**3+Ol)\n# age: integral dz/((1+z) H(z)), in Gyr (1/H0 = 977.8/H0 Gyr)\nz=np.concatenate([np.linspace(0,50,200000), np.geomspace(50,1e5,20000)])  # extend past z=50: truncating there omits ~0.05 Gyr\nage=trap(1/((1+z)*E(z)),z)*977.8/H0\nprint(f'Age = {age:.2f} Gyr')\nfor zz in [0.5,1,2,10]:\n    zz_grid=np.linspace(0,zz,20000)\n    Dc=trap(1/E(zz_grid),zz_grid)*c/H0/1000  # Gpc\n    print(f'z={zz}: comoving {Dc:.2f} Gpc, luminosity {(1+zz)*Dc:.2f}, angular {Dc/(1+zz):.2f}')",
+  "explanation": "Numerically integrates the flat LambdaCDM Friedmann equation for age and comoving, luminosity, and angular-diameter distances. The age integral runs to z = 10^5 rather than stopping at z = 50, which would omit about 0.05 Gyr; radiation is neglected, an effect below 0.01 Gyr on the age."
  },
  "practice": {
   "title": "Friedmann integrator exercise",
   "prompt": "Using flat LambdaCDM with H0 = 67.4 km/s/Mpc, Omega_m = 0.315, Omega_Lambda = 0.685: compute the age of the universe in Gyr and the luminosity distance to z = 1 in Gpc. Then state how the age changes if Omega_Lambda = 0 with Omega_m = 1 at the same H0, and why.",
   "checker": {
    "type": "numeric",
-   "expected": 13.8,
-   "tolerance": 0.4,
-   "unit": "Gyr (age)"
+   "expected": 6.8,
+   "tolerance": 0.3,
+   "unit": "Gpc (luminosity distance to z=1)"
   },
   "rubric": [
    "Integrates dt = dz/((1+z)H(z)) or equivalent a-integral",
@@ -349,7 +365,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-cosmology-2e",
-     "locator": "chapters on FLRW metric and Friedmann equation"
+     "locator": "§3.5, The Robertson-Walker Metric"
     }
    ]
   },
@@ -363,7 +379,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "chapters on background expansion"
+     "locator": "ch. 2, The expanding universe"
     }
    ]
   },
@@ -377,7 +393,7 @@
    "sourceRefs": [
     {
      "sourceId": "baumann-cosmology",
-     "locator": "chapters on homogeneous cosmology"
+     "locator": "ch. 2, The Expanding Universe, §2.3 Dynamics"
     }
    ]
   },
@@ -391,7 +407,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-cosmology-2e",
-     "locator": "chapters on FLRW metric and Friedmann equation"
+     "locator": "§5.1, Evolution of Energy Density"
     }
    ]
   },
@@ -405,7 +421,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-cosmology-2e",
-     "locator": "chapters on FLRW metric and Friedmann equation"
+     "locator": "ch. 4, Cosmic Dynamics"
     }
    ]
   },
@@ -419,7 +435,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "chapters on background expansion"
+     "locator": "ch. 1, The concordance model of cosmology"
     }
    ]
   },
@@ -433,7 +449,7 @@
    "sourceRefs": [
     {
      "sourceId": "baumann-cosmology",
-     "locator": "chapters on homogeneous cosmology"
+     "locator": "ch. 2, The Expanding Universe, §2.2 Kinematics"
     }
    ]
   },
@@ -448,7 +464,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-cosmology-2e",
-     "locator": "chapters on FLRW metric and distance measures"
+     "locator": "§6.2, Luminosity Distance; §6.3, Angular-diameter Distance"
     }
    ]
   },
@@ -462,7 +478,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-cosmology-2e",
-     "locator": "chapters on FLRW metric and Friedmann equation"
+     "locator": "§6.3, Angular-diameter Distance"
     }
    ]
   },
@@ -476,7 +492,35 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "chapters on background expansion"
+     "locator": "ch. 2, The expanding universe"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "front": "What is the H0 discrepancy?",
+   "back": "Local ladders near 73 versus microwave-background inference near 67 km/s/Mpc, differing by more than quoted errors; systematics or new physics unresolved.",
+   "claimIds": [
+    "C14"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "§6.4, Standard Candles and H0"
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "front": "Where do peculiar velocities corrupt redshift distances?",
+   "back": "Locally: 300 km/s is 30 percent of Hubble flow at 15 Mpc, negligible at 300 Mpc.",
+   "claimIds": [
+    "C13"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "§2.3, Redshift is Proportional to Distance"
     }
    ]
   }
@@ -499,7 +543,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "chapters on background expansion"
+     "locator": "ch. 2, The expanding universe"
     }
    ]
   },
@@ -520,7 +564,7 @@
    "sourceRefs": [
     {
      "sourceId": "baumann-cosmology",
-     "locator": "chapters on homogeneous cosmology"
+     "locator": "ch. 2, The Expanding Universe, §2.3 Dynamics"
     }
    ]
   },
@@ -541,7 +585,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-cosmology-2e",
-     "locator": "chapters on FLRW metric and distance measures"
+     "locator": "§6.2, Luminosity Distance"
     }
    ]
   },
@@ -562,7 +606,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-cosmology-2e",
-     "locator": "chapters on FLRW metric and Friedmann equation"
+     "locator": "ch. 5, Model Universes"
     }
    ]
   },
@@ -583,7 +627,7 @@
    "sourceRefs": [
     {
      "sourceId": "dodelson-schmidt-3e",
-     "locator": "chapters on background expansion"
+     "locator": "ch. 2, The expanding universe"
     }
    ]
   },
@@ -597,14 +641,14 @@
     "Stellar evolution rates"
    ],
    "answerIndex": 2,
-   "explanation": "Time dilation is a direct expansion prediction.",
+   "explanation": "Time dilation by 1+z is a direct expansion prediction; tired light, photon energy loss in a static universe, predicts none.",
    "claimIds": [
     "C02"
    ],
    "sourceRefs": [
     {
      "sourceId": "baumann-cosmology",
-     "locator": "chapters on homogeneous cosmology"
+     "locator": "ch. 2, The Expanding Universe, §2.2 Kinematics"
     }
    ]
   },
@@ -624,8 +668,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "planck-2018-vi",
-     "locator": "base LambdaCDM parameter tables"
+     "sourceId": "ryden-cosmology-2e",
+     "locator": "§5.5, Benchmark Model"
     }
    ]
   },
@@ -641,12 +685,12 @@
    "answerIndex": 3,
    "explanation": "300 km/s rivals Hubble flow within tens of Mpc.",
    "claimIds": [
-    "C07"
+    "C13"
    ],
    "sourceRefs": [
     {
      "sourceId": "ryden-cosmology-2e",
-     "locator": "chapters on FLRW metric and Friedmann equation"
+     "locator": "§2.3, Redshift is Proportional to Distance"
     }
    ]
   }
@@ -706,9 +750,7 @@
    "cardIds": [
     "k7"
    ],
-   "quizIds": [
-    "q8"
-   ]
+   "quizIds": []
   },
   {
    "claimId": "C08",
@@ -747,24 +789,40 @@
     "k10"
    ],
    "quizIds": []
+  },
+  {
+   "claimId": "C13",
+   "cardIds": [
+    "k12"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C14",
+   "cardIds": [
+    "k11"
+   ],
+   "quizIds": []
   }
  ],
  "sources": [
   {
    "sourceId": "ryden-cosmology-2e",
-   "note": "Cosmology entry and distance measures."
+   "note": "Chs. 2-6: observations, Robertson-Walker metric, Friedmann equation, model universes and distance measures."
   },
   {
    "sourceId": "dodelson-schmidt-3e",
-   "note": "Deep-tier Friedmann and distance treatment."
+   "note": "Chs. 1-3: concordance model, expanding universe and fundamental equations."
   },
   {
    "sourceId": "baumann-cosmology",
-   "note": "Scale factor and component eras."
+   "note": "Ch. 2, The Expanding Universe: geometry, kinematics and dynamics."
   },
   {
    "sourceId": "planck-2018-vi",
-   "note": "Parameter values used in worked numbers."
+   "note": "Base LambdaCDM parameter values (H0, Omega_m) used in worked numbers."
   }
  ],
  "datedFacts": [

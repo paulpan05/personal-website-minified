@@ -12,13 +12,13 @@
  "accelerated": false,
  "hours": 3.5,
  "question": "What powers the brightest explosions in the universe, and how does beaming change their energy budget?",
- "summary": "Gamma-ray bursts are relativistic jets from stellar collapse or compact mergers, seen when the jet points at Earth. Isotropic-equivalent energies overstate true energies by the beaming factor, and afterglows plus gravitational waves can separate the two progenitor classes.",
+ "summary": "Gamma-ray bursts are relativistic jets from stellar collapse or compact mergers, seen when the jet points at Earth. Isotropic-equivalent energies overstate true energies by the beaming factor, and the 2017 gravitational-wave, short-burst and kilonova coincidence confirmed the merger channel directly.",
  "entry": {
   "invitation": "For a few seconds, a gamma-ray burst can outshine every other gamma-ray source in the sky combined, from halfway across the universe.",
   "whyItMatters": "Bursts are the most luminous electromagnetic events known and probes of relativistic jets, massive-star death, and neutron-star mergers. Their beaming means most such events point elsewhere and are never seen as bursts.",
-  "shortAnswer": "A gamma-ray burst is a brief flash of gamma rays, milliseconds to minutes, followed by a fading afterglow in X-rays, optical, and radio. The flash comes from a jet moving at nearly light speed: internal dissipation or magnetic reconnection in the outflow produces prompt gamma rays, and the jet's collision with surrounding gas produces the afterglow shock. Long bursts, over about two seconds, accompany core collapse of massive stars and are found in star-forming galaxies with associated supernovae. Short bursts come from mergers of neutron stars or a neutron star with a black hole, as expected if a gravitational-wave merger signal and a short burst arrive together. Because emission is beamed into a narrow cone, isotropic-equivalent energies near 10^53 erg overstate true jet energies, typically 10^50 to 10^51 erg after beaming correction. Variability on millisecond scales, combined with distance, forces the relativistic interpretation: without beaming and time dilation, the source would be opaque to its own gamma rays.",
+  "shortAnswer": "A gamma-ray burst is a brief flash of gamma rays, milliseconds to minutes, followed by a fading afterglow in X-rays, optical, and radio. The flash comes from a jet moving at nearly light speed: internal dissipation or magnetic reconnection in the outflow produces prompt gamma rays, and the jet's collision with surrounding gas produces the afterglow shock. Long bursts, over about two seconds, accompany core collapse of massive stars and are found in star-forming galaxies with associated supernovae. Short bursts come from mergers of neutron stars or a neutron star with a black hole: in August 2017 the binary neutron-star merger GW170817 arrived with the short burst GRB 170817A and a kilonova, and its off-axis afterglow rose for months as the jet decelerated into view. Because emission is beamed into a narrow cone, isotropic-equivalent energies, often 10^52 to 10^54 erg with extremes approaching 10^55 erg, overstate true jet energies, typically 10^50 to 10^51 erg after beaming correction. Variability on millisecond scales, combined with distance, forces the relativistic interpretation: without beaming and time dilation, the source would be opaque to its own gamma rays.",
   "canSay": [
-   "Long bursts trace massive-star collapse; short bursts trace compact-object mergers.",
+   "Long bursts trace massive-star collapse; short bursts trace compact-object mergers, confirmed by GW170817 with GRB 170817A and its kilonova in 2017.",
    "Beaming corrections reduce isotropic-equivalent energies by factors of hundreds.",
    "Millisecond variability plus cosmological distance requires relativistic outflow.",
    "Afterglow jet breaks measure opening angles and true energies."
@@ -28,7 +28,7 @@
    "Do not classify every burst by duration alone; overlap and exceptions exist.",
    "Do not claim the prompt emission mechanism is settled between internal shocks and magnetic models."
   ],
-  "whereThisLands": "Two progenitor classes, one jet physics: beaming explains the extreme apparent energies, and multi-messenger detections can anchor the merger channel."
+  "whereThisLands": "Two progenitor classes, one jet physics: beaming explains the extreme apparent energies, and the 2017 multi-messenger detection anchors the merger channel."
  },
  "claims": [
   {
@@ -37,7 +37,7 @@
   },
   {
    "id": "C02",
-   "claim": "Short bursts are expected from neutron-star or neutron-star-black-hole mergers, a channel gravitational waves can test directly."
+   "claim": "Short bursts come from neutron-star or neutron-star-black-hole mergers, confirmed directly by GW170817 with GRB 170817A and a kilonova in 2017."
   },
   {
    "id": "C03",
@@ -45,7 +45,7 @@
   },
   {
    "id": "C04",
-   "claim": "Isotropic-equivalent energies reach 10^53 erg; beaming-corrected energies are near 10^50 to 10^51 erg."
+   "claim": "Isotropic-equivalent energies are often 10^52 to 10^54 erg, with extremes approaching 10^55 erg; beaming-corrected energies are near 10^50 to 10^51 erg."
   },
   {
    "id": "C05",
@@ -70,6 +70,14 @@
   {
    "id": "C10",
    "claim": "Orphan afterglows from off-axis jets constrain the true burst rate and jet structure."
+  },
+  {
+   "id": "C11",
+   "claim": "Ultra-long bursts, long-duration merger bursts, and high-redshift bursts stretch progenitor models and probe the distant universe."
+  },
+  {
+   "id": "C12",
+   "claim": "Afterglow density profiles, wind-like versus uniform, test progenitor environments independently of host-galaxy arguments."
   }
  ],
  "sections": [
@@ -86,7 +94,11 @@
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
+      },
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "§15.4, Gamma-Ray Bursts"
       }
      ]
     },
@@ -98,20 +110,24 @@
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "ch. on gamma-ray bursts"
+       "locator": "§15.4, Gamma-Ray Bursts"
       }
      ]
     },
     {
-     "text": "Short bursts occur in all galaxy types including ellipticals, often offset from their hosts by kiloparsecs, as expected if binary neutron stars receive kicks and merge after long delays. A coincident gravitational-wave signal, short burst, and kilonova would confirm the merger channel directly.",
+     "text": "Short bursts occur in all galaxy types including ellipticals, often offset from their hosts by kiloparsecs, as expected if binary neutron stars receive kicks and merge after long delays. That channel was confirmed directly in August 2017, when the binary neutron-star merger GW170817 was followed within seconds by the short burst GRB 170817A and then by a kilonova.",
      "claimIds": [
       "C02",
       "C09"
      ],
      "sourceRefs": [
       {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+      },
+      {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     },
@@ -123,7 +139,7 @@
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     }
@@ -141,43 +157,51 @@
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     },
     {
-     "text": "Isotropic-equivalent energy assumes emission in all directions: fluence times 4 pi distance squared gives up to 10^53 erg, a few percent of a solar rest-mass energy. Beaming into a cone of opening angle theta reduces true energy by roughly theta squared over two, factors of hundreds for angles near 0.1 radian.",
+     "text": "Isotropic-equivalent energy assumes emission in all directions: fluence (energy received per unit area) times 4 pi distance squared, with a redshift correction, gives often 10^52 to 10^54 erg and extremes approaching 10^55 erg, a substantial fraction of a solar rest-mass energy. Beaming into a cone of opening angle theta reduces true energy by roughly theta squared over two, factors of hundreds for angles near 0.1 radian.",
      "claimIds": [
       "C04"
      ],
      "sourceRefs": [
       {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "§22.7, Gamma-ray bursts"
+      },
+      {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "ch. on gamma-ray bursts"
+       "locator": "§15.4, Gamma-Ray Bursts"
       }
      ]
     },
     {
-     "text": "Afterglows are the jet braking. The relativistic outflow sweeps up external gas, driving a forward shock whose synchrotron emission fades as power laws in time across X-ray, optical, and radio. Afterglow modelling measures kinetic energy, ambient density, and electron acceleration efficiency together.",
+     "text": "Afterglows are the jet braking. The relativistic outflow sweeps up external gas, driving a forward shock whose synchrotron emission (radiation from relativistic electrons spiralling in magnetic fields) fades as power laws in time across X-ray, optical, and radio. Afterglow modelling measures kinetic energy, ambient density, and electron acceleration efficiency together.",
      "claimIds": [
       "C05"
      ],
      "sourceRefs": [
       {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "§22.7, Gamma-ray bursts"
+      },
+      {
        "sourceId": "rybicki-lightman",
-       "locator": "ch. on synchrotron and relativistic beaming"
+       "locator": "ch. 6, Synchrotron Radiation"
       }
      ]
     },
     {
-     "text": "Jet breaks reveal geometry. When the jet slows enough that its beaming cone widens beyond the jet edge, the light curve steepens achromatically. Break time gives opening angle; combined with isotropic energy it yields the beaming-corrected energy, clustering near 10^51 erg for long bursts.",
+     "text": "Jet breaks reveal geometry. When the jet slows enough that its beaming cone widens beyond the jet edge, the light curve steepens achromatically, at the same time at every wavelength. Break time gives opening angle; combined with isotropic energy it yields the beaming-corrected energy, clustering near 10^51 erg for long bursts.",
      "claimIds": [
       "C06"
      ],
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     }
@@ -188,26 +212,26 @@
    "title": "Quantitative reading",
    "bullets": [
     {
-     "text": "Prompt mechanism remains contested in detail. Internal shocks between faster and slower shells struggle with efficiency and spectral shapes; magnetic reconnection in a Poynting-dominated jet fits some features better. Polarisation measurements, still sparse, are the sharpest discriminator and currently give mixed answers.",
+     "text": "Prompt mechanism remains contested in detail. Internal shocks between faster and slower shells struggle with efficiency and spectral shapes; magnetic reconnection in a Poynting-dominated jet, one whose energy flux is carried mainly by magnetic fields rather than by matter fits some features better. Polarisation measurements, still sparse, are the sharpest discriminator and currently give mixed answers.",
      "claimIds": [
       "C03"
      ],
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     },
     {
-     "text": "Kilonovae complete the merger picture. Neutron-rich ejecta from a merger synthesise r-process elements whose radioactive decay powers a red, week-long transient. Its luminosity would imply substantial neutron-rich ejecta and identify mergers as a site of heavy-element production.",
+     "text": "Kilonovae complete the merger picture, as GW170817 showed in 2017. Neutron-rich ejecta from a merger synthesise r-process elements whose radioactive decay powers a red, week-long transient; lanthanide-rich ejecta are highly opaque, which reddens and prolongs the emission. The observed luminosity implied substantial neutron-rich ejecta and identified mergers as a site of heavy-element production.",
      "claimIds": [
       "C08"
      ],
      "sourceRefs": [
       {
-       "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
       }
      ]
     },
@@ -219,19 +243,23 @@
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     },
     {
-     "text": "Off-axis viewing changes everything. An off-axis merger burst would be intrinsically faint in gamma rays because its jet points away from Earth, yet its afterglow could rise for months as the jet decelerates into view. Structured jets, with energy falling away from the axis, can explain both on- and off-axis events.",
+     "text": "Off-axis viewing changes everything, and GW170817 was the observed case. Its gamma-ray emission was intrinsically faint because the jet pointed away from Earth, yet its afterglow rose for months as the jet decelerated into view. Structured jets, with energy falling away from the axis, can explain both on- and off-axis events.",
      "claimIds": [
       "C10"
      ],
      "sourceRefs": [
       {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+      },
+      {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     }
@@ -242,50 +270,56 @@
    "title": "Limits and frontier",
    "bullets": [
     {
-     "text": "Environments differ measurably. Long-burst afterglows often imply wind-like density profiles around massive stars; short-burst afterglows imply uniform low-density media. Fitting density profile from afterglow closure relations tests progenitor expectations independently of host-galaxy arguments or offset statistics, which carry their own selection effects and small-number uncertainties in practice.",
+     "text": "Environments differ measurably. Long-burst afterglows often imply wind-like density profiles around massive stars; short-burst afterglows imply uniform low-density media. Fitting density profile from afterglow closure relations, the predicted links between temporal and spectral decay slopes for a given environment, tests progenitor expectations independently of host-galaxy arguments or offset statistics, which carry their own selection effects and small-number uncertainties in practice.",
      "claimIds": [
+      "C12",
       "C09"
      ],
      "sourceRefs": [
       {
-       "sourceId": "draine-ism",
-       "locator": "ch. on shocks in the interstellar medium"
+       "sourceId": "longair-high-energy-3e",
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     },
     {
-     "text": "Ultra-long bursts, lasting thousands of seconds, stretch the collapsar model toward blue-supergiant progenitors or magnetar engines. A central magnetar, spinning down, can power both prompt emission and X-ray plateaus in afterglows; distinguishing magnetar from black hole engines uses plateau luminosity and duration limits.",
+     "text": "Duration alone does not fix the progenitor. Ultra-long bursts, lasting thousands of seconds, stretch the collapsar model toward blue-supergiant progenitors or magnetar engines, a magnetar being a highly magnetised neutron star whose spin-down can power prompt emission and X-ray plateaus. Conversely, the long-duration bursts GRB 211211A (2021) and GRB 230307A (2023) showed kilonova evidence for a merger origin despite lasting tens of seconds, so classification needs hosts, supernova or kilonova signatures, and offsets, not duration alone.",
      "claimIds": [
-      "C01"
+      "C11",
+      "C02"
      ],
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
+      },
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
       }
      ]
     },
     {
      "text": "Bursts probe the distant universe. Their luminosity makes them visible beyond redshift 8, where afterglow spectra sample intergalactic gas and host galaxies too faint to see directly. Selection effects are severe, but each high-redshift burst is a backlight no other transient provides.",
      "claimIds": [
-      "C01"
+      "C11"
      ],
      "sourceRefs": [
       {
-       "sourceId": "carroll-ostlie-2e",
-       "locator": "ch. on gamma-ray bursts"
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
       }
      ]
     },
     {
      "text": "Frontier questions are jet composition, engine identity, and the full diversity of relativistic transients between bursts, kilonovae, and fast X-ray transients. Wide-field monitors plus rapid follow-up, not single spectacular events, will decide how unified the picture really is across classes.",
      "claimIds": [
-      "C03"
+      "C11"
      ],
      "sourceRefs": [
       {
        "sourceId": "longair-high-energy-3e",
-       "locator": "ch. on gamma-ray bursts and relativistic outflows"
+       "locator": "§22.7, Gamma-ray bursts"
       }
      ]
     }
@@ -304,32 +338,32 @@
    "id": "d2",
    "title": "Afterglow light curve with jet break",
    "kind": "plot",
-   "spec": "Log-log plot: x = time 1 to 10^7 s, y = flux arbitrary units. Power-law decay slope -1 steepening to -2.2 after jet break at 10^5 s, same break in X-ray, optical, radio series offset vertically; mark prompt phase before about 10 s.",
-   "alt": "An achromatic steepening marks the jet edge entering view and measures opening angle."
+   "spec": "Illustrative, not data: log-log plot, x = time 1 to 10^7 s, y = flux arbitrary units. Power-law decay slope -1 steepening to -2.2 after jet break at 10^5 s, same break in X-ray, optical, radio series offset vertically; mark prompt phase before about 10 s.",
+   "alt": "Illustrative light curve: an achromatic steepening marks the jet edge entering view and measures opening angle."
   }
  ],
  "practice": {
   "title": "Beaming-corrected burst energy",
-  "prompt": "A burst has gamma-ray fluence S = 1.0 x 10^-5 erg/cm^2 at luminosity distance d = 1.0 Gpc (3.086 x 10^27 cm), and jet half-angle theta = 0.10 rad. Compute the beaming-corrected energy E_true = 4 pi d^2 S x (theta^2/2) in erg.",
+  "prompt": "A burst has gamma-ray fluence S = 1.0 x 10^-5 erg/cm^2 at luminosity distance d = 1.0 Gpc (3.086 x 10^27 cm), corresponding to redshift z = 0.20, and jet half-angle theta = 0.10 rad. Compute the beaming-corrected energy E_true = [4 pi d^2 S/(1+z)] x (theta^2/2) in erg.",
   "checker": {
    "type": "numeric",
-   "expected": 6e+48,
-   "tolerance": 6e+47,
+   "expected": 5e+48,
+   "tolerance": 5e+47,
    "unit": "erg"
   },
   "rubric": [
-   "Computes isotropic-equivalent energy near 1.2 x 10^51 erg",
+   "Computes isotropic-equivalent energy near 1.0 x 10^51 erg, including the 1/(1+z) fluence correction",
    "Applies beaming factor 0.005",
-   "Obtains E_true near 6 x 10^48 erg",
+   "Obtains E_true near 5 x 10^48 erg",
    "States the small-angle approximation"
   ],
-  "solution": "E_iso = 4 pi (3.086 x 10^27)^2 x 10^-5 = 1.2 x 10^51 erg. Beaming factor theta^2/2 = 0.005. E_true = 6.0 x 10^48 erg in gamma rays; kinetic energy in the afterglow would add to the total jet budget."
+  "solution": "E_iso = 4 pi (3.086 x 10^27)^2 x 10^-5 / 1.20 = 1.0 x 10^51 erg; the 1/(1+z) factor corrects the observed fluence for photon energy loss and arrival-rate stretching. Beaming factor theta^2/2 = 0.005. E_true = 5.0 x 10^48 erg in gamma rays; kinetic energy in the afterglow would add to the total jet budget."
  },
  "cards": [
   {
    "id": "k1",
    "front": "Long versus short burst progenitors?",
-   "back": "Massive-star core collapse versus compact-object mergers.",
+   "back": "Massive-star core collapse versus compact-object mergers, the latter confirmed by GW170817 in 2017.",
    "claimIds": [
     "C01",
     "C02"
@@ -337,7 +371,11 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "locator": "§22.7, Gamma-ray bursts"
+    },
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
     }
    ]
   },
@@ -351,7 +389,7 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   },
@@ -365,7 +403,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on gamma-ray bursts"
+     "locator": "§15.4, Gamma-Ray Bursts"
     }
    ]
   },
@@ -379,7 +417,7 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   },
@@ -393,7 +431,7 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   },
@@ -406,8 +444,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
     }
    ]
   },
@@ -421,21 +459,21 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   },
   {
    "id": "k8",
    "front": "Off-axis burst signature?",
-   "back": "Faint prompt emission, afterglow rising for months as jet decelerates.",
+   "back": "Faint prompt emission, afterglow rising for months as the jet decelerates, as in GW170817.",
    "claimIds": [
     "C10"
    ],
    "sourceRefs": [
     {
-     "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
     }
    ]
   },
@@ -448,8 +486,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on gamma-ray bursts"
+     "sourceId": "longair-high-energy-3e",
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   },
@@ -463,7 +501,35 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "locator": "§22.7, Gamma-ray bursts"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "front": "Why is duration alone not a progenitor classification?",
+   "back": "Ultra-long bursts stretch collapsar models, and long-duration GRB 211211A and GRB 230307A showed kilonova merger signatures; high-redshift bursts beyond z = 8 probe the early universe.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "front": "What do afterglow density profiles test?",
+   "back": "Wind-like profiles around massive stars versus uniform low-density media for mergers, via closure relations.",
+   "claimIds": [
+    "C12"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   }
@@ -486,7 +552,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on gamma-ray bursts"
+     "locator": "§15.4, Gamma-Ray Bursts"
     }
    ]
   },
@@ -507,7 +573,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on gamma-ray bursts"
+     "locator": "§15.4, Gamma-Ray Bursts"
     }
    ]
   },
@@ -528,7 +594,7 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   },
@@ -549,28 +615,28 @@
    "sourceRefs": [
     {
      "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   },
   {
    "id": "q5",
-   "question": "A short burst with a kilonova would indicate it came from:",
+   "question": "A short burst arriving with a gravitational-wave merger signal and a red, week-long transient indicates it came from:",
    "options": [
     "collapsing massive stars in spiral arms",
     "accreting white dwarfs near the limit",
-    "merging neutron stars with kilonova ejecta",
+    "merging neutron stars with neutron-rich ejecta",
     "magnetars in nearby star-forming regions"
    ],
    "answerIndex": 2,
-   "explanation": "Kilonova ejecta are the merger signature.",
+   "explanation": "That combination, observed for GW170817 in 2017, is the merger signature.",
    "claimIds": [
     "C02"
    ],
    "sourceRefs": [
     {
-     "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
     }
    ]
   },
@@ -590,8 +656,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "longair-high-energy-3e",
-     "locator": "ch. on gamma-ray bursts and relativistic outflows"
+     "sourceId": "openstax-astronomy-2e",
+     "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
     }
    ]
   },
@@ -612,7 +678,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "ch. on gamma-ray bursts"
+     "locator": "§15.4, Gamma-Ray Bursts"
     }
    ]
   },
@@ -628,12 +694,12 @@
    "answerIndex": 3,
    "explanation": "Massive-star winds imprint r^-2 density profiles.",
    "claimIds": [
-    "C09"
+    "C12"
    ],
    "sourceRefs": [
     {
-     "sourceId": "draine-ism",
-     "locator": "ch. on shocks in the interstellar medium"
+     "sourceId": "longair-high-energy-3e",
+     "locator": "§22.7, Gamma-ray bursts"
     }
    ]
   }
@@ -713,9 +779,7 @@
    "cardIds": [
     "k9"
    ],
-   "quizIds": [
-    "q8"
-   ]
+   "quizIds": []
   },
   {
    "claimId": "C10",
@@ -725,33 +789,59 @@
    "quizIds": [
     "q7"
    ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k11"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C12",
+   "cardIds": [
+    "k12"
+   ],
+   "quizIds": [
+    "q8"
+   ]
   }
  ],
  "sources": [
   {
    "sourceId": "longair-high-energy-3e",
-   "note": "High-energy burst physics and afterglows."
+   "note": "§22.7 gamma-ray bursts: classification, energetics, afterglows and jet breaks."
   },
   {
    "sourceId": "carroll-ostlie-2e",
-   "note": "Undergraduate burst classification and energetics."
+   "note": "§15.4 gamma-ray bursts: undergraduate classification and energetics."
+  },
+  {
+   "sourceId": "openstax-astronomy-2e",
+   "note": "§23.7: GW170817, GRB 170817A, kilonova and bursts as early-universe probes."
   },
   {
    "sourceId": "rybicki-lightman",
-   "note": "Radiation mechanisms in relativistic shocks."
-  },
-  {
-   "sourceId": "draine-ism",
-   "note": "External shock and afterglow environment."
+   "note": "Ch. 6 synchrotron radiation physics underlying afterglow emission."
   }
  ],
  "datedFacts": [
   {
-   "fact": "Long/short burst classes and beaming-corrected energetics as established phenomenology; merger confirmation stated as a test, not a dated result",
-   "asOf": "2026-12-31",
-   "sourceId": "longair-high-energy-3e"
+   "fact": "GW170817, a binary neutron-star merger, arrived with short burst GRB 170817A and a kilonova, confirming the short-burst merger channel; its off-axis afterglow rose for months",
+   "asOf": "2017-08-17",
+   "sourceId": "openstax-astronomy-2e"
+  },
+  {
+   "fact": "Bursts are visible beyond redshift 8, e.g. GRB 090423 at z = 8.2",
+   "asOf": "2009",
+   "sourceId": "openstax-astronomy-2e"
+  },
+  {
+   "fact": "Long-duration GRB 211211A showed kilonova evidence for a merger origin, so duration alone does not fix progenitor class",
+   "asOf": "2021",
+   "sourceId": "openstax-astronomy-2e"
   }
  ],
  "code": null,
- "codeNaReason": "Diagram-only unit in the registry (D): beaming and energetics calculations are worked examples; no runnable code is required for this tier."
+ "codeNaReason": "Beaming and energetics are worked as a calculation in the practice item; the diagrams carry the geometry and light-curve shape."
 }

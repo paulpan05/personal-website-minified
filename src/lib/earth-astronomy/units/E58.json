@@ -15,12 +15,12 @@
  "entry": {
   "invitation": "The Arctic is warming faster than the rest of the planet, and its ice and frozen soil are both victims and amplifiers. Understanding the feedbacks separates a regional change from a global driver.",
   "whyItMatters": "Cryosphere feedbacks are central to Arctic amplification, carbon budgets, and northern community infrastructure. Sea-ice loss is among the clearest observed climate signals; permafrost carbon release is among the largest uncertainties.",
-  "shortAnswer": "Sea ice forms when ocean surface water freezes, growing by conduction of heat through the ice to cold air, thickening roughly with the square root of freezing degree-days and rarely exceeding a few metres. It insulates the relatively warm ocean from frigid winter air and, with snow on top, reflects most incoming solar radiation in spring. When ice retreats earlier and thinner, dark ocean absorbs summer sunlight, warms, and delays autumn freeze-up: the ice-albedo feedback that helps the Arctic warm several times faster than the global average. Antarctic sea ice behaves differently, ringed around a continent, wind-driven, and showing no comparable long-term decline through the IPCC AR6 assessment period to 2020, despite sharp low-extent years since, a contrast that tests understanding of ocean circulation and winds. On land, permafrost, ground frozen for at least two years, underlies roughly 15 million square kilometres of northern land and stores about one and a half to twice the carbon currently in the atmosphere. Seasonal thaw of the active layer deepens as climate warms, and where ice-rich ground thaws, thermokarst collapse, lakes, and erosion release carbon dioxide and methane. The rate and form of that release, gradual or abrupt, is a major open term in the carbon budget.",
+  "shortAnswer": "Sea ice forms when ocean surface water freezes, growing by conduction of heat through the ice to cold air, thickening roughly with the square root of freezing degree-days (the accumulated number of degrees below freezing, summed over days) and rarely exceeding a few metres. It insulates the relatively warm ocean from frigid winter air and, with snow on top, reflects most incoming solar radiation in spring. When ice retreats earlier and thinner, dark ocean absorbs summer sunlight, warms, and delays autumn freeze-up: the ice-albedo feedback that helps the Arctic warm several times faster than the global average. Antarctic sea ice behaves differently, ringed around a continent, wind-driven, and showing no comparable long-term decline through the IPCC AR6 assessment period to 2020, despite sharp low-extent years since, a contrast that tests understanding of ocean circulation and winds. On land, permafrost, ground frozen for at least two years, underlies roughly 15 million square kilometres of northern land and stores about one and a half to twice the carbon currently in the atmosphere. Seasonal thaw of the active layer deepens as climate warms, and where ice-rich ground thaws, thermokarst collapse, lakes, and erosion release carbon dioxide and methane. The rate and form of that release, gradual or abrupt, is a major open term in the carbon budget.",
   "canSay": [
    "Sea-ice growth is conduction-limited and thickness scales with freezing degree-days.",
    "Ice-albedo feedback amplifies Arctic warming as dark ocean replaces reflective ice.",
    "Permafrost carbon stock is about one and a half to twice the atmospheric carbon stock.",
-   "Thaw releases carbon as carbon dioxide or methane depending on wetness and oxygen."
+   "Thaw releases carbon dioxide, and waterlogged oxygen-poor thaw also produces methane, which warms more per molecule near-term."
   ],
   "shouldNotClaim": [
    "That Arctic and Antarctic sea ice must change identically.",
@@ -68,7 +68,7 @@
   },
   {
    "id": "C10",
-   "claim": "Aerobic thaw releases carbon dioxide; waterlogged anaerobic thaw releases methane."
+   "claim": "Aerobic thaw releases carbon dioxide; waterlogged anaerobic thaw also produces methane, the gas distinctive to oxygen-poor decomposition."
   },
   {
    "id": "C11",
@@ -91,8 +91,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "cuffey-paterson-glaciers-4e",
-       "locator": "ch. on sea ice growth"
+       "sourceId": "talley-oceanography-6e",
+       "locator": "§3.9, Ice in the Sea; §12.7, Sea Ice in the Arctic"
       }
      ]
     },
@@ -104,19 +104,23 @@
      "sourceRefs": [
       {
        "sourceId": "talley-oceanography-6e",
-       "locator": "ch. on polar oceans and sea ice"
+       "locator": "§3.9, Ice in the Sea; ch. 12, Arctic Ocean and Nordic Seas; ch. 13, Southern Ocean"
       }
      ]
     },
     {
-     "text": "Snow-covered sea ice reflects seventy to eighty-five percent of solar radiation; open ocean absorbs over ninety percent. Earlier melt and thinner ice therefore increase summer ocean heat uptake, which delays freeze-up and thins next winter ice, a positive ice-albedo feedback. IPCC assessments identify this, with lapse-rate and Planck feedbacks, among causes of Arctic amplification several times the global warming rate.",
+     "text": "Snow-covered sea ice reflects seventy to eighty-five percent of solar radiation; open ocean absorbs over ninety percent. Earlier melt and thinner ice therefore increase summer ocean heat uptake, which delays freeze-up and thins next winter ice, a positive ice-albedo feedback. IPCC assessments identify this, together with the lapse-rate feedback (warming concentrated near the Arctic surface rather than spread through the air column) and the weaker Planck response in cold air (a cold surface must warm more than a warm one to emit the same extra infrared radiation), among causes of Arctic amplification several times the global warming rate.",
      "claimIds": [
       "C03"
      ],
      "sourceRefs": [
       {
        "sourceId": "ipcc-ar6",
-       "locator": "WG1 ch. 9, Arctic amplification and sea ice"
+       "locator": "WG1 ch. 7, climate feedbacks"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. 9, Arctic sea ice"
       }
      ]
     },
@@ -127,8 +131,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "nsidc",
-       "locator": "sea ice and climate records, topic: insulation and leads"
+       "sourceId": "talley-oceanography-6e",
+       "locator": "§3.9, Ice in the Sea; §12.7, Sea Ice in the Arctic"
       }
      ]
     }
@@ -139,7 +143,7 @@
    "title": "Evidence: observed Arctic and Antarctic change",
    "bullets": [
     {
-     "text": "Passive microwave satellites have mapped sea-ice extent since 1979. Arctic September extent, at the annual minimum, has declined by roughly thirteen percent per decade relative to the 1981 to 2010 average in NSIDC records, and multiyear thick ice has shrunk as a fraction of the pack. Winter maximum extent declines more slowly because cold air still freezes the surface each year.",
+     "text": "Passive microwave satellites have mapped sea-ice extent since 1979. Arctic September extent, at the annual minimum, has declined by roughly twelve percent per decade (12.1 percent for 1979–2024) relative to the 1981 to 2010 average in NSIDC records, and multiyear thick ice has shrunk as a fraction of the pack. Winter maximum extent declines more slowly because cold air still freezes the surface each year.",
      "claimIds": [
       "C04"
      ],
@@ -169,8 +173,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "nsidc",
-       "locator": "permafrost and active-layer monitoring"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. 9, permafrost and active layer"
       }
      ]
     },
@@ -199,8 +203,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "cuffey-paterson-glaciers-4e",
-       "locator": "ch. on permafrost thermal regime"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. 9, permafrost and active layer"
       }
      ]
     },
@@ -235,8 +239,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "nsidc",
-       "locator": "snow and permafrost interaction records"
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 ch. 9, snow cover and permafrost"
       }
      ]
     }
@@ -247,7 +251,7 @@
    "title": "Limits and open questions",
    "bullets": [
     {
-     "text": "How soon the Arctic Ocean becomes seasonally ice-free in September depends on emissions and internal variability; IPCC assessments find likely ice-free Septembers before mid-century under higher warming, with individual years occurring earlier by chance. Thickness and multiyear ice loss precondition the system. The first ice-free year will be a weather event on a thinning trend, not a sudden regime flip.",
+     "text": "How soon the Arctic Ocean becomes seasonally ice-free in September depends on emissions and internal variability. IPCC AR6 finds the Arctic likely to be practically ice-free in September — a September mean sea-ice area below 1 million square kilometres — at least once before 2050 under all five assessed scenarios, and more often at higher warming. Thickness and multiyear ice loss precondition the system. The first such September will be a weather event on a thinning trend, not a sudden regime flip.",
      "claimIds": [
       "C04"
      ],
@@ -289,8 +293,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "nsidc",
-       "locator": "permafrost thaw impacts documentation"
+       "sourceId": "ipcc-ar6",
+       "locator": "Synthesis Report (2023); WG1 ch. 9, permafrost thaw"
       }
      ]
     }
@@ -302,15 +306,15 @@
    "id": "d1",
    "title": "Seasonal sea-ice extent, both poles",
    "kind": "plot",
-   "spec": "Month 1-12 x-axis, extent million km2 y-axis 0-20: schematic monthly climatology curves, Arctic maximum about 15 in March and minimum about 6.5 in September for 1981-2010, with recent September values near 4.5-5 marked; Antarctic opposite phase, maximum about 18 in September, minimum about 3 in February. Schematic seasonal shape from NSIDC records, not a single named year.",
+   "spec": "Month 1-12 x-axis, extent million km2 y-axis 0-20: schematic monthly climatology curves, Arctic maximum about 15 in March and minimum about 6.5 in September for 1981-2010, with September monthly means for 2015–2024, about 4.0–5.0 million km2, marked as a band; Antarctic opposite phase, maximum about 18 in September, minimum about 3 in February. Schematic seasonal shape from NSIDC records, not a single named year.",
    "alt": "The poles are out of phase and behaving differently; Arctic September decline is the clear signal."
   },
   {
    "id": "d2",
-   "title": "Permafrost profile and active layer",
+   "title": "Illustrative permafrost profile and active layer",
    "kind": "profile",
-   "spec": "Depth 0-30 m vertical, temperature -8 to 4 C horizontal: summer profile crossing 0 C at 1.2 m active layer, winter profile, permafrost below with warming trend dashed, zero annual amplitude depth near 15 m; annotate that most permafrost carbon sits in the upper metres, with a deep tail in ice-rich deposits.",
-   "alt": "Seasonal thaw deepens into carbon-rich frozen ground as climate warms."
+   "spec": "Illustrative profile for a hypothetical site (values chosen for illustration, not measurements from a named location). Depth 0-30 m vertical, temperature -8 to 4 C horizontal: summer profile crossing 0 C at 1.2 m active layer, winter profile, permafrost below with warming trend dashed, zero annual amplitude depth near 15 m; annotate that most permafrost carbon sits in the upper metres, with a deep tail in ice-rich deposits.",
+   "alt": "Illustrative profile: seasonal thaw deepens into carbon-rich frozen ground as climate warms."
   }
  ],
  "code": {
@@ -347,8 +351,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "cuffey-paterson-glaciers-4e",
-     "locator": "ch. on sea ice growth and insulation"
+     "sourceId": "talley-oceanography-6e",
+     "locator": "§3.9, Ice in the Sea; §12.7, Sea Ice in the Arctic"
     }
    ]
   },
@@ -362,7 +366,7 @@
    "sourceRefs": [
     {
      "sourceId": "talley-oceanography-6e",
-     "locator": "ch. on polar oceans and sea ice"
+     "locator": "§3.9, Ice in the Sea; ch. 12, Arctic Ocean and Nordic Seas; ch. 13, Southern Ocean"
     }
    ]
   },
@@ -376,14 +380,18 @@
    "sourceRefs": [
     {
      "sourceId": "ipcc-ar6",
-     "locator": "WG1 ch. 9, Arctic amplification and sea ice"
+     "locator": "WG1 ch. 7, climate feedbacks"
+    },
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 ch. 9, Arctic sea ice"
     }
    ]
   },
   {
    "id": "k4",
    "front": "Arctic September extent trend in satellite era?",
-   "back": "Decline near thirteen percent per decade relative to the 1981-2010 average, with multiyear ice shrinking; NSIDC satellite records since 1979.",
+   "back": "Decline near twelve percent per decade (12.1 percent, 1979–2024) relative to the 1981-2010 average, with multiyear ice shrinking; NSIDC satellite records since 1979.",
    "claimIds": [
     "C04"
    ],
@@ -418,8 +426,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "nsidc",
-     "locator": "permafrost and active-layer monitoring"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 ch. 9, permafrost and active layer"
     }
    ]
   },
@@ -440,7 +448,7 @@
   {
    "id": "k8",
    "front": "Carbon dioxide versus methane from thaw?",
-   "back": "Aerobic drained thaw emits mainly CO₂; waterlogged anaerobic thaw emits methane, stronger per molecule near-term.",
+   "back": "Aerobic drained thaw emits mainly CO₂. Waterlogged anaerobic thaw emits CO₂ and methane; methane is the gas distinctive to oxygen-poor decomposition and is stronger per molecule near-term, though smaller in carbon mass.",
    "claimIds": [
     "C10"
    ],
@@ -474,8 +482,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "nsidc",
-     "locator": "snow and permafrost interaction records"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 ch. 9, snow cover and permafrost"
     }
    ]
   }
@@ -497,8 +505,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "cuffey-paterson-glaciers-4e",
-     "locator": "ch. on sea ice growth"
+     "sourceId": "talley-oceanography-6e",
+     "locator": "§3.9, Ice in the Sea"
     }
    ]
   },
@@ -519,7 +527,11 @@
    "sourceRefs": [
     {
      "sourceId": "ipcc-ar6",
-     "locator": "WG1 ch. 9, Arctic amplification and sea ice"
+     "locator": "WG1 ch. 7, climate feedbacks"
+    },
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 ch. 9, Arctic sea ice"
     }
    ]
   },
@@ -529,11 +541,11 @@
    "options": [
     "Increased steadily in every decade",
     "Stayed constant within measurement error",
-    "Declined roughly 13 percent per decade",
+    "Declined roughly 12 percent per decade",
     "Fell to zero in most recent summers"
    ],
    "answerIndex": 2,
-   "explanation": "NSIDC records show strong September decline.",
+   "explanation": "NSIDC records show a September decline of 12.1 percent per decade for 1979–2024, relative to the 1981–2010 average.",
    "claimIds": [
     "C04"
    ],
@@ -581,8 +593,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "nsidc",
-     "locator": "permafrost and active-layer monitoring"
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 ch. 9, permafrost and active layer"
     }
    ]
   },
@@ -609,7 +621,7 @@
   },
   {
    "id": "q7",
-   "question": "Waterlogged anaerobic thaw releases carbon mainly as:",
+   "question": "Which gas is distinctively produced by waterlogged, oxygen-poor (anaerobic) thaw, and dominates its near-term warming per molecule?",
    "options": [
     "Carbon dioxide gas",
     "Methane gas",
@@ -617,7 +629,7 @@
     "Dissolved carbonate only"
    ],
    "answerIndex": 1,
-   "explanation": "Oxygen-poor decomposition produces methane.",
+   "explanation": "Anaerobic decomposition releases both CO₂ and methane; methane is the distinctive product and the stronger near-term warmer per molecule, though it is the smaller share by carbon mass.",
    "claimIds": [
     "C10"
    ],
@@ -755,24 +767,20 @@
  "sources": [
   {
    "sourceId": "nsidc",
-   "note": "Sea-ice and permafrost records"
+   "note": "Arctic and Antarctic sea-ice extent records"
   },
   {
    "sourceId": "ipcc-ar6",
    "note": "Feedback and carbon assessment"
   },
   {
-   "sourceId": "cuffey-paterson-glaciers-4e",
-   "note": "Sea ice and permafrost physics"
-  },
-  {
    "sourceId": "talley-oceanography-6e",
-   "note": "Polar ocean and brine rejection"
+   "note": "Sea-ice physics, brine rejection, and polar oceans"
   }
  ],
  "datedFacts": [
   {
-   "fact": "Arctic September sea-ice extent decline about 13 percent per decade relative to the 1981-2010 average",
+   "fact": "Arctic September sea-ice extent decline about 12.1 percent per decade relative to the 1981-2010 average",
    "asOf": "satellite record 1979-2024, NSIDC",
    "sourceId": "nsidc"
   },
@@ -784,6 +792,11 @@
   {
    "fact": "Northern permafrost soils store an estimated 1,400-1,600 Gt carbon",
    "asOf": "assessed in IPCC AR6 WG1 (2021), ch. 5",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Arctic likely practically ice-free in September (September mean sea-ice area below 1 million km2) at least once before 2050 under all five assessed scenarios, more often at higher warming",
+   "asOf": "assessed in IPCC AR6 WG1 (2021), ch. 9",
    "sourceId": "ipcc-ar6"
   }
  ]

@@ -15,7 +15,7 @@
  "entry": {
   "invitation": "A bigger telescope gathers more light, but faint-object astronomy is a fight against noise, not just darkness.",
   "whyItMatters": "Every observation proposal, survey design, and non-detection claim rests on a noise budget. Getting it right separates a detection from a wish.",
-  "shortAnswer": "A telescope collects photons at a rate proportional to its collecting area and the source flux, reduced by atmospheric transmission, mirror reflectivity, instrument throughput, and detector quantum efficiency. Those source photons arrive randomly, so counting them carries Poisson noise equal to the square root of the count. The sky itself glows, from airglow, zodiacal light, and thermal emission, adding background photons in every pixel whose Poisson noise often dominates for faint sources. Detectors add read noise per pixel per readout and dark current that grows with exposure time and temperature. Signal-to-noise ratio is source counts divided by the square root of all variance terms: source, sky, dark, and read noise squared summed over pixels. In the background-limited regime signal-to-noise grows as telescope diameter times square root of exposure time; 2× the diameter equals 4× the exposure time. Resolution, field of view, and spectral coverage trade against sensitivity, so instrument design is budget allocation under physics constraints.",
+  "shortAnswer": "A telescope collects photons at a rate proportional to its collecting area and the source flux, reduced by atmospheric transmission, mirror reflectivity, instrument throughput, and detector quantum efficiency. Those source photons arrive randomly, so counting them carries Poisson noise equal to the square root of the count. The sky itself glows, from airglow, zodiacal light (sunlight scattered by interplanetary dust), and thermal emission, adding background photons in every pixel whose Poisson noise often dominates for faint sources. Detectors add read noise per pixel per readout and dark current that grows with exposure time and temperature. Signal-to-noise ratio is source counts divided by the square root of all variance terms: source, sky, dark, and read noise squared summed over pixels. In the background-limited regime signal-to-noise grows as telescope diameter times square root of exposure time; 2× the diameter equals 4× the exposure time. Resolution, field of view, and spectral coverage trade against sensitivity, so instrument design is budget allocation under physics constraints.",
   "canSay": [
    "Signal counts scale with area, throughput, quantum efficiency, time.",
    "Poisson noise is square root of counts for source and sky alike.",
@@ -88,7 +88,7 @@
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     },
@@ -100,7 +100,7 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-peterson",
-       "locator": "telescopes, detectors and observing budgets"
+       "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
       }
      ]
     },
@@ -112,7 +112,7 @@
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     },
@@ -125,11 +125,11 @@
      "sourceRefs": [
       {
        "sourceId": "openstax-astronomy-2e",
-       "locator": "astronomical instruments: telescopes and detectors"
+       "locator": "Ch. 6, Astronomical Instruments (§6.3, Visible-Light Detectors and Instruments)"
       },
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     }
@@ -147,7 +147,7 @@
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     },
@@ -159,31 +159,31 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-peterson",
-       "locator": "telescopes, detectors and observing budgets"
+       "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
       }
      ]
     },
     {
-     "text": "Survey speed scales with etendue, area times field of view. Wide-field cameras on modest apertures map sky faster than narrow-field giants for bright sources, while depth per pointing favours aperture. Survey design therefore optimizes different products: area rate versus limiting magnitude, with cadence and filter choices set by the science question.",
+     "text": "Survey speed scales with etendue, area times field of view. Wide-field cameras on modest apertures map sky faster than narrow-field giants for bright sources, while depth per pointing favours aperture. For an extended source, focal-plane surface brightness is set by focal ratio, not aperture alone: it scales as the inverse square of the f-number, so a faster (lower f-number) system puts more sky and source light into each pixel of fixed size, at the cost of coarser image scale. Survey design therefore optimizes different products: area rate versus limiting magnitude, with cadence and filter choices set by the science question.",
      "claimIds": [
       "C10"
      ],
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     },
     {
-     "text": "Bright-source precision hits systematics, not photons. Flat-field errors, shutter timing, nonlinearity, and atmospheric scintillation floor single-star photometry near a tenth of a percent from the ground, which is about one millimagnitude, not a separate regime. Differential ensemble methods improve ground results toward that millimagnitude level, while stable space photometry reaches tens of parts per million over suitable timescales. Claims below the demonstrated systematic floor need the budget shown, not just photon counts.",
+     "text": "Bright-source precision hits systematics, not photons. Flat-field errors, shutter timing, nonlinearity, and atmospheric scintillation floor single-star ground-based photometry near a tenth of a percent, about one millimagnitude. Differential ensemble methods, which average many comparison stars, can improve on that single-star floor and reach millimagnitude precision, and below it in favourable cases, while stable space photometry reaches tens of parts per million over suitable timescales. Claims below the demonstrated systematic floor need the budget shown, not just photon counts.",
      "claimIds": [
       "C09"
      ],
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     }
@@ -202,7 +202,7 @@
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     },
@@ -214,7 +214,7 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-peterson",
-       "locator": "telescopes, detectors and observing budgets"
+       "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
       }
      ]
     },
@@ -226,19 +226,20 @@
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     },
     {
-     "text": "Error bars must include calibration uncertainty. Zero-point transfer from standard stars, extinction correction with airmass, and colour terms each add tenths to hundredths of a magnitude. A measurement quoted to millimagnitudes with a zero point known to two hundredths is misreported precision; budgets list random and systematic terms separately.",
+     "text": "Error bars must include calibration uncertainty. The zero point (the magnitude corresponding to a reference count rate) is transferred from standard stars; extinction grows with airmass (the path length through the atmosphere relative to overhead, roughly the secant of zenith angle); and colour terms correct for the mismatch between instrument and standard passbands. Each adds tenths to hundredths of a magnitude if handled carelessly. An exposure-time calculator is this same budget inverted to solve for time, and it is checkable only if it states its assumed seeing, sky brightness, airmass, and end-to-end throughput including quantum efficiency, since each moves the answer directly. A measurement quoted to millimagnitudes with a zero point known to two hundredths is misreported precision; budgets list random and systematic terms separately.",
      "claimIds": [
-      "C09"
+      "C09",
+      "C11"
      ],
      "sourceRefs": [
       {
        "sourceId": "openstax-astronomy-2e",
-       "locator": "astronomical instruments: telescopes and detectors"
+       "locator": "Ch. 6, Astronomical Instruments (§6.3, Visible-Light Detectors and Instruments)"
       }
      ]
     }
@@ -256,11 +257,11 @@
      "sourceRefs": [
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       },
       {
        "sourceId": "ryden-peterson",
-       "locator": "telescopes, detectors and observing budgets"
+       "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
       }
      ]
     },
@@ -272,7 +273,7 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-peterson",
-       "locator": "telescopes, detectors and observing budgets"
+       "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
       }
      ]
     },
@@ -284,7 +285,7 @@
      "sourceRefs": [
       {
        "sourceId": "ryden-peterson",
-       "locator": "telescopes, detectors and observing budgets"
+       "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
       }
      ]
     },
@@ -297,11 +298,11 @@
      "sourceRefs": [
       {
        "sourceId": "openstax-astronomy-2e",
-       "locator": "astronomical instruments: telescopes and detectors"
+       "locator": "Ch. 6, Astronomical Instruments (§6.3, Visible-Light Detectors and Instruments)"
       },
       {
        "sourceId": "carroll-ostlie-2e",
-       "locator": "telescopes and detectors: sensitivity and noise"
+       "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
       }
      ]
     }
@@ -313,14 +314,14 @@
    "id": "d1",
    "title": "SNR growth by regime",
    "kind": "plot",
-   "spec": "Log-log x exposure time s 1-1e4, y SNR; curves source-limited sqrt, background-limited sqrt lower, read-noise-limited linear early then bending; mark SNR=5 detection line.",
+   "spec": "Illustrative log-log plot, x exposure time 1-1e4 s, y SNR 1-2000, for stated rates source 100 e/s and sky 200 e/s in the aperture, 25 pixels, read noise 3 e/pixel, dark 0.01 e/s/pixel. Curves: source-limited SNR = sqrt(100t); background-limited SNR = 100t/sqrt(200t) = 7.1 sqrt(t); full budget SNR = 100t/sqrt(300t + 0.25t + 225), which is read-noise-limited and near-linear (about 6.7t) at short times, then bends to the background-limited slope. Mark SNR = 5 detection line and label the rates as illustrative.",
    "alt": "Which noise dominates decides how exposure time buys sensitivity."
   },
   {
    "id": "d2",
    "title": "Noise variance budget bars",
    "kind": "budget",
-   "spec": "Stacked variance bars for bright, faint, very faint source: source, sky, dark, read-noise components in electrons squared with totals labelled.",
+   "spec": "Illustrative stacked variance bars at 60 s exposure, sky 200 e/s in the aperture (B = 12,000 e), dark variance 15 e^2 (0.01 e/s/pixel x 25 pixels x 60 s), read-noise variance 225 e^2 (25 pixels x (3 e)^2), for three source rates: bright 10,000 e/s (S = 600,000 e, total variance 612,240 e^2), faint 100 e/s (S = 6,000 e, total 18,240 e^2), very faint 10 e/s (S = 600 e, total 12,840 e^2). Stack source, sky, dark and read-noise components in electrons squared, label each component value and each total, use separate panels or a broken/log annotation so the faint bars remain legible, and label the rates illustrative.",
    "alt": "Faint-source budgets are usually sky-dominated; bright ones source-dominated."
   }
  ],
@@ -353,7 +354,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -367,7 +368,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-peterson",
-     "locator": "telescopes, detectors and observing budgets"
+     "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
     }
    ]
   },
@@ -381,7 +382,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -396,7 +397,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -410,7 +411,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-peterson",
-     "locator": "telescopes, detectors and observing budgets"
+     "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
     }
    ]
   },
@@ -424,7 +425,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -438,7 +439,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -453,7 +454,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -467,7 +468,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -481,7 +482,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-peterson",
-     "locator": "telescopes, detectors and observing budgets"
+     "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
     }
    ]
   }
@@ -504,7 +505,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-peterson",
-     "locator": "telescopes, detectors and observing budgets"
+     "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
     }
    ]
   },
@@ -525,7 +526,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -546,7 +547,7 @@
    "sourceRefs": [
     {
      "sourceId": "openstax-astronomy-2e",
-     "locator": "astronomical instruments: telescopes and detectors"
+     "locator": "Ch. 6, Astronomical Instruments (§6.3, Visible-Light Detectors and Instruments)"
     }
    ]
   },
@@ -567,7 +568,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -588,7 +589,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-peterson",
-     "locator": "telescopes, detectors and observing budgets"
+     "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
     }
    ]
   },
@@ -609,7 +610,7 @@
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   },
@@ -630,7 +631,7 @@
    "sourceRefs": [
     {
      "sourceId": "ryden-peterson",
-     "locator": "telescopes, detectors and observing budgets"
+     "locator": "Ch. 6, Astronomical Detection of Light (§6.4, Astronomical Instruments and Detectors; §6.5, Observations and Photon Counting)"
     }
    ]
   },
@@ -639,19 +640,19 @@
    "question": "A limiting magnitude claim must state:",
    "options": [
     "Target coordinates and the observation date",
-    "Telescope aperture and detector model",
+    "Observatory longitude and dome azimuth",
     "Observer name and proposal identifier",
     "SNR threshold and observing conditions"
    ],
    "answerIndex": 3,
-   "explanation": "Limits depend on SNR, sky, seeing, and aperture.",
+   "explanation": "Limits depend on the SNR threshold together with sky brightness, seeing, airmass, throughput and aperture, so a claim must state the threshold and the observing conditions assumed.",
    "claimIds": [
     "C11"
    ],
    "sourceRefs": [
     {
      "sourceId": "carroll-ostlie-2e",
-     "locator": "telescopes and detectors: sensitivity and noise"
+     "locator": "Ch. 6, Telescopes (§6.2, Optical Telescopes)"
     }
    ]
   }
@@ -768,9 +769,9 @@
  ],
  "datedFacts": [
   {
-   "fact": "Detector quantum efficiency 80–95 percent peak and full well near 10^5 electrons are instrument-era values as of Carroll & Ostlie 2e",
-   "asOf": "2017",
-   "sourceId": "carroll-ostlie-2e"
+   "fact": "Peak CCD quantum efficiencies of order 80-95 percent and full wells near 10^5 electrons are representative modern instrument values, not universal constants; a specific device requires its own measured values",
+   "asOf": "2022",
+   "sourceId": "openstax-astronomy-2e"
   }
  ],
  "code": {

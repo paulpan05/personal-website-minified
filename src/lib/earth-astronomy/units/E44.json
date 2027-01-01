@@ -15,7 +15,7 @@
  "entry": {
   "invitation": "A dune field looks static from a road, yet its crests migrate metres per year and its finest dust can cross an ocean.",
   "whyItMatters": "Deserts cover about a fifth of land, dust links continents to ocean productivity and climate, and ancient dune cross-bedding records vanished wind systems. Wind is also the main sediment transporter where water is scarce or vegetation sparse.",
-  "shortAnswer": "Wind entrains grains when aerodynamic drag and lift overcome weight and cohesion. The threshold friction velocity is lowest for sand near 0.1 millimetres; finer silt and clay are harder to lift directly because cohesion binds them, but saltating sand impacts eject dust into suspension. Sand moves mainly by saltation, bouncing along the surface, plus surface creep of larger grains, while dust finer than about 20 micrometres can travel thousands of kilometres. Deposition builds ripples and dunes whose shape reflects wind direction variability and sand supply: crescentic barchans under unidirectional wind and limited sand, transverse ridges where sand is abundant, linear dunes under bidirectional winds, and star dunes under multidirectional regimes. Dunes migrate as sand erodes from the windward slope and avalanches down the lee slip face at the angle of repose near 34 degrees, preserving large cross-beds. Desert surfaces also form lag pavements, ventifacts, and yardangs where deflation removes fines. Loess, wind-deposited silt, blankets downwind regions and records glacial-age dustiness. Dust supplies iron to oceans, phosphorus to old soils, and nuclei for clouds, while absorbing and scattering sunlight.",
+  "shortAnswer": "Wind entrains grains when aerodynamic drag and lift overcome weight and cohesion. The threshold friction velocity is lowest for sand near 0.1 millimetres; finer silt and clay are harder to lift directly because cohesion binds them, but saltating sand impacts eject dust into suspension. Sand moves mainly by saltation, bouncing along the surface, plus surface creep of larger grains, while dust finer than about 20 micrometres can travel thousands of kilometres. Deposition builds ripples and dunes whose shape reflects wind direction variability and sand supply: crescentic barchans under unidirectional wind and limited sand, transverse ridges where sand is abundant, linear dunes under bidirectional winds, and star dunes under multidirectional regimes. Dunes migrate as sand erodes from the windward slope and avalanches down the lee slip face at the angle of repose near 34 degrees, preserving large cross-beds. Desert surfaces also form pavements, by deflation concentrating a stone lag and/or by dust accumulating beneath surface clasts and lifting them, plus ventifacts and yardangs sculpted by wind abrasion and erosion. Loess, wind-deposited silt, blankets downwind regions and records glacial-age dustiness. Dust supplies iron to oceans, phosphorus to old soils, and nuclei for clouds, while absorbing and scattering sunlight.",
   "canSay": [
    "Explain why threshold velocity is minimum near fine sand size.",
    "Predict dune type from wind regime and sand supply.",
@@ -51,7 +51,7 @@
   },
   {
    "id": "C06",
-   "claim": "Deflation removes fines, leaving lag pavements and sculpting ventifacts and yardangs."
+   "claim": "Desert pavements form by deflation lag concentration and/or dust accumulating beneath surface clasts; ventifacts and yardangs record wind abrasion and erosion."
   },
   {
    "id": "C07",
@@ -76,14 +76,14 @@
    "title": "Mechanisms: entrainment, saltation, suspension",
    "bullets": [
     {
-     "text": "Entrainment begins when drag and lift on a grain overcome its weight and cohesion with neighbours. For quartz-density grains in air, threshold friction velocity reaches a minimum near 0.1 millimetre diameter, roughly 0.2 metres per second friction velocity, corresponding to stronger winds metres above ground.",
+     "text": "Entrainment begins when drag and lift on a grain overcome its weight and cohesion with neighbours. For quartz-density grains in air, threshold friction velocity reaches a minimum near 0.1 millimetre diameter, roughly 0.15 metres per second friction velocity by the formula used in this unit (measured values vary with surface roughness and moisture), corresponding to stronger winds metres above ground.",
      "claimIds": [
       "C01"
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "deserts and wind"
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
@@ -95,7 +95,7 @@
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "deserts and eolian processes"
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
@@ -107,7 +107,7 @@
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "deserts and eolian processes"
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
@@ -119,7 +119,7 @@
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "deserts and eolian processes"
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     }
@@ -136,8 +136,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "dunes and deserts"
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
@@ -148,8 +148,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "dunes and deserts"
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
@@ -160,20 +160,20 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "dunes and deserts"
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
     {
-     "text": "Wind ripples, centimetres high, form by impact creep sorting coarse grains to crests. Their spacing and the coarser grain size on crests distinguish wind ripples from water ripples in ancient deposits, alongside associated dune cross-bedding and adhesion structures.",
+     "text": "Wind ripples, typically millimetres to about a centimetre high with centimetre-to-decimetre spacing, form by impact creep sorting coarse grains to crests. Their spacing and the coarser grain size on crests distinguish wind ripples from water ripples in ancient deposits, alongside associated dune cross-bedding and adhesion structures.",
      "claimIds": [
-      "C05"
+      "C02"
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "dunes and deserts"
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     }
@@ -181,29 +181,29 @@
   },
   {
    "id": "quantitative",
-   "title": "Quantitative reasoning: thresholds and flux",
+   "title": "Surface records and dust flux",
    "bullets": [
     {
-     "text": "Deflation winnows fines from mixed sediment, concentrating a desert pavement of closely packed stones that then armours the surface against further erosion. Ventifacts are stones faceted and polished by sand abrasion; yardangs are streamlined ridges carved in cohesive sediment or rock.",
+     "text": "Desert pavement is a closely packed stone surface that armours the ground against further erosion. It can form as deflation winnows fines and concentrates a lag, and many pavements also grow as wind-blown dust accumulates beneath surface clasts, lifting them and building a fine-grained layer below; the two mechanisms can operate together. Ventifacts are stones faceted and polished by sand abrasion; yardangs are streamlined ridges carved in cohesive sediment or rock.",
      "claimIds": [
       "C06"
      ],
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "desert surfaces and deflation"
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
     {
-     "text": "Desert varnish, a dark iron-manganese coating on stable rock surfaces, accumulates over thousands of years with microbial mediation. Its presence indicates long exposure, though varnish alone does not give a precise numerical age without independent calibration.",
+     "text": "Desert varnish, a dark iron-manganese coating on stable rock surfaces, accumulates over thousands of years; whether microbes mediate its formation, or it is mainly an abiotic chemical deposit, is debated. Its presence indicates long exposure, though varnish alone does not give a precise numerical age without independent calibration.",
      "claimIds": [
       "C09"
      ],
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "desert surfaces and varnish"
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
@@ -215,16 +215,20 @@
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "loess and Quaternary deposits"
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
     {
-     "text": "Dust flux estimates are of order one to two billion tonnes per year globally, with wide uncertainty. Most deposits near source, but the fine fraction reaching remote oceans supplies iron that can limit phytoplankton growth in high-nutrient, low-chlorophyll regions.",
+     "text": "Dust emission estimates span roughly one to five billion tonnes per year globally, depending on the particle size range and method included, with wide uncertainty. Most deposits near source, but the fine fraction reaching remote oceans supplies iron that can limit phytoplankton growth in high-nutrient, low-chlorophyll regions, and dust also supplies phosphorus to old, weathered soils downwind.",
      "claimIds": [
       "C08"
      ],
      "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 6, Short-lived Climate Forcers (aerosols and dust)"
+      },
       {
        "sourceId": "nasa-earthdata",
        "locator": "aerosol and dust satellite products"
@@ -235,7 +239,7 @@
   },
   {
    "id": "limits",
-   "title": "Limits: supply, stabilization, climate links",
+   "title": "Transport sensitivity, stabilization, climate links",
    "bullets": [
     {
      "text": "Atmospheric dust scatters and absorbs sunlight, with sign and magnitude depending on particle composition, altitude, and underlying surface brightness. Dust also serves as ice and cloud condensation nuclei, linking desert emission to precipitation processes downwind.",
@@ -244,20 +248,24 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 6, Short-lived Climate Forcers (aerosols and dust)"
+      },
+      {
        "sourceId": "nasa-earthdata",
        "locator": "aerosol and dust satellite products"
       }
      ]
     },
     {
-     "text": "Sand transport rate rises roughly with the cube of friction velocity above threshold, so brief strong winds dominate annual flux. A 20 percent increase in wind speed raises transport by about 73 percent (1.2 cubed), making dune mobility sensitive to storm frequency and surface moisture.",
+     "text": "Sand transport rate rises roughly with the cube of friction velocity well above threshold, so brief strong winds dominate annual flux. Well above threshold, a 20 percent increase in friction velocity raises transport by about 73 percent (1.2 cubed); near threshold the increase is much larger, because transport depends on the excess over threshold. This makes dune mobility sensitive to storm frequency and surface moisture.",
      "claimIds": [
       "C02"
      ],
      "sourceRefs": [
       {
        "sourceId": "marshak-earth-7e",
-       "locator": "deserts and eolian processes"
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
@@ -268,8 +276,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "deserts, vegetation, and dunes"
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     },
@@ -280,8 +288,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "earle-physical-geology-2e",
-       "locator": "dunes and deserts"
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
       }
      ]
     }
@@ -331,8 +339,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "deserts and wind"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -346,7 +354,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "deserts and eolian processes"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -360,7 +368,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "deserts and eolian processes"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -373,8 +381,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "dunes and deserts"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -387,22 +395,22 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "dunes and deserts"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
   {
    "id": "k6",
    "front": "What is desert pavement?",
-   "back": "A lag of closely packed stones left by deflation, armouring the surface.",
+   "back": "A closely packed stone surface armouring the ground, formed by deflation lag concentration and/or dust accumulating beneath clasts and lifting them.",
    "claimIds": [
     "C06"
    ],
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "desert surfaces and deflation"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -416,14 +424,14 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "loess and Quaternary deposits"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
   {
    "id": "k8",
    "front": "Why does ocean dust matter?",
-   "back": "It supplies iron and other nutrients and affects radiation and clouds.",
+   "back": "It supplies iron to oceans and phosphorus to old soils, and affects radiation and clouds.",
    "claimIds": [
     "C08"
    ],
@@ -444,7 +452,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "desert surfaces and varnish"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -457,8 +465,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "deserts, vegetation, and dunes"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   }
@@ -468,10 +476,10 @@
    "id": "q1",
    "question": "Wind lifts most easily grains of about:",
    "options": [
-    "5 micrometres, because finer is always easier",
+    "5 micrometres, where cohesion is weakest",
     "0.1 mm, between cohesion and weight",
-    "5 millimetres, because heavier grains catch wind",
-    "Any size equally at the same wind speed"
+    "5 millimetres, where grains catch the wind",
+    "1 mm, where grains are heaviest to lift"
    ],
    "answerIndex": 1,
    "explanation": "Threshold velocity is minimum for fine sand.",
@@ -480,8 +488,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "deserts and wind"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -502,7 +510,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "deserts and eolian processes"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -511,9 +519,9 @@
    "question": "Barchan horns point:",
    "options": [
     "Downwind, under unidirectional wind",
-    "Perpendicular to every wind direction",
+    "Perpendicular to the prevailing wind",
     "Toward the nearest water source nearby",
-    "Upwind, into the prevailing wind always"
+    "Upwind, into the prevailing wind"
    ],
    "answerIndex": 0,
    "explanation": "Crescent horns extend downwind.",
@@ -522,8 +530,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "dunes and deserts"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -531,8 +539,8 @@
    "id": "q4",
    "question": "Dune cross-bedding dips in the direction of:",
    "options": [
-    "Lee slip-face avalanching, migration",
-    "Windward slope erosion and grain creep only",
+    "Lee slip-face advance as the dune migrates",
+    "Windward slope erosion and grain creep",
     "Groundwater flow beneath the dune field",
     "Tidal currents crossing the desert surface"
    ],
@@ -543,8 +551,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "dunes and deserts"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -554,7 +562,7 @@
    "options": [
     "River-deposited gravel recording flood peaks",
     "Glacial till deposited directly by ice",
-    "Wind-deposited silt, past dust flux",
+    "Wind-deposited silt recording past dust flux",
     "Marine mud deposited below wave base"
    ],
    "answerIndex": 2,
@@ -565,34 +573,34 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "loess and Quaternary deposits"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
   {
    "id": "q6",
-   "question": "Desert pavement forms by:",
+   "question": "Desert pavement can form by:",
    "options": [
     "Lava flows cooling into polygonal columns",
     "Roots lifting stones into a surface layer",
-    "Deflation winnows fines, concentrating stones",
+    "Deflation lag and/or dust accretion beneath clasts",
     "Waves sorting beach gravel by size"
    ],
    "answerIndex": 2,
-   "explanation": "Lag concentration armours the surface.",
+   "explanation": "Both deflation concentrating a stone lag and dust accumulating beneath clasts can build pavement; many pavements show evidence of both.",
    "claimIds": [
     "C06"
    ],
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "desert surfaces and deflation"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
   {
    "id": "q7",
-   "question": "Sand flux responds to wind speed roughly as:",
+   "question": "Sand flux responds to friction velocity roughly as:",
    "options": [
     "Cube of friction velocity, above threshold",
     "Linear proportion at all wind speeds",
@@ -607,7 +615,7 @@
    "sourceRefs": [
     {
      "sourceId": "marshak-earth-7e",
-     "locator": "deserts and eolian processes"
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   },
@@ -627,8 +635,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "earle-physical-geology-2e",
-     "locator": "deserts, vegetation, and dunes"
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 21, Dry Regions: The Geology of Deserts"
     }
    ]
   }
@@ -723,29 +731,29 @@
  ],
  "sources": [
   {
-   "sourceId": "earle-physical-geology-2e",
-   "note": "Open mechanism treatment"
-  },
-  {
    "sourceId": "marshak-earth-7e",
-   "note": "Landscape context"
+   "note": "Deserts, dunes, and wind transport (Ch. 21)"
   },
   {
    "sourceId": "nasa-earthdata",
    "note": "Dust observation provenance"
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Dust emission range and aerosol climate effects"
   }
  ],
  "datedFacts": [
   {
-   "fact": "Global dust emission of order one to two billion tonnes per year, with wide uncertainty",
-   "asOf": "2026-12-31",
-   "sourceId": "nasa-earthdata"
+   "fact": "Published global dust emission estimates span roughly one to five billion tonnes per year depending on particle size range and method; the spread is part of the result",
+   "asOf": "2021 (IPCC AR6 assessment)",
+   "sourceId": "ipcc-ar6"
   }
  ],
  "code": {
   "language": "python",
   "title": "Threshold friction velocity estimate",
-  "code": "import math\nrho_s=2650; rho_a=1.2; g=9.81; A=0.1\nfor d_mm in [0.05,0.1,0.25,0.5,1.0]:\n    d=d_mm/1000\n    ut=A*math.sqrt(((rho_s-rho_a)/rho_a)*g*d)\n    print(d_mm, round(ut,3))",
-  "explanation": "Estimates threshold friction velocity for sand sizes where gravity dominates cohesion."
+  "code": "import math\nrho_s=2650; rho_a=1.2; g=9.81; A=0.1\n# gravity branch only: valid for sand at and above about 0.1 mm;\n# finer dust has a higher true threshold because cohesion dominates\nfor d_mm in [0.1,0.25,0.5,1.0]:\n    d=d_mm/1000\n    ut=A*math.sqrt(((rho_s-rho_a)/rho_a)*g*d)\n    print(d_mm, round(ut,3))",
+  "explanation": "Estimates threshold friction velocity on the gravity branch for sand sizes at and above about 0.1 mm; below that size cohesion raises the true threshold above this formula's prediction."
  }
 }
