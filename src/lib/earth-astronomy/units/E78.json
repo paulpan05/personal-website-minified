@@ -1,0 +1,778 @@
+{
+ "id": "E78",
+ "slug": "atmospheric-chemistry-aerosols-ozone",
+ "title": "Atmospheric chemistry, aerosols, ozone interface",
+ "half": "earth",
+ "sectionId": "earth-h",
+ "sectionTitle": "H. Atmosphere and weather",
+ "prereqs": [
+  "E69",
+  "E70"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "How long do gases and particles stay in the air, and how do they alter radiation and ozone?",
+ "summary": "Atmospheric composition is set by sources, chemical lifetimes, and removal. Hydroxyl radicals cleanse the troposphere, stratospheric ozone shields ultraviolet radiation but is vulnerable to catalytic destruction, and aerosols scatter and absorb sunlight while modifying clouds.",
+ "entry": {
+  "invitation": "The air is not just nitrogen and oxygen: trace gases and tiny particles, some lasting hours and some centuries, steer climate and health.",
+  "whyItMatters": "Methane, ozone, and aerosols are major climate forcings, air pollution harms health, and ozone-layer recovery is a rare environmental success story. Lifetimes explain why some emissions matter locally and others globally for generations.",
+  "shortAnswer": "Each atmospheric constituent has sources, sinks, and a lifetime: how long a molecule typically survives before chemical reaction or deposition removes it. Short-lived species such as hydroxyl radicals last seconds and vary locally, while carbon dioxide persists for centuries to millennia in effect. The hydroxyl radical, formed from ozone, sunlight, and water vapour, is the troposphere main cleansing agent, oxidising methane, carbon monoxide, and many pollutants; methane lifetime near a decade reflects this chemistry. In the stratosphere, ultraviolet sunlight splits oxygen to form ozone, which absorbs ultraviolet radiation and heats that layer. Chlorine and bromine from long-lived industrial gases catalytically destroy ozone, causing the Antarctic ozone hole each spring; international controls on those gases have halted growth and begun slow recovery. Aerosols, tiny suspended particles from dust, sea salt, smoke, and sulfate, scatter sunlight back to space, some absorb it, and they seed cloud droplets, generally cooling climate while harming health near sources. Their short lifetimes of days make aerosol forcing regional and uncertain.",
+  "canSay": [
+   "Lifetime determines whether a pollutant is local, regional, or global in effect.",
+   "Hydroxyl radicals oxidise methane and many tropospheric pollutants.",
+   "Stratospheric ozone absorbs ultraviolet radiation; chlorine catalysis destroys it.",
+   "Aerosols generally cool by scattering sunlight and modifying clouds, with large uncertainty."
+  ],
+  "shouldNotClaim": [
+   "That ozone is simply good or bad regardless of altitude.",
+   "That aerosols offset greenhouse warming safely or permanently.",
+   "That methane and carbon dioxide have similar atmospheric lifetimes."
+  ],
+  "whereThisLands": "Sources, lifetimes, and radiation effects together decide how chemistry shapes climate, air quality, and ultraviolet exposure."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Atmospheric lifetime, burden divided by loss rate, sets spatial scale of a constituent's influence."
+  },
+  {
+   "id": "C02",
+   "claim": "Hydroxyl radicals are the main tropospheric oxidant, controlling methane and carbon monoxide removal."
+  },
+  {
+   "id": "C03",
+   "claim": "Methane lifetime is about a decade, far shorter than carbon dioxide perturbation persistence."
+  },
+  {
+   "id": "C04",
+   "claim": "Stratospheric ozone forms from ultraviolet photolysis of oxygen and absorbs ultraviolet radiation."
+  },
+  {
+   "id": "C05",
+   "claim": "Chlorine and bromine catalytically destroy stratospheric ozone, amplified on polar stratospheric clouds."
+  },
+  {
+   "id": "C06",
+   "claim": "Tropospheric ozone is a pollutant and greenhouse gas formed from nitrogen oxides and volatile organics."
+  },
+  {
+   "id": "C07",
+   "claim": "Aerosols scatter and absorb solar radiation, with sulfate mainly cooling and black carbon warming."
+  },
+  {
+   "id": "C08",
+   "claim": "Aerosols modify cloud droplet number and reflectivity, a major forcing uncertainty."
+  },
+  {
+   "id": "C09",
+   "claim": "Aerosol lifetimes of days to weeks make their forcing regional and tied to emissions."
+  },
+  {
+   "id": "C10",
+   "claim": "Deposition removes particles and soluble gases to surfaces, linking air chemistry to ecosystems."
+  },
+  {
+   "id": "C11",
+   "claim": "Controls on ozone-depleting gases have stabilised stratospheric chlorine and begun ozone recovery."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: sources, sinks, lifetimes",
+   "bullets": [
+    {
+     "text": "For a well-mixed gas, burden equals source rate times lifetime at steady state. Species living days, such as many aerosols, remain regional; methane near ten years mixes hemispherically; long-lived gases such as nitrous oxide over a century become globally uniform, so lifetime predicts impact scale.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    },
+    {
+     "text": "Hydroxyl radicals form when ultraviolet light splits ozone and the excited oxygen atom reacts with water vapour. Despite concentrations near a million molecules per cubic centimetre, hydroxyl initiates oxidation of methane, carbon monoxide, and volatile organics, earning its role as the troposphere cleansing agent.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    },
+    {
+     "text": "Methane oxidation by hydroxyl gives a lifetime around nine to twelve years, after which its carbon becomes carbon dioxide. Its warming per molecule is strong while present, so methane cuts affect climate within decades, unlike carbon dioxide whose perturbation persists for centuries to millennia.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+      }
+     ]
+    },
+    {
+     "text": "In the stratosphere, ultraviolet photons split molecular oxygen, and free oxygen atoms combine with oxygen molecules to form ozone. Ozone absorbs ultraviolet radiation between about 200 and 320 nanometres, heating the stratosphere and shielding surface life from the most damaging wavelengths.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: measurements of composition change",
+   "bullets": [
+    {
+     "text": "Antarctic spring ozone columns fell from about 300 Dobson units historically to below 150 in severe ozone-hole years. Satellite and ground records, plus measured chlorine loading, tie the loss to catalytic chemistry activated on polar stratospheric clouds in cold isolated vortex air.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    },
+    {
+     "text": "Surface networks and satellites track aerosol optical depth, the extinction of sunlight by particles. Major volcanic eruptions inject sulfate into the stratosphere, raising optical depth globally and cooling surface climate by tenths of a degree for one to three years, a natural experiment in aerosol forcing.",
+     "claimIds": [
+      "C07",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      },
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "satellite aerosol optical depth and ozone records"
+      }
+     ]
+    },
+    {
+     "text": "Air-quality monitors show tropospheric ozone peaking on sunny afternoons downwind of cities, where nitrogen oxides and volatile organics react photochemically. It damages lungs and crops and acts as a greenhouse gas, contrasting with protective stratospheric ozone far above the weather layer below it.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    },
+    {
+     "text": "Stratospheric chlorine peaked in the late 1990s and has since declined slowly under the Montreal Protocol controls on chlorofluorocarbons. Ozone recovery is detectable in some regions but slow, because the gases persist for decades and polar meteorology varies strongly between years.",
+     "claimIds": [
+      "C11",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative treatment: box models and forcing",
+   "bullets": [
+    {
+     "text": "A one-box model, change in burden equals emissions minus burden over lifetime, predicts exponential approach to steady state. Doubling emissions of a ten-year gas eventually doubles burden, but only after several decades, so observed trends lag emission changes in a predictable way.",
+     "claimIds": [
+      "C01",
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    },
+    {
+     "text": "Catalytic ozone destruction works because chlorine monoxide reacts with oxygen atoms to regenerate chlorine, letting one chlorine atom destroy thousands of ozone molecules before reservoir formation removes it. Polar stratospheric clouds convert reservoir species back to reactive forms each spring.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    },
+    {
+     "text": "Aerosol effective radiative forcing since preindustrial times is assessed by the IPCC Sixth Assessment Report near minus 1.1 watts per square metre for 1750–2019 (very likely range minus 1.7 to minus 0.4). Scattering sulfate cools, absorbing black carbon warms, and cloud adjustments dominate the uncertainty in the net value.",
+     "claimIds": [
+      "C07",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+      }
+     ]
+    },
+    {
+     "text": "Cloud droplet number rises with aerosol particle number at fixed liquid water, producing more numerous smaller droplets and brighter clouds. This Twomey effect saturates in polluted air, so forcing depends nonlinearly on background cleanliness, complicating estimates from present-day observations alone.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: coupling, health, and policy interfaces",
+   "bullets": [
+    {
+     "text": "Cleaning sulfate pollution improves health and acid deposition but removes cooling that masked part of greenhouse warming. This trade-off means air-quality policy and climate policy interact: aerosol reductions unmask warming unless greenhouse gases fall simultaneously, a physical coupling, not an argument against clean air.",
+     "claimIds": [
+      "C07",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+      }
+     ]
+    },
+    {
+     "text": "Deposition of nitrogen and sulfur compounds fertilises some ecosystems and acidifies others, while dust deposition supplies iron to ocean regions. Atmospheric chemistry thus links emissions to ocean productivity and terrestrial carbon uptake, with effects that current models still represent only approximately in most regions today.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    },
+    {
+     "text": "Wildfire smoke, dust storms, and volcanic eruptions inject aerosols episodically, perturbing radiation and air quality for days to years. Their variability complicates detection of forced trends and demands continuous satellite and surface monitoring rather than occasional short field campaigns alone in selected regions.",
+     "claimIds": [
+      "C09",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wallace-hobbs-2e",
+       "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+      }
+     ]
+    },
+    {
+     "text": "Ozone recovery interacts with climate change because greenhouse gases cool the stratosphere, potentially prolonging polar stratospheric clouds, while nitrous oxide emissions add another ozone-destroying catalyst. Chemistry–climate coupling means single-issue projections can mislead without considering the full coupled chemical system as a whole.",
+     "claimIds": [
+      "C11",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Lifetime versus spatial scale",
+   "kind": "plot",
+   "spec": "Log-log style scatter x lifetime seconds to centuries (log scale declared), y typical mixing scale km (log): hydroxyl 1 s / 1 km local, aerosols 1 week / 1,000 km regional, methane 10 yr / 10,000 km hemispheric-global, nitrous oxide 110 yr / 20,000 km global, carbon dioxide perturbation centuries / 20,000 km global. Annotate each species.",
+   "alt": "Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases."
+  },
+  {
+   "id": "d2",
+   "title": "Ozone profile and catalytic cycle",
+   "kind": "profile",
+   "spec": "Left: ozone concentration vs altitude 0-50 km peaking near 25 km, tropospheric values low. Right: catalytic cycle diagram chlorine + ozone -> chlorine monoxide + oxygen; chlorine monoxide + oxygen atom -> chlorine + oxygen, net ozone destruction, polar stratospheric cloud activation noted.",
+   "alt": "Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "One-box burden and lifetime",
+  "code": "import numpy as np\ntau=10.0        # years, methane-like lifetime\nsource=600.0    # Tg/yr emissions\nburden=source*tau\nprint(f'steady burden = {burden:.0f} Tg')\nfor t in [10,30,50]:\n    frac=1-np.exp(-t/tau)\n    print(f'after {t} yr: {frac:.0%} of step change realised')",
+  "explanation": "At steady state burden equals source times lifetime; after a step change in emissions, burden adjusts exponentially with the same lifetime."
+ },
+ "practice": {
+  "title": "Steady-state burden calculation",
+  "prompt": "Given: a gas is emitted at 400 Tg/yr and has atmospheric lifetime 12 years. Compute its steady-state burden in Tg, and state what fraction of a step change is realised after one lifetime.",
+  "checker": {
+   "type": "numeric",
+   "expected": 4800.0,
+   "tolerance": 50.0,
+   "unit": "Tg"
+  },
+  "rubric": [
+   "Uses burden = source x lifetime",
+   "Reports 4800 Tg with units",
+   "States about 63 percent after one lifetime",
+   "Notes steady state assumes constant emissions"
+  ],
+  "solution": "Burden = 400 Tg/yr x 12 yr = 4800 Tg. After one lifetime, fraction realised is 1 - exp(-1) = 0.63, about 63 percent of the step change."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Lifetime definition in box terms?",
+   "back": "Burden divided by loss rate; steady burden equals source times lifetime.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Main tropospheric oxidant?",
+   "back": "Hydroxyl radical, formed from ozone photolysis plus water vapour.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Methane lifetime versus carbon dioxide?",
+   "back": "About a decade, versus centuries to millennia persistence.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "How stratospheric ozone forms?",
+   "back": "Ultraviolet splits oxygen; atoms combine with oxygen molecules.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Why chlorine destroys much ozone?",
+   "back": "Catalytic cycle regenerates chlorine, thousands of ozone per atom.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Tropospheric ozone sources and harms?",
+   "back": "Nitrogen oxides plus volatile organics in sunlight; lungs, crops, warming.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Sulfate versus black carbon forcing?",
+   "back": "Sulfate mainly scatters and cools; black carbon absorbs and warms.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Aerosol-cloud effect mechanism?",
+   "back": "More particles, more smaller droplets, brighter clouds at fixed water.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Aerosol lifetime and forcing pattern?",
+   "back": "Days to weeks, so forcing is regional and emission-tied.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Deposition links air to what?",
+   "back": "Ecosystem nitrogen, sulfur, dust iron supply to oceans.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A species with lifetime of one week will mainly influence:",
+   "options": [
+    "regional scales near its emission sources",
+    "the whole globe uniformly for centuries",
+    "only the stratosphere above 30 kilometres",
+    "deep ocean water below the thermocline"
+   ],
+   "answerIndex": 0,
+   "explanation": "Short lifetime limits transport distance before removal.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Methane removal from the troposphere is controlled mainly by:",
+   "options": [
+    "deposition onto ocean surfaces at night",
+    "photolysis by visible light near ground",
+    "uptake by stratospheric ozone layer directly",
+    "reaction with hydroxyl radicals in sunlight"
+   ],
+   "answerIndex": 3,
+   "explanation": "Hydroxyl oxidation sets methane lifetime near a decade.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Cutting methane emissions affects climate faster than carbon dioxide cuts because:",
+   "options": [
+    "methane is heavier than carbon dioxide gas",
+    "methane lifetime is about a decade only",
+    "methane absorbs no infrared radiation at all",
+    "carbon dioxide is removed within one year"
+   ],
+   "answerIndex": 1,
+   "explanation": "Shorter lifetime means concentrations respond within decades.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Stratospheric ozone protects the surface mainly by absorbing:",
+   "options": [
+    "ultraviolet radiation from the Sun above",
+    "infrared radiation emitted by warm ground",
+    "visible light reflected from cloud tops",
+    "radio waves from distant astronomical sources"
+   ],
+   "answerIndex": 0,
+   "explanation": "Ozone absorbs 200–320 nm ultraviolet, heating the stratosphere.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "One chlorine atom destroys many ozone molecules because:",
+   "options": [
+    "it splits into many chlorine atoms aloft",
+    "ozone molecules attract chlorine from oceans",
+    "it is regenerated in the catalytic cycle",
+    "polar clouds manufacture chlorine each spring"
+   ],
+   "answerIndex": 2,
+   "explanation": "Catalysis recycles chlorine until reservoir formation removes it.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Tropospheric ozone on a sunny city afternoon is:",
+   "options": [
+    "protective shield formed in the stratosphere",
+    "inert gas with no health or climate effect",
+    "directly emitted in large amounts by vehicles",
+    "pollutant formed from nitrogen oxides and organics"
+   ],
+   "answerIndex": 3,
+   "explanation": "Photochemistry produces it; it harms health and warms climate.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "wallace-hobbs-2e",
+     "locator": "chapters on atmospheric composition, chemistry, aerosols, and ozone"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Net aerosol forcing since preindustrial times is assessed as:",
+   "options": [
+    "strong warming near plus 3 watts per square metre",
+    "cooling near minus 1.1 watts per square metre, uncertain",
+    "exactly zero because effects cancel perfectly",
+    "known more precisely than greenhouse gas forcing"
+   ],
+   "answerIndex": 1,
+   "explanation": "IPCC AR6 assesses aerosol effective radiative forcing for 1750–2019 near −1.1 W/m2 (very likely −1.7 to −0.4), with wide uncertainty dominated by cloud adjustments.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Ozone recovery under gas controls is slow mainly because:",
+   "options": [
+    "ozone cannot form without industrial gases",
+    "satellites stopped measuring ozone columns recently",
+    "chlorine gases persist for decades in air",
+    "polar vortices have disappeared since controls"
+   ],
+   "answerIndex": 2,
+   "explanation": "Long-lived source gases decline slowly, delaying full recovery.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch.6 (short-lived climate forcers) and Ch.7 (energy budget and radiative forcing)"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "wallace-hobbs-2e",
+   "note": "Atmospheric composition, ozone, aerosols, and air pollution."
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Forcing assessments for methane, ozone, and aerosols; UN assessment provenance as in E74."
+  },
+  {
+   "sourceId": "nasa-earthdata",
+   "note": "Satellite ozone and aerosol optical depth records."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "IPCC AR6 aerosol effective radiative forcing 1750-2019 about -1.1 W/m2 (very likely -1.7 to -0.4)",
+   "asOf": "2021",
+   "sourceId": "ipcc-ar6"
+  },
+  {
+   "fact": "Stratospheric chlorine peaked in the late 1990s and has since declined slowly under Montreal Protocol controls",
+   "asOf": "2021",
+   "sourceId": "ipcc-ar6"
+  }
+ ]
+}
