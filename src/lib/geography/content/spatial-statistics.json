@@ -21,7 +21,7 @@
    "study": [
     {
      "heading": "Start with the distribution, not the average",
-     "body": "Before mapping anything, look at the values themselves: a histogram, a box plot, and a ranked list. Spatial data are often strongly skewed, because a few dense cities or large districts hold extreme counts while most units are small. Clinic visits across Kenyan counties, rainfall totals across Peruvian districts, and firm counts across Indonesian regencies all have long right tails. In such data the mean is pulled toward the extremes and can exceed the value in most places, while the median describes the typical unit. Reporting both, with the interquartile range and the maximum, tells a reader whether a map's darkest class is a broad pattern or two outliers. Transformations such as logarithms compress a right tail for display, but they also change what differences mean, so the axis and legend must say so plainly.",
+     "body": "Before mapping anything, look at the values themselves: a histogram, a box plot, and a ranked list. Spatial data are often strongly skewed, because a few dense cities or large districts hold extreme counts while most units are small. Counts of this kind commonly have long right tails — imagine clinic visits across Kenyan counties, rainfall totals across Peruvian districts, or firm counts across Indonesian regencies, where a few large units dominate the total; these are illustrations of a distributional shape, not measured distributions reported here. In such data the mean is pulled toward the extremes and can exceed the value in most places, while the median describes the typical unit. Reporting both, with the interquartile range and the maximum, tells a reader whether a map's darkest class is a broad pattern or two outliers. Transformations such as logarithms compress a right tail for display, but they also change what differences mean, so the axis and legend must say so plainly.",
      "sourceRefs": [
       "osullivan2010",
       "clifford2016"
@@ -36,7 +36,7 @@
     },
     {
      "heading": "The denominator is data, with its own errors",
-     "body": "Rates inherit error from numerator and denominator alike. Population denominators come from censuses projected forward, registers, or gridded estimates, and each ages differently: fast-growing peri-urban districts in Nairobi or Lima outgrow census projections within a few years, inflating their apparent rates, while areas losing migrants keep denominators that are too large. Boundary changes create a quieter version of the same problem when events are recorded under new districts but population is tabulated under old ones. The defence is procedural: record the denominator source and vintage beside every rate, check that numerator and denominator cover the same geography and period, and test sensitivity by recomputing headline rates with an alternative denominator. If a ranking flips under a plausible denominator, the ranking was never a finding; it was an artefact waiting for a footnote.",
+     "body": "Rates inherit error from numerator and denominator alike. Population denominators come from censuses projected forward, registers, or gridded estimates, and each ages differently: where fast-growing peri-urban districts outgrow census projections — the risk to check in a rapidly growing city such as Nairobi or Lima — the understated denominator inflates apparent rates, while areas losing migrants keep denominators that are too large. Boundary changes create a quieter version of the same problem when events are recorded under new districts but population is tabulated under old ones. The defence is procedural: record the denominator source and vintage beside every rate, check that numerator and denominator cover the same geography and period, and test sensitivity by recomputing headline rates with an alternative denominator. If a ranking flips under a plausible denominator, the ranking was never a finding; it was an artefact waiting for a footnote.",
      "sourceRefs": [
       "osullivan2010",
       "clifford2016"
@@ -44,7 +44,7 @@
     },
     {
      "heading": "Small numbers make loud rates",
-     "body": "A village of 400 people with two cases has a rate of 500 per 100,000; one fewer case halves it. Small-area rates are therefore volatile, and maps of them often display noise as if it were geography, a pattern sometimes called the small-number problem. Three responses are standard. Aggregate over several years or larger areas, accepting loss of detail. Show uncertainty, for example with funnel plots that widen expected variation as population shrinks. Or shrink unstable rates toward a regional mean using empirical Bayes smoothing, which weights each area's own data by its population, so small areas borrow strength from neighbours while large areas barely move. Smoothing is a model, not a correction: the prior, the reference population, and the unsmoothed values belong in the methods note, especially when smoothed maps guide funding in places such as rural Morocco or Amazonian Brazil.",
+     "body": "A village of 400 people with two cases has a rate of 500 per 100,000; one fewer case halves it. Small-area rates are therefore volatile, and maps of them often display noise as if it were geography, a pattern sometimes called the small-number problem. Three responses are standard. Aggregate over several years or larger areas, accepting loss of detail. Show uncertainty, for example with funnel plots that widen expected variation as population shrinks. Or shrink unstable rates toward a regional mean using empirical Bayes smoothing, which weights each area's own data by its population, so small areas borrow strength from the regional mean (global empirical Bayes) or, in local variants, from neighbours while large areas barely move. Smoothing is a model, not a correction: the prior, the reference population, and the unsmoothed values belong in the methods note, especially when smoothed maps guide funding in places such as rural Morocco or Amazonian Brazil.",
      "sourceRefs": [
       "marshall1991",
       "osullivan2010"
@@ -59,7 +59,7 @@
     },
     {
      "heading": "Worked example: two districts, three answers",
-     "body": "Consider teaching values for two districts. District A in a dense delta records 450 cases among 900,000 people; District B, a dryland district, records 60 cases among 80,000 people. By count, A dominates, with 7.5 times as many cases, and it needs the larger treatment capacity. By rate, A has 50 per 100,000 and B has 75 per 100,000, so individual risk is half again higher in B, and prevention investigation belongs there first. If B's population is actually 100,000 because recent in-migration was missed, its rate falls to 60 per 100,000 and the gap narrows sharply. One dataset, three defensible statements, each tied to a stated denominator. The exercise generalises: whenever a headline claims a place is worst, ask worst by count, by rate, or by standardised ratio, and with whose population estimate. A final descriptive habit ties the unit together: report the distribution, the denominator, and the uncertainty in the same breath as the headline number. A rate without its population base, a mean without its spread, and a ranking without its small-number warning are each incomplete statements, however precisely they are computed. Analysts who build this habit early find later units easier, because autocorrelation, interpolation, and regression all inherit the descriptive choices made here. Smoothing, standardisation, and transformation are not cosmetic steps applied after analysis; they are analytical decisions that change which places look exceptional and therefore where resources go. Documenting them beside the map, in language a non-specialist decision-maker can follow, is part of the statistic itself.",
+     "body": "Consider teaching values for two districts. District A in a dense delta records 450 cases among 900,000 people; District B, a dryland district, records 60 cases among 80,000 people. By count, A dominates, with 7.5 times as many cases, and it needs the larger treatment capacity. By rate, A has 50 per 100,000 and B has 75 per 100,000, so the observed crude rate is half again higher in B; calling that higher individual risk needs comparable populations, periods and case ascertainment, and prevention investigation belongs there first. If B's population is actually 100,000 because recent in-migration was missed, its rate falls to 60 per 100,000 and the gap narrows sharply.\n\nOne dataset, three defensible statements, each tied to a stated denominator. The exercise generalises: whenever a headline claims a place is worst, ask worst by count, by rate, or by standardised ratio, and with whose population estimate. A final descriptive habit ties the unit together: report the distribution, the denominator, and the uncertainty in the same breath as the headline number. A rate without its population base, a mean without its spread, and a ranking without its small-number warning are each incomplete statements, however precisely they are computed. Analysts who build this habit early find later units easier, because autocorrelation, interpolation, and regression all inherit the descriptive choices made here.\n\nSmoothing, standardisation, and transformation are not cosmetic steps applied after analysis; they are analytical decisions that change which places look exceptional and therefore where resources go. Documenting them beside the map, in language a non-specialist decision-maker can follow, is part of the statistic itself.",
      "sourceRefs": [
       "osullivan2010",
       "pebesma2023"
@@ -139,7 +139,7 @@
    ],
    "maps": [
     {
-     "id": "u1-locator",
+     "id": "describing-case-locator",
      "title": "Case countries on an equal-area world map (locator)",
      "kind": "locator",
      "highlightRegions": [
@@ -149,15 +149,15 @@
       "Indonesia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: single symbol class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -191,18 +191,18 @@
        "unit": "per 100k"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; inputs stated in the chart note and worked example",
      "sourceRef": "osullivan2010",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after O'Sullivan & Unwin (2010) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after O'Sullivan & Unwin (2010); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after O'Sullivan & Unwin (2010).",
      "projection": "Not applicable: chart",
      "normalization": "Stated teaching values; units on each bar",
      "classBreaks": "No class breaks: continuous computed values",
      "claim": "Counts and rates rank the same two districts in opposite orders.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Counts versus rates in two teaching districts. Counts and rates rank the same two districts in opposite orders. Chart values: District A count: 450 cases; District B count: 60 cases; District A rate: 50 per 100k; District B rate: 75 per 100k.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
-     "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units.",
+     "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units. Inputs: District A 450 cases among 900,000 people (50 per 100,000); District B 60 cases among 80,000 people (75 per 100,000), as in the worked example.",
      "sourceRefs": [
       "osullivan2010"
      ]
@@ -322,15 +322,15 @@
      ]
     },
     {
-     "question": "A village of 400 people records two cases. Its rate per 100,000 is:",
+     "question": "A village of 800 people records three cases. Its rate per 100,000 is:",
      "options": [
-      "200 per 100,000 people in the village",
-      "500 per 100,000 people in the village",
-      "50 per 100,000 people in the village",
-      "400 per 100,000 people in the village"
+      "200 per 100,000",
+      "375 per 100,000",
+      "50 per 100,000",
+      "800 per 100,000"
      ],
      "answerIndex": 1,
-     "explanation": "2 divided by 400, scaled by 100,000, equals 500 per 100,000.",
+     "explanation": "3 divided by 800, scaled by 100,000, equals 375 per 100,000.",
      "claimRef": "describing-spatial-data-distributions-rates-denominators:small-numbers-make-loud-rates",
      "sourceRefs": [
       "osullivan2010",
@@ -483,7 +483,7 @@
     },
     {
      "id": "marshall1991",
-     "citation": "Marshall, R.J. 'Mapping disease and mortality rates using empirical Bayes estimators', Journal of the Royal Statistical Society Series C, 1991.",
+     "citation": "Marshall, R. J. (1991). Mapping disease and mortality rates using empirical Bayes estimators. Journal of the Royal Statistical Society, Series C (Applied Statistics), 40(2), 283–294. doi:10.2307/2347593",
      "locator": "whole article: shrinkage estimation for small-area rates"
     },
     {
@@ -493,9 +493,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -527,7 +527,7 @@
        "heading": "The denominator is data, with its own errors",
        "bullets": [
         "Rates inherit error from numerator and denominator alike.",
-        "Population denominators come from censuses projected forward, registers, or gridded estimates, and each ages differently: fast-growing peri-urban districts in Nairobi or Lima outgrow census projections within a few years, inflating their apparent rates, while areas losing migrants keep denominators that are too large."
+        "Population denominators come from censuses projected forward, registers, or gridded estimates, and each ages differently: where fast-growing peri-urban districts outgrow census projections — the risk to check in a rapidly growing city such as Nairobi or Lima — the understated denominator inflates apparent rates, while areas losing migrants keep denominators that are too large."
        ]
       },
       {
@@ -536,7 +536,7 @@
         "Highlighted countries locate the case settings for this method.",
         "Projection: Equal Earth (equal-area). Normalization: Not applicable: locator symbols, no areal rate."
        ],
-       "mapRef": "u1-locator"
+       "mapRef": "describing-case-locator"
       },
       {
        "heading": "Counts versus rates in two teaching districts",
@@ -589,7 +589,7 @@
        "heading": "The denominator is data, with its own errors",
        "bullets": [
         "Rates inherit error from numerator and denominator alike.",
-        "Population denominators come from censuses projected forward, registers, or gridded estimates, and each ages differently: fast-growing peri-urban districts in Nairobi or Lima outgrow census projections within a few years, inflating their apparent rates, while areas losing migrants keep denominators that are too large."
+        "Population denominators come from censuses projected forward, registers, or gridded estimates, and each ages differently: where fast-growing peri-urban districts outgrow census projections — the risk to check in a rapidly growing city such as Nairobi or Lima — the understated denominator inflates apparent rates, while areas losing migrants keep denominators that are too large."
        ]
       },
       {
@@ -626,7 +626,7 @@
         "Highlighted countries locate the case settings for this method.",
         "Projection: Equal Earth (equal-area). Normalization: Not applicable: locator symbols, no areal rate."
        ],
-       "mapRef": "u1-locator"
+       "mapRef": "describing-case-locator"
       },
       {
        "heading": "Counts versus rates in two teaching districts",
@@ -666,7 +666,7 @@
     "Brazil",
     "Morocco"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "point-patterns-clustering-nearest-neighbour-kernel-density",
@@ -812,15 +812,15 @@
       "Philippines"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: single symbol class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -854,15 +854,15 @@
        "unit": "ratio"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; every plotted value is labelled in the chart",
      "sourceRef": "clarkevans1954",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Clark & Evans (1954) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Clark & Evans (1954); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Clark & Evans (1954).",
      "projection": "Not applicable: chart",
      "normalization": "Stated teaching values; units on each bar",
      "classBreaks": "No class breaks: continuous computed values",
      "claim": "Observed spacing below the random expectation indicates clustering.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Nearest-neighbour summary for teaching wells. Observed spacing below the random expectation indicates clustering. Chart values: Observed mean NN: 0.6 km; Expected under CSR: 1.0 km; Clark-Evans R: 0.6 ratio; Regular lattice max: 2.15 ratio.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units.",
@@ -982,8 +982,7 @@
      "sourceRefs": [
       "clarkevans1954",
       "osullivan2010"
-     ],
-     "mapRef": "u2-chart"
+     ]
     },
     {
      "question": "Edge effects in nearest-neighbour analysis arise because:",
@@ -1020,7 +1019,7 @@
     {
      "question": "Doubling a kernel bandwidth will generally make the surface:",
      "options": [
-      "Smoother, with clusters merged together",
+      "Smoother, with nearby clusters merged",
       "Spikier, with sharper individual peaks",
       "Negative in areas without any points",
       "Unchanged, because kernels are normalised"
@@ -1153,9 +1152,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -1328,7 +1327,7 @@
     "Nepal",
     "Ghana"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "spatial-autocorrelation-morans-i-lisa-cluster-claims",
@@ -1350,7 +1349,7 @@
     },
     {
      "heading": "The weights matrix is a hypothesis",
-     "body": "A spatial weights matrix W records which units count as neighbours and how strongly. Common choices are contiguity, sharing a border or a corner; k nearest neighbours, which guarantees every unit the same neighbour count; and distance bands or inverse-distance weights, which suit processes with a known range such as mosquito dispersal or commuting. Row-standardising W makes each unit's neighbour average a weighted mean, easing interpretation. The choice should follow the process: river-borne pollution in the Niger delta follows flow direction, not shared borders, and island regencies in Indonesia have no contiguous neighbours at all, so k-nearest or distance weights are mandatory. Reporting W, and testing whether conclusions survive a plausible alternative, is as obligatory as reporting a regression specification.",
+     "body": "A spatial weights matrix W records which units count as neighbours and how strongly. Common choices are contiguity, sharing a border or a corner; k nearest neighbours, which guarantees every unit the same neighbour count; and distance bands or inverse-distance weights, which suit processes with a known range such as mosquito dispersal or commuting. Row-standardising W makes each unit's neighbour average a weighted mean, easing interpretation. The choice should follow the process: river-borne pollution in the Niger delta follows flow direction, not shared borders, and island regencies in Indonesia may have no contiguous neighbours at all — though some share land boundaries — so the analyst must choose a connection rule that matches the process: k-nearest or distance weights are common options, and transport, shipping or travel-time links are possible where they represent the hypothesised interaction. Reporting W, and testing whether conclusions survive a plausible alternative, is as obligatory as reporting a regression specification.",
      "sourceRefs": [
       "osullivan2010"
      ]
@@ -1382,7 +1381,7 @@
     },
     {
      "heading": "Worked example: a four-district line",
-     "body": "Teaching values along a line of four districts: rates 10, 10, 2, 2, with neighbours defined by adjacency. Deviations from the mean of 6 are 4, 4, minus 4, minus 4. Neighbouring pairs mostly share the same sign, so Moran's I is positive. The arithmetic: squared deviations sum to 64; directed neighbour cross-products sum to 2×(16−16+16)=32 with total weight W=6, so I=(4/6)×(32/64)=1/3, about 0.33. Rearranging the same values as 10, 2, 10, 2 flips every neighbouring pair to opposite signs and I becomes minus 1. The values never changed, only their arrangement, which is the whole point: autocorrelation is a property of pattern, not of the distribution. With only four units no significance claim is possible, and that restraint scales up: small samples, few neighbours, and heavy smoothing all weaken what a cluster claim can support, however vivid the map. Interpretation discipline matters as much as computation here. Autocorrelation describes resemblance, and resemblance has many parents: shared environment, shared institutions, diffusion between neighbours, and the smoothing or aggregation applied before analysis. Distinguishing those parents requires covariates, temporal data, or process knowledge that no autocorrelation statistic supplies on its own. The strongest cluster claims therefore triangulate: a corrected local statistic, a plausible mechanism, robustness to weights choice, and ideally replication in an independent dataset or period. Claims resting on one map, one weights matrix, and uncorrected significance should be read as hypotheses worth investigating, which is a useful outcome, rather than findings worth funding, which requires the fuller evidence chain.",
+     "body": "Teaching values along a line of four districts: rates 10, 10, 2, 2, with neighbours defined by adjacency. Deviations from the mean of 6 are 4, 4, minus 4, minus 4. Neighbouring pairs mostly share the same sign, so Moran's I is positive. The arithmetic: squared deviations sum to 64; directed neighbour cross-products sum to 2×(16−16+16)=32 with total weight W=6, so I=(4/6)×(32/64)=1/3, about 0.33. Rearranging the same values as 10, 2, 10, 2 flips every neighbouring pair to opposite signs and I becomes minus 1. The values never changed, only their arrangement, which is the whole point: autocorrelation is a property of pattern, not of the distribution.\n\nWith only four units the attainable permutation probabilities in this example are too coarse for a conventional significance claim, and that restraint scales up: small samples, few neighbours, and heavy smoothing all weaken what a cluster claim can support, however vivid the map. Interpretation discipline matters as much as computation here. Autocorrelation describes resemblance, and resemblance has many parents: shared environment, shared institutions, diffusion between neighbours, and the smoothing or aggregation applied before analysis. Distinguishing those parents requires covariates, temporal data, or process knowledge that no autocorrelation statistic supplies on its own.\n\nThe strongest cluster claims therefore triangulate: a corrected local statistic, a plausible mechanism, robustness to weights choice, and ideally replication in an independent dataset or period. Claims resting on one map, one weights matrix, and uncorrected significance should be read as hypotheses worth investigating, which is a useful outcome, rather than findings worth funding, which requires the fuller evidence chain.",
      "sourceRefs": [
       "moran1950",
       "osullivan2010"
@@ -1390,7 +1389,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Reporting Moran's I without the weights definition, or choosing weights after seeing which gives significance. Treating the expected value under randomness as zero. Reading a significant global statistic as proof of neighbour-to-neighbour causation rather than shared causes. Publishing LISA or Gi star maps with no multiple-testing correction and narrating every coloured district. Smoothing rates first and then testing the smoothed surface for clusters, which builds autocorrelation in by construction. Confusing high-high clusters with hotspots from a different statistic. The defences are procedural: pre-state weights, permute for significance, correct for multiplicity, and test unsmoothed data or model the smoothing explicitly.",
+     "body": "Reporting Moran's I without the weights definition, or choosing weights after seeing which gives significance. Treating the expected value under randomness as zero. Reading a significant global statistic as proof of neighbour-to-neighbour causation rather than shared causes. Publishing LISA or Gi star maps with no multiple-testing correction and narrating every coloured district. Neighbour-based smoothing of rates first and then testing the smoothed surface for clusters, which builds autocorrelation in by construction (global shrinkage toward a regional mean does not necessarily do so). Confusing high-high clusters with hotspots from a different statistic. The defences are procedural: pre-state weights, permute for significance, correct for multiplicity, and test unsmoothed data or model the smoothing explicitly.",
      "sourceRefs": [
       "osullivan2010",
       "anselin1995"
@@ -1468,23 +1467,22 @@
      "highlightRegions": [
       "India",
       "Nigeria",
-      "Brazil",
       "Indonesia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: single symbol class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Case regions on an equal-area world map. Highlighted: India, Nigeria, Brazil, Indonesia. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "altText": "Case regions on an equal-area world map. Highlighted: India, Nigeria, Indonesia. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -1514,20 +1512,21 @@
        "unit": "Moran I"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; inputs stated in the chart note and worked example",
      "sourceRef": "moran1950",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Moran (1950) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Moran (1950); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Moran (1950).",
      "projection": "Not applicable: chart",
      "normalization": "Stated teaching values; units on each bar",
      "classBreaks": "No class breaks: continuous computed values",
      "claim": "Arrangement, not the value distribution, drives autocorrelation.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Moran's I for teaching arrangements. Arrangement, not the value distribution, drives autocorrelation. Chart values: Clustered line I: 0.33 Moran I; Alternating line I: -1.0 Moran I; Expected under random n=4: -0.33 Moran I; Expected under random n=100: -0.01 Moran I.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
       "moran1950"
-     ]
+     ],
+     "chartNote": "Inputs: clustered arrangement 10, 10, 2, 2 and alternating arrangement 10, 2, 10, 2 along a four-district line, neighbours by adjacency (binary weights, total directed weight W = 6), as in the worked example."
     }
    ],
    "cards": [
@@ -1659,15 +1658,15 @@
      ]
     },
     {
-     "question": "Island regencies with no shared borders require weights based on:",
+     "question": "Island regencies with no shared borders need a weights rule that does what?",
      "options": [
-      "Contiguity of shared land boundaries only",
-      "Row standardisation of an empty matrix",
-      "Exclusion from the analysis altogether",
-      "Distance or k nearest neighbours instead"
+      "Uses contiguity of shared land boundaries only",
+      "Row-standardises an empty neighbour matrix",
+      "Excludes island units from the analysis altogether",
+      "Connects units by distance, k-nearest or travel links"
      ],
      "answerIndex": 3,
-     "explanation": "Distance-based or k-nearest weights connect units without contiguous neighbours.",
+     "explanation": "Where contiguity leaves units neighbourless, distance, k-nearest or process-based links such as ferry and travel-time connections can define neighbours; the choice must match the hypothesised interaction, not merely fill the matrix.",
      "claimRef": "spatial-autocorrelation-morans-i-lisa-cluster-claims:the-weights-matrix-is-a-hypothesis",
      "sourceRefs": [
       "osullivan2010"
@@ -1694,10 +1693,10 @@
      "options": [
       "The bandwidth used in kernel density maps",
       "The total number of tests that are performed",
-      "The share of false positives among flagged units",
-      "The variance of values across all districts"
+      "The variance of values across all districts",
+      "The expected share of false positives among flagged units"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "FDR controls the expected proportion of false discoveries among rejections.",
      "claimRef": "spatial-autocorrelation-morans-i-lisa-cluster-claims:multiple-testing-the-quiet-multiplier",
      "sourceRefs": [
@@ -1724,12 +1723,12 @@
     {
      "question": "A significant global Moran's I by itself establishes:",
      "options": [
-      "The exact location of every cluster present",
-      "The process range in kilometres precisely",
       "Values are spatially structured beyond chance",
+      "The process range in kilometres precisely",
+      "The exact location of every cluster present",
       "Neighbours causally influence each other directly"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "It shows structure; location needs local statistics and cause needs a model.",
      "claimRef": "spatial-autocorrelation-morans-i-lisa-cluster-claims:global-moran-s-i-and-its-expectation",
      "sourceRefs": [
@@ -1823,9 +1822,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -1998,7 +1997,7 @@
     "Colombia",
     "Vietnam"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "areal-data-maup-aggregation-zoning-ecological-fallacy",
@@ -2145,15 +2144,15 @@
       "India"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: single symbol class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -2187,15 +2186,15 @@
        "unit": "per capita index"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; every plotted value is labelled in the chart",
      "sourceRef": "openshaw1984",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Openshaw (1984) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Openshaw (1984); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Openshaw (1984).",
      "projection": "Not applicable: chart",
      "normalization": "Stated teaching values; units on each bar",
      "classBreaks": "No class breaks: continuous computed values",
      "claim": "Merging districts can manufacture a perfect-looking association.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Aggregation in the teaching example. Merging districts can manufacture a perfect-looking association. Chart values: West province share: 15 percent; East province share: 65 percent; West province load: 20 per capita index; East province load: 60 per capita index.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units. Teaching values assume equal district populations; with unequal populations, pool numerators and denominators instead of averaging rates.",
@@ -2324,7 +2323,7 @@
       "Migrants in those districts are unemployed",
       "Migration causes unemployment directly",
       "Individual data would show the same link",
-      "The two district shares move together"
+      "The two district shares are associated"
      ],
      "answerIndex": 3,
      "explanation": "Areal association supports areal statements, not individual ones.",
@@ -2497,9 +2496,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -2672,7 +2671,7 @@
     "Peru",
     "Indonesia"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "interpolation-idw-kriging-honest-uncertainty-surfaces",
@@ -2682,11 +2681,11 @@
    "accelerated": false,
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
-   "entry": "Rain gauges, air-quality monitors, and soil samples measure points, but decisions need surfaces: flood risk between gauges in Bangladesh, pasture condition between stations in Mongolia, pollution between monitors in Santiago. Interpolation estimates values where nothing was measured, and every method smuggles in assumptions about how the phenomenon varies between points. Inverse distance weighting assumes nearer measurements matter more, by a power the analyst chooses. Kriging learns that decay from the data and, crucially, returns an uncertainty surface alongside the estimate. This unit compares the methods, introduces the variogram, and insists that an interpolated map without its error map is half a result. Rainfall, soil, and pollution examples recur throughout, since each exposes a different failure mode when surfaces outrun their observations.",
+   "entry": "Rain gauges, air-quality monitors, and soil samples measure points, but decisions need surfaces: flood risk between gauges in Bangladesh, pasture condition between stations in Mongolia, pollution between monitors in Santiago. Interpolation estimates values where nothing was measured, and every method smuggles in assumptions about how the phenomenon varies between points. Inverse distance weighting assumes nearer measurements matter more, by a power the analyst chooses. Kriging estimates that decay from the data through a fitted variogram model and, crucially, returns an uncertainty surface alongside the estimate. This unit compares the methods, introduces the variogram, and insists that an interpolated map without its error map is half a result. Rainfall, soil, and pollution examples recur throughout, since each exposes a different failure mode when surfaces outrun their observations.",
    "study": [
     {
      "heading": "Interpolation is estimation, not measurement",
-     "body": "An interpolated surface is a model output with the visual authority of data. Between two rain gauges 80 kilometres apart in the Sahel fringe of Nigeria, the surface is mostly assumption, yet it renders in the same saturated colours as the gauge-dense delta. Honest practice therefore pairs every estimate surface with an uncertainty surface, masks areas too far from observations to support claims, and reports validation error from held-out points. The choice of method matters less than this discipline: a simple method with stated error beats a sophisticated one presented as ground truth. Support also matters: point measurements of soil lead in a Kathmandu courtyard do not estimate the same quantity as a block average over a ward, and methods that ignore support misstate both value and uncertainty.",
+     "body": "An interpolated surface is a model output with the visual authority of data. Between two rain gauges 80 kilometres apart — imagine a sparse network on the Sahel fringe of Nigeria, as a hypothetical illustration rather than a reported station inventory — the surface is mostly assumption, yet it renders in the same saturated colours as a gauge-dense delta. Honest practice therefore pairs every estimate surface with an uncertainty surface, masks areas too far from observations to support claims, and reports validation error from held-out points. The choice of method matters less than this discipline: a simple method with stated error beats a sophisticated one presented as ground truth. Support also matters: point measurements of soil lead in a Kathmandu courtyard do not estimate the same quantity as a block average over a ward, and methods that ignore support misstate both value and uncertainty.",
      "sourceRefs": [
       "osullivan2010",
       "isaaks1989"
@@ -2710,7 +2709,7 @@
     },
     {
      "heading": "Kriging: best linear unbiased prediction, with variance",
-     "body": "Ordinary kriging estimates each unmeasured location as a weighted average of observations, with weights solved from the variogram model so the estimator is unbiased and minimises prediction variance. Nearby, clustered observations share weight rather than double-counting, which IDW cannot do. The kriging variance at each location depends on the geometry of observations and the variogram, producing an uncertainty surface that widens away from gauges and in data gaps. Two cautions keep the method honest. Kriging variance is model-based: a wrong variogram yields confident, wrong errors. And kriging smooths, underestimating peaks and overestimating troughs, so threshold exceedance areas, such as land above a contamination limit in Vietnam's industrial zones, need conditional simulation or indicator methods rather than a single smoothed surface.",
+     "body": "Ordinary kriging estimates each unmeasured location as a weighted average of observations under an unknown constant local mean: the weights are constrained to sum to one, which makes the estimator unbiased under that mean assumption, and are solved from the fitted variogram model to minimise prediction variance among linear unbiased predictors. The result therefore rests on the constant-mean and spatial-structure assumptions; an unhandled trend or an invalid covariance model undermines both the estimate and its variance, and an exponential variogram model has only a practical range, its covariance approaching zero asymptotically rather than reaching it. Nearby, clustered observations share weight rather than double-counting, which IDW cannot do. The kriging variance at each location depends on the geometry of observations and the variogram, producing an uncertainty surface that widens away from gauges and in data gaps. Two cautions keep the method honest. Kriging variance is model-based: a wrong variogram yields confident, wrong errors. And kriging smooths, underestimating peaks and overestimating troughs, so threshold exceedance areas, such as land above a contamination limit in Vietnam's industrial zones, need conditional simulation or indicator methods rather than a single smoothed surface.",
      "sourceRefs": [
       "cressie1993",
       "osullivan2010"
@@ -2726,7 +2725,7 @@
     },
     {
      "heading": "Worked example: one estimate, two methods",
-     "body": "Teaching values: an unmeasured site lies 1 kilometre from a gauge reading 20 millimetres and 3 kilometres from a gauge reading 8 millimetres. IDW with power 2 weights the gauges by 1 and 1/9, giving an estimate of (20 + 8/9) divided by (1 + 1/9), about 18.8 millimetres, pulled strongly to the nearer gauge. Kriging weights cannot be read from those two distances alone: they also depend on the separation between the gauges themselves and on the fitted variogram model, including its nugget, sill, and range. With the gauges on opposite sides of the site (4 kilometres apart) and a spherical variogram with no nugget, sill 1, and range 10 kilometres, ordinary kriging weights are about 0.75 on the near gauge and 0.25 on the distant gauge (spherical covariances at 1, 3 and 4 km are about 0.85, 0.56 and 0.43 of the sill; solving the two ordinary-kriging equations with the unbiasedness constraint gives weights near 0.753 and 0.247), giving about 17.0 millimetres — more weight on the distant gauge than IDW gives it here, under those stated assumptions, not as a general rule. Kriging also reports a prediction standard deviation reflecting the gauge geometry and variogram. Neither number is the rainfall; each is an estimate under stated assumptions. Reporting the estimate, the method, its parameters, the validation error, and the distance to the nearest gauge converts a coloured pixel into a defensible claim. Method choice should follow the phenomenon's physics and the decision's stakes. Rainfall fields are smooth and anisotropic along fronts; soil contamination is patchy with sharp source boundaries; air pollution decays from roads and stacks. A method whose assumptions match that behaviour, validated in the places prediction is hardest, earns trust that a generic default cannot. Where stakes are high, such as remediation boundaries or flood-defence heights, single-surface estimates should give way to probability statements: the chance a threshold is exceeded, mapped with its own uncertainty. That shift, from coloured certainty to quantified risk, is the mature form of interpolation practice and the standard this unit's exercises are training toward.",
+     "body": "Teaching values: an unmeasured site lies 1 kilometre from a gauge reading 20 millimetres and 3 kilometres from a gauge reading 8 millimetres. IDW with power 2 weights the gauges by 1 and 1/9, giving an estimate of (20 + 8/9) divided by (1 + 1/9), about 18.8 millimetres, pulled strongly to the nearer gauge. Kriging weights cannot be read from those two distances alone: they also depend on the separation between the gauges themselves and on the fitted variogram model, including its nugget, sill, and range. With the gauges on opposite sides of the site (4 kilometres apart) and a spherical variogram with no nugget, sill 1, and range 10 kilometres, ordinary kriging weights are about 0.75 on the near gauge and 0.25 on the distant gauge (spherical covariances at 1, 3 and 4 km are about 0.85, 0.56 and 0.43 of the sill; solving the two ordinary-kriging equations with the unbiasedness constraint gives weights near 0.753 and 0.247), giving about 17.0 millimetres — more weight on the distant gauge than IDW gives it here, under those stated assumptions, not as a general rule.\n\nKriging also reports a prediction standard deviation reflecting the gauge geometry and variogram. Neither number is the rainfall; each is an estimate under stated assumptions. Reporting the estimate, the method, its parameters, the validation error, and the distance to the nearest gauge converts a coloured pixel into a defensible claim. Method choice should follow the phenomenon's physics and the decision's stakes. Rainfall fields are smooth and anisotropic along fronts; soil contamination is patchy with sharp source boundaries; air pollution decays from roads and stacks. A method whose assumptions match that behaviour, validated in the places prediction is hardest, earns trust that a generic default cannot.\n\nWhere stakes are high, such as remediation boundaries or flood-defence heights, single-surface estimates should give way to probability statements: the chance a threshold is exceeded, mapped with its own uncertainty. That shift, from coloured certainty to quantified risk, is the mature form of interpolation practice and the standard this unit's exercises are training toward.",
      "sourceRefs": [
       "osullivan2010",
       "cressie1993"
@@ -2818,15 +2817,15 @@
       "Nigeria"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: single symbol class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -2860,15 +2859,15 @@
        "unit": "mm"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; every plotted value is labelled in the chart",
      "sourceRef": "osullivan2010",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after O'Sullivan & Unwin (2010) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after O'Sullivan & Unwin (2010); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after O'Sullivan & Unwin (2010).",
      "projection": "Not applicable: chart",
      "normalization": "Stated teaching values; units on each bar",
      "classBreaks": "No class breaks: continuous computed values",
      "claim": "Distance weighting pulls the estimate toward the nearer gauge.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "IDW teaching example. Distance weighting pulls the estimate toward the nearer gauge. Chart values: Near gauge 1 km: 20 mm; Far gauge 3 km: 8 mm; IDW p=2 estimate: 18.8 mm; Simple mean: 14 mm.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
@@ -3155,12 +3154,12 @@
     {
      "id": "cressie1993",
      "citation": "Cressie, N. Statistics for Spatial Data, revised ed., Wiley, 1993.",
-     "locator": "Part I: variogram modelling and ordinary kriging chapters (Statistics for Spatial Data, revised ed.)"
+     "locator": "Ch. 2 Geostatistics (§2.3.1 Variogram; §2.6 Variogram Model Fitting); Ch. 3 Spatial Prediction and Kriging (§3.2 Ordinary Kriging)"
     },
     {
      "id": "isaaks1989",
      "citation": "Isaaks, E.H. and Srivastava, R.M. An Introduction to Applied Geostatistics, Oxford University Press, 1989.",
-     "locator": "Chapters on variogram modelling and ordinary kriging (An Introduction to Applied Geostatistics)"
+     "locator": "Ch. 4 Spatial description; Ch. 12 Ordinary Kriging; Ch. 15 Cross validation; Ch. 16 Modelling the sample variogram"
     },
     {
      "id": "pebesma2023",
@@ -3169,9 +3168,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -3189,7 +3188,7 @@
        "heading": "Interpolation is estimation, not measurement",
        "bullets": [
         "An interpolated surface is a model output with the visual authority of data.",
-        "Between two rain gauges 80 kilometres apart in the Sahel fringe of Nigeria, the surface is mostly assumption, yet it renders in the same saturated colours as the gauge-dense delta."
+        "Between two rain gauges 80 kilometres apart — imagine a sparse network on the Sahel fringe of Nigeria, as a hypothetical illustration rather than a reported station inventory — the surface is mostly assumption, yet it renders in the same saturated colours as a gauge-dense delta."
        ]
       },
       {
@@ -3251,7 +3250,7 @@
        "heading": "Interpolation is estimation, not measurement",
        "bullets": [
         "An interpolated surface is a model output with the visual authority of data.",
-        "Between two rain gauges 80 kilometres apart in the Sahel fringe of Nigeria, the surface is mostly assumption, yet it renders in the same saturated colours as the gauge-dense delta."
+        "Between two rain gauges 80 kilometres apart — imagine a sparse network on the Sahel fringe of Nigeria, as a hypothetical illustration rather than a reported station inventory — the surface is mostly assumption, yet it renders in the same saturated colours as a gauge-dense delta."
        ]
       },
       {
@@ -3271,7 +3270,7 @@
       {
        "heading": "Kriging: best linear unbiased prediction, with variance",
        "bullets": [
-        "Ordinary kriging estimates each unmeasured location as a weighted average of observations, with weights solved from the variogram model so the estimator is unbiased and minimises prediction variance.",
+        "Ordinary kriging estimates each unmeasured location as a weighted average of observations under an unknown constant local mean: the weights are constrained to sum to one, which makes the estimator unbiased under that mean assumption, and are solved from the fitted variogram model to minimise prediction variance among linear unbiased predictors. The result therefore rests on the constant-mean and spatial-structure assumptions; an unhandled trend or an invalid covariance model undermines both the estimate and its variance, and an exponential variogram model has only a practical range, its covariance approaching zero asymptotically rather than reaching it.",
         "Nearby, clustered observations share weight rather than double-counting, which IDW cannot do."
        ]
       },
@@ -3344,7 +3343,7 @@
     "Brazil",
     "Vietnam"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "spatial-regression-ols-assumptions-lag-error-models",
@@ -3358,7 +3357,7 @@
    "study": [
     {
      "heading": "OLS in space: what is being assumed",
-     "body": "Ordinary least squares fits an outcome as a linear combination of predictors plus an error term, assuming errors are independent, with constant variance, and predictors are exogenous — in plain terms, predictors are not caused by the outcome or correlated with the error term; a predictor that fails this is endogenous. Geographic data strain each assumption. Independence fails when neighbouring districts share unmeasured influences, from monsoon exposure in India to informal labour markets spanning Brazilian municipalities. Constant variance fails when rates from small populations are noisier than rates from large ones, the small-number problem returning as heteroskedasticity. Exogeneity fails when predictors and outcome cause each other, as roads follow growth and growth follows roads in Kenyan counties. None of this makes OLS useless; it makes unexamined OLS indefensible. The workflow is fit, map residuals, test them, and let the diagnosis choose the remedy.",
+     "body": "Ordinary least squares fits an outcome as a linear combination of predictors plus an error term by minimising squared residuals; that minimisation needs no independence assumption by itself, while the usual efficiency claims and conventional standard errors rest on stronger conditions — errors uncorrelated with constant variance, and predictors exogenous — in plain terms, predictors are not caused by the outcome or correlated with the error term; a predictor that fails this is endogenous. Geographic data strain each assumption. Independence fails when neighbouring districts share unmeasured influences, from monsoon exposure in India to informal labour markets spanning Brazilian municipalities. Constant variance fails when rates from small populations are noisier than rates from large ones, the small-number problem returning as heteroskedasticity. Exogeneity fails when predictors and outcome cause each other, as roads follow growth and growth follows roads in Kenyan counties. None of this makes OLS useless; it makes unexamined OLS indefensible. The workflow is fit, map residuals, test them, and let the diagnosis choose the remedy.",
      "sourceRefs": [
       "anselin1988",
       "lesage2009"
@@ -3369,7 +3368,8 @@
      "body": "The first check is geographic: map OLS residuals and compute Moran's I on them. Patterned residuals, clusters of over- and under-prediction, say the model misses spatial structure. Lagrange multiplier tests then discriminate between the two classic alternatives: a spatial lag process, where the outcome itself spills over, and a spatial error process, where omitted spatially patterned drivers contaminate the errors. Robust versions of each test adjust for the presence of the other. The sequence matters because the remedies estimate different quantities. Fitting a lag model when the truth is error dependence invents spillovers; fitting an error model when outcomes truly spill over buries the mechanism of interest. Diagnosis first, model second, is the whole discipline of this unit.",
      "sourceRefs": [
       "anselin1988",
-      "osullivan2010"
+      "osullivan2010",
+      "anselin-etal-1996"
      ]
     },
     {
@@ -3390,7 +3390,7 @@
     },
     {
      "heading": "Beyond the preview: heterogeneity and scale",
-     "body": "Two further complications deserve naming at preview level. Relationships may vary across space: the income-health gradient in coastal Vietnam need not match the highlands, and geographically weighted regression estimates local coefficients, at the cost of many implicit comparisons and bandwidth choices resembling kernel density. And every model here inherits areal problems from earlier units: MAUP sensitivity, denominator error in rate outcomes, and boundary vintage all propagate into coefficients. Count outcomes with population offsets, such as Poisson or negative binomial models for clinic visits, often fit better than OLS on rates. The preview boundary is deliberate: this unit certifies diagnosis and model-choice logic, while estimation theory, Bayesian hierarchical spatial models, and space-time extensions belong to graduate study built on these foundations.",
+     "body": "Two further complications deserve naming at preview level. Relationships may vary across space: the income-health gradient in coastal Vietnam need not match the highlands, and geographically weighted regression estimates local coefficients, at the cost of many implicit comparisons and bandwidth choices resembling kernel density. And every model here inherits areal problems from earlier units: MAUP sensitivity, denominator error in rate outcomes, and boundary vintage all propagate into coefficients. Count outcomes modelled with a population offset — a known exposure term, usually log population, added to the model so coefficients describe rates — such as Poisson or negative binomial models for clinic visits, often fit better than OLS on rates. The preview boundary is deliberate: this unit certifies diagnosis and model-choice logic, while estimation theory, Bayesian hierarchical spatial models, and space-time extensions belong to graduate study built on these foundations.",
      "sourceRefs": [
       "osullivan2010",
       "pebesma2023"
@@ -3398,10 +3398,11 @@
     },
     {
      "heading": "Worked example: reading a diagnosis",
-     "body": "Teaching scenario: OLS regresses district dengue incidence in Colombia on rainfall, elevation, and housing quality. Residuals map into a coherent northern cluster of under-prediction, Moran's I on residuals is positive and significant, and robust Lagrange multiplier tests favour error over lag dependence. The defensible reading is an omitted, spatially patterned driver, perhaps vector-control coverage or water-storage practice, rather than district-to-district spillover of incidence itself. The analyst refits a spatial error model, reports that coefficients move modestly while standard errors widen, and, more importantly, goes looking for the omitted variable — because if that omitted driver (say vector-control coverage) is correlated with housing quality, the housing coefficient itself is biased, and an error model, which only re-weights the residual pattern, does not repair that omitted-variable bias. If instead theory and tests favoured lag dependence, the report would centre on rho and direct-indirect effect decomposition. Same data, same first model, different diagnosis, different science. Model comparison completes the preview. Spatial specifications should be compared on diagnostics, information criteria, out-of-sample prediction, and process plausibility together, not on any single number, and sensitivity to the weights matrix belongs in the results rather than a footnote. Where lag and error models both fit, theory and study design must arbitrate, because the two imply different interventions: spillover models suggest treating neighbours, error models suggest finding the omitted driver. Reporting that ambiguity honestly, with both fits shown, serves decision-makers better than a forced winner. Graduate extensions, Bayesian hierarchical models, space-time specifications, and endogenous weights, build directly on the diagnostic habits established here.",
+     "body": "Teaching scenario: OLS regresses district dengue incidence in Colombia on rainfall, elevation, and housing quality. Residuals map into a coherent northern cluster of under-prediction, Moran's I on residuals is positive and significant, and robust Lagrange multiplier tests favour error over lag dependence. The defensible reading is an omitted, spatially patterned driver, perhaps vector-control coverage or water-storage practice, rather than district-to-district spillover of incidence itself. The analyst refits a spatial error model, reports that coefficients move modestly while standard errors widen, and, more importantly, goes looking for the omitted variable — because if that omitted driver (say vector-control coverage) is correlated with housing quality, the housing coefficient itself is biased, and an error model, which only re-weights the residual pattern, does not repair that omitted-variable bias. If instead theory and tests favoured lag dependence, the report would centre on rho and direct-indirect effect decomposition. Same data, same first model, different diagnosis, different science. Model comparison completes the preview. Spatial specifications should be compared on diagnostics, information criteria, out-of-sample prediction, and process plausibility together, not on any single number, and sensitivity to the weights matrix belongs in the results rather than a footnote. Where lag and error models both fit, theory and study design must arbitrate, because the two imply different interventions: spillover models suggest treating neighbours, error models suggest finding the omitted driver. Reporting that ambiguity honestly, with both fits shown, serves decision-makers better than a forced winner. Graduate extensions, Bayesian hierarchical models, space-time specifications, and endogenous weights, build directly on the diagnostic habits established here.\n\nThe diagnosis chart for this unit uses stated scenario inputs, not estimates from this example: an OLS slope of 2.0 units, residual Moran's I of 0.42, a lag coefficient rho of 0.35 and an error coefficient lambda of 0.48. Rho and lambda belong to rival models — a lag model and an error model respectively — and are not fitted together here; they illustrate the kinds of quantities each remedy would report if that remedy were chosen.",
      "sourceRefs": [
       "anselin1988",
-      "lesage2009"
+      "lesage2009",
+      "anselin-etal-1996"
      ]
     },
     {
@@ -3416,7 +3417,7 @@
    "concepts": [
     {
      "term": "Ordinary least squares",
-     "definition": "Linear regression minimising squared residuals under independence assumptions.",
+     "definition": "Linear regression minimising squared residuals; conventional standard errors and efficiency claims add assumptions about error correlation, variance and predictor exogeneity.",
      "sourceRefs": [
       "anselin1988",
       "lesage2009"
@@ -3491,15 +3492,15 @@
       "Indonesia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: single symbol class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -3533,18 +3534,18 @@
        "unit": "coefficient"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching scenario values stated in the chart note; not estimated from a dataset",
      "sourceRef": "anselin1988",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Anselin (1988) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Anselin (1988); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Anselin (1988).",
      "projection": "Not applicable: chart",
      "normalization": "Stated teaching values; units on each bar",
-     "classBreaks": "No class breaks: continuous computed values",
-     "claim": "Residual pattern, not fit alone, chooses the spatial remedy.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Diagnosis quantities in teaching scenarios. Residual pattern, not fit alone, chooses the spatial remedy. Chart values: OLS slope teaching: 2.0 units; Residual Moran I teaching: 0.42 Moran I; Lag rho teaching: 0.35 coefficient; Error lambda teaching: 0.48 coefficient.",
+     "classBreaks": "No class breaks: stated teaching values",
+     "claim": "Four stated teaching quantities illustrate the kinds of numbers a spatial diagnosis reports; they are scenario inputs, not estimates, and no district residuals are plotted.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "altText": "Diagnosis quantities in teaching scenarios. Four stated teaching quantities illustrate the kinds of numbers a spatial diagnosis reports; they are scenario inputs, not estimates, and no district residuals are plotted. Chart values: OLS slope teaching: 2.0 units; Residual Moran I teaching: 0.42 Moran I; Lag rho teaching: 0.35 coefficient; Error lambda teaching: 0.48 coefficient.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
-     "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units.",
+     "chartNote": "Stated scenario inputs, not estimates: OLS slope 2.0, residual Moran I 0.42, lag rho 0.35, error lambda 0.48. Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units.",
      "sourceRefs": [
       "anselin1988"
      ]
@@ -3634,7 +3635,7 @@
     {
      "question": "Patterned OLS residuals on a map primarily indicate:",
      "options": [
-      "The outcome variable was measured in rates",
+      "The outcome variable was recorded as a rate",
       "Missing spatial structure in the model",
       "Predictors are too strongly correlated",
       "The weights matrix was row-standardised"
@@ -3708,7 +3709,7 @@
      "claimRef": "spatial-regression-ols-assumptions-lag-error-models:residual-autocorrelation-is-the-diagnostic-that-matters",
      "sourceRefs": [
       "anselin1988",
-      "osullivan2010"
+      "anselin-etal-1996"
      ]
     },
     {
@@ -3838,7 +3839,7 @@
     {
      "id": "lesage2009",
      "citation": "LeSage, J. and Pace, R.K. Introduction to Spatial Econometrics, CRC Press, 2009.",
-     "locator": "Chapters on spatial lag/error models and direct, indirect and total effects decomposition (Introduction to Spatial Econometrics)"
+     "locator": "Ch. 2 Motivating and Interpreting Spatial Econometric Models (spatial lag/error models; direct, indirect and total effects); Ch. 6 Model Comparison"
     },
     {
      "id": "osullivan2010",
@@ -3852,9 +3853,14 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
+    },
+    {
+     "id": "anselin-etal-1996",
+     "citation": "Anselin, L., Bera, A. K., Florax, R. and Yoon, M. J. (1996). Simple diagnostic tests for spatial dependence. Regional Science and Urban Economics, 26(1), 77–104. doi:10.1016/0166-0462(95)02111-6",
+     "locator": "Whole article: robust Lagrange multiplier tests for spatial lag and spatial error dependence"
     }
    ],
    "lecture": {
@@ -3871,7 +3877,7 @@
       {
        "heading": "OLS in space: what is being assumed",
        "bullets": [
-        "Ordinary least squares fits an outcome as a linear combination of predictors plus an error term, assuming errors are independent, with constant variance, and predictors are exogenous — in plain terms, predictors are not caused by the outcome or correlated with the error term; a predictor that fails this is endogenous.",
+        "Ordinary least squares fits an outcome as a linear combination of predictors plus an error term by minimising squared residuals; that minimisation needs no independence assumption by itself, while the usual efficiency claims and conventional standard errors rest on stronger conditions — errors uncorrelated with constant variance, and predictors exogenous — in plain terms, predictors are not caused by the outcome or correlated with the error term; a predictor that fails this is endogenous.",
         "Geographic data strain each assumption."
        ]
       },
@@ -3933,7 +3939,7 @@
       {
        "heading": "OLS in space: what is being assumed",
        "bullets": [
-        "Ordinary least squares fits an outcome as a linear combination of predictors plus an error term, assuming errors are independent, with constant variance, and predictors are exogenous — in plain terms, predictors are not caused by the outcome or correlated with the error term; a predictor that fails this is endogenous.",
+        "Ordinary least squares fits an outcome as a linear combination of predictors plus an error term by minimising squared residuals; that minimisation needs no independence assumption by itself, while the usual efficiency claims and conventional standard errors rest on stronger conditions — errors uncorrelated with constant variance, and predictors exogenous — in plain terms, predictors are not caused by the outcome or correlated with the error term; a predictor that fails this is endogenous.",
         "Geographic data strain each assumption."
        ]
       },
@@ -4027,7 +4033,7 @@
     "Ethiopia",
     "Vietnam"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "sampling-in-space-survey-design-nonresponse-geography",
@@ -4072,7 +4078,7 @@
     },
     {
      "heading": "Nonresponse has a geography",
-     "body": "Unit nonresponse, refusal, absence, and inaccessibility rarely scatter randomly. Gated compounds in Nairobi, seasonal migration from Bangladeshi chars, insecurity in parts of northern Nigeria, and flood-cut villages each remove particular kinds of households from particular places, biasing estimates toward the present, the reachable, and the willing. Item nonresponse patterns similarly, income questions failing where livelihoods are informal or sensitive. Defences begin in the field: callbacks at varied times, local-language interviewers, replacement rules that preserve probabilities rather than substituting the neighbour who happens to be home. Analytically, response-propensity weighting classes and calibration to known population margins adjust what can be adjusted, while sensitivity analysis bounds what cannot. A response-rate map belongs in every survey report; uniform rates reassure, patterned rates warn.",
+     "body": "Unit nonresponse, refusal, absence, and inaccessibility rarely scatter randomly. Gated compounds in Nairobi, seasonal migration from Bangladeshi chars (riverine islands), insecurity in parts of northern Nigeria, and flood-cut villages each remove particular kinds of households from particular places, biasing estimates toward the present, the reachable, and the willing. Item nonresponse patterns similarly, income questions failing where livelihoods are informal or sensitive. Defences begin in the field: callbacks at varied times, local-language interviewers, replacement rules that preserve probabilities rather than substituting the neighbour who happens to be home. Analytically, response-propensity weighting classes and calibration to known population margins adjust what can be adjusted, while sensitivity analysis bounds what cannot. A response-rate map belongs in every survey report; uniform rates reassure, patterned rates warn.",
      "sourceRefs": [
       "clifford2016",
       "osullivan2010"
@@ -4088,7 +4094,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Treating a large convenience sample as representative because it is large. Substituting available neighbours for absent sampled households and keeping original weights. Reporting response rates without their geography, or pooling refusals with inaccessibility. Analysing clustered samples with simple-random-sampling standard errors, understating uncertainty by the design effect. Oversampling a stratum for precision then publishing unweighted estimates. Using an outdated frame and describing results as current population values. Each error is prevented by documenting probabilities, preserving them through fieldwork, weighting and variance estimation that respect the design, and mapping who was missed.",
+     "body": "Treating a large convenience sample as representative because it is large. Substituting available neighbours for absent sampled households and keeping original weights. Reporting response rates without their geography, or pooling refusals with inaccessibility. Analysing clustered samples with simple-random-sampling standard errors: the design effect is a variance ratio, so standard errors scale with its square root — a design effect of 4 multiplies variance by 4 and the standard error by 2 — and not every clustered design inflates variance for every estimator. Oversampling a stratum for precision then publishing unweighted estimates. Using an outdated frame and describing results as current population values. Each error is prevented by documenting probabilities, preserving them through fieldwork, weighting and variance estimation that respect the design, and mapping who was missed.",
      "sourceRefs": [
       "clifford2016"
      ]
@@ -4171,15 +4177,15 @@
       "Kenya"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: single symbol class",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -4213,18 +4219,18 @@
        "unit": "units"
       }
      ],
-     "dataSource": "Original teaching values, computed from the stated inputs",
+     "dataSource": "Original teaching values; inputs stated in the chart note and worked example",
      "sourceRef": "clifford2016",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Clifford et al. (2016) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Clifford et al. (2016); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Clifford et al. (2016).",
      "projection": "Not applicable: chart",
      "normalization": "Stated teaching values; units on each bar",
      "classBreaks": "No class breaks: continuous computed values",
      "claim": "Weights, not sample counts, reconstruct the population.",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "altText": "Oversampling and weights in the teaching example. Weights, not sample counts, reconstruct the population. Chart values: City weight: 900 households represented; Remote weight: 100 households represented; Unweighted mean: 14 units; Weighted mean: 18.8 units.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
-     "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units.",
+     "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units. Inputs: city stratum 90,000 households, 100 sampled, sample mean 20 units; remote stratum 10,000 households, 100 sampled, sample mean 8 units; design weights 900 and 100, as in the worked example.",
      "sourceRefs": [
       "clifford2016"
      ]
@@ -4503,7 +4509,7 @@
     },
     {
      "id": "stevensolsen2004",
-     "citation": "Stevens, D.L. and Olsen, A.R. 'Spatially balanced sampling of natural resources', Journal of the American Statistical Association, 2004.",
+     "citation": "Stevens, D. L., Jr. and Olsen, A. R. (2004). Spatially balanced sampling of natural resources. Journal of the American Statistical Association, 99(465), 262–278. doi:10.1198/016214504000000250",
      "locator": "whole article: GRTS design"
     },
     {
@@ -4513,9 +4519,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -4623,7 +4629,7 @@
        "heading": "Nonresponse has a geography",
        "bullets": [
         "Unit nonresponse, refusal, absence, and inaccessibility rarely scatter randomly.",
-        "Gated compounds in Nairobi, seasonal migration from Bangladeshi chars, insecurity in parts of northern Nigeria, and flood-cut villages each remove particular kinds of households from particular places, biasing estimates toward the present, the reachable, and the willing."
+        "Gated compounds in Nairobi, seasonal migration from Bangladeshi chars (riverine islands), insecurity in parts of northern Nigeria, and flood-cut villages each remove particular kinds of households from particular places, biasing estimates toward the present, the reachable, and the willing."
        ]
       },
       {
@@ -4686,7 +4692,7 @@
     "Brazil",
     "Nepal"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   }
  ]
 }
