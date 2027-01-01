@@ -4,10 +4,10 @@ import Link from 'next/link'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { BiologyDiagramFigure } from '@/components/Biology/Diagram'
 import { BiologyLecturePlayer } from '@/components/Biology/LecturePlayer'
-import { BIOLOGY_SAMPLE_FIXTURE } from '@/lib/biology/data'
 import { biologyLecturesFor } from '@/lib/biology/lecture'
 import {
   BIOLOGY_COUNTS,
+  BIOLOGY_SAMPLE_FIXTURE,
   BIOLOGY_PATH_LIST,
   BIOLOGY_PLANS,
   BIOLOGY_SECTION_LIST,
@@ -17,7 +17,7 @@ import {
   nextBiologyUnit,
   type BiologySection,
 } from '@/lib/biology/registry'
-import type { BiologyUnitRecord } from '@/lib/biology/types'
+import type { BiologyUnitMeta, BiologyUnitRecord } from '@/lib/biology/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import type { SectionState } from '@/components/Study/StudySection'
 
@@ -104,7 +104,7 @@ function useBiologyState(): { ctx: BiologyContext | null; error: string } {
   return { ctx: { state, signedOut: localMode, post }, error }
 }
 
-function unitStatus(ctx: BiologyContext | null, unit: BiologyUnitRecord): string {
+function unitStatus(ctx: BiologyContext | null, unit: Pick<BiologyUnitMeta, 'id'>): string {
   const topic = ctx?.state.topics.find((t) => t.topic_id === unit.id)
   if (topic?.status === 'done') return 'completed'
   if (topic?.status === 'in-progress') return 'in progress'
@@ -144,7 +144,7 @@ function UnitList({
   ctx,
 }: {
   base: string
-  units: BiologyUnitRecord[]
+  units: BiologyUnitMeta[]
   ctx: BiologyContext | null
 }) {
   return (

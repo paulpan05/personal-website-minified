@@ -129,10 +129,30 @@ export interface BiologyUnit {
   }
 }
 
-/** A unit as committed in generated data.ts, with its source fingerprint. */
-export interface BiologyUnitRecord extends BiologyUnit {
-  /** sha256 of the canonical unit JSON this record was generated from. */
+/** A unit as committed in generated data-<section>.ts, with its
+ * source fingerprint (over the full authoring JSON, pre-slimming).
+ * Lecture slides/narration, claimIds, and summary are not shipped
+ * in full records: the player uses the R2 manifest (chapters/
+ * duration), transcripts live in R2, and summary lives in meta.ts.
+ * Shipping them pushed the single Worker past 64 MiB. */
+export interface BiologyUnitRecord
+  extends Omit<BiologyUnit, 'lecture' | 'summary'> {
   fingerprint: string
+}
+
+/** Metadata-only unit record for hub/section/plan rendering.
+ * The full unit loads server-side per section (unit-data.ts) so
+ * client bundles never carry the whole corpus. */
+export interface BiologyUnitMeta {
+  id: string
+  sectionId: string
+  title: string
+  summary: string
+  hours: number
+  core: boolean
+  cards: number
+  quiz: number
+  hasCode: boolean
 }
 
 export interface BiologySectionDef {
