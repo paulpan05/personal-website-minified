@@ -14,7 +14,7 @@
  "question": "How does a merging binary's gravitational-wave chirp encode its masses and distance, and how do interferometers detect strains near 10⁻²¹?",
  "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
  "entry": {
-  "invitation": "Two black holes spiralling together stretch and squeeze space itself, by a strain of about 10^-21 at Earth. That is about 1/400 of a proton diameter over a 4 km detector arm, yet it is now routine astronomy.",
+  "invitation": "Two black holes spiralling together stretch and squeeze space itself, by a strain of about 10^-21 at Earth. For an optimally aligned plus-polarised wave that is a differential displacement between the two 4 km arms of about 1/400 of a proton diameter — each arm changes by about half that — yet it is now routine astronomy.",
   "whyItMatters": "Gravitational waves carry information no telescope can: the masses and spins of merging compact objects from the waveform's phase evolution, and their distance principally from its amplitude once source parameters, orientation, and detector response are accounted for. They opened a new observational window in 2015.",
   "shortAnswer": "A binary loses orbital energy to gravitational radiation, so its orbit shrinks and both the wave frequency and amplitude climb: the chirp. During the long inspiral, general relativity predicts the frequency evolution depends chiefly on one mass combination, the chirp mass, which can therefore be measured to percent level or better from the phase alone. The wave amplitude then gives the luminosity distance directly, with no calibration ladder, though it is entangled with the binary's orientation. Detectors are laser interferometers with arms kilometres long; a passing wave changes the arm-length difference, shifting the interference pattern. Sensitivity is a noise budget: seismic motion at low frequencies, thermal noise in mirrors and suspensions in the middle, and photon shot noise at high frequencies shape a bucket of best sensitivity near a hundred hertz. Matched filtering correlates the data stream with predicted waveforms from banks of templates, pulling signals with strain near ten to the minus twenty-first out of noise. The first detection, GW150914 in 2015, was a merger of black holes of about 36 and 29 solar masses (total near 65 solar masses, source-frame chirp mass near 28) seen in both LIGO detectors.",
   "canSay": [
@@ -185,7 +185,7 @@
    "title": "Reading masses and distances",
    "bullets": [
     {
-     "text": "Strain of 10^-21 across a 4 km arm is a displacement near 4×10^-18 m, about 1/400 of a proton diameter (about 1.7×10^-15 m). Interferometers reach this by phase readout of a bright laser, seismic isolation stacks, and averaging over many optical cycles, not by measuring one atom's position.",
+     "text": "Strain of 10^-21 with 4 km arms is, for an optimally aligned plus-polarised wave, a differential displacement between the arms near hL = 4×10^-18 m, about 1/400 of a proton diameter (about 1.7×10^-15 m); each individual arm changes by about half that, near 2×10^-18 m. Interferometers reach this by phase readout of a bright laser, seismic isolation stacks, and averaging over many optical cycles, not by measuring one atom's position.",
      "claimIds": [
       "C01"
      ],
@@ -403,8 +403,8 @@
   },
   {
    "id": "k6",
-   "front": "Displacement from h=10⁻²¹ over 4 km?",
-   "back": "About 4×10⁻¹⁸ m, roughly 1/400 of a proton diameter.",
+   "front": "Differential displacement from h=10⁻²¹ with 4 km arms?",
+   "back": "Differential hL about 4×10⁻¹⁸ m between the arms, roughly 1/400 of a proton diameter; each arm moves about half that.",
    "claimIds": [
     "C06"
    ],
@@ -622,12 +622,12 @@
   },
   {
    "id": "q8",
-   "question": "GW150914's importance was that it:",
+   "question": "GW150914's importance was that it was the:",
    "options": [
-    "measured H0 to one percent precision",
+    "first percent-level Hubble-constant measure",
     "first direct gravitational-wave detection",
-    "detected primordial B-mode polarisation",
-    "proved dark energy is a cosmological constant"
+    "first primordial B-mode polarisation detection",
+    "first proof of a cosmological constant"
    ],
    "answerIndex": 1,
    "explanation": "A 2015 binary black-hole merger in both LIGO detectors.",
@@ -754,6 +754,10 @@
   {
    "sourceId": "abbott-gw170817-siren-2017",
    "note": "GW170817 standard-siren measurement (2017)"
+  },
+  {
+   "sourceId": "abbott-gwtc3-2023",
+   "note": "GWTC-3 compact-binary catalogue, sky localisations (2023)"
   }
  ],
  "datedFacts": [
@@ -763,9 +767,9 @@
    "sourceId": "abbott-gw150914-2016"
   },
   {
-   "fact": "Typical network localisations span tens to hundreds of square degrees",
-   "asOf": "mid-2020s",
-   "sourceId": "advanced-ligo-2015"
+   "fact": "In GWTC-3, typical network localisations span tens to hundreds of square degrees, with well-observed three-detector events far tighter",
+   "asOf": "GWTC-3 catalogue (events through O3, published 2023)",
+   "sourceId": "abbott-gwtc3-2023"
   }
  ]
 }

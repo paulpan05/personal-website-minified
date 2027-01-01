@@ -418,5 +418,35 @@
     "id": "bastian-lardo-2018",
     "half": "astronomy",
     "cite": "Bastian & Lardo, \u201cMultiple Stellar Populations in Globular Clusters,\u201d Annual Review of Astronomy and Astrophysics 56, 83\u2013136 (2018)"
+  },
+  {
+    "id": "altamimi-itrf2020-pmm-2023",
+    "half": "earth",
+    "cite": "Altamimi et al., ITRF2020 plate motion model, Geophys. Res. Lett. 50, e2023GL106373 (2023)"
+  },
+  {
+    "id": "wurzer-rainonsnow-2016",
+    "half": "earth",
+    "cite": "W\u00fcrzer, Jonas, Wever & Lehning, Influence of initial snowpack properties on runoff formation during rain-on-snow events, J. Hydrometeorol. 17, 1801\u20131815 (2016)"
+  },
+  {
+    "id": "wilson-fluxnet-2002",
+    "half": "earth",
+    "cite": "Wilson et al., Energy balance closure at FLUXNET sites, Agric. For. Meteorol. 113, 223\u2013243 (2002)"
+  },
+  {
+    "id": "gravity-flare-2018",
+    "half": "astronomy",
+    "cite": "GRAVITY Collaboration, Detection of orbital motions near the last stable circular orbit of the massive black hole SgrA*, A&A 618, L10 (2018)"
+  },
+  {
+    "id": "baganoff-xray-2001",
+    "half": "astronomy",
+    "cite": "Baganoff et al., Rapid X-ray flaring from the direction of the supermassive black hole at the Galactic Centre, Nature 413, 45\u201348 (2001)"
+  },
+  {
+    "id": "abbott-gwtc3-2023",
+    "half": "astronomy",
+    "cite": "Abbott et al. (LIGO/Virgo/KAGRA), GWTC-3: Compact binary coalescences observed by LIGO and Virgo during the second part of the third observing run, Phys. Rev. X 13, 041039 (2023)"
   }
 ]

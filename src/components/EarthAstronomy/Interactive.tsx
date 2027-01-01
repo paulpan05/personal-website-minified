@@ -140,9 +140,11 @@ export function SectionUnitList({
 
 export function UnitInteractive({
   unit,
+  lectureOutline = [],
   children,
 }: {
   unit: UnitInteractiveData
+  lectureOutline?: string[]
   children: ReactNode
 }) {
   const { ctx, error } = useEarthAstronomyState()
@@ -150,7 +152,7 @@ export function UnitInteractive({
     <>
       <SyncNotice error={error} />
       <ProgressControls unit={unit} ctx={ctx} />
-      <EarthAstronomyLecturePlayer unitId={unit.id} ctx={ctx} />
+      <EarthAstronomyLecturePlayer unitId={unit.id} ctx={ctx} outline={lectureOutline} />
       {children}
       <Practice unit={unit} ctx={ctx} />
       <Flashcards unit={unit} ctx={ctx} />

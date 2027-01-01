@@ -1,39 +1,38 @@
 import type { UnitDiagram } from '@/lib/earth-astronomy/types'
 
 /**
- * Original schematic SVG generated from a diagram's kind + spec,
- * ported from scripts/gen_lecture_scripts.py `svg_diagram` so the
- * page figure matches the lecture slide figure: label fragments are
- * split from the spec text, geometry is seeded deterministically by
- * unit+diagram id. The spec is internal compose data (axes, units,
- * series, values/formula) and is never rendered to students: the
- * finished caption field renders under the figure, the alt field is
- * the accessible description, and in-figure labels are short cleaned
- * fragments of the spec's data description.
+ * Original schematic SVG for a diagram. The internal spec is compose
+ * data (axes, units, series, values) and is never rendered to
+ * students — not even as in-figure label fragments, which previously
+ * truncated spec sentences into unreadable partial text. In-figure
+ * text is therefore only complete, finished wording: the diagram
+ * title wrapped in full (never truncated), complete generic axis /
+ * part labels, and a schematic notice. The finished caption under
+ * the figure carries the data description; the alt field is the
+ * accessible description. Geometry is seeded deterministically by
+ * unit+diagram id.
  */
 
-/** Strip compose-instruction voice from a spec fragment for use as a
- * short in-figure label; the fragment's data content stays. */
-function cleanLabel(t: string): string {
-  return t
-    .replace(/\s+/g, ' ')
-    .trim()
-    .replace(/^(schematic|illustrative|plot|figure|diagram|chart|map|profile|cross-section|timeline|spectrum|orbit diagram)\s*:\s*/i, '')
-    .replace(/^(x|y)([- ]axis)?\s*:\s*/i, '')
-    .replace(/^(label|mark|annotate|shade|show|draw|plot|state|note|indicate|highlight)\s+(the\s+|a\s+)?/i, '')
-    .replace(/\.$/, '')
-    .trim()
+export const DIAGRAM_TITLE_WRAP = 46
+export const DIAGRAM_TITLE_MAX_LINES = 3
+
+/** Wrap text by word without losing any of it. */
+export function wrapComplete(text: string, perLine: number): string[] {
+  const lines: string[] = []
+  let line = ''
+  for (const word of text.split(/\s+/).filter(Boolean)) {
+    if (line && (line + ' ' + word).length > perLine) {
+      lines.push(line)
+      line = word
+    } else {
+      line = line ? line + ' ' + word : word
+    }
+  }
+  if (line) lines.push(line)
+  return lines
 }
 
-function trunc(t: string, n: number): string {
-  const clean = t.replace(/\s+/g, ' ').trim()
-  if (clean.length <= n) return clean
-  const cut = clean.slice(0, n - 1)
-  const at = cut.lastIndexOf(' ')
-  return `${at > 0 ? cut.slice(0, at) : cut}…`
-}
-
-/** Deterministic seed hash (same role as the md5 prefix in Python). */
+/** Deterministic seed hash. */
 function seedHash(seed: string): number {
   let h = 2166136261
   for (let i = 0; i < seed.length; i++) {
@@ -50,15 +49,10 @@ export function DiagramFigure({
   diagram: UnitDiagram
   seed: string
 }) {
-  const frags = diagram.spec
-    .split(/[;,]/)
-    .map((f) => cleanLabel(f))
-    .filter((f) => f.length > 3)
-    .slice(0, 4)
-  while (frags.length < 4) frags.push(diagram.title)
-  const labels = frags.map((f) => trunc(f, 26))
   const h = seedHash(seed)
   const kind = diagram.kind
+  const titleLines = wrapComplete(diagram.title, DIAGRAM_TITLE_WRAP)
+  const titleFont = titleLines.length > 2 ? 28 : 34
 
   let body: React.ReactNode
   if (['plot', 'spectrum', 'hr', 'profile', 'lightcurve'].includes(kind)) {
@@ -69,7 +63,7 @@ export function DiagramFigure({
     body = (
       <>
         <line x1="130" y1="500" x2="990" y2="500" stroke="#12355b" strokeWidth="4" />
-        <line x1="130" y1="500" x2="130" y2="110" stroke="#12355b" strokeWidth="4" />
+        <line x1="130" y1="500" x2="130" y2="170" stroke="#12355b" strokeWidth="4" />
         <polyline
           points={pts.map((p) => `${p.x},${p.y}`).join(' ')}
           fill="none"
@@ -79,22 +73,22 @@ export function DiagramFigure({
         {pts.map((p, i) => (
           <circle key={i} cx={p.x} cy={p.y} r="9" fill="#b45309" />
         ))}
-        <text x="560" y="545" fontSize="26" fill="#12355b" fontFamily="monospace" textAnchor="middle">
-          {labels[0]}
+        <text x="560" y="545" fontSize="26" fill="#12355b" fontFamily="sans-serif" textAnchor="middle">
+          Schematic horizontal axis — see caption
         </text>
         <text
           x="52"
-          y="310"
+          y="335"
           fontSize="26"
           fill="#12355b"
-          fontFamily="monospace"
+          fontFamily="sans-serif"
           textAnchor="middle"
-          transform="rotate(-90 52 310)"
+          transform="rotate(-90 52 335)"
         >
-          {labels[1]}
+          Schematic vertical axis — see caption
         </text>
-        <text x="700" y="150" fontSize="27" fill="#0f766e" fontFamily="sans-serif">
-          {labels[2]}
+        <text x="700" y="200" fontSize="27" fill="#0f766e" fontFamily="sans-serif">
+          Schematic trend
         </text>
       </>
     )
@@ -102,8 +96,8 @@ export function DiagramFigure({
     body = (
       <>
         {[0, 1, 2, 3].map((i) => {
-          const y = 170 + ((h >> i) % 3) * 55
-          const ht = 330 - ((h >> i) % 3) * 55
+          const y = 200 + ((h >> i) % 3) * 45
+          const ht = 300 - ((h >> i) % 3) * 45
           return (
             <g key={i}>
               <rect
@@ -117,61 +111,57 @@ export function DiagramFigure({
               />
               <text
                 x={192 + i * 235}
-                y={y + 42}
-                fontSize="23"
+                y={y + 44}
+                fontSize="25"
                 fill="#ffffff"
                 fontFamily="sans-serif"
                 textAnchor="middle"
               >
-                {labels[i].slice(0, 20)}
+                {`Part ${i + 1} of 4`}
               </text>
             </g>
           )
         })}
+        <text x="536" y="560" fontSize="26" fill="#12355b" fontFamily="sans-serif" textAnchor="middle">
+          Schematic layout — full description in the caption below
+        </text>
       </>
     )
   } else {
     body = (
       <>
-        {[0, 1, 2, 3].map((i) => {
-          const words = labels[i].split(' ')
-          const lines: string[] = []
-          for (let j = 0; j < Math.min(words.length, 6); j += 2) {
-            lines.push(words.slice(j, j + 2).join(' '))
-          }
-          return (
-            <g key={i}>
-              <rect
-                x={70 + i * 245}
-                y="215"
-                width="200"
-                height="150"
-                rx="16"
-                fill="#fffdf8"
-                stroke="#0f766e"
-                strokeWidth="5"
-              />
-              {lines.slice(0, 3).map((ln, k) => (
-                <text
-                  key={k}
-                  x={170 + i * 245}
-                  y={270 + k * 34}
-                  fontSize="24"
-                  fill="#12355b"
-                  fontFamily="sans-serif"
-                  textAnchor="middle"
-                >
-                  {ln}
-                </text>
-              ))}
-              {i < 3 && (
-                <text x={272 + i * 245} y="305" fontSize="46" fill="#b45309" textAnchor="middle">
-                  →
-                </text>
-              )}
-            </g>
-          )
-        })}
+        {[0, 1, 2, 3].map((i) => (
+          <g key={i}>
+            <rect
+              x={70 + i * 245}
+              y="245"
+              width="200"
+              height="150"
+              rx="16"
+              fill="#fffdf8"
+              stroke="#0f766e"
+              strokeWidth="5"
+            />
+            <text
+              x={170 + i * 245}
+              y="330"
+              fontSize="26"
+              fill="#12355b"
+              fontFamily="sans-serif"
+              textAnchor="middle"
+            >
+              {`Step ${i + 1} of 4`}
+            </text>
+            {i < 3 && (
+              <text x={272 + i * 245} y="335" fontSize="46" fill="#b45309" textAnchor="middle">
+                →
+              </text>
+            )}
+          </g>
+        ))}
+        <text x="536" y="480" fontSize="26" fill="#12355b" fontFamily="sans-serif" textAnchor="middle">
+          Schematic sequence — full description in the caption below
+        </text>
       </>
     )
   }
@@ -185,9 +175,19 @@ export function DiagramFigure({
         className="ea-diagram-svg"
       >
         <rect width="1072" height="596" fill="#fffdf8" />
-        <text x="60" y="66" fontSize="34" fontWeight="700" fill="#12355b" fontFamily="sans-serif">
-          {trunc(diagram.title, 52)}
-        </text>
+        {titleLines.map((line, i) => (
+          <text
+            key={i}
+            x="60"
+            y={58 + i * (titleFont + 8)}
+            fontSize={titleFont}
+            fontWeight="700"
+            fill="#12355b"
+            fontFamily="sans-serif"
+          >
+            {line}
+          </text>
+        ))}
         {body}
       </svg>
       <figcaption>

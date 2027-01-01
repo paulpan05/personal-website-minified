@@ -15,7 +15,7 @@
  "entry": {
   "invitation": "Boulders sitting on bedrock of a different rock type, far from any cliff, are receipts for transport by ice.",
   "whyItMatters": "Ice sheets covered much of northern continents repeatedly, shaping soils, lakes, coasts, and groundwater aquifers. Their deposits date landscape evolution and calibrate how ice responds to climate change recorded in the Quaternary.",
-  "shortAnswer": "Glaciers erode bedrock by abrasion, where debris-laden ice grinds and striates surfaces, and by plucking, where freeze-on and pressure changes quarry jointed blocks. Erosional forms include cirques, aretes, horns, U-shaped valleys, hanging valleys, and fjords. Deposition produces till, unsorted sediment from clay to boulders dropped directly by ice, and stratified drift sorted by meltwater into outwash plains, eskers, and kames. Moraines mark former ice margins, terminal at maximum extent and recessional during pauses in retreat, while drumlins and striations record flow direction. Erratics, boulders of foreign lithology, trace transport paths from source outcrops. Proglacial lakes deposit varves, annual couplets of summer silt and winter clay, and dropstones from icebergs. The Quaternary Period, the last 2.58 million years, saw repeated glacial-interglacial cycles, with ice sheets reaching mid-latitudes and sea level falling about 120 metres at the last glacial maximum around 20,000 years ago. Dating by radiocarbon, luminescence, and cosmogenic nuclides ties landforms to that chronology.",
+  "shortAnswer": "Glaciers erode bedrock by abrasion, where debris-laden ice grinds and striates surfaces, and by plucking, where freeze-on and pressure changes quarry jointed blocks. Erosional forms include cirques, aretes, horns, U-shaped valleys, hanging valleys, and fjords. Deposition produces till, unsorted sediment from clay to boulders dropped directly by ice, and stratified drift sorted by meltwater into outwash plains, eskers, and kames. Moraines mark former ice margins, terminal at maximum extent and recessional during pauses in retreat, while drumlins and striations record flow direction. Erratics, boulders of foreign lithology, trace transport paths from source outcrops. Proglacial lakes deposit varves, annual couplets of summer silt and winter clay, and dropstones from icebergs. The Quaternary Period, the last 2.58 million years, saw repeated glacial-interglacial cycles, with ice sheets reaching mid-latitudes and sea level falling to about 134 metres below present in the Lambeck et al. (2014) reconstruction near the last glacial maximum around 21,000 years ago (broad teaching estimates often quote about 120 metres). Dating by radiocarbon, luminescence, and cosmogenic nuclides ties landforms to that chronology.",
   "canSay": [
    "Distinguish till from stratified drift by sorting and structure.",
    "Use moraines, drumlins, striations, and erratics to reconstruct ice flow and extent.",
@@ -63,7 +63,7 @@
   },
   {
    "id": "C09",
-   "claim": "Last glacial maximum sea level was about 120 m lower, near 20,000 years ago."
+   "claim": "Last glacial maximum sea level reached about 134 m below present near 21,000 years ago in the Lambeck et al. (2014) reconstruction; about 120 m is a broad teaching approximation."
   },
   {
    "id": "C10",
@@ -142,7 +142,7 @@
      ]
     },
     {
-     "text": "End moraines accumulate at ice margins where debris delivery balances melting, terminal moraines at maximum extent and recessional moraines at stillstands during retreat. Lateral moraines line valley-glacier edges and merge into medial moraines where tributaries join.",
+     "text": "End moraines accumulate at ice margins that stay roughly in place: a stationary margin is an ice balance, with ice advance toward the margin approximately balancing ice loss by melting and calving, and debris delivered to that near-fixed margin can then pile up into a ridge \u2014 terminal moraines at maximum extent and recessional moraines at stillstands during retreat. The sediment accumulation and the ice-margin balance are two separate balances. Lateral moraines line valley-glacier edges and merge into medial moraines where tributaries join.",
      "claimIds": [
       "C03"
      ],
@@ -154,7 +154,7 @@
      ]
     },
     {
-     "text": "Drumlins are streamlined hills of till or bedrock, steep at the up-flow end and tapered down-flow, occurring in swarms that map fast ice flow. Their orientation, with striations and erratic trains, reconstructs flow patterns of vanished ice sheets.",
+     "text": "Drumlins are streamlined hills of till or bedrock, often steep at the up-flow end and tapered down-flow \u2014 though asymmetry varies and some examples reverse the conventional pattern \u2014 occurring in swarms that map fast ice flow. Their orientation reconstructs flow patterns of vanished ice sheets when corroborated by the surrounding landform assemblage, such as striations and erratic trains.",
      "claimIds": [
       "C04"
      ],
@@ -246,7 +246,7 @@
    "title": "Limits: multiple glaciations and preservation",
    "bullets": [
     {
-     "text": "At the last glacial maximum, about 20,000 years ago, ice covered much of northern North America and Eurasia and sea level stood about 120 metres below present, exposing continental shelves and land bridges. Deglaciation raised sea level and rebounded depressed crust isostatically.",
+     "text": "At the last glacial maximum, about 20,000 years ago, ice covered much of northern North America and Eurasia and sea level fell to about 134 metres below present near 21,000 years ago in the Lambeck et al. (2014) reconstruction (about 120 metres is a common broad teaching approximation), exposing continental shelves and land bridges. Deglaciation raised sea level and rebounded depressed crust isostatically.",
      "claimIds": [
       "C09"
      ],
@@ -257,7 +257,7 @@
       },
       {
        "sourceId": "lambeck-sealevel-2014",
-       "locator": "PNAS 111, 15296\u201315303: LGM sea level about 120 m below present"
+       "locator": "PNAS 111, 15296\u201315303: sea level falls to about \u2212134 m from 29 to 21 ka BP"
       }
      ]
     },
@@ -286,7 +286,7 @@
      ]
     },
     {
-     "text": "Multiple glaciations overprint one another: younger ice erodes or buries older deposits, and the most extensive advance may not be the most recent. A buried soil or sediment layer between two tills demonstrates an interval of exposure and soil formation between depositional events, separating the advances stratigraphically; establishing that the interval was a full interglacial, rather than a shorter ice-free episode, requires additional evidence such as dating, pollen, or regional correlation.",
+     "text": "Multiple glaciations overprint one another: younger ice erodes or buries older deposits, and the most extensive advance may not be the most recent. A demonstrated buried soil (paleosol) between two tills demonstrates an interval of subaerial exposure and soil formation between depositional events, separating the advances stratigraphically; a buried sediment layer alone does not, since sediment can accumulate underwater or beneath ice with no soil development, so the exposure inference needs the paleosol itself or other independent evidence of subaerial conditions; establishing that the interval was a full interglacial, rather than a shorter ice-free episode, requires additional evidence such as dating, pollen, or regional correlation.",
      "claimIds": [
       "C08"
      ],
@@ -382,7 +382,7 @@
   {
    "id": "k4",
    "front": "How do drumlins show flow direction?",
-   "back": "Steep end up-flow, tapered tail down-flow, in oriented swarms.",
+   "back": "Usually steep end up-flow and tapered tail down-flow, in oriented swarms; asymmetry varies, so corroborate with striations and erratics.",
    "claimIds": [
     "C04"
    ],
@@ -452,14 +452,14 @@
   {
    "id": "k9",
    "front": "Last glacial maximum sea level?",
-   "back": "About 120 m below present, around 20,000 years ago.",
+   "back": "About 134 m below present near 21,000 years ago in Lambeck et al. (2014); ~120 m is a broad teaching approximation.",
    "claimIds": [
     "C09"
    ],
    "sourceRefs": [
     {
      "sourceId": "lambeck-sealevel-2014",
-     "locator": "PNAS 111, 15296\u201315303: LGM sea level about 120 m below present"
+     "locator": "PNAS 111, 15296\u201315303: sea level falls to about \u2212134 m from 29 to 21 ka BP"
     }
    ]
   },
@@ -502,7 +502,7 @@
   },
   {
    "id": "q2",
-   "question": "Drumlin steep ends face:",
+   "question": "Drumlin steep ends typically face:",
    "options": [
     "Up-flow, tails pointing down-flow",
     "Down-flow, with tails pointing up-flow",
@@ -510,7 +510,7 @@
     "Toward the nearest moraine, whatever the flow"
    ],
    "answerIndex": 0,
-   "explanation": "Streamlining records flow direction.",
+   "explanation": "Streamlining usually records flow direction this way, but asymmetry varies and some drumlins reverse the pattern, so corroborate with striations, erratics, and the wider assemblage.",
    "claimIds": [
     "C04"
    ],
@@ -546,10 +546,10 @@
    "id": "q4",
    "question": "Eskers can run uphill because subglacial water:",
    "options": [
-    "Subglacial water flows toward higher surface elevation",
-    "Wind pushes water across the ice surface",
-    "Pressurized flow follows hydraulic potential",
-    "Freezing expansion drives water along the channel bed"
+    "flows toward higher surface elevation",
+    "is pushed across the ice surface by wind",
+    "follows hydraulic potential under pressure",
+    "expands as it freezes in the channel bed"
    ],
    "answerIndex": 2,
    "explanation": "Pressurized flow need not follow surface slope.",
@@ -609,20 +609,20 @@
    "id": "q7",
    "question": "Last glacial maximum sea level was about:",
    "options": [
-    "12 metres above present near 20,000 years ago",
-    "120 m below present near 20,000 years ago",
+    "12 metres above present near 21,000 years ago",
+    "134 m below present near 21,000 years ago",
     "Exactly present level throughout glaciation",
-    "120 metres above present at maximum ice"
+    "60 m below present near 21,000 years ago"
    ],
    "answerIndex": 1,
-   "explanation": "Water stored in ice sheets lowered oceans.",
+   "explanation": "Water stored in ice sheets lowered oceans; Lambeck et al. (2014) reconstruct a fall to about 134 m below present by about 21,000 years ago, while about 120 m is a broad teaching approximation.",
    "claimIds": [
     "C09"
    ],
    "sourceRefs": [
     {
      "sourceId": "lambeck-sealevel-2014",
-     "locator": "PNAS 111, 15296\u201315303: LGM sea level about 120 m below present"
+     "locator": "PNAS 111, 15296\u201315303: sea level falls to about \u2212134 m from 29 to 21 ka BP"
     }
    ]
   },
@@ -780,7 +780,7 @@
    "sourceId": "iugs-timescale"
   },
   {
-   "fact": "Last glacial maximum sea level about 120 m below present, near 20,000 years ago",
+   "fact": "Lambeck et al. (2014) reconstruct global sea level falling to about 134 m below present from 29 to 21 ka BP",
    "asOf": "Lambeck et al. (2014) sea-level reconstruction",
    "sourceId": "lambeck-sealevel-2014"
   }

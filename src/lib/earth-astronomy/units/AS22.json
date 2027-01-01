@@ -90,7 +90,7 @@
      ]
     },
     {
-     "text": "Eccentricity is self-damping: tidal dissipation inside the moon circularises its orbit, switching off the heating. Sustained heating therefore needs eccentricity forcing, supplied by resonances with sibling moons. Io, Europa, and Ganymede occupy the Laplace resonance with orbital periods in 1:2:4 ratio, continually pumping eccentricities; Enceladus is forced by a 2:1 resonance with Dione.",
+     "text": "Eccentricity is self-damping: tidal dissipation inside the moon circularises its orbit, switching off the heating. Sustained eccentricity-driven heating in a synchronously rotating, low-obliquity moon therefore needs eccentricity forcing, supplied by resonances with sibling moons; obliquity tides and asynchronous rotation are separate heating routes that do not need eccentricity forcing. Io, Europa, and Ganymede occupy the Laplace resonance with orbital periods in 1:2:4 ratio, continually pumping eccentricities; Enceladus is forced by a 2:1 resonance with Dione.",
      "claimIds": [
       "C02"
      ],
@@ -339,7 +339,7 @@
   {
    "id": "k1",
    "front": "What powers tidal heating?",
-   "back": "Varying tidal flexing on an eccentric orbit; imperfect elasticity converts mechanical energy to internal heat.",
+   "back": "Varying tidal flexing — classically on an eccentric orbit for a synchronous, low-obliquity moon, with obliquity tides and asynchronous rotation as other routes; imperfect elasticity converts mechanical energy to internal heat.",
    "claimIds": [
     "C01"
    ],
@@ -481,7 +481,7 @@
  "quiz": [
   {
    "id": "q1",
-   "question": "Tidal heating in a moon requires primarily:",
+   "question": "For a synchronously rotating, low-obliquity moon, eccentricity-driven tidal heating requires primarily:",
    "options": [
     "Eccentric orbit with varying tidal flexing",
     "A circular orbit very close to the host planet",
@@ -489,7 +489,7 @@
     "Radioactive decay in the ice shell"
    ],
    "answerIndex": 0,
-   "explanation": "Varying stretch on an eccentric orbit dissipates energy as heat.",
+   "explanation": "Varying stretch on an eccentric orbit dissipates energy as heat in this configuration; obliquity tides and asynchronous rotation can heat other moons without eccentricity forcing.",
    "claimIds": [
     "C01"
    ],
@@ -771,5 +771,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "The quantitative work here is a hand hand tidal-heating scaling calculation in the practice problem; the diagrams carry the geometry and scaling."
+ "codeNaReason": "The quantitative work here is a manual tidal-heating scaling calculation in the practice problem; the diagrams carry the geometry and scaling."
 }

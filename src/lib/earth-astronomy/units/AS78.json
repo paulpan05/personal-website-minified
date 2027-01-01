@@ -52,7 +52,7 @@
   },
   {
    "id": "C06",
-   "claim": "Bright z about 10-12 galaxies found in JWST-era surveys (2022-2025) are more abundant than many pre-JWST models predicted."
+   "claim": "Bright z about 10-12 galaxies found in early JWST surveys are more abundant than many pre-JWST models predicted."
   },
   {
    "id": "C07",
@@ -221,7 +221,7 @@
      ]
     },
     {
-     "text": "Stellar masses come from fitting spectral energy distributions with assumed star formation histories. A young burst can outshine an older underlying population, hiding mass, while assuming constant star formation overestimates age and mass; systematic spread across reasonable assumptions is a factor of 3 to 10.",
+     "text": "Stellar masses come from fitting spectral energy distributions with assumed star formation histories. A young burst can outshine an older underlying population, hiding mass, so a constant-star-formation fit to such a galaxy can underestimate its age and mass; conversely, if star formation recently quenched, the same constant-history assumption can overestimate the current rate and misjudge the mass the other way. The direction of bias depends on the actual star-formation history and the fitted model, which is why bursty, constant, and declining histories are all fit and compared; systematic spread across reasonable assumptions is a factor of 3 to 10.",
      "claimIds": [
       "C08"
      ],
@@ -343,7 +343,7 @@
  "code": null,
  "practice": {
   "title": "UV luminosity-function reading",
-  "prompt": "A survey volume at z near 11 is 2e5 Mpc^3. It detects 4 galaxies with M_UV between -21.5 and -20.5 (a 1-mag bin); the sample is 80 percent complete in this bin. Compute the number density phi in that bin per Mpc^3 per mag, the implied star formation rate of an M_UV=-21 galaxy using SFR = 1 Msun/yr per 1e28 erg/s/Hz and L_nu(M=-21) about 1e29 erg/s/Hz, and state two caveats before claiming tension with models.",
+  "prompt": "A survey volume at z near 11 is 2e5 Mpc^3. It detects 4 galaxies with M_UV between -21.5 and -20.5 (a 1-mag bin); the sample is 80 percent complete in this bin. Compute the number density phi in that bin per Mpc^3 per mag, the implied star formation rate of an M_UV=-20.5 galaxy using SFR = 1 Msun/yr per 1e28 erg/s/Hz and L_nu(M=-20.5) about 6.3e28 erg/s/Hz, and state two caveats before claiming tension with models.",
   "checker": {
    "type": "numeric",
    "expected": 2.5e-05,
@@ -356,7 +356,7 @@
    "SFR about 10 Msun/yr before dust correction",
    "Caveats include Poisson/cosmic variance on 4 objects, contamination, lensing, or burstiness"
   ],
-  "solution": "Completeness-corrected count is 4/0.8 = 5. Phi = 5/(2e5 x 1) = 2.5e-5 per Mpc^3 per mag. An M_UV=-21 galaxy has L_nu near 1e29 erg/s/Hz, so SFR is about 10 Msun/yr uncorrected for dust. Caveats: four objects carry 50 percent Poisson error plus cosmic variance in a small volume; photometric candidates may include dusty interlopers until spectroscopy confirms them; lensing can scatter galaxies into the bright bin; and bursty star formation can make galaxies temporarily UV-bright without extreme stellar mass. Any tension claim must fold in all four."
+  "solution": "Completeness-corrected count is 4/0.8 = 5. Phi = 5/(2e5 x 1) = 2.5e-5 per Mpc^3 per mag. An M_UV=-20.5 galaxy has L_nu near 6.3e28 erg/s/Hz, so SFR is about 6.3 Msun/yr uncorrected for dust. Caveats: four objects carry 50 percent Poisson error plus cosmic variance in a small volume; photometric candidates may include dusty interlopers until spectroscopy confirms them; lensing can scatter galaxies into the bright bin; and bursty star formation can make galaxies temporarily UV-bright without extreme stellar mass. Any tension claim must fold in all four."
  },
  "cards": [
   {
@@ -545,15 +545,15 @@
   },
   {
    "id": "q3",
-   "question": "M_UV = -21 implies star formation near:",
+   "question": "M_UV = -20 implies star formation near:",
    "options": [
-    "10 Msun/yr",
-    "1000 Msun/yr",
-    "0.1 Msun/yr",
-    "1 Msun/yr"
+    "4 Msun/yr",
+    "40 Msun/yr",
+    "0.4 Msun/yr",
+    "10 Msun/yr"
    ],
    "answerIndex": 0,
-   "explanation": "L_nu near 1e29 erg/s/Hz at 1 Msun/yr per 1e28.",
+   "explanation": "One magnitude fainter than M_UV=-21 (L_nu near 1e29 erg/s/Hz) is a factor 2.512 lower, L_nu near 4e28 erg/s/Hz, so about 4 Msun/yr at 1 Msun/yr per 1e28, before dust correction.",
    "claimIds": [
     "C05"
    ],
@@ -652,13 +652,13 @@
    "id": "q8",
    "question": "Early candidate lists shrinking under spectroscopy shows:",
    "options": [
-    "Confirmation standards matter",
-    "No early galaxies exist",
-    "Photometry is always wrong at high redshift",
-    "JWST data are unusable"
+    "Photometric candidate lists contain interlopers spectroscopy must prune",
+    "Most early candidates are dusty low-redshift galaxies",
+    "Spectroscopy confirms candidates at the photometric rate",
+    "Bright-end counts fall mainly from completeness corrections"
    ],
    "answerIndex": 0,
-   "explanation": "Interlopers were pruned; confirmed systems remain.",
+   "explanation": "Interlopers such as dusty lower-redshift galaxies were pruned by spectroscopy while confirmed systems remain; that is neither wholesale refutation nor confirmation at the candidate rate.",
    "claimIds": [
     "C02"
    ],
@@ -825,7 +825,7 @@
    "sourceId": "naidu-mom-z14-2025"
   },
   {
-   "fact": "JWST-era surveys (2022-2025) find more UV-bright z=10-12 galaxies than many pre-JWST luminosity-function extrapolations, by factors of several depending on corrections",
+   "fact": "Early JWST surveys find more UV-bright z=10-12 galaxies than many pre-JWST luminosity-function extrapolations, by factors of several depending on corrections; spectroscopic confirmations have since extended to z about 14.4 (2025)",
    "asOf": "2022-2025 surveys",
    "sourceId": "harikane-jwst-lf-2023"
   }

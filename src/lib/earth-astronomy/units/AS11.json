@@ -12,7 +12,7 @@
  "accelerated": true,
  "hours": 3.0,
  "question": "How do we measure positions and distances geometrically, and what does Gaia change?",
- "summary": "Parallax gives geometric distance from Earth's orbital baseline; proper motion gives transverse velocity. Gaia's billion-star astrometry calibrates the distance scale, with careful treatment of asymmetric distance errors.",
+ "summary": "Parallax gives geometric distance from Earth's orbital baseline; proper motion combined with distance gives transverse velocity. Gaia's billion-star astrometry calibrates the distance scale, with careful treatment of asymmetric distance errors.",
  "entry": {
   "invitation": "Hold a thumb up and blink each eye: it jumps against the background. Earth orbiting the Sun does the same for nearby stars.",
   "whyItMatters": "Geometric distance anchors every luminosity, size, and mass scale in astronomy. Parallax is the rung that needs no assumptions about the star itself.",
@@ -613,10 +613,10 @@
    "id": "q6",
    "question": "RUWE above about 1.4 suggests:",
    "options": [
-    "An inadequate single-star fit, e.g. unresolved multiplicity",
-    "Perfect single-star fit quality",
-    "Quasar identification sure",
-    "Zero parallax value"
+    "An inadequate single-star model fit",
+    "A secure quasar identification",
+    "A parallax measured as exactly zero",
+    "A well-fitting single-star model"
    ],
    "answerIndex": 0,
    "explanation": "RUWE is a screening heuristic for poor single-star fits; multiplicity, crowding, or calibration problems can all raise it.",

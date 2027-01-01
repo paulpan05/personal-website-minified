@@ -310,6 +310,7 @@ export function EarthAstronomyUnitPage({
           cards: unit.cards,
           quiz: unit.quiz,
         }}
+        lectureOutline={unit.sections.map((s) => s.title)}
       >
         <section aria-label="Study layer">
           <h2 className="ea-section-title">Go deeper</h2>
