@@ -6,6 +6,12 @@ import {
   type VideoMetadata,
 } from '@/lib/study/lectures'
 import { etagMatches } from '@/lib/study/lecture-logic'
+import {
+  addMathSidecar,
+  EMPTY_MATH_VIDEO_METADATA,
+  parseMathMetadataKey,
+  type MathVideoMetadata,
+} from '@/lib/math/lecture'
 
 /**
  * GET|HEAD /api/video-metadata — aggregated server-side video
@@ -40,6 +46,7 @@ interface CachedAggregate {
 }
 
 let cached: CachedAggregate | null = null
+let cachedMath: CachedAggregate | null = null
 
 function getLecturesBucket(): R2Bucket | null {
   try {
@@ -156,4 +163,91 @@ export async function handleVideoMetadataGet(
     return new Response(null, { status: 200, headers })
   }
   return new Response(cached.body, { status: 200, headers })
+}
+
+/**
+ * Math variant: GET|HEAD /api/video-metadata on math hosts lists
+ * the `math/` prefix and aggregates math/<section>/<unit>/
+ * metadata.json sidecars. Same cache/ETag/503 semantics; the
+ * route applies the math host guard before calling here.
+ */
+async function buildMathAggregate(
+  bucket: R2Bucket,
+): Promise<MathVideoMetadata> {
+  const metadata: MathVideoMetadata = {
+    ...EMPTY_MATH_VIDEO_METADATA,
+    generatedAt: new Date().toISOString(),
+    math: {},
+  }
+  const keys: string[] = []
+  let cursor: string | undefined
+  do {
+    const page = await bucket.list({ prefix: 'math/', cursor, limit: 1000 })
+    for (const object of page.objects) {
+      if (parseMathMetadataKey(object.key)) keys.push(object.key)
+    }
+    cursor = page.truncated ? page.cursor : undefined
+  } while (cursor)
+  const bodies = await Promise.all(
+    keys.map(async (key) => {
+      const location = parseMathMetadataKey(key)
+      if (!location) return null
+      const object = await bucket.get(key).catch(() => null)
+      if (!object) return null
+      const body = await object.json().catch(() => null)
+      return { location, body }
+    }),
+  )
+  for (const entry of bodies) {
+    if (entry) addMathSidecar(metadata, entry.location, entry.body)
+  }
+  return metadata
+}
+
+export async function handleMathVideoMetadataGet(
+  request: Request,
+): Promise<Response> {
+  const bucket = getLecturesBucket()
+  if (!bucket) {
+    return Response.json(
+      {
+        error: 'video metadata unavailable: no R2 binding',
+        ...EMPTY_MATH_VIDEO_METADATA,
+      },
+      { status: 503, headers: { 'cache-control': 'no-store' } },
+    )
+  }
+  if (!cachedMath || Date.now() - cachedMath.builtAt >= ISOLATE_CACHE_MS) {
+    try {
+      const metadata = await buildMathAggregate(bucket)
+      const body = JSON.stringify(metadata)
+      cachedMath = { body, etag: weakEtag(body), builtAt: Date.now() }
+    } catch {
+      if (!cachedMath) {
+        return Response.json(
+          {
+            error: 'video metadata unavailable: storage error',
+            ...EMPTY_MATH_VIDEO_METADATA,
+          },
+          { status: 503, headers: { 'cache-control': 'no-store' } },
+        )
+      }
+    }
+  }
+  const headers = new Headers({
+    'content-type': 'application/json; charset=utf-8',
+    'cache-control': CACHE_CONTROL,
+    etag: cachedMath.etag,
+  })
+  if (etagMatches(request.headers.get('if-none-match'), cachedMath.etag)) {
+    return new Response(null, { status: 304, headers })
+  }
+  headers.set(
+    'content-length',
+    String(new TextEncoder().encode(cachedMath.body).length),
+  )
+  if (request.method === 'HEAD') {
+    return new Response(null, { status: 200, headers })
+  }
+  return new Response(cachedMath.body, { status: 200, headers })
 }
