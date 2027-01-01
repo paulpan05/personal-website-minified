@@ -18,6 +18,8 @@ import type {
   GpuPlatformReferenceTable,
 } from '@/lib/study/gpu/platforms'
 
+import type { StudySection } from '@/lib/study/sections'
+
 export {
   ASSESSMENT_SECTIONS,
   isAssessmentSection,
