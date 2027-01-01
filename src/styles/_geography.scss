@@ -1,0 +1,542 @@
+@use 'tokens' as *;
+
+// Geography (geography.* hosts): college study units with static
+// SVG maps. Flat bordered cards and pill controls like the study
+// hub; palette/type only via design tokens. Centered column
+// container (see _apologetics.scss note); long citations wrap so
+// nothing overflows at 390px.
+.geo-page {
+  width: min(100%, calc(64rem + 2 * #{$gutter}));
+  margin-inline: auto;
+  padding: $section-gap $gutter 3rem;
+  overflow-wrap: anywhere;
+
+  a {
+    overflow-wrap: anywhere;
+  }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+
+  > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+.geo-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: clamp(1.75rem, 5vw, 2.75rem);
+  }
+
+  p {
+    margin: 0.25rem 0;
+    max-width: 72ch;
+  }
+}
+
+.geo-eyebrow,
+.geo-meta {
+  font-family: $font-meta;
+  font-size: 0.85rem;
+  color: $dim;
+}
+
+.geo-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.geo-breadcrumb {
+  font-family: $font-meta;
+  font-size: 0.85rem;
+  margin-bottom: $section-gap;
+  overflow-wrap: anywhere;
+}
+
+.geo-card {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+
+  h2 {
+    margin-top: 0;
+  }
+}
+
+.geo-entry {
+  border-color: $accent;
+}
+
+.geo-alert {
+  background-color: $amber-bg;
+  color: $amber;
+  border: 1px solid $amber;
+  border-radius: $radius-sm;
+  padding: 0.75rem 1rem;
+}
+
+.geo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.75rem 0;
+}
+
+.geo-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  background-color: $accent;
+  color: $on-accent;
+  border: 1px solid $accent;
+  border-radius: $pill;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+
+  &:visited {
+    color: $on-accent;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+.geo-button-ghost {
+  background-color: $surface;
+  color: $accent;
+
+  &:visited {
+    color: $accent;
+  }
+}
+
+.geo-section-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 1rem;
+}
+
+.geo-section-card {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 1rem;
+  min-width: 0;
+}
+
+.geo-unit-list,
+.geo-plan-list {
+  list-style: none;
+  padding: 0;
+}
+
+.geo-plan-list li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid $border;
+  overflow-wrap: anywhere;
+}
+
+.geo-map {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin: 0 0 $section-gap;
+}
+
+.geo-map-title {
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.geo-map-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background-color: $surface2;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+}
+
+.geo-map-land {
+  fill: $surface;
+  stroke: $border;
+  stroke-width: 0.6;
+}
+
+// Colourblind-safe highlight pair from the token palette: amber
+// fill with a teal outline reads in both schemes and for common
+// colour-vision deficiencies (shape/outline, not hue alone).
+.geo-map-highlight {
+  fill: $amber-bg;
+  stroke: $teal;
+  stroke-width: 1.6;
+}
+
+.geo-map-claim {
+  max-width: 72ch;
+}
+
+.geo-map-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+  gap: 0.5rem 1rem;
+  font-size: 0.9rem;
+
+  dt {
+    font-family: $font-meta;
+    color: $dim;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.75rem;
+  }
+
+  dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+.geo-chart {
+  margin: 0.75rem 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.geo-chart-row {
+  display: grid;
+  grid-template-columns: minmax(0, 12rem) minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.geo-chart-label,
+.geo-chart-value {
+  font-family: $font-meta;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.geo-chart-track {
+  display: block;
+  position: relative;
+  height: 1rem;
+  background-color: $surface2;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  overflow: hidden;
+}
+
+// Bars are positioned from the zero line, so negative values
+// diverge left instead of reading as positive magnitudes.
+.geo-chart-bar {
+  display: block;
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background-color: $teal;
+}
+
+.geo-chart-single {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.geo-chart-note,
+.geo-categories-note {
+  font-size: 0.9rem;
+  color: $dim;
+  max-width: 72ch;
+}
+
+// Schematic value-1 categories: labelled chips, never bars.
+.geo-category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.geo-category {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: baseline;
+  border: 1px solid $teal;
+  border-radius: $pill;
+  padding: 0.4rem 0.8rem;
+  background-color: $surface2;
+  overflow-wrap: anywhere;
+}
+
+.geo-category-unit {
+  font-family: $font-meta;
+  font-size: 0.8rem;
+  color: $dim;
+}
+
+.geo-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.geo-concepts {
+  display: grid;
+  gap: 0.75rem;
+
+  dt {
+    font-weight: 700;
+  }
+
+  dd {
+    margin: 0;
+    max-width: 72ch;
+  }
+}
+
+.geo-code {
+  font-family: $font-meta;
+  font-size: 0.9rem;
+  background-color: $surface2;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 1rem;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.geo-flashcard {
+  display: grid;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 8rem;
+  text-align: left;
+  background-color: $surface2;
+  color: $text;
+  border: 1px solid $accent;
+  border-radius: $radius;
+  padding: $card-pad;
+  overflow-wrap: anywhere;
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+.geo-flashcard-side {
+  font-family: $font-meta;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $dim;
+}
+
+.geo-quiz-item {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 1rem;
+  margin: 0 0 1rem;
+  min-width: 0;
+
+  legend {
+    font-weight: 700;
+    padding: 0 0.25rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+.geo-quiz-option {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  min-height: 44px;
+  padding: 0.5rem;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+
+  input {
+    margin-top: 0.3rem;
+    flex: none;
+  }
+}
+
+.geo-correct {
+  background-color: $teal-bg;
+}
+
+.geo-wrong {
+  background-color: $red-bg;
+}
+
+.geo-quiz-explanation {
+  max-width: 72ch;
+}
+
+.geo-practice-item {
+  border-top: 1px solid $border;
+  padding: 1rem 0;
+}
+
+.geo-practice-label {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 700;
+}
+
+.geo-input {
+  font: inherit;
+  color: $text;
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 0.6rem 0.75rem;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.geo-speed {
+  width: auto;
+  min-height: 44px;
+}
+
+.geo-video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border-radius: $radius-sm;
+  background-color: $surface2;
+}
+
+.geo-chapters {
+  display: grid;
+  gap: 0.25rem;
+  padding-left: 1.25rem;
+}
+
+.geo-chapter {
+  min-height: 44px;
+  background: none;
+  border: none;
+  color: $accent;
+  text-align: left;
+  padding: 0.4rem 0.5rem;
+  overflow-wrap: anywhere;
+}
+
+.geo-sources {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .geo-chart-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .geo-chart-track {
+    grid-column: 1 / -1;
+    order: 3;
+  }
+}
+
+// Point locators for small states absent from 110m polygons:
+// amber disc with teal ring plus a text label (not hue alone).
+.geo-map-point circle {
+  fill: $amber-bg;
+  stroke: $teal;
+  stroke-width: 2;
+}
+
+.geo-map-point text {
+  fill: $text;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.geo-map-point-leader {
+  stroke: $teal;
+  stroke-width: 1.2;
+}
+.geo-map-choropleth {
+  fill: $teal;
+  stroke: $teal;
+  stroke-width: 1.2;
+}
+.geo-map-contested {
+  stroke: $amber;
+  stroke-width: 1.6;
+  stroke-dasharray: 5 3;
+}
+.geo-map-hatch-bg {
+  fill: transparent;
+}
+.geo-map-hatch-line {
+  stroke: $amber;
+  stroke-width: 1.4;
+  opacity: 0.55;
+}
+.geo-map-claim-line {
+  fill: none;
+  stroke: $amber;
+  stroke-width: 1.8;
+  stroke-dasharray: 6 4;
+}
+.geo-map-flow {
+  fill: none;
+  stroke: $teal;
+  stroke-width: 2.4;
+  opacity: 0.8;
+}
+.geo-map-flow-head {
+  fill: $teal;
+}
+.geo-map-proportional circle {
+  fill: $amber-bg;
+  fill-opacity: 0.75;
+  stroke: $amber;
+  stroke-width: 1.6;
+}
+.geo-map-proportional text {
+  fill: $text;
+  font-size: 14px;
+  font-weight: 600;
+}
+.geo-map-inset-bg {
+  fill: $surface2;
+  stroke: $border;
+  stroke-width: 1.2;
+}
+.geo-map-inset-label {
+  fill: $dim;
+  font-size: 12px;
+  font-weight: 600;
+}

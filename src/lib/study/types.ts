@@ -55,6 +55,16 @@ export const SOURCE_KINDS = [
   'academic-book',
   'trade-book',
   'popular-book',
+  // History (Dec 31, 2026): official archives/catalogues and scholarly
+  // digital editions of records, official statistics series, peer-reviewed
+  // open educational resources (per-item rights in the history source
+  // registry; OpenStax is cite/link only), and scholarly/public datasets
+  // (map bases, historical databases) whose license terms are recorded
+  // per source and never assumed open.
+  'archival',
+  'official-statistics',
+  'oer',
+  'dataset',
 ] as const
 
 export type SourceKind = (typeof SOURCE_KINDS)[number]

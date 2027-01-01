@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
+import { BiologySectionPage } from '@/components/Biology/BiologyApp'
 import { EtchTrack } from '@/components/Etch/EtchApp'
+import { biologySection } from '@/lib/biology/registry'
 import { WritingArticle } from '@/components/Writing/WritingApp'
 import { findTrack } from '@/lib/big-ideas/tracks'
 import { findRenderablePiece } from '@/lib/writing/series'
@@ -9,7 +11,11 @@ import { writingArticleMetadata } from '@/lib/writing/metadata'
 import { surfaceNotFoundMetadata } from '@/components/NotFound/SurfaceNotFound'
 import {
   etchHomeHref,
+  isBiologyHost,
+  isEtchHost,
   isEtchServingHost,
+  isGeographyHost,
+  isMathHost,
   isWritingHost,
 } from '@/lib/study/hosts'
 
@@ -22,6 +28,22 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { topic: slug } = await params
   const host = (await headers()).get('host') ?? ''
+  if (isMathHost(host)) {
+    const { findMathSection } = await import('@/lib/math/registry')
+    const { mathSectionMetadata } = await import('@/lib/math/page-meta')
+    const section = findMathSection(slug)
+    return section
+      ? mathSectionMetadata(section)
+      : surfaceNotFoundMetadata(host)
+  }
+  if (isBiologyHost(host)) {
+    const section = biologySection(slug)
+    return {
+      title: section ? `${section.title} · Biology` : 'Biology',
+      description: section?.blurb,
+      robots: { index: false, follow: false },
+    }
+  }
   if (isEtchServingHost(host)) {
     const track = findTrack(slug)
     const title = track ? `${track.title} · Etch` : 'Etch'
@@ -37,6 +59,9 @@ export async function generateMetadata({
   if (isWritingHost(host)) {
     const piece = findRenderablePiece(slug)
     return writingArticleMetadata(host, piece)
+  }
+  if (isGeographyHost(host) || isEtchHost(host)) {
+    return surfaceNotFoundMetadata(host)
   }
   // Main/study/cooking/apologetics hosts 404 this segment; the
   // metadata must name that surface, not Writing.
@@ -63,6 +88,19 @@ export default async function Page({
 }) {
   const { topic: slug } = await params
   const host = (await headers()).get('host') ?? ''
+  if (isMathHost(host)) {
+    const { findMathSection } = await import('@/lib/math/registry')
+    const { MathSectionPage } = await import('@/components/Math/MathApp')
+    const section = findMathSection(slug)
+    if (!section) notFound()
+    return <MathSectionPage section={section} basePath="" />
+  }
+  if (isBiologyHost(host)) {
+    // Biology section index at /<section> on biology hosts.
+    const section = biologySection(slug)
+    if (!section || section.units.length === 0) notFound()
+    return <BiologySectionPage base="/" section={section} />
+  }
   if (isEtchServingHost(host)) {
     const track = findTrack(slug)
     if (!track) notFound()

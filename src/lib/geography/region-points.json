@@ -1,0 +1,143 @@
+{
+  "_note": "Point locators for small island / micro states absent from Natural Earth 110m polygons. Coordinates are approximate capital/island locations (lon, lat degrees) for locator markers only, not boundaries.",
+  "Kiribati": [
+    172.97,
+    1.43
+  ],
+  "Tuvalu": [
+    179.2,
+    -8.52
+  ],
+  "Maldives": [
+    73.51,
+    4.18
+  ],
+  "Marshall Islands": [
+    171.27,
+    7.12
+  ],
+  "Singapore": [
+    103.85,
+    1.29
+  ],
+  "Micronesia": [
+    158.15,
+    6.92
+  ],
+  "Palau": [
+    134.58,
+    7.5
+  ],
+  "Nauru": [
+    166.92,
+    -0.52
+  ],
+  "Tonga": [
+    -175.2,
+    -21.14
+  ],
+  "Samoa": [
+    -171.75,
+    -13.83
+  ],
+  "Vanuatu": [
+    168.31,
+    -17.74
+  ],
+  "Mauritius": [
+    57.5,
+    -20.16
+  ],
+  "Seychelles": [
+    55.45,
+    -4.62
+  ],
+  "Comoros": [
+    43.87,
+    -11.88
+  ],
+  "Malta": [
+    14.51,
+    35.9
+  ],
+  "Bahrain": [
+    50.56,
+    26.23
+  ],
+  "Barbados": [
+    -59.6,
+    13.19
+  ],
+  "Bahamas": [
+    -77.35,
+    25.04
+  ],
+  "Antigua and Barbuda": [
+    -61.85,
+    17.12
+  ],
+  "Saint Lucia": [
+    -60.99,
+    13.91
+  ],
+  "Grenada": [
+    -61.68,
+    12.12
+  ],
+  "Cabo Verde": [
+    -23.51,
+    14.92
+  ],
+  "Sao Tome and Principe": [
+    6.73,
+    0.34
+  ],
+  "Andorra": [
+    1.52,
+    42.51
+  ],
+  "Monaco": [
+    7.42,
+    43.74
+  ],
+  "Liechtenstein": [
+    9.52,
+    47.14
+  ],
+  "San Marino": [
+    12.45,
+    43.94
+  ],
+  "Vatican City": [
+    12.45,
+    41.9
+  ],
+  "Luxembourg": [
+    6.13,
+    49.61
+  ],
+  "Dominica": [
+    -61.37,
+    15.41
+  ],
+  "French Guiana": [
+    -53.12,
+    3.93
+  ],
+  "French Polynesia": [
+    -149.57,
+    -17.68
+  ],
+  "Saint Kitts and Nevis": [
+    -62.78,
+    17.36
+  ],
+  "Saint Vincent and the Grenadines": [
+    -61.29,
+    13.25
+  ],
+  "Trinidad and Tobago": [
+    -61.22,
+    10.69
+  ]
+}

@@ -245,7 +245,9 @@ export function repeatedLabelErrors(
  * a duplicated adjacent word in any option, non-uniform
  * terminal punctuation, semicolon/question/exclamation marks
  * the derivation should have normalised away, the correct
- * option uniquely shortest or longest, or stem/feedback
+ * conversational filler adjuncts, a skewed key length-rank
+ * distribution (middle in 56/70 at re-audit), feedback that
+ * does not name the claim to avoid, or stem/feedback
  * language that misdescribes the claim to avoid as an
  * overclaim. Enforced by tests/apologetics.spec.ts over all
  * units, including known-bad mutations of each class.
@@ -285,26 +287,63 @@ export function entryQuizCueErrors(
         `${unit.id}: entry quiz options do not share uniform terminal punctuation`,
       )
     }
-    const lengths = quiz.options.map((option) => option.length)
-    const correctLength = lengths[quiz.correct]
-    const otherLengths = lengths.filter((_, i) => i !== quiz.correct)
-    if (otherLengths.every((length) => correctLength < length)) {
-      errors.push(`${unit.id}: entry quiz correct option is uniquely shortest`)
-    }
-    if (otherLengths.every((length) => correctLength > length)) {
-      errors.push(`${unit.id}: entry quiz correct option is uniquely longest`)
+    for (const option of quiz.options) {
+      if (
+        /when speaking honestly|in an honest conversation|honest conversation|who asks you about it/i.test(
+          option,
+        )
+      ) {
+        errors.push(
+          `${unit.id}: entry quiz option has conversational filler: ${option}`,
+        )
+      }
     }
     if (/overstat|overclaim/i.test(quiz.question)) {
       errors.push(`${unit.id}: entry quiz stem misdescribes the claim to avoid`)
     }
-    if (!quiz.explanation.startsWith('That is the claim to avoid.')) {
+    const correctClaim = quiz.options[quiz.correct].replace(/[.!?]*$/, '')
+    if (
+      !quiz.explanation.startsWith('The claim to avoid is:') ||
+      !quiz.explanation.includes(`“${correctClaim}.”`)
+    ) {
       errors.push(
-        `${unit.id}: entry quiz feedback is not the neutral claim-to-avoid wording`,
+        `${unit.id}: entry quiz feedback does not name the claim to avoid`,
       )
     }
     if (/overclaims what the evidence shows/i.test(quiz.explanation)) {
       errors.push(`${unit.id}: entry quiz feedback asserts an overclaim`)
     }
+  }
+  // Length-rank distribution: the key must be shortest,
+  // middle, and longest in roughly a third of units each
+  // (re-audit: middle in 56/70). Only meaningful over the
+  // full unit set, so it is checked when enough units are
+  // passed; single-unit mutation calls skip it.
+  if (units.length >= 30) {
+    const ranks = [0, 0, 0]
+    for (const unit of units) {
+      const quiz = unit.quiz.find((q) => q.id === `${unit.id}-entry-quiz`)
+      if (!quiz || quiz.options.length !== 3) continue
+      const lengths = quiz.options.map((option) => option.length)
+      const correctLength = lengths[quiz.correct]
+      const others = lengths.filter((_, i) => i !== quiz.correct)
+      const rank =
+        correctLength < Math.min(...others)
+          ? 0
+          : correctLength > Math.max(...others)
+            ? 2
+            : 1
+      ranks[rank]++
+    }
+    const total = ranks[0] + ranks[1] + ranks[2]
+    const labels = ['shortest', 'middle-length', 'longest']
+    ranks.forEach((count, rank) => {
+      if (count < total * 0.18 || count > total * 0.5) {
+        errors.push(
+          `entry quiz key is ${labels[rank]} in ${count}/${total} units, outside the balanced band`,
+        )
+      }
+    })
   }
   return errors
 }
@@ -383,6 +422,78 @@ export function rubricGuidanceErrors(
             errors.push(`${criterion.id}: gate is not in the tone section`)
           }
         }
+      }
+    }
+  }
+  return errors
+}
+
+
+/* ------------------- Model answer gate ---------------------- */
+
+/**
+ * Practice model-answer duplication errors (re-audit M3):
+ * all 140 model answers repeated the same text under
+ * different headings because convert.py fanned 1-3 generated
+ * parts out to four sections. Each prompt now carries four
+ * authored sections. This gate fails on: a missing/empty
+ * section, any two identical sections, a limits section with
+ * no limit language, or a steelman/answer/limits/tone section
+ * that is a near-duplicate (shared 8-word run) of another.
+ * Enforced by tests/apologetics.spec.ts, including known-bad
+ * mutations.
+ */
+const MODEL_ANSWER_SECTIONS = ['steelman', 'answer', 'limits', 'tone'] as const
+const LIMIT_LANGUAGE =
+  /\b(?:cannot|can not|does not|do not|not prove|doesn't prove|leave[s]? open|left open|limit|limits|honest(?:ly)? (?:say|admit)|admit|concede|unknown|uncertain|no argument|not claim|should not claim|overclaim|beyond what)\b/i
+
+export function modelAnswerErrors(
+  units: readonly ApologeticsUnit[],
+): string[] {
+  const errors: string[] = []
+  for (const unit of units) {
+    for (const rubric of unit.rubrics) {
+      const sections = MODEL_ANSWER_SECTIONS.map(
+        (id) => rubric.modelAnswer[id] ?? '',
+      )
+      sections.forEach((text, i) => {
+        if (text.trim().split(/\s+/).length < 20) {
+          errors.push(
+            `${rubric.promptId}: model answer ${MODEL_ANSWER_SECTIONS[i]} section missing or too short`,
+          )
+        }
+      })
+      for (let i = 0; i < sections.length; i++) {
+        for (let j = i + 1; j < sections.length; j++) {
+          if (sections[i].trim() === sections[j].trim()) {
+            errors.push(
+              `${rubric.promptId}: model answer ${MODEL_ANSWER_SECTIONS[i]} and ${MODEL_ANSWER_SECTIONS[j]} sections are identical`,
+            )
+            continue
+          }
+          const words = (text: string) =>
+            text.toLowerCase().replace(/[^a-z0-9' ]/g, ' ').split(/\s+/).filter(Boolean)
+          const runs = new Set<string>()
+          const a = words(sections[i])
+          for (let k = 0; k + 8 <= a.length; k++) {
+            runs.add(a.slice(k, k + 8).join(' '))
+          }
+          const b = words(sections[j])
+          let shared = false
+          for (let k = 0; k + 8 <= b.length && !shared; k++) {
+            if (runs.has(b.slice(k, k + 8).join(' '))) shared = true
+          }
+          if (shared) {
+            errors.push(
+              `${rubric.promptId}: model answer ${MODEL_ANSWER_SECTIONS[i]} and ${MODEL_ANSWER_SECTIONS[j]} sections share an 8-word run`,
+            )
+          }
+        }
+      }
+      if (!LIMIT_LANGUAGE.test(rubric.modelAnswer.limits ?? '')) {
+        errors.push(
+          `${rubric.promptId}: model answer limits section states no limit`,
+        )
       }
     }
   }

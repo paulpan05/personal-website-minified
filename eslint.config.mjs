@@ -14,6 +14,12 @@ const config = [
 			"cloudflare-env.d.ts",
 			// Separate judge Worker (own tsconfig/runtime; plain CJS service).
 			"judge-worker/**",
+			// Generated Art content data (scripts/import-art-content.mjs);
+			// multi-MB literals OOM eslint and carry no hand-written code.
+			"src/lib/art/units/**",
+			"src/lib/art/index-data.ts",
+			"src/lib/art/sources.ts",
+			"src/lib/art/rubrics.ts",
 		],
 	},
 	...nextCoreWebVitals,
