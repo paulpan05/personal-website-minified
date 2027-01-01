@@ -30,14 +30,14 @@
    },
    "primary": {
     "work": "Sor Juana, Respuesta a Sor Filotea (1691), the ‘Hombres necios’ redondillas, and the sonnet ‘Detente, sombra de mi bien esquivo’; companion Las Casas, Brevísima relación (1552), prologue and Hispaniola chapters, and Guaman Poma, Nueva corónica (c. 1615), opening address and drawings",
-    "edition": "Sor Juana Inés de la Cruz: Selected Writings, trans. Pamela Kirk (Paulist Press); Las Casas, A Short Account of the Destruction of the Indies, trans. Nigel Griffin (Penguin Classics); Guaman Poma, The First New Chronicle and Good Government, trans. Roland Hamilton (University of Texas Press), abridged; Spanish originals open via Biblioteca Virtual Miguel de Cervantes",
-    "translator": "Pamela Kirk (Sor Juana); Nigel Griffin (Las Casas); Roland Hamilton (Guaman Poma)",
+    "edition": "Sor Juana Inés de la Cruz: Selected Writings, trans. Pamela Kirk Rappaport (Paulist Press); the two poems read in the Spanish originals, open via Biblioteca Virtual Miguel de Cervantes; Las Casas, A Short Account of the Destruction of the Indies, trans. Nigel Griffin (Penguin Classics); Guaman Poma, The First New Chronicle and Good Government, trans. Roland Hamilton (University of Texas Press), covering approximately the first third of the manuscript, including the opening address and drawings assigned here; Spanish originals open via Biblioteca Virtual Miguel de Cervantes",
+    "translator": "Pamela Kirk Rappaport (Sor Juana, Respuesta); Nigel Griffin (Las Casas); Roland Hamilton (Guaman Poma)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Hombres necios que acusáis / a la mujer sin razón, / sin ver que sois la ocasión / de lo mismo que culpáis",
-     "attribution": "Sor Juana Inés de la Cruz, redondillas, Spanish original (public domain); not Pamela Kirk's translation"
+     "attribution": "Sor Juana Inés de la Cruz, redondillas, Spanish original (public domain); not Pamela Kirk Rappaport's translation; the poem is read in the Spanish original"
     },
-    "readingNote": "Read the Respuesta, the ‘Hombres necios’ redondillas, and ‘Detente, sombra de mi bien esquivo’ first in Kirk's translation, checking key passages against the open Spanish text. Then read Las Casas's prologue and Hispaniola chapters in Griffin's translation and Guaman Poma's opening address with its drawings in Hamilton's abridged translation. All three translations are in copyright: quote them only briefly, as the Spanish excerpt here is quoted, and paraphrase the rest."
+    "readingNote": "Read the Respuesta in Pamela Kirk Rappaport's translation, and the ‘Hombres necios’ redondillas and ‘Detente, sombra de mi bien esquivo’ in the Spanish originals (open via Biblioteca Virtual Miguel de Cervantes), checking the excerpted redondillas against the original rather than crediting a translator for them. Read Las Casas in Griffin's translation and Guaman Poma's opening address and drawings in Hamilton's translation of the manuscript's first third. The named translations are in copyright, so quote them briefly; the Spanish originals are public domain."
    },
    "sections": [
     {
@@ -49,7 +49,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on colonial genres and print culture"
+         "locator": "colonial discussion of genres, print, and manuscript circulation"
         }
        ]
       },
@@ -58,7 +58,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on valladolid debate and natural man"
+         "locator": "on Las Casas, Sepúlveda, and the Valladolid debate over the natural man"
         }
        ]
       },
@@ -67,7 +67,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on colonial genres and print culture"
+         "locator": "colonial discussion of genres, print, and manuscript circulation"
         }
        ]
       }
@@ -148,16 +148,16 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on sor Juana and early modern women's writing"
+         "locator": "introduction and Sor Juana discussion, on early modern women's writing"
         }
        ]
       },
       {
-       "text": "Pagden's account of the natural-man debate explains the intellectual world Las Casas and Guaman Poma addressed, in which arguments about reason decided rights.",
+       "text": "Pagden's account of the natural-man debate explains the intellectual world Las Casas addressed at Valladolid, in which arguments about Indigenous reason decided rights; Guaman Poma, writing two generations later in Peru, worked a related but distinct colonial order.",
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on valladolid debate and natural man"
+         "locator": "on Las Casas, Sepúlveda, and the Valladolid debate over the natural man"
         }
        ]
       },
@@ -166,7 +166,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on colonial genres and print culture"
+         "locator": "colonial discussion of genres, print, and manuscript circulation"
         }
        ]
       }
@@ -181,12 +181,12 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on sor Juana and early modern women's writing"
+         "locator": "introduction and Sor Juana discussion, on early modern women's writing"
         }
        ]
       },
       {
-       "text": "Reading in Kirk's translation is reading an interpretation; the Spanish originals are open, and comparing even a few lines shows choices about tone and theology.",
+       "text": "Reading the Respuesta in Kirk Rappaport's translation is reading an interpretation; the Spanish originals are open, and comparing even a few lines shows choices about tone and theology.",
        "sourceRefs": [
         {
          "sourceId": "prim",
@@ -199,7 +199,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on colonial genres and print culture"
+         "locator": "colonial discussion of genres, print, and manuscript circulation"
         }
        ]
       }
@@ -233,7 +233,7 @@
     {
      "id": "prim",
      "title": "Respuesta a Sor Filotea, ‘Hombres necios’, and ‘Detente, sombra’; Brevísima relación prologue and Hispaniola chapters; Nueva corónica opening address and drawings",
-     "author": "Sor Juana Inés de la Cruz, trans. Pamela Kirk; Bartolomé de las Casas, trans. Nigel Griffin; Felipe Guaman Poma de Ayala, trans. Roland Hamilton",
+     "author": "Sor Juana Inés de la Cruz, trans. Pamela Kirk Rappaport (Respuesta); poems in Spanish original; Bartolomé de las Casas, trans. Nigel Griffin; Felipe Guaman Poma de Ayala, trans. Roland Hamilton",
      "publisher": "Paulist Press; Penguin Classics; University of Texas Press",
      "kind": "primary-text"
     },
@@ -241,21 +241,21 @@
      "id": "s1",
      "title": "Early Modern Women's Writing and Sor Juana Inés de la Cruz",
      "author": "Stephanie Merrim",
-     "publisher": "Vanderbilt University Press",
+     "publisher": "Vanderbilt University Press (1999)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "The Fall of Natural Man",
      "author": "Anthony Pagden",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1982)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "The Cambridge History of Latin American Literature, vol. 1",
      "author": "Roberto González Echevarría and Enrique Pupo-Walker, eds.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1996)",
      "kind": "academic-book"
     }
    ],
@@ -311,7 +311,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on colonial genres and print culture"
+       "locator": "colonial discussion of genres, print, and manuscript circulation"
       }
      ]
     },
@@ -396,7 +396,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on valladolid debate and natural man"
+       "locator": "on Las Casas, Sepúlveda, and the Valladolid debate over the natural man"
       }
      ]
     },
@@ -432,7 +432,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on colonial genres and print culture"
+       "locator": "colonial discussion of genres, print, and manuscript circulation"
       }
      ]
     }
@@ -490,7 +490,7 @@
      },
      {
       "sourceId": "s1",
-      "locator": "chapters on sor Juana and early modern women's writing"
+      "locator": "introduction and Sor Juana discussion, on early modern women's writing"
      }
     ]
    }
@@ -539,7 +539,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on nineteenth-century nation formation"
+         "locator": "nineteenth-century discussion of Brazil, slavery, and Machado's milieu"
         }
        ]
       },
@@ -548,7 +548,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on liberal ideas, slavery, and favour in Brazil"
+         "locator": "introduction, on liberal ideas out of place, slavery, and favour"
         }
        ]
       },
@@ -557,7 +557,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on nineteenth-century nation formation"
+         "locator": "nineteenth-century discussion of Sarmiento, Facundo, and Argentine nation formation"
         }
        ]
       }
@@ -638,7 +638,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on machado's deceptive realism"
+         "locator": "introduction, on Machado's deceptive realism"
         }
        ]
       },
@@ -647,7 +647,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on liberal ideas, slavery, and favour in Brazil"
+         "locator": "introduction, on liberal ideas out of place, slavery, and favour"
         }
        ]
       },
@@ -656,7 +656,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on nineteenth-century nation formation"
+         "locator": "nineteenth-century discussion of nation formation in Brazil and Argentina"
         }
        ]
       }
@@ -667,11 +667,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Capitu has no narration of her own. Helen Caldwell argued for Capitu's innocence against Bento's prosecution; later feminist readings recover her from his evidence, but neither can give her a voice Machado withheld.",
+       "text": "Capitu has no narration of her own. Helen Caldwell argued in 1960 for Capitu's innocence against Bento's prosecution; her case still works from Bento's evidence, and neither side can give Capitu a voice Machado withheld.",
        "sourceRefs": [
         {
          "sourceId": "s4",
-         "locator": "chapters on case for Capitu's innocence"
+         "locator": "on the case for Capitu's innocence (1960)"
         }
        ]
       },
@@ -680,7 +680,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on liberal ideas, slavery, and favour in Brazil"
+         "locator": "introduction, on liberal ideas out of place, slavery, and favour"
         }
        ]
       },
@@ -689,7 +689,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on nineteenth-century nation formation"
+         "locator": "nineteenth-century discussion of Sarmiento, Facundo, and Argentine nation formation"
         }
        ]
       }
@@ -731,28 +731,28 @@
      "id": "s1",
      "title": "The Deceptive Realism of Machado de Assis",
      "author": "John Gledson",
-     "publisher": "Liverpool University Press",
+     "publisher": "Liverpool University Press (1984)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "A Master on the Periphery of Capitalism: Machado de Assis",
      "author": "Roberto Schwarz, trans. John Gledson",
-     "publisher": "Duke University Press",
+     "publisher": "Duke University Press (2001 English translation)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "The Cambridge History of Latin American Literature, vol. 1",
      "author": "Roberto González Echevarría and Enrique Pupo-Walker, eds.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1996)",
      "kind": "academic-book"
     },
     {
      "id": "s4",
      "title": "The Brazilian Othello of Machado de Assis",
      "author": "Helen Caldwell",
-     "publisher": "University of California Press",
+     "publisher": "University of California Press (1960)",
      "kind": "academic-book"
     }
    ],
@@ -775,7 +775,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on liberal ideas, slavery, and favour in Brazil"
+       "locator": "introduction, on liberal ideas out of place, slavery, and favour"
       }
      ]
     },
@@ -786,7 +786,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on nineteenth-century nation formation"
+       "locator": "nineteenth-century discussion of Sarmiento, Facundo, and Argentine nation formation"
       }
      ]
     },
@@ -797,7 +797,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on nineteenth-century nation formation"
+       "locator": "nineteenth-century discussion of nation formation in Brazil and Argentina"
       }
      ]
     },
@@ -875,7 +875,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on liberal ideas, slavery, and favour in Brazil"
+       "locator": "introduction, on liberal ideas out of place, slavery, and favour"
       }
      ]
     },
@@ -893,7 +893,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on nineteenth-century nation formation"
+       "locator": "nineteenth-century discussion of Sarmiento, Facundo, and Argentine nation formation"
       }
      ]
     },
@@ -911,7 +911,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on machado's deceptive realism"
+       "locator": "introduction, on Machado's deceptive realism"
       }
      ]
     },
@@ -929,7 +929,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on nineteenth-century nation formation"
+       "locator": "nineteenth-century discussion of nation formation in Brazil and Argentina"
       }
      ]
     }
@@ -987,7 +987,7 @@
      },
      {
       "sourceId": "s2",
-      "locator": "chapters on liberal ideas, slavery, and favour in Brazil"
+      "locator": "introduction, on liberal ideas out of place, slavery, and favour"
      }
     ]
    }
@@ -1039,7 +1039,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on modernismo, style, and the marketplace"
+         "locator": "introduction, on modernismo's style, marketplace, and politics"
         }
        ]
       },
@@ -1048,7 +1048,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on modernismo and modernity"
+         "locator": "introduction, on modernismo negotiating modernity, markets, and cities"
         }
        ]
       },
@@ -1057,7 +1057,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on modernismo, style, and the marketplace"
+         "locator": "introduction, on modernismo's style, marketplace, and politics"
         },
         {
          "sourceId": "prim",
@@ -1142,7 +1142,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on modernismo and modernity"
+         "locator": "introduction, on modernismo negotiating modernity, markets, and cities"
         }
        ]
       },
@@ -1151,7 +1151,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on modernismo, style, and the marketplace"
+         "locator": "introduction, on modernismo's style, marketplace, and politics"
         }
        ]
       },
@@ -1160,7 +1160,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on modernismo across countries survey"
+         "locator": "survey discussion by country, on modernismo beyond a single centre"
         }
        ]
       }
@@ -1175,7 +1175,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on modernismo, style, and the marketplace"
+         "locator": "introduction, on modernismo's style, marketplace, and politics"
         }
        ]
       },
@@ -1193,7 +1193,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on modernismo and modernity"
+         "locator": "introduction, on modernismo negotiating modernity, markets, and cities"
         }
        ]
       }
@@ -1235,21 +1235,21 @@
      "id": "s1",
      "title": "Modernismo, Modernity and the Development of Spanish American Literature",
      "author": "Cathy L. Jrade",
-     "publisher": "University of Texas Press",
+     "publisher": "University of Texas Press (1998)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "The Politics of Spanish American Modernismo",
      "author": "Gerard Aching",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1997)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "A Companion to Spanish American Modernismo",
      "author": "Aníbal González",
-     "publisher": "Tamesis (Boydell & Brewer)",
+     "publisher": "Tamesis (Boydell & Brewer) (2007)",
      "kind": "academic-book"
     }
    ],
@@ -1261,7 +1261,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on modernismo and modernity"
+       "locator": "introduction, on modernismo negotiating modernity, markets, and cities"
       }
      ]
     },
@@ -1272,7 +1272,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on modernismo, style, and the marketplace"
+       "locator": "introduction, on modernismo's style, marketplace, and politics"
       }
      ]
     },
@@ -1283,7 +1283,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on modernismo, style, and the marketplace"
+       "locator": "introduction, on modernismo's style, marketplace, and politics"
       }
      ]
     },
@@ -1354,7 +1354,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on modernismo and modernity"
+       "locator": "introduction, on modernismo negotiating modernity, markets, and cities"
       }
      ]
     },
@@ -1390,7 +1390,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on Martí, Darío, and modernismo's negotiation with modernity"
+       "locator": "introduction, on modernismo negotiating modernity, markets, and cities"
       }
      ]
     },
@@ -1408,7 +1408,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on modernismo, style, and the marketplace"
+       "locator": "introduction, on modernismo's style, marketplace, and politics"
       }
      ]
     },
@@ -1484,7 +1484,7 @@
      },
      {
       "sourceId": "s2",
-      "locator": "chapters on modernismo, style, and the marketplace"
+      "locator": "introduction, on modernismo's style, marketplace, and politics"
      }
     ]
    }
@@ -1533,7 +1533,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on historical reference in Borges"
+         "locator": "introduction, on historical reference in Borges's fictions"
         }
        ]
       },
@@ -1542,7 +1542,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on historical reference in Borges"
+         "locator": "introduction, on historical reference in Borges's fictions"
         }
        ]
       },
@@ -1551,7 +1551,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on borges between Argentine and European cultures"
+         "locator": "on Borges between Argentine criollo culture and European culture"
         }
        ]
       }
@@ -1632,7 +1632,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on historical reference in Borges"
+         "locator": "introduction, on historical reference in Borges's fictions"
         }
        ]
       },
@@ -1641,7 +1641,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on borges between Argentine and European cultures"
+         "locator": "on Borges between Argentine criollo culture and European culture"
         }
        ]
       },
@@ -1650,7 +1650,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on borges's fiction, poetry, and essays survey"
+         "locator": "companion essays surveying Borges's fiction, poetry, essays, and afterlife"
         }
        ]
       }
@@ -1683,7 +1683,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on historical reference in Borges"
+         "locator": "introduction, on historical reference in Borges's fictions"
         }
        ]
       }
@@ -1725,21 +1725,21 @@
      "id": "s1",
      "title": "Out of Context: Historical Reference and the Representation of Reality in Borges",
      "author": "Daniel Balderston",
-     "publisher": "Duke University Press",
+     "publisher": "Duke University Press (1993)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Jorge Luis Borges: A Writer on the Edge",
      "author": "Beatriz Sarlo, trans. John King",
-     "publisher": "Verso",
+     "publisher": "Verso (1993 English translation)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "The Cambridge Companion to Jorge Luis Borges",
      "author": "Edwin Williamson, ed.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (2013)",
      "kind": "academic-book"
     }
    ],
@@ -1795,7 +1795,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on historical reference in Borges"
+       "locator": "introduction, on historical reference in Borges's fictions"
       }
      ]
     },
@@ -1806,7 +1806,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on borges between Argentine and European cultures"
+       "locator": "on Borges between Argentine criollo culture and European culture"
       }
      ]
     }
@@ -1880,7 +1880,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on historical reference in Borges"
+       "locator": "introduction, on historical reference in Borges's fictions"
       }
      ]
     },
@@ -1974,7 +1974,7 @@
      },
      {
       "sourceId": "s1",
-      "locator": "chapters on historical reference in Borges"
+      "locator": "introduction, on historical reference in Borges's fictions"
      }
     ]
    }
@@ -2026,7 +2026,7 @@
        "sourceRefs": [
         {
          "sourceId": "s4",
-         "locator": "chapters on spanish-American literature survey"
+         "locator": "survey discussion of Neruda, Vallejo, and Spanish-American poetry"
         }
        ]
       },
@@ -2035,7 +2035,7 @@
        "sourceRefs": [
         {
          "sourceId": "s4",
-         "locator": "chapters on spanish-American literature survey"
+         "locator": "survey discussion of Neruda, Vallejo, and Spanish-American poetry"
         }
        ]
       },
@@ -2044,7 +2044,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on vallejo's life, body, and religious imagination"
+         "locator": "on Vallejo's life from Santiago de Chuco to Paris, body, and religious imagination"
         }
        ]
       }
@@ -2101,7 +2101,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "translator's notes on vallejo's difficulty"
+         "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
         }
        ]
       },
@@ -2125,7 +2125,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on vallejo's life, body, and religious imagination"
+         "locator": "on Vallejo's life from Santiago de Chuco to Paris, body, and religious imagination"
         }
        ]
       },
@@ -2134,7 +2134,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on neruda's love poetry, epic, and odes readings"
+         "locator": "on Neruda's love poetry, political epic, and odes"
         }
        ]
       },
@@ -2143,7 +2143,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "translator's notes on vallejo's difficulty"
+         "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
         }
        ]
       }
@@ -2158,7 +2158,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on neruda political poetry"
+         "locator": "on Neruda's love poetry, political epic, and odes"
         }
        ]
       },
@@ -2167,7 +2167,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "translator's notes on vallejo's difficulty"
+         "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
         }
        ]
       },
@@ -2176,7 +2176,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "translator's notes on Vallejo's difficulty and Eshleman's choices"
+         "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
         },
         {
          "sourceId": "prim",
@@ -2222,28 +2222,28 @@
      "id": "s1",
      "title": "César Vallejo: A Literary Biography",
      "author": "Stephen M. Hart",
-     "publisher": "Tamesis",
+     "publisher": "Tamesis (2013)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Pablo Neruda",
      "author": "Marjorie Agosín",
-     "publisher": "Twayne",
+     "publisher": "Twayne (1986)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "The Complete Poetry: translator's apparatus",
      "author": "Clayton Eshleman",
-     "publisher": "University of California Press",
+     "publisher": "University of California Press (2007)",
      "kind": "academic-book"
     },
     {
      "id": "s4",
      "title": "A Companion to Spanish-American Literature",
      "author": "Stephen M. Hart",
-     "publisher": "Tamesis",
+     "publisher": "Tamesis (1999)",
      "kind": "academic-book"
     }
    ],
@@ -2288,7 +2288,7 @@
      "sourceRefs": [
       {
        "sourceId": "s4",
-       "locator": "chapters on Spanish-American poetry and the Spanish Civil War"
+       "locator": "survey discussion of Neruda, Vallejo, and Spanish-American poetry"
       }
      ]
     },
@@ -2299,7 +2299,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "translator's notes on vallejo's difficulty"
+       "locator": "translator's introduction and notes, on Vallejo's difficulty and Eshleman's choices"
       }
      ]
     },
@@ -2366,7 +2366,7 @@
      "sourceRefs": [
       {
        "sourceId": "s4",
-       "locator": "chapters on Neruda (Chile) and Vallejo (Peru) in Spanish-American literature"
+       "locator": "survey discussion of Neruda, Vallejo, and Spanish-American poetry"
       }
      ]
     },
@@ -2402,7 +2402,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on vallejo's life, body, and religious imagination"
+       "locator": "on Vallejo's life from Santiago de Chuco to Paris, body, and religious imagination"
       }
      ]
     },
@@ -2420,7 +2420,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on neruda political poetry"
+       "locator": "on Neruda's love poetry, political epic, and odes"
       }
      ]
     }
@@ -2478,7 +2478,7 @@
      },
      {
       "sourceId": "s1",
-      "locator": "chapters on vallejo's life, body, and religious imagination"
+      "locator": "on Vallejo's life from Santiago de Chuco to Paris, body, and religious imagination"
      }
     ]
    }
@@ -2497,7 +2497,7 @@
    "entry": {
     "invitation": "A town where a priest levitates, a plague erases memory, and the same names return for a hundred years.",
     "whyItMatters": "One Hundred Years of Solitude made Latin American fiction world-famous and fixed the label magical realism to it. This module asks what the novel actually does, and what the label helps or hides.",
-    "shortAnswer": "Gabriel García Márquez published One Hundred Years of Solitude in 1967. In the town of Macondo, founded by José Arcadio Buendía and Úrsula Iguarán, generations repeat names, temperaments, and mistakes while marvels — a levitating priest, a rain of flowers, an insomnia plague that erases memory — are narrated in the same flat tone as breakfast. That deadpan mixture is the technique usually called magical realism. Alejo Carpentier had earlier proposed lo real maravilloso, the marvellous real, arguing that American history itself, from conquest to revolution, exceeded European realism. Critics since have asked whether the mode describes a reality, a narrative method, or a shelf label that flattened a continent's writing for export. The novel supports all three partly: its marvels are formal, its history recalls the real 1928 killing of striking banana workers at Ciénaga, and its success created the market that then demanded imitations.",
+    "shortAnswer": "Gabriel García Márquez published One Hundred Years of Solitude in 1967. In the town of Macondo, founded by José Arcadio Buendía and Úrsula Iguarán, generations repeat names, temperaments, and mistakes while marvels — a levitating priest, a rain of flowers, an insomnia plague that erases memory — are narrated in the same flat tone as breakfast. That deadpan mixture is the technique usually called magical realism. Alejo Carpentier had earlier proposed lo real maravilloso, the marvellous real, arguing that American history itself, from conquest to revolution, exceeded European realism. Zamora and Faris's collection asks whether the mode describes a reality, a narrative method, or a shelf label that flattened a continent's writing for export. The novel supports all three partly: its marvels are formal, its history recalls the real 1928 killing of striking banana workers at Ciénaga, and its success created the market that then demanded imitations.",
     "canSay": [
      "Magical realism here means marvels narrated deadpan inside a recognisable history.",
      "Carpentier's marvellous real claimed American history itself exceeded European realism.",
@@ -2507,18 +2507,18 @@
      "Do not claim all Latin American literature is magical realist; the region's writing is far wider.",
      "Do not treat Macondo's marvels as random fantasy; they attach to memory, power, and history."
     ],
-    "sixtySeconds": "In Macondo, marvels arrive in the same tone as meals, while names and mistakes repeat across a hundred years. Carpentier had argued American history itself was marvellous, and García Márquez built a technique from that claim. The label magical realism then sold the book worldwide and risked flattening everything after it."
+    "sixtySeconds": "In Macondo, marvels arrive in the same tone as meals, while names and mistakes repeat across a hundred years. Carpentier had earlier argued American history itself was marvellous; García Márquez's later novel narrates marvels deadpan inside Macondo's history, without this module claiming direct influence. The label magical realism then sold the book worldwide and risked flattening everything after it."
    },
    "primary": {
-    "work": "Gabriel García Márquez, One Hundred Years of Solitude (1967); companion Alejo Carpentier, prologue to The Kingdom of This World (1949)",
-    "edition": "One Hundred Years of Solitude, trans. Gregory Rabassa (Harper Perennial); Carpentier, prologue to The Kingdom of This World, trans. Harriet de Onís (Alfred A. Knopf)",
-    "translator": "Gregory Rabassa (García Márquez); Harriet de Onís (Carpentier)",
+    "work": "Gabriel García Márquez, One Hundred Years of Solitude (1967), named episodes: opening chapter, insomnia plague, Remedios the Beauty, banana massacre, and closing deciphering; companion Alejo Carpentier, ‘On the Marvelous Real in America’ (1949), the prologue to The Kingdom of This World",
+    "edition": "One Hundred Years of Solitude, trans. Gregory Rabassa (Harper Perennial); Carpentier, ‘On the Marvelous Real in America’, trans. Tanya Huntington and Lois Parkinson Zamora, in Lois Parkinson Zamora and Wendy B. Faris, eds., Magical Realism: Theory, History, Community (Duke University Press), pp. 75–88",
+    "translator": "Gregory Rabassa (García Márquez); Tanya Huntington and Lois Parkinson Zamora (Carpentier)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Many years later, as he faced the firing squad, Colonel Aureliano Buendía was to remember that distant afternoon when his father took him to discover ice.",
      "attribution": "Gabriel García Márquez, One Hundred Years of Solitude, trans. Gregory Rabassa (Harper Perennial)"
     },
-    "readingNote": "Read the opening chapter, the insomnia-plague episode, the Remedios the Beauty episode, and the banana-massacre and closing deciphering episodes in Rabassa's translation from a library or purchased copy, plus Carpentier's prologue in de Onís's translation; the full novel is optional library reading. Both texts and translations are in copyright, so quote briefly and paraphrase."
+    "readingNote": "Read the opening chapter, the insomnia-plague episode, the Remedios the Beauty episode, and the banana-massacre and closing deciphering episodes in Rabassa's translation from a library or purchased copy, plus Carpentier's ‘On the Marvelous Real in America’ in the Huntington and Zamora translation printed in Zamora and Faris's Magical Realism: Theory, History, Community (pp. 75–88); the full novel is optional library reading. Do not use Harriet de Onís's Knopf translation of The Kingdom of This World for the assigned prologue text. Both assigned texts and translations are in copyright, so quote briefly and paraphrase."
    },
    "sections": [
     {
@@ -2530,7 +2530,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on garcía Márquez's journalism, fiction, and reception"
+         "locator": "companion discussion of the banana massacre and Ciénaga, 1928"
         }
        ]
       },
@@ -2539,7 +2539,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on garcía Márquez's journalism, fiction, and reception"
+         "locator": "companion discussion of the banana massacre and Ciénaga, 1928"
         }
        ]
       },
@@ -2548,7 +2548,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on magical realism as theory, history, and community"
+         "locator": "Zamora and Faris, eds., introduction and foundations essays"
         }
        ]
       }
@@ -2629,7 +2629,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on magical realism as theory, history, and community"
+         "locator": "Zamora and Faris, eds., introduction and foundations essays"
         }
        ]
       },
@@ -2638,7 +2638,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on solitude and solidarity in García Márquez"
+         "locator": "introduction, on solitude and solidarity in García Márquez"
         }
        ]
       },
@@ -2647,7 +2647,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on garcía Márquez's journalism, fiction, and reception"
+         "locator": "companion essays on García Márquez's journalism, fiction, and reception"
         }
        ]
       }
@@ -2658,11 +2658,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "The export label encouraged publishers to seek imitations and readers to expect marvels from a whole continent, a pressure later writers resisted.",
+       "text": "Stephen Slemon, in Zamora and Faris's collection, warns that the export label can turn magical realism into a postcolonial shelf category: publishers seek imitations and readers expect marvels from a whole continent, a pressure writers and critics of the 1980s–90s already resisted.",
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on magical realism as theory, history, and community"
+         "locator": "Stephen Slemon, ‘Magic Realism as Postcolonial Discourse’, in Zamora and Faris, eds."
         }
        ]
       },
@@ -2671,7 +2671,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on women, memory, and the family script"
+         "locator": "companion discussion of women, memory, and the family script in García Márquez"
         }
        ]
       },
@@ -2713,30 +2713,30 @@
    "sources": [
     {
      "id": "prim",
-     "title": "One Hundred Years of Solitude; prologue to The Kingdom of This World",
-     "author": "Gabriel García Márquez, trans. Gregory Rabassa; Alejo Carpentier, trans. Harriet de Onís",
-     "publisher": "Harper Perennial (Rabassa translation); Alfred A. Knopf (de Onís translation)",
+     "title": "One Hundred Years of Solitude; ‘On the Marvelous Real in America’ (prologue to The Kingdom of This World)",
+     "author": "Gabriel García Márquez, trans. Gregory Rabassa; Alejo Carpentier, trans. Tanya Huntington and Lois Parkinson Zamora",
+     "publisher": "Harper Perennial (Rabassa translation); Duke University Press, in Zamora and Faris, eds., Magical Realism: Theory, History, Community, pp. 75–88 (Carpentier)",
      "kind": "primary-text"
     },
     {
      "id": "s1",
      "title": "Magical Realism: Theory, History, Community",
      "author": "Lois Parkinson Zamora and Wendy B. Faris, eds.",
-     "publisher": "Duke University Press",
+     "publisher": "Duke University Press (1995)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Gabriel García Márquez: Solitude and Solidarity",
      "author": "Michael Bell",
-     "publisher": "Macmillan",
+     "publisher": "Macmillan (1993)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "The Cambridge Companion to Gabriel García Márquez",
      "author": "Philip Swanson, ed.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (2010)",
      "kind": "academic-book"
     }
    ],
@@ -2758,8 +2758,8 @@
      "back": "The claim that American history itself, from conquest onward, exceeds European realism's categories.",
      "sourceRefs": [
       {
-       "sourceId": "prim",
-       "locator": "prologue to The Kingdom of This World"
+       "sourceId": "s1",
+       "locator": "Carpentier, ‘On the Marvelous Real in America’ (1949), trans. Huntington and Zamora, in Zamora and Faris, eds., pp. 75–88"
       }
      ]
     },
@@ -2770,7 +2770,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on garcía Márquez's journalism, fiction, and reception"
+       "locator": "companion discussion of the banana massacre and Ciénaga, 1928"
       }
      ]
     },
@@ -2803,7 +2803,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on magical realism as theory, history, and community"
+       "locator": "Zamora and Faris, eds., introduction and foundations essays"
       }
      ]
     }
@@ -2849,17 +2849,17 @@
      "id": "LA6-Q3",
      "question": "Carpentier's marvellous real argues that American history does what?",
      "options": [
-      "Exceeds the categories of European realism and its marvels",
-      "Follows European realism exactly, with little marvel or myth",
+      "Is already marvellous and exceeds European realism",
+      "Follows European realism and adds marvels as decoration",
       "Contains few events worth narrating before independence",
-      "Began with independence in 1820"
+      "Began only with independence from Spain in the 1820s"
      ],
      "correct": 0,
-     "explanation": "For Carpentier the marvellous is in the history, not added to it.",
+     "explanation": "For Carpentier the marvellous is in American history itself, not added to a European realist frame.",
      "sourceRefs": [
       {
-       "sourceId": "prim",
-       "locator": "prologue to The Kingdom of This World"
+       "sourceId": "s1",
+       "locator": "Carpentier, ‘On the Marvelous Real in America’ (1949), trans. Huntington and Zamora, in Zamora and Faris, eds., pp. 75–88"
       }
      ]
     },
@@ -2877,7 +2877,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on solitude and solidarity in García Márquez"
+       "locator": "introduction, on solitude and solidarity in García Márquez"
       }
      ]
     },
@@ -2895,25 +2895,25 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on magical realism as theory, history, and community"
+       "locator": "Franz Roh, ‘Magic Realism: Post-Expressionism’ (1925), in Zamora and Faris, eds., foundations section"
       }
      ]
     },
     {
      "id": "LA6-Q6",
-     "question": "Which claim about the label is most defensible?",
+     "question": "Which statement about the label magical realism is supported by this module's texts?",
      "options": [
-      "It describes most Latin American writing well",
-      "It was invented by García Márquez in 1967 for this novel",
-      "It named a technique and later a market shelf",
-      "It applies mainly to poetry, seldom to novels"
+      "It was invented by García Márquez in 1967 solely to sell this one novel abroad in translation",
+      "It describes most Latin American writing well, from colonial chronicles onward",
+      "It has named a technique, a claim about American reality, and later a market shelf",
+      "It applies mainly to poetry and seldom to novels, stories, or family sagas"
      ],
      "correct": 2,
-     "explanation": "The novel supports technique, reality-claim, and marketing readings in part.",
+     "explanation": "The key keeps all three uses the module distinguishes: deadpan technique in the novel, Carpentier's reality-claim, and the later marketing shelf Slemon warns against.",
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on magical realism as theory, history, and community"
+       "locator": "Zamora and Faris, eds., introduction; Carpentier, ‘On the Marvelous Real in America’, pp. 75–88; Slemon, ‘Magic Realism as Postcolonial Discourse’"
       }
      ]
     }
@@ -2961,17 +2961,21 @@
     ],
     "modelAnswer": {
      "claim": "It begins as technique in service of a reality-claim: deadpan marvels render a history in which massacre, myth, and memory coexist, and only later hardens into a shelf label.",
-     "evidence": "The opening sentence treats execution and ice with equal calm, establishing tone before any marvel. The insomnia plague literalises historical amnesia after events such as the banana massacre, so the marvel argues about memory rather than decorating the story.",
-     "counter": "A counter-reading stresses the market: the novel's success taught publishers to demand marvels from the region. That is true of reception, but the text's own marvels remain tied to power and memory, which imitations often dropped."
+     "evidence": "The opening sentence treats a future execution and a childhood discovery of ice with equal calm, establishing tone before any marvel. Chronology matters for the second example: the insomnia plague comes early, soon after Macondo's founding, when villagers label objects because memory is failing. The banana massacre comes much later, when the killing of workers is officially erased. The early marvel therefore anticipates, rather than follows, the later historical amnesia: labelling things to remember them becomes, generations on, a state and company story that unremembers the dead.",
+     "counter": "Stephen Slemon's counter-reading stresses the market: the novel's success taught publishers to demand marvels from the region, turning a mode into a postcolonial shelf label. That is true of reception, but the text's own marvels remain tied to power and memory, which imitations often dropped."
     },
     "sourceRefs": [
      {
       "sourceId": "prim",
-      "locator": "One Hundred Years of Solitude, opening chapter and One Hundred Years of Solitude, insomnia-plague episode"
+      "locator": "One Hundred Years of Solitude, opening chapter; insomnia-plague episode (early); banana-massacre episode (late)"
+     },
+     {
+      "sourceId": "s1",
+      "locator": "Slemon, ‘Magic Realism as Postcolonial Discourse’, in Zamora and Faris, eds."
      },
      {
       "sourceId": "s3",
-      "locator": "chapters on garcía Márquez's journalism, fiction, and reception"
+      "locator": "companion discussion of the banana massacre and Ciénaga, 1928"
      }
     ]
    }
@@ -3023,11 +3027,11 @@
        "sourceRefs": [
         {
          "sourceId": "s4",
-         "locator": "chapters on lettered city"
+         "locator": "on the lettered city: literacy, learning, and governing power"
         },
         {
          "sourceId": "s1",
-         "locator": "chapters on lettered city's decline and the literary market"
+         "locator": "introduction, on the lettered city's decline, markets, and the Boom"
         }
        ]
       },
@@ -3036,7 +3040,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on lettered city's decline and the literary market"
+         "locator": "introduction, on the lettered city's decline, markets, and the Boom"
         }
        ]
       },
@@ -3045,7 +3049,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on lettered city's decline and the literary market"
+         "locator": "on Seix Barral, Carmen Balcells, and the Boom's publishing market"
         }
        ]
       }
@@ -3126,7 +3130,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on lettered city's decline and the literary market"
+         "locator": "introduction, on the lettered city's decline, markets, and the Boom"
         }
        ]
       },
@@ -3135,7 +3139,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on vargas Llosa, storytelling, and fanaticism"
+         "locator": "introduction, on Vargas Llosa, storytelling, and fanaticism"
         }
        ]
       },
@@ -3144,7 +3148,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on boom among twentieth-century movements"
+         "locator": "twentieth-century discussion of the Boom among modern movements"
         }
        ]
       }
@@ -3159,7 +3163,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on lettered city's decline and the literary market"
+         "locator": "on the Boom canon, marketing, and the lettered city's decline"
         }
        ]
       },
@@ -3177,7 +3181,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on boom among twentieth-century movements"
+         "locator": "twentieth-century discussion of the Boom among modern movements"
         }
        ]
       }
@@ -3219,28 +3223,28 @@
      "id": "s1",
      "title": "The Decline and Fall of the Lettered City",
      "author": "Jean Franco",
-     "publisher": "Harvard University Press",
+     "publisher": "Harvard University Press (2002)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Temptation of the Word: The Novels of Mario Vargas Llosa",
      "author": "Efraín Kristal",
-     "publisher": "Vanderbilt University Press",
+     "publisher": "Vanderbilt University Press (1998)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "The Cambridge History of Latin American Literature, vol. 2",
      "author": "Roberto González Echevarría and Enrique Pupo-Walker, eds.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1996)",
      "kind": "academic-book"
     },
     {
      "id": "s4",
      "title": "The Lettered City",
      "author": "Ángel Rama, trans. John Charles Chasteen",
-     "publisher": "Duke University Press",
+     "publisher": "Duke University Press (1996 English translation)",
      "kind": "academic-book"
     }
    ],
@@ -3252,7 +3256,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on lettered city's decline and the literary market"
+       "locator": "on Seix Barral, Carmen Balcells, and the Boom's publishing market"
       }
      ]
     },
@@ -3296,11 +3300,11 @@
      "sourceRefs": [
       {
        "sourceId": "s4",
-       "locator": "chapters on lettered city"
+       "locator": "on the lettered city: literacy, learning, and governing power"
       },
       {
        "sourceId": "s1",
-       "locator": "chapters on lettered city's decline and the literary market"
+       "locator": "introduction, on the lettered city's decline, markets, and the Boom"
       }
      ]
     },
@@ -3311,7 +3315,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on vargas Llosa, storytelling, and fanaticism"
+       "locator": "introduction, on Vargas Llosa, storytelling, and fanaticism"
       }
      ]
     }
@@ -3403,7 +3407,7 @@
      "sourceRefs": [
       {
        "sourceId": "s4",
-       "locator": "chapters on lettered city"
+       "locator": "on the lettered city: literacy, learning, and governing power"
       }
      ]
     },
@@ -3421,7 +3425,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on lettered city's decline and the literary market"
+       "locator": "on the Boom canon, marketing, and the lettered city's decline"
       }
      ]
     }
@@ -3469,7 +3473,7 @@
     ],
     "modelAnswer": {
      "claim": "In Conversation in the Cathedral, braided dialogue is the politics: no single voice or moment can explain Peru's corruption, because dictatorship works through overlapping complicities across years.",
-     "evidence": "Zavalita's opening question seeks a moment of national failure, but telescoped conversations between different years keep interrupting any answer. Servants, journalists, and officials share scenes across time, showing a system rather than a villain.",
+     "evidence": "Zavalita's opening question — at what moment did Peru go wrong — seeks a single moment of national failure, but the opening dialogue with Ambrosio in the Cathedral bar keeps telescoping other years and voices into the present conversation, interrupting any single answer. Even in the assigned opening, complicity is shown as overlapping talk across time rather than one villain's act; the full novel extends that braiding, which the excerpt only begins.",
      "counter": "A counter-reading could call the braiding mere virtuosity, the Boom's exportable cleverness. Yet the technique withholds the clean causal story authoritarian nostalgia wants, which is a political refusal as well as a formal one."
     },
     "sourceRefs": [
@@ -3479,7 +3483,7 @@
      },
      {
       "sourceId": "s1",
-      "locator": "chapters on lettered city's decline and the literary market"
+      "locator": "introduction, on the lettered city's decline, markets, and the Boom"
      }
     ]
    }
@@ -3529,7 +3533,7 @@
        "sourceRefs": [
         {
          "sourceId": "s5",
-         "locator": "chapters on allende's narrative method"
+         "locator": "on Allende's narrative method and the magical-realist label"
         }
        ]
       },
@@ -3538,16 +3542,16 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on latin American feminist criticism"
+         "locator": "introduction, on Latin American feminist criticism talking back"
         }
        ]
       },
       {
-       "text": "Jean Franco's Plotting Women shows how Mexican and wider Latin American culture scripted women as symbols, and how writers seized those scripts.",
+       "text": "Jean Franco's Plotting Women (1989) shows how Mexican culture scripted women as symbols, and how Mexican women writers seized those scripts; it is a Mexico study, so Ferré's Puerto Rico and Valenzuela's Argentina need their own contexts rather than Franco's.",
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on women scripted as symbols in Mexico and beyond"
+         "locator": "introduction, on women scripted as symbols in Mexico (1989)"
         }
        ]
       }
@@ -3613,7 +3617,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on body politic in women's writing"
+         "locator": "introduction, on the body politic in Latin American women's writing"
         }
        ]
       }
@@ -3628,7 +3632,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on latin American feminist criticism"
+         "locator": "introduction, on Latin American feminist criticism talking back"
         }
        ]
       },
@@ -3637,7 +3641,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on women scripted as symbols in Mexico and beyond"
+         "locator": "introduction, on women scripted as symbols in Mexico (1989)"
         }
        ]
       },
@@ -3646,7 +3650,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on body politic in women's writing"
+         "locator": "introduction, on the body politic in Latin American women's writing"
         }
        ]
       }
@@ -3661,7 +3665,7 @@
        "sourceRefs": [
         {
          "sourceId": "s4",
-         "locator": "chapters on testimonial discourse and mediation"
+         "locator": "editor's introduction, on testimonial discourse and mediation"
         }
        ]
       },
@@ -3670,7 +3674,7 @@
        "sourceRefs": [
         {
          "sourceId": "s5",
-         "locator": "chapters on allende's narrative method"
+         "locator": "on Allende's narrative method and the magical-realist label"
         }
        ]
       },
@@ -3721,35 +3725,35 @@
      "id": "s1",
      "title": "Talking Back: Toward a Latin American Feminist Literary Criticism",
      "author": "Debra A. Castillo",
-     "publisher": "Cornell University Press",
+     "publisher": "Cornell University Press (1992)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Plotting Women: Gender and Representation in Mexico",
      "author": "Jean Franco",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press (1989)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "Reading the Body Politic: Feminist Criticism and Latin American Women Writers",
      "author": "Amy K. Kaminsky",
-     "publisher": "University of Minnesota Press",
+     "publisher": "University of Minnesota Press (1993)",
      "kind": "academic-book"
     },
     {
      "id": "s4",
      "title": "The Real Thing: Testimonial Discourse and Latin America",
      "author": "Georg M. Gugelberger, ed.",
-     "publisher": "Duke University Press",
+     "publisher": "Duke University Press (1996)",
      "kind": "academic-book"
     },
     {
      "id": "s5",
      "title": "Narrative Magic in the Fiction of Isabel Allende",
      "author": "Patricia Hart",
-     "publisher": "Fairleigh Dickinson University Press",
+     "publisher": "Fairleigh Dickinson University Press (1989)",
      "kind": "academic-book"
     }
    ],
@@ -3783,7 +3787,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on body politic in women's writing"
+       "locator": "introduction, on the body politic in Latin American women's writing"
       }
      ]
     },
@@ -3805,7 +3809,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on latin American feminist criticism"
+       "locator": "introduction, on Latin American feminist criticism talking back"
       }
      ]
     },
@@ -3816,7 +3820,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on the body politic in women's writing under dictatorship"
+       "locator": "introduction, on the body politic in Latin American women's writing"
       }
      ]
     }
@@ -3872,7 +3876,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on women scripted as symbols in Mexico and beyond"
+       "locator": "introduction, on women scripted as symbols in Mexico (1989)"
       }
      ]
     },
@@ -3890,7 +3894,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on Latin American feminist criticism and its writers (Allende, Ferré, Valenzuela)"
+       "locator": "introduction, on Latin American feminist criticism talking back"
       }
      ]
     },
@@ -3908,7 +3912,7 @@
      "sourceRefs": [
       {
        "sourceId": "s4",
-       "locator": "chapters on testimonial discourse and mediation"
+       "locator": "editor's introduction, on testimonial discourse and mediation"
       }
      ]
     },
@@ -3984,7 +3988,7 @@
      },
      {
       "sourceId": "s5",
-      "locator": "chapters on allende's narrative method"
+      "locator": "on Allende's narrative method and the magical-realist label"
      }
     ]
    }
@@ -3993,38 +3997,40 @@
    "code": "LA9",
    "slug": "brazilian-modern-contemporary",
    "title": "Brazilian Modern & Contemporary Writing",
-   "question": "How does Brazilian writing negotiate Portuguese-language modernism, racial democracy myths, and the sertão/city divide from Oswald de Andrade to Lispector?",
+   "question": "How does Brazilian writing negotiate Portuguese-language modernism, racial democracy myths, and the sertão/city divide from Oswald de Andrade through Lispector to Conceição Evaristo?",
    "prereqs": [
     "LA2",
     "LA3"
    ],
-   "hours": 6.5,
+   "hours": 7.5,
    "accelerated": false,
    "entry": {
-    "invitation": "Eat the European avant-garde, cross the sertão in a canoe, and follow a typist nobody notices through Rio.",
-    "whyItMatters": "Brazil's literature runs in Portuguese, apart from its Spanish American neighbours, with its own modernism and its own myths. This module moves from Oswald de Andrade's cannibal manifesto to Guimarães Rosa's backlands and Clarice Lispector's city.",
-    "shortAnswer": "Brazilian modernismo announced itself at São Paulo's Week of Modern Art in 1922. Oswald de Andrade's Anthropophagite Manifesto (1928) proposed cultural cannibalism: Brazil should devour European avant-garde techniques and digest them into something its own, reversing the colonial story in which Europeans feared being eaten. Behind the joke lay a serious question about a country that described itself, in the idea later called racial democracy, associated with Gilberto Freyre's account of Brazilian mixture, while racism structured work, land, and literature. João Guimarães Rosa wrote the sertão, the dry backlands of Minas Gerais, in invented, archaic, musical Portuguese; in The Third Bank of the River, a father takes to a canoe and stays there for years while his son watches from the bank. Clarice Lispector, born in Ukraine to a Jewish family and raised in Brazil, wrote The Hour of the Star (1977) about Macabéa, a poor northeastern migrant typist in Rio, narrated by a writer who can barely bring himself to tell her story.",
+    "invitation": "Eat the European avant-garde, watch a father in a canoe who neither crosses nor returns, follow a typist nobody notices through Rio, and hear Ponciá carry a village's inheritance into the city.",
+    "whyItMatters": "Brazil's literature runs in Portuguese, apart from its Spanish American neighbours, with its own modernism and its own myths. This module moves from Oswald de Andrade's cannibal manifesto to Guimarães Rosa's backlands, Clarice Lispector's city, and Conceição Evaristo's Afro-Brazilian novel of village, clay, and urban domestic work.",
+    "shortAnswer": "Brazilian modernismo announced itself at São Paulo's Week of Modern Art in 1922. Oswald de Andrade's Manifesto antropófago (1928), in Leslie Bary's translation the ‘Cannibalist Manifesto’, proposed cultural cannibalism: Brazil should devour European avant-garde techniques and digest them into something its own, reversing the colonial story in which Europeans feared being eaten. Behind the joke lay a serious question about a country that described itself, in the idea later called racial democracy, associated with Gilberto Freyre's account of Brazilian mixture, while racism structured work, land, and literature. João Guimarães Rosa wrote the sertão, the dry backlands of Minas Gerais, in invented, archaic, musical Portuguese; in ‘The Third Bank of the River’ a father takes to a canoe and stays there for years, neither crossing nor returning, while his son watches from the bank. Clarice Lispector's The Hour of the Star (1977) follows Macabéa, a poor northeastern migrant typist in Rio, through a narrator who can barely bring himself to tell her story. Conceição Evaristo's Ponciá Vicencio (2003), an Afro-Brazilian novel of escrevivência — writing from lived Black experience — follows Ponciá from a village of descendants of enslaved people, where her family works land still bearing the former master's name, to city domestic work, carrying her grandfather's unspoken inheritance in gesture, silence, and clay.",
     "canSay": [
      "Anthropophagy proposed devouring European forms and digesting them into Brazilian ones.",
      "The racial democracy idea described Brazil as harmonious while racism structured its life.",
-     "Rosa's sertão and Lispector's Rio mark a backlands-city divide inside one literature."
+     "Evaristo's Ponciá Vicencio answers that myth from inside Afro-Brazilian experience: village, clay, grandfather, and city domestic work.",
+     "Rosa's sertão, Lispector's Rio, and Evaristo's village-to-city road mark divides inside one literature."
     ],
     "shouldNotClaim": [
      "Do not treat Brazilian modernismo as a copy of European modernism; anthropophagy argued the opposite.",
-     "Do not repeat racial democracy as fact; it is a myth critics such as Haberly examine."
+     "Do not repeat racial democracy as fact; it is a myth critics such as Haberly examine and Evaristo's assigned novel tests from lived experience.",
+     "Do not credit a translator for ‘Tupi, or not tupi, that is the question’: Oswald wrote that line in English in the Portuguese original."
     ],
-    "sixtySeconds": "Oswald de Andrade told Brazil to eat the European avant-garde and digest it into its own art. Rosa wrote the sertão in invented Portuguese, where a father lives in a canoe between banks. Lispector followed Macabéa, an invisible migrant typist in Rio, and made her narrator confess how hard she is to see."
+    "sixtySeconds": "Oswald de Andrade told Brazil to eat the European avant-garde and digest it into its own art — writing his Hamlet pun in English himself. Rosa's father lives in a canoe between banks, neither crossing nor returning. Lispector followed Macabéa, an invisible migrant typist in Rio. Evaristo's Ponciá carries a Black village's inheritance of slavery, clay, and silence into the city, where racial democracy's promise fails her."
    },
    "primary": {
-    "work": "Clarice Lispector, The Hour of the Star (1977), in full; Oswald de Andrade, 'Anthropophagite Manifesto' (1928); João Guimarães Rosa, 'The Third Bank of the River'",
-    "edition": "The Hour of the Star, trans. Benjamin Moser (New Directions); ‘Anthropophagite Manifesto’ trans. Leslie Bary; ‘The Third Bank of the River’ trans. Barbara Shelby",
-    "translator": "Benjamin Moser (Lispector); Leslie Bary (Oswald de Andrade); Barbara Shelby (Rosa)",
+    "work": "Clarice Lispector, The Hour of the Star (1977), in full; Oswald de Andrade, Manifesto antropófago (1928), in Leslie Bary's translation ‘Cannibalist Manifesto’; João Guimarães Rosa, ‘The Third Bank of the River’; Conceição Evaristo, Ponciá Vicencio (2003), in full",
+    "edition": "The Hour of the Star, trans. Benjamin Moser (New Directions); ‘Cannibalist Manifesto’, trans. Leslie Bary, Latin American Literary Review 19.38 (1991), pp. 38–47; ‘The Third Bank of the River’, trans. Barbara Shelby; Ponciá Vicencio, trans. Paloma Martinez-Cruz (Host Publications, 2007)",
+    "translator": "Benjamin Moser (Lispector); Leslie Bary (Oswald de Andrade — but not the excerpted ‘Tupi’ line, which Oswald wrote in English); Barbara Shelby (Rosa); Paloma Martinez-Cruz (Evaristo)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Tupi, or not tupi, that is the question.",
-     "attribution": "Oswald de Andrade, Anthropophagite Manifesto (1928), trans. Leslie Bary"
+     "attribution": "Oswald de Andrade, Manifesto antropófago (Revista de Antropofagia, 1928). The line is in English in the Portuguese original, so no translator is credited for it; the rest of the manifesto is read here in Leslie Bary's ‘Cannibalist Manifesto’ translation."
     },
-    "readingNote": "Read Lispector's novella complete in Moser's translation, plus Oswald de Andrade's manifesto in Bary's translation and Rosa's story in Shelby's translation, from library or purchased copies. The translations are in copyright, so quote briefly — as with the manifesto line here — and paraphrase the rest."
+    "readingNote": "Read Lispector's novella and Evaristo's short novel complete in the named translations, plus Oswald de Andrade's manifesto in Bary's ‘Cannibalist Manifesto’ translation and Rosa's story in Shelby's translation, from library or purchased copies. The translations are in copyright, so quote briefly and paraphrase the rest. The excerpted ‘Tupi’ line needs no translator: Oswald wrote it in English inside the Portuguese manifesto, and that joke is part of the argument."
    },
    "sections": [
     {
@@ -4036,7 +4042,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on brazilian narrative in comparative context"
+         "locator": "introduction, on Brazil and the United States in comparative context"
         }
        ]
       },
@@ -4045,16 +4051,16 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on racial identity and national consciousness"
+         "locator": "introduction and closing chapters, on racial identity and national consciousness (1983)"
         }
        ]
       },
       {
-       "text": "Marta Peixoto reads Lispector through gender, narrative, and violence, showing how her narrators' ways of telling enact the harm they describe.",
+       "text": "Conceição Evaristo, an Afro-Brazilian writer born in Belo Horizonte, names her method escrevivência, writing from lived Black experience; Ponciá Vicencio (2003) brings that method to a village built on a former slave-owner's land and to the city that receives its daughter as a domestic worker.",
        "sourceRefs": [
         {
-         "sourceId": "peixoto-lispector",
-         "locator": "chapters on gender, narrative, and violence in Lispector"
+         "sourceId": "prim",
+         "locator": "Ponciá Vicencio, complete, in Martinez-Cruz's translation"
         }
        ]
       }
@@ -4065,11 +4071,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The manifesto's Hamlet pun, quoted in the excerpt, replaces being with Tupi identity: Brazil's question is whom it devours and becomes.",
+       "text": "The manifesto's Hamlet pun, quoted in the excerpt, replaces being with Tupi identity — and Oswald wrote it in English in the Portuguese original, so the joke itself performs the devouring of a European canonical line rather than arriving through a translator.",
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "‘Anthropophagite Manifesto’"
+         "locator": "‘Cannibalist Manifesto’ (Bary translation); ‘Tupi’ line in English in the 1928 original"
         }
        ]
       },
@@ -4083,11 +4089,11 @@
        ]
       },
       {
-       "text": "Macabéa, who loves radio trivia and Coca-Cola and barely eats, is narrated by Rodrigo S.M., whose guilt and condescension the novel keeps exposing.",
+       "text": "Ponciá models clay figures as her mother does and inherits her grandfather Vicêncio's gestures and silence: the inheritance slavery left is carried in the body and in women's craft, not in land or money, and the city she migrates to offers domestic work and solitude rather than the welcome she imagined.",
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "The Hour of the Star"
+         "locator": "Ponciá Vicencio, village, clay, grandfather, and city episodes"
         }
        ]
       }
@@ -4102,7 +4108,7 @@
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "‘Anthropophagite Manifesto’"
+         "locator": "‘Cannibalist Manifesto’"
         }
        ]
       },
@@ -4116,11 +4122,11 @@
        ]
       },
       {
-       "text": "Lispector interrupts her own narration with the narrator's doubts, making the act of telling Macabéa's story part of its subject.",
+       "text": "Lispector interrupts her narration with Rodrigo S.M.'s doubts about telling Macabéa's story, while Evaristo fragments Ponciá's narration between village childhood, ancestral memory, and city present, so each form asks who may narrate a poor woman's life and from where.",
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "The Hour of the Star"
+         "locator": "The Hour of the Star; Ponciá Vicencio"
         }
        ]
       }
@@ -4131,20 +4137,20 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Earl Fitz places Brazilian narrative traditions in comparative context, against both Spanish American and European models.",
+       "text": "Earl Fitz places Brazilian narrative traditions in a comparative, inter-American context — above all Brazil in relation to the United States, including their shared histories of slavery and racism — rather than treating Brazil as an appendage of Spanish America or Europe.",
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on brazilian narrative in comparative context"
+         "locator": "introduction, on Brazil and the United States in comparative context"
         }
        ]
       },
       {
-       "text": "Haberly's Three Sad Races examines racial identity and national consciousness from Romantic Indianism to modern writing.",
+       "text": "Haberly's Three Sad Races (1983) examines racial identity and national consciousness from Romantic Indianism through the modernist period; it predates Evaristo's novel, so it frames the myth Ponciá Vicencio later answers rather than reading that novel itself.",
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on racial identity and national consciousness"
+         "locator": "introduction and closing chapters, on racial identity and national consciousness"
         }
        ]
       },
@@ -4153,7 +4159,7 @@
        "sourceRefs": [
         {
          "sourceId": "peixoto-lispector",
-         "locator": "chapters on gender, narrative, and violence in Lispector"
+         "locator": "introduction and Hour of the Star discussion, on gender, narrative, and violence"
         }
        ]
       }
@@ -4168,7 +4174,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on racial identity and national consciousness"
+         "locator": "introduction and closing chapters, on racial identity and national consciousness (1983)"
         }
        ]
       },
@@ -4177,16 +4183,20 @@
        "sourceRefs": [
         {
          "sourceId": "peixoto-lispector",
-         "locator": "chapters on gender, narrative, and violence in Lispector"
+         "locator": "introduction and Hour of the Star discussion, on gender, narrative, and violence"
         }
        ]
       },
       {
-       "text": "Reading Brazil only through modernismo misses Afro-Brazilian writing the canon long marginalised, as David Brookshaw's history of race and colour in Brazilian literature shows; no Afro-Brazilian text is assigned here, so that absence should be named, not filled by a mention.",
+       "text": "One assigned Afro-Brazilian novel does not represent a whole field: Brookshaw's Race and Color in Brazilian Literature (1988) documents how the canon marginalised Afro-Brazilian writing up to the 1980s, and Ponciá Vicencio (2003) postdates it, so the history and the novel must be read as before-and-after, not as source and illustration.",
        "sourceRefs": [
         {
          "sourceId": "s4",
-         "locator": "chapters on race and colour in Brazilian literature"
+         "locator": "introduction, on race and colour in the Brazilian canon to the 1980s"
+        },
+        {
+         "sourceId": "prim",
+         "locator": "Ponciá Vicencio (2003), complete"
         }
        ]
       }
@@ -4196,19 +4206,23 @@
    "diagram": {
     "kind": "table",
     "title": "Sertão, city, and the manifesto",
-    "caption": "Three Brazils in one module: backlands, metropolis, and the avant-garde between them.",
+    "caption": "Four Brazils in one module: avant-garde, backlands, metropolis, and the Afro-Brazilian village-to-city road.",
     "items": [
      {
       "label": "São Paulo, 1922–28",
-      "detail": "Modernismo and anthropophagy devour European forms."
+      "detail": "Modernismo and anthropophagy devour European forms; the ‘Tupi’ pun is Oswald's own English."
      },
      {
       "label": "Sertão, Minas Gerais",
-      "detail": "Rosa's backlands speech remakes Portuguese prose."
+      "detail": "Rosa's backlands speech remakes Portuguese prose; the father neither crosses nor returns."
      },
      {
       "label": "Rio de Janeiro, 1977",
       "detail": "Lispector's migrant typist tests who counts as a subject."
+     },
+     {
+      "label": "Vila Vicêncio to the city, 2003",
+      "detail": "Evaristo's Ponciá carries slavery's inheritance — name, clay, silence — into urban domestic work."
      },
      {
       "label": "Racial democracy",
@@ -4219,37 +4233,37 @@
    "sources": [
     {
      "id": "prim",
-     "title": "The Hour of the Star; Anthropophagite Manifesto; 'The Third Bank of the River'",
-     "author": "Clarice Lispector, trans. Benjamin Moser; Oswald de Andrade, trans. Leslie Bary; João Guimarães Rosa, trans. Barbara Shelby",
-     "publisher": "New Directions (Moser translation); manifesto and Rosa story in the named Bary and Shelby translations",
+     "title": "The Hour of the Star; ‘Cannibalist Manifesto’; ‘The Third Bank of the River’; Ponciá Vicencio",
+     "author": "Clarice Lispector, trans. Benjamin Moser; Oswald de Andrade, trans. Leslie Bary; João Guimarães Rosa, trans. Barbara Shelby; Conceição Evaristo, trans. Paloma Martinez-Cruz",
+     "publisher": "New Directions (Moser); Latin American Literary Review 19.38 (1991) (Bary); Shelby translation as named; Host Publications, 2007 (Martinez-Cruz)",
      "kind": "primary-text"
     },
     {
      "id": "s1",
      "title": "Brazilian Narrative Traditions in a Comparative Context",
      "author": "Earl E. Fitz",
-     "publisher": "Bucknell University Press",
+     "publisher": "Modern Language Association of America (2005)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Three Sad Races: Racial Identity and National Consciousness in Brazilian Literature",
      "author": "David T. Haberly",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (1983)",
      "kind": "academic-book"
     },
     {
      "id": "peixoto-lispector",
      "title": "Passionate Fictions: Gender, Narrative, and Violence in Clarice Lispector",
      "author": "Marta Peixoto",
-     "publisher": "University of Minnesota Press",
+     "publisher": "University of Minnesota Press (1994)",
      "kind": "academic-book"
     },
     {
      "id": "s4",
      "title": "Race and Color in Brazilian Literature",
      "author": "David Brookshaw",
-     "publisher": "Scarecrow Press",
+     "publisher": "Scarecrow Press (1988)",
      "kind": "academic-book"
     }
    ],
@@ -4261,18 +4275,18 @@
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "‘Anthropophagite Manifesto’"
+       "locator": "‘Cannibalist Manifesto’"
       }
      ]
     },
     {
      "id": "LA9-C2",
-     "front": "What happened in São Paulo in 1922?",
-     "back": "The Week of Modern Art, Brazilian modernismo's public announcement across the arts.",
+     "front": "Who is Ponciá, and what is escrevivência?",
+     "back": "Evaristo's Afro-Brazilian heroine, who leaves a village of descendants of enslaved people for city domestic work; escrevivência is Evaristo's writing from lived Black experience.",
      "sourceRefs": [
       {
-       "sourceId": "s1",
-       "locator": "chapters on brazilian narrative in comparative context"
+       "sourceId": "prim",
+       "locator": "Ponciá Vicencio, complete"
       }
      ]
     },
@@ -4305,7 +4319,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on racial identity and national consciousness"
+       "locator": "introduction and closing chapters, on racial identity and national consciousness (1983)"
       }
      ]
     },
@@ -4332,11 +4346,11 @@
       "To be Brazilian, or to be European in language and art"
      ],
      "correct": 2,
-     "explanation": "Oswald rewrites Hamlet through the Tupi, Brazil's Indigenous emblem.",
+     "explanation": "Oswald rewrites Hamlet through the Tupi, Brazil's Indigenous emblem — and wrote the line in English in the Portuguese original, so no translator stands behind the pun.",
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "‘Anthropophagite Manifesto’"
+       "locator": "‘Cannibalist Manifesto’; ‘Tupi’ line in English in the 1928 original"
       }
      ]
     },
@@ -4345,16 +4359,16 @@
      "question": "Anthropophagy proposes Brazil should do what with European forms?",
      "options": [
       "Translate them into Spanish for neighbours",
-      "Devour and digest them into its own art",
       "Reject them and write chiefly in Tupi",
+      "Devour and digest them into its own art",
       "Copy them exactly to prove modernity"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Cannibalism is digestion and transformation, not copying or refusal.",
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "‘Anthropophagite Manifesto’"
+       "locator": "‘Cannibalist Manifesto’"
       }
      ]
     },
@@ -4378,19 +4392,19 @@
     },
     {
      "id": "LA9-Q4",
-     "question": "Rosa's prose is notable for what?",
+     "question": "Ponciá Vicencio follows its heroine chiefly from where to where?",
      "options": [
-      "Plain journalistic Portuguese with little regional colour",
-      "Chapters written largely in French",
-      "Dialogue copied from court records",
-      "Invented words and oral storytelling rhythms"
+      "From a Rio favela to a São Paulo university and a literary career",
+      "From a village of descendants of enslaved people to city domestic work",
+      "From Lisbon to Brazil as a returning Portuguese immigrant",
+      "From the sertão cattle country to ownership of a large ranch"
      ],
-     "correct": 3,
-     "explanation": "Rosa bends Portuguese toward sertão speech and invention.",
+     "correct": 1,
+     "explanation": "Ponciá leaves Vila Vicêncio, built on the former master's land, for the city, where domestic work and solitude replace the welcome she imagined.",
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "‘The Third Bank of the River’"
+       "locator": "Ponciá Vicencio, village-to-city arc"
       }
      ]
     },
@@ -4408,7 +4422,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on racial identity and national consciousness"
+       "locator": "introduction and closing chapters, on racial identity and national consciousness (1983)"
       }
      ]
     },
@@ -4416,17 +4430,17 @@
      "id": "LA9-Q6",
      "question": "Lispector was born where, and raised where?",
      "options": [
+      "Born in São Paulo, raised in Ukraine",
       "Born in Rio, raised in Lisbon",
-      "Born in Ukraine, raised in Brazil",
       "Born in Recife, raised in Paris",
-      "Born in São Paulo, raised in Ukraine"
+      "Born in Ukraine, raised in Brazil"
      ],
-     "correct": 1,
+     "correct": 3,
      "explanation": "She was born to a Jewish family in Ukraine and grew up in Brazil.",
      "sourceRefs": [
       {
        "sourceId": "peixoto-lispector",
-       "locator": "chapters on Lispector's life and fiction"
+       "locator": "introduction and Hour of the Star discussion, on gender, narrative, and violence"
       }
      ]
     }
@@ -4434,7 +4448,7 @@
    "practice": {
     "id": "LA9-P1",
     "title": "Devouring Europe",
-    "prompt": "Does anthropophagy free Brazilian writing from Europe or keep Europe at its centre? Argue from the manifesto and one later text.",
+    "prompt": "Does anthropophagy free Brazilian writing from Europe or keep Europe at its centre? Argue from the manifesto and one later assigned text — Rosa, Lispector, or Evaristo.",
     "answerSections": [
      {
       "id": "claim",
@@ -4473,18 +4487,18 @@
      }
     ],
     "modelAnswer": {
-     "claim": "It does both, deliberately: Europe remains the meal, but digestion changes who is subject, so dependence is converted into a method of transformation.",
-     "evidence": "The manifesto's fragments and jokes perform the devouring they preach, turning Hamlet into the excerpted question, ‘Tupi, or not tupi, that is the question.’ The one later text, Rosa's ‘The Third Bank of the River’, digests European modernist technique into sertão speech: invented words and oral rhythms make the backlands remake Portuguese rather than receive a European form intact.",
-     "counter": "A counter-reading notes the metaphor used Indigenous identity while Indigenous peoples were dispossessed, and São Paulo elites still set the menu. The manifesto's freedom was real for literature and incomplete for the country, which is why later writers keep reworking it."
+     "claim": "It does both, deliberately: Europe remains the meal, but digestion changes who is subject, so dependence is converted into a method of transformation — and later Afro-Brazilian writing shows the meal was never the whole table.",
+     "evidence": "The manifesto's fragments and jokes perform the devouring they preach, turning Hamlet into ‘Tupi, or not tupi, that is the question’ — a line Oswald wrote in English himself, eating the European canon in its own language. The one later text, Evaristo's Ponciá Vicencio, neither devours Europe nor centres it: escrevivência writes from a Black village's clay, gestures, and silence into city domestic work, exposing the racial-democracy story the modernists inherited. Brazilian writing after anthropophagy could thus refuse Europe as its necessary other.",
+     "counter": "A counter-reading notes the metaphor used Indigenous identity while Indigenous peoples were dispossessed, and São Paulo elites still set the menu; Evaristo's distance from the manifesto also shows how little anthropophagy did for Afro-Brazilian writers' place in the canon. The manifesto's freedom was real for literature and incomplete for the country, which is why later writers keep reworking or bypassing it."
     },
     "sourceRefs": [
      {
       "sourceId": "prim",
-      "locator": "‘Anthropophagite Manifesto’ and ‘The Third Bank of the River’"
+      "locator": "‘Cannibalist Manifesto’ and Ponciá Vicencio"
      },
      {
       "sourceId": "s1",
-      "locator": "chapters on brazilian narrative in comparative context"
+      "locator": "introduction, on Brazil and the United States in comparative context"
      }
     ]
    }
@@ -4536,7 +4550,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on anglophone Caribbean literary history"
+         "locator": "introduction, on critical moments in anglophone Caribbean literary history"
         }
        ]
       },
@@ -4545,7 +4559,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on walcott and transnational poetics"
+         "locator": "introduction and Walcott discussion, on transnational poetics"
         }
        ]
       },
@@ -4554,7 +4568,7 @@
        "sourceRefs": [
         {
          "sourceId": "spivak-three-womens-texts",
-         "locator": "chapters on antoinette, Christophine, and Jane Eyre"
+         "locator": "whole essay, on Antoinette, Christophine, and Jane Eyre (1985)"
         }
        ]
       }
@@ -4635,7 +4649,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on walcott and transnational poetics"
+         "locator": "introduction and Walcott discussion, on transnational poetics"
         }
        ]
       },
@@ -4644,7 +4658,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on anglophone Caribbean literary history"
+         "locator": "introduction, on critical moments in anglophone Caribbean literary history"
         }
        ]
       },
@@ -4653,7 +4667,7 @@
        "sourceRefs": [
         {
          "sourceId": "spivak-three-womens-texts",
-         "locator": "chapters on antoinette, Christophine, and Jane Eyre"
+         "locator": "whole essay, on Antoinette, Christophine, and Jane Eyre (1985)"
         }
        ]
       }
@@ -4668,7 +4682,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on anglophone Caribbean literary history"
+         "locator": "on Naipaul and Indo-Caribbean writing"
         }
        ]
       },
@@ -4677,7 +4691,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on anglophone Caribbean literary history"
+         "locator": "introduction, on critical moments in anglophone Caribbean literary history"
         }
        ]
       },
@@ -4728,21 +4742,21 @@
      "id": "s1",
      "title": "A Transnational Poetics",
      "author": "Jahan Ramazani",
-     "publisher": "University of Chicago Press",
+     "publisher": "University of Chicago Press (2009)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Twentieth-Century Caribbean Literature: Critical Moments in Anglophone Literary History",
      "author": "Alison Donnell",
-     "publisher": "Routledge",
+     "publisher": "Routledge (2006)",
      "kind": "academic-book"
     },
     {
      "id": "spivak-three-womens-texts",
      "title": "Three Women's Texts and a Critique of Imperialism",
      "author": "Gayatri Chakravorty Spivak",
-     "publisher": "Critical Inquiry",
+     "publisher": "Critical Inquiry (1985)",
      "kind": "academic-article"
     }
    ],
@@ -4787,7 +4801,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on walcott and transnational poetics"
+       "locator": "introduction and Walcott discussion, on transnational poetics"
       }
      ]
     },
@@ -4809,7 +4823,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on anglophone Caribbean literary history"
+       "locator": "introduction, on critical moments in anglophone Caribbean literary history"
       }
      ]
     }
@@ -4837,12 +4851,12 @@
      "id": "LA10-Q2",
      "question": "Mr Biswas's struggle centres on what?",
      "options": [
-      "Publishing a newspaper in Port of Spain",
-      "Winning a seat in Trinidad's parliament",
+      "Returning to India to claim an inheritance",
       "Owning a house independent of the Tulsis",
-      "Returning to India to claim an inheritance"
+      "Winning a seat in Trinidad's parliament",
+      "Publishing a newspaper in Port of Spain"
      ],
-     "correct": 2,
+     "correct": 1,
      "explanation": "The house is his measure of freedom from dependence.",
      "sourceRefs": [
       {
@@ -4873,17 +4887,17 @@
      "id": "LA10-Q4",
      "question": "Naipaul was born in Trinidad to a family of what descent?",
      "options": [
+      "Portuguese descent from Madeiran settlers",
       "Indian descent from indentured labourers",
-      "African descent from enslaved ancestors",
       "Chinese descent from merchant traders",
-      "Portuguese descent from Madeiran settlers"
+      "African descent from enslaved ancestors"
      ],
-     "correct": 0,
+     "correct": 1,
      "explanation": "His family came from India's indentured migration to Trinidad.",
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on naipaul and Indo-Caribbean writing"
+       "locator": "on Naipaul and Indo-Caribbean writing"
       }
      ]
     },
@@ -4901,7 +4915,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on anglophone Caribbean literary history"
+       "locator": "introduction, on critical moments in anglophone Caribbean literary history"
       }
      ]
     },
@@ -4909,12 +4923,12 @@
      "id": "LA10-Q6",
      "question": "Rhys's opening line shows white Creoles doing what?",
      "options": [
-      "Leaving Dominica for England at once",
-      "Freeing enslaved people before the law",
+      "Building a school for Creole children",
       "Closing ranks when trouble comes",
-      "Building a school for Creole children"
+      "Freeing enslaved people before the law",
+      "Leaving Dominica for England at once"
      ],
-     "correct": 2,
+     "correct": 1,
      "explanation": "The line announces race and fear after emancipation.",
      "sourceRefs": [
       {
@@ -4977,7 +4991,7 @@
      },
      {
       "sourceId": "s2",
-      "locator": "chapters on anglophone Caribbean literary history"
+      "locator": "introduction, on critical moments in anglophone Caribbean literary history"
      }
     ]
    }
@@ -5026,7 +5040,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on memory and subjectivity in French Caribbean writing"
+         "locator": "on Martinique, departmentalisation (1946), and French Caribbean memory"
         }
        ]
       },
@@ -5035,7 +5049,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on césaire, modernism, and Négritude"
+         "locator": "introduction, on Césaire, modernism, and Négritude"
         }
        ]
       },
@@ -5044,7 +5058,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on memory and subjectivity in French Caribbean writing"
+         "locator": "introduction, on memory and subjectivity in French Caribbean writing"
         }
        ]
       }
@@ -5081,7 +5095,7 @@
         },
         {
          "sourceId": "s2",
-         "locator": "chapters on glissant, language, and resistance"
+         "locator": "introduction, on Glissant's strategies of language and resistance"
         }
        ]
       }
@@ -5129,7 +5143,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on césaire, modernism, and Négritude"
+         "locator": "introduction, on Césaire, modernism, and Négritude"
         }
        ]
       },
@@ -5138,7 +5152,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on glissant, language, and resistance"
+         "locator": "introduction, on Glissant's strategies of language and resistance"
         }
        ]
       },
@@ -5147,7 +5161,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on memory and subjectivity in French Caribbean writing"
+         "locator": "introduction, on memory and subjectivity in French Caribbean writing"
         }
        ]
       }
@@ -5162,7 +5176,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on memory and subjectivity in French Caribbean writing"
+         "locator": "introduction, on memory and subjectivity in French Caribbean writing"
         }
        ]
       },
@@ -5171,7 +5185,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on glissant, language, and resistance"
+         "locator": "introduction, on Glissant's strategies of language and resistance"
         }
        ]
       },
@@ -5180,7 +5194,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on glissant, language, and resistance"
+         "locator": "introduction, on Glissant's strategies of language and resistance"
         }
        ]
       }
@@ -5222,21 +5236,21 @@
      "id": "s1",
      "title": "Modernism and Negritude: The Poetry and Poetics of Aimé Césaire",
      "author": "A. James Arnold",
-     "publisher": "Harvard University Press",
+     "publisher": "Harvard University Press (1981)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Édouard Glissant and Postcolonial Theory: Strategies of Language and Resistance",
      "author": "Celia Britton",
-     "publisher": "University of Virginia Press",
+     "publisher": "University of Virginia Press (1999)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "Voicing Memory: History and Subjectivity in French Caribbean Literature",
      "author": "Nick Nesbitt",
-     "publisher": "University of Virginia Press",
+     "publisher": "University of Virginia Press (2003)",
      "kind": "academic-book"
     }
    ],
@@ -5248,7 +5262,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on memory and subjectivity in French Caribbean writing"
+       "locator": "introduction, on memory and subjectivity in French Caribbean writing"
       }
      ]
     },
@@ -5292,7 +5306,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on memory and subjectivity in French Caribbean writing"
+       "locator": "introduction, on memory and subjectivity in French Caribbean writing"
       }
      ]
     },
@@ -5303,7 +5317,7 @@
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on memory and subjectivity in French Caribbean writing"
+       "locator": "on Martinique, departmentalisation (1946), and French Caribbean memory"
       }
      ]
     }
@@ -5323,7 +5337,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on césaire, modernism, and Négritude"
+       "locator": "introduction, on Césaire, modernism, and Négritude"
       }
      ]
     },
@@ -5331,12 +5345,12 @@
      "id": "LA11-Q2",
      "question": "The Notebook's journey moves from what to what?",
      "options": [
+      "Religious faith to political atheism",
       "Shame and resignation to affirmation",
       "Parisian fame to Martinican retirement",
-      "Childhood innocence to old-age wisdom",
-      "Religious faith to political atheism"
+      "Childhood innocence to old-age wisdom"
      ],
-     "correct": 0,
+     "correct": 1,
      "explanation": "The return home turns a degraded Martinique into volcanic affirmation.",
      "sourceRefs": [
       {
@@ -5367,12 +5381,12 @@
      "id": "LA11-Q4",
      "question": "Opacity in Glissant means what?",
      "options": [
+      "A right not to be fully legible to others",
       "Hiding colonial crimes from historians",
       "Refusing to publish in French in Paris",
-      "A right not to be fully legible to others",
       "Writing so obscurely nobody can read it without commentary"
      ],
-     "correct": 2,
+     "correct": 0,
      "explanation": "Opacity resists the colonial demand for total transparency.",
      "sourceRefs": [
       {
@@ -5395,7 +5409,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on glissant, language, and resistance"
+       "locator": "introduction, on Glissant's strategies of language and resistance"
       }
      ]
     },
@@ -5403,17 +5417,17 @@
      "id": "LA11-Q6",
      "question": "A fair criticism of Négritude is that it risked what?",
      "options": [
-      "Hardening into the essentialism it had set out to oppose",
-      "Abandoning poetry for economics and party organisation",
       "Accepting assimilation into the dominant culture",
-      "Forbidding the use of French in Caribbean schools"
+      "Abandoning poetry for economics and party organisation",
+      "Forbidding the use of French in Caribbean schools",
+      "Hardening into the essentialism it had set out to oppose"
      ],
-     "correct": 0,
+     "correct": 3,
      "explanation": "Affirmation could freeze identity, as later writers argued.",
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "chapters on memory and subjectivity in French Caribbean writing"
+       "locator": "introduction, on memory and subjectivity in French Caribbean writing"
       }
      ]
     }
@@ -5471,7 +5485,7 @@
      },
      {
       "sourceId": "s2",
-      "locator": "chapters on glissant, language, and resistance"
+      "locator": "introduction, on Glissant's strategies of language and resistance"
      }
     ]
    }
@@ -5520,7 +5534,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on global Latin American novel after Bolaño"
+         "locator": "introduction, on the global Latin American novel beyond Bolaño (2015)"
         }
        ]
       },
@@ -5529,7 +5543,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on mexican fiction and the neoliberal book market"
+         "locator": "introduction, on Mexican fiction and the neoliberal book market (2018)"
         }
        ]
       },
@@ -5538,7 +5552,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on latina/o American literature"
+         "locator": "companion discussion of Díaz and Dominican American migration writing"
         }
        ]
       }
@@ -5619,7 +5633,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on global Latin American novel after Bolaño"
+         "locator": "introduction, on the global Latin American novel beyond Bolaño (2015)"
         }
        ]
       },
@@ -5628,7 +5642,7 @@
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "chapters on mexican fiction and the neoliberal book market"
+         "locator": "introduction, on Mexican fiction and the neoliberal book market (2018)"
         }
        ]
       },
@@ -5637,7 +5651,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "chapters on latina/o American literature"
+         "locator": "companion discussion of Díaz and Dominican American migration writing"
         }
        ]
       }
@@ -5657,11 +5671,15 @@
        ]
       },
       {
-       "text": "Market demand for border and narco violence can flatten Mexican and Argentine writing into exportable danger.",
+       "text": "Market demand for border and narco violence can flatten Mexican writing into exportable danger, the pressure Hoyos (2015) and Sánchez Prado (2018) document for the global novel and the Mexican book market; Schweblin's Argentine ecological horror travels by a different route and should not be folded into that claim without evidence.",
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "chapters on global Latin American novel after Bolaño"
+         "locator": "introduction, on the global Latin American novel beyond Bolaño"
+        },
+        {
+         "sourceId": "s2",
+         "locator": "introduction, on Mexican fiction and the neoliberal book market"
         }
        ]
       },
@@ -5712,21 +5730,21 @@
      "id": "s1",
      "title": "Beyond Bolaño: The Global Latin American Novel",
      "author": "Héctor Hoyos",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press (2015)",
      "kind": "academic-book"
     },
     {
      "id": "s2",
      "title": "Strategic Occidentalism: On Mexican Fiction, the Neoliberal Book Market, and the Question of World Literature",
      "author": "Ignacio M. Sánchez Prado",
-     "publisher": "Northwestern University Press",
+     "publisher": "Northwestern University Press (2018)",
      "kind": "academic-book"
     },
     {
      "id": "s3",
      "title": "The Cambridge Companion to Latina/o American Literature",
      "author": "John Morán González, ed.",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press (2013)",
      "kind": "academic-book"
     },
     {
@@ -5778,7 +5796,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on mexican fiction and the neoliberal book market"
+       "locator": "introduction, on Mexican fiction and the neoliberal book market (2018)"
       }
      ]
     },
@@ -5828,12 +5846,12 @@
      "id": "LA12-Q2",
      "question": "Fever Dream is structured chiefly as what?",
      "options": [
-      "Letters between two Argentine doctors",
-      "A police report on rural poisoning",
       "A diary kept by Amanda's daughter",
-      "A dialogue between Amanda and David"
+      "A dialogue between Amanda and David",
+      "Letters between two Argentine doctors",
+      "A police report on rural poisoning"
      ],
-     "correct": 3,
+     "correct": 1,
      "explanation": "The dying Amanda recounts events under David's questioning.",
      "sourceRefs": [
       {
@@ -5864,17 +5882,17 @@
      "id": "LA12-Q4",
      "question": "Hoyos argues global Latin American writing does what?",
      "options": [
-      "Avoids questions of violence and borders",
       "Exceeds the Bolaño template markets imposed",
       "Depends chiefly on United States publishers",
-      "Exists in Spanish, seldom in translation"
+      "Exists in Spanish, seldom in translation",
+      "Avoids questions of violence and borders"
      ],
-     "correct": 1,
+     "correct": 0,
      "explanation": "Beyond Bolaño follows writers negotiating world markets on their terms.",
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "chapters on global Latin American novel after Bolaño"
+       "locator": "introduction, on the global Latin American novel beyond Bolaño (2015)"
       }
      ]
     },
@@ -5900,17 +5918,17 @@
      "id": "LA12-Q6",
      "question": "A fair caution about this market is that it rewards what?",
      "options": [
-      "Long poems about colonial history and its heroes",
       "Novels with no translatable dialogue",
-      "Writing that refuses foreign readers",
-      "Exportable images of border and violence"
+      "Exportable images of border and violence",
+      "Long poems about colonial history and its heroes",
+      "Writing that refuses foreign readers"
      ],
-     "correct": 3,
+     "correct": 1,
      "explanation": "Sánchez Prado and Hoyos both examine that market preference.",
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "chapters on mexican fiction and the neoliberal book market"
+       "locator": "introduction, on Mexican fiction and the neoliberal book market (2018)"
       }
      ]
     }
@@ -5968,7 +5986,7 @@
      },
      {
       "sourceId": "s2",
-      "locator": "chapters on mexican fiction and the neoliberal book market"
+      "locator": "introduction, on Mexican fiction and the neoliberal book market (2018)"
      }
     ]
    }
