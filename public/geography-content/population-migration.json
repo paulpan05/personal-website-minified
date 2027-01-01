@@ -355,13 +355,13 @@
     {
      "question": "A map shades Russia darkest because it has the most people in its region. The core error is:",
      "options": [
-      "Choosing quantile rather than natural breaks",
-      "Placing the legend below rather than beside it",
+      "Choosing quantile rather than equal-interval breaks",
+      "Labelling each country with its total population",
       "Using a count where a rate or density is required",
-      "Using an equal-area projection for the printed base map"
+      "Using an equal-area rather than a conformal projection"
      ],
      "answerIndex": 2,
-     "explanation": "Choropleths must map normalized quantities; raw counts reward land area.",
+     "explanation": "A choropleth shades areas, so the mapped quantity must be normalized (a rate or density); raw counts reward land area regardless of break method or projection.",
      "claimRef": "population-distribution-density:three-quantities-three-different-maps",
      "mapRef": null,
      "sourceRefs": [
@@ -436,12 +436,12 @@
      "question": "Which pairing best shows within-country clustering? ",
      "options": [
       "Gridded dot-density map of the Nile valley",
-      "National choropleth of total resident population",
-      "World map in Web Mercator projection",
-      "Ranking table of countries by land area"
+      "National choropleth of density by country",
+      "Proportional-symbol map of city populations",
+      "Cartogram scaling countries by population"
      ],
      "answerIndex": 0,
-     "explanation": "Fine-grid dots reveal the inhabited ribbon that national shading erases.",
+     "explanation": "Fine-grid dots reveal the inhabited ribbon inside Egypt; national shading, city symbols and country cartograms aggregate away within-country clustering.",
      "claimRef": "population-distribution-density:why-national-averages-mislead-egypt-and-mongolia",
      "mapRef": null,
      "sourceRefs": [
@@ -452,12 +452,12 @@
      "question": "Java and the Ganges delta are dense primarily because of:",
      "options": [
       "Colonial designation as free-trade ports",
-      "High-altitude climates limiting disease",
+      "Volcanic soils renewed by frequent eruptions",
       "Fertile alluvium, water and intensive cropping",
       "Mineral deposits attracting mining labour"
      ],
      "answerIndex": 2,
-     "explanation": "Alluvial soils, water control and intensive agriculture support high rural densities.",
+     "explanation": "Alluvial soils, water control and intensive agriculture support high rural densities in both deltas; neither density is primarily a port, volcanic-soil or mining effect.",
      "claimRef": "population-distribution-density:explaining-the-pattern-without-determinism",
      "mapRef": null,
      "sourceRefs": [
@@ -467,13 +467,13 @@
     {
      "question": "A legend that omits class-break method fails because:",
      "options": [
-      "Attribution to the data agency is missing",
-      "North arrows become ambiguous for readers",
+      "Class breaks cannot be compared with other maps",
       "Readers cannot tell how shading was assigned",
-      "The map cannot be reproduced at other scales"
+      "Small countries become invisible at world scale",
+      "Density values cannot be converted to counts"
      ],
      "answerIndex": 2,
-     "explanation": "Break choice changes the visual story; method and breaks must be disclosed.",
+     "explanation": "Break choice changes the visual story; without the method and breaks, readers cannot tell why a country received its shade.",
      "claimRef": "population-distribution-density:reading-a-population-map-critically",
      "mapRef": null,
      "sourceRefs": [
@@ -529,7 +529,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "General treatment of population distribution, density measures and cartograms; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of population distribution, density measures and cartograms; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -541,7 +541,7 @@
     {
      "id": "rubenstein-2023",
      "citation": "Rubenstein, J.M. The Cultural Landscape: An Introduction to Human Geography, 14th ed., Pearson, 2023 (©2024).",
-     "locator": "General treatment of population distribution, density measures and cartograms; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of population distribution, density measures and cartograms; cited for general concepts and methods.",
      "vintage": "2023"
     },
     {
@@ -559,7 +559,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -1053,15 +1053,15 @@
      ]
     },
     {
-     "question": "East Asia's fertility decline is best attributed to:",
+     "question": "East Asia’s fertility decline is best attributed to which combination?",
      "options": [
-      "Mortality decline preceding behavioural change",
-      "State policy as the main driver, with development secondary",
-      "Cultural preference as the main driver, with policy secondary",
-      "Programmes interacting with rapid development"
+      "Mortality decline followed by autonomous preference change",
+      "State programmes operating with rapid development",
+      "Cultural preference change with programmes playing no role",
+      "Urban housing costs acting without programme or preference change"
      ],
      "answerIndex": 3,
-     "explanation": "Evidence supports interaction; single-cause attributions overstate either factor.",
+     "explanation": "The regional record shows programmes interacting with rapid development; single-cause attributions to mortality, culture or housing costs alone overstate each factor.",
      "claimRef": "fertility-transitions-measurement:the-fertility-transition-region-by-region",
      "mapRef": null,
      "sourceRefs": [
@@ -1087,13 +1087,13 @@
     {
      "question": "Proximate determinants analysis requires a causal claim to specify:",
      "options": [
-      "How the claim polls among urban respondents",
-      "Whether neighbouring countries agree with it",
+      "Which survey design measures stated intentions best",
+      "Whether neighbouring countries show the same trend",
       "Which intermediate variable it moves, and how much",
-      "Which political party first proposed the policy measure"
+      "Which policy instrument was adopted first in time"
      ],
      "answerIndex": 2,
-     "explanation": "Union, contraception, abortion and infecundability are the accounting channels.",
+     "explanation": "Union, contraception, abortion and infecundability are the accounting channels; a causal claim must name the channel it moves and the size of that move.",
      "claimRef": "fertility-transitions-measurement:tempo-postponement-and-the-recuperation-question",
      "mapRef": null,
      "sourceRefs": [
@@ -1106,10 +1106,10 @@
       "China, Spain, Italy and South Korea",
       "Kenya, Ghana, Rwanda and Senegal",
       "Brazil, Mexico, Peru and Colombia",
-      "Niger, Chad, Somalia and Mali combined"
+      "Niger, Chad, Somalia and Mali"
      ],
      "answerIndex": 0,
-     "explanation": "UN DESA lists these among nearly a fifth of countries below 1.4.",
+     "explanation": "UN DESA lists China, Spain, Italy and South Korea among nearly a fifth of countries below 1.4 in 2024; the other groups sit well above that level.",
      "claimRef": "fertility-transitions-measurement:low-and-ultra-low-fertility-as-a-geographic-condition",
      "mapRef": null,
      "sourceRefs": [
@@ -1164,7 +1164,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "General treatment of fertility measures, the fertility transition and tempo effects; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of fertility measures, the fertility transition and tempo effects; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -1188,7 +1188,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -1678,15 +1678,15 @@
      ]
     },
     {
-     "question": "Age standardization is required before comparing:",
+     "question": "Age standardization is required before comparing COVID-19 mortality between which pair?",
      "options": [
-      "Rainfall totals between two climate stations",
-      "COVID-19 mortality between old and young populations",
-      "Land area between two neighbouring countries",
-      "School enrolment between two school districts in one city"
+      "Two populations with different age structures",
+      "Two hospitals with different bed capacities",
+      "Two years with different testing volumes",
+      "Two regions with different population sizes"
      ],
      "answerIndex": 1,
-     "explanation": "Different age structures otherwise masquerade as different risk.",
+     "explanation": "Different age structures otherwise masquerade as different risk; standardization holds composition constant so rates compare like with like.",
      "claimRef": "mortality-life-expectancy:age-standardization-comparing-like-with-like",
      "mapRef": null,
      "sourceRefs": [
@@ -1792,7 +1792,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "General treatment of life expectancy, age standardisation and the epidemiological transition; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of life expectancy, age standardisation and the epidemiological transition; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -1822,7 +1822,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -1975,7 +1975,7 @@
     },
     {
      "heading": "Youth bulges in sub-Saharan Africa",
-     "text": "At the other pole, median ages in the teens across much of sub-Saharan Africa mean huge cohorts entering school, then labour markets, each year. Niger, Mali, Chad, Somalia, Uganda and Zambia combine high fertility with falling child mortality, so youth cohorts keep growing even as fertility declines. The planning geography is classrooms, teachers, clinics, water and first jobs in fast-growing cities from Lagos and Kinshasa to Dar es Salaam and Lusaka. 'Youth bulge' research linking large youth cohorts to instability is conditional, not deterministic. Urdal (2006), using cross-national data for 1950–2000, found large youth cohorts associated with political violence, with the association varying by regime type, economic decline, education and dependency. At city level, Urdal and Hoelscher (2009) found urban male youth bulges in 55 Asian and sub-Saharan African cities (1960–2006) were not generally associated with social disorder, pointing instead to exclusion, institutions, growth and schooling. The same cohorts are also the workforce and consumer base behind growth in Kenya, Ghana, Rwanda and Senegal. The conditional findings and their critics rule out a deterministic claim about young populations. What is not contested is arithmetic: cohorts already born will need schooling and work on a known timetable.",
+     "text": "At the other pole, median ages in the teens across much of sub-Saharan Africa mean huge cohorts entering school, then labour markets, each year. Niger, Mali, Chad, Somalia, Uganda and Zambia combine high fertility with falling child mortality, so youth cohorts keep growing even as fertility declines. The planning geography is classrooms, teachers, clinics, water and first jobs in fast-growing cities from Lagos and Kinshasa to Dar es Salaam and Lusaka. 'Youth bulge' research linking large youth cohorts to instability is conditional, not deterministic. Urdal (2006), using cross-national data for 1950–2000, found large youth cohorts associated with political violence, with the association varying by regime type, economic decline, education and dependency. At city level, Urdal and Hoelscher (2009) found urban male youth bulges in 55 Asian and sub-Saharan African cities (1960–2006) were not generally associated with social disorder, pointing instead to exclusion, institutions, growth and schooling. The same cohorts are also the workforce and consumer base behind growth in Kenya, Ghana, Rwanda and Senegal. Urdal’s cross-national results are conditional on economic and political context, and later work disputes any deterministic claim about young populations. What is not contested is arithmetic: cohorts already born will need schooling and work on a known timetable.",
      "takeaway": "Youth cohorts are a certain planning load; instability claims are conditional and contested.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -2087,8 +2087,8 @@
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Data: UN DESA Population Division, World Population Prospects 2024 (CC BY 3.0 IGO), median age 2024 as labelled.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "median age in years",
-     "classBreaks": "Classes are under 20, 20 to under 30, 30 to under 40, and 40 years or more. Values are rounded approximations (China about 40), so class membership near a break is approximate, not exact. Direct labels carry the rounded values; countries outside this seven-country comparison are unshaded and labelled as outside the comparison, which is distinct from having no estimate. Unhighlighted countries are outside the labelled comparison and are unshaded for that reason; a highlighted country with no observation is labelled no data, never zero.",
-     "claim": "Among the seven countries labelled, rounded median ages for 2024 run from about 15 in Niger and about 18 in Nigeria to about 49 in Japan and 47.8 in Italy, with India about 28, Brazil about 34 and China about 40.",
+     "classBreaks": "Classes are under 20, 20 to under 30, 30 to under 40, and 40 years or more. Values are rounded approximations (China 39.6), so China’s unrounded 39.6 years sits below the 40-year break, so its class is determined by the unrounded value, not the rounded label. Direct labels carry the rounded values; countries outside this seven-country comparison are unshaded and labelled as outside the comparison, which is distinct from having no estimate. Unhighlighted countries are outside the labelled comparison and are unshaded for that reason; a highlighted country with no observation is labelled no data, never zero.",
+     "claim": "Among the seven countries labelled, rounded median ages for 2024 run from about 15 in Niger and about 18 in Nigeria to about 49 in Japan and 47.8 in Italy, with India about 28, Brazil about 34 and China 39.6.",
      "highlightRegions": [
       "Niger",
       "Nigeria",
@@ -2125,7 +2125,7 @@
       },
       {
        "label": "China",
-       "value": 40,
+       "value": 39.6,
        "unit": "years, approx. 2024 (rounded; medium-variant projection)",
        "sourceRef": "un-desa-wpp-2024"
       },
@@ -2143,7 +2143,7 @@
       }
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Median age in seven labelled countries, 2024 (years, rounded approximations). Seven labelled countries only; unshaded countries are outside this comparison and no value is shown for them, which does not mean no estimate exists. Highlighted: Niger, Nigeria, India, China, Japan, Italy, Brazil. Values: Niger about 15 years; Nigeria about 18; India about 28; Brazil about 34; China about 40; Japan about 49; Italy 47.8.",
+     "altText": "Median age in seven labelled countries, 2024 (years, rounded approximations). Seven labelled countries only; unshaded countries are outside this comparison and no value is shown for them, which does not mean no estimate exists. Highlighted: Niger, Nigeria, India, China, Japan, Italy, Brazil. Values: Niger about 15 years; Nigeria about 18; India about 28; Brazil about 34; China 39.6; Japan about 49; Italy 47.8.",
      "sourceRefs": [
       "un-desa-wpp-2024",
       "naturalearth"
@@ -2262,7 +2262,7 @@
     },
     {
      "front": "Youth-bulge instability claim, fairly stated?",
-     "back": "Conditional associations in some studies; critics stress institutions/employment; not deterministic.",
+     "back": "Conditional associations in Urdal’s studies; institutions and employment mediate; not deterministic.",
      "sourceRefs": [
       "urdal-2006",
       "urdal-hoelscher-2009"
@@ -2396,15 +2396,15 @@
      ]
     },
     {
-     "question": "Youth cohorts already born in the Sahel imply with certainty:",
+     "question": "A large cohort aged 0–4 is already born in a Sahelian country. Which planning pressure follows most directly from that cohort’s ageing, before migration and enrolment choices are known?",
      "options": [
       "Fertility rising again in the next generation",
       "Political instability within the next ten years",
       "Emigration of most of the cohort abroad",
-      "School and first-job demand on a known timetable"
+      "School places needed as the cohort reaches school age"
      ],
      "answerIndex": 3,
-     "explanation": "Cohort arithmetic is certain; instability claims are conditional and contested.",
+     "explanation": "Cohort ageing constrains approximate timing: children already born reach school age on a roughly known schedule, subject to survival, migration and enrolment. Instability, emigration and later fertility depend on conditions the cohort size alone does not settle.",
      "claimRef": "age-structure-dependency:youth-bulges-in-sub-saharan-africa",
      "mapRef": null,
      "sourceRefs": [
@@ -2412,7 +2412,7 @@
      ]
     },
     {
-     "question": "Ageing's economic effect is mediated most directly by:",
+     "question": "Two countries have the same old-age dependency ratio. Which difference most directly changes the economic burden that ratio implies?",
      "options": [
       "Healthy life expectancy and labour participation",
       "The pension replacement rate set by statute",
@@ -2420,7 +2420,7 @@
       "The share of employment in export manufacturing"
      ],
      "answerIndex": 0,
-     "explanation": "Health, productivity and participation decide how ageing performs.",
+     "explanation": "The ratio counts ages, not work: health and participation decide how many older people work and how many working-age people support them. Pension rules redistribute the burden; they do not change the underlying support arithmetic.",
      "claimRef": "age-structure-dependency:ageing-in-east-asia-and-europe",
      "mapRef": null,
      "sourceRefs": [
@@ -2460,8 +2460,8 @@
      "prompt": "A minister claims a youth bulge guarantees unrest. Write a fair two-paragraph assessment citing the conditional evidence and the certain arithmetic.",
      "kind": "rubric",
      "checkerSpec": null,
-     "rubric": "Attributes claims; notes conditional findings and critics; separates certain school/jobs demand from contested instability link; no deterministic verdict.",
-     "modelAnswer": "Attributes claims; notes conditional findings and critics; separates certain school/jobs demand from contested instability link; no deterministic verdict.",
+     "rubric": "Attributes claims; notes Urdal’s conditional findings; separates cohort-ageing school demand from the contested instability link; no deterministic verdict.",
+     "modelAnswer": "Attributes claims; notes Urdal’s conditional findings; separates cohort-ageing school demand from the contested instability link; no deterministic verdict.",
      "sourceRefs": [
       "weeks-2020"
      ]
@@ -2476,7 +2476,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "General treatment of age structure, dependency ratios and population ageing; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of age structure, dependency ratios and population ageing; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -2512,7 +2512,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -2648,7 +2648,7 @@
     },
     {
      "heading": "China: the largest internal migration in history",
-     "text": "Reform-era China moved labour from inland agricultural provinces — Sichuan, Henan, Anhui, Hunan — to coastal manufacturing and construction in Guangdong, Jiangsu, Zhejiang and the great municipalities, producing a floating population counted in the hundreds of millions by the 2020 census, defined by residence away from the hukou registration place, excluding separation within the same district. Chan's analysis of the hukou system shows how registration status long rationed migrants' access to urban schooling, housing and welfare, producing split households, left-behind children and elderly, and circular return for festivals and family care, even as reforms have eased smaller-city settlement. Flows have also rebalanced: rising coastal wages, industrial relocation and infrastructure have strengthened movement to inland provincial capitals such as Chengdu, Wuhan, Zhengzhou and Xi'an. The case teaches that internal migration can exceed most international systems in scale while remaining governed by internal citizenship rules.",
+     "text": "Reform-era China moved labour from inland agricultural provinces — Sichuan, Henan, Anhui, Hunan — to coastal manufacturing and construction in Guangdong, Jiangsu, Zhejiang and the great municipalities, producing a floating population counted in the hundreds of millions by the 2020 census, defined on a usual-residence basis by residence away from the hukou registration place, excluding separation within the same district; the census residence-duration rule, not a count of moves in a year, governs who is included. Chan's analysis of the hukou system shows how registration status long rationed migrants' access to urban schooling, housing and welfare, producing split households, left-behind children and elderly, and circular return for festivals and family care, even as reforms have eased smaller-city settlement. Flows have also rebalanced: rising coastal wages, industrial relocation and infrastructure have strengthened movement to inland provincial capitals such as Chengdu, Wuhan, Zhengzhou and Xi'an. The case teaches that internal migration can exceed most international systems in scale while remaining governed by internal citizenship rules.",
      "takeaway": "Hukou governed access; flows now rebalance toward inland capitals.",
      "sourceRefs": [
       "chan-2009",
@@ -2677,7 +2677,7 @@
     },
     {
      "heading": "Migration vs natural increase in urban growth",
-     "text": "Cities grow by three routes: natural increase of residents, net in-migration, and reclassification of settlements as urban. UN DESA's urbanization estimates rest on national definitions that differ, so 'urban share' comparisons carry a stated comparability limit. In much of sub-Saharan Africa, natural increase inside cities now contributes more to urban growth than rural in-migration, because urban fertility remains relatively high and urban populations are young; in East Asia, migration and reclassification dominated during rapid industrialization; in ageing Europe and Japan, many cities shrink despite in-migration because deaths exceed births. Attributing urban growth to 'rural exodus' by default is therefore an empirical error with policy consequences: housing, water and school planning differ if growth comes from babies born in the city rather than adults arriving. Decomposition by component, with definitions stated, is the professional standard. Decomposition studies such as Jiang and O'Neill's work on India, Mexico and the United States show how the three components trade places across transition stages; they are three cases, not a global sample. Urban shares are definition-dependent: the 2018 World Urbanization Prospects compiled national definitions of “urban”, which differ across countries, while the 2025 revision adds a harmonised approach alongside national definitions; shares from different revisions or definitions are not directly comparable, and current levels should be taken from the 2025 revision.",
+     "text": "Cities grow by three routes: natural increase of residents, net in-migration, and reclassification of settlements as urban. UN DESA's urbanization estimates rest on national definitions that differ, so 'urban share' comparisons carry a stated comparability limit. In much of sub-Saharan Africa, natural increase inside cities now contributes more to urban growth than rural in-migration, because urban fertility remains relatively high and urban populations are young; in East Asia, migration and reclassification dominated during rapid industrialization; in ageing Europe and Japan, many cities shrink despite in-migration because deaths exceed births. Attributing urban growth to 'rural exodus' by default is therefore an empirical error with policy consequences: housing, water and school planning differ if growth comes from babies born in the city rather than adults arriving. Decomposition by component, with definitions stated, is the professional standard. Decomposition studies such as Jiang and O'Neill's work on India, Mexico and the United States show how the three components trade places across transition stages; they are three cases, not a global sample. Urban shares are definition-dependent: the 2018 World Urbanization Prospects compiled national definitions of “urban”, which differ across countries, while the 2025 revision adds a harmonised approach alongside national definitions; shares from different revisions or definitions are not directly comparable. On national definitions the 2025 revision puts 57.8 percent of world population as urban in 2025; its harmonised Degree of Urbanization classification instead puts 45 percent in cities, 36 percent in towns and 19 percent in rural areas — a different classification, not a sudden rise in urbanization.",
      "takeaway": "Decompose urban growth: births, migration and reclassification contribute differently by region.",
      "sourceRefs": [
       "un-desa-wup-2018",
@@ -3030,7 +3030,7 @@
       "Split households under hukou and circular migration"
      ],
      "answerIndex": 3,
-     "explanation": "Working-age adults move; dependants remain, in China, Philippines, Mexico and elsewhere.",
+     "explanation": "Working-age adults move while dependants remain, documented for split households under China’s hukou system and for circular migration in India; the mechanism, not any single country, is the point.",
      "claimRef": "internal-migration-urbanization-flows:china-the-largest-internal-migration-in-history",
      "mapRef": null,
      "sourceRefs": [
@@ -3046,7 +3046,7 @@
       "Cities change names too frequently"
      ],
      "answerIndex": 1,
-     "explanation": "The 2018 revision compiled national definitions of urban, which differ; the 2025 revision is the source for current levels, and shares from different revisions or definitions are not directly comparable.",
+     "explanation": "The 2018 revision compiled national definitions of urban, which differ across countries. The 2025 revision reports 57.8 percent urban in 2025 on national definitions and, separately, 45 percent in cities plus 36 percent in towns under its harmonised classification; the two bases are not directly comparable.",
      "claimRef": "internal-migration-urbanization-flows:migration-vs-natural-increase-in-urban-growth",
      "mapRef": null,
      "sourceRefs": [
@@ -3105,7 +3105,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "General treatment of internal migration models and urban growth components; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of internal migration models and urban growth components; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -3130,7 +3130,7 @@
      "id": "chan-2009",
      "citation": "Chan, K.W. 'The Chinese hukou system at 50.' Eurasian Geography and Economics 50(2), 2009; and subsequent hukou reform analyses.",
      "locator": "Hukou, floating population, split households.",
-     "vintage": "analyses"
+     "vintage": "2009"
     },
     {
      "id": "deshingkar-2009",
@@ -3153,7 +3153,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -3292,7 +3292,7 @@
    "study": [
     {
      "heading": "Stocks, flows and corridors",
-     "text": "Migrant stock counts people living outside their birth country at a date; flows count moves in a period; the two are routinely confused in public debate. UN DESA's 2024 stock of 304 million is concentrated: Europe and Asia host the largest regional totals, the United States the largest national stock, and a small set of corridors — Mexico–US, India–UAE, Bangladesh–India, Syria–Türkiye, Ukraine–Russia/Europe among them — carries outsized shares. Corridor structure reflects history: language and colonial ties (Francophone West Africa–France, South Asia–Britain and the Gulf), labour recruitment (Gulf, East Asian manufacturing), geography (neighbouring-country movement dominates in Africa and much of Asia), and refugee displacement. Massey and colleagues' synthesis of migration theories distinguishes initiation (wage gaps, labour demand, displacement) from perpetuation (networks, institutions, cumulative causation), which is why flows continue after original gaps narrow.",
+     "text": "Migrant stock counts people living outside their country of birth at a date, with nationality or citizenship used as a proxy where birthplace is not recorded; flows count moves in a period; the two are routinely confused in public debate. UN DESA's 2024 stock of 304 million is concentrated: Europe and Asia host the largest regional totals, the United States the largest national stock, and a small set of corridors — Mexico–US, India–UAE, Bangladesh–India, Syria–Türkiye, Ukraine–Russia/Europe among them — carries outsized shares. Corridor structure reflects history: language and colonial ties (Francophone West Africa–France, South Asia–Britain and the Gulf), labour recruitment (Gulf, East Asian manufacturing), geography (neighbouring-country movement dominates in Africa and much of Asia), and refugee displacement. Massey and colleagues' synthesis of migration theories distinguishes initiation (wage gaps, labour demand, displacement) from perpetuation (networks, institutions, cumulative causation), which is why flows continue after original gaps narrow.",
      "takeaway": "Stocks are not flows; corridors carry history, and networks perpetuate movement.",
      "sourceRefs": [
       "un-desa-migrant-stock-2024",
@@ -3301,7 +3301,7 @@
     },
     {
      "heading": "The Gulf system: temporary labour at scale",
-     "text": "Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman and Bahrain host tens of millions of migrants, who form large majorities of population in the UAE and Qatar and most of the private-sector workforce across the Gulf. The kafala sponsorship framework, in varying national forms, ties residence to an employer-sponsor. Trade unions' 2014 ILO complaint against Qatar alleged the system enabled exploitation and forced labour; Qatar's government responded with reforms it describes as dismantling kafala, including removing exit permits for most workers and ending the employer no-objection requirement for job changes (2020-2021), while the ILO records implementation gaps in employer powers and recruitment-fee practices. Reform scope differs by state: the Qatar programme documented by the ILO summary cited here changed exit-permit and job-mobility rules with implementation gaps, and that record does not establish the rules in other Gulf states.  Origins are heavily South and Southeast Asian — India, Pakistan, Bangladesh, Nepal, Philippines, Indonesia — plus Egypt and other Arab states and growing African flows. Remittances from the Gulf are macroeconomically central for Nepal, Pakistan, Bangladesh and the Philippines. The system is deliberately temporary: long residence rarely converts to citizenship, so age structures keep a working-age bulge and 'integration' frameworks from settler-immigration countries do not transfer.",
+     "text": "Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman and Bahrain host tens of millions of migrants, who form large majorities of population in the UAE and Qatar and most of the private-sector workforce across the Gulf. The kafala sponsorship framework, in varying national forms, ties residence to an employer-sponsor. Trade unions' 2014 ILO complaint against Qatar alleged the system enabled exploitation and forced labour; Qatar's government responded with reforms it describes as dismantling kafala, including removing exit permits for most workers and ending the employer no-objection requirement for job changes (2020-2021), while the ILO records implementation gaps in employer powers and recruitment-fee practices. Reform scope differs by state: the Qatar programme documented by the ILO’s 2022 summary changed exit-permit and job-mobility rules with implementation gaps, and that record does not establish the rules in other Gulf states.  Origins are heavily South and Southeast Asian — India, Pakistan, Bangladesh, Nepal, Philippines, Indonesia — plus Egypt and other Arab states and growing African flows. Remittances from the Gulf are macroeconomically central for Nepal, Pakistan, Bangladesh and the Philippines. The system is deliberately temporary: long residence rarely converts to citizenship, so age structures keep a working-age bulge and 'integration' frameworks from settler-immigration countries do not transfer.",
      "takeaway": "Gulf migration is large, temporary by design, and sponsorship-governed.",
      "sourceRefs": [
       "un-desa-migrant-stock-2024",
@@ -3321,7 +3321,7 @@
     },
     {
      "heading": "West Africa and intra-regional systems",
-     "text": "Most African international migration stays within Africa. West African movement links Burkina Faso, Mali and Niger to Côte d'Ivoire, Ghana and Nigeria, following older labour and trade geographies; the three Sahelian states' withdrawal from ECOWAS took effect on 29 January 2025, and ECOWAS directed that their citizens continue to enjoy visa-free movement, residence and establishment under its protocols until further notice, so the legal basis is transitional rather than settled membership; Nigeria, Côte d'Ivoire and South Africa are major destination economies, and South Africa draws from Zimbabwe, Mozambique, Lesotho and beyond. De Haas's migration-transitions work warns against reading development as simply reducing emigration: rising incomes and education initially increase capability and aspiration to move, so middle-income countries often emigrate more than the poorest — a pattern visible from North Africa to Southeast Asia. The same logic explains why the poorest countries have low international emigration rates despite large wage gaps: migration costs money, documents and networks. Regional systems therefore deserve the same analytical weight as South–North corridors, which dominate media attention out of proportion to their share of movement.",
+     "text": "Most African international migration stays within Africa: in West Africa, about 64 percent of the 11.2 million people born in the region and living abroad in 2024 lived in another West African country (UN DESA migrant stock, bilateral table). West African movement links Burkina Faso, Mali and Niger to Côte d'Ivoire, Ghana and Nigeria, following older labour and trade geographies; the three Sahelian states' withdrawal from ECOWAS took effect on 29 January 2025, and ECOWAS directed that their citizens continue to enjoy visa-free movement, residence and establishment under its protocols until further notice, so the legal basis is transitional rather than settled membership; Nigeria, Côte d'Ivoire and South Africa are major destination economies, and South Africa draws from Zimbabwe, Mozambique, Lesotho and beyond. De Haas's migration-transitions work warns against reading development as simply reducing emigration: rising incomes and education initially increase capability and aspiration to move, so middle-income countries often emigrate more than the poorest — a pattern visible from North Africa to Southeast Asia. The same logic explains why the poorest countries have low international emigration rates despite large wage gaps: migration costs money, documents and networks. Regional systems therefore deserve the same analytical weight as South–North corridors, which dominate media attention out of proportion to their share of movement.",
      "takeaway": "Most African migration is intra-African; development can raise emigration before lowering it.",
      "sourceRefs": [
       "dehaas-2010",
@@ -3339,7 +3339,7 @@
      ]
     },
     {
-     "heading": "Effects at origin and destination, attributed",
+     "heading": "Effects at origin and destination by segment",
      "text": "Wage effects at destination are segment-specific rather than uniform: effects on prior immigrants and on workers in the same skill segment are the relevant comparisons, and a single average across segments conceals them, while fiscal effects depend on migrants' age, skills and legal status; employers and consumers gain through labour supply and prices. Origin effects include remittances, return skills and diaspora networks against care and skill losses, with health-worker emigration from parts of Africa and the Pacific the sharpest documented concern. Each effect claim needs its population, skill segment and period named, with corridor-level evidence preferred over global averages. 'Brain drain' and 'brain gain' can both occur in one system at different skill levels. What geography adds is place specificity: the same flow that relieves a labour-surplus district can hollow out a hospital's staffing in another.",
      "takeaway": "Effects are segment- and place-specific; attribute claims and check them by corridor.",
      "sourceRefs": [
@@ -3349,7 +3349,7 @@
     },
     {
      "heading": "Common errors",
-     "text": "Four errors recur. First, confusing migrant stocks with annual flows: 304 million people living outside their birth country accumulated over decades. Second, treating South-to-North movement as the global norm: most West African migrants move within West Africa, and neighbouring-country movement dominates in much of Asia. Third, counting remittances as government development finance: they are private transfers to households, with different uses and volatility. Fourth, applying settler-integration frameworks to temporary Gulf labour, where residence is sponsorship-governed and rarely leads to citizenship. Name the corridor, the legal category, the date and the source.",
+     "text": "Four errors recur. First, confusing migrant stocks with annual flows: 304 million people living outside their country of birth (or counted by citizenship proxy where birthplace is unrecorded) accumulated over decades. Second, treating South-to-North movement as the global norm: in the 2024 stock, about 64 percent of West African-born people living abroad lived in another West African country, and neighbouring-country movement dominates in much of Asia. Third, counting remittances as government development finance: they are private transfers to households, with different uses and volatility. Fourth, applying settler-integration frameworks to temporary Gulf labour, where residence is sponsorship-governed and rarely leads to citizenship. Name the corridor, the legal category, the date and the source.",
      "takeaway": "Stocks, flows and corridors are different objects; most movement is regional, not South-to-North.",
      "sourceRefs": [
       "weeks-2020",
@@ -3360,7 +3360,7 @@
    "concepts": [
     {
      "term": "Migrant stock",
-     "definition": "People living outside their country of birth at a date (304 million, 3.7% of world population, 2024).",
+     "definition": "People living outside their country of birth at a date — nationality or citizenship proxy where birthplace is unrecorded (304 million, 3.7% of world population, 2024).",
      "sourceRefs": [
       "un-desa-migrant-stock-2024",
       "massey-1993"
@@ -3682,18 +3682,19 @@
      ]
     },
     {
-     "question": "Most West African international migrants move:",
+     "question": "In UN DESA’s 2024 migrant stock, most West African-born people living abroad were recorded:",
      "options": [
-      "Within West Africa to regional economies",
-      "To Europe across the Mediterranean Sea route",
-      "To North America through family visas",
-      "To Gulf states under labour contracts"
+      "Within West Africa, in another regional state",
+      "In Europe, across the Mediterranean Sea route",
+      "In North America, through family reunification",
+      "In Gulf states, under temporary labour contracts"
      ],
      "answerIndex": 0,
-     "explanation": "ECOWAS regional movement dominates; South–North is the minority share.",
+     "explanation": "About 64 percent of West African-born people living abroad in 2024 lived in another West African country; Europe, North America and the Gulf together account for the minority share. This is a stock at mid-2024, not moves in that year.",
      "claimRef": "international-migration-systems:west-africa-and-intra-regional-systems",
      "mapRef": null,
      "sourceRefs": [
+      "un-desa-migrant-stock-2024",
       "dehaas-2010"
      ]
     },
@@ -3755,22 +3756,22 @@
      ],
      "answerIndex": 1,
      "explanation": "Segment- and place-specific evidence separates effects that a global average mixes together.",
-     "claimRef": "international-migration-systems:effects-at-origin-and-destination-attributed",
+     "claimRef": "international-migration-systems:effects-at-origin-and-destination-by-segment",
      "mapRef": null,
      "sourceRefs": [
       "weeks-2020"
      ]
     },
     {
-     "question": "Net Mexico–US migration stalling to about zero around 2012 illustrates that corridors respond to:",
+     "question": "Pew Research Center (published 2012) estimated that 2005–2010 inflow and return flow between Mexico and the United States were each about 1.4 million, so net migration was near zero. That stall illustrates corridors responding to:",
      "options": [
-      "Destination labour demand, with origin conditions unchanged",
-      "Wage gaps alone, whenever a gap exists",
-      "Origin demography, enforcement and return migration together",
-      "Enforcement alone, with demography unchanged"
+      "Destination labour demand, with origin conditions and enforcement unchanged",
+      "Wage gaps alone, whenever a gap exists between the two countries",
+      "Origin demography, enforcement and return migration acting together",
+      "Enforcement alone, with demography and labour demand unchanged"
      ],
      "answerIndex": 2,
-     "explanation": "Pew Research Center estimated in 2012 that net Mexico–US migration had fallen to about zero and may have reversed, as Mexican fertility fell, enforcement rose and return migration increased.",
+     "explanation": "The observation period is 2005–2010; 2012 is the publication year. Mexican fertility decline, enforcement and return migration moved together, so no single-factor account fits the near-zero net flow.",
      "claimRef": "international-migration-systems:mexico-us-and-the-americas",
      "mapRef": null,
      "sourceRefs": [
@@ -3827,7 +3828,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "General treatment of international migration systems, corridors and remittances; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of international migration systems, corridors and remittances; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -3869,7 +3870,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -3974,7 +3975,7 @@
        "mapRef": null
       },
       {
-       "heading": "Effects at origin and destination, attributed",
+       "heading": "Effects at origin and destination by segment",
        "bullets": [
         "Effects are segment- and place-specific; attribute claims and check them by corridor."
        ],
@@ -3997,7 +3998,7 @@
    "hoursNormal": 4,
    "hoursAccelerated": 0,
    "title": "Forced displacement and refugees: spatial patterns, camps and cities, UNHCR data limits",
-   "entry": "At the end of 2024, 123.2 million people were forcibly displaced by persecution, conflict, violence and serious public disorder, according to UNHCR at end-2024 — about one in 67 people on Earth at that date. Most had not crossed a border: 73.5 million were internally displaced. Of those who had crossed a border, about 73 percent were in low- or middle-income countries and about two-thirds were in neighbouring countries — two separate shares whose overlap needs a cross-tabulation — and most lived outside camps, in cities, towns and villages. The vocabulary matters legally and geographically: refugee, asylum-seeker, internally displaced person and stateless person are distinct categories with distinct rights and data systems. This unit maps where displacement concentrates — Sudan, Syria, Afghanistan, Ukraine, Venezuela, Myanmar, the Sahel, Democratic Republic of the Congo — explains camp and urban settlement geographies, and teaches what UNHCR and IDMC data can and cannot show.",
+   "entry": "At the end of 2024, 123.2 million people were forcibly displaced by persecution, conflict, violence and serious public disorder, — about one in 67 people on Earth at that date. Most had not crossed a border: 73.5 million were internally displaced. Among refugees and other people in need of international protection — a narrower group than all who crossed a border, excluding asylum-seekers and the internally displaced — about 73 percent were hosted in low- or middle-income countries at end-2024. About 67 percent were in neighbouring countries. These are two separate shares whose overlap needs a cross-tabulation. The vocabulary matters legally and geographically: refugee, asylum-seeker, internally displaced person and stateless person are distinct categories with distinct rights and data systems. This unit maps where displacement concentrates — Sudan, Syria, Afghanistan, Ukraine, Venezuela, Myanmar, the Sahel, Democratic Republic of the Congo — explains camp and urban settlement geographies, and teaches what UNHCR and IDMC data can and cannot show.",
    "study": [
     {
      "heading": "Categories are legal geographies",
@@ -4010,8 +4011,8 @@
     },
     {
      "heading": "Where displacement concentrates",
-     "text": "Displacement is regional before it is global. At end-2024 the largest displaced populations by origin included Sudanese, Syrians, Afghans and Ukrainians; neighbouring states host the majority — Chad, South Sudan and Egypt for Sudanese; Türkiye, Lebanon and Jordan for Syrians; Iran and Pakistan for Afghans; Poland, Germany and other European states for Ukrainians; Colombia and Peru for Venezuelans; Bangladesh for Rohingya from Myanmar; Uganda and Kenya for South Sudanese and Somalis. UNHCR reports about 73 percent of refugees and others needing protection present in low- and middle-income countries and about two-thirds in neighbouring countries. Lebanon hosts the highest share relative to population. This geography contradicts a common image of displacement flowing mainly toward wealthy distant states: proximity, borders that can be crossed on foot, kin networks and language decide first destinations, while resettlement to third countries reached only about 188,800 people in 2024. Component counts must not be added naively: UNHCR's end-2024 total counts internally displaced Palestine refugees in Gaza once, even though they appear in both UNRWA-mandate and internal-displacement statistics, which is why rounded components can sum above 123.2 million.",
-     "takeaway": "Neighbours and low/middle-income hosts carry most displacement; resettlement is small.",
+     "text": "Displacement is regional before it is global. At end-2024 the largest displaced populations by origin included Sudanese, Syrians, Afghans and Ukrainians; neighbouring states host the majority — Chad, South Sudan and Egypt for Sudanese; Türkiye, Lebanon and Jordan for Syrians; Iran and Pakistan for Afghans; Poland, Germany and other European states for Ukrainians; Colombia and Peru for Venezuelans; Bangladesh for Rohingya from Myanmar; Uganda and Kenya for South Sudanese and Somalis. UNHCR reports that 73 percent of refugees and other people in need of international protection were hosted in low- and middle-income countries and 67 percent lived in countries neighbouring their country of origin; asylum-seekers (8.4 million) and internally displaced people are outside that denominator. Lebanon hosts the highest share relative to population. This geography contradicts a common image of displacement flowing mainly toward wealthy distant states: proximity, borders that can be crossed on foot, kin networks and language decide first destinations, while resettlement to third countries reached only about 188,800 people in 2024. Component counts must not be added naively: UNHCR's end-2024 total counts internally displaced Palestine refugees in Gaza once, even though they appear in both UNRWA-mandate and internal-displacement statistics, which is why rounded components can sum above 123.2 million.",
+     "takeaway": "Neighbours and low/middle-income hosts carry most refugees and others needing protection; most displaced people overall remain inside their own country, and resettlement is small.",
      "sourceRefs": [
       "unhcr-global-trends-2024",
       "idmc-grid-2025"
@@ -4019,8 +4020,8 @@
     },
     {
      "heading": "Camps, settlements and cities",
-     "text": "Camps are the visible minority: most refugees and IDPs live in cities, towns and villages, renting, sharing or self-housing, from Beirut and Amman to Nairobi, Bogotá, Dhaka's periphery and Ukrainian cities. Camp geographies range from planned settlements with services (Uganda's settlement model, which grants land and movement rights that researchers and UNHCR cite in livelihood studies) to protracted encampment with movement restrictions (Dadaab and Kakuma in Kenya, Cox's Bazar in Bangladesh, camps in Jordan and Lebanon's informal tented settlements). Spatial analysis asks where camps sit relative to borders, water, host communities and labour markets, and how aid distribution, registration points and security perimeters structure daily life. Urban displacement is harder to count and serve — people are dispersed, often avoid registration, and compete in housing and labour markets with poor hosts — but it is where most displaced people actually are, and policy built only for camps misses them.",
-     "takeaway": "Most displaced people are urban or self-housed; camps are a governed minority.",
+     "text": "Camps are the visible minority for refugees, most of whom live outside camps in cities, towns and villages, renting, sharing or self-housing; for internally displaced people the urban share is lower — at least 42 percent live in urban areas — so “most displaced people are urban” does not follow for the combined total. Examples run from Beirut and Amman to Nairobi, Bogotá, Dhaka's periphery and Ukrainian cities. Camp geographies range from planned settlements with services (Uganda's settlement model, which grants land and movement rights that researchers and UNHCR cite in livelihood studies) to protracted encampment with movement restrictions (Dadaab and Kakuma in Kenya, Cox's Bazar in Bangladesh, camps in Jordan and Lebanon's informal tented settlements). Spatial analysis asks where camps sit relative to borders, water, host communities and labour markets, and how aid distribution, registration points and security perimeters structure daily life. Urban displacement is harder to count and serve — people are dispersed, often avoid registration, and compete in housing and labour markets with poor hosts — and policy built only for camps misses the dispersed majority of refugees and the large urban minority of the internally displaced.",
+     "takeaway": "Most refugees live outside camps; at least 42 percent of IDPs are urban; camps are a governed minority.",
      "sourceRefs": [
       "unhcr-global-trends-2024",
       "weeks-2020"
@@ -4028,7 +4029,7 @@
     },
     {
      "heading": "Protraction, return and durable solutions",
-     "text": "Displacement lasts: many situations exceed five, ten or thirty years — Afghans, Somalis, Congolese, Palestinians, Sahrawis — producing second and third generations born in exile. The three durable solutions in UNHCR doctrine are voluntary repatriation, local integration and resettlement; in 2024 returns rose, with 9.8 million displaced people returning to areas or countries of origin including 8.2 million IDPs, while resettlement remained a fraction of identified need. Return is not automatically solution: returnees may face destroyed housing, land disputes, renewed violence and secondary displacement, documented from Syria and Afghanistan to South Sudan and Myanmar. Return-readiness claims by governments and conditions assessments by agencies can point in different directions for the same district, and displaced people themselves weigh safety, livelihood and dignity; responsible geography reports all three with attribution and dates, because conditions change faster than annual statistics.",
+     "text": "Displacement lasts: many situations exceed five, ten or thirty years — Afghans, Somalis, Congolese, Palestinians, Sahrawis — producing second and third generations born in exile. The three durable solutions in UNHCR doctrine are voluntary repatriation, local integration and resettlement; in 2024 returns rose, with 9.8 million displaced people returning to areas or countries of origin including 8.2 million IDPs, while resettlement remained a fraction of identified need. Return is not automatically solution: returnees may face destroyed housing, land disputes, renewed violence and secondary displacement, documented from Syria and Afghanistan to South Sudan and Myanmar. A return announcement, a conditions assessment and displaced people’s own judgements of safety, livelihood and dignity are three different kinds of evidence for the same district; each needs its holder and date stated, because conditions change faster than annual statistics.",
      "takeaway": "Protraction is normal; return requires conditions evidence, not announcements.",
      "sourceRefs": [
       "unhcr-global-trends-2024",
@@ -4055,8 +4056,8 @@
     },
     {
      "heading": "Common errors",
-     "text": "Four errors recur. First, imagining displacement flows mainly to wealthy distant states: the neighbouring-country share and the low- and middle-income share are separate margins; their overlap cannot be derived from the two shares alone. Second, equating displaced people with camp residents: most live in cities and towns, often unregistered. Third, summing overlapping categories into a forced total: internally displaced people, refugees, asylum-seekers and other people in need of protection overlap in published components. Fourth, using 'climate refugee' as a legal category: no such status exists in the 1951 Convention, however real climate-linked movement is. Name the category, the registering authority, the date and the place of presence.",
-     "takeaway": "Categories carry rights and data systems; most displaced people are in cities and neighbouring states, not camps.",
+     "text": "Four errors recur. First, imagining displacement flows mainly to wealthy distant states: the neighbouring-country share and the low- and middle-income share are separate margins; their overlap cannot be derived from the two shares alone. Second, equating displaced people with camp residents: most refugees live outside camps and at least 42 percent of IDPs live in urban areas, often unregistered — which still does not make most of the combined displaced total urban. Third, summing overlapping categories into a forced total: internally displaced people, refugees, asylum-seekers and other people in need of protection overlap in published components. Fourth, using 'climate refugee' as a legal category: no such status exists in the 1951 Convention, however real climate-linked movement is. Name the category, the registering authority, the date and the place of presence.",
+     "takeaway": "Categories carry rights and data systems; most displaced people remain in their own country, and most refugees are in neighbouring states outside camps.",
      "sourceRefs": [
       "weeks-2020"
      ]
@@ -4420,15 +4421,15 @@
      ]
     },
     {
-     "question": "At end-2024, about 73% of refugees were in low- and middle-income countries and about two-thirds were in neighbouring countries. Those two shares establish that:",
+     "question": "At end-2024, 73% of refugees and other people in need of international protection were hosted in low- and middle-income countries, and 67% lived in neighbouring countries. Those two shares establish that:",
      "options": [
-      "Most refugees were in neighbouring low/middle-income countries",
-      "Neighbouring countries hosted most refugees in every region",
-      "Low-income countries hosted most refugees",
-      "Each margin separately describes where most refugees were"
+      "Most of that group were in neighbouring low/middle-income countries",
+      "Neighbouring countries hosted most of that group in every region",
+      "Low-income countries alone hosted most of that group",
+      "Each margin separately describes where most of that group were"
      ],
      "answerIndex": 3,
-     "explanation": "Each percentage is a separate margin. Their overlap (neighbouring and low/middle-income together) cannot be derived from the two margins alone; it needs the cross-tabulation.",
+     "explanation": "The denominator is refugees plus other people in need of international protection, excluding asylum-seekers and IDPs. Each percentage is a separate margin; their overlap cannot be derived without the cross-tabulation.",
      "claimRef": "forced-displacement-refugees:where-displacement-concentrates",
      "mapRef": null,
      "sourceRefs": [
@@ -4454,13 +4455,13 @@
     {
      "question": "Urban displaced people are undercounted mainly because which two mechanisms operate together?",
      "options": [
-      "Frequent movement and residence in informal settlements",
-      "Dispersion across neighbourhoods and informal settlement residence",
-      "Dispersion across neighbourhoods and avoidance of registration",
-      "Avoidance of registration and frequent movement"
+      "Frequent movement between districts and short stays",
+      "Dispersion across neighbourhoods and informal housing",
+      "Dispersion across neighbourhoods and registration avoidance",
+      "Registration avoidance and frequent movement between districts"
      ],
      "answerIndex": 2,
-     "explanation": "Dispersion makes people hard to find and registration avoidance makes them hard to count; the two mechanisms together bias urban counts downward.",
+     "explanation": "Dispersion makes people hard to find and registration avoidance makes them hard to count; together they bias urban counts downward. Movement and informal housing compound the problem but are not the two mechanisms named in the study.",
      "claimRef": "forced-displacement-refugees:data-limits-registration-invisibility-double-counting",
      "mapRef": null,
      "sourceRefs": [
@@ -4468,15 +4469,15 @@
      ]
     },
     {
-     "question": "About 188,800 people were resettled in 2024 while tens of millions were forcibly displaced. Comparing those two numbers establishes that resettlement reached:",
+     "question": "About 188,800 refugees were resettled during 2024, while 123.2 million people were forcibly displaced at the end of that year. Comparing the annual flow with the end-year stock establishes that resettlement was:",
      "options": [
-      "A small fraction of assessed resettlement need",
-      "A small fraction of the total forcibly displaced population",
-      "Most people assessed as needing resettlement",
-      "No one outside neighbouring countries"
+      "A small fraction of assessed resettlement need that year",
+      "Small in scale relative to the end-year displaced stock",
+      "Received by most people assessed as needing resettlement",
+      "Confined to people already in neighbouring countries"
      ],
      "answerIndex": 1,
-     "explanation": "The comparison is with the total displaced stock. Assessed resettlement need is a different, smaller denominator, so the share of need met cannot be read from this comparison alone.",
+     "explanation": "188,800 is about 0.15 percent of 123.2 million, so the flow is small relative to the stock’s scale. It is not a coverage rate for a matched cohort, and assessed resettlement need is a different, smaller denominator.",
      "claimRef": "forced-displacement-refugees:protraction-return-and-durable-solutions",
      "mapRef": null,
      "sourceRefs": [
@@ -4580,7 +4581,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "General treatment of forced displacement categories, hosts and durable solutions; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of forced displacement categories, hosts and durable solutions; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -4604,7 +4605,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -4682,14 +4683,14 @@
       {
        "heading": "Where displacement concentrates",
        "bullets": [
-        "Neighbours and low/middle-income hosts carry most displacement; resettlement is small."
+        "Neighbours and low/middle-income hosts carry most refugees and others needing protection; most displaced people overall remain inside their own country, and resettlement is small."
        ],
        "mapRef": "displacement-origins"
       },
       {
        "heading": "Camps, settlements and cities",
        "bullets": [
-        "Most displaced people are urban or self-housed; camps are a governed minority."
+        "Most refugees live outside camps; at least 42 percent of IDPs are urban; camps are a governed minority."
        ],
        "mapRef": null
       },
@@ -4731,7 +4732,7 @@
    "hoursNormal": 4,
    "hoursAccelerated": 0,
    "title": "Population projections and policy: UN DESA variants, pronatalist/antinatalist policy geography *(first-year-grad preview: cohort-component method)*",
-   "entry": "Will world population peak this century? UN DESA's 2024 medium projection says yes: from 8.2 billion in 2024 to about 10.3 billion in the mid-2080s, then a slow decline to about 10.2 billion by 2100, with an 80 percent probability of peaking within the century. A projection is not a prediction; it is arithmetic applied to assumptions about fertility, mortality and migration, and its value lies in showing what current trends imply and which assumptions matter most. This unit explains the cohort-component method as a first-year-graduate preview, reads UN DESA variants and uncertainty, and maps population policy geography — pronatalist programmes in East Asia and Europe, family-planning programmes in Africa and South Asia — with claims attributed and evidence weighed.",
+   "entry": "Will world population peak this century? UN DESA’s 2024 medium variant says yes: from 8.2 billion in 2024 to about 10.3 billion in the mid-2080s, then a slow decline to about 10.2 billion by 2100. Separately, the probabilistic projection puts about an 80 percent probability on a peak within the century; that probability belongs to the probabilistic distribution, not to the single medium trajectory, and it is not the 80 percent interval for the 2100 total. A projection is not a prediction; it is arithmetic applied to assumptions about fertility, mortality and migration, and its value lies in showing what current trends imply and which assumptions matter most. This unit explains the cohort-component method as a first-year-graduate preview, reads UN DESA variants and uncertainty — the visuals chart variant trajectories and six countries’ projected change, not policy instruments. It compares pronatalist programmes in East Asia and Europe with family-planning programmes in Africa and South Asia in prose, with claims attributed and evidence weighed.",
    "study": [
     {
      "heading": "Cohort-component method (preview)",
@@ -4753,7 +4754,7 @@
     },
     {
      "heading": "Momentum and the geography of locked-in change",
-     "text": "Part of the next thirty years is already born. The retirees who will draw Japanese and Italian pensions in the 2040s and the mothers who will bear most births in the 2030s are alive now, while children entering school or labour markets twenty years ahead largely are not, so school, housing, care and pension planning can use cohort arithmetic with narrow uncertainty. Locked-in change differs by region: Nigeria, Democratic Republic of the Congo, Ethiopia, Tanzania and Pakistan add large absolute numbers; China, Japan, South Korea, Italy, Spain and much of Eastern Europe lose population in medium projections; India peaks in the 2060s; the United States and other immigration-receiving countries grow mainly through migration, which UN DESA identifies as the main driver for some populations. Planners who treat projections as fate miss the policy-sensitive margins — fertility timing, mortality improvement, migration rules — while planners who ignore momentum build schools and pension systems for populations that will not exist.",
+     "text": "Part of the next thirty years is already born. The retirees who will draw Japanese and Italian pensions in the 2040s and the mothers who will bear most births in the 2030s are alive now, while children who will enter school in twenty years (aged about 5–7 then) are largely not yet born, and labour-market entrants in twenty years mix cohorts already alive (a two-year-old today will be 22) with cohorts not yet born, depending on entry age. Pension and near-term school cohorts already born can therefore be planned with cohort arithmetic and comparatively narrow uncertainty; school cohorts twenty years out cannot. Locked-in change differs by region: Nigeria, Democratic Republic of the Congo, Ethiopia, Tanzania and Pakistan add large absolute numbers; China, Japan, South Korea, Italy, Spain and much of Eastern Europe lose population in medium projections; India peaks in the 2060s; the United States and other immigration-receiving countries grow mainly through migration, which UN DESA identifies as the main driver for some populations. Planners who treat projections as fate miss the policy-sensitive margins — fertility timing, mortality improvement, migration rules — while planners who ignore momentum build schools and pension systems for populations that will not exist.",
      "takeaway": "Cohorts already born lock in decades; margins remain policy-sensitive.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -4762,7 +4763,7 @@
     },
     {
      "heading": "Pronatalist policy geography",
-     "text": "Governments facing low fertility and ageing — South Korea, Japan, China, Singapore, Hungary, Poland, Italy, Spain, Russia among them — deploy child allowances, parental leave, subsidized childcare and housing, tax breaks and public campaigns. In the cases discussed here, the measured association of pronatalist measures with period fertility is small and often tempo (births brought forward) rather than completed family size — a summary of case outcomes, not a pooled evaluation estimate — with childcare availability and job security showing more consistent associations than cash alone; stated ambitions can exceed measured effects, and that gap is itself the finding to report. China's shift from one-child limits to two- and then three-child policies, with births continuing to fall, is the largest-scale demonstration that removing restrictions does not restore earlier fertility when housing, education costs and norms have changed. Attribution discipline: name the programme, population, period and evaluation design before generalizing about 'pronatalism'.",
+     "text": "Governments facing low fertility and ageing — South Korea, Japan, China, Singapore, Hungary, Poland, Italy, Spain, Russia among them — deploy child allowances, parental leave, subsidized childcare and housing, tax breaks and public campaigns. In the cases discussed here, Luci-Greulich and Thévenon’s OECD comparison finds modest associations between family-policy packages and fertility, with timing (tempo) responses easier to detect than rises in completed family size. China's shift from one-child limits to two- and then three-child policies, with births continuing to fall, is the largest-scale demonstration that removing restrictions does not restore earlier fertility when housing, education costs and norms have changed. Attribution discipline: name the programme, population, period and evaluation design before generalizing about 'pronatalism'.",
      "takeaway": "Pronatalist tools show modest, often tempo effects; stated aims exceed measured outcomes.",
      "sourceRefs": [
       "weeks-2020",
@@ -5011,7 +5012,7 @@
     },
     {
      "front": "Probability of peaking this century (WPP 2024)?",
-     "back": "About 80 percent.",
+     "back": "About 80 percent in the probabilistic projection — not a property of the medium variant alone.",
      "sourceRefs": [
       "un-desa-wpp-2024"
      ]
@@ -5087,12 +5088,12 @@
      "question": "The 2024 medium variant peaks near 10.3 billion in the mid-2080s instead of growing through 2100 because:",
      "options": [
       "Fertility falls below replacement in more regions as momentum fades",
-      "Mortality is projected to rise sharply in most regions after 2050",
-      "International migration between countries is assumed to stop entirely",
-      "The 2024 base population was revised down to about 6 billion"
+      "Mortality rises sharply enough to offset births in most regions",
+      "Net international migration turns negative for the world as a whole",
+      "The base population is revised down by several billion people"
      ],
      "answerIndex": 0,
-     "explanation": "Below-replacement fertility spreads while momentum from young age structures fades, so growth slows, peaks near 10.3 billion in the mid-2080s, then declines.",
+     "explanation": "Below-replacement fertility spreads while momentum from young age structures fades, so growth slows, peaks near 10.3 billion in the mid-2080s, then declines. World net migration is zero by definition, and no such base revision or mortality surge is in the variant.",
      "claimRef": "population-projections-policy:reading-un-desa-variants-and-uncertainty",
      "mapRef": null,
      "sourceRefs": [
@@ -5140,10 +5141,11 @@
       "Large rises in completed family size"
      ],
      "answerIndex": 0,
-     "explanation": "Case outcomes show small, often tempo-only responses; childcare availability and job security associate more consistently than cash alone. This summarises the cases discussed, not a pooled evaluation.",
+     "explanation": "Luci-Greulich and Thévenon’s OECD comparison and the cases discussed here show small, often tempo-only responses; childcare availability and job security associate more consistently than cash alone. This summarises those cases, not a pooled global evaluation.",
      "claimRef": "population-projections-policy:pronatalist-policy-geography",
      "mapRef": null,
      "sourceRefs": [
+      "luci-greulich-thevenon-2013",
       "weeks-2020"
      ]
     },
@@ -5164,15 +5166,15 @@
      ]
     },
     {
-     "question": "Locked-in planning certainty is greatest for:",
+     "question": "Planning certainty from cohort arithmetic alone is greatest for which group over the next fifteen years?",
      "options": [
-      "Fertility choices of unborn generations",
-      "Mortality from future pandemics",
-      "School and pension cohorts already born",
-      "Migration policy thirty years from now"
+      "Fertility choices of generations not yet born",
+      "Mortality from epidemics that have not occurred",
+      "School and pension cohorts already born today",
+      "Migration policy choices thirty years from now"
      ],
      "answerIndex": 2,
-     "explanation": "Cohort arithmetic over 5–15 years has narrow uncertainty.",
+     "explanation": "Cohorts already born age on a known schedule, so their size in 5–15 years is comparatively constrained, subject to survival and migration. Unborn generations, future epidemics and future policy are not settled by cohort arithmetic.",
      "claimRef": "population-projections-policy:momentum-and-the-geography-of-locked-in-change",
      "mapRef": null,
      "sourceRefs": [
@@ -5243,7 +5245,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "General treatment of population projections, momentum and pronatalist policy; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of population projections, momentum and pronatalist policy; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -5267,8 +5269,14 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
+    },
+    {
+     "id": "luci-greulich-thevenon-2013",
+     "citation": "Luci-Greulich, A. and Thévenon, O. “The Impact of Family Policies on Fertility Trends in Developed Countries.” European Journal of Population 29 (2013), pp. 387–416.",
+     "locator": "OECD family-policy indicators and fertility trends: cash, leave and childcare measures compared across developed countries; associations are modest and timing effects are distinguished from completed family size.",
+     "vintage": "2013"
     }
    ],
    "commonErrors": [

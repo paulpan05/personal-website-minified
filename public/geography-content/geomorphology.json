@@ -160,11 +160,11 @@
       "Taiwan"
      ],
      "claim": "Deep chemical weathering, monsoon-triggered failure, and creep-shaped hill country occur across the humid tropics and active mountain belts, not only in temperate textbook examples.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Nepal, China, Ethiopia, Rwanda, Philippines, Malaysia, Brazil, New Zealand, Zimbabwe, Taiwan. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -381,8 +381,8 @@
      "options": [
       "Strength and drainage matter, not angle alone",
       "Gentle slopes receive more rainfall each year",
-      "Steep slopes are exempt from gravity forces",
-      "Clay always flows faster than solid granite"
+      "Steep rock slopes shed water before it infiltrates",
+      "Clay slopes fail mainly by rapid surface flow"
      ],
      "answerIndex": 0,
      "explanation": "Material strength and pore pressure, not gradient alone, decide stability.",
@@ -480,7 +480,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "roering-1999",
@@ -730,8 +730,8 @@
       "China"
      ],
      "claim": "Large deltas and floodplains cluster where great sediment-laden rivers meet low-energy coasts, across Asia, Africa, and South America as well as North America.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1033,7 +1033,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "syvitski-2009",
@@ -1285,8 +1285,8 @@
       "Mongolia"
      ],
      "claim": "Hot deserts align with subtropical high pressure, cold currents, and continental interiors across Africa, Arabia, Australia, South America, and Central Asia.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1313,8 +1313,8 @@
       "Argentina"
      ],
      "claim": "Major dust sources are dry lake beds, pans, and floodplains in Chad, Botswana, Australia, and Central Asia rather than dune fields.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1437,8 +1437,8 @@
      "options": [
       "Permanent rivers crossing the dune field",
       "Limited sand and one main wind direction",
-      "Vegetation anchoring every dune horn",
-      "Abundant sand and winds from all directions"
+      "Vegetation anchoring the dune horns in place",
+      "Abundant sand and winds from several directions"
      ],
      "answerIndex": 1,
      "explanation": "Limited supply and unidirectional wind produce crescent barchans.",
@@ -1575,7 +1575,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "copernicus-dem",
@@ -1702,7 +1702,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Ice is a slow but powerful sculptor. Glaciers flowing from the Himalaya, the Andes, and the Alps carve deep valleys, carry rock debris, and leave ridges and lakes when they retreat. Around and beyond the ice, periglacial processes, those driven by freezing and thawing ground, pattern soils and slopes across the high Arctic, Siberia, and high mountains. Much of the inhabited world's scenery and water supply is glacial inheritance: the lakes of Finland and Canada, wind-laid loess soils such as those of China and Argentina, and the meltwater rivers of Central and South Asia. Loess silt sources include glacial outwash in some regions and desert, river-floodplain and other sediment in others. Glaciers are also shrinking almost everywhere, so this unit reads both the landforms ice built and the change now under way. The geography spans tropical ice on Kilimanjaro to the great ice sheets of Greenland and Antarctica.",
+   "entry": "Ice is a slow but powerful sculptor. Glaciers flowing from the Himalaya, the Andes, and the Alps carve deep valleys, carry rock debris, and leave ridges and lakes when they retreat. Around and beyond the ice, periglacial processes, those driven by freezing and thawing ground, pattern soils and slopes across the high Arctic, Siberia, and high mountains. Much of the inhabited world's scenery and water supply is glacial inheritance: the lakes of Finland and Canada and the meltwater rivers of Central and South Asia. Wind-laid loess soils, such as those of China and Argentina, have mixed sources: glacial outwash in some regions and desert, river-floodplain and other sediment in others. Glaciers are also shrinking almost everywhere, so this unit reads both the landforms ice built and the change now under way. The geography spans tropical ice on Kilimanjaro to the great ice sheets of Greenland and Antarctica.",
    "entrySourceRefs": [
     "huggett-2022"
    ],
@@ -1829,9 +1829,9 @@
       "United States of America",
       "Greenland"
      ],
-     "claim": "Glaciers occupy high mountains on every continent except mainland Australia (with glaciers elsewhere in Oceania, in New Zealand, and in New Guinea, where small tropical glaciers have retreated severely and their present persistence is uncertain in the sources cited here), plus the Greenland and Antarctic ice sheets, from tropical Kilimanjaro to the high Arctic. Antarctica is named in the text and is not among the highlighted countries.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "claim": "Glaciers occupy high mountains on every continent except mainland Australia (with glaciers elsewhere in Oceania, in New Zealand, and in New Guinea, where small tropical glaciers have retreated severely and their present persistence is uncertain), plus the Greenland and Antarctic ice sheets, from tropical Kilimanjaro to the high Arctic. Antarctica is named in the text and is not among the highlighted countries.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1841,7 +1841,7 @@
       "natural-earth",
       "hugonnet-2021"
      ],
-     "altText": "Glacier regions: Himalaya, Andes, Alps, Southern Alps, East Africa, Alaska, Greenland. Glaciers occupy high mountains on every continent except mainland Australia (with glaciers elsewhere in Oceania, in New Zealand, and in New Guinea, where small tropical glaciers have retreated severely and their present persistence is uncertain in the sources cited here), plus the Greenland and Antarctic ice sheets, from tropical Kilimanjaro to the high Arctic. Antarctica is named in the text and is not among the highlighted countries. Highlighted: Nepal, Pakistan, Chile, Argentina, Peru, Switzerland, New Zealand, Tanzania, Kenya, United States of America, Greenland.",
+     "altText": "Glacier regions: Himalaya, Andes, Alps, Southern Alps, East Africa, Alaska, Greenland. Glaciers occupy high mountains on every continent except mainland Australia (with glaciers elsewhere in Oceania, in New Zealand, and in New Guinea, where small tropical glaciers have retreated severely and their present persistence is uncertain), plus the Greenland and Antarctic ice sheets, from tropical Kilimanjaro to the high Arctic. Antarctica is named in the text and is not among the highlighted countries. Highlighted: Nepal, Pakistan, Chile, Argentina, Peru, Switzerland, New Zealand, Tanzania, Kenya, United States of America, Greenland.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -1873,7 +1873,7 @@
        "sourceRef": "hugonnet-2021"
       }
      ],
-     "altText": "Global glacier mass loss, 2000-2019 (Hugonnet and colleagues, 2021). Glaciers worldwide lost about 267 gigatonnes per year in 2000-2019, with loss accelerating by about 48 gigatonnes per year per decade and contributing about 21 percent of observed sea-level rise over the period (Hugonnet et al. 2021). Chart values: Global glacier mass loss, 2000-2019: 267 gigatonnes per year (plus or minus 16). Chart values: Global glacier mass loss, 2000-2019: 267 gigatonnes per year (plus or minus 16); Acceleration of mass loss: 48 gigatonnes per year per decade, separate panel.",
+     "altText": "Global glacier mass loss, 2000-2019 (Hugonnet and colleagues, 2021). Glaciers worldwide lost about 267 gigatonnes per year in 2000-2019, with loss accelerating by about 48 gigatonnes per year per decade and contributing about 21 percent of observed sea-level rise over the period (Hugonnet et al. 2021). Chart values: Global glacier mass loss, 2000-2019: 267 gigatonnes per year (plus or minus 16). Global glacier mass loss, 2000-2019: 267 gigatonnes per year (plus or minus 16); Acceleration of mass loss: 48 gigatonnes per year per decade, separate panel.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -1967,15 +1967,15 @@
      ]
     },
     {
-     "question": "Hugonnet and colleagues estimated 2000-2019 glacier mass loss at 267 ± 16 gigatonnes per year, accelerating. The uncertainty range means the estimate is best read as:",
+     "question": "Hugonnet and colleagues estimated 2000-2019 glacier mass loss at 267 ± 16 gigatonnes per year. The ±16 is best read as:",
      "options": [
       "A precise rate applying equally to every glacier region",
-      "An approximate global mean rate, with strong regional contrasts",
-      "A lower bound, because small glaciers were excluded entirely",
+      "Uncertainty on the global total, not a range of regional rates",
+      "A lower bound, because small glaciers were excluded from the survey",
       "A rate that will continue unchanged in coming decades"
      ],
      "answerIndex": 1,
-     "explanation": "The ±16 gigatonnes per year is uncertainty on the global mean; regional loss rates vary strongly around it.",
+     "explanation": "The ±16 gigatonnes per year is uncertainty on the estimated global total. Regional loss rates vary strongly, but that heterogeneity is a separate result, not what the ± term measures.",
      "claimRef": "glacial-periglacial-landforms:glacier-mass-balance-accumulation-against-ablation",
      "sourceRefs": [
       "hugonnet-2021",
@@ -2047,8 +2047,8 @@
      "options": [
       "Declines as the ice store is depleted",
       "Stays fixed by the moraine dam height",
-      "Rises permanently as ice area declines",
-      "Depends only on ocean evaporation rates"
+      "Rises for decades as ice area declines",
+      "Depends mainly on ocean evaporation rates"
      ],
      "answerIndex": 0,
      "explanation": "Flow first rises with melt, then falls once the ice store shrinks.",
@@ -2123,7 +2123,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "hugonnet-2021",
@@ -2292,7 +2292,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Four errors recur. First, karst is not only caves; the surface forms, springs, and drainage behaviour are equally diagnostic, and many karst areas have few enterable caves. Second, absence of surface streams does not mean absence of water or flood risk; conduits flood from below and springs respond rapidly to storms. Third, groundwater divides do not follow surface divides in karst, so catchment protection drawn from topography alone fails. Fourth, limestone does not guarantee dramatic towers; climate, uplift, fracture patterns, and time decide whether towers, pavements, cockpits, or subdued plains develop. A related error treats sinkhole collapse as random bad luck rather than a process linked to voids, soil cover, water-level change, and loading. Sound karst reasoning traces water underground, states recharge and discharge points, and asks what lies beneath any proposed building, road, or reservoir.",
+     "body": "Four errors recur. First, karst is not only caves; the surface forms, springs, and drainage behaviour are equally diagnostic, and many karst areas have few enterable caves. Second, absence of surface streams does not mean absence of water or flood risk; conduits flood from below and springs respond rapidly to storms. Third, groundwater divides can differ substantially from surface divides in karst and must be verified hydrologically, not read off topography, so catchment protection drawn from topography alone fails. Fourth, limestone does not guarantee dramatic towers; climate, uplift, fracture patterns, and time decide whether towers, pavements, cockpits, or subdued plains develop. A related error treats sinkhole collapse as random bad luck rather than a process linked to voids, soil cover, water-level change, and loading. Sound karst reasoning traces water underground, states recharge and discharge points, and asks what lies beneath any proposed building, road, or reservoir.",
      "sourceRefs": [
       "ford-williams-2007",
       "huggett-2022"
@@ -2375,21 +2375,22 @@
       "Jamaica"
      ],
      "claim": "Major karst landscapes span humid tropical Asia and the Caribbean, the Mediterranean Dinaric belt, and arid Australia.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: China, Vietnam, Mexico, Slovenia, Croatia, Bosnia and Herzegovina, Madagascar, Australia, Malaysia, Jamaica. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "ford-williams-2007"
      ],
-     "altText": "Karst regions: South China, Yucatán, Dinaric Alps, Ha Long Bay, Madagascar, Nullarbor. Major karst landscapes span humid tropical Asia and the Caribbean, the Mediterranean Dinaric belt, and arid Australia. Highlighted: China, Vietnam, Mexico, Slovenia, Croatia, Bosnia and Herzegovina, Madagascar, Australia, Malaysia, Jamaica. Point markers locate Slovenia, too small to read as polygons at this scale.",
+     "altText": "Karst regions: South China, Yucatán, Dinaric Alps, Ha Long Bay, Madagascar, Nullarbor. Major karst landscapes span humid tropical Asia and the Caribbean, the Mediterranean Dinaric belt, and arid Australia. Highlighted: China, Vietnam, Mexico, Slovenia, Croatia, Bosnia and Herzegovina, Madagascar, Australia, Malaysia, Jamaica. A point marker locates Slovenia, too small to read as polygons at this scale.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
      "pointMarkers": [
-      "Slovenia"
+      "Slovenia",
+      "Jamaica"
      ]
     },
     {
@@ -2404,22 +2405,23 @@
       "Mexico",
       "Palestine"
      ],
-     "claim": "Collapse and rapid pollution transmission affect karst settlements from Florida and the Dead Sea shore (including its West Bank shore) to Guizhou and the Yucatán.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "claim": "Collapse and rapid pollution transmission affect karst settlements from Florida and the Dead Sea shore (including its West Bank shore) to Guizhou and the Yucatán. Point markers locate the named countries; the Dead Sea shore itself is described in the text and is not pinpointed by a country marker.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: United States of America (Florida), Jordan and Israel (Dead Sea shore), China (Guizhou), Mexico (Yucatán), Palestine (West Bank shore of the Dead Sea, directly selected: highlight fill under retained dashed outline and hatching, with a point marker locating the shore feature; no highlight is inherited from any other country). Highlights and the marker locate cases only; they do not encode magnitude, extent or a ranking.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: United States of America (Florida), Jordan and Israel (Dead Sea shore), China (Guizhou), Mexico (Yucatán), Palestine (West Bank shore of the Dead Sea, directly selected: highlight fill under retained dashed outline and hatching, with a point marker locating the shore feature; no highlight is inherited from any other country). Highlights and the marker locate cases only; they do not encode magnitude, extent or a ranking. Point markers locate the named countries; the Dead Sea shore itself is described in the text and is not pinpointed by a country marker.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "ford-williams-2007"
      ],
-     "altText": "Karst hazard and water settings: Florida, Dead Sea shore, including its West Bank shore, Guizhou, Yucatán. Collapse and rapid pollution transmission affect karst settlements from Florida and the Dead Sea shore, including its West Bank shore to Guizhou and the Yucatán. Highlighted: United States of America, Jordan, Israel, China, Mexico, Palestine. Palestine is directly selected for the West Bank shore case, with contested-status hatching retained and a point marker locating the shore.",
+     "altText": "Karst hazard and water settings: Florida, Dead Sea shore, including its West Bank shore, Guizhou, Yucatán. Collapse and rapid pollution transmission affect karst settlements from Florida and the Dead Sea shore, including its West Bank shore to Guizhou and the Yucatán. Highlighted: United States of America, Jordan, Israel, China, Mexico, Palestine. Palestine is directly selected for the West Bank shore case, with contested-status hatching retained and a point marker locating the shore. Point markers locate the named countries; the Dead Sea shore itself is described in the text and is not pinpointed by a country marker.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
      "pointMarkers": [
-      "Palestine"
+      "Palestine",
+      "Israel"
      ]
     }
    ],
@@ -2515,13 +2517,13 @@
     {
      "question": "Karst groundwater is especially vulnerable to pollution because:",
      "options": [
-      "Limestone chemically concentrates all pollutants",
-      "Caves seal pollutants away from all wells",
+      "Limestone chemically concentrates dissolved pollutants",
+      "Caves seal pollutants away from supply wells",
       "Conduit flow moves water rapidly with little filtration",
-      "Springs only flow during the dry season"
+      "Springs flow mainly during the dry season"
      ],
      "answerIndex": 2,
-     "explanation": "Rapid conduit flow bypasses the slow filtration of granular aquifers.",
+     "explanation": "Open conduits transmit water and contaminants rapidly with little filtration, so surface pollution can reach springs and wells quickly.",
      "claimRef": "karst-groundwater-landscapes:hazards-and-water-quality-in-karst",
      "sourceRefs": [
       "ford-williams-2007",
@@ -2580,8 +2582,8 @@
      "question": "Rocky desertification in Guizhou follows deforestation because:",
      "options": [
       "Limestone soils are thin and form very slowly",
-      "Trees prevent all dissolution of limestone",
-      "Rainfall stops once forest cover is removed",
+      "Tree roots prevent dissolution of the limestone below",
+      "Rainfall declines sharply once forest cover is removed",
       "Karst springs reverse flow under farmland"
      ],
      "answerIndex": 0,
@@ -2612,9 +2614,9 @@
      "question": "On humid limestone terrain with sinkholes, absence of surface streams most likely means:",
      "options": [
       "Drainage has been captured underground into conduits",
-      "Rainfall is stored entirely in surface depressions",
+      "Rainfall is stored mainly in surface depressions",
       "Groundwater is absent beneath the limestone terrain",
-      "Streams flow only during the wettest months of the year"
+      "Streams flow on the surface in the wettest months"
      ],
      "answerIndex": 0,
      "explanation": "Streams sink into conduits; water and flood risk remain underground, and closed depressions and rapid infiltration are part of the same karst drainage.",
@@ -2679,7 +2681,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "ford-williams-2007",
@@ -2886,7 +2888,7 @@
     },
     {
      "term": "Caldera",
-     "definition": "Large summit depression formed by collapse after explosive magma evacuation.",
+     "definition": "Large summit depression formed by collapse as magma is withdrawn or erupted; explosive evacuation is one route, not the only one.",
      "sourceRefs": [
       "huggett-2022"
      ]
@@ -2933,8 +2935,8 @@
       "New Zealand"
      ],
      "claim": "Rifts, subduction arcs, and collision belts place volcanic and tectonic landscapes across Africa, Asia, the Pacific, and South America.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -2961,8 +2963,8 @@
       "Cameroon"
      ],
      "claim": "Fertile soils, geothermal fields, caldera lakes, and hazard zones coincide at inhabited volcanic places on several continents.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -3007,7 +3009,7 @@
     },
     {
      "front": "What is meant by caldera in this unit?",
-     "back": "Large summit depression formed by collapse after explosive magma evacuation.",
+     "back": "Large summit depression formed by collapse as magma is withdrawn or erupted; explosive evacuation is one route, not the only one.",
      "sourceRefs": [
       "huggett-2022"
      ]
@@ -3122,7 +3124,7 @@
       "Affect mainly the summit crater area of the volcano"
      ],
      "answerIndex": 2,
-     "explanation": "Lahars travel far down valleys and can recur years after an eruption when rain remobilises deposits; the other options describe parts of that behaviour rather than its reach and timing.",
+     "explanation": "Lahars are fast, valley-confined flows that travel far downstream, bury settlements, and can recur years after an eruption when rain remobilises deposits. They do not stop at the first constriction and are not confined to the crater area; evacuation must leave the valley, not outrun the flow downstream.",
      "claimRef": "volcanic-tectonic-landscapes:hazards-written-into-the-landscape",
      "sourceRefs": [
       "gvp-2026",
@@ -3233,7 +3235,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "gvp-2026",
@@ -3485,11 +3487,11 @@
       "Netherlands"
      ],
      "claim": "Erosional and depositional coasts, delta starvation, mangrove buffers, and atoll exposure span Africa, Asia, Oceania, and South America.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Nigeria, Vietnam, Bangladesh, India, Senegal, Kiribati, Tuvalu, Australia, Brazil, Mozambique, Netherlands. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -3671,8 +3673,8 @@
     {
      "question": "Luijendijk and colleagues found 48 percent of sandy beaches stable in 1984-2016, 28 percent accreting and 24 percent eroding faster than 0.5 m per year. The defensible reading is:",
      "options": [
-      "Sandy coasts overall are gaining area at the global scale",
-      "Stable beaches face no erosion risk under sea-level rise",
+      "Sandy coasts overall are gaining area in most regions",
+      "Stable beaches face little erosion risk under sea-level rise",
       "The 31 percent sandy share can be added to the three change shares",
       "Fast erosion affected a minority of sandy beaches, with accretion ahead of it"
      ],
@@ -3731,15 +3733,15 @@
      ]
     },
     {
-     "question": "The largest term in the Mekong delta's sediment-budget deficit is:",
+     "question": "Which pair of processes directly reduces sediment delivery to, and removes sediment from, the Mekong delta?",
      "options": [
       "Subsidence from groundwater pumping in the delta plain",
       "Tidal amplification as channels deepen and widen",
-      "Upstream dams and sand mining starving sediment",
+      "Upstream dam trapping and in-channel sand mining",
       "Sea-level rise outpacing vertical accretion locally"
      ],
      "answerIndex": 2,
-     "explanation": "Sediment trapping and extraction dominate the delta budget; subsidence, tidal change and sea-level rise compound the deficit.",
+     "explanation": "Dam trapping reduces sediment delivery and sand mining removes sediment directly. Subsidence, tidal change and sea-level rise affect relative elevation and flooding, but they are not sediment-supply terms, and no largest-term ranking follows without a dated sediment budget.",
      "claimRef": "coasts-as-landforms:shoreline-change-measured-what-satellites-show",
      "sourceRefs": [
       "huggett-2022",
@@ -3801,13 +3803,13 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "landsat-sentinel",
      "citation": "USGS/NASA Landsat Collection 2 and ESA Copernicus Sentinel-2 surface imagery.",
      "locator": "Landsat and Sentinel-2 imagery cited as a data source for landform examples in the text; no scene pair is reproduced in this unit",
-     "vintage": "Landsat data courtesy of the U.S. Geological Survey (public domain); contains modified Copernicus Sentinel data, free and open under the Copernicus data policy, credited by scene year; no scene pair specified or reproduced here"
+     "vintage": "Landsat data courtesy of the U.S. Geological Survey (public domain); no Copernicus Sentinel imagery is reproduced here; Sentinel-2 is cited as a data source only, under the Copernicus data policy"
     },
     {
      "id": "luijendijk-2018",
@@ -3943,7 +3945,7 @@
     },
     {
      "heading": "Drainage patterns as evidence",
-     "body": "Drainage pattern diagnoses structure and history. Dendritic patterns, branching like a tree, develop on uniform rock or gentle slopes, as across much of the Amazon basin and West African shield. Trellis patterns, with parallel main streams joined by short tributaries, follow folded sedimentary ridges in the Appalachians and the Zagros foothills. Radial drainage flows outward from volcanic cones and domes such as Kilimanjaro and Mount Kenya. Rectangular patterns follow joint and fault grids, as in parts of the Canadian Shield and Arabia. Parallel drainage marks steep uniform slopes, and deranged drainage, with lakes and irregular channels, marks recently glaciated terrain in Finland and Canada. Anomalies matter most: a river cutting through a ridge in a water gap, barbed tributaries joining against flow direction, or an elbow of capture all suggest drainage rearrangement. Willett and colleagues showed that a transformed river-profile metric, chi, maps disequilibrium across divides: where chi differs across a divide, the contrast can indicate disequilibrium and possible divide migration, under stated assumptions about base level, uplift, erodibility and drainage process; it is not by itself proof of present migration and basins reorganise, demonstrated in China, Taiwan, and the southeastern United States. Pattern is thus quantitative evidence, not just description.",
+     "body": "Drainage pattern diagnoses structure and history. Dendritic patterns, branching like a tree, develop on uniform rock or gentle slopes, as across much of the Amazon basin and West African shield. Trellis patterns, with parallel main streams joined by short tributaries, follow folded sedimentary ridges in the Appalachians and the Zagros foothills. Radial drainage flows outward from volcanic cones and domes such as Kilimanjaro and Mount Kenya. Rectangular patterns follow joint and fault grids, as in parts of the Canadian Shield and Arabia. Parallel drainage marks steep uniform slopes, and deranged drainage, with lakes and irregular channels, marks recently glaciated terrain in Finland and Canada. Anomalies matter most: a river cutting through a ridge in a water gap, barbed tributaries joining against flow direction, or an elbow of capture all suggest drainage rearrangement. Willett and colleagues showed that a transformed river-profile metric, chi, maps disequilibrium across divides: where chi differs across a divide, the contrast can indicate disequilibrium and possible divide migration, under stated assumptions about base level, uplift, erodibility and drainage process; it is not by itself proof of present migration. Basins do reorganise, as demonstrated in China, Taiwan, and the southeastern United States. Pattern is thus quantitative evidence, not just description.",
      "sourceRefs": [
       "willett-2014",
       "copernicus-dem"
@@ -4019,14 +4021,14 @@
     },
     {
      "term": "Knickpoint",
-     "definition": "Steep step in a river long profile marking propagating incision.",
+     "definition": "Steep step in a river long profile; it may mark propagating incision or be maintained by resistant rock or structure.",
      "sourceRefs": [
       "huggett-2022"
      ]
     },
     {
      "term": "Chi metric",
-     "definition": "Transformed river-profile measure whose contrast across divides predicts divide migration.",
+     "definition": "Transformed river-profile measure whose contrast across a divide indicates likely divide migration where uplift, climate and erodibility are comparable across that divide.",
      "sourceRefs": [
       "willett-2014"
      ]
@@ -4058,8 +4060,8 @@
       "South Africa"
      ],
      "claim": "Contrasting landscape histories, from collision margins to ancient cratons and rift highlands, span Asia, Australia, Africa, and South America.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -4086,8 +4088,8 @@
       "United States of America"
      ],
      "claim": "Dendritic, trellis, radial, rectangular, and deranged drainage each mark a structural or glacial setting.",
-     "dataSource": "Natural Earth 110m countries and physical vectors; country highlights are locators for the named cases, whose extents are described in the text. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -4139,14 +4141,14 @@
     },
     {
      "front": "What is meant by knickpoint in this unit?",
-     "back": "Steep step in a river long profile marking propagating incision.",
+     "back": "Steep step in a river long profile; it may mark propagating incision or be maintained by resistant rock or structure.",
      "sourceRefs": [
       "huggett-2022"
      ]
     },
     {
      "front": "What is meant by chi metric in this unit?",
-     "back": "Transformed river-profile measure whose contrast across divides predicts divide migration.",
+     "back": "Transformed river-profile measure whose contrast across a divide indicates likely divide migration where uplift, climate and erodibility are comparable across that divide.",
      "sourceRefs": [
       "willett-2014"
      ]
@@ -4215,7 +4217,7 @@
       "Caves likely to collapse underground"
      ],
      "answerIndex": 0,
-     "explanation": "Chi disequilibrium across divides predicts migration and capture.",
+     "explanation": "Chi disequilibrium across a divide indicates likely migration and capture where uplift, climate and erodibility are comparable; it is not by itself proof of present migration.",
      "claimRef": "reading-landscapes-landscape-evolution:drainage-patterns-as-evidence",
      "sourceRefs": [
       "willett-2014",
@@ -4226,9 +4228,9 @@
      "question": "Equifinality warns landscape readers that:",
      "options": [
       "Similar forms can arise by different histories",
-      "Old surfaces are always low and simple",
-      "All landscapes reach the same final form",
-      "Dating evidence is unnecessary in geomorphology"
+      "Old surfaces are typically low and simple",
+      "Landscapes converge on a common final form",
+      "Dating evidence replaces mapping of landform relations"
      ],
      "answerIndex": 0,
      "explanation": "Form alone cannot prove process or age.",
@@ -4349,7 +4351,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "copernicus-dem",
@@ -4361,7 +4363,7 @@
      "id": "landsat-sentinel",
      "citation": "USGS/NASA Landsat Collection 2 and ESA Copernicus Sentinel-2 surface imagery.",
      "locator": "Landsat and Sentinel-2 imagery cited as a data source for landform examples in the text; no scene pair is reproduced in this unit",
-     "vintage": "Landsat data courtesy of the U.S. Geological Survey (public domain); contains modified Copernicus Sentinel data, free and open under the Copernicus data policy, credited by scene year; no scene pair specified or reproduced here"
+     "vintage": "Landsat data courtesy of the U.S. Geological Survey (public domain); no Copernicus Sentinel imagery is reproduced here; Sentinel-2 is cited as a data source only, under the Copernicus data policy"
     },
     {
      "id": "willett-2014",
