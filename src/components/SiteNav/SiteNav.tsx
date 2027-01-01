@@ -18,7 +18,7 @@ interface NavEntry {
 // footer contact block, which lives on every page. Individual surfaces
 // (Study/Cooking/Etch/Writing/Apologetics) are deliberately NOT in the
 // main nav: Sites Hub is the single tab to them (owner, Dec 30, 2026);
-// they remain in the footer for returning visitors.
+// footer likewise carries the five main links only (Jan 1, 2027).
 const NAV_LINKS: NavEntry[] = [
   { label: 'About', href: '/#about', hash: '#about' },
   { label: 'Experience', href: '/#experience', hash: '#experience' },

@@ -265,7 +265,7 @@ test("host matrix: hub/section/unit on earth hosts, 404 elsewhere", async ({
 		expect(res.status(), path).toBe(200);
 	}
 
-	// Sites Hub + footer list it domain-paired; main nav does not.
+	// Sites Hub lists it domain-paired; footer/nav do not.
 	for (const domain of ["paulpan.net", "panpaul.com"]) {
 		const other = domain === "paulpan.net" ? "panpaul.com" : "paulpan.net";
 		const sites = await (
@@ -278,7 +278,7 @@ test("host matrix: hub/section/unit on earth hosts, 404 elsewhere", async ({
 		).text();
 		const footer =
 			home.match(/<footer class="site-footer"[\s\S]*?<\/footer>/)?.[0] ?? "";
-		expect(footer).toContain(`href="https://earth-astronomy.${domain}"`);
+		expect(footer).not.toContain(`href="https://earth-astronomy.${domain}"`);
 		const nav = home.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0] ?? "";
 		expect(nav).not.toContain("earth-astronomy.");
 	}

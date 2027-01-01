@@ -7,7 +7,7 @@ review `/history/review`; preview home `/history` on dev/preview
 hosts only). Other real hosts 404 those paths; history hosts 404
 other apps' paths. Public signed-out, noindex everywhere (pages,
 privacy, layout), robots allow with no sitemap, empty sitemap on
-history hosts, listed in the Sites Hub and footer domain-paired,
+history hosts, listed in the Sites Hub only, domain-paired,
 not in main nav. Note `/api/history` is the unrelated Study
 attempt-history log; History content never uses that route.
 

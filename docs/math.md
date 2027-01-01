@@ -72,7 +72,7 @@ the 17-section plan; later waves add content files only.
 
 ## Launch checklist state
 
-- Sites Hub listing + footer pairing via `src/lib/surfaces.ts` /
+- Sites Hub listing pairing via `src/lib/surfaces.ts` /
   `mainSiteForHost` (domain-paired); no main-nav entry.
 - Custom domains `math.*` on both zones are added at rollout
   (coordinator); code is inert until then.

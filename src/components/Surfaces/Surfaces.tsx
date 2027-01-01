@@ -2,7 +2,7 @@ import { publicSurfacesForHost } from '@/lib/surfaces'
 import { SITES_HUB_ROUTE } from '@/lib/study/hosts'
 
 // Homepage listing of the public surfaces, derived from the single
-// registry (src/lib/surfaces.ts) in nav/footer/hub order and paired
+// registry (src/lib/surfaces.ts) in Sites Hub order and paired
 // to the domain being served. The owner-only Travel portal is
 // deliberately absent (hidden by design, Dec 25, 2026). The full
 // listing with audiences lives on the Sites Hub.
