@@ -320,7 +320,12 @@
    "kind": "timeline",
    "spec": "Horizontal log distance axis pc 1 to 1e9; bars parallax to 10 kpc, Cepheid/TRGB to 30 Mpc, SNe Ia to 1 Gpc, Hubble flow beyond; overlap calibration zones marked.",
    "caption": "Each rung overlaps the next so calibration can transfer upward.",
-   "alt": "Schematic timeline figure — Distance ladder rungs and reach: Each rung overlaps the next so calibration can transfer upward."
+   "alt": "Schematic timeline figure — Distance ladder rungs and reach: Each rung overlaps the next so calibration can transfer upward.",
+   "labels": {
+    "x": "Distance (pc, log scale)",
+    "y": "Distance-ladder rung",
+    "series": "Parallax, Cepheid/TRGB, Type Ia supernovae, Hubble flow; overlaps marked"
+   }
   },
   {
    "id": "d2",
@@ -328,7 +333,12 @@
    "kind": "plot",
    "spec": "x distance, y absolute magnitude; detection limit diagonal m_lim; population scatter band; detected points skewed bright at large distance; mean detected vs population lines.",
    "caption": "Flux limits select brighter objects at larger distances, biasing means.",
-   "alt": "Schematic plot figure — Malmquist bias in flux-limited sample: Flux limits select brighter objects at larger distances, biasing means."
+   "alt": "Schematic plot figure — Malmquist bias in flux-limited sample: Flux limits select brighter objects at larger distances, biasing means.",
+   "labels": {
+    "x": "Distance",
+    "y": "Absolute magnitude",
+    "series": "Detection limit; detected stars skewed bright at large distance"
+   }
   }
  ],
  "practice": {

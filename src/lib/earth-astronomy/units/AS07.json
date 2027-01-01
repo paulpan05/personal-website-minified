@@ -316,7 +316,12 @@
    "kind": "plot",
    "spec": "Illustrative log-log plot, x exposure time 1-1e4 s, y SNR 1-2000, for stated rates source 100 e/s and sky 200 e/s in the aperture, 25 pixels, read noise 3 e/pixel, dark 0.01 e/s/pixel. Curves: source-limited SNR = sqrt(100t); background-limited SNR = 100t/sqrt(200t) = 7.1 sqrt(t); full budget SNR = 100t/sqrt(300t + 0.25t + 225), which is read-noise-limited and near-linear (about 6.7t) at short times, then bends to the background-limited slope. Mark SNR = 5 detection line and label the rates as illustrative.",
    "caption": "Which noise dominates decides how exposure time buys sensitivity. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — SNR growth by regime: Which noise dominates decides how exposure time buys sensitivity."
+   "alt": "Schematic plot figure — SNR growth by regime: Which noise dominates decides how exposure time buys sensitivity.",
+   "labels": {
+    "x": "Exposure time (s, log scale)",
+    "y": "Signal-to-noise ratio (log scale)",
+    "series": "Source-limited, background-limited and full noise budget; SNR = 5 line"
+   }
   },
   {
    "id": "d2",
@@ -324,7 +329,12 @@
    "kind": "budget",
    "spec": "Illustrative stacked variance bars at 60 s exposure, sky 200 e/s in the aperture (B = 12,000 e), dark variance 15 e^2 (0.01 e/s/pixel x 25 pixels x 60 s), read-noise variance 225 e^2 (25 pixels x (3 e)^2), for three source rates: bright 10,000 e/s (S = 600,000 e, total variance 612,240 e^2), faint 100 e/s (S = 6,000 e, total 18,240 e^2), very faint 10 e/s (S = 600 e, total 12,840 e^2). Stack source, sky, dark and read-noise components in electrons squared, label each component value and each total, use separate panels or a broken/log annotation so the faint bars remain legible, and label the rates illustrative.",
    "caption": "Faint-source budgets are usually sky-dominated; bright ones source-dominated. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic budget figure — Noise variance budget bars: Faint-source budgets are usually sky-dominated; bright ones source-dominated."
+   "alt": "Schematic budget figure — Noise variance budget bars: Faint-source budgets are usually sky-dominated; bright ones source-dominated.",
+   "labels": {
+    "x": "Source brightness: bright, faint, very faint",
+    "y": "Variance (electrons², stacked)",
+    "series": "Source, sky, dark-current and read-noise variance at 60 s"
+   }
   }
  ],
  "practice": {

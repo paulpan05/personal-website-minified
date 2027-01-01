@@ -298,7 +298,12 @@
    "kind": "budget",
    "spec": "Stacked bars of mass fraction: Jupiter, Saturn, Uranus, Neptune split into H/He, ices (water/ammonia/methane compounds), rock, with ranges shown as error whiskers; annotate total mass in Earth masses (318, 95, 14.5, 17).",
    "caption": "Ice giants invert the recipe: heavy compounds dominate, hydrogen is the minority.",
-   "alt": "Schematic budget figure — Gas giants versus ice giants composition: Ice giants invert the recipe: heavy compounds dominate, hydrogen is the minority."
+   "alt": "Schematic budget figure — Gas giants versus ice giants composition: Ice giants invert the recipe: heavy compounds dominate, hydrogen is the minority.",
+   "labels": {
+    "x": "Jupiter, Saturn, Uranus and Neptune",
+    "y": "Mass fraction (stacked)",
+    "series": "Hydrogen/helium, ices and rock fractions; total masses annotated"
+   }
   },
   {
    "id": "d2",
@@ -306,7 +311,12 @@
    "kind": "plot",
    "spec": "Plot: x mass 5-30 Earth masses, y radius 2-6 Earth radii. Curves for pure rock, pure water ice, and 50/50 rock-ice with 5, 10, 20 percent H/He envelopes; mark Uranus and Neptune with error bars; shade region matching Neptune radius at 17 Earth masses across compositions.",
    "caption": "One mass-radius point matches many interiors; spectra and age must break the degeneracy.",
-   "alt": "Schematic plot figure — Mass-radius degeneracy at Neptune mass: One mass-radius point matches many interiors; spectra and age must break the degeneracy."
+   "alt": "Schematic plot figure — Mass-radius degeneracy at Neptune mass: One mass-radius point matches many interiors; spectra and age must break the degeneracy.",
+   "labels": {
+    "x": "Planet mass (Earth masses)",
+    "y": "Planet radius (Earth radii)",
+    "series": "Pure rock, pure ice and rock–ice with hydrogen/helium envelopes"
+   }
   }
  ],
  "practice": {

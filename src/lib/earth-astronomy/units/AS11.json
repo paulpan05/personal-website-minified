@@ -144,7 +144,7 @@
    "title": "Evidence: from Bessel to Gaia revolution",
    "bullets": [
     {
-     "text": "First stellar parallax — Bessel, 1838, for 61 Cygni, about 0.3 arcsec — ended the debate on stellar distances and the scale of the universe. Ground programmes reached milliarcsecond precision for thousands of stars; the Hipparcos satellite (1989–93) measured one hundred eighteen thousand stars near one milliarcsecond, calibrating Cepheid and main-sequence distances.",
+     "text": "First stellar parallax — Bessel, 1838, for 61 Cygni, about 0.3 arcsec — established the first reliable direct stellar distance. The size of the Milky Way and the extragalactic distance scale remained open questions for much longer. Ground programmes reached milliarcsecond precision for thousands of stars; the Hipparcos satellite (1989–93) measured one hundred eighteen thousand stars near one milliarcsecond, calibrating Cepheid and main-sequence distances.",
      "claimIds": [
       "C01"
      ],
@@ -215,7 +215,7 @@
      ]
     },
     {
-     "text": "Lutz-Kelker bias: uniform space density means more stars scatter into sample from larger true distances with smaller true parallaxes, biasing naive reciprocal distances low for parallax-selected samples. Bayesian posterior with volume prior, exponentially decreasing space density scale length fitted or stated, corrects inference; prior choice matters when parallax SNR below about five and must be reported.",
+     "text": "Lutz-Kelker bias: uniform space density means more stars scatter into sample from larger true distances with smaller true parallaxes, biasing naive reciprocal distances low for parallax-selected samples. Bayesian posterior with volume prior, exponentially decreasing space density scale length fitted or stated, can improve inference but does not by itself remove selection bias — reciprocal-transformation bias and parallax-selection effects are distinct, and the selection function must be modelled where it matters; prior choice matters when parallax SNR below about five and must be reported.",
      "claimIds": [
       "C06"
      ],
@@ -294,7 +294,7 @@
      ]
     },
     {
-     "text": "Future releases extend baseline, improving parallax and proper motion roughly as time span powers, and add epoch astrometry. As of writing from DR3 baseline, later-release numbers must be dated when used; mixing releases without noting frame and zero-point changes creates spurious motions. Dated-fact discipline applies to catalogues as much as counts.",
+     "text": "Future releases extend baseline, improving parallax and proper motion roughly as time span powers, and add epoch astrometry. Each Gaia release recalibrates the reference frame and parallax zero-point, so numbers from different releases are not interchangeable: mixing releases without noting frame and zero-point changes creates spurious motions, and catalogue values must be cited with their release just as counts must be dated. Release-dependent calibration applies to catalogues as much as counts.",
      "claimIds": [
       "C03"
      ],
@@ -331,7 +331,12 @@
    "kind": "orbit",
    "spec": "Sky path over 3 years: annual ellipse amplitude p=10 mas plus linear proper motion drift 50 mas/yr; axes mas; mark epoch positions.",
    "caption": "Annual parallax wobble rides on linear proper-motion drift; fitting separates them.",
-   "alt": "Schematic orbit figure — Parallax ellipse and proper motion: Annual parallax wobble rides on linear proper-motion drift; fitting separates them."
+   "alt": "Schematic orbit figure — Parallax ellipse and proper motion: Annual parallax wobble rides on linear proper-motion drift; fitting separates them.",
+   "labels": {
+    "x": "Right-ascension offset (mas)",
+    "y": "Declination offset (mas)",
+    "series": "Annual parallax ellipse (10 mas) on linear proper-motion drift"
+   }
   },
   {
    "id": "d2",
@@ -339,7 +344,12 @@
    "kind": "plot",
    "spec": "x parallax SNR 2-20, y fractional distance upper/lower error percent from 1/(p-/+sigma); two curves diverging at low SNR; mark SNR=10 near symmetric.",
    "caption": "Low parallax SNR gives asymmetric distance errors and prior dependence.",
-   "alt": "Schematic plot figure — Parallax SNR and distance asymmetry: Low parallax SNR gives asymmetric distance errors and prior dependence."
+   "alt": "Schematic plot figure — Parallax SNR and distance asymmetry: Low parallax SNR gives asymmetric distance errors and prior dependence.",
+   "labels": {
+    "x": "Parallax signal-to-noise ratio",
+    "y": "Fractional distance error (%)",
+    "series": "Upper and lower distance errors diverge at low signal-to-noise"
+   }
   }
  ],
  "practice": {

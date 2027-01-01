@@ -306,7 +306,12 @@
    "kind": "plot",
    "spec": "Axes: x orbital period 1 to 1000 days, log scale; y planet radius 0.5 to 15 Earth radii, log scale. Computed total-completeness contours 0.001, 0.01, 0.1 (geometry alone caps completeness near 0.2 even at 1-day period) from geometric probability R_star/a, with a = (P/1 year)^(2/3) AU and R_star = 0.00465 AU, times pipeline efficiency 1/(1+exp(-(SNR-7.1))) where SNR = depth/100 ppm × sqrt(number of transits in a 4-year baseline) and depth = (Rp/109 Earth radii)^2 for a Sun-like star. Schematic noise model, not a named survey. Mark Earth analogue and hot Jupiter locations.",
    "caption": "Completeness collapses toward small radius and long period, where extrapolation begins. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Completeness versus period and radius: Completeness collapses toward small radius and long period, where extrapolation begins."
+   "alt": "Schematic plot figure — Completeness versus period and radius: Completeness collapses toward small radius and long period, where extrapolation begins.",
+   "labels": {
+    "x": "Orbital period (days, log scale)",
+    "y": "Planet radius (Earth radii, log scale)",
+    "series": "Detection completeness contours; Earth analogue and hot Jupiter marked"
+   }
   },
   {
    "id": "d2",
@@ -314,7 +319,15 @@
    "kind": "budget",
    "spec": "Step budget for a defined box, each step labelled with its value: 40 detected candidates; × reliability 0.9 gives 36 expected real detections; ÷ mean completeness 0.08 gives 450 inferred planets in the surveyed sample; ÷ 2000 surveyed stars gives occurrence 0.225 planets per star. Poisson whisker on the final bar from sqrt(40)/40, about 16 percent, before completeness systematics.",
    "caption": "Each correction multiplies the raw count; sparse detections dominate uncertainty.",
-   "alt": "Schematic budget figure — Occurrence weighting illustration: Each correction multiplies the raw count; sparse detections dominate uncertainty."
+   "alt": "Schematic budget figure — Occurrence weighting illustration: Each correction multiplies the raw count; sparse detections dominate uncertainty.",
+   "labels": {
+    "parts": [
+     "40 detected candidates",
+     "× reliability 0.9 → 36 real",
+     "÷ completeness 0.08 → 450 planets",
+     "÷ 2,000 stars → 0.225 per star"
+    ]
+   }
   }
  ],
  "code": {

@@ -318,7 +318,15 @@
    "kind": "profile",
    "spec": "Cross-section: atmosphere layers temperature decreasing upward; vertical ray tau=1 deep, slant limb ray tau=1 high; annotate e^-tau weighting peaking near tau=1.",
    "caption": "We see each wavelength from the depth where its optical depth is about one.",
-   "alt": "Schematic profile figure — Optical depth and escape layer: We see each wavelength from the depth where its optical depth is about one."
+   "alt": "Schematic profile figure — Optical depth and escape layer: We see each wavelength from the depth where its optical depth is about one.",
+   "labels": {
+    "parts": [
+     "Upper atmosphere: slant ray escapes",
+     "τ = 1 escape layer",
+     "Deep layers: vertical ray absorbed",
+     "e^−τ weighting peak"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -326,7 +334,12 @@
    "kind": "plot",
    "spec": "Log-log x column density N, y equivalent width; three regimes labelled linear, flat sqrt(ln N), damping sqrt(N) with slopes 1, shallow, 1/2.",
    "caption": "Line strength saturates; regime determines how abundance is inferred.",
-   "alt": "Schematic plot figure — Curve of growth: Line strength saturates; regime determines how abundance is inferred."
+   "alt": "Schematic plot figure — Curve of growth: Line strength saturates; regime determines how abundance is inferred.",
+   "labels": {
+    "x": "Column density N (log scale)",
+    "y": "Equivalent width (log scale)",
+    "series": "Linear, flat and damping regimes of the curve of growth"
+   }
   }
  ],
  "practice": {

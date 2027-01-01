@@ -298,7 +298,12 @@
    "kind": "orbit",
    "spec": "Plot: x radius 0.05-30 au (log), y planet mass 0.1-1000 Earth masses (log). Shade Type I region below gap-opening mass curve M_gap rising with radius, Type II above it; mark Earth, Jupiter, hot Jupiter at 0.05 au, and vertical trap lines at 0.1 au disk edge and 2.7 au snow line.",
    "caption": "Low-mass planets face fast Type I drift; gap-opening giants migrate with the disk; traps can halt drift.",
-   "alt": "Schematic orbit figure \u2014 Migration regimes and traps: Low-mass planets face fast Type I drift; gap-opening giants migrate with the disk; traps can halt drift."
+   "alt": "Schematic orbit figure — Migration regimes and traps: Low-mass planets face fast Type I drift; gap-opening giants migrate with the disk; traps can halt drift.",
+   "labels": {
+    "x": "Orbital radius (au, log scale)",
+    "y": "Planet mass (Earth masses, log scale)",
+    "series": "Type I and Type II migration regions; disk-edge and snow-line traps"
+   }
   },
   {
    "id": "d2",
@@ -306,7 +311,12 @@
    "kind": "plot",
    "spec": "Plot: x time 0-2 Myr, y period ratio P_outer/P_inner 1.2-2.6. Series ratio declining from 2.4, flattening at 2.0 (2:1 capture) with small libration oscillation; dashed lines at 2.0 and 1.5 labelled 2:1 and 3:2; annotate eccentricity damping by gas.",
    "caption": "Convergent migration locks period ratios at simple fractions, leaving resonant chains as records.",
-   "alt": "Schematic plot figure \u2014 Resonant capture during convergent migration: Convergent migration locks period ratios at simple fractions, leaving resonant chains as records."
+   "alt": "Schematic plot figure — Resonant capture during convergent migration: Convergent migration locks period ratios at simple fractions, leaving resonant chains as records.",
+   "labels": {
+    "x": "Time (Myr)",
+    "y": "Period ratio, outer to inner planet",
+    "series": "Convergent migration captured into the 2:1 resonance; 3:2 dashed"
+   }
   }
  ],
  "practice": {

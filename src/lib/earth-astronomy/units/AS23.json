@@ -297,7 +297,15 @@
    "kind": "budget",
    "spec": "Two schematic cycles side by side: Titan methane evaporation, clouds, rain, lakes, channels at 94 K and 1.5 bar; Pluto nitrogen sublimation, atmosphere 10 microbar, condensation, glacier flow at 40 K. Annotate reservoir masses qualitatively and escape loss arrows for hydrogen (Titan) and nitrogen (Pluto).",
    "caption": "Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic budget figure — Volatile cycles compared: Titan versus Pluto: Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto."
+   "alt": "Schematic budget figure — Volatile cycles compared: Titan versus Pluto: Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto.",
+   "labels": {
+    "parts": [
+     "Titan: methane rain and lakes at 94 K",
+     "Pluto: nitrogen sublimation and glaciers at 40 K",
+     "Hydrogen escape from Titan",
+     "Nitrogen escape from Pluto"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -305,7 +313,12 @@
    "kind": "plot",
    "spec": "Plot: x surface temperature 30-300 K, y surface pressure bar (log 10^-6 to 10). Points Triton, Pluto near 40 K and 10^-5 bar, Titan 94 K 1.5 bar, Mars, Earth for reference; nitrogen vapour-pressure curve showing Pluto/Triton points lying on it.",
    "caption": "Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime.",
-   "alt": "Schematic plot figure — Atmospheric pressure and temperature of volatile worlds: Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime."
+   "alt": "Schematic plot figure — Atmospheric pressure and temperature of volatile worlds: Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime.",
+   "labels": {
+    "x": "Surface temperature (K)",
+    "y": "Surface pressure (bar, log scale)",
+    "series": "Triton, Pluto, Titan, Mars and Earth; nitrogen vapour-pressure curve"
+   }
   }
  ],
  "practice": {
