@@ -5,8 +5,12 @@ import { publicSurfacesForHost } from '@/lib/surfaces'
 import { SITE_OG_IMAGE } from '@/lib/site'
 import {
   isApologeticsHost,
+  isArtHost,
   isCookingHost,
   isEtchHost,
+  isHistoryHost,
+  isMathHost,
+  isFaithTechHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -18,15 +22,15 @@ export const dynamic = 'force-dynamic'
 export async function generateMetadata(): Promise<Metadata> {
   const host = (await headers()).get('host') ?? ''
   const { domain } = mainSiteForHost(host)
+  const labels = publicSurfacesForHost(host).map((s) => s.label)
+  const description = `Every public site here in one place: ${labels.slice(0, -1).join(', ')}, and ${labels[labels.length - 1]}.`
   return {
     title: 'Sites Hub',
-    description:
-      'Every public site here in one place: Study, Cooking, Etch, Writing, and Apologetics.',
+    description,
     alternates: { canonical: `https://${domain}/sites` },
     openGraph: {
       title: 'Sites Hub',
-      description:
-        'Every public site here in one place: Study, Cooking, Etch, Writing, and Apologetics.',
+      description,
       type: 'website',
       url: `https://${domain}/sites`,
       images: [SITE_OG_IMAGE],
@@ -49,6 +53,10 @@ export default async function SitesHubPage() {
     isEtchHost(host) ||
     isWritingHost(host) ||
     isApologeticsHost(host) ||
+    isHistoryHost(host) ||
+    isMathHost(host) ||
+    isArtHost(host) ||
+    isFaithTechHost(host) ||
     isTravelHost(host)
   ) {
     notFound()
