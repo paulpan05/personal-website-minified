@@ -43,6 +43,6 @@ export function physicsCitationLabel(ref: PhysicsSourceRef): string {
   const source = physicsSource(ref.id)
   if (!source) return `${ref.id}, ${ref.locator}`
   const authors = source.authors.join(', ')
-  const edition = source.edition ? ` (${source.edition} ed.)` : ''
+  const edition = source.edition ? ` (${source.edition}${/edition$/i.test(source.edition) ? '' : ' ed.'})` : ''
   return `${authors}, ${source.title}${edition}, ${ref.locator}`
 }

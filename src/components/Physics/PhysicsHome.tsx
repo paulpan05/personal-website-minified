@@ -74,6 +74,14 @@ export function PhysicsHome({ homeHref }: { homeHref: string }) {
             </p>
           </section>
         </div>
+        <p className="physics-intro">
+          Start with Section 1, Unit 1 (measurement and SI units). The
+          course is calculus-based and progresses from introductory
+          college physics to selected first-year graduate topics.
+          Choose Normal for every unit or Accelerated for the core
+          spine; both plans begin with the foundations, and switching
+          plans only changes which units are highlighted as your path.
+        </p>
         <p className="physics-meta">
           Reference: <Link href="/physics/constants">Constants</Link>{' '}
           · <Link href="/physics/sources">Sources</Link>

@@ -52,7 +52,7 @@
    "regime": "Perturbative fine structure requires Z alpha much less than one; a pointlike, infinitely heavy nucleus is a model assumption, with finite nuclear mass and size treated as further perturbative corrections, not an absolute prerequisite. Distinguish a relativistic level shift from a fine-structure splitting: the 1S level has a relativistic correction (about -13.6 alpha^2/4 = -1.81e-4 eV at this order) but no same-n fine-structure partner, so it does not appear in a ground-state splitting table. The largest correction is reduced mass (about 5e-4 relative), then the Lamb shift (1057 MHz for 2S) and hyperfine structure, of order alpha^2 (m_e/m_p) relative to the gross energy; finite nuclear size (about 0.1 MHz for 2S) is far smaller still. For high Z, use the Dirac equation with nuclear structure; for precision work, full bound-state quantum electrodynamics replaces every formula here.",
    "workedExample": {
     "prompt": "Estimate the n=2 fine-structure splitting of hydrogen and convert it to a frequency.",
-    "solution": "Use relative order alpha^2 times |E_2|=3.40 eV: alpha^2=5.33e-5, product=1.81e-4 eV as scale. The exact formula gives 4.53e-5 eV between j=3/2 and j=1/2. Frequency = deltaE/h = 4.53e-5 eV / 4.136e-15 eV s = 1.10e10 Hz.",
+    "solution": "Use relative order alpha^2 times |E_2|=3.40 eV: alpha^2=5.33e-5, product=1.81e-4 eV as scale. The leading-order fine-structure formula gives 4.53e-5 eV between j=3/2 and j=1/2. Frequency = deltaE/h = 4.53e-5 eV / 4.136e-15 eV s = 1.10e10 Hz.",
     "answer": "About 4.5e-5 eV, i.e. 11 GHz."
    },
    "commonErrors": [
