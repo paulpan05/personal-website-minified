@@ -18,6 +18,7 @@ import { writingIndexMetadata } from '@/lib/writing/metadata'
 import { listRecipeSummaries } from '@/lib/cooking/recipes-server'
 import {
   isApologeticsHost,
+  isBiologyHost,
   isArtHost,
   isCookingHost,
   isEtchHost,
@@ -66,6 +67,14 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'Apologetics',
       description:
         'Apologetics training for Christians: argument-shaped units, flashcards, quiz, and practice judged on accuracy and gentleness.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isBiologyHost(host)) {
+    return {
+      title: 'Biology',
+      description:
+        'College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.',
       robots: { index: false, follow: false },
     }
   }
@@ -150,6 +159,10 @@ export default async function Home() {
     const { ApologeticsHome } =
       await import('@/components/Apologetics/ApologeticsApp')
     return <ApologeticsHome homeHref="/" />
+  }
+  if (isBiologyHost(host)) {
+    const { BiologyHome } = await import('@/components/Biology/BiologyApp')
+    return <BiologyHome base="/" />
   }
   if (isHistoryHost(host)) {
     const { HistoryHome } =

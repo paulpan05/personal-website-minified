@@ -21,6 +21,11 @@ export const APOLOGETICS_HOSTS = [
 	"apologetics.paulpan.net",
 	"apologetics.panpaul.com",
 ] as const;
+export const BIOLOGY_HOSTS = [
+	"biology.paulpan.net",
+	"biology.panpaul.com",
+] as const;
+
 export const HISTORY_HOSTS = [
 	"history.paulpan.net",
 	"history.panpaul.com",
@@ -47,6 +52,7 @@ export const CANONICAL_APOLOGETICS_ORIGIN =
 export const CANONICAL_TRAVEL_ORIGIN = "https://travel.paulpan.net";
 export const CANONICAL_HISTORY_ORIGIN = "https://history.paulpan.net";
 export const CANONICAL_MATH_ORIGIN = "https://math.paulpan.net";
+export const CANONICAL_BIOLOGY_ORIGIN = "https://biology.paulpan.net";
 export const CANONICAL_LITERATURE_ORIGIN = "https://literature.paulpan.net";
 export const CANONICAL_ART_ORIGIN = "https://art.paulpan.net";
 
@@ -115,6 +121,16 @@ export function mathHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Biology subdomain paired with a main host. */
+export function biologyHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "biology.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "biology.panpaul.com";
+	return null;
+}
+
 /** Literature subdomain paired with a main host. */
 export function literatureHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -160,6 +176,8 @@ export interface MainSite {
 	historyHref: string;
 	/** Math origin paired with that domain. */
 	mathHref: string;
+	/** Biology origin paired with that domain. */
+	biologyHref: string;
 	/** Literature origin paired with that domain. */
 	literatureHref: string;
 	/** Art origin paired with that domain. */
@@ -185,6 +203,7 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "etch.panpaul.com" ||
 		h === "writing.panpaul.com" ||
 		h === "apologetics.panpaul.com" ||
+		h === "biology.panpaul.com" ||
 		h === "history.panpaul.com" ||
 		h === "travel.panpaul.com" ||
 		h === "math.panpaul.com" ||
@@ -201,6 +220,7 @@ export function mainSiteForHost(host: string): MainSite {
 		apologeticsHref: `https://apologetics.${domain}`,
 		historyHref: `https://history.${domain}`,
 		mathHref: `https://math.${domain}`,
+		biologyHref: `https://biology.${domain}`,
 		literatureHref: `https://literature.${domain}`,
 		artHref: `https://art.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
@@ -225,6 +245,10 @@ export function isWritingHost(host: string): boolean {
 
 export function isApologeticsHost(host: string): boolean {
 	return (APOLOGETICS_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isBiologyHost(host: string): boolean {
+	return (BIOLOGY_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isHistoryHost(host: string): boolean {
@@ -378,6 +402,11 @@ export function isArtServingHost(host: string): boolean {
  * apologetics, and art subdomains, plus local dev/previews.
  * Main hosts 404.
  */
+export function isBiologyServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isBiologyHost(h) || isDevServingHost(h);
+}
+
 export function isAuthServingHost(host: string): boolean {
 	const h = bareHost(host);
 	return (
@@ -387,6 +416,7 @@ export function isAuthServingHost(host: string): boolean {
 		isApologeticsHost(h) ||
 		isHistoryHost(h) ||
 		isMathHost(h) ||
+		isBiologyHost(h) ||
 		isLiteratureHost(h) ||
 		isArtHost(h) ||
 		isDevServingHost(h)
@@ -396,11 +426,12 @@ export function isAuthServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "history" | "math" | "literature" | "art" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "history" | "math" | "biology" | "literature" | "art" | null {
 	if (isMathHost(host)) return "math";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
 	if (isApologeticsHost(host)) return "apologetics";
+	if (isBiologyHost(host)) return "biology";
 	if (isHistoryHost(host)) return "history";
 	if (isLiteratureHost(host)) return "literature";
 	if (isArtHost(host)) return "art";
@@ -571,4 +602,18 @@ export function mathUnitHref(
 	unitId: string,
 ): string {
 	return `${mathSectionHref(host, sectionId)}/${unitId}`;
+}
+
+/**
+ * Biology hub route on dev/preview hosts, where `/` is the personal
+ * homepage. Real hosts never serve it: biology hosts have the hub
+ * at `/` and sections/units at `/<section>[/<unit>]` (dispatched in
+ * the [topic]/[lesson] segment by host); main/study/cooking/etch
+ * 404 every biology route.
+ */
+export const BIOLOGY_PREVIEW_HOME_ROUTE = "/biology";
+
+/** Link base for biology pages: `/` on biology hosts, `/biology` on previews. */
+export function biologyBaseHref(host: string): string {
+	return isBiologyHost(host) ? "/" : BIOLOGY_PREVIEW_HOME_ROUTE;
 }

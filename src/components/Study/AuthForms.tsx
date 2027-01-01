@@ -239,15 +239,7 @@ export function SignInForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?:
-    | 'study'
-    | 'cooking'
-    | 'etch'
-    | 'apologetics'
-    | 'history'
-    | 'math'
-    | 'literature'
-    | 'art'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'math' | 'biology' | 'literature' | 'art' | 'history'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -382,6 +374,8 @@ export function SignInForm({
             ? 'No account needed for Etch lessons — progress saves in this browser signed out; signing in syncs it across devices and hosts.'
             : surface === 'apologetics'
               ? 'No account needed to study apologetics — signing in only saves and syncs your progress.'
+              : surface === 'biology'
+                ? 'No account needed to study biology — signing in only saves and syncs your progress.'
               : surface === 'literature'
                 ? 'No account needed to read literature — signing in only saves and syncs your progress.'
               : surface === 'art'
@@ -401,15 +395,7 @@ export function SignUpForm({
 }: {
   turnstileSiteKey: string | null
   googleEnabled?: boolean
-  surface?:
-    | 'study'
-    | 'cooking'
-    | 'etch'
-    | 'apologetics'
-    | 'history'
-    | 'math'
-    | 'literature'
-    | 'art'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'math' | 'biology' | 'literature' | 'art' | 'history'
   next?: string
 }) {
   const [name, setName] = useState('')
@@ -699,15 +685,7 @@ interface SessionUser {
 export function AccountPanel({
   surface = 'study',
 }: {
-  surface?:
-    | 'study'
-    | 'cooking'
-    | 'etch'
-    | 'apologetics'
-    | 'history'
-    | 'math'
-    | 'literature'
-    | 'art'
+  surface?: 'study' | 'cooking' | 'etch' | 'apologetics' | 'math' | 'biology' | 'literature' | 'art' | 'history'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)

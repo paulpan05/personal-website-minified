@@ -12,10 +12,12 @@ import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
   apologeticsHomeHref,
-  artHomeHref,
+  biologyBaseHref,
   etchHomeHref,
   mathHomeHref,
   isApologeticsHost,
+  isBiologyHost,
+  artHomeHref,
   isArtHost,
   isCookingHost,
   isEtchHost,
@@ -205,6 +207,26 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Math' },
     }
   }
+  if (isBiologyHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Biology',
+      description:
+        'College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Biology',
+        description:
+          'College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Biology' },
+    }
+  }
   if (isLiteratureHost(host)) {
     const bare = host.split(':')[0]
     return {
@@ -316,6 +338,8 @@ export default async function RootLayout({
           historyHomeHref={historyHomeHref(host)}
           mathHost={isMathHost(host)}
           mathHomeHref={mathHomeHref(host)}
+          biologyHost={isBiologyHost(host)}
+          biologyHomeHref={biologyBaseHref(host)}
           literatureHost={isLiteratureHost(host)}
           literatureHomeHref={literatureHomeHref(host)}
           artHost={isArtHost(host)}

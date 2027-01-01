@@ -10,6 +10,7 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import { socialMetadata, surfaceManifest } from '@/lib/study/page-meta'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   etchHomeHref,
   historyHomeHref,
   artHomeHref,
@@ -62,6 +63,8 @@ export default async function Page({
                 ? 'Sign in to save and sync your apologetics progress. Units themselves need no account.'
                 : surface === 'math'
                   ? 'Math progress already saves in this browser signed out. Sign in to sync it across devices and hosts; you will be asked before this browser\'s progress is merged into your account. Units themselves need no account.'
+                : surface === 'biology'
+                  ? 'Sign in to save and sync your biology progress. Units themselves need no account.'
                 : surface === 'art'
                   ? 'Sign in to save and sync your art progress. Units themselves need no account.'
                   : 'Sign in to save and sync your progress. Studying itself needs no account.'}
@@ -72,11 +75,13 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'history'
-              ? historyHomeHref(host)
-              : surface === 'math'
-                ? mathHomeHref(host)
-                : surface === 'art'
+            : surface === 'biology'
+              ? biologyBaseHref(host)
+              : surface === 'history'
+                ? historyHomeHref(host)
+                : surface === 'math'
+                  ? mathHomeHref(host)
+                  : surface === 'art'
               ? artHomeHref(host)
               : '/'
       }
@@ -91,6 +96,8 @@ export default async function Page({
                 ? 'History'
                 : surface === 'math'
                 ? 'Math'
+              : surface === 'biology'
+                ? 'Biology'
               : surface === 'art'
                 ? 'Art'
                 : 'Study'
@@ -115,6 +122,11 @@ export default async function Page({
                 ? Boolean(
                     env.MATH_GOOGLE_CLIENT_ID &&
                       env.MATH_GOOGLE_CLIENT_SECRET,
+                  )
+              : surface === 'biology'
+                ? Boolean(
+                    env.BIOLOGY_GOOGLE_CLIENT_ID &&
+                      env.BIOLOGY_GOOGLE_CLIENT_SECRET,
                   )
               : surface === 'art'
                 ? Boolean(

@@ -4,6 +4,7 @@ import {
   isApologeticsServingHost,
   isArtServingHost,
   isAuthServingHost,
+  isBiologyServingHost,
   isCookingServingHost,
   isDevServingHost,
   isEtchServingHost,
@@ -78,6 +79,18 @@ export function apologeticsApiHostBlock(
   request: Request,
 ): Response | null {
   return apiHostBlock(request, isApologeticsServingHost)
+}
+
+/** 404 biology pages on non-biology hosts. */
+export async function assertBiologyHost(): Promise<void> {
+  if (!isBiologyServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for biology APIs on other hosts, else null. */
+export function biologyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isBiologyServingHost)
 }
 
 /** 404 history pages on non-history hosts. */
