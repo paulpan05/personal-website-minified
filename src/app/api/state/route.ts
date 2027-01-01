@@ -4,6 +4,7 @@ import {
   isBiologyServingHost,
   isArtServingHost,
   isEtchServingHost,
+  isGeographyServingHost,
   isHistoryServingHost,
   isMathServingHost,
   isLiteratureServingHost,
@@ -14,9 +15,10 @@ export const dynamic = 'force-dynamic'
 
 /**
  * Progress state serves study hosts (study sections), etch hosts
- * (big-ideas key only), apologetics hosts (apologetics key only),
- * and art hosts (art key only), scoped in the handler;
- * main/cooking hosts 404.
+ * (big-ideas key only), apologetics hosts (apologetics key
+ * only), geography hosts (geography key only), history hosts
+ * (history key only), and art hosts (art key only), scoped in
+ * the handler; main/cooking hosts 404.
  * Localhost/previews serve all, per existing convention.
  */
 function hostBlock(request: Request): Response | null {
@@ -24,6 +26,7 @@ function hostBlock(request: Request): Response | null {
   return isStudyServingHost(host) ||
     isEtchServingHost(host) ||
     isApologeticsServingHost(host) ||
+    isGeographyServingHost(host) ||
     isHistoryServingHost(host) ||
     isMathServingHost(host) ||
     isBiologyServingHost(host) ||

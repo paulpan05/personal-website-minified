@@ -11,6 +11,7 @@ import {
   apologeticsHomeHref,
   biologyBaseHref,
   etchHomeHref,
+  geographyHomeHref,
   historyHomeHref,
   artHomeHref,
   mathHomeHref,
@@ -54,15 +55,17 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'history'
-              ? historyHomeHref(host)
-              : surface === 'math'
-              ? mathHomeHref(host)
-            : surface === 'biology'
-              ? biologyBaseHref(host)
-            : surface === 'art'
-              ? artHomeHref(host)
-              : '/'
+            : surface === 'geography'
+              ? geographyHomeHref(host)
+              : surface === 'history'
+                ? historyHomeHref(host)
+                : surface === 'math'
+                  ? mathHomeHref(host)
+                  : surface === 'biology'
+                    ? biologyBaseHref(host)
+                    : surface === 'art'
+                      ? artHomeHref(host)
+                      : '/'
       }
       backLabel={
         cooking
@@ -71,15 +74,17 @@ export default async function Page({
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'history'
-                ? 'History'
-                : surface === 'math'
-                ? 'Math'
-              : surface === 'biology'
-                ? 'Biology'
-              : surface === 'art'
-                ? 'Art'
-                : 'Study'
+              : surface === 'geography'
+                ? 'Geography'
+                : surface === 'history'
+                  ? 'History'
+                  : surface === 'math'
+                    ? 'Math'
+                    : surface === 'biology'
+                      ? 'Biology'
+                      : surface === 'art'
+                        ? 'Art'
+                        : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -97,21 +102,27 @@ export default async function Page({
                   env.APOLOGETICS_GOOGLE_CLIENT_ID &&
                     env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
                 )
-              : surface === 'history'
+              : surface === 'geography'
                 ? Boolean(
-                    env.HISTORY_GOOGLE_CLIENT_ID &&
-                      env.HISTORY_GOOGLE_CLIENT_SECRET,
+                    env.GEOGRAPHY_GOOGLE_CLIENT_ID &&
+                      env.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
                   )
-                : surface === 'math'
-                ? Boolean(
-                    env.MATH_GOOGLE_CLIENT_ID &&
-                      env.MATH_GOOGLE_CLIENT_SECRET,
-                  )
-              : surface === 'art'
-                ? Boolean(
-                    env.ART_GOOGLE_CLIENT_ID && env.ART_GOOGLE_CLIENT_SECRET,
-                  )
-                : googleCredentialsForHost(host, env) !== null
+                : surface === 'history'
+                  ? Boolean(
+                      env.HISTORY_GOOGLE_CLIENT_ID &&
+                        env.HISTORY_GOOGLE_CLIENT_SECRET,
+                    )
+                  : surface === 'math'
+                    ? Boolean(
+                        env.MATH_GOOGLE_CLIENT_ID &&
+                          env.MATH_GOOGLE_CLIENT_SECRET,
+                      )
+                    : surface === 'art'
+                      ? Boolean(
+                          env.ART_GOOGLE_CLIENT_ID &&
+                            env.ART_GOOGLE_CLIENT_SECRET,
+                        )
+                      : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

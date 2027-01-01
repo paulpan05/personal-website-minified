@@ -149,6 +149,10 @@ export function getAuthEnv(): AuthEnv {
     APOLOGETICS_GOOGLE_CLIENT_SECRET: clean(
       process.env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
     ),
+    GEOGRAPHY_GOOGLE_CLIENT_ID: clean(process.env.GEOGRAPHY_GOOGLE_CLIENT_ID),
+    GEOGRAPHY_GOOGLE_CLIENT_SECRET: clean(
+      process.env.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
+    ),
     HISTORY_GOOGLE_CLIENT_ID: clean(process.env.HISTORY_GOOGLE_CLIENT_ID),
     HISTORY_GOOGLE_CLIENT_SECRET: clean(
       process.env.HISTORY_GOOGLE_CLIENT_SECRET,
@@ -196,6 +200,12 @@ export function getAuthEnv(): AuthEnv {
       APOLOGETICS_GOOGLE_CLIENT_SECRET:
         clean(cf.APOLOGETICS_GOOGLE_CLIENT_SECRET) ??
         fromProcess.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+      GEOGRAPHY_GOOGLE_CLIENT_ID:
+        clean(cf.GEOGRAPHY_GOOGLE_CLIENT_ID) ??
+        fromProcess.GEOGRAPHY_GOOGLE_CLIENT_ID,
+      GEOGRAPHY_GOOGLE_CLIENT_SECRET:
+        clean(cf.GEOGRAPHY_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
       HISTORY_GOOGLE_CLIENT_ID:
         clean(cf.HISTORY_GOOGLE_CLIENT_ID) ??
         fromProcess.HISTORY_GOOGLE_CLIENT_ID,
@@ -238,6 +248,8 @@ function appNameForHost(host: string): string {
       ? 'Etch'
       : surface === 'apologetics'
         ? 'Apologetics'
+        : surface === 'geography'
+          ? 'Geography'
         : surface === 'history'
           ? 'History'
         : surface === 'math'
@@ -262,6 +274,8 @@ function originForHost(host: string): string {
     h === 'etch.panpaul.com' ||
     h === 'apologetics.paulpan.net' ||
     h === 'apologetics.panpaul.com' ||
+    h === 'geography.paulpan.net' ||
+    h === 'geography.panpaul.com' ||
     h === 'history.paulpan.net' ||
     h === 'history.panpaul.com' ||
     h === 'math.paulpan.net' ||
@@ -367,6 +381,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://etch.panpaul.com',
       'https://apologetics.paulpan.net',
       'https://apologetics.panpaul.com',
+      'https://geography.paulpan.net',
+      'https://geography.panpaul.com',
       'https://history.paulpan.net',
       'https://history.panpaul.com',
       'https://math.paulpan.net',

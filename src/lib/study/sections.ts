@@ -276,6 +276,26 @@ export const APOLOGETICS_DEF = {
 } as const
 
 /**
+ * Geography: own product on geography.* hosts with Study format,
+ * NOT a Study-hub section — like Etch/Apologetics it is absent
+ * from NAV_ENTRIES and the hub. Assessment membership below lets
+ * it reuse /api/state topics/cards/quiz/settings/activity and
+ * local merge under the stable key `geography`.
+ */
+export const GEOGRAPHY_DEF = {
+  id: 'geography',
+  label: 'Geography',
+  navLabel: 'Geography',
+  // Geography home is the geography.* root; section/unit routes
+  // live under /geography/* on serving hosts. No study-host route.
+  route: '/',
+  navGroup: 'Geography',
+  blurb:
+    'College geography: physical, human, and regional geography plus GIS, cartography, remote sensing, and methods, with maps as core evidence.',
+} as const
+
+
+/**
  * Biology (Dec 31, 2026): separate Study-form college site on
  * biology.* hosts, NOT a Study-hub section — like Etch/Apologetics
  * it is absent from NAV_ENTRIES and the hub. Assessment membership
@@ -367,6 +387,7 @@ export type AssessmentSection =
   | typeof GPU_PLATFORMS_DEF.id
   | typeof BIG_IDEAS_DEF.id
   | typeof APOLOGETICS_DEF.id
+  | typeof GEOGRAPHY_DEF.id
   | typeof HISTORY_DEF.id
   | typeof MATH_DEF.id
   | typeof BIOLOGY_DEF.id
@@ -379,6 +400,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   GPU_PLATFORMS_DEF.id,
   BIG_IDEAS_DEF.id,
   APOLOGETICS_DEF.id,
+  GEOGRAPHY_DEF.id,
   HISTORY_DEF.id,
   MATH_DEF.id,
   BIOLOGY_DEF.id,
@@ -395,6 +417,7 @@ export function isAssessmentSection(
     value === GPU_PLATFORMS_DEF.id ||
     value === BIG_IDEAS_DEF.id ||
     value === APOLOGETICS_DEF.id ||
+    value === GEOGRAPHY_DEF.id ||
     value === HISTORY_DEF.id ||
     value === MATH_DEF.id ||
     value === BIOLOGY_DEF.id ||

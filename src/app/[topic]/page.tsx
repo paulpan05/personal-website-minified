@@ -12,7 +12,9 @@ import { surfaceNotFoundMetadata } from '@/components/NotFound/SurfaceNotFound'
 import {
   etchHomeHref,
   isBiologyHost,
+  isEtchHost,
   isEtchServingHost,
+  isGeographyHost,
   isMathHost,
   isWritingHost,
 } from '@/lib/study/hosts'
@@ -57,6 +59,9 @@ export async function generateMetadata({
   if (isWritingHost(host)) {
     const piece = findRenderablePiece(slug)
     return writingArticleMetadata(host, piece)
+  }
+  if (isGeographyHost(host) || isEtchHost(host)) {
+    return surfaceNotFoundMetadata(host)
   }
   // Main/study/cooking/apologetics hosts 404 this segment; the
   // metadata must name that surface, not Writing.

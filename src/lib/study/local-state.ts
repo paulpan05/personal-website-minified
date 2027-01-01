@@ -64,8 +64,8 @@ export function hasLocalProgress(): boolean {
   return false
 }
 
-export function clearLocalProgress(): void {
-  for (const section of ASSESSMENT_SECTIONS) {
+export function clearLocalProgress(sections?: readonly string[]): void {
+  for (const section of sections ?? ASSESSMENT_SECTIONS) {
     window.localStorage.removeItem(KEY_PREFIX + section)
   }
 }
@@ -233,8 +233,9 @@ export async function mergeLocalProgress(): Promise<string> {
   const body = (await res.json().catch(() => ({}))) as {
     error?: string
     merged?: number
+    mergedSections?: string[]
   }
   if (!res.ok) throw new Error(body.error ?? `merge failed: ${res.status}`)
-  clearLocalProgress()
+  clearLocalProgress(body.mergedSections)
   return `Merged ${body.merged ?? 0} local progress item(s) into your account.`
 }

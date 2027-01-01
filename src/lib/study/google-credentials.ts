@@ -5,6 +5,7 @@ import {
   isCookingHost,
   isDevServingHost,
   isEtchHost,
+  isGeographyHost,
   isHistoryHost,
   isMathHost,
   isLiteratureHost,
@@ -13,7 +14,8 @@ import {
 
 /**
  * Per-surface Google OAuth credentials. Each surface (Study Hub,
- * Cooking, Etch, Apologetics) has its own Google Cloud project so the consent
+ * Cooking, Etch, Apologetics, Geography, History, Math, Biology,
+ * Literature, Art) has its own Google Cloud project so the consent
  * screen shows that surface's name; credentials are never shared
  * across surfaces. A surface's Google SSO stays inert (no provider,
  * no button) until BOTH of its secrets are set, so deploys are safe
@@ -33,6 +35,9 @@ export interface GoogleCredentialsEnv {
   /** Apologetics project. */
   APOLOGETICS_GOOGLE_CLIENT_ID?: string
   APOLOGETICS_GOOGLE_CLIENT_SECRET?: string
+  /** Geography project (own project; inert until both set). */
+  GEOGRAPHY_GOOGLE_CLIENT_ID?: string
+  GEOGRAPHY_GOOGLE_CLIENT_SECRET?: string
   /** History project (inert until both are set). */
   HISTORY_GOOGLE_CLIENT_ID?: string
   HISTORY_GOOGLE_CLIENT_SECRET?: string
@@ -66,8 +71,12 @@ function pair(
  * The Google credentials for a request host, or null when Google
  * SSO is off there: cooking hosts use only COOKING_GOOGLE_*, etch
  * hosts only ETCH_GOOGLE_*, apologetics hosts only
- * APOLOGETICS_GOOGLE_*, art hosts only ART_GOOGLE_*, study hosts
- * GOOGLE_*. Dev-serving hosts
+ * APOLOGETICS_GOOGLE_*, geography hosts only
+ * GEOGRAPHY_GOOGLE_*, history hosts only HISTORY_GOOGLE_*,
+ * math hosts only MATH_GOOGLE_*, biology hosts only
+ * BIOLOGY_GOOGLE_*, literature hosts only
+ * LITERATURE_GOOGLE_*, art hosts only ART_GOOGLE_*, study
+ * hosts GOOGLE_*. Dev-serving hosts
  * (localhost, Workers previews) keep the historical GOOGLE_*
  * behavior. Anything else (main hosts, unknown hosts) gets none.
  */
@@ -85,6 +94,12 @@ export function googleCredentialsForHost(
     return pair(
       env.APOLOGETICS_GOOGLE_CLIENT_ID,
       env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+    )
+  }
+  if (isGeographyHost(host)) {
+    return pair(
+      env.GEOGRAPHY_GOOGLE_CLIENT_ID,
+      env.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
     )
   }
   if (isHistoryHost(host)) {

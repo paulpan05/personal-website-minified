@@ -1,4 +1,5 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
+import { parseGeographyLectureKey } from '@/lib/geography/lecture'
 import { parseBiologyLectureKey } from '@/lib/biology/lecture'
 import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
 import { parseHistoryLectureKey } from '@/lib/history/lecture'
@@ -6,6 +7,7 @@ import { parseMathLectureKey } from '@/lib/math/lecture'
 import { parseArtLectureKey } from '@/lib/art/lecture'
 import {
   apologeticsApiHostBlock,
+  geographyApiHostBlock,
   biologyApiHostBlock,
   historyApiHostBlock,
   literatureApiHostBlock,
@@ -28,6 +30,7 @@ export const dynamic = 'force-dynamic'
  * GET /api/media-token?scope=library:<family>:<language>
  * GET /api/media-token?scope=gpu-platform:<family>:<platform>
  * GET /api/media-token?scope=apologetics:<unit>  (apologetics hosts)
+ * GET /api/media-token?scope=geography:<unit>  (geography hosts)
  * GET /api/media-token?scope=history:<unit>  (history hosts)
  * GET /api/media-token?scope=math:<section>:<unit>  (math hosts)
  * GET /api/media-token?scope=biology:<section>:<unit>  (biology hosts)
@@ -80,6 +83,15 @@ function scopeDir(scope: string): string | null {
       ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
       : null
   }
+  if (parts[0] === 'geography') {
+    if (parts.length !== 2) return null
+    const parsed =
+      parseGeographyLectureKey(parts[1], 'short.mp4') ??
+      parseGeographyLectureKey(parts[1], 'deep.mp4')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
   if (parts.length !== 3) return null
   const [kind, a, b] = parts
   if (kind === 'biology') {
@@ -110,17 +122,19 @@ export async function GET(request: Request): Promise<Response> {
   // study media tokens only on study hosts. Dev/preview serves both.
   const block = scope.startsWith('apologetics:')
     ? apologeticsApiHostBlock(request)
-    : scope.startsWith('history:')
-      ? historyApiHostBlock(request)
-    : scope.startsWith('math:')
-      ? mathApiHostBlock(request)
-    : scope.startsWith('biology:')
-      ? biologyApiHostBlock(request)
-    : scope.startsWith('literature:')
-      ? literatureApiHostBlock(request)
-    : scope.startsWith('art:')
-      ? artApiHostBlock(request)
-      : studyApiHostBlock(request)
+    : scope.startsWith('geography:')
+      ? geographyApiHostBlock(request)
+      : scope.startsWith('history:')
+        ? historyApiHostBlock(request)
+        : scope.startsWith('math:')
+          ? mathApiHostBlock(request)
+          : scope.startsWith('biology:')
+            ? biologyApiHostBlock(request)
+            : scope.startsWith('literature:')
+              ? literatureApiHostBlock(request)
+              : scope.startsWith('art:')
+                ? artApiHostBlock(request)
+                : studyApiHostBlock(request)
   if (block) return block
   if (rateLimited(request)) {
     return Response.json({ error: 'rate limited' }, { status: 429 })

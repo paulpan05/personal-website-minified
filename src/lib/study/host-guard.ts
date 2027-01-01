@@ -8,6 +8,7 @@ import {
   isCookingServingHost,
   isDevServingHost,
   isEtchServingHost,
+  isGeographyServingHost,
   isHistoryServingHost,
   isMathServingHost,
   isLiteratureServingHost,
@@ -79,6 +80,18 @@ export function apologeticsApiHostBlock(
   request: Request,
 ): Response | null {
   return apiHostBlock(request, isApologeticsServingHost)
+}
+
+/** 404 geography pages on non-geography hosts. */
+export async function assertGeographyHost(): Promise<void> {
+  if (!isGeographyServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for geography APIs on other hosts, else null. */
+export function geographyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isGeographyServingHost)
 }
 
 /** 404 biology pages on non-biology hosts. */

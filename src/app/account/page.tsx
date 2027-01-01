@@ -8,6 +8,7 @@ import {
   apologeticsHomeHref,
   biologyBaseHref,
   etchHomeHref,
+  geographyHomeHref,
   artHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
@@ -44,13 +45,15 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'math'
-              ? mathHomeHref(host)
-              : surface === 'biology'
-                ? biologyBaseHref(host)
-            : surface === 'art'
-              ? artHomeHref(host)
-              : '/'
+            : surface === 'geography'
+              ? geographyHomeHref(host)
+              : surface === 'math'
+                ? mathHomeHref(host)
+                : surface === 'biology'
+                  ? biologyBaseHref(host)
+                  : surface === 'art'
+                    ? artHomeHref(host)
+                    : '/'
       }
       backLabel={
         cooking
@@ -59,13 +62,15 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'math'
-                ? 'Math'
-                : surface === 'biology'
-                  ? 'Biology'
-              : surface === 'art'
-                ? 'Art'
-                : 'Study'
+              : surface === 'geography'
+                ? 'Geography'
+                : surface === 'math'
+                  ? 'Math'
+                  : surface === 'biology'
+                    ? 'Biology'
+                    : surface === 'art'
+                      ? 'Art'
+                      : 'Study'
       }
       mergePrompt={!cooking}
     >
