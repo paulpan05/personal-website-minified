@@ -395,7 +395,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -1015,7 +1015,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -1283,7 +1283,7 @@
     },
     {
      "heading": "China: state capacity at continental scale",
-     "body": "China's network, built from the late 2000s, reached 47,803 km of high-speed lines in operation at 31 December 2024 in the UIC High-Speed Atlas 2025, far ahead of Spain (3,993 km), Japan (3,272 km), France (2,760 km) and Germany (1,941 km) in the same table; a comparison with the whole rest of the world needs the full country table, not these five, connecting Beijing, Shanghai, Guangzhou, Chengdu, Wuhan, and most provincial capitals. Construction drew on state land assembly, domestic manufacturing, and large-scale borrowing by the railway corporation, whose debt sustainability is debated by analysts. Stations were often built on urban edges, sometimes far from centres, weakening door-to-door advantage and spawning new districts of uneven success. Ridership is enormous in aggregate and strong on eastern corridors, thinner on some western lines built partly for regional integration. The case separates engineering delivery, which was rapid, from financial and land-use outcomes, which vary sharply by corridor.",
+     "body": "China's network, built from the late 2000s, reached 47,803 km of high-speed lines in operation at 31 December 2024 in the UIC High-Speed Atlas 2025, far ahead of Spain (3,993 km), Japan (3,272 km), France (2,760 km) and Germany (1,941 km) in the same table; a comparison with the whole rest of the world needs the full country table, not only these five countries. The Chinese network connects Beijing, Shanghai, Guangzhou, Chengdu, Wuhan, and most provincial capitals. Construction drew on state land assembly, domestic manufacturing, and large-scale borrowing by the railway corporation, whose debt sustainability is debated by analysts. Stations were often built on urban edges, sometimes far from centres, weakening door-to-door advantage and spawning new districts of uneven success. Ridership is enormous in aggregate and strong on eastern corridors, thinner on some western lines built partly for regional integration. The case separates engineering delivery, which was rapid, from financial and land-use outcomes, which vary sharply by corridor.",
      "sourceRefs": [
       "rodrigue2024",
       "worldbank2019",
@@ -1678,7 +1678,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2300,7 +2300,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2707,7 +2707,7 @@
       "naturalearth"
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Equal-width schematic corridor diagram; width does not encode freight volume. Named pairs: Kenya → Uganda; Uganda → Rwanda; Ethiopia → Djibouti; China → Kazakhstan; Kazakhstan → Germany. The Kazakhstan–Germany pair names an endpoint corridor only and does not specify a Russia or Caspian routing. Equal schematic boxes: box size encodes no magnitude.",
+     "altText": "Equal-width schematic corridor diagram; width does not encode freight volume. Named pairs: Kenya → Uganda; Uganda → Rwanda; Ethiopia → Djibouti; China → Kazakhstan; Kazakhstan → Germany. The Kazakhstan–Germany pair names an endpoint corridor only and does not specify a Russia or Caspian routing. Equal-width schematic arcs encode no magnitude.",
      "chartData": [
       {
        "label": "Kenya → Uganda",
@@ -2964,7 +2964,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -4235,7 +4235,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {

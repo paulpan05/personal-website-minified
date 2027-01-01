@@ -8,7 +8,7 @@ import type { GeographySectionMeta } from './types'
 
 export const GEOGRAPHY_CONTENT_PIN: ContentPin = {
  "surface": "geography",
- "version": "3cd24a21cb10935f",
+ "version": "13475785c8fe9810",
  "counts": {
   "sections": 28,
   "units": 202,
@@ -17,143 +17,143 @@ export const GEOGRAPHY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "africa": {
-   "sha256": "713b313e2595caa70ce84b78533f471f390ef6260ace5b4063ce7472d2654dbb",
-   "bytes": 515495,
+   "sha256": "ec971bd473c8cb259523f8b2bd3e66c2eab59aa3c3fa035d70dbda1274f97725",
+   "bytes": 513410,
    "units": 12
   },
   "americas": {
-   "sha256": "11d656932f28ce5f06a37bea1cebec82b1ade201d3be7c0b33de20bc7081a04c",
-   "bytes": 355170,
+   "sha256": "0884857b01f4b517cb6964af1c884b70a44e25bf66793770a83093e4383c9899",
+   "bytes": 353589,
    "units": 8
   },
   "asia": {
-   "sha256": "0457b59004438f217b577fbedefed7654ccbd832bcdddfa3870c4d358b10c4c9",
-   "bytes": 636786,
+   "sha256": "179ad937f00d0cb5e71edcbb2128ccb34f413438841bb382da99e83f2abcdd17",
+   "bytes": 638057,
    "units": 15
   },
   "atmosphere-climate": {
-   "sha256": "9a0cb8310953e57f5c9ce378801b00a58243b016d81a2f11f17c4c3601cff5da",
-   "bytes": 292949,
+   "sha256": "eba1c5ab3add53be1a6fbd788eb6af930561bb991105b717370eb90f3c473dfa",
+   "bytes": 295029,
    "units": 9
   },
   "cartography": {
-   "sha256": "acba2c2a17daf0d21a68eb428c46e9376ad8c01e4bc113bbaec3b3ccda749ba3",
-   "bytes": 260627,
+   "sha256": "45819ed3a726817dfbb3dc66080d1da9c9ac25be70f04192b40b02572b196306",
+   "bytes": 262015,
    "units": 7
   },
   "climate-change": {
-   "sha256": "0e0c301d44e24a2238bdef4e42b1fe07a301775cb0d9aa7cffddf44083603e89",
-   "bytes": 247561,
+   "sha256": "4c84232dc4c50386953827aaab5e3c00ea0e9316a853cd70c5ce0b54b12d97f8",
+   "bytes": 245341,
    "units": 7
   },
   "cultural-place": {
-   "sha256": "1f48c30a3a9d98dc877048465d419993b0720dfd41331ef114ed45492d129892",
-   "bytes": 299263,
+   "sha256": "6a839defba6b85269812ccd24844c02411867e45ad90e84864fa1c95234d65ae",
+   "bytes": 300785,
    "units": 7
   },
   "development-globalization": {
-   "sha256": "5bc713688221895fd882eb2a6220f5d21f561390cb50beeb148777e83f1403b6",
-   "bytes": 297979,
+   "sha256": "554f8ddae0da29edfd766c16bb996e1c51a436f5672cb2f89ce0a052db02319e",
+   "bytes": 298834,
    "units": 7
   },
   "economic-food": {
-   "sha256": "6041465a5a94d6fc23325d317e6a626a62238a10b0d0e695e239929a618a05a2",
-   "bytes": 373469,
+   "sha256": "e4f84e76e71e3801fae05baebb4bcfd519ff2580483a7fe0b7e177ec7c573012",
+   "bytes": 374681,
    "units": 9
   },
   "europe": {
-   "sha256": "fd7af99df7a10ae3ad1059c066ba3c30e236f1f7042b73718bd53e8b6e463a11",
-   "bytes": 321973,
+   "sha256": "ae04dec33c5dd93fdac1377eb212bd78ddff59780587ec0a81ea02e3ece135f1",
+   "bytes": 320791,
    "units": 7
   },
   "fieldwork-capstone": {
-   "sha256": "493d2c82dbe10a47002111f4710dafb37426cf5c38bf5103814a2a468249072b",
-   "bytes": 264790,
+   "sha256": "ca98d5107a4e1df1364102d0eda69826eee8fc67599d3b924e653ff224a802dd",
+   "bytes": 266202,
    "units": 6
   },
   "foundations-thought": {
-   "sha256": "8eb43e4bd5bf887bdad7e306f424c58d9bd8660abb1e3904ba31c44512cc94bf",
-   "bytes": 241653,
+   "sha256": "2e894d7a735a54d2288dda0b678404912e8219d7d91b763d1f8a6984bbde341a",
+   "bytes": 244117,
    "units": 6
   },
   "geomorphology": {
-   "sha256": "d226ad267cebfe342401ad0c20a6a21b3d4c57494000a56acff76e2e22db88c0",
-   "bytes": 287072,
+   "sha256": "fcf143444cf0a738af8d914de53aa728aaa806011614f669345707967f870984",
+   "bytes": 289779,
    "units": 8
   },
   "gis-spatial-data": {
-   "sha256": "e16d5179dcc3213acfe337e105d63badd0bba71b561a885f95764fdd0f25fbb1",
-   "bytes": 294292,
+   "sha256": "dbd226e55dd5cf63da21bec0cda5f01a80a6414dbfb16d06cc48cc57aea3b6be",
+   "bytes": 296639,
    "units": 8
   },
   "hazards-risk": {
-   "sha256": "604aec5c9b3b96f299c3b6f190d6dc47e413746860ecef074a16ac5a64dd67c4",
-   "bytes": 215507,
+   "sha256": "8dd0e835f481150f24e5cee3fd3a950a8e35041698bce317e6099270e1820d0f",
+   "bytes": 217998,
    "units": 6
   },
   "health-geography": {
-   "sha256": "95f79946fd9afce0eeef9bc620e4f6c33394cec2de3c7fb47465b2f988512fb9",
-   "bytes": 275306,
+   "sha256": "73f75e7f63c57a775ee3664ed5b3958e728325e6ee90a736c738f69c5e4a3128",
+   "bytes": 276537,
    "units": 6
   },
   "hydrology-water": {
-   "sha256": "ec81e85739b6e0ec5292eeaadfe20ccfd92a888fbcee0dc6f41576a640d82195",
-   "bytes": 254788,
+   "sha256": "38c2274fa587441b9b633166edba70dbf28bf82296014c6ad3a27720c848ea4c",
+   "bytes": 256547,
    "units": 7
   },
   "oceania": {
-   "sha256": "a035209146127463e1fa081180aed08e4cd47a85d644dae1e156fa96e237fcfa",
-   "bytes": 193195,
+   "sha256": "8366146bc35732c3a2ba602a881cb4e86f54fc9baf1d2c6b4c118b5269ed7501",
+   "bytes": 192038,
    "units": 4
   },
   "oceans-coasts-cryosphere": {
-   "sha256": "318c4f1082201a7b87598f44c892c7743b061a497ab8ad69fd648fa3c4694e7c",
-   "bytes": 246895,
+   "sha256": "5780e37cf7b3ddcf6f5eb8e7c543c553b415569c300a230faa1ef37ba63e3f11",
+   "bytes": 248503,
    "units": 7
   },
   "oceans-polar": {
-   "sha256": "93380c5507886eec87ea0cdb0793781ee096f090e10bfa2bf80b0b68bd1509bf",
-   "bytes": 97702,
+   "sha256": "99d12fc55177bcc2ffae8b20c84efa24910e7fd8f8b3949fc6ec2b0855795ba4",
+   "bytes": 95128,
    "units": 2
   },
   "political-borders": {
-   "sha256": "8d2599c6f993fe9c8cdcc37fba11b95913cd6b65f61d8d50b30ea78146d70b2d",
-   "bytes": 266002,
+   "sha256": "7f924f10152cf142cc3704c1141aa2ba703277e7c9784050fbceab6949ee9ac8",
+   "bytes": 266751,
    "units": 7
   },
   "population-migration": {
-   "sha256": "3d0e3878fe0b561626d89b5d941e8a437dc9ca5e8cb1f4febd119c1408ab4edc",
-   "bytes": 309130,
+   "sha256": "240b8558bb296db8f0aec3d900878e6bb13a78293bc7e6fdd2b23398dcf71151",
+   "bytes": 314543,
    "units": 8
   },
   "regional-framing": {
-   "sha256": "9ba9b11155a82340bd2666f657845b58bbcdfd29901486722de57140a3807999",
-   "bytes": 87090,
+   "sha256": "5666addd77522910f3fe79bc51a642103c4756de09e0c52cdc726c6404017abc",
+   "bytes": 87171,
    "units": 2
   },
   "remote-sensing": {
-   "sha256": "1bfaee80a02afeffddd6d56b4d3f90dbd496387d94a7ea563f6c19fc3aeaca59",
-   "bytes": 203508,
+   "sha256": "4d30c815961c91255236836259222ca9ef8af9cebf606baabb20cc29aa9e1aec",
+   "bytes": 204191,
    "units": 6
   },
   "soils-biogeography": {
-   "sha256": "623912955d9d1c27c7b134464e72cc09f57498acc6251362f9cf0f40987aff89",
-   "bytes": 259274,
+   "sha256": "11fa10cd4c0554646a96b4f945d485e31792a27ff64ba562ca95e9e8a29cc5a9",
+   "bytes": 262260,
    "units": 8
   },
   "spatial-statistics": {
-   "sha256": "ac56958a590d46d19b5ab92b50475f3887f1d52716670acbcddc6bea46a7dcd8",
-   "bytes": 277794,
+   "sha256": "dc18fcf3a5cf9ec69275175cd8acae439aa65f2f153736be166fba89ae88eda2",
+   "bytes": 281528,
    "units": 7
   },
   "transport-mobility": {
-   "sha256": "4a3a5b2b95503cd28a768c414beef1b1b83c4de28ee43898220dfd5bf5f51c1b",
-   "bytes": 265720,
+   "sha256": "40c60aa7ebfa8a034a05af256a8e9db46a00023d41f2bdfe4fe10b172cee8890",
+   "bytes": 266317,
    "units": 7
   },
   "urban-housing": {
-   "sha256": "f0e37c07c5c1987746e71df0afa092f0a873fbd136b7c7016c6704f1b9562a3c",
-   "bytes": 320609,
+   "sha256": "46e04bbf0f40793f24226f2f4d18448fd6129a71701da2023853bf33dd6cf043",
+   "bytes": 323148,
    "units": 9
   },
   "map-data": {
@@ -527,7 +527,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": true,
     "hoursNormal": 4.5,
     "hoursAccelerated": 2.9,
-    "entryLead": "Two public satellite programmes supply most of the imagery geographers actually use, and both are free",
+    "entryLead": "Two public satellite programmes supply imagery widely used in geographic work, and both are free",
     "cards": 8,
     "quiz": 8,
     "practice": 2,
@@ -834,7 +834,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": true,
     "hoursNormal": 4,
     "hoursAccelerated": 2.6,
-    "entryLead": "Winds are air moving from high pressure toward low pressure, bent by Earth's rotation",
+    "entryLead": "Wind is air set in motion by pressure differences and then deflected by Earth's rotation and slowed by friction, so it rarely blows straight from high to low pressure",
     "cards": 9,
     "quiz": 7,
     "practice": 2,
@@ -1681,7 +1681,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": false,
     "hoursNormal": 4,
     "hoursAccelerated": 0,
-    "entryLead": "At the end of 2024, 123.2 million people were forcibly displaced by persecution, conflict, violence and serious public disorder, according to UNHCR at end-2024 — about one in 67 people on Earth at that date",
+    "entryLead": "At the end of 2024, 123.2 million people were forcibly displaced by persecution, conflict, violence and serious public disorder, — about one in 67 people on Earth at that date",
     "cards": 10,
     "quiz": 8,
     "practice": 3,
@@ -1695,7 +1695,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": false,
     "hoursNormal": 4,
     "hoursAccelerated": 0,
-    "entryLead": "Will world population peak this century? UN DESA's 2024 medium projection says yes: from 8.2 billion in 2024 to about 10.3 billion in the mid-2080s, then a slow decline to about 10.2 billion by 2100, with an 80 percent probability of peaking within the century",
+    "entryLead": "Will world population peak this century? UN DESA’s 2024 medium variant says yes: from 8.2 billion in 2024 to about 10.3 billion in the mid-2080s, then a slow decline to about 10.2 billion by 2100",
     "cards": 10,
     "quiz": 8,
     "practice": 3,

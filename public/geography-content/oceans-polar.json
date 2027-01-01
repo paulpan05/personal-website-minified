@@ -33,7 +33,7 @@
     },
     {
      "heading": "Shipping routes and attributed sovereignty positions",
-     "body": "Retreating ice lengthens navigable seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's Arctic Archipelago, though ice, darkness, shallow channels, few ports and rescue capacity still constrain traffic, and most voyages remain destinational — serving mines and communities — rather than trans-Arctic container shipping. Positions differ and are attributed here as held: Canada states the Northwest Passage waters are its internal waters; the United States states it is an international strait. Russia regulates the Northern Sea Route as a national transport artery with icebreaker escort and permits; other states question aspects of that regime under the law of the sea. The 2022 Canada–Denmark agreement divided Hans Island (Tartupaluk) between Nunavut and Greenland, resolving that land boundary.\n\nCooperation changed after 2022: Arctic Council official meetings paused in March 2022 after Russia’s full-scale invasion of Ukraine; working-group meetings resumed virtually in 2024 with all eight Arctic states and Permanent Participants, while political-level cooperation remained disrupted. The chair passed from Norway to the Kingdom of Denmark for 2025–2027 with Greenland in a leading role. In 2025 the President of the United States repeatedly stated that the United States should acquire or control Greenland; the governments of Greenland and Denmark rejected acquisition and stated that Greenland's future is decided by Greenlanders. Neither position is adopted here. Hans Island (Tartupaluk) lies in the Nares Strait between Ellesmere Island, Canada, and Greenland; Canada and Denmark agreed a maritime boundary through the island in 2022.",
+     "body": "Retreating ice lengthens navigable seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's Arctic Archipelago, though ice, darkness, shallow channels, few ports and rescue capacity still constrain traffic, and most voyages remain destinational — serving mines and communities — rather than trans-Arctic container shipping. Positions differ and are attributed here as held: Canada states the Northwest Passage waters are its internal waters; the United States states it is an international strait. Russia regulates the Northern Sea Route as a national transport artery with icebreaker escort and permits; other states question aspects of that regime under the law of the sea. The 2022 Canada–Denmark agreement divided Hans Island (Tartupaluk) between Nunavut and Greenland, resolving that land boundary.\n\nCooperation changed after 2022: Arctic Council official meetings paused in March 2022 after Russia’s full-scale invasion of Ukraine; working-group meetings resumed virtually in 2024 with all eight Arctic states and Permanent Participants, while political-level cooperation remained disrupted. The chair passed from Norway to the Kingdom of Denmark for 2025–2027 with Greenland in a leading role. In 2025 the President of the United States repeatedly stated that the United States should acquire or control Greenland; the governments of Greenland and Denmark rejected acquisition and stated that Greenland's future is decided by Greenlanders. Neither position is adopted here. Hans Island (Tartupaluk) lies in the Nares Strait between Ellesmere Island, Canada, and Greenland; the 2022 agreement also delimited the maritime boundary in the surrounding waters.",
      "sourceRefs": [
       "arctic-council",
       "arctic-council-pause",
@@ -139,7 +139,7 @@
    "maps": [
     {
      "id": "arctic-homelands-states",
-     "title": "Arctic states: Arctic population — single labelled value, no comparison series (locator and chart)",
+     "title": "Arctic states: Arctic population stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Canada",
@@ -151,21 +151,14 @@
       "Finland",
       "Iceland"
      ],
-     "chartData": [
-      {
-       "label": "Arctic population (approx.)",
-       "value": 4,
-       "unit": "million people (common definition)",
-       "sourceRef": "arctic-council"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. Charted values are Arctic population (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: An ocean ringed by Indigenous homelands and eight states; development and routes sit inside those homelands.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: An ocean ringed by Indigenous homelands and eight states; development and routes sit inside those homelands.",
      "sourceRef": "arctic-council",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Arctic Council, member states, Permanent Participants and chairmanship pages. Stated values in chart note: National Snow and Ice Data Center (NSIDC) (2024) Arctic Sea Ice News and Analysis; sea-ice index.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Arctic Council, member states, Permanent Participants and chairmanship pages. Stated values in chart note: National Snow and Ice Data Center (NSIDC) (2024) Arctic Sea Ice News and Analysis; sea-ice index.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (arctic-council): values cited as facts with attribution; Data (nsidc-sea-ice): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Arctic Council, member states, Permanent Participants and chairmanship pages; National Snow and Ice Data Center (NSIDC) (2024) Arctic Sea Ice News and Analysis; sea-ice index. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "North Pole azimuthal equal-area",
-     "normalization": "Population depends on Arctic definition used; ice trend is September extent. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only. The Arctic population value is an approximate order of magnitude only: the geographical boundary and observation year behind the common definition are not identified in the cited record, and the study text gives several Arctic definitions.",
+     "normalization": "Population depends on Arctic definition used; ice trend is September extent. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted. The Arctic population value is an approximate order of magnitude only: the geographical boundary and observation year behind the common definition are not identified in the cited record, and the study text gives several Arctic definitions.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -184,12 +177,12 @@
       "Finland": "Finland",
       "Iceland": "Iceland"
      },
-     "altText": "Arctic states: Arctic population — single labelled value, no comparison series (locator and chart). Highlighted: Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. Chart values — Arctic population (approx.) 4 million people (common definition). Claim: Highlighted places are locators only: Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. Charted values are Arctic population (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: An ocean ringed by Indigenous homelands and eight states; development and routes sit inside those homelands. Chart note: Also stated (not plotted on the chart scale): September sea-ice decline (approx.) 13 percent per decade, satellite record (source: nsidc-sea-ice). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): September sea-ice decline (approx.) 13 percent per decade, satellite record (source: nsidc-sea-ice)."
+     "altText": "Arctic states: Arctic population stated value (locator). Highlighted: Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. Stated values — Arctic population (approx.) 4 million people (common definition) (source: arctic-council). Claim: Highlighted places are locators only: Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: An ocean ringed by Indigenous homelands and eight states; development and routes sit inside those homelands. Stated values (not plotted): Arctic population (approx.) 4 million people (common definition) (source: arctic-council). Also stated: September sea-ice decline (approx.) 13 percent per decade, satellite record (source: nsidc-sea-ice). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Arctic population (approx.) 4 million people (common definition) (source: arctic-council). Also stated: September sea-ice decline (approx.) 13 percent per decade, satellite record (source: nsidc-sea-ice)."
     },
     {
      "id": "arctic-routes-shelf",
-     "title": "Arctic states: Northern Sea Route length, single labelled value (locator and chart)",
+     "title": "Arctic states: Northern Sea Route length stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Canada",
@@ -198,21 +191,14 @@
       "Norway",
       "United States of America"
      ],
-     "chartData": [
-      {
-       "label": "Northern Sea Route length (approx.)",
-       "value": 5600,
-       "unit": "km along Russian coast",
-       "sourceRef": "nijman-2020"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. Charted values are Northern Sea Route length (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Charted values are Northern Sea Route length (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Route and shelf-submission positions are described in prose; no route paths or shelf-submission geometry are drawn, and the chart states the single labelled Northern Sea Route length.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars.",
      "sourceRef": "nijman-2020",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "North Pole azimuthal equal-area",
-     "normalization": "Route length is an approximate along-coast distance for the Northern Sea Route only; no Panama Canal comparator is charted, because a coastal shipping route and a canal are different functions, and no shipping volumes, route widths or shelf areas are plotted. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Route length is an approximate along-coast distance for the Northern Sea Route only; no Panama Canal comparator is charted, because a coastal shipping route and a canal are different functions, and no shipping volumes, route widths or shelf areas are plotted. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -227,7 +213,8 @@
       "Norway": "Norway",
       "United States of America": "United States"
      },
-     "altText": "Arctic states: Northern Sea Route length, single labelled value (locator and chart). Highlighted: Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. Chart values — Northern Sea Route length (approx.) 5600 km along Russian coast. Claim: Highlighted places are locators only: Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. Charted values are Northern Sea Route length (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Charted values are Northern Sea Route length (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Route and shelf-submission positions are described in prose; no route paths or shelf-submission geometry are drawn, and the chart states the single labelled Northern Sea Route length. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Arctic states: Northern Sea Route length stated value (locator). Highlighted: Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. Stated values — Northern Sea Route length (approx.) 5600 km along Russian coast (source: nijman-2020). Claim: Highlighted places are locators only: Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Stated values (not plotted): Northern Sea Route length (approx.) 5600 km along Russian coast (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Northern Sea Route length (approx.) 5600 km along Russian coast (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -464,7 +451,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -514,7 +501,7 @@
      "id": "greenland-statements-2025",
      "citation": "Government of Greenland and Government of Denmark statements on Greenland's future (2025); statements by the President of the United States on acquiring Greenland (2025).",
      "locator": "Acquisition statements and Greenlandic/Danish rejection, as stated by each holder",
-     "vintage": "Statements in 2025; no specific dated statement is cited in this record"
+     "vintage": "Statements in 2025"
     },
     {
      "id": "canada-denmark-hans-2022",
@@ -526,7 +513,7 @@
      "id": "canada-us-northwest-passage",
      "citation": "Government of Canada and United States Department of State, stated positions on the Northwest Passage.",
      "locator": "Canada states the waters of its Arctic archipelago, including the Northwest Passage, are internal waters; the United States regards the passage as an international strait.",
-     "vintage": "Positions as stated by each government; no dated document is cited in this record"
+     "vintage": "Positions as stated by each government"
     }
    ],
    "lecture": {
@@ -712,7 +699,7 @@
     },
     {
      "heading": "Treaty geography: prior claim positions preserved",
-     "body": "Argentina, Australia, Chile, France, New Zealand, Norway and the United Kingdom made territorial claims between 1908 and 1943, some overlapping on the Peninsula. The Antarctic Treaty, signed in 1959 and in force from 1961, applies south of 60°S: Antarctica is to be used for peaceful purposes, scientific investigation is free, inspections are permitted, and Article IV provides that nothing in the treaty is a renunciation, recognition or denial of any party's position on territorial sovereignty, that no act while the treaty is in force creates a basis for a claim, and that no new or enlarged claim may be asserted while it is in force. The 1991 Protocol on Environmental Protection (Madrid Protocol, in force 1998) prohibits mineral-resource activities other than scientific research and designates Antarctica a natural reserve devoted to peace and science. Consultative parties — those conducting substantial research — decide by consensus.",
+     "body": "Argentina, Australia, Chile, France, New Zealand, Norway and the United Kingdom made territorial claims between 1908 and 1943, some overlapping on the Peninsula. The Antarctic Treaty, signed in 1959 and in force from 1961, applies south of 60°S: Antarctica is to be used for peaceful purposes, scientific investigation is free, inspections are permitted, and Article IV provides that nothing in the treaty is a renunciation, recognition or denial of any party's position on territorial sovereignty, that no act while the treaty is in force creates a basis for a claim, and that no new or enlarged claim may be asserted while it is in force. The 1991 Protocol on Environmental Protection (Madrid Protocol, in force 1998) prohibits mineral-resource activities other than scientific research and designates Antarctica a natural reserve devoted to peace and science. Consultative parties — the original signatories and acceding parties conducting substantial research — decide by consensus.",
      "sourceRefs": [
       "ats-secretariat",
       "nijman-2020"
@@ -805,26 +792,19 @@
    "maps": [
     {
      "id": "antarctica-stations-claims",
-     "title": "Antarctica: ice sheet area, single labelled value (locator and chart)",
+     "title": "Antarctica: ice sheet area stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Antarctica"
      ],
-     "chartData": [
-      {
-       "label": "Ice sheet area (approx.)",
-       "value": 14,
-       "unit": "million km2",
-       "sourceRef": "imbie-2018"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Antarctica (no sovereign government; Treaty area). Charted values are Ice sheet area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Charted values are Ice sheet area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Stations concentrate on coasts and the Peninsula as described in prose; no station coordinates or territorial-claim sectors are drawn in this figure.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Antarctica (no sovereign government; Treaty area). No chart series is plotted; the values named in the title are stated in the note, not drawn as bars.",
      "sourceRef": "imbie-2018",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.; Secretariat of the Antarctic Treaty (2024) Antarctic Treaty, Protocol on Environmental Protection and station information.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222; Secretariat of the Antarctic Treaty (2024) Antarctic Treaty, Protocol on Environmental Protection and station information.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (imbie-2018): values cited as facts with attribution; Data (ats-secretariat): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222; Secretariat of the Antarctic Treaty (2024) Antarctic Treaty, Protocol on Environmental Protection and station information. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "South Pole azimuthal equal-area",
-     "normalization": "Charted magnitude only; station counts and ice-sheet area, where stated in the chart note, are different units and are not plotted on a common scale. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Charted magnitude only; station counts and ice-sheet area, where stated in the chart note, are different units and are not plotted on a common scale. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -836,31 +816,24 @@
      "highlightDisplayNames": {
       "Antarctica": "Antarctica (no sovereign government; Treaty area)"
      },
-     "altText": "Antarctica: ice sheet area, single labelled value (locator and chart). Highlighted: Antarctica (no sovereign government; Treaty area). Chart values — Ice sheet area (approx.) 14 million km2. Claim: Highlighted places are locators only: Antarctica (no sovereign government; Treaty area). Charted values are Ice sheet area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Charted values are Ice sheet area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Stations concentrate on coasts and the Peninsula as described in prose; no station coordinates or territorial-claim sectors are drawn in this figure. Chart note: Also stated (not plotted on the chart scale): Sea-level equivalent (approx.) 58 metres if fully melted (source: imbie-2018); Research stations (approx.) 70 stations, about 40 year-round (source: ats-secretariat). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Sea-level equivalent (approx.) 58 metres if fully melted (source: imbie-2018); Research stations (approx.) 70 stations, about 40 year-round (source: ats-secretariat)."
+     "altText": "Antarctica: ice sheet area stated value (locator). Highlighted: Antarctica (no sovereign government; Treaty area). Stated values — Ice sheet area (approx.) 14 million km2 (source: imbie-2018). Claim: Highlighted places are locators only: Antarctica (no sovereign government; Treaty area). No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Stated values (not plotted): Ice sheet area (approx.) 14 million km2 (source: imbie-2018). Also stated: Sea-level equivalent (approx.) 58 metres if fully melted (source: imbie-2018); Research stations (approx.) 70 stations, about 40 year-round (source: ats-secretariat). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Ice sheet area (approx.) 14 million km2 (source: imbie-2018). Also stated: Sea-level equivalent (approx.) 58 metres if fully melted (source: imbie-2018); Research stations (approx.) 70 stations, about 40 year-round (source: ats-secretariat)."
     },
     {
      "id": "southern-ocean-fisheries",
-     "title": "Southern Ocean: winter sea-ice extent, single labelled value (locator and chart)",
+     "title": "Southern Ocean: winter sea-ice extent stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Antarctica"
      ],
-     "chartData": [
-      {
-       "label": "Winter sea-ice extent (approx.)",
-       "value": 18,
-       "unit": "million km2 seasonal maximum",
-       "sourceRef": "ipcc-ar6-polar-2022"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Antarctica (no sovereign government; Treaty area). Charted values are Winter sea-ice extent (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Charted values are Winter sea-ice extent (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Circumpolar current, sea-ice and CCAMLR management are described in prose; no current path, sea-ice boundary or protected-area geometry is drawn.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Antarctica (no sovereign government; Treaty area). No chart series is plotted; the values named in the title are stated in the note, not drawn as bars.",
      "sourceRef": "ipcc-ar6-polar-2022",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Cross-Chapter Paper 6: Polar Regions. Cambridge University Press.; Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Cross-Chapter Paper 6: Polar Regions. Cambridge University Press; Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (ipcc-ar6-polar-2022): assessment values cited as facts; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Cross-Chapter Paper 6: Polar Regions. Cambridge University Press. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "South Pole azimuthal equal-area",
-     "normalization": "Sea-ice extent is a seasonal approximation, varying by year; connections are described in prose, not drawn as scaled flows. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only. Winter sea-ice extent is a seasonal-maximum approximation; the baseline years, concentration threshold and observational series are not identified in the cited record, and floating sea ice must not be compared directly with land ice-sheet area.",
+     "normalization": "Sea-ice extent is a seasonal approximation, varying by year; connections are described in prose, not drawn as scaled flows. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted. Winter sea-ice extent is a seasonal-maximum approximation; the baseline years, concentration threshold and observational series are not identified in the cited record, and floating sea ice must not be compared directly with land ice-sheet area.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -871,7 +844,8 @@
      "highlightDisplayNames": {
       "Antarctica": "Antarctica (no sovereign government; Treaty area)"
      },
-     "altText": "Southern Ocean: winter sea-ice extent, single labelled value (locator and chart). Highlighted: Antarctica (no sovereign government; Treaty area). Chart values — Winter sea-ice extent (approx.) 18 million km2 seasonal maximum. Claim: Highlighted places are locators only: Antarctica (no sovereign government; Treaty area). Charted values are Winter sea-ice extent (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Charted values are Winter sea-ice extent (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Circumpolar current, sea-ice and CCAMLR management are described in prose; no current path, sea-ice boundary or protected-area geometry is drawn. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Southern Ocean: winter sea-ice extent stated value (locator). Highlighted: Antarctica (no sovereign government; Treaty area). Stated values — Winter sea-ice extent (approx.) 18 million km2 seasonal maximum (source: ipcc-ar6-polar-2022). Claim: Highlighted places are locators only: Antarctica (no sovereign government; Treaty area). No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Stated values (not plotted): Winter sea-ice extent (approx.) 18 million km2 seasonal maximum (source: ipcc-ar6-polar-2022). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Winter sea-ice extent (approx.) 18 million km2 seasonal maximum (source: ipcc-ar6-polar-2022)."
     }
    ],
    "cards": [
@@ -953,8 +927,8 @@
      "question": "Article IV of the Antarctic Treaty provides that territorial claims are treated as follows:",
      "options": [
       "Prior claim positions preserved; new claims barred",
-      "Recognised fully for the seven claimant states only",
-      "Divided equally among all consultative parties to the treaty",
+      "Recognised for the seven claimant states",
+      "Divided among consultative parties to the treaty",
       "Transferred to the United Nations for administration"
      ],
      "answerIndex": 0,
@@ -1016,10 +990,10 @@
     {
      "question": "CCAMLR manages Southern Ocean fisheries using:",
      "options": [
-      "Quotas set solely by claimant states' territorial sectors",
-      "Open access with no limits on krill harvest",
+      "Quotas set by claimant states in their claimed sectors",
+      "Open access with light limits on krill harvest",
       "Ecosystem-based catch limits and protected areas",
-      "Bans on all fishing south of 60 degrees"
+      "A ban on fishing south of 60 degrees"
      ],
      "answerIndex": 2,
      "explanation": "Ecosystem management includes the Ross Sea MPA.",
@@ -1065,9 +1039,9 @@
      "question": "The Antarctic Circumpolar Current is distinctive because it:",
      "options": [
       "Flows eastward around the continent unimpeded by land",
-      "Carries warm water directly under all floating ice shelves",
+      "Carries warm water under floating ice shelves and glaciers",
       "Reverses direction with the seasonal sea ice",
-      "Flows northward through the Drake Passage only"
+      "Flows northward through the Drake Passage"
      ],
      "answerIndex": 0,
      "explanation": "No land blocks its circumpolar path.",
@@ -1106,7 +1080,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {

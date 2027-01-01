@@ -21,7 +21,7 @@
    "study": [
     {
      "heading": "Start with the distribution, not the average",
-     "body": "Before mapping anything, look at the values themselves: a histogram, a box plot, and a ranked list. Spatial data are often strongly skewed, because a few dense cities or large districts hold extreme counts while most units are small. Counts of this kind commonly have long right tails — imagine clinic visits across Kenyan counties, rainfall depths across Peruvian districts (a continuous measurement, unlike a count of rain days), or firm counts across Indonesian regencies, where a few large units dominate the total; these are illustrations of a distributional shape, not measured distributions reported here. In such data the mean is pulled toward the extremes and can exceed the value in most places, while the median describes the typical unit. Reporting both, with the interquartile range and the maximum, tells a reader whether a map's darkest class is a broad pattern or two outliers. Transformations such as logarithms compress a right tail for display, but they also change what differences mean, so the axis and legend must say so plainly.",
+     "body": "Before mapping anything, look at the values themselves: a histogram, a box plot, and a ranked list. Spatial data are often strongly skewed, because a few dense cities or large districts hold extreme counts while most units are small. Counts of this kind commonly have long right tails — imagine clinic visits across Kenyan counties or firm counts across Indonesian regencies, where a few large units dominate the total. Continuous measurements such as rainfall depth across Peruvian districts are a different variable type and need their own distributional description. These are illustrations of shape, not measured distributions reported here. In such data the mean is pulled toward the extremes and can exceed the value in most places, while the median describes the typical unit. Reporting both, with the interquartile range and the maximum, tells a reader whether a map's darkest class is a broad pattern or two outliers. Transformations such as logarithms compress a right tail for display, but they also change what differences mean, so the axis and legend must say so plainly.",
      "sourceRefs": [
       "osullivan2010",
       "clifford2016"
@@ -44,17 +44,19 @@
     },
     {
      "heading": "Small numbers make loud rates",
-     "body": "A village of 400 people with two cases has a rate of 500 per 100,000; one fewer case halves it. Small-area rates are therefore volatile, and maps of them often display noise as if it were geography, a pattern sometimes called the small-number problem. Three responses are standard. Aggregate over several years or larger areas, accepting loss of detail. Show uncertainty, for example with funnel plots that widen expected variation as population shrinks. Or shrink unstable rates toward a regional mean using empirical Bayes smoothing, which weights each area's own data by its population, so small areas borrow strength from the regional mean (global empirical Bayes) or, in local variants, from neighbours while large areas barely move. Smoothing is a model, not a correction: the prior, the reference population, and the unsmoothed values belong in the methods note, especially when smoothed maps guide funding in places such as rural Morocco or Amazonian Brazil.",
+     "body": "A village of 400 people with two cases has a rate of 500 per 100,000; one fewer case halves it. Small-area rates are therefore volatile, and maps of them often display noise as if it were geography, a pattern sometimes called the small-number problem. Three responses are standard. Aggregate over several years or larger areas, accepting loss of detail. Show uncertainty, for example with funnel plots: control limits around a stated expected rate widen as the denominator shrinks, under a stated variability model, with overdispersion allowed for where present (Spiegelhalter 2005). Or shrink unstable rates toward a regional mean using empirical Bayes smoothing, which weights each area's own data by its population, so small areas borrow strength from the regional mean (global empirical Bayes) or, in local variants, from neighbours while large areas barely move. Smoothing is a model, not a correction: the prior, the reference population, and the unsmoothed values belong in the methods note, especially when smoothed maps guide funding in places such as rural Morocco or Amazonian Brazil.",
      "sourceRefs": [
       "marshall1991",
-      "osullivan2010"
+      "osullivan2010",
+      "spiegelhalter2005"
      ]
     },
     {
      "heading": "Standardisation: comparing like with like",
-     "body": "Crude rates confound risk with composition. A district with many older residents will record more deaths even if age-specific mortality is identical everywhere, so comparing crude mortality between an ageing coastal district and a young mining town in Peru punishes demography, not health care. Direct standardisation applies each area's age-specific rates to one common reference population, answering what the rate would be if every area had the same age structure. Indirect standardisation computes expected events from reference rates and reports a standardised ratio of observed to expected, useful when local age-specific counts are too small to be stable. Both are conventions: the choice of reference population changes the numbers, so it must be named, and crude rates should still be reported when the actual burden of disease, rather than comparative risk, drives planning.",
+     "body": "Crude rates confound risk with composition. At comparable population size and period, a district with many older residents will show a higher crude death rate even if age-specific mortality is identical everywhere; total deaths also depend on population size, so comparing crude mortality between an ageing coastal district and a young mining town in Peru punishes demography, not health care. Direct standardisation applies each area's age-specific rates to one common reference population, answering what the rate would be if every area had the same age structure. Indirect standardisation computes expected events from reference rates and reports a standardised ratio of observed to expected, useful when local age-specific counts are too small to be stable. Both are conventions: the choice of reference population changes the numbers, so it must be named, and crude rates should still be reported when the actual burden of disease, rather than comparative risk, drives planning.",
      "sourceRefs": [
-      "osullivan2010"
+      "osullivan2010",
+      "schoenbach-standardisation"
      ]
     },
     {
@@ -133,35 +135,34 @@
      "term": "Standardised ratio",
      "definition": "Observed events divided by events expected under reference rates and local structure.",
      "sourceRefs": [
-      "osullivan2010"
+      "osullivan2010",
+      "schoenbach-standardisation"
      ]
     }
    ],
    "maps": [
     {
      "id": "describing-case-locator",
-     "title": "Case countries on an equal-area world map (locator)",
+     "title": "Illustrative locator countries (locator)",
      "kind": "locator",
      "highlightRegions": [
-      "Bangladesh",
-      "Kenya",
       "Peru",
       "Indonesia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "claim": "Illustrative locator only: these countries are not taught cases and no method values are plotted; examples in the text are labelled illustrations. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Case countries on an equal-area world map (locator). Highlighted: Bangladesh, Kenya, Peru, Indonesia. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "altText": "Illustrative locator countries (locator). Highlighted: Peru, Indonesia. Illustrative locator only: these countries are not taught cases and no method values are plotted; examples in the text are labelled illustrations. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -393,11 +394,12 @@
       "Rates vary more than small populations explain"
      ],
      "answerIndex": 3,
-     "explanation": "Funnel limits widen as population shrinks, separating noise from real excess.",
+     "explanation": "A funnel plot compares rates with control limits around a stated expected rate under a stated variability model; limits widen as denominators shrink, and overdispersion must be allowed for where present. It flags variation beyond that model, not proof of real excess.",
      "claimRef": "describing-spatial-data-distributions-rates-denominators:small-numbers-make-loud-rates",
      "sourceRefs": [
       "marshall1991",
-      "osullivan2010"
+      "osullivan2010",
+      "spiegelhalter2005"
      ]
     },
     {
@@ -496,6 +498,16 @@
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
      "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+    },
+    {
+     "id": "spiegelhalter2005",
+     "citation": "Spiegelhalter, D. J. (2005). Funnel plots for comparing institutional performance. Statistics in Medicine, 24, 1185–1202. https://doi.org/10.1002/sim.1970",
+     "locator": "Control limits around a target rate widen as denominator shrinks; overdispersion allowance discussed."
+    },
+    {
+     "id": "schoenbach-standardisation",
+     "citation": "Schoenbach, V. J. Standardization of rates and ratios. Epidemiolog.net. https://www.epidemiolog.net/evolving/Standardization.pdf (accessed 1 January 2027).",
+     "locator": "Direct standardisation to a reference population and indirect standardisation via expected events and standardised ratios."
     }
    ],
    "lecture": {
@@ -603,7 +615,7 @@
        "heading": "Standardisation: comparing like with like",
        "bullets": [
         "Crude rates confound risk with composition.",
-        "A district with many older residents will record more deaths even if age-specific mortality is identical everywhere, so comparing crude mortality between an ageing coastal district and a young mining town in Peru punishes demography, not health care."
+        "At comparable population size and period, a district with many older residents will show a higher crude death rate even if age-specific mortality is identical everywhere; total deaths also depend on population size, so comparing crude mortality between an ageing coastal district and a young mining town in Peru punishes demography, not health care."
        ]
       },
       {
@@ -803,28 +815,27 @@
    "maps": [
     {
      "id": "u2-locator",
-     "title": "Case regions on an equal-area world map",
+     "title": "Illustrative locator countries (locator)",
      "kind": "locator",
      "highlightRegions": [
-      "Kenya",
       "India",
       "Brazil",
       "Philippines"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "claim": "Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Case regions on an equal-area world map. Highlighted: Kenya, India, Brazil, Philippines. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "altText": "Illustrative locator countries (locator). Highlighted: India, Brazil, Philippines. Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -1349,14 +1360,14 @@
     },
     {
      "heading": "The weights matrix is a hypothesis",
-     "body": "A spatial weights matrix W records which units count as neighbours and how strongly. Common choices are contiguity, sharing a border or a corner; k nearest neighbours, which guarantees every unit the same neighbour count; and distance bands or inverse-distance weights, which suit processes with a known range such as mosquito dispersal or commuting. Row-standardising W makes each unit's neighbour average a weighted mean, easing interpretation. The choice should follow the process: river-borne pollution in the Niger delta follows flow direction, not shared borders, and island regencies in Indonesia may have no contiguous neighbours at all — though some share land boundaries — so the analyst must choose a connection rule that matches the process: k-nearest or distance weights are common options, and transport, shipping or travel-time links are possible where they represent the hypothesised interaction. Reporting W, and testing whether conclusions survive a plausible alternative, is as obligatory as reporting a regression specification.",
+     "body": "A spatial weights matrix W records which units count as neighbours and how strongly. Common choices are contiguity, sharing a border or a corner; k nearest neighbours, which guarantees every unit the same neighbour count; and distance bands or inverse-distance weights, which suit processes with a known range such as mosquito dispersal or commuting. Row-standardising W makes each unit's neighbour weighted sum a weighted mean, easing interpretation. The choice should follow the process: river-borne pollution in the Niger delta follows flow direction, not shared borders, and island regencies in Indonesia may have no contiguous neighbours at all — though some share land boundaries — so the analyst must choose a connection rule that matches the process: k-nearest or distance weights are common options, and transport, shipping or travel-time links are possible where they represent the hypothesised interaction. Reporting W, and testing whether conclusions survive a plausible alternative, is as obligatory as reporting a regression specification.",
      "sourceRefs": [
       "osullivan2010"
      ]
     },
     {
      "heading": "Global Moran's I and its expectation",
-     "body": "Moran's I is, loosely, a correlation between each unit's deviation from the mean and the weighted average of its neighbours' deviations, scaled so values typically fall between about minus 1 and plus 1. Under random permutation of values across the map, its expected value is minus 1 divided by (n minus 1), slightly below zero, not exactly zero. Significance is usually assessed by permutation: shuffle the values across locations many times, recompute I, and ask where the observed value falls in that reference distribution. A significant positive I for under-five mortality across Nigerian states licenses the statement that mortality is spatially structured; it does not locate the structure, explain it, or prove that neighbouring states influence each other rather than sharing climate, income, or health-system causes.",
+     "body": "Moran's I is, loosely, a correlation between each unit's deviation from the mean and the weighted sum of its neighbours' deviations (a weighted average when W is row-standardised), scaled so values typically fall between about minus 1 and plus 1. Under random permutation of values across the map, its expected value is minus 1 divided by (n minus 1), slightly below zero, not exactly zero. Significance is usually assessed by permutation: shuffle the values across locations many times, recompute I, and ask where the observed value falls in that reference distribution. A significant positive I for under-five mortality across Nigerian states licenses the statement that mortality is spatially structured; it does not locate the structure, explain it, or prove that neighbouring states influence each other rather than sharing climate, income, or health-system causes.",
      "sourceRefs": [
       "moran1950",
       "osullivan2010"
@@ -1364,7 +1375,7 @@
     },
     {
      "heading": "Local indicators: LISA and Getis-Ord statistics",
-     "body": "Local indicators of spatial association, formalised by Luc Anselin, decompose the global statistic into a value for each unit, classifying significant locations as high-high or low-low clusters, or high-low and low-high spatial outliers. Getis-Ord Gi statistics answer a related question, whether the local sum of values, including or excluding the unit itself, is unusually high or low, and are the usual basis for hotspot maps. The two families differ subtly: LISA high-high requires the unit and its neighbours both to be high relative to the mean, while Gi star can flag a high unit among moderate neighbours. Naming which statistic produced a hotspot map, with its weights and significance rule, is the minimum for anyone else to reproduce or challenge the claim.",
+     "body": "Local indicators of spatial association, formalised by Luc Anselin, decompose the global statistic into a value for each unit, classifying significant locations as high-high or low-low clusters, or high-low and low-high spatial outliers. Getis-Ord Gi statistics answer a related question, whether the local sum of values, including or excluding the unit itself, is unusually high or low, and are the usual basis for hotspot maps. The two families differ subtly: LISA high-high requires the focal unit to be high and its spatial lag — the weighted sum of neighbours, an average under row-standardisation — to be high relative to the mean; it does not require every neighbour to be high, while Gi star can flag a high unit among moderate neighbours. Naming which statistic produced a hotspot map, with its weights and significance rule, is the minimum for anyone else to reproduce or challenge the claim.",
      "sourceRefs": [
       "anselin1995",
       "getisord1992",
@@ -1373,7 +1384,7 @@
     },
     {
      "heading": "Multiple testing: the quiet multiplier",
-     "body": "A LISA map of 500 districts runs 500 significance tests. At the 5 percent level, about 25 districts would appear significant under pure randomness, scattered exactly where a storyteller would love to find them. Uncorrected local maps therefore manufacture clusters. Standard defences are Bonferroni correction, which is conservative when tests are correlated, as neighbouring LISA tests are; false discovery rate control, which bounds the expected share of false positives under the procedure's assumptions — assumptions strained by dependent neighbouring local tests, so the guarantee is only as good as those assumptions among flagged units; and permutation procedures that account for the joint distribution. The practical rule is simple: a cluster claim must state its correction, and uncorrected maps should be labelled exploratory. Hotspot maps of outcomes such as dengue or crime are exactly where this matters: without a stated correction, some flagged districts are expected false positives, so the correction belongs in the headline method, not an appendix.",
+     "body": "A LISA map of 500 districts runs 500 significance tests. At the 5 percent level, about 25 districts would appear significant under pure randomness, scattered exactly where a storyteller would love to find them. Uncorrected local maps therefore inflate false-positive cluster findings. Standard defences are Bonferroni correction, which is conservative when tests are correlated, as neighbouring LISA tests are; false discovery rate control, which bounds the expected share of false positives under the procedure's assumptions — assumptions strained by dependent neighbouring local tests, so the guarantee is only as good as those assumptions among flagged units; and permutation procedures that account for the joint distribution. The practical rule is simple: a cluster claim must state its correction, and uncorrected maps should be labelled exploratory. Hotspot maps of outcomes such as dengue or crime are exactly where this matters: without a stated correction, some flagged districts are expected false positives, so the correction belongs in the headline method, not an appendix.",
      "sourceRefs": [
       "benjamini-hochberg1995",
       "osullivan2010"
@@ -1414,7 +1425,7 @@
     },
     {
      "term": "Moran's I",
-     "definition": "Global summary comparing values with neighbour averages; positive means clustering of similar values.",
+     "definition": "Global summary comparing values with neighbour weighted sums (averages under row-standardisation); positive means clustering of similar values.",
      "sourceRefs": [
       "moran1950",
       "osullivan2010"
@@ -1462,7 +1473,7 @@
    "maps": [
     {
      "id": "u3-locator",
-     "title": "Case regions on an equal-area world map",
+     "title": "Illustrative locator countries (locator)",
      "kind": "locator",
      "highlightRegions": [
       "India",
@@ -1470,19 +1481,19 @@
       "Indonesia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "claim": "Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Case regions on an equal-area world map. Highlighted: India, Nigeria, Indonesia. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "altText": "Illustrative locator countries (locator). Highlighted: India, Nigeria, Indonesia. Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -1548,7 +1559,7 @@
     },
     {
      "front": "What is moran's i?",
-     "back": "Global summary comparing values with neighbour averages; positive means clustering of similar values.",
+     "back": "Global summary comparing values with neighbour weighted sums (averages under row-standardisation); positive means clustering of similar values.",
      "sourceRefs": [
       "osullivan2010",
       "moran1950"
@@ -1673,15 +1684,15 @@
      ]
     },
     {
-     "question": "A LISA map of 500 districts at the 5 percent level expects, under randomness, about:",
+     "question": "A LISA map of 500 districts tested at the 5 percent level expects, under randomness, about how many significant districts by chance?",
      "options": [
-      "About 250 significant districts by chance",
-      "No significant districts in the whole map",
-      "About 25 significant districts by chance",
-      "Every district to appear significant once"
+      "About 5 districts",
+      "About 15 districts",
+      "About 25 districts",
+      "About 50 districts"
      ],
      "answerIndex": 2,
-     "explanation": "500 tests at 5 percent yield roughly 25 false positives without correction.",
+     "explanation": "Five percent of 500 tests is about 25 expected false positives under randomness, before any multiplicity correction.",
      "claimRef": "spatial-autocorrelation-morans-i-lisa-cluster-claims:multiple-testing-the-quiet-multiplier",
      "sourceRefs": [
       "benjamini-hochberg1995",
@@ -1855,7 +1866,7 @@
       {
        "heading": "Global Moran's I and its expectation",
        "bullets": [
-        "Moran's I is, loosely, a correlation between each unit's deviation from the mean and the weighted average of its neighbours' deviations, scaled so values typically fall between about minus 1 and plus 1.",
+        "Moran's I is, loosely, a correlation between each unit's deviation from the mean and the weighted sum of its neighbours' deviations (a weighted average when W is row-standardised), scaled so values typically fall between about minus 1 and plus 1.",
         "Under random permutation of values across the map, its expected value is minus 1 divided by (n minus 1), slightly below zero, not exactly zero."
        ]
       },
@@ -1880,7 +1891,7 @@
        "bullets": [
         "Spatial autocorrelation: Tendency of nearby units to have similar, or systematically different, values.",
         "Weights matrix: Specification of which units are neighbours and how strongly they count.",
-        "Moran's I: Global summary comparing values with neighbour averages; positive means clustering of similar values.",
+        "Moran's I: Global summary comparing values with neighbour weighted sums (averages under row-standardisation); positive means clustering of similar values.",
         "Spatial lag: Weighted average of neighbours' values for a unit.",
         "LISA: Local indicators of spatial association; per-unit cluster and outlier classification.",
         "Getis-Ord Gi: Local statistic for unusually high or low local sums; basis of hotspot maps.",
@@ -1917,7 +1928,7 @@
       {
        "heading": "Global Moran's I and its expectation",
        "bullets": [
-        "Moran's I is, loosely, a correlation between each unit's deviation from the mean and the weighted average of its neighbours' deviations, scaled so values typically fall between about minus 1 and plus 1.",
+        "Moran's I is, loosely, a correlation between each unit's deviation from the mean and the weighted sum of its neighbours' deviations (a weighted average when W is row-standardised), scaled so values typically fall between about minus 1 and plus 1.",
         "Under random permutation of values across the map, its expected value is minus 1 divided by (n minus 1), slightly below zero, not exactly zero."
        ]
       },
@@ -1970,7 +1981,7 @@
        "bullets": [
         "Spatial autocorrelation: Tendency of nearby units to have similar, or systematically different, values.",
         "Weights matrix: Specification of which units are neighbours and how strongly they count.",
-        "Moran's I: Global summary comparing values with neighbour averages; positive means clustering of similar values.",
+        "Moran's I: Global summary comparing values with neighbour weighted sums (averages under row-standardisation); positive means clustering of similar values.",
         "Spatial lag: Weighted average of neighbours' values for a unit.",
         "LISA: Local indicators of spatial association; per-unit cluster and outlier classification.",
         "Getis-Ord Gi: Local statistic for unusually high or low local sums; basis of hotspot maps.",
@@ -2135,28 +2146,27 @@
    "maps": [
     {
      "id": "u4-locator",
-     "title": "Case regions on an equal-area world map",
+     "title": "Illustrative locator countries (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Philippines",
-      "Kenya",
       "Brazil",
       "India"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "claim": "Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Case regions on an equal-area world map. Highlighted: Philippines, Kenya, Brazil, India. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "altText": "Illustrative locator countries (locator). Highlighted: Philippines, Brazil, India. Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -2709,7 +2719,7 @@
     },
     {
      "heading": "Kriging: best linear unbiased prediction, with variance",
-     "body": "Ordinary kriging estimates each unmeasured location as a weighted average of observations under an unknown constant local mean: the weights are constrained to sum to one, which makes the estimator unbiased under that mean assumption, and are solved from the fitted variogram model to minimise prediction variance among linear unbiased predictors. The result therefore rests on the constant-mean and spatial-structure assumptions; an unhandled trend or an invalid covariance model undermines both the estimate and its variance, and an exponential variogram model has only a practical range, its covariance approaching zero asymptotically rather than reaching it. Nearby, clustered observations share weight rather than double-counting, which IDW cannot do. The kriging variance at each location depends on the geometry of observations and the variogram, producing an uncertainty surface that widens away from gauges and in data gaps. Two cautions keep the method honest. Kriging variance is model-based: a wrong variogram yields confident, wrong errors. And kriging smooths, underestimating peaks and overestimating troughs, so threshold exceedance areas, such as land above a contamination limit in Vietnam's industrial zones, need conditional simulation or indicator methods rather than a single smoothed surface.",
+     "body": "Ordinary kriging estimates each unmeasured location as a weighted average of observations under an unknown constant local mean: the weights are constrained to sum to one, which makes the estimator unbiased under that mean assumption, and are solved from the fitted variogram model to minimise prediction variance among linear unbiased predictors. The result therefore rests on the constant-mean and spatial-structure assumptions; an unhandled trend or an invalid covariance model undermines both the estimate and its variance, and an exponential variogram model has only a practical range, its covariance approaching zero asymptotically rather than reaching it. Nearby, clustered observations share weight rather than double-counting, which IDW cannot do. For a fixed variogram model, ordinary kriging variance at each location depends on the geometry of observations and the variogram rather than the observed values, though the fitted variogram itself is estimated from those values, producing an uncertainty surface that widens away from gauges and in data gaps. Two cautions keep the method honest. Kriging variance is model-based: a wrong variogram yields confident, wrong errors. And kriging smooths, underestimating peaks and overestimating troughs, so threshold exceedance areas, such as land above a contamination limit in Vietnam's industrial zones, need conditional simulation or indicator methods rather than a single smoothed surface.",
      "sourceRefs": [
       "cressie1993",
       "osullivan2010"
@@ -2717,7 +2727,7 @@
     },
     {
      "heading": "Validation: leave-one-out and spatial honesty",
-     "body": "Cross-validation estimates how well interpolation predicts unmeasured places: remove each observation in turn, predict it from the rest, and summarise errors as bias, mean absolute error, and root mean square error. Random hold-out flatters methods when observations cluster, because a removed gauge's near-twin remains in training; spatial block cross-validation, holding out whole clusters or regions, mimics prediction into genuinely ungauged areas such as Nepal's far-western districts. Comparing IDW powers, kriging models, and simple baselines under the same validation design is how method choice becomes evidence rather than taste. Standardised errors, dividing each error by its predicted standard deviation, check whether kriging uncertainty is calibrated: their variance should be near 1, and systematic deviation means the error surface itself needs repair.",
+     "body": "Cross-validation estimates how well interpolation predicts unmeasured places: remove each observation in turn, predict it from the rest, and summarise errors as bias, mean absolute error, and root mean square error. Random hold-out flatters methods when observations cluster, because a removed gauge's near-twin remains in training; spatial block cross-validation, holding out whole clusters or regions, mimics prediction into ungauged areas, for example a hypothetical district with no gauges at all. Comparing IDW powers, kriging models, and simple baselines under the same validation design is how method choice becomes evidence rather than taste. Standardised errors, dividing each error by its predicted standard deviation, check whether kriging uncertainty is calibrated: their variance should be near 1, and systematic deviation means the error surface itself needs repair.",
      "sourceRefs": [
       "osullivan2010",
       "pebesma2023"
@@ -2808,28 +2818,27 @@
    "maps": [
     {
      "id": "u5-locator",
-     "title": "Case regions on an equal-area world map",
+     "title": "Illustrative locator countries (locator)",
      "kind": "locator",
      "highlightRegions": [
-      "Bangladesh",
       "Mongolia",
       "Chile",
       "Nigeria"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "claim": "Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Case regions on an equal-area world map. Highlighted: Bangladesh, Mongolia, Chile, Nigeria. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "altText": "Illustrative locator countries (locator). Highlighted: Mongolia, Chile, Nigeria. Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -3023,15 +3032,15 @@
      ]
     },
     {
-     "question": "Kriging variance at a location mainly reflects:",
+     "question": "For a fixed variogram model, ordinary kriging variance at a location mainly reflects:",
      "options": [
       "Observation geometry and the variogram model",
       "Observed values, with the model held fixed",
-      "Measurement-error assumptions in the nugget",
-      "The true value of the phenomenon there"
+      "The true value of the phenomenon there",
+      "Seasonal cycles in the measured phenomenon"
      ],
      "answerIndex": 0,
-     "explanation": "Kriging variance is model-based uncertainty from data configuration and fitted structure; under a fixed model it does not depend on the observed values themselves.",
+     "explanation": "With the variogram fixed, kriging variance depends on observation geometry and the model; the fitted variogram itself is estimated from observed values.",
      "claimRef": "interpolation-idw-kriging-honest-uncertainty-surfaces:kriging-best-linear-unbiased-prediction-with-variance",
      "sourceRefs": [
       "cressie1993",
@@ -3279,7 +3288,7 @@
        "heading": "Validation: leave-one-out and spatial honesty",
        "bullets": [
         "Cross-validation estimates how well interpolation predicts unmeasured places: remove each observation in turn, predict it from the rest, and summarise errors as bias, mean absolute error, and root mean square error.",
-        "Random hold-out flatters methods when observations cluster, because a removed gauge's near-twin remains in training; spatial block cross-validation, holding out whole clusters or regions, mimics prediction into genuinely ungauged areas such as Nepal's far-western districts."
+        "Random hold-out flatters methods when observations cluster, because a removed gauge's near-twin remains in training; spatial block cross-validation, holding out whole clusters or regions, mimics prediction into ungauged areas, for example a hypothetical district with no gauges at all."
        ]
       },
       {
@@ -3354,7 +3363,7 @@
    "accelerated": false,
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
-   "entry": "Regressing an outcome on its supposed drivers is the workhorse of quantitative geography, and ordinary least squares is where most analyses start. Space breaks its assumptions in two distinct ways: outcomes may spill across borders, so a district's value depends on its neighbours' values, or the unexplained part may be spatially patterned because an omitted driver varies smoothly across the map. Those failures have different remedies, spatial lag and spatial error models, and confusing them produces confident, wrong coefficients. This preview unit teaches diagnosis before remedy: residual maps, Moran's I on residuals, and Lagrange multiplier tests, then the logic of the two model families without requiring graduate econometrics. Disease, housing, and policy examples keep the preview grounded in geographic processes rather than abstract estimator theory.",
+   "entry": "Regressing an outcome on its supposed drivers is the workhorse of quantitative geography, and ordinary least squares is where most analyses start. Spatial dependence can violate its assumptions in two distinct ways when the model is not specified for it. OLS itself remains valid where its assumptions hold. Outcomes may spill across borders, so a district's value depends on its neighbours' values. Or the unexplained part may be spatially patterned because an omitted driver varies smoothly across the map. Those failures have different remedies, spatial lag and spatial error models, and confusing them produces confident, wrong coefficients. This preview unit teaches diagnosis before remedy: residual maps, Moran's I on residuals, and Lagrange multiplier tests, then the logic of the two model families without requiring graduate econometrics. Disease, housing, and policy examples keep the preview grounded in geographic processes rather than abstract estimator theory.",
    "study": [
     {
      "heading": "OLS in space: what is being assumed",
@@ -3366,7 +3375,7 @@
     },
     {
      "heading": "Residual autocorrelation is the diagnostic that matters",
-     "body": "The first check is geographic: map OLS residuals and compute Moran's I on them. Patterned residuals, clusters of over- and under-prediction, say the model misses spatial structure. Lagrange multiplier tests then help discriminate between the two classic alternatives, though both or neither may be significant and other misspecification can produce the same signals: a spatial lag process, where the outcome itself spills over, and a spatial error process, where omitted spatially patterned drivers contaminate the errors. Robust versions of each test adjust for the presence of the other. The sequence matters because the remedies estimate different quantities. Fitting a lag model when the truth is error dependence invents spillovers; fitting an error model when outcomes truly spill over buries the mechanism of interest. Diagnosis first, model second, is the whole discipline of this unit.",
+     "body": "The first check is geographic: map OLS residuals and compute Moran's I on them. Patterned residuals, clusters of over- and under-prediction, say the model misses spatial structure. Lagrange multiplier tests then give diagnostic evidence about the two classic alternatives, though both or neither may be significant, the robust forms can point both ways, and other misspecification can produce the same signals, so they suggest rather than settle the choice: a spatial lag process, where the outcome itself spills over, and a spatial error process, where omitted spatially patterned drivers contaminate the errors. Robust versions of each test adjust for the presence of the other. The sequence matters because the remedies estimate different quantities. Fitting a lag model when the truth is error dependence invents spillovers; fitting an error model when outcomes truly spill over buries the mechanism of interest. Diagnosis first, model second, is the whole discipline of this unit.",
      "sourceRefs": [
       "anselin1988",
       "osullivan2010",
@@ -3375,7 +3384,7 @@
     },
     {
      "heading": "Spatial lag models: outcomes that spill over",
-     "body": "A spatial lag model adds the weighted average of neighbours' outcomes as a predictor, with coefficient rho capturing spillover strength: disease transmission across district borders in Pakistan, house-price diffusion across contiguous neighbourhoods, or policy imitation among Indonesian regencies. Estimation must account for simultaneity — neighbours' outcomes and a unit's own outcome determine each other at the same time, since each unit's outcome appears in its neighbours' lags — so maximum likelihood or instrumental methods replace OLS. Interpretation also changes: a predictor's effect propagates through the neighbour network and back, producing direct effects on the unit and indirect effects on others, so the raw coefficient generally differs from the total impact. With positive spillover (rho above zero) the total is amplified — for a row-standardised weights matrix the average total multiplier is 1/(1−rho) — while negative dependence can attenuate it; report the direct, indirect, and total decomposition rather than the raw coefficient alone. The weights matrix again encodes the hypothesised spillover channel, contiguity for contagion, travel time for commuting, trade flows for economic shocks, and results should be checked under plausible alternatives. With the illustrative rho of 0.35 used in this unit, that average total multiplier is 1/(1 − 0.35) ≈ 1.54 under row-standardised weights: a one-unit change in a covariate is associated with about 1.54 units of total change once neighbour feedback is included, not the one unit a non-spatial reading would suggest.",
+     "body": "A spatial lag model adds the weighted sum of neighbours' outcomes (a weighted average when W is row-standardised) as a predictor, with coefficient rho capturing spillover strength: disease transmission across district borders in Pakistan, house-price diffusion across contiguous neighbourhoods, or policy imitation among Indonesian regencies. Estimation must account for simultaneity — neighbours' outcomes and a unit's own outcome determine each other at the same time, since each unit's outcome appears in its neighbours' lags — so maximum likelihood or instrumental methods replace OLS. Interpretation also changes: a predictor's effect propagates through the neighbour network and back, producing direct effects on the unit and indirect effects on others, so the raw coefficient generally differs from the total impact. With positive spillover (rho above zero) the total is amplified — for a row-standardised weights matrix the average total multiplier is 1/(1−rho) — while negative dependence can attenuate it; report the direct, indirect, and total decomposition rather than the raw coefficient alone. The weights matrix again encodes the hypothesised spillover channel, contiguity for contagion, travel time for commuting, trade flows for economic shocks, and results should be checked under plausible alternatives. With the illustrative rho of 0.35 used in this unit, the average total-effect multiplier is 1/(1 − 0.35) ≈ 1.54 under row-standardised weights, and it multiplies the lag-model coefficient, not the covariate change itself: average total effect = beta/(1 − rho). If a lag-model coefficient beta were 0.80, the average total effect of a one-unit covariate change would be about 0.80 × 1.54 ≈ 1.23 units once neighbour feedback is included. That illustrative beta is distinct from the separate OLS slope of 2.0 in the diagnosis chart, which must not be multiplied by 1.54.",
      "sourceRefs": [
       "lesage2009",
       "anselin1988"
@@ -3399,7 +3408,7 @@
     },
     {
      "heading": "Worked example: reading a diagnosis",
-     "body": "Teaching scenario: OLS regresses district dengue incidence in Colombia on rainfall, elevation, and housing quality. Residuals map into a coherent northern cluster of under-prediction, Moran's I on residuals is positive and significant, and robust Lagrange multiplier tests favour error over lag dependence. The defensible reading is an omitted, spatially patterned driver, perhaps vector-control coverage or water-storage practice, rather than district-to-district spillover of incidence itself. The analyst refits a spatial error model, reports that coefficients move modestly while standard errors widen, and, more importantly, goes looking for the omitted variable — because if that omitted driver (say vector-control coverage) is correlated with housing quality, the housing coefficient itself is biased, and an error model, which only re-weights the residual pattern, does not repair that omitted-variable bias. If instead theory and tests favoured lag dependence, the report would centre on rho and direct-indirect effect decomposition. Same data, same first model, different diagnosis, different science. Model comparison completes the preview. Spatial specifications should be compared on diagnostics, information criteria, out-of-sample prediction, and process plausibility together, not on any single number, and sensitivity to the weights matrix belongs in the results rather than a footnote. Where lag and error models both fit, theory and study design must arbitrate, because the two imply different interventions: spillover models suggest treating neighbours, error models suggest finding the omitted driver. Reporting that ambiguity honestly, with both fits shown, serves decision-makers better than a forced winner. Graduate extensions, Bayesian hierarchical models, space-time specifications, and endogenous weights, build directly on the diagnostic habits established here.\n\nThe diagnosis chart for this unit uses stated scenario inputs, not estimates from this example: an OLS slope of 2.0 units, residual Moran's I of 0.42, a lag coefficient rho of 0.35 and an error coefficient lambda of 0.48. Rho and lambda belong to rival models — a lag model and an error model respectively — and are not fitted together here; they illustrate the kinds of quantities each remedy would report if that remedy were chosen.",
+     "body": "Teaching scenario: OLS regresses district dengue incidence in Colombia on rainfall, elevation, and housing quality. Residuals map into a coherent northern cluster of under-prediction, Moran's I on residuals is positive and significant, and robust Lagrange multiplier tests favour error over lag dependence. One hypothesis consistent with that pattern is an omitted, spatially patterned driver, perhaps vector-control coverage or water-storage practice; district-to-district spillover of incidence itself, and other misspecification, remain rival explanations the diagnostics alone do not exclude. The analyst refits a spatial error model, reports that coefficients move modestly while standard errors widen, and, more importantly, goes looking for the omitted variable — because if that omitted driver (say vector-control coverage) is correlated with housing quality, the housing coefficient itself is biased, and an error model, which only re-weights the residual pattern, does not repair that omitted-variable bias. If instead theory and tests favoured lag dependence, the report would centre on rho and direct-indirect effect decomposition. Same data, same first model, different diagnosis, different science. Model comparison completes the preview. Spatial specifications should be compared on diagnostics, information criteria, out-of-sample prediction, and process plausibility together, not on any single number, and sensitivity to the weights matrix belongs in the results rather than a footnote. Where lag and error models both fit, theory and study design must arbitrate, because the two imply different interventions: spillover models suggest treating neighbours, error models suggest finding the omitted driver. Reporting that ambiguity honestly, with both fits shown, serves decision-makers better than a forced winner. Graduate extensions, Bayesian hierarchical models, space-time specifications, and endogenous weights, build directly on the diagnostic habits established here.\n\nThe diagnosis chart for this unit uses stated scenario inputs, not estimates from this example: an OLS slope of 2.0 units, residual Moran's I of 0.42, a lag coefficient rho of 0.35 and an error coefficient lambda of 0.48. Rho and lambda belong to rival models — a lag model and an error model respectively — and are not fitted together here; they illustrate the kinds of quantities each remedy would report if that remedy were chosen.",
      "sourceRefs": [
       "anselin1988",
       "lesage2009",
@@ -3434,7 +3443,7 @@
     },
     {
      "term": "Lagrange multiplier test",
-     "definition": "Diagnostic discriminating spatial lag from spatial error dependence.",
+     "definition": "Diagnostic tests giving evidence about spatial lag versus spatial error dependence; both, neither, or conflicting robust results are possible, and other misspecification can produce the same signals, so they do not by themselves settle the specification.",
      "sourceRefs": [
       "lesage2009",
       "anselin1988"
@@ -3484,28 +3493,25 @@
    "maps": [
     {
      "id": "u6-locator",
-     "title": "Case regions on an equal-area world map",
+     "title": "Colombia locator for the worked spatial-regression diagnosis (locator)",
      "kind": "locator",
      "highlightRegions": [
-      "India",
-      "Brazil",
-      "Kenya",
-      "Indonesia"
+      "Colombia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "classBreaks": "No class breaks: Colombia forms a single highlight class; other countries are unhighlighted basemap.",
+     "claim": "Colombia locates the worked diagnosis example in the text; no district data, residuals, or estimates are plotted on this locator.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Case regions on an equal-area world map. Highlighted: India, Brazil, Kenya, Indonesia. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "altText": "Colombia locator for the worked spatial-regression diagnosis (locator). Highlighted: Colombia. Colombia locates the worked diagnosis example in the text; no district data, residuals, or estimates are plotted on this locator.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -3698,15 +3704,15 @@
      ]
     },
     {
-     "question": "Lagrange multiplier tests are used to:",
+     "question": "Lagrange multiplier tests in spatial regression are used to:",
      "options": [
       "Estimate the variogram range and sill",
       "Test whether boundaries changed over time",
-      "Discriminate lag from error dependence",
+      "Give diagnostic evidence on lag versus error dependence",
       "Choose kernel bandwidth for density maps"
      ],
      "answerIndex": 2,
-     "explanation": "LM diagnostics guide which spatial process the residuals support.",
+     "explanation": "LM diagnostics suggest lag or error dependence, but both, neither, or conflicting results are possible and other misspecification can mimic either signal.",
      "claimRef": "spatial-regression-ols-assumptions-lag-error-models:residual-autocorrelation-is-the-diagnostic-that-matters",
      "sourceRefs": [
       "anselin1988",
@@ -3872,7 +3878,7 @@
        "heading": "Spatial regression: OLS assumptions fail in space; lag/error models (preview)",
        "bullets": [
         "Regressing an outcome on its supposed drivers is the workhorse of quantitative geography, and ordinary least squares is where most analyses start.",
-        "Space breaks its assumptions in two distinct ways: outcomes may spill across borders, so a district's value depends on its neighbours' values, or the unexplained part may be spatially patterned because an omitted driver varies smoothly across the map."
+        "Spatial dependence can violate its assumptions in two distinct ways when the model is not specified for it. OLS itself remains valid where its assumptions hold. Outcomes may spill across borders, so a district's value depends on its neighbours' values. Or the unexplained part may be spatially patterned because an omitted driver varies smoothly across the map."
        ]
       },
       {
@@ -3892,7 +3898,7 @@
       {
        "heading": "Spatial lag models: outcomes that spill over",
        "bullets": [
-        "A spatial lag model adds the weighted average of neighbours' outcomes as a predictor, with coefficient rho capturing spillover strength: disease transmission across district borders in Pakistan, house-price diffusion across contiguous neighbourhoods, or policy imitation among Indonesian regencies.",
+        "A spatial lag model adds the weighted sum of neighbours' outcomes (a weighted average when W is row-standardised) as a predictor, with coefficient rho capturing spillover strength: disease transmission across district borders in Pakistan, house-price diffusion across contiguous neighbourhoods, or policy imitation among Indonesian regencies.",
         "Estimation must account for simultaneity — neighbours' outcomes and a unit's own outcome determine each other at the same time, since each unit's outcome appears in its neighbours' lags — so maximum likelihood or instrumental methods replace OLS."
        ]
       },
@@ -3934,7 +3940,7 @@
        "heading": "Spatial regression: OLS assumptions fail in space; lag/error models (preview)",
        "bullets": [
         "Regressing an outcome on its supposed drivers is the workhorse of quantitative geography, and ordinary least squares is where most analyses start.",
-        "Space breaks its assumptions in two distinct ways: outcomes may spill across borders, so a district's value depends on its neighbours' values, or the unexplained part may be spatially patterned because an omitted driver varies smoothly across the map."
+        "Spatial dependence can violate its assumptions in two distinct ways when the model is not specified for it. OLS itself remains valid where its assumptions hold. Outcomes may spill across borders, so a district's value depends on its neighbours' values. Or the unexplained part may be spatially patterned because an omitted driver varies smoothly across the map."
        ]
       },
       {
@@ -3954,7 +3960,7 @@
       {
        "heading": "Spatial lag models: outcomes that spill over",
        "bullets": [
-        "A spatial lag model adds the weighted average of neighbours' outcomes as a predictor, with coefficient rho capturing spillover strength: disease transmission across district borders in Pakistan, house-price diffusion across contiguous neighbourhoods, or policy imitation among Indonesian regencies.",
+        "A spatial lag model adds the weighted sum of neighbours' outcomes (a weighted average when W is row-standardised) as a predictor, with coefficient rho capturing spillover strength: disease transmission across district borders in Pakistan, house-price diffusion across contiguous neighbourhoods, or policy imitation among Indonesian regencies.",
         "Estimation must account for simultaneity — neighbours' outcomes and a unit's own outcome determine each other at the same time, since each unit's outcome appears in its neighbours' lags — so maximum likelihood or instrumental methods replace OLS."
        ]
       },
@@ -4048,7 +4054,7 @@
    "study": [
     {
      "heading": "Probability sampling and inclusion probabilities",
-     "body": "A probability sample gives every population member a known, nonzero chance of selection, and analysis weights invert those chances so under-sampled groups count proportionally more. Simple random sampling is the textbook case and rarely the geographic one: frames are lists of villages, blocks, or households with locations attached, travel is expensive, and populations cluster. Design therefore trades statistical efficiency against field cost, explicitly. The non-negotiables are a defined target population, a frame whose coverage gaps are known, documented selection probabilities at every stage, and weights that reconstruct the population from the achieved sample. A sample without known inclusion probabilities, however large, supports description of itself, not inference to a region, a lesson convenience samples of roadside households in rural Nigeria teach repeatedly.",
+     "body": "A probability sample gives every population member a known, nonzero chance of selection, and analysis weights invert those chances so under-sampled groups count proportionally more. Simple random sampling is the textbook case and rarely the geographic one: frames are lists of villages, blocks, or households with locations attached, travel is expensive, and populations cluster. Design therefore trades statistical efficiency against field cost, explicitly. The non-negotiables are a defined target population, a frame whose coverage gaps are known, documented selection probabilities at every stage, and weights that reconstruct the population from the achieved sample. A sample without known inclusion probabilities, however large, supports description of itself, not design-based inference to a region; and known probabilities support design-based estimation only under the stated design and response assumptions, without removing coverage or nonresponse bias, a lesson convenience samples of roadside households in rural Nigeria teach repeatedly.",
      "sourceRefs": [
       "clifford2016",
       "osullivan2010"
@@ -4056,10 +4062,11 @@
     },
     {
      "heading": "Stratification and clustering: variance versus cost",
-     "body": "Stratified sampling divides the population into homogeneous groups, agro-ecological zones in Kenya, urban and rural strata in Bangladesh, elevation bands in Peru, and samples each, guaranteeing representation and usually reducing variance. Cluster sampling selects groups, villages or city blocks, then households within them, slashing travel cost at the price of precision, because neighbours resemble each other and each additional household in a cluster adds less information than an independent draw. The design effect quantifies that price: the ratio of the design's variance to simple random sampling variance at the same size. Two-stage designs, clusters sampled with probability proportional to size then households within, dominate household surveys worldwide, including Demographic and Health Surveys, precisely because they balance these forces with documented probabilities.",
+     "body": "Stratified sampling divides the population into homogeneous groups, agro-ecological zones in Kenya, urban and rural strata in Bangladesh, elevation bands in Peru, and samples each, guaranteeing representation and usually reducing variance. Cluster sampling selects groups, villages or city blocks, then households within them, slashing travel cost at the price of precision, because neighbours resemble each other and each additional household in a cluster adds less information than an independent draw. The design effect quantifies that price: the ratio of the design's variance to simple random sampling variance at the same size. Two-stage designs — clusters sampled with probability proportional to size, then households within — are the usual Demographic and Health Survey design (ICF International 2012) and are widely used in household surveys because they balance cost and precision with documented probabilities.",
      "sourceRefs": [
       "clifford2016",
-      "osullivan2010"
+      "osullivan2010",
+      "dhs-sampling-manual"
      ]
     },
     {
@@ -4072,7 +4079,7 @@
     },
     {
      "heading": "Frames, coverage, and the unmapped population",
-     "body": "Sampling frames age and omit. Census lists miss new informal settlements; address registers miss unregistered dwellings; phone frames miss households without coverage or handsets, patterning exclusion by income, age, and remoteness in Nepal's hills or Brazil's interior. Area frames built from gridded population estimates and satellite imagery now supplement lists, letting teams sample segments of land and enumerate dwellings within, at higher field cost. Coverage error differs from sampling error: no sample size fixes a frame that excludes a population, and weights cannot resurrect groups with zero inclusion probability. Reporting frame source, vintage, and known exclusions beside response rates is what separates a survey of a region from a survey of its reachable fraction.",
+     "body": "Sampling frames age and omit. Census lists miss new informal settlements; address registers miss unregistered dwellings; phone frames miss households without coverage or handsets, patterning exclusion by income, age, and remoteness in Nepal's hills or Brazil's interior. Area frames built from gridded population estimates and satellite imagery now supplement lists, letting teams sample segments of land and enumerate dwellings within, at higher field cost. Coverage error is frame–target mismatch — exclusion, duplication, and inappropriate inclusion — and differs from sampling error: no sample size fixes a frame that excludes a population, and weights cannot resurrect groups with zero inclusion probability. Reporting frame source, vintage, and known exclusions beside response rates is what separates a survey of a region from a survey of its reachable fraction.",
      "sourceRefs": [
       "clifford2016"
      ]
@@ -4152,7 +4159,7 @@
     },
     {
      "term": "Coverage error",
-     "definition": "Bias from frame exclusions; groups with zero selection chance.",
+     "definition": "Frame–target mismatch — exclusion, duplication, or inappropriate inclusion; excluded eligible groups have zero selection chance and create potential bias.",
      "sourceRefs": [
       "clifford2016"
      ]
@@ -4169,28 +4176,26 @@
    "maps": [
     {
      "id": "u7-locator",
-     "title": "Case regions on an equal-area world map",
+     "title": "Illustrative locator countries (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Nigeria",
-      "Bangladesh",
-      "Peru",
-      "Kenya"
+      "Peru"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator symbols, no areal rate",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "claim": "Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Case regions on an equal-area world map. Highlighted: Nigeria, Bangladesh, Peru, Kenya. Highlighted countries locate the case settings for this method; no method values are plotted on this locator.",
+     "altText": "Illustrative locator countries (locator). Highlighted: Nigeria, Peru. Illustrative locator only: these countries are not taught cases and no method values are plotted. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -4435,7 +4440,7 @@
       "Which interviewers worked fastest",
       "The exact income of refusing households",
       "Whether nonresponse is geographically patterned",
-      "The projection used for the sample design and mapping"
+      "Which interviewers worked fastest in each district"
      ],
      "answerIndex": 2,
      "explanation": "Patterned response rates warn where estimates may be biased.",
@@ -4523,6 +4528,11 @@
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
      "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+    },
+    {
+     "id": "dhs-sampling-manual",
+     "citation": "ICF International (2012). Demographic and Health Survey Sampling and Household Listing Manual. MEASURE DHS. https://www.dhsprogram.com/pubs/pdf/DHSM4/DHS6_Sampling_Manual_Sept2012_DHSM4.pdf",
+     "locator": "Section 1.8: DHS designs are usually two-stage probability samples; primary sampling units selected with probability proportional to size, households systematically within clusters."
     }
    ],
    "lecture": {

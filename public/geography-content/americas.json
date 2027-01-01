@@ -200,11 +200,11 @@
      ],
      "claim": "Highlighted places are locators only: United States, Mexico. Charted values are Colorado River mean flow at Lees Ferry (approx.), Nile mean flow at Aswan (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Desert metropolitan growth depends on a shared, over-allocated river and on groundwater.",
      "sourceRef": "usgs-colorado",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: U.S. Geological Survey (n.d.) Colorado River Basin streamflow and water-use data releases.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: U.S. Geological Survey (n.d.) Colorado River Basin streamflow and water-use data releases; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (usgs-colorado): values cited as facts with attribution; Data (nijman-2020): values cited as facts with attribution; Data (un-wup-2025): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: U.S. Geological Survey (n.d.) Colorado River Basin streamflow and water-use data releases; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Albers Equal Area (western United States and northern Mexico) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "River flow as long-term mean annual discharge; no city symbols are scaled by population; chart values are as labelled; connections are described in prose, not drawn as scaled flows. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Colorado flow is a recent-decades mean at Lees Ferry and the Nile comparator a long-term mean at Aswan; periods differ as labelled, so the bars support scale only; no city symbols are scaled by population; chart values are as labelled; connections are described in prose, not drawn as scaled flows. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -367,9 +367,9 @@
      "question": "A polycentric metropolitan region has:",
      "options": [
       "Several centres including edge cities and logistics zones",
-      "One downtown containing nearly all employment and office space",
-      "No suburbs, only a dense historic core city",
-      "Employment only in government office districts"
+      "One downtown holding most employment, retail and office space",
+      "A dense historic core with few suburbs",
+      "Employment concentrated in government office districts"
      ],
      "answerIndex": 0,
      "explanation": "Employment is distributed among multiple centres within one labour market.",
@@ -456,7 +456,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -821,28 +821,21 @@
     },
     {
      "id": "canada-arctic-corridors",
-     "title": "Canada and neighbours: Canada total area including inland water, single labelled value (locator and chart)",
+     "title": "Canada and neighbours: Canada total area including inland water, stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Canada",
       "Greenland",
       "United States of America"
      ],
-     "chartData": [
-      {
-       "label": "Canada total area including inland water (approx.)",
-       "value": 9.98,
-       "unit": "million km2",
-       "sourceRef": "nijman-2020"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Canada, Greenland (Kingdom of Denmark), United States. Charted values are Canada total area including inland water (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Northern extraction and sovereignty run through corridors and treaty territories, not open empty space.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Canada, Greenland (Kingdom of Denmark), United States. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Northern extraction and sovereignty run through corridors and treaty territories, not open empty space.",
      "sourceRef": "nijman-2020",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Canada Albers Equal Area (standard parallels and central meridian derived from the highlighted extent, stated in the caption; no polar inset is rendered)",
-     "normalization": "Land area as labelled; territory share is stated in the chart note, and no corridor flows are drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Land area as labelled; territory share is stated in the chart note, and no corridor flows are drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -855,8 +848,8 @@
       "Greenland": "Greenland (Kingdom of Denmark)",
       "United States of America": "United States"
      },
-     "altText": "Canada and neighbours: Canada total area including inland water, single labelled value (locator and chart). Highlighted: Canada, Greenland (Kingdom of Denmark), United States. Chart values — Canada total area including inland water (approx.) 9.98 million km2. Claim: Highlighted places are locators only: Canada, Greenland (Kingdom of Denmark), United States. Charted values are Canada total area including inland water (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Northern extraction and sovereignty run through corridors and treaty territories, not open empty space. Chart note: Also stated (not plotted on the chart scale): Nunavut share of Canada land area (approx.) 21 percent (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Nunavut share of Canada land area (approx.) 21 percent (source: nijman-2020)."
+     "altText": "Canada and neighbours: Canada total area including inland water, stated value (locator). Highlighted: Canada, Greenland (Kingdom of Denmark), United States. Stated values — Canada total area including inland water (approx.) 9.98 million km2 (source: nijman-2020). Claim: Highlighted places are locators only: Canada, Greenland (Kingdom of Denmark), United States. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Northern extraction and sovereignty run through corridors and treaty territories, not open empty space. Stated values (not plotted): Canada total area including inland water (approx.) 9.98 million km2 (source: nijman-2020). Also stated: Nunavut share of Canada land area (approx.) 21 percent (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Canada total area including inland water (approx.) 9.98 million km2 (source: nijman-2020). Also stated: Nunavut share of Canada land area (approx.) 21 percent (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -1094,7 +1087,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -1156,7 +1149,7 @@
      "id": "canada-us-northwest-passage",
      "citation": "Government of Canada and United States Department of State, stated positions on the Northwest Passage.",
      "locator": "Canada states the waters of its Arctic archipelago, including the Northwest Passage, are internal waters; the United States regards the passage as an international strait.",
-     "vintage": "Positions as stated by each government; no dated document is cited in this record"
+     "vintage": "Positions as stated by each government"
     }
    ],
    "lecture": {
@@ -1474,33 +1467,20 @@
     },
     {
      "id": "mexico-dry-north-water",
-     "title": "Mexico: arid or semi-arid share and derived remainder (locator and chart)",
+     "title": "Mexico: arid or semi-arid share stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Mexico",
       "United States of America"
      ],
-     "chartData": [
-      {
-       "label": "Share of Mexico classified arid or semi-arid (approx.)",
-       "value": 50,
-       "unit": "percent of national territory",
-       "sourceRef": "ipcc-ar6-central-south-america"
-      },
-      {
-       "label": "Remainder not classified arid or semi-arid (derived remainder)",
-       "value": 50,
-       "unit": "percent of national territory",
-       "sourceRef": "ipcc-ar6-central-south-america"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Mexico, United States. Charted values are Share of Mexico classified arid or semi-arid (approx.), Remainder not classified arid or semi-arid (derived remainder). Context from the text, not drawn: Northern farming and cities depend on allocated, dammed rivers in an arid landscape.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Mexico, United States. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Northern farming and cities depend on allocated, dammed rivers in an arid landscape.",
      "sourceRef": "ipcc-ar6-central-south-america",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Castellanos, E. J. et al. (2022) Central and South America. In: Climate Change 2022: Impacts, Adaptation and Vulnerability, IPCC AR6 WGII. Cambridge University Press. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Castellanos, E. J. et al. (2022) Central and South America. In: Climate Change 2022: Impacts, Adaptation and Vulnerability, IPCC AR6 WGII. Cambridge University Press. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (ipcc-ar6-central-south-america): assessment values cited as facts; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Castellanos, E. J. et al. (2022) Central and South America. In: Climate Change 2022: Impacts, Adaptation and Vulnerability, IPCC AR6 WGII. Cambridge University Press; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Mexico Albers Equal Area (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "The bars are shares of national territory: the share classified arid or semi-arid and its derived complement, which sum to 100 percent by construction. No river discharge is charted; treaty allocation is discussed in prose only. The aridity classification scheme and baseline are not identified in the cited record, so the share is approximate. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "The stated share is a share of national territory classified arid or semi-arid; no complement series is plotted. No river discharge is charted; treaty allocation is discussed in prose only. The aridity classification scheme and baseline are not identified in the cited record, so the share is approximate. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -1513,8 +1493,8 @@
       "Mexico": "Mexico",
       "United States of America": "United States"
      },
-     "altText": "Mexico: arid or semi-arid share and derived remainder (locator and chart). Highlighted: Mexico, United States. Chart values — Share of Mexico classified arid or semi-arid (approx.) 50 percent of national territory; Remainder not classified arid or semi-arid (derived remainder) 50 percent of national territory. Claim: Highlighted places are locators only: Mexico, United States. Charted values are Share of Mexico classified arid or semi-arid (approx.), Remainder not classified arid or semi-arid (derived remainder). Context from the text, not drawn: Northern farming and cities depend on allocated, dammed rivers in an arid landscape. Chart note: Also stated (not plotted on the chart scale): Colorado River allocation to Mexico (approx.) 1.85 billion m3 per year, treaty allocation (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Colorado River allocation to Mexico (approx.) 1.85 billion m3 per year, treaty allocation (source: nijman-2020)."
+     "altText": "Mexico: arid or semi-arid share stated value (locator). Highlighted: Mexico, United States. Stated values — Share of Mexico classified arid or semi-arid (approx.) 50 percent of national territory (source: ipcc-ar6-central-south-america). Claim: Highlighted places are locators only: Mexico, United States. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Northern farming and cities depend on allocated, dammed rivers in an arid landscape. Stated values (not plotted): Share of Mexico classified arid or semi-arid (approx.) 50 percent of national territory (source: ipcc-ar6-central-south-america). Also stated: Colorado River allocation to Mexico (approx.) 1.85 billion m3 per year, treaty allocation (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Share of Mexico classified arid or semi-arid (approx.) 50 percent of national territory (source: ipcc-ar6-central-south-america). Also stated: Colorado River allocation to Mexico (approx.) 1.85 billion m3 per year, treaty allocation (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -1628,9 +1608,9 @@
     {
      "question": "A primate city is one that:",
      "options": [
-      "Was founded before all other national cities",
+      "Was founded earlier than other national cities and ports",
       "Dwarfs the next cities and dominates national life",
-      "Contains only government and military administrative functions",
+      "Holds government and military functions",
       "Has stopped growing in population terms"
      ],
      "answerIndex": 1,
@@ -1674,11 +1654,11 @@
      ]
     },
     {
-     "question": "Nearshoring has recently favoured Mexico because firms want:",
+     "question": "Nearshoring has recently favoured Mexico mainly because:",
      "options": [
-      "Industrial sites need neither highways nor reliable electricity",
-      "Wages are lower than in every competing Asian location",
-      "Trade rules no longer apply to cross-border production",
+      "Industrial sites offer cheap land far from transport links and ports",
+      "Wages undercut competing Asian locations",
+      "Trade rules were suspended for cross-border production",
       "Production closer to the United States market shortens supply lines"
      ],
      "answerIndex": 3,
@@ -1750,7 +1730,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -2001,7 +1981,7 @@
     },
     {
      "heading": "Common errors and takeaways",
-     "body": "First, treating Central America as a single country or as Mexico's backyard: the seven isthmus states south of Mexico — Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica and Panama — several language regimes, and distinct Indigenous jurisdictions divide the corridor; Mexico is treated separately in this course although some regional schemes group it with Central America. Second, seeing the canal as pure engineering, when its watershed forests and rainfall are the operating system. Third, describing migration as a flow without chokepoints, prices, and policy attribution. The takeaway is corridor logic: narrowness concentrates value and risk at the same points — canal, Darién, dry corridor, highland capitals — and governance of those points decides regional outcomes.",
+     "body": "First, treating Central America as a single country or as Mexico's backyard: the seven isthmus states south of Mexico — Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica and Panama — several language regimes, and distinct Indigenous jurisdictions divide the corridor; Mexico is grouped with North America in the preceding units, although some regional schemes group it with Central America. Second, seeing the canal as pure engineering, when its watershed forests and rainfall are the operating system. Third, describing migration as a flow without chokepoints, prices, and policy attribution. The takeaway is corridor logic: narrowness concentrates value and risk at the same points — canal, Darién, dry corridor, highland capitals — and governance of those points decides regional outcomes.",
      "sourceRefs": [
       "nijman-2020",
       "acp-annual",
@@ -2105,7 +2085,7 @@
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Central America Albers Equal Area (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "National population totals; no city symbols are scaled by population; chart values are as labelled. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Definitions and years differ as labelled, so bar lengths support scale only, not exact shares or ratios. National population totals; no city symbols are scaled by population; chart values are as labelled. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -2130,7 +2110,7 @@
     },
     {
      "id": "isthmus-risk-flows",
-     "title": "Isthmus states: remittances to El Salvador as share of GDP — single labelled value, no comparison series (locator and chart)",
+     "title": "Isthmus states: remittances to El Salvador as share of GDP, stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Guatemala",
@@ -2140,21 +2120,14 @@
       "Costa Rica",
       "Panama"
      ],
-     "chartData": [
-      {
-       "label": "Remittances to El Salvador (approx.)",
-       "value": 24,
-       "unit": "percent of GDP (2023)",
-       "sourceRef": "world-bank-wdi"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama. Charted values are Remittances to El Salvador (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Drought, storms and enforcement concentrate risk at corridor chokepoints such as the Darién.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Drought, storms and enforcement concentrate risk at corridor chokepoints such as the Darién.",
      "sourceRef": "world-bank-wdi",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: World Bank (2025) World Development Indicators. Stated values in chart note: International Organization for Migration (2026) New South American Migration Routes Gain Ground as Darien Crossings Plunge 90%.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: World Bank (2025) World Development Indicators. Stated values in chart note: International Organization for Migration (2026) New South American Migration Routes Gain Ground as Darien Crossings Plunge 90%.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (world-bank-wdi): CC BY 4.0; Data (iom-darien-2026): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: World Bank (2025) World Development Indicators; International Organization for Migration (2026) New South American Migration Routes Gain Ground as Darien Crossings Plunge 90%. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Central America Albers Equal Area (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Remittances as share of GDP; crossings as recorded annual count, not unique persons; connections are described in prose, not drawn as scaled flows. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only. The remittances value is the World Bank WDI personal remittances received share of GDP for 2023.",
+     "normalization": "Remittances as share of GDP; crossings as recorded annual count, not unique persons; connections are described in prose, not drawn as scaled flows. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted. The remittances value is the World Bank WDI personal remittances received share of GDP for 2023.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -2171,8 +2144,8 @@
       "Costa Rica": "Costa Rica",
       "Panama": "Panama"
      },
-     "altText": "Isthmus states: remittances to El Salvador as share of GDP — single labelled value, no comparison series (locator and chart). Highlighted: Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama. Chart values — Remittances to El Salvador (approx.) 24 percent of GDP (2023). Claim: Highlighted places are locators only: Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama. Charted values are Remittances to El Salvador (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Drought, storms and enforcement concentrate risk at corridor chokepoints such as the Darién. Chart note: Also stated (not plotted on the chart scale): Darién crossings recorded (approx.) 520 thousand people in 2023, collapsing thereafter (90 per cent decline in January-June 2026 versus first half of 2025, IOM) (source: iom-darien-2026). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Darién crossings recorded (approx.) 520 thousand people in 2023, collapsing thereafter (90 per cent decline in January-June 2026 versus first half of 2025, IOM) (source: iom-darien-2026)."
+     "altText": "Isthmus states: remittances to El Salvador as share of GDP, stated value (locator). Highlighted: Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama. Stated values — Remittances to El Salvador (approx.) 24 percent of GDP (2023) (source: world-bank-wdi). Claim: Highlighted places are locators only: Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Drought, storms and enforcement concentrate risk at corridor chokepoints such as the Darién. Stated values (not plotted): Remittances to El Salvador (approx.) 24 percent of GDP (2023) (source: world-bank-wdi). Also stated: Darién crossings recorded (approx.) 520 thousand recorded crossings in 2023, collapsing thereafter (90 per cent decline in January-June 2026 versus first half of 2025, IOM) (source: iom-darien-2026). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Remittances to El Salvador (approx.) 24 percent of GDP (2023) (source: world-bank-wdi). Also stated: Darién crossings recorded (approx.) 520 thousand recorded crossings in 2023, collapsing thereafter (90 per cent decline in January-June 2026 versus first half of 2025, IOM) (source: iom-darien-2026)."
     }
    ],
    "cards": [
@@ -2256,7 +2229,7 @@
      "options": [
       "Desalination plants built along both ocean coasts",
       "Tidal range at the canal locks",
-      "Snowmelt from high Andean glaciers far to the south",
+      "Snowmelt from high Andean glaciers",
       "Rainfall and forest cover in its watershed"
      ],
      "answerIndex": 3,
@@ -2286,8 +2259,8 @@
     {
      "question": "A comarca in Panama is:",
      "options": [
-      "A free-trade zone beside the canal ports and locks",
-      "A military base leased to foreign armed forces",
+      "A free-trade zone beside the canal",
+      "A military base leased to foreign armed forces and contractors",
       "A province governed directly from Panama City",
       "A recognised Indigenous territory with authorities"
      ],
@@ -2324,7 +2297,7 @@
       "Mainly receipts from international tourism"
      ],
      "answerIndex": 0,
-     "explanation": "Personal remittances received were about 24 percent of GDP for El Salvador in 2023 on the World Bank WDI series charted in this unit; they are household transfers, not government aid or tourism receipts. No Honduras share is stated here.",
+     "explanation": "Personal remittances received were about 24 percent of GDP for El Salvador in 2023 on the World Bank WDI series stated in the figure note; they are household transfers, not government aid or tourism receipts.",
      "claimRef": "central-america-isthmus-corridor-panama:migration-routes-through-the-corridor",
      "mapRef": null,
      "sourceRefs": [
@@ -2369,9 +2342,9 @@
      "question": "Treating Central America as one country misleads because:",
      "options": [
       "Languages and jurisdictions differ across states",
-      "No Indigenous peoples live anywhere in the corridor",
-      "All seven isthmus states share one government and currency",
-      "Every state uses the Panama Canal on equal terms"
+      "Indigenous peoples are concentrated in one state",
+      "The isthmus states share a government and currency",
+      "Canal revenues are shared across the isthmus"
      ],
      "answerIndex": 0,
      "explanation": "The seven isthmus states south of Mexico and multiple Indigenous jurisdictions divide the corridor.",
@@ -2411,7 +2384,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -2539,7 +2512,7 @@
       {
        "heading": "Common errors and takeaways",
        "bullets": [
-        "First, treating Central America as a single country or as Mexico's backyard: the seven isthmus states south of Mexico — Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica and Panama — several language regimes, and distinct Indigenous jurisdictions divide the corridor; Mexico is treated separately in this course although some regional schemes group it with Central America."
+        "First, treating Central America as a single country or as Mexico's backyard: the seven isthmus states south of Mexico — Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica and Panama — several language regimes, and distinct Indigenous jurisdictions divide the corridor; Mexico is grouped with North America in the preceding units, although some regional schemes group it with Central America."
        ],
        "mapRef": "isthmus-risk-flows"
       }
@@ -2602,7 +2575,7 @@
       {
        "heading": "Common errors and takeaways",
        "bullets": [
-        "First, treating Central America as a single country or as Mexico's backyard: the seven isthmus states south of Mexico — Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica and Panama — several language regimes, and distinct Indigenous jurisdictions divide the corridor; Mexico is treated separately in this course although some regional schemes group it with Central America."
+        "First, treating Central America as a single country or as Mexico's backyard: the seven isthmus states south of Mexico — Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica and Panama — several language regimes, and distinct Indigenous jurisdictions divide the corridor; Mexico is grouped with North America in the preceding units, although some regional schemes group it with Central America."
        ],
        "mapRef": "isthmus-risk-flows"
       }
@@ -2817,7 +2790,7 @@
     },
     {
      "id": "caribbean-risk-energy",
-     "title": "Caribbean islands: Haiti population — single labelled value, no comparison series (locator and chart)",
+     "title": "Caribbean islands: Haiti and Cuba populations (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Cuba",
@@ -2836,15 +2809,21 @@
        "value": 11.8,
        "unit": "million people (2024)",
        "sourceRef": "un-wpp-2024"
+      },
+      {
+       "label": "Cuba population (approx.)",
+       "value": 11,
+       "unit": "million people (2024)",
+       "sourceRef": "un-wpp-2024"
       }
      ],
-     "claim": "Highlighted places are locators only: Cuba, Haiti, Dominican Republic, Jamaica, Puerto Rico (United States), Trinidad and Tobago, Barbados, Grenada, Dominica. Charted values are Haiti population (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: The chart states Haiti's population only; storm exposure, water storage and fuel imports are described in the text and no island is shaded by those variables.",
+     "claim": "Highlighted places are locators only: Cuba, Haiti, Dominican Republic, Jamaica, Puerto Rico (United States), Trinidad and Tobago, Barbados, Grenada, Dominica. Charted values are Haiti population (approx.), Cuba population (approx.). Context from the text, not drawn: The chart states Haiti's population only; storm exposure, water storage and fuel imports are described in the text and no island is shaded by those variables.",
      "sourceRef": "un-wpp-2024",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Caribbean Albers Equal Area (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Haiti population is a 2024 national estimate; no tourism, storm, water or fuel series is charted. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Haiti population is a 2024 national estimate; no tourism, storm, water or fuel series is charted. Haiti and Cuba populations are 2024 national estimates on the same basis. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -2863,7 +2842,7 @@
       "Grenada": "Grenada",
       "Dominica": "Dominica"
      },
-     "altText": "Caribbean islands: Haiti population — single labelled value, no comparison series (locator and chart). Highlighted: Cuba, Haiti, Dominican Republic, Jamaica, Puerto Rico (United States), Trinidad and Tobago, Barbados, Grenada, Dominica. Chart values — Haiti population (approx.) 11.8 million people (2024). Claim: Highlighted places are locators only: Cuba, Haiti, Dominican Republic, Jamaica, Puerto Rico (United States), Trinidad and Tobago, Barbados, Grenada, Dominica. Charted values are Haiti population (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: The chart states Haiti's population only; storm exposure, water storage and fuel imports are described in the text and no island is shaded by those variables. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Caribbean islands: Haiti and Cuba populations (locator and chart). Highlighted: Cuba, Haiti, Dominican Republic, Jamaica, Puerto Rico (United States), Trinidad and Tobago, Barbados, Grenada, Dominica. Chart values — Haiti population (approx.) 11.8 million people (2024); Cuba population (approx.) 11 million people (2024). Claim: Highlighted places are locators only: Cuba, Haiti, Dominican Republic, Jamaica, Puerto Rico (United States), Trinidad and Tobago, Barbados, Grenada, Dominica. Charted values are Haiti population (approx.), Cuba population (approx.). Context from the text, not drawn: The chart states Haiti's population only; storm exposure, water storage and fuel imports are described in the text and no island is shaded by those variables. Direct labels, not colour alone, identify highlighted places."
     }
    ],
    "cards": [
@@ -3058,10 +3037,10 @@
     {
      "question": "Calling small islands 'inherently vulnerable' misleads because:",
      "options": [
-      "Income and institutions vary little between island states",
-      "Hazard is meteorological, while exposure and vulnerability are built by policy and settlement",
-      "Storm exposure is the main difference between island states",
-      "Debt and energy dependence are fixed by island size"
+      "Income and institutions vary between island states",
+      "Hazard is meteorological; exposure and vulnerability are built",
+      "Storm exposure differs with latitude and island size",
+      "Debt and energy dependence track island size and imports"
      ],
      "answerIndex": 1,
      "explanation": "Hazard, exposure and vulnerability differ: coastal development creates exposure, and debt, land policy and energy dependence shape vulnerability.",
@@ -3100,7 +3079,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -3472,7 +3451,7 @@
     },
     {
      "id": "andes-mining-water",
-     "title": "Andean states: Peru and Chile copper production ranks (locator and chart)",
+     "title": "Andean states: Peru and Chile copper production ranks stated (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Peru",
@@ -3481,27 +3460,14 @@
       "Ecuador",
       "Colombia"
      ],
-     "chartData": [
-      {
-       "label": "Peru copper production rank (approx.)",
-       "value": 2,
-       "unit": "world rank by output (2023)",
-       "sourceRef": "usgs-mineral-2024"
-      },
-      {
-       "label": "Chile copper production rank (approx., comparator)",
-       "value": 1,
-       "unit": "world rank by output (2023)",
-       "sourceRef": "usgs-mineral-2024"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Peru, Bolivia, Chile, Ecuador, Colombia. Charted values are Peru copper production rank (approx.), Chile copper production rank (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: World-scale mining and shrinking glaciers compete for the same highland water.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Peru, Bolivia, Chile, Ecuador, Colombia. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: World-scale mining and shrinking glaciers compete for the same highland water.",
      "sourceRef": "usgs-mineral-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: U.S. Geological Survey (2024) Mineral Commodity Summaries 2024.; U.S. Geological Survey (2024) Mineral Commodity Summaries 2024, Copper appendix. Stated values in chart note: Castellanos, E. J. et al. (2022) Central and South America. In: Climate Change 2022: Impacts, Adaptation and Vulnerability, IPCC AR6 WGII. Cambridge University Press.",
-     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (usgs-mineral-2024): values cited as facts with attribution; Data (ipcc-ar6-central-south-america): assessment values cited as facts; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: U.S. Geological Survey (2024) Mineral Commodity Summaries 2024; U.S. Geological Survey (2024) Mineral Commodity Summaries 2024, Copper appendix. Stated values in chart note: Castellanos, E. J. et al. (2022) Central and South America. In: Climate Change 2022: Impacts, Adaptation and Vulnerability, IPCC AR6 WGII. Cambridge University Press.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (usgs-mineral-2024): public domain (United States government publication); Data (ipcc-ar6-central-south-america): assessment values cited as facts; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: U.S. Geological Survey (2024) Mineral Commodity Summaries 2024; Castellanos, E. J. et al. (2022) Central and South America. In: Climate Change 2022: Impacts, Adaptation and Vulnerability, IPCC AR6 WGII. Cambridge University Press. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "South America Albers Equal Area (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Copper production ranks are ordinal labels (first, second), not magnitudes: bar length must not be read as output, and the gap between ranks says nothing about the gap in production. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Copper production ranks are ordinal (first, second), not magnitudes; the gap between ranks says nothing about the gap in production. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -3517,8 +3483,8 @@
       "Ecuador": "Ecuador",
       "Colombia": "Colombia"
      },
-     "altText": "Andean states: Peru and Chile copper production ranks (locator and chart). Highlighted: Peru, Bolivia, Chile, Ecuador, Colombia. Chart values — Peru copper production rank (approx.) 2 world rank by output (2023); Chile copper production rank (approx., comparator) 1 world rank by output (2023). Claim: Highlighted places are locators only: Peru, Bolivia, Chile, Ecuador, Colombia. Charted values are Peru copper production rank (approx.), Chile copper production rank (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: World-scale mining and shrinking glaciers compete for the same highland water. Chart note: Also stated (not plotted on the chart scale): Tropical Andean glacier area loss since 1970s (approx.) 40 percent, regional estimate (source: ipcc-ar6-central-south-america). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Tropical Andean glacier area loss since 1970s (approx.) 40 percent, regional estimate (source: ipcc-ar6-central-south-america)."
+     "altText": "Andean states: Peru and Chile copper production ranks stated (locator). Highlighted: Peru, Bolivia, Chile, Ecuador, Colombia. Stated values — Peru copper production rank (approx.) 2 world rank by output (2023) (source: usgs-mineral-2024); Chile copper production rank (approx., comparator) 1 world rank by output (2023) (source: usgs-mineral-2024). Claim: Highlighted places are locators only: Peru, Bolivia, Chile, Ecuador, Colombia. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: World-scale mining and shrinking glaciers compete for the same highland water. Stated values (not plotted): Peru copper production rank (approx.) 2 world rank by output (2023) (source: usgs-mineral-2024); Chile copper production rank (approx., comparator) 1 world rank by output (2023) (source: usgs-mineral-2024). Also stated: Tropical Andean glacier area loss since 1970s (approx.) 40 percent, regional estimate (source: ipcc-ar6-central-south-america). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Peru copper production rank (approx.) 2 world rank by output (2023) (source: usgs-mineral-2024); Chile copper production rank (approx., comparator) 1 world rank by output (2023) (source: usgs-mineral-2024). Also stated: Tropical Andean glacier area loss since 1970s (approx.) 40 percent, regional estimate (source: ipcc-ar6-central-south-america)."
     }
    ],
    "cards": [
@@ -3696,10 +3662,10 @@
     {
      "question": "The vertical archipelago spread risk by:",
      "options": [
-      "Storing all harvests in one granary",
-      "Farming only the warmest valley floor",
+      "Storing harvests in a central granary",
+      "Farming the warmest valley floor",
       "Holding plots across several altitude floors",
-      "Moving villages each season to the Pacific coast"
+      "Moving villages seasonally to the Pacific coast"
      ],
      "answerIndex": 2,
      "explanation": "Different floors fail in different years, buffering households.",
@@ -3755,7 +3721,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -4080,7 +4046,7 @@
    "maps": [
     {
      "id": "amazon-basin",
-     "title": "Amazon drainage basin states and wider Amazonia: drainage basin area, single labelled value (locator and chart)",
+     "title": "Amazon drainage basin states and wider Amazonia: drainage basin area stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Brazil",
@@ -4093,21 +4059,14 @@
       "Suriname",
       "French Guiana"
      ],
-     "chartData": [
-      {
-       "label": "Amazon drainage basin area (approx.)",
-       "value": 7,
-       "unit": "million km2",
-       "sourceRef": "raisg-2022"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Brazil, Peru, Colombia, Ecuador, Bolivia, Venezuela, Guyana, Suriname, French Guiana (France). Charted values are Amazon drainage basin area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: River cities and Indigenous territories, not empty forest, organise the basin.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Brazil, Peru, Colombia, Ecuador, Bolivia, Venezuela, Guyana, Suriname, French Guiana (France). No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: River cities and Indigenous territories, not empty forest, organise the basin.",
      "sourceRef": "raisg-2022",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Red Amazónica de Información Socioambiental Georreferenciada (2022) Amazonia under pressure and Indigenous territories compilations.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Red Amazónica de Información Socioambiental Georreferenciada (2022) Amazonia under pressure and Indigenous territories compilations.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Red Amazónica de Información Socioambiental Georreferenciada (2022) Amazonia under pressure and Indigenous territories compilations; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Red Amazónica de Información Socioambiental Georreferenciada (2022) Amazonia under pressure and Indigenous territories compilations.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (raisg-2022): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Red Amazónica de Información Socioambiental Georreferenciada (2022) Amazonia under pressure and Indigenous territories compilations. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "South America Albers Equal Area (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Basin area as labelled; Indigenous-territory share is stated in the chart note, and no basin boundary or territory polygons are drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Basin area as labelled; Indigenous-territory share is stated in the chart note, and no basin boundary or territory polygons are drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -4126,8 +4085,8 @@
       "Suriname": "Suriname",
       "French Guiana": "French Guiana (France)"
      },
-     "altText": "Amazon drainage basin states and wider Amazonia: drainage basin area, single labelled value (locator and chart). Highlighted: Brazil, Peru, Colombia, Ecuador, Bolivia, Venezuela, Guyana, Suriname, French Guiana (France). Chart values — Amazon drainage basin area (approx.) 7 million km2. Claim: Highlighted places are locators only: Brazil, Peru, Colombia, Ecuador, Bolivia, Venezuela, Guyana, Suriname, French Guiana (France). Charted values are Amazon drainage basin area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: River cities and Indigenous territories, not empty forest, organise the basin. Chart note: Also stated (not plotted on the chart scale): Indigenous territories cover roughly a quarter of the RAISG-defined Amazonia region (approx., not of the hydrological drainage basin; source: raisg-2022). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Indigenous territories cover roughly a quarter of the RAISG-defined Amazonia region (approx., not of the hydrological drainage basin; source: raisg-2022)."
+     "altText": "Amazon drainage basin states and wider Amazonia: drainage basin area stated value (locator). Highlighted: Brazil, Peru, Colombia, Ecuador, Bolivia, Venezuela, Guyana, Suriname, French Guiana (France). Stated values — Amazon drainage basin area (approx.) 7 million km2 (source: raisg-2022). Claim: Highlighted places are locators only: Brazil, Peru, Colombia, Ecuador, Bolivia, Venezuela, Guyana, Suriname, French Guiana (France). No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: River cities and Indigenous territories, not empty forest, organise the basin. Stated values (not plotted): Amazon drainage basin area (approx.) 7 million km2 (source: raisg-2022). Also stated: Indigenous territories cover roughly a quarter of the RAISG-defined Amazonia region (approx., not of the hydrological drainage basin; source: raisg-2022). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Amazon drainage basin area (approx.) 7 million km2 (source: raisg-2022). Also stated: Indigenous territories cover roughly a quarter of the RAISG-defined Amazonia region (approx., not of the hydrological drainage basin; source: raisg-2022)."
     },
     {
      "id": "amazon-deforestation",
@@ -4304,9 +4263,9 @@
      "question": "Moisture recycling means the forest:",
      "options": [
       "Returns water to the air, feeding downwind rain",
-      "Stores rainfall only in deep aquifers",
-      "Prevents rivers from flooding seasonally",
-      "Imports all rainfall from the Atlantic"
+      "Stores rainfall in deep aquifers",
+      "Damps seasonal river flooding",
+      "Draws rainfall in from the Atlantic trade winds"
      ],
      "answerIndex": 0,
      "explanation": "Evapotranspiration sustains rainfall far inland.",
@@ -4373,7 +4332,7 @@
       "Satellite monitoring was suspended, so clearing went unmeasured"
      ],
      "answerIndex": 1,
-     "explanation": "Policy and market measures cut clearing before later reversals.",
+     "explanation": "A fall in clearing followed by later reversals shows timing, not by itself how much each candidate cause contributed.",
      "claimRef": "south-america-amazon-basin-deforestation-indigenous-territories:deforestation-fronts-roads-cattle-soy",
      "mapRef": null,
      "sourceRefs": [
@@ -4409,7 +4368,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -4650,7 +4609,7 @@
     },
     {
      "heading": "Drought, fire, and climate stress",
-     "body": "Central Chile's megadrought, documented from about 2010 through the period covered by the cited study, cut reservoir levels, farm output, and hydropower, with attribution studies linking its persistence in that period to both natural variability and warming; later climatic conditions are not stated here. Southeastern South America faces intensifying rainfall extremes and flooding in the Paraná–Plata basin, while Pantanal and Chaco fires in drought years burn wetlands and dry forest at large scale. São Paulo's water crises showed megacity supply exposed to catchment drought and pollution. Adaptation — water-rights reform, wetland protection, fire management, urban drainage — is challenged among export agriculture, cities, energy, and Indigenous and smallholder users who hold least storage and credit. River-basin institutions in the Plata system must therefore allocate flood storage, navigation, hydropower, and irrigation across five states whose farm and city calendars no longer align with historic flow records, making shared measurement and treaty updating practical adaptation rather than diplomacy alone.",
+     "body": "Central Chile's megadrought, documented from about 2010 through the period covered by the cited study, cut reservoir levels, farm output, and hydropower, with attribution studies linking its persistence in that period to both natural variability and warming. Southeastern South America faces intensifying rainfall extremes and flooding in the Paraná–Plata basin, while Pantanal and Chaco fires in drought years burn wetlands and dry forest at large scale. São Paulo's water crises showed megacity supply exposed to catchment drought and pollution. Adaptation — water-rights reform, wetland protection, fire management, urban drainage — is challenged among export agriculture, cities, energy, and Indigenous and smallholder users who hold least storage and credit. River-basin institutions in the Plata system must therefore allocate flood storage, navigation, hydropower, and irrigation across five states whose farm and city calendars no longer align with historic flow records, making shared measurement and treaty updating practical adaptation rather than diplomacy alone.",
      "sourceRefs": [
       "garreaud-2020",
       "ipcc-ar6-central-south-america",
@@ -4810,10 +4769,10 @@
      "claim": "Highlighted places are locators only: Brazil, Paraguay, Argentina, Chile, Uruguay. Charted values are Argentina population (approx.), Brazil population (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Soy, beef, copper and lithium frontiers press Indigenous territories from cerrado to Atacama.",
      "sourceRef": "un-wpp-2024",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Stated values in chart note: U.S. Geological Survey (2024) Mineral Commodity Summaries 2024, Copper appendix.",
-     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (usgs-copper-2024): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (usgs-copper-2024): public domain (United States government publication); Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; U.S. Geological Survey (2024) Mineral Commodity Summaries 2024, Copper appendix. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "South America Albers Equal Area (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "National population total as labelled; no frontier extents are drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Definitions and years differ as labelled, so bar lengths support scale only, not exact shares or ratios. National population total as labelled; no frontier extents are drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -4979,10 +4938,10 @@
     {
      "question": "In the period covered by the cited study, Central Chile's megadrought:",
      "options": [
-      "Ended with record reservoir levels across central Chile",
+      "Ended with record reservoir levels across central Chile and the Andes",
       "Persisted through the 2010s in the cited study, cutting water supply",
-      "Affected only the Atacama desert in the far north",
-      "Increased hydropower output steadily every year since"
+      "Was centred on the Atacama desert in the far north",
+      "Raised hydropower output through the study period"
      ],
      "answerIndex": 1,
      "explanation": "Persistent drought strains farms, cities and power.",
@@ -5069,7 +5028,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "North America and Middle/South America realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -5179,7 +5138,7 @@
       {
        "heading": "Drought, fire, and climate stress",
        "bullets": [
-        "Central Chile's megadrought, documented from about 2010 through the period covered by the cited study, cut reservoir levels, farm output, and hydropower, with attribution studies linking its persistence in that period to both natural variability and warming; later climatic conditions are not stated here."
+        "Central Chile's megadrought, documented from about 2010 through the period covered by the cited study, cut reservoir levels, farm output, and hydropower, with attribution studies linking its persistence in that period to both natural variability and warming."
        ]
       },
       {
@@ -5242,7 +5201,7 @@
       {
        "heading": "Drought, fire, and climate stress",
        "bullets": [
-        "Central Chile's megadrought, documented from about 2010 through the period covered by the cited study, cut reservoir levels, farm output, and hydropower, with attribution studies linking its persistence in that period to both natural variability and warming; later climatic conditions are not stated here."
+        "Central Chile's megadrought, documented from about 2010 through the period covered by the cited study, cut reservoir levels, farm output, and hydropower, with attribution studies linking its persistence in that period to both natural variability and warming."
        ]
       },
       {

@@ -147,26 +147,17 @@
    "maps": [
     {
      "id": "u1-warming-pattern",
-     "title": "Where warming is largest: land and ocean contrast, 2011-2020",
+     "title": "Land and ocean warming contrast, 2011-2020 (global averages; highlights are locators, not a warming ranking)",
      "kind": "diagram",
-     "dataSource": "IPCC AR6 WGI observed-change assessment, redrawn as regional comparison; Natural Earth 110m basemap",
-     "license": "Original chart/locator using IPCC assessed factual values with full citation; no IPCC figure is reproduced or altered. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original artwork is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "IPCC AR6 WGI observed-change assessment, redrawn as regional comparison",
+     "license": "Original chart using IPCC assessed factual values with full citation; no IPCC figure is reproduced or altered. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: IPCC AR6 Working Group I (2021) assessed values, original chart. Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection for the locator panel (categorical highlights only, no area comparison claimed); chart panel has no projection",
      "normalization": "Temperature anomaly in degrees Celsius against 1850-1900, 2011-2020 mean, for global, land and ocean averages as assessed in AR6; Arctic amplification is stated qualitatively in the text, not plotted. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks; three labelled assessed values beside the locator highlights",
+     "classBreaks": "No class breaks; three labelled assessed values as a chart; no country highlights are drawn, because no country-specific anomalies are charted",
      "claim": "Warming is spatially uneven: land warming (1.59 degrees Celsius) exceeds the global mean (1.09 degrees) and ocean warming (0.88 degrees) lags, 2011-2020 against 1850-1900. Arctic warming, assessed by AR6 as faster than the global mean, is described in the text and not charted here.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "highlightRegions": [
-      "Russia",
-      "Canada",
-      "Greenland",
-      "Australia",
-      "Brazil",
-      "India",
-      "Nigeria",
-      "Indonesia"
-     ],
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "highlightRegions": [],
      "chartData": [
       {
        "label": "Global mean warming, 2011-2020 vs 1850-1900",
@@ -191,7 +182,7 @@
       "ipcc-ar6-wg1-2021",
       "natural-earth"
      ],
-     "altText": "Where warming is largest: land and ocean contrast, 2011-2020. Warming is spatially uneven: land warming (1.59 degrees Celsius) exceeds the global mean (1.09 degrees) and ocean warming (0.88 degrees) lags, 2011-2020 against 1850-1900. Arctic warming, assessed by AR6 as faster than the global mean, is described in the text and not charted here. Highlighted: Russia, Canada, Greenland, Australia, Brazil, India, Nigeria, Indonesia. Chart values: Global mean warming, 2011-2020 vs 1850-1900: 1.09 degrees Celsius (IPCC AR6 assessed); Land warming, 2011-2020 vs 1850-1900: 1.59 degrees Celsius (IPCC AR6 assessed); Ocean warming, 2011-2020 vs 1850-1900: 0.88 degrees Celsius (IPCC AR6 assessed).",
+     "altText": "Land and ocean warming contrast, 2011-2020 (global averages; highlights are locators, not a warming ranking). Warming is spatially uneven: land warming (1.59 degrees Celsius) exceeds the global mean (1.09 degrees) and ocean warming (0.88 degrees) lags, 2011-2020 against 1850-1900. Arctic warming, assessed by AR6 as faster than the global mean, is described in the text and not charted here. Chart values: Global mean warming, 2011-2020 vs 1850-1900: 1.09 degrees Celsius (IPCC AR6 assessed); Land warming, 2011-2020 vs 1850-1900: 1.59 degrees Celsius (IPCC AR6 assessed); Ocean warming, 2011-2020 vs 1850-1900: 0.88 degrees Celsius (IPCC AR6 assessed).",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     },
     {
@@ -202,7 +193,7 @@
      "license": "Original chart/locator using IPCC assessed factual values with full citation; no IPCC figure is reproduced or altered. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original artwork is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Data and cases: IPCC AR6 Working Group I (2021) and Working Group II (2022) assessed values, original chart/locator. Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; no quantity scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Locator only; no quantity scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Mozambique, Pakistan, Peru, Mali, Bangladesh, Tuvalu, Kenya, Philippines. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
      "claim": "Locator countries for regions where extremes and ice loss are documented across Africa, Asia, South America, and the Pacific; each highlighted country locates a regional case type, and subnational cases are located by host country only.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -221,7 +212,7 @@
       "natural-earth",
       "ipcc-ar6-wg1-2021"
      ],
-     "altText": "Observed extremes and cryosphere regions: locator countries. Locator countries for regions where extremes and ice loss are documented across Africa, Asia, South America, and the Pacific, not one region; not every highlighted country is a case discussed in the text. Highlighted: Mozambique, Pakistan, Peru, Mali, Bangladesh, Tuvalu, Kenya, Philippines. Point markers locate Tuvalu, too small to read as a polygon at this scale.",
+     "altText": "Observed extremes and cryosphere regions: locator countries. Locator countries for regions where extremes and ice loss are documented across Africa, Asia, South America, and the Pacific; each highlighted country locates a regional case type discussed in the text. Highlighted: Mozambique, Pakistan, Peru, Mali, Bangladesh, Tuvalu, Kenya, Philippines. Point markers locate Tuvalu, too small to read as a polygon at this scale.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
      "pointMarkers": [
       "Tuvalu"
@@ -360,8 +351,8 @@
     {
      "question": "Which extreme change does AR6 assess with high confidence?",
      "options": [
-      "Tropical cyclone counts rising steadily in every basin",
-      "Heavy rainfall declining wherever temperatures have risen",
+      "Tropical cyclone counts rising steadily in most basins",
+      "Heavy rainfall declining in most warming regions",
       "Hot extremes more frequent and severe over most land",
       "Cold extremes more frequent across northern continents"
      ],
@@ -391,10 +382,10 @@
     {
      "question": "A single cold winter in one country, set against AR6, shows:",
      "options": [
-      "Global warming stopped during that particular year",
-      "That Arctic amplification reversed across the hemisphere",
+      "Global warming paused during that particular year",
+      "Arctic amplification reversed across the hemisphere",
       "Weather variability within a warming climate pattern",
-      "Station homogenisation invented the warming trend"
+      "Station homogenisation created the warming trend"
      ],
      "answerIndex": 2,
      "explanation": "One season in one place is weather; the assessment uses decades and all regions.",
@@ -444,7 +435,7 @@
      "id": "hersbach-2020-era5",
      "citation": "Hersbach, H. et al. (2020) The ERA5 global reanalysis. Quarterly Journal of the Royal Meteorological Society 146, 1999-2049.",
      "locator": "Reanalysis design, coverage and uncertainty; data via Copernicus Climate Data Store (CC BY 4.0)",
-     "vintage": "2020 paper; hourly data from 1940"
+     "vintage": "2020 paper describing the reanalysis design"
     },
     {
      "id": "ipcc-ar6-wg2-2022",
@@ -456,7 +447,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -885,7 +876,7 @@
     {
      "question": "Regional rainfall amounts are less certain than global temperature mainly because:",
      "options": [
-      "Regional rainfall has no long observational record",
+      "Regional rainfall records are shorter than temperature records",
       "Circulation changes differ among models by region",
       "Models omit land-surface feedbacks in rainfall simulation",
       "Circulation is prescribed rather than simulated in models"
@@ -1009,7 +1000,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -1549,7 +1540,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -1707,7 +1698,7 @@
     },
     {
      "heading": "Migration: mostly internal, often adaptive, sometimes trapped",
-     "body": "Climate change influences migration through livelihood loss, disasters, and slow pressures such as salinisation and drought, interacting with economics, conflict, and networks. The World Bank Groundswell Part 2 modelling (Clement and colleagues, 2021) estimates up to about 216 million internal climate migrants by 2050 under its pessimistic-reference scenario across six regions: sub-Saharan Africa 85.7 million, East Asia and Pacific 48.4 million, South Asia 40.5 million, North Africa 19.3 million, Latin America 17.1 million, and Eastern Europe and Central Asia 5.1 million. The authors present this as scenario modelling to motivate action, not a forecast and not cross-border refugee movement; the report's more inclusive development scenario is reported as cutting the total by about 58 percent to roughly 91 million; that comparison is between named scenarios in the source, with their development and emissions assumptions, and should be cited to the alternative-scenario table rather than treated as a forecast reduction. Most climate-related movement observed is internal and short-distance, much of it adaptive, while the poorest may be trapped, unable to move at all. Legal categories lag reality: people displaced across borders by climate impacts generally lack refugee status under current law, a protection gap debated in policy forums and stated here as institutional fact, not slogan.",
+     "body": "Climate change influences migration through livelihood loss, disasters, and slow pressures such as salinisation and drought, interacting with economics, conflict, and networks. The World Bank Groundswell Part 2 modelling (Clement and colleagues, 2021) estimates up to about 216 million internal climate migrants by 2050 under its pessimistic-reference scenario across six regions: sub-Saharan Africa 85.7 million, East Asia and Pacific 48.4 million, South Asia 40.5 million, North Africa 19.3 million, Latin America 17.1 million, and Eastern Europe and Central Asia 5.1 million. The authors present this as scenario modelling to motivate action, not a forecast and not cross-border refugee movement; the report's more inclusive development scenario is reported as cutting the total by about 58 percent to roughly 91 million; that comparison is between named scenarios in the source, with their development and emissions assumptions, and is a scenario contrast, not a forecast reduction. Most climate-related movement observed is internal and short-distance, much of it adaptive, while the poorest may be trapped, unable to move at all. Legal categories lag reality: people displaced across borders by climate impacts generally lack refugee status under current law, a protection gap debated in policy forums and stated here as institutional fact, not slogan.",
      "sourceRefs": [
       "clement-2021-groundswell",
       "ipcc-ar6-wg2-2022"
@@ -1805,7 +1796,7 @@
      "license": "Original chart/locator using IPCC assessed factual values with full citation; no IPCC figure is reproduced or altered. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original artwork is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Cases: IPCC AR6 Working Group II (2022). Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; no quantity scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Locator only; no quantity scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Indonesia, Bangladesh, Nigeria, Pakistan, Tuvalu, Kiribati, Vietnam. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
      "claim": "Locator countries for delta, atoll, and megacity exposure across Asia, Africa and the Pacific, for the case types discussed in the text.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -1834,7 +1825,7 @@
      "title": "Groundswell internal climate migration scenario scale",
      "kind": "diagram",
      "dataSource": "Clement et al. (2021), World Bank Groundswell Part 2, pessimistic-reference scenario regional totals to 2050 (DOI 10.1596/36248)",
-     "license": "CC BY 3.0 IGO (World Bank Groundswell Part 2), adapted with attribution",
+     "license": "CC BY 3.0 IGO (World Bank Groundswell Part 2), adapted with attribution No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Data: Clement et al. (2021), Groundswell Part 2, World Bank, CC BY 3.0 IGO, adapted.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Modelled internal migrants in millions by region under one named scenario; absolute counts, not per capita and not a forecast",
@@ -1956,7 +1947,7 @@
      "question": "A subsiding delta city faces relative sea-level rise that is:",
      "options": [
       "Global mean rise, similar at most open coasts",
-      "Determined mainly by storm surge height in bad years",
+      "Determined mainly by storm surge height in severe years",
       "Ocean rise offset by sediment accretion at that coast",
       "Ocean rise plus land sinking combined at that coast"
      ],
@@ -2003,7 +1994,7 @@
     {
      "question": "Atoll freshwater lenses are threatened earliest by:",
      "options": [
-      "Permanent submergence of the whole island land area at once",
+      "Permanent submergence of the whole island land area",
       "Overwash and salinisation during high tides and storms",
       "Groundwater pumping for export agriculture alone",
       "Glacier meltwater arriving from distant ice sheets"
@@ -2122,7 +2113,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "pakistan-pdna-2022",
@@ -2254,7 +2245,7 @@
    "accelerated": false,
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
-   "entry": "Mitigation is geography because emissions have addresses: coal basins, gas fields, industrial clusters, deforestation fronts, and the households whose consumption drives them. So do solutions: solar deserts, wind coasts, hydro rivers, forests, and the grids and mines that connect them. This unit locates emissions examples and compares household emissions shares, and examines how energy transitions are actually unfolding from China and India to the Gulf and sub-Saharan Africa. It asks what land carbon can and cannot do, and why every pathway that limits warming requires deep, rapid cuts this decade rather than promises later. Fairness arguments are attributed to their proponents throughout, because the same emissions map supports different conclusions depending on whether totals, per-capita, consumption, or historical accounting is chosen. Naming that choice is part of the analysis.",
+   "entry": "Mitigation is geography because emissions have addresses: coal basins, gas fields, industrial clusters, deforestation fronts, and the households whose consumption drives them. So do solutions: solar deserts, wind coasts, hydro rivers, forests, and the grids and mines that connect them. This unit locates emissions examples and compares household emissions shares, and examines how energy transitions are actually unfolding from China and India to the Gulf and sub-Saharan Africa. It asks what land carbon can and cannot do, and why every pathway that limits warming requires deep, rapid cuts this decade rather than promises later. Fairness arguments are presented as accounting positions with their holders named where the assessment names them, because the same emissions map supports different conclusions depending on whether totals, per-capita, consumption, or historical accounting is chosen. Naming that choice is part of the analysis.",
    "entrySourceRefs": [
     "fao-fra-2025",
     "ipcc-ar6-wg3-2022"
@@ -2269,7 +2260,7 @@
     },
     {
      "heading": "Sectors in place: energy, industry, transport, buildings, land",
-     "body": "Energy supply, industry, transport, and buildings dominate fossil emissions, concentrated in identifiable places: coal regions of China, India, and Indonesia; steel and cement clusters; shipping lanes and aviation hubs; sprawling car-dependent urban regions. Agriculture, forestry, and other land use contribute roughly a fifth of net emissions, dominated by deforestation in the Amazon, Congo Basin, and Southeast Asia and by methane and nitrous oxide from farming in South Asia, Latin America, and Africa. Sector geography decides policy geography: building codes matter most where construction booms, in South Asia and Africa; coal phase-out where fleets are young, in Asia; methane cuts where oil, gas, and livestock concentrate. A global sector pie chart without places cannot guide any of that. Demand-side geography deserves equal billing with supply. Compact, transit-served urban growth in East and Southeast Asia, building efficiency in rapidly constructing South Asia and Africa, and dietary shifts among high-consuming populations are assessed as large, comparatively cheap levers that also cut air pollution and household costs. Their politics differ from supply projects: they distribute benefits widely and costs diffusely, which can make them harder to announce and easier to sustain. A mitigation map showing only power stations misses half the assessed potential.",
+     "body": "Energy supply, industry, transport, and buildings dominate fossil emissions, concentrated in identifiable places: coal regions of China, India, and Indonesia; steel and cement clusters; shipping lanes and aviation hubs; sprawling car-dependent urban regions. Agriculture, forestry, and other land use contribute roughly a fifth of net emissions, dominated by deforestation in the Amazon, Congo Basin, and Southeast Asia and by methane and nitrous oxide from farming in South Asia, Latin America, and Africa. Sector geography decides policy geography: building codes matter most where construction booms, in South Asia and Africa; coal phase-out where fleets are young, in Asia; methane cuts where oil, gas, and livestock concentrate. A global sector pie chart without places cannot guide any of that. Demand-side geography deserves equal billing with supply. Compact, transit-served urban growth in East and Southeast Asia, building efficiency in rapidly constructing South Asia and Africa, and dietary shifts among high-consuming populations are assessed as large, comparatively cheap levers that also cut air pollution and household costs. Their politics differ from supply projects: they distribute benefits widely and costs diffusely, which can make them harder to announce and easier to sustain. A mitigation map showing only power stations misses the demand-side and non-power-sector potential assessed alongside supply options.",
      "sourceRefs": [
       "fao-fra-2025",
       "ipcc-ar6-wg3-2022"
@@ -2277,7 +2268,7 @@
     },
     {
      "heading": "Energy transitions: speed, geography, and bottlenecks",
-     "body": "AR6 finds solar, wind, and batteries have become cost-competitive or cheaper than fossil alternatives in many markets, with deployment concentrated where policy, grids, and finance align: China leads manufacturing and installation, Europe and North America follow, India and parts of Southeast Asia, Latin America, and the Middle East are scaling, while much of sub-Saharan Africa faces high capital costs despite superb solar resources. Transitions bottleneck on grids, storage, permitting, critical minerals, lithium, cobalt, nickel, and rare earths mined in places from the Congo to Chile and Indonesia, with local environmental and labour costs that transition planning must own. The IPCC AR6 WG3 assessment treats unabated gas expansion as a lock-in risk against remaining carbon budgets; the argument, advanced by proponents of expanded gas supply, that gas acts as a bridge fuel passes that budget test only where new infrastructure would retire within the remaining carbon budget; unabated fossil expansion whose lifetimes outlive the budget does not.",
+     "body": "AR6 finds solar, wind, and batteries have become cost-competitive or cheaper than fossil alternatives in many markets, with deployment concentrated where policy, grids, and finance align: China leads manufacturing and installation, Europe and North America follow, India and parts of Southeast Asia, Latin America, and the Middle East are scaling, while much of sub-Saharan Africa faces high capital costs despite superb solar resources. Transitions bottleneck on grids, storage, permitting, critical minerals, lithium, cobalt, nickel, and rare earths mined in places from the Congo to Chile and Indonesia, with local environmental and labour costs that transition planning must own. The IPCC AR6 WG3 assessment treats unabated gas expansion as a lock-in risk against remaining carbon budgets; a bridge-fuel argument for expanded gas supply passes that budget test only where new infrastructure would retire within the remaining carbon budget; unabated fossil expansion whose lifetimes outlive the budget does not.",
      "sourceRefs": [
       "ipcc-ar6-wg3-2022",
       "friedlingstein-2025-gcb2024"
@@ -2300,7 +2291,7 @@
     },
     {
      "heading": "Finance and responsibility debates, attributed",
-     "body": "Who pays is contested in prose, not settled by map. Historical cumulative emissions are dominated by North America and Europe; current annual emissions by Eastern Asia; per-capita emissions by wealthy states and households everywhere. On the specific developed-country pledge to mobilise USD 100 billion a year by 2020, OECD accounting (finance years to 2022) reports the goal missed in 2020 and 2021 and first exceeded in 2022, at USD 115.9 billion provided and mobilised; at COP29 in Baku in 2024, parties agreed a New Collective Quantified Goal of at least USD 300 billion a year by 2035 for climate action in developing countries, with developed countries taking the lead, and called for efforts to scale financing to at least USD 1.3 trillion a year by 2035 (UNFCCC, 2024); that accounting is contested (loan face values, additionality, adaptation share), and assessed needs remain far larger, while private capital flows overwhelmingly to high-income markets. In the AR6 WGIII assessment (2022) of responsibility debates, consumption-based accounting is used to emphasise importer responsibility, territorial accounting to emphasise producer control, small-island and least-developed-country negotiators emphasise survival and historical responsibility, and negotiators speaking for large emerging economies have emphasised development rights and per-capita equity in successive negotiating rounds; the assessment reports these positions without settling them, and any specific claim should be tied to a named government's dated statement. The geographic contribution is to show each accounting honestly and name whose argument each map supports.",
+     "body": "Who pays is contested in prose, not settled by map. Historical cumulative emissions are dominated by North America and Europe; current annual emissions by Eastern Asia; per-capita emissions by wealthy states and households everywhere. On the specific developed-country pledge to mobilise USD 100 billion a year by 2020, OECD accounting (finance years to 2022) reports the goal missed in 2020 and 2021 and first exceeded in 2022, at USD 115.9 billion provided and mobilised; at COP29 in Baku in 2024, parties agreed a New Collective Quantified Goal of at least USD 300 billion a year by 2035 for climate action in developing countries, with developed countries taking the lead, and called for efforts to scale financing to at least USD 1.3 trillion a year by 2035 (UNFCCC, 2024); that accounting is contested (loan face values, additionality, adaptation share), and assessed needs remain far larger, while private capital flows overwhelmingly to high-income markets. In the AR6 WGIII assessment (2022) of responsibility debates, consumption-based accounting is used to emphasise importer responsibility, territorial accounting to emphasise producer control, small-island and least-developed-country negotiators emphasise survival and historical responsibility. Development-rights and per-capita-equity arguments are also made in negotiations; the assessment reports these positions without settling them. The geographic contribution is to show each accounting honestly and name whose argument each map supports.",
      "sourceRefs": [
       "oecd-2024-climate-finance",
       "ipcc-ar6-wg3-2022",
@@ -2596,7 +2587,7 @@
     {
      "question": "Gas as a bridge fuel passes the AR6 budget test only if:",
      "options": [
-      "Gas prices stay below coal prices in every market and season",
+      "Gas prices stay below coal prices across markets",
       "New infrastructure lifetimes fit remaining carbon budgets",
       "Methane leakage is ignored in national inventories",
       "Plants are built mainly in low-income countries"
@@ -2688,7 +2679,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "oecd-2024-climate-finance",
@@ -2845,7 +2836,7 @@
     },
     {
      "heading": "Limits: soft, hard, and where they are being reached",
-     "body": "Soft limits arise from finance, governance, knowledge, and social barriers that effort can move; hard limits arise where no adaptation can avoid intolerable risk, as for some warm-water coral reefs, some atoll freshwater systems, and outdoor labour under extreme heat-humidity combinations in parts of South Asia and the Gulf. AR6 assesses that some limits have already been reached in ecosystems and human systems, and that losses increase with warming as limits multiply. The geography is uneven: wealthy coasts buy time with defences and insurance, while low-income deltas and drylands meet limits earlier at the same warming. Recognising limits is not surrender; it is what makes mitigation a protection measure for places adaptation cannot save. Anticipatory action is the frontier where evidence is accumulating fastest: forecast-based financing that releases cash before floods in Bangladesh or drought in East Africa, based on triggers agreed in advance.\n\nEarlier action can protect assets and nutrition at lower cost than post-disaster relief where forecasts, triggers, and delivery systems are trusted locally; any such result is programme-specific, not a general guarantee, and must be judged from a named programme evaluation before it is generalised. The bounded lesson is: moving money and decisions earlier in the hazard timeline is often worth more than increasing their size later, a principle loss-and-damage arrangements have yet to fully absorb in their current design, funding rules, and disbursement practice across vulnerable regions in Africa, Asia, Latin America, and the Pacific islands today.",
+     "body": "Soft limits arise from finance, governance, knowledge, and social barriers that effort can move; hard limits arise where no adaptation can avoid intolerable risk, as for some warm-water coral reefs, some atoll freshwater systems, and outdoor labour under extreme heat-humidity combinations in parts of South Asia and the Gulf. AR6 assesses that some limits have already been reached in ecosystems and human systems, and that losses increase with warming as limits multiply. The geography is uneven: wealthy coasts buy time with defences and insurance, while low-income deltas and drylands meet limits earlier at the same warming. Recognising limits is not surrender; it is what makes mitigation a protection measure for places adaptation cannot save. Anticipatory action is the frontier where evidence is accumulating fastest: forecast-based financing that releases cash before floods in Bangladesh or drought in East Africa, based on triggers agreed in advance.\n\nEarlier action protects assets and nutrition only where forecasts, triggers, and delivery systems are trusted locally, and any cost comparison with post-disaster relief is programme-specific, not a general guarantee. Moving money and decisions earlier in the hazard timeline changes what can be protected; whether it is worth more than larger later payments depends on the programme, its trigger accuracy and who is reached.",
      "sourceRefs": [
       "ipcc-ar6-wg2-2022"
      ]
@@ -2859,7 +2850,7 @@
     },
     {
      "heading": "Loss and damage: the contested geography of who pays",
-     "body": "Loss and damage covers harms beyond adaptation: destroyed homes and crops, lost territory and heritage, displacement, and non-economic losses such as culture and identity in Pacific atolls and Arctic Indigenous communities. Small-island states (through AOSIS) and least-developed-country negotiators have argued since the early 1990s that historical emitters bear responsibility; the United States and the European Union long resisted liability language while accepting, at COP27 in Sharm el-Sheikh in 2022, a dedicated Fund for Responding to Loss and Damage, operationalised at COP28 in Dubai in 2023 with initial pledges of roughly USD 700 million, far below assessed needs; that is the position as of the COP28 operationalisation, and later pledges, disbursements and national positions must be checked in current fund records before present-tense claims are made. Pakistan's 2022 floods, with damage and economic losses of about USD 30 billion in the post-disaster needs assessment, became a prominent case in that debate. Attribution science increasingly quantifies climate influence on specific events, strengthening some claims and complicating others; the weighted reading is that responsibility arguments rest on historical emissions geography and vulnerability geography jointly, and finance so far does not match either.",
+     "body": "Loss and damage covers harms beyond adaptation: destroyed homes and crops, lost territory and heritage, displacement, and non-economic losses such as culture and identity in Pacific atolls and Arctic Indigenous communities. Small-island states (through AOSIS) and least-developed-country negotiators have argued since the early 1990s that historical emitters bear responsibility; the United States and the European Union long resisted liability language while accepting, at COP27 in Sharm el-Sheikh in 2022, a dedicated Fund for Responding to Loss and Damage, operationalised at COP28 in Dubai in 2023 with initial pledges of roughly USD 700 million, far below assessed needs; that is the position as of the COP28 operationalisation in 2023. Pakistan's 2022 floods, with damage and economic losses of about USD 30 billion in the post-disaster needs assessment, became a prominent case in that debate. Attribution science increasingly quantifies climate influence on specific events, strengthening some claims and complicating others; the weighted reading is that responsibility arguments rest on historical emissions geography and vulnerability geography jointly, and finance so far does not match either.",
      "sourceRefs": [
       "ipcc-ar6-wg2-2022",
       "unfccc-ldf-2023",
@@ -2876,7 +2867,7 @@
     },
     {
      "heading": "Judging adaptation claims with evidence",
-     "body": "A credible adaptation claim states baseline risk, intervention, measured outcome, distribution of benefits, maintenance funding, and performance under higher warming, not only today's climate. Nature-based solutions, mangrove restoration in Vietnam and Senegal, watershed restoration in East Africa, farmer-managed regeneration in Niger, show strong results where tenure and local governance align, and failure where projects plant and leave. Indigenous and local knowledge contributes tested practice, from Pacific navigation and planting calendars to Andean water management, assessed as evidence when documented. The discipline this unit teaches is audit: follow the money, the maintenance, and the risk transfer, in that order.",
+     "body": "A credible adaptation claim states baseline risk, intervention, measured outcome, distribution of benefits, maintenance funding, and performance under higher warming, not only today's climate. Nature-based solutions — mangrove restoration in Vietnam and Senegal, watershed restoration in East Africa, farmer-managed regeneration in Niger — depend for their results on tenure and local governance, and fail where projects plant and leave; outcomes are programme-specific and must be read from their evaluations. Indigenous and local knowledge contributes tested practice, from Pacific navigation and planting calendars to Andean water management, assessed as evidence when documented. The discipline this unit teaches is audit: follow the money, the maintenance, and the risk transfer, in that order.",
      "sourceRefs": [
       "ipcc-ar6-wg2-2022"
      ]
@@ -2957,7 +2948,7 @@
      "license": "Original chart/locator using IPCC assessed factual values with full citation; no IPCC figure is reproduced or altered. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original artwork is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Cases: IPCC AR6 Working Group II (2022). Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; no quantity scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Locator only; no quantity scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: sustained-protection and strong-results examples discussed in the text — Bangladesh, Netherlands, Vietnam, Niger, Senegal; limits and high-exposure examples — Tuvalu, Pakistan, Mozambique. Assignment locates the case discussed; it is not a country ranking.",
      "claim": "Adaptation cases and limits cases sit in different geographies of income and exposure; highlights locate cases discussed in the text and do not grade countries as successes or failures.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -2985,12 +2976,12 @@
      "id": "u6-finance-mismatch",
      "title": "Emissions, vulnerability and finance do not match: qualitative panels",
      "kind": "diagram",
-     "dataSource": "Qualitative three-panel comparison of IPCC AR6 assessed patterns as stated in the study text: (a) historical cumulative emissions, (b) present climate vulnerability, (c) mitigation-finance concentration versus smaller adaptation finance to low-income vulnerable states; panel assignments are stated in the class breaks and no quantities are scaled by symbol.",
+     "dataSource": "Qualitative three-panel comparison of IPCC AR6 assessed patterns as stated in the study text: (a) historical cumulative emissions, (b) present climate vulnerability, (c) mitigation-finance concentration versus smaller adaptation finance to highly vulnerable states; panel assignments are stated in the class breaks and no quantities are scaled by symbol.",
      "license": "Original chart/locator using IPCC assessed factual values with full citation; no IPCC figure is reproduced or altered. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original artwork is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Patterns: IPCC AR6 Working Group II (2022) for vulnerability and adaptation finance, Working Group III (2022) for emissions. Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection for the locator panel (categorical highlights only, no area comparison claimed); chart panel has no projection",
-     "normalization": "Schematic qualitative panels; quantities are in the text, not scaled by symbol or colour intensity. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "Panel assignments (qualitative): (a) historical emissions high — United States of America, China (Russia, Germany, the United Kingdom and Japan are other large historical emitters, not highlighted); India large current emitter, lower historical share. (b) vulnerability high — Nigeria, Pakistan, Tuvalu. (c) mitigation-finance concentration located by United States of America, China, India; adaptation finance to low-income vulnerable states much smaller than need — Nigeria, Pakistan, Tuvalu. No numeric breaks; finance flows are not drawn.",
+     "normalization": "Schematic qualitative panels; quantities are in the text, not scaled by symbol or colour intensity. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "Panel assignments (qualitative): (a) historical emissions high — United States of America, China (Russia, Germany, the United Kingdom and Japan are other large historical emitters, not highlighted); India large current emitter, lower historical share. (b) vulnerability high — Nigeria, Pakistan, Tuvalu. (c) mitigation-finance concentration located by United States of America, China, India; adaptation finance to highly vulnerable states much smaller than need — Nigeria, Pakistan, Tuvalu. No numeric breaks; finance flows are not drawn.",
      "claim": "Qualitative panels, no quantities scaled by symbol: (a) historical cumulative emissions are concentrated in the United States and China, with other large historical emitters including Russia, Germany, the United Kingdom and Japan not highlighted, and India shown as a large current emitter with a lower historical share; (b) present vulnerability is high in Nigeria, Pakistan and Tuvalu; (c) mitigation finance is concentrated in high-income countries and large emerging markets — located here by the United States of America, China and India — while adaptation finance reaching highly vulnerable states such as Nigeria, Pakistan and Tuvalu — selected here for vulnerability, not as a single income class — is much smaller than need. Finance flows and amounts are not drawn; the panels locate examples only.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
@@ -3177,12 +3168,12 @@
      "question": "Bangladesh cyclone mortality fell mainly through:",
      "options": [
       "Shelters, warning systems, and sustained investment",
-      "Population moving entirely away from the coastline",
+      "Population moving inland away from the coastline",
       "Cyclones weakening as sea surface temperatures rose",
       "Insurance payouts replacing public protection systems"
      ],
      "answerIndex": 0,
-     "explanation": "Sustained protective investment, not weaker storms, drove mortality down.",
+     "explanation": "Sustained protective investment — shelters, warnings and preparedness — is the assessed driver of falling mortality, not weaker storms or wholesale coastal retreat.",
      "claimRef": "adaptation-loss-and-damage:adaptation-options-and-the-gap-between-plans-and-outcomes",
      "sourceRefs": [
       "ipcc-ar6-wg2-2022"
@@ -3240,7 +3231,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "pakistan-pdna-2022",
@@ -3413,7 +3404,7 @@
     },
     {
      "heading": "Planetary boundaries: framework, update, critics",
-     "body": "Rockstrom and colleagues proposed in 2009 that nine Earth-system processes have boundaries defining a safe operating space for humanity, including climate change, biosphere integrity, land-system change, freshwater change, and nitrogen and phosphorus flows. Richardson and colleagues assessed in 2023 that six of nine boundaries were transgressed; the Planetary Health Check 2025 raised the count to seven of nine, with ocean acidification newly breached and only stratospheric ozone depletion and aerosol loading remaining in the safe zone. The framework has stated design limits: boundaries are globally aggregated, weakly linked to local thresholds, uncertain in quantification, and silent on distribution, who transgresses and who suffers. Rockström et al. (2009) proposed the framework as planetary-scale risk framing; later work, including justice-oriented interpretations, argues that global boundaries must be downscaled with distributional criteria before they can guide local decisions. Those are distinct claims with distinct holders, and neither makes a global boundary a local permit. The weighted geographic use: boundaries as a dashboard of interacting risks, never as a local permit or a substitute for place-based assessment.",
+     "body": "Rockstrom and colleagues proposed in 2009 that nine Earth-system processes have boundaries defining a safe operating space for humanity, including climate change, biosphere integrity, land-system change, freshwater change, and nitrogen and phosphorus flows. Richardson and colleagues assessed in 2023 that six of nine boundaries were transgressed; the Planetary Health Check 2025 raised the count to seven of nine, with ocean acidification newly breached and only stratospheric ozone depletion and aerosol loading remaining in the safe zone. The framework has stated design limits: boundaries are globally aggregated, weakly linked to local thresholds, uncertain in quantification, and silent on distribution, who transgresses and who suffers. Rockström et al. (2009) proposed the framework as planetary-scale risk framing; later assessment discussion, argues that global boundaries must be downscaled with distributional criteria before they can guide local decisions. Those are distinct claims with distinct holders, and neither makes a global boundary a local permit. The weighted geographic use: boundaries as a dashboard of interacting risks, never as a local permit or a substitute for place-based assessment.",
      "sourceRefs": [
       "richardson-2023",
       "pik-phc-2025",
@@ -3508,11 +3499,11 @@
      "title": "Deforestation fronts: Amazon, Congo Basin, Southeast Asia, boreal",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; fronts as reported in FAO FRA 2025 and Hansen et al. (2013)",
-     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original artwork is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Original qualitative locator of deforestation-front case countries as reported in FAO FRA 2025 and Hansen et al. (2013); no charted values and no published figure are reproduced. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Fronts as reported in FAO Global Forest Resources Assessment 2025 and Hansen et al. (2013) forest-change data (2000-2012). Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no quantity scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Brazil, Peru, Colombia, Dem. Rep. Congo, Indonesia, Malaysia, Russia, Canada. Rep. Congo, Indonesia, Malaysia, Russia, Canada. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Brazil, Peru, Colombia, Dem. Rep. Congo, Indonesia, Malaysia, Russia, Canada. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
      "claim": "Forest loss concentrates in tropical commodity and smallholder frontiers with different drivers.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "highlightRegions": [
@@ -3667,10 +3658,10 @@
     {
      "question": "The Planetary Health Check 2025 assesses planetary boundaries as:",
      "options": [
-      "Unmeasurable and therefore withdrawn as a framework",
+      "Unmeasurable and therefore set aside as a framework",
       "Only climate change transgressed among the nine processes",
       "Seven of nine transgressed in the 2025 update",
-      "All nine safely within their proposed global limits"
+      "All nine within their proposed global limits"
      ],
      "answerIndex": 2,
      "explanation": "The Planetary Health Check 2025 assesses seven of nine boundaries transgressed, up from six of nine in Richardson et al. (2023).",
@@ -3701,7 +3692,7 @@
      "question": "Planting trees on native African grassland for carbon credits risks:",
      "options": [
       "Increasing rainfall recycling beyond historical levels",
-      "Violating no assessed principle of ecosystem restoration",
+      "Meeting assessed principles of ecosystem restoration",
       "Harming biodiversity and water while claiming climate benefit",
       "Restoring forest that grassland species depend upon for habitat"
      ],
@@ -3732,9 +3723,9 @@
      "question": "Protecting forests, peat and coastal wetlands with rights led locally is valued across assessments because it:",
      "options": [
       "Serves mitigation, adaptation and biodiversity jointly",
-      "Planting fast-growing plantations on converted native ecosystems for carbon",
-      "Offsetting fossil emissions with distant land carbon alone",
-      "Armouring coastlines with concrete sea defences as the primary response"
+      "Substitutes plantation carbon for fossil-emission cuts",
+      "Offsets fossil emissions with distant land carbon alone",
+      "Replaces coastal ecosystems with concrete sea defences"
      ],
      "answerIndex": 0,
      "explanation": "Ecosystem protection can serve mitigation, adaptation and biodiversity jointly; that does not by itself rank it against every alternative intervention.",
@@ -3814,7 +3805,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "fao-fra-2025",

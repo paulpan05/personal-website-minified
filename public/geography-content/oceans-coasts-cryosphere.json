@@ -29,7 +29,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "From a beach, the ocean looks like a flat surface ending at a horizon. Under that surface is a landscape as varied as any continent: broad shallow shelves, steep slopes, flat abyssal plains, mountain chains longer than any on land, and trenches deep enough to swallow the highest peaks. That hidden geography is not decoration. It decides where fishing grounds and ports can exist, where undersea cables and pipelines can run, where tsunami waves grow as they shoal, and which coastal states can claim seabed resources. This unit maps the five ocean basins and their margins, ridges, trenches, and island arcs, and shows how plate movement built each feature in a predictable place. Worked cases run from the Bengal Fan and Mariana Trench to Iceland, the Red Sea, and the island arcs of Japan, Indonesia, and Tonga, so every basin type is met in a real place.",
+   "entry": "From a beach, the ocean looks like a flat surface ending at a horizon. Under that surface is a landscape as varied as any continent: broad shallow shelves, steep slopes, flat abyssal plains, mountain chains longer than any on land, and trenches deep enough to swallow the highest peaks. That hidden geography is not decoration. It decides where fishing grounds and ports can exist, where undersea cables and pipelines can run, where tsunami waves grow as they shoal, and which coastal states can claim seabed resources. This unit locates selected basin margins by country highlights and compares the five ocean basins by area; ridges, trenches, island arcs and basin extents are described in the text, not drawn. It shows how plate movement built each feature in a predictable place. Worked cases run from the Bengal Fan and Mariana Trench to Iceland, the Red Sea, and the island arcs of Japan, Indonesia, and Tonga, so every basin type is met in a real place.",
    "entrySourceRefs": [
     "garrison-ellis-2022"
    ],
@@ -95,7 +95,7 @@
     },
     {
      "term": "Active margin",
-     "definition": "Continental or island margin at a convergent plate boundary, typically with a trench, earthquakes, and volcanoes.",
+     "definition": "Continental margin at a plate boundary, commonly convergent with subduction, trenches and volcanic arcs; transform margins are also active. Contrasts with a passive margin inside a plate.",
      "sourceRefs": [
       "garrison-ellis-2022"
      ]
@@ -142,7 +142,7 @@
      "title": "Pacific, Atlantic and Indian basin margins: locator countries",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; basin extents as named in Garrison & Ellis (2022)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; basin extents as named in Garrison & Ellis (2022).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no rates normalized. Basin areas compared in chart, not by eye from this map. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -466,7 +466,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -687,7 +687,7 @@
      "title": "Five subtropical gyres and boundary currents",
      "kind": "flow",
      "dataSource": "Natural Earth 110m basemap; current paths as schematised in Garrison & Ellis (2022)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; current paths as schematised in Garrison & Ellis (2022).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Flow arrows schematic and equal-width, widths not to scale and carrying no magnitude; no rates normalized. Arc endpoints are country locators for the named boundary currents (warm western-boundary currents poleward, cold eastern-boundary currents equatorward), not current origins, paths or transport volumes. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -766,7 +766,7 @@
      "title": "Major coastal upwelling systems",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; upwelling regions per Bakun (1990) and Garrison & Ellis (2022)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; upwelling regions per Bakun (1990) and Garrison & Ellis (2022).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; productivity compared qualitatively in text, not by symbol area. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -959,8 +959,8 @@
      "question": "Attributing western Europe's mild climate to one warm current alone is an error because:",
      "options": [
       "Winds and ocean heat storage act together too",
-      "The North Atlantic has no poleward surface flow",
-      "Currents carry no heat toward higher latitudes",
+      "The North Atlantic poleward flow is mainly subsurface",
+      "Currents carry little heat toward higher latitudes",
       "Europe is warmed mainly by desert air from Africa"
      ],
      "answerIndex": 0,
@@ -1040,7 +1040,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -1271,7 +1271,7 @@
      "title": "ENSO phases: warm pool and rainfall shift",
      "kind": "flow",
      "dataSource": "Natural Earth 110m basemap; ENSO pattern as described in Timmermann et al. (2018)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; ENSO pattern as described in Timmermann et al. (2018).",
      "projection": "Pacific-centred view (central meridian 180 degrees) so the warm pool and ENSO poles are not split at the map edge; categorical highlights only, no area comparison claimed",
      "normalization": "Locator/flow schematic with equal-width arcs carrying no magnitude; anomalies described against stated baselines in text, not coloured as data. Arc endpoints are country locators for the western and eastern ends of the tropical Pacific warm pool, not a movement of water or people. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1313,7 +1313,7 @@
      "title": "IOD and NAO poles",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; dipole poles per Saji et al. (1999), NAO centres per Hurrell (1995)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; dipole poles per Saji et al. (1999), NAO centres per Hurrell (1995).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no rates normalized. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1527,8 +1527,8 @@
     {
      "question": "Attributing a single East African flood solely to the IOD is weak practice because:",
      "options": [
-      "IOD phases are unrelated to East African rainfall",
-      "Rainfall there is driven by local convection alone",
+      "IOD phases affect East African rainfall weakly",
+      "Rainfall there is driven mainly by local convection",
       "Floods there occur mainly in negative IOD phases",
       "ENSO phase and regional circulation also matter"
      ],
@@ -1615,7 +1615,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "ipcc-ar6-amoc",
@@ -1849,7 +1849,7 @@
      "title": "Tidal range extremes: Fundy, Khambhat, Bristol Channel, Mediterranean",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; ranges as reported in Garrison & Ellis (2022) and Woodroffe (2002)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; ranges as reported in Garrison & Ellis (2022) and Woodroffe (2002).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; tidal-range values are stated in the text, not encoded by symbol size or shading. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -2093,7 +2093,7 @@
      "options": [
       "Spring tide alone without wind or rain effects",
       "Surge, high tide, wave setup, and river flood",
-      "Tsunami waves arriving ahead of the cyclone",
+      "Tsunami waves generated by the cyclone winds",
       "Neap tide, offshore winds, and low river flow"
      ],
      "answerIndex": 1,
@@ -2109,8 +2109,8 @@
      "options": [
       "Rebuild over following seasons from stored sediment",
       "Turn into a tidal flat as mud replaces the sand",
-      "Remain stripped until a seawall is constructed",
-      "Migrate permanently inland within a single year"
+      "Remain stripped until nourishment is added",
+      "Migrate inland within a single storm season"
      ],
      "answerIndex": 0,
      "explanation": "Beaches are sediment stores; swell rebuilds what storm waves removed if supply allows.",
@@ -2190,7 +2190,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "noaa-tides-glossary",
@@ -2314,7 +2314,7 @@
     },
     {
      "heading": "What reefs and mangroves do for people",
-     "body": "Reefs break wave energy offshore, reducing erosion and flood levels on the coasts and islands behind them — a service Pacific atoll nations and Caribbean towns depend on daily. Reef fisheries and tourism support livelihoods across the Coral Triangle and East Africa, where fish protein is central to diets. Mangroves are nurseries: juvenile fish, crabs, and shrimp shelter among roots before moving offshore, sustaining fisheries from the Sundarbans to the Gulf of Guayaquil. Their waterlogged soils bury carbon for centuries, making mangrove and marsh loss a carbon emission as well as a habitat loss. During cyclones, mangrove belts attenuate surge and waves; villages behind intact Sundarbans and Odisha mangroves have repeatedly fared better than those behind cleared aquaculture ponds, though width, species, and storm strength all matter and mangroves are a buffer, not a wall. Valuing these services in money is possible but incomplete; the geographic point is that ecosystem condition is coastal infrastructure condition.",
+     "body": "Reefs break wave energy offshore, reducing erosion and flood levels on the coasts and islands behind them — a service Pacific atoll nations and Caribbean towns depend on daily. Reef fisheries and tourism support livelihoods across the Coral Triangle and East Africa, where fish protein is central to diets. Mangroves are nurseries: juvenile fish, crabs, and shrimp shelter among roots before moving offshore, sustaining fisheries from the Sundarbans to the Gulf of Guayaquil. Their waterlogged soils bury carbon for centuries, making mangrove and marsh loss a carbon emission as well as a habitat loss. During cyclones, mangrove belts attenuate surge and waves; mangrove width, species, and storm strength govern how much surge and wave energy is attenuated; mangroves are a buffer, not a wall, and settlement outcomes also depend on elevation, housing and warning. Valuing these services in money is possible but incomplete; the geographic point is that ecosystem condition is coastal infrastructure condition.",
      "sourceRefs": [
       "garrison-ellis-2022",
       "ipcc-srocc-2019"
@@ -2322,7 +2322,7 @@
     },
     {
      "heading": "Bleaching, warming, and acidification",
-     "body": "Corals bleach when heat stress expels their symbiotic algae; prolonged or repeated bleaching kills coral and erodes the framework that fish and coasts depend on. Mass bleaching events have become more frequent as oceans warm, affecting the Great Barrier Reef in mass events in 2016, 2017, 2020, 2022, 2024 and 2025, the six since 2016 recorded in the AIMS coral-bleaching-events documentation — the Caribbean, and reefs across the Indian and Pacific Oceans, with recovery requiring years to decades free of severe stress. Ocean acidification — seawater absorbing carbon dioxide and becoming more acidic — slows calcification, weakening reef building and shell formation. Local stressors decide how much resilience remains: nutrient and sediment runoff from farms and cities, overfishing of herbivorous fish that graze algae, and destructive fishing all reduce recovery after bleaching. Management therefore works at two scales at once: global emissions determine heat and acidification trajectories, while watershed and fisheries management determine whether a given reef in Fiji, Kenya, or Belize can recover between events.",
+     "body": "Corals bleach when heat stress expels their symbiotic algae; prolonged or repeated bleaching kills coral and erodes the framework that fish and coasts depend on. Mass bleaching events have become more frequent as oceans warm, affecting the Great Barrier Reef in mass events in 2016, 2017, 2020, 2022, 2024 and 2025, the six since 2016 in the AIMS aerial-survey record cited here. The Caribbean, and reefs across the Indian and Pacific Oceans, with recovery requiring years to decades free of severe stress. Ocean acidification — seawater absorbing carbon dioxide and becoming more acidic — slows calcification, weakening reef building and shell formation. Local stressors decide how much resilience remains: nutrient and sediment runoff from farms and cities, overfishing of herbivorous fish that graze algae, and destructive fishing all reduce recovery after bleaching. Management therefore works at two scales at once: global emissions determine heat and acidification trajectories, while watershed and fisheries management determine whether a given reef in Fiji, Kenya, or Belize can recover between events.",
      "sourceRefs": [
       "hughes-2017",
       "aims-gbr-2024"
@@ -2419,10 +2419,10 @@
      "title": "Reef and mangrove strongholds",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; strongholds as named in Garrison & Ellis (2022) and IPCC SROCC (2019)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; strongholds as named in Garrison & Ellis (2022) and IPCC SROCC (2019).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; ecosystem area not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Locator only; ecosystem area not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: reef examples — Indonesia, Philippines, Papua New Guinea, Australia, Belize; mangrove examples — Bangladesh, India, Nigeria, Ecuador, Kenya, Indonesia. Indonesia appears in both lists; highlights locate examples and do not draw reef or mangrove extent.",
      "claim": "Reefs occupy clear warm shallows and mangroves muddy tropical flats; both concentrate in the Indo-Pacific and tropical Americas and Africa.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -2443,7 +2443,7 @@
       "Kenya",
       "Belize"
      ],
-     "altText": "Reef and mangrove strongholds. Reefs occupy clear warm shallows and mangroves muddy tropical flats; both concentrate in the Indo-Pacific and tropical Americas and Africa. Highlighted: Indonesia, Philippines, Papua New Guinea, Australia, Bangladesh, India, Nigeria, Ecuador, Kenya, Belize. Point markers locate Belize, too small to read as polygons at this scale.",
+     "altText": "Reef and mangrove strongholds. Reefs occupy clear warm shallows and mangroves muddy tropical flats; both concentrate in the Indo-Pacific and tropical Americas and Africa. Highlighted: Indonesia, Philippines, Papua New Guinea, Australia, Bangladesh, India, Nigeria, Ecuador, Kenya, Belize. A point marker locates Belize, too small to read as polygons at this scale.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
      "pointMarkers": [
       "Belize"
@@ -2649,9 +2649,9 @@
      "question": "A mangrove planting project on an open mudflat with no tidal channels will most likely:",
      "options": [
       "Fail unless hydrology and elevation suit mangroves",
-      "Succeed quickly because seedlings need no tides",
+      "Mangrove seedlings establish best above the tide line",
       "Raise land faster than any natural forest could manage",
-      "Convert the flat into a coral reef within years"
+      "Convert the flat into seagrass meadow within years"
      ],
      "answerIndex": 0,
      "explanation": "Hydrology first: planting without suitable tidal flow is a documented failure mode.",
@@ -2663,8 +2663,8 @@
     {
      "question": "Pacific locally managed marine areas illustrate that protection works best when:",
      "options": [
-      "All local fishing is permanently banned by decree",
-      "Tourism revenue replaces every fishing livelihood",
+      "Local fishing is banned by national decree",
+      "Tourism revenue replaces most fishing livelihoods",
       "Fishing communities help set and enforce the rules",
       "Boundaries are drawn without local knowledge input"
      ],
@@ -2750,7 +2750,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "aims-gbr-2024",
@@ -2903,7 +2903,7 @@
     },
     {
      "heading": "Atolls: freshwater lenses on rings of sand",
-     "body": "Atoll nations — Tuvalu, Kiribati, the Marshall Islands, and the Maldives — occupy low coral islands, typically only a few metres above sea level, built from reef sediment on subsiding volcanic foundations. Their freshwater sits as a thin lens floating on salt water beneath each island, recharged by rain and vulnerable to drought, over-pumping, and overwash by storm waves. Sea-level rise threatens atolls less by permanent submergence first than by more frequent flooding, salinisation of soils and lenses, and erosion of the sediment that storms also deliver — some islands have grown or migrated in recent decades where sediment supply and reef health allowed, which complicates simple drowning narratives without removing the risk. Storlazzi and colleagues projected that annual wave-driven flooding could render many atoll islands uninhabitable within decades under higher sea-level scenarios by repeatedly contaminating freshwater. Adaptation spans rainwater storage, raised land, reef protection, and — debated in Pacific atoll states — migration with dignity and preserving statehood and culture if land becomes uninhabitable; specific national initiatives should be cited to their dated government or regional statements.",
+     "body": "Atoll nations — Tuvalu, Kiribati, the Marshall Islands, and the Maldives — occupy low coral islands, typically only a few metres above sea level, built from reef sediment on subsiding volcanic foundations. Their freshwater sits as a thin lens floating on salt water beneath each island, recharged by rain and vulnerable to drought, over-pumping, and overwash by storm waves. Sea-level rise threatens atolls less by permanent submergence first than by more frequent flooding, salinisation of soils and lenses, and erosion of the sediment that storms also deliver — some islands have grown or migrated in recent decades where sediment supply and reef health allowed, which complicates simple drowning narratives without removing the risk. Storlazzi and colleagues projected that annual wave-driven flooding could render many atoll islands uninhabitable within decades under higher sea-level scenarios by repeatedly contaminating freshwater. Adaptation spans rainwater storage, raised land, reef protection, and — debated in Pacific atoll states — migration with dignity and preserving statehood and culture if land becomes uninhabitable.",
      "sourceRefs": [
       "storlazzi-2018",
       "ipcc-srocc-2019"
@@ -2990,12 +2990,12 @@
      "title": "Major deltas and atoll nations",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; deltas and atolls as named in Syvitski et al. (2009) and IPCC SROCC (2019)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; deltas and atolls as named in Syvitski et al. (2009) and IPCC SROCC (2019).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; population and area not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Locator only; population and area not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: delta cases — Bangladesh, Vietnam, Myanmar, Thailand, Egypt, Nigeria, United States of America (Mississippi), Argentina (Paraná); atoll nations — Tuvalu, Kiribati, Maldives, Marshall Islands. Highlights locate the case; delta and atoll extents are not drawn, and small atoll states are located by point markers and named in the locator assignment above.",
-     "claim": "Delta and atoll vulnerability concentrates in Asia, West Africa, and the Pacific, with the Mississippi and Paraná as American cases.",
+     "claim": "Selected major deltas and atoll nations in Asia, West Africa and the Pacific, with the Mississippi and Paraná as American cases; highlights locate the cases and encode no vulnerability ranking.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "syvitski-2009",
@@ -3016,7 +3016,7 @@
       "United States of America",
       "Argentina"
      ],
-     "altText": "Major deltas and atoll nations. Delta and atoll vulnerability concentrates in Asia, West Africa, and the Pacific, with the Mississippi and Paraná as American cases. Highlighted: Bangladesh, Vietnam, Myanmar, Thailand, Egypt, Nigeria, Tuvalu, Kiribati, Maldives, Marshall Islands, United States of America, Argentina. Point markers locate Tuvalu, Kiribati, Maldives, Marshall Islands, too small to read as polygons at this scale.",
+     "altText": "Major deltas and atoll nations. Selected major deltas and atoll nations in Asia, West Africa and the Pacific, with the Mississippi and Paraná as American cases; highlights locate the cases and encode no vulnerability ranking. Highlighted: Bangladesh, Vietnam, Myanmar, Thailand, Egypt, Nigeria, Tuvalu, Kiribati, Maldives, Marshall Islands, United States of America, Argentina. Point markers locate Tuvalu, Kiribati, Maldives, Marshall Islands, too small to read as polygons at this scale.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
      "pointMarkers": [
       "Tuvalu",
@@ -3035,7 +3035,7 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Assessed rate in mm per year for 2006-2018; the 1901-2018 total (about 0.20 m) is stated in the claim, not plotted on the rate axis",
      "classBreaks": "No class breaks; two labelled panels — assessed rate (mm per year) and assessed total rise (metres) — bar lengths not comparable across panels",
-     "claim": "Global mean sea level rose about 0.20 metres between 1901 and 2018, and the assessed rate over 2006-2018 was about 3.7 mm per year (IPCC AR6); the total is stated here, the rate is charted.",
+     "claim": "Global mean sea level rose about 0.20 metres between 1901 and 2018, and the assessed rate over 2006-2018 was about 3.7 mm per year (IPCC AR6); both quantities are charted in separate labelled panels.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "ipcc-ar6-wg1-2021"
@@ -3054,7 +3054,7 @@
        "sourceRef": "ipcc-ar6-wg1-2021"
       }
      ],
-     "altText": "Global mean sea-level rise and rate. Global mean sea level rose about 0.20 metres between 1901 and 2018, and the assessed rate over 2006-2018 was about 3.7 mm per year (IPCC AR6); the total is stated here, the rate is charted. Chart values: Rate of global mean sea-level rise, 2006-2018: 3.7 mm per year (IPCC AR6 assessed rate). Chart values: Total global mean sea-level rise, 1901-2018: 0.20 metres, separate panel.",
+     "altText": "Global mean sea-level rise and rate. Global mean sea level rose about 0.20 metres between 1901 and 2018, and the assessed rate over 2006-2018 was about 3.7 mm per year (IPCC AR6); both quantities are charted in separate labelled panels. Chart values: Rate of global mean sea-level rise, 2006-2018: 3.7 mm per year (IPCC AR6 assessed rate). Chart values: Total global mean sea-level rise, 1901-2018: 0.20 metres, separate panel.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -3232,10 +3232,10 @@
     {
      "question": "Some atoll islands have grown in recent decades. The correct inference is:",
      "options": [
-      "Global sea level must actually be falling in the Pacific",
+      "Global sea level is falling across the Pacific",
       "Sediment dynamics vary, but flooding and lens risks remain",
-      "Island growth will continue regardless of reef health",
-      "Sea-level rise poses no risk to atoll nations"
+      "Island growth continues independently of reef health",
+      "Sea-level rise poses little risk to atoll nations"
      ],
      "answerIndex": 1,
      "explanation": "Growth where sediment allows coexists with rising flood frequency and salinisation risk.",
@@ -3336,7 +3336,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -3470,7 +3470,7 @@
     },
     {
      "heading": "Sea ice: Arctic decline, Antarctic variability",
-     "body": "Arctic sea ice has declined in extent, thickness, and age, with September minimum extent falling at roughly a tenth or more per decade relative to the 1981-2010 baseline in the passive-microwave satellite record from 1979 maintained by NSIDC, expressed against the 1981-2010 baseline; any trend quoted from that index must state its end year and release, because extending the record changes the fitted rate; multi-year ice that once survived summers has thinned and shrunk. Loss of reflective ice exposes dark ocean that absorbs more solar heat — the ice–albedo feedback — and opens seasonal shipping routes and resource access in the Northwest Passage and Northern Sea Route, with governance and spill-risk consequences for Arctic states and Indigenous peoples. Antarctic sea ice behaves differently: extent varies strongly year to year and showed no simple long-term trend over much of the satellite record before the very low extents of 2023 onward, because winds, ocean circulation, and geography differ — a contrast that warns against treating 'polar ice' as one variable. Sea ice also structures ecosystems: algae under ice, krill in the Southern Ocean, and polar bears and seals hunting from Arctic ice all depend on its seasonal timing and thickness.",
+     "body": "Arctic sea ice has declined in extent, thickness, and age, with September minimum extent falling at roughly a tenth or more per decade relative to the 1981-2010 baseline in the passive-microwave satellite record from 1979 maintained by NSIDC; fitted rates depend on the record's end year, so a rate without its period is incomplete; multi-year ice that once survived summers has thinned and shrunk. Loss of reflective ice exposes dark ocean that absorbs more solar heat — the ice–albedo feedback — and opens seasonal shipping routes and resource access in the Northwest Passage and Northern Sea Route, with governance and spill-risk consequences for Arctic states and Indigenous peoples. Antarctic sea ice behaves differently: extent varies strongly year to year and showed no simple long-term trend over much of the satellite record with strong year-to-year variability in recent years as well, because winds, ocean circulation, and geography differ — a contrast that warns against treating 'polar ice' as one variable. Sea ice also structures ecosystems: algae under ice, krill in the Southern Ocean, and polar bears and seals hunting from Arctic ice all depend on its seasonal timing and thickness.",
      "sourceRefs": [
       "nsidc-sea-ice",
       "garrison-ellis-2022"
@@ -3557,7 +3557,7 @@
      "title": "Cryosphere components by region",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; components as named in IPCC SROCC (2019)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; components as named in IPCC SROCC (2019).",
      "projection": "Natural Earth projection for the world locator; categorical highlights only, no polar inset and no area comparison claimed",
      "normalization": "Locator only; ice area and volume not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -3592,7 +3592,7 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Absolute metres of global sea-level equivalent; not a projection for any date",
      "classBreaks": "No class breaks; three labelled bars on a linear scale in metres of sea-level equivalent, values labelled directly because the smallest bar is near-invisible beside Antarctica",
-     "claim": "Antarctica dominates sea-level equivalent; mountain glaciers matter more for water supply than for sea level.",
+     "claim": "Antarctica dominates sea-level equivalent; mountain glaciers contribute far less to sea-level equivalent (their water-supply role is treated in the text, not charted here).",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "ipcc-srocc-2019"
@@ -3617,7 +3617,7 @@
        "sourceRef": "ipcc-srocc-2019"
       }
      ],
-     "altText": "Sea-level equivalent of major ice masses. Antarctica dominates sea-level equivalent; mountain glaciers matter more for water supply than for sea level. Chart values: Antarctica: 58 metres sea-level equivalent approx.; Greenland: 7 metres sea-level equivalent approx.; Mountain glaciers: 0.3 metres sea-level equivalent approx.",
+     "altText": "Sea-level equivalent of major ice masses. Antarctica dominates sea-level equivalent; mountain glaciers contribute far less to sea-level equivalent (their water-supply role is treated in the text, not charted here). Chart values: Antarctica: 58 metres sea-level equivalent approx.; Greenland: 7 metres sea-level equivalent approx.; Mountain glaciers: 0.3 metres sea-level equivalent approx.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -3764,7 +3764,7 @@
       "Polar regions respond through different mechanisms",
       "Sea ice everywhere is actually increasing steadily",
       "Arctic decline must therefore be a measurement error",
-      "Satellite records cannot measure polar ice"
+      "Satellite records measure ice thickness directly everywhere"
      ],
      "answerIndex": 0,
      "explanation": "Winds, geography, and ocean circulation differ; 'polar ice' is not one variable.",
@@ -3809,8 +3809,8 @@
     {
      "question": "A single advancing glacier in one valley, set against satellite records, is best treated as:",
      "options": [
-      "Evidence that elevation data cannot be trusted",
-      "A reason to discard multi-decadal records entirely",
+      "Evidence that satellite elevation data are unreliable",
+      "A reason to set multi-decadal records aside",
       "Regional variability within a measured wider trend",
       "Proof that global glacier thinning has stopped"
      ],
@@ -3895,7 +3895,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {

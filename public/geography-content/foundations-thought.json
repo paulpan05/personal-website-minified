@@ -48,7 +48,7 @@
     },
     {
      "heading": "Pattern is not process: reading distributions carefully",
-     "body": "Maps invite a seductive error: seeing a pattern and immediately naming a cause. Dense settlement along the Nile, sparse settlement in the Sahara, and port cities around the Indian Ocean rim are real patterns, but each has multiple, interacting explanations involving water, soils, trade routes, state policy, disease environments, and history. Correlation across space can also be produced by a third factor, by the boundaries chosen for counting, or by the way data were collected. Spatial thinking therefore pairs pattern description with process hypotheses and with tests: what would we expect to see elsewhere if this explanation were right, and where does it fail? Comparing delta cities — Dhaka, Yangon, and Ho Chi Minh City — is instructive precisely because similar physical settings host different institutions, economies, and flood outcomes. Similarity of setting does not guarantee similarity of result.",
+     "body": "Maps invite a seductive error: seeing a pattern and immediately naming a cause. Dense settlement along the Nile, sparse settlement in the Sahara, and port cities around the Indian Ocean rim are real patterns, but each has multiple, interacting explanations involving water, soils, trade routes, state policy, disease environments, and history. Correlation across space can also be produced by a third factor, by the boundaries chosen for counting, or by the way data were collected. Spatial thinking therefore pairs pattern description with process hypotheses and with tests: what would we expect to see elsewhere if this explanation were right, and where does it fail? Comparing delta cities — Dhaka, Yangon, and Ho Chi Minh City — can be instructive, but similarity of physical setting and difference of flood outcome are claims to establish with case evidence for each city, not assumptions to build on. Similarity of setting does not guarantee similarity of result.",
      "sourceRefs": [
       "clifford-2016",
       "cresswell-2013"
@@ -149,7 +149,7 @@
      ],
      "claim": "Similar delta settings host different institutions and flood outcomes, so setting alone does not explain results. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -175,7 +175,7 @@
      ],
      "claim": "Route patterns reflect land use, income, regulation, and history, not distance alone. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -328,7 +328,7 @@
       "Scale slippage between levels of analysis",
       "Comparing places with similar settings",
       "Treating distance as time and cost",
-      "Using a denominator in a rate calculation"
+      "Treating a rate denominator as a population total"
      ],
      "answerIndex": 0,
      "explanation": "Findings at one scale cannot be assumed to hold at another without checking.",
@@ -357,13 +357,13 @@
     {
      "question": "A choropleth shades provinces by total cases with no denominator. The main problem is:",
      "options": [
-      "Equal-area projection distorts the provinces' shapes badly",
-      "Place meanings are missing from the legend",
-      "Larger populations dominate the shading by construction",
+      "Equal-area projection distorts the provinces’ shapes",
+      "Place meanings are missing from the legend text",
+      "Counts confound population exposure with frequency",
       "Locator maps cannot show provincial boundaries"
      ],
      "answerIndex": 2,
-     "explanation": "Raw counts over unequal populations mislead; rates need explicit denominators.",
+     "explanation": "Counts confound population exposure with frequency: populous provinces can dominate shading when rates are comparable, so a rate with a stated denominator is needed.",
      "claimRef": "what-geographers-ask-space-place-scale:common-errors",
      "sourceRefs": [
       "cresswell-2013",
@@ -620,7 +620,7 @@
     },
     {
      "heading": "Why the determinist evidence failed",
-     "body": "Critics pressed three weaknesses. First, the evidence was selective: favourable cases were highlighted, awkward ones ignored, and climate zones were drawn after the outcomes they supposedly explained. Second, the mechanism was vague. Claims that heat enervates or cold invigorates were asserted from anecdote and racial stereotype rather than measured, and they could not explain change over time in the same climate — the rise and decline of irrigation societies in Mesopotamia or the Indus, or rapid economic transformation in tropical Singapore and subtropical Shenzhen within a generation. Third, determinism confused correlation with cause and ignored institutions, trade, technology, and power. Richard Peet's historical analysis argued that determinism flourished where it served imperial and racial ideologies, which helps explain its persistence despite weak evidence. A claim that cannot specify what observation would refute it is not yet a scientific explanation.",
+     "body": "Critics pressed three weaknesses. First, the evidence was selective: favourable cases were highlighted, awkward ones ignored, and climate zones were drawn after the outcomes they supposedly explained. Second, the mechanism was vague. Claims that heat enervates or cold invigorates were asserted from anecdote and racial stereotype rather than measured, and they could not explain change over time in the same climate — the rise and decline of irrigation societies in Mesopotamia or the Indus, or rapid economic transformation in tropical Singapore and subtropical Shenzhen within a generation (illustrative cases; pace and drivers in each need dated case sources before carrying a stronger claim). Third, determinism confused correlation with cause and ignored institutions, trade, technology, and power. Richard Peet's historical analysis argued that determinism flourished where it served imperial and racial ideologies, which helps explain its persistence despite weak evidence. A claim that cannot specify what observation would refute it is not yet a scientific explanation.",
      "sourceRefs": [
       "peet-1985",
       "cresswell-2013"
@@ -628,7 +628,7 @@
     },
     {
      "heading": "Possibilism: environment as a set of possibilities",
-     "body": "French geographer Paul Vidal de la Blache and his school proposed possibilism: nature sets a range of possibilities, and human groups, through their techniques, institutions, and genre de vie — their way of life — select among them. The same Mediterranean climate supports different farming systems in Morocco, Spain, and California because water law, markets, labour, and history differ. The same Sahelian rainfall variability supports mobile pastoralism, flood-recession farming along the Niger, and irrigated schemes, with different risks and beneficiaries. Possibilism restored human agency and cultural difference to explanation. Its limits were also real: early possibilists sometimes described ways of life as harmonious adaptations and underplayed conflict, inequality, and the state's coercive role, for instance in colonial land alienation and forced labour in Kenya. Agency exists, but it is unequally distributed.",
+     "body": "French geographer Paul Vidal de la Blache and his school proposed possibilism: nature sets a range of possibilities, and human groups, through their techniques, institutions, and genre de vie — their way of life — select among them. The same Mediterranean climate supports different farming systems in Morocco, Spain, and California because water law, markets, labour, and history differ. The same Sahelian rainfall variability supports mobile pastoralism, flood-recession farming along the Niger, and irrigated schemes, with different risks and beneficiaries. Possibilism restored human agency and cultural difference to explanation. Its limits were also real: early possibilists sometimes described ways of life as harmonious adaptations and underplayed conflict, inequality, and the state's coercive role, for instance in colonial land and labour regimes in Kenya, whose specific forms and legacies need case sources. Agency exists, but it is unequally distributed.",
      "sourceRefs": [
       "cresswell-2013"
      ]
@@ -728,16 +728,16 @@
    "maps": [
     {
      "id": "u2-sahel-niger",
-     "title": "Sahel case countries: Mali, Niger, Burkina Faso (locator)",
+     "title": "Illustrative Sahel locator countries: Mali, Niger, Burkina Faso (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Mali",
       "Niger",
       "Burkina Faso"
      ],
-     "claim": "Similar rainfall variability supports pastoralism, flood-recession farming, and irrigation with different risks. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Illustrative Sahel context only: no individual country case is taught for Mali, Niger, or Burkina Faso, and no rainfall, pastoralism, farming, or irrigation outcome in them is claimed. Locator only: highlighted countries locate the region; named places and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -749,7 +749,7 @@
       "natural-earth",
       "cresswell-2013"
      ],
-     "altText": "Sahel case countries: Mali, Niger, Burkina Faso (locator). Highlighted: Mali, Niger, Burkina Faso. Similar rainfall variability supports pastoralism, flood-recession farming, and irrigation with different risks. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Illustrative Sahel locator countries: Mali, Niger, Burkina Faso (locator). Highlighted: Mali, Niger, Burkina Faso. Illustrative Sahel context only: no individual country case is taught for Mali, Niger, or Burkina Faso, and no rainfall, pastoralism, farming, or irrigation outcome in them is claimed. Locator only: highlighted countries locate the region; named places and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -762,7 +762,7 @@
      ],
      "claim": "Cyclone outcomes depend on elevation interacting with embankment condition, housing fragility, warning response and shelter access. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -961,7 +961,7 @@
     {
      "question": "Suppose herders read pasture and rainfall variability closely to time their movements. That practice is best described as:",
      "options": [
-      "A cultural landscape with no human agency",
+      "A cultural landscape read without local knowledge",
       "Empirical local environmental knowledge and expertise",
       "Environmental determinism in its strong, classical form",
       "Evidence that climate determines character traits"
@@ -1336,7 +1336,7 @@
      ],
      "claim": "Deviations from central place hexagons reveal roads, borders, seasonality, and periodic demand. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -1362,7 +1362,7 @@
      ],
      "claim": "Shortest-path access depends on mode, season, and passability assumptions that need local checking. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -1930,7 +1930,7 @@
      ],
      "claim": "One landscape, several lenses: meaning, land value, gendered care, colonial planning history. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -1954,7 +1954,7 @@
      ],
      "claim": "Local factory landscapes connect to global production networks and class relations. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -2155,7 +2155,7 @@
      "question": "Lived experience in critical geography is best treated as:",
      "options": [
       "Irrelevant beside statistical model output",
-      "Guaranteed correct by standpoint alone, without checking",
+      "Correct by standpoint alone, without further checking",
       "Evidence that is partial, strengthened by triangulation",
       "Useful mainly for describing sacred or symbolic sites"
      ],
@@ -2427,7 +2427,7 @@
     },
     {
      "heading": "Worked synthesis: one corridor, five concepts",
-     "body": "Take the corridor from Mombasa port through Nairobi to Kampala and onward to eastern Congo. As region, it can be drawn formally by the states it crosses, functionally by the port's hinterland, or vernacularly as part of an imagined East African Community space — three different maps with three different memberships. As landscape, it is a visible sequence of port cranes, container depots, highway towns, fuel stations, and roadside markets whose forms record successive investment decisions. As territory, it is segmented by customs posts, weighbridges, police checkpoints, and county and national jurisdictions where rules change and payments are extracted. As network, it has hubs, bottlenecks, and competing alternatives through Dar es Salaam, with capacity and delay determining real access. As mobility, it carries containers smoothly while truck drivers wait days at borders and nearby residents may lack affordable transport along the same road. No single concept captures the corridor; together they prevent the commonest analytical failures.",
+     "body": "Take the corridor from Mombasa port through Nairobi to Kampala and onward to eastern Congo. As region, it can be drawn formally by the states it crosses, functionally by the port's hinterland, or vernacularly as part of an imagined East African Community space — three different maps with three different memberships. As landscape, it is a visible sequence of port cranes, container depots, highway towns, fuel stations, and roadside markets whose forms record successive investment decisions. As territory, it is segmented by customs posts, weighbridges, police checkpoints, and county and national jurisdictions where rules change and payments are extracted. As network, it has hubs, bottlenecks, and competing alternatives through Dar es Salaam, with capacity and delay determining real access. As mobility, it carries containers along the corridor while nearby residents may lack affordable transport along the same road; border and transit delays are dated, sourced quantities, not standing facts to assert without a current source. No single concept captures the corridor; together they prevent the commonest analytical failures.",
      "sourceRefs": [
       "amin-2004",
       "rodrigue-2024",
@@ -2524,7 +2524,7 @@
      ],
      "claim": "The Mekong basin countries are located here; the basin itself, its corridors and any trade flows are not plotted, and the unit's worked case is the Mombasa–Nairobi–Kampala corridor. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -2550,7 +2550,7 @@
      ],
      "claim": "Access depends on network position and corridors through neighbours, not location alone. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -2749,7 +2749,7 @@
      "question": "Assuming a coloured state polygon means uniform control is:",
      "options": [
       "Network analysis with specified flows",
-      "Functional regionalisation done carefully with flow data",
+      "Functional regionalisation using flow data alone",
       "Territory read from map colour without checking control",
       "Landscape reading with dated evidence"
      ],
@@ -2839,9 +2839,9 @@
     },
     {
      "id": "ncttca-northern-corridor",
-     "citation": "Northern Corridor Transit and Transport Coordination Authority (NCTTCA). Northern Corridor road network: Mombasa–Malaba–Kampala preferred route and corridor member states. ttcanc.org.",
-     "locator": "Road Network page: Mombasa to Kampala routes and corridor network (route length not asserted in this course)",
-     "vintage": "Corridor route and member states as described by the Authority; check the current version before reuse."
+     "citation": "Northern Corridor Transit and Transport Coordination Authority. Road Network. https://www.ttcanc.org/corridor-infrastructure/road-network/ (accessed 1 January 2027).",
+     "locator": "Northern Corridor links the Port of Mombasa to the Great Lakes region; road network approximately 12,707 km; Mombasa–Malaba–Kampala route 1,170 km.",
+     "vintage": "Accessed 1 January 2027"
     },
     {
      "id": "natural-earth",
@@ -2992,7 +2992,7 @@
     },
     {
      "heading": "Categories create populations: counting and classification",
-     "body": "Official categories do not merely describe populations; they help create them as governable groups. Census ethnic and language categories can freeze fluid identities into boxes with political consequences for representation and resources — and the choice of categories is itself political: where a census omits ethnicity and religion questions, no official census count of ethnic or religious groups exists to cite, while other states enumerate and publish such categories — so the presence or absence of a published group count is itself a category decision, not a demographic fact. Urban definitions decide who counts as urban, so informal settlement residents may be statistically invisible in one definition and a majority of the city in another. Poverty lines, disability categories, and 'household head' conventions similarly shape who receives support. Geographers therefore treat classification as an intervention: state who defined the category, when, for what purpose, what it merges, what it splits, and who falls outside it. Changing a category boundary can change a measured trend without anything changing on the ground — a pattern learners will meet again in areal data and indicator units.",
+     "body": "Official categories do not merely describe populations; they help create them as governable groups. Census ethnic and language categories can freeze fluid identities into boxes with political consequences for representation and resources — and the choice of categories is itself political: where a census omits ethnicity and religion questions, no direct enumeration of ethnic or religious groups by that census instrument exists to cite (other official or unofficial estimates may still exist), while other states enumerate and publish such categories — so the presence or absence of a published group count is itself a category decision, not a demographic fact. Urban definitions decide who counts as urban, so informal settlement residents may be statistically invisible in one definition and a majority of the city in another. Poverty lines, disability categories, and 'household head' conventions similarly shape who receives support. Geographers therefore treat classification as an intervention: state who defined the category, when, for what purpose, what it merges, what it splits, and who falls outside it. Changing a category boundary can change a measured trend without anything changing on the ground — a pattern learners will meet again in areal data and indicator units.",
      "sourceRefs": [
       "cresswell-2013",
       "clifford-2016",
@@ -3011,7 +3011,7 @@
     },
     {
      "heading": "Counter-mapping and community data",
-     "body": "Communities have long answered official representation with their own. Indigenous peoples in Amazonia, Canada, and Australia have produced maps of territories, hunting grounds, and sacred sites to support land claims, sometimes deliberately withholding sensitive locations from public versions. Slum dwellers' federations in India, Kenya, and South Africa have enumerated settlements household by household, producing data that governments lacked and could not easily dismiss in negotiations over water, sanitation, and tenure. Participatory mapping in pastoralist areas of East Africa has recorded seasonal grazing routes that fixed-boundary maps erase. Counter-maps are not automatically innocent — they too select, simplify, and can be captured by local elites — but they redistribute who gets to represent. Evaluating any map, official or community-made, uses the same questions about authorship, purpose, omission, and consequence.",
+     "body": "Communities have long answered official representation with their own. Indigenous peoples in many regions have produced maps of territories, hunting grounds, and sacred sites to support land claims; where sensitive locations are withheld from public versions, that withholding is itself a governance decision to respect, and any specific case needs its own named source before it can carry a claim here. Slum dwellers' federations in India, Kenya, and South Africa have enumerated settlements household by household, producing data that governments lacked and could not easily dismiss in negotiations over water, sanitation, and tenure. Participatory mapping in pastoralist areas of East Africa has recorded seasonal grazing routes that fixed-boundary maps erase. Counter-maps are not automatically innocent — they too select, simplify, and can be captured by local elites — but they redistribute who gets to represent. Evaluating any map, official or community-made, uses the same questions about authorship, purpose, omission, and consequence.",
      "sourceRefs": [
       "cresswell-2013",
       "clifford-2016",
@@ -3020,12 +3020,20 @@
     },
     {
      "heading": "Boundaries and names: a consistent, attributed policy",
-     "body": "Disputed boundaries and place names force representation choices that cannot be evaded by silence: any map must draw something and label something. The maps in this course use one stated presentation, given in full in the boundary note on each map. In brief: the basemap is Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course, mark the Kashmir Line of Control (a line of control, not a claim line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn, Crimea lies in the basemap's Russia polygon, so a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria, and Antarctic claim sectors are not drawn.\n\nRead that presentation for what it is. A de facto basemap shows a generalised depiction of administration; it does not by itself draw every line of control, and apart from the Kashmir Line of Control named above these maps draw no control lines. The dashed lines are schematic: they signal that a separation is being marked, not a surveyed position, so they must not be measured or quoted as precise locations. Other presentations are possible — following lines of control more generally, or labelling every competing claim — and each trades readability against information. Whichever presentation a map adopts, the scholarly requirement is the same: state it, apply it consistently, attribute competing claims in prose to their claimants, and never present a cartographic convention as a legal determination.\n\nAttributed positions, in brief, with the dates that fix them. Morocco administers most of Western Sahara; the Polisario Front claims it for the Sahrawi Arab Democratic Republic, proclaimed in 1976. Somaliland's authorities administer Somaliland, whose independence was declared in 1991; Somalia claims it. Turkish Cypriot authorities administer the north of Cyprus, declared in 1983; the Republic of Cyprus claims the island except the United Kingdom Sovereign Base Areas retained under the 1960 settlement. Palestinian administration and Israeli control in the West Bank and Gaza are fragmented and time-sensitive, so no single control line is asserted here; a Palestinian state was declared in 1988, and Jerusalem's status is claimed differently by the parties. Authorities in Taipei administer Taiwan; Beijing claims Taiwan as part of China. Kosovo's authorities administer Kosovo, whose independence was declared in 2008; Serbia claims it. Kashmir is administered in parts by India, Pakistan, and China; India's and Pakistan's stated positions differ in form as well as content and are not symmetrical claims to the whole former princely state, and the Line of Control dates from the 1972 Simla Agreement. Ukraine's internationally recognised territory includes Crimea and the four oblasts named above; Russia claimed to annex Crimea in 2014 and the four oblasts in September 2022, and actual control has differed from both the recognised boundary and the claimed annexations. Where a unit's prose discusses a contested territory, positions are attributed there with their holders; a locator highlight alone attributes no position. Place names use the English exonym with the local endonym at first use in regional units.",
+     "body": "Disputed boundaries and place names force representation choices that cannot be evaded by silence: any map must draw something and label something. The maps in this course use one stated presentation, given in full in the boundary note on each map. In brief: the basemap is Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course, mark the Kashmir Line of Control (a line of control, not a claim line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn, Crimea lies in the basemap's Russia polygon, so a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria, and Antarctic claim sectors are not drawn.\n\nRead that presentation for what it is. A de facto basemap shows a generalised depiction of administration; it does not by itself draw every line of control, and apart from the Kashmir Line of Control named above these maps draw no control lines. The dashed lines are schematic: they signal that a separation is being marked, not a surveyed position, so they must not be measured or quoted as precise locations. Other presentations are possible — following lines of control more generally, or labelling every competing claim — and each trades readability against information. Whichever presentation a map adopts, the scholarly requirement is the same: state it, apply it consistently, attribute competing claims in prose to their claimants, and never present a cartographic convention as a legal determination.\n\nAttributed positions, in brief, with the dates that fix them. Morocco administers most of Western Sahara; the Polisario Front claims it for the Sahrawi Arab Democratic Republic, proclaimed in 1976. Somaliland's authorities administer Somaliland, whose independence was declared in 1991; Somalia claims it, and Reuters reported in November 2026 that Israel had in December 2025 become the first country to formally recognise it — recognition as of that dated report, not a standing count. Turkish Cypriot authorities administer the north of Cyprus, declared in 1983; the Republic of Cyprus claims the island except the United Kingdom Sovereign Base Areas retained under the 1960 settlement. Palestinian administration and Israeli control in the West Bank and Gaza are fragmented and time-sensitive, so no single control line or dated administrator list is asserted here; a Palestinian state was declared in 1988, the UN General Assembly accorded Palestine non-member observer State status in resolution 67/19 (29 November 2012), and Jerusalem's status is claimed differently by the parties. Authorities in Taipei administer Taiwan; Beijing claims Taiwan as part of China. Kosovo's authorities administer Kosovo, whose independence was declared in 2008; Serbia claims it. Kashmir is administered in parts by India, Pakistan, and China. India's stated position treats Jammu and Kashmir as an integral part of India; Pakistan's stated position calls for a plebiscite under earlier UN resolutions — positions differing in form as well as content, not symmetrical claims to the whole former princely state. The Line of Control, from the 17 December 1971 cease-fire, was to be respected without prejudice to either side's recognized position under the 1972 Simla Agreement. Ukraine's internationally recognised territory includes Crimea and the four oblasts named above; Russia claimed to annex Crimea in 2014 and the four oblasts in September 2022, the UN General Assembly in resolution ES-11/4 (12 October 2022) reaffirmed Ukraine's territorial integrity and condemned the attempted annexations, and actual control has differed from both the recognised boundary and the claimed annexations. Where a unit's prose discusses a contested territory, positions are attributed there with their holders; a locator highlight alone attributes no position. Place names use the English exonym with the local endonym at first use in regional units.",
      "sourceRefs": [
       "cresswell-2013",
       "slocum-2023",
       "natural-earth",
-      "synthesis"
+      "course-boundary-policy",
+      "unga-es-11-4",
+      "unsc-541-1983",
+      "icj-kosovo-2010",
+      "unga-67-19",
+      "un-western-sahara",
+      "unga-2758",
+      "simla-1972",
+      "reuters-somaliland-2026"
      ]
     },
     {
@@ -3092,7 +3100,7 @@
      "term": "Boundary policy",
      "definition": "A stated, consistent rule for presenting contested boundaries and place names on maps; the presentation used here is stated in the boundary note on each map.",
      "sourceRefs": [
-      "synthesis",
+      "course-boundary-policy",
       "natural-earth"
      ]
     },
@@ -3116,7 +3124,7 @@
    "maps": [
     {
      "id": "u6-amazon-territories",
-     "title": "Amazonian case countries: Brazil, Peru, Colombia (locator; territories not plotted)",
+     "title": "Illustrative Amazonia locator countries: Brazil, Peru, Colombia (locator; territories not plotted)",
      "kind": "locator",
      "highlightRegions": [
       "Brazil",
@@ -3125,7 +3133,7 @@
      ],
      "claim": "Indigenous counter-mapping in Amazonia is discussed in the text as a general practice; this locator names no specific people, territory, or claim. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -3137,21 +3145,21 @@
       "natural-earth",
       "cresswell-2013"
      ],
-     "altText": "Amazonian case countries: Brazil, Peru, Colombia (locator; territories not plotted). Highlighted: Brazil, Peru, Colombia. Indigenous counter-mapping in Amazonia is discussed in the text as a general practice; this locator names no specific people, territory, or claim. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Illustrative Amazonia locator countries: Brazil, Peru, Colombia (locator; territories not plotted). Highlighted: Brazil, Peru, Colombia. Indigenous counter-mapping in Amazonia is discussed in the text as a general practice; this locator names no specific people, territory, or claim. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u6-enumeration-cities",
-     "title": "Countries containing the enumeration city cases (locator)",
+     "title": "Federation contexts named in the text: Kenya, India, South Africa (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Kenya",
       "India",
       "South Africa"
      ],
-     "claim": "Resident-led enumeration makes uncounted populations visible for negotiation over services and tenure. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Slum dwellers’ federations in India, Kenya, and South Africa are the enumeration contexts named in the text; no city case is named or plotted. Locator only: highlighted countries locate those contexts.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -3164,7 +3172,7 @@
       "clifford-2016",
       "patel-baptist-dcruz-2012"
      ],
-     "altText": "Countries containing the enumeration city cases (locator). Highlighted: Kenya, India, South Africa. Resident-led enumeration makes uncounted populations visible for negotiation over services and tenure. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Federation contexts named in the text: Kenya, India, South Africa (locator). Highlighted: Kenya, India, South Africa. Slum dwellers’ federations in India, Kenya, and South Africa are the enumeration contexts named in the text; no city case is named or plotted. Locator only: highlighted countries locate those contexts.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -3230,7 +3238,7 @@
      "front": "State the boundary policy used in this course.",
      "back": "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested-status polygons are dashed and hatched and never inherit a highlight (Somaliland and Northern Cyprus follow Somalia and Cyprus, hatching retained); course-drawn dashed lines mark the Kashmir, Crimea and Donbas claim lines, Crimea takes Ukraine's fill, and Antarctic claim sectors are not drawn. Boundaries and names shown do not imply official endorsement or acceptance.",
      "sourceRefs": [
-      "synthesis",
+      "course-boundary-policy",
       "natural-earth"
      ]
     },
@@ -3306,7 +3314,7 @@
       "Visibility can endanger what the map protects",
       "Counter-maps must copy state cartography",
       "Official maps already show them accurately and safely",
-      "The sites have no geographic position"
+      "The sites are already mapped in official datasets"
      ],
      "answerIndex": 0,
      "explanation": "Representation choices weigh protection against exposure.",
@@ -3328,7 +3336,7 @@
      "explanation": "Crimea lies in the basemap's Russia polygon, so the course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's; administration alone does not set the fill, Crimea is not omitted, and it is not one of the dashed-and-hatched contested-status polygons listed in the policy.",
      "claimRef": "representation-and-power-maps-categories-data:boundaries-and-names-a-consistent-attributed-policy",
      "sourceRefs": [
-      "synthesis",
+      "course-boundary-policy",
       "natural-earth"
      ]
     },
@@ -3369,8 +3377,8 @@
      "options": [
       "Author's biography and institutional history in detail",
       "Projection name without any other information about the data",
-      "Author, purpose, categories, omissions, and boundary policy",
-      "Printing cost, paper size, and delivery schedule"
+      "Author, purpose, categories, omissions, boundary policy, and consequence",
+      "Projection, scale bar, north arrow, and colour palette"
      ],
      "answerIndex": 2,
      "explanation": "The audit makes representation choices visible to the reader.",
@@ -3447,9 +3455,49 @@
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     },
     {
-     "id": "synthesis",
+     "id": "course-boundary-policy",
      "citation": "Course definition: the boundary presentation stated in this unit.",
      "locator": "The boundary presentation stated in this unit; basemap polygons from Natural Earth (see natural-earth)."
+    },
+    {
+     "id": "unga-es-11-4",
+     "citation": "United Nations General Assembly (2022). Resolution ES-11/4, Territorial integrity of Ukraine: defending the principles of the Charter of the United Nations. Adopted 12 October 2022. https://mandates.un.org/mandate/A/RES/ES-11/4",
+     "locator": "Reaffirms Ukraine territorial integrity within internationally recognized borders; condemns attempted annexation of Donetsk, Kherson, Luhansk, and Zaporizhzhia oblasts following decisions of 21 February and 29 September 2022."
+    },
+    {
+     "id": "unsc-541-1983",
+     "citation": "United Nations Security Council (1983). Resolution 541. Adopted 18 November 1983. http://mandates.un.org/mandate/S/RES/541(1983)",
+     "locator": "Turkish Cypriot declaration of 15 November 1983 considered legally invalid; calls on states not to recognize any Cypriot State other than the Republic of Cyprus."
+    },
+    {
+     "id": "icj-kosovo-2010",
+     "citation": "International Court of Justice (2010). Accordance with International Law of the Unilateral Declaration of Independence in Respect of Kosovo, Advisory Opinion, 22 July 2010. https://www.ICJ-Cij.org/case/141",
+     "locator": "Declaration of 17 February 2008 did not violate international law; the Court did not decide a positive entitlement to independence or recognition."
+    },
+    {
+     "id": "unga-67-19",
+     "citation": "United Nations General Assembly (2012). Resolution 67/19, Status of Palestine in the United Nations. Adopted 29 November 2012. https://documents.un.org/doc/undoc/gen/n12/479/74/pdf/n1247974.pdf",
+     "locator": "Accords Palestine non-member observer State status; reaffirms self-determination and independence in the State of Palestine on territory occupied since 1967."
+    },
+    {
+     "id": "un-western-sahara",
+     "citation": "United Nations. Decolonization: Western Sahara. https://www.un.org/dppa/decolonization/en/node/703 (accessed 1 January 2027).",
+     "locator": "Western Sahara on the UN list of Non-Self-Governing Territories since 1963; Spain terminated its presence 26 February 1976."
+    },
+    {
+     "id": "unga-2758",
+     "citation": "United Nations General Assembly (1971). Resolution 2758 (XXVI). Adopted 25 October 1971.",
+     "locator": "Recognizes the representatives of the People’s Republic of China as the only legitimate representatives of China to the United Nations; the resolution text does not itself decide Taiwan’s status."
+    },
+    {
+     "id": "simla-1972",
+     "citation": "Simla Agreement between India and Pakistan, signed 2 July 1972. United Nations Treaty Series, vol. 858. https://treaties.un.org/doc/Publication/UNTS/Volume%20858/volume-858-I-12308-English.pdf",
+     "locator": "Line of Control resulting from the cease-fire of 17 December 1971 to be respected without prejudice to the recognized position of either side; neither side to alter it unilaterally."
+    },
+    {
+     "id": "reuters-somaliland-2026",
+     "citation": "Reuters (2026). Somaliland briefly detains Americans accused of threatening national security, 16 November 2026. https://www.reuters.com/world/africa/somaliland-briefly-detains-americans-accused-threatening-national-security-2026-11-16/",
+     "locator": "Reports Israel in December 2025 became the first country to formally recognise Somaliland, which declared independence in 1991; Somalia regards it as part of Somalia."
     }
    ],
    "lecture": {

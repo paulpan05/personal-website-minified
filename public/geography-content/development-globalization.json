@@ -27,12 +27,12 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "Development is not directly observable, so geographers measure proxies and must know exactly how each proxy is built. Gross domestic product (GDP) per person summarises market output; the Human Development Index (HDI) combines health, schooling, and income; the Multidimensional Poverty Index (MPI) counts overlapping deprivations in health, education, and living standards. Each answers a different question, and each can move for reasons that have little to do with lives improving: a currency swing, a PPP revision, a changed goalpost, or a survey taken in a drought year. This unit takes the three measures apart, shows where the measures agree and disagree in the cases discussed, and teaches you to read a ranking as an artifact of construction before treating it as a fact about places. By the end you will be able to defend a choice of measure for a stated question and to name what that choice leaves out.",
+   "entry": "Development is not directly observable, so geographers measure proxies and must know exactly how each proxy is built. Gross domestic product (GDP) per person summarises measured production within the national-accounts boundary — market output plus measured non-market government services, excluding most unpaid household work. The Human Development Index (HDI) combines health, schooling, and income. The Multidimensional Poverty Index (MPI) counts overlapping deprivations in health, education, and living standards. Each answers a different question, and each can move for reasons that have little to do with lives improving: a currency swing, a PPP revision, a changed goalpost, or a survey taken in a drought year. This unit takes the three measures apart, shows where the measures agree and disagree in the cases discussed, and teaches you to read a ranking as an artifact of construction before treating it as a fact about places. By the end you will be able to defend a choice of measure for a stated question and to name what that choice leaves out.",
    "study": [
     {
      "heading": "GDP per capita: output, conversion, and what markets miss",
-     "body": "GDP is the value added produced within a territory in a period; dividing by population gives GDP per capita. Two conversions then shape every map. Market exchange rates reflect traded goods and capital flows, so a depreciation can halve measured income in dollars without any local meal changing. Purchasing power parity (PPP) conversion instead prices a common basket locally, usually raising measured income in poorer economies where services and housing are cheap. The World Bank publishes both in the World Development Indicators, and the choice changes rankings materially. GDP excludes most unpaid household care and services from its production boundary, includes own-account production of goods such as subsistence crops in principle but often under-measures it where records are weak, and includes measured non-market government services, so it is not market output alone; counts defensive spending after floods or illness as output, and says nothing about distribution: an oil enclave in Equatorial Guinea or a mining province in Zambia can lift the national mean while nearby households see little change. GDP per capita is therefore a measure of average market production, not of welfare, capability, or typical income.",
-     "text": "GDP is the value added produced within a territory in a period; dividing by population gives GDP per capita. Two conversions then shape every map. Market exchange rates reflect traded goods and capital flows, so a depreciation can halve measured income in dollars without any local meal changing. Purchasing power parity (PPP) conversion instead prices a common basket locally, usually raising measured income in poorer economies where services and housing are cheap. The World Bank publishes both in the World Development Indicators, and the choice changes rankings materially. GDP excludes most unpaid household care and services from its production boundary, includes own-account production of goods such as subsistence crops in principle but often under-measures it where records are weak, and includes measured non-market government services, so it is not market output alone; counts defensive spending after floods or illness as output, and says nothing about distribution: an oil enclave in Equatorial Guinea or a mining province in Zambia can lift the national mean while nearby households see little change. GDP per capita is therefore a measure of average market production, not of welfare, capability, or typical income.",
+     "body": "GDP is the value added produced within a territory in a period; dividing by population gives GDP per capita. Two conversions then shape every map. Market exchange rates reflect traded goods and capital flows, so a depreciation can halve measured income in dollars without any local meal changing. Purchasing power parity (PPP) conversion instead prices a common basket locally, usually raising measured income in poorer economies where services and housing are cheap. The World Bank publishes both in the World Development Indicators, and the choice changes rankings materially. GDP excludes most unpaid household care and services from its production boundary, includes own-account production of goods such as subsistence crops in principle but often under-measures it where records are weak, and includes measured non-market government services, so it is not market output alone; counts defensive spending after floods or illness as output, and says nothing about distribution: an oil enclave in Equatorial Guinea or a mining province in Zambia can lift the national mean while nearby households see little change. GDP per capita is therefore a measure of average domestic production within the national-accounts production boundary, not of welfare, capability, or typical income.",
+     "text": "GDP is the value added produced within a territory in a period; dividing by population gives GDP per capita. Two conversions then shape every map. Market exchange rates reflect traded goods and capital flows, so a depreciation can halve measured income in dollars without any local meal changing. Purchasing power parity (PPP) conversion instead prices a common basket locally, usually raising measured income in poorer economies where services and housing are cheap. The World Bank publishes both in the World Development Indicators, and the choice changes rankings materially. GDP excludes most unpaid household care and services from its production boundary, includes own-account production of goods such as subsistence crops in principle but often under-measures it where records are weak, and includes measured non-market government services, so it is not market output alone; counts defensive spending after floods or illness as output, and says nothing about distribution: an oil enclave in Equatorial Guinea or a mining province in Zambia can lift the national mean while nearby households see little change. GDP per capita is therefore a measure of average domestic production within the national-accounts production boundary, not of welfare, capability, or typical income.",
      "takeaway": "GDP per capita measures average domestic production within the national-accounts production boundary, including measured non-market government services; conversion choice and distribution decide what its map means.",
      "sourceRefs": [
       "world-bank-wdi-2024",
@@ -110,7 +110,7 @@
    "concepts": [
     {
      "term": "GDP per capita",
-     "definition": "Value added produced in a territory divided by population; an average of market output, not typical welfare.",
+     "definition": "Value added produced in a territory divided by population; an average of domestic production within the national-accounts production boundary, not typical welfare.",
      "sourceRefs": [
       "potter-2018"
      ]
@@ -239,7 +239,7 @@
    "cards": [
     {
      "front": "GDP per capita?",
-     "back": "Value added produced in a territory divided by population; an average of market output, not typical welfare.",
+     "back": "Value added produced in a territory divided by population; an average of domestic production within the national-accounts production boundary, not typical welfare.",
      "sourceRefs": [
       "world-bank-wdi-2024"
      ]
@@ -471,7 +471,7 @@
     {
      "id": "potter-2018",
      "citation": "Potter, R. et al. Geographies of Development: An Introduction to Development Studies, 4th ed., Routledge, 2018.",
-     "locator": "General treatment of measuring development: GDP, HDI, MPI and ranking artifacts; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of measuring development: GDP, HDI, MPI and ranking artifacts; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
@@ -501,7 +501,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -883,7 +883,7 @@
       }
      ],
      "highlightRegions": [],
-     "altText": "Core, semi-periphery, periphery as relational positions. Schematic of Wallerstein's three positions; not a country classification or measured quantity. Chart values: Core positions (schematic category, not a magnitude); Semi-periphery positions (schematic category, not a magnitude); Periphery positions (schematic category, not a magnitude). Equal schematic boxes: box size encodes no magnitude."
+     "altText": "Core, semi-periphery, periphery as relational positions. Schematic of Wallerstein's three positions; not a country classification or measured quantity."
     }
    ],
    "cards": [
@@ -1120,7 +1120,7 @@
     {
      "id": "potter-2018",
      "citation": "Potter, R. et al. Geographies of Development, 4th ed., Routledge, 2018.",
-     "locator": "General treatment of development theories from modernization to post-development; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of development theories from modernization to post-development; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
@@ -1156,7 +1156,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -1858,7 +1858,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -2038,12 +2038,12 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Money for development arrives through very different channels: grants and concessional loans counted as official development assistance, multilateral lending, commercial borrowing, bond markets, and loans from Chinese policy and commercial banks. Each channel has its own geography, conditions, and risks. Aid follows donor strategy as well as need; debt sustainability depends on currency, interest rate, and maturity, not just the headline stock; and Chinese lending in Africa and Asia is documented by research compilations whose coverage limits must be stated. This unit maps where finance goes, explains conditionality and debt distress, and examines the strong 'debt-trap' claim in the form analysed by Brautigam (2020) against contract and restructuring evidence. Throughout, one evidence standard applies to every lender and donor, Western, multilateral, commercial, or Chinese, and magnitudes need their source and vintage read with them.",
+   "entry": "Money for development arrives through very different channels: grants and concessional loans counted as official development assistance, multilateral lending, commercial borrowing, bond markets, and loans from Chinese policy and commercial banks. Each channel has its own geography, conditions, and risks. Aid follows donor strategy as well as need; debt sustainability depends on currency, interest rate, and maturity, not just the headline stock; and Chinese lending in Africa and Asia is documented by research compilations whose coverage limits must be stated. This unit maps where finance goes, explains conditionality and debt distress, and examines the strong 'debt-trap diplomacy' claim — a term coined by Brahma Chellaney in a Project Syndicate essay of 23 January 2017 — in the form analysed by Brautigam (2020) against contract and restructuring evidence. Throughout, one evidence standard applies to every lender and donor, Western, multilateral, commercial, or Chinese, and magnitudes need their source and vintage read with them.",
    "study": [
     {
      "heading": "Aid geography: who gives, who receives, and why allocation is political",
-     "body": "Official development assistance (ODA), as defined and reported by the OECD Development Assistance Committee from donor reporting, combines grants and concessional loans with a grant element. Its geography is only loosely needs-based: strategic partners, former colonies, and security priorities attract disproportionate flows, while some very poor states are aid orphans. Sector allocation also shifts with donor politics, from infrastructure to health to climate. Humanitarian aid follows crises but with large funding gaps and earmarking that limits flexibility. Multilateral channels such as World Bank IDA allocate by formula combining need and policy performance ratings, which themselves embed judgements critics contest. The geographic exercise is to compare aid per person against poverty incidence and ask what explains the mismatch, attributing donor-stated rationales and recipient-government critiques separately rather than treating allocation as a technical optimum. Final OECD data released in December 2026 put DAC ODA at USD 180.1 billion in 2025, down 20.5% in real terms from 2024.",
-     "text": "Official development assistance (ODA), as defined and reported by the OECD Development Assistance Committee from donor reporting, combines grants and concessional loans with a grant element. Its geography is only loosely needs-based: strategic partners, former colonies, and security priorities attract disproportionate flows, while some very poor states are aid orphans. Sector allocation also shifts with donor politics, from infrastructure to health to climate. Humanitarian aid follows crises but with large funding gaps and earmarking that limits flexibility. Multilateral channels such as World Bank IDA allocate by formula combining need and policy performance ratings, which themselves embed judgements critics contest. The geographic exercise is to compare aid per person against poverty incidence and ask what explains the mismatch, attributing donor-stated rationales and recipient-government critiques separately rather than treating allocation as a technical optimum.",
+     "body": "Official development assistance (ODA), as defined and reported by the OECD Development Assistance Committee from donor reporting, combines grants and concessional loans with a grant element. Its geography is only loosely needs-based: strategic partners, former colonies, and security priorities attract disproportionate flows, while some very poor states are aid orphans. Sector allocation also shifts with donor politics, from infrastructure to health to climate. Humanitarian aid follows crises but with large funding gaps and earmarking that limits flexibility. Multilateral channels such as World Bank IDA allocate by formula combining need and policy performance ratings, which themselves embed judgements about policy quality that recipient governments and development scholars contest. The geographic exercise is to compare aid per person against poverty incidence and ask what explains the mismatch, attributing donor-stated rationales and recipient-government critiques separately rather than treating allocation as a technical optimum. Final OECD data released in December 2026 put DAC ODA at USD 180.1 billion in 2025, down 20.5% in real terms from 2024.",
+     "text": "Official development assistance (ODA), as defined and reported by the OECD Development Assistance Committee from donor reporting, combines grants and concessional loans with a grant element. Its geography is only loosely needs-based: strategic partners, former colonies, and security priorities attract disproportionate flows, while some very poor states are aid orphans. Sector allocation also shifts with donor politics, from infrastructure to health to climate. Humanitarian aid follows crises but with large funding gaps and earmarking that limits flexibility. Multilateral channels such as World Bank IDA allocate by formula combining need and policy performance ratings, which themselves embed judgements about policy quality that recipient governments and development scholars contest. The geographic exercise is to compare aid per person against poverty incidence and ask what explains the mismatch, attributing donor-stated rationales and recipient-government critiques separately rather than treating allocation as a technical optimum.",
      "takeaway": "Aid allocation reflects strategy and history as well as need; compare it against poverty geography.",
      "sourceRefs": [
       "oecd-dac-2024",
@@ -2063,8 +2063,8 @@
     },
     {
      "heading": "Debt geography: stocks, terms, and distress",
-     "body": "External debt distress depends on terms, not only totals. Three risks must be separated. Foreign-currency debt — including the fixed-coupon, multiyear Eurobonds issued by states such as Ghana, Kenya and Zambia in the 2010s — becomes more expensive in local currency when the exchange rate depreciates, even though a fixed coupon does not reset when global rates rise. Floating-rate debt does reset, raising contractual interest payments. Bullet maturity concentrates principal repayment, creating rollover and refinancing exposure as the bond falls due. Any of the three can produce distress at moderate debt-to-GDP ratios. Concessional multilateral debt at low fixed rates over decades is far safer per dollar. The World Bank International Debt Report compiles debtor reporting; its limits include incomplete coverage of state-owned enterprise and collateralised borrowing. Debt service relative to government revenue is often the binding constraint, crowding out health and education budgets. Restructuring under the G20 Common Framework has proceeded case by case — Zambia, Ghana, Ethiopia and Sri Lanka outside it — with creditor coordination problems when bilateral, bondholder, and Chinese lenders must share losses comparably.",
-     "text": "External debt distress depends on terms, not only totals. Three risks must be separated. Foreign-currency debt — including the fixed-coupon, multiyear Eurobonds issued by states such as Ghana, Kenya and Zambia in the 2010s — becomes more expensive in local currency when the exchange rate depreciates, even though a fixed coupon does not reset when global rates rise. Floating-rate debt does reset, raising contractual interest payments. Bullet maturity concentrates principal repayment, creating rollover and refinancing exposure as the bond falls due. Any of the three can produce distress at moderate debt-to-GDP ratios. Concessional multilateral debt at low fixed rates over decades is far safer per dollar. The World Bank International Debt Report compiles debtor reporting; its limits include incomplete coverage of state-owned enterprise and collateralised borrowing. Debt service relative to government revenue is often the binding constraint, crowding out health and education budgets. Restructuring under the G20 Common Framework has proceeded case by case — Zambia, Ghana, Ethiopia and Sri Lanka outside it — with creditor coordination problems when bilateral, bondholder, and Chinese lenders must share losses comparably.",
+     "body": "External debt distress depends on terms, not only totals. Three risks must be separated. Foreign-currency debt — including the fixed-coupon, multiyear Eurobonds issued by states such as Ghana, Kenya and Zambia in the 2010s — becomes more expensive in local currency when the exchange rate depreciates, even though a fixed coupon does not reset when global rates rise. Floating-rate debt does reset, raising contractual interest payments. Bullet maturity concentrates principal repayment, creating rollover and refinancing exposure as the bond falls due. Any of the three can produce distress at moderate debt-to-GDP ratios. Concessional multilateral debt at low fixed rates over decades is far safer per dollar. The World Bank International Debt Report compiles debtor reporting; its limits include incomplete coverage of state-owned enterprise and collateralised borrowing. Debt service relative to government revenue is often the binding constraint, crowding out health and education budgets. Restructuring has proceeded case by case: Zambia, Ghana and Ethiopia sought treatment under the G20 Common Framework, while Sri Lanka restructured outside that framework, with creditor coordination problems when bilateral, bondholder, and Chinese lenders must share losses comparably.",
+     "text": "External debt distress depends on terms, not only totals. Three risks must be separated. Foreign-currency debt — including the fixed-coupon, multiyear Eurobonds issued by states such as Ghana, Kenya and Zambia in the 2010s — becomes more expensive in local currency when the exchange rate depreciates, even though a fixed coupon does not reset when global rates rise. Floating-rate debt does reset, raising contractual interest payments. Bullet maturity concentrates principal repayment, creating rollover and refinancing exposure as the bond falls due. Any of the three can produce distress at moderate debt-to-GDP ratios. Concessional multilateral debt at low fixed rates over decades is far safer per dollar. The World Bank International Debt Report compiles debtor reporting; its limits include incomplete coverage of state-owned enterprise and collateralised borrowing. Debt service relative to government revenue is often the binding constraint, crowding out health and education budgets. Restructuring has proceeded case by case: Zambia, Ghana and Ethiopia sought treatment under the G20 Common Framework, while Sri Lanka restructured outside that framework, with creditor coordination problems when bilateral, bondholder, and Chinese lenders must share losses comparably.",
      "takeaway": "Distress follows currency, rate, and maturity terms; debt service against revenue binds.",
      "sourceRefs": [
       "world-bank-debt-2024",
@@ -2536,7 +2536,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -3192,7 +3192,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -3581,7 +3581,7 @@
       }
      ],
      "highlightRegions": [],
-     "altText": "Five livelihood asset types. Schematic of livelihood asset categories; not measured quantities. Chart values: Natural (schematic category, not a magnitude); Physical (schematic category, not a magnitude); Human (schematic category, not a magnitude); Financial (schematic category, not a magnitude); Social (schematic category, not a magnitude). Equal schematic boxes: box size encodes no magnitude."
+     "altText": "Five livelihood asset types. Schematic of livelihood asset categories; not measured quantities."
     }
    ],
    "cards": [
@@ -3684,7 +3684,7 @@
       "Modest effects, little transformative change"
      ],
      "answerIndex": 3,
-     "explanation": "Effects were modest and heterogeneous, with limited take-up.",
+     "explanation": "The six randomised evaluations found modest average effects and little transformative change.",
      "claimRef": "rural-development-livelihoods:microfinance-from-promise-to-evaluated-evidence",
      "sourceRefs": [
       "banerjee-2015"
@@ -3765,7 +3765,7 @@
       "Protective for some, disadvantaging others"
      ],
      "answerIndex": 3,
-     "explanation": "It can protect members while disadvantaging women and migrants; effects depend on local rules and recognition.",
+     "explanation": "Customary tenure can protect recognised holders while disadvantaging women, migrants and other secondary claimants.",
      "claimRef": "rural-development-livelihoods:land-tenure-and-reform-east-asia-latin-america-southern-africa",
      "sourceRefs": [
       "potter-2018",
@@ -3853,7 +3853,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -4072,7 +4072,7 @@
     },
     {
      "heading": "Causal identification preview: effect versus everything else changing",
-     "body": "Knowing an indicator improved is not knowing a programme caused it. Causal identification asks what would have happened without the intervention — the counterfactual. Randomised evaluations create comparable groups by lottery, as in the microfinance trials; where randomisation is infeasible, designs exploit thresholds (regression discontinuity), phased rollouts (difference-in-differences), or matched comparisons, each with assumptions that must be stated and probed. Threats include selection into programmes, spillovers to neighbours, and simultaneous policies. Angrist and Pischke's Mostly Harmless Econometrics and the development-evaluation literature associated with Banerjee and Duflo supply the standard toolkit at preview level. For SDG monitoring, the implication is humility: scoreboards track outcomes; attribution to specific policies needs designed evaluation. Confusing the two overclaims credit and misallocates budgets. Worked contrast: if a treated district’s indicator rises from 40 to 55 while a comparison district rises from 38 to 45, the difference-in-differences estimate is (55−40)−(45−38)=8, and it rests on the parallel-trends assumption that, absent treatment, the treated district would have followed the comparison trend; different pre-trends or a shock hitting only one district breaks that reading. Regression discontinuity instead compares units just either side of an eligibility threshold and rests on continuity: outcomes would have evolved smoothly across the threshold absent treatment, with no precise manipulation of eligibility.",
+     "body": "Knowing an indicator improved is not knowing a programme caused it. Causal identification asks what would have happened without the intervention — the counterfactual. Randomised evaluations create comparable groups by lottery, as in the microfinance trials; where randomisation is infeasible, designs exploit thresholds (regression discontinuity), phased rollouts (difference-in-differences), or matched comparisons, each with assumptions that must be stated and probed. Threats include selection into programmes, spillovers to neighbours, and simultaneous policies. Angrist and Pischke's Mostly Harmless Econometrics and the development-evaluation literature associated with Banerjee and Duflo supply the standard toolkit at preview level. For SDG monitoring, the implication is humility: scoreboards track outcomes; attribution to specific policies needs designed evaluation. Confusing the two overclaims credit and misallocates budgets. Worked contrast, with the indicator measured in percent: if a treated district’s indicator rises from 40 percent to 55 percent while a comparison district rises from 38 percent to 45 percent, the difference-in-differences estimate is (55−40)−(45−38)=8 percentage points, not 8 percent, and it rests on the parallel-trends assumption that, absent treatment, the treated district would have followed the comparison trend; similar pre-treatment trends in earlier periods support but cannot prove that assumption, and different pre-trends or a shock hitting only one district breaks that reading. Regression discontinuity instead compares units just either side of an eligibility threshold and rests on continuity: outcomes would have evolved smoothly across the threshold absent treatment, with no precise manipulation of eligibility.",
      "text": "Knowing an indicator improved is not knowing a programme caused it. Causal identification asks what would have happened without the intervention — the counterfactual. Randomised evaluations create comparable groups by lottery, as in the microfinance trials; where randomisation is infeasible, designs exploit thresholds (regression discontinuity), phased rollouts (difference-in-differences), or matched comparisons, each with assumptions that must be stated and probed. Threats include selection into programmes, spillovers to neighbours, and simultaneous policies. Angrist and Pischke's Mostly Harmless Econometrics and the development-evaluation literature associated with Banerjee and Duflo supply the standard toolkit at preview level. For SDG monitoring, the implication is humility: scoreboards track outcomes; attribution to specific policies needs designed evaluation. Confusing the two overclaims credit and misallocates budgets. With one pre-treatment observation, prior trends cannot be examined from the displayed data; similar observed pre-trends in a longer series would support, not prove, the parallel-trends assumption.",
      "takeaway": "Outcomes are not attribution; causal claims need a counterfactual design.",
      "sourceRefs": [
@@ -4499,7 +4499,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {

@@ -24,7 +24,7 @@
    "study": [
     {
      "heading": "From topic to answerable question",
-     "body": "A topic names a territory: flooding, informal transit, market access. A research question names a relationship, a place, and a period, so that evidence can bear on it. 'How does flooding affect Dhaka?' invites everything and settles nothing. 'Why did households in two similarly exposed Dhaka settlements differ in time to restore income after the same flood season?' can be investigated, because the outcome, the comparison, and the timescale are stated. Strong questions also carry a mechanism in embryo: a guess about the process connecting cause and outcome, such as savings networks, landlord relations, or road access to day labour. Writing the question, the expected mechanism, and the evidence that would embarrass that mechanism on one page is the cheapest quality control in geography. If nothing could count against your preferred explanation, you have a slogan, not a design.",
+     "body": "A topic names a territory: flooding, informal transit, market access. In the explanatory comparative exercise this unit teaches, a research question names a relationship, a place, and a period, so that evidence can bear on it; descriptive, interpretive, and exploratory questions are specified differently. 'How does flooding affect Dhaka?' invites everything and settles nothing. 'Why did households in two similarly exposed Dhaka settlements differ in time to restore income after the same flood season?' can be investigated, because the outcome, the comparison, and the timescale are stated. Strong questions also carry a mechanism in embryo: a guess about the process connecting cause and outcome, such as savings networks, landlord relations, or road access to day labour. Writing the question, the expected mechanism, and the evidence that would embarrass that mechanism on one page is the cheapest quality control in geography. If nothing could count against your preferred explanation, you have a slogan, not a design.",
      "sourceRefs": [
       "clifford-2016",
       "gerring-2004"
@@ -145,21 +145,19 @@
    "maps": [
     {
      "id": "design-cases-locator",
-     "title": "Design case settings",
+     "title": "Illustrative locator countries for research design (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Deliberate case choice and comparison are illustrated with flood, transit, market, and clinic cases across three continents (Asia, Africa and South America). Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Illustrative locator only: highlighted countries locate settings named in the text; no additional case, deployment, or values are claimed for them. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "highlightRegions": [
-      "Bangladesh",
       "Mozambique",
       "Ghana",
-      "Peru",
-      "Kenya"
+      "Peru"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -167,7 +165,7 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Design case settings. Highlighted: Bangladesh, Mozambique, Ghana, Peru, Kenya. Deliberate case choice and comparison are illustrated with flood, transit, market, and clinic cases across three continents (Asia, Africa and South America). Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Illustrative locator countries for research design (locator). Highlighted: Mozambique, Ghana, Peru. Illustrative locator only: highlighted countries locate settings named in the text; no additional case, deployment, or values are claimed for them. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -205,7 +203,7 @@
       "johnson-onwuegbuzie-2004",
       "creswell-plano-clark-2018"
      ],
-     "altText": "Three mixed-methods sequences compared. Exploratory sequential: qualitative first, then quantitative. Explanatory sequential: quantitative first, then qualitative. Convergent: both strands in the same phase, then merged. The diagram encodes order and timing only. Chart values: Exploratory: listen, then count: 2 stages; Explanatory: count, then listen: 2 stages; Convergent: both together: 1 stage (both strands together).",
+     "altText": "Three mixed-methods sequences compared. Exploratory sequential: qualitative first, then quantitative. Explanatory sequential: quantitative first, then qualitative. Convergent: both strands in the same phase, then merged. The diagram encodes order and timing only. Chart values: Exploratory: listen, then count: 2 stages; Explanatory: count, then listen: 2 stages; Convergent: both together: 1 stages.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -289,7 +287,7 @@
      "options": [
       "How do flood-prone households in coastal Bangladesh describe livelihood recovery?",
       "Which market towns gained most from the new Andean road corridor?",
-      "Why did two exposed Dhaka settlements differ in income recovery after one flood?",
+      "Why did two similarly exposed Dhaka settlements differ in income recovery after one flood?",
       "How do informal transit operators in West African cities set their fares?"
      ],
      "answerIndex": 2,
@@ -365,7 +363,7 @@
      "question": "Which addition best designs against the researcher's own hopes?",
      "options": [
       "Interviewing programme leavers and visiting a site where it failed",
-      "Choosing cases where the expected mechanism is already well documented",
+      "Choosing cases where the mechanism is already documented",
       "Writing the recommendation section before collecting any evidence",
       "Adding more quotations from participants who praise the programme"
      ],
@@ -514,7 +512,7 @@
        "heading": "From topic to answerable question",
        "bullets": [
         "A topic names a territory: flooding, informal transit, market access.",
-        "A research question names a relationship, a place, and a period, so that evidence can bear on it."
+        "In the explanatory comparative exercise this unit teaches, a research question names a relationship, a place, and a period, so that evidence can bear on it; descriptive, interpretive, and exploratory questions are specified differently."
        ],
        "mapRef": "design-cases-locator"
       },
@@ -572,7 +570,7 @@
        "heading": "From topic to answerable question",
        "bullets": [
         "A topic names a territory: flooding, informal transit, market access.",
-        "A research question names a relationship, a place, and a period, so that evidence can bear on it.",
+        "In the explanatory comparative exercise this unit teaches, a research question names a relationship, a place, and a period, so that evidence can bear on it; descriptive, interpretive, and exploratory questions are specified differently.",
         "'How does flooding affect Dhaka?' invites everything and settles nothing."
        ],
        "mapRef": "design-cases-locator"
@@ -714,7 +712,7 @@
     },
     {
      "heading": "Piloting and revising in the first days",
-     "body": "The first days in the field are for testing the protocol against reality. Categories that looked clear at a desk collapse at a Nairobi water point when containers, payment, and queue order interact; a transect interval suited to open farmland in Tanzania misses the rapid change at a settlement edge; GPS tracks drift where lanes narrow between buildings in Dhaka. Piloting records these failures deliberately, revises definitions, intervals, and recording rules, and dates each version so early and later observations are never silently pooled. Piloting also tests consent wording, interpreter arrangements, timing against heat, prayer, market, and school rhythms, and the safety plan's check-in schedule. A protocol that survives piloting unchanged was probably too vague to fail. Documented revision is evidence of care, and assessors should read a clean, unrevised protocol from a complex site with more suspicion than a messy, well-logged one.",
+     "body": "The first days in the field are for testing the protocol against reality. Categories that looked clear at a desk collapse at a Nairobi water point when containers, payment, and queue order interact; a transect interval suited to open farmland in Tanzania misses the rapid change at a settlement edge; GPS tracks drift where lanes narrow between buildings in Dhaka. Piloting records these failures deliberately, revises definitions, intervals, and recording rules, and dates each version so early and later observations are never silently pooled. Piloting also tests consent wording, interpreter arrangements, timing against heat, prayer, market, and school rhythms, and the safety plan's check-in schedule. A protocol that survives piloting unchanged must be judged from the pilot record: it may mean the pilot was too vague to fail, or an evidenced decision that no revision was needed. Documented revision is evidence of care, and assessors should read a clean, unrevised protocol from a complex site with more suspicion than a messy, well-logged one.",
      "sourceRefs": [
       "clifford-2016",
       "kusenbach-2003"
@@ -790,20 +788,18 @@
    "maps": [
     {
      "id": "fieldwork-cases-locator",
-     "title": "Fieldwork case settings",
+     "title": "Illustrative locator countries for fieldwork methods (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; field sites and transects are not plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; field sites and transects are not plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Observation, transect, GPS, and photo methods are illustrated across African, Asian, and Pacific field settings. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Illustrative locator only: highlighted countries locate settings named in the text; no fieldwork deployment or values in them are claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "highlightRegions": [
-      "Kenya",
       "Nepal",
       "Tanzania",
-      "Bangladesh",
       "Indonesia",
       "Kiribati",
       "Ghana"
@@ -814,7 +810,7 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Fieldwork case settings. Highlighted: Kenya, Nepal, Tanzania, Bangladesh, Indonesia, Kiribati, Ghana. Observation, transect, GPS, and photo methods are illustrated across African, Asian, and Pacific field settings. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Illustrative locator countries for fieldwork methods (locator). Highlighted: Nepal, Tanzania, Indonesia, Kiribati, Ghana. Illustrative locator only: highlighted countries locate settings named in the text; no fieldwork deployment or values in them are claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated. Kiribati is shown with a point marker at approximately 1.4° N, 173.0° E (Tarawa) and an inset, and named in the caption, because its land polygons may not be visible at world scale."
     },
     {
@@ -866,7 +862,7 @@
      "sourceRefs": [
       "clifford-2016"
      ],
-     "altText": "Elements of a fieldwork protocol. A usable protocol specifies sampling, categories, recording rules, consent, safety controls, and revision logging before arrival. Chart values: Sampling of times and places: 1 element; Category definitions: 1 element; Consent and location care: 1 element; Safety controls and stop rules: 1 element; Revision log: 1 element; Recording rules: 1 element.",
+     "altText": "Elements of a fieldwork protocol. A usable protocol specifies sampling, categories, recording rules, consent, safety controls, and revision logging before arrival. Chart values: Sampling of times and places: 1 element; Category definitions: 1 element; Recording rules: 1 element; Consent and location care: 1 element; Safety controls and stop rules: 1 element; Revision log: 1 element.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -1036,7 +1032,7 @@
     {
      "question": "A study of informal livelihoods could mark participants out after the researcher leaves. The design response is to:",
      "options": [
-      "Publish precise locations so other researchers can verify the work independently",
+      "Rely on participants to manage consequences themselves",
       "Rely on participants to manage any consequences themselves after publication",
       "Anonymise, store securely, and limit fine-scale mapping of people",
       "Visit only at times when nobody observes the research happening there"
@@ -1316,14 +1312,14 @@
    "study": [
     {
      "heading": "Sampling voices, not just finding talkers",
-     "body": "Interview sampling is purposive: participants are chosen to cover the positions your question spans, such as landlords and tenants, recent arrivals and long-established households, traders who gained and lost from a new road. Snowball sampling, following referrals, reaches hidden groups but reproduces the network of whoever you started with, so multiple independent starting points are a safeguard. Saturation, the point where new interviews stop adding themes, is a judgement to document, not a number to assert. In a study of water access in Karachi or market relocation in Lima, the voices most easily missed, night workers, undocumented residents, people in dispute with local leaders, are often those the question most concerns. A sampling frame written in advance, with refusals and unreachable groups logged, makes absence visible instead of silent.",
+     "body": "Sampling in the qualitative interview designs introduced here is usually purposive: participants are chosen to cover the positions your question spans, such as landlords and tenants, recent arrivals and long-established households, traders who gained and lost from a new road. Snowball sampling, following referrals, reaches hidden groups but reproduces the network of whoever you started with, so multiple independent starting points are a safeguard. Saturation, the point where new interviews stop adding themes, is a judgement to document, not a number to assert. In a study of water access in Karachi or market relocation in Lima, the voices most easily missed, night workers, undocumented residents, people in dispute with local leaders, are often those the question most concerns. A sampling frame written in advance, with refusals and unreachable groups logged, makes absence visible instead of silent.",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
      "heading": "Interview protocols that do not lead",
-     "body": "A semi-structured protocol lists themes and open questions, with probes, while leaving order flexible enough to follow a participant's account. Questions ask about concrete episodes before general opinions: 'Tell me about the last time water did not come' yields evidence; 'Is water supply unfair?' yields a verdict the question supplied. Leading wording, double questions, and technical vocabulary all contaminate answers, as does translating a protocol word-for-word without checking what key terms mean locally. Piloting with someone outside the sample exposes questions that confuse, offend, or invite rehearsed answers. Recording, note-taking, language, interpreter use, and where the interview happens are protocol decisions with evidential consequences, recorded for each interview so that differences in setting can be considered during analysis rather than forgotten.",
+     "body": "A semi-structured protocol lists themes and open questions, with probes, while leaving order flexible enough to follow a participant's account. Questions ask about concrete episodes before general opinions: 'Describe how water supply has worked here in a recent week, including any interruptions' yields evidence; 'Is water supply unfair?' yields a verdict the question supplied. Leading wording, double questions, and technical vocabulary all contaminate answers, as does translating a protocol word-for-word without checking what key terms mean locally. Piloting with someone outside the sample exposes questions that confuse, offend, or invite rehearsed answers. Recording, note-taking, language, interpreter use, and where the interview happens are protocol decisions with evidential consequences, recorded for each interview so that differences in setting can be considered during analysis rather than forgotten.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -1430,17 +1426,16 @@
    "maps": [
     {
      "id": "interviews-cases-locator",
-     "title": "Interview and mapping case settings",
+     "title": "Illustrative locator countries for interviews and mapping (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Interview, focus-group, and participatory-mapping protocols are illustrated with flood, market, water, and grazing cases. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Illustrative locator only: highlighted countries locate settings named in the text; no interview deployment or values in them are claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "highlightRegions": [
-      "Bangladesh",
       "Ghana",
       "Tanzania",
       "Pakistan",
@@ -1452,7 +1447,7 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Interview and mapping case settings. Highlighted: Bangladesh, Ghana, Tanzania, Pakistan, Peru. Interview, focus-group, and participatory-mapping protocols are illustrated with flood, market, water, and grazing cases. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Illustrative locator countries for interviews and mapping (locator). Highlighted: Ghana, Tanzania, Pakistan, Peru. Illustrative locator only: highlighted countries locate settings named in the text; no interview deployment or values in them are claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -1612,10 +1607,10 @@
       "Why has the council failed to fix your water supply?",
       "Is the water supply here unfair to poorer households?",
       "Do you agree that shortages are getting worse every year?",
-      "Tell me about the last time water did not come here."
+      "Describe how water supply has worked here in a recent week."
      ],
      "answerIndex": 3,
-     "explanation": "It asks for a concrete episode without supplying a verdict or blame.",
+     "explanation": "The key asks for a recent-week description without presupposing failure, unfairness, worsening, or an interruption; interruptions can then be probed if mentioned.",
      "claimRef": "interviews-focus-groups-participatory-mapping:interview-protocols-that-do-not-lead",
      "sourceRefs": [
       "clifford-2016"
@@ -1672,7 +1667,7 @@
      "options": [
       "Themes should be counted and ranked before interviews begin",
       "Availability sampling may miss the positions that matter",
-      "Market entrances oversample traders over residents",
+      "Saturation requires interviewing every resident once",
       "Saturation is judged against a preset interview quota"
      ],
      "answerIndex": 1,
@@ -1783,7 +1778,7 @@
       {
        "heading": "Sampling voices, not just finding talkers",
        "bullets": [
-        "Interview sampling is purposive: participants are chosen to cover the positions your question spans, such as landlords and tenants, recent arrivals and long-established households, traders who gained and lost from a new road.",
+        "Sampling in the qualitative interview designs introduced here is usually purposive: participants are chosen to cover the positions your question spans, such as landlords and tenants, recent arrivals and long-established households, traders who gained and lost from a new road.",
         "Snowball sampling, following referrals, reaches hidden groups but reproduces the network of whoever you started with, so multiple independent starting points are a safeguard."
        ],
        "mapRef": "interviews-cases-locator"
@@ -1792,7 +1787,7 @@
        "heading": "Interview protocols that do not lead",
        "bullets": [
         "A semi-structured protocol lists themes and open questions, with probes, while leaving order flexible enough to follow a participant's account.",
-        "Questions ask about concrete episodes before general opinions: 'Tell me about the last time water did not come' yields evidence; 'Is water supply unfair?' yields a verdict the question supplied."
+        "Questions ask about concrete episodes before general opinions: 'Describe how water supply has worked here in a recent week, including any interruptions' yields evidence; 'Is water supply unfair?' yields a verdict the question supplied."
        ]
       },
       {
@@ -1841,7 +1836,7 @@
       {
        "heading": "Sampling voices, not just finding talkers",
        "bullets": [
-        "Interview sampling is purposive: participants are chosen to cover the positions your question spans, such as landlords and tenants, recent arrivals and long-established households, traders who gained and lost from a new road.",
+        "Sampling in the qualitative interview designs introduced here is usually purposive: participants are chosen to cover the positions your question spans, such as landlords and tenants, recent arrivals and long-established households, traders who gained and lost from a new road.",
         "Snowball sampling, following referrals, reaches hidden groups but reproduces the network of whoever you started with, so multiple independent starting points are a safeguard.",
         "Saturation, the point where new interviews stop adding themes, is a judgement to document, not a number to assert."
        ],
@@ -1851,7 +1846,7 @@
        "heading": "Interview protocols that do not lead",
        "bullets": [
         "A semi-structured protocol lists themes and open questions, with probes, while leaving order flexible enough to follow a participant's account.",
-        "Questions ask about concrete episodes before general opinions: 'Tell me about the last time water did not come' yields evidence; 'Is water supply unfair?' yields a verdict the question supplied.",
+        "Questions ask about concrete episodes before general opinions: 'Describe how water supply has worked here in a recent week, including any interruptions' yields evidence; 'Is water supply unfair?' yields a verdict the question supplied.",
         "Leading wording, double questions, and technical vocabulary all contaminate answers, as does translating a protocol word-for-word without checking what key terms mean locally."
        ],
        "mapRef": "consent-uses-diagram"
@@ -2049,7 +2044,7 @@
     },
     {
      "term": "Audit trail",
-     "definition": "The inspectable chain from claim back through codebook versions, memos, and identifiable source material.",
+     "definition": "The inspectable chain from claim back through codebook versions, memos, and coded, traceable source evidence (identifying information only where necessary and authorised).",
      "sourceRefs": [
       "nowell-2017"
      ]
@@ -2065,20 +2060,18 @@
    "maps": [
     {
      "id": "analysis-cases-locator",
-     "title": "Analysis case settings",
+     "title": "Illustrative locator countries for qualitative analysis (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Coding, thick description, and audit-trail practice are illustrated with transcript, transect, and map material from four continents. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Illustrative locator only: these countries are not taught cases, and no coding, transcript, or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "highlightRegions": [
-      "Bangladesh",
       "Tanzania",
       "Peru",
-      "Kenya",
       "Ghana"
      ],
      "sourceRef": "natural-earth",
@@ -2087,7 +2080,7 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Analysis case settings. Highlighted: Bangladesh, Tanzania, Peru, Kenya, Ghana. Coding, thick description, and audit-trail practice are illustrated with transcript, transect, and map material from four continents. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Illustrative locator countries for qualitative analysis (locator). Highlighted: Tanzania, Peru, Ghana. Illustrative locator only: these countries are not taught cases, and no coding, transcript, or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -2295,7 +2288,7 @@
       "Replace reading the findings with checking a single score"
      ],
      "answerIndex": 2,
-     "explanation": "The trail links claim to memos, codebook versions, and identifiable source material for inspection.",
+     "explanation": "The trail links claim to memos, codebook versions, and coded, traceable source evidence (identifying information only where necessary and authorised) for inspection.",
      "claimRef": "qualitative-analysis-coding-thick-description:audit-trails-and-trustworthiness",
      "sourceRefs": [
       "nowell-2017"
@@ -2557,7 +2550,7 @@
         "Thick description: An account showing what participants took to be happening and what was at stake, not only what physically occurred.",
         "Negative case: Material that does not fit the emerging explanation, used to revise the claim or narrow its scope.",
         "Analytic memo: A dated note recording hunches, decisions, and dead ends during coding, for later writing and scepticism.",
-        "Audit trail: The inspectable chain from claim back through codebook versions, memos, and identifiable source material.",
+        "Audit trail: The inspectable chain from claim back through codebook versions, memos, and coded, traceable source evidence (identifying information only where necessary and authorised).",
         "Transferability: Rich enough description for readers to judge where findings might apply, rather than statistical generalisation."
        ]
       },
@@ -2645,7 +2638,7 @@
     },
     {
      "heading": "Benefit, return, and research relationships",
-     "body": "Ethics also concerns who benefits and what returns. Benefit defined by researchers, a report in a distant repository, a workshop nobody requested, may count for little beside community priorities such as language materials, land-claim evidence under community control, training, or data infrastructure that remains. Return of findings in usable form and language, agreed at design stage, is part of the research obligation, as is honesty about what the study cannot deliver. Long-term relationships matter because data live longer than projects: archives are revisited, maps are reused, and participants meet the next research team carrying memories of the last. The Māori, First Nations, Aboriginal and Torres Strait Islander, and Sámi governance frameworks discussed here each specify benefit and return in their own terms, and following them is not generosity but compliance with governing authority. Amazonian peoples appear in this unit's locator as a governance context; because no specific Amazonian people or protocol is taught here, none should be inferred from the locator highlight. A study that extracts data and returns nothing its hosts value has failed ethically however clean its consent forms look.",
+     "body": "Ethics also concerns who benefits and what returns. Benefit defined by researchers, a report in a distant repository, a workshop nobody requested, may count for little beside community priorities such as language materials, land-claim evidence under community control, training, or data infrastructure that remains. Return of findings in usable form and language, agreed at design stage, is part of the research obligation, as is honesty about what the study cannot deliver. Long-term relationships matter because data live longer than projects: archives are revisited, maps are reused, and participants meet the next research team carrying memories of the last. The Māori, First Nations, Aboriginal and Torres Strait Islander, and Sámi governance frameworks differ by people and place in how authority, benefit, and return are specified; the governing document for the people concerned, not a generic summary, decides, and following them is not generosity but compliance with governing authority. Amazonian peoples appear in this unit's locator as a governance context; because no specific Amazonian people or protocol is taught here, none should be inferred from the locator highlight. A study that extracts data and returns nothing its hosts value has failed ethically however clean its consent forms look.",
      "sourceRefs": [
       "carroll-2020",
       "smith-2012",
@@ -2711,7 +2704,8 @@
      "term": "OCAP principles",
      "definition": "First Nations principles of ownership, control, access, and possession governing data in Canada; OCAP® is a registered trademark of the First Nations Information Governance Centre.",
      "sourceRefs": [
-      "kukutai-taylor-2016"
+      "kukutai-taylor-2016",
+      "fnigc-ocap"
      ]
     },
     {
@@ -2727,13 +2721,13 @@
      "id": "sovereignty-cases-locator",
      "title": "Indigenous data-governance contexts",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts (Sápmi spans Norway, Sweden, Finland and Russia) differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted. Brazil and Peru locate Amazonian contexts only; no specific Amazonian people or protocol is identified in this unit's sources.",
+     "claim": "Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts (Sápmi spans Norway, Sweden, Finland and Russia) differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted. Brazil and Peru locate Amazonian contexts only; no specific Amazonian people or protocol is identified here.",
      "highlightRegions": [
       "New Zealand",
       "Canada",
@@ -2752,7 +2746,7 @@
       "kukutai-taylor-2016",
       "siri-etal-2026-sami"
      ],
-     "altText": "Indigenous data-governance contexts. Highlighted: New Zealand, Canada, Australia, Brazil, Peru, Norway, Sweden, Finland, Russia. Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts (Sápmi spans Norway, Sweden, Finland and Russia) differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted. Brazil and Peru locate Amazonian contexts only; no specific Amazonian people or protocol is identified in this unit's sources.",
+     "altText": "Indigenous data-governance contexts. Highlighted: New Zealand, Canada, Australia, Brazil, Peru, Norway, Sweden, Finland, Russia. Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts (Sápmi spans Norway, Sweden, Finland and Russia) differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted. Brazil and Peru locate Amazonian contexts only; no specific Amazonian people or protocol is identified here.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -2794,7 +2788,7 @@
      "sourceRefs": [
       "carroll-2020"
      ],
-     "altText": "The CARE Principles for Indigenous data governance. Collective benefit, Authority to control, Responsibility, and Ethics govern data decisions alongside any technical openness. Chart values: Collective benefit: 1 principle; Authority to control: 1 principle; Responsibility: 1 principle; Ethics: 1 principle.",
+     "altText": "The CARE Principles for Indigenous data governance. Collective benefit, Authority to control, Responsibility, and Ethics govern data decisions alongside any technical openness. Checklist elements, in order: Collective benefit; Authority to control; Responsibility; Ethics.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -2906,7 +2900,7 @@
      "options": [
       "Collective benefit under Indigenous authority to control",
       "Standardised formats chosen by the holding institution",
-      "Maximum download speed for all potential reusers",
+      "Release before any community review of the results",
       "Release before any community review of results"
      ],
      "answerIndex": 0,
@@ -2933,15 +2927,15 @@
      ]
     },
     {
-     "question": "Consulting an Indigenous community after questions, categories, and budgets are fixed fails Smith's standard because:",
+     "question": "Consulting an Indigenous community only after purposes, categories, and methods are fixed fails Smith’s standard mainly because:",
      "options": [
       "Categories are technical matters outside community concern",
       "Consultation is stronger when it is documented in writing",
-      "Budgets constrain which methods a community can choose",
+      "Written consultation records substitute for community authority",
       "Communities should define purposes, methods, and benefit"
      ],
      "answerIndex": 3,
-     "explanation": "Decolonising method puts definition of purpose and benefit with the community, not comment on a finished design.",
+     "explanation": "The failure is governance: purposes, methods, and benefit were defined without the community, whatever the budget constraints.",
      "claimRef": "ethics-positionality-data-sovereignty:decolonising-method-not-just-adding-consultation",
      "sourceRefs": [
       "smith-2012"
@@ -2981,7 +2975,7 @@
      "question": "Treating Indigenous data sovereignty as a special case of individual privacy is an error because sovereignty concerns:",
      "options": [
       "Faster ethics approval for university research teams and partners",
-      "Only the storage format chosen for digital files",
+      "Individual consent forms in local languages only",
       "Collective self-determination over peoples and knowledge",
       "Individual consent forms in local languages"
      ],
@@ -3093,6 +3087,11 @@
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
      "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+    },
+    {
+     "id": "fnigc-ocap",
+     "citation": "First Nations Information Governance Centre. The First Nations Principles of OCAP®. https://fnigc.ca/publication/the-first-nations-principles-of-ocap/ (accessed 1 January 2027).",
+     "locator": "OCAP® registered trademark granted August 2015, held by FNIGC; principles of Ownership, Control, Access, and Possession."
     }
    ],
    "lecture": {
@@ -3294,7 +3293,7 @@
     },
     {
      "heading": "Execution: protocols, logs, and reproducibility",
-     "body": "Execution follows the protocol and logs departures from it. Observation schedules, transect placement, interview settings, refusals, and consent items are recorded as they happen, because reconstruction afterwards invents smoothness. Analysis keeps the audit trail taught earlier: identifiable source material, codebook versions, memos, negative cases, and claim-to-evidence links. Where computation is used, a reproducible script runs from stored inputs to map or table, with data vintages and licences recorded, so a checker can rerun it and obtain the same result. Reproducibility here is modest and concrete: same inputs, same script, same outputs, plus a manifest of files and versions. It does not require sharing restricted data publicly; controlled access under the governing agreements satisfies verification without violating consent or sovereignty.",
+     "body": "Execution follows the protocol and logs departures from it. Observation schedules, transect placement, interview settings, refusals, and consent items are recorded as they happen, because reconstruction afterwards invents smoothness. Analysis keeps the audit trail taught earlier: coded, traceable source evidence (identifying information only where necessary and authorised), codebook versions, memos, negative cases, and claim-to-evidence links. Where computation is used, a reproducible script runs from stored inputs to map or table, with data vintages and licences recorded, so a checker can rerun it and obtain the same result — the scripted-workflow and manifest practice taught in the spatial databases and reproducibility unit of this section. Reproducibility here is modest and concrete: same inputs, same script, same outputs, plus a manifest of files and versions. It does not require sharing restricted data publicly; controlled access under the governing agreements satisfies verification without violating consent or sovereignty.",
      "sourceRefs": [
       "clifford-2016",
       "nowell-2017"
@@ -3310,7 +3309,7 @@
     },
     {
      "heading": "The defence and the deterministic rubric",
-     "body": "The defence answers four questions: what do you claim, what evidence carries it, what would change your mind, and what can the study not say. Assessment uses this course's own fixed-criteria rubric — deterministic only in the limited sense that the gates are fixed in advance, and the rubric is the course's assessment definition, not a finding from the methods literature: criteria checked against artefacts (the submitted records and products), such as design package completeness, protocol and consent records, audit-trail links, map-integrity fields, script rerun, negative-case treatment, and claim sizing (matching claim strength to the evidence behind it). A gate is a criterion that must pass for the study to pass. Presence of a gated artefact can be checked consistently, but adequacy judgements can still differ between assessors; fixed criteria support consistency, they do not guarantee identical judgements, so calibration, moderation, or an inter-rater check is still needed for borderline items. Interpretive quality beyond the rubric, elegance, originality, theoretical ambition, is discussed in the defence but does not substitute for missing gates. A brilliant interpretation built on ungoverned data or untraceable claims does not pass, and a modest study passing every gate with honest limits does. Gate applicability is part of the rubric, not an afterthought. Design package complete (including the contingency plan for refused access, closed seasons, or a declined map), consent and governance records, audit-trail links, negative-case treatment, and claim sizing apply to every project, computational or not. Script rerun applies where computation is used: a project with no computational analysis instead submits its dated field or archive records and codebook versions so a checker can trace every claim to stored material, and records 'no computation used' in the manifest rather than leaving the gate blank. Map-integrity fields apply to every map or spatial figure submitted, including qualitative sketch maps, which must still state what locations were generalised and why; a project submitting no map records that explicitly and is checked on the spatial claims in its text instead. A justified, recorded non-applicability passes; a silently missing gate does not.",
+     "body": "The defence answers four questions: what do you claim, what evidence carries it, what would change your mind, and what can the study not say. Assessment uses this course's own fixed-criteria rubric — deterministic only in the limited sense that the gates are fixed in advance, and the rubric is the course's assessment definition, not a finding from the methods literature: criteria checked against artefacts (the submitted records and products), such as design package completeness, protocol and consent records, audit-trail links, map-integrity fields, script rerun, negative-case treatment, and claim sizing (matching claim strength to the evidence behind it). A gate is a criterion that must pass for the study to pass. Presence of a gated artefact can be checked consistently, but adequacy judgements can still differ between assessors; fixed criteria support consistency, they do not guarantee identical judgements, so calibration, moderation, or an inter-rater check is still needed for borderline items. Interpretive quality beyond the rubric, elegance, originality, theoretical ambition, is discussed in the defence but does not substitute for missing gates. A brilliant interpretation built on ungoverned data or untraceable claims does not pass, and a modest study passing every gate with honest limits does. Gate applicability is part of the rubric, not an afterthought. Design package complete (including the contingency plan for refused access, closed seasons, or a declined map), consent and governance records, audit-trail links, negative-case treatment, and claim sizing apply to every project, computational or not. Script rerun applies where computation is used: a project with no computational analysis instead submits its dated field or archive records and codebook versions so a checker can trace every claim to stored material, and records 'no computation used' in the manifest rather than leaving the gate blank. Map-integrity fields apply to every map or spatial figure submitted, including qualitative sketch maps, which must still state what locations were generalised and why. Denominator, classification, and projection checks may be waived only per figure, with a stated non-applicability reason tied to that figure type (for example, a sketch map with no quantitative shading records why denominator and class-break checks do not apply, while location generalisation still applies); a project submitting no map records that explicitly and is checked on the spatial claims in its text instead. The negative-case gate passes when the search is documented — strategy, cases sought, none found within the stated scope, and the limits of that search — not only when a negative case is found. Protocol records are assessed as design artefacts against the design-package gate; they are assessed under the map-integrity fields only if submitted as a figure. A justified, recorded non-applicability passes; a silently missing gate does not.",
      "sourceRefs": [
       "clifford-2016",
       "nowell-2017"
@@ -3352,21 +3351,23 @@
      "term": "Reproducible script",
      "definition": "Code that reruns from stored inputs to the same map or table, with data vintages and licences recorded. The requirement follows the reproducibility workflow taught in the spatial-databases unit; as a capstone gate it is this course's assessment definition.",
      "sourceRefs": [
-      "synthesis"
+      "course-capstone-rubric",
+      "clifford-2016"
      ]
     },
     {
      "term": "Manifest",
      "definition": "A list of files, versions, and licences that lets a checker verify exactly what produced an output. The requirement follows the reproducibility workflow taught in the spatial-databases unit; as a capstone gate it is this course's assessment definition.",
      "sourceRefs": [
-      "synthesis"
+      "course-capstone-rubric",
+      "clifford-2016"
      ]
     },
     {
      "term": "Deterministic rubric",
      "definition": "Fixed gate criteria checked against submitted artefacts to stated standards; this supports consistent checking of artefact presence, but adequacy judgements can still differ and need calibration or moderation.",
      "sourceRefs": [
-      "synthesis"
+      "course-capstone-rubric"
      ]
     },
     {
@@ -3387,7 +3388,7 @@
      "term": "Gate",
      "definition": "A rubric criterion that must pass for the study to pass, regardless of strengths elsewhere.",
      "sourceRefs": [
-      "synthesis"
+      "course-capstone-rubric"
      ]
     }
    ],
@@ -3396,7 +3397,7 @@
      "id": "capstone-examples-locator",
      "title": "Possible capstone settings",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
@@ -3468,10 +3469,10 @@
       }
      ],
      "chartNote": "Gate counts are definitional, from the rubric description in the study text; not measured data. Shown as a checklist of named elements, not as bars: each entry marks presence of one element, not a magnitude.",
-     "sourceRef": "synthesis",
+     "sourceRef": "course-capstone-rubric",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
-      "synthesis",
+      "course-capstone-rubric",
       "clifford-2016"
      ],
      "altText": "Fixed rubric gates for the capstone. Design package (including contingency plan), consent and governance, audit trail, map integrity where a map is submitted, script rerun where computation is used (otherwise traceable stored records), negative-case treatment, and claim sizing are gated criteria checked against submitted artefacts; recorded justified non-applicability passes, a silently missing gate does not. Chart values: Design package complete: 1 gate; Consent and governance records: 1 gate; Audit-trail links: 1 gate; Map-integrity fields: 1 gate; Script rerun matches: 1 gate; Claims sized to evidence: 1 gate; Negative-case treatment: 1 gate.",
@@ -3615,7 +3616,7 @@
      "question": "In the defence, the question 'what would change your mind?' tests whether:",
      "options": [
       "The student can expand the claim under pressure from examiners",
-      "The map uses the most detailed available basemap",
+      "The student can expand the claim under pressure",
       "Disconfirming evidence was designed for and recognised",
       "Limitations can be presented as ritual apology"
      ],
@@ -3638,7 +3639,7 @@
      "explanation": "Denominator, projection, breaks, and location care are gated map-integrity fields.",
      "claimRef": "capstone-design-execute-defend:the-defence-and-the-deterministic-rubric",
      "sourceRefs": [
-      "synthesis"
+      "course-capstone-rubric"
      ]
     },
     {
@@ -3668,7 +3669,7 @@
      "explanation": "Gates are not traded against strengths; ungoverned data fails however ambitious the interpretation.",
      "claimRef": "capstone-design-execute-defend:the-defence-and-the-deterministic-rubric",
      "sourceRefs": [
-      "synthesis"
+      "course-capstone-rubric"
      ]
     }
    ],
@@ -3755,7 +3756,7 @@
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     },
     {
-     "id": "synthesis",
+     "id": "course-capstone-rubric",
      "citation": "Course assessment definition: the fixed rubric gates for the capstone.",
      "locator": "The rubric and gate definitions stated in this unit; methods background after Clifford et al. (2016)."
     }
@@ -3852,7 +3853,7 @@
        "bullets": [
         "Execution follows the protocol and logs departures from it.",
         "Observation schedules, transect placement, interview settings, refusals, and consent items are recorded as they happen, because reconstruction afterwards invents smoothness.",
-        "Analysis keeps the audit trail taught earlier: identifiable source material, codebook versions, memos, negative cases, and claim-to-evidence links."
+        "Analysis keeps the audit trail taught earlier: coded, traceable source evidence (identifying information only where necessary and authorised), codebook versions, memos, negative cases, and claim-to-evidence links."
        ]
       },
       {

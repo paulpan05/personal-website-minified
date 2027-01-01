@@ -168,7 +168,7 @@
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (chirps-v2): free use with citation; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Funk, C. et al. (2015) The Climate Hazards Infrared Precipitation with Stations. Scientific Data 2, 150066; CHIRPS v2.0 data; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Mean annual rainfall in millimetres, long-term climatology. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "The interior rainfall bar is an upper bound (under 100 mm per year), not a total; bar length overstates it and must not be read as a ratio. Mean annual rainfall in millimetres, long-term climatology. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -191,7 +191,7 @@
     },
     {
      "id": "arabian-energy-water-cities",
-     "title": "Arabian Peninsula states: Saudi oil production and Iraq comparator (locator and chart)",
+     "title": "Arabian Peninsula states and Iraq: Saudi and Iraq oil production stated values (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Saudi Arabia",
@@ -201,27 +201,14 @@
       "Oman",
       "Yemen"
      ],
-     "chartData": [
-      {
-       "label": "Saudi oil production (approx.)",
-       "value": 9,
-       "unit": "million barrels per day (approx.)",
-       "sourceRef": "nijman-2020"
-      },
-      {
-       "label": "Iraq oil production (approx., comparator)",
-       "value": 4.4,
-       "unit": "million barrels per day (2023)",
-       "sourceRef": "eia-iraq-2024"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Saudi Arabia, Kuwait, Qatar, United Arab Emirates, Oman, Yemen. Charted values are Saudi oil production (approx.), Iraq oil production (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Oil and gas income pays for desalinated water and imported labour in fast-growing coastal and capital cities.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Saudi Arabia, Kuwait, Qatar, United Arab Emirates, Oman, Yemen. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Oil and gas income pays for desalinated water and imported labour in fast-growing coastal and capital cities.",
      "sourceRef": "nijman-2020",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.; U.S. Energy Information Administration (2024) Iraq country analysis brief. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley; U.S. Energy Information Administration (2024) Iraq country analysis brief. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution; Data (eia-iraq-2024): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley; U.S. Energy Information Administration (2024) Iraq country analysis brief. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Saudi and Iraq oil production values come from different sources and reference periods as labelled, so they are stated for scale and not plotted as a same-year comparison; Iraq is named in the note and is not a highlighted place. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -238,8 +225,8 @@
       "Oman": "Oman",
       "Yemen": "Yemen"
      },
-     "altText": "Arabian Peninsula states: Saudi oil production and Iraq comparator (locator and chart). Highlighted: Saudi Arabia, Kuwait, Qatar, United Arab Emirates, Oman, Yemen. Chart values — Saudi oil production (approx.) 9 million barrels per day (approx.); Iraq oil production (approx., comparator) 4.4 million barrels per day (2023). Claim: Highlighted places are locators only: Saudi Arabia, Kuwait, Qatar, United Arab Emirates, Oman, Yemen. Charted values are Saudi oil production (approx.), Iraq oil production (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Oil and gas income pays for desalinated water and imported labour in fast-growing coastal and capital cities. Chart note: Also stated (not plotted on the chart scale): Qatar non-citizen share (approx.) 88 percent of residents (2023); Gulf desalination share of world capacity (approx.) 40 percent (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Qatar non-citizen share (approx.) 88 percent of residents (2023); Gulf desalination share of world capacity (approx.) 40 percent (source: nijman-2020)."
+     "altText": "Arabian Peninsula states and Iraq: Saudi and Iraq oil production stated values (locator). Highlighted: Saudi Arabia, Kuwait, Qatar, United Arab Emirates, Oman, Yemen. Stated values — Saudi oil production (approx.) 9 million barrels per day (approx.) (source: nijman-2020); Iraq oil production (approx., comparator) 4.4 million barrels per day (2023) (source: eia-iraq-2024). Claim: Highlighted places are locators only: Saudi Arabia, Kuwait, Qatar, United Arab Emirates, Oman, Yemen. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Oil and gas income pays for desalinated water and imported labour in fast-growing coastal and capital cities. Stated values (not plotted): Saudi oil production (approx.) 9 million barrels per day (approx.) (source: nijman-2020); Iraq oil production (approx., comparator) 4.4 million barrels per day (2023) (source: eia-iraq-2024). Also stated: Qatar non-citizen share (approx.) 88 percent of residents (2023); Gulf desalination share of world capacity (approx.) 40 percent (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Saudi oil production (approx.) 9 million barrels per day (approx.) (source: nijman-2020); Iraq oil production (approx., comparator) 4.4 million barrels per day (2023) (source: eia-iraq-2024). Also stated: Qatar non-citizen share (approx.) 88 percent of residents (2023); Gulf desalination share of world capacity (approx.) 40 percent (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -475,7 +462,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -712,7 +699,7 @@
    "concepts": [
     {
      "term": "Boundary convention",
-     "definition": "In this unit, contested-status polygons in frame (including Palestine and Northern Cyprus) are dashed and hatched on the Natural Earth basemap, fill follows the recognised boundary, and positions are attributed in prose; the map takes no position on legal status.",
+     "definition": "Contested-status polygons in frame are dashed and hatched on the Natural Earth basemap; Somaliland and Northern Cyprus highlights follow Somalia and Cyprus with hatching retained, and other contested polygons do not inherit a highlight. Depiction is not a statement of legal status.",
      "sourceRefs": [
       "natural-earth"
      ]
@@ -888,7 +875,7 @@
    "cards": [
     {
      "front": "What is meant by the boundary convention?",
-     "back": "In this unit, contested-status polygons in frame (including Palestine and Northern Cyprus) are dashed and hatched on the Natural Earth basemap, fill follows the recognised boundary, and positions are attributed in prose; the map takes no position on legal status.",
+     "back": "Contested-status polygons in frame are dashed and hatched on the Natural Earth basemap; Somaliland and Northern Cyprus highlights follow Somalia and Cyprus with hatching retained, and other contested polygons do not inherit a highlight. Depiction is not a statement of legal status.",
      "sourceRefs": [
       "natural-earth"
      ]
@@ -1000,7 +987,7 @@
       "Contested-status polygons and attributed boundary or control lines, as labelled in prose"
      ],
      "answerIndex": 3,
-     "explanation": "Dashed outlines and hatching mark contested-status polygons; dashed schematic lines mark the Kashmir Line of Control and separate Crimea and the Donbas oblasts inside Ukraine recognised boundary. Positions are attributed in prose.",
+     "explanation": "Dashed outlines and hatching mark contested-status polygons; dashed schematic lines mark the Kashmir Line of Control and separate Crimea and the Donbas oblasts inside Ukraine recognised boundary. Claim and control positions belong to their named holders.",
      "claimRef": "western-asia-levant-anatolia:contested-boundaries-as-spatial-systems",
      "mapRef": null,
      "sourceRefs": [
@@ -1115,7 +1102,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -1510,7 +1497,7 @@
      ],
      "claim": "Highlighted places are locators only: Iran, Iraq, Kuwait, Qatar, Saudi Arabia. Charted values are Iraq oil production (approx.), Iran oil production (approx.). Context from the text, not drawn: Energy income exits through a few Gulf chokepoints while southern water systems shrink and salinise.",
      "sourceRef": "eia-iraq-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: U.S. Energy Information Administration (2024) Iraq country analysis brief.; U.S. Energy Information Administration (2024) Iran country energy brief. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: U.S. Energy Information Administration (2024) Iraq country analysis brief; U.S. Energy Information Administration (2024) Iran country energy brief. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (eia-iraq-2024): values cited as facts with attribution; Data (eia-iran-2024): values cited as facts with attribution; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: U.S. Energy Information Administration (2024) Iraq country analysis brief; U.S. Energy Information Administration (2024) Iran country energy brief; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
@@ -1767,7 +1754,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -1975,7 +1962,7 @@
     },
     {
      "heading": "The Aral basin: irrigation against a terminal sea",
-     "body": "Soviet planners diverted the Amu Darya and Syr Darya to irrigate cotton in Uzbekistan, Turkmenistan and southern Kazakhstan. Irrigated area roughly doubled, while inflow to the Aral Sea, once one of the world's largest lakes at about 68,000 square kilometres, collapsed. The sea split and shrank, exposing salt and pesticide-laden lake bed that now feeds dust storms; fishing ports such as Muynak (Mo'ynoq) were left far from water. Kazakhstan's Kokaral dam partly refilled the northern Small Aral, a rare reversal, while the southern Large Aral shrank through the period covered by the cited records, with its western and eastern basins behaving differently. The basin is the clearest modern case of an irrigation economy consuming its terminal lake, and of upstream-downstream states now negotiating the same rivers for power and farming.",
+     "body": "Soviet planners diverted the Amu Darya and Syr Darya to irrigate cotton in Uzbekistan, Turkmenistan and southern Kazakhstan. Irrigated area expanded greatly, while inflow to the Aral Sea, once one of the world's largest lakes at about 68,000 square kilometres, collapsed. The sea split and shrank, exposing salt and pesticide-laden lake bed that now feeds dust storms; fishing ports such as Muynak (Mo'ynoq) were left far from water. Kazakhstan's Kokaral dam partly refilled the northern Small Aral, a rare reversal, while the southern Large Aral shrank through the period covered by the cited records, with its western and eastern basins behaving differently. The basin is the clearest modern case of an irrigation economy consuming its terminal lake, and of upstream-downstream states now negotiating the same rivers for power and farming.",
      "sourceRefs": [
       "micklin-2007",
       "world-bank-wdi",
@@ -2137,8 +2124,8 @@
       "Kyrgyzstan": "Kyrgyzstan",
       "Tajikistan": "Tajikistan"
      },
-     "altText": "Central Asian states: Aral Sea area in 1960 and 2006 (locator and chart). Highlighted: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan. Chart values — Aral Sea area, 1960 (approx.) 68000 km2; Aral Sea area, 2006 (approx.) 17400 km2. Claim: Highlighted places are locators only: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan. Charted values are Aral Sea area, 1960 (approx.), Aral Sea area, 2006 (approx.). Context from the text, not drawn: Diverting two rivers to cotton consumed most of a terminal sea; the northern basin partly recovered. Chart note: Also stated (not plotted on the chart scale): Irrigation expanded greatly in the basin during the twentieth century; no dated irrigated-area figure is stated here because the cited record does not identify the year or whether equipped or actually irrigated area is meant. Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Irrigation expanded greatly in the basin during the twentieth century; no dated irrigated-area figure is stated here because the cited record does not identify the year or whether equipped or actually irrigated area is meant."
+     "altText": "Central Asian states: Aral Sea area in 1960 and 2006 (locator and chart). Highlighted: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan. Chart values — Aral Sea area, 1960 (approx.) 68000 km2; Aral Sea area, 2006 (approx.) 17400 km2. Claim: Highlighted places are locators only: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan. Charted values are Aral Sea area, 1960 (approx.), Aral Sea area, 2006 (approx.). Context from the text, not drawn: Diverting two rivers to cotton consumed most of a terminal sea; the northern basin partly recovered. Chart note: Also stated (not plotted on the chart scale): Irrigation expanded greatly in the basin during the twentieth century. Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale): Irrigation expanded greatly in the basin during the twentieth century."
     },
     {
      "id": "central-asia-corridors",
@@ -2161,19 +2148,19 @@
        "sourceRef": "nijman-2020"
       },
       {
-       "label": "Mongolia land area (approx., comparator)",
+       "label": "Mongolia area (approx., comparator)",
        "value": 1.56,
        "unit": "million km2",
        "sourceRef": "nijman-2020"
       }
      ],
-     "claim": "Highlighted places are locators only: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, China, Russia. Charted values are Kazakhstan area (approx.), Mongolia land area (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Exports and transit cross long land corridors; settlement clusters where mountain water reaches plains.",
+     "claim": "Highlighted places are locators only: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, China, Russia. Charted values are Kazakhstan area (approx.), Mongolia area (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Exports and transit cross long land corridors; settlement clusters where mountain water reaches plains.",
      "sourceRef": "nijman-2020",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Areas are rounded national areas as labelled; they are not a land-only series, so read them as scale approximations. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -2191,7 +2178,7 @@
       "China": "China",
       "Russia": "Russia"
      },
-     "altText": "Central Asian states: Kazakhstan area and Mongolia comparator (locator and chart). Highlighted: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, China, Russia. Chart values — Kazakhstan area (approx.) 2.7 million km2; Mongolia land area (approx., comparator) 1.56 million km2. Claim: Highlighted places are locators only: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, China, Russia. Charted values are Kazakhstan area (approx.), Mongolia land area (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Exports and transit cross long land corridors; settlement clusters where mountain water reaches plains. Chart note: Also stated (not plotted on the chart scale): Uzbekistan population (approx.) 36 million people (2024) (source: un-wpp-2024); Pamir highest peak (approx.) 7495 metres (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "altText": "Central Asian states: Kazakhstan area and Mongolia comparator (locator and chart). Highlighted: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, China, Russia. Chart values — Kazakhstan area (approx.) 2.7 million km2; Mongolia area (approx., comparator) 1.56 million km2. Claim: Highlighted places are locators only: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, China, Russia. Charted values are Kazakhstan area (approx.), Mongolia area (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Exports and transit cross long land corridors; settlement clusters where mountain water reaches plains. Also stated (not plotted on the chart scale): Uzbekistan population (approx.) 36 million people (2024) (source: un-wpp-2024); Pamir highest peak (approx.) 7495 metres (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
      "chartNote": "Also stated (not plotted on the chart scale): Uzbekistan population (approx.) 36 million people (2024) (source: un-wpp-2024); Pamir highest peak (approx.) 7495 metres (source: nijman-2020)."
     }
    ],
@@ -2294,7 +2281,7 @@
       "Its neighbours are themselves all landlocked states"
      ],
      "answerIndex": 3,
-     "explanation": "Every export route crosses landlocked neighbours.",
+     "explanation": "Uzbekistan’s neighbours are themselves landlocked, so a route to an ocean port crosses at least two borders; trade with a neighbour crosses one.",
      "claimRef": "central-asia-steppe-desert-aral:steppe-desert-mountains-a-continental-interior",
      "mapRef": null,
      "sourceRefs": [
@@ -2384,9 +2371,9 @@
     {
      "question": "What can cause freight to shift to another Central Asian corridor?",
      "options": [
-      "Oasis towns deepen their local irrigation canals",
-      "Glacier retreat raises summer flow in the near term",
-      "Steppe cities expand their irrigated garden plots",
+      "New oases open shorter desert crossings",
+      "River ports expand on the Amu Darya",
+      "Steppe cities subsidise local freight terminals",
       "Gauge changes, sanctions or border delays raise costs"
      ],
      "answerIndex": 3,
@@ -2426,7 +2413,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -2614,7 +2601,7 @@
    "study": [
     {
      "heading": "A delta built by two great rivers",
-     "body": "The Ganges (Padma in Bangladesh), Brahmaputra (Jamuna) and Meghna join to carry enormous water and sediment loads — among the largest on Earth — from the Himalayas and Tibetan plateau to the Bay of Bengal. Channels shift, chars (river islands) emerge and erode, and the delta front advances where sediment arrives and retreats where it does not. The active delta is thus a moving surface, not fixed land: embankments, polders and cities pin parts of it while rivers rework the rest. Upstream dams and diversions, including India's Farakka Barrage on the Ganges near the Bangladesh border, alter dry-season flow and sediment delivery.\n\nThe 1996 Ganges Water Treaty set a thirty-year dry-season sharing arrangement at Farakka. Its term ended on 12 December 2026; India told the Lok Sabha on 13 February 2026 that renewal discussions had not commenced. What arrangement, if any, governs dry-season sharing after that expiry is not established by the sources cited here, so no post-expiry position is stated. Dhaka (about 36.6 million) and Kolkata (about 22.6 million) are 2025 Degree of Urbanization city estimates.",
+     "body": "The Ganges (Padma in Bangladesh), Brahmaputra (Jamuna) and Meghna join to carry enormous water and sediment loads — among the largest on Earth — from the Himalayas and Tibetan plateau to the Bay of Bengal. Channels shift, chars (river islands) emerge and erode, and the delta front advances where sediment arrives and retreats where it does not. The active delta is thus a moving surface, not fixed land: embankments, polders and cities pin parts of it while rivers rework the rest. Upstream dams and diversions, including India's Farakka Barrage on the Ganges near the Bangladesh border, alter dry-season flow and sediment delivery.\n\nThe 1996 Ganges Water Treaty set a thirty-year dry-season sharing arrangement at Farakka. Its term ended on 12 December 2026; India told the Lok Sabha on 13 February 2026 that renewal discussions had not commenced. Dry-season sharing after that expiry therefore turns on renewal discussions that had not commenced as of 13 February 2026, before the term ended. Dhaka (about 36.6 million) and Kolkata (about 22.6 million) are 2025 Degree of Urbanization city estimates.",
      "sourceRefs": [
       "syvitski-2009",
       "ipcc-ar6-asia",
@@ -2626,7 +2613,7 @@
     },
     {
      "heading": "Monsoon flood as hazard and resource",
-     "body": "Annual monsoon flooding inundates a fifth to a third of Bangladesh in a normal year, replenishing soil moisture and fisheries while damaging homes, roads and standing crops; extreme floods, as in 1998, inundate far more. Farming calendars, raised homesteads, flood-tolerant rice and boat transport adapt to this pulse. Cyclones from the Bay of Bengal add storm surge on the coast, where the Sundarbans mangroves, shared by India and Bangladesh, buffer waves and support fisheries. Embanked polders protect some farmland but can trap waterlogging and starve enclosed land of sediment, so protection in one place raises relative sinking there.",
+     "body": "Annual monsoon flooding inundates extensive low-lying areas of Bangladesh in a normal year, replenishing soil moisture and fisheries while damaging homes, roads and standing crops; extreme floods, as in 1998, inundate far more. Farming calendars, raised homesteads, flood-tolerant rice and boat transport adapt to this pulse. Cyclones from the Bay of Bengal add storm surge on the coast, where the Sundarbans mangroves, shared by India and Bangladesh, buffer waves and support fisheries. Embanked polders protect some farmland but can trap waterlogging and starve enclosed land of sediment, so protection in one place raises relative sinking there.",
      "sourceRefs": [
       "ipcc-ar6-asia",
       "syvitski-2009",
@@ -3016,10 +3003,10 @@
     {
      "question": "Coastal migration from saline districts is best attributed to:",
      "options": [
-      "Collapse of garment exports from Dhaka factories",
+      "Garment wages and factory closures in Dhaka",
       "Interacting economic and environmental pressures",
-      "Climate change acting entirely on its own",
-      "A government ban on coastal rice cultivation"
+      "Salinity and flooding pushing households out",
+      "Land loss and embankment failure in home districts"
      ],
      "answerIndex": 1,
      "explanation": "Researchers attribute migration to interacting pressures.",
@@ -3057,7 +3044,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -3155,7 +3142,7 @@
       {
        "heading": "Monsoon flood as hazard and resource",
        "bullets": [
-        "Annual monsoon flooding inundates a fifth to a third of Bangladesh in a normal year, replenishing soil moisture and fisheries while damaging homes, roads and standing crops; extreme floods, as in 1998, inundate far more."
+        "Annual monsoon flooding inundates extensive low-lying areas of Bangladesh in a normal year, replenishing soil moisture and fisheries while damaging homes, roads and standing crops; extreme floods, as in 1998, inundate far more."
        ]
       },
       {
@@ -3198,7 +3185,7 @@
       {
        "heading": "Monsoon flood as hazard and resource",
        "bullets": [
-        "Annual monsoon flooding inundates a fifth to a third of Bangladesh in a normal year, replenishing soil moisture and fisheries while damaging homes, roads and standing crops; extreme floods, as in 1998, inundate far more."
+        "Annual monsoon flooding inundates extensive low-lying areas of Bangladesh in a normal year, replenishing soil moisture and fisheries while damaging homes, roads and standing crops; extreme floods, as in 1998, inundate far more."
        ]
       },
       {
@@ -3272,7 +3259,7 @@
     },
     {
      "heading": "Monsoon agriculture and its risks",
-     "body": "About half of India's farmland remains rainfed, and sowing, credit and food prices still follow monsoon onset, breaks and withdrawal. Kharif crops planted with the June rains and rabi crops grown on stored soil moisture structure the farm year. Irrigation from canals, tanks — the historic small reservoirs of Tamil Nadu and Karnataka — and especially tubewells has stabilised yields but depleted aquifers in hard-rock plateau areas where recharge is slow. Heatwaves before and during the monsoon, intense rainfall bursts and dry spells within the season are the climate risks IPCC assessments emphasise for South Asian agriculture, hitting rainfed smallholders first.",
+     "body": "A large share of India's farmland remains rainfed, and sowing, credit and food prices still follow monsoon onset, breaks and withdrawal. Kharif crops planted with the June rains and rabi crops grown on stored soil moisture structure the farm year. Irrigation from canals, tanks — the historic small reservoirs of Tamil Nadu and Karnataka — and especially tubewells has stabilised yields but depleted aquifers in hard-rock plateau areas where recharge is slow. Heatwaves before and during the monsoon, intense rainfall bursts and dry spells within the season are the climate risks IPCC assessments emphasise for South Asian agriculture, hitting rainfed smallholders first.",
      "sourceRefs": [
       "gadgil-gadgil-2006",
       "ipcc-ar6-asia",
@@ -3306,7 +3293,7 @@
     },
     {
      "heading": "Energy transition and the plateau economy",
-     "body": "The Deccan and southern coasts are central to India's energy transition: solar parks in dry districts of Karnataka, Andhra Pradesh and Telangana, wind along Ghats passes and the Tamil Nadu coast, and battery and vehicle factories near Chennai and Bengaluru. Land for solar competes with grazing and rainfed farming, so project siting is a rural geography question, not only an engineering one. Coal regions such as Singareni in Telangana face a slower transition. Meanwhile heat stress in outdoor work, air pollution in Bengaluru, Hyderabad and Chennai, and water demand from data centres and factories add urban environmental loads. The peninsula's next map layer is therefore energy: where power is generated, whose land it uses, and which cities consume it. Rainfall contrasts reward attention to where the escarpment and rain shadow fall: rainfall thresholds around 600, 1,000 and 2,000 millimetres are useful reading guides separating rain-shadow farming, transitional zones and the wet Ghats, and the two charted rainfall values in this unit are labelled points, not classes on a classified rainfall map.\n\nOn any classified rainfall map the break set must be stated, because a different set draws a different-looking peninsula from identical data. City populations are metropolitan estimates whose boundaries differ by state, and the rainfed-farmland share is a national approximation applied here as context, not a district measurement. Groundwater decline is inferred from well monitoring and satellite gravity with different resolutions, so local claims need local wells. A strong answer names the normalisation, the class breaks and the vintage before drawing conclusions about monsoon, farming or megacity growth.",
+     "body": "The Deccan and southern coasts are central to India's energy transition: solar parks in dry districts of Karnataka, Andhra Pradesh and Telangana, wind along Ghats passes and the Tamil Nadu coast, and battery and vehicle factories near Chennai and Bengaluru. Land for solar competes with grazing and rainfed farming, so project siting is a rural geography question, not only an engineering one. Coal regions such as Singareni in Telangana face a slower transition. Meanwhile heat stress in outdoor work, air pollution in Bengaluru, Hyderabad and Chennai, and water demand from data centres and factories add urban environmental loads. The peninsula's next map layer is therefore energy: where power is generated, whose land it uses, and which cities consume it. Rainfall contrasts reward attention to where the escarpment and rain shadow fall: rainfall thresholds around 600, 1,000 and 2,000 millimetres are useful reading guides separating rain-shadow farming, transitional zones and the wet Ghats, and the two charted rainfall values in this unit are labelled points, not classes on a classified rainfall map.\n\nOn any classified rainfall map the break set must be stated, because a different set draws a different-looking peninsula from identical data. City populations in the chart are Degree of Urbanization city estimates under one harmonised definition, not metropolitan estimates whose boundaries differ by state, and the rainfed-farmland share is a national approximation applied here as context, not a district measurement. Groundwater decline is inferred from well monitoring and satellite gravity with different resolutions, so local claims need local wells. A strong answer names the normalisation, the class breaks and the vintage before drawing conclusions about monsoon, farming or megacity growth.",
      "sourceRefs": [
       "world-bank-wdi",
       "ipcc-ar6-asia",
@@ -3417,7 +3404,7 @@
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (chirps-v2): free use with citation; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Funk, C. et al. (2015) The Climate Hazards Infrared Precipitation with Stations. Scientific Data 2, 150066; CHIRPS v2.0 data; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Mean annual rainfall in millimetres, long-term climatology. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "The Western Ghats bar is a lower bound (over 3,000 mm per year), not a total; bar length understates it and must not be read as a ratio to the interior value. Mean annual rainfall in millimetres, long-term climatology. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -3554,7 +3541,7 @@
      "question": "Most Deccan rivers flow east to the Bay of Bengal because:",
      "options": [
       "The plateau surface tilts generally toward the east",
-      "Monsoon winds push river water eastward",
+      "Monsoon rainfall is heavier on the eastern coast",
       "Rivers rise in the Bay of Bengal lowlands and flow inland",
       "Arabian Sea tides raise western river mouths"
      ],
@@ -3651,9 +3638,9 @@
      "question": "Cyclone deaths in Odisha fell sharply mainly through:",
      "options": [
       "Reduced cyclone formation in the Bay of Bengal",
-      "Mangrove planting along every river mouth",
+      "Mangrove planting along river mouths",
       "Early warning systems and cyclone shelters",
-      "Relocation of all coastal fishing villages"
+      "Relocation of coastal fishing villages"
      ],
      "answerIndex": 2,
      "explanation": "Warnings and shelters cut mortality despite continued exposure.",
@@ -3667,9 +3654,9 @@
      "question": "Black regur soils are valued for farming because they:",
      "options": [
       "Hold moisture for cotton and pulse crops",
-      "Drain instantly after heavy monsoon rain",
-      "Form only on steep Western Ghats slopes",
-      "Contain no clay and resist all cracking"
+      "Drain quickly after heavy monsoon rain and flooding",
+      "Form on steep Western Ghats slopes",
+      "Contain little clay and crack deeply"
      ],
      "answerIndex": 0,
      "explanation": "Basalt-derived black soils retain soil moisture.",
@@ -3707,7 +3694,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -3787,7 +3774,7 @@
       {
        "heading": "Monsoon agriculture and its risks",
        "bullets": [
-        "About half of India's farmland remains rainfed, and sowing, credit and food prices still follow monsoon onset, breaks and withdrawal."
+        "A large share of India's farmland remains rainfed, and sowing, credit and food prices still follow monsoon onset, breaks and withdrawal."
        ]
       },
       {
@@ -3830,7 +3817,7 @@
       {
        "heading": "Monsoon agriculture and its risks",
        "bullets": [
-        "About half of India's farmland remains rainfed, and sowing, credit and food prices still follow monsoon onset, breaks and withdrawal."
+        "A large share of India's farmland remains rainfed, and sowing, credit and food prices still follow monsoon onset, breaks and withdrawal."
        ]
       },
       {
@@ -3943,7 +3930,7 @@
     },
     {
      "heading": "Floods, heat and the 2022 warning",
-     "body": "The 2022 Pakistan floods, driven by extreme monsoon rain over Sindh and Balochistan combined with Indus river flooding, inundated a large share of the country, displaced millions and damaged crops, housing and roads, as UN and government assessments reported. The disaster exposed the basin's double exposure: too little water in dry years and delta reaches, too much arriving at once where drainage, embankments and settlement on floodplains cannot cope. Jacobabad and other Sindh cities record extreme humid heat that limits outdoor work. Adaptation joins floodplain zoning, drainage maintenance, heat action plans and crop insurance to the older irrigation agenda, and tests whether canal-era institutions can manage variability rather than average flow alone. Basin numbers need their gauges. Irrigated area counts land equipped or actually watered in a given year, and the two differ in drought; river flow at a barrage is not flow at the delta; and city populations depend on metropolitan definitions that change between censuses.\n\nThe locator highlights basin states and charts labelled values only; no flow arrows are drawn, and the dashed schematic Line of Control inside recognised boundaries — a line of control, not a claim line — lets headwater dams and administered areas be discussed without the map endorsing a claim. Flood and heat figures from 2022 are event measurements, not new averages, though they test systems designed around averages. Quoting source, year and measurement point for every figure is the difference between basin analysis and basin rhetoric.",
+     "body": "The 2022 Pakistan floods, driven by extreme monsoon rain over Sindh and Balochistan combined with Indus river flooding, inundated a large share of the country, displaced millions and damaged crops, housing and roads, as UN and government assessments reported. The disaster exposed the basin's double exposure: too little water in dry years and delta reaches, too much arriving at once where drainage, embankments and settlement on floodplains cannot cope. Jacobabad and other Sindh cities record extreme humid heat that limits outdoor work. Adaptation joins floodplain zoning, drainage maintenance, heat action plans and crop insurance to the older irrigation agenda, and tests whether canal-era institutions can manage variability rather than average flow alone. Basin numbers need their gauges. Irrigated area counts land equipped or actually watered in a given year, and the two differ in drought; river flow at a barrage is not flow at the delta; and city populations depend on metropolitan definitions that change between censuses.\n\nThe locator highlights basin states and charts labelled values only; no flow arrows are drawn, and the dashed schematic Line of Control separating Indian- and Pakistani-administered areas, which is not an agreed international boundary — a line of control, not a claim line — lets headwater dams and administered areas be discussed without the map endorsing a claim. Flood and heat figures from 2022 are event measurements, not new averages, though they test systems designed around averages. Quoting source, year and measurement point for every figure is the difference between basin analysis and basin rhetoric.",
      "sourceRefs": [
       "ipcc-ar6-asia",
       "world-bank-wdi",
@@ -4068,8 +4055,8 @@
       "Afghanistan": "Afghanistan",
       "China": "China"
      },
-     "altText": "Indus Basin states: Indus length and Yellow River comparator (locator and chart). Highlighted: Pakistan, India, Afghanistan, China. Chart values — Indus length (approx.) 3180 km; Yellow River length (approx., comparator) 5464 km. Claim: Highlighted places are locators only: Pakistan, India, Afghanistan, China. Charted values are Indus length (approx.), Yellow River length (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Himalayan meltwater greens an arid plain through canals, while the delta receives far less flow. Chart note: Also stated (not plotted on the chart scale): Pakistan's irrigated area is large by world standards; no dated irrigated-hectares figure is stated here because the cited record does not identify the indicator or year. Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Pakistan's irrigated area is large by world standards; no dated irrigated-hectares figure is stated here because the cited record does not identify the indicator or year."
+     "altText": "Indus Basin states: Indus length and Yellow River comparator (locator and chart). Highlighted: Pakistan, India, Afghanistan, China. Chart values — Indus length (approx.) 3180 km; Yellow River length (approx., comparator) 5464 km. Claim: Highlighted places are locators only: Pakistan, India, Afghanistan, China. Charted values are Indus length (approx.), Yellow River length (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Himalayan meltwater greens an arid plain through canals, while the delta receives far less flow. Chart note: Also stated (not plotted on the chart scale): Pakistan's irrigated area is large by world standards. Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale): Pakistan's irrigated area is large by world standards."
     },
     {
      "id": "karachi-lahore-urban-water",
@@ -4103,7 +4090,7 @@
      ],
      "claim": "Highlighted places are locators only: Pakistan, Afghanistan, India, Iran. Charted values are Karachi population (approx.), Lahore population (approx.), Pakistan population (approx.). Context from the text, not drawn: Large cities import water across arid land; ports and corridors link margins to global trade.",
      "sourceRef": "un-wup-2025",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wup-2025): CC BY 3.0 IGO; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
@@ -4235,10 +4222,10 @@
     {
      "question": "The Indus Waters Treaty allocated rivers by:",
      "options": [
-      "Assigning headwaters to an international authority",
-      "Giving all tributaries to downstream Pakistan",
+      "Assigning headwaters to an international authority in Geneva",
+      "Giving the tributaries to downstream Pakistan",
       "Eastern rivers mainly to India, western mainly to Pakistan",
-      "Dividing every river equally at each barrage"
+      "Dividing each river at its barrages"
      ],
      "answerIndex": 2,
      "explanation": "The 1960 treaty split eastern and western rivers.",
@@ -4253,10 +4240,10 @@
     {
      "question": "Kashmir's administration is correctly attributed as:",
      "options": [
-      "China administers all of Kashmir; India and Pakistan administer none of it",
+      "China administers Kashmir, with India and Pakistan holding claims",
       "India, Pakistan and China each administer parts of Kashmir, and claims remain contested",
-      "India administers all of Kashmir; Pakistan and China administer none of it",
-      "Pakistan administers all of Kashmir; India and China administer none of it"
+      "India administers Kashmir, with Pakistan and China holding claims",
+      "Pakistan administers Kashmir, with India and China holding claims"
      ],
      "answerIndex": 1,
      "explanation": "Parts of Kashmir are administered by India, Pakistan and China and the claims remain contested.",
@@ -4358,7 +4345,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -4727,28 +4714,21 @@
     },
     {
      "id": "sri-lanka-maldives-islands",
-     "title": "Sri Lanka, Maldives and India: Sri Lanka wet-zone rainfall lower bound, single labelled value (locator and chart)",
+     "title": "Sri Lanka, Maldives and India: Sri Lanka wet-zone rainfall lower bound, stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Sri Lanka",
       "Maldives",
       "India"
      ],
-     "chartData": [
-      {
-       "label": "Sri Lanka wet-zone rainfall (over)",
-       "value": 2500,
-       "unit": "mm per year",
-       "sourceRef": "ipcc-ar6-asia"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Sri Lanka, Maldives, India. Charted values are Sri Lanka wet-zone rainfall (over). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: One island spans wet and dry zones; atolls depend on reefs and thin freshwater lenses.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Sri Lanka, Maldives, India. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: One island spans wet and dry zones; atolls depend on reefs and thin freshwater lenses.",
      "sourceRef": "ipcc-ar6-asia",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, WGII contribution to AR6, Chapter 10: Asia.; Funk, C. et al. (2015) The Climate Hazards Infrared Precipitation with Stations. Scientific Data 2, 150066; CHIRPS v2.0 data. Stated values in chart note: Woodroffe, C. D. (2008) Reef-island topography and the vulnerability of atolls to sea-level rise. Global and Planetary Change 62: 77-96.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, WGII contribution to AR6, Chapter 10: Asia; Funk, C. et al. (2015) The Climate Hazards Infrared Precipitation with Stations. Scientific Data 2, 150066; CHIRPS v2.0 data. Stated values in chart note: Woodroffe, C. D. (2008) Reef-island topography and the vulnerability of atolls to sea-level rise. Global and Planetary Change 62: 77-96.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (ipcc-ar6-asia): assessment values cited as facts; Data (woodroffe-2008): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, WGII contribution to AR6, Chapter 10: Asia; Woodroffe, C. D. (2008) Reef-island topography and the vulnerability of atolls to sea-level rise. Global and Planetary Change 62: 77-96. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Magnitudes as stated; no atoll cross-section geometry is drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Magnitudes as stated; no atoll cross-section geometry is drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -4762,8 +4742,8 @@
       "Maldives": "Maldives",
       "India": "India"
      },
-     "altText": "Sri Lanka, Maldives and India: Sri Lanka wet-zone rainfall lower bound, single labelled value (locator and chart). Highlighted: Sri Lanka, Maldives, India. Chart values — Sri Lanka wet-zone rainfall (over) 2500 mm per year. Claim: Highlighted places are locators only: Sri Lanka, Maldives, India. Charted values are Sri Lanka wet-zone rainfall (over). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: One island spans wet and dry zones; atolls depend on reefs and thin freshwater lenses. Chart note: Also stated (not plotted on the chart scale): Maldives mean elevation (approx.) 1 metre above sea level; Maldives islands (approx.) 1200 coral islands (source: woodroffe-2008). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Maldives mean elevation (approx.) 1 metre above sea level; Maldives islands (approx.) 1200 coral islands (source: woodroffe-2008)."
+     "altText": "Sri Lanka, Maldives and India: Sri Lanka wet-zone rainfall lower bound, stated value (locator). Highlighted: Sri Lanka, Maldives, India. Stated values — Sri Lanka wet-zone rainfall (over) 2500 mm per year (source: ipcc-ar6-asia). Claim: Highlighted places are locators only: Sri Lanka, Maldives, India. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: One island spans wet and dry zones; atolls depend on reefs and thin freshwater lenses. Stated values (not plotted): Sri Lanka wet-zone rainfall (over) 2500 mm per year (source: ipcc-ar6-asia). Also stated: Maldives mean elevation (approx.) 1 metre above sea level; Maldives islands (approx.) 1200 coral islands (source: woodroffe-2008). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Sri Lanka wet-zone rainfall (over) 2500 mm per year (source: ipcc-ar6-asia). Also stated: Maldives mean elevation (approx.) 1 metre above sea level; Maldives islands (approx.) 1200 coral islands (source: woodroffe-2008)."
     }
    ],
    "cards": [
@@ -4911,7 +4891,7 @@
      "options": [
       "It is stored in highland reservoirs behind large dams",
       "It is imported through a regional undersea pipeline network",
-      "It depends on seasonal freezing of surface water",
+      "It is recharged mainly by dry-season storms",
       "It sits in thin lenses above seawater beneath the islands"
      ],
      "answerIndex": 3,
@@ -4958,10 +4938,10 @@
     {
      "question": "Atoll futures are best described, following IPCC assessments, as:",
      "options": [
-      "Certain submergence on a fixed known date",
+      "Submergence on a timetable set by sea-level rise",
       "Severe risk shaped by reef, sediment and emissions pathways",
-      "No risk while reefs remain anywhere nearby",
-      "Determined solely by local reclamation projects"
+      "Risk held back while reefs accrete sediment",
+      "Futures set by local reclamation and sea walls"
      ],
      "answerIndex": 1,
      "explanation": "Risk is severe but mediated by interacting processes.",
@@ -5001,7 +4981,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Asia realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -5520,10 +5500,10 @@
     {
      "question": "The hùkǒu system affects delta cities by:",
      "options": [
-      "Fixing factory wages at one national level",
-      "Counting every migrant as a full local citizen for all services",
+      "Fixing factory wages at a national level",
+      "Counting migrants as local citizens for schools and services",
       "Tying some local entitlements to registration place",
-      "Preventing all movement between provinces"
+      "Restricting movement between provinces"
      ],
      "answerIndex": 2,
      "explanation": "Migrants may live and work in a delta city while schooling, healthcare and housing rights lag behind.",
@@ -5608,7 +5588,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -5778,7 +5758,7 @@
    "hoursAccelerated": 2.6,
    "code": null,
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
    "exampleRegions": [
     "Eastern Asia",
     "South-eastern Asia"
@@ -6154,8 +6134,8 @@
      "options": [
       "Coal seams have moved to the coast",
       "Carbon goals and closures threaten mining jobs",
-      "Railways no longer reach the mines",
-      "Solar panels cannot work in dry climates"
+      "Railways have withdrawn from the mines",
+      "Solar generation suits the dry climate poorly"
      ],
      "answerIndex": 1,
      "explanation": "Pollution control and carbon policy press coal cities to replace mining employment.",
@@ -6224,7 +6204,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -6394,7 +6374,7 @@
    "hoursAccelerated": 0,
    "code": null,
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
    "exampleRegions": [
     "Eastern Asia",
     "South-eastern Asia"
@@ -6690,9 +6670,9 @@
     {
      "question": "Settlement in Japan and Korea concentrates on coasts mainly because:",
      "options": [
-      "Interior plains are reserved for farming only in every case",
-      "Coastal land is cheaper than mountain land",
-      "Rivers flow only along the coastline",
+      "Interior plains are reserved for farming",
+      "Coastal land is cheaper than mountain land for housing",
+      "Rivers run mainly along the coastline",
       "Mountains cover most land, leaving narrow plains"
      ],
      "answerIndex": 3,
@@ -6842,7 +6822,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -7006,7 +6986,7 @@
    "hoursAccelerated": 2.6,
    "code": null,
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
    "exampleRegions": [
     "Eastern Asia",
     "South-eastern Asia"
@@ -7144,34 +7124,21 @@
    "maps": [
     {
      "id": "mongolia-steppe-gobi",
-     "title": "Mongolia: national population and Aotearoa New Zealand comparator (locator and chart)",
+     "title": "Mongolia: national population stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Mongolia",
       "China",
       "Russia"
      ],
-     "chartData": [
-      {
-       "label": "Mongolia population (approx.)",
-       "value": 3.5,
-       "unit": "million people (2024)",
-       "sourceRef": "un-wpp-2024"
-      },
-      {
-       "label": "New Zealand population (approx., comparator)",
-       "value": 5.3,
-       "unit": "million people (2024)",
-       "sourceRef": "un-wpp-2024"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Mongolia, China, Russia. Charted values are Mongolia population (approx.), New Zealand population (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: A vast dry plateau holds few people, half of them in one capital valley.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Mongolia, China, Russia. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: A vast dry plateau holds few people, half of them in one capital valley.",
      "sourceRef": "un-wpp-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Stated values in chart note: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Stated values in chart note: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (un-wup-2025): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Population totals and agglomerations as labelled, definition and year as labelled for each value; lengths and shares as labelled approximations. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Population totals and agglomerations as labelled, definition and year as labelled for each value; lengths and shares as labelled approximations. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -7185,12 +7152,12 @@
       "China": "China",
       "Russia": "Russia"
      },
-     "altText": "Mongolia: national population and Aotearoa New Zealand comparator (locator and chart). Highlighted: Mongolia, China, Russia. Chart values — Mongolia population (approx.) 3.5 million people (2024); New Zealand population (approx., comparator) 5.3 million people (2024). Claim: Highlighted places are locators only: Mongolia, China, Russia. Charted values are Mongolia population (approx.), New Zealand population (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: A vast dry plateau holds few people, half of them in one capital valley. Chart note: Also stated (not plotted on the chart scale): Ulaanbaatar share of population (approx.) 50 percent (2024) (source: un-wup-2025). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Ulaanbaatar share of population (approx.) 50 percent (2024) (source: un-wup-2025)."
+     "altText": "Mongolia: national population stated value (locator). Highlighted: Mongolia, China, Russia. Stated values — Mongolia population (approx.) 3.5 million people (2024) (source: un-wpp-2024). Claim: Highlighted places are locators only: Mongolia, China, Russia. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: A vast dry plateau holds few people, half of them in one capital valley. Stated values (not plotted): Mongolia population (approx.) 3.5 million people (2024) (source: un-wpp-2024). Also stated: Ulaanbaatar share of population (approx.) 50 percent (2024) (source: un-wup-2025). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Mongolia population (approx.) 3.5 million people (2024) (source: un-wpp-2024). Also stated: Ulaanbaatar share of population (approx.) 50 percent (2024) (source: un-wup-2025)."
     },
     {
      "id": "mongolia-mining-corridors",
-     "title": "Mongolia: land area and Kazakhstan comparator (locator and chart)",
+     "title": "Mongolia: area and Kazakhstan comparator (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Mongolia",
@@ -7199,7 +7166,7 @@
      ],
      "chartData": [
       {
-       "label": "Mongolia land area (approx.)",
+       "label": "Mongolia area (approx.)",
        "value": 1.56,
        "unit": "million km2",
        "sourceRef": "nijman-2020"
@@ -7211,13 +7178,13 @@
        "sourceRef": "nijman-2020"
       }
      ],
-     "claim": "Highlighted places are locators only: Mongolia, China, Russia. Charted values are Mongolia land area (approx.), Kazakhstan area (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Mines tie the steppe to neighbours' markets through a few contested corridors.",
+     "claim": "Highlighted places are locators only: Mongolia, China, Russia. Charted values are Mongolia area (approx.), Kazakhstan area (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Mines tie the steppe to neighbours' markets through a few contested corridors.",
      "sourceRef": "nijman-2020",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Asia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Population totals and agglomerations as labelled, definition and year as labelled for each value; lengths and shares as labelled approximations; connections are described in prose, not drawn as scaled flows. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Areas are rounded national areas as labelled; they are not a land-only series, so read them as scale approximations. Population totals and agglomerations as labelled, definition and year as labelled for each value; lengths and shares as labelled approximations; connections are described in prose, not drawn as scaled flows. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -7231,7 +7198,7 @@
       "China": "China",
       "Russia": "Russia"
      },
-     "altText": "Mongolia: land area and Kazakhstan comparator (locator and chart). Highlighted: Mongolia, China, Russia. Chart values — Mongolia land area (approx.) 1.56 million km2; Kazakhstan area (approx., comparator) 2.7 million km2. Claim: Highlighted places are locators only: Mongolia, China, Russia. Charted values are Mongolia land area (approx.), Kazakhstan area (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Mines tie the steppe to neighbours' markets through a few contested corridors. Chart note: Also stated (not plotted on the chart scale): Population density (approx.) 2 people per km2 (2024) (source: un-wpp-2024). Direct labels, not colour alone, identify highlighted places.",
+     "altText": "Mongolia: area and Kazakhstan comparator (locator and chart). Highlighted: Mongolia, China, Russia. Chart values — Mongolia area (approx.) 1.56 million km2; Kazakhstan area (approx., comparator) 2.7 million km2. Claim: Highlighted places are locators only: Mongolia, China, Russia. Charted values are Mongolia area (approx.), Kazakhstan area (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Mines tie the steppe to neighbours' markets through a few contested corridors. Also stated (not plotted on the chart scale): Population density (approx.) 2 people per km2 (2024) (source: un-wpp-2024). Direct labels, not colour alone, identify highlighted places.",
      "chartNote": "Also stated (not plotted on the chart scale): Population density (approx.) 2 people per km2 (2024) (source: un-wpp-2024)."
     }
    ],
@@ -7463,7 +7430,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -7633,7 +7600,7 @@
    "hoursAccelerated": 0,
    "code": null,
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
    "exampleRegions": [
     "Eastern Asia",
     "South-eastern Asia"
@@ -8052,12 +8019,12 @@
      ]
     },
     {
-     "question": "Blaming delta flooding only on climate change is an error because:",
+     "question": "Blaming delta flooding on climate change alone is an error because:",
      "options": [
       "Dikes, subsidence and sediment loss also act",
-      "Rice farming prevents all inundation",
+      "Rice farming holds back inundation behind high dikes",
       "Sea level is falling along these coasts",
-      "Floods never occurred before modern dam building"
+      "Floods followed modern dam building"
      ],
      "answerIndex": 0,
      "explanation": "Local engineering and elevation loss combine with sea-level rise to produce flood risk.",
@@ -8094,7 +8061,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -8258,7 +8225,7 @@
    "hoursAccelerated": 2.6,
    "code": null,
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
    "exampleRegions": [
     "Eastern Asia",
     "South-eastern Asia"
@@ -8575,7 +8542,7 @@
      ]
     },
     {
-     "question": "On the map, Indonesia and the Philippines are best described as:",
+     "question": "Indonesia and the Philippines are best described as:",
      "options": [
       "Landlocked states between high mountain ranges",
       "Desert peninsulas facing one ocean",
@@ -8714,7 +8681,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -8878,7 +8845,7 @@
    "hoursAccelerated": 0,
    "code": null,
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
    "exampleRegions": [
     "Eastern Asia",
     "South-eastern Asia"
@@ -9202,7 +9169,7 @@
      ]
     },
     {
-     "question": "On the map, the corridor is best described as:",
+     "question": "The Singapore–Malaysia–Thailand corridor is best described as:",
      "options": [
       "Islands scattered widely across the Pacific Ocean",
       "A desert route between two inland capital cities",
@@ -9252,9 +9219,9 @@
     {
      "question": "Borders in this corridor act as filters because they:",
      "options": [
-      "Stop all movement between neighbouring countries",
-      "Apply only to shipping, not people",
-      "Were drawn along mountain ridges",
+      "They block movement between neighbouring countries",
+      "They apply to shipping rather than people",
+      "They follow mountain ridges and watersheds",
       "Sort flows by passport, wage and rules"
      ],
      "answerIndex": 3,
@@ -9284,9 +9251,9 @@
     {
      "question": "Haze over Singapore and Malaysia shows that:",
      "options": [
-      "Plantations prevent all forest burning in the region",
-      "Strait shipping causes peat soils to ignite spontaneously",
-      "Fires occur only inside city boundaries and ports",
+      "Plantations suppress forest burning in the region",
+      "Strait shipping ignites peat soils",
+      "Fires start inside city boundaries and ports",
       "Environmental systems ignore political borders"
      ],
      "answerIndex": 3,
@@ -9300,9 +9267,9 @@
     {
      "question": "Assuming port traffic is guaranteed by location is an error because:",
      "options": [
-      "Ports need no cranes, channels or container terminals",
-      "Straits widen naturally every year through erosion",
-      "Containers no longer move by sea between continents",
+      "Ports compete on cranes, channels and terminals",
+      "Straits widen through coastal erosion",
+      "Containers move by sea between continents",
       "Shipping lines can reroute to rival ports"
      ],
      "answerIndex": 3,
@@ -9341,7 +9308,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "East Asia and Southeast Asia realm chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -9509,7 +9476,7 @@
    "hoursAccelerated": 2.6,
    "code": null,
    "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
    "exampleRegions": [
     "Eastern Asia",
     "South-eastern Asia"

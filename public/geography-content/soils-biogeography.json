@@ -147,7 +147,7 @@
      "kind": "locator",
      "claim": "Contrasting parent material, climate and age explain soil differences better than latitude alone.",
      "dataSource": "Natural Earth 110m basemap; case regions from Weil & Brady and FAO SWSR",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases as cited in the unit sources.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "No quantitative normalization: locator highlights only; no rates are encoded in colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -472,7 +472,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "synthesis",
@@ -743,7 +743,7 @@
      "kind": "locator",
      "claim": "Clay-rich basalt and alluvial plains contrast with sandy desert and shield soils in water behaviour.",
      "dataSource": "Natural Earth 110m basemap; regions from Weil & Brady and SoilGrids 2.0 (modelled, Poggio et al. 2021)",
-     "license": "Public domain basemap; SoilGrids CC BY 4.0 with attribution. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain basemap; SoilGrids CC BY 4.0 with attribution. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Soil property context: ISRIC SoilGrids 2.0 (modelled prediction, not survey).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; clay-content values are not encoded. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -875,9 +875,9 @@
      "question": "A clay soil in the humid tropics can still be nutrient-poor because:",
      "options": [
       "Its clays may be low-activity kaolinite",
-      "Rainfall never reaches the rooting zone",
+      "Rainfall rarely reaches the deeper rooting zone",
       "Clay particles are too large to hold ions",
-      "Organic matter blocks all nutrient uptake"
+      "Organic matter blocks nutrient uptake by roots"
      ],
      "answerIndex": 0,
      "explanation": "Kaolinite has low cation-exchange capacity despite high clay content.",
@@ -1015,7 +1015,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "synthesis",
@@ -1249,7 +1249,7 @@
      "kind": "locator",
      "claim": "Highlighted countries locate regions discussed for the major Reference Soil Groups; soil geography follows climate, parent material, relief and age, complicated by human use. No soil polygons or country shading are drawn.",
      "dataSource": "Dominant Reference Soil Group generalisation: FAO Harmonized World Soil Database map units correlated to the WRB 2022 (4th edition) legend, shown as country locators on the Natural Earth basemap; map units are generalised and contain inclusions. Country highlights are locators, not soil polygons",
-     "license": "WRB manual CC BY 4.0 (IUSS Working Group WRB 2022) with attribution; source soil polygons remain under the FAO Harmonized World Soil Database terms, which must be checked before redistribution. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "WRB manual CC BY 4.0 (IUSS Working Group WRB 2022) with attribution; source soil polygons remain under the FAO Harmonized World Soil Database terms, which must be checked before redistribution. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Soil classification: IUSS Working Group WRB (2022), CC BY. Map units are generalised; inclusions occur.",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
      "normalization": "Categorical dominant-group map: no numeric normalization; area shares, if quoted, computed on Equal Earth from source polygons, never from screen pixels. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1288,7 +1288,7 @@
      "kind": "diagram",
      "claim": "The key order separates organic, human-made, limited, chemistry-defined and weakly developed soils.",
      "dataSource": "WRB 4th ed. 2022, Ch. 4 key; counts from the manual",
-     "license": "WRB CC BY 4.0 with attribution; diagram original",
+     "license": "WRB CC BY 4.0 with attribution; diagram original No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Classification: IUSS Working Group WRB (2022), CC BY.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Counts of groups per key section; not area-weighted and not normalized by land area.",
@@ -1483,10 +1483,10 @@
     {
      "question": "Anthrosols and Technosols in the WRB key signal that:",
      "options": [
-      "Cities have no soils worth naming",
+      "City soils fall outside the classification key",
       "Artefacts disqualify a profile from naming",
       "Human influence is a mappable soil factor",
-      "Cultivation never changes soil properties"
+      "Cultivation changes soil properties at the surface"
      ],
      "answerIndex": 2,
      "explanation": "WRB classifies human-made and human-modified soils explicitly.",
@@ -1498,10 +1498,10 @@
     {
      "question": "A 1:5 million polygon labelled Ferralsols should be read as:",
      "options": [
-      "Surveyed at pit density everywhere",
+      "Surveyed at pit density across the polygon",
       "A prediction for every field within",
       "Dominant group with inclusions inside",
-      "Pure Ferralsol to the boundary line"
+      "Ferralsol throughout, to the boundary line"
      ],
      "answerIndex": 2,
      "explanation": "Generalised map units contain inclusions; boundaries are cartographic.",
@@ -1563,7 +1563,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -1800,7 +1800,7 @@
      "kind": "locator",
      "claim": "Sahel, Central Asia and Murray-Darling show different dominant mechanisms, not one uniform process. Highlights are locators only; extents are not drawn.",
      "dataSource": "Natural Earth 110m basemap; case synthesis from IPBES 2018, UNCCD GLO2 and FAO SWSR",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases: synthesis from IPBES, UNCCD and FAO assessments.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no degraded-area totals encoded. Quantitative totals are not encoded. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -2026,8 +2026,8 @@
     {
      "question": "A defensible degradation statistic must state:",
      "options": [
-      "Only the total area affected globally",
-      "A single score combining all mechanisms",
+      "The total area affected, summed globally",
+      "A single score averaging the main mechanisms",
       "The ministry responsible for land administration",
       "Indicator, baseline period and method used"
      ],
@@ -2130,7 +2130,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "synthesis",
@@ -2248,7 +2248,7 @@
    "accelerated": true,
    "hoursNormal": 3.75,
    "hoursAccelerated": 2.4,
-   "entry": "Travel from the Congo Basin to the Sahara to the Mediterranean coast and the vegetation changes in a sequence so regular it can be mapped from climate alone — mostly. A biome is a large region defined by its dominant vegetation form and the climate that sustains it: tropical rainforest, savanna, desert, Mediterranean shrubland, temperate forest, boreal forest, tundra. Temperature sets growing-season length and frost limits; water balance decides forest, grassland or desert; seasonality decides which trees can persist. This unit builds the climate-vegetation logic, tests it against mapped ecoregions, and then examines where the logic fails — where soils, fire, history and people override climate, as in the Cerrado, the Cape Floristic Region and the grasslands people maintain by burning.",
+   "entry": "Travel from the Congo Basin to the Sahara to the Mediterranean coast and the vegetation changes in a sequence so regular it can be mapped from climate alone — mostly. A biome is a large region defined by its dominant vegetation form and the climate that sustains it: tropical rainforest, savanna, desert, Mediterranean shrubland, temperate forest, boreal forest, tundra. Temperature sets growing-season length and frost limits; water balance decides forest, grassland or desert; seasonality decides which trees can persist. This unit builds the climate-vegetation logic, compares it with ecoregion counts and schematic biome belts (no ecoregion polygons are mapped here), and then examines where the logic fails — where soils, fire, history and people override climate. Examples include the Cerrado, the Cape Floristic Region and the grasslands people maintain by burning.",
    "entrySourceRefs": [
     "macdonald-2025"
    ],
@@ -2410,7 +2410,7 @@
      ],
      "claim": "Vegetation form tracks energy and water balance, modified by soils, fire and people. The chart places each belt at a schematic latitude and the map highlights exemplar countries named in the study; no biome polygons are drawn, and a highlighted country is not a biome extent.",
      "dataSource": "Schematic latitude-band sequence and exemplar countries from the study text (MacDonald 2025), within the biome framework of Olson et al. (2001) and Dinerstein et al. (2017). RESOLVE Ecoregions 2017 polygons are cited as the mapped framework but are not drawn here; no biome polygons are drawn. Basemap: Natural Earth country polygons for the locator only. Belt-centre latitudes are schematic teaching values constructed for this unit (synthesis), not values published by MacDonald or Olson et al.; those sources support the biome framework only.",
-     "license": "Natural Earth public domain (base geometry); original schematic diagram of the cited biome framework — no RESOLVE polygon data or third-party figures reproduced. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Natural Earth public domain (base geometry); original schematic diagram of the cited biome framework — no RESOLVE polygon data or third-party figures reproduced. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Biome framework: Olson et al. (2001); Dinerstein et al. (2017), Ecoregions 2017 © RESOLVE, CC BY 4.0 — cited, polygons not reproduced. Schematic belt sequence: original diagram after MacDonald (2025).",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
      "normalization": "Schematic belt-centre latitudes in degrees from the equator, not area shares and not mapped boundaries; highlighted countries are whole-country exemplars named in the study, not biome extents, and no country aggregation is used. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -2471,7 +2471,7 @@
        "sourceRef": "dinerstein-2017"
       }
      ],
-     "altText": "From biomes to ecoregions: mapping resolution. Ecoregions add biogeographic history that climate classes alone cannot carry. Chart values: Biomes (Olson et al. 2001): 14 biomes; Terrestrial ecoregions (Olson et al. 2001): 867 ecoregions; Ecoregions (Dinerstein et al. 2017): 846 ecoregions.",
+     "altText": "From biomes to ecoregions: mapping resolution. Ecoregions are counts only and do not by themselves demonstrate biogeographic history that climate classes alone cannot carry. Chart values: Biomes (Olson et al. 2001): 14 biomes; Terrestrial ecoregions (Olson et al. 2001): 867 ecoregions; Ecoregions (Dinerstein et al. 2017): 846 ecoregions.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -2567,10 +2567,10 @@
     {
      "question": "Mediterranean shrublands on five land areas share form but not flora because:",
      "options": [
-      "Soils there are identical in chemistry and depth",
+      "Soils there share chemistry and depth across regions",
       "Similar climates converge on form; lineages evolved apart",
-      "They were planted from one seed source",
-      "Fire removes all shared species yearly"
+      "They were planted from a shared seed source",
+      "Fire removes shared species on a yearly cycle"
      ],
      "answerIndex": 1,
      "explanation": "Convergent form under similar climate, separate evolutionary histories.",
@@ -2617,11 +2617,11 @@
      "options": [
       "Climate shift alone, cleanly isolated",
       "Sensor drift between the two products",
-      "Human conversion plus model error",
-      "Ecoregion history in both maps"
+      "A mixture of land use, ecological dynamics and classification differences",
+      "Ecoregion history recorded in both maps"
      ],
      "answerIndex": 2,
-     "explanation": "The two products claim different things; their difference is not pure change.",
+     "explanation": "The two products claim different things. Their difference mixes human conversion with soils, fire and grazing effects, model assumptions, canopy thresholds, observation years and product definitions; isolating conversion needs additional evidence.",
      "claimRef": "biomes-vegetation-zones:reading-vegetation-maps-classification-scale-vintage",
      "sourceRefs": [
       "nasa-modis",
@@ -2663,12 +2663,12 @@
      "question": "Quoting a forest-area total defensibly requires stating which combination?",
      "options": [
       "Canopy threshold, product and vintage",
-      "Canopy threshold and product, vintage unstated",
-      "Product and vintage, canopy threshold unstated",
-      "Canopy threshold and vintage, product unstated"
+      "Sensor resolution, orbit and swath width",
+      "Biome name, ecoregion code and map scale",
+      "Survey year, field team and plot size"
      ],
      "answerIndex": 0,
-     "explanation": "Forest area is definition- and product-specific: canopy threshold, product and vintage together determine what the total counts.",
+     "explanation": "Forest area is definition- and product-specific: canopy threshold, product and vintage together determine what the total counts. Resolution and scale describe the product, not the forest definition applied.",
      "claimRef": "biomes-vegetation-zones:reading-vegetation-maps-classification-scale-vintage",
      "sourceRefs": [
       "nasa-modis",
@@ -2726,7 +2726,7 @@
     },
     {
      "id": "nasa-modis",
-     "citation": "NASA Earth Science Division, MODIS/VIIRS land-cover and burned-area products (MCD12Q1, MCD64A1), distributed by LP DAAC.",
+     "citation": "NASA Earth Science Division, MODIS land-cover and burned-area products (MCD12Q1, MCD64A1), distributed by LP DAAC.",
      "locator": "land cover and burned area at 500 m; MCD64A1 Collection 6.1 burned-area product",
      "vintage": "MCD64A1 Collection 6.1 burned-area product"
     },
@@ -2734,7 +2734,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "synthesis",
@@ -2852,7 +2852,7 @@
    "accelerated": false,
    "hoursNormal": 3.75,
    "hoursAccelerated": 0,
-   "entry": "Islands are biogeography's natural experiments: bounded, countable, and different from one another in area, isolation, age and origin. The Galápagos finches, Madagascar's lemurs, New Zealand's flightless birds and the sharp faunal break through Wallacea all record the same processes — dispersal across water, establishment, speciation in isolation, and extinction in small populations. MacArthur and Wilson's equilibrium theory turned those processes into predictions about how species richness should vary with island area and distance from a mainland. This unit tests that theory against the great island systems, explains endemism and why it concentrates where it does, and draws the conservation lesson: island species are disproportionately irreplaceable and disproportionately at risk. Area and isolation are the starting variables, but age, connection history and human arrivals decide how far the simple predictions hold.",
+   "entry": "Islands are biogeography's natural experiments: bounded, countable, and different from one another in area, isolation, age and origin. The Galápagos finches, Madagascar's lemurs, New Zealand's flightless birds and the sharp faunal break through Wallacea all record the same processes — dispersal across water, establishment, speciation in isolation, and extinction in small populations. MacArthur and Wilson's equilibrium theory turned those processes into predictions about how species richness should vary with island area and distance from a mainland. This unit tests that theory against the great island systems, explains endemism and why it concentrates where it does, and draws the conservation lesson: island species are disproportionately irreplaceable and disproportionately at risk. Area and isolation are the starting variables, but age, connection history and human arrivals decide how far the simple predictions hold. The species-area relationship itself is the MacArthur-Wilson equilibrium prediction; island endemism counts are a separate empirical compilation.",
    "entrySourceRefs": [
     "kier-2009",
     "kreft-jetz-2007"
@@ -2891,7 +2891,7 @@
     },
     {
      "heading": "Islands as models for fragmented landscapes",
-     "body": "The equilibrium model migrated to mainland conservation as a metaphor for habitat fragments: a forest patch in farmland in Brazil, a reserve in East African savanna, a mountaintop in the Andes. The analogy guides real decisions — larger and better-connected reserves hold more species; corridors raise immigration — but its limits matter. Fragments are not oceanic islands: the surrounding matrix is permeable to some species, edges alter microclimate and predation, and fragments start supersaturated, losing species toward a lower equilibrium over decades, an extinction debt. Sky islands, such as the Madrean ranges of Mexico and the southwestern United States or the Eastern Arc Mountains of Tanzania, behave more like true islands for montane species. Use island theory to set expectations and design networks, then check matrix, edge and history before treating a fragment as an island. Conservation practice now applies island logic with the caveats built in.\n\nEradication of rats, cats and goats from islands in New Zealand, the Galápagos, Seychelles and the Pacific has repeatedly allowed seabirds, land birds and vegetation to recover, sometimes within a few breeding seasons, and each success extends the size of island considered feasible. Mainland reserves use area and connectivity targets derived from species-area reasoning, then adjust for matrix quality: shade coffee and agroforestry around Central American reserves, for example, pass species that open pasture blocks. Corridor design between East African parks weighs elephant movement against disease and conflict. In every case the equilibrium model supplies the expectation — more area, more connection, more species retained — and local evidence supplies the correction. Reporting both, rather than the model alone, is the professional standard this unit is training.",
+     "body": "The equilibrium model migrated to mainland conservation as a metaphor for habitat fragments: a forest patch in farmland in Brazil, a reserve in East African savanna, a mountaintop in the Andes. The analogy guides real decisions — larger and better-connected reserves hold more species; corridors raise immigration — but its limits matter. Fragments are not oceanic islands: the surrounding matrix is permeable to some species, edges alter microclimate and predation, and fragments start supersaturated, losing species toward a lower equilibrium over decades, an extinction debt. Sky islands, such as the Madrean ranges of Mexico and the southwestern United States or the Eastern Arc Mountains of Tanzania, behave more like true islands for montane species. Use island theory to set expectations and design networks, then check matrix, edge and history before treating a fragment as an island. Conservation practice now applies island logic with the caveats built in.\n\nEradication of rats, cats and goats from islands in New Zealand, the Galápagos, Seychelles and the Pacific removes a major cause of island extinctions; recovery of seabirds, land birds and vegetation then depends on surviving source populations and habitat condition, and each success extends the size of island considered feasible. Mainland reserves use area and connectivity targets derived from species-area reasoning, then adjust for matrix quality: shade coffee and agroforestry around Central American reserves, for example, pass species that open pasture blocks. Corridor design between East African parks weighs elephant movement against disease and conflict. In every case the equilibrium model supplies the expectation — more area, more connection, more species retained — and local evidence supplies the correction. Reporting both, rather than the model alone, is the professional standard this unit is training.",
      "sourceRefs": [
       "macdonald-2025",
       "kier-2009"
@@ -2969,13 +2969,13 @@
      "id": "island-systems",
      "title": "Great island systems: Galápagos, Madagascar, New Zealand, Wallacea",
      "kind": "locator",
-     "claim": "Area, isolation, age and connection history differ across island systems, and so do richness and endemism. Ecuador is highlighted to locate the Galápagos and Indonesia to locate Wallacea (Sulawesi, Maluku and the Lesser Sunda Islands); neither highlight means the whole country is that island system, and no Wallacea outline is drawn.",
+     "claim": "Area, isolation, age and connection history differ across island systems, and so do richness and endemism. Ecuador is highlighted to locate the Galápagos and Indonesia to locate Wallacea (Sulawesi, Maluku and the Lesser Sunda Islands); neither highlight means the whole country is that island system, and no Wallacea outline is drawn. Ecuador is highlighted to locate the Galápagos archipelago west of mainland Ecuador; the archipelago itself is not pinpointed at this scale.",
      "dataSource": "Natural Earth 110m Admin 0 Countries basemap; island systems as described in MacDonald (2025) and Kier et al. (2009) in the unit sources. Ecuador locates the Galápagos and Indonesia locates Wallacea; no archipelago outline is drawn.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases as cited in the unit sources.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no richness totals encoded. Richness comparisons must state taxon, area basis and survey effort. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks. Locator assignment: Galápagos — Ecuador (islands west of mainland Ecuador); Madagascar — Madagascar; New Zealand — New Zealand; Wallacea — Indonesia (Sulawesi, Maluku and Lesser Sunda Islands only, not Indonesia as a whole); other highlighted island systems — Philippines, Papua New Guinea, Japan, Cuba, Sri Lanka, United Kingdom.",
+     "classBreaks": "No class breaks. Locator assignment: Galápagos — Ecuador (islands west of mainland Ecuador); Madagascar — Madagascar; New Zealand — New Zealand; Wallacea — Indonesia (Sulawesi, Maluku and Lesser Sunda Islands only, not Indonesia as a whole); other highlighted island systems — Philippines, Papua New Guinea, Sri Lanka, United Kingdom.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
@@ -2989,12 +2989,10 @@
       "Indonesia",
       "Philippines",
       "Papua New Guinea",
-      "Japan",
-      "Cuba",
       "Sri Lanka",
       "United Kingdom"
      ],
-     "altText": "Great island systems: Galápagos, Madagascar, New Zealand, Wallacea. Area, isolation, age and connection history differ across island systems, and so do richness and endemism. Ecuador is highlighted to locate the Galápagos and Indonesia to locate Wallacea (Sulawesi, Maluku and the Lesser Sunda Islands); neither highlight means the whole country is that island system, and no Wallacea outline is drawn. Highlighted: Ecuador, Madagascar, New Zealand, Indonesia, Philippines, Papua New Guinea, Japan, Cuba, Sri Lanka, United Kingdom.",
+     "altText": "Great island systems: Galápagos, Madagascar, New Zealand, Wallacea. Area, isolation, age and connection history differ across island systems, and so do richness and endemism. Ecuador is highlighted to locate the Galápagos and Indonesia to locate Wallacea (Sulawesi, Maluku and the Lesser Sunda Islands); neither highlight means the whole country is that island system, and no Wallacea outline is drawn. Highlighted: Ecuador, Madagascar, New Zealand, Indonesia, Philippines, Papua New Guinea, Sri Lanka, United Kingdom. Ecuador is highlighted to locate the Galápagos archipelago west of mainland Ecuador; the archipelago itself is not pinpointed at this scale.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -3179,10 +3177,10 @@
     {
      "question": "The Wallacean faunal break is sharp because the straits:",
      "options": [
-      "Froze during every glacial maximum",
+      "Froze across the straits at glacial maxima",
       "Were crossed by a land bridge recently",
       "Stayed deep water through low sea levels",
-      "Contain no currents in any season"
+      "Contain currents too weak for dispersal"
      ],
      "answerIndex": 2,
      "explanation": "Deep straits persisted, filtering dispersal by taxon.",
@@ -3309,7 +3307,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "synthesis",
@@ -3544,7 +3542,7 @@
      "kind": "locator",
      "claim": "Poleward and upslope shifts, and pathway-driven invasions, occur on every inhabited continent. Highlights are locators only; extents are not drawn.",
      "dataSource": "Natural Earth 110m basemap; cases from Chen et al. 2011 and IPBES 2023",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases: synthesis from cited assessments.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; shift rates quoted in text are meta-analytic medians, not per-country values encoded in colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -3696,20 +3694,20 @@
     {
      "question": "Chen et al. (2011) estimated a median poleward shift of 16.9 km per decade across studies. A median across studies implies that:",
      "options": [
-      "Most species shifted close to 16.9 km per decade",
-      "Marine and terrestrial species shifted at the same median rate",
-      "Shifts accelerated by 16.9 km in each successive decade",
-      "Half of studied shifts were faster and half slower, with wide variation"
+      "Half of studied shifts were faster and half slower, with wide variation",
+      "The central ordered shift; variation needs the spread, not the median",
+      "The mean shift, pulled upward by the fastest-moving species",
+      "The shift exceeded by the fastest quarter of studied species"
      ],
-     "answerIndex": 3,
-     "explanation": "A meta-analytic median summarises a wide distribution of shift rates; it is not a rate every species followed.",
+     "answerIndex": 1,
+     "explanation": "A median is the central ordered value: about half of observations lie at or below it and half at or above it. It says nothing by itself about how wide the variation is; that needs the spread.",
      "claimRef": "species-distributions-range-shifts-invasives:measured-range-shifts-under-warming",
      "sourceRefs": [
       "chen-2011"
      ]
     },
     {
-     "question": "Climate velocity is highest, requiring longest moves per degree, on:",
+     "question": "Holding the local warming rate constant, the distance a species must move per degree of warming is longest where:",
      "options": [
       "Flat lowlands such as large river basins",
       "High plateaus near the equator only",
@@ -3717,7 +3715,7 @@
       "Coasts with strong maritime moderation"
      ],
      "answerIndex": 0,
-     "explanation": "Flat terrain means isotherms move far horizontally per degree.",
+     "explanation": "Distance per degree depends on the spatial climate gradient: shallow gradients require longer moves per degree. Climate velocity in distance per year also depends on how fast the local climate is warming.",
      "claimRef": "species-distributions-range-shifts-invasives:measured-range-shifts-under-warming",
      "sourceRefs": [
       "chen-2011",
@@ -3859,7 +3857,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -4048,7 +4046,7 @@
     },
     {
      "term": "Serotiny",
-     "definition": "Retention of seeds in closed cones or fruits released by fire heat.",
+     "definition": "Retention of seeds in closed cones or fruits, released after fire (heat-triggered opening is the common case taught here; release can also follow drying after the parent dies).",
      "sourceRefs": [
       "macdonald-2025"
      ]
@@ -4089,7 +4087,7 @@
      "kind": "locator",
      "claim": "Highlighted countries locate frequent savanna fire, infrequent boreal crown fire and rare rainforest fire regimes, which are different regimes, not one hazard; no regime polygons or country shading are drawn.",
      "dataSource": "NASA MODIS MCD64A1 Collection 6.1 monthly burned area (500 m) used qualitatively by fire regime, with no burned-area period charted, with regime synthesis from Bowman et al. (2009); shown on the Natural Earth 110m Admin 0 basemap. Country highlights are locators; no burned-area totals are encoded",
-     "license": "NASA Earth science data (MCD64A1) with product citation, no restrictions on use; regime synthesis original. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "NASA Earth science data (MCD64A1) with product citation, no restrictions on use; regime synthesis original. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Fire data: NASA MODIS MCD64A1 via LP DAAC, cited by product. Regime synthesis from Bowman et al. (2009).",
      "projection": "Equal Earth (EPSG:8857), an equal-area projection; area comparisons are valid, shapes are compromise",
      "normalization": "Categorical regime map; burned-area totals are not encoded. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -4176,7 +4174,7 @@
     },
     {
      "front": "What does Serotiny mean?",
-     "back": "Retention of seeds in closed cones or fruits released by fire heat.",
+     "back": "Retention of seeds in closed cones or fruits, released after fire (heat-triggered opening is the common case taught here; release can also follow drying after the parent dies).",
      "sourceRefs": [
       "macdonald-2025"
      ]
@@ -4259,10 +4257,10 @@
     {
      "question": "In arid Australia, fire is most often limited by:",
      "options": [
-      "Ignition, since lightning is absent",
-      "Lack of any flammable species",
+      "Ignition, since lightning is rare in the dry season",
+      "A shortage of flammable grass species",
       "Fuel amount and continuity after rain",
-      "Excess humidity in every season"
+      "Humidity staying high through the dry season"
      ],
      "answerIndex": 2,
      "explanation": "Wet years grow the grass that later carries fire.",
@@ -4397,7 +4395,7 @@
     {
      "id": "nasa-modis",
      "citation": "NASA Earth Science Division, MODIS and VIIRS fire and land products: MODIS active fire (nominal 1 km, from 2000), VIIRS active fire including the nominal 375 m product (from 2012), MODIS burned area MCD64A1 (500 m) and MODIS land cover MCD12Q1.",
-     "locator": "land cover and burned area at 500 m; MCD64A1 Collection 6.1 burned-area product",
+     "locator": "MODIS active fire (nominal 1 km, from 2000), VIIRS active fire including the nominal 375 m product and coarser VIIRS products (from 2012), MODIS burned area MCD64A1 Collection 6.1 (500 m) and MODIS land cover MCD12Q1; Landsat and Sentinel records are separate, finer and differently dated",
      "vintage": "MCD64A1 Collection 6.1 burned-area product"
     },
     {
@@ -4410,7 +4408,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -4482,7 +4480,7 @@
        "heading": "People: suppression, prescribed fire and Indigenous burning",
        "bullets": [
         "Suppression can worsen the fires it prevents",
-        "Serotiny: Retention of seeds in closed cones or fruits released by fire heat."
+        "Serotiny: Retention of seeds in closed cones or fruits, released after fire (heat-triggered opening is the common case taught here; release can also follow drying after the parent dies)."
        ],
        "mapRef": "burned-area-decline"
       },
