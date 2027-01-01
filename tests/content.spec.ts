@@ -284,7 +284,7 @@ test("lecture copy carries no stale batch or hardcoded tier claims", () => {
 		"docs/study.md",
 		"src/components/Study/ReliabilitySection.tsx",
 		"src/components/Study/LeadershipSection.tsx",
-		"src/lib/study/reliability/content.ts",
+		"content/study/reliability/content.ts",
 		"src/lib/study/sections.ts",
 	];
 	for (const file of files) {

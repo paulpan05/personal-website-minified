@@ -191,9 +191,8 @@ test("runtime code never imports curriculum authoring", () => {
 		// exercise registry (judge route), rubric-scoring only via
 		// the rubric registry (state handler).
 		if (
-			/exercises-server/.test(text) &&
-			!file.endsWith("src/lib/study/exercise-registry.ts") &&
-			!file.endsWith("src/lib/study/content-data.ts")
+			/from\s+['"][^'"]*exercises-server['"]/.test(text) &&
+			!file.endsWith("src/lib/study/exercise-registry.ts")
 		) {
 			offenders.push(`${file} (exercises-server import)`);
 		}
