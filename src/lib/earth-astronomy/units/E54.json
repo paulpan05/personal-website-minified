@@ -4,7 +4,7 @@
  "title": "Groundwater chemistry, contaminant transport",
  "half": "earth",
  "sectionId": "earth-f",
- "sectionTitle": "F. Hydrology, groundwater, cryosphere",
+ "sectionTitle": "Hydrology, groundwater, cryosphere",
  "prereqs": [
   "E39",
   "E52"
@@ -300,14 +300,16 @@
    "title": "Plume in cross-section",
    "kind": "cross-section",
    "spec": "Cross-section 0-600 m horizontal, 0-40 m depth, water table at 8 m: source at x=50 m, plume core elongating downgradient to 450 m with concentration contours 1000, 100, 10 micrograms per litre, clay lens at 20-28 m depth with diffusion halo, monitoring wells screened at two depths.",
-   "alt": "Plumes are three-dimensional; screen depth decides whether a well sees contamination."
+   "caption": "Plumes are three-dimensional; screen depth decides whether a well sees contamination.",
+   "alt": "Schematic cross-section figure — Plume in cross-section: Plumes are three-dimensional; screen depth decides whether a well sees contamination."
   },
   {
    "id": "d2",
    "title": "Breakthrough curves with retardation",
    "kind": "plot",
    "spec": "Time 0-60 years x-axis, relative concentration 0-1 y-axis: conservative tracer breakthrough peaking near year 10, retarded solute with retardation factor 4 peaking near year 40 (four times later) with lower broader peak, long tail from matrix diffusion dashed.",
-   "alt": "Sorption delays and spreads arrival; back-diffusion stretches the tail."
+   "caption": "Sorption delays and spreads arrival; back-diffusion stretches the tail.",
+   "alt": "Schematic plot figure — Breakthrough curves with retardation: Sorption delays and spreads arrival; back-diffusion stretches the tail."
   }
  ],
  "code": {

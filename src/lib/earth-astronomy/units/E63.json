@@ -313,21 +313,23 @@
    "title": "Sea-surface slope and geostrophic flow",
    "kind": "cross-section",
    "spec": "Computed cross-section: x-axis distance across current 0-200 km, y-axis depth 0-1000 m downward; sea-surface height line falling 1.0 m from south (left, warm) to north (right, cold) using eta(x)=0.5*tanh((100-x)/30) metres; schematic isotherms (20, 15, 10, 5 degrees Celsius) sloping upward toward cold side; arrows into page sized by geostrophic speed from thermal wind, peak about 1.6 m/s at surface core, from (g/f)|d-eta/dx| with f=1.0e-4 per second. Label high water on right of flow for Northern Hemisphere eastward current.",
-   "alt": "Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope."
+   "caption": "Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic cross-section figure \u2014 Sea-surface slope and geostrophic flow: Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope."
   },
   {
    "id": "d2",
    "title": "Dynamic height map of a gyre",
    "kind": "map",
    "spec": "Map schematic 20-45N, 80-40W equirectangular with scale bar and north arrow: dynamic-height contours 0-1.2 m at 0.1 m interval forming closed clockwise gyre, contours tightly packed along western boundary indicating swift Gulf Stream, sparse in interior; annotate contour spacing inversely proportional to speed.",
-   "alt": "Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow."
+   "caption": "Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic map figure \u2014 Dynamic height map of a gyre: Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow."
   }
  ],
  "code": {
   "language": "python",
   "title": "Geostrophic speed from sea-surface slope",
   "code": "g=9.81\nf=1.0e-4\ndeta=0.5      # m\n# slope over 100 km\ndx=100e3      # m\nv=g/f*deta/dx\nprint(f'Surface geostrophic speed = {v:.2f} m/s')",
-  "explanation": "Applies v = (g/f) times height gradient for the pinned slope."
+  "explanation": "Applies v = (g/f) times height gradient for the given slope."
  },
  "practice": {
   "title": "Geostrophic speed from height slope",

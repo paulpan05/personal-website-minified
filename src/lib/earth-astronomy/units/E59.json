@@ -4,7 +4,7 @@
  "title": "Ocean basins, margins, marine sediments",
  "half": "earth",
  "sectionId": "earth-g",
- "sectionTitle": "G. Oceanography",
+ "sectionTitle": "Oceanography",
  "prereqs": [
   "E22",
   "E24"
@@ -304,20 +304,22 @@
    "title": "Basin cross-section, passive to active margin",
    "kind": "cross-section",
    "spec": "Cross-section 0-6000 km horizontal, depth 0-10 km vertical exaggerated: passive margin shelf-slope-rise with sediment wedge left, abyssal plain 5 km, mid-ocean ridge 2.5 km centre, trench 8 km and volcanic arc right; age labels increasing from ridge; scale and vertical exaggeration stated.",
-   "alt": "One transect shows ridge creation, margin types, and trench consumption."
+   "caption": "One transect shows ridge creation, margin types, and trench consumption.",
+   "alt": "Schematic cross-section figure \u2014 Basin cross-section, passive to active margin: One transect shows ridge creation, margin types, and trench consumption."
   },
   {
    "id": "d2",
    "title": "Sediment type map logic",
    "kind": "map",
    "spec": "World ocean schematic map with legend: terrigenous near margins and big river fans, calcareous ooze in warm shallow-deep basins above compensation depth, siliceous ooze Southern Ocean and equatorial Pacific, red clay deepest Pacific; north arrow, scale bar, projection named.",
-   "alt": "Sediment type maps source, productivity, and dissolution together."
+   "caption": "Sediment type maps source, productivity, and dissolution together. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic map figure \u2014 Sediment type map logic: Sediment type maps source, productivity, and dissolution together."
   }
  ],
  "code": null,
  "practice": {
   "title": "Interpret a margin transect",
-  "prompt": "A transect shows: wide shelf 180 km, slope, thick sediment wedge, abyssal plain at 5,200 m, then crust age increasing toward a trench 3,000 km away with a volcanic arc behind it. Identify margin type at each end, predict dominant sediment near each margin and on the abyssal plain, and explain the age pattern. Use the pinned depths and distances given.",
+  "prompt": "A transect shows: wide shelf 180 km, slope, thick sediment wedge, abyssal plain at 5,200 m, then crust age increasing toward a trench 3,000 km away with a volcanic arc behind it. Identify margin type at each end, predict dominant sediment near each margin and on the abyssal plain, and explain the age pattern. Use the given depths and distances given.",
   "checker": {
    "type": "rubric"
   },

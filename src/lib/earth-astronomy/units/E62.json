@@ -314,14 +314,16 @@
    "title": "Ekman spiral and net transport",
    "kind": "profile",
    "spec": "Computed classical Ekman spiral for eastward wind stress in the Northern Hemisphere: depth 0-80 m downward; current speed 0.3*exp(-z/25) m/s with z in metres, direction rotating clockwise (rightward) from 45 degrees right of the wind at the surface by a further z/25 radians. Plot hodograph (eastward vs northward velocity components, m/s) plus arrow for depth-integrated transport 90 degrees right of the wind (southward for eastward stress).",
-   "alt": "Current rotates and weakens with depth, while net transport points ninety degrees to the wind."
+   "caption": "Current rotates and weakens with depth, while net transport points ninety degrees to the wind.",
+   "alt": "Schematic profile figure \u2014 Ekman spiral and net transport: Current rotates and weakens with depth, while net transport points ninety degrees to the wind."
   },
   {
    "id": "d2",
    "title": "Subtropical gyre schematic map",
    "kind": "map",
    "spec": "Map schematic, North Pacific-like basin 120E-120W, 0-60N, equirectangular with scale bar and north arrow: trade-wind arrows near 15N pointing west, westerlies near 45N pointing east, Ekman transport arrows converging near 30N, sea-surface height contours 0-1 m mound centred 30N, clockwise geostrophic arrows, narrow intense western boundary current on west side labelled 30 Sv.",
-   "alt": "Schematic map: converging Ekman transport builds a sea-surface mound; geostrophic flow circulates around it, returning in a western boundary current."
+   "caption": "Schematic map: converging Ekman transport builds a sea-surface mound; geostrophic flow circulates around it, returning in a western boundary current. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic map figure \u2014 Subtropical gyre schematic map: Schematic map: converging Ekman transport builds a sea-surface mound; geostrophic flow circulates around it, returning in a western boundary current."
   }
  ],
  "code": {

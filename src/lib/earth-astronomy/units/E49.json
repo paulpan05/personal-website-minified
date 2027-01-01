@@ -4,7 +4,7 @@
  "title": "Hydrologic cycle, watershed water balance",
  "half": "earth",
  "sectionId": "earth-f",
- "sectionTitle": "F. Hydrology, groundwater, cryosphere",
+ "sectionTitle": "Hydrology, groundwater, cryosphere",
  "prereqs": [
   "E01",
   "E03"
@@ -303,14 +303,16 @@
    "title": "Watershed budget bars",
    "kind": "budget",
    "spec": "Grouped bars in millimetres per year for two pinned basins: humid P=1100, ET=650, Q=430, storage change=+20; arid P=280, ET=265, Q=10, storage change=+5. Error bars at 5, 10, 5 percent on P, ET, Q. Linear axis 0-1200 mm/yr.",
-   "alt": "Humid basins split precipitation between air and stream; arid basins return nearly all of it to the air."
+   "caption": "Humid basins split precipitation between air and stream; arid basins return nearly all of it to the air.",
+   "alt": "Schematic budget figure — Watershed budget bars: Humid basins split precipitation between air and stream; arid basins return nearly all of it to the air."
   },
   {
    "id": "d2",
    "title": "Residence-time ladder",
    "kind": "plot",
    "spec": "Log-scale horizontal bars, residence time in days: atmosphere 9, rivers 16, soil moisture 60, lakes 17 years, groundwater 300 years, ocean 3200 years, ice sheets 10000 years. Log axis declared, days from 1 to 10^7.",
-   "alt": "Fast stores respond to weather; slow stores buffer drought and carry long memory."
+   "caption": "Fast stores respond to weather; slow stores buffer drought and carry long memory.",
+   "alt": "Schematic plot figure — Residence-time ladder: Fast stores respond to weather; slow stores buffer drought and carry long memory."
   }
  ],
  "code": {

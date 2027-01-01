@@ -4,7 +4,7 @@
  "title": "Fossil record, evolution evidence (Earth-history interface)",
  "half": "earth",
  "sectionId": "earth-d",
- "sectionTitle": "D. Earth history",
+ "sectionTitle": "Earth history",
  "prereqs": [
   "E04",
   "E08"
@@ -299,14 +299,16 @@
    "title": "Range chart with truncation",
    "kind": "timeline",
    "spec": "Range chart, x-axis age Ma 500 to 0 (reversed). Illustrative schematic taxa (labelled schematic, not measured ranges), observed first-last Ma and occurrence count n: A 480-420, n=12; B 450-380, n=6; C 400-300, n=20; D 360-250, n=8; E 300-200, n=15; F 250-66, n=25; G 200-100, n=7; H 150-0, n=30; I 100-0, n=18; J 66-0, n=22. Pale extension each end = observed range/(n-1) Ma (heuristic, stated on figure). Mark two exceptional-deposit horizons at 508 Ma and 150 Ma.",
-   "alt": "Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension."
+   "caption": "Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic timeline figure \u2014 Range chart with truncation: Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension."
   },
   {
    "id": "d2",
    "title": "Rarefaction curves",
    "kind": "plot",
    "spec": "Rarefaction plot, x subsample occurrences 0-118, y expected taxa. Assemblage A counts [40,30,20,10,5,5,3,2,2,1] (N=118, 10 taxa); assemblage B counts [80,15,8,5,4,3,2,1] (N=118, 8 taxa). Compute E[S_n]=sum_i (1 - C(N-Ni,n)/C(N,n)). Checkpoints: n=10, A=4.77, B=3.42; n=30, A=7.24, B=5.66; n=50, A=8.45, B=6.73; n=80, A=9.44, B=7.53. Mark comparison at n=50.",
-   "alt": "Equal-effort comparison can reverse a raw-count diversity ranking."
+   "caption": "Equal-effort comparison can reverse a raw-count diversity ranking.",
+   "alt": "Schematic plot figure \u2014 Rarefaction curves: Equal-effort comparison can reverse a raw-count diversity ranking."
   }
  ],
  "practice": {

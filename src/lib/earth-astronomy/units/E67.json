@@ -9,7 +9,7 @@
   "E32",
   "E65"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "What makes tsunamis and storm surge so destructive at the coast, and how are they forecast differently?",
  "summary": "Tsunamis are long shallow-water waves from sudden seafloor displacement travelling at jet-like speeds in deep ocean and amplifying in shallow water. Storm surge is wind- and pressure-driven coastal setup, forecast with weather models, and both inundate through currents and duration, not just height.",
@@ -314,14 +314,16 @@
    "title": "Tsunami speed and shoaling",
    "kind": "profile",
    "spec": "Computed profile: x-axis distance to shore 0-1000 km, depth h(x)=10+3990*(x/1000)^2 metres (10 m at shore, 4000 m offshore); speed curve sqrt(g h) in m/s from 198 offshore to 10 at shore, wavelength for 20-minute period from 238 km to 12 km, height amplification (4000/h)^0.25 normalised to 0.5 m deep-ocean height, capped annotation at shore. Twin axes labelled, linear distance.",
-   "alt": "Tsunamis slow and compress as depth shoals, and height amplifies toward shore."
+   "caption": "Tsunamis slow and compress as depth shoals, and height amplifies toward shore.",
+   "alt": "Schematic profile figure \u2014 Tsunami speed and shoaling: Tsunamis slow and compress as depth shoals, and height amplifies toward shore."
   },
   {
    "id": "d2",
    "title": "Storm surge setup schematic",
    "kind": "cross-section",
    "spec": "Schematic coastal section: x-axis offshore distance 0-100 km, depth 50 m shelf to shoreline, illustrative sea-surface setup curve rising 0 m offshore to 4 m at coast (schematic values, not a named storm), wind arrows onshore, low-pressure centre marked, tide level dashed at 1 m, inundation extent over land elevation profile to 5 m; annotate inverted barometer contribution 0.5 m for 50 hPa deficit.",
-   "alt": "Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects."
+   "caption": "Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic cross-section figure \u2014 Storm surge setup schematic: Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects."
   }
  ],
  "code": {

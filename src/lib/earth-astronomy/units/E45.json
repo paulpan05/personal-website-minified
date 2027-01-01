@@ -4,7 +4,7 @@
  "title": "Karst, dissolution, caves",
  "half": "earth",
  "sectionId": "earth-e",
- "sectionTitle": "E. Surface processes and geomorphology",
+ "sectionTitle": "Surface processes and geomorphology",
  "prereqs": [
   "E16",
   "E39"
@@ -295,14 +295,16 @@
    "title": "Karst cross-section",
    "kind": "cross-section",
    "spec": "Section 0-2 km wide, 0-200 m depth, schematic: soil with high CO2 0-2 m, epikarst 2-15 m, sinkhole, vertical shaft to conduit at 80 m depth below water table at 60 m, spring at valley floor, drained cave passage at 40 m depth with stalactites/stalagmites. Arrows infiltration, conduit flow, degassing precipitation. Annotate saturation index along path: soil water SI=-1, conduit SI about -0.2, drip water in cave SI=+0.3 (illustrative values, labelled).",
-   "alt": "Schematic section: water dissolves where undersaturated along fractures and precipitates where it degasses in caves."
+   "caption": "Schematic section: water dissolves where undersaturated along fractures and precipitates where it degasses in caves. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic cross-section figure \u2014 Karst cross-section: Schematic section: water dissolves where undersaturated along fractures and precipitates where it degasses in caves."
   },
   {
    "id": "d2",
    "title": "Saturation index scale",
    "kind": "plot",
    "spec": "X saturation index -2 to +1, y schematic relative rate (arbitrary units, labelled schematic): dissolution rate rising left of SI=0, zero at SI=0, precipitation rising right of SI=0 with shallower slope. Mark pinned examples SI=-1 (IAP/K=0.1) and SI=+0.3 (IAP/K=2). Annotate kinetic inhibition caveat.",
-   "alt": "Schematic rate curve: the sign of saturation index predicts tendency; kinetics sets rate."
+   "caption": "Schematic rate curve: the sign of saturation index predicts tendency; kinetics sets rate. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Saturation index scale: Schematic rate curve: the sign of saturation index predicts tendency; kinetics sets rate."
   }
  ],
  "practice": {

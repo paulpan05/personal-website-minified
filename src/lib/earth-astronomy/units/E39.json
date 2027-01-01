@@ -4,7 +4,7 @@
  "title": "Weathering: chemical/physical breakdown kinetics",
  "half": "earth",
  "sectionId": "earth-e",
- "sectionTitle": "E. Surface processes and geomorphology",
+ "sectionTitle": "Surface processes and geomorphology",
  "prereqs": [
   "E09"
  ],
@@ -294,14 +294,16 @@
    "title": "Weathering profile and front",
    "kind": "profile",
    "spec": "Cross-section, depth 0-30 m vertical, horizontal 0-100 m, schematic layer boundaries: soil 0-1 m, saprolite with corestones along joints 1-12 m, fractured bedrock 12-20 m, fresh bedrock below 20 m. Arrows: infiltration down, solute export lateral, erosion stripping top, weathering front advancing down. Annotate thickness change = front advance minus erosion (rates in m/yr left as variables). Label schematic.",
-   "alt": "Schematic profile: thickness is a race between downward front advance and surface erosion."
+   "caption": "Schematic profile: thickness is a race between downward front advance and surface erosion. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic profile figure \u2014 Weathering profile and front: Schematic profile: thickness is a race between downward front advance and surface erosion."
   },
   {
    "id": "d2",
    "title": "Arrhenius rate scaling",
    "kind": "plot",
    "spec": "X temperature 0-40 C, y relative rate log scale, exp[-Ea/R*(1/T-1/298.15)], normalized at 25 C. Curves Ea=40, 60, 80 kJ/mol. Checkpoints at 5 C: 0.31, 0.18, 0.10; at 25 C: 1.00 each; at 35 C: 1.69, 2.19, 2.85. Mark 5 C and 25 C on the 60 kJ/mol curve (0.18 and 1, ratio about 5.7).",
-   "alt": "Warming multiplies silicate rates severalfold, with sensitivity set by activation energy."
+   "caption": "Warming multiplies silicate rates severalfold, with sensitivity set by activation energy.",
+   "alt": "Schematic plot figure \u2014 Arrhenius rate scaling: Warming multiplies silicate rates severalfold, with sensitivity set by activation energy."
   }
  ],
  "practice": {
