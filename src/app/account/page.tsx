@@ -11,6 +11,9 @@ import {
   geographyHomeHref,
   artHomeHref,
   faithtechHomeHref,
+  historyHomeHref,
+  literatureHomeHref,
+  physicsHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
 
@@ -56,7 +59,13 @@ export default async function Page() {
                     ? artHomeHref(host)
                     : surface === 'faithtech'
                       ? faithtechHomeHref(host)
-                    : '/'
+                      : surface === 'history'
+                        ? historyHomeHref(host)
+                        : surface === 'literature'
+                          ? literatureHomeHref(host)
+                          : surface === 'physics'
+                            ? physicsHomeHref(host)
+                            : '/'
       }
       backLabel={
         cooking
@@ -75,7 +84,13 @@ export default async function Page() {
                       ? 'Art'
                       : surface === 'faithtech'
                         ? 'Faith Tech'
-                      : 'Study'
+                        : surface === 'history'
+                          ? 'History'
+                          : surface === 'literature'
+                            ? 'Literature'
+                            : surface === 'physics'
+                              ? 'Physics'
+                              : 'Study'
       }
       mergePrompt={!cooking}
     >

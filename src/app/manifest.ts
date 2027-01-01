@@ -5,6 +5,13 @@ import {
   isArtHost,
   isCookingHost,
   isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isBiologyHost,
+  isLiteratureHost,
+  isFaithTechHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -28,7 +35,21 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
           ? 'Apologetics'
             : isArtHost(host)
               ? 'Art'
-              : isStudyHost(host)
+              : isGeographyHost(host)
+                ? 'Geography'
+                : isHistoryHost(host)
+                  ? 'History'
+                  : isMathHost(host)
+                    ? 'Math'
+                    : isBiologyHost(host)
+                      ? 'Biology'
+                      : isLiteratureHost(host)
+                        ? 'Literature'
+                        : isFaithTechHost(host)
+                          ? 'Faith Tech'
+                          : isPhysicsHost(host)
+                            ? 'Physics'
+                            : isStudyHost(host)
             ? 'Study Hub'
             : isTravelHost(host)
               ? 'Travel'
