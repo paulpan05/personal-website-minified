@@ -73,7 +73,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Four errors recur. First, the topic masquerading as a question, so any evidence feels relevant. Second, convenience cases described afterwards as if they were chosen to represent a region or a population. Third, comparison by juxtaposition: two place descriptions side by side with no shared dimensions, leaving the reader to invent the argument. Fourth, method mixing as decoration, where a handful of quotations illustrates a map whose categories were never examined with the people mapped. A fifth, subtler error is designing only for the expected answer: no deviant case, no exit interviews, no indicator that could disappoint. Each error is preventable on paper, before money and trust are spent in the field, which is why design is taught before technique.",
+     "body": "Five errors recur. First, the topic masquerading as a question, so any evidence feels relevant. Second, convenience cases described afterwards as if they were chosen to represent a region or a population. Third, comparison by juxtaposition: two place descriptions side by side with no shared dimensions, leaving the reader to invent the argument. Fourth, method mixing as decoration, where a handful of quotations illustrates a map whose categories were never examined with the people mapped. A fifth, subtler error is designing only for the expected answer: no deviant case, no exit interviews, no indicator that could disappoint. Each error is preventable on paper, before money and trust are spent in the field, which is why design is taught before technique.",
      "sourceRefs": [
       "clifford-2016",
       "gerring-2004"
@@ -99,7 +99,8 @@
      "term": "Case selection",
      "definition": "The explicit rule by which cases are chosen, such as typical, deviant, most-similar, or most-different.",
      "sourceRefs": [
-      "gerring-2004"
+      "gerring-2004",
+      "clifford-2016"
      ]
     },
     {
@@ -113,7 +114,9 @@
      "term": "Most-similar comparison",
      "definition": "Comparing cases alike on many dimensions so that a differing outcome points toward the dimensions that differ.",
      "sourceRefs": [
-      "flyvbjerg-2006"
+      "gerring-2004",
+      "flyvbjerg-2006",
+      "clifford-2016"
      ]
     },
     {
@@ -145,13 +148,13 @@
      "id": "design-cases-locator",
      "title": "Design case settings",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "None; highlight only",
-     "claim": "Deliberate case choice and comparison are illustrated with flood, transit, market, and clinic cases across four continents. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "claim": "Deliberate case choice and comparison are illustrated with flood, transit, market, and clinic cases across three continents (Asia, Africa and South America). Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "highlightRegions": [
       "Bangladesh",
       "Mozambique",
@@ -160,12 +163,12 @@
       "Kenya"
      ],
      "sourceRef": "natural-earth",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Design case settings. Highlighted: Bangladesh, Mozambique, Ghana, Peru, Kenya. Deliberate case choice and comparison are illustrated with flood, transit, market, and clinic cases across four continents. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Design case settings. Highlighted: Bangladesh, Mozambique, Ghana, Peru, Kenya. Deliberate case choice and comparison are illustrated with flood, transit, market, and clinic cases across three continents (Asia, Africa and South America). Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -173,7 +176,7 @@
      "title": "Three mixed-methods sequences compared",
      "kind": "diagram",
      "dataSource": "Original diagram of the elements described in the text; no boundary or measured data are plotted",
-     "license": "Original teaching values/diagram — no third-party data reproduced; sequence designs after Creswell and Plano Clark (2018) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; sequence designs after Creswell and Plano Clark (2018); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; sequence designs after Creswell and Plano Clark (2018).",
      "projection": "Not applicable: diagram",
      "normalization": "Not applicable: counts of protocol or design elements, no rates mapped",
@@ -198,7 +201,7 @@
      ],
      "chartNote": "Stage counts are definitional, from the sequence descriptions in the study text; these are counts of stages, not measured data. Shown as a flow of named stages in order, not as bars: the count alone does not show which strand comes first.",
      "sourceRef": "creswell-plano-clark-2018",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "johnson-onwuegbuzie-2004",
       "creswell-plano-clark-2018"
@@ -285,17 +288,16 @@
     {
      "question": "Which statement is an answerable research question rather than a topic?",
      "options": [
-      "Flooding and livelihoods in coastal Bangladesh",
-      "Market access and rural development in the Andes region",
-      "Why did two exposed Dhaka settlements differ in income recovery after one flood season?",
-      "The geography of informal transit in West African cities"
+      "How do flood-prone households in coastal Bangladesh describe livelihood recovery?",
+      "Which market towns gained most from the new Andean road corridor?",
+      "Why did two exposed Dhaka settlements differ in income recovery after one flood?",
+      "How do informal transit operators in West African cities set their fares?"
      ],
      "answerIndex": 2,
-     "explanation": "It states an outcome, a comparison, a place, and a period, so evidence can bear on it.",
+     "explanation": "It states an outcome, a comparison, a place, and a period, so evidence can bear on it; the others name a topic or a single descriptive quantity without the comparison the design must decide.",
      "claimRef": "research-design-questions-cases-mixed-methods:from-topic-to-answerable-question",
      "sourceRefs": [
-      "clifford-2016",
-      "creswell-plano-clark-2018"
+      "clifford-2016"
      ]
     },
     {
@@ -310,24 +312,23 @@
      "explanation": "Selection by access restricts every conclusion; describing it as representative hides that restriction.",
      "claimRef": "research-design-questions-cases-mixed-methods:cases-are-chosen-not-found",
      "sourceRefs": [
-      "gerring-2004",
-      "creswell-plano-clark-2018"
+      "gerring-2004"
      ]
     },
     {
      "question": "Two coastal settlements share hazard exposure and income levels but differ in tenure security and recovery speed. This pairing is best described as:",
      "options": [
       "A most-different comparison across unlike national contexts",
-      "A deviant case chosen because it breaks every known pattern",
-      "A most-similar comparison isolating the dimensions that differ",
+      "A deviant case chosen because it breaks the expected pattern",
+      "A most-similar comparison examining a possible explanation",
       "A typical case chosen to stand for coastal settlements"
      ],
      "answerIndex": 2,
-     "explanation": "Much is held similar so the differing outcome points toward tenure and related differing dimensions.",
-     "claimRef": "research-design-questions-cases-mixed-methods:comparison-without-pretending-places-are-identical",
+     "explanation": "Much is held similar so the differing outcome can be examined against tenure and related differing dimensions under matched conditions; matching two attributes does not isolate tenure causally.",
+     "claimRef": "research-design-questions-cases-mixed-methods:cases-are-chosen-not-found",
      "sourceRefs": [
-      "flyvbjerg-2006",
-      "creswell-plano-clark-2018"
+      "gerring-2004",
+      "clifford-2016"
      ]
     },
     {
@@ -344,16 +345,15 @@
      "sourceRefs": [
       "johnson-onwuegbuzie-2004",
       "creswell-plano-clark-2018"
-     ],
-     "mapRef": "design-sequence-diagram"
+     ]
     },
     {
      "question": "Clinic-use rates are mapped across counties, then interviews probe why use drops in particular places. This sequence is:",
      "options": [
-      "Convergent, because both strands must run at the same time",
-      "Explanatory, because a known pattern is followed by probing reasons",
-      "Invalid, because maps and interviews cannot be combined",
-      "Exploratory, because interviews always come before counting"
+      "Convergent, because both strands run in the same phase",
+      "Explanatory, because a known pattern is probed for reasons",
+      "Exploratory, because interviews generate the survey categories",
+      "Embedded, because one strand is nested inside the other design"
      ],
      "answerIndex": 1,
      "explanation": "A measured pattern first, with listening used to explain it, is the explanatory sequence.",
@@ -375,31 +375,29 @@
      "explanation": "Exit and failure cases create a planned encounter with disconfirming evidence.",
      "claimRef": "research-design-questions-cases-mixed-methods:designing-against-your-own-hopes",
      "sourceRefs": [
-      "clifford-2016",
-      "creswell-plano-clark-2018"
+      "clifford-2016"
      ]
     },
     {
      "question": "In Gerring's account, intensive study of one case is partly aimed at:",
      "options": [
-      "Proving that general classes of places do not really exist",
-      "Replacing all wider comparison with a single detailed description",
-      "Avoiding any statement of why the case was selected",
+      "Estimating how common a pattern is across a wider population",
+      "Replacing wider comparison with a single detailed description",
+      "Testing whether a mechanism operates in a chosen setting",
       "Learning about a wider class of cases to which it belongs"
      ],
      "answerIndex": 3,
-     "explanation": "A case is studied in depth partly to learn about the wider class it instances, which is why selection reasons matter.",
+     "explanation": "A case is studied in depth partly to learn about the wider class it instances, which is why selection reasons matter; estimating prevalence needs a different design.",
      "claimRef": "research-design-questions-cases-mixed-methods:cases-are-chosen-not-found",
      "sourceRefs": [
-      "gerring-2004",
-      "creswell-plano-clark-2018"
+      "gerring-2004"
      ]
     },
     {
      "question": "A report describes Accra and Lima transit in separate vocabularies with no shared dimensions. The comparison error is:",
      "options": [
       "Choosing cities on different continents for a single study",
-      "Using two cities when one city would always be sufficient",
+      "Comparing two cities where one case would carry the argument",
       "Juxtaposition without shared dimensions for the reader to compare",
       "Including informal transit alongside formal bus services"
      ],
@@ -407,8 +405,7 @@
      "explanation": "Side-by-side description without shared dimensions leaves the argument to be invented by the reader.",
      "claimRef": "research-design-questions-cases-mixed-methods:common-errors",
      "sourceRefs": [
-      "clifford-2016",
-      "creswell-plano-clark-2018"
+      "clifford-2016"
      ]
     }
    ],
@@ -480,7 +477,7 @@
     {
      "id": "gerring-2004",
      "citation": "Gerring, J. (2004) What is a case study and what is it good for? American Political Science Review, 98(2), 341-354.",
-     "locator": "Whole article: case definition, case selection and most-similar / most-different comparison logic"
+     "locator": "Whole article: case definition and the value of intensive single-case study for learning about a wider class; specific case-selection typologies such as most-similar designs are taught here from Clifford et al. Ch. 33, not located to Gerring in this record"
     },
     {
      "id": "flyvbjerg-2006",
@@ -495,13 +492,13 @@
     {
      "id": "creswell-plano-clark-2018",
      "citation": "Creswell, J. W. and Plano Clark, V. L. (2018). Designing and Conducting Mixed Methods Research, 3rd ed. SAGE.",
-     "locator": "Ch. 4 Core Mixed Methods Designs: convergent, explanatory sequential and exploratory sequential"
+     "locator": "Ch. 3 Core Mixed Methods Designs: convergent, explanatory sequential and exploratory sequential"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -626,7 +623,7 @@
       {
        "heading": "Common errors",
        "bullets": [
-        "Four errors recur.",
+        "Five errors recur.",
         "First, the topic masquerading as a question, so any evidence feels relevant.",
         "Second, convenience cases described afterwards as if they were chosen to represent a region or a population."
        ]
@@ -665,7 +662,7 @@
     "Peru",
     "Kenya"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "fieldwork-observation-transects-gps-photo",
@@ -797,12 +794,12 @@
      "id": "fieldwork-cases-locator",
      "title": "Fieldwork case settings",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), contested-status polygons from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas, version 5.1.1, drawn dashed and hatched, and small island states such as Kiribati shown by a labelled point marker positioned from 1:10m geometry, following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; field sites and transects are not plotted.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; field sites and transects are not plotted.",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "None; highlight only",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Observation, transect, GPS, and photo methods are illustrated across African, Asian, and Pacific field settings. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "highlightRegions": [
       "Kenya",
@@ -814,20 +811,20 @@
       "Ghana"
      ],
      "sourceRef": "natural-earth",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "clifford-2016"
      ],
      "altText": "Fieldwork case settings. Highlighted: Kenya, Nepal, Tanzania, Bangladesh, Indonesia, Kiribati, Ghana. Observation, transect, GPS, and photo methods are illustrated across African, Asian, and Pacific field settings. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated. Kiribati is shown with a point marker and inset and named in the caption, because its land polygons are near-invisible at world scale."
+     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated. Kiribati is shown with a point marker at approximately 1.4° N, 173.0° E (Tarawa) and an inset, and named in the caption, because its land polygons may not be visible at world scale."
     },
     {
      "id": "fieldwork-protocol-diagram",
      "title": "Elements of a fieldwork protocol",
      "kind": "diagram",
      "dataSource": "Original diagram of the elements described in the text; no boundary or measured data are plotted",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Clifford et al. (2016) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Clifford et al. (2016); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Clifford et al. (2016).",
      "projection": "Not applicable: diagram",
      "normalization": "Not applicable: counts of protocol or design elements, no rates mapped",
@@ -867,7 +864,7 @@
      ],
      "chartNote": "Element counts are definitional, from the protocol description in the study text; not measured data. Shown as a checklist of named elements, not as bars: each entry marks presence of one element, not a magnitude.",
      "sourceRef": "clifford-2016",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "clifford-2016"
      ],
@@ -951,13 +948,13 @@
     {
      "question": "Counting water collectors by hour and container size on matched weekdays is stronger than open-ended wandering mainly because:",
      "options": [
-      "Wandering observers inevitably record nothing of any value",
+      "Open-ended wandering captures meanings a protocol would miss",
       "The protocol makes records comparable across days and observers",
-      "Container size is the single best measure of water access",
-      "Counts are always more truthful than any written description of place"
+      "Container size is a direct measure of household water access",
+      "Written description captures context that counts leave out"
      ],
      "answerIndex": 1,
-     "explanation": "A pre-set protocol yields comparable records; unstructured impressions cannot be checked against each other.",
+     "explanation": "A pre-set protocol yields comparable records across days and observers; wandering and description capture meaning and context, but their records cannot be checked against each other in the same way.",
      "claimRef": "fieldwork-observation-transects-gps-photo:observation-with-a-protocol-not-just-eyes",
      "sourceRefs": [
       "clifford-2016"
@@ -968,7 +965,7 @@
      "options": [
       "Household income without asking any direct questions",
       "Vegetation change along a fixed line across a hillside",
-      "The exact boundaries of administrative districts on the ground",
+      "The exact boundaries of administrative districts as walked",
       "How place is experienced while moving through daily routines"
      ],
      "answerIndex": 3,
@@ -981,10 +978,10 @@
     {
      "question": "A transect along a main road is read as showing how services decline with distance from that road. The design problem is:",
      "options": [
-      "Roads are too linear to support any form of spatial observation",
+      "Roads concentrate services, so the line oversamples them",
       "The line follows accessibility instead of crossing the gradient claimed",
-      "Transects can only be used in rural landscapes, never in settlements",
-      "Services cannot be recorded by an observer walking on foot"
+      "Transects in settlements need shorter sampling intervals",
+      "Services along roads change faster than services elsewhere"
      ],
      "answerIndex": 1,
      "explanation": "Placement decides the pattern that can appear; a line along the road cannot test decline away from it.",
@@ -996,9 +993,9 @@
     {
      "question": "A GPS track through dense settlement lanes shows coordinates to seven decimal places. The correct reading is:",
      "options": [
-      "The track can be published at full precision without any care",
-      "Decimal places prove the device was professionally surveyed",
-      "Accuracy is guaranteed by many decimal places",
+      "The track is accurate enough to publish at full precision",
+      "Decimal places indicate a professionally surveyed device",
+      "Accuracy improves as more decimal places are recorded",
       "Display precision is high, but true accuracy may still be poor"
      ],
      "answerIndex": 3,
@@ -1028,11 +1025,11 @@
      "options": [
       "Merged with inference so the note reads as one smooth account",
       "Written inside quotation marks to preserve its exact wording",
-      "Labelled as paraphrase, since only recorded speech is quotation",
-      "Deleted, because remembered speech has no evidential value"
+      "Labelled as paraphrase, unlike recorded or contemporaneously noted speech",
+      "Kept separate from inference and marked as reconstructed wording"
      ],
      "answerIndex": 2,
-     "explanation": "Quotation is reserved for speech recorded or written at the time; reconstruction is paraphrase.",
+     "explanation": "Quotation is reserved for speech recorded or written down at the time; reconstruction from memory is paraphrase, however carefully it is labelled and separated from inference.",
      "claimRef": "fieldwork-observation-transects-gps-photo:field-notes-that-survive-memory",
      "sourceRefs": [
       "clifford-2016"
@@ -1056,12 +1053,12 @@
     {
      "question": "Recording only the busiest market hour and the most welcoming household illustrates which error?",
      "options": [
-      "Generalising locations that could identify vulnerable people",
+      "Sampling the photogenic and accessible instead of the ordinary",
       "Using a protocol that is too detailed for field conditions",
       "Writing notes on the same day rather than from later memory",
-      "Sampling the photogenic and accessible instead of the ordinary"
+      "Generalising locations that could identify vulnerable people"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Protocols force attention to empty hours and closed gates, not only vivid and accessible scenes.",
      "claimRef": "fieldwork-observation-transects-gps-photo:common-errors",
      "sourceRefs": [
@@ -1133,9 +1130,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -1303,7 +1300,7 @@
     "Kiribati",
     "Ghana"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "interviews-focus-groups-participatory-mapping",
@@ -1358,7 +1355,7 @@
     },
     {
      "heading": "Language, interpreters, and who asks",
-     "body": "Who asks, in what language, changes what is answered. An interpreter is a research partner whose choices about key terms, politeness, and probing shape the record, so interpreters are briefed on the protocol, debriefed after sessions, and credited in methods reporting rather than treated as transparent equipment. Gender, age, ethnicity, and institutional affiliation of the interviewer affect openness about land, income, violence, or authority in settings from Karachi households to Tanzanian grazing meetings, and matching or deliberately varying interviewer position is a design decision to state. Key terms are checked in both directions: what a word for tenure, flood, obligation, or belonging includes and excludes locally. Transcripts preserve original terms with glosses where translation would flatten meaning. Reporting these arrangements lets readers judge the encounter that produced the evidence instead of imagining questions asked by nobody, nowhere. Interviewer position is reported in the methods account alongside language, setting, and interpreter arrangements, so readers can weigh how each encounter shaped the evidence it produced.",
+     "body": "Who asks, in what language, changes what is answered. An interpreter is a research partner whose choices about key terms, politeness, and probing shape the record, so interpreters are briefed on the protocol, debriefed after sessions, and credited in methods reporting rather than treated as transparent equipment. Gender, age, ethnicity, and institutional affiliation of the interviewer affect openness about land, income, violence, or authority in settings from Karachi households to Tanzanian grazing meetings, and matching or deliberately varying interviewer position is a design decision to state. Key terms are checked in both directions: what a word for tenure, flood, obligation, or belonging includes and excludes locally. Transcripts preserve original terms with glosses where translation would flatten meaning. Reporting these arrangements lets readers judge the encounter that produced the evidence instead of imagining questions asked by nobody, nowhere.",
      "sourceRefs": [
       "clifford-2016",
       "elwood-2006"
@@ -1437,12 +1434,12 @@
      "id": "interviews-cases-locator",
      "title": "Interview and mapping case settings",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "None; highlight only",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Interview, focus-group, and participatory-mapping protocols are illustrated with flood, market, water, and grazing cases. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "highlightRegions": [
       "Bangladesh",
@@ -1452,7 +1449,7 @@
       "Peru"
      ],
      "sourceRef": "natural-earth",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "clifford-2016"
@@ -1465,7 +1462,7 @@
      "title": "Separate consent for separate uses",
      "kind": "diagram",
      "dataSource": "Original diagram of the elements described in the text; no boundary or measured data are plotted",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Clifford et al. (2016) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Clifford et al. (2016); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Clifford et al. (2016).",
      "projection": "Not applicable: diagram",
      "normalization": "Not applicable: counts of protocol or design elements, no rates mapped",
@@ -1500,7 +1497,7 @@
      ],
      "chartNote": "Agreement counts are definitional, from the consent description in the study text; not measured data. Shown as a checklist of named elements, not as bars: each entry marks presence of one element, not a magnitude.",
      "sourceRef": "clifford-2016",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "clifford-2016"
      ],
@@ -1600,12 +1597,12 @@
      "question": "Recruiting only through one community leader's referrals risks:",
      "options": [
       "Reproducing that leader's network and missing dissenting voices",
-      "Producing a sample that is too representative of the settlement",
-      "Reaching hidden groups that no other method could ever find",
-      "Making saturation arrive before any interviews are conducted"
+      "Producing a sample that mirrors the settlement's composition",
+      "Reaching hidden groups that other methods would miss",
+      "Reaching saturation with fewer interviews than planned"
      ],
      "answerIndex": 0,
-     "explanation": "Snowball chains reproduce their starting network unless several independent starts are used.",
+     "explanation": "Snowball chains reproduce their starting network unless several independent starts are used; reaching hidden groups is the method's strength, not the risk named here.",
      "claimRef": "interviews-focus-groups-participatory-mapping:sampling-voices-not-just-finding-talkers",
      "sourceRefs": [
       "clifford-2016"
@@ -1629,10 +1626,10 @@
     {
      "question": "Women traders fall silent when market officials join the focus group. The correct interpretation is:",
      "options": [
-      "Silence proves agreement with everything officials proposed",
+      "Silence signals agreement with what officials proposed",
       "Group composition is shaping what can safely be said aloud",
-      "Focus groups cannot be used with traders in any setting",
-      "The traders have no views on the matters under discussion"
+      "Officials' presence improves the accuracy of traders' accounts",
+      "The traders' views are better gathered in a larger group"
      ],
      "answerIndex": 1,
      "explanation": "Interaction under status differences is itself evidence; silence is not consent or absence of views.",
@@ -1644,10 +1641,10 @@
     {
      "question": "A participatory map is digitised into files only the research team can access or correct. Dunn and Elwood would identify the problem as:",
      "options": [
-      "Participatory mapping should avoid legends and symbols",
+      "Participatory mapping needs standard legends and symbols",
       "Custody and categories decide whose knowledge the map serves",
-      "Ground-drawn maps are always superior to any digital product",
-      "Communities never benefit from maps of their own geography"
+      "Ground-drawn maps lose detail when they are digitised",
+      "Communities benefit most when researchers hold the files"
      ],
      "answerIndex": 1,
      "explanation": "Who controls categories, files, and circulation decides whether mapping shares or extracts knowledge.",
@@ -1670,19 +1667,18 @@
      "claimRef": "interviews-focus-groups-participatory-mapping:consent-as-a-continuing-relationship",
      "sourceRefs": [
       "clifford-2016"
-     ],
-     "mapRef": "consent-uses-diagram"
+     ]
     },
     {
      "question": "Claiming saturation after interviewing only people available at a market entrance is flawed because:",
      "options": [
-      "Themes must be counted before interviews begin",
-      "Availability sampling may never reach the positions that matter",
-      "Markets are unsuitable places to meet any participants",
-      "Saturation can only be judged by a statistical formula"
+      "Themes should be counted before interviews begin",
+      "Availability sampling may miss the positions that matter",
+      "Market entrances oversample traders over residents",
+      "Saturation is judged against a preset interview quota"
      ],
      "answerIndex": 1,
-     "explanation": "Saturation is a documented judgement across relevant positions, not exhaustion of whoever was nearby.",
+     "explanation": "Saturation is a documented judgement across relevant positions, not exhaustion of whoever was nearby; a market-entrance sample may never reach the positions that matter.",
      "claimRef": "interviews-focus-groups-participatory-mapping:common-errors",
      "sourceRefs": [
       "clifford-2016"
@@ -1691,12 +1687,12 @@
     {
      "question": "Leaving a sacred site off a participatory map at community request is best understood as:",
      "options": [
-      "A deliberate protection decision that is part of the method",
-      "A data-quality failure that researchers should quietly repair",
       "A reason to abandon participatory mapping altogether",
+      "A data-quality failure that researchers should quietly repair",
+      "A deliberate protection decision that is part of the method",
       "Evidence that the site does not matter to the community"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "What is left unmapped for safety or cultural reasons is a design decision, not missing data to fill in.",
      "claimRef": "interviews-focus-groups-participatory-mapping:participatory-mapping-and-who-holds-the-pen",
      "sourceRefs": [
@@ -1761,7 +1757,7 @@
     {
      "id": "dunn-2007",
      "citation": "Dunn, C. E. (2007) Participatory GIS: a people's GIS? Progress in Human Geography, 31(5), 616-637.",
-     "locator": "Whole chapter: participatory mapping and custody of mapped knowledge"
+     "locator": "Whole article: participatory mapping and custody of mapped knowledge"
     },
     {
      "id": "elwood-2006",
@@ -1770,9 +1766,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -1938,7 +1934,7 @@
     "Pakistan",
     "Peru"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "qualitative-analysis-coding-thick-description",
@@ -2073,12 +2069,12 @@
      "id": "analysis-cases-locator",
      "title": "Analysis case settings",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "None; highlight only",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Coding, thick description, and audit-trail practice are illustrated with transcript, transect, and map material from four continents. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "highlightRegions": [
       "Bangladesh",
@@ -2088,7 +2084,7 @@
       "Ghana"
      ],
      "sourceRef": "natural-earth",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "clifford-2016"
@@ -2101,7 +2097,7 @@
      "title": "Links in an audit trail",
      "kind": "diagram",
      "dataSource": "Original diagram of the elements described in the text; no boundary or measured data are plotted",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Nowell et al. (2017) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Nowell et al. (2017); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Nowell et al. (2017).",
      "projection": "Not applicable: diagram",
      "normalization": "Not applicable: counts of protocol or design elements, no rates mapped",
@@ -2136,7 +2132,7 @@
      ],
      "chartNote": "Link counts are definitional, from the audit-trail description in the study text; not measured data. Shown as a checklist of named elements, not as bars: each entry marks presence of one element, not a magnitude.",
      "sourceRef": "nowell-2017",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "nowell-2017"
      ],
@@ -2305,8 +2301,7 @@
      "claimRef": "qualitative-analysis-coding-thick-description:audit-trails-and-trustworthiness",
      "sourceRefs": [
       "nowell-2017"
-     ],
-     "mapRef": "audit-trail-diagram"
+     ]
     },
     {
      "question": "A leaders' participatory map and tenant interviews disagree about a boundary. This disagreement is:",
@@ -2423,9 +2418,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -2591,7 +2586,7 @@
     "Kenya",
     "Ghana"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "ethics-positionality-data-sovereignty",
@@ -2626,7 +2621,7 @@
     },
     {
      "heading": "Indigenous data sovereignty and the CARE Principles",
-     "body": "Indigenous data sovereignty is the right of Indigenous peoples to govern the collection, ownership, access, and use of data about their peoples, territories, and knowledge. It is grounded in self-determination, recognised in the UN Declaration on the Rights of Indigenous Peoples, including rights to maintain and protect cultural heritage and traditional knowledge. The CARE Principles, articulated by Carroll and colleagues, state that data governance should serve Collective benefit, Authority to control, Responsibility, and Ethics, complementing technical openness principles that say nothing about rights. In practice this means Indigenous governance over whether research happens, what is asked, how data are stored and accessed, who benefits, and how findings return. Kukutai and Taylor's edited work shows these claims arising from Māori, First Nations, Native American, Aboriginal, and Sámi contexts, each with its own laws and protocols that researchers must learn rather than assume.",
+     "body": "Indigenous data sovereignty is the right of Indigenous peoples to govern the collection, ownership, access, and use of data about their peoples, territories, and knowledge. It is grounded in self-determination, recognised in the UN Declaration on the Rights of Indigenous Peoples, including rights to maintain and protect cultural heritage and traditional knowledge. The CARE Principles, articulated by Carroll and colleagues, state that data governance should serve Collective benefit, Authority to control, Responsibility, and Ethics, complementing technical openness principles that say nothing about rights. In practice this means Indigenous governance over whether research happens, what is asked, how data are stored and accessed, who benefits, and how findings return. Kukutai and Taylor's edited work shows these claims arising from Māori, First Nations, Native American and Aboriginal contexts, and Siri and colleagues document Sámi data governance in Sápmi; each context has its own laws and protocols that researchers must learn rather than assume.",
      "sourceRefs": [
       "carroll-2020",
       "kukutai-taylor-2016",
@@ -2636,7 +2631,7 @@
     },
     {
      "heading": "Decolonising method, not just adding consultation",
-     "body": "Smith's Decolonizing Methodologies documents how research has functioned as an instrument of colonisation, extracting knowledge while defining Indigenous peoples as problems, and sets out agendas in which Indigenous communities define purposes, methods, and benefit. Consultation added to an unchanged extractive design does not meet that standard. Working decolonially can mean community-defined questions, Indigenous researchers leading rather than assisting, protocols for sacred or restricted knowledge that remain unrecorded, language revitalisation as a research output, and refusal respected as a complete answer. Examples span Māori data governance in Aotearoa New Zealand, First Nations OCAP principles of ownership, control, access, and possession in Canada, and Aboriginal data governance in Australia. The specific authority and protocol differ by people and place; the constant is that governance sits with the Indigenous people concerned, not with the visiting institution.",
+     "body": "Smith's Decolonizing Methodologies documents how research has functioned as an instrument of colonisation, extracting knowledge while defining Indigenous peoples as problems, and sets out agendas in which Indigenous communities define purposes, methods, and benefit. Consultation added to an unchanged extractive design does not meet that standard. Working decolonially can mean community-defined questions, Indigenous researchers leading rather than assisting, protocols for sacred or restricted knowledge that remain unrecorded, language revitalisation as a research output, and refusal respected as a complete answer. Examples span Māori data governance in Aotearoa New Zealand, First Nations OCAP® principles of ownership, control, access, and possession in Canada (OCAP® is a registered trademark of the First Nations Information Governance Centre), and Aboriginal data governance in Australia. The specific authority and protocol differ by people and place; the constant is that governance sits with the Indigenous people concerned, not with the visiting institution.",
      "sourceRefs": [
       "smith-2012",
       "kukutai-taylor-2016"
@@ -2652,7 +2647,7 @@
     },
     {
      "heading": "Benefit, return, and research relationships",
-     "body": "Ethics also concerns who benefits and what returns. Benefit defined by researchers, a report in a distant repository, a workshop nobody requested, may count for little beside community priorities such as language materials, land-claim evidence under community control, training, or data infrastructure that remains. Return of findings in usable form and language, agreed at design stage, is part of the research obligation, as is honesty about what the study cannot deliver. Long-term relationships matter because data live longer than projects: archives are revisited, maps are reused, and participants meet the next research team carrying memories of the last. Māori, First Nations, Aboriginal, Sámi, and Amazonian governance frameworks each specify benefit and return in their own terms, and following them is not generosity but compliance with governing authority. A study that extracts data and returns nothing its hosts value has failed ethically however clean its consent forms look.",
+     "body": "Ethics also concerns who benefits and what returns. Benefit defined by researchers, a report in a distant repository, a workshop nobody requested, may count for little beside community priorities such as language materials, land-claim evidence under community control, training, or data infrastructure that remains. Return of findings in usable form and language, agreed at design stage, is part of the research obligation, as is honesty about what the study cannot deliver. Long-term relationships matter because data live longer than projects: archives are revisited, maps are reused, and participants meet the next research team carrying memories of the last. The governance frameworks this unit can name from its sources — Māori, First Nations, Aboriginal and Torres Strait Islander, and Sámi — each specify benefit and return in their own terms, and following them is not generosity but compliance with governing authority. Amazonian peoples are named in this unit's locator as a governance context, but no specific Amazonian people, protocol or governing document is identified in its sources, so no Amazonian framework is described here. A study that extracts data and returns nothing its hosts value has failed ethically however clean its consent forms look.",
      "sourceRefs": [
       "carroll-2020",
       "smith-2012",
@@ -2716,7 +2711,7 @@
     },
     {
      "term": "OCAP principles",
-     "definition": "First Nations principles of ownership, control, access, and possession governing data in Canada.",
+     "definition": "First Nations principles of ownership, control, access, and possession governing data in Canada; OCAP® is a registered trademark of the First Nations Information Governance Centre.",
      "sourceRefs": [
       "kukutai-taylor-2016"
      ]
@@ -2734,13 +2729,13 @@
      "id": "sovereignty-cases-locator",
      "title": "Indigenous data-governance contexts",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "None; highlight only",
-     "claim": "Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "claim": "Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts (Sápmi spans Norway, Sweden, Finland and Russia) differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted. Brazil and Peru locate Amazonian contexts only; no specific Amazonian people or protocol is identified in this unit's sources.",
      "highlightRegions": [
       "New Zealand",
       "Canada",
@@ -2749,15 +2744,17 @@
       "Peru",
       "Norway",
       "Sweden",
-      "Finland"
+      "Finland",
+      "Russia"
      ],
      "sourceRef": "natural-earth",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
-      "kukutai-taylor-2016"
+      "kukutai-taylor-2016",
+      "siri-etal-2026-sami"
      ],
-     "altText": "Indigenous data-governance contexts. Highlighted: New Zealand, Canada, Australia, Brazil, Peru, Norway, Sweden, Finland. Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted.",
+     "altText": "Indigenous data-governance contexts. Highlighted: New Zealand, Canada, Australia, Brazil, Peru, Norway, Sweden, Finland, Russia. Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts (Sápmi spans Norway, Sweden, Finland and Russia) differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted. Brazil and Peru locate Amazonian contexts only; no specific Amazonian people or protocol is identified in this unit's sources.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -2765,7 +2762,7 @@
      "title": "The CARE Principles for Indigenous data governance",
      "kind": "diagram",
      "dataSource": "Original diagram of the elements described in the text; no boundary or measured data are plotted",
-     "license": "Original teaching values/diagram — no third-party data reproduced; method after Carroll et al. (2020) (see sourceRefs)",
+     "license": "Original teaching values/diagram — no third-party data reproduced; method after Carroll et al. (2020); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Original worked example; method after Carroll et al. (2020).",
      "projection": "Not applicable: diagram",
      "normalization": "Not applicable: counts of protocol or design elements, no rates mapped",
@@ -2795,7 +2792,7 @@
      ],
      "chartNote": "Principle counts are definitional, from Carroll and colleagues (2020) as described in the study text; not measured data. Shown as a checklist of named elements, not as bars: each entry marks presence of one element, not a magnitude.",
      "sourceRef": "carroll-2020",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "carroll-2020"
      ],
@@ -2894,10 +2891,10 @@
     {
      "question": "Removing names while publishing precise household coordinates and unique village roles fails because:",
      "options": [
-      "Anonymisation requires removing every place name as well",
+      "Anonymisation also requires generalising the place names",
       "Deductive identification can still identify people and homes",
-      "Coordinates are never useful in geographic research",
-      "Privacy duties end once fieldwork has finished"
+      "Coordinates are too imprecise to identify households",
+      "Privacy duties are discharged by ethics approval"
      ],
      "answerIndex": 1,
      "explanation": "Combined details identify people in small communities despite name removal.",
@@ -2919,8 +2916,7 @@
      "claimRef": "ethics-positionality-data-sovereignty:indigenous-data-sovereignty-and-the-care-principles",
      "sourceRefs": [
       "carroll-2020"
-     ],
-     "mapRef": "care-principles-diagram"
+     ]
     },
     {
      "question": "Indigenous data sovereignty is grounded primarily in:",
@@ -2942,11 +2938,11 @@
      "question": "Consulting an Indigenous community after questions, categories, and budgets are fixed fails Smith's standard because:",
      "options": [
       "Categories are technical matters outside community concern",
-      "Communities should define purposes, methods, and benefit",
-      "Budgets should never be discussed with participants",
-      "Consultation must always be conducted in writing"
+      "Consultation is stronger when it is documented in writing",
+      "Budgets constrain which methods a community can choose",
+      "Communities should define purposes, methods, and benefit"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Decolonising method puts definition of purpose and benefit with the community, not comment on a finished design.",
      "claimRef": "ethics-positionality-data-sovereignty:decolonising-method-not-just-adding-consultation",
      "sourceRefs": [
@@ -3096,9 +3092,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -3267,7 +3263,7 @@
     "Kenya",
     "Nepal"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "capstone-design-execute-defend",
@@ -3277,7 +3273,7 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "The capstone asks you to do, at small scale and under a fixed-criteria rubric (called deterministic here), what the whole techniques block has prepared: design a geographic study, execute it honestly, and defend its claims against sceptical questions. Small is a virtue. A tight question about one market, one transect, one settlement edge, or one archive, answered with a stated design, governed consent, a reproducible map or analysis, and an audit trail, teaches more than a sprawling project with impressive scope and untraceable claims. This unit sets the deliverables, the gates each must pass, and the defence: what you claim, what evidence carries it, what would change your mind, and what your study cannot say. The rubric gates artefacts and records rather than intentions, so a modest finished study with honest limits stands ahead of an ambitious one whose claims cannot be traced.",
+   "entry": "The capstone asks you to do, at small scale and under a fixed-criteria rubric (called deterministic here), what the whole techniques block has prepared: design a geographic study, execute it honestly, and defend its claims against sceptical questions. Small is a virtue. A tight question about one market, one transect, one settlement edge, or one archive, answered with a stated design, governed consent, a reproducible map or analysis, and an audit trail, teaches more than a sprawling project with impressive scope and untraceable claims. This unit sets the deliverables, the gates each must pass, and the defence: what you claim, what evidence carries it, what would change your mind, and what your study cannot say. The rubric gates artefacts and records rather than intentions, so a modest finished study with honest limits stands ahead of an ambitious one whose claims cannot be traced. Possible settings are located on the unit map — Kenya, Tanzania, Ghana, Bangladesh and Peru — as examples of where a small study could be sited, not as case studies taught in the text.",
    "entrySourceRefs": [
     "clifford-2016",
     "carroll-2020"
@@ -3372,7 +3368,7 @@
      "term": "Deterministic rubric",
      "definition": "Fixed gate criteria checked against submitted artefacts to stated standards; this supports consistent checking of artefact presence, but adequacy judgements can still differ and need calibration or moderation.",
      "sourceRefs": [
-      "clifford-2016"
+      "synthesis"
      ]
     },
     {
@@ -3393,7 +3389,7 @@
      "term": "Gate",
      "definition": "A rubric criterion that must pass for the study to pass, regardless of strengths elsewhere.",
      "sourceRefs": [
-      "clifford-2016"
+      "synthesis"
      ]
     }
    ],
@@ -3402,12 +3398,12 @@
      "id": "capstone-examples-locator",
      "title": "Possible capstone settings",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 Countries, version 5.1.1 (public domain; de facto base geometry), with contested-status polygons and disputed boundary lines from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas / Boundary Lines (Disputed Areas), version 5.1.1, generalised to base scale and drawn dashed and hatched following UN-referenced boundary presentation (see boundary note). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow, or measured values are plotted unless chartData states them.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (version 5.1.1). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted.",
      "license": "Public domain (Natural Earth)",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "None; highlight only",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Small, finishable capstone questions are illustrated with water-point, transect, market, and flood-memory settings across three continents. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
      "highlightRegions": [
       "Kenya",
@@ -3417,7 +3413,7 @@
       "Peru"
      ],
      "sourceRef": "natural-earth",
-     "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "clifford-2016"
@@ -3430,7 +3426,7 @@
      "title": "Fixed rubric gates for the capstone",
      "kind": "diagram",
      "dataSource": "Original diagram of the elements described in the text; no boundary or measured data are plotted",
-     "license": "Original course assessment definition (rubric gates defined by this course); no third-party data reproduced. Methods background after Clifford et al. (2016) (see sourceRefs)",
+     "license": "Original course assessment definition (rubric gates defined by this course); no third-party data reproduced. Methods background after Clifford et al. (2016); redistribution terms for the original diagram itself are not stated in this record.",
      "attribution": "Course's own rubric definition; methods background after Clifford et al. (2016).",
      "projection": "Not applicable: diagram",
      "normalization": "Not applicable: counts of protocol or design elements, no rates mapped",
@@ -3474,12 +3470,13 @@
       }
      ],
      "chartNote": "Gate counts are definitional, from the rubric description in the study text; not measured data. Shown as a checklist of named elements, not as bars: each entry marks presence of one element, not a magnitude.",
-     "sourceRef": "clifford-2016",
-     "boundaryPolicy": "Not applicable: this is a pure diagram or chart with no map panel, so no geographic boundaries are drawn.",
+     "sourceRef": "synthesis",
+     "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
+      "synthesis",
       "clifford-2016"
      ],
-     "altText": "Fixed rubric gates for the capstone. Design, consent and governance, audit trail, map integrity, script rerun, and claim sizing are gated criteria checked against submitted artefacts; fixed gates support consistent checking, not guaranteed identical adequacy judgements. Chart values: Design package complete: 1 gate; Consent and governance records: 1 gate; Audit-trail links: 1 gate; Map-integrity fields: 1 gate; Script rerun matches: 1 gate; Claims sized to evidence: 1 gate; Negative-case treatment: 1 gate.",
+     "altText": "Fixed rubric gates for the capstone. Design, consent and governance, audit trail, map integrity, script rerun, negative-case treatment, and claim sizing are gated criteria checked against submitted artefacts; fixed gates support consistent checking, not guaranteed identical adequacy judgements. Chart values: Design package complete: 1 gate; Consent and governance records: 1 gate; Audit-trail links: 1 gate; Map-integrity fields: 1 gate; Script rerun matches: 1 gate; Claims sized to evidence: 1 gate; Negative-case treatment: 1 gate.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -3560,12 +3557,12 @@
      "question": "A one-neighbourhood water-point study claims a citywide rate of access failure. The defect is:",
      "options": [
       "Claim strength exceeds the evidence and scope conditions",
-      "Neighbourhood studies must always use interview methods",
-      "Rates can never be calculated from observational data",
-      "Water points are unsuitable subjects for geographic study"
+      "Neighbourhood studies need interview evidence to support rates",
+      "Observational data support mechanism claims more than rates",
+      "Water-point access varies too much for a citywide estimate"
      ],
      "answerIndex": 0,
-     "explanation": "Claims must be sized to evidence; one neighbourhood supports a mechanism there, not a citywide rate.",
+     "explanation": "Claims must be sized to evidence; one neighbourhood supports a mechanism there, not a citywide rate, whatever methods or variability are involved.",
      "claimRef": "capstone-design-execute-defend:writing-claims-at-the-strength-evidence-allows",
      "sourceRefs": [
       "clifford-2016"
@@ -3584,8 +3581,7 @@
      "claimRef": "capstone-design-execute-defend:the-design-package-before-any-data",
      "sourceRefs": [
       "clifford-2016"
-     ],
-     "mapRef": null
+     ]
     },
     {
      "question": "A checker reruns the capstone script from stored inputs and obtains the submitted map. This demonstrates:",
@@ -3642,9 +3638,9 @@
      ],
      "answerIndex": 0,
      "explanation": "Denominator, projection, breaks, and location care are gated map-integrity fields.",
-     "claimRef": "capstone-design-execute-defend:common-errors",
+     "claimRef": "capstone-design-execute-defend:the-defence-and-the-deterministic-rubric",
      "sourceRefs": [
-      "clifford-2016"
+      "synthesis"
      ]
     },
     {
@@ -3674,7 +3670,7 @@
      "explanation": "Gates are not traded against strengths; ungoverned data fails however ambitious the interpretation.",
      "claimRef": "capstone-design-execute-defend:the-defence-and-the-deterministic-rubric",
      "sourceRefs": [
-      "clifford-2016"
+      "synthesis"
      ]
     }
    ],
@@ -3756,9 +3752,14 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries (1:110m); Admin 0 – Breakaway, Disputed Areas and Admin 0 – Boundary Lines (Disputed Areas) (1:50m). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "1:110m Admin-0 Countries (base polygons); 1:50m Admin-0 Breakaway and Disputed Areas and 1:50m Admin-0 Boundary Lines (Disputed Areas) (contested-status polygons and disputed lines, generalised to base scale; disputed-area themes are not published at 1:110m); 1:10m geometry for point-marker positions of small states. Natural Earth depicts de facto control by default; UN cartographic presentation is the reference for status and display names, with contested areas hatched and claims attributed (see boundary note). Join key: Natural Earth name/ISO fields, kept separate from display names.",
-     "vintage": "Version 5.1.1 (Admin-0 themes; disputed-area and boundary-line themes as listed in the locator)"
+     "citation": "Natural Earth (version 5.1.1). Admin 0 – Countries, 110m. naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "110m Admin 0 Countries (the basemap polygons), version 5.1.1.",
+     "vintage": "Version 5.1.1 (110m Admin 0 basemap)"
+    },
+    {
+     "id": "synthesis",
+     "citation": "Course assessment definition: the fixed rubric gates for the capstone.",
+     "locator": "The rubric and gate definitions stated in this unit; methods background after Clifford et al. (2016)."
     }
    ],
    "lecture": {
@@ -3923,7 +3924,7 @@
     "Bangladesh",
     "Peru"
    ],
-   "boundaryPolicy": "Boundary presentation (UN-referenced): United Nations cartographic presentation is the reference for status and names. Base geometry is Natural Earth 1:110m Admin-0 Countries (version 5.1.1, public domain), which depicts de facto control; it is not by itself a UN depiction. Contested-status polygons are taken from Natural Earth 1:50m Admin-0 Breakaway and Disputed Areas (version 5.1.1) and boundary lines from Natural Earth 1:50m Admin-0 Boundary Lines (Disputed Areas), generalised to the base scale, and are drawn with a dashed outline and hatching rather than a solid country fill. Line meanings are kept distinct: a dashed line around a hatched polygon marks contested status; the Kashmir Line of Control is labelled as a line of control (administration), not a claim line or an international boundary; dashed claim lines show the extent of a claim attributed to its claimant (including Crimea and the Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts claimed by Russia in 2022) and are schematic, not surveyed boundaries. The same treatment applies wherever they fall in frame, including Western Sahara, Kosovo, Taiwan, Palestine, Cyprus (including Northern Cyprus) and Somaliland: contested status is shown by hatching and labelling, positions are attributed in prose, and no fill, line or name implies endorsement, acceptance or an opinion on legal status. Antarctic territorial claim sectors are not drawn. States too small to read as 1:110m polygons (for example Singapore, Tuvalu, Kiribati, Nauru, Maldives and the Marshall Islands) are shown by a labelled point marker at their location, using 1:10m geometry for position, not by an enlarged country fill. Display names follow UN usage where a UN name exists; the Natural Earth name/ISO join key is recorded separately from the display name."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   }
  ]
 }

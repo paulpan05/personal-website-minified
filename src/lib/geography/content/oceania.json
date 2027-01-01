@@ -16,7 +16,7 @@
    "study": [
     {
      "heading": "A dry continent with wet edges",
-     "body": "Australia is the driest inhabited continent by average rainfall, and its rain is unevenly placed. Monsoon rain reaches the tropical north in summer, winter fronts water the south-west and south-east corners, and the Great Dividing Range forces moist Pacific air upward along the east coast. The centre and west receive little and unreliable rain, so potential evapotranspiration exceeds precipitation over most of the interior (actual evaporation there is limited by the water available). El Niño and La Niña swings in the Pacific make droughts and floods alternate rather than average out. Settlement, farming intensity and vegetation all track this water geography, which is why a rainfall map predicts the population map better than a land-area map does. Rainfall reliability matters as much as totals: a district averaging 400 millimetres in dependable winter rain supports different farming from one averaging the same total in erratic summer storms. Groundwater, including the Great Artesian Basin beneath the arid interior, sustains towns, pastoral bores and some mining, but recharge is slow and extraction near springs affects ecosystems and Indigenous cultural values tied to mound springs. Water geography therefore operates at three scales at once — continental climate, basin allocation, and local springs and bores — and policy failures usually come from governing only one of them. The dry interior lies west of the Great Dividing Range: the range lifts moist Pacific air on its eastern slopes, and the lee side to the west — most of the continent — is dry. Perth is not used as a cold-current example: the Leeuwin Current flows southward along the Western Australian coast carrying warm tropical water, and Perth’s water problem is a drying rainfall climate, not a cold ocean.",
+     "body": "Australia is the driest inhabited continent by average rainfall, and its rain is unevenly placed. Monsoon rain reaches the tropical north in summer, winter fronts water the south-west and south-east corners, and the Great Dividing Range forces moist Pacific air upward along the east coast. The centre and west receive little and unreliable rain, so potential evapotranspiration exceeds precipitation over most of the interior (actual evaporation there is limited by the water available). El Niño and La Niña swings in the Pacific make droughts and floods alternate rather than average out. Settlement, farming intensity and vegetation all track this water geography, which is why a rainfall map predicts the population map better than a land-area map does. Rainfall reliability matters as much as totals: a district averaging 400 millimetres in dependable winter rain supports different farming from one averaging the same total in erratic summer storms.\n\nGroundwater, including the Great Artesian Basin beneath the arid interior, sustains towns, pastoral bores and some mining, but recharge is slow and extraction near springs affects ecosystems and Indigenous cultural values tied to mound springs. Water geography therefore operates at three scales at once — continental climate, basin allocation, and local springs and bores — and policy failures usually come from governing only one of them. The dry interior lies west of the Great Dividing Range: the range lifts moist Pacific air on its eastern slopes, and the lee side to the west — most of the continent — is dry. The Leeuwin Current flows southward along the Western Australian coast carrying warm tropical water, and Perth’s water problem is a drying rainfall climate, not a cold ocean.",
      "sourceRefs": [
       "ipcc-ar6-australasia-2022",
       "rowntree-2018",
@@ -25,11 +25,10 @@
     },
     {
      "heading": "Coastal capitals and the urban system",
-     "body": "The greater capital cities hold a large majority of Australians — a highly concentrated multi-capital system, not a primate-city pattern, since no single city dominates. Sydney and Melbourne each hold roughly a fifth of national population, and the south-eastern corridor from Brisbane to Adelaide contains most of the rest. Ports, universities, finance and government concentrated where colonial shipping first landed, and later growth reinforced those nodes through jobs and migration. Perth is the great exception that proves the rule: a coastal capital separated from the east by desert, serving Western Australian mining. Between capitals lie regional cities, farming districts and long, thin transport corridors whose service costs rise sharply with distance. Australia does not have a primate-city pattern: Sydney and Melbourne are large, but Brisbane, Perth, Adelaide and Canberra share capital, port, university and government functions, so no single coastal capital dominates the system.",
+     "body": "The greater capital cities hold a large majority of Australians — a highly concentrated multi-capital system, not a primate-city pattern, since no single city dominates. On the Degree of Urbanization definition for 2025, Sydney (about 4.2 million) and Melbourne (about 3.6 million) hold roughly 16% and 13% of the 27 million national population, and the south-eastern corridor from Brisbane to Adelaide contains most of the rest. Ports, universities, finance and government concentrated where colonial shipping first landed, and later growth reinforced those nodes through jobs and migration.\n\nPerth is the great exception that proves the rule: a coastal capital separated from the east by desert, serving Western Australian mining. Between capitals lie regional cities, farming districts and long, thin transport corridors whose service costs rise sharply with distance. Australia does not have a primate-city pattern: Sydney and Melbourne are large, but Brisbane, Perth and Adelaide share capital, port and university functions, and Canberra shares capital, university and government functions, so no single coastal capital dominates the system.",
      "sourceRefs": [
-      "un-wpp-2024",
-      "world-bank-wdi",
       "un-wup-2025",
+      "abs-capital-cities",
       "nijman-2020"
      ]
     },
@@ -43,7 +42,7 @@
     },
     {
      "heading": "Rivers, farms and the Murray–Darling problem",
-     "body": "The Murray–Darling Basin drains much of the south-east and produces a large share of irrigated food and fibre, yet its rivers are highly variable and heavily allocated. Upstream irrigation in Queensland and New South Wales, downstream needs in South Australia, town supply, and environmental flows for wetlands and the Murray Mouth compete for the same water, especially in drought. The Basin Plan, agreed after the Millennium Drought, caps diversions and buys back water for the environment, but scientists and downstream communities argue about whether the caps are enough. Northern Australia holds more runoff but fewer people and markets, so proposals to move farming north face distance, soils and Indigenous consent questions. Salinity is the basin's slow companion problem: irrigation and land clearing raised water tables, bringing salt into soils and rivers, while reduced flows concentrate it downstream. Floodplain wetlands such as the Macquarie Marshes and Barmah Forest depend on periodic flooding that regulation has made rarer, so environmental watering now deliberately mimics parts of the old flood pulse. These details matter because the basin is not a plumbing diagram; it is a living river system whose timing, not only its annual volume, sustains farms, towns, fish and cultural places along its length.",
+     "body": "The Murray–Darling Basin drains much of the south-east and produces a large share of irrigated food and fibre, yet its rivers are highly variable and heavily allocated. Upstream irrigation in Queensland and New South Wales, downstream needs in South Australia, town supply, and environmental flows for wetlands and the Murray Mouth compete for the same water, especially in drought. The Basin Plan, agreed after the Millennium Drought, caps diversions and buys back water for the environment, but scientists and downstream communities argue about whether the caps are enough. Northern Australia holds more runoff but fewer people and markets, so proposals to move farming north face distance, soils and Indigenous consent questions.\n\nSalinity is the basin's slow companion problem: irrigation and land clearing raised water tables, bringing salt into soils and rivers, while reduced flows concentrate it downstream. Floodplain wetlands such as the Macquarie Marshes and Barmah Forest depend on periodic flooding that regulation has made rarer, so environmental watering now deliberately mimics parts of the old flood pulse. These details matter because the basin is not a plumbing diagram; it is a living river system whose timing, not only its annual volume, sustains farms, towns, fish and cultural places along its length.",
      "sourceRefs": [
       "ipcc-ar6-australasia-2022",
       "world-bank-wdi"
@@ -51,10 +50,11 @@
     },
     {
      "heading": "Mining, energy and export geography",
-     "body": "Australia exports iron ore from the Pilbara, coal and gas from Queensland and Western Australia, and gold, lithium and other minerals from dispersed fields. Mines are often remote, worked by fly-in fly-out labour from Perth or Brisbane, and linked by dedicated railways and ports to Asian steel and energy markets. This creates an economic geography of enclaves: very high export value per worker, state royalties that fund distant cities, and local costs in water use, dust, housing pressure and impacts on Indigenous heritage places. The destruction of Juukan Gorge rock shelters in 2020, and the inquiries that followed, showed how heritage protection law and mining approvals interact on the ground. Energy transition adds a new layer to this geography: solar and wind resources are strongest in the sunny interior and windy coasts, lithium and rare-earth deposits attract new mines, and transmission lines must cross long distances and Indigenous land to reach cities. The same consent, benefit-sharing and heritage questions raised by older mines recur in green form, which is why geographers treat transition minerals as a continuation of resource geography rather than a break from it. Where processing happens — onshore or offshore — decides how much value stays in Australian regions.",
+     "body": "Australia exports iron ore from the Pilbara, coal and gas from Queensland and Western Australia, and gold, lithium and other minerals from dispersed fields. Mines are often remote, worked by fly-in fly-out labour from Perth or Brisbane, and linked by dedicated railways and ports to Asian steel and energy markets. This creates an economic geography of enclaves: very high export value per worker, state royalties that fund distant cities, and local costs in water use, dust, housing pressure and impacts on Indigenous heritage places. The destruction of Juukan Gorge rock shelters in 2020, and the inquiries that followed, showed how heritage protection law and mining approvals interact on the ground.\n\nEnergy transition adds a new layer to this geography: solar and wind resources are strongest in the sunny interior and windy coasts, lithium and rare-earth deposits attract new mines, and transmission lines must cross long distances and Indigenous land to reach cities. The same consent, benefit-sharing and heritage questions raised by older mines recur in green form, which is why geographers treat transition minerals as a continuation of resource geography rather than a break from it. Where processing happens — onshore or offshore — decides how much value stays in Australian regions.",
      "sourceRefs": [
       "world-bank-wdi",
-      "rowntree-2018"
+      "rowntree-2018",
+      "aiatsis-native-title"
      ]
     },
     {
@@ -91,7 +91,7 @@
     },
     {
      "term": "Primate city pattern",
-     "definition": "An urban system where one or a few cities are far larger than the rest; in Australia several coastal capitals and large cities share functions, with no single primate city population and services.",
+     "definition": "An urban system where one or a few cities are far larger than the rest; in Australia several coastal capitals and large cities share functions, with no single primate city.",
      "sourceRefs": [
       "rowntree-2018"
      ]
@@ -135,7 +135,7 @@
    "maps": [
     {
      "id": "australia-density-water",
-     "title": "Australia: coastal capitals, arid interior and the Murray–Darling Basin (locator and chart)",
+     "title": "Australia: national, Sydney and Melbourne populations (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Australia"
@@ -144,7 +144,8 @@
       {
        "label": "Australia population (approx.)",
        "value": 27,
-       "unit": "million people (2024)"
+       "unit": "million people (2024)",
+       "sourceRef": "un-wpp-2024"
       },
       {
        "label": "Sydney city, Degree of Urbanization (approx.)",
@@ -159,31 +160,31 @@
        "sourceRef": "un-wup-2025"
       }
      ],
-     "claim": "Population concentrates in coastal capitals while the arid interior holds sparse settlement, mines and Indigenous homelands.",
-     "sourceRef": "un-wup-2025",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; city estimates: UN World Urbanization Prospects 2025, CC BY 3.0 IGO; greater-capital-city share: Australian Bureau of Statistics, CC BY 4.0; national total: UN World Population Prospects 2024, CC BY 3.0 IGO.",
-     "attribution": "Made with Natural Earth (public domain). Data: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025 (Sydney, Melbourne); Australian Bureau of Statistics greater capital city share; United Nations Population Division (2024) national total in chart note. Boundaries and names do not imply endorsement.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Australia population, Sydney city, Degree of Urbanization, Melbourne city, Degree of Urbanization. Context from the text, not drawn: Population concentrates in coastal capitals while the arid interior holds sparse settlement, mines and Indigenous homelands.",
+     "sourceRef": "un-wpp-2024",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Stated values in chart note: Australian Bureau of Statistics, Regional Population and Greater Capital City Statistical Areas.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO.; Data (un-wup-2025): CC BY 3.0 IGO.; Data (abs-capital-cities): values cited as facts with attribution; no figure, text or geometry reproduced.",
+     "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.; Australian Bureau of Statistics, Regional Population and Greater Capital City Statistical Areas.. Boundaries and names do not imply endorsement.",
      "projection": "Australia Albers Equal Area (equal-area)",
-     "normalization": "Sydney and Melbourne are 2025 Degree of Urbanization city estimates under one definition (WUP 2025 File 21); the 67 percent share in the chart note is for all eight greater capital cities, not the five named in the entry, and the 27 million national total is a different population from the capital-city total. No thematic layer is drawn; the values named here are charted or stated in the chart note only.",
-     "classBreaks": "None - locator plus chart; no thematic classes, flow arrows, elevation shading or proportional symbols are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Sydney and Melbourne are 2025 Degree of Urbanization city estimates under one definition (WUP 2025 File 21); the 67 percent share in the chart note is for all eight greater capital cities, not the five named in the entry, and the 27 million national total is a different population from the capital-city total. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
+      "un-wpp-2024",
       "un-wup-2025",
       "abs-capital-cities",
-      "un-wpp-2024",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Australia": "Australia"
      },
-     "altText": "Australia: coastal capitals, arid interior and the Murray–Darling Basin. Highlighted: Australia. Chart values — Australia population (approx.) 27 million people (2024); Sydney city, Degree of Urbanization (approx.) 5.5 million people (2024); Melbourne city, Degree of Urbanization (approx.) 5.3 million people (2024). Claim: Population concentrates in coastal capitals while the arid interior holds sparse settlement, mines and Indigenous homelands. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): Share living in capital cities (approx.) 67 percent of population.",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): Share living in capital cities (approx.) 67 percent of population."
+     "altText": "Australia: national, Sydney and Melbourne populations (locator and chart). Highlighted: Australia. Chart values — Australia population (approx.) 27 million people (2024); Sydney city, Degree of Urbanization (approx.) 4.2 million people, city (Degree of Urbanization, 2025); Melbourne city, Degree of Urbanization (approx.) 3.6 million people, city (Degree of Urbanization, 2025). Claim: Highlighted states locate the places named in the title; charted values are Australia population, Sydney city, Degree of Urbanization, Melbourne city, Degree of Urbanization. Context from the text, not drawn: Population concentrates in coastal capitals while the arid interior holds sparse settlement, mines and Indigenous homelands. Chart note: Also stated (not plotted on the chart scale, different units): Share living in capital cities (approx.) 67 percent of population (source: abs-capital-cities). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale, different units): Share living in capital cities (approx.) 67 percent of population (source: abs-capital-cities)."
     },
     {
      "id": "australia-indigenous-tenure",
-     "title": "Indigenous land geography in Australia (locator and chart)",
+     "title": "Australia: land area and Canada comparator (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Australia"
@@ -192,28 +193,36 @@
       {
        "label": "Land area (approx.)",
        "value": 7.7,
-       "unit": "million km2"
+       "unit": "million km2",
+       "sourceRef": "nijman-2020"
+      },
+      {
+       "label": "Canada land area (approx., comparator)",
+       "value": 9.98,
+       "unit": "million km2",
+       "sourceRef": "nijman-2020"
       }
      ],
-     "claim": "Native title determinations, land-rights grants and Indigenous Protected Areas overlap and are not shown as one tenure fill; no tenure geometry is reproduced in this figure.",
-     "sourceRef": "aiatsis-native-title",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: AIATSIS / National Native Title Tribunal tenure geometry by category; native title, land rights and Indigenous Protected Areas overlap and must not be summed or shown as one fill. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification. If the thematic dataset or its geometry join is unavailable, render locator plus chart only: whole countries are never filled with a value measured for part of them, and unshaded states are labelled as no data. Rendered figure: locator highlight plus chart only — no country shading are drawn from these inputs; any thematic layer named here is a specification for a future joined dataset, not what the figure shows.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; no native-title, land-rights or Indigenous Protected Area geometry is reproduced, so no tenure-layer reuse is claimed — those are separate products (National Native Title Tribunal determinations, Indigenous Protected Areas program, land-rights grants) each under its own terms, and culturally sensitive information is not shown.",
-     "attribution": "Made with Natural Earth (public domain). Data: Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS) (2024) Native Title and Indigenous land information resources. Boundaries and names do not imply endorsement.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Land area, Canada land area (approx., comparator). Context from the text, not drawn: Native title determinations, land-rights grants and Indigenous Protected Areas overlap and are not shown as one tenure fill; no tenure geometry is reproduced in this figure.",
+     "sourceRef": "nijman-2020",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS) (2024) Native Title and Indigenous land information resources.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution; Data (aiatsis-native-title): values cited as facts with attribution; no figure, text or geometry reproduced.",
+     "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.; Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS) (2024) Native Title and Indigenous land information resources.. Boundaries and names do not imply endorsement.",
      "projection": "Australia Albers Equal Area (equal-area)",
-     "normalization": "Tenure categories as determined or declared; overlapping categories must not be summed naively. No thematic layer is drawn; the values named here are charted or stated in the chart note only.",
-     "classBreaks": "None - locator plus chart; no thematic classes, flow arrows, elevation shading or proportional symbols are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Tenure categories as determined or declared; overlapping categories must not be summed naively. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
+      "nijman-2020",
       "aiatsis-native-title",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Australia": "Australia"
      },
-     "altText": "Indigenous land geography in Australia (locator and chart). Highlighted: Australia. Chart values — Land area (approx.) 7.7 million km2. Claim: Native title determinations, land-rights grants and Indigenous Protected Areas overlap and are not shown as one tenure fill; no tenure geometry is reproduced in this figure. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): Indigenous Protected Areas (approx.) 87 declared areas (2024).",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): Indigenous Protected Areas (approx.) 87 declared areas (2024)."
+     "altText": "Australia: land area and Canada comparator (locator and chart). Highlighted: Australia. Chart values — Land area (approx.) 7.7 million km2; Canada land area (approx., comparator) 9.98 million km2. Claim: Highlighted states locate the places named in the title; charted values are Land area, Canada land area (approx., comparator). Context from the text, not drawn: Native title determinations, land-rights grants and Indigenous Protected Areas overlap and are not shown as one tenure fill; no tenure geometry is reproduced in this figure. Chart note: Also stated (not plotted on the chart scale, different units): Indigenous Protected Areas (approx.) 87 declared areas (2024) (source: aiatsis-native-title). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale, different units): Indigenous Protected Areas (approx.) 87 declared areas (2024) (source: aiatsis-native-title)."
     }
    ],
    "cards": [
@@ -233,7 +242,7 @@
     },
     {
      "front": "What is meant by primate city pattern?",
-     "back": "An urban system where one or a few cities are far larger than the rest; in Australia several coastal capitals and large cities share functions, with no single primate city population and services.",
+     "back": "An urban system where one or a few cities are far larger than the rest; in Australia several coastal capitals and large cities share functions, with no single primate city.",
      "sourceRefs": [
       "rowntree-2018"
      ]
@@ -297,12 +306,12 @@
       "Inland mining towns across the central desert regions",
       "Northern tropical cities facing the Arafura Sea coast",
       "River ports along the Murray and Darling system only",
-      "Coastal capital cities in the south-east and Perth"
+      "Coastal capitals in the south-east and Perth"
      ],
      "answerIndex": 3,
      "explanation": "Five coastal capitals hold most Australians; Perth serves the west.",
-     "claimRef": "coastal-capitals",
-     "mapRef": "australia-density-water",
+     "claimRef": "coastal-capitals-and-the-urban-system",
+     "mapRef": null,
      "sourceRefs": [
       "rowntree-2018"
      ]
@@ -311,13 +320,13 @@
      "question": "The Great Dividing Range matters for settlement because it:",
      "options": [
       "Channels monsoon rain into the central desert basin",
-      "Creates the Murray River's main northern tributaries",
-      "Blocks all Pacific moisture from reaching the coast",
-      "Lifts moist Pacific air on eastern slopes; the interior west of the range is dry"
+      "Runs east-west across the continent centre",
+      "Lifts moist Pacific air; the interior is dry",
+      "Blocks all Pacific moisture from reaching the coast"
      ],
-     "answerIndex": 3,
-     "explanation": "Orographic lift wets eastern slopes; the lee side is drier.",
-     "claimRef": "rain-shadow",
+     "answerIndex": 2,
+     "explanation": "The range lifts moist Pacific air on its eastern slopes, where rainfall is higher; west of the divide rainfall is lower and the interior is dry.",
+     "claimRef": "a-dry-continent-with-wet-edges",
      "mapRef": null,
      "sourceRefs": [
       "rowntree-2018"
@@ -328,12 +337,13 @@
      "options": [
       "A 1901 clause in the original federal constitution",
       "The Murray–Darling Basin Plan water agreements",
-      "The 1992 Mabo decision of the High Court",
+      "The 1992 Mabo decision of the High Court of Australia",
       "State mining codes for the Pilbara iron province"
      ],
      "answerIndex": 2,
      "explanation": "Mabo (1992) recognised native title at common law.",
-     "claimRef": "native-title",
+     "claimRef": "indigenous-homelands-native-title-and-land-geography",
+     "mapRef": null,
      "sourceRefs": [
       "aiatsis-native-title"
      ]
@@ -342,13 +352,13 @@
      "question": "The Murray–Darling dispute is fundamentally about:",
      "options": [
       "Dividing offshore gas fields between Australian coastal states",
+      "Allocating variable river water among competing users",
       "Building a railway across the Nullarbor Plain",
-      "Siting a new national capital away from the coast",
-      "Allocating variable river water among competing users"
+      "Siting a new national capital away from the coast"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Irrigation, towns and environmental flows compete for variable flow.",
-     "claimRef": "basin-allocation",
+     "claimRef": "rivers-farms-and-the-murraydarling-problem",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-australasia-2022"
@@ -364,7 +374,7 @@
      ],
      "answerIndex": 3,
      "explanation": "FIFO rosters tie remote enclaves to Perth and Brisbane.",
-     "claimRef": "fifo-enclaves",
+     "claimRef": "mining-energy-and-export-geography",
      "mapRef": null,
      "sourceRefs": [
       "rowntree-2018"
@@ -373,15 +383,15 @@
     {
      "question": "National density of about three people per km2 is misleading because:",
      "options": [
+      "Most people live in a few dense coastal capital cities",
       "Capital cities are excluded from national statistics",
       "Desert districts contain hidden dense settlements",
-      "Australia's land area is usually overstated in atlases",
-      "Most people live in a few dense coastal capitals"
+      "Australia's land area is usually overstated in atlases"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "A national mean hides dense capitals and sparse districts.",
-     "claimRef": "density-denominator",
-     "mapRef": "australia-density-water",
+     "claimRef": "common-errors-empty-interior-uniform-coast",
+     "mapRef": null,
      "sourceRefs": [
       "un-wpp-2024"
      ]
@@ -389,14 +399,14 @@
     {
      "question": "IPCC assessment for Australasia projects, with warming:",
      "options": [
-      "Rising river flows across the Murray–Darling Basin",
       "More heatwaves and longer, more extreme fire seasons",
+      "Rising river flows across the Murray–Darling Basin",
       "Cooler summers and expanding southern rainfall totals",
       "Fewer coral bleaching events on the Great Barrier Reef"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Heat, fire weather, southern drying and bleaching risks rise.",
-     "claimRef": "climate-risks",
+     "claimRef": "fire-heat-and-a-changing-climate",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-australasia-2022"
@@ -405,14 +415,14 @@
     {
      "question": "Cultural burning differs from hazard-reduction burning mainly in:",
      "options": [
-      "Timing and purpose set by Indigenous seasonal knowledge",
       "Being restricted to city parks and roadside verges",
+      "Timing and purpose set by Indigenous seasonal knowledge",
       "Using no fire at all in managed savanna landscapes",
       "Replacing all other fire management in the south"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "It is Indigenous-led, seasonal and habitat-focused.",
-     "claimRef": "cultural-burning",
+     "claimRef": "fire-heat-and-a-changing-climate",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-australasia-2022"
@@ -453,7 +463,7 @@
     {
      "id": "world-bank-wdi",
      "citation": "World Bank (2025) World Development Indicators.",
-     "locator": "Country series for population, GDP, trade, remittances, urban share and energy use, indicator and year as labelled; not a source for river length, mineral tonnage or crop output. https://databank.worldbank.org/source/world-development-indicators",
+     "locator": "Country series (population, GDP, trade, remittances, urban share, energy use and forest area), indicator and year as labelled. https://databank.worldbank.org/source/world-development-indicators",
      "vintage": "2025 release; observation years as labelled"
     },
     {
@@ -483,22 +493,22 @@
     {
      "id": "bom-leeuwin",
      "citation": "Bureau of Meteorology (Australia), Leeuwin Current and Western Australian marine climate.",
-     "locator": "The Leeuwin Current flows southward along the Western Australian coast carrying warm tropical water and raising coastal ocean temperatures; it is a warm current, not a cold-current example.",
+     "locator": "The Leeuwin Current flows southward along the Western Australian coast carrying warm tropical water and raising coastal ocean temperatures; it is a warm current.",
      "vintage": "Accessed 2026"
     },
     {
      "id": "un-wup-2025",
      "citation": "United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
-     "locator": "File 21 city populations under the Degree of Urbanization: contiguous 1 km2 cells at at least 1,500 people/km2, total at least 50,000; 2025 city estimates as labelled, not municipal or metropolitan-region boundaries. CC BY 3.0 IGO. https://population.un.org/wup/downloads",
+     "locator": "File 21 city populations under the Degree of Urbanization: contiguous 1 km2 cells at least 1,500 people/km2, total at least 50,000; 2025 city estimates as labelled, not municipal or metropolitan-region boundaries. CC BY 3.0 IGO. https://population.un.org/wup/downloads",
      "vintage": "2025 revision, released 18 November 2025; 2025 estimates",
      "url": "https://population.un.org/wup/downloads"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (2022) Natural Earth vector data, version 5.2.0, 1:10m Admin-0 countries and map units, with 1:110m for small-scale context.",
-     "locator": "De facto country geometry joined by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code, not display name; small states also shown by labelled point markers. Public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
-     "vintage": "Version 5.2.0 (2 June 2022); geometry is de facto and does not settle contested status",
-     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+     "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "110m Admin 0 Countries country polygons; small states absent from the polygons are shown as labelled point markers. Boundaries and names do not imply endorsement. https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries; de facto geometry, not a settlement of contested status",
+     "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "abs-capital-cities",
@@ -592,7 +602,7 @@
        "heading": "Coastal capitals and the urban system",
        "bullets": [
         "The greater capital cities hold a large majority of Australians — a highly concentrated multi-capital system, not a primate-city pattern, since no single city dominates.",
-        "Sydney and Melbourne each hold roughly a fifth of national population, and the south-eastern corridor from Brisbane to Adelaide contains most of the rest.",
+        "On the Degree of Urbanization definition for 2025, Sydney (about 4.2 million) and Melbourne (about 3.6 million) hold roughly 16% and 13% of the 27 million national population, and the south-eastern corridor from Brisbane to Adelaide contains most of the rest.",
         "Ports, universities, finance and government concentrated where colonial shipping first landed, and later growth reinforced those nodes through jobs and migration."
        ]
       },
@@ -641,7 +651,7 @@
        "bullets": [
         "Country (capital C): In Aboriginal and Torres Strait Islander usage, the lands and waters a people belongs to and cares for, carrying law, kinship and identity as well as resources.",
         "Native title: Rights in land and waters recognised by Australian law where Aboriginal or Torres Strait Islander peoples maintain connection under traditional law and custom.",
-        "Primate city pattern: An urban system where one or a few cities are far larger than the rest; in Australia several coastal capitals and large cities share functions, with no single primate city population and services.",
+        "Primate city pattern: An urban system where one or a few cities are far larger than the rest; in Australia several coastal capitals and large cities share functions, with no single primate city.",
         "Fly-in fly-out (FIFO): Work arrangement where mining and energy workers live in distant cities and fly to remote sites for rostered shifts."
        ],
        "mapRef": "australia-indigenous-tenure"
@@ -659,14 +669,15 @@
    "hoursNormal": 3.5,
    "hoursAccelerated": 2.3,
    "code": null,
-   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data."
+   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
+   "_f": "/home/hatch/workspace/geography-site/content/27-oceania.json"
   },
   {
    "id": "new-zealand-temperate-islands-auckland-exports-hazards",
    "order": 2,
    "accelerated": false,
    "title": "New Zealand — Temperate Islands: Auckland Dominance, Agricultural Exports, Hazard Geography",
-   "entry": "Aotearoa New Zealand is a temperate, mountainous archipelago of about 5.3 million people (2024 estimate), where one city, Auckland (Tāmaki Makaurau), holds roughly a third of the population and the rest spread through smaller cities, farming districts and Māori homelands. The country exports food and fibre — dairy, meat, fruit, wine and timber — from wet western and irrigated eastern farmland, while earthquakes, volcanoes, floods and landslides shape where building is safe. This unit explains how a small, remote, trade-dependent society organises settlement around a dominant port city, productive pasture, and active plate boundaries, and how Māori geography and Treaty settlements structure land and governance today. Reading this unit well means holding three maps at once: where people live, where export income is produced, and where hazards concentrate, because the three patterns overlap in ways that simple national averages conceal from view.",
+   "entry": "Aotearoa New Zealand is a temperate, mountainous archipelago of about 5.3 million people (2024 estimate), where Auckland (Tāmaki Makaurau) is the largest city, with about 1.1 million people on the Degree of Urbanization definition for 2025, roughly a fifth of the national population on that definition; the rest of the population is spread through smaller cities, farming districts and Māori homelands. The country exports food and fibre — dairy, meat, fruit, wine and timber — from wet western and irrigated eastern farmland, while earthquakes, volcanoes, floods and landslides shape where building is safe. This unit explains how a small, remote, trade-dependent society organises settlement around a dominant port city, productive pasture, and active plate boundaries, and how Māori geography and Treaty settlements structure land and governance today. Reading this unit well means holding three maps at once: where people live, where export income is produced, and where hazards concentrate, because the three patterns overlap in ways that simple national averages conceal from view.",
    "study": [
     {
      "heading": "Two main islands, one plate boundary",
@@ -678,7 +689,7 @@
     },
     {
      "heading": "Auckland dominance and the urban system",
-     "body": "Auckland (Tāmaki Makaurau), built between two harbours on a narrow isthmus, is the main airport gateway, university and business centre; cargo is split among Tauranga, Auckland, Lyttelton and other ports, so any 'main port' claim needs a stated cargo measure, and the most ethnically diverse city, with large Māori, Pacific and Asian communities. Its growth drives national debates about housing supply, transport and sprawl onto farmland and volcanic cones (maunga). Wellington (Pōneke) is the capital and a government city exposed to earthquake and tsunami risk; Christchurch (Ōtautahi) rebuilt after the 2010–11 earthquakes with a smaller centre and new suburbs on safer ground. Hamilton (Kirikiriroa), Tauranga and other North Island cities grow as Auckland's housing costs push households outward along motorway corridors. Housing geography sharpens the primacy problem: high Auckland prices relative to incomes push essential workers to long commutes, while intensification near transport corridors competes with protection of maunga, heritage and neighbourhood character. Smaller cities market affordability and lifestyle, yet their hospitals, universities and airports depend on national funding formulas that follow population. The urban system is therefore a political geography as well as a size ranking, and debates about where growth should go are debates about which places the state will equip for the future. Auckland’s dominance must be measured: it is the largest city and main airport gateway, while cargo is split among Tauranga, Auckland, Lyttelton and other ports, so an unqualified “main port” claim is not made. In Christchurch in 2011 most deaths were from building collapse, above all the CTV building, while liquefaction mainly damaged land, houses and infrastructure.",
+     "body": "Auckland (Tāmaki Makaurau), built between two harbours on a narrow isthmus, is the main airport gateway, university and business centre; cargo is split among Tauranga, Auckland, Lyttelton and other ports. Auckland is also the most ethnically diverse city, with large Māori, Pacific and Asian communities. Its growth drives national debates about housing supply, transport and sprawl onto farmland and volcanic cones (maunga). Wellington (Pōneke) is the capital and a government city exposed to earthquake and tsunami risk; Christchurch (Ōtautahi) rebuilt after the 2010–11 earthquakes with a smaller centre and new suburbs on safer ground. Hamilton (Kirikiriroa), Tauranga and other North Island cities grow as Auckland's housing costs push households outward along motorway corridors. Housing geography sharpens the primacy problem: high Auckland prices relative to incomes push essential workers to long commutes, while intensification near transport corridors competes with protection of maunga, heritage and neighbourhood character.\n\nSmaller cities market affordability and lifestyle, yet their hospitals, universities and airports depend on national funding formulas that follow population. The urban system is therefore a political geography as well as a size ranking, and debates about where growth should go are debates about which places the state will equip for the future. Auckland's dominance must therefore be measured by function, not assumed from size alone. In Christchurch in 2011 most deaths were from building collapse, above all the CTV building, while liquefaction mainly damaged land, houses and infrastructure.",
      "sourceRefs": [
       "stats-nz-2024",
       "nijman-2020"
@@ -695,7 +706,7 @@
     },
     {
      "heading": "Pasture, irrigation and export dependence",
-     "body": "New Zealand's export economy rests on grass: dairy herds on Waikato and Canterbury plains, sheep and beef on hill country, kiwifruit and avocados in the Bay of Plenty, apples and wine in Hawke's Bay and Marlborough. Canterbury dairying depends on irrigation from alpine rivers and groundwater, raising nitrate and low-flow concerns; elsewhere, intensive dairying pressures waterways with sediment, nutrients and E. coli. Because the country is remote, exports travel far to Asia, Australia, North America and Europe, so shipping costs, biosecurity and trade access are geographic variables. Tourism, film, software and education diversify earnings but do not replace food exports. Water quality is the export model's central tension. Regional councils set nutrient limits, farmers fence waterways and plant riparian margins, and Māori co-governance arrangements over rivers such as the Waikato assert that waterways have their own standing and health. Consumers and regulators in export markets increasingly ask for environmental credentials, so catchment condition in Waikato or Canterbury becomes a trade variable in Shanghai or London. Geography links the paddock, the river and the supermarket shelf into one chain of accountability.",
+     "body": "New Zealand's export economy rests on grass: dairy herds on Waikato and Canterbury plains, sheep and beef on hill country, kiwifruit and avocados in the Bay of Plenty, apples and wine in Hawke's Bay and Marlborough. Canterbury dairying depends on irrigation from alpine rivers and groundwater, raising nitrate and low-flow concerns; elsewhere, intensive dairying pressures waterways with sediment, nutrients and E. coli. Because the country is remote, exports travel far to Asia, Australia, North America and Europe, so shipping costs, biosecurity and trade access are geographic variables. Tourism, film, software and education diversify earnings but do not replace food exports.\n\nWater quality is the export model's central tension. Regional councils set nutrient limits, farmers fence waterways and plant riparian margins, and Māori co-governance arrangements over rivers such as the Waikato assert that waterways have their own standing and health. Consumers and regulators in export markets increasingly ask for environmental credentials, so catchment condition in Waikato or Canterbury becomes a trade variable in Shanghai or London. Geography links the paddock, the river and the supermarket shelf into one chain of accountability.",
      "sourceRefs": [
       "world-bank-wdi",
       "ipcc-ar6-australasia-2022"
@@ -703,7 +714,7 @@
     },
     {
      "heading": "Hazards as everyday geography",
-     "body": "Earthquakes, tsunami, volcanic eruptions, floods, landslides and coastal erosion are not rare interruptions but planning conditions. The 2011 Christchurch earthquake killed 185 people, most in building collapse (above all the CTV building) and some by rockfall, while liquefaction caused extensive damage to land, houses and infrastructure rather than most deaths; the 2016 Kaikōura earthquake lifted coastline and blocked highways; Cyclone Gabrielle in 2023 flooded Hawke's Bay and Tairāwhiti (Gisborne), cutting roads and isolating towns. Hazard maps, building codes, land-use zoning and managed retreat debates follow from this exposure. Climate change intensifies heavy rainfall and sea-level rise on low coasts where many towns, ports and marae sit, so adaptation choices are also choices about which places remain viable. Insurance and lending translate hazard maps into household geography: as flood and coastal risk modelling improves, premiums rise or cover retreats in exposed places, affecting property values before any physical event occurs. Councils must decide whether to protect, accommodate or retreat, often with incomplete elevation data and strong attachment to place, including marae and urupā that cannot simply move. These decisions, repeated town by town, are where national climate policy becomes local land-use reality.",
+     "body": "Earthquakes, tsunami, volcanic eruptions, floods, landslides and coastal erosion are not rare interruptions but planning conditions. The 2011 Christchurch earthquake killed 185 people, most in building collapse (above all the CTV building) and some by rockfall, while liquefaction caused extensive damage to land, houses and infrastructure rather than most deaths; the 2016 Kaikōura earthquake lifted coastline and blocked highways; Cyclone Gabrielle in 2023 flooded Hawke's Bay and Tairāwhiti (Gisborne), cutting roads and isolating towns. Hazard maps, building codes, land-use zoning and managed retreat debates follow from this exposure. Climate change intensifies heavy rainfall and sea-level rise on low coasts where many towns, ports and marae sit, so adaptation choices are also choices about which places remain viable.\n\nInsurance and lending translate hazard maps into household geography: as flood and coastal risk modelling improves, premiums rise or cover retreats in exposed places, affecting property values before any physical event occurs. Councils must decide whether to protect, accommodate or retreat, often with incomplete elevation data and strong attachment to place, including marae and urupā that cannot simply move. These decisions, repeated town by town, are where national climate policy becomes local land-use reality.",
      "sourceRefs": [
       "ipcc-ar6-australasia-2022",
       "gns-science"
@@ -771,23 +782,24 @@
     },
     {
      "term": "Primate city",
-     "definition": "A city far larger than others in the system; Auckland holds about a third of national population.",
+     "definition": "A city far larger than others in the system; Auckland, at about 1.1 million on the Degree of Urbanization definition for 2025, is the largest city in the system; Wellington and Christchurch chart values use a different definition and year, so no exact primacy ratio is stated.",
      "sourceRefs": [
-      "un-wpp-2024"
+      "stats-nz-2024",
+      "un-wup-2025"
      ]
     },
     {
      "term": "Biosecurity",
      "definition": "Border and farm measures excluding pests and diseases that would damage export agriculture and native ecosystems.",
      "sourceRefs": [
-      "world-bank-wdi"
+      "nijman-2020"
      ]
     }
    ],
    "maps": [
     {
      "id": "nz-urban-system",
-     "title": "Aotearoa New Zealand: Auckland dominance and the urban system (locator and chart)",
+     "title": "Aotearoa New Zealand: national and city populations under stated definitions (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "New Zealand"
@@ -796,48 +808,52 @@
       {
        "label": "New Zealand population (approx.)",
        "value": 5.3,
-       "unit": "million people (2024)"
+       "unit": "million people (2024)",
+       "sourceRef": "stats-nz-2024"
       },
       {
-       "label": "Auckland population (approx.)",
+       "label": "Auckland city, Degree of Urbanization (approx.)",
        "value": 1.1,
        "unit": "million people, city (Degree of Urbanization, 2025)",
        "sourceRef": "un-wup-2025"
       },
       {
-       "label": "Wellington population (approx.)",
+       "label": "Wellington urban area (approx.)",
        "value": 0.43,
-       "unit": "million people (2024)"
+       "unit": "million people (2024, Stats NZ urban area)",
+       "sourceRef": "stats-nz-2024"
       },
       {
-       "label": "Christchurch population (approx.)",
+       "label": "Christchurch urban area (approx.)",
        "value": 0.4,
-       "unit": "million people (2024)"
+       "unit": "million people (2024, Stats NZ urban area)",
+       "sourceRef": "stats-nz-2024"
       }
      ],
-     "claim": "One northern port city dominates population and gateways while the larger South Island holds a minority of people.",
+     "claim": "Highlighted states locate the places named in the title; charted values are New Zealand population, Auckland city, Degree of Urbanization, Wellington urban area, Christchurch urban area. Context from the text, not drawn: Auckland dominates population and air gateway functions, while cargo is split among Tauranga, Auckland, Lyttelton and other ports; the larger South Island holds a minority of people.",
      "sourceRef": "stats-nz-2024",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (stats-nz-2024): official national statistics cited with acknowledgement; no agency geometry is reproduced.",
-     "attribution": "Made with Natural Earth (public domain). Data: Stats NZ Tatauranga Aotearoa (2024) Population estimates and urban area statistics. Boundaries and names do not imply endorsement.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Stats NZ Tatauranga Aotearoa (2024) Population estimates and urban area statistics.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (stats-nz-2024): values cited as facts with attribution; Data (un-wup-2025): CC BY 3.0 IGO..",
+     "attribution": "Made with Natural Earth (public domain). Data: Stats NZ Tatauranga Aotearoa (2024) Population estimates and urban area statistics.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.. Boundaries and names do not imply endorsement.",
      "projection": "New Zealand Transverse Mercator / equal-area inset",
-     "normalization": "Urban area populations, same definition and year. No thematic layer is drawn; the values named here are charted or stated in the chart note only.",
-     "classBreaks": "None - locator plus chart; no thematic classes, flow arrows, elevation shading or proportional symbols are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Auckland uses the Degree of Urbanization city definition for 2025; Wellington and Christchurch use Stats NZ urban-area figures for 2024, so city ratios are not directly comparable. Auckland is the largest city on either definition. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "stats-nz-2024",
+      "un-wup-2025",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "New Zealand": "New Zealand"
      },
-     "altText": "Aotearoa New Zealand: Auckland dominance and the urban system. Highlighted: New Zealand. Chart values — New Zealand population (approx.) 5.3 million people (2024); Auckland population (approx.) 1.7 million people (2024); Wellington population (approx.) 0.43 million people (2024); Christchurch population (approx.) 0.4 million people (2024). Claim: One northern port city dominates population and gateways while the larger South Island holds a minority of people. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Aotearoa New Zealand: national and city populations under stated definitions (locator and chart). Highlighted: New Zealand. Chart values — New Zealand population (approx.) 5.3 million people (2024); Auckland city, Degree of Urbanization (approx.) 1.1 million people, city (Degree of Urbanization, 2025); Wellington urban area (approx.) 0.43 million people (2024, Stats NZ urban area); Christchurch urban area (approx.) 0.4 million people (2024, Stats NZ urban area). Claim: Highlighted states locate the places named in the title; charted values are New Zealand population, Auckland city, Degree of Urbanization, Wellington urban area, Christchurch urban area. Context from the text, not drawn: Auckland dominates population and air gateway functions, while cargo is split among Tauranga, Auckland, Lyttelton and other ports; the larger South Island holds a minority of people. Direct labels, not colour alone, identify highlighted places."
     },
     {
      "id": "nz-hazards-exports",
-     "title": "New Zealand hazards and agricultural exports (locator and chart)",
-     "kind": "diagram",
+     "title": "New Zealand: dairy share of goods exports and derived remainder (locator and chart)",
+     "kind": "locator",
      "highlightRegions": [
       "New Zealand"
      ],
@@ -845,28 +861,37 @@
       {
        "label": "Dairy share of goods exports (approx.)",
        "value": 25,
-       "unit": "percent (stated years)"
+       "unit": "percent of goods exports (approximate multi-year share; observation year not stated)",
+       "sourceRef": "world-bank-wdi"
+      },
+      {
+       "label": "Other goods exports (derived remainder)",
+       "value": 75,
+       "unit": "percent of goods exports (approximate multi-year share; observation year not stated)",
+       "sourceRef": "world-bank-wdi"
       }
      ],
      "claim": "Dairy export share is charted and hazard geography is described in prose; no pasture–hazard overlap layer is supplied or shown.",
-     "sourceRef": "stats-nz-2024",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; export share cited from Stats NZ with acknowledgement (CC BY 4.0); no hazard-zone geometry is reproduced.",
-     "attribution": "Made with Natural Earth (public domain). Data: Stats NZ export statistics. Boundaries and names do not imply endorsement.",
-     "projection": "Diagram — no map projection (any locator inset uses the regional equal-area projection named in the figure note)",
-     "normalization": "Dairy share is an approximate multi-year share of goods exports; distance to Australia is stated in the chart note, not plotted with the percentage.",
-     "classBreaks": "None - locator plus chart; no flow arrows, hazard classes, maritime boundaries, ferry routes, elevation shading or protected-area classes are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "sourceRef": "world-bank-wdi",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: World Bank (2025) World Development Indicators. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (world-bank-wdi): CC BY 4.0.; Data (nijman-2020): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: World Bank (2025) World Development Indicators.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.. Boundaries and names do not imply endorsement.",
+     "projection": "New Zealand Transverse Mercator / equal-area inset",
+     "normalization": "Dairy share is an approximate multi-year share of goods exports with no observation year stated in the cited sources; the derived remainder is 100 minus the dairy share. Distance to Australia is stated in the chart note, not plotted with the percentage. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
-      "stats-nz-2024",
-      "natural-earth"
+      "world-bank-wdi",
+      "nijman-2020",
+      "natural-earth",
+      "stats-nz-2024"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "New Zealand": "New Zealand"
      },
-     "altText": "New Zealand hazards and agricultural exports (locator and chart). Highlighted: New Zealand. Chart values — Dairy share of goods exports (approx.) 25 percent (stated years). Claim: Dairy export share is charted and hazard geography is described in prose; no pasture–hazard overlap layer is supplied or shown. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): Distance to Australia (approx.) 2000 km across the Tasman Sea.",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): Distance to Australia (approx.) 2000 km across the Tasman Sea."
+     "altText": "New Zealand: dairy share of goods exports and derived remainder (locator and chart). Highlighted: New Zealand. Chart values — Dairy share of goods exports (approx.) 25 percent of goods exports (approximate multi-year share; observation year not stated); Other goods exports (derived remainder) 75 percent of goods exports (approximate multi-year share; observation year not stated). Claim: Dairy export share is charted and hazard geography is described in prose; no pasture–hazard overlap layer is supplied or shown. Chart note: Also stated (not plotted on the chart scale, different units): Distance to Australia (approx.) 2000 km across the Tasman Sea (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale, different units): Distance to Australia (approx.) 2000 km across the Tasman Sea (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -914,7 +939,7 @@
     },
     {
      "front": "What is meant by primate city?",
-     "back": "A city far larger than others in the system; Auckland holds about a third of national population.",
+     "back": "A city far larger than others in the system; Auckland, at about 1.1 million on the Degree of Urbanization definition for 2025, is the largest city in the system; Wellington and Christchurch chart values use a different definition and year, so no exact primacy ratio is stated.",
      "sourceRefs": [
       "un-wpp-2024"
      ]
@@ -948,13 +973,13 @@
      "question": "Auckland (Tāmaki Makaurau) is best described as:",
      "options": [
       "A capital city chosen for its central island location",
-      "A primate city holding about a third of population",
+      "A primate city, far larger than Wellington or Christchurch",
       "A small harbour town overshadowed by Wellington",
       "A mining port serving only the South Island interior"
      ],
      "answerIndex": 1,
-     "explanation": "Auckland dominates population, port and gateway functions.",
-     "claimRef": "auckland-primate",
+     "explanation": "Auckland is the largest city and main gateway; cargo is split among Tauranga, Auckland, Lyttelton and other ports, so any main-port claim needs a stated cargo measure.",
+     "claimRef": "auckland-dominance-and-the-urban-system",
      "mapRef": "nz-urban-system",
      "sourceRefs": [
       "stats-nz-2024"
@@ -963,14 +988,14 @@
     {
      "question": "The Southern Alps produce, on their eastern side:",
      "options": [
-      "Volcanic plateaus covered in recent lava fields",
-      "Monsoon rainfall that floods Canterbury every summer",
       "A rain shadow with drier plains suited to irrigation",
+      "Volcanic plateaus covered in recent lava fields and ash",
+      "Monsoon rainfall that floods Canterbury every summer",
       "Tropical forest extending to the Pacific coastline"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Descending air dries the east; irrigation supports dairying.",
-     "claimRef": "rain-shadow",
+     "claimRef": "pasture-irrigation-and-export-dependence",
      "mapRef": null,
      "sourceRefs": [
       "rowntree-2018"
@@ -979,14 +1004,14 @@
     {
      "question": "Te Tiriti o Waitangi (1840) matters geographically because:",
      "options": [
+      "Settlements return land and co-governance to iwi today",
       "It divided the islands between two rival colonial companies",
       "It banned Māori place names from official maps",
-      "Settlements return land and co-governance to iwi today",
       "It fixed the capital permanently at Wellington city"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Tribunal inquiries and settlements reshape land and governance.",
-     "claimRef": "tiriti-settlements",
+     "claimRef": "maori-homelands-te-tiriti-and-settlement-geography",
      "mapRef": null,
      "sourceRefs": [
       "waitangi-tribunal"
@@ -996,13 +1021,13 @@
      "question": "Christchurch's 2011 earthquake damage was worsened by:",
      "options": [
       "A tsunami that inundated the entire Canterbury coastal plain",
-      "Volcanic ashfall from an eruption near the city",
       "Liquefaction of water-saturated sediments under suburbs",
+      "Volcanic ashfall from an eruption near the city",
       "Landslides blocking the harbour entrance channel"
      ],
-     "answerIndex": 2,
-     "explanation": "Shaking liquefied sediments; buildings collapsed.",
-     "claimRef": "liquefaction",
+     "answerIndex": 1,
+     "explanation": "Liquefaction damaged land, houses and infrastructure in eastern suburbs, while most deaths came from building collapse, above all the CTV building.",
+     "claimRef": "hazards-as-everyday-geography",
      "mapRef": null,
      "sourceRefs": [
       "gns-science"
@@ -1013,12 +1038,12 @@
      "options": [
       "Greenhouse production sheltered from frost and coastal wind",
       "Rainfall equal to the wet West Coast districts",
-      "Imported feed shipped daily from Australian ports",
-      "Irrigation from alpine rivers and groundwater sources"
+      "Irrigation from alpine rivers and groundwater sources",
+      "Imported feed shipped daily from Australian ports"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Dry eastern plains need irrigation, raising water concerns.",
-     "claimRef": "irrigation",
+     "claimRef": "pasture-irrigation-and-export-dependence",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-australasia-2022"
@@ -1029,15 +1054,15 @@
      "options": [
       "Protection from all imported pests and diseases",
       "Complete isolation from Pacific migration and family networks",
-      "A cost gradient on trade, travel and shipping links",
-      "A barrier preventing any food exports to Asia"
+      "A barrier preventing any food exports to Asia",
+      "A cost gradient on trade, travel and shipping links"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Distance raises costs; networks still connect the islands.",
-     "claimRef": "remoteness",
+     "claimRef": "connectivity-remote-but-networked",
      "mapRef": null,
      "sourceRefs": [
-      "world-bank-wdi"
+      "nijman-2020"
      ]
     },
     {
@@ -1045,13 +1070,13 @@
      "options": [
       "Inland towns along the Southern Alps foothills",
       "The South Island's western coastal districts",
-      "Small islands surrounding the two main islands",
-      "The North Island, especially its northern half"
+      "The North Island, especially its northern half",
+      "Small islands surrounding the two main islands"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Population concentrates in the northern North Island.",
-     "claimRef": "population-distribution",
-     "mapRef": "nz-urban-system",
+     "claimRef": "two-main-islands-one-plate-boundary",
+     "mapRef": null,
      "sourceRefs": [
       "rowntree-2018"
      ]
@@ -1060,13 +1085,13 @@
      "question": "Managed retreat is debated where:",
      "options": [
       "Airports require longer runways for Pacific routes",
-      "Sea-level rise and flooding threaten low coastal places",
       "Dairy farms expand onto dry eastern plain country",
-      "Earthquake faults cross uninhabited alpine summits"
+      "Earthquake faults cross uninhabited alpine summits",
+      "Sea-level rise and flooding threaten low coastal places"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Retreat weighs defending versus relocating exposed places.",
-     "claimRef": "managed-retreat",
+     "claimRef": "hazards-as-everyday-geography",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-australasia-2022"
@@ -1107,7 +1132,7 @@
     {
      "id": "world-bank-wdi",
      "citation": "World Bank (2025) World Development Indicators.",
-     "locator": "Country series for population, GDP, trade, remittances, urban share and energy use, indicator and year as labelled; not a source for river length, mineral tonnage or crop output. https://databank.worldbank.org/source/world-development-indicators",
+     "locator": "Country series (population, GDP, trade, remittances, urban share, energy use and forest area), indicator and year as labelled. https://databank.worldbank.org/source/world-development-indicators",
      "vintage": "2025 release; observation years as labelled"
     },
     {
@@ -1154,15 +1179,15 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (2022) Natural Earth vector data, version 5.2.0, 1:10m Admin-0 countries and map units, with 1:110m for small-scale context.",
-     "locator": "De facto country geometry joined by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code, not display name; small states also shown by labelled point markers. Public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
-     "vintage": "Version 5.2.0 (2 June 2022); geometry is de facto and does not settle contested status",
-     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+     "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "110m Admin 0 Countries country polygons; small states absent from the polygons are shown as labelled point markers. Boundaries and names do not imply endorsement. https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries; de facto geometry, not a settlement of contested status",
+     "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "un-wup-2025",
      "citation": "United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
-     "locator": "File 21 city populations under the Degree of Urbanization: contiguous 1 km2 cells at at least 1,500 people/km2, total at least 50,000; 2025 city estimates as labelled, not municipal or metropolitan-region boundaries. CC BY 3.0 IGO. https://population.un.org/wup/downloads",
+     "locator": "File 21 city populations under the Degree of Urbanization: contiguous 1 km2 cells at least 1,500 people/km2, total at least 50,000; 2025 city estimates as labelled, not municipal or metropolitan-region boundaries. CC BY 3.0 IGO. https://population.un.org/wup/downloads",
      "vintage": "2025 revision, released 18 November 2025; 2025 estimates",
      "url": "https://population.un.org/wup/downloads"
     },
@@ -1180,7 +1205,7 @@
       {
        "heading": "Why this place, why this pattern",
        "bullets": [
-        "Aotearoa New Zealand is a temperate, mountainous archipelago of about 5.3 million people (2024 estimate), where one city, Auckland (Tāmaki Makaurau), holds roughly a third of the population and the rest spread through smaller cities, farming districts and Māori homelands."
+        "Aotearoa New Zealand is a temperate, mountainous archipelago of about 5.3 million people (2024 estimate), where one city, Auckland (Tāmaki Makaurau), is the largest city, with about 1.1 million people on the Degree of Urbanization definition for 2025, roughly a fifth of the national population on that definition and the rest spread through smaller cities, farming districts and Māori homelands."
        ],
        "mapRef": "nz-urban-system"
       },
@@ -1235,7 +1260,7 @@
       {
        "heading": "Framing the regional system",
        "bullets": [
-        "Aotearoa New Zealand is a temperate, mountainous archipelago of about 5.3 million people (2024 estimate), where one city, Auckland (Tāmaki Makaurau), holds roughly a third of the population and the rest spread through smaller cities, farming districts and Māori homelands.",
+        "Aotearoa New Zealand is a temperate, mountainous archipelago of about 5.3 million people (2024 estimate), where one city, Auckland (Tāmaki Makaurau), is the largest city, with about 1.1 million people on the Degree of Urbanization definition for 2025, roughly a fifth of the national population on that definition and the rest spread through smaller cities, farming districts and Māori homelands.",
         "The country exports food and fibre — dairy, meat, fruit, wine and timber — from wet western and irrigated eastern farmland, while earthquakes, volcanoes, floods and landslides shape where building is safe."
        ],
        "mapRef": "nz-urban-system"
@@ -1319,7 +1344,8 @@
    "hoursNormal": 3.5,
    "hoursAccelerated": 0,
    "code": null,
-   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data."
+   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
+   "_f": "/home/hatch/workspace/geography-site/content/27-oceania.json"
   },
   {
    "id": "melanesia-papua-new-guinea-fiji-high-islands-languages",
@@ -1330,7 +1356,7 @@
    "study": [
     {
      "heading": "High islands, steep interiors, coastal towns",
-     "body": "Melanesian islands are mostly volcanic and uplifted, with rugged interiors, short fast rivers and narrow coastal plains. Papua New Guinea's central cordillera holds densely farmed highland valleys — among the world's early agricultural heartlands — while its lowlands are swampy, malarial and thinly populated. Solomon Islands and Vanuatu are archipelagos of high islands with active volcanoes and frequent earthquakes and tsunamis. Fiji (Viti) combines a large main island, Viti Levu, with hundreds of smaller islands. Towns such as Port Moresby, Honiara, Port Vila and Suva sit on coasts as ports and capitals; reaching interior villages can still mean walking, small boats or airstrips rather than roads. The western half of New Guinea is administered by Indonesia, which states it is an integral part of Indonesia incorporated through the 1969 Act of Free Choice; Papuan independence leaders state that act, held under Indonesian administration after the 1962 New York Agreement, denied genuine self-determination. Both positions are attributed; the map line does not settle them.",
+     "body": "Melanesian islands are mostly volcanic and uplifted, with rugged interiors, short fast rivers and narrow coastal plains. Papua New Guinea's central cordillera holds densely farmed highland valleys — among the world's early agricultural heartlands — while its lowlands are swampy, malarial and thinly populated. Solomon Islands and Vanuatu are archipelagos of high islands with active volcanoes and frequent earthquakes and tsunamis. Fiji (Viti) combines a large main island, Viti Levu, with hundreds of smaller islands. Towns such as Port Moresby, Honiara, Port Vila and Suva sit on coasts as ports and capitals; reaching interior villages can still mean walking, small boats or airstrips rather than roads.\n\nThe western half of New Guinea is administered by Indonesia, which states it is an integral part of Indonesia incorporated through the 1969 Act of Free Choice; Papuan independence leaders state that act, held under Indonesian administration after the 1962 New York Agreement, denied genuine self-determination. Both positions are attributed; the map line does not settle them.",
      "sourceRefs": [
       "rowntree-2018",
       "spc-statistics",
@@ -1339,7 +1365,7 @@
     },
     {
      "heading": "Customary land and village agriculture",
-     "body": "Across Melanesia, most land is held under customary tenure by clans and lineages, not bought and sold as freehold. Families grow taro, yam, sweet potato, banana and greens in shifting gardens, raise pigs, and sell surplus at markets; wantok networks — obligations to kin and language-group members — distribute food, money and support. Customary tenure protects village livelihoods and identity, and it also means mines, plantations and town expansion require negotiation with landowner groups whose consent and benefit-sharing determine whether projects proceed peacefully. Where leases were imposed or benefits captured narrowly, disputes have turned violent, as around the Panguna mine on Bougainville. Marketplaces show this system in motion: women traders sell garden produce, betel nut and cooked food in towns from Goroka to Honiara, converting village agriculture into school fees and household cash. Urban settlements grow where rural migrants seek work and services, often on customary land at town edges, creating tenure arrangements that formal planning maps rarely capture. The village–town link, maintained by buses, boats, mobile money and wantok obligations, is the real settlement system; treating villages and towns as separate worlds misses how Melanesian households actually live. Bougainville’s Panguna mine sits inside a self-determination process: 97.7 percent voted for independence in the 2019 referendum held under the 2001 Peace Agreement. On 2 December 2026 the Papua New Guinea National Parliament voted 81 to 25 against ratifying that outcome; the Prime Minister proposed a transition with enhanced self-government, while the Autonomous Bougainville Government stated the vote rejected the Bougainvillean choice and that independence would continue to be pursued through the legal framework. Position as of December 2026. On 2 December 2026 Papua New Guinea’s National Parliament voted 81 to 25 against ratifying Bougainville’s 2019 independence referendum (97.7 per cent for independence); Bougainville leaders reaffirmed on 16 December 2026 a roadmap of self-government by 1 September 2027 and independence by 1 September 2030, while the Papua New Guinea prime minister proposed fifteen years of self-government. The outcome is therefore unresolved and dated, not settled independence.",
+     "body": "Across Melanesia, most land is held under customary tenure by clans and lineages, not bought and sold as freehold. Families grow taro, yam, sweet potato, banana and greens in shifting gardens, raise pigs, and sell surplus at markets; wantok networks — obligations to kin and language-group members — distribute food, money and support. Customary tenure protects village livelihoods and identity, and it also means mines, plantations and town expansion require negotiation with landowner groups whose consent and benefit-sharing determine whether projects proceed peacefully. Where leases were imposed or benefits captured narrowly, disputes have turned violent, as around the Panguna mine on Bougainville. Marketplaces show this system in motion: women traders sell garden produce, betel nut and cooked food in towns from Goroka to Honiara, converting village agriculture into school fees and household cash. Urban settlements grow where rural migrants seek work and services, often on customary land at town edges, creating tenure arrangements that formal planning maps rarely capture.\n\nThe village–town link, maintained by buses, boats, mobile money and wantok obligations, is the real settlement system; treating villages and towns as separate worlds misses how Melanesian households actually live. Bougainville’s Panguna mine sits inside a self-determination process: 97.7 percent voted for independence in the 2019 referendum held under the 2001 Peace Agreement. On 2 December 2026 the Papua New Guinea National Parliament voted 81 to 25 against ratifying that outcome; the Prime Minister proposed a transition with enhanced self-government, while the Autonomous Bougainville Government stated the vote rejected the Bougainvillean choice and that independence would continue to be pursued through the legal framework. Bougainville leaders reaffirmed on 16 December 2026 a roadmap of self-government by 1 September 2027 and independence by 1 September 2030. The outcome is therefore unresolved and dated, not settled independence.",
      "sourceRefs": [
       "spc-statistics",
       "nijman-2020",
@@ -1357,7 +1383,7 @@
     },
     {
      "heading": "Resource enclaves: mines, gas, logging, plantations",
-     "body": "Copper and gold mines (Ok Tedi, Porgera, Lihir), liquefied natural gas from the Papua New Guinea highlands to Port Moresby, nickel in New Caledonia, logging in Solomon Islands and Papua New Guinea, and sugar and tourism in Fiji earn foreign exchange through enclaves: fenced sites, dedicated ports, expatriate and fly-in labour, and royalties negotiated with the state and landowners. Enclaves can fund national budgets while nearby villages see little change in water, roads or clinics, and environmental costs — river sediment from Ok Tedi, deforestation, mine waste — fall locally. The geography question is always who is connected to the project and who only bears its costs. Logging illustrates the enclave pattern in forest form: concessions export round logs with limited local processing, roads open forest to hunting and gardening, and royalties divide landowner groups. Certification, protected areas and community forestry attempt different terms, with mixed results where state capacity is thin. Comparing a logging concession, a mine and a gas project on the same questions — who consented, who is employed, what infrastructure remains, what damage persists — teaches more than treating each commodity as a separate story.",
+     "body": "Copper and gold mines (Ok Tedi, Porgera, Lihir), liquefied natural gas from the Papua New Guinea highlands to Port Moresby, nickel in New Caledonia, logging in Solomon Islands and Papua New Guinea, and sugar and tourism in Fiji earn foreign exchange through enclaves: fenced sites, dedicated ports, expatriate and fly-in labour, and royalties negotiated with the state and landowners. Enclaves can fund national budgets while nearby villages see little change in water, roads or clinics, and environmental costs — river sediment from Ok Tedi, deforestation, mine waste — fall locally. The geography question is always who is connected to the project and who only bears its costs.\n\nLogging illustrates the enclave pattern in forest form: concessions export round logs with limited local processing, roads open forest to hunting and gardening, and royalties divide landowner groups. Certification, protected areas and community forestry attempt different terms, with mixed results where state capacity is thin. Comparing a logging concession, a mine and a gas project on the same questions — who consented, who is employed, what infrastructure remains, what damage persists — teaches more than treating each commodity as a separate story.",
      "sourceRefs": [
       "world-bank-wdi",
       "ipcc-ar6-small-islands-2022"
@@ -1365,7 +1391,7 @@
     },
     {
      "heading": "Fiji and New Caledonia: different colonial geographies",
-     "body": "Fiji (Viti) and New Caledonia show contrasting paths. Fiji's sugar economy brought indentured Indian labourers from 1879, creating Indo-Fijian communities alongside iTaukei (Indigenous Fijian) villages; land, leases and political power between these communities have structured coups and constitutions. New Caledonia remains a French collectivity where Kanak people are the Indigenous population; independence supporters call the territory Kanaky, while others support remaining with France, and referendums under the Nouméa Accord recorded votes to remain, with the final 2021 vote boycotted by many independence supporters. Names and status here are attributed positions, stated as their holders state them. New Caledonia after 2021: the final Nouméa Accord referendum that year was boycotted by many independence supporters and recorded a vote to remain with France. Unrest in May 2024 over a proposed expansion of the provincial electorate led France to suspend and then drop the change. The Bougival Accord of 12 July 2025 proposed a special-status state within France; the FLNKS subsequently rejected it, while supporters of remaining with France defended it. Status as of late 2025, with Kanak independence supporters calling the territory Kanaky.",
+     "body": "Fiji (Viti) and New Caledonia show contrasting paths. Fiji's sugar economy brought indentured Indian labourers from 1879, creating Indo-Fijian communities alongside iTaukei (Indigenous Fijian) villages; land, leases and political power between these communities have structured coups and constitutions. New Caledonia remains a French collectivity where Kanak people are the Indigenous population; independence supporters call the territory Kanaky, while others support remaining with France, and referendums under the Nouméa Accord recorded votes to remain, with the final 2021 vote boycotted by many independence supporters. Names and status here are attributed positions, stated as their holders state them.\n\nNew Caledonia after 2021: the final Nouméa Accord referendum that year was boycotted by many independence supporters and recorded a vote to remain with France. Unrest in May 2024 over a proposed expansion of the provincial electorate led France to suspend and then drop the change. The Bougival Accord of 12 July 2025 proposed a special-status state within France; the FLNKS subsequently rejected it, while supporters of remaining with France defended it. That was the position recorded in 2025, with Kanak independence supporters calling the territory Kanaky.",
      "sourceRefs": [
       "nijman-2020",
       "spc-statistics",
@@ -1374,7 +1400,7 @@
     },
     {
      "heading": "Climate, disasters and food security",
-     "body": "Melanesian coasts face cyclones, flooding, landslides, drought during El Niño, and sea-level rise salinising garden land and wells, especially on low islands within archipelagos. IPCC assessment for small islands finds food and water security already affected, with adaptation through resilient crops, water storage, coastal planting and relocation where necessary. Village agriculture buffers imported-food price shocks, but cash needs for school fees, fuel and medicine tie households to markets. Disaster response geography is hard: scattered islands, few wharves and airstrips, and the need to reach villages in many languages within days. Health geography compounds disaster risk: malaria in lowlands, dengue in towns, tuberculosis and non-communicable diseases linked to imported foods all strain small health systems. Climate change shifts disease ranges and water safety after floods. Adaptation planning that only counts cyclones and sea level, without clinics, water systems and food gardens, will misjudge what communities themselves prioritise, which is usually the combination of health, water, food and cash income together.",
+     "body": "Melanesian coasts face cyclones, flooding, landslides, drought during El Niño, and sea-level rise salinising garden land and wells, especially on low islands within archipelagos. IPCC assessment for small islands finds food and water security already affected, with adaptation through resilient crops, water storage, coastal planting and relocation where necessary. Village agriculture buffers imported-food price shocks, but cash needs for school fees, fuel and medicine tie households to markets. Disaster response geography is hard: scattered islands, few wharves and airstrips, and the need to reach villages in many languages within days.\n\nHealth geography compounds disaster risk: malaria in lowlands, dengue in towns, tuberculosis and non-communicable diseases linked to imported foods all strain small health systems. Climate change shifts disease ranges and water safety after floods. Adaptation planning that only counts cyclones and sea level, without clinics, water systems and food gardens, will misjudge what communities themselves prioritise, which is usually the combination of health, water, food and cash income together.",
      "sourceRefs": [
       "ipcc-ar6-small-islands-2022",
       "albert-2016"
@@ -1408,7 +1434,7 @@
      "term": "Resource enclave",
      "definition": "Export project weakly linked to surrounding economy: dedicated infrastructure, imported labour and royalties flowing elsewhere.",
      "sourceRefs": [
-      "world-bank-wdi"
+      "nijman-2020"
      ]
     },
     {
@@ -1450,7 +1476,7 @@
    "maps": [
     {
      "id": "melanesia-islands",
-     "title": "Melanesia: high islands from New Guinea to Fiji (Viti) (locator and chart)",
+     "title": "Melanesian states: Fiji, Solomon Islands and Vanuatu populations (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Papua New Guinea",
@@ -1463,33 +1489,36 @@
       {
        "label": "Fiji population (approx.)",
        "value": 0.93,
-       "unit": "million people (2024)"
+       "unit": "million people (2024)",
+       "sourceRef": "spc-statistics"
       },
       {
        "label": "Solomon Islands population (approx.)",
        "value": 0.74,
-       "unit": "million people (2024)"
+       "unit": "million people (2024)",
+       "sourceRef": "spc-statistics"
       },
       {
        "label": "Vanuatu population (approx.)",
        "value": 0.33,
-       "unit": "million people (2024)"
+       "unit": "million people (2024)",
+       "sourceRef": "spc-statistics"
       }
      ],
-     "claim": "Large high islands and archipelagos hold village farming populations, with capitals and ports on coasts.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Fiji population, Solomon Islands population, Vanuatu population. Context from the text, not drawn: Large high islands and archipelagos hold village farming populations, with capitals and ports on coasts.",
      "sourceRef": "spc-statistics",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across (Solomon Islands, Vanuatu, Fiji, New Caledonia (France)) are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (spc-statistics): Pacific Community (SPC) statistics reused with acknowledgement under SPC terms.",
-     "attribution": "Made with Natural Earth (public domain). Data: Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary. Boundaries and names do not imply endorsement.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary. Stated values in chart note: Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (spc-statistics): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary.; Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary.. Boundaries and names do not imply endorsement.",
      "projection": "Pacific-centred equal-area",
-     "normalization": "Population estimates; Papua New Guinea count uncertain between censuses. No thematic layer is drawn; the values named here are charted or stated in the chart note only.",
-     "classBreaks": "None - locator plus chart; no thematic classes, flow arrows, elevation shading or proportional symbols are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Population estimates; Papua New Guinea count uncertain between censuses. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "spc-statistics",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Papua New Guinea": "Papua New Guinea",
       "Solomon Is.": "Solomon Islands",
@@ -1497,13 +1526,13 @@
       "Fiji": "Fiji",
       "New Caledonia": "New Caledonia (France)"
      },
-     "altText": "Melanesia: high islands from New Guinea to Fiji (Viti). Highlighted: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Chart values — Fiji population (approx.) 0.93 million people (2024); Solomon Islands population (approx.) 0.74 million people (2024); Vanuatu population (approx.) 0.33 million people (2024). Claim: Large high islands and archipelagos hold village farming populations, with capitals and ports on coasts. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): Papua New Guinea population (approx.) 10.5 million people (2024 estimate, census-uncertain).",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): Papua New Guinea population (approx.) 10.5 million people (2024 estimate, census-uncertain)."
+     "altText": "Melanesian states: Fiji, Solomon Islands and Vanuatu populations (locator and chart). Highlighted: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Chart values — Fiji population (approx.) 0.93 million people (2024); Solomon Islands population (approx.) 0.74 million people (2024); Vanuatu population (approx.) 0.33 million people (2024). Claim: Highlighted states locate the places named in the title; charted values are Fiji population, Solomon Islands population, Vanuatu population. Context from the text, not drawn: Large high islands and archipelagos hold village farming populations, with capitals and ports on coasts. Chart note: Also stated (not plotted on the chart scale, different units): Papua New Guinea population (approx.) 10.5 million people (2024 estimate, census-uncertain) (source: spc-statistics). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale, different units): Papua New Guinea population (approx.) 10.5 million people (2024 estimate, census-uncertain) (source: spc-statistics)."
     },
     {
      "id": "melanesia-languages-resources",
-     "title": "Language diversity and resource enclaves",
-     "kind": "diagram",
+     "title": "Melanesian states: living languages in Papua New Guinea (locator and chart)",
+     "kind": "locator",
      "highlightRegions": [
       "Papua New Guinea",
       "Solomon Is.",
@@ -1515,23 +1544,25 @@
       {
        "label": "Living languages in Papua New Guinea (approx.)",
        "value": 840,
-       "unit": "languages"
+       "unit": "languages",
+       "sourceRef": "evans-2018"
       }
      ],
-     "claim": "Extreme language diversity and customary tenure mean projects and services must negotiate with many landowner and language groups.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Living languages in Papua New Guinea. Context from the text, not drawn: Extreme language diversity and customary tenure mean projects and services must negotiate with many landowner and language groups.",
      "sourceRef": "evans-2018",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across (Solomon Islands, Vanuatu, Fiji, New Caledonia (France)) are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (evans-2018): cited source values redrawn as facts with citation; no figure or text reproduced; no figure, text or geometry from this source is reproduced; cited values are redrawn as facts with attribution.",
-     "attribution": "Made with Natural Earth (public domain). Data: Evans, N. (2018) The languages of Southern New Guinea. In Palmer, B. (ed.) The Languages and Linguistics of the New Guinea Area. De Gruyter Mouton. Boundaries and names do not imply endorsement.",
-     "projection": "Diagram — no map projection (any locator inset uses the regional equal-area projection named in the figure note)",
-     "normalization": "Language counts depend on language/dialect criteria; tenure share is approximate",
-     "classBreaks": "Classes shown distinctly, not a numeric ramp",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Evans, N. (2018) The languages of Southern New Guinea. In Palmer, B. (ed.) The Languages and Linguistics of the New Guinea Area. De Gruyter Mouton. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (evans-2018): values cited as facts with attribution; Data (nijman-2020): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: Evans, N. (2018) The languages of Southern New Guinea. In Palmer, B. (ed.) The Languages and Linguistics of the New Guinea Area. De Gruyter Mouton.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.. Boundaries and names do not imply endorsement.",
+     "projection": "Pacific-centred equal-area",
+     "normalization": "Living-language count is an approximate national total as labelled. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "evans-2018",
+      "nijman-2020",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Papua New Guinea": "Papua New Guinea",
       "Solomon Is.": "Solomon Islands",
@@ -1539,8 +1570,8 @@
       "Fiji": "Fiji",
       "New Caledonia": "New Caledonia (France)"
      },
-     "altText": "Language diversity and resource enclaves. Highlighted: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Chart values — Living languages in Papua New Guinea (approx.) 840 languages. Claim: Extreme language diversity and customary tenure mean projects and services must negotiate with many landowner and language groups. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): Customary land share in PNG (approx.) 97 percent of land.",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): Customary land share in PNG (approx.) 97 percent of land."
+     "altText": "Melanesian states: living languages in Papua New Guinea (locator and chart). Highlighted: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Chart values — Living languages in Papua New Guinea (approx.) 840 languages. Claim: Highlighted states locate the places named in the title; charted values are Living languages in Papua New Guinea. Context from the text, not drawn: Extreme language diversity and customary tenure mean projects and services must negotiate with many landowner and language groups. Chart note: Also stated (not plotted on the chart scale, different units): Customary land share in PNG (approx.) 97 percent of land (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale, different units): Customary land share in PNG (approx.) 97 percent of land (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -1621,14 +1652,14 @@
     {
      "question": "Papua New Guinea's population figure should be quoted as:",
      "options": [
-      "An estimate with uncertainty between national censuses",
       "A figure excluding the densely farmed highland valleys",
       "A total smaller than Fiji's population in 2024",
+      "An estimate with uncertainty between national censuses",
       "An exact count updated annually by village registers"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Census gaps make PNG totals estimates, not exact counts.",
-     "claimRef": "png-population-uncertainty",
+     "claimRef": "common-errors-one-pacific-empty-bush-tribalism",
      "mapRef": "melanesia-islands",
      "sourceRefs": [
       "spc-statistics"
@@ -1638,13 +1669,13 @@
      "question": "Customary tenure means most Melanesian land is:",
      "options": [
       "Administered directly by national land ministries",
-      "Held by clans and lineages under customary law",
       "Owned by foreign plantation companies in freehold",
-      "Reserved exclusively for mining and logging leases"
+      "Reserved exclusively for mining and logging leases",
+      "Held by clans and lineages under customary law"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Clan tenure covers most land; projects negotiate consent.",
-     "claimRef": "customary-tenure",
+     "claimRef": "customary-land-and-village-agriculture",
      "mapRef": null,
      "sourceRefs": [
       "spc-statistics"
@@ -1653,14 +1684,14 @@
     {
      "question": "Tok Pisin functions in Papua New Guinea as:",
      "options": [
+      "A widely spoken creole linking many language groups",
       "A written language used only in colonial archives",
       "A trade language spoken solely in coastal ports",
-      "The Indigenous language of one highland valley only",
-      "A widely spoken creole linking many language groups"
+      "The Indigenous language of one highland valley only"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Tok Pisin is a national lingua franca and official language.",
-     "claimRef": "tok-pisin",
+     "claimRef": "linguistic-diversity-as-geography",
      "mapRef": null,
      "sourceRefs": [
       "evans-2018"
@@ -1671,28 +1702,28 @@
      "options": [
       "Royalties distributed equally to every citizen yearly in cash",
       "Complete local ownership of mines and export ports",
-      "Weak links between an export project and local economy",
-      "Farming villages supplying all mine food and labour"
+      "Farming villages supplying all mine food and labour",
+      "Weak links between an export project and local economy"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Enclaves export value while local links stay thin.",
-     "claimRef": "enclave",
+     "claimRef": "resource-enclaves-mines-gas-logging-plantations",
      "mapRef": null,
      "sourceRefs": [
-      "world-bank-wdi"
+      "nijman-2020"
      ]
     },
     {
      "question": "Fiji's Indo-Fijian communities originate mainly from:",
      "options": [
-      "Indentured labour migration for sugar plantations",
       "University exchanges with South Asian institutions",
+      "Indentured labour migration for sugar plantations",
       "Refugee resettlement after Pacific cyclones struck",
       "Recent tourism employment in coastal resorts only"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Indenture from 1879 created Indo-Fijian communities.",
-     "claimRef": "fiji-indenture",
+     "claimRef": "fiji-and-new-caledonia-different-colonial-geographies",
      "mapRef": null,
      "sourceRefs": [
       "nijman-2020"
@@ -1708,7 +1739,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Kanaky is the independence movement's name, attributed as such.",
-     "claimRef": "kanaky-attribution",
+     "claimRef": "fiji-and-new-caledonia-different-colonial-geographies",
      "mapRef": null,
      "sourceRefs": [
       "nijman-2020"
@@ -1717,14 +1748,14 @@
     {
      "question": "Highland valleys in Papua New Guinea are notable for:",
      "options": [
+      "Dense farming settlement in a rugged cordillera",
       "Empty grassland unused by any village communities",
       "Large mechanised wheat farms on flat plains",
-      "Port cities handling most national export trade",
-      "Dense farming settlement in a rugged cordillera"
+      "Port cities handling most national export trade"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Highland valleys are densely farmed and long inhabited.",
-     "claimRef": "highlands",
+     "claimRef": "high-islands-steep-interiors-coastal-towns",
      "mapRef": null,
      "sourceRefs": [
       "rowntree-2018"
@@ -1735,12 +1766,12 @@
      "options": [
       "A single national language understood everywhere",
       "Dense road networks reaching every interior village",
-      "Uniform mobile coverage across all archipelagos",
-      "Many languages and scattered island settlements"
+      "Many languages and scattered island settlements",
+      "Uniform mobile coverage across all archipelagos"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Language diversity and dispersion shape warning systems.",
-     "claimRef": "warnings",
+     "claimRef": "linguistic-diversity-as-geography",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-small-islands-2022"
@@ -1773,22 +1804,16 @@
    ],
    "sources": [
     {
-     "id": "un-wpp-2024",
-     "citation": "United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
-     "locator": "National population estimates only; city figures come from World Urbanization Prospects 2025. CC BY 3.0 IGO. https://population.un.org/wpp/",
-     "vintage": "2024 edition; 2024 national estimates as labelled"
-    },
-    {
      "id": "world-bank-wdi",
      "citation": "World Bank (2025) World Development Indicators.",
-     "locator": "Country series for population, GDP, trade, remittances, urban share and energy use, indicator and year as labelled; not a source for river length, mineral tonnage or crop output. https://databank.worldbank.org/source/world-development-indicators",
+     "locator": "Country series (population, GDP, trade, remittances, urban share, energy use and forest area), indicator and year as labelled. https://databank.worldbank.org/source/world-development-indicators",
      "vintage": "2025 release; observation years as labelled"
     },
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Pacific and polar realm chapters; region framework",
-     "vintage": "2020 edition; values as published for the stated year"
+     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "vintage": "2020 edition"
     },
     {
      "id": "rowntree-2018",
@@ -1835,15 +1860,15 @@
     {
      "id": "new-caledonia-bougival-2025",
      "citation": "Ministère des Outre-mer (France), Bougival Accord, 12 July 2025; FLNKS statements, August–October 2025.",
-     "locator": "After the boycotted 2021 referendum and the May 2024 unrest over the provincial electorate, the Bougival Accord proposed a special-status state within France; the FLNKS subsequently rejected the accord, while supporters of remaining with France defended it. Status as of late 2025.",
-     "vintage": "As of late 2025"
+     "locator": "After the boycotted 2021 referendum and the May 2024 unrest over the provincial electorate, the Bougival Accord proposed a special-status state within France; the FLNKS subsequently rejected the accord, while supporters of remaining with France defended it (position recorded in 2025).",
+     "vintage": "At the date stated in the cited source"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (2022) Natural Earth vector data, version 5.2.0, 1:10m Admin-0 countries and map units, with 1:110m for small-scale context.",
-     "locator": "De facto country geometry joined by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code, not display name; small states also shown by labelled point markers. Public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
-     "vintage": "Version 5.2.0 (2 June 2022); geometry is de facto and does not settle contested status",
-     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+     "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "110m Admin 0 Countries country polygons; small states absent from the polygons are shown as labelled point markers. Boundaries and names do not imply endorsement. https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries; de facto geometry, not a settlement of contested status",
+     "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "abg-bougainville-2026",
@@ -1948,7 +1973,7 @@
        "bullets": [
         "Copper and gold mines (Ok Tedi, Porgera, Lihir), liquefied natural gas from the Papua New Guinea highlands to Port Moresby, nickel in New Caledonia, logging in Solomon Islands and Papua New Guinea, and sugar and tourism in Fiji earn foreign exchange through enclaves: fenced sites, dedicated ports, expatriate and fly-in labour, and royalties negotiated with the state and landowners.",
         "Enclaves can fund national budgets while nearby villages see little change in water, roads or clinics, and environmental costs — river sediment from Ok Tedi, deforestation, mine waste — fall locally.",
-        "The geography question is always who is connected to the project and who only bears its costs.."
+        "The geography question is always who is connected to the project and who only bears its costs."
        ]
       },
       {
@@ -1998,7 +2023,8 @@
    "hoursNormal": 3.5,
    "hoursAccelerated": 2.3,
    "code": null,
-   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data."
+   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
+   "_f": "/home/hatch/workspace/geography-site/content/27-oceania.json"
   },
   {
    "id": "micronesia-polynesia-atolls-archipelagos-eezs-diaspora",
@@ -2009,7 +2035,7 @@
    "study": [
     {
      "heading": "Atolls: land built by reef, water held in lenses",
-     "body": "An atoll is a ring of low coral islets around a lagoon, built by reef growth on a sinking volcano. Soil is thin and salty, so farming depends on pits dug to the freshwater lens — rainwater floating on denser seawater beneath the islet — where taro-like pulaka grows, plus coconut, breadfruit and pandanus. Drought, overwash by storm waves and sea-level rise thin the lens and salinise pits, threatening drinking water before land disappears. Kiribati and Tuvalu are almost entirely atolls; the Marshall Islands (Aelōn̄ kein Ad), Federated States of Micronesia and Palau (Belau) mix atolls with higher volcanic islands that hold more water and farmland. Land tenure on atolls is finely divided: islet plots pass through lineages, causeways link islets and alter lagoon flushing, and reclamation for housing or runways changes sediment movement along shores. A seawall protecting one village can starve a neighbouring beach of sand, so coastal defence is a collective decision across a whole atoll, not a household one. These micro-geographies decide whether adaptation works, which is why engineers who ignore tenure and sediment pathways build structures that fail socially or physically within a few seasons.",
+     "body": "An atoll is a ring of low coral islets around a lagoon, built by reef growth on a sinking volcano. Soil is thin and salty, so farming depends on pits dug to the freshwater lens — rainwater floating on denser seawater beneath the islet — where taro-like pulaka grows, plus coconut, breadfruit and pandanus. Drought, overwash by storm waves and sea-level rise thin the lens and salinise pits, threatening drinking water before land disappears. Kiribati and Tuvalu are almost entirely atolls; the Marshall Islands (Aelōn̄ kein Ad), Federated States of Micronesia and Palau (Belau) mix atolls with higher volcanic islands that hold more water and farmland.\n\nLand tenure on atolls is finely divided: islet plots pass through lineages, causeways link islets and alter lagoon flushing, and reclamation for housing or runways changes sediment movement along shores. A seawall protecting one village can starve a neighbouring beach of sand, so coastal defence is a collective decision across a whole atoll, not a household one. These micro-geographies decide whether adaptation works, which is why engineers who ignore tenure and sediment pathways build structures that fail socially or physically within a few seasons.",
      "sourceRefs": [
       "ipcc-ar6-small-islands-2022",
       "storlazzi-2018"
@@ -2025,7 +2051,7 @@
     },
     {
      "heading": "EEZs and tuna: jurisdiction larger than land",
-     "body": "Under the UN Convention on the Law of the Sea, each island state claims an exclusive economic zone (EEZ) extending 200 nautical miles from its coasts. Kiribati's EEZ covers about 3.4 million km² against land of about 800 km²; Tuvalu, Nauru (Naoero) and the Marshall Islands show similar ratios. Licensing foreign tuna fleets, coordinated through the Parties to the Nauru Agreement vessel-day scheme, is a leading government revenue source for several states. Pacific leaders describe this as a Blue Pacific continent of ocean jurisdiction. Fisheries geography thus inverts the land map: small populations govern very large, valuable sea areas. Tuna geography is also climate geography: warming shifts tuna distribution eastward in some projections, potentially moving fish from western Pacific EEZs toward the high seas and eastern states, with revenue consequences for governments that budget licence income years ahead. Regional agencies model these shifts and negotiate access arrangements accordingly. The ocean estate is therefore not a fixed asset; its value moves with currents, fish behaviour and fleet economics, and small administrations must plan for that movement.",
+     "body": "Under the UN Convention on the Law of the Sea, each island state claims an exclusive economic zone (EEZ) extending 200 nautical miles from its coasts. Kiribati's EEZ covers about 3.4 million km² against land of about 800 km²; Tuvalu, Nauru (Naoero) and the Marshall Islands show similar ratios. Licensing foreign tuna fleets, coordinated through the Parties to the Nauru Agreement vessel-day scheme, is a leading government revenue source for several states. Pacific leaders describe this as a Blue Pacific continent of ocean jurisdiction. Fisheries geography thus inverts the land map: small populations govern very large, valuable sea areas.\n\nTuna geography is also climate geography: warming shifts tuna distribution eastward in some projections, potentially moving fish from western Pacific EEZs toward the high seas and eastern states, with revenue consequences for governments that budget licence income years ahead. Regional agencies model these shifts and negotiate access arrangements accordingly. The ocean estate is therefore not a fixed asset; its value moves with currents, fish behaviour and fleet economics, and small administrations must plan for that movement.",
      "sourceRefs": [
       "spc-statistics",
       "world-bank-wdi"
@@ -2033,10 +2059,11 @@
     },
     {
      "heading": "Connectivity: ships, planes, cables and cost",
-     "body": "Dispersion makes transport the binding constraint. Outer islands depend on infrequent cargo ships, small aircraft, and fuel that arrives by sea; a missed sailing means shortages of rice, fuel and medicine. Air links hub through Nadi (Fiji), Auckland, Honolulu and Guam, and undersea cables increasingly connect capitals, though outer-island connectivity lags. Micronesia's states also differ politically: Palau (Belau), the Marshall Islands and the Federated States of Micronesia hold Compacts of Free Association with the United States, allowing citizens to live and work there; Kiribati and Tuvalu citizens use labour schemes in Australia and New Zealand, including climate-mobility arrangements such as the Australia–Tuvalu Falepili Union (2023). Digital connectivity is changing dispersion without removing it: mobile money, telemedicine, distance education and weather warnings reach outer islands where cables or satellite links land, while repair, power supply and affordability remain constraints. A clinic consultation by video still ends with a boat or plane if a patient needs surgery. Geographers therefore measure connectivity in layers — signal, cost, skills, transport backup — rather than treating coverage maps as proof that distance has disappeared.",
+     "body": "Dispersion makes transport the binding constraint. Outer islands depend on infrequent cargo ships, small aircraft, and fuel that arrives by sea; a missed sailing means shortages of rice, fuel and medicine. Air links hub through Nadi (Fiji), Auckland, Honolulu and Guam, and undersea cables increasingly connect capitals, though outer-island connectivity lags. Micronesia's states also differ politically: Palau (Belau), the Marshall Islands and the Federated States of Micronesia hold Compacts of Free Association with the United States, allowing citizens to live and work there; Kiribati and Tuvalu citizens use labour schemes in Australia and New Zealand, including climate-mobility arrangements such as the Australia–Tuvalu Falepili Union (2023).\n\nDigital connectivity is changing dispersion without removing it: mobile money, telemedicine, distance education and weather warnings reach outer islands where cables or satellite links land, while repair, power supply and affordability remain constraints. A clinic consultation by video still ends with a boat or plane if a patient needs surgery. Geographers therefore measure connectivity in layers — signal, cost, skills, transport backup — rather than treating coverage maps as proof that distance has disappeared.",
      "sourceRefs": [
       "spc-statistics",
-      "nijman-2020"
+      "nijman-2020",
+      "australia-tuvalu-falepili-2023"
      ]
     },
     {
@@ -2090,7 +2117,7 @@
      "term": "Remittances",
      "definition": "Money sent home by diaspora members, funding housing, education, church and village obligations in island states.",
      "sourceRefs": [
-      "world-bank-wdi"
+      "nijman-2020"
      ]
     },
     {
@@ -2125,7 +2152,7 @@
    "maps": [
     {
      "id": "micro-poly-eez",
-     "title": "Micronesia and Polynesia: small land, vast exclusive economic zones (locator and chart)",
+     "title": "Micronesia and Polynesia: Kiribati land area and exclusive economic zone (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Kiribati",
@@ -2142,29 +2169,30 @@
       {
        "label": "Kiribati land area (approx.)",
        "value": 811,
-       "unit": "km2"
+       "unit": "km2",
+       "sourceRef": "spc-statistics"
       },
       {
-       "label": "Combined exclusive economic zones, Micronesia and Polynesia (approx.)",
+       "label": "Kiribati exclusive economic zone (approx.)",
        "value": 3440000,
        "unit": "km2",
        "sourceRef": "spc-statistics"
       }
      ],
-     "claim": "Small land areas sit inside vast exclusive economic zones: the chart plots land area against EEZ area on the same km2 scale, so the ocean-to-land contrast is visible rather than only stated.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Kiribati land area, Kiribati exclusive economic zone. Context from the text, not drawn: Kiribati alone has an exclusive economic zone of about 3.44 million km², dwarfing its land area; other Micronesian and Polynesian states likewise hold ocean jurisdiction far larger than their land.",
      "sourceRef": "spc-statistics",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across (Kiribati, Tuvalu, Samoa, Tonga, Marshall Islands, Palau, Micronesia, Nauru, French Polynesia) are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (spc-statistics): Pacific Community (SPC) statistics reused with acknowledgement under SPC terms.",
-     "attribution": "Made with Natural Earth (public domain). Data: Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary. Boundaries and names do not imply endorsement.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary. Stated values in chart note: Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (spc-statistics): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary.; Pacific Community (SPC), Statistics for Development Division (2024) Pacific Data Hub and Pocket Statistical Summary.. Boundaries and names do not imply endorsement.",
      "projection": "Pacific-centred equal-area (180 degree centre)",
-     "normalization": "EEZ areas as declared; land areas as surveyed. No thematic layer is drawn; the values named here are charted or stated in the chart note only.",
-     "classBreaks": "None - locator plus chart; no thematic classes, flow arrows, elevation shading or proportional symbols are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Land area and exclusive economic zone differ by orders of magnitude, so read labels, not bar lengths. Small highlighted states are shown by labelled point markers, not country polygons. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "spc-statistics",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Kiribati": "Kiribati",
       "Tuvalu": "Tuvalu",
@@ -2176,13 +2204,13 @@
       "Nauru": "Nauru",
       "Fr. Polynesia": "French Polynesia"
      },
-     "altText": "Micronesia and Polynesia: small land, vast exclusive economic zones. Highlighted: Kiribati, Tuvalu, Samoa, Tonga, Marshall Islands, Palau, Micronesia, Nauru, French Polynesia. Chart values — Kiribati land area (approx.) 811 km2. Claim: Ocean jurisdiction dwarfs land area, so fisheries and sovereignty geography invert the land map. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): Kiribati EEZ (approx.) 3.44 million km2; Tuvalu population (approx.) 11 thousand people (2024); Samoa population (approx.) 0.22 million people (2024).",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): Kiribati EEZ (approx.) 3.44 million km2; Tuvalu population (approx.) 11 thousand people (2024); Samoa population (approx.) 0.22 million people (2024)."
+     "altText": "Micronesia and Polynesia: Kiribati land area and exclusive economic zone (locator and chart). Highlighted: Kiribati, Tuvalu, Samoa, Tonga, Marshall Islands, Palau, Micronesia, Nauru, French Polynesia. Chart values — Kiribati land area (approx.) 811 km2; Kiribati exclusive economic zone (approx.) 3440000 km2. Claim: Highlighted states locate the places named in the title; charted values are Kiribati land area, Kiribati exclusive economic zone. Context from the text, not drawn: Kiribati alone has an exclusive economic zone of about 3.44 million km², dwarfing its land area; other Micronesian and Polynesian states likewise hold ocean jurisdiction far larger than their land. Chart note: Also stated (not plotted on the chart scale, different units): Tuvalu population (approx.) 11 thousand people (2024); Samoa population (approx.) 0.22 million people (2024) (source: spc-statistics). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale, different units): Tuvalu population (approx.) 11 thousand people (2024); Samoa population (approx.) 0.22 million people (2024) (source: spc-statistics)."
     },
     {
      "id": "atoll-cross-section",
-     "title": "Atoll cross-section: reef, islet, freshwater lens and taro pits",
-     "kind": "diagram",
+     "title": "Atoll states: typical atoll elevation and Maldives mean elevation comparator (locator and chart)",
+     "kind": "locator",
      "highlightRegions": [
       "Kiribati",
       "Tuvalu",
@@ -2192,29 +2220,37 @@
       {
        "label": "Typical atoll elevation (approx.)",
        "value": 3,
-       "unit": "metres above sea level"
+       "unit": "metres above sea level",
+       "sourceRef": "ipcc-ar6-small-islands-2022"
+      },
+      {
+       "label": "Maldives mean elevation (approx., comparator)",
+       "value": 1,
+       "unit": "metres above sea level",
+       "sourceRef": "nijman-2020"
       }
      ],
-     "claim": "Habitability depends on the freshwater lens, which drought and overwash thin before land is permanently inundated.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Typical atoll elevation, Maldives mean elevation (approx., comparator). Context from the text, not drawn: A typical atoll islet sits only a few metres above sea level, with a freshwater lens floating on seawater beneath it; no surveyed cross-section geometry is drawn.",
      "sourceRef": "ipcc-ar6-small-islands-2022",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across (Kiribati, Tuvalu, Marshall Islands) are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (ipcc-ar6-small-islands-2022): IPCC assessment values redrawn with citation; no IPCC figure or text reproduced; no IPCC figure or text is reproduced; assessment findings are cited.",
-     "attribution": "Made with Natural Earth (public domain). Data: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Chapter 15: Small Islands. Cambridge University Press. Boundaries and names do not imply endorsement.",
-     "projection": "Diagram — no map projection",
-     "normalization": "Schematic section, not to scale; lens thickness varies seasonally",
-     "classBreaks": "None — schematic diagram",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Chapter 15: Small Islands. Cambridge University Press.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (ipcc-ar6-small-islands-2022): assessment values cited as facts; Data (nijman-2020): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Chapter 15: Small Islands. Cambridge University Press.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.. Boundaries and names do not imply endorsement.",
+     "projection": "Pacific-centred equal-area (180 degree centre)",
+     "normalization": "Typical atoll elevation as labelled, in metres above sea level. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "ipcc-ar6-small-islands-2022",
+      "nijman-2020",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Kiribati": "Kiribati",
       "Tuvalu": "Tuvalu",
       "Marshall Is.": "Marshall Islands"
      },
-     "altText": "Atoll cross-section: reef, islet, freshwater lens and taro pits. Highlighted: Kiribati, Tuvalu, Marshall Islands. Chart values — Typical atoll elevation (approx.) 3 metres above sea level. Claim: Habitability depends on the freshwater lens, which drought and overwash thin before land is permanently inundated. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Atoll states: typical atoll elevation and Maldives mean elevation comparator (locator and chart). Highlighted: Kiribati, Tuvalu, Marshall Islands. Chart values — Typical atoll elevation (approx.) 3 metres above sea level; Maldives mean elevation (approx., comparator) 1 metres above sea level. Claim: Highlighted states locate the places named in the title; charted values are Typical atoll elevation, Maldives mean elevation (approx., comparator). Context from the text, not drawn: A typical atoll islet sits only a few metres above sea level, with a freshwater lens floating on seawater beneath it; no surveyed cross-section geometry is drawn. Direct labels, not colour alone, identify highlighted places."
     }
    ],
    "cards": [
@@ -2297,12 +2333,12 @@
      "options": [
       "A single volcanic island near the Asian mainland",
       "A landlocked state dependent on river transport",
-      "Small atoll land with an EEZ of millions of km2",
-      "Large high islands with a narrow coastal sea zone"
+      "Large high islands with a narrow coastal sea zone",
+      "Small atoll land with an EEZ of millions of km2"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Land is about 800 km²; the EEZ is about 3.4 million km².",
-     "claimRef": "eez-ratio",
+     "claimRef": "eezs-and-tuna-jurisdiction-larger-than-land",
      "mapRef": "micro-poly-eez",
      "sourceRefs": [
       "spc-statistics"
@@ -2311,15 +2347,15 @@
     {
      "question": "Atoll drinking water depends mainly on:",
      "options": [
-      "A rainwater lens floating above denser seawater",
       "Deep artesian aquifers under volcanic bedrock",
-      "Desalination plants on every inhabited islet",
+      "A rainwater lens floating above denser seawater",
+      "Desalination plants on the larger inhabited islands",
       "Rivers flowing from mountainous island interiors"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "The freshwater lens supplies wells and taro pits.",
-     "claimRef": "freshwater-lens",
-     "mapRef": "atoll-cross-section",
+     "claimRef": "atolls-land-built-by-reef-water-held-in-lenses",
+     "mapRef": null,
      "sourceRefs": [
       "storlazzi-2018"
      ]
@@ -2327,16 +2363,17 @@
     {
      "question": "Remittances in Sāmoa and Tonga mainly reflect:",
      "options": [
-      "Large diasporas funding family and village obligations",
       "Tuna licence fees paid by distant-water fleets",
       "Mining companies paying royalties to landowning households",
+      "Large diasporas funding family and village obligations",
       "Tourist spending in capital city hotel districts"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Diaspora households send money for family and village needs.",
-     "claimRef": "remittances",
+     "claimRef": "polynesian-archipelagos-high-islands-and-diaspora",
      "mapRef": null,
      "sourceRefs": [
+      "nijman-2020",
       "world-bank-wdi"
      ]
     },
@@ -2350,7 +2387,7 @@
      ],
      "answerIndex": 3,
      "explanation": "Limited days raise the price fleets pay for access.",
-     "claimRef": "vessel-days",
+     "claimRef": "eezs-and-tuna-jurisdiction-larger-than-land",
      "mapRef": null,
      "sourceRefs": [
       "spc-statistics"
@@ -2366,7 +2403,7 @@
      ],
      "answerIndex": 2,
      "explanation": "The three Micronesian compact states hold these agreements.",
-     "claimRef": "compacts",
+     "claimRef": "connectivity-ships-planes-cables-and-cost",
      "mapRef": null,
      "sourceRefs": [
       "nijman-2020"
@@ -2376,13 +2413,13 @@
      "question": "IPCC small-islands assessment stresses habitability is threatened first through:",
      "options": [
       "Permanent inundation of all land within a decade",
-      "Loss of EEZ jurisdiction as coastlines retreat",
       "Water and food systems under flooding and salinisation",
+      "Loss of EEZ jurisdiction as coastlines retreat",
       "Collapse of tuna stocks across the whole Pacific"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Freshwater and crops fail before land disappears.",
-     "claimRef": "habitability",
+     "claimRef": "sea-level-rise-and-habitability",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-small-islands-2022"
@@ -2391,14 +2428,14 @@
     {
      "question": "Outer-island shortages most often follow from:",
      "options": [
+      "Infrequent shipping and dependence on imported fuel",
       "Bans on inter-island travel by national governments",
       "Excess local production overwhelming storage capacity",
-      "Road closures after landslides in island interiors",
-      "Infrequent shipping and dependence on imported fuel"
+      "Road closures after landslides in island interiors"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Dispersion and shipping frequency bind outer islands.",
-     "claimRef": "connectivity",
+     "claimRef": "connectivity-ships-planes-cables-and-cost",
      "mapRef": null,
      "sourceRefs": [
       "spc-statistics"
@@ -2407,14 +2444,14 @@
     {
      "question": "The Blue Pacific framing presents the region as:",
      "options": [
-      "A single state under Pacific Islands Forum rule",
       "A continent of ocean jurisdiction and stewardship",
+      "A single state under Pacific Islands Forum rule",
       "An empty ocean separating Asia from the distant Americas",
       "A set of tiny islands awaiting external rescue"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Leaders frame ocean jurisdiction as collective identity.",
-     "claimRef": "blue-pacific",
+     "claimRef": "eezs-and-tuna-jurisdiction-larger-than-land",
      "mapRef": null,
      "sourceRefs": [
       "spc-statistics"
@@ -2447,22 +2484,16 @@
    ],
    "sources": [
     {
-     "id": "un-wpp-2024",
-     "citation": "United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
-     "locator": "National population estimates only; city figures come from World Urbanization Prospects 2025. CC BY 3.0 IGO. https://population.un.org/wpp/",
-     "vintage": "2024 edition; 2024 national estimates as labelled"
-    },
-    {
      "id": "world-bank-wdi",
      "citation": "World Bank (2025) World Development Indicators.",
-     "locator": "Country series for population, GDP, trade, remittances, urban share and energy use, indicator and year as labelled; not a source for river length, mineral tonnage or crop output. https://databank.worldbank.org/source/world-development-indicators",
+     "locator": "Country series (population, GDP, trade, remittances, urban share, energy use and forest area), indicator and year as labelled. https://databank.worldbank.org/source/world-development-indicators",
      "vintage": "2025 release; observation years as labelled"
     },
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Pacific and polar realm chapters; region framework",
-     "vintage": "2020 edition; values as published for the stated year"
+     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "vintage": "2020 edition"
     },
     {
      "id": "ipcc-ar6-small-islands-2022",
@@ -2484,10 +2515,16 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (2022) Natural Earth vector data, version 5.2.0, 1:10m Admin-0 countries and map units, with 1:110m for small-scale context.",
-     "locator": "De facto country geometry joined by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code, not display name; small states also shown by labelled point markers. Public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
-     "vintage": "Version 5.2.0 (2 June 2022); geometry is de facto and does not settle contested status",
-     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+     "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "110m Admin 0 Countries country polygons; small states absent from the polygons are shown as labelled point markers. Boundaries and names do not imply endorsement. https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries; de facto geometry, not a settlement of contested status",
+     "url": "https://www.naturalearthdata.com/"
+    },
+    {
+     "id": "australia-tuvalu-falepili-2023",
+     "citation": "Australia and Tuvalu (2023) Australia–Tuvalu Falepili Union.",
+     "locator": "Climate mobility pathway and bilateral cooperation arrangements announced in 2023.",
+     "vintage": "Announced 10 November 2023"
     }
    ],
    "lecture": {
@@ -2594,7 +2631,7 @@
        "bullets": [
         "IPCC assessment for small islands finds sea-level rise already increasing flooding, erosion and salinisation, with habitability threatened through water and food systems before permanent inundation.",
         "Peer-reviewed modelling of atoll flooding finds wave-driven overwash can make some atolls uninhabitable for freshwater by mid-century under higher emissions, while island landforms can also accrete sediment in places.",
-        "Responses span raising land (as in Tuvalu's reclamation and Kiribati's plans), protecting lenses, resilient crops, and planned mobility with dignity — the phrase Pacific governments use for migration that preserves culture, citizenship and land rights rather than treating people as displaced.."
+        "Responses span raising land (as in Tuvalu's reclamation and Kiribati's plans), protecting lenses, resilient crops, and planned mobility with dignity — the phrase Pacific governments use for migration that preserves culture, citizenship and land rights rather than treating people as displaced."
        ]
       },
       {
@@ -2636,7 +2673,8 @@
    "hoursNormal": 3.5,
    "hoursAccelerated": 2.3,
    "code": null,
-   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data."
+   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
+   "_f": "/home/hatch/workspace/geography-site/content/27-oceania.json"
   }
  ]
 }
