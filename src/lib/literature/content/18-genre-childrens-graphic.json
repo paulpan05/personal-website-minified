@@ -47,7 +47,7 @@
        "sourceRefs": [
         {
          "sourceId": "frow",
-         "locator": "chapters on genre, value, and institutions"
+         "locator": "ch. 1, 'Approaching genre'; ch. 6, 'System and history'"
         }
        ]
       },
@@ -56,7 +56,7 @@
        "sourceRefs": [
         {
          "sourceId": "frow",
-         "locator": "chapters on genre, value, and institutions"
+         "locator": "ch. 1, 'Approaching genre'; ch. 6, 'System and history'"
         }
        ]
       },
@@ -113,7 +113,7 @@
        "sourceRefs": [
         {
          "sourceId": "fowler",
-         "locator": "chapters on the generic repertoire and family resemblance"
+         "locator": "discussion of the generic repertoire and family resemblance"
         }
        ]
       },
@@ -122,7 +122,7 @@
        "sourceRefs": [
         {
          "sourceId": "frow",
-         "locator": "chapters on genre mixing and transformation"
+         "locator": "ch. 2, 'Simple and complex genres'; ch. 6, 'System and history'"
         }
        ]
       },
@@ -131,7 +131,7 @@
        "sourceRefs": [
         {
          "sourceId": "fowler",
-         "locator": "chapters on generic change and prestige"
+         "locator": "discussion of generic change, kinds, and modes"
         }
        ]
       }
@@ -146,7 +146,7 @@
        "sourceRefs": [
         {
          "sourceId": "frow",
-         "locator": "chapters on genre, value, and institutions"
+         "locator": "ch. 1, 'Approaching genre'; ch. 6, 'System and history'"
         }
        ]
       },
@@ -164,7 +164,7 @@
        "sourceRefs": [
         {
          "sourceId": "fowler",
-         "locator": "chapters on kinds, modes, and subgenres"
+         "locator": "discussion of kinds, modes, and subgenres"
         }
        ]
       }
@@ -179,7 +179,7 @@
        "sourceRefs": [
         {
          "sourceId": "frow",
-         "locator": "Introduction and concluding chapter"
+         "locator": "Introduction; ch. 6, 'System and history'"
         }
        ]
       },
@@ -188,7 +188,7 @@
        "sourceRefs": [
         {
          "sourceId": "fowler",
-         "locator": "chapters on generic change and prestige"
+         "locator": "discussion of generic change, kinds, and modes"
         }
        ]
       }
@@ -256,7 +256,7 @@
      "sourceRefs": [
       {
        "sourceId": "fowler",
-       "locator": "chapters on the generic repertoire and family resemblance"
+       "locator": "discussion of the generic repertoire and family resemblance"
       }
      ]
     },
@@ -278,7 +278,7 @@
      "sourceRefs": [
       {
        "sourceId": "frow",
-       "locator": "Introduction and concluding chapter"
+       "locator": "Introduction; ch. 6, 'System and history'"
       }
      ]
     },
@@ -300,7 +300,7 @@
      "sourceRefs": [
       {
        "sourceId": "frow",
-       "locator": "chapters on genre mixing and transformation"
+       "locator": "ch. 2, 'Simple and complex genres'; ch. 6, 'System and history'"
       }
      ]
     },
@@ -311,7 +311,7 @@
      "sourceRefs": [
       {
        "sourceId": "frow",
-       "locator": "chapters on genre, value, and institutions"
+       "locator": "ch. 1, 'Approaching genre'; ch. 6, 'System and history'"
       }
      ]
     }
@@ -331,7 +331,7 @@
      "sourceRefs": [
       {
        "sourceId": "fowler",
-       "locator": "chapters on the generic repertoire and family resemblance"
+       "locator": "discussion of the generic repertoire and family resemblance"
       }
      ]
     },
@@ -339,12 +339,12 @@
      "id": "GE1-Q2",
      "question": "Todorov's fantastic depends chiefly on which reader state?",
      "options": [
-      "Complete certainty that magic is real",
-      "Hesitation between two rival explanations",
       "Boredom with an overly familiar monster",
-      "Recognition of a parodied earlier genre"
+      "Recognition of a parodied earlier genre",
+      "Hesitation between two rival explanations",
+      "Complete certainty that magic is real"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "The fantastic lasts while natural and supernatural accounts both remain possible.",
      "sourceRefs": [
       {
@@ -376,16 +376,16 @@
      "question": "For Frow, genre labels also do which kind of work?",
      "options": [
       "They weaken institutional influence on reading",
-      "They translate foreign works automatically",
+      "They organise knowledge, value, and access",
       "They signal a work's artistic quality",
-      "They organise knowledge, value, and access"
+      "They translate foreign works automatically"
      ],
-     "correct": 3,
+     "correct": 1,
      "explanation": "Genres are social actions that sort texts and readers, not neutral containers.",
      "sourceRefs": [
       {
        "sourceId": "frow",
-       "locator": "chapters on genre, value, and institutions"
+       "locator": "ch. 1, 'Approaching genre'; ch. 6, 'System and history'"
       }
      ]
     },
@@ -403,7 +403,7 @@
      "sourceRefs": [
       {
        "sourceId": "fowler",
-       "locator": "chapters on generic change and prestige"
+       "locator": "discussion of generic change, kinds, and modes"
       }
      ]
     },
@@ -411,17 +411,17 @@
      "id": "GE1-Q6",
      "question": "Which claim about popular and literary fiction is defensible?",
      "options": [
-      "Genre labels stay stable over historical time",
       "Literary works may rely on popular plotting",
       "Popular forms seldom use formal experiment",
-      "Marketing sits outside genre categories"
+      "Marketing sits outside genre categories",
+      "Genre labels stay stable over historical time"
      ],
-     "correct": 1,
+     "correct": 0,
      "explanation": "Literary fiction often borrows crime or romance structures while gaining prestige.",
      "sourceRefs": [
       {
        "sourceId": "frow",
-       "locator": "chapters on genre, value, and institutions"
+       "locator": "ch. 1, 'Approaching genre'; ch. 6, 'System and history'"
       }
      ]
     }
@@ -475,7 +475,7 @@
     "sourceRefs": [
      {
       "sourceId": "frow",
-      "locator": "Introduction and concluding chapter"
+      "locator": "Introduction; ch. 6, 'System and history'"
      }
     ]
    }
@@ -526,7 +526,7 @@
        "sourceRefs": [
         {
          "sourceId": "knight",
-         "locator": "chapters on death, detection, and diversity"
+         "locator": "Part I, 'Detection'; Part II, 'Death'; Part III, 'Diversity'"
         }
        ]
       },
@@ -535,7 +535,7 @@
        "sourceRefs": [
         {
          "sourceId": "knight",
-         "locator": "Introduction and chapters on the crime story's history"
+         "locator": "ch. 1, 'Beginnings'; ch. 2, 'The Development of Detection'"
         }
        ]
       },
@@ -544,7 +544,7 @@
        "sourceRefs": [
         {
          "sourceId": "knight",
-         "locator": "chapter on the golden age and Christie"
+         "locator": "ch. 4, 'The Clue-puzzle Forms', section 'Golden Royalty: Agatha Christie'"
         }
        ]
       }
@@ -601,7 +601,7 @@
        "sourceRefs": [
         {
          "sourceId": "knight",
-         "locator": "chapter on the golden age and Christie"
+         "locator": "ch. 4, 'The Clue-puzzle Forms', section 'Golden Royalty: Agatha Christie'"
         }
        ]
       },
@@ -610,7 +610,7 @@
        "sourceRefs": [
         {
          "sourceId": "knight",
-         "locator": "Introduction and chapters on the crime story's history"
+         "locator": "ch. 1, 'Beginnings'; ch. 2, 'The Development of Detection'"
         }
        ]
       }
@@ -625,7 +625,7 @@
        "sourceRefs": [
         {
          "sourceId": "knight",
-         "locator": "chapters on death, detection, and diversity"
+         "locator": "Part I, 'Detection'; Part II, 'Death'; Part III, 'Diversity'"
         }
        ]
       },
@@ -658,7 +658,7 @@
        "sourceRefs": [
         {
          "sourceId": "knight",
-         "locator": "chapters on death, detection, and diversity"
+         "locator": "Part I, 'Detection'; Part II, 'Death'; Part III, 'Diversity'"
         }
        ]
       },
@@ -671,7 +671,7 @@
         },
         {
          "sourceId": "silver-japanese",
-         "locator": "chapters on Japanese crime literature, 1868-1937"
+         "locator": "Introduction (coverage ends in 1937)"
         }
        ]
       }
@@ -731,7 +731,7 @@
      "id": "doyle",
      "title": "The Adventures of Sherlock Holmes (1892); The Murder of Roger Ackroyd (1926); The Honjin Murders, trans. Louise Heal Kawai; Japanese Tales of Mystery and Imagination, trans. James B. Harris",
      "author": "Arthur Conan Doyle; Agatha Christie; Seishi Yokomizo, trans. Louise Heal Kawai; Edogawa Ranpo, trans. James B. Harris",
-     "publisher": "Project Gutenberg",
+     "publisher": "Project Gutenberg (Doyle, public domain); library copies, brief quotation (Christie; Yokomizo trans. Louise Heal Kawai; Ranpo trans. James B. Harris)",
      "kind": "primary-text"
     },
     {
@@ -768,7 +768,7 @@
      "sourceRefs": [
       {
        "sourceId": "knight",
-       "locator": "chapter on the golden age and Christie"
+       "locator": "ch. 4, 'The Clue-puzzle Forms', section 'Golden Royalty: Agatha Christie'"
       }
      ]
     },
@@ -812,7 +812,7 @@
      "sourceRefs": [
       {
        "sourceId": "forshaw-noir",
-       "locator": "Introduction and country chapters on Scandinavian crime fiction"
+       "locator": "Introduction"
       }
      ]
     }
@@ -841,7 +841,7 @@
      "question": "Fair play in golden-age detection means what?",
      "options": [
       "Clues available before the solution",
-      "The detective makes few mistaken guesses before the reveal",
+      "The detective never makes a mistaken guess",
       "The culprit is the least likely person present",
       "Violence is kept largely off the page"
      ],
@@ -850,7 +850,7 @@
      "sourceRefs": [
       {
        "sourceId": "knight",
-       "locator": "chapter on the golden age and Christie"
+       "locator": "ch. 4, 'The Clue-puzzle Forms', section 'Golden Royalty: Agatha Christie'"
       }
      ]
     },
@@ -922,7 +922,7 @@
      "sourceRefs": [
       {
        "sourceId": "forshaw-noir",
-       "locator": "Introduction and country chapters on Scandinavian crime fiction"
+       "locator": "Introduction"
       }
      ]
     }
@@ -976,7 +976,7 @@
     "sourceRefs": [
      {
       "sourceId": "knight",
-      "locator": "chapter on Doyle and the short story"
+      "locator": "ch. 2, 'The Development of Detection', section 'Detective Apotheosis: Sherlock Holmes'"
      }
     ]
    }
@@ -1008,8 +1008,8 @@
    },
    "primary": {
     "work": "Jules Verne, Twenty Thousand Leagues Under the Seas (1870); H. G. Wells, The Time Machine (1895); Ursula K. Le Guin, The Left Hand of Darkness (1969), brief quotation only; Octavia E. Butler, Dawn (1987), brief quotation only; Liu Cixin, The Three-Body Problem, trans. Ken Liu (2014), brief quotation only",
-    "edition": "Project Gutenberg for Wells; Verne in a modern complete translation from a library copy (see reading note on Mercier); library copies for Le Guin, Butler, and Liu Cixin",
-    "translator": "Ken Liu (Liu Cixin, The Three-Body Problem); Jules Verne read in a named modern translation (e.g. William Butcher or Frederick Paul Walter), not Lewis Page Mercier's cut version",
+    "edition": "Project Gutenberg for Wells; Verne in William Butcher’s complete translation, library copy (see reading note on Mercier); library copies for Le Guin, Butler, and Liu Cixin",
+    "translator": "Ken Liu (Liu Cixin, The Three-Body Problem); Jules Verne read in William Butcher’s complete translation (Oxford World’s Classics) as the assigned text — or Frederick Paul Walter’s, if named in student work — not Lewis Page Mercier’s cut version",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us.",
@@ -1045,7 +1045,7 @@
        "sourceRefs": [
         {
          "sourceId": "song-chinese-sf",
-         "locator": "Introduction, on twenty-first-century Chinese science fiction in translation"
+         "locator": "Introduction"
         }
        ]
       }
@@ -1144,7 +1144,7 @@
        "sourceRefs": [
         {
          "sourceId": "jameson",
-         "locator": "Part II, on utopia and science fiction"
+         "locator": "Part II"
         }
        ]
       }
@@ -1159,7 +1159,7 @@
        "sourceRefs": [
         {
          "sourceId": "song-chinese-sf",
-         "locator": "Introduction, on twenty-first-century Chinese science fiction in translation"
+         "locator": "Introduction"
         }
        ]
       },
@@ -1168,7 +1168,7 @@
        "sourceRefs": [
         {
          "sourceId": "jameson",
-         "locator": "Part II, on utopia and science fiction"
+         "locator": "Part II"
         }
        ]
       }
@@ -1294,7 +1294,7 @@
      "sourceRefs": [
       {
        "sourceId": "jameson",
-       "locator": "Part II, on utopia and science fiction"
+       "locator": "Part II"
       }
      ]
     },
@@ -1333,8 +1333,8 @@
      "id": "GE3-Q2",
      "question": "Wells's Eloi and Morlocks chiefly literalise which division?",
      "options": [
-      "A division between two rival religions",
       "A division between city and countryside",
+      "A division between two rival religions",
       "The division between youth and old age",
       "Class division hardened into species"
      ],
@@ -1369,12 +1369,12 @@
      "id": "GE3-Q4",
      "question": "Le Guin's Gethen primarily tests assumptions about what?",
      "options": [
+      "Hereditary kingship and court succession",
       "Ocean navigation and seasonal trade",
       "Gender, power, and the observer's bias",
-      "Hereditary kingship and court succession",
       "Machine intelligence and artificial personhood"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Gethenians are not fixed as male or female, unsettling Genly Ai.",
      "sourceRefs": [
       {
@@ -1397,7 +1397,7 @@
      "sourceRefs": [
       {
        "sourceId": "jameson",
-       "locator": "Part I, 'The Desire Called Utopia', and Part II on utopia and science fiction"
+       "locator": "Part I, 'The Desire Called Utopia'; Part II"
       }
      ]
     },
@@ -1405,8 +1405,8 @@
      "id": "GE3-Q6",
      "question": "The English translator of Liu Cixin's The Three-Body Problem is whom?",
      "options": [
-      "Tiina Nunnally, of Scandinavian literature",
       "Richard Howard, of French critical theory",
+      "Tiina Nunnally, of Scandinavian literature",
       "Howard Goldblatt, of Chinese fiction",
       "Ken Liu, also a science-fiction writer"
      ],
@@ -1520,7 +1520,7 @@
        "sourceRefs": [
         {
          "sourceId": "attebery",
-         "locator": "chapters on the modern literary fairy tale and MacDonald"
+         "locator": "Introduction, on fantasy as a fuzzy set"
         },
         {
          "sourceId": "macdonald",
@@ -1542,7 +1542,7 @@
        "sourceRefs": [
         {
          "sourceId": "attebery",
-         "locator": "chapters on fantasy's genre formation and the marketplace"
+         "locator": "Introduction, on fantasy as a fuzzy set"
         }
        ]
       }
@@ -1566,7 +1566,7 @@
        "sourceRefs": [
         {
          "sourceId": "attebery",
-         "locator": "chapters on Tolkien and after"
+         "locator": "Introduction, on fantasy as a fuzzy set"
         }
        ]
       },
@@ -1575,7 +1575,7 @@
        "sourceRefs": [
         {
          "sourceId": "okorafor-akata",
-         "locator": "Akata Witch, ch. 1 (Sunny introduced)"
+         "locator": "Akata Witch, opening chapters (Sunny and the Leopard People introduced)"
         }
        ]
       }
@@ -1590,7 +1590,7 @@
        "sourceRefs": [
         {
          "sourceId": "mendlesohn",
-         "locator": "ch. 1, on portal-quest fantasy"
+         "locator": "ch. 1, 'The Portal-Quest Fantasy'"
         }
        ]
       },
@@ -1599,7 +1599,7 @@
        "sourceRefs": [
         {
          "sourceId": "mendlesohn",
-         "locator": "ch. 2, on immersive fantasy"
+         "locator": "ch. 2, 'The Immersive Fantasy'"
         }
        ]
       },
@@ -1608,7 +1608,7 @@
        "sourceRefs": [
         {
          "sourceId": "mendlesohn",
-         "locator": "chs. 3-4, on intrusion and liminal fantasy"
+         "locator": "ch. 3, 'The Intrusion Fantasy'; ch. 4, 'The Liminal Fantasy'"
         }
        ]
       }
@@ -1632,7 +1632,7 @@
        "sourceRefs": [
         {
          "sourceId": "mendlesohn",
-         "locator": "Introduction, on the rhetoric of the fantastic"
+         "locator": "Introduction"
         }
        ]
       },
@@ -1656,7 +1656,7 @@
        "sourceRefs": [
         {
          "sourceId": "attebery",
-         "locator": "chapters on fantasy and romance"
+         "locator": "Introduction, on fantasy as a fuzzy set"
         }
        ]
       },
@@ -1665,7 +1665,7 @@
        "sourceRefs": [
         {
          "sourceId": "mendlesohn",
-         "locator": "ch. 2, on immersive fantasy and its rules"
+         "locator": "ch. 2, 'The Immersive Fantasy'"
         }
        ]
       }
@@ -1721,7 +1721,7 @@
      "id": "macdonald",
      "title": "Phantastes (1858); The Hobbit (1937); The Star-Touched Queen (2016)",
      "author": "George MacDonald; J. R. R. Tolkien; Roshani Chokshi",
-     "publisher": "Project Gutenberg",
+     "publisher": "Project Gutenberg (MacDonald, public domain); library copies, brief quotation (Tolkien; Chokshi)",
      "kind": "primary-text"
     },
     {
@@ -1751,7 +1751,7 @@
      "sourceRefs": [
       {
        "sourceId": "mendlesohn",
-       "locator": "ch. 1, on portal-quest fantasy"
+       "locator": "ch. 1, 'The Portal-Quest Fantasy'"
       }
      ]
     },
@@ -1784,7 +1784,7 @@
      "sourceRefs": [
       {
        "sourceId": "mendlesohn",
-       "locator": "ch. 2, on immersive fantasy and its rules"
+       "locator": "ch. 2, 'The Immersive Fantasy'"
       }
      ]
     },
@@ -1795,7 +1795,7 @@
      "sourceRefs": [
       {
        "sourceId": "attebery",
-       "locator": "chapters on Tolkien and after"
+       "locator": "Introduction, on fantasy as a fuzzy set"
       }
      ]
     }
@@ -1815,7 +1815,7 @@
      "sourceRefs": [
       {
        "sourceId": "mendlesohn",
-       "locator": "ch. 1, on portal-quest fantasy"
+       "locator": "ch. 1, 'The Portal-Quest Fantasy'"
       }
      ]
     },
@@ -1833,7 +1833,7 @@
      "sourceRefs": [
       {
        "sourceId": "mendlesohn",
-       "locator": "ch. 1, on portal-quest fantasy"
+       "locator": "ch. 1, 'The Portal-Quest Fantasy'"
       }
      ]
     },
@@ -1887,7 +1887,7 @@
      "sourceRefs": [
       {
        "sourceId": "mendlesohn",
-       "locator": "ch. 2, on immersive fantasy and its rules"
+       "locator": "ch. 2, 'The Immersive Fantasy'"
       }
      ]
     },
@@ -1905,7 +1905,7 @@
      "sourceRefs": [
       {
        "sourceId": "okorafor-akata",
-       "locator": "Akata Witch, ch. 1 (Sunny introduced)"
+       "locator": "Akata Witch, opening chapters (Sunny and the Leopard People introduced)"
       }
      ]
     }
@@ -1959,7 +1959,7 @@
     "sourceRefs": [
      {
       "sourceId": "mendlesohn",
-      "locator": "ch. 1, on portal-quest fantasy"
+      "locator": "ch. 1, 'The Portal-Quest Fantasy'"
      }
     ]
    }
@@ -2010,7 +2010,7 @@
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "ch. 1, on Gothic origins and Enlightenment"
+         "locator": "'Gothic Origins' chapter"
         }
        ]
       },
@@ -2028,7 +2028,7 @@
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "chapter on Victorian Gothic"
+         "locator": "'Homely Gothic' chapter"
         }
        ]
       }
@@ -2076,7 +2076,7 @@
        "sourceRefs": [
         {
          "sourceId": "sedgwick",
-         "locator": "chapters on Gothic conventions: the unspeakable, the buried secret, and the double"
+         "locator": "Introduction"
         }
        ]
       },
@@ -2085,7 +2085,7 @@
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "chapters on Gothic narrative form"
+         "locator": "'Gothic Forms' chapter"
         }
        ]
       },
@@ -2094,7 +2094,7 @@
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "chapter on modern Gothic"
+         "locator": "'Twentieth-Century Gothic' chapter"
         }
        ]
       }
@@ -2109,7 +2109,7 @@
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "Introduction and ch. 1, on Gothic origins"
+         "locator": "Introduction, 'Negative Aesthetics'; 'Gothic Origins' chapter"
         }
        ]
       },
@@ -2118,7 +2118,7 @@
        "sourceRefs": [
         {
          "sourceId": "carroll",
-         "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+         "locator": "ch. 1, 'The Nature of Horror', section 'The Definition of Horror'"
         }
        ]
       },
@@ -2127,7 +2127,7 @@
        "sourceRefs": [
         {
          "sourceId": "sedgwick",
-         "locator": "chapters on Gothic conventions: the unspeakable, the buried secret, and the double"
+         "locator": "Introduction"
         }
        ]
       }
@@ -2142,7 +2142,7 @@
        "sourceRefs": [
         {
          "sourceId": "carroll",
-         "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+         "locator": "ch. 1, 'The Nature of Horror', section 'The Definition of Horror'"
         }
        ]
       },
@@ -2151,7 +2151,7 @@
        "sourceRefs": [
         {
          "sourceId": "botting",
-         "locator": "Introduction and ch. 1, on Gothic origins"
+         "locator": "Introduction, 'Negative Aesthetics'; 'Gothic Origins' chapter"
         }
        ]
       }
@@ -2233,7 +2233,7 @@
      "sourceRefs": [
       {
        "sourceId": "carroll",
-       "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+       "locator": "ch. 1, 'The Nature of Horror', section 'The Definition of Horror'"
       }
      ]
     },
@@ -2277,7 +2277,7 @@
      "sourceRefs": [
       {
        "sourceId": "sedgwick",
-       "locator": "chapters on Gothic conventions: the unspeakable, the buried secret, and the double"
+       "locator": "Introduction"
       }
      ]
     },
@@ -2288,7 +2288,7 @@
      "sourceRefs": [
       {
        "sourceId": "botting",
-       "locator": "chapter on Victorian Gothic"
+       "locator": "'Homely Gothic' chapter"
       }
      ]
     }
@@ -2308,7 +2308,7 @@
      "sourceRefs": [
       {
        "sourceId": "carroll",
-       "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill'"
+       "locator": "ch. 1, 'The Nature of Horror', section 'The Definition of Horror'"
       }
      ]
     },
@@ -2316,12 +2316,12 @@
      "id": "GE5-Q2",
      "question": "The creature in Frankenstein chiefly indicts Victor for what?",
      "options": [
-      "Failing to make him sufficiently beautiful",
       "Abandoning the being he chose to create",
       "Sending him to live among Arctic explorers",
-      "Refusing to teach him languages"
+      "Refusing to teach him languages",
+      "Failing to make him sufficiently beautiful"
      ],
-     "correct": 1,
+     "correct": 0,
      "explanation": "The creature's eloquent demand is for responsibility and companionship.",
      "sourceRefs": [
       {
@@ -2352,12 +2352,12 @@
      "id": "GE5-Q4",
      "question": "In Suzuki's Ring, the curse spreads through what mechanism?",
      "options": [
+      "Copied media passed between viewers",
       "A hereditary curse passing to an heir",
-      "A portrait hidden in a locked room",
       "A letter sealed inside a family archive",
-      "Copied media passed between viewers"
+      "A portrait hidden in a locked room"
      ],
-     "correct": 3,
+     "correct": 0,
      "explanation": "The videotape makes reproduction itself the vector.",
      "sourceRefs": [
       {
@@ -2371,7 +2371,7 @@
      "question": "Dracula's hunters oppose the Count using which modern tools?",
      "options": [
       "Typewriters, phonographs, and timetables",
-      "Steamships and handwritten records",
+      "Radio broadcasts and motor-car pursuits",
       "Television broadcasts and computer networks",
       "Aircraft and satellite tracking equipment"
      ],
@@ -2380,7 +2380,7 @@
      "sourceRefs": [
       {
        "sourceId": "botting",
-       "locator": "chapter on Victorian Gothic"
+       "locator": "'Homely Gothic' chapter"
       }
      ]
     },
@@ -2389,16 +2389,16 @@
      "question": "Botting treats the Gothic chiefly as what kind of thing?",
      "options": [
       "A purely architectural style of building",
+      "A checklist of castle settings and props",
       "A shifting mode absorbing new anxieties",
-      "A genre that faded with the Victorians",
-      "A checklist of castle settings and props"
+      "A genre that faded with the Victorians"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Gothic persists by migrating into new forms and fears.",
      "sourceRefs": [
       {
        "sourceId": "botting",
-       "locator": "Introduction and ch. 1, on Gothic origins"
+       "locator": "Introduction, 'Negative Aesthetics'; 'Gothic Origins' chapter"
       }
      ]
     }
@@ -2452,7 +2452,7 @@
     "sourceRefs": [
      {
       "sourceId": "botting",
-      "locator": "chapters on Gothic narrative form"
+      "locator": "'Gothic Forms' chapter"
      }
     ]
    }
@@ -2461,7 +2461,7 @@
    "code": "GE6",
    "slug": "romance-melodrama",
    "title": "Romance & Melodrama",
-   "question": "Why is the best-selling genre the most dismissed — and what do romance/melodrama's emotional structures do that realism does not?",
+   "question": "Why are romance and melodrama so often dismissed — and what do their emotional structures do that restrained realism often does not?",
    "prereqs": [
     "GE1"
    ],
@@ -2469,8 +2469,8 @@
    "accelerated": true,
    "entry": {
     "invitation": "Romance promises that love will be recognised and chosen, and melodrama promises that hidden virtue and villainy will be exposed.",
-    "whyItMatters": "Both are hugely popular and routinely patronised. Their emotional clarity does work that restrained realism often refuses.",
-    "shortAnswer": "Romance fiction, in the Romance Writers of America definition, centres a love story with an emotionally satisfying and optimistic ending. Pamela Regis defines the genre differently, by its plot: a courtship that ends in betrothal, built from recurring elements — a society defined, a meeting, a barrier between the lovers, attraction, a declaration, a point of ritual death where union seems impossible, recognition, and betrothal. The pleasure is not surprise about whether love wins. It is watching how two people become able to choose each other, and what must change in them and their world. Melodrama, on stage, in serials, and in telenovelas — long-running Latin American television serials such as Yo soy Betty, la fea — externalises moral conflict: suffering virtue, scheming villainy, coincidence, and revelation make hidden truths public. Peter Brooks calls the hidden order of values that melodrama makes legible the moral occult: occult here means hidden, not supernatural. Janice Radway, who studied a specific group of women romance readers in Smithton (her pseudonym for one Midwestern community), found reading claimed restorative time for themselves, but she also concluded that the fantasies could reconcile those readers to the patriarchal marriage arrangements that made that replenishment necessary. Yeidy M. Rivero's 2003 study of Yo soy Betty, la fea and its women audiences likewise refuses a simple liberation story: Betty's 'ugliness' is performed through class, race, gender, and Eurocentric beauty norms, and viewers debated rather than simply escaped those norms. Romance and melodrama treat feeling as knowledge; dismissing them often tracks readers' gender.",
+    "whyItMatters": "Both are widely read and, as Pamela Regis and Janice Radway show, often patronised as mere formula. Their emotional clarity does work that restrained realism often refuses.",
+    "shortAnswer": "Romance fiction, in the Romance Writers of America definition, centres a love story with an emotionally satisfying and optimistic ending. Pamela Regis defines it by plot instead: a courtship ending in betrothal, built from a society defined, a meeting, a barrier, attraction, a declaration, a point of ritual death where union seems impossible, recognition, and betrothal. The pleasure is not surprise about whether love wins, but watching how two people become able to choose each other. Melodrama — on stage, in serials, and in telenovelas, long-running Latin American television serials such as Yo soy Betty, la fea — makes hidden virtue and villainy public through suffering, coincidence, and revelation. Peter Brooks calls that hidden order of values the moral occult: occult means hidden, not supernatural. Janice Radway found her Smithton women readers claiming restorative time, yet concluded the fantasies could also reconcile them to patriarchal marriage. Regis's defence is that dismissal as mere formula misses this structure; feeling here is treated as knowledge.",
     "canSay": [
      "Romance centres love's recognition and chosen union.",
      "Melodrama makes hidden moral order publicly legible.",
@@ -2813,11 +2813,11 @@
      "question": "Pamela Regis defines the romance novel chiefly by which feature?",
      "options": [
       "A central love story with an optimistic ending",
-      "A courtship plot ending in betrothal",
       "A heroine-centred story of social advancement",
+      "A courtship plot ending in betrothal",
       "A marriage plot resolved by a wedding ceremony"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Regis defines romance by courtship and betrothal and its eight elements; the central-love-story, optimistic-ending wording is the Romance Writers of America definition.",
      "sourceRefs": [
       {
@@ -2964,7 +2964,7 @@
     ],
     "modelAnswer": {
      "claim": "In Pride and Prejudice the barrier is mutual misreading armoured by class pride and family embarrassment, and betrothal becomes possible only when both lovers' judgement, not just their circumstances, has changed.",
-     "evidence": "Barrier: Darcy's first proposal (ch. 34) fails because recognition is one-sided, and Elizabeth's revised reading of his letter (ch. 35) begins her change. Point of ritual death: after Lydia's elopement (chs. 46-47) Elizabeth believes her family's ruin makes union with Darcy impossible and that he must withdraw — the courtship appears dead. Recognition: Darcy's changed conduct at Pemberley (ch. 43), his secret rescue of Lydia, and the second proposal (ch. 58) show the barrier felled by mutual correction, not by the marriage market alone.",
+     "evidence": "Barrier: Darcy's first proposal (ch. 34) fails because recognition is one-sided, and Elizabeth's revised reading of his letter (ch. 35) begins her change; at Pemberley (ch. 43) his changed conduct begins his. Point of ritual death: after Lydia's elopement (chs. 46-47) Elizabeth believes her family's ruin makes union impossible and that Darcy must withdraw — the courtship appears dead. Recognition completed: his secret rescue of Lydia and the second proposal (ch. 58) show the barrier felled by mutual correction, not by the marriage market alone.",
      "counter": "A rival reading treats the ending as mere marriage-market settlement; the double correction of judgement, tested at the point of ritual death, makes union a chosen recognition, not only a settlement."
     },
     "sourceRefs": [
@@ -3021,7 +3021,7 @@
        "sourceRefs": [
         {
          "sourceId": "nodelman",
-         "locator": "chapters defining children's literature and its history"
+         "locator": "ch. 3, 'Children’s Literature as a Genre'"
         }
        ]
       },
@@ -3030,7 +3030,7 @@
        "sourceRefs": [
         {
          "sourceId": "nodelman",
-         "locator": "chapters defining children's literature and its history"
+         "locator": "ch. 3, 'Children’s Literature as a Genre'"
         }
        ]
       },
@@ -3039,7 +3039,7 @@
        "sourceRefs": [
         {
          "sourceId": "nikolajeva",
-         "locator": "chapters on picturebooks across cultures"
+         "locator": "Introduction (picturebook word–image interaction; translation claims need the translated edition itself)"
         }
        ]
       }
@@ -3087,7 +3087,7 @@
        "sourceRefs": [
         {
          "sourceId": "nikolajeva",
-         "locator": "chapters on the picturebook spread and page turns"
+         "locator": "ch. 5, 'Time and Movement'"
         }
        ]
       },
@@ -3096,7 +3096,7 @@
        "sourceRefs": [
         {
          "sourceId": "nikolajeva",
-         "locator": "chapters on word-image interaction"
+         "locator": "Introduction"
         }
        ]
       },
@@ -3105,7 +3105,7 @@
        "sourceRefs": [
         {
          "sourceId": "nodelman",
-         "locator": "Introduction, on the hidden adult"
+         "locator": "ch. 3, 'Children’s Literature as a Genre', section 'The Hidden Adult'"
         }
        ]
       }
@@ -3120,7 +3120,7 @@
        "sourceRefs": [
         {
          "sourceId": "nodelman",
-         "locator": "Introduction, on the hidden adult"
+         "locator": "ch. 3, 'Children’s Literature as a Genre', section 'The Hidden Adult'"
         }
        ]
       },
@@ -3129,7 +3129,7 @@
        "sourceRefs": [
         {
          "sourceId": "nikolajeva",
-         "locator": "chapters on the picturebook spread and page turns"
+         "locator": "ch. 5, 'Time and Movement'"
         }
        ]
       },
@@ -3138,7 +3138,7 @@
        "sourceRefs": [
         {
          "sourceId": "rose",
-         "locator": "Introduction and ch. 1, on the impossibility of children's fiction"
+         "locator": "Introduction; ch. 3, 'Peter Pan and Literature for the Child'"
         }
        ]
       }
@@ -3153,7 +3153,7 @@
        "sourceRefs": [
         {
          "sourceId": "nodelman",
-         "locator": "chapters on the children's canon and its exclusions"
+         "locator": "ch. 4, 'The Genre in the Field'"
         }
        ]
       },
@@ -3162,7 +3162,7 @@
        "sourceRefs": [
         {
          "sourceId": "rose",
-         "locator": "Introduction and ch. 1, on the impossibility of children's fiction"
+         "locator": "Introduction; ch. 3, 'Peter Pan and Literature for the Child'"
         }
        ]
       }
@@ -3244,7 +3244,7 @@
      "sourceRefs": [
       {
        "sourceId": "nodelman",
-       "locator": "Introduction, on the hidden adult"
+       "locator": "ch. 3, 'Children’s Literature as a Genre', section 'The Hidden Adult'"
       }
      ]
     },
@@ -3255,7 +3255,7 @@
      "sourceRefs": [
       {
        "sourceId": "nodelman",
-       "locator": "Introduction, on the hidden adult"
+       "locator": "ch. 3, 'Children’s Literature as a Genre', section 'The Hidden Adult'"
       }
      ]
     },
@@ -3266,7 +3266,7 @@
      "sourceRefs": [
       {
        "sourceId": "nikolajeva",
-       "locator": "chapters on the picturebook spread and page turns"
+       "locator": "ch. 5, 'Time and Movement'"
       }
      ]
     },
@@ -3299,7 +3299,7 @@
      "sourceRefs": [
       {
        "sourceId": "nikolajeva",
-       "locator": "chapters on the picturebook spread and page turns"
+       "locator": "ch. 5, 'Time and Movement'"
       }
      ]
     }
@@ -3319,7 +3319,7 @@
      "sourceRefs": [
       {
        "sourceId": "nodelman",
-       "locator": "Introduction, on the hidden adult"
+       "locator": "ch. 3, 'Children’s Literature as a Genre', section 'The Hidden Adult'"
       }
      ]
     },
@@ -3328,8 +3328,8 @@
      "question": "Double address in Alice means the book speaks to whom?",
      "options": [
       "To Victorian school inspectors in London",
-      "Readers of two languages on facing pages",
       "The author and illustrator",
+      "Readers of two languages on facing pages",
       "Child and adult readers, differently"
      ],
      "correct": 3,
@@ -3337,7 +3337,7 @@
      "sourceRefs": [
       {
        "sourceId": "nodelman",
-       "locator": "Introduction, on the hidden adult"
+       "locator": "ch. 3, 'Children’s Literature as a Genre', section 'The Hidden Adult'"
       }
      ]
     },
@@ -3355,7 +3355,7 @@
      "sourceRefs": [
       {
        "sourceId": "nikolajeva",
-       "locator": "Introduction, on picturebook theory"
+       "locator": "Introduction"
       }
      ]
     },
@@ -3363,10 +3363,10 @@
      "id": "GE7-Q4",
      "question": "Potter's Peter Rabbit joins a cautionary tale to what?",
      "options": [
-      "A cautionary tale softened by comedy",
+      "A school story ending in a prize-giving",
       "Natural observation joined to a cautionary tale",
-      "A fable of talking animals with a moral",
-      "A miniature adventure in a garden world"
+      "A detective plot solved by the gardener",
+      "A sea voyage narrated by Mr McGregor"
      ],
      "correct": 1,
      "explanation": "Potter's exact observation steadies the danger tale.",
@@ -3391,7 +3391,7 @@
      "sourceRefs": [
       {
        "sourceId": "rose",
-       "locator": "Introduction and ch. 1, on the impossibility of children's fiction"
+       "locator": "Introduction; ch. 3, 'Peter Pan and Literature for the Child'"
       }
      ]
     },
@@ -3399,12 +3399,12 @@
      "id": "GE7-Q6",
      "question": "Pippi Longstocking reverses adult authority chiefly because she what?",
      "options": [
-      "Writes books that adults seldom read",
-      "Inherits a castle guarded by talking animals",
       "Attends a school run entirely by children",
-      "Strong, wealthy, and unsupervised"
+      "Inherits a castle guarded by talking animals",
+      "Strong, wealthy, and unsupervised",
+      "Writes books that adults seldom read"
      ],
-     "correct": 3,
+     "correct": 2,
      "explanation": "Strength, money, and absent supervision remove adult levers.",
      "sourceRefs": [
       {
@@ -3463,7 +3463,11 @@
     "sourceRefs": [
      {
       "sourceId": "nikolajeva",
-      "locator": "chapters on the picturebook spread and page turns"
+      "locator": "ch. 5, 'Time and Movement'"
+     },
+     {
+      "sourceId": "carroll",
+      "locator": "Alice's Adventures in Wonderland, ch. 4, 'The Rabbit Sends in a Little Bill', with Tenniel’s illustrations"
      }
     ]
    }
@@ -3514,7 +3518,7 @@
        "sourceRefs": [
         {
          "sourceId": "cart",
-         "locator": "opening chapters, on the adolescent market"
+         "locator": "ch. 1, 'From Sue Barton to the Sixties'; ch. 2, 'The Sixties and Seventies'"
         }
        ]
       },
@@ -3523,7 +3527,7 @@
        "sourceRefs": [
         {
          "sourceId": "cart",
-         "locator": "Introduction, 'From Romance to Realism'"
+         "locator": "Preface (3rd ed., 2016)"
         }
        ]
       },
@@ -3532,7 +3536,7 @@
        "sourceRefs": [
         {
          "sourceId": "cart",
-         "locator": "chapters on series, dystopia, and recent YA"
+         "locator": "ch. 7, 'Genre on the Agenda' (3rd ed., 2016; later series postdate it)"
         }
        ]
       }
@@ -3556,7 +3560,7 @@
        "sourceRefs": [
         {
          "sourceId": "collins-hungergames",
-         "locator": "The Hunger Games, Part I, chs. 1-3, and Part II arena chapters"
+         "locator": "The Hunger Games, Part I, chs. 1–3 (reaping and Capitol); Part II (the arena)"
         }
        ]
       },
@@ -3580,7 +3584,7 @@
        "sourceRefs": [
         {
          "sourceId": "cart",
-         "locator": "chapters on voice and first-person narration"
+         "locator": "ch. 6, 'A New Literature for a New Millennium?'"
         }
        ]
       },
@@ -3589,16 +3593,20 @@
        "sourceRefs": [
         {
          "sourceId": "cart",
-         "locator": "chapters on series, dystopia, and recent YA"
+         "locator": "ch. 7, 'Genre on the Agenda' (3rd ed., 2016; later series postdate it)"
         }
        ]
       },
       {
-       "text": "Dystopia externalises institutional power as arena, surveillance, and spectacle.",
+       "text": "Dystopia externalises institutional power as arena, surveillance, and spectacle (Trites, 2000, predates Collins, 2008: this is an application of her power argument, not her own case).",
        "sourceRefs": [
         {
          "sourceId": "trites",
-         "locator": "Introduction, on power and adolescent literature"
+         "locator": "Introduction"
+        },
+        {
+         "sourceId": "collins-hungergames",
+         "locator": "The Hunger Games, Part II (the arena)"
         }
        ]
       }
@@ -3613,7 +3621,7 @@
        "sourceRefs": [
         {
          "sourceId": "trites",
-         "locator": "Introduction, on power and adolescent literature"
+         "locator": "Introduction"
         }
        ]
       },
@@ -3622,7 +3630,7 @@
        "sourceRefs": [
         {
          "sourceId": "cart",
-         "locator": "Introduction, 'From Romance to Realism'"
+         "locator": "Preface (3rd ed., 2016)"
         }
        ]
       },
@@ -3631,7 +3639,7 @@
        "sourceRefs": [
         {
          "sourceId": "trites",
-         "locator": "chapters on institutions: family, school, government"
+         "locator": "Introduction (power, institutions, and repression)"
         }
        ]
       }
@@ -3646,7 +3654,7 @@
        "sourceRefs": [
         {
          "sourceId": "cart",
-         "locator": "opening chapters, on the adolescent market"
+         "locator": "ch. 1, 'From Sue Barton to the Sixties'; ch. 2, 'The Sixties and Seventies'"
         }
        ]
       },
@@ -3655,7 +3663,7 @@
        "sourceRefs": [
         {
          "sourceId": "cart",
-         "locator": "chapters on crossover readership and adult re-shelving"
+         "locator": "ch. 9, 'So, How Adult Is Young Adult?'"
         }
        ]
       }
@@ -3704,7 +3712,7 @@
      "id": "alcott",
      "title": "Little Women (1868-69); Inkheart, trans. Anthea Bell",
      "author": "Louisa May Alcott; Cornelia Funke, trans. Anthea Bell",
-     "publisher": "Project Gutenberg",
+     "publisher": "Project Gutenberg (Alcott, public domain); library copy, brief quotation (Funke trans. Anthea Bell)",
      "kind": "primary-text"
     },
     {
@@ -3730,7 +3738,7 @@
      "sourceRefs": [
       {
        "sourceId": "cart",
-       "locator": "opening chapters, on the adolescent market"
+       "locator": "ch. 1, 'From Sue Barton to the Sixties'; ch. 2, 'The Sixties and Seventies'"
       }
      ]
     },
@@ -3741,7 +3749,7 @@
      "sourceRefs": [
       {
        "sourceId": "trites",
-       "locator": "Introduction, on power and adolescent literature"
+       "locator": "Introduction"
       }
      ]
     },
@@ -3752,7 +3760,7 @@
      "sourceRefs": [
       {
        "sourceId": "cart",
-       "locator": "Introduction, 'From Romance to Realism'"
+       "locator": "Preface (3rd ed., 2016)"
       }
      ]
     },
@@ -3763,7 +3771,7 @@
      "sourceRefs": [
       {
        "sourceId": "collins-hungergames",
-       "locator": "The Hunger Games, Part I, chs. 1-3, and Part II arena chapters"
+       "locator": "The Hunger Games, Part I, chs. 1–3 (reaping and Capitol); Part II (the arena)"
       }
      ]
     },
@@ -3774,7 +3782,7 @@
      "sourceRefs": [
       {
        "sourceId": "trites",
-       "locator": "chapters on institutions: family, school, government"
+       "locator": "Introduction (power, institutions, and repression)"
       }
      ]
     },
@@ -3785,7 +3793,7 @@
      "sourceRefs": [
       {
        "sourceId": "cart",
-       "locator": "opening chapters, on the adolescent market"
+       "locator": "ch. 1, 'From Sue Barton to the Sixties'; ch. 2, 'The Sixties and Seventies'"
       }
      ]
     }
@@ -3805,7 +3813,7 @@
      "sourceRefs": [
       {
        "sourceId": "cart",
-       "locator": "chapters on voice and first-person narration"
+       "locator": "ch. 6, 'A New Literature for a New Millennium?'"
       }
      ]
     },
@@ -3823,7 +3831,7 @@
      "sourceRefs": [
       {
        "sourceId": "trites",
-       "locator": "Introduction, on power and adolescent literature"
+       "locator": "Introduction"
       }
      ]
     },
@@ -3841,7 +3849,7 @@
      "sourceRefs": [
       {
        "sourceId": "cart",
-       "locator": "chapters on The Outsiders and the realist turn"
+       "locator": "ch. 2, 'The Sixties and Seventies'"
       }
      ]
     },
@@ -3859,7 +3867,7 @@
      "sourceRefs": [
       {
        "sourceId": "collins-hungergames",
-       "locator": "The Hunger Games, Part I, chs. 1-3, and Part II arena chapters"
+       "locator": "The Hunger Games, Part I, chs. 1–3 (reaping and Capitol); Part II (the arena)"
       }
      ]
     },
@@ -3895,7 +3903,7 @@
      "sourceRefs": [
       {
        "sourceId": "cart",
-       "locator": "chapters on series, dystopia, and recent YA"
+       "locator": "ch. 7, 'Genre on the Agenda' (3rd ed., 2016; later series postdate it)"
       }
      ]
     }
@@ -3949,7 +3957,7 @@
     "sourceRefs": [
      {
       "sourceId": "trites",
-      "locator": "Introduction, on power and adolescent literature"
+      "locator": "Introduction"
      }
     ]
    }
@@ -3968,7 +3976,7 @@
    "entry": {
     "invitation": "Comics tell stories in pictures arranged in sequence, and the most important storytelling happens in the gaps you fill yourself.",
     "whyItMatters": "Bande dessinée, manga, manhwa, manhua, and Anglophone graphic novels developed different page architectures. Comparing them shows form is cultural, not natural.",
-    "shortAnswer": "Comics narrate through panels, the framed images, and gutters, the spaces between them. Scott McCloud calls the reader's work in the gutter closure: you supply motion, time, and causality that no panel shows. Page architecture, the size, shape, and arrangement of panels, controls pace and emphasis. Franco-Belgian bande dessinée often uses large album pages with regular grids. Japanese manga reads right to left, uses varied panel shapes, and stretches moments across pages. Korean manhwa webtoons adapt to vertical scrolling on phones, while Chinese manhua spans print albums and phone-scrolling formats of its own. Art Spiegelman's Maus draws Jews as mice and Nazis as cats to confront how the Holocaust can be represented at all. Marjane Satrapi's Persepolis uses stark black-and-white panels for a childhood under revolution. In-copyright pages are described here, not reproduced.",
+    "shortAnswer": "Comics narrate through panels, the framed images, and gutters, the spaces between them. Scott McCloud calls the reader’s work in the gutter closure: you supply motion, time, and causality that no panel shows. Page architecture — the size, shape, and arrangement of panels — controls pace and emphasis. Franco-Belgian bande dessinée often uses large album pages with regular grids. Japanese manga, such as Osamu Tezuka’s Astro Boy (trans. Frederik L. Schodt), reads right to left in the original and stretches moments across pages. Korean manhwa webtoons such as Yoon Tae-ho’s Misaeng (2012–13) adapt to vertical scrolling on phones, while Chinese manhua such as Alfonso Wong’s Old Master Q (from 1962) built a gag-strip tradition of its own. Art Spiegelman’s Maus draws Jews as mice and Germans as cats to confront how the Holocaust can be represented at all. Marjane Satrapi’s Persepolis uses stark black-and-white panels for a childhood under revolution. In-copyright pages are described here, not reproduced.",
     "canSay": [
      "Closure in the gutter is the reader's storytelling work.",
      "Page architecture controls pace and emphasis.",
@@ -3981,12 +3989,12 @@
     "sixtySeconds": "Comics narrate in panels and gutters, where closure makes the reader supply motion and time. Bande dessinée grids, manga page flow, and vertical manhwa scrolling pace stories differently. Maus and Persepolis show the form carrying history and memoir."
    },
    "primary": {
-    "work": "Winsor McCay, Little Nemo in Slumberland strips (1905-14); Art Spiegelman, Maus (1986/91), described only; Marjane Satrapi, Persepolis, trans. Mattias Ripa and Blake Ferris (Persepolis), Anjali Singh (Persepolis 2), described only; Osamu Tezuka, Astro Boy, trans. Frederik L. Schodt, described only",
-    "edition": "Internet Archive and Library of Congress public-domain strips; library copies for Spiegelman, Satrapi, and Tezuka",
+    "work": "Winsor McCay, Little Nemo in Slumberland, Sunday page of 26 July 1908 (walking bed) and other strips (1905–14); Art Spiegelman, Maus (1986/91), described only; Marjane Satrapi, Persepolis, trans. Mattias Ripa and Blake Ferris, and Persepolis 2, trans. Anjali Singh, described only; Osamu Tezuka, Astro Boy, trans. Frederik L. Schodt, described only; Yoon Tae-ho, Misaeng (2012–13), described only; Alfonso Wong, Old Master Q (from 1962), described only",
+    "edition": "Internet Archive and Library of Congress public-domain McCay strips; library copies for Spiegelman, Satrapi, Tezuka, Yoon Tae-ho, and Alfonso Wong",
     "translator": "Mattias Ripa and Blake Ferris (Satrapi, Persepolis); Anjali Singh (Satrapi, Persepolis 2); Frederik L. Schodt (Osamu Tezuka, Astro Boy)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "View McCay strips openly via the Internet Archive or Library of Congress. Maus, Persepolis, and Tezuka are read from library copies and described in words here; no in-copyright panels or pages are reproduced, so there is no text excerpt for this visual module."
+    "readingNote": "View McCay’s 26 July 1908 walking-bed page and other strips openly via the Internet Archive or Library of Congress. Maus, Persepolis, Astro Boy, Misaeng, and Old Master Q are read from library copies and described in words here; no in-copyright panels or pages are reproduced, so there is no text excerpt for this visual module. Note Maus draws Germans, not only Nazis, as cats."
    },
    "sections": [
     {
@@ -4003,20 +4011,20 @@
        ]
       },
       {
-       "text": "Franco-Belgian albums, Japanese manga magazines, and US comic books built different industries and formats.",
+       "text": "Franco-Belgian albums built a large-page, gridded format distinct from Japanese manga magazines and US comic books; Groensteen’s system, developed from Franco-Belgian bande dessinée, analyses that page, not manga or webtoon formats.",
        "sourceRefs": [
         {
          "sourceId": "groensteen",
-         "locator": "chapters on page layout, the grid, and the album page"
+         "locator": "ch. 1, 'The Spatio-Topical System'"
         }
        ]
       },
       {
-       "text": "The term graphic novel helped bookshop shelving while sometimes implying ordinary comics were lesser.",
+       "text": "The term graphic novel helped bookshop shelving while sometimes implying ordinary comics were lesser; Chute’s Graphic Women instead argues for ‘graphic narrative’ across its chapters on Kominsky-Crumb, Gloeckner, Barry, Satrapi, and Bechdel.",
        "sourceRefs": [
         {
          "sourceId": "chute",
-         "locator": "Introduction, on the term 'graphic novel'"
+         "locator": "Introduction, 'Women, Comics, and the Risk of Representation'"
         }
        ]
       }
@@ -4027,33 +4035,29 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "McCay stretches architecture across panels so the page itself dreams, tilts, and collapses with Nemo.",
+       "text": "On McCay’s 26 July 1908 walking-bed page, tiers grow taller as the bed’s legs lengthen and it strides over rooftops, so the page layout itself performs the dream’s escalation before the small final waking panel.",
        "sourceRefs": [
         {
-         "sourceId": "mccloud",
-         "locator": "ch. 3, 'Blood in the Gutter', on panel transitions"
-        },
-        {
          "sourceId": "mccay",
-         "locator": "Little Nemo in Slumberland Sunday pages (1905-14)"
+         "locator": "Little Nemo in Slumberland, Sunday page, 26 July 1908 (walking bed)"
         }
        ]
       },
       {
-       "text": "Spiegelman's animal masks are described here rather than shown: mice and cats expose racial categorisation as drawing.",
+       "text": "Spiegelman’s animal masks are described here rather than shown: Jews as mice and Germans as cats expose racial categorisation as drawing.",
        "sourceRefs": [
         {
          "sourceId": "chute-disaster",
-         "locator": "chapters on Spiegelman and documentary form"
+         "locator": "'Maus’s Archival Images and the Postwar Comics Field'"
         }
        ]
       },
       {
-       "text": "Satrapi's flat black shapes and child viewpoint make state violence legible without photographic realism.",
+       "text": "Satrapi’s flat black shapes and child viewpoint make state violence legible without photographic realism.",
        "sourceRefs": [
         {
          "sourceId": "chute",
-         "locator": "chapter on Marjane Satrapi"
+         "locator": "ch. 4, 'Graphic Narrative as Witness: Marjane Satrapi and the Texture of Retracing'"
         }
        ]
       }
@@ -4077,16 +4081,20 @@
        "sourceRefs": [
         {
          "sourceId": "groensteen",
-         "locator": "chapters on page layout, the grid, and the album page"
+         "locator": "ch. 1, 'The Spatio-Topical System'"
         }
        ]
       },
       {
-       "text": "Manga's right-to-left flow and varied panel shapes redesign the gutter for a different reading direction and magazine format; vertical-scroll manhwa webtoons redesign it again for phones, and Chinese manhua now circulates in both print and phone formats — arrangements print-page theory only partly covers.",
+       "text": "Manga’s right-to-left flow (Tezuka’s Astro Boy in Frederik L. Schodt’s translation is the set example; check whether a given English edition preserves that direction) and varied panel shapes redesign the gutter; Yoon Tae-ho’s vertical-scroll manhwa Misaeng redesigns it again for phones, and Alfonso Wong’s manhua Old Master Q shows a Chinese gag-strip page tradition — arrangements Groensteen’s Franco-Belgian print-page system only partly covers.",
        "sourceRefs": [
         {
-         "sourceId": "groensteen",
-         "locator": "Introduction, on the comics system"
+         "sourceId": "jin-webtoon",
+         "locator": "Dal Yong Jin, 'Korean Webtoonist Yoon Tae Ho', International Journal of Communication 13 (2019), pp. 2216–2230, on Moss, Misaeng, and Inside Men"
+        },
+        {
+         "sourceId": "mccay",
+         "locator": "Tezuka, Astro Boy, trans. Frederik L. Schodt; Yoon Tae-ho, Misaeng; Alfonso Wong, Old Master Q (described only)"
         }
        ]
       }
@@ -4106,20 +4114,24 @@
        ]
       },
       {
-       "text": "Thierry Groensteen analyses comics as a system of relations across panels, pages, and the whole work.",
+       "text": "Thierry Groensteen analyses comics as a system of relations across panels, pages, and the whole work — spatio-topical layout, sequence, and network or braiding.",
        "sourceRefs": [
         {
          "sourceId": "groensteen",
-         "locator": "Introduction, on the comics system"
+         "locator": "Introduction; ch. 3, 'General Arthrology: The Network'"
         }
        ]
       },
       {
-       "text": "Hillary Chute reads graphic narrative as a form for representing history, trauma, and the body.",
+       "text": "Hillary Chute reads graphic narrative as a form for representing history, trauma, and the body, in Graphic Women through women cartoonists from Kominsky-Crumb to Bechdel and in Disaster Drawn through visual witness including Maus.",
        "sourceRefs": [
         {
          "sourceId": "chute",
-         "locator": "Introduction, on graphic narrative, history, and the body"
+         "locator": "Introduction, 'Women, Comics, and the Risk of Representation'"
+        },
+        {
+         "sourceId": "chute-disaster",
+         "locator": "Introduction, 'Seeing New'; 'Maus’s Archival Images and the Postwar Comics Field'"
         }
        ]
       }
@@ -4130,20 +4142,24 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Print-page theory fits vertical-scroll webtoons poorly and needs revision for phone reading.",
+       "text": "Print-page theory such as Groensteen’s (French original 1999, English 2007) fits vertical-scroll webtoons such as Yoon Tae-ho’s Misaeng poorly and needs revision for phone reading; it contains no chapters on manga, manhwa, or webtoon.",
        "sourceRefs": [
         {
+         "sourceId": "jin-webtoon",
+         "locator": "Dal Yong Jin, 'Korean Webtoonist Yoon Tae Ho', International Journal of Communication 13 (2019), pp. 2216–2230, on Moss, Misaeng, and Inside Men"
+        },
+        {
          "sourceId": "groensteen",
-         "locator": "chapters on comics across formats: manga, manhwa, webtoon"
+         "locator": "Introduction; ch. 1, 'The Spatio-Topical System'"
         }
        ]
       },
       {
-       "text": "Animal allegory in Maus has been criticised even by admirers for risks in representing victims and perpetrators.",
+       "text": "Animal allegory in Maus carries a risk, which Hillary Chute’s Disaster Drawn account of Spiegelman helps frame: Jews as mice and Germans as cats can expose racial categorisation, or harden it, depending on how a page is read. Graphic Women has no Spiegelman chapter and is not the source for this claim.",
        "sourceRefs": [
         {
-         "sourceId": "chute",
-         "locator": "chapter on Art Spiegelman"
+         "sourceId": "chute-disaster",
+         "locator": "'Maus’s Archival Images and the Postwar Comics Field'"
         }
        ]
       }
@@ -4170,6 +4186,10 @@
      {
       "label": "Manhwa webtoon",
       "detail": "Vertical scroll, gutters as pauses"
+     },
+     {
+      "label": "Manhua",
+      "detail": "Alfonso Wong’s Old Master Q gag-strip page (from 1962)"
      }
     ]
    },
@@ -4183,23 +4203,23 @@
     },
     {
      "id": "groensteen",
-     "title": "The System of Comics, trans. Bart Beaty and Nick Nguyen",
+     "title": "The System of Comics, trans. Bart Beaty and Nick Nguyen (French original 1999; English 2007)",
      "author": "Thierry Groensteen",
      "publisher": "University Press of Mississippi",
      "kind": "academic-book"
     },
     {
      "id": "chute",
-     "title": "Graphic Women",
+     "title": "Graphic Women: Life Narrative and Contemporary Comics",
      "author": "Hillary Chute",
      "publisher": "Columbia University Press",
      "kind": "academic-book"
     },
     {
      "id": "mccay",
-     "title": "Little Nemo in Slumberland strips (1905-14); Maus (1986/91); Persepolis, trans. Mattias Ripa and Blake Ferris; Astro Boy, trans. Frederik L. Schodt",
-     "author": "Winsor McCay; Art Spiegelman; Marjane Satrapi, trans. Mattias Ripa and Blake Ferris; Osamu Tezuka, trans. Frederik L. Schodt",
-     "publisher": "Library of Congress / Internet Archive",
+     "title": "Little Nemo in Slumberland, 26 July 1908 walking-bed page and strips (1905–14); Maus (1986/91); Persepolis, trans. Mattias Ripa and Blake Ferris, and Persepolis 2, trans. Anjali Singh; Astro Boy, trans. Frederik L. Schodt; Misaeng (2012–13); Old Master Q (from 1962)",
+     "author": "Winsor McCay; Art Spiegelman; Marjane Satrapi, trans. Mattias Ripa and Blake Ferris and Anjali Singh; Osamu Tezuka, trans. Frederik L. Schodt; Yoon Tae-ho; Alfonso Wong",
+     "publisher": "Library of Congress / Internet Archive (McCay, public domain); library copies, described only (Spiegelman; Satrapi; Tezuka; Yoon Tae-ho; Alfonso Wong)",
      "kind": "primary-text"
     },
     {
@@ -4208,6 +4228,13 @@
      "author": "Hillary Chute",
      "publisher": "Harvard University Press",
      "kind": "academic-book"
+    },
+    {
+     "id": "jin-webtoon",
+     "title": "“Korean Webtoonist Yoon Tae Ho: History, Webtoon Industry, and Transmedia Storytelling”, International Journal of Communication 13 (2019), pp. 2216–2230",
+     "author": "Dal Yong Jin",
+     "publisher": "International Journal of Communication",
+     "kind": "academic-article"
     }
    ],
    "cards": [
@@ -4251,29 +4278,33 @@
      "sourceRefs": [
       {
        "sourceId": "groensteen",
-       "locator": "chapters on the panel and the page as units"
+       "locator": "ch. 1, 'The Spatio-Topical System'"
       }
      ]
     },
     {
      "id": "GE9-C5",
      "front": "What do Maus's animal masks expose?",
-     "back": "Racial categorisation itself, drawn as mice, cats, and other species.",
+     "back": "Racial categorisation itself, drawn as Jews as mice, Germans as cats, and other species for other nationalities.",
      "sourceRefs": [
       {
        "sourceId": "chute-disaster",
-       "locator": "chapters on Spiegelman and documentary form"
+       "locator": "'Maus’s Archival Images and the Postwar Comics Field'"
       }
      ]
     },
     {
      "id": "GE9-C6",
      "front": "How does a bande dessinée album page differ from a manga page?",
-     "back": "The Franco-Belgian album favours large pages on regular grids read left to right; manga reads right to left with more varied panel shapes.",
+     "back": "The Franco-Belgian album favours large pages on regular grids read left to right; manga reads right to left in the original with more varied panel shapes. Groensteen’s system describes the album page, not manga.",
      "sourceRefs": [
       {
        "sourceId": "groensteen",
-       "locator": "chapters on page layout, the grid, and the album page"
+       "locator": "ch. 1, 'The Spatio-Topical System'"
+      },
+      {
+       "sourceId": "mccay",
+       "locator": "Tezuka, Astro Boy, trans. Frederik L. Schodt (described only)"
       }
      ]
     }
@@ -4301,12 +4332,12 @@
      "id": "GE9-Q2",
      "question": "McCloud defines comics as what kind of sequence?",
      "options": [
-      "Photographs arranged in sequence by a film editor",
-      "Pictorial images in deliberate sequence",
       "Speech balloons without any drawn panels",
-      "Words printed beneath illustrations"
+      "Photographs arranged in sequence by a film editor",
+      "Words printed beneath illustrations",
+      "Pictorial images in deliberate sequence"
      ],
-     "correct": 1,
+     "correct": 3,
      "explanation": "Juxtaposed images in sequence is his working definition.",
      "sourceRefs": [
       {
@@ -4329,7 +4360,7 @@
      "sourceRefs": [
       {
        "sourceId": "groensteen",
-       "locator": "chapters on page layout, the grid, and the album page"
+       "locator": "ch. 1, 'The Spatio-Topical System'"
       }
      ]
     },
@@ -4337,23 +4368,23 @@
      "id": "GE9-Q4",
      "question": "Manga page flow differs from US comics chiefly how?",
      "options": [
-      "It is read from bottom to top in sequence",
-      "It uses narrow gutters between panels",
+      "It reads right to left with varied panels",
+      "It is printed only in vertical phone scrolls",
       "It is printed without any speech balloons",
-      "It reads right to left with varied panels"
+      "It is read from bottom to top in sequence"
      ],
-     "correct": 3,
-     "explanation": "Reading direction and panel variety reshape pacing.",
+     "correct": 0,
+     "explanation": "Reading direction and panel variety reshape pacing; Groensteen’s Franco-Belgian system is not the source for manga format.",
      "sourceRefs": [
       {
-       "sourceId": "groensteen",
-       "locator": "chapters on comics across formats: manga, manhwa, webtoon"
+       "sourceId": "mccay",
+       "locator": "Tezuka, Astro Boy, trans. Frederik L. Schodt (described only; check the edition’s reading direction)"
       }
      ]
     },
     {
      "id": "GE9-Q5",
-     "question": "Spiegelman's mice and cats in Maus chiefly expose what?",
+     "question": "Spiegelman’s mice and cats in Maus — Jews as mice, Germans as cats — chiefly expose what?",
      "options": [
       "Racial categorisation as a drawn system",
       "The author's preference for animal stories and fables",
@@ -4365,7 +4396,7 @@
      "sourceRefs": [
       {
        "sourceId": "chute-disaster",
-       "locator": "chapters on Spiegelman and documentary form"
+       "locator": "'Maus’s Archival Images and the Postwar Comics Field'"
       }
      ]
     },
@@ -4373,17 +4404,17 @@
      "id": "GE9-Q6",
      "question": "Groensteen's systems approach studies comics as what?",
      "options": [
-      "Scripts written before drawing begins",
       "Relations across panels, pages, and work",
-      "Sales categories used by bookshops",
-      "Panels treated apart from page relations"
+      "Panels treated apart from page relations",
+      "Scripts written before drawing begins",
+      "Sales categories used by bookshops"
      ],
-     "correct": 1,
+     "correct": 0,
      "explanation": "Meaning arises from the network of framed images.",
      "sourceRefs": [
       {
        "sourceId": "groensteen",
-       "locator": "Introduction, on the comics system"
+       "locator": "Introduction; ch. 3, 'General Arthrology: The Network'"
       }
      ]
     }
@@ -4391,7 +4422,7 @@
    "practice": {
     "id": "GE9-P1",
     "title": "Describe a page, argue its pacing",
-    "prompt": "Choose one McCay strip you can view openly, or describe one library-copy page from Maus or Persepolis in words. Argue how panel size, gutter, and layout pace the reading. Do not reproduce in-copyright panels.",
+    "prompt": "Use McCay’s Little Nemo in Slumberland Sunday page of 26 July 1908 (the walking bed), which you can view openly, or describe one library-copy page from Maus or Persepolis in words. Argue how panel size, gutter, and layout pace the reading. Do not reproduce in-copyright panels.",
     "answerSections": [
      {
       "id": "claim",
@@ -4430,11 +4461,15 @@
      }
     ],
     "modelAnswer": {
-     "claim": "In a Little Nemo in Slumberland Sunday page (1905-14), McCay's expanding and tilting panels slow the dream's collapse by giving architecture more page as Nemo's control is lost.",
-     "evidence": "Regular early panels establish Nemo's scale, then stretched frames and tilting buildings make the gutter carry falling time the reader must supply.",
-     "counter": "A rival reading treats layout as decoration; the changing grid is timed to the dream's instability and the final waking panel."
+     "claim": "In McCay’s Little Nemo in Slumberland page of 26 July 1908, the tiers grow taller as the walking bed’s legs lengthen, so layout itself performs the dream’s escalation.",
+     "evidence": "Short bedroom panels establish Nemo and Flip’s scale; as the bed’s legs lengthen and it strides into the street and over rooftops, each tier is taller than the last, until the bed stumbles over a spire and a small final panel returns Nemo to the floor beside an ordinary bed, awake.",
+     "counter": "A rival reading treats layout as decoration; but panel height changes are timed to leg length and scale, and collapse back to the small waking panel, so the grid is the pacing mechanism, not ornament."
     },
     "sourceRefs": [
+     {
+      "sourceId": "mccay",
+      "locator": "Little Nemo in Slumberland, Sunday page, 26 July 1908 (walking bed)"
+     },
      {
       "sourceId": "mccloud",
       "locator": "ch. 3, 'Blood in the Gutter', on panel transitions"
@@ -4498,7 +4533,7 @@
        "sourceRefs": [
         {
          "sourceId": "de-kosnik",
-         "locator": "chapters on fan archives and their pulp antecedents"
+         "locator": "Introduction"
         }
        ]
       },
@@ -4507,7 +4542,7 @@
        "sourceRefs": [
         {
          "sourceId": "de-kosnik",
-         "locator": "chapters on digital fan archives"
+         "locator": "Introduction"
         }
        ]
       }
@@ -4531,7 +4566,7 @@
        "sourceRefs": [
         {
          "sourceId": "coppa",
-         "locator": "chapters on tags, summaries, and archive paratext"
+         "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
         }
        ]
       },
@@ -4540,7 +4575,7 @@
        "sourceRefs": [
         {
          "sourceId": "coppa",
-         "locator": "chapters on tags, summaries, and archive paratext"
+         "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
         }
        ]
       }
@@ -4555,7 +4590,7 @@
        "sourceRefs": [
         {
          "sourceId": "jenkins",
-         "locator": "chapters on fan writing and serial forms"
+         "locator": "ch. 5, 'Scribbling in the Margins: Fan Readers/Fan Writers'"
         }
        ]
       },
@@ -4564,7 +4599,7 @@
        "sourceRefs": [
         {
          "sourceId": "coppa",
-         "locator": "chapters on canon, fanon, and shared continuity"
+         "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
         }
        ]
       },
@@ -4573,7 +4608,7 @@
        "sourceRefs": [
         {
          "sourceId": "de-kosnik",
-         "locator": "chapters on digital fan archives"
+         "locator": "Introduction"
         }
        ]
       }
@@ -4597,7 +4632,7 @@
        "sourceRefs": [
         {
          "sourceId": "de-kosnik",
-         "locator": "chapters on preservation, access, and consent"
+         "locator": "'Queer and Feminist Archival Cultures: The Politics of Preserving Fan Works'"
         }
        ]
       },
@@ -4606,7 +4641,7 @@
        "sourceRefs": [
         {
          "sourceId": "coppa",
-         "locator": "Introduction and chapters on fan fiction as a form"
+         "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
         }
        ]
       }
@@ -4621,7 +4656,7 @@
        "sourceRefs": [
         {
          "sourceId": "de-kosnik",
-         "locator": "chapters on digital fan archives and platform visibility"
+         "locator": "Introduction (2016; later platform changes postdate it)"
         }
        ]
       },
@@ -4630,7 +4665,7 @@
        "sourceRefs": [
         {
          "sourceId": "de-kosnik",
-         "locator": "chapters on preservation, access, and consent"
+         "locator": "'Queer and Feminist Archival Cultures: The Politics of Preserving Fan Works'"
         }
        ]
       }
@@ -4709,7 +4744,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "chapters on canon, fanon, and shared continuity"
+       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
       }
      ]
     },
@@ -4731,7 +4766,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "chapters on tags, summaries, and archive paratext"
+       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
       }
      ]
     },
@@ -4742,7 +4777,7 @@
      "sourceRefs": [
       {
        "sourceId": "de-kosnik",
-       "locator": "chapters on preservation, access, and consent"
+       "locator": "'Queer and Feminist Archival Cultures: The Politics of Preserving Fan Works'"
       }
      ]
     },
@@ -4753,7 +4788,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "chapters on tags, summaries, and archive paratext"
+       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
       }
      ]
     }
@@ -4791,7 +4826,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "chapters on canon, fanon, and shared continuity"
+       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
       }
      ]
     },
@@ -4827,7 +4862,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "chapters on tags, summaries, and archive paratext"
+       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
       }
      ]
     },
@@ -4845,7 +4880,7 @@
      "sourceRefs": [
       {
        "sourceId": "de-kosnik",
-       "locator": "chapters on preservation, access, and consent"
+       "locator": "'Queer and Feminist Archival Cultures: The Politics of Preserving Fan Works'"
       }
      ]
     },
@@ -4863,7 +4898,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "chapters on tags, summaries, and archive paratext"
+       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
       }
      ]
     }
@@ -4910,14 +4945,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Both openings hook by promising reversal, but platform paratext tells readers the terms of entry before the hook: Dickens's A Tale of Two Cities opening (weekly serial, 1859) works by antithesis, while Eliezer Yudkowsky's Harry Potter and the Methods of Rationality (2010-15) opens inside a fan archive's framing of summary, chapter notes, and reader reviews.",
-     "evidence": "Dickens's antitheses ('best of times... worst of times') set paired opposites for a weekly serial whose readers wrote back between numbers, while the fan serial's chapter openings, author's notes, and archived reviews frame expectation before and between instalments; feedback is visible in both cases, but platform feedback is archived with the text itself.",
-     "counter": "A rival reading says digital serials invented audience feedback; Dickens's readers also wrote back, though platforms make feedback visible, searchable, and immediate."
+     "claim": "Both openings hook by promising reversal, but platform paratext tells readers the terms of entry before the hook: Dickens's A Tale of Two Cities opening (weekly serial, 1859) works by antithesis, while Eliezer Yudkowsky's Harry Potter and the Methods of Rationality (2010-15) opens inside a fan archive's framing of summary, paratext, and reader reviews.",
+     "evidence": "Dickens's antitheses ('best of times... worst of times') set paired opposites for a weekly serial read in parts, while the fan serial's summary, paratext, and archived reviews frame expectation before and between instalments; serial response exists in both cases, but platform feedback is archived with the text itself.",
+     "counter": "A rival reading says digital serials invented audience feedback; Dickens's serial readers also responded between parts, though platforms make feedback visible, searchable, and immediate."
     },
     "sourceRefs": [
      {
       "sourceId": "jenkins",
-      "locator": "chapters on fan writing and serial forms"
+      "locator": "ch. 5, 'Scribbling in the Margins: Fan Readers/Fan Writers'"
      }
     ]
    }

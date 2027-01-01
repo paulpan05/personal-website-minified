@@ -347,12 +347,12 @@
      "id": "PO1-Q2",
      "question": "In the Dickinson excerpt, Death is presented as:",
      "options": [
+      "a child who asks the speaker to come and play",
       "a judge who condemns the speaker's waiting soul",
       "a courteous driver who stops his carriage",
-      "a violent figure who seizes the speaker",
-      "a child who asks the speaker to come and play"
+      "a violent figure who seizes the speaker"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "'He kindly stopped for me' makes Death a polite carriage driver, which creates the poem's calm unease.",
      "sourceRefs": [
       {
@@ -419,12 +419,12 @@
      "id": "PO1-Q6",
      "question": "Sappho's poems reach modern readers mainly as:",
      "options": [
-      "translations made in her own lifetime",
-      "fragments quoted or found on papyrus",
       "complete books copied by scribes",
-      "songs preserved with their melodies"
+      "songs preserved with their melodies",
+      "fragments quoted or found on papyrus",
+      "translations made in her own lifetime"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Only fragments survive, in later quotations and damaged papyri.",
      "sourceRefs": [
       {
@@ -477,7 +477,7 @@
     ],
     "modelAnswer": {
      "claim": "Lyric is best defined by a staged voice in a concentrated present, because all three poets keep that while breaking sincerity, privacy, or completeness.",
-     "evidence": "Sappho's 'Ode to Aphrodite' (Wharton [1]) keeps present-tense address to the goddess but breaks completeness, reaching us through quotation; Du Fu's 'A Spring View' (Bynner and Kiang Kang-hu) keeps the staged witness in regulated couplets while breaking privacy, joining a sundered country to white hair; Dickinson's carriage poem keeps hymn-metre address to Death while breaking sincerity, since the 'I' is a staged speaker in an 1890 edited text.",
+     "evidence": "Sappho's 'Ode to Aphrodite' (Wharton [1]) keeps present-tense address to the goddess and survives essentially complete through quotation by Dionysius of Halicarnassus, unlike most Sappho fragments, which break mid-line; Du Fu's 'A Spring View' (Bynner and Kiang Kang-hu) keeps the staged witness in regulated couplets while breaking privacy, joining a sundered country to white hair; Dickinson's carriage poem keeps hymn-metre address to Death while breaking sincerity, since the 'I' is a staged speaker in an 1890 edited text.",
      "counter": "A rival says lyric simply means short and emotional; but that cannot explain why a short narrative ballad feels different, nor why Du Fu's public matter still reads as lyric."
     },
     "sourceRefs": [
@@ -962,7 +962,7 @@
     "sourceRefs": [
      {
       "sourceId": "adams-designs",
-      "locator": "ch. 3, 'Stanza and Form'"
+      "locator": "Appendix 2, 'Sample Scansions, with Commentary'"
      }
     ]
    }
@@ -980,7 +980,7 @@
    "entry": {
     "invitation": "The sonnet is fourteen lines with a turn — at line nine in the Italian shape, often at line thirteen in the English — a small room poets worldwide have kept rearranging.",
     "whyItMatters": "Tracing one form across Italy, England, colonial Mexico, and the modern world shows how forms carry power and how poets seize them back. The volta, the turn, is where each culture argues with the form it inherited.",
-    "shortAnswer": "A sonnet is a fourteen-line poem, usually in a regular metre, built around a turn called the volta. In the Italian or Petrarchan sonnet, an eight-line octave rhyming ABBA ABBA poses a problem or scene, and a six-line sestet answers it, so the turn falls at line nine. In the English or Shakespearean sonnet, three four-line quatrains rhyming ABAB CDCD EFEF develop an argument, and a final rhyming couplet, GG, snaps it shut, so the turn often falls at line thirteen. Petrarch made the form the vehicle of unattainable love in fourteenth-century Italy. Shakespeare redirected it to a young man and a dark lady, and Sor Juana Inés de la Cruz wrote Petrarchan sonnets in colonial Mexico that turn love conventions into arguments about knowledge and gender. Modern poets far beyond Europe keep the fourteen lines while bending rhyme, metre, and subject to local histories: Wole Soyinka's prison sonnet 'Hamlet' in A Shuttle in the Crypt (1972) turns Shakespeare against a Nigerian regime, Pablo Neruda's Sonnet XVII in Cien sonetos de amor (1959; trans. Stephen Tapscott) drops rhyme for plainspoken address, and Vikram Seth's The Golden Gate (1986) builds a whole novel from Pushkin-style tetrameter sonnets. Whether such reuse amounts to decolonizing the form is a critical interpretation to argue from those poems, not a fact the form guarantees.",
+    "shortAnswer": "A sonnet is a fourteen-line poem, usually in a regular metre, built around a turn called the volta. In the Italian or Petrarchan sonnet, an eight-line octave rhyming ABBA ABBA poses a problem, and a six-line sestet answers it, so the turn falls at line nine. In the English or Shakespearean sonnet, three quatrains rhyming ABAB CDCD EFEF develop an argument and a final couplet, GG, snaps it shut, so the turn often falls at line thirteen. Petrarch made the form the vehicle of unattainable love; Shakespeare redirected it to a young man and a dark lady; Sor Juana Inés de la Cruz, in colonial Mexico, turned its love conventions into arguments about knowledge and gender. Modern poets beyond Europe keep the fourteen lines while bending rhyme and subject: Soyinka's prison sonnet 'Hamlet' (1972), Neruda's unrhymed Sonnet XVII (1959, trans. Stephen Tapscott), and Seth's novel in Pushkin-style sonnets, The Golden Gate (1986). Whether such reuse decolonizes the form is an interpretation to argue from the poems, not a fact the form guarantees.",
     "canSay": [
      "Octave plus sestet (turn at line 9) and quatrains plus couplet (turn at line 13) are the two classic architectures.",
      "Sor Juana uses the Petrarchan sonnet to argue, not merely to adore.",
@@ -994,8 +994,8 @@
    },
    "primary": {
     "work": "Petrarch, Canzoniere selections; Shakespeare sonnets; Sor Juana Inés de la Cruz sonnets; Claude McKay, 'If We Must Die' (1919); Wole Soyinka, 'Hamlet' in A Shuttle in the Crypt (1972); Pablo Neruda, Sonnet XVII from Cien sonetos de amor (1959); Vikram Seth, The Golden Gate (1986)",
-    "edition": "Shakespeare via Folger Shakespeare Library (Folger Digital Texts, CC BY-NC 3.0: attribution, non-commercial use; punctuation below follows Folger, with a full stop after 'remove' in line 4 and no comma after 'finds' in line 3); Petrarch trans. Robert M. Durling (Harvard UP, 1976, in copyright, brief quotation); Sor Juana in Spanish originals (public domain) with translations by Edith Grossman and Margaret Sayers Peden (in copyright, brief quotation); Soyinka, Neruda (trans. Stephen Tapscott), and Seth in copyright, library copies, brief quotation only",
-    "translator": "Robert M. Durling (Petrarch); Edith Grossman / Margaret Sayers Peden (Sor Juana); Stephen Tapscott (Neruda)",
+    "edition": "Shakespeare via Folger Shakespeare Library (Folger Digital Texts, CC BY-NC 3.0: attribution, non-commercial use; punctuation below follows Folger, with a full stop after 'remove' in line 4 and no comma after 'finds' in line 3); Petrarch trans. Robert M. Durling (Harvard UP, 1976, in copyright, brief quotation); Sor Juana in Spanish originals (public domain) with translation by Margaret Sayers Peden for 'Detente, sombra de mi bien esquivo' and by Edith Grossman for other sonnets (both in copyright, brief quotation; name which translator for each sonnet quoted); Soyinka, Neruda (trans. Stephen Tapscott), and Seth in copyright, library copies, brief quotation only",
+    "translator": "Robert M. Durling (Petrarch); Margaret Sayers Peden (Sor Juana, 'Detente, sombra de mi bien esquivo', the sonnet analysed here); Edith Grossman (other Sor Juana sonnets, library copy); Stephen Tapscott (Neruda)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Let me not to the marriage of true minds\nAdmit impediments. Love is not love\nWhich alters when it alteration finds\nOr bends with the remover to remove.",
@@ -1022,7 +1022,7 @@
        "sourceRefs": [
         {
          "sourceId": "burt-mikics-sonnet",
-         "locator": "Introduction, on the sonnet's move from Italian to English"
+         "locator": "Introduction"
         }
        ]
       },
@@ -1031,7 +1031,7 @@
        "sourceRefs": [
         {
          "sourceId": "merrim-sorjuana",
-         "locator": "chapters on Sor Juana Inés de la Cruz and early modern women's writing"
+         "locator": "Introduction, 'Sor Juana Inés de la Cruz and Early Modern Women’s Writing'"
         }
        ]
       }
@@ -1088,7 +1088,7 @@
        "sourceRefs": [
         {
          "sourceId": "burt-mikics-sonnet",
-         "locator": "Introduction, on the English sonnet and couplet"
+         "locator": "Introduction"
         }
        ]
       },
@@ -1097,7 +1097,7 @@
        "sourceRefs": [
         {
          "sourceId": "burt-mikics-sonnet",
-         "locator": "Introduction, on the sonnet's move from Italian to English"
+         "locator": "Introduction"
         }
        ]
       }
@@ -1126,7 +1126,7 @@
        ]
       },
       {
-       "text": "Modern sonneteers outside Europe redirect the form to local histories: Claude McKay's 'If We Must Die' (1919) uses the English sonnet's dignity against racist violence; Wole Soyinka's 'Hamlet', written in solitary confinement and published in A Shuttle in the Crypt (1972), compresses Shakespeare's play into a sonnet that also indicts Nigeria's rulers; Pablo Neruda's Sonnet XVII (Cien sonetos de amor, 1959) keeps fourteen unrhymed lines for intimate, anti-ornamental address; and Vikram Seth's The Golden Gate (1986) narrates a novel in Pushkin-style sonnets. Calling this pattern decolonization is one critical interpretation; a rival reading stresses continuity and homage, and the poems support different emphases case by case.",
+       "text": "Modern sonneteers outside Europe redirect the form to local histories: Claude McKay's 'If We Must Die' (1919) uses the English sonnet's dignity against racist violence; Wole Soyinka's 'Hamlet', written in solitary confinement and published in A Shuttle in the Crypt (1972), compresses Shakespeare's play into a sonnet that also indicts Nigeria's rulers; Pablo Neruda's Sonnet XVII (Cien sonetos de amor, 1959) keeps fourteen unrhymed lines for intimate, anti-ornamental address; and Vikram Seth's The Golden Gate (1986) narrates a novel in Pushkin-style sonnets. Whether to call this pattern decolonization, continuity, or homage is an interpretation to test poem by poem; the texts support different emphases case by case.",
        "sourceRefs": [
         {
          "sourceId": "burt-mikics-sonnet",
@@ -1158,7 +1158,7 @@
        "sourceRefs": [
         {
          "sourceId": "merrim-sorjuana",
-         "locator": "chapters on Sor Juana's lyric poetry and the Spanish Baroque sonnet"
+         "locator": "'Women on Love, Part II: Sor Juana, María de Zayas, and Madame de Lafayette'"
         }
        ]
       }
@@ -1273,7 +1273,7 @@
      "sourceRefs": [
       {
        "sourceId": "burt-mikics-sonnet",
-       "locator": "Introduction, on the sonnet's move from Italian to English"
+       "locator": "Introduction"
       }
      ]
     },
@@ -1284,7 +1284,7 @@
      "sourceRefs": [
       {
        "sourceId": "merrim-sorjuana",
-       "locator": "chapters on Sor Juana Inés de la Cruz and early modern women's writing"
+       "locator": "Introduction, 'Sor Juana Inés de la Cruz and Early Modern Women’s Writing'"
       }
      ]
     },
@@ -1323,12 +1323,12 @@
      "id": "PO3-Q2",
      "question": "The Shakespearean sonnet's rhyme scheme is:",
      "options": [
-      "ABBA ABBA CDE CDE",
-      "ABCB DEFE GHGH II in ballad form",
+      "ABAB CDCD EFEF GG in quatrains",
       "AAAA BBBB CCCC DD in blocks",
-      "ABAB CDCD EFEF GG in quatrains"
+      "ABBA ABBA CDE CDE",
+      "ABCB DEFE GHGH II in ballad form"
      ],
-     "correct": 3,
+     "correct": 0,
      "explanation": "Three quatrains with alternating rhymes, then a closing couplet.",
      "sourceRefs": [
       {
@@ -1361,15 +1361,15 @@
      "options": [
       "fourteen lines exceeded English custom",
       "English is relatively poor in rhymes",
-      "printers preferred shorter rhyme blocks",
-      "Italian forms suited English stress poorly"
+      "Italian hendecasyllables were banned in English courts",
+      "printers preferred shorter rhyme blocks"
      ],
      "correct": 1,
      "explanation": "Sustaining two rhymes over an octave is harder in rhyme-poor English.",
      "sourceRefs": [
       {
        "sourceId": "burt-mikics-sonnet",
-       "locator": "Introduction, on the sonnet's move from Italian to English"
+       "locator": "Introduction"
       }
      ]
     },
@@ -1387,7 +1387,7 @@
      "sourceRefs": [
       {
        "sourceId": "merrim-sorjuana",
-       "locator": "chapters on Sor Juana Inés de la Cruz and early modern women's writing"
+       "locator": "Introduction, 'Sor Juana Inés de la Cruz and Early Modern Women’s Writing'"
       }
      ]
     },
@@ -1395,17 +1395,17 @@
      "id": "PO3-Q6",
      "question": "A modern fourteen-line unrhymed poem is best assessed by:",
      "options": [
-      "measuring it against the couplet ending alone",
       "checking whether it mentions Petrarch by name",
+      "asking which sonnet constraints it keeps or bends",
       "counting how many classic sonnet rules it has broken",
-      "asking which sonnet constraints it keeps or bends"
+      "measuring it against the couplet ending alone"
      ],
-     "correct": 3,
+     "correct": 1,
      "explanation": "Modern sonnets are legible by which classic constraints they keep or deliberately bend.",
      "sourceRefs": [
       {
        "sourceId": "burt-mikics-sonnet",
-       "locator": "Introduction, on the sonnet's move from Italian to English"
+       "locator": "Introduction"
       }
      ]
     }
@@ -1459,7 +1459,7 @@
     "sourceRefs": [
      {
       "sourceId": "burt-mikics-sonnet",
-      "locator": "Introduction, on the English sonnet and couplet"
+      "locator": "Introduction"
      }
     ]
    }
@@ -1492,8 +1492,8 @@
    },
    "primary": {
     "work": "Qasida excerpts by Imru' al-Qays and al-Mutanabbi; ghazals by Hafiz, Ghalib, and Agha Shahid Ali",
-    "edition": "Qasidas in Charles Lyall's translations (1913-14, via Internet Archive); Hafiz trans. Gertrude Bell (1897); Ghalib trans. Frances Pritchett (open Columbia University web edition); Agha Shahid Ali in copyright, brief quotation",
-    "translator": "Charles Lyall (qasidas); Gertrude Bell (Hafiz); Frances W. Pritchett (Ghalib)",
+    "edition": "Imru’ al-Qays in Charles Lyall’s translations (1913–14, via Internet Archive); al-Mutanabbi in a named modern translation, library copy; Hafiz trans. Gertrude Bell (1897); Ghalib trans. Frances Pritchett (open Columbia University web edition); Agha Shahid Ali in copyright, brief quotation",
+    "translator": "Charles Lyall (Imru’ al-Qays and other pre-Islamic qasidas in his 1913–14 translations; al-Mutanabbi is read in a named modern translation from a library copy, not Lyall); Gertrude Bell (Hafiz); Frances W. Pritchett (Ghalib)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
     "readingNote": "No excerpt is reproduced here because the available public-domain translations' exact wording could not be verified line by line; read Bell's Hafiz and Lyall's qasidas open at the Internet Archive, and Ghalib in Pritchett's open Columbia edition, aloud so the refrain is heard. Agha Shahid Ali's English ghazals are in copyright: library copy, brief quotation only."
@@ -1526,7 +1526,7 @@
        "sourceRefs": [
         {
          "sourceId": "pritchett-nets",
-         "locator": "chapters on Ghalib and the ghazal's critics"
+         "locator": "ch. 8, 'The Mind and Heart in Poetry'; Appendix A, 'A Ghazal Observed'"
         }
        ]
       }
@@ -1559,7 +1559,7 @@
        "sourceRefs": [
         {
          "sourceId": "pritchett-nets",
-         "locator": "Introduction and chapters on ghazal conventions: matla, maqta, radif, qafiya"
+         "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
         }
        ]
       }
@@ -1574,7 +1574,7 @@
        "sourceRefs": [
         {
          "sourceId": "pritchett-nets",
-         "locator": "Introduction and chapters on ghazal conventions: matla, maqta, radif, qafiya"
+         "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
         }
        ]
       },
@@ -1616,7 +1616,7 @@
        "sourceRefs": [
         {
          "sourceId": "pritchett-nets",
-         "locator": "Introduction and chapters on ghazal conventions: matla, maqta, radif, qafiya"
+         "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
         }
        ]
       },
@@ -1717,7 +1717,7 @@
      "sourceRefs": [
       {
        "sourceId": "pritchett-nets",
-       "locator": "Introduction and chapters on ghazal conventions: matla, maqta, radif, qafiya"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
       }
      ]
     },
@@ -1728,7 +1728,7 @@
      "sourceRefs": [
       {
        "sourceId": "pritchett-nets",
-       "locator": "Introduction and chapters on ghazal conventions: matla, maqta, radif, qafiya"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
       }
      ]
     },
@@ -1739,7 +1739,7 @@
      "sourceRefs": [
       {
        "sourceId": "pritchett-nets",
-       "locator": "Introduction and chapters on ghazal conventions: matla, maqta, radif, qafiya"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
       }
      ]
     },
@@ -1792,7 +1792,7 @@
      "sourceRefs": [
       {
        "sourceId": "pritchett-nets",
-       "locator": "Introduction and chapters on ghazal conventions: matla, maqta, radif, qafiya"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
       }
      ]
     },
@@ -1846,7 +1846,7 @@
      "sourceRefs": [
       {
        "sourceId": "pritchett-nets",
-       "locator": "Introduction and chapters on ghazal conventions: matla, maqta, radif, qafiya"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
       }
      ]
     },
@@ -1936,7 +1936,7 @@
     "sourceRefs": [
      {
       "sourceId": "pritchett-nets",
-      "locator": "chapters on Ghalib and the ghazal's critics"
+      "locator": "ch. 8, 'The Mind and Heart in Poetry'; Appendix A, 'A Ghazal Observed'"
      }
     ]
    }
@@ -1968,8 +1968,8 @@
    },
    "primary": {
     "work": "Haiku by Basho, Buson, Issa, and Shiki; tanka from the Man'yoshu",
-    "edition": "William J. Porter, A Year of Japanese Epigrams (1911), via Internet Archive; scholarly versions in Robert Hass, The Essential Haiku (in copyright, brief quotation)",
-    "translator": "William J. Porter (public-domain selections, 1911); Donald Keene (Man'yoshu tanka as discussed in Seeds in the Heart); Robert Hass (versions in The Essential Haiku)",
+    "edition": "William N. Porter, A Year of Japanese Epigrams (1911), via Internet Archive; scholarly versions in Robert Hass, The Essential Haiku (in copyright, brief quotation)",
+    "translator": "William N. Porter (public-domain selections, 1911); Man’yoshu tanka as discussed in Donald Keene’s Seeds in the Heart (Keene’s history, not a Keene translation; quote tanka only from a named translation); Robert Hass (versions in The Essential Haiku)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "furuike ya\nkawazu tobikomu\nmizu no oto",
@@ -2005,7 +2005,7 @@
        "sourceRefs": [
         {
          "sourceId": "ueda-modern",
-         "locator": "chapter on Masaoka Shiki and the modern haiku reform"
+         "locator": "discussion of Masaoka Shiki and the modern haiku reform"
         }
        ]
       }
@@ -2053,7 +2053,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-seeds",
-         "locator": "Introduction, on Japanese prosody; ch. 24, 'Renga'"
+         "locator": "ch. 3, 'The Man’yoshu'; ch. 24, 'Renga'"
         },
         {
          "sourceId": "porter-epigrams",
@@ -2099,7 +2099,7 @@
        "sourceRefs": [
         {
          "sourceId": "ueda-modern",
-         "locator": "chapter on Masaoka Shiki and the modern haiku reform"
+         "locator": "discussion of Masaoka Shiki and the modern haiku reform"
         }
        ]
       },
@@ -2123,7 +2123,7 @@
        "sourceRefs": [
         {
          "sourceId": "ueda-modern",
-         "locator": "chapters on modern haiku poets and English-language haiku"
+         "locator": "discussion of modern Japanese haiku poets (the 1983 book does not cover English-language haiku)"
         }
        ]
       },
@@ -2187,7 +2187,7 @@
     {
      "id": "porter-epigrams",
      "title": "A Year of Japanese Epigrams (1911)",
-     "author": "trans. William J. Porter",
+     "author": "trans. William N. Porter",
      "publisher": "Oxford University Press (via Internet Archive)",
      "kind": "primary-text"
     },
@@ -2207,7 +2207,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-seeds",
-       "locator": "Introduction, on Japanese prosody; ch. 24, 'Renga'"
+       "locator": "ch. 3, 'The Man’yoshu'; ch. 24, 'Renga'"
       }
      ]
     },
@@ -2251,7 +2251,7 @@
      "sourceRefs": [
       {
        "sourceId": "ueda-modern",
-       "locator": "chapter on Masaoka Shiki and the modern haiku reform"
+       "locator": "discussion of Masaoka Shiki and the modern haiku reform"
       }
      ]
     },
@@ -2282,7 +2282,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-seeds",
-       "locator": "Introduction, on Japanese prosody; ch. 24, 'Renga'"
+       "locator": "ch. 3, 'The Man’yoshu'; ch. 24, 'Renga'"
       }
      ]
     },
@@ -2290,12 +2290,12 @@
      "id": "PO5-Q2",
      "question": "A kigo in a haiku is:",
      "options": [
+      "the poet's signature placed in the last line",
       "a refrain repeated at each phrase's end",
       "a season word fixing season",
-      "the poet's signature placed in the last line",
       "a cutting word dividing the poem"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Kigo such as frog (spring) place the poem seasonally.",
      "sourceRefs": [
       {
@@ -2326,12 +2326,12 @@
      "id": "PO5-Q4",
      "question": "Tanka differs from haiku by:",
      "options": [
-      "counting stresses instead of morae",
-      "using rhyme at each phrase ending",
+      "adding a 7-7 lower verse",
       "having a looser phrase pattern",
-      "adding a 7-7 lower verse"
+      "counting stresses instead of morae",
+      "using rhyme at each phrase ending"
      ],
-     "correct": 3,
+     "correct": 0,
      "explanation": "Tanka runs 5-7-5-7-7; the lower verse often turns to feeling.",
      "sourceRefs": [
       {
@@ -2354,7 +2354,7 @@
      "sourceRefs": [
       {
        "sourceId": "ueda-modern",
-       "locator": "chapter on Masaoka Shiki and the modern haiku reform"
+       "locator": "discussion of Masaoka Shiki and the modern haiku reform"
       }
      ]
     },
@@ -2362,12 +2362,12 @@
      "id": "PO5-Q6",
      "question": "Shirane's reading of Basho emphasises:",
      "options": [
+      "the frog as a political symbol chiefly",
       "haiku as pure, context-free perception",
       "season words quoting cultural memory",
-      "Basho's break with earlier haiku schools",
-      "the frog as a political symbol chiefly"
+      "Basho's break with earlier haiku schools"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "For Shirane, kigo and famous places carry centuries of association.",
      "sourceRefs": [
       {
@@ -2444,29 +2444,29 @@
    "accelerated": true,
    "entry": {
     "invitation": "An ode praises in public; an elegy mourns in public. Both need a form large enough for a crowd's feelings.",
-    "whyItMatters": "Praise and mourning are the oldest public jobs of poetry, from Pindar's victory odes to the Urdu marthiya for Karbala to modern memorial poems. Comparing them shows how ceremony, refrain, and turn manage grief and glory.",
-    "shortAnswer": "An ode is a formal lyric of praise or address, built for a public occasion. Pindar's victory odes for Greek athletes were sung and danced in three-part units: strophe, antistrophe, and epode, turning one way, turning back, and standing still. An elegy is a poem of mourning, named from the Greek elegiac couplet, a long line answered by a shorter one, though English elegies use many forms. Milton's Lycidas and Gray's Elegy in a Country Churchyard move from grief through questioning toward some consolation, and that movement became a template. The Urdu and Persian marthiya mourns the martyrs of Karbala in communal recitation, showing elegy as shared ritual rather than private confession. Modern elegies by poets such as Auden and Heaney often refuse easy consolation. Ode and elegy share elevated address, ceremonial structure, and a turn where public feeling becomes personal judgement.",
+    "whyItMatters": "Praise and mourning are the oldest public jobs of poetry, from Pindar's victory odes to the marthiya for Karbala — an Arabic elegiac tradition carried through Persian into Urdu, where Mir Babar Ali Anis and Mirza Salamat Ali Dabir made it a major art in nineteenth-century Lucknow — to modern memorial poems. Comparing them shows how ceremony, refrain, and turn manage grief and glory.",
+    "shortAnswer": "An ode is a formal lyric of praise or address, built for a public occasion. Pindar's victory odes for Greek athletes were sung and danced in three-part units: strophe, antistrophe, and epode, turning one way, turning back, and standing still. An elegy is a poem of mourning, named from the Greek elegiac couplet, a long line answered by a shorter one, though English elegies use many forms. Milton's Lycidas and Gray's Elegy in a Country Churchyard move from grief through questioning toward some consolation, and that movement became a template. The marthiya — Arabic marthiya, Persian and Urdu marsiya — mourns Husayn and the martyrs of Karbala (680 CE) in communal recitation; in Urdu it reached a high point with Mir Babar Ali Anis and Mirza Salamat Ali Dabir in nineteenth-century Lucknow, often in long six-line musaddas stanzas. Modern elegies by poets such as Auden and Heaney often refuse easy consolation. Ode and elegy share elevated address, ceremonial structure, and a turn where public feeling becomes personal judgement.",
     "canSay": [
      "Pindaric ode is built in strophe, antistrophe, and epode triads.",
      "English elegy classically moves grief, questioning, then consolation.",
-     "Marthiya shows mourning as communal ritual, not only private feeling."
+     "Marthiya — Arabic in origin, Persian and Urdu in its Karbala form, with Anis and Dabir its great Urdu poets — shows mourning as communal ritual, not only private feeling."
     ],
     "shouldNotClaim": [
      "Do not claim every elegy ends in consolation; modern elegies often refuse it.",
      "Do not claim Keats's odes are public ceremony; they internalise the ode as meditation."
     ],
-    "sixtySeconds": "Odes praise, elegies mourn, and both are built for public feeling. Pindar danced his triads, Milton and Gray turned grief toward consolation, marthiya mourns Karbala communally. Modern elegy keeps the ceremony and questions the comfort."
+    "sixtySeconds": "Odes praise, elegies mourn, and both are built for public feeling. Pindar danced his triads, Milton and Gray turned grief toward consolation, and the marthiya, from Arabic elegy through Persian to Urdu poets such as Anis and Dabir, mourns Karbala communally. Modern elegy keeps the ceremony and questions the comfort."
    },
    "primary": {
-    "work": "Pindar odes; Keats, 'Ode to a Nightingale' and 'Ode on a Grecian Urn'; Milton, Lycidas; Gray, Elegy Written in a Country Churchyard",
-    "edition": "Keats, Milton, and Gray via Project Gutenberg (public domain); Pindar trans. Ernest Myers (1874) via Internet Archive, with William H. Race's Loeb translation in copyright for brief quotation",
-    "translator": "Ernest Myers (Pindar, 1874); William H. Race (Pindar, Loeb, brief quotation); marthiya discussed in summary only, no translation quoted",
+    "work": "Pindar odes; Keats, 'Ode to a Nightingale' and 'Ode on a Grecian Urn'; Milton, Lycidas; Gray, Elegy Written in a Country Churchyard; marthiya/marsiya of Mir Babar Ali Anis and Mirza Salamat Ali Dabir, discussed in summary through Hyder (2006), no translation quoted",
+    "edition": "Keats, Milton, and Gray via Project Gutenberg (public domain; check the punctuation of Keats's closing lines against the edition you quote, since early printings and modern editions differ in quotation marks); Pindar trans. Ernest Myers (1874) via Internet Archive, with William H. Race's Loeb translation in copyright for brief quotation; Anis and Dabir through Syed Akbar Hyder, Reliving Karbala (2006), library copy",
+    "translator": "Ernest Myers (Pindar, 1874); William H. Race (Pindar, Loeb, brief quotation); marthiya discussed in summary only through Hyder, no translation quoted and no translator to name",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "Beauty is truth, truth beauty,—that is all\nYe know on earth, and all ye need to know.",
-     "attribution": "John Keats, 'Ode on a Grecian Urn', closing lines (public-domain text)"
+     "text": "“Beauty is truth, truth beauty,”—that is all\nYe know on earth, and all ye need to know.",
+     "attribution": "John Keats, 'Ode on a Grecian Urn', closing lines, with the inner quotation marks shown in many editions of the 1820 text (public-domain poem; punctuation varies between early printings and editions — where the closing quotation mark falls is part of the critical debate)"
     },
-    "readingNote": "Read Keats's two odes whole from Project Gutenberg, then Gray's Elegy and the opening and close of Lycidas. Pindar is open in Myers's 1874 translation at the Internet Archive; modern Auden and Heaney elegies are in copyright, library copies with brief quotation only."
+    "readingNote": "Read Keats's two odes whole from Project Gutenberg, then Gray's Elegy and the opening and close of Lycidas. In 'Ode on a Grecian Urn', note the quotation marks around 'Beauty is truth, truth beauty' and check whether your edition closes the urn's speech there or only after 'need to know' — that punctuation decides who is speaking. Pindar is open in Myers's 1874 translation at the Internet Archive; for marthiya read Hyder on Anis and Dabir in a library copy; modern Auden and Heaney elegies are in copyright, library copies with brief quotation only."
    },
    "sections": [
     {
@@ -2492,11 +2492,11 @@
        ]
       },
       {
-       "text": "Marthiya, in Persian and Urdu, commemorates Husayn's martyrdom at Karbala (680 CE) in majlis gatherings, with refrain-like structures for communal response.",
+       "text": "Marthiya begins in the older Arabic elegiac tradition (marthiya, lament for the dead) and, through Persian marsiya, becomes in Urdu a long communal poem for Husayn's martyrdom at Karbala (680 CE), recited in majlis gatherings; Mir Babar Ali Anis (1802/03–1874) and Mirza Salamat Ali Dabir (1803–1875) are its great nineteenth-century Lucknow poets, writing chiefly in six-line musaddas stanzas.",
        "sourceRefs": [
         {
-         "sourceId": "princeton-ode",
-         "locator": "s.v. 'elegy'"
+         "sourceId": "hyder-karbala",
+         "locator": "ch. 1, 'Visions and Re-visions of Karbala'"
         }
        ]
       }
@@ -2507,11 +2507,15 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Keats's urn ode ends by letting the urn speak the famous equation of beauty and truth; whether the poem endorses or ironises that speech is the critical question.",
+       "text": "Keats's urn ode ends with quoted speech — “Beauty is truth, truth beauty,”—that is all / Ye know on earth — and the punctuation is the argument: editions that close the quotation after 'beauty' give only the equation to the urn and the rest to the poet, while editions that run the quotation to 'need to know' give the whole claim to the urn. Whether the poem endorses or ironises that speech cannot be settled without saying which text you are quoting.",
        "sourceRefs": [
         {
          "sourceId": "keats-pd",
-         "locator": "'Ode on a Grecian Urn'"
+         "locator": "'Ode on a Grecian Urn', final stanza, closing lines and their quotation marks"
+        },
+        {
+         "sourceId": "brooks-keats",
+         "locator": "ch. 8, 'Keats's Sylvan Historian: History Without Footnotes'"
         }
        ]
       },
@@ -2519,8 +2523,8 @@
        "text": "Gray's Elegy turns from the churchyard's obscure dead to the speaker's own imagined epitaph, making the mourner the final mourned.",
        "sourceRefs": [
         {
-         "sourceId": "gray-elegy",
-         "locator": "the churchyard and epitaph stanzas"
+         "sourceId": "keats-pd",
+         "locator": "Gray, Elegy Written in a Country Churchyard, the churchyard and epitaph stanzas"
         }
        ]
       },
@@ -2549,11 +2553,11 @@
        ]
       },
       {
-       "text": "Keats's ode stanza is ten lines, ABABCDECDE, fusing the Shakespearean quatrain with a Petrarchan-style sestet; the form itself meditates between traditions.",
+       "text": "Keats's ten-line ode stanza joins a Shakespearean quatrain (ABAB) to a Petrarchan-style sestet, but the sestet order varies: 'Ode to a Nightingale' rhymes ABABCDECDE in every stanza, while the final stanza of 'Ode on a Grecian Urn' rhymes ABABCDEDCE — Pastoral/all, waste/say'st, woe/know (sestet CDEDCE). Quoting one scheme for both poems misdescribes the Urn's close.",
        "sourceRefs": [
         {
          "sourceId": "keats-pd",
-         "locator": "'Ode on a Grecian Urn', final stanza"
+         "locator": "'Ode to a Nightingale', stanza rhyme schemes; 'Ode on a Grecian Urn', final stanza (Pastoral/waste/woe/say'st/all/know)"
         }
        ]
       },
@@ -2586,12 +2590,12 @@
        "sourceRefs": [
         {
          "sourceId": "ramazani-mourning",
-         "locator": "Introduction, on modern elegy and melancholia"
+         "locator": "Introduction"
         }
        ]
       },
       {
-       "text": "Cleanth Brooks, in his 'sylvan historian' reading, treats the closing lines as the urn's speech, dramatically placed rather than a free-standing credo; other readers hear a deliberately insufficient slogan the poem has outgrown.",
+       "text": "Cleanth Brooks, in his 'sylvan historian' reading, treats the closing lines as the urn's speech, dramatically placed rather than a free-standing credo, and answers T. S. Eliot's objection that the final lines are a blemish on the poem; the quotation-mark variants (speech ending at 'beauty' or at 'know') are evidence in that dispute, not decoration.",
        "sourceRefs": [
         {
          "sourceId": "brooks-keats",
@@ -2610,7 +2614,7 @@
        "sourceRefs": [
         {
          "sourceId": "ramazani-mourning",
-         "locator": "Introduction, on modern elegy and melancholia"
+         "locator": "Introduction"
         }
        ]
       },
@@ -2666,8 +2670,8 @@
     },
     {
      "id": "keats-pd",
-     "title": "Poems of John Keats (public-domain texts)",
-     "author": "John Keats",
+     "title": "Poems of John Keats; Gray, Elegy Written in a Country Churchyard (1751) (public-domain texts)",
+     "author": "John Keats; Thomas Gray",
      "publisher": "Project Gutenberg",
      "kind": "primary-text"
     },
@@ -2679,11 +2683,11 @@
      "kind": "textbook"
     },
     {
-     "id": "gray-elegy",
-     "title": "Elegy Written in a Country Churchyard (1751)",
-     "author": "Thomas Gray",
-     "publisher": "Project Gutenberg",
-     "kind": "primary-text"
+     "id": "hyder-karbala",
+     "title": "Reliving Karbala: Martyrdom in South Asian Memory (2006)",
+     "author": "Syed Akbar Hyder",
+     "publisher": "Oxford University Press",
+     "kind": "academic-book"
     },
     {
      "id": "brooks-keats",
@@ -2718,23 +2722,23 @@
     },
     {
      "id": "PO6-C3",
-     "front": "Keats's ode stanza pattern?",
-     "back": "Ten lines, ABABCDECDE, joining quatrain and sestet shapes.",
+     "front": "Keats's ode stanza: Nightingale versus Urn?",
+     "back": "Ten lines, ABAB quatrain plus sestet. Nightingale: ABABCDECDE throughout. Urn final stanza: ABABCDEDCE (Pastoral/all, waste/say'st, woe/know).",
      "sourceRefs": [
       {
        "sourceId": "keats-pd",
-       "locator": "'Ode on a Grecian Urn', final stanza"
+       "locator": "'Ode to a Nightingale' and 'Ode on a Grecian Urn', final stanza, rhyme schemes"
       }
      ]
     },
     {
      "id": "PO6-C4",
      "front": "What is a marthiya?",
-     "back": "Persian/Urdu elegy mourning Husayn and the Karbala martyrs, communally recited.",
+     "back": "Elegy from the Arabic marthiya tradition, through Persian to Urdu marsiya mourning Husayn and the Karbala martyrs, communally recited; great Urdu poets Mir Babar Ali Anis and Mirza Salamat Ali Dabir.",
      "sourceRefs": [
       {
-       "sourceId": "princeton-ode",
-       "locator": "s.v. 'elegy'"
+       "sourceId": "hyder-karbala",
+       "locator": "ch. 1, 'Visions and Re-visions of Karbala'"
       }
      ]
     },
@@ -2756,7 +2760,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramazani-mourning",
-       "locator": "Introduction, on modern elegy and melancholia"
+       "locator": "Introduction"
       }
      ]
     }
@@ -2800,16 +2804,20 @@
     },
     {
      "id": "PO6-Q3",
-     "question": "Keats's 'Beauty is truth' lines are debated because:",
+     "question": "Keats's 'Beauty is truth' lines are debated chiefly because:",
      "options": [
-      "the urn may speak them, not the poet",
-      "Keats drafted them first in Greek",
-      "they break the ode stanza's rhyme scheme",
-      "they were added later by an editor's hand"
+      "the urn may speak them, and editions differ on where its quoted speech ends",
+      "Keats drafted them first in Greek, then translated them",
+      "they are prose, inserted between two verse stanzas",
+      "they were added by a later editor after Keats's death"
      ],
      "correct": 0,
-     "explanation": "Attribution of the closing speech — urn or poet — drives the debate.",
+     "explanation": "The inner quotation marks matter: closing the speech after 'truth beauty' leaves 'that is all / Ye know on earth' to the poet, while running it to 'need to know' gives the whole claim to the urn. Brooks reads the lines as the urn's dramatically placed speech against Eliot's charge of a blemish.",
      "sourceRefs": [
+      {
+       "sourceId": "keats-pd",
+       "locator": "'Ode on a Grecian Urn', closing lines and quotation marks"
+      },
       {
        "sourceId": "brooks-keats",
        "locator": "ch. 8, 'Keats's Sylvan Historian: History Without Footnotes'"
@@ -2826,11 +2834,11 @@
       "a victorious athlete"
      ],
      "correct": 1,
-     "explanation": "Marthiya commemorates Karbala in majlis gatherings.",
+     "explanation": "Marthiya, from Arabic elegy through Persian to Urdu marsiya, commemorates Karbala in majlis gatherings; Anis and Dabir are its great nineteenth-century Urdu poets.",
      "sourceRefs": [
       {
-       "sourceId": "princeton-ode",
-       "locator": "s.v. 'elegy'"
+       "sourceId": "hyder-karbala",
+       "locator": "ch. 1, 'Visions and Re-visions of Karbala'"
       }
      ]
     },
@@ -2866,7 +2874,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramazani-mourning",
-       "locator": "Introduction, on modern elegy and melancholia"
+       "locator": "Introduction"
       }
      ]
     }
@@ -2919,8 +2927,12 @@
     },
     "sourceRefs": [
      {
+      "sourceId": "sacks-elegy",
+      "locator": "ch. 1, 'Interpreting the Genre: The Elegy and the Work of Mourning'"
+     },
+     {
       "sourceId": "ramazani-mourning",
-      "locator": "final chapter, on Seamus Heaney"
+      "locator": "concluding chapter, on Seamus Heaney"
      }
     ]
    }
@@ -2938,7 +2950,7 @@
    "entry": {
     "invitation": "A ballad tells a story in song. Its neighbours — blues, corrido, praise-song — use repetition for different work, and the differences matter.",
     "whyItMatters": "Before print, and alongside it ever since, narrative travelled by singing. Border ballads, blues, Mexican corridos, and African praise-songs solve the same problem — how a community remembers — with refrain, formula, and incremental repetition.",
-    "shortAnswer": "A ballad is a narrative poem meant to be sung, usually in short stanzas with a refrain, a line or lines repeated after each stanza. The classic ballad stanza alternates four-stress and three-stress lines rhyming ABCB, the metre of hymns. Oral transmission, passing a song from singer to singer without a fixed text, favours formulas, stock phrases that fit the metre, and incremental repetition, where a repeated stanza changes one detail each time so the story advances by small, memorable steps. Francis James Child collected the English and Scottish popular ballads in the nineteenth century, printing many variants because no single original existed. The blues is not chiefly narrative: its typical stanza states a line, repeats it, then answers it, an AAB pattern (heard across Bessie Smith's 1925 recordings, though individual songs vary the pattern) that gives a singer room to improvise a lyric stance rather than advance a plot. The Mexican corrido does narrate — heroes, disasters, and border events such as the pursuit of Gregorio Cortez — in quatrains framed by a singer’s greeting and farewell, presenting news as testimony. Yoruba oriki and Zulu izibongo, often called praise-song, are not chiefly narrative either: they accumulate praise-names, epithets, and genealogical allusions for a person or lineage in performance, so memory is stored in names rather than in a plotted sequence. Repetition is shared; what it is for — plot, stance, testimony, or praise — is not the same.",
+    "shortAnswer": "A ballad is a narrative poem meant to be sung, usually in short stanzas with a refrain repeated after each stanza. The classic ballad stanza alternates four-stress and three-stress lines rhyming ABCB, the metre of hymns. Oral transmission, passing a song from singer to singer without a fixed text, favours formulas and incremental repetition, where a repeated stanza changes one detail so the story advances by memorable steps. Francis James Child collected the English and Scottish popular ballads in the nineteenth century, printing many variants because no single original existed. The blues is not chiefly narrative: its AAB stanza — line, repeat, answer, as across Bessie Smith's 1925 recordings — gives a singer room to improvise a stance rather than advance a plot. The Mexican corrido does narrate heroes, disasters, and border events such as the pursuit of Gregorio Cortez, in quatrains framed by greeting and farewell. Yoruba oriki and Zulu izibongo, often called praise-song, accumulate praise-names and genealogy in performance, storing memory in names rather than plot. Repetition is shared; what it is for is not.",
     "canSay": [
      "Ballad repetition advances a plotted story by small changes.",
      "Blues AAB repetition supports improvised lyric stance, not mainly plot.",
@@ -3023,7 +3035,7 @@
        "sourceRefs": [
         {
          "sourceId": "oliver-blues",
-         "locator": "chapters on blues singers, stanza form, and improvisation (Bessie Smith among them)"
+         "locator": "Introduction and the 1960 interview chapters (Bessie Smith, who died in 1937, is not an interviewee)"
         }
        ]
       }
@@ -3089,7 +3101,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-oriki",
-         "locator": "chapters on oriki performance, praise-names, and women in Okuku"
+         "locator": "ch. 2, 'The Interpretation of Oriki'; ch. 4, 'Contexts of Performance'"
         }
        ]
       }
@@ -3183,7 +3195,7 @@
      "id": "oliver-blues",
      "title": "Conversation with the Blues",
      "author": "Paul Oliver",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cassell (1965); revised edition, Cambridge University Press (1997)",
      "kind": "academic-book"
     }
    ],
@@ -3217,7 +3229,7 @@
      "sourceRefs": [
       {
        "sourceId": "oliver-blues",
-       "locator": "chapters on blues singers, stanza form, and improvisation (Bessie Smith among them)"
+       "locator": "Introduction and the 1960 interview chapters (Bessie Smith, who died in 1937, is not an interviewee)"
       }
      ]
     },
@@ -3239,7 +3251,7 @@
      "sourceRefs": [
       {
        "sourceId": "barber-oriki",
-       "locator": "chapters on oriki performance, praise-names, and women in Okuku"
+       "locator": "ch. 2, 'The Interpretation of Oriki'; ch. 4, 'Contexts of Performance'"
       }
      ]
     },
@@ -3280,10 +3292,10 @@
      "options": [
       "lengthening lines at each return",
       "dropping the refrain after verse one",
-      "adding a new narrator each stanza",
-      "changing one detail in each repeat"
+      "changing one detail in each repeat",
+      "adding a new narrator each stanza"
      ],
-     "correct": 3,
+     "correct": 2,
      "explanation": "Sameness plus one alteration walks the story to revelation.",
      "sourceRefs": [
       {
@@ -3306,7 +3318,7 @@
      "sourceRefs": [
       {
        "sourceId": "oliver-blues",
-       "locator": "chapters on blues singers, stanza form, and improvisation (Bessie Smith among them)"
+       "locator": "Introduction and the 1960 interview chapters (Bessie Smith, who died in 1937, is not an interviewee)"
       }
      ]
     },
@@ -3314,12 +3326,12 @@
      "id": "PO7-Q4",
      "question": "Child's ballad collection is best described as:",
      "options": [
+      "songs Child composed in folk style",
       "the recovered originals of each ballad",
       "printed variants from many sources",
-      "songs Child composed in folk style",
       "a translation from Scottish Gaelic sources"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Child edited manuscripts, broadsides, and singers' variants.",
      "sourceRefs": [
       {
@@ -3351,16 +3363,16 @@
      "question": "Karin Barber’s account of Yoruba oriki stresses that they chiefly:",
      "options": [
       "report border news with greeting and farewell",
-      "tell one plotted story from start to finish",
+      "accumulate praise-names and genealogy",
       "follow the blues AAB stanza pattern",
-      "accumulate praise-names and genealogy"
+      "tell one plotted story from start to finish"
      ],
-     "correct": 3,
+     "correct": 1,
      "explanation": "Oriki store memory in names and epithets performed for a person or lineage; narrative plot is not their chief organising principle.",
      "sourceRefs": [
       {
        "sourceId": "barber-oriki",
-       "locator": "chapters on oriki performance, praise-names, and women in Okuku"
+       "locator": "ch. 2, 'The Interpretation of Oriki'; ch. 4, 'Contexts of Performance'"
       }
      ]
     }
@@ -3408,7 +3420,7 @@
     ],
     "modelAnswer": {
      "claim": "In \"Edward\" (Child 13) the variants share the mother-son question frame, refrain, and incremental structure while differing in details and in how directly the killing is named, showing a stable memory frame with flexible content.",
-     "evidence": "Both versions open on the bloodied sword — \"Why does your brand sae drap wi’ blude, Edward, Edward?\" — and repeat the question stanza with one detail altered, evasions narrowing toward confession; the shared 4-3-4-3 ballad metre and ABCB rhyme carry changes that a fixed text would forbid.",
+     "evidence": "The variants share the mother’s opening question about the bloodied sword — \"Why does your brand sae drap wi’ blude, Edward, Edward?\" — and repeat the question stanza with one detail altered, evasions narrowing toward confession; refrain and incremental repetition, not identical wording in every variant, carry changes that a fixed text would forbid.",
      "counter": "A rival treats one variant as corrupt; but without an original, corruption has no baseline, and the shared frame shows craft rather than decay."
     },
     "sourceRefs": [
@@ -3432,7 +3444,7 @@
    "entry": {
     "invitation": "Free verse drops regular metre, not organisation: the line break, the image, and the breath take over the beat's job.",
     "whyItMatters": "Whitman, the Imagists, and modernists in China, the Arab world, and Japan all broke inherited metres for related reasons: the old measure no longer matched modern speech or experience. What replaced it differs by language, which is the comparison that matters.",
-    "shortAnswer": "Free verse is poetry without a regular metre or rhyme scheme, organised instead by line breaks, image, syntax, and breath. Walt Whitman's Leaves of Grass (1855) built long lines from biblical parallelism and catalogues, lists that accumulate a democratic America. In London around 1913, Ezra Pound and H.D. promoted Imagism: direct treatment of the thing, no word that does not contribute, and rhythm composed by the musical phrase rather than the metronome. French vers libre and the prose rhythms of Baudelaire fed into that break. Beyond Europe, Chinese poets of the May Fourth era wrote baihua free verse in vernacular language against classical forms, Arabic poets developed shi'r hurr using a single repeated foot (taf'ila) with variable line lengths, and Japanese poets such as Hagiwara Sakutaro loosened tanka and haiku counts into free-verse lines. In each case the line break becomes the main instrument: enjambment, where syntax runs past the line end, creates suspense and double meaning.",
+    "shortAnswer": "Free verse is poetry without a regular metre or rhyme scheme, organised instead by line breaks, image, syntax, and breath. Walt Whitman's Leaves of Grass (1855) built long lines from biblical parallelism and catalogues, lists that accumulate a democratic America. In London around 1913, Ezra Pound and H.D. promoted Imagism: direct treatment of the thing, no word that does not contribute, and rhythm composed by the musical phrase rather than the metronome. French vers libre and the prose rhythms of Baudelaire fed into that break. Beyond Europe, Chinese poets of the May Fourth era wrote baihua free verse in vernacular language against classical forms, Arabic poets developed shi'r hurr using a single repeated foot (taf'ila) with variable line lengths, and Japanese poets of the same decades loosened tanka and haiku counts into free-verse lines (named examples need a source beyond this module’s list). In each case the line break becomes the main instrument: enjambment, where syntax runs past the line end, creates suspense and double meaning.",
     "canSay": [
      "Free verse replaces metre with line break, image, syntax, and breath.",
      "Imagism (c.1913): direct treatment, economy, musical phrase over metronome.",
@@ -3464,7 +3476,7 @@
        "text": "Whitman's 1855 Leaves of Grass appeared without regular metre or rhyme, using long lines, parallelism, and catalogues modelled partly on biblical verse.",
        "sourceRefs": [
         {
-         "sourceId": "whitman-pd",
+         "sourceId": "primary-freeverse",
          "locator": "preface and 'Song of Myself'"
         }
        ]
@@ -3483,7 +3495,11 @@
        "sourceRefs": [
         {
          "sourceId": "yeh-chinese",
-         "locator": "chapters on May Fourth vernacular poetry and baihua free verse"
+         "locator": "Introduction and discussion of May Fourth vernacular (baihua) poetry"
+        },
+        {
+         "sourceId": "jayyusi-arabic",
+         "locator": "'Fundamental Changes After 1948'; 'The Achievements of the New Poetry'"
         }
        ]
       }
@@ -3497,7 +3513,7 @@
        "text": "Whitman's opening lines balance clause against clause ('I celebrate myself, and sing myself') so parallelism, not metre, makes the rhythm.",
        "sourceRefs": [
         {
-         "sourceId": "whitman-pd",
+         "sourceId": "primary-freeverse",
          "locator": "'Song of Myself'"
         }
        ]
@@ -3506,7 +3522,7 @@
        "text": "'Every atom belonging to me as good belongs to you' turns physics into democracy: the catalogue that follows will enact that sharing item by item.",
        "sourceRefs": [
         {
-         "sourceId": "whitman-pd",
+         "sourceId": "primary-freeverse",
          "locator": "'Song of Myself'"
         }
        ]
@@ -3540,7 +3556,7 @@
        "sourceRefs": [
         {
          "sourceId": "jayyusi-arabic",
-         "locator": "chapters on the free-verse movement (shi'r hurr) and its Iraqi pioneers"
+         "locator": "'Fundamental Changes After 1948'; 'The Achievements of the New Poetry'"
         }
        ]
       },
@@ -3549,7 +3565,7 @@
        "sourceRefs": [
         {
          "sourceId": "perloff-modernism",
-         "locator": "Introduction and chapters on modernist prosody and the line"
+         "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
         }
        ]
       }
@@ -3564,7 +3580,7 @@
        "sourceRefs": [
         {
          "sourceId": "perloff-modernism",
-         "locator": "Introduction and chapters on modernist prosody and the line"
+         "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
         }
        ]
       },
@@ -3573,7 +3589,7 @@
        "sourceRefs": [
         {
          "sourceId": "altieri-painterly",
-         "locator": "Introduction and chapters on abstraction and attention in modernist American poetry"
+         "locator": "Introduction"
         }
        ]
       },
@@ -3582,7 +3598,11 @@
        "sourceRefs": [
         {
          "sourceId": "jayyusi-arabic",
-         "locator": "chapters on the free-verse movement (shi'r hurr) and its Iraqi pioneers"
+         "locator": "'Fundamental Changes After 1948'; 'The Achievements of the New Poetry'"
+        },
+        {
+         "sourceId": "yeh-chinese",
+         "locator": "Introduction and discussion of May Fourth vernacular (baihua) poetry"
         }
        ]
       }
@@ -3597,7 +3617,7 @@
        "sourceRefs": [
         {
          "sourceId": "perloff-modernism",
-         "locator": "Introduction and chapters on modernist prosody and the line"
+         "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
         }
        ]
       },
@@ -3605,8 +3625,8 @@
        "text": "Rights vary per poem for Pound, H.D., and Eliot, and Adunis in Khaled Mattawa’s translation is in copyright; check publication date and jurisdiction before quoting at length.",
        "sourceRefs": [
         {
-         "sourceId": "perloff-modernism",
-         "locator": "chapters on modernism and translation"
+         "sourceId": "primary-freeverse",
+         "locator": "primary texts and reading note (rights and translators named there)"
         }
        ]
       }
@@ -3652,10 +3672,10 @@
      "kind": "academic-book"
     },
     {
-     "id": "whitman-pd",
+     "id": "primary-freeverse",
      "title": "Leaves of Grass (1855; 1891-92); Adunis, selected poems trans. Khaled Mattawa",
      "author": "Walt Whitman; Adunis, trans. Khaled Mattawa",
-     "publisher": "Project Gutenberg",
+     "publisher": "Project Gutenberg (Whitman, public domain); Yale University Press (Adunis trans. Khaled Mattawa, in copyright, brief quotation)",
      "kind": "primary-text"
     },
     {
@@ -3709,7 +3729,7 @@
      "back": "Long lines, biblical parallelism, and catalogues.",
      "sourceRefs": [
       {
-       "sourceId": "whitman-pd",
+       "sourceId": "primary-freeverse",
        "locator": "'Song of Myself'"
       }
      ]
@@ -3721,7 +3741,7 @@
      "sourceRefs": [
       {
        "sourceId": "jayyusi-arabic",
-       "locator": "chapters on the free-verse movement (shi'r hurr) and its Iraqi pioneers"
+       "locator": "'Fundamental Changes After 1948'; 'The Achievements of the New Poetry'"
       }
      ]
     },
@@ -3732,7 +3752,7 @@
      "sourceRefs": [
       {
        "sourceId": "yeh-chinese",
-       "locator": "chapters on May Fourth vernacular poetry and baihua free verse"
+       "locator": "Introduction and discussion of May Fourth vernacular (baihua) poetry"
       }
      ]
     },
@@ -3743,7 +3763,7 @@
      "sourceRefs": [
       {
        "sourceId": "perloff-modernism",
-       "locator": "Introduction and chapters on modernist prosody and the line"
+       "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
       }
      ]
     }
@@ -3798,7 +3818,7 @@
      "explanation": "Biblical parallelism and accumulating lists organise Leaves of Grass.",
      "sourceRefs": [
       {
-       "sourceId": "whitman-pd",
+       "sourceId": "primary-freeverse",
        "locator": "'Song of Myself'"
       }
      ]
@@ -3817,7 +3837,7 @@
      "sourceRefs": [
       {
        "sourceId": "jayyusi-arabic",
-       "locator": "chapters on the free-verse movement (shi'r hurr) and its Iraqi pioneers"
+       "locator": "'Fundamental Changes After 1948'; 'The Achievements of the New Poetry'"
       }
      ]
     },
@@ -3835,7 +3855,7 @@
      "sourceRefs": [
       {
        "sourceId": "yeh-chinese",
-       "locator": "chapters on May Fourth vernacular poetry and baihua free verse"
+       "locator": "Introduction and discussion of May Fourth vernacular (baihua) poetry"
       }
      ]
     },
@@ -3853,7 +3873,7 @@
      "sourceRefs": [
       {
        "sourceId": "perloff-modernism",
-       "locator": "Introduction and chapters on modernist prosody and the line"
+       "locator": "Introduction; ch. 5, 'Modernism at the Millennium'"
       }
      ]
     }
@@ -3907,7 +3927,7 @@
     "sourceRefs": [
      {
       "sourceId": "perloff-modernism",
-      "locator": "Introduction, on Whitman and modernist lineation"
+      "locator": "Introduction (Whitman himself is cited from the primary text)"
      }
     ]
    }
@@ -3925,10 +3945,10 @@
    "entry": {
     "invitation": "A prose poem keeps the paragraph and drops the line break, then asks what else makes it a poem.",
     "whyItMatters": "If free verse moved organisation into the line, the prose poem removes the line altogether. Baudelaire, Stein, and today's documentary hybrids test whether intensity, image, and structure — not lineation — define poetry.",
-    "shortAnswer": "A prose poem is a short text in paragraphs, without line breaks, that uses poetic devices such as image, rhythm, repetition, and compression. Charles Baudelaire's Le Spleen de Paris (published 1869) made the form modern: brief Parisian scenes, fables, and meditations that read like essays until an image turns them. Gertrude Stein's Tender Buttons (1914) describes ordinary objects in prose blocks whose grammar circles and repeats, making description itself strange. The form asks where poetry ends: if line breaks go, what remains is density of language and a structure that closes like a poem rather than arguing like an essay. Contemporary hybrid and documentary poetics mix poem with archive, testimony, list, and report, so the border question now includes evidence: what may a poem quote, and what does quotation prove? Judging a prose poem means testing compression and turn, not counting lines.",
+    "shortAnswer": "A prose poem is a short text in paragraphs, without line breaks, that uses poetic devices such as image, rhythm, and compression. Charles Baudelaire took Aloysius Bertrand’s Gaspard de la Nuit (1842) as his model and applied its procedure to modern Paris in Le Spleen de Paris (published 1869): brief scenes, fables, and meditations that read like essays until an image turns them. Gertrude Stein’s Tender Buttons (1914) heads a piece ‘A carafe, that is a blind glass’ and then refuses the definition the heading promises, so description itself becomes strange. If line breaks go, what remains is density of language and a structure that closes like a poem rather than arguing like an essay. Documentary poetics is older than its recent fashion: Charles Reznikoff’s Testimony (begun in the 1930s) distils court records and Muriel Rukeyser’s ‘The Book of the Dead’ (1938) uses testimony about the Hawk’s Nest Tunnel disaster; Claudia Rankine’s Citizen: An American Lyric (2014) and M. NourbeSe Philip’s Zong! (2008) renew the hybrid now. The border question therefore includes evidence: what may a poem quote, and what does quotation prove?",
     "canSay": [
      "Prose poem: paragraphs, no line breaks, poetic density and turn.",
-     "Baudelaire made it modern; Stein made description itself the event.",
+     "Bertrand modelled it, Baudelaire made it modern, Stein made description itself the event.",
      "Documentary hybrids add an evidence question to the genre question."
     ],
     "shouldNotClaim": [
@@ -3938,15 +3958,15 @@
     "sixtySeconds": "Remove the line break and ask what is left: image, rhythm, compression, turn. Baudelaire and Stein proved a paragraph can close like a poem. Documentary hybrids now ask what a poem may quote as evidence."
    },
    "primary": {
-    "work": "Baudelaire, Le Spleen de Paris; Gertrude Stein, Tender Buttons; contemporary hybrid and documentary poems",
-    "edition": "Baudelaire French original via Wikisource (public domain), trans. Louise Varese (New Directions, in copyright); Stein via Project Gutenberg (public domain); contemporary hybrids in copyright, brief quotation",
-    "translator": "Louise Varese (Baudelaire); contemporary documentary/hybrid poems quoted briefly with each poet and, where translated, translator named in student work",
+    "work": "Aloysius Bertrand, Gaspard de la Nuit (1842); Charles Baudelaire, Le Spleen de Paris; Gertrude Stein, Tender Buttons; Charles Reznikoff, Testimony; Muriel Rukeyser, ‘The Book of the Dead’ (1938); Claudia Rankine, Citizen: An American Lyric (2014); M. NourbeSe Philip, Zong! (2008)",
+    "edition": "Baudelaire French original via Wikisource (public domain), trans. Louise Varese (New Directions, in copyright, brief quotation); Stein via Project Gutenberg (public domain); Reznikoff, Rukeyser, Rankine, and Philip in copyright, library copies, brief quotation",
+    "translator": "Louise Varese (Baudelaire); Rankine and Philip write in English; any other translated documentary/hybrid poem quoted must name its poet and translator in student work",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "A carafe, that is a blind glass.",
-     "attribution": "Gertrude Stein, Tender Buttons (1914), opening sentence, Project Gutenberg text"
+     "text": "A CARAFE, THAT IS A BLIND GLASS\nA kind in glass and a cousin, a spectacle and nothing strange a single hurt color and an arrangement in a system to pointing.",
+     "attribution": "Gertrude Stein, Tender Buttons (1914), ‘Objects’: the heading ‘A carafe, that is a blind glass’ followed by the piece’s opening sentence, Project Gutenberg text"
     },
-    "readingNote": "Read Tender Buttons open at Project Gutenberg — the excerpt above is its opening sentence — and one Baudelaire prose poem in French at Wikisource beside Louise Varese’s translation in a library copy, quoting the translation only briefly. Contemporary documentary hybrids are in copyright: library copies, brief quotation."
+    "readingNote": "Read Tender Buttons open at Project Gutenberg: ‘A carafe, that is a blind glass’ is the heading of the first ‘Objects’ piece, not its opening sentence — the piece then runs to three dissimilar sentences ending ‘The difference is spreading.’ Read one Baudelaire prose poem in French at Wikisource beside Louise Varese’s translation in a library copy, quoting the translation only briefly, and note Baudelaire’s dedication to Arsène Houssaye naming Bertrand’s Gaspard de la Nuit as his model. Reznikoff, Rukeyser, Rankine, and Philip are in copyright: library copies, brief quotation."
    },
    "sections": [
     {
@@ -3954,29 +3974,37 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Baudelaire's prose poems, written in the 1860s and published as Le Spleen de Paris in 1869, answered the modern city with a form as mobile as journalism.",
+       "text": "Baudelaire’s prose poems, written in the 1860s and published as Le Spleen de Paris in 1869, took Aloysius Bertrand’s Gaspard de la Nuit (1842) as their model — Baudelaire says so in his dedication to Arsène Houssaye — and applied Bertrand’s procedure to the modern city.",
        "sourceRefs": [
         {
          "sourceId": "princeton-prose",
          "locator": "s.v. 'prose poem'"
+        },
+        {
+         "sourceId": "baudelaire-varese",
+         "locator": "dedication to Arsène Houssaye, naming Bertrand’s Gaspard de la Nuit"
         }
        ]
       },
       {
-       "text": "Stein's Tender Buttons (1914) emerged from Cubist Paris; its object-descriptions refuse ordinary reference, treating nouns as material.",
+       "text": "Stein’s Tender Buttons (1914) emerged from Cubist Paris; its object-pieces refuse ordinary reference, treating nouns as material — the carafe piece’s heading promises a definition (‘that is’) its three sentences never deliver.",
        "sourceRefs": [
         {
          "sourceId": "stein-pd",
-         "locator": "Tender Buttons, 'Objects' ('A carafe, that is a blind glass')"
+         "locator": "Tender Buttons, 'Objects', heading 'A carafe, that is a blind glass' and its three sentences"
+        },
+        {
+         "sourceId": "delville-prose",
+         "locator": "ch. 1, 'Gertrude Stein and the Expatriate Avant-Garde: The Prose Poem in Transition'"
         }
        ]
       },
       {
-       "text": "Documentary poetics since the late twentieth century incorporates testimony, archives, and records, raising questions of consent and evidence.",
+       "text": "Documentary poetics begins in the 1930s, not the late twentieth century: Charles Reznikoff’s Testimony distils United States court records and Muriel Rukeyser’s ‘The Book of the Dead’ (1938) builds on testimony about the Hawk’s Nest Tunnel silicosis disaster, raising questions of consent and evidence that Rankine’s Citizen (2014) and Philip’s Zong! (2008), composed from the language of Gregson v. Gilbert, renew.",
        "sourceRefs": [
         {
          "sourceId": "metres-documentary",
-         "locator": "chapters on documentary and war-resistance poetry since 1941"
+         "locator": "'(More) News from Poems: Investigative / Documentary / Social Poetics', The Kenyon Review (2018)"
         }
        ]
       }
@@ -3996,20 +4024,20 @@
        ]
       },
       {
-       "text": "Stein's blocks repeat and vary sentence patterns so that rhythm and grammar, not the named object, become the subject.",
+       "text": "In Stein’s carafe piece the heading’s definitional ‘that is’ is followed by three dissimilar sentences — no repeated pattern — ending ‘The difference is spreading’: grammar and failed definition, not the named object, become the subject.",
        "sourceRefs": [
         {
          "sourceId": "stein-pd",
-         "locator": "Tender Buttons, 'Objects' ('A carafe, that is a blind glass')"
+         "locator": "Tender Buttons, 'Objects', heading 'A carafe, that is a blind glass' and its three sentences"
         }
        ]
       },
       {
-       "text": "In documentary hybrids, a quoted record set beside lyric lines makes the reader judge both the evidence and its presentation.",
+       "text": "In documentary hybrids — Philip’s Zong! reworking a legal decision’s words, Rankine’s Citizen mixing prose blocks, images, and scripts — a quoted record set beside lyric language makes the reader judge both the evidence and its presentation.",
        "sourceRefs": [
         {
          "sourceId": "metres-documentary",
-         "locator": "chapters on documentary and war-resistance poetry since 1941"
+         "locator": "'(More) News from Poems: Investigative / Documentary / Social Poetics', The Kenyon Review (2018)"
         }
        ]
       }
@@ -4024,7 +4052,7 @@
        "sourceRefs": [
         {
          "sourceId": "delville-prose",
-         "locator": "Introduction and chapters on the American prose poem's boundaries with lyric and narrative"
+         "locator": "Introduction, 'The Prose Poem and the Ideology of Genre'"
         }
        ]
       },
@@ -4033,16 +4061,20 @@
        "sourceRefs": [
         {
          "sourceId": "lehman-anthology",
-         "locator": "Introduction, 'The Prose Poem: An Alternative to Verse'"
+         "locator": "Introduction, pp. 11–26"
         }
        ]
       },
       {
-       "text": "Hybrid forms borrow structures — list, footnote, transcript, report — and the borrowed structure carries meaning about authority.",
+       "text": "Hybrid forms borrow structures — list, footnote, transcript, report, legal decision — and the borrowed structure carries meaning about authority.",
        "sourceRefs": [
         {
          "sourceId": "delville-prose",
-         "locator": "Introduction and chapters on the American prose poem's boundaries with lyric and narrative"
+         "locator": "ch. 6, 'Rewriting the Sentence: Language Poetry and the New Prose Poem'"
+        },
+        {
+         "sourceId": "metres-documentary",
+         "locator": "'(More) News from Poems: Investigative / Documentary / Social Poetics', The Kenyon Review (2018)"
         }
        ]
       }
@@ -4057,25 +4089,25 @@
        "sourceRefs": [
         {
          "sourceId": "delville-prose",
-         "locator": "Introduction and chapters on the American prose poem's boundaries with lyric and narrative"
+         "locator": "Introduction, 'The Prose Poem and the Ideology of Genre'"
         }
        ]
       },
       {
-       "text": "David Lehman's anthology presents the prose poem as a durable American tradition from Whitman and Stein to the present, not a novelty.",
+       "text": "David Lehman’s anthology, subtitled From Poe to the Present, presents the prose poem as a durable American tradition running from Emerson and Poe through Stein to the present, not a novelty.",
        "sourceRefs": [
         {
          "sourceId": "lehman-anthology",
-         "locator": "Introduction, 'The Prose Poem: An Alternative to Verse'"
+         "locator": "Introduction, pp. 11–26 and contents (Emerson; Poe, ‘Shadow—A Parable’; Stein, ‘22 Objects from Tender Buttons’)"
         }
        ]
       },
       {
-       "text": "Philip Metres, writing on documentary and war-resistance poetry, asks whether quoting testimony honours or appropriates its speakers; the debate is ethical as well as formal.",
+       "text": "Philip Metres, revisiting documentary and social poetics from Reznikoff onward, asks whether quoting testimony honours or appropriates its speakers; the debate is ethical as well as formal.",
        "sourceRefs": [
         {
          "sourceId": "metres-documentary",
-         "locator": "chapters on documentary and war-resistance poetry since 1941"
+         "locator": "'(More) News from Poems: Investigative / Documentary / Social Poetics', The Kenyon Review (2018)"
         }
        ]
       }
@@ -4090,7 +4122,7 @@
        "sourceRefs": [
         {
          "sourceId": "lehman-anthology",
-         "locator": "Introduction, 'The Prose Poem: An Alternative to Verse'"
+         "locator": "Introduction, pp. 11–26"
         }
        ]
       },
@@ -4139,16 +4171,23 @@
     },
     {
      "id": "lehman-anthology",
-     "title": "Great American Prose Poems",
+     "title": "Great American Prose Poems: From Poe to the Present",
      "author": "David Lehman, ed.",
      "publisher": "Scribner",
-     "kind": "academic-book"
+     "kind": "anthology"
+    },
+    {
+     "id": "baudelaire-varese",
+     "title": "Le Spleen de Paris (1869), trans. Louise Varese",
+     "author": "Charles Baudelaire, trans. Louise Varese",
+     "publisher": "New Directions (in copyright, brief quotation); French original public domain via Wikisource",
+     "kind": "primary-text"
     },
     {
      "id": "stein-pd",
-     "title": "Le Spleen de Paris (1869), trans. Louise Varese; Tender Buttons (1914)",
-     "author": "Charles Baudelaire, trans. Louise Varese; Gertrude Stein",
-     "publisher": "Project Gutenberg",
+     "title": "Tender Buttons (1914)",
+     "author": "Gertrude Stein",
+     "publisher": "Project Gutenberg (public domain)",
      "kind": "primary-text"
     },
     {
@@ -4160,10 +4199,10 @@
     },
     {
      "id": "metres-documentary",
-     "title": "Behind the Lines: War Resistance Poetry on the American Homefront since 1941",
+     "title": "'(More) News from Poems: Investigative / Documentary / Social Poetics', The Kenyon Review (2018)",
      "author": "Philip Metres",
-     "publisher": "University of Iowa Press",
-     "kind": "academic-book"
+     "publisher": "The Kenyon Review",
+     "kind": "academic-article"
     }
    ],
    "cards": [
@@ -4181,7 +4220,7 @@
     {
      "id": "PO9-C2",
      "front": "Baudelaire's prose-poem collection?",
-     "back": "Le Spleen de Paris, published 1869.",
+     "back": "Le Spleen de Paris (1869), modelled on Bertrand’s Gaspard de la Nuit (1842).",
      "sourceRefs": [
       {
        "sourceId": "princeton-prose",
@@ -4192,11 +4231,11 @@
     {
      "id": "PO9-C3",
      "front": "What does Tender Buttons do?",
-     "back": "Describes objects in repeating prose blocks until grammar itself is the subject.",
+     "back": "Heads an object-piece with a would-be definition (‘A carafe, that is a blind glass’) whose three dissimilar sentences refuse to define it.",
      "sourceRefs": [
       {
        "sourceId": "stein-pd",
-       "locator": "Tender Buttons, 'Objects' ('A carafe, that is a blind glass')"
+       "locator": "Tender Buttons, 'Objects', heading 'A carafe, that is a blind glass' and its three sentences"
       }
      ]
     },
@@ -4207,7 +4246,7 @@
      "sourceRefs": [
       {
        "sourceId": "lehman-anthology",
-       "locator": "Introduction, 'The Prose Poem: An Alternative to Verse'"
+       "locator": "Introduction, pp. 11–26"
       }
      ]
     },
@@ -4218,7 +4257,7 @@
      "sourceRefs": [
       {
        "sourceId": "metres-documentary",
-       "locator": "chapters on documentary and war-resistance poetry since 1941"
+       "locator": "'(More) News from Poems: Investigative / Documentary / Social Poetics', The Kenyon Review (2018)"
       }
      ]
     },
@@ -4229,7 +4268,7 @@
      "sourceRefs": [
       {
        "sourceId": "delville-prose",
-       "locator": "Introduction and chapters on the American prose poem's boundaries with lyric and narrative"
+       "locator": "Introduction, 'The Prose Poem and the Ideology of Genre'"
       }
      ]
     }
@@ -4257,13 +4296,13 @@
      "id": "PO9-Q2",
      "question": "Baudelaire's Le Spleen de Paris is significant as:",
      "options": [
-      "a translation of Stein into French",
-      "the modern founding of the prose poem",
       "the first collection of sonnets",
-      "a verse epic about the city of Paris"
+      "a verse epic about the city of Paris",
+      "a translation of Stein into French",
+      "Baudelaire’s adaptation of Bertrand’s prose-poem model to modern Paris"
      ],
-     "correct": 1,
-     "explanation": "Baudelaire's 1869 collection made the form modern.",
+     "correct": 3,
+     "explanation": "Baudelaire credited Bertrand’s Gaspard de la Nuit (1842) as his model; Le Spleen de Paris (1869) made the form central to modern poetry.",
      "sourceRefs": [
       {
        "sourceId": "princeton-prose",
@@ -4277,15 +4316,15 @@
      "options": [
       "the lives of the described objects' owners",
       "a narrative of Parisian daily life outside",
-      "grammar and repetition in description",
+      "grammar and failed definition in description",
       "the history of Cubist painting in early twentieth-century Paris"
      ],
      "correct": 2,
-     "explanation": "Description circles until language itself is the event.",
+     "explanation": "The carafe heading promises a definition its three dissimilar sentences refuse; language itself is the event.",
      "sourceRefs": [
       {
        "sourceId": "stein-pd",
-       "locator": "Tender Buttons, 'Objects' ('A carafe, that is a blind glass')"
+       "locator": "Tender Buttons, 'Objects', heading 'A carafe, that is a blind glass' and its three sentences"
       }
      ]
     },
@@ -4293,17 +4332,17 @@
      "id": "PO9-Q4",
      "question": "In a prose poem, closure is typically achieved by:",
      "options": [
-      "a final rhyming couplet",
+      "a closing image or syntactic snap",
       "a signature giving the poet's pen name",
-      "a refrain repeated three times over",
-      "a closing image or syntactic snap"
+      "a final rhyming couplet",
+      "a refrain repeated three times over"
      ],
-     "correct": 3,
+     "correct": 0,
      "explanation": "Without a final line, image or aphorism must signal the end.",
      "sourceRefs": [
       {
        "sourceId": "lehman-anthology",
-       "locator": "Introduction, 'The Prose Poem: An Alternative to Verse'"
+       "locator": "Introduction, pp. 11–26"
       }
      ]
     },
@@ -4321,7 +4360,7 @@
      "sourceRefs": [
       {
        "sourceId": "metres-documentary",
-       "locator": "chapters on documentary and war-resistance poetry since 1941"
+       "locator": "'(More) News from Poems: Investigative / Documentary / Social Poetics', The Kenyon Review (2018)"
       }
      ]
     },
@@ -4329,17 +4368,17 @@
      "id": "PO9-Q6",
      "question": "Delville argues the American prose poem defines itself:",
      "options": [
-      "as a branch of the modern short story",
-      "against both lyric and narrative modes",
       "chiefly by its French literary origins",
-      "by syllable counting in each block"
+      "by syllable counting in each block",
+      "as a branch of the modern short story",
+      "against both lyric and narrative modes"
      ],
-     "correct": 1,
+     "correct": 3,
      "explanation": "The block stages refusal of lyric line and narrative plot alike.",
      "sourceRefs": [
       {
        "sourceId": "delville-prose",
-       "locator": "Introduction and chapters on the American prose poem's boundaries with lyric and narrative"
+       "locator": "Introduction, 'The Prose Poem and the Ideology of Genre'"
       }
      ]
     }
@@ -4347,7 +4386,7 @@
    "practice": {
     "id": "PO9-P1",
     "title": "Find the turn",
-    "prompt": "Take one Baudelaire prose poem in translation and one Stein block. Argue where each turns or closes, and why neither is merely a paragraph.",
+    "prompt": "Take Baudelaire’s ‘The Stranger’ in Louise Varese’s translation and Stein’s carafe piece in Tender Buttons (heading plus its three sentences). Argue where each turns or closes, and why neither is merely a paragraph.",
     "answerSections": [
      {
       "id": "claim",
@@ -4386,14 +4425,22 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Baudelaire's 'The Stranger' reverses an interrogation into an image of clouds that reframes it, and Stein's 'A carafe, that is a blind glass' block tightens repetition until grammar itself snaps shut; both achieve poetic closure without line breaks.",
-     "evidence": "Baudelaire's piece opens as questions about family, country, and gold and ends in the aphoristic love of clouds; Stein's carafe block varies one sentence pattern until variation exhausts the object and the block stops with formal finality.",
-     "counter": "A rival calls both fragments of prose; but fragments do not engineer reversal and exhaustion as closure, and rereading shows the endings were prepared from the first sentence."
+     "claim": "Baudelaire’s ‘The Stranger’ reverses an interrogation into love of clouds, and Stein’s carafe piece heads itself with a definition — ‘A carafe, that is a blind glass’ — that its three sentences refuse to supply; both achieve poetic closure without line breaks.",
+     "evidence": "Baudelaire’s piece opens as questions about family, country, and gold and ends in the aphoristic love of clouds. Stein’s heading promises ‘that is’ definition, but the three dissimilar sentences that follow define nothing, and the last, ‘The difference is spreading’, closes by widening difference rather than identifying the object.",
+     "counter": "A rival calls both fragments of prose; but fragments do not engineer Baudelaire’s reversal or Stein’s definitional refusal, and rereading shows each ending was prepared from the first line — in Stein’s case, from the heading itself."
     },
     "sourceRefs": [
      {
+      "sourceId": "baudelaire-varese",
+      "locator": "‘The Stranger’, trans. Louise Varese (brief quotation)"
+     },
+     {
+      "sourceId": "stein-pd",
+      "locator": "Tender Buttons, 'Objects', heading 'A carafe, that is a blind glass' and its three sentences"
+     },
+     {
       "sourceId": "delville-prose",
-      "locator": "Introduction and chapters on the American prose poem's boundaries with lyric and narrative"
+      "locator": "ch. 1, 'Gertrude Stein and the Expatriate Avant-Garde: The Prose Poem in Transition'"
      }
     ]
    }
@@ -4444,16 +4491,16 @@
        "sourceRefs": [
         {
          "sourceId": "somers-willett-slam",
-         "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+         "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
         }
        ]
       },
       {
-       "text": "Tyler Hoffman traces American poetry performance from nineteenth-century elocution and lecture circuits to slam and digital video.",
+       "text": "Tyler Hoffman traces American poetry performance from Walt Whitman ‘live’ through Vachel Lindsay, Langston Hughes, the Beats, and the Black Arts movement to slam nation; his 2011 book does not cover later digital-video performance.",
        "sourceRefs": [
         {
          "sourceId": "hoffman-performance",
-         "locator": "Introduction and chapters from elocution and lecture circuits to slam and digital performance"
+         "locator": "Introduction; 'Slam nation: immediacy, mediatization, and the counterpublic sphere'"
         }
        ]
       },
@@ -4477,7 +4524,7 @@
        "sourceRefs": [
         {
          "sourceId": "somers-willett-slam",
-         "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+         "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
         }
        ]
       },
@@ -4486,7 +4533,7 @@
        "sourceRefs": [
         {
          "sourceId": "hoffman-performance",
-         "locator": "Introduction and chapters from elocution and lecture circuits to slam and digital performance"
+         "locator": "Introduction; 'Slam nation: immediacy, mediatization, and the counterpublic sphere'"
         }
        ]
       },
@@ -4519,7 +4566,7 @@
        "sourceRefs": [
         {
          "sourceId": "somers-willett-slam",
-         "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+         "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
         }
        ]
       },
@@ -4528,7 +4575,7 @@
        "sourceRefs": [
         {
          "sourceId": "hoffman-performance",
-         "locator": "Introduction and chapters from elocution and lecture circuits to slam and digital performance"
+         "locator": "Introduction; 'Slam nation: immediacy, mediatization, and the counterpublic sphere'"
         }
        ]
       }
@@ -4543,7 +4590,7 @@
        "sourceRefs": [
         {
          "sourceId": "somers-willett-slam",
-         "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+         "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
         }
        ]
       },
@@ -4552,7 +4599,7 @@
        "sourceRefs": [
         {
          "sourceId": "hoffman-performance",
-         "locator": "Introduction and chapters from elocution and lecture circuits to slam and digital performance"
+         "locator": "Introduction; 'Slam nation: immediacy, mediatization, and the counterpublic sphere'"
         }
        ]
       },
@@ -4561,7 +4608,7 @@
        "sourceRefs": [
         {
          "sourceId": "somers-willett-slam",
-         "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+         "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
         }
        ]
       }
@@ -4576,7 +4623,7 @@
        "sourceRefs": [
         {
          "sourceId": "hoffman-performance",
-         "locator": "Introduction and chapters from elocution and lecture circuits to slam and digital performance"
+         "locator": "Introduction; 'Slam nation: immediacy, mediatization, and the counterpublic sphere'"
         }
        ]
       },
@@ -4618,7 +4665,7 @@
    "sources": [
     {
      "id": "hoffman-performance",
-     "title": "American Poetry in Performance: From the Gold Rush to the Digital Age",
+     "title": "American Poetry in Performance: From Walt Whitman to Hip Hop",
      "author": "Tyler Hoffman",
      "publisher": "University of Michigan Press",
      "kind": "academic-book"
@@ -4653,7 +4700,7 @@
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
-       "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+       "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
       }
      ]
     },
@@ -4664,7 +4711,7 @@
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
-       "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+       "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
       }
      ]
     },
@@ -4675,7 +4722,7 @@
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
-       "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+       "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
       }
      ]
     },
@@ -4708,7 +4755,7 @@
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
-       "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+       "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
       }
      ]
     }
@@ -4728,7 +4775,7 @@
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
-       "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+       "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
       }
      ]
     },
@@ -4746,7 +4793,7 @@
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
-       "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+       "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
       }
      ]
     },
@@ -4764,7 +4811,7 @@
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
-       "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+       "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
       }
      ]
     },
@@ -4818,7 +4865,7 @@
      "sourceRefs": [
       {
        "sourceId": "somers-willett-slam",
-       "locator": "Introduction and chapters on slam competition, identity, and audience judging"
+       "locator": "Introduction, 'Slam and the Search for Poetry’s Great Audience'; ch. 1, 'On Page and Stage: Slam Poetry as a Genre'; Appendix (National Poetry Slam rules)"
       }
      ]
     }
@@ -4872,7 +4919,7 @@
     "sourceRefs": [
      {
       "sourceId": "hoffman-performance",
-      "locator": "Introduction and chapters from elocution and lecture circuits to slam and digital performance"
+      "locator": "Introduction; 'Slam nation' chapter (general performance framework; Hoffman 2011 is not evidence for Sarah Kay’s March 2011 TED performance itself)"
      }
     ]
    }
@@ -4921,7 +4968,7 @@
        "sourceRefs": [
         {
          "sourceId": "weinberger-wangwei",
-         "locator": "Introduction and the parallel-version commentaries"
+         "locator": "commentaries on Wang Wei’s deer-park quatrain"
         }
        ]
       },
@@ -4939,7 +4986,7 @@
        "sourceRefs": [
         {
          "sourceId": "bassnett-translation",
-         "locator": "ch. 3, 'Specific Problems', and the concluding chapter on translation and culture"
+         "locator": "ch. 3, 'Specific Problems'"
         }
        ]
       }
@@ -4963,7 +5010,7 @@
        "sourceRefs": [
         {
          "sourceId": "weinberger-wangwei",
-         "locator": "Introduction and the parallel-version commentaries"
+         "locator": "commentaries on Wang Wei’s deer-park quatrain"
         }
        ]
       },
@@ -5038,7 +5085,7 @@
        "sourceRefs": [
         {
          "sourceId": "bassnett-translation",
-         "locator": "ch. 3, 'Specific Problems', and the concluding chapter on translation and culture"
+         "locator": "ch. 3, 'Specific Problems'"
         }
        ]
       }
@@ -5062,7 +5109,7 @@
        "sourceRefs": [
         {
          "sourceId": "bassnett-translation",
-         "locator": "ch. 3, 'Specific Problems', and the concluding chapter on translation and culture"
+         "locator": "ch. 3, 'Specific Problems'"
         }
        ]
       }
@@ -5170,7 +5217,7 @@
      "sourceRefs": [
       {
        "sourceId": "weinberger-wangwei",
-       "locator": "Introduction and the parallel-version commentaries"
+       "locator": "commentaries on Wang Wei’s deer-park quatrain"
       }
      ]
     },
@@ -5192,7 +5239,7 @@
      "sourceRefs": [
       {
        "sourceId": "bassnett-translation",
-       "locator": "ch. 3, 'Specific Problems', and the concluding chapter on translation and culture"
+       "locator": "ch. 3, 'Specific Problems'"
       }
      ]
     }
@@ -5220,12 +5267,12 @@
      "id": "PO11-Q2",
      "question": "A literal crib is most useful for:",
      "options": [
-      "proving one translation is definitive",
-      "replacing the poem in live public performance",
       "avoiding the source language in study",
-      "auditing additions and omissions"
+      "auditing additions and omissions",
+      "proving one translation is definitive",
+      "replacing the poem in live public performance"
      ],
-     "correct": 3,
+     "correct": 1,
      "explanation": "The gloss exposes additions, omissions, and reorderings.",
      "sourceRefs": [
       {
@@ -5256,12 +5303,12 @@
      "id": "PO11-Q4",
      "question": "Form-imitating translation, such as an English ghazal with radif:",
      "options": [
-      "is rarely achieved without loss",
       "recreates a system at some cost to sense",
       "guarantees literal accuracy across the whole poem",
-      "makes the translator easier to overlook"
+      "makes the translator easier to overlook",
+      "removes any need to consult the source poem"
      ],
-     "correct": 1,
+     "correct": 0,
      "explanation": "Keeping the system spends literal fidelity elsewhere.",
      "sourceRefs": [
       {
@@ -5292,12 +5339,12 @@
      "id": "PO11-Q6",
      "question": "A literal crib prepared for study should be treated as:",
      "options": [
-      "a substitute for reading any published translation",
+      "a checking tool against dictionaries",
       "equivalent to a named translator’s published work",
-      "a scholarly translation whenever it reads fluently",
-      "a checking tool against dictionaries"
+      "a substitute for reading any published translation",
+      "a scholarly translation whenever it reads fluently"
      ],
-     "correct": 3,
+     "correct": 0,
      "explanation": "A crib audits published translations; it is not itself a scholarly translation and needs dictionary and commentary checks.",
      "sourceRefs": [
       {
@@ -5349,14 +5396,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "For studying Du Fu's 'A Spring View' as a regulated poem, Burton Watson's version (The Selected Poems of Du Fu, 2002) serves best, spending rhyme to keep image order; for an anthology of English poems, Witter Bynner and Kiang Kang-hu's rhymed 'A Spring View' (The Jade Mountain, 1929) wins by remaking closure; Stephen Owen's version (The Poetry of Du Fu, 2016) sits between, fuller in annotation and more explanatory.",
+     "claim": "For studying Du Fu's spring-view poem (Watson's 'Spring Prospect'; Bynner/Kiang's and Owen's 'Spring View') as a regulated poem, Burton Watson's version (The Selected Poems of Du Fu, 2002) serves best, spending rhyme to keep image order; for an anthology of English poems, Witter Bynner and Kiang Kang-hu's rhymed 'A Spring View' (The Jade Mountain, 1929) wins by remaking closure; Stephen Owen's version (The Poetry of Du Fu, 2016) sits between, fuller in annotation and more explanatory.",
      "evidence": "The crib shows the eight-line regulated frame and the narrowing from sundered country to white hair; Bynner/Kiang add rhyme and padding the crib does not contain, Watson keeps the couplet-by-couplet narrowing with plainer diction, and Owen's annotated rendering expands connectives the Chinese leaves implicit. Each named translator spends something different.",
      "counter": "A rival declares one version simply correct; but correctness depends on purpose, and the crib shows every version spending something the source had."
     },
     "sourceRefs": [
      {
       "sourceId": "dufu-translations",
-      "locator": "Watson, 'Spring Prospect'; Bynner and Kiang Kang-hu, 'A Spring View'; Owen, 'Spring View' (757)"
+      "locator": "Watson, 'Spring Prospect'; Bynner and Kiang Kang-hu, 'A Spring View'; Owen, 'Spring View' (757) — note the differing English titles for the same Du Fu poem"
      },
      {
       "sourceId": "venuti-invisibility",
@@ -5410,7 +5457,7 @@
        "sourceRefs": [
         {
          "sourceId": "oliver-handbook",
-         "locator": "chapter on revision"
+         "locator": "'Revision' chapter"
         }
        ]
       },
@@ -5419,7 +5466,7 @@
        "sourceRefs": [
         {
          "sourceId": "addonizio-companion",
-         "locator": "chapters of exercises by technique"
+         "locator": "'Twenty-Minute Writing Exercises'"
         }
        ]
       },
@@ -5443,7 +5490,7 @@
        "sourceRefs": [
         {
          "sourceId": "oliver-handbook",
-         "locator": "chapters on sound, the line, and imagery"
+         "locator": "'Sound', 'The Line', and 'Imagery' chapters"
         }
        ]
       },
@@ -5461,7 +5508,7 @@
        "sourceRefs": [
         {
          "sourceId": "addonizio-companion",
-         "locator": "chapters on the workshop and craft"
+         "locator": "'Images', 'The Music of the Line', and 'Voice and Style' chapters"
         }
        ]
       }
@@ -5476,7 +5523,7 @@
        "sourceRefs": [
         {
          "sourceId": "oliver-handbook",
-         "locator": "chapter on revision"
+         "locator": "'Revision' chapter"
         }
        ]
       },
@@ -5494,7 +5541,7 @@
        "sourceRefs": [
         {
          "sourceId": "addonizio-companion",
-         "locator": "chapter on revision"
+         "locator": "'The Energy of Revision' chapter"
         }
        ]
       }
@@ -5509,7 +5556,7 @@
        "sourceRefs": [
         {
          "sourceId": "oliver-handbook",
-         "locator": "opening chapters, on attention and the poet's discipline"
+         "locator": "'Getting Ready' and 'Reading Poems' chapters"
         }
        ]
       },
@@ -5518,7 +5565,7 @@
        "sourceRefs": [
         {
          "sourceId": "addonizio-companion",
-         "locator": "chapters on the workshop and craft"
+         "locator": "'Images', 'The Music of the Line', and 'Voice and Style' chapters"
         }
        ]
       },
@@ -5527,7 +5574,7 @@
        "sourceRefs": [
         {
          "sourceId": "addonizio-companion",
-         "locator": "chapters on the workshop and craft"
+         "locator": "'Images', 'The Music of the Line', and 'Voice and Style' chapters"
         }
        ]
       }
@@ -5542,7 +5589,7 @@
        "sourceRefs": [
         {
          "sourceId": "oliver-handbook",
-         "locator": "chapters on sound, the line, and imagery"
+         "locator": "'Sound', 'The Line', and 'Imagery' chapters"
         }
        ]
       },
@@ -5619,7 +5666,7 @@
      "sourceRefs": [
       {
        "sourceId": "addonizio-companion",
-       "locator": "chapters on the workshop and craft"
+       "locator": "'Images', 'The Music of the Line', and 'Voice and Style' chapters"
       }
      ]
     },
@@ -5652,7 +5699,7 @@
      "sourceRefs": [
       {
        "sourceId": "addonizio-companion",
-       "locator": "chapter on revision"
+       "locator": "'The Energy of Revision' chapter"
       }
      ]
     },
@@ -5663,7 +5710,7 @@
      "sourceRefs": [
       {
        "sourceId": "oliver-handbook",
-       "locator": "opening chapters, on attention and the poet's discipline"
+       "locator": "'Getting Ready' and 'Reading Poems' chapters"
       }
      ]
     },
@@ -5694,7 +5741,7 @@
      "sourceRefs": [
       {
        "sourceId": "addonizio-companion",
-       "locator": "chapters on the workshop and craft"
+       "locator": "'Images', 'The Music of the Line', and 'Voice and Style' chapters"
       }
      ]
     },
@@ -5748,7 +5795,7 @@
      "sourceRefs": [
       {
        "sourceId": "addonizio-companion",
-       "locator": "chapters on the workshop and craft"
+       "locator": "'Images', 'The Music of the Line', and 'Voice and Style' chapters"
       }
      ]
     },
@@ -5766,7 +5813,7 @@
      "sourceRefs": [
       {
        "sourceId": "oliver-handbook",
-       "locator": "chapter on revision"
+       "locator": "'Revision' chapter"
       }
      ]
     },
@@ -5838,7 +5885,7 @@
     "sourceRefs": [
      {
       "sourceId": "addonizio-companion",
-      "locator": "chapters on the workshop and craft"
+      "locator": "'Images', 'The Music of the Line', and 'Voice and Style' chapters"
      }
     ]
    }
