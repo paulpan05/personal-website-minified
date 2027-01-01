@@ -351,9 +351,9 @@
      "question": "Which of these is an observation rather than an inference?",
      "options": [
       "Death is given the verb 'kindly stopped' for the carriage in line two",
-      "The poem presents death as a courteous social call",
-      "The carriage ride symbolises a journey into eternity beyond life",
-      "The speaker has accepted mortality with serene confidence"
+      "The poem presents death as a 'courteous social call'",
+      "The carriage ride symbolises a 'journey into eternity'",
+      "The speaker has accepted mortality with 'serene confidence'"
      ],
      "correct": 0,
      "explanation": "Only the verb can be pointed to in the line; the others interpret its effect and are therefore inferences or claims.",
@@ -389,7 +389,7 @@
       "The fragment contains no images a reader could point to",
       "Greek lyric reached readers chiefly through silent private reading",
       "Wharton’s page marks every gap with modern square brackets",
-      "The surviving text is partial, and Wharton's rendering turns verse into prose"
+      "Wharton’s prose rendering rests on a partial surviving text"
      ],
      "correct": 3,
      "explanation": "Fragment 31 survives through quotation by Longinus and breaks off; Wharton (1885, before the major papyrus finds) prints a continuous rendering, so inferences rest on a partial text in prose dress.",
@@ -402,7 +402,7 @@
     },
     {
      "id": "LF1-Q4",
-     "question": "Eagleton's position in How to Read Literature is best described as…",
+     "question": "Eagleton’s position in How to Read Literature is best described as…",
      "options": [
       "Historical context alone best explains a text’s language",
       "Readers should trust first impressions over analysis",
@@ -861,7 +861,7 @@
      "question": "In Fowler's terms, the elegiac is best described as a…",
      "options": [
       "Translation practice for funerary inscriptions",
-      "A mode that can colour many different kinds of writing",
+      "Mode that can colour many different kinds of writing",
       "Genre restricted to ancient Greek theatre",
       "Form defined by a fixed number of lines"
      ],
@@ -880,7 +880,7 @@
      "options": [
       "A sad ending for a virtuous and noble protagonist",
       "Instruction in civic virtue for the audience",
-      "Imitation of a serious, complete action",
+      "Imitation of a serious and complete action",
       "Choral singing between spoken episodes"
      ],
      "correct": 2,
@@ -1443,7 +1443,7 @@
       "Who speaks, as distinct from who sees?",
       "Which character the implied author most approves of?",
       "To whom is the narration addressed?",
-      "Whose perception filters what the narration presents to readers"
+      "Whose perception filters what is presented?"
      ],
      "correct": 3,
      "explanation": "Focalization is about seeing/knowing, distinct from the narrator's voice that speaks.",
@@ -1929,7 +1929,7 @@
      "id": "LF4-Q2",
      "question": "In Attridge's account, English metre is best understood as…",
      "options": [
-      "Beats and offbeats, as in musical time",
+      "Beats and offbeats in musical time",
       "Rhyme schemes repeated across stanzas",
       "Rules inherited unchanged from Latin verse",
       "A fixed count of syllables in the typical line"
@@ -2002,9 +2002,9 @@
      "question": "Free verse is best described as…",
      "options": [
       "Pattern relocated to line, breath, and parallelism",
-      "Pattern supplied only by end-rhyme closing each line",
-      "A metre imported from classical Greek",
-      "Verse whose lines follow no pattern a reader could describe"
+      "Pattern supplied only by end-rhyme, closing each line",
+      "A metre imported from classical Greek, unchanged in English",
+      "Verse with no pattern, rhythm, or describable order"
      ],
      "correct": 0,
      "explanation": "Organisation moves to other features; absence of metre is not absence of form.",
@@ -2957,7 +2957,7 @@
       "Translators working without any source text",
       "Manuscripts lost before they could be copied",
       "Readers who refuse on principle to buy translated books",
-      "Fluency norms hiding translators' labour"
+      "Fluency norms hiding the labour of translators"
      ],
      "correct": 3,
      "explanation": "Invisibility is the effect of fluency: the translation reads as an original and the translator disappears.",
@@ -2970,7 +2970,7 @@
     },
     {
      "id": "LF6-Q2",
-     "question": "Carson's Sappho differs from Wharton's most visibly in…",
+     "question": "Carson’s Sappho differs from Wharton’s most visibly in…",
      "options": [
       "Rendering Greek metre in exact English quantity",
       "Omitting the beloved’s laughter from the poem",
@@ -2992,9 +2992,9 @@
     },
     {
      "id": "LF6-Q3",
-     "question": "A claim about Sappho's sound patterns based on an English version is flawed because…",
+     "question": "A claim about Sappho’s sound patterns based on an English version is flawed because…",
      "options": [
-      "Sound is largely the translator's rebuilding",
+      "Sound is largely the translator’s rebuilding",
       "Sappho’s poems reached readers chiefly as written texts",
       "English cannot represent emotion in lyric poetry",
       "Greek verse has no patterned sound in its forms"
@@ -3050,7 +3050,7 @@
      "options": [
       "It tends to produce longer texts than the source",
       "It is illegal in most publishing contracts",
-      "Each relay compounds choices and weakens source evidence",
+      "Each step compounds choices and weakens source evidence",
       "Readers generally prefer longer title pages in printed books"
      ],
      "correct": 2,
@@ -3575,7 +3575,7 @@
       "Whether its author lacked literary talent or ambition",
       "Whether readers agreed permanently about its quality over time",
       "Whether the work was written before printing reached its region",
-      "Preservation, translation, curriculum filters"
+      "Whether it was preserved and translated for curricula"
      ],
      "correct": 3,
      "explanation": "Absence can originate at any canon-formation stage, so preservation, translation, and curricular filters must be checked before aesthetic judgment is inferred.",
@@ -4096,7 +4096,7 @@
      "id": "LF8-Q3",
      "question": "Calling Heian Japan 'medieval' without qualification is problematic chiefly because it…",
      "options": [
-      "Risks importing feudal, Christian assumptions",
+      "Risks importing feudal and Christian assumptions",
       "Dates the period by European reigns rather than Japanese ones",
       "Ignores that Japan had no written literature of its own",
       "Dates Genji several centuries too early"
@@ -4162,10 +4162,10 @@
      "id": "LF8-Q6",
      "question": "By this module's own rule, a period boundary is best defended by stating…",
      "options": [
-      "The label's familiarity to general readers everywhere",
-      "Its agreement with neighbouring disciplines",
-      "The number of works written in the span",
-      "What changed, where, for whom, and at what scale"
+      "How familiar is the label to most readers?",
+      "How neatly does it agree with neighbouring periods?",
+      "How many works were written in the span?",
+      "What changed, where, for whom, and at what scale?"
      ],
      "correct": 3,
      "explanation": "Bounded, specified change is what converts a label from inheritance into argument. That checklist is this module's rule, in the spirit of Le Goff's insistence that periodization be argued rather than inherited — it is not a formulation taken from Jameson.",
@@ -4628,7 +4628,7 @@
      "options": [
       "Architext to its hypotext",
       "Hypotext to a hypertext",
-      "Hypertext to hypotext, reworking it",
+      "Hypertext reworking its hypotext",
       "Paratext framing a hypertext"
      ],
      "correct": 2,
@@ -4662,7 +4662,7 @@
      "id": "LF9-Q4",
      "question": "A shared image of a dark wood, by itself, best evidences…",
      "options": [
-      "A shared tradition requiring further evidence",
+      "A common tradition still needing corroboration",
       "The later author's ignorance of sources",
       "Plagiarism by the later author",
       "Direct influence proven beyond reasonable doubt"
@@ -5147,7 +5147,7 @@
      "id": "LF10-Q2",
      "question": "Sanders's appropriation differs from adaptation in that it…",
      "options": [
-      "Restricted to stage productions of novels",
+      "Is restricted to stage productions of novels",
       "Credits its source prominently in most cases",
       "May take material over with the source receding",
       "Requires permission from the source author"
@@ -5319,15 +5319,15 @@
     "sixtySeconds": "Between you and 'the work' stand copyists, printers, commentators, and editors. Learn to read an apparatus, name your edition, and treat textual choices as interpretations with consequences."
    },
    "primary": {
-    "work": "Shakespeare, Hamlet variant passage in the first quarto (Q1, 1603), second quarto (Q2, 1604-05), and First Folio (1623) texts, as described in the Folger edition’s introduction to the early printed texts, with the Folger open reading text (which combines Q2 and F1 and marks their differences) for comparison; the Analects in James Legge’s translation (1861, public domain), whose prolegomena and notes draw on the Chinese commentators, Zhu Xi chief among them; Dead Sea Scrolls variant examples as described by Emanuel Tov (assigned, in copyright)",
-    "edition": "Folger Shakespeare Editions (open); Legge, The Chinese Classics, vol. 1 (1861); Tov, Textual Criticism of the Hebrew Bible (Fortress Press), assigned not reproduced",
+    "work": "Shakespeare, Hamlet variant passage in the first quarto (Q1, 1603), second quarto (Q2, 1604-05), and First Folio (1623) texts: Q1 in the Internet Shakespeare Editions old-spelling transcription (scene 7 in Q1's ordering), Q2 and F1 in the Folger open reading text (which combines Q2 and F1 and marks their differences; it does not print Q1), with the Folger introduction's account of the three early texts; the Analects in James Legge’s translation (1861, public domain), whose prolegomena and notes draw on the Chinese commentators, Zhu Xi chief among them; Dead Sea Scrolls variant examples as described by Emanuel Tov (assigned, in copyright)",
+    "edition": "Internet Shakespeare Editions, Hamlet Q1 transcription (open); Folger Shakespeare Editions (open); Legge, The Chinese Classics, vol. 1 (1861); Tov, Textual Criticism of the Hebrew Bible, 3rd ed. (Fortress Press, 2012), assigned not reproduced",
     "translator": "James Legge (Analects, with commentary in his notes); no translator for Hamlet",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "To be, or not to be, that is the Question:",
-     "attribution": "William Shakespeare, Hamlet, First Folio text (1623), via Folger Shakespeare Editions (open)"
+     "attribution": "William Shakespeare, Hamlet, First Folio text (1623), spelling and punctuation as printed there"
     },
-    "readingNote": "Read the Folger introduction’s account of the three early texts, then the soliloquy in the Folger open reading text, noting where its reading text follows Q2 against the Folio and where Folio-only material is included; Q1’s different wording and placement are described there and in the practice model. List every variant and decide what each does to sense and performance. Legge's Analects is public domain. Tov's account of Scrolls variants is in copyright: read it through a library and quote only briefly. The Folger texts are openly licensed for reading; that licence covers the Folger editions, not every modern edition."
+    "readingNote": "Read the Folger introduction’s account of the three early texts, then the soliloquy in the Folger open reading text, noting where its reading text follows Q2 against the Folio and where Folio-only material is included. Then read the Q1 soliloquy itself in the Internet Shakespeare Editions transcription (scene 7): its wording differs and it falls earlier in the play. Compare the opening lines and placement across the three witnesses — not every spelling variant — and decide what the material differences do to sense and performance. Q1 quotations in the practice model are modernised (Q1 prints “I there's the point”, I being the period spelling of ay). Legge's Analects is public domain. Tov's account of Scrolls variants is in copyright: read it through a library and quote only briefly. The Folger texts are openly licensed for reading; that licence covers the Folger editions, not every modern edition."
    },
    "sections": [
     {
@@ -5372,7 +5372,11 @@
        "sourceRefs": [
         {
          "sourceId": "folger-shakespeare-editions",
-         "locator": "Hamlet, Act 3, scene 1 (Q2/F1); Q1, scene 7"
+         "locator": "Hamlet, Act 3, scene 1 (Q2/F1); introduction on Q1"
+        },
+        {
+         "sourceId": "ise-hamlet-q1",
+         "locator": "Hamlet Q1, scene 7 (soliloquy)"
         }
        ]
       },
@@ -5390,7 +5394,7 @@
        "sourceRefs": [
         {
          "sourceId": "tov-textual-criticism",
-         "locator": "ch. 3, “The Qumran Scrolls”"
+         "locator": "3rd ed. (2012), ch. 2, “Textual Witnesses” (biblical texts from the Judean Desert and their variants); ch. 3, “History of the Biblical Text”"
         }
        ]
       }
@@ -5456,11 +5460,11 @@
        ]
       },
       {
-       "text": "Defenders of authorial-intention editing such as G. Thomas Tanselle reply that readers and performers need a usable text and that some intentions are recoverable with probability; against McGann, the debate is about goals, not only facts.",
+       "text": "G. Thomas Tanselle's defence of final authorial intention (1976) predates McGann's Critique (1983), so it is not a reply to McGann; the later debate sets his position — some intentions are recoverable with probability, and readers need a usable text — against McGann's social text. It is a debate about editorial goals, not only facts.",
        "sourceRefs": [
         {
          "sourceId": "tanselle-final-intention",
-         "locator": "“The Editorial Problem of Final Authorial Intention”"
+         "locator": "“The Editorial Problem of Final Authorial Intention”, Studies in Bibliography 29 (1976)"
         }
        ]
       }
@@ -5550,8 +5554,15 @@
      "kind": "primary-text"
     },
     {
+     "id": "ise-hamlet-q1",
+     "title": "Hamlet, Quarto 1 (1603), old-spelling transcription",
+     "author": "William Shakespeare; Internet Shakespeare Editions",
+     "publisher": "Internet Shakespeare Editions, University of Victoria (open)",
+     "kind": "primary-text"
+    },
+    {
      "id": "tov-textual-criticism",
-     "title": "Textual Criticism of the Hebrew Bible",
+     "title": "Textual Criticism of the Hebrew Bible, 3rd ed., revised and expanded (2012)",
      "author": "Emanuel Tov",
      "publisher": "Fortress Press",
      "kind": "academic-book"
@@ -5634,7 +5645,7 @@
      "sourceRefs": [
       {
        "sourceId": "tov-textual-criticism",
-       "locator": "ch. 3, “The Qumran Scrolls”"
+       "locator": "3rd ed. (2012), ch. 2, “Textual Witnesses” (variants in the Qumran scrolls); ch. 3, “History of the Biblical Text”"
       }
      ]
     }
@@ -5680,10 +5691,10 @@
      "id": "LF11-Q3",
      "question": "McGann's critique targets the ideal of…",
      "options": [
-      "Printing books for a general readership",
+      "A general readership for printed books",
       "The solitary author and final intention as sole authority",
-      "Editing texts for performance rather than for study",
-      "Recording variants in an apparatus"
+      "Performance rather than study in editing",
+      "An apparatus that records variants"
      ],
      "correct": 1,
      "explanation": "A Critique of Modern Textual Criticism argues texts are social products of production and reception.",
@@ -5734,7 +5745,7 @@
      "id": "LF11-Q6",
      "question": "Building an argument on a conjectural reading requires…",
      "options": [
-      "Stating that the reading is conjectural",
+      "Flagging the reading as an editorial guess",
       "Hiding the conjecture from readers",
       "Choosing the longest available variant",
       "Preferring the earliest witness automatically"
@@ -5751,11 +5762,11 @@
    ],
    "practice": {
     "title": "Edit a variant, defend a text",
-    "prompt": "Choose the variant at Hamlet’s “To be, or not to be” across Q1, Q2, and Folio in the Folger editions. Present the readings, argue which you would print for a stated purpose (performance, classroom, scholarly), and show what interpretive difference the choice makes.",
+    "prompt": "Choose the variant at Hamlet’s “To be, or not to be” across Q1, Q2, and Folio, using the Folger introduction and reading text for Q2 and the Folio and the Internet Shakespeare Editions Q1 transcription (scene 7) for the first quarto, which the Folger edition describes but does not print. State any modernisation of spelling or punctuation in your quotations. Present the readings, argue which you would print for a stated purpose (performance, classroom, scholarly), and show what interpretive difference the choice makes.",
     "modelAnswer": {
-     "claim": "For classroom use I would print the Folio/Q2 reading “To be, or not to be, that is the question” and record Q1’s “To be, or not to be, ay there’s the point” in a note, because the familiar wording sharpens the soliloquy’s logic for first-time readers while the note preserves the evidence.",
-     "evidence": "The witnesses differ at the pivot: Q2 and the Folio frame a question to be weighed; Q1’s “ay there’s the point” frames a crux already seized, and Q1’s shorter, reordered soliloquy suggests theatrical adaptation. Purpose decides: a scholarly edition must not privilege readability, a classroom text must not hide plurality, and a performance text may prefer Q1’s actable directness.",
-     "counter": "A social-text editor would refuse a single reading text and present versions in parallel. That is stronger for research, weaker for a first encounter; the essay should concede the trade rather than claim one philosophy wins for all purposes."
+     "claim": "For classroom use I would print the Folio/Q2 reading “To be, or not to be, that is the question” and record Q1’s “To be, or not to be, ay there’s the point” (modernised; Q1 prints “I there's the point”) in a note, because the familiar wording sharpens the soliloquy’s logic for first-time readers while the note preserves the evidence.",
+     "evidence": "The witnesses differ at the pivot: Q2 and the Folio frame a question to be weighed; Q1’s “ay there’s the point” frames a crux already seized, and Q1’s shorter, reordered soliloquy is consistent with several rival accounts of its origin — memorial reconstruction, authorial revision, and theatrical adaptation among them — which a choice of reading text does not by itself settle. Purpose and audience decide: a scholarly edition may present versions in parallel or with a full apparatus, a classroom text may legitimately privilege readability provided it does not hide plurality, and a performance text may prefer Q1’s actable directness.",
+     "counter": "A social-text approach might present the versions in parallel rather than privilege one reading text, though it does not dictate a single format or forbid every single-text edition. Parallel presentation is stronger for research, weaker for a first encounter; the essay should concede the trade rather than claim one philosophy wins for all purposes."
     },
     "id": "LF11-P1",
     "answerSections": [
@@ -5798,7 +5809,11 @@
     "sourceRefs": [
      {
       "sourceId": "folger-shakespeare-editions",
-      "locator": "Hamlet, Act 3, scene 1 (Q2/F1); Q1, scene 7"
+      "locator": "Hamlet, Act 3, scene 1 (Q2/F1); introduction on Q1"
+     },
+     {
+      "sourceId": "ise-hamlet-q1",
+      "locator": "Hamlet Q1, scene 7 (soliloquy; Q1 prints “I there's the point”)"
      },
      {
       "sourceId": "mcgann-critique-textual-criticism",
@@ -6227,7 +6242,7 @@
      "options": [
       "The complete scholarly conversation on a given work",
       "Proof that later criticism is unnecessary",
-      "An editor's useful but partial and dated selection",
+      "A useful but partial and dated editorial selection",
       "Neutral background requiring no evaluation"
      ],
      "correct": 2,

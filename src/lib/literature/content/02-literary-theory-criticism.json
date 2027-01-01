@@ -395,7 +395,7 @@
       "The rules of court etiquette",
       "The biography of the author",
       "The market for books in cities",
-      "Pattern in nature and cosmic order"
+      "The pattern in nature and cosmic order"
      ],
      "correct": 3,
      "explanation": "Wen is pattern; Liu Xie derives writing from patterned heaven, earth, and human culture.",
@@ -912,7 +912,7 @@
      "question": "The intentional fallacy rules out which kind of evidence?",
      "options": [
       "The poem's rhyme scheme",
-      "The author's stated intention",
+      "The author's stated aims for the poem",
       "The poem's images and metre",
       "The poem's line breaks and stanza divisions"
      ],
@@ -932,7 +932,7 @@
       "Theatre staging and acting",
       "The social origins of poets",
       "Translation between languages",
-      "Literariness, what makes verbal works literary"
+      "Literariness in verbal works"
      ],
      "correct": 3,
      "explanation": "Literariness, what makes a work literature, was their defining object.",
@@ -1378,7 +1378,7 @@
      "id": "LT3-Q1",
      "question": "For Saussure, the link between signifier and signified is what?",
      "options": [
-      "Arbitrary, sustained by convention rather than nature",
+      "Arbitrary and sustained by convention",
       "Chosen afresh by each individual speaker",
       "Fixed by the nature of the thing named",
       "Natural and resembling"
@@ -1394,7 +1394,7 @@
     },
     {
      "id": "LT3-Q2",
-     "question": "Propp's functions are defined chiefly by what?",
+     "question": "Propp’s functions are defined chiefly by what?",
      "options": [
       "The identity of the character who performs it",
       "Its significance for the course of the plot as a whole",
@@ -1941,7 +1941,7 @@
      "question": "Barbara Johnson describes deconstruction as reading what?",
      "options": [
       "A genre's earliest examples",
-      "A text's difference from itself, read closely",
+      "A text's difference from itself",
       "An author's letters and diaries",
       "Economic records of a period"
      ],
@@ -1959,9 +1959,9 @@
      "question": "Which objection to deconstruction is commonly made?",
      "options": [
       "It brackets history, reference, and authorial intention",
-      "It requires statistical software",
-      "It studies ancient texts rather than modern ones",
-      "It ignores wording for free association"
+      "It requires statistical software, archives, and coding",
+      "It studies ancient, medieval, and early modern texts only",
+      "It ignores wording, form, and sound for free association"
      ],
      "correct": 0,
      "explanation": "Critics charge it with neglecting institutions and material context.",
@@ -2061,8 +2061,8 @@
    "accelerated": true,
    "entry": {
     "invitation": "Marxist criticism asks how material life, class, and ideology shape what gets written, published, and imagined as possible.",
-    "whyItMatters": "It reconnects texts to labour, publishing, and power, the dimensions formalism bracketed. Its internal debates, reflection versus mediation, are a model of a theory revising itself.",
-    "shortAnswer": "Marx argued that the economic base of society, how production is organised, conditions the superstructure of law, politics, and culture, including literature. Crude versions treat novels as mirrors of class interest. Better Marxist criticism is subtler. Georg Lukács praised realist novels that show social totality through typical characters — figures in whom social forces are concentrated in an individual fate. Raymond Williams replaced base and superstructure with mediation and structures of feeling, the lived, half-articulated experience of a period. Fredric Jameson reads narratives as socially symbolic acts that imaginatively resolve real contradictions. Ideology, in these accounts, is not simple lying; it is the set of assumptions that makes a social order seem natural. The method notices labour, class, and publishing conditions. It can be blind to form's relative independence and to pleasures that do not reduce to politics.",
+    "whyItMatters": "It reconnects texts to labour, publishing, and power — the dimensions a reading focused only on literary form can set aside. Its internal debates, reflection versus mediation, are a model of a theory revising itself.",
+    "shortAnswer": "Marx argued that the economic base of society, how production is organised, conditions the superstructure of law, politics, and culture, including literature. Crude versions treat novels as mirrors of class interest. Better Marxist criticism is subtler. Georg Lukács praised realist novels that show social totality through typical characters — figures in whom social forces are concentrated in an individual fate. Raymond Williams criticised both crude reflection and the usual remedy, mediation, which he argued can preserve a dualism of separate areas; he moved instead toward hegemony, determination as the setting of limits and exerting of pressures, and structures of feeling, the lived, half-articulated experience of a period. Fredric Jameson reads narratives as socially symbolic acts that imaginatively resolve real contradictions. Ideology, in these accounts, is not simple lying; it is the set of assumptions that makes a social order seem natural. The method notices labour, class, and publishing conditions. It can be blind to form's relative independence and to pleasures that do not reduce to politics.",
     "canSay": [
      "Williams's structures of feeling name lived experience before it hardens into doctrine.",
      "Jameson reads narrative as a socially symbolic act resolving real contradictions.",
@@ -2072,7 +2072,7 @@
      "Do not reduce a text to its author's class position and stop there.",
      "Do not present base and superstructure as a one-way mechanical reflection in all Marxist criticism."
     ],
-    "sixtySeconds": "Marxist criticism asks how class, labour, and publishing shape literature and its assumptions. Williams and Jameson complicate any mirror model with mediation and symbolic resolution. The method notices material conditions; it must still account for form."
+    "sixtySeconds": "Marxist criticism asks how class, labour, and publishing shape literature and its assumptions. Williams complicates any mirror model, criticising mediation as well as reflection and turning to hegemony; Jameson adds symbolic resolution. The method notices material conditions; it must still account for form."
    },
    "primary": {
     "work": "Karl Marx and Friedrich Engels, The Communist Manifesto (1848, trans. Samuel Moore, 1888, public domain) and their remarks on Balzac and Shakespeare; Georg Lukács, “Realism in the Balance” (trans. Rodney Livingstone, in copyright, assigned not reproduced); Charles Dickens, Hard Times, Book the First (1854, public domain) read materially",
@@ -2124,7 +2124,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Test the method on a Dickens chapter: who works, who owns, who is described through objects and rooms, and what the narrative treats as natural about poverty, charity, and respectability.",
+       "text": "Test the method on Book the First of Hard Times: who works, who owns, who is described through objects and rooms, and what the narrative treats as natural about poverty, charity, and respectability.",
        "sourceRefs": [
         {
          "sourceId": "dickens-hard-times",
@@ -2133,7 +2133,7 @@
        ]
       },
       {
-       "text": "Test Jameson on the same chapter: identify a real social contradiction, such as wealth beside destitution, and show how plot, coincidence, or a benefactor imaginatively resolves what society does not.",
+       "text": "Test Jameson on the same book: identify a real social contradiction, such as wealth beside destitution, and show how plot, coincidence, or a benefactor imaginatively resolves what society does not.",
        "sourceRefs": [
         {
          "sourceId": "jameson-political-unconscious",
@@ -2166,7 +2166,7 @@
        ]
       },
       {
-       "text": "Williams's mediation means forms do not reflect the base directly; institutions, genres, and conventions transmit and transform material pressures.",
+       "text": "Williams treats mediation cautiously: it improves on direct reflection by naming the institutions, genres, and conventions that transmit and transform material pressures, but it can still imply two separate, pre-existent areas, an economic base here and a culture there. His preferred direction is hegemony, with determination understood as setting limits and exerting pressures within one social process.",
        "sourceRefs": [
         {
          "sourceId": "williams-marxism-literature",
@@ -2245,8 +2245,8 @@
    ],
    "diagram": {
     "kind": "flow",
-    "title": "From reflection to mediation",
-    "caption": "Williams complicates a one-way base-superstructure model.",
+    "title": "Reflection, mediation, hegemony",
+    "caption": "Williams criticises reflection and mediation alike, turning toward hegemony.",
     "items": [
      {
       "label": "Material base",
@@ -2254,11 +2254,11 @@
      },
      {
       "label": "Institutions",
-      "detail": "Publishing, education, and patronage transmit and filter pressures."
+      "detail": "Mediation names how publishing, education, and patronage transmit pressures, but can keep base and culture apart."
      },
      {
       "label": "Forms and genres",
-      "detail": "Conventions mediate what can be said and imagined."
+      "detail": "Under hegemony, conventions shape what can be said and imagined."
      },
      {
       "label": "Structures of feeling",
@@ -2389,10 +2389,10 @@
    "quiz": [
     {
      "id": "LT5-Q1",
-     "question": "Williams's structures of feeling refers to what?",
+     "question": "Williams’s structures of feeling refers to what?",
      "options": [
       "A period’s lived experience",
-      "A period's official ideology, fully articulated",
+      "A period’s official ideology, fully articulated",
       "The economic base of a society",
       "A poem’s rhyme scheme and stanza pattern"
      ],
@@ -2461,15 +2461,15 @@
     },
     {
      "id": "LT5-Q5",
-     "question": "Mediation, for Williams, replaces which simple model?",
+     "question": "Williams's criticism of 'mediation' is that it can still preserve what?",
      "options": [
-      "Translation between languages",
-      "Close reading of poems",
-      "The author's biography alone",
-      "Direct reflection of economic base in culture"
+      "Direct mirroring of economic life",
+      "Wholly private acts of authorship",
+      "Genre systems without institutions",
+      "Separate areas of base and culture"
      ],
      "correct": 3,
-     "explanation": "Institutions and forms transmit and transform material pressures.",
+     "explanation": "Williams prefers mediation to crude reflection but warns that it can retain separate, pre-existent areas; he turns toward hegemony and determination as limits and pressures.",
      "sourceRefs": [
       {
        "sourceId": "williams-marxism-literature",
@@ -2479,7 +2479,7 @@
     },
     {
      "id": "LT5-Q6",
-     "question": "A fair objection to reductive Marxist reading is that it what?",
+     "question": "Which criticism does Eagleton make of reductive political reading?",
      "options": [
       "Reads novels too slowly",
       "Studies publishing too closely",
@@ -2487,7 +2487,7 @@
       "Grades texts by correctness"
      ],
      "correct": 3,
-     "explanation": "Symptomatic reading must be distinguished from endorsement hunting.",
+     "explanation": "Eagleton warns against grading texts by political correctness; symptomatic reading asks what a text cannot say instead of hunting for endorsements.",
      "sourceRefs": [
       {
        "sourceId": "eagleton-marxism-criticism",
@@ -2498,13 +2498,13 @@
    ],
    "practice": {
     "id": "LT5-P1",
-    "title": "Read a chapter materially",
+    "title": "Read a book materially",
     "prompt": "Take Book the First of a public-domain realist novel (the model uses Dickens’s Hard Times). Analyse labour, ownership, and naturalised assumptions; then apply Jameson’s symbolic-act model. End with what a formalist would rightly add.",
     "answerSections": [
      {
       "id": "claim",
       "label": "Claim",
-      "placeholder": "A claim about how material conditions shape this chapter's form and assumptions."
+      "placeholder": "A claim about how material conditions shape this book's form and assumptions."
      },
      {
       "id": "evidence",
@@ -2514,7 +2514,7 @@
      {
       "id": "counter",
       "label": "Counter-reading",
-      "placeholder": "The strongest formalist or non-political reading of the same chapter, stated fairly."
+      "placeholder": "The strongest formalist or non-political reading of the same book, stated fairly."
      }
     ],
     "rubric": [
@@ -2539,13 +2539,13 @@
     ],
     "modelAnswer": {
      "claim": "In Hard Times, Book the First, material conditions shape form: Coketown's factory order produces Gradgrind's fact-only schoolroom, and the narration's lists of chimneys, canals, and identical streets make industrial routine feel natural before the novel criticises it.",
-     "evidence": "Labour and ownership, in Book the First: Bounderby owns the mill and the bank; Stephen Blackpool, a weaver, asks him in ch. 11, “No Hands”, how a man in his position can be freed from a ruined marriage, and learns that divorce is a remedy priced for the rich. Naturalised assumption: in Gradgrind’s schoolroom (chs. 1–2) facts are presented as the only legitimate knowledge, so Sissy Jupe’s circus knowledge registers as error. Jameson’s model, applied within this book only: the contradiction of wealth beside destitution is not resolved here but displaced — into private benevolence, Louisa’s marriage to Bounderby, and Stephen’s patience — an imaginative settlement Coketown itself does not offer. What Book the First cannot show is the novel’s eventual plot resolution, which belongs to Books the Second and Third and must not be smuggled into a reading of this book.",
+     "evidence": "Labour and ownership, in Book the First: Bounderby owns the mill and the bank; Stephen Blackpool, a weaver, asks him in ch. 11, “No Way Out”, how a man in his position can be freed from a ruined marriage, and learns that divorce is a remedy priced for the rich. Naturalised assumption: in Gradgrind’s schoolroom (chs. 1–2) facts are presented as the only legitimate knowledge, so Sissy Jupe’s circus knowledge registers as error. Jameson’s model, applied within this book only: the contradiction of wealth beside destitution is not resolved here but displaced — into private benevolence, Louisa’s marriage to Bounderby, and Stephen’s patience — an imaginative settlement Coketown itself does not offer. What Book the First cannot show is the novel’s eventual plot resolution, which belongs to Books the Second and Third and must not be smuggled into a reading of this book.",
      "counter": "A formalist would rightly add that Dickens's metaphors, Coketown as a savage's painted face (ch. 5, “The Key-Note”) and the fact-drilling schoolroom do work no class analysis predicts. That addition qualifies the claim: material conditions shape the chapter's assumptions, but its verbal energy exceeds them."
     },
     "sourceRefs": [
      {
       "sourceId": "dickens-hard-times",
-      "locator": "Book the First, ch. 5, “The Key-Note”"
+      "locator": "Book the First, chs. 1–2 (“The One Thing Needful”, “Murdering the Innocents”), ch. 5 (“The Key-Note”), ch. 11 (“No Way Out”)"
      },
      {
       "sourceId": "jameson-political-unconscious",
@@ -2954,7 +2954,7 @@
       "A mirror of the seasons",
       "A catalogue of places",
       "A legal argument structure",
-      "Desire seeking its end"
+      "A desire seeking its end"
      ],
      "correct": 3,
      "explanation": "Anticipation and retardation make reading enact desire.",
@@ -2969,7 +2969,7 @@
      "id": "LT6-Q5",
      "question": "In Hoffmann's tale, Olimpia is revealed to be what?",
      "options": [
-      "An automaton, not a woman",
+      "An automaton rather than a woman",
       "A lost sister returned home",
       "Nathanael's mother",
       "A witch in disguise"
@@ -3428,7 +3428,7 @@
       "Subjects of portrait painting",
       "Readers of romances",
       "Figures in men's novels",
-      "Writers with own tradition"
+      "Writers in their own tradition"
      ],
      "correct": 3,
      "explanation": "Gynocritics centres women as producers of literature.",
@@ -3481,7 +3481,7 @@
      "options": [
       "British and American publishing",
       "Anglo-American and French feminist approaches",
-      "Poetry and prose traditions together",
+      "Poetry-versus-prose traditions",
       "Ancient and modern feminism"
      ],
      "correct": 1,
@@ -3978,7 +3978,7 @@
       "A symbol of industrial labour",
       "A mirror of Dorian's public reputation",
       "A comic subplot device",
-      "A displaced, closeted self"
+      "A displaced and closeted self"
      ],
      "correct": 3,
      "explanation": "On Sedgwick's account of the closet, the locked portrait holds the secret the public self disavows; a moral reading instead treats it as conscience made visible.",
@@ -3994,9 +3994,9 @@
      "question": "Heather Love argues queer studies should also attend to what?",
      "options": [
       "Shame, loss, negative feeling",
-      "Publishing economics alone",
+      "Publishing economics, marketing, and sales alone",
       "Triumphant pride narratives rather than loss",
-      "Success and respectability as queer goals"
+      "Success, respectability, and acceptance as queer goals"
      ],
      "correct": 0,
      "explanation": "Feeling Backward defends negative affect against celebration only.",
@@ -4449,10 +4449,10 @@
      "id": "LT9-Q1",
      "question": "Said's Orientalism is best described as what?",
      "options": [
-      "A defence of empire",
-      "A travel guide to the East",
-      "A discourse constructing the Orient",
-      "A history of Arabic grammar"
+      "A defence of empire and its civilising mission",
+      "A travel guide to the East for European visitors",
+      "A discourse that constructs Eastern otherness",
+      "A history of Arabic grammar and lexicography"
      ],
      "correct": 2,
      "explanation": "It is a system of statements that made empire thinkable.",
@@ -4523,7 +4523,7 @@
      "options": [
       "The geography of empire's ports and shipping routes",
       "The balance of a work's chapters around its midpoint",
-      "Its recognition, first audience, and fame",
+      "Its first audience and subsequent fame",
       "Ancient trade in silk"
      ],
      "correct": 2,
@@ -4994,7 +4994,7 @@
       "Mirrors of a fixed background",
       "Pure form without context",
       "Standing above their age",
-      "Circulating within history"
+      "Circulating in wider culture"
      ],
      "correct": 3,
      "explanation": "Texts exchange social energy with institutions and documents.",
@@ -5048,7 +5048,7 @@
       "A substitute for the text",
       "Proof of a universal law",
       "An ornament before the argument begins",
-      "Document opening a culture"
+      "A document that opens a culture"
      ],
      "correct": 3,
      "explanation": "A vivid fragment is read beside the literary work.",
@@ -5066,7 +5066,7 @@
       "Absent from literature",
       "Identical with physical force",
       "Repression exercised from above by rulers",
-      "Productive, making subjects"
+      "Productive in making subjects"
      ],
      "correct": 3,
      "explanation": "Power produces subjects, desires, and contained subversion.",
@@ -5616,8 +5616,8 @@
      "options": [
       "Addresses the reader directly",
       "Quotes documents verbatim",
-      "Adopts a character's idiom",
-      "Lists events, no verbs"
+      "Adopts the idiom of a character",
+      "Lists events without verbs"
      ],
      "correct": 2,
      "explanation": "Character-coloured narration without quotation marks or reporting clause.",
@@ -6061,10 +6061,10 @@
     },
     {
      "id": "LT12-Q2",
-     "question": "Jauss's horizon of expectations refers to what?",
+     "question": "Jauss’s horizon of expectations refers to what?",
      "options": [
-      "The genres a work's first reviewers had read",
-      "The assumptions of the work's first publisher",
+      "The genres a work’s first reviewers had read",
+      "The assumptions of the work’s first publisher",
       "An age’s assumptions from prior works",
       "A reader’s private associations"
      ],
@@ -6081,7 +6081,7 @@
      "id": "LT12-Q3",
      "question": "Fish's interpretive communities produce what?",
      "options": [
-      "Readings they claim found",
+      "Readings they claim to find",
       "The physical books and their bindings",
       "Universal agreement on meaning",
       "Authorial intentions directly"
@@ -6099,10 +6099,10 @@
      "id": "LT12-Q4",
      "question": "Reception history evidence includes which of the following?",
      "options": [
-      "The author's private dreams",
-      "The author’s manuscripts and private papers",
+      "The author's private dreams and letters",
+      "Manuscripts, papers, and notebooks of the author",
       "Reviews, editions, and syllabi",
-      "The author's intentions as stated in interviews"
+      "The author's intentions stated in interviews and prefaces"
      ],
      "correct": 2,
      "explanation": "Dated traces show how a work was read across time.",
@@ -6120,7 +6120,7 @@
       "The first historical reviewer",
       "The author's ideal friend",
       "A reader who skips chapters",
-      "Role built into text"
+      "A role built into the text"
      ],
      "correct": 3,
      "explanation": "It is a textual structure, not an empirical person.",
@@ -7113,10 +7113,10 @@
     },
     {
      "id": "LT14-Q3",
-     "question": "Darnton's communications circuit follows a book through what?",
+     "question": "Darnton’s communications circuit follows a book through what?",
      "options": [
       "Translation into Latin for learned readers",
-      "Material agents to readers",
+      "Material agents on the way to readers",
       "Ancient manuscript libraries",
       "The author’s intentions as recorded in letters"
      ],
@@ -7133,7 +7133,7 @@
      "id": "LT14-Q4",
      "question": "A corpus graph's pattern depends most directly on what?",
      "options": [
-      "Inclusion rules and labels",
+      "The inclusion rules and labels",
       "The author's birthplace",
       "The software used to draw the graph",
       "The weather during research"

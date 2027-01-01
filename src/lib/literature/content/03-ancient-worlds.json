@@ -377,10 +377,10 @@
      "id": "AW1-Q3",
      "question": "Tablet XI is best described as:",
      "options": [
-      "A law code issued by Gilgamesh",
+      "A law code issued by a king",
       "A flood story told by its survivor",
-      "A hymn praising the city of Uruk",
-      "A dream interpreted by Enkidu"
+      "A hymn praising a great city",
+      "A dream interpreted by a companion"
      ],
      "correct": 1,
      "explanation": "Utnapishtim narrates the flood to explain his exceptional fate.",
@@ -825,7 +825,7 @@
      "id": "AW2-Q1",
      "question": "Maat is best defined as:",
      "options": [
-      "Truth and right order, cosmic and social",
+      "Truth and right order in cosmos and society",
       "The title of a Middle Kingdom king of Egypt",
       "A New Kingdom temple tax paid in grain and labour",
       "A funerary spell for safe passage"
@@ -879,10 +879,10 @@
      "id": "AW2-Q4",
      "question": "Parkinson emphasises Egyptian texts as:",
      "options": [
-      "Private diaries kept from scribal copying",
-      "Transparent records of royal commands",
-      "Imports translated from Mesopotamia",
-      "A self-conscious scribal culture"
+      "A private diary kept from scribal copying",
+      "A transparent record of royal commands",
+      "An import translated from Mesopotamia",
+      "A scribal culture conscious of itself"
      ],
      "correct": 3,
      "explanation": "He stresses scribal reflection on kingship and identity.",
@@ -917,7 +917,7 @@
      "options": [
       "Exact marks preserved on the surviving manuscripts",
       "Later additions by tomb robbers",
-      "Editorial lineation of parallel thought-units",
+      "Editorial lineation of parallel units of thought",
       "Stage directions for singers in temple ritual performance"
      ],
      "correct": 2,
@@ -1352,9 +1352,9 @@
      "question": "In Robert Lowth's classic model of Hebrew parallelism, the second line:",
      "options": [
       "Echoes, contrasts with, or extends the first line",
-      "Alternates between two named speakers",
-      "Repeats one word with no change of sense or emphasis",
-      "Rhymes with the first line at counted intervals of syllables"
+      "Alternates between two speakers, named or unnamed",
+      "Repeats one word, with no change of sense",
+      "Rhymes with the first line, at counted syllable intervals"
      ],
      "correct": 0,
      "explanation": "Lowth (Lecture XIX) names synonymous, antithetic, and synthetic parallelism — echo, contrast, and extension. Kugel and Alter later argue the second line usually specifies or sharpens the first, so Lowth's boxes are a starting model, not settled fact.",
@@ -1373,10 +1373,10 @@
      "id": "AW3-Q2",
      "question": "Alter emphasises biblical narrative's:",
      "options": [
-      "Exhaustive explanation of every character's motives",
-      "Strict chronological annals style",
+      "Exhaustive explanation of motives, plans, and feelings",
+      "Strict chronological annals, without scene or dialogue",
       "Repetition, dialogue, and reticence",
-      "Absence of recognisable scenes or dialogue exchanges"
+      "Absence of scenes, dialogue, or recognisable exchanges"
      ],
      "correct": 2,
      "explanation": "Artistry lies in patterned, spare narration.",
@@ -1446,7 +1446,7 @@
      "question": "Rashi's commentaries exemplify a Jewish interpretive tradition that:",
      "options": [
       "Ignores the Hebrew wording in favour of allegory alone",
-      "Reads wording closely, drawing on midrash",
+      "Reads wording closely and draws on midrash",
       "Treats the books as a single author's memoir",
       "Rejects earlier rabbinic reading as irrelevant"
      ],
@@ -1929,7 +1929,7 @@
       "Marriage sealing Greek victory",
       "The sack and burning of Troy",
       "Achilles sailing home in triumph",
-      "Priam ransoming Hector's body"
+      "Priam ransoming the body of Hector"
      ],
      "correct": 3,
      "explanation": "Shared grief closes the wrath arc.",
@@ -2379,7 +2379,7 @@
       "Written in a letter sent home to Penelope",
       "Told by Athena to Telemachus at Pylos",
       "Sung by a suitor in the great hall at Ithaca",
-      "Odysseus' own narration"
+      "Told by the hero to the Phaeacians"
      ],
      "correct": 3,
      "explanation": "First-person narration raises reliability questions.",
@@ -2414,7 +2414,7 @@
      "options": [
       "Proof disguise matters little here",
       "A comic delay with no stakes",
-      "Restoration of a person's social identity",
+      "Restoration of social identity to a person",
       "A purely private feeling"
      ],
      "correct": 2,
@@ -2851,7 +2851,7 @@
      "question": "Hesiod's Theogony primarily:",
      "options": [
       "Lists laws for Athenian courts and assemblies",
-      "Orders gods by genealogy and succession",
+      "Orders gods under Zeus by genealogy and succession",
       "Narrates Odysseus' long voyage home from fallen Troy",
       "Praises winners at the Olympic games in odes"
      ],
@@ -2884,7 +2884,7 @@
     },
     {
      "id": "AW6-Q3",
-     "question": "Lyric's first person is best read as:",
+     "question": "Lyric's 'I' is best read as:",
      "options": [
       "A performed persona for an occasion",
       "A chorus speaking for the whole city",
@@ -2904,9 +2904,9 @@
      "id": "AW6-Q4",
      "question": "Clay reads Hesiod's poems as:",
      "options": [
-      "Translations of Egyptian hymns into Greek verse",
+      "A translation of Egyptian hymns into Greek verse",
       "Pure entertainment without teaching or moral purpose",
-      "A cosmos ordered by Zeus's justice",
+      "A cosmos ordered by the justice of Zeus",
       "Unrelated works by different hands and periods"
      ],
      "correct": 2,
@@ -3408,10 +3408,10 @@
      "id": "AW7-Q4",
      "question": "The chorus in tragedy can:",
      "options": [
-      "Deliver the author's signed judgment",
+      "Deliver the author's signed, final judgment",
       "Witness, advise, reflect, and sometimes misread",
-      "Replace actors during long speeches",
-      "Repeat the hero's opinion back to him"
+      "Replace actors during long, set speeches",
+      "Repeat, in song, the hero's opinion to him"
      ],
      "correct": 1,
      "explanation": "Its role shifts across plays and scenes.",
@@ -3426,10 +3426,10 @@
      "id": "AW7-Q5",
      "question": "Goldhill emphasises:",
      "options": [
-      "Music notation surviving from antiquity",
-      "Biography as the sole explanation of tragedy",
+      "Music notation, staging records, and surviving scores",
+      "Biography, intention, and authorial life alone",
       "Language, staging, audience",
-      "Tragedy as a coded editorial on current politics"
+      "Tragedy as coded editorial, allegory, or current politics"
      ],
      "correct": 2,
      "explanation": "Meaning is made in performance.",
@@ -3901,7 +3901,7 @@
       "A patterned comic vocabulary tied to festival licence",
       "Evidence of textual corruption in later copies",
       "A later Roman addition",
-      "Unrelated to festival licence"
+      "A feature unrelated to festival licence"
      ],
      "correct": 0,
      "explanation": "It is structured, not random.",
@@ -3934,7 +3934,7 @@
      "id": "AW8-Q6",
      "question": "Comic licence was:",
      "options": [
-      "Real, but bounded by law",
+      "Real but bounded by law",
       "A modern invention of editors and translators",
       "Unlimited in festival and lawcourt alike",
       "Granted to tragedians at the same festival"
@@ -4399,7 +4399,7 @@
       "A rule for building theatres",
       "Debated emotional effect of tragedy",
       "Plato's term for banning poets",
-      "Fully defined in a lost chapter we possess"
+      "An effect fully defined in a surviving chapter"
      ],
      "correct": 1,
      "explanation": "Interpretations remain rival.",
@@ -4818,7 +4818,7 @@
      "options": [
       "Roman law courts and forums",
       "The Athenian agora and lawcourts",
-      "Alexandria's Library and Museum",
+      "The Library and Museum at Alexandria",
       "Athenian tragedy festivals and contests"
      ],
      "correct": 2,
@@ -4835,9 +4835,9 @@
      "question": "Callimachus' programme favours:",
      "options": [
       "Slender, polished, refined craft",
-      "Prose histories of Alexander",
-      "Unwritten improvisation for the symposium",
-      "Long imitation of Homeric epic"
+      "Prose histories of Alexander, his wars, and his court",
+      "Unwritten improvisation, song, and symposium display",
+      "Long imitation of Homeric epic, metre, and diction"
      ],
      "correct": 0,
      "explanation": "Small form becomes polemic.",
@@ -4854,7 +4854,7 @@
      "options": [
       "A transparent record of real herdsmen singing",
       "A tragedy with a chorus",
-      "Crafted rusticity made for literate readers",
+      "A crafted rusticity made for literate readers",
       "A farming manual in prose"
      ],
      "correct": 2,
@@ -5319,9 +5319,9 @@
      "question": "Pietas in the Aeneid means:",
      "options": [
       "Duty to gods, family, and mission",
-      "Love that overrides destiny",
-      "Private prayer without public duty",
-      "Skill in single combat and duelling"
+      "Love that overrides destiny, family, and gods",
+      "Private prayer, without public duty or mission",
+      "Skill in combat, duelling, and single encounters"
      ],
      "correct": 0,
      "explanation": "It binds Aeneas against desire.",
@@ -5336,8 +5336,8 @@
      "id": "AW11-Q2",
      "question": "Books 1-6 most recall:",
      "options": [
-      "Hesiod's farming calendar",
-      "The Odyssey's wandering pattern",
+      "The farming calendar of Hesiod",
+      "The wandering pattern of the Odyssey",
       "Greek tragedy choruses",
       "Roman satire on the city"
      ],
@@ -5846,7 +5846,7 @@
      "id": "AW12-Q3",
      "question": "Arachne's tapestry:",
      "options": [
-      "Indicts the misconduct of the gods",
+      "Indicts the misconduct of gods on Olympus",
       "Maps the Roman empire",
       "Praises Minerva and the gods without criticism",
       "Tells Aeneas' voyage"
@@ -5882,10 +5882,10 @@
      "id": "AW12-Q5",
      "question": "Barchiesi focuses on:",
      "options": [
-      "Voice, authority, and silencing",
-      "Stage machinery in Rome",
-      "Translation of Ovid into Tudor English verse",
-      "Mineral deposits in Italy"
+      "Voice, authority, and silencing in Ovid",
+      "Stage machinery, scenery, and performance in Rome",
+      "Translation of Ovid into Tudor verse, prose, and drama",
+      "Mineral deposits, quarries, and mines in Italy"
      ],
      "correct": 0,
      "explanation": "Who speaks after change matters.",
@@ -5901,7 +5901,7 @@
      "question": "Later ages reused Ovid because:",
      "options": [
       "Other myth collections had been lost",
-      "Written as a law code",
+      "It was written as a law code, chronicle, or statute",
       "The poem forbids adaptation",
       "Its episodes are vivid, portable, and detachable"
      ],
@@ -5980,9 +5980,9 @@
    "hours": 3.5,
    "accelerated": false,
    "entry": {
-    "invitation": "A dinner bore, a dangerous street at night, and two-line jokes that still sting.",
+    "invitation": "A bore who buttonholes Horace on the Via Sacra, a dangerous street at night, and two-line jokes that still sting.",
     "whyItMatters": "Satire and epigram let Roman poets attack wealth, power, and pretension in miniature. The speaker is a persona, and the joke implicates its audience.",
-    "shortAnswer": "Roman verse satire and epigram are short forms with sharp social aim. Horace's Satires use conversational hexameters, self-mockery, and a moderate persona to criticise greed, ambition, and bad poetry while dining with patrons under Augustus. Juvenal, writing later, adopts indignant outrage at a Rome of wealth, foreigners, women, and corrupt elites; Satire 3 laments city dangers and Satire 10 exposes the vanity of wishes. Martial's epigrams compress praise, insult, obscenity, and begging for patronage into pointed couplets. Kirk Freudenberg and Susanna Morton Braund stress persona: the satirist is a constructed speaker whose anger or charm is part of the performance. These forms police norms by ridicule, yet they also enjoy the city's excess and depend on elite readers who recognise targets and types.",
+    "shortAnswer": "Roman verse satire and epigram are short forms with sharp social aim. Horace's Satires, Book 1 published about 35 BCE and Book 2 about 30 BCE, use conversational hexameters (the six-beat line of epic, turned to talk), self-mockery, and a moderate persona (a constructed speaker, not simply Horace himself) to criticise greed, ambition, and bad poetry from inside Maecenas's circle, before Octavian took the title Augustus in 27 BCE. Juvenal, writing later, adopts indignant outrage at a Rome of wealth, foreigners, women, and corrupt elites; in Satire 3 the complaint against city dangers is spoken by Umbricius, who is leaving Rome, and Satire 10 exposes the vanity of wishes. Martial's epigrams compress praise, insult, obscenity, and begging for patronage into pointed couplets. Kirk Freudenburg and Susanna Morton Braund stress persona: the satirist is a constructed speaker whose anger or charm is part of the performance. These forms police norms by ridicule, yet they also enjoy the city's excess and depend on elite readers who recognise targets and types.",
     "canSay": [
      "Persona matters: satirist, target, and implied norm form a triangle.",
      "Horace moderates, Juvenal rages, Martial points the couplet.",
@@ -5996,7 +5996,7 @@
    },
    "primary": {
     "work": "Horace, Satires; Juvenal, Satires 1, 3, 10; Martial, Epigrams (selection)",
-    "edition": "Horace trans. Christopher Smart (1767); Juvenal trans. G. G. Ramsay (Loeb, 1918); Martial trans. Walter C. A. Ker (Loeb, 1919-20) — all public domain and dated, with obscenity softened",
+    "edition": "Horace trans. Christopher Smart (prose translation, 1756; his verse version followed in 1767); Juvenal trans. G. G. Ramsay (Loeb, 1918); Martial trans. Walter C. A. Ker (Loeb, 1919-20) — all public domain and dated, with obscenity softened",
     "translator": "Christopher Smart; G. G. Ramsay; Walter C. A. Ker",
     "rights": "public-domain",
     "excerpt": null,
@@ -6012,16 +6012,16 @@
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
+         "locator": "Introduction: Roman satire (Freudenburg); ch. 10, “Satire as aristocratic play” (Habinek)"
         }
        ]
       },
       {
-       "text": "Horace wrote under Augustus with Maecenas as patron; indirection and self-deprecation suit a regime where open attack carried risk.",
+       "text": "Horace wrote the Satires in the 30s BCE with Maecenas as patron, before the title Augustus existed (27 BCE); indirection and self-deprecation suit a patronage world shaped by civil war and Octavian's rising power, not a settled Augustan regime.",
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
+         "locator": "ch. 2, “The restless companion: Horace, Satires 1 and 2” (Gowers)"
         }
        ]
       },
@@ -6030,7 +6030,11 @@
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
+         "locator": "ch. 4, “The poor man's feast: Juvenal” (Rimell)"
+        },
+        {
+         "sourceId": "primary-satire",
+         "locator": "Martial, Epigrams Book 1 (selection)"
         }
        ]
       }
@@ -6050,7 +6054,7 @@
        ]
       },
       {
-       "text": "Juvenal 3 piles fire, falling tiles, traffic, and crime into an urban catalogue. Exaggeration is the method: accumulation makes the city feel unlivable.",
+       "text": "Juvenal 3 puts its urban catalogue in the mouth of Umbricius (spelled Umbritius in Ramsay's translation), who is departing for Cumae: fire, falling tiles, traffic, and crime pile up until the city feels unlivable. Exaggeration is the method, and the speaker is a persona inside the poem, not simply Juvenal reporting.",
        "sourceRefs": [
         {
          "sourceId": "primary-satire",
@@ -6107,10 +6111,10 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Freudenberg reads Horace's walking, talking satire as performance of freedom and constraint under patronage.",
+       "text": "Freudenburg reads Horace's walking, talking satire as performance of freedom and constraint under patronage.",
        "sourceRefs": [
         {
-         "sourceId": "freudenberg",
+         "sourceId": "freudenburg",
          "locator": "introduction, on Horace's Satires, walking, talk, and patronage"
         }
        ]
@@ -6125,11 +6129,11 @@
        ]
       },
       {
-       "text": "Kirk Freudenberg's Companion frames Martial's obscenity and flattery as survival strategy, aesthetic play, and complicity with the patronage system he mocks, rather than settling for one motive.",
+       "text": "Martial's obscenity and flattery can be read together as survival strategy, aesthetic play, and complicity with the patronage system he mocks, rather than forcing one motive; that reading is a synthesis from the epigrams themselves, since the Cambridge Companion to Roman Satire, which covers verse satire and its reception, has no chapter on Martial.",
        "sourceRefs": [
         {
-         "sourceId": "companion-satire",
-         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
+         "sourceId": "primary-satire",
+         "locator": "Martial, Epigrams Book 1 (selection)"
         }
        ]
       }
@@ -6144,16 +6148,16 @@
        "sourceRefs": [
         {
          "sourceId": "companion-satire",
-         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
+         "locator": "Introduction: Roman satire (Freudenburg)"
         }
        ]
       },
       {
-       "text": "Public-domain translations bowdlerise obscenity and flatten wordplay. Formal and social claims need checking.",
+       "text": "The assigned public-domain translations — Smart's prose Horace, Ramsay's Juvenal, and Ker's Martial — bowdlerise obscenity and flatten wordplay. Formal and social claims need checking against the Latin or a modern translation.",
        "sourceRefs": [
         {
-         "sourceId": "companion-satire",
-         "locator": "editor's introduction and chapters on satire, patronage, and Martial"
+         "sourceId": "primary-satire",
+         "locator": "Smart's Horace (1756), Ramsay's Juvenal (1918), and Ker's Martial (1919-20) as assigned"
         }
        ]
       }
@@ -6185,9 +6189,9 @@
    },
    "sources": [
     {
-     "id": "freudenberg",
+     "id": "freudenburg",
      "title": "The Walking Muse",
-     "author": "Kirk Freudenberg",
+     "author": "Kirk Freudenburg",
      "publisher": "Princeton University Press",
      "kind": "academic-book"
     },
@@ -6201,15 +6205,15 @@
     {
      "id": "companion-satire",
      "title": "The Cambridge Companion to Roman Satire",
-     "author": "Kirk Freudenberg, ed.",
+     "author": "Kirk Freudenburg, ed.",
      "publisher": "Cambridge University Press",
      "kind": "academic-book"
     },
     {
      "id": "primary-satire",
-     "title": "Horace, Satires, trans. Christopher Smart; Juvenal, Satires, trans. G. G. Ramsay (1918); Martial, Epigrams, trans. Walter C. A. Ker (1919-20)",
+     "title": "Horace, Satires, trans. Christopher Smart (prose, 1756); Juvenal, Satires, trans. G. G. Ramsay (1918); Martial, Epigrams, trans. Walter C. A. Ker (1919-20)",
      "author": "Christopher Smart; G. G. Ramsay; Walter C. A. Ker, trans.",
-     "publisher": "Loeb Classical Library (public-domain editions)",
+     "publisher": "Smart's prose Horace (1756, public domain); Loeb Classical Library for Ramsay's Juvenal and Ker's Martial (public-domain editions)",
      "kind": "primary-text"
     }
    ],
@@ -6239,7 +6243,7 @@
     {
      "id": "AW13-C3",
      "front": "How does Juvenal criticise?",
-     "back": "Indignant accumulation and exaggeration of urban vice.",
+     "back": "Indignant accumulation and exaggeration of urban vice; in Satire 3 the complaint is Umbricius's.",
      "sourceRefs": [
       {
        "sourceId": "primary-satire",
@@ -6276,7 +6280,7 @@
      "sourceRefs": [
       {
        "sourceId": "companion-satire",
-       "locator": "editor's introduction and chapters on satire, patronage, and Martial"
+       "locator": "Introduction: Roman satire (Freudenburg); ch. 10, “Satire as aristocratic play” (Habinek)"
       }
      ]
     }
@@ -6286,9 +6290,9 @@
      "id": "AW13-Q1",
      "question": "Satire analysis should track:",
      "options": [
-      "Later translations alone",
+      "Later translations, editions, and commentaries alone",
       "Persona, target, and implied norm",
-      "Metre without any social context",
+      "Metre without social context, audience, or occasion",
       "The author's birthplace and family history"
      ],
      "correct": 1,
@@ -6304,7 +6308,7 @@
      "id": "AW13-Q2",
      "question": "Horace's satiric manner is typically:",
      "options": [
-      "Indignant catalogue without dialogue",
+      "Indignant catalogue-style denunciation",
       "Written in epigram couplets and elegiacs",
       "Silent and purely visual",
       "Conversational and self-mocking"
@@ -6320,9 +6324,9 @@
     },
     {
      "id": "AW13-Q3",
-     "question": "Juvenal Satire 3 laments:",
+     "question": "In Satire 3, Umbricius laments:",
      "options": [
-      "Dangers and miseries of city life",
+      "The dangers and miseries of city life",
       "A sea voyage to Alexandria",
       "The founding of Rome by Aeneas and his descendants",
       "A farmer's seasonal calendar"
@@ -6341,9 +6345,9 @@
      "question": "Martial's epigram works by:",
      "options": [
       "A setup, a turn, and a final sting",
-      "Long epic catalogue of heroes",
-      "Legal argument in prose",
-      "Choral song and dance"
+      "A long epic catalogue of heroes, kings, and battles",
+      "A legal argument in prose, statute, and precedent",
+      "A choral song and dance"
      ],
      "correct": 0,
      "explanation": "Brevity demands point.",
@@ -6379,14 +6383,14 @@
       "Poets avoided meeting their targets",
       "Readers ignored the jokes aimed directly at them",
       "Ridicule needs the excess it attacks as its material",
-      "Law required annual satires"
+      "Readers valued satire only as factual reportage"
      ],
      "correct": 2,
      "explanation": "Critique and pleasure coexist.",
      "sourceRefs": [
       {
        "sourceId": "companion-satire",
-       "locator": "editor's introduction and chapters on satire, patronage, and Martial"
+       "locator": "Introduction: Roman satire (Freudenburg)"
       }
      ]
     }
@@ -6782,7 +6786,7 @@
      "question": "Daphnis and Chloe centres on:",
      "options": [
       "A poet exiled from Rome",
-      "Foundling lovers learning desire and their identity",
+      "A foundling couple learning desire and identity",
       "A general conquering Persia",
       "A king investigating a murder in his own city"
      ],
@@ -6799,10 +6803,10 @@
      "id": "AW14-Q3",
      "question": "Trimalchio's dinner satirises:",
      "options": [
-      "Athletic victory at Olympia",
+      "Athletic victory at games, festivals, and contests",
       "Freedman wealth, taste, and pretension",
-      "Farming in Boeotia",
-      "Library scholarship in Alexandria"
+      "Farming in districts, villages, and estates",
+      "Library scholarship in capitals, courts, and schools"
      ],
      "correct": 1,
      "explanation": "Freedman display is the target.",
@@ -6820,7 +6824,7 @@
       "A court verdict that frees him from service",
       "A marriage arranged by his former hosts",
       "His own spell reversed by Fotis alone, unaided",
-      "Rescue and initiation through Isis"
+      "Rescue and initiation by Isis"
      ],
      "correct": 3,
      "explanation": "Religious rescue ends the ass tale.",
@@ -6835,9 +6839,9 @@
      "id": "AW14-Q5",
      "question": "Whitmarsh reads Greek novels through:",
      "options": [
-      "Pure escapism offered without historical context",
-      "Roman law of property",
-      "Stage design and masks",
+      "Pure escapism, romance, and adventure without context",
+      "Roman law of property, inheritance, and marriage",
+      "Stage design, masks, and performance",
       "Identity, travel, and cultural negotiation"
      ],
      "correct": 3,
