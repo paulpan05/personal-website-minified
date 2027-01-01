@@ -60,6 +60,25 @@ function unitTexts(unit: MathUnit): Array<{ label: string; text: string }> {
   unit.objectives.forEach((text, i) =>
     texts.push({ label: `objectives[${i}]`, text }),
   )
+  unit.lecture.shortOutline.forEach((text, i) =>
+    texts.push({ label: `lecture.shortOutline[${i}]`, text }),
+  )
+  unit.lecture.deepOutline.forEach((text, i) =>
+    texts.push({ label: `lecture.deepOutline[${i}]`, text }),
+  )
+  const refTexts = (
+    label: string,
+    refs: MathSourceRef[] | undefined,
+  ) => {
+    refs?.forEach((ref, i) => {
+      if (ref.synthesis) {
+        texts.push({ label: `${label}.sourceRefs[${i}].synthesis`, text: ref.synthesis })
+      }
+      if (ref.locator) {
+        texts.push({ label: `${label}.sourceRefs[${i}].locator`, text: ref.locator })
+      }
+    })
+  }
   unit.blocks.forEach((block, i) => {
     const at = `blocks[${i}]`
     if ('text' in block) texts.push({ label: `${at}.text`, text: block.text })
@@ -76,14 +95,67 @@ function unitTexts(unit: MathUnit): Array<{ label: string; text: string }> {
     }
     if (block.type === 'diagram') {
       texts.push({ label: `${at}.caption`, text: block.caption })
+      // Table headers/cells render through KaTeX; SVG labels
+      // (geometry names, tree/flow nodes) render as plain SVG
+      // text, so TeX delimiters there would reach the reader raw
+      // — the svg-label label lets the gate reject them.
+      const data = block.data as Record<string, unknown> | null
+      if (data && block.kind === 'table') {
+        ;(data.headers as string[] | undefined)?.forEach((text, j) =>
+          texts.push({ label: `${at}.headers[${j}]`, text }),
+        )
+        ;(data.rows as Array<Array<string | number>> | undefined)?.forEach(
+          (row, j) =>
+            row.forEach((cell, k) =>
+              texts.push({ label: `${at}.rows[${j}][${k}]`, text: String(cell) }),
+            ),
+        )
+      } else if (data && block.kind === 'plot') {
+        ;(
+          data.annotations as
+            | Array<{ label?: string }>
+            | undefined
+        )?.forEach((annotation) => {
+          if (annotation.label) {
+            texts.push({ label: `${at}.svg-label`, text: annotation.label })
+          }
+        })
+      } else if (data && block.kind === 'geometry') {
+        Object.keys((data.points as Record<string, unknown>) ?? {}).forEach(
+          (name) => texts.push({ label: `${at}.svg-label`, text: name }),
+        )
+      } else if (data && block.kind === 'flow') {
+        ;(data.nodes as string[] | undefined)?.forEach((text) =>
+          texts.push({ label: `${at}.svg-label`, text }),
+        )
+      } else if (data && block.kind === 'tree') {
+        const walk = (node: unknown) => {
+          if (typeof node === 'string') {
+            texts.push({ label: `${at}.svg-label`, text: node })
+            return
+          }
+          if (node && typeof node === 'object') {
+            const record = node as Record<string, unknown>
+            const label = record.root ?? record.label
+            if (typeof label === 'string') {
+              texts.push({ label: `${at}.svg-label`, text: label })
+            }
+            ;(record.children as unknown[] | undefined)?.forEach(walk)
+          }
+        }
+        walk(data)
+      }
     }
     if (block.type === 'code') {
       texts.push({ label: `${at}.caption`, text: block.caption })
+      texts.push({ label: `${at}.language`, text: block.language })
     }
+    if ('sourceRefs' in block) refTexts(at, block.sourceRefs)
   })
   unit.cards.forEach((card, i) => {
     texts.push({ label: `cards[${i}].front`, text: card.front })
     texts.push({ label: `cards[${i}].back`, text: card.back })
+    refTexts(`cards[${i}]`, card.sourceRefs)
   })
   unit.quiz.forEach((item, i) => {
     texts.push({ label: `quiz[${i}].q`, text: item.q })
@@ -91,6 +163,7 @@ function unitTexts(unit: MathUnit): Array<{ label: string; text: string }> {
       texts.push({ label: `quiz[${i}].options[${j}]`, text }),
     )
     texts.push({ label: `quiz[${i}].explanation`, text: item.explanation })
+    refTexts(`quiz[${i}]`, item.sourceRefs)
   })
   unit.practice.forEach((item, i) => {
     texts.push({ label: `practice[${i}].prompt`, text: item.prompt })
@@ -98,6 +171,7 @@ function unitTexts(unit: MathUnit): Array<{ label: string; text: string }> {
       texts.push({ label: `practice[${i}].rubric[${j}]`, text }),
     )
     texts.push({ label: `practice[${i}].solution`, text: item.solution })
+    refTexts(`practice[${i}]`, item.sourceRefs)
   })
   return texts
 }
@@ -113,6 +187,32 @@ export function mathContentErrors(sections: MathSection[]): string[] {
     }
   }
   for (const section of sections) {
+    // Section chrome (hub cards, section header, metadata) renders
+    // through KaTeX like unit text; gate it the same way.
+    const sectionTexts = [
+      { label: 'title', text: section.title },
+      { label: 'tagline', text: section.tagline },
+      { label: 'overview', text: section.overview },
+      ...section.sources.flatMap((source) => [
+        { label: `sources.${source.id}.title`, text: source.title },
+        { label: `sources.${source.id}.author`, text: source.author },
+        { label: `sources.${source.id}.publisher`, text: source.publisher },
+      ]),
+    ]
+    for (const { label, text } of sectionTexts) {
+      if (MATH_ABSENCE_PATTERN.test(text)) {
+        errors.push(`${section.id} ${label}: banned disclosure wording`)
+      }
+      try {
+        for (const formula of formulasIn(text)) {
+          renderTex(formula.tex, formula.display)
+        }
+      } catch (e) {
+        errors.push(
+          `${section.id} ${label}: KaTeX strict failed: ${e instanceof Error ? e.message : e}`,
+        )
+      }
+    }
     const sourceIds = new Set(section.sources.map((s) => s.id))
     if (sourceIds.size !== section.sources.length) {
       errors.push(`${section.id}: duplicate source id`)
@@ -196,6 +296,11 @@ export function mathContentErrors(sections: MathSection[]): string[] {
       })
       // KaTeX strict over every formula + absence wording.
       for (const { label, text } of unitTexts(unit)) {
+        if (label.endsWith('.svg-label') && text.includes('$')) {
+          errors.push(
+            `${at} ${label}: TeX delimiters in SVG label "${text}" would render raw`,
+          )
+        }
         if (MATH_ABSENCE_PATTERN.test(text)) {
           errors.push(`${at} ${label}: banned disclosure wording`)
         }
@@ -267,5 +372,32 @@ export function quizCueingErrors(sections: MathSection[]): string[] {
       )
     }
   })
+  return errors
+}
+
+/**
+ * Visible-raw-TeX gate over rendered HTML: after removing script/
+ * style payloads (RSC flight data carries source strings), code
+ * blocks (literal $ is correct there), and KaTeX MathML
+ * annotations (the TeX source, not visible), any remaining
+ * $...$ in visible text is raw TeX that skipped the renderer.
+ */
+export function visibleRawTexErrors(html: string): string[] {
+  const visible = html
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<pre[\s\S]*?<\/pre>/gi, ' ')
+    .replace(/<code[\s\S]*?<\/code>/gi, ' ')
+    .replace(/<annotation[\s\S]*?<\/annotation>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replaceAll('&amp;', '&')
+    .replaceAll('&lt;', '<')
+    .replaceAll('&gt;', '>')
+    .replaceAll('&quot;', '"')
+    .replaceAll('&#x27;', "'")
+  const errors: string[] = []
+  for (const match of visible.matchAll(/\$[^$\n]{1,120}\$/g)) {
+    errors.push(`visible raw TeX: ${match[0]}`)
+  }
   return errors
 }

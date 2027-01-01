@@ -193,6 +193,14 @@
   margin: 1.5rem 0 0.5rem;
 }
 
+// Block titles carry math; the eyebrow's uppercase transform
+// must not rewrite variables (x -> X) inside KaTeX.
+.math-block-title,
+.math-eyebrow .katex {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
 .math-proof {
   margin-top: 0.5rem;
 
@@ -223,16 +231,20 @@
   -webkit-overflow-scrolling: touch;
 }
 
+// Diagrams keep a minimum rendered width and scroll inside
+// .math-diagram-scroll at phone widths instead of shrinking:
+// a 720-unit viewBox at 320px made 13px labels ~5.8px. At the
+// 560px floor with 16px labels, effective label size is ~12px.
 .math-svg {
   display: block;
   width: 100%;
   height: auto;
-  min-width: 320px;
+  min-width: 560px;
   color: $text;
 }
 
 .math-svg-wide {
-  min-width: 560px;
+  min-width: 720px;
 }
 
 .math-svg-grid {
@@ -273,7 +285,13 @@
 .math-svg-label {
   fill: $text;
   font-family: $font-meta;
-  font-size: 13px;
+  font-size: 16px;
+}
+
+.math-open-circle {
+  fill: $surface;
+  stroke: $amber;
+  stroke-width: 2.5;
 }
 
 .math-table {
@@ -397,4 +415,40 @@
 
 .math-lecture video {
   max-width: 100%;
+}
+
+// Model solutions: prose paragraphs plus real code blocks with
+// indentation preserved; code scrolls inside its own box.
+.math-solution {
+  p {
+    margin: 0.35rem 0;
+    max-width: 72ch;
+  }
+
+  ul,
+  ol {
+    margin: 0.35rem 0;
+    padding-left: 1.25rem;
+  }
+
+  code {
+    font-family: $font-meta;
+    font-size: 0.875em;
+  }
+}
+
+.math-solution-code {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $surface2;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+
+  pre {
+    overflow-x: auto;
+    margin: 0.25rem 0 0;
+    font-family: $font-meta;
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
 }

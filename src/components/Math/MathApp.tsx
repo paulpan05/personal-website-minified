@@ -5,10 +5,16 @@ import {
   MATH_SECTIONS,
   findMathUnitAnywhere,
   mathCounts,
+  mathPathPrerequisiteSections,
   mathPathSections,
   nextMathUnit,
 } from '@/lib/math/registry'
-import { renderMathText } from '@/lib/math/render-math'
+import {
+  firstSentence,
+  plainMathText,
+  renderMathText,
+  renderRichText,
+} from '@/lib/math/render-math'
 import type { MathSection, MathSourceRef, MathUnit } from '@/lib/math/types'
 import { MathDiagram } from './MathDiagram'
 import {
@@ -28,10 +34,53 @@ import { MathLecture } from './MathLecture'
  * derive from the registry, never hardcoded.
  */
 
-function MathText({ text, as: Tag = 'p' }: { text: string; as?: 'p' | 'span' | 'li' }) {
+function MathText({
+  text,
+  as: Tag = 'p',
+  className,
+}: {
+  text: string
+  as?: 'p' | 'span' | 'li' | 'h1' | 'h2' | 'h3'
+  className?: string
+}) {
   return (
-    <Tag dangerouslySetInnerHTML={{ __html: renderMathText(text) }} />
+    <Tag
+      className={className}
+      dangerouslySetInnerHTML={{ __html: renderMathText(text) }}
+    />
   )
+}
+
+/** Inline KaTeX text for use inside links/headings/meta lines. */
+function MathInline({ text }: { text: string }) {
+  return (
+    <span dangerouslySetInnerHTML={{ __html: renderMathText(text) }} />
+  )
+}
+
+/**
+ * Reader-facing form of a unit's code note: the internal
+ * "Code note:" / "n/a:" / "Python exercise:" prefixes become a
+ * plain label, and the note itself typesets like other text.
+ */
+export function codeNoteDisplay(codeNote: string): {
+  label: string
+  text: string
+} {
+  const trimmed = codeNote.trim()
+  if (/^n\/a:\s*/i.test(trimmed)) {
+    return {
+      label: 'No code exercise',
+      text: trimmed.replace(/^n\/a:\s*/i, ''),
+    }
+  }
+  if (/^python exercise[^:]*:\s*/i.test(trimmed)) {
+    return {
+      label: 'Code exercise',
+      text: trimmed.replace(/^python exercise[^:]*:\s*/i, ''),
+    }
+  }
+  return { label: 'Code exercise', text: trimmed }
 }
 
 export function mathSourceLabel(
@@ -88,10 +137,11 @@ export function MathHub({ basePath }: { basePath: string }) {
           {MATH_GLOBAL_PATHS.map((path) => {
             const sections = mathPathSections(path)
             const pathCounts = mathCounts(sections)
+            const prerequisiteSections = mathPathPrerequisiteSections(path)
             return (
               <article key={path.id} className="math-card">
-                <h3>{path.label}</h3>
-                <p>{path.blurb}</p>
+                <MathText text={path.label} as="h3" />
+                <MathText text={path.blurb} />
                 <p className="math-meta">
                   {sections.length} section{sections.length === 1 ? '' : 's'} ·{' '}
                   {pathCounts.units} units ·{' '}
@@ -102,11 +152,25 @@ export function MathHub({ basePath }: { basePath: string }) {
                   {sections.map((section) => (
                     <li key={section.id}>
                       <Link href={`${basePath}/${section.id}`}>
-                        {section.title}
+                        <MathInline text={section.title} />
                       </Link>
                     </li>
                   ))}
                 </ol>
+                {prerequisiteSections.length ? (
+                  <p className="math-meta">
+                    Draws on earlier units in{' '}
+                    {prerequisiteSections.map((section, i) => (
+                      <span key={section.id}>
+                        {i > 0 ? ', ' : ''}
+                        <Link href={`${basePath}/${section.id}`}>
+                          <MathInline text={section.title} />
+                        </Link>
+                      </span>
+                    ))}
+                    {' '}— work those first if they are new.
+                  </p>
+                ) : null}
               </article>
             )
           })}
@@ -122,9 +186,11 @@ export function MathHub({ basePath }: { basePath: string }) {
               <article key={section.id} className="math-card">
                 <p className="math-eyebrow">Section {section.number}</p>
                 <h3>
-                  <Link href={`${basePath}/${section.id}`}>{section.title}</Link>
+                  <Link href={`${basePath}/${section.id}`}>
+                    <MathInline text={section.title} />
+                  </Link>
                 </h3>
-                <p>{section.tagline}</p>
+                <MathText text={section.tagline} />
                 <p className="math-meta">
                   {sectionCounts.units} units ({sectionCounts.acceleratedUnits}{' '}
                   accelerated) · {section.normalWeeks} weeks normal /{' '}
@@ -154,8 +220,8 @@ export function MathSectionPage({
       </p>
       <header className="math-header">
         <p className="math-eyebrow">Section {section.number}</p>
-        <h1>{section.title}</h1>
-        <p>{section.overview}</p>
+        <MathText text={section.title} as="h1" />
+        <MathText text={section.overview} />
         <p className="math-meta">
           Normal plan: {section.normalWeeks} weeks, all {counts.units} units ·{' '}
           Accelerated plan: {section.acceleratedWeeks} weeks,{' '}
@@ -172,20 +238,26 @@ export function MathSectionPage({
             </p>
             <h2>
               <Link href={`${basePath}/${section.id}/${unit.id}`}>
-                {unit.title}
+                <MathInline text={unit.title} />
               </Link>
             </h2>
-            <p>{unit.entry.split('. ')[0]}.</p>
+            <MathText text={firstSentence(unit.entry)} />
             <p className="math-meta">
               {unit.cards.length} cards · {unit.quiz.length} quiz ·{' '}
               {unit.practice.length} practice
-              {unit.prereqs.length
-                ? ` · after ${unit.prereqs
-                    .map(
-                      (id) => findMathUnitAnywhere(id)?.unit.title ?? id,
-                    )
-                    .join(', ')}`
-                : ''}
+              {unit.prereqs.length ? (
+                <>
+                  {' '}· after{' '}
+                  {unit.prereqs.map((id, i) => (
+                    <span key={id}>
+                      {i > 0 ? ', ' : ''}
+                      <MathInline
+                        text={findMathUnitAnywhere(id)?.unit.title ?? id}
+                      />
+                    </span>
+                  ))}
+                </>
+              ) : null}
             </p>
           </li>
         ))}
@@ -195,7 +267,11 @@ export function MathSectionPage({
         <ul className="math-sources">
           {section.sources.map((source) => (
             <li key={source.id}>
-              <cite>{source.title}</cite> — {source.author} ({source.publisher})
+              <cite>
+                <MathInline text={source.title} />
+              </cite>{' '}
+              — <MathInline text={source.author} /> (
+              <MathInline text={source.publisher} />)
             </li>
           ))}
         </ul>
@@ -213,13 +289,16 @@ function BlockView({
 }) {
   switch (block.type) {
     case 'heading':
-      return <h3 className="math-block-heading">{block.text}</h3>
+      return <MathText text={block.text} as="h3" className="math-block-heading" />
     case 'para':
       return (
         <div>
           <MathText text={block.text} />
           {block.sourceRefs?.length ? (
-            <p className="math-meta">{mathSourceLabel(section, block.sourceRefs)}</p>
+            <MathText
+              text={mathSourceLabel(section, block.sourceRefs)}
+              className="math-meta"
+            />
           ) : null}
         </div>
       )
@@ -231,7 +310,10 @@ function BlockView({
       return (
         <section className={`math-block math-block-${block.type}`}>
           <p className="math-eyebrow">
-            {block.type} · {block.title}
+            {block.type} ·{' '}
+            <span className="math-block-title">
+              <MathInline text={block.title} />
+            </span>
           </p>
           <MathText text={block.text} />
           {block.type === 'theorem' && block.proof ? (
@@ -241,7 +323,10 @@ function BlockView({
             </details>
           ) : null}
           {block.sourceRefs?.length ? (
-            <p className="math-meta">{mathSourceLabel(section, block.sourceRefs)}</p>
+            <MathText
+              text={mathSourceLabel(section, block.sourceRefs)}
+              className="math-meta"
+            />
           ) : null}
         </section>
       )
@@ -283,14 +368,16 @@ export function MathUnitPage({
   return (
     <main className="math-page">
       <p className="math-back">
-        <Link href={`${basePath}/${section.id}`}>← {section.title}</Link>
+        <Link href={`${basePath}/${section.id}`}>
+          ← <MathInline text={section.title} />
+        </Link>
       </p>
       <header className="math-header">
         <p className="math-eyebrow">
-          {section.title} · {unit.minutes} min
+          <MathInline text={section.title} /> · {unit.minutes} min
           {unit.accelerated ? ' · Accelerated core' : ''}
         </p>
-        <h1>{unit.title}</h1>
+        <MathText text={unit.title} as="h1" />
         <MathText text={unit.entry} />
         <MathUnitStatus unitId={unit.id} />
       </header>
@@ -305,7 +392,7 @@ export function MathUnitPage({
                 <li key={id}>
                   {loc ? (
                     <Link href={`${basePath}/${loc.section.id}/${loc.unit.id}`}>
-                      {loc.unit.title}
+                      <MathInline text={loc.unit.title} />
                     </Link>
                   ) : (
                     id
@@ -326,14 +413,25 @@ export function MathUnitPage({
         </ul>
       </section>
 
-      <MathLecture sectionId={section.id} unitId={unit.id} title={unit.title} />
+      <MathLecture
+        sectionId={section.id}
+        unitId={unit.id}
+        title={plainMathText(unit.title)}
+      />
 
       <section aria-labelledby="math-study" className="math-study">
         <h2 id="math-study">Study</h2>
         {unit.blocks.map((block, i) => (
           <BlockView key={i} section={section} block={block} />
         ))}
-        <p className="math-meta">Code note: {unit.codeNote}</p>
+        {(() => {
+          const note = codeNoteDisplay(unit.codeNote)
+          return (
+            <p className="math-meta">
+              {note.label}: <MathInline text={note.text} />
+            </p>
+          )
+        })()}
       </section>
 
       <section aria-labelledby="math-cards">
@@ -343,7 +441,7 @@ export function MathUnitPage({
           cards={unit.cards.map((card) => ({
             frontHtml: renderMathText(card.front),
             backHtml: renderMathText(card.back),
-            sourceLabel: mathSourceLabel(section, card.sourceRefs),
+            sourceHtml: renderMathText(mathSourceLabel(section, card.sourceRefs)),
           }))}
         />
       </section>
@@ -358,7 +456,7 @@ export function MathUnitPage({
             optionsHtml: item.options.map((o) => renderMathText(o)),
             answer: item.answer,
             explanationHtml: renderMathText(item.explanation),
-            sourceLabel: mathSourceLabel(section, item.sourceRefs),
+            sourceHtml: renderMathText(mathSourceLabel(section, item.sourceRefs)),
           }))}
         />
       </section>
@@ -371,8 +469,8 @@ export function MathUnitPage({
             kind: item.kind,
             promptHtml: renderMathText(item.prompt),
             rubricHtml: item.rubric.map((r) => renderMathText(r)),
-            solutionHtml: renderMathText(item.solution),
-            sourceLabel: mathSourceLabel(section, item.sourceRefs),
+            solutionHtml: renderRichText(item.solution),
+            sourceHtml: renderMathText(mathSourceLabel(section, item.sourceRefs)),
           }))}
         />
       </section>
@@ -382,7 +480,11 @@ export function MathUnitPage({
         <ul className="math-sources">
           {section.sources.map((source) => (
             <li key={source.id}>
-              <cite>{source.title}</cite> — {source.author} ({source.publisher})
+              <cite>
+                <MathInline text={source.title} />
+              </cite>{' '}
+              — <MathInline text={source.author} /> (
+              <MathInline text={source.publisher} />)
             </li>
           ))}
         </ul>
@@ -392,9 +494,11 @@ export function MathUnitPage({
         <p className="math-next">
           Next:{' '}
           <Link href={`${basePath}/${next.section.id}/${next.unit.id}`}>
-            {next.unit.title}
+            <MathInline text={next.unit.title} />
           </Link>{' '}
-          <span className="math-meta">({next.section.title})</span>
+          <span className="math-meta">
+            (<MathInline text={next.section.title} />)
+          </span>
         </p>
       ) : null}
     </main>

@@ -36,6 +36,13 @@
    "author": "Massachusetts Institute of Technology",
    "kind": "university-course",
    "publisher": "MIT OpenCourseWare"
+  },
+  {
+   "id": "mit-es-1803",
+   "title": "Differential Equations (ES.1803)",
+   "author": "Massachusetts Institute of Technology",
+   "kind": "university-course",
+   "publisher": "MIT OpenCourseWare"
   }
  ],
  "units": [
@@ -108,7 +115,7 @@
     },
     {
      "type": "para",
-     "text": "Odd powers of sine or cosine let you peel off one factor to become the differential of the other. For roots, match the form to a triangle identity: $\\sqrt{a^2-x^2}$ suggests $x=a\\sin\\theta$, $\\sqrt{a^2+x^2}$ suggests $x=a\\tan\\theta$, and $\\sqrt{x^2-a^2}$ suggests $x=a\\sec\\theta$. In a definite integral, convert the limits to the new variable instead of converting back.",
+     "text": "Odd powers of sine or cosine let you peel off one factor to become the differential of the other. For roots, match the form to a triangle identity: $\\sqrt{a^2-x^2}$ suggests $x=a\\sin\\theta$, $\\sqrt{a^2+x^2}$ suggests $x=a\\tan\\theta$, and $\\sqrt{x^2-a^2}$ suggests $x=a\\sec\\theta$. The needed derivative identities are $(\\tan\\theta)'=\\sec^2\\theta$ and $(\\sec\\theta)'=\\sec\\theta\\tan\\theta$. Removing the square root needs a sign restriction on $\\theta$ (take $a>0$): with $x=a\\sin\\theta$ and $\\theta\\in[-\\pi/2,\\pi/2]$, $\\sqrt{a^2-x^2}=a\\cos\\theta$ since $\\cos\\theta\\ge0$ there; with $x=a\\tan\\theta$ and $\\theta\\in(-\\pi/2,\\pi/2)$, $\\sqrt{a^2+x^2}=a\\sec\\theta$ since $\\sec\\theta>0$ there; with $x=a\\sec\\theta$, $\\sqrt{x^2-a^2}=a|\\tan\\theta|$, and the sign of $\\tan\\theta$ on the chosen branch (for instance $\\theta\\in[0,\\pi/2)$ when $x\\ge a$) decides whether the absolute value can be dropped. In a definite integral, convert the limits to the new variable instead of converting back.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -145,7 +152,7 @@
     {
      "type": "example",
      "title": "Repeated parts, tangent and secant substitutions",
-     "text": "Repeated parts: $\\int_0^1x^2e^x\\,dx$ with $u=x^2$, $dv=e^xdx$ gives $[x^2e^x]_0^1-\\int_0^1 2xe^x\\,dx=e-2\\cdot1=e-2\\approx0.718$, using $\\int_0^1xe^x\\,dx=1$ from the earlier example; each application lowers the polynomial degree. Tangent substitution: in $\\int_0^1\\frac{dx}{(1+x^2)^{3/2}}$ take $x=\\tan\\theta$, so $dx=\\sec^2\\theta\\,d\\theta$ and $(1+x^2)^{3/2}=\\sec^3\\theta$; the limits become $0$ to $\\pi/4$ and the integral is $\\int_0^{\\pi/4}\\cos\\theta\\,d\\theta=\\sin(\\pi/4)=1/\\sqrt{2}\\approx0.707$. Secant substitution: in $\\int_{\\sqrt{2}}^{2}\\frac{dx}{x\\sqrt{x^2-1}}$ take $x=\\sec\\theta$ for $\\theta$ in $[\\pi/4,\\pi/3]$, so $dx=\\sec\\theta\\tan\\theta\\,d\\theta$ and $\\sqrt{x^2-1}=\\tan\\theta$; the integrand collapses to $d\\theta$ and the value is $\\pi/3-\\pi/4=\\pi/12\\approx0.262$. Tabular bookkeeping organizes repeated parts when one factor is a polynomial: list successive derivatives of $x^2$ ($x^2$, $2x$, $2$, $0$) beside successive integrals of $e^x$ (each $e^x$), pair them diagonally with alternating signs $+,-,+$, and add: $x^2e^x-2xe^x+2e^x=e^x(x^2-2x+2)$, whose value from $0$ to $1$ is $e-2$, as above.",
+     "text": "Repeated parts: $\\int_0^1x^2e^x\\,dx$ with $u=x^2$, $dv=e^xdx$ gives $[x^2e^x]_0^1-\\int_0^1 2xe^x\\,dx=e-2\\cdot1=e-2\\approx0.718$, using $\\int_0^1xe^x\\,dx=1$ from the earlier example; each application lowers the polynomial degree. Tangent substitution: in $\\int_0^1\\frac{dx}{(1+x^2)^{3/2}}$ take $x=\\tan\\theta$, so $dx=\\sec^2\\theta\\,d\\theta$ (using $(\\tan\\theta)'=\\sec^2\\theta$) and $(1+x^2)^{3/2}=\\sec^3\\theta$, with no absolute value needed because $\\sec\\theta>0$ for $\\theta$ between the limits $0$ and $\\pi/4$; the limits become $0$ to $\\pi/4$ and the integral is $\\int_0^{\\pi/4}\\cos\\theta\\,d\\theta=\\sin(\\pi/4)=1/\\sqrt{2}\\approx0.707$. Secant substitution: in $\\int_{\\sqrt{2}}^{2}\\frac{dx}{x\\sqrt{x^2-1}}$ take $x=\\sec\\theta$ for $\\theta$ in $[\\pi/4,\\pi/3]$, so $dx=\\sec\\theta\\tan\\theta\\,d\\theta$ (using $(\\sec\\theta)'=\\sec\\theta\\tan\\theta$) and $\\sqrt{x^2-1}=\\tan\\theta$, the absolute value being droppable because $\\tan\\theta\\ge0$ on $[\\pi/4,\\pi/3]$; the integrand collapses to $d\\theta$ and the value is $\\pi/3-\\pi/4=\\pi/12\\approx0.262$. Tabular bookkeeping organizes repeated parts when one factor is a polynomial: list successive derivatives of $x^2$ ($x^2$, $2x$, $2$, $0$) beside successive integrals of $e^x$ (each $e^x$), pair them diagonally with alternating signs $+,-,+$, and add: $x^2e^x-2xe^x+2e^x=e^x(x^2-2x+2)$, whose value from $0$ to $1$ is $e-2$, as above.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -164,7 +171,7 @@
     {
      "type": "definition",
      "title": "Partial fraction decomposition",
-     "text": "A proper rational function (numerator degree below denominator degree) with a factored denominator can be written as a sum of simpler fractions: one term $A/(x-r)$ for each distinct linear factor, terms with increasing powers for repeated factors, and $(Ax+B)/(x^2+px+q)$ for each irreducible quadratic factor. If the fraction is improper, divide first.",
+     "text": "A proper rational function (numerator degree below denominator degree) with a factored denominator can be written as a sum of simpler fractions. For a linear factor $(x-r)$ occurring with multiplicity $m$, include one term $A_j/(x-r)^j$ for every power $j=1,\\ldots,m$. For an irreducible quadratic factor $(x^2+px+q)$ occurring with multiplicity $m$, include one term $(A_jx+B_j)/(x^2+px+q)^j$ for every power $j=1,\\ldots,m$ — every intermediate power is needed, not just the highest. If the fraction is improper, divide first. Repeated-factor example: $\\frac{x^2+2}{(x^2+1)^2}$ needs both powers of the repeated irreducible quadratic, $\\frac{x^2+2}{(x^2+1)^2}=\\frac{Ax+B}{x^2+1}+\\frac{Cx+D}{(x^2+1)^2}$, and matching coefficients gives $A=C=0$, $B=D=1$, i.e. $\\frac{x^2+2}{(x^2+1)^2}=\\frac{1}{x^2+1}+\\frac{1}{(x^2+1)^2}$, as recombining over the common denominator $(x^2+1)^2$ confirms: $(x^2+1)+1=x^2+2$.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -412,7 +419,7 @@
       "$\\int e^{-x^2}dx$"
      ],
      "answer": 3,
-     "explanation": "The missing factor of $x$ is exactly what substitution would need.",
+     "explanation": "This is a known theorem of integration in elementary terms (Liouville's theory), beyond the techniques taught here: $e^{-x^2}$ has no elementary antiderivative. The missing factor of $x$ only explains why the substitution that works for $xe^{-x^2}$ fails here; by itself it does not prove non-elementarity.",
      "sourceRefs": [
       {
        "source": "spivak-calculus",
@@ -491,7 +498,7 @@
      "Three root forms, three substitutions",
      "Converting limits in definite integrals",
      "Partial fractions: distinct linear factors",
-     "Repeated factors and irreducible quadratics",
+     "Repeated linear and irreducible quadratic factors, with every power",
      "Improper fractions and long division",
      "Integrals with no elementary answer",
      "A decision procedure and verification habit"
@@ -577,7 +584,7 @@
      "type": "theorem",
      "title": "Comparison test",
      "text": "Suppose $f$ and $g$ are integrable on every finite interval $[a,b]$. If $0\\le f(x)\\le g(x)$ for all sufficiently large $x$ and $\\int_a^{\\infty}g$ converges, then $\\int_a^{\\infty}f$ converges; an inequality that only holds for large $x$ is enough because integrability on $[a,b]$ already controls the initial segment. If instead $0\\le g(x)\\le f(x)$ for all sufficiently large $x$ and $\\int_a^{\\infty}g$ diverges, then $\\int_a^{\\infty}f$ diverges. The same statements hold at a finite singularity. Limit comparison version: if $f,g>0$ eventually, both are integrable on every $[a,b]$, and $\\lim_{x\\to\\infty}f(x)/g(x)=L$ with $0<L<\\infty$, then $\\int_a^{\\infty}f$ and $\\int_a^{\\infty}g$ converge or diverge together.",
-     "proof": "Partial integrals of $f$ are increasing and bounded above by the total for $g$, so they converge; the divergence statement is the contrapositive direction with inequalities reversed.",
+     "proof": "Comparison: choose $A$ large enough that $0\\le f(x)\\le g(x)$ holds for all $x\\ge A$; the comparison is only assumed eventually, so it cannot be applied on the whole interval $[a,\\infty)$. For $b>A$, the partial tail integral $\\int_A^b f$ is increasing in $b$ and bounded above by $\\int_A^b g\\le\\int_A^{\\infty}g$, which is finite since $\\int_a^{\\infty}g$ converges and $g$ is integrable on $[a,A]$. Hence the tail $\\int_A^{\\infty}f$ converges, and adding the finite initial piece $\\int_a^A f$ (finite by the finite-interval integrability hypothesis) gives convergence of $\\int_a^{\\infty}f$. The divergence direction is the same argument with the inequalities reversed: partial tail integrals of $f$ dominate those of $g$, which grow without bound. Limit comparison: since $f/g\\to L$ with $0<L<\\infty$, eventually $\\frac{L}{2}\\le f(x)/g(x)\\le 2L$, i.e. $\\frac{L}{2}g(x)\\le f(x)\\le 2Lg(x)$; applying the comparison statement in both directions (constant multiples do not affect convergence) shows the two integrals converge or diverge together.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -688,7 +695,7 @@
     },
     {
      "front": "Comparison test, convergence direction?",
-     "back": "If $0\\le f\\le g$ and $\\int g$ converges, so does $\\int f$.",
+     "back": "If $f$ and $g$ are integrable on every finite interval $[a,b]$, $0\\le f\\le g$ for all sufficiently large $x$, and $\\int_a^{\\infty} g$ converges, then $\\int_a^{\\infty} f$ converges. The finite-interval integrability is essential: without it $f$ may have no proper integral on any initial segment.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -811,7 +818,7 @@
      ]
     },
     {
-     "q": "If $0\\le f\\le g$ on $[1,\\infty)$ and $\\int_1^{\\infty}f$ diverges, then $\\int_1^{\\infty}g$",
+     "q": "If $f$ and $g$ are integrable on every finite interval $[1,b]$, $0\\le f\\le g$ on $[1,\\infty)$, and $\\int_1^{\\infty}f$ diverges, then $\\int_1^{\\infty}g$",
      "options": [
       "converges",
       "cannot be decided",
@@ -819,7 +826,7 @@
       "diverges"
      ],
      "answer": 3,
-     "explanation": "A larger nonnegative integrand accumulates at least as much area.",
+     "explanation": "For every $b$, $\\int_1^b g\\ge\\int_1^b f$, and the right side grows without bound as $b\\to\\infty$, so $\\int_1^{\\infty}g$ diverges: a larger nonnegative integrand accumulates at least as much area.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -865,8 +872,8 @@
      "kind": "computation",
      "prompt": "Decide convergence of $\\int_1^{\\infty}\\frac{x+1}{x^3+2}\\,dx$, justifying the comparison.",
      "rubric": [
-      "Bounds or limit-compares with $1/x^2$",
-      "Inequality direction correct for large $x$",
+      "Either bounds the integrand against a multiple of $1/x^2$ for large $x$, or limit-compares with $1/x^2$ obtaining a positive finite ratio limit",
+      "Justification is valid for the route chosen: correct inequality direction for a direct comparison, or a correctly computed positive finite limit for limit comparison",
       "Conclusion: converges"
      ],
      "solution": "For $x\\ge1$, $0\\le\\frac{x+1}{x^3+2}\\le\\frac{2x}{x^3}=\\frac{2}{x^2}$, and $\\int_1^{\\infty}2x^{-2}dx$ converges, so the given integral converges by comparison.",
@@ -991,7 +998,7 @@
      "type": "theorem",
      "title": "Integral and comparison tests",
      "text": "If $f$ is continuous, positive, and decreasing on $[1,\\infty)$ with $f(n)=a_n$, then $\\sum a_n$ and $\\int_1^{\\infty}f(x)\\,dx$ converge or diverge together. Consequently $\\sum n^{-p}$ converges exactly when $p>1$. If $0\\le a_n\\le b_n$ eventually and $\\sum b_n$ converges, then $\\sum a_n$ converges; in the divergence direction, if $0\\le b_n\\le a_n$ eventually and $\\sum b_n$ diverges, then $\\sum a_n$ diverges. Limit comparison: if $a_n,b_n>0$ eventually and $a_n/b_n$ tends to a positive finite limit, then $\\sum a_n$ and $\\sum b_n$ give the same verdict — the eventual positivity is essential, since without it cancellation can make one series converge and the other diverge despite a ratio limit of $1$.",
-     "proof": "Rectangles of width $1$ and heights $a_n$ trap the area under $f$ between consecutive partial sums, so boundedness of one side gives boundedness of the other. The comparison statements follow from boundedness of partial sums.",
+     "proof": "Since $f$ is decreasing, on each interval $[n,n+1]$ we have $f(n+1)\\le f(x)\\le f(n)$, and integrating over that unit interval gives $f(n+1)\\le\\int_n^{n+1}f(x)\\,dx\\le f(n)$. Summing for $n=1,\\ldots,N$ yields $\\sum_{n=2}^{N+1}f(n)\\le\\int_1^{N+1}f(x)\\,dx\\le\\sum_{n=1}^{N}f(n)$, i.e. $S_{N+1}-f(1)\\le\\int_1^{N+1}f\\le S_N$ where $S_N$ is the $N$th partial sum. Both sides are increasing in $N$ (all terms and $f$ are positive), so the partial sums are bounded exactly when the partial integrals are, which is the claimed equivalence. For the $p$-series: if $p>0$, $f(x)=x^{-p}$ is continuous, positive, and decreasing, and $\\int_1^{\\infty}x^{-p}dx$ converges exactly when $p>1$; if $p\\le0$, the terms $n^{-p}$ do not tend to $0$, so the series diverges by the divergence test (the integral test's decreasing hypothesis fails there). Together, $\\sum n^{-p}$ converges exactly when $p>1$. The comparison statements follow from boundedness of partial sums of nonnegative terms, and limit comparison from bounding $a_n/b_n$ between positive constants eventually.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -1149,7 +1156,7 @@
     },
     {
      "front": "Alternating series error bound?",
-     "back": "At most the absolute value of the first omitted term.",
+     "back": "For an alternating series whose term magnitudes $b_n$ decrease to $0$, the error after $N$ terms is at most the absolute value of the first omitted term, $b_{N+1}$. The decreasing-to-zero hypotheses are essential; the bound does not apply to arbitrary alternating series.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -1275,7 +1282,7 @@
      ]
     },
     {
-     "q": "The alternating series estimate, using 9 terms of $\\sum(-1)^{n+1}/n$, bounds the error by",
+     "q": "Using 9 terms of $\\sum(-1)^{n+1}/n$, the first-omitted-term bound supplied directly by the alternating series estimate is",
      "options": [
       "$1/81$",
       "$1/2$",
@@ -1344,13 +1351,13 @@
     },
     {
      "kind": "computation",
-     "prompt": "How many terms of $\\sum(-1)^{n+1}/n^2$ guarantee error below $0.001$? Justify.",
+     "prompt": "What is the smallest number of terms $N$ of $\\sum(-1)^{n+1}/n^2$ that the first-omitted-term bound certifies as giving error below $0.001$? Justify.",
      "rubric": [
       "Uses first-omitted-term bound",
       "Solves $1/(N+1)^2<0.001$",
-      "Answer $N=31$ terms (any valid larger $N$ accepted with justification)"
+      "Answer: $N=31$ is the smallest count certified by this bound (a smaller count would need a sharper argument than the first-omitted-term estimate)"
      ],
-     "solution": "The error is at most $1/(N+1)^2$. Requiring $1/(N+1)^2<0.001$ gives $(N+1)^2>1000$, so $N+1\\ge32$ and $N=31$ terms suffice.",
+     "solution": "The error is at most $1/(N+1)^2$. Requiring $1/(N+1)^2<0.001$ gives $(N+1)^2>1000$, so $N+1\\ge32$ and $N=31$ is the smallest number of terms this bound certifies. (The actual error may fall below $0.001$ with fewer terms; that would require a sharper estimate than the first-omitted-term bound.)",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -1423,7 +1430,7 @@
      "type": "theorem",
      "title": "Term-by-term calculus",
      "text": "Inside the open interval of convergence, a power series may be differentiated and integrated term by term, and the resulting series have the same radius of convergence. The sum function is therefore infinitely differentiable inside the interval, with $c_n=f^{(n)}(a)/n!$.",
-     "proof": "On any smaller closed interval the convergence is uniform by comparison with a geometric series, which licenses term-by-term differentiation and integration there; the radius is unchanged because $n^{1/n}\\to1$ in the root test.",
+     "proof": "Fix $r$ with $0<r<R$, where $R$ is the radius of convergence, and choose $s$ with $r<s<R$. Since $\\sum c_ns^n$ converges, its terms are bounded, say $|c_n|s^n\\le M$ for all $n$. On $|x-a|\\le r$ the derivative series then satisfies $|nc_n(x-a)^{n-1}|\\le \\frac{M}{r}\\,n\\left(\\frac{r}{s}\\right)^n$, and $\\sum n(r/s)^n$ converges since $r/s<1$; by the Weierstrass M-test the derivative series converges uniformly on $[a-r,a+r]$. It is this uniform convergence of the derivative series, together with convergence of the original series at the center $a$, that licenses term-by-term differentiation — uniform convergence of the original series alone would not. The integrated series converges uniformly on the same interval by a similar comparison, which licenses term-by-term integration. Since $r<R$ was arbitrary, both operations are valid throughout the open interval of convergence. The radius is unchanged because $n^{1/n}\\to1$ in the root test, so multiplying coefficients by $n$ or dividing by $n+1$ does not change the radius.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -1453,7 +1460,7 @@
     {
      "type": "theorem",
      "title": "Taylor's theorem with Lagrange remainder",
-     "text": "If $f^{(n)}$ is continuous on the closed interval between $a$ and $x$ and $f^{(n+1)}$ exists on its interior, then $f(x)=P_n(x)+R_n(x)$ where $P_n$ is the degree-$n$ Taylor polynomial at $a$ and $R_n(x)=\\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$ for some $c$ between $a$ and $x$. Bounding $|f^{(n+1)}|$ on the interval bounds the error.",
+     "text": "If $f^{(n)}$ is continuous on the closed interval between $a$ and $x$ and $f^{(n+1)}$ exists on its interior, then $f(x)=P_n(x)+R_n(x)$ where $P_n(x)=\\sum_{k=0}^{n}\\frac{f^{(k)}(a)}{k!}(x-a)^k$ is the degree-$n$ Taylor polynomial at $a$ (the Maclaurin polynomial is the case $a=0$) and $R_n(x)=\\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$ for some $c$ between $a$ and $x$. Bounding $|f^{(n+1)}|$ on the interval bounds the error.",
      "proof": "One route applies the Cauchy mean value theorem to $f$ minus its Taylor polynomial. Integrating $f(x)=f(a)+\\int_a^x f'(t)\\,dt$ by parts $n$ times also produces the remainder, but that route needs $f^{(n+1)}$ continuous, a stronger hypothesis than the theorem requires; under that extra assumption the integral form of the remainder has the stated mean-value form.",
      "sourceRefs": [
       {
@@ -1566,7 +1573,7 @@
     },
     {
      "front": "Series for $\\ln(1+x)$ and its interval?",
-     "back": "$\\sum_{n=1}^{\\infty} (-1)^{n+1}x^n/n$ for $-1<x\\le1$. The endpoint $x=1$ value $\\ln 2$ follows from the alternating remainder estimate, not the alternating test alone.",
+     "back": "$\\sum_{n=1}^{\\infty} (-1)^{n+1}x^n/n$ for $-1<x\\le1$. The endpoint value at $x=1$ is $\\ln 2$, established by the finite geometric expansion with integrated remainder, $\\ln 2=\\sum_{n=1}^{N}(-1)^{n+1}/n+(-1)^N\\int_0^1\\frac{t^N}{1+t}\\,dt$ with remainder at most $1/(N+1)\\to0$ — not by the alternating test or alternating remainder estimate alone, which bound the distance to an as-yet-unidentified sum.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -1719,7 +1726,7 @@
      ]
     },
     {
-     "q": "The function $e^{-1/x^2}$ at $0$ shows that",
+     "q": "The function $f(x)=e^{-1/x^2}$ for $x\\ne0$, extended by $f(0)=0$, shows that",
      "options": [
       "Taylor series always diverge",
       "series sums are never unique",
@@ -1921,7 +1928,7 @@
     {
      "type": "example",
      "title": "Concavity, surface area, and graphing a polar curve",
-     "text": "Parametric concavity: $\\frac{d^2y}{dx^2}=\\frac{\\frac{d}{dt}(dy/dx)}{x'(t)}$, differentiating the slope with respect to $t$ and then dividing by $x'(t)$. For $x=t^2$, $y=t^3$ the slope is $3t/2$, so $d^2y/dx^2=(3/2)/(2t)=3/(4t)$: concave up for $t>0$ and concave down for $t<0$. Surface area: rotating a parametric curve about the $x$-axis sweeps area $2\\pi\\int |y(t)|\\sqrt{(x'(t))^2+(y'(t))^2}\\,dt$ when traced once; the segment $x=t$, $y=t$ for $0\\le t\\le1$ generates a cone of radius $1$ and slant height $\\sqrt{2}$, and the formula gives $2\\pi\\int_0^1 t\\sqrt{2}\\,dt=\\pi\\sqrt{2}$, matching $\\pi r\\ell$ with $r=1$, $\\ell=\\sqrt{2}$. Graphing $r=1+\\cos\\theta$: at $\\theta=0,\\pi/2,\\pi,3\\pi/2,2\\pi$ the radius is $2,1,0,1,2$, the curve is symmetric about the $x$-axis since $\\cos$ is even, and it reaches the origin only at $\\theta=\\pi$, giving the cardioid's cusp. Intersections need care at the origin: $r=\\cos\\theta$ and $r=\\sin\\theta$ meet where $\\cos\\theta=\\sin\\theta$, at the Cartesian point $(x,y)=(1/2,1/2)$ (polar $r=\\sqrt{2}/2$, $\\theta=\\pi/4$), and also at the origin, reached at $\\theta=\\pi/2$ on the first curve and $\\theta=0$ on the second.",
+     "text": "Parametric concavity: $\\frac{d^2y}{dx^2}=\\frac{\\frac{d}{dt}(dy/dx)}{x'(t)}$, differentiating the slope with respect to $t$ and then dividing by $x'(t)$. For $x=t^2$, $y=t^3$ the slope is $3t/2$, so $d^2y/dx^2=(3/2)/(2t)=3/(4t)$: concave up for $t>0$ and concave down for $t<0$. Surface area: rotating a parametric curve about the $x$-axis sweeps area $2\\pi\\int |y(t)|\\sqrt{(x'(t))^2+(y'(t))^2}\\,dt$, provided the generated surface is covered exactly once apart from negligible overlaps such as seams or poles — tracing the generating curve once is not by itself enough, since different parts of the curve can sweep the same surface; the segment $x=t$, $y=t$ for $0\\le t\\le1$ generates a cone of radius $1$ and slant height $\\sqrt{2}$, and the formula gives $2\\pi\\int_0^1 t\\sqrt{2}\\,dt=\\pi\\sqrt{2}$, matching $\\pi r\\ell$ with $r=1$, $\\ell=\\sqrt{2}$. Graphing $r=1+\\cos\\theta$: at $\\theta=0,\\pi/2,\\pi,3\\pi/2,2\\pi$ the radius is $2,1,0,1,2$, the curve is symmetric about the $x$-axis since $\\cos$ is even, and it reaches the origin only at $\\theta=\\pi$, giving the cardioid's cusp. Intersections need care at the origin: $r=\\cos\\theta$ and $r=\\sin\\theta$ meet where $\\cos\\theta=\\sin\\theta$, at the Cartesian point $(x,y)=(1/2,1/2)$ (polar $r=\\sqrt{2}/2$, $\\theta=\\pi/4$), and also at the origin, reached at $\\theta=\\pi/2$ on the first curve and $\\theta=0$ on the second.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -2130,7 +2137,7 @@
     },
     {
      "front": "Parametric concavity and surface area formulas?",
-     "back": "$d^2y/dx^2=\\frac{d/dt(dy/dx)}{x'(t)}$; rotating about the $x$-axis sweeps $2\\pi\\int|y|\\sqrt{(x')^2+(y')^2}\\,dt$ when traced once.",
+     "back": "$d^2y/dx^2=\\frac{d/dt(dy/dx)}{x'(t)}$; rotating about the $x$-axis sweeps $2\\pi\\int|y|\\sqrt{(x')^2+(y')^2}\\,dt$, provided the surface is covered once apart from negligible overlaps (a curve traced once can still sweep a surface twice).",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -2226,7 +2233,7 @@
      ]
     },
     {
-     "q": "Polar intersections can be missed by solving $f(\\theta)=g(\\theta)$ mainly at",
+     "q": "Which point has no unique polar angle, even when radii are restricted to $r\\ge0$?",
      "options": [
       "the point $(1,0)$",
       "large values of $r$",
@@ -2234,7 +2241,7 @@
       "angles near $\\pi/2$"
      ],
      "answer": 2,
-     "explanation": "Both curves may reach the origin at different angles.",
+     "explanation": "The origin has $r=0$ and every angle $\\theta$ represents it, which is why polar intersections at the origin can be missed by solving $f(\\theta)=g(\\theta)$: the two curves may reach the origin at different angles. A point with $r>0$, such as $(1,0)$, has a unique angle modulo $2\\pi$ once $r\\ge0$ is imposed.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -2471,7 +2478,8 @@
      "proof": "Successive approximations (Picard iteration) converge to a solution, and continuity of $\\partial f/\\partial y$ gives a Lipschitz bound that forces any two solutions to coincide. Full proof belongs to a differential equations course.",
      "sourceRefs": [
       {
-       "synthesis": "Standard existence-uniqueness preview theorem; OpenStax Calculus Volume 2 §4.2 covers direction fields and Euler's method and does not state this theorem."
+       "source": "mit-es-1803",
+       "locator": "Topic 10, §10.5, existence and uniqueness for first-order differential equations"
       }
      ]
     },
@@ -2528,8 +2536,8 @@
      ]
     },
     {
-     "front": "Logistic equilibria for $y'=ry(1-y/K)$?",
-     "back": "$y=0$ unstable and $y=K$ stable for positive starts.",
+     "front": "For $r>0$ and $K>0$, logistic equilibria for $y'=ry(1-y/K)$?",
+     "back": "With $r>0$ and $K>0$: $y=0$ is unstable and $y=K$ is stable (attracting) for positive starts. The positivity hypotheses matter: reversing the sign of $r$ reverses the stability classification.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -2542,7 +2550,8 @@
      "back": "$f$ and $\\partial f/\\partial y$ continuous near the initial point. ($\\partial f/\\partial y$ differentiates in $y$ with $x$ held fixed.)",
      "sourceRefs": [
       {
-       "synthesis": "Standard existence-uniqueness preview theorem; OpenStax Calculus Volume 2 §4.2 covers direction fields and Euler's method and does not state this theorem."
+       "source": "mit-es-1803",
+       "locator": "Topic 10, §10.5, existence and uniqueness for first-order differential equations"
       }
      ]
     },
@@ -2869,7 +2878,7 @@
     },
     {
      "type": "para",
-     "text": "Doubling $n$ divides trapezoid and midpoint errors by about $4$, and Simpson errors by about $16$, once $n$ is large enough for the asymptotic rate to dominate. Comparing approximations at $n$ and $2n$ therefore estimates the error of the finer one, the idea behind Richardson extrapolation and adaptive quadrature.",
+     "text": "Doubling $n$ divides the standard trapezoid and midpoint error bounds by $4$, and the Simpson bound by $16$. Actual errors typically shrink by about those factors once $n$ is large enough for the leading asymptotic error term to dominate, provided that leading term does not vanish for the integrand at hand. Comparing approximations at $n$ and $2n$ therefore estimates the error of the finer one, the idea behind Richardson extrapolation and adaptive quadrature.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -3007,7 +3016,7 @@
      ]
     },
     {
-     "q": "Trapezoid error, as $n$ doubles, is divided by about",
+     "q": "When $n$ doubles, the standard trapezoid error bound is divided by",
      "options": [
       "$4$",
       "$8$",
@@ -3015,7 +3024,7 @@
       "$2$"
      ],
      "answer": 0,
-     "explanation": "The bound is proportional to $1/n^2$.",
+     "explanation": "The standard bound is proportional to $1/n^2$, so doubling $n$ divides the bound by $4$. This is a statement about the bound, not a guarantee about the actual error, which can shrink faster for special integrands.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -3041,7 +3050,7 @@
      ]
     },
     {
-     "q": "With $|f''|\\le3$ on $[0,2]$, trapezoid $n$ guaranteeing error $\\le10^{-3}$ is at least",
+     "q": "With $|f''|\\le3$ on $[0,2]$, the smallest integer $n$ for which the standard trapezoid error bound guarantees error $\\le10^{-3}$ is",
      "options": [
       "$129$",
       "$21$",
@@ -3049,7 +3058,7 @@
       "$13$"
      ],
      "answer": 2,
-     "explanation": "The bound is $3\\cdot2^3/(12n^2)=2/n^2\\le10^{-3}$, giving $n^2\\ge2000$, so $n=45$.",
+     "explanation": "The bound is $3\\cdot2^3/(12n^2)=2/n^2\\le10^{-3}$, giving $n^2\\ge2000$, so the smallest such integer is $n=45$ (larger $n$ also satisfy the bound, but $45$ is the minimum it certifies).",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",
@@ -3150,7 +3159,7 @@
       "Simpson requires and uses even $n$",
       "Values converge near $0.746824$ with Simpson stabilizing faster"
      ],
-     "solution": "Code: import math; define trapezoid(f,a,b,n) returning h*(0.5*f(a)+0.5*f(b)+sum(f(a+i*h) for i in range(1,n))) with h=(b-a)/n, and simpson(f,a,b,n) returning h/3*(f(a)+f(b)+sum((4 if i%2 else 2)*f(a+i*h) for i in range(1,n))), which requires even $n$. For $f(x)=e^{-x^2}$ on $[0,1]$ the trapezoid values at $n=10,20,40$ are about $0.746211$, $0.746671$, and $0.746786$, while the Simpson values are about $0.746825$, $0.746824$, and $0.746824$. Both approach the reference value $0.7468241807$, Simpson stabilizing far faster, consistent with $1/n^4$ versus $1/n^2$ error decay.",
+     "solution": "```python\nimport math\n\ndef trapezoid(f, a, b, n):\n    h = (b - a) / n\n    return h * (0.5*f(a) + 0.5*f(b) + sum(f(a + i*h) for i in range(1, n)))\n\ndef simpson(f, a, b, n):\n    h = (b - a) / n\n    s = f(a) + f(b)\n    s += 4 * sum(f(a + i*h) for i in range(1, n, 2))\n    s += 2 * sum(f(a + i*h) for i in range(2, n, 2))\n    return s * h / 3\n\nf = lambda x: math.exp(-x*x)\nfor n in (10, 20, 40):\n    print(n, trapezoid(f, 0, 1, n), simpson(f, 0, 1, n))\n```\nThe trapezoid values at $n=10,20,40$ are about $0.746211$, $0.746671$, and $0.746786$, while the Simpson values are about $0.746825$, $0.746824$, and $0.746824$. Both approach the reference value $\\int_0^1 e^{-x^2}dx=\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\approx0.7468241328$, Simpson stabilizing far faster, consistent with $1/n^4$ versus $1/n^2$ error-bound decay.",
      "sourceRefs": [
       {
        "source": "openstax-calculus-vol-2",

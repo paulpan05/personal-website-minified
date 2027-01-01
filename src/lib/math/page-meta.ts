@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { mathCounts } from './registry'
+import { firstSentence, plainMathText } from './render-math'
 import type { MathSection, MathUnit } from './types'
 
 /** Math page metadata: public but noindex (surface convention). */
@@ -17,14 +18,16 @@ export function mathHubMetadata(): Metadata {
 }
 
 export function mathSectionMetadata(section: MathSection): Metadata {
-  const title = `${section.title} · Math`
+  // Metadata cannot typeset: flatten any TeX instead of leaking it.
+  const title = `${plainMathText(section.title)} · Math`
+  const description = plainMathText(section.tagline)
   return {
     title,
-    description: section.tagline,
+    description,
     robots: { index: false, follow: false },
     alternates: { canonical: `/${section.id}` },
-    openGraph: { title, description: section.tagline, type: 'website' },
-    twitter: { card: 'summary', title, description: section.tagline },
+    openGraph: { title, description, type: 'website' },
+    twitter: { card: 'summary', title, description },
   }
 }
 
@@ -32,8 +35,8 @@ export function mathUnitMetadata(
   section: MathSection,
   unit: MathUnit,
 ): Metadata {
-  const title = `${unit.title} · ${section.title} · Math`
-  const description = unit.entry.split('. ')[0] + '.'
+  const title = `${plainMathText(unit.title)} · ${plainMathText(section.title)} · Math`
+  const description = plainMathText(firstSentence(unit.entry))
   return {
     title,
     description,

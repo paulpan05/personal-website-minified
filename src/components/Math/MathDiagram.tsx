@@ -1,5 +1,6 @@
 import {
   compilePlotFn,
+  formatTick,
   parseDiagramData,
   treeNodeChildren,
   treeNodeLabel,
@@ -18,14 +19,13 @@ type DiagramBlock = Extract<MathBlock, { type: 'diagram' }>
 
 const W = 720
 const H = 420
+// Asymmetric plot padding: room on the left for y tick labels at
+// the larger phone-legible label size, below for x tick labels.
+const PAD_L = 72
+const PAD_R = 24
+const PAD_T = 24
+const PAD_B = 48
 const PAD = 44
-
-function fmt(n: number): string {
-  if (Math.abs(n) >= 1000 || (Math.abs(n) < 0.01 && n !== 0)) {
-    return n.toPrecision(2)
-  }
-  return String(Math.round(n * 100) / 100)
-}
 
 function PlotSvg({
   data,
@@ -66,8 +66,8 @@ function PlotSvg({
   const yPad = (yMax - yMin) * 0.08
   yMin -= yPad
   yMax += yPad
-  const sx = (x: number) => PAD + ((x - xMin) / (xMax - xMin)) * (W - 2 * PAD)
-  const sy = (y: number) => H - PAD - ((y - yMin) / (yMax - yMin)) * (H - 2 * PAD)
+  const sx = (x: number) => PAD_L + ((x - xMin) / (xMax - xMin)) * (W - PAD_L - PAD_R)
+  const sy = (y: number) => H - PAD_B - ((y - yMin) / (yMax - yMin)) * (H - PAD_T - PAD_B)
   // Break the polyline at non-finite samples and asymptote jumps.
   const paths: string[] = []
   let current: string[] = []
@@ -86,6 +86,8 @@ function PlotSvg({
   }
   if (current.length > 1) paths.push(current.join(' '))
   const ticks = [0, 0.25, 0.5, 0.75, 1]
+  const xStep = (xMax - xMin) / (ticks.length - 1)
+  const yStep = (yMax - yMin) / (ticks.length - 1)
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" className="math-svg">
       {ticks.map((t) => {
@@ -93,28 +95,47 @@ function PlotSvg({
         const y = yMin + (yMax - yMin) * t
         return (
           <g key={t}>
-            <line x1={sx(x)} y1={PAD} x2={sx(x)} y2={H - PAD} className="math-svg-grid" />
-            <line x1={PAD} y1={sy(y)} x2={W - PAD} y2={sy(y)} className="math-svg-grid" />
-            <text x={sx(x)} y={H - PAD + 18} textAnchor="middle" className="math-svg-label">
-              {fmt(x)}
+            <line x1={sx(x)} y1={PAD_T} x2={sx(x)} y2={H - PAD_B} className="math-svg-grid" />
+            <line x1={PAD_L} y1={sy(y)} x2={W - PAD_R} y2={sy(y)} className="math-svg-grid" />
+            <text x={sx(x)} y={H - PAD_B + 24} textAnchor="middle" className="math-svg-label">
+              {formatTick(x, xStep)}
             </text>
-            <text x={PAD - 6} y={sy(y) + 4} textAnchor="end" className="math-svg-label">
-              {fmt(y)}
+            <text x={PAD_L - 8} y={sy(y) + 5} textAnchor="end" className="math-svg-label">
+              {formatTick(y, yStep)}
             </text>
           </g>
         )
       })}
       {xMin < 0 && xMax > 0 ? (
-        <line x1={sx(0)} y1={PAD} x2={sx(0)} y2={H - PAD} className="math-axis" />
+        <line x1={sx(0)} y1={PAD_T} x2={sx(0)} y2={H - PAD_B} className="math-axis" />
       ) : null}
       {yMin < 0 && yMax > 0 ? (
-        <line x1={PAD} y1={sy(0)} x2={W - PAD} y2={sy(0)} className="math-axis" />
+        <line x1={PAD_L} y1={sy(0)} x2={W - PAD_R} y2={sy(0)} className="math-axis" />
       ) : null}
       {paths.map((d, i) => (
         <path key={i} d={d} className="math-curve" fill="none" />
       ))}
       {points.map(([x, y], i) => (
         <circle key={i} cx={sx(x)} cy={sy(y)} r={4.5} className="math-point" />
+      ))}
+      {(data.annotations ?? []).map((annotation, i) => (
+        <g key={`annotation-${i}`} className="math-annotation">
+          <circle
+            cx={sx(annotation.x)}
+            cy={sy(annotation.y)}
+            r={7}
+            className="math-open-circle"
+          />
+          {annotation.label ? (
+            <text
+              x={sx(annotation.x) + 12}
+              y={sy(annotation.y) - 10}
+              className="math-svg-label"
+            >
+              {annotation.label}
+            </text>
+          ) : null}
+        </g>
       ))}
     </svg>
   )
@@ -213,7 +234,7 @@ function layoutTree(
   }
   return {
     label,
-    lines: wrapLabel(label, 20),
+    lines: wrapLabel(label, 17),
     x,
     y: depth * levelHeight + levelHeight / 2,
     children,
@@ -239,7 +260,7 @@ function TreeSvg({ root }: { root: MathTreeNode }) {
   const depth = treeDepth(root)
   const leafWidth = Math.max(110, W / leaves)
   const width = Math.max(W, leaves * leafWidth)
-  const levelHeight = 84
+  const levelHeight = 96
   const height = depth * levelHeight + 16
   const laid = layoutTree(root, 0, { leaf: 0 }, leafWidth, levelHeight)
   const nodes: LaidOutNode[] = []
@@ -267,7 +288,7 @@ function TreeSvg({ root }: { root: MathTreeNode }) {
             x={node.x - Math.min(leafWidth / 2 - 4, 92)}
             y={node.y - 16}
             width={Math.min(leafWidth - 8, 184)}
-            height={16 + node.lines.length * 15}
+            height={18 + node.lines.length * 19}
             rx={8}
             className="math-node-box"
           />
@@ -275,7 +296,7 @@ function TreeSvg({ root }: { root: MathTreeNode }) {
             <text
               key={j}
               x={node.x}
-              y={node.y + 2 + j * 15}
+              y={node.y + 4 + j * 19}
               textAnchor="middle"
               className="math-svg-label"
             >
@@ -310,7 +331,7 @@ function FlowSvg({
   layer.forEach((l, i) => byLayer[l].push(i))
   const colWidth = Math.max(150, W / layers)
   const width = Math.max(W, layers * colWidth)
-  const rowHeight = 92
+  const rowHeight = 104
   const height = Math.max(...byLayer.map((l) => l.length)) * rowHeight + 24
   const pos = data.nodes.map((_, i) => {
     const l = layer[i]
@@ -372,7 +393,7 @@ function FlowSvg({
         )
       })}
       {data.nodes.map((node, i) => {
-        const lines = wrapLabel(node, 18)
+        const lines = wrapLabel(node, 15)
         const boxW = Math.min(colWidth - 16, 190)
         return (
           <g key={i}>
@@ -380,7 +401,7 @@ function FlowSvg({
               x={pos[i].x - boxW / 2}
               y={pos[i].y - 16}
               width={boxW}
-              height={16 + lines.length * 15}
+              height={18 + lines.length * 19}
               rx={8}
               className="math-node-box"
             />
@@ -388,7 +409,7 @@ function FlowSvg({
               <text
                 key={j}
                 x={pos[i].x}
-                y={pos[i].y + 2 + j * 15}
+                y={pos[i].y + 4 + j * 19}
                 textAnchor="middle"
                 className="math-svg-label"
               >
@@ -420,9 +441,13 @@ export function MathDiagram({ block }: { block: DiagramBlock }) {
             <thead>
               <tr>
                 {data.headers.map((header, i) => (
-                  <th key={i} scope="col">
-                    {header}
-                  </th>
+                  <th
+                    key={i}
+                    scope="col"
+                    dangerouslySetInnerHTML={{
+                      __html: renderMathText(header),
+                    }}
+                  />
                 ))}
               </tr>
             </thead>

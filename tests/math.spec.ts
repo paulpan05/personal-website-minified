@@ -1,12 +1,16 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { validateDiagramData } from "../src/lib/math/diagram";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { MathDiagram } from "../src/components/Math/MathDiagram";
+import { formatTick, validateDiagramData } from "../src/lib/math/diagram";
 import {
 	MATH_ABSENCE_PATTERN,
 	mathContentErrors,
 	quizCueing,
 	quizCueingErrors,
+	visibleRawTexErrors,
 } from "../src/lib/math/gates";
 import {
 	addMathSidecar,
@@ -16,10 +20,19 @@ import {
 	parseMathMetadataKey,
 } from "../src/lib/math/lecture";
 import {
+	MATH_GLOBAL_PATHS,
 	MATH_SECTIONS,
 	mathCounts,
+	mathPathPrerequisiteSections,
+	mathPathSections,
 } from "../src/lib/math/registry";
-import { renderMathText, renderTex } from "../src/lib/math/render-math";
+import {
+	firstSentence,
+	plainMathText,
+	renderMathText,
+	renderRichText,
+	renderTex,
+} from "../src/lib/math/render-math";
 import type { MathSection } from "../src/lib/math/types";
 import {
 	isAuthServingHost,
@@ -377,4 +390,238 @@ test("media token + metadata APIs are math-host scoped", async ({ request }) => 
 		headers: { host: "study.paulpan.net" },
 	});
 	expect(stateStudy.status()).toBe(404);
+});
+
+test("rich solutions: fenced/model code blocks, inline code, bold, paragraphs", () => {
+	const fenced = renderRichText(
+		"Intro $x$.\n\n```python\ndef f(x):\n    if x:\n        return 1\n```\nOutput: `P(X >= 8) = 0.1018` and **done**; $V^{**}$ stays math.",
+	);
+	// Code renders as a pre/code block, indentation preserved, no fences.
+	expect(fenced).toContain("<pre><code>def f(x):\n    if x:\n        return 1</code></pre>");
+	expect(fenced).not.toContain("```");
+	expect(fenced).toContain("<code>P(X &gt;= 8) = 0.1018</code>");
+	expect(fenced).toContain("<strong>done</strong>");
+	// ** inside math is TeX, not bold markup.
+	expect(fenced).toContain("katex");
+	expect(fenced).not.toContain("<strong></strong>");
+	// Unfenced "Model code:" blocks (calculus-2 style) also become code.
+	const model = renderRichText(
+		"Text.\nModel code:\nfor i in range(3):\n    print(i)\nExpected output: 0 1 2.",
+	);
+	expect(model).toContain("<pre><code>for i in range(3):\n    print(i)</code></pre>");
+	expect(model).toContain("<p>Expected output: 0 1 2.</p>");
+	// Lists and paragraph breaks.
+	const listed = renderRichText("First.\n\n- one $a$\n- two\n\nSecond.");
+	expect(listed).toContain("<ul><li>one ");
+	expect(listed).toContain("<p>Second.</p>");
+	// Every fenced/model-code solution in the registry renders
+	// without visible fences.
+	for (const section of MATH_SECTIONS) {
+		for (const unit of section.units) {
+			for (const item of unit.practice) {
+				const html = renderRichText(item.solution);
+				expect(html, `${section.id}/${unit.id}`).not.toContain("```");
+				expect(visibleRawTexErrors(html), `${section.id}/${unit.id}`).toEqual([]);
+			}
+		}
+	}
+});
+
+test("raw-TeX gate: known-bad fixtures fail, rendered math passes", () => {
+	// Plain $...$ in visible text is raw TeX.
+	expect(visibleRawTexErrors("<p>Vectors in $\\mathbb{R}^n$</p>").length).toBeGreaterThan(0);
+	expect(visibleRawTexErrors("<h1>The $n$-th roots</h1>").length).toBeGreaterThan(0);
+	// KaTeX output (MathML annotation carries the TeX source) passes.
+	expect(visibleRawTexErrors(renderMathText("Vectors in $\\mathbb{R}^n$"))).toEqual([]);
+	// Literal $ in code and in script payloads is not visible TeX.
+	expect(visibleRawTexErrors("<pre><code>$x$</code></pre>")).toEqual([]);
+	expect(
+		visibleRawTexErrors('<script>self.__next_f.push("$y$")</script><p>ok</p>'),
+	).toEqual([]);
+	// Content gate: bad TeX in a source-note synthesis fails.
+	const clone = (): MathSection[] =>
+		JSON.parse(JSON.stringify(MATH_SECTIONS)) as MathSection[];
+	const badSynthesis = clone();
+	badSynthesis[0].units[0].cards[0].sourceRefs = [
+		{ synthesis: "Extension to $\\definitelynotacommand{x}$ here." },
+	];
+	expect(mathContentErrors(badSynthesis).join("\n")).toContain("KaTeX strict failed");
+	// Content gate: TeX delimiters in an SVG diagram label fail.
+	const badLabel = clone();
+	let labelled = false;
+	for (const section of badLabel) {
+		for (const unit of section.units) {
+			for (const block of unit.blocks) {
+				if (block.type === "diagram" && block.kind === "flow" && !labelled) {
+					(block.data as { nodes: string[] }).nodes[0] = "$x$ node";
+					labelled = true;
+				}
+			}
+		}
+	}
+	expect(labelled).toBe(true);
+	expect(mathContentErrors(badLabel).join("\n")).toContain("would render raw");
+	// Plain-text flattening for metadata never leaks delimiters.
+	expect(plainMathText("Vectors in $\\mathbb{R}^n$")).toBe("Vectors in R^n");
+	expect(plainMathText("$(\\sqrt{a}-\\sqrt{b})^2\\ge0$")).not.toContain("$");
+	expect(firstSentence("The numbers $1,2,3,\\ldots$ until done. Next.")).toBe(
+		"The numbers $1,2,3,\\ldots$ until done.",
+	);
+});
+
+test("diagram ticks and open-circle annotations", () => {
+	// Floating-point artifact at zero labels as 0, never 2.2e-15.
+	expect(formatTick(2.2e-15, 2.2)).toBe("0");
+	expect(formatTick(-1e-12, 0.5)).toBe("0");
+	expect(formatTick(0.004, 0.004)).toBe("0.004");
+	expect(formatTick(-2.2, 1.1)).toBe("-2.2");
+	// Open-circle annotation validates; unknown types fail the gate.
+	expect(
+		validateDiagramData("plot", {
+			fn: "(x^2-4)/(x^2-x-2)",
+			annotations: [{ type: "open-circle", x: 2, y: 4 / 3, label: "hole" }],
+		}),
+	).toEqual([]);
+	expect(
+		validateDiagramData("plot", {
+			fn: "x",
+			annotations: [{ type: "dot", x: 1, y: 1 }],
+		}).length,
+	).toBeGreaterThan(0);
+	expect(
+		validateDiagramData("plot", {
+			fn: "x",
+			annotations: [{ type: "open-circle", x: "2", y: 1 }],
+		}).length,
+	).toBeGreaterThan(0);
+	// Renderer draws the hollow marker + label at data coords
+	// (hole at (2, 4/3) in the polynomials unit).
+	const html = renderToStaticMarkup(
+		createElement(MathDiagram, {
+			block: {
+				type: "diagram",
+				kind: "plot",
+				caption: "Hole at $x=2$.",
+				data: {
+					fn: "(x^2-4)/(x^2-x-2)",
+					xMin: -3,
+					xMax: 4,
+					annotations: [
+						{ type: "open-circle", x: 2, y: 4 / 3, label: "hole" },
+					],
+				},
+			},
+		}),
+	);
+	expect(html).toContain("math-open-circle");
+	expect(html).toContain("hole");
+	expect(visibleRawTexErrors(html)).toEqual([]);
+});
+
+test("hub paths disclose derived outside prerequisites", () => {
+	for (const path of MATH_GLOBAL_PATHS) {
+		const inPath = new Set(mathPathSections(path).map((s) => s.id));
+		for (const section of mathPathPrerequisiteSections(path)) {
+			expect(inPath.has(section.id), `${path.id} -> ${section.id}`).toBe(false);
+		}
+	}
+	const engineer = MATH_GLOBAL_PATHS.find((p) => p.id === "engineer-ml")!;
+	expect(
+		mathPathPrerequisiteSections(engineer).map((s) => s.id),
+	).toContain("calculus-1");
+	const applied = MATH_GLOBAL_PATHS.find((p) => p.id === "applied")!;
+	expect(mathPathPrerequisiteSections(applied).map((s) => s.id)).toContain(
+		"calculus-1",
+	);
+});
+
+test("rendered pages: no visible raw TeX on hub/section/unit sample", async ({
+	page,
+}) => {
+	// Sample covers each formerly-raw class: section entry blurbs,
+	// block titles, source-note synthesis/locators, code notes.
+	const paths = [
+		"/math",
+		"/math/foundations",
+		"/math/algebra-functions",
+		"/math/calculus-2",
+		"/math/discrete",
+		"/math/probability",
+		"/math/algebra-functions/vectors-and-geometry-in-r-n",
+		"/math/algebra-functions/complex-numbers-i-polar-form",
+		"/math/algebra-functions/sequences-and-limits-intuitive",
+		"/math/calculus-2/line-integrals",
+		"/math/discrete/counting-principles",
+		"/math/probability/laws-of-large-numbers",
+	];
+	for (const path of paths) {
+		await page.goto(`${ORIGIN}${path}`);
+		const html = await page.content();
+		expect(visibleRawTexErrors(html), path).toEqual([]);
+	}
+	// Code-note label reads as reader copy, not an internal note.
+	await page.goto(`${ORIGIN}/math/foundations/proof-techniques-i`);
+	const text = await page.locator("main").innerText();
+	expect(text).not.toContain("Code note:");
+	expect(text).not.toContain("n/a:");
+	expect(text).toContain("No code exercise:");
+});
+
+test("rendered solution: code block with indentation, no fences", async ({
+	page,
+}) => {
+	// First unit (registry order) whose solution fences indented code.
+	let target: { section: string; unit: string; index: number } | null = null;
+	for (const section of MATH_SECTIONS) {
+		for (const unit of section.units) {
+			const index = unit.practice.findIndex(
+				(item) => item.solution.includes("```") && /\n {4,}\S/.test(item.solution),
+			);
+			if (index >= 0 && !target) {
+				target = { section: section.id, unit: unit.id, index };
+			}
+		}
+	}
+	expect(target).not.toBeNull();
+	await page.goto(`${ORIGIN}/math/${target!.section}/${target!.unit}`);
+	await page.getByRole("button", { name: "Show rubric" }).nth(target!.index).click();
+	await page.getByRole("button", { name: "Show model solution" }).click();
+	const code = page.locator(".math-solution-code pre code").first();
+	await expect(code).toBeVisible();
+	const codeText = await code.innerText();
+	expect(codeText).toMatch(/\n {4,}\S/);
+	const mainText = await page.locator("main").innerText();
+	expect(mainText).not.toContain("```");
+});
+
+test("privacy on math hosts is noindex like hub/units", async ({ request }) => {
+	const res = await request.get(`${ORIGIN}/privacy`, {
+		headers: { host: "math.paulpan.net" },
+	});
+	expect(res.status()).toBe(200);
+	const body = await res.text();
+	expect(body).toContain("noindex");
+	expect(body).not.toContain('content="index, follow"');
+});
+
+test("390px: diagram labels legible, tick artifact gone", async ({ page }) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto(`${ORIGIN}/math/linear-algebra/eigenvalues-and-eigenvectors`);
+	const effective = await page.evaluate(() => {
+		const svg = document.querySelector(".math-diagram svg");
+		const label = document.querySelector(".math-svg-label");
+		if (!svg || !label) return 0;
+		const viewBoxWidth = (svg as SVGSVGElement).viewBox.baseVal.width;
+		const fontSize = parseFloat(getComputedStyle(label).fontSize);
+		return (fontSize * svg.getBoundingClientRect().width) / viewBoxWidth;
+	});
+	expect(effective).toBeGreaterThanOrEqual(10);
+	await page.goto(`${ORIGIN}/math/calculus-1/differentiation-applications`);
+	const labels = await page.evaluate(() =>
+		Array.from(document.querySelectorAll(".math-svg-label")).map(
+			(el) => el.textContent ?? "",
+		),
+	);
+	expect(labels.join(" ")).not.toContain("e-15");
+	expect(labels).toContain("0");
 });

@@ -338,7 +338,7 @@
           "q": "The negation of: every prime larger than $2$ is odd, is:",
           "options": [
             "Every prime larger than $2$ is even",
-            "No prime larger than $2$ is odd",
+            "Some even number larger than 2 is prime",
             "Some prime larger than $2$ is even",
             "Some prime larger than $2$ is odd"
           ],
@@ -391,7 +391,7 @@
             "Check many values of $x$ numerically",
             "Give $x=1/2$, since $1/4<1/2$",
             "Prove the statement for integers",
-            "Show $x^2\\ge x$ fails at no integer"
+            "Check only the boundary values $x=0$ and $x=1$"
           ],
           "answer": 1,
           "explanation": "One counterexample refutes a universal claim, and $1/2$ is one.",
@@ -608,7 +608,7 @@
         {
           "type": "counterexample",
           "title": "Membership is not subset",
-          "text": "Let $A=\\{1,2\\}$ and $B=\\{\\{1,2\\},3\\}$. Then $A\\in B$, because $A$ itself is listed as an element of $B$. But $A\\nsubseteq B$, since $1\\in A$ while $1\\notin B$. Confusing $\\in$ with $\\subseteq$ is a type error: one relates an element to a set, the other relates two sets.",
+          "text": "Let $A=\\{1,2\\}$ and $B=\\{\\{1,2\\},3\\}$. Then $A\\in B$, because $A$ itself is listed as an element of $B$. But $A\\nsubseteq B$, since $1\\in A$ while $1\\notin B$. Confusing $\\in$ with $\\subseteq$ mixes up two different relationships: $\\in$ relates an element to a set, while $\\subseteq$ relates two sets by comparing their elements. Both statements are meaningful here; they simply say different things, and in this example one is true and the other false.",
           "sourceRefs": [
             {
               "source": "hammack-book-of-proof",
@@ -623,7 +623,7 @@
         {
           "type": "definition",
           "title": "Function, domain, codomain, range",
-          "text": "A function $f$ from a set $A$ to a set $B$, written $f:A\\to B$, assigns to each element $a\\in A$ exactly one element $f(a)\\in B$. $A$ is the domain, $B$ is the codomain, and the range (or image) is $\\{f(a):a\\in A\\}$, the set of outputs actually attained. The range is always a subset of the codomain, possibly a proper one.",
+          "text": "A function $f$ from a set $A$ to a set $B$, written $f:A\\to B$, assigns to each element $a\\in A$ exactly one element $f(a)\\in B$. $A$ is the domain, $B$ is the codomain, and the range (or image) is $\\{f(a):a\\in A\\}$, the set of outputs actually attained. The range is always a subset of the codomain, possibly a proper one. Two functions count as equal when they have the same domain, the same codomain, and the same output at every input: $f=g$ exactly when $f(a)=g(a)$ for all $a$ in the shared domain. (Some conventions compare only domain and values, ignoring the codomain; this unit treats the codomain as part of the function, since surjectivity depends on it.)",
           "sourceRefs": [
             {
               "source": "hammack-book-of-proof",
@@ -819,7 +819,7 @@
             "$(1,\\infty)$"
           ],
           "answer": 0,
-          "explanation": "$x^2\\ge0$ so outputs are at least $1$, and $1$ is attained at $x=0$.",
+          "explanation": "$x^2\\ge0$, so no output is below $1$; and every $y\\ge1$ is attained, at $x=\\sqrt{y-1}$ (for instance $1$ at $x=0$). So the range is all of $[1,\\infty)$.",
           "sourceRefs": [
             {
               "synthesis": "Original range computation for a shifted quadratic."
@@ -920,7 +920,7 @@
             "Test case reports the collisions at $-1,1$ etc. or at least one",
             "Output matches a hand check"
           ],
-          "solution": "```python\ndef find_collisions(domain, f):\n    seen = {}\n    collisions = []\n    for x in domain:\n        y = f(x)\n        if y in seen:\n            collisions.append((seen[y], x, y))\n        else:\n            seen[y] = x\n    return collisions\n\ncollisions = find_collisions(list(range(-3, 4)), lambda x: x * x)\nprint(collisions)          # [(-1, 1, 1), (-2, 2, 4), (-3, 3, 9)]\nprint(not collisions)      # False: squaring is not injective here\n```\nThe function takes the domain and the function as inputs, as the prompt requires. Squaring on the integers from $-3$ to $3$ is not injective: the collisions are $(-1,1,1)$, $(-2,2,4)$, and $(-3,3,9)$, each pair of distinct inputs having equal squares, as a hand check confirms.",
+          "solution": "```python\ndef find_collisions(domain, f):\n    seen = {}\n    collisions = []\n    for x in domain:\n        y = f(x)\n        if y in seen and seen[y] != x:  # distinct inputs only\n            collisions.append((seen[y], x, y))\n        else:\n            seen[y] = x\n    return collisions\n\ncollisions = find_collisions(list(range(-3, 4)), lambda x: x * x)\nprint(collisions)          # [(-1, 1, 1), (-2, 2, 4), (-3, 3, 9)]\nprint(not collisions)      # False: squaring is not injective here\n```\nThe function takes the domain and the function as inputs, as the prompt requires. Squaring on the integers from $-3$ to $3$ is not injective: the collisions are $(-1,1,1)$, $(-2,2,4)$, and $(-3,3,9)$, each pair of distinct inputs having equal squares, as a hand check confirms. Repeated inputs are not collisions: the `seen[y] != x` check ensures only distinct inputs are reported, so a domain listing $1$ twice yields no collision for the identity function. This implementation stores outputs as dictionary keys, so outputs must be hashable (numbers, strings, and tuples qualify; lists do not).",
           "sourceRefs": [
             {
               "synthesis": "Original coding exercise for injectivity on a finite domain."
@@ -963,7 +963,7 @@
       "prereqs": [
         "sets-and-functions"
       ],
-      "entry": "A relation is a way of saying which pairs of objects are linked: less-than links numbers, divides links integers, and has-the-same-remainder links integers that behave alike for divisibility questions. When a relation behaves like equality in three specific ways, it sorts a set into tidy groups where members of a group can be swapped for each other. That sorting idea, called an equivalence relation, quietly powers modular arithmetic, fractions, angles, and data structures that group equivalent items. This unit defines the three properties, builds the groups, and shows how to check examples.",
+      "entry": "A relation is a way of saying which pairs of objects are linked: less-than links numbers, divides links integers, and has-the-same-remainder links integers that behave alike for divisibility questions. When a relation behaves like equality in three specific ways, it sorts a set into tidy groups whose members can be swapped for each other in any question that respects the relation, though not in every question: $2$ and $7$ are interchangeable modulo $5$, but only one of them is even. That sorting idea, called an equivalence relation, quietly powers modular arithmetic, fractions, angles, and data structures that group equivalent items. This unit defines the three properties, builds the groups, and shows how to check examples.",
       "objectives": [
         "Represent a relation as a set of ordered pairs and test reflexivity, symmetry, and transitivity",
         "Recognize and prove that a relation is an equivalence relation",
@@ -1174,8 +1174,8 @@
           ]
         },
         {
-          "front": "How many classes does congruence mod $n$ have on $\\mathbb{Z}$?",
-          "back": "Exactly $n$: the classes of remainders $0,1,\\dots,n-1$.",
+          "front": "For a positive integer $n$, how many classes does congruence mod $n$ have on $\\mathbb{Z}$?",
+          "back": "Exactly $n$, for $n\\ge1$: the classes of remainders $0,1,\\dots,n-1$.",
           "sourceRefs": [
             {
               "source": "mit-6042j",
@@ -1404,7 +1404,7 @@
         "logic-and-quantifiers",
         "sets-and-functions"
       ],
-      "entry": "Many claims say something holds for every natural number: every sum of the first n odd numbers is a perfect square, every amount of postage above some point can be formed from given stamps. Checking cases one by one never finishes. Induction finishes by showing two things: the claim starts true, and truth at one stage forces truth at the next, like dominoes spaced so each knocks over the following one. Its partner, recursion, defines objects stage by stage the same way. Together they are the engine behind proofs about sequences, trees, algorithms, and data structures.",
+      "entry": "Many claims say something holds for every natural number: every sum of the first n odd numbers is a perfect square, every amount of postage above some point can be formed from $4$- and $5$-unit stamps (the denominations matter: $4$- and $6$-unit stamps can never form an odd amount). Checking cases one by one never finishes. Induction finishes by showing two things: the claim starts true, and truth at one stage forces truth at the next, like dominoes spaced so each knocks over the following one. Its partner, recursion, defines objects stage by stage the same way. Together they are the engine behind proofs about sequences, trees, algorithms, and data structures.",
       "objectives": [
         "Prove statements about natural numbers by ordinary and strong induction",
         "Identify base case and inductive step, and state the inductive hypothesis precisely",
@@ -1685,12 +1685,12 @@
       ],
       "quiz": [
         {
-          "q": "In an induction proof, the inductive step must show:",
+          "q": "In an ordinary induction proof, the inductive step must show:",
           "options": [
             "$P(k)\\Rightarrow P(k+1)$ for arbitrary $k$ in range",
-            "$P(k)$ is true for one specific $k$",
-            "$P(n)$ for all $n$ at once directly",
-            "The base case and the final case"
+            "$P(k)$ is true for one specific $k$, verified directly",
+            "$P(n)$ for every $n$ simultaneously, in a single check",
+            "The base case together with the final, largest case"
           ],
           "answer": 0,
           "explanation": "The step is a general implication from an arbitrary case to the next.",
@@ -2054,7 +2054,7 @@
         {
           "type": "counterexample",
           "title": "Proof by example is not a proof",
-          "text": "Checking many cases does not prove a claim about all integers, and a pattern can hold for a long run and then fail. The polynomial $f(n)=n^2+n+41$ takes prime values for $n=0,1,\\ldots,39$, which invites the conjecture that it always does; but $f(40)=1600+40+41=1681=41^2$ is composite. Examples refute universal claims (one counterexample suffices) but cannot prove them. The asymmetry comes straight from the quantifiers in the logic unit.",
+          "text": "Checking many cases does not prove a claim about all integers, and a pattern can hold for a long run and then fail. The polynomial $f(n)=n^2+n+41$ takes prime values for $n=0,1,\\ldots,39$, which invites the conjecture that it always does; but $f(40)=1600+40+41=1681=41^2$ is composite. Nonexhaustive examples refute universal claims (one counterexample suffices) but cannot prove them; the exception is exhaustive verification over a finite domain, where checking every case really is a proof, a method later units use deliberately. The asymmetry comes straight from the quantifiers in the logic unit.",
           "sourceRefs": [
             {
               "source": "mit-6042j",
@@ -2147,8 +2147,8 @@
           ]
         },
         {
-          "front": "Why do examples not prove universal claims?",
-          "back": "Unchecked cases remain; examples can only refute, via a single counterexample.",
+          "front": "Why do nonexhaustive examples not prove universal claims?",
+          "back": "Unchecked cases remain, and one of them may fail; examples then refute, via a single counterexample. Checking every case of a finite domain is different: that exhaustive check is a proof.",
           "sourceRefs": [
             {
               "source": "hammack-book-of-proof",
@@ -2419,8 +2419,7 @@
               "locator": "notes ch. 2, §2.1-2.3"
             },
             {
-              "source": "hammack-book-of-proof",
-              "locator": "ch. 10, §10.3"
+              "synthesis": "General extremal-optimization method, original exposition; the least-counterexample special case is the subject of Hammack ch. 10, §10.3, and the broader method is a generalization of it."
             }
           ]
         },
@@ -2537,7 +2536,7 @@
         },
         {
           "front": "Why does an extremal choice need justification?",
-          "back": "A maximum or minimum may not exist, e.g. there is no smallest positive real; finiteness or well-ordering guarantees one.",
+          "back": "A maximum or minimum may not exist, e.g. there is no smallest positive real. A nonempty finite set of reals (more generally, a nonempty finite totally ordered set) always has both, and well-ordering guarantees a minimum for every nonempty subset of $\\mathbb{N}$. An empty set has neither, and a finite partially ordered set may have neither a maximum nor a minimum.",
           "sourceRefs": [
             {
               "source": "mit-6042j",
@@ -2565,7 +2564,7 @@
           ]
         },
         {
-          "front": "Chessboard invariant: why can the cornerless board not be tiled?",
+          "front": "Chessboard invariant: why can a board with two opposite corners removed not be tiled by dominoes?",
           "back": "Dominoes cover one square of each color, but removing two same-color corners leaves unequal color counts.",
           "sourceRefs": [
             {
@@ -2578,8 +2577,7 @@
           "back": "Choose an optimal object; if it lacked the desired property, a better object would exist, contradicting optimality.",
           "sourceRefs": [
             {
-              "source": "hammack-book-of-proof",
-              "locator": "ch. 10, §10.3"
+              "synthesis": "General extremal-choice idea, original exposition, generalizing the least-counterexample method of Hammack ch. 10, §10.3."
             },
             {
               "synthesis": "Original card on extremal choice."
@@ -2633,13 +2631,13 @@
         {
           "q": "Which extremal choice is always legitimate?",
           "options": [
-            "Smallest positive real in a set",
+            "Smallest positive real in a nonempty set of reals",
             "Largest element of a finite nonempty set of reals",
-            "Smallest element of an open interval",
-            "Largest prime number"
+            "Smallest element of a nonempty open interval of reals",
+            "Largest prime in the nonempty set of all primes"
           ],
           "answer": 1,
-          "explanation": "Finite nonempty sets of reals attain their maximum and minimum.",
+          "explanation": "Finite nonempty sets of reals attain their maximum and minimum. Each alternative drops a needed hypothesis: finiteness, or a set that actually attains its bound.",
           "sourceRefs": [
             {
               "source": "mit-6042j",
@@ -2713,7 +2711,7 @@
           ]
         },
         {
-          "q": "A process replaces two positive entries $a$ and $b$ of a list by $|a-b|$ and $0$. Which quantity proves the process must terminate?",
+          "q": "A process acts on a finite list of nonnegative integers, repeatedly replacing two positive entries $a$ and $b$ by $|a-b|$ and $0$. Which quantity proves the process must terminate?",
           "options": [
             "The parity of the total, which stays fixed at every step of the process",
             "The number of distinct values appearing in the list at each step",

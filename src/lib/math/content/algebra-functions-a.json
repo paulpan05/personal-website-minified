@@ -52,7 +52,7 @@
         },
         {
           "type": "para",
-          "text": "The number systems nest inside one another: $\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$. The natural numbers $\\mathbb{N}=\\{1,2,3,\\dots\\}$ count; the integers $\\mathbb{Z}$ add zero and negatives; the rationals $\\mathbb{Q}$ are ratios $p/q$ with $q\\ne 0$; and the reals $\\mathbb{R}$ fill the whole number line, including irrationals such as $\\sqrt{2}$ and $\\pi$ that no ratio of integers equals. Every rational has a decimal expansion that terminates or eventually repeats, and every such decimal is rational.",
+          "text": "The number systems nest inside one another: $\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$. The natural numbers $\\mathbb{N}=\\{1,2,3,\\dots\\}$ count; the integers $\\mathbb{Z}$ add zero and negatives; the rationals $\\mathbb{Q}$ are ratios $p/q$ with $p,q\\in\\mathbb{Z}$ and $q\\ne 0$; and the reals $\\mathbb{R}$ fill the whole number line, including irrationals such as $\\sqrt{2}$ and $\\pi$ that no ratio of integers equals. Every rational has a decimal expansion that terminates or eventually repeats, and every such decimal is rational.",
           "sourceRefs": [
             {
               "source": "openstax-algebra-trigonometry",
@@ -191,7 +191,7 @@
         {
           "type": "counterexample",
           "title": "Squaring does not preserve order",
-          "text": "It is tempting to square both sides of $a<b$ and expect $a^2<b^2$, but this fails when negative numbers are involved: $-3<2$, yet $(-3)^2=9>4=2^2$. Squaring is safe for order only when both sides are nonnegative. Reciprocals need similar care: for $a<b$ with $a,b$ nonzero, order reverses when $a,b$ have the same sign, but is preserved when $a<0<b$, since then $1/a<0<1/b$.",
+          "text": "It is tempting to square both sides of $a<b$ and expect $a^2<b^2$, but this fails when negative numbers are involved: $-3<2$, yet $(-3)^2=9>4=2^2$. Squaring is guaranteed to preserve order when both sides are nonnegative (on $[0,\\infty)$ the function $x\\mapsto x^2$ is increasing); outside that region it may preserve or reverse order, so it cannot be applied blindly. Reciprocals need similar care: for $a<b$ with $a,b$ nonzero, order reverses when $a,b$ have the same sign, but is preserved when $a<0<b$, since then $1/a<0<1/b$.",
           "sourceRefs": [
             {
               "synthesis": "Original counterexample to a common overgeneralisation."
@@ -345,10 +345,10 @@
             "$[-1,5]$",
             "$(-\\infty,-1]\\cup[5,\\infty)$",
             "$(-1,5)$",
-            "$(-\\infty,5]$"
+            "$(-\\infty,-1)\\cup(5,\\infty)$"
           ],
           "answer": 1,
-          "explanation": "Points at distance at least $3$ from $2$ satisfy $x\\le -1$ or $x\\ge 5$.",
+          "explanation": "Points at distance at least $3$ from $2$ satisfy $x\\le -1$ or $x\\ge 5$; the endpoints $-1$ and $5$ are included because the inequality is $\\ge$, not $>$.",
           "sourceRefs": [
             {
               "source": "openstax-algebra-trigonometry",
@@ -506,7 +506,7 @@
         {
           "type": "definition",
           "title": "Polynomial and degree",
-          "text": "A polynomial in $x$ is an expression $a_nx^n+a_{n-1}x^{n-1}+\\dots+a_1x+a_0$ with real coefficients and $a_n\\ne 0$. The exponent $n$ is its degree and $a_n$ its leading coefficient. A root (or zero) is an input $r$ with $p(r)=0$; geometrically, the graph meets the $x$-axis at $(r,0)$.",
+          "text": "A nonzero polynomial in $x$ is an expression $a_nx^n+a_{n-1}x^{n-1}+\\dots+a_1x+a_0$ with real coefficients and $a_n\\ne 0$; the exponent $n$ is its degree and $a_n$ its leading coefficient. The zero polynomial, with every coefficient $0$, is also a polynomial, but it has no leading term and is assigned no ordinary finite degree. A root (or zero) is an input $r$ with $p(r)=0$; geometrically, the graph meets the $x$-axis at $(r,0)$.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -590,11 +590,19 @@
         {
           "type": "diagram",
           "kind": "plot",
-          "caption": "Graph of $f(x)=(x^2-4)/(x^2-x-2)$: vertical asymptote at $x=-1$, hole at $x=2$, horizontal asymptote $y=1$.",
+          "caption": "Graph of $f(x)=(x^2-4)/(x^2-x-2)$: vertical asymptote at $x=-1$, hole at $x=2$ (open circle at $(2,4/3)$, the missing point), horizontal asymptote $y=1$.",
           "data": {
             "fn": "(x^2-4)/(x^2-x-2)",
             "xMin": -4,
-            "xMax": 5
+            "xMax": 5,
+            "annotations": [
+              {
+                "type": "open-circle",
+                "x": 2,
+                "y": 1.3333333333333333,
+                "label": "hole (2, 4/3)"
+              }
+            ]
           }
         },
         {
@@ -848,6 +856,7 @@
           "prompt": "For $f(x)=\\dfrac{x^2-9}{x^2+2x-3}$, find the domain, any holes (with the missing point's coordinates), and all asymptotes.",
           "rubric": [
             "Factors numerator and denominator correctly.",
+            "States the domain $\\mathbb{R}\\setminus\\{-3,1\\}$.",
             "Identifies the hole at $x=-3$ with height $3/2$.",
             "Identifies vertical asymptote $x=1$ and horizontal asymptote $y=1$."
           ],
@@ -882,7 +891,7 @@
             "Gives signs $+,-,+,-,+$ on $(-\\infty,-5)$, $(-5,-3)$, $(-3,1)$, $(1,2)$, $(2,\\infty)$",
             "Verifies a value numerically, e.g. $g(0)=3/10$ or $g(3)=3/2$"
           ],
-          "solution": "No factor cancels, so the domain excludes $x=-5$ and $x=2$, and both are vertical asymptotes. The numerator vanishes at $x=-3$ and $x=1$, so the $x$-intercepts are $(-3,0)$ and $(1,0)$; $g(0)=\\dfrac{(-1)(3)}{(-2)(5)}=\\dfrac{3}{10}$, so the $y$-intercept is $(0,3/10)$. Numerator and denominator have equal degree with leading coefficients $1$ and $1$, so $y=1$ is the horizontal asymptote. The breaks $-5,-3,1,2$ are all simple factors, so the sign flips at each; since $g(0)=3/10>0$ on $(-3,1)$, the signs on $(-\\infty,-5)$, $(-5,-3)$, $(-3,1)$, $(1,2)$, $(2,\\infty)$ are $+,-,+,-,+$. Each branch therefore crosses the axis only at $-3$ and $1$, blows up with the recorded sign beside $x=-5$ and $x=2$, and settles toward $y=1$ at both ends. Numeric check: $g(3)=\\dfrac{(2)(6)}{(1)(8)}=\\dfrac32$, positive and above $1$, matching the sign chart and approaching the asymptote from above as $x$ grows.",
+          "solution": "No factor cancels, so the domain excludes $x=-5$ and $x=2$, and both are vertical asymptotes. The numerator vanishes at $x=-3$ and $x=1$, so the $x$-intercepts are $(-3,0)$ and $(1,0)$; $g(0)=\\dfrac{(-1)(3)}{(-2)(5)}=\\dfrac{3}{10}$, so the $y$-intercept is $(0,3/10)$. Numerator and denominator have equal degree with leading coefficients $1$ and $1$, so $y=1$ is the horizontal asymptote. The breaks $-5,-3,1,2$ are all simple factors, so the sign flips at each; since $g(0)=3/10>0$ on $(-3,1)$, the signs on $(-\\infty,-5)$, $(-5,-3)$, $(-3,1)$, $(1,2)$, $(2,\\infty)$ are $+,-,+,-,+$. Each branch therefore crosses the axis only at $-3$ and $1$, blows up with the recorded sign beside $x=-5$ and $x=2$, and settles toward $y=1$ at both ends. Numeric check: $g(3)=\\dfrac{(2)(6)}{(1)(8)}=\\dfrac32$, positive and above $1$, matching the sign chart. That point lies above the asymptote, but the branch does not stay there: $g(x)-1=\\dfrac{7-x}{(x-2)(x+5)}$, so $g(7)=1$ and for $x>7$ the right-hand branch approaches $y=1$ from below (for example $g(8)=77/78<1$).",
           "sourceRefs": [
             {
               "synthesis": "Original sketching exercise from factored form."
@@ -926,7 +935,7 @@
         "polynomials-and-rational-functions",
         "function-transformations-and-inverses"
       ],
-      "entry": "Many quantities grow by a fixed percentage rather than a fixed amount: a population, a bank balance earning compound interest, or a radioactive sample decaying. Exponential functions model exactly this repeated multiplication, and logarithms are their inverses, answering the question of how many multiplications it takes to reach a target. That inverse relationship is why logarithms turn multiplication into addition and powers into products, which made them a computing tool long before calculators. This unit defines both families, proves the logarithm laws from the exponent laws, and solves equations involving each. The hook is doubling time: whatever the starting amount, an exponential takes the same time to double.",
+      "entry": "Many quantities grow by a fixed percentage rather than a fixed amount: a population, a bank balance earning compound interest, or a radioactive sample decaying. Exponential functions model exactly this repeated multiplication, and logarithms are their inverses, answering the question of how many multiplications it takes to reach a target. That inverse relationship is why logarithms turn multiplication into addition and powers into products, which made them a computing tool long before calculators. This unit defines both families, proves the logarithm laws from the exponent laws, and solves equations involving each. The hook is doubling time: for exponential growth from a positive starting amount, the time to double is the same whatever that starting amount is.",
       "objectives": [
         "Evaluate and graph exponential functions, identifying growth versus decay from the base.",
         "Convert between exponential and logarithmic form and evaluate logarithms exactly where possible.",
@@ -1035,7 +1044,7 @@
         {
           "type": "example",
           "title": "Doubling time",
-          "text": "A quantity grows as $P(t)=P_0\\cdot 2^{t/5}$, doubling every $5$ time units. To find when it reaches ten times its start, solve $2^{t/5}=10$: taking $\\log_2$ of both sides gives $t/5=\\log_2 10\\approx 3.32$, so $t\\approx 16.6$ time units, whatever $P_0$ was. This independence from the starting amount is the signature of exponential growth.",
+          "text": "A quantity grows as $P(t)=P_0\\cdot 2^{t/5}$, doubling every $5$ time units. To find when it reaches ten times its start, solve $2^{t/5}=10$: taking $\\log_2$ of both sides gives $t/5=\\log_2 10\\approx 3.32$, so $t\\approx 16.6$ time units, for any positive starting amount $P_0>0$ (a zero starting amount stays zero and has no such growth time). This independence from the starting amount is the signature of exponential growth.",
           "sourceRefs": [
             {
               "source": "openstax-algebra-trigonometry",
@@ -1070,7 +1079,7 @@
           "type": "code",
           "language": "python",
           "code": "import math\n\nprint(math.log(10) / math.log(2))  # log base 2 of 10\nprint(2 ** (math.log(10) / math.log(2)))  # back to 10\nfor t in [0, 5, 10, 15]:\n    print(t, 2 ** (t / 5))",
-          "caption": "Change of base gives log2(10) near 3.3219, exponentiating returns 10, and the growth factor doubles every 5 units."
+          "caption": "Change of base gives log2(10) near 3.3219, exponentiating returns approximately 10 (floating-point rounding gives 10.000000000000002), and the growth factor doubles every 5 units."
         }
       ],
       "cards": [
@@ -1178,7 +1187,7 @@
           ]
         },
         {
-          "q": "$\\log_a(u^3v)$ expands to:",
+          "q": "For $a>0$, $a\\ne1$ and $u,v>0$, $\\log_a(u^3v)$ expands to:",
           "options": [
             "$3\\log_a u+\\log_a v$",
             "$\\log_a u^3\\cdot\\log_a v$",
@@ -1186,7 +1195,7 @@
             "$\\log_a u+3\\log_a v$"
           ],
           "answer": 0,
-          "explanation": "The product law splits $u^3v$ into $\\log_a(u^3)+\\log_a v$, and the power law turns $\\log_a(u^3)$ into $3\\log_a u$.",
+          "explanation": "The product law splits $u^3v$ into $\\log_a(u^3)+\\log_a v$, and the power law turns $\\log_a(u^3)$ into $3\\log_a u$. The hypotheses $a>0$, $a\\ne1$, $u,v>0$ are what licence these laws over the reals.",
           "sourceRefs": [
             {
               "source": "openstax-algebra-trigonometry",
@@ -1347,7 +1356,7 @@
       ],
       "entry": "Trigonometry begins with a simple question: given an angle, what are the coordinates of the point you reach by rotating around a circle? The sine and cosine functions answer it, and because rotation repeats every full turn, they are the natural language for anything periodic: tides, sound waves, alternating current, and circular motion. This unit defines sine, cosine, and tangent on the unit circle, measures angles in radians, and reads off exact values at special angles. It then stretches and shifts the basic waves to model real oscillations. The hook is that a single point walking around a circle generates both the sine and cosine waves at once.",
       "objectives": [
-        "Define sine, cosine, and tangent for any real angle using the unit circle, in radians.",
+        "Define sine and cosine for any real angle, and tangent where it is defined, using the unit circle, in radians.",
         "Evaluate the trigonometric functions exactly at the standard special angles.",
         "Determine the sign of each function by quadrant and use reference angles for large or negative angles.",
         "Read amplitude, period, phase shift, and midline from a transformed sine or cosine formula."
@@ -1464,7 +1473,7 @@
         {
           "type": "example",
           "title": "Using a reference angle",
-          "text": "Evaluate $\\sin(7\\pi/6)$. The angle $7\\pi/6=\\pi+\\pi/6$ points into the third quadrant, opposite the point at $\\pi/6$, so both coordinates change sign: $\\sin(7\\pi/6)=-\\sin(\\pi/6)=-1/2$ and $\\cos(7\\pi/6)=-\\sqrt{3}/2$. In general, the reference angle (the acute angle to the $x$-axis) gives the magnitude, and the quadrant gives the sign: sine is positive in quadrants I and II, cosine in I and IV, tangent in I and III.",
+          "text": "Evaluate $\\sin(7\\pi/6)$. The angle $7\\pi/6=\\pi+\\pi/6$ points into the third quadrant, opposite the point at $\\pi/6$, so both coordinates change sign: $\\sin(7\\pi/6)=-\\sin(\\pi/6)=-1/2$ and $\\cos(7\\pi/6)=-\\sqrt{3}/2$. In general, the reference angle (the acute angle to the $x$-axis) gives the magnitude, and the quadrant gives the sign: sine is positive in quadrants I and II, cosine in I and IV, tangent in I and III. For a large or negative angle, first reduce by whole revolutions: $-13\\pi/6+2\\pi=-\\pi/6$, so $\\sin(-13\\pi/6)=-1/2$ and $\\cos(-13\\pi/6)=\\sqrt{3}/2$; likewise $25\\pi/3-8\\pi=\\pi/3$, so $\\sin(25\\pi/3)=\\sqrt{3}/2$.",
           "sourceRefs": [
             {
               "synthesis": "Original worked example on reference angles and signs."
@@ -1473,7 +1482,7 @@
         },
         {
           "type": "para",
-          "text": "The formula $y=A\\sin(B(x-D))+C$ describes a wave with amplitude $|A|$ (half the distance from peak to trough), period $2\\pi/|B|$, phase shift $D$ (the graph shifts right when $D>0$), and midline $y=C$. The same reading applies with cosine in place of sine. Every parameter has a direct geometric meaning, which is why this form is used to model tides, sound, and seasonal cycles.",
+          "text": "The formula $y=A\\sin(B(x-D))+C$ with $A\\ne0$ and $B\\ne0$ describes a wave with amplitude $|A|$ (half the distance from peak to trough), least positive period $2\\pi/|B|$, phase shift $D$ (the graph shifts right when $D>0$), and midline $y=C$. (If $A=0$ or $B=0$ the function is constant and has no least positive period.) The same reading applies with cosine in place of sine. Every parameter has a direct geometric meaning, which is why this form is used to model tides, sound, and seasonal cycles.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -1658,7 +1667,7 @@
           ]
         },
         {
-          "q": "The period of $y=4\\sin(2x)$ is:",
+          "q": "The least positive period of $y=4\\sin(2x)$ is:",
           "options": [
             "$\\pi$",
             "$2\\pi$",
@@ -1666,7 +1675,7 @@
             "$\\dfrac{\\pi}{2}$"
           ],
           "answer": 0,
-          "explanation": "Period is $2\\pi/|B|=2\\pi/2=\\pi$; the amplitude $4$ does not affect it.",
+          "explanation": "The least positive period is $2\\pi/|B|=2\\pi/2=\\pi$ (multiples such as $2\\pi$ are also periods, but not the least); the amplitude $4$ does not affect it.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -1808,7 +1817,7 @@
       "prereqs": [
         "trigonometric-functions"
       ],
-      "entry": "An identity is an equation that holds for every input where both sides are defined, while an equation in the usual sense holds only for particular inputs that we must find. Trigonometry has a rich stock of identities because sine and cosine are coordinates of a point on a circle, so geometry forces many relations among them. This unit proves the key identities, uses them to simplify expressions and compute exact values, and then solves trigonometric equations, where periodicity means solutions come in repeating families. The hook is compression: a sum of two waves of the same frequency is always a single wave, and the sum formulas are what make that visible.",
+      "entry": "An identity is an equation that holds for every input where both sides are defined, while an equation in the usual sense holds only for particular inputs that we must find. Trigonometry has a rich stock of identities because sine and cosine are coordinates of a point on a circle, so geometry forces many relations among them. This unit proves the key identities, uses them to simplify expressions and compute exact values, and then solves trigonometric equations, where periodicity means solutions come in repeating families. The hook is compression: a sum of two sinusoidal waves of the same frequency is always a single sinusoidal wave (possibly of zero amplitude, when they cancel), and the sum formulas are what make that visible.",
       "objectives": [
         "Distinguish an identity from a conditional equation and prove simple identities from known ones.",
         "Apply the sum, difference, and double-angle formulas to compute exact values.",
@@ -1952,7 +1961,7 @@
         {
           "type": "warning",
           "title": "Common error",
-          "text": "Dividing both sides of an equation by a trigonometric factor can delete solutions. In $\\sin\\theta\\cos\\theta=\\cos\\theta$ on $[0,2\\pi)$, dividing by $\\cos\\theta$ leaves $\\sin\\theta=1$ and only $\\theta=\\pi/2$; factoring instead gives $\\cos\\theta(\\sin\\theta-1)=0$, which also yields $\\theta=3\\pi/2$ from $\\cos\\theta=0$. Factor, do not divide, unless the factor is known to be nonzero. Squaring can invent solutions instead: squaring $\\sin\\theta=\\cos\\theta$ on $[0,2\\pi)$ gives $\\sin^2\\theta=\\cos^2\\theta$, whose solutions $\\pi/4$, $3\\pi/4$, $5\\pi/4$, $7\\pi/4$ include $3\\pi/4$ and $7\\pi/4$, where $\\sin\\theta=-\\cos\\theta$; only $\\pi/4$ and $5\\pi/4$ satisfy the original equation. After squaring, test every candidate in the unsquared equation."
+          "text": "Dividing both sides of an equation by a trigonometric factor can delete solutions. In $\\sin\\theta\\cos\\theta=2\\cos\\theta$ on $[0,2\\pi)$, dividing by $\\cos\\theta$ — a step valid only where $\\cos\\theta\\ne0$ — leaves $\\sin\\theta=2$, which has no solutions at all; the actual solutions $\\theta=\\pi/2$ and $\\theta=3\\pi/2$, where $\\cos\\theta=0$, were deleted by the division. Factoring instead gives $\\cos\\theta(\\sin\\theta-2)=0$ and keeps both. Even when a simplified equation happens to return a value where the divisor vanishes, that value was not justified by the division step and must be checked separately in the original equation. Factor, do not divide, unless the factor is known to be nonzero. Squaring can invent solutions instead: squaring $\\sin\\theta=\\cos\\theta$ on $[0,2\\pi)$ gives $\\sin^2\\theta=\\cos^2\\theta$, whose solutions $\\pi/4$, $3\\pi/4$, $5\\pi/4$, $7\\pi/4$ include $3\\pi/4$ and $7\\pi/4$, where $\\sin\\theta=-\\cos\\theta$; only $\\pi/4$ and $5\\pi/4$ satisfy the original equation. After squaring, test every candidate in the unsquared equation."
         },
         {
           "type": "list",
@@ -2010,8 +2019,8 @@
           ]
         },
         {
-          "front": "Why factor rather than divide when solving $\\sin\\theta\\cos\\theta=\\cos\\theta$?",
-          "back": "Dividing by $\\cos\\theta$ discards the solutions where $\\cos\\theta=0$. Factoring as $\\cos\\theta(\\sin\\theta-1)=0$ keeps every solution.",
+          "front": "Why factor rather than divide when solving $\\sin\\theta\\cos\\theta=2\\cos\\theta$?",
+          "back": "Dividing by $\\cos\\theta$ is valid only where $\\cos\\theta\\ne0$ and deletes the solutions $\\theta=\\pi/2$ and $\\theta=3\\pi/2$ where it vanishes, leaving the impossible $\\sin\\theta=2$. Factoring as $\\cos\\theta(\\sin\\theta-2)=0$ keeps every solution.",
           "sourceRefs": [
             {
               "synthesis": "Original warning drill."
@@ -2029,8 +2038,8 @@
           ]
         },
         {
-          "front": "How are all solutions obtained from solutions in $[0,2\\pi)$?",
-          "back": "Add integer multiples of the period $2\\pi$ to each solution found in one period (for tangent equations, multiples of $\\pi$).",
+          "front": "How are all solutions of a trigonometric equation obtained from solutions in one period?",
+          "back": "Find the actual period $T$ of the equation — not just of sine or cosine alone: $\\sin(\\theta/2)=1$ has period $4\\pi$, with solutions $\\pi+4\\pi k$, and adding $2\\pi$ would invent false solutions. Solve completely over one full period interval of length $T$, then add integer multiples of $T$ to each solution. The familiar $2\\pi$ (or $\\pi$ for tangent) applies only when that is genuinely the equation's period.",
           "sourceRefs": [
             {
               "source": "openstax-algebra-trigonometry",
@@ -2257,7 +2266,7 @@
         {
           "type": "definition",
           "title": "Complex number, modulus, conjugate",
-          "text": "A complex number is $z=a+bi$ with real $a,b$ and $i^2=-1$; $a$ is the real part and $b$ the imaginary part. Its conjugate is $\\overline{z}=a-bi$, and its modulus is $|z|=\\sqrt{a^2+b^2}$, the distance from the origin in the complex plane. Note $z\\overline{z}=a^2+b^2=|z|^2$, which is how division is done: multiply numerator and denominator by the conjugate of the denominator.",
+          "text": "A complex number is $z=a+bi$ with real $a,b$ and $i^2=-1$; $a$ is the real part and $b$ the imaginary part. Its conjugate is $\\overline{z}=a-bi$, and its modulus is $|z|=\\sqrt{a^2+b^2}$, the distance from the origin in the complex plane. Addition and multiplication follow from $i^2=-1$: $(a+bi)+(c+di)=(a+c)+(b+d)i$ and $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$. Note $z\\overline{z}=a^2+b^2=|z|^2$, which is how division is done: multiply numerator and denominator by the conjugate of the denominator.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -2340,8 +2349,8 @@
         {
           "type": "theorem",
           "title": "Multiplication in polar form and De Moivre's theorem",
-          "text": "If $z=r(\\cos\\theta+i\\sin\\theta)$ and $w=s(\\cos\\phi+i\\sin\\phi)$, then $zw=rs(\\cos(\\theta+\\phi)+i\\sin(\\theta+\\phi))$: moduli multiply and arguments add. If $w\\ne 0$, division subtracts arguments: $z/w=(r/s)(\\cos(\\theta-\\phi)+i\\sin(\\theta-\\phi))$. Consequently $z^n=r^n(\\cos(n\\theta)+i\\sin(n\\theta))$ (De Moivre's theorem) for every positive integer $n$ and every $z$, and also for $n\\le 0$ provided $z\\ne 0$.",
-          "proof": "Expanding the product and grouping real and imaginary parts gives real part $rs(\\cos\\theta\\cos\\phi-\\sin\\theta\\sin\\phi)$ and imaginary part $rs(\\sin\\theta\\cos\\phi+\\cos\\theta\\sin\\phi)$. By the sum formulas these are $rs\\cos(\\theta+\\phi)$ and $rs\\sin(\\theta+\\phi)$. Repeated multiplication gives the power formula for positive integers $n$. For $z\\ne 0$, $1/z$ has modulus $1/r$ and argument $-\\theta$, which gives the division formula (with $w$ in place of $z$) and, applying the positive-power case to $1/z$, the formula for negative $n$; $n=0$ gives $1$ on both sides. Division by $w=0$ is undefined, hence the hypothesis $w\\ne 0$.",
+          "text": "If $z=r(\\cos\\theta+i\\sin\\theta)$ and $w=s(\\cos\\phi+i\\sin\\phi)$, then $zw=rs(\\cos(\\theta+\\phi)+i\\sin(\\theta+\\phi))$: moduli multiply and arguments add. If $w\\ne 0$, division subtracts arguments: $z/w=(r/s)(\\cos(\\theta-\\phi)+i\\sin(\\theta-\\phi))$. Consequently $z^n=r^n(\\cos(n\\theta)+i\\sin(n\\theta))$ (De Moivre's theorem) for every positive integer $n$ and every $z$, and also for nonpositive integers $n$ provided $z\\ne 0$.",
+          "proof": "Expanding the product and grouping real and imaginary parts gives real part $rs(\\cos\\theta\\cos\\phi-\\sin\\theta\\sin\\phi)$ and imaginary part $rs(\\sin\\theta\\cos\\phi+\\cos\\theta\\sin\\phi)$. By the sum formulas these are $rs\\cos(\\theta+\\phi)$ and $rs\\sin(\\theta+\\phi)$. Repeated multiplication gives the power formula for positive integers $n$. For $z\\ne 0$, $1/z$ has modulus $1/r$ and argument $-\\theta$, which gives the division formula (with $w$ in place of $z$) and, applying the positive-power case to $1/z$, the formula for negative integers $n$; $n=0$ gives $1$ on both sides. Division by $w=0$ is undefined, hence the hypothesis $w\\ne 0$.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -2393,7 +2402,7 @@
         {
           "type": "counterexample",
           "title": "The square-root product rule fails for negatives",
-          "text": "For nonnegative reals, $\\sqrt{uv}=\\sqrt{u}\\sqrt{v}$, but extending it blindly gives $\\sqrt{-1}\\sqrt{-1}=\\sqrt{(-1)(-1)}=\\sqrt{1}=1$, whereas $i\\cdot i=-1$. The product rule for roots is a theorem about nonnegative inputs; with complex numbers, roots must be handled through polar form, where the choice of argument is explicit.",
+          "text": "For nonnegative reals, $\\sqrt{uv}=\\sqrt{u}\\sqrt{v}$, but extending it blindly gives $\\sqrt{-1}\\sqrt{-1}=\\sqrt{(-1)(-1)}=\\sqrt{1}=1$, whereas $i\\cdot i=-1$. The product rule for roots is a theorem about nonnegative inputs. For complex numbers a square root is not unique — every nonzero complex number has two square roots, opposite each other — so a root symbol means nothing until a choice of root (a branch, such as the principal square root, under which $\\sqrt{-1}=i$ above) is specified, and product rules then hold only with care about those choices. Polar form is a convenient way to make the choice explicit, through the argument; it is not the only route.",
           "sourceRefs": [
             {
               "synthesis": "Original counterexample on root rules."
@@ -2461,7 +2470,7 @@
         },
         {
           "front": "State De Moivre's theorem.",
-          "back": "For a positive integer $n$, $(r(\\cos\\theta+i\\sin\\theta))^n=r^n(\\cos(n\\theta)+i\\sin(n\\theta))$; the same formula holds for $n\\le 0$ provided $z\\ne 0$.",
+          "back": "For a positive integer $n$, $(r(\\cos\\theta+i\\sin\\theta))^n=r^n(\\cos(n\\theta)+i\\sin(n\\theta))$; the same formula holds for nonpositive integers $n$ provided $z\\ne 0$.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -2702,7 +2711,7 @@
       "entry": "A sequence is an endless list of numbers in a definite order, such as the fractions $1, 1/2, 1/3, 1/4, \\dots$ or the balances of an account after each year. The central question is what happens far out in the list: do the terms settle near some value, grow beyond every bound, or keep oscillating? A limit is the precise version of settling: the terms eventually stay as close to the limiting value as anyone demands. This unit builds that idea intuitively, computes limits of common sequences, and sums geometric series. The hook is that adding infinitely many positive numbers can give a finite total, as $1+1/2+1/4+\\dots$ sums to exactly $2$.",
       "objectives": [
         "Generate terms of a sequence from an explicit formula or a recurrence, and recognise arithmetic and geometric patterns.",
-        "Determine intuitively whether a sequence converges, diverges to infinity, or oscillates, with justification.",
+        "Determine intuitively whether a sequence converges or diverges — and if it diverges, whether by unbounded growth, persistent oscillation, or both — with justification.",
         "Compute limits of rational expressions in $n$ and of geometric terms $r^n$.",
         "Sum a convergent geometric series and explain why terms tending to zero is not enough for a series to converge."
       ],
@@ -2714,7 +2723,7 @@
         {
           "type": "definition",
           "title": "Sequence and limit (intuitive)",
-          "text": "A sequence is a function from the positive integers to the reals, written $a_1,a_2,a_3,\\dots$ or $(a_n)$. We say $a_n$ tends to a limit $L$, written $a_n\\to L$, if the terms eventually stay within any prescribed distance of $L$: however small a tolerance is demanded, all sufficiently late terms meet it. If no such $L$ exists the sequence diverges, either by growing beyond every bound or by oscillating.",
+          "text": "A sequence is a function from the positive integers to the reals, written $a_1,a_2,a_3,\\dots$ or $(a_n)$. We say $a_n$ tends to a limit $L$, written $a_n\\to L$, if the terms eventually stay within any prescribed distance of $L$: however small a tolerance is demanded, all sufficiently late terms meet it. If no such $L$ exists the sequence diverges. Divergence can take different forms — growing beyond every bound, oscillating persistently without settling, or both at once, as $(-2)^n$ does — and oscillation by itself does not imply divergence: $(-1)^n/n$ oscillates in sign yet tends to $0$.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -2824,7 +2833,7 @@
           "type": "theorem",
           "title": "Geometric series sum",
           "text": "If $|r|<1$, the geometric series $a+ar+ar^2+\\dots$ converges to $\\dfrac{a}{1-r}$. If $|r|\\ge 1$ and $a\\ne 0$, it diverges.",
-          "proof": "The partial sum satisfies $S_N=a+ar+\\dots+ar^{N-1}$, and multiplying by $(1-r)$ telescopes: $(1-r)S_N=a(1-r^N)$, so $S_N=a(1-r^N)/(1-r)$. When $|r|<1$, $r^N\\to 0$ and $S_N\\to a/(1-r)$. When $|r|\\ge 1$ the terms do not tend to zero, so the partial sums cannot settle.",
+          "proof": "If $r=1$, every term equals $a$ and $S_N=Na$ directly, so the series converges only when $a=0$; the quotient formula below requires $r\\ne1$. For $r\\ne1$, the partial sum satisfies $S_N=a+ar+\\dots+ar^{N-1}$, and multiplying by $(1-r)$ telescopes: $(1-r)S_N=a(1-r^N)$, so $S_N=a(1-r^N)/(1-r)$. When $|r|<1$, $r^N\\to 0$ and $S_N\\to a/(1-r)$. When $|r|\\ge 1$ and $a\\ne0$ the terms do not tend to zero, so the partial sums cannot settle.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -2863,14 +2872,14 @@
         {
           "type": "warning",
           "title": "Common error",
-          "text": "A sequence can be bounded without converging: $(-1)^n$ alternates between $-1$ and $1$ forever, staying within fixed bounds but never settling. Boundedness and convergence are different properties, and oscillation is a genuine third behaviour alongside settling and unbounded growth."
+          "text": "A sequence can be bounded without converging: $(-1)^n$ alternates between $-1$ and $1$ forever, staying within fixed bounds but never settling. Boundedness and convergence are different properties. Persistent oscillation that never settles is one way to diverge, but oscillation and unbounded growth are not exclusive alternatives — $(-2)^n$ does both — and damped oscillation such as $(-1)^n/n$ still converges."
         },
         {
           "type": "list",
           "items": [
             "Recurrences define later terms from earlier ones, as in $a_{n+1}=a_n/2$ with $a_1=1$, which produces the halving sequence.",
             "To find a limit of a ratio of polynomials in $n$, divide numerator and denominator by the highest power of $n$ in the denominator. If the numerator has the larger degree the ratio is unbounded; if the degrees are equal it tends to the ratio of leading coefficients; if the numerator has the smaller degree it tends to $0$.",
-            "Before summing a geometric series, check $|r|<1$; the formula $a/(1-r)$ is meaningless as a sum otherwise."
+            "Before summing a geometric series, check $|r|<1$; when $|r|\\ge1$ and $a\\ne0$ the series diverges and $a/(1-r)$ is not its sum. (The trivial case $a=0$ sums to $0$ for every $r$.)"
           ]
         },
         {
@@ -2931,7 +2940,7 @@
         },
         {
           "front": "Why does the harmonic series diverge although its terms tend to $0$?",
-          "back": "Blocks of terms between successive powers of two each sum to more than $1/2$, so partial sums pass every bound. Terms tending to zero is necessary but not sufficient.",
+          "back": "Blocks of terms between successive powers of two each sum to at least $1/2$ (the first block is the single term $1/2$), so partial sums pass every bound. Terms tending to zero is necessary but not sufficient.",
           "sourceRefs": [
             {
               "source": "axler-precalculus",
@@ -2976,10 +2985,10 @@
             "$a_n=(-1)^n$",
             "$a_n=n^2$",
             "$a_n=(1/3)^n$",
-            "$a_n=\\sin(n\\pi/2)$"
+            "$a_n=(-2)^n$"
           ],
           "answer": 2,
-          "explanation": "$(1/3)^n\\to 0$ since $|1/3|<1$; the others oscillate or grow without bound.",
+          "explanation": "$(1/3)^n\\to 0$ since $|1/3|<1$; $(-1)^n$ oscillates between $-1$ and $1$, $n^2$ grows without bound, and $(-2)^n$ oscillates with growing magnitude.",
           "sourceRefs": [
             {
               "source": "axler-precalculus",
