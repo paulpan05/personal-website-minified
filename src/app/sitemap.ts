@@ -4,6 +4,7 @@ import {
   isArtHost,
   isCookingHost,
   isEtchHost,
+  isHistoryHost,
   isMathHost,
   isLiteratureHost,
   mainSiteForHost,
@@ -26,6 +27,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (
     isEtchHost(host) ||
     isCookingHost(host) ||
+    isHistoryHost(host) ||
     isMathHost(host) ||
     isLiteratureHost(host) ||
     isArtHost(host)

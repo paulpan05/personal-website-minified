@@ -3,6 +3,7 @@ import {
   isApologeticsServingHost,
   isArtServingHost,
   isEtchServingHost,
+  isHistoryServingHost,
   isMathServingHost,
   isLiteratureServingHost,
   isStudyServingHost,
@@ -22,6 +23,7 @@ function hostBlock(request: Request): Response | null {
   return isStudyServingHost(host) ||
     isEtchServingHost(host) ||
     isApologeticsServingHost(host) ||
+    isHistoryServingHost(host) ||
     isMathServingHost(host) ||
     isLiteratureServingHost(host) ||
     isArtServingHost(host)

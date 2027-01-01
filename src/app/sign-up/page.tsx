@@ -10,6 +10,7 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
   etchHomeHref,
+  historyHomeHref,
   artHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
@@ -52,7 +53,9 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'math'
+            : surface === 'history'
+              ? historyHomeHref(host)
+              : surface === 'math'
               ? mathHomeHref(host)
             : surface === 'art'
               ? artHomeHref(host)
@@ -65,7 +68,9 @@ export default async function Page({
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'math'
+              : surface === 'history'
+                ? 'History'
+                : surface === 'math'
                 ? 'Math'
               : surface === 'art'
                 ? 'Art'
@@ -82,7 +87,12 @@ export default async function Page({
                   env.APOLOGETICS_GOOGLE_CLIENT_ID &&
                     env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
                 )
-              : surface === 'math'
+              : surface === 'history'
+                ? Boolean(
+                    env.HISTORY_GOOGLE_CLIENT_ID &&
+                      env.HISTORY_GOOGLE_CLIENT_SECRET,
+                  )
+                : surface === 'math'
                 ? Boolean(
                     env.MATH_GOOGLE_CLIENT_ID &&
                       env.MATH_GOOGLE_CLIENT_SECRET,

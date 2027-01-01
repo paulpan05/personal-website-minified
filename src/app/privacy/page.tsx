@@ -6,6 +6,7 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
   etchHomeHref,
+  historyHomeHref,
   isWritingHost,
   literatureHomeHref,
 } from '@/lib/study/hosts'
@@ -37,7 +38,7 @@ export async function generateMetadata(): Promise<Metadata> {
     // follows the same signal. Other surfaces: privacy stays
     // indexable (public policy linked from sign-in/Google consent).
     robots:
-      surface === 'cooking'
+      surface === 'cooking' || surface === 'history'
         ? { index: false, follow: false }
         : { index: true, follow: true },
     ...socialMetadata({
@@ -133,6 +134,8 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
+            : surface === 'history'
+              ? historyHomeHref(host)
             : surface === 'literature'
               ? literatureHomeHref(host)
               : '/'
@@ -144,6 +147,8 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
+              : surface === 'history'
+                ? 'History'
               : surface === 'literature'
                 ? 'Literature'
                 : 'Study'
@@ -197,6 +202,17 @@ export default async function Page() {
               account (shared with Study Hub) is only needed to save
               and sync unit progress, flashcard state, quiz attempts,
               and practice answers and rubric attempts.
+            </p>
+          ) : surface === 'history' ? (
+            <p>
+              History is a college-level world-history study site. You
+              can browse units, maps, timelines, and lectures without
+              an account. An account (shared with Study Hub) is only
+              needed to save and sync unit progress, flashcard state,
+              quiz attempts, and practice answers and rubric attempts.
+              Lecture media is served from private storage through
+              signed, expiring links; viewing a lecture creates no
+              account record.
             </p>
           ) : surface === 'literature' ? (
             <p>

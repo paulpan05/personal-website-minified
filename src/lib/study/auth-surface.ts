@@ -6,6 +6,7 @@ export type AuthSurface =
   | 'cooking'
   | 'etch'
   | 'apologetics'
+  | 'history'
   | 'math'
   | 'literature'
   | 'art'
@@ -25,6 +26,9 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
   }
   if (next && (next === '/apologetics' || next.startsWith('/apologetics/'))) {
     return 'apologetics'
+  }
+  if (next && (next === '/history' || next.startsWith('/history/'))) {
+    return 'history'
   }
   if (next && (next === '/math' || next.startsWith('/math/'))) {
     return 'math'
@@ -52,6 +56,7 @@ export async function authSurface(next?: string | null): Promise<AuthSurface> {
         'library',
         'recipes',
         'apologetics',
+        'history',
         'math',
         'foundations',
         'algebra-functions',
@@ -80,6 +85,8 @@ export function authAppName(surface: AuthSurface): string {
       ? 'Etch'
       : surface === 'apologetics'
         ? 'Apologetics'
+        : surface === 'history'
+          ? 'History'
         : surface === 'math'
           ? 'Math'
         : surface === 'literature'
