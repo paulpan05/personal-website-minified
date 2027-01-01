@@ -6,8 +6,13 @@ import { headers } from 'next/headers'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   earthAstronomyHomeHref,
   etchHomeHref,
+  geographyHomeHref,
+  artHomeHref,
+  faithtechHomeHref,
+  mathHomeHref,
 } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
@@ -42,9 +47,19 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'earth-astronomy'
-              ? earthAstronomyHomeHref(host)
-              : '/'
+            : surface === 'geography'
+              ? geographyHomeHref(host)
+              : surface === 'math'
+                ? mathHomeHref(host)
+                : surface === 'biology'
+                  ? biologyBaseHref(host)
+                  : surface === 'art'
+                    ? artHomeHref(host)
+                    : surface === 'faithtech'
+                      ? faithtechHomeHref(host)
+                      : surface === 'earth-astronomy'
+                        ? earthAstronomyHomeHref(host)
+                        : '/'
       }
       backLabel={
         cooking
@@ -53,9 +68,19 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'earth-astronomy'
-                ? 'Earth & Astronomy'
-                : 'Study'
+              : surface === 'geography'
+                ? 'Geography'
+                : surface === 'math'
+                  ? 'Math'
+                  : surface === 'biology'
+                    ? 'Biology'
+                    : surface === 'art'
+                      ? 'Art'
+                      : surface === 'faithtech'
+                        ? 'Faith Tech'
+                        : surface === 'earth-astronomy'
+                          ? 'Earth & Astronomy'
+                          : 'Study'
       }
       mergePrompt={!cooking}
     >

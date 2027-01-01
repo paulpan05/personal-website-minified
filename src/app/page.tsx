@@ -18,9 +18,16 @@ import { writingIndexMetadata } from '@/lib/writing/metadata'
 import { listRecipeSummaries } from '@/lib/cooking/recipes-server'
 import {
   isApologeticsHost,
+  isBiologyHost,
+  isArtHost,
   isCookingHost,
   isEarthAstronomyHost,
   isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isLiteratureHost,
+  isFaithTechHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -82,6 +89,54 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Earth & Astronomy' },
     }
   }
+  if (isFaithTechHost(host)) {
+    return {
+      title: 'Faith Tech',
+      description:
+        'Technology in service of the church: theology, Bible software, AI ethics, media, missions, discipleship, privacy, and tentmaking.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isGeographyHost(host)) {
+    return {
+      title: 'Geography',
+      description:
+        'College geography: physical, human, and regional geography plus GIS, cartography, and methods, with maps, plans, flashcards, quiz, and lectures.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isBiologyHost(host)) {
+    return {
+      title: 'Biology',
+      description:
+        'College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isHistoryHost(host)) {
+    return {
+      title: 'History',
+      description:
+        'College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isLiteratureHost(host)) {
+    return {
+      title: 'Literature',
+      description:
+        "College-level literature across the world's traditions: close reading, form, theory, and criticism, with plans, flashcards, quiz, practice, and lectures.",
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isArtHost(host)) {
+    return {
+      title: 'Art',
+      description:
+        'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums.',
+      robots: { index: false, follow: false },
+    }
+  }
   if (isEtchHost(host)) {
     return {
       title: 'Etch',
@@ -95,6 +150,10 @@ export async function generateMetadata(): Promise<Metadata> {
       },
       twitter: { card: 'summary', title: 'Etch' },
     }
+  }
+  if (isMathHost(host)) {
+    const { mathHubMetadata } = await import('@/lib/math/page-meta')
+    return mathHubMetadata()
   }
   if (isStudyHost(host)) {
     return studyMetadata({
@@ -147,6 +206,38 @@ export default async function Home() {
       />
     )
   }
+  if (isGeographyHost(host)) {
+    const { GeographyHub } =
+      await import('@/components/Geography/GeographyApp')
+    return <GeographyHub homeHref="/" />
+  }
+  if (isBiologyHost(host)) {
+    const { BiologyHome } = await import('@/components/Biology/BiologyApp')
+    return <BiologyHome base="/" />
+  }
+  if (isHistoryHost(host)) {
+    const { HistoryHome } =
+      await import('@/components/History/HistoryApp')
+    return <HistoryHome homeHref="/" />
+  }
+  if (isLiteratureHost(host)) {
+    const { LiteratureHome } =
+      await import('@/components/Literature/LiteratureApp')
+    return <LiteratureHome homeHref="/" />
+  }
+  if (isArtHost(host)) {
+    const { ArtHub } = await import('@/components/Art/ArtHub')
+    return <ArtHub homeHref="/" />
+  }
+  if (isFaithTechHost(host)) {
+    const { FaithTechHome } = await import('@/components/FaithTech/FaithTechApp')
+    const { FAITHTECH_SECTIONS, FAITHTECH_SUMMARIES, ROLE_PATHS, rolePathUnits } =
+      await import('@/lib/faithtech/content')
+    return (
+      <FaithTechHome homeHref="/" sections={FAITHTECH_SECTIONS} units={FAITHTECH_SUMMARIES}
+        rolePaths={ROLE_PATHS.map((r) => ({ ...r, units: rolePathUnits(r.sections) }))} />
+    )
+  }
   if (isEtchHost(host)) {
     const { EtchHome } = await import('@/components/Etch/EtchApp')
     return <EtchHome />
@@ -155,6 +246,10 @@ export default async function Home() {
     const { default: CookingHub } =
       await import('@/components/Cooking/CookingHub')
     return <CookingHub initial={await listRecipeSummaries()} />
+  }
+  if (isMathHost(host)) {
+    const { MathHub } = await import('@/components/Math/MathApp')
+    return <MathHub basePath="" />
   }
   if (isStudyHost(host)) {
     const { default: StudyHub, StudyHubIntro } =

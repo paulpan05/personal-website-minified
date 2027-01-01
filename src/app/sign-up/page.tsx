@@ -10,7 +10,13 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
   earthAstronomyHomeHref,
+  biologyBaseHref,
   etchHomeHref,
+  geographyHomeHref,
+  historyHomeHref,
+  artHomeHref,
+  faithtechHomeHref,
+  mathHomeHref,
 } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
@@ -51,9 +57,21 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'earth-astronomy'
-              ? earthAstronomyHomeHref(host)
-              : '/'
+            : surface === 'geography'
+              ? geographyHomeHref(host)
+              : surface === 'history'
+                ? historyHomeHref(host)
+                : surface === 'math'
+                  ? mathHomeHref(host)
+                  : surface === 'biology'
+                    ? biologyBaseHref(host)
+                    : surface === 'art'
+                      ? artHomeHref(host)
+                      : surface === 'faithtech'
+                        ? faithtechHomeHref(host)
+                      : surface === 'earth-astronomy'
+                        ? earthAstronomyHomeHref(host)
+                        : '/'
       }
       backLabel={
         cooking
@@ -62,9 +80,21 @@ export default async function Page({
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'earth-astronomy'
-                ? 'Earth & Astronomy'
-                : 'Study'
+              : surface === 'geography'
+                ? 'Geography'
+                : surface === 'history'
+                  ? 'History'
+                  : surface === 'math'
+                    ? 'Math'
+                    : surface === 'biology'
+                      ? 'Biology'
+                      : surface === 'art'
+                        ? 'Art'
+                        : surface === 'faithtech'
+                          ? 'Faith Tech'
+                        : surface === 'earth-astronomy'
+                          ? 'Earth & Astronomy'
+                          : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -72,17 +102,42 @@ export default async function Page({
         <SignUpForm
           turnstileSiteKey={env.TURNSTILE_SITE_KEY ?? null}
           googleEnabled={
-            surface === 'apologetics'
+            surface === 'biology'
+              ? Boolean(
+                  env.BIOLOGY_GOOGLE_CLIENT_ID &&
+                    env.BIOLOGY_GOOGLE_CLIENT_SECRET,
+                )
+              : surface === 'apologetics'
               ? Boolean(
                   env.APOLOGETICS_GOOGLE_CLIENT_ID &&
                     env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
                 )
-              : surface === 'earth-astronomy'
+              : surface === 'geography'
                 ? Boolean(
-                    env.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID &&
-                      env.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
+                    env.GEOGRAPHY_GOOGLE_CLIENT_ID &&
+                      env.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
                   )
-                : googleCredentialsForHost(host, env) !== null
+                : surface === 'history'
+                  ? Boolean(
+                      env.HISTORY_GOOGLE_CLIENT_ID &&
+                        env.HISTORY_GOOGLE_CLIENT_SECRET,
+                    )
+                  : surface === 'math'
+                    ? Boolean(
+                        env.MATH_GOOGLE_CLIENT_ID &&
+                          env.MATH_GOOGLE_CLIENT_SECRET,
+                      )
+                    : surface === 'art'
+                      ? Boolean(
+                          env.ART_GOOGLE_CLIENT_ID &&
+                            env.ART_GOOGLE_CLIENT_SECRET,
+                        )
+                      : surface === 'earth-astronomy'
+                        ? Boolean(
+                            env.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID &&
+                              env.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
+                          )
+                        : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

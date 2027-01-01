@@ -1,8 +1,22 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
 import { parseEarthAstronomyLectureKey } from '@/lib/earth-astronomy/lecture'
+import { parseFaithtechLectureKey } from '@/lib/faithtech/lecture'
+import { parseGeographyLectureKey } from '@/lib/geography/lecture'
+import { parseBiologyLectureKey } from '@/lib/biology/lecture'
+import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
+import { parseHistoryLectureKey } from '@/lib/history/lecture'
+import { parseMathLectureKey } from '@/lib/math/lecture'
+import { parseArtLectureKey } from '@/lib/art/lecture'
 import {
   apologeticsApiHostBlock,
   earthAstronomyApiHostBlock,
+  geographyApiHostBlock,
+  biologyApiHostBlock,
+  historyApiHostBlock,
+  literatureApiHostBlock,
+  artApiHostBlock,
+  faithtechApiHostBlock,
+  mathApiHostBlock,
   studyApiHostBlock,
 } from '@/lib/study/host-guard'
 import {
@@ -21,6 +35,11 @@ export const dynamic = 'force-dynamic'
  * GET /api/media-token?scope=gpu-platform:<family>:<platform>
  * GET /api/media-token?scope=apologetics:<unit>  (apologetics hosts)
  * GET /api/media-token?scope=earth-astronomy:<unit>  (earth-astronomy hosts)
+ * GET /api/media-token?scope=geography:<unit>  (geography hosts)
+ * GET /api/media-token?scope=history:<unit>  (history hosts)
+ * GET /api/media-token?scope=math:<section>:<unit>  (math hosts)
+ * GET /api/media-token?scope=biology:<section>:<unit>  (biology hosts)
+ * GET /api/media-token?scope=art:<section>:<unit>  (art hosts)
  *
  * Not auth-gated: signed-out users consume content; the token only
  * stops permanent hotlinking of direct media URLs. Cheap per-IP
@@ -48,6 +67,20 @@ function rateLimited(request: Request): boolean {
 
 function scopeDir(scope: string): string | null {
   const parts = scope.split(':')
+  if (parts[0] === 'history') {
+    if (parts.length !== 2) return null
+    const parsed = parseHistoryLectureKey(parts[1], 'short.mp4')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
+  if (parts[0] === 'literature') {
+    if (parts.length !== 2) return null
+    const parsed = parseLiteratureLectureKey(parts[1], 'short.mp4')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
   if (parts[0] === 'apologetics') {
     if (parts.length !== 2) return null
     const parsed = parseApologeticsLectureKey(parts[1], 'lecture.mp4')
@@ -62,10 +95,34 @@ function scopeDir(scope: string): string | null {
       ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
       : null
   }
+  if (parts[0] === 'geography') {
+    if (parts.length !== 2) return null
+    const parsed =
+      parseGeographyLectureKey(parts[1], 'short.mp4') ??
+      parseGeographyLectureKey(parts[1], 'deep.mp4')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
+  if (parts[0] === 'faithtech') {
+    if (parts.length !== 3) return null
+    const parsed = parseFaithtechLectureKey(parts[1], parts[2], 'lecture.mp4')
+    return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
+  }
   if (parts.length !== 3) return null
   const [kind, a, b] = parts
+  if (kind === 'biology') {
+    const parsed = parseBiologyLectureKey(a, b, 'short.mp4') ?? parseBiologyLectureKey(a, b, 'deep.mp4')
+    return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
+  }
+  if (kind === 'art') {
+    const parsed = parseArtLectureKey(a, b, 'short.mp4')
+    return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
+  }
   const parsed =
-    kind === 'lecture'
+    kind === 'math'
+      ? parseMathLectureKey(a, b, 'short.mp4')
+      : kind === 'lecture'
       ? parseLectureKey(a, b, 'short.mp4')
       : kind === 'library'
         ? parseLibraryKey(a, b, 'short.mp4')
@@ -79,13 +136,28 @@ function scopeDir(scope: string): string | null {
 export async function GET(request: Request): Promise<Response> {
   const scope = new URL(request.url).searchParams.get('scope') ?? ''
   // Apologetics lecture tokens issue only on apologetics hosts,
-  // earth-astronomy tokens only on earth-astronomy hosts; study
-  // media tokens only on study hosts. Dev/preview serves all.
+  // earth-astronomy tokens only on earth-astronomy hosts, and likewise
+  // for the other surfaces; study media tokens only on study hosts.
+  // Dev/preview serves all.
   const block = scope.startsWith('apologetics:')
     ? apologeticsApiHostBlock(request)
     : scope.startsWith('earth-astronomy:')
       ? earthAstronomyApiHostBlock(request)
-      : studyApiHostBlock(request)
+      : scope.startsWith('geography:')
+        ? geographyApiHostBlock(request)
+        : scope.startsWith('history:')
+          ? historyApiHostBlock(request)
+          : scope.startsWith('math:')
+            ? mathApiHostBlock(request)
+            : scope.startsWith('biology:')
+              ? biologyApiHostBlock(request)
+              : scope.startsWith('literature:')
+                ? literatureApiHostBlock(request)
+                : scope.startsWith('art:')
+                  ? artApiHostBlock(request)
+                  : scope.startsWith('faithtech:')
+                    ? faithtechApiHostBlock(request)
+                    : studyApiHostBlock(request)
   if (block) return block
   if (rateLimited(request)) {
     return Response.json({ error: 'rate limited' }, { status: 429 })

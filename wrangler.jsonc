@@ -21,6 +21,18 @@
 		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
 		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
 		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com",
+		// Geography: own Google Cloud project, not created yet.
+		// Empty client ID + no dashboard secret = Google SSO inert
+		// on geography hosts (email/password still works). Fill in
+		// after the owner creates the Geography project/consent and
+		// registers both geography callback URIs there — never add
+		// geography URIs to another surface's project.
+		"GEOGRAPHY_GOOGLE_CLIENT_ID": "",
+		// Biology Google project not created yet: empty = inert
+		// (no provider/button) until its own console setup exists.
+		"BIOLOGY_GOOGLE_CLIENT_ID": "",
+		// Faith Tech own Google project: FAITHTECH_GOOGLE_CLIENT_ID/SECRET
+		// intentionally unset (inert) until its console setup exists.
 		// Earth & Astronomy has its own Google Cloud project (not yet
 		// created): empty placeholder keeps Google SSO inert there
 		// until the real client ID lands here and the client secret

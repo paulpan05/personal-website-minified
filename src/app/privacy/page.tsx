@@ -5,9 +5,13 @@ import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   earthAstronomyHomeHref,
   etchHomeHref,
+  geographyHomeHref,
+  historyHomeHref,
   isWritingHost,
+  literatureHomeHref,
 } from '@/lib/study/hosts'
 import { WritingPrivacy } from '@/components/Writing/WritingApp'
 import { writingPrivacyMetadata } from '@/lib/writing/metadata'
@@ -33,11 +37,12 @@ export async function generateMetadata(): Promise<Metadata> {
     title: `Privacy Policy · ${app}`,
     description,
     alternates: { canonical: '/privacy' },
-    // Cooking is public-but-noindex as a surface; its privacy page
-    // follows the same signal. Other surfaces: privacy stays
-    // indexable (public policy linked from sign-in/Google consent).
+    // Cooking and Math are public-but-noindex surfaces; their
+    // privacy pages follow the same signal as their hub/units.
+    // Other surfaces: privacy stays indexable (public policy
+    // linked from sign-in/Google consent).
     robots:
-      surface === 'cooking'
+      surface === 'cooking' || surface === 'history' || surface === 'math'
         ? { index: false, follow: false }
         : { index: true, follow: true },
     ...socialMetadata({
@@ -133,9 +138,17 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'earth-astronomy'
-              ? earthAstronomyHomeHref(host)
-              : '/'
+            : surface === 'geography'
+              ? geographyHomeHref(host)
+              : surface === 'biology'
+                ? biologyBaseHref(host)
+                : surface === 'history'
+                  ? historyHomeHref(host)
+                  : surface === 'literature'
+                    ? literatureHomeHref(host)
+                    : surface === 'earth-astronomy'
+                      ? earthAstronomyHomeHref(host)
+                      : '/'
       }
       backLabel={
         cooking
@@ -144,9 +157,17 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'earth-astronomy'
-                ? 'Earth & Astronomy'
-                : 'Study'
+              : surface === 'geography'
+                ? 'Geography'
+                : surface === 'biology'
+                  ? 'Biology'
+                  : surface === 'history'
+                    ? 'History'
+                    : surface === 'literature'
+                      ? 'Literature'
+                      : surface === 'earth-astronomy'
+                        ? 'Earth & Astronomy'
+                        : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -190,6 +211,13 @@ export default async function Page() {
               account (shared with Study Hub) is only needed to sync
               that progress across devices and hosts.
             </p>
+          ) : surface === 'biology' ? (
+            <p>
+              Biology is a college-biology study site. You can browse
+              units without an account. An account (shared with Study
+              Hub) is only needed to save and sync unit progress,
+              flashcard state, quiz attempts, and practice attempts.
+            </p>
           ) : surface === 'apologetics' ? (
             <p>
               Apologetics is a study site for Christians training in
@@ -197,6 +225,35 @@ export default async function Page() {
               account (shared with Study Hub) is only needed to save
               and sync unit progress, flashcard state, quiz attempts,
               and practice answers and rubric attempts.
+            </p>
+          ) : surface === 'geography' ? (
+            <p>
+              Geography is a college geography study site. You can
+              browse units without an account, and progress saves in
+              this browser signed out. An account (shared with Study
+              Hub) is only needed to save and sync unit progress,
+              flashcard state, quiz attempts, and practice sessions
+              across devices and hosts. Practice drafts stay in this
+              browser.
+            </p>
+          ) : surface === 'history' ? (
+            <p>
+              History is a college-level world-history study site. You
+              can browse units, maps, timelines, and lectures without
+              an account. An account (shared with Study Hub) is only
+              needed to save and sync unit progress, flashcard state,
+              quiz attempts, and practice answers and rubric attempts.
+              Lecture media is served from private storage through
+              signed, expiring links; viewing a lecture creates no
+              account record.
+            </p>
+          ) : surface === 'literature' ? (
+            <p>
+              Literature is a college-level literature study site. You
+              can browse modules without an account. An account (shared
+              with Study Hub) is only needed to save and sync module
+              progress, flashcard state, quiz attempts, and practice
+              answers and rubric attempts.
             </p>
           ) : surface === 'earth-astronomy' ? (
             <p>

@@ -3,10 +3,12 @@ import Link from 'next/link'
 import { repoLink } from '@/data/paragraphs'
 import { ProfileIconLinks, NewEmail } from '@/data/infos'
 
-// Relative anchors stay on the served main domain; the surface
-// links (Study/Cooking/Etch/Writing/Earth & Astronomy/Apologetics)
-// are host-derived and domain-paired. The main nav carries only
-// the Sites Hub tab; the footer keeps the individual surfaces.
+// Relative anchors stay on the served main domain; surface links
+// are host-derived (domain-paired) and mirror the Sites Hub
+// registry (src/lib/surfaces.ts) — a new surface joins the footer
+// by joining that registry and passing its paired href here. The
+// main nav carries Sites Hub only; the footer keeps the
+// individual surfaces.
 function sectionLinks(
   studyHref: string,
   cookingHref: string,
@@ -14,18 +16,30 @@ function sectionLinks(
   writingHref: string,
   apologeticsHref: string,
   earthAstronomyHref: string,
+  geographyHref: string,
+  historyHref: string,
+  mathHref: string,
+  biologyHref: string,
+  artHref: string,
+  faithtechHref: string,
 ) {
   return [
     { label: 'About', href: '/#about' },
     { label: 'Experience', href: '/#experience' },
     { label: 'Projects', href: '/#projects' },
     { label: 'Sites Hub', href: '/sites' },
+    { label: 'History', href: historyHref },
     { label: 'Study', href: studyHref },
     { label: 'Cooking', href: cookingHref },
     { label: 'Etch', href: etchHref },
     { label: 'Writing', href: writingHref },
-    { label: 'Earth & Astronomy', href: earthAstronomyHref },
+    { label: 'Geography', href: geographyHref },
     { label: 'Apologetics', href: apologeticsHref },
+    { label: 'Earth & Astronomy', href: earthAstronomyHref },
+    { label: 'Math', href: mathHref },
+    { label: 'Biology', href: biologyHref },
+    { label: 'Art', href: artHref },
+    { label: 'Faith Tech', href: faithtechHref },
     { label: 'Contact', href: '/#contact' },
   ]
 }
@@ -37,6 +51,12 @@ export default function SiteFooter({
   writingHref,
   apologeticsHref,
   earthAstronomyHref,
+  geographyHref,
+  historyHref,
+  mathHref,
+  biologyHref,
+  artHref,
+  faithtechHref,
 }: {
   studyHref: string
   cookingHref: string
@@ -44,6 +64,12 @@ export default function SiteFooter({
   writingHref: string
   apologeticsHref: string
   earthAstronomyHref: string
+  geographyHref: string
+  historyHref: string
+  mathHref: string
+  biologyHref: string
+  artHref: string
+  faithtechHref: string
 }) {
   return (
     <footer className="site-footer">
@@ -51,7 +77,7 @@ export default function SiteFooter({
         ~/paulpan
       </Link>
       <nav className="site-links" aria-label="Footer">
-        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref, earthAstronomyHref).map((link) => (
+        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref, earthAstronomyHref, geographyHref, historyHref, mathHref, biologyHref, artHref, faithtechHref).map((link) => (
           <Link key={link.href} href={link.href}>
             {link.label}
           </Link>

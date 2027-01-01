@@ -19,8 +19,15 @@ import {
 } from '@/lib/study/attempt-sections'
 import {
   isApologeticsHost,
+  isBiologyHost,
+  isArtHost,
   isEarthAstronomyHost,
   isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isLiteratureHost,
+  isFaithTechHost,
   isStudyHost,
 } from '@/lib/study/hosts'
 
@@ -40,9 +47,12 @@ export { getDb }
 
 /**
  * Host-surface scoping: Etch hosts serve only the `big-ideas`
- * progress key, apologetics hosts only `apologetics`,
- * earth-astronomy hosts only `earth-astronomy`, study hosts
- * everything except those three. Localhost and Workers previews
+ * progress key, apologetics hosts only `apologetics`, geography
+ * hosts only `geography`, history hosts only `history`, math
+ * hosts only `math`, biology hosts only `biology`, literature
+ * hosts only `literature`, art hosts only `art`, faithtech hosts
+ * only `faithtech`, earth-astronomy hosts only `earth-astronomy`,
+ * study hosts everything except those. Localhost and Workers previews
  * serve every app (existing convention), so they are unscoped.
  * Cross-surface section access is a 404, like cross-host routes.
  */
@@ -53,26 +63,44 @@ function surfaceSectionAllowed(
   const host = request.headers.get('host') ?? ''
   if (isEtchHost(host)) return section === 'big-ideas'
   if (isApologeticsHost(host)) return section === 'apologetics'
+  if (isGeographyHost(host)) return section === 'geography'
+  if (isHistoryHost(host)) return section === 'history'
+  if (isMathHost(host)) return section === 'math'
+  if (isBiologyHost(host)) return section === 'biology'
+  if (isLiteratureHost(host)) return section === 'literature'
+  if (isFaithTechHost(host)) return section === 'faithtech'
   if (isEarthAstronomyHost(host)) return section === 'earth-astronomy'
   if (isStudyHost(host)) {
     return (
       section !== 'big-ideas' &&
       section !== 'apologetics' &&
+      section !== 'geography' &&
+      section !== 'history' &&
+      section !== 'math' &&
+      section !== 'biology' &&
+      section !== 'literature' &&
+      section !== 'art' &&
+      section !== 'faithtech' &&
       section !== 'earth-astronomy'
     )
   }
+  if (isArtHost(host)) return section === 'art'
   return true
 }
 
 /**
  * Rubric practice sections: Study sections with the rubric engine
- * plus apologetics (assessment section reusing the same engine).
+ * plus apologetics and art (assessment sections reusing it).
  */
 function rubricEnabled(section: AssessmentSection): boolean {
   return (
     (isStudySection(section) &&
       sectionDef(section).practiceKinds.includes('rubric')) ||
-    (section === 'apologetics' && sectionHasRubrics(section))
+    ((section === 'apologetics' ||
+      section === 'history' ||
+      section === 'literature' ||
+      section === 'art') &&
+      sectionHasRubrics(section))
   )
 }
 
@@ -865,7 +893,15 @@ export async function handleStatePost(
               .run()
           }
         }
-        return Response.json({ ok: true, source: 'd1', merged })
+        return Response.json({
+          ok: true,
+          source: 'd1',
+          merged,
+          // Sections this host actually merged; the client clears
+          // only these local copies (a geography-host merge must
+          // not drop unmerged study/etch/apologetics local rows).
+          mergedSections: surfaceSections(request),
+        })
       }
       default:
         return Response.json({ error: 'unknown action type' }, { status: 400 })

@@ -1,15 +1,23 @@
 import {
   isApologeticsHost,
+  isBiologyHost,
+  isArtHost,
   isCookingHost,
   isEarthAstronomyHost,
   isDevServingHost,
   isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isLiteratureHost,
+  isFaithTechHost,
   isStudyHost,
 } from './hosts'
 
 /**
  * Per-surface Google OAuth credentials. Each surface (Study Hub,
- * Cooking, Etch, Apologetics, Earth & Astronomy) has its own Google
+ * Cooking, Etch, Apologetics, Geography, History, Math, Biology,
+ * Literature, Art, Faith Tech, Earth & Astronomy) has its own Google
  * Cloud project so the consent
  * screen shows that surface's name; credentials are never shared
  * across surfaces. A surface's Google SSO stays inert (no provider,
@@ -30,6 +38,27 @@ export interface GoogleCredentialsEnv {
   /** Apologetics project. */
   APOLOGETICS_GOOGLE_CLIENT_ID?: string
   APOLOGETICS_GOOGLE_CLIENT_SECRET?: string
+  /** Geography project (own project; inert until both set). */
+  GEOGRAPHY_GOOGLE_CLIENT_ID?: string
+  GEOGRAPHY_GOOGLE_CLIENT_SECRET?: string
+  /** History project (inert until both are set). */
+  HISTORY_GOOGLE_CLIENT_ID?: string
+  HISTORY_GOOGLE_CLIENT_SECRET?: string
+  /** Math project. */
+  MATH_GOOGLE_CLIENT_ID?: string
+  MATH_GOOGLE_CLIENT_SECRET?: string
+  /** Biology project. */
+  BIOLOGY_GOOGLE_CLIENT_ID?: string
+  BIOLOGY_GOOGLE_CLIENT_SECRET?: string
+  /** Literature project (own Google Cloud project, inert until set). */
+  LITERATURE_GOOGLE_CLIENT_ID?: string
+  LITERATURE_GOOGLE_CLIENT_SECRET?: string
+  /** Art project. */
+  ART_GOOGLE_CLIENT_ID?: string
+  ART_GOOGLE_CLIENT_SECRET?: string
+  /** Faith Tech project (own Google Cloud project, inert until set). */
+  FAITHTECH_GOOGLE_CLIENT_ID?: string
+  FAITHTECH_GOOGLE_CLIENT_SECRET?: string
   /** Earth & Astronomy project. */
   EARTH_ASTRONOMY_GOOGLE_CLIENT_ID?: string
   EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET?: string
@@ -51,7 +80,12 @@ function pair(
  * The Google credentials for a request host, or null when Google
  * SSO is off there: cooking hosts use only COOKING_GOOGLE_*, etch
  * hosts only ETCH_GOOGLE_*, apologetics hosts only
- * APOLOGETICS_GOOGLE_*, earth-astronomy hosts only
+ * APOLOGETICS_GOOGLE_*, geography hosts only
+ * GEOGRAPHY_GOOGLE_*, history hosts only HISTORY_GOOGLE_*,
+ * math hosts only MATH_GOOGLE_*, biology hosts only
+ * BIOLOGY_GOOGLE_*, literature hosts only
+ * LITERATURE_GOOGLE_*, art hosts only ART_GOOGLE_*, faithtech
+ * hosts only FAITHTECH_GOOGLE_*, earth-astronomy hosts only
  * EARTH_ASTRONOMY_GOOGLE_*, study hosts GOOGLE_*. Dev-serving hosts
  * (localhost, Workers previews) keep the historical GOOGLE_*
  * behavior. Anything else (main hosts, unknown hosts) gets none.
@@ -71,6 +105,33 @@ export function googleCredentialsForHost(
       env.APOLOGETICS_GOOGLE_CLIENT_ID,
       env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
     )
+  }
+  if (isGeographyHost(host)) {
+    return pair(
+      env.GEOGRAPHY_GOOGLE_CLIENT_ID,
+      env.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
+    )
+  }
+  if (isHistoryHost(host)) {
+    return pair(env.HISTORY_GOOGLE_CLIENT_ID, env.HISTORY_GOOGLE_CLIENT_SECRET)
+  }
+  if (isMathHost(host)) {
+    return pair(env.MATH_GOOGLE_CLIENT_ID, env.MATH_GOOGLE_CLIENT_SECRET)
+  }
+  if (isBiologyHost(host)) {
+    return pair(env.BIOLOGY_GOOGLE_CLIENT_ID, env.BIOLOGY_GOOGLE_CLIENT_SECRET)
+  }
+  if (isLiteratureHost(host)) {
+    return pair(
+      env.LITERATURE_GOOGLE_CLIENT_ID,
+      env.LITERATURE_GOOGLE_CLIENT_SECRET,
+    )
+  }
+  if (isArtHost(host)) {
+    return pair(env.ART_GOOGLE_CLIENT_ID, env.ART_GOOGLE_CLIENT_SECRET)
+  }
+  if (isFaithTechHost(host)) {
+    return pair(env.FAITHTECH_GOOGLE_CLIENT_ID, env.FAITHTECH_GOOGLE_CLIENT_SECRET)
   }
   if (isEarthAstronomyHost(host)) {
     return pair(
