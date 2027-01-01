@@ -1,0 +1,60 @@
+import { expect, test } from "@playwright/test";
+import { RUBRIC_SCORING } from "../src/lib/study/rubric-scoring";
+import { SYSTEM_DESIGN_RUBRICS } from "../src/lib/study/system-design/rubrics";
+import { LEADERSHIP_RUBRICS } from "../src/lib/study/leadership/rubrics";
+import { AI_RUBRICS } from "../src/lib/study/ai-engineering/rubrics";
+import { GPU_RUBRICS } from "../src/lib/study/gpu/rubrics";
+import { MOBILE_RUBRICS } from "../src/lib/study/mobile/rubrics";
+import { RELIABILITY_RUBRICS } from "../src/lib/study/reliability/rubrics";
+import { DISTRIBUTED_RUBRICS } from "../src/lib/study/distributed-deep/rubrics";
+import { AGENTIC_RUBRICS } from "../src/lib/study/agentic-engineering/content";
+import { PLATFORM_RUBRICS } from "../src/lib/study/agentic-platforms/content";
+import { APOLOGETICS_RUBRICS } from "../src/lib/apologetics/content";
+import { HISTORY_RUBRICS } from "../src/lib/history/content";
+import { LITERATURE_RUBRICS } from "../src/lib/literature/content";
+import { ART_RUBRICS } from "../src/lib/art/rubrics";
+import { PHYSICS_RUBRICS } from "../src/lib/physics/rubrics";
+import type { PromptRubric } from "../src/lib/study/types";
+
+/**
+ * Bundle-size gate (Dec 31, 2026): /api/state scores from the
+ * generated scoring-only projection (rubric-scoring.ts), never by
+ * importing full surface content into the state-handler chunk.
+ * This test fails when the projection drifts from the content
+ * modules — regenerate with
+ * `node scripts/generate-rubric-scoring.mjs`.
+ */
+const FULL: Record<string, PromptRubric[]> = {
+  "system-design": SYSTEM_DESIGN_RUBRICS,
+  leadership: LEADERSHIP_RUBRICS,
+  "ai-engineering": AI_RUBRICS,
+  gpu: GPU_RUBRICS,
+  mobile: MOBILE_RUBRICS,
+  reliability: RELIABILITY_RUBRICS,
+  "distributed-deep": DISTRIBUTED_RUBRICS,
+  "agentic-engineering": AGENTIC_RUBRICS,
+  "agentic-platforms": PLATFORM_RUBRICS,
+  apologetics: APOLOGETICS_RUBRICS,
+  history: HISTORY_RUBRICS,
+  literature: LITERATURE_RUBRICS,
+  art: ART_RUBRICS,
+  physics: PHYSICS_RUBRICS,
+};
+
+test("rubric scoring projection matches content rubrics", () => {
+  expect(Object.keys(RUBRIC_SCORING).sort()).toEqual(
+    Object.keys(FULL).sort(),
+  );
+  for (const [section, rubrics] of Object.entries(FULL)) {
+    const projected = rubrics.map((r) => ({
+      promptId: r.promptId,
+      totalPoints: r.totalPoints,
+      criteria: r.criteria.map((c) => ({
+        id: c.id,
+        points: c.points,
+        ...(c.gate ? { gate: true } : {}),
+      })),
+    }));
+    expect(RUBRIC_SCORING[section], section).toEqual(projected);
+  }
+});

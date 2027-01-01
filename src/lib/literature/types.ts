@@ -86,3 +86,42 @@ export interface LitSectionContent {
   section: number
   modules: LitModule[]
 }
+
+/** Summary projection passed from server pages to client components.
+ * Client components must not import literature/content: that
+ * duplicated all module content into the SSR chunk of the single
+ * Worker bundle (Dec 31, 2026 bundle-size fix). */
+export interface LitModuleSummary {
+  code: string
+  slug: string
+  title: string
+  question: string
+  hours: number
+  accelerated: boolean
+  sectionSlug: string
+}
+
+export interface LiteratureHomeData {
+  total: number
+  normalHours: number
+  acceleratedCount: number
+  acceleratedHours: number
+  sections: Array<{
+    slug: string
+    title: string
+    modules: LitModuleSummary[]
+  }>
+}
+
+export interface LiteratureSectionData {
+  slug: string
+  title: string
+  modules: LitModuleSummary[]
+}
+
+export interface LiteratureModuleNav {
+  section: { slug: string; title: string } | null
+  prev: LitModuleSummary | null
+  next: LitModuleSummary | null
+  prereqs: Array<{ code: string; href: string | null }>
+}

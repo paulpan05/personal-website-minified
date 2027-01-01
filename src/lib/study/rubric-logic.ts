@@ -85,9 +85,11 @@ export function validateRubric(
   return errors
 }
 
-/** Server-side score: only criteria that exist on the rubric count. */
+/** Server-side score: only criteria that exist on the rubric count.
+ * Structural parameter: /api/state passes the scoring-only
+ * projection (rubric-scoring.ts), the UI passes full rubrics. */
 export function scoreRubric(
-  rubric: PromptRubric,
+  rubric: { criteria: ReadonlyArray<{ id: string; points: number }> },
   checkedCriteria: Iterable<string>,
 ): { score: number; validChecked: string[] } {
   const checked = new Set(checkedCriteria)
@@ -104,7 +106,7 @@ export function scoreRubric(
  * its points total. Rubrics without gate criteria never fail here.
  */
 export function rubricGateStatus(
-  rubric: PromptRubric,
+  rubric: { criteria: ReadonlyArray<{ id: string; gate?: boolean }> },
   checkedCriteria: Iterable<string>,
 ): { gateCriteria: string[]; unmetGateCriteria: string[]; failed: boolean } {
   const checked = new Set(checkedCriteria)

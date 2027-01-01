@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
-import { FAITHTECH_SECTIONS, FAITHTECH_SOURCES, FAITHTECH_SUMMARIES, FAITHTECH_UNITS } from "../src/lib/faithtech/content";
+import { FAITHTECH_SECTIONS, FAITHTECH_SOURCES, FAITHTECH_SUMMARIES } from "../src/lib/faithtech/content";
+import { loadAllFaithtechUnits } from "../src/lib/faithtech/unit-data";
 import { faithtechGateErrors } from "../src/lib/faithtech/gates";
 import { parseFaithtechLectureKey } from "../src/lib/faithtech/lecture";
 import { faithtechHomeHref, faithtechHostForMainHost, isAuthServingHost, isFaithTechHost, isFaithTechServingHost, mainSiteForHost } from "../src/lib/study/hosts";
@@ -20,7 +21,8 @@ test("faithtech hosts pair by domain and guard both ways", () => {
   expect(surfaces.find((s) => s.label === "Faith Tech")?.href).toBe("https://faithtech.panpaul.com");
 });
 
-test("faithtech content counts are derived and gates pass with fixtures failing", () => {
+test("faithtech content counts are derived and gates pass with fixtures failing", async () => {
+  const FAITHTECH_UNITS = await loadAllFaithtechUnits();
   expect(FAITHTECH_UNITS.length).toBe(FAITHTECH_SUMMARIES.length);
   expect(FAITHTECH_UNITS.filter((u) => u.accelerated).length).toBeGreaterThan(0);
   expect(new Set(FAITHTECH_UNITS.map((u) => u.id)).size).toBe(FAITHTECH_UNITS.length);
@@ -59,7 +61,7 @@ test("faithtech content counts are derived and gates pass with fixtures failing"
 });
 
 test("faithtech lecture keys are whitelisted under faithtech/ prefix", () => {
-  const unit = FAITHTECH_UNITS[0];
+  const unit = FAITHTECH_SUMMARIES[0];
   expect(parseFaithtechLectureKey(unit.id, "short", "lecture.mp4")?.key).toBe(`faithtech/${unit.id}/short/lecture.mp4`);
   expect(parseFaithtechLectureKey(unit.id, "short", "../secret")).toBeNull();
   expect(parseFaithtechLectureKey("nope", "short", "lecture.mp4")).toBeNull();

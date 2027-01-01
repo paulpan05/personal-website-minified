@@ -321,3 +321,19 @@ export interface DsaExerciseServer {
 /** Generic names for judge exercises in any section. */
 export type ExercisePublic = DsaExercisePublic
 export type ExerciseServer = DsaExerciseServer
+
+/**
+ * Content bundle passed from a section's server page to its client
+ * section component. Client section components must not import
+ * their content module: that duplicated the section content into
+ * the SSR chunk of the single Worker bundle on top of the server
+ * copy (Dec 31, 2026 bundle-size fix).
+ */
+export interface SectionContentProps {
+  units: StudyUnit[]
+  cards: Flashcard[]
+  quiz: QuizQuestion[]
+  practice: PracticePrompt[]
+  rubrics: PromptRubric[]
+  sources: SourceLink[]
+}

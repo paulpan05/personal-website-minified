@@ -3,6 +3,11 @@
 	"name": "personal-website",
 	"main": ".open-next/worker.js",
 	"compatibility_date": "2026-03-03",
+	// Minify the Worker bundle: with every surface's content in one
+	// Worker, the unminified bundle crossed Cloudflare's 64 MiB
+	// uncompressed limit at the History launch (67.4 MB); minified
+	// it is ~61 MB. Keep until content moves out of the bundle.
+	"minify": true,
 	"compatibility_flags": [
 		"nodejs_compat",
 		"global_fetch_strictly_public"
